@@ -1,0 +1,117 @@
+[
+    {
+        "subject": "rhubarb (Rheum, reubarbarum): big root, red stalks, a purge for the liver",
+        "keywords": {
+            "latin": [
+                "reubarbarum", "reubarbari", "rheum", "reu", "rabarbarum", "rapontico", "reuponticum", "rha",
+                "radix", "radicis", "radicem", "radix magna", "radix crocea",
+                "purgat", "purgare", "solutivum", "laxativum", "laxat", "ventrem solvit",
+                "colera", "coleram", "colera rubea",
+                "epar", "hepar", "iecur", "opilatio",
+                "ictericia", "yctericia",
+                "stomachus", "confortat",
+                "dragma", "drachma", "scrupulus", "pondus"
+            ],
+            "italian": [
+                "reubarbaro", "rebarbaro", "riobarbaro", "rabarbaro", "reupontico", "rapontico",
+                "radice", "radici", "radise", "radice grande", "radice gialla",
+                "purga", "purgare", "solutivo", "lassativo", "lassa", "solve il corpo",
+                "collera", "collera rossa",
+                "fegato", "figado", "oppilazione",
+                "itterizia", "trabocco di fiele",
+                "stomaco", "stomego", "conforta",
+                "dramma", "dragma", "scropolo", "peso"
+            ]
+        }
+    },
+    {
+        "subject": "dock (Rumex, lapathum): red seed spikes, root against itch and scabs",
+        "keywords": {
+            "latin": [
+                "lapacium", "lapatium", "lapathum", "lapacii", "lapatii", "rumex", "romice",
+                "lapacium acutum", "paradella", "hydrolapathum",
+                "scabies", "scabiem", "prurigo", "pruritus", "impetigo", "serpigo", "lepra",
+                "cutis", "cutem",
+                "semen", "semina", "fluxus ventris", "dissinteria",
+                "acetum", "decoctio"
+            ],
+            "italian": [
+                "lapazio", "lapacio", "romice", "romici", "erba pazienza", "pazienza", "paradella",
+                "rogna", "scabbia", "prurito", "pizzicore", "volatica", "serpigine", "lebbra",
+                "pelle",
+                "seme", "semenza", "flusso del corpo", "dissenteria",
+                "aceto", "decotto"
+            ]
+        }
+    },
+    {
+        "subject": "sorrel (Acetosa): sour leaves cooling fever and thirst",
+        "keywords": {
+            "latin": [
+                "acetosa", "acetose", "acetosella", "oxalis", "oxilapacium", "rumex acetosa",
+                "acida", "acidus", "acetositas",
+                "febris", "febrem", "sitis", "sitim", "calor", "calorem", "refrigerat",
+                "pestilentia", "colera", "coleram",
+                "salsa", "sapor"
+            ],
+            "italian": [
+                "acetosa", "acetosella", "erba brusca", "brusca", "erba acida",
+                "agra", "agro", "acida",
+                "febre", "febbre", "sete", "caldo", "calore", "rinfresca", "rinfrescare",
+                "pestilenza", "collera",
+                "salsa", "sapore"
+            ]
+        }
+    },
+    {
+        "subject": "great burnet (Sanguisorba, pimpinella): red flower heads, stops blood",
+        "keywords": {
+            "latin": [
+                "pimpinella", "pimpinelle", "pipinella", "sanguisorba", "bipennula", "solbastrella",
+                "sanguis", "sanguinis", "sanguinem", "fluxus sanguinis", "stringit", "restringit",
+                "vulnus", "vulnera", "pestilentia", "cor", "confortat", "vinum"
+            ],
+            "italian": [
+                "pimpinella", "pimpinelle", "salvastrella", "selvastrella", "sorbastrella",
+                "sangue", "flusso di sangue", "stagna", "ristrigne", "restringe",
+                "ferita", "ferite", "pestilenza", "cuore", "core", "conforta", "vino", "vin"
+            ]
+        }
+    },
+    {
+        "subject": "smallage or parsley (Apium): lobed leaves, thick root, for urine and stones",
+        "keywords": {
+            "latin": [
+                "apium", "apii", "apio", "petroselinum", "petrosilinum", "petrosillum", "macedonicum", "smirnium", "levisticum",
+                "urina", "urinam", "provocat urinam", "menstrua",
+                "calculus", "lapis", "renes", "renum", "vesica",
+                "ventositas", "inflatio",
+                "semen", "radix", "calida", "sicca"
+            ],
+            "italian": [
+                "appio", "apio", "sedano", "selleri", "petrosemolo", "petrosellino", "prezzemolo", "erborin", "levistico",
+                "orina", "urina", "provoca l'orina", "mestrui",
+                "calcolo", "pietra", "preda", "reni", "rognoni", "vescica",
+                "ventosità", "enfiagione",
+                "seme", "radice", "radise", "calda", "secca"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: rounded lobed leaves on red stalks, a tall stem with red-dotted spikes, a big thick root",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "rotunda", "rotundum", "crispa", "incisa", "laciniata",
+                "caulis", "caulem", "stipes", "rubeus", "rubeum", "rubei",
+                "spica", "spice", "spicas", "racemus", "racemi", "semen", "punctis", "puncta",
+                "radix", "radix grossa", "magna", "longa", "pilosa", "capillamenta"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "tonda", "tonde", "crespa", "intagliata",
+                "gambo", "fusto", "stelo", "rosso", "rossi",
+                "spiga", "spighe", "grappolo", "grappoli", "seme", "punti", "punteggiata",
+                "radice", "radise", "grossa", "grande", "lunga", "pelosa", "barbe"
+            ]
+        }
+    }
+]

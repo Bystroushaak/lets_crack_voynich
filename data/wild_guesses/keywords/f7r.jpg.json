@@ -1,0 +1,98 @@
+[
+    {
+        "subject": "mandrake (Mandragora): forked root, rosette of leaves, sleep and love",
+        "keywords": {
+            "latin": [
+                "mandragora", "mandragore", "mandragoram", "mandragoras",
+                "mandragora masculus", "mandragora femina",
+                "radix", "radicis", "radicem", "radix bifurcata",
+                "homo", "hominis", "forma hominis", "imago",
+                "canis", "canem", "eradicare", "evellere",
+                "somnus", "somnum", "dormire", "soporiferum",
+                "dolor", "dolorem", "incisio", "sectio",
+                "amor", "amorem", "conceptio", "concipere", "sterilitas", "sterilis",
+                "poma", "pomum", "mala",
+                "frigida", "frigidum", "venenum"
+            ],
+            "italian": [
+                "mandragora", "mandragola", "mandragore", "mandragole",
+                "mandragora maschio", "mandragora femmina",
+                "radice", "radici", "radise", "radice forcuta",
+                "omo", "uomo", "homo", "forma d'omo", "figura",
+                "cane", "can", "cavare", "svellere",
+                "sonno", "dormire", "fa dormire",
+                "dolore", "doglia", "taglio", "tagliare",
+                "amore", "amor", "concepire", "ingravidare", "sterile",
+                "pomi", "pomo", "mele",
+                "fredda", "freda", "veleno", "velen"
+            ]
+        }
+    },
+    {
+        "subject": "ribwort plantain (Plantago) with long ribbed leaves for wounds and bleeding",
+        "keywords": {
+            "latin": [
+                "plantago", "plantaginis", "plantaginem",
+                "plantago maior", "plantago minor", "lanceolata", "quinquenervia", "arnoglossa", "lingua agni",
+                "nervus", "nervi", "venae",
+                "vulnus", "vulnera", "plaga", "plage", "ulcus", "ulcera",
+                "sanguis", "fluxus sanguinis", "dissinteria", "fluxus ventris",
+                "succus", "succum", "aqua plantaginis",
+                "restringit", "stiptica"
+            ],
+            "italian": [
+                "piantaggine", "piantagine", "petacciola", "lingua d'agnello", "cinquenervi", "centonervi",
+                "nervi", "vene",
+                "ferita", "ferite", "piaga", "piaghe", "ulcera",
+                "sangue", "flusso di sangue", "dissenteria", "flusso del corpo",
+                "sugo", "suco", "succo", "acqua di piantaggine",
+                "ristrigne", "restringe", "stitica"
+            ]
+        }
+    },
+    {
+        "subject": "woodruff or bedstraw (star-shaped whorls of narrow leaves)",
+        "keywords": {
+            "latin": [
+                "asperula", "hepatica stellata", "matrisilva", "stellaria", "stella", "galium", "gallium", "aparine",
+                "odor", "odoratus", "vinum", "cor", "cordis", "confortat",
+                "lac", "coagulat", "calculus"
+            ],
+            "italian": [
+                "asperula", "stellina", "stella", "erba stella", "caglio", "gaglio", "attaccamano",
+                "odore", "odorifera", "vino", "vin", "cuore", "core", "conforta",
+                "latte", "caglia", "calcolo"
+            ]
+        }
+    },
+    {
+        "subject": "herb Paris (one stem, one whorl of leaves at the top) against poison",
+        "keywords": {
+            "latin": [
+                "herba paris", "uva versa", "uva lupina", "solanum quadrifolium",
+                "venenum", "veneni", "contra venenum", "antidotum", "pestis", "pestilentia"
+            ],
+            "italian": [
+                "erba paris", "uva di volpe", "uva lupina", "erba crociola",
+                "veleno", "veneno", "contra veleno", "antidoto", "peste", "pestilenza", "morbo"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: one tall stem, a star of eight long leaves with pale ribbed inner leaves, a thick forked red root",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "unus", "unicus", "longus", "altus",
+                "folium", "folia", "octo", "longa", "angusta", "stellata", "in modum stelle", "circulus",
+                "albida", "alba", "lineae", "vene", "nervi",
+                "radix", "radix grossa", "bifurcata", "duo", "rubea", "rubeus"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "uno", "solo", "lungo", "alto",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "otto", "lunghe", "strette", "a modo de stella", "cerchio",
+                "biancha", "bianca", "linee", "vene", "nervi",
+                "radice", "radise", "grossa", "forcuta", "inforcata", "due", "rossa", "rosso"
+            ]
+        }
+    }
+]

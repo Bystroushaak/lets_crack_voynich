@@ -1,0 +1,107 @@
+[
+    {
+        "subject": "circles and rings: a wheel of concentric circles around one centre",
+        "keywords": {
+            "latin": [
+                "circulus", "circuli", "circulo", "circulum", "circulorum", "circulis",
+                "rota", "rote", "rotae", "rotam", "rotarum",
+                "orbis", "orbem", "orbes", "anulus", "anuli", "anulum", "corona", "gyrus", "gyri",
+                "centrum", "centri", "centro", "medium", "punctus", "punctum", "puncti",
+                "circumferentia", "circumferentie", "ambitus", "periferia", "limbus", "margo",
+                "concentricus", "concentrici", "rotundus", "rotunda", "rotundum", "rotunditas", "sphera", "spera",
+                "interior", "exterior", "maior", "minor", "primus", "secundus", "tertius", "quartus"
+            ],
+            "italian": [
+                "cerchio", "cerchi", "cierchio", "cerchiello", "circolo", "circoli", "circulo",
+                "rota", "rote", "ruota", "ruote", "roda", "rode",
+                "giro", "giri", "anello", "anelli", "corona", "tondo", "tondi",
+                "centro", "mezzo", "punto", "ponto", "punti",
+                "circonferenza", "circunferenzia", "orlo", "margine",
+                "concentrico", "rotondo", "ritondo", "tonda", "rotondità", "spera", "sfera",
+                "dentro", "di dentro", "di fuori", "maggiore", "minore", "primo", "secondo", "terzo", "quarto"
+            ]
+        }
+    },
+    {
+        "subject": "lines through the wheel: radii, diameters and straight lines from the centre",
+        "keywords": {
+            "latin": [
+                "linea", "linee", "lineae", "lineam", "linearum", "lineis",
+                "linea recta", "recta", "rectam", "linea curva", "curva",
+                "radius", "radii", "radium", "radios", "semidiameter", "semidiametrum",
+                "diameter", "diametrum", "diametri", "dyameter", "dyametrum", "chorda", "corda",
+                "ducere", "ducatur", "protrahere", "protrahatur", "a centro", "ad circumferentiam",
+                "secare", "secat", "intersecatio", "sectio", "transire", "transit"
+            ],
+            "italian": [
+                "linea", "linee", "linia", "linie", "riga", "righe",
+                "linea retta", "linea diritta", "dritta", "diritta", "linea curva", "torta",
+                "raggio", "raggi", "razzo", "razzi", "mezzo diametro",
+                "diametro", "diamitro", "dyametro", "corda",
+                "tirare", "tira", "menare", "mena", "dal centro", "alla circonferenza",
+                "tagliare", "taglia", "taglio", "passare", "passa"
+            ]
+        }
+    },
+    {
+        "subject": "dividing the circle: equal parts, quarters, degrees, angles",
+        "keywords": {
+            "latin": [
+                "pars", "partes", "partem", "partium", "particula", "divisio", "divisiones", "dividere", "dividatur", "divide",
+                "equalis", "equales", "equaliter", "inequalis",
+                "quarta", "quarte", "quartam", "quadrans", "quadrantes", "medietas", "dimidium", "tertia", "octava",
+                "gradus", "graduum", "gradibus", "minutum", "minuta", "punctum",
+                "angulus", "anguli", "angulum", "angulus rectus", "acutus", "obtusus",
+                "arcus", "arcum", "portio", "spatium", "spatia", "intervallum",
+                "trecenti sexaginta", "decem et septem", "quater", "quattuor"
+            ],
+            "italian": [
+                "parte", "parti", "particella", "divisione", "dividere", "dividi", "partire", "parti eguali",
+                "eguale", "equale", "iguale", "eguali", "egualmente", "ineguale",
+                "quarta", "quarto", "quadrante", "mezzo", "metà", "meità", "terzo", "ottava",
+                "grado", "gradi", "minuto", "minuti", "punto",
+                "angolo", "angoli", "cantone", "angolo retto", "acuto", "ottuso",
+                "arco", "archo", "porzione", "spazio", "spazi", "intervallo",
+                "trecento sessanta", "diciassette", "dicesette", "quattro volte", "quattro"
+            ]
+        }
+    },
+    {
+        "subject": "drawing tools and the turning wheel: compass, ruler, volvelle, rotation",
+        "keywords": {
+            "latin": [
+                "circinus", "circini", "circino", "compassus", "compasso", "regula", "regule", "regulam", "norma", "squadra",
+                "volvella", "rotula", "tabula", "tabule", "instrumentum", "instrumenti", "astrolabium", "nocturnale", "horologium",
+                "vertere", "vertitur", "volvere", "volvitur", "revolvere", "revolutio", "girare", "circumducere", "movere", "movetur", "motus",
+                "dextrorsum", "sinistrorsum", "ad dexteram", "ad sinistram", "versus",
+                "figura", "figure", "figuram", "describere", "describatur", "signare", "signum", "signa"
+            ],
+            "italian": [
+                "compasso", "compassi", "seste", "sesta", "riga", "righello", "squadra", "regolo",
+                "rotella", "ruotella", "tavola", "tavole", "strumento", "istrumento", "astrolabio", "notturlabio", "orologio", "oriolo",
+                "volgere", "volge", "voltare", "volta", "girare", "gira", "rivolgere", "muovere", "muove", "moto",
+                "a destra", "a man destra", "a sinistra", "a man sinistra", "verso",
+                "figura", "figure", "disegnare", "descrivere", "segnare", "segno", "segni"
+            ]
+        }
+    },
+    {
+        "subject": "basic geometry as taught in the abacus schools and in Euclid: point, line, surface, figure",
+        "keywords": {
+            "latin": [
+                "geometria", "geometrie", "euclides", "euclidis", "elementa",
+                "punctum", "linea", "superficies", "superficiei", "corpus", "figura", "termini",
+                "triangulus", "triangulum", "quadratum", "quadrangulus", "pentagonus", "exagonus",
+                "mensura", "mensurare", "mensuratur", "longitudo", "latitudo", "area", "embadum",
+                "proportio", "proportionem", "ratio", "numerus", "numeri"
+            ],
+            "italian": [
+                "geometria", "giometria", "euclide", "elementi", "pratica di geometria",
+                "punto", "linea", "superficie", "superfizie", "corpo", "figura", "termini",
+                "triangolo", "triangulo", "quadro", "quadrato", "pentagono", "esagono",
+                "misura", "misurare", "misurasi", "lunghezza", "larghezza", "area",
+                "proporzione", "ragione", "numero", "numeri"
+            ]
+        }
+    }
+]

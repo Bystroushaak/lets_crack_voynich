@@ -1,0 +1,91 @@
+[
+    {
+        "subject": "self-heal or bugle (Prunella, Ajuga, consolida media): blue flower spikes, a wound herb",
+        "keywords": {
+            "latin": [
+                "prunella", "brunella", "brunelle", "consolida media", "consolida minor", "bugula", "bugle", "solidago", "symphytum medium",
+                "vulnus", "vulnera", "vulneribus", "plaga", "plage", "ulcus", "ulcera",
+                "consolidat", "sanat", "potio vulneraria", "potus vulnerariorum",
+                "os", "oris", "gutur", "guttur", "squinancia", "angina", "lingua", "fauces",
+                "sanguis", "fluxus sanguinis", "ruptura", "crepatura"
+            ],
+            "italian": [
+                "brunella", "prunella", "consolida mezzana", "consolida minore", "bugola", "iva", "erba de le ferite",
+                "ferita", "ferite", "piaga", "piaghe", "ulcera",
+                "salda", "sana", "beveraggio da ferite", "bevanda da piaghe",
+                "bocca", "gola", "squinanzia", "schinanzia", "lingua", "gargarismo",
+                "sangue", "flusso di sangue", "rottura", "crepatura"
+            ]
+        }
+    },
+    {
+        "subject": "betony (Betonica): the herb good for everything, head, eyes, and against bad spirits",
+        "keywords": {
+            "latin": [
+                "betonica", "betonice", "betonicam", "vetonica", "vetonice", "serratula", "cestron",
+                "caput", "capitis", "dolor capitis", "cerebrum", "vertigo", "epilepsia", "morbus caducus",
+                "oculi", "aures", "dentes", "stomachus", "epar", "splen",
+                "venenum", "morsus serpentis", "demones", "somnia", "timor", "amuletum", "collo suspensa",
+                "pulvis", "vinum", "mel", "mulsum"
+            ],
+            "italian": [
+                "bettonica", "betonica", "bretonica", "vettonica", "brettonica",
+                "capo", "testa", "dolore di capo", "doglia de testa", "cervello", "vertigine", "capogiro", "mal caduco",
+                "occhi", "ochi", "orecchie", "denti", "stomaco", "stomego", "fegato", "milza",
+                "veleno", "morso di serpe", "demoni", "sogni", "paura", "brieve", "al collo",
+                "polvere", "polvre", "vino", "vin", "mele", "melicrato"
+            ]
+        }
+    },
+    {
+        "subject": "pennyroyal, calamint or mint (Pulegium, Calamentum, Mentha): fragrant square-stemmed herbs for stomach and womb",
+        "keywords": {
+            "latin": [
+                "pulegium", "pulegii", "puleium", "calamentum", "calamenti", "nepita", "nepeta", "menta", "mentha", "mente", "mentastrum", "sisimbrium",
+                "odor", "odorifera", "aromatica",
+                "stomachus", "nausea", "vomitus", "singultus", "ventositas",
+                "matrix", "menstrua", "partus", "fetus mortuus", "secundina",
+                "pulices", "pulicum", "vermes", "tussis"
+            ],
+            "italian": [
+                "puleggio", "poleggio", "pulegio", "calamento", "nepitella", "nepeta", "menta", "mentastro", "sisimbrio",
+                "odore", "odorifera", "aromatica",
+                "stomaco", "stomego", "nausea", "vomito", "singhiozzo", "ventosità",
+                "matrice", "mare", "mestrui", "parto", "creatura morta", "secondina",
+                "pulci", "pulesi", "vermi", "tosse"
+            ]
+        }
+    },
+    {
+        "subject": "hyssop (Hyssopus): blue flower spikes for the chest and cough",
+        "keywords": {
+            "latin": [
+                "ysopus", "isopus", "hyssopus", "ysopi", "isopi", "hyssopi",
+                "pectus", "pulmo", "tussis", "asma", "anelitus", "catarrus", "flegma",
+                "mel", "decoctio", "gargarisma", "purgatio", "aspergillum"
+            ],
+            "italian": [
+                "issopo", "isopo", "ysopo", "isopo de orto",
+                "petto", "polmone", "tosse", "asma", "affanno", "catarro", "flemma",
+                "mele", "decotto", "gargarismo", "purgazione", "aspersorio"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: branching stem with paired rounded leaves, dense blue and white flower heads each crowned with a small yellow flower",
+        "keywords": {
+            "latin": [
+                "caulis", "stipes", "quadratus", "rami", "ramosus",
+                "folium", "folia", "opposita", "bina", "rotunda", "ovalia", "serrata",
+                "spica", "spice", "capitulum", "capitula", "flores", "ceruleus", "albus", "citrinus", "corona",
+                "radix", "parva", "lignosa"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "quadro", "rami", "ramoso",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "contrapposte", "a due a due", "tonde", "dentate",
+                "spiga", "spighe", "capo", "capi", "fiori", "azzurro", "biavo", "bianco", "giallo", "zallo", "corona", "coronetta",
+                "radice", "radise", "picciola", "legnosa"
+            ]
+        }
+    }
+]

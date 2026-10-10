@@ -1,0 +1,68 @@
+[
+    {
+        "subject": "scabious or devil's bit (Scabiosa, Succisa): blue flower heads against itch, scabs and plague",
+        "keywords": {
+            "latin": [
+                "scabiosa", "scabiose", "scabiosam", "morsus diaboli", "succisa", "iacea nigra",
+                "scabies", "scabiem", "pruritus", "prurigo", "apostema", "apostemata", "antrax", "carbunculus",
+                "pestis", "pestilentia", "bubo", "venenum", "sudor", "sudorem", "provocat sudorem",
+                "pectus", "tussis", "pulmo",
+                "radix", "radix morsa", "diabolus", "demon", "virtus"
+            ],
+            "italian": [
+                "scabiosa", "scabbiosa", "morso del diavolo", "morsus diaboli", "vedovina",
+                "rogna", "scabbia", "prurito", "pizzicore", "postema", "postemi", "antrace", "carbone", "carbonchio",
+                "peste", "pestilenza", "giandussa", "bubbone", "veleno", "sudore", "fa sudare",
+                "petto", "tosse", "polmone",
+                "radice", "radise", "radice morsa", "diavolo", "demonio", "virtù"
+            ]
+        }
+    },
+    {
+        "subject": "mountain cornflower or knapweed (Centaurea): dark blue heads on long narrow-leaved stems",
+        "keywords": {
+            "latin": [
+                "cyanus", "cianus", "cyanus maior", "baptisecula", "iacea", "iacea nigra", "centaurea",
+                "oculi", "oculorum", "aqua stillata", "vulnus", "vulnera", "febris",
+                "ceruleus", "ceruleum", "flos ceruleus", "obscurus", "indicus", "lazurium", "azurium"
+            ],
+            "italian": [
+                "fiordaliso", "fioraliso", "ciano", "battisegola", "centaurea", "biavetta",
+                "occhi", "ochi", "acqua stillata", "ferita", "ferite", "febre", "febbre",
+                "azzurro", "azuro", "biavo", "fiore azzurro", "scuro", "indaco", "endego", "azzurro oltramarino"
+            ]
+        }
+    },
+    {
+        "subject": "chicory (Cichorium): blue flowers, bitter root, for the liver and heat",
+        "keywords": {
+            "latin": [
+                "cicorea", "cichorea", "sicorea", "solsequium", "sponsa solis", "intubus", "intiba", "endivia",
+                "epar", "hepar", "iecur", "calor", "calorem", "opilatio", "ictericia", "febris",
+                "amara", "radix", "flores", "sol"
+            ],
+            "italian": [
+                "cicoria", "cicorea", "radicchio", "radicio", "sponsa del sole", "endivia", "indivia",
+                "fegato", "figado", "caldo", "calore", "oppilazione", "itterizia", "febre", "febbre",
+                "amara", "radice", "fiori", "sole"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: straight stem with long narrow paired leaves, three dark blue flower heads, fine roots with red marks",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "rectus", "unus",
+                "folium", "folia", "longa", "angusta", "opposita", "acuta",
+                "flos", "flores", "tres", "capitulum", "capitula", "ceruleus", "nigrum", "obscurus",
+                "radix", "radices", "capillamenta", "rubea", "maculae", "macula", "nodus"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "diritto", "uno",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "lunghe", "strette", "contrapposte", "aguzze",
+                "fiore", "fiori", "tre", "capo", "capi", "azzurro", "biavo", "nero", "negro", "scuro",
+                "radice", "radici", "radise", "barbe", "rossa", "macchie", "macchia", "nodo"
+            ]
+        }
+    }
+]

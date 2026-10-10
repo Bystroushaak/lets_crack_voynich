@@ -1,0 +1,137 @@
+[
+    {
+        "subject": "St John's wort (Hypericum): red oil for wounds and against melancholy and demons",
+        "keywords": {
+            "latin": [
+                "hypericum", "ypericon", "ipericon", "yperici", "iperici",
+                "perforata", "fuga demonum", "herba sancti iohannis",
+                "herba", "herbe", "herbam",
+                "oleum", "olei", "oleo", "oleum rubeum",
+                "vulnus", "vulnera", "vulneribus", "plaga", "plage",
+                "combustio", "combustura", "ignis",
+                "melancolia", "melancoliam", "tristitia",
+                "demon", "demones", "demonum", "fantasma", "fantasmata",
+                "urina", "urinam", "provocat",
+                "flos", "flores", "semen"
+            ],
+            "italian": [
+                "iperico", "pericone", "perforata",
+                "erba di san giovanni", "erba de san zuane", "scacciadiavoli", "caccia diavoli",
+                "erba", "erbe", "herba",
+                "olio", "oglio", "oio", "olio rosso",
+                "ferita", "ferite", "piaga", "piaghe",
+                "scottatura", "cottura", "fuoco", "fogo",
+                "malinconia", "tristezza",
+                "demonio", "demoni", "diavolo", "diavoli", "fantasma", "fantasme",
+                "orina", "urina",
+                "fiore", "fiori", "seme"
+            ]
+        }
+    },
+    {
+        "subject": "scarlet and blue pimpernel (Anagallis): the red and the blue kind",
+        "keywords": {
+            "latin": [
+                "anagallis", "anagallidis", "anagallus",
+                "masculus", "femina", "mas",
+                "flos rubeus", "flos ceruleus", "flore rubeo", "flore ceruleo",
+                "insania", "furor", "frenesis",
+                "morsus", "serpentis", "canis rabidi",
+                "oculi", "oculorum", "caligo",
+                "succus", "succum", "succo",
+                "dentes", "dolor dentium"
+            ],
+            "italian": [
+                "anagallide", "anagallo", "mordigallina", "erba pazza",
+                "maschio", "femmina",
+                "fiore rosso", "fiore azzurro", "fior biavo",
+                "pazzia", "furia", "frenesia",
+                "morso", "serpente", "cane rabbioso", "can rabioso",
+                "occhi", "ochi",
+                "sugo", "suco", "succo",
+                "denti", "dolore di denti", "doglia de denti"
+            ]
+        }
+    },
+    {
+        "subject": "lesser centaury (Centaurium minus): a bitter herb against fever and for the liver",
+        "keywords": {
+            "latin": [
+                "centaurea minor", "centaurium minus", "centauree minoris", "fel terre",
+                "amara", "amarus", "amaritudo",
+                "febris", "febrem", "febres", "tertiana", "quartana",
+                "epar", "hepar", "iecur", "opilatio", "opilationes",
+                "colera", "coleram",
+                "stomachus", "stomachi",
+                "decoctio", "vinum", "aqua"
+            ],
+            "italian": [
+                "centaurea minore", "centaura minore", "fiele di terra", "fel de tera",
+                "amara", "amaro", "amarezza",
+                "febre", "febbre", "terzana", "quartana",
+                "fegato", "figado", "oppilazione", "oppilazioni",
+                "collera",
+                "stomaco", "stomego",
+                "decotto", "vino", "vin", "acqua", "aqua"
+            ]
+        }
+    },
+    {
+        "subject": "flax (Linum): linseed for poultices, the plant for linen",
+        "keywords": {
+            "latin": [
+                "linum", "lini", "lino",
+                "semen lini", "linosa",
+                "oleum lini",
+                "cataplasma", "emplastrum", "maturat", "apostema", "apostemata",
+                "tussis", "pectus", "pectoris",
+                "pannus", "panni", "tela", "filum"
+            ],
+            "italian": [
+                "lino", "lini", "linosa", "seme di lino", "semenza de lino",
+                "olio di lino", "oio de lin",
+                "cataplasma", "empiastro", "impiastro", "matura", "postema", "apostema",
+                "tosse", "petto",
+                "panno", "panni", "tela", "filo"
+            ]
+        }
+    },
+    {
+        "subject": "heather (Erica) with small bell flowers along the twigs",
+        "keywords": {
+            "latin": [
+                "erica", "erice", "myrica", "mirica", "brucus",
+                "virga", "virge", "virgulta",
+                "calculus", "lapis", "lapidem", "renes", "renum", "vesica"
+            ],
+            "italian": [
+                "erica", "brugo", "brugi", "scopa", "scope",
+                "verga", "verghe", "vergella",
+                "calcolo", "pietra", "preda", "reni", "rognoni", "vescica"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: slender stems with many small paired leaves, red and green, nodding flowers, fine roots",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "foliola", "parva", "minuta",
+                "bina", "opposita",
+                "rubeus", "rubea", "rubeum", "viridis", "viride",
+                "virga", "virge", "ramus", "rami", "ramuli",
+                "flos", "flores", "flosculi", "campanula",
+                "capsula", "semen",
+                "radix", "radices", "capillamenta", "subtilis", "subtiles"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "fogliette", "picciole", "piccole", "minute",
+                "a due a due", "contrapposte",
+                "rosso", "rossa", "verde",
+                "verga", "verghe", "ramo", "rami", "ramuscelli",
+                "fiore", "fiori", "fioretti", "campanella", "campanelle",
+                "seme",
+                "radice", "radici", "radise", "barbe", "sottile", "sottili"
+            ]
+        }
+    }
+]

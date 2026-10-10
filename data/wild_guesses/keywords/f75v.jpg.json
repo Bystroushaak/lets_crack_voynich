@@ -1,0 +1,101 @@
+[
+    {
+        "subject": "healing baths and hot springs: women bathing in pools fed by a pipe",
+        "keywords": {
+            "latin": [
+                "balneum", "balnei", "balneo", "balnea", "balneorum", "balneis", "bagnum",
+                "therme", "thermae", "thermarum", "aqua calida", "aque calide", "aquae calidae", "fons", "fontis", "fontes", "fontem", "scaturigo",
+                "sulfur", "sulphur", "sulfureus", "alumen", "nitrum", "sal", "ferrum", "aqua sulfurea", "aqua aluminosa",
+                "lavare", "lavat", "lavatio", "intrare", "sedere", "sedeat", "manere", "hora", "horam", "dies", "diebus",
+                "sudor", "sudorem", "sudare", "stufa", "vapor",
+                "sanat", "curat", "valet", "virtus", "virtutes", "infirmitas", "infirmitates", "morbus", "morbi",
+                "puteoli", "puteolanis", "de balneis", "aponus", "aponi", "porreta", "burmium", "viterbium"
+            ],
+            "italian": [
+                "bagno", "bagni", "bagnare", "bagnarsi", "bagnatura",
+                "terme", "acqua calda", "aqua calda", "acque calde", "fonte", "fonti", "fontana", "sorgente", "polla",
+                "solfo", "zolfo", "solforea", "allume", "nitro", "sale", "ferro", "acqua solforea", "acqua d'allume",
+                "lavare", "lava", "entrare", "sedere", "segga", "stare", "ora", "ore", "dì", "giorni",
+                "sudore", "sudare", "stufa", "vapore",
+                "sana", "cura", "vale", "virtù", "vertù", "infermità", "malattia", "male", "mali",
+                "pozzuolo", "pozzuoli", "abano", "bagni d'abano", "porretta", "bormio", "viterbo", "petriolo"
+            ]
+        }
+    },
+    {
+        "subject": "women's health: the womb, conception and childbirth (the pools and tubes read as the body)",
+        "keywords": {
+            "latin": [
+                "mulier", "mulieris", "mulieres", "mulierum", "mulieribus", "femina", "femine", "virgo", "virgines",
+                "matrix", "matricis", "matricem", "matrice", "uterus", "vulva", "vulve",
+                "conceptio", "concipere", "concipiat", "impregnatio", "sterilitas", "sterilis", "generatio", "sperma", "semen",
+                "partus", "partum", "parere", "pariat", "fetus", "embrio", "secundina",
+                "menstrua", "menstruum", "menstruorum", "fluxus", "retentio menstruorum", "suffocatio matricis",
+                "lac", "mamille", "mamme", "ubera",
+                "trotula", "de passionibus mulierum", "secreta mulierum"
+            ],
+            "italian": [
+                "donna", "donne", "dona", "done", "femmina", "femmine", "vergine", "pulzella", "pulzelle",
+                "matrice", "mare", "utero", "natura",
+                "concepire", "ingravidare", "gravida", "pregna", "sterile", "generare", "seme",
+                "parto", "partorire", "partorisca", "creatura", "secondina",
+                "mestrui", "menstrui", "fiori", "flusso", "ritenzione de' mestrui", "soffocazione della matrice",
+                "latte", "mammelle", "zinne", "tette", "petto",
+                "trotula", "secreti delle donne"
+            ]
+        }
+    },
+    {
+        "subject": "the body's vessels: veins, kidneys, bladder and the flow of fluids",
+        "keywords": {
+            "latin": [
+                "vena", "vene", "venae", "venarum", "arteria", "arterie", "meatus", "canalis", "fistula",
+                "renes", "renum", "vesica", "vesice", "urina", "urine", "urinam", "fluxus urine",
+                "sanguis", "sanguinis", "humor", "humores", "humorum", "flegma", "colera", "melancolia",
+                "intestina", "stomachus", "epar", "splen", "cor", "pulmo", "cerebrum",
+                "spiritus", "calor naturalis", "anatomia", "corpus", "membra", "membrum"
+            ],
+            "italian": [
+                "vena", "vene", "arteria", "arterie", "canale", "canna", "condotto",
+                "reni", "rognoni", "vescica", "orina", "urina", "flusso d'orina",
+                "sangue", "umore", "umori", "humori", "flemma", "collera", "malinconia",
+                "budella", "intestini", "stomaco", "stomego", "fegato", "figado", "milza", "cuore", "core", "polmone", "cervello",
+                "spiriti", "calor naturale", "notomia", "anatomia", "corpo", "membra", "membro"
+            ]
+        }
+    },
+    {
+        "subject": "conducting water: a pipe, a channel, a cistern and the outflow",
+        "keywords": {
+            "latin": [
+                "aqua", "aque", "aquae", "aquam", "aquarum",
+                "fistula", "fistule", "canalis", "canales", "tubus", "conductus", "aqueductus", "rivus", "rivulus", "flumen",
+                "cisterna", "piscina", "lacus", "vas", "vasa", "labrum", "concha",
+                "fluit", "fluere", "effluit", "descendit", "currit", "manat", "distribuit",
+                "frigida", "calida", "tepida", "pura", "clara", "turbida"
+            ],
+            "italian": [
+                "acqua", "aqua", "acque", "aque",
+                "canna", "canne", "condotto", "condotti", "doccione", "tubo", "acquedotto", "rivo", "rio", "fiume", "fiumicello",
+                "cisterna", "piscina", "vasca", "lago", "vaso", "vasi", "conca",
+                "corre", "scorre", "esce", "discende", "cola", "spande",
+                "fredda", "calda", "tiepida", "pura", "chiara", "torbida"
+            ]
+        }
+    },
+    {
+        "subject": "the labels over the ten bathers: names of springs, ailments or virtues, one per pool",
+        "keywords": {
+            "latin": [
+                "primum", "secundum", "tertium", "quartum", "quintum", "sextum", "septimum", "octavum", "nonum", "decimum", "decem",
+                "nomen", "nomina", "titulus", "balneum sancti", "fons sancti",
+                "paralisis", "artetica", "podagra", "scabies", "lepra", "ydropisis", "febris", "sterilitas", "calculus", "dolor capitis", "melancolia", "oculi", "aures", "nervi"
+            ],
+            "italian": [
+                "primo", "secondo", "terzo", "quarto", "quinto", "sesto", "settimo", "ottavo", "nono", "decimo", "dieci",
+                "nome", "nomi", "titolo", "bagno di san", "fonte di san",
+                "paralisia", "gotta", "artetica", "rogna", "scabbia", "lebbra", "idropisia", "febre", "sterilità", "pietra", "dolore di capo", "malinconia", "occhi", "orecchie", "nervi"
+            ]
+        }
+    }
+]

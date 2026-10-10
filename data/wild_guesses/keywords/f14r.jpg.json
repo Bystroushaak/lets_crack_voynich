@@ -1,0 +1,104 @@
+[
+    {
+        "subject": "sweet flag (Acorus, calamus aromaticus): sword-like leaves and a ringed creeping root, for the stomach",
+        "keywords": {
+            "latin": [
+                "acorus", "acori", "calamus", "calamus aromaticus", "calami aromatici", "acorum",
+                "radix", "radicis", "radicem", "radix nodosa", "nodus", "nodi",
+                "aromaticus", "aromatica", "odor", "odorifera",
+                "stomachus", "stomachi", "digestio", "digestionem", "ventositas", "ventositatem", "inflatio",
+                "epar", "splen", "splenis", "urina", "menstrua",
+                "calida", "sicca", "secundo gradu"
+            ],
+            "italian": [
+                "acoro", "calamo", "calamo aromatico", "acoro vero",
+                "radice", "radici", "radise", "radice nodosa", "nodo", "nodi", "gruppi",
+                "aromatico", "aromatica", "odore", "odorifera",
+                "stomaco", "stomego", "digestione", "smaltire", "ventosità", "enfiagione",
+                "fegato", "figado", "milza", "orina", "mestrui",
+                "calda", "secca", "secondo grado"
+            ]
+        }
+    },
+    {
+        "subject": "galangal, ginger or zedoary: jointed spicy roots from overseas",
+        "keywords": {
+            "latin": [
+                "galanga", "galange", "galingal", "zinziber", "zinziberis", "gingiber", "zedoaria", "zeduaria", "zedoarie", "cyperus", "ciperus",
+                "species", "aromata", "pulvis", "pulverem", "condimentum",
+                "stomachus", "frigiditas", "cor", "confortat", "coitus", "venenum",
+                "india", "ultramarina", "mercator", "speciarius", "apothecarius"
+            ],
+            "italian": [
+                "galanga", "galenga", "zenzero", "zenzevero", "zenzovo", "gengiovo", "zettovario", "zedoaria", "cipero",
+                "spezie", "spezierie", "speziaria", "polvere", "polvre", "salsa",
+                "stomaco", "stomego", "freddezza", "cuore", "core", "conforta", "lussuria", "veleno",
+                "india", "oltramare", "mercatante", "speziale", "spicer"
+            ]
+        }
+    },
+    {
+        "subject": "iris or gladiolus: sword leaves, red flower, rhizome or corm",
+        "keywords": {
+            "latin": [
+                "iris", "ireos", "yreos", "iris illirica", "gladiolus", "gladioli", "spatula", "spatula fetida", "xiphion",
+                "radix", "bulbus", "bulbi", "lilium celeste", "lilium",
+                "tussis", "pectus", "sternutatio", "caput", "pulvis dentifricius", "odor",
+                "spina", "telum", "extrahit", "extrahere", "sagitta"
+            ],
+            "italian": [
+                "giglio", "giglio celeste", "giglio azzurro", "ireos", "iride", "spadola", "gladiolo", "coltellaccio", "spadaccina",
+                "radice", "radise", "bulbo", "cipolla", "gilio",
+                "tosse", "petto", "starnuto", "capo", "polvere da denti", "odore",
+                "spina", "ferro", "cava fuora", "tira fuori", "saetta", "freccia"
+            ]
+        }
+    },
+    {
+        "subject": "safflower (Carthamus, cnicus): red flower on a green head, a dye and a purge",
+        "keywords": {
+            "latin": [
+                "cnicus", "gnicus", "carthamus", "cartamus", "crocus hortensis", "crocus saracenicus", "croci hortensis",
+                "semen", "semen cartami", "purgat", "flegma", "flegmata", "solutivum",
+                "tinctura", "tingere", "color", "rubeus", "croceus", "cibus"
+            ],
+            "italian": [
+                "cartamo", "zaffrano saracinesco", "zafferano bastardo", "zafferanone", "zaffaran salvadego",
+                "seme", "seme di cartamo", "purga", "flemma", "solutivo",
+                "tintura", "tingere", "tenzer", "colore", "rosso", "zallo", "giallo", "cibo"
+            ]
+        }
+    },
+    {
+        "subject": "Solomon's seal (Polygonatum): jointed root with scars, for bruises and broken bones",
+        "keywords": {
+            "latin": [
+                "sigillum salomonis", "sigillum sancte marie", "polygonatum", "poligonatum", "geniculata",
+                "radix", "nodus", "nodi", "cicatrix", "sigillum", "signum",
+                "livor", "livores", "contusio", "percussio", "ossa fracta", "consolidat", "facies", "cutis"
+            ],
+            "italian": [
+                "sigillo di salomone", "sigillo de salamon", "poligonato", "ginocchiella",
+                "radice", "radise", "nodo", "nodi", "segno", "sigillo",
+                "livido", "lividi", "percossa", "botta", "ossa rotte", "salda", "faccia", "volto", "pelle"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: one red stem, long pointed leaves in two tiers, one red flower on a dark round head, a ringed root lying in a loop",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "rubeus", "rubeum", "unus", "altus",
+                "folium", "folia", "longa", "acuta", "angusta", "lanceolata", "in modum gladii",
+                "flos", "flos rubeus", "capitulum", "caput", "nigrum", "viride", "rotundum",
+                "radix", "radix nodosa", "anuli", "anulus", "circulus", "serpens", "iacens", "transversa"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "rosso", "uno", "alto",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "lunghe", "aguzze", "strette", "a modo di spada",
+                "fiore", "fiore rosso", "capo", "testa", "nero", "negro", "verde", "tondo",
+                "radice", "radise", "nodosa", "anelli", "anello", "cerchio", "serpe", "giacente", "a traverso"
+            ]
+        }
+    }
+]

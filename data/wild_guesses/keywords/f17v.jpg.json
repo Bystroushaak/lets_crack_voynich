@@ -1,0 +1,55 @@
+[
+    {
+        "subject": "white bryony (Bryonia, vitis alba): climbing vine with tendrils, red berries and a huge root, a violent purge",
+        "keywords": {
+            "latin": [
+                "brionia", "bryonia", "brionie", "brioniam", "vitis alba", "vitis silvestris", "cucurbita silvestris", "ampelos leuce", "mandragora falsa",
+                "radix", "radicis", "radicem", "radix magna", "radix grossa",
+                "capreolus", "capreoli", "volubilis", "scandit", "arbores",
+                "bacca", "bacce", "baccae", "racemus", "racemi", "uva", "uve", "rubee",
+                "purgat", "purgare", "solutivum", "flegma", "aqua citrina", "ydropisis", "hydropisis",
+                "epilepsia", "morbus caducus", "vertigo", "paralisis", "lepra", "macula", "maculas", "facies"
+            ],
+            "italian": [
+                "brionia", "vite bianca", "zucca selvatica", "zucca salvadega", "viticella", "mandragora falsa",
+                "radice", "radici", "radise", "radice grande", "radice grossa",
+                "viticcio", "viticci", "cavriuolo", "s'avvolge", "monta", "arbori",
+                "bacca", "bacche", "grappolo", "grappoli", "uva", "rosse",
+                "purga", "purgare", "solutivo", "flemma", "acqua citrina", "idropisia", "ritropico",
+                "mal caduco", "vertigine", "capogiro", "paralisia", "lebbra", "macchie", "faccia", "volto"
+            ]
+        }
+    },
+    {
+        "subject": "black bryony (Tamus) or sarsaparilla (Smilax): heart-shaped leaves, red berries, a tuber used for bruises and pains",
+        "keywords": {
+            "latin": [
+                "vitis nigra", "brionia nigra", "tamus", "sigillum beate marie", "smilax", "smilax aspera", "smilax lenis", "salsa parilla",
+                "livor", "livores", "contusio", "percussio", "dolor", "dolores", "iuncture", "artetica", "podagra",
+                "tuber", "radix", "bacce rubee", "folia cordis", "cor"
+            ],
+            "italian": [
+                "vite nera", "brionia nera", "tamaro", "sigillo de la madonna", "smilace", "stracciabraghe", "salsapariglia",
+                "livido", "lividi", "percossa", "botta", "dolore", "dolori", "doglie", "giunture", "gotta",
+                "tubero", "radice", "radise", "bacche rosse", "foglie a cuore", "cuore"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: upright stem with pointed leaves, a twining tendril overhead, clusters of red berries, a long hairy jointed root",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "folium", "folia", "acuta", "lata", "opposita",
+                "capreolus", "torta", "contorta", "voluta",
+                "bacca", "bacce", "racemus", "racemi", "grana", "rubeus", "rubee", "albe",
+                "radix", "longa", "pilosa", "pili", "nodus", "nodi", "geniculata"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "foglia", "foglie", "fogla", "fogle", "foia", "foie", "aguzze", "larghe", "contrapposte",
+                "viticcio", "torto", "attorto", "avvolto",
+                "bacca", "bacche", "grappolo", "grappoli", "grani", "rosso", "rosse", "bianche",
+                "radice", "radise", "lunga", "pelosa", "peli", "nodo", "nodi", "nodosa"
+            ]
+        }
+    }
+]

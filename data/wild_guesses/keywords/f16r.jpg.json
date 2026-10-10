@@ -1,0 +1,89 @@
+[
+    {
+        "subject": "hemp (Cannabis): hand-shaped leaves, fibre for cloth and rope, seed",
+        "keywords": {
+            "latin": [
+                "canabus", "cannabis", "canapus", "canabi", "cannabi", "canabum", "canapum",
+                "canabus domesticus", "canabus silvestris", "masculus", "femina",
+                "semen", "semen canabi", "canabucium", "cenapis",
+                "linum", "filum", "fila", "funis", "funes", "corda", "chorda", "tela", "pannus", "saccus",
+                "macerare", "maceratur", "aqua", "torrens", "palus", "stuppa", "stupa"
+            ],
+            "italian": [
+                "canapa", "canape", "canepa", "canevo", "cànevo", "canaba", "canapo",
+                "maschio", "femmina", "canapa salvatica",
+                "seme", "canapuccia", "canapuccio", "semenza de canevo",
+                "filo", "fili", "fune", "funi", "corda", "corde", "tela", "panno", "sacco", "sachi",
+                "macerare", "maserar", "acqua", "aqua", "fosso", "palude", "stoppa", "stopa"
+            ]
+        }
+    },
+    {
+        "subject": "hemp as medicine: seed and juice for ear pain, worms and wind",
+        "keywords": {
+            "latin": [
+                "succus", "succum", "succus foliorum", "auris", "aures", "aurium", "dolor aurium", "vermes aurium",
+                "vermes", "lumbrici", "ventositas", "ventositatem", "inflatio",
+                "sperma", "coitus", "extinguit", "desiccat",
+                "caput", "capitis", "dolor", "dolorem", "somnus", "ebrietas",
+                "calida", "sicca", "emplastrum", "combustio"
+            ],
+            "italian": [
+                "sugo", "suco", "succo", "sugo delle foglie", "orecchia", "orecchie", "orecchi", "recchia", "dolore d'orecchie", "vermi negli orecchi",
+                "vermi", "vermini", "bigati", "ventosità", "enfiagione",
+                "seme", "coito", "spegne", "dissecca",
+                "capo", "testa", "dolore", "doglia", "sonno", "ebbrezza", "imbriachezza",
+                "calda", "secca", "empiastro", "scottatura"
+            ]
+        }
+    },
+    {
+        "subject": "castor oil plant (Ricinus, cataputia maior): palmate leaves, spiny red fruits, oil that purges",
+        "keywords": {
+            "latin": [
+                "ricinus", "ricini", "cataputia", "cataputia maior", "kiki", "cici", "palma christi", "pentadactylon",
+                "grana", "granum", "semen", "oleum", "oleum ricini", "oleum de kiki",
+                "purgat", "solutivum", "vomitus", "flegma",
+                "lucerna", "lumen"
+            ],
+            "italian": [
+                "ricino", "ricini", "catapuzia", "catapuzia maggiore", "palma di cristo", "mirasole",
+                "grani", "granello", "seme", "olio", "oglio", "oio", "olio di ricino",
+                "purga", "solutivo", "vomito", "flemma",
+                "lucerna", "lume"
+            ]
+        }
+    },
+    {
+        "subject": "hops (Humulus, lupulus): cone-like flower clusters for beer and the liver",
+        "keywords": {
+            "latin": [
+                "lupulus", "lupuli", "humulus", "humlo", "volubilis",
+                "cervisia", "cerevisia", "cervisie", "potus",
+                "epar", "splen", "urina", "sanguis", "purgat", "colera"
+            ],
+            "italian": [
+                "luppolo", "lupolo", "lovertis", "luvertin",
+                "cervogia", "cervosa", "birra",
+                "fegato", "figado", "milza", "orina", "sangue", "purga", "collera"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: leaves of many narrow toothed fingers, a tall stem with red and white flower spikes, a thick forked hairy root",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "digitata", "in modum manus", "manus", "digiti", "serrata", "angusta", "acuta",
+                "caulis", "stipes", "altus", "longus",
+                "spica", "spice", "flores", "racemus", "rubeus", "albus", "semen", "grana",
+                "radix", "grossa", "bifurcata", "trifurcata", "pilosa", "pili"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "a modo di mano", "mano", "dita", "dentate", "strette", "aguzze",
+                "gambo", "fusto", "stelo", "alto", "lungo",
+                "spiga", "spighe", "fiori", "grappolo", "rosso", "bianco", "seme", "grani",
+                "radice", "radise", "grossa", "forcuta", "pelosa", "peli"
+            ]
+        }
+    }
+]

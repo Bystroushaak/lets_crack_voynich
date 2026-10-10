@@ -1,0 +1,114 @@
+[
+    {
+        "subject": "lungwort (Pulmonaria): flowers red and blue on one plant, for the lungs and cough",
+        "keywords": {
+            "latin": [
+                "pulmonaria", "pulmonarie", "pulmonariam", "herba pulmonaria",
+                "pulmo", "pulmonis", "pulmonem", "pulmones",
+                "pectus", "pectoris", "tussis", "tussim",
+                "anelitus", "hanelitus", "asma", "asthma", "spiritus",
+                "sputum", "sputum sanguinis", "ptisis", "tisis",
+                "vulnus pulmonis", "ulcera pulmonis",
+                "flos rubeus", "flos ceruleus", "color mutatur"
+            ],
+            "italian": [
+                "polmonaria", "pulmonaria", "erba polmonaria",
+                "polmone", "polmoni", "pulmone", "pulmoni",
+                "petto", "tosse",
+                "fiato", "lena", "asma", "affanno",
+                "sputo", "sputo di sangue", "tisico", "tisichezza",
+                "piaga del polmone",
+                "fiore rosso", "fiore azzurro", "fior biavo", "muta colore"
+            ]
+        }
+    },
+    {
+        "subject": "comfrey (Symphytum, consolida maior): joins broken bones and closes wounds",
+        "keywords": {
+            "latin": [
+                "consolida", "consolida maior", "consolide", "consolidam", "symphytum", "simphitum", "confirma",
+                "os", "ossa", "ossium", "fractura", "fracturam", "ossa fracta",
+                "consolidat", "coniungit", "solidat",
+                "vulnus", "vulnera", "plaga", "plage", "ruptura", "crepatura",
+                "radix", "radicem", "mucillago", "viscosa",
+                "emplastrum", "cataplasma"
+            ],
+            "italian": [
+                "consolida", "consolida maggiore", "consolida mazor", "simfito", "orecchia d'asino",
+                "osso", "ossa", "rottura", "ossa rotte",
+                "salda", "saldare", "congiunge",
+                "ferita", "ferite", "piaga", "piaghe", "crepatura",
+                "radice", "radise", "viscosa", "tenace",
+                "empiastro", "impiastro"
+            ]
+        }
+    },
+    {
+        "subject": "clove pink (carnation, Dianthus): scented red flowers that comfort the heart",
+        "keywords": {
+            "latin": [
+                "gariofilata", "gariofilus", "flos gariofili", "betonica altilis", "cariophyllus", "vetonica",
+                "odor", "odoratus", "odorifera",
+                "cor", "cordis", "cardiaca", "confortat", "confortare",
+                "sincopis", "sincopim", "virtus", "spiritus",
+                "venenum", "pestilentia", "vinum", "acetum"
+            ],
+            "italian": [
+                "garofano", "garofani", "garofolo", "garofoli", "garoffolo", "viola garofanata", "garofolin",
+                "odore", "odorifero", "odorifera",
+                "cuore", "core", "cordiale", "conforta", "confortare",
+                "sincope", "svenimento", "spiriti",
+                "veleno", "pestilenza", "peste", "vino", "aceto"
+            ]
+        }
+    },
+    {
+        "subject": "borage or bugloss: rough leaves, buds red then blue, against melancholy",
+        "keywords": {
+            "latin": [
+                "borago", "borrago", "boraginis", "buglossa", "buglosa", "lingua bovis", "echium",
+                "melancolia", "melancoliam", "tristitia", "letitia", "gaudium",
+                "cor", "cordis", "confortat", "sanguis", "generat",
+                "vinum", "in vino"
+            ],
+            "italian": [
+                "borragine", "borana", "boragine", "buglossa", "lingua di bue", "lengua de bo",
+                "malinconia", "tristezza", "allegrezza", "letizia",
+                "cuore", "core", "conforta", "sangue", "genera",
+                "vino", "vin"
+            ]
+        }
+    },
+    {
+        "subject": "soapwort (Saponaria): pink tubular flowers, the plant that washes",
+        "keywords": {
+            "latin": [
+                "saponaria", "herba fullonum", "struthion", "radicula",
+                "sapo", "saponis", "lavare", "lavat", "lavatio", "lana", "pannus", "spuma",
+                "scabies", "pruritus", "lepra", "cutis"
+            ],
+            "italian": [
+                "saponaria", "erba saponaria", "erba da lavare", "erba dei folloni",
+                "sapone", "savon", "lavare", "lava", "lavatura", "lana", "panno", "schiuma",
+                "rogna", "scabbia", "prurito", "pizzicore", "lebbra", "pelle"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: upright stem with paired oval toothed leaves, tubular flowers blue below and red above, spreading root",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "rectus", "ramus", "rami",
+                "folium", "folia", "rotunda", "oblonga", "serrata", "dentata", "opposita",
+                "flos", "flores", "fistulosus", "calix", "ceruleus", "rubeus", "duorum colorum",
+                "radix", "radices", "sparsa", "fulva", "crocea"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "diritto", "ramo", "rami",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "tonda", "lunghetta", "dentata", "intagliata",
+                "fiore", "fiori", "a modo di cannella", "calice", "azzurro", "biavo", "rosso", "di due colori",
+                "radice", "radici", "radise", "sparse", "gialla", "zalla"
+            ]
+        }
+    }
+]

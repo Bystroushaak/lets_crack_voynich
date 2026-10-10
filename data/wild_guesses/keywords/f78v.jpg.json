@@ -1,0 +1,80 @@
+[
+    {
+        "subject": "a bath house: a long pool on an arched building, water led in by a pipe, many women bathing together",
+        "keywords": {
+            "latin": [
+                "balneum", "balnei", "balneo", "balnea", "balneorum", "balneis", "balneum publicum", "domus balnei", "stufa", "stupha", "sudatorium", "vaporarium",
+                "piscina", "piscine", "lacus", "vasca", "concha", "labrum", "solium",
+                "fornix", "fornices", "arcus", "arcuum", "fenestra", "fenestre", "fenestras", "testudo", "volta", "camera",
+                "aqua", "aque", "aquam", "aqua calida", "aqua tepida", "fons", "fontes", "fistula", "canalis", "aqueductus", "conductus",
+                "mulieres", "mulierum", "femine", "simul", "omnes",
+                "intrare", "intrent", "sedere", "sedeant", "lavare", "lavent", "hora", "horas", "mane", "ieiune", "per dies"
+            ],
+            "italian": [
+                "bagno", "bagni", "casa del bagno", "stufa", "stufe", "sudatoio",
+                "piscina", "vasca", "lago", "conca", "pila",
+                "volta", "volte", "arco", "archi", "finestra", "finestre", "fenestra", "camera", "loggia",
+                "acqua", "aqua", "acqua calda", "aqua calda", "acqua tiepida", "fonte", "fonti", "canna", "condotto", "doccione", "acquedotto",
+                "donne", "done", "femmine", "insieme", "tutte",
+                "entrare", "entrino", "sedere", "seggano", "lavare", "lavino", "ora", "ore", "la mattina", "a digiuno", "per giorni"
+            ]
+        }
+    },
+    {
+        "subject": "the virtues of the bath water: which illnesses it cures and how long to stay",
+        "keywords": {
+            "latin": [
+                "valet", "valet contra", "prodest", "sanat", "curat", "confortat", "mundificat", "resolvit", "aperit", "calefacit", "desiccat",
+                "paralisis", "artetica", "podagra", "sciatica", "nervi", "spasmus", "tremor",
+                "scabies", "lepra", "prurigo", "impetigo", "cutis",
+                "ydropisis", "hydropisis", "opilatio", "epar", "splen", "stomachus", "renes", "vesica", "lapis", "calculus",
+                "sterilitas", "matrix", "menstrua", "frigiditas",
+                "caput", "dolor capitis", "oculi", "aures", "catarrus", "reuma",
+                "sulfur", "alumen", "nitrum", "sal", "ferrum", "aes"
+            ],
+            "italian": [
+                "vale", "vale contra", "giova", "sana", "cura", "conforta", "mondifica", "risolve", "apre", "riscalda", "dissecca",
+                "paralisia", "gotta", "artetica", "sciatica", "nervi", "spasimo", "tremore",
+                "rogna", "scabbia", "lebbra", "pizzicore", "volatica", "pelle",
+                "idropisia", "ritropico", "oppilazione", "fegato", "figado", "milza", "stomaco", "stomego", "reni", "vescica", "pietra", "preda",
+                "sterilità", "matrice", "mestrui", "freddezza",
+                "capo", "dolore di capo", "occhi", "ochi", "orecchie", "catarro", "reuma",
+                "zolfo", "solfo", "allume", "nitro", "sale", "ferro", "rame"
+            ]
+        }
+    },
+    {
+        "subject": "women's cures in the bath: womb, conception and the monthly flow",
+        "keywords": {
+            "latin": [
+                "mulier", "mulieris", "mulieres", "mulierum", "mulieribus", "virgo", "virgines", "vidua",
+                "matrix", "matricis", "matricem", "uterus", "vulva",
+                "conceptio", "concipere", "concipiat", "impregnari", "sterilis", "generatio", "fetus", "partus", "secundina",
+                "menstrua", "menstruorum", "provocat menstrua", "fluxus", "retentio",
+                "suffocatio matricis", "precipitatio matricis", "frigiditas matricis"
+            ],
+            "italian": [
+                "donna", "donne", "dona", "done", "vergine", "pulzella", "vedova",
+                "matrice", "mare", "utero", "natura",
+                "concepire", "ingravidare", "ingravidi", "sterile", "generare", "creatura", "parto", "secondina",
+                "mestrui", "menstrui", "fiori", "provoca i mestrui", "flusso", "ritenzione",
+                "soffocazione della matrice", "caduta della matrice", "freddezza della matrice"
+            ]
+        }
+    },
+    {
+        "subject": "what the picture shows: a wavy stream running down the page into a green pool, nine women sitting in it, a building with blue arched windows underneath",
+        "keywords": {
+            "latin": [
+                "rivus", "rivulus", "flumen", "fluvius", "aqua currens", "descendit", "fluit", "tortuosus", "undosus",
+                "mulieres", "novem", "nude", "sedentes", "capilli", "corona",
+                "viridis", "ceruleus", "edificium", "domus", "murus", "fornices", "fenestre", "arcus", "turris", "porta"
+            ],
+            "italian": [
+                "rivo", "rio", "ruscello", "fiume", "acqua corrente", "discende", "scorre", "torto", "ondoso",
+                "donne", "nove", "nude", "a sedere", "capelli", "corona", "ghirlanda",
+                "verde", "azzurro", "biavo", "edificio", "casa", "muro", "volte", "finestre", "archi", "torre", "porta"
+            ]
+        }
+    }
+]

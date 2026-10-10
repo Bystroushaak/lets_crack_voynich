@@ -1,0 +1,97 @@
+[
+    {
+        "subject": "bathing cures: sitting baths, pouring water on the body, the douche from a pipe",
+        "keywords": {
+            "latin": [
+                "balneum", "balnei", "balneo", "balnea", "balneorum", "insessio", "insessus", "semicupium", "solium", "tina", "tinam",
+                "embrocatio", "embrocha", "irrigatio", "infusio", "perfusio", "aspersio", "stillicidium", "ducia", "doccia",
+                "aqua", "aque", "aquam", "aqua calida", "aqua frigida", "aqua tepida", "fons", "fontes",
+                "caput", "capitis", "super caput", "dorsum", "renes", "pectus", "venter", "ventrem", "membra",
+                "sedere", "sedeat", "stare", "stet", "infundere", "infundatur", "proicere", "cadere",
+                "hora", "horas", "mane", "ieiunus", "ieiuno stomacho", "dies", "diebus", "novem diebus",
+                "paralisis", "dolor capitis", "catarrus", "reuma", "sterilitas", "nervi", "frigiditas"
+            ],
+            "italian": [
+                "bagno", "bagni", "bagnatura", "semicupio", "tina", "tinozza", "mastello", "conca",
+                "doccia", "docce", "docciatura", "doccione", "stillicidio", "infondere", "versare", "spruzzo", "pioggia",
+                "acqua", "aqua", "acqua calda", "aqua calda", "acqua fredda", "acqua tiepida", "fonte", "fonti",
+                "capo", "testa", "sopra il capo", "schiena", "reni", "petto", "ventre", "corpo", "membra",
+                "sedere", "segga", "stare", "stia", "versi", "cade", "caschi",
+                "ora", "ore", "la mattina", "a digiuno", "dì", "giorni", "nove giorni",
+                "paralisia", "dolore di capo", "doglia de testa", "catarro", "reuma", "sterilità", "nervi", "freddezza"
+            ]
+        }
+    },
+    {
+        "subject": "distillation: pipes, a coiled cooling tube, waters drawn off drop by drop",
+        "keywords": {
+            "latin": [
+                "distillatio", "distillare", "distillatur", "destillare", "stillare", "stillat", "gutta", "gutte", "guttatim",
+                "alembicus", "alambicus", "lambicus", "cucurbita", "vas", "vasa", "recipiens", "serpentina", "canalis", "fistula", "rostrum",
+                "aqua ardens", "aqua vite", "aqua vitae", "quinta essentia", "aqua rosacea", "aqua stillata",
+                "ignis", "ignem", "calor", "vapor", "fumus", "frigidum", "refrigerium",
+                "sublimatio", "separatio", "rectificatio", "elixir", "alchimia", "opus"
+            ],
+            "italian": [
+                "stillare", "stilla", "lambiccare", "lambicco", "lambiccata", "goccia", "gocce", "gocciola", "a goccia a goccia",
+                "limbicco", "boccia", "zucca", "vaso", "vasi", "recipiente", "serpentina", "canna", "becco",
+                "acqua ardente", "acqua di vita", "acquavite", "aqua vita", "quinta essenza", "acqua rosa", "acqua stillata",
+                "fuoco", "fogo", "caldo", "vapore", "fumo", "fredda", "rinfrescare",
+                "sublimare", "separare", "rettificare", "elisir", "alchimia", "opera"
+            ]
+        }
+    },
+    {
+        "subject": "the body as vessels: intestines, womb and the passage of fluids",
+        "keywords": {
+            "latin": [
+                "intestina", "intestinum", "intestinorum", "viscera", "stomachus", "colon", "anus",
+                "matrix", "matricis", "uterus", "vulva", "conceptio", "semen", "sperma", "menstrua", "fluxus",
+                "mulier", "mulieres", "mulierum", "virgo",
+                "vena", "vene", "renes", "vesica", "urina", "sanguis", "humor", "humores",
+                "nutrimentum", "digestio", "expulsio", "retentio"
+            ],
+            "italian": [
+                "budella", "budello", "intestini", "interiora", "stomaco", "stomego", "colon", "culo",
+                "matrice", "mare", "utero", "natura", "concepire", "seme", "mestrui", "flusso",
+                "donna", "donne", "dona", "done", "vergine",
+                "vena", "vene", "reni", "rognoni", "vescica", "orina", "sangue", "umore", "umori",
+                "nutrimento", "digestione", "smaltire", "espulsione", "ritenzione"
+            ]
+        }
+    },
+    {
+        "subject": "waters from above: rain, clouds and springs feeding the pools",
+        "keywords": {
+            "latin": [
+                "pluvia", "pluvie", "pluviam", "nubes", "nubium", "ros", "roris", "nix", "grando",
+                "celum", "celi", "aer", "aeris", "elementa", "elementum", "aqua", "terra", "ignis",
+                "fons", "fontis", "fontes", "scaturigo", "flumen", "fluvius", "mare", "maris",
+                "descendit", "ascendit", "fluit", "cadit", "vapores"
+            ],
+            "italian": [
+                "pioggia", "piova", "nuvola", "nuvole", "nube", "nugolo", "rugiada", "neve", "grandine", "tempesta",
+                "cielo", "ciel", "aere", "aria", "elementi", "elemento", "acqua", "terra", "fuoco",
+                "fonte", "fontana", "sorgente", "fiume", "mare",
+                "discende", "sale", "scorre", "cade", "vapori"
+            ]
+        }
+    },
+    {
+        "subject": "what the picture shows: women standing in tubs and cups holding pipes, a branching pipe on top, a coiled tube pouring water, a woman in a basket",
+        "keywords": {
+            "latin": [
+                "mulier", "mulieres", "nuda", "nude", "corona", "coronata", "tenet", "manu", "manibus",
+                "fistula", "fistule", "tubus", "canalis", "ramus", "rami", "tortuosus", "spiralis", "circumvolutus",
+                "vas", "vasa", "calix", "cuppa", "scyphus", "tina", "cophinus", "corbis", "sporta",
+                "aqua", "gutte", "nubes", "viridis", "ceruleus"
+            ],
+            "italian": [
+                "donna", "donne", "dona", "done", "nuda", "nude", "corona", "coronata", "tiene", "mano", "mani",
+                "canna", "canne", "tubo", "condotto", "ramo", "rami", "torto", "avvolto", "a chiocciola",
+                "vaso", "vasi", "calice", "coppa", "bicchiere", "tina", "cesta", "cesto", "corba", "paniere",
+                "acqua", "gocce", "nuvola", "verde", "azzurro", "biavo"
+            ]
+        }
+    }
+]

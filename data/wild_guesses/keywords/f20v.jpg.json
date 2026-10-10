@@ -1,0 +1,55 @@
+[
+    {
+        "subject": "squill or hyacinth (Scilla, Hyacinthus): grass-like leaves, blue flowers, a bulb used in vinegar and honey",
+        "keywords": {
+            "latin": [
+                "squilla", "scilla", "squille", "squillam", "cepa muris", "cepa marina", "hyacinthus", "iacinthus", "iacinctus", "bulbus vomitorius",
+                "bulbus", "bulbi", "bulbum", "cepa", "cepe",
+                "acetum squilliticum", "acetum scilliticum", "oximel", "oximel squilliticum", "mel", "melle",
+                "tussis", "pectus", "asma", "anelitus", "hydropisis", "ydropisis", "urina", "provocat urinam",
+                "vomitus", "flegma", "flegmata", "incidit", "subtiliat"
+            ],
+            "italian": [
+                "squilla", "scilla", "cipolla squilla", "cipolla marina", "giacinto", "iacinto", "lampascione", "lampagione", "cipollaccio",
+                "bulbo", "bulbi", "cipolla", "cipolle", "zevola",
+                "aceto squillitico", "ossimele", "ossimele squillitico", "mele", "miele",
+                "tosse", "petto", "asma", "affanno", "idropisia", "ritropico", "orina", "provoca l'orina",
+                "vomito", "flemma", "flegma", "taglia", "assottiglia"
+            ]
+        }
+    },
+    {
+        "subject": "love-in-a-mist or cornflower: blue flowers held in a fringe of spiky bracts",
+        "keywords": {
+            "latin": [
+                "nigella", "gith", "melanthium", "semen nigelle",
+                "cyanus", "cianus", "baptisecula",
+                "involucrum", "fimbriae", "spine", "aculei", "capillamenta",
+                "oculi", "catarrus", "vermes", "urina", "menstrua"
+            ],
+            "italian": [
+                "nigella", "gitto", "damigella", "seme de nigella",
+                "fiordaliso", "fioraliso", "ciano", "battisegola",
+                "frangia", "frange", "spine", "punte", "capelli",
+                "occhi", "ochi", "catarro", "vermi", "bigati", "orina", "mestrui"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: branching green stem, long grass-like leaves in bundles, many blue flowers in spiky cups, one nodding, a bulb-like root",
+        "keywords": {
+            "latin": [
+                "caulis", "stipes", "rami", "ramosus",
+                "folium", "folia", "longa", "angusta", "graminea", "in modum graminis", "fasciculus", "fasciculi",
+                "flos", "flores", "multi", "ceruleus", "ceruleum", "nigrum", "calix", "calices", "pendens", "inclinatus",
+                "radix", "bulbus", "tunica", "tunice"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "rami", "ramoso",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "lunghe", "strette", "a modo d'erba", "a modo di gramigna", "mazzo", "mazzetti",
+                "fiore", "fiori", "molti", "azzurro", "biavo", "nero", "negro", "calice", "calici", "pendente", "chinato",
+                "radice", "radise", "bulbo", "cipolla", "scorza", "scorze"
+            ]
+        }
+    }
+]

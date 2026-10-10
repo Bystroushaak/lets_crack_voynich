@@ -1,0 +1,152 @@
+[
+    {
+        "subject": "a fern and the virtues of its root",
+        "keywords": {
+            "latin": [
+                "filix", "filicis", "filicem", "filices",
+                "filix mas", "filix femina",
+                "polipodium", "polypodium", "polipodii",
+                "pteris", "osmunda",
+                "herba", "herbe", "herbam",
+                "radix", "radicis", "radicem", "radices",
+                "folium", "folia",
+                "virtus", "virtutem",
+                "natura", "calida", "sicca", "gradu"
+            ],
+            "italian": [
+                "felce", "felci", "felze", "felese",
+                "felce maschio", "felce femmina",
+                "polipodio", "polipodi",
+                "erba", "erbe", "herba", "herbe",
+                "radice", "radici", "radise", "raise", "radixe",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie",
+                "virtù", "vertù", "vertude",
+                "calda", "secca", "grado"
+            ]
+        }
+    },
+    {
+        "subject": "beet or chard with red-veined leaves",
+        "keywords": {
+            "latin": [
+                "beta", "betae", "bete", "betam",
+                "beta rubea", "beta alba", "beta nigra",
+                "acelga", "sicla",
+                "blitum", "bliti", "blitus",
+                "olus", "oleris", "olera",
+                "succus", "succum", "succi",
+                "coquere", "cocta", "decoctio"
+            ],
+            "italian": [
+                "bieta", "biete", "bietola", "bietole",
+                "beta", "bete", "bleda", "blede", "zeta", "zete",
+                "bieta rossa", "bieta bianca",
+                "blito", "biedone",
+                "erbaggio", "erbaggi", "ortaggio", "olera",
+                "sugo", "suco", "succo",
+                "cuocere", "cotta", "decotto"
+            ]
+        }
+    },
+    {
+        "subject": "amaranth (red-leaved blite) to stop bleeding and women's flux",
+        "keywords": {
+            "latin": [
+                "amarantus", "amaranthus", "amaranti",
+                "blitum", "bliti",
+                "sanguis", "sanguinis", "sanguinem",
+                "fluxus", "fluxum", "fluxus sanguinis",
+                "menstrua", "menstruorum", "menstruum",
+                "mulier", "mulieris", "mulieres", "mulierum",
+                "matrix", "matricis", "matricem",
+                "restringit", "restringere", "stringit", "constringit",
+                "stiptica", "stipticus"
+            ],
+            "italian": [
+                "amaranto", "amaranti", "blito",
+                "sangue",
+                "flusso", "flusso di sangue",
+                "mestrui", "menstrui", "fiori",
+                "donna", "donne", "dona", "done",
+                "matrice", "mare",
+                "ristrigne", "restringe", "strigne", "stringe",
+                "stitica", "stitico"
+            ]
+        }
+    },
+    {
+        "subject": "hellebore root as a strong purge",
+        "keywords": {
+            "latin": [
+                "elleborus", "helleborus", "ellebori", "elleborum",
+                "elleborus niger", "elleborus albus",
+                "veratrum",
+                "purgat", "purgare", "purgatio", "purgationem",
+                "vomitus", "vomitum", "vomere",
+                "melancolia", "melancoliam", "colera", "coleram", "flegma", "flegmata",
+                "humor", "humores", "humorum",
+                "venenum", "periculosa", "cautela", "dosis"
+            ],
+            "italian": [
+                "elleboro", "elleboro nero", "elleboro bianco",
+                "veratro",
+                "purga", "purgare", "purgazione",
+                "vomito", "vomitare",
+                "malinconia", "melanconia", "collera", "flemma", "flegma",
+                "umore", "umori", "humori",
+                "veleno", "veneno", "velen",
+                "pericolo", "pericolosa", "dose"
+            ]
+        }
+    },
+    {
+        "subject": "remedy against worms of the belly",
+        "keywords": {
+            "latin": [
+                "vermis", "vermes", "vermium", "lumbrici", "lumbricos",
+                "venter", "ventris", "ventrem",
+                "intestina", "intestinorum",
+                "puer", "pueri", "pueris", "infans",
+                "occidit", "interficit", "expellit", "educit",
+                "pulvis", "pulverem",
+                "mel", "melle",
+                "potio", "potionem", "bibat"
+            ],
+            "italian": [
+                "verme", "vermi", "vermini", "lombrici", "bigati",
+                "ventre", "ventro", "corpo",
+                "budella", "intestini",
+                "fanciullo", "fanciulli", "putto", "putti", "puto", "puti",
+                "uccide", "amazza", "caccia",
+                "polvere", "polvre",
+                "mele", "miele",
+                "beveraggio", "bevanda", "beva"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: a crown of wavy leaves striped red and green, two broad leaves, a bundle of roots",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "foliis", "foliorum",
+                "latum", "lata", "lati",
+                "crispum", "crispa", "undulata",
+                "rubeus", "rubea", "rubeum", "rubeis",
+                "viridis", "viride", "viridia",
+                "venae", "vene", "venis",
+                "caulis", "caulem", "stipes",
+                "radices", "radicibus", "multe radices", "capillamenta"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie",
+                "larga", "larghe", "lata",
+                "crespa", "crespe", "increspata",
+                "rosso", "rossa", "rosse", "vermiglio", "vermiglia",
+                "verde", "verdi",
+                "vene", "venuzze",
+                "gambo", "fusto", "stelo",
+                "radici", "radise", "molte radici", "barbe", "barbette"
+            ]
+        }
+    }
+]

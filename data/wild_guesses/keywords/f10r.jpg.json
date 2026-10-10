@@ -1,0 +1,85 @@
+[
+    {
+        "subject": "love-in-a-mist (Nigella): blue flower in a net of threads, black seeds for colds and worms",
+        "keywords": {
+            "latin": [
+                "nigella", "nigelle", "gith", "git", "melanthium", "melantium", "nigella romana", "semen nigelle",
+                "semen", "seminis", "semina", "nigrum", "capsula", "capitulum",
+                "catarrus", "catarrum", "reuma", "reuma capitis", "coriza", "nares", "sternutatio",
+                "vermes", "lumbrici", "ventositas", "urina", "menstrua", "lac",
+                "acetum", "frixum", "tritum", "calida", "sicca"
+            ],
+            "italian": [
+                "nigella", "nigelle", "gitto", "melanzio", "nigella romana", "seme de nigella", "anigella", "damigella",
+                "seme", "semenza", "nero", "negro", "capo", "palla",
+                "catarro", "reuma", "scesa", "naso", "starnuto", "sternutare",
+                "vermi", "vermini", "bigati", "ventosità", "orina", "mestrui", "latte",
+                "aceto", "abbrustolato", "pesto", "calda", "secca"
+            ]
+        }
+    },
+    {
+        "subject": "cornflower (Centaurea cyanus): blue flower for the eyes",
+        "keywords": {
+            "latin": [
+                "cyanus", "cianus", "cyani", "baptisecula", "blaptisecula", "flos frumenti", "centaurea minor",
+                "oculi", "oculorum", "aqua", "aqua stillata", "caligo", "rubor", "ceruleus", "ceruleum"
+            ],
+            "italian": [
+                "fiordaliso", "fioraliso", "ciano", "battisegola", "fior di grano", "biavetta",
+                "occhi", "ochi", "acqua", "aqua stillata", "rossore", "azzurro", "biavo"
+            ]
+        }
+    },
+    {
+        "subject": "orchid (satyrion) with two egg-shaped tubers: to stir lust and help conception",
+        "keywords": {
+            "latin": [
+                "satirion", "satyrion", "satirium", "testiculus", "testiculi", "testiculus vulpis", "testiculus canis", "orchis", "serapias",
+                "bulbus", "bulbi", "duo bulbi", "radix duplex", "plenus", "vacuus", "marcidus",
+                "coitus", "coitum", "libido", "venus", "luxuria", "luxuriam", "provocat",
+                "conceptio", "concipere", "generatio", "masculus", "femina", "sperma",
+                "lac", "vinum"
+            ],
+            "italian": [
+                "satirione", "satirion", "testicolo", "testicoli", "testicolo di volpe", "coglione di cane", "coioni de can", "orchide",
+                "bulbo", "bulbi", "due bulbi", "radice doppia", "pieno", "vuoto", "vizzo",
+                "coito", "lussuria", "venere", "provoca", "usar con donna",
+                "concepire", "ingravidare", "generare", "maschio", "femmina", "seme",
+                "latte", "vino", "vin"
+            ]
+        }
+    },
+    {
+        "subject": "peony (Paeonia): tuberous roots and red seeds against the falling sickness",
+        "keywords": {
+            "latin": [
+                "peonia", "paeonia", "pionia", "peonie", "glicisides", "peonia masculus", "peonia femina",
+                "radix", "radices", "grana", "grana peonie", "semen rubeum", "semen nigrum",
+                "epilepsia", "epilensia", "morbus caducus", "caduca", "pueri", "collo suspensa", "suspendere",
+                "incubus", "fantasma", "menstrua", "secundina"
+            ],
+            "italian": [
+                "peonia", "peonie", "pionia", "pivonia", "rosa di monte", "peonia maschio", "peonia femmina",
+                "radice", "radici", "radise", "grani", "grani di peonia", "seme rosso", "seme nero",
+                "epilessia", "mal caduco", "mal de la luna", "male maestro", "fanciulli", "putti", "al collo", "appiccare",
+                "incubo", "fantasma", "mestrui", "secondina"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: toothed leaves green and withering brown, one blue fringed flower with a hanging head, two red tubers on the root",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "serrata", "dentata", "viridis", "arida", "sicca", "citrina",
+                "stipes", "caulis", "unus flos", "flos", "ceruleus", "fimbriata", "capilli", "pendens", "capitulum",
+                "radix", "bulbus", "nux", "nuces", "rubeus", "rubea", "duo", "oblonga", "ovum", "ova"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "dentate", "verde", "secca", "seche", "gialla", "zalla",
+                "gambo", "fusto", "stelo", "un fiore", "fiore", "azzurro", "biavo", "frangiato", "capelli", "pendente", "capo",
+                "radice", "radise", "bulbo", "noce", "noci", "rosso", "rossa", "due", "lunghetta", "ovo", "ovi", "uovo"
+            ]
+        }
+    }
+]

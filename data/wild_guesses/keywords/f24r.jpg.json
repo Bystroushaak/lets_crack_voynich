@@ -1,0 +1,70 @@
+[
+    {
+        "subject": "chamomile (Chamomilla, Anthemis): white daisy flowers for baths, fever and pains",
+        "keywords": {
+            "latin": [
+                "camomilla", "camomille", "camomillam", "chamomilla", "anthemis", "antemis", "chamaemelum", "camemelum", "leucanthemum",
+                "flos", "flores", "florum", "oleum camomille", "oleum camomillinum",
+                "balneum", "balnea", "fomentum", "fomentatio", "embrocatio", "clistere",
+                "febris", "febrem", "dolor", "dolorem", "mitigat", "lenit", "resolvit",
+                "matrix", "menstrua", "colica", "lapis", "renes", "caput", "dolor capitis"
+            ],
+            "italian": [
+                "camomilla", "camamilla", "camomila", "capomilla", "camamila", "antemide",
+                "fiore", "fiori", "olio di camomilla", "olio camomillino", "oio de camomila",
+                "bagno", "bagni", "fomento", "fomentare", "stufa", "cristero", "serviziale",
+                "febre", "febbre", "dolore", "doglia", "mitiga", "lenisce", "risolve",
+                "matrice", "mestrui", "colica", "pietra", "preda", "reni", "capo", "dolore di capo"
+            ]
+        }
+    },
+    {
+        "subject": "feverfew (Matricaria, Parthenium): the mother's herb for the womb and fever",
+        "keywords": {
+            "latin": [
+                "matricaria", "matricarie", "matricariam", "parthenium", "partenium", "amarella", "artemisia tenuifolia",
+                "matrix", "matricis", "matricem", "mulier", "mulieres", "mulierum",
+                "menstrua", "menstrua provocat", "partus", "secundina", "suffocatio matricis",
+                "febris", "vertigo", "melancolia", "amara"
+            ],
+            "italian": [
+                "matricaria", "amarella", "erba madre", "erba matrice", "partenio", "marga",
+                "matrice", "mare", "donna", "donne", "dona", "done",
+                "mestrui", "provoca i mestrui", "parto", "secondina", "soffocazione della matrice",
+                "febre", "febbre", "vertigine", "malinconia", "amara"
+            ]
+        }
+    },
+    {
+        "subject": "daisy (Bellis, consolida minor): white flowers that heal wounds and bruises",
+        "keywords": {
+            "latin": [
+                "bellis", "bellidis", "consolida minor", "consolida media", "primula veris", "herba margarita", "margarita", "symphytum minus",
+                "vulnus", "vulnera", "plaga", "plage", "livor", "contusio", "ruptura", "crepatura",
+                "consolidat", "sanat", "pectus", "pulmo"
+            ],
+            "italian": [
+                "margherita", "margarita", "margheritina", "pratolina", "fiore di prato", "consolida minore", "bellide",
+                "ferita", "ferite", "piaga", "piaghe", "livido", "botta", "rottura", "crepatura",
+                "salda", "sana", "petto", "polmone"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: two twisted stems, many small lobed leaves, a leaf-like cup under each white rayed flower, many long roots",
+        "keywords": {
+            "latin": [
+                "caulis", "caules", "duo", "torti", "contorti", "implicati",
+                "folium", "folia", "parva", "incisa", "crispa", "rotunda",
+                "flos", "flores", "albus", "alba", "radii", "folia floris", "medium", "citrinum", "croceum",
+                "radix", "radices", "multe", "longe", "capillamenta"
+            ],
+            "italian": [
+                "gambo", "gambi", "fusto", "due", "torti", "attorti", "avvolti",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "picciole", "intagliate", "crespe", "tonde",
+                "fiore", "fiori", "bianco", "biancho", "raggi", "mezzo", "giallo", "zallo",
+                "radice", "radici", "radise", "molte", "lunghe", "barbe"
+            ]
+        }
+    }
+]

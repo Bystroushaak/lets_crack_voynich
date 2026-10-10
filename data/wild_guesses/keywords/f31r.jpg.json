@@ -1,0 +1,78 @@
+[
+    {
+        "subject": "elecampane (Inula, enula campana): large leaves, yellow flower heads, a big root for the chest and stomach",
+        "keywords": {
+            "latin": [
+                "enula", "enula campana", "inula", "helenium", "elenium", "enule", "enulam", "ellenium",
+                "radix", "radicis", "radicem", "radix grossa", "radix condita", "conditum", "melle condita",
+                "pectus", "pectoris", "tussis", "tussim", "asma", "anelitus", "pulmo",
+                "stomachus", "stomachi", "digestio", "confortat",
+                "vinum", "vinum enulatum", "mel", "melle",
+                "urina", "menstrua", "vermes", "scabies", "dentes",
+                "calida", "sicca", "secundo gradu"
+            ],
+            "italian": [
+                "enula", "enula campana", "ella", "elenio", "lella", "erba della",
+                "radice", "radici", "radise", "radice grossa", "radice confetta", "confetto", "condita col mele",
+                "petto", "tosse", "asma", "affanno", "polmone",
+                "stomaco", "stomego", "digestione", "conforta",
+                "vino", "vin", "vino enulato", "mele", "miele",
+                "orina", "mestrui", "vermi", "bigati", "rogna", "denti",
+                "calda", "secca", "secondo grado"
+            ]
+        }
+    },
+    {
+        "subject": "burdock (Lappa, Arctium): huge leaves, burr-like flower heads, root for the blood, joints and bites",
+        "keywords": {
+            "latin": [
+                "lappa", "lappa maior", "bardana", "personata", "arcium", "arction", "lappa inversa",
+                "capitulum", "capitula", "lappe", "hami", "adherent", "vestimenta",
+                "radix", "semen",
+                "sanguis", "mundificat", "sudor", "provocat sudorem", "urina", "calculus",
+                "iuncture", "artetica", "podagra", "morsus canis", "morsus serpentis", "vulnus", "ulcera", "combustio"
+            ],
+            "italian": [
+                "lappa", "lappola", "lappole", "bardana", "bardana maggiore", "farfaraccio", "lavazza",
+                "capo", "capi", "uncini", "s'appiccano", "panni", "vestimenti",
+                "radice", "radise", "seme",
+                "sangue", "mondifica", "sudore", "fa sudare", "orina", "calcolo",
+                "giunture", "gotta", "morso di cane", "morso di serpe", "ferita", "ulcera", "scottatura"
+            ]
+        }
+    },
+    {
+        "subject": "butterbur or coltsfoot (Petasites, Tussilago): broad leaves, rayed yellow heads, against cough and plague",
+        "keywords": {
+            "latin": [
+                "tussilago", "farfara", "ungula caballina", "bechion", "petasites", "pestilentialis", "herba pestilentialis",
+                "tussis", "tussim", "pectus", "pulmo", "asma",
+                "fumus", "suffumigium", "pestis", "pestilentia", "sudor",
+                "apostema", "ulcera", "folium latum"
+            ],
+            "italian": [
+                "farfara", "farfaro", "unghia cavallina", "tossilaggine", "petasite", "farfaraccio", "erba della peste",
+                "tosse", "petto", "polmone", "asma",
+                "fumo", "suffumigio", "peste", "pestilenza", "sudore",
+                "postema", "ulcera", "foglia larga"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: very broad toothed leaves, a tall stem with many dotted yellow-brown flower heads, a long red root with many fingers",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "magna", "lata", "latissima", "serrata", "dentata", "rugosa", "hirsuta",
+                "caulis", "stipes", "altus", "rami",
+                "flos", "flores", "capitulum", "capitula", "citrinus", "croceus", "fuscus", "puncta", "multi",
+                "radix", "rubea", "rubeus", "longa", "grossa", "ramose", "digiti"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "grandi", "larghe", "larghissime", "dentate", "crespe", "pelose",
+                "gambo", "fusto", "stelo", "alto", "rami",
+                "fiore", "fiori", "capo", "capi", "giallo", "zallo", "bruno", "punti", "molti",
+                "radice", "radise", "rossa", "lunga", "grossa", "ramose", "dita"
+            ]
+        }
+    }
+]

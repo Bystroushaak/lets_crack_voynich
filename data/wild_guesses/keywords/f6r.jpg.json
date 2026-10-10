@@ -1,0 +1,116 @@
+[
+    {
+        "subject": "birthwort (Aristolochia): tube-shaped flowers, round root, help in childbirth",
+        "keywords": {
+            "latin": [
+                "aristolochia", "aristologia", "aristologie", "aristologiam",
+                "aristologia rotunda", "aristologia longa", "aristolochia clematitis",
+                "radix rotunda", "radix longa",
+                "partus", "partum", "parere", "pariat", "parturiens",
+                "secundina", "secundinam", "secundine",
+                "fetus", "fetum", "fetus mortuus",
+                "matrix", "matricis", "matricem",
+                "mulier", "mulieres", "mulierum",
+                "menstrua", "menstrua provocat",
+                "suffumigium", "pessarium",
+                "morsus serpentis", "venenum"
+            ],
+            "italian": [
+                "aristologia", "aristolochia", "astrologia", "erba astrologia",
+                "aristologia rotonda", "aristologia lunga",
+                "radice tonda", "radice lunga",
+                "parto", "partorire", "partorisce", "parturiente",
+                "seconda", "secondina", "secondine",
+                "creatura", "creatura morta", "feto",
+                "matrice", "mare",
+                "donna", "donne", "dona", "done",
+                "mestrui", "menstrui", "fiori",
+                "suffumigio", "fumo",
+                "morso di serpente", "veleno", "velen"
+            ]
+        }
+    },
+    {
+        "subject": "bear's breech (Acanthus, branca ursina) with large deeply lobed leaves",
+        "keywords": {
+            "latin": [
+                "acanthus", "acantum", "branca ursina", "branche ursine",
+                "ursina", "branca",
+                "iuncture", "iuncturarum", "artetica", "podagra", "gutta",
+                "combustio", "combusture",
+                "nervi", "nervorum", "contractio", "spasmus",
+                "emplastrum", "cataplasma", "folia trita"
+            ],
+            "italian": [
+                "acanto", "branca orsina", "branca ursina", "brancorsina",
+                "giunture", "zonture", "artetica", "gotta", "podagra",
+                "scottatura", "cottura",
+                "nervi", "spasimo", "rattrappimento",
+                "empiastro", "impiastro", "foglie peste", "foie pestade"
+            ]
+        }
+    },
+    {
+        "subject": "poppy and its seed heads: sleep and soothing pain",
+        "keywords": {
+            "latin": [
+                "papaver", "papaveris", "papaver album", "papaver nigrum", "papaver rubeum",
+                "codia", "capita papaveris", "capitula",
+                "opium", "opii", "succus papaveris",
+                "somnus", "somnum", "dormire", "dormiat", "soporiferum",
+                "dolor", "dolorem", "mitigat", "sedat",
+                "tussis", "fluxus",
+                "frigida", "frigidum", "quarto gradu"
+            ],
+            "italian": [
+                "papavero", "papaveri", "papavaro", "papavaro bianco", "papavero nero", "rosolaccio",
+                "teste di papavero", "capo", "capi",
+                "oppio",
+                "sonno", "dormire", "dorma", "fa dormire",
+                "dolore", "doglia", "mitiga", "acqueta",
+                "tosse", "flusso",
+                "freddo", "fredda", "frigida"
+            ]
+        }
+    },
+    {
+        "subject": "dandelion or chicory with toothed lobed leaves, for the liver",
+        "keywords": {
+            "latin": [
+                "dens leonis", "taraxacon", "taraxacum",
+                "cicorea", "cichorea", "sicorea", "intubus", "intiba", "endivia", "solsequium",
+                "epar", "hepar", "iecur", "calor epatis", "opilatio",
+                "ictericia", "yctericia", "urina",
+                "amara", "amarus", "lac", "lacteus"
+            ],
+            "italian": [
+                "dente di leone", "dente de lion", "piscialetto", "soffione",
+                "cicoria", "cicorea", "radicchio", "radicio", "endivia", "indivia",
+                "fegato", "figado", "caldo del fegato", "oppilazione",
+                "itterizia", "trabocco di fiele", "orina",
+                "amara", "amaro", "latte"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: big pinnately cut leaves, curved hollow pods with red mouths, a bulb and twisted roots",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "magna", "lata", "incisa", "laciniata", "divisa",
+                "caulis", "caulem", "stipes",
+                "vasculum", "vascula", "siliqua", "siliquae", "folliculus", "folliculi", "concava", "cava",
+                "os", "ore", "rubeus", "rubeum", "viridis",
+                "bulbus", "bulbum", "tuber",
+                "radix", "radices", "torte", "contorte"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "grande", "grandi", "larga", "intagliata", "frastagliata",
+                "gambo", "fusto", "stelo",
+                "vasello", "baccello", "baccelli", "guscio", "concava", "cava",
+                "bocca", "rosso", "rossa", "verde",
+                "bulbo", "cipolla", "capo",
+                "radice", "radici", "radise", "torte", "attorte"
+            ]
+        }
+    }
+]

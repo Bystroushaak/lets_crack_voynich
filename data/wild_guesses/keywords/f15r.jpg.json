@@ -1,0 +1,74 @@
+[
+    {
+        "subject": "goat's beard or salsify (Tragopogon): long pointed bud, flower that turns into a big round seed clock",
+        "keywords": {
+            "latin": [
+                "tragopogon", "barba hirci", "barba yrci", "barbula hirci", "barba capri", "hircina",
+                "radix", "radix dulcis", "radicem", "cibus", "comeditur", "cocta",
+                "lac", "lacteus", "succus lacteus",
+                "pectus", "pectoris", "tussis", "pulmo", "renes", "vesica", "urina",
+                "semen", "pappus", "lanugo", "pili", "capitulum", "claudit", "aperit", "meridies", "sol"
+            ],
+            "italian": [
+                "barba di becco", "barba de becco", "barba di capra", "sassefrica", "sassifrica", "barbabecco",
+                "radice", "radise", "radice dolce", "cibo", "si mangia", "cotta",
+                "latte", "sugo lattoso",
+                "petto", "tosse", "polmone", "reni", "rognoni", "vescica", "orina",
+                "seme", "piumino", "lanugine", "peli", "capo", "chiude", "apre", "mezzodì", "sole"
+            ]
+        }
+    },
+    {
+        "subject": "dropwort (Filipendula): divided leaves and roots hung with strings of little bead-like tubers, for the bladder and stones",
+        "keywords": {
+            "latin": [
+                "filipendula", "filipendule", "filipendulam", "saxifraga rubea", "oenanthe", "enanthe",
+                "radix", "radices", "radix nodosa", "nodi", "globuli", "glandes", "tuberculi", "filum", "pendentes",
+                "calculus", "lapis", "lapidem", "frangit", "renes", "renum", "vesica", "vesice", "stranguria", "dissuria", "urina", "provocat urinam",
+                "epilepsia", "ventositas"
+            ],
+            "italian": [
+                "filipendola", "filipendula", "erba peperina", "sassifraga rossa", "enante",
+                "radice", "radici", "radise", "nodi", "pallottole", "gruppi", "filo", "pendenti", "appiccati",
+                "calcolo", "pietra", "preda", "rompe", "reni", "rognoni", "vescica", "stranguria", "orina", "provoca l'orina",
+                "mal caduco", "ventosità"
+            ]
+        }
+    },
+    {
+        "subject": "artichoke or cardoon (Cynara): scaly elongated heads, a food that heats lust",
+        "keywords": {
+            "latin": [
+                "cinara", "cynara", "cinare", "carduus", "cardui", "articoctus", "alcocalum", "scolymus",
+                "capitulum", "capitula", "squama", "squame", "spina",
+                "cibus", "comeditur", "coctus", "libido", "coitus", "provocat",
+                "fetor", "sudor", "acellarum fetor", "urina"
+            ],
+            "italian": [
+                "carciofo", "carciofi", "articiocco", "articiocchi", "arcicioco", "cardo", "cardi", "cardone", "carzofolo",
+                "capo", "capi", "squama", "squame", "spina", "spine",
+                "cibo", "si mangia", "cotto", "lussuria", "provoca",
+                "puzza", "sudore", "fetore delle ascelle", "orina"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: two long pale bluish heads on a fork, one opened into a spiky star, lobed leaves ending in chains of little bulbs, a red root",
+        "keywords": {
+            "latin": [
+                "capitulum", "capitula", "duo", "oblonga", "pallidum", "ceruleum", "glaucum", "apertum", "clausum",
+                "stella", "radii", "spine", "aculei",
+                "folium", "folia", "incisa", "laciniata", "pinnata",
+                "bulbus", "bulbi", "bulbuli", "globuli", "catena", "ordine", "pendent",
+                "radix", "rubea", "rubeus", "bifurcata", "caulis", "stipes"
+            ],
+            "italian": [
+                "capo", "capi", "teste", "due", "lunghetti", "pallido", "azzurro", "biavo", "aperto", "chiuso",
+                "stella", "raggi", "spine", "punte",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "intagliate", "frastagliate",
+                "bulbo", "bulbi", "cipollette", "pallottole", "catena", "per ordine", "pendono",
+                "radice", "radise", "rossa", "forcuta", "gambo", "fusto", "stelo"
+            ]
+        }
+    }
+]

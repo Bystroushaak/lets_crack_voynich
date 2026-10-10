@@ -1,0 +1,195 @@
+[
+    {
+        "subject": "cornflower or knapweed (Centaurea) and its medicinal virtues",
+        "keywords": {
+            "latin": [
+                "centaurea", "centaureae", "centauree", "centauream",
+                "centaureum", "centaurium", "centaurii", "centauria",
+                "centaurea maior", "centaurea minor",
+                "jacea", "iacea", "iacee",
+                "cyanus", "cyani", "cianus", "ciani",
+                "baptisecula",
+                "herba", "herbe", "herbae", "herbam", "herbarum",
+                "virtus", "virtutes", "virtutem",
+                "flos", "floris", "flores", "florem", "florum",
+                "radix", "radicis", "radicem", "radices",
+                "semen", "seminis",
+                "medicina", "medicinam",
+                "natura", "calida", "frigida", "sicca", "humida", "gradu", "gradus"
+            ],
+            "italian": [
+                "centaurea", "centaurio", "centaura",
+                "fiordaliso", "fioraliso", "fior d'aliso",
+                "ciano", "battisegola",
+                "erba", "erbe", "herba", "herbe",
+                "virtù", "vertù", "vertude",
+                "fiore", "fiori", "fior",
+                "radice", "radici", "radise", "raise", "radixe",
+                "seme", "semenza", "semente",
+                "medicina", "medesina",
+                "calda", "fredda", "freda", "secca", "umida", "humida", "grado"
+            ]
+        }
+    },
+    {
+        "subject": "a thistle-like plant with spiny scaly flower heads",
+        "keywords": {
+            "latin": [
+                "carduus", "cardui", "carduum", "cardo", "cardonis",
+                "carduus benedictus", "carduus sanctus",
+                "spina", "spinae", "spine", "spinas", "spinosus", "spinosa",
+                "capitulum", "capitula", "caput", "capita",
+                "squama", "squamae", "squame",
+                "aculeus", "aculei"
+            ],
+            "italian": [
+                "cardo", "cardi", "cardone", "cardon",
+                "cardo santo", "cardo benedetto",
+                "spina", "spine", "spinoso", "spinosa",
+                "capo", "capi", "testa", "teste",
+                "squama", "squame", "aculeo", "aculei"
+            ]
+        }
+    },
+    {
+        "subject": "eye remedy: water distilled from the blue flowers",
+        "keywords": {
+            "latin": [
+                "oculus", "oculi", "oculos", "oculorum", "oculis",
+                "visus", "visum",
+                "aqua", "aque", "aquae", "aquam",
+                "aqua distillata", "aqua stillata", "distillare", "distillatur",
+                "collirium", "collyrium",
+                "lippitudo", "lippitudinem",
+                "caligo", "caliginem",
+                "rubor", "ruborem",
+                "macula", "maculas",
+                "lacrime", "lacrimae",
+                "lavare", "lava", "lavetur",
+                "ceruleus", "cerulea", "ceruleum"
+            ],
+            "italian": [
+                "occhio", "occhi", "ochio", "ochi",
+                "vista", "veduta",
+                "acqua", "aqua", "aqua stillata", "acqua stillata", "acqua lambiccata", "stillare",
+                "colirio", "collirio",
+                "macchia", "macchie",
+                "rossore",
+                "lagrime", "lacrime",
+                "lavare", "lava",
+                "celeste", "azzurro", "azuro", "biavo", "biava"
+            ]
+        }
+    },
+    {
+        "subject": "how to heal wounds with the herb and its root",
+        "keywords": {
+            "latin": [
+                "vulnus", "vulneris", "vulnera", "vulnerum", "vulneribus",
+                "plaga", "plagae", "plage", "plagas",
+                "sanguis", "sanguinis", "sanguinem", "fluxus sanguinis",
+                "cicatrix", "cicatricem",
+                "consolidare", "consolidat",
+                "sanare", "sanat", "curare", "curat",
+                "emplastrum", "emplastri",
+                "pulvis", "pulverem",
+                "ulcus", "ulcera",
+                "fistula", "putredo",
+                "chiron"
+            ],
+            "italian": [
+                "ferita", "ferite",
+                "piaga", "piaghe", "piage",
+                "sangue",
+                "saldare", "salda",
+                "sanare", "sana", "guarire", "guarisce", "curare",
+                "empiastro", "impiastro",
+                "polvere", "polvre",
+                "ulcera", "fistola"
+            ]
+        }
+    },
+    {
+        "subject": "root boiled in wine against fever, poison and snake bites",
+        "keywords": {
+            "latin": [
+                "febris", "febrem", "febres", "febribus",
+                "quartana", "tertiana",
+                "venenum", "veneni", "venena",
+                "morsus", "morsum",
+                "serpens", "serpentis", "serpentum", "vipera",
+                "vinum", "vino", "vini",
+                "decoctio", "decoctionem", "coquere", "coque",
+                "bibere", "bibat", "potus",
+                "epar", "hepar", "iecur",
+                "splen",
+                "stomachus", "stomachi",
+                "dolor", "dolorem"
+            ],
+            "italian": [
+                "febre", "febbre", "febri", "febbri",
+                "quartana", "terzana",
+                "veleno", "veneno", "velen",
+                "morso", "morsura",
+                "serpe", "serpente", "biscia", "vipera",
+                "vino", "vin",
+                "decotto", "decozione", "cuocere", "cuoci",
+                "bere", "beva", "beve",
+                "fegato", "figado",
+                "milza",
+                "stomaco", "stomego",
+                "dolore", "dolor", "doglia", "doglie"
+            ]
+        }
+    },
+    {
+        "subject": "when and how to gather the flowers and the root",
+        "keywords": {
+            "latin": [
+                "colligere", "collige", "colligitur", "colligatur",
+                "mense", "mensis",
+                "maius", "maio", "iunius", "iunio", "iulius", "iulio", "augustus", "augusto",
+                "sol", "sole", "luna", "lune",
+                "siccare", "siccatur", "umbra",
+                "conservare", "conservatur",
+                "tempus", "tempore",
+                "estas", "estate", "ver", "vere"
+            ],
+            "italian": [
+                "cogliere", "coglier", "cogli", "ricogliere", "raccogliere",
+                "mese",
+                "maggio", "mazo", "giugno", "zugno", "luglio", "luio", "agosto",
+                "sole", "luna",
+                "seccare", "secca", "ombra",
+                "conservare",
+                "tempo",
+                "estate", "state", "primavera"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: leaves, stalks, red root, colours",
+        "keywords": {
+            "latin": [
+                "folium", "folia", "foliis", "foliorum",
+                "caulis", "caulem", "stipes",
+                "ramus", "rami", "ramos",
+                "rubeus", "rubea", "rubeum",
+                "viridis", "viride",
+                "purpureus", "albus", "alba",
+                "longa", "acuta",
+                "similis", "simile"
+            ],
+            "italian": [
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie",
+                "gambo", "fusto", "stelo",
+                "ramo", "rami",
+                "rosso", "rossa", "vermiglio",
+                "verde",
+                "purpureo", "bianco", "biancho",
+                "longa", "lunga", "acuta",
+                "simile"
+            ]
+        }
+    }
+]

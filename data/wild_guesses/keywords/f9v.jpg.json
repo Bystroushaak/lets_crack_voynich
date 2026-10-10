@@ -1,0 +1,59 @@
+[
+    {
+        "subject": "heartsease (wild pansy, Viola tricolor): blue and yellow flowers, for skin diseases and the chest",
+        "keywords": {
+            "latin": [
+                "viola tricolor", "herba trinitatis", "trinitas", "trinitatis", "iacea", "iacea tricolor", "flos amoris",
+                "scabies", "scabiem", "crusta lactea", "tinea", "pruritus", "cutis", "cutem",
+                "pueri", "pueris", "infans", "infantes",
+                "pectus", "pectoris", "tussis", "pulmo",
+                "sanguis", "purgat sanguinem", "mundificat",
+                "tres colores", "trium colorum"
+            ],
+            "italian": [
+                "viola tricolore", "viola di tre colori", "erba trinità", "erba de la trinità", "trinitade", "flammola", "viola del pensiero", "pensieri",
+                "rogna", "scabbia", "lattime", "tigna", "prurito", "pizzicore", "pelle",
+                "fanciulli", "putti", "puti", "bambini", "creature",
+                "petto", "tosse", "polmone",
+                "sangue", "purga il sangue", "mondifica",
+                "tre colori", "di tre colori"
+            ]
+        }
+    },
+    {
+        "subject": "violet (Viola): cooling flowers and syrup for fever, headache and sleep",
+        "keywords": {
+            "latin": [
+                "viola", "viole", "violae", "violam", "violarum", "viola purpurea", "viola alba", "viola citrina",
+                "sirupus violarum", "siropus violaceus", "oleum violarum", "violaceum", "zuccarum violarum",
+                "febris", "febrem", "calor", "calorem", "refrigerat", "infrigidat",
+                "caput", "capitis", "dolor capitis", "somnus", "somnum",
+                "frigida", "humida", "primo gradu"
+            ],
+            "italian": [
+                "viola", "viole", "violetta", "violette", "viola mammola", "viola porporina",
+                "sciroppo di viole", "siroppo violato", "olio violato", "zucchero violato",
+                "febre", "febbre", "caldo", "calore", "rinfresca", "rinfrescare",
+                "capo", "testa", "dolore di capo", "doglia de testa", "sonno",
+                "fredda", "freda", "umida", "humida", "primo grado"
+            ]
+        }
+    },
+    {
+        "subject": "what the plant looks like: upright stem, narrow toothed leaves, flowers of five petals blue and yellow, fine roots",
+        "keywords": {
+            "latin": [
+                "stipes", "caulis", "rectus", "ramus", "rami",
+                "folium", "folia", "angusta", "longa", "serrata", "incisa", "dentata",
+                "flos", "flores", "quinque", "folia floris", "ceruleus", "ceruleum", "citrinus", "croceus", "glaucus",
+                "radix", "radices", "capillamenta", "parva"
+            ],
+            "italian": [
+                "gambo", "fusto", "stelo", "diritto", "ramo", "rami",
+                "foglia", "foglie", "fogla", "fogle", "foia", "foie", "strette", "lunghe", "dentate", "intagliate",
+                "fiore", "fiori", "cinque", "azzurro", "biavo", "celestro", "giallo", "zallo", "citrino",
+                "radice", "radici", "radise", "barbe", "picciola"
+            ]
+        }
+    }
+]
