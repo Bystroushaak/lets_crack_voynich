@@ -14,6 +14,7 @@ Pull requests are welcome: new measurements, attempts to break existing ones, fi
 - [`docs/FAKTA.md`](docs/FAKTA.md): every measured result, each linked to its script and output
 - [`ZMENY.md`](ZMENY.md): what is new
 - [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md): the wheel alphabet, how the manuscript is read
+- [`remotefox/remotefox_eva_errors.md`](remotefox/remotefox_eva_errors.md): signs that are not there, where the EVA/ZL transcription and the scan disagree, with cut-outs
 - [`docs/distributed/system.md`](docs/distributed/system.md): how we measure and how the computations run
 
 ## What is in the repository

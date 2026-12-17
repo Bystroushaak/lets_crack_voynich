@@ -1,0 +1,85 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+Words of ZL that hold a rare sign (all pages, box.sources, reading zl):
+  j: 9
+  c: 79
+  h: 87
+  g: 115
+
+Hesitations ZL marks itself ([a:b] or [b:a] anywhere in the transliteration):
+  j / d: 8
+  c / e: 0
+  h / e: 0
+  g / m: 21
+  r / s: 118
+  ch / ee: 28
+
+j -> d: 5 pairs
+  f6r.11     olchaj         (estimated) f6r.9      skaiiodar
+  f6v.4      jajy           (estimated) f21r.6     dady (estimated)
+  f24r.17    cthoj          (estimated) f24r.14    qod
+  f105r.32   ajam                       f105r.32   dair (estimated)
+  f106r.4    arojy                      f105r.1    arody
+
+c -> e: 8 pairs
+  f28r.2     cty                        f42r.8     ety (estimated)
+  f93v.4     cty            (estimated) f95v1.3    ety
+  f104v.7    qocky          (estimated) f104v.8    qoeky
+  f99r.41    ckey           (estimated) f102r1.5   ekey
+  f114v.12   chcty                      f115r.32   chety
+  f111r.4    chctchy                    f88r.30    chetchy
+  f68v2.2    shckeey                    f68v2.3    shekeey
+  f115v.34   sheckeey                   f111v.2    sheekeey
+
+h -> e: 11 pairs
+  f87v.10    cthhy                      f87v.6     cthey
+  f90v1.4    cthhy                      f90v1.5    cthey
+  f87r.3     cthhody                    f87r.10    ctheody
+  f99v.10    qockhhy                    f99v.34    qockhey
+  f113r.2    chckhhy                    f113r.19   chckhey
+  f15r.10    chckhhy                    f50v.4     chckhey
+  f39r.6     shockhhy                   f102r1.11  shockhey
+  f70r2.9    shocthhy                   f87r.9     shocthey
+  f104v.11   qocthhy                    f104r.20   qocthey
+  f7v.2      chcphhy                    f77r.38    chcphey
+  f10v.4     shcthhy                    f31r.9     shcthey
+
+g -> m: 10 pairs
+  f3r.4      chag                       f3r.2      cham
+  f40v.2     arag                       f58r.40    aram
+  f49v.24    chokag                     f52r.6     chokam
+  f52r.7     daig                       f51r.9     daim
+  f70r2.3    oteog                      f58r.4     oteom
+  f82r.30    rag                        f80r.48    ram
+  f106v.29   cheog                      f111r.46   cheom
+  f93v.5     dchog                      f53v.2     dchom
+  f93v.2     cthog                      f45r.3     cthom
+  f87v.7     qokeog         (estimated) f88v.7     qokeom
+  his: f49v.6 cthey -> cthy: not cut
+  his: f49v.20 qoksho -> q{sa|so|a}kshodaiin: not cut
+  his: f49v.42 d{ais|air}in -> dairin: not cut
+  his: f49v.44 charin -> chariin: not cut
+  his: f49v.46 (243) -> r: not cut
+  his: f58r.4 sholala(210) -> sholala{i|_}m: not cut
+  his: f58r.20 aroda{i|_}m -> arodaom: not cut
+  his: f58r.24 tazain -> ta{_|k|el|ol}ain: not cut
+  his: f58r.24 otak{as|ar} -> otakar: not cut
+  his: f58r.28 air -> ai{s|r}: not cut
+  his: f66r.62 ie -> sh: not cut
+  his: f66r.63 fchedy{r|s} -> fchedys: not cut
+  his: f85r1.2 yoin -> yoiin: not cut
+  his: f85r1.9 qotde(178)y -> qotdety: not cut
+  his: f85r1.12 am -> a{i|_}m: not cut
+  his: f85r1.16 shoin -> shoiin: not cut
+  his: f85r1.18 chctaey -> chcth{ch|ae}y: not cut
+
+his readings: 9 words
+  f58r.11    ZL qoctaiin       RF qoetaiin
+  f66r.57    ZL kchody         RF k{a|ch}ody
+  f66r.63    ZL sholfordaiin   RF sholfosdaiin
+  f66r.71    ZL saiir          RF {r|s}aiir (estimated)
+  f66r.59    ZL chckhhy        RF chckhey
+  f85r1.14   ZL daror          RF darar
+  f85r1.15   ZL qokeeodaiin    RF qokeeodain (estimated)
+  f85r1.21   ZL daiir          RF daiin (estimated)
+  f85r1.26   ZL aiin           RF ain
