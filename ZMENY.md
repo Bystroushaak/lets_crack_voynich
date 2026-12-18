@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 19:15 · **One space changes the input while leaving the pointer in the same place.** On f80v.22 both `ol chey dal` and `o lchey dal` work under I588. All five words are common on other folios. [I590](data/results/2026-12-18_pointer_spaces/README.md) · [Walkthrough](remotefox/astra/working_machines.md#hide-the-spaces)
+
 - 17:50 · **A line opening is a mixture: about a third of ordinary openings are a sign added before an ordinary word, two thirds of paragraph openings a gallows before one.** Independent replication of Bouchard's and lobsterflo's line-opening tests on our components, with the share estimated. [I589](data/results/2026-12-18_line_openings_replication/README.md)
 
 - 17:45 · **One rule carries the pointer through all eleven words of f40r.5 in IT and canonical REVA.** Its 435 unique triples on even ZL fall below 453.4 expected with matched neighbours. [I588](data/results/2026-12-18_pointer_handoff/README.md) · [Walkthrough](remotefox/astra/working_machines.md#13-keep-your-finger-on-the-last-pointer-at-a-space)
