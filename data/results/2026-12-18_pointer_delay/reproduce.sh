@@ -3,7 +3,7 @@
 set -eu
 dest="${1:-.}"
 mkdir -p "$dest"
-for job in delay checks natural matched marks transfer brute placements stress preceding; do
+for job in delay checks natural matched marks transfer brute placements stress preceding last; do
     python3 "$job.py" --out "$dest" > "$dest/$job.txt"
 done
 python3 -I -S three_marks.py > "$dest/three_marks.txt"
