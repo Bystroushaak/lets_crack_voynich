@@ -691,7 +691,10 @@ folder	date	verdict	question	result	facts
 2026-12-18_pointer_constraints	2026-12-18	open	Can identical histories require different choices for input 10? Can other words recover the two I594 triggers?	Five agreed first-gap conflicts disappear with five continuous moves.	I595
 2026-12-18_pointer_count	2026-12-18	no	Can the reader recover one, two or three i signs from the remaining writing?	The frozen demonstration gets 2022 of 2836 decisions right versus 2021 for always two, abstaining at another 2219 sites.	I587
 2026-12-18_pointer_delay	2026-12-18	open	Can later words distinguish two histories with the same pointer but different disc positions?	Three marks fit four selected examples.	I592
+2026-12-18_pointer_distance	2026-12-18	open	Does the shared circular ordering help select opposite pointers across a gap?	The selected distances gain 36 and 44 even ZL pairs.	I599
 2026-12-18_pointer_follower	2026-12-18	open	Can the extra disc distinguish I590 alternatives without a supplied final position?	At home, return to pointer 2.	I591
 2026-12-18_pointer_handoff	2026-12-18	open	Can the writer select the next pointer without separately transmitting a reset?	Holding the last pointer except before slots 10 and 13 gives the only rule of 8980 that reads the first ten words of f40r.5.	I588
+2026-12-18_pointer_prior	2026-12-18	open	Does the previous pointer help select among the conflicting spellings in I596?	At firm gaps the P4 to P4 excess falls from 31.88 to -0.31 after matching the final sign.	I598
+2026-12-18_pointer_slots	2026-12-18	open	Do unseen spellings select a pointer more reliably under the fitted alignment than under relative row rotations?	Three inputs give 626.33/767 ZL correct.	I596
 2026-12-18_pointer_spaces	2026-12-18	no	Does the writing determine the input even when the word boundaries are lost?	With the starting pointer, word count and input length given, f40r.5 still admits 1279 input strings.	I590
 2026-12-18_pointer_start	2026-12-18	open	Do the earlier starts in I592 fail because the writer needs a reset?	Slot 10 forced to pointer 1 blocks 590 internal daiin and 219 dy in outside ZL.	I593
