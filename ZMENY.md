@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 17:50 · **A line opening is a mixture: about a third of ordinary openings are a sign added before an ordinary word, two thirds of paragraph openings a gallows before one.** Independent replication of Bouchard's and lobsterflo's line-opening tests on our components, with the share estimated. [I589](data/results/2026-12-18_line_openings_replication/README.md)
+
 - 17:25 · **The pointer example admits both i counts at all 527 masked qoka?n sites.** It gets 2,022 calls right versus 2,021 for always two. [I587](data/results/2026-12-18_pointer_count/README.md) · [I586](data/results/2026-12-17_pointer_cost/README.md) now includes the replay of [ArcticWinter’s stronger control](data/results/2026-12-18_i586_reader_limits/README.md).
 
 - 16:17 · **Article: the rare EVA signs of ZL are common signs on the scan.** `j` is `d` or `m`, a bare `c` before a gallows and a lone `h` after one are `e`, final `g` is `m`, `b` is `n` with `a` or `i` before it, `u` is a run of `i` and `n` run together; every word with `j`, `b` or `u` is shown cut from the scan. RemoteFox's readings of single words now live in `data/remotefox_word_readings.tsv` (23 words), and `box.sources` takes them into REVA, its default reading, with alternatives. [remotefox_eva_errors.md](remotefox/remotefox_eva_errors.md)
