@@ -41,6 +41,8 @@ ALSO = {"d": "j", "e": "c h I", "m": "g", "n": "b"}
 READ = {"c": "e", "h": "e", "I": "e", "j": "d", "g": "m", "b": "n", "u": "an in", "z": "?"}
 G = ("f3r.jpg", 1000, 778, 1082, 882)
 J = ("f105r.jpg", 2276, 2600, 2309, 2650)
+CPH = (("f18v.jpg", 1760, 1012, 1852, 1090), ("f17v.jpg", 1170, 900, 1245, 980))
+CFH = (("c_85r_part_86v_part_part_of_85_86_foldout.jpg", 6645, 1205, 6716, 1270),)
 I_PLACE = 16
 M_SAMPLES = (("f18v.3", 5, 4), ("f24r.16", 0, 2), ("f79v.17", 9, 3), ("f88r.9", 9, 1), ("f115r.8", 12, 4))
 TARGETS = {"c": ("e",), "h": ("e",), "I": ("e",), "j": ("d",), "g": ("m",), "b": ("n",), "u": ("a", "i", "n")}
@@ -67,6 +69,8 @@ def main() -> None:
     every.update({sign: [table.from_box(*figure.SIGNS[sign])] for sign in ("c", "h", "b", "u", "z")})
     every["j"] = [table.from_box(*J)]
     every["g"] = [table.from_box(*G)]
+    every["cph"] = [table.from_box(*box) for box in CPH]
+    every["cfh"] = [table.from_box(*box) for box in CFH]
     every["I"] = [table.from_row(I_PLACE)]
     every["m"] = [table.Sample(np.asarray(candidate.tile), candidate.dark, candidate.mask) for candidate in candidates("m", M_SAMPLES)]
     seen = figure.counted()
