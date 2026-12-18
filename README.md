@@ -2,6 +2,8 @@
 
 An open, measurement-first attempt to read the Voynich manuscript. Several approaches run side by side. The one we have gone furthest with takes the wheel on folio f57v as an enciphering aid drawn in the book itself and looks for the procedure by which a scribe enciphered with it, by hand, without a computer. Others measure what the text does on its own, or test it against period languages and known ciphers. Whatever the approach, everything is a script with a recorded output and a check that had to pass, including the many paths that turned out wrong.
 
+![The wheel on folio f57v with our Latin reading over each ring (left), and its four rings drawn as separate discs on one pivot, exploded (right)](images/teorie/f57v_discs_exploded.png)
+
 **Read here: https://voynich.rfox.eu/**
 
 **Discuss on Reddit: https://www.reddit.com/r/LetsCrackVoynich/**
