@@ -1,6 +1,6 @@
 ---
 name: voynich
-description: How to work with the repo lets_crack_voynich when you want to try your own hypothesis about the Voynich manuscript. Contains the goal of the project, how the manuscript is read (the wheel alphabet), the wheel f57v, the standard components (box.sources, box.wheel, VM2, short programs, box.battery), the rules of measurement and the check with planted text, where what is measured, how to write down a result and what not to use (the pool). Load before the first work in the repo, before the first line of code and always when the matter is the Voynich manuscript, the wheel f57v, folio f66r, the EVA transcription or the wheel alphabet.
+description: How to work with the repo lets_crack_voynich when you want to try your own hypothesis about the Voynich manuscript. Contains a map of the repo (folders, the TOML registries of facts, theories, tasks and job families and how to query them, the generated digests for AI, which files are generated), the goal of the project, how the manuscript is read (the wheel alphabet), the wheel f57v, the standard components (box.sources, box.wheel, VM2, short programs, box.battery), the rules of measurement and the check with planted text, where what is measured, how to write down a result and what not to use (the pool). Load before the first work in the repo, before the first line of code and always when the matter is the Voynich manuscript, the wheel f57v, folio f66r, the EVA transcription or the wheel alphabet.
 ---
 
 # Voynich: how to try your own hypothesis here
@@ -25,6 +25,51 @@ What to ask of the agent:
 - **Have it write nothing from scratch** that is already in the repo ("use the ready-made components from `scripts/box` and VM2, do not write your own loading of the wheel or the manuscript").
 
 The agent must not try the pool (section below). If it asks you for something like that (tokens, access, deploy), say no.
+
+## Map of the repo
+
+**Start with `llms.txt` in the repo root.** It is generated on every site build and says what to load whole and what only to query, with current sizes. Then the digests in `docs/ai/` (one line per record, each small enough to load whole), and only then the full registries, record by record.
+
+### Folders
+
+| where | what |
+|---|---|
+| `README.md`, `UVOD.md` | what the project is, an introduction |
+| `RUKOPIS.md`, `VLASTNOSTI.md`, `PISARI.md`, `DIVNE.md`, `NOT_A_HOAX.md` | the manuscript and what its text does, in words |
+| `TODO.md`, `ZMENY.md` | open tasks in short; what is new, newest on top (read only the top) |
+| `remotefox/` | the author's pages: the wheel alphabet, the analysis of the wheel, his readings of pages (`remotefox/cteni/*.txt`), articles. His namespace, see "Code and git" |
+| `remotefox/astra/` | pages and registries of Astra, an AI agent working on the project: `machines.toml` (wheel machines searched so far), `working_machines.md` |
+| `docs/` | `fakta/`, `teorie/`, `todo/` (the registries below), `FAKTA.md`, `POKUSY.md`, `HYPOTEZY.md` (pages rendered from them), `smer.md` (where the work is heading), `ai/` (digests), `distributed/` (job families of the pool, VM specs), `archiv/` (old wording, Czech) |
+| `scripts/box/` | the standard components (`sources`, `wheel`, `control`, `report`, `language`, `battery`); each has a README |
+| `scripts/vm2/`, `scripts/bruteforcers/` | the machine for hypotheses (VM2) and short programs |
+| `scripts/INDEX.md` | every script with one line of description |
+| `scripts/figures/` | scripts that draw the pictures of the pages; `scripts/tools/` the site build and maintenance |
+| `tests/` | unit tests; `tests/box` also guards the rules (no raw data, no copies) |
+| `data/` | the transcriptions and tables; scripts are run from here |
+| `data/results/<date>_<name>/` | one folder per run: `README.md` with a TOML header, the script's printout, tables |
+| `images/` | scans and pictures used by the pages |
+| `workbench/` | agents' scratch work, not components; do not import from it |
+| `tools/` | small interactive tools in the browser: the wheel f57v to turn, words by page |
+| `site/`, `index.html` | the built web site; not edited by hand |
+
+### TOML registries
+
+Field names are Czech; the meaning is in the table. Load a registry with `tomllib` and filter, or `grep -n -A8 '^kod = "I549"'`. The recipes are in `llms.txt`.
+
+| file | records | key | main fields | digest |
+|---|---|---|---|---|
+| `docs/fakta/fakta.toml` (>1 MB, never load whole) | `[[fakt]]`, every measured result | `kod` (`I549`; the letter is the section) | `stav` (✔ holds, ⚠ weak / partial / undecided, ✖ refuted, ▽ withdrawn), `fakt` (one sentence with a link to the result README), `cisla` (numbers), `kontrola` (the check), `sekce`, `kdo` (who), `pozn` (note) | `docs/ai/facts.tsv` |
+| `docs/teorie/teorie.toml` | `[[teorie]]`, hypotheses | `id` (`T167`) | `text`, `stav` (`nezkouseno` not tested, `zkouseno` tested, `zkouseno_blbe` tested in a way that does not count, `bezi` running), `verdikt`, `fakta` (codes), `remotefox` (what the author said) vs `agent` (what an agent added), `osa` (axis) | `docs/ai/theories.tsv` |
+| `docs/todo/todo.toml` | `[[ukol]]`, open tasks | `id` | `nazev`, `co`, `stav`, `priorita` (P0 leads to reading, P1 narrows the search, P2 code), `fakta`, `remotefox` | (small, load whole) |
+| `docs/distributed/rodiny/rodiny.toml` | `[[family]]`, families of brute-force jobs | `id` | `title`, `status`, `pattern`, `numbers`, `writeup`, `remotefox`, `agent` | `docs/ai/families.tsv` |
+| `remotefox/astra/machines.toml` | tables by kind of machine (`letter_input`, `bench`, `simultaneous`, `other_searches`), one line of text per machine | the machine name (`bench.e_run`) | the fact code first, then what the machine kept fixed and what it found; `limits` says what the map does not cover | (small, load whole before proposing a machine) |
+| `data/results/*/README.md` | the first ```` ```toml ```` block of every result | `jmeno` | see "How to write down a result" | `docs/ai/results.tsv`, catalogue `data/results/README.md` |
+
+A field `remotefox` holds the author's words, a field `agent` what an agent added. Keep them apart: a hypothesis of the author is not an agent's guess, and the other way round.
+
+### Generated files: do not edit by hand
+
+`llms.txt`, `docs/ai/*.tsv`, `index.html`, `site/` and `data/results/README.md` are written by the build (`scripts/build_site.py`, `scripts/tools/ai_digest.py`, `scripts/tools/refaktor/results_readme.py catalog`). `docs/FAKTA.md` and `docs/POKUSY.md` render the registries through directive blocks. Change the source (the TOML or the result README), not the output.
 
 ## Main rule: do not reinvent, use the verified components
 
@@ -73,11 +118,13 @@ It holds before any code. Code that reads the bare EVA transcription measures so
 1. **A word of the manuscript is composed of steps of the wheel.** The wheel emits items and signs step by step, a word arises by arranging them. Do not demand that a part of a word be a whole single item.
 2. **The manuscript is read in the wheel alphabet, never as bare EVA:**
    - `ch` and `sh` are signs of the wheel;
-   - a bench gallows (`ckh`, `cth`, `cph`, `cfh`) is not on the wheel, it is `e` + sign + `e`;
+   - a bench gallows (`ckh`, `cth`, `cph`, `cfh`) is not on the wheel; it is read as one unit as written. How the scribe writes it with the wheel is a hypothesis to test, not a choice of the reading: the switch `sources.Alphabet(bench=…)` has `unit` (the default), `mark` and `split` (`e` + sign + `e`, the reading before 9 Nov 2026, kept for old runs);
    - the family `a` (`aiin`, `ain`, `ar`, `al`, `am`, `air`) is one sign;
    - `g` = `m`, bare `h` = `e`, `b` = `in`, `u` = `an`.
 
    Alternatives are taken per occurrence: a word gets the reading that the wheel composes, not one fixed reading for the whole book.
+
+   The article [Signs that are not there](remotefox/remotefox_eva_errors.md) shows on the scans where the ZL transcription is wrong. The author reads `b` as `n` and `u` as the ending `an` or `in` there; the code above still reads `b` = `in`. His corrections of single words are in `data/remotefox_word_readings.tsv` (`{a|b}` = either, `?` = uncertain), and `box.sources` applies them over the rules. The author's readings of whole pages plus these rules and corrections are called REVA.
 3. **`k` and `t` are not merged**, they are different places of the row. `p`/`f` is open, the default is without merging.
 4. **The rare letters of the ZL transcription are the transcriber's caution, not signs:** `j` → `d`, `I` → the `c` stroke of place 16, bare `c` → `e` or a begun bench.
 5. **A cell of the key is a sign, not an item.** Every sign of the row stands on the wheel at least five times and all its occurrences carry the same letter. Homophones are built into the wheel.
@@ -252,7 +299,7 @@ if __name__ == "__main__":
     main()
 ```
 
-On f66r it prints 2.18 pieces per word against a null of 3.74. **This null is deliberately weak, though:** dealt letters break the structure of words, so it is beaten by any text that has some word structure, even without the wheel. It is a "rigid word interior", not a proof about the wheel. A real analysis needs a null that holds the word structure (`reading.dealt_pieces`, `positional_dealt`, whole words shuffled), and a check with planted text. The error "the null is too weak, so everything comes out" is the most common trap of the project.
+On f66r it prints 2.18 pieces per word against a null of 3.73. **This null is deliberately weak, though:** dealt letters break the structure of words, so it is beaten by any text that has some word structure, even without the wheel. It is a "rigid word interior", not a proof about the wheel. A real analysis needs a null that holds the word structure (`reading.dealt_pieces`, `positional_dealt`, whole words shuffled), and a check with planted text. The error "the null is too weak, so everything comes out" is the most common trap of the project.
 
 ## Rules of measurement
 
@@ -262,11 +309,12 @@ On f66r it prints 2.18 pieces per word against a null of 3.74. **This null is de
 - **The null must hold what is known:** the seam, the page, word lengths. For a candidate the nulls are `dealt` (places dealt among words) and `words` (whole words shuffled). Only above `words` does a plaintext that runs across words show up. A high score above `dealt` is also reached by a rigid word interior.
 - **A candidate from a large family is an outlier against the whole family** (z over the median and MAD, with the number of programs), not "passed a fixed threshold". The best of thousands always passes. Verify it with other draws and shuffling.
 - **Count distinct programs, not records.**
-- Where there is a reading of the page by the author (`remotefox/cteni/*.txt`), `box.sources` takes it as the default. Otherwise the source is ZL. State the source of the text.
+- Where there is a reading of the page by the author (`remotefox/cteni/*.txt`), `box.sources` takes it as the default. Otherwise the source is ZL with his single-word corrections (`data/remotefox_word_readings.tsv`). State the source of the text.
 
 ## What is measured
 
-- FAKTA: `docs/fakta/fakta.toml` (grep by a word), readable in `docs/FAKTA.md`. Marks: ✔ holds, ⚠ weak / candidate, ✖ no.
+- FAKTA: `docs/fakta/fakta.toml` (grep by a word, or the digest `docs/ai/facts.tsv`), readable in `docs/FAKTA.md`. Marks: ✔ holds, ⚠ weak / candidate, ✖ no, ▽ withdrawn.
+- Wheel machines searched so far: `remotefox/astra/machines.toml`. Before proposing a machine, find the nearest one there and follow its fact code.
 - Results: `data/results/<date>_<name>/README.md`, the catalogue in `data/results/README.md`, the overview of experiments in `docs/POKUSY.md`.
 - Theories and tasks: `docs/teorie/teorie.toml`, `docs/todo/todo.toml`, `TODO.md`.
 - Babble, i.e. neighbouring words differing in the number of `e` or `i`, is measured, do not measure it again: I213, I224, I225, I265, I269, I274, I278, I283.
@@ -282,7 +330,24 @@ On f66r it prints 2.18 pieces per word against a null of 3.74. **This null is de
    - limits;
    - **the exact command for each printout**.
 
-   **No number that is not in a printout.**
+   **No number that is not in a printout.** The README starts with a header in a ```` ```toml ```` block; the site build fails without it. Copy it from a recent result, for example:
+
+   ```toml
+   datum = 2026-12-18
+   jmeno = "my_check"
+   rodina = ""
+   co = "What the run does, in one sentence."
+   otazka = "The question."
+   mira = "The measure."
+   nula = "The null."
+   kontrola = "The check with planted text."
+   skript = "scripts/<path>.py"
+   verdikt = "weak"
+   vysledek = "The result in one sentence, with the numbers."
+   fakta = []
+   ```
+
+   `jmeno` is the folder name without the date, `fakta` the fact codes (left empty; the authors fill it in).
 4. When you want to send it to the authors, send a fork or a pull request with the result. Do not write into FAKTA and `remotefox/`, the authors write those.
 
 ## Code and git
