@@ -1,0 +1,21 @@
+lokar qokar okar okol ol chedy qokchd ar ar or dam 0 words 15520 12247 6772 1
+lokar qokar okar okol ol chedy qokchd ar ar or dam 0 words_start_slots 1806 1279 1561 1
+lokar qokar okar okol ol chedy qokchd ar ar or dam 3 words 12243 7560 5431 0
+lokar qokar okar okol ol chedy qokchd ar ar or dam 3 words_start_slots 1420 922 1162 0
+lokar qokar okar okol ol chedy qokchd ar ar or dam 5 words 18747 15041 6912 1
+lokar qokar okar okol ol chedy qokchd ar ar or dam 5 words_start_slots 2219 1735 1883 1
+ol chey dal 0 words 5 4 5 1
+['o lchey dal', 'ol ch eydal', 'ol che ydal', 'ol chey dal', 'ol cheyd al']
+ol chey dal 0 words_start_slots 5 4 5 1
+ol chey dal 3 words 4 3 4 1
+['ol ch eydal', 'ol che ydal', 'ol chey dal', 'ol cheyd al']
+ol chey dal 3 words_start_slots 4 3 4 1
+ol chey dal 5 words 4 3 4 1
+['ol ch eydal', 'ol che ydal', 'ol chey dal', 'ol cheyd al']
+ol chey dal 5 words_start_slots 4 3 4 1
+ol chey dal paths for hold, step and return 1 1 1 starts allowing return 0 1 2 3 4 5 6 7 8 9 10 11 12 14 15 16
+o lchey dal paths for hold, step and return 1 0 0 starts allowing return 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+qokal ol chey dal paths for hold, step and return 2 1 1 starts allowing return 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+qokal o lchey dal paths for hold, step and return 2 2 2 starts allowing return 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+dchedy qokal ol chey dal paths for hold, step and return 0 0 0 starts allowing return
+dchedy qokal o lchey dal paths for hold, step and return 0 0 0 starts allowing return

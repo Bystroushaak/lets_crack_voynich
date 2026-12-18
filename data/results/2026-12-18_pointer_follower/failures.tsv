@@ -1,0 +1,106 @@
+src	loc	pos	given	cue	old	new	old_start	new_start	old_slots	new_slots	old_ends	new_ends	old_turns	new_turns
+line	f40r.5	1	words	both	lokar qokar okar okol ol chedy qokchd ar ar or dam	l o k arq okar okarokol ol chedy qokchd araror dam	4	1	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2	7 10 16 11 10 1 10 6 3 10 6 3 6 10 14 10 14 13 1 10 16 1 16 12 10 3 14 10 10 7 2	2 3 2 4 4 2 3 3 3 4 3	1 1 1 3 3 4 4 2 3 4 3	0 11 3 11 15 1 10 10 10 10 5	0 0 0 7 0 4 8 11 3 10 5
+line	f40r.5	1	words_start_slots	both	lokar qokar okar okol ol chedy qokchd ar ar or dam	l okar qokarok arok ol o lch edy qokch dararor dam	4	4	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2	14 10 6 3 1 10 3 11 10 5 10 14 10 7 12 1 10 16 1 16 12 7 12 14 10 10 7 2	2 3 2 4 4 2 3 3 3 4 3	4 3 1 3 4 1 4 2 4 4 3	0 11 3 11 15 1 10 10 10 10 5	0 10 12 6 10 10 15 13 7 10 5
+zl	f8v.5	2	words	both	chol dar otchar	ch oldar otchar	2	2	15 10 14 7 12 15 15 11 10	15 10 14 10 14 17 13 11 12	4 3 4	2 2 3	16 4 16	0 4 16
+zl	f8v.5	2	words_start_slots	both	chol dar otchar	ch oldar otchar	2	2	15 10 14 7 12 15 15 11 10	15 10 14 10 14 17 13 11 12	4 3 4	2 2 3	16 4 16	0 4 16
+zl	f34v.5	9	words	both	qokar chekaly chalky	qokarchekaly cha lky	3	2	1 14 15 2 6 16 16 15 11 14 9 16	1 16 11 12 15 2 6 16 16 13 11 14 9 16	2 2 2	2 4 2	13 14 15	15 13 15
+zl	f34v.5	9	words_start_slots	both	qokar chekaly chalky	qok archekalych alky	3	3	1 14 15 2 6 16 16 15 11 14 9 16	1 3 15 2 6 16 16 13 11 14 9 16	2 2 2	3 1 2	13 14 15	0 10 15
+zl	f38r.3	4	words	both	qo kchol chokokor	qok cho lchokokor	3	3	1 9 15 10 14 12 5 6 10 10	1 6 15 10 7 12 5 6 10 10	3 4 4	2 1 4	0 5 3	5 0 3
+zl	f38r.3	4	words_start_slots	both	qo kchol chokokor	qok cho lchokokor	3	3	1 9 15 10 14 12 5 6 10 10	1 6 15 10 7 12 5 6 10 10	3 4 4	2 1 4	0 5 3	5 0 3
+zl	f40r.2	1	words	both	qokar okar okedy	qok arokaro kedy	3	2	1 14 6 11 10 2 10 16	1 16 11 10 5 14 10 16 1 10 16	2 4 2	1 1 2	13 0 14	15 14 14
+zl	f40r.4	8	words	both	oky okoldy ol	ok y okoldyol	3	2	5 16 6 10 14 10 16 10 14	6 16 6 10 14 10 16 10 14	2 2 4	2 2 4	11 4 8	0 0 8
+zl	f40r.5	2	words	both	qokar okar okol	qokar okaroko l	2	2	1 16 11 12 5 14 6 10 14	1 16 11 12 10 6 3 6 10 7	3 2 4	3 1 1	11 3 11	11 11 11
+zl	f40r.5	3	words	both	okar okol ol	okaroko l ol	3	1	5 14 6 10 14 10 14	10 6 3 6 10 7 10 14	2 4 4	1 1 4	9 0 4	0 0 4
+zl	f40r.5	7	words	both	qokchd ar ar	qok ch darar	2	2	1 16 12 10 3 3	1 16 13 1 11 12	3 3 3	1 1 3	9 9 9	15 15 9
+zl	f40r.5	7	words_start_slots	both	qokchd ar ar	qok ch darar	2	2	1 16 12 10 3 3	1 16 13 1 11 12	3 3 3	1 1 3	9 9 9	15 15 9
+zl	f46r.13	4	words	both	okeey chol dar	okeey ch oldar	4	4	2 4 16 15 10 14 7 12	2 4 16 13 10 14 10 14	2 4 3	2 1 2	14 13 1	14 14 1
+zl	f46r.13	4	words_start_slots	both	okeey chol dar	okeey ch oldar	4	4	2 4 16 15 10 14 7 12	2 4 16 13 10 14 10 14	2 4 3	2 1 2	14 13 1	14 14 1
+zl	f50r.5	5	words	both	okar ar y	o kar ary	3	1	5 14 14 16	10 16 11 12 3 16	2 2 2	1 3 2	9 9 9	0 13 9
+zl	f58v.31	2	words	both	chor kar okal	chorkaro k al	2	2	15 10 10 6 3 10 6 16	15 10 10 9 14 10 16 11 14	4 3 3	1 1 4	12 9 15	12 12 15
+zl	f58v.37	7	words	both	chokey cheeky dalar	choke ychee kydalar	2	4	15 10 6 4 16 15 2 1 9 16 11 11 10	12 5 5 16 13 1 4 9 16 8 11 12	2 2 4	2 3 3	1 2 1	10 15 1
+zl	f66v.3	6	words	both	okeedal dar otal	oke edaldarota l	4	3	2 4 11 4 17 11 14	5 5 5 8 7 12 17 11 7	2 2 4	2 1 1	9 9 6	0 6 6
+zl	f66v.12	3	words	both	cheky dal chekal	che k ydalchekal	1	1	13 1 9 16 11 15 2 6 16	13 1 6 17 16 15 2 6 16	2 2 3	4 4 3	3 3 4	5 5 4
+zl	f66v.12	3	words_start_slots	both	cheky dal chekal	che k ydalchekal	1	1	13 1 9 16 11 15 2 6 16	13 1 6 17 16 15 2 6 16	2 2 3	4 4 3	3 3 4	5 5 4
+zl	f76r.19	4	words	both	qokeey chedy qokar	qokeeychedy qok ar	2	2	1 16 1 4 16 13 1 10 16 1 16 11 12	1 16 1 4 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+zl	f76r.19	4	words_start_slots	both	qokeey chedy qokar	qokeeychedy qok ar	2	2	1 16 1 4 16 13 1 10 16 1 16 11 12	1 16 1 4 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+zl	f80v.22	3	words	both	ol chey dal	ol cheyd al	1	1	10 14 12 4 16 11	10 14 13 1 17 16	4 2 2	4 3 3	4 8 8	4 8 8
+zl	f80v.22	3	words_start_slots	both	ol chey dal	ol cheyd al	1	1	10 14 12 4 16 11	10 14 13 1 17 16	4 2 2	4 3 3	4 8 8	4 8 8
+zl	f80v.22	4	words	both	chey dal or	cheyd al or	4	1	12 4 16 11 10 10	13 1 17 16 10 10	2 2 4	3 3 4	4 4 4	4 4 4
+zl	f82v.18	2	words	both	qokeedy chedy qokar	qokeedychedy qok ar	3	3	1 6 2 1 10 16 13 1 10 16 1 16 11 12	1 6 2 1 10 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+zl	f82v.18	2	words_start_slots	both	qokeedy chedy qokar	qokeedychedy qok ar	3	3	1 6 2 1 10 16 13 1 10 16 1 16 11 12	1 6 2 1 10 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+zl	f84v.33	4	words	both	chey dar okey	cheyd ar okey	4	1	12 4 16 4 10 6 4 16	13 1 17 3 10 6 4 16	2 2 2	3 3 2	4 4 10	4 4 10
+zl	f86v6.14	8	words	both	lkey okar dar	lk ey okardar	1	4	7 6 4 16 6 11 10 7 12	14 9 4 16 10 6 3 4	2 4 3	3 2 2	9 13 1	12 7 1
+zl	f86v6.37	2	words	both	okar qoeedy qotar	okarqoeedy qot ar	3	1	5 14 1 2 1 10 16 1 14 11 12	10 6 3 1 2 1 10 16 1 14 11 10	2 2 3	2 1 4	9 7 1	6 2 1
+zl	f94v.1	4	words	both	qokchedy okal dar	qok chedy okaldar	3	3	1 6 13 1 10 16 6 11 14 7 12	1 13 1 10 16 6 11 14 10 14	2 4 3	3 2 2	15 6 11	0 3 11
+zl	f104r.28	8	words	both	char cheeo l	charche e ol	2	1	15 11 10 12 4 5 10 7	13 11 12 15 2 2 10 14	4 1 1	1 1 4	12 10 10	6 6 10
+zl	f104r.43	9	words	both	oteo l dal	oteo lda l	3	3	15 5 10 7 8	15 5 10 7 7 14	1 1 1	1 4 4	12 12 12	12 12 12
+zl	f104v.40	1	words	both	qokeeey okchedy qokeey	qokeeeyok chedy qokeey	3	3	1 6 2 1 4 16 6 13 1 10 16 1 16 1 4 16	1 6 2 1 4 16 10 6 13 1 10 16 1 16 1 4 16	2 2 2	4 2 2	15 8 6	5 8 6
+zl	f106r.4	2	words	both	okchedy olkeeedy or	ok chedyolkeeedy or	2	1	6 13 1 10 16 10 14 9 5 2 1 10 16 10 10	10 6 13 1 10 16 10 14 9 5 2 1 10 16 10 10	2 2 4	4 2 4	10 16 16	13 16 16
+zl	f106r.5	7	words	both	qokeod ar qokeo	q okeodar qokeo	2	3	1 16 1 8 3 1 5 10	1 5 5 10 7 12 1 5 10	3 3 1	3 3 1	7 7 16	0 7 16
+zl	f106v.7	9	words	both	chodar ail dal	ch odarail dal	4	2	12 8 14 12 7 8	15 10 7 12 12 7 8	2 1 1	2 1 1	2 14 14	0 14 14
+zl	f108r.8	3	words	both	shokeedar al kedal	sh okeedara lkedal	4	4	16 5 5 2 7 12 16 9 5 8	16 10 6 4 5 1 11 14 9 5 8	3 3 1	4 4 1	13 13 12	0 1 12
+zl	f108r.8	7	words	both	qokar ch okeey	q okarchoke ey	3	3	1 6 11 10 12 2 4 16	1 10 6 3 15 10 6 4 4 16	4 4 2	3 3 2	9 9 6	0 11 6
+zl	f108r.15	4	words	both	qokeey chedy okchedy	qokeey chedyok chedy	2	2	1 16 1 4 16 13 1 10 16 6 13 1 10 16	1 16 1 4 16 13 1 10 16 10 6 13 1 10 16	2 2 2	2 4 2	15 1 11	15 8 11
+zl	f108r.15	5	words	both	chedy okchedy qoeedy	chedyok chedy qoeedy	1	1	13 1 10 16 6 13 1 10 16 1 2 1 10 16	13 1 10 16 10 6 13 1 10 16 1 2 1 10 16	2 2 2	4 2 2	3 13 11	10 13 11
+zl	f108r.30	2	words	both	chedal chokedy o	ched alcho kedyo	4	1	12 4 11 13 2 10 16 10	13 1 10 16 15 10 16 1 10 16 10	2 2 1	3 1 1	16 2 2	14 8 2
+zl	f108r.45	7	words	both	qokedy chedy dalkedy	qokedy chedydalk edy	2	2	1 16 1 10 16 13 1 10 16 11 16 1 10 16	1 16 1 10 16 13 1 10 16 8 6 1 10 16	2 2 2	2 4 2	15 1 6	15 8 6
+zl	f108r.45	7	words_start_slots	both	qokedy chedy dalkedy	qokedy chedydalk edy	2	2	1 16 1 10 16 13 1 10 16 11 16 1 10 16	1 16 1 10 16 13 1 10 16 8 6 1 10 16	2 2 2	2 4 2	15 1 6	15 8 6
+zl	f108r.45	8	words	both	chedy dalkedy qokedy	chedydalk edy qokedy	1	1	13 1 10 16 11 16 1 10 16 1 16 1 10 16	13 1 10 16 8 6 1 10 16 1 16 1 10 16	2 2 2	4 2 2	3 8 6	10 8 6
+zl	f108r.45	8	words_start_slots	both	chedy dalkedy qokedy	chedydalk edy qokedy	1	1	13 1 10 16 11 16 1 10 16 1 16 1 10 16	13 1 10 16 8 6 1 10 16 1 16 1 10 16	2 2 2	4 2 2	3 8 6	10 8 6
+zl	f112r.35	9	words	both	ar ar okeedy	ararok e edy	2	4	14 14 6 2 1 10 16	11 12 14 10 6 1 1 10 16	2 2 2	4 4 2	0 0 10	12 12 10
+zl	f112v.31	2	words	both	aiin okeear oteody	a i inokeearoteody	2	1	12 9 8 2 4 14 17 2 5	11 9 9 8 5 5 2 11 12 17 2 5	4 2 4	1 1 4	13 8 13	0 0 13
+zl	f112v.31	3	words	both	okeear oteody arar	ok eearoteody arar	4	2	2 4 14 17 2 5 11 12 14	6 5 2 11 12 17 2 5 11 12 14	2 4 2	2 4 2	12 0 3	0 0 3
+zl	f112v.31	3	words_start_slots	both	okeear oteody arar	okeearo t eodyarar	4	4	2 4 14 17 2 5 11 12 14	2 4 14 10 14 2 5 3 14	2 4 2	1 1 2	12 0 3	8 8 3
+zl	f114r.35	11	words	both	kchdar otal kar	k chd arotalkar	1	4	16 12 10 14 17 11 14 6 3	6 12 10 3 17 11 14 9 14	2 4 3	4 3 2	15 12 9	0 15 9
+zl	f116r.34	1	words	both	qokain ar raiin	qokain arrai in	3	3	1 10 9 8 11 12 12 12 9 8	1 10 9 8 11 12 3 9 9 8	4 3 4	4 1 4	7 8 4	7 5 4
+zl	f116r.34	1	words_start_slots	both	qokain ar raiin	qokain arrai in	3	3	1 10 9 8 11 12 12 12 9 8	1 10 9 8 11 12 3 9 9 8	4 3 4	4 1 4	7 8 4	7 5 4
+it	f8v.5	2	words	both	chol dar otchar	ch oldar otchar	2	2	15 10 14 7 12 15 15 11 10	15 10 14 10 14 17 13 11 12	4 3 4	2 2 3	16 4 16	0 4 16
+it	f8v.5	2	words_start_slots	both	chol dar otchar	ch oldar otchar	2	2	15 10 14 7 12 15 15 11 10	15 10 14 10 14 17 13 11 12	4 3 4	2 2 3	16 4 16	0 4 16
+it	f40r.2	1	words	both	qokar okar okedy	qok arokaro kedy	3	2	1 14 6 11 10 2 10 16	1 16 11 10 5 14 10 16 1 10 16	2 4 2	1 1 2	13 0 14	15 14 14
+it	f40r.4	8	words	both	oky okoldy ol	ok y okoldyol	3	2	5 16 6 10 14 10 16 10 14	6 16 6 10 14 10 16 10 14	2 2 4	2 2 4	11 4 8	0 0 8
+it	f40r.5	2	words	both	qokar okar okol	qokar okaroko l	2	2	1 16 11 12 5 14 6 10 14	1 16 11 12 10 6 3 6 10 7	3 2 4	3 1 1	11 3 11	11 11 11
+it	f40r.5	3	words	both	okar okol ol	okaroko l ol	3	1	5 14 6 10 14 10 14	10 6 3 6 10 7 10 14	2 4 4	1 1 4	9 0 4	0 0 4
+it	f40r.5	7	words	both	qokchd ar ar	qok ch darar	2	2	1 16 12 10 3 3	1 16 13 1 11 12	3 3 3	1 1 3	9 9 9	15 15 9
+it	f40r.5	7	words_start_slots	both	qokchd ar ar	qok ch darar	2	2	1 16 12 10 3 3	1 16 13 1 11 12	3 3 3	1 1 3	9 9 9	15 15 9
+it	f46r.13	3	words	both	okeey chol dar	okeey ch oldar	4	4	2 4 16 15 10 14 7 12	2 4 16 13 10 14 10 14	2 4 3	2 1 2	14 13 1	14 14 1
+it	f46r.13	3	words_start_slots	both	okeey chol dar	okeey ch oldar	4	4	2 4 16 15 10 14 7 12	2 4 16 13 10 14 10 14	2 4 3	2 1 2	14 13 1	14 14 1
+it	f50r.5	5	words	both	okar ar y	o kar ary	3	1	5 14 14 16	10 16 11 12 3 16	2 2 2	1 3 2	9 9 9	0 13 9
+it	f58v.31	2	words	both	chor kar okal	chorkaro k al	2	2	15 10 10 6 3 10 6 16	15 10 10 9 14 10 16 11 14	4 3 3	1 1 4	12 9 15	12 12 15
+it	f58v.37	7	words	both	chokey cheeky dalar	choke ychee kydalar	2	4	15 10 6 4 16 15 2 1 9 16 11 11 10	12 5 5 16 13 1 4 9 16 8 11 12	2 2 4	2 3 3	1 2 1	10 15 1
+it	f66v.4	8	words	both	kodal chekal dal	kodal chekalda l	3	3	9 9 11 14 12 4 10 7 8	9 9 11 14 12 4 10 7 7 14	4 1 1	4 4 4	5 0 0	5 0 0
+it	f66v.12	3	words	both	cheky dal chekal	che k ydalchekal	1	1	13 1 9 16 11 15 2 6 16	13 1 6 17 16 15 2 6 16	2 2 3	4 4 3	3 3 4	5 5 4
+it	f66v.12	3	words_start_slots	both	cheky dal chekal	che k ydalchekal	1	1	13 1 9 16 11 15 2 6 16	13 1 6 17 16 15 2 6 16	2 2 3	4 4 3	3 3 4	5 5 4
+it	f76r.19	4	words	both	qokeey chedy qokar	qokeeychedy qok ar	2	2	1 16 1 4 16 13 1 10 16 1 16 11 12	1 16 1 4 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+it	f76r.19	4	words_start_slots	both	qokeey chedy qokar	qokeeychedy qok ar	2	2	1 16 1 4 16 13 1 10 16 1 16 11 12	1 16 1 4 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+it	f80v.22	3	words	both	ol chey dal	ol cheyd al	1	1	10 14 12 4 16 11	10 14 13 1 17 16	4 2 2	4 3 3	4 8 8	4 8 8
+it	f80v.22	3	words_start_slots	both	ol chey dal	ol cheyd al	1	1	10 14 12 4 16 11	10 14 13 1 17 16	4 2 2	4 3 3	4 8 8	4 8 8
+it	f80v.22	4	words	both	chey dal or	cheyd al or	4	1	12 4 16 11 10 10	13 1 17 16 10 10	2 2 4	3 3 4	4 4 4	4 4 4
+it	f82v.18	2	words	both	qokeedy chedy qokar	qokeedychedy qok ar	3	3	1 6 2 1 10 16 13 1 10 16 1 16 11 12	1 6 2 1 10 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+it	f82v.18	2	words_start_slots	both	qokeedy chedy qokar	qokeedychedy qok ar	3	3	1 6 2 1 10 16 13 1 10 16 1 16 11 12	1 6 2 1 10 16 13 1 10 16 1 16 11 10	2 2 3	2 1 4	15 1 12	15 13 12
+it	f84r.46	2	words	both	qokedy ar aror	qokedy arar or	2	2	1 16 1 10 16 14 14 10 10	1 16 1 10 16 14 11 10 10 10	2 2 4	2 4 4	15 15 11	15 11 11
+it	f84r.46	3	words	both	ar aror okedy	arar or okedy	2	2	14 14 10 10 2 10 16	14 11 10 10 10 2 10 16	2 4 2	4 4 2	0 13 10	13 13 10
+it	f84v.33	4	words	both	chey dar okey	cheyd ar okey	4	1	12 4 16 4 10 6 4 16	13 1 17 3 10 6 4 16	2 2 2	3 3 2	4 4 10	4 4 10
+it	f86v6.14	8	words	both	lkey okar dar	lk ey okardar	1	4	7 6 4 16 6 11 10 7 12	14 9 4 16 10 6 3 4	2 4 3	3 2 2	9 13 1	12 7 1
+it	f86v6.37	2	words	both	okar qoeedy qotar	okarqoeedy qot ar	3	1	5 14 1 2 1 10 16 1 14 11 12	10 6 3 1 2 1 10 16 1 14 11 10	2 2 3	2 1 4	9 7 1	6 2 1
+it	f94v.1	4	words	both	qokchedy okal dar	qok chedy okaldar	3	3	1 6 13 1 10 16 6 11 14 7 12	1 13 1 10 16 6 11 14 10 14	2 4 3	3 2 2	15 6 11	0 3 11
+it	f104v.6	5	words	both	qoko l chedy	qok ol chedy	3	3	1 6 10 7 13 1 10 16	1 6 10 14 13 1 10 16	1 1 2	2 4 2	9 9 12	5 9 12
+it	f104v.6	5	words_start_slots	both	qoko l chedy	qok ol chedy	3	3	1 6 10 7 13 1 10 16	1 6 10 14 13 1 10 16	1 1 2	2 4 2	9 9 12	5 9 12
+it	f104v.40	1	words	both	qokeeey okchedy qokeey	qokeeeyok chedy qokeey	3	3	1 6 2 1 4 16 6 13 1 10 16 1 16 1 4 16	1 6 2 1 4 16 10 6 13 1 10 16 1 16 1 4 16	2 2 2	4 2 2	15 8 6	5 8 6
+it	f106r.4	3	words	both	okchedy olkeeedy or	ok chedyolkeeedy or	2	1	6 13 1 10 16 10 14 9 5 2 1 10 16 10 10	10 6 13 1 10 16 10 14 9 5 2 1 10 16 10 10	2 2 4	4 2 4	10 16 16	13 16 16
+it	f106r.5	7	words	both	qokeod ar qokeo	q okeodar qokeo	2	3	1 16 1 8 3 1 5 10	1 5 5 10 7 12 1 5 10	3 3 1	3 3 1	7 7 16	0 7 16
+it	f106v.7	8	words	both	chodar ail dal	ch odarail dal	4	2	12 8 14 12 7 8	15 10 7 12 12 7 8	2 1 1	2 1 1	2 14 14	0 14 14
+it	f108r.8	3	words	both	shokeedar al kedal	sh okeedara lkedal	4	4	16 5 5 2 7 12 16 9 5 8	16 10 6 4 5 1 11 14 9 5 8	3 3 1	4 4 1	13 13 12	0 1 12
+it	f108r.8	7	words	both	qokar ch okeey	q okarchoke ey	3	3	1 6 11 10 12 2 4 16	1 10 6 3 15 10 6 4 4 16	4 4 2	3 3 2	9 9 6	0 11 6
+it	f108r.15	4	words	both	qokeey chedy okchedy	qokeey chedyok chedy	2	2	1 16 1 4 16 13 1 10 16 6 13 1 10 16	1 16 1 4 16 13 1 10 16 10 6 13 1 10 16	2 2 2	2 4 2	15 1 11	15 8 11
+it	f108r.15	5	words	both	chedy okchedy qoeedy	chedyok chedy qoeedy	1	1	13 1 10 16 6 13 1 10 16 1 2 1 10 16	13 1 10 16 10 6 13 1 10 16 1 2 1 10 16	2 2 2	4 2 2	3 13 11	10 13 11
+it	f108r.30	2	words	both	chedal chokedy o	ched alcho kedyo	4	1	12 4 11 13 2 10 16 10	13 1 10 16 15 10 16 1 10 16 10	2 2 1	3 1 1	16 2 2	14 8 2
+it	f108r.45	7	words	both	qokedy chedy dalkedy	qokedy chedydalk edy	2	2	1 16 1 10 16 13 1 10 16 11 16 1 10 16	1 16 1 10 16 13 1 10 16 8 6 1 10 16	2 2 2	2 4 2	15 1 6	15 8 6
+it	f108r.45	7	words_start_slots	both	qokedy chedy dalkedy	qokedy chedydalk edy	2	2	1 16 1 10 16 13 1 10 16 11 16 1 10 16	1 16 1 10 16 13 1 10 16 8 6 1 10 16	2 2 2	2 4 2	15 1 6	15 8 6
+it	f108r.45	8	words	both	chedy dalkedy qokedy	chedydalk edy qokedy	1	1	13 1 10 16 11 16 1 10 16 1 16 1 10 16	13 1 10 16 8 6 1 10 16 1 16 1 10 16	2 2 2	4 2 2	3 8 6	10 8 6
+it	f108r.45	8	words_start_slots	both	chedy dalkedy qokedy	chedydalk edy qokedy	1	1	13 1 10 16 11 16 1 10 16 1 16 1 10 16	13 1 10 16 8 6 1 10 16 1 16 1 10 16	2 2 2	4 2 2	3 8 6	10 8 6
+it	f112r.35	9	words	both	ar ar okeedy	ararok e edy	2	4	14 14 6 2 1 10 16	11 12 14 10 6 1 1 10 16	2 2 2	4 4 2	0 0 10	12 12 10
+it	f112v.31	2	words	both	aiin okeear oteody	a i inokeearoteody	2	1	12 9 8 2 4 14 17 2 5	11 9 9 8 5 5 2 11 12 17 2 5	4 2 4	1 1 4	13 8 13	0 0 13
+it	f112v.31	3	words	both	okeear oteody arar	ok eearoteody arar	4	2	2 4 14 17 2 5 11 12 14	6 5 2 11 12 17 2 5 11 12 14	2 4 2	2 4 2	12 0 3	0 0 3
+it	f112v.31	3	words_start_slots	both	okeear oteody arar	okeearo t eodyarar	4	4	2 4 14 17 2 5 11 12 14	2 4 14 10 14 2 5 3 14	2 4 2	1 1 2	12 0 3	8 8 3
+it	f116r.34	1	words	both	qokain ar raiin	qokain arrai in	3	3	1 10 9 8 11 12 12 12 9 8	1 10 9 8 11 12 3 9 9 8	4 3 4	4 1 4	7 8 4	7 5 4
+it	f116r.34	1	words_start_slots	both	qokain ar raiin	qokain arrai in	3	3	1 10 9 8 11 12 12 12 9 8	1 10 9 8 11 12 3 9 9 8	4 3 4	4 1 4	7 8 4	7 5 4

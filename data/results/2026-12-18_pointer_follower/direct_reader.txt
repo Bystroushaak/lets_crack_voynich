@@ -1,0 +1,10 @@
+Selected 3 0:+3
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+odd_zl {'base': 435, 'gate': 463, 'gained': 84, 'lost': 56} expected unique {}
+even_zl {'base': 435, 'gate': 452, 'gained': 73, 'lost': 56} expected unique {'base': 453.412, 'gate': 465.15}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+even_it {'base': 397, 'gate': 399, 'gained': 57, 'lost': 55} expected unique {'base': 412.725, 'gate': 411.59}
+lokar qokar okar okol ol chedy qokchd ar ar or dam base and gate 1 0
+lokar qokar okar okol ol chedy qokch dar ar or dam base and gate 1 0
+ol chey dal base and gate 1 1
+o lchey dal base and gate 1 0

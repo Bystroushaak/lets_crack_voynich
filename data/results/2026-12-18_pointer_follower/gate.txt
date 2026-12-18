@@ -1,0 +1,7 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+triples [12326, 12330, 12607]
+selected 3 0:+3 [np.int64(463), np.int64(452), np.int64(399)] training ties 1
+odd_zl 463 median 457.0 match or beat 86 ties 30
+even_zl 452 median 449.0 match or beat 342 ties 53
+even_it 399 median 398.0 match or beat 456 ties 61
