@@ -1,0 +1,5 @@
+src	group	lines	full	spans	old_ok	new_ok	old_unique	new_unique	gain	lost	old_count_changed	trace_changed
+zl	outside	3587	13	127390	5328	6013	4244	4831	685	0	0	0
+zl	examples	239	2	9615	535	559	388	407	24	0	0	0
+it	outside	3694	15	127311	4976	5700	4025	4656	724	0	0	0
+it	examples	247	1	9623	500	525	371	391	25	0	0	0

@@ -158,6 +158,12 @@ The rule for slot 10 blocks every internal `daiin` in the I592
 sample. [I593](../../data/results/2026-12-18_pointer_start/README.md)
 checks 65,536 replacements and an exception at zero.
 
+[Use the opposite copy of 10](working_machines.md#use-the-opposite-copy-of-10).
+A short look ahead restores `daiin` and `dy` after readable words,
+including [eight words on f54v](working_machines.md#eight-words-on-f54v).
+[I594](../../data/results/2026-12-18_pointer_bench_entry/README.md)
+checks every earlier reading and reports the limits.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

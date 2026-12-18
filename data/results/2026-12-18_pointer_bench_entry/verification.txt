@@ -1,0 +1,9 @@
+simple {'targeted': 1224, 'random': 500, 'unique': 323}
+guard {'targeted': 1224, 'random': 500, 'unique': 338}
+narrow {'targeted': 1224, 'random': 500, 'unique': 340}
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl internal osh or ochk... 0 []
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it internal osh or ochk... 0 []
+('chal', 'ochaly') old simple guard narrow 2 0 0 2
+('chalochaly',) old simple guard narrow 0 0 0 0

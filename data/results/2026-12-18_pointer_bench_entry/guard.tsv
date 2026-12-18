@@ -1,0 +1,5 @@
+src	odd	new_entries	lost_entries	base2	unique2	lost2	blocked2	new2	vs_bench_loss2	base3	unique3	lost3	blocked3	new3	vs_bench_loss3	matched	lines	whole	line_loss
+zl	0	383	0	1431	1595	0	0	190	0	354	417	0	0	70	0	433.1915	1661	6	0
+zl	1	461	0	1706	1906	0	0	232	0	458	538	0	0	98	0	-	1926	8	0
+it	0	404	0	1390	1574	0	0	207	0	328	395	0	0	74	0	405.3179	1729	6	0
+it	1	486	1	1623	1841	0	0	245	0	419	505	0	0	103	0	-	1965	10	0

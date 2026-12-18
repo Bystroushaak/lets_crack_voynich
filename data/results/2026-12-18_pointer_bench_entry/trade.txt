@@ -1,0 +1,10 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl daiin 590 pairs 288 unique 254 prefix 28 max left {0: 302, 1: 217, 2: 45, 3: 16, 4: 9, 6: 1}
+zl dy 219 pairs 113 unique 93 prefix 4 max left {0: 106, 1: 80, 2: 26, 3: 4, 4: 2, 7: 1}
+zl losses 6 removed entries [('ochdy', -1), ('ochedal', -1), ('ochedar', -1), ('ochey', -2), ('oshdy', -1), ('oshey', -3)]
+zl q edges 1 special contacts 0
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it daiin 637 pairs 321 unique 293 prefix 34 max left {0: 316, 1: 249, 2: 50, 3: 14, 4: 7, 5: 1}
+it dy 219 pairs 110 unique 91 prefix 3 max left {0: 109, 1: 73, 2: 24, 3: 8, 4: 3, 5: 1, 7: 1}
+it losses 7 removed entries [('ochar', -1), ('ochdy', -1), ('ochedal', -1), ('ochedar', -1), ('ochey', -2), ('oshdy', -1), ('oshey', -3)]
+it q edges 0 special contacts 0

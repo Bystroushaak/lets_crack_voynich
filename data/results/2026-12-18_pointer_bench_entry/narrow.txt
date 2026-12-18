@@ -1,0 +1,6 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl outside {'lines': 3587, 'full': 13, 'spans': 127390, 'old_ok': 5328, 'new_ok': 6013, 'old_unique': 4244, 'new_unique': 4831, 'gain': 685, 'lost': 0, 'old_count_changed': 0, 'trace_changed': 0}
+zl examples {'lines': 239, 'full': 2, 'spans': 9615, 'old_ok': 535, 'new_ok': 559, 'old_unique': 388, 'new_unique': 407, 'gain': 24, 'lost': 0, 'old_count_changed': 0, 'trace_changed': 0}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it outside {'lines': 3694, 'full': 15, 'spans': 127311, 'old_ok': 4976, 'new_ok': 5700, 'old_unique': 4025, 'new_unique': 4656, 'gain': 724, 'lost': 0, 'old_count_changed': 0, 'trace_changed': 0}
+it examples {'lines': 247, 'full': 1, 'spans': 9623, 'old_ok': 500, 'new_ok': 525, 'old_unique': 371, 'new_unique': 391, 'gain': 25, 'lost': 0, 'old_count_changed': 0, 'trace_changed': 0}

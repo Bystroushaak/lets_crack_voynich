@@ -1,0 +1,8 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+{'sample': 'zl1', 'sites': 12326, 'base': np.int32(458), 'bench': np.int32(536), 'pair_max': np.int32(536), 'pair_match_or_beat': np.int64(1), 'pair_ties': np.int64(1), 'best': '12 15 16', 'best_count': np.int32(542), 'best_ties': np.int64(512)}
+{'sample': 'zl1_other', 'sites': 11293, 'base': np.int32(434), 'bench': np.int32(434), 'pair_max': np.int32(439), 'pair_match_or_beat': np.int64(69), 'pair_ties': np.int64(46), 'best': '12 15', 'best_count': np.int32(439), 'best_ties': np.int64(1024)}
+{'sample': 'zl0', 'sites': 10621, 'base': np.int32(354), 'bench': np.int32(417), 'pair_max': np.int32(417), 'pair_match_or_beat': np.int64(1), 'pair_ties': np.int64(1), 'best': '5 7 12 15 16', 'best_count': np.int32(423), 'best_ties': np.int64(128)}
+{'sample': 'zl0_other', 'sites': 9783, 'base': np.int32(341), 'bench': np.int32(342), 'pair_max': np.int32(346), 'pair_match_or_beat': np.int64(42), 'pair_ties': np.int64(20), 'best': '5 7 15 16', 'best_count': np.int32(348), 'best_ties': np.int64(128)}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+{'sample': 'it0', 'sites': 10866, 'base': np.int32(328), 'bench': np.int32(395), 'pair_max': np.int32(395), 'pair_match_or_beat': np.int64(1), 'pair_ties': np.int64(1), 'best': '5 7 12 15 16', 'best_count': np.int32(401), 'best_ties': np.int64(64)}
+{'sample': 'it0_other', 'sites': 9988, 'base': np.int32(314), 'bench': np.int32(316), 'pair_max': np.int32(319), 'pair_match_or_beat': np.int64(28), 'pair_ties': np.int64(14), 'best': '5 7 15 16', 'best_count': np.int32(321), 'best_ties': np.int64(512)}

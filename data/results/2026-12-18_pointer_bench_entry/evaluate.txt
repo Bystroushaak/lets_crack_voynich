@@ -1,0 +1,9 @@
+[{'loc': 'f40r.5', 'text': 'lokar qokar okar okol ol chedy qokchd ar ar or dam', 'base': 1, 'bench': 1}, {'loc': 'f40r.5', 'text': 'lokar qokar okar okol ol chedy qokch dar ar or dam', 'base': 0, 'bench': 0}, {'loc': 'f80v.22', 'text': 'ol chey dal', 'base': 1, 'bench': 1}, {'loc': 'f80v.22', 'text': 'o lchey dal', 'base': 0, 'bench': 0}, {'loc': 'f58v.31', 'text': 'chor kar okal qokeey', 'base': 1, 'bench': 1}, {'loc': 'f58v.31', 'text': 'chork ar okal qokeey', 'base': 0, 'bench': 0}, {'loc': 'f108r.33', 'text': 'okeol chdy okar okedy', 'base': 1, 'bench': 1}, {'loc': 'f108r.33', 'text': 'okeo lchdy okar okedy', 'base': 0, 'bench': 0}]
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+f107r.19 ('cholal', 'dy', 'cheeody', 'okeeey', 'cheodaiin', 'aldy') [16]
+f29r.2 ('choty', 'oky', 'cho', 'l', 'chchoty', 'choky') []
+{'src': 'zl', 'odd': 1, 'lines': 1926, 'base_lines': 5, 'bench_lines': 8, 'unique_lines': 8, 'triples': 12326, 'base': 458, 'bench': 536, 'lost': 2, 'gained': 80, 'admitted': 673, 'starts': 467}
+{'src': 'zl', 'odd': 0, 'lines': 1661, 'base_lines': 3, 'bench_lines': 6, 'unique_lines': 6, 'triples': 10621, 'base': 354, 'bench': 417, 'lost': 0, 'gained': 63, 'admitted': 525, 'starts': 367, 'base_matched': 371.2165, 'bench_matched': 432.3581, 'other': 342, 'other_matched': 356.4331}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+{'src': 'it', 'odd': 0, 'lines': 1729, 'base_lines': 3, 'bench_lines': 6, 'unique_lines': 6, 'triples': 10866, 'base': 328, 'bench': 395, 'lost': 0, 'gained': 67, 'admitted': 491, 'starts': 343, 'base_matched': 339.1345, 'bench_matched': 404.4845, 'other': 316, 'other_matched': 325.9929}
+{'src': 'it', 'odd': 1, 'lines': 1965, 'base_lines': 6, 'bench_lines': 10, 'unique_lines': 10, 'triples': 12386, 'base': 419, 'bench': 502, 'lost': 3, 'gained': 86, 'admitted': 624, 'starts': 422}

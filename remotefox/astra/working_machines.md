@@ -738,3 +738,66 @@ The exception was fitted to the example. Only a start at 16 lets
 these six words through. Even allowing every initial position
 cannot add the preceding `aiin`. [I593 tests the cost of the
 priority rule and the evidence for resets](../../data/results/2026-12-18_pointer_start/README.md).
+
+### Use the opposite copy of 10
+
+Try [f57r.5](https://voynich.rfox.eu/site/g/i/data/scans/f57r.jpg.html#f57r.5.2).
+The middle word is `daiin`. Compare two ways of writing the same
+four inputs. Moving the first contact half a turn changes every
+piece that follows it in the word.
+
+| First pointer | Input 10 | Input 12 | Input 9 | Input 8 | Result |
+|---|---|---|---|---|---|
+| 1 | o | ch | k | v | ochkv |
+| 3 | d | ai | i | n | daiin |
+
+**A conservative repair.** Use the three marks above. Replace
+the special case at zero with this instruction at a space.
+
+1. For an incoming 10, inspect at most two further inputs in the
+   same word. Start on pointer 3 if the word begins `10 12 9`
+   or if the whole input word is `10 16`.
+2. Otherwise start 10 on pointer 1 as before. Keep the existing
+   priority for 13. Leave a 10 inside a word alone.
+
+Start on pointer 3 with the second disc at zero. Try the entire
+three-word line.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| qokcho | 1 15 10 | qok · ch · o | 9 |
+| daiin | 10 12 9 8 | d · ai · i · n | 7 |
+| cheeodam | 12 4 5 10 7 2 | ch · e · e · o · da · m | 14 |
+
+### Eight words on f54v
+
+On [f54v.4](https://voynich.rfox.eu/site/g/i/data/scans/f54v.jpg.html#f54v.4.1)
+the change matters at the last word. Start on pointer 2 at zero.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| dar | 4 | dar | 0 |
+| chor | 15 10 10 | ch · o · r | 12 |
+| cheky | 13 1 9 16 | ch · e · k · y | 15 |
+| chol | 15 10 14 | ch · o · l | 14 |
+| okaiin | 5 12 9 8 | ok · ai · i · n | 0 |
+| chody | 12 8 16 | ch · od · y | 4 |
+| chol | 15 10 14 | ch · o · l | 3 |
+| dy | 10 16 | d · y | 9 |
+
+The last two inputs would have given `o · sh` from pointer 1.
+From 3 they give `d · y`. This is the only complete path from
+disc position zero across all four choices of starting pointer.
+Disc position 13 also works if you allow a different start.
+
+Save [opposite.py](../../data/results/2026-12-18_pointer_bench_entry/opposite.py)
+beside [hold_last.py](../../data/results/2026-12-18_pointer_handoff/hold_last.py).
+Run `python3 opposite.py --narrow` for f54v.4 or
+`python3 opposite.py --narrow "qokcho daiin cheeodam"` for f57r.5.
+
+**What the repair costs.** The writer now inspects upcoming input
+letters. The rule was designed around two frequent words. It cannot
+keep an earlier internal `osh` or `ochk…` reading, although neither
+occurs in the tested lines. Of 3,587 multiword ZL lines outside
+the four fitting folios, only 13 read completely with this version.
+[I594 compares the shorter instruction, the losses and the order controls](../../data/results/2026-12-18_pointer_bench_entry/README.md).

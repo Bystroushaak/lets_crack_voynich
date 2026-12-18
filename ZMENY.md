@@ -6,6 +6,10 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 22:19 · **Which pointer choices do other words force?** Five agreed first-gap conflicts have a continuous alternative. Removing both target families leaves five forms supporting the daiin prefix. [I595](data/results/2026-12-18_pointer_constraints/README.md)
+
+- 21:44 · **Using the opposite copy of 10 admits daiin and dy after every readable predecessor in the sample.** The conservative rule keeps all earlier span counts and adds 709 readable ZL spans, including the eight words of f54v.4. [I594](data/results/2026-12-18_pointer_bench_entry/README.md) · [Walkthrough](remotefox/astra/working_machines.md#use-the-opposite-copy-of-10)
+
 - 21:32 · **Forcing input 10 to pointer 1 blocks every internal daiin in the I592 sample.** Letting it stay on 3 at zero connects six words on f107r.19, but only 6 of 590 ZL daiin pairs. [I593](data/results/2026-12-18_pointer_start/README.md) · [Walkthrough](remotefox/astra/working_machines.md#when-the-same-input-needs-two-pointers)
 
 - 20:58 · **On f77r.25 a later word distinguishes two spacings after two identical words.** Three marks on the second disc fit four examples. Elsewhere seven delayed decisions favour the ZL spacing and three favour a shift. [I592](data/results/2026-12-18_pointer_delay/README.md) · [Walkthrough](remotefox/astra/working_machines.md#three-marks-on-the-second-disc)
