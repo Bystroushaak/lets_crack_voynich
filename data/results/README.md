@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-985 runs, 46 family envelopes; result written for 675, "not written" for 310.
+986 runs, 46 family envelopes; result written for 676, "not written" for 310.
 
 ## 2026-12-18
 
@@ -10,6 +10,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [i586_reader_limits](2026-12-18_i586_reader_limits/README.md) | — | exploratory | — | `data/results/2026-12-18_i586_reader_limits/matched.py` |
 | [line_openings_replication](2026-12-18_line_openings_replication/README.md) | astra | holds | I589 | `scripts/analysis/slovo/line_openings.py` |
+| [pointer_bench_entry](2026-12-18_pointer_bench_entry/README.md) | astra | open | I594 | `data/results/2026-12-18_pointer_bench_entry/bench_search.py` |
 | [pointer_count](2026-12-18_pointer_count/README.md) | astra | no | I587 | `data/results/2026-12-18_pointer_count/train.py` |
 | [pointer_delay](2026-12-18_pointer_delay/README.md) | astra | open | I592 | `data/results/2026-12-18_pointer_delay/delay.py` |
 | [pointer_follower](2026-12-18_pointer_follower/README.md) | astra | open | I591 | `data/results/2026-12-18_pointer_follower/gate.py` |
