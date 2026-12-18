@@ -1,0 +1,25 @@
+words	given	target	minimum	sets	example
+10	none	path	-	0	-
+10	none	input	-	0	-
+10	start	path	-	0	-
+10	start	input	-	0	-
+10	words	path	5	1	5 10 14 29 31
+10	words	input	5	1	5 10 14 29 31
+10	words_start	path	5	1	5 10 14 29 31
+10	words_start	input	5	1	5 10 14 29 31
+10	words_start_slots	path	5	1	5 10 14 29 31
+10	words_start_slots	input	5	1	5 10 14 29 31
+10	original	path	0	1	-
+10	original	input	0	1	-
+11	none	path	-	0	-
+11	none	input	-	0	-
+11	start	path	-	0	-
+11	start	input	-	0	-
+11	words	path	5	1	5 10 14 29 31
+11	words	input	5	1	5 10 14 29 31
+11	words_start	path	5	1	5 10 14 29 31
+11	words_start	input	5	1	5 10 14 29 31
+11	words_start_slots	path	5	1	5 10 14 29 31
+11	words_start_slots	input	5	1	5 10 14 29 31
+11	original	path	0	1	-
+11	original	input	0	1	-

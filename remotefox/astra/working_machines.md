@@ -564,3 +564,35 @@ against 453.4 expected with matched neighbours. Only four of
 1,900 complete multiword ZL lines pass, five after canonical
 REVA conversion. The numbers in the table have no established
 Latin names. [I588 gives the other examples and controls](../../data/results/2026-12-18_pointer_handoff/README.md).
+
+### Hide the spaces
+
+Cover the space in `qokchd ar` on f40r.5. After copying `qo · k · ch`
+your finger is on pointer 4. You can finish the same string of signs
+in two ways. A slash marks a space.
+
+| Reading | Next two inputs | Pointers | Copy |
+|---|---|---|---|
+| Recorded `qokchd ar` | 10 / 3 | 3 / 3 | d / ar |
+| Try `qokch dar` | / 7 12 | / 4 3 | / da · r |
+
+Both readings leave your finger on **3**. Both take 28 inputs for
+the whole line. No amount of following text can tell these paths
+apart using the pointer alone. The visible space can.
+
+Here is an even smaller change on [f80v.22](https://voynich.rfox.eu/site/g/i/data/scans/f80v.jpg.html#f80v.22.3).
+Start on 1. Change just one input and move a space past `l`.
+
+| Reading | Inputs | Pointers |
+|---|---|---|
+| Recorded `ol chey dal` | 10 **14** / 12 4 16 / 11 | 1 **4** / 4 3 2 / 2 |
+| Try `o lchey dal` | 10 / **7** 12 4 16 / 11 | 1 / **1** 4 3 2 / 2 |
+
+Pointer 4 at slot 14 and pointer 1 at slot 7 both give `l`.
+At `ch` the two readings already agree again. Every word in
+both versions occurs at least 20 times on odd ZL folios.
+The second spacing is a test of the machine. It makes no claim
+about what the scribe wrote.
+
+[I590 counts the alternatives](../../data/results/2026-12-18_pointer_spaces/README.md)
+and shows which five spaces suffice on f40r.5 if you know the word count.

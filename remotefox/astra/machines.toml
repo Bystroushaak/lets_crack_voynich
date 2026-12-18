@@ -1,7 +1,7 @@
 # Read this first. Selected searches, not a list of all possible machines.
 # Each value gives the operation, evidence and limit. Look up I-codes in facts.
 # Compare the input, motion, readout, carried state and control before rerunning.
-as_of = 2026-12-17
+as_of = 2026-12-18
 facts = "docs/fakta/fakta.toml"
 theories = "docs/teorie/teorie.toml"
 proposals = "docs/hypotezy_agenti/mechanismus.md"
@@ -59,6 +59,7 @@ context = "I540–546 benchshift through benchwide. Endings matter. Crossing hom
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
 [simultaneous]
+spaces = "I590 pointer_spaces. Hide spaces under I588. Even with the start, word count and input length, f40r.5 allows 1279 input strings. Moving l on f80v.22 changes slot 14 to 7 and rejoins at ch. See swaps.tsv for 20 single-input swaps."
 handoff = "I588 pointer_handoff. Keep the last pointer at a space except initial inputs 10 and 13 select pointer 1. Unique 28-input path on f40r.5 with final dam. Only four complete multiword even ZL lines. No unique triple excess over matched neighbours. Standalone hold_last.py."
 count = "I587 pointer_count. Hidden i counts. Both readings fit every qoka?n site. 2022 correct vs 2021 for always ii. I586 is physically possible in the stored nearest-centre model, but its trigram comparison leaves only six escapes of advantage. See i586_reader_limits."
 cost = "I586 pointer_cost. Best ZL mark 17.5 degrees still needs 7489/73722 outside signs with word resets. Pointer 3 slot 1 copies q, qo or qok according to the next piece. Fits qokain and qokaiin. Half-turn surplus vanishes with matched initials. Standalone lookahead.py."
