@@ -849,3 +849,6 @@ I587	✖	I	The I586 reader does not usefully recover a hidden i count between a 
 I588	⚠	I	Hold the last pointer across a space except before inputs 10 or 13, which select pointer 1. This writes all eleven words of f40r.5 in IT and canonical REVA in 28 inputs	2026-12-18_pointer_handoff
 I589	✔	E	A line opening is a mixture of an added sign and a word selected for its first sign	2026-12-18_line_openings_replication
 I590	✖	I	The I588 reader cannot uniquely recover the input on f40r.5 with spaces hidden. Moving one boundary changes two input slots and restores the same pointer	2026-12-18_pointer_spaces
+I591	⚠	I	A second disc follows input turns within words. At zero, return to pointer 2. Only this rule of 120 keeps both I590 examples and blocks their proposed alternatives from home	2026-12-18_pointer_follower
+I592	⚠	I	Three marks on a second disc let daror decide between qokal shedar and qokalsh edar on f77r.25 after identical inputs for dal chedy	2026-12-18_pointer_delay
+I593	⚠	I	Under the I592 table the slot 10 override makes dy and daiin impossible after any word space. A free first pointer hides the conflict	2026-12-18_pointer_start
