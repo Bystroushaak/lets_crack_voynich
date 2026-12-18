@@ -1,0 +1,7 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+('clip', 'follow', 3, 1, 1079) short 96 exhaustive comparisons
+('pair', 'follow', 2, -1, 173) short 96 exhaustive comparisons
+('pair', 'follow', 2, -1, 174) relax 96 exhaustive comparisons
+('pair', 'follow', 2, -1, 175) relax 96 exhaustive comparisons
+All three planted lengths recovered on both occurrences.

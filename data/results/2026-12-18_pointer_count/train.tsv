@@ -1,0 +1,5 @@
+fold	kind	lines	signs	start	schedule	offset	direction	tenths	escapes	ties
+1	short	560	18141	pair	follow	2	-1	173	2581	2
+0	short	608	20144	pair	follow	2	-1	173	2996	2
+1	relax	560	18141	pair	follow	2	-1	174	1894	1
+0	relax	608	20144	pair	follow	2	-1	174	2209	1

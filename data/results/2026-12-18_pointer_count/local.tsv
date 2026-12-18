@@ -1,0 +1,19 @@
+rule	h	arm	slot	ray	selected	sign	arc	prefixes
+original	173	2	12	1691	95	p	95	p pa pai
+original	173	2	14	1579	92	a	-1	a ar aro
+original	174	2	12	1692	95	p	96	p pa pai
+original	174	2	14	1580	92	a	-1	a ar aro
+original	175	2	12	1693	96	a	96	ai aii
+original	175	2	14	1581	92	a	-1	ar aro
+forward	173	2	12	1691	95	p	95	p pa pai
+forward	173	2	14	1579	92	a	-1	a ar aro
+forward	174	2	12	1692	96	a	96	ai aii
+forward	174	2	14	1580	92	a	-1	ar aro
+forward	175	2	12	1693	96	a	96	ai aii
+forward	175	2	14	1581	92	a	-1	ar aro
+arc	173	2	12	1691	95	p	95	p pa pai
+arc	173	2	14	1579	92	a	-1	a ar aro
+arc	174	2	12	1692	96	a	96	ai aii
+arc	174	2	14	1580	92	a	-1	ar aro
+arc	175	2	12	1693	96	a	96	ai aii
+arc	175	2	14	1581	92	a	-1	ar aro
