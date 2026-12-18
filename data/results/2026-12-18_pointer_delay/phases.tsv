@@ -1,0 +1,46 @@
+src	rule	loc	pair	delta	start	reserved	result	shared	old	new	suffix	recorded	shifted	both	neither	old_letters	new_letters
+zl	5	f30r.12	5	1	5	0	recorded	0	chkeaiin dar	chkeaiind ar	chor	0 5	3	-	1 2 4 6 7 8 9 10 11 12 13 14 15 16	a ch e k l n p r sh	-
+zl	3	f30r.12	5	1	5	0	recorded	0	chkeaiin dar	chkeaiind ar	chor	0	-	-	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch e k l n p r sh	-
+zl	3	f39r.7	1	1	1	0	recorded	0	dchdar chedy	dchdarch edy	cholal	0 15	6	1 2 3 4 5 7 8 9 10 11 12 13 14 16	-	l r	-
+zl	3	f50r.4	2	1	2	0	shifted	0	qokas chedy	qokasch edy	qokchdy	6 8	0	1 2 3 4 5 7 9 10 11 12 13 14 15 16	-	-	ch e m v y
+zl	5	f58v.31	2	1	2	0	shifted	1	chor kar	chork ar	okal qokeey	2	0	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch d e k l m n p r sh	ch e m v y
+zl	3	f58v.31	2	1	2	0	shifted	1	chor kar	chork ar	okal qokeey	2	0	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch d e k l m n p r sh	ch e m v y
+zl	5	f83v.25	3	-1	2	0	shifted	0	shey otechd ar	shey otech dar	okol	7	0 5	-	1 2 3 4 6 8 9 10 11 12 13 14 15 16	d k t	a ch d e k l n p r sh t
+zl	3	f85r1.15	9	1	8	0	recorded	0	cheokaiin ol keeo	cheokaiin olk eeo	dal	0 6	1 14	2 3 4 5 7 8 9 10 11 12 13 15 16	-	l r	d e k m r
+zl	3	f85r2.18	3	-1	3	0	recorded	0	qokal chdy	qoka lchdy	sary	0	15	-	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16	ch e m v y	-
+zl	3	f103v.19	4	1	4	0	recorded	0	chalkar cheeey	chalkarch eeey	l	0	5	-	1 2 3 4 6 7 8 9 10 11 12 13 14 15 16	a ch e i k l o s t	ch e m o v y
+zl	3	f104r.35	4	-1	4	0	shifted	0	qodal chey	qoda lchey	chol	7 15	0 4	1 2 3 5 6 8 9 10 11 12 13 14 16	-	-	a ch e k l n p r sh
+zl	3	f104v.7	8	1	8	0	recorded	0	o chedy	och edy	cheedy	0 15	14	1 2 3 4 5 6 7 8 9 10 11 12 13 16	-	ch e m v y	-
+zl	3	f107r.19	8	1	8	0	recorded	0	dy cheeody	dych eeody	okeeey	0 14	10 11	1 2 3 4 5 6 7 8 9 12 13 15 16	-	a ch e k l m n p r sh v y	a ch e k l n p r sh
+zl	5	f108r.33	5	-1	5	0	shifted	1	okeol chdy	okeo lchdy	okar okedy	12 16	0 8	1 2 3 4 5 6 7 9 10 11 13 14 15	-	a k	ch e m v y
+zl	3	f108r.33	5	-1	5	0	shifted	1	okeol chdy	okeo lchdy	okar okedy	3 12 16	0 4 8	1 2 5 6 7 9 10 11 13 14 15	-	-	ch e m v y
+zl	5	f111v.20	2	-1	2	0	recorded	0	qokal shar	qoka lshar	qoteal	0	11	-	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16	l r	d e k m r
+zl	3	f111v.20	2	-1	2	0	recorded	0	qokal shar	qoka lshar	qoteal	0	11	-	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16	l r	d e k m r
+zl	5	f111v.20	2	1	2	0	recorded	0	qokal shar	qokalsh ar	qoteal	0	1 2	-	3 4 5 6 7 8 9 10 11 12 13 14 15 16	l r	d e k m r
+zl	3	f111v.20	2	1	2	0	recorded	0	qokal shar	qokalsh ar	qoteal	0	1 2	-	3 4 5 6 7 8 9 10 11 12 13 14 15 16	l r	d e k m r
+it	5	f30r.12	5	1	5	0	recorded	0	chkeaiin dar	chkeaiind ar	chor	0 5	3	-	1 2 4 6 7 8 9 10 11 12 13 14 15 16	a ch e k l n p r sh	-
+it	3	f30r.12	5	1	5	0	recorded	0	chkeaiin dar	chkeaiind ar	chor	0	-	-	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch e k l n p r sh	-
+it	3	f39r.7	1	1	1	0	recorded	0	dchdar chedy	dchdarch edy	cholal	0 15	6	1 2 3 4 5 7 8 9 10 11 12 13 14 16	-	l r	-
+it	3	f40r.5	7	-1	2	1	recorded	2	qokar okar okol ol chedy qokchd ar	qokar okar okol ol chedy qokch dar	ar or dam	0 5	-	1 2 3 4 7 8 9 10 11 12 13 15	6 14 16	d e k m r	-
+it	5	f40r.5	7	-1	1	1	recorded	2	lokar qokar okar okol ol chedy qokchd ar	lokar qokar okar okol ol chedy qokch dar	ar or dam	0 5	7	1 2 3 4 8 9 10 11 12 13 14 15 16	6	d e k m r	l r
+it	3	f41r.7	5	1	4	0	shifted	2	qokeody ykedy chkedy	qokeody ykedych kedy	qokedy chedy qokedy	4 5	0 1	3 6 7 8 9 10 11 12 13 14 15 16	2	-	ch e m v y
+it	5	f58v.31	2	1	2	0	shifted	1	chor kar	chork ar	okal qokeey	2	0	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch d e k l m n p r sh	ch e m v y
+it	3	f58v.31	2	1	2	0	shifted	1	chor kar	chork ar	okal qokeey	2	0	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	a ch d e k l m n p r sh	ch e m v y
+it	3	f66v.4	8	-1	8	0	shifted	0	kodal chekal	koda lchekal	dal	15	0 12	1 2 3 4 5 6 7 8 9 10 11 13 14 16	-	d e k m r	l r
+it	5	f83v.25	3	-1	2	0	shifted	0	shey otechd ar	shey otech dar	okol	7	0 5	-	1 2 3 4 6 8 9 10 11 12 13 14 15 16	d k t	a ch d e k l n p r sh t
+it	3	f85r2.18	3	-1	3	0	recorded	0	qokal chdy	qoka lchdy	sary	0	15	-	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16	ch e m v y	-
+it	3	f89r2.24	4	-1	4	0	recorded	0	qokeol chey	qokeo lchey	eeeokor	0	16	-	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15	a ch e k l n p r sh	d k t
+it	5	f89v1.10	9	1	6	0	recorded	0	daiin chekal dal s chear	daiin chekal dal sch ear	qotam	0	8	-	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16	d e k m r	a ch e k l n p r sh
+it	3	f89v1.10	9	1	6	0	recorded	0	daiin chekal dal s chear	daiin chekal dal sch ear	qotam	0	8 10	-	1 2 3 4 5 6 7 9 11 12 13 14 15 16	d e k m r	a ch e k l n p r sh
+it	3	f104r.35	4	-1	4	0	shifted	0	qodal chey	qoda lchey	chol	7 15	0 4	1 2 3 5 6 8 9 10 11 12 13 14 16	-	-	a ch e k l n p r sh
+it	3	f107r.19	8	1	8	0	recorded	0	dy cheeody	dych eeody	okeeey	0 14	10 11	1 2 3 4 5 6 7 8 9 12 13 15 16	-	a ch e k l m n p r sh v y	a ch e k l n p r sh
+it	5	f108r.33	5	-1	5	0	shifted	1	okeol chdy	okeo lchdy	okar okedy	12 16	0 8	1 2 3 4 5 6 7 9 10 11 13 14 15	-	a k	ch e m v y
+it	3	f108r.33	5	-1	5	0	shifted	1	okeol chdy	okeo lchdy	okar okedy	3 12 16	0 4 8	1 2 5 6 7 9 10 11 13 14 15	-	-	ch e m v y
+it	3	f111r.37	3	-1	3	0	shifted	1	lcheeol keeol	lcheeo lkeeol	lkeeedy qokeey	5 7 14	0 2 10	1 3 4 6 8 9 11 12 13 15 16	-	-	ch e m v y
+it	3	f111r.37	3	1	3	0	shifted	1	lcheeol keeol	lcheeolk eeol	lkeeedy qokeey	3 5 15	0 2 10	1 4 6 7 8 9 11 12 13 14 16	-	-	ch e m v y
+it	3	f111r.37	4	-1	3	0	shifted	0	lcheeol keeol lkeeedy	lcheeol keeo llkeeedy	qokeey	6 14	0 2	1 3 4 5 7 8 9 11 12 13 15 16	10	-	ch e m v y
+it	5	f111v.20	2	-1	2	0	recorded	0	qokal shar	qoka lshar	qoteal	0	11	-	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16	l r	d e k m r
+it	3	f111v.20	2	-1	2	0	recorded	0	qokal shar	qoka lshar	qoteal	0	11	-	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16	l r	d e k m r
+it	5	f111v.20	2	1	2	0	recorded	0	qokal shar	qokalsh ar	qoteal	0	1 2	-	3 4 5 6 7 8 9 10 11 12 13 14 15 16	l r	d e k m r
+it	3	f111v.20	2	1	2	0	recorded	0	qokal shar	qokalsh ar	qoteal	0	1 2	-	3 4 5 6 7 8 9 10 11 12 13 14 15 16	l r	d e k m r
+it	3	f111v.27	9	-1	9	0	shifted	0	qokl chey	qok lchey	qokl	2 10	0 4	1 3 5 6 7 8 9 11 12 13 14 15 16	-	-	a ch e k l n p r sh

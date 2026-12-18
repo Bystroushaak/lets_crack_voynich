@@ -1,0 +1,17 @@
+src	rule	policy	tests	shifts	recorded	shifted	open	neither	late_recorded	late_shifted	late_agreed	conflicts
+zl	5	pair	392	392	3	2	17	370	0	2	2	0
+zl	5	previous	93	93	0	1	5	87	0	0	0	0
+zl	5	line	57	57	0	0	1	56	0	0	0	0
+zl	5	all	527	435	3	3	22	499	0	2	2	0
+zl	3	pair	345	345	8	4	17	316	0	2	2	0
+zl	3	previous	85	85	1	0	4	80	0	0	0	0
+zl	3	line	40	40	1	0	1	38	0	0	0	0
+zl	3	all	458	388	9	4	21	424	0	2	2	0
+it	5	pair	387	387	3	2	18	364	0	2	2	0
+it	5	previous	87	87	0	1	4	82	0	0	0	0
+it	5	line	52	52	0	0	1	51	0	0	0	0
+it	5	all	512	426	4	3	22	483	0	2	2	0
+it	3	pair	351	351	7	7	16	321	0	4	2	0
+it	3	previous	76	76	0	2	3	71	0	1	0	0
+it	3	line	40	40	1	0	1	38	0	0	0	0
+it	3	all	457	389	8	9	19	421	0	5	2	0

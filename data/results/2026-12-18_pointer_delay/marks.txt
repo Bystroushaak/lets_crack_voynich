@@ -1,0 +1,25 @@
+original +1 1024 (2, 1)
+original +2 128 (3, 1)
+original +3 0 -
+original P1 0 -
+original P2 11264 (1, 1)
+original P3 2544 (2, 1)
+original P4 0 -
+original mixed 2663364513536 (1, 1)
+delayed +1 0 -
+delayed +2 0 -
+delayed +3 7168 (2, 3)
+delayed P1 0 -
+delayed P2 4608 (2, 2)
+delayed P3 0 -
+delayed P4 0 -
+delayed mixed 19785572155392 (2, 38)
+all +1 0 -
+all +2 0 -
+all +3 0 -
+all P1 0 -
+all P2 0 -
+all P3 0 -
+all P4 0 -
+all mixed 8021499904 (3, 1)
+minimal programs 1 ['9:P4 12:+1 14:+3']

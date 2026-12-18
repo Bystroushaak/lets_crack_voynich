@@ -1,0 +1,8 @@
+{'marks': 0, 'programs': 1, 'f40r.5': 0, 'f80v.22': 0, 'f58v.31': 0, 'f108r.33': 0}
+{'marks': 1, 'programs': 119, 'f40r.5': 5, 'f80v.22': 1, 'f58v.31': 0, 'f108r.33': 0}
+{'marks': 2, 'programs': 6664, 'f40r.5': 419, 'f80v.22': 94, 'f58v.31': 0, 'f108r.33': 0}
+{'marks': 3, 'programs': 233240, 'f40r.5': 16471, 'f80v.22': 3965, 'f58v.31': 48, 'f108r.33': 1}
+0 {'0_neither': 454, 'tail': 558, '1_neither': 493, '0_split': 88, '1_split': 21, '0_joined': 113, '0_both': 75, '1_both': 19, '1_joined': 25}
+3 {'0_neither': 473, 'tail': 558, '1_neither': 498, '0_split': 69, '1_split': 17, '0_both': 109, '1_both': 26, '1_joined': 17, '0_joined': 79}
+5 {'0_neither': 446, 'tail': 558, '1_neither': 489, '0_split': 96, '1_split': 23, '0_joined': 122, '0_both': 66, '1_both': 11, '1_joined': 35}
+three {'0_neither': 456, 'tail': 558, '1_neither': 494, '0_split': 86, '1_split': 21, '0_joined': 113, '0_both': 75, '1_joined': 27, '1_both': 16}

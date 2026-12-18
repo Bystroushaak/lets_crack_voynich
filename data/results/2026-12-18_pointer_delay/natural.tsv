@@ -1,0 +1,741 @@
+loc	begin	end	zl	it	change	common_tail	unique_5	result_5	unique_3	result_3
+f100r.24	24	30	yk sheey	yksheey	split_or_join	-	0	ineligible	0	ineligible
+f100r.24	30	38	cholsheody	chol sheody	split_or_join	sai cheol raiin	0	ineligible	0	ineligible
+f100v.15	38	44	chotol s	chotols	split_or_join	-	0	ineligible	0	ineligible
+f100v.16	12	20	eeoseeo s	eeoseeos	split_or_join	sheeo okeol ches okeor okeol dy	0	ineligible	0	ineligible
+f102r1.14	35	38	s or	sor	split_or_join	oeeaiin	1	ineligible	1	ineligible
+f102r1.15	32	40	ykeeykam	ykeey kam	split_or_join	-	1	ineligible	3	ineligible
+f102r1.9	26	37	lshodykeodal	lshody keodal	split_or_join	qokshdy sy	0	ineligible	0	ineligible
+f102r2.4	12	17	oldor	ol dor	split_or_join	okol cheodor sor airam	0	ineligible	0	ineligible
+f103r.11	13	20	lolshedy	lol shedy	split_or_join	okain chey qorain shey otoy qokeol key daikhyky	0	ineligible	0	ineligible
+f103r.18	24	34	oteeylshedy	oteey lshedy	split_or_join	okain qokain qokalshedy oteys	0	ineligible	0	ineligible
+f103r.22	42	47	chep ar	chepar	split_or_join	otar opchy	3	ineligible	3	ineligible
+f103r.4	26	32	chdar ol	chdarol	split_or_join	loty	2	ineligible	2	ineligible
+f103r.4	36	44	chedaraly	chedar aly	split_or_join	-	2	ineligible	2	ineligible
+f103r.40	20	26	shodyol	shody ol	split_or_join	aiin otedy qoteey lotar otam	3	ineligible	3	ineligible
+f103r.41	26	31	shet sho	shetsho	split_or_join	-	0	ineligible	0	ineligible
+f103r.41	31	36	keeo s	keeos	split_or_join	shey qokeedy qokal dal	1	ineligible	1	ineligible
+f103r.45	45	50	ltar y	ltary	split_or_join	-	0	ineligible	0	ineligible
+f103r.47	5	11	okeeo l	okeeol	split_or_join	lchey qokaly lcheedy oloraiin	2	ineligible	3	ineligible
+f103r.50	5	9	l shey	lshey	split_or_join	qol cheey chey qokeey okeey qokain cheey qotain	2	ineligible	3	ineligible
+f103v.12	23	26	l ol	lol	split_or_join	shedy pchor pchedy pol sheedy opalam	0	ineligible	0	ineligible
+f103v.22	10	19	qotalsheey	qotal sheey	split_or_join	oloiin oleeedy qokain shedy qokey	0	ineligible	0	ineligible
+f103v.34	14	20	qok shey	qokshey	split_or_join	qokaiin checkhy otedy lshey lchdy	2	ineligible	2	ineligible
+f103v.38	5	10	l chees	lchees	split_or_join	ol chey chey chol keechy	2	ineligible	3	ineligible
+f103v.42	4	11	sheykain	shey kain	split_or_join	chey rar arol chsaly	0	ineligible	0	ineligible
+f103v.45	31	36	or ain	orain	split_or_join	otar oly	0	ineligible	0	ineligible
+f104r.1	40	48	oteeochey	oteeo chey	split_or_join	qopchedy sain	0	ineligible	0	ineligible
+f104r.14	22	28	cheolor	cheo lor	split_or_join	saiin olkeechey otal ol oeeal	0	ineligible	0	ineligible
+f104r.15	18	28	otolkeechdy	otol keechdy	split_or_join	okal kaiin cheodaiin	1	ineligible	1	ineligible
+f104r.16	41	45	sh tey	shtey	split_or_join	yteedy shody	0	ineligible	0	ineligible
+f104r.18	30	39	otalkshedy	otal kshedy	split_or_join	-	0	ineligible	0	ineligible
+f104r.23	2	10	sheockhey	sheo ckhey	split_or_join	chol kechdy okeedal lkain chol keeody otchor aiir chol kar alol	0	ineligible	0	ineligible
+f104r.24	41	50	chal keeedy	chalkeeedy	split_or_join	qokam	3	ineligible	3	ineligible
+f104r.29	0	9	ysheodaiin	ysheo daiin	split_or_join	shody yteedy cheedar or air cheoltar arodly	0	ineligible	0	ineligible
+f104r.43	48	53	oteo l	oteol	split_or_join	dal	3	ineligible	3	ineligible
+f104v.29	41	46	l chedy	lchedy	split_or_join	-	0	ineligible	0	ineligible
+f104v.29	46	51	l cheed	lcheed	split_or_join	chaim	0	ineligible	0	ineligible
+f104v.30	26	33	otair or	otairor	split_or_join	cheeody okcheey lkair ar ar adam	0	ineligible	0	ineligible
+f104v.31	0	9	y cheoraiin	ycheoraiin	split_or_join	cthey chol sheody qokair qoeey cheey lkeedy	0	ineligible	0	ineligible
+f104v.33	52	57	ar air	arair	split_or_join	ary	0	ineligible	0	ineligible
+f104v.44	5	10	y cheeo	ycheeo	split_or_join	chey okeeey qokeeey okeey okeey	0	ineligible	0	ineligible
+f104v.5	18	24	s airol	sairol	split_or_join	chedal	0	ineligible	0	ineligible
+f104v.7	19	25	cheo ain	cheoain	split_or_join	-	0	ineligible	0	ineligible
+f104v.7	25	30	o chedy	ochedy	split_or_join	cheedy chedy sol cheodalol	1	ineligible	1	ineligible
+f105r.11	4	9	o shedy	oshedy	split_or_join	otcheos oiiin al	0	ineligible	0	ineligible
+f105r.11	22	30	tchedarchy	tchedar chy	split_or_join	-	0	ineligible	0	ineligible
+f105r.11	30	38	fchos aiin	fchosaiin	split_or_join	polaiin polkeeey dyaiin	0	ineligible	0	ineligible
+f105r.12	5	12	yteeo dy	yteeody	split_or_join	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	0	ineligible	0	ineligible
+f105r.14	55	63	sheo lkeey	sheolkeey	split_or_join	-	0	ineligible	0	ineligible
+f105r.19	55	61	aiir al	aiiral	split_or_join	-	2	ineligible	2	ineligible
+f105r.20	0	5	s aiin	saiin	split_or_join	chey teol ykair paiir olkaiin olfaiin odar al airody al teedar dam	1	ineligible	0	ineligible
+f105r.22	40	45	r aiin	raiin	split_or_join	ylkaiin am ols	2	ineligible	3	ineligible
+f105r.30	20	25	y teey	yteey	split_or_join	tair cheody qokolky cheolkary	2	ineligible	3	ineligible
+f105r.33	29	35	ot okal	otokal	split_or_join	-	0	ineligible	0	ineligible
+f105r.33	35	42	or aiiin	oraiiin	split_or_join	qokaiin ar airod	0	ineligible	0	ineligible
+f105v.10	28	33	l kair	lkair	split_or_join	chedy	0	ineligible	0	ineligible
+f105v.10	37	42	s odar	sodar	split_or_join	air al oral odam	0	ineligible	1	ineligible
+f105v.20	45	52	kairodl	kair odl	split_or_join	lpaim	3	ineligible	1	ineligible
+f105v.21	21	30	cheot daiin	cheotdaiin	split_or_join	-	0	ineligible	0	ineligible
+f105v.21	30	42	qoek eeykeody	qoekeeykeody	split_or_join	qopaiin or aiikam	1	ineligible	1	ineligible
+f105v.27	13	22	qopcheo ain	qopcheoain	split_or_join	orkchdy daiin oteedy	0	ineligible	0	ineligible
+f105v.27	39	46	ko lkair	kol kair	one_sign	otaiilody	0	ineligible	0	ineligible
+f105v.34	47	54	lkldain	lkl dain	split_or_join	-	0	ineligible	0	ineligible
+f105v.36	37	43	dy daim	dydaim	split_or_join	chdaiin ockhhy	0	ineligible	0	ineligible
+f106r.13	47	56	daiinopal	daiin opal	split_or_join	-	2	ineligible	2	ineligible
+f106r.15	8	17	oteeo lchor	oteeolchor	split_or_join	shol tchedy chotar opchedy opches aiin okchdam	0	ineligible	0	ineligible
+f106r.17	27	36	aiinchodar	aiin chodar	split_or_join	-	2	ineligible	2	ineligible
+f106r.3	20	26	or cheos	orcheos	split_or_join	-	0	ineligible	0	ineligible
+f106r.30	16	20	sheo l	sheol	split_or_join	kain shor sar aiiry sheo al kairam	0	ineligible	0	ineligible
+f106r.34	44	52	qotarain	qotar ain	split_or_join	-	0	ineligible	0	ineligible
+f106r.38	12	20	sh o teeody	shoteeody	split_or_join	shotchey yteey sholfaiin opchdy lchdy dol	2	ineligible	2	ineligible
+f106r.41	4	10	alsheod	al sheod	split_or_join	shedy	2	ineligible	2	ineligible
+f106r.41	14	21	cholchedy	chol chedy	split_or_join	cheol shory	2	ineligible	2	ineligible
+f106r.6	13	20	otair or	otairor	split_or_join	qokeeo raiin	0	ineligible	0	ineligible
+f106r.6	31	42	qokeeolchedy	qokeeo lchedy	split_or_join	olchedy qokeol qoky	0	ineligible	0	ineligible
+f106v.13	0	12	olkeealkchedy	olkeeal kchedy	split_or_join	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	0	ineligible	0	ineligible
+f106v.19	0	5	darshy	dar shy	split_or_join	otaiin otal chedy	0	ineligible	0	ineligible
+f106v.19	19	23	r ain	rain	split_or_join	olaiin otaiin sain	2	ineligible	2	ineligible
+f106v.21	10	20	cheo lchdaiin	cheolchdaiin	split_or_join	osaiin okal sheedy qokchedy	0	ineligible	0	ineligible
+f106v.22	39	50	shdykairylam	shdykairy lam	split_or_join	-	0	ineligible	0	ineligible
+f106v.26	38	42	aral	ar al	split_or_join	opchdy	2	ineligible	0	ineligible
+f106v.27	27	32	oarar	o arar	split_or_join	-	3	ineligible	3	ineligible
+f106v.28	50	55	otydy	oty dy	split_or_join	-	0	ineligible	0	ineligible
+f106v.35	16	22	qokcho l	qokchol	split_or_join	kchedy shdy kchedy chedy qockhey okaiin al	3	ineligible	3	ineligible
+f106v.40	18	25	dair air	dairair	split_or_join	opchedy pchdy kolchedy tcheodar podkor	0	ineligible	0	ineligible
+f106v.42	0	5	py chal	pychal	split_or_join	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	0	ineligible	0	ineligible
+f106v.44	15	23	keeyrain	keey rain	split_or_join	okeeo otaiin chedar oteedy otol oty	2	ineligible	0	ineligible
+f107r.10	50	54	alo m	alom	split_or_join	-	0	ineligible	0	ineligible
+f107r.24	8	16	okil cheol	okilcheol	split_or_join	kair lkain qokeeo kair dar	0	ineligible	0	ineligible
+f107r.24	38	46	aiinpchod	aiin pchod	split_or_join	lkaiiin olfy	1	ineligible	1	ineligible
+f107r.26	0	6	ol cheor	olcheor	split_or_join	shey cheey olcheol kaiin otair okal cheody	0	ineligible	0	ineligible
+f107r.28	43	50	ykalkal	ykal kal	split_or_join	-	0	ineligible	0	ineligible
+f107r.29	0	11	olkeeolkeeo	olkeeo lkeeo	split_or_join	ar shol	0	ineligible	0	ineligible
+f107r.31	36	41	r aiin	raiin	split_or_join	chain yols	2	ineligible	3	ineligible
+f107r.4	23	32	deeoltedy	deeo ltedy	split_or_join	otar ain chady otokcho qoked okchedy	0	ineligible	0	ineligible
+f107r.50	26	32	y taiin	ytaiin	split_or_join	lkl lfchal pchdy pal tar	0	ineligible	0	ineligible
+f107r.51	9	15	ol cheey	olcheey	split_or_join	otal otal ol otchy qoky otaily	1	ineligible	1	ineligible
+f107r.6	20	27	daiinar	daiin ar	split_or_join	oteey lteey chedaiin okchey otaiin am	3	ineligible	3	ineligible
+f107v.21	44	50	otalal	otal al	split_or_join	-	1	ineligible	1	ineligible
+f107v.26	37	44	olkeeo r	olkeeor	split_or_join	ar al oldy	0	ineligible	0	ineligible
+f107v.28	0	5	y cheor	ycheor	split_or_join	cheol lcheedy raraiin	0	ineligible	0	ineligible
+f107v.31	18	26	qe okeody	qeokeody	split_or_join	qokeedy rary	0	ineligible	0	ineligible
+f107v.33	39	45	y kaiin	ykaiin	split_or_join	aldy	0	ineligible	0	ineligible
+f107v.37	7	11	o kal	okal	split_or_join	chedy qolkeey lpcheedy qokol rol keedy okaiin otary	0	ineligible	1	ineligible
+f107v.41	16	21	l cheey	lcheey	split_or_join	qokchey oteey	0	ineligible	0	ineligible
+f107v.41	32	38	lkeeo l	lkeeol	split_or_join	lkeedy qokeey lkain	3	ineligible	3	ineligible
+f107v.42	0	5	or ain	orain	split_or_join	oloeeey qokain	0	ineligible	0	ineligible
+f107v.46	12	19	qolaiin	qol aiin	split_or_join	al chedy kedy qoteey oteey	0	ineligible	0	ineligible
+f107v.46	40	51	qokeeylkain	qokeey lkain	split_or_join	-	0	ineligible	0	ineligible
+f107v.48	42	48	aiinal	aiin al	split_or_join	-	1	ineligible	1	ineligible
+f107v.49	0	9	ycheosaiin	ycheo saiin	split_or_join	oekey chey qokeey	0	ineligible	0	ineligible
+f107v.49	23	28	y cheey	ycheey	split_or_join	dy qoy	3	ineligible	3	ineligible
+f107v.9	31	38	y lkaiin	ylkaiin	split_or_join	qoky lkal tar aty	0	ineligible	0	ineligible
+f108r.11	46	54	otalaiin	otal aiin	split_or_join	oly	0	ineligible	0	ineligible
+f108r.15	41	48	d iirain	diir ain	long_move	okain	0	ineligible	0	ineligible
+f108r.20	14	21	cholcheey	chol cheey	split_or_join	dalkar okedy	2	ineligible	2	ineligible
+f108r.21	11	20	lkealshedy	lkeal shedy	split_or_join	shokal keedy qotedy qopchedy otal dkedam	0	ineligible	0	ineligible
+f108r.25	0	6	y cheeor	ycheeor	split_or_join	aiin okeey cheol chedy opchsd opchedy alkedy	0	ineligible	0	ineligible
+f108r.25	40	47	al lkeam	allkeam	split_or_join	ol rain al	0	ineligible	0	ineligible
+f108r.39	0	5	poro l	porol	split_or_join	tedo lchdain qokar otedy otarar yty sho qotedy oteedy okedy	0	ineligible	0	ineligible
+f108r.4	21	26	chedor	ched or	split_or_join	sheeky	2	ineligible	2	ineligible
+f108r.46	6	13	qokeed y	qokeedy	split_or_join	qokey otedy okedy qokaiin cheodar cheey qokedy al	2	ineligible	2	ineligible
+f108r.48	6	12	qokeo l	qokeol	split_or_join	okeol keol dain ar otedy qokedy qokeedy qokeedy lchdy	3	ineligible	3	ineligible
+f10r.3	5	9	o tchy	otchy	split_or_join	daiin chocthy qotchy chol or yty dy dy	0	ineligible	0	ineligible
+f10r.7	9	16	y kchaiin	ykchaiin	split_or_join	yty daiin cth dain dair am	0	ineligible	0	ineligible
+f10v.3	11	15	ol ty	olty	split_or_join	chol dy	0	ineligible	0	ineligible
+f10v.5	30	37	qokchy ky	qokchyky	split_or_join	-	0	ineligible	0	ineligible
+f10v.6	29	36	chor aiin	choraiin	split_or_join	-	0	ineligible	0	ineligible
+f10v.7	5	9	chy ky	chyky	split_or_join	chol cheky daiin dain chckhan	0	ineligible	0	ineligible
+f111r.21	21	25	ox o r	oxor	split_or_join	shey chey	0	ineligible	0	ineligible
+f111r.21	31	38	ky deedy	kydeedy	split_or_join	cheo dain sheet ar al l cheotydy	0	ineligible	0	ineligible
+f111r.22	4	10	l keedy	lkeedy	split_or_join	dal tched checkhey okey	0	ineligible	0	ineligible
+f111r.22	28	33	qo ain	qoain	split_or_join	-	0	ineligible	0	ineligible
+f111r.22	33	39	qo chedy	qochedy	split_or_join	qokeor okeey	3	ineligible	3	ineligible
+f111r.22	50	59	keo cthedy	keocthedy	split_or_join	qokey	0	ineligible	0	ineligible
+f111r.25	24	31	qokeeo s	qokeeos	split_or_join	chedar alal oikhy oxar aiin odaiin chody	0	ineligible	0	ineligible
+f111r.26	45	50	l chedy	lchedy	split_or_join	qokeedy qoteedaiin	0	ineligible	0	ineligible
+f111r.27	47	58	chedyteedain	chedy teedain	split_or_join	olkal	0	ineligible	0	ineligible
+f111r.32	15	20	l keey	lkeey	split_or_join	tear qoteey qotain	0	ineligible	0	ineligible
+f111r.32	36	45	cho lkeeedy	cholkeeedy	split_or_join	lchechdy qokechy	2	ineligible	2	ineligible
+f111r.37	7	13	l cheeol	lcheeol	split_or_join	keeol lkeeedy qokeey	2	ineligible	3	ineligible
+f111r.37	31	37	l keedy	lkeedy	split_or_join	-	0	ineligible	0	ineligible
+f111r.37	37	42	l kedy	lkedy	split_or_join	okeal kain chckhy ltedy	0	ineligible	0	ineligible
+f111r.40	55	61	lainal	lain al	split_or_join	-	0	ineligible	0	ineligible
+f111r.45	0	4	oain	o ain	split_or_join	ain keeey teed checkhed iir okeey lkeeey okeeo lkeey lkeey lkeedy qoky	0	ineligible	0	ineligible
+f111r.50	5	10	l chedy	lchedy	split_or_join	cheekain qokeeokain chckhy cheal keel qokain chckhal lkal	0	ineligible	0	ineligible
+f111r.53	26	33	alolshey	alol shey	split_or_join	qokaiin	0	ineligible	0	ineligible
+f111r.53	40	49	chcthydain	chcthy dain	split_or_join	-	0	ineligible	0	ineligible
+f111r.9	47	55	chedyteey	chedy teey	split_or_join	dal lam	1	ineligible	1	ineligible
+f111v.22	42	49	okalchey	okal chey	split_or_join	lkeeey	2	ineligible	2	ineligible
+f111v.32	37	42	l cheey	lcheey	split_or_join	-	0	ineligible	0	ineligible
+f111v.32	42	47	charan	char an	split_or_join	-	0	ineligible	0	ineligible
+f111v.38	5	10	o aiin	oaiin	split_or_join	checkhey otain qotl chear chedy qokeey okeedy lkeey	1	ineligible	0	ineligible
+f111v.4	19	27	alo lshedy	alolshedy	split_or_join	qotedy qokedar oteedy okedy chedy lkam	0	ineligible	0	ineligible
+f111v.41	5	10	l chedy	lchedy	split_or_join	teeedy lkeey oteedy okedy chedy qokeey checthy qotal	0	ineligible	0	ineligible
+f111v.46	46	55	qotainaly	qotain aly	split_or_join	-	0	ineligible	0	ineligible
+f111v.51	18	26	okal aiin	okalaiin	split_or_join	choty chckhy	2	ineligible	2	ineligible
+f111v.7	22	28	fcheeo l	fcheeol	split_or_join	kain okeey l lcheedy otal kain chedain al	0	ineligible	0	ineligible
+f111v.8	28	33	l keey	lkeey	split_or_join	qokain checkhy chedar am	0	ineligible	0	ineligible
+f111v.9	14	19	l kedy	lkedy	split_or_join	cheolkeey lkey okeey qokeey qokey qokain am	0	ineligible	0	ineligible
+f112r.14	0	6	soarar	soar ar	split_or_join	al chey otaiin okeedy qokeey	0	ineligible	0	ineligible
+f112r.34	0	6	pair ar	pairar	split_or_join	-	0	ineligible	0	ineligible
+f112r.34	6	11	l shdar	lshdar	split_or_join	okechedy qokar aram qotedy araiin qokchdy opary	2	ineligible	3	ineligible
+f112r.43	5	10	r aiin	raiin	split_or_join	okar opor aiin ycheedy qeedar yteeey sheor oteeg	2	ineligible	3	ineligible
+f112r.5	5	10	o kody	okody	split_or_join	otody otal okeeey otar am oain oy	2	ineligible	3	ineligible
+f112r.6	30	39	oteeyoram	oteey oram	split_or_join	-	0	ineligible	0	ineligible
+f112r.7	17	22	l oeey	loeey	split_or_join	keey qokeey	0	ineligible	0	ineligible
+f112r.7	32	41	oteedyram	oteedy ram	split_or_join	-	0	ineligible	0	ineligible
+f112v.25	29	36	l keeedy	lkeeedy	split_or_join	cheey lor eeedy qokeey	2	ineligible	3	ineligible
+f112v.3	27	34	l keeody	lkeeody	split_or_join	sheedy qotam	2	ineligible	3	ineligible
+f112v.32	50	55	r aify	raify	split_or_join	-	0	ineligible	0	ineligible
+f112v.46	23	28	char am	charam	split_or_join	chey kain chdal okaiin daldy	1	ineligible	1	ineligible
+f112v.7	21	29	oees aiin	oeesaiin	split_or_join	oteor opchdar opary	0	ineligible	0	ineligible
+f113r.12	0	6	y shoain	yshoain	split_or_join	qoeey qoaiin shol lkeeoar chodaiin otam	0	ineligible	0	ineligible
+f113r.12	38	45	chos aiin	chosaiin	split_or_join	-	0	ineligible	0	ineligible
+f113r.17	15	21	qok chol	qokchol	split_or_join	chedaiin qoky chokain chotar chokar char alom	2	ineligible	2	ineligible
+f113r.2	54	63	ykolairol	ykol air ol	split_or_join	-	0	ineligible	0	ineligible
+f113r.20	8	16	qokeeoar	qokeeo ar	split_or_join	shoteol lklcheol qokar chdain cphoithy chor aiin ckhydy	0	ineligible	0	ineligible
+f113r.27	20	26	y raiin	yraiin	split_or_join	sheol tcheody tchey sheoky lpchedy qokam	0	ineligible	0	ineligible
+f113r.40	46	52	qo tchey	qotchey	split_or_join	taram	2	ineligible	3	ineligible
+f113r.48	0	9	tcho arorshy	tchoarorshy	split_or_join	qokaiin shey chckhhy sheolkchy qokeol kaiin checkhy ralchs	0	ineligible	0	ineligible
+f113r.49	40	44	lcho r	lchor	split_or_join	aiin otain al	0	ineligible	0	ineligible
+f113r.5	35	42	shos aiin	shosaiin	split_or_join	chckhy chdo okol chedy chedy	0	ineligible	0	ineligible
+f113r.8	6	16	cheoarkeeol	cheoar keeol	split_or_join	qokeey lkchey qokar chos shey qopchy rchsy chykeor otal	0	ineligible	0	ineligible
+f113v.10	12	19	otedyar	otedy ar	split_or_join	-	0	ineligible	0	ineligible
+f113v.10	19	23	aral	ar al	split_or_join	kedy qokeedy olar aiin kchey dal otor ar opchey ro	2	ineligible	0	ineligible
+f113v.14	47	53	o kaiin	okaiin	split_or_join	olo	2	ineligible	2	ineligible
+f113v.17	27	38	cthororaiin	cthor oraiin	split_or_join	yteeeor	0	ineligible	0	ineligible
+f113v.19	41	48	okal ched	okalched	split_or_join	lchal qckham	0	ineligible	0	ineligible
+f113v.2	48	54	ar aiin	araiin	split_or_join	okal cheyor	0	ineligible	1	ineligible
+f113v.27	0	6	y cheeo l	ycheeol	split_or_join	cheeo alkeedy	0	ineligible	0	ineligible
+f113v.32	0	4	sheo l	sheol	split_or_join	keey qokain char ar olar aiiin okar	0	ineligible	0	ineligible
+f113v.35	10	13	lo r	lor	split_or_join	chedy otain	0	ineligible	0	ineligible
+f113v.36	36	46	otchey p chedy	otcheypchedy	split_or_join	tsho lteam	0	ineligible	0	ineligible
+f113v.37	30	36	y daiin	ydaiin	split_or_join	-	2	ineligible	2	ineligible
+f113v.41	13	15	a r	ar	split_or_join	aiin cheody	0	ineligible	1	ineligible
+f113v.43	0	5	ycheo l	ycheol	split_or_join	keey lkeees or aiin otaiin chkain olar olchedy qok	0	ineligible	0	ineligible
+f113v.43	45	51	aiinos	aiin os	split_or_join	-	0	ineligible	0	ineligible
+f113v.45	23	27	ls ar	lsar	split_or_join	lkeey opchedy qokchdy ota aram	0	ineligible	0	ineligible
+f113v.46	0	7	o lkaiin	olkaiin	split_or_join	cheey lain al cheey	2	ineligible	3	ineligible
+f113v.48	0	5	y cheol	ycheol	split_or_join	cheey qol lsheedy qokaiin chedy kain qokeeedy lkaiin okal dy	0	ineligible	0	ineligible
+f114r.2	18	23	o kedy	okedy	split_or_join	okoeey	2	ineligible	2	ineligible
+f114r.2	29	34	r aiin	raiin	split_or_join	oor cheed ol keeed lkeeedam	2	ineligible	3	ineligible
+f114r.23	0	5	or cheo	orcheo	split_or_join	al taiin qokedaiin oeain al s ain ches	0	ineligible	0	ineligible
+f114r.34	5	12	o l kaiin	olkaiin	split_or_join	-	2	ineligible	3	ineligible
+f114r.34	12	16	y kar	ykar	split_or_join	chdar alkam	2	ineligible	3	ineligible
+f114r.36	12	19	otar ain	otarain	split_or_join	ykeodaiin qoeedaiin qokal sain otchedy qokar	0	ineligible	0	ineligible
+f114r.9	51	59	oarorold	oar orold	split_or_join	-	0	ineligible	0	ineligible
+f114v.13	11	17	s oiiin	soiiin	split_or_join	chcthain	0	ineligible	0	ineligible
+f114v.19	0	9	o shsodaiin	oshsodaiin	split_or_join	chotain qotar	0	ineligible	0	ineligible
+f114v.33	32	41	cheo ctheey	cheoctheey	split_or_join	qokeeo lkealy	0	ineligible	0	ineligible
+f114v.37	31	37	o kaiin	okaiin	split_or_join	chey tar arody	2	ineligible	2	ineligible
+f114v.40	3	7	cheo y	cheoy	split_or_join	oteey qotaiin	0	ineligible	0	ineligible
+f114v.40	19	23	cheo l	cheol	split_or_join	oteeey daiin oteey teeedy dm	0	ineligible	0	ineligible
+f115r.15	0	4	y cheo	ycheo	split_or_join	lkeodain chcthed qokar chedy qotain chody qotain cheol lkar air om	0	ineligible	0	ineligible
+f115r.20	48	52	keo r	keor	split_or_join	shey	2	ineligible	2	ineligible
+f115r.26	12	19	qoteeo s	qoteeos	split_or_join	ar aiiin chotchdy qodair sheol pchedy dal dalom	0	ineligible	0	ineligible
+f115r.29	45	52	ol chedyo	olchedyo	split_or_join	-	1	ineligible	1	ineligible
+f115r.3	0	7	qol cheol	qolcheol	split_or_join	chor od qol chedy qockheos cholor daar oraro	0	ineligible	0	ineligible
+f115r.30	22	26	r char	rchar	split_or_join	qokchar	2	ineligible	2	ineligible
+f115r.30	32	39	qolcheey	qol cheey	split_or_join	lkedy qotal	2	ineligible	2	ineligible
+f115r.34	4	10	l keeey	lkeeey	split_or_join	okeey raiin cheky	0	ineligible	0	ineligible
+f115r.39	0	4	y chey	ychey	split_or_join	keey qodain cheody qokor	0	ineligible	0	ineligible
+f115r.6	0	8	cheo ckhdy	cheockhdy	split_or_join	qotchdy qokedy qokar okeeeosaiin chl chedar chody qotar chedam chd	0	ineligible	0	ineligible
+f115r.7	0	7	dar chedy	darchedy	split_or_join	qotchy chedy chedar shey otain chorar	0	ineligible	0	ineligible
+f115r.8	14	21	ot chedar	otchedar	split_or_join	lor aiin qokain qoteeol dar ar al opchedy darom	0	ineligible	0	ineligible
+f115r.9	31	35	cheo r	cheor	split_or_join	ar cheor cheody	0	ineligible	0	ineligible
+f115v.15	40	43	r ar	rar	split_or_join	rodam	0	ineligible	0	ineligible
+f115v.16	4	11	ar oteey	aroteey	split_or_join	qoteol kar y sheo lkechdy qokar qokey lko rokeedy ld	0	ineligible	0	ineligible
+f115v.28	0	4	y chey	ychey	split_or_join	lcho lor chedy chol chedy chdy	0	ineligible	0	ineligible
+f115v.29	28	32	l shey	lshey	split_or_join	sheot shedy chteey lky raram	2	ineligible	3	ineligible
+f115v.35	22	27	al ches	alches	split_or_join	kcheo rain checthey lcham	0	ineligible	0	ineligible
+f115v.41	25	34	qotoee tchy	qotoeetchy	split_or_join	choiphy qopchyr	0	ineligible	0	ineligible
+f116r.14	4	11	cheychear	chey chear	split_or_join	ain	1	ineligible	1	ineligible
+f116r.14	14	17	chl l	chll	split_or_join	s oleedy	2	ineligible	2	ineligible
+f116r.18	13	17	r ain	rain	split_or_join	otedy opain lor oiin otain otar oteeedy ches	2	ineligible	2	ineligible
+f116r.18	53	56	ar y	ary	split_or_join	-	0	ineligible	1	ineligible
+f116r.19	47	50	ot y	oty	split_or_join	dain	2	ineligible	3	ineligible
+f116r.21	24	29	l rain	lrain	split_or_join	okain shckhy dtal orchcthdy lty	0	ineligible	0	ineligible
+f116r.28	36	39	l ky	lky	split_or_join	chedy oteedy lched	2	ineligible	3	ineligible
+f116r.29	19	22	chl l	chll	split_or_join	lkain chear aiin chl l keedy raraiin ory	2	ineligible	2	ineligible
+f116r.36	43	50	qokl ain	qoklain	split_or_join	-	0	ineligible	0	ineligible
+f116r.37	7	13	sheek l y	sheekly	split_or_join	oiin cheey lkeey olkeey lchey qoky lshedy cheam sham	0	ineligible	0	ineligible
+f116r.39	24	30	o l keey	olkeey	split_or_join	keeey lkeal or al lom	0	ineligible	0	ineligible
+f116r.40	37	44	l chey lchy	lcheylchy	split_or_join	-	0	ineligible	0	ineligible
+f116r.41	10	14	r ain	rain	split_or_join	sheain okain shey qokchy chckhy orain	2	ineligible	2	ineligible
+f116r.50	5	8	ch al	chal	split_or_join	chcthy chckhy qol ain ary	0	ineligible	0	ineligible
+f116r.7	0	7	pcholchdy	pchol chdy	split_or_join	teody otey qo qokain qoteey tokain otedy totol rotydy	0	ineligible	0	ineligible
+f11r.6	3	5	d s	ds	split_or_join	y otol chaiin ykchor dair chody cthy s daiin	0	ineligible	0	ineligible
+f11v.6	11	17	qot chor	qotchor	split_or_join	dy ddy cthor shy arg	1	ineligible	1	ineligible
+f11v.7	16	21	s chold	schold	split_or_join	-	1	ineligible	0	ineligible
+f13r.5	29	36	cfholdy	cfhol dy	split_or_join	-	0	ineligible	0	ineligible
+f13v.4	0	3	o l s	ols	split_or_join	chey okos oaiin okshy qocky	0	ineligible	0	ineligible
+f13v.6	30	36	dairod	dairo d	split_or_join	-	1	ineligible	1	ineligible
+f13v.8	22	27	o kald	okald	split_or_join	d	2	ineligible	2	ineligible
+f13v.8	28	34	y taiin	ytaiin	split_or_join	-	0	ineligible	0	ineligible
+f14r.1	0	8	pcho daiin	pchodaiin	split_or_join	chopol shoiin daiin dain	0	ineligible	0	ineligible
+f14r.10	24	30	okchydy	okchy dy	split_or_join	-	0	ineligible	0	ineligible
+f14r.11	22	29	ykeeyky	ykeey ky	split_or_join	-	0	ineligible	0	ineligible
+f14r.9	26	30	sho ty	shoty	split_or_join	dy	2	ineligible	2	ineligible
+f14v.4	27	34	dyoty ds	dyotyds	split_or_join	-	0	ineligible	0	ineligible
+f14v.6	17	23	dy dy dy	dydydy	split_or_join	chckhy dchyd n	0	ineligible	0	ineligible
+f14v.7	0	5	oy kshy	oykshy	split_or_join	-	0	ineligible	0	ineligible
+f14v.7	5	9	cho ty	choty	split_or_join	dydy odyd otchy	2	ineligible	2	ineligible
+f14v.7	21	25	o kchy	okchy	split_or_join	dshy dardy	0	ineligible	0	ineligible
+f15r.15	13	20	kol daky	koldaky	split_or_join	-	0	ineligible	0	ineligible
+f15r.6	3	10	ko kaiin	kokaiin	split_or_join	chdy saiin okear	2	ineligible	2	ineligible
+f15v.1	19	26	opchordy	opchor dy	split_or_join	-	0	ineligible	0	ineligible
+f15v.11	0	7	sol oiin	soloiin	split_or_join	cheor chol daiin cthy	0	ineligible	0	ineligible
+f15v.9	0	11	otchol octhol	otcholocthol	split_or_join	chol chol chody kan	0	ineligible	0	ineligible
+f16r.10	5	12	daly dal	dalydal	split_or_join	opchy fchol ypchocfy okal	2	ineligible	2	ineligible
+f16r.11	10	18	choty okchy	chotyokchy	split_or_join	cthy chy kchy	0	ineligible	0	ineligible
+f16r.12	0	7	dy cho kchy	dychokchy	split_or_join	shcthy shtshy sho tchokyd	0	ineligible	0	ineligible
+f16r.5	9	12	y kch	ykch	split_or_join	shocthy opchy ty ky	2	ineligible	3	ineligible
+f16r.6	25	32	d toaiin	dtoaiin	split_or_join	-	0	ineligible	0	ineligible
+f16r.7	17	22	s aiin	saiin	split_or_join	doal qoky	1	ineligible	0	ineligible
+f16v.10	5	9	chy dy	chydy	split_or_join	ykchy chckhy otain cthor cthy	2	ineligible	2	ineligible
+f16v.6	3	7	ch kar	chkar	split_or_join	oty chkar chol dairin	0	ineligible	0	ineligible
+f16v.8	19	25	qot char	qotchar	split_or_join	chor sholo	0	ineligible	0	ineligible
+f17r.12	0	5	ychod y	ychody	split_or_join	chotom	2	ineligible	2	ineligible
+f17v.19	18	24	cholchom	chol chom	split_or_join	-	0	ineligible	0	ineligible
+f18r.14	0	6	ychekch y	ychekchy	split_or_join	kchaiin	1	ineligible	1	ineligible
+f18r.8	16	22	okal dy	okaldy	split_or_join	dary	2	ineligible	2	ineligible
+f18v.3	0	4	orshy	or shy	split_or_join	qoky qoky chkchy qokshy qokam	0	ineligible	0	ineligible
+f19r.13	0	8	os octhor	osocthor	split_or_join	ytchor	0	ineligible	0	ineligible
+f19r.6	0	4	yshor	y shor	split_or_join	shy daiin otytchy daiin	0	ineligible	0	ineligible
+f19r.7	0	5	qok cho	qokcho	split_or_join	ky cthar dor chan dar	2	ineligible	2	ineligible
+f19r.9	12	18	tchy kchy	tchykchy	split_or_join	shdaiin	0	ineligible	0	ineligible
+f19v.14	0	11	otchol cheaiin	otcholcheaiin	split_or_join	cthol	1	ineligible	1	ineligible
+f1r.8	24	28	os chy	oschy	split_or_join	dain chor kos	0	ineligible	0	ineligible
+f1v.6	7	12	ctho l	cthol	split_or_join	shol okal dolchey chodo lol chy cthy	0	ineligible	0	ineligible
+f1v.8	0	7	okolshol	okol shol	split_or_join	kol kechy chol ky chol cthol chody chol daiin	0	ineligible	0	ineligible
+f1v.9	25	29	o tcho	otcho	split_or_join	dar shody	2	ineligible	2	ineligible
+f20r.11	16	22	qo tshey	qotshey	split_or_join	dchaiin	2	ineligible	3	ineligible
+f20r.11	28	34	chol ody	cholody	split_or_join	-	3	ineligible	3	ineligible
+f20r.2	0	5	chod ey	chodey	split_or_join	cthey chotol odaiir qotchy cthody chodchy	1	ineligible	1	ineligible
+f20r.7	0	7	ocho lshod	ocholshod	split_or_join	daiin choteol chol dol shol otaiin	0	ineligible	0	ineligible
+f20v.3	24	29	tolshy	tol shy	split_or_join	qotchy	0	ineligible	0	ineligible
+f21r.1	4	12	o eeockhy	oeeockhy	split_or_join	-	0	ineligible	0	ineligible
+f21r.1	12	18	o fychey	ofychey	split_or_join	ypchey qopcheody otaiin chan	0	ineligible	0	ineligible
+f21r.3	7	9	o l	ol	split_or_join	cheor chy qokchey chey keey dy	2	ineligible	3	ineligible
+f21r.4	18	27	o tolosheey	otolosheey	split_or_join	qocthey tolchory	0	ineligible	0	ineligible
+f21r.6	5	11	kol y ky	kolyky	split_or_join	chol kol qokeol	0	ineligible	0	ineligible
+f21r.6	23	28	chol ol	cholol	split_or_join	qoteeol dady	1	ineligible	1	ineligible
+f21r.9	20	26	sh cthey	shcthey	split_or_join	cthody cthy s	0	ineligible	0	ineligible
+f21v.7	8	16	cho l chaiin	cholchaiin	split_or_join	otchy s sheaiin	0	ineligible	0	ineligible
+f22r.3	12	16	o kchy	okchy	split_or_join	daiin cthol ctholo dar shain	0	ineligible	0	ineligible
+f22r.9	14	20	ctheo r	ctheor	split_or_join	oraiino	0	ineligible	0	ineligible
+f22v.5	3	9	y kcheor	ykcheor	split_or_join	daiin	0	ineligible	0	ineligible
+f23r.2	12	18	chk dain	chkdain	split_or_join	otchy lolchor daiin dam okchol	0	ineligible	0	ineligible
+f23r.2	41	46	dain g	daing	split_or_join	-	0	ineligible	0	ineligible
+f23r.6	4	8	y kor	ykor	split_or_join	qokaiin yky dar okol dchey daiidal dam ytcho ldals	0	ineligible	0	ineligible
+f23v.1	16	22	sho al dy	shoaldy	split_or_join	opchol otol ol chcphy qotchar s	0	ineligible	0	ineligible
+f24r.1	0	6	por or y	porory	split_or_join	chor opchar she cheol daiin or	0	ineligible	0	ineligible
+f24r.13	14	17	s ar	sar	split_or_join	-	3	ineligible	3	ineligible
+f24r.18	0	5	ycheol	y cheol	split_or_join	chol daiin chol s	0	ineligible	0	ineligible
+f24r.20	0	8	sam chorly	samchorly	split_or_join	-	0	ineligible	0	ineligible
+f24r.3	0	6	ycthar	y cthar	split_or_join	cthal okol qotar ckhy	0	ineligible	0	ineligible
+f24v.12	16	23	ok okchal	okokchal	split_or_join	-	2	ineligible	2	ineligible
+f24v.9	9	14	chor om	chorom	split_or_join	-	0	ineligible	0	ineligible
+f25v.1	8	12	qo ky	qoky	split_or_join	shy daiin qopchey otchey qofchor sos	2	ineligible	2	ineligible
+f25v.3	16	22	shcfho r	shcfhor	split_or_join	daiin dshey daiity	0	ineligible	0	ineligible
+f27r.8	6	10	t chol	tchol	split_or_join	dy	1	ineligible	0	ineligible
+f27r.8	12	16	t chey	tchey	split_or_join	dain chol dal	2	ineligible	3	ineligible
+f27v.5	4	9	sh keeo	shkeeo	split_or_join	-	0	ineligible	0	ineligible
+f27v.5	9	15	scho dar	schodar	split_or_join	shkol chotchy	2	ineligible	2	ineligible
+f27v.5	24	31	ctho dol	cthodol	split_or_join	-	0	ineligible	0	ineligible
+f28r.1	30	34	chy qo	chyqo	split_or_join	ldy	0	ineligible	0	ineligible
+f28r.5	4	10	otorchy	otor chy	split_or_join	kchoror chodaiin sho cthody okoy	0	ineligible	0	ineligible
+f28r.6	32	36	o kam	okam	split_or_join	-	0	ineligible	0	ineligible
+f29r.2	14	17	cho l	chol	split_or_join	chchoty choky chy ty dy	3	ineligible	3	ineligible
+f29r.8	6	12	shosheky	sho sheky	split_or_join	shy qoty kody daiin cthy	0	ineligible	0	ineligible
+f29v.2	9	13	s chol	schol	split_or_join	chol cthy chey cthold ytchor dary	1	ineligible	0	ineligible
+f29v.7	25	31	chocthy	cho cthy	split_or_join	sheky	0	ineligible	0	ineligible
+f2r.6	5	10	dain d	daind	split_or_join	dkol sor ytoldy dchol dchy cthy	0	ineligible	0	ineligible
+f2v.1	19	24	odain	o dain	split_or_join	chor dair shty	0	ineligible	0	ineligible
+f2v.6	26	31	o tchor	otchor	split_or_join	chan	2	ineligible	2	ineligible
+f30r.4	10	16	qop char	qopchar	split_or_join	soin chan	0	ineligible	0	ineligible
+f30r.4	23	31	qot chaiin	qotchaiin	split_or_join	-	0	ineligible	0	ineligible
+f30r.8	16	20	r chey	rchey	split_or_join	okeal dcheo rchey	0	ineligible	0	ineligible
+f30v.6	19	24	dair y	dairy	split_or_join	-	0	ineligible	0	ineligible
+f30v.9	13	20	cheolsos	cheol sos	split_or_join	-	0	ineligible	0	ineligible
+f31v.3	24	29	keo dy	keody	split_or_join	okchey sair okees o lkedy	2	ineligible	2	ineligible
+f31v.8	0	6	ykaiin	yk aiin	split_or_join	chee ksheey	2	ineligible	0	ineligible
+f31v.8	14	22	ychekeeor	ychek eeor	split_or_join	cheor	2	ineligible	2	ineligible
+f31v.8	26	28	o r	or	split_or_join	checthy okechoked lchey okam	2	ineligible	2	ineligible
+f32r.13	4	7	rol	r ol	split_or_join	dain daiin cthy	0	ineligible	0	ineligible
+f32r.6	3	11	tcheychedy	tchey chedy	split_or_join	-	3	ineligible	3	ineligible
+f32r.8	0	4	qo ar	qoar	split_or_join	daiin dam	3	ineligible	3	ineligible
+f32v.10	17	22	cpho l	cphol	split_or_join	cthol da ar	0	ineligible	0	ineligible
+f32v.6	0	5	o kchan	okchan	split_or_join	chol shal dchcthy	2	ineligible	2	ineligible
+f33r.4	12	19	al aiiin	alaiiin	split_or_join	saiin okaiin dar cheedy chkeey far aiin s	0	ineligible	0	ineligible
+f33v.10	0	5	lcho ar	lchoar	split_or_join	or chey lodaiin	0	ineligible	0	ineligible
+f33v.10	17	20	o or	oor	split_or_join	okeedy okaly	1	ineligible	1	ineligible
+f33v.8	0	5	dar ar	darar	split_or_join	sheey keedy okchy okar okedy chy daiin dy dy dar aiin okary	0	ineligible	0	ineligible
+f34r.11	35	40	s aiin	saiin	split_or_join	-	1	ineligible	0	ineligible
+f34r.5	23	29	ykeed l	ykeedl	split_or_join	chedy otey okaiin	0	ineligible	0	ineligible
+f34r.9	18	24	or lchey	orlchey	split_or_join	todaly okaiin dardy	0	ineligible	0	ineligible
+f34v.7	38	42	s air	sair	split_or_join	chkain otain	0	ineligible	0	ineligible
+f35r.2	16	21	qo tchy	qotchy	split_or_join	daiin	0	ineligible	0	ineligible
+f35r.4	5	10	shet chy	shetchy	split_or_join	ckhol cheey daiin dainl	0	ineligible	0	ineligible
+f35r.5	22	28	dain or	dainor	split_or_join	-	0	ineligible	0	ineligible
+f35v.1	0	6	parchor	par chor	split_or_join	chocthy roaiin ar	1	ineligible	1	ineligible
+f35v.12	6	11	d aiin	daiin	split_or_join	-	3	ineligible	3	ineligible
+f35v.12	11	16	d aiin	daiin	split_or_join	dal s	3	ineligible	3	ineligible
+f35v.16	11	16	d aiin	daiin	split_or_join	-	3	ineligible	3	ineligible
+f35v.19	6	11	y keol	ykeol	split_or_join	chol daiin	0	ineligible	0	ineligible
+f35v.2	5	10	o tchey	otchey	split_or_join	kchor yty	0	ineligible	0	ineligible
+f35v.7	0	7	tcho tchor	tchotchor	split_or_join	shol sho co kol daiin	2	ineligible	2	ineligible
+f35v.8	16	21	dchold	dchol d	split_or_join	-	1	ineligible	1	ineligible
+f36r.6	11	18	y kaiiin	ykaiiin	split_or_join	s dain an dan	0	ineligible	0	ineligible
+f36v.4	6	9	y ky	yky	split_or_join	ty dy daiin cthor	0	ineligible	0	ineligible
+f36v.8	11	16	y tydy	ytydy	split_or_join	yky	0	ineligible	0	ineligible
+f36v.9	6	14	y kcholqod	ykcholqod	split_or_join	chory	0	ineligible	0	ineligible
+f37r.2	17	22	qo tchy	qotchy	split_or_join	ytody qokaiin sho ytaiin	0	ineligible	0	ineligible
+f37r.3	0	4	qo shy	qoshy	split_or_join	qokaiin cthol dy ckhor oky dy	0	ineligible	0	ineligible
+f37r.4	11	19	cfholdar	cfhol dar	split_or_join	chol daiin yd	0	ineligible	0	ineligible
+f37r.9	19	26	qotordy	qotor dy	split_or_join	otcho	1	ineligible	1	ineligible
+f37r.9	30	38	loldaiin	lol daiin	split_or_join	-	0	ineligible	0	ineligible
+f37v.18	11	19	daiinody	daiin ody	split_or_join	-	3	ineligible	3	ineligible
+f38r.3	17	23	qo kchol	qokchol	split_or_join	chokokor	2	ineligible	2	ineligible
+f38r.5	0	4	o kor	okor	split_or_join	chey kain chor ctho dain ckholdy	2	ineligible	2	ineligible
+f38v.4	5	10	d aiin	daiin	split_or_join	qokeey chotey tody oky aiiin d	3	ineligible	3	ineligible
+f39r.12	14	19	s aiin	saiin	split_or_join	olor chls aiin oky ches aiin dal	1	ineligible	0	ineligible
+f39r.13	41	46	s aiin	saiin	split_or_join	-	1	ineligible	0	ineligible
+f39v.1	42	47	dolky	dol ky	split_or_join	oshdy	0	ineligible	0	ineligible
+f39v.13	31	38	daiiin y	daiiiny	split_or_join	-	0	ineligible	0	ineligible
+f39v.6	10	19	shor qoykam	shorqoy kam	long_move	cho ckhcfhhy or aly shody	0	ineligible	0	ineligible
+f39v.9	31	34	shd y	shdy	split_or_join	kshy or	2	ineligible	2	ineligible
+f3r.12	14	22	qo schodam	qoschodam	split_or_join	octhy	0	ineligible	0	ineligible
+f3r.17	16	25	qokeeodal	qokeeo dal	split_or_join	sam	1	ineligible	1	ineligible
+f3r.20	22	28	okol or	okolor	split_or_join	am	1	ineligible	1	ineligible
+f3r.6	15	22	otaldam	otal dam	split_or_join	-	2	ineligible	2	ineligible
+f40r.1	4	10	k eodar	keodar	split_or_join	aldydy qoky okal shdy olkedy opches ar ordaiin	0	ineligible	0	ineligible
+f40v.15	17	23	o kaiin	okaiin	split_or_join	o ckhy sheod faimy	2	ineligible	2	ineligible
+f40v.8	7	16	chkalykedy	chkal ykedy	split_or_join	okal	1	ineligible	1	ineligible
+f41r.10	0	4	sshok	s shok	split_or_join	shedy qekchdy dchdaldy ykedy qokeedy qokedy qokeg	1	ineligible	3	ineligible
+f41r.2	15	20	kesh dy	keshdy	split_or_join	dy dor ycheoky qokeed chpy qokedy dy	0	ineligible	0	ineligible
+f42r.18	22	28	chorain	chor ain	split_or_join	-	0	ineligible	0	ineligible
+f42r.2	0	8	solkaiin	sol kaiin	split_or_join	char cheky otshaiin daiiry	0	ineligible	0	ineligible
+f42r.8	22	26	char y	chary	split_or_join	-	0	ineligible	0	ineligible
+f42v.11	20	26	o t eold	oteol d	complex	shey teaiin d	0	ineligible	0	ineligible
+f42v.5	0	7	chokeeo r	chokeeor	split_or_join	chey chetan s ary okol chetaiin	2	ineligible	2	ineligible
+f42v.6	27	30	d am	dam	split_or_join	-	2	ineligible	2	ineligible
+f42v.7	3	9	sheo key	sheokey	split_or_join	-	0	ineligible	0	ineligible
+f42v.7	9	15	keeeyd	keeey d	split_or_join	chekeesshy	0	ineligible	0	ineligible
+f43r.2	50	54	dals	dal s	split_or_join	-	1	ineligible	3	ineligible
+f43r.7	38	44	dyty dy	dytydy	split_or_join	pchdy kedy dam	0	ineligible	0	ineligible
+f43v.11	0	5	ysheey	y sheey	split_or_join	or air yteey cheody ar sheo qody chckhy chdy choty shecthy	0	ineligible	0	ineligible
+f43v.5	7	14	oralody	or alody	split_or_join	otedol chcthdy chtey	0	ineligible	0	ineligible
+f44r.2	9	12	y ty	yty	split_or_join	oky okchey qykchey dchy dy	0	ineligible	0	ineligible
+f44r.8	23	28	sholos	shol os	split_or_join	ykchy	0	ineligible	0	ineligible
+f44r.9	27	32	qokyd	qoky d	split_or_join	-	0	ineligible	0	ineligible
+f44v.1	13	17	d chor	dchor	split_or_join	otol shol tol qotshol otoldy	3	ineligible	3	ineligible
+f44v.4	26	30	y tchy	ytchy	split_or_join	opchod opy	0	ineligible	0	ineligible
+f44v.6	22	29	oty keey	otykeey	split_or_join	otchol ytaiin dy	2	ineligible	2	ineligible
+f44v.9	10	18	l o lkeees	lol keees	complex	ckhy chcthy lo	0	ineligible	0	ineligible
+f45r.4	0	4	lor y	lory	split_or_join	kaiin ykeol ykeol cham	0	ineligible	0	ineligible
+f45r.5	0	5	kol sho	kolsho	split_or_join	pchor kchey ty opchaldy otshy qokchy	0	ineligible	0	ineligible
+f45r.5	31	39	dol daiin	doldaiin	split_or_join	-	0	ineligible	0	ineligible
+f45v.10	17	23	ytchord	ytchor d	split_or_join	-	0	ineligible	0	ineligible
+f45v.3	26	31	cthod	ctho d	split_or_join	ykar yd	0	ineligible	0	ineligible
+f45v.7	12	17	o tyol	oty ol	long_move	ytchom	2	ineligible	2	ineligible
+f46r.13	0	8	ar akaiin	arakaiin	split_or_join	shol okeey chol dar ols lain y	1	ineligible	1	ineligible
+f46v.4	45	51	y kaiir	ykaiir	split_or_join	shckhefy	0	ineligible	0	ineligible
+f46v.7	16	21	lchedy	l chedy	split_or_join	chedy	0	ineligible	0	ineligible
+f47r.11	12	18	daiiny	daiin y	split_or_join	-	0	ineligible	0	ineligible
+f47r.5	4	9	olshey	ol shey	split_or_join	chokolg	2	ineligible	2	ineligible
+f47r.9	28	34	kchorsy	kchor sy	split_or_join	-	0	ineligible	0	ineligible
+f48v.6	37	41	y tar	ytar	split_or_join	chedy am	2	ineligible	3	ineligible
+f49r.17	4	9	ol chey	olchey	split_or_join	chey kchy qotchol chosory	1	ineligible	1	ineligible
+f49r.18	18	26	qot chotchy	qotchotchy	split_or_join	-	0	ineligible	0	ineligible
+f49r.3	19	27	cheoraiin	cheo raiin	split_or_join	-	0	ineligible	0	ineligible
+f49r.9	0	7	oykeeey	o y keeey	split_or_join	chey kshey choroiin	0	ineligible	0	ineligible
+f49v.18	9	15	ksheo dl	ksheodl	split_or_join	-	2	ineligible	2	ineligible
+f49v.20	0	10	qoksho daiin	qo kshodaiin	long_move	shckhy dar	0	ineligible	2	ineligible
+f49v.26	18	22	kcho s	kchos	split_or_join	chol daiin	1	ineligible	1	ineligible
+f49v.38	21	26	daiin	d aiin	split_or_join	dy daiin qokg	3	ineligible	3	ineligible
+f49v.48	25	31	chaiin d	chaiind	split_or_join	-	0	ineligible	0	ineligible
+f49v.8	0	7	okeodsho	okeod sho	split_or_join	chotshol dam	0	ineligible	0	ineligible
+f4r.9	14	21	kor aiin	koraiin	split_or_join	-	0	ineligible	0	ineligible
+f4v.14	5	10	chy key	chykey	split_or_join	chtody	0	ineligible	0	ineligible
+f4v.3	27	31	aram	ar am	split_or_join	-	2	ineligible	2	ineligible
+f50r.9	26	35	ald alosam	aldalosam	split_or_join	-	0	ineligible	0	ineligible
+f51r.3	0	6	ydchody	y dchody	split_or_join	ckhey oty ckheodar qoky	1	ineligible	1	ineligible
+f51r.6	0	8	ycho daiin	ychodaiin	split_or_join	chokaiin	0	ineligible	0	ineligible
+f51r.6	15	24	ykchodaiin	ykcho daiin	split_or_join	ykald	1	ineligible	1	ineligible
+f51v.12	12	19	cho ckhey	chockhey	split_or_join	-	0	ineligible	0	ineligible
+f52r.8	0	6	or cheey	orcheey	split_or_join	dor shey kom s cheey dchom daiin	1	ineligible	1	ineligible
+f52v.10	15	19	sol s	sols	split_or_join	aiin	0	ineligible	0	ineligible
+f53r.2	7	12	s cho she	schoshe	split_or_join	oty	0	ineligible	0	ineligible
+f53r.8	31	37	o y toyd	oytoyd	split_or_join	-	0	ineligible	0	ineligible
+f53v.6	20	26	choldam	chol dam	split_or_join	-	2	ineligible	2	ineligible
+f54r.12	25	30	o ldam	oldam	split_or_join	-	0	ineligible	0	ineligible
+f54r.2	18	27	qockhodal	qockho dal	split_or_join	sockhody sar	0	ineligible	0	ineligible
+f54r.9	0	5	oaiin	o aiin	split_or_join	or ol sal qokor chor ckhol s s sho chol daiin	2	ineligible	0	ineligible
+f54v.13	0	4	y chol	ychol	split_or_join	okal yckhey	1	ineligible	0	ineligible
+f54v.8	6	10	d aim	daim	split_or_join	qokaiin yteal okal om	0	ineligible	0	ineligible
+f55r.3	38	43	s aiin	saiin	split_or_join	-	1	ineligible	0	ineligible
+f55v.10	31	35	y kal	ykal	split_or_join	ykar ol	0	ineligible	0	ineligible
+f55v.6	20	26	daiiny	daiin y	split_or_join	-	0	ineligible	0	ineligible
+f56r.10	0	5	yt chor	ytchor	split_or_join	otchy	0	ineligible	0	ineligible
+f56r.10	9	14	chok y t	chokyt	split_or_join	chey r okaiin	2	ineligible	2	ineligible
+f56r.14	0	4	s chol	schol	split_or_join	chotol qotchy	1	ineligible	0	ineligible
+f56r.15	0	7	tcho tchol	tchotchol	split_or_join	chol cthy	2	ineligible	2	ineligible
+f56r.17	17	22	d aiin	daiin	split_or_join	dy	3	ineligible	3	ineligible
+f56r.2	13	18	korchy	kor chy	split_or_join	chykey choty	0	ineligible	0	ineligible
+f56r.2	27	34	shokaiin	sho kaiin	split_or_join	-	1	ineligible	1	ineligible
+f56r.9	12	22	chotchey tchol	chotcheytchol	split_or_join	-	0	ineligible	0	ineligible
+f56v.10	19	22	y dy	ydy	split_or_join	-	2	ineligible	2	ineligible
+f56v.12	17	26	kcheeytain	kcheey tain	split_or_join	-	0	ineligible	0	ineligible
+f56v.16	0	6	s o kchol	sokchol	split_or_join	chol chol daiin	0	ineligible	0	ineligible
+f56v.5	14	19	s aiin	saiin	split_or_join	-	1	ineligible	0	ineligible
+f57r.2	31	36	sh kchey	shkchey	split_or_join	s odaiin shey	0	ineligible	0	ineligible
+f58r.17	41	48	olar aly	olaraly	split_or_join	-	1	ineligible	1	ineligible
+f58r.31	11	17	okal or	okalor	split_or_join	chol	0	ineligible	0	ineligible
+f58r.31	20	26	ol ekar	olekar	split_or_join	otarchol chol kam qokal	1	ineligible	1	ineligible
+f58r.32	29	36	chol taly	choltaly	split_or_join	qokaldy	0	ineligible	0	ineligible
+f58r.34	0	6	yssheol	ys sheol	split_or_join	chokey dalol shokalol qokaly kaldy ytaipom	0	ineligible	0	ineligible
+f58r.38	0	6	s ysheos	sysheos	split_or_join	okaly cheos otey ykar ls aiin okaiin ytolkal	0	ineligible	0	ineligible
+f58r.40	8	16	ar airaly	arairaly	split_or_join	pchody tshaly alols ykaly kar aram	0	ineligible	0	ineligible
+f58r.41	17	27	okal s alchey	okalsalchey	split_or_join	-	0	ineligible	0	ineligible
+f58r.5	3	10	dchair am	dchairam	split_or_join	otar otar char ar al char	0	ineligible	0	ineligible
+f58r.5	28	33	ar ary	arary	split_or_join	ytalar cham	2	ineligible	2	ineligible
+f58r.6	16	22	oteor y	oteory	split_or_join	otal dalchor ykeey choltam	0	ineligible	0	ineligible
+f58v.11	0	7	tchol shol	tcholshol	split_or_join	tor	0	ineligible	0	ineligible
+f58v.11	10	18	qokair or	qokairor	split_or_join	y ykaiin dory okaiir chodaiin otals	1	ineligible	1	ineligible
+f58v.25	33	41	qokair or	qokairor	split_or_join	tas ykal	1	ineligible	1	ineligible
+f58v.28	0	8	ycheockhy	ycheo ckhy	split_or_join	okey okal otaly okaldy okeor sheey	0	ineligible	0	ineligible
+f58v.4	12	18	dair al	dairal	split_or_join	qokal qokaiin qokaly okar olkaly okal	0	ineligible	0	ineligible
+f5v.1	0	6	k o cheor	kocheor	split_or_join	chor ytchey pshod chols chodaiin ytoiiin daiin	0	ineligible	0	ineligible
+f5v.4	32	36	okch y	okchy	split_or_join	taiin	1	ineligible	1	ineligible
+f67r1.1	42	47	o aiin	oaiin	split_or_join	-	1	ineligible	0	ineligible
+f67r1.4	14	17	s ar	sar	split_or_join	air	3	ineligible	3	ineligible
+f67r1.4	20	24	s o ar	soar	split_or_join	cheey dair cthey	1	ineligible	1	ineligible
+f67r2.27	0	5	okeo r	okeor	split_or_join	aiin am	2	ineligible	2	ineligible
+f68v3.1	31	38	shol s chey	sholschey	split_or_join	shodaiin chetshedy otsho qooto seeey	0	ineligible	0	ineligible
+f69r.4	0	9	ycheoraiin	ycheo raiin	split_or_join	ychey otaiin okchor yty chkal shol	0	ineligible	0	ineligible
+f6r.10	15	19	od she	odshe	split_or_join	od	0	ineligible	0	ineligible
+f6v.11	10	15	ctho m	cthom	split_or_join	dy	0	ineligible	0	ineligible
+f70r2.13	5	8	che y	chey	split_or_join	key okechy chdy cham	2	ineligible	2	ineligible
+f70r2.7	20	28	cholckhhy	chol ckhhy	split_or_join	dy	0	ineligible	0	ineligible
+f75r.1	0	9	kchedykary	kchedy kary	split_or_join	okeey qokar	0	ineligible	0	ineligible
+f75r.1	19	26	shyk chedy	shy kchedy	one_sign	qotar shedy	0	ineligible	0	ineligible
+f75r.12	30	36	olshedy	ol shedy	split_or_join	qoky	0	ineligible	0	ineligible
+f75r.15	10	19	qolkeeoly	qol keeoly	split_or_join	saiin chedy sol or shedy okchdy qoky	0	ineligible	0	ineligible
+f75r.23	26	35	chedyqokam	chedy qokam	split_or_join	-	2	ineligible	2	ineligible
+f75r.28	19	25	oldair	ol dair	split_or_join	shecthy qol l sheedy qokeedy	0	ineligible	0	ineligible
+f75r.28	47	54	lolchedy	lol chedy	split_or_join	-	0	ineligible	0	ineligible
+f75r.29	10	18	lo lkaiin	lolkaiin	split_or_join	ol	0	ineligible	0	ineligible
+f75r.29	20	29	okeedyqol	okeedy qol	split_or_join	dain olchey qokeedy chedy qotan	2	ineligible	2	ineligible
+f75r.33	6	11	l shedy	lshedy	split_or_join	-	0	ineligible	0	ineligible
+f75r.33	11	14	qo l	qol	split_or_join	chedy qokain chcthedy ltedy darom	2	ineligible	3	ineligible
+f75r.36	28	36	dardardy	dar dar dy	split_or_join	-	0	ineligible	0	ineligible
+f75r.41	24	31	dy keedy	dykeedy	split_or_join	sy	0	ineligible	0	ineligible
+f75r.44	45	49	ch dar	chdar	split_or_join	dy	0	ineligible	0	ineligible
+f75r.5	20	27	olsheedy	ol sheedy	split_or_join	qokeey qoky	0	ineligible	0	ineligible
+f75r.6	0	9	pcheykeeor	pchey keeor	split_or_join	olky dar okey qokain chcthy qokeedy qoky	0	ineligible	0	ineligible
+f75v.17	3	11	shed ykain	shedykain	split_or_join	qokain sheckhy ld saiin ckhy lshedy	0	ineligible	0	ineligible
+f75v.42	0	2	o l	ol	split_or_join	sheey qolshey qokain okaiin charor	2	ineligible	3	ineligible
+f75v.43	18	24	solshey	sol shey	split_or_join	qokeey qotedy olkedy chey tal dy qol	0	ineligible	0	ineligible
+f75v.49	15	22	qolsheol	qol sheol	split_or_join	olchedy	0	ineligible	0	ineligible
+f75v.5	22	28	dalyrd	daly rd	split_or_join	dl shedy qoteedy cthedy loly	0	ineligible	0	ineligible
+f75v.57	5	9	qek y	qeky	split_or_join	tedar oly	0	ineligible	0	ineligible
+f75v.63	20	25	olyly	oly ly	split_or_join	-	0	ineligible	0	ineligible
+f75v.65	13	18	o qoky	oqoky	split_or_join	daiin	0	ineligible	0	ineligible
+f75v.68	0	6	o cthey	octhey	split_or_join	shedy otol chckhey ldy	0	ineligible	0	ineligible
+f76r.15	0	7	chorshedy	chor shedy	split_or_join	qoked okees al ar aiin ar ain chckheed lchedy shedy qolair chedy	0	ineligible	0	ineligible
+f76r.21	24	30	ot shedy	otshedy	split_or_join	qotaly dar sain shedy oleeed	0	ineligible	0	ineligible
+f76r.29	49	55	y laiin	ylaiin	split_or_join	y	0	ineligible	0	ineligible
+f76r.32	0	4	cheo r	cheor	split_or_join	ain okaiin dain chey	0	ineligible	0	ineligible
+f76r.32	20	27	dalshedy	dal shedy	split_or_join	qokaiin cheol shy chedy rain chedy shy	0	ineligible	0	ineligible
+f76r.44	33	39	ol shedy	olshedy	split_or_join	otain okar opar kolpy	0	ineligible	0	ineligible
+f76r.47	9	15	or aiin	oraiin	split_or_join	sheey qockhey olchdar sheey otedy olain oky	1	ineligible	0	ineligible
+f76r.49	24	28	l kar	lkar	split_or_join	chedy lkar al loral	0	ineligible	0	ineligible
+f76r.54	42	47	aiin y	aiiny	split_or_join	-	0	ineligible	0	ineligible
+f76v.12	0	7	solsheol	sol sheol	split_or_join	sheey lteedy qokeedy qotal chedy checthy otedeey qokol chedy deey	0	ineligible	0	ineligible
+f76v.35	23	30	tolchedy	tol chedy	split_or_join	lchedy qoky saiin olor	0	ineligible	0	ineligible
+f76v.38	20	29	lol saiiin	lolsaiiin	split_or_join	qokain chey r al r aiin dl	0	ineligible	0	ineligible
+f76v.5	24	29	y kedy	ykedy	split_or_join	okedy chedy otedy teyteg	2	ineligible	3	ineligible
+f77r.10	0	5	tolchd	tol chd	split_or_join	ar shey qotaiin qotedy qokol chdy qokain chetey sal	0	ineligible	0	ineligible
+f77r.13	7	15	qol sheedy	qolsheedy	split_or_join	shol tedy chedy lsheedy qokedy qolal chedy	0	ineligible	0	ineligible
+f77r.15	32	39	qokeed y	qokeedy	split_or_join	lchedy lol	2	ineligible	2	ineligible
+f77r.18	14	17	qo l	qol	split_or_join	or chees sheckhedy qol cheedy qotaiin	2	ineligible	3	ineligible
+f77r.30	13	18	sa iin	saiin	split_or_join	qolkain cheeky lol	0	ineligible	0	ineligible
+f77r.34	15	22	qolchedy	qol chedy	split_or_join	qokaiin qokaiin checkhy raiin	2	ineligible	2	ineligible
+f77r.43	0	4	d chee	dchee	split_or_join	ol cheedy qotaiin qoteedy qotedy raiin	2	ineligible	2	ineligible
+f77r.45	20	23	sl s	sls	split_or_join	ain ol raiin lod	0	ineligible	0	ineligible
+f77v.20	5	12	salchedy	sal chedy	split_or_join	qokedy qokal shed keoly	0	ineligible	0	ineligible
+f77v.28	16	22	ol sheor	olsheor	split_or_join	olchdy	0	ineligible	0	ineligible
+f77v.32	12	21	qokalchedy	qokal chedy	split_or_join	qokaiin checkhy qokal	0	ineligible	0	ineligible
+f77v.33	23	27	dar y	dary	split_or_join	qotal dal rain	2	ineligible	3	ineligible
+f77v.9	9	15	qolchshy	qol chshy	split_or_join	cheol olchedy ol chs ol sheedy qokedy chedy	0	ineligible	0	ineligible
+f78r.18	0	2	o l	ol	split_or_join	chedy qokain dar ar okain	2	ineligible	3	ineligible
+f78r.20	7	13	dalshdy	dal shdy	split_or_join	qokychdy	1	ineligible	3	ineligible
+f78r.23	8	14	olkchdy	ol kchdy	split_or_join	roiin okeedy	0	ineligible	0	ineligible
+f78r.29	0	5	ssheky	s sheky	split_or_join	ol kedy chckhy dain oty qokor oky dain chy ol	0	ineligible	0	ineligible
+f78r.34	34	40	o keeal	okeeal	split_or_join	am	0	ineligible	1	ineligible
+f78r.35	32	37	y tees	ytees	split_or_join	-	0	ineligible	0	ineligible
+f78r.35	37	40	ol y	oly	split_or_join	-	0	ineligible	0	ineligible
+f78r.36	12	21	lchedykedy	lchedy kedy	split_or_join	qol saiin ckhain or	0	ineligible	0	ineligible
+f78v.16	4	9	r shedy	rshedy	split_or_join	d qokedy okey lchedy qokdy daiin oly	0	ineligible	0	ineligible
+f78v.20	19	25	op chedy	opchedy	split_or_join	lchey cphar ol okalor	1	ineligible	1	ineligible
+f78v.23	25	31	ol shedy	olshedy	split_or_join	-	0	ineligible	0	ineligible
+f78v.23	31	39	qokedy dy	qokedydy	split_or_join	-	0	ineligible	0	ineligible
+f78v.3	25	33	eesolchey	ees olchey	split_or_join	qotedy ol dam	0	ineligible	0	ineligible
+f78v.31	32	38	sholkal	shol kal	split_or_join	-	0	ineligible	0	ineligible
+f78v.4	30	41	l olkedykain	lolkedy kain	long_move	ol	0	ineligible	0	ineligible
+f78v.7	4	9	y shedy	yshedy	split_or_join	otedy shedy qokeedy qokedy otar otedy	0	ineligible	0	ineligible
+f78v.9	0	6	y cheolk	ycheolk	split_or_join	-	0	ineligible	0	ineligible
+f78v.9	6	13	o lkeedy	olkeedy	split_or_join	qokedy ol chedol okeedy qotedy	0	ineligible	0	ineligible
+f78v.9	38	45	rorarol	ror arol	split_or_join	-	0	ineligible	0	ineligible
+f79r.1	19	27	otarpchdy	otar pchdy	split_or_join	opcholor otal shedy	0	ineligible	0	ineligible
+f79r.20	4	10	y chedar	ychedar	split_or_join	oikhy scthey tal chear	2	ineligible	3	ineligible
+f79r.21	6	13	sharpchey	shar pchey	split_or_join	otshey okaos aiin okshey	0	ineligible	0	ineligible
+f79r.21	32	42	dalkeeeyry	dalkeeey ry	split_or_join	-	0	ineligible	0	ineligible
+f79r.22	34	43	dorchedchey	dor ched chey	split_or_join	-	0	ineligible	0	ineligible
+f79r.28	1	8	dolsheey	dol sheey	split_or_join	qokain	0	ineligible	0	ineligible
+f79r.28	14	19	o dain	odain	split_or_join	yteey chyteey otoldy lchey	0	ineligible	0	ineligible
+f79r.3	25	28	qo y	qoy	split_or_join	chey lchey qokeey rchedy	1	ineligible	0	ineligible
+f79r.30	0	5	y shedy	yshedy	split_or_join	qotal ysheey olor	0	ineligible	0	ineligible
+f79r.31	0	6	polshey	pol shey	split_or_join	oltshedy sheol ykeey okeey cheor sheedy ol	0	ineligible	0	ineligible
+f79r.37	19	26	sholkeey	shol keey	split_or_join	okchey dain	0	ineligible	0	ineligible
+f79r.6	24	30	olcheey	ol cheey	split_or_join	qol chey	2	ineligible	2	ineligible
+f79v.11	34	39	olkam	ol kam	split_or_join	-	0	ineligible	0	ineligible
+f79v.14	34	40	rolchey	rol chey	split_or_join	qokeedy	0	ineligible	0	ineligible
+f79v.31	34	41	roltain	rol tain	split_or_join	-	0	ineligible	0	ineligible
+f79v.41	16	22	ol keey	olkeey	split_or_join	daldy chedy raiin orain	0	ineligible	0	ineligible
+f79v.6	26	32	ol shedy	olshedy	split_or_join	dar ytam	0	ineligible	0	ineligible
+f7r.10	0	5	s chain	schain	split_or_join	chor daiin chckhy	0	ineligible	0	ineligible
+f7r.2	5	9	keo r	keor	split_or_join	shor dold dchey kchey otchy cheody	2	ineligible	2	ineligible
+f7r.6	0	8	ksholo chey	ksholochey	split_or_join	qotoees chkoldy otchor choaiin	0	ineligible	0	ineligible
+f7r.9	6	13	ol choiin	olchoiin	split_or_join	chol cphey shckhy chochy kchod	0	ineligible	0	ineligible
+f7v.3	29	31	o l	ol	split_or_join	cheol dy	2	ineligible	3	ineligible
+f7v.8	7	10	r cho	rcho	split_or_join	cheeody qotchey tey	2	ineligible	3	ineligible
+f7v.8	25	30	o kcho r	okchor	split_or_join	daiin	2	ineligible	2	ineligible
+f80r.28	35	44	olkolshedy	olkol shedy	split_or_join	chty	0	ineligible	0	ineligible
+f80r.41	32	37	or oly	oroly	split_or_join	-	0	ineligible	0	ineligible
+f80r.42	0	8	y cheeytal	ycheeytal	split_or_join	checthy qokain qokain checthy qokain ol	0	ineligible	0	ineligible
+f80r.52	32	38	y daiin	ydaiin	split_or_join	cheol kain	2	ineligible	2	ineligible
+f80v.10	37	45	qotainol	qotain ol	split_or_join	-	0	ineligible	0	ineligible
+f80v.15	15	19	s aly	saly	split_or_join	tol chey qoteedy otal dain ol dal	0	ineligible	0	ineligible
+f80v.17	25	31	cheol dy	cheoldy	split_or_join	qotlolkal chedyr	0	ineligible	0	ineligible
+f80v.20	0	10	ysheeyqorar	ysheey qorar	split_or_join	ol cheey daiin shey qokaiin ol okaiin	0	ineligible	0	ineligible
+f80v.26	4	14	cheyqytaiin	chey qy taiin	split_or_join	chey lchedy shedy olchey	0	ineligible	0	ineligible
+f80v.31	3	9	ol oiin	oloiin	split_or_join	olkain ol chedy qokain olshey qokain	0	ineligible	0	ineligible
+f80v.32	0	7	s olkain	solkain	split_or_join	shol kair or	0	ineligible	0	ineligible
+f80v.32	16	25	arolkeedy	arol keedy	split_or_join	olky qolkain shedy	0	ineligible	0	ineligible
+f80v.38	0	7	polkedy	pol kedy	split_or_join	lsheckhy olky ot olkchy rchey qcthy rchey ral	0	ineligible	0	ineligible
+f81r.13	21	27	chetyry	chety ry	split_or_join	-	0	ineligible	0	ineligible
+f81r.14	8	16	qolsheedy	qol sheedy	split_or_join	-	0	ineligible	0	ineligible
+f81r.14	16	21	or ain	orain	split_or_join	arol oeeedy	0	ineligible	0	ineligible
+f81r.17	0	7	y checthy	ychecthy	split_or_join	okeedy shey qokedy ol ochedar	0	ineligible	0	ineligible
+f81r.24	0	6	par ody	parody	split_or_join	shecphy cheol	1	ineligible	1	ineligible
+f81r.24	16	24	qotaldar	qotal dar	split_or_join	otedy oly	3	ineligible	3	ineligible
+f81r.29	11	17	l chcthy	lchcthy	split_or_join	ytar olkaiin ol	0	ineligible	0	ineligible
+f81r.3	5	10	l chees	lchees	split_or_join	olkal ol chedy okar shedy	2	ineligible	3	ineligible
+f81r.30	19	26	ol kaiin	olkaiin	split_or_join	olkshdy	2	ineligible	2	ineligible
+f81r.5	16	22	olaiin	ol aiin	split_or_join	ol	0	ineligible	0	ineligible
+f81r.5	24	29	or ain	orain	split_or_join	-	0	ineligible	0	ineligible
+f81v.1	36	44	ofalsheky	ofal sheky	split_or_join	-	0	ineligible	0	ineligible
+f81v.25	18	23	y shchey	yshchey	split_or_join	ol chey qol chedy tchd oky	0	ineligible	0	ineligible
+f81v.6	25	27	l s	ls	split_or_join	aiin okain daldy	0	ineligible	0	ineligible
+f81v.8	15	23	qolkeedy	qol keedy	split_or_join	daiin dkain cphedy oldy	0	ineligible	0	ineligible
+f82r.29	0	5	d cheey	dcheey	split_or_join	lchedy qokeedy lchedy rchedy okchhy qotedy qoty qoty	1	ineligible	1	ineligible
+f82r.9	0	10	ssholshecthy	sshol shecthy	split_or_join	qokaiin chkedy rchey dairchey qokaiin	0	ineligible	0	ineligible
+f82v.17	0	5	or ain	orain	split_or_join	shedy qok char okai qokeedy rcheey qotedy chtedy rches aly	0	ineligible	0	ineligible
+f82v.19	35	38	chl s	chls	split_or_join	-	1	ineligible	1	ineligible
+f82v.21	40	47	okar aly	okaraly	split_or_join	-	3	ineligible	3	ineligible
+f82v.22	31	39	ol checkhy	olcheckhy	split_or_join	ly	0	ineligible	0	ineligible
+f82v.6	29	37	darotedy	dar otedy	split_or_join	chetedy lokam	0	ineligible	0	ineligible
+f82v.7	4	6	o l	ol	split_or_join	chedy qotedy qotedy chsdy qotal qoty qokal qokedy lo	2	ineligible	3	ineligible
+f83r.17	0	8	dcheokedy	dcheo kedy	split_or_join	lkeed shckhey ytaiin shechy schety	1	ineligible	1	ineligible
+f83r.33	2	7	s aiin	saiin	split_or_join	sheekchy qokey sain	1	ineligible	0	ineligible
+f83r.42	11	16	l chedy	lchedy	split_or_join	lchdy	0	ineligible	0	ineligible
+f83r.7	22	26	o qol	oqol	split_or_join	rsheedy qokedy qoteedy qoteedy	1	ineligible	0	ineligible
+f83v.18	0	8	s olkeedy	solkeedy	split_or_join	qokeedy qokeedy saiin okaiin chedy qokeedy qolkeedy	0	ineligible	0	ineligible
+f83v.28	23	29	olsheam	ol sheam	split_or_join	-	0	ineligible	0	ineligible
+f84r.14	24	29	y shedy	yshedy	split_or_join	otedy qol or ol eedy qokeey	0	ineligible	0	ineligible
+f84r.14	51	56	or oly	oroly	split_or_join	-	0	ineligible	0	ineligible
+f84r.15	53	59	olardy	olar dy	split_or_join	-	0	ineligible	0	ineligible
+f84r.17	46	55	teyqokedy	tey qokedy	split_or_join	qopor oly	0	ineligible	0	ineligible
+f84r.18	4	10	olshedy	ol shedy	split_or_join	qokedy shedy okedy shckhy chckhy olchey schey dal chckhy ral	0	ineligible	0	ineligible
+f84r.20	0	11	psholpchcfhdy	pshol pchcfhdy	split_or_join	qokeedy dy qokedy daiin shckhedy qokaiin checthy dar checthy am	0	ineligible	0	ineligible
+f84r.21	14	19	okal y	okaly	split_or_join	chey okal chedy	2	ineligible	2	ineligible
+f84r.21	30	34	tor y	tory	split_or_join	otshedy qokey	0	ineligible	0	ineligible
+f84r.21	45	50	l shedy	lshedy	split_or_join	-	0	ineligible	0	ineligible
+f84r.34	0	8	dsheyteey	dshey teey	split_or_join	sor ol shedy	0	ineligible	0	ineligible
+f84r.34	17	24	daraldy	dar aldy	split_or_join	otedaiin shckhchy chckhy daiin aryly	0	ineligible	2	ineligible
+f84r.35	30	35	or air	orair	split_or_join	oro	0	ineligible	0	ineligible
+f84r.38	0	3	s or	sor	split_or_join	olchdy lshedy qokchy dol otedy ytchor olky	1	ineligible	1	ineligible
+f84v.15	7	14	qokeed y	qokeedy	split_or_join	daiin checthy okal ol kedy chedy dolkedy okedam	2	ineligible	2	ineligible
+f84v.24	0	5	y cheey	ycheey	split_or_join	okeedy olkain olchey saiin oly	3	ineligible	3	ineligible
+f84v.35	14	20	olshedy	ol shedy	split_or_join	-	0	ineligible	0	ineligible
+f84v.35	20	29	tol okeedy	tolokeedy	split_or_join	chedy okedy lol	0	ineligible	0	ineligible
+f85r1.14	21	24	s ar	sar	split_or_join	aiin cheedy otaiin dar al odaiiin	3	ineligible	3	ineligible
+f85r1.16	10	15	okar y	okary	split_or_join	cheey	3	ineligible	3	ineligible
+f85r1.20	0	5	pcheo y	pcheoy	split_or_join	kshedy qocphdy qofol shdaldy dairar cheeteey otchedy qokchdy dy	0	ineligible	0	ineligible
+f85r1.34	11	18	qokor or	qokoror	split_or_join	chod lkchedy qotody qokar shty otarar	1	ineligible	1	ineligible
+f85r1.35	0	3	s ar	sar	split_or_join	chedar olpchdy otol otchedy	3	ineligible	3	ineligible
+f86v3.10	4	11	olkeeey	ol keeey	split_or_join	qotchedy qokeey qotchedar sheedy qokaiin qokedy ykaiin qotaiior am	0	ineligible	0	ineligible
+f86v3.19	37	43	aiindy	aiin dy	split_or_join	-	1	ineligible	1	ineligible
+f86v3.22	8	13	sholor	shol or	split_or_join	alor	0	ineligible	0	ineligible
+f86v3.6	32	38	ar aiin	araiin	split_or_join	-	0	ineligible	1	ineligible
+f86v5.17	10	16	y taiin	ytaiin	split_or_join	ykaiin qotal yshey otaiin olkam	0	ineligible	0	ineligible
+f86v5.35	37	41	s aim	saim	split_or_join	-	0	ineligible	0	ineligible
+f86v5.8	39	46	tarcheeg	tar cheeg	split_or_join	-	0	ineligible	0	ineligible
+f86v6.18	45	53	qotardam	qotar dam	split_or_join	-	2	ineligible	2	ineligible
+f86v6.25	27	36	or okeeeey	orokeeeey	split_or_join	ofchedy qokaiin araram	2	ineligible	3	ineligible
+f86v6.28	36	43	d y tshedy	dytshedy	split_or_join	qotol dytshy dy	0	ineligible	0	ineligible
+f86v6.31	26	32	okar al	okaral	split_or_join	dar olkchey otytam orom	1	ineligible	1	ineligible
+f86v6.32	24	29	or chey	orchey	split_or_join	qotar	0	ineligible	0	ineligible
+f86v6.32	34	41	ol kchedy	olkchedy	split_or_join	qokaiin am	0	ineligible	0	ineligible
+f86v6.34	0	7	soraiin	sor aiin	split_or_join	ar shey qoteody or aiiin oeey ldaiiin or oro ol kaiiin	0	ineligible	0	ineligible
+f86v6.36	16	22	chol tal	choltal	split_or_join	cthdy qokeey lkaiin olkaiin araiin	0	ineligible	0	ineligible
+f86v6.39	0	5	y aiin	yaiin	split_or_join	dar otol qokain qoky lkor dal oraiin cheoty qotaiin olkam	1	ineligible	0	ineligible
+f86v6.4	36	44	l karchees	lkarchees	split_or_join	olkar dalam	0	ineligible	0	ineligible
+f87r.1	15	29	ypcho cpheo saiin	ypchocpheosaiin	split_or_join	oteodal saiin	0	ineligible	0	ineligible
+f87r.13	22	27	s chody	schody	split_or_join	daiin	3	ineligible	2	ineligible
+f87r.15	21	34	qockheo ldaiin	qockheol daiin	one_sign	-	0	ineligible	0	ineligible
+f87r.5	28	31	s al	sal	split_or_join	dar chor	0	ineligible	0	ineligible
+f87r.8	0	7	solsheor	sol sheor	split_or_join	ysaiin chor cheory kchody	0	ineligible	0	ineligible
+f87v.10	19	23	cheo r	cheor	split_or_join	chepcheol	0	ineligible	0	ineligible
+f87v.11	11	18	qok odal	qokodal	split_or_join	lseeey keodam	1	ineligible	1	ineligible
+f87v.2	24	28	s cth	scth	split_or_join	-	0	ineligible	0	ineligible
+f87v.3	0	8	y cheockhy	ycheockhy	split_or_join	okey cthy yteeor ctos	0	ineligible	0	ineligible
+f88r.18	33	40	salsaly	sal saly	split_or_join	-	0	ineligible	0	ineligible
+f88r.20	14	19	s aiin	saiin	split_or_join	chor oteor aiin chosals	1	ineligible	0	ineligible
+f88r.21	33	39	sheoldg	sheol dg	split_or_join	-	0	ineligible	0	ineligible
+f88v.20	0	11	sqokeodaiin	sqokeo daiin	split_or_join	cheody oteol cheockhy chody	0	ineligible	0	ineligible
+f88v.22	0	9	dairodain	dairo dain	split_or_join	ykeodain dain shedy qoteo lchdy	0	ineligible	0	ineligible
+f88v.22	34	40	qokeo r	qokeor	split_or_join	ain	2	ineligible	2	ineligible
+f89r2.27	25	29	cheor	cheo r	split_or_join	cheey qokeol cheal s aiin	0	ineligible	0	ineligible
+f89r2.27	48	53	ocheol	o cheol	split_or_join	soiiin dair chey daiin	0	ineligible	0	ineligible
+f89v1.11	9	13	s ain	sain	split_or_join	ol shodain qokar ain chekal daiin dar	0	ineligible	0	ineligible
+f89v1.13	16	21	or shos	orshos	split_or_join	oiir cphey qokeody cheody	0	ineligible	0	ineligible
+f89v1.13	42	47	daldy	dal dy	split_or_join	-	0	ineligible	0	ineligible
+f89v1.14	39	47	daldaldy	dal daldy	split_or_join	-	0	ineligible	0	ineligible
+f89v1.8	36	44	otarokar	otar okar	split_or_join	-	0	ineligible	0	ineligible
+f89v2.22	27	34	dair air	dairair	split_or_join	chool loy dair	0	ineligible	0	ineligible
+f89v2.22	45	53	cheo daiin	cheodaiin	split_or_join	-	2	ineligible	2	ineligible
+f8r.11	18	24	y tchody	ytchody	split_or_join	chot choty otariin	2	ineligible	3	ineligible
+f8r.12	0	9	qo chodaiin	qochodaiin	split_or_join	shotokody chotol	0	ineligible	0	ineligible
+f8r.19	33	39	dai kam	daikam	split_or_join	-	2	ineligible	2	ineligible
+f8r.20	2	9	cho kesey	chokesey	split_or_join	shey	0	ineligible	0	ineligible
+f8r.20	12	16	o kal	okal	split_or_join	chal	0	ineligible	1	ineligible
+f8r.4	24	29	chof chy	chofchy	split_or_join	dam	0	ineligible	0	ineligible
+f8r.9	26	34	sholdaiin	shol daiin	split_or_join	shor	0	ineligible	0	ineligible
+f8v.8	0	7	okcholksh	okchol ksh	split_or_join	chol chol chol cthaiin dain	0	ineligible	0	ineligible
+f90r2.5	24	29	olcheo	ol cheo	split_or_join	-	0	ineligible	0	ineligible
+f90r2.5	29	36	rodaiin	ro daiin	split_or_join	-	1	ineligible	1	ineligible
+f90v1.6	9	15	sheol ol	sheolol	split_or_join	kaiin	0	ineligible	0	ineligible
+f93r.24	12	17	teey s	teeys	split_or_join	-	2	ineligible	2	ineligible
+f93r.28	8	15	chodaiin	cho daiin	split_or_join	s	1	ineligible	1	ineligible
+f93r.8	16	21	s odar	sodar	split_or_join	-	0	ineligible	1	ineligible
+f93v.10	10	16	s cheeol	scheeol	split_or_join	-	2	ineligible	3	ineligible
+f94r.3	27	35	qokolchey	qokol chey	split_or_join	qokair opary	2	ineligible	2	ineligible
+f94r.4	10	16	ol kchdy	olkchdy	split_or_join	cheedy kalchdy	0	ineligible	0	ineligible
+f94r.4	27	34	chedaiin	ched aiin	split_or_join	or chol kar am	1	ineligible	1	ineligible
+f94v.2	35	43	qotarain	qotar ain	split_or_join	-	0	ineligible	0	ineligible
+f95r2.8	0	9	tedykaiin	tedy kaiin	split_or_join	-	0	ineligible	0	ineligible
+f95r2.8	9	14	y cheol	ycheol	split_or_join	okal chedy shdy qokchdy otar chctham	0	ineligible	0	ineligible
+f95v1.12	0	6	shotshey	sho tshey	split_or_join	s aiin ody olkchdy qotaiin shcthy dolkchy tchdaiin dal	0	ineligible	0	ineligible
+f95v1.3	12	16	y char	ychar	split_or_join	okain sheody chedy	2	ineligible	3	ineligible
+f95v1.3	30	39	chcthykedy	chcthy kedy	split_or_join	ety dain al	0	ineligible	0	ineligible
+f95v1.9	11	15	k shol	kshol	split_or_join	kshed qokeeod raiin qokeey qoko skchdy	0	ineligible	0	ineligible
+f95v2.4	35	43	okalaiin	okal aiin	split_or_join	s	1	ineligible	1	ineligible
+f95v2.7	9	16	chdykain	chdy kain	split_or_join	ytasal otain	0	ineligible	0	ineligible
+f96r.10	0	7	otchodol	otcho dol	split_or_join	shocthody shockhy otchodor chocty	0	ineligible	0	ineligible
+f96v.13	0	6	soysar	soy sar	split_or_join	cheor	0	ineligible	0	ineligible
+f96v.2	34	39	y cheom	ycheom	split_or_join	-	0	ineligible	0	ineligible
+f99v.22	9	15	o keeol	okeeol	split_or_join	-	2	ineligible	3	ineligible
+f99v.22	15	20	s aiin	saiin	split_or_join	okeol qokeol ctheol qokeol dy qokaiin	1	ineligible	0	ineligible
+f99v.24	7	13	cholshey	chol shey	split_or_join	okol qokey okeodal oldy	2	ineligible	2	ineligible
+f99v.34	44	50	doldam	dol dam	split_or_join	-	0	ineligible	0	ineligible
+f99v.38	0	6	ol cheey	olcheey	split_or_join	qokeol okeol okeol shokol ykey	1	ineligible	1	ineligible
+f9r.3	31	36	ctho d	cthod	split_or_join	ram	0	ineligible	0	ineligible
+f9r.7	5	10	chy tchy	chytchy	split_or_join	tchol ytor qotol chyky chodar aiin	0	ineligible	0	ineligible
+f9r.8	32	40	olshocthy	olsho cthy	split_or_join	-	0	ineligible	0	ineligible
+f9v.4	4	7	tch y	tchy	split_or_join	kaiin cthor otol oty toldy	0	ineligible	0	ineligible
+f9v.7	0	5	qo chol	qochol	split_or_join	chol ctchy daiin otal dor daim	1	ineligible	0	ineligible

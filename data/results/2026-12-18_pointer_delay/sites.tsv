@@ -1,0 +1,2009 @@
+src	rule	loc	pair	delta	start	reserved	old	new	suffix	arm	old_disc	new_disc	result	seen	shared	old_count	new_count	agreed	full_line_agreed
+zl	5	f1r.23	7	1	7	0	kaiin dar	kaiind ar	shey	3	4	1	neither	1	0	0	0	0	0
+zl	3	f1r.23	7	1	7	0	kaiin dar	kaiind ar	shey	3	4	1	neither	1	0	0	0	0	0
+zl	5	f1v.6	1	1	1	0	choky chol	chokych ol	ctho	4	3	5	neither	1	0	0	0	0	0
+zl	3	f1v.6	1	1	1	0	choky chol	chokych ol	ctho	4	3	5	neither	1	0	0	0	0	0
+zl	5	f1v.8	5	1	5	0	ky chol	kych ol	cthol	4	6	8	neither	1	0	0	0	1	0
+zl	3	f1v.8	5	1	5	0	ky chol	kych ol	cthol	4	6	8	neither	1	0	0	0	1	0
+zl	5	f1v.8	8	1	8	0	chody chol	chodych ol	daiin	4	3	5	neither	1	0	0	0	1	0
+zl	3	f1v.8	8	1	8	0	chody chol	chodych ol	daiin	4	3	5	neither	1	0	0	0	1	0
+zl	5	f2r.3	3	1	3	0	y chor	ych or	chy	4	12	14	neither	1	0	0	0	1	1
+zl	5	f3r.4	1	1	1	0	schey chor	scheych or	chal chag	4	13	15	neither	2	1	0	0	0	0
+zl	3	f3r.4	1	1	1	0	schey chor	scheych or	chal chag	4	13	15	neither	2	1	0	0	0	0
+zl	5	f3r.5	3	1	3	0	s cham	sch am	cthol	3	6	5	neither	1	0	0	0	1	1
+zl	3	f3r.5	3	1	3	0	s cham	sch am	cthol	3	6	5	neither	1	0	0	0	1	1
+zl	5	f4v.10	3	1	3	0	okeody chol	okeodych ol	chokeody	4	13	15	open	1	1	-1	-1	1	1
+zl	3	f4v.10	3	1	3	0	okeody chol	okeodych ol	chokeody	4	13	15	open	1	1	-1	-1	1	1
+zl	5	f6r.2	4	1	4	0	chor kar	chork ar	cthy	3	9	11	neither	1	0	0	0	1	1
+zl	3	f6r.2	4	1	4	0	chor kar	chork ar	cthy	3	9	11	neither	1	0	0	0	1	1
+zl	5	f6r.7	4	1	4	0	s chol	sch ol	okaiin	4	16	1	neither	1	0	0	0	1	1
+zl	5	f6v.2	7	1	7	0	kchey chor	kcheych or	chaiin	4	12	14	neither	1	0	0	0	1	0
+zl	5	f6v.13	3	1	3	0	s chor	sch or	oees	4	12	14	neither	1	0	0	0	1	1
+zl	5	f8r.15	3	-1	3	0	chol chey	cho lchey	kccs	2	3	4	neither	1	0	0	0	0	0
+zl	3	f8r.15	3	-1	3	0	chol chey	cho lchey	kccs	2	3	4	neither	1	0	0	0	0	0
+zl	5	f8v.5	2	-1	2	0	chol dar	cho ldar	otchar etaiin	3	4	0	neither	2	1	0	0	1	1
+zl	3	f8v.5	2	-1	2	0	chol dar	cho ldar	otchar etaiin	3	4	0	neither	2	1	0	0	1	1
+zl	5	f8v.5	2	1	2	0	chol dar	chold ar	otchar etaiin	3	4	12	neither	2	1	0	0	1	1
+zl	3	f8v.5	2	1	2	0	chol dar	chold ar	otchar etaiin	3	4	12	neither	2	1	0	0	1	1
+zl	5	f8v.7	2	-1	2	0	kchol dar	kcho ldar	shey	3	10	6	neither	1	0	0	0	1	1
+zl	3	f8v.7	2	-1	2	0	kchol dar	kcho ldar	shey	3	10	6	neither	1	0	0	0	1	1
+zl	5	f8v.7	2	1	2	0	kchol dar	kchold ar	shey	3	10	1	neither	1	0	0	0	1	1
+zl	3	f8v.7	2	1	2	0	kchol dar	kchold ar	shey	3	10	1	neither	1	0	0	0	1	1
+zl	5	f8v.12	1	1	1	0	pchar cho	pcharch o	rol	1	12	16	neither	1	0	0	0	1	0
+zl	5	f8v.14	2	-1	2	0	okol lokaiin	oko llokaiin	shol	4	2	5	neither	1	0	0	0	1	1
+zl	3	f8v.14	2	-1	2	0	okol lokaiin	oko llokaiin	shol	4	2	5	neither	1	0	0	0	1	1
+zl	5	f8v.15	8	1	8	0	cheeky chor	cheekych or	ry	4	13	15	neither	1	0	0	0	1	0
+zl	3	f8v.15	8	1	8	0	cheeky chor	cheekych or	ry	4	13	15	neither	1	0	0	0	1	0
+zl	5	f10v.7	3	1	3	0	ky chol	kych ol	cheky daiin	4	6	8	neither	2	1	0	0	0	0
+zl	3	f10v.7	3	1	3	0	ky chol	kych ol	cheky daiin	4	6	8	neither	2	1	0	0	0	0
+zl	5	f13r.7	2	1	2	0	qoky chol	qokych ol	dy	4	14	16	neither	1	0	0	0	1	1
+zl	3	f13r.7	2	1	2	0	qoky chol	qokych ol	dy	4	14	16	neither	1	0	0	0	1	1
+zl	5	f13r.9	2	1	2	0	shey chol	sheych ol	doiin	4	16	1	neither	1	0	0	0	1	1
+zl	5	f13v.9	5	1	5	0	y cho	ych o	tal	1	12	14	neither	1	0	0	0	1	1
+zl	5	f14r.5	1	-1	1	0	qokchol dar	qokcho ldar	dalo	3	1	14	neither	1	0	0	0	0	0
+zl	3	f14r.5	1	-1	1	0	qokchol dar	qokcho ldar	dalo	3	1	14	neither	1	0	0	0	0	0
+zl	5	f14r.5	1	1	1	0	qokchol dar	qokchold ar	dalo	3	1	9	neither	1	0	0	0	0	0
+zl	3	f14r.5	1	1	1	0	qokchol dar	qokchold ar	dalo	3	1	9	neither	1	0	0	0	0	0
+zl	5	f14r.11	4	-1	4	0	shey dar	she ydar	qoty	2	0	2	neither	1	0	0	0	1	0
+zl	5	f16r.1	8	1	8	0	dy chor	dych or	orom	4	1	3	neither	1	0	0	0	1	1
+zl	3	f16r.1	8	1	8	0	dy chor	dych or	orom	4	1	3	neither	1	0	0	0	1	1
+zl	5	f16r.11	2	-1	2	0	qokol choty	qoko lchoty	okchy	2	0	1	neither	1	0	0	0	0	0
+zl	3	f16r.11	2	-1	2	0	qokol choty	qoko lchoty	okchy	2	0	1	neither	1	0	0	0	0	0
+zl	5	f16r.12	1	1	1	0	dy cho	dych o	kchy	1	1	3	neither	1	0	0	0	0	0
+zl	3	f16r.12	1	1	1	0	dy cho	dych o	kchy	1	1	3	neither	1	0	0	0	0	0
+zl	5	f17v.8	4	1	4	0	dy choldaiin	dych oldaiin	sy	4	16	1	neither	1	0	0	0	1	1
+zl	3	f17v.8	4	1	4	0	dy choldaiin	dych oldaiin	sy	4	16	1	neither	1	0	0	0	1	1
+zl	5	f18r.2	6	1	6	0	dy chol	dych ol	dain	4	5	7	neither	1	0	0	0	0	0
+zl	3	f18r.2	6	1	6	0	dy chol	dych ol	dain	4	5	7	neither	1	0	0	0	0	0
+zl	5	f18v.7	6	-1	6	0	qokol dar	qoko ldar	dy	3	1	14	neither	1	0	0	0	1	1
+zl	3	f18v.7	6	-1	6	0	qokol dar	qoko ldar	dy	3	1	14	neither	1	0	0	0	1	1
+zl	5	f18v.7	6	1	6	0	qokol dar	qokold ar	dy	3	1	9	neither	1	0	0	0	1	1
+zl	3	f18v.7	6	1	6	0	qokol dar	qokold ar	dy	3	1	9	neither	1	0	0	0	1	1
+zl	5	f19r.8	4	1	3	0	daky dal chor	daky dalch or	dorl	4	4	11	neither	1	0	0	0	1	1
+zl	3	f19r.8	4	1	3	0	daky dal chor	daky dalch or	dorl	4	4	11	neither	1	0	0	0	1	1
+zl	5	f19r.8	4	1	2	0	chor daky dal chor	chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+zl	3	f19r.8	4	1	2	0	chor daky dal chor	chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+zl	5	f19r.8	4	1	1	0	or chor daky dal chor	or chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+zl	5	f19v.9	2	1	2	0	oky chor	okych or	ytol	4	6	8	neither	1	0	0	0	0	0
+zl	3	f19v.9	2	1	2	0	oky chor	okych or	ytol	4	6	8	neither	1	0	0	0	0	0
+zl	5	f19v.14	1	-1	1	0	otchol cheaiin	otcho lcheaiin	cthol	4	12	13	neither	1	0	0	0	0	0
+zl	3	f19v.14	1	-1	1	0	otchol cheaiin	otcho lcheaiin	cthol	4	12	13	neither	1	0	0	0	0	0
+zl	5	f20r.2	1	1	1	0	chod ey	chode y	cthey	2	8	10	neither	1	0	0	0	0	0
+zl	3	f20r.2	1	1	1	0	chod ey	chode y	cthey	2	8	10	neither	1	0	0	0	0	0
+zl	5	f20r.3	1	1	1	0	qoteey cho	qoteeych o	chodaiin	1	10	12	neither	1	0	0	0	1	1
+zl	3	f20r.3	1	1	1	0	qoteey cho	qoteeych o	chodaiin	1	10	12	neither	1	0	0	0	1	1
+zl	5	f20v.2	8	-1	8	0	chol chodaiin	cho lchodaiin	oty	4	12	13	neither	1	0	0	0	1	0
+zl	3	f20v.2	8	-1	8	0	chol chodaiin	cho lchodaiin	oty	4	12	13	neither	1	0	0	0	1	0
+zl	5	f21r.6	5	1	5	0	ky chol	kych ol	kol	4	6	8	neither	1	0	0	0	0	0
+zl	3	f21r.6	5	1	5	0	ky chol	kych ol	kol	4	6	8	neither	1	0	0	0	0	0
+zl	5	f21r.7	3	1	3	0	chokeody cho	chokeodych o	cthor	1	15	0	neither	1	0	0	0	1	1
+zl	3	f21r.7	3	1	3	0	chokeody cho	chokeodych o	cthor	1	15	0	neither	1	0	0	0	1	1
+zl	5	f21r.12	1	1	1	0	ykeey chor	ykeeych or	sheey	4	12	14	neither	1	0	0	0	0	0
+zl	5	f21v.3	5	1	5	0	choty chor	chotych or	qotol	4	16	1	neither	1	0	0	0	1	1
+zl	3	f21v.3	5	1	5	0	choty chor	chotych or	qotol	4	16	1	neither	1	0	0	0	1	1
+zl	5	f21v.4	3	1	3	0	choty chol	chotych ol	daiin	4	3	5	neither	1	0	0	0	1	1
+zl	3	f21v.4	3	1	3	0	choty chol	chotych ol	daiin	4	3	5	neither	1	0	0	0	1	1
+zl	5	f21v.4	3	1	2	0	chodaiin choty chol	chodaiin chotych ol	daiin	4	16	1	neither	1	0	0	0	1	1
+zl	5	f22v.9	2	1	2	0	shody chol	shodych ol	tchol	4	16	1	neither	1	0	0	0	0	0
+zl	5	f23r.7	4	-1	4	0	qokchol dar	qokcho ldar	qokchol dairo	3	1	14	neither	2	1	0	0	1	1
+zl	3	f23r.7	4	-1	4	0	qokchol dar	qokcho ldar	qokchol dairo	3	1	14	neither	2	1	0	0	1	1
+zl	5	f23r.7	4	1	4	0	qokchol dar	qokchold ar	qokchol dairo	3	1	9	neither	2	1	0	0	1	1
+zl	3	f23r.7	4	1	4	0	qokchol dar	qokchold ar	qokchol dairo	3	1	9	neither	2	1	0	0	1	1
+zl	5	f23r.10	6	-1	6	0	odal chal	oda lchal	dy	3	9	11	neither	1	0	0	0	1	0
+zl	3	f23r.10	6	-1	6	0	odal chal	oda lchal	dy	3	9	11	neither	1	0	0	0	1	0
+zl	5	f23v.2	6	-1	6	0	otchol chal	otcho lchal	otchg	3	3	4	neither	1	0	0	0	0	0
+zl	3	f23v.2	6	-1	6	0	otchol chal	otcho lchal	otchg	3	3	4	neither	1	0	0	0	0	0
+zl	5	f23v.3	3	-1	3	0	okeol eees	okeo leees	o l daiin	1	6	13	neither	3	2	0	0	0	0
+zl	3	f23v.3	3	-1	3	0	okeol eees	okeo leees	o l daiin	1	6	13	neither	3	2	0	0	0	0
+zl	5	f23v.3	3	1	3	0	okeol eees	okeole ees	o l daiin	1	6	10	neither	3	2	0	0	0	0
+zl	3	f23v.3	3	1	3	0	okeol eees	okeole ees	o l daiin	1	6	10	neither	3	2	0	0	0	0
+zl	5	f24r.1	3	1	3	0	y chor	ych or	opchar	4	12	14	neither	1	0	0	0	0	0
+zl	5	f24r.1	3	1	2	0	or y chor	or ych or	opchar	4	12	14	neither	1	0	0	0	0	0
+zl	5	f24r.5	1	1	1	0	qodar cho	qodarch o	r	1	12	11	neither	1	0	0	0	1	0
+zl	5	f26r.7	2	-1	2	0	qokedy dar	qoked ydar	sheo	2	15	6	neither	1	0	0	0	1	0
+zl	3	f26r.7	2	-1	2	0	qokedy dar	qoked ydar	sheo	2	15	6	neither	1	0	0	0	1	0
+zl	5	f26v.2	6	1	6	0	y etedy	ye tedy	qokedy or aihe	2	11	5	neither	3	2	0	0	0	0
+zl	5	f26v.6	8	-1	7	0	or cheeky dar	or cheek ydar	chey	2	1	8	neither	1	0	0	0	1	0
+zl	5	f27r.8	3	1	3	0	t chol	tch ol	dy	4	16	2	neither	1	0	0	0	0	0
+zl	5	f27v.4	5	-1	5	0	chol kod	cho lkod	o oksho	3	1	13	neither	2	1	0	0	1	0
+zl	3	f27v.4	5	-1	5	0	chol kod	cho lkod	o oksho	3	1	13	neither	2	1	0	0	1	0
+zl	5	f27v.4	5	1	5	0	chol kod	cholk od	o oksho	3	1	11	neither	2	1	0	0	1	0
+zl	3	f27v.4	5	1	5	0	chol kod	cholk od	o oksho	3	1	11	neither	2	1	0	0	1	0
+zl	5	f28r.4	6	-1	6	0	otol choky	oto lchoky	qoty	2	1	2	neither	1	0	0	0	1	1
+zl	3	f28r.4	6	-1	6	0	otol choky	oto lchoky	qoty	2	1	2	neither	1	0	0	0	1	1
+zl	5	f29r.2	4	1	4	0	oky cho	okych o	l chchoty choky	1	6	8	neither	3	2	0	0	0	0
+zl	3	f29r.2	4	1	4	0	oky cho	okych o	l chchoty choky	1	6	8	neither	3	2	0	0	0	0
+zl	5	f29r.2	6	1	4	0	oky cho l chchoty	oky cho lch choty	choky	2	9	15	neither	1	0	0	0	0	0
+zl	3	f29r.2	6	1	4	0	oky cho l chchoty	oky cho lch choty	choky	2	9	15	neither	1	0	0	0	0	0
+zl	5	f29v.2	2	1	2	0	s chol	sch ol	chol	4	16	1	neither	1	0	0	0	0	0
+zl	5	f29v.8	1	-1	1	0	otol shotchor	oto lshotchor	cholody	4	8	13	neither	1	0	0	0	0	0
+zl	3	f29v.8	1	-1	1	0	otol shotchor	oto lshotchor	cholody	4	8	13	neither	1	0	0	0	0	0
+zl	5	f30r.2	2	1	2	0	chey chkeey	cheych keey	ksho	2	5	1	neither	1	0	0	0	1	1
+zl	3	f30r.2	2	1	2	0	chey chkeey	cheych keey	ksho	2	5	1	neither	1	0	0	0	1	1
+zl	5	f30r.2	2	1	1	0	ychody chey chkeey	ychody cheych keey	ksho	2	11	7	neither	1	0	0	0	1	1
+zl	3	f30r.2	2	1	1	0	ychody chey chkeey	ychody cheych keey	ksho	2	11	7	neither	1	0	0	0	1	1
+zl	5	f30r.12	5	1	5	0	chkeaiin dar	chkeaiind ar	chor	3	0	14	recorded	1	0	1	0	1	1
+zl	3	f30r.12	5	1	5	0	chkeaiin dar	chkeaiind ar	chor	3	0	14	recorded	1	0	1	0	1	1
+zl	5	f30r.12	5	1	4	0	daiin chkeaiin dar	daiin chkeaiind ar	chor	3	15	12	neither	1	0	0	0	1	1
+zl	3	f30r.12	5	1	4	0	daiin chkeaiin dar	daiin chkeaiind ar	chor	3	15	12	neither	1	0	0	0	1	1
+zl	5	f31r.10	6	-1	6	0	qokeedy dar	qokeed ydar	shedshey	2	15	6	neither	1	0	0	0	1	1
+zl	3	f31r.10	6	-1	6	0	qokeedy dar	qokeed ydar	shedshey	2	15	6	neither	1	0	0	0	1	1
+zl	3	f31v.2	4	1	4	0	s cheody	sch eody	okeey	2	3	12	neither	1	0	0	0	0	0
+zl	5	f31v.7	3	-1	3	0	chol keeol	cho lkeeol	checkhy	4	7	2	neither	1	0	0	0	1	0
+zl	3	f31v.7	3	-1	3	0	chol keeol	cho lkeeol	checkhy	4	7	2	neither	1	0	0	0	1	0
+zl	5	f31v.7	3	1	3	0	chol keeol	cholk eeol	checkhy	4	7	4	neither	1	0	0	0	1	0
+zl	3	f31v.7	3	1	3	0	chol keeol	cholk eeol	checkhy	4	7	4	neither	1	0	0	0	1	0
+zl	5	f31v.10	3	1	3	0	al kar	alk ar	oeeeos	3	0	15	neither	1	0	0	0	1	0
+zl	3	f31v.10	3	1	3	0	al kar	alk ar	oeeeos	3	0	15	neither	1	0	0	0	1	0
+zl	5	f32r.16	1	-1	1	0	otchol chey	otcho lchey	soty	2	3	4	neither	1	0	0	0	1	1
+zl	3	f32r.16	1	-1	1	0	otchol chey	otcho lchey	soty	2	3	4	neither	1	0	0	0	1	1
+zl	5	f32v.6	3	-1	3	0	chol shal	cho lshal	dchcthy	3	16	4	neither	1	0	0	0	1	0
+zl	3	f32v.6	3	-1	3	0	chol shal	cho lshal	dchcthy	3	16	4	neither	1	0	0	0	1	0
+zl	5	f33r.4	7	1	7	0	okaiin dar	okaiind ar	cheedy	3	8	5	neither	1	0	0	0	1	0
+zl	3	f33r.4	7	1	7	0	okaiin dar	okaiind ar	cheedy	3	8	5	neither	1	0	0	0	1	0
+zl	5	f33r.4	9	1	9	0	cheedy chkeey	cheedych keey	far	2	2	15	neither	1	0	0	0	1	0
+zl	3	f33r.4	9	1	9	0	cheedy chkeey	cheedych keey	far	2	2	15	neither	1	0	0	0	1	0
+zl	3	f33r.4	9	1	8	0	dar cheedy chkeey	dar cheedych keey	far	2	6	2	neither	1	0	0	0	1	0
+zl	5	f34r.3	7	-1	7	0	qotol okedy	qoto lokedy	dody	2	10	1	neither	1	0	0	0	1	1
+zl	3	f34r.3	7	-1	7	0	qotol okedy	qoto lokedy	dody	2	10	1	neither	1	0	0	0	1	1
+zl	5	f34r.12	8	1	8	0	chdal ked	chdalk ed	qokar ar daiin	3	4	0	neither	3	2	0	0	1	1
+zl	3	f34r.12	8	1	8	0	chdal ked	chdalk ed	qokar ar daiin	3	4	0	neither	3	2	0	0	1	1
+zl	5	f34r.13	7	1	7	0	qokchdy chor	qokchdych or	ar aiiin	4	10	12	neither	2	1	0	0	1	1
+zl	3	f34r.13	7	1	7	0	qokchdy chor	qokchdych or	ar aiiin	4	10	12	neither	2	1	0	0	1	1
+zl	5	f34v.5	9	1	9	0	qokar chekaly	qokarch ekaly	chalky	2	14	9	open	1	1	-1	-1	0	0
+zl	3	f34v.5	9	1	9	0	qokar chekaly	qokarch ekaly	chalky	2	14	9	open	1	1	-1	-1	0	0
+zl	5	f34v.10	10	-1	8	0	kain chear or okedy	kain chear o rokedy	okam	2	2	1	neither	1	0	0	0	0	0
+zl	3	f34v.10	10	-1	8	0	kain chear or okedy	kain chear o rokedy	okam	2	2	1	neither	1	0	0	0	0	0
+zl	5	f38v.1	6	1	6	0	s chor	sch or	d	4	12	14	neither	1	0	0	0	1	0
+zl	5	f38v.2	6	1	6	0	s chol	sch ol	ldy okeaiin o kom	4	16	1	neither	4	3	0	0	0	0
+zl	5	f38v.2	7	-1	7	0	chol ldy	cho lldy	okeaiin o kom	2	1	4	neither	3	2	0	0	0	0
+zl	3	f38v.2	7	-1	7	0	chol ldy	cho lldy	okeaiin o kom	2	1	4	neither	3	2	0	0	0	0
+zl	5	f38v.2	7	-1	6	0	s chol ldy	s cho lldy	okeaiin o kom	2	1	4	neither	3	2	0	0	0	0
+zl	5	f39r.3	6	-1	6	0	eeedy dar	eeed ydar	ar cheey dyckhy	2	11	2	neither	3	2	0	0	0	0
+zl	3	f39r.3	6	-1	6	0	eeedy dar	eeed ydar	ar cheey dyckhy	2	11	2	neither	3	2	0	0	0	0
+zl	5	f39r.7	1	1	1	0	dchdar chedy	dchdarch edy	cholal qokedar chdy	2	11	0	neither	3	2	0	0	1	0
+zl	3	f39r.7	1	1	1	0	dchdar chedy	dchdarch edy	cholal	2	11	0	recorded	1	0	1	0	1	0
+zl	5	f39r.7	2	1	2	0	chedy cholal	chedych olal	qokedar chdy	3	4	6	neither	2	1	0	0	1	0
+zl	3	f39r.7	2	1	2	0	chedy cholal	chedych olal	qokedar chdy	3	4	6	neither	2	1	0	0	1	0
+zl	5	f39r.7	2	1	1	0	dchdar chedy cholal	dchdar chedych olal	qokedar chdy	3	12	14	neither	2	1	0	0	1	0
+zl	3	f39r.7	2	1	1	0	dchdar chedy cholal	dchdar chedych olal	qokedar chdy	3	12	14	neither	2	1	0	0	1	0
+zl	5	f39r.7	10	1	10	0	ydy eee	ydye ee	s	4	12	1	neither	1	0	0	0	0	0
+zl	3	f39r.7	10	1	10	0	ydy eee	ydye ee	s	4	12	1	neither	1	0	0	0	0	0
+zl	5	f39r.7	10	1	8	0	ar al ydy eee	ar al ydye ee	s	4	13	2	neither	1	0	0	0	0	0
+zl	5	f39r.7	10	1	7	0	dar ar al ydy eee	dar ar al ydye ee	s	4	0	6	neither	1	0	0	0	0	0
+zl	5	f39r.7	11	-1	11	0	eee s	ee es	aiiin	1	15	11	neither	1	0	0	0	0	0
+zl	3	f39r.7	11	-1	11	0	eee s	ee es	aiiin	1	15	11	neither	1	0	0	0	0	0
+zl	5	f39r.13	5	1	5	0	chor kar	chork ar	sheolkedy	3	9	11	neither	1	0	0	0	1	0
+zl	3	f39r.13	5	1	5	0	chor kar	chork ar	sheolkedy	3	9	11	neither	1	0	0	0	1	0
+zl	5	f39v.2	7	-1	7	0	olky dar	olk ydar	chdy	2	6	13	neither	1	0	0	0	0	0
+zl	3	f39v.2	7	-1	7	0	olky dar	olk ydar	chdy	2	6	13	neither	1	0	0	0	0	0
+zl	5	f39v.2	7	-1	6	0	kchdy olky dar	kchdy olk ydar	chdy	2	6	13	neither	1	0	0	0	0	0
+zl	3	f39v.2	7	-1	6	0	kchdy olky dar	kchdy olk ydar	chdy	2	6	13	neither	1	0	0	0	0	0
+zl	5	f39v.8	4	-1	4	0	olky dar	olk ydar	ald	2	6	13	neither	1	0	0	0	1	1
+zl	3	f39v.8	4	-1	4	0	olky dar	olk ydar	ald	2	6	13	neither	1	0	0	0	1	1
+zl	5	f39v.8	4	-1	3	0	olkaiin olky dar	olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+zl	3	f39v.8	4	-1	3	0	olkaiin olky dar	olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+zl	5	f39v.8	4	-1	2	0	aiin olkaiin olky dar	aiin olkaiin olk ydar	ald	2	0	7	neither	1	0	0	0	1	1
+zl	5	f39v.8	4	-1	1	0	oekar aiin olkaiin olky dar	oekar aiin olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+zl	3	f39v.8	4	-1	1	0	oekar aiin olkaiin olky dar	oekar aiin olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+zl	5	f39v.9	9	-1	9	0	okal shd	oka lshd	y	3	2	8	neither	1	0	0	0	0	0
+zl	3	f39v.9	9	-1	9	0	okal shd	oka lshd	y	3	2	8	neither	1	0	0	0	0	0
+zl	5	f39v.9	9	-1	8	0	shody okal shd	shody oka lshd	y	3	2	8	neither	1	0	0	0	0	0
+zl	5	f39v.12	3	-1	3	0	otal chd	ota lchd	okar am	3	12	14	neither	2	1	0	0	1	1
+zl	3	f39v.12	3	-1	3	0	otal chd	ota lchd	okar am	3	12	14	neither	2	1	0	0	1	1
+zl	5	f40r.1	6	-1	6	1	okal shdy	oka lshdy	olkedy	2	8	14	neither	1	0	0	0	1	0
+zl	3	f40r.1	6	-1	6	1	okal shdy	oka lshdy	olkedy	2	8	14	neither	1	0	0	0	1	0
+zl	5	f40r.1	6	-1	5	1	qoky okal shdy	qoky oka lshdy	olkedy	2	6	12	neither	1	0	0	0	1	0
+zl	3	f40r.1	6	-1	5	1	qoky okal shdy	qoky oka lshdy	olkedy	2	6	12	neither	1	0	0	0	1	0
+zl	5	f40r.2	3	-1	3	1	okedy dar	oked ydar	ykchey kaiin	2	14	5	neither	2	1	0	0	1	0
+zl	3	f40r.2	3	-1	3	1	okedy dar	oked ydar	ykchey kaiin	2	14	5	neither	2	1	0	0	1	0
+zl	5	f40r.2	3	-1	2	1	okar okedy dar	okar oked ydar	ykchey kaiin	2	1	9	neither	2	1	0	0	1	0
+zl	3	f40r.2	3	-1	2	1	okar okedy dar	okar oked ydar	ykchey kaiin	2	1	9	neither	2	1	0	0	1	0
+zl	5	f40r.3	2	-1	2	1	qokal chdy	qoka lchdy	chckhd	2	0	2	neither	1	0	0	0	1	0
+zl	3	f40r.3	2	-1	2	1	qokal chdy	qoka lchdy	chckhd	2	0	2	neither	1	0	0	0	1	0
+zl	5	f40r.5	7	-1	6	1	chedy qokchd ar	chedy qokch dar	ar or dag	3	12	2	neither	3	2	0	0	0	0
+zl	3	f40r.5	7	-1	6	1	chedy qokchd ar	chedy qokch dar	ar or dag	3	12	2	neither	3	2	0	0	0	0
+zl	5	f40r.5	7	-1	5	1	ol chedy qokchd ar	ol chedy qokch dar	ar or dag	3	16	6	neither	3	2	0	0	0	0
+zl	3	f40r.5	7	-1	5	1	ol chedy qokchd ar	ol chedy qokch dar	ar or dag	3	16	6	neither	3	2	0	0	0	0
+zl	5	f40r.5	7	-1	4	1	okol ol chedy qokchd ar	okol ol chedy qokch dar	ar or dag	3	7	14	neither	3	2	0	0	0	0
+zl	3	f40r.5	7	-1	4	1	okol ol chedy qokchd ar	okol ol chedy qokch dar	ar or dag	3	7	14	neither	3	2	0	0	0	0
+zl	5	f40r.5	7	-1	3	1	okar okol ol chedy qokchd ar	okar okol ol chedy qokch dar	ar or dag	3	16	6	neither	3	2	0	0	0	0
+zl	3	f40r.5	7	-1	3	1	okar okol ol chedy qokchd ar	okar okol ol chedy qokch dar	ar or dag	3	16	6	neither	3	2	0	0	0	0
+zl	3	f40r.5	7	-1	2	1	qokar okar okol ol chedy qokchd ar	qokar okar okol ol chedy qokch dar	ar or dag	3	10	0	neither	3	2	0	0	0	0
+zl	5	f40r.5	7	-1	1	1	lokar qokar okar okol ol chedy qokchd ar	lokar qokar okar okol ol chedy qokch dar	ar or dag	3	10	0	neither	3	2	0	0	0	0
+zl	5	f41r.7	5	1	5	0	okedy chkedy	okedych kedy	qokedy chedy qokedy	2	15	11	open	3	3	-1	-1	0	0
+zl	3	f41r.7	5	1	5	0	okedy chkedy	okedych kedy	qokedy chedy qokedy	2	15	11	open	3	3	-1	-1	0	0
+zl	5	f42r.11	2	1	2	0	cho chody	choch ody	daiin	4	4	14	neither	1	0	0	0	1	0
+zl	3	f42r.11	2	1	2	0	cho chody	choch ody	daiin	4	4	14	neither	1	0	0	0	1	0
+zl	5	f42r.20	2	-1	2	0	chol shoky	cho lshoky	okol sho	2	16	4	neither	2	1	0	0	1	0
+zl	3	f42r.20	2	-1	2	0	chol shoky	cho lshoky	okol sho	2	16	4	neither	2	1	0	0	1	0
+zl	5	f42v.3	4	1	4	0	oky chol	okych ol	chol	4	10	12	neither	1	0	0	0	1	1
+zl	3	f42v.3	4	1	4	0	oky chol	okych ol	chol	4	10	12	neither	1	0	0	0	1	1
+zl	5	f42v.11	7	1	7	0	t eold	te old	shey	3	5	4	neither	1	0	0	0	0	0
+zl	5	f42v.15	1	1	1	0	chokey chol	chokeych ol	okey	4	0	2	open	1	1	-1	-1	1	1
+zl	3	f42v.15	1	1	1	0	chokey chol	chokeych ol	okey	4	0	2	open	1	1	-1	-1	1	1
+zl	5	f43r.1	2	1	2	0	ytedy eeody	ytedye eody	ofchtar	4	0	6	neither	1	0	0	0	0	0
+zl	5	f43r.2	8	-1	8	0	okaldy daral	okald ydaral	otchdy	4	3	1	neither	1	0	0	0	1	0
+zl	3	f43r.2	8	-1	8	0	okaldy daral	okald ydaral	otchdy	4	3	1	neither	1	0	0	0	1	0
+zl	5	f43r.4	8	1	8	0	kalchdy cholky	kalchdych olky	qotaly	2	7	9	neither	1	0	0	0	0	0
+zl	3	f43r.4	8	1	8	0	kalchdy cholky	kalchdych olky	qotaly	2	7	9	neither	1	0	0	0	0	0
+zl	5	f43r.5	6	-1	6	0	okedy dar	oked ydar	choetchy	2	14	5	neither	1	0	0	0	0	0
+zl	3	f43r.5	6	-1	6	0	okedy dar	oked ydar	choetchy	2	14	5	neither	1	0	0	0	0	0
+zl	5	f43v.2	4	-1	4	0	chedy dar	ched ydar	cheskhy	2	3	11	neither	1	0	0	0	0	0
+zl	3	f43v.2	4	-1	4	0	chedy dar	ched ydar	cheskhy	2	3	11	neither	1	0	0	0	0	0
+zl	5	f43v.12	2	-1	2	0	kedy dar	ked ydar	chey	2	0	8	neither	1	0	0	0	1	0
+zl	5	f43v.16	1	1	1	0	ol eees	ole ees	aiin	1	1	5	neither	1	0	0	0	1	1
+zl	3	f43v.16	1	1	1	0	ol eees	ole ees	aiin	1	1	5	neither	1	0	0	0	1	1
+zl	5	f44r.10	6	1	6	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+zl	3	f44r.10	6	1	6	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+zl	5	f44v.11	3	-1	3	0	chol choky	cho lchoky	okaiin	2	3	4	neither	1	0	0	0	1	0
+zl	3	f44v.11	3	-1	3	0	chol choky	cho lchoky	okaiin	2	3	4	neither	1	0	0	0	1	0
+zl	5	f45v.5	3	1	3	0	okchar dar	okchard ar	oty shoto	3	10	5	neither	2	1	0	0	1	1
+zl	3	f45v.5	3	1	3	0	okchar dar	okchard ar	oty shoto	3	10	5	neither	2	1	0	0	1	1
+zl	5	f46r.3	11	-1	11	0	shee ykar	she eykar	daiin	3	2	13	neither	1	0	0	0	1	0
+zl	3	f46r.3	11	-1	11	0	shee ykar	she eykar	daiin	3	2	13	neither	1	0	0	0	1	0
+zl	5	f46r.3	11	-1	10	0	aiin shee ykar	aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+zl	3	f46r.3	11	-1	10	0	aiin shee ykar	aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+zl	5	f46r.3	11	-1	9	0	s aiin shee ykar	s aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+zl	5	f46r.4	1	1	1	0	tshedar chol	tshedarch ol	kaldy	4	6	3	neither	1	0	0	0	1	1
+zl	3	f46r.4	1	1	1	0	tshedar chol	tshedarch ol	kaldy	4	6	3	neither	1	0	0	0	1	1
+zl	5	f46r.4	5	1	5	0	qokaldy chekal	qokaldych ekal	chckhy	3	16	9	neither	1	0	0	0	1	1
+zl	3	f46r.4	5	1	5	0	qokaldy chekal	qokaldych ekal	chckhy	3	16	9	neither	1	0	0	0	1	1
+zl	5	f46r.9	10	-1	10	0	karal shky	kara lshky	yty	2	5	11	neither	1	0	0	0	1	0
+zl	3	f46r.9	10	-1	10	0	karal shky	kara lshky	yty	2	5	11	neither	1	0	0	0	1	0
+zl	5	f46r.13	4	1	4	0	okeey chol	okeeych ol	dar ols	4	13	15	neither	2	1	0	0	1	0
+zl	3	f46r.13	4	1	4	0	okeey chol	okeeych ol	dar ols	4	13	15	neither	2	1	0	0	1	0
+zl	5	f46r.13	5	-1	5	0	chol dar	cho ldar	ols	3	4	0	neither	1	0	0	0	1	0
+zl	3	f46r.13	5	-1	5	0	chol dar	cho ldar	ols	3	4	0	neither	1	0	0	0	1	0
+zl	5	f46r.13	5	-1	4	0	okeey chol dar	okeey cho ldar	ols	3	1	14	neither	1	0	0	0	1	0
+zl	3	f46r.13	5	-1	4	0	okeey chol dar	okeey cho ldar	ols	3	1	14	neither	1	0	0	0	1	0
+zl	5	f46r.13	5	1	5	0	chol dar	chold ar	ols	3	4	12	neither	1	0	0	0	1	0
+zl	3	f46r.13	5	1	5	0	chol dar	chold ar	ols	3	4	12	neither	1	0	0	0	1	0
+zl	5	f46r.13	5	1	4	0	okeey chol dar	okeey chold ar	ols	3	1	9	neither	1	0	0	0	1	0
+zl	3	f46r.13	5	1	4	0	okeey chol dar	okeey chold ar	ols	3	1	9	neither	1	0	0	0	1	0
+zl	5	f46r.14	5	-1	5	0	okal dam	oka ldam	chdam qokam	3	3	0	neither	2	1	0	0	1	0
+zl	3	f46r.14	5	-1	5	0	okal dam	oka ldam	chdam qokam	3	3	0	neither	2	1	0	0	1	0
+zl	5	f47r.10	2	1	2	0	otcho keey	otchok eey	tor	2	12	6	neither	1	0	0	0	1	1
+zl	3	f47r.10	2	1	2	0	otcho keey	otchok eey	tor	2	12	6	neither	1	0	0	0	1	1
+zl	5	f47v.10	6	1	6	0	dy chol	dych ol	chody dar	4	5	7	open	2	2	-1	-1	1	1
+zl	3	f47v.10	6	1	6	0	dy chol	dych ol	chody dar	4	5	7	open	2	2	-1	-1	1	1
+zl	5	f49v.26	1	-1	1	0	qokeol chokeeody	qokeo lchokeeody	otol	4	6	7	neither	1	0	0	0	1	0
+zl	3	f49v.26	1	-1	1	0	qokeol chokeeody	qokeo lchokeeody	otol	4	6	7	neither	1	0	0	0	1	0
+zl	5	f49v.26	5	1	5	0	s chol	sch ol	daiin	4	16	1	neither	1	0	0	0	0	0
+zl	5	f49v.36	4	1	4	0	s cho	sch o	chcthey	1	12	14	neither	1	0	0	0	1	1
+zl	5	f49v.48	2	1	2	0	chey chor	cheych or	chokaly	4	16	1	neither	1	0	0	0	1	0
+zl	3	f49v.48	2	1	2	0	chey chor	cheych or	chokaly	4	16	1	neither	1	0	0	0	1	0
+zl	5	f49v.48	4	1	4	0	chokaly chor	chokalych or	dal	4	13	15	neither	1	0	0	0	1	0
+zl	3	f49v.48	4	1	4	0	chokaly chor	chokalych or	dal	4	13	15	neither	1	0	0	0	1	0
+zl	5	f50r.4	2	1	2	0	qokas chedy	qokasch edy	qokchdy qokaiin	2	0	9	neither	2	1	0	0	0	0
+zl	3	f50r.4	2	1	2	0	qokas chedy	qokasch edy	qokchdy	2	0	9	shifted	1	0	0	1	0	0
+zl	5	f50r.7	5	-1	5	0	otal she	ota lshe	kar ariin	3	2	8	neither	2	1	0	0	1	1
+zl	3	f50r.7	5	-1	5	0	otal she	ota lshe	kar ariin	3	2	8	neither	2	1	0	0	1	1
+zl	5	f50r.7	6	-1	5	0	otal she kar	otal sh ekar	ariin	2	7	10	neither	1	0	0	0	1	1
+zl	3	f50r.7	6	-1	5	0	otal she kar	otal sh ekar	ariin	2	7	10	neither	1	0	0	0	1	1
+zl	5	f51v.5	7	1	7	0	otaiin dar	otaiind ar	y	3	15	12	neither	1	0	0	0	1	0
+zl	3	f51v.5	7	1	7	0	otaiin dar	otaiind ar	y	3	15	12	neither	1	0	0	0	1	0
+zl	5	f51v.7	1	-1	1	0	qotol chodaiin	qoto lchodaiin	qokcheody	4	9	10	neither	1	0	0	0	1	1
+zl	3	f51v.7	1	-1	1	0	qotol chodaiin	qoto lchodaiin	qokcheody	4	9	10	neither	1	0	0	0	1	1
+zl	5	f51v.7	3	1	3	0	qokcheody cho	qokcheodych o	r	1	10	12	neither	1	0	0	0	1	1
+zl	3	f51v.7	3	1	3	0	qokcheody cho	qokcheodych o	r	1	10	12	neither	1	0	0	0	1	1
+zl	5	f52r.1	8	-1	8	0	otchol dar	otcho ldar	yty	3	4	0	neither	1	0	0	0	0	0
+zl	3	f52r.1	8	-1	8	0	otchol dar	otcho ldar	yty	3	4	0	neither	1	0	0	0	0	0
+zl	5	f52r.1	8	1	8	0	otchol dar	otchold ar	yty	3	4	12	neither	1	0	0	0	0	0
+zl	3	f52r.1	8	1	8	0	otchol dar	otchold ar	yty	3	4	12	neither	1	0	0	0	0	0
+zl	5	f52r.5	1	1	1	0	oky chor	okych or	okchal	4	6	8	neither	1	0	0	0	1	1
+zl	3	f52r.5	1	1	1	0	oky chor	okych or	okchal	4	6	8	neither	1	0	0	0	1	1
+zl	5	f52r.8	6	1	6	0	s cheey	sch eey	dchom	2	3	12	neither	1	0	0	0	1	0
+zl	3	f52r.8	6	1	6	0	s cheey	sch eey	dchom	2	3	12	neither	1	0	0	0	1	0
+zl	5	f52v.2	1	1	1	0	ytchey chol	ytcheych ol	ctho	4	16	1	neither	1	0	0	0	0	0
+zl	5	f53r.2	3	1	3	0	s cho	sch o	she	1	12	14	neither	1	0	0	0	0	0
+zl	5	f54v.4	3	1	3	0	cheky chol	chekych ol	okaiin	4	2	4	neither	1	0	0	0	1	1
+zl	3	f54v.4	3	1	3	0	cheky chol	chekych ol	okaiin	4	2	4	neither	1	0	0	0	1	1
+zl	5	f54v.4	3	1	2	0	chor cheky chol	chor chekych ol	okaiin	4	14	16	neither	1	0	0	0	1	1
+zl	3	f54v.4	3	1	2	0	chor cheky chol	chor chekych ol	okaiin	4	14	16	neither	1	0	0	0	1	1
+zl	3	f54v.4	3	1	1	0	dar chor cheky chol	dar chor chekych ol	okaiin	4	1	3	neither	1	0	0	0	1	1
+zl	5	f54v.4	6	1	6	0	chody chol	chodych ol	dy	4	3	5	neither	1	0	0	0	1	1
+zl	3	f54v.4	6	1	6	0	chody chol	chodych ol	dy	4	3	5	neither	1	0	0	0	1	1
+zl	5	f54v.4	6	1	5	0	okaiin chody chol	okaiin chodych ol	dy	4	6	8	neither	1	0	0	0	1	1
+zl	3	f54v.4	6	1	5	0	okaiin chody chol	okaiin chodych ol	dy	4	6	8	neither	1	0	0	0	1	1
+zl	5	f54v.13	1	1	1	0	y chol	ych ol	okal yckhey	4	16	1	neither	2	1	0	0	0	0
+zl	5	f55r.3	2	-1	2	0	chol chky	cho lchky	okar chky chdy	2	3	4	neither	3	2	0	0	1	0
+zl	3	f55r.3	2	-1	2	0	chol chky	cho lchky	okar chky chdy	2	3	4	neither	3	2	0	0	1	0
+zl	5	f55v.3	9	1	9	0	ol kar	olk ar	am	3	1	16	neither	1	0	0	0	1	0
+zl	3	f55v.3	9	1	9	0	ol kar	olk ar	am	3	1	16	neither	1	0	0	0	1	0
+zl	5	f55v.9	3	-1	3	0	okal chey	oka lchey	or or aiin	2	12	14	neither	3	2	0	0	1	1
+zl	3	f55v.9	3	-1	3	0	okal chey	oka lchey	or or aiin	2	12	14	neither	3	2	0	0	1	1
+zl	5	f56r.3	2	-1	2	0	chokchol chey	chokcho lchey	keey	2	6	7	neither	1	0	0	0	1	1
+zl	3	f56r.3	2	-1	2	0	chokchol chey	chokcho lchey	keey	2	6	7	neither	1	0	0	0	1	1
+zl	5	f56r.14	1	1	1	0	s chol	sch ol	chotol	4	16	1	neither	1	0	0	0	0	0
+zl	5	f56v.3	1	1	1	0	ochey chol	ocheych ol	chol	4	5	7	neither	1	0	0	0	1	1
+zl	3	f56v.3	1	1	1	0	ochey chol	ocheych ol	chol	4	5	7	neither	1	0	0	0	1	1
+zl	5	f56v.11	2	-1	2	0	keeol chey	keeo lchey	kchol	2	12	13	neither	1	0	0	0	1	1
+zl	3	f56v.11	2	-1	2	0	keeol chey	keeo lchey	kchol	2	12	13	neither	1	0	0	0	1	1
+zl	5	f56v.14	4	-1	4	0	chol choky	cho lchoky	chotor	2	3	4	neither	1	0	0	0	1	1
+zl	3	f56v.14	4	-1	4	0	chol choky	cho lchoky	chotor	2	3	4	neither	1	0	0	0	1	1
+zl	3	f57r.4	6	1	6	0	okeeody chteody	okeeodych teody	cheody s	2	11	9	neither	2	1	0	0	1	0
+zl	5	f58r.13	6	1	5	0	cheal cheody chal	cheal cheodych al	chaiin	4	5	6	neither	1	0	0	0	1	1
+zl	3	f58r.13	6	1	5	0	cheal cheody chal	cheal cheodych al	chaiin	4	5	6	neither	1	0	0	0	1	1
+zl	5	f58r.23	7	-1	7	0	otal choky	ota lchoky	sar	2	1	3	neither	1	0	0	0	1	1
+zl	3	f58r.23	7	-1	7	0	otal choky	ota lchoky	sar	2	1	3	neither	1	0	0	0	1	1
+zl	5	f58r.31	6	-1	5	0	chol ol ekar	chol o lekar	otarchol	2	16	6	neither	1	0	0	0	0	0
+zl	3	f58r.31	6	-1	5	0	chol ol ekar	chol o lekar	otarchol	2	16	6	neither	1	0	0	0	0	0
+zl	5	f58r.31	6	-1	4	0	or chol ol ekar	or chol o lekar	otarchol	2	16	6	neither	1	0	0	0	0	0
+zl	5	f58r.31	6	1	6	0	ol ekar	ole kar	otarchol	2	0	16	neither	1	0	0	0	0	0
+zl	3	f58r.31	6	1	6	0	ol ekar	ole kar	otarchol	2	0	16	neither	1	0	0	0	0	0
+zl	5	f58r.31	6	1	5	0	chol ol ekar	chol ole kar	otarchol	2	16	15	neither	1	0	0	0	0	0
+zl	3	f58r.31	6	1	5	0	chol ol ekar	chol ole kar	otarchol	2	16	15	neither	1	0	0	0	0	0
+zl	5	f58r.31	6	1	4	0	or chol ol ekar	or chol ole kar	otarchol	2	16	15	neither	1	0	0	0	0	0
+zl	5	f58v.16	4	-1	4	0	qokal chaly	qoka lchaly	cheockhey	2	0	2	neither	1	0	0	0	1	0
+zl	3	f58v.16	4	-1	4	0	qokal chaly	qoka lchaly	cheockhey	2	0	2	neither	1	0	0	0	1	0
+zl	5	f58v.31	2	1	2	0	chor kar	chork ar	okal qokeey	3	9	11	shifted	2	1	0	1	1	0
+zl	3	f58v.31	2	1	2	0	chor kar	chork ar	okal qokeey	3	9	11	shifted	2	1	0	1	1	0
+zl	5	f58v.37	7	1	7	0	chokey cheeky	chokeych eeky	dalar	2	2	12	open	1	1	-1	-1	1	1
+zl	3	f58v.37	7	1	7	0	chokey cheeky	chokeych eeky	dalar	2	2	12	open	1	1	-1	-1	1	1
+zl	5	f66v.5	3	1	3	0	qokedy chokal	qokedych okal	dal	3	16	1	neither	1	0	0	0	1	1
+zl	3	f66v.5	3	1	3	0	qokedy chokal	qokedych okal	dal	3	16	1	neither	1	0	0	0	1	1
+zl	5	f66v.6	7	1	7	0	keody chepar	keodych epar	sheopam	3	5	15	neither	1	0	0	0	0	0
+zl	5	f66v.12	4	1	3	0	cheky dal chekal	cheky dalch ekal	chckhy	3	4	2	neither	1	0	0	0	1	1
+zl	3	f66v.12	4	1	3	0	cheky dal chekal	cheky dalch ekal	chckhy	3	4	2	neither	1	0	0	0	1	1
+zl	5	f66v.12	4	1	2	0	okedy cheky dal chekal	okedy cheky dalch ekal	chckhy	3	1	16	neither	1	0	0	0	1	1
+zl	5	f67r2.45	1	1	1	0	ycheody es	ycheodye s	odaiiin	1	10	3	neither	1	0	0	0	1	1
+zl	5	f68r1.3	3	1	3	0	qocheey chokal	qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+zl	3	f68r1.3	3	1	3	0	qocheey chokal	qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+zl	5	f68r1.3	3	1	2	0	shey qocheey chokal	shey qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+zl	5	f68r2.3	4	-1	4	0	okol sheeor	oko lsheeor	chodchy	4	2	7	neither	1	0	0	0	1	1
+zl	3	f68r2.3	4	-1	4	0	okol sheeor	oko lsheeor	chodchy	4	2	7	neither	1	0	0	0	1	1
+zl	5	f68v3.2	6	-1	6	0	otchol chal	otcho lchal	sheey	3	3	4	neither	1	0	0	0	1	0
+zl	3	f68v3.2	6	-1	6	0	otchol chal	otcho lchal	sheey	3	3	4	neither	1	0	0	0	1	0
+zl	5	f75r.6	2	-1	2	0	olky dar	olk ydar	okey qokain	2	6	13	neither	2	1	0	0	1	0
+zl	3	f75r.6	2	-1	2	0	olky dar	olk ydar	okey qokain	2	6	13	neither	2	1	0	0	1	0
+zl	5	f75r.27	6	-1	6	0	okaldy dar	okald ydar	otar otody	2	10	1	neither	2	1	0	0	0	0
+zl	3	f75r.27	6	-1	6	0	okaldy dar	okald ydar	otar otody	2	10	1	neither	2	1	0	0	0	0
+zl	5	f75r.32	4	1	4	0	qokain dar	qokaind ar	chsdy	3	12	9	neither	1	0	0	0	0	0
+zl	3	f75r.32	4	1	4	0	qokain dar	qokaind ar	chsdy	3	12	9	neither	1	0	0	0	0	0
+zl	5	f75r.34	3	-1	3	0	okal dar	oka ldar	oty okar otar ol kain	3	13	10	neither	5	4	0	0	0	0
+zl	3	f75r.34	3	-1	3	0	okal dar	oka ldar	oty okar otar ol kain	3	13	10	neither	5	4	0	0	0	0
+zl	5	f75r.34	3	1	3	0	okal dar	okald ar	oty okar otar ol kain	3	13	4	neither	5	4	0	0	0	0
+zl	3	f75r.34	3	1	3	0	okal dar	okald ar	oty okar otar ol kain	3	13	4	neither	5	4	0	0	0	0
+zl	5	f75r.35	3	1	3	0	qokain dar	qokaind ar	dar	3	12	9	neither	1	0	0	0	1	0
+zl	3	f75r.35	3	1	3	0	qokain dar	qokaind ar	dar	3	12	9	neither	1	0	0	0	1	0
+zl	5	f75v.12	5	-1	4	0	chey ol chey	chey o lchey	keed	2	12	13	neither	1	0	0	0	1	0
+zl	3	f75v.12	5	-1	4	0	chey ol chey	chey o lchey	keed	2	12	13	neither	1	0	0	0	1	0
+zl	5	f75v.41	6	-1	5	0	qoin ol shey	qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+zl	3	f75v.41	6	-1	5	0	qoin ol shey	qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+zl	5	f75v.41	6	-1	4	0	shey qoin ol shey	shey qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+zl	5	f75v.41	6	-1	3	0	qokain shey qoin ol shey	qokain shey qoin o lshey	ol shey qoky	2	1	6	neither	3	2	0	0	1	1
+zl	3	f75v.41	6	-1	3	0	qokain shey qoin ol shey	qokain shey qoin o lshey	ol shey qoky	2	1	6	neither	3	2	0	0	1	1
+zl	5	f75v.41	8	-1	6	0	ol shey ol shey	ol shey o lshey	qoky	2	8	13	neither	1	0	0	0	1	1
+zl	3	f75v.41	8	-1	6	0	ol shey ol shey	ol shey o lshey	qoky	2	8	13	neither	1	0	0	0	1	1
+zl	5	f75v.41	8	-1	5	0	qoin ol shey ol shey	qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+zl	3	f75v.41	8	-1	5	0	qoin ol shey ol shey	qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+zl	5	f75v.41	8	-1	4	0	shey qoin ol shey ol shey	shey qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+zl	5	f75v.41	8	-1	3	0	qokain shey qoin ol shey ol shey	qokain shey qoin ol shey o lshey	qoky	2	5	10	neither	1	0	0	0	1	1
+zl	3	f75v.41	8	-1	3	0	qokain shey qoin ol shey ol shey	qokain shey qoin ol shey o lshey	qoky	2	5	10	neither	1	0	0	0	1	1
+zl	5	f75v.44	9	1	9	0	qol keey	qolk eey	qolchedy	2	6	3	neither	1	0	0	0	1	1
+zl	3	f75v.44	9	1	9	0	qol keey	qolk eey	qolchedy	2	6	3	neither	1	0	0	0	1	1
+zl	5	f75v.44	9	1	8	0	chedy qol keey	chedy qolk eey	qolchedy	2	9	6	neither	1	0	0	0	1	1
+zl	3	f75v.44	9	1	8	0	chedy qol keey	chedy qolk eey	qolchedy	2	9	6	neither	1	0	0	0	1	1
+zl	5	f75v.44	9	1	7	0	qol chedy qol keey	qol chedy qolk eey	qolchedy	2	15	12	neither	1	0	0	0	1	1
+zl	3	f75v.44	9	1	7	0	qol chedy qol keey	qol chedy qolk eey	qolchedy	2	15	12	neither	1	0	0	0	1	1
+zl	5	f75v.44	9	1	5	0	ol chedy qol chedy qol keey	ol chedy qol chedy qolk eey	qolchedy	2	5	2	neither	1	0	0	0	1	1
+zl	3	f75v.44	9	1	5	0	ol chedy qol chedy qol keey	ol chedy qol chedy qolk eey	qolchedy	2	5	2	neither	1	0	0	0	1	1
+zl	5	f75v.44	9	1	4	0	qokain ol chedy qol chedy qol keey	qokain ol chedy qol chedy qolk eey	qolchedy	2	12	9	neither	1	0	0	0	1	1
+zl	3	f75v.44	9	1	4	0	qokain ol chedy qol chedy qol keey	qokain ol chedy qol chedy qolk eey	qolchedy	2	12	9	neither	1	0	0	0	1	1
+zl	5	f75v.47	3	1	3	0	qokain dar	qokaind ar	ol shedy	3	12	9	neither	2	1	0	0	1	0
+zl	3	f75v.47	3	1	3	0	qokain dar	qokaind ar	ol shedy	3	12	9	neither	2	1	0	0	1	0
+zl	5	f76r.9	13	-1	13	0	chedy dar	ched ydar	daly	2	3	11	neither	1	0	0	0	1	0
+zl	3	f76r.9	13	-1	13	0	chedy dar	ched ydar	daly	2	3	11	neither	1	0	0	0	1	0
+zl	5	f76r.11	5	-1	4	0	chedy ol chdy	chedy o lchdy	raiiin	2	11	12	neither	1	0	0	0	1	1
+zl	3	f76r.11	5	-1	4	0	chedy ol chdy	chedy o lchdy	raiiin	2	11	12	neither	1	0	0	0	1	1
+zl	5	f76r.11	5	-1	3	0	oteedy chedy ol chdy	oteedy chedy o lchdy	raiiin	2	10	11	neither	1	0	0	0	1	1
+zl	3	f76r.11	5	-1	3	0	oteedy chedy ol chdy	oteedy chedy o lchdy	raiiin	2	10	11	neither	1	0	0	0	1	1
+zl	5	f76r.15	4	-1	3	0	okees al ar	okees a lar	aiin	3	9	10	neither	1	0	0	0	1	0
+zl	3	f76r.15	4	-1	3	0	okees al ar	okees a lar	aiin	3	9	10	neither	1	0	0	0	1	0
+zl	5	f76r.29	6	1	6	0	qokain dar	qokaind ar	shey	3	12	9	neither	1	0	0	0	1	0
+zl	3	f76r.29	6	1	6	0	qokain dar	qokaind ar	shey	3	12	9	neither	1	0	0	0	1	0
+zl	5	f76r.36	6	-1	6	0	chol chdy	cho lchdy	talor	2	3	4	neither	1	0	0	0	1	0
+zl	3	f76r.36	6	-1	6	0	chol chdy	cho lchdy	talor	2	3	4	neither	1	0	0	0	1	0
+zl	5	f76r.41	8	-1	8	0	qokal shey	qoka lshey	qoky	2	13	2	neither	1	0	0	0	1	1
+zl	3	f76r.41	8	-1	8	0	qokal shey	qoka lshey	qoky	2	13	2	neither	1	0	0	0	1	1
+zl	5	f76r.43	5	1	5	0	sheeoldy chol	sheeoldych ol	oly	4	16	1	neither	1	0	0	0	1	1
+zl	5	f76r.43	5	1	4	0	qokar sheeoldy chol	qokar sheeoldych ol	oly	4	8	10	neither	1	0	0	0	1	1
+zl	3	f76r.43	5	1	4	0	qokar sheeoldy chol	qokar sheeoldych ol	oly	4	8	10	neither	1	0	0	0	1	1
+zl	5	f76v.6	8	1	8	0	otar cheedy	otarch eedy	lchedy	2	0	12	neither	1	0	0	0	1	1
+zl	3	f76v.6	8	1	8	0	otar cheedy	otarch eedy	lchedy	2	0	12	neither	1	0	0	0	1	1
+zl	5	f76v.18	5	1	5	0	qokedy chol	qokedych ol	chedchey	4	14	16	neither	1	0	0	0	1	1
+zl	3	f76v.18	5	1	5	0	qokedy chol	qokedych ol	chedchey	4	14	16	neither	1	0	0	0	1	1
+zl	5	f77r.9	3	-1	3	0	qokol chey	qoko lchey	qopchedy	2	0	1	neither	1	0	0	0	1	0
+zl	3	f77r.9	3	-1	3	0	qokol chey	qoko lchey	qopchedy	2	0	1	neither	1	0	0	0	1	0
+zl	5	f77r.10	6	-1	6	0	qokol chdy	qoko lchdy	qokain	2	0	1	neither	1	0	0	0	1	0
+zl	3	f77r.10	6	-1	6	0	qokol chdy	qoko lchdy	qokain	2	0	1	neither	1	0	0	0	1	0
+zl	5	f77r.25	4	-1	4	0	qokal shedar	qoka lshedar	dal chedy daror	2	1	7	open	3	3	-1	-1	1	0
+zl	3	f77r.25	4	-1	4	0	qokal shedar	qoka lshedar	dal chedy daror	2	1	7	open	3	3	-1	-1	1	0
+zl	5	f77r.25	4	1	4	0	qokal shedar	qokalsh edar	dal chedy daror	2	1	11	open	3	3	-1	-1	1	0
+zl	3	f77r.25	4	1	4	0	qokal shedar	qokalsh edar	dal chedy daror	2	1	11	open	3	3	-1	-1	1	0
+zl	5	f77v.6	4	-1	4	0	odal chal	oda lchal	dar	3	9	11	neither	1	0	0	0	1	1
+zl	3	f77v.6	4	-1	4	0	odal chal	oda lchal	dar	3	9	11	neither	1	0	0	0	1	1
+zl	5	f77v.6	5	1	5	0	chal dar	chald ar	qopshedy	3	4	12	neither	1	0	0	0	1	1
+zl	3	f77v.6	5	1	5	0	chal dar	chald ar	qopshedy	3	4	12	neither	1	0	0	0	1	1
+zl	5	f77v.13	4	-1	4	0	qokeedy dar	qokeed ydar	shedy	2	15	6	neither	1	0	0	0	1	1
+zl	3	f77v.13	4	-1	4	0	qokeedy dar	qokeed ydar	shedy	2	15	6	neither	1	0	0	0	1	1
+zl	5	f77v.23	1	-1	1	0	qokal chees	qoka lchees	ol shedy	1	16	1	neither	2	1	0	0	1	1
+zl	3	f77v.23	1	-1	1	0	qokal chees	qoka lchees	ol shedy	1	16	1	neither	2	1	0	0	1	1
+zl	5	f78r.18	4	1	4	0	qokain dar	qokaind ar	ar okain	3	12	9	neither	2	1	0	0	1	0
+zl	3	f78r.18	4	1	4	0	qokain dar	qokaind ar	ar okain	3	12	9	neither	2	1	0	0	1	0
+zl	5	f78r.37	5	-1	5	0	shee aiin	she eaiin	oly	4	2	9	neither	1	0	0	0	0	0
+zl	3	f78r.37	5	-1	5	0	shee aiin	she eaiin	oly	4	2	9	neither	1	0	0	0	0	0
+zl	5	f78r.37	5	-1	4	0	aiin shee aiin	aiin she eaiin	oly	4	15	5	neither	1	0	0	0	0	0
+zl	3	f78r.37	5	-1	4	0	aiin shee aiin	aiin she eaiin	oly	4	15	5	neither	1	0	0	0	0	0
+zl	5	f78r.37	5	-1	3	0	s aiin shee aiin	s aiin she eaiin	oly	4	15	5	neither	1	0	0	0	0	0
+zl	5	f78v.8	5	-1	5	0	qokeedy dar	qokeed ydar	okedy	2	15	6	neither	1	0	0	0	1	1
+zl	3	f78v.8	5	-1	5	0	qokeedy dar	qokeed ydar	okedy	2	15	6	neither	1	0	0	0	1	1
+zl	5	f78v.22	1	-1	1	0	okol shey	oko lshey	ol shedy	2	8	13	neither	2	1	0	0	0	0
+zl	3	f78v.22	1	-1	1	0	okol shey	oko lshey	ol shedy	2	8	13	neither	2	1	0	0	0	0
+zl	5	f79r.4	1	-1	1	0	teey dar	tee ydar	qotar sheds	2	2	4	neither	2	1	0	0	1	1
+zl	3	f79r.4	1	-1	1	0	teey dar	tee ydar	qotar sheds	2	2	4	neither	2	1	0	0	1	1
+zl	5	f79r.10	4	-1	4	0	okol sheeol	oko lsheeol	qotecry	4	6	11	neither	1	0	0	0	0	0
+zl	3	f79r.10	4	-1	4	0	okol sheeol	oko lsheeol	qotecry	4	6	11	neither	1	0	0	0	0	0
+zl	5	f79r.15	1	-1	1	0	qokl shey	qok lshey	qokal	2	13	7	neither	1	0	0	0	1	0
+zl	3	f79r.15	1	-1	1	0	qokl shey	qok lshey	qokal	2	13	7	neither	1	0	0	0	1	0
+zl	5	f79r.19	2	1	2	0	cheey chol	cheeych ol	sain	4	2	4	neither	1	0	0	0	1	0
+zl	3	f79r.19	2	1	2	0	cheey chol	cheeych ol	sain	4	2	4	neither	1	0	0	0	1	0
+zl	5	f79r.27	3	1	3	0	kas cheey	kasch eey	olkaiin ol ory	2	8	0	neither	3	2	0	0	1	1
+zl	3	f79r.27	3	1	3	0	kas cheey	kasch eey	olkaiin ol ory	2	8	0	neither	3	2	0	0	1	1
+zl	5	f79r.42	2	1	2	0	okaio chedy	okaioch edy	lkchedy	2	8	5	neither	1	0	0	0	0	0
+zl	3	f79r.42	2	1	2	0	okaio chedy	okaioch edy	lkchedy	2	8	5	neither	1	0	0	0	0	0
+zl	5	f79v.7	3	1	3	0	qol kedy	qolk edy	qokeedy	2	6	3	neither	1	0	0	0	1	1
+zl	3	f79v.7	3	1	3	0	qol kedy	qolk edy	qokeedy	2	6	3	neither	1	0	0	0	1	1
+zl	5	f79v.7	3	1	2	0	qokeedy qol kedy	qokeedy qolk edy	qokeedy	2	4	1	neither	1	0	0	0	1	1
+zl	3	f79v.7	3	1	2	0	qokeedy qol kedy	qokeedy qolk edy	qokeedy	2	4	1	neither	1	0	0	0	1	1
+zl	5	f79v.17	4	-1	3	0	chol ol dar	chol o ldar	qokaiin cheekey	3	8	4	neither	2	1	0	0	1	1
+zl	3	f79v.17	4	-1	3	0	chol ol dar	chol o ldar	qokaiin cheekey	3	8	4	neither	2	1	0	0	1	1
+zl	5	f79v.17	4	1	3	0	chol ol dar	chol old ar	qokaiin cheekey	3	8	16	neither	2	1	0	0	1	1
+zl	3	f79v.17	4	1	3	0	chol ol dar	chol old ar	qokaiin cheekey	3	8	16	neither	2	1	0	0	1	1
+zl	5	f79v.19	7	-1	7	0	qokedy dar	qoked ydar	olkain	2	15	6	neither	1	0	0	0	1	1
+zl	3	f79v.19	7	-1	7	0	qokedy dar	qoked ydar	olkain	2	15	6	neither	1	0	0	0	1	1
+zl	5	f79v.19	7	-1	6	0	qokedy qokedy dar	qokedy qoked ydar	olkain	2	13	4	neither	1	0	0	0	1	1
+zl	3	f79v.19	7	-1	6	0	qokedy qokedy dar	qokedy qoked ydar	olkain	2	13	4	neither	1	0	0	0	1	1
+zl	5	f79v.19	7	-1	5	0	qokedy qokedy qokedy dar	qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+zl	3	f79v.19	7	-1	5	0	qokedy qokedy qokedy dar	qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+zl	5	f79v.19	7	-1	4	0	shey qokedy qokedy qokedy dar	shey qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+zl	5	f80r.37	9	-1	8	1	qokaiin ol shey	qokaiin o lshey	qotor	2	11	16	neither	1	0	0	0	1	1
+zl	3	f80r.37	9	-1	8	1	qokaiin ol shey	qokaiin o lshey	qotor	2	11	16	neither	1	0	0	0	1	1
+zl	5	f80r.49	3	1	2	1	chey ral kar	chey ralk ar	chey	3	4	8	neither	1	0	0	0	0	0
+zl	3	f80r.49	3	1	2	1	chey ral kar	chey ralk ar	chey	3	4	8	neither	1	0	0	0	0	0
+zl	5	f80v.40	2	-1	1	1	qokain ol cheeor	qokain o lcheeor	olar chey	4	9	10	neither	2	1	0	0	1	1
+zl	3	f80v.40	2	-1	1	1	qokain ol cheeor	qokain o lcheeor	olar chey	4	9	10	neither	2	1	0	0	1	1
+zl	5	f80v.42	7	-1	7	1	qokol chdy	qoko lchdy	ldol	2	0	1	neither	1	0	0	0	1	0
+zl	3	f80v.42	7	-1	7	1	qokol chdy	qoko lchdy	ldol	2	0	1	neither	1	0	0	0	1	0
+zl	5	f81v.12	2	-1	1	0	qol ol chdy	qol o lchdy	shedy	2	14	15	neither	1	0	0	0	1	1
+zl	3	f81v.12	2	-1	1	0	qol ol chdy	qol o lchdy	shedy	2	14	15	neither	1	0	0	0	1	1
+zl	5	f81v.13	4	-1	4	0	ytedy dar	yted ydar	ykedaiphy	2	0	8	neither	1	0	0	0	0	0
+zl	5	f81v.13	4	-1	3	0	ytedy ytedy dar	ytedy yted ydar	ykedaiphy	2	0	8	neither	1	0	0	0	0	0
+zl	5	f81v.13	4	-1	2	0	dchsed ytedy ytedy dar	dchsed ytedy yted ydar	ykedaiphy	2	0	8	neither	1	0	0	0	0	0
+zl	5	f81v.24	3	-1	3	0	qokal okeey	qoka lokeey	qol cheedy	2	10	2	neither	2	1	0	0	1	1
+zl	3	f81v.24	3	-1	3	0	qokal okeey	qoka lokeey	qol cheedy	2	10	2	neither	2	1	0	0	1	1
+zl	5	f82r.14	3	-1	3	0	qokal chey	qoka lchey	qokain	2	0	2	neither	1	0	0	0	0	0
+zl	3	f82r.14	3	-1	3	0	qokal chey	qoka lchey	qokain	2	0	2	neither	1	0	0	0	0	0
+zl	5	f82v.10	2	-1	2	0	qokal shoky	qoka lshoky	qokal	2	13	2	neither	1	0	0	0	1	0
+zl	3	f82v.10	2	-1	2	0	qokal shoky	qoka lshoky	qokal	2	13	2	neither	1	0	0	0	1	0
+zl	5	f82v.11	3	1	3	0	qokeey cheeky	qokeeych eeky	qokal	2	16	9	neither	1	0	0	0	0	0
+zl	3	f82v.11	3	1	3	0	qokeey cheeky	qokeeych eeky	qokal	2	16	9	neither	1	0	0	0	0	0
+zl	3	f82v.11	3	1	2	0	dar qokeey cheeky	dar qokeeych eeky	qokal	2	3	13	neither	1	0	0	0	0	0
+zl	5	f82v.11	3	1	1	0	pcheol dar qokeey cheeky	pcheol dar qokeeych eeky	qokal	2	16	9	neither	1	0	0	0	0	0
+zl	5	f82v.17	9	1	9	0	qotedy chtedy	qotedych tedy	rches	2	16	14	neither	1	0	0	0	1	0
+zl	3	f82v.17	9	1	9	0	qotedy chtedy	qotedych tedy	rches	2	16	14	neither	1	0	0	0	1	0
+zl	5	f82v.18	4	1	4	0	qokar okeey	qokaro keey	lkedy	2	6	9	neither	1	0	0	0	1	1
+zl	3	f82v.18	4	1	4	0	qokar okeey	qokaro keey	lkedy	2	6	9	neither	1	0	0	0	1	1
+zl	5	f82v.22	4	-1	4	0	qotal shey	qota lshey	qokain	2	13	2	neither	1	0	0	0	1	0
+zl	3	f82v.22	4	-1	4	0	qotal shey	qota lshey	qokain	2	13	2	neither	1	0	0	0	1	0
+zl	5	f83r.4	3	1	3	0	qokedy chkedy	qokedych kedy	daiin	2	16	12	neither	1	0	0	0	1	1
+zl	3	f83r.4	3	1	3	0	qokedy chkedy	qokedych kedy	daiin	2	16	12	neither	1	0	0	0	1	1
+zl	5	f83r.4	3	1	2	0	chedy qokedy chkedy	chedy qokedych kedy	daiin	2	2	15	neither	1	0	0	0	1	1
+zl	3	f83r.4	3	1	2	0	chedy qokedy chkedy	chedy qokedych kedy	daiin	2	2	15	neither	1	0	0	0	1	1
+zl	5	f83v.2	8	-1	8	0	qotal chey	qota lchey	dar	2	0	2	open	1	1	-1	-1	1	1
+zl	3	f83v.2	8	-1	8	0	qotal chey	qota lchey	dar	2	0	2	open	1	1	-1	-1	1	1
+zl	5	f83v.16	4	1	4	0	qokeey chal	qokeeych al	qokeey	4	14	15	neither	1	0	0	0	1	1
+zl	3	f83v.16	4	1	4	0	qokeey chal	qokeeych al	qokeey	4	14	15	neither	1	0	0	0	1	1
+zl	5	f83v.25	3	-1	2	0	shey otechd ar	shey otech dar	okol	3	10	0	shifted	1	0	0	1	1	1
+zl	5	f84r.15	10	-1	10	0	qokedy dar	qoked ydar	olardy	2	15	6	neither	1	0	0	0	0	0
+zl	3	f84r.15	10	-1	10	0	qokedy dar	qoked ydar	olardy	2	15	6	neither	1	0	0	0	0	0
+zl	5	f84r.15	10	-1	9	0	chey qokedy dar	chey qoked ydar	olardy	2	2	10	neither	1	0	0	0	0	0
+zl	3	f84r.15	10	-1	9	0	chey qokedy dar	chey qoked ydar	olardy	2	2	10	neither	1	0	0	0	0	0
+zl	5	f84r.24	5	-1	5	0	okal shey	oka lshey	qokar chckhy	2	8	14	neither	2	1	0	0	1	1
+zl	3	f84r.24	5	-1	5	0	okal shey	oka lshey	qokar chckhy	2	8	14	neither	2	1	0	0	1	1
+zl	5	f84r.24	5	-1	4	0	qokedy okal shey	qokedy oka lshey	qokar chckhy	2	6	12	neither	2	1	0	0	1	1
+zl	3	f84r.24	5	-1	4	0	qokedy okal shey	qokedy oka lshey	qokar chckhy	2	6	12	neither	2	1	0	0	1	1
+zl	5	f84r.25	9	-1	8	0	qotedy ol okedy	qotedy o lokedy	otedy	2	16	7	neither	1	0	0	0	1	0
+zl	3	f84r.25	9	-1	8	0	qotedy ol okedy	qotedy o lokedy	otedy	2	16	7	neither	1	0	0	0	1	0
+zl	5	f84r.32	3	-1	3	0	tedy dar	ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+zl	3	f84r.32	3	-1	3	0	tedy dar	ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+zl	3	f84r.32	3	-1	2	0	ytedy tedy dar	ytedy ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+zl	5	f84r.32	9	-1	9	0	tedy dar	ted ydar	or oly	2	2	10	neither	2	1	0	0	1	1
+zl	3	f84r.32	9	-1	9	0	tedy dar	ted ydar	or oly	2	2	10	neither	2	1	0	0	1	1
+zl	5	f84r.36	1	-1	1	0	shey dar	she ydar	shey	2	0	2	neither	1	0	0	0	1	1
+zl	5	f84v.1	3	-1	3	0	chdy dar	chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+zl	3	f84v.1	3	-1	3	0	chdy dar	chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+zl	3	f84v.1	3	-1	2	0	dar chdy dar	dar chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+zl	5	f84v.31	3	-1	3	0	otal chdy	ota lchdy	otal chckhor	2	1	3	neither	2	1	0	0	1	0
+zl	3	f84v.31	3	-1	3	0	otal chdy	ota lchdy	otal chckhor	2	1	3	neither	2	1	0	0	1	0
+zl	5	f85r1.6	4	1	4	0	qokeey chor	qokeeych or	ol shedy	4	10	12	neither	2	1	0	0	1	0
+zl	3	f85r1.6	4	1	4	0	qokeey chor	qokeeych or	ol shedy	4	10	12	neither	2	1	0	0	1	0
+zl	5	f85r1.14	9	1	9	0	otaiin dar	otaiind ar	al odaiiin	3	15	12	neither	2	1	0	0	1	0
+zl	3	f85r1.14	9	1	9	0	otaiin dar	otaiind ar	al odaiiin	3	15	12	neither	2	1	0	0	1	0
+zl	5	f85r1.15	9	-1	8	0	cheokaiin ol keeo	cheokaiin o lkeeo	dal olky	1	3	15	open	2	2	-1	-1	0	0
+zl	3	f85r1.15	9	-1	8	0	cheokaiin ol keeo	cheokaiin o lkeeo	dal olky	1	3	15	open	2	2	-1	-1	0	0
+zl	5	f85r1.15	9	1	9	0	ol keeo	olk eeo	dal olky	1	8	5	open	2	2	-1	-1	1	0
+zl	3	f85r1.15	9	1	9	0	ol keeo	olk eeo	dal olky	1	8	5	open	2	2	-1	-1	1	0
+zl	5	f85r1.15	9	1	8	0	cheokaiin ol keeo	cheokaiin olk eeo	dal olky	1	3	0	open	2	2	-1	-1	0	0
+zl	3	f85r1.15	9	1	8	0	cheokaiin ol keeo	cheokaiin olk eeo	dal	1	3	0	recorded	1	0	1	0	0	0
+zl	5	f85r1.27	7	1	7	0	ol karar	olk arar	odeeeg	2	12	10	neither	1	0	0	0	0	0
+zl	3	f85r1.27	7	1	7	0	ol karar	olk arar	odeeeg	2	12	10	neither	1	0	0	0	0	0
+zl	5	f85r1.29	6	1	6	0	s cheey	sch eey	qokchdy qotol	2	3	12	neither	2	1	0	0	0	0
+zl	3	f85r1.29	6	1	6	0	s cheey	sch eey	qokchdy qotol	2	3	12	neither	2	1	0	0	0	0
+zl	5	f85r1.32	2	-1	2	0	chol shdy	cho lshdy	tody	2	16	4	neither	1	0	0	0	0	0
+zl	3	f85r1.32	2	-1	2	0	chol shdy	cho lshdy	tody	2	16	4	neither	1	0	0	0	0	0
+zl	5	f85r1.32	6	-1	6	0	otchol chees	otcho lchees	or eeodaiin	1	2	3	neither	2	1	0	0	0	0
+zl	3	f85r1.32	6	-1	6	0	otchol chees	otcho lchees	or eeodaiin	1	2	3	neither	2	1	0	0	0	0
+zl	5	f85r2.18	3	-1	3	0	qokal chdy	qoka lchdy	sary	2	0	2	neither	1	0	0	0	1	1
+zl	3	f85r2.18	3	-1	3	0	qokal chdy	qoka lchdy	sary	2	0	2	recorded	1	0	1	0	1	1
+zl	5	f86v6.2	1	1	1	0	ochody chol	ochodych ol	chey qotchdy kchdy	4	5	7	neither	3	2	0	0	1	0
+zl	3	f86v6.2	1	1	1	0	ochody chol	ochodych ol	chey qotchdy kchdy	4	5	7	neither	3	2	0	0	1	0
+zl	5	f86v6.2	2	-1	2	0	chol chey	cho lchey	qotchdy kchdy	2	3	4	neither	2	1	0	0	1	0
+zl	3	f86v6.2	2	-1	2	0	chol chey	cho lchey	qotchdy kchdy	2	3	4	neither	2	1	0	0	1	0
+zl	5	f86v6.2	2	-1	1	0	ochody chol chey	ochody cho lchey	qotchdy kchdy	2	9	10	neither	2	1	0	0	1	0
+zl	3	f86v6.2	2	-1	1	0	ochody chol chey	ochody cho lchey	qotchdy kchdy	2	9	10	neither	2	1	0	0	1	0
+zl	5	f86v6.3	3	1	3	0	chdal chedy	chdalch edy	chor ar arody	2	13	12	neither	3	2	0	0	1	1
+zl	3	f86v6.3	3	1	3	0	chdal chedy	chdalch edy	chor ar arody	2	13	12	neither	3	2	0	0	1	1
+zl	5	f86v6.3	4	1	4	0	chedy chor	chedych or	ar arody	4	15	0	neither	2	1	0	0	1	1
+zl	3	f86v6.3	4	1	4	0	chedy chor	chedych or	ar arody	4	15	0	neither	2	1	0	0	1	1
+zl	5	f86v6.3	4	1	3	0	chdal chedy chor	chdal chedych or	ar arody	4	8	10	neither	2	1	0	0	1	1
+zl	3	f86v6.3	4	1	3	0	chdal chedy chor	chdal chedych or	ar arody	4	8	10	neither	2	1	0	0	1	1
+zl	5	f86v6.3	8	1	8	0	qokchdy chdal	qokchdych dal	okar chdy	1	8	12	neither	2	1	0	0	1	1
+zl	3	f86v6.3	8	1	8	0	qokchdy chdal	qokchdych dal	okar chdy	1	8	12	neither	2	1	0	0	1	1
+zl	5	f86v6.14	9	1	8	0	lkey okar dar	lkey okard ar	ol ain	3	1	13	neither	2	1	0	0	1	0
+zl	3	f86v6.14	9	1	8	0	lkey okar dar	lkey okard ar	ol ain	3	1	13	neither	2	1	0	0	1	0
+zl	5	f86v6.17	3	1	3	0	aiin dar	aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+zl	3	f86v6.17	3	1	3	0	aiin dar	aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+zl	5	f86v6.17	3	1	2	0	or aiin dar	or aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+zl	5	f86v6.20	2	-1	2	0	otol podaiin	oto lpodaiin	ocphey	4	13	11	neither	1	0	0	0	1	0
+zl	3	f86v6.20	2	-1	2	0	otol podaiin	oto lpodaiin	ocphey	4	13	11	neither	1	0	0	0	1	0
+zl	5	f86v6.28	6	-1	6	0	qokchdy dar	qokchd ydar	shey	2	15	6	neither	1	0	0	0	1	0
+zl	3	f86v6.28	6	-1	6	0	qokchdy dar	qokchd ydar	shey	2	15	6	neither	1	0	0	0	1	0
+zl	5	f86v6.38	2	-1	2	0	otal kal	ota lkal	toror	3	7	3	neither	1	0	0	0	1	1
+zl	3	f86v6.38	2	-1	2	0	otal kal	ota lkal	toror	3	7	3	neither	1	0	0	0	1	1
+zl	5	f86v6.38	2	1	2	0	otal kal	otalk al	toror	3	7	9	neither	1	0	0	0	1	1
+zl	3	f86v6.38	2	1	2	0	otal kal	otalk al	toror	3	7	9	neither	1	0	0	0	1	1
+zl	5	f86v6.39	2	1	2	0	aiin dar	aiind ar	otol	3	1	15	neither	1	0	0	0	0	0
+zl	3	f86v6.39	2	1	2	0	aiin dar	aiind ar	otol	3	1	15	neither	1	0	0	0	0	0
+zl	5	f86v6.39	2	1	1	0	y aiin dar	y aiind ar	otol	3	1	15	neither	1	0	0	0	0	0
+zl	5	f86v6.40	10	1	10	0	ol kar	olk ar	alky	3	1	16	neither	1	0	0	0	0	0
+zl	3	f86v6.40	10	1	10	0	ol kar	olk ar	alky	3	1	16	neither	1	0	0	0	0	0
+zl	5	f86v5.3	3	-1	3	0	qokar okeeey	qoka rokeeey	sheokaiin	2	6	1	neither	1	0	0	0	1	1
+zl	3	f86v5.3	3	-1	3	0	qokar okeeey	qoka rokeeey	sheokaiin	2	6	1	neither	1	0	0	0	1	1
+zl	5	f86v5.9	10	-1	10	0	otal ar	ota lar	alkam	3	15	16	neither	1	0	0	0	0	0
+zl	3	f86v5.9	10	-1	10	0	otal ar	ota lar	alkam	3	15	16	neither	1	0	0	0	0	0
+zl	5	f86v5.15	4	1	3	0	alody or eees	alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+zl	3	f86v5.15	4	1	3	0	alody or eees	alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+zl	3	f86v5.15	4	1	2	0	ar alody or eees	ar alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+zl	5	f86v5.23	4	-1	4	0	okol chokar	oko lchokar	sheol	2	10	11	neither	1	0	0	0	1	0
+zl	3	f86v5.23	4	-1	4	0	okol chokar	oko lchokar	sheol	2	10	11	neither	1	0	0	0	1	0
+zl	5	f86v5.31	3	1	3	0	ytchdy chol	ytchdych ol	ytedy	4	16	1	neither	1	0	0	0	1	1
+zl	5	f86v5.32	4	-1	4	0	qotal shdy	qota lshdy	or aiin	2	13	2	neither	2	1	0	0	1	1
+zl	3	f86v5.32	4	-1	4	0	qotal shdy	qota lshdy	or aiin	2	13	2	neither	2	1	0	0	1	1
+zl	5	f86v5.35	6	-1	6	0	otal shod	ota lshod	qokchy	3	6	12	neither	1	0	0	0	1	0
+zl	3	f86v5.35	6	-1	6	0	otal shod	ota lshod	qokchy	3	6	12	neither	1	0	0	0	1	0
+zl	5	f86v5.37	6	-1	5	0	ol cheody olkeeody	ol cheod yolkeeody	oreeeg	4	2	7	neither	1	0	0	0	0	0
+zl	3	f86v5.37	6	-1	5	0	ol cheody olkeeody	ol cheod yolkeeody	oreeeg	4	2	7	neither	1	0	0	0	0	0
+zl	5	f86v5.37	6	-1	4	0	otaiin ol cheody olkeeody	otaiin ol cheod yolkeeody	oreeeg	4	12	0	neither	1	0	0	0	0	0
+zl	3	f86v5.37	6	-1	4	0	otaiin ol cheody olkeeody	otaiin ol cheod yolkeeody	oreeeg	4	12	0	neither	1	0	0	0	0	0
+zl	5	f86v3.19	6	1	6	0	kchdy chol	kchdych ol	tchdy	4	16	1	neither	1	0	0	0	1	0
+zl	5	f86v3.19	8	-1	8	0	tchdy dar	tchd ydar	aiindy	2	2	10	open	1	1	-1	-1	0	0
+zl	3	f86v3.19	8	-1	8	0	tchdy dar	tchd ydar	aiindy	2	2	10	open	1	1	-1	-1	0	0
+zl	5	f86v3.22	1	-1	1	0	ytchdy dar	ytchd ydar	sholor	2	0	8	neither	1	0	0	0	0	0
+zl	5	f87r.13	5	1	5	0	s chody	sch ody	daiin	4	9	14	neither	1	0	0	0	0	0
+zl	5	f87v.11	2	-1	1	0	kchor ol cheeol	kchor o lcheeol	qok odal	4	7	8	neither	2	0	0	0	0	0
+zl	3	f87v.11	2	-1	1	0	kchor ol cheeol	kchor o lcheeol	qok odal	4	7	8	neither	2	0	0	0	0	0
+zl	5	f88r.27	6	-1	5	0	chol cheey or	chol chee yor	aiin	4	2	3	neither	1	0	0	0	1	1
+zl	3	f88r.27	6	-1	5	0	chol cheey or	chol chee yor	aiin	4	2	3	neither	1	0	0	0	1	1
+zl	5	f88r.28	3	-1	3	0	chol chey	cho lchey	ckhey	2	3	4	neither	1	0	0	0	1	1
+zl	3	f88r.28	3	-1	3	0	chol chey	cho lchey	ckhey	2	3	4	neither	1	0	0	0	1	1
+zl	5	f88v.7	4	1	4	0	qokeo lchey	qokeol chey	chkeor	2	1	0	neither	1	0	0	0	1	1
+zl	3	f88v.7	4	1	4	0	qokeo lchey	qokeol chey	chkeor	2	1	0	neither	1	0	0	0	1	1
+zl	5	f88v.17	2	1	2	0	qokeody chor	qokeodych or	oteody	4	10	12	neither	1	0	0	0	0	0
+zl	3	f88v.17	2	1	2	0	qokeody chor	qokeodych or	oteody	4	10	12	neither	1	0	0	0	0	0
+zl	5	f88v.17	2	1	1	0	qokeey qokeody chor	qokeey qokeodych or	oteody	4	8	10	neither	1	0	0	0	0	0
+zl	3	f88v.17	2	1	1	0	qokeey qokeody chor	qokeey qokeodych or	oteody	4	8	10	neither	1	0	0	0	0	0
+zl	5	f88v.18	3	-1	3	0	otol cheeol	oto lcheeol	cheody qotody soteol	4	16	0	neither	3	2	0	0	1	1
+zl	3	f88v.18	3	-1	3	0	otol cheeol	oto lcheeol	cheody qotody soteol	4	16	0	neither	3	2	0	0	1	1
+zl	5	f89r1.10	2	1	2	0	s chol	sch ol	cheoky cheody qokar dal	4	16	1	neither	4	3	0	0	1	1
+zl	5	f89r1.10	7	1	6	0	qokar dal chor	qokar dalch or	ckhhy	4	8	15	neither	1	0	0	0	1	1
+zl	3	f89r1.10	7	1	6	0	qokar dal chor	qokar dalch or	ckhhy	4	8	15	neither	1	0	0	0	1	1
+zl	5	f89r1.10	7	1	4	0	cheoky cheody qokar dal chor	cheoky cheody qokar dalch or	ckhhy	4	12	2	neither	1	0	0	0	1	1
+zl	5	f89r2.7	9	1	9	0	chody cheedy	chodych eedy	tchodol	2	5	15	neither	1	0	0	0	0	0
+zl	3	f89r2.7	9	1	9	0	chody cheedy	chodych eedy	tchodol	2	5	15	neither	1	0	0	0	0	0
+zl	5	f89r2.7	9	1	8	0	daiin chody cheedy	daiin chodych eedy	tchodol	2	3	13	neither	1	0	0	0	0	0
+zl	3	f89r2.7	9	1	8	0	daiin chody cheedy	daiin chodych eedy	tchodol	2	3	13	neither	1	0	0	0	0	0
+zl	5	f89r2.12	11	-1	11	0	otolpchy dar	otolpch ydar	cho lkeopol	2	16	11	neither	2	1	0	0	0	0
+zl	3	f89r2.12	11	-1	11	0	otolpchy dar	otolpch ydar	cho lkeopol	2	16	11	neither	2	1	0	0	0	0
+zl	5	f89r2.12	12	1	11	0	otolpchy dar cho	otolpchy darch o	lkeopol	1	11	8	neither	1	0	0	0	0	0
+zl	3	f89r2.12	12	1	11	0	otolpchy dar cho	otolpchy darch o	lkeopol	1	11	8	neither	1	0	0	0	0	0
+zl	5	f89r2.13	9	1	9	0	cheky chol	chekych ol	daiin	4	2	4	neither	1	0	0	0	0	0
+zl	3	f89r2.13	9	1	9	0	cheky chol	chekych ol	daiin	4	2	4	neither	1	0	0	0	0	0
+zl	5	f89r2.13	9	1	8	0	chor cheky chol	chor chekych ol	daiin	4	14	16	neither	1	0	0	0	0	0
+zl	3	f89r2.13	9	1	8	0	chor cheky chol	chor chekych ol	daiin	4	14	16	neither	1	0	0	0	0	0
+zl	5	f89r2.14	14	-1	14	0	qokol okeey	qoko lokeey	dal cheeody oeckhy	2	10	1	neither	3	2	0	0	0	0
+zl	3	f89r2.14	14	-1	14	0	qokol okeey	qoko lokeey	dal cheeody oeckhy	2	10	1	neither	3	2	0	0	0	0
+zl	5	f89r2.14	16	1	15	0	okeey dal cheeody	okeey dalch eeody	oeckhy	2	15	13	neither	1	0	0	0	0	0
+zl	3	f89r2.14	16	1	15	0	okeey dal cheeody	okeey dalch eeody	oeckhy	2	15	13	neither	1	0	0	0	0	0
+zl	5	f89r2.14	16	1	14	0	qokol okeey dal cheeody	qokol okeey dalch eeody	oeckhy	2	11	9	neither	1	0	0	0	0	0
+zl	3	f89r2.14	16	1	14	0	qokol okeey dal cheeody	qokol okeey dalch eeody	oeckhy	2	11	9	neither	1	0	0	0	0	0
+zl	5	f89r2.22	9	-1	9	0	qokal chey	qoka lchey	oldy sheodal	2	0	2	neither	2	1	0	0	0	0
+zl	3	f89r2.22	9	-1	9	0	qokal chey	qoka lchey	oldy sheodal	2	0	2	neither	2	1	0	0	0	0
+zl	5	f89r2.24	4	-1	4	0	qokeol chey	qokeo lchey	cheokor	2	0	1	neither	1	0	0	0	0	0
+zl	3	f89r2.24	4	-1	4	0	qokeol chey	qokeo lchey	cheokor	2	0	1	neither	1	0	0	0	0	0
+zl	5	f89r2.24	6	-1	6	0	cheokor okeey	cheoko rokeey	ky	2	12	11	neither	1	0	0	0	0	0
+zl	3	f89r2.24	6	-1	6	0	cheokor okeey	cheoko rokeey	ky	2	12	11	neither	1	0	0	0	0	0
+zl	5	f89r2.25	9	1	9	0	qokeody chol	qokeodych ol	cheol	4	14	16	neither	1	0	0	0	1	0
+zl	3	f89r2.25	9	1	9	0	qokeody chol	qokeodych ol	cheol	4	14	16	neither	1	0	0	0	1	0
+zl	5	f89v2.16	8	-1	8	0	ykeody dar	ykeod ydar	okal dal	2	0	6	neither	2	1	0	0	0	0
+zl	5	f89v1.10	8	1	8	0	dals chear	dalsch ear	qotam	3	11	3	neither	1	0	0	0	0	0
+zl	3	f89v1.10	8	1	8	0	dals chear	dalsch ear	qotam	3	11	3	neither	1	0	0	0	0	0
+zl	5	f89v1.14	3	-1	3	0	odal shoky	oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+zl	3	f89v1.14	3	-1	3	0	odal shoky	oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+zl	5	f89v1.14	3	-1	2	0	ykeey odal shoky	ykeey oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+zl	5	f89v1.14	3	-1	1	0	ykeey ykeey odal shoky	ykeey ykeey oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+zl	5	f89v1.18	5	-1	5	0	chol dam	cho ldam	qoeey	3	11	7	neither	1	0	0	0	1	0
+zl	3	f89v1.18	5	-1	5	0	chol dam	cho ldam	qoeey	3	11	7	neither	1	0	0	0	1	0
+zl	5	f90r2.2	7	1	7	0	s cheey	sch eey	chos	2	3	12	neither	1	0	0	0	0	0
+zl	3	f90r2.2	7	1	7	0	s cheey	sch eey	chos	2	3	12	neither	1	0	0	0	0	0
+zl	5	f90v1.1	7	-1	7	0	otol shey	oto lshey	cheo	2	14	2	neither	1	0	0	0	0	0
+zl	3	f90v1.1	7	-1	7	0	otol shey	oto lshey	cheo	2	14	2	neither	1	0	0	0	0	0
+zl	5	f93r.2	2	1	2	0	s chol	sch ol	chotom	4	16	1	neither	1	0	0	0	1	1
+zl	5	f93r.6	3	1	3	0	s cho	sch o	s chol	1	12	14	neither	2	1	0	0	1	0
+zl	5	f93r.6	5	1	5	0	s chol	sch ol	sheoees	4	16	1	neither	1	0	0	0	1	0
+zl	5	f93r.28	2	-1	2	0	odol chodaiin	odo lchodaiin	s	4	1	2	neither	1	0	0	0	0	0
+zl	3	f93r.28	2	-1	2	0	odol chodaiin	odo lchodaiin	s	4	1	2	neither	1	0	0	0	0	0
+zl	5	f93v.4	5	1	5	0	qokchody chol	qokchodych ol	chol	4	14	16	neither	1	0	0	0	1	1
+zl	3	f93v.4	5	1	5	0	qokchody chol	qokchodych ol	chol	4	14	16	neither	1	0	0	0	1	1
+zl	5	f93v.8	1	1	1	0	dcho chody	dchoch ody	teol	4	9	2	neither	1	0	0	0	1	0
+zl	5	f94r.3	3	-1	3	0	qokal shdy	qoka lshdy	qoky	2	13	2	neither	1	0	0	0	1	0
+zl	3	f94r.3	3	-1	3	0	qokal shdy	qoka lshdy	qoky	2	13	2	neither	1	0	0	0	1	0
+zl	5	f94r.4	4	1	4	0	kchdy cheedy	kchdych eedy	kalchdy	2	1	11	neither	1	0	0	0	0	0
+zl	5	f94r.4	9	-1	9	0	chol kar	cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+zl	3	f94r.4	9	-1	9	0	chol kar	cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+zl	5	f94r.4	9	-1	8	0	or chol kar	or cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+zl	5	f94r.4	9	1	9	0	chol kar	cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+zl	3	f94r.4	9	1	9	0	chol kar	cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+zl	5	f94r.4	9	1	8	0	or chol kar	or cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+zl	5	f94v.1	5	-1	5	0	okal dar	oka ldar	opchackhy	3	13	10	neither	1	0	0	0	0	0
+zl	3	f94v.1	5	-1	5	0	okal dar	oka ldar	opchackhy	3	13	10	neither	1	0	0	0	0	0
+zl	5	f94v.1	5	-1	4	0	qokchedy okal dar	qokchedy oka ldar	opchackhy	3	11	8	neither	1	0	0	0	0	0
+zl	3	f94v.1	5	-1	4	0	qokchedy okal dar	qokchedy oka ldar	opchackhy	3	11	8	neither	1	0	0	0	0	0
+zl	5	f94v.1	5	1	5	0	okal dar	okald ar	opchackhy	3	13	4	neither	1	0	0	0	0	0
+zl	3	f94v.1	5	1	5	0	okal dar	okald ar	opchackhy	3	13	4	neither	1	0	0	0	0	0
+zl	5	f94v.1	5	1	4	0	qokchedy okal dar	qokchedy okald ar	opchackhy	3	11	2	neither	1	0	0	0	0	0
+zl	3	f94v.1	5	1	4	0	qokchedy okal dar	qokchedy okald ar	opchackhy	3	11	2	neither	1	0	0	0	0	0
+zl	5	f95r2.5	2	-1	1	0	tshod qokal ody	tshod qoka lody	chcfhol	4	7	2	neither	1	0	0	0	1	1
+zl	5	f95v1.10	2	1	2	0	sheyk chody	sheykch ody	k chedain	4	9	13	neither	2	1	0	0	0	0
+zl	5	f96r.4	3	-1	3	0	chkchol chokchor	chkcho lchokchor	s	4	0	1	neither	1	0	0	0	1	1
+zl	3	f96r.4	3	-1	3	0	chkchol chokchor	chkcho lchokchor	s	4	0	1	neither	1	0	0	0	1	1
+zl	5	f96r.4	3	-1	2	0	chor chkchol chokchor	chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+zl	3	f96r.4	3	-1	2	0	chor chkchol chokchor	chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+zl	5	f96r.4	3	-1	1	0	or chor chkchol chokchor	or chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+zl	5	f96r.8	4	1	4	0	qokeeey chol	qokeeeych ol	daiin	4	14	16	neither	1	0	0	0	1	1
+zl	3	f96r.8	4	1	4	0	qokeeey chol	qokeeeych ol	daiin	4	14	16	neither	1	0	0	0	1	1
+zl	5	f99r.29	8	-1	8	0	okeol okeey	okeo lokeey	dald	2	6	14	neither	1	0	0	0	1	1
+zl	3	f99r.29	8	-1	8	0	okeol okeey	okeo lokeey	dald	2	6	14	neither	1	0	0	0	1	1
+zl	5	f99r.42	4	1	4	0	qokeeey chs	qokeeeych s	chey	1	15	12	neither	1	0	0	0	1	0
+zl	3	f99r.42	4	1	4	0	qokeeey chs	qokeeeych s	chey	1	15	12	neither	1	0	0	0	1	0
+zl	5	f99r.48	4	-1	4	0	chol cheodal	cho lcheodal	okeo	4	1	2	neither	1	0	0	0	1	0
+zl	3	f99r.48	4	-1	4	0	chol cheodal	cho lcheodal	okeo	4	1	2	neither	1	0	0	0	1	0
+zl	5	f99r.51	6	-1	6	0	okor okeey	oko rokeey	shctysh	2	1	0	neither	1	0	0	0	0	0
+zl	3	f99r.51	6	-1	6	0	okor okeey	oko rokeey	shctysh	2	1	0	neither	1	0	0	0	0	0
+zl	5	f99v.23	1	1	1	0	qokeey chol	qokeeych ol	okeoldy	4	14	16	neither	1	0	0	0	1	1
+zl	3	f99v.23	1	1	1	0	qokeey chol	qokeeych ol	okeoldy	4	14	16	neither	1	0	0	0	1	1
+zl	5	f99v.23	7	-1	7	0	okeol sheodol	okeo lsheodol	qokeechom	4	7	12	neither	1	0	0	0	1	1
+zl	3	f99v.23	7	-1	7	0	okeol sheodol	okeo lsheodol	qokeechom	4	7	12	neither	1	0	0	0	1	1
+zl	5	f100v.16	2	-1	2	0	chol chey	cho lchey	eeoseeo	2	3	4	neither	1	0	0	0	0	0
+zl	3	f100v.16	2	-1	2	0	chol chey	cho lchey	eeoseeo	2	3	4	neither	1	0	0	0	0	0
+zl	5	f101r.2	18	-1	18	0	qokeol kar	qokeo lkar	shey	3	10	5	neither	1	0	0	0	0	0
+zl	3	f101r.2	18	-1	18	0	qokeol kar	qokeo lkar	shey	3	10	5	neither	1	0	0	0	0	0
+zl	5	f101r.2	18	1	18	0	qokeol kar	qokeolk ar	shey	3	10	8	neither	1	0	0	0	0	0
+zl	3	f101r.2	18	1	18	0	qokeol kar	qokeolk ar	shey	3	10	8	neither	1	0	0	0	0	0
+zl	5	f101r.9	14	-1	14	0	okeol shey	okeo lshey	qodar soiin	2	9	14	neither	2	1	0	0	0	0
+zl	3	f101r.9	14	-1	14	0	okeol shey	okeo lshey	qodar soiin	2	9	14	neither	2	1	0	0	0	0
+zl	5	f102r2.4	4	-1	4	0	okol cheodor	oko lcheodor	sor	4	6	7	neither	1	0	0	0	1	0
+zl	3	f102r2.4	4	-1	4	0	okol cheodor	oko lcheodor	sor	4	6	7	neither	1	0	0	0	1	0
+zl	5	f102r2.18	1	-1	1	0	otol shey	oto lshey	qockhey	2	14	2	neither	1	0	0	0	0	0
+zl	3	f102r2.18	1	-1	1	0	otol shey	oto lshey	qockhey	2	14	2	neither	1	0	0	0	0	0
+zl	5	f103r.3	2	1	2	0	sheek cheoty	sheekch eoty	eeokal	2	3	11	neither	1	0	0	0	0	0
+zl	3	f103r.3	2	1	2	0	sheek cheoty	sheekch eoty	eeokal	2	3	11	neither	1	0	0	0	0	0
+zl	5	f103r.11	10	-1	10	0	qokeol key	qokeo lkey	daikhyky	2	6	1	neither	1	0	0	0	1	0
+zl	3	f103r.11	10	-1	10	0	qokeol key	qokeo lkey	daikhyky	2	6	1	neither	1	0	0	0	1	0
+zl	5	f103r.11	10	1	10	0	qokeol key	qokeolk ey	daikhyky	2	6	3	neither	1	0	0	0	1	0
+zl	3	f103r.11	10	1	10	0	qokeol key	qokeolk ey	daikhyky	2	6	3	neither	1	0	0	0	1	0
+zl	5	f103r.19	8	-1	8	0	oteol lkar	oteo llkar	okaral lkldy	2	16	2	neither	2	1	0	0	1	1
+zl	3	f103r.19	8	-1	8	0	oteol lkar	oteo llkar	okaral lkldy	2	16	2	neither	2	1	0	0	1	1
+zl	5	f103r.29	4	1	4	0	qokeey chal	qokeeych al	chedy	4	14	15	open	1	1	-1	-1	1	0
+zl	3	f103r.29	4	1	4	0	qokeey chal	qokeeych al	chedy	4	14	15	open	1	1	-1	-1	1	0
+zl	5	f103r.31	7	-1	7	0	qokal shdar	qoka lshdar	shchdy	2	11	0	neither	1	0	0	0	1	0
+zl	3	f103r.31	7	-1	7	0	qokal shdar	qoka lshdar	shchdy	2	11	0	neither	1	0	0	0	1	0
+zl	5	f103r.54	2	-1	2	0	qoteeey darchedy	qoteee ydarchedy	qokey	2	10	2	neither	1	0	0	0	1	0
+zl	3	f103r.54	2	-1	2	0	qoteeey darchedy	qoteee ydarchedy	qokey	2	10	2	neither	1	0	0	0	1	0
+zl	5	f103v.7	2	1	2	0	shey chol	sheych ol	chey oteey	4	16	1	neither	2	1	0	0	1	1
+zl	5	f103v.7	2	1	1	0	daiin shey chol	daiin sheych ol	chey oteey	4	14	16	neither	2	1	0	0	1	1
+zl	3	f103v.7	2	1	1	0	daiin shey chol	daiin sheych ol	chey oteey	4	14	16	neither	2	1	0	0	1	1
+zl	5	f103v.7	3	-1	3	0	chol chey	cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+zl	3	f103v.7	3	-1	3	0	chol chey	cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+zl	5	f103v.7	3	-1	2	0	shey chol chey	shey cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+zl	5	f103v.7	3	-1	1	0	daiin shey chol chey	daiin shey cho lchey	oteey	2	1	2	neither	1	0	0	0	1	1
+zl	3	f103v.7	3	-1	1	0	daiin shey chol chey	daiin shey cho lchey	oteey	2	1	2	neither	1	0	0	0	1	1
+zl	5	f103v.19	4	1	4	0	chalkar cheeey	chalkarch eeey	l	2	0	12	neither	1	0	0	0	0	0
+zl	3	f103v.19	4	1	4	0	chalkar cheeey	chalkarch eeey	l	2	0	12	recorded	1	0	1	0	0	0
+zl	3	f103v.19	5	-1	4	0	chalkar cheeey l	chalkar cheee yl	chealainor	1	0	16	neither	1	0	0	0	0	0
+zl	5	f103v.37	3	-1	2	0	qokain ol shey	qokain o lshey	qokeshe	2	11	16	neither	1	0	0	0	1	0
+zl	3	f103v.37	3	-1	2	0	qokain ol shey	qokain o lshey	qokeshe	2	11	16	neither	1	0	0	0	1	0
+zl	5	f103v.38	4	-1	3	0	chees ol chey	chees o lchey	chey	2	11	12	neither	1	0	0	0	0	0
+zl	3	f103v.38	4	-1	3	0	chees ol chey	chees o lchey	chey	2	11	12	neither	1	0	0	0	0	0
+zl	3	f103v.38	4	-1	2	0	l chees ol chey	l chees o lchey	chey	2	11	12	neither	1	0	0	0	0	0
+zl	5	f103v.38	6	1	6	0	chey chol	cheych ol	keechy	4	3	5	neither	1	0	0	0	1	0
+zl	3	f103v.38	6	1	6	0	chey chol	cheych ol	keechy	4	3	5	neither	1	0	0	0	1	0
+zl	5	f104r.6	1	1	1	0	y cheeody	ych eeody	aiin lkar cheeo	2	1	11	neither	3	2	0	0	0	0
+zl	5	f104r.9	3	-1	3	0	qokol cheeo	qoko lcheeo	dam	1	11	12	neither	1	0	0	0	1	1
+zl	3	f104r.9	3	-1	3	0	qokol cheeo	qoko lcheeo	dam	1	11	12	neither	1	0	0	0	1	1
+zl	5	f104r.23	11	-1	11	0	chol kar	cho lkar	alol	3	13	8	neither	1	0	0	0	1	0
+zl	3	f104r.23	11	-1	11	0	chol kar	cho lkar	alol	3	13	8	neither	1	0	0	0	1	0
+zl	5	f104r.23	11	1	11	0	chol kar	cholk ar	alol	3	13	11	neither	1	0	0	0	1	0
+zl	3	f104r.23	11	1	11	0	chol kar	cholk ar	alol	3	13	11	neither	1	0	0	0	1	0
+zl	5	f104r.35	4	-1	4	0	qodal chey	qoda lchey	chol cheol	2	0	2	neither	2	1	0	0	1	0
+zl	3	f104r.35	4	-1	4	0	qodal chey	qoda lchey	chol	2	0	2	shifted	1	0	0	1	1	0
+zl	5	f104r.35	5	1	5	0	chey chol	cheych ol	cheol	4	3	5	neither	1	0	0	0	1	0
+zl	3	f104r.35	5	1	5	0	chey chol	cheych ol	cheol	4	3	5	neither	1	0	0	0	1	0
+zl	5	f104r.35	5	1	4	0	qodal chey chol	qodal cheych ol	cheol	4	16	1	neither	1	0	0	0	1	0
+zl	5	f104r.41	5	-1	5	0	qokl lkaiin	qok llkaiin	yteedy	4	7	16	neither	1	0	0	0	1	0
+zl	3	f104r.41	5	-1	5	0	qokl lkaiin	qok llkaiin	yteedy	4	7	16	neither	1	0	0	0	1	0
+zl	5	f104v.1	6	1	6	0	ol ear	ole ar	aiir	3	6	11	neither	1	0	0	0	1	1
+zl	3	f104v.1	6	1	6	0	ol ear	ole ar	aiir	3	6	11	neither	1	0	0	0	1	1
+zl	5	f104v.4	6	-1	6	0	chol chey	cho lchey	qol chedy qoeeey qokeedy	2	3	4	neither	4	3	0	0	1	1
+zl	3	f104v.4	6	-1	6	0	chol chey	cho lchey	qol chedy qoeeey qokeedy	2	3	4	neither	4	3	0	0	1	1
+zl	5	f104v.7	8	1	8	0	o chedy	och edy	cheedy chedy sol	2	3	0	neither	3	2	0	0	0	0
+zl	3	f104v.7	8	1	8	0	o chedy	och edy	cheedy	2	3	0	recorded	1	0	1	0	0	0
+zl	5	f104v.19	2	-1	2	0	chol chpcheor	cho lchpcheor	cholkshedy	4	14	15	neither	1	0	0	0	1	1
+zl	3	f104v.19	2	-1	2	0	chol chpcheor	cho lchpcheor	cholkshedy	4	14	15	neither	1	0	0	0	1	1
+zl	5	f104v.33	6	-1	5	0	qokaiin cheey or	qokaiin chee yor	ol ar odar chedain	4	10	11	neither	4	3	0	0	1	0
+zl	5	f105r.4	4	1	4	0	okar eeeodaiin	okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+zl	3	f105r.4	4	1	4	0	okar eeeodaiin	okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+zl	3	f105r.4	4	1	3	0	odaiin okar eeeodaiin	odaiin okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+zl	5	f105r.13	8	1	8	0	qoteody cheedy	qoteodych eedy	ot	2	16	9	open	1	1	-1	-1	1	0
+zl	3	f105r.13	8	1	8	0	qoteody cheedy	qoteodych eedy	ot	2	16	9	open	1	1	-1	-1	1	0
+zl	5	f105r.21	7	-1	7	0	otol shody	oto lshody	chedy okaiin	2	14	2	neither	2	1	0	0	1	1
+zl	3	f105r.21	7	-1	7	0	otol shody	oto lshody	chedy okaiin	2	14	2	neither	2	1	0	0	1	1
+zl	5	f105r.30	2	-1	2	0	aiildy dar	aiild ydar	oiin	2	4	12	neither	1	0	0	0	1	0
+zl	3	f105r.30	2	-1	2	0	aiildy dar	aiild ydar	oiin	2	4	12	neither	1	0	0	0	1	0
+zl	5	f105r.35	4	1	4	0	qokair dar	qokaird ar	kal	3	14	9	neither	1	0	0	0	0	0
+zl	3	f105r.35	4	1	4	0	qokair dar	qokaird ar	kal	3	14	9	neither	1	0	0	0	0	0
+zl	5	f105v.4	6	-1	5	0	olar ol keeol	olar o lkeeol	chedaiin	4	5	0	open	1	1	-1	-1	1	1
+zl	3	f105v.4	6	-1	5	0	olar ol keeol	olar o lkeeol	chedaiin	4	5	0	open	1	1	-1	-1	1	1
+zl	5	f105v.4	6	1	6	0	ol keeol	olk eeol	chedaiin	4	12	9	open	1	1	-1	-1	1	1
+zl	3	f105v.4	6	1	6	0	ol keeol	olk eeol	chedaiin	4	12	9	open	1	1	-1	-1	1	1
+zl	5	f105v.4	6	1	5	0	olar ol keeol	olar olk eeol	chedaiin	4	5	2	open	1	1	-1	-1	1	1
+zl	3	f105v.4	6	1	5	0	olar ol keeol	olar olk eeol	chedaiin	4	5	2	open	1	1	-1	-1	1	1
+zl	3	f105v.15	6	1	5	0	ot al dar	ot ald ar	chdor	3	8	16	neither	1	0	0	0	0	0
+zl	5	f105v.16	9	-1	9	0	okal chodaiin	oka lchodaiin	otaiin	4	4	6	neither	1	0	0	0	1	1
+zl	3	f105v.16	9	-1	9	0	okal chodaiin	oka lchodaiin	otaiin	4	4	6	neither	1	0	0	0	1	1
+zl	5	f105v.19	8	1	8	0	ail kchey	ailk chey	rokaix	2	12	15	neither	1	0	0	0	1	1
+zl	3	f105v.19	8	1	8	0	ail kchey	ailk chey	rokaix	2	12	15	neither	1	0	0	0	1	1
+zl	5	f105v.21	7	-1	7	0	qoek eeykeody	qoe keeykeody	qopaiin	2	3	1	neither	1	0	0	0	0	0
+zl	3	f105v.21	7	-1	7	0	qoek eeykeody	qoe keeykeody	qopaiin	2	3	1	neither	1	0	0	0	0	0
+zl	5	f105v.21	7	1	7	0	qoek eeykeody	qoeke eykeody	qopaiin	2	3	15	neither	1	0	0	0	0	0
+zl	3	f105v.21	7	1	7	0	qoek eeykeody	qoeke eykeody	qopaiin	2	3	15	neither	1	0	0	0	0	0
+zl	5	f105v.35	5	1	5	0	otcheedy chor	otcheedych or	aiin	4	13	15	neither	1	0	0	0	1	0
+zl	3	f105v.35	5	1	5	0	otcheedy chor	otcheedych or	aiin	4	13	15	neither	1	0	0	0	1	0
+zl	5	f106r.11	7	1	6	0	raiin chokar cholky	raiin chokarch olky	okeees	2	16	3	neither	1	0	0	0	1	1
+zl	3	f106r.11	7	1	6	0	raiin chokar cholky	raiin chokarch olky	okeees	2	16	3	neither	1	0	0	0	1	1
+zl	5	f106r.39	8	1	8	0	cheey okchar	cheeyo kchar	aiin	3	9	1	neither	1	0	0	0	1	1
+zl	3	f106r.39	8	1	8	0	cheey okchar	cheeyo kchar	aiin	3	9	1	neither	1	0	0	0	1	1
+zl	5	f106r.40	8	-1	8	0	qokal chey	qoka lchey	okaiin	2	0	2	neither	1	0	0	0	1	1
+zl	3	f106r.40	8	-1	8	0	qokal chey	qoka lchey	okaiin	2	0	2	neither	1	0	0	0	1	1
+zl	5	f106v.4	6	1	6	0	chdal chdam	chdalch dam	charam	3	16	9	neither	1	0	0	0	1	1
+zl	3	f106v.4	6	1	6	0	chdal chdam	chdalch dam	charam	3	16	9	neither	1	0	0	0	1	1
+zl	5	f106v.18	5	-1	5	0	qokshd ar	qoksh dar	shdar	3	9	3	neither	1	0	0	0	1	1
+zl	3	f106v.18	5	-1	5	0	qokshd ar	qoksh dar	shdar	3	9	3	neither	1	0	0	0	1	1
+zl	5	f106v.23	5	-1	5	0	okal chdy	oka lchdy	chol chedy qotaiin	2	12	14	neither	3	2	0	0	1	0
+zl	3	f106v.23	5	-1	5	0	okal chdy	oka lchdy	chol chedy qotaiin	2	12	14	neither	3	2	0	0	1	0
+zl	5	f106v.23	6	1	6	0	chdy chol	chdych ol	chedy qotaiin	4	3	5	neither	2	1	0	0	1	0
+zl	3	f106v.23	6	1	6	0	chdy chol	chdych ol	chedy qotaiin	4	3	5	neither	2	1	0	0	1	0
+zl	5	f106v.23	6	1	5	0	okal chdy chol	okal chdych ol	chedy qotaiin	4	11	13	neither	2	1	0	0	1	0
+zl	3	f106v.23	6	1	5	0	okal chdy chol	okal chdych ol	chedy qotaiin	4	11	13	neither	2	1	0	0	1	0
+zl	5	f106v.24	4	-1	4	0	qokol chdaiin	qoko lchdaiin	chdal	4	9	10	neither	1	0	0	0	1	0
+zl	3	f106v.24	4	-1	4	0	qokol chdaiin	qoko lchdaiin	chdal	4	9	10	neither	1	0	0	0	1	0
+zl	5	f106v.25	3	-1	3	0	chol shar	cho lshar	chol	3	3	8	neither	1	0	0	0	1	1
+zl	3	f106v.25	3	-1	3	0	chol shar	cho lshar	chol	3	3	8	neither	1	0	0	0	1	1
+zl	5	f106v.26	4	-1	4	0	okal chdy	oka lchdy	lchedy	2	12	14	neither	1	0	0	0	1	0
+zl	3	f106v.26	4	-1	4	0	okal chdy	oka lchdy	lchedy	2	12	14	neither	1	0	0	0	1	0
+zl	5	f106v.44	3	-1	3	0	okal chey	oka lchey	keeyrain	2	12	14	neither	1	0	0	0	0	0
+zl	3	f106v.44	3	-1	3	0	okal chey	oka lchey	keeyrain	2	12	14	neither	1	0	0	0	0	0
+zl	5	f106v.44	3	-1	2	0	chey okal chey	chey oka lchey	keeyrain	2	16	1	neither	1	0	0	0	0	0
+zl	3	f106v.44	3	-1	2	0	chey okal chey	chey oka lchey	keeyrain	2	16	1	neither	1	0	0	0	0	0
+zl	5	f107r.11	6	-1	6	0	keeol l	keeo ll	oraiin	4	8	11	neither	1	0	0	0	0	0
+zl	3	f107r.11	6	-1	6	0	keeol l	keeo ll	oraiin	4	8	11	neither	1	0	0	0	0	0
+zl	5	f107r.12	1	1	1	0	y chol	ych ol	chol	4	16	1	neither	1	0	0	0	0	0
+zl	5	f107r.19	8	1	8	0	dy cheeody	dych eeody	okeeey cheodaiin aldy	2	7	0	neither	3	2	0	0	1	1
+zl	3	f107r.19	8	1	8	0	dy cheeody	dych eeody	okeeey	2	7	0	recorded	1	0	1	0	1	1
+zl	5	f107r.21	7	-1	7	0	qokeol lkaiin	qokeo llkaiin	okeeo lkaiin	4	7	10	neither	2	1	0	0	1	1
+zl	3	f107r.21	7	-1	7	0	qokeol lkaiin	qokeo llkaiin	okeeo lkaiin	4	7	10	neither	2	1	0	0	1	1
+zl	5	f107r.25	2	-1	2	0	chal kal	cha lkal	chedy qokaiin	3	9	5	neither	2	1	0	0	1	1
+zl	3	f107r.25	2	-1	2	0	chal kal	cha lkal	chedy qokaiin	3	9	5	neither	2	1	0	0	1	1
+zl	5	f107r.25	2	1	2	0	chal kal	chalk al	chedy qokaiin	3	9	11	neither	2	1	0	0	1	1
+zl	3	f107r.25	2	1	2	0	chal kal	chalk al	chedy qokaiin	3	9	11	neither	2	1	0	0	1	1
+zl	5	f107r.31	8	1	8	0	al kal	alk al	chdy	3	13	15	neither	1	0	0	0	1	0
+zl	3	f107r.31	8	1	8	0	al kal	alk al	chdy	3	13	15	neither	1	0	0	0	1	0
+zl	5	f107r.36	9	-1	9	0	qokl chey	qok lchey	lkaiin	2	0	7	neither	1	0	0	0	1	1
+zl	3	f107r.36	9	-1	9	0	qokl chey	qok lchey	lkaiin	2	0	7	neither	1	0	0	0	1	1
+zl	5	f107r.36	9	-1	8	0	qokchey qokl chey	qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+zl	3	f107r.36	9	-1	8	0	qokchey qokl chey	qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+zl	5	f107r.36	9	-1	6	0	al dal qokchey qokl chey	al dal qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+zl	5	f107r.48	5	1	5	0	ar kalkal	ark alkal	qotain	1	0	6	neither	1	0	0	0	1	0
+zl	3	f107r.48	5	1	5	0	ar kalkal	ark alkal	qotain	1	0	6	neither	1	0	0	0	1	0
+zl	5	f107r.49	6	-1	6	0	chtl lkaiin	cht llkaiin	okair	4	10	0	neither	1	0	0	0	1	0
+zl	3	f107r.49	6	-1	6	0	chtl lkaiin	cht llkaiin	okair	4	10	0	neither	1	0	0	0	1	0
+zl	5	f107v.15	2	-1	2	0	qokal okeey	qoka lokeey	lkaiin	2	10	2	neither	1	0	0	0	1	1
+zl	3	f107v.15	2	-1	2	0	qokal okeey	qoka lokeey	lkaiin	2	10	2	neither	1	0	0	0	1	1
+zl	5	f107v.30	6	-1	6	0	chol lkaiin	cho llkaiin	lkeeey	4	10	13	neither	1	0	0	0	1	1
+zl	3	f107v.30	6	-1	6	0	chol lkaiin	cho llkaiin	lkeeey	4	10	13	neither	1	0	0	0	1	1
+zl	5	f108r.3	4	-1	4	0	oteal lkedal	otea llkedal	okedy	1	10	14	neither	1	0	0	0	1	0
+zl	3	f108r.3	4	-1	4	0	oteal lkedal	otea llkedal	okedy	1	10	14	neither	1	0	0	0	1	0
+zl	5	f108r.8	4	1	4	0	al kedal	alk edal	chokchy	2	8	5	neither	1	0	0	0	1	1
+zl	3	f108r.8	4	1	4	0	al kedal	alk edal	chokchy	2	8	5	neither	1	0	0	0	1	1
+zl	5	f108r.8	8	1	7	0	qokar ch okeey	qokar cho keey	qaiin	2	6	8	neither	1	0	0	0	1	1
+zl	3	f108r.8	8	1	7	0	qokar ch okeey	qokar cho keey	qaiin	2	6	8	neither	1	0	0	0	1	1
+zl	5	f108r.19	6	1	6	0	okeedy chal	okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+zl	3	f108r.19	6	1	6	0	okeedy chal	okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+zl	5	f108r.19	6	1	5	0	kedy okeedy chal	kedy okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+zl	5	f108r.27	5	1	5	0	qokeey chdal	qokeeych dal	okedy	1	8	12	neither	1	0	0	0	1	1
+zl	3	f108r.27	5	1	5	0	qokeey chdal	qokeeych dal	okedy	1	8	12	neither	1	0	0	0	1	1
+zl	5	f108r.27	5	1	4	0	okeey qokeey chdal	okeey qokeeych dal	okedy	1	5	9	neither	1	0	0	0	1	1
+zl	3	f108r.27	5	1	4	0	okeey qokeey chdal	okeey qokeeych dal	okedy	1	5	9	neither	1	0	0	0	1	1
+zl	5	f108r.33	5	-1	5	0	okeol chdy	okeo lchdy	okar okedy	2	13	14	shifted	2	1	0	1	1	1
+zl	3	f108r.33	5	-1	5	0	okeol chdy	okeo lchdy	okar okedy	2	13	14	shifted	2	1	0	1	1	1
+zl	5	f108r.36	6	-1	6	0	qotal chdy	qota lchdy	chedal	2	0	2	neither	1	0	0	0	1	1
+zl	3	f108r.36	6	-1	6	0	qotal chdy	qota lchdy	chedal	2	0	2	neither	1	0	0	0	1	1
+zl	5	f108r.38	1	1	1	0	dcheeody cheedy	dcheeodych eedy	qokeedy	2	7	0	neither	1	0	0	0	1	1
+zl	3	f108r.38	1	1	1	0	dcheeody cheedy	dcheeodych eedy	qokeedy	2	7	0	neither	1	0	0	0	1	1
+zl	5	f111r.3	8	1	8	0	qokeear cheokedy	qokeearch eokedy	sal	2	14	9	neither	1	0	0	0	0	0
+zl	3	f111r.3	8	1	8	0	qokeear cheokedy	qokeearch eokedy	sal	2	14	9	neither	1	0	0	0	0	0
+zl	5	f111r.7	6	-1	6	0	chol sheeol	cho lsheeol	qokeody	4	14	2	neither	1	0	0	0	1	1
+zl	3	f111r.7	6	-1	6	0	chol sheeol	cho lsheeol	qokeody	4	14	2	neither	1	0	0	0	1	1
+zl	5	f111r.22	12	-1	12	0	qokeor okeey	qokeo rokeey	keo	2	6	5	neither	1	0	0	0	0	0
+zl	3	f111r.22	12	-1	12	0	qokeor okeey	qokeo rokeey	keo	2	6	5	neither	1	0	0	0	0	0
+zl	5	f111r.30	3	1	3	0	qotchey chtar	qotcheych tar	ar chkeey	3	12	10	neither	2	1	0	0	1	1
+zl	3	f111r.30	3	1	3	0	qotchey chtar	qotcheych tar	ar chkeey	3	12	10	neither	2	1	0	0	1	1
+zl	5	f111r.33	10	-1	10	0	keeodal eees	keeoda leees	chody qokeedy	1	12	3	neither	2	1	0	0	1	0
+zl	3	f111r.33	10	-1	10	0	keeodal eees	keeoda leees	chody qokeedy	1	12	3	neither	2	1	0	0	1	0
+zl	5	f111r.33	10	1	10	0	keeodal eees	keeodale ees	chody qokeedy	1	12	16	neither	2	1	0	0	1	0
+zl	3	f111r.33	10	1	10	0	keeodal eees	keeodale ees	chody qokeedy	1	12	16	neither	2	1	0	0	1	0
+zl	5	f111r.33	11	1	11	0	eees chody	eeesch ody	qokeedy	4	6	11	neither	1	0	0	0	1	0
+zl	3	f111r.33	11	1	11	0	eees chody	eeesch ody	qokeedy	4	6	11	neither	1	0	0	0	1	0
+zl	5	f111r.33	11	1	10	0	keeodal eees chody	keeodal eeesch ody	qokeedy	4	4	9	neither	1	0	0	0	1	0
+zl	3	f111r.33	11	1	10	0	keeodal eees chody	keeodal eeesch ody	qokeedy	4	4	9	neither	1	0	0	0	1	0
+zl	5	f111r.37	2	-1	2	0	chol l	cho ll	cheeol keeol lkeeedy qokeey l	4	16	2	neither	5	4	0	0	0	0
+zl	3	f111r.37	2	-1	2	0	chol l	cho ll	cheeol keeol lkeeedy qokeey l	4	16	2	neither	5	4	0	0	0	0
+zl	5	f111r.37	4	-1	4	0	cheeol keeol	cheeo lkeeol	lkeeedy qokeey l	4	10	5	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	-1	4	0	cheeol keeol	cheeo lkeeol	lkeeedy qokeey l	4	10	5	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	-1	3	0	l cheeol keeol	l cheeo lkeeol	lkeeedy qokeey l	4	10	5	neither	3	2	0	0	0	0
+zl	5	f111r.37	4	-1	2	0	chol l cheeol keeol	chol l cheeo lkeeol	lkeeedy qokeey l	4	9	4	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	-1	2	0	chol l cheeol keeol	chol l cheeo lkeeol	lkeeedy qokeey l	4	9	4	neither	3	2	0	0	0	0
+zl	5	f111r.37	4	1	4	0	cheeol keeol	cheeolk eeol	lkeeedy qokeey l	4	10	7	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	1	4	0	cheeol keeol	cheeolk eeol	lkeeedy qokeey l	4	10	7	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	1	3	0	l cheeol keeol	l cheeolk eeol	lkeeedy qokeey l	4	10	7	neither	3	2	0	0	0	0
+zl	5	f111r.37	4	1	2	0	chol l cheeol keeol	chol l cheeolk eeol	lkeeedy qokeey l	4	9	6	neither	3	2	0	0	0	0
+zl	3	f111r.37	4	1	2	0	chol l cheeol keeol	chol l cheeolk eeol	lkeeedy qokeey l	4	9	6	neither	3	2	0	0	0	0
+zl	5	f111r.37	5	-1	5	0	keeol lkeeedy	keeo llkeeedy	qokeey l	2	10	13	neither	2	1	0	0	0	0
+zl	3	f111r.37	5	-1	5	0	keeol lkeeedy	keeo llkeeedy	qokeey l	2	10	13	neither	2	1	0	0	0	0
+zl	5	f111r.37	5	-1	4	0	cheeol keeol lkeeedy	cheeol keeo llkeeedy	qokeey l	2	12	15	neither	2	1	0	0	0	0
+zl	3	f111r.37	5	-1	4	0	cheeol keeol lkeeedy	cheeol keeo llkeeedy	qokeey l	2	12	15	neither	2	1	0	0	0	0
+zl	3	f111r.37	5	-1	3	0	l cheeol keeol lkeeedy	l cheeol keeo llkeeedy	qokeey l	2	12	15	neither	2	1	0	0	0	0
+zl	5	f111r.37	5	-1	2	0	chol l cheeol keeol lkeeedy	chol l cheeol keeo llkeeedy	qokeey l	2	11	14	neither	2	1	0	0	0	0
+zl	3	f111r.37	5	-1	2	0	chol l cheeol keeol lkeeedy	chol l cheeol keeo llkeeedy	qokeey l	2	11	14	neither	2	1	0	0	0	0
+zl	5	f111r.49	6	-1	6	0	keeor okeey	keeo rokeey	lkeedy	2	1	0	neither	1	0	0	0	1	1
+zl	3	f111r.49	6	-1	6	0	keeor okeey	keeo rokeey	lkeedy	2	1	0	neither	1	0	0	0	1	1
+zl	5	f111v.6	7	-1	7	0	chol l	cho ll	kaiin	4	16	2	neither	1	0	0	0	0	0
+zl	3	f111v.6	7	-1	7	0	chol l	cho ll	kaiin	4	16	2	neither	1	0	0	0	0	0
+zl	5	f111v.20	2	-1	2	0	qokal shar	qoka lshar	qoteal	3	0	6	recorded	1	0	1	0	1	1
+zl	3	f111v.20	2	-1	2	0	qokal shar	qoka lshar	qoteal	3	0	6	recorded	1	0	1	0	1	1
+zl	5	f111v.20	2	1	2	0	qokal shar	qokalsh ar	qoteal	3	0	16	recorded	1	0	1	0	1	1
+zl	3	f111v.20	2	1	2	0	qokal shar	qokalsh ar	qoteal	3	0	16	recorded	1	0	1	0	1	1
+zl	5	f111v.27	9	-1	9	0	qokl chey	qok lchey	qoklcheor	2	0	7	neither	1	0	0	0	0	0
+zl	3	f111v.27	9	-1	9	0	qokl chey	qok lchey	qoklcheor	2	0	7	neither	1	0	0	0	0	0
+zl	5	f111v.31	10	-1	10	0	chal ldy	cha lldy	llm	2	1	5	neither	1	0	0	0	1	1
+zl	3	f111v.31	10	-1	10	0	chal ldy	cha lldy	llm	2	1	5	neither	1	0	0	0	1	1
+zl	5	f111v.42	2	1	1	0	cheeo l keey	cheeo lk eey	chear qokeain	2	15	12	neither	2	1	0	0	0	0
+zl	3	f111v.42	2	1	1	0	cheeo l keey	cheeo lk eey	chear qokeain	2	15	12	neither	2	1	0	0	0	0
+zl	5	f111v.43	4	-1	4	0	chokeal sheekar	chokea lsheekar	okaiin otain	3	15	4	neither	2	1	0	0	1	0
+zl	3	f111v.43	4	-1	4	0	chokeal sheekar	chokea lsheekar	okaiin otain	3	15	4	neither	2	1	0	0	1	0
+zl	5	f112r.18	2	1	2	0	al key	alk ey	chey	2	13	10	neither	1	0	0	0	1	1
+zl	3	f112r.18	2	1	2	0	al key	alk ey	chey	2	13	10	neither	1	0	0	0	1	1
+zl	5	f112r.25	6	1	6	0	kedy chor	kedych or	aiin	4	12	14	neither	1	0	0	0	1	1
+zl	5	f112r.30	4	1	4	0	okeody chol	okeodych ol	ol chedy qokedy cheom	4	13	15	neither	4	3	0	0	1	1
+zl	3	f112r.30	4	1	4	0	okeody chol	okeodych ol	ol chedy qokedy cheom	4	13	15	neither	4	3	0	0	1	1
+zl	5	f112v.21	4	1	4	0	qoeedy chol	qoeedych ol	keedy	4	14	16	neither	1	0	0	0	1	1
+zl	3	f112v.21	4	1	4	0	qoeedy chol	qoeedych ol	keedy	4	14	16	neither	1	0	0	0	1	1
+zl	5	f112v.35	4	1	4	0	okees chedy	okeesch edy	checkhy	2	8	0	neither	1	0	0	0	0	0
+zl	3	f112v.35	4	1	4	0	okees chedy	okeesch edy	checkhy	2	8	0	neither	1	0	0	0	0	0
+zl	5	f112v.35	4	1	3	0	qokaiin okees chedy	qokaiin okeesch edy	checkhy	2	15	7	neither	1	0	0	0	0	0
+zl	3	f112v.35	4	1	3	0	qokaiin okees chedy	qokaiin okeesch edy	checkhy	2	15	7	neither	1	0	0	0	0	0
+zl	5	f112v.38	6	1	6	0	chedy chol	chedych ol	otaiin	4	2	4	neither	1	0	0	0	1	1
+zl	3	f112v.38	6	1	6	0	chedy chol	chedych ol	otaiin	4	2	4	neither	1	0	0	0	1	1
+zl	5	f113r.11	10	1	10	0	keody chor	keodych or	chor	4	12	14	neither	1	0	0	0	1	0
+zl	5	f113r.11	12	1	12	0	chor kal	chork al	laram	3	5	11	neither	1	0	0	0	0	0
+zl	3	f113r.11	12	1	12	0	chor kal	chork al	laram	3	5	11	neither	1	0	0	0	0	0
+zl	5	f113r.17	10	1	10	0	chotar chokar	chotarch okar	char alom	3	7	11	neither	2	1	0	0	1	0
+zl	3	f113r.17	10	1	10	0	chotar chokar	chotarch okar	char alom	3	7	11	neither	2	1	0	0	1	0
+zl	5	f113r.46	5	1	4	0	chkal kar cheeody	chkal karch eeody	qokeeody	2	9	4	neither	1	0	0	0	1	0
+zl	3	f113r.46	5	1	4	0	chkal kar cheeody	chkal karch eeody	qokeeody	2	9	4	neither	1	0	0	0	1	0
+zl	5	f113r.46	5	1	3	0	lkaiin chkal kar cheeody	lkaiin chkal karch eeody	qokeeody	2	3	15	neither	1	0	0	0	1	0
+zl	3	f113r.46	5	1	3	0	lkaiin chkal kar cheeody	lkaiin chkal karch eeody	qokeeody	2	3	15	neither	1	0	0	0	1	0
+zl	5	f113v.11	10	1	10	0	oko lkedal	okol kedal	ram	2	8	13	neither	1	0	0	0	1	0
+zl	3	f113v.11	10	1	10	0	oko lkedal	okol kedal	ram	2	8	13	neither	1	0	0	0	1	0
+zl	5	f113v.11	10	1	8	0	qotar okar oko lkedal	qotar okar okol kedal	ram	2	11	16	neither	1	0	0	0	1	0
+zl	3	f113v.11	10	1	8	0	qotar okar oko lkedal	qotar okar okol kedal	ram	2	11	16	neither	1	0	0	0	1	0
+zl	5	f113v.11	10	1	7	0	otar qotar okar oko lkedal	otar qotar okar okol kedal	ram	2	10	15	neither	1	0	0	0	1	0
+zl	3	f113v.11	10	1	7	0	otar qotar okar oko lkedal	otar qotar okar okol kedal	ram	2	10	15	neither	1	0	0	0	1	0
+zl	5	f113v.16	2	-1	1	0	daiin chl l	daiin ch ll	keey	4	16	5	neither	1	0	0	0	0	0
+zl	3	f113v.16	2	-1	1	0	daiin chl l	daiin ch ll	keey	4	16	5	neither	1	0	0	0	0	0
+zl	5	f113v.16	3	1	2	0	chl l keey	chl lk eey	lkaiin	2	9	6	neither	1	0	0	0	0	0
+zl	3	f113v.16	3	1	2	0	chl l keey	chl lk eey	lkaiin	2	9	6	neither	1	0	0	0	0	0
+zl	5	f113v.20	3	1	3	0	chody otchar	chodyo tchar	ar otary	3	16	4	neither	2	1	0	0	0	0
+zl	3	f113v.20	3	1	3	0	chody otchar	chodyo tchar	ar otary	3	16	4	neither	2	1	0	0	0	0
+zl	5	f113v.23	2	1	2	0	al kar	alk ar	okain	3	0	15	neither	1	0	0	0	1	0
+zl	3	f113v.23	2	1	2	0	al kar	alk ar	okain	3	0	15	neither	1	0	0	0	1	0
+zl	5	f113v.25	9	1	9	0	ol keeor	olk eeor	opshedy	4	8	5	neither	1	0	0	0	1	1
+zl	3	f113v.25	9	1	9	0	ol keeor	olk eeor	opshedy	4	8	5	neither	1	0	0	0	1	1
+zl	5	f113v.47	2	-1	2	0	ksheeol lkaiin	ksheeo llkaiin	tair	4	9	12	neither	1	0	0	0	1	1
+zl	3	f113v.47	2	-1	2	0	ksheeol lkaiin	ksheeo llkaiin	tair	4	9	12	neither	1	0	0	0	1	1
+zl	5	f114v.2	4	-1	4	0	otol chedal	oto lchedal	otain	2	13	14	neither	1	0	0	0	1	1
+zl	3	f114v.2	4	-1	4	0	otol chedal	oto lchedal	otain	2	13	14	neither	1	0	0	0	1	1
+zl	5	f114v.16	2	-1	2	0	qool chey	qoo lchey	ol aiin	2	0	1	neither	2	1	0	0	1	1
+zl	3	f114v.16	2	-1	2	0	qool chey	qoo lchey	ol aiin	2	0	1	neither	2	1	0	0	1	1
+zl	5	f114v.16	10	1	10	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+zl	3	f114v.16	10	1	10	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+zl	5	f114v.16	10	1	9	0	qokaiin choky chol	qokaiin chokych ol	dam	4	10	12	open	1	1	-1	-1	1	1
+zl	3	f114v.16	10	1	9	0	qokaiin choky chol	qokaiin chokych ol	dam	4	10	12	open	1	1	-1	-1	1	1
+zl	5	f114v.27	4	-1	4	0	kchee okeey	kche eokeey	qoteor	2	6	7	neither	1	0	0	0	0	0
+zl	3	f114v.27	4	-1	4	0	kchee okeey	kche eokeey	qoteor	2	6	7	neither	1	0	0	0	0	0
+zl	3	f114v.27	4	-1	3	0	l kchee okeey	l kche eokeey	qoteor	2	6	7	neither	1	0	0	0	0	0
+zl	5	f114v.36	9	1	9	0	al kal	alk al	ram	3	13	15	neither	1	0	0	0	0	0
+zl	3	f114v.36	9	1	9	0	al kal	alk al	ram	3	13	15	neither	1	0	0	0	0	0
+zl	5	f115r.4	3	1	3	0	olkeechdy chor	olkeechdych or	chey kchor	4	1	3	neither	2	1	0	0	1	1
+zl	3	f115r.4	3	1	3	0	olkeechdy chor	olkeechdych or	chey kchor	4	1	3	neither	2	1	0	0	1	1
+zl	5	f115r.4	3	1	2	0	qokeedy olkeechdy chor	qokeedy olkeechdych or	chey kchor	4	16	1	neither	2	1	0	0	1	1
+zl	3	f115r.4	3	1	2	0	qokeedy olkeechdy chor	qokeedy olkeechdych or	chey kchor	4	16	1	neither	2	1	0	0	1	1
+zl	5	f115r.11	2	1	2	0	chedy chol	chedych ol	chedy qokoiin	4	2	4	neither	2	1	0	0	0	0
+zl	3	f115r.11	2	1	2	0	chedy chol	chedych ol	chedy qokoiin	4	2	4	neither	2	1	0	0	0	0
+zl	5	f115r.11	2	1	1	0	daiin chedy chol	daiin chedych ol	chedy qokoiin	4	0	2	neither	2	1	0	0	0	0
+zl	3	f115r.11	2	1	1	0	daiin chedy chol	daiin chedych ol	chedy qokoiin	4	0	2	neither	2	1	0	0	0	0
+zl	5	f115r.20	6	1	6	0	qoky chor	qokych or	al	4	10	12	neither	1	0	0	0	1	0
+zl	3	f115r.20	6	1	6	0	qoky chor	qokych or	al	4	10	12	neither	1	0	0	0	1	0
+zl	5	f115r.25	5	1	5	0	qokeeody choar	qokeeodych oar	cheey	3	12	14	open	1	1	-1	-1	1	1
+zl	3	f115r.25	5	1	5	0	qokeeody choar	qokeeodych oar	cheey	3	12	14	open	1	1	-1	-1	1	1
+zl	5	f115r.27	5	1	5	0	qoky chol	qokych ol	kchedshedy	4	14	16	neither	1	0	0	0	0	0
+zl	3	f115r.27	5	1	5	0	qoky chol	qokych ol	kchedshedy	4	14	16	neither	1	0	0	0	0	0
+zl	5	f115v.15	5	-1	4	0	qokain chl lr	qokain ch llr	chdain	3	6	12	neither	1	0	0	0	1	0
+zl	3	f115v.15	5	-1	4	0	qokain chl lr	qokain ch llr	chdain	3	6	12	neither	1	0	0	0	1	0
+zl	5	f115v.27	5	1	4	0	cheey qot cheody	cheey qotch eody	lor	2	2	12	neither	1	0	0	0	1	1
+zl	3	f115v.27	5	1	4	0	cheey qot cheody	cheey qotch eody	lor	2	2	12	neither	1	0	0	0	1	1
+zl	5	f115v.28	5	1	5	0	chedy chol	chedych ol	chedy chdy	4	2	4	neither	2	1	0	0	1	0
+zl	3	f115v.28	5	1	5	0	chedy chol	chedych ol	chedy chdy	4	2	4	neither	2	1	0	0	1	0
+zl	5	f115v.40	4	1	4	0	s cho	sch o	r	1	12	14	neither	1	0	0	0	0	0
+zl	5	f115v.45	1	1	1	0	yk chedaiin	ykch edaiin	chody qokaiin	4	12	3	neither	2	1	0	0	0	0
+zl	3	f115v.45	1	1	1	0	yk chedaiin	ykch edaiin	chody qokaiin	4	12	3	neither	2	1	0	0	0	0
+zl	5	f115v.45	4	1	4	0	qokaiin dary	qokaiind ary	cholaiim	2	16	5	neither	1	0	0	0	1	0
+zl	3	f115v.45	4	1	4	0	qokaiin dary	qokaiind ary	cholaiim	2	16	5	neither	1	0	0	0	1	0
+zl	5	f116r.3	2	1	2	0	chl lshey	chll shey	cthy	2	1	16	neither	1	0	0	0	1	1
+zl	3	f116r.3	2	1	2	0	chl lshey	chll shey	cthy	2	1	16	neither	1	0	0	0	1	1
+zl	5	f116r.21	5	1	5	0	qol chl	qolch l	l rain	4	7	11	neither	2	1	0	0	0	0
+zl	3	f116r.21	5	1	5	0	qol chl	qolch l	l rain	4	7	11	neither	2	1	0	0	0	0
+zl	5	f116r.21	6	-1	5	0	qol chl l	qol ch ll	rain	4	7	13	neither	1	0	0	0	0	0
+zl	3	f116r.21	6	-1	5	0	qol chl l	qol ch ll	rain	4	7	13	neither	1	0	0	0	0	0
+zl	5	f116r.29	10	-1	9	0	aiin chl l	aiin ch ll	keedy	4	14	3	neither	1	0	0	0	1	0
+zl	3	f116r.29	10	-1	9	0	aiin chl l	aiin ch ll	keedy	4	14	3	neither	1	0	0	0	1	0
+zl	5	f116r.29	10	-1	8	0	chear aiin chl l	chear aiin ch ll	keedy	4	16	5	neither	1	0	0	0	1	0
+zl	3	f116r.29	10	-1	8	0	chear aiin chl l	chear aiin ch ll	keedy	4	16	5	neither	1	0	0	0	1	0
+zl	5	f116r.39	8	1	6	0	qokain o l keey	qokain o lk eey	keeey	2	7	4	neither	1	0	0	0	0	0
+zl	3	f116r.39	8	1	6	0	qokain o l keey	qokain o lk eey	keeey	2	7	4	neither	1	0	0	0	0	0
+it	5	f1v.6	1	1	1	0	choky chol	chokych ol	cthol	4	3	5	neither	1	0	0	0	0	0
+it	3	f1v.6	1	1	1	0	choky chol	chokych ol	cthol	4	3	5	neither	1	0	0	0	0	0
+it	5	f1v.8	6	1	6	0	ky chol	kych ol	cthol	4	6	8	neither	1	0	0	0	1	0
+it	3	f1v.8	6	1	6	0	ky chol	kych ol	cthol	4	6	8	neither	1	0	0	0	1	0
+it	5	f1v.8	9	1	9	0	chody chol	chodych ol	daiin	4	3	5	neither	1	0	0	0	1	0
+it	3	f1v.8	9	1	9	0	chody chol	chodych ol	daiin	4	3	5	neither	1	0	0	0	1	0
+it	5	f2r.3	3	1	3	0	y chor	ych or	chy	4	12	14	neither	1	0	0	0	1	1
+it	5	f3r.4	1	1	1	0	schey chor	scheych or	chal cham cham cho	4	13	15	neither	4	3	0	0	0	0
+it	3	f3r.4	1	1	1	0	schey chor	scheych or	chal cham cham cho	4	13	15	neither	4	3	0	0	0	0
+it	5	f3r.5	3	1	3	0	s cham	sch am	cthol	3	6	5	neither	1	0	0	0	1	1
+it	3	f3r.5	3	1	3	0	s cham	sch am	cthol	3	6	5	neither	1	0	0	0	1	1
+it	5	f4v.10	3	1	3	0	okeody chol	okeodych ol	chokeody	4	13	15	open	1	1	-1	-1	1	1
+it	3	f4v.10	3	1	3	0	okeody chol	okeodych ol	chokeody	4	13	15	open	1	1	-1	-1	1	1
+it	5	f6r.2	4	1	4	0	chor kar	chork ar	cthy	3	9	11	neither	1	0	0	0	1	1
+it	3	f6r.2	4	1	4	0	chor kar	chork ar	cthy	3	9	11	neither	1	0	0	0	1	1
+it	5	f6r.7	4	1	4	0	s chol	sch ol	okaiin	4	16	1	neither	1	0	0	0	1	1
+it	5	f6v.2	7	1	7	0	kchey chor	kcheych or	chaiin	4	12	14	neither	1	0	0	0	1	0
+it	5	f6v.13	3	1	3	0	s chor	sch or	oees	4	12	14	neither	1	0	0	0	1	1
+it	5	f8r.15	3	-1	3	0	chol chey	cho lchey	kchs	2	3	4	neither	1	0	0	0	0	0
+it	3	f8r.15	3	-1	3	0	chol chey	cho lchey	kchs	2	3	4	neither	1	0	0	0	0	0
+it	5	f8v.5	2	-1	2	0	chol dar	cho ldar	otchar etaiin	3	4	0	neither	2	1	0	0	1	1
+it	3	f8v.5	2	-1	2	0	chol dar	cho ldar	otchar etaiin	3	4	0	neither	2	1	0	0	1	1
+it	5	f8v.5	2	1	2	0	chol dar	chold ar	otchar etaiin	3	4	12	neither	2	1	0	0	1	1
+it	3	f8v.5	2	1	2	0	chol dar	chold ar	otchar etaiin	3	4	12	neither	2	1	0	0	1	1
+it	5	f8v.7	2	-1	2	0	kchol dar	kcho ldar	shey	3	10	6	neither	1	0	0	0	1	1
+it	3	f8v.7	2	-1	2	0	kchol dar	kcho ldar	shey	3	10	6	neither	1	0	0	0	1	1
+it	5	f8v.7	2	1	2	0	kchol dar	kchold ar	shey	3	10	1	neither	1	0	0	0	1	1
+it	3	f8v.7	2	1	2	0	kchol dar	kchold ar	shey	3	10	1	neither	1	0	0	0	1	1
+it	5	f8v.12	1	1	1	0	pchar cho	pcharch o	rol	1	12	16	neither	1	0	0	0	1	0
+it	5	f8v.12	5	1	5	0	shear cheeotaiin	shearch eeotaiin	chal daiin	4	8	3	neither	2	1	0	0	0	0
+it	3	f8v.12	5	1	5	0	shear cheeotaiin	shearch eeotaiin	chal daiin	4	8	3	neither	2	1	0	0	0	0
+it	3	f8v.12	5	1	4	0	dal shear cheeotaiin	dal shearch eeotaiin	chal daiin	4	8	3	neither	2	1	0	0	0	0
+it	5	f8v.14	2	-1	2	0	okol lokaiin	oko llokaiin	shol	4	2	5	neither	1	0	0	0	1	1
+it	3	f8v.14	2	-1	2	0	okol lokaiin	oko llokaiin	shol	4	2	5	neither	1	0	0	0	1	1
+it	5	f8v.15	8	1	8	0	cheeky chor	cheekych or	ry	4	13	15	neither	1	0	0	0	1	0
+it	3	f8v.15	8	1	8	0	cheeky chor	cheekych or	ry	4	13	15	neither	1	0	0	0	1	0
+it	5	f13r.7	2	1	2	0	qoky chol	qokych ol	dy	4	14	16	neither	1	0	0	0	1	1
+it	3	f13r.7	2	1	2	0	qoky chol	qokych ol	dy	4	14	16	neither	1	0	0	0	1	1
+it	5	f13r.9	2	1	2	0	shey chol	sheych ol	doiin	4	16	1	neither	1	0	0	0	1	1
+it	5	f13v.9	5	1	5	0	y cho	ych o	tal	1	12	14	neither	1	0	0	0	1	1
+it	5	f14r.5	1	-1	1	0	qokchol dar	qokcho ldar	dala	3	1	14	neither	1	0	0	0	0	0
+it	3	f14r.5	1	-1	1	0	qokchol dar	qokcho ldar	dala	3	1	14	neither	1	0	0	0	0	0
+it	5	f14r.5	1	1	1	0	qokchol dar	qokchold ar	dala	3	1	9	neither	1	0	0	0	0	0
+it	3	f14r.5	1	1	1	0	qokchol dar	qokchold ar	dala	3	1	9	neither	1	0	0	0	0	0
+it	5	f14r.11	4	-1	4	0	shey dar	she ydar	qoty	2	0	2	neither	1	0	0	0	1	0
+it	5	f16r.1	8	1	8	0	dy chor	dych or	orom	4	1	3	neither	1	0	0	0	1	1
+it	3	f16r.1	8	1	8	0	dy chor	dych or	orom	4	1	3	neither	1	0	0	0	1	1
+it	5	f17v.8	4	1	4	0	dy choldaiin	dych oldaiin	sy	4	16	1	neither	1	0	0	0	1	1
+it	3	f17v.8	4	1	4	0	dy choldaiin	dych oldaiin	sy	4	16	1	neither	1	0	0	0	1	1
+it	5	f18r.2	6	1	6	0	dy chol	dych ol	diiin	4	5	7	neither	1	0	0	0	0	0
+it	3	f18r.2	6	1	6	0	dy chol	dych ol	diiin	4	5	7	neither	1	0	0	0	0	0
+it	5	f18v.7	6	-1	6	0	qokol dar	qoko ldar	dy	3	1	14	neither	1	0	0	0	1	1
+it	3	f18v.7	6	-1	6	0	qokol dar	qoko ldar	dy	3	1	14	neither	1	0	0	0	1	1
+it	5	f18v.7	6	1	6	0	qokol dar	qokold ar	dy	3	1	9	neither	1	0	0	0	1	1
+it	3	f18v.7	6	1	6	0	qokol dar	qokold ar	dy	3	1	9	neither	1	0	0	0	1	1
+it	5	f19r.8	4	1	3	0	daky dal chor	daky dalch or	dorl	4	4	11	neither	1	0	0	0	1	1
+it	3	f19r.8	4	1	3	0	daky dal chor	daky dalch or	dorl	4	4	11	neither	1	0	0	0	1	1
+it	5	f19r.8	4	1	2	0	chor daky dal chor	chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+it	3	f19r.8	4	1	2	0	chor daky dal chor	chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+it	5	f19r.8	4	1	1	0	or chor daky dal chor	or chor daky dalch or	dorl	4	16	6	neither	1	0	0	0	1	1
+it	5	f19v.9	2	1	2	0	oky chor	okych or	ytal	4	6	8	neither	1	0	0	0	0	0
+it	3	f19v.9	2	1	2	0	oky chor	okych or	ytal	4	6	8	neither	1	0	0	0	0	0
+it	5	f19v.11	1	-1	1	0	qotol dar	qoto ldar	okchor daiin	3	1	14	neither	2	1	0	0	0	0
+it	3	f19v.11	1	-1	1	0	qotol dar	qoto ldar	okchor daiin	3	1	14	neither	2	1	0	0	0	0
+it	5	f19v.11	1	1	1	0	qotol dar	qotold ar	okchor daiin	3	1	9	neither	2	1	0	0	0	0
+it	3	f19v.11	1	1	1	0	qotol dar	qotold ar	okchor daiin	3	1	9	neither	2	1	0	0	0	0
+it	5	f20r.3	1	1	1	0	qoteey cho	qoteeych o	chodaiin	1	10	12	neither	1	0	0	0	1	1
+it	3	f20r.3	1	1	1	0	qoteey cho	qoteeych o	chodaiin	1	10	12	neither	1	0	0	0	1	1
+it	5	f20v.2	8	-1	8	0	chol chodaiin	cho lchodaiin	oty	4	12	13	neither	1	0	0	0	1	0
+it	3	f20v.2	8	-1	8	0	chol chodaiin	cho lchodaiin	oty	4	12	13	neither	1	0	0	0	1	0
+it	5	f20v.9	2	1	2	0	keody cho	keodych o	cthy	1	12	14	neither	1	0	0	0	0	0
+it	5	f20v.9	5	-1	5	0	chol shd	cho lshd	qoty	3	10	15	neither	1	0	0	0	0	0
+it	3	f20v.9	5	-1	5	0	chol shd	cho lshd	qoty	3	10	15	neither	1	0	0	0	0	0
+it	5	f21r.7	3	1	3	0	chokeody cho	chokeodych o	cthor	1	15	0	neither	1	0	0	0	1	1
+it	3	f21r.7	3	1	3	0	chokeody cho	chokeodych o	cthor	1	15	0	neither	1	0	0	0	1	1
+it	5	f21v.3	5	1	5	0	choty chor	chotych or	qotol	4	16	1	neither	1	0	0	0	1	1
+it	3	f21v.3	5	1	5	0	choty chor	chotych or	qotol	4	16	1	neither	1	0	0	0	1	1
+it	5	f21v.4	3	1	3	0	choty chol	chotych ol	daiin	4	3	5	neither	1	0	0	0	1	1
+it	3	f21v.4	3	1	3	0	choty chol	chotych ol	daiin	4	3	5	neither	1	0	0	0	1	1
+it	5	f21v.4	3	1	2	0	chodaiin choty chol	chodaiin chotych ol	daiin	4	16	1	neither	1	0	0	0	1	1
+it	5	f22v.9	2	1	2	0	shody chol	shodych ol	teeol	4	16	1	neither	1	0	0	0	0	0
+it	5	f23r.7	4	-1	4	0	qokchol dar	qokcho ldar	qokchol dairo	3	1	14	neither	2	1	0	0	1	1
+it	3	f23r.7	4	-1	4	0	qokchol dar	qokcho ldar	qokchol dairo	3	1	14	neither	2	1	0	0	1	1
+it	5	f23r.7	4	1	4	0	qokchol dar	qokchold ar	qokchol dairo	3	1	9	neither	2	1	0	0	1	1
+it	3	f23r.7	4	1	4	0	qokchol dar	qokchold ar	qokchol dairo	3	1	9	neither	2	1	0	0	1	1
+it	5	f23r.10	6	-1	6	0	odal chal	oda lchal	dy	3	9	11	neither	1	0	0	0	1	0
+it	3	f23r.10	6	-1	6	0	odal chal	oda lchal	dy	3	9	11	neither	1	0	0	0	1	0
+it	5	f23v.2	6	-1	6	0	otchol chal	otcho lchal	otchm	3	3	4	neither	1	0	0	0	0	0
+it	3	f23v.2	6	-1	6	0	otchol chal	otcho lchal	otchm	3	3	4	neither	1	0	0	0	0	0
+it	5	f23v.3	3	-1	3	0	okeol eees	okeo leees	oldaiin okeeor daiin	1	6	13	neither	3	2	0	0	0	0
+it	3	f23v.3	3	-1	3	0	okeol eees	okeo leees	oldaiin okeeor daiin	1	6	13	neither	3	2	0	0	0	0
+it	5	f23v.3	3	1	3	0	okeol eees	okeole ees	oldaiin okeeor daiin	1	6	10	neither	3	2	0	0	0	0
+it	3	f23v.3	3	1	3	0	okeol eees	okeole ees	oldaiin okeeor daiin	1	6	10	neither	3	2	0	0	0	0
+it	5	f24r.5	1	1	1	0	qodar cho	qodarch o	r	1	12	11	neither	1	0	0	0	1	0
+it	5	f26r.7	2	-1	2	0	qokedy dar	qoked ydar	sheo	2	15	6	neither	1	0	0	0	1	0
+it	3	f26r.7	2	-1	2	0	qokedy dar	qoked ydar	sheo	2	15	6	neither	1	0	0	0	1	0
+it	5	f26v.2	6	1	6	0	y etedy	ye tedy	qokedy or aree alys	2	11	5	neither	4	3	0	0	0	0
+it	5	f26v.6	8	-1	7	0	or cheeky dar	or cheek ydar	chey	2	1	8	neither	1	0	0	0	1	0
+it	5	f27r.9	4	1	4	0	tchey chol	tcheych ol	oty	4	1	3	neither	1	0	0	0	0	0
+it	3	f27r.9	4	1	4	0	tchey chol	tcheych ol	oty	4	1	3	neither	1	0	0	0	0	0
+it	5	f27v.4	5	-1	5	0	chol kod	cho lkod	o oksho	3	1	13	neither	2	1	0	0	1	0
+it	3	f27v.4	5	-1	5	0	chol kod	cho lkod	o oksho	3	1	13	neither	2	1	0	0	1	0
+it	5	f27v.4	5	1	5	0	chol kod	cholk od	o oksho	3	1	11	neither	2	1	0	0	1	0
+it	3	f27v.4	5	1	5	0	chol kod	cholk od	o oksho	3	1	11	neither	2	1	0	0	1	0
+it	5	f28r.4	6	-1	6	0	otol choky	oto lchoky	qoty	2	1	2	neither	1	0	0	0	1	1
+it	3	f28r.4	6	-1	6	0	otol choky	oto lchoky	qoty	2	1	2	neither	1	0	0	0	1	1
+it	5	f29r.2	4	1	4	0	oky chol	okych ol	chchoty choky	4	10	12	neither	2	1	0	0	0	0
+it	3	f29r.2	4	1	4	0	oky chol	okych ol	chchoty choky	4	10	12	neither	2	1	0	0	0	0
+it	5	f29v.7	6	1	6	0	shdy cho	shdych o	cthy	1	12	14	neither	1	0	0	0	0	0
+it	5	f30r.2	2	1	2	0	chey chkeey	cheych keey	ksho	2	5	1	neither	1	0	0	0	1	1
+it	3	f30r.2	2	1	2	0	chey chkeey	cheych keey	ksho	2	5	1	neither	1	0	0	0	1	1
+it	5	f30r.2	2	1	1	0	ychody chey chkeey	ychody cheych keey	ksho	2	11	7	neither	1	0	0	0	1	1
+it	3	f30r.2	2	1	1	0	ychody chey chkeey	ychody cheych keey	ksho	2	11	7	neither	1	0	0	0	1	1
+it	5	f30r.12	5	1	5	0	chkeaiin dar	chkeaiind ar	chor	3	0	14	recorded	1	0	1	0	1	1
+it	3	f30r.12	5	1	5	0	chkeaiin dar	chkeaiind ar	chor	3	0	14	recorded	1	0	1	0	1	1
+it	5	f30r.12	5	1	4	0	daiin chkeaiin dar	daiin chkeaiind ar	chor	3	15	12	neither	1	0	0	0	1	1
+it	3	f30r.12	5	1	4	0	daiin chkeaiin dar	daiin chkeaiind ar	chor	3	15	12	neither	1	0	0	0	1	1
+it	5	f31r.6	3	1	3	0	qotedy chepar	qotedych epar	chedy r	3	3	13	neither	2	1	0	0	0	0
+it	3	f31r.6	3	1	3	0	qotedy chepar	qotedych epar	chedy r	3	3	13	neither	2	1	0	0	0	0
+it	5	f31r.6	3	1	2	0	qokedy qotedy chepar	qokedy qotedych epar	chedy r	3	1	11	neither	2	1	0	0	0	0
+it	3	f31r.6	3	1	2	0	qokedy qotedy chepar	qokedy qotedych epar	chedy r	3	1	11	neither	2	1	0	0	0	0
+it	5	f31r.10	6	-1	6	0	qokeedy dar	qokeed ydar	shedshey	2	15	6	neither	1	0	0	0	1	1
+it	3	f31r.10	6	-1	6	0	qokeedy dar	qokeed ydar	shedshey	2	15	6	neither	1	0	0	0	1	1
+it	5	f31v.7	3	-1	3	0	chol keeol	cho lkeeol	checkhy	4	7	2	neither	1	0	0	0	1	0
+it	3	f31v.7	3	-1	3	0	chol keeol	cho lkeeol	checkhy	4	7	2	neither	1	0	0	0	1	0
+it	5	f31v.7	3	1	3	0	chol keeol	cholk eeol	checkhy	4	7	4	neither	1	0	0	0	1	0
+it	3	f31v.7	3	1	3	0	chol keeol	cholk eeol	checkhy	4	7	4	neither	1	0	0	0	1	0
+it	5	f31v.8	5	-1	5	0	ychek eeor	yche keeor	cheor	4	16	6	neither	1	0	0	0	0	0
+it	3	f31v.8	5	-1	5	0	ychek eeor	yche keeor	cheor	4	16	6	neither	1	0	0	0	0	0
+it	5	f31v.8	5	1	5	0	ychek eeor	ycheke eor	cheor	4	16	11	neither	1	0	0	0	0	0
+it	3	f31v.8	5	1	5	0	ychek eeor	ycheke eor	cheor	4	16	11	neither	1	0	0	0	0	0
+it	5	f31v.10	3	1	3	0	al kar	alk ar	oeeeos	3	0	15	neither	1	0	0	0	1	0
+it	3	f31v.10	3	1	3	0	al kar	alk ar	oeeeos	3	0	15	neither	1	0	0	0	1	0
+it	5	f32r.16	1	-1	1	0	otchol chey	otcho lchey	soty	2	3	4	neither	1	0	0	0	1	1
+it	3	f32r.16	1	-1	1	0	otchol chey	otcho lchey	soty	2	3	4	neither	1	0	0	0	1	1
+it	5	f32v.6	2	-1	2	0	chol shal	cho lshal	dchcthy	3	16	4	neither	1	0	0	0	1	0
+it	3	f32v.6	2	-1	2	0	chol shal	cho lshal	dchcthy	3	16	4	neither	1	0	0	0	1	0
+it	5	f33r.4	6	1	6	0	okaiin dar	okaiind ar	cheedy	3	8	5	neither	1	0	0	0	1	0
+it	3	f33r.4	6	1	6	0	okaiin dar	okaiind ar	cheedy	3	8	5	neither	1	0	0	0	1	0
+it	5	f33r.4	8	1	8	0	cheedy chkeey	cheedych keey	far	2	2	15	neither	1	0	0	0	1	0
+it	3	f33r.4	8	1	8	0	cheedy chkeey	cheedych keey	far	2	2	15	neither	1	0	0	0	1	0
+it	3	f33r.4	8	1	7	0	dar cheedy chkeey	dar cheedych keey	far	2	6	2	neither	1	0	0	0	1	0
+it	5	f34r.3	7	-1	7	0	qotol okedy	qoto lokedy	dody	2	10	1	neither	1	0	0	0	1	1
+it	3	f34r.3	7	-1	7	0	qotol okedy	qoto lokedy	dody	2	10	1	neither	1	0	0	0	1	1
+it	5	f34r.12	8	1	8	0	chdal ked	chdalk ed	qokar ar daiin	3	4	0	neither	3	2	0	0	1	1
+it	3	f34r.12	8	1	8	0	chdal ked	chdalk ed	qokar ar daiin	3	4	0	neither	3	2	0	0	1	1
+it	5	f34r.13	7	1	7	0	qokchdy chor	qokchdych or	ar aiiin	4	10	12	neither	2	1	0	0	1	1
+it	3	f34r.13	7	1	7	0	qokchdy chor	qokchdych or	ar aiiin	4	10	12	neither	2	1	0	0	1	1
+it	5	f34v.5	8	1	8	0	qokar chekaly	qokarch ekaly	cholky	2	14	9	open	1	1	-1	-1	0	0
+it	3	f34v.5	8	1	8	0	qokar chekaly	qokarch ekaly	cholky	2	14	9	open	1	1	-1	-1	0	0
+it	5	f38v.1	4	-1	4	0	oteol okeey	oteo lokeey	s	2	13	4	neither	1	0	0	0	0	0
+it	3	f38v.1	4	-1	4	0	oteol okeey	oteo lokeey	s	2	13	4	neither	1	0	0	0	0	0
+it	5	f38v.1	6	1	6	0	s chor	sch or	d	4	12	14	neither	1	0	0	0	1	0
+it	5	f38v.2	6	1	6	0	s chol	sch ol	ldy okeaiin okom	4	16	1	neither	3	2	0	0	0	0
+it	5	f38v.2	7	-1	7	0	chol ldy	cho lldy	okeaiin okom	2	1	4	neither	2	1	0	0	0	0
+it	3	f38v.2	7	-1	7	0	chol ldy	cho lldy	okeaiin okom	2	1	4	neither	2	1	0	0	0	0
+it	5	f38v.2	7	-1	6	0	s chol ldy	s cho lldy	okeaiin okom	2	1	4	neither	2	1	0	0	0	0
+it	5	f39r.3	7	-1	7	0	eeedy dar	eeed ydar	or cheey dy	2	11	2	neither	3	2	0	0	0	0
+it	3	f39r.3	7	-1	7	0	eeedy dar	eeed ydar	or cheey dy	2	11	2	neither	3	2	0	0	0	0
+it	5	f39r.7	1	1	1	0	dchdar chedy	dchdarch edy	cholal qokedar chdy	2	11	0	neither	3	2	0	0	1	0
+it	3	f39r.7	1	1	1	0	dchdar chedy	dchdarch edy	cholal	2	11	0	recorded	1	0	1	0	1	0
+it	5	f39r.7	2	1	2	0	chedy cholal	chedych olal	qokedar chdy	3	4	6	neither	2	1	0	0	1	0
+it	3	f39r.7	2	1	2	0	chedy cholal	chedych olal	qokedar chdy	3	4	6	neither	2	1	0	0	1	0
+it	5	f39r.7	2	1	1	0	dchdar chedy cholal	dchdar chedych olal	qokedar chdy	3	12	14	neither	2	1	0	0	1	0
+it	3	f39r.7	2	1	1	0	dchdar chedy cholal	dchdar chedych olal	qokedar chdy	3	12	14	neither	2	1	0	0	1	0
+it	5	f39r.13	5	1	5	0	chor kar	chork ar	sheolkedy	3	9	11	neither	1	0	0	0	1	0
+it	3	f39r.13	5	1	5	0	chor kar	chork ar	sheolkedy	3	9	11	neither	1	0	0	0	1	0
+it	5	f39v.8	4	-1	4	0	olky dar	olk ydar	ald	2	6	13	neither	1	0	0	0	1	1
+it	3	f39v.8	4	-1	4	0	olky dar	olk ydar	ald	2	6	13	neither	1	0	0	0	1	1
+it	5	f39v.8	4	-1	3	0	olkaiin olky dar	olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+it	3	f39v.8	4	-1	3	0	olkaiin olky dar	olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+it	5	f39v.8	4	-1	2	0	aiin olkaiin olky dar	aiin olkaiin olk ydar	ald	2	0	7	neither	1	0	0	0	1	1
+it	5	f39v.8	4	-1	1	0	oekar aiin olkaiin olky dar	oekar aiin olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+it	3	f39v.8	4	-1	1	0	oekar aiin olkaiin olky dar	oekar aiin olkaiin olk ydar	ald	2	4	11	neither	1	0	0	0	1	1
+it	5	f39v.9	9	-1	9	0	okal shdy	oka lshdy	kshy	2	8	14	neither	1	0	0	0	0	0
+it	3	f39v.9	9	-1	9	0	okal shdy	oka lshdy	kshy	2	8	14	neither	1	0	0	0	0	0
+it	5	f39v.9	9	-1	8	0	shody okal shdy	shody oka lshdy	kshy	2	8	14	neither	1	0	0	0	0	0
+it	5	f39v.12	3	-1	3	0	otal chd	ota lchd	okar am	3	12	14	neither	2	1	0	0	1	1
+it	3	f39v.12	3	-1	3	0	otal chd	ota lchd	okar am	3	12	14	neither	2	1	0	0	1	1
+it	5	f40r.1	5	-1	5	1	okal shdy	oka lshdy	olkedy	2	8	14	neither	1	0	0	0	1	0
+it	3	f40r.1	5	-1	5	1	okal shdy	oka lshdy	olkedy	2	8	14	neither	1	0	0	0	1	0
+it	5	f40r.1	5	-1	4	1	qoky okal shdy	qoky oka lshdy	olkedy	2	6	12	neither	1	0	0	0	1	0
+it	3	f40r.1	5	-1	4	1	qoky okal shdy	qoky oka lshdy	olkedy	2	6	12	neither	1	0	0	0	1	0
+it	5	f40r.2	3	-1	3	1	okedy dar	oked ydar	ykchey kaiin	2	14	5	neither	2	1	0	0	1	0
+it	3	f40r.2	3	-1	3	1	okedy dar	oked ydar	ykchey kaiin	2	14	5	neither	2	1	0	0	1	0
+it	5	f40r.2	3	-1	2	1	okar okedy dar	okar oked ydar	ykchey kaiin	2	1	9	neither	2	1	0	0	1	0
+it	3	f40r.2	3	-1	2	1	okar okedy dar	okar oked ydar	ykchey kaiin	2	1	9	neither	2	1	0	0	1	0
+it	5	f40r.3	2	-1	2	1	qokal chdy	qoka lchdy	chckhd	2	0	2	neither	1	0	0	0	1	0
+it	3	f40r.3	2	-1	2	1	qokal chdy	qoka lchdy	chckhd	2	0	2	neither	1	0	0	0	1	0
+it	5	f40r.5	7	-1	6	1	chedy qokchd ar	chedy qokch dar	ar or dam	3	12	2	open	3	3	-1	-1	0	0
+it	3	f40r.5	7	-1	6	1	chedy qokchd ar	chedy qokch dar	ar or dam	3	12	2	open	3	3	-1	-1	0	0
+it	5	f40r.5	7	-1	5	1	ol chedy qokchd ar	ol chedy qokch dar	ar or dam	3	16	6	open	3	3	-1	-1	0	0
+it	3	f40r.5	7	-1	5	1	ol chedy qokchd ar	ol chedy qokch dar	ar or dam	3	16	6	open	3	3	-1	-1	0	0
+it	5	f40r.5	7	-1	4	1	okol ol chedy qokchd ar	okol ol chedy qokch dar	ar or dam	3	7	14	open	3	3	-1	-1	0	0
+it	3	f40r.5	7	-1	4	1	okol ol chedy qokchd ar	okol ol chedy qokch dar	ar or dam	3	7	14	open	3	3	-1	-1	0	0
+it	5	f40r.5	7	-1	3	1	okar okol ol chedy qokchd ar	okar okol ol chedy qokch dar	ar or dam	3	16	6	open	3	3	-1	-1	0	0
+it	3	f40r.5	7	-1	3	1	okar okol ol chedy qokchd ar	okar okol ol chedy qokch dar	ar or dam	3	16	6	open	3	3	-1	-1	0	0
+it	3	f40r.5	7	-1	2	1	qokar okar okol ol chedy qokchd ar	qokar okar okol ol chedy qokch dar	ar or dam	3	10	0	recorded	3	2	1	0	0	0
+it	5	f40r.5	7	-1	1	1	lokar qokar okar okol ol chedy qokchd ar	lokar qokar okar okol ol chedy qokch dar	ar or dam	3	10	0	recorded	3	2	1	0	0	0
+it	5	f41r.7	5	1	5	0	ykedy chkedy	ykedych kedy	qokedy chedy qokedy	2	1	14	open	3	3	-1	-1	0	0
+it	5	f41r.7	5	1	4	0	qokeody ykedy chkedy	qokeody ykedych kedy	qokedy chedy qokedy	2	16	12	open	3	3	-1	-1	0	0
+it	3	f41r.7	5	1	4	0	qokeody ykedy chkedy	qokeody ykedych kedy	qokedy chedy qokedy	2	16	12	shifted	3	2	0	1	0	0
+it	5	f42r.11	2	1	2	0	cho chody	choch ody	daiin	4	4	14	neither	1	0	0	0	1	0
+it	3	f42r.11	2	1	2	0	cho chody	choch ody	daiin	4	4	14	neither	1	0	0	0	1	0
+it	5	f42r.20	2	-1	2	0	chol shoky	cho lshoky	okol sho	2	16	4	neither	2	1	0	0	1	0
+it	3	f42r.20	2	-1	2	0	chol shoky	cho lshoky	okol sho	2	16	4	neither	2	1	0	0	1	0
+it	5	f42v.3	4	1	4	0	oky chol	okych ol	chol	4	10	12	neither	1	0	0	0	1	1
+it	3	f42v.3	4	1	4	0	oky chol	okych ol	chol	4	10	12	neither	1	0	0	0	1	1
+it	5	f42v.15	1	1	1	0	chokey chol	chokeych ol	okey	4	0	2	open	1	1	-1	-1	1	1
+it	3	f42v.15	1	1	1	0	chokey chol	chokeych ol	okey	4	0	2	open	1	1	-1	-1	1	1
+it	5	f43r.2	8	-1	8	0	okaldy daral	okald ydaral	otchdy	4	3	1	neither	1	0	0	0	1	0
+it	3	f43r.2	8	-1	8	0	okaldy daral	okald ydaral	otchdy	4	3	1	neither	1	0	0	0	1	0
+it	5	f43v.2	4	-1	4	0	chedy dar	ched ydar	chesckhy	2	3	11	neither	1	0	0	0	0	0
+it	3	f43v.2	4	-1	4	0	chedy dar	ched ydar	chesckhy	2	3	11	neither	1	0	0	0	0	0
+it	5	f43v.12	3	-1	3	0	kedy dar	ked ydar	chey	2	0	8	neither	1	0	0	0	1	0
+it	5	f43v.16	1	1	1	0	ol eees	ole ees	aiin	1	1	5	neither	1	0	0	0	1	1
+it	3	f43v.16	1	1	1	0	ol eees	ole ees	aiin	1	1	5	neither	1	0	0	0	1	1
+it	5	f44r.5	3	1	3	0	qoteey chor	qoteeych or	cheeky	4	10	12	neither	1	0	0	0	0	0
+it	3	f44r.5	3	1	3	0	qoteey chor	qoteeych or	cheeky	4	10	12	neither	1	0	0	0	0	0
+it	5	f44r.10	6	1	6	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+it	3	f44r.10	6	1	6	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+it	5	f44v.11	3	-1	3	0	chol choky	cho lchoky	okaiin	2	3	4	neither	1	0	0	0	1	0
+it	3	f44v.11	3	-1	3	0	chol choky	cho lchoky	okaiin	2	3	4	neither	1	0	0	0	1	0
+it	5	f45v.5	3	1	3	0	okchar dar	okchard ar	oty shoto	3	10	5	neither	2	1	0	0	1	1
+it	3	f45v.5	3	1	3	0	okchar dar	okchard ar	oty shoto	3	10	5	neither	2	1	0	0	1	1
+it	5	f46r.3	11	-1	11	0	shee ykar	she eykar	daiin	3	2	13	neither	1	0	0	0	1	0
+it	3	f46r.3	11	-1	11	0	shee ykar	she eykar	daiin	3	2	13	neither	1	0	0	0	1	0
+it	5	f46r.3	11	-1	10	0	aiin shee ykar	aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+it	3	f46r.3	11	-1	10	0	aiin shee ykar	aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+it	5	f46r.3	11	-1	9	0	s aiin shee ykar	s aiin she eykar	daiin	3	15	9	neither	1	0	0	0	1	0
+it	5	f46r.4	1	1	1	0	tshedar chol	tshedarch ol	kaldy	4	6	3	neither	1	0	0	0	1	1
+it	3	f46r.4	1	1	1	0	tshedar chol	tshedarch ol	kaldy	4	6	3	neither	1	0	0	0	1	1
+it	5	f46r.4	5	1	5	0	qokaldy chekal	qokaldych ekal	chckhy	3	16	9	neither	1	0	0	0	1	1
+it	3	f46r.4	5	1	5	0	qokaldy chekal	qokaldych ekal	chckhy	3	16	9	neither	1	0	0	0	1	1
+it	5	f46r.9	10	-1	10	0	karal shky	kara lshky	yty	2	5	11	neither	1	0	0	0	1	0
+it	3	f46r.9	10	-1	10	0	karal shky	kara lshky	yty	2	5	11	neither	1	0	0	0	1	0
+it	5	f46r.13	3	1	3	0	okeey chol	okeeych ol	dar ols	4	13	15	neither	2	1	0	0	1	0
+it	3	f46r.13	3	1	3	0	okeey chol	okeeych ol	dar ols	4	13	15	neither	2	1	0	0	1	0
+it	5	f46r.13	4	-1	4	0	chol dar	cho ldar	ols	3	4	0	neither	1	0	0	0	1	0
+it	3	f46r.13	4	-1	4	0	chol dar	cho ldar	ols	3	4	0	neither	1	0	0	0	1	0
+it	5	f46r.13	4	-1	3	0	okeey chol dar	okeey cho ldar	ols	3	1	14	neither	1	0	0	0	1	0
+it	3	f46r.13	4	-1	3	0	okeey chol dar	okeey cho ldar	ols	3	1	14	neither	1	0	0	0	1	0
+it	5	f46r.13	4	1	4	0	chol dar	chold ar	ols	3	4	12	neither	1	0	0	0	1	0
+it	3	f46r.13	4	1	4	0	chol dar	chold ar	ols	3	4	12	neither	1	0	0	0	1	0
+it	5	f46r.13	4	1	3	0	okeey chol dar	okeey chold ar	ols	3	1	9	neither	1	0	0	0	1	0
+it	3	f46r.13	4	1	3	0	okeey chol dar	okeey chold ar	ols	3	1	9	neither	1	0	0	0	1	0
+it	5	f46r.14	5	-1	5	0	okal dam	oka ldam	chdam qokam	3	3	0	neither	2	1	0	0	1	0
+it	3	f46r.14	5	-1	5	0	okal dam	oka ldam	chdam qokam	3	3	0	neither	2	1	0	0	1	0
+it	5	f47r.10	2	1	2	0	otcho keey	otchok eey	tor	2	12	6	neither	1	0	0	0	1	1
+it	3	f47r.10	2	1	2	0	otcho keey	otchok eey	tor	2	12	6	neither	1	0	0	0	1	1
+it	5	f47v.10	6	1	6	0	dy chol	dych ol	chody dar	4	5	7	open	2	2	-1	-1	1	1
+it	3	f47v.10	6	1	6	0	dy chol	dych ol	chody dar	4	5	7	open	2	2	-1	-1	1	1
+it	5	f48r.5	8	-1	8	0	chol kar	cho lkar	aiin	3	13	8	neither	1	0	0	0	0	0
+it	3	f48r.5	8	-1	8	0	chol kar	cho lkar	aiin	3	13	8	neither	1	0	0	0	0	0
+it	5	f48r.5	8	1	8	0	chol kar	cholk ar	aiin	3	13	11	neither	1	0	0	0	0	0
+it	3	f48r.5	8	1	8	0	chol kar	cholk ar	aiin	3	13	11	neither	1	0	0	0	0	0
+it	5	f49v.26	1	-1	1	0	qokeol chokeeody	qokeo lchokeeody	otol	4	6	7	neither	1	0	0	0	1	0
+it	3	f49v.26	1	-1	1	0	qokeol chokeeody	qokeo lchokeeody	otol	4	6	7	neither	1	0	0	0	1	0
+it	5	f49v.36	4	1	4	0	s cho	sch o	chcthey	1	12	14	neither	1	0	0	0	1	1
+it	5	f49v.48	2	1	2	0	chey chor	cheych or	chokaly	4	16	1	neither	1	0	0	0	1	0
+it	3	f49v.48	2	1	2	0	chey chor	cheych or	chokaly	4	16	1	neither	1	0	0	0	1	0
+it	5	f49v.48	4	1	4	0	chokaly chor	chokalych or	dal	4	13	15	neither	1	0	0	0	1	0
+it	3	f49v.48	4	1	4	0	chokaly chor	chokalych or	dal	4	13	15	neither	1	0	0	0	1	0
+it	5	f50r.7	5	-1	5	0	otal she	ota lshe	kar ariin	3	2	8	neither	2	1	0	0	1	1
+it	3	f50r.7	5	-1	5	0	otal she	ota lshe	kar ariin	3	2	8	neither	2	1	0	0	1	1
+it	5	f50r.7	6	-1	5	0	otal she kar	otal sh ekar	ariin	2	7	10	neither	1	0	0	0	1	1
+it	3	f50r.7	6	-1	5	0	otal she kar	otal sh ekar	ariin	2	7	10	neither	1	0	0	0	1	1
+it	5	f51v.5	7	1	7	0	otaiin dar	otaiind ar	y	3	15	12	neither	1	0	0	0	1	0
+it	3	f51v.5	7	1	7	0	otaiin dar	otaiind ar	y	3	15	12	neither	1	0	0	0	1	0
+it	5	f51v.7	1	-1	1	0	qotol chodaiin	qoto lchodaiin	qokcheody	4	9	10	neither	1	0	0	0	1	1
+it	3	f51v.7	1	-1	1	0	qotol chodaiin	qoto lchodaiin	qokcheody	4	9	10	neither	1	0	0	0	1	1
+it	5	f51v.7	3	1	3	0	qokcheody cho	qokcheodych o	r	1	10	12	neither	1	0	0	0	1	1
+it	3	f51v.7	3	1	3	0	qokcheody cho	qokcheodych o	r	1	10	12	neither	1	0	0	0	1	1
+it	5	f52r.5	1	1	1	0	oky chor	okych or	okchal	4	6	8	neither	1	0	0	0	1	1
+it	3	f52r.5	1	1	1	0	oky chor	okych or	okchal	4	6	8	neither	1	0	0	0	1	1
+it	5	f52r.8	5	1	5	0	s cheey	sch eey	dchom	2	3	12	neither	1	0	0	0	1	0
+it	3	f52r.8	5	1	5	0	s cheey	sch eey	dchom	2	3	12	neither	1	0	0	0	1	0
+it	5	f52v.2	1	1	1	0	ytchey chol	ytcheych ol	cthodaiis	4	16	1	neither	1	0	0	0	0	0
+it	5	f54v.4	3	1	3	0	cheky chol	chekych ol	okaiin	4	2	4	neither	1	0	0	0	1	1
+it	3	f54v.4	3	1	3	0	cheky chol	chekych ol	okaiin	4	2	4	neither	1	0	0	0	1	1
+it	5	f54v.4	3	1	2	0	chor cheky chol	chor chekych ol	okaiin	4	14	16	neither	1	0	0	0	1	1
+it	3	f54v.4	3	1	2	0	chor cheky chol	chor chekych ol	okaiin	4	14	16	neither	1	0	0	0	1	1
+it	3	f54v.4	3	1	1	0	dar chor cheky chol	dar chor chekych ol	okaiin	4	1	3	neither	1	0	0	0	1	1
+it	5	f54v.4	6	1	6	0	chody chol	chodych ol	dy	4	3	5	neither	1	0	0	0	1	1
+it	3	f54v.4	6	1	6	0	chody chol	chodych ol	dy	4	3	5	neither	1	0	0	0	1	1
+it	5	f54v.4	6	1	5	0	okaiin chody chol	okaiin chodych ol	dy	4	6	8	neither	1	0	0	0	1	1
+it	3	f54v.4	6	1	5	0	okaiin chody chol	okaiin chodych ol	dy	4	6	8	neither	1	0	0	0	1	1
+it	5	f55r.3	2	-1	2	0	chol chky	cho lchky	okar chky chdy	2	3	4	neither	3	2	0	0	1	0
+it	3	f55r.3	2	-1	2	0	chol chky	cho lchky	okar chky chdy	2	3	4	neither	3	2	0	0	1	0
+it	5	f55v.3	6	1	6	0	chedy ear	chedye ar	aiin	4	8	5	neither	1	0	0	0	0	0
+it	3	f55v.3	6	1	6	0	chedy ear	chedye ar	aiin	4	8	5	neither	1	0	0	0	0	0
+it	5	f55v.3	9	-1	7	0	ear aiin ol kar	ear aiin o lkar	am	3	7	2	neither	1	0	0	0	0	0
+it	3	f55v.3	9	-1	7	0	ear aiin ol kar	ear aiin o lkar	am	3	7	2	neither	1	0	0	0	0	0
+it	5	f55v.3	9	1	9	0	ol kar	olk ar	am	3	1	16	neither	1	0	0	0	1	0
+it	3	f55v.3	9	1	9	0	ol kar	olk ar	am	3	1	16	neither	1	0	0	0	1	0
+it	5	f55v.3	9	1	7	0	ear aiin ol kar	ear aiin olk ar	am	3	7	5	neither	1	0	0	0	0	0
+it	3	f55v.3	9	1	7	0	ear aiin ol kar	ear aiin olk ar	am	3	7	5	neither	1	0	0	0	0	0
+it	5	f55v.9	3	-1	3	0	okal chey	oka lchey	or or aiin	2	12	14	neither	3	2	0	0	1	1
+it	3	f55v.9	3	-1	3	0	okal chey	oka lchey	or or aiin	2	12	14	neither	3	2	0	0	1	1
+it	5	f56r.1	3	1	3	0	oty esedy	otye sedy	chy	2	12	5	neither	1	0	0	0	0	0
+it	3	f56r.1	3	1	3	0	oty esedy	otye sedy	chy	2	12	5	neither	1	0	0	0	0	0
+it	5	f56r.3	2	-1	2	0	chokchol chey	chokcho lchey	keey	2	6	7	neither	1	0	0	0	1	1
+it	3	f56r.3	2	-1	2	0	chokchol chey	chokcho lchey	keey	2	6	7	neither	1	0	0	0	1	1
+it	5	f56v.3	1	1	1	0	ochey chol	ocheych ol	chol	4	5	7	neither	1	0	0	0	1	1
+it	3	f56v.3	1	1	1	0	ochey chol	ocheych ol	chol	4	5	7	neither	1	0	0	0	1	1
+it	5	f56v.11	2	-1	2	0	keeol chey	keeo lchey	kchol	2	12	13	neither	1	0	0	0	1	1
+it	3	f56v.11	2	-1	2	0	keeol chey	keeo lchey	kchol	2	12	13	neither	1	0	0	0	1	1
+it	5	f56v.14	4	-1	4	0	chol choky	cho lchoky	chotor	2	3	4	neither	1	0	0	0	1	1
+it	3	f56v.14	4	-1	4	0	chol choky	cho lchoky	chotor	2	3	4	neither	1	0	0	0	1	1
+it	3	f57r.4	6	1	6	0	okeeody chteody	okeeodych teody	cheody s	2	11	9	neither	2	1	0	0	1	0
+it	5	f58r.13	6	1	5	0	cheal cheody chal	cheal cheodych al	chaiin	4	5	6	neither	1	0	0	0	1	1
+it	3	f58r.13	6	1	5	0	cheal cheody chal	cheal cheodych al	chaiin	4	5	6	neither	1	0	0	0	1	1
+it	5	f58r.14	5	1	4	0	ytchaly dal chal	ytchaly dalch al	ykal	4	16	5	neither	1	0	0	0	0	0
+it	5	f58r.23	7	-1	7	0	otal choky	ota lchoky	sar	2	1	3	neither	1	0	0	0	1	1
+it	3	f58r.23	7	-1	7	0	otal choky	ota lchoky	sar	2	1	3	neither	1	0	0	0	1	1
+it	5	f58v.16	4	-1	4	0	qokal chaly	qoka lchaly	cheockhey	2	0	2	neither	1	0	0	0	1	0
+it	3	f58v.16	4	-1	4	0	qokal chaly	qoka lchaly	cheockhey	2	0	2	neither	1	0	0	0	1	0
+it	5	f58v.31	2	1	2	0	chor kar	chork ar	okal qokeey	3	9	11	shifted	2	1	0	1	1	0
+it	3	f58v.31	2	1	2	0	chor kar	chork ar	okal qokeey	3	9	11	shifted	2	1	0	1	1	0
+it	5	f58v.37	7	1	7	0	chokey cheeky	chokeych eeky	dalar	2	2	12	open	1	1	-1	-1	1	1
+it	3	f58v.37	7	1	7	0	chokey cheeky	chokeych eeky	dalar	2	2	12	open	1	1	-1	-1	1	1
+it	5	f66v.4	8	-1	8	0	kodal chekal	koda lchekal	dal	1	0	2	open	1	1	-1	-1	0	0
+it	3	f66v.4	8	-1	8	0	kodal chekal	koda lchekal	dal	1	0	2	shifted	1	0	0	1	0	0
+it	5	f66v.5	3	1	3	0	qokedy chokal	qokedych okal	dal	3	16	1	neither	1	0	0	0	1	1
+it	3	f66v.5	3	1	3	0	qokedy chokal	qokedych okal	dal	3	16	1	neither	1	0	0	0	1	1
+it	5	f66v.6	7	1	7	0	keody chepar	keodych epar	shsopam	3	5	15	neither	1	0	0	0	0	0
+it	5	f66v.10	8	-1	8	0	otal dakar	ota ldakar	okag	2	4	1	neither	1	0	0	0	0	0
+it	3	f66v.10	8	-1	8	0	otal dakar	ota ldakar	okag	2	4	1	neither	1	0	0	0	0	0
+it	5	f66v.12	4	1	3	0	cheky dal chekal	cheky dalch ekal	chckhy	3	4	2	neither	1	0	0	0	1	1
+it	3	f66v.12	4	1	3	0	cheky dal chekal	cheky dalch ekal	chckhy	3	4	2	neither	1	0	0	0	1	1
+it	5	f66v.12	4	1	2	0	okedy cheky dal chekal	okedy cheky dalch ekal	chckhy	3	1	16	neither	1	0	0	0	1	1
+it	5	f67r2.45	1	1	1	0	ycheody es	ycheodye s	odaiiin	1	10	3	neither	1	0	0	0	1	1
+it	5	f68r1.3	3	1	3	0	qocheey chokal	qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+it	3	f68r1.3	3	1	3	0	qocheey chokal	qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+it	5	f68r1.3	3	1	2	0	shey qocheey chokal	shey qocheeych okal	okeey	3	16	1	neither	1	0	0	0	1	0
+it	5	f68r2.3	4	-1	4	0	okol sheeor	oko lsheeor	chodchy	4	2	7	neither	1	0	0	0	1	1
+it	3	f68r2.3	4	-1	4	0	okol sheeor	oko lsheeor	chodchy	4	2	7	neither	1	0	0	0	1	1
+it	5	f68v3.2	5	-1	5	0	otchol chal	otcho lchal	sheey	3	3	4	neither	1	0	0	0	1	0
+it	3	f68v3.2	5	-1	5	0	otchol chal	otcho lchal	sheey	3	3	4	neither	1	0	0	0	1	0
+it	5	f70r2.13	1	-1	1	0	qotal chey	qota lchey	key	2	0	2	neither	1	0	0	0	0	0
+it	3	f70r2.13	1	-1	1	0	qotal chey	qota lchey	key	2	0	2	neither	1	0	0	0	0	0
+it	5	f75r.6	3	-1	3	0	olky dar	olk ydar	okey qokain	2	6	13	neither	2	1	0	0	1	0
+it	3	f75r.6	3	-1	3	0	olky dar	olk ydar	okey qokain	2	6	13	neither	2	1	0	0	1	0
+it	5	f75r.6	3	-1	2	0	keeor olky dar	keeor olk ydar	okey qokain	2	10	0	neither	2	1	0	0	0	0
+it	3	f75r.6	3	-1	2	0	keeor olky dar	keeor olk ydar	okey qokain	2	10	0	neither	2	1	0	0	0	0
+it	5	f75r.27	6	-1	6	0	okaldy dar	okald ydar	otar otedy	2	10	1	neither	2	1	0	0	0	0
+it	3	f75r.27	6	-1	6	0	okaldy dar	okald ydar	otar otedy	2	10	1	neither	2	1	0	0	0	0
+it	5	f75r.34	2	-1	2	0	okal dar	oka ldar	oty otar otar	3	13	10	neither	3	2	0	0	0	0
+it	3	f75r.34	2	-1	2	0	okal dar	oka ldar	oty otar otar	3	13	10	neither	3	2	0	0	0	0
+it	5	f75r.34	2	1	2	0	okal dar	okald ar	oty otar otar	3	13	4	neither	3	2	0	0	0	0
+it	3	f75r.34	2	1	2	0	okal dar	okald ar	oty otar otar	3	13	4	neither	3	2	0	0	0	0
+it	5	f75r.35	3	1	3	0	qokain dar	qokaind ar	dar	3	12	9	neither	1	0	0	0	1	0
+it	3	f75r.35	3	1	3	0	qokain dar	qokaind ar	dar	3	12	9	neither	1	0	0	0	1	0
+it	5	f75v.12	5	-1	4	0	chey ol chey	chey o lchey	keed	2	12	13	neither	1	0	0	0	1	0
+it	3	f75v.12	5	-1	4	0	chey ol chey	chey o lchey	keed	2	12	13	neither	1	0	0	0	1	0
+it	5	f75v.12	11	-1	11	0	qokol dar	qoko ldar	oly	3	1	14	neither	1	0	0	0	0	0
+it	3	f75v.12	11	-1	11	0	qokol dar	qoko ldar	oly	3	1	14	neither	1	0	0	0	0	0
+it	5	f75v.12	11	1	11	0	qokol dar	qokold ar	oly	3	1	9	neither	1	0	0	0	0	0
+it	3	f75v.12	11	1	11	0	qokol dar	qokold ar	oly	3	1	9	neither	1	0	0	0	0	0
+it	5	f75v.41	6	-1	5	0	qoin ol shey	qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+it	3	f75v.41	6	-1	5	0	qoin ol shey	qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+it	5	f75v.41	6	-1	4	0	shey qoin ol shey	shey qoin o lshey	ol shey qoky	2	11	16	neither	3	2	0	0	1	1
+it	5	f75v.41	6	-1	3	0	qokain shey qoin ol shey	qokain shey qoin o lshey	ol shey qoky	2	1	6	neither	3	2	0	0	1	1
+it	3	f75v.41	6	-1	3	0	qokain shey qoin ol shey	qokain shey qoin o lshey	ol shey qoky	2	1	6	neither	3	2	0	0	1	1
+it	5	f75v.41	8	-1	6	0	ol shey ol shey	ol shey o lshey	qoky	2	8	13	neither	1	0	0	0	1	1
+it	3	f75v.41	8	-1	6	0	ol shey ol shey	ol shey o lshey	qoky	2	8	13	neither	1	0	0	0	1	1
+it	5	f75v.41	8	-1	5	0	qoin ol shey ol shey	qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+it	3	f75v.41	8	-1	5	0	qoin ol shey ol shey	qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+it	5	f75v.41	8	-1	4	0	shey qoin ol shey ol shey	shey qoin ol shey o lshey	qoky	2	15	3	neither	1	0	0	0	1	1
+it	5	f75v.41	8	-1	3	0	qokain shey qoin ol shey ol shey	qokain shey qoin ol shey o lshey	qoky	2	5	10	neither	1	0	0	0	1	1
+it	3	f75v.41	8	-1	3	0	qokain shey qoin ol shey ol shey	qokain shey qoin ol shey o lshey	qoky	2	5	10	neither	1	0	0	0	1	1
+it	5	f75v.44	9	1	9	0	qol keey	qolk eey	qolchedy	2	6	3	neither	1	0	0	0	1	1
+it	3	f75v.44	9	1	9	0	qol keey	qolk eey	qolchedy	2	6	3	neither	1	0	0	0	1	1
+it	5	f75v.44	9	1	8	0	chedy qol keey	chedy qolk eey	qolchedy	2	9	6	neither	1	0	0	0	1	1
+it	3	f75v.44	9	1	8	0	chedy qol keey	chedy qolk eey	qolchedy	2	9	6	neither	1	0	0	0	1	1
+it	5	f75v.44	9	1	7	0	qol chedy qol keey	qol chedy qolk eey	qolchedy	2	15	12	neither	1	0	0	0	1	1
+it	3	f75v.44	9	1	7	0	qol chedy qol keey	qol chedy qolk eey	qolchedy	2	15	12	neither	1	0	0	0	1	1
+it	5	f75v.44	9	1	5	0	ol chedy qol chedy qol keey	ol chedy qol chedy qolk eey	qolchedy	2	5	2	neither	1	0	0	0	1	1
+it	3	f75v.44	9	1	5	0	ol chedy qol chedy qol keey	ol chedy qol chedy qolk eey	qolchedy	2	5	2	neither	1	0	0	0	1	1
+it	5	f75v.44	9	1	4	0	qokain ol chedy qol chedy qol keey	qokain ol chedy qol chedy qolk eey	qolchedy	2	12	9	neither	1	0	0	0	1	1
+it	3	f75v.44	9	1	4	0	qokain ol chedy qol chedy qol keey	qokain ol chedy qol chedy qolk eey	qolchedy	2	12	9	neither	1	0	0	0	1	1
+it	5	f75v.47	3	1	3	0	qokain dar	qokaind ar	ol shedy	3	12	9	neither	2	1	0	0	1	0
+it	3	f75v.47	3	1	3	0	qokain dar	qokaind ar	ol shedy	3	12	9	neither	2	1	0	0	1	0
+it	5	f76r.9	12	-1	12	0	chedy dar	ched ydar	daly	2	3	11	neither	1	0	0	0	1	0
+it	3	f76r.9	12	-1	12	0	chedy dar	ched ydar	daly	2	3	11	neither	1	0	0	0	1	0
+it	5	f76r.11	5	-1	4	0	chedy ol chdy	chedy o lchdy	raiiin	2	11	12	neither	1	0	0	0	1	1
+it	3	f76r.11	5	-1	4	0	chedy ol chdy	chedy o lchdy	raiiin	2	11	12	neither	1	0	0	0	1	1
+it	5	f76r.11	5	-1	3	0	oteedy chedy ol chdy	oteedy chedy o lchdy	raiiin	2	10	11	neither	1	0	0	0	1	1
+it	3	f76r.11	5	-1	3	0	oteedy chedy ol chdy	oteedy chedy o lchdy	raiiin	2	10	11	neither	1	0	0	0	1	1
+it	5	f76r.15	5	-1	4	0	okees al ar	okees a lar	aiin	3	9	10	neither	1	0	0	0	1	0
+it	3	f76r.15	5	-1	4	0	okees al ar	okees a lar	aiin	3	9	10	neither	1	0	0	0	1	0
+it	5	f76r.29	6	1	6	0	qokain dar	qokaind ar	shey	3	12	9	neither	1	0	0	0	1	0
+it	3	f76r.29	6	1	6	0	qokain dar	qokaind ar	shey	3	12	9	neither	1	0	0	0	1	0
+it	5	f76r.36	6	-1	6	0	chol chdy	cho lchdy	talor	2	3	4	neither	1	0	0	0	1	0
+it	3	f76r.36	6	-1	6	0	chol chdy	cho lchdy	talor	2	3	4	neither	1	0	0	0	1	0
+it	5	f76r.41	8	-1	8	0	qokal shey	qoka lshey	qoky	2	13	2	neither	1	0	0	0	1	1
+it	3	f76r.41	8	-1	8	0	qokal shey	qoka lshey	qoky	2	13	2	neither	1	0	0	0	1	1
+it	5	f76r.43	5	1	5	0	sheeoldy chol	sheeoldych ol	oly	4	16	1	neither	1	0	0	0	1	1
+it	5	f76r.43	5	1	4	0	qokar sheeoldy chol	qokar sheeoldych ol	oly	4	8	10	neither	1	0	0	0	1	1
+it	3	f76r.43	5	1	4	0	qokar sheeoldy chol	qokar sheeoldych ol	oly	4	8	10	neither	1	0	0	0	1	1
+it	5	f76v.6	8	1	8	0	otar cheedy	otarch eedy	lchedy	2	0	12	neither	1	0	0	0	1	1
+it	3	f76v.6	8	1	8	0	otar cheedy	otarch eedy	lchedy	2	0	12	neither	1	0	0	0	1	1
+it	5	f76v.18	5	1	5	0	qokedy chol	qokedych ol	chedchey	4	14	16	neither	1	0	0	0	1	1
+it	3	f76v.18	5	1	5	0	qokedy chol	qokedych ol	chedchey	4	14	16	neither	1	0	0	0	1	1
+it	5	f76v.20	7	1	7	0	qokeedy cheedy	qokeedych eedy	qokeedy	2	16	9	neither	1	0	0	0	0	0
+it	3	f76v.20	7	1	7	0	qokeedy cheedy	qokeedych eedy	qokeedy	2	16	9	neither	1	0	0	0	0	0
+it	5	f77r.9	4	-1	4	0	qokol chey	qoko lchey	qopchedy	2	0	1	neither	1	0	0	0	1	0
+it	3	f77r.9	4	-1	4	0	qokol chey	qoko lchey	qopchedy	2	0	1	neither	1	0	0	0	1	0
+it	5	f77r.10	7	-1	7	0	qokol chdy	qoko lchdy	qokain	2	0	1	neither	1	0	0	0	1	0
+it	3	f77r.10	7	-1	7	0	qokol chdy	qoko lchdy	qokain	2	0	1	neither	1	0	0	0	1	0
+it	5	f77r.25	4	-1	4	0	qokal shedar	qoka lshedar	dal chedy daror	2	1	7	open	3	3	-1	-1	1	0
+it	3	f77r.25	4	-1	4	0	qokal shedar	qoka lshedar	dal chedy daror	2	1	7	open	3	3	-1	-1	1	0
+it	5	f77r.25	4	1	4	0	qokal shedar	qokalsh edar	dal chedy daror	2	1	11	open	3	3	-1	-1	1	0
+it	3	f77r.25	4	1	4	0	qokal shedar	qokalsh edar	dal chedy daror	2	1	11	open	3	3	-1	-1	1	0
+it	5	f77v.6	4	-1	4	0	odal chal	oda lchal	dar	3	9	11	neither	1	0	0	0	1	1
+it	3	f77v.6	4	-1	4	0	odal chal	oda lchal	dar	3	9	11	neither	1	0	0	0	1	1
+it	5	f77v.6	5	1	5	0	chal dar	chald ar	qopshedy	3	4	12	neither	1	0	0	0	1	1
+it	3	f77v.6	5	1	5	0	chal dar	chald ar	qopshedy	3	4	12	neither	1	0	0	0	1	1
+it	5	f77v.13	4	-1	4	0	qokeedy dar	qokeed ydar	shedy	2	15	6	neither	1	0	0	0	1	1
+it	3	f77v.13	4	-1	4	0	qokeedy dar	qokeed ydar	shedy	2	15	6	neither	1	0	0	0	1	1
+it	5	f77v.23	1	-1	1	0	qokal chees	qoka lchees	ol shedy	1	16	1	neither	2	1	0	0	1	1
+it	3	f77v.23	1	-1	1	0	qokal chees	qoka lchees	ol shedy	1	16	1	neither	2	1	0	0	1	1
+it	5	f77v.33	5	-1	5	0	qokal dary	qoka ldary	qotal	2	5	2	neither	1	0	0	0	0	0
+it	3	f77v.33	5	-1	5	0	qokal dary	qoka ldary	qotal	2	5	2	neither	1	0	0	0	0	0
+it	5	f78r.18	3	1	3	0	qokain dar	qokaind ar	ar okain	3	12	9	neither	2	1	0	0	1	0
+it	3	f78r.18	3	1	3	0	qokain dar	qokaind ar	ar okain	3	12	9	neither	2	1	0	0	1	0
+it	5	f78v.8	5	-1	5	0	qokeedy dar	qokeed ydar	okedy	2	15	6	neither	1	0	0	0	1	1
+it	3	f78v.8	5	-1	5	0	qokeedy dar	qokeed ydar	okedy	2	15	6	neither	1	0	0	0	1	1
+it	5	f78v.17	9	1	9	0	ol kal	olk al	dy	3	14	16	neither	1	0	0	0	0	0
+it	3	f78v.17	9	1	9	0	ol kal	olk al	dy	3	14	16	neither	1	0	0	0	0	0
+it	5	f78v.22	1	-1	1	0	okal shey	oka lshey	ol shedy	2	8	14	neither	2	1	0	0	0	0
+it	3	f78v.22	1	-1	1	0	okal shey	oka lshey	ol shedy	2	8	14	neither	2	1	0	0	0	0
+it	5	f79r.4	1	-1	1	0	teey dar	tee ydar	qotar sheds	2	2	4	neither	2	1	0	0	1	1
+it	3	f79r.4	1	-1	1	0	teey dar	tee ydar	qotar sheds	2	2	4	neither	2	1	0	0	1	1
+it	5	f79r.10	4	-1	4	0	okol sheeol	oko lsheeol	qoteesy	4	6	11	neither	1	0	0	0	0	0
+it	3	f79r.10	4	-1	4	0	okol sheeol	oko lsheeol	qoteesy	4	6	11	neither	1	0	0	0	0	0
+it	5	f79r.15	1	-1	1	0	qokl shey	qok lshey	qokal	2	13	7	neither	1	0	0	0	1	0
+it	3	f79r.15	1	-1	1	0	qokl shey	qok lshey	qokal	2	13	7	neither	1	0	0	0	1	0
+it	5	f79r.19	2	1	2	0	cheey chol	cheeych ol	sain	4	2	4	neither	1	0	0	0	1	0
+it	3	f79r.19	2	1	2	0	cheey chol	cheeych ol	sain	4	2	4	neither	1	0	0	0	1	0
+it	5	f79r.27	3	1	3	0	kas cheey	kasch eey	olkaiin ol ory	2	8	0	neither	3	2	0	0	1	1
+it	3	f79r.27	3	1	3	0	kas cheey	kasch eey	olkaiin ol ory	2	8	0	neither	3	2	0	0	1	1
+it	5	f79v.7	3	1	3	0	qol kedy	qolk edy	qokeedy	2	6	3	neither	1	0	0	0	1	1
+it	3	f79v.7	3	1	3	0	qol kedy	qolk edy	qokeedy	2	6	3	neither	1	0	0	0	1	1
+it	5	f79v.7	3	1	2	0	qokeedy qol kedy	qokeedy qolk edy	qokeedy	2	4	1	neither	1	0	0	0	1	1
+it	3	f79v.7	3	1	2	0	qokeedy qol kedy	qokeedy qolk edy	qokeedy	2	4	1	neither	1	0	0	0	1	1
+it	5	f79v.17	4	-1	3	0	chol ol dar	chol o ldar	qokaiin cheekey	3	8	4	neither	2	1	0	0	1	1
+it	3	f79v.17	4	-1	3	0	chol ol dar	chol o ldar	qokaiin cheekey	3	8	4	neither	2	1	0	0	1	1
+it	5	f79v.17	4	1	3	0	chol ol dar	chol old ar	qokaiin cheekey	3	8	16	neither	2	1	0	0	1	1
+it	3	f79v.17	4	1	3	0	chol ol dar	chol old ar	qokaiin cheekey	3	8	16	neither	2	1	0	0	1	1
+it	5	f79v.19	7	-1	7	0	qokedy dar	qoked ydar	olkain	2	15	6	neither	1	0	0	0	1	1
+it	3	f79v.19	7	-1	7	0	qokedy dar	qoked ydar	olkain	2	15	6	neither	1	0	0	0	1	1
+it	5	f79v.19	7	-1	6	0	qokedy qokedy dar	qokedy qoked ydar	olkain	2	13	4	neither	1	0	0	0	1	1
+it	3	f79v.19	7	-1	6	0	qokedy qokedy dar	qokedy qoked ydar	olkain	2	13	4	neither	1	0	0	0	1	1
+it	5	f79v.19	7	-1	5	0	qokedy qokedy qokedy dar	qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+it	3	f79v.19	7	-1	5	0	qokedy qokedy qokedy dar	qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+it	5	f79v.19	7	-1	4	0	shey qokedy qokedy qokedy dar	shey qokedy qokedy qoked ydar	olkain	2	11	2	neither	1	0	0	0	1	1
+it	5	f80r.37	9	-1	8	1	qokaiin ol shey	qokaiin o lshey	qotor	2	11	16	neither	1	0	0	0	1	1
+it	3	f80r.37	9	-1	8	1	qokaiin ol shey	qokaiin o lshey	qotor	2	11	16	neither	1	0	0	0	1	1
+it	5	f80v.40	2	-1	1	1	qokain ol cheeor	qokain o lcheeor	olar chey	4	9	10	neither	2	1	0	0	1	1
+it	3	f80v.40	2	-1	1	1	qokain ol cheeor	qokain o lcheeor	olar chey	4	9	10	neither	2	1	0	0	1	1
+it	5	f80v.42	7	-1	7	1	qokol chdy	qoko lchdy	ldol	2	0	1	neither	1	0	0	0	1	0
+it	3	f80v.42	7	-1	7	1	qokol chdy	qoko lchdy	ldol	2	0	1	neither	1	0	0	0	1	0
+it	5	f81r.24	4	1	4	0	qotal dar	qotald ar	otedy	3	1	9	neither	1	0	0	0	0	0
+it	3	f81r.24	4	1	4	0	qotal dar	qotald ar	otedy	3	1	9	neither	1	0	0	0	0	0
+it	5	f81v.12	2	-1	1	0	qol ol chdy	qol o lchdy	shedy	2	14	15	neither	1	0	0	0	1	1
+it	3	f81v.12	2	-1	1	0	qol ol chdy	qol o lchdy	shedy	2	14	15	neither	1	0	0	0	1	1
+it	5	f81v.13	4	-1	4	0	ytedy dar	yted ydar	ykeda	2	0	8	neither	1	0	0	0	0	0
+it	5	f81v.13	4	-1	3	0	ytedy ytedy dar	ytedy yted ydar	ykeda	2	0	8	neither	1	0	0	0	0	0
+it	5	f81v.24	3	-1	3	0	qokal okeey	qoka lokeey	qol cheedy	2	10	2	neither	2	1	0	0	1	1
+it	3	f81v.24	3	-1	3	0	qokal okeey	qoka lokeey	qol cheedy	2	10	2	neither	2	1	0	0	1	1
+it	5	f82r.14	2	-1	2	0	qokol chey	qoko lchey	qokain	2	0	1	neither	1	0	0	0	0	0
+it	3	f82r.14	2	-1	2	0	qokol chey	qoko lchey	qokain	2	0	1	neither	1	0	0	0	0	0
+it	5	f82v.10	2	-1	2	0	qokal shoky	qoka lshoky	qokal	2	13	2	neither	1	0	0	0	1	0
+it	3	f82v.10	2	-1	2	0	qokal shoky	qoka lshoky	qokal	2	13	2	neither	1	0	0	0	1	0
+it	5	f82v.11	3	1	3	0	qokeey cheeky	qokeeych eeky	qokol	2	16	9	neither	1	0	0	0	0	0
+it	3	f82v.11	3	1	3	0	qokeey cheeky	qokeeych eeky	qokol	2	16	9	neither	1	0	0	0	0	0
+it	3	f82v.11	3	1	2	0	dar qokeey cheeky	dar qokeeych eeky	qokol	2	3	13	neither	1	0	0	0	0	0
+it	5	f82v.11	3	1	1	0	pcheol dar qokeey cheeky	pcheol dar qokeeych eeky	qokol	2	16	9	neither	1	0	0	0	0	0
+it	5	f82v.17	8	1	8	0	qotedy chtedy	qotedych tedy	rches	2	16	14	neither	1	0	0	0	1	0
+it	3	f82v.17	8	1	8	0	qotedy chtedy	qotedych tedy	rches	2	16	14	neither	1	0	0	0	1	0
+it	5	f82v.18	4	1	4	0	qokar okeey	qokaro keey	lkedy	2	6	9	neither	1	0	0	0	1	1
+it	3	f82v.18	4	1	4	0	qokar okeey	qokaro keey	lkedy	2	6	9	neither	1	0	0	0	1	1
+it	5	f82v.22	4	-1	4	0	qotal shey	qota lshey	qokain	2	13	2	neither	1	0	0	0	1	0
+it	3	f82v.22	4	-1	4	0	qotal shey	qota lshey	qokain	2	13	2	neither	1	0	0	0	1	0
+it	5	f83r.4	3	1	3	0	qokedy chkedy	qokedych kedy	daiin	2	16	12	neither	1	0	0	0	1	1
+it	3	f83r.4	3	1	3	0	qokedy chkedy	qokedych kedy	daiin	2	16	12	neither	1	0	0	0	1	1
+it	5	f83r.4	3	1	2	0	chedy qokedy chkedy	chedy qokedych kedy	daiin	2	2	15	neither	1	0	0	0	1	1
+it	3	f83r.4	3	1	2	0	chedy qokedy chkedy	chedy qokedych kedy	daiin	2	2	15	neither	1	0	0	0	1	1
+it	5	f83v.2	8	-1	8	0	qotal chey	qota lchey	dar	2	0	2	open	1	1	-1	-1	1	1
+it	3	f83v.2	8	-1	8	0	qotal chey	qota lchey	dar	2	0	2	open	1	1	-1	-1	1	1
+it	5	f83v.16	4	1	4	0	qokeey chal	qokeeych al	qokeey	4	14	15	neither	1	0	0	0	1	1
+it	3	f83v.16	4	1	4	0	qokeey chal	qokeeych al	qokeey	4	14	15	neither	1	0	0	0	1	1
+it	5	f83v.25	3	-1	2	0	shey otechd ar	shey otech dar	okol	3	10	0	shifted	1	0	0	1	1	1
+it	5	f84r.15	10	-1	10	0	qokedy dar	qoked ydar	olar dy	2	15	6	neither	2	1	0	0	0	0
+it	3	f84r.15	10	-1	10	0	qokedy dar	qoked ydar	olar dy	2	15	6	neither	2	1	0	0	0	0
+it	5	f84r.15	10	-1	9	0	chey qokedy dar	chey qoked ydar	olar dy	2	2	10	neither	2	1	0	0	0	0
+it	3	f84r.15	10	-1	9	0	chey qokedy dar	chey qoked ydar	olar dy	2	2	10	neither	2	1	0	0	0	0
+it	5	f84r.24	5	-1	5	0	okal shey	oka lshey	qokar chckhy	2	8	14	neither	2	1	0	0	1	1
+it	3	f84r.24	5	-1	5	0	okal shey	oka lshey	qokar chckhy	2	8	14	neither	2	1	0	0	1	1
+it	5	f84r.24	5	-1	4	0	qokedy okal shey	qokedy oka lshey	qokar chckhy	2	6	12	neither	2	1	0	0	1	1
+it	3	f84r.24	5	-1	4	0	qokedy okal shey	qokedy oka lshey	qokar chckhy	2	6	12	neither	2	1	0	0	1	1
+it	5	f84r.25	9	-1	8	0	qotedy ol okedy	qotedy o lokedy	otedy	2	16	7	neither	1	0	0	0	1	0
+it	3	f84r.25	9	-1	8	0	qotedy ol okedy	qotedy o lokedy	otedy	2	16	7	neither	1	0	0	0	1	0
+it	5	f84r.27	4	-1	4	0	olky dar	olk ydar	opalkaiin	2	6	13	neither	1	0	0	0	0	0
+it	3	f84r.27	4	-1	4	0	olky dar	olk ydar	opalkaiin	2	6	13	neither	1	0	0	0	0	0
+it	5	f84r.32	3	-1	3	0	tedy dar	ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+it	3	f84r.32	3	-1	3	0	tedy dar	ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+it	3	f84r.32	3	-1	2	0	ytedy tedy dar	ytedy ted ydar	olkedy	2	2	10	neither	1	0	0	0	1	1
+it	5	f84r.32	9	-1	9	0	tedy dar	ted ydar	or oly	2	2	10	neither	2	1	0	0	1	1
+it	3	f84r.32	9	-1	9	0	tedy dar	ted ydar	or oly	2	2	10	neither	2	1	0	0	1	1
+it	5	f84r.36	1	-1	1	0	shey dar	she ydar	shey	2	0	2	neither	1	0	0	0	1	1
+it	5	f84r.46	4	-1	4	0	aror okedy	aro rokedy	okedy	2	10	9	neither	1	0	0	0	0	0
+it	3	f84r.46	4	-1	4	0	aror okedy	aro rokedy	okedy	2	10	9	neither	1	0	0	0	0	0
+it	3	f84r.46	4	-1	3	0	ar aror okedy	ar aro rokedy	okedy	2	10	9	neither	1	0	0	0	0	0
+it	5	f84r.46	4	-1	2	0	qokedy ar aror okedy	qokedy ar aro rokedy	okedy	2	8	7	neither	1	0	0	0	0	0
+it	3	f84r.46	4	-1	2	0	qokedy ar aror okedy	qokedy ar aro rokedy	okedy	2	8	7	neither	1	0	0	0	0	0
+it	5	f84v.1	3	-1	3	0	chdy dar	chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+it	3	f84v.1	3	-1	3	0	chdy dar	chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+it	3	f84v.1	3	-1	2	0	dar chdy dar	dar chd ydar	oram	2	4	12	neither	1	0	0	0	1	1
+it	5	f84v.16	4	1	4	0	qol kedy	qolk edy	shey	2	6	3	neither	1	0	0	0	0	0
+it	3	f84v.16	4	1	4	0	qol kedy	qolk edy	shey	2	6	3	neither	1	0	0	0	0	0
+it	5	f84v.16	4	1	3	0	chedy qol kedy	chedy qolk edy	shey	2	9	6	neither	1	0	0	0	0	0
+it	3	f84v.16	4	1	3	0	chedy qol kedy	chedy qolk edy	shey	2	9	6	neither	1	0	0	0	0	0
+it	5	f84v.16	4	1	2	0	ol chedy qol kedy	ol chedy qolk edy	shey	2	13	10	neither	1	0	0	0	0	0
+it	3	f84v.16	4	1	2	0	ol chedy qol kedy	ol chedy qolk edy	shey	2	13	10	neither	1	0	0	0	0	0
+it	5	f84v.31	3	-1	3	0	otal chdy	ota lchdy	otal chckhor	2	1	3	neither	2	1	0	0	1	0
+it	3	f84v.31	3	-1	3	0	otal chdy	ota lchdy	otal chckhor	2	1	3	neither	2	1	0	0	1	0
+it	5	f85r1.6	4	1	4	0	qokeey chor	qokeeych or	ol shedy	4	10	12	neither	2	1	0	0	1	0
+it	3	f85r1.6	4	1	4	0	qokeey chor	qokeeych or	ol shedy	4	10	12	neither	2	1	0	0	1	0
+it	5	f85r1.14	8	1	8	0	otaiin dar	otaiind ar	al odaiiin	3	15	12	neither	2	1	0	0	1	0
+it	3	f85r1.14	8	1	8	0	otaiin dar	otaiind ar	al odaiiin	3	15	12	neither	2	1	0	0	1	0
+it	5	f85r1.15	9	1	9	0	ol keeo	olk eeo	dal olky	1	8	5	open	2	2	-1	-1	1	0
+it	3	f85r1.15	9	1	9	0	ol keeo	olk eeo	dal olky	1	8	5	open	2	2	-1	-1	1	0
+it	5	f85r1.27	7	1	7	0	ol karar	olk arar	odeeed	2	12	10	neither	1	0	0	0	0	0
+it	3	f85r1.27	7	1	7	0	ol karar	olk arar	odeeed	2	12	10	neither	1	0	0	0	0	0
+it	5	f85r1.32	2	-1	2	0	chol shdytody	cho lshdytody	qotchdy	4	5	10	neither	1	0	0	0	0	0
+it	3	f85r1.32	2	-1	2	0	chol shdytody	cho lshdytody	qotchdy	4	5	10	neither	1	0	0	0	0	0
+it	5	f85r1.32	5	-1	5	0	otchol chees	otcho lchees	ar eeodaiin	1	2	3	neither	2	1	0	0	0	0
+it	3	f85r1.32	5	-1	5	0	otchol chees	otcho lchees	ar eeodaiin	1	2	3	neither	2	1	0	0	0	0
+it	5	f85r2.18	3	-1	3	0	qokal chdy	qoka lchdy	sary	2	0	2	neither	1	0	0	0	1	1
+it	3	f85r2.18	3	-1	3	0	qokal chdy	qoka lchdy	sary	2	0	2	recorded	1	0	1	0	1	1
+it	5	f86v6.2	1	1	1	0	ochody chol	ochodych ol	chey qotchdy kchdy	4	5	7	neither	3	2	0	0	1	0
+it	3	f86v6.2	1	1	1	0	ochody chol	ochodych ol	chey qotchdy kchdy	4	5	7	neither	3	2	0	0	1	0
+it	5	f86v6.2	2	-1	2	0	chol chey	cho lchey	qotchdy kchdy	2	3	4	neither	2	1	0	0	1	0
+it	3	f86v6.2	2	-1	2	0	chol chey	cho lchey	qotchdy kchdy	2	3	4	neither	2	1	0	0	1	0
+it	5	f86v6.2	2	-1	1	0	ochody chol chey	ochody cho lchey	qotchdy kchdy	2	9	10	neither	2	1	0	0	1	0
+it	3	f86v6.2	2	-1	1	0	ochody chol chey	ochody cho lchey	qotchdy kchdy	2	9	10	neither	2	1	0	0	1	0
+it	5	f86v6.3	3	1	3	0	chdal chedy	chdalch edy	chor ar arody	2	13	12	neither	3	2	0	0	1	1
+it	3	f86v6.3	3	1	3	0	chdal chedy	chdalch edy	chor ar arody	2	13	12	neither	3	2	0	0	1	1
+it	5	f86v6.3	4	1	4	0	chedy chor	chedych or	ar arody	4	15	0	neither	2	1	0	0	1	1
+it	3	f86v6.3	4	1	4	0	chedy chor	chedych or	ar arody	4	15	0	neither	2	1	0	0	1	1
+it	5	f86v6.3	4	1	3	0	chdal chedy chor	chdal chedych or	ar arody	4	8	10	neither	2	1	0	0	1	1
+it	3	f86v6.3	4	1	3	0	chdal chedy chor	chdal chedych or	ar arody	4	8	10	neither	2	1	0	0	1	1
+it	5	f86v6.3	8	1	8	0	qokchdy chdal	qokchdych dal	okar chdy	1	8	12	neither	2	1	0	0	1	1
+it	3	f86v6.3	8	1	8	0	qokchdy chdal	qokchdych dal	okar chdy	1	8	12	neither	2	1	0	0	1	1
+it	5	f86v6.14	9	1	8	0	lkey okar dar	lkey okard ar	ol ain	3	1	13	neither	2	1	0	0	1	0
+it	3	f86v6.14	9	1	8	0	lkey okar dar	lkey okard ar	ol ain	3	1	13	neither	2	1	0	0	1	0
+it	5	f86v6.17	3	1	3	0	aiin dar	aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+it	3	f86v6.17	3	1	3	0	aiin dar	aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+it	5	f86v6.17	3	1	2	0	or aiin dar	or aiind ar	aiiin	3	1	15	neither	1	0	0	0	1	1
+it	5	f86v6.20	2	-1	2	0	otol podaiin	oto lpodaiin	ocphey	4	13	11	neither	1	0	0	0	1	0
+it	3	f86v6.20	2	-1	2	0	otol podaiin	oto lpodaiin	ocphey	4	13	11	neither	1	0	0	0	1	0
+it	5	f86v6.28	6	-1	6	0	qokchdy dar	qokchd ydar	shey	2	15	6	neither	1	0	0	0	1	0
+it	3	f86v6.28	6	-1	6	0	qokchdy dar	qokchd ydar	shey	2	15	6	neither	1	0	0	0	1	0
+it	5	f86v6.31	6	-1	6	0	okaral dar	okara ldar	olkchey	3	14	11	neither	1	0	0	0	0	0
+it	3	f86v6.31	6	-1	6	0	okaral dar	okara ldar	olkchey	3	14	11	neither	1	0	0	0	0	0
+it	5	f86v6.31	6	1	6	0	okaral dar	okarald ar	olkchey	3	14	5	neither	1	0	0	0	0	0
+it	3	f86v6.31	6	1	6	0	okaral dar	okarald ar	olkchey	3	14	5	neither	1	0	0	0	0	0
+it	5	f86v6.38	2	-1	2	0	otal kal	ota lkal	toror	3	7	3	neither	1	0	0	0	1	1
+it	3	f86v6.38	2	-1	2	0	otal kal	ota lkal	toror	3	7	3	neither	1	0	0	0	1	1
+it	5	f86v6.38	2	1	2	0	otal kal	otalk al	toror	3	7	9	neither	1	0	0	0	1	1
+it	3	f86v6.38	2	1	2	0	otal kal	otalk al	toror	3	7	9	neither	1	0	0	0	1	1
+it	5	f86v5.3	3	-1	3	0	qokar okeeey	qoka rokeeey	sheokaiin	2	6	1	neither	1	0	0	0	1	1
+it	3	f86v5.3	3	-1	3	0	qokar okeeey	qoka rokeeey	sheokaiin	2	6	1	neither	1	0	0	0	1	1
+it	5	f86v5.15	4	1	3	0	alody or eees	alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+it	3	f86v5.15	4	1	3	0	alody or eees	alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+it	3	f86v5.15	4	1	2	0	ar alody or eees	ar alody ore ees	aiin	1	2	10	neither	1	0	0	0	1	0
+it	5	f86v5.23	4	-1	4	0	okol chokar	oko lchokar	sheol	2	10	11	neither	1	0	0	0	1	0
+it	3	f86v5.23	4	-1	4	0	okol chokar	oko lchokar	sheol	2	10	11	neither	1	0	0	0	1	0
+it	5	f86v5.31	3	1	3	0	ytchdy chol	ytchdych ol	ytedy	4	16	1	neither	1	0	0	0	1	1
+it	5	f86v5.32	4	-1	4	0	qotal shdy	qota lshdy	or aiin	2	13	2	neither	2	1	0	0	1	1
+it	3	f86v5.32	4	-1	4	0	qotal shdy	qota lshdy	or aiin	2	13	2	neither	2	1	0	0	1	1
+it	5	f86v5.35	6	-1	6	0	otal shod	ota lshod	qokchy	3	6	12	neither	1	0	0	0	1	0
+it	3	f86v5.35	6	-1	6	0	otal shod	ota lshod	qokchy	3	6	12	neither	1	0	0	0	1	0
+it	5	f86v5.37	6	-1	5	0	ol cheody olkeeody	ol cheod yolkeeody	oreeem	4	2	7	neither	1	0	0	0	0	0
+it	3	f86v5.37	6	-1	5	0	ol cheody olkeeody	ol cheod yolkeeody	oreeem	4	2	7	neither	1	0	0	0	0	0
+it	5	f86v5.37	6	-1	4	0	otaiin ol cheody olkeeody	otaiin ol cheod yolkeeody	oreeem	4	12	0	neither	1	0	0	0	0	0
+it	3	f86v5.37	6	-1	4	0	otaiin ol cheody olkeeody	otaiin ol cheod yolkeeody	oreeem	4	12	0	neither	1	0	0	0	0	0
+it	5	f86v3.19	6	1	6	0	kchdy chol	kchdych ol	tchdy	4	16	1	neither	1	0	0	0	1	0
+it	5	f86v3.19	8	-1	8	0	tchdy dar	tchd ydar	aiin dy	2	2	10	neither	2	1	0	0	0	0
+it	3	f86v3.19	8	-1	8	0	tchdy dar	tchd ydar	aiin dy	2	2	10	neither	2	1	0	0	0	0
+it	5	f86v3.22	1	-1	1	0	ytchdy dar	ytchd ydar	shol	2	0	8	neither	1	0	0	0	0	0
+it	5	f86v3.30	2	1	2	0	yteey chdal	yteeych dal	or cheey daiin	1	10	14	neither	3	2	0	0	0	0
+it	5	f86v3.30	2	1	1	0	ytchey yteey chdal	ytchey yteeych dal	or cheey daiin	1	10	14	neither	3	2	0	0	0	0
+it	5	f87r.7	1	-1	1	0	yteeodal chokeeody	yteeoda lchokeeody	shy	4	8	10	neither	1	0	0	0	0	0
+it	3	f87r.7	1	-1	1	0	yteeodal chokeeody	yteeoda lchokeeody	shy	4	8	10	neither	1	0	0	0	0	0
+it	5	f87v.11	2	-1	1	0	kchor ol cheeol	kchor o lcheeol	qokodal	4	7	8	neither	1	0	0	0	0	0
+it	3	f87v.11	2	-1	1	0	kchor ol cheeol	kchor o lcheeol	qokodal	4	7	8	neither	1	0	0	0	0	0
+it	5	f88r.27	6	-1	5	0	chol cheey or	chol chee yor	aiin	4	2	3	neither	1	0	0	0	1	1
+it	3	f88r.27	6	-1	5	0	chol cheey or	chol chee yor	aiin	4	2	3	neither	1	0	0	0	1	1
+it	5	f88r.28	3	-1	3	0	chol chey	cho lchey	ckhey	2	3	4	neither	1	0	0	0	1	1
+it	3	f88r.28	3	-1	3	0	chol chey	cho lchey	ckhey	2	3	4	neither	1	0	0	0	1	1
+it	5	f88v.7	4	1	4	0	qokeo lchey	qokeol chey	chkeor	2	1	0	neither	1	0	0	0	1	1
+it	3	f88v.7	4	1	4	0	qokeo lchey	qokeol chey	chkeor	2	1	0	neither	1	0	0	0	1	1
+it	5	f88v.18	3	-1	3	0	otol cheeol	oto lcheeol	cheody qotody soteol	4	16	0	neither	3	2	0	0	1	1
+it	3	f88v.18	3	-1	3	0	otol cheeol	oto lcheeol	cheody qotody soteol	4	16	0	neither	3	2	0	0	1	1
+it	5	f89r1.10	2	1	2	0	s chol	sch ol	cheoky cheody qokar dal	4	16	1	neither	4	3	0	0	1	1
+it	5	f89r1.10	7	1	6	0	qokar dal chor	qokar dalch or	ckhhy	4	8	15	neither	1	0	0	0	1	1
+it	3	f89r1.10	7	1	6	0	qokar dal chor	qokar dalch or	ckhhy	4	8	15	neither	1	0	0	0	1	1
+it	5	f89r1.10	7	1	4	0	cheoky cheody qokar dal chor	cheoky cheody qokar dalch or	ckhhy	4	12	2	neither	1	0	0	0	1	1
+it	5	f89r2.14	14	-1	14	0	qokol okeey	qoko lokeey	dal cheeody ockhy	2	10	1	neither	3	2	0	0	0	0
+it	3	f89r2.14	14	-1	14	0	qokol okeey	qoko lokeey	dal cheeody ockhy	2	10	1	neither	3	2	0	0	0	0
+it	5	f89r2.14	16	1	15	0	okeey dal cheeody	okeey dalch eeody	ockhy	2	15	13	neither	1	0	0	0	0	0
+it	3	f89r2.14	16	1	15	0	okeey dal cheeody	okeey dalch eeody	ockhy	2	15	13	neither	1	0	0	0	0	0
+it	5	f89r2.14	16	1	14	0	qokol okeey dal cheeody	qokol okeey dalch eeody	ockhy	2	11	9	neither	1	0	0	0	0	0
+it	3	f89r2.14	16	1	14	0	qokol okeey dal cheeody	qokol okeey dalch eeody	ockhy	2	11	9	neither	1	0	0	0	0	0
+it	5	f89r2.22	9	-1	9	0	qokol chey	qoko lchey	oldy sheodal	2	0	1	neither	2	1	0	0	0	0
+it	3	f89r2.22	9	-1	9	0	qokol chey	qoko lchey	oldy sheodal	2	0	1	neither	2	1	0	0	0	0
+it	5	f89r2.23	12	1	12	0	ees cheey	eesch eey	ykeol	2	14	6	neither	1	0	0	0	0	0
+it	3	f89r2.23	12	1	12	0	ees cheey	eesch eey	ykeol	2	14	6	neither	1	0	0	0	0	0
+it	5	f89r2.24	4	-1	4	0	qokeol chey	qokeo lchey	eeeokor	2	0	1	neither	1	0	0	0	0	0
+it	3	f89r2.24	4	-1	4	0	qokeol chey	qokeo lchey	eeeokor	2	0	1	recorded	1	0	1	0	0	0
+it	5	f89r2.24	6	-1	6	0	eeeokor okeey	eeeoko rokeey	key	2	5	4	neither	1	0	0	0	0	0
+it	3	f89r2.24	6	-1	6	0	eeeokor okeey	eeeoko rokeey	key	2	5	4	neither	1	0	0	0	0	0
+it	3	f89r2.24	6	-1	4	0	qokeol chey eeeokor okeey	qokeol chey eeeoko rokeey	key	2	5	4	neither	1	0	0	0	0	0
+it	5	f89r2.25	9	1	9	0	qokeody chol	qokeodych ol	cheol	4	14	16	neither	1	0	0	0	1	0
+it	3	f89r2.25	9	1	9	0	qokeody chol	qokeodych ol	cheol	4	14	16	neither	1	0	0	0	1	0
+it	5	f89v1.10	9	1	7	0	chekal dal s chear	chekal dal sch ear	qotam	3	2	11	neither	1	0	0	0	0	0
+it	3	f89v1.10	9	1	7	0	chekal dal s chear	chekal dal sch ear	qotam	3	2	11	neither	1	0	0	0	0	0
+it	5	f89v1.10	9	1	6	0	daiin chekal dal s chear	daiin chekal dal sch ear	qotam	3	0	9	recorded	1	0	1	0	0	0
+it	3	f89v1.10	9	1	6	0	daiin chekal dal s chear	daiin chekal dal sch ear	qotam	3	0	9	recorded	1	0	1	0	0	0
+it	5	f89v1.14	3	-1	3	0	odal shoky	oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+it	3	f89v1.14	3	-1	3	0	odal shoky	oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+it	5	f89v1.14	3	-1	2	0	ykeey odal shoky	ykeey oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+it	5	f89v1.14	3	-1	1	0	ykeey ykeey odal shoky	ykeey ykeey oda lshoky	okol chody okoaiin	2	5	11	neither	3	2	0	0	1	0
+it	5	f89v1.18	5	-1	5	0	chol dam	cho ldam	qoeey	3	11	7	neither	1	0	0	0	1	0
+it	3	f89v1.18	5	-1	5	0	chol dam	cho ldam	qoeey	3	11	7	neither	1	0	0	0	1	0
+it	5	f90r2.2	7	1	7	0	s cheey	sch eey	chor ckhs	2	3	12	neither	2	1	0	0	0	0
+it	3	f90r2.2	7	1	7	0	s cheey	sch eey	chor ckhs	2	3	12	neither	2	1	0	0	0	0
+it	5	f90r2.2	8	1	8	0	cheey chor	cheeych or	ckhs	4	15	0	neither	1	0	0	0	0	0
+it	3	f90r2.2	8	1	8	0	cheey chor	cheeych or	ckhs	4	15	0	neither	1	0	0	0	0	0
+it	5	f90r2.2	8	1	7	0	s cheey chor	s cheeych or	ckhs	4	15	0	neither	1	0	0	0	0	0
+it	3	f90r2.2	8	1	7	0	s cheey chor	s cheeych or	ckhs	4	15	0	neither	1	0	0	0	0	0
+it	5	f90v1.1	7	-1	7	0	otol shey	oto lshey	cheor	2	14	2	neither	1	0	0	0	0	0
+it	3	f90v1.1	7	-1	7	0	otol shey	oto lshey	cheor	2	14	2	neither	1	0	0	0	0	0
+it	5	f93r.2	2	1	2	0	s chol	sch ol	chotom	4	16	1	neither	1	0	0	0	1	1
+it	5	f93r.6	3	1	3	0	s cho	sch o	s chol	1	12	14	neither	2	1	0	0	1	0
+it	5	f93r.6	5	1	5	0	s chol	sch ol	sheoees	4	16	1	neither	1	0	0	0	1	0
+it	5	f93v.4	5	1	5	0	qokchody chol	qokchodych ol	chol	4	14	16	neither	1	0	0	0	1	1
+it	3	f93v.4	5	1	5	0	qokchody chol	qokchodych ol	chol	4	14	16	neither	1	0	0	0	1	1
+it	5	f93v.8	1	1	1	0	dcho chody	dchoch ody	teol	4	9	2	neither	1	0	0	0	1	0
+it	5	f94r.3	3	-1	3	0	qokal shdy	qoka lshdy	qoky	2	13	2	neither	1	0	0	0	1	0
+it	3	f94r.3	3	-1	3	0	qokal shdy	qoka lshdy	qoky	2	13	2	neither	1	0	0	0	1	0
+it	5	f94r.3	7	-1	7	0	qokol chey	qoko lchey	qokair	2	0	1	neither	1	0	0	0	0	0
+it	3	f94r.3	7	-1	7	0	qokol chey	qoko lchey	qokair	2	0	1	neither	1	0	0	0	0	0
+it	5	f94r.4	9	-1	9	0	chol kar	cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+it	3	f94r.4	9	-1	9	0	chol kar	cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+it	5	f94r.4	9	-1	8	0	or chol kar	or cho lkar	am	3	13	8	neither	1	0	0	0	1	0
+it	5	f94r.4	9	1	9	0	chol kar	cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+it	3	f94r.4	9	1	9	0	chol kar	cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+it	5	f94r.4	9	1	8	0	or chol kar	or cholk ar	am	3	13	11	neither	1	0	0	0	1	0
+it	5	f94v.1	5	-1	5	0	okal dar	oka ldar	opchaikhy	3	13	10	neither	1	0	0	0	0	0
+it	3	f94v.1	5	-1	5	0	okal dar	oka ldar	opchaikhy	3	13	10	neither	1	0	0	0	0	0
+it	5	f94v.1	5	-1	4	0	qokchedy okal dar	qokchedy oka ldar	opchaikhy	3	11	8	neither	1	0	0	0	0	0
+it	3	f94v.1	5	-1	4	0	qokchedy okal dar	qokchedy oka ldar	opchaikhy	3	11	8	neither	1	0	0	0	0	0
+it	5	f94v.1	5	1	5	0	okal dar	okald ar	opchaikhy	3	13	4	neither	1	0	0	0	0	0
+it	3	f94v.1	5	1	5	0	okal dar	okald ar	opchaikhy	3	13	4	neither	1	0	0	0	0	0
+it	5	f94v.1	5	1	4	0	qokchedy okal dar	qokchedy okald ar	opchaikhy	3	11	2	neither	1	0	0	0	0	0
+it	3	f94v.1	5	1	4	0	qokchedy okal dar	qokchedy okald ar	opchaikhy	3	11	2	neither	1	0	0	0	0	0
+it	5	f95r2.5	2	-1	1	0	tshod qokal ody	tshod qoka lody	chcfhol	4	7	2	neither	1	0	0	0	1	1
+it	5	f95v1.10	2	1	2	0	sheyk chody	sheykch ody	kchedaiin	4	9	13	neither	1	0	0	0	0	0
+it	5	f96r.4	3	-1	3	0	chkchol chokchor	chkcho lchokchor	s	4	0	1	neither	1	0	0	0	1	1
+it	3	f96r.4	3	-1	3	0	chkchol chokchor	chkcho lchokchor	s	4	0	1	neither	1	0	0	0	1	1
+it	5	f96r.4	3	-1	2	0	chor chkchol chokchor	chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+it	3	f96r.4	3	-1	2	0	chor chkchol chokchor	chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+it	5	f96r.4	3	-1	1	0	or chor chkchol chokchor	or chor chkcho lchokchor	s	4	12	13	neither	1	0	0	0	1	1
+it	5	f96r.8	4	1	4	0	qokeeey chol	qokeeeych ol	daiin	4	14	16	neither	1	0	0	0	1	1
+it	3	f96r.8	4	1	4	0	qokeeey chol	qokeeeych ol	daiin	4	14	16	neither	1	0	0	0	1	1
+it	5	f99r.29	8	-1	8	0	okeol okeey	okeo lokeey	dald	2	6	14	neither	1	0	0	0	1	1
+it	3	f99r.29	8	-1	8	0	okeol okeey	okeo lokeey	dald	2	6	14	neither	1	0	0	0	1	1
+it	5	f99r.42	4	1	4	0	qokeeey chs	qokeeeych s	chey	1	15	12	neither	1	0	0	0	1	0
+it	3	f99r.42	4	1	4	0	qokeeey chs	qokeeeych s	chey	1	15	12	neither	1	0	0	0	1	0
+it	5	f99r.48	5	-1	5	0	chol cheodal	cho lcheodal	okeo	4	1	2	neither	1	0	0	0	1	0
+it	3	f99r.48	5	-1	5	0	chol cheodal	cho lcheodal	okeo	4	1	2	neither	1	0	0	0	1	0
+it	5	f99r.49	3	-1	3	0	keeor okeey	keeo rokeey	daiin	2	1	0	neither	1	0	0	0	0	0
+it	3	f99r.49	3	-1	3	0	keeor okeey	keeo rokeey	daiin	2	1	0	neither	1	0	0	0	0	0
+it	5	f99r.51	6	-1	6	0	okor okeey	oko rokeey	shcty	2	1	0	neither	1	0	0	0	0	0
+it	3	f99r.51	6	-1	6	0	okor okeey	oko rokeey	shcty	2	1	0	neither	1	0	0	0	0	0
+it	5	f99v.23	1	1	1	0	qokeey chol	qokeeych ol	okeoldy	4	14	16	neither	1	0	0	0	1	1
+it	3	f99v.23	1	1	1	0	qokeey chol	qokeeych ol	okeoldy	4	14	16	neither	1	0	0	0	1	1
+it	5	f99v.23	7	-1	7	0	okeol sheodol	okeo lsheodol	qokeechom	4	7	12	neither	1	0	0	0	1	1
+it	3	f99v.23	7	-1	7	0	okeol sheodol	okeo lsheodol	qokeechom	4	7	12	neither	1	0	0	0	1	1
+it	5	f99v.24	2	-1	2	0	chol shey	cho lshey	okol qokey	2	16	4	neither	2	1	0	0	0	0
+it	3	f99v.24	2	-1	2	0	chol shey	cho lshey	okol qokey	2	16	4	neither	2	1	0	0	0	0
+it	5	f100v.16	2	-1	2	0	chol chey	cho lchey	eeoseeos	2	3	4	neither	1	0	0	0	0	0
+it	3	f100v.16	2	-1	2	0	chol chey	cho lchey	eeoseeos	2	3	4	neither	1	0	0	0	0	0
+it	5	f101r.3	22	-1	21	0	tchey ol dar	tchey o ldar	am	3	11	7	neither	1	0	0	0	0	0
+it	3	f101r.3	22	-1	21	0	tchey ol dar	tchey o ldar	am	3	11	7	neither	1	0	0	0	0	0
+it	5	f101r.3	22	1	21	0	tchey ol dar	tchey old ar	am	3	11	2	neither	1	0	0	0	0	0
+it	3	f101r.3	22	1	21	0	tchey ol dar	tchey old ar	am	3	11	2	neither	1	0	0	0	0	0
+it	5	f101r.9	13	-1	13	0	okol shey	oko lshey	qodar soiin	2	8	13	neither	2	1	0	0	0	0
+it	3	f101r.9	13	-1	13	0	okol shey	oko lshey	qodar soiin	2	8	13	neither	2	1	0	0	0	0
+it	5	f102r2.4	5	-1	5	0	okol cheodor	oko lcheodor	sor	4	6	7	neither	1	0	0	0	1	0
+it	3	f102r2.4	5	-1	5	0	okol cheodor	oko lcheodor	sor	4	6	7	neither	1	0	0	0	1	0
+it	5	f102r2.18	1	-1	1	0	okol shey	oko lshey	qockhey	2	8	13	neither	1	0	0	0	0	0
+it	3	f102r2.18	1	-1	1	0	okol shey	oko lshey	qockhey	2	8	13	neither	1	0	0	0	0	0
+it	5	f102v2.22	10	-1	10	0	keor okeody	keo rokeody	okeor	2	15	14	neither	1	0	0	0	0	0
+it	3	f102v2.22	10	-1	10	0	keor okeody	keo rokeody	okeor	2	15	14	neither	1	0	0	0	0	0
+it	5	f102v1.8	2	-1	1	0	daisn ol chey	daisn o lchey	ckheol	2	6	7	neither	1	0	0	0	0	0
+it	3	f102v1.8	2	-1	1	0	daisn ol chey	daisn o lchey	ckheol	2	6	7	neither	1	0	0	0	0	0
+it	5	f103r.4	6	-1	6	0	chdarol loty	chdaro lloty	chedar aly	2	4	7	open	2	2	-1	-1	0	0
+it	3	f103r.4	6	-1	6	0	chdarol loty	chdaro lloty	chedar aly	2	4	7	open	2	2	-1	-1	0	0
+it	5	f103r.10	4	-1	4	0	okeol chal	okeo lchal	okam	3	13	14	neither	1	0	0	0	0	0
+it	3	f103r.10	4	-1	4	0	okeol chal	okeo lchal	okam	3	13	14	neither	1	0	0	0	0	0
+it	5	f103r.11	11	-1	11	0	qokeol key	qokeo lkey	daikhyky	2	6	1	neither	1	0	0	0	1	0
+it	3	f103r.11	11	-1	11	0	qokeol key	qokeo lkey	daikhyky	2	6	1	neither	1	0	0	0	1	0
+it	5	f103r.11	11	1	11	0	qokeol key	qokeolk ey	daikhyky	2	6	3	neither	1	0	0	0	1	0
+it	3	f103r.11	11	1	11	0	qokeol key	qokeolk ey	daikhyky	2	6	3	neither	1	0	0	0	1	0
+it	5	f103r.19	8	-1	8	0	oteol lkar	oteo llkar	okaral lkldy	2	16	2	neither	2	1	0	0	1	1
+it	3	f103r.19	8	-1	8	0	oteol lkar	oteo llkar	okaral lkldy	2	16	2	neither	2	1	0	0	1	1
+it	5	f103r.29	4	1	4	0	qokeey chal	qokeeych al	chedy	4	14	15	open	1	1	-1	-1	1	0
+it	3	f103r.29	4	1	4	0	qokeey chal	qokeeych al	chedy	4	14	15	open	1	1	-1	-1	1	0
+it	5	f103r.31	7	-1	7	0	qokal shdar	qoka lshdar	shchdy	2	11	0	neither	1	0	0	0	1	0
+it	3	f103r.31	7	-1	7	0	qokal shdar	qoka lshdar	shchdy	2	11	0	neither	1	0	0	0	1	0
+it	5	f103r.54	2	-1	2	0	qoteeey darchedy	qoteee ydarchedy	qokey	2	10	2	neither	1	0	0	0	1	0
+it	3	f103r.54	2	-1	2	0	qoteeey darchedy	qoteee ydarchedy	qokey	2	10	2	neither	1	0	0	0	1	0
+it	5	f103v.7	2	1	2	0	shey chol	sheych ol	chey oteey	4	16	1	neither	2	1	0	0	1	1
+it	5	f103v.7	2	1	1	0	daiin shey chol	daiin sheych ol	chey oteey	4	14	16	neither	2	1	0	0	1	1
+it	3	f103v.7	2	1	1	0	daiin shey chol	daiin sheych ol	chey oteey	4	14	16	neither	2	1	0	0	1	1
+it	5	f103v.7	3	-1	3	0	chol chey	cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+it	3	f103v.7	3	-1	3	0	chol chey	cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+it	5	f103v.7	3	-1	2	0	shey chol chey	shey cho lchey	oteey	2	3	4	neither	1	0	0	0	1	1
+it	5	f103v.7	3	-1	1	0	daiin shey chol chey	daiin shey cho lchey	oteey	2	1	2	neither	1	0	0	0	1	1
+it	3	f103v.7	3	-1	1	0	daiin shey chol chey	daiin shey cho lchey	oteey	2	1	2	neither	1	0	0	0	1	1
+it	5	f103v.19	4	1	4	0	chalkar cheeey	chalkarch eeey	lchealaiin	2	0	12	neither	1	0	0	0	0	0
+it	3	f103v.19	4	1	4	0	chalkar cheeey	chalkarch eeey	lchealaiin	2	0	12	neither	1	0	0	0	0	0
+it	5	f103v.28	5	-1	5	0	oteal shey	otea lshey	okain	2	16	5	neither	1	0	0	0	0	0
+it	3	f103v.28	5	-1	5	0	oteal shey	otea lshey	okain	2	16	5	neither	1	0	0	0	0	0
+it	5	f103v.37	4	-1	3	0	qokain ol shey	qokain o lshey	qokeshe	2	11	16	neither	1	0	0	0	1	0
+it	3	f103v.37	4	-1	3	0	qokain ol shey	qokain o lshey	qokeshe	2	11	16	neither	1	0	0	0	1	0
+it	5	f103v.38	3	-1	2	0	lchees ol chey	lchees o lchey	chey	2	16	0	neither	1	0	0	0	0	0
+it	3	f103v.38	3	-1	2	0	lchees ol chey	lchees o lchey	chey	2	16	0	neither	1	0	0	0	0	0
+it	5	f103v.38	5	1	5	0	chey chol	cheych ol	keechy	4	3	5	neither	1	0	0	0	1	0
+it	3	f103v.38	5	1	5	0	chey chol	cheych ol	keechy	4	3	5	neither	1	0	0	0	1	0
+it	5	f104r.9	3	-1	3	0	qokol cheeo	qoko lcheeo	dam	1	11	12	neither	1	0	0	0	1	1
+it	3	f104r.9	3	-1	3	0	qokol cheeo	qoko lcheeo	dam	1	11	12	neither	1	0	0	0	1	1
+it	5	f104r.23	12	-1	12	0	chol kar	cho lkar	alol	3	13	8	neither	1	0	0	0	1	0
+it	3	f104r.23	12	-1	12	0	chol kar	cho lkar	alol	3	13	8	neither	1	0	0	0	1	0
+it	5	f104r.23	12	1	12	0	chol kar	cholk ar	alol	3	13	11	neither	1	0	0	0	1	0
+it	3	f104r.23	12	1	12	0	chol kar	cholk ar	alol	3	13	11	neither	1	0	0	0	1	0
+it	5	f104r.35	4	-1	4	0	qodal chey	qoda lchey	chol cheol	2	0	2	neither	2	1	0	0	1	0
+it	3	f104r.35	4	-1	4	0	qodal chey	qoda lchey	chol	2	0	2	shifted	1	0	0	1	1	0
+it	5	f104r.35	5	1	5	0	chey chol	cheych ol	cheol	4	3	5	neither	1	0	0	0	1	0
+it	3	f104r.35	5	1	5	0	chey chol	cheych ol	cheol	4	3	5	neither	1	0	0	0	1	0
+it	5	f104r.35	5	1	4	0	qodal chey chol	qodal cheych ol	cheol	4	16	1	neither	1	0	0	0	1	0
+it	5	f104r.41	5	-1	5	0	qokl lkaiin	qok llkaiin	yteedy	4	7	16	neither	1	0	0	0	1	0
+it	3	f104r.41	5	-1	5	0	qokl lkaiin	qok llkaiin	yteedy	4	7	16	neither	1	0	0	0	1	0
+it	5	f104v.1	6	1	6	0	ol ear	ole ar	aiir	3	6	11	neither	1	0	0	0	1	1
+it	3	f104v.1	6	1	6	0	ol ear	ole ar	aiir	3	6	11	neither	1	0	0	0	1	1
+it	5	f104v.4	6	-1	6	0	chol chey	cho lchey	qol chedy qoeeey qokeedy	2	3	4	neither	4	3	0	0	1	1
+it	3	f104v.4	6	-1	6	0	chol chey	cho lchey	qol chedy qoeeey qokeedy	2	3	4	neither	4	3	0	0	1	1
+it	5	f104v.19	2	-1	2	0	chol chpcheor	cho lchpcheor	cholkshedy	4	14	15	neither	1	0	0	0	1	1
+it	3	f104v.19	2	-1	2	0	chol chpcheor	cho lchpcheor	cholkshedy	4	14	15	neither	1	0	0	0	1	1
+it	5	f104v.33	6	-1	5	0	qokaiin cheey or	qokaiin chee yor	ol ar odar chedain	4	10	11	neither	4	3	0	0	1	0
+it	5	f105r.4	4	1	4	0	okar eeeodaiin	okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+it	3	f105r.4	4	1	4	0	okar eeeodaiin	okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+it	3	f105r.4	4	1	3	0	odaiin okar eeeodaiin	odaiin okare eeodaiin	yteey	4	12	3	neither	1	0	0	0	1	1
+it	5	f105r.13	8	1	8	0	qoteody cheedy	qoteodych eedy	ot	2	16	9	open	1	1	-1	-1	1	0
+it	3	f105r.13	8	1	8	0	qoteody cheedy	qoteodych eedy	ot	2	16	9	open	1	1	-1	-1	1	0
+it	5	f105r.21	7	-1	7	0	otol shody	oto lshody	chedy okaiin	2	14	2	neither	2	1	0	0	1	1
+it	3	f105r.21	7	-1	7	0	otol shody	oto lshody	chedy okaiin	2	14	2	neither	2	1	0	0	1	1
+it	5	f105r.30	2	-1	2	0	aiildy dar	aiild ydar	oiin	2	4	12	neither	1	0	0	0	1	0
+it	3	f105r.30	2	-1	2	0	aiildy dar	aiild ydar	oiin	2	4	12	neither	1	0	0	0	1	0
+it	5	f105r.35	4	1	4	0	qokair dar	qokaird ar	kol	3	14	9	neither	1	0	0	0	0	0
+it	3	f105r.35	4	1	4	0	qokair dar	qokaird ar	kol	3	14	9	neither	1	0	0	0	0	0
+it	5	f105v.4	6	-1	5	0	olar ol keeol	olar o lkeeol	chedaiin	4	5	0	open	1	1	-1	-1	1	1
+it	3	f105v.4	6	-1	5	0	olar ol keeol	olar o lkeeol	chedaiin	4	5	0	open	1	1	-1	-1	1	1
+it	5	f105v.4	6	1	6	0	ol keeol	olk eeol	chedaiin	4	12	9	open	1	1	-1	-1	1	1
+it	3	f105v.4	6	1	6	0	ol keeol	olk eeol	chedaiin	4	12	9	open	1	1	-1	-1	1	1
+it	5	f105v.4	6	1	5	0	olar ol keeol	olar olk eeol	chedaiin	4	5	2	open	1	1	-1	-1	1	1
+it	3	f105v.4	6	1	5	0	olar ol keeol	olar olk eeol	chedaiin	4	5	2	open	1	1	-1	-1	1	1
+it	5	f105v.15	5	-1	5	0	otal dar	ota ldar	chdos	3	2	16	neither	1	0	0	0	0	0
+it	3	f105v.15	5	-1	5	0	otal dar	ota ldar	chdos	3	2	16	neither	1	0	0	0	0	0
+it	5	f105v.15	5	1	5	0	otal dar	otald ar	chdos	3	2	10	neither	1	0	0	0	0	0
+it	3	f105v.15	5	1	5	0	otal dar	otald ar	chdos	3	2	10	neither	1	0	0	0	0	0
+it	5	f105v.16	9	-1	9	0	okal chodaiin	oka lchodaiin	otaiin	4	4	6	neither	1	0	0	0	1	1
+it	3	f105v.16	9	-1	9	0	okal chodaiin	oka lchodaiin	otaiin	4	4	6	neither	1	0	0	0	1	1
+it	5	f105v.19	8	1	8	0	ail kchey	ailk chey	rokaix	2	12	15	neither	1	0	0	0	1	1
+it	3	f105v.19	8	1	8	0	ail kchey	ailk chey	rokaix	2	12	15	neither	1	0	0	0	1	1
+it	5	f105v.35	4	1	4	0	otcheedy chor	otcheedych or	aiin	4	13	15	neither	1	0	0	0	1	0
+it	3	f105v.35	4	1	4	0	otcheedy chor	otcheedych or	aiin	4	13	15	neither	1	0	0	0	1	0
+it	5	f106r.11	7	1	6	0	raiin chokar cholky	raiin chokarch olky	okeees	2	16	3	neither	1	0	0	0	1	1
+it	3	f106r.11	7	1	6	0	raiin chokar cholky	raiin chokarch olky	okeees	2	16	3	neither	1	0	0	0	1	1
+it	5	f106r.39	8	1	8	0	cheey okchar	cheeyo kchar	aiin	3	9	1	neither	1	0	0	0	1	1
+it	3	f106r.39	8	1	8	0	cheey okchar	cheeyo kchar	aiin	3	9	1	neither	1	0	0	0	1	1
+it	5	f106r.40	8	-1	8	0	qokal chey	qoka lchey	okaiin	2	0	2	neither	1	0	0	0	1	1
+it	3	f106r.40	8	-1	8	0	qokal chey	qoka lchey	okaiin	2	0	2	neither	1	0	0	0	1	1
+it	5	f106v.4	6	1	6	0	chdal chdam	chdalch dam	charam	3	16	9	neither	1	0	0	0	1	1
+it	3	f106v.4	6	1	6	0	chdal chdam	chdalch dam	charam	3	16	9	neither	1	0	0	0	1	1
+it	5	f106v.12	4	-1	4	0	otal chdy	ota lchdy	qokaiin	2	1	3	neither	1	0	0	0	0	0
+it	3	f106v.12	4	-1	4	0	otal chdy	ota lchdy	qokaiin	2	1	3	neither	1	0	0	0	0	0
+it	5	f106v.18	5	-1	5	0	qokshd ar	qoksh dar	shdar	3	9	3	neither	1	0	0	0	1	1
+it	3	f106v.18	5	-1	5	0	qokshd ar	qoksh dar	shdar	3	9	3	neither	1	0	0	0	1	1
+it	5	f106v.23	4	-1	4	0	okal chdy	oka lchdy	chol chedy qotaiin	2	12	14	neither	3	2	0	0	1	0
+it	3	f106v.23	4	-1	4	0	okal chdy	oka lchdy	chol chedy qotaiin	2	12	14	neither	3	2	0	0	1	0
+it	5	f106v.23	5	1	5	0	chdy chol	chdych ol	chedy qotaiin	4	3	5	neither	2	1	0	0	1	0
+it	3	f106v.23	5	1	5	0	chdy chol	chdych ol	chedy qotaiin	4	3	5	neither	2	1	0	0	1	0
+it	5	f106v.23	5	1	4	0	okal chdy chol	okal chdych ol	chedy qotaiin	4	11	13	neither	2	1	0	0	1	0
+it	3	f106v.23	5	1	4	0	okal chdy chol	okal chdych ol	chedy qotaiin	4	11	13	neither	2	1	0	0	1	0
+it	5	f106v.24	4	-1	4	0	qokol chdaiin	qoko lchdaiin	chdal	4	9	10	neither	1	0	0	0	1	0
+it	3	f106v.24	4	-1	4	0	qokol chdaiin	qoko lchdaiin	chdal	4	9	10	neither	1	0	0	0	1	0
+it	5	f106v.25	3	-1	3	0	chol shar	cho lshar	chol	3	3	8	neither	1	0	0	0	1	1
+it	3	f106v.25	3	-1	3	0	chol shar	cho lshar	chol	3	3	8	neither	1	0	0	0	1	1
+it	5	f106v.26	4	-1	4	0	okal chdy	oka lchdy	lchedy	2	12	14	neither	1	0	0	0	1	0
+it	3	f106v.26	4	-1	4	0	okal chdy	oka lchdy	lchedy	2	12	14	neither	1	0	0	0	1	0
+it	5	f106v.44	3	-1	3	0	okal chey	oka lchey	keey	2	12	14	neither	1	0	0	0	0	0
+it	3	f106v.44	3	-1	3	0	okal chey	oka lchey	keey	2	12	14	neither	1	0	0	0	0	0
+it	5	f106v.44	3	-1	2	0	chey okal chey	chey oka lchey	keey	2	16	1	neither	1	0	0	0	0	0
+it	3	f106v.44	3	-1	2	0	chey okal chey	chey oka lchey	keey	2	16	1	neither	1	0	0	0	0	0
+it	5	f107r.11	9	1	9	0	okaiin ekar	okaiine kar	okaiin	2	16	4	neither	1	0	0	0	0	0
+it	3	f107r.11	9	1	9	0	okaiin ekar	okaiine kar	okaiin	2	16	4	neither	1	0	0	0	0	0
+it	5	f107r.19	8	1	8	0	dy cheeody	dych eeody	okeeey cheodaiin aldy	2	7	0	neither	3	2	0	0	1	1
+it	3	f107r.19	8	1	8	0	dy cheeody	dych eeody	okeeey	2	7	0	recorded	1	0	1	0	1	1
+it	5	f107r.21	7	-1	7	0	qokeol lkaiin	qokeo llkaiin	okeeo lkaiin	4	7	10	neither	2	1	0	0	1	1
+it	3	f107r.21	7	-1	7	0	qokeol lkaiin	qokeo llkaiin	okeeo lkaiin	4	7	10	neither	2	1	0	0	1	1
+it	5	f107r.25	2	-1	2	0	chal kal	cha lkal	chedy qokaiin	3	9	5	neither	2	1	0	0	1	1
+it	3	f107r.25	2	-1	2	0	chal kal	cha lkal	chedy qokaiin	3	9	5	neither	2	1	0	0	1	1
+it	5	f107r.25	2	1	2	0	chal kal	chalk al	chedy qokaiin	3	9	11	neither	2	1	0	0	1	1
+it	3	f107r.25	2	1	2	0	chal kal	chalk al	chedy qokaiin	3	9	11	neither	2	1	0	0	1	1
+it	5	f107r.31	8	1	8	0	al kal	alk al	chdy	3	13	15	neither	1	0	0	0	1	0
+it	3	f107r.31	8	1	8	0	al kal	alk al	chdy	3	13	15	neither	1	0	0	0	1	0
+it	5	f107r.36	9	-1	9	0	qokl chey	qok lchey	lkaiin	2	0	7	neither	1	0	0	0	1	1
+it	3	f107r.36	9	-1	9	0	qokl chey	qok lchey	lkaiin	2	0	7	neither	1	0	0	0	1	1
+it	5	f107r.36	9	-1	8	0	qokchey qokl chey	qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+it	3	f107r.36	9	-1	8	0	qokchey qokl chey	qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+it	5	f107r.36	9	-1	6	0	al dal qokchey qokl chey	al dal qokchey qok lchey	lkaiin	2	15	5	neither	1	0	0	0	1	1
+it	5	f107r.48	5	1	5	0	ar kalkal	ark alkal	qotain	1	0	6	neither	1	0	0	0	1	0
+it	3	f107r.48	5	1	5	0	ar kalkal	ark alkal	qotain	1	0	6	neither	1	0	0	0	1	0
+it	5	f107r.49	6	-1	6	0	chtl lkaiin	cht llkaiin	okair	4	10	0	neither	1	0	0	0	1	0
+it	3	f107r.49	6	-1	6	0	chtl lkaiin	cht llkaiin	okair	4	10	0	neither	1	0	0	0	1	0
+it	5	f107v.15	2	-1	2	0	qokal okeey	qoka lokeey	lkaiin	2	10	2	neither	1	0	0	0	1	1
+it	3	f107v.15	2	-1	2	0	qokal okeey	qoka lokeey	lkaiin	2	10	2	neither	1	0	0	0	1	1
+it	5	f107v.30	6	-1	6	0	chol lkaiin	cho llkaiin	lkeeey	4	10	13	neither	1	0	0	0	1	1
+it	3	f107v.30	6	-1	6	0	chol lkaiin	cho llkaiin	lkeeey	4	10	13	neither	1	0	0	0	1	1
+it	5	f108r.2	1	1	1	0	qokeedy chokody	qokeedych okody	chockhed	2	16	1	neither	1	0	0	0	0	0
+it	3	f108r.2	1	1	1	0	qokeedy chokody	qokeedych okody	chockhed	2	16	1	neither	1	0	0	0	0	0
+it	5	f108r.3	4	-1	4	0	oteal lkedal	otea llkedal	okedy	1	10	14	neither	1	0	0	0	1	0
+it	3	f108r.3	4	-1	4	0	oteal lkedal	otea llkedal	okedy	1	10	14	neither	1	0	0	0	1	0
+it	5	f108r.8	4	1	4	0	al kedal	alk edal	chokchy	2	8	5	neither	1	0	0	0	1	1
+it	3	f108r.8	4	1	4	0	al kedal	alk edal	chokchy	2	8	5	neither	1	0	0	0	1	1
+it	5	f108r.8	8	1	7	0	qokar ch okeey	qokar cho keey	qaiin	2	6	8	neither	1	0	0	0	1	1
+it	3	f108r.8	8	1	7	0	qokar ch okeey	qokar cho keey	qaiin	2	6	8	neither	1	0	0	0	1	1
+it	5	f108r.19	6	1	6	0	okeedy chal	okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+it	3	f108r.19	6	1	6	0	okeedy chal	okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+it	5	f108r.19	6	1	5	0	kedy okeedy chal	kedy okeedych al	raiin	4	9	10	neither	1	0	0	0	1	1
+it	5	f108r.20	3	1	3	0	qokeedy chol	qokeedych ol	cheey dalkar okedy	4	14	16	neither	3	2	0	0	0	0
+it	3	f108r.20	3	1	3	0	qokeedy chol	qokeedych ol	cheey dalkar okedy	4	14	16	neither	3	2	0	0	0	0
+it	3	f108r.20	5	-1	3	0	qokeedy chol cheey dalkar	qokeedy chol chee ydalkar	okedy	3	12	11	neither	1	0	0	0	0	0
+it	5	f108r.27	5	1	5	0	qokeey chdal	qokeeych dal	okedy	1	8	12	neither	1	0	0	0	1	1
+it	3	f108r.27	5	1	5	0	qokeey chdal	qokeeych dal	okedy	1	8	12	neither	1	0	0	0	1	1
+it	5	f108r.27	5	1	4	0	okeey qokeey chdal	okeey qokeeych dal	okedy	1	5	9	neither	1	0	0	0	1	1
+it	3	f108r.27	5	1	4	0	okeey qokeey chdal	okeey qokeeych dal	okedy	1	5	9	neither	1	0	0	0	1	1
+it	5	f108r.33	5	-1	5	0	okeol chdy	okeo lchdy	okar okedy	2	13	14	shifted	2	1	0	1	1	1
+it	3	f108r.33	5	-1	5	0	okeol chdy	okeo lchdy	okar okedy	2	13	14	shifted	2	1	0	1	1	1
+it	5	f108r.36	6	-1	6	0	qotal chdy	qota lchdy	chedal	2	0	2	neither	1	0	0	0	1	1
+it	3	f108r.36	6	-1	6	0	qotal chdy	qota lchdy	chedal	2	0	2	neither	1	0	0	0	1	1
+it	5	f108r.38	1	1	1	0	dcheeody cheedy	dcheeodych eedy	qokeedy	2	7	0	neither	1	0	0	0	1	1
+it	3	f108r.38	1	1	1	0	dcheeody cheedy	dcheeodych eedy	qokeedy	2	7	0	neither	1	0	0	0	1	1
+it	5	f111r.7	6	-1	6	0	chol sheeol	cho lsheeol	qokeody	4	14	2	neither	1	0	0	0	1	1
+it	3	f111r.7	6	-1	6	0	chol sheeol	cho lsheeol	qokeody	4	14	2	neither	1	0	0	0	1	1
+it	5	f111r.20	10	1	10	0	okeey cho	okeeych o	ol lkaim	1	9	11	neither	2	1	0	0	0	0
+it	3	f111r.20	10	1	10	0	okeey cho	okeeych o	ol lkaim	1	9	11	neither	2	1	0	0	0	0
+it	5	f111r.22	9	-1	9	0	qokeor okeey	qokeo rokeey	keocthedy	2	6	5	neither	1	0	0	0	0	0
+it	3	f111r.22	9	-1	9	0	qokeor okeey	qokeo rokeey	keocthedy	2	6	5	neither	1	0	0	0	0	0
+it	5	f111r.30	3	1	3	0	qotchey chtar	qotcheych tar	ar chkeey	3	12	10	neither	2	1	0	0	1	1
+it	3	f111r.30	3	1	3	0	qotchey chtar	qotcheych tar	ar chkeey	3	12	10	neither	2	1	0	0	1	1
+it	5	f111r.33	9	-1	9	0	keeodal eees	keeoda leees	chody qokeedy	1	12	3	neither	2	1	0	0	1	0
+it	3	f111r.33	9	-1	9	0	keeodal eees	keeoda leees	chody qokeedy	1	12	3	neither	2	1	0	0	1	0
+it	5	f111r.33	9	1	9	0	keeodal eees	keeodale ees	chody qokeedy	1	12	16	neither	2	1	0	0	1	0
+it	3	f111r.33	9	1	9	0	keeodal eees	keeodale ees	chody qokeedy	1	12	16	neither	2	1	0	0	1	0
+it	5	f111r.33	10	1	10	0	eees chody	eeesch ody	qokeedy	4	6	11	neither	1	0	0	0	1	0
+it	3	f111r.33	10	1	10	0	eees chody	eeesch ody	qokeedy	4	6	11	neither	1	0	0	0	1	0
+it	5	f111r.33	10	1	9	0	keeodal eees chody	keeodal eeesch ody	qokeedy	4	4	9	neither	1	0	0	0	1	0
+it	3	f111r.33	10	1	9	0	keeodal eees chody	keeodal eeesch ody	qokeedy	4	4	9	neither	1	0	0	0	1	0
+it	5	f111r.37	3	-1	3	0	lcheeol keeol	lcheeo lkeeol	lkeeedy qokeey lkeedy	4	15	10	neither	3	2	0	0	0	0
+it	3	f111r.37	3	-1	3	0	lcheeol keeol	lcheeo lkeeol	lkeeedy qokeey	4	15	10	shifted	2	1	0	1	0	0
+it	5	f111r.37	3	1	3	0	lcheeol keeol	lcheeolk eeol	lkeeedy qokeey lkeedy	4	15	12	neither	3	2	0	0	0	0
+it	3	f111r.37	3	1	3	0	lcheeol keeol	lcheeolk eeol	lkeeedy qokeey	4	15	12	shifted	2	1	0	1	0	0
+it	5	f111r.37	4	-1	4	0	keeol lkeeedy	keeo llkeeedy	qokeey lkeedy	2	10	13	neither	2	1	0	0	0	0
+it	3	f111r.37	4	-1	4	0	keeol lkeeedy	keeo llkeeedy	qokeey lkeedy	2	10	13	neither	2	1	0	0	0	0
+it	5	f111r.37	4	-1	3	0	lcheeol keeol lkeeedy	lcheeol keeo llkeeedy	qokeey lkeedy	2	0	3	neither	2	1	0	0	0	0
+it	3	f111r.37	4	-1	3	0	lcheeol keeol lkeeedy	lcheeol keeo llkeeedy	qokeey	2	0	3	shifted	1	0	0	1	0	0
+it	5	f111r.49	6	-1	6	0	keeor okeey	keeo rokeey	lkeedy	2	1	0	neither	1	0	0	0	1	1
+it	3	f111r.49	6	-1	6	0	keeor okeey	keeo rokeey	lkeedy	2	1	0	neither	1	0	0	0	1	1
+it	5	f111v.6	7	-1	7	0	chol lkaiin	cho llkaiin	oteed	4	10	13	neither	1	0	0	0	0	0
+it	3	f111v.6	7	-1	7	0	chol lkaiin	cho llkaiin	oteed	4	10	13	neither	1	0	0	0	0	0
+it	5	f111v.20	2	-1	2	0	qokal shar	qoka lshar	qoteal	3	0	6	recorded	1	0	1	0	1	1
+it	3	f111v.20	2	-1	2	0	qokal shar	qoka lshar	qoteal	3	0	6	recorded	1	0	1	0	1	1
+it	5	f111v.20	2	1	2	0	qokal shar	qokalsh ar	qoteal	3	0	16	recorded	1	0	1	0	1	1
+it	3	f111v.20	2	1	2	0	qokal shar	qokalsh ar	qoteal	3	0	16	recorded	1	0	1	0	1	1
+it	5	f111v.22	10	-1	10	0	okal chey	oka lchey	lkeeey	2	12	14	neither	1	0	0	0	0	0
+it	3	f111v.22	10	-1	10	0	okal chey	oka lchey	lkeeey	2	12	14	neither	1	0	0	0	0	0
+it	5	f111v.27	9	-1	9	0	qokl chey	qok lchey	qokl cheor	2	0	7	neither	2	1	0	0	0	0
+it	3	f111v.27	9	-1	9	0	qokl chey	qok lchey	qokl	2	0	7	shifted	1	0	0	1	0	0
+it	5	f111v.31	10	-1	10	0	chal ldy	cha lldy	llm	2	1	5	neither	1	0	0	0	1	1
+it	3	f111v.31	10	-1	10	0	chal ldy	cha lldy	llm	2	1	5	neither	1	0	0	0	1	1
+it	5	f111v.42	1	1	1	0	cheeo lkeeo	cheeol keeo	chear qokeain	1	1	6	neither	2	1	0	0	0	0
+it	3	f111v.42	1	1	1	0	cheeo lkeeo	cheeol keeo	chear qokeain	1	1	6	neither	2	1	0	0	0	0
+it	5	f111v.42	2	1	2	0	lkeeo chear	lkeeoch ear	qokeain	3	10	7	neither	1	0	0	0	0	0
+it	3	f111v.42	2	1	2	0	lkeeo chear	lkeeoch ear	qokeain	3	10	7	neither	1	0	0	0	0	0
+it	5	f111v.42	2	1	1	0	cheeo lkeeo chear	cheeo lkeeoch ear	qokeain	3	8	5	neither	1	0	0	0	0	0
+it	3	f111v.42	2	1	1	0	cheeo lkeeo chear	cheeo lkeeoch ear	qokeain	3	8	5	neither	1	0	0	0	0	0
+it	5	f111v.43	4	-1	4	0	chokeal sheekar	chokea lsheekar	okaiin otain	3	15	4	neither	2	1	0	0	1	0
+it	3	f111v.43	4	-1	4	0	chokeal sheekar	chokea lsheekar	okaiin otain	3	15	4	neither	2	1	0	0	1	0
+it	5	f112r.9	5	1	5	0	o chedy	och edy	teedy	2	3	0	neither	1	0	0	0	0	0
+it	3	f112r.9	5	1	5	0	o chedy	och edy	teedy	2	3	0	neither	1	0	0	0	0	0
+it	5	f112r.9	5	1	3	0	okeey qokeey o chedy	okeey qokeey och edy	teedy	2	15	12	neither	1	0	0	0	0	0
+it	3	f112r.9	5	1	3	0	okeey qokeey o chedy	okeey qokeey och edy	teedy	2	15	12	neither	1	0	0	0	0	0
+it	5	f112r.9	5	1	2	0	ol okeey qokeey o chedy	ol okeey qokeey och edy	teedy	2	2	16	neither	1	0	0	0	0	0
+it	3	f112r.9	5	1	2	0	ol okeey qokeey o chedy	ol okeey qokeey och edy	teedy	2	2	16	neither	1	0	0	0	0	0
+it	5	f112r.18	2	1	2	0	al key	alk ey	chey	2	13	10	neither	1	0	0	0	1	1
+it	3	f112r.18	2	1	2	0	al key	alk ey	chey	2	13	10	neither	1	0	0	0	1	1
+it	5	f112r.25	6	1	6	0	kedy chor	kedych or	aiin	4	12	14	neither	1	0	0	0	1	1
+it	5	f112r.30	4	1	4	0	okeody chol	okeodych ol	ol chedy qokedy cheom	4	13	15	neither	4	3	0	0	1	1
+it	3	f112r.30	4	1	4	0	okeody chol	okeodych ol	ol chedy qokedy cheom	4	13	15	neither	4	3	0	0	1	1
+it	5	f112v.21	4	1	4	0	qoeedy chol	qoeedych ol	keedy	4	14	16	neither	1	0	0	0	1	1
+it	3	f112v.21	4	1	4	0	qoeedy chol	qoeedych ol	keedy	4	14	16	neither	1	0	0	0	1	1
+it	5	f112v.38	6	1	6	0	chedy chol	chedych ol	otaiin	4	2	4	neither	1	0	0	0	1	1
+it	3	f112v.38	6	1	6	0	chedy chol	chedych ol	otaiin	4	2	4	neither	1	0	0	0	1	1
+it	5	f113r.11	9	1	9	0	keody chor	keodych or	chor	4	12	14	neither	1	0	0	0	1	0
+it	5	f113r.11	11	1	11	0	chor kal	chork al	liiram	3	5	11	neither	1	0	0	0	0	0
+it	3	f113r.11	11	1	11	0	chor kal	chork al	liiram	3	5	11	neither	1	0	0	0	0	0
+it	5	f113r.17	9	1	9	0	chotar chokar	chotarch okar	char alom	3	7	11	neither	2	1	0	0	1	0
+it	3	f113r.17	9	1	9	0	chotar chokar	chotarch okar	char alom	3	7	11	neither	2	1	0	0	1	0
+it	5	f113r.40	9	-1	9	0	shee qotchey	she eqotchey	taram	2	4	0	neither	1	0	0	0	0	0
+it	3	f113r.40	9	-1	9	0	shee qotchey	she eqotchey	taram	2	4	0	neither	1	0	0	0	0	0
+it	5	f113r.46	5	1	4	0	chkal kar cheeody	chkal karch eeody	qokeeody	2	9	4	neither	1	0	0	0	1	0
+it	3	f113r.46	5	1	4	0	chkal kar cheeody	chkal karch eeody	qokeeody	2	9	4	neither	1	0	0	0	1	0
+it	5	f113r.46	5	1	3	0	lkaiin chkal kar cheeody	lkaiin chkal karch eeody	qokeeody	2	3	15	neither	1	0	0	0	1	0
+it	3	f113r.46	5	1	3	0	lkaiin chkal kar cheeody	lkaiin chkal karch eeody	qokeeody	2	3	15	neither	1	0	0	0	1	0
+it	5	f113v.11	11	1	11	0	oko lkedal	okol kedal	ram	2	8	13	neither	1	0	0	0	1	0
+it	3	f113v.11	11	1	11	0	oko lkedal	okol kedal	ram	2	8	13	neither	1	0	0	0	1	0
+it	5	f113v.11	11	1	9	0	qotar okar oko lkedal	qotar okar okol kedal	ram	2	11	16	neither	1	0	0	0	1	0
+it	3	f113v.11	11	1	9	0	qotar okar oko lkedal	qotar okar okol kedal	ram	2	11	16	neither	1	0	0	0	1	0
+it	5	f113v.11	11	1	8	0	otar qotar okar oko lkedal	otar qotar okar okol kedal	ram	2	10	15	neither	1	0	0	0	1	0
+it	3	f113v.11	11	1	8	0	otar qotar okar oko lkedal	otar qotar okar okol kedal	ram	2	10	15	neither	1	0	0	0	1	0
+it	5	f113v.20	3	1	3	0	chody otchar	chodyo tchar	or otary	3	16	4	neither	2	1	0	0	0	0
+it	3	f113v.20	3	1	3	0	chody otchar	chodyo tchar	or otary	3	16	4	neither	2	1	0	0	0	0
+it	5	f113v.23	2	1	2	0	al kar	alk ar	okain	3	0	15	neither	1	0	0	0	1	0
+it	3	f113v.23	2	1	2	0	al kar	alk ar	okain	3	0	15	neither	1	0	0	0	1	0
+it	5	f113v.25	9	1	9	0	ol keeor	olk eeor	opshedy	4	8	5	neither	1	0	0	0	1	1
+it	3	f113v.25	9	1	9	0	ol keeor	olk eeor	opshedy	4	8	5	neither	1	0	0	0	1	1
+it	5	f113v.47	2	-1	2	0	ksheeol lkaiin	ksheeo llkaiin	tair	4	9	12	neither	1	0	0	0	1	1
+it	3	f113v.47	2	-1	2	0	ksheeol lkaiin	ksheeo llkaiin	tair	4	9	12	neither	1	0	0	0	1	1
+it	5	f114v.2	4	-1	4	0	otol chedal	oto lchedal	otain	2	13	14	neither	1	0	0	0	1	1
+it	3	f114v.2	4	-1	4	0	otol chedal	oto lchedal	otain	2	13	14	neither	1	0	0	0	1	1
+it	5	f114v.16	2	-1	2	0	qool chey	qoo lchey	ol aiin	2	0	1	neither	2	1	0	0	1	1
+it	3	f114v.16	2	-1	2	0	qool chey	qoo lchey	ol aiin	2	0	1	neither	2	1	0	0	1	1
+it	5	f114v.16	10	1	10	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+it	3	f114v.16	10	1	10	0	choky chol	chokych ol	dam	4	3	5	open	1	1	-1	-1	1	1
+it	5	f114v.16	10	1	9	0	qokaiin choky chol	qokaiin chokych ol	dam	4	10	12	open	1	1	-1	-1	1	1
+it	3	f114v.16	10	1	9	0	qokaiin choky chol	qokaiin chokych ol	dam	4	10	12	open	1	1	-1	-1	1	1
+it	5	f115r.4	3	1	3	0	olkeechdy chor	olkeechdych or	chey kchor	4	1	3	neither	2	1	0	0	1	1
+it	3	f115r.4	3	1	3	0	olkeechdy chor	olkeechdych or	chey kchor	4	1	3	neither	2	1	0	0	1	1
+it	5	f115r.4	3	1	2	0	qokeedy olkeechdy chor	qokeedy olkeechdych or	chey kchor	4	16	1	neither	2	1	0	0	1	1
+it	3	f115r.4	3	1	2	0	qokeedy olkeechdy chor	qokeedy olkeechdych or	chey kchor	4	16	1	neither	2	1	0	0	1	1
+it	5	f115r.11	2	1	2	0	chedy chol	chedych ol	chedy qokaiin	4	2	4	neither	2	1	0	0	0	0
+it	3	f115r.11	2	1	2	0	chedy chol	chedych ol	chedy qokaiin	4	2	4	neither	2	1	0	0	0	0
+it	5	f115r.11	2	1	1	0	daiin chedy chol	daiin chedych ol	chedy qokaiin	4	0	2	neither	2	1	0	0	0	0
+it	3	f115r.11	2	1	1	0	daiin chedy chol	daiin chedych ol	chedy qokaiin	4	0	2	neither	2	1	0	0	0	0
+it	5	f115r.20	6	1	6	0	qoky chor	qokych or	al	4	10	12	neither	1	0	0	0	1	0
+it	3	f115r.20	6	1	6	0	qoky chor	qokych or	al	4	10	12	neither	1	0	0	0	1	0
+it	5	f115r.22	3	-1	3	0	tchdy dar	tchd ydar	chedy okchdar chdor	2	2	10	neither	3	2	0	0	0	0
+it	3	f115r.22	3	-1	3	0	tchdy dar	tchd ydar	chedy okchdar chdor	2	2	10	neither	3	2	0	0	0	0
+it	5	f115r.25	5	1	5	0	qokeeody choar	qokeeodych oar	cheey	3	12	14	open	1	1	-1	-1	1	1
+it	3	f115r.25	5	1	5	0	qokeeody choar	qokeeodych oar	cheey	3	12	14	open	1	1	-1	-1	1	1
+it	5	f115v.15	5	-1	4	0	qokain chl lr	qokain ch llr	chdain	3	6	12	neither	1	0	0	0	1	0
+it	3	f115v.15	5	-1	4	0	qokain chl lr	qokain ch llr	chdain	3	6	12	neither	1	0	0	0	1	0
+it	5	f115v.27	5	1	4	0	cheey qot cheody	cheey qotch eody	lor	2	2	12	neither	1	0	0	0	1	1
+it	3	f115v.27	5	1	4	0	cheey qot cheody	cheey qotch eody	lor	2	2	12	neither	1	0	0	0	1	1
+it	5	f115v.28	4	1	4	0	chedy chol	chedych ol	chedy chdy	4	2	4	neither	2	1	0	0	1	0
+it	3	f115v.28	4	1	4	0	chedy chol	chedych ol	chedy chdy	4	2	4	neither	2	1	0	0	1	0
+it	5	f115v.45	3	1	3	0	qokaiin dary	qokaiind ary	cholaiim	2	16	5	neither	1	0	0	0	1	0
+it	3	f115v.45	3	1	3	0	qokaiin dary	qokaiind ary	cholaiim	2	16	5	neither	1	0	0	0	1	0
+it	5	f116r.3	2	1	2	0	chl lshey	chll shey	cthy	2	1	16	neither	1	0	0	0	1	1
+it	3	f116r.3	2	1	2	0	chl lshey	chll shey	cthy	2	1	16	neither	1	0	0	0	1	1
+it	5	f116r.21	5	1	5	0	qol chl	qolch l	lrain	4	7	11	neither	1	0	0	0	0	0
+it	3	f116r.21	5	1	5	0	qol chl	qolch l	lrain	4	7	11	neither	1	0	0	0	0	0
+it	5	f116r.29	4	1	4	0	lshey chll	lsheych ll	lkain	4	8	13	neither	1	0	0	0	0	0
+it	3	f116r.29	4	1	4	0	lshey chll	lsheych ll	lkain	4	8	13	neither	1	0	0	0	0	0
+it	5	f116r.29	9	-1	8	0	aiin chl l	aiin ch ll	keedy	4	14	3	neither	1	0	0	0	1	0
+it	3	f116r.29	9	-1	8	0	aiin chl l	aiin ch ll	keedy	4	14	3	neither	1	0	0	0	1	0
+it	5	f116r.29	9	-1	7	0	chear aiin chl l	chear aiin ch ll	keedy	4	16	5	neither	1	0	0	0	1	0
+it	3	f116r.29	9	-1	7	0	chear aiin chl l	chear aiin ch ll	keedy	4	16	5	neither	1	0	0	0	1	0
