@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 22:47 · **Predicting the first pointer across all 17 inputs.** Three inputs give 81.7% on withheld ZL spellings. 611 of 999 rotated tables do at least as well. The same full input can give dary or lchal. [I596](data/results/2026-12-18_pointer_slots/README.md)
+
 - 22:19 · **Which pointer choices do other words force?** Five agreed first-gap conflicts have a continuous alternative. Removing both target families leaves five forms supporting the daiin prefix. [I595](data/results/2026-12-18_pointer_constraints/README.md)
 
 - 21:44 · **Using the opposite copy of 10 admits daiin and dy after every readable predecessor in the sample.** The conservative rule keeps all earlier span counts and adds 709 readable ZL spans, including the eight words of f54v.4. [I594](data/results/2026-12-18_pointer_bench_entry/README.md) · [Walkthrough](remotefox/astra/working_machines.md#use-the-opposite-copy-of-10)
