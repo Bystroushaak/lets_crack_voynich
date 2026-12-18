@@ -130,6 +130,13 @@ The reader allows both qokain and qokaiin at every one of the
 also accounts for almost all the apparent advantage on whole lines
 by preserving local triples and word edges.
 
+### What if the pointer stays put at a space?
+
+[Write eleven words of f40r.5 in 28 turns](working_machines.md#13-keep-your-finger-on-the-last-pointer-at-a-space).
+Two input slots tell the writer to go back to pointer 1.
+[I588](../../data/results/2026-12-18_pointer_handoff/README.md)
+checks all 8,980 rules and the alternative word orders.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

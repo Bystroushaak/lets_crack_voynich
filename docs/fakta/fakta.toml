@@ -6733,3 +6733,11 @@ sekce = "I"
 fakt = "[The I586 reader does not usefully recover a hidden i count between a and n. Both one and two fit all 527 masked qoka?n positions in ZL](../data/results/2026-12-18_pointer_count/README.md)."
 cisla = "5055 targets, 2836 decisions. The fitted demonstration gets 2022 right versus 2021 for always two at those sites. Even ZL alone gives 960 vs 963. The free-length model refitted on odd lines without targets gets 607 vs 1341 on 2003 even ZL calls."
 kontrola = "IT gives 2043 vs 2040 for the demonstration. All other targets stay hidden. Unrounded nearest-centre intervals support the I586 setting from 17.4375 to 17.6000 degrees on all lines. With target lines excluded the free-length optimum shifts to 17.2000–17.2250 degrees and still loses. Individual reviewed corrections add four sites."
+
+[[fakt]]
+kod = "I588"
+stav = "⚠"
+sekce = "I"
+fakt = "[Hold the last pointer across a space except before inputs 10 or 13, which select pointer 1. This writes all eleven words of f40r.5 in IT and canonical REVA in 28 inputs](../data/results/2026-12-18_pointer_handoff/README.md)."
+cisla = "The odd ZL winner is the only one of 8980 rules to admit the first ten words. Four of 48 distinct orders with matching initials also work uniquely. On even ZL, 435 unique triples vs 453.4 expected and 4/1900 full multiword lines. Canonical REVA adds f40r.5 for 5/1900."
+kontrola = "Fixed I586 table, free first pointer, no escapes. PR #16 matched neighbours. ZL ends in dag, IT in dam. The reader permits five possible final signs after da. Both sources require different starts after qokedy on f75v despite the same next two inputs. The example was selected for its length."
