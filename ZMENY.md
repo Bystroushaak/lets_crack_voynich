@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
-- 23:19 · **Eight words at the end of f107r.19.** Input 12 repeats across the uncertain gap after ylar. A half-turn after aiin joins the earlier six-word path. [Walkthrough](remotefox/astra/working_machines.md#eight-words-at-the-end-of-f107r19) · [I599 and controls](data/results/2026-12-18_pointer_distance/README.md)
+- 23:19 · **Eight words at the end of f107r.19.** Input 12 repeats across the uncertain gap after ylar. A half-turn after aiin joins the earlier six-word path. [Walkthrough](remotefox/astra/working_machines.md#eight-words-at-the-end-of-f107r-19) · [I599 and controls](data/results/2026-12-18_pointer_distance/README.md)
 
 - 22:58 · **What carries across a space?** The apparent return to pointer 4 depends on the preceding ending. Even unrestricted phase choice leaves 458 of 3,282 firm pairs unreachable. [I598](data/results/2026-12-18_pointer_prior/README.md)
 
