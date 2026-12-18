@@ -6813,3 +6813,11 @@ sekce = "I"
 fakt = "[Among firm agreed word pairs, the P4 to P4 excess at a fixed incoming first input falls from +31.88 to -0.31 after matching the preceding ending](../data/results/2026-12-18_pointer_prior/README.md)."
 cisla = "668 n endings on P4 slot 8, 161 followed by P4 vs 127.81 expected. Under I594 narrow, 458/3282 firm pairs impossible with arbitrary phase and optional continuation. 427 require an unavailable half-turn, 31 involve priority inputs."
 kontrola = "9999 conditional shuffles. Holding prior pointer and first input fixed, final sign still informative. Full incoming words leave only 38 informative firm sites. Adding a half-turn at zero loses 14 even ZL pairs. Last sign and contact can coincide."
+
+[[fakt]]
+kod = "I599"
+stav = "⚠"
+sekce = "I"
+fakt = "[A half-turn from P4 input 8 to P2 input 15 admits the eight-word suffix of f107r.19 with continuous motion after ylar, six active gaps and initial disc position 7](../data/results/2026-12-18_pointer_distance/README.md)."
+cisla = "Only 1/2176 phase and gap combinations works in the three-contact version. 508/40320 orders work with CAAAAAA, 6335 with free gaps. Three fitted contacts add 451 readable ZL spans and lose 33 outside four fitting folios."
+kontrola = "Selected example. ZL comma vs IT dot after ylar. No earlier phase supplied by the manuscript. Net firm pair gain 144 vs 143.18 after matching initials on the same side. At least 8714/9999 shuffled orders match or beat either selected distance on even ZL."
