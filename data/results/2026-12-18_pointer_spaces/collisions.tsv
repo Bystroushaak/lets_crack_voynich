@@ -1,0 +1,278 @@
+src	loc	pos	old	new	before	after	start	last	first_slots	second_slots
+zl	f4v.10	3	okeody chol chokeody	okeodych ol chokeody	6	7	4	2	2 8 16 15 10 14 13 2 8 16	2 8 16 13 10 14 13 2 8 16
+zl	f6v.1	7	s chear char	sch ear char	1	2	1	3	15 13 1 3 13 11 12	15 12 1 3 13 11 12
+zl	f8v.5	2	chol dar otchar	cho ldar otchar	3	2	2	4	15 10 14 7 12 15 15 11 10	15 10 7 7 12 15 15 11 10
+zl	f8v.5	2	chol dar otchar	chold ar otchar	3	4	2	4	15 10 14 7 12 15 15 11 10	15 10 14 10 3 15 15 11 10
+zl	f10v.7	3	ky chol cheky	kych ol cheky	2	3	3	2	9 16 15 10 14 13 1 9 16	9 16 13 10 14 13 1 9 16
+zl	f26v.2	6	y etedy qokedy	ye tedy qokedy	1	2	2	2	16 5 14 1 10 16 1 16 1 10 16	16 2 14 1 10 16 1 16 1 10 16
+zl	f28r.6	6	qokol o kam	qokol ok am	6	7	3	3	1 6 10 14 10 16 11 2	1 6 10 14 10 6 11 2
+zl	f30r.2	1	ychody chey chkeey	ychody cheych keey	8	9	2	2	16 13 5 12 4 16 15 16 1 4 16	16 13 5 12 4 16 13 16 1 4 16
+zl	f30r.12	4	daiin chkeaiin dar	daiin chkeaiind ar	12	13	3	3	10 12 9 8 13 6 4 12 9 8 7 12	10 12 9 8 13 6 4 12 9 8 10 3
+zl	f34r.13	7	qokchdy chor ar	qokchdych or ar	6	7	2	3	1 16 12 10 16 15 10 10 11 12	1 16 12 10 16 13 10 10 11 12
+zl	f34v.5	9	qokar chekaly chalky	qokarch ekaly chalky	5	6	3	2	1 14 15 2 6 16 16 15 11 14 9 16	1 14 13 2 6 16 16 15 11 14 9 16
+zl	f34v.5	9	qokar chekaly chalky	qokar chekalych alky	11	12	3	2	1 14 15 2 6 16 16 15 11 14 9 16	1 14 15 2 6 16 16 13 11 14 9 16
+zl	f38r.3	4	qo kchol chokokor	q okchol chokokor	2	1	3	4	1 9 15 10 14 12 5 6 10 10	1 5 15 10 14 12 5 6 10 10
+zl	f38r.3	4	qo kchol chokokor	qok chol chokokor	2	3	3	4	1 9 15 10 14 12 5 6 10 10	1 6 15 10 14 12 5 6 10 10
+zl	f38r.3	4	qo kchol chokokor	qo kcho lchokokor	6	5	3	4	1 9 15 10 14 12 5 6 10 10	1 9 15 10 7 12 5 6 10 10
+zl	f38v.2	7	chol ldy okeaiin	cho lldy okeaiin	3	2	2	4	15 10 14 14 10 16 10 6 4 12 9 8	15 10 7 14 10 16 10 6 4 12 9 8
+zl	f40r.1	5	qoky okal shdy	qoky oka lshdy	8	7	3	2	1 16 6 11 14 16 10 16	1 16 6 11 7 16 10 16
+zl	f40r.2	1	qokar okar okedy	qoka rokar okedy	5	4	3	2	1 14 6 11 10 2 10 16	1 10 7 11 10 2 10 16
+zl	f40r.2	1	qokar okar okedy	qokar oka rokedy	9	8	3	2	1 14 6 11 10 2 10 16	1 14 6 11 3 1 10 16
+zl	f40r.2	2	okar okedy dar	oka rokedy dar	4	3	2	2	6 11 10 2 10 16 4	6 11 3 1 10 16 4
+zl	f40r.2	2	okar okedy dar	okar oked ydar	9	8	2	2	6 11 10 2 10 16 4	6 11 10 2 10 17 14
+zl	f40r.2	3	okedy dar ykchey	oked ydar ykchey	5	4	4	2	2 10 16 4 16 16 12 4 16	2 10 17 14 16 16 12 4 16
+zl	f40r.5	6	chedy qokchd ar	chedy qokch dar	9	8	1	3	13 1 10 16 1 16 12 10 3	13 1 10 16 1 16 12 7 12
+zl	f42r.20	2	chol shoky okol	cho lshoky okol	3	2	2	4	15 10 14 16 5 16 6 10 14	15 10 7 16 5 16 6 10 14
+zl	f42v.15	1	chokey chol okey	chokeych ol okey	5	6	2	2	15 10 6 4 16 15 10 14 10 6 4 16	15 10 6 4 16 13 10 14 10 6 4 16
+zl	f44r.10	6	choky chol dam	chokych ol dam	4	5	4	3	12 5 16 15 10 14 7 2	12 5 16 13 10 14 7 2
+zl	f44r.10	6	choky chol dam	choky cho ldam	7	6	4	3	12 5 16 15 10 14 7 2	12 5 16 15 10 7 7 2
+zl	f46r.3	10	aiin shee ykar	aiin she eykar	7	6	2	3	12 9 8 16 4 5 16 16 11 12	12 9 8 16 4 4 16 16 11 12
+zl	f46r.13	4	okeey chol dar	okeeych ol dar	5	6	4	3	2 4 16 15 10 14 7 12	2 4 16 13 10 14 7 12
+zl	f46r.13	4	okeey chol dar	okeey cho ldar	8	7	4	3	2 4 16 15 10 14 7 12	2 4 16 15 10 7 7 12
+zl	f46r.13	4	okeey chol dar	okeey chold ar	8	9	4	3	2 4 16 15 10 14 7 12	2 4 16 15 10 14 10 3
+zl	f46r.14	5	okal dam chdam	oka ldam chdam	4	3	2	3	6 11 14 7 2 13 7 2	6 11 7 7 2 13 7 2
+zl	f46v.2	6	qokedy otar ar	qokedyo tar ar	6	7	2	3	1 16 1 10 16 17 11 10 11 12	1 16 1 10 16 10 14 11 12 3
+zl	f50r.4	2	qokas chedy qokchdy	qokasch edy qokchdy	5	6	3	2	1 10 15 13 1 10 16 1 16 12 10 16	1 10 15 12 1 10 16 1 16 12 10 16
+zl	f50r.7	5	otal she kar	ota lshe kar	4	3	2	2	17 11 14 16 4 9 14	17 11 7 16 4 9 14
+zl	f50r.7	5	otal she kar	otal sh ekar	6	5	2	2	17 11 14 16 4 9 14	17 11 14 16 1 9 14
+zl	f50v.6	3	okal chody qokedy	oka lchody qokedy	4	3	2	2	6 11 14 12 8 16 1 16 1 10 16	6 11 7 12 8 16 1 16 1 10 16
+zl	f54v.4	2	chor cheky chol	chor chekych ol	7	8	2	4	15 10 10 13 1 9 16 15 10 14	15 10 10 13 1 9 16 13 10 14
+zl	f54v.4	5	okaiin chody chol	okaiin chodych ol	10	11	3	4	5 12 9 8 12 8 16 15 10 14	5 12 9 8 12 8 16 13 10 14
+zl	f54v.13	1	y chol okal	ych ol okal	1	2	2	3	16 15 10 14 10 6 16	16 13 10 14 10 6 16
+zl	f58r.13	5	cheal cheody chal	cheal cheodych al	9	10	1	4	13 1 16 13 1 8 16 15 11 14	13 1 16 13 1 8 16 13 11 14
+zl	f58r.31	5	chol ol ekar	chol o lekar	5	4	2	2	15 10 14 10 14 1 9 14	15 10 14 10 7 1 9 14
+zl	f58r.31	5	chol ol ekar	chol ole kar	5	6	2	2	15 10 14 10 14 1 9 14	15 10 14 10 14 4 9 14
+zl	f58v.31	2	chor kar okal	chork ar okal	3	4	2	3	15 10 10 6 3 10 6 16	15 10 10 9 3 10 6 16
+zl	f58v.37	7	chokey cheeky dalar	chokeych eeky dalar	5	6	2	4	15 10 6 4 16 15 2 1 9 16 11 11 10	15 10 6 4 16 13 2 1 9 16 11 11 10
+zl	f66v.12	3	cheky dal chekal	cheky dalch ekal	7	8	1	3	13 1 9 16 11 15 2 6 16	13 1 9 16 11 13 2 6 16
+zl	f68r1.3	2	shey qocheey chokal	shey qocheeych okal	9	10	4	3	16 4 16 1 13 1 4 16 15 10 6 16	16 4 16 1 13 1 4 16 13 10 6 16
+zl	f76r.8	9	okey dar aiin	oke ydar aiin	4	3	1	4	10 6 4 16 4 12 9 8	10 6 4 17 14 12 9 8
+zl	f76r.11	4	chedy ol chdy	chedy o lchdy	6	5	1	2	13 1 10 16 10 14 12 10 16	13 1 10 16 10 7 12 10 16
+zl	f76r.15	3	okees al ar	okees a lar	7	6	1	3	10 6 4 5 15 11 14 11 12	10 6 4 5 15 11 7 11 12
+zl	f76r.43	4	qokar sheeoldy chol	qokar sheeoldych ol	12	13	3	4	1 6 11 10 16 4 5 10 14 10 16 15 10 14	1 6 11 10 16 4 5 10 14 10 16 13 10 14
+zl	f76v.9	2	chey ral cheey	chey ralch eey	6	7	4	2	12 4 16 3 7 13 1 4 16	12 4 16 3 7 12 1 4 16
+zl	f78r.18	1	o l chedy	o lch edy	2	3	1	2	10 7 13 1 10 16	10 7 12 1 10 16
+zl	f78r.18	4	qokain dar ar	qokaind ar ar	6	7	3	3	1 10 9 8 7 12 3	1 10 9 8 10 3 3
+zl	f78r.37	4	aiin shee aiin	aiin she eaiin	7	6	2	4	12 9 8 16 4 5 12 9 8	12 9 8 16 4 4 12 9 8
+zl	f78v.3	7	qotedy ol dam	qotedy o ldam	8	7	2	3	1 14 1 10 16 10 14 7 2	1 14 1 10 16 10 7 7 2
+zl	f78v.11	1	qol chedy qol	qolch edy qol	3	4	2	1	1 7 13 1 10 16 1 7	1 7 12 1 10 16 1 7
+zl	f78v.22	1	okol shey ol	oko lshey ol	4	3	2	4	6 10 14 16 4 16 10 14	6 10 7 16 4 16 10 14
+zl	f80r.29	8	qokal dar ary	qoka ldar ary	5	4	3	2	1 6 11 14 7 12 3 16	1 6 11 7 7 12 3 16
+zl	f80r.29	8	qokal dar ary	qokald ar ary	5	6	3	2	1 6 11 14 7 12 3 16	1 6 11 14 10 3 3 16
+zl	f80r.37	8	qokaiin ol shey	qokaiin o lshey	9	8	3	2	1 12 9 8 10 14 16 4 16	1 12 9 8 10 7 16 4 16
+zl	f80r.49	2	chey ral kar	chey ralk ar	6	7	4	3	12 4 16 3 7 16 11 12	12 4 16 3 7 6 11 12
+zl	f80v.22	3	ol chey dal	o lchey dal	2	1	1	2	10 14 12 4 16 11	10 7 12 4 16 11
+zl	f80v.40	1	qokain ol cheeor	qokain o lcheeor	8	7	3	4	1 10 9 8 10 14 12 4 5 10 10	1 10 9 8 10 7 12 4 5 10 10
+zl	f80v.40	2	ol cheeor olar	o lcheeor olar	2	1	1	3	10 14 12 4 5 10 10 10 14 3	10 7 12 4 5 10 10 10 14 3
+zl	f82r.21	6	chey qol chedy	chey qolch edy	6	7	4	2	12 4 16 1 7 13 1 10 16	12 4 16 1 7 12 1 10 16
+zl	f82r.21	7	qol chedy qokeey	qolch edy qokeey	3	4	2	2	1 7 13 1 10 16 1 16 1 4 16	1 7 12 1 10 16 1 16 1 4 16
+zl	f82v.7	2	o l chedy	o lch edy	2	3	1	2	10 7 13 1 10 16	10 7 12 1 10 16
+zl	f82v.12	5	qoky qol chedy	qoky qolch edy	7	8	3	2	1 16 1 7 13 1 10 16	1 16 1 7 12 1 10 16
+zl	f82v.12	6	qol chedy qokar	qolch edy qokar	3	4	2	3	1 7 13 1 10 16 1 16 11 12	1 7 12 1 10 16 1 16 11 12
+zl	f82v.25	5	ral tchdarol sheytchdy	ral tchdaro lsheytchdy	10	9	2	2	3 7 14 12 10 14 10 14 16 4 16 14 12 10 16	3 7 14 12 10 14 10 7 16 4 16 14 12 10 16
+zl	f84r.15	9	chey qokedy dar	chey qoked ydar	9	8	4	2	12 4 16 1 16 1 10 16 4	12 4 16 1 16 1 10 17 14
+zl	f84r.22	11	chey otar dar	chey otard ar	7	8	4	3	12 4 16 17 11 10 7 12	12 4 16 17 11 10 10 3
+zl	f84r.24	4	qokedy okal shey	qokedy oka lshey	10	9	2	2	1 16 1 10 16 6 11 14 16 4 16	1 16 1 10 16 6 11 7 16 4 16
+zl	f84r.24	5	okal shey qokar	oka lshey qokar	4	3	2	3	6 11 14 16 4 16 1 16 11 12	6 11 7 16 4 16 1 16 11 12
+zl	f84r.25	8	qotedy ol okedy	qotedy o lokedy	8	7	2	2	1 14 1 10 16 10 14 2 10 16	1 14 1 10 16 10 7 2 10 16
+zl	f84r.32	9	tedy dar or	ted ydar or	4	3	1	4	14 1 10 16 4 10 10	14 1 10 17 14 10 10
+zl	f84v.11	2	qoeedy ol cheey	qoeedyo l cheey	6	7	2	2	1 2 1 10 16 10 14 13 1 4 16	1 2 1 10 16 10 7 13 1 4 16
+zl	f84v.31	3	otal chdy otal	ota lchdy otal	4	3	2	4	17 11 14 12 10 16 17 11 14	17 11 7 12 10 16 17 11 14
+zl	f86v6.2	1	ochody chol chey	ochodych ol chey	5	6	1	2	10 12 8 16 15 10 14 12 4 16	10 12 8 16 13 10 14 12 4 16
+zl	f86v6.2	1	ochody chol chey	ochody cho lchey	8	7	1	2	10 12 8 16 15 10 14 12 4 16	10 12 8 16 15 10 7 12 4 16
+zl	f86v6.2	2	chol chey qotchdy	cho lchey qotchdy	3	2	2	2	15 10 14 12 4 16 1 14 12 10 16	15 10 7 12 4 16 1 14 12 10 16
+zl	f86v6.3	3	chdal chedy chor	chdalch edy chor	4	5	2	4	15 8 13 1 10 16 15 10 10	15 8 12 1 10 16 15 10 10
+zl	f86v6.3	3	chdal chedy chor	chdal chedych or	8	9	2	4	15 8 13 1 10 16 15 10 10	15 8 13 1 10 16 13 10 10
+zl	f86v6.3	4	chedy chor ar	chedych or ar	4	5	1	3	13 1 10 16 15 10 10 11 12	13 1 10 16 13 10 10 11 12
+zl	f86v6.3	7	arody qokchdy chdal	arody qokchdych dal	11	12	1	1	11 10 8 16 1 16 12 10 16 15 8	11 10 8 16 1 16 12 10 16 13 8
+zl	f86v6.3	8	qokchdy chdal okar	qokchdych dal okar	6	7	2	3	1 16 12 10 16 15 8 10 6 3	1 16 12 10 16 13 8 10 6 3
+zl	f86v6.14	8	lkey okar dar	lkey okard ar	8	9	1	3	7 6 4 16 6 11 10 7 12	7 6 4 16 6 11 10 10 3
+zl	f86v6.39	1	y aiin dar	y aiind ar	5	6	2	3	16 12 9 8 7 12	16 12 9 8 10 3
+zl	f86v5.15	3	alody or eees	alody ore ees	7	8	1	1	11 14 8 16 10 10 1 4 5 15	11 14 8 16 10 10 4 4 5 15
+zl	f86v5.32	4	qotal shdy or	qota lshdy or	5	4	3	4	1 17 11 14 16 10 16 10 10	1 17 11 7 16 10 16 10 10
+zl	f86v5.37	5	ol cheody olkeeody	ol cheod yolkeeody	7	6	1	4	10 14 13 1 8 16 10 14 9 5 2 5	10 14 12 4 9 16 10 14 9 5 2 5
+zl	f86v3.19	8	tchdy dar aiindy	tchd ydar aiindy	4	3	1	2	14 12 10 16 4 12 9 8 10 16	14 12 10 17 14 12 9 8 10 16
+zl	f88r.27	5	chol cheey or	chol chee yor	7	6	2	4	15 10 14 13 1 4 16 10 10	15 10 14 12 4 5 16 10 10
+zl	f88v.16	6	chees cheody qokeody	cheesch eody qokeody	4	5	4	2	12 4 5 15 13 1 8 16 1 16 1 8 16	12 4 5 15 12 1 8 16 1 16 1 8 16
+zl	f88v.17	1	qokeey qokeody chor	qokeey qokeodych or	13	14	2	4	1 16 1 4 16 1 16 1 8 16 15 10 10	1 16 1 4 16 1 16 1 8 16 13 10 10
+zl	f88v.18	3	otol cheeol cheody	oto lcheeol cheody	4	3	2	2	17 10 14 12 4 5 10 14 13 1 8 16	17 10 7 12 4 5 10 14 13 1 8 16
+zl	f94v.1	4	qokchedy okal dar	qokchedy oka ldar	11	10	3	3	1 6 13 1 10 16 6 11 14 7 12	1 6 13 1 10 16 6 11 7 7 12
+zl	f94v.1	4	qokchedy okal dar	qokchedy okald ar	11	12	3	3	1 6 13 1 10 16 6 11 14 7 12	1 6 13 1 10 16 6 11 14 10 3
+zl	f96r.4	2	chor chkchol chokchor	chor chkcho lchokchor	8	7	2	4	15 10 10 12 9 15 10 14 12 5 15 10 10	15 10 10 12 9 15 10 7 12 5 15 10 10
+zl	f102r2.20	7	d o lchey	d ol chey	2	3	3	2	10 10 7 12 4 16	10 10 14 12 4 16
+zl	f104r.6	1	y cheeody aiin	ych eeody aiin	1	2	2	4	16 15 2 1 8 16 12 9 8	16 13 2 1 8 16 12 9 8
+zl	f104r.35	4	qodal chey chol	qoda lchey chol	5	4	3	4	1 9 11 14 12 4 16 15 10 14	1 9 11 7 12 4 16 15 10 14
+zl	f104r.35	4	qodal chey chol	qodal cheych ol	8	9	3	4	1 9 11 14 12 4 16 15 10 14	1 9 11 14 12 4 16 13 10 14
+zl	f104v.4	6	chol chey qol	cho lchey qol	3	2	2	1	15 10 14 12 4 16 1 7	15 10 7 12 4 16 1 7
+zl	f104v.4	7	chey qol chedy	chey qolch edy	6	7	4	2	12 4 16 1 7 13 1 10 16	12 4 16 1 7 12 1 10 16
+zl	f104v.4	8	qol chedy qoeeey	qolch edy qoeeey	3	4	2	2	1 7 13 1 10 16 1 2 1 4 16	1 7 12 1 10 16 1 2 1 4 16
+zl	f104v.7	8	o chedy cheedy	och edy cheedy	1	2	1	2	10 13 1 10 16 15 2 1 10 16	10 12 1 10 16 15 2 1 10 16
+zl	f104v.7	8	o chedy cheedy	o chedych eedy	5	6	1	2	10 13 1 10 16 15 2 1 10 16	10 13 1 10 16 13 2 1 10 16
+zl	f104v.7	9	chedy cheedy chedy	chedych eedy chedy	4	5	1	2	13 1 10 16 15 2 1 10 16 13 1 10 16	13 1 10 16 13 2 1 10 16 13 1 10 16
+zl	f104v.33	5	qokaiin cheey or	qokaiin chee yor	11	10	3	4	1 12 9 8 13 1 4 16 10 10	1 12 9 8 12 4 5 16 10 10
+zl	f104v.33	7	or ol ar	or o lar	4	3	1	3	10 10 10 14 11 12	10 10 10 7 11 12
+zl	f106r.11	6	raiin chokar cholky	raiin chokarch olky	10	11	3	2	12 12 9 8 12 5 14 15 10 14 9 16	12 12 9 8 12 5 14 13 10 14 9 16
+zl	f106r.24	6	lky chedar otaiin	lkych edar otaiin	3	4	4	4	14 9 16 15 2 7 12 15 12 9 8	14 9 16 13 2 7 12 15 12 9 8
+zl	f106v.23	5	okal chdy chol	oka lchdy chol	4	3	2	4	6 11 14 12 10 16 15 10 14	6 11 7 12 10 16 15 10 14
+zl	f106v.23	5	okal chdy chol	okal chdych ol	7	8	2	4	6 11 14 12 10 16 15 10 14	6 11 14 12 10 16 13 10 14
+zl	f106v.23	6	chdy chol chedy	chdych ol chedy	3	4	4	2	12 10 16 15 10 14 13 1 10 16	12 10 16 13 10 14 13 1 10 16
+zl	f106v.44	2	chey okal chey	chey oka lchey	7	6	4	2	12 4 16 6 11 14 12 4 16	12 4 16 6 11 7 12 4 16
+zl	f108r.7	8	okar char chkaiin	okarch ar chkaiin	4	5	3	4	5 14 15 11 10 12 9 12 9 8	5 14 13 11 10 12 9 12 9 8
+zl	f108r.8	7	qokar ch okeey	qokar cho keey	6	7	3	2	1 6 11 10 12 2 4 16	1 14 15 10 16 1 4 16
+zl	f108r.19	5	kedy okeedy chal	kedy okeedych al	10	11	1	4	16 1 10 16 6 2 1 10 16 15 11 14	16 1 10 16 6 2 1 10 16 13 11 14
+zl	f108r.27	4	okeey qokeey chdal	okeey qokeeych dal	11	12	4	1	2 4 16 1 16 1 4 16 15 8	2 4 16 1 16 1 4 16 13 8
+zl	f108r.33	6	chdy okar okedy	chdy oka rokedy	7	6	4	2	12 10 16 6 11 10 2 10 16	12 10 16 6 11 3 1 10 16
+zl	f108r.37	5	chedy cheokeey qokeey	chedych eokeey qokeey	4	5	1	2	13 1 10 16 15 2 2 4 16 1 16 1 4 16	13 1 10 16 13 2 2 4 16 1 16 1 4 16
+zl	f112r.9	2	ol okeey qokeey	o lokeey qokeey	2	1	1	2	10 14 2 4 16 1 16 1 4 16	10 7 2 4 16 1 16 1 4 16
+zl	f112r.30	4	okeody chol ol	okeodych ol ol	6	7	4	4	2 8 16 15 10 14 10 14	2 8 16 13 10 14 10 14
+zl	f112r.42	7	qotal chody oteody	qota lchody oteody	5	4	3	4	1 17 11 14 12 8 16 17 2 5	1 17 11 7 12 8 16 17 2 5
+zl	f112v.35	3	qokaiin okees chedy	qokaiin okeesch edy	12	13	3	2	1 12 9 8 10 6 4 5 15 13 1 10 16	1 12 9 8 10 6 4 5 15 12 1 10 16
+zl	f114r.2	4	o kedy okoeey	ok edy okoeey	1	2	1	2	10 16 1 10 16 6 10 1 4 16	10 6 1 10 16 6 10 1 4 16
+zl	f114r.35	10	o kchdar otal	ok chdar otal	1	2	1	4	10 16 12 10 14 17 11 14	10 6 12 10 14 17 11 14
+zl	f114r.35	11	kchdar otal kar	kchdar ota lkar	9	8	1	3	16 12 10 14 17 11 14 6 3	16 12 10 14 17 11 7 6 3
+zl	f114r.35	11	kchdar otal kar	kchdar otalk ar	9	10	1	3	16 12 10 14 17 11 14 6 3	16 12 10 14 17 11 14 9 3
+zl	f114v.16	2	qool chey ol	qoo lchey ol	4	3	2	4	1 10 14 12 4 16 10 14	1 10 7 12 4 16 10 14
+zl	f114v.16	9	qokaiin choky chol	qokaiin chokych ol	11	12	3	4	1 12 9 8 12 5 16 15 10 14	1 12 9 8 12 5 16 13 10 14
+zl	f114v.16	10	choky chol dam	chokych ol dam	4	5	4	3	12 5 16 15 10 14 7 2	12 5 16 13 10 14 7 2
+zl	f114v.16	10	choky chol dam	choky cho ldam	7	6	4	3	12 5 16 15 10 14 7 2	12 5 16 15 10 7 7 2
+zl	f116r.17	6	okeey qol chedy	okeey qolch edy	8	9	4	2	2 4 16 1 7 13 1 10 16	2 4 16 1 7 12 1 10 16
+zl	f116r.21	5	qol chl l	qolch l l	3	4	2	4	1 7 13 14 14	1 7 12 14 14
+zl	f116r.21	5	qol chl l	qol ch ll	5	4	2	4	1 7 13 14 14	1 7 13 7 14
+zl	f116r.29	9	aiin chl l	aiin ch ll	6	5	2	4	12 9 8 13 14 14	12 9 8 13 7 14
+zl	f116r.39	7	o l keey	o lk eey	2	3	1	2	10 7 16 1 4 16	10 7 6 1 4 16
+zl	f116r.40	7	chery ol chedy	cheryo l chedy	4	5	1	2	13 1 12 16 10 14 13 1 10 16	13 1 12 16 10 7 13 1 10 16
+zl	f116r.46	2	al shey qokar	a lshey qokar	2	1	1	3	11 14 16 4 16 1 16 11 12	11 7 16 4 16 1 16 11 12
+it	f4v.10	3	okeody chol chokeody	okeodych ol chokeody	6	7	4	2	2 8 16 15 10 14 13 2 8 16	2 8 16 13 10 14 13 2 8 16
+it	f6v.1	8	s chear char	sch ear char	1	2	1	3	15 13 1 3 13 11 12	15 12 1 3 13 11 12
+it	f8r.20	3	shey okal chal	shey oka lchal	7	6	4	3	16 4 16 6 11 14 12 16	16 4 16 6 11 7 12 16
+it	f8v.5	2	chol dar otchar	cho ldar otchar	3	2	2	4	15 10 14 7 12 15 15 11 10	15 10 7 7 12 15 15 11 10
+it	f8v.5	2	chol dar otchar	chold ar otchar	3	4	2	4	15 10 14 7 12 15 15 11 10	15 10 14 10 3 15 15 11 10
+it	f8v.12	5	shear cheeotaiin chal	shearch eeotaiin chal	4	5	4	3	16 4 14 15 2 1 15 12 9 8 12 16	16 4 14 13 2 1 15 12 9 8 12 16
+it	f26v.2	6	y etedy qokedy	ye tedy qokedy	1	2	2	2	16 5 14 1 10 16 1 16 1 10 16	16 2 14 1 10 16 1 16 1 10 16
+it	f28v.9	2	chear chl s	chearch l s	4	5	4	1	12 4 14 15 7 15	12 4 14 13 7 15
+it	f30r.2	1	ychody chey chkeey	ychody cheych keey	8	9	2	2	16 13 5 12 4 16 15 16 1 4 16	16 13 5 12 4 16 13 16 1 4 16
+it	f30r.12	4	daiin chkeaiin dar	daiin chkeaiind ar	12	13	3	3	10 12 9 8 13 6 4 12 9 8 7 12	10 12 9 8 13 6 4 12 9 8 10 3
+it	f34r.13	7	qokchdy chor ar	qokchdych or ar	6	7	2	3	1 16 12 10 16 15 10 10 11 12	1 16 12 10 16 13 10 10 11 12
+it	f34v.5	8	qokar chekaly cholky	qokarch ekaly cholky	5	6	3	2	1 14 15 2 6 16 16 15 10 14 9 16	1 14 13 2 6 16 16 15 10 14 9 16
+it	f34v.5	8	qokar chekaly cholky	qokar chekalych olky	11	12	3	2	1 14 15 2 6 16 16 15 10 14 9 16	1 14 15 2 6 16 16 13 10 14 9 16
+it	f38v.2	7	chol ldy okeaiin	cho lldy okeaiin	3	2	2	4	15 10 14 14 10 16 10 6 4 12 9 8	15 10 7 14 10 16 10 6 4 12 9 8
+it	f40r.1	4	qoky okal shdy	qoky oka lshdy	8	7	3	2	1 16 6 11 14 16 10 16	1 16 6 11 7 16 10 16
+it	f40r.2	1	qokar okar okedy	qoka rokar okedy	5	4	3	2	1 14 6 11 10 2 10 16	1 10 7 11 10 2 10 16
+it	f40r.2	1	qokar okar okedy	qokar oka rokedy	9	8	3	2	1 14 6 11 10 2 10 16	1 14 6 11 3 1 10 16
+it	f40r.2	2	okar okedy dar	oka rokedy dar	4	3	2	2	6 11 10 2 10 16 4	6 11 3 1 10 16 4
+it	f40r.2	2	okar okedy dar	okar oked ydar	9	8	2	2	6 11 10 2 10 16 4	6 11 10 2 10 17 14
+it	f40r.2	3	okedy dar ykchey	oked ydar ykchey	5	4	4	2	2 10 16 4 16 16 12 4 16	2 10 17 14 16 16 12 4 16
+it	f40r.5	6	chedy qokchd ar	chedy qokch dar	9	8	1	3	13 1 10 16 1 16 12 10 3	13 1 10 16 1 16 12 7 12
+it	f42r.20	2	chol shoky okol	cho lshoky okol	3	2	2	4	15 10 14 16 5 16 6 10 14	15 10 7 16 5 16 6 10 14
+it	f42v.15	1	chokey chol okey	chokeych ol okey	5	6	2	2	15 10 6 4 16 15 10 14 10 6 4 16	15 10 6 4 16 13 10 14 10 6 4 16
+it	f44r.10	6	choky chol dam	chokych ol dam	4	5	4	3	12 5 16 15 10 14 7 2	12 5 16 13 10 14 7 2
+it	f44r.10	6	choky chol dam	choky cho ldam	7	6	4	3	12 5 16 15 10 14 7 2	12 5 16 15 10 7 7 2
+it	f46r.3	10	aiin shee ykar	aiin she eykar	7	6	2	3	12 9 8 16 4 5 16 16 11 12	12 9 8 16 4 4 16 16 11 12
+it	f46r.13	3	okeey chol dar	okeeych ol dar	5	6	4	3	2 4 16 15 10 14 7 12	2 4 16 13 10 14 7 12
+it	f46r.13	3	okeey chol dar	okeey cho ldar	8	7	4	3	2 4 16 15 10 14 7 12	2 4 16 15 10 7 7 12
+it	f46r.13	3	okeey chol dar	okeey chold ar	8	9	4	3	2 4 16 15 10 14 7 12	2 4 16 15 10 14 10 3
+it	f46r.14	5	okal dam chdam	oka ldam chdam	4	3	2	3	6 11 14 7 2 13 7 2	6 11 7 7 2 13 7 2
+it	f46v.2	6	qokedy otar ar	qokedyo tar ar	6	7	2	3	1 16 1 10 16 17 11 10 11 12	1 16 1 10 16 10 14 11 12 3
+it	f50r.7	5	otal she kar	ota lshe kar	4	3	2	2	17 11 14 16 4 9 14	17 11 7 16 4 9 14
+it	f50r.7	5	otal she kar	otal sh ekar	6	5	2	2	17 11 14 16 4 9 14	17 11 14 16 1 9 14
+it	f50v.6	3	okal chody qokedy	oka lchody qokedy	4	3	2	2	6 11 14 12 8 16 1 16 1 10 16	6 11 7 12 8 16 1 16 1 10 16
+it	f54v.4	2	chor cheky chol	chor chekych ol	7	8	2	4	15 10 10 13 1 9 16 15 10 14	15 10 10 13 1 9 16 13 10 14
+it	f54v.4	5	okaiin chody chol	okaiin chodych ol	10	11	3	4	5 12 9 8 12 8 16 15 10 14	5 12 9 8 12 8 16 13 10 14
+it	f58r.13	5	cheal cheody chal	cheal cheodych al	9	10	1	4	13 1 16 13 1 8 16 15 11 14	13 1 16 13 1 8 16 13 11 14
+it	f58r.14	4	ytchaly dal chal	ytchaly dalch al	9	10	2	4	16 14 12 16 16 11 15 11 14	16 14 12 16 16 11 13 11 14
+it	f58v.31	2	chor kar okal	chork ar okal	3	4	2	3	15 10 10 6 3 10 6 16	15 10 10 9 3 10 6 16
+it	f58v.37	7	chokey cheeky dalar	chokeych eeky dalar	5	6	2	4	15 10 6 4 16 15 2 1 9 16 11 11 10	15 10 6 4 16 13 2 1 9 16 11 11 10
+it	f66v.4	8	kodal chekal dal	koda lchekal dal	5	4	3	1	9 9 11 14 12 4 10 7 8	9 9 11 7 12 4 10 7 8
+it	f66v.12	3	cheky dal chekal	cheky dalch ekal	7	8	1	3	13 1 9 16 11 15 2 6 16	13 1 9 16 11 13 2 6 16
+it	f68r1.3	2	shey qocheey chokal	shey qocheeych okal	9	10	4	3	16 4 16 1 13 1 4 16 15 10 6 16	16 4 16 1 13 1 4 16 13 10 6 16
+it	f70r2.3	3	s al shey	s a lshey	3	2	1	2	15 11 14 16 4 16	15 11 7 16 4 16
+it	f76r.11	4	chedy ol chdy	chedy o lchdy	6	5	1	2	13 1 10 16 10 14 12 10 16	13 1 10 16 10 7 12 10 16
+it	f76r.15	4	okees al ar	okees a lar	7	6	1	3	10 6 4 5 15 11 14 11 12	10 6 4 5 15 11 7 11 12
+it	f76r.43	4	qokar sheeoldy chol	qokar sheeoldych ol	12	13	3	4	1 6 11 10 16 4 5 10 14 10 16 15 10 14	1 6 11 10 16 4 5 10 14 10 16 13 10 14
+it	f76v.9	2	chey ral cheey	chey ralch eey	6	7	4	2	12 4 16 3 7 13 1 4 16	12 4 16 3 7 12 1 4 16
+it	f78r.18	3	qokain dar ar	qokaind ar ar	6	7	3	3	1 10 9 8 7 12 3	1 10 9 8 10 3 3
+it	f78r.34	6	okaiin okeeal am	okaiin okeea lam	12	11	3	3	5 12 9 8 10 6 4 5 11 14 11 2	5 12 9 8 10 6 4 5 11 7 11 2
+it	f78v.3	8	qotedy ol dam	qotedy o ldam	8	7	2	3	1 14 1 10 16 10 14 7 2	1 14 1 10 16 10 7 7 2
+it	f78v.11	1	qol chedy qol	qolch edy qol	3	4	2	1	1 7 13 1 10 16 1 7	1 7 12 1 10 16 1 7
+it	f78v.15	1	cheey qol chedy	cheey qolch edy	7	8	1	2	13 1 4 16 1 7 13 1 10 16	13 1 4 16 1 7 12 1 10 16
+it	f78v.22	1	okal shey ol	oka lshey ol	4	3	2	4	6 11 14 16 4 16 10 14	6 11 7 16 4 16 10 14
+it	f80r.29	8	qokal dar ary	qoka ldar ary	5	4	3	2	1 6 11 14 7 12 3 16	1 6 11 7 7 12 3 16
+it	f80r.29	8	qokal dar ary	qokald ar ary	5	6	3	2	1 6 11 14 7 12 3 16	1 6 11 14 10 3 3 16
+it	f80r.37	8	qokaiin ol shey	qokaiin o lshey	9	8	3	2	1 12 9 8 10 14 16 4 16	1 12 9 8 10 7 16 4 16
+it	f80v.22	3	ol chey dal	o lchey dal	2	1	1	2	10 14 12 4 16 11	10 7 12 4 16 11
+it	f80v.40	1	qokain ol cheeor	qokain o lcheeor	8	7	3	4	1 10 9 8 10 14 12 4 5 10 10	1 10 9 8 10 7 12 4 5 10 10
+it	f80v.40	2	ol cheeor olar	o lcheeor olar	2	1	1	3	10 14 12 4 5 10 10 10 14 3	10 7 12 4 5 10 10 10 14 3
+it	f82r.21	6	chey qol chedy	chey qolch edy	6	7	4	2	12 4 16 1 7 13 1 10 16	12 4 16 1 7 12 1 10 16
+it	f82r.21	7	qol chedy qokeey	qolch edy qokeey	3	4	2	2	1 7 13 1 10 16 1 16 1 4 16	1 7 12 1 10 16 1 16 1 4 16
+it	f82v.12	5	qoky qol chedy	qoky qolch edy	7	8	3	2	1 16 1 7 13 1 10 16	1 16 1 7 12 1 10 16
+it	f82v.12	6	qol chedy qokar	qolch edy qokar	3	4	2	3	1 7 13 1 10 16 1 16 11 12	1 7 12 1 10 16 1 16 11 12
+it	f82v.25	5	ral tchdarol sheytchdy	ral tchdaro lsheytchdy	10	9	2	2	3 7 14 12 10 14 10 14 16 4 16 14 12 10 16	3 7 14 12 10 14 10 7 16 4 16 14 12 10 16
+it	f84r.15	9	chey qokedy dar	chey qoked ydar	9	8	4	2	12 4 16 1 16 1 10 16 4	12 4 16 1 16 1 10 17 14
+it	f84r.15	10	qokedy dar olar	qoked ydar olar	6	5	2	3	1 16 1 10 16 4 10 14 3	1 16 1 10 17 14 10 14 3
+it	f84r.22	11	chey otar dar	chey otard ar	7	8	4	3	12 4 16 17 11 10 7 12	12 4 16 17 11 10 10 3
+it	f84r.24	4	qokedy okal shey	qokedy oka lshey	10	9	2	2	1 16 1 10 16 6 11 14 16 4 16	1 16 1 10 16 6 11 7 16 4 16
+it	f84r.24	5	okal shey qokar	oka lshey qokar	4	3	2	3	6 11 14 16 4 16 1 16 11 12	6 11 7 16 4 16 1 16 11 12
+it	f84r.25	8	qotedy ol okedy	qotedy o lokedy	8	7	2	2	1 14 1 10 16 10 14 2 10 16	1 14 1 10 16 10 7 2 10 16
+it	f84r.32	9	tedy dar or	ted ydar or	4	3	1	4	14 1 10 16 4 10 10	14 1 10 17 14 10 10
+it	f84r.46	3	ar aror okedy	ar aro rokedy	6	5	2	2	14 14 10 10 2 10 16	14 14 10 3 1 10 16
+it	f84v.11	2	qoeedy ol cheey	qoeedyo l cheey	6	7	2	2	1 2 1 10 16 10 14 13 1 4 16	1 2 1 10 16 10 7 13 1 4 16
+it	f84v.16	3	chedy qol kedy	chedy qolk edy	7	8	1	2	13 1 10 16 1 7 16 1 10 16	13 1 10 16 1 7 6 1 10 16
+it	f84v.31	3	otal chdy otal	ota lchdy otal	4	3	2	4	17 11 14 12 10 16 17 11 14	17 11 7 12 10 16 17 11 14
+it	f86v6.2	1	ochody chol chey	ochodych ol chey	5	6	1	2	10 12 8 16 15 10 14 12 4 16	10 12 8 16 13 10 14 12 4 16
+it	f86v6.2	1	ochody chol chey	ochody cho lchey	8	7	1	2	10 12 8 16 15 10 14 12 4 16	10 12 8 16 15 10 7 12 4 16
+it	f86v6.2	2	chol chey qotchdy	cho lchey qotchdy	3	2	2	2	15 10 14 12 4 16 1 14 12 10 16	15 10 7 12 4 16 1 14 12 10 16
+it	f86v6.3	3	chdal chedy chor	chdalch edy chor	4	5	2	4	15 8 13 1 10 16 15 10 10	15 8 12 1 10 16 15 10 10
+it	f86v6.3	3	chdal chedy chor	chdal chedych or	8	9	2	4	15 8 13 1 10 16 15 10 10	15 8 13 1 10 16 13 10 10
+it	f86v6.3	4	chedy chor ar	chedych or ar	4	5	1	3	13 1 10 16 15 10 10 11 12	13 1 10 16 13 10 10 11 12
+it	f86v6.3	7	arody qokchdy chdal	arody qokchdych dal	11	12	1	1	11 10 8 16 1 16 12 10 16 15 8	11 10 8 16 1 16 12 10 16 13 8
+it	f86v6.3	8	qokchdy chdal okar	qokchdych dal okar	6	7	2	3	1 16 12 10 16 15 8 10 6 3	1 16 12 10 16 13 8 10 6 3
+it	f86v6.14	8	lkey okar dar	lkey okard ar	8	9	1	3	7 6 4 16 6 11 10 7 12	7 6 4 16 6 11 10 10 3
+it	f86v5.15	3	alody or eees	alody ore ees	7	8	1	1	11 14 8 16 10 10 1 4 5 15	11 14 8 16 10 10 4 4 5 15
+it	f86v5.32	4	qotal shdy or	qota lshdy or	5	4	3	4	1 17 11 14 16 10 16 10 10	1 17 11 7 16 10 16 10 10
+it	f86v5.37	5	ol cheody olkeeody	ol cheod yolkeeody	7	6	1	4	10 14 13 1 8 16 10 14 9 5 2 5	10 14 12 4 9 16 10 14 9 5 2 5
+it	f86v3.19	8	tchdy dar aiin	tchd ydar aiin	4	3	1	4	14 12 10 16 4 12 9 8	14 12 10 17 14 12 9 8
+it	f86v3.30	1	ytchey yteey chdal	ytchey yteeych dal	10	11	2	1	16 14 12 4 16 16 14 1 4 16 15 8	16 14 12 4 16 16 14 1 4 16 13 8
+it	f86v3.30	2	yteey chdal or	yteeych dal or	5	6	2	4	16 14 1 4 16 15 8 10 10	16 14 1 4 16 13 8 10 10
+it	f88r.27	5	chol cheey or	chol chee yor	7	6	2	4	15 10 14 13 1 4 16 10 10	15 10 14 12 4 5 16 10 10
+it	f88v.16	6	chees cheody qokeody	cheesch eody qokeody	4	5	4	2	12 4 5 15 13 1 8 16 1 16 1 8 16	12 4 5 15 12 1 8 16 1 16 1 8 16
+it	f88v.18	3	otol cheeol cheody	oto lcheeol cheody	4	3	2	2	17 10 14 12 4 5 10 14 13 1 8 16	17 10 7 12 4 5 10 14 13 1 8 16
+it	f90r2.2	7	s cheey chor	sch eey chor	1	2	1	4	15 13 1 4 16 15 10 10	15 12 1 4 16 15 10 10
+it	f90r2.2	7	s cheey chor	s cheeych or	5	6	1	4	15 13 1 4 16 15 10 10	15 13 1 4 16 13 10 10
+it	f94v.1	4	qokchedy okal dar	qokchedy oka ldar	11	10	3	3	1 6 13 1 10 16 6 11 14 7 12	1 6 13 1 10 16 6 11 7 7 12
+it	f94v.1	4	qokchedy okal dar	qokchedy okald ar	11	12	3	3	1 6 13 1 10 16 6 11 14 7 12	1 6 13 1 10 16 6 11 14 10 3
+it	f96r.4	2	chor chkchol chokchor	chor chkcho lchokchor	8	7	2	4	15 10 10 12 9 15 10 14 12 5 15 10 10	15 10 10 12 9 15 10 7 12 5 15 10 10
+it	f102v1.8	1	daisn ol chey	daisn o lchey	7	6	3	2	10 12 15 8 10 14 12 4 16	10 12 15 8 10 7 12 4 16
+it	f104r.35	4	qodal chey chol	qoda lchey chol	5	4	3	4	1 9 11 14 12 4 16 15 10 14	1 9 11 7 12 4 16 15 10 14
+it	f104r.35	4	qodal chey chol	qodal cheych ol	8	9	3	4	1 9 11 14 12 4 16 15 10 14	1 9 11 14 12 4 16 13 10 14
+it	f104v.4	6	chol chey qol	cho lchey qol	3	2	2	1	15 10 14 12 4 16 1 7	15 10 7 12 4 16 1 7
+it	f104v.4	7	chey qol chedy	chey qolch edy	6	7	4	2	12 4 16 1 7 13 1 10 16	12 4 16 1 7 12 1 10 16
+it	f104v.4	8	qol chedy qoeeey	qolch edy qoeeey	3	4	2	2	1 7 13 1 10 16 1 2 1 4 16	1 7 12 1 10 16 1 2 1 4 16
+it	f104v.6	5	qoko l chedy	qoko lch edy	5	6	3	2	1 6 10 7 13 1 10 16	1 6 10 7 12 1 10 16
+it	f104v.33	5	qokaiin cheey or	qokaiin chee yor	11	10	3	4	1 12 9 8 13 1 4 16 10 10	1 12 9 8 12 4 5 16 10 10
+it	f104v.33	7	or ol ar	or o lar	4	3	1	3	10 10 10 14 11 12	10 10 10 7 11 12
+it	f106r.11	6	raiin chokar cholky	raiin chokarch olky	10	11	3	2	12 12 9 8 12 5 14 15 10 14 9 16	12 12 9 8 12 5 14 13 10 14 9 16
+it	f106r.24	6	lky chedar otaiin	lkych edar otaiin	3	4	4	4	14 9 16 15 2 7 12 15 12 9 8	14 9 16 13 2 7 12 15 12 9 8
+it	f106v.23	4	okal chdy chol	oka lchdy chol	4	3	2	4	6 11 14 12 10 16 15 10 14	6 11 7 12 10 16 15 10 14
+it	f106v.23	4	okal chdy chol	okal chdych ol	7	8	2	4	6 11 14 12 10 16 15 10 14	6 11 14 12 10 16 13 10 14
+it	f106v.23	5	chdy chol chedy	chdych ol chedy	3	4	4	2	12 10 16 15 10 14 13 1 10 16	12 10 16 13 10 14 13 1 10 16
+it	f106v.44	2	chey okal chey	chey oka lchey	7	6	4	2	12 4 16 6 11 14 12 4 16	12 4 16 6 11 7 12 4 16
+it	f108r.7	8	okar char chkaiin	okarch ar chkaiin	4	5	3	4	5 14 15 11 10 12 9 12 9 8	5 14 13 11 10 12 9 12 9 8
+it	f108r.8	7	qokar ch okeey	qokar cho keey	6	7	3	2	1 6 11 10 12 2 4 16	1 14 15 10 16 1 4 16
+it	f108r.19	5	kedy okeedy chal	kedy okeedych al	10	11	1	4	16 1 10 16 6 2 1 10 16 15 11 14	16 1 10 16 6 2 1 10 16 13 11 14
+it	f108r.20	3	qokeedy chol cheey	qokeedych ol cheey	7	8	3	2	1 6 2 1 10 16 15 10 14 13 1 4 16	1 6 2 1 10 16 13 10 14 13 1 4 16
+it	f108r.27	4	okeey qokeey chdal	okeey qokeeych dal	11	12	4	1	2 4 16 1 16 1 4 16 15 8	2 4 16 1 16 1 4 16 13 8
+it	f108r.33	6	chdy okar okedy	chdy oka rokedy	7	6	4	2	12 10 16 6 11 10 2 10 16	12 10 16 6 11 3 1 10 16
+it	f108r.37	5	chedy cheokeey qokeey	chedych eokeey qokeey	4	5	1	2	13 1 10 16 15 2 2 4 16 1 16 1 4 16	13 1 10 16 13 2 2 4 16 1 16 1 4 16
+it	f112r.9	2	ol okeey qokeey	o lokeey qokeey	2	1	1	2	10 14 2 4 16 1 16 1 4 16	10 7 2 4 16 1 16 1 4 16
+it	f112r.9	4	qokeey o chedy	qokeey och edy	7	8	2	2	1 16 1 4 16 10 13 1 10 16	1 16 1 4 16 10 12 1 10 16
+it	f112r.30	4	okeody chol ol	okeodych ol ol	6	7	4	4	2 8 16 15 10 14 10 14	2 8 16 13 10 14 10 14
+it	f112r.42	6	qotal chody oteody	qota lchody oteody	5	4	3	4	1 17 11 14 12 8 16 17 2 5	1 17 11 7 12 8 16 17 2 5
+it	f114r.9	10	daiin dar oar	daiind ar oar	5	6	3	3	10 12 9 8 7 12 10 11 12	10 12 9 8 10 3 10 11 12
+it	f114v.16	2	qool chey ol	qoo lchey ol	4	3	2	4	1 10 14 12 4 16 10 14	1 10 7 12 4 16 10 14
+it	f114v.16	9	qokaiin choky chol	qokaiin chokych ol	11	12	3	4	1 12 9 8 12 5 16 15 10 14	1 12 9 8 12 5 16 13 10 14
+it	f114v.16	10	choky chol dam	chokych ol dam	4	5	4	3	12 5 16 15 10 14 7 2	12 5 16 13 10 14 7 2
+it	f114v.16	10	choky chol dam	choky cho ldam	7	6	4	3	12 5 16 15 10 14 7 2	12 5 16 15 10 7 7 2
+it	f116r.17	6	okeey qol chedy	okeey qolch edy	8	9	4	2	2 4 16 1 7 13 1 10 16	2 4 16 1 7 12 1 10 16
+it	f116r.29	8	aiin chl l	aiin ch ll	6	5	2	4	12 9 8 13 14 14	12 9 8 13 7 14
+it	f116r.40	7	chery ol chedy	cheryo l chedy	4	5	1	2	13 1 12 16 10 14 13 1 10 16	13 1 12 16 10 7 13 1 10 16
+it	f116r.46	2	al shey qokar	a lshey qokar	2	1	1	3	11 14 16 4 16 1 16 11 12	11 7 16 4 16 1 16 11 12

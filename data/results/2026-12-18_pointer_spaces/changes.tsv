@@ -1,0 +1,605 @@
+words	edit	removed	added	paths	text	input
+10	delete	33	-	0	lokar qokar okar okol ol chedy qokchd ar aror	-
+10	delete	31	-	1	lokar qokar okar okol ol chedy qokchd arar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 14 10 10
+10	delete	29	-	1	lokar qokar okar okol ol chedy qokchdar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 14 14 10 10
+10	delete	24	-	0	lokar qokar okar okol ol chedyqokchd ar ar or	-
+10	delete	20	-	0	lokar qokar okar okol olchedy qokchd ar ar or	-
+10	delete	18	-	0	lokar qokar okar okolol chedy qokchd ar ar or	-
+10	delete	14	-	1	lokar qokar okarokol ol chedy qokchd ar ar or	14 5 14 1 16 11 12 10 6 3 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	delete	10	-	0	lokar qokarokar okol ol chedy qokchd ar ar or	-
+10	delete	5	-	0	lokarqokar okar okol ol chedy qokchd ar ar or	-
+10	add	-	1	0	l okar qokar okar okol ol chedy qokchd ar ar or	-
+10	add	-	2	0	lo kar qokar okar okol ol chedy qokchd ar ar or	-
+10	add	-	3	0	lok ar qokar okar okol ol chedy qokchd ar ar or	-
+10	add	-	4	0	loka r qokar okar okol ol chedy qokchd ar ar or	-
+10	add	-	6	0	lokar q okar okar okol ol chedy qokchd ar ar or	-
+10	add	-	7	0	lokar qo kar okar okol ol chedy qokchd ar ar or	-
+10	add	-	8	0	lokar qok ar okar okol ol chedy qokchd ar ar or	-
+10	add	-	9	0	lokar qoka r okar okol ol chedy qokchd ar ar or	-
+10	add	-	11	0	lokar qokar o kar okol ol chedy qokchd ar ar or	-
+10	add	-	12	0	lokar qokar ok ar okol ol chedy qokchd ar ar or	-
+10	add	-	13	0	lokar qokar oka r okol ol chedy qokchd ar ar or	-
+10	add	-	15	0	lokar qokar okar o kol ol chedy qokchd ar ar or	-
+10	add	-	16	4	lokar qokar okar ok ol ol chedy qokchd ar ar or	-
+10	add	-	17	1	lokar qokar okar oko l ol chedy qokchd ar ar or	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	add	-	19	1	lokar qokar okar okol o l chedy qokchd ar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 3 3 10 10
+10	add	-	21	1	lokar qokar okar okol ol ch edy qokchd ar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 3 3 10 10
+10	add	-	22	0	lokar qokar okar okol ol che dy qokchd ar ar or	-
+10	add	-	23	0	lokar qokar okar okol ol ched y qokchd ar ar or	-
+10	add	-	25	0	lokar qokar okar okol ol chedy q okchd ar ar or	-
+10	add	-	26	0	lokar qokar okar okol ol chedy qo kchd ar ar or	-
+10	add	-	27	0	lokar qokar okar okol ol chedy qok chd ar ar or	-
+10	add	-	28	0	lokar qokar okar okol ol chedy qokch d ar ar or	-
+10	add	-	30	0	lokar qokar okar okol ol chedy qokchd a r ar or	-
+10	add	-	32	0	lokar qokar okar okol ol chedy qokchd ar a r or	-
+10	add	-	34	0	lokar qokar okar okol ol chedy qokchd ar ar o r	-
+10	move	5	4	0	loka rqokar okar okol ol chedy qokchd ar ar or	-
+10	move	10	9	0	lokar qoka rokar okol ol chedy qokchd ar ar or	-
+10	move	14	13	0	lokar qokar oka rokol ol chedy qokchd ar ar or	-
+10	move	18	17	0	lokar qokar okar oko lol chedy qokchd ar ar or	-
+10	move	20	19	0	lokar qokar okar okol o lchedy qokchd ar ar or	-
+10	move	24	23	0	lokar qokar okar okol ol ched yqokchd ar ar or	-
+10	move	29	28	1	lokar qokar okar okol ol chedy qokch dar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 7 12 3 10 10
+10	move	31	30	0	lokar qokar okar okol ol chedy qokchd a rar or	-
+10	move	33	32	0	lokar qokar okar okol ol chedy qokchd ar a ror	-
+10	move	33	34	0	lokar qokar okar okol ol chedy qokchd ar aro r	-
+10	move	31	32	0	lokar qokar okar okol ol chedy qokchd ara r or	-
+10	move	29	30	0	lokar qokar okar okol ol chedy qokchda r ar or	-
+10	move	24	25	0	lokar qokar okar okol ol chedyq okchd ar ar or	-
+10	move	20	21	0	lokar qokar okar okol olch edy qokchd ar ar or	-
+10	move	18	19	0	lokar qokar okar okolo l chedy qokchd ar ar or	-
+10	move	14	15	0	lokar qokar okaro kol ol chedy qokchd ar ar or	-
+10	move	10	11	0	lokar qokaro kar okol ol chedy qokchd ar ar or	-
+10	move	5	6	0	lokarq okar okar okol ol chedy qokchd ar ar or	-
+10	relocate	33	1	0	l okar qokar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	1	0	l okar qokar okar okol ol chedy qokchd arar or	-
+10	relocate	29	1	0	l okar qokar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	1	0	l okar qokar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	1	0	l okar qokar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	1	0	l okar qokar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	1	4	l okar qokar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	1	2	l okar qokarokar okol ol chedy qokchd ar ar or	-
+10	relocate	5	1	2	l okarqokar okar okol ol chedy qokchd ar ar or	-
+10	relocate	33	2	0	lo kar qokar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	2	0	lo kar qokar okar okol ol chedy qokchd arar or	-
+10	relocate	29	2	0	lo kar qokar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	2	0	lo kar qokar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	2	0	lo kar qokar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	2	0	lo kar qokar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	2	0	lo kar qokar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	2	0	lo kar qokarokar okol ol chedy qokchd ar ar or	-
+10	relocate	5	2	0	lo karqokar okar okol ol chedy qokchd ar ar or	-
+10	relocate	33	3	0	lok ar qokar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	3	0	lok ar qokar okar okol ol chedy qokchd arar or	-
+10	relocate	29	3	0	lok ar qokar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	3	0	lok ar qokar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	3	0	lok ar qokar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	3	0	lok ar qokar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	3	2	lok ar qokar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	3	1	lok ar qokarokar okol ol chedy qokchd ar ar or	14 5 3 1 6 11 10 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	5	3	1	lok arqokar okar okol ol chedy qokchd ar ar or	14 5 3 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	33	4	0	loka r qokar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	4	0	loka r qokar okar okol ol chedy qokchd arar or	-
+10	relocate	29	4	0	loka r qokar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	4	0	loka r qokar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	4	0	loka r qokar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	4	0	loka r qokar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	4	0	loka r qokar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	4	0	loka r qokarokar okol ol chedy qokchd ar ar or	-
+10	relocate	5	4	0	loka rqokar okar okol ol chedy qokchd ar ar or	-
+10	relocate	33	6	0	lokar q okar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	6	0	lokar q okar okar okol ol chedy qokchd arar or	-
+10	relocate	29	6	0	lokar q okar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	6	0	lokar q okar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	6	0	lokar q okar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	6	0	lokar q okar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	6	0	lokar q okar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	6	0	lokar q okarokar okol ol chedy qokchd ar ar or	-
+10	relocate	33	7	0	lokar qo kar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	7	0	lokar qo kar okar okol ol chedy qokchd arar or	-
+10	relocate	29	7	0	lokar qo kar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	7	0	lokar qo kar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	7	0	lokar qo kar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	7	0	lokar qo kar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	7	0	lokar qo kar okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	7	0	lokar qo karokar okol ol chedy qokchd ar ar or	-
+10	relocate	33	8	0	lokar qok ar okar okol ol chedy qokchd ar aror	-
+10	relocate	31	8	0	lokar qok ar okar okol ol chedy qokchd arar or	-
+10	relocate	29	8	0	lokar qok ar okar okol ol chedy qokchdar ar or	-
+10	relocate	24	8	0	lokar qok ar okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	8	0	lokar qok ar okar okol olchedy qokchd ar ar or	-
+10	relocate	18	8	0	lokar qok ar okar okolol chedy qokchd ar ar or	-
+10	relocate	14	8	1	lokar qok ar okarokol ol chedy qokchd ar ar or	14 5 14 1 16 11 10 10 6 3 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	10	8	1	lokar qok arokar okol ol chedy qokchd ar ar or	14 5 14 1 16 11 10 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	33	9	0	lokar qoka r okar okol ol chedy qokchd ar aror	-
+10	relocate	31	9	0	lokar qoka r okar okol ol chedy qokchd arar or	-
+10	relocate	29	9	0	lokar qoka r okar okol ol chedy qokchdar ar or	-
+10	relocate	24	9	0	lokar qoka r okar okol ol chedyqokchd ar ar or	-
+10	relocate	20	9	0	lokar qoka r okar okol olchedy qokchd ar ar or	-
+10	relocate	18	9	0	lokar qoka r okar okolol chedy qokchd ar ar or	-
+10	relocate	14	9	0	lokar qoka r okarokol ol chedy qokchd ar ar or	-
+10	relocate	10	9	0	lokar qoka rokar okol ol chedy qokchd ar ar or	-
+10	relocate	33	11	0	lokar qokar o kar okol ol chedy qokchd ar aror	-
+10	relocate	31	11	0	lokar qokar o kar okol ol chedy qokchd arar or	-
+10	relocate	29	11	0	lokar qokar o kar okol ol chedy qokchdar ar or	-
+10	relocate	24	11	0	lokar qokar o kar okol ol chedyqokchd ar ar or	-
+10	relocate	20	11	0	lokar qokar o kar okol olchedy qokchd ar ar or	-
+10	relocate	18	11	0	lokar qokar o kar okolol chedy qokchd ar ar or	-
+10	relocate	14	11	1	lokar qokar o karokol ol chedy qokchd ar ar or	14 5 14 1 16 11 12 10 16 11 12 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	33	12	0	lokar qokar ok ar okol ol chedy qokchd ar aror	-
+10	relocate	31	12	0	lokar qokar ok ar okol ol chedy qokchd arar or	-
+10	relocate	29	12	0	lokar qokar ok ar okol ol chedy qokchdar ar or	-
+10	relocate	24	12	0	lokar qokar ok ar okol ol chedyqokchd ar ar or	-
+10	relocate	20	12	0	lokar qokar ok ar okol olchedy qokchd ar ar or	-
+10	relocate	18	12	0	lokar qokar ok ar okolol chedy qokchd ar ar or	-
+10	relocate	14	12	2	lokar qokar ok arokol ol chedy qokchd ar ar or	-
+10	relocate	33	13	0	lokar qokar oka r okol ol chedy qokchd ar aror	-
+10	relocate	31	13	0	lokar qokar oka r okol ol chedy qokchd arar or	-
+10	relocate	29	13	0	lokar qokar oka r okol ol chedy qokchdar ar or	-
+10	relocate	24	13	0	lokar qokar oka r okol ol chedyqokchd ar ar or	-
+10	relocate	20	13	0	lokar qokar oka r okol olchedy qokchd ar ar or	-
+10	relocate	18	13	0	lokar qokar oka r okolol chedy qokchd ar ar or	-
+10	relocate	14	13	0	lokar qokar oka rokol ol chedy qokchd ar ar or	-
+10	relocate	33	15	0	lokar qokar okar o kol ol chedy qokchd ar aror	-
+10	relocate	31	15	0	lokar qokar okar o kol ol chedy qokchd arar or	-
+10	relocate	29	15	0	lokar qokar okar o kol ol chedy qokchdar ar or	-
+10	relocate	24	15	0	lokar qokar okar o kol ol chedyqokchd ar ar or	-
+10	relocate	20	15	0	lokar qokar okar o kol olchedy qokchd ar ar or	-
+10	relocate	18	15	0	lokar qokar okar o kolol chedy qokchd ar ar or	-
+10	relocate	33	16	0	lokar qokar okar ok ol ol chedy qokchd ar aror	-
+10	relocate	31	16	4	lokar qokar okar ok ol ol chedy qokchd arar or	-
+10	relocate	29	16	4	lokar qokar okar ok ol ol chedy qokchdar ar or	-
+10	relocate	24	16	0	lokar qokar okar ok ol ol chedyqokchd ar ar or	-
+10	relocate	20	16	0	lokar qokar okar ok ol olchedy qokchd ar ar or	-
+10	relocate	18	16	0	lokar qokar okar ok olol chedy qokchd ar ar or	-
+10	relocate	33	17	0	lokar qokar okar oko l ol chedy qokchd ar aror	-
+10	relocate	31	17	1	lokar qokar okar oko l ol chedy qokchd arar or	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 3 14 10 10
+10	relocate	29	17	1	lokar qokar okar oko l ol chedy qokchdar ar or	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 14 14 10 10
+10	relocate	24	17	0	lokar qokar okar oko l ol chedyqokchd ar ar or	-
+10	relocate	20	17	0	lokar qokar okar oko l olchedy qokchd ar ar or	-
+10	relocate	18	17	0	lokar qokar okar oko lol chedy qokchd ar ar or	-
+10	relocate	33	19	0	lokar qokar okar okol o l chedy qokchd ar aror	-
+10	relocate	31	19	1	lokar qokar okar okol o l chedy qokchd arar or	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 3 14 10 10
+10	relocate	29	19	1	lokar qokar okar okol o l chedy qokchdar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 14 14 10 10
+10	relocate	24	19	0	lokar qokar okar okol o l chedyqokchd ar ar or	-
+10	relocate	20	19	0	lokar qokar okar okol o lchedy qokchd ar ar or	-
+10	relocate	33	21	0	lokar qokar okar okol ol ch edy qokchd ar aror	-
+10	relocate	31	21	1	lokar qokar okar okol ol ch edy qokchd arar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 3 14 10 10
+10	relocate	29	21	1	lokar qokar okar okol ol ch edy qokchdar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 14 14 10 10
+10	relocate	24	21	0	lokar qokar okar okol ol ch edyqokchd ar ar or	-
+10	relocate	33	22	0	lokar qokar okar okol ol che dy qokchd ar aror	-
+10	relocate	31	22	0	lokar qokar okar okol ol che dy qokchd arar or	-
+10	relocate	29	22	0	lokar qokar okar okol ol che dy qokchdar ar or	-
+10	relocate	24	22	0	lokar qokar okar okol ol che dyqokchd ar ar or	-
+10	relocate	33	23	0	lokar qokar okar okol ol ched y qokchd ar aror	-
+10	relocate	31	23	0	lokar qokar okar okol ol ched y qokchd arar or	-
+10	relocate	29	23	0	lokar qokar okar okol ol ched y qokchdar ar or	-
+10	relocate	24	23	0	lokar qokar okar okol ol ched yqokchd ar ar or	-
+10	relocate	33	25	0	lokar qokar okar okol ol chedy q okchd ar aror	-
+10	relocate	31	25	0	lokar qokar okar okol ol chedy q okchd arar or	-
+10	relocate	29	25	0	lokar qokar okar okol ol chedy q okchdar ar or	-
+10	relocate	33	26	0	lokar qokar okar okol ol chedy qo kchd ar aror	-
+10	relocate	31	26	0	lokar qokar okar okol ol chedy qo kchd arar or	-
+10	relocate	29	26	0	lokar qokar okar okol ol chedy qo kchdar ar or	-
+10	relocate	33	27	0	lokar qokar okar okol ol chedy qok chd ar aror	-
+10	relocate	31	27	0	lokar qokar okar okol ol chedy qok chd arar or	-
+10	relocate	29	27	1	lokar qokar okar okol ol chedy qok chdar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 13 7 12 3 10 10
+10	relocate	33	28	0	lokar qokar okar okol ol chedy qokch d ar aror	-
+10	relocate	31	28	0	lokar qokar okar okol ol chedy qokch d arar or	-
+10	relocate	29	28	1	lokar qokar okar okol ol chedy qokch dar ar or	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 7 12 3 10 10
+10	relocate	33	30	0	lokar qokar okar okol ol chedy qokchd a r aror	-
+10	relocate	31	30	0	lokar qokar okar okol ol chedy qokchd a rar or	-
+10	relocate	33	32	0	lokar qokar okar okol ol chedy qokchd ar a ror	-
+10	relocate	33	34	0	lokar qokar okar okol ol chedy qokchd ar aro r	-
+10	relocate	31	32	0	lokar qokar okar okol ol chedy qokchd ara r or	-
+10	relocate	31	34	0	lokar qokar okar okol ol chedy qokchd arar o r	-
+10	relocate	29	30	0	lokar qokar okar okol ol chedy qokchda r ar or	-
+10	relocate	29	32	0	lokar qokar okar okol ol chedy qokchdar a r or	-
+10	relocate	29	34	0	lokar qokar okar okol ol chedy qokchdar ar o r	-
+10	relocate	24	25	0	lokar qokar okar okol ol chedyq okchd ar ar or	-
+10	relocate	24	26	0	lokar qokar okar okol ol chedyqo kchd ar ar or	-
+10	relocate	24	27	0	lokar qokar okar okol ol chedyqok chd ar ar or	-
+10	relocate	24	28	0	lokar qokar okar okol ol chedyqokch d ar ar or	-
+10	relocate	24	30	0	lokar qokar okar okol ol chedyqokchd a r ar or	-
+10	relocate	24	32	0	lokar qokar okar okol ol chedyqokchd ar a r or	-
+10	relocate	24	34	0	lokar qokar okar okol ol chedyqokchd ar ar o r	-
+10	relocate	20	21	0	lokar qokar okar okol olch edy qokchd ar ar or	-
+10	relocate	20	22	0	lokar qokar okar okol olche dy qokchd ar ar or	-
+10	relocate	20	23	0	lokar qokar okar okol olched y qokchd ar ar or	-
+10	relocate	20	25	0	lokar qokar okar okol olchedy q okchd ar ar or	-
+10	relocate	20	26	0	lokar qokar okar okol olchedy qo kchd ar ar or	-
+10	relocate	20	27	0	lokar qokar okar okol olchedy qok chd ar ar or	-
+10	relocate	20	28	0	lokar qokar okar okol olchedy qokch d ar ar or	-
+10	relocate	20	30	0	lokar qokar okar okol olchedy qokchd a r ar or	-
+10	relocate	20	32	0	lokar qokar okar okol olchedy qokchd ar a r or	-
+10	relocate	20	34	0	lokar qokar okar okol olchedy qokchd ar ar o r	-
+10	relocate	18	19	0	lokar qokar okar okolo l chedy qokchd ar ar or	-
+10	relocate	18	21	0	lokar qokar okar okolol ch edy qokchd ar ar or	-
+10	relocate	18	22	0	lokar qokar okar okolol che dy qokchd ar ar or	-
+10	relocate	18	23	0	lokar qokar okar okolol ched y qokchd ar ar or	-
+10	relocate	18	25	0	lokar qokar okar okolol chedy q okchd ar ar or	-
+10	relocate	18	26	0	lokar qokar okar okolol chedy qo kchd ar ar or	-
+10	relocate	18	27	0	lokar qokar okar okolol chedy qok chd ar ar or	-
+10	relocate	18	28	0	lokar qokar okar okolol chedy qokch d ar ar or	-
+10	relocate	18	30	0	lokar qokar okar okolol chedy qokchd a r ar or	-
+10	relocate	18	32	0	lokar qokar okar okolol chedy qokchd ar a r or	-
+10	relocate	18	34	0	lokar qokar okar okolol chedy qokchd ar ar o r	-
+10	relocate	14	15	0	lokar qokar okaro kol ol chedy qokchd ar ar or	-
+10	relocate	14	16	2	lokar qokar okarok ol ol chedy qokchd ar ar or	-
+10	relocate	14	17	1	lokar qokar okaroko l ol chedy qokchd ar ar or	14 5 14 1 16 11 12 10 6 3 6 10 7 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	14	19	1	lokar qokar okarokol o l chedy qokchd ar ar or	14 5 14 1 16 11 12 10 6 3 6 10 14 10 7 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	14	21	1	lokar qokar okarokol ol ch edy qokchd ar ar or	14 5 14 1 16 11 12 10 6 3 6 10 14 10 14 12 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	14	22	0	lokar qokar okarokol ol che dy qokchd ar ar or	-
+10	relocate	14	23	0	lokar qokar okarokol ol ched y qokchd ar ar or	-
+10	relocate	14	25	0	lokar qokar okarokol ol chedy q okchd ar ar or	-
+10	relocate	14	26	0	lokar qokar okarokol ol chedy qo kchd ar ar or	-
+10	relocate	14	27	0	lokar qokar okarokol ol chedy qok chd ar ar or	-
+10	relocate	14	28	0	lokar qokar okarokol ol chedy qokch d ar ar or	-
+10	relocate	14	30	0	lokar qokar okarokol ol chedy qokchd a r ar or	-
+10	relocate	14	32	0	lokar qokar okarokol ol chedy qokchd ar a r or	-
+10	relocate	14	34	0	lokar qokar okarokol ol chedy qokchd ar ar o r	-
+10	relocate	10	11	0	lokar qokaro kar okol ol chedy qokchd ar ar or	-
+10	relocate	10	12	1	lokar qokarok ar okol ol chedy qokchd ar ar or	14 5 14 1 16 11 12 6 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	10	13	0	lokar qokaroka r okol ol chedy qokchd ar ar or	-
+10	relocate	10	15	0	lokar qokarokar o kol ol chedy qokchd ar ar or	-
+10	relocate	10	16	1	lokar qokarokar ok ol ol chedy qokchd ar ar or	14 5 14 1 16 11 12 6 11 10 10 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10
+10	relocate	10	17	0	lokar qokarokar oko l ol chedy qokchd ar ar or	-
+10	relocate	10	19	0	lokar qokarokar okol o l chedy qokchd ar ar or	-
+10	relocate	10	21	0	lokar qokarokar okol ol ch edy qokchd ar ar or	-
+10	relocate	10	22	0	lokar qokarokar okol ol che dy qokchd ar ar or	-
+10	relocate	10	23	0	lokar qokarokar okol ol ched y qokchd ar ar or	-
+10	relocate	10	25	0	lokar qokarokar okol ol chedy q okchd ar ar or	-
+10	relocate	10	26	0	lokar qokarokar okol ol chedy qo kchd ar ar or	-
+10	relocate	10	27	0	lokar qokarokar okol ol chedy qok chd ar ar or	-
+10	relocate	10	28	0	lokar qokarokar okol ol chedy qokch d ar ar or	-
+10	relocate	10	30	0	lokar qokarokar okol ol chedy qokchd a r ar or	-
+10	relocate	10	32	0	lokar qokarokar okol ol chedy qokchd ar a r or	-
+10	relocate	10	34	0	lokar qokarokar okol ol chedy qokchd ar ar o r	-
+10	relocate	5	6	0	lokarq okar okar okol ol chedy qokchd ar ar or	-
+10	relocate	5	7	0	lokarqo kar okar okol ol chedy qokchd ar ar or	-
+10	relocate	5	8	0	lokarqok ar okar okol ol chedy qokchd ar ar or	-
+10	relocate	5	9	0	lokarqoka r okar okol ol chedy qokchd ar ar or	-
+10	relocate	5	11	0	lokarqokar o kar okol ol chedy qokchd ar ar or	-
+10	relocate	5	12	0	lokarqokar ok ar okol ol chedy qokchd ar ar or	-
+10	relocate	5	13	0	lokarqokar oka r okol ol chedy qokchd ar ar or	-
+10	relocate	5	15	0	lokarqokar okar o kol ol chedy qokchd ar ar or	-
+10	relocate	5	16	0	lokarqokar okar ok ol ol chedy qokchd ar ar or	-
+10	relocate	5	17	0	lokarqokar okar oko l ol chedy qokchd ar ar or	-
+10	relocate	5	19	0	lokarqokar okar okol o l chedy qokchd ar ar or	-
+10	relocate	5	21	0	lokarqokar okar okol ol ch edy qokchd ar ar or	-
+10	relocate	5	22	0	lokarqokar okar okol ol che dy qokchd ar ar or	-
+10	relocate	5	23	0	lokarqokar okar okol ol ched y qokchd ar ar or	-
+10	relocate	5	25	0	lokarqokar okar okol ol chedy q okchd ar ar or	-
+10	relocate	5	26	0	lokarqokar okar okol ol chedy qo kchd ar ar or	-
+10	relocate	5	27	0	lokarqokar okar okol ol chedy qok chd ar ar or	-
+10	relocate	5	28	0	lokarqokar okar okol ol chedy qokch d ar ar or	-
+10	relocate	5	30	0	lokarqokar okar okol ol chedy qokchd a r ar or	-
+10	relocate	5	32	0	lokarqokar okar okol ol chedy qokchd ar a r or	-
+10	relocate	5	34	0	lokarqokar okar okol ol chedy qokchd ar ar o r	-
+11	delete	35	-	0	lokar qokar okar okol ol chedy qokchd ar ar ordam	-
+11	delete	33	-	0	lokar qokar okar okol ol chedy qokchd ar aror dam	-
+11	delete	31	-	1	lokar qokar okar okol ol chedy qokchd arar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 14 10 10 7 2
+11	delete	29	-	1	lokar qokar okar okol ol chedy qokchdar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 14 14 10 10 7 2
+11	delete	24	-	0	lokar qokar okar okol ol chedyqokchd ar ar or dam	-
+11	delete	20	-	0	lokar qokar okar okol olchedy qokchd ar ar or dam	-
+11	delete	18	-	0	lokar qokar okar okolol chedy qokchd ar ar or dam	-
+11	delete	14	-	1	lokar qokar okarokol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 10 6 3 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	delete	10	-	0	lokar qokarokar okol ol chedy qokchd ar ar or dam	-
+11	delete	5	-	0	lokarqokar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	1	0	l okar qokar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	2	0	lo kar qokar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	3	0	lok ar qokar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	4	0	loka r qokar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	6	0	lokar q okar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	7	0	lokar qo kar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	8	0	lokar qok ar okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	9	0	lokar qoka r okar okol ol chedy qokchd ar ar or dam	-
+11	add	-	11	0	lokar qokar o kar okol ol chedy qokchd ar ar or dam	-
+11	add	-	12	0	lokar qokar ok ar okol ol chedy qokchd ar ar or dam	-
+11	add	-	13	0	lokar qokar oka r okol ol chedy qokchd ar ar or dam	-
+11	add	-	15	0	lokar qokar okar o kol ol chedy qokchd ar ar or dam	-
+11	add	-	16	4	lokar qokar okar ok ol ol chedy qokchd ar ar or dam	-
+11	add	-	17	1	lokar qokar okar oko l ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	add	-	19	1	lokar qokar okar okol o l chedy qokchd ar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	add	-	21	1	lokar qokar okar okol ol ch edy qokchd ar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	add	-	22	0	lokar qokar okar okol ol che dy qokchd ar ar or dam	-
+11	add	-	23	0	lokar qokar okar okol ol ched y qokchd ar ar or dam	-
+11	add	-	25	0	lokar qokar okar okol ol chedy q okchd ar ar or dam	-
+11	add	-	26	0	lokar qokar okar okol ol chedy qo kchd ar ar or dam	-
+11	add	-	27	0	lokar qokar okar okol ol chedy qok chd ar ar or dam	-
+11	add	-	28	0	lokar qokar okar okol ol chedy qokch d ar ar or dam	-
+11	add	-	30	0	lokar qokar okar okol ol chedy qokchd a r ar or dam	-
+11	add	-	32	0	lokar qokar okar okol ol chedy qokchd ar a r or dam	-
+11	add	-	34	0	lokar qokar okar okol ol chedy qokchd ar ar o r dam	-
+11	add	-	36	0	lokar qokar okar okol ol chedy qokchd ar ar or d am	-
+11	add	-	37	0	lokar qokar okar okol ol chedy qokchd ar ar or da m	-
+11	move	5	4	0	loka rqokar okar okol ol chedy qokchd ar ar or dam	-
+11	move	10	9	0	lokar qoka rokar okol ol chedy qokchd ar ar or dam	-
+11	move	14	13	0	lokar qokar oka rokol ol chedy qokchd ar ar or dam	-
+11	move	18	17	0	lokar qokar okar oko lol chedy qokchd ar ar or dam	-
+11	move	20	19	0	lokar qokar okar okol o lchedy qokchd ar ar or dam	-
+11	move	24	23	0	lokar qokar okar okol ol ched yqokchd ar ar or dam	-
+11	move	29	28	1	lokar qokar okar okol ol chedy qokch dar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 7 12 3 10 10 7 2
+11	move	31	30	0	lokar qokar okar okol ol chedy qokchd a rar or dam	-
+11	move	33	32	0	lokar qokar okar okol ol chedy qokchd ar a ror dam	-
+11	move	35	34	0	lokar qokar okar okol ol chedy qokchd ar ar o rdam	-
+11	move	35	36	0	lokar qokar okar okol ol chedy qokchd ar ar ord am	-
+11	move	33	34	0	lokar qokar okar okol ol chedy qokchd ar aro r dam	-
+11	move	31	32	0	lokar qokar okar okol ol chedy qokchd ara r or dam	-
+11	move	29	30	0	lokar qokar okar okol ol chedy qokchda r ar or dam	-
+11	move	24	25	0	lokar qokar okar okol ol chedyq okchd ar ar or dam	-
+11	move	20	21	0	lokar qokar okar okol olch edy qokchd ar ar or dam	-
+11	move	18	19	0	lokar qokar okar okolo l chedy qokchd ar ar or dam	-
+11	move	14	15	0	lokar qokar okaro kol ol chedy qokchd ar ar or dam	-
+11	move	10	11	0	lokar qokaro kar okol ol chedy qokchd ar ar or dam	-
+11	move	5	6	0	lokarq okar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	1	0	l okar qokar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	1	0	l okar qokar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	1	0	l okar qokar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	1	0	l okar qokar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	1	0	l okar qokar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	1	0	l okar qokar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	1	0	l okar qokar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	1	4	l okar qokar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	1	2	l okar qokarokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	1	2	l okarqokar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	2	0	lo kar qokar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	2	0	lo kar qokar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	2	0	lo kar qokar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	2	0	lo kar qokar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	2	0	lo kar qokar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	2	0	lo kar qokar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	2	0	lo kar qokar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	2	0	lo kar qokar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	2	0	lo kar qokarokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	2	0	lo karqokar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	3	0	lok ar qokar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	3	0	lok ar qokar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	3	0	lok ar qokar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	3	0	lok ar qokar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	3	0	lok ar qokar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	3	0	lok ar qokar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	3	0	lok ar qokar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	3	2	lok ar qokar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	3	1	lok ar qokarokar okol ol chedy qokchd ar ar or dam	14 5 3 1 6 11 10 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	5	3	1	lok arqokar okar okol ol chedy qokchd ar ar or dam	14 5 3 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	35	4	0	loka r qokar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	4	0	loka r qokar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	4	0	loka r qokar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	4	0	loka r qokar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	4	0	loka r qokar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	4	0	loka r qokar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	4	0	loka r qokar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	4	0	loka r qokar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	4	0	loka r qokarokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	4	0	loka rqokar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	6	0	lokar q okar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	6	0	lokar q okar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	6	0	lokar q okar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	6	0	lokar q okar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	6	0	lokar q okar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	6	0	lokar q okar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	6	0	lokar q okar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	6	0	lokar q okar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	6	0	lokar q okarokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	7	0	lokar qo kar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	7	0	lokar qo kar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	7	0	lokar qo kar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	7	0	lokar qo kar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	7	0	lokar qo kar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	7	0	lokar qo kar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	7	0	lokar qo kar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	7	0	lokar qo kar okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	7	0	lokar qo karokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	8	0	lokar qok ar okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	8	0	lokar qok ar okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	8	0	lokar qok ar okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	8	0	lokar qok ar okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	8	0	lokar qok ar okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	8	0	lokar qok ar okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	8	0	lokar qok ar okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	8	1	lokar qok ar okarokol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 10 10 6 3 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	10	8	1	lokar qok arokar okol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 10 5 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	35	9	0	lokar qoka r okar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	9	0	lokar qoka r okar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	9	0	lokar qoka r okar okol ol chedy qokchd arar or dam	-
+11	relocate	29	9	0	lokar qoka r okar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	9	0	lokar qoka r okar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	9	0	lokar qoka r okar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	9	0	lokar qoka r okar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	9	0	lokar qoka r okarokol ol chedy qokchd ar ar or dam	-
+11	relocate	10	9	0	lokar qoka rokar okol ol chedy qokchd ar ar or dam	-
+11	relocate	35	11	0	lokar qokar o kar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	11	0	lokar qokar o kar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	11	0	lokar qokar o kar okol ol chedy qokchd arar or dam	-
+11	relocate	29	11	0	lokar qokar o kar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	11	0	lokar qokar o kar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	11	0	lokar qokar o kar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	11	0	lokar qokar o kar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	11	1	lokar qokar o karokol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 10 16 11 12 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	35	12	0	lokar qokar ok ar okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	12	0	lokar qokar ok ar okol ol chedy qokchd ar aror dam	-
+11	relocate	31	12	0	lokar qokar ok ar okol ol chedy qokchd arar or dam	-
+11	relocate	29	12	0	lokar qokar ok ar okol ol chedy qokchdar ar or dam	-
+11	relocate	24	12	0	lokar qokar ok ar okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	12	0	lokar qokar ok ar okol olchedy qokchd ar ar or dam	-
+11	relocate	18	12	0	lokar qokar ok ar okolol chedy qokchd ar ar or dam	-
+11	relocate	14	12	2	lokar qokar ok arokol ol chedy qokchd ar ar or dam	-
+11	relocate	35	13	0	lokar qokar oka r okol ol chedy qokchd ar ar ordam	-
+11	relocate	33	13	0	lokar qokar oka r okol ol chedy qokchd ar aror dam	-
+11	relocate	31	13	0	lokar qokar oka r okol ol chedy qokchd arar or dam	-
+11	relocate	29	13	0	lokar qokar oka r okol ol chedy qokchdar ar or dam	-
+11	relocate	24	13	0	lokar qokar oka r okol ol chedyqokchd ar ar or dam	-
+11	relocate	20	13	0	lokar qokar oka r okol olchedy qokchd ar ar or dam	-
+11	relocate	18	13	0	lokar qokar oka r okolol chedy qokchd ar ar or dam	-
+11	relocate	14	13	0	lokar qokar oka rokol ol chedy qokchd ar ar or dam	-
+11	relocate	35	15	0	lokar qokar okar o kol ol chedy qokchd ar ar ordam	-
+11	relocate	33	15	0	lokar qokar okar o kol ol chedy qokchd ar aror dam	-
+11	relocate	31	15	0	lokar qokar okar o kol ol chedy qokchd arar or dam	-
+11	relocate	29	15	0	lokar qokar okar o kol ol chedy qokchdar ar or dam	-
+11	relocate	24	15	0	lokar qokar okar o kol ol chedyqokchd ar ar or dam	-
+11	relocate	20	15	0	lokar qokar okar o kol olchedy qokchd ar ar or dam	-
+11	relocate	18	15	0	lokar qokar okar o kolol chedy qokchd ar ar or dam	-
+11	relocate	35	16	0	lokar qokar okar ok ol ol chedy qokchd ar ar ordam	-
+11	relocate	33	16	0	lokar qokar okar ok ol ol chedy qokchd ar aror dam	-
+11	relocate	31	16	4	lokar qokar okar ok ol ol chedy qokchd arar or dam	-
+11	relocate	29	16	4	lokar qokar okar ok ol ol chedy qokchdar ar or dam	-
+11	relocate	24	16	0	lokar qokar okar ok ol ol chedyqokchd ar ar or dam	-
+11	relocate	20	16	0	lokar qokar okar ok ol olchedy qokchd ar ar or dam	-
+11	relocate	18	16	0	lokar qokar okar ok olol chedy qokchd ar ar or dam	-
+11	relocate	35	17	0	lokar qokar okar oko l ol chedy qokchd ar ar ordam	-
+11	relocate	33	17	0	lokar qokar okar oko l ol chedy qokchd ar aror dam	-
+11	relocate	31	17	1	lokar qokar okar oko l ol chedy qokchd arar or dam	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 3 14 10 10 7 2
+11	relocate	29	17	1	lokar qokar okar oko l ol chedy qokchdar ar or dam	14 5 14 1 16 11 12 5 14 6 10 7 10 14 13 1 10 16 1 16 12 10 14 14 10 10 7 2
+11	relocate	24	17	0	lokar qokar okar oko l ol chedyqokchd ar ar or dam	-
+11	relocate	20	17	0	lokar qokar okar oko l olchedy qokchd ar ar or dam	-
+11	relocate	18	17	0	lokar qokar okar oko lol chedy qokchd ar ar or dam	-
+11	relocate	35	19	0	lokar qokar okar okol o l chedy qokchd ar ar ordam	-
+11	relocate	33	19	0	lokar qokar okar okol o l chedy qokchd ar aror dam	-
+11	relocate	31	19	1	lokar qokar okar okol o l chedy qokchd arar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 3 14 10 10 7 2
+11	relocate	29	19	1	lokar qokar okar okol o l chedy qokchdar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 7 13 1 10 16 1 16 12 10 14 14 10 10 7 2
+11	relocate	24	19	0	lokar qokar okar okol o l chedyqokchd ar ar or dam	-
+11	relocate	20	19	0	lokar qokar okar okol o lchedy qokchd ar ar or dam	-
+11	relocate	35	21	0	lokar qokar okar okol ol ch edy qokchd ar ar ordam	-
+11	relocate	33	21	0	lokar qokar okar okol ol ch edy qokchd ar aror dam	-
+11	relocate	31	21	1	lokar qokar okar okol ol ch edy qokchd arar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 3 14 10 10 7 2
+11	relocate	29	21	1	lokar qokar okar okol ol ch edy qokchdar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 12 1 10 16 1 16 12 10 14 14 10 10 7 2
+11	relocate	24	21	0	lokar qokar okar okol ol ch edyqokchd ar ar or dam	-
+11	relocate	35	22	0	lokar qokar okar okol ol che dy qokchd ar ar ordam	-
+11	relocate	33	22	0	lokar qokar okar okol ol che dy qokchd ar aror dam	-
+11	relocate	31	22	0	lokar qokar okar okol ol che dy qokchd arar or dam	-
+11	relocate	29	22	0	lokar qokar okar okol ol che dy qokchdar ar or dam	-
+11	relocate	24	22	0	lokar qokar okar okol ol che dyqokchd ar ar or dam	-
+11	relocate	35	23	0	lokar qokar okar okol ol ched y qokchd ar ar ordam	-
+11	relocate	33	23	0	lokar qokar okar okol ol ched y qokchd ar aror dam	-
+11	relocate	31	23	0	lokar qokar okar okol ol ched y qokchd arar or dam	-
+11	relocate	29	23	0	lokar qokar okar okol ol ched y qokchdar ar or dam	-
+11	relocate	24	23	0	lokar qokar okar okol ol ched yqokchd ar ar or dam	-
+11	relocate	35	25	0	lokar qokar okar okol ol chedy q okchd ar ar ordam	-
+11	relocate	33	25	0	lokar qokar okar okol ol chedy q okchd ar aror dam	-
+11	relocate	31	25	0	lokar qokar okar okol ol chedy q okchd arar or dam	-
+11	relocate	29	25	0	lokar qokar okar okol ol chedy q okchdar ar or dam	-
+11	relocate	35	26	0	lokar qokar okar okol ol chedy qo kchd ar ar ordam	-
+11	relocate	33	26	0	lokar qokar okar okol ol chedy qo kchd ar aror dam	-
+11	relocate	31	26	0	lokar qokar okar okol ol chedy qo kchd arar or dam	-
+11	relocate	29	26	0	lokar qokar okar okol ol chedy qo kchdar ar or dam	-
+11	relocate	35	27	0	lokar qokar okar okol ol chedy qok chd ar ar ordam	-
+11	relocate	33	27	0	lokar qokar okar okol ol chedy qok chd ar aror dam	-
+11	relocate	31	27	0	lokar qokar okar okol ol chedy qok chd arar or dam	-
+11	relocate	29	27	1	lokar qokar okar okol ol chedy qok chdar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 13 7 12 3 10 10 7 2
+11	relocate	35	28	0	lokar qokar okar okol ol chedy qokch d ar ar ordam	-
+11	relocate	33	28	0	lokar qokar okar okol ol chedy qokch d ar aror dam	-
+11	relocate	31	28	0	lokar qokar okar okol ol chedy qokch d arar or dam	-
+11	relocate	29	28	1	lokar qokar okar okol ol chedy qokch dar ar or dam	14 5 14 1 16 11 12 5 14 6 10 14 10 14 13 1 10 16 1 16 12 7 12 3 10 10 7 2
+11	relocate	35	30	0	lokar qokar okar okol ol chedy qokchd a r ar ordam	-
+11	relocate	33	30	0	lokar qokar okar okol ol chedy qokchd a r aror dam	-
+11	relocate	31	30	0	lokar qokar okar okol ol chedy qokchd a rar or dam	-
+11	relocate	35	32	0	lokar qokar okar okol ol chedy qokchd ar a r ordam	-
+11	relocate	33	32	0	lokar qokar okar okol ol chedy qokchd ar a ror dam	-
+11	relocate	35	34	0	lokar qokar okar okol ol chedy qokchd ar ar o rdam	-
+11	relocate	35	36	0	lokar qokar okar okol ol chedy qokchd ar ar ord am	-
+11	relocate	35	37	0	lokar qokar okar okol ol chedy qokchd ar ar orda m	-
+11	relocate	33	34	0	lokar qokar okar okol ol chedy qokchd ar aro r dam	-
+11	relocate	33	36	0	lokar qokar okar okol ol chedy qokchd ar aror d am	-
+11	relocate	33	37	0	lokar qokar okar okol ol chedy qokchd ar aror da m	-
+11	relocate	31	32	0	lokar qokar okar okol ol chedy qokchd ara r or dam	-
+11	relocate	31	34	0	lokar qokar okar okol ol chedy qokchd arar o r dam	-
+11	relocate	31	36	0	lokar qokar okar okol ol chedy qokchd arar or d am	-
+11	relocate	31	37	0	lokar qokar okar okol ol chedy qokchd arar or da m	-
+11	relocate	29	30	0	lokar qokar okar okol ol chedy qokchda r ar or dam	-
+11	relocate	29	32	0	lokar qokar okar okol ol chedy qokchdar a r or dam	-
+11	relocate	29	34	0	lokar qokar okar okol ol chedy qokchdar ar o r dam	-
+11	relocate	29	36	0	lokar qokar okar okol ol chedy qokchdar ar or d am	-
+11	relocate	29	37	0	lokar qokar okar okol ol chedy qokchdar ar or da m	-
+11	relocate	24	25	0	lokar qokar okar okol ol chedyq okchd ar ar or dam	-
+11	relocate	24	26	0	lokar qokar okar okol ol chedyqo kchd ar ar or dam	-
+11	relocate	24	27	0	lokar qokar okar okol ol chedyqok chd ar ar or dam	-
+11	relocate	24	28	0	lokar qokar okar okol ol chedyqokch d ar ar or dam	-
+11	relocate	24	30	0	lokar qokar okar okol ol chedyqokchd a r ar or dam	-
+11	relocate	24	32	0	lokar qokar okar okol ol chedyqokchd ar a r or dam	-
+11	relocate	24	34	0	lokar qokar okar okol ol chedyqokchd ar ar o r dam	-
+11	relocate	24	36	0	lokar qokar okar okol ol chedyqokchd ar ar or d am	-
+11	relocate	24	37	0	lokar qokar okar okol ol chedyqokchd ar ar or da m	-
+11	relocate	20	21	0	lokar qokar okar okol olch edy qokchd ar ar or dam	-
+11	relocate	20	22	0	lokar qokar okar okol olche dy qokchd ar ar or dam	-
+11	relocate	20	23	0	lokar qokar okar okol olched y qokchd ar ar or dam	-
+11	relocate	20	25	0	lokar qokar okar okol olchedy q okchd ar ar or dam	-
+11	relocate	20	26	0	lokar qokar okar okol olchedy qo kchd ar ar or dam	-
+11	relocate	20	27	0	lokar qokar okar okol olchedy qok chd ar ar or dam	-
+11	relocate	20	28	0	lokar qokar okar okol olchedy qokch d ar ar or dam	-
+11	relocate	20	30	0	lokar qokar okar okol olchedy qokchd a r ar or dam	-
+11	relocate	20	32	0	lokar qokar okar okol olchedy qokchd ar a r or dam	-
+11	relocate	20	34	0	lokar qokar okar okol olchedy qokchd ar ar o r dam	-
+11	relocate	20	36	0	lokar qokar okar okol olchedy qokchd ar ar or d am	-
+11	relocate	20	37	0	lokar qokar okar okol olchedy qokchd ar ar or da m	-
+11	relocate	18	19	0	lokar qokar okar okolo l chedy qokchd ar ar or dam	-
+11	relocate	18	21	0	lokar qokar okar okolol ch edy qokchd ar ar or dam	-
+11	relocate	18	22	0	lokar qokar okar okolol che dy qokchd ar ar or dam	-
+11	relocate	18	23	0	lokar qokar okar okolol ched y qokchd ar ar or dam	-
+11	relocate	18	25	0	lokar qokar okar okolol chedy q okchd ar ar or dam	-
+11	relocate	18	26	0	lokar qokar okar okolol chedy qo kchd ar ar or dam	-
+11	relocate	18	27	0	lokar qokar okar okolol chedy qok chd ar ar or dam	-
+11	relocate	18	28	0	lokar qokar okar okolol chedy qokch d ar ar or dam	-
+11	relocate	18	30	0	lokar qokar okar okolol chedy qokchd a r ar or dam	-
+11	relocate	18	32	0	lokar qokar okar okolol chedy qokchd ar a r or dam	-
+11	relocate	18	34	0	lokar qokar okar okolol chedy qokchd ar ar o r dam	-
+11	relocate	18	36	0	lokar qokar okar okolol chedy qokchd ar ar or d am	-
+11	relocate	18	37	0	lokar qokar okar okolol chedy qokchd ar ar or da m	-
+11	relocate	14	15	0	lokar qokar okaro kol ol chedy qokchd ar ar or dam	-
+11	relocate	14	16	2	lokar qokar okarok ol ol chedy qokchd ar ar or dam	-
+11	relocate	14	17	1	lokar qokar okaroko l ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 10 6 3 6 10 7 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	14	19	1	lokar qokar okarokol o l chedy qokchd ar ar or dam	14 5 14 1 16 11 12 10 6 3 6 10 14 10 7 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	14	21	1	lokar qokar okarokol ol ch edy qokchd ar ar or dam	14 5 14 1 16 11 12 10 6 3 6 10 14 10 14 12 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	14	22	0	lokar qokar okarokol ol che dy qokchd ar ar or dam	-
+11	relocate	14	23	0	lokar qokar okarokol ol ched y qokchd ar ar or dam	-
+11	relocate	14	25	0	lokar qokar okarokol ol chedy q okchd ar ar or dam	-
+11	relocate	14	26	0	lokar qokar okarokol ol chedy qo kchd ar ar or dam	-
+11	relocate	14	27	0	lokar qokar okarokol ol chedy qok chd ar ar or dam	-
+11	relocate	14	28	0	lokar qokar okarokol ol chedy qokch d ar ar or dam	-
+11	relocate	14	30	0	lokar qokar okarokol ol chedy qokchd a r ar or dam	-
+11	relocate	14	32	0	lokar qokar okarokol ol chedy qokchd ar a r or dam	-
+11	relocate	14	34	0	lokar qokar okarokol ol chedy qokchd ar ar o r dam	-
+11	relocate	14	36	0	lokar qokar okarokol ol chedy qokchd ar ar or d am	-
+11	relocate	14	37	0	lokar qokar okarokol ol chedy qokchd ar ar or da m	-
+11	relocate	10	11	0	lokar qokaro kar okol ol chedy qokchd ar ar or dam	-
+11	relocate	10	12	1	lokar qokarok ar okol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 6 14 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	10	13	0	lokar qokaroka r okol ol chedy qokchd ar ar or dam	-
+11	relocate	10	15	0	lokar qokarokar o kol ol chedy qokchd ar ar or dam	-
+11	relocate	10	16	1	lokar qokarokar ok ol ol chedy qokchd ar ar or dam	14 5 14 1 16 11 12 6 11 10 10 6 10 14 10 14 13 1 10 16 1 16 12 10 3 3 10 10 7 2
+11	relocate	10	17	0	lokar qokarokar oko l ol chedy qokchd ar ar or dam	-
+11	relocate	10	19	0	lokar qokarokar okol o l chedy qokchd ar ar or dam	-
+11	relocate	10	21	0	lokar qokarokar okol ol ch edy qokchd ar ar or dam	-
+11	relocate	10	22	0	lokar qokarokar okol ol che dy qokchd ar ar or dam	-
+11	relocate	10	23	0	lokar qokarokar okol ol ched y qokchd ar ar or dam	-
+11	relocate	10	25	0	lokar qokarokar okol ol chedy q okchd ar ar or dam	-
+11	relocate	10	26	0	lokar qokarokar okol ol chedy qo kchd ar ar or dam	-
+11	relocate	10	27	0	lokar qokarokar okol ol chedy qok chd ar ar or dam	-
+11	relocate	10	28	0	lokar qokarokar okol ol chedy qokch d ar ar or dam	-
+11	relocate	10	30	0	lokar qokarokar okol ol chedy qokchd a r ar or dam	-
+11	relocate	10	32	0	lokar qokarokar okol ol chedy qokchd ar a r or dam	-
+11	relocate	10	34	0	lokar qokarokar okol ol chedy qokchd ar ar o r dam	-
+11	relocate	10	36	0	lokar qokarokar okol ol chedy qokchd ar ar or d am	-
+11	relocate	10	37	0	lokar qokarokar okol ol chedy qokchd ar ar or da m	-
+11	relocate	5	6	0	lokarq okar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	7	0	lokarqo kar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	8	0	lokarqok ar okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	9	0	lokarqoka r okar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	11	0	lokarqokar o kar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	12	0	lokarqokar ok ar okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	13	0	lokarqokar oka r okol ol chedy qokchd ar ar or dam	-
+11	relocate	5	15	0	lokarqokar okar o kol ol chedy qokchd ar ar or dam	-
+11	relocate	5	16	0	lokarqokar okar ok ol ol chedy qokchd ar ar or dam	-
+11	relocate	5	17	0	lokarqokar okar oko l ol chedy qokchd ar ar or dam	-
+11	relocate	5	19	0	lokarqokar okar okol o l chedy qokchd ar ar or dam	-
+11	relocate	5	21	0	lokarqokar okar okol ol ch edy qokchd ar ar or dam	-
+11	relocate	5	22	0	lokarqokar okar okol ol che dy qokchd ar ar or dam	-
+11	relocate	5	23	0	lokarqokar okar okol ol ched y qokchd ar ar or dam	-
+11	relocate	5	25	0	lokarqokar okar okol ol chedy q okchd ar ar or dam	-
+11	relocate	5	26	0	lokarqokar okar okol ol chedy qo kchd ar ar or dam	-
+11	relocate	5	27	0	lokarqokar okar okol ol chedy qok chd ar ar or dam	-
+11	relocate	5	28	0	lokarqokar okar okol ol chedy qokch d ar ar or dam	-
+11	relocate	5	30	0	lokarqokar okar okol ol chedy qokchd a r ar or dam	-
+11	relocate	5	32	0	lokarqokar okar okol ol chedy qokchd ar a r or dam	-
+11	relocate	5	34	0	lokarqokar okar okol ol chedy qokchd ar ar o r dam	-
+11	relocate	5	36	0	lokarqokar okar okol ol chedy qokchd ar ar or d am	-
+11	relocate	5	37	0	lokarqokar okar okol ol chedy qokchd ar ar or da m	-
