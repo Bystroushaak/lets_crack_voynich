@@ -97,6 +97,33 @@ preserving the counts of initial and final signs, and the median
 drops to 7,714 (range 7,626–7,773). The real cost is 7,489.
 Much of the first difference tracks word edges. [Controls](nulls.tsv)
 
+### Follow-up on 18 December 2026
+
+**The apparent advantage largely disappears when the control
+preserves triples.** [ArcticWinter's independent check in PR #16](../2026-12-18_i586_reader_limits/README.md)
+marks whether each sign has a reset site before and after it,
+then rearranges the line while preserving every marked three-sign
+sequence and its count. The median cost is **7,495** (7,450–7,525).
+The difference from 7,489 falls from 225 to six. Of 39 rearrangements,
+15 cost as little as the manuscript or less. The shortest table
+scores 10,106 against a median of 10,113. The walks are not uniform
+samples. These counts give no convincing evidence for the reader
+beyond that local structure.
+
+The same contribution requires **one path** through three consecutive
+words using the fixed lookahead rule below, with no reset or escape.
+Of 400 ZL triples that pass both separate pair checks, 312 have a
+consistent path, against 301.2 expected under the matched control.
+IT gives 276 against 271.5. Only one of 1,900 complete multiword ZL
+lines survives without resets. With boundaries between pieces at
+spaces the corresponding IT figure is two of 1,976. I replayed both
+scripts at d9caf7b9. All three TSV files matched byte for byte and
+the JSON matched after excluding wall and CPU time.
+
+[I587 hides the i counts](../2026-12-18_pointer_count/README.md).
+The example below can write the two spellings but cannot decide
+which one belongs at a masked occurrence of that pair.
+
 ## Now fit isolated words at 17.5°
 
 Give every word a free start, require complete pieces at both ends

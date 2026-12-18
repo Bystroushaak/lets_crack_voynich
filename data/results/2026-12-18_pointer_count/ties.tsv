@@ -1,0 +1,15 @@
+rule	changed	eligible	fold	kind	start	schedule	offset	direction	tenths	escapes
+original	0	11148	1	short	pair	follow	2	-1	173	2581
+original	0	11148	1	short	pair	follow	2	-1	174	2581
+original	0	11148	0	short	pair	follow	2	-1	173	2996
+original	0	11148	0	short	pair	follow	2	-1	174	2996
+original	0	11148	1	relax	pair	follow	2	-1	174	1894
+original	0	11148	0	relax	pair	follow	2	-1	174	2209
+forward	74	11500	1	short	pair	follow	2	-1	173	2581
+forward	74	11500	0	short	pair	fixed	0	1	3115	2956
+forward	74	11500	1	relax	pair	follow	2	-1	173	1894
+forward	74	11500	0	relax	pair	follow	2	-1	173	2209
+arc	29	11374	1	short	pair	follow	2	-1	173	2581
+arc	29	11374	0	short	pair	fixed	0	1	3115	2956
+arc	29	11374	1	relax	pair	follow	2	-1	173	1923
+arc	29	11374	0	relax	pair	follow	2	-1	173	2235
