@@ -17,6 +17,7 @@ Imports are absolute from the root of `scripts/` (`from pool.lamac_api import Ap
 | [figures/](figures/README.md) | figures and their helpers |
 | [figures/astra_two_discs_anim.py](figures/astra_two_discs_anim.py) | Replays the first two-disc stroke in [Working machines](../remotefox/astra/working_machines.md) from the I555 trace. |
 | [tools/](tools/README.md) | web (`tools/site`), refactoring (`tools/refaktor`), editor of his reading (`tools/cteni_editor.py`), maintenance |
+| [tools/by_ear_lines.py](tools/by_ear_lines.py) | Checks and refreshes the playable lines in [Voynich by ear](../tools/by_ear.md). |
 | [archive/](archive/README.md) | frozen evidence, not run |
 | toplevel | runner `lamac_queue.py`, web entry `build_site.py`, thin entries `lamac_api.py`, `lamac_dashboard.py`, `lamac_pull.py`, the VM (`wheel_vm*`, locked into VM2) and modules destined for `box/` that await a move (`lines`, `corpus`, `canon_alphabet` …) |
 

@@ -9,6 +9,7 @@ Web, maintenance and refactoring. Import `from tools.site.cli import main`; from
 
 | script | what it does |
 |---|---|
+| `by_ear_lines.py` | Selects matching lines from the project reading, ZL and IT for [Voynich by ear](../../tools/by_ear.md). Use `--write` to refresh the offline player. |
 | `machine_pool.py` | Summarise collected jobs by dashboard family for the [machine search guide](../../remotefox/astra/searches.md). |
 | `cteni_editor.py` | Editor of his reading in the browser: the scan of a page with the text of the lines over the positions from `data/line_boxes`, text in EVA (`{ch}`, `{sh}`, `{ckh}` …), for each line a ZL conversion and highlighted differences, autosave back into the reading file in the wheel notation (conversion `cteni_notation.py`). Stdlib only: `python3 scripts/tools/cteni_editor.py [page]` from the repo root. |
 | `cteni_notation.py` | Conversion of the notation of reading files to EVA in brackets and back (bijective on the wheel benches) and a reading file as editable lines that return byte for byte when unedited. |

@@ -1,0 +1,1298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04151c">
+<meta name="color-scheme" content="dark">
+<title>Voynich by ear · f75r</title>
+<meta name="description" content="Two shells play the same words of the Voynich manuscript. Draw a line and see if you can hear which shell keeps the original order.">
+<style>
+* {box-sizing:border-box}
+:root {
+  color-scheme:dark;
+  --deep:#04151c;
+  --paper:#ffefcd;
+  --gold:#efbd76;
+  --accent:#8bdbcc;
+  --muted:#a9c5c6;
+  --line:#2c5259;
+  --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;
+}
+body {margin:0; color:var(--paper); background:var(--deep); font:17px/1.5 var(--serif)}
+main {max-width:1180px; margin:auto; padding:0 clamp(6px,1.4vw,16px) 2rem; text-align:center}
+button,a {font:inherit; color:inherit; touch-action:manipulation; -webkit-tap-highlight-color:transparent}
+button {border:0; background:none; padding:0; cursor:pointer; min-height:44px}
+button:disabled {opacity:.55; cursor:default}
+button:not(:disabled):hover, a:hover {color:var(--paper)}
+a {text-underline-offset:.25em; text-decoration-color:#547e82}
+:focus-visible {outline:2px solid var(--accent); outline-offset:3px}
+[hidden] {display:none!important}
+nav,footer,.transport,.plain,#progress,.locus,#reading,details {font:400 .9rem/1.5 system-ui,sans-serif}
+nav {display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:0 12px; color:var(--muted)}
+nav a {text-decoration:none; justify-self:start}
+nav button {justify-self:end}
+#folio {font:small-caps .92rem var(--serif); color:var(--gold); letter-spacing:.19em; white-space:nowrap; display:flex; align-items:center; gap:1em}
+#folio:before,#folio:after {content:""; width:clamp(15px,7vw,68px); height:1px; background:linear-gradient(90deg,transparent,#91673e)}
+#folio:after {transform:rotate(180deg)}
+h1 {margin:0; color:var(--paper); font:normal clamp(2.2rem,4.7vw,3.8rem)/1.07 var(--serif); letter-spacing:-.03em}
+#question {color:#ceded6; text-wrap:balance; margin:.48rem auto .97rem; font-size:clamp(1.02rem,1.9vw,1.28rem); line-height:1.35}
+#player {margin:0 auto; max-width:1100px}
+#plate {margin:auto; position:relative; isolation:isolate; line-height:0; user-select:none; container-type:inline-size}
+#art {width:100%; pointer-events:none; overflow:hidden}
+#art>svg {width:100%; height:auto; display:block}
+#plate[data-side="2"] #listener {transform:scaleX(-1)}
+.shell {
+  position:absolute; top:50.206%; left:24.083333%; width:40%; height:86%; transform:translate(-50%,-50%);
+  display:grid; place-items:center; border-radius:50%; color:var(--paper); min-height:0
+}
+#shell2 {left:75.916667%}
+.shell:focus-visible {outline:none}
+.disc {
+  position:relative; display:flex; align-items:center; justify-content:center; border-radius:50%;
+  height:auto; aspect-ratio:1; background:#0a343c; color:var(--paper); gap:.17em;
+  width:clamp(49px,8.85vw,98px); width:clamp(49px,8.85cqw,98px);
+  font-size:clamp(22px,3.9vw,42px); font-size:clamp(22px,3.95cqw,43px);
+  font-family:Georgia,serif; font-variant-numeric:lining-nums; line-height:1;
+  transition:background .22s,box-shadow .3s
+}
+.disc::after {content:""; position:absolute; inset:-2px; border-radius:50%; border:1px solid var(--gold); opacity:.58}
+.disc svg {width:.59em; height:.59em; fill:currentColor}
+.shell:hover .disc,.shell:focus-visible .disc {background:#155054; box-shadow:0 0 25px 3px #fff3a97a}
+.shell:focus-visible .disc {outline:3px solid white; outline-offset:5px}
+.shell[data-here] .disc::after {opacity:1; border-width:2px}
+.shell[aria-pressed=true] .disc {background:#fce5b5; color:#0a3038; box-shadow:0 0 28px 5px #ffe0a49c}
+.shell[aria-pressed=true] .disc::after {animation:echo 2.4s ease-out infinite}
+.shell[aria-pressed=true] .go,.shell[aria-pressed=false] .pause {display:none}
+@keyframes echo {0%{transform:scale(1);opacity:.85}100%{transform:scale(1.95);opacity:0}}
+.transport {display:flex; align-items:center; justify-content:center; gap:14px; max-width:740px; margin:.5em auto 0; color:var(--muted); font-variant-numeric:tabular-nums}
+.transport time {min-width:3em; font-size:.88rem}
+.transport button,.transport a {width:44px; height:44px; display:grid; place-items:center; color:var(--gold); flex-shrink:0; border-radius:50%}
+.transport svg {width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+#seek {
+  flex:1; min-width:40px; margin:0; width:100%; -webkit-appearance:none; appearance:none; cursor:pointer; height:40px;
+  background:linear-gradient(to right,var(--gold) 0%,var(--gold) var(--progress,0%),#41626c var(--progress,0%),#41626c 100%) center center /100% 3px no-repeat
+}
+#seek::-webkit-slider-thumb {appearance:none; height:15px; width:15px; border-radius:50%; background:var(--paper); border:2px solid var(--gold); box-shadow:0 0 0 3px var(--deep)}
+#seek::-moz-range-thumb {height:13px; width:13px; border-radius:50%; background:var(--paper); border:2px solid var(--gold); box-shadow:0 0 0 3px var(--deep)}
+#hint {color:#bfd1ca; margin:0 auto .92em; text-wrap:balance; font-style:italic; font-size:1.03rem}
+#choices {display:flex; align-items:center; justify-content:center; gap:clamp(.65rem,2.4vw,2.2rem)}
+#choices span {height:7px; width:7px; border:1px solid var(--gold); transform:rotate(45deg)}
+#drawbar {display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.3rem .85rem;
+  margin:.72rem .5rem .3rem; font:400 .94rem/1.3 system-ui,sans-serif}
+#drawbar select {font:inherit; max-width:100%; min-height:44px; padding:.46rem .44rem; cursor:pointer;
+  background:var(--deep); border:0; border-bottom:1px solid var(--line); color:#c8dfdb}
+#draw {display:inline-flex; align-items:center; justify-content:center; gap:.5em; padding:0 .9rem;
+  border:1px solid #477f7d; background:#0b2b33; border-radius:5px; color:var(--accent)}
+#draw svg {width:1.32em; height:1.32em; fill:none; stroke:currentColor; stroke-width:1.65;
+  stroke-linecap:round; stroke-linejoin:round}
+#draw:not(:disabled):hover {border-color:var(--accent); color:var(--paper)}
+@media(max-width:390px) {
+  #drawbar {font-size:.84rem; gap:.28rem .4rem}
+  #draw {padding:0 .6rem}
+}
+#choices button {
+  border:1px solid #ae8250; background:#142831; color:#f9d59d; border-radius:5px; font-size:1.15rem; min-height:49px; min-width:clamp(120px,24vw,198px); padding:0 .9rem
+}
+#choices button:not(:disabled):hover {background:#22434a; color:var(--paper); border-color:var(--gold)}
+#verdict {font:400 clamp(1.42rem,3vw,2rem)/1.23 var(--serif); color:var(--gold); text-wrap:balance; margin:.6em 0 .45em}
+#verdict:focus {outline:none}
+#reading {max-width:880px; padding:0 .55rem; margin:0 auto; color:var(--muted)}
+#reading p {margin:.3rem 0 1rem; text-wrap:balance}
+#lines {text-align:left}
+.locus {padding:.74rem 0 .37rem; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; color:var(--gold)}
+.locus select {font:inherit; padding:.45rem; color:var(--paper); background:var(--deep); border:1px solid #365961; border-radius:4px}
+.row {display:grid; align-items:baseline; grid-template-columns:minmax(8.5rem, auto) 1fr; margin:0 0 .42rem}
+.row strong {font-weight:500; color:#a5d9d4}
+.row strong b {color:var(--gold); margin-right:.46em}
+.words {color:var(--paper); line-height:1.65}
+.words button {font:normal 1.12rem/1.15 var(--serif); padding:.25em .33em; min-height:36px; border-radius:3px}
+.words span {display:inline-block; padding:0 .45em; color:#9cbeae}
+.words button:hover,.words button:focus-visible {background:#17434b}
+.words button.singing {background:var(--paper); color:var(--deep)}
+#message {display:grid; margin:0 auto .92rem}
+#message p {grid-area:1/1; align-self:center; margin:0 auto}
+#progress {color:var(--gold)}
+#failure {margin:1em 0; color:#ffe0b6}
+.plain {max-width:28rem; margin:1.8rem auto; color:var(--muted)}
+.plain audio {display:block; width:100%; margin:.5rem 0 1.5rem}
+footer {max-width:880px; border-top:1px solid var(--line); margin:1.6rem auto 0; padding:.4rem .1em; flex-wrap:wrap; gap:.3em 1.3em; color:var(--muted); display:flex; align-items:center; justify-content:space-between}
+footer button {color:var(--accent); text-decoration:underline; text-underline-offset:.29em; text-decoration-color:#3a656e}
+footer a {padding-block:12px}
+#files a {padding:12px .4rem; color:var(--gold)}
+#files a:hover {color:var(--paper)}
+details {text-align:left; color:var(--muted); max-width:880px; margin:auto; padding:.42rem 0 1rem}
+summary {cursor:pointer; color:var(--paper); padding:.46rem .1em}
+details p {max-width:77ch; margin:.6em auto .6em 0}
+@media(min-width:701px) {
+  #plate {width:min(100%,max(640px,calc((100svh - 380px) * 2.4691)))}
+}
+@media(max-width:700px) {
+  main {padding-inline:0}
+  nav {padding-inline:14px; font-size:.82rem}
+  h1 {font-size:clamp(2rem,8vw,3rem)}
+  #question {max-width:27em; padding-inline:1.05rem; margin:.55rem auto 1rem}
+  .shell {top:49.8674%; height:59%}
+  .transport {gap:4px; padding-inline:.25em}
+  .transport time {font-size:.82rem}
+  #hint {line-height:1.33; padding:0 1rem; margin:.1rem auto 1rem; font-size:1rem}
+  .row {display:block; margin-bottom:1rem}
+  .row strong {font-size:.88rem}
+  #reading {padding-inline:1rem}
+  footer,details {margin-inline:1rem; font-size:.84rem}
+  footer {gap:0 1rem; justify-content:center}
+}
+@media (prefers-reduced-motion:reduce) {
+  .disc {transition:none}
+  .shell[aria-pressed=true] .disc::after {animation:none}
+}
+
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../../index.html">← Voynich</a>
+  <span id="folio">Fol. 75r</span>
+  <button type="button" id="language" lang="cs" hidden>Česky</button>
+</nav>
+<h1 id="heading">Voynich by ear</h1>
+<p id="question">Both shells play the same 19 words. Which one keeps the manuscript’s word order?</p>
+<div id="simple" class="plain">
+  <label for="track1">1</label>
+  <audio id="track1" controls preload="metadata" playsinline src="01.wav"><a href="01.wav">1 · WAV</a></audio>
+  <label for="track2">2</label>
+  <audio id="track2" controls preload="metadata" playsinline src="02.wav"><a href="02.wav">2 · WAV</a></audio>
+  <noscript>Turn on JavaScript to check your guess and follow the words.</noscript>
+</div>
+<section id="player" aria-labelledby="heading" hidden>
+  <div id="plate">
+    <div id="art" aria-hidden="true"></div>
+    <button id="shell1" class="shell" type="button" aria-pressed="false" aria-keyshortcuts="1" aria-controls="track1">
+      <span class="disc" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path class="go" d="M4 2L22 12L4 22Z"/><path class="pause" d="M4 3H10V21H4ZM14 3H20V21H14Z"/></svg>1
+      </span>
+    </button>
+    <button id="shell2" class="shell" type="button" aria-pressed="false" aria-keyshortcuts="2" aria-controls="track2">
+      <span class="disc" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path class="go" d="M4 2L22 12L4 22Z"/><path class="pause" d="M4 3H10V21H4ZM14 3H20V21H14Z"/></svg>2
+      </span>
+    </button>
+  </div>
+  <div class="transport">
+    <button id="restart" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8A8 8 0 1 1 4.3 14M5 3V8H10"/></svg>
+    </button>
+    <time id="elapsed">0:00</time>
+    <input id="seek" type="range" min="0" max="20.34" value="0" step=".01">
+    <time id="total">0:20</time>
+    <a id="download" href="01.wav" download="f75r-1.wav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>
+    </a>
+  </div>
+  <div id="message">
+    <p id="hint"></p>
+    <p id="progress" role="status" hidden></p>
+  </div>
+  <p id="failure" role="alert" hidden></p>
+  <div id="drawbar">
+    <select id="pool" aria-label="Lines to draw">
+      <option id="pool-b2" value="b2">2 lines from the book</option>
+      <option id="pool-b1" value="b1">1 line from the book</option>
+      <option id="pool-p2" value="p2">2 lines from f75r</option>
+      <option id="pool-p1" value="p1">1 line from f75r</option>
+    </select>
+    <button id="draw" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 6H5C11 6 13 18 18 18H21M17 14L21 18L17 22M3 18H5Q7 18 9 15M14 9Q16 6 18 6H21M17 2L21 6L17 10"/>
+      </svg><span id="draw-label">New round</span>
+    </button>
+  </div>
+  <div id="choices" role="group">
+    <button type="button" id="guess1">I pick 1</button>
+    <span aria-hidden="true"></span>
+    <button type="button" id="guess2">I pick 2</button>
+  </div>
+  <section id="answer" aria-labelledby="verdict" hidden>
+    <h2 tabindex="-1" id="verdict"></h2>
+    <div id="reading">
+      <p id="tip"></p>
+      <div id="lines"></div>
+    </div>
+  </section>
+</section>
+<footer>
+  <button type="button" id="scope" hidden>Try the whole page · 7:01</button>
+  <div id="files"><span id="clips">Short takes · WAV</span> <a href="01.wav" download="f75r-1.wav">1</a> <a href="02.wav" download="f75r-2.wav">2</a></div>
+  <a id="nocturne" href="../nocturne/index.html">Nocturne ↗</a>
+</footer>
+<details id="about" hidden>
+  <summary id="how">How the shells work</summary>
+  <p id="method"></p>
+  <p id="draw-info"></p>
+  <p id="mapping"></p>
+  <p id="longPlay"></p>
+  <p id="keys"></p>
+  <p id="credit"></p>
+</details>
+</main>
+<script type="application/json" id="music">{"text":["ain","ajy","al","aly","am","ar","ch","chal","char","chckhy","chcthedy","chcthy","chdy","checkhy","checthy","chedy","chedykar","chedyqokam","cheeky","cheey","chekam","chekar","chekeedy","cheky","chey","chkal","chkar","chsdy","chy","ckhey","dackhy","dain","dainy","dal","daldy","daly","dar","dara","dardardy","darom","dchedy","dor","dsheckhy","dshedy","dshor","dy","ithey","kain","kal","kalol","kar","kchedykary","keedy","keishy","kol","koldy","kshey","l","lch","lchedy","lchey","ldy","lkaiin","lkamo","lo","lol","lolchedy","lor","lshedary","lshedy","lshey","ltain","ltedy","ly","o","odar","ok","okaiin","okal","okaldy","okar","okchdy","okedy","okeedy","okeedyqol","okeey","okey","okoldy","okshedy","ol","olaiin","olchedy","olchey","oldair","oldy","olkar","olkedy","olkeedy","olkeey","olky","olom","olor","olshedy","olsheedy","oltedy","oly","oqokain","or","orchey","otain","otam","otar","otedy","oteedy","otey","otody","otol","oty","pchedar","pchedy","pchey","pcheykeeor","pdalshor","polshy","pshar","qckhsy","qey","qo","qokain","qokair","qokal","qokam","qokan","qokar","qokardy","qokchdy","qokechdy","qoked","qokedy","qokeedy","qokeey","qokey","qokshdy","qokshedy","qoky","qol","qolchhdy","qolkary","qolkeeoly","qoly","qor","qotan","qotar","qotedy","qoteedy","qoteey","qoty","r","ram","rol","ror","rshedy","ry","s","saiin","sain","saino","sal","saldy","sar","sarol","shal","shckhy","shecthy","shedy","sheedy","sheeky","sheety","sheol","shepchy","shey","shokain","shtol","shy","shyk","sokeedy","sol","sols","sor","ssheckhy","sshedy","ssheol","sshey","sy","tchedy","tedy","ychey","ychty","ydain","ykeey","yshedy","ysheor","ytain"],"notes":[["ain"],["a","d","y"],["al"],["al","y"],["am"],["ar"],["ch"],["ch","al"],["ch","ar"],["ch","ckh","y"],["ch","cth","e","d","y"],["ch","cth","y"],["ch","d","y"],["ch","e","ckh","y"],["ch","e","cth","y"],["ch","e","d","y"],["ch","e","d","y","k","ar"],["ch","e","d","y","q","o","k","am"],["ch","e","e","k","y"],["ch","e","e","y"],["ch","e","k","am"],["ch","e","k","ar"],["ch","e","k","e","e","d","y"],["ch","e","k","y"],["ch","e","y"],["ch","k","al"],["ch","k","ar"],["ch","s","d","y"],["ch","y"],["ckh","e","y"],["d","a","ckh","y"],["d","ain"],["d","ain","y"],["d","al"],["d","al","d","y"],["d","al","y"],["d","ar"],["d","ar","a"],["d","ar","d","ar","d","y"],["d","ar","o","m"],["d","ch","e","d","y"],["d","o","r"],["d","sh","e","ckh","y"],["d","sh","e","d","y"],["d","sh","o","r"],["d","y"],["i","t","e","e","y"],["k","ain"],["k","al"],["k","al","o","l"],["k","ar"],["k","ch","e","d","y","k","ar","y"],["k","e","e","d","y"],["k","e","i","sh","y"],["k","o","l"],["k","o","l","d","y"],["k","sh","e","y"],["l"],["l","ch"],["l","ch","e","d","y"],["l","ch","e","y"],["l","d","y"],["l","k","aiin"],["l","k","am","o"],["l","o"],["l","o","l"],["l","o","l","ch","e","d","y"],["l","o","r"],["l","sh","e","d","ar","y"],["l","sh","e","d","y"],["l","sh","e","y"],["l","t","ain"],["l","t","e","d","y"],["l","y"],["o"],["o","d","ar"],["o","k"],["o","k","aiin"],["o","k","al"],["o","k","al","d","y"],["o","k","ar"],["o","k","ch","d","y"],["o","k","e","d","y"],["o","k","e","e","d","y"],["o","k","e","e","d","y","q","o","l"],["o","k","e","e","y"],["o","k","e","y"],["o","k","o","l","d","y"],["o","k","sh","e","d","y"],["o","l"],["o","l","aiin"],["o","l","ch","e","d","y"],["o","l","ch","e","y"],["o","l","d","air"],["o","l","d","y"],["o","l","k","ar"],["o","l","k","e","d","y"],["o","l","k","e","e","d","y"],["o","l","k","e","e","y"],["o","l","k","y"],["o","l","o","m"],["o","l","o","r"],["o","l","sh","e","d","y"],["o","l","sh","e","e","d","y"],["o","l","t","e","d","y"],["o","l","y"],["o","q","o","k","ain"],["o","r"],["o","r","ch","e","y"],["o","t","ain"],["o","t","am"],["o","t","ar"],["o","t","e","d","y"],["o","t","e","e","d","y"],["o","t","e","y"],["o","t","o","d","y"],["o","t","o","l"],["o","t","y"],["p","ch","e","d","ar"],["p","ch","e","d","y"],["p","ch","e","y"],["p","ch","e","y","k","e","e","o","r"],["p","d","al","sh","o","r"],["p","o","l","sh","y"],["p","sh","ar"],["q","ckh","s","y"],["q","e","y"],["q","o"],["q","o","k","ain"],["q","o","k","air"],["q","o","k","al"],["q","o","k","am"],["q","o","k","an"],["q","o","k","ar"],["q","o","k","ar","d","y"],["q","o","k","ch","d","y"],["q","o","k","e","ch","d","y"],["q","o","k","e","d"],["q","o","k","e","d","y"],["q","o","k","e","e","d","y"],["q","o","k","e","e","y"],["q","o","k","e","y"],["q","o","k","sh","d","y"],["q","o","k","sh","e","d","y"],["q","o","k","y"],["q","o","l"],["q","o","l","ch","e","d","y"],["q","o","l","k","ar","y"],["q","o","l","k","e","e","o","l","y"],["q","o","l","y"],["q","o","r"],["q","o","t","an"],["q","o","t","ar"],["q","o","t","e","d","y"],["q","o","t","e","e","d","y"],["q","o","t","e","e","y"],["q","o","t","y"],["r"],["r","am"],["r","o","l"],["r","o","r"],["r","sh","e","d","y"],["r","y"],["s"],["s","aiin"],["s","ain"],["s","ain","o"],["s","al"],["s","al","d","y"],["s","ar"],["s","ar","o","l"],["sh","al"],["sh","ckh","y"],["sh","e","cth","y"],["sh","e","d","y"],["sh","e","e","d","y"],["sh","e","e","k","y"],["sh","e","e","t","y"],["sh","e","o","l"],["sh","e","p","ch","y"],["sh","e","y"],["sh","o","k","ain"],["sh","t","o","l"],["sh","y"],["sh","y","k"],["s","o","k","e","e","d","y"],["s","o","l"],["s","o","l","s"],["s","o","r"],["s","sh","e","ckh","y"],["s","sh","e","d","y"],["s","sh","e","o","l"],["s","sh","e","y"],["s","y"],["t","ch","e","d","y"],["t","e","d","y"],["y","ch","e","y"],["y","ch","t","y"],["y","d","ain"],["y","k","e","e","y"],["y","sh","e","d","y"],["y","sh","e","o","r"],["y","t","ain"]],"tracks":[[[[51],[85,133,152,15,184,174]],[[31,180,73],[146,191,16,160,22]],[[128,7],[176,108,95,71,107,47,126]],[[30,63],[180,139,180,76,70,199,45,48]],[[24,180,50],[157,144,89,0,103,140,29]],[[99,121],[139,11,128,86,144,36]],[[142,119],[15,28,133,144,202,15,65]],[[24,134,188],[69,9,42,83,128]],[[11,64,135],[138,13,132,91,133,167]],[[152,44,12],[9,59,180,45,195,128,114]],[[139,105,129],[139,41,80,174,45,130,20]],[[189,130,105],[102,180,157,89,19,45,180,144]],[[119,52,138],[138,138,102,138,128]],[[53,45,128,165,2],[128,3,9,128,102,111]],[[148,128,165],[15,164],[81,144,174,107,186]],[[58,43,175,133],[181,28],[128,15,88]],[[68,179,118],[33],[171],[174,54,183,131]],[[145,175,145,186,174],[109,8,105,169]],[[143,145,180,144],[180,5,128,46]],[[150,162,64,60,24,180],[180,128,198]],[[107,24,125,106],[4,67,201,89]],[[180,128,15,75],[169,50,180,107,15]],[[140,120,56,130],[17,145,192]],[[98,147,128],[14,67,165,89]],[[165,139,45,172,183],[139,158,59]],[[178,89,149,31,31,89],[1,36]],[[124,79,174,122,156,182],[159,45,36,115,111]],[[145,93,140,194,173,186,119],[175,66,139,57]],[[62,151,31,15,25,84,45,31,89,139,92,64]],[[130,15,31,23,31,80,174,100,128,74,49,18,127,141]],[[174,43,141,138,133,137,24,9,34]],[[174,123,61,174,174,27,128,33,36,152]],[[10,174,57,57,15,39,72,127,128,140]],[[111,36,96,80,47,163,78,104,117,89]],[[128,94,36,36,177,174,128,128]],[[38,141,186,111,139,80,52]],[[139,136,177,45,138,138,65]],[[138,139,139,139,138,61]],[[200,97,139,139,55,114]],[[174,174,33,36,161,52,128]],[[193,45,144,52,185,139,113]],[[155,139,138,41,154,43]],[[200,111,94,94,21,128,26]],[[110,87,40,165,90,6,112,82,111,138],[36,45]],[[141,172,112,77,117,82,170,153,190,112]],[[15,178,116,138,174,141,31,101,138]],[[83,167]],[[35,196]],[[187,37]],[[197]],[[166]],[[168]],[[32]]],[[[51],[85,133,184,15,152,174]],[[31,180,73],[191,146,16,22,160]],[[128,7],[108,126,47,176,71,95,107]],[[30,63],[199,70,48,45,180,76,180,139]],[[180,50,24],[29,157,0,89,103,140,144]],[[121,99],[36,86,128,11,139,144]],[[119,142],[202,15,133,28,65,15,144]],[[188,24,134],[42,128,9,69,83]],[[135,11,64],[138,132,13,133,91,167]],[[44,152,12],[180,128,9,45,114,195,59]],[[139,129,105],[139,45,130,80,174,41,20]],[[189,130,105],[180,157,89,19,180,45,102,144]],[[119,52,138],[138,138,138,128,102]],[[165,2,53,128,45],[102,128,9,128,111,3]],[[165,128,148],[164,15],[186,107,174,81,144]],[[43,133,175,58],[181,28],[88,128,15]],[[118,179,68],[33],[171],[183,54,174,131]],[[186,175,145,174,145],[109,8,169,105]],[[143,145,180,144],[180,46,128,5]],[[162,180,150,24,60,64],[198,180,128]],[[106,24,125,107],[201,89,67,4]],[[75,180,128,15],[107,180,50,15,169]],[[120,56,140,130],[192,145,17]],[[128,98,147],[165,14,67,89]],[[165,172,139,183,45],[139,59,158]],[[31,89,178,31,89,149],[36,1]],[[122,182,156,124,174,79],[36,111,115,45,159]],[[194,119,140,186,93,173,145],[57,175,139,66]],[[31,25,45,64,62,89,84,31,92,139,15,151]],[[127,31,18,141,128,23,130,31,15,74,49,174,80,100]],[[43,141,9,133,174,24,137,138,34]],[[123,33,174,128,36,27,174,152,174,61]],[[140,57,174,127,57,15,128,10,72,39]],[[163,96,78,36,117,80,111,89,47,104]],[[128,177,128,36,36,174,128,94]],[[186,52,139,141,80,111,38]],[[138,45,177,138,139,136,65]],[[139,139,138,138,139,61]],[[200,139,139,97,114,55]],[[36,174,128,174,33,52,161]],[[185,139,113,144,45,52,193]],[[43,138,139,155,154,41]],[[200,21,94,128,26,111,94]],[[40,165,82,138,112,87,111,110,90,6],[36,45]],[[190,172,141,82,170,117,112,153,112,77]],[[141,138,178,138,31,174,116,15,101]],[[167,83]],[[35,196]],[[187,37]],[[197]],[[166]],[[168]],[[32]]]],"cut":[9,10],"original":1}</script>
+<!-- Generated from box.sources by scripts/tools/by_ear_lines.py -->
+<script type="application/json" id="catalogue">{"words":["a i cth y","a i k y","a i l","a i l y","aiin","a i p","a i k e e k y","a i l","ain","a i o d am","air","air o d y","air o l","air o l s","a i t e y","al","al am","al ch d y","al ch e y","al ch o r","al d","al d y","al m","al k aiin","al k ain","al k am","al k an","al o d ar","al o l d","al sh e e s","al y","am","am y","an","ar","ar aiin","ar al","ar am","ar ar","ar ar o y","ar l","ar o d l","ar o l","ar o l k e e y","ar o r","ar o r o ch e e s","ar y","a s","ch","ch aiin","ch ain","ch al","ch al al","ch al d","ch al k ar","ch al s","ch al y","ch am","ch an","ch ar","ch ar aiin","ch ar am","ch ar y","ch ch d y","ch ch t y","ch ckh","ch ckh aiin","ch ckh al","ch ckh al y","ch ckh am","ch ckh d","ch ckh d y","ch ckh e d y","ch ckh e e y","ch ckh e o d y","ch ckh e y","ch ckh e y","ch ckh o r","ch ckh s","ch ckh y","ch cth al","ch cth am","ch cth d","ch cth d y","ch cth e y","ch cth e y","ch cth o","ch cth o d y","ch cth y","ch d","ch d aiin","ch d ain","ch d al","ch d al al","ch d al d y","ch d al y","ch d am","ch d ar","ch d o d aiin","ch d o r","ch d y","ch e aiin","ch e a i k e y","ch e al","ch e al r o r","ch e al y","ch e am","ch e an","ch e ar","ch e ar aiin","ch e ch e y","ch e ckh d y","ch e ckh e d y","ch e ckh e y","ch e ckh o l","ch e ckh y","ch e cth e d y","ch e cth e y","ch e cth e y","ch e cth y","ch e d","ch e d aiin","ch e d ain","ch e d al","ch e d al k e d y","ch e d al o s","ch e d am","ch e d ar","ch e d ch e y","ch e d ch y","ch e d k al y","ch e d o l","ch e d o r","ch e d y","ch e d y d y","ch e d y t e y","ch e e al","ch e e ckh o d y","ch e e d aiin","ch e e d ain","ch e e d al aiin","ch e e d ar","ch e e d y","ch e e e al","ch e e e t y","ch e e k aiin","ch e e k e o","ch e e k e y","ch e e k y","ch e e o","ch e e o d am","ch e e o d y","ch e e o k e e y","ch e e o l","ch e e o o l","ch e e o r","ch e e o s","ch e e s","ch e e t a","ch e e t e e y","ch e e t y","ch e e y","ch e e y k am","ch e k","ch e k aiin","ch e k a i m","ch e k ain","ch e k al","ch e k ar","ch e k ch y","ch e k e d","ch e k e e d y","ch e k e e k","ch e k e e y","ch e k o d y","ch e k y","ch e o","ch e o ckh y","ch e o cth y","ch e o d","ch e o d aiin","ch e o d ain","ch e o d al","ch e o d am","ch e o d e e e y","ch e o d k e d y","ch e o d o r","ch e o d y","ch e o k ain","ch e o k am","ch e o k e e y","ch e o k e o l","ch e o k e y","ch e o k o r","ch e o k o r ch e y","ch e o k y","ch e o l","ch e o l ch d y","ch e o l ch e y","ch e o l d ain","ch e o l d y","ch e o l k e e d y","ch e o l k e e p ch y","ch e o l s","ch e o l sh y","ch e o l t ain","ch e o l y","ch e o m","ch e o r","ch e o r y","ch e o s","ch e o t aiin","ch e o t ar","ch e o t ch e y","ch e o y","ch e p","ch e p ch e d","ch e p ch e d y","ch e p y","ch e s","ch e t al sh y","ch e t am","ch e t ar","ch e t ch aiin","ch e t ch d y","ch e t e d y","ch e t o d y","ch e t y","ch e y","ch e y k ain","ch e y t y","ch k a i d ar ar al","ch k aiin","ch k ain","ch k al","ch k al y","ch k am","ch k ar","ch k ch e an","ch k ch e d ar am","ch k ch o d y","ch k ch o l","ch k ch y","ch k e aiin","ch k e ar","ch k e d y","ch k e e d y","ch k e e y","ch k e y","ch k o l","ch k o l d y","ch k o r","ch k sh y","ch k y","ch l","ch l ar","ch l d aiin","ch l l o","ch l o l","ch l o r","ch l y","ch o","ch o aiin","ch o ch o r","ch o ckh e y","ch o ckh y","ch o cth y","ch o d","ch o d aiin","ch o d ain","ch o d air","ch o d al y","ch o d ar","ch o d ch y","ch o d d al","ch o d d y","ch o d y","ch o e t y","ch o k aiin","ch o k ain","ch o k al","ch o k am","ch o k an","ch o k ar","ch o k ch aiin","ch o k ch e d y","ch o k ch e e y","ch o k ch e o","ch o k ch o l","ch o k ch o r","ch o k ch y","ch o k e d y","ch o k e e y","ch o k e o","ch o k e o l","ch o k e o s","ch o k e y","ch o k o","ch o k o d y","ch o k o i sh e","ch o k o r","ch o k sh o r","ch o k s y","ch o k y","ch o l","ch o l aiin","ch o l d aiin","ch o l d ar","ch o l d y","ch o l k aiin","ch o l k ar","ch o l k e e d y","ch o l k e e y","ch o l k y","ch o l o","ch o l o d y","ch o l o l y","ch o l o r","ch o l r al y","ch o l s","ch o l sh o","ch o l t aiin","ch o l t ar","ch o l y","ch o m","ch o o r","ch o p ar","ch o p ch y","ch o r","ch o r aiin","ch o r al y","ch o r ch o l s al","ch o r d y","ch o r o l","ch o r o s s","ch o r y","ch o s","ch o s ar","ch o sh y","ch o t aiin","ch o t ain","ch o t a i s","ch o t al","ch o t al s","ch o t am","ch o t ar","ch o t ch d y","ch o t ch e o l","ch o t ch e y","ch o t ch s","ch o t ch y","ch o t e d y","ch o t e o l","ch o t o","ch o t o d y","ch o t o l","ch o t o l s","ch o t sh o l","ch o t sh y","ch o t y","ch o t y r","ch o y","ch p al","ch p ch y","ch p o r","ch r","ch s","ch s y","ch t ar","ch t e o r","ch t o l","ch t sh ar","ch y","ch y d y","ch y k al d","ch y k ch y","ch y k y","ch y t","ch y t y","ckh aiin","ckh al","ckh am","ckh d y","ckh e ar","ckh e e y","ckh e o d y","ckh e o k e y","ckh e o l","ckh e y","ckh e e y","ckh e y","ckh o cth y","ckh o d y","ckh o l","ckh o l s y","ckh o r","ckh o s","ckh y","cth aiin","cth ain","cth al","cth ar","cth d y","cth e d y","cth e e e s","cth e e y","cth e o d y","cth e o l","cth e o r","cth e r","cth e y","cth o","cth o d","cth o d al","cth o d o al y","cth o d y","cth o m","cth o l","cth o l d m","cth o l s","cth o m","cth o r","cth o r ch y","cth o r y","cth o s","cth o s y","cth y","cth y d","d","d a","d a d am","d a m","d a i d","d a i l s","d a i l d","d aiin","d aiin o l","d a i s","d a i l","d a i l d ain","d a i m","d ain","d ain o d","d air","d air al","d air o","d air o d m","d air o d y","d air o l","d air y","d air y d y","d a i s","d a k y","d al","d al aiin","d al al","d al al d am","d al am","d al ar","d al ch ckh y","d al ch e d y","d al d","d al d aiin","d al d al o l","d al d y","d al k al","d al k ar","d al k e d y","d al k y","d al o cth e y","d al o l","d al o r","d al o r y","d al y","d am","d am o","d an","d ar","d ar al a","d ar am","d ar ar","d ar ch e y","d ar d y r","d ar o m","d ar y","d a s y","d ch aiin","d ch ain","d ch ch y","d ch ckh y","d ch d ar","d ch d y","d ch e d ain","d ch e d ar","d ch e d y","d ch e e cth e y","d ch e e d y","d ch e e k y","d ch e e o d y","d ch e e y","d ch e o","d ch e o e y","d ch e o d aiin","d ch e o d ain","d ch e o t y","d ch e y","d ch o d aiin","d ch o d e e s","d ch o k ch y","d ch o k o l","d ch o l","d ch o r","d ch o s","d ch o t y","d ch s ch y","d ch y","d ch y d y","d cth y","d e aiin","d e cth d y","d e e d y","d e e e d y","d e e e e s e","d e e e y","d e e y","d k air","d k ar","d k e d y","d k e e o r","d k sh e y","d l","d l ch d","d l k al","d l o s","d o","d o aiin","d o d ar","d o d y","d o i r","d o i k e y","d o k y","d o l","d o l ch e e y","d o l k e e d y","d o l o d y","d o l o r","d o l sh e d","d o l sh e d y","d o l t sh d y","d o r","d o r l","d o r y","d o t e e y","d o t y","d sh d y","d sh e d al","d sh e d y","d sh e e d y","d sh e e o","d sh e e s","d sh e e y","d sh e o d y","d sh e o l","d sh e y","d sh o","d sh o d al","d sh o d ar","d sh o d y","d sh o l","d sh o l y","d sh o r","d sh o y","d sh y","d y","d y ch e ar","d y ch e d y","d y k aiin","d y k ain","d y k ch y","d y k e e d y","d y m","d y s","d y t ain","d y t ch o r","d y t e e y","d y t o r y","e e e o d aiin","e e e s","e e e s al","e e e y","e e o r","e e y","e k e d y","e k e y","e k sh y","e t aiin","e t y","k a","k aiin","k ain","k air","k air am","k al","k al d a i m","k al d y","k al k al","k al y","k am","k ar","k ar ar o","k a s","k ch aiin","k ch al","k ch am","k ch ar","k ch d al","k ch d y","k ch e d y","k ch e e d y","k ch e e k y","k ch e o","k ch e o d y","k ch e o e y","k ch e y","k ch o","k ch o an","k ch o ar","k ch o ch aiin","k ch o d y","k ch o l","k ch o l ch d ar","k ch o l y","k ch o r","k ch o r l","k ch o s","k ch r r r","k ch y","k ch y d y","k e ch d y","k e ch e y","k e d air","k e d al","k e d ar","k e d y","k e e aiin","k e e ar","k e e ch y","k e e d","k e e d o r","k e e d y","k e e e d al","k e e e e s","k e e o d o l","k e e o l","k e e o r","k e e o s","k e e sh o d y","k e e y","k e o cth y","k e o d y","k e o k y","k e o l","k e o l ch e y","k e o r","k e y","k o ch k y","k o d aiin","k o d ar y","k o d y","k o l","k o l d y","k o l k e d y","k o l o r","k o l sh d","k o l y","k o r","k o s","k sh aiin","k sh d y","k sh e d","k sh e d y","k sh e y","k sh o","k sh o d y","k y d ain y","k y t y","l","l aiin","l ain","l al d an","l am","l ar","l ch al","l ch ar","l ch d y","l ch e a","l ch e al","l ch e am","l ch e ckh e d y","l ch e ckh y","l ch e d","l ch e d al","l ch e d am","l ch e d ar","l ch e d o","l ch e d r","l ch e d y","l ch e e d y","l ch e e o r","l ch e e y","l ch e o","l ch e o l","l ch e o s","l ch e y","l ch m","l ch l","l ch o d y","l ch o l","l ch o r","l ch s l","l ch y","l d al o r","l d o l","l d y","l m","l k aiin","l k ain","l k al o l","l k am","l k ar","l k ch e d y","l k ch e y","l k e ch o r","l k e ch y","l k e d ar","l k e d e e d","l k e d e y","l k e d y","l k e e d","l k e e d ain","l k e e d ar","l k e e d o l","l k e e d y","l k e e e d","l k e e e y","l k e e o d y","l k e e o l","l k e e o r","l k e e sh d y","l k e e sh e d y","l k e e y","l k e o d y","l k e o l","l k e y","l k l","l k l d y","l k sh e e y","l k sh e y","l k y","l l ch e y","l l d ar","l l m","l l s an","l o","l o ar","l o ar y","l o ch e d y","l o d aiin","l o e e s","l o k aiin","l o k ain","l o k e e d y","l o l","l o l d y","l o l k aiin","l o l o m","l o l s","l o l y","l o m","l o r","l o s","l o s aiin","l o t y","l p ch d y","l r","l r o r","l s","l s air","l sh","l sh e ckh y","l sh e d y","l sh e e","l sh e e d y","l sh e e y","l sh e k ain","l sh e s","l sh e t y","l sh e y","l sh o","l sh y","l t","l t ain","l t al","l t ch d y","l t e d y","l t e e al","l t e e d y","l t e e y","l y","o","o aiin","o ain","o air","o am","o a o r ar","o ar","o ch e ain","o ch e d ain","o ch e d y","o ch e o d aiin","o ch o aiin","o ch o l","o ch o l y","o ch o r","o ch y","o ckh e d y","o ckh e y","o ckh o e e s","o ckh y","o cth am","o cth d y","o cth e o l","o cth o l e","o cth y","o d","o d a i m","o d aiin","o d ain","o d al","o d am","o d ar","o d ch aiin","o d e e d aiin","o d e e e y","o d e e y","o d o r","o d y","o e e d y","o e e e d","o e e e e s","o e e e o d y","o e e e s","o e e e s o y","o e e e y","o e e o s","o e e s","o e k ar","o e k e e d y","o e k e e y","o e o ar","o e o r","o i r","o i r","o k a i","o k aiin","o k a i l d y","o k a i m","o k ain","o k air","o k air o d y","o k al","o k al ain","o k al al","o k al am","o k al o l","o k al y","o k am","o k ar","o k ar al","o k ar o l","o k ar y","o k ch ain","o k ch al","o k ch an","o k ch ar","o k ch d","o k ch d y","o k ch e d y","o k ch e e y","o k ch e o l","o k ch e y","o k ch o","o k ch o d sh y","o k ch o d y","o k ch o k sh y","o k ch o l","o k ch o m","o k ch o r","o k ch y","o k e al","o k e am","o k e ch d y","o k e ch e d y","o k e ch y","o k e d","o k e d al","o k e d am","o k e d ar","o k e d o r","o k e d y","o k e e aiin","o k e e ar am","o k e e d","o k e e d aiin","o k e e d ain","o k e e d al","o k e e d y","o k e e e d y","o k e e e s","o k e e e y","o k e e o","o k e e o l","o k e e o l k ch e e y","o k e e o m","o k e e s","o k e e s o d ar","o k e e y","o k e o d y","o k e o k ain","o k e o l","o k e o l d y","o k e o l k e y","o k e o l y","o k e o m","o k e o r","o k e sh e d y","o k e sh y","o k e s y","o k e y","o k o","o k o d","o k o d aiin","o k o l","o k o l o r","o k o m","o k o o l","o k o r","o k o r o r y","o k o y","o k sh al","o k sh e d y","o k sh e s","o k sh e y","o k sh o d y","o k sh y","o k y","o k y t aiin","o l","o l aiin","o l aiin y","o l ain","o l al","o l al d y","o l al y","o l am","o l ar","o l ch ain","o l ch ar","o l ch cth y","o l ch d aiin","o l ch d y","o l ch e ar","o l ch e d aiin","o l ch e d y","o l ch e e d y","o l ch e e e s","o l ch e e e y","o l ch e e y","o l ch e o d y","o l ch e o l","o l ch e y","o l ch o","o l ch o d","o l ch o k al","o l ch o r","o l ch s y","o l ch y","o l cth r","o l d aiin","o l d al","o l d am","o l d ar","o l d y","o l e e d","o l e e e d y","o l e e o l","o l e e y","o l e k e e y","o l k aiin","o l k a i m","o l k ain","o l k air","o l k al","o l k am","o l k ar","o l k ch e d y","o l k ch y","o l k e d y","o l k e e ch d y","o l k e e d y","o l k e e e y","o l k e e o","o l k e e o d y","o l k e e o l","o l k e e s","o l k e e y","o l k e e y r","o l k e o d y","o l k e o l","o l k e y","o l k o l","o l k sh e d y","o l k sh e y","o l k y","o l l","o l l ch y","o l o","o l o aiin","o l o e y","o l o k y","o l o l","o l o l ch e y","o l o l d al","o l o m","o l o r","o l p ch e d y","o l p ch e e y","o l p ch e y","o l p o i k e y","o l r","o l s","o l s aiin","o l s ar","o l sh d y","o l sh e d y","o l sh e e d","o l sh e o l","o l sh e y","o l sh l y","o l sh o","o l t aiin","o l t ain","o l t al","o l t ar","o l t ch e d y","o l t ch e y","o l t e d y","o l t e e d y","o l t e e y","o l t e o d y","o l t y d y","o l y","o m","o o l al s","o p al k am","o p am","o p ar","o p ch ar","o p ch d y","o p ch e d aiin","o p ch e d y","o p ch e e d","o p ch e e k y","o p ch e e y","o p ch e o","o p ch e o l","o p ch e y","o p ch s d","o p o d","o p o l k o d","o p o r","o p o r ar","o p y","o r","o r aiin","o r ain","o r al y","o r am","o r ar","o r ar o e k e o l","o r ch e d ar","o r ch e e y","o r ch e o l","o r ch e o r y","o r ch e y","o r ch l","o r ch s e y","o r e y","o r o","o r o l","o r o r","o r y","o s","o s ain","o s ch e o r","o s ch o t sh l","o sh","o sh cth o","o sh e y","o sh o l","o s o s","o t","o t aiin","o t a i l","o t ain","o t air","o t al","o t al am","o t al k ain","o t al k y","o t al o r","o t al y","o t am","o t ar","o t ar al","o t ar ar","o t ar o","o t a s","o t ch","o t ch aiin","o t ch al","o t ch ar","o t ch d y","o t ch e d ain","o t ch e d e y","o t ch e d y","o t ch e e y","o t ch e o d aiin","o t ch e o d y","o t ch e o l o m","o t ch e o r","o t ch e y","o t ch l","o t ch o","o t ch o d","o t ch o d ar","o t ch o k y","o t ch o l","o t ch o m","o t ch o r","o t ch o r d y","o t ch y","o t ch y k y","o t e aiin","o t e ain","o t e ch d","o t e ch e d y","o t e ch y","o t e d aiin","o t e d ain","o t e d al","o t e d am","o t e d y","o t e d y l","o t e e am","o t e e d","o t e e d al","o t e e d ar","o t e e d y","o t e e e d ch e y","o t e e e y","o t e e o d a i l","o t e e o l","o t e e o r","o t e e s","o t e e y","o t e e y k sh y","o t e o d ar","o t e o d y","o t e o l","o t e o l air","o t e o r","o t e o s","o t e o y","o t e s","o t e y","o t l o l","o t o d ar","o t o d y","o t o l","o t o l ch e y","o t o l d o s","o t o l d y","o t o l k sh y","o t o l o d al","o t o l o t y","o t o l y","o t o r","o t o r ch y","o t o r sh e e y","o t o s","o t o t ar","o t o y","o t o y d y","o t sh d y","o t sh e d y","o t sh e o d y","o t sh e y","o t sh o l","o t sh o r","o t y","o t y d y","o t y k y","o y","o y k e e d y","p a i ch y","p aiin","p al ar","p ar","p ch ar","p ch d l ar","p ch d y","p ch e am","p ch e d aiin","p ch e d al","p ch e d ar","p ch e d ch d y","p ch e d e y","p ch e d y","p ch e o l","p ch o","p ch o d aiin","p ch o d ain","p ch o d al","p ch o e t al","p ch o l k al","p ch o l k ch d y","p ch o l k y","p ch o r","p ch y k ar","p o ch e d y","p o ch e y","p o d aiin","p o d sh e d y","p o i s","p o l","p o l aiin","p o l air y","p o l ch e ch y","p o l ch e d y","p o l ch e o l k ain","p o l sh d y","p o l sh o l","p o l t e sh o l","p o l y sh y","p o r ain","p sh e d y","p sh e e d y","p sh e o d sh y","p sh e o d y","p sh e o l d y","p sh e o t","p sh o air","p sh o d al o s","p sh o l","q aiin","q ch o d al","q ckh e d y","q cth d y s","q cth e y","q e e ar","q e e d y","q e e e y","q e k aiin","q e k ar","q e k ch d y","q e k e y","q e o l","q e p ch e d y","q e p o e p y","q e t ain","q e t am","q e t e d y","q e y","q k ain","q k e e e y","q k e e o d y","q o","q o aiin","q o ain","q o al","q o ch ar","q o ch e o r","q o ch e y","q o ch o","q o ckh e d","q o ckh e d y","q o ckh e e y","q o ckh e y","q o ckh e y","q o ckh o l","q o ckh o s","q o ckh y","q o cth e d y","q o cth e o l","q o cth e s","q o cth o d y","q o cth o l y","q o cth y","q o d","q o d a i k e y","q o d aiin","q o d a i m","q o d ain","q o d air","q o d al","q o d am","q o d ar","q o d ch y","q o d e e d y","q o d e e y","q o d y","q o e ar","q o e d aiin","q o e d e e y","q o e d y","q o e e ch y","q o e e d y","q o e e e d y","q o e e e y","q o e e k e e d y","q o e e o","q o e e o d y","q o e e y","q o e k ar","q o e k e o l","q o e k e o r","q o e k y","q o e o l","q o e t am","q o i r ain","q o k","q o k a i","q o k aiin","q o k aiin o s","q o k a i l","q o k ain","q o k air","q o k air o r","q o k al","q o k al d y","q o k al o l","q o k al o r","q o k al o r o","q o k al y","q o k am","q o k an","q o k ar","q o k a s","q o k a y","q o k ch ain","q o k ch d ar","q o k ch d y","q o k ch e d y","q o k ch e o","q o k ch e y","q o k ch o","q o k ch o l","q o k ch o r","q o k ch o s","q o k ch y","q o k e al","q o k e ar","q o k e ch ckh y","q o k e ch e d y","q o k e ch y","q o k e d","q o k e d ain","q o k e d al","q o k e d ar","q o k e d e d y","q o k e d y","q o k e e al","q o k e e ar","q o k e e ch o m","q o k e e ch y","q o k e e d","q o k e e d ar","q o k e e d y","q o k e e e","q o k e e e d y","q o k e e e y","q o k e e o","q o k e e o d y","q o k e e o l","q o k e e o r","q o k e e o s","q o k e e s","q o k e e y","q o k e o","q o k e o ch y","q o k e o d","q o k e o d y","q o k e o m","q o k e o l","q o k e o l o","q o k e o l y","q o k e o m","q o k e o r","q o k e o r y","q o k e r","q o k e s d y","q o k e sh d y","q o k e sh e y","q o k e y","q o k e y l","q o k l","q o k l aiin","q o k o ch y","q o k o d","q o k o d y","q o k o i r","q o k o k ch y","q o k o l","q o k o l d y","q o k o l k ain","q o k o m","q o k o p y","q o k o r","q o k sh","q o k sh d","q o k sh d y","q o k sh e","q o k sh e d y","q o k sh e y","q o k sh y","q o k y","q o k y l d d y","q o l","q o l aiin","q o l ain","q o l ch e d y","q o l ch e e d y","q o l ch e o r","q o l ch e y","q o l d ar","q o l k aiin","q o l k ain","q o l k ar y","q o l k e e d y","q o l k e e y","q o l k y","q o l o d y","q o l sh e y","q o l t e e d y","q o l y","q o o r","q o o s","q o p al o r","q o p am","q o p ch aiin","q o p ch ar","q o p ch d y","q o p ch e d d y","q o p ch e d y","q o p ch e o s","q o p ch y","q o p o l","q o p o r","q o p sh e d y","q o r","q o r ain","q o r ch ain","q o r ch e d y","q o r sh y","q o s","q o s ch e o d y","q o t","q o t aiin","q o t ain","q o t al","q o t al y","q o t am","q o t an","q o t ar","q o t ar y","q o t ch aiin","q o t ch ain","q o t ch am","q o t ch d ar","q o t ch d y","q o t ch e aiin","q o t ch e d","q o t ch e d y","q o t ch e e aiin","q o t ch e e d y","q o t ch e o","q o t ch e y","q o t ch o","q o t ch o d","q o t ch o d y","q o t ch o l","q o t ch o r","q o t ch y","q o t e a","q o t e al","q o t e ch o e p","q o t e ch y","q o t e d aiin","q o t e d al","q o t e d ar","q o t e d o r","q o t e d y","q o t e e d","q o t e e d y","q o t e e e d y","q o t e e e y","q o t e e o","q o t e e o d y","q o t e e y","q o t e o d y","q o t e o l","q o t e o l y","q o t e o s","q o t e o s am","q o t e y","q o t i r","q o t o d","q o t o d aiin","q o t o d y","q o t o k y","q o t o l","q o t o l ch y","q o t o m o d y","q o t o r","q o t sh e d y","q o t sh e o d","q o t sh e y","q o t sh y","q o t y","q o y","q s ain","q s o l k e e d y","q y k aiin","r","r aiin","r ain","r al","r al k ch e d y","r al y","r am","r ar","r ar am","r ch e d","r ch e d ar","r ch e d y","r ch e e t e y","r ch e y","r ch o d y","r ch o s","r ch y","r k e e y","r k y","r l","r l aiin","r o","r o l","r o l k e e d y","r o r","r sh d y","r sh e al","r sh e d y","r sh e e d y","r y","s","s aiin","s aiin ch y","s ain","s air","s air o m","s air y","s al","s al al","s al ch e d y","s al d al","s al k e e d y","s al t ar","s al y","s ar","s ar o l","s ar y","s a t ar","s ch aiin","s ch ar","s ch d y","s ch e aiin","s ch e d air","s ch e d y","s ch o d ain","s ch o d y","s ch o l","s ch o r","s ch o s","s e ch e e o l","s e e e s","sh","sh aiin","sh ain","sh al","sh am","sh an","sh ar","sh ar am","sh ckh ar","sh ckh e d y","sh ckh e y","sh ckh e y","sh ckh y","sh cth e d y","sh cth e y","sh cth e y","sh cth y","sh d aiin","sh d ar","sh d o","sh d p ch y","sh d y","sh e","sh e al","sh e al y","sh e ar","sh e ckh al","sh e ckh d y","sh e ckh e d y","sh e ckh e y","sh e ckh y","sh e cth e d ch y","sh e cth e d y","sh e cth y","sh e d","sh e d aiin","sh e d ain","sh e d al","sh e d al d y","sh e d am","sh e d ar","sh e d y","sh e e","sh e e ar","sh e e ckh y","sh e e d","sh e e d y","sh e e k","sh e e k ain","sh e e k y","sh e e o","sh e e o d aiin","sh e e o d e e s","sh e e o l","sh e e o l d y","sh e e o r","sh e e s","sh e e t","sh e e t ch y","sh e e t y","sh e e y","sh e k","sh e k aiin","sh e k ain","sh e k al","sh e k al y","sh e k am","sh e k ch y","sh e k e al y","sh e k e d y","sh e k e e y","sh e k o l","sh e k sh o l","sh e k y","sh e o","sh e o ckh y","sh e o d","sh e o d aiin","sh e o d o l","sh e o d y","sh e o e e d","sh e o k aiin","sh e o k e e d y","sh e o l","sh e o l d y","sh e o l k e e d y","sh e o l o l","sh e o l o r","sh e o l s","sh e o l y","sh e o m","sh e o p ch y","sh e o r","sh e o s","sh e o y","sh e p","sh e p ch y","sh e s","sh e s e k y","sh e t ar","sh e t e al","sh e t y","sh e y","sh e y t ch d y","sh k aiin","sh k ain","sh k al","sh k ar","sh k ch o r","sh k e ch y","sh k e e y","sh k sh y","sh k y","sh l","sh o","sh o aiin","sh o ch o","sh o ckh o","sh o ckh y","sh o cth y","sh o d","sh o d aiin","sh o d ain","sh o d al","sh o d sh e y","sh o d y","sh o e k ar","sh o i k e y","sh o k","sh o k aiin","sh o k al","sh o k ar","sh o k ch e y","sh o k ch y","sh o k e e d ar","sh o k e y","sh o l","sh o l d y","sh o l k e e d y","sh o l t e o l","sh o m","sh o q o k y","sh o r","sh o r y","sh o s aiin","sh o t","sh o t aiin","sh o t ch y","sh o t o l y","sh o t y","sh r","sh sh y","sh t e o d y","sh y","s k aiin","s k ar","s o aiin","s o ch e y","s o cth e","s o d aiin","s o d al","s o d ar","s o d y","s o e s","s o k aiin","s o k al","s o k ar","s o k ch e e y","s o k e d y","s o k e e y","s o k o l","s o l","s o l aiin","s o l ain","s o l ch e d y","s o l ch e y","s o l ch k al","s o l e e m","s o l k aiin","s o l k ain","s o l k ch e d y","s o l k ch y","s o l k e d y","s o l k e e d y","s o l k e e y","s o l k e y","s o l s","s o l sh e d y","s o l y","s o r","s o r aiin","s o r al","s o r o l s","s o s ar","s o t aiin","s o t ch d aiin","s o t ch d y","s o t ch y","s o t e o l","s o t o d an","s o t y","s sh e d y","s sh e e d al","s sh e y","s t o l p ch y","s y","t aiin","t a i m","t ain","t air","t al","t al am","t al sh d y","t am","t a o r","t ar","t ar aiin","t ar air","t ar air y","t ar al","t ar ar","t ch","t ch ain","t ch al","t ch al o d y","t ch ar","t ch cth y","t ch d aiin","t ch d ar o l","t ch d y","t ch e ain","t ch e d y","t ch e e y","t ch e o d aiin","t ch e o d l","t ch e o l","t ch e o r","t ch e o s","t ch e y","t ch k aiin","t ch o","t ch o ar","t ch o d ar","t ch o d l s","t ch o d y","t ch o k y","t ch o l","t ch o l o l","t ch o l y","t ch o r","t ch o r y","t ch o s","t ch o t sh e y","t ch y","t d aiin","t d am","t e ch o l","t e ch y","t e d","t e d aiin","t e d ain","t e d al","t e d am","t e d ch e o","t e d y","t e d y o l","t e e ar","t e e d am","t e e d y","t e e e d y","t e e o","t e e o d ain","t e e o d y","t e e o l","t e e o l ain","t e e o s","t e e y","t e o d aiin","t e o d al","t e o d ar","t e o d ar o d y","t e o d y","t e o l","t e o l k e d ain","t e o l s","t e o r","t e y","t o ar","t o ch s o","t o ckh y","t o cth e y","t o d","t o d aiin","t o d y","t o e e e d ch y","t o k ar","t o k y","t o l","t o l k ain","t o l k sh e y","t o r","t o r o l sh s d y","t o sh e o","t o sh y","t o y","t sh ar","t sh e d ar","t sh e d y","t sh e o ar o m","t sh e o d y","t sh e y","t sh o","t sh o d o d y","t sh o l","t sh o r","t y","t y d l o","y","y aiin","y ch ain","y ch air","y ch d ain","y ch d y","y ch e ain","y ch e al o d","y ch e d","y ch e d ain","y ch e d al","y ch e d ar","y ch e d y","y ch e e d aiin","y ch e e d y","y ch e e k e e y","y ch e e o","y ch e e o d y","y ch e e s","y ch e e t y","y ch e e y","y ch e o","y ch e o d ain","y ch e o d y","y ch e o k y","y ch e o l","y ch e o r","y ch e s","y ch e y","y ch k y","y ch o","y ch o ckh y","y ch o cth y","y ch o d y","y ch o l","y ch o m","y ch o r","y ch o s","y ch o y","y ch y","y ckh e y","y d","y d aiin","y d ain","y d air","y d al","y d ch o s","y d e e s","y d l","y d y","y e e s","y e k e e s","y e al","y k","y k aiin","y k ain","y k air","y k al","y k al y","y k an","y k ar","y k ar ain","y k ar o","y k ch d ar","y k ch d y","y k ch e d y","y k ch e y","y k ch o","y k ch o d y","y k ch o l","y k ch o r","y k ch o t ch y","y k ch y","y k d air","y k e ch e y","y k e ch o d","y k e d aiin","y k e d ar","y k e d ckh y","y k e d y","y k e e ar","y k e e d ar","y k e e d y","y k e e e d y","y k e e e o s","y k e e e y","y k e e o ch o d y","y k e e o l","y k e e o r","y k e e s an","y k e e sh y","y k e e y","y k e o d","y k e o d y","y k e o l","y k e o r","y k e sh y","y k e y","y k l","y k o l","y k o l d y","y k o r","y k y","y k y k a","y o d aiin","y o e e s","y o k o r","y o k y","y o l k o l","y o r","y o t aiin","y p ch aiin","y p ch e d d y","y p ch o l","y p ch o r","y q o k ain","y s aiin","y sh ar","y sh e d y","y sh e e d","y sh e e d y","y sh e e y","y sh e o ar","y sh e o d","y sh e o d y","y sh e o s","y sh e y","y sh o","y sh o l","y sh o r","y t aiin","y t ain","y t al","y t al o d y","y t am","y t a p y","y t ar","y t ch","y t ch d am","y t ch d y","y t ch e d y","y t ch e e ar","y t ch e e y","y t ch e o d ar","y t ch e y","y t ch o d y","y t ch o l","y t ch o r","y t ch o s","y t ch y","y t e d y","y t e e d y","y t e e e y","y t e e o d y","y t e e y","y t e o d y","y t e o l","y t e o o r","y t e y","y t o","y t o d al y","y t o d y","y t o e o p ch e y","y t o l","y t o l d y","y t o r","y t o r y d","y t sh e d y","y t sh o","y t y","y y"],"spelling":{"0":"aiicthy","1":"aiiiky","2":"aiil","3":"aiily","5":"aiip","6":"aikheky","14":"aithy","22":"alg","76":"chckhhy","85":"chcthhy","102":"cheaikhy","118":"checthhy","389":"ckhhey","390":"ckhhy","416":"cthog","418":"ctholdg","431":"dag","433":"daiiils","434":"daiild","437":"daiis","446":"dairodg","469":"dalocthhy","501":"dcheocy","538":"doiir","539":"doikhy","714":"lchg","724":"lg","835":"odaiim","861":"oiir","1028":"olohy","1038":"olpoikhy","1244":"poiis","1299":"qockhhy","1310":"qodaiikhy","1342":"qokaiii","1403":"qokeog","1421":"qokoiir","1616":"shckhhy","1620":"shcthhy","1732":"shoikhy","1763":"socthh","1782":"soleeg","1974":"yhal"},"scans":{"f100v":"c_100v_and_101r","f102r1":"c_101v_part_and_102r","f102r2":"c_101v_part_and_102r","f102v1":"c_102v_part","f102v2":"c_102v_part_2","f67r2":"f67r","f68r1":"f68r","f68r2":"f68r","f68v2":"f68v","f68v3":"f68v","f70r2":"f70r","f85r1":"c_85r_part_part_of_85_86_foldout","f85r2":"c_85r_part_86v_part_part_of_85_86_foldout","f86v3":"c_86v_part_part_of_85_86_foldout","f86v4":"c_85r_part_86v_part_part_of_85_86_foldout","f86v5":"c_86v_part_part_of_85_86_foldout","f86v6":"c_85r_part_86v_part_part_of_85_86_foldout","f88v":"c_88v_and_89r","f89r1":"c_88v_and_89r","f89v1":"c_89v_part_and_90r","f90r1":"c_89v_part_and_90r","f90v2":"f90r","f94v":"c_94v_and_95r","f95r1":"c_94v_and_95r","f95r2":"c_94v_and_95r","f95v1":"f95v","f95v2":"c_95v_part"},"rows":[["f1r",10,[[441,1102,1886]]],["f1r",20,[[1733,328,228,441,388]]],["f1v",4,[[541,293,443,474],[1762,298]]],["f1v",10,[[1819,348,453,276],[1599,1245,272]]],["f2r",1,[[684,2035,435,1130],[2033,394]]],["f2r",3,[[1478],[410,1922],[328,372,1971],[49]]],["f2r",11,[[1924,453,372,471,1610,476],[1041,1665,395]]],["f2r",12,[[942,372,328,421,2031,33,58],[1575,227,376,1581]]],["f2r",13,[[1719,2013,228,435,88]]],["f2v",3,[[1151,328,799,304,276,269],[88,435]]],["f2v",4,[[1719,314,208,268]]],["f2v",7,[[435,348,1516,295],[157,365,101]]],["f2v",8,[[299,328,196,304,544]]],["f3r",2,[[1948,328,474,1488,57]]],["f3r",3,[[823,1292,304,435,426]]],["f3r",5,[[1423,316,1574,57,417]]],["f3r",7,[[1147,1311,324,1745,475]]],["f3r",11,[[1229,1741,1791,1688,1707]]],["f3r",14,[[328,1314,926,1398]]],["f3r",15,[[1913,1747,1083,328,985,324,1148],[1081]]],["f3r",16,[[1179,304,1574,196,594,1407,1423,435],[1782]]],["f3v",3,[[944,304,1741,1604,324,162,863]]],["f3v",6,[[1083,208,675,271,324]]],["f3v",9,[[2063,929,414,328,426]]],["f3v",11,[[1719,1722,397,1854,268,324]]],["f3v",12,[[1106,270,2071,1854,613,1574]]],["f3v",13,[[1611,1709,1370,2091,400,253]]],["f4r",3,[[1147,304,372,49,1478],[435,1607]]],["f4r",7,[[1478,417,435,420]]],["f4r",13,[[435,410]]],["f4v",2,[[957,228,372,426,1713,1679,209],[308]]],["f4v",4,[[1435,1308,352,435,410],[262]]],["f4v",13,[[1730,1574,208,298,1726,1539]]],["f5r",4,[[1114,1684,58,1574,208,266]]],["f5v",6,[[1189,304,446]]],["f6r",2,[[435,79,328,328,608,426],[421,356]]],["f6r",6,[[1083,15,435,381,944,398],[1964]]],["f6r",7,[[435,1311,261,1574,304,864,1574]]],["f6r",8,[[1956,395,1219,1679,379]]],["f6r",12,[[1083,1741,420,328,426]]],["f6v",7,[[1959,1956,435,417,541]]],["f6v",8,[[1958,328,890,1426]]],["f6v",12,[[2070,1758,1355,426]]],["f6v",13,[[2026,426,1574,328,855,1083]]],["f6v",14,[[1428,304,417,1829]]],["f6v",16,[[824,401,401,426]]],["f6v",19,[[822,634,372,549]]],["f6v",20,[[511,307,942,435]]],["f6v",21,[[1948,328,829]]],["f7r",3,[[849,180,1665],[2064,1503,53]]],["f7r",7,[[571,417,304,1147,441],[1730,1741,350]]],["f7r",8,[[890,522,359,1370],[1741,657,359,441]]],["f7v",1,[[1254,1707,1849,1466,1208,573,435,1917]]],["f7v",5,[[506,1503,161,1837]]],["f8r",7,[[353,625,325,441]]],["f8v",4,[[568,1741],[541],[107,401,1629,435,62]]],["f8v",5,[[304,304,477],[1131,595,417,477]]],["f8v",7,[[1719,629],[477,1707,401,340,1573]]],["f8v",9,[[1741,1095],[290,304,421,49]]],["f8v",13,[[632,1131,955],[279,660,1198,1591]]],["f8v",14,[[1747,942,769],[1741,669,59,410,1858,381]]],["f8v",17,[[441,108,435]]],["f9r",1,[[1921,323,421,1094,1574,1758,836,1590],[1747,426]]],["f9v",3,[[2019,328,1976,435,426,1112,955],[851,435]]],["f9v",9,[[435,372,1905,378,484],[2086]]],["f9v",10,[[1210,629,304,372,685]]],["f9v",12,[[232,397,328]]],["f10r",5,[[1370,1501,304,426]]],["f10r",6,[[1948,426,328,398,1307,573],[372,1811,1758]]],["f10r",8,[[1502,328,1189,304,317],[304,435,477]]],["f11r",4,[[510,372,636,573,435]]],["f11r",7,[[1503,895,426,573]]],["f11v",2,[[1741,573,79,1621,435,474],[1994,441,515]]],["f13r",4,[[1318,2071,1149]]],["f13r",10,[[1802,636,947]]],["f13v",3,[[1370,1419,372,1151,415]]],["f13v",5,[[1436,435]]],["f14r",3,[[1964,986,632,435,1030]]],["f14r",6,[[1956,862,946,325,828]]],["f14r",7,[[1143,441,79]]],["f14r",13,[[1764,372,636,636,2015]]],["f14v",8,[[301,435],[953,435],[541,443,474]]],["f14v",9,[[578,418],[489]]],["f15r",2,[[1149,1368,1061],[946,1758,674]]],["f15r",4,[[1595,268,254],[1776,379,1581]]],["f15r",7,[[435,1709,426],[1719,658]]],["f15r",11,[[864,1112,254,1810],[328,334]]],["f15r",12,[[1534,1747,1841,372],[398],[1610]]],["f15v",3,[[421,435,1428,934,864]]],["f15v",5,[[1149,328,328,2069,426,1574]]],["f15v",6,[[1497,359,598,1151,1544,4]]],["f15v",12,[[435,421,304,328]]],["f16r",4,[[442,1929]]],["f16r",8,[[1752,1965,2024,1730,1189,435]]],["f16r",9,[[1575,2052]]],["f16v",5,[[2071,378,328,304,2071,476]]],["f16v",9,[[572,864,864,304,328,421,1920,276]]],["f16v",11,[[956,242,1575]]],["f16v",12,[[435,2024,1197,276]]],["f16v",13,[[1771,814]]],["f17r",3,[[304,1083,372,1316,946,328,896]]],["f17r",8,[[488,574,1593,1994]]],["f17v",2,[[1942,654,413,942,836,870]]],["f17v",5,[[1956,304,542,1851,477,397]]],["f17v",7,[[1794,247,1244,208,1102,1574,4]]],["f17v",8,[[1398,614,957,573,306,1810]]],["f17v",9,[[1947,1741,629,321,957]]],["f17v",11,[[1364,1421,407,304]]],["f17v",13,[[2017,304,304,417,251,1688]]],["f17v",14,[[1026,1544,921,268,929,1855]]],["f17v",15,[[1958,426,148,176,1197,1179]]],["f17v",16,[[889,304,929,417,1139]]],["f17v",17,[[1289,1588,1627,541,1460,421]]],["f17v",22,[[1389,477,228,654,153,405,426]]],["f18r",4,[[328,421,934,1991,867]]],["f18r",5,[[1854,1747,398,417,258,324]]],["f18r",6,[[1961,632,443,2085,88,477,477,453]]],["f18r",9,[[304,80,949,374]]],["f18r",10,[[477,1747,1367,957,1964]]],["f18r",12,[[1925,417,435,1370,426]]],["f18r",13,[[1083,1606,401,400,870,477]]],["f18v",4,[[1503,1359,1370,1989,1970,477]]],["f18v",7,[[1956,549,267,1423,435,1423,477,573]]],["f18v",9,[[897,1503,1370,2085,540,573]]],["f19r",1,[[1238,1318,1538,573,1858,1503,1436,435,516]]],["f19r",3,[[1104,1758,1859,304,549,2024]]],["f19r",8,[[1083,328,452,453,328,550,1758]]],["f19r",10,[[435,421,304,1992,332]]],["f19r",11,[[1503,1452,308,427]]],["f19r",12,[[1992,328,435,436]]],["f19v",2,[[1370,629,1794,1369,1994,483]]],["f19v",4,[[2059,88,1531,435,435]]],["f19v",5,[[1503,1519,435,553,1477]]],["f19v",6,[[1960,632,417,266,1574]]],["f19v",7,[[1952,1544,49,421]]],["f19v",10,[[435,328,435,1428,1922,883]]],["f19v",12,[[1128,892,435,1083,1112,451]]],["f19v",13,[[1972,1991,1210,2087,2058,2069,2052]]],["f20r",4,[[821,957,1881,1190]]],["f20r",8,[[1598,176,1544,187]]],["f20r",10,[[820,328,1767,1231,226,303,515,1909]]],["f20v",4,[[1719,1083,4,1741,435]]],["f20v",7,[[1724,1719,426,435,1699,1891,1574],[1761]]],["f20v",8,[[1607,330,1719,34,372,435,428,1574]]],["f20v",10,[[1734,266,304,435,372,328,596]]],["f21r",11,[[1741,304,1741,1851,88,1212,1707,2078,1730]]],["f21v",2,[[852,1370,276,1503,1370,359,1851,435]]],["f21v",3,[[1531,651,350,1845,359,328,1531,435,453]]],["f21v",6,[[1719,1916,357,304,1897,435]]],["f21v",8,[[261,686,627]]],["f22r",12,[[841,426,898,636,510,435],[1964]]],["f22v",3,[[1436,633,1151,426,1152],[2068,1122]]],["f22v",4,[[1129,1754,1436],[1575],[836,2052]]],["f22v",7,[[1958,328,1367,335]]],["f22v",8,[[1503,426,1423,435,474]]],["f22v",10,[[1370,435,1574],[1083,2054]]],["f22v",11,[[1769,1210,573]]],["f22v",12,[[1951,435,426]]],["f22v",13,[[881,250,1753]]],["f22v",14,[[1503,1048,1741,435]]],["f22v",15,[[1719,426,266,1370,551]]],["f22v",16,[[1576,463]]],["f23r",7,[[877,967,1606,1367,477,1367,445,1544,957,435,22]]],["f23r",11,[[2025,472]]],["f23v",6,[[1918,1747,1716,942,435],[1209,1042]]],["f24r",4,[[1083,68,401,590,157,429]]],["f24r",8,[[1958,1574,1062,1322,435,1404]]],["f24r",9,[[836,381,1310,541,453]]],["f24r",12,[[1370,1503,1902,1896,397]]],["f24r",14,[[1470,161,1309,59,400]]],["f24r",15,[[827,851,957,453,1574]]],["f24r",16,[[1609,899,453,474,453]]],["f24v",4,[[1967,1605,942,864,836,533]]],["f24v",5,[[860,1084,1830,1098]]],["f24v",7,[[1947,432,477,1033]]],["f24v",8,[[665,88,1741,1577]]],["f24v",13,[[853,196,304,845,1719,534,1194]]],["f24v",16,[[1147,835]]],["f25r",4,[[489,1724,2066,421,1574,58,49,1487]]],["f25r",5,[[1491,487,399,435,435,399,1478]]],["f25r",6,[[870,339]]],["f25v",2,[[511,421,328,435,1574,910,435,388,435]]],["f25v",4,[[1343,1366,1741,435,383,393,435,244]]],["f26r",6,[[1555,1381]]],["f27r",4,[[1414,328,59,372,515,657],[336,415]]],["f27r",10,[[1497,1702,1574,1922,372,1843,573]]],["f27r",12,[[441,190,228,410,1116]]],["f27v",6,[[564,635,916],[514],[1801]]],["f27v",8,[[951,894]]],["f28r",3,[[1486,1747,417,417,1747],[350,1847]]],["f28r",4,[[359,370,1189,350,417],[1189,303,1539]]],["f28r",7,[[1719,1197,1723,1724,1192],[570,541,477]]],["f28r",8,[[1105,435,890,669,435],[1741,564,1112]]],["f28r",9,[[2068,524,2078,518]]],["f28v",6,[[435,232]]],["f28v",8,[[867,58,50,421,441],[1975],[372],[435,417]]],["f29r",3,[[1370,1539,611,1630,421],[511,323]]],["f29r",4,[[266,1457,336]]],["f29r",7,[[1370,304,1738,1343,277],[359,598]]],["f29r",9,[[1432,1470,228,675,179,1957]]],["f29v",3,[[304,304,675,1707,836,1503,1811],[1574,1627,1185,1810]]],["f29v",6,[[511,304,49,1606,412],[477],[366],[1730]]],["f29v",11,[[435,369,833],[477],[377],[1188]]],["f30r",2,[[1955,228,247,682,654,208,1707,1627,652,1810]]],["f30r",5,[[297,1418,523,528,199,335]]],["f30r",7,[[1470,50,422]]],["f30r",9,[[505,1291,304,644,84],[328,175]]],["f30r",10,[[284,511,238,1503],[86,1558]]],["f30r",12,[[499,388,388,435,243,477],[328],[1926]]],["f30v",4,[[1141,435,328,115,1499,435]]],["f30v",10,[[1719,1689,1140,435]]],["f30v",11,[[1776,286,435,637]]],["f31r",7,[[2003,1575,113,1688,1381,2004,133,723]]],["f31r",8,[[1646,1381,196,179,1402,196,119]]],["f31r",12,[[1288,1949,909,1665,121,477]]],["f31r",16,[[1181,0]]],["f31v",4,[[443,403,1381,927,127,904,15,825,916,1127]]],["f32r",2,[[946,897,1697,397,453],[566,1501]]],["f32r",3,[[1368,328,417,304,541],[503,435]]],["f32r",4,[[1601,570,2090,441],[435,274]]],["f32r",5,[[1503,1370,435]]],["f32r",9,[[583,484]]],["f32r",15,[[1370,1531,538,957]]],["f32r",16,[[1147,228,1805]]],["f32r",17,[[294,513]]],["f32r",19,[[541,510,476]]],["f32v",3,[[1747,435,79,564,441,435,1574],[1740,597]]],["f32v",11,[[957,1719,372]]],["f33r",7,[[477,336,4,1083,4,145,867,34,919]]],["f33v",2,[[616,474,573],[955],[1116,441,100],[2056,1122,57]]],["f33v",11,[[1820,15,657,1087]]],["f34r",3,[[1512,378,95],[477,89,1162,1531,909,537,846,607]]],["f34r",4,[[2072,435,228,4],[1758,79],[1054,1162,474,119]]],["f34v",2,[[1902,1370,575,898,71,90,397,768,1982,4,990]]],["f34v",4,[[1832,167,1646,1379,90,991,1445,133,435,1122]]],["f34v",8,[[2047,1123,34,329,175,969,1083,991,97,876]]],["f35r",3,[[486,410,1497,1811,423]]],["f35r",6,[[1592,59,58,435]]],["f35r",7,[[1749,1854,303]]],["f35r",12,[[1034,372,49,372,1811,623,670],[223]]],["f35r",14,[[417,304,4,1503,1149,435],[1741,1478]]],["f35v",3,[[511,359,378,435]]],["f35v",4,[[2071,1503,515,426]]],["f35v",5,[[508,266,77]]],["f35v",10,[[888,337,1748]]],["f35v",11,[[1494,268]]],["f35v",13,[[957,59,834,34,108]]],["f35v",14,[[1835,1758,1820,441]]],["f35v",15,[[2021,196,898,1826]]],["f35v",17,[[435,441,235,323]]],["f35v",20,[[1764,1758,515,397,476]]],["f36r",8,[[2069,417,49,1963]]],["f36r",9,[[2082,435,1126]]],["f36v",6,[[435,421,435,453,581]]],["f36v",10,[[1993,435,434]]],["f36v",11,[[1210,88,2088]]],["f36v",13,[[955,1627,417,1210]]],["f37r",5,[[2024,1370,1502,249,1196]]],["f37r",6,[[1747,1741,1370,1533],[510,435]]],["f37r",7,[[1794,228,675,1428,435]]],["f37v",4,[[570,585,570,435]]],["f37v",6,[[2028,2069,1575,1210]]],["f37v",7,[[1502,435]]],["f37v",16,[[1534,435,339]]],["f37v",21,[[1107,534,435,419]]],["f37v",23,[[2081,304,435]]],["f38r",6,[[2049,1719,676],[435,948,263,435]]],["f38v",3,[[1398,663,435,938,657,435],[443,435,1574]]],["f38v",5,[[1539,435,304,1172,537],[179,276]]],["f39r",5,[[491,100,1976]]],["f39r",9,[[1836,1741,838,1343,1622]]],["f39v",8,[[856,4,998,1023,477,20],[1666,163,1370,477,8]]],["f39v",11,[[1589,133,1671,1357,254],[2004,79,471,573]]],["f40r",7,[[1923,164,955],[1942]]],["f40r",9,[[1811,957,958,1083],[441,864,864,864,479]]],["f40r",11,[[1892,1976,1101,453]]],["f40v",4,[[1821,864,79]]],["f40v",5,[[1777,877,1061,79]]],["f40v",10,[[1844,1836,1343,1084]]],["f40v",11,[[1597,1423,133,471,14]]],["f40v",12,[[1937,435,864]]],["f40v",14,[[1575,809,713,617,877,1362,573],[1397,31,100]]],["f40v",18,[[1575,1114,79,870,868,42],[1414,880]]],["f41r",11,[[2014,2004,171,170]]],["f41v",4,[[1402,938,1402,995,737],[745,1388,926,1423,1693]]],["f42r",3,[[1908,371,345,50,453]]],["f42r",4,[[1747,222,341,477,398]]],["f42r",7,[[1230,372,677,1751,57,1610]]],["f42r",13,[[1468,1741,1750,1741,1741,435,441,1574],[106]]],["f42v",3,[[1719,354,355,955,304,304],[530,88,1202]]],["f42v",8,[[1765,1575]]],["f42v",13,[[1719,228,1890,1707,118,435],[292,435]]],["f42v",15,[[296,304,938]]],["f42v",16,[[946,844]]],["f43r",6,[[617,133,473,187,202]]],["f43r",9,[[556,1512,549,161,837]]],["f43v",3,[[1898,1873,1477,266,253,955,100,909,1976,228,846,484]]],["f43v",7,[[2089,2015,1214,133,1869,88,1122,1111,2052,1127]]],["f43v",16,[[957,587,4,1027,1182,1436,228]]],["f44r",4,[[1958,1988,1994,276,474]]],["f44r",11,[[2090,1302,893]]],["f44v",2,[[2030,196,1360,473,1147,435,1741,1534,34]]],["f44v",3,[[1902,897,1621,1189,435,426,426]]],["f44v",12,[[1950,1887,49,88,411,417]]],["f45r",2,[[1747,426,1436,1423,1343,304,304,1976,477,1062]]],["f45r",3,[[1287,88,629,435,1288,426,49,2013,420]]],["f45r",6,[[1131,884,435,2067,1852,1123,453,484]]],["f45r",7,[[693,1470,1922,608,477]]],["f45r",10,[[864,1611,2024,955,600,464,471,196,453]]],["f45r",11,[[686,864,891,689,462]]],["f45v",2,[[942,328,435,426,895,324,943,573],[895,1574]]],["f45v",4,[[898,1302,441,438,443,1758]]],["f46r",4,[[1911,304,604,79,1350,167,79,1678,1678,469]]],["f46r",5,[[916,1675,2019,1646,100,1717,1536,2072,2080,208]]],["f46r",8,[[562,372,79,1758,1626,253,276,402,1574,210,228]]],["f46r",12,[[1862,435,1680,303,1544,4,219,1707,608,1635,100,69]]],["f46v",12,[[443,30,96,88,96]]],["f46v",13,[[1982,133]]],["f47r",3,[[549,304,372,49,388,304,441,864]]],["f47r",4,[[1364,410,279,304,435,615]]],["f47r",10,[[1758,1143,657,1905,228,1151,1851,441,474]]],["f47v",1,[[1261,208,320,327,1581],[1590]]],["f47v",3,[[1741,59,1179,549,1147,242],[435]]],["f47v",4,[[1531,1665,669,1719,646,1539],[426]]],["f47v",5,[[569,1661,328,846,1758,1810],[1590]]],["f47v",7,[[1231,443,517]]],["f47v",8,[[435,212,271,1581]]],["f47v",11,[[1175,261,100,372,664,376],[515,435,372]]],["f48v",5,[[750,1303,1811,1639,1357,1162,573],[441,1903,1122]]],["f48v",8,[[1178,248],[909,72,2001,992],[1196,228,606,1900,1122]]],["f48v",9,[[1905,1730,870],[1135,175,1061,773,772],[1132,1192,2056,1162]]],["f49r",4,[[682,1313,358,536]]],["f49r",5,[[328,1697,228,1881,1483]]],["f49r",7,[[1408,161,1370,1529]]],["f49r",11,[[347,510]]],["f49r",12,[[1242,176,624,435,88]]],["f49r",14,[[1287,1746,1747,1697,1189,435]]],["f49r",15,[[821,304,276,506,435]]],["f49r",16,[[1294,161,505,1500]]],["f49r",19,[[500,1544,161,662,288,282]]],["f49v",12,[[1503,290,303]]],["f49v",14,[[350,268,476]]],["f49v",22,[[510,417,435,303]]],["f49v",34,[[1721,810,1679,359]]],["f50r",3,[[1918,608,1651,927,1381,276,616,1221,232,839]]],["f50r",5,[[1786,79,1362,1362,877,34,1922,1362,608,34,867]]],["f50v",3,[[1240,1420,115,1617,470,2007,1381,867,870]]],["f50v",6,[[435,640,870,276,1381,877,890,909,1123,247]]],["f50v",8,[[1982,868,1197,1381,1991,608,79,998,867,1309]]],["f50v",11,[[713,608,1994,616]]],["f51r",2,[[502,385,392,276]]],["f51r",8,[[1109,836,388,385,1414,1211]]],["f51r",9,[[1902,435,440,1266,453,1321,1339]]],["f51r",10,[[1991,549,1707,1404,623,1741,876]]],["f51r",12,[[2027,384,669,136,934,1298,1233]]],["f51r",15,[[1423,208,380,1574,1083,21],[1116]]],["f51v",2,[[567,392,1423,576,372],[1414,435,426]]],["f51v",3,[[1849,426,75,1309,2067],[510,1575,2056]]],["f51v",11,[[1946,1665,2013,228]]],["f51v",13,[[435,196,181]]],["f52r",3,[[1857,1539,895,1849,1482,955],[2086]]],["f52r",5,[[955,328,882,884,1747,1902,1978],[2060]]],["f52r",6,[[435,1640,1315,573,281,1150],[895,534]]],["f52v",4,[[1854,408,407,155,196,73,1767]]],["f52v",6,[[1528,421,1210,631]]],["f52v",8,[[666,426,1398,1574,957]]],["f52v",9,[[435,387,304,1415,435]]],["f52v",11,[[435,1747,1311,388,1581]]],["f52v",12,[[1334,393,1990,397]]],["f52v",14,[[840,193,384]]],["f53r",7,[[1766,1200,1540,1858,1185,336,940],[1990,1370]]],["f53r",9,[[1189,304,404,1102,1099,267,1539]]],["f53v",5,[[2043,393,75,435,406,1971]]],["f53v",7,[[1897,1726,1504,515,1527,836]]],["f53v",8,[[1665,683,1914,1684,1663,1078]]],["f53v",10,[[1954,1315,1726]]],["f54v",5,[[836,2052,1312,1357,372,1574,31]]],["f54v",7,[[435,1684,1304,1574,4,1503]]],["f54v",11,[[810,1302,1355]]],["f54v",12,[[1902,304,417,1574]]],["f54v",16,[[435,304,988]]],["f55v",2,[[848,2076,916,1288],[927,2011]]],["f55v",5,[[1343,49,1977,1981,846],[435,133,1816]]],["f56r",3,[[980,288,228,657,1398,292,302]]],["f56r",5,[[263,261,271,435]]],["f56r",6,[[1989,573,505,657,435,1922]]],["f56r",7,[[1719,629,1149,303,453]]],["f56r",8,[[1600,361,303,137]]],["f56r",12,[[1605,261,623,1422]]],["f56r",13,[[898,287,612]]],["f56r",18,[[1719,290,626],[1804]]],["f56r",19,[[1141,661,435]]],["f56v",2,[[1729,1516,1519,435,1519,401]]],["f56v",6,[[288,328,396]]],["f56v",8,[[1992,290,1366,1837,669]]],["f56v",11,[[348,653,228,629,1827]]],["f56v",15,[[1147,304,304,435,339]]],["f57r",5,[[1366,435,150]]],["f58r",2,[[565,1083,397,971,59,1815,2054,2058,983]]],["f58r",3,[[1997,456,2056,359,1151,1121,1754,1574]]],["f58r",7,[[1575,312,453,1745,1744,2055,1185,206,809,1858]]],["f58r",13,[[2058,1648,200,2016,103,187,51,49,957,1061]]],["f58r",18,[[480,1741,318,305,836,56,458,4,870,1116]]],["f58r",36,[[1759,1735,265,1436,88,2012,1731]]],["f58v",7,[[1922,435,1398,1357,706,1352,1693,1181,4,175]]],["f58v",9,[[1582,1439,264,1853,1343,1344,1091,963]]],["f58v",18,[[1811,51,1628,1302,477,4,826,1398,1288,36]]],["f58v",22,[[877,1665,1673]]],["f58v",37,[[1015,877,34,303,1115,1189,296,148,458]]],["f66r",54,[[1393,1402,1402,1357,1678,1393,909,667]]],["f66r",56,[[562,864,1682]]],["f66r",69,[[1907,1350,955,957,619,1436,484,924,1061]]],["f66r",76,[[435,1688,1303,1381,713,1354,1621,1480,1132]]],["f66r",77,[[1414,34,1018,1349,195,1986,276,1684,1436,723]]],["f66r",78,[[549,4,1658,790,706,142,1676,470,767]]],["f66r",80,[[435,1707,1522,1545,1651,1621,752,1423,526]]],["f66r",81,[[713,742,227,1670,1613]]],["f66v",2,[[1883,1836,563,950,916,497,464,1480,1810]]],["f66v",12,[[1274,909,175,453,167,79,602,602,477,240]]],["f66v",13,[[1969,1707,435,465],[1998,1645,886,1210]]],["f67r2",19,[[1968,8,34,32]]],["f67r2",26,[[2079,2081,2023]]],["f67r2",29,[[2083,1575]]],["f67r2",30,[[821,1030]]],["f67r2",36,[[2087,435,1083]]],["f67r2",38,[[1191,832]]],["f67r2",39,[[1794,121,573]]],["f67r2",41,[[2084,174]]],["f67r2",46,[[1973,1086]]],["f67r2",48,[[1897,441,573]]],["f68r1",2,[[1893,1142,1390,161,159,2077,364,194,267]]],["f68r2",3,[[1842,1146,895,942,1660,273,1361]]],["f68r2",5,[[622,187],[1577,2015,375]]],["f68v3",4,[[499,1299,373]]],["f68v3",18,[[1777,390,997,573]]],["f68v2",1,[[1877,1619,1259,1724,2015,1626,1750,2071]]],["f68v2",3,[[1329,1675,1715,1574,18,426,1757,1518,474]]],["f68v2",4,[[926,1699,661,1941,927,1707,1414,304,174]]],["f69r",2,[[435,1707,864,1714,1665,1891,372,426,1189,57]]],["f70r2",1,[[1141,1688,248,1700,15,1544,34,260,1705,37]]],["f70r2",4,[[435,926,1720,389,1116,1756,1815,474]]],["f70r2",11,[[435,342,1349,304,343]]],["f70r2",12,[[1349,1711,453,1758,1349,100]]],["f70r2",14,[[864,85,1574,1083,46]]],["f75r",3,[[1346,51],[1094,1283,599,1654,801,1004,1083]]],["f75r",7,[[1228,1431],[2053,133,1357,372,772,133,1436]]],["f75r",9,[[1362,88,763],[1381,1356,115,1357,973,1581]]],["f75r",10,[[570,1484,100],[1707,1346,79,573,1185,1869,706]]],["f75r",13,[[1228,649,1381],[1381,1381,1381,1346,1044]]],["f75r",18,[[1776,1651,1438,1646,1438],[1114,59,1588,1061]]],["f75r",24,[[1346,1015,1448],[1577,119,779,957]]],["f75r",31,[[556,1414,79,1357,1646,228,1376,1381,464]]],["f75r",38,[[1388,1388,1381,1381,1388,723]]],["f75r",47,[[1581,916]]],["f75r",48,[[473,1950]]],["f75v",13,[[816,142,1349,441,1654,1436],[1806,1869,1162,1869,1824]]],["f75v",46,[[1950,1479,1635,1381,1381,789,1346,453,1902,973]]],["f75v",59,[[1388,1423,1020]]],["f75v",60,[[671,1381,1436,783,1490,772]]],["f75v",64,[[1808,1438,573,1357,1707,723]]],["f75v",67,[[2004,1346,1114,1706]]],["f75v",70,[[1414,973,1185,1099]]],["f76r",17,[[228,65,1707,1272,304,726,1646,1388,867,133,912,1353]]],["f76r",19,[[496,1444,1398,1398,133,1357,1646,1646,790,1441,1163]]],["f76r",20,[[556,1287,133,706,1414,1444,1479,79,1617,693,877,17]]],["f76r",30,[[481,198,1621,133,1287,1414,454,1654,1346,1023,1577,372]]],["f76r",38,[[1175,713,228,1046,1349,51]]],["f76r",40,[[1444,1617,1414,720,1076,441,1626,1379,970,1794,1210,573,706]]],["f76r",42,[[441,228,788,435,228,706,1440,1480,1646,573,1638,1117]]],["f76r",43,[[1794,1707,1414,1357,1659,304,1061,56,772,100]]],["f76r",48,[[1575,1617,742,1436,867,2053,1168,908,1646,1349]]],["f76r",52,[[1045,1381,1388,1381,737,792,877,1646,1114]]],["f76r",56,[[1343,957,1646,1398,1083,1626]]],["f76v",7,[[552,1287,864,1168,1162,197,916,1162,1381,907,429]]],["f76v",9,[[1697,228,1547,161,1544,15,142]]],["f76v",11,[[208,1651,435,857,1398,1381,1168,1646,1381,1644]]],["f76v",13,[[1575,1651,1438,1651,917,1514,133,1512,994,1514,763]]],["f76v",14,[[1388,1438,142,1162,403,1162,1514,1618,1330,520]]],["f76v",15,[[1836,792,123,133,117]]],["f76v",17,[[1588,1015,1734,1691,1162,1275,1328,1381,737,100]]],["f76v",18,[[797,1296,1320,1449,1381,304,128,435,1007]]],["f76v",24,[[1398,793,453,706,1047]]],["f76v",32,[[1813,1665,1479,133,1343,133,1811,72,1189,1210]]],["f76v",33,[[1575,1112,1614]]],["f76v",36,[[435,196,1881,796,926,1271]]],["f76v",41,[[1776,1707,133,1381,133,1438,1544,4,1646]]],["f77r",11,[[1514,1343,1646,304,1646,1619,1388,1168,57]]],["f77r",14,[[1772,1577,1658,1514,1343,1646,1388,1512]]],["f77r",16,[[1806,1478,133,1343,1646,1442,1388,772]]],["f77r",19,[[1388,713,793,1388,1388,1357,1398,687,228]]],["f77r",20,[[1479,1628,1388,1519,1346,1665,1512,460]]],["f77r",21,[[121,1646,1388,1381,1398,133,1630,959]]],["f77r",26,[[1514,1388,1343,88,706,1354]]],["f77r",27,[[1779,1346,864,1646,1388,1512]]],["f77r",28,[[980,1525,1346,974,1588,778]]],["f77r",29,[[1575,153,1388,1388,1480]]],["f77r",31,[[1346,79,1398,1512,1512,1485]]],["f77r",35,[[1789,864,133,1346,1651,1343,121,105]]],["f77r",37,[[1879,228,1514,1346,142,161,706]]],["f77r",39,[[958,161,1634,793,1543,1651,687]]],["f77r",44,[[1665,1278,1438,142,1372,161,777,573]]],["f77r",48,[[1766,1029]]],["f77v",6,[[1282,1646,1531,838,51,477,1469,1512,1512,1381,453]]],["f77v",12,[[706,1642,1381,870,133,1349,1646,133,1438,100,690]]],["f77v",13,[[1794,1688,100,1388,477,1646,133,1349,133,1414,790,453]]],["f77v",16,[[1866,435,864,1646,1381,1346,1162,485]]],["f77v",18,[[1343,1688,592,1414,1349,453,473]]],["f77v",26,[[448,1646,1560,1697,1381,1436,79,1370,722]]],["f77v",30,[[1707,957,1665,1381,706,1343,453,435,133]]],["f77v",34,[[1785,1611,2054,573,575,731,1381,1553]]],["f77v",36,[[1503,1349,1646,1381,706,1381,1438,1545,228]]],["f77v",40,[[1398,1566,99,161,1343,1575,1646,1388,1355]]],["f78r",4,[[1388,1381,1646,1836,1123,1007,474]]],["f78r",5,[[1267,175,541,133,1381,1346,1007]]],["f78r",8,[[556,1381,877,1381,1646,2001,1646,1436]]],["f78r",9,[[1597,649,1381,70,1346,133,1512,573]]],["f78r",11,[[1436,916,1664,1514,1185,1614,1775,1083]]],["f78r",12,[[549,1674,1423,638,1162,957,1869,72]]],["f78r",14,[[1794,115,1083,71,541,643,1380,1356,957]]],["f78r",19,[[1922,219,4,916,1346,254]]],["f78r",22,[[1930,1346,435,71,784]]],["f78r",24,[[1388,643,1398,1381,1030]]],["f78r",30,[[1388,1414,435,1000,453,133,1032,64,1869]]],["f78r",32,[[1381,382,1346,133,468,726,2004,875,573]]],["f78r",41,[[1977,97,133,1346,573]]],["f78r",43,[[706,1228,1343,477]]],["f78v",8,[[1381,1162,1346,1168,1388,477,909,527,441]]],["f78v",11,[[1438,133,1438,926,1979,957,100,1346,88,435]]],["f78v",13,[[509,133,1381,1414,1438,133,1388,713]]],["f78v",19,[[706,957,127,1646,779,1643,1085]]],["f78v",21,[[133,790,1044,1112,957,1357,1646,2073]]],["f78v",24,[[2052,1646,957,1651,1043,1707,678,1741,643]]],["f78v",27,[[772,608,1755,1544,957,1040,1665,957,133,1053,998]]],["f78v",32,[[772,208,1688,573,1357,1120]]],["f79r",7,[[1249,1357,1707,1416,957,161,1346,228,1539,1357]]],["f79r",8,[[1423,142,1349,1639,1987,88,2029,1349,314]]],["f79r",9,[[1575,1646,1257,1357,1688,1444,1539,1349,1355]]],["f79r",11,[[1732,133,1915,554,1131,1666,88,1116,1101]]],["f79r",16,[[1607,1617,1455,680,1116,1665,1346,1707,1355]]],["f79r",24,[[1433,1450,1449,1381,1114,1141,867,1922]]],["f79r",26,[[1246,1057,1497,579,1362,1070,1741,1101]]],["f79r",27,[[1388,1665,610,161,998,957,1101,317,1210,955]]],["f79r",29,[[709,1293,1321,1349,1034,885,510,515,1061]]],["f79r",36,[[1776,1658,957,161,1102,1678,1688,1083,1630,1061]]],["f79r",38,[[1245,1010,1688,1398]]],["f79r",41,[[1346,1646,1479,1168,233,957,957,133,1061]]],["f79v",2,[[1514,1365,1539,797,1346,1707,1473]]],["f79v",4,[[1388,1388,1479,1776,133,1557,1436,706]]],["f79v",8,[[1934,1525,909,1870,1651,1398,1514,772]]],["f79v",13,[[441,34,1047,582,1346,119,916,1388,1568]]],["f79v",16,[[541,1665,1438,1022,1388,1009,1438,864,1061]]],["f79v",17,[[1438,1665,304,957,477,1343,147,1436,1114,1087]]],["f79v",21,[[563,1349,1651,1678,1085,1204,441,409,44]]],["f79v",25,[[1398,957,1043,1479,1168,1000,1207,1577,957]]],["f79v",35,[[1470,161,599,254,957,1189,441,1114,957,1168,1356]]],["f79v",38,[[1010,1398,916,1646,1398,867,1632,431]]],["f80r",14,[[1784,1718,758,88,1346,1503,1480,573,79,713,1484,1116]]],["f80r",15,[[1381,1388,115,973,1346,228,1373,1123,205,1810]]],["f80r",16,[[1779,1388,1357,957,133,1346,1638,1388,1586,233,1210]]],["f80r",18,[[1216,1688,1346,227,1388,1357,1621,1531,1638,1346,1003]]],["f80r",21,[[1646,1414,1615,1484,79,1189,1887,1688,1480,1051,88]]],["f80r",25,[[477,1628,148,867,1776,790,541,119,1099,588,1026,1887,1101]]],["f80r",26,[[717,477,1638,1162,1438,974,1072,1503,1343,1115,1023]]],["f80r",27,[[772,1611,1112,998,957,1000,1084,1034,119,1034]]],["f80r",31,[[1349,119,1776,228,874,875,1388,1061]]],["f80r",32,[[1780,1436,1544,229,1635,1346,867,957]]],["f80r",33,[[1780,1398,729,1116,1015,867,1638,957]]],["f80r",36,[[1398,1557,1813,1175,1346,1667,1635,1453,1346,957,778]]],["f80r",39,[[1388,1345,1175,1114,1646,2013,1551,29]]],["f80r",40,[[1906,1076,1701,1479,1621,1381,473]]],["f80r",43,[[1794,1635,1357,115,867,1635,1398,808]]],["f80r",44,[[1346,1617,1425,133,1346,119,779]]],["f80r",45,[[867,1646,1356,133,1479,175,807,775]]],["f80r",46,[[1346,161,1000,1646,1346,1099,1574]]],["f80r",53,[[772,591,713,1349,196,718,1186]]],["f80v",3,[[1597,1441,1343,88,1112,1654,1438]]],["f80v",6,[[1840,643,1229,599,1646,1343,1185,1381,133]]],["f80v",7,[[1252,1843,1423,1646,1537,1587,623,1809]]],["f80v",13,[[779,34,957,1034,228,670]]],["f80v",14,[[1912,1346,1646,1358,1116,1469,1539,706,1458]]],["f80v",18,[[1934,1438,864,1007,1083,867]]],["f80v",19,[[1260,529,1427,1568,1080,1038,1060]]],["f80v",22,[[494,1349,957,228,453,1083,1646,790]]],["f80v",23,[[1253,1082,1707,1469,1514,1531,1758,673,1436]]],["f80v",24,[[2040,1398,1414,1539,1531,1112,957,133,1436,435]]],["f80v",27,[[1264,599,1004,1707,1346,453,1050,867,1608,1539]]],["f80v",29,[[1346,1000,1000,957,653]]],["f80v",33,[[1388,1410,1000,1044,1414,1398,1831,778]]],["f80v",37,[[1251,1388,1717,1031]]],["f80v",39,[[1776,4,228,1346,219,957,79,1388,1834,36]]],["f80v",40,[[1346,957,155,965,228,1830,957,133,1480,973]]],["f80v",43,[[1794,8,1710,1611,952,458,1735,573]]],["f80v",44,[[1349,1099]]],["f81r",7,[[559,867,88,1185,867]]],["f81r",8,[[1228,1398,1210,1525,1175,1061]]],["f81r",10,[[304,441,1162,161,1479,808]]],["f81r",11,[[1046,1007,1633,1056]]],["f81r",12,[[1934,1869,957,1651,1398,777]]],["f81r",15,[[1577,957,142,1388,1162]]],["f81r",19,[[1381,1651,133,1514,964]]],["f81r",20,[[1464,1438,133,1398,836,1546,473]]],["f81r",26,[[1228,1414,1179,1438,1697,1646,1268]]],["f81r",28,[[1411,133,1357,228,1811,1185,715]]],["f81v",2,[[1381,864,600,870,1588,957,599,1000,15,957,1566,530]]],["f81v",3,[[1575,435,1009,909,577,1666,100,455,992]]],["f81v",5,[[864,435,1114,79,916,1436,608,435,877]]],["f81v",12,[[1438,957,100,1646,1381,2072,225,736,2072]]],["f81v",16,[[779,1646,1327,957,372,1569,790,477,100,1221]]],["f81v",18,[[1362,228,957,175,957,1646,1381,1381,79,1436]]],["f81v",21,[[798,1414,790,790,133,1451,701,1438,1123]]],["f81v",24,[[2080,887,1349,926,1438,142,1581,1887,491,808]]],["f82r",2,[[494,1441,1346,573],[1388,1349,699,700]]],["f82r",3,[[1398,698,1354],[1783,79,1343]]],["f82r",4,[[1343,831,247,723],[1175,1349,1635,1436]]],["f82r",5,[[1776,730,1388,1349],[417,133,1514,1349]]],["f82r",7,[[556,1799,1357,1646,1792,1398,1436,786,161]]],["f82r",19,[[867,59,867,1388,720]]],["f82r",23,[[161,1269,1398,709,435,228,1390,706,691]]],["f82r",26,[[1915,1388,103,703,219,4,1175,1343,938]]],["f82r",27,[[1228,1570,464,1388,1571,1514,1388,766]]],["f82r",31,[[196,957,1572,706,1539,708,1346,142,700]]],["f82v",8,[[1346,1688,1514,133,1414,1381,1423,133,133,720]]],["f82v",9,[[1792,706,547,1349,1635,1707,1878,1168,1381]]],["f82v",13,[[1836,1305,1357,79,1346,309,71,1424]]],["f82v",16,[[1381,713,161,1545,1702,1365,1346,870,573,702]]],["f82v",18,[[2004,1388,133,1357,926,737,1349,1009,1388,955]]],["f82v",23,[[2040,1444,1439,1114,1009,1535,1024]]],["f82v",25,[[1341,1688,639,1539,1547,1833,1708,1349]]],["f82v",26,[[1575,1707,1423,304,1438,1651,1349,1646,1343]]],["f82v",28,[[1828,1001,1654,1444,1357,1707,1346,1205]]],["f82v",29,[[435,228,1436,1646,1343,1009,1374,1484]]],["f82v",34,[[1962,1346,175,1112,1034,867,1450,1484,1000]]],["f82v",35,[[421,228,1541,1398,1346,1114,1116,916,1349,580]]],["f82v",37,[[1776,228,1544,18,304,1020,79,459,1000,1016]]],["f82v",38,[[1229,1646,1343,1742]]],["f83r",3,[[1009,1480,246,228,435,228,706,1343,1480,477]]],["f83r",4,[[1433,133,1381,245,435,1704,1646,1273,133]]],["f83r",6,[[1597,129,1349,973,1343,133,1388,706,1436]]],["f83r",8,[[1224,1162,1636,1436,133,62]]],["f83r",11,[[1794,1646,1343,233,1619,1381,868,1651,706,763]]],["f83r",14,[[1363,1388,1646,1433,453,706,1343,1621,453,1810]]],["f83r",16,[[1836,1362,141,256,133,1346,119,104]]],["f83r",20,[[1788,1514,1398,1381,1776,144,1381,1436,1575]]],["f83r",22,[[1596,1135,1388,122,133,1508,1112,1162,723]]],["f83r",23,[[1836,1512,1349,1646,1381,1637,1638,1197,133]]],["f83r",25,[[1388,1444,1398,1381,133,1116]]],["f83r",26,[[1141,1398,1436,1902,1646,1437]]],["f83r",27,[[441,133,1388,1614,1614]]],["f83r",28,[[1575,148,1665,1381,1646,992]]],["f83r",34,[[1717,706,546,1370]]],["f83r",35,[[1575,175,921,867,100]]],["f83r",37,[[1776,737,706,1423,1646]]],["f83r",38,[[1083,228,1298,450]]],["f83r",39,[[1346,1707,599,67]]],["f83r",40,[[1779,973,121]]],["f83r",41,[[1790,706,1447,453]]],["f83r",44,[[1760,1646]]],["f83r",47,[[1132,1362,1642]]],["f83r",48,[[453,196,772,92,4]]],["f83r",52,[[1789,1276,1549,957]]],["f83r",53,[[1781,196,1484,957]]],["f83r",54,[[435,957,441,228,721]]],["f83v",2,[[541,1646,1381,1646,1510,116,1381,1480,228,477]]],["f83v",7,[[1398,1175,1351,133,573,541,1349,1021,1388,1349]]],["f83v",8,[[1567,1343,864,120,890]]],["f83v",12,[[435,1617,1331,760,161,1290,1388,1004,1651,1346,961]]],["f83v",16,[[435,1349,1634,1398,51,1398,1343,133,1588,15]]],["f83v",19,[[1441,1454,1388,1349,864,108,115,453,111]]],["f83v",20,[[1895,208,1030,196,1869,1631,1649,103]]],["f83v",25,[[1922,1707,1155,34,942,453,1646,1354]]],["f83v",26,[[1581,108,1707,1357,1646,1346,1025]]],["f83v",27,[[562,196,1646,1343,148,776]]],["f83v",32,[[1438,960,1688,1287,1349,1688]]],["f83v",33,[[1707,1076,410,1028]]],["f84r",19,[[1414,1776,2037,1450,1512,1346,1646,1583]]],["f84r",26,[[1531,1620,1210,477,1621,1594,1388,1019]]],["f84r",29,[[1388,926,477,973,1542,1551,115,1123,133,968,779]]],["f84r",31,[[1985,1083,38,1646,1349,435,1646,1007,1381,1436,133,435]]],["f84r",39,[[556,1651,1381,133,1873,1388]]],["f84v",6,[[2004,1327,1015,1678,1398]]],["f84v",8,[[1381,909,1388,916,1646,1436]]],["f84v",10,[[1513,1162,1651,1388,1327,916,474]]],["f84v",12,[[1397,1381,1162,1646,1381,541,1009,541,1872]]],["f84v",18,[[560,1388,2001,1428,1646,1436,541,1617,1346,957,670]]],["f84v",22,[[1108,1869,867,1707,1381,616,909,938,573,909,1043]]],["f84v",27,[[1922,1083,1646,1449,973,1002]]],["f84v",28,[[453,1646,1381,1646,441,435]]],["f84v",30,[[1414,957,647,1381,1414,1406]]],["f84v",33,[[1646,1414,1381,228,477,938,936,986]]],["f84v",37,[[79,1343,1707,441,1398,435,864,1349,581]]],["f84v",38,[[1365,1388,909,545,957,133,1179,1030]]],["f84v",39,[[790,1438,4,938,980,713,1044,1617,1793]]],["f85r1",3,[[1825,1162,1073,1995,372,1512,1362,1162,196,1575,1161]]],["f85r1",4,[[842,1375,435,169,1044,1388,548,1123,1132,1040]]],["f85r1",5,[[1836,617,1311,1009,1084,1044,898,643,1869,1860]]],["f85r1",8,[[435,71,1490,1077,1362,1151,1315,435,453,1623,1087]]],["f85r1",22,[[1966,1820,133,1084,1934,909]]],["f85r2",9,[[435,1478,1836,1162,1490,75]]],["f85r2",17,[[1088,991,8]]],["f85r2",18,[[924,958,1349,100,1590]]],["f85r2",19,[[1433,1313,79,2004,133]]],["f85r2",23,[[957,711,304,957,1694]]],["f86v4",9,[[477,996,957,2092]]],["f86v6",41,[[1343,833,1055,1480,727,1688,1478,2053,2083]]],["f86v6",42,[[1112,1346,1116,1116,800,15,729,100,1531,1346]]],["f86v6",45,[[1216,1123,1193,1434,34,1119,108,9]]],["f86v5",3,[[1646,100,1357,919,1686,195,1171,1112,1114]]],["f86v5",5,[[435,1083,1189,1207,1116,1019,87,2058,453,34,880]]],["f86v5",24,[[815,4,1977,870,628,79,1112,1004,1112]]],["f86v5",27,[[1238,2036,4,1123,1730,1239,2058,840,851,36,1062]]],["f86v5",29,[[2044,1520,1357,1730,1349,1843,2071,1815,1820]]],["f86v5",31,[[1902,598,2061,304,2072,2053,1311,2083,2018,34]]],["f86v5",32,[[563,2071,573,1480,1626,1083,4,276,228,957,1886,4]]],["f86v5",34,[[1175,957,1891,262,2042,1934,2052,1122,4]]],["f86v5",36,[[1730,1539,276,2083,1019,1195,1052,955,474]]],["f86v5",38,[[1776,836,2012,2066,716,1982,1707,2052]]],["f86v5",39,[[2077,133,1519,833,573]]],["f86v3",1,[[1836,1388,1325,1466,1545,1037,1343]]],["f86v3",7,[[1577,2052,2057,843,453,443,2056]]],["f86v3",14,[[34,4,1727,1747,54,1677,897]]],["f86v3",17,[[561,1365,453,1083,836,1588]]],["f86v3",21,[[556,681,1834,1626,1548,2068,1539,954,1818]]],["f86v3",26,[[1747,2076,1168,1640,1665,1112,2052,1187,4]]],["f86v3",27,[[1880,4,2076,1519,1141,1518,155,138]]],["f86v3",28,[[1939,437,1175,1325,1175,1058]]],["f86v3",29,[[1899,890,1363,1646,2065]]],["f86v3",31,[[1836,372,1843,1135,1349,847,728]]],["f86v3",36,[[2005,1519,1311,919]]],["f87r",4,[[1795,1301,186,386,87,1574,840]]],["f87r",10,[[1719,424,182,406,1539]]],["f87r",11,[[1258,453,1647,1584,1741,21]]],["f87v",4,[[495,425],[2010,955]]],["f87v",7,[[1506,210,410],[1401,1403]]],["f87v",9,[[1861,1476,1189]]],["f87v",16,[[1575,987]]],["f88r",9,[[811,1083,1062,1122,933,155,1402,477,1083,1062,187]]],["f88r",22,[[1950,864,304,208,957,331]]],["f88r",27,[[1423,304,1423,1423,304,161,1083,4,989]]],["f88r",31,[[477,108,304,541,1336,207]]],["f88v",8,[[1288,214,978,1335,261,79,1333,664,189]]],["f88v",16,[[2045,1679,1684,1402,1436,157,187,1402,453]]],["f88v",18,[[2010,265,1189,153,187,1529,1803,344]]],["f88v",24,[[435,1697,1651,435,1732,1402,539,443]]],["f88v",26,[[1575,303,208,1758]]],["f89r1",7,[[567,1308,265,453,133,1402,462,268,453]]],["f89r1",8,[[1404,304,1311,304,187,1375,435,406,474]]],["f89v1",6,[[549,1665,1423,196,415,1302,441,2076,1123,417]]],["f89v1",12,[[1357,836]]],["f89v1",15,[[501,435,417,435,464,934,2080,663,230,824]]],["f90r1",2,[[2050,1905,1697,1502,1436,478]]],["f90r1",8,[[675,1688,1317,939,2013,1398,1317,1386,1574,303]]],["f90v2",3,[[1575,1695,1665,655,957,155,372],[1758,1849,923]]],["f90v2",4,[[1856,1175,1575,919]]],["f93r",7,[[1747,1741,846,180,1574]]],["f93r",15,[[821,1728,541,183]]],["f93r",16,[[338,1428,78]]],["f93r",18,[[1014,1726,1730]]],["f93r",20,[[1953,417,1110]]],["f93r",21,[[541,1741,435,1621]]],["f93r",23,[[811,946,1730,1889]]],["f93r",25,[[2038,345,1730]]],["f93r",26,[[819,1856,1794]]],["f93r",27,[[1428,176,780,385]]],["f93r",30,[[1726,1366,417]]],["f93r",31,[[957,304,417,982]]],["f93r",32,[[541,280,1602]]],["f93v",2,[[2075,1529,1501,1306,2080],[955],[435],[477,416]]],["f93v",3,[[512,276,1300,955,180,1210],[435],[1116],[443,942]]],["f94r",5,[[435,168,998,1017,1976,1114,477,916,1984]]],["f94v",6,[[1938,752,1197,1068,1484,36],[1197,1151,1898,1210]]],["f94v",7,[[1901,1707,1343]]],["f94v",12,[[435,88,100,79,864]]],["f95r1",3,[[1882,858,1397,846,164,164,253,49]]],["f95r1",7,[[1987,1678,168,91,90,877,224,100,236]]],["f95r1",9,[[1834,1854,304,1820,100,942,2022,1009,1478,1083]]],["f95r2",4,[[435,1730,1905,1083,867,75]]],["f95v2",6,[[441,1980,55],[1641,958,1922],[867,723]]],["f95v1",2,[[954,1919,1429,1346,1123,1210,1381,1116,2061,1357,31]]],["f95v1",5,[[1116,1646,836,228]]],["f95v1",13,[[791,1313,864,1188,88]]],["f96r",2,[[2085,1173,1688,1175,1402,1393,410]]],["f96r",4,[[1083,328,241,289,1574,1083,1680,323]]],["f96r",5,[[435,268,410,1902,1697,1404,942]]],["f96r",6,[[779,384,304,315,196,408,1794]]],["f96r",7,[[861,1083,395,248,391,1083,265]]],["f96r",8,[[2017,1603,1688,1391,304,435]]],["f96v",6,[[2075,1884,18,1810]]],["f96v",11,[[1588,1102,113,1763]]],["f96v",12,[[1798,146,441]]],["f99r",18,[[1408,304,2021,161,276,393,435,932,435,397]]],["f99r",29,[[562,388,387,929,407,1414,393,929,926,461]]],["f99r",43,[[435,152,113,549,992,1665,659,919,1574,4,1040]]],["f99r",50,[[1392,926,1398,937,1392,1588,1703,1083,15]]],["f99v",23,[[1398,304,930,1423,1405,717,929,1683,1384]]],["f99v",40,[[1083,4,927,942,836,1436],[962]]],["f100r",25,[[1697,1286,304,435,407,979,175,196,177,929]]],["f100r",26,[[1923,173,304,315,336,984,1404,921,203,15]]],["f100r",27,[[304,196,261,74,1190]]],["f100v",21,[[1796,946,957,361,808,39,877,143,191,1097]]],["f100v",22,[[435,175,335]]],["f102r1",5,[[2085,1688,1627,958,1085,1089,304,593,1423,441]]],["f102r1",6,[[435,2009,992,941]]],["f102r2",3,[[1948,958,1049,1423,958,990]]],["f102r2",8,[[672,958,1080,1707,1079,837,1679,1338,1707]]],["f102r2",10,[[1723,1298,1776,589,541,196,535,1285,410]]],["f102v2",39,[[2032,208,147,1085]]],["f102v1",14,[[328,208,388,1179,6]]],["f102v1",24,[[2038,388,1456,196]]],["f103r",19,[[864,228,1540,1707,1343,133,1346,1179,729,878,755,784]]],["f103r",21,[[1222,1773,466,1116,1349,218,909,1436,1228,875,1388,779]]],["f103r",23,[[435,1635,706,79,1741]]],["f103r",24,[[1850,899,1646,1349,1210,1070,1479,1621,1185,441,1175,955]]],["f103r",30,[[1236,1635,1414,864,1646,363,1070,1176,95]]],["f103r",32,[[926,1646,1381,1349,1706,1162,1621,1084]]],["f103r",34,[[1681,1108,140]]],["f103r",36,[[945,133,916,1388,1398,1626,1185,1398]]],["f103r",38,[[1156,1346,1621,79,771,115,770,1646,926]]],["f103r",39,[[2004,1398,793,1480,1646,1175]]],["f103r",42,[[1915,1688,204,52]]],["f103r",43,[[1820,103,957,1665,1480,1628,1349,1651,935,1740,1343]]],["f103r",44,[[843,1398,1707,1628,1205]]],["f103r",53,[[1808,1381,1343,1626,1398,133,1398,1398,706,782]]],["f103v",7,[[435,1707,304,228,1175,747,864,1646,1646,1343,957,134]]],["f103v",25,[[1577,1010,1356,1168,1479,1116,1210,1066,37,1164]]],["f103v",26,[[2076,1398,1664,1175,790,1153]]],["f103v",32,[[1391,228,1525,278,1608,133,1003]]],["f103v",33,[[2048,750,1346,938,864,187,1185,1625,1076,1061]]],["f103v",36,[[1575,1707,1398,1108,1044]]],["f103v",44,[[1284,1707,34,34,955,1546,79,1646,1409,806,1565]]],["f104r",7,[[507,1698,836,1135,1313,1646,133,1313,877,34,866]]],["f104r",21,[[557,1343,108,1005,60]]],["f104r",22,[[1911,257,1563,1639,617,300,142,1067,208,75,1811,474]]],["f104r",26,[[1611,1665,608,1684]]],["f104r",36,[[1259,1484,326,1481,1536,1507,598,877,1461,1065]]],["f104r",37,[[864,182,1288,877,1084,877,1178,1343,870,1526]]],["f104r",38,[[864,1092,1367,621,1490]]],["f104r",42,[[1922,790,310]]],["f104v",4,[[1514,121,283,1531,1492,304,228,1438,133,1329,1388]]],["f104v",8,[[1848,151,154,786,10,2004,351,1493,133,1337,1517,763]]],["f104v",10,[[1741,142,1343,1514,1112,1168,1511,867,210,149,713]]],["f104v",12,[[1248,1183,349,158,1170,1168,1539,120,686,196,1218,1056,126]]],["f104v",15,[[1904,266,1400,1370,1496,1496,531,133,1834,1490,1550]]],["f104v",16,[[496,1297,99,47,4,85,490,100,1363,1006,1346,430]]],["f104v",20,[[1083,1655,707,1398,1293,1495,1493,1423,328,333,97,1122]]],["f104v",21,[[2051,1651,1343,1737,1398,269]]],["f104v",28,[[1049,787,977,1385,1370,435,276,1311,187]]],["f104v",34,[[1943,738,1479,864,279,867,196,981]]],["f105r",4,[[1976,1009,836,877,586,2076,818,1391,1213,1873,1482]]],["f105r",15,[[756,957,1544,4,916,1012,725,921,1172,1725,435,36]]],["f105r",21,[[1943,737,1333,1381,1378,1575,1189,1730,133,864,165]]],["f105r",25,[[521,185,133,519,433,13]]],["f105r",34,[[549,7,175,608,836,2020,15,855,15,34,25]]],["f105r",36,[[584,1158,1123,957,133,1863,1484,1177,1122,2072,1112]]],["f105v",1,[[1247,812,1036,1976,1035,1069,447,2034,1580]]],["f105v",4,[[1013,1096,1388,99,965,957,653,121]]],["f105v",5,[[1224,1462,435,133,435,865,1069,1074,1009,1579]]],["f105v",7,[[1938,725,1115,957,998,869,705]]],["f105v",22,[[435,180,123,10,864,161]]],["f105v",26,[[754,1657,1112,1123,1116,1083,4,132,23,366,23,1573]]],["f105v",28,[[859,34,15,845,2,1112]]],["f106r",10,[[1262,749,1346,206,1381,706,1381,1162,1530]]],["f106r",11,[[1588,4,196,4,192,1545,283,313,918,4,926,714]]],["f106r",12,[[926,707,1015,1392,494]]],["f106r",18,[[679,562,1388,1189,916,740,1696,1466,1532,1539,100]]],["f106r",21,[[1009,1363,176,742,109,867]]],["f106r",24,[[1243,1363,732,1145,261,758,127,1112,239]]],["f106r",25,[[1795,149,763,713,1343,1646,867,1630,1346,157,1983]]],["f106r",26,[[1938,750]]],["f106r",31,[[2039,237,1,1547,196,1084]]],["f106r",35,[[864,303,729,100,706]]],["f106r",40,[[1606,34,4,1665,725,1651,1646,1349,228,864,94]]],["f106r",46,[[1800,1726,1162,1388,1343,1982,1346,142,772]]],["f106v",6,[[435,1730,617,1684,998,1712,276,1817,1346,609]]],["f106v",10,[[2046,196,1175,1311,2053,1927,1060]]],["f106v",18,[[1263,1431,1435,1068,1430,34,1623,847,1481,449]]],["f106v",25,[[1588,1688,304,1611,304,879]]],["f106v",36,[[1776,1651,1343,309]]],["f107r",1,[[1220,1692,2009,1370,1197,925,1822,1175,1112,2058]]],["f107r",2,[[505,1523,4,1646,1165,1470,4,177,1015,1479,228,1272,779]]],["f107r",5,[[1005,1869,1170,887,1386,1372,133,285,1346,34]]],["f107r",7,[[2052,213,864,79,916,1136]]],["f107r",17,[[1578,228,781,228]]],["f107r",20,[[1840,618]]],["f107r",23,[[268,1611,268]]],["f107r",25,[[1928,51,602,133,1343,276,1362,1349,59,93,1062]]],["f107r",35,[[435,1718,746,706,1428,725,133,1478,15,957,603]]],["f107r",36,[[477,19,620,1561,49,15,453,1365,1416,228,725,729]]],["f107r",40,[[774,228,1343,51,4,864,1004,1115,870,870]]],["f107r",42,[[1237,1774,4,1175,1988,1215,926,1813,34,41,601]]],["f107r",44,[[1944,926,1393,1343]]],["f107v",4,[[441,175,903,1346,1724,1112,23]]],["f107v",7,[[1811,177,50,1346]]],["f107v",8,[[1250,1347,929,1423,1343,1075,1512,804,1161]]],["f107v",10,[[1726,1707,1347,1343,291,1813,1646]]],["f107v",14,[[435,1606,864,1357,1349,1349,187,1346,886,532]]],["f107v",15,[[1778,1349,926,725,867,234,1114,88,1823]]],["f107v",17,[[1575,1083,2002,79,864,870,1417,196,1357,228,728]]],["f107v",18,[[1346,1365,1275,864,754,304,1545,1112,23,453]]],["f107v",19,[[1796,958,328,864,233,864]]],["f107v",20,[[1217,1083,10,605,864,362,187,1464,1235,1064]]],["f107v",24,[[441,958,304,1000,725]]],["f107v",30,[[867,957,864,751,1112,304,725,744,1343,228,1436]]],["f107v",35,[[1249,1015,753,88,729,1646,1343,133,1388,772]]],["f107v",38,[[441,890,1365,1343,1015,1423,1175,1175,726]]],["f107v",40,[[292,1414,1342,779,4,3]]],["f107v",45,[[1255,867,901,453,650,1646,922,729,4,15]]],["f108r",7,[[890,909,1363,133,1381,877,100,877,59,232,367]]],["f108r",8,[[1240,1758,1739,15,641,290,1357,48,926,1265,916,1281]]],["f108r",27,[[1931,1093,1288,926,1398,92,909,1381,906,100]]],["f108r",28,[[1577,43,1290,1007,864]]],["f108r",29,[[1249,909,1464,931,1873,1478,1162,916,1161]]],["f108r",30,[[2016,123,291,809,1381,887,1575,26]]],["f108r",32,[[1999,133,1414,742,1162,909,1162,1116,1741,27,1083,28]]],["f108r",33,[[1787,885,1381,909,929,100,877,909,909,255]]],["f108r",34,[[1947,79,1381,867]]],["f108r",36,[[903,929,916,141,909,1480,100,123,133]]],["f108r",38,[[498,142,1388,1162,1272,228]]],["f108r",42,[[926,1398,1388,1398,123,133,1398,914,1114,1063]]],["f108r",44,[[1950,228,877,61,1122,187]]],["f108r",45,[[441,1635,926,657,706,926,1381,133,467,1381,453]]],["f108r",49,[[1168,706,1388,1388,1399,706,1414,1398,737,737]]],["f108v",2,[[435,1608,1381,1326,867,1175,115,742,1387,35,876]]],["f108v",3,[[1807,957,737,742,124,742,1374,1159,1175,772]]],["f108v",7,[[1223,909,1160,735,907,926,1521,737,1185,1545,31]]],["f108v",17,[[1398,738,133,1396,1688,1869,1462,1412,642,1116,1552]]],["f108v",19,[[1394,976,697]]],["f108v",24,[[435,172,115,957,1544,8,840,1665,435,1830,913,1087]]],["f108v",27,[[1581,696,744,877,34,8,975,957,103,864,1982,15,873]]],["f108v",35,[[435,133,706,1743,1388,228,1398,1388,1168,702]]],["f108v",37,[[1577,1697,1665,1634,1414,938,1707,726,1646,1346,457]]],["f108v",38,[[562,1388,1388,228,1388,1381,1635,737,1514,1122]]],["f108v",43,[[1727,103,1646,1556,1398,201,196,135,911]]],["f108v",45,[[1688,1646,1398,127,1628,1388,1388,1414,1665,1371,36]]],["f108v",47,[[1942,1391,1641,1388,1398,915,929,750,706,706]]],["f108v",49,[[1575,867,161,725,103,196,645,1388,1398,112,1349,813]]],["f108v",52,[[1575,196,1388,1388,133,1398,103,759,435,926,1398]]],["f111r",1,[[630,1611,5,217,220,1652,1630,1707,1568,31,1707]]],["f111r",6,[[441,1646,1436,133,1341,1639,973,1388,1873,100,649,1493,484]]],["f111r",8,[[435,809,122,435,142,1398,1381,76,1205,746,750,1490]]],["f111r",12,[[558,1388,1134,797,742,1175,1388,1180,34,1644,106]]],["f111r",14,[[493,1175,713,2006,4,1630,1168,1867,1175,1227,133,706]]],["f111r",17,[[1184,713,790,1514,978,1398,228,602,171,1165,649,1122]]],["f111r",23,[[563,1649,1413,656,1398,1381,867,1669,902,1374]]],["f111r",29,[[1585,742,79,1562,228,920,365,15,34,1388,1381,1514,1309]]],["f111r",30,[[1296,1385,1497,368,34,247,729,4,133,1398,1340]]],["f111r",41,[[1942,1545,187,1375,1398,909,706,1382,435,1124]]],["f111r",43,[[916,742,734,916,133]]],["f111r",44,[[1225,1172,739,900,1679,1888,1608,657,805,103,1210]]],["f111r",47,[[1651,1398,1665,1514,1270,15,133,926,133]]],["f111r",54,[[1814,66,443,1349,1114,870]]],["f111v",5,[[1386,809,4,1162,1381,133,1398,1388,1404,1646,1509,772]]],["f111v",17,[[1784,1707,864,1665,1346,234,79,1575,34,692,1627,1114]]],["f111v",19,[[1343,103,1813,1346,1707,1346,59,1619,1436,372,1343]]],["f111v",20,[[1607,1349,1611,1505,1479,133,1479,1621,1433,1479,34]]],["f111v",21,[[1578,10,8,1438,1551,8,161,750,726,188,1679,1287,1346,108,16]]],["f111v",24,[[181,1357,1114,133,726,228,1617,1416,133,1357,81]]],["f111v",28,[[1472,867,108,726]]],["f111v",30,[[1736,928,1653,1346,110,1398,1280,1114,34,726,758]]],["f111v",31,[[1241,1154,166,103,688,228,1346,228,726,51,723,761]]],["f111v",35,[[811,864,88,726,713,794,1480,1646,247,743,726,1922]]],["f111v",36,[[1607,864,228,1357,34,34,8,1039,34,1034]]],["f111v",39,[[560,1349,133,88,1346,133,750,1707,1346,133,694]]],["f111v",40,[[2007,726,79,279,67,1633,1398,1388,719]]],["f111v",44,[[441,1876,136,958,1083]]],["f112r",2,[[1575,815,1446,1113,957,958,304,1123]]],["f112r",4,[[1388,279,1114,1123,133,1812,1087]]],["f112r",10,[[443,15,133,1313,474]]],["f112r",11,[[1836,1519,1277,1398,1185,1398,1381,360]]],["f112r",25,[[1865,1646,823,885,2001,643,328,4,160,88,938]]],["f112r",26,[[1894,133,126]]],["f112r",28,[[2042,1687,1388,1346,1168,79,2062,1612]]],["f112r",30,[[1820,34,192,927,304,957,133,1381,207]]],["f112r",35,[[1577,958,1462,1436,899,133,926,1162,34,34,916]]],["f112r",36,[[1577,957,115,966,926,964]]],["f112v",4,[[1730,1287,850,1175,1388,926,1388,1436,31]]],["f112v",6,[[1575,957,810,917,102]]],["f112v",13,[[504,1213,1135,133,435,123,133,1343,1122]]],["f112v",15,[[1232,916,1388,1009,1346,1665,1379,4,31]]],["f112v",16,[[1575,926,1665,1514,1414,133,1398,1398,95]]],["f112v",21,[[1575,166,196,1327,304,649,1343,1646,1404,599]]],["f112v",26,[[1932,113,115,153,1388,1524,336]]],["f112v",27,[[1232,4,1874,1333,916,1383,15,905,1009,1512]]],["f112v",33,[[1083,155,916,1381,1388,121,917,1112,147,304]]],["f112v",34,[[1575,121,115,742,1388,232,114,96]]],["f112v",39,[[1885,1071,864,49,1122,1168,1519,1479,82]]],["f113r",7,[[336,1665,1365,1770,926,59,687,1000]]],["f113r",19,[[1974,149,1564,75,196]]],["f113r",22,[[1846,1656,232,1144,887,1343,279,1697,1370,1459]]],["f113r",33,[[2010,108,867,108,265]]],["f113r",36,[[499,1684,1641]]],["f113r",38,[[435,1697,1519,435,887,1698,4]]],["f113r",44,[[148,737,133,725]]],["f113r",50,[[1836,926,156,725,228,1114,151,1393,864,1168]]],["f113r",51,[[2009,1343,1002,11,864,872,765]]],["f113v",8,[[1945,1395,322,1003,281,838,1635,1363,1197,1123,1901]]],["f113v",9,[[443,34,864,278,114,309,986]]],["f113v",12,[[1779,1206,40,980,1100]]],["f113v",22,[[864,864,148,1545,961,864,187,864,864,1123,30]]],["f113v",24,[[1015,709,764,210]]],["f113v",38,[[1237,1123,12,916,300,1651,1175,1871,1199,1505]]],["f113v",49,[[2048,1875,1168,1398,1112,958,188,750,802,649]]],["f114r",10,[[1388,98,1324,90,125]]],["f114r",13,[[1363,435,830]]],["f114r",18,[[712,877,1922,184,1332,1311,439]]],["f114r",21,[[709,704,710,525]]],["f114r",32,[[1838,49,1343,1112,1118,1133,1498,100,443,1484]]],["f114r",40,[[2073,1525,1323,1363,1873,1515,1484,1174,336,1132]]],["f114r",45,[[441,120,268,1114,97,133,266]]],["f114v",2,[[555,1520,275,1189,123,1114,131,122,1646,1492,530]]],["f114v",5,[[133,1388,875,139,1646]]],["f114v",6,[[1868,176,403,1493,1478,1070,1646,1279,127,449]]],["f114v",8,[[1226,1514,1377,90,1381,122,1327,1525,1478]]],["f114v",9,[[1768,854,4,1015,661,1495,1295,1759,1651,1480,133]]],["f114v",10,[[1014,121,1478,972,122,441,83]]],["f114v",11,[[1836,1478,100,1512,1864,216,1189,1641,1245,1122]]],["f114v",15,[[817,133,870,49,1419,1423,142,1529,196,617,723]]],["f114v",21,[[443,149,372,90,1381,1137,1362,1160,441,36]]],["f114v",22,[[1933,1725,1343,1497,265,1007,1157,2000]]],["f114v",23,[[1256,1465,864,1493,1489,156,1059,1203]]],["f114v",24,[[998,211,1520,1419,1685,1319,2073,4,31]]],["f114v",25,[[1794,4,1135,1112,24,916]]],["f114v",28,[[1836,1624,1492,157,34,4,221]]],["f114v",31,[[958,176,1138,730,942,864,1112,1116,1484]]],["f114v",35,[[2048,600,2074,1343,79,268,999]]],["f115r",4,[[492,1388,1008,328,228,632,1090,1123,1681,1514,482]]],["f115r",5,[[1936,127,1014,1650,1313,1514,1381,1386,703,1493,1565]]],["f115r",17,[[1438,161,1503,435,435,178,543,1478,304,1169,914]]],["f115r",18,[[196,709,891,648,1996,63]]],["f115r",28,[[176,336,15,1575,187,762,45]]],["f115r",31,[[1725,1976,100,1493,510,435,1467,1348,695,1545,531]]],["f115r",32,[[1794,228,864,1398,1388,1288,133,1478,227,687,133]]],["f115r",37,[[1797,210,757,1366,1545,252,1475,4,890,1219]]],["f115r",41,[[477,986,980,1443,897]]],["f115r",42,[[1839,1545,237,1423,694,1474,1346,1346,215,346]]],["f115r",45,[[1922,494,668,1388,319]]],["f115v",2,[[2008,1388,2073,1357,1470,268,1362,97,886,1355]]],["f115v",5,[[443,175,1519,1123,254,993]]],["f115v",9,[[1940,90,340,311,1503,276,1479,731,713,1568]]],["f115v",12,[[2041,706,730,1795]]],["f115v",21,[[1912,1690,748,149,779,587,4,887,1463,758]]],["f115v",23,[[795,1662,100,1162,1626,706]]],["f115v",30,[[1935,957,259,730,1554,1166,34,758]]],["f115v",33,[[1932,1503,88,92,706]]],["f115v",36,[[2058,4,1519,730]]],["f115v",37,[[1910,1747,1616,1011,741,803,231,742]]],["f115v",39,[[444,50,2004,1381,1346,725,731,726,785]]],["f115v",44,[[1201,1665,1414,1365,1365,1547,1559,1210,706]]],["f116r",3,[[441,254,797,426,790,1181,1707,1287,1587]]],["f116r",5,[[441,1650,1362,1116,133,726,1168,1197,4,1210,772,1566,1061]]],["f116r",8,[[477,2073,133,1398,1346,1529,1167,1162,723,706]]],["f116r",15,[[1234,1160,1116,1168,1039,435,916,1436,477,15,649,1626]]],["f116r",16,[[477,133,1651,1116,15,706,1621,1525,441,1123,1125,1065]]],["f116r",17,[[441,228,1398,926,688,926,1438,133]]],["f116r",22,[[541,1646,1672,1346,133,1123,871,1621,1175,477,133,724]]],["f116r",42,[[1287,1346,1635,1346,1668,1710,1646,1707,1356,57]]],["f116r",47,[[1103,1717,1471,75,1414,733,926,870,130]]]]}</script>
+<script>
+"use strict";
+(() => {
+// The same plucked string is used for each occurrence of a canonical unit.
+// All times, rests and the release of the final note are whole samples.
+const RATE = 24000;
+const BEAT = 4320;
+const RING = 13 * BEAT;
+const LEVEL = .208;
+const PITCH = {
+  aiin:38, m:41, am:43, ain:45, air:46, al:48, q:50, an:52, ar:53, r:55,
+  o:57, a:58, l:60, y:62, d:64, e:65, ch:67, k:69, s:70, sh:72, t:74,
+  ckh:76, p:77, cth:79, i:81
+};
+const TAU = Math.PI * 2;
+const bank = new Map();
+
+function stringVoice(unit) {
+  if (bank.has(unit)) return bank.get(unit);
+  const key = PITCH[unit];
+  const hz = 440 * 2 ** ((key - 69) / 12);
+  const warmth = Math.min(1.25, (305 / hz) ** .23);
+  const wire = ['ch', 'sh', 'ckh', 'cth'].includes(unit);
+  const low = key < 52;
+  if (!Number.isInteger(key)) throw new Error('Unknown unit');
+  const body = new Float32Array(RING);
+  // A soft pair of string courses, a short wooden attack and a faint octave.
+  const partials = [
+    [1, .63, .49, .006], [1.0043, .29, .72, .017],
+    [2.002, low ? .49 : .345, .36, .0024], [3.009, .234, .227, .0015],
+    [4.031, wire ? .17 : .109, .134, .0012], [5.057, .082, .09, .0005],
+    [7.109, .054, .052, .0017], [2.016, .076, .435, .014], [8.244,.031,.038,.0009],
+    [.5, low ? 0 : .123, .49, .026], [1.495,.044,.116,.001]
+  ];
+  for (const [ratio, amplitude, decay, attack] of partials) {
+    const omega = TAU * hz * ratio / RATE;
+    const c = 2 * Math.cos(omega);
+    const fall = Math.exp(-1 / (RATE * decay * warmth));
+    const rise = Math.exp(-1 / (RATE * attack));
+    let before = -Math.sin(omega), now = 0, slow = amplitude * warmth, fast = slow;
+    for (let j = 0; j < RING; j++) {
+      body[j] += now * (slow - fast);
+      const next = c * now - before;
+      before = now;
+      now = next;
+      slow *= fall;
+      fast *= rise;
+    }
+  }
+  let seed = 93721 * key, pick = 0;
+  for (let j = 0; j < RATE / 12; j++) {
+    seed = (Math.imul(seed,1664525) + 1013904223) >>> 0;
+    pick = .65 * pick + .35 * (seed / 2147483648 - 1);
+    body[j] += .145 * pick * Math.exp(-j / 221) * Math.min(j / 25,1);
+  }
+  // The stereo position belongs to the string, never to the recording number.
+  const pan = Math.max(-1, Math.min(1,(key - 60) / 21)) * .165;
+  const frames = [[.027,.049,.097,.141,.201], [.031,.065,.093,.153,.213]].map((taps, ch) => {
+    const out = new Float32Array(RING);
+    const spread = 1 + (ch ? pan : -pan);
+    for (let j = 0; j < RING; j++) out[j] = body[j] * spread;
+    const room = new Float32Array(RING);
+    for (const seconds of taps) {
+      const lag = Math.round(RATE * seconds);
+      const decay = Math.exp(-seconds * 3.17);
+      room.fill(0);
+      let wall = 0;
+      for (let j = lag; j < RING; j++) {
+        wall = .68 * wall + .32 * (body[j - lag] + decay * room[j - lag]);
+        room[j] = wall;
+        out[j] += wall * .114;
+      }
+    }
+    const fade = Math.round(RATE * .15);
+    for (let j = 0; j < fade; j++) out[RING - j - 1] *= j / fade;
+    return out;
+  });
+  bank.set(unit,frames);
+  return frames;
+}
+
+function score(rows, vocabulary, firstLine) {
+  const events = [], words = [], lines = [];
+  let tick = 2;
+  for (let i = 0; i < rows.length; i++) {
+    if (i) tick += 5;
+    const line = { number:firstLine+i, at:tick*BEAT, groups:[] };
+    lines.push(line);
+    for (const group of rows[i]) {
+      if (line.groups.length) tick += 3;
+      const phrase = [];
+      line.groups.push(phrase);
+      for (const id of group) {
+        if (phrase.length) tick++;
+        const word = { id, at:tick*BEAT, index:words.length, line:i };
+        phrase.push(word);
+        words.push(word);
+        vocabulary[id].forEach((unit,j) => {
+          events.push({unit, at:tick*BEAT, accent:j ? .88 : 1, word:word.index});
+          tick++;
+        });
+      }
+    }
+    line.end = tick * BEAT;
+  }
+  return {events, words, lines, length:(tick-1)*BEAT+RING};
+}
+
+// Mix a window of the score. Summing in score order makes adjacent windows
+// bit-identical to an uninterrupted render, including overlapping decays.
+function mix(piece, from = 0, to = piece.length) {
+  const out = new Float32Array(2*(to - from));
+  for (const {unit,at,accent} of piece.events) {
+    if (at >= to) break;
+    if (at + RING <= from) continue;
+    const [l,r] = stringVoice(unit);
+    const gain = LEVEL * accent;
+    const end = Math.min(RING,to-at);
+    for (let j = Math.max(0,from-at); j < end; j++) {
+      const n = 2 * (j + at - from);
+      out[n] += gain*l[j];
+      out[n+1] += gain*r[j];
+    }
+  }
+  return out;
+}
+
+// Stereo, signed 16-bit little-endian PCM. Both files have the same header.
+function waveHeader(frames) {
+  const h = new DataView(new ArrayBuffer(44));
+  function tag(p,s) {
+    for (let j = 0; j < s.length; j++) h.setUint8(p+j,s.charCodeAt(j));
+  }
+  tag(0,'RIFF');
+  h.setUint32(4,36+frames*4,true);
+  tag(8,'WAVEfmt ');
+  h.setUint32(16,16,true);
+  h.setUint16(20,1,true);
+  h.setUint16(22,2,true);
+  h.setUint32(24,RATE,true);
+  h.setUint32(28,4*RATE,true);
+  h.setUint16(32,4,true);
+  h.setUint16(34,16,true);
+  tag(36,'data');
+  h.setUint32(40,frames*4,true);
+  return h.buffer;
+}
+function pcm(audio) {
+  const data = new DataView(new ArrayBuffer(2*audio.length));
+  for (let j=0; j<audio.length; j++) {
+    data.setInt16(2*j,Math.round(32767*Math.max(-1,Math.min(1,audio[j]))),true);
+  }
+  return data.buffer;
+}
+
+// The chambered shells are mirrored copies of one drawing. All decoration is
+// independent of the order of the words, the draw and the notes being played.
+function illustration(tall) {
+  const tau = Math.PI*2;
+  const {sin, cos, exp, PI} = Math;
+  const W = 1200, H = tall ? 754 : 486, Y = tall ? 376 : 244;
+  const n = v => Math.round(v*10)/10;
+  const xy = p => p.map(n).join(' ');
+  const add = ([x,y],a,b) => [x+a,y+b];
+  const lerp = (a,b,t) => a.map((v,i)=>v+(b[i]-v)*t);
+  const move = (x,y) => 'translate('+xy([x,y])+') ';
+  const rot = a => 'rotate('+n(a)+') ';
+  const size = (x,y=x) => 'scale('+x+' '+y+') ';
+  const ref = (id,transform='',opacity=1,extra='') => '<use xlink:href="#'+id+'" transform="'+transform+'" opacity="'+opacity+'" '+extra+'/>';
+  const group = (t,body,attrs='') => '<g transform="'+t+'" '+attrs+'>'+body+'</g>';
+  const def = (id,body) => '<g id="'+id+'">'+body+'</g>';
+  const path = (d,fill='none',stroke='none',w=1,a=1) =>
+    '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'" opacity="'+a+'"/>';
+  const line = (d,ink,w=1,a=1) => path(d,'none',ink,w,a);
+  const dot = (p,r,c,a=1,stroke='none',w=1) =>
+    '<circle cx="'+n(p[0])+'" cy="'+n(p[1])+'" r="'+n(r)+'" fill="'+c+'" opacity="'+a+'" stroke="'+stroke+'" stroke-width="'+w+'"/>';
+  const curve = (fn,count=12,start='M') => {
+    let d=start+xy(fn(0));
+    for(let i=1;i<=count;i++) d+='L'+xy(fn(i/count));
+    return d;
+  };
+  const paint = name => 'url(#'+name+')';
+  let seed=752906;
+  const random = () => {
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    return seed/4294967296;
+  };
+  let defs='';
+  function ramp(id,stops,radial=false,where='') {
+    const tag=radial?'radialGradient':'linearGradient';
+    const coords=where||(radial?'':'x2="0" y2="100%"');
+    defs+='<'+tag+' id="'+id+'" '+coords+'>'+stops.map(([o,c,a=1])=>
+      '<stop offset="'+o+'%" stop-color="'+c+'" stop-opacity="'+a+'"/>').join('')+'</'+tag+'>';
+    return paint(id);
+  }
+  const ivory='#fff4c9', gold='#e5b86b', rim='#f8d492', deep='#041820', verdigris='#87e2cc';
+  const sea=ramp('sea',[[0,'#061b23'],[26,'#0d3a43'],[53,'#0c3540'],[86,'#08222c'],[100,'#061a22']]);
+  const depth=ramp('depth',[[0,'#38837f',.57],[43,'#14626a',.24],[84,'#03212e',.09],[100,'#010f18',.43]],true);
+  const light=ramp('light',[[0,'#fffada',.93],[7,'#ffecaa',.68],[35,'#ffd57f',.24],[100,'#f99e48',0]],true);
+  const azure=ramp('azure',[[0,'#d7ffe3',.9],[40,'#4abfbb',.3],[100,'#136474',0]],true);
+  const brass=ramp('brass',[[0,'#d17845'],[24,'#ffefae'],[49,'#eba76c'],[78,'#ac5934'],[95,'#ffd07c'],[100,'#ffeaaa']]);
+  const pearl=ramp('pearl',[[0,'#fffef1'],[23,'#fff6ca'],[64,'#ffd3a0'],[85,'#d17a69'],[100,'#6d4948']],true,'cx="36%" cy="28%" r="79%"');
+  const jewel=ramp('jewel',[[0,'#e1fff1'],[27,'#65d6cd'],[78,'#167080'],[100,'#053c4c']],true,'cx="34%" cy="30%" r="68%"');
+  const glow=ramp('halo',[[0,'#fef4bd',.14],[74,'#b1deb6',.18],[87,'#5bdfca',.1],[100,'#30ae9e',0]],true);
+  const shadow=ramp('shade',[[0,'#020d17',.9],[64,'#020d17',.75],[100,'#02121b',0]],true);
+  const coral=ramp('coral',[[0,'#f8cb8f'],[42,'#e3956a'],[76,'#a35850'],[100,'#562d39']]);
+  const leaves=[
+    ramp('fern0',[[0,'#98c69e'],[25,'#4bada2'],[68,'#21737d'],[100,'#09404c']]),
+    ramp('fern1',[[0,'#e4be71'],[32,'#aa8e54'],[69,'#527560'],[100,'#194d57']]),
+    ramp('fern2',[[0,'#769faf'],[34,'#517491'],[74,'#245274'],[100,'#0b304b']])
+  ];
+  const star=path('M0 -12Q1 -1 8 0Q1 1 0 12Q-1 1 -8 0Q-1 -1 0 -12',ivory);
+  defs+=def('spark',dot([0,0],21,light,.8)+star)
+     +def('air',dot([0,0],6,'#0d5364',.6,'#84e2d4',.9)
+      +line('M-4 -1Q-3 -5 1 -4',ivory,1.3)+line('M-2 4Q2 6 4 2','#6cc1be',1.2)+dot([-2,-3],1.2,ivory));
+
+  function shell() {
+    // A logarithmic spiral with a lip that folds back into the previous turn.
+    const tip=.655, growth=.132, ratio=exp(-growth*tau);
+    function point(t,u) {
+      const r=253*exp(-growth*t)*(1-(1-ratio)*u);
+      const a=tip-t-.32*sin(u*PI)+.086*sin(t*3+u*5)*sin(u*PI);
+      return [cos(a)*r,sin(a)*r];
+    }
+    const route = (t,u,count=14,start='M') => curve(k=>point(t(k),u(k)),count,start);
+    const septum = (t,u=0,v=1,start='M') => route(()=>t,k=>u+(v-u)*k,16,start);
+    const cut = (t,s,u=0,v=1) => septum(t,u,v)+route(k=>t+(s-t)*k,()=>v,6,'L')+
+      septum(s,v,u,'L')+route(k=>s+(t-s)*k,()=>u,6,'L')+'Z';
+    const outer=route(k=>k*tau,()=>0,128);
+    const aperture=' C112 166 105 205 171 184 Q190 176 '+xy(point(0,0));
+    const outline=outer+aperture+'Z';
+    const mouth=ramp('mouth',[[0,'#ffdfb6'],[30,'#dc9985'],[53,'#81414c'],[77,'#42283d'],[100,'#193043']]);
+    let art=dot([25,15],255,shadow)+path(outline,mouth,'#371d27',8)+line(outline,rim,4.4);
+    art+=path(septum(0,0,1)+aperture+'Z',mouth,brass,2);
+    for(let i=0;i<19;i++) {
+      const t=i/19;
+      const end=point(0,.11+.79*t);
+      const z=1-t*.58;
+      const a=lerp(point(0,1),[112,166],z), b=lerp([112,166],[105,205],z), c=lerp([105,205],[171,184],z);
+      const foot=lerp(lerp(a,b,z),lerp(b,c,z),z);
+      art+=line('M'+xy(foot)+'Q'+xy([168-55*t,151-86*t])+' '+xy(end),i%3?ivory:gold,i%3 ? .62 : 1.55,.45);
+      if(i%4===0) art+=dot(foot,1.8,pearl);
+    }
+    const large=22, limit=1.94*tau;
+    let a=0, j=0;
+    while(a<limit) {
+      const b=a+tau/large*(1-.021*a)*(1+.068*cos(4.5*a)), mid=(a+b)/2;
+      const start=point(mid,0), end=point(mid,1);
+      const shade=ramp('cell'+j,[
+        [0,'#ffedb9'],[6,'#fff6d8'],[17,j%3===0?'#dca380':'#efcda3'],
+        [27,j%3===0?'#ae624f':'#bd7760'],[34,'#ffe2ae'],[42,'#b4d8c2'],
+        [58,j%4===0?'#5ea7ae':'#64b5b4'],[80,'#295673'],[94,'#102d48'],[100,'#38767a']
+      ],false,'gradientUnits="userSpaceOnUse" x1="'+n(start[0])+'" y1="'+n(start[1])+'" x2="'+n(end[0])+'" y2="'+n(end[1])+'"');
+      const width=b-a;
+      art+=path(cut(a,b),shade,'#733f37',.9);
+      art+=path(cut(a,a+width*.12),deep,'none',1,.18);
+      art+=path(cut(b-width*.15,b),ivory,'none',1,.12);
+      // A russet flame on the porcelain rim of each chamber.
+      const blaze=route(k=>mid+width*(-.27+.38*k),k=>.008+.32*k,8)
+        +route(k=>mid+width*(.11+.17*k),k=>.33*(1-k),8,'L')+'Z';
+      art+=path(blaze,'#ad543e','none',1,j%2 ? .63 : .36);
+      for(let r=1;r<10;r++) {
+        const t=a+width*r/10;
+        art+=line(septum(t,.15+.04*sin(r*.91),.78+.17*sin(PI*r/10)),r%2?ivory:'#0a3044',.76,r%2 ? .49 : .27);
+      }
+      for(const u of [.047,.09,.26,.31,.36,.91,.962]) {
+        art+=line(route(v=>a+v*width,v=>u+.011*sin(v*PI),6),u===.26?'#803d2f':ivory,u===.36?1.2:.67,.62);
+      }
+      art+=line(septum(a),deep,2.4,.74)+line(septum(a+.005),rim,1.8,.94)
+        +line(septum(a+.017,.01,.96),ivory,.82,.79);
+      const bead=point(mid,.76);
+      if(a<6.45) {
+        art+=dot(bead,3.8*exp(-a*.099),deep,.87)
+          +dot(bead,2.8*exp(-a*.099),pearl);
+        for(let i=0;i<4;i++) art+=dot(point(a+width*(.17+.218*i),.39),.74,'#775849',.77);
+      }
+      a=b;
+      j++;
+    }
+    art+=line(route(k=>k*limit,()=>0,231),'#593023',5)
+      +line(route(k=>k*limit,()=>0,231),brass,3.8)
+      +line(route(k=>k*limit,()=>.019,231),ivory,1.52);
+    for (let i=0;i<134;i++) {
+      const t=i*tau/134;
+      art+=dot(point(t,.012),1.03,i%3?ivory:'#9a6246',.81);
+    }
+    art+=dot([0,0],70,deep,1,brass,4)+dot([0,0],64,'none',.94,rim,1)
+      +dot([0,0],57,'#0a343c',1,'#e5af62',1.5);
+    for(let j=0;j<52;j++) art+=dot([61*cos(tau*j/52),61*sin(tau*j/52)],j%13?1.2:2.6,j%13?gold:pearl);
+    for(const t of [.18,1.42,3.55,5.25,8.48])art+=ref('spark',move(...point(t,.035))+size(.91));
+    return art;
+  }
+  const shellDrawing=shell();
+  defs+=def('shell',shellDrawing);
+
+  function waters() {
+    const shaft=ramp('shaft',[[0,'#a4edd2',.46],[46,'#86ddc6',.062],[100,'#7dccbf',0]]);
+    let art='<rect width="'+W+'" height="'+H+'" fill="'+sea+'"/><rect width="'+W+'" height="'+H+'" fill="'+depth+'"/>';
+    for(let i=0;i<32;i++) {
+      const x=random()*W, w=6+random()*54;
+      const v=x+(x-W/2)*.49-H*.19;
+      art+=path('M'+xy([x,-1])+'h'+n(w)+'L'+xy([v+w*2.35,H])+'H'+n(v)+'Z',shaft,'none',1,.07+random()*.23);
+    }
+    for(let j=0;j<52;j++) {
+      const x=random()*W-140, y=8+random()**2*Y*.53, span=40+random()*235;
+      art+=line(curve(t=>[x+t*span,y+sin(t*tau+.9*y)*2+sin(t*16+.25*x)],34),j%3?verdigris:gold,j%4 ? .8 : 1.4,.11);
+    }
+    for(let i=0;i<437;i++) {
+      const p=[15+random()*(W-30),random()*H], r=random();
+      art+=dot(p,.38+r*r*1.35,i%5?verdigris:gold,.17+r*.47);
+      if(r>.93)art+=dot(p,9,azure,.48);
+    }
+    for(const dir of [1,-1]) {
+      const at = dir===1 ? '' : move(W,0)+size(-1,1);
+      let foam='';
+      for(const [x,y,r] of [[43,-71,.78],[95,-117,1.29],[112,-132,.63],[92,-159,.35],
+         [337,-206,.71],[462,-181,1.35],[483,-195,.58],[510,-146,.61],[547,-169,.92],
+         [552,-69,.49],[524,80,.97],[555,43,.54],[35,52,.59],[103,79,.82],[71,97,.42]]) {
+        foam+=ref('air',move(x,Y+y)+size(r),.85);
+      }
+      art+=group(at,foam);
+    }
+    return art;
+  }
+  function hippocampus() {
+    const metal=ramp('gilt',[[0,'#ffe9a7'],[31,'#df8b57'],[56,'#9b4143'],[80,'#f3ba71'],[100,'#ffe1a3']],false,'x2="100%" y2="30%"');
+    let body=dot([0,-11],121,glow);
+    const crest='M-11 -98L-15 -115L-5 -107L-2 -123L6 -108L16 -116L15 -98L27 -104L23 -86';
+    body+=path(crest+'Z',metal,rim,1.4);
+    for(let i=0;i<14;i++) {
+      const x=22+16*sin(i*.27),y=-83+i*9;
+      body+=path('M'+xy([x-3,y-5])+'l13 -3 -12 12Z',coral,rim,1);
+    }
+    body+=path('M37 -24Q55 -32 63 -18Q57 -13 64 -6Q55 0 57 9Q47 11 45 18L32 10Z',pearl,gold,1.4,.92);
+    for(let i=0;i<12;i++)
+      body+=line('M35 '+(-15+i*2)+'L'+(61-i)+' '+(-20+3*i),'#a0474d',1,.62);
+    const outline='M-61 -69L-40 -76C-31 -81 -34 -98 -7 -101C23 -107 38 -83 38 -52C38 -24 27 -8 34 15C40 42 13 61 -6 68C-34 80 -33 118 3 114C31 111 34 86 13 86Q-4 86 2 99Q-6 101 -5 92C-4 70 35 73 35 96C36 127 -14 136 -31 114C-54 84 -33 68 -27 52C-19 35 -43 25 -33 -5C-28 -27 -1 -26 4 -48Q9 -69 -7 -67Q-20 -66 -29 -70L-56 -61Z';
+    body+=path(outline,metal,'#53343a',4)+line(outline,'#ffecb1',1.8);
+    body+=path('M-28 -81Q-14 -110 15 -88Q-25 -85 -14 -69L-30 -72L-52 -65Z',pearl,'none',1,.78);
+    body+=path('M5 -67Q17 -60 7 -39C-5 -18 -47 -3 -18 33L-14 54Q19 27 -1 5Q-11 -7 8 -27Q25 -50 5 -67Z',pearl,'none',1,.82);
+    body+=line('M-55 -66L-28 -73Q-18 -68 -5 -72Q22 -77 14 -49C9 -20 -6 -11 1 5Q15 29 -15 59','#783645',2);
+    body+=line('M8 -81Q29 -64 25 -48C18 -12 21 -10 23 14Q23 50 -11 60Q-38 71 -36 98',ivory,2.1);
+    body+=line('M11 -86Q34 -74 31 -48Q23 -17 28 5Q33 41 5 54','#843d3f',1.2);
+    for(let i=0;i<13;i++) {
+      const t=i/12, y=-33+t*80, left=-8-25*sin(PI*t);
+      const right=28+4*cos(t*PI)-13*t**4;
+      body+=line('M'+xy([left,y+2])+'Q'+xy([2,y+11])+' '+xy([right,y-5]),i%2?'#8f4340':'#b4624c',1.3,.81)
+        +line('M'+xy([left+3,y])+'Q'+xy([0,y+7])+' '+xy([right,y-6]),ivory,.93,.92)
+        +dot([right-4,y-6],2.24,pearl);
+    }
+    for(let i=0;i<8;i++)body+=line('M'+xy([12+i*.1,-74+i*5])+'q10 3 24 -1',ivory,.91,.76);
+    for(let i=0;i<11;i++)body+=dot([22+6*sin(i*.54),-72+5*i],1.27,'#633745');
+    body+=path('M8 -39Q-18 -54 -14 -32Q-23 -29 -13 -24Q-17 -12 4 -19Z',coral,'#fbd99d',1.4);
+    for(let i=0;i<6;i++)body+=line('M5 -29L-12 '+(-40+i*4),ivory,1.1,.89);
+    body+=dot([-13,-84],9,pearl,1,'#933d3d',1.6)+dot([-14,-84],5.6,deep)
+      +dot([-16,-86],2,ivory)+dot([-59,-65],4.6,'#673e3b',1,gold,1.7);
+    body+=line('M-21 -95Q-6 -105 14 -95',ivory,1.4);
+    for(let j=0;j<18;j++) {
+      const t=j/17;
+      body+=dot([(-1+35*cos(PI*(.9-t*.78))),97+22*sin(PI*(.9-t*.78))],1.18,ivory,.65);
+    }
+    body+=ref('air',move(-59,-86)+size(.52))+ref('air',move(-49,-104)+size(.84))
+      +ref('air',move(-56,-127)+size(.4));
+    return group(move(W/2,Y+7)+size(.89),group(size(1),body,'id="listener"'));
+  }
+
+  function reef() {
+    // A ribbon of kelp, a fan coral and a frond with paired air bladders.
+    let ribbon='';
+    for(let i=0;i<3;i++) {
+      const sway=u=>[19*sin(u*tau*1.3+i)-u*21,-244*u];
+      const side=(u,k)=>{
+        const width=sin(u*PI)**.63*(10+5*u)*(1+.24*cos(u*tau*9+i));
+        return add(sway(u),k*width,k*width*.26*cos(u*tau*2.7));
+      };
+      ribbon=path(curve(t=>side(t,-1),71)+curve(t=>side(1-t,1),71,'L')+'Z',leaves[i],'#70a698',1.2);
+      ribbon+=line(curve(t=>sway(t),42),ivory,1,.66);
+      for(let j=2;j<44;j++)for(const k of [-1,1]) {
+        const a=sway((j-1)/44), b=side(j/44,k);
+        ribbon+=line('M'+xy(a)+'Q'+xy(add(lerp(a,b,.5),0,1.3))+' '+xy(b),ivory,.64,.43);
+      }
+      defs+=def('kelp'+i,ribbon);
+    }
+    let frond=line('M0 0Q-7 -74 0 -162',rim,1.7);
+    for(let i=0;i<10;i++)for(const k of [-1,1]) {
+      const s=.31+.76*sin(PI*(i/12+.17));
+      const shape=path('M0 0Q6 -29 30 -39C33 -21 19 -1 0 0',i%3===0?leaves[1]:leaves[0],'#C6B980',.84)
+        +line('M0 0Q23 -24 30 -39',ivory,1,.81)+line('M5 -6Q21 -12 28 -30',gold,.8,.68)
+        +line('M7 -10Q15 -29 27 -33',ivory,.9,.5);
+      const x=-3.4*sin(i/10*PI);
+      frond+=group(move(x,-9-15*i-2*k)+size(n(s)*k,n(s)),shape);
+      if(i%2===0)frond+=dot([x+k*9,-11-15*i],3.7,jewel,1,gold,.72);
+    }
+    frond+=dot([0,-164],5,pearl);
+    defs+=def('frond',frond);
+    let fan='';
+    function branch(origin,angle,height,rank) {
+      const tip=add(origin,height*sin(angle),-height*cos(angle));
+      const c=add(lerp(origin,tip,.45),4*sin(rank+angle*5),2*cos(rank));
+      const d='M'+xy(origin)+'Q'+xy(c)+' '+xy(tip);
+      fan+=line(d,'#622c3a',rank*1.37+3.1)
+        +line(d,rank<2?'#f0a476':'#d4765d',rank*1.37+1.5)
+        +line(d,ivory,.65,.79);
+      if(rank===0) {
+        fan+=dot(tip,3.8,pearl);
+        return;
+      }
+      for(const k of [-1,1]) {
+        branch(tip,.77*angle+k*(.16+.38*random()),height*(.68+.21*random()),rank-1);
+      }
+    }
+    branch([0,0],.07,42,5);
+    defs+=def('fan',fan);
+    let bank='';
+    for(let i=0;i<11;i++) {
+      const x=i*45-46;
+      bank+=ref('kelp'+(i%3),move(x,9)+rot(-21+34*sin(i*1.6))+size(n(.51+.54*random())),.28);
+    }
+    bank+=ref('kelp0',move(26,35)+rot(15)+size(1.33))
+       +ref('kelp1',move(81,22)+rot(-11)+size(.95))
+       +ref('kelp2',move(85,10)+rot(27)+size(1.05))
+       +ref('fan',move(50,-34)+rot(-10)+size(.89))
+       +ref('fan',move(151,-8)+rot(32)+size(.74))
+       +ref('frond',move(68,4)+rot(31)+size(.97))
+       +ref('frond',move(161,16)+rot(55)+size(.98))
+       +ref('frond',move(306,29)+rot(-16)+size(.47))
+       +ref('frond',move(358,9)+rot(51)+size(.47))
+       +ref('kelp1',move(348,15)+rot(-53)+size(.39))
+       +ref('kelp0',move(481,10)+rot(46)+size(.48));
+    return group(move(0,H),bank);
+  }
+  function border() {
+    let bed=path('M0 '+H+'Q104 '+(H-113)+' 199 '+(H-40)+'T415 '+(H-25)+'Q489 '+(H-46)+' 568 '+H+'Z','#072833');
+    for(let i=0;i<63;i++) {
+      const x=random()*530;
+      const y=H-(51*exp(-(((x-112)/88)**2))+7)*(1-.48*random())-random()*9;
+      const r=1+random()**2*6;
+      bed+=dot([x,y],r+1,deep)+dot([x,y],r,i%4?jewel:pearl,'0.8');
+    }
+    defs+=def('bed',bed);
+    const corner=path('M0 0Q51 2 47 39Q13 37 0 0',deep,gold,1.1)
+      +line('M0 0Q9 40 47 39M0 0Q46 10 47 39M0 0L47 39M0 69Q0 21 29 21M83 0Q28 0 29 21',rim,.88)
+      +dot([47,39],3,pearl)+dot([0,0],4,gold);
+    defs+=def('corner',corner);
+    const edge='M14 86V14H'+(W-14)+'V'+(H-14)+'H691 M509 '+(H-14)+'H14V86';
+    let trim=line(edge,gold,1,.65)
+      +ref('corner',move(14,14))+ref('corner',move(W-14,14)+size(-1,1))
+      +ref('corner',move(14,H-14)+size(1,-1))+ref('corner',move(W-14,H-14)+size(-1,-1))
+      +ref('spark',move(600,15)+size(.87));
+    for(let i=1;i<=4;i++)for(const k of [-1,1]) {
+      trim+=dot([600+i*15*k,14],4-i*.64,pearl);
+    }
+    trim+=ref('spark',move(515,H-14)+size(.49))+ref('spark',move(685,H-14)+size(.49))
+      +'<text x="600" y="'+(H-11)+'" font-size="18" letter-spacing="3.5" text-anchor="middle" fill="'+rim+'" font-family="Georgia,serif">Astra II</text>';
+    return ref('bed')+ref('bed',move(W,0)+size(-1,1))+trim;
+  }
+
+  const mist=waters(), plants=reef();
+  defs+=def('plants',plants);
+  const scene=mist+ref('plants')+ref('plants',move(W,0)+size(-1,1))
+    +hippocampus()+ref('shell',move(289,Y))+ref('shell',move(911,Y)+size(-1,1))+border();
+  return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="presentation" width="1200" height="'+H+'" viewBox="0 0 1200 '+H+'" stroke-linejoin="round" stroke-linecap="round"><defs>'+defs+'</defs>'+scene+'</svg>';
+}
+
+const $ = id => document.getElementById(id);
+const data = JSON.parse($('music').textContent);
+const [first,last] = data.cut;
+const short = data.tracks.map(rows=>score(rows.slice(first-1,last),data.notes,first));
+const full = data.tracks.map(rows=>score(rows,data.notes,1));
+const players = [$('track1'), $('track2')];
+const shells = [$('shell1'), $('shell2')];
+const media = window.matchMedia('(max-width:700px)');
+const query = new URLSearchParams(location.search).get('lang');
+let czech = query==='cs' || (!query && /^cs\b/i.test(navigator.language));
+const say = (en,cs) => czech ? cs : en;
+const clock = seconds => Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0');
+let active=0, picked=null, running=false, whole=false, preparing=false;
+let current=0, frame=0, version=0, renderId=0, pageURLs=null;
+let showingLine=-1, singing=null;
+const localClips = [null,null], pending = [null,null];
+// A pool contains either single lines or consecutive pairs on the same page.
+// Keep the original f75r takes separate so the two published WAVs never change.
+const catalogue = JSON.parse($('catalogue').textContent);
+const book = {
+  notes:catalogue.words.map(word=>word.split(' ')),
+  text:catalogue.words.map((word,i)=>catalogue.spelling[i] || word.replaceAll(' ',''))
+};
+const fixedRows=data.tracks[data.original].map((groups,i)=>['f75r',i+1,groups]);
+const pools=new Map();
+let round=null;
+const voice=(dictionary,id)=>dictionary.notes[id].join(' ');
+const canShuffle=(groups,dictionary)=>groups.some(g=>g.some(id=>voice(dictionary,id)!==voice(dictionary,g[0])));
+
+function makePool(name,source,rows,count) {
+  const starts=[];
+  for (let i=0;i<rows.length;i++) {
+    const [page,number]=rows[i];
+    const span=rows.slice(i,i+count);
+    if (span.length!==count || !span.every(([folio,n,g],j)=>
+      folio===page && n===number+j && canShuffle(g,source))) continue;
+    // Use the locus rather than its index so an added line cannot renumber links.
+    const key=btoa(page+'.'+number).replace(/=+$/,'');
+    starts.push({key,page,number,groups:span.map(row=>row[2])});
+  }
+  pools.set(name,{starts,source,remaining:[]});
+}
+for (const length of [1,2]) {
+  makePool('b'+length,book,catalogue.rows,length);
+  makePool('p'+length,data,fixedRows,length);
+}
+
+function cloneShuffle(groups,dictionary,random) {
+  for (let attempt=0;attempt<12;attempt++) {
+    const copy=groups.map(g=>g.slice());
+    for (const group of copy) {
+      for (let i=group.length-1;i>0;i--) {
+        const j=Math.floor(random()*(i+1));
+        [group[i],group[j]]=[group[j],group[i]];
+      }
+    }
+    if (copy.some((g,k)=>g.some((id,j)=>voice(dictionary,id)!==voice(dictionary,groups[k][j])))) return copy;
+  }
+  // With many repeated words the same audible sequence can be drawn repeatedly.
+  const copy=groups.map(g=>g.slice());
+  for (const group of copy) {
+    const j=group.findIndex(id=>voice(dictionary,id)!==voice(dictionary,group[0]));
+    if (j>0) {
+      [group[0],group[j]]=[group[j],group[0]];
+      return copy;
+    }
+  }
+  throw new Error('No distinct shuffle');
+}
+
+// A short reproducible seed keeps a shared round identical on another device.
+function seeded(state) {
+  return () => {
+    state ^= state << 13;
+    state ^= state >>> 17;
+    state ^= state << 5;
+    return (state>>>0)/4294967296;
+  };
+}
+function makeRound(mode,start,seed) {
+  const dictionary=pools.get(mode).source;
+  const random=seeded(seed);
+  const original=random()<.5 ? 0 : 1;
+  const tracks=[];
+  tracks[original]=score(start.groups,dictionary.notes,start.number);
+  tracks[1-original]=score(start.groups.map(g=>cloneShuffle(g,dictionary,random)),dictionary.notes,start.number);
+  return {page:start.page,number:start.number,original,tracks,dictionary,mode,
+    code:mode+'.'+start.key+'.'+seed.toString(36)};
+}
+function newRound(mode) {
+  const pool=pools.get(mode);
+  if (!pool.remaining.length) pool.remaining=pool.starts.slice();
+  const previous=round || {page:'f75r',number:first,tracks:short};
+  const next=pool.remaining.filter(s=>s.page!==previous.page ||
+    s.number+s.groups.length<=previous.number ||
+    previous.number+previous.tracks[0].lines.length<=s.number);
+  const choices=next.length ? next : pool.remaining;
+  const start=choices[Math.floor(Math.random()*choices.length)];
+  pool.remaining.splice(pool.remaining.indexOf(start),1);
+  return makeRound(mode,start,1+Math.floor(Math.random()*0xffffffff));
+}
+function sharedRound(code) {
+  if (!code) return null;
+  if (code==='random') return newRound('b2');
+  const match=/^([bp][12])\.([a-zA-Z0-9+/]{3,24})\.([0-9a-z]{1,7})$/.exec(code);
+  if (!match) return null;
+  const [,mode,key,value]=match;
+  const seed=parseInt(value,36);
+  const pool=pools.get(mode);
+  const start=pool.starts.find(s=>s.key===key);
+  if (!start || !seed || seed>0xffffffff) return null;
+  pool.remaining=pool.starts.filter(s=>s!==start);
+  return makeRound(mode,start,seed);
+}
+function setRoundURL() {
+  if (location.protocol!=='https:' && location.protocol!=='http:') return;
+  const url=new URL(location.href);
+  if (round) url.searchParams.set('round',round.code);
+  else url.searchParams.delete('round');
+  // Sandboxed previews may play audio but forbid changing the address.
+  try { history.replaceState(null,'',url); } catch {}
+}
+const takes=()=>round ? round.tracks : (whole ? full : short);
+const dictionary=()=>round ? round.dictionary : data;
+const labelPage=()=>round ? round.page : 'f75r';
+const rightSide=()=>round ? round.original : data.original;
+const piece = () => takes()[active];
+const duration = () => piece().length/RATE;
+const selected = () => players[active];
+const setLabel = (el,label) => {
+  el.title=label;
+  el.setAttribute('aria-label',label);
+};
+
+function translate() {
+  const title=say('Voynich by ear','Voynich poslepu');
+  document.title=title+' · '+labelPage();
+  $('folio').textContent='Fol. '+labelPage().slice(1);
+  document.documentElement.lang=czech?'cs':'en';
+  $('heading').textContent=title;
+  $('language').textContent=czech?'English':'Česky';
+  $('language').lang=czech?'en':'cs';
+  const count=piece().words.length;
+  $('question').textContent=say(
+    'Both shells play the same '+count+' words. Which one keeps the manuscript’s word order?',
+    (count<5 ? 'Obě lastury hrají stejná '+count+' slova.' : 'V obou lasturách zní stejných '+count+' slov.')+
+    ' Která zachovala jejich pořadí z rukopisu?');
+  $('hint').textContent=say(
+    'Tap a shell to play or pause. Tap the other to switch at the same moment.',
+    'Ťuknutím na lasturu spustíš nebo zastavíš poslech. Při přepnutí zůstaneš na stejném místě.');
+  $('choices').setAttribute('aria-label',say('My guess','Můj tip'));
+  $('guess1').textContent=say('I pick 1','Tipuju 1');
+  $('guess2').textContent=say('I pick 2','Tipuju 2');
+  setLabel($('pool'),say('Lines to draw','Odkud losovat a kolik řádků'));
+  $('pool-b2').textContent=say('2 lines from the book','2 řádky z rukopisu');
+  $('pool-b1').textContent=say('1 line from the book','1 řádek z rukopisu');
+  $('pool-p2').textContent=say('2 lines from f75r','2 řádky z f75r');
+  $('pool-p1').textContent=say('1 line from f75r','1 řádek z f75r');
+  $('draw-label').textContent=say('New round','Vylosovat');
+  $('clips').textContent=round ? say('This round · WAV','Tohle kolo · WAV') : say('Short takes · WAV','Ukázky · WAV');
+  $('nocturne').textContent=say('Nocturne ↗','Nokturno ↗');
+  $('nocturne').href='../nocturne/index.html?lang='+(czech?'cs':'en');
+  setLabel($('seek'),say('Position','Místo v nahrávce'));
+  setLabel($('restart'),say('Play from the start','Přehrát od začátku'));
+  $('scope').textContent=round ? say('Back to the first pair · f75r','Zpět na první dvojici · f75r') :
+    whole ? say('Back to the excerpt · 0:20','Zpět na ukázku · 0:20') :
+    say('Try the whole page · 7:01','Zkusit celou stranu · 7:01');
+  $('how').textContent=say('How the shells work','Jak lastury hrají');
+  $('method').textContent=say(
+    'One shell follows the manuscript. In the other I shuffle whole words within each stretch of writing. No word crosses a drawing or the end of a line. Each draw also decides which shell plays the manuscript. Copy the address after a draw to share that exact round.',
+    'Při každém losování náhoda rozhodne i o tom, která lastura zachová pořadí slov z rukopisu. Pro promíchanou verzi přehazuju celá slova uvnitř každého souvislého úseku. Žádné slovo nepřeskočí obrázek ani konec řádku. Když po losování zkopíruješ adresu, pošleš někomu přesně tohle kolo.');
+  $('draw-info').textContent=say(
+    'For draws across the book I chose lines where ZL and IT agree on every word and break, with no uncertain spaces. You can draw one line or two neighbours on the same page. Each list runs out before it repeats. The f75r options use the longer recording’s reading, including uncertain spaces.',
+    'Z celého rukopisu jsem vybrala řádky, kde se přepisy ZL a IT shodují v každém slově i předělu a nemají nejisté mezery. Losovat můžeš jeden řádek nebo dva sousední na téže straně. Každý seznam se nejdřív celý vystřídá. Volby pro samotnou f75r používají přepis z dlouhé nahrávky včetně nejistých mezer.');
+  $('mapping').textContent=say(
+    'I gave each of the 25 units in the project’s reading a plucked note. For instance, ch and sh each sound once. One beat lasts 0.18 seconds. I add one beat between words, three at a drawing and five between lines. The tuning is my own.',
+    'Každá z 25 jednotek projektového čtení má vlastní tón. Například ch i sh znějí jako jediný úhoz. Doba trvá 0,18 sekundy. Mezi slovy přidávám jednu dobu, u kresby tři a mezi řádky pět. Ladění jsem si vymyslela.');
+  $('longPlay').textContent=say(
+    'The opening pair plays lines 9 and 10 of f75r. Only that pair and the full page share fixed shell numbers. The long version includes all 53 ZL lines of running text. I take the 28 uncertain spaces as word breaks. Your device makes the new recordings on demand. A single correct guess could be luck.',
+    'Úvodní dvojice hraje řádky 9 a 10 strany f75r. Jen tahle dvojice a celá stránka mají společné pevné číslování lastur. V dlouhé verzi je všech 53 řádků souvislého textu podle ZL. Všech 28 nejistých mezer beru jako předěly slov. Nové nahrávky vznikají až na tvém zařízení. Jedno kolo se dá trefit i náhodou.');
+  $('keys').textContent=say('Keys 1 and 2 play the shells. Space pauses or resumes. Use the arrow keys on the time bar to seek.',
+    'Klávesy 1 a 2 rozehrají lastury. Mezerník přehrávání pozastaví nebo obnoví. Na časové ose se můžeš posouvat šipkami.');
+  $('credit').textContent=say('Drawing and instrument by Astra II for RemoteFox.','Pro RemoteFoxe nakreslila a naladila Astra II.');
+  if (picked!==null) resultText();
+  update();
+}
+
+// The playhead belongs to the listener. Changing shells keeps its position.
+function update() {
+  $('plate').dataset.side=String(active+1);
+  shells.forEach((button,index)=>{
+    const on=index===active;
+    button.toggleAttribute('data-here',on);
+    button.setAttribute('aria-pressed',String(on && running));
+    setLabel(button,say('Shell ','Lastura ')+(index+1));
+  });
+  for (const id of ['seek','restart','shell1','shell2','guess1','guess2']) $(id).disabled=preparing;
+  $('download').hidden=preparing;
+  $('files').hidden=preparing;
+  if (!preparing) {
+    $('download').href=selected().src;
+    $('download').download=filename(active);
+    setLabel($('download'),say('Save recording ','Uložit nahrávku ')+(active+1)+' · WAV');
+  }
+  $('seek').max=String(duration());
+  $('total').textContent=clock(duration());
+  drawTime();
+}
+
+function drawTime() {
+  const pos=Math.min(duration(),Math.max(0,current));
+  const time=clock(pos);
+  if ($('elapsed').textContent!==time) {
+    $('elapsed').textContent=time;
+    $('seek').setAttribute('aria-valuetext',time);
+  }
+  $('seek').value=String(pos);
+  $('seek').style.setProperty('--progress',100*pos/duration()+'%');
+  if (picked!==null && !preparing) follow(pos);
+}
+function tick() {
+  frame=0;
+  if (!running) return;
+  if (selected().readyState>0 && pending[active]===null) current=selected().currentTime;
+  drawTime();
+  frame=requestAnimationFrame(tick);
+}
+function pause() {
+  version++;
+  if (frame) cancelAnimationFrame(frame);
+  frame=0;
+  if (running && selected().readyState>0 && pending[active]===null) current=selected().currentTime;
+  running=false;
+  selected().pause();
+  update();
+}
+function failure() {
+  $('failure').textContent=say(
+    'Playback stopped. You can open the two short WAV files below.',
+    'Přehrávání se zastavilo. Obě krátké nahrávky si můžeš otevřít dole jako WAV.');
+  $('failure').hidden=false;
+}
+// Keep an offline copy of this HTML playable even if its WAVs are absent.
+function rebuildClip(i) {
+  if (whole || round || localClips[i]) return false;
+  const wave=new Blob([waveHeader(short[i].length),pcm(mix(short[i]))],{type:'audio/wav'});
+  localClips[i]=URL.createObjectURL(wave);
+  players[i].src=localClips[i];
+  $('files').querySelectorAll('a')[i].href=localClips[i];
+  players[i].load();
+  update();
+  return true;
+}
+function positionAudio(i,t) {
+  // Mobile players can defer loading the file until the first tap.
+  if (!players[i].readyState) {
+    pending[i]=t;
+    return;
+  }
+  pending[i]=null;
+  players[i].currentTime=t;
+}
+async function play(side, at=null) {
+  if (preparing) return;
+  pause();
+  const ticket=version;
+  const audio=players[side];
+  active=side;
+  current=at===null ? current : at;
+  if (current>=duration()-.04) current=0;
+  $('failure').hidden=true;
+  try {
+    if (audio.error) rebuildClip(side);
+    positionAudio(side,current);
+    running=true;
+    update();
+    await audio.play();
+    if (version===ticket && running) frame=requestAnimationFrame(tick);
+  } catch {
+    if (version!==ticket) return;
+    pause();
+    if (audio.error && rebuildClip(side)) return play(side,current);
+    failure();
+  }
+}
+function toggle(side) {
+  if (side===active && running) pause();
+  else play(side);
+}
+function seekTo(t) {
+  if (preparing) return;
+  current=Math.max(0,Math.min(t,duration()));
+  positionAudio(active,current);
+  drawTime();
+}
+players.forEach((audio,i)=>{
+  audio.addEventListener('loadedmetadata',()=>{
+    if (pending[i]!==null) positionAudio(i,pending[i]);
+  });
+  audio.addEventListener('ended',()=>{
+    if (active!==i || !audio.ended) return;
+    pause();
+    current=duration();
+    drawTime();
+  });
+  audio.addEventListener('pause',()=>{
+    if (active===i && running && audio.paused && !audio.ended) pause();
+  });
+  audio.addEventListener('error',()=>{
+    if (preparing || !audio.error) return;
+    const wasPlaying=active===i && running;
+    if (wasPlaying) pause();
+    try {
+      if (rebuildClip(i)) {
+        if (wasPlaying) play(i,current);
+      } else if (wasPlaying) failure();
+    } catch { failure(); }
+  });
+  shells[i].addEventListener('click',()=>toggle(i));
+  $('guess'+(i+1)).addEventListener('click',()=>{
+    if (picked!==null || preparing) return;
+    picked=i;
+    $('choices').hidden=true;
+    $('answer').hidden=false;
+    resultText();
+    follow(current);
+    $('verdict').focus({preventScroll:true});
+  });
+});
+$('restart').addEventListener('click',()=>play(active,0));
+$('seek').addEventListener('input',()=>seekTo(Number($('seek').value)));
+document.addEventListener('keydown',event=>{
+  if (event.ctrlKey || event.metaKey || event.altKey || preparing) return;
+  const tag=event.target.tagName;
+  if (tag==='SELECT') return;
+  if (event.target===$('seek') && ['ArrowLeft','ArrowRight'].includes(event.key)) {
+    event.preventDefault();
+    seekTo(current+(event.key==='ArrowLeft'?-1:1));
+  } else if (!event.repeat && (event.key==='1' || event.key==='2' || /^Digit[12]$/.test(event.code))) {
+    event.preventDefault();
+    toggle(Number(/^Digit[12]$/.test(event.code) ? event.code.slice(-1) : event.key)-1);
+  } else if (event.key===' ' && !event.repeat && (shells.includes(event.target) || !['BUTTON','A','SUMMARY'].includes(tag))) {
+    event.preventDefault();
+    toggle(active);
+  } else if (event.key==='Escape') pause();
+});
+
+function resultText() {
+  const original=rightSide();
+  const n=original+1;
+  const feedback=picked===original ? say('You got it! ','Trefa! ') : say('Not quite. ','Tentokrát vedle. ');
+  $('verdict').textContent=feedback+say('Shell '+n+' keeps the manuscript order.','Správně je lastura '+n+'.');
+  $('tip').textContent=say('Touch any word to start there. A diamond marks a break around a drawing.',
+    'Dotkni se slova a poslech začne u něj. Kosočtverec označuje předěl kolem kresby.');
+  showingLine=-1;
+  if (!preparing) follow(current);
+}
+function showLines(which) {
+  const panel=$('lines');
+  const fragment=document.createDocumentFragment();
+  const scores=takes();
+  const rows=whole ? [which] : scores[0].lines.map((_,i)=>i);
+  for (const row of rows) {
+    const number=scores[0].lines[row].number;
+    const label=labelPage()+'.'+number;
+    const scan=catalogue.scans[labelPage()] || labelPage();
+    const title=document.createElement('div');
+    title.className='locus';
+    const link=document.createElement('a');
+    link.href='../../site/g/i/data/scans/'+scan+'.jpg.html#'+label;
+    link.textContent=label+' ↗';
+    title.append(link);
+    if (whole) {
+      const jump=document.createElement('select');
+      jump.setAttribute('aria-label',say('Go to line','Přejít na řádek'));
+      scores[0].lines.forEach((l,i)=>{
+        const option=document.createElement('option');
+        option.textContent=say('Line ','Řádek ')+l.number;
+        option.value=String(i);
+        jump.append(option);
+      });
+      jump.value=String(row);
+      jump.addEventListener('change',()=>{
+        const line=piece().lines[Number(jump.value)];
+        seekTo(line.at/RATE+.001);
+        $('lines').querySelector('select')?.focus({preventScroll:true});
+      });
+      title.append(jump);
+    }
+    fragment.append(title);
+    scores.forEach((take,i)=>{
+      const line=document.createElement('div');
+      line.className='row';
+      const name=document.createElement('strong');
+      const digit=document.createElement('b');
+      digit.textContent=String(i+1);
+      name.append(digit,i===rightSide() ? say('Manuscript','Rukopis') : say('Shuffled','Promícháno'));
+      const words=document.createElement('div');
+      words.className='words';
+      take.lines[row].groups.forEach((group,k)=>{
+        if (k) {
+          const gap=document.createElement('span');
+          gap.textContent='◇';
+          words.append(gap);
+        }
+        for (const word of group) {
+          const b=document.createElement('button');
+          b.type='button';
+          b.id='word-'+i+'-'+word.index;
+          b.textContent=dictionary().text[word.id];
+          b.title=dictionary().notes[word.id].join(' · ');
+          b.addEventListener('click',()=>play(i,word.at/RATE));
+          words.append(b);
+        }
+      });
+      line.append(name,words);
+      fragment.append(line);
+    });
+  }
+  panel.replaceChildren(fragment);
+  showingLine=which;
+  singing=null;
+}
+function follow(time) {
+  const s=piece(), sample=Math.round(time*RATE);
+  let low=0, high=s.words.length;
+  while (low<high) {
+    const mid=(low+high)>>1;
+    if (s.words[mid].at<=sample) low=mid+1;
+    else high=mid;
+  }
+  const word=s.words[Math.max(0,low-1)];
+  const line=whole ? word.line : 0;
+  if (showingLine!==line) showLines(line);
+  const inside=sample>=word.at && sample<word.at+dictionary().notes[word.id].length*BEAT;
+  const now=inside ? $('word-'+active+'-'+word.index) : null;
+  if (now===singing) return;
+  if (singing) singing.classList.remove('singing');
+  if (now) now.classList.add('singing');
+  singing=now;
+}
+
+// Render on demand in short windows. A later draw cancels an unfinished one.
+function filename(i, long=whole) {
+  const name=round ? 'voynich-'+round.code : (long ? 'f75r-full' : 'f75r');
+  return name+'-'+(i+1)+'.wav';
+}
+function releasePage() {
+  if (!pageURLs) return;
+  pageURLs.forEach(url=>URL.revokeObjectURL(url));
+  pageURLs=null;
+}
+function chooseFiles() {
+  const clips=$('files').querySelectorAll('a');
+  for (let i=0;i<2;i++) {
+    pending[i]=null;
+    const excerpt=localClips[i] || '0'+(i+1)+'.wav';
+    players[i].src=whole || round ? pageURLs[i] : excerpt;
+    clips[i].href=round ? pageURLs[i] : excerpt;
+    clips[i].download=filename(i,false);
+    players[i].load();
+  }
+  current=0;
+  showingLine=-1;
+  preparing=false;
+  $('progress').hidden=true;
+  $('hint').style.visibility='visible';
+  $('reading').hidden=false;
+  translate();
+}
+function resetGuess() {
+  active=0;
+  picked=null;
+  showingLine=-1;
+  singing=null;
+  $('choices').hidden=false;
+  $('answer').hidden=true;
+  $('verdict').textContent='';
+  $('tip').textContent='';
+  $('lines').replaceChildren();
+}
+function excerpt() {
+  renderId++;
+  if (round) {
+    resetGuess();
+    round=null;
+    setRoundURL();
+  }
+  whole=false;
+  chooseFiles();
+  releasePage();
+  bank.clear();
+}
+const breathe = () => new Promise(resolve=>window.setTimeout(resolve,0));
+async function buildPage(next=null) {
+  const request=++renderId;
+  releasePage();
+  whole=!next;
+  round=next;
+  if (round) setRoundURL();
+  preparing=true;
+  current=0;
+  $('progress').hidden=false;
+  $('hint').style.visibility='hidden';
+  $('reading').hidden=true;
+  translate();
+  const blobs=[];
+  function report(fraction) {
+    $('progress').textContent=say('Tuning the strings… ','Ladím struny… ')+Math.floor(100*fraction)+' %';
+  }
+  report(0);
+  try {
+    const scores=takes();
+    const units=[...new Set(scores[0].events.map(e=>e.unit))].filter(unit=>!bank.has(unit));
+    for (let i=0;i<units.length;i++) {
+      await breathe();
+      if (request!==renderId) return;
+      stringVoice(units[i]);
+      report(.2*(i+1)/units.length);
+    }
+    for (let i=0;i<scores.length;i++) {
+      const song=scores[i];
+      const parts=[waveHeader(song.length)];
+      for (let start=0;start<song.length;start+=RATE*7) {
+        await breathe();
+        if (request!==renderId) return;
+        const end=Math.min(start+RATE*7,song.length);
+        parts.push(new Blob([pcm(mix(song,start,end))]));
+        report(.2+.4*(i+end/song.length));
+      }
+      blobs.push(new Blob(parts,{type:'audio/wav'}));
+    }
+    pageURLs=[];
+    for (const blob of blobs) pageURLs.push(URL.createObjectURL(blob));
+    chooseFiles();
+  } catch {
+    if (request!==renderId) return;
+    excerpt();
+    failure();
+  } finally {
+    if (request===renderId && !round) bank.clear();
+  }
+}
+function beginRound(next) {
+  pause();
+  resetGuess();
+  $('failure').hidden=true;
+  $('pool').value=next.mode;
+  return buildPage(next);
+}
+$('draw').addEventListener('click',()=>beginRound(newRound($('pool').value)));
+$('scope').addEventListener('click',()=>{
+  pause();
+  $('failure').hidden=true;
+  if (whole || round) excerpt();
+  else buildPage();
+});
+function drawPlate() {
+  $('art').innerHTML=illustration(media.matches);
+}
+$('language').addEventListener('click',()=>{
+  czech=!czech;
+  translate();
+  if (location.protocol==='http:' || location.protocol==='https:') {
+    const url=new URL(location.href);
+    url.searchParams.set('lang',czech?'cs':'en');
+    history.replaceState(null,'',url);
+  }
+});
+if (media.addEventListener) media.addEventListener('change',drawPlate);
+else media.addListener(drawPlate);
+window.addEventListener('pagehide',()=>{
+  pause();
+  if (whole) excerpt();
+});
+drawPlate();
+translate();
+$('simple').hidden=true;
+players.forEach((el,i)=>{
+  el.controls=false;
+  if (el.error) {
+    try { rebuildClip(i); } catch { failure(); }
+  }
+});
+for (const id of ['player','language','about','scope']) $(id).hidden=false;
+$('pool').value='b2';
+const requestedRound=sharedRound(new URLSearchParams(location.search).get('round'));
+if (requestedRound) beginRound(requestedRound);
+
+})();
+</script>
+</body>
+</html>
