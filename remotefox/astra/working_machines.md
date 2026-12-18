@@ -846,3 +846,36 @@ conditions which never fire on this passage. The three conditions
 were fitted to the manuscript. On firm gaps the improvement in
 two-word readings is also typical of shuffled neighbours with the
 same visible initials. [I599 gives the controls and lost readings](../../data/results/2026-12-18_pointer_distance/README.md).
+
+### Can the wheel tell the order of the words?
+
+On [f81r.22](https://voynich.rfox.eu/site/g/i/data/scans/f81r.jpg.html#f81r.22.1)
+the writer above can produce the first eight words from phase zero.
+
+```text
+qotal chedy qol ol daiin ol chedar ol
+```
+
+It stops at the ninth word, `oly`. Keep `qotal` in place and try
+every order of the other seven words. Because `ol` occurs three times,
+there are 840 distinct orders. The machine can produce 352 of them.
+Even a long match can leave many possible orders.
+
+To measure this across the manuscript, take consecutive runs of at
+least four words the table can write individually. Set the disc once,
+keep the first word fixed, and count how often the machine reaches
+the end with every gap active. It cannot reset after a difficult word.
+Each row below compares 930 passages with permutations of the same words.
+
+| Text | Initial disc setting | Complete in recorded order | Mean complete after shuffling |
+|---|---|---:|---:|
+| ZL manuscript runs | Zero | 124 | 121.40 |
+| Same runs | Any one starting position | 328 | 319.05 |
+| Messages written by this machine from zero | Zero | 930 | 219.61 |
+| Messages written from random positions | Reader assumes zero | 503 | 179.32 |
+
+The test detects order in these synthetic messages. Their inputs are
+random sequences of groups sampled from readable words. Historical
+plaintext could have different properties. On the manuscript runs,
+the small advantage mostly disappears once the first two words stay
+in place. [I603 gives the survival counts and controls](../../data/results/2026-12-18_pointer_runs/README.md).
