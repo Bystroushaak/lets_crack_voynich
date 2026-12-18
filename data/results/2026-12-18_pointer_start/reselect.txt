@@ -1,0 +1,28 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl all selected 6 4080 3.0 340 235
+zl all only_zero 4 4080 1.0 92 85
+zl all failed 6 4080 2.0 71 50
+zl all both 4 4080 1.0 56 51
+zl equal_size selected 6 235 6.0 235 235
+zl equal_size only_zero 4 235 2.0 26 20
+zl equal_size failed 6 235 4.0 28 28
+zl equal_size both 4 235 2.0 15 11
+zl rotations selected 6 17 3.0 2 1
+zl rotations only_zero 4 17 1.0 1 1
+zl rotations failed 6 17 2.0 1 1
+zl rotations both 4 17 0.0 1 1
+Joint thresholds 5 of 235
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it all selected 6 4080 3.0 204 135
+it all only_zero 3 4080 1.0 245 203
+it all failed 5 4080 2.0 137 104
+it all both 2 4080 0.0 463 393
+it equal_size selected 6 135 6.0 135 135
+it equal_size only_zero 3 135 2.0 51 41
+it equal_size failed 5 135 4.0 55 39
+it equal_size both 2 135 1.0 63 47
+it rotations selected 6 17 2.0 1 1
+it rotations only_zero 3 17 1.0 1 1
+it rotations failed 5 17 2.0 1 1
+it rotations both 2 17 0.0 1 1
+Joint thresholds 28 of 135

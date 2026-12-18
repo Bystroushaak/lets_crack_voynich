@@ -1,0 +1,10 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+{'src': 'zl', 'omit': 0, 'expected': 177.5333, 'internal_absent': 12216, 'internal_free_only': 1013, 'internal_ordinary': 13305, 'line_absent': 2319, 'line_free_only': 184, 'line_ordinary': 1110, 'matched_lines': 1294, 'variable': 32}
+{'src': 'zl', 'omit': 1, 'expected': 177.5333, 'internal_absent': 12206, 'internal_free_only': 1011, 'internal_ordinary': 13264, 'line_absent': 2313, 'line_free_only': 184, 'line_ordinary': 1110, 'matched_lines': 1294, 'variable': 32}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+{'src': 'it', 'omit': 0, 'expected': 175.7667, 'internal_absent': 12750, 'internal_free_only': 1063, 'internal_ordinary': 13133, 'line_absent': 2463, 'line_free_only': 183, 'line_ordinary': 1075, 'matched_lines': 1258, 'variable': 33}
+{'src': 'it', 'omit': 1, 'expected': 175.7667, 'internal_absent': 12739, 'internal_free_only': 1061, 'internal_ordinary': 13091, 'line_absent': 2457, 'line_free_only': 183, 'line_ordinary': 1075, 'matched_lines': 1258, 'variable': 33}
+zl target blocked 2 {'ordinary': 0, 'before_mark': 0, 'after_mark': 1, 'free_pointer': 1, 'free_start': 2, 'zero_free': 2, 'no_priority': 1}
+zl control blocked 29 {'ordinary': 0, 'before_mark': 0, 'after_mark': 17, 'free_pointer': 27, 'free_start': 29, 'zero_free': 29, 'no_priority': 1}
+it target blocked 2 {'ordinary': 0, 'before_mark': 0, 'after_mark': 1, 'free_pointer': 1, 'free_start': 2, 'zero_free': 2, 'no_priority': 1}
+it control blocked 29 {'ordinary': 0, 'before_mark': 0, 'after_mark': 15, 'free_pointer': 24, 'free_start': 29, 'zero_free': 29, 'no_priority': 2}

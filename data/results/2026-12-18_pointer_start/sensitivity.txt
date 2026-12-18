@@ -1,0 +1,14 @@
+zl length 0.03955504 553111898 13983346762
+zl readability 0.04190139 20315910 484850551
+zl breadth 0.06979588 8162 116941
+zl both - 0 0
+target Counter({1: 4, 2: 1, 4: 1}) median count 1.0
+control Counter({4: 201, 1: 19, 2: 14, 3: 1}) median count 13
+zl same-line predecessors 0.14285714
+it length 0.21932694 4499624674 20515604020
+it readability 0.170199 655074382 3848873184
+it breadth 0.19158048 1717123 8962933
+it both 0.0 0 227978
+target Counter({1: 3, 4: 2, 2: 1}) median count 1.5
+control Counter({4: 177, 1: 18, 2: 13, 3: 2}) median count 12.0
+it same-line predecessors 0.4647619

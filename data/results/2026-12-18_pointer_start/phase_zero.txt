@@ -1,0 +1,21 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+1 oaiin ol rar sheey ylar aiin cholal dy cheeody okeeey cheodaiin aldy []
+1 oaiin ol rar sheey ylar aiin cholal dych eeody okeeey cheodaiin aldy []
+2 ol rar sheey ylar aiin cholal dy cheeody okeeey cheodaiin aldy []
+2 ol rar sheey ylar aiin cholal dych eeody okeeey cheodaiin aldy []
+3 rar sheey ylar aiin cholal dy cheeody okeeey cheodaiin aldy []
+3 rar sheey ylar aiin cholal dych eeody okeeey cheodaiin aldy []
+4 sheey ylar aiin cholal dy cheeody okeeey cheodaiin aldy []
+4 sheey ylar aiin cholal dych eeody okeeey cheodaiin aldy []
+5 ylar aiin cholal dy cheeody okeeey cheodaiin aldy []
+5 ylar aiin cholal dych eeody okeeey cheodaiin aldy []
+6 aiin cholal dy cheeody okeeey cheodaiin aldy []
+6 aiin cholal dych eeody okeeey cheodaiin aldy []
+7 cholal dy cheeody okeeey cheodaiin aldy [16]
+7 cholal dych eeody okeeey cheodaiin aldy []
+8 dy cheeody okeeey cheodaiin aldy [0]
+8 dych eeody okeeey cheodaiin aldy [7]
+{'src': 'zl', 'odd': 0, 'lines': 1661, 'full': 3, 'daiin': 263, 'daiin_after': 3, 'triples': 10621, 'unique': 357, 'lost': 2, 'gained': 5, 'matched': 374.28, 'dy': 103, 'dy_after': 1}
+{'src': 'zl', 'odd': 1, 'lines': 1926, 'full': 5, 'triples': 12326, 'unique': 462, 'lost': 4, 'gained': 8, 'daiin': 327, 'daiin_after': 3, 'dy': 116, 'dy_after': 3}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+{'src': 'it', 'odd': 0, 'lines': 1729, 'full': 3, 'daiin': 286, 'daiin_after': 2, 'triples': 10866, 'unique': 331, 'lost': 0, 'gained': 3, 'matched': 341.7536, 'dy': 100, 'dy_after': 0}
