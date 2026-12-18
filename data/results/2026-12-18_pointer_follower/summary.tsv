@@ -1,0 +1,13 @@
+src	given	sites	metric	none	bit	within	across	continuous	both	within68	ends	trace	trace_ends
+line	words	1	sum_inputs	12247	6120	774	814	7730	373	178	2	1	1
+line	words	1	unique	0	0	0	0	0	0	0	0	1	1
+line	words_start_slots	1	sum_inputs	1279	655	95	95	1279	42	28	1	1	1
+line	words_start_slots	1	unique	0	0	0	0	0	0	0	1	1	1
+zl	words	435	sum_inputs	1947	1173	538	536	1211	495	473	492	441	435
+zl	words	435	unique	130	205	365	362	188	395	403	396	429	435
+zl	words_start_slots	435	sum_inputs	1046	710	471	474	923	449	455	445	436	435
+zl	words_start_slots	435	unique	196	287	401	397	231	422	416	425	434	435
+it	words	397	sum_inputs	1745	1059	492	494	1108	455	431	448	403	397
+it	words	397	unique	113	185	334	331	161	359	369	361	391	397
+it	words_start_slots	397	sum_inputs	926	629	432	434	827	410	416	405	398	397
+it	words_start_slots	397	unique	174	265	365	362	204	385	379	389	396	397

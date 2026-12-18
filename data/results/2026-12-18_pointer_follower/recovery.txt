@@ -1,0 +1,24 @@
+line words 1
+sum_inputs {'none': 12247, 'bit': 6120, 'within': 774, 'across': 814, 'continuous': 7730, 'both': 373, 'within68': 178, 'ends': 2, 'trace': 1, 'trace_ends': 1}
+unique {'none': 0, 'bit': 0, 'within': 0, 'across': 0, 'continuous': 0, 'both': 0, 'within68': 0, 'ends': 0, 'trace': 1, 'trace_ends': 1}
+permuted median, better or equal, tied, for sum then unique 854.0 44 0 0.0 1000 1000
+line words_start_slots 1
+sum_inputs {'none': 1279, 'bit': 655, 'within': 95, 'across': 95, 'continuous': 1279, 'both': 42, 'within68': 28, 'ends': 1, 'trace': 1, 'trace_ends': 1}
+unique {'none': 0, 'bit': 0, 'within': 0, 'across': 0, 'continuous': 0, 'both': 0, 'within68': 0, 'ends': 1, 'trace': 1, 'trace_ends': 1}
+permuted median, better or equal, tied, for sum then unique 100.5 319 33 0.0 1000 1000
+zl words 435
+sum_inputs {'none': 1947, 'bit': 1173, 'within': 538, 'across': 536, 'continuous': 1211, 'both': 495, 'within68': 473, 'ends': 492, 'trace': 441, 'trace_ends': 435}
+unique {'none': 130, 'bit': 205, 'within': 365, 'across': 362, 'continuous': 188, 'both': 395, 'within68': 403, 'ends': 396, 'trace': 429, 'trace_ends': 435}
+permuted median, better or equal, tied, for sum then unique 528.0 788 20 368.0 631 27
+zl words_start_slots 435
+sum_inputs {'none': 1046, 'bit': 710, 'within': 471, 'across': 474, 'continuous': 923, 'both': 449, 'within68': 455, 'ends': 445, 'trace': 436, 'trace_ends': 435}
+unique {'none': 196, 'bit': 287, 'within': 401, 'across': 397, 'continuous': 231, 'both': 422, 'within68': 416, 'ends': 425, 'trace': 434, 'trace_ends': 435}
+permuted median, better or equal, tied, for sum then unique 472.0 454 31 402.0 559 38
+it words 397
+sum_inputs {'none': 1745, 'bit': 1059, 'within': 492, 'across': 494, 'continuous': 1108, 'both': 455, 'within68': 431, 'ends': 448, 'trace': 403, 'trace_ends': 397}
+unique {'none': 113, 'bit': 185, 'within': 334, 'across': 331, 'continuous': 161, 'both': 359, 'within68': 369, 'ends': 361, 'trace': 391, 'trace_ends': 397}
+permuted median, better or equal, tied, for sum then unique 481.0 793 19 335.0 579 47
+it words_start_slots 397
+sum_inputs {'none': 926, 'bit': 629, 'within': 432, 'across': 434, 'continuous': 827, 'both': 410, 'within68': 416, 'ends': 405, 'trace': 398, 'trace_ends': 397}
+unique {'none': 174, 'bit': 265, 'within': 365, 'across': 362, 'continuous': 204, 'both': 385, 'within68': 379, 'ends': 389, 'trace': 396, 'trace_ends': 397}
+permuted median, better or equal, tied, for sum then unique 429.0 643 39 368.0 662 32

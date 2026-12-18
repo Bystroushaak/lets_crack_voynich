@@ -1,0 +1,69 @@
+src	loc	pair	old	new	tail	common	result	agreed	from_line	through_end	whole	recorded_at_pair	shifted_at_pair
+zl	f29r.2	4	oky cho	okych o	l chchoty choky	2	recorded	0	0	0	0	1	0
+zl	f33v.8	11	dy dar	d ydar	aiin	0	recorded	1	0	1	0	1	0
+zl	f39r.7	1	dchdar chedy	dchdarch edy	cholal qokedar	1	shifted	1	0	0	0	0	2
+zl	f39r.7	10	ydy eee	ydye ee	s	0	recorded	0	0	0	0	1	0
+zl	f49r.17	2	ol chey	o lchey	chey	0	shifted	0	0	0	0	0	1
+zl	f50r.4	2	qokas chedy	qokasch edy	qokchdy	0	recorded	0	0	0	0	1	0
+zl	f56v.11	2	keeol chey	keeo lchey	kchol	0	recorded	1	0	0	0	1	0
+zl	f57r.4	6	okeeody chteody	okeeodych teody	cheody s	1	recorded	1	0	1	0	1	0
+zl	f75r.6	2	olky dar	olk ydar	okey qokain	1	recorded	1	0	0	0	1	0
+zl	f77r.25	4	qokal shedar	qokalsh edar	dal chedy daror	2	recorded	1	0	1	0	1	0
+zl	f77v.6	4	odal chal	oda lchal	dar	0	recorded	1	0	0	0	1	0
+zl	f79v.17	4	ol dar	o ldar	qokaiin	0	shifted	1	0	0	0	0	1
+zl	f79v.17	4	ol dar	old ar	qokaiin	0	shifted	1	0	0	0	0	1
+zl	f81v.25	7	ol chey	o lchey	qol	0	recorded	1	0	0	0	1	0
+zl	f84r.24	5	okal shey	oka lshey	qokar	0	recorded	1	0	0	0	1	0
+zl	f86v6.2	1	ochody chol	ochodych ol	chey qotchdy	1	shifted	1	0	0	0	0	1
+zl	f86v6.27	3	dal kshd	dalk shd	shdar	0	shifted	1	0	0	0	0	1
+zl	f89r2.24	6	cheokor okeey	cheoko rokeey	ky	0	recorded	0	0	0	0	1	0
+zl	f95r1.2	1	ol chdy	o lchdy	chdy	0	shifted	1	0	0	0	0	1
+zl	f99v.23	1	qokeey chol	qokeeych ol	okeoldy	0	recorded	1	1	0	0	1	0
+zl	f101r.5	20	ol chey	o lchey	oteeod	0	recorded	0	0	0	0	1	0
+zl	f103v.38	4	ol chey	o lchey	chey	0	shifted	1	0	0	0	0	1
+zl	f107r.19	8	dy cheeody	dych eeody	okeeey cheodaiin aldy	2	recorded	1	0	1	0	1	0
+zl	f107r.25	2	chal kal	cha lkal	chedy qokaiin	1	recorded	1	0	0	0	1	0
+zl	f107r.25	2	chal kal	chalk al	chedy qokaiin	1	recorded	1	0	0	0	1	0
+zl	f107r.31	8	al kal	a lkal	chdy	0	shifted	1	0	0	0	0	1
+zl	f111r.37	4	cheeol keeol	cheeo lkeeol	lkeeedy qokeey	1	shifted	0	0	0	0	0	1
+zl	f112r.9	2	ol okeey	o lokeey	qokeey	0	recorded	1	0	0	0	1	0
+zl	f112r.18	2	al key	a lkey	chey	0	shifted	1	0	0	0	0	1
+zl	f115r.20	6	qoky chor	qokych or	al	0	shifted	1	0	0	0	0	1
+zl	f116r.46	2	al shey	a lshey	qokar	0	recorded	1	0	0	0	1	0
+it	f3r.4	1	schey chor	scheych or	chal cham cham cho	3	shifted	0	0	0	0	0	1
+it	f33v.8	10	dy dar	d ydar	aiin	0	recorded	1	0	1	0	1	0
+it	f39r.7	1	dchdar chedy	dchdarch edy	cholal qokedar	1	shifted	1	0	0	0	0	2
+it	f56v.11	2	keeol chey	keeo lchey	kchol	0	recorded	1	0	0	0	1	0
+it	f57r.4	6	okeeody chteody	okeeodych teody	cheody s	1	recorded	1	0	1	0	1	0
+it	f75r.6	3	olky dar	olk ydar	okey qokain	1	recorded	1	0	0	0	1	0
+it	f75r.34	2	okal dar	oka ldar	oty otar	1	shifted	0	0	0	0	0	1
+it	f75r.34	2	okal dar	okald ar	oty otar	1	shifted	0	0	0	0	0	1
+it	f77r.25	4	qokal shedar	qokalsh edar	dal chedy daror	2	recorded	1	0	1	0	1	0
+it	f77v.6	4	odal chal	oda lchal	dar	0	recorded	1	0	0	0	1	0
+it	f79r.2	5	ol shey	o lshey	qol	0	recorded	0	0	0	0	1	0
+it	f79v.17	4	ol dar	o ldar	qokaiin	0	shifted	1	0	0	0	0	1
+it	f79v.17	4	ol dar	old ar	qokaiin	0	shifted	1	0	0	0	0	1
+it	f81v.25	6	ol chey	o lchey	qol	0	recorded	1	0	0	0	1	0
+it	f84r.24	5	okal shey	oka lshey	qokar	0	recorded	1	0	0	0	1	0
+it	f84r.46	4	aror okedy	aro rokedy	okedy	0	shifted	0	0	0	0	0	1
+it	f85r1.27	7	ol karar	o lkarar	odeeed	0	recorded	0	0	1	0	1	0
+it	f85r1.27	7	ol karar	olk arar	odeeed	0	recorded	0	0	1	0	1	0
+it	f86v6.2	1	ochody chol	ochodych ol	chey qotchdy	1	shifted	1	0	0	0	0	1
+it	f86v6.27	3	dal kshd	dalk shd	shdar	0	shifted	1	0	0	0	0	1
+it	f95r1.2	1	ol chdy	o lchdy	chdy	0	shifted	1	0	0	0	0	1
+it	f99v.23	1	qokeey chol	qokeeych ol	okeoldy	0	recorded	1	1	0	0	1	0
+it	f101r.3	22	ol dar	o ldar	am	0	recorded	0	0	1	0	1	0
+it	f101r.3	22	ol dar	old ar	am	0	recorded	0	0	1	0	1	0
+it	f103v.34	3	ol chey	o lchey	qokshey	0	recorded	0	0	0	0	1	0
+it	f103v.38	3	ol chey	o lchey	chey	0	shifted	1	0	0	0	0	1
+it	f106v.44	3	okal chey	oka lchey	keey	0	shifted	0	0	0	0	0	1
+it	f107r.19	8	dy cheeody	dych eeody	okeeey cheodaiin aldy	2	recorded	1	0	1	0	1	0
+it	f107r.25	2	chal kal	cha lkal	chedy qokaiin	1	recorded	1	0	0	0	1	0
+it	f107r.25	2	chal kal	chalk al	chedy qokaiin	1	recorded	1	0	0	0	1	0
+it	f107r.31	8	al kal	a lkal	chdy	0	shifted	1	0	0	0	0	1
+it	f111r.37	3	lcheeol keeol	lcheeo lkeeol	lkeeedy qokeey	1	recorded	0	0	0	0	1	0
+it	f111r.37	3	lcheeol keeol	lcheeolk eeol	lkeeedy	0	recorded	0	0	0	0	1	0
+it	f112r.9	2	ol okeey	o lokeey	qokeey	0	recorded	1	0	0	0	1	0
+it	f112r.18	2	al key	a lkey	chey	0	shifted	1	0	0	0	0	1
+it	f115r.20	6	qoky chor	qokych or	al	0	shifted	1	0	0	0	0	1
+it	f116r.46	2	al shey	a lshey	qokar	0	recorded	1	0	0	0	1	0

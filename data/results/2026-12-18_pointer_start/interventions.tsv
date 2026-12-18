@@ -1,0 +1,63 @@
+src	kind	loc	position	before	text	ordinary	before_mark	after_mark	free_pointer	free_start	zero_free	no_priority
+zl	control	f26v.2	6	sar	y etedy qokedy or	-	-	0	2 3 5 7 8 9 10 11 13 14 16	2 3 5 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	target	f29r.2	4	choty	oky cho l chchoty choky	-	-	8	13	13	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f33v.8	11	dy	dy dar aiin okary	-	-	-	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	6
+zl	control	f34v.4	5	qokedar	chdaiin oldar qoldar chedy	-	-	1 9 13 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f46v.2	6	daiin	qokedy otar ar oldy	-	-	-	0 2 3 4 5 6 7 8 9 10 11 12 14 15 16	0 2 3 4 5 6 7 8 9 10 11 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f48v.6	2	shdy	qokain okar otar or	-	-	12	0 1 2 3 4 5 6 7 8 10 11 13 14 15 16	0 1 2 3 4 5 6 7 8 10 11 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f55v.3	7	chedy	sar aiin ol kar	-	-	11	14	14	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f78v.6	7	lchey	qokain okedy qokedy qol	-	-	3	0 2 4 5 6 7 8 9 10 11 12 14	0 2 4 5 6 7 8 9 10 11 12 14	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f79v.19	4	qolar	shey qokedy qokedy qokedy	-	-	1 15	4 6 8 9 10 11 12 13 14 16	4 6 8 9 10 11 12 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f79v.19	4	qolar	shey qokedy qokedy qokedy dar	-	-	1 15	4 6 8 9 10 11 12 13 14 16	4 6 8 9 10 11 12 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f79v.33	5	yteey	teey okar oshey qoky	-	-	14	0 11	0 11	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f81r.17	4	okeedy	shey qokedy ol ochedar	-	-	16	0 1 3 5 6 7 8 9 10 11 12 13 14 15	0 1 3 5 6 7 8 9 10 11 12 13 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f82v.12	5	ol	qoky qol chedy qokar	-	-	10	0 1 2 4 5 6 8 9 11 13 14 16	0 1 2 4 5 6 8 9 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f85r1.28	6	otor	odor ar chedy otechdy	-	-	-	0 2 3 4 5 6 7 8 9 10 12 13 15	0 2 3 4 5 6 7 8 9 10 12 13 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f85r1.28	6	otor	odor ar chedy otechdy dal	-	-	-	0 2 3 4 5 6 7 8 9 10 13	0 2 3 4 5 6 7 8 9 10 13	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f86v5.32	7	or	aiin chody chey ol	-	-	-	0 1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f101r.5	19	or	aiin ol chey oteeod	-	-	-	0 1 2 3 4 6 7 9 11 13 15 16	0 1 2 3 4 6 7 9 11 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f103r.3	10	okaiin	eeal ot kar otar	-	-	9	0 1 2 3 5 6 7 8 10 11 13 14 15 16	0 1 2 3 5 6 7 8 10 11 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f103r.3	10	okaiin	eeal ot kar otar chal	-	-	9	0 1 2 3 5 6 7 8 10 11 13 14 15	0 1 2 3 5 6 7 8 10 11 13 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f105r.15	5	aiin	okeedy olkeeody lkaiin okeeol	-	-	-	0 1 2 3 4 5 6 7 8 9 10 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	target	f107r.19	8	cholal	dy cheeody okeeey cheodaiin aldy	-	-	-	-	16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	16
+zl	control	f111r.4	4	qokeey	daiin okedal chedy qokedy	-	-	-	-	0 1 2 3 4 5 6 7 8 10 11 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f111r.29	7	okeeo	chr al ar qokeedy qokedy	-	-	9 14	0 1 2 3 4 5 6 7 8 10 13 15	0 1 2 3 4 5 6 7 8 10 13 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f111r.30	7	chkeey	lkar aiin chedy qokeey	-	-	8	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f112r.20	8	keol	okeeey dal aiin ody	-	-	-	0 2 3 4 5 6 7 8 9 10 12 13 15	0 2 3 4 5 6 7 8 9 10 12 13 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f113v.3	2	sar	aiin chotar okeeodar qokain	-	-	0	1 3 5 6 7 8 9 10 11 13 14 16	1 3 5 6 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f113v.10	9	aiin	kchey dal otor ar	-	-	16	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f113v.22	4	cheeky	raiin olal okaiin cheody	-	-	11	0 1 2 3 4 5 7 8 10 12 13 14 15 16	0 1 2 3 4 5 7 8 10 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f114v.16	9	chdal	qokaiin choky chol dam	-	-	-	0 1 2 3 4 6 7 13 15 16	0 1 2 3 4 6 7 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f115r.44	7	qokain	otar ar otar ytar	-	-	-	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+zl	control	f115r.44	7	qokain	otar ar otar ytar ar	-	-	-	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f26v.2	6	sar	y etedy qokedy or	-	-	0	2 3 5 7 8 9 10 11 13 14 16	2 3 5 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f26v.2	6	sar	y etedy qokedy or aree	-	-	0	2 3 5 7 8 9 10 11 13 14 16	2 3 5 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f33v.8	10	dy	dy dar aiin okary	-	-	-	-	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	6
+it	control	f34v.4	5	qokedar	chdaiin oldar qoldar chedy	-	-	1 9 13 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f46v.2	6	daiin	qokedy otar ar oldy	-	-	-	0 2 3 4 5 6 7 8 9 10 11 12 14 15 16	0 2 3 4 5 6 7 8 9 10 11 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f46v.7	3	cheeky	dam ched l chedy	-	-	8	2 16	2 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f46v.7	3	cheeky	dam ched l chedy chedy	-	-	8	2 16	2 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f48r.6	7	qotol	otal ched okey ykeey	-	-	-	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f48v.6	2	shdy	qokain okar otar or	-	-	12	0 1 2 3 4 5 6 7 8 10 11 13 14 15 16	0 1 2 3 4 5 6 7 8 10 11 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f79v.19	4	qolar	shey qokedy qokedy qokedy	-	-	1 15	4 6 8 9 10 11 12 13 14 16	4 6 8 9 10 11 12 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f79v.19	4	qolar	shey qokedy qokedy qokedy dar	-	-	1 15	4 6 8 9 10 11 12 13 14 16	4 6 8 9 10 11 12 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f81r.17	3	okeedy	shey qokedy ol ochedar	-	-	16	0 1 3 5 6 7 8 9 10 11 12 13 14 15	0 1 3 5 6 7 8 9 10 11 12 13 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f82v.12	5	ol	qoky qol chedy qokar	-	-	10	0 1 2 4 5 6 8 9 11 13 14 16	0 1 2 4 5 6 8 9 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f85r1.28	6	otor	odor or chedy otechdy	-	-	-	1 2 3 4 5 6 7 8 9 10 11 13 14 16	1 2 3 4 5 6 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f85r1.28	6	otor	odor or chedy otechdy dal	-	-	-	1 2 3 4 5 6 7 8 9 10 11 14	1 2 3 4 5 6 7 8 9 10 11 14	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f86v5.32	7	or	aiin chody chey ol	-	-	-	0 1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f89v1.10	6	qokol	daiin chekal dal s	-	-	-	-	0 2 4 5 7 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f89v1.10	6	qokol	daiin chekal dal s chear	-	-	-	-	0 2 4 5 7 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f104v.39	9	cheey	kas ar lkchs ar	-	-	-	-	0 2 3 8 9 10 11 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	0 2 3 8 10 12 13 14 15 16
+it	control	f105r.15	5	aiin	okeedy olkeeody lkaiin okeeol	-	-	-	0 1 2 3 4 5 6 7 8 9 10 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 12 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	target	f107r.19	8	cholal	dy cheeody okeeey cheodaiin aldy	-	-	-	-	16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	16
+it	control	f111r.4	4	qokeey	daiin okedal chedy qokedy	-	-	-	-	0 1 2 3 4 5 6 7 8 10 11 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f111r.29	7	okeeo	chr al ar qokeedy qokedy	-	-	9 14	0 1 2 3 4 5 6 7 8 10 13 15	0 1 2 3 4 5 6 7 8 10 13 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f111r.30	7	chkeey	lkar aiin chedy qokeey	-	-	8	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	target	f111r.37	3	chol	lcheeol keeol lkeeedy qokeey	-	-	13	1 2 3 4 5 7 9 11 12 14 16	1 2 3 4 5 7 9 11 12 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f112r.20	8	keol	okeeey dal aiin ody	-	-	-	0 2 3 4 5 6 7 8 9 10 12 13 15	0 2 3 4 5 6 7 8 9 10 12 13 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f113v.3	2	sar	aiin chotar okeeodar qokain	-	-	0	1 3 5 6 7 8 9 10 11 13 14 16	1 3 5 6 7 8 9 10 11 13 14 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f113v.10	11	aiin	kchey dal otor ar	-	-	16	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 2 3 4 5 6 7 8 9 10 11 12 14 15	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f113v.22	4	cheeky	raiin olal okaiin cheody	-	-	11	0 1 2 3 4 5 7 8 10 12 13 14 15 16	0 1 2 3 4 5 7 8 10 12 13 14 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f114v.16	9	chdal	qokaiin choky chol dam	-	-	-	0 1 2 3 4 6 7 13 15 16	0 1 2 3 4 6 7 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-
+it	control	f115r.44	7	qokain	otar ar otar ytar	-	-	-	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 10 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	-

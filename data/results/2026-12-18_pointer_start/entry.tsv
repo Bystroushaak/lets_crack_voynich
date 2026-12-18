@@ -1,0 +1,5 @@
+src	omit	expected	internal_absent	internal_free_only	internal_ordinary	line_absent	line_free_only	line_ordinary	matched_lines	variable
+zl	0	177.5333	12216	1013	13305	2319	184	1110	1294	32
+zl	1	177.5333	12206	1011	13264	2313	184	1110	1294	32
+it	0	175.7667	12750	1063	13133	2463	183	1075	1258	33
+it	1	175.7667	12739	1061	13091	2457	183	1075	1258	33

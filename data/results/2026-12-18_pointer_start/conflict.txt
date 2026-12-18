@@ -1,0 +1,7 @@
+{'loc': 'f40r.5', 'passing': 960, 'cumulative': 960, 'permits3to3': 0, 'single_phases': '0 1 2 3 4 5 6 7 8 9 11 12 13 14 15 16'}
+{'loc': 'f80v.22', 'passing': 65536, 'cumulative': 960, 'permits3to3': 16384, 'single_phases': '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16'}
+{'loc': 'f58v.31', 'passing': 16384, 'cumulative': 960, 'permits3to3': 0, 'single_phases': '0 1 2 3 4 5 6 7 9 10 11 12 13 14 15 16'}
+{'loc': 'f108r.33', 'passing': 65536, 'cumulative': 960, 'permits3to3': 16384, 'single_phases': '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16'}
+joint outcomes of pointer 3 with slot 10 [(1, 960), (2, 0), (3, 0), (4, 0)]
+{'loc': 'f107r.19', 'initial': 16, 'any_map': 4096, 'with_examples': 0, 'local': 1, 'phases': '0'}
+single changes retaining four examples 0 1 2 3 4 5 6 7 9 11 12 13 14 15 16

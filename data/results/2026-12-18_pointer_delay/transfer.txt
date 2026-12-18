@@ -1,0 +1,8 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f40r.5 start 1 from line start 1 through line end 1 full line 1
+f80v.22 start 3 from line start 0 through line end 0 full line 0
+f58v.31 start 2 from line start 0 through line end 0 full line 0
+f108r.33 start 5 from line start 0 through line end 0 full line 0
+{'src': 'zl', 'lines': 3587, 'hold_full': 9, 'step_full': 9, 'second_full': 9, 'three_full': 8, 'sites': 22947, 'hold': 793, 'step': 841, 'second': 812, 'three': 812, 'hold_expected': 797.0257, 'three_expected': 804.2744, 'all_tests': 438, 'all_neither': 375, 'pair_tests': 328, 'pair_neither': 279, 'all_open': 19, 'pair_open': 18, 'all_recorded': 25, 'all_late_recorded': 8, 'pair_recorded': 19, 'pair_late_recorded': 7, 'all_shifted': 19, 'all_late_shifted': 4, 'pair_shifted': 12, 'pair_late_shifted': 3}
+{'src': 'it', 'lines': 3694, 'hold_full': 10, 'step_full': 11, 'second_full': 10, 'three_full': 9, 'sites': 23252, 'hold': 731, 'step': 748, 'second': 759, 'three': 747, 'hold_expected': 732.0551, 'three_expected': 744.7093, 'all_tests': 412, 'all_open': 19, 'pair_tests': 317, 'pair_open': 18, 'all_neither': 349, 'pair_neither': 262, 'all_shifted': 20, 'all_late_shifted': 5, 'pair_shifted': 15, 'pair_late_shifted': 5, 'all_recorded': 24, 'pair_recorded': 22, 'all_late_recorded': 7, 'pair_late_recorded': 7}

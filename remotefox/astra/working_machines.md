@@ -600,3 +600,141 @@ about what the scribe wrote.
 
 [I590 counts the alternatives](../../data/results/2026-12-18_pointer_spaces/README.md)
 and shows which five spaces suffice on f40r.5 if you know the word count.
+
+### Let a second disc choose the next pointer
+
+Here is a way to distinguish both pairs above without writing an extra
+mark. It depends on where the writer starts the second disc.
+
+1. Add a disc with positions 0 to 16. Put its zero at a fixed mark.
+   Use the same input slots and pointers as in section 13.
+2. Hold the second disc still while aiming for the first letter of
+   each word. For the remaining letters let it turn with the input
+   dial. Moving from slot 10 to slot 14 advances it four ticks.
+   Count a whole quarter of 17 slots as one circuit.
+3. At a space, look at the mark. **If it shows zero, start the next
+   word on pointer 2.** Otherwise keep the last pointer. Inputs 10
+   and 13 still take priority and start on pointer 1.
+
+Start the f80v.22 example on pointer 1 with the second disc at zero.
+
+| Write | Input slots | Second disc after word | Next pointer before overrides |
+|---|---|---:|---:|
+| ol | 10 14 | 4 | 4 |
+| chey | 12 4 16 | 8 | 2 |
+| dal | 11 | 8 | 2 |
+
+Try stopping after `o` instead. You have aimed once and the second
+disc is still at zero. The next word now starts on pointer 2. Slot 7
+there gives `rok`, so you cannot use it to start `lchey` with `l`.
+
+For f40r.5, start at zero before `lokar`. Its first and last inputs
+are both 14, so the disc comes home. Your finger is already on 2.
+By the end of `chedy` the disc shows 1. Follow the two readings from
+there, using a slash for a space.
+
+| Reading | Input slots | Disc after each word | Pointer for the following `ar` |
+|---|---|---|---:|
+| qokchd / ar | 1 16 12 10 / 3 | 10, 10 | 3 |
+| qokch / dar | 1 16 12 / 7 12 | 12, 0 | 2 |
+
+The second reading brings the disc home. You can still write `ar`
+on pointer 2 by using slot 14. Now write `or` with inputs 10 and 10
+in both readings. Both finish on pointer 4. The second disc still
+shows 10 in the first reading and zero in the second.
+
+**Only the last sign settles the choice.** With 10 showing, use
+pointer 4 for `da` and 3 for `m`. At zero you must start on 2,
+which offers `dal` or `dar`. So the IT ending `dam` selects the
+recorded spacing. The ZL ending `dag` blocks both. Cover that
+last sign and both spacings work.
+
+**Where it breaks.** The short example starts at the third word of
+f80v.22. Begin one word earlier at `qokal` and both spacings work.
+On f40r.5, hide all spaces and supply the word count. The new rule
+actually increases the number of possible input strings from 12,247
+to 15,041. [I591 tests all 120 rules and the remaining examples](../../data/results/2026-12-18_pointer_follower/README.md).
+
+### Three marks on the second disc
+
+Try the last five words of [f77r.25](https://voynich.rfox.eu/site/g/i/data/scans/f77r.jpg.html#f77r.25.4).
+Start on pointer 3 with the second disc at zero. Use the same
+two discs as above. Replace the return at zero with three marks.
+When starting the next word, follow the mark on the second disc.
+
+| Position | Action |
+|---|---|
+| 9 | Start on pointer 4 |
+| 12 | Step one pointer clockwise |
+| 14 | Step one pointer counterclockwise |
+| Anywhere else, including zero | Keep the pointer just used |
+
+Incoming inputs 10 and 13 still start on pointer 1. This takes
+priority over every mark. To reproduce the recorded text, try
+these inputs.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| qokal | 1 6 11 14 | q · ok · a · l | 13 |
+| shedar | 16 4 4 | sh · e · dar | 1 |
+| dal | 11 | dal | 1 |
+| chedy | 13 1 10 16 | ch · e · d · y | 4 |
+| daror | 4 10 10 | dar · o · r | 10 |
+
+Now move the space past `sh`. Write `qokalsh` with 1 10 7 16,
+then `edar` with 1 10 14. Your finger finishes on pointer 2 in
+both readings. The second disc now shows 11 instead of 1.
+
+Copy `dal chedy` using exactly the same inputs in both readings.
+You finish on pointer 2 again. Look at the second disc.
+
+* **4** keeps pointer 2. Copy `dar · o · r`.
+* **14** sends you to pointer 1. You can still copy `dar`, but
+  pointer 4 has no single `o`. No sequence of inputs finishes
+  `daror` from here.
+
+Try [three_marks.py](../../data/results/2026-12-18_pointer_delay/three_marks.py)
+with [hold_last.py](../../data/results/2026-12-18_pointer_handoff/hold_last.py)
+in the same directory. Run `python3 three_marks.py`, then
+`python3 three_marks.py "qokalsh edar dal chedy daror"`.
+
+**The starting point matters.** These three marks were chosen on
+four other examples. Here they select the visible break. But start
+one word earlier on `shedy` and the table cannot even write that
+word. On other folios seven delayed decisions favour the ZL break
+and three favour a shift. Two of the seven test the same break in
+opposite directions. [I592 gives the search and controls](../../data/results/2026-12-18_pointer_delay/README.md).
+
+### When the same input needs two pointers
+
+On [f107r.19](https://voynich.rfox.eu/site/g/i/data/scans/f107r.jpg.html#f107r.19.7)
+the three marks can read the last five words from `dy`. Add the
+preceding `cholal` and every starting position fails. Here is why.
+
+The only way to write `dy` is slot 10 on pointer 3 for `d`, then
+slot 16 on pointer 2 for `y`. At a space the rule for 10 sends us
+to pointer 1, which writes `o`. Starting a test at `dy` bypasses
+that rule because the first pointer is free.
+
+Try one exception. Look at the pointer selected by the three marks.
+**If it is 3 and the second disc shows zero, let incoming slot 10
+stay on 3.** Otherwise use the existing rules. For this demonstration
+start on pointer 2 with the second disc at 16.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| cholal | 15 10 14 16 | ch · o · l · al | 0 |
+| dy | 10 16 | d · y | 6 |
+| cheeody | 15 2 1 8 16 | ch · e · e · od · y | 7 |
+| okeeey | 6 2 1 4 16 | ok · e · e · e · y | 0 |
+| cheodaiin | 13 1 8 12 9 8 | ch · e · od · ai · i · n | 12 |
+| aldy | 11 14 10 16 | a · l · d · y | 0 |
+
+Compare `ar or` on f40r.5. After `ar` the pointer is also 3,
+but the second disc shows 10. Slot 10 must go to pointer 1 for
+the `o` of `or`. This is a concrete use for the extra position.
+
+The exception was fitted to the example. Only a start at 16 lets
+these six words through. Even allowing every initial position
+cannot add the preceding `aiin`. [I593 tests the cost of the
+priority rule and the evidence for resets](../../data/results/2026-12-18_pointer_start/README.md).

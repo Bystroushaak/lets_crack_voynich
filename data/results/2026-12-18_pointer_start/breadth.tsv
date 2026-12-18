@@ -1,0 +1,458 @@
+src	kind	loc	position	length	text	breadth	band	missing	any_fail
+zl	control	f1v.1	2	4	chydaiin ol o l	16	4	1	1
+zl	control	f1v.1	3	4	ol o l tchey	14	4	0	0
+zl	control	f1v.1	2	5	chydaiin ol o l tchey	14	4	1	1
+zl	control	f1v.2	5	4	dcho lkody okodar chody	14	4	1	1
+zl	control	f16v.6	2	4	ch kar oty chkar	17	4	1	1
+zl	control	f23r.5	6	4	chol ar ol ol	17	4	1	1
+zl	control	f23v.3	3	4	okeol eees o l	14	4	0	0
+zl	control	f26v.2	6	4	y etedy qokedy or	11	4	0	1
+zl	target	f29r.2	4	5	oky cho l chchoty choky	1	1	0	1
+zl	control	f31v.7	7	4	okal oky cheokar okor	12	4	0	0
+zl	control	f31v.7	6	5	okeol okal oky cheokar okor	12	4	1	1
+zl	control	f31v.7	7	5	okal oky cheokar okor ary	11	4	0	0
+zl	control	f33r.2	5	4	qokaldy otor oldar qotar	13	4	0	0
+zl	control	f33r.6	4	4	dy chekar okaiin okaiin	1	1	1	1
+zl	control	f33v.8	11	4	dy dar aiin okary	15	4	0	1
+zl	control	f34v.4	5	4	chdaiin oldar qoldar chedy	14	4	0	1
+zl	control	f34v.5	7	4	kair chedy qokar chekaly	2	2	1	1
+zl	control	f34v.5	8	4	chedy qokar chekaly chalky	1	1	0	0
+zl	control	f34v.5	7	5	kair chedy qokar chekaly chalky	1	1	1	1
+zl	control	f38v.2	7	4	chol ldy okeaiin o	15	4	0	0
+zl	control	f39r.3	6	4	eeedy dar ar cheey	16	4	0	0
+zl	control	f39r.7	7	4	dar ar al ydy	17	4	1	1
+zl	control	f39r.7	9	4	al ydy eee s	2	2	0	0
+zl	control	f39r.7	7	5	dar ar al ydy eee	17	4	1	1
+zl	control	f39r.7	8	5	ar al ydy eee s	4	2	0	0
+zl	control	f39v.4	8	4	ykedy qokedy dal o	13	4	1	1
+zl	control	f39v.8	2	4	aiin olkaiin olky dar	16	4	0	0
+zl	control	f39v.12	5	4	okar am okar cheodal	6	3	0	0
+zl	control	f41r.7	6	4	chkedy qokedy chedy qokedy	11	4	0	0
+zl	control	f42v.11	4	4	kchol cheal o t	14	4	0	0
+zl	control	f46v.2	6	4	qokedy otar ar oldy	15	4	0	1
+zl	control	f47v.10	6	4	dy chol chody dar	14	4	1	1
+zl	control	f48r.6	8	4	ched o key ykeey	2	2	0	0
+zl	control	f48v.6	2	4	qokain okar otar or	15	4	0	1
+zl	control	f48v.6	10	4	otal ok y tar	1	1	1	1
+zl	control	f48v.6	10	5	otal ok y tar chedy	1	1	1	1
+zl	control	f54v.3	2	4	ykar oky cham chody	14	4	1	1
+zl	control	f54v.4	2	4	chor cheky chol okaiin	1	1	0	0
+zl	control	f55r.3	2	4	chol chky okar chky	10	4	1	1
+zl	control	f55v.3	7	4	sar aiin ol kar	1	1	0	1
+zl	control	f55v.9	3	4	okal chey or or	16	4	1	1
+zl	control	f55v.11	3	4	cheeky oldy aiin okal	14	4	1	1
+zl	target	f57r.4	6	4	okeeody chteody cheody s	2	2	1	1
+zl	control	f66v.12	2	4	okedy cheky dal chekal	15	4	1	1
+zl	control	f67r1.4	6	4	s o ar cheey	17	4	1	1
+zl	target	f75r.6	2	4	olky dar okey qokain	1	1	1	1
+zl	control	f75r.13	3	4	qokedy qokedy qokedy qokedy	10	4	1	1
+zl	control	f75r.22	3	4	qokain chedy or shey	15	4	0	0
+zl	control	f75r.34	3	4	okal dar oty okar	13	4	1	1
+zl	control	f75r.34	4	4	dar oty okar otar	12	4	0	0
+zl	control	f75r.34	5	4	oty okar otar ol	15	4	0	0
+zl	control	f75r.34	3	5	okal dar oty okar otar	11	4	1	1
+zl	control	f75r.34	4	5	dar oty okar otar ol	12	4	0	0
+zl	control	f75r.43	4	4	qokain chkar otar oldy	17	4	0	0
+zl	control	f75v.39	8	4	or chey qokar ol	13	4	0	0
+zl	control	f75v.41	3	4	qokain shey qoin ol	14	4	1	1
+zl	control	f75v.41	4	4	shey qoin ol shey	12	4	0	0
+zl	control	f75v.41	5	4	qoin ol shey ol	15	4	0	0
+zl	control	f75v.41	6	4	ol shey ol shey	13	4	0	0
+zl	control	f75v.41	11	4	qol cheey chl or	17	4	0	0
+zl	control	f75v.41	3	5	qokain shey qoin ol shey	12	4	1	1
+zl	control	f75v.41	4	5	shey qoin ol shey ol	12	4	0	0
+zl	control	f75v.41	5	5	qoin ol shey ol shey	13	4	0	0
+zl	control	f75v.44	5	4	ol chedy qol chedy	14	4	0	0
+zl	control	f75v.44	5	5	ol chedy qol chedy qol	11	4	0	0
+zl	control	f76r.5	2	4	qokeey or or or	17	4	0	0
+zl	control	f76r.8	9	4	okey dar aiin chekain	13	4	1	1
+zl	control	f76r.8	9	5	okey dar aiin chekain oldy	13	4	1	1
+zl	control	f76r.11	3	4	oteedy chedy ol chdy	15	4	1	1
+zl	control	f76r.19	2	4	qolchey qokeey qokeey chedy	12	4	0	0
+zl	control	f76r.19	3	4	qokeey qokeey chedy qokar	12	4	0	0
+zl	control	f76v.3	2	4	qokeedy oteedy chedaiin chey	12	4	1	1
+zl	control	f76v.41	2	4	shey chedy qokedy chedy	14	4	1	1
+zl	control	f76v.41	3	4	chedy qokedy chedy qol	11	4	0	0
+zl	control	f76v.41	2	5	shey chedy qokedy chedy qol	11	4	1	1
+zl	control	f77r.21	3	4	qokeedy qokedy qokeey chedy	12	4	1	1
+zl	target	f77r.25	4	5	qokal shedar dal chedy daror	12	4	1	1
+zl	control	f77r.31	3	4	qokeey qotedy qotedy qotary	10	4	1	1
+zl	control	f77v.6	8	4	qotedy qotedy qokedy dal	11	4	1	1
+zl	control	f78v.6	2	4	okeey or cheey ykeey	14	4	1	1
+zl	control	f78v.6	7	4	qokain okedy qokedy qol	12	4	0	1
+zl	control	f78v.22	7	4	okeol ol chedy qol	14	4	1	1
+zl	control	f78v.29	3	4	qol chedy lr al	1	1	1	1
+zl	control	f79r.7	3	4	shey qokl ol cheey	15	4	0	0
+zl	control	f79r.27	3	4	kas cheey olkaiin ol	17	4	1	1
+zl	control	f79v.17	3	4	chol ol dar qokaiin	12	4	1	1
+zl	control	f79v.19	4	4	shey qokedy qokedy qokedy	10	4	0	1
+zl	control	f79v.19	5	4	qokedy qokedy qokedy dar	12	4	0	0
+zl	control	f79v.19	4	5	shey qokedy qokedy qokedy dar	10	4	0	1
+zl	control	f79v.33	5	4	teey okar oshey qoky	2	2	0	1
+zl	control	f81r.17	4	4	shey qokedy ol ochedar	14	4	0	1
+zl	control	f81v.1	4	4	shekal dal dar ol	14	4	1	1
+zl	control	f81v.18	2	4	chey ol cheky ol	17	4	0	0
+zl	control	f81v.25	7	4	ol chey qol chedy	12	4	1	1
+zl	control	f82r.21	5	4	daiin chey qol chedy	12	4	1	1
+zl	control	f82r.21	6	4	chey qol chedy qokeey	11	4	0	0
+zl	control	f82r.21	5	5	daiin chey qol chedy qokeey	9	4	1	1
+zl	control	f82r.21	6	5	chey qol chedy qokeey dal	10	4	0	0
+zl	control	f82v.7	2	4	o l chedy qotedy	13	4	1	1
+zl	control	f82v.7	2	5	o l chedy qotedy qotedy	11	4	1	1
+zl	control	f82v.12	5	4	qoky qol chedy qokar	12	4	0	1
+zl	control	f82v.18	2	4	qokeedy chedy qokar okeey	3	2	1	1
+zl	control	f83r.16	2	5	qokchdy cheedar chldaiin chedy qokain	2	2	1	1
+zl	control	f83r.25	2	4	qolchey qokeey qokedy chedy	12	4	0	0
+zl	control	f83r.25	3	4	qokeey qokedy chedy otal	11	4	0	0
+zl	control	f84r.22	10	4	raiin chey otar dar	12	4	0	0
+zl	control	f84r.24	4	4	qokedy okal shey qokar	12	4	1	1
+zl	control	f84r.37	5	4	qokeedy dal ol dam	13	4	1	1
+zl	control	f84v.14	8	4	qokedy dal dar ol	15	4	0	0
+zl	control	f84v.14	8	5	qokedy dal dar ol chedy	15	4	0	0
+zl	control	f84v.15	6	4	okal ol kedy chedy	2	2	1	1
+zl	control	f84v.16	2	4	ol chedy qol tedy	11	4	1	1
+zl	control	f84v.34	5	4	s al or chdy	13	4	1	1
+zl	control	f85r1.15	8	4	cheokaiin ol keeo dal	13	4	1	1
+zl	control	f85r1.15	9	4	ol keeo dal olky	13	4	0	0
+zl	control	f85r1.15	8	5	cheokaiin ol keeo dal olky	13	4	1	1
+zl	control	f85r1.16	2	4	qokar okar y cheey	11	4	1	1
+zl	control	f85r1.24	6	4	chedy okar sheekeey qokedy	11	4	0	0
+zl	control	f85r1.24	4	5	cheedy qokar chedy okar sheekeey	11	4	1	1
+zl	control	f85r1.24	5	5	qokar chedy okar sheekeey qokedy	15	4	0	0
+zl	control	f85r1.28	6	4	odor ar chedy otechdy	13	4	0	1
+zl	control	f85r1.28	6	5	odor ar chedy otechdy dal	11	4	0	1
+zl	control	f86v6.3	3	4	chdal chedy chor ar	14	4	1	1
+zl	control	f86v6.3	7	4	arody qokchdy chdal okar	12	4	0	0
+zl	control	f86v6.32	4	4	oky qokar or chey	13	4	1	1
+zl	control	f86v6.32	6	4	or chey qotar ol	13	4	0	0
+zl	control	f86v6.34	2	4	ar shey qoteody or	14	4	1	1
+zl	control	f86v6.45	4	4	qokshey ar otalky chear	14	4	1	1
+zl	control	f86v5.8	7	4	ar otar aiin chdy	14	4	1	1
+zl	control	f86v5.14	3	4	al ody ar aiin	11	4	1	1
+zl	control	f86v5.16	5	4	ykar al kaiin dalkalytam	1	1	1	1
+zl	control	f86v5.32	7	4	aiin chody chey ol	16	4	0	1
+zl	control	f86v5.37	4	4	otaiin ol cheody olkeeody	17	4	1	1
+zl	control	f88r.28	6	4	s or shear ar	15	4	1	1
+zl	control	f88v.16	6	4	chees cheody qokeody dal	13	4	0	0
+zl	control	f89r1.10	3	4	chol cheoky cheody qokar	15	4	0	0
+zl	control	f89r2.14	14	4	qokol okeey dal cheeody	13	4	1	1
+zl	control	f89v2.9	8	4	qol e eeey dal	13	4	1	1
+zl	control	f89v2.9	8	5	qol e eeey dal chody	13	4	1	1
+zl	control	f89v1.14	2	4	ykeey odal shoky okol	12	4	0	0
+zl	control	f93r.3	5	4	dam chody dal ol	3	2	1	1
+zl	control	f94v.1	3	4	char qokchedy okal dar	17	4	0	0
+zl	control	f101r.5	19	4	aiin ol chey oteeod	12	4	0	1
+zl	control	f102v2.36	5	4	eeey okey okey okeey	1	1	1	1
+zl	control	f103r.3	10	4	eeal ot kar otar	14	4	0	1
+zl	control	f103r.3	11	4	ot kar otar chal	15	4	0	0
+zl	control	f103r.3	10	5	eeal ot kar otar chal	13	4	0	1
+zl	control	f103r.50	2	4	l shey qol cheey	14	4	1	1
+zl	control	f103r.50	3	4	shey qol cheey chey	1	1	0	0
+zl	control	f103r.50	4	4	qol cheey chey qokeey	1	1	0	0
+zl	control	f103r.50	2	5	l shey qol cheey chey	1	1	1	1
+zl	control	f103r.50	3	5	shey qol cheey chey qokeey	1	1	0	0
+zl	control	f103r.53	3	4	qokaiin shdy qokeey chedy	14	4	0	0
+zl	control	f103r.53	4	4	shdy qokeey chedy qokeey	11	4	0	0
+zl	control	f103r.53	5	4	qokeey chedy qokeey qokeey	12	4	0	0
+zl	control	f103r.53	3	5	qokaiin shdy qokeey chedy qokeey	11	4	0	0
+zl	control	f103r.53	4	5	shdy qokeey chedy qokeey qokeey	9	4	0	0
+zl	control	f103v.9	8	4	qotchedy qotar ol lkar	14	4	1	1
+zl	control	f103v.23	8	4	otal otear or ar	1	1	1	1
+zl	control	f103v.31	2	4	l chey qokeey o	13	4	0	0
+zl	control	f103v.38	2	4	l chees ol chey	14	4	1	1
+zl	control	f104r.15	5	4	otolkeechdy okal kaiin cheodaiin	15	4	0	0
+zl	control	f104r.15	3	5	chody okar otolkeechdy okal kaiin	3	2	0	0
+zl	control	f104r.24	7	4	lkaiin chal keeedy qokam	9	4	1	1
+zl	control	f104r.28	9	4	cheeo l s or	14	4	0	0
+zl	control	f104r.28	10	4	l s or or	15	4	0	0
+zl	control	f104r.28	9	5	cheeo l s or or	14	4	0	0
+zl	control	f104v.1	9	4	aly cheodaiin cheekain dam	15	4	0	0
+zl	control	f104v.4	6	4	chol chey qol chedy	12	4	0	0
+zl	control	f104v.4	7	4	chey qol chedy qoeeey	11	4	0	0
+zl	control	f104v.7	8	4	o chedy cheedy chedy	14	4	1	1
+zl	control	f104v.33	5	4	qokaiin cheey or ol	17	4	0	0
+zl	control	f104v.33	6	4	cheey or ol ar	17	4	0	0
+zl	control	f104v.33	5	5	qokaiin cheey or ol ar	17	4	0	0
+zl	control	f105r.2	8	4	or cheey okees odar	17	4	1	1
+zl	control	f105r.2	9	4	cheey okees odar cheody	17	4	0	0
+zl	control	f105r.2	8	5	or cheey okees odar cheody	17	4	1	1
+zl	control	f105r.13	3	4	chedy chedy dal qoked	14	4	1	1
+zl	control	f105r.15	5	4	okeedy olkeeody lkaiin okeeol	15	4	0	1
+zl	control	f106r.2	7	4	qokeedy ched chedy chedy	17	4	0	0
+zl	control	f106r.2	8	4	ched chedy chedy qotar	15	4	0	0
+zl	control	f106r.2	9	4	chedy chedy qotar rod	11	4	0	0
+zl	control	f106r.2	7	5	qokeedy ched chedy chedy qotar	15	4	0	0
+zl	control	f106v.2	6	4	char otar qokar otar	16	4	1	1
+zl	control	f106v.44	8	4	chedar oteedy otol oty	2	2	0	0
+zl	control	f107r.9	4	4	kain okeey chedy okeedy	14	4	1	1
+zl	target	f107r.19	8	5	dy cheeody okeeey cheodaiin aldy	1	1	0	1
+zl	target	f107r.25	2	4	chal kal chedy qokaiin	1	1	1	1
+zl	control	f107r.36	7	4	dal qokchey qokl chey	11	4	0	0
+zl	control	f107r.51	3	4	chol ol cheey otal	14	4	1	1
+zl	control	f107v.20	4	4	kalkal okaiin chpal cheody	14	4	1	1
+zl	control	f107v.21	9	4	kaiin okal otar otalal	11	4	1	1
+zl	control	f107v.41	3	4	keey okeeo l cheey	16	4	0	0
+zl	control	f107v.41	4	4	okeeo l cheey qokchey	13	4	0	0
+zl	control	f107v.41	3	5	keey okeeo l cheey qokchey	13	4	0	0
+zl	control	f107v.49	3	4	chey qokeey y cheey	12	4	1	1
+zl	control	f111r.4	4	4	daiin okedal chedy qokedy	14	4	0	1
+zl	control	f111r.13	5	4	lr al chr or	15	4	0	0
+zl	control	f111r.29	6	4	okeeo chr al ar	2	2	0	0
+zl	control	f111r.29	7	4	chr al ar qokeedy	14	4	0	0
+zl	control	f111r.29	7	5	chr al ar qokeedy qokedy	12	4	0	1
+zl	control	f111r.30	7	4	lkar aiin chedy qokeey	11	4	0	1
+zl	control	f111r.37	2	4	chol l cheeol keeol	14	4	1	1
+zl	control	f111r.37	3	4	l cheeol keeol lkeeedy	13	4	0	0
+zl	control	f111r.37	2	5	chol l cheeol keeol lkeeedy	12	4	1	1
+zl	control	f111v.36	2	4	okaiin chey qokar ar	13	4	1	1
+zl	control	f111v.36	3	4	chey qokar ar ar	15	4	0	0
+zl	control	f111v.36	2	5	okaiin chey qokar ar ar	13	4	1	1
+zl	control	f112r.9	2	4	ol okeey qokeey y	12	4	1	1
+zl	control	f112r.9	2	5	ol okeey qokeey y chedy	12	4	1	1
+zl	control	f112r.18	6	4	aiin okal chody chedy	17	4	0	0
+zl	control	f112r.18	6	5	aiin okal chody chedy cham	17	4	0	0
+zl	control	f112r.20	8	4	okeeey dal aiin ody	13	4	0	1
+zl	control	f112r.30	5	4	chol ol chedy qokedy	14	4	0	0
+zl	control	f112v.8	4	4	otaiin okal okar otal	11	4	1	1
+zl	control	f112v.8	5	4	okal okar otal kedy	1	1	0	0
+zl	control	f112v.31	2	4	aiin okeear oteody arar	13	4	0	0
+zl	control	f113v.2	9	4	oteol ar al ar	12	4	1	1
+zl	control	f113v.3	2	4	aiin chotar okeeodar qokain	12	4	0	1
+zl	control	f113v.5	9	4	qokeedy otedar ar ot	14	4	0	0
+zl	control	f113v.7	9	4	otar ar al oteal	12	4	1	1
+zl	control	f113v.10	9	4	kchey dal otor ar	14	4	0	1
+zl	control	f113v.11	7	4	otar qotar okar oko	10	4	1	1
+zl	control	f113v.11	8	4	qotar okar oko lkedal	11	4	0	0
+zl	control	f113v.11	7	5	otar qotar okar oko lkedal	9	4	1	1
+zl	control	f113v.19	3	4	qokar okaiin qokaiin okar	1	1	0	0
+zl	control	f113v.22	4	4	raiin olal okaiin cheody	14	4	0	1
+zl	control	f113v.22	5	4	olal okaiin cheody okaiin	1	1	0	0
+zl	control	f114r.26	3	4	qokaiin chodaiin okar olkaiin	15	4	0	0
+zl	control	f114r.35	10	4	o kchdar otal kar	12	4	1	1
+zl	control	f114v.16	9	4	qokaiin choky chol dam	10	4	0	1
+zl	control	f115r.4	2	4	qokeedy olkeechdy chor chey	12	4	1	1
+zl	control	f115r.24	2	4	qokeol or ar aiin	2	2	1	1
+zl	control	f115r.24	2	5	qokeol or ar aiin cheey	2	2	1	1
+zl	control	f115r.44	7	4	otar ar otar ytar	11	4	0	1
+zl	control	f115r.44	7	5	otar ar otar ytar ar	11	4	0	1
+zl	control	f115v.5	2	4	cheky qoteey otar chl	12	4	1	1
+zl	control	f115v.29	5	4	lraly l shey sheot	1	1	1	1
+zl	control	f116r.39	6	4	qokain o l keey	14	4	0	0
+zl	control	f116r.46	2	4	al shey qokar okaral	13	4	1	1
+zl	control	f116r.49	5	4	chey qol or cheey	14	4	1	1
+it	control	f1v.2	5	4	dcho lkody okodar chody	14	4	1	1
+it	control	f23r.5	6	4	chol ar ol ol	17	4	1	1
+it	control	f23v.3	3	4	okeol eees oldaiin okeeor	15	4	0	0
+it	control	f26v.2	6	4	y etedy qokedy or	11	4	0	1
+it	control	f26v.2	7	4	etedy qokedy or aree	14	4	0	0
+it	control	f26v.2	6	5	y etedy qokedy or aree	11	4	0	1
+it	control	f31r.6	2	4	qokedy qotedy chepar chedy	12	4	1	1
+it	control	f31v.7	7	4	okal oky cheokar okor	12	4	0	0
+it	control	f31v.7	6	5	okeol okal oky cheokar okor	12	4	1	1
+it	control	f31v.7	7	5	okal oky cheokar okor ary	11	4	0	0
+it	control	f33v.8	10	4	dy dar aiin okary	15	4	0	1
+it	control	f34v.4	5	4	chdaiin oldar qoldar chedy	14	4	0	1
+it	control	f34v.5	6	4	kair chedy qokar chekaly	2	2	1	1
+it	control	f34v.5	7	4	chedy qokar chekaly cholky	1	1	0	0
+it	control	f34v.5	6	5	kair chedy qokar chekaly cholky	1	1	1	1
+it	control	f39r.3	7	4	eeedy dar or cheey	16	4	0	0
+it	control	f39r.7	7	4	dar ar al ydy	17	4	1	1
+it	control	f39v.4	8	4	ykedy qokedy dal or	13	4	1	1
+it	control	f39v.8	2	4	aiin olkaiin olky dar	16	4	0	0
+it	control	f39v.12	5	4	okar am okar cheodal	6	3	0	0
+it	control	f41r.7	4	4	qokeody ykedy chkedy qokedy	11	4	1	1
+it	control	f41r.7	5	4	ykedy chkedy qokedy chedy	11	4	0	0
+it	control	f41r.7	6	4	chkedy qokedy chedy qokedy	11	4	0	0
+it	control	f41r.7	4	5	qokeody ykedy chkedy qokedy chedy	11	4	1	1
+it	control	f41r.7	5	5	ykedy chkedy qokedy chedy qokedy	9	4	0	0
+it	control	f46v.2	6	4	qokedy otar ar oldy	15	4	0	1
+it	control	f46v.7	3	4	dam ched l chedy	2	2	0	1
+it	control	f46v.7	3	5	dam ched l chedy chedy	2	2	0	1
+it	control	f47v.10	6	4	dy chol chody dar	14	4	1	1
+it	control	f48r.6	7	4	otal ched okey ykeey	14	4	0	1
+it	control	f48v.6	2	4	qokain okar otar or	15	4	0	1
+it	control	f48v.6	10	4	otal ok ytar chedy	1	1	1	1
+it	control	f54v.3	2	4	ykar oky cham chody	14	4	1	1
+it	control	f54v.4	2	4	chor cheky chol okaiin	1	1	0	0
+it	control	f55r.3	2	4	chol chky okar chky	10	4	1	1
+it	control	f55r.10	8	4	odaiin okeey dar chd	1	1	1	1
+it	control	f55r.10	9	4	okeey dar chd ol	1	1	0	0
+it	control	f55r.10	8	5	odaiin okeey dar chd ol	1	1	1	1
+it	control	f55v.3	7	4	ear aiin ol kar	15	4	0	0
+it	control	f55v.9	3	4	okal chey or or	16	4	1	1
+it	control	f55v.11	3	4	cheeky oldy aiin okal	14	4	1	1
+it	target	f57r.4	6	4	okeeody chteody cheody s	2	2	1	1
+it	control	f66v.12	2	4	okedy cheky dal chekal	15	4	1	1
+it	target	f75r.6	3	4	olky dar okey qokain	1	1	0	0
+it	control	f75r.13	3	4	qokedy qokedy qokedy qokedy	10	4	1	1
+it	control	f75r.22	3	4	qokain chedy or shey	15	4	0	0
+it	control	f75r.23	4	4	qokal sshey qol chedy	11	4	0	0
+it	control	f75r.23	5	4	sshey qol chedy qokam	11	4	0	0
+it	control	f75r.23	4	5	qokal sshey qol chedy qokam	8	3	0	0
+it	control	f75r.36	5	4	okar otar dar dar	16	4	1	1
+it	control	f75r.43	4	4	qokain chkar otar oldy	17	4	0	0
+it	control	f75v.39	8	4	or chey qokar ol	13	4	0	0
+it	control	f75v.41	3	4	qokain shey qoin ol	14	4	1	1
+it	control	f75v.41	4	4	shey qoin ol shey	12	4	0	0
+it	control	f75v.41	5	4	qoin ol shey ol	15	4	0	0
+it	control	f75v.41	6	4	ol shey ol shey	13	4	0	0
+it	control	f75v.41	11	4	qol cheey chl or	17	4	0	0
+it	control	f75v.41	3	5	qokain shey qoin ol shey	12	4	1	1
+it	control	f75v.41	4	5	shey qoin ol shey ol	12	4	0	0
+it	control	f75v.41	5	5	qoin ol shey ol shey	13	4	0	0
+it	control	f75v.44	5	4	ol chedy qol chedy	14	4	0	0
+it	control	f75v.44	5	5	ol chedy qol chedy qol	11	4	0	0
+it	control	f76r.11	3	4	oteedy chedy ol chdy	15	4	1	1
+it	control	f76r.19	2	4	qolchey qokeey qokeey chedy	12	4	0	0
+it	control	f76r.19	3	4	qokeey qokeey chedy qokar	12	4	0	0
+it	control	f76v.3	2	4	qokeedy oteedy chedaiin chey	12	4	1	1
+it	control	f76v.41	2	4	shey chedy qokedy chedy	14	4	1	1
+it	control	f76v.41	3	4	chedy qokedy chedy qol	11	4	0	0
+it	control	f76v.41	2	5	shey chedy qokedy chedy qol	11	4	1	1
+it	control	f77r.21	3	4	qokeedy qokedy qokeey chedy	12	4	1	1
+it	target	f77r.25	4	5	qokal shedar dal chedy daror	12	4	1	1
+it	control	f77r.31	3	4	qokeey qotedy qotedy qotary	10	4	1	1
+it	control	f77r.34	3	4	chedy qol chedy qokaiin	1	1	1	1
+it	control	f77v.6	8	4	qotedy qotedy qokedy dal	11	4	1	1
+it	control	f78r.7	3	4	qokedy qokedy dal qokedy	12	4	1	1
+it	control	f78r.7	4	4	qokedy dal qokedy qokedy	12	4	0	0
+it	control	f78r.7	3	5	qokedy qokedy dal qokedy qokedy	10	4	1	1
+it	control	f78v.6	7	4	qokain okedy qokedy qol	12	4	1	1
+it	control	f78v.29	3	4	qol chedy lr al	1	1	1	1
+it	control	f79r.7	3	4	shey qokl ol cheey	15	4	0	0
+it	control	f79r.27	3	4	kas cheey olkaiin ol	17	4	1	1
+it	control	f79v.17	3	4	chol ol dar qokaiin	12	4	1	1
+it	control	f79v.19	4	4	shey qokedy qokedy qokedy	10	4	0	1
+it	control	f79v.19	5	4	qokedy qokedy qokedy dar	12	4	0	0
+it	control	f79v.19	4	5	shey qokedy qokedy qokedy dar	10	4	0	1
+it	control	f81r.5	3	4	okeey ol ol ol	17	4	1	1
+it	control	f81r.17	3	4	shey qokedy ol ochedar	14	4	0	1
+it	control	f81v.1	4	4	shekal dal dar ol	14	4	1	1
+it	control	f81v.18	2	4	chey ol cheky ol	17	4	0	0
+it	control	f81v.25	6	4	ol chey qol chedy	12	4	1	1
+it	control	f81v.26	5	4	okedy dal shey olkeol	1	1	1	1
+it	control	f82r.21	5	4	daiin chey qol chedy	12	4	1	1
+it	control	f82r.21	6	4	chey qol chedy qokeey	11	4	0	0
+it	control	f82r.21	5	5	daiin chey qol chedy qokeey	9	4	1	1
+it	control	f82r.21	6	5	chey qol chedy qokeey dal	10	4	0	0
+it	control	f82v.7	2	4	ol chedy qotedy qotedy	12	4	1	1
+it	control	f82v.12	5	4	qoky qol chedy qokar	12	4	0	1
+it	control	f82v.18	2	4	qokeedy chedy qokar okeey	3	2	1	1
+it	control	f83r.16	2	5	qokchdy cheedar chldaiin chedy qokain	2	2	1	1
+it	control	f83r.25	2	4	qolchey qokeey qokedy chedy	12	4	0	0
+it	control	f83r.25	3	4	qokeey qokedy chedy otal	11	4	0	0
+it	control	f84r.15	9	4	chey qokedy dar olar	14	4	1	1
+it	control	f84r.22	10	4	raiin chey otar dar	12	4	0	0
+it	control	f84r.24	4	4	qokedy okal shey qokar	12	4	1	1
+it	control	f84r.41	2	4	oteedy qotar chekar or	15	4	1	1
+it	control	f84r.46	2	4	qokedy ar aror okedy	12	4	1	1
+it	control	f84v.15	5	4	okal ol kedy chedy	2	2	1	1
+it	control	f84v.16	2	4	ol chedy qol kedy	11	4	1	1
+it	control	f84v.34	5	4	s al or chdy	13	4	1	1
+it	control	f85r1.15	9	4	ol keeo dal olky	13	4	1	1
+it	control	f85r1.28	6	4	odor or chedy otechdy	14	4	0	1
+it	control	f85r1.28	7	4	or chedy otechdy dal	12	4	0	0
+it	control	f85r1.28	6	5	odor or chedy otechdy dal	12	4	0	1
+it	control	f86v6.3	3	4	chdal chedy chor ar	14	4	1	1
+it	control	f86v6.3	7	4	arody qokchdy chdal okar	12	4	0	0
+it	control	f86v6.18	9	4	lkar otal qotar dam	1	1	1	1
+it	control	f86v6.34	3	4	ar shey qoteody or	14	4	0	0
+it	control	f86v6.45	4	4	qokshey ar otalky chear	14	4	1	1
+it	control	f86v5.8	7	4	ar otar aiin chdy	14	4	1	1
+it	control	f86v5.14	3	4	al ody ar aiin	11	4	1	1
+it	control	f86v5.32	7	4	aiin chody chey ol	16	4	0	1
+it	control	f86v5.37	4	4	otaiin ol cheody olkeeody	17	4	1	1
+it	control	f86v3.30	2	4	yteey chdal or cheey	14	4	0	0
+it	control	f88r.28	6	4	s or shear ar	15	4	1	1
+it	control	f88v.16	6	4	chees cheody qokeody dal	13	4	0	0
+it	control	f89r1.10	3	4	chol cheoky cheody qokar	15	4	0	0
+it	control	f89r2.14	14	4	qokol okeey dal cheeody	13	4	1	1
+it	control	f89v1.10	6	4	daiin chekal dal s	13	4	0	1
+it	control	f89v1.10	6	5	daiin chekal dal s chear	13	4	0	1
+it	control	f89v1.14	2	4	ykeey odal shoky okol	12	4	0	0
+it	control	f93r.3	5	4	dam chody dal ol	3	2	1	1
+it	control	f94v.1	3	4	char qokchedy okal dar	17	4	0	0
+it	control	f102v2.19	5	4	ol or ol okeeor	17	4	1	1
+it	control	f103r.4	6	4	chdarol loty chedar aly	11	4	0	0
+it	control	f103r.8	2	4	okey chedy okey rain	14	4	1	1
+it	control	f103r.50	3	4	qol cheey chey qokeey	1	1	0	0
+it	control	f103r.53	3	4	qokaiin shdy qokeey chedy	14	4	0	0
+it	control	f103r.53	4	4	shdy qokeey chedy qokeey	11	4	0	0
+it	control	f103r.53	5	4	qokeey chedy qokeey qokeey	12	4	0	0
+it	control	f103r.53	3	5	qokaiin shdy qokeey chedy qokeey	11	4	0	0
+it	control	f103r.53	4	5	shdy qokeey chedy qokeey qokeey	9	4	0	0
+it	control	f103v.9	8	4	qotchedy qotar ol lkar	14	4	1	1
+it	control	f103v.23	8	4	otal otear ar ar	1	1	1	1
+it	control	f103v.41	5	4	qoar shar al otar	12	4	0	0
+it	control	f104r.15	5	4	otol keechdy okal kaiin	1	1	0	0
+it	control	f104r.15	6	4	keechdy okal kaiin cheodaiin	15	4	0	0
+it	control	f104r.15	5	5	otol keechdy okal kaiin cheodaiin	1	1	0	0
+it	control	f104v.1	9	4	aly cheodaiin cheekain dam	15	4	0	0
+it	control	f104v.4	6	4	chol chey qol chedy	12	4	0	0
+it	control	f104v.4	7	4	chey qol chedy qoeeey	11	4	0	0
+it	control	f104v.33	5	4	qokaiin cheey or ol	17	4	0	0
+it	control	f104v.33	6	4	cheey or ol ar	17	4	0	0
+it	control	f104v.33	5	5	qokaiin cheey or ol ar	17	4	0	0
+it	control	f104v.39	9	4	kas ar lkchs ar	12	4	0	1
+it	control	f105r.2	8	4	or cheey okees odar	17	4	1	1
+it	control	f105r.2	9	4	cheey okees odar cheody	17	4	0	0
+it	control	f105r.2	8	5	or cheey okees odar cheody	17	4	1	1
+it	control	f105r.15	5	4	okeedy olkeeody lkaiin okeeol	15	4	0	1
+it	control	f106r.2	7	4	qoteedy ched chedy chedy	17	4	0	0
+it	control	f106r.2	8	4	ched chedy chedy qotar	15	4	0	0
+it	control	f106r.2	9	4	chedy chedy qotar rod	11	4	0	0
+it	control	f106r.2	7	5	qoteedy ched chedy chedy qotar	15	4	0	0
+it	control	f106v.44	9	4	chedar oteedy otol oty	2	2	0	0
+it	control	f107r.9	4	4	kain okeey chedy okeedy	14	4	1	1
+it	target	f107r.19	8	5	dy cheeody okeeey cheodaiin aldy	1	1	0	1
+it	target	f107r.25	2	4	chal kal chedy qokaiin	1	1	1	1
+it	control	f107r.36	7	4	dal qokchey qokl chey	11	4	0	0
+it	control	f107v.20	4	4	kalkal okaiin chpal cheody	14	4	1	1
+it	control	f107v.21	9	4	kaiin okal otar otal	11	4	1	1
+it	control	f111r.4	4	4	daiin okedal chedy qokedy	14	4	0	1
+it	control	f111r.13	5	4	lr al chr or	15	4	0	0
+it	control	f111r.29	6	4	okeeo chr al ar	2	2	0	0
+it	control	f111r.29	7	4	chr al ar qokeedy	14	4	0	0
+it	control	f111r.29	7	5	chr al ar qokeedy qokedy	12	4	0	1
+it	control	f111r.30	7	4	lkar aiin chedy qokeey	11	4	0	1
+it	target	f111r.37	3	4	lcheeol keeol lkeeedy qokeey	11	4	0	1
+it	control	f111v.36	2	4	okaiin chey qokar ar	13	4	1	1
+it	control	f111v.36	3	4	chey qokar ar ar	15	4	0	0
+it	control	f111v.36	2	5	okaiin chey qokar ar ar	13	4	1	1
+it	control	f112r.9	2	4	ol okeey qokeey o	13	4	1	1
+it	control	f112r.9	2	5	ol okeey qokeey o chedy	13	4	1	1
+it	control	f112r.18	6	4	aiin okal chody chedy	17	4	0	0
+it	control	f112r.18	6	5	aiin okal chody chedy cham	17	4	0	0
+it	control	f112r.20	8	4	okeeey dal aiin ody	13	4	0	1
+it	control	f112r.30	5	4	chol ol chedy qokedy	14	4	0	0
+it	control	f112v.8	4	4	otaiin okal okar otal	11	4	1	1
+it	control	f112v.8	5	4	okal okar otal kedy	1	1	0	0
+it	control	f112v.31	2	4	aiin okeear oteody arar	13	4	0	0
+it	control	f113v.2	9	4	oteol ar al araiin	12	4	1	1
+it	control	f113v.2	9	5	oteol ar al araiin okal	12	4	1	1
+it	control	f113v.2	10	5	ar al araiin okal cheyor	4	2	0	0
+it	control	f113v.3	2	4	aiin chotar okeeodar qokain	12	4	0	1
+it	control	f113v.7	9	4	otar ar al oteal	12	4	1	1
+it	control	f113v.10	11	4	kchey dal otor ar	14	4	0	1
+it	control	f113v.11	8	4	otar qotar okar oko	10	4	1	1
+it	control	f113v.11	9	4	qotar okar oko lkedal	11	4	0	0
+it	control	f113v.11	8	5	otar qotar okar oko lkedal	9	4	1	1
+it	control	f113v.19	3	4	qokar okaiin qokaiin okar	1	1	0	0
+it	control	f113v.22	4	4	raiin olal okaiin cheody	14	4	0	1
+it	control	f113v.22	5	4	olal okaiin cheody okaiin	1	1	0	0
+it	control	f113v.23	7	4	okar al cheody qokar	12	4	1	1
+it	control	f113v.23	8	4	al cheody qokar otal	4	2	0	0
+it	control	f114r.26	3	4	qokaiin chodaiin okar olkaiin	15	4	0	0
+it	control	f114v.16	9	4	qokaiin choky chol dam	10	4	0	1
+it	control	f115r.4	2	4	qokeedy olkeechdy chor chey	12	4	1	1
+it	control	f115r.22	3	4	tchdy dar chedy okchdar	14	4	1	1
+it	control	f115r.24	2	4	qokeol or ar aiin	2	2	1	1
+it	control	f115r.24	2	5	qokeol or ar aiin cheey	2	2	1	1
+it	control	f115r.44	7	4	otar ar otar ytar	11	4	0	1
+it	control	f115v.4	3	4	otechdy qotar ar al	15	4	1	1
+it	control	f115v.5	2	4	cheky qoteey otar chl	12	4	1	1
+it	control	f116r.20	6	4	y chedy otar okal	15	4	1	1
+it	control	f116r.46	2	4	al shey qokar okaral	13	4	1	1
+it	control	f116r.46	3	4	shey qokar okaral okey	13	4	0	0
+it	control	f116r.46	2	5	al shey qokar okaral okey	13	4	1	1
+it	control	f116r.49	5	4	chey qol or cheey	14	4	1	1

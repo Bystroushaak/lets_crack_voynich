@@ -1,0 +1,18 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+zl actual, median, match or exceed including fitted placement, ties
+eligible 328 364.0 3109 26
+recorded 19 15.0 993 257
+shifted 12 15.0 3128 300
+late_recorded 7 4.0 294 188
+late_shifted 3 3.0 2845 903
+unique_triples 812 779.0 246 21
+net 4 0.0 473 216
+it actual, median, match or exceed including fitted placement, ties
+eligible 317 346.0 3037 25
+recorded 22 14.0 217 83
+shifted 15 14.0 1726 298
+late_recorded 7 3.0 141 96
+late_shifted 5 3.0 917 527
+unique_triples 747 713.0 103 18
+net 2 0.0 1151 452

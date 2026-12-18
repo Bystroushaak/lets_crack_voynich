@@ -1,0 +1,28 @@
+src	loc	mode	text	route
+zl	f28v.6	hold	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+zl	f28v.6	home	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+zl	f28v.6	second	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+zl	f40v.8	hold	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 1 [10,6,16] 5
+zl	f40v.8	hold	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 2 [6,11,14] 7
+zl	f40v.8	home	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 1 [10,6,16] 5
+zl	f40v.8	home	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 2 [6,11,14] 7
+zl	f40v.8	second	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 1 [10,6,16] 5
+zl	f40v.8	second	chodaiin chkalykedy okal	4 [12,8,12,9,8] 13 / 1 [13,6,16,16,16,1,10,16] 16 / 2 [6,11,14] 7
+zl	f42v.15	hold	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+zl	f42v.15	home	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+zl	f42v.15	second	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+zl	f46v.13	hold	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+zl	f46v.13	home	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+zl	f46v.13	second	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+it	f28v.6	hold	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+it	f28v.6	home	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+it	f28v.6	second	daiin chkaiin	3 [10,12,9,8] 15 / 4 [12,9,12,9,8] 11
+it	f40r.5	hold	lokar qokar okar okol ol chedy qokchd ar ar or dam	4 [14,5,14] 0 / 2 [1,16,11,12] 11 / 3 [5,14] 3 / 2 [6,10,14] 11 / 1 [10,14] 15 / 1 [13,1,10,16] 1 / 2 [1,16,12,10] 10 / 3 [3] 10 / 3 [3] 10 / 1 [10,10] 10 / 4 [7,2] 5
+it	f40r.5	second	lokar qokar okar okol ol chedy qokchd ar ar or dam	4 [14,5,14] 0 / 2 [1,16,11,12] 11 / 3 [5,14] 3 / 2 [6,10,14] 11 / 1 [10,14] 15 / 1 [13,1,10,16] 1 / 2 [1,16,12,10] 10 / 3 [3] 10 / 3 [3] 10 / 1 [10,10] 10 / 4 [7,2] 5
+it	f42v.15	hold	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+it	f42v.15	home	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+it	f42v.15	second	chokey chol okey	2 [15,10,6,4,16] 1 / 2 [15,10,14] 0 / 1 [10,6,4,16] 6
+it	f46v.13	hold	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+it	f46v.13	home	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+it	f46v.13	second	ykar chedy	2 [16,16,11,12] 13 / 1 [13,1,10,16] 16
+it	f68r1.4	home	dchor okaiin	3 [10,15,10,10] 0 / 3 [5,12,9,8] 3

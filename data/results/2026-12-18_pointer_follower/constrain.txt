@@ -1,0 +1,14 @@
+match ['0:P2']
+lokar qokar okar okol ol chedy qokchd ar ar or dam
+0:+3 start 0 (0, 0, False) all starts Counter({(1, 1, True): 10, (0, 0, False): 4, (1, 0, True): 1, (1, 1, False): 1, (2, 2, True): 1})
+0:P2 start 0 (1, 0, True) all starts Counter({(1, 1, True): 12, (1, 0, True): 2, (0, 0, False): 1, (0, 1, False): 1, (2, 2, True): 1})
+ol chey dal
+0:+3 start 0 (1, 0, True) all starts Counter({(1, 1, True): 14, (1, 0, True): 1, (1, 1, False): 1, (0, 1, False): 1})
+0:P2 start 0 (1, 0, True) all starts Counter({(1, 1, True): 15, (1, 0, True): 1, (0, 1, False): 1})
+f80v.22 from line start through dal 0
+zl 129 {'both': 110, 'multiple': 2, 'neither': 5, 'alternate_multiple': 1, 'solved': 8, 'reversed': 3}
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl 0:P2 matched unique expectation 460.3
+it 121 {'both': 109, 'multiple': 3, 'changed': 1, 'neither': 1, 'solved': 7}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it 0:P2 matched unique expectation 421.373

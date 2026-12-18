@@ -1,0 +1,5 @@
+rule	0_neither	tail	1_neither	0_split	1_split	0_joined	0_both	1_both	1_joined
+0	454	558	493	88	21	113	75	19	25
+3	473	558	498	69	17	79	109	26	17
+5	446	558	489	96	23	122	66	11	35
+three	456	558	494	86	21	113	75	16	27
