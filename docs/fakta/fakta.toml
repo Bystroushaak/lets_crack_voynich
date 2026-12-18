@@ -6821,3 +6821,11 @@ sekce = "I"
 fakt = "[A half-turn from P4 input 8 to P2 input 15 admits the eight-word suffix of f107r.19 with continuous motion after ylar, six active gaps and initial disc position 7](../data/results/2026-12-18_pointer_distance/README.md)."
 cisla = "Only 1/2176 phase and gap combinations works in the three-contact version. 508/40320 orders work with CAAAAAA, 6335 with free gaps. Three fitted contacts add 451 readable ZL spans and lose 33 outside four fitting folios."
 kontrola = "Selected example. ZL comma vs IT dot after ylar. No earlier phase supplied by the manuscript. Net firm pair gain 144 vs 143.18 after matching initials on the same side. At least 8714/9999 shuffled orders match or beat either selected distance on even ZL."
+
+[[fakt]]
+kod = "I603"
+stav = "⚠"
+sekce = "I"
+fakt = "[I599 uninterrupted reading with active gaps finishes 124 of 930 ZL runs against 121.40 after permuting words with the first fixed](../data/results/2026-12-18_pointer_runs/README.md)."
+cisla = "589 words reached beyond the second vs 557.25 expected, tail 0.0943. Hold the first two fixed and expectation rises to 586.41. Unknown initial phase gives 328 complete vs 319.05. Firm runs at zero 54 of 377 vs 59.67."
+kontrola = "All orders within each passage. Random-phase messages written by I599 and read from zero give 503 complete vs 179.32 shuffled. Input groups sampled independently. Tests a fitted writer with every gap active."

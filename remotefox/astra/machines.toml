@@ -59,6 +59,7 @@ context = "I540–546 benchshift through benchwide. Endings matter. Crossing hom
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
 [simultaneous]
+runs = "I603 pointer_runs. Set I599 once and keep all gaps active. ZL 124/930 complete vs 121.40 shuffled, 328 vs 319.05 with free initial phase. Points beyond second word 589 vs 586.41 holding first two fixed. Random-phase planted text read from zero 503 vs 179.32. See distribution.tsv and initial.tsv."
 distance = "I599 pointer_distance. Directed 13 and short 7 improve pairs but 87% of shuffled slot orders match or beat. Three fitted contacts add 451 outside ZL spans, lose 33. At f107r.19 CAAAAAA from P2 phase 7 alone writes the last eight words. Only new move is P4/8 to P2/15. See walk.py."
 prior = "I598 pointer_prior. P4 to P4 excess at firm gaps falls from 31.88 to -0.31 after matching the final sign. Of 3282 unique firm pairs 458 fail at every phase including optional continuation. An extra half-turn at zero loses 14 on even ZL. See contacts.tsv and blocked.tsv."
 slots = "I596 pointer_slots. Three inferred inputs predict 626.33/767 withheld ZL types. 611/999 relative rotations match or beat. 7 12 16 requires P4 for dary and P1 for lchal. Whole-word input alone loses at least 15/1130 types. See slots.tsv and hits_zl.tsv."

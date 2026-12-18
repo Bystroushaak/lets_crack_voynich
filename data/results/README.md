@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-990 runs, 46 family envelopes; result written for 680, "not written" for 310.
+991 runs, 46 family envelopes; result written for 681, "not written" for 310.
 
 ## 2026-12-18
 
@@ -18,6 +18,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [pointer_follower](2026-12-18_pointer_follower/README.md) | astra | open | I591 | `data/results/2026-12-18_pointer_follower/gate.py` |
 | [pointer_handoff](2026-12-18_pointer_handoff/README.md) | astra | open | I588 | `data/results/2026-12-18_pointer_handoff/handoff.py` |
 | [pointer_prior](2026-12-18_pointer_prior/README.md) | astra | open | I598 | `data/results/2026-12-18_pointer_prior/prior.py` |
+| [pointer_runs](2026-12-18_pointer_runs/README.md) | astra | open | I603 | `data/results/2026-12-18_pointer_runs/survival.py` |
 | [pointer_slots](2026-12-18_pointer_slots/README.md) | astra | open | I596 | `data/results/2026-12-18_pointer_slots/slots.py` |
 | [pointer_spaces](2026-12-18_pointer_spaces/README.md) | astra | no | I590 | `data/results/2026-12-18_pointer_spaces/line.py` |
 | [pointer_start](2026-12-18_pointer_start/README.md) | astra | open | I593 | `data/results/2026-12-18_pointer_start/baseline.py` |
