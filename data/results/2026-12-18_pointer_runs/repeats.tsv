@@ -1,0 +1,17 @@
+src	mode	kind	observed	expected	mean	ge	le
+zl	all	loop	20	31.7278	31.769	9953	82
+zl	all	without_ykeey	19	31.346	31.3883	9972	55
+zl	all	longer	20	22.9445	22.996	7937	2825
+zl	all	other_stable	146	153.2186	153.2212	7667	2660
+zl	initials	loop	20	27.9944	28.0644	9952	110
+zl	initials	without_ykeey	19	26.9944	27.0644	9952	110
+zl	initials	longer	20	26.6278	26.6905	9870	275
+zl	initials	other_stable	146	134.1968	134.2053	775	9397
+it	all	loop	20	22.0745	22.1396	7331	3550
+it	all	without_ykeey	19	21.7109	21.7709	7799	2997
+it	all	longer	20	19.4607	19.5029	4837	6095
+it	all	other_stable	157	155.8458	155.8018	4699	5685
+it	initials	loop	20	22.169	22.189	8030	3008
+it	initials	without_ykeey	19	21.169	21.189	8030	3008
+it	initials	longer	20	22.0024	22.024	7885	3196
+it	initials	other_stable	157	143.8556	144.0052	542	9587
