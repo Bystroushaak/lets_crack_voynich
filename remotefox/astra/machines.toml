@@ -59,6 +59,7 @@ context = "I540–546 benchshift through benchwide. Endings matter. Crossing hom
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
 [simultaneous]
+prior = "I598 pointer_prior. P4 to P4 excess at firm gaps falls from 31.88 to -0.31 after matching the final sign. Of 3282 unique firm pairs 458 fail at every phase including optional continuation. An extra half-turn at zero loses 14 on even ZL. See contacts.tsv and blocked.tsv."
 slots = "I596 pointer_slots. Three inferred inputs predict 626.33/767 withheld ZL types. 611/999 relative rotations match or beat. 7 12 16 requires P4 for dary and P1 for lchal. Whole-word input alone loses at least 15/1130 types. See slots.tsv and hits_zl.tsv."
 constraints = "I595 pointer_constraints. Five agreed first-gap conflicts on 10 disappear with five continuous moves. Exclude daiin and dy families. All 13 ZL paths for prefix 10 12 9 require P3. Complete 10 16 has only ambiguous ral. See witnesses.tsv and families.tsv."
 bench_entry = "I594 pointer_bench_entry. Keep I592 marks. Flip initial 10 to P3 for prefix 10 12 9 or complete 10 16. Preserves I592 counts and unique traces on tested spans, adds 709 ZL and 749 IT. All 288 readable left neighbours of daiin and 113 of dy in outside ZL now work. Only 13/3587 complete lines. Use opposite.py --narrow."

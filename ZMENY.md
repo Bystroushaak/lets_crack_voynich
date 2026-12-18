@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 22:58 · **What carries across a space?** The apparent return to pointer 4 depends on the preceding ending. Even unrestricted phase choice leaves 458 of 3,282 firm pairs unreachable. [I598](data/results/2026-12-18_pointer_prior/README.md)
+
 - 22:47 · **Predicting the first pointer across all 17 inputs.** Three inputs give 81.7% on withheld ZL spellings. 611 of 999 rotated tables do at least as well. The same full input can give dary or lchal. [I596](data/results/2026-12-18_pointer_slots/README.md)
 
 - 22:19 · **Which pointer choices do other words force?** Five agreed first-gap conflicts have a continuous alternative. Removing both target families leaves five forms supporting the daiin prefix. [I595](data/results/2026-12-18_pointer_constraints/README.md)
