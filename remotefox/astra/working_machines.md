@@ -704,3 +704,37 @@ one word earlier on `shedy` and the table cannot even write that
 word. On other folios seven delayed decisions favour the ZL break
 and three favour a shift. Two of the seven test the same break in
 opposite directions. [I592 gives the search and controls](../../data/results/2026-12-18_pointer_delay/README.md).
+
+### When the same input needs two pointers
+
+On [f107r.19](https://voynich.rfox.eu/site/g/i/data/scans/f107r.jpg.html#f107r.19.7)
+the three marks can read the last five words from `dy`. Add the
+preceding `cholal` and every starting position fails. Here is why.
+
+The only way to write `dy` is slot 10 on pointer 3 for `d`, then
+slot 16 on pointer 2 for `y`. At a space the rule for 10 sends us
+to pointer 1, which writes `o`. Starting a test at `dy` bypasses
+that rule because the first pointer is free.
+
+Try one exception. Look at the pointer selected by the three marks.
+**If it is 3 and the second disc shows zero, let incoming slot 10
+stay on 3.** Otherwise use the existing rules. For this demonstration
+start on pointer 2 with the second disc at 16.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| cholal | 15 10 14 16 | ch · o · l · al | 0 |
+| dy | 10 16 | d · y | 6 |
+| cheeody | 15 2 1 8 16 | ch · e · e · od · y | 7 |
+| okeeey | 6 2 1 4 16 | ok · e · e · e · y | 0 |
+| cheodaiin | 13 1 8 12 9 8 | ch · e · od · ai · i · n | 12 |
+| aldy | 11 14 10 16 | a · l · d · y | 0 |
+
+Compare `ar or` on f40r.5. After `ar` the pointer is also 3,
+but the second disc shows 10. Slot 10 must go to pointer 1 for
+the `o` of `or`. This is a concrete use for the extra position.
+
+The exception was fitted to the example. Only a start at 16 lets
+these six words through. Even allowing every initial position
+cannot add the preceding `aiin`. [I593 tests the cost of the
+priority rule and the evidence for resets](../../data/results/2026-12-18_pointer_start/README.md).

@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 21:32 · **Forcing input 10 to pointer 1 blocks every internal daiin in the I592 sample.** Letting it stay on 3 at zero connects six words on f107r.19, but only 6 of 590 ZL daiin pairs. [I593](data/results/2026-12-18_pointer_start/README.md) · [Walkthrough](remotefox/astra/working_machines.md#when-the-same-input-needs-two-pointers)
+
 - 20:58 · **On f77r.25 a later word distinguishes two spacings after two identical words.** Three marks on the second disc fit four examples. Elsewhere seven delayed decisions favour the ZL spacing and three favour a shift. [I592](data/results/2026-12-18_pointer_delay/README.md) · [Walkthrough](remotefox/astra/working_machines.md#three-marks-on-the-second-disc)
 
 - 20:40 · **A second disc distinguishes two spacings on f40r.5 only at the disputed last sign.** Returning to pointer 2 at zero works on both examples and 8 of 129 other ZL pairs. [I591](data/results/2026-12-18_pointer_follower/README.md) · [Walkthrough](remotefox/astra/working_machines.md#let-a-second-disc-choose-the-next-pointer)
