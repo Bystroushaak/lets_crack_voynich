@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 18 Dec 2026
+
+- 16:17 · **Article: the rare EVA signs of ZL are common signs on the scan.** `j` is `d` or `m`, a bare `c` before a gallows and a lone `h` after one are `e`, final `g` is `m`, `b` is `n` with `a` or `i` before it, `u` is a run of `i` and `n` run together; every word with `j`, `b` or `u` is shown cut from the scan. RemoteFox's readings of single words now live in `data/remotefox_word_readings.tsv` (23 words), and `box.sources` takes them into REVA, its default reading, with alternatives. [remotefox_eva_errors.md](remotefox/remotefox_eva_errors.md)
+
 ## 17 Dec 2026
 
 - 22:30 · **One change of input gives qokain or qokaiin with the same final two turns.** A fitted table looks ahead at q. Removing both words from training moves the preferred exception. [I586](data/results/2026-12-17_pointer_cost/README.md) · [Walkthrough](remotefox/astra/working_machines.md#12-look-one-input-ahead-at-q)

@@ -43,7 +43,8 @@ from box.sources.setting import using
 from box.sources.setting import Sources
 from box.sources.setting import TRANSCRIPTIONS
 from box.sources.manuscript import locus_notes
+from box.sources.manuscript import word_readings
 from box.sources.alphabet import BENCH_BEFORE_7NOV
 from box.sources.alphabet import BENCH_BEFORE_9NOV
 
-__all__ = ["BENCH_BEFORE_7NOV", "BENCH_BEFORE_9NOV", "CANON", "RS_HOOK", "SEPARATORS", "Alphabet", "Page", "Reading", "Source", "Sources", "TRANSCRIPTIONS", "Text", "Word", "alphabet", "banner", "corpora", "diff", "divisions", "f66r", "fingerprint", "joined", "lines", "locus_notes", "page", "pages", "read_pages", "using", "wheel", "words"]
+__all__ = ["BENCH_BEFORE_7NOV", "BENCH_BEFORE_9NOV", "CANON", "RS_HOOK", "SEPARATORS", "Alphabet", "Page", "Reading", "Source", "Sources", "TRANSCRIPTIONS", "Text", "Word", "alphabet", "banner", "corpora", "diff", "divisions", "f66r", "fingerprint", "joined", "lines", "locus_notes", "page", "pages", "read_pages", "using", "wheel", "word_readings", "words"]

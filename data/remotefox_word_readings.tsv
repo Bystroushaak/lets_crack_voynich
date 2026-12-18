@@ -1,0 +1,29 @@
+# RemoteFox's readings of single words of the paragraph text from the scan, where they differ from what REVA's rules give (j -> d, a bare c -> e, a lone h -> e, final g -> m, b -> n, u -> an), as he said them in chat.
+# Columns: locus; ZL reading; his reading ({a|b} = he reads either, as in remotefox/cteni); certainty (certain / nearly certain / uncertain); his words, date.
+locus	zl	remotefox	certainty	note
+f6r.11	olchaj	olcham	certain	"to f6r.11 je olcham, i kdyz to vypada trochu jako d, tak je to m" (18 Dec 2026)
+f4v.8	oleeeb	olain	nearly certain	"f4v.8 mame blbe, ale nevim uplne jak to ma byt dobre, nema tam byt oleeein, ale olain" (18 Dec 2026)
+f5r.3	oteeeb	otain	certain	"f5r.3 nema byt oteeein, ale otain, me mozna nejaka ai spatne pochopila tenkrat" (18 Dec 2026)
+f7v.4	choteeeb	choteiin	certain	"f7v.4 choteiin" (18 Dec 2026)
+f7v.7	okshodeeeb	okshodain	certain	"f7v.7 okshodain" (18 Dec 2026)
+f14r.12	oeeeb	oiiin	certain	"f17r.12 oiiin" (he wrote f17r.12; the panel tile is f14r.12) (18 Dec 2026)
+f20r.5	cheeeb	cheiin	certain	"f20r.5 cheiin" (18 Dec 2026)
+f23v.11	cheeb	chiin	certain	"f23v.11 chiin" (18 Dec 2026)
+f29v.9	ykeeb	ykan	certain	"f29v.9 ykan" (18 Dec 2026)
+f35v.18	qokeeeb	qokain	certain	"f35v.18 qokain" (18 Dec 2026)
+f42v.10	tcheeb	tch{a|ei}n	uncertain	"f42v.10 tchaind" (18 Dec 2026), then "f42v.10 t(ch){a/ei)}n" (18 Dec 2026); he reads it together with the following d (ZL tcheeb,d) as one word
+f83r.10	cheeb	ch{e|i}in	uncertain	"f83r.10 chein" (18 Dec 2026), then "f833.10 to samy (ch){e,i}in" (18 Dec 2026)
+f86v6.6	sheeeb	sh{e|i}iin	uncertain	"f86v6.6 ar,sheiin" (18 Dec 2026), then "f86v6.6 to samy ar,(sh){e,i}iin" (18 Dec 2026)
+f88r.11	cheeb	ch{e|i}in	uncertain	"f88r.11 chein" (18 Dec 2026), then "f88r.11 mozna dame spis (ch){e,i}in" (18 Dec 2026)
+f30r.11	soeeb	soiin	certain	"f30r.11 je tam blbe, soiin" (18 Dec 2026)
+f22r.6	ctheeb	cthiin	certain	"f22r.6 cthiin" (18 Dec 2026)
+f100r.15	dareu	dariin	certain	"f100r.15 dariin" (18 Dec 2026)
+f100v.19	du	d{in|an|n}?	uncertain	"f100v d{in,an,n,?}" (18 Dec 2026); the ? is a fourth, unknown reading
+f105v.11	chckhodu	chckhod{a|ai}?	uncertain	"f105v.11 (ch)(ckh)od{a,ai,?}" (18 Dec 2026); the ? is a third, unknown reading
+f108v.16	teedu	teed{i|e}n	uncertain	"f108v.16 teed{i,e}n" (18 Dec 2026)
+f52r.7	daig	dai{m|d}	uncertain	"f52r.7 je dai{m,d}" (18 Dec 2026); ZL itself has dai[g:m:d]
+f11v.4	tu	t{en|in|a}?	uncertain	"f11v.4 t{en,in,a,?}" (18 Dec 2026); the ? is a fourth, unknown reading
+f35v.6	chkcheeu	chkch{i|e}iin	uncertain	"f35v.6 (ch)k(ch){i,e}iin" (18 Dec 2026)
+f89v1.9	du	d{e|i}n	uncertain	"f89v.1 d{e,i}n" (18 Dec 2026; the du of f89v1.9)
+f111r.4	chctchy	chcthey	certain	"f111r.4 je blbe, tam ma byt (ch)(cth)ey" (18 Dec 2026); ZL writes ch{ct}chy
+f93v.4	cty	cthy	certain	"f93v.4 je taky blbe, tj cthy slity ze je cara i nad y" (18 Dec 2026); ZL writes {cty}

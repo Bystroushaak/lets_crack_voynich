@@ -38,6 +38,7 @@ Wraps     corpus (the table, the paragraphs, the layers), page_readings (his rea
 from __future__ import annotations
 
 import re
+import csv
 import corpus
 import functools
 import itertools
@@ -46,6 +47,7 @@ import page_readings
 from typing import Literal
 from q_marker import LOCUS
 from dataclasses import field
+from dataclasses import replace
 from dataclasses import dataclass
 from collections.abc import Iterator
 from collections.abc import Sequence
@@ -114,6 +116,9 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
             raise ValueError(f"layers {sorted(learned)} are learned on the text and would drop his alternatives on {', '.join(sorted(his))}: take reading='zl' or only {sorted(DROPPING)}")
 
         sources = {page: page_source(page, page in his, reading, unsure) for page in present}
+        single = word_readings() if reading == "remotefox" else {}
+        for page in {locus.split(".")[0] for locus, _ in single} & present - set(his):
+            sources[page] = replace(sources[page], note="; ".join(x for x in (sources[page].note, f"single words read by RemoteFox from {paths.relative(paths.WORD_READINGS)} (sha256 {file_source(paths.WORD_READINGS, 'remotefox').sha256[:12]})") if x))
         for paragraph in found:
             lines = []
             for tokens in paragraph:
@@ -121,7 +126,7 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
                 if first.page in his:
                     words = his_words(his[first.page][f"{first.page}.{first.locus}"], first, sources[first.page], alphabet, layers)
                 else:
-                    words = zl_words(tokens, sources[first.page], alphabet, layers)
+                    words = zl_words(tokens, sources[first.page], alphabet, layers, single)
                 if words:
                     lines.append(words)
             if not lines:
@@ -221,6 +226,16 @@ def locus_types(it: bool = False) -> dict[str, str]:
     return out
 
 
+@functools.cache
+def word_readings() -> dict[tuple[str, str], str]:
+    """
+    RemoteFox's readings of single words of the paragraph text from the scan (paths.WORD_READINGS), by locus and ZL
+    word: where REVA reads his word instead of ZL's on a page he has not read whole (f6r.11 `olchaj` is `olcham`).
+    """
+    lines = (line for line in paths.WORD_READINGS.read_text(encoding="utf-8").splitlines() if not line.startswith("#"))
+    return {(row["locus"], row["zl"]): row["remotefox"] for row in csv.DictReader(lines, delimiter="\t")}
+
+
 def read_pages() -> tuple[str, ...]:
     """The pages RemoteFox has read himself (page_readings.READ_BY_REMOTEFOX)."""
     return tuple(page_readings.READ_BY_REMOTEFOX)
@@ -279,7 +294,9 @@ def page_source(page: str, by_him: bool, reading: str, unsure: str = "defined") 
     return file_source(paths.TOKENS, "zl", ZL_NOTE)
 
 
-def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
+def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, layers: tuple[str, ...], single: dict[tuple[str, str], str] | None = None) -> list[Word]:
+    """The words of one ZL line; a word RemoteFox read himself from the scan (`single`, by locus and ZL word) is his."""
+    single = single or {}
     out: list[Word] = []
     locus = f"{tokens[0].page}.{tokens[0].locus}"
     locus_type = locus_types(source.reading == "it").get(locus, "")
@@ -288,10 +305,12 @@ def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, lay
         sign, kind = line_sign(token)
         pieces = corpus.words_of(token, layers)
         for k, glyphs in enumerate(pieces):
-            written = "".join(glyphs)
+            his = single.get((locus, "".join(glyphs)))
+            variants = page_readings.parse_word(his).variants if his else ("".join(glyphs),)
+            written = variants[0]
             marked = k == 0 and sign
             before = ZL_SEPARATORS[token.before] if k == 0 and gave else BY_LAYER
-            out.append(Word(written, (written,), token.page, locus, token.kind, token.hand, token.language, len(out), False, source, alphabet, token.part, sign if marked else "", kind if marked else "", locus_type, before))
+            out.append(Word(written, variants, token.page, locus, token.kind, token.hand, token.language, len(out), False, source, alphabet, token.part, sign if marked else "", kind if marked else "", locus_type, before))
         gave = bool(pieces)
     return out
 
