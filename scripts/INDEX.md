@@ -15,6 +15,7 @@ Imports are absolute from the root of `scripts/` (`from pool.lamac_api import Ap
 | [bruteforcers/](bruteforcers/README.md) | pool crackers (`geo_readback`, `label_readback`) |
 | [pool/](pool/README.md) | pool operation: queue client, deployment, bootstrap, dashboard |
 | [figures/](figures/README.md) | figures and their helpers |
+| [figures/astra_two_discs_anim.py](figures/astra_two_discs_anim.py) | Replays the first two-disc stroke in [Working machines](../remotefox/astra/working_machines.md) from the I555 trace. |
 | [tools/](tools/README.md) | web (`tools/site`), refactoring (`tools/refaktor`), editor of his reading (`tools/cteni_editor.py`), maintenance |
 | [archive/](archive/README.md) | frozen evidence, not run |
 | toplevel | runner `lamac_queue.py`, web entry `build_site.py`, thin entries `lamac_api.py`, `lamac_dashboard.py`, `lamac_pull.py`, the VM (`wheel_vm*`, locked into VM2) and modules destined for `box/` that await a move (`lines`, `corpus`, `canon_alphabet` …) |

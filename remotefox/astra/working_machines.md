@@ -25,6 +25,10 @@ inner disc carries rings 2, 3 and 4. For this demonstration, write
 
 ![Start at outer 1 and inner 32. Turn both to inner 9 for i. Outer 46 gives karody and inner 9 gives shes. Return the inner disc to 32 and leave the outer disc at 46.](../../images/stroje/astra_two_discs.svg)
 
+Watch the dots on the return stroke. Only the dark one comes back to the pointer.
+
+![The two discs turn 23 places clockwise for i. The pointer reads karody from ring 1 and shes from ring 3. As karodyshes stays on the page, the inner disc returns to 32 and the outer stays at 46.](../../images/stroje/astra_two_discs_anim.svg)
+
 For each letter, try its four copies in quarter order. Use the first
 where the pointer touches a whole alphabetic inscription on each disc.
 Copy ring 1, then ring 4 if available, otherwise ring 3. Put a space
