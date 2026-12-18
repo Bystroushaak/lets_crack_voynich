@@ -1,0 +1,3 @@
+src	lines	words	isolated	pairs_at_risk	pairs_both_readable	upstream_pairs	old_fullword_reset	full_strict	full_strict_unique	full_cross	full_cross_unique	multi_lines	multi_full_strict	multi_full_cross	max_strict	max_cross	max_complete_strict	max_complete_cross	full_path_mass_strict	full_path_mass_cross
+zl	1915	16145	8326	7436	4138	1583	28	4	3	4	3	1900	1	1	6	6	5	5	6	6
+it	1993	16576	8310	7395	4009	1480	27	5	4	6	5	1976	2	3	6	6	5	5	7	8

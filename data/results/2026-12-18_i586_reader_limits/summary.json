@@ -1,0 +1,168 @@
+{
+  "lines": 1915,
+  "signs": 73722,
+  "pages": 102,
+  "words": 16145,
+  "real": {
+    "relax": 7489,
+    "short": 10106
+  },
+  "fixed": {
+    "draws": 19,
+    "relax": [
+      9060,
+      9130,
+      9219
+    ],
+    "relax_at_or_below_real": 0,
+    "relax_median_minus_real": 1641,
+    "short": [
+      11789,
+      11856,
+      11971
+    ],
+    "short_at_or_below_real": 0,
+    "short_median_minus_real": 1750,
+    "changed": [
+      1838,
+      1849,
+      1859
+    ],
+    "changed_text": [
+      1838,
+      1849,
+      1859
+    ],
+    "changed_offsets": [
+      0,
+      0,
+      0
+    ],
+    "hamming_signs": [
+      56820,
+      57100,
+      57402
+    ],
+    "changed_reset_sites": [
+      0,
+      0,
+      0
+    ],
+    "changed_relax": [
+      1361,
+      1384,
+      1411
+    ],
+    "changed_short": [
+      1373,
+      1420,
+      1463
+    ]
+  },
+  "space": {
+    "draws": 19,
+    "relax": [
+      7626,
+      7714,
+      7773
+    ],
+    "relax_at_or_below_real": 0,
+    "relax_median_minus_real": 225,
+    "short": [
+      10243,
+      10297,
+      10387
+    ],
+    "short_at_or_below_real": 0,
+    "short_median_minus_real": 191,
+    "changed": [
+      1860,
+      1866,
+      1873
+    ],
+    "changed_text": [
+      1859,
+      1866,
+      1873
+    ],
+    "changed_offsets": [
+      1846,
+      1855,
+      1860
+    ],
+    "hamming_signs": [
+      57512,
+      57797,
+      58140
+    ],
+    "changed_reset_sites": [
+      21326,
+      21480,
+      21642
+    ],
+    "changed_relax": [
+      1134,
+      1195,
+      1229
+    ],
+    "changed_short": [
+      1236,
+      1296,
+      1327
+    ]
+  },
+  "annotated-trigrams": {
+    "draws": 39,
+    "relax": [
+      7450,
+      7495,
+      7525
+    ],
+    "relax_at_or_below_real": 15,
+    "relax_median_minus_real": 6,
+    "short": [
+      10073,
+      10113,
+      10152
+    ],
+    "short_at_or_below_real": 13,
+    "short_median_minus_real": 7,
+    "changed": [
+      1353,
+      1369,
+      1387
+    ],
+    "changed_text": [
+      1353,
+      1369,
+      1387
+    ],
+    "changed_offsets": [
+      1323,
+      1336,
+      1350
+    ],
+    "hamming_signs": [
+      34607,
+      35151,
+      35759
+    ],
+    "changed_reset_sites": [
+      12388,
+      12660,
+      12872
+    ],
+    "changed_relax": [
+      361,
+      387,
+      402
+    ],
+    "changed_short": [
+      428,
+      453,
+      492
+    ]
+  },
+  "wall_s": 22.113,
+  "cpu_s": 22.018
+}
