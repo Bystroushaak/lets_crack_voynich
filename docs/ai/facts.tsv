@@ -857,3 +857,4 @@ I595	⚠	I	Five first-word traces require opposite choices for input 10 at agree
 I596	⚠	I	Under the fitted four-pointer table, 7 12 16 requires P4 for dary and P1 for lchal. The alignment shows no clear advantage in predicting the first pointer from other spellings	2026-12-18_pointer_slots
 I598	⚠	I	Among firm agreed word pairs, the P4 to P4 excess at a fixed incoming first input falls from +31.88 to -0.31 after matching the preceding ending	2026-12-18_pointer_prior
 I599	⚠	I	A half-turn from P4 input 8 to P2 input 15 admits the eight-word suffix of f107r.19 with continuous motion after ylar, six active gaps and initial disc position 7	2026-12-18_pointer_distance
+I603	⚠	I	I599 uninterrupted reading with active gaps finishes 124 of 930 ZL runs against 121.40 after permuting words with the first fixed	2026-12-18_pointer_runs
