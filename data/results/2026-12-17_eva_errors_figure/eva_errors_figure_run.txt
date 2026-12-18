@@ -14,20 +14,22 @@ Hesitations ZL marks itself ([a:b] or [b:a] anywhere in the transliteration):
   r / s: 118
   ch / ee: 28
 
-j -> d: 5 pairs
-  f6r.11     olchaj         (estimated) f6r.9      skaiiodar
+j -> d: 9 pairs
+  f6r.11     olchaj         (estimated) f106v.31   olcham
   f6v.4      jajy           (estimated) f21r.6     dady (estimated)
   f24r.17    cthoj          (estimated) f24r.14    qod
   f105r.32   ajam                       f105r.32   dair (estimated)
   f106r.4    arojy                      f105r.1    arody
+  f105r.31   aiijy                      f105v.31   aiidy
+  f88r.10    cheojam                    f93r.15    cheodam
+  f96v.1     osoj                       f96v.1     odar (estimated)
+  f75r.26    dar,ajy                    (alone)
 
-c -> e: 8 pairs
+c -> e: 6 pairs
   f28r.2     cty                        f42r.8     ety (estimated)
-  f93v.4     cty            (estimated) f95v1.3    ety
   f104v.7    qocky          (estimated) f104v.8    qoeky
   f99r.41    ckey           (estimated) f102r1.5   ekey
   f114v.12   chcty                      f115r.32   chety
-  f111r.4    chctchy                    f88r.30    chetchy
   f68v2.2    shckeey                    f68v2.3    shekeey
   f115v.34   sheckeey                   f111v.2    sheekeey
 
@@ -49,12 +51,38 @@ g -> m: 10 pairs
   f40v.2     arag                       f58r.40    aram
   f49v.24    chokag                     f52r.6     chokam
   f52r.7     daig                       f51r.9     daim
-  f70r2.3    oteog                      f58r.4     oteom
+  f111v.43   chotag                     f115v.7    chotam (estimated)
   f82r.30    rag                        f80r.48    ram
   f106v.29   cheog                      f111r.46   cheom
   f93v.5     dchog                      f53v.2     dchom
   f93v.2     cthog                      f45r.3     cthom
   f87v.7     qokeog         (estimated) f88v.7     qokeom
+
+every word with b: 15 (6 cut by hand)
+  f4v.8      oleeeb (estimated)
+  f5r.3      oteeeb
+  f7v.4      choteeeb
+  f7v.7      okshodeeeb
+  f14r.12    oeeeb
+  f20r.5     cheeeb
+  f22r.6     ctheeb
+  f23v.11    cheeb
+  f29v.9     ykeeb
+  f30r.11    soeeb
+  f35v.18    qokeeeb
+  f42v.10    tcheeb,d
+  f83r.10    cheeb
+  f86v6.6    ar,sheeeb
+  f88r.11    cheeb
+
+every word with u: 7 (4 cut by hand)
+  f11v.4     tu
+  f35v.6     chkcheeu
+  f89v1.9    du
+  f100r.15   dareu
+  f100v.19   du (estimated)
+  f105v.11   chckhodu
+  f108v.16   teedu
   his: f49v.6 cthey -> cthy: not cut
   his: f49v.20 qoksho -> q{sa|so|a}kshodaiin: not cut
   his: f49v.42 d{ais|air}in -> dairin: not cut

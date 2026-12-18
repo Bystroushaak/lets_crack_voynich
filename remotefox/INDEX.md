@@ -12,7 +12,7 @@ Agents: only a session led by RemoteFox writes to these files, and only on his i
 | [`remotefox_teorie.md`](remotefox/remotefox_teorie.md) | the theory in short: what he thinks, what supports it and what does not |
 | [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | working picture of the machine and a glossary |
 | [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **the canon of the alphabet**, sign by sign |
-| [`remotefox_eva_errors.md`](remotefox/remotefox_eva_errors.md) | signs that are not there: the rare EVA signs of ZL (`j`, `I`, bare `c`, lone `h`, `g`, `b`, `u`) and the `r`/`s` hook against the scan, word by word with cut-outs (17 Dec 2026, draft) |
+| [`remotefox_eva_errors.md`](remotefox/remotefox_eva_errors.md) | signs that are not there: the rare EVA signs of ZL (`j`, `I`, bare `c`, lone `h`, `g`, `b`, `u`) and the `r`/`s` hook against the scan, word by word with cut-outs; what REVA, the reading of this repository, is and how to load it (18 Dec 2026) |
 | [`remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | description of the machine: the wheel f57v and folio f66r, with pictures (living document) |
 | [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | write-ups of experiments on the wheel, the columns of marks and the theory of the wheel (until 25 Oct) |
 | [`remotefox_analyza_kola_pokusy_v2.md`](remotefox/remotefox_analyza_kola_pokusy_v2.md) | experiments with the wheel and f66r from 26 Oct 2026 |

@@ -89,7 +89,11 @@ NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny", "remotefox"}
 FOLDER_LEADS = {"remotefox/INDEX.md"}
 # A document shown in the menu of another folder, right after a document there, and no longer in its own. The file
 # stays where it is (relative links lead from there).
-MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md"), "docs/smer.md": (".", "TODO.md")}
+MENU_PLACEMENTS = {
+    "docs/FAKTA.md": (".", "VLASTNOSTI.md"),
+    "docs/smer.md": (".", "TODO.md"),
+    "remotefox/remotefox_eva_errors.md": (".", "voynich_skill_external.md"),
+}
 PINNED_DOCUMENTS = [
     "UVOD.md",
     "RUKOPIS.md",

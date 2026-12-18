@@ -51,12 +51,16 @@ from dataclasses import dataclass
 from figures import alphabet_sheet as sheet
 
 PICTURES = Path("../images/teorie")
-MARGIN = 0.35
+MARGIN = 0.55
 UNSURE_MARGIN = 1.2
 HEIGHT = 120
 PAD = 14
 GAP = 40
-LABEL = 64
+LABEL_TOP = 6
+LABEL_LINE = 28
+ZL_COLOUR = "#1f4e9a"
+RF_COLOUR = "#b00020"
+LOCUS_COLOUR = "#555555"
 WIDEST = 2300
 HIS_PAGES = ("f49v", "f58r", "f66r", "f85r1")
 RARE = {
@@ -65,6 +69,7 @@ RARE = {
     "h": (re.compile(r"(?<=[ktpfc]h)h"), "e"),
     "g": (re.compile(r"g$"), "m"),
 }
+ALL = {"b": re.compile(r"b"), "u": re.compile(r"u")}
 NEIGHBOURS = {
     "j": re.compile(r"[ao]d[ay]"),
     "c": re.compile(r"(?<![ch])e[kt](?!h)"),
@@ -73,21 +78,40 @@ NEIGHBOURS = {
 }
 HESITATIONS = (("j", "d"), ("c", "e"), ("h", "e"), ("g", "m"), ("r", "s"), ("ch", "ee"))
 TRIED = 6
+ALONE = "-"
+MANUAL = {
+    ("f105r.31", "aiijy"): ("aiijy", "f105r.jpg", (945, 2572, 1105, 2628)),
+    ("f88r.10", "cheojam"): ("cheojam", "f88r.jpg", (2105, 1135, 2335, 1205)),
+    ("f96v.1", "osoj"): ("osoj", "f96v.jpg", (1160, 178, 1268, 234)),
+    ("f75r.26", "ajy"): ("dar,ajy", "f75r.jpg", (1900, 1835, 2125, 1910)),
+    ("f83r.10", "cheeb"): ("cheeb", "f83r.jpg", (785, 850, 925, 937)),
+    ("f11v.4", "tu"): ("tu", "f11v.jpg", (1240, 1178, 1312, 1228)),
+    ("f35v.6", "chkcheeu"): ("chkcheeu", "f35v.jpg", (1252, 945, 1550, 1035)),
+    ("f89v1.9", "du"): ("du", "c_89v_part_and_90r.jpg", (1578, 810, 1628, 852)),
+    ("f108v.16", "teedu"): ("teedu", "f108v.jpg", (2300, 1135, 2455, 1210)),
+    ("f5r.3", "oteeeb"): ("oteeeb", "f5r.jpg", (1100, 706, 1310, 790)),
+    ("f7v.4", "choteeeb"): ("choteeeb", "f7v.jpg", (298, 340, 458, 405)),
+    ("f35v.18", "qokeeeb"): ("qokeeeb", "f35v.jpg", (1062, 1945, 1365, 2040)),
+    ("f22r.6", "ctheeb"): ("ctheeb", "f22r.jpg", (395, 462, 495, 505)),
+    ("f30r.11", "soeeb"): ("soeeb", "f30r.jpg", (750, 1252, 842, 1296)),
+}
 CHOSEN = {
     "j": (
-        ("f6r.11", "olchaj", "f6r.9", "skaiiodar"),
+        ("f6r.11", "olchaj", "f106v.31", "olcham"),
         ("f6v.4", "jajy", "f21r.6", "dady"),
         ("f24r.17", "cthoj", "f24r.14", "qod"),
         ("f105r.32", "ajam", "f105r.32", "dair"),
         ("f106r.4", "arojy", "f105r.1", "arody"),
+        ("f105r.31", "aiijy", "f105v.31", "aiidy"),
+        ("f88r.10", "cheojam", "f93r.15", "cheodam"),
+        ("f96v.1", "osoj", "f96v.1", "odar"),
+        ("f75r.26", "ajy", ALONE, ""),
     ),
     "c": (
         ("f28r.2", "cty", "f42r.8", "ety"),
-        ("f93v.4", "cty", "f95v1.3", "ety"),
         ("f104v.7", "qocky", "f104v.8", "qoeky"),
         ("f99r.41", "ckey", "f102r1.5", "ekey"),
         ("f114v.12", "chcty", "f115r.32", "chety"),
-        ("f111r.4", "chctchy", "f88r.30", "chetchy"),
         ("f68v2.2", "shckeey", "f68v2.3", "shekeey"),
         ("f115v.34", "sheckeey", "f111v.2", "sheekeey"),
     ),
@@ -109,7 +133,7 @@ CHOSEN = {
         ("f40v.2", "arag", "f58r.40", "aram"),
         ("f49v.24", "chokag", "f52r.6", "chokam"),
         ("f52r.7", "daig", "f51r.9", "daim"),
-        ("f70r2.3", "oteog", "f58r.4", "oteom"),
+        ("f111v.43", "chotag", "f115v.7", "chotam"),
         ("f82r.30", "rag", "f80r.48", "ram"),
         ("f106v.29", "cheog", "f111r.46", "cheom"),
         ("f93v.5", "dchog", "f53v.2", "dchom"),
@@ -118,6 +142,15 @@ CHOSEN = {
     ),
 }
 SKIP = {"f49v.6 cthey", "f49v.20 qoksho", "f58r.24 tazain", "f58r.28 air", "f85r1.12 am"}
+REVA_READ = (
+    (re.compile(r"j"), "d"),
+    (re.compile(r"c(?=[ktpf](?!h))"), "e"),
+    (re.compile(r"(?<=[ktpfc]h)h"), "e"),
+    (re.compile(r"g$"), "m"),
+    (re.compile(r"b"), "n"),
+    (re.compile(r"u"), "an"),
+)
+BENCH = re.compile(r"c[ktpf]h|ch|sh")
 HIS_EXTRA = (("f66r.59", "chckhhy", "chckhey"),)
 
 
@@ -152,7 +185,13 @@ def main() -> None:
     for sign, (pattern, common) in RARE.items():
         pairs = []
         for rare, partner in chosen(sign, pattern, words, at, candidates):
-            left = cut(rare, lines, boxes, scans) if f"{rare.locus} {rare.written}" not in SKIP else None
+            if (rare.locus, rare.written) in MANUAL:
+                left = placed(rare)
+            else:
+                left = cut(rare, lines, boxes, scans) if f"{rare.locus} {rare.written}" not in SKIP else None
+            if partner == ALONE:
+                pairs.append((left, None))
+                continue
             right = None
             for other in [partner] if partner else partners_of(rare, sign, words)[:TRIED] if left else []:
                 right = cut(other, lines, boxes, scans)
@@ -166,8 +205,27 @@ def main() -> None:
             pairs.append((left, right))
         print(f"\n{sign} -> {common}: {len(pairs)} pairs")
         for left, right in pairs:
-            print(f"  {left.locus:<10} {left.word:<14}{'' if left.sure else ' (estimated)':<12} {right.locus:<10} {right.word}{'' if right.sure else ' (estimated)'}")
+            twin = f"{right.locus:<10} {right.word}{'' if right.sure else ' (estimated)'}" if right else "(alone)"
+            print(f"  {left.locus:<10} {left.word:<14}{'' if left.sure else ' (estimated)':<12} {twin}")
         draw_pairs(pairs, PICTURES / f"eva_errors_{sign}.jpg")
+
+    for sign, pattern in ALL.items():
+        found = [word for word in words if pattern.search(word.written) and word.locus_type[0] == "P"]
+        singles = []
+        for word in found:
+            if (word.locus, word.written) in MANUAL:
+                continue
+            single = cut(word, lines, boxes, scans)
+            if single is None:
+                print(f"  {sign}: {word.locus} {word.written}: not cut")
+                continue
+            singles.append((single, None))
+        by_hand = [placed(Placed(locus, word)) for locus, word in MANUAL if pattern.search(word)]
+        singles = sorted(singles + [(single, None) for single in by_hand], key=lambda pair: (folio(pair[0].locus.split(".")[0]), int(pair[0].locus.split(".")[1])))
+        print(f"\nevery word with {sign}: {len(singles)} ({len(by_hand)} cut by hand)")
+        for single, _ in singles:
+            print(f"  {single.locus:<10} {single.word}{'' if single.sure else ' (estimated)'}")
+        draw_pairs(singles, PICTURES / f"eva_errors_{sign}.jpg")
 
     his = []
     for page in HIS_PAGES:
@@ -187,13 +245,27 @@ def main() -> None:
     draw_his(his, PICTURES / "eva_errors_his.jpg")
 
 
+@dataclass
+class Placed:
+    """A word of a line without a usable box: cut by MANUAL."""
+
+    locus: str
+    written: str
+
+
+def placed(word) -> Cut:
+    """The word cut from the scan by its box in MANUAL (read by eye), shown as MANUAL names it."""
+    shown, scan, box = MANUAL[(word.locus, word.written)]
+    return Cut(word.locus, shown, Image.open(Path("scans") / scan).convert("RGB").crop(box))
+
+
 def chosen(sign: str, pattern: re.Pattern, words: list, at: dict, candidates: bool) -> list:
     """
     The pairs to draw: the CHOSEN ones (looked at by eye), or with --candidates every word of paragraph
     text that holds the rare sign, its partner left to partners_of.
     """
     if not candidates:
-        return [(at[(locus, word)], at[(other_locus, other)] if other_locus else None) for locus, word, other_locus, other in CHOSEN[sign]]
+        return [(at.get((locus, word)) or Placed(locus, word), ALONE if other_locus == ALONE else at[(other_locus, other)] if other_locus else None) for locus, word, other_locus, other in CHOSEN[sign]]
     return [(word, None) for word in words if "?" not in word.written and len(word.written) > 1 and pattern.search(word.written) and word.locus_type[0] == "P"]
 
 
@@ -336,23 +408,45 @@ def scaled(picture: Image.Image) -> Image.Image:
     return picture.resize((round(picture.width * HEIGHT / picture.height), HEIGHT))
 
 
-def tile(picture: Image.Image, upper: str, lower: str, upper_colour: str, lower_colour: str) -> Image.Image:
+def tile(picture: Image.Image, lines: list[tuple[str, str]]) -> Image.Image:
+    """The cut with its labels under it, one (text, colour) a line."""
     font = ImageFont.truetype(sheet.BOLD, 20)
     picture = scaled(picture)
-    width = max(picture.width, round(font.getlength(upper)), round(font.getlength(lower))) + 4
-    out = Image.new("RGB", (width, HEIGHT + LABEL), "white")
+    width = max([picture.width] + [round(font.getlength(text)) for text, _ in lines]) + 4
+    out = Image.new("RGB", (width, HEIGHT + LABEL_TOP + LABEL_LINE * len(lines)), "white")
     out.paste(picture, (0, 0))
     pen = ImageDraw.Draw(out)
-    pen.text((0, HEIGHT + 6), upper, font=font, fill=upper_colour)
-    pen.text((0, HEIGHT + 34), lower, font=font, fill=lower_colour)
+    for number, (text, colour) in enumerate(lines):
+        pen.text((0, HEIGHT + LABEL_TOP + LABEL_LINE * number), text, font=font, fill=colour)
     return out
+
+
+def reva(word: str) -> str:
+    """The word in REVA: the rare signs of ZL read as the page argues (REVA_READ, in order)."""
+    for pattern, common in REVA_READ:
+        word = pattern.sub(common, word)
+    return word
+
+
+def labels(cut: Cut) -> list[tuple[str, str]]:
+    """ZL, then RemoteFox's reading in red where REVA differs (an empty line where not), then the locus."""
+    read = ",".join(sources.word_readings().get((cut.locus, part), reva(part)) for part in cut.word.split(","))
+    return [(f"ZL {benched(cut.word)}", ZL_COLOUR), (f"RF {benched(read)}" if read != cut.word else "", RF_COLOUR), (cut.locus, LOCUS_COLOUR)]
+
+
+def benched(word: str) -> str:
+    """A bench, with or without a gallows in it, in parentheses, (cth), (ch), so that the label shows where it ends (RemoteFox, 18 Dec 2026)."""
+    return BENCH.sub(lambda found: f"({found.group()})", word)
 
 
 def draw_pairs(pairs: list[tuple[Cut, Cut]], path: Path) -> None:
     tiles = []
     for left, right in pairs:
-        one = tile(left.picture, f"ZL {left.word}", left.locus, "#1f4e9a", "#555555")
-        two = tile(right.picture, f"ZL {right.word}", right.locus, "#1f4e9a", "#555555")
+        one = tile(left.picture, labels(left))
+        if right is None:
+            tiles.append(one)
+            continue
+        two = tile(right.picture, labels(right))
         pair = Image.new("RGB", (one.width + PAD + two.width, one.height), "white")
         pair.paste(one, (0, 0))
         pair.paste(two, (one.width + PAD, 0))
@@ -361,7 +455,7 @@ def draw_pairs(pairs: list[tuple[Cut, Cut]], path: Path) -> None:
 
 
 def draw_his(his: list[tuple[Cut, str]], path: Path) -> None:
-    compose([tile(picture.picture, f"ZL {picture.word}", f"RF {reading}", "#1f4e9a", "#b00020") for picture, reading in his], path)
+    compose([tile(picture.picture, [(f"ZL {benched(picture.word)}", ZL_COLOUR), (f"RF {benched(reading)}", RF_COLOUR), (picture.locus, LOCUS_COLOUR)]) for picture, reading in his], path)
 
 
 def compose(tiles: list[Image.Image], path: Path) -> None:

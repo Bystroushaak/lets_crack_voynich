@@ -7,7 +7,8 @@ Printed   Every word of the transliteration that holds `b`: its locus, its place
           ends in a run of `e` and one more sign, which sign that is: if `b` is the `n` that closes a run of
           `e`, an `n` after a run of `e` should be rare. The same for runs of `i`, to compare.
 Picture   The three words of f4v cut from the scan (WORDS, boxes in the points of the scan, read by eye):
-          the word of line 8 the transliteration ends with `b`, and `otaiin` and `shtaiin`.
+          the word of line 8 the transliteration ends with `b`, and `otaiin` and `shtaiin`; under each ZL,
+          his reading in red where it differs (box.sources.word_readings), and the locus.
 Reading   All loci; of an uncertain reading the first is taken; a word is what stands between spaces,
           certain or not, and marks in angle brackets. Nothing is merged.
 
@@ -30,6 +31,7 @@ import re
 import numpy as np
 import alphabet_sheet as sheet
 import alphabet_figure as figure
+from box import sources
 from PIL import Image
 from pathlib import Path
 from PIL import ImageDraw
@@ -40,10 +42,13 @@ from dataclasses import dataclass
 TRANSLITERATION = Path("ZL3b-n.txt")
 SCAN = Path("scans/f4v.jpg")
 PICTURE = Path("../images/pismo/znak_b_f4v.png")
-WORDS = (("f4v.8, v přepisu oleeeb", (720, 1068, 885, 1138)), ("f4v.10, otaiin", (715, 1203, 904, 1282)), ("f4v.11, shtaiin", (1277, 1280, 1537, 1356)))
-ENLARGED = 4
+WORDS = (("f4v.8", "oleeeb", (720, 1068, 885, 1138)), ("f4v.10", "otaiin", (715, 1203, 904, 1282)), ("f4v.11", "shtaiin", (1277, 1280, 1537, 1356)))
+ENLARGED = 1
+LABELS = 80
+LABEL_LINE = 24
+GAP = 30
 SIX_PICTURE = Path("../images/pismo/konce_na_carce_a_obloucku.png")
-SIX = (("na čárce", ("n", "r", "m")), ("na obloučku", ("b", "s", "g")))
+SIX = (("on a stroke", ("n", "r", "m")), ("on an arc", ("b", "s", "g")))
 BEFORE = ("run of i", "one i", "a", "run of e", "one e", "o", "y", "d", "l", "ch", "sh")
 SIX_ENLARGED = 4
 CELL = (280, 420)
@@ -134,15 +139,19 @@ def read_words() -> list[Word]:
 
 def draw_words() -> None:
     scan = Image.open(SCAN).convert("RGB")
-    font = ImageFont.truetype(BOLD, 22)
-    cuts = [scan.crop(box).resize(((box[2] - box[0]) * ENLARGED, (box[3] - box[1]) * ENLARGED), Image.LANCZOS) for _, box in WORDS]
-    sheet = Image.new("RGB", (max(cut.width for cut in cuts) + 20, sum(cut.height + 44 for cut in cuts) + 10), "white")
+    font = ImageFont.truetype(BOLD, 18)
+    cuts = [scan.crop(box).resize(((box[2] - box[0]) * ENLARGED, (box[3] - box[1]) * ENLARGED), Image.LANCZOS) for *_, box in WORDS]
+    tallest = max(cut.height for cut in cuts)
+    sheet = Image.new("RGB", (sum(cut.width + GAP for cut in cuts) + GAP, tallest + LABELS + 10), "white")
     pen = ImageDraw.Draw(sheet)
-    down = 10
-    for (name, _), cut in zip(WORDS, cuts):
-        pen.text((10, down), name, fill="black", font=font)
-        sheet.paste(cut, (10, down + 30))
-        down += cut.height + 44
+    across = GAP
+    for (locus, zl, _), cut in zip(WORDS, cuts):
+        his = sources.word_readings().get((locus, zl), zl)
+        sheet.paste(cut, (across, 10 + tallest - cut.height))
+        lines = [(f"ZL {zl}", "#1f4e9a"), (f"RF {his}" if his != zl else "", "#b00020"), (locus, "#555555")]
+        for number, (text, colour) in enumerate(lines):
+            pen.text((across, 10 + tallest + 6 + LABEL_LINE * number), text, fill=colour, font=font)
+        across += cut.width + GAP
 
     sheet.save(PICTURE)
 

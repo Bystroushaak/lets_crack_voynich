@@ -23,15 +23,15 @@ from figures import f66r_figure as leaf
 from figures import theory_page_figures as figures
 from figures import f66r_compound_signs_figure as compounds
 
-WIDE = 2400
-EDGE = 26
-GUTTER = 34
-ENLARGED = 3
+WIDE = 1400
+EDGE = 16
+GUTTER = 24
+ENLARGED = 1
 BESIDE = 16
 ABOVE = 50
 BELOW = 40
-LETTERS = 34
-LINE = 46
+LETTERS = 18
+LINE = 24
 ZL_INK = "#1a4fa0"
 RF_INK = "#c00000"
 COLUMN = "column"
