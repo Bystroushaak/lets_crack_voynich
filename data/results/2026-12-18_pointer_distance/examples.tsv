@@ -1,0 +1,133 @@
+loc	text	phase	start	model	n	paths
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	base	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	directed	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	short	0	-
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	outgoing	0	-
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	incoming	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	pair	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	8	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	16	0	-
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	either	0	-
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	three	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	0	guarded	1	4:14 5 14 / 2:1 16 11 12 / 3:5 14 / 2:6 10 14 / 1:10 14 / 1:13 1 10 16 / 2:1 16 12 10 / 3:3 / 3:3 / 1:10 10 / 4:7 2
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	base	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	directed	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	short	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	outgoing	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	incoming	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	pair	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	8	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	16	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	either	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	three	0	-
+f40r.5	lokar qokar okar okol ol chedy qokch dar ar or dam	0	0	guarded	0	-
+f80v.22	ol chey dal	0	0	base	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	directed	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	short	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	outgoing	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	incoming	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	pair	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	8	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	16	0	-
+f80v.22	ol chey dal	0	0	either	0	-
+f80v.22	ol chey dal	0	0	three	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	ol chey dal	0	0	guarded	1	1:10 14 / 4:12 4 16 / 2:11
+f80v.22	o lchey dal	0	0	base	0	-
+f80v.22	o lchey dal	0	0	directed	0	-
+f80v.22	o lchey dal	0	0	short	0	-
+f80v.22	o lchey dal	0	0	outgoing	0	-
+f80v.22	o lchey dal	0	0	incoming	0	-
+f80v.22	o lchey dal	0	0	pair	0	-
+f80v.22	o lchey dal	0	0	8	0	-
+f80v.22	o lchey dal	0	0	16	0	-
+f80v.22	o lchey dal	0	0	either	0	-
+f80v.22	o lchey dal	0	0	three	0	-
+f80v.22	o lchey dal	0	0	guarded	0	-
+f58v.31	chor kar okal qokeey	0	0	base	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	directed	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	short	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	outgoing	0	-
+f58v.31	chor kar okal qokeey	0	0	incoming	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	pair	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	8	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	16	0	-
+f58v.31	chor kar okal qokeey	0	0	either	0	-
+f58v.31	chor kar okal qokeey	0	0	three	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chor kar okal qokeey	0	0	guarded	1	2:15 10 10 / 1:16 11 12 / 1:10 6 16 / 2:1 16 1 4 16
+f58v.31	chork ar okal qokeey	0	0	base	0	-
+f58v.31	chork ar okal qokeey	0	0	directed	0	-
+f58v.31	chork ar okal qokeey	0	0	short	0	-
+f58v.31	chork ar okal qokeey	0	0	outgoing	0	-
+f58v.31	chork ar okal qokeey	0	0	incoming	0	-
+f58v.31	chork ar okal qokeey	0	0	pair	0	-
+f58v.31	chork ar okal qokeey	0	0	8	0	-
+f58v.31	chork ar okal qokeey	0	0	16	0	-
+f58v.31	chork ar okal qokeey	0	0	either	0	-
+f58v.31	chork ar okal qokeey	0	0	three	0	-
+f58v.31	chork ar okal qokeey	0	0	guarded	0	-
+f108r.33	okeol chdy okar okedy	0	0	base	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	directed	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	short	0	-
+f108r.33	okeol chdy okar okedy	0	0	outgoing	0	-
+f108r.33	okeol chdy okar okedy	0	0	incoming	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	pair	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	8	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	16	0	-
+f108r.33	okeol chdy okar okedy	0	0	either	0	-
+f108r.33	okeol chdy okar okedy	0	0	three	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeol chdy okar okedy	0	0	guarded	1	3:5 5 10 14 / 4:12 10 16 / 2:6 11 10 / 4:2 10 16
+f108r.33	okeo lchdy okar okedy	0	0	base	0	-
+f108r.33	okeo lchdy okar okedy	0	0	directed	0	-
+f108r.33	okeo lchdy okar okedy	0	0	short	0	-
+f108r.33	okeo lchdy okar okedy	0	0	outgoing	0	-
+f108r.33	okeo lchdy okar okedy	0	0	incoming	0	-
+f108r.33	okeo lchdy okar okedy	0	0	pair	0	-
+f108r.33	okeo lchdy okar okedy	0	0	8	0	-
+f108r.33	okeo lchdy okar okedy	0	0	16	0	-
+f108r.33	okeo lchdy okar okedy	0	0	either	0	-
+f108r.33	okeo lchdy okar okedy	0	0	three	0	-
+f108r.33	okeo lchdy okar okedy	0	0	guarded	0	-
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	base	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	directed	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	short	2	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 1:13 5 / 2:15 10 14 / 3:10 16 | 2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	outgoing	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	incoming	0	-
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	pair	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	8	0	-
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	16	0	-
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	either	0	-
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	three	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f54v.4	dar chor cheky chol okaiin chody chol dy	0	0	guarded	1	2:4 / 2:15 10 10 / 1:13 1 9 16 / 2:15 10 14 / 3:5 12 9 8 / 4:12 8 16 / 2:15 10 14 / 3:10 16
+f57r.5	qokcho daiin cheeodam	0	0	base	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	directed	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	short	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	outgoing	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	incoming	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	pair	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	8	0	-
+f57r.5	qokcho daiin cheeodam	0	0	16	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	either	0	-
+f57r.5	qokcho daiin cheeodam	0	0	three	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f57r.5	qokcho daiin cheeodam	0	0	guarded	1	3:1 15 10 / 3:10 12 9 8 / 4:12 4 5 10 7 2
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	base	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	directed	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	short	0	-
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	outgoing	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	incoming	0	-
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	pair	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	8	0	-
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	16	0	-
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	either	0	-
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	three	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f107r.19	cholal dy cheeody okeeey cheodaiin aldy	16	0	guarded	1	2:15 10 14 16 / 3:10 16 / 2:15 2 1 8 16 / 2:6 2 1 4 16 / 1:13 1 8 12 9 8 / 1:11 14 10 16
+f108r.8	qokar ch okeey	0	3	base	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	directed	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	short	1	3:1 6 11 10 / 1:13 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	outgoing	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 2:15 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	incoming	3	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 2:15 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	pair	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	8	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	16	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	either	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	three	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16
+f108r.8	qokar ch okeey	0	3	guarded	2	3:1 6 11 10 / 1:13 / 4:2 4 16 | 3:1 6 11 10 / 4:12 / 4:2 4 16

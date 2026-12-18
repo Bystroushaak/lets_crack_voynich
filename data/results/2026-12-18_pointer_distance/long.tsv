@@ -1,0 +1,1327 @@
+src	loc	pos	full	model	old	new	text
+zl	f1v.1	2	0	short	1	0	chydaiin ol o l tchey
+zl	f1v.1	2	0	outgoing	1	0	chydaiin ol o l tchey
+zl	f1v.1	2	0	directed	2	3	chydaiin ol o l tchey char
+zl	f1v.1	2	0	short	2	0	chydaiin ol o l tchey char
+zl	f1v.1	2	0	outgoing	2	0	chydaiin ol o l tchey char
+zl	f1v.1	2	0	incoming	2	1	chydaiin ol o l tchey char
+zl	f1v.1	2	0	pair	2	3	chydaiin ol o l tchey char
+zl	f1v.1	2	0	16	2	2	chydaiin ol o l tchey char
+zl	f1v.1	2	0	either	2	2	chydaiin ol o l tchey char
+zl	f1v.1	2	0	three	2	3	chydaiin ol o l tchey char
+zl	f1v.1	2	0	guarded	2	3	chydaiin ol o l tchey char
+zl	f1v.1	3	0	directed	2	3	ol o l tchey char
+zl	f1v.1	3	0	short	2	0	ol o l tchey char
+zl	f1v.1	3	0	outgoing	2	0	ol o l tchey char
+zl	f1v.1	3	0	incoming	2	1	ol o l tchey char
+zl	f1v.1	3	0	pair	2	3	ol o l tchey char
+zl	f1v.1	3	0	16	2	2	ol o l tchey char
+zl	f1v.1	3	0	either	2	2	ol o l tchey char
+zl	f1v.1	3	0	three	2	3	ol o l tchey char
+zl	f1v.1	3	0	guarded	2	3	ol o l tchey char
+zl	f4v.12	4	0	16	0	1	s keey shar char ody
+zl	f4v.12	4	0	either	0	1	s keey shar char ody
+zl	f6v.20	1	1	outgoing	0	1	dchor choldar okol daiin
+zl	f6v.20	1	1	incoming	0	1	dchor choldar okol daiin
+zl	f16v.6	2	0	directed	0	1	ch kar oty chkar chol
+zl	f16v.6	2	0	pair	0	1	ch kar oty chkar chol
+zl	f16v.6	2	0	16	0	1	ch kar oty chkar chol
+zl	f16v.6	2	0	either	0	1	ch kar oty chkar chol
+zl	f16v.6	2	0	three	0	1	ch kar oty chkar chol
+zl	f16v.6	2	0	guarded	0	1	ch kar oty chkar chol
+zl	f17v.10	2	0	directed	0	1	okeor okar okol daiir ar
+zl	f17v.10	2	0	outgoing	0	1	okeor okar okol daiir ar
+zl	f21v.4	2	0	incoming	1	0	chodaiin choty chol daiin daiin
+zl	f21v.4	2	0	8	1	0	chodaiin choty chol daiin daiin
+zl	f21v.4	2	0	16	1	0	chodaiin choty chol daiin daiin
+zl	f21v.4	2	0	either	1	0	chodaiin choty chol daiin daiin
+zl	f23v.3	3	0	outgoing	1	0	okeol eees o l daiin
+zl	f23v.3	3	0	outgoing	1	0	okeol eees o l daiin okeeor
+zl	f23v.3	3	0	outgoing	1	0	okeol eees o l daiin okeeor daiin
+zl	f23v.3	4	0	outgoing	1	0	eees o l daiin okeeor
+zl	f23v.3	4	0	outgoing	1	0	eees o l daiin okeeor daiin
+zl	f23v.3	5	0	outgoing	1	0	o l daiin okeeor daiin
+zl	f23v.9	2	0	directed	2	3	dal dar oldar ar or
+zl	f23v.9	2	0	short	2	0	dal dar oldar ar or
+zl	f23v.9	2	0	8	2	1	dal dar oldar ar or
+zl	f23v.9	2	0	either	2	1	dal dar oldar ar or
+zl	f23v.9	2	0	three	2	1	dal dar oldar ar or
+zl	f27v.4	3	0	incoming	0	1	kcheed chl chol kod o
+zl	f28v.6	1	1	8	1	0	daiin chkaiin
+zl	f28v.6	1	1	either	1	0	daiin chkaiin
+zl	f29r.2	4	0	outgoing	1	0	oky cho l chchoty choky
+zl	f29r.2	4	0	incoming	1	0	oky cho l chchoty choky
+zl	f29r.2	4	0	16	1	0	oky cho l chchoty choky
+zl	f29r.2	4	0	either	1	0	oky cho l chchoty choky
+zl	f31r.4	5	0	short	0	2	r ar cheey keeol chedy
+zl	f31r.4	5	0	16	0	2	r ar cheey keeol chedy
+zl	f31r.4	5	0	either	0	2	r ar cheey keeol chedy
+zl	f31v.7	6	0	directed	1	2	okeol okal oky cheokar okor
+zl	f31v.7	6	0	outgoing	1	2	okeol okal oky cheokar okor
+zl	f31v.7	6	0	16	1	0	okeol okal oky cheokar okor
+zl	f31v.7	6	0	either	1	0	okeol okal oky cheokar okor
+zl	f31v.7	6	0	directed	1	2	okeol okal oky cheokar okor ary
+zl	f31v.7	6	0	short	1	0	okeol okal oky cheokar okor ary
+zl	f31v.7	6	0	outgoing	1	0	okeol okal oky cheokar okor ary
+zl	f31v.7	6	0	16	1	0	okeol okal oky cheokar okor ary
+zl	f31v.7	6	0	either	1	0	okeol okal oky cheokar okor ary
+zl	f31v.7	7	0	directed	1	2	okal oky cheokar okor ary
+zl	f31v.7	7	0	outgoing	1	0	okal oky cheokar okor ary
+zl	f31v.7	7	0	16	1	0	okal oky cheokar okor ary
+zl	f31v.7	7	0	either	1	0	okal oky cheokar okor ary
+zl	f32r.8	1	1	directed	1	0	qo ar daiin dam
+zl	f32r.8	1	1	short	1	2	qo ar daiin dam
+zl	f32r.8	1	1	8	1	0	qo ar daiin dam
+zl	f32r.8	1	1	either	1	0	qo ar daiin dam
+zl	f33r.2	5	0	short	0	1	qokaldy otor oldar qotar otar
+zl	f33r.2	5	0	outgoing	0	1	qokaldy otor oldar qotar otar
+zl	f33r.6	4	0	incoming	1	0	dy chekar okaiin okaiin daiin
+zl	f33r.6	4	0	8	1	0	dy chekar okaiin okaiin daiin
+zl	f33r.6	4	0	16	1	0	dy chekar okaiin okaiin daiin
+zl	f33r.6	4	0	either	1	0	dy chekar okaiin okaiin daiin
+zl	f33r.6	4	0	incoming	1	0	dy chekar okaiin okaiin daiin okal
+zl	f33r.6	4	0	8	1	0	dy chekar okaiin okaiin daiin okal
+zl	f33r.6	4	0	16	1	0	dy chekar okaiin okaiin daiin okal
+zl	f33r.6	4	0	either	1	0	dy chekar okaiin okaiin daiin okal
+zl	f33v.6	4	0	directed	0	4	okar chdy chdy oldy okar
+zl	f33v.6	4	0	pair	0	4	okar chdy chdy oldy okar
+zl	f33v.6	4	0	16	0	2	okar chdy chdy oldy okar
+zl	f33v.6	4	0	either	0	2	okar chdy chdy oldy okar
+zl	f33v.6	4	0	three	0	4	okar chdy chdy oldy okar
+zl	f33v.6	4	0	guarded	0	4	okar chdy chdy oldy okar
+zl	f33v.6	4	0	directed	0	2	okar chdy chdy oldy okar chdy
+zl	f33v.6	4	0	pair	0	2	okar chdy chdy oldy okar chdy
+zl	f33v.6	4	0	three	0	2	okar chdy chdy oldy okar chdy
+zl	f33v.6	4	0	guarded	0	2	okar chdy chdy oldy okar chdy
+zl	f33v.8	9	0	16	1	0	daiin dy dy dar aiin
+zl	f33v.8	9	0	either	1	0	daiin dy dy dar aiin
+zl	f33v.8	9	0	16	1	0	daiin dy dy dar aiin okary
+zl	f33v.8	9	0	either	1	0	daiin dy dy dar aiin okary
+zl	f33v.10	2	0	16	0	4	ar or chey lodaiin o
+zl	f33v.10	2	0	either	0	4	ar or chey lodaiin o
+zl	f33v.10	2	0	16	0	4	ar or chey lodaiin o or
+zl	f33v.10	2	0	either	0	4	ar or chey lodaiin o or
+zl	f33v.10	3	0	16	0	1	or chey lodaiin o or
+zl	f33v.10	3	0	either	0	1	or chey lodaiin o or
+zl	f33v.10	5	0	directed	0	1	lodaiin o or okeedy okaly
+zl	f33v.10	5	0	outgoing	0	1	lodaiin o or okeedy okaly
+zl	f34r.12	8	0	outgoing	2	0	chdal ked qokar ar daiin
+zl	f34r.12	8	0	8	2	0	chdal ked qokar ar daiin
+zl	f34r.12	8	0	either	2	0	chdal ked qokar ar daiin
+zl	f34r.12	8	0	outgoing	1	0	chdal ked qokar ar daiin dam
+zl	f34r.12	8	0	8	1	0	chdal ked qokar ar daiin dam
+zl	f34r.12	8	0	either	1	0	chdal ked qokar ar daiin dam
+zl	f34r.12	9	0	outgoing	2	0	ked qokar ar daiin dam
+zl	f34r.12	9	0	8	2	0	ked qokar ar daiin dam
+zl	f34r.12	9	0	either	2	0	ked qokar ar daiin dam
+zl	f34v.5	7	0	incoming	1	0	kair chedy qokar chekaly chalky
+zl	f34v.5	7	0	16	1	0	kair chedy qokar chekaly chalky
+zl	f34v.5	7	0	either	1	0	kair chedy qokar chekaly chalky
+zl	f35v.11	1	1	8	1	0	qotcheeaiin chodaiin
+zl	f35v.11	1	1	either	1	0	qotcheeaiin chodaiin
+zl	f35v.13	1	1	directed	1	0	ol char od ar chear
+zl	f35v.13	1	1	8	1	2	ol char od ar chear
+zl	f35v.13	1	1	either	1	2	ol char od ar chear
+zl	f37v.16	1	1	8	1	0	qotor daiin chotaiin
+zl	f37v.16	1	1	either	1	0	qotor daiin chotaiin
+zl	f39r.3	5	0	short	2	1	qokeedar eeedy dar ar cheey
+zl	f39r.3	5	0	16	2	2	qokeedar eeedy dar ar cheey
+zl	f39r.3	5	0	either	2	2	qokeedar eeedy dar ar cheey
+zl	f39r.7	7	0	directed	1	0	dar ar al ydy eee
+zl	f39r.7	7	0	short	1	2	dar ar al ydy eee
+zl	f39r.7	7	0	16	1	0	dar ar al ydy eee
+zl	f39r.7	7	0	either	1	0	dar ar al ydy eee
+zl	f39r.7	8	0	directed	1	0	ar al ydy eee s
+zl	f39r.7	8	0	incoming	1	0	ar al ydy eee s
+zl	f39r.7	8	0	16	1	0	ar al ydy eee s
+zl	f39r.7	8	0	either	1	0	ar al ydy eee s
+zl	f39r.14	4	0	16	1	0	ol daiin chedy ykeey daiin
+zl	f39r.14	4	0	either	1	0	ol daiin chedy ykeey daiin
+zl	f39r.14	4	0	8	0	1	ol daiin chedy ykeey daiin otal
+zl	f39r.14	4	0	8	0	1	ol daiin chedy ykeey daiin otal chdam
+zl	f39r.14	5	0	8	0	1	daiin chedy ykeey daiin otal
+zl	f39r.14	5	0	8	0	1	daiin chedy ykeey daiin otal chdam
+zl	f39r.14	6	0	8	0	1	chedy ykeey daiin otal chdam
+zl	f39v.8	1	0	16	1	1	oekar aiin olkaiin olky dar
+zl	f39v.8	1	0	either	1	1	oekar aiin olkaiin olky dar
+zl	f42v.15	1	1	incoming	1	0	chokey chol okey
+zl	f42v.15	1	1	16	1	0	chokey chol okey
+zl	f42v.15	1	1	either	1	0	chokey chol okey
+zl	f46v.2	4	0	short	0	1	okaly daiin qokedy otar ar
+zl	f46v.2	4	0	8	0	1	okaly daiin qokedy otar ar
+zl	f46v.2	4	0	three	0	1	okaly daiin qokedy otar ar
+zl	f46v.2	4	0	guarded	0	1	okaly daiin qokedy otar ar
+zl	f46v.2	4	0	short	0	1	okaly daiin qokedy otar ar oldy
+zl	f46v.2	4	0	8	0	1	okaly daiin qokedy otar ar oldy
+zl	f46v.2	4	0	three	0	1	okaly daiin qokedy otar ar oldy
+zl	f46v.2	4	0	guarded	0	1	okaly daiin qokedy otar ar oldy
+zl	f46v.2	5	0	short	0	1	daiin qokedy otar ar oldy
+zl	f46v.2	5	0	8	0	1	daiin qokedy otar ar oldy
+zl	f46v.2	5	0	three	0	1	daiin qokedy otar ar oldy
+zl	f46v.2	5	0	guarded	0	1	daiin qokedy otar ar oldy
+zl	f48v.6	10	0	16	1	0	otal ok y tar chedy
+zl	f48v.6	10	0	either	1	0	otal ok y tar chedy
+zl	f49v.48	2	0	outgoing	0	1	chey chor chokaly chor dal
+zl	f49v.52	1	1	outgoing	0	1	ykchokeo r cheey daiin
+zl	f50r.5	3	0	outgoing	0	1	qokchdy qokchdy okar ar y
+zl	f50r.5	3	0	outgoing	0	1	qokchdy qokchdy okar ar y qokchdy
+zl	f50r.5	4	0	outgoing	0	1	qokchdy okar ar y qokchdy
+zl	f50r.5	6	0	short	0	1	ar y qokchdy kar ar
+zl	f50r.5	6	0	outgoing	0	1	ar y qokchdy kar ar
+zl	f54v.4	1	0	incoming	1	0	dar chor cheky chol okaiin
+zl	f54v.4	1	0	16	1	0	dar chor cheky chol okaiin
+zl	f54v.4	1	0	either	1	0	dar chor cheky chol okaiin
+zl	f54v.4	1	0	incoming	2	0	dar chor cheky chol okaiin chody
+zl	f54v.4	1	0	8	2	1	dar chor cheky chol okaiin chody
+zl	f54v.4	1	0	16	2	0	dar chor cheky chol okaiin chody
+zl	f54v.4	1	0	either	2	0	dar chor cheky chol okaiin chody
+zl	f54v.4	1	0	short	1	2	dar chor cheky chol okaiin chody chol
+zl	f54v.4	1	0	incoming	1	0	dar chor cheky chol okaiin chody chol
+zl	f54v.4	1	0	8	1	0	dar chor cheky chol okaiin chody chol
+zl	f54v.4	1	0	16	1	0	dar chor cheky chol okaiin chody chol
+zl	f54v.4	1	0	either	1	0	dar chor cheky chol okaiin chody chol
+zl	f54v.4	1	1	short	1	2	dar chor cheky chol okaiin chody chol dy
+zl	f54v.4	1	1	incoming	1	0	dar chor cheky chol okaiin chody chol dy
+zl	f54v.4	1	1	8	1	0	dar chor cheky chol okaiin chody chol dy
+zl	f54v.4	1	1	16	1	0	dar chor cheky chol okaiin chody chol dy
+zl	f54v.4	1	1	either	1	0	dar chor cheky chol okaiin chody chol dy
+zl	f54v.4	2	0	incoming	2	0	chor cheky chol okaiin chody
+zl	f54v.4	2	0	8	2	1	chor cheky chol okaiin chody
+zl	f54v.4	2	0	16	2	0	chor cheky chol okaiin chody
+zl	f54v.4	2	0	either	2	0	chor cheky chol okaiin chody
+zl	f54v.4	2	0	short	1	2	chor cheky chol okaiin chody chol
+zl	f54v.4	2	0	incoming	1	0	chor cheky chol okaiin chody chol
+zl	f54v.4	2	0	8	1	0	chor cheky chol okaiin chody chol
+zl	f54v.4	2	0	16	1	0	chor cheky chol okaiin chody chol
+zl	f54v.4	2	0	either	1	0	chor cheky chol okaiin chody chol
+zl	f54v.4	2	0	short	1	2	chor cheky chol okaiin chody chol dy
+zl	f54v.4	2	0	incoming	1	0	chor cheky chol okaiin chody chol dy
+zl	f54v.4	2	0	8	1	0	chor cheky chol okaiin chody chol dy
+zl	f54v.4	2	0	16	1	0	chor cheky chol okaiin chody chol dy
+zl	f54v.4	2	0	either	1	0	chor cheky chol okaiin chody chol dy
+zl	f54v.16	1	1	short	0	1	daiin chol oldaiin
+zl	f54v.16	1	1	incoming	0	1	daiin chol oldaiin
+zl	f54v.16	1	1	8	0	1	daiin chol oldaiin
+zl	f54v.16	1	1	either	0	1	daiin chol oldaiin
+zl	f54v.16	1	1	three	0	1	daiin chol oldaiin
+zl	f54v.16	1	1	guarded	0	1	daiin chol oldaiin
+zl	f55r.3	2	0	directed	0	1	chol chky okar chky chdy
+zl	f55r.3	2	0	pair	0	1	chol chky okar chky chdy
+zl	f55r.3	2	0	three	0	1	chol chky okar chky chdy
+zl	f55r.3	2	0	guarded	0	1	chol chky okar chky chdy
+zl	f55r.3	2	0	directed	0	1	chol chky okar chky chdy qokar
+zl	f55r.3	2	0	pair	0	1	chol chky okar chky chdy qokar
+zl	f55r.3	2	0	three	0	1	chol chky okar chky chdy qokar
+zl	f55r.3	2	0	guarded	0	1	chol chky okar chky chdy qokar
+zl	f55r.3	3	0	directed	0	1	chky okar chky chdy qokar
+zl	f55r.3	3	0	pair	0	1	chky okar chky chdy qokar
+zl	f55r.3	3	0	three	0	1	chky okar chky chdy qokar
+zl	f55r.3	3	0	guarded	0	1	chky okar chky chdy qokar
+zl	f55r.3	3	0	directed	0	1	chky okar chky chdy qokar okaiin
+zl	f55r.3	3	0	pair	0	1	chky okar chky chdy qokar okaiin
+zl	f55r.3	3	0	three	0	1	chky okar chky chdy qokar okaiin
+zl	f55r.3	3	0	guarded	0	1	chky okar chky chdy qokar okaiin
+zl	f55r.3	4	0	directed	0	1	okar chky chdy qokar okaiin
+zl	f55r.3	4	0	pair	0	1	okar chky chdy qokar okaiin
+zl	f55r.3	4	0	three	0	1	okar chky chdy qokar okaiin
+zl	f55r.3	4	0	guarded	0	1	okar chky chdy qokar okaiin
+zl	f55v.9	3	0	outgoing	0	1	okal chey or or aiin
+zl	f57r.5	1	1	8	1	0	qokcho daiin cheeodam
+zl	f57r.5	1	1	either	1	0	qokcho daiin cheeodam
+zl	f66v.3	5	0	16	0	2	okechdy okeedal dar otal chody
+zl	f66v.3	5	0	either	0	2	okechdy okeedal dar otal chody
+zl	f66v.3	5	0	16	0	2	okechdy okeedal dar otal chody cheky
+zl	f66v.3	5	0	either	0	2	okechdy okeedal dar otal chody cheky
+zl	f68r1.2	2	0	directed	0	1	otchl qokeeedy cheey cheeteey yteody
+zl	f68r1.2	2	0	pair	0	1	otchl qokeeedy cheey cheeteey yteody
+zl	f68r1.2	2	0	three	0	1	otchl qokeeedy cheey cheeteey yteody
+zl	f68r1.2	2	0	guarded	0	1	otchl qokeeedy cheey cheeteey yteody
+zl	f75r.4	4	0	16	0	1	lshey kal dy shey ok
+zl	f75r.4	4	0	either	0	1	lshey kal dy shey ok
+zl	f75r.4	4	0	16	0	1	lshey kal dy shey ok shey
+zl	f75r.4	4	0	either	0	1	lshey kal dy shey ok shey
+zl	f75r.4	5	0	16	0	1	kal dy shey ok shey
+zl	f75r.4	5	0	either	0	1	kal dy shey ok shey
+zl	f75r.12	5	0	16	0	2	r ol cheey shey dy
+zl	f75r.12	5	0	either	0	2	r ol cheey shey dy
+zl	f75r.22	3	0	short	0	1	qokain chedy or shey kar
+zl	f75r.22	3	0	16	0	1	qokain chedy or shey kar
+zl	f75r.22	3	0	either	0	1	qokain chedy or shey kar
+zl	f75r.22	3	0	short	0	1	qokain chedy or shey kar chedy
+zl	f75r.22	3	0	16	0	1	qokain chedy or shey kar chedy
+zl	f75r.22	3	0	either	0	1	qokain chedy or shey kar chedy
+zl	f75r.22	4	0	short	0	1	chedy or shey kar chedy
+zl	f75r.22	4	0	16	0	1	chedy or shey kar chedy
+zl	f75r.22	4	0	either	0	1	chedy or shey kar chedy
+zl	f75r.34	3	0	short	1	0	okal dar oty okar otar
+zl	f75r.34	3	0	incoming	1	0	okal dar oty okar otar
+zl	f75r.34	3	0	short	1	0	okal dar oty okar otar ol
+zl	f75r.34	3	0	incoming	1	0	okal dar oty okar otar ol
+zl	f75r.34	4	0	outgoing	1	2	dar oty okar otar ol
+zl	f75r.34	4	0	incoming	1	0	dar oty okar otar ol
+zl	f75v.39	7	0	outgoing	2	0	qokal or chey qokar ol
+zl	f75v.39	7	0	16	2	0	qokal or chey qokar ol
+zl	f75v.39	7	0	either	2	0	qokal or chey qokar ol
+zl	f75v.41	3	0	8	1	0	qokain shey qoin ol shey
+zl	f75v.41	3	0	16	1	0	qokain shey qoin ol shey
+zl	f75v.41	3	0	either	1	0	qokain shey qoin ol shey
+zl	f75v.41	3	0	8	1	0	qokain shey qoin ol shey ol
+zl	f75v.41	3	0	16	1	0	qokain shey qoin ol shey ol
+zl	f75v.41	3	0	either	1	0	qokain shey qoin ol shey ol
+zl	f75v.41	3	0	8	1	0	qokain shey qoin ol shey ol shey
+zl	f75v.41	3	0	16	1	0	qokain shey qoin ol shey ol shey
+zl	f75v.41	3	0	either	1	0	qokain shey qoin ol shey ol shey
+zl	f75v.41	4	0	16	1	0	shey qoin ol shey ol
+zl	f75v.41	4	0	either	1	0	shey qoin ol shey ol
+zl	f75v.41	4	0	16	1	0	shey qoin ol shey ol shey
+zl	f75v.41	4	0	either	1	0	shey qoin ol shey ol shey
+zl	f75v.41	10	0	incoming	2	1	qoky qol cheey chl or
+zl	f75v.41	10	0	16	2	0	qoky qol cheey chl or
+zl	f75v.41	10	0	either	2	0	qoky qol cheey chl or
+zl	f75v.44	5	0	16	1	0	ol chedy qol chedy qol
+zl	f75v.44	5	0	either	1	0	ol chedy qol chedy qol
+zl	f75v.44	5	0	16	1	0	ol chedy qol chedy qol keey
+zl	f75v.44	5	0	either	1	0	ol chedy qol chedy qol keey
+zl	f76r.5	1	0	16	1	0	qokedy qokeey or or or
+zl	f76r.5	1	0	either	1	0	qokedy qokeey or or or
+zl	f76r.8	9	0	8	1	0	okey dar aiin chekain oldy
+zl	f76r.8	9	0	16	1	0	okey dar aiin chekain oldy
+zl	f76r.8	9	0	either	1	0	okey dar aiin chekain oldy
+zl	f76r.19	1	0	16	1	0	dcheedy qolchey qokeey qokeey chedy
+zl	f76r.19	1	0	either	1	0	dcheedy qolchey qokeey qokeey chedy
+zl	f76r.19	1	0	16	1	0	dcheedy qolchey qokeey qokeey chedy qokar
+zl	f76r.19	1	0	either	1	0	dcheedy qolchey qokeey qokeey chedy qokar
+zl	f76r.49	6	0	16	0	1	oky l kar chedy lkar
+zl	f76r.49	6	0	either	0	1	oky l kar chedy lkar
+zl	f76v.41	2	0	16	1	0	shey chedy qokedy chedy qol
+zl	f76v.41	2	0	either	1	0	shey chedy qokedy chedy qol
+zl	f77r.25	4	0	short	1	0	qokal shedar dal chedy daror
+zl	f77r.25	4	0	16	1	0	qokal shedar dal chedy daror
+zl	f77r.25	4	0	either	1	0	qokal shedar dal chedy daror
+zl	f78r.35	4	0	8	0	1	qokain cheeky daiin daiin y
+zl	f78r.35	4	0	either	0	1	qokain cheeky daiin daiin y
+zl	f78v.29	3	0	incoming	0	1	qol chedy lr al s
+zl	f78v.29	3	0	16	0	1	qol chedy lr al s
+zl	f78v.29	3	0	either	0	1	qol chedy lr al s
+zl	f79v.19	4	0	16	1	0	shey qokedy qokedy qokedy dar
+zl	f79v.19	4	0	either	1	0	shey qokedy qokedy qokedy dar
+zl	f79v.33	5	0	directed	0	1	teey okar oshey qoky chey
+zl	f79v.33	5	0	pair	0	1	teey okar oshey qoky chey
+zl	f79v.33	5	0	three	0	1	teey okar oshey qoky chey
+zl	f79v.33	5	0	guarded	0	1	teey okar oshey qoky chey
+zl	f79v.33	8	0	16	0	1	qoky chey okeey ldy oral
+zl	f79v.33	8	0	either	0	1	qoky chey okeey ldy oral
+zl	f81r.22	1	0	16	1	0	qotal chedy qol ol daiin
+zl	f81r.22	1	0	either	1	0	qotal chedy qol ol daiin
+zl	f81r.22	1	0	16	1	0	qotal chedy qol ol daiin ol
+zl	f81r.22	1	0	either	1	0	qotal chedy qol ol daiin ol
+zl	f81r.22	1	0	incoming	2	3	qotal chedy qol ol daiin ol chedar
+zl	f81r.22	1	0	16	2	0	qotal chedy qol ol daiin ol chedar
+zl	f81r.22	1	0	either	2	0	qotal chedy qol ol daiin ol chedar
+zl	f81r.22	1	0	incoming	2	3	qotal chedy qol ol daiin ol chedar ol
+zl	f81r.22	1	0	16	2	0	qotal chedy qol ol daiin ol chedar ol
+zl	f81r.22	1	0	either	2	0	qotal chedy qol ol daiin ol chedar ol
+zl	f81r.22	2	0	16	1	0	chedy qol ol daiin ol
+zl	f81r.22	2	0	either	1	0	chedy qol ol daiin ol
+zl	f81r.22	2	0	incoming	2	3	chedy qol ol daiin ol chedar
+zl	f81r.22	2	0	16	2	0	chedy qol ol daiin ol chedar
+zl	f81r.22	2	0	either	2	0	chedy qol ol daiin ol chedar
+zl	f81r.22	2	0	incoming	2	3	chedy qol ol daiin ol chedar ol
+zl	f81r.22	2	0	16	2	0	chedy qol ol daiin ol chedar ol
+zl	f81r.22	2	0	either	2	0	chedy qol ol daiin ol chedar ol
+zl	f81r.22	3	0	incoming	1	2	qol ol daiin ol chedar
+zl	f81r.22	3	0	incoming	1	2	qol ol daiin ol chedar ol
+zl	f81r.22	4	0	incoming	2	3	ol daiin ol chedar ol
+zl	f81v.18	1	0	directed	0	1	qokchdy chey ol cheky ol
+zl	f81v.18	1	0	pair	0	1	qokchdy chey ol cheky ol
+zl	f81v.18	1	0	16	0	1	qokchdy chey ol cheky ol
+zl	f81v.18	1	0	either	0	1	qokchdy chey ol cheky ol
+zl	f81v.18	1	0	three	0	1	qokchdy chey ol cheky ol
+zl	f81v.18	1	0	guarded	0	1	qokchdy chey ol cheky ol
+zl	f82r.15	6	0	8	1	0	qokaiin dy daiin chdy dy
+zl	f82r.15	6	0	either	1	0	qokaiin dy daiin chdy dy
+zl	f82r.21	5	0	8	1	0	daiin chey qol chedy qokeey
+zl	f82r.21	5	0	16	1	0	daiin chey qol chedy qokeey
+zl	f82r.21	5	0	either	1	0	daiin chey qol chedy qokeey
+zl	f82r.21	6	0	16	1	0	chey qol chedy qokeey dal
+zl	f82r.21	6	0	either	1	0	chey qol chedy qokeey dal
+zl	f82v.7	2	0	outgoing	1	0	o l chedy qotedy qotedy
+zl	f82v.7	2	0	16	1	0	o l chedy qotedy qotedy
+zl	f82v.7	2	0	either	1	0	o l chedy qotedy qotedy
+zl	f83r.16	2	0	incoming	1	0	qokchdy cheedar chldaiin chedy qokain
+zl	f83r.16	2	0	16	1	0	qokchdy cheedar chldaiin chedy qokain
+zl	f83r.16	2	0	either	1	0	qokchdy cheedar chldaiin chedy qokain
+zl	f83r.25	1	0	16	1	0	qokeedy qolchey qokeey qokedy chedy
+zl	f83r.25	1	0	either	1	0	qokeedy qolchey qokeey qokedy chedy
+zl	f84v.11	1	0	16	1	0	chedy qoeedy ol cheey daiin
+zl	f84v.11	1	0	either	1	0	chedy qoeedy ol cheey daiin
+zl	f84v.14	8	0	directed	1	2	qokedy dal dar ol chedy
+zl	f84v.14	8	0	short	1	0	qokedy dal dar ol chedy
+zl	f84v.14	8	0	16	1	0	qokedy dal dar ol chedy
+zl	f84v.14	8	0	either	1	0	qokedy dal dar ol chedy
+zl	f84v.22	6	0	16	0	1	kchdy okedy okey dy okedy
+zl	f84v.22	6	0	either	0	1	kchdy okedy okey dy okedy
+zl	f84v.31	1	0	8	0	2	chal daiin otal chdy otal
+zl	f85r1.15	8	0	outgoing	1	0	cheokaiin ol keeo dal olky
+zl	f85r1.24	4	0	short	1	0	cheedy qokar chedy okar sheekeey
+zl	f85r1.24	4	0	outgoing	1	0	cheedy qokar chedy okar sheekeey
+zl	f85r1.24	4	0	16	1	0	cheedy qokar chedy okar sheekeey
+zl	f85r1.24	4	0	either	1	0	cheedy qokar chedy okar sheekeey
+zl	f85r1.24	4	0	short	1	0	cheedy qokar chedy okar sheekeey qokedy
+zl	f85r1.24	4	0	outgoing	1	0	cheedy qokar chedy okar sheekeey qokedy
+zl	f85r1.24	4	0	16	1	0	cheedy qokar chedy okar sheekeey qokedy
+zl	f85r1.24	4	0	either	1	0	cheedy qokar chedy okar sheekeey qokedy
+zl	f85r1.24	5	0	short	1	0	qokar chedy okar sheekeey qokedy
+zl	f85r1.24	5	0	outgoing	1	0	qokar chedy okar sheekeey qokedy
+zl	f85r1.24	5	0	16	1	0	qokar chedy okar sheekeey qokedy
+zl	f85r1.24	5	0	either	1	0	qokar chedy okar sheekeey qokedy
+zl	f85r1.28	6	0	outgoing	1	1	odor ar chedy otechdy dal
+zl	f85r1.28	6	0	16	1	0	odor ar chedy otechdy dal
+zl	f85r1.28	6	0	either	1	0	odor ar chedy otechdy dal
+zl	f86v6.5	3	0	short	2	3	chol olkar daiin chear or
+zl	f86v6.5	3	0	incoming	2	3	chol olkar daiin chear or
+zl	f86v6.5	3	0	8	2	2	chol olkar daiin chear or
+zl	f86v6.5	3	0	either	2	2	chol olkar daiin chear or
+zl	f86v6.5	3	0	three	2	3	chol olkar daiin chear or
+zl	f86v6.5	3	0	guarded	2	3	chol olkar daiin chear or
+zl	f86v6.32	5	0	outgoing	3	0	qokar or chey qotar ol
+zl	f86v6.32	5	0	16	3	0	qokar or chey qotar ol
+zl	f86v6.32	5	0	either	3	0	qokar or chey qotar ol
+zl	f86v6.37	1	0	16	1	0	lshar okar qoeedy qotar otal
+zl	f86v6.37	1	0	either	1	0	lshar okar qoeedy qotar otal
+zl	f86v6.37	1	0	16	1	0	lshar okar qoeedy qotar otal olky
+zl	f86v6.37	1	0	either	1	0	lshar okar qoeedy qotar otal olky
+zl	f86v6.37	4	0	short	0	2	qotar otal olky qokal ol
+zl	f86v6.37	4	0	outgoing	0	2	qotar otal olky qokal ol
+zl	f86v6.45	4	0	directed	0	1	qokshey ar otalky chear aiodam
+zl	f86v6.45	4	0	pair	0	1	qokshey ar otalky chear aiodam
+zl	f86v6.45	4	0	three	0	1	qokshey ar otalky chear aiodam
+zl	f86v6.45	4	0	guarded	0	1	qokshey ar otalky chear aiodam
+zl	f86v5.15	6	0	8	0	1	aiin okar qokaiin ykar ar
+zl	f86v5.15	6	0	either	0	1	aiin okar qokaiin ykar ar
+zl	f86v5.15	6	0	8	0	1	aiin okar qokaiin ykar ar ol
+zl	f86v5.15	6	0	either	0	1	aiin okar qokaiin ykar ar ol
+zl	f86v5.15	7	0	8	0	1	okar qokaiin ykar ar ol
+zl	f86v5.15	7	0	either	0	1	okar qokaiin ykar ar ol
+zl	f86v5.18	7	0	directed	0	1	al ody qotar ytedy daiin
+zl	f86v5.23	7	0	outgoing	0	2	qokar cheey or aiin ody
+zl	f86v5.32	4	0	outgoing	0	2	qotal shdy or aiin chody
+zl	f86v5.32	4	0	outgoing	0	1	qotal shdy or aiin chody chey
+zl	f86v5.32	4	0	outgoing	0	1	qotal shdy or aiin chody chey ol
+zl	f86v5.32	5	0	outgoing	0	1	shdy or aiin chody chey
+zl	f86v5.32	5	0	outgoing	0	1	shdy or aiin chody chey ol
+zl	f86v5.32	6	0	outgoing	0	1	or aiin chody chey ol
+zl	f86v3.13	6	0	8	0	1	olkar chedaiin y chedy qokady
+zl	f86v3.33	3	0	outgoing	2	0	kshd qotar chear or am
+zl	f86v3.33	3	0	incoming	2	3	kshd qotar chear or am
+zl	f88v.16	5	0	directed	0	1	qoky chees cheody qokeody dal
+zl	f88v.16	5	0	pair	0	1	qoky chees cheody qokeody dal
+zl	f88v.16	5	0	three	0	1	qoky chees cheody qokeody dal
+zl	f88v.16	5	0	guarded	0	1	qoky chees cheody qokeody dal
+zl	f89r1.10	3	0	directed	0	2	chol cheoky cheody qokar dal
+zl	f89r2.13	8	0	short	0	1	chor cheky chol daiin chol
+zl	f89r2.13	8	0	8	0	1	chor cheky chol daiin chol
+zl	f89r2.13	8	0	three	0	1	chor cheky chol daiin chol
+zl	f89r2.13	8	0	guarded	0	1	chor cheky chol daiin chol
+zl	f89r2.23	1	0	outgoing	0	2	daiin cheok o keol daiin
+zl	f89r2.23	1	0	outgoing	0	1	daiin cheok o keol daiin dal
+zl	f89r2.23	2	0	outgoing	0	1	cheok o keol daiin dal
+zl	f89r2.24	4	0	directed	0	1	qokeol chey cheokor okeey ky
+zl	f89r2.24	4	0	pair	0	1	qokeol chey cheokor okeey ky
+zl	f89r2.24	4	0	three	0	1	qokeol chey cheokor okeey ky
+zl	f89r2.24	4	0	guarded	0	1	qokeol chey cheokor okeey ky
+zl	f89r2.24	4	0	directed	0	1	qokeol chey cheokor okeey ky daiin
+zl	f89r2.24	4	0	pair	0	1	qokeol chey cheokor okeey ky daiin
+zl	f89r2.24	4	0	three	0	1	qokeol chey cheokor okeey ky daiin
+zl	f89r2.24	4	0	guarded	0	1	qokeol chey cheokor okeey ky daiin
+zl	f89v2.9	8	0	16	1	0	qol e eeey dal chody
+zl	f89v2.9	8	0	either	1	0	qol e eeey dal chody
+zl	f89v1.12	1	1	directed	1	0	qokar odaiin
+zl	f89v1.14	1	0	short	1	0	ykeey ykeey odal shoky okol
+zl	f89v1.14	1	0	16	1	0	ykeey ykeey odal shoky okol
+zl	f89v1.14	1	0	either	1	0	ykeey ykeey odal shoky okol
+zl	f89v1.14	1	0	short	2	0	ykeey ykeey odal shoky okol chody
+zl	f89v1.14	1	0	16	2	0	ykeey ykeey odal shoky okol chody
+zl	f89v1.14	1	0	either	2	0	ykeey ykeey odal shoky okol chody
+zl	f89v1.14	2	0	short	2	0	ykeey odal shoky okol chody
+zl	f89v1.14	2	0	16	2	0	ykeey odal shoky okol chody
+zl	f89v1.14	2	0	either	2	0	ykeey odal shoky okol chody
+zl	f94r.4	6	0	outgoing	0	1	kalchdy chedaiin or chol kar
+zl	f94r.4	6	0	incoming	0	1	kalchdy chedaiin or chol kar
+zl	f94v.1	2	0	short	4	1	chedar char qokchedy okal dar
+zl	f94v.1	2	0	16	4	4	chedar char qokchedy okal dar
+zl	f94v.1	2	0	either	4	4	chedar char qokchedy okal dar
+zl	f95r1.2	1	0	directed	0	1	ol chdy chdy qokaiin shdy
+zl	f95r1.2	1	0	pair	0	1	ol chdy chdy qokaiin shdy
+zl	f95r1.2	1	0	three	0	1	ol chdy chdy qokaiin shdy
+zl	f95r1.2	1	0	guarded	0	1	ol chdy chdy qokaiin shdy
+zl	f95r1.11	2	0	directed	0	1	or chdy chekain ol dar
+zl	f95r1.11	2	0	pair	0	1	or chdy chekain ol dar
+zl	f95r1.11	2	0	16	0	1	or chdy chekain ol dar
+zl	f95r1.11	2	0	either	0	1	or chdy chekain ol dar
+zl	f95r1.11	2	0	three	0	1	or chdy chekain ol dar
+zl	f95r1.11	2	0	guarded	0	1	or chdy chekain ol dar
+zl	f95r2.6	5	0	directed	0	2	qotar chdy chdy qokar okar
+zl	f95r2.6	5	0	pair	0	2	qotar chdy chdy qokar okar
+zl	f95r2.6	5	0	three	0	2	qotar chdy chdy qokar okar
+zl	f95r2.6	5	0	guarded	0	2	qotar chdy chdy qokar okar
+zl	f95r2.6	5	0	directed	0	3	qotar chdy chdy qokar okar qokar
+zl	f95r2.6	5	0	pair	0	3	qotar chdy chdy qokar okar qokar
+zl	f95r2.6	5	0	three	0	3	qotar chdy chdy qokar okar qokar
+zl	f95r2.6	5	0	guarded	0	3	qotar chdy chdy qokar okar qokar
+zl	f95r2.6	6	0	directed	0	1	chdy chdy qokar okar qokar
+zl	f95r2.6	6	0	pair	0	1	chdy chdy qokar okar qokar
+zl	f95r2.6	6	0	three	0	1	chdy chdy qokar okar qokar
+zl	f95r2.6	6	0	guarded	0	1	chdy chdy qokar okar qokar
+zl	f101r.5	17	0	outgoing	0	1	oteol or aiin ol chey
+zl	f101r.5	17	0	outgoing	0	1	oteol or aiin ol chey oteeod
+zl	f101r.5	18	0	outgoing	0	1	or aiin ol chey oteeod
+zl	f101r.8	14	0	directed	1	0	s al ydar daiin or
+zl	f102v2.32	7	0	directed	0	2	ar oky cheeor ol daiin
+zl	f102v2.32	7	0	pair	0	2	ar oky cheeor ol daiin
+zl	f102v2.32	7	0	16	0	2	ar oky cheeor ol daiin
+zl	f102v2.32	7	0	either	0	2	ar oky cheeor ol daiin
+zl	f102v2.32	7	0	three	0	2	ar oky cheeor ol daiin
+zl	f102v2.32	7	0	guarded	0	2	ar oky cheeor ol daiin
+zl	f103r.3	10	0	incoming	1	0	eeal ot kar otar chal
+zl	f103r.3	10	0	16	1	0	eeal ot kar otar chal
+zl	f103r.3	10	0	either	1	0	eeal ot kar otar chal
+zl	f103r.4	4	0	directed	2	3	qokeey okey chdar ol loty
+zl	f103r.4	4	0	incoming	2	1	qokeey okey chdar ol loty
+zl	f103r.4	4	0	pair	2	3	qokeey okey chdar ol loty
+zl	f103r.4	4	0	16	2	2	qokeey okey chdar ol loty
+zl	f103r.4	4	0	either	2	2	qokeey okey chdar ol loty
+zl	f103r.4	4	0	three	2	3	qokeey okey chdar ol loty
+zl	f103r.4	4	0	guarded	2	3	qokeey okey chdar ol loty
+zl	f103r.50	2	0	16	1	0	l shey qol cheey chey
+zl	f103r.50	2	0	either	1	0	l shey qol cheey chey
+zl	f103r.50	2	0	16	1	0	l shey qol cheey chey qokeey
+zl	f103r.50	2	0	either	1	0	l shey qol cheey chey qokeey
+zl	f103r.50	3	0	16	1	0	shey qol cheey chey qokeey
+zl	f103r.50	3	0	either	1	0	shey qol cheey chey qokeey
+zl	f103r.53	3	0	8	1	0	qokaiin shdy qokeey chedy qokeey
+zl	f103r.53	3	0	16	1	0	qokaiin shdy qokeey chedy qokeey
+zl	f103r.53	3	0	either	1	0	qokaiin shdy qokeey chedy qokeey
+zl	f103r.53	3	0	8	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+zl	f103r.53	3	0	16	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+zl	f103r.53	3	0	either	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+zl	f103r.53	4	0	16	1	0	shdy qokeey chedy qokeey qokeey
+zl	f103r.53	4	0	either	1	0	shdy qokeey chedy qokeey qokeey
+zl	f103v.1	4	0	16	1	0	qoky dy qokeey qokeey daiin
+zl	f103v.1	4	0	either	1	0	qoky dy qokeey qokeey daiin
+zl	f103v.23	1	0	16	0	1	ycheody l ar cheey or
+zl	f103v.23	1	0	either	0	1	ycheody l ar cheey or
+zl	f103v.31	1	0	16	1	0	okeey l chey qokeey o
+zl	f103v.31	1	0	either	1	0	okeey l chey qokeey o
+zl	f103v.38	2	0	directed	0	1	l chees ol chey chey
+zl	f103v.38	2	0	pair	0	1	l chees ol chey chey
+zl	f103v.38	2	0	16	0	1	l chees ol chey chey
+zl	f103v.38	2	0	either	0	1	l chees ol chey chey
+zl	f103v.38	2	0	three	0	1	l chees ol chey chey
+zl	f103v.38	2	0	guarded	0	1	l chees ol chey chey
+zl	f103v.38	2	0	directed	0	1	l chees ol chey chey chol
+zl	f103v.38	2	0	pair	0	1	l chees ol chey chey chol
+zl	f103v.38	2	0	three	0	1	l chees ol chey chey chol
+zl	f103v.38	2	0	guarded	0	1	l chees ol chey chey chol
+zl	f103v.38	3	0	directed	0	1	chees ol chey chey chol
+zl	f103v.38	3	0	pair	0	1	chees ol chey chey chol
+zl	f103v.38	3	0	three	0	1	chees ol chey chey chol
+zl	f103v.38	3	0	guarded	0	1	chees ol chey chey chol
+zl	f104r.8	5	0	short	2	0	qokaiin chedal qokar odar qokal
+zl	f104r.8	5	0	8	2	0	qokaiin chedal qokar odar qokal
+zl	f104r.8	5	0	either	2	0	qokaiin chedal qokar odar qokal
+zl	f104r.8	5	0	short	2	0	qokaiin chedal qokar odar qokal okar
+zl	f104r.8	5	0	8	2	0	qokaiin chedal qokar odar qokal okar
+zl	f104r.8	5	0	either	2	0	qokaiin chedal qokar odar qokal okar
+zl	f104r.8	5	0	short	2	0	qokaiin chedal qokar odar qokal okar otar
+zl	f104r.8	5	0	incoming	2	0	qokaiin chedal qokar odar qokal okar otar
+zl	f104r.8	5	0	8	2	0	qokaiin chedal qokar odar qokal okar otar
+zl	f104r.8	5	0	either	2	0	qokaiin chedal qokar odar qokal okar otar
+zl	f104r.8	7	0	outgoing	7	5	qokar odar qokal okar otar
+zl	f104r.8	7	0	incoming	7	1	qokar odar qokal okar otar
+zl	f104r.15	2	0	outgoing	0	2	chodaiin chody okar otolkeechdy okal
+zl	f104r.15	3	0	short	1	0	chody okar otolkeechdy okal kaiin
+zl	f104r.15	3	0	outgoing	1	2	chody okar otolkeechdy okal kaiin
+zl	f104r.15	3	0	16	1	0	chody okar otolkeechdy okal kaiin
+zl	f104r.15	3	0	either	1	0	chody okar otolkeechdy okal kaiin
+zl	f104r.15	3	0	short	1	0	chody okar otolkeechdy okal kaiin cheodaiin
+zl	f104r.15	3	0	outgoing	1	2	chody okar otolkeechdy okal kaiin cheodaiin
+zl	f104r.15	3	0	16	1	0	chody okar otolkeechdy okal kaiin cheodaiin
+zl	f104r.15	3	0	either	1	0	chody okar otolkeechdy okal kaiin cheodaiin
+zl	f104r.28	9	0	outgoing	1	0	cheeo l s or or
+zl	f104r.28	9	0	incoming	1	0	cheeo l s or or
+zl	f104r.28	10	0	outgoing	0	1	l s or or aiin
+zl	f104v.33	6	0	directed	2	1	cheey or ol ar odar
+zl	f105r.2	8	0	short	1	2	or cheey okees odar cheody
+zl	f105r.15	4	0	8	0	1	aiin okeedy olkeeody lkaiin okeeol
+zl	f105r.15	4	0	either	0	1	aiin okeedy olkeeody lkaiin okeeol
+zl	f105r.35	4	0	outgoing	0	1	qokair dar kal otar ol
+zl	f105v.21	4	0	short	0	1	qokaiin cheot daiin qoek eeykeody
+zl	f105v.21	4	0	three	0	1	qokaiin cheot daiin qoek eeykeody
+zl	f105v.21	4	0	guarded	0	1	qokaiin cheot daiin qoek eeykeody
+zl	f106r.2	7	0	16	1	0	qokeedy ched chedy chedy qotar
+zl	f106r.2	7	0	either	1	0	qokeedy ched chedy chedy qotar
+zl	f106r.11	6	0	16	0	1	raiin chokar cholky okeees aiin
+zl	f106r.11	6	0	16	0	1	raiin chokar cholky okeees aiin okeey
+zl	f106r.24	4	0	outgoing	2	0	otchodar cho lky chedar otaiin
+zl	f106r.24	4	0	incoming	2	0	otchodar cho lky chedar otaiin
+zl	f106r.24	4	0	16	2	1	otchodar cho lky chedar otaiin
+zl	f106r.24	4	0	either	2	1	otchodar cho lky chedar otaiin
+zl	f106r.28	6	0	directed	0	2	qokaiin chey chokaiin chear ar
+zl	f106r.28	6	0	pair	0	2	qokaiin chey chokaiin chear ar
+zl	f106r.28	6	0	16	0	2	qokaiin chey chokaiin chear ar
+zl	f106r.28	6	0	three	0	3	qokaiin chey chokaiin chear ar
+zl	f106r.28	6	0	guarded	0	3	qokaiin chey chokaiin chear ar
+zl	f106r.28	6	0	directed	0	2	qokaiin chey chokaiin chear ar ol
+zl	f106r.28	6	0	pair	0	2	qokaiin chey chokaiin chear ar ol
+zl	f106r.28	6	0	16	0	2	qokaiin chey chokaiin chear ar ol
+zl	f106r.28	6	0	three	0	3	qokaiin chey chokaiin chear ar ol
+zl	f106r.28	6	0	guarded	0	3	qokaiin chey chokaiin chear ar ol
+zl	f106r.28	7	0	directed	0	2	chey chokaiin chear ar ol
+zl	f106r.28	7	0	pair	0	2	chey chokaiin chear ar ol
+zl	f106r.28	7	0	16	0	2	chey chokaiin chear ar ol
+zl	f106r.28	7	0	either	0	2	chey chokaiin chear ar ol
+zl	f106r.28	7	0	three	0	3	chey chokaiin chear ar ol
+zl	f106r.28	7	0	guarded	0	3	chey chokaiin chear ar ol
+zl	f106v.23	4	0	directed	0	1	chor okal chdy chol chedy
+zl	f106v.23	4	0	outgoing	0	1	chor okal chdy chol chedy
+zl	f106v.39	1	1	short	0	1	qokaiin chey kar oteol
+zl	f106v.39	1	1	16	0	1	qokaiin chey kar oteol
+zl	f106v.44	6	0	outgoing	0	2	okeeo otaiin chedar oteedy otol
+zl	f106v.44	6	0	incoming	0	2	okeeo otaiin chedar oteedy otol
+zl	f106v.46	3	0	directed	0	1	cheokaiin chedy okeeey chkaiin ol
+zl	f106v.46	3	0	pair	0	1	cheokaiin chedy okeeey chkaiin ol
+zl	f106v.46	3	0	three	0	1	cheokaiin chedy okeeey chkaiin ol
+zl	f106v.46	3	0	guarded	0	1	cheokaiin chedy okeeey chkaiin ol
+zl	f107r.19	6	0	8	0	1	aiin cholal dy cheeody okeeey
+zl	f107r.19	6	0	three	0	1	aiin cholal dy cheeody okeeey
+zl	f107r.19	6	0	guarded	0	1	aiin cholal dy cheeody okeeey
+zl	f107r.19	6	0	8	0	1	aiin cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	6	0	three	0	1	aiin cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	6	0	guarded	0	1	aiin cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	7	0	short	1	0	cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	7	0	incoming	1	0	cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	7	0	16	1	0	cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	7	0	either	1	0	cholal dy cheeody okeeey cheodaiin
+zl	f107r.19	8	0	short	1	0	dy cheeody okeeey cheodaiin aldy
+zl	f107r.19	8	0	incoming	1	0	dy cheeody okeeey cheodaiin aldy
+zl	f107r.19	8	0	8	1	0	dy cheeody okeeey cheodaiin aldy
+zl	f107r.19	8	0	16	1	0	dy cheeody okeeey cheodaiin aldy
+zl	f107r.19	8	0	either	1	0	dy cheeody okeeey cheodaiin aldy
+zl	f107r.25	2	0	8	2	1	chal kal chedy qokaiin chody
+zl	f107r.25	2	0	16	2	0	chal kal chedy qokaiin chody
+zl	f107r.25	2	0	either	2	0	chal kal chedy qokaiin chody
+zl	f107r.25	2	0	directed	1	2	chal kal chedy qokaiin chody qokchdy
+zl	f107r.25	2	0	8	1	0	chal kal chedy qokaiin chody qokchdy
+zl	f107r.25	2	0	16	1	0	chal kal chedy qokaiin chody qokchdy
+zl	f107r.25	2	0	either	1	0	chal kal chedy qokaiin chody qokchdy
+zl	f107v.1	7	0	guarded	0	1	lkal chey chody otal cheey
+zl	f107v.41	2	0	directed	0	1	ar keey okeeo l cheey
+zl	f107v.41	2	0	directed	0	1	ar keey okeeo l cheey qokchey
+zl	f107v.41	3	0	outgoing	1	0	keey okeeo l cheey qokchey
+zl	f107v.41	3	0	16	1	0	keey okeeo l cheey qokchey
+zl	f107v.41	3	0	either	1	0	keey okeeo l cheey qokchey
+zl	f107v.49	3	0	16	1	0	chey qokeey y cheey dy
+zl	f107v.49	3	0	either	1	0	chey qokeey y cheey dy
+zl	f111r.4	2	0	16	1	0	oteedy qokeey daiin okedal chedy
+zl	f111r.4	2	0	either	1	0	oteedy qokeey daiin okedal chedy
+zl	f111r.4	2	0	16	1	0	oteedy qokeey daiin okedal chedy qokedy
+zl	f111r.4	2	0	either	1	0	oteedy qokeey daiin okedal chedy qokedy
+zl	f111r.4	2	0	16	1	0	oteedy qokeey daiin okedal chedy qokedy l
+zl	f111r.4	2	0	either	1	0	oteedy qokeey daiin okedal chedy qokedy l
+zl	f111r.4	3	0	16	1	0	qokeey daiin okedal chedy qokedy
+zl	f111r.4	3	0	either	1	0	qokeey daiin okedal chedy qokedy
+zl	f111r.13	4	0	16	0	1	olkeeedy lr al chr or
+zl	f111r.13	4	0	either	0	1	olkeeedy lr al chr or
+zl	f111r.29	7	0	16	1	0	chr al ar qokeedy qokedy
+zl	f111r.29	7	0	either	1	0	chr al ar qokeedy qokedy
+zl	f111r.30	5	0	16	0	1	ar chkeey lkar aiin chedy
+zl	f111r.30	5	0	either	0	1	ar chkeey lkar aiin chedy
+zl	f111r.33	8	0	16	0	1	cheda chkal keeodal eees chody
+zl	f111r.33	8	0	either	0	1	cheda chkal keeodal eees chody
+zl	f111r.37	2	0	16	1	0	chol l cheeol keeol lkeeedy qokeey
+zl	f111r.37	2	0	either	1	0	chol l cheeol keeol lkeeedy qokeey
+zl	f111r.37	2	0	16	1	0	chol l cheeol keeol lkeeedy qokeey l
+zl	f111r.37	2	0	either	1	0	chol l cheeol keeol lkeeedy qokeey l
+zl	f111v.36	2	0	8	1	0	okaiin chey qokar ar ar
+zl	f111v.36	2	0	16	1	0	okaiin chey qokar ar ar
+zl	f111v.36	2	0	either	1	0	okaiin chey qokar ar ar
+zl	f111v.38	6	0	short	2	0	qotl chear chedy qokeey okeedy
+zl	f111v.38	6	0	incoming	2	3	qotl chear chedy qokeey okeedy
+zl	f111v.38	6	0	16	2	0	qotl chear chedy qokeey okeedy
+zl	f111v.38	6	0	either	2	0	qotl chear chedy qokeey okeedy
+zl	f112r.3	1	0	outgoing	1	2	or chedar cheey oteedy oteedy
+zl	f112r.3	1	0	incoming	1	2	or chedar cheey oteedy oteedy
+zl	f112r.3	1	0	16	1	0	or chedar cheey oteedy oteedy
+zl	f112r.3	1	0	either	1	0	or chedar cheey oteedy oteedy
+zl	f112r.9	2	0	16	1	0	ol okeey qokeey y chedy
+zl	f112r.9	2	0	either	1	0	ol okeey qokeey y chedy
+zl	f112r.18	6	0	8	1	3	aiin okal chody chedy cham
+zl	f112r.18	6	0	either	1	3	aiin okal chody chedy cham
+zl	f112r.30	4	0	short	0	1	okeody chol ol chedy qokedy
+zl	f112r.30	4	0	incoming	0	1	okeody chol ol chedy qokedy
+zl	f112v.13	3	0	8	1	0	otchedy chedy daiin chedal chedy
+zl	f112v.13	3	0	either	1	0	otchedy chedy daiin chedal chedy
+zl	f113r.9	6	0	16	0	1	okaiin cheodaiin aky le chody
+zl	f113r.9	6	0	16	0	1	okaiin cheodaiin aky le chody chotaiin
+zl	f113v.11	7	0	short	1	0	otar qotar okar oko lkedal
+zl	f113v.11	7	0	outgoing	1	0	otar qotar okar oko lkedal
+zl	f113v.16	1	0	either	0	1	daiin chl l keey lkaiin
+zl	f114v.4	5	0	short	1	0	chedar qotedy okeedy daiin chedaiin
+zl	f114v.4	5	0	16	1	0	chedar qotedy okeedy daiin chedaiin
+zl	f114v.4	5	0	either	1	0	chedar qotedy okeedy daiin chedaiin
+zl	f114v.16	6	0	short	0	1	chedar chdaiin chdal qokaiin choky
+zl	f114v.16	6	0	three	0	1	chedar chdaiin chdal qokaiin choky
+zl	f114v.16	7	0	short	0	1	chdaiin chdal qokaiin choky chol
+zl	f114v.16	7	0	three	0	1	chdaiin chdal qokaiin choky chol
+zl	f114v.16	7	0	three	0	1	chdaiin chdal qokaiin choky chol dam
+zl	f114v.16	8	0	three	0	1	chdal qokaiin choky chol dam
+zl	f115r.24	2	0	outgoing	1	1	qokeol or ar aiin cheey
+zl	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo
+zl	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo
+zl	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo or
+zl	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo or
+zl	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo or chl
+zl	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo or chl
+zl	f115r.24	4	0	16	0	1	ar aiin cheey okeeeo or
+zl	f115r.24	4	0	either	0	1	ar aiin cheey okeeeo or
+zl	f115r.24	4	0	16	0	1	ar aiin cheey okeeeo or chl
+zl	f115r.24	4	0	either	0	1	ar aiin cheey okeeeo or chl
+zl	f115r.24	5	0	16	0	1	aiin cheey okeeeo or chl
+zl	f115r.24	5	0	either	0	1	aiin cheey okeeeo or chl
+zl	f115r.44	6	0	8	0	1	qokain otar ar otar ytar
+zl	f115r.44	6	0	either	0	1	qokain otar ar otar ytar
+zl	f115r.44	6	0	8	0	1	qokain otar ar otar ytar ar
+zl	f115r.44	6	0	either	0	1	qokain otar ar otar ytar ar
+zl	f115r.44	7	0	outgoing	1	2	otar ar otar ytar ar
+zl	f115r.44	7	0	incoming	1	0	otar ar otar ytar ar
+zl	f116r.40	7	0	16	0	1	chery ol chedy l chey
+zl	f116r.40	7	0	either	0	1	chery ol chedy l chey
+it	f3r.4	1	0	outgoing	1	1	schey chor chal cham cham
+it	f3r.4	1	0	incoming	1	0	schey chor chal cham cham
+it	f3r.4	1	0	16	1	0	schey chor chal cham cham
+it	f3r.4	1	0	either	1	0	schey chor chal cham cham
+it	f4v.12	4	0	16	0	1	s keey shar char ody
+it	f4v.12	4	0	either	0	1	s keey shar char ody
+it	f6v.20	1	1	outgoing	0	1	dchor choldar okol daiin
+it	f6v.20	1	1	incoming	0	1	dchor choldar okol daiin
+it	f21v.4	2	0	incoming	1	0	chodaiin choty chol daiin daiin
+it	f21v.4	2	0	8	1	0	chodaiin choty chol daiin daiin
+it	f21v.4	2	0	16	1	0	chodaiin choty chol daiin daiin
+it	f21v.4	2	0	either	1	0	chodaiin choty chol daiin daiin
+it	f23v.9	2	0	directed	2	3	dal dar oldar ar or
+it	f23v.9	2	0	short	2	0	dal dar oldar ar or
+it	f23v.9	2	0	8	2	1	dal dar oldar ar or
+it	f23v.9	2	0	either	2	1	dal dar oldar ar or
+it	f23v.9	2	0	three	2	1	dal dar oldar ar or
+it	f26v.2	6	0	outgoing	1	1	y etedy qokedy or aree
+it	f26v.2	6	0	16	1	0	y etedy qokedy or aree
+it	f26v.2	6	0	either	1	0	y etedy qokedy or aree
+it	f27v.4	3	0	incoming	0	1	kcheed chl chol kod o
+it	f28v.6	1	1	8	1	0	daiin chkaiin
+it	f28v.6	1	1	either	1	0	daiin chkaiin
+it	f31r.3	1	0	three	0	1	qokeey chey daiin qokeey rair
+it	f31r.3	1	0	guarded	0	1	qokeey chey daiin qokeey rair
+it	f31v.7	6	0	directed	1	2	okeol okal oky cheokar okor
+it	f31v.7	6	0	outgoing	1	2	okeol okal oky cheokar okor
+it	f31v.7	6	0	16	1	0	okeol okal oky cheokar okor
+it	f31v.7	6	0	either	1	0	okeol okal oky cheokar okor
+it	f31v.7	6	0	directed	1	2	okeol okal oky cheokar okor ary
+it	f31v.7	6	0	short	1	0	okeol okal oky cheokar okor ary
+it	f31v.7	6	0	outgoing	1	0	okeol okal oky cheokar okor ary
+it	f31v.7	6	0	16	1	0	okeol okal oky cheokar okor ary
+it	f31v.7	6	0	either	1	0	okeol okal oky cheokar okor ary
+it	f31v.7	7	0	directed	1	2	okal oky cheokar okor ary
+it	f31v.7	7	0	outgoing	1	0	okal oky cheokar okor ary
+it	f31v.7	7	0	16	1	0	okal oky cheokar okor ary
+it	f31v.7	7	0	either	1	0	okal oky cheokar okor ary
+it	f32r.8	1	1	8	1	0	qoar daiin dam
+it	f32r.8	1	1	either	1	0	qoar daiin dam
+it	f33v.6	4	0	directed	0	4	okar chdy chdy oldy okar
+it	f33v.6	4	0	pair	0	4	okar chdy chdy oldy okar
+it	f33v.6	4	0	16	0	2	okar chdy chdy oldy okar
+it	f33v.6	4	0	either	0	2	okar chdy chdy oldy okar
+it	f33v.6	4	0	three	0	4	okar chdy chdy oldy okar
+it	f33v.6	4	0	guarded	0	4	okar chdy chdy oldy okar
+it	f33v.6	4	0	directed	0	2	okar chdy chdy oldy okar chdy
+it	f33v.6	4	0	pair	0	2	okar chdy chdy oldy okar chdy
+it	f33v.6	4	0	three	0	2	okar chdy chdy oldy okar chdy
+it	f33v.6	4	0	guarded	0	2	okar chdy chdy oldy okar chdy
+it	f33v.8	8	0	16	1	0	daiin dy dy dar aiin
+it	f33v.8	8	0	either	1	0	daiin dy dy dar aiin
+it	f33v.8	8	0	16	1	0	daiin dy dy dar aiin okary
+it	f33v.8	8	0	either	1	0	daiin dy dy dar aiin okary
+it	f34r.12	8	0	outgoing	2	0	chdal ked qokar ar daiin
+it	f34r.12	8	0	8	2	0	chdal ked qokar ar daiin
+it	f34r.12	8	0	either	2	0	chdal ked qokar ar daiin
+it	f34r.12	8	0	outgoing	1	0	chdal ked qokar ar daiin dam
+it	f34r.12	8	0	8	1	0	chdal ked qokar ar daiin dam
+it	f34r.12	8	0	either	1	0	chdal ked qokar ar daiin dam
+it	f34r.12	9	0	outgoing	2	0	ked qokar ar daiin dam
+it	f34r.12	9	0	8	2	0	ked qokar ar daiin dam
+it	f34r.12	9	0	either	2	0	ked qokar ar daiin dam
+it	f34v.5	6	0	incoming	1	0	kair chedy qokar chekaly cholky
+it	f34v.5	6	0	16	1	0	kair chedy qokar chekaly cholky
+it	f34v.5	6	0	either	1	0	kair chedy qokar chekaly cholky
+it	f35v.11	1	1	8	1	0	qotcheeaiin chodaiin
+it	f35v.11	1	1	either	1	0	qotcheeaiin chodaiin
+it	f35v.13	1	1	directed	1	0	ol char od ar chear
+it	f35v.13	1	1	8	1	2	ol char od ar chear
+it	f35v.13	1	1	either	1	2	ol char od ar chear
+it	f35v.16	1	1	8	1	0	ydaiin okeey daiin
+it	f35v.16	1	1	either	1	0	ydaiin okeey daiin
+it	f37v.16	1	1	8	1	0	qotor daiin chotaiin
+it	f37v.16	1	1	either	1	0	qotor daiin chotaiin
+it	f39r.3	6	0	16	2	2	qokeedar eeedy dar or cheey
+it	f39r.3	6	0	either	2	2	qokeedar eeedy dar or cheey
+it	f39r.3	6	0	16	2	2	qokeedar eeedy dar or cheey dy
+it	f39r.3	6	0	either	2	2	qokeedar eeedy dar or cheey dy
+it	f39r.3	7	0	16	1	1	eeedy dar or cheey dy
+it	f39r.3	7	0	either	1	1	eeedy dar or cheey dy
+it	f39r.11	2	0	8	0	1	ar aiin y ykar chdy
+it	f39r.14	4	0	16	1	0	ol daiin chedy ykeey daiin
+it	f39r.14	4	0	either	1	0	ol daiin chedy ykeey daiin
+it	f39r.14	4	0	8	0	1	ol daiin chedy ykeey daiin otal
+it	f39r.14	4	0	8	0	1	ol daiin chedy ykeey daiin otal chdam
+it	f39r.14	5	0	8	0	1	daiin chedy ykeey daiin otal
+it	f39r.14	5	0	8	0	1	daiin chedy ykeey daiin otal chdam
+it	f39r.14	6	0	8	0	1	chedy ykeey daiin otal chdam
+it	f39v.4	8	0	outgoing	0	1	ykedy qokedy dal or aiin
+it	f39v.4	8	0	outgoing	0	1	ykedy qokedy dal or aiin shky
+it	f39v.4	9	0	outgoing	0	1	qokedy dal or aiin shky
+it	f39v.8	1	0	16	1	1	oekar aiin olkaiin olky dar
+it	f39v.8	1	0	either	1	1	oekar aiin olkaiin olky dar
+it	f41r.7	4	0	incoming	1	0	qokeody ykedy chkedy qokedy chedy
+it	f41r.7	4	0	16	1	0	qokeody ykedy chkedy qokedy chedy
+it	f41r.7	4	0	either	1	0	qokeody ykedy chkedy qokedy chedy
+it	f41r.7	4	0	incoming	1	0	qokeody ykedy chkedy qokedy chedy qokedy
+it	f41r.7	4	0	16	1	0	qokeody ykedy chkedy qokedy chedy qokedy
+it	f41r.7	4	0	either	1	0	qokeody ykedy chkedy qokedy chedy qokedy
+it	f41r.7	5	0	incoming	1	0	ykedy chkedy qokedy chedy qokedy
+it	f41r.7	5	0	16	1	0	ykedy chkedy qokedy chedy qokedy
+it	f41r.7	5	0	either	1	0	ykedy chkedy qokedy chedy qokedy
+it	f42r.11	1	0	incoming	0	1	qotor cho chody daiin chol
+it	f42v.15	1	1	incoming	1	0	chokey chol okey
+it	f42v.15	1	1	16	1	0	chokey chol okey
+it	f42v.15	1	1	either	1	0	chokey chol okey
+it	f46v.2	4	0	short	0	1	okaly daiin qokedy otar ar
+it	f46v.2	4	0	8	0	1	okaly daiin qokedy otar ar
+it	f46v.2	4	0	three	0	1	okaly daiin qokedy otar ar
+it	f46v.2	4	0	guarded	0	1	okaly daiin qokedy otar ar
+it	f46v.2	4	0	short	0	1	okaly daiin qokedy otar ar oldy
+it	f46v.2	4	0	8	0	1	okaly daiin qokedy otar ar oldy
+it	f46v.2	4	0	three	0	1	okaly daiin qokedy otar ar oldy
+it	f46v.2	4	0	guarded	0	1	okaly daiin qokedy otar ar oldy
+it	f46v.2	5	0	short	0	1	daiin qokedy otar ar oldy
+it	f46v.2	5	0	8	0	1	daiin qokedy otar ar oldy
+it	f46v.2	5	0	three	0	1	daiin qokedy otar ar oldy
+it	f46v.2	5	0	guarded	0	1	daiin qokedy otar ar oldy
+it	f46v.7	3	0	outgoing	1	1	dam ched l chedy chedy
+it	f48v.6	10	0	short	0	1	otal ok ytar chedy am
+it	f48v.6	10	0	16	0	1	otal ok ytar chedy am
+it	f48v.6	10	0	either	0	1	otal ok ytar chedy am
+it	f49v.48	2	0	outgoing	0	1	chey chor chokaly chor dal
+it	f49v.52	1	1	outgoing	0	1	ykchokeo r cheey daiin
+it	f50r.5	3	0	outgoing	0	1	qokchdy qokchdy okar ar y
+it	f50r.5	3	0	outgoing	0	1	qokchdy qokchdy okar ar y qokchdy
+it	f50r.5	4	0	outgoing	0	1	qokchdy okar ar y qokchdy
+it	f50r.5	6	0	short	0	1	ar y qokchdy kar ar
+it	f50r.5	6	0	outgoing	0	1	ar y qokchdy kar ar
+it	f54v.4	1	0	incoming	1	0	dar chor cheky chol okaiin
+it	f54v.4	1	0	16	1	0	dar chor cheky chol okaiin
+it	f54v.4	1	0	either	1	0	dar chor cheky chol okaiin
+it	f54v.4	1	0	incoming	2	0	dar chor cheky chol okaiin chody
+it	f54v.4	1	0	8	2	1	dar chor cheky chol okaiin chody
+it	f54v.4	1	0	16	2	0	dar chor cheky chol okaiin chody
+it	f54v.4	1	0	either	2	0	dar chor cheky chol okaiin chody
+it	f54v.4	1	0	short	1	2	dar chor cheky chol okaiin chody chol
+it	f54v.4	1	0	incoming	1	0	dar chor cheky chol okaiin chody chol
+it	f54v.4	1	0	8	1	0	dar chor cheky chol okaiin chody chol
+it	f54v.4	1	0	16	1	0	dar chor cheky chol okaiin chody chol
+it	f54v.4	1	0	either	1	0	dar chor cheky chol okaiin chody chol
+it	f54v.4	1	1	short	1	2	dar chor cheky chol okaiin chody chol dy
+it	f54v.4	1	1	incoming	1	0	dar chor cheky chol okaiin chody chol dy
+it	f54v.4	1	1	8	1	0	dar chor cheky chol okaiin chody chol dy
+it	f54v.4	1	1	16	1	0	dar chor cheky chol okaiin chody chol dy
+it	f54v.4	1	1	either	1	0	dar chor cheky chol okaiin chody chol dy
+it	f54v.4	2	0	incoming	2	0	chor cheky chol okaiin chody
+it	f54v.4	2	0	8	2	1	chor cheky chol okaiin chody
+it	f54v.4	2	0	16	2	0	chor cheky chol okaiin chody
+it	f54v.4	2	0	either	2	0	chor cheky chol okaiin chody
+it	f54v.4	2	0	short	1	2	chor cheky chol okaiin chody chol
+it	f54v.4	2	0	incoming	1	0	chor cheky chol okaiin chody chol
+it	f54v.4	2	0	8	1	0	chor cheky chol okaiin chody chol
+it	f54v.4	2	0	16	1	0	chor cheky chol okaiin chody chol
+it	f54v.4	2	0	either	1	0	chor cheky chol okaiin chody chol
+it	f54v.4	2	0	short	1	2	chor cheky chol okaiin chody chol dy
+it	f54v.4	2	0	incoming	1	0	chor cheky chol okaiin chody chol dy
+it	f54v.4	2	0	8	1	0	chor cheky chol okaiin chody chol dy
+it	f54v.4	2	0	16	1	0	chor cheky chol okaiin chody chol dy
+it	f54v.4	2	0	either	1	0	chor cheky chol okaiin chody chol dy
+it	f54v.16	1	1	short	0	1	daiin chol oldaiin
+it	f54v.16	1	1	incoming	0	1	daiin chol oldaiin
+it	f54v.16	1	1	8	0	1	daiin chol oldaiin
+it	f54v.16	1	1	either	0	1	daiin chol oldaiin
+it	f54v.16	1	1	three	0	1	daiin chol oldaiin
+it	f54v.16	1	1	guarded	0	1	daiin chol oldaiin
+it	f55r.3	2	0	directed	0	1	chol chky okar chky chdy
+it	f55r.3	2	0	pair	0	1	chol chky okar chky chdy
+it	f55r.3	2	0	three	0	1	chol chky okar chky chdy
+it	f55r.3	2	0	guarded	0	1	chol chky okar chky chdy
+it	f55r.3	2	0	directed	0	1	chol chky okar chky chdy qokar
+it	f55r.3	2	0	pair	0	1	chol chky okar chky chdy qokar
+it	f55r.3	2	0	three	0	1	chol chky okar chky chdy qokar
+it	f55r.3	2	0	guarded	0	1	chol chky okar chky chdy qokar
+it	f55r.3	3	0	directed	0	1	chky okar chky chdy qokar
+it	f55r.3	3	0	pair	0	1	chky okar chky chdy qokar
+it	f55r.3	3	0	three	0	1	chky okar chky chdy qokar
+it	f55r.3	3	0	guarded	0	1	chky okar chky chdy qokar
+it	f55r.3	3	0	directed	0	1	chky okar chky chdy qokar okaiin
+it	f55r.3	3	0	pair	0	1	chky okar chky chdy qokar okaiin
+it	f55r.3	3	0	three	0	1	chky okar chky chdy qokar okaiin
+it	f55r.3	3	0	guarded	0	1	chky okar chky chdy qokar okaiin
+it	f55r.3	4	0	directed	0	1	okar chky chdy qokar okaiin
+it	f55r.3	4	0	pair	0	1	okar chky chdy qokar okaiin
+it	f55r.3	4	0	three	0	1	okar chky chdy qokar okaiin
+it	f55r.3	4	0	guarded	0	1	okar chky chdy qokar okaiin
+it	f55r.10	8	0	8	1	0	odaiin okeey dar chd ol
+it	f55r.10	8	0	16	1	0	odaiin okeey dar chd ol
+it	f55r.10	8	0	either	1	0	odaiin okeey dar chd ol
+it	f55v.3	5	0	outgoing	0	2	al chedy ear aiin ol
+it	f55v.3	5	0	outgoing	0	2	al chedy ear aiin ol kar
+it	f55v.3	6	0	outgoing	0	1	chedy ear aiin ol kar
+it	f55v.9	3	0	outgoing	0	1	okal chey or or aiin
+it	f57r.5	1	1	8	1	0	qokcho daiin cheeodam
+it	f57r.5	1	1	either	1	0	qokcho daiin cheeodam
+it	f67r2.21	1	1	8	1	0	rain am or
+it	f67r2.21	1	1	either	1	0	rain am or
+it	f67r2.27	1	1	outgoing	0	1	okeor aiin am
+it	f67r2.35	1	1	8	0	1	chol daiin okol
+it	f67r2.35	1	1	either	0	1	chol daiin okol
+it	f68r1.2	2	0	directed	0	1	otchl qokeeedy cheey cheeteey yteody
+it	f68r1.2	2	0	pair	0	1	otchl qokeeedy cheey cheeteey yteody
+it	f68r1.2	2	0	three	0	1	otchl qokeeedy cheey cheeteey yteody
+it	f68r1.2	2	0	guarded	0	1	otchl qokeeedy cheey cheeteey yteody
+it	f75r.4	4	0	16	0	1	lshey kal dy shey or
+it	f75r.4	4	0	either	0	1	lshey kal dy shey or
+it	f75r.4	4	0	16	0	1	lshey kal dy shey or shey
+it	f75r.4	4	0	either	0	1	lshey kal dy shey or shey
+it	f75r.4	5	0	16	0	2	kal dy shey or shey
+it	f75r.4	5	0	either	0	2	kal dy shey or shey
+it	f75r.12	5	0	16	0	2	r ol cheey shey dy
+it	f75r.12	5	0	either	0	2	r ol cheey shey dy
+it	f75r.12	5	0	16	0	2	r ol cheey shey dy ol
+it	f75r.12	5	0	either	0	2	r ol cheey shey dy ol
+it	f75r.12	6	0	16	0	1	ol cheey shey dy ol
+it	f75r.12	6	0	either	0	1	ol cheey shey dy ol
+it	f75r.22	3	0	short	0	1	qokain chedy or shey kar
+it	f75r.22	3	0	16	0	1	qokain chedy or shey kar
+it	f75r.22	3	0	either	0	1	qokain chedy or shey kar
+it	f75r.22	3	0	short	0	1	qokain chedy or shey kar chedy
+it	f75r.22	3	0	16	0	1	qokain chedy or shey kar chedy
+it	f75r.22	3	0	either	0	1	qokain chedy or shey kar chedy
+it	f75r.22	4	0	short	0	1	chedy or shey kar chedy
+it	f75r.22	4	0	16	0	1	chedy or shey kar chedy
+it	f75r.22	4	0	either	0	1	chedy or shey kar chedy
+it	f75r.23	4	0	incoming	1	0	qokal sshey qol chedy qokam
+it	f75r.23	4	0	16	1	0	qokal sshey qol chedy qokam
+it	f75r.23	4	0	either	1	0	qokal sshey qol chedy qokam
+it	f75r.34	3	0	short	0	1	dar oty otar otar ol
+it	f75r.34	3	0	outgoing	0	1	dar oty otar otar ol
+it	f75r.36	5	0	outgoing	1	2	okar otar dar dar dy
+it	f75r.36	5	0	incoming	1	0	okar otar dar dar dy
+it	f75v.39	7	0	outgoing	2	0	qokal or chey qokar ol
+it	f75v.39	7	0	16	2	0	qokal or chey qokar ol
+it	f75v.39	7	0	either	2	0	qokal or chey qokar ol
+it	f75v.41	3	0	8	1	0	qokain shey qoin ol shey
+it	f75v.41	3	0	16	1	0	qokain shey qoin ol shey
+it	f75v.41	3	0	either	1	0	qokain shey qoin ol shey
+it	f75v.41	3	0	8	1	0	qokain shey qoin ol shey ol
+it	f75v.41	3	0	16	1	0	qokain shey qoin ol shey ol
+it	f75v.41	3	0	either	1	0	qokain shey qoin ol shey ol
+it	f75v.41	3	0	8	1	0	qokain shey qoin ol shey ol shey
+it	f75v.41	3	0	16	1	0	qokain shey qoin ol shey ol shey
+it	f75v.41	3	0	either	1	0	qokain shey qoin ol shey ol shey
+it	f75v.41	4	0	16	1	0	shey qoin ol shey ol
+it	f75v.41	4	0	either	1	0	shey qoin ol shey ol
+it	f75v.41	4	0	16	1	0	shey qoin ol shey ol shey
+it	f75v.41	4	0	either	1	0	shey qoin ol shey ol shey
+it	f75v.41	10	0	incoming	2	1	qoky qol cheey chl or
+it	f75v.41	10	0	16	2	0	qoky qol cheey chl or
+it	f75v.41	10	0	either	2	0	qoky qol cheey chl or
+it	f75v.44	5	0	16	1	0	ol chedy qol chedy qol
+it	f75v.44	5	0	either	1	0	ol chedy qol chedy qol
+it	f75v.44	5	0	16	1	0	ol chedy qol chedy qol keey
+it	f75v.44	5	0	either	1	0	ol chedy qol chedy qol keey
+it	f76r.19	1	0	16	1	0	dcheedy qolchey qokeey qokeey chedy
+it	f76r.19	1	0	either	1	0	dcheedy qolchey qokeey qokeey chedy
+it	f76r.19	1	0	16	1	0	dcheedy qolchey qokeey qokeey chedy qokar
+it	f76r.19	1	0	either	1	0	dcheedy qolchey qokeey qokeey chedy qokar
+it	f76r.49	6	0	16	0	1	oky lkar chedy lkar al
+it	f76r.49	6	0	either	0	1	oky lkar chedy lkar al
+it	f76v.41	2	0	16	1	0	shey chedy qokedy chedy qol
+it	f76v.41	2	0	either	1	0	shey chedy qokedy chedy qol
+it	f77r.25	4	0	short	1	0	qokal shedar dal chedy daror
+it	f77r.25	4	0	16	1	0	qokal shedar dal chedy daror
+it	f77r.25	4	0	either	1	0	qokal shedar dal chedy daror
+it	f78r.7	3	0	short	1	0	qokedy qokedy dal qokedy qokedy
+it	f78r.7	3	0	16	1	0	qokedy qokedy dal qokedy qokedy
+it	f78r.7	3	0	either	1	0	qokedy qokedy dal qokedy qokedy
+it	f78v.29	3	0	incoming	0	1	qol chedy lr al s
+it	f78v.29	3	0	16	0	1	qol chedy lr al s
+it	f78v.29	3	0	either	0	1	qol chedy lr al s
+it	f79v.19	4	0	16	1	0	shey qokedy qokedy qokedy dar
+it	f79v.19	4	0	either	1	0	shey qokedy qokedy qokedy dar
+it	f81r.22	1	0	16	1	0	qotal chedy qol ol daiin
+it	f81r.22	1	0	either	1	0	qotal chedy qol ol daiin
+it	f81r.22	1	0	16	1	0	qotal chedy qol ol daiin ol
+it	f81r.22	1	0	either	1	0	qotal chedy qol ol daiin ol
+it	f81r.22	1	0	incoming	2	3	qotal chedy qol ol daiin ol chedar
+it	f81r.22	1	0	16	2	0	qotal chedy qol ol daiin ol chedar
+it	f81r.22	1	0	either	2	0	qotal chedy qol ol daiin ol chedar
+it	f81r.22	1	0	incoming	2	3	qotal chedy qol ol daiin ol chedar ol
+it	f81r.22	1	0	16	2	0	qotal chedy qol ol daiin ol chedar ol
+it	f81r.22	1	0	either	2	0	qotal chedy qol ol daiin ol chedar ol
+it	f81r.22	2	0	16	1	0	chedy qol ol daiin ol
+it	f81r.22	2	0	either	1	0	chedy qol ol daiin ol
+it	f81r.22	2	0	incoming	2	3	chedy qol ol daiin ol chedar
+it	f81r.22	2	0	16	2	0	chedy qol ol daiin ol chedar
+it	f81r.22	2	0	either	2	0	chedy qol ol daiin ol chedar
+it	f81r.22	2	0	incoming	2	3	chedy qol ol daiin ol chedar ol
+it	f81r.22	2	0	16	2	0	chedy qol ol daiin ol chedar ol
+it	f81r.22	2	0	either	2	0	chedy qol ol daiin ol chedar ol
+it	f81r.22	3	0	incoming	1	2	qol ol daiin ol chedar
+it	f81r.22	3	0	incoming	1	2	qol ol daiin ol chedar ol
+it	f81r.22	4	0	incoming	2	3	ol daiin ol chedar ol
+it	f81v.18	1	0	directed	0	1	qokchdy chey ol cheky ol
+it	f81v.18	1	0	pair	0	1	qokchdy chey ol cheky ol
+it	f81v.18	1	0	16	0	1	qokchdy chey ol cheky ol
+it	f81v.18	1	0	either	0	1	qokchdy chey ol cheky ol
+it	f81v.18	1	0	three	0	1	qokchdy chey ol cheky ol
+it	f81v.18	1	0	guarded	0	1	qokchdy chey ol cheky ol
+it	f82r.15	6	0	8	1	0	qokaiin dy daiin chdy dy
+it	f82r.15	6	0	either	1	0	qokaiin dy daiin chdy dy
+it	f82r.21	5	0	8	1	0	daiin chey qol chedy qokeey
+it	f82r.21	5	0	16	1	0	daiin chey qol chedy qokeey
+it	f82r.21	5	0	either	1	0	daiin chey qol chedy qokeey
+it	f82r.21	6	0	16	1	0	chey qol chedy qokeey dal
+it	f82r.21	6	0	either	1	0	chey qol chedy qokeey dal
+it	f83r.16	2	0	incoming	1	0	qokchdy cheedar chldaiin chedy qokain
+it	f83r.16	2	0	16	1	0	qokchdy cheedar chldaiin chedy qokain
+it	f83r.16	2	0	either	1	0	qokchdy cheedar chldaiin chedy qokain
+it	f83r.25	1	0	16	1	0	qokeedy qolchey qokeey qokedy chedy
+it	f83r.25	1	0	either	1	0	qokeedy qolchey qokeey qokedy chedy
+it	f84r.15	9	0	16	1	0	chey qokedy dar olar dy
+it	f84r.15	9	0	either	1	0	chey qokedy dar olar dy
+it	f84r.21	1	0	either	0	1	qokaiin chol cheky okaly chey
+it	f84r.21	1	0	three	0	1	qokaiin chol cheky okaly chey
+it	f84r.21	1	0	guarded	0	1	qokaiin chol cheky okaly chey
+it	f84r.21	1	0	either	0	1	qokaiin chol cheky okaly chey okal
+it	f84r.21	1	0	three	0	2	qokaiin chol cheky okaly chey okal
+it	f84r.21	1	0	guarded	0	2	qokaiin chol cheky okaly chey okal
+it	f84r.21	1	0	either	0	1	qokaiin chol cheky okaly chey okal chedy
+it	f84r.21	1	0	three	0	2	qokaiin chol cheky okaly chey okal chedy
+it	f84r.21	1	0	guarded	0	2	qokaiin chol cheky okaly chey okal chedy
+it	f84r.21	2	0	directed	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	pair	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	16	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	either	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	three	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	guarded	0	1	chol cheky okaly chey okal
+it	f84r.21	2	0	directed	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	2	0	pair	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	2	0	16	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	2	0	either	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	2	0	three	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	2	0	guarded	0	1	chol cheky okaly chey okal chedy
+it	f84r.21	3	0	short	2	1	cheky okaly chey okal chedy
+it	f84r.21	3	0	16	2	1	cheky okaly chey okal chedy
+it	f84r.21	3	0	either	2	1	cheky okaly chey okal chedy
+it	f84v.22	6	0	16	0	1	kchdy okedy okey dy okedy
+it	f84v.22	6	0	either	0	1	kchdy okedy okey dy okedy
+it	f84v.31	1	0	8	0	1	cheel daiin otal chdy otal
+it	f85r1.28	6	0	16	1	0	odor or chedy otechdy dal
+it	f85r1.28	6	0	either	1	0	odor or chedy otechdy dal
+it	f86v6.5	3	0	short	2	3	chol olkar daiin chear or
+it	f86v6.5	3	0	incoming	2	3	chol olkar daiin chear or
+it	f86v6.5	3	0	8	2	2	chol olkar daiin chear or
+it	f86v6.5	3	0	either	2	2	chol olkar daiin chear or
+it	f86v6.5	3	0	three	2	3	chol olkar daiin chear or
+it	f86v6.5	3	0	guarded	2	3	chol olkar daiin chear or
+it	f86v6.37	1	0	16	1	0	lshar okar qoeedy qotar otal
+it	f86v6.37	1	0	either	1	0	lshar okar qoeedy qotar otal
+it	f86v6.37	1	0	16	1	0	lshar okar qoeedy qotar otal olky
+it	f86v6.37	1	0	either	1	0	lshar okar qoeedy qotar otal olky
+it	f86v6.37	4	0	short	0	2	qotar otal olky qokal ol
+it	f86v6.37	4	0	outgoing	0	2	qotar otal olky qokal ol
+it	f86v6.40	1	0	incoming	1	0	daiin ar qotal kshdy otar
+it	f86v6.40	1	0	8	1	0	daiin ar qotal kshdy otar
+it	f86v6.40	1	0	16	1	0	daiin ar qotal kshdy otar
+it	f86v6.40	1	0	either	1	0	daiin ar qotal kshdy otar
+it	f86v6.45	4	0	directed	0	1	qokshey ar otalky chear aiodam
+it	f86v6.45	4	0	pair	0	1	qokshey ar otalky chear aiodam
+it	f86v6.45	4	0	three	0	1	qokshey ar otalky chear aiodam
+it	f86v6.45	4	0	guarded	0	1	qokshey ar otalky chear aiodam
+it	f86v5.15	7	0	8	0	1	okar qokaiin ykar al ol
+it	f86v5.15	7	0	either	0	1	okar qokaiin ykar al ol
+it	f86v5.18	7	0	directed	0	1	al ody qotar ytedy daiin
+it	f86v5.28	3	0	outgoing	0	2	kar ar or ytdar qokeeey
+it	f86v5.32	4	0	outgoing	0	2	qotal shdy or aiin chody
+it	f86v5.32	4	0	outgoing	0	1	qotal shdy or aiin chody chey
+it	f86v5.32	4	0	outgoing	0	1	qotal shdy or aiin chody chey ol
+it	f86v5.32	5	0	outgoing	0	1	shdy or aiin chody chey
+it	f86v5.32	5	0	outgoing	0	1	shdy or aiin chody chey ol
+it	f86v5.32	6	0	outgoing	0	1	or aiin chody chey ol
+it	f86v3.30	1	0	incoming	1	0	ytchey yteey chdal or cheey
+it	f86v3.30	1	0	16	1	0	ytchey yteey chdal or cheey
+it	f86v3.30	1	0	either	1	0	ytchey yteey chdal or cheey
+it	f86v3.30	1	0	incoming	1	0	ytchey yteey chdal or cheey daiin
+it	f86v3.30	1	0	16	1	0	ytchey yteey chdal or cheey daiin
+it	f86v3.30	1	0	either	1	0	ytchey yteey chdal or cheey daiin
+it	f86v3.30	2	0	incoming	1	0	yteey chdal or cheey daiin
+it	f86v3.30	2	0	16	1	0	yteey chdal or cheey daiin
+it	f86v3.30	2	0	either	1	0	yteey chdal or cheey daiin
+it	f86v3.33	3	0	outgoing	2	0	kshd qotar chear or am
+it	f86v3.33	3	0	incoming	2	3	kshd qotar chear or am
+it	f88v.16	5	0	directed	0	1	qoky chees cheody qokeody dal
+it	f88v.16	5	0	pair	0	1	qoky chees cheody qokeody dal
+it	f88v.16	5	0	three	0	1	qoky chees cheody qokeody dal
+it	f88v.16	5	0	guarded	0	1	qoky chees cheody qokeody dal
+it	f89r1.10	3	0	directed	0	2	chol cheoky cheody qokar dal
+it	f89r2.8	2	0	directed	0	1	daiin daiin daiin ody qokeey
+it	f89r2.23	1	0	8	0	1	daiin cheok okeol daiin dal
+it	f89r2.23	1	0	either	0	1	daiin cheok okeol daiin dal
+it	f89r2.28	9	0	incoming	0	1	ol chkaiin daiin okar s
+it	f89v1.10	5	0	short	1	0	qokol daiin chekal dal s
+it	f89v1.10	5	0	incoming	1	0	qokol daiin chekal dal s
+it	f89v1.10	5	0	8	1	0	qokol daiin chekal dal s
+it	f89v1.10	5	0	either	1	0	qokol daiin chekal dal s
+it	f89v1.10	5	0	three	1	0	qokol daiin chekal dal s
+it	f89v1.10	5	0	short	1	0	qokol daiin chekal dal s chear
+it	f89v1.10	5	0	incoming	1	0	qokol daiin chekal dal s chear
+it	f89v1.10	5	0	8	1	0	qokol daiin chekal dal s chear
+it	f89v1.10	5	0	either	1	0	qokol daiin chekal dal s chear
+it	f89v1.10	5	0	three	1	0	qokol daiin chekal dal s chear
+it	f89v1.10	6	0	short	1	0	daiin chekal dal s chear
+it	f89v1.10	6	0	incoming	1	0	daiin chekal dal s chear
+it	f89v1.10	6	0	8	1	0	daiin chekal dal s chear
+it	f89v1.10	6	0	either	1	0	daiin chekal dal s chear
+it	f89v1.10	6	0	three	1	0	daiin chekal dal s chear
+it	f89v1.12	1	1	directed	1	0	qokar odaiin
+it	f89v1.14	1	0	short	1	0	ykeey ykeey odal shoky okol
+it	f89v1.14	1	0	16	1	0	ykeey ykeey odal shoky okol
+it	f89v1.14	1	0	either	1	0	ykeey ykeey odal shoky okol
+it	f89v1.14	1	0	short	2	0	ykeey ykeey odal shoky okol chody
+it	f89v1.14	1	0	16	2	0	ykeey ykeey odal shoky okol chody
+it	f89v1.14	1	0	either	2	0	ykeey ykeey odal shoky okol chody
+it	f89v1.14	2	0	short	2	0	ykeey odal shoky okol chody
+it	f89v1.14	2	0	16	2	0	ykeey odal shoky okol chody
+it	f89v1.14	2	0	either	2	0	ykeey odal shoky okol chody
+it	f94r.4	6	0	incoming	0	1	ched aiin or chol kar
+it	f94v.1	2	0	short	4	1	chedar char qokchedy okal dar
+it	f94v.1	2	0	16	4	4	chedar char qokchedy okal dar
+it	f94v.1	2	0	either	4	4	chedar char qokchedy okal dar
+it	f95r1.2	1	0	directed	0	1	ol chdy chdy qokaiin shdy
+it	f95r1.2	1	0	pair	0	1	ol chdy chdy qokaiin shdy
+it	f95r1.2	1	0	three	0	1	ol chdy chdy qokaiin shdy
+it	f95r1.2	1	0	guarded	0	1	ol chdy chdy qokaiin shdy
+it	f95r1.11	2	0	directed	0	1	or chdy chekain ol dar
+it	f95r1.11	2	0	pair	0	1	or chdy chekain ol dar
+it	f95r1.11	2	0	16	0	1	or chdy chekain ol dar
+it	f95r1.11	2	0	either	0	1	or chdy chekain ol dar
+it	f95r1.11	2	0	three	0	1	or chdy chekain ol dar
+it	f95r1.11	2	0	guarded	0	1	or chdy chekain ol dar
+it	f95r2.6	5	0	directed	0	2	qotar chdy chdy qokar okar
+it	f95r2.6	5	0	pair	0	2	qotar chdy chdy qokar okar
+it	f95r2.6	5	0	three	0	2	qotar chdy chdy qokar okar
+it	f95r2.6	5	0	guarded	0	2	qotar chdy chdy qokar okar
+it	f95r2.6	5	0	directed	0	3	qotar chdy chdy qokar okar qokar
+it	f95r2.6	5	0	pair	0	3	qotar chdy chdy qokar okar qokar
+it	f95r2.6	5	0	three	0	3	qotar chdy chdy qokar okar qokar
+it	f95r2.6	5	0	guarded	0	3	qotar chdy chdy qokar okar qokar
+it	f95r2.6	6	0	directed	0	1	chdy chdy qokar okar qokar
+it	f95r2.6	6	0	pair	0	1	chdy chdy qokar okar qokar
+it	f95r2.6	6	0	three	0	1	chdy chdy qokar okar qokar
+it	f95r2.6	6	0	guarded	0	1	chdy chdy qokar okar qokar
+it	f101r.8	14	0	directed	1	0	s al ydar daiin or
+it	f102v2.32	7	0	directed	0	2	ar oky cheeor ol daiin
+it	f102v2.32	7	0	pair	0	2	ar oky cheeor ol daiin
+it	f102v2.32	7	0	16	0	2	ar oky cheeor ol daiin
+it	f102v2.32	7	0	either	0	2	ar oky cheeor ol daiin
+it	f102v2.32	7	0	three	0	2	ar oky cheeor ol daiin
+it	f102v2.32	7	0	guarded	0	2	ar oky cheeor ol daiin
+it	f103r.4	4	0	directed	0	3	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	pair	0	3	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	16	0	2	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	either	0	2	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	three	0	3	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	guarded	0	3	qokeey okey chdarol loty chedar
+it	f103r.4	4	0	directed	0	1	qokeey okey chdarol loty chedar aly
+it	f103r.4	4	0	pair	0	1	qokeey okey chdarol loty chedar aly
+it	f103r.4	4	0	three	0	1	qokeey okey chdarol loty chedar aly
+it	f103r.4	4	0	guarded	0	1	qokeey okey chdarol loty chedar aly
+it	f103r.4	5	0	directed	0	1	okey chdarol loty chedar aly
+it	f103r.4	5	0	pair	0	1	okey chdarol loty chedar aly
+it	f103r.4	5	0	three	0	1	okey chdarol loty chedar aly
+it	f103r.4	5	0	guarded	0	1	okey chdarol loty chedar aly
+it	f103r.9	4	0	16	0	1	okeey shey lkaiin shey lkeor
+it	f103r.53	3	0	8	1	0	qokaiin shdy qokeey chedy qokeey
+it	f103r.53	3	0	16	1	0	qokaiin shdy qokeey chedy qokeey
+it	f103r.53	3	0	either	1	0	qokaiin shdy qokeey chedy qokeey
+it	f103r.53	3	0	8	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+it	f103r.53	3	0	16	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+it	f103r.53	3	0	either	1	0	qokaiin shdy qokeey chedy qokeey qokeey
+it	f103r.53	4	0	16	1	0	shdy qokeey chedy qokeey qokeey
+it	f103r.53	4	0	either	1	0	shdy qokeey chedy qokeey qokeey
+it	f103v.1	4	0	16	1	0	qoky dy qokeey qokeey daiin
+it	f103v.1	4	0	either	1	0	qoky dy qokeey qokeey daiin
+it	f103v.23	1	0	16	0	1	ycheody l ar cheey or
+it	f103v.23	1	0	either	0	1	ycheody l ar cheey or
+it	f103v.23	8	0	directed	0	1	otal otear ar ar keey
+it	f104r.8	4	0	short	2	0	qokaiin chedal qokar odar qokal
+it	f104r.8	4	0	8	2	0	qokaiin chedal qokar odar qokal
+it	f104r.8	4	0	either	2	0	qokaiin chedal qokar odar qokal
+it	f104r.15	5	0	short	1	0	otol keechdy okal kaiin cheodaiin
+it	f104r.15	5	0	16	1	0	otol keechdy okal kaiin cheodaiin
+it	f104r.15	5	0	either	1	0	otol keechdy okal kaiin cheodaiin
+it	f104v.33	6	0	directed	2	1	cheey or ol ar odar
+it	f105r.2	8	0	short	1	2	or cheey okees odar cheody
+it	f105r.15	4	0	8	0	1	aiin okeedy olkeeody lkaiin okeeol
+it	f105r.15	4	0	either	0	1	aiin okeedy olkeeody lkaiin okeeol
+it	f106r.2	7	0	16	1	0	qoteedy ched chedy chedy qotar
+it	f106r.2	7	0	either	1	0	qoteedy ched chedy chedy qotar
+it	f106r.11	6	0	16	0	1	raiin chokar cholky okeees aiin
+it	f106r.11	6	0	16	0	1	raiin chokar cholky okeees aiin okeey
+it	f106r.24	4	0	outgoing	2	0	otchodar cho lky chedar otaiin
+it	f106r.24	4	0	incoming	2	0	otchodar cho lky chedar otaiin
+it	f106r.24	4	0	16	2	1	otchodar cho lky chedar otaiin
+it	f106r.24	4	0	either	2	1	otchodar cho lky chedar otaiin
+it	f106r.28	6	0	directed	0	2	qokaiin chey chokaiin chear ar
+it	f106r.28	6	0	pair	0	2	qokaiin chey chokaiin chear ar
+it	f106r.28	6	0	16	0	2	qokaiin chey chokaiin chear ar
+it	f106r.28	6	0	three	0	3	qokaiin chey chokaiin chear ar
+it	f106r.28	6	0	guarded	0	3	qokaiin chey chokaiin chear ar
+it	f106r.28	6	0	directed	0	2	qokaiin chey chokaiin chear ar ol
+it	f106r.28	6	0	pair	0	2	qokaiin chey chokaiin chear ar ol
+it	f106r.28	6	0	16	0	2	qokaiin chey chokaiin chear ar ol
+it	f106r.28	6	0	three	0	3	qokaiin chey chokaiin chear ar ol
+it	f106r.28	6	0	guarded	0	3	qokaiin chey chokaiin chear ar ol
+it	f106r.28	7	0	directed	0	2	chey chokaiin chear ar ol
+it	f106r.28	7	0	pair	0	2	chey chokaiin chear ar ol
+it	f106r.28	7	0	16	0	2	chey chokaiin chear ar ol
+it	f106r.28	7	0	either	0	2	chey chokaiin chear ar ol
+it	f106r.28	7	0	three	0	3	chey chokaiin chear ar ol
+it	f106r.28	7	0	guarded	0	3	chey chokaiin chear ar ol
+it	f106v.23	3	0	directed	0	1	chor okal chdy chol chedy
+it	f106v.23	3	0	outgoing	0	1	chor okal chdy chol chedy
+it	f106v.39	1	1	short	0	1	qokaiin chey kar oteol
+it	f106v.39	1	1	16	0	1	qokaiin chey kar oteol
+it	f106v.44	5	0	outgoing	0	2	keey rain okeeo otaiin chedar
+it	f106v.44	5	0	incoming	0	3	keey rain okeeo otaiin chedar
+it	f106v.44	5	0	outgoing	0	2	keey rain okeeo otaiin chedar oteedy
+it	f106v.44	5	0	incoming	0	2	keey rain okeeo otaiin chedar oteedy
+it	f106v.44	5	0	outgoing	0	2	keey rain okeeo otaiin chedar oteedy otol
+it	f106v.44	5	0	incoming	0	2	keey rain okeeo otaiin chedar oteedy otol
+it	f106v.44	6	0	outgoing	0	2	rain okeeo otaiin chedar oteedy
+it	f106v.44	6	0	incoming	0	2	rain okeeo otaiin chedar oteedy
+it	f106v.44	6	0	outgoing	0	2	rain okeeo otaiin chedar oteedy otol
+it	f106v.44	6	0	incoming	0	2	rain okeeo otaiin chedar oteedy otol
+it	f106v.44	7	0	outgoing	0	2	okeeo otaiin chedar oteedy otol
+it	f106v.44	7	0	incoming	0	2	okeeo otaiin chedar oteedy otol
+it	f106v.46	3	0	directed	0	1	cheokaiin chedy okeeey chkaiin ol
+it	f106v.46	3	0	pair	0	1	cheokaiin chedy okeeey chkaiin ol
+it	f106v.46	3	0	three	0	1	cheokaiin chedy okeeey chkaiin ol
+it	f106v.46	3	0	guarded	0	1	cheokaiin chedy okeeey chkaiin ol
+it	f107r.19	6	0	8	0	1	aiin cholal dy cheeody okeeey
+it	f107r.19	6	0	three	0	1	aiin cholal dy cheeody okeeey
+it	f107r.19	6	0	guarded	0	1	aiin cholal dy cheeody okeeey
+it	f107r.19	6	0	8	0	1	aiin cholal dy cheeody okeeey cheodaiin
+it	f107r.19	6	0	three	0	1	aiin cholal dy cheeody okeeey cheodaiin
+it	f107r.19	6	0	guarded	0	1	aiin cholal dy cheeody okeeey cheodaiin
+it	f107r.19	7	0	short	1	0	cholal dy cheeody okeeey cheodaiin
+it	f107r.19	7	0	incoming	1	0	cholal dy cheeody okeeey cheodaiin
+it	f107r.19	7	0	16	1	0	cholal dy cheeody okeeey cheodaiin
+it	f107r.19	7	0	either	1	0	cholal dy cheeody okeeey cheodaiin
+it	f107r.19	8	0	short	1	0	dy cheeody okeeey cheodaiin aldy
+it	f107r.19	8	0	incoming	1	0	dy cheeody okeeey cheodaiin aldy
+it	f107r.19	8	0	8	1	0	dy cheeody okeeey cheodaiin aldy
+it	f107r.19	8	0	16	1	0	dy cheeody okeeey cheodaiin aldy
+it	f107r.19	8	0	either	1	0	dy cheeody okeeey cheodaiin aldy
+it	f107r.25	2	0	8	2	1	chal kal chedy qokaiin chody
+it	f107r.25	2	0	16	2	0	chal kal chedy qokaiin chody
+it	f107r.25	2	0	either	2	0	chal kal chedy qokaiin chody
+it	f107r.25	2	0	directed	1	2	chal kal chedy qokaiin chody qokchdy
+it	f107r.25	2	0	8	1	0	chal kal chedy qokaiin chody qokchdy
+it	f107r.25	2	0	16	1	0	chal kal chedy qokaiin chody qokchdy
+it	f107r.25	2	0	either	1	0	chal kal chedy qokaiin chody qokchdy
+it	f107v.1	7	0	guarded	0	1	lkal chey chody otal cheey
+it	f111r.4	2	0	16	1	0	oteedy qokeey daiin okedal chedy
+it	f111r.4	2	0	either	1	0	oteedy qokeey daiin okedal chedy
+it	f111r.4	2	0	16	1	0	oteedy qokeey daiin okedal chedy qokedy
+it	f111r.4	2	0	either	1	0	oteedy qokeey daiin okedal chedy qokedy
+it	f111r.4	3	0	16	1	0	qokeey daiin okedal chedy qokedy
+it	f111r.4	3	0	either	1	0	qokeey daiin okedal chedy qokedy
+it	f111r.13	4	0	16	0	1	olkeeedy lr al chr or
+it	f111r.13	4	0	either	0	1	olkeeedy lr al chr or
+it	f111r.29	7	0	16	1	0	chr al ar qokeedy qokedy
+it	f111r.29	7	0	either	1	0	chr al ar qokeedy qokedy
+it	f111r.30	5	0	16	0	1	ar chkeey lkar aiin chedy
+it	f111r.30	5	0	either	0	1	ar chkeey lkar aiin chedy
+it	f111r.33	7	0	16	0	1	cheda chkal keeodal eees chody
+it	f111r.33	7	0	either	0	1	cheda chkal keeodal eees chody
+it	f111v.36	2	0	8	1	0	okaiin chey qokar ar ar
+it	f111v.36	2	0	16	1	0	okaiin chey qokar ar ar
+it	f111v.36	2	0	either	1	0	okaiin chey qokar ar ar
+it	f111v.38	5	0	short	2	0	qotl chear chedy qokeey okeedy
+it	f111v.38	5	0	incoming	2	3	qotl chear chedy qokeey okeedy
+it	f111v.38	5	0	16	2	0	qotl chear chedy qokeey okeedy
+it	f111v.38	5	0	either	2	0	qotl chear chedy qokeey okeedy
+it	f112r.3	1	0	outgoing	1	2	or chedar cheey oteedy oteedy
+it	f112r.3	1	0	incoming	1	2	or chedar cheey oteedy oteedy
+it	f112r.3	1	0	16	1	0	or chedar cheey oteedy oteedy
+it	f112r.3	1	0	either	1	0	or chedar cheey oteedy oteedy
+it	f112r.9	2	0	16	1	0	ol okeey qokeey o chedy
+it	f112r.9	2	0	either	1	0	ol okeey qokeey o chedy
+it	f112r.18	6	0	8	1	3	aiin okal chody chedy cham
+it	f112r.18	6	0	either	1	3	aiin okal chody chedy cham
+it	f112r.30	4	0	short	0	1	okeody chol ol chedy qokedy
+it	f112r.30	4	0	incoming	0	1	okeody chol ol chedy qokedy
+it	f112r.32	2	0	incoming	0	2	ar al ar s alkeear
+it	f112v.13	3	0	8	1	0	otchedy chedy daiin chedal chedy
+it	f112v.13	3	0	either	1	0	otchedy chedy daiin chedal chedy
+it	f113r.9	8	0	16	0	2	daiin chky le chody chotaiin
+it	f113v.2	9	0	8	1	2	oteol ar al araiin okal
+it	f113v.2	9	0	16	1	0	oteol ar al araiin okal
+it	f113v.2	9	0	either	1	0	oteol ar al araiin okal
+it	f113v.2	9	0	8	0	1	oteol ar al araiin okal cheyor
+it	f113v.2	10	0	directed	1	0	ar al araiin okal cheyor
+it	f113v.2	10	0	pair	1	0	ar al araiin okal cheyor
+it	f113v.2	10	0	8	1	2	ar al araiin okal cheyor
+it	f113v.2	10	0	16	1	0	ar al araiin okal cheyor
+it	f113v.2	10	0	either	1	0	ar al araiin okal cheyor
+it	f113v.2	10	0	three	1	0	ar al araiin okal cheyor
+it	f113v.11	8	0	short	1	0	otar qotar okar oko lkedal
+it	f113v.11	8	0	outgoing	1	0	otar qotar okar oko lkedal
+it	f114v.16	6	0	short	0	1	chedar chdaiin chdal qokaiin choky
+it	f114v.16	6	0	three	0	1	chedar chdaiin chdal qokaiin choky
+it	f114v.16	7	0	short	0	1	chdaiin chdal qokaiin choky chol
+it	f114v.16	7	0	three	0	1	chdaiin chdal qokaiin choky chol
+it	f114v.16	7	0	three	0	1	chdaiin chdal qokaiin choky chol dam
+it	f114v.16	8	0	three	0	1	chdal qokaiin choky chol dam
+it	f115r.24	2	0	outgoing	1	1	qokeol or ar aiin cheey
+it	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo
+it	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo
+it	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo ar
+it	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo ar
+it	f115r.24	2	0	16	0	1	qokeol or ar aiin cheey okeeeo ar chl
+it	f115r.24	2	0	either	0	1	qokeol or ar aiin cheey okeeeo ar chl
+it	f115r.24	4	0	16	0	1	ar aiin cheey okeeeo ar
+it	f115r.24	4	0	either	0	1	ar aiin cheey okeeeo ar
+it	f115r.24	4	0	16	0	1	ar aiin cheey okeeeo ar chl
+it	f115r.24	4	0	either	0	1	ar aiin cheey okeeeo ar chl
+it	f115r.24	5	0	16	0	1	aiin cheey okeeeo ar chl
+it	f115r.24	5	0	either	0	1	aiin cheey okeeeo ar chl
+it	f115r.44	6	0	8	0	1	qokain otar ar otar ytar
+it	f115r.44	6	0	either	0	1	qokain otar ar otar ytar
+it	f116r.46	2	0	16	1	0	al shey qokar okaral okey
+it	f116r.46	2	0	either	1	0	al shey qokar okaral okey

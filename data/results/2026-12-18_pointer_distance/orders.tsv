@@ -1,0 +1,7 @@
+model	gaps	possible	unique	same_initials	original	original_paths
+base	CAAAAAA	553	553	0	0	-
+base	any	5215	1224	1	0	-
+single	CAAAAAA	1715	1631	1	1	CAAAAAA/7
+single	any	13547	2430	3	1	CAAAAAA/7
+guarded	CAAAAAA	508	508	1	1	CAAAAAA/7
+guarded	any	6335	1050	3	1	CAAAAAA/7
