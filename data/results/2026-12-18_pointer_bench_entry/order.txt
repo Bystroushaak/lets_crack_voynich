@@ -1,0 +1,12 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+all {'orders': 20160, 'base': 11, 'base_any': 11, 'bench': 179, 'bench_any': 227, 'guard': 179, 'guard_any': 227, 'narrow': 179, 'narrow_any': 227}
+initials {'orders': 120, 'base': 0, 'base_any': 0, 'bench': 2, 'bench_any': 2, 'guard': 2, 'guard_any': 2, 'narrow': 2, 'narrow_any': 2}
+dar chor cheky chol okaiin chody chol dy [0, 13]
+chor cheky chol okaiin chody chol dy [0]
+cheky chol okaiin chody chol dy [12]
+chol okaiin chody chol dy [15]
+okaiin chody chol dy [0, 1, 3, 4, 6, 8, 10, 12, 13, 14, 15, 16]
+chody chol dy [0, 1, 2, 3, 4, 6, 7, 9, 11, 12, 13, 14, 15, 16]
+chol dy [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+dy [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]

@@ -1,0 +1,6 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl outside {'spans': 127390, 'old_ok': 5328, 'new_ok': 6028, 'old_unique': 4244, 'new_unique': 4843, 'lost': 0, 'lost_unique': 0, 'lost_simple': 11, 'gain': 700, 'changed': 0}
+zl examples {'spans': 9615, 'old_ok': 535, 'new_ok': 558, 'old_unique': 388, 'new_unique': 407, 'lost': 1, 'lost_unique': 0, 'lost_simple': 1, 'gain': 24, 'changed': 0}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it outside {'spans': 127311, 'old_ok': 4976, 'new_ok': 5717, 'old_unique': 4025, 'new_unique': 4671, 'lost': 0, 'lost_unique': 0, 'lost_simple': 11, 'gain': 741, 'changed': 0}
+it examples {'spans': 9623, 'old_ok': 500, 'new_ok': 524, 'old_unique': 371, 'new_unique': 391, 'lost': 1, 'lost_unique': 0, 'lost_simple': 1, 'gain': 25, 'changed': 0}

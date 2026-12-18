@@ -1,0 +1,6 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl 0 {'new_entries': 383, 'lost_entries': 0, 'base2': 1431, 'unique2': 1595, 'lost2': 0, 'blocked2': 0, 'new2': 190, 'vs_bench_loss2': 0, 'base3': 354, 'unique3': 417, 'lost3': 0, 'blocked3': 0, 'new3': 70, 'vs_bench_loss3': 0, 'matched': 433.1914682539681, 'lines': 1661, 'whole': 6, 'line_loss': 0}
+zl 1 {'new_entries': 461, 'lost_entries': 0, 'base2': 1706, 'unique2': 1906, 'lost2': 0, 'blocked2': 0, 'new2': 232, 'vs_bench_loss2': 0, 'base3': 458, 'unique3': 538, 'lost3': 0, 'blocked3': 0, 'new3': 98, 'vs_bench_loss3': 0, 'lines': 1926, 'whole': 8, 'line_loss': 0}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it 0 {'new_entries': 404, 'lost_entries': 0, 'base2': 1390, 'unique2': 1574, 'lost2': 0, 'blocked2': 0, 'new2': 207, 'vs_bench_loss2': 0, 'base3': 328, 'unique3': 395, 'lost3': 0, 'blocked3': 0, 'new3': 74, 'vs_bench_loss3': 0, 'matched': 405.31785714285706, 'lines': 1729, 'whole': 6, 'line_loss': 0}
+it 1 {'new_entries': 486, 'lost_entries': 1, 'base2': 1623, 'unique2': 1841, 'lost2': 0, 'blocked2': 0, 'new2': 245, 'vs_bench_loss2': 0, 'base3': 419, 'unique3': 505, 'lost3': 0, 'blocked3': 0, 'new3': 103, 'vs_bench_loss3': 0, 'lines': 1965, 'whole': 10, 'line_loss': 0}

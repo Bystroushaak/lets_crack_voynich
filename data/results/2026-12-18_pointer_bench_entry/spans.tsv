@@ -1,0 +1,5 @@
+src	group	spans	old_ok	new_ok	old_unique	new_unique	lost	lost_unique	lost_simple	gain	changed
+zl	outside	127390	5328	6028	4244	4843	0	0	11	700	0
+zl	examples	9615	535	558	388	407	1	0	1	24	0
+it	outside	127311	4976	5717	4025	4671	0	0	11	741	0
+it	examples	9623	500	524	371	391	1	0	1	25	0
