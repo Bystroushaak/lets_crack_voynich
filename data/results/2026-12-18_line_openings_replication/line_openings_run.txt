@@ -1,0 +1,220 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: line_openings
+registered 2026-12-18T16:41:49Z before any measurement; rule sha256 ede42718b6141dac18c7ecd4f411772421ba4dedb17e4421d460084b98feb499
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.fit_mixture",
+ "measure sha256": "6cd8fc2b6eb83dd09ab9aa090999b2254edb8b4c4e1acd4bab6fcf346134e345",
+ "name": "line_openings",
+ "plant": null,
+ "rule": {
+  "changes": "after a first control-only run (manuscript not measured): all-select plants on paragraph openings gave raw pi 0.17\nto 0.25 (rare p/t/k/f words missing from the other half's vocabulary are explained as sign + common rest); the check\nis now on the share calibrated by separate all-select and all-add plants, the verdict was already on that scale",
+  "checks": [],
+  "holds": "share_low >= 0.2",
+  "power": null,
+  "prediction": "plants: fitted pi returns 0 / 0.25 / 0.5 / 0.75 / 1 within 0.15 in every stratum; ordinary openings (negative) <= 0.15\nnulls (second word, random interior word): pi <= 0.15\nmanuscript, paragraph openings: mostly add, calibrated share >= 0.7 (p, t, k, f before ordinary words; A21 45 %)\nmanuscript, other line openings: a mixture, calibrated share 0.3 to 0.6, A above B (lobsterflo: addition in A only)\nline above (R): A about 0.45-0.55, B about 0.6; the deficit is no weaker for select-like openings than for add-like\n(I46: the avoidance belongs to the first sign as such)\nverdict per stratum: add if the bootstrap interval of the calibrated share lies above 0.8, select if below 0.2,\nmixture if it lies inside 0.2 to 0.8, otherwise undecided",
+  "show": [
+   "pi",
+   "share",
+   "share_low",
+   "share_high"
+  ]
+ },
+ "script": "line_openings.py",
+ "script sha256": "af1c1f70e6399e03baa3b9d492c64a28278263304f3adf58accbb114caeb4029",
+ "seed": 20261218,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "70bc7806c47235c068384960b107801600c5d989d93223e0a3624e7e79a0b5f4"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  plants: fitted pi returns 0 / 0.25 / 0.5 / 0.75 / 1 within 0.15 in every stratum; ordinary openings (negative) <= 0.15
+  nulls (second word, random interior word): pi <= 0.15
+  manuscript, paragraph openings: mostly add, calibrated share >= 0.7 (p, t, k, f before ordinary words; A21 45 %)
+  manuscript, other line openings: a mixture, calibrated share 0.3 to 0.6, A above B (lobsterflo: addition in A only)
+  line above (R): A about 0.45-0.55, B about 0.6; the deficit is no weaker for select-like openings than for add-like
+  (I46: the avoidance belongs to the first sign as such)
+  verdict per stratum: add if the bootstrap interval of the calibrated share lies above 0.8, select if below 0.2,
+  mixture if it lies inside 0.2 to 0.8, otherwise undecided
+changes of the tool after an earlier look (known before this run):
+  after a first control-only run (manuscript not measured): all-select plants on paragraph openings gave raw pi 0.17
+  to 0.25 (rare p/t/k/f words missing from the other half's vocabulary are explained as sign + common rest); the check
+  is now on the share calibrated by separate all-select and all-add plants, the verdict was already on that scale
+
+== Control: planted openings in the manuscript's own lines (default reading) ==
+raw pi and calibrated share, median of 3 plants; calibration by 3 separate all-select and all-add plants
+pass = calibrated median within 0.15 of the planted share; ordinary (negative) on the calibrated scale <= 0.15
+stratum          select / add calib           add 0.0          add 0.25           add 0.5          add 0.75           add 1.0          ordinary
+A line                  0.05 / 0.99      0.06 -> 0.01      0.29 -> 0.25      0.52 -> 0.49      0.77 -> 0.77      0.99 -> 0.99     0.04 -> -0.01
+A paragraph             0.25 / 0.99     0.23 -> -0.02      0.41 -> 0.22      0.59 -> 0.46      0.86 -> 0.82      0.99 -> 0.99     0.04 -> -0.28
+B line                  0.06 / 1.00      0.06 -> 0.00      0.29 -> 0.25      0.53 -> 0.51      0.76 -> 0.75      1.00 -> 1.00     0.03 -> -0.02
+B paragraph             0.18 / 1.00      0.18 -> 0.01      0.37 -> 0.24      0.60 -> 0.51      0.80 -> 0.76      1.00 -> 1.00     0.03 -> -0.18
+control: passed
+
+== Manuscript, reading remotefox ==
+existence among interior words of the other half: whole form, without first unit (n)
+  A: line 59% 78% (1308); paragraph 23% 54% (218); interior 76% 69% (8147)
+  B: line 69% 80% (1967); paragraph 26% 62% (477); interior 84% 65% (18180)
+held-out bits per opening (lower is better): ordinary / select / add / fixed 50:50 (Bouchard's rules); fitted select / fitted add / fitted mixture
+  A line      n  1308: 14.64 / 14.45 / 14.83 / 13.07 / 14.42 / 14.29 / 12.90
+  A paragraph n   218: 23.11 / 22.52 / 20.15 / 19.95 / 22.61 / 20.11 / 20.04
+  B line      n  1967: 13.73 / 13.12 / 14.80 / 12.19 / 13.09 / 13.56 / 11.92
+  B paragraph n   477: 21.80 / 21.10 / 18.47 / 18.05 / 21.14 / 18.24 / 17.94
+fitted add share pi [95 % page bootstrap]; nulls: second word, random interior word (mean of seeds); calibrated share = (pi - select plant) / (add plant - select plant)
+  A line      n  1308: pi 0.375 [0.340 0.408]  null second 0.103  null shuffled 0.115  calibrated 0.34 [0.31 0.38]  -> mixture
+  A paragraph n   218: pi 0.772 [0.670 0.854]  null second 0.158  null shuffled 0.205  calibrated 0.70 [0.57 0.81]  -> undecided
+  B line      n  1967: pi 0.329 [0.299 0.360]  null second 0.055  null shuffled 0.068  calibrated 0.29 [0.26 0.32]  -> mixture
+  B paragraph n   477: pi 0.722 [0.655 0.787]  null second 0.159  null shuffled 0.140  calibrated 0.66 [0.58 0.74]  -> mixture
+per sign (>= 20 openings): n, mean posterior add, unexplained by both
+  A line: `o` 263 add 0.34 none 56; `d` 232 add 0.33 none 21; `y` 227 add 0.70 none 40; `q` 201 add 0.18 none 32; `sh` 98 add 0.16 none 11; `s` 96 add 0.49 none 19; `t` 79 add 0.55 none 17; `ch` 71 add 0.21 none 11
+  A paragraph: `p` 75 add 0.86 none 36; `t` 54 add 0.80 none 23; `k` 45 add 0.72 none 22
+  B line: `d` 369 add 0.41 none 27; `y` 345 add 0.49 none 55; `s` 301 add 0.34 none 22; `q` 291 add 0.03 none 23; `o` 247 add 0.21 none 44; `t` 139 add 0.61 none 27; `sh` 85 add 0.20 none 12; `l` 58 add 0.51 none 6; `ch` 58 add 0.06 none 3; `p` 41 add 0.67 none 4
+  B paragraph: `p` 256 add 0.78 none 97; `t` 108 add 0.87 none 31; `k` 33 add 0.67 none 16; `q` 21 add 0.17 none 1
+line above, continuation lines, paragraphs with n >= 3: observed / expected matches = R; split by the lower opening
+  A: all 58 / 145.9 = 0.40; unscored 13 / 26.3 = 0.49; select-like 24 / 75.5 = 0.32; add-like 21 / 44.1 = 0.48
+  B: all 134 / 210.7 = 0.64; add-like 38 / 56.3 = 0.67; select-like 78 / 130.5 = 0.60; unscored 18 / 23.9 = 0.75
+
+== Manuscript, reading zl ==
+existence among interior words of the other half: whole form, without first unit (n)
+  A: line 59% 78% (1308); paragraph 23% 53% (218); interior 77% 69% (8162)
+  B: line 69% 80% (1967); paragraph 26% 62% (477); interior 84% 65% (18188)
+held-out bits per opening (lower is better): ordinary / select / add / fixed 50:50 (Bouchard's rules); fitted select / fitted add / fitted mixture
+  A line      n  1308: 14.65 / 14.47 / 14.81 / 13.07 / 14.43 / 14.27 / 12.89
+  A paragraph n   218: 23.12 / 22.54 / 20.22 / 20.01 / 22.63 / 20.18 / 20.11
+  B line      n  1967: 13.73 / 13.12 / 14.79 / 12.17 / 13.08 / 13.53 / 11.91
+  B paragraph n   477: 21.80 / 21.10 / 18.47 / 18.05 / 21.14 / 18.24 / 17.94
+fitted add share pi [95 % page bootstrap]; nulls: second word, random interior word (mean of seeds); calibrated share = (pi - select plant) / (add plant - select plant)
+  A line      n  1308: pi 0.379 [0.337 0.415]  null second 0.102  null shuffled 0.117  calibrated 0.35 [0.30 0.38]  -> mixture
+  A paragraph n   218: pi 0.766 [0.661 0.856]  null second 0.158  null shuffled 0.206  calibrated 0.70 [0.56 0.82]  -> undecided
+  B line      n  1967: pi 0.330 [0.300 0.364]  null second 0.055  null shuffled 0.069  calibrated 0.29 [0.26 0.33]  -> mixture
+  B paragraph n   477: pi 0.722 [0.663 0.792]  null second 0.159  null shuffled 0.139  calibrated 0.66 [0.59 0.75]  -> mixture
+per sign (>= 20 openings): n, mean posterior add, unexplained by both, A21 marked
+  A line: `o` 263 add 0.34 none 57 A21 0; `d` 232 add 0.34 none 20 A21 80; `y` 227 add 0.71 none 41 A21 109; `q` 201 add 0.17 none 33 A21 0; `sh` 98 add 0.16 none 11 A21 0; `s` 96 add 0.49 none 19 A21 43; `t` 79 add 0.55 none 17 A21 56; `ch` 71 add 0.23 none 10 A21 0
+  A paragraph: `p` 75 add 0.86 none 36 A21 39; `t` 54 add 0.80 none 23 A21 30; `k` 45 add 0.70 none 22 A21 22
+  B line: `d` 369 add 0.41 none 26 A21 129; `y` 345 add 0.49 none 55 A21 125; `s` 302 add 0.35 none 22 A21 105; `q` 291 add 0.03 none 21 A21 0; `o` 247 add 0.21 none 44 A21 0; `t` 139 add 0.61 none 27 A21 100; `sh` 85 add 0.20 none 12 A21 0; `l` 58 add 0.51 none 6 A21 0; `ch` 58 add 0.05 none 3 A21 0; `p` 41 add 0.67 none 4 A21 35
+  B paragraph: `p` 256 add 0.78 none 97 A21 143; `t` 108 add 0.87 none 31 A21 58; `k` 33 add 0.67 none 16 A21 12; `q` 21 add 0.17 none 1 A21 0
+line above, continuation lines, paragraphs with n >= 3: observed / expected matches = R; split by the lower opening
+  A: all 58 / 145.9 = 0.40; unscored 14 / 26.6 = 0.53; select-like 24 / 75.1 = 0.32; add-like 20 / 44.1 = 0.45
+  B: all 135 / 210.9 = 0.64; add-like 40 / 56.9 = 0.70; select-like 78 / 130.6 = 0.60; unscored 17 / 23.5 = 0.72
+
+== Examples (default reading) ==
+locus | opening | sign + rest | rest as interior word (count, other half) | whole as interior word | posterior add
+  A line, most add-like:
+    f24v.11.1 | ydaiin | y + daiin | daiin 163 | ydaiin 0 | 1.00
+    f35v.16.1 | ydaiin | y + daiin | daiin 163 | ydaiin 0 | 1.00
+    f53v.3.1 | ydaiin | y + daiin | daiin 163 | ydaiin 0 | 1.00
+    f54v.9.1 | ydaiin | y + daiin | daiin 163 | ydaiin 0 | 1.00
+    f8r.21.1 | schol | s + chol | chol 131 | schol 0 | 1.00
+    f20r.4.1 | ochol | o + chol | chol 131 | ochol 0 | 1.00
+  A line, most select-like:
+    f25r.6.1 | okal | o + kal | kal 0 | okal 24 | 0.00
+    f90v1.9.1 | sheor | sh + eor | eor 0 | sheor 14 | 0.00
+    f88r.21.1 | teol | t + eol | eol 0 | teol 2 | 0.00
+    f96r.11.1 | teol | t + eol | eol 0 | teol 2 | 0.00
+    f87r.13.1 | keor | k + eor | eor 0 | keor 3 | 0.00
+    f49r.18.1 | sheor | sh + eor | eor 0 | sheor 6 | 0.00
+  A line, explained by neither:
+    f1r.3.1 | syaiir | s + yaiir | yaiir 0 | syaiir 0 | -
+    f1r.13.1 | shoy | sh + oy | oy 0 | shoy 0 | -
+    f1v.8.1 | okolshol | o + kolshol | kolshol 0 | okolshol 0 | -
+    f1v.10.1 | taor | t + aor | aor 0 | taor 0 | -
+  A paragraph, most add-like:
+    f28v.1.1 | kshol | k + shol | shol 61 | kshol 0 | 1.00
+    f8r.1.1 | pshol | p + shol | shol 45 | pshol 0 | 1.00
+    f11r.1.1 | tshol | t + shol | shol 45 | tshol 0 | 1.00
+    f23r.6.1 | tshol | t + shol | shol 45 | tshol 0 | 1.00
+    f89r1.19.1 | pshol | p + shol | shol 45 | pshol 0 | 1.00
+    f3r.11.1 | pcheol | p + cheol | cheol 36 | pcheol 0 | 1.00
+  A paragraph, most select-like:
+    f6r.1.1 | foar | f + oar | oar 0 | foar 1 | 0.00
+    f4v.7.1 | torchy | t + orchy | orchy 0 | torchy 1 | 0.00
+    f89v1.5.1 | koldal | k + oldal | oldal 0 | koldal 1 | 0.00
+    f89r1.6.1 | qoar | q + oar | oar 0 | qoar 1 | 0.00
+    f101v.25.1 | daiin | d + aiin | aiin 38 | daiin 163 | 0.00
+    f89v2.15.1 | sor | s + or | or 33 | sor 5 | 0.00
+  A paragraph, explained by neither:
+    f1r.1.1 | fachys | f + achys | achys 0 | fachys 0 | -
+    f1v.1.1 | kchsy | k + chsy | chsy 0 | kchsy 0 | -
+    f1v.5.1 | potoy | p + otoy | otoy 0 | potoy 0 | -
+    f2r.1.1 | kydainy | k + ydainy | ydainy 0 | kydainy 0 | -
+  B line, f66r:
+    f66r.51.1 | sair | s + air | air 17 | sair 4 | 0.03
+    f66r.52.1 | ykshedy | y + kshedy | kshedy 0 | ykshedy 0 | -
+    f66r.53.1 | shdy | sh + dy | dy 40 | shdy 18 | 0.05
+    f66r.54.1 | qokeeody | q + okeeody | okeeody 4 | qokeeody 5 | 0.00
+    f66r.55.1 | ykeeody | y + keeody | keeody 3 | ykeeody 1 | 0.08
+    f66r.56.1 | dsheol | d + sheol | sheol 28 | dsheol 1 | 0.50
+    f66r.58.1 | dsholdaiir | d + sholdaiir | sholdaiir 0 | dsholdaiir 0 | -
+    f66r.59.1 | qocheky | q + ocheky | ocheky 0 | qocheky 0 | -
+    f66r.60.1 | shor | sh + or | or 103 | shor 7 | 0.27
+    f66r.61.1 | qokchey | q + okchey | okchey 5 | qokchey 10 | 0.00
+    f66r.62.1 | ol | o + l | l 62 | ol 189 | 0.02
+    f66r.64.1 | dalcheeeky | d + alcheeeky | alcheeeky 0 | dalcheeeky 0 | -
+    f66r.65.1 | dorshedy | d + orshedy | orshedy 0 | dorshedy 0 | -
+    f66r.66.1 | shor | sh + or | or 103 | shor 7 | 0.27
+    f66r.68.1 | sair | s + air | air 17 | sair 4 | 0.03
+    f66r.69.1 | tosheo | t + osheo | osheo 0 | tosheo 0 | -
+    f66r.71.1 | raiir | r + aiir | aiir 13 | raiir 1 | 0.31
+    f66r.72.1 | sshedy | s + shedy | shedy 177 | sshedy 1 | 0.57
+    f66r.73.1 | ysheeod | y + sheeod | sheeod 1 | ysheeod 0 | 1.00
+    f66r.74.1 | ydaiin | y + daiin | daiin 105 | ydaiin 0 | 1.00
+    f66r.75.1 | tcheo | t + cheo | cheo 16 | tcheo 2 | 0.17
+    f66r.76.1 | daiin | d + aiin | aiin 171 | daiin 105 | 0.06
+    f66r.77.1 | qokey | q + okey | okey 16 | qokey 39 | 0.00
+    f66r.78.1 | dor | d + or | or 103 | dor 6 | 0.38
+    f66r.79.1 | sheol | sh + eol | eol 0 | sheol 28 | 0.00
+    f66r.80.1 | daiin | d + aiin | aiin 171 | daiin 105 | 0.06
+    f66r.81.1 | lchey | l + chey | chey 99 | lchey 19 | 0.23
+  B line, most add-like:
+    f77v.37.1 | schedy | s + chedy | chedy 220 | schedy 0 | 1.00
+    f80v.3.1 | schedy | s + chedy | chedy 220 | schedy 0 | 1.00
+    f76v.2.1 | sshedy | s + shedy | shedy 216 | sshedy 0 | 1.00
+    f79v.41.1 | yshedy | y + shedy | shedy 216 | yshedy 0 | 1.00
+    f80v.24.1 | yshedy | y + shedy | shedy 216 | yshedy 0 | 1.00
+    f82v.23.1 | yshedy | y + shedy | shedy 216 | yshedy 0 | 1.00
+  B line, most select-like:
+    f108r.9.1 | cthey | cth + ey | ey 0 | cthey 7 | 0.00
+    f31r.8.1 | shedy | sh + edy | edy 0 | shedy 216 | 0.00
+    f84v.33.1 | shedy | sh + edy | edy 0 | shedy 216 | 0.00
+    f86v5.3.1 | shedy | sh + edy | edy 0 | shedy 216 | 0.00
+    f116r.35.1 | shedy | sh + edy | edy 0 | shedy 216 | 0.00
+    f43v.2.1 | shedy | sh + edy | edy 0 | shedy 177 | 0.00
+  B line, explained by neither:
+    f26r.9.1 | tcheoshy | t + cheoshy | cheoshy 0 | tcheoshy 0 | -
+    f26r.10.1 | shese | sh + ese | ese 0 | shese 0 | -
+    f26v.2.1 | saraiir | s + araiir | araiir 0 | saraiir 0 | -
+    f26v.4.1 | yckheody | y + ckheody | ckheody 0 | yckheody 0 | -
+  B paragraph, f66r:
+    f66r.50.1 | pdaiin | p + daiin | daiin 105 | pdaiin 1 | 0.68
+    f66r.57.1 | tocpheey | t + ocpheey | ocpheey 0 | tocpheey 0 | -
+    f66r.63.1 | pchof | p + chof | chof 0 | pchof 0 | -
+    f66r.67.1 | psheody | p + sheody | sheody 15 | psheody 0 | 1.00
+    f66r.70.1 | todeeey | t + odeeey | odeeey 0 | todeeey 0 | -
+  B paragraph, most add-like:
+    f77r.38.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+    f79r.21.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+    f103v.1.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+    f103v.20.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+    f107v.43.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+    f113v.42.1 | pol | p + ol | ol 189 | pol 0 | 1.00
+  B paragraph, most select-like:
+    f46r.6.1 | tedy | t + edy | edy 0 | tedy 20 | 0.00
+    f84r.36.1 | shey | sh + ey | ey 0 | shey 95 | 0.00
+    f31v.1.1 | podair | p + odair | odair 0 | podair 1 | 0.00
+    f108r.31.1 | keol | k + eol | eol 0 | keol 4 | 0.00
+    f94v.5.1 | tedain | t + edain | edain 0 | tedain 2 | 0.00
+    f107r.4.1 | teeody | t + eeody | eeody 0 | teeody 2 | 0.00
+  B paragraph, explained by neither:
+    f31r.1.1 | keedey | k + eedey | eedey 0 | keedey 0 | -
+    f31r.6.1 | tshokeody | t + shokeody | shokeody 0 | tshokeody 0 | -
+    f34r.1.1 | pcheoepchy | p + cheoepchy | cheoepchy 0 | pcheoepchy 0 | -
+    f39r.1.1 | tedo | t + edo | edo 0 | tedo 0 | -
