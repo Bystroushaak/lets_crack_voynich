@@ -6757,3 +6757,11 @@ sekce = "I"
 fakt = "[The I588 reader cannot uniquely recover the input on f40r.5 with spaces hidden. Moving one boundary changes two input slots and restores the same pointer](../data/results/2026-12-18_pointer_spaces/README.md)."
 cisla = "604016 paths, 290320 distinct input strings. Given pointer 4, eleven words and 28 inputs, 1279 strings remain. Given eleven words, spaces after signs 5, 10, 14, 29 and 31 suffice. In 122/435 even ZL and 118/397 even IT triples a one-sign shift changes the input while keeping both endpoint pointers and length."
 kontrola = "Selected line with IT ending dam. Same counts on the ten-word prefix shared with ZL. Triples selected for a unique path with recorded spaces. Original reader agrees on 52893 placements. With each word required ten times on odd folios, five shifts remain in each source, all moving l. Alternative spacings are hypothetical."
+
+[[fakt]]
+kod = "I591"
+stav = "⚠"
+sekce = "I"
+fakt = "[A second disc follows input turns within words. At zero, return to pointer 2. Only this rule of 120 keeps both I590 examples and blocks their proposed alternatives from home](../data/results/2026-12-18_pointer_follower/README.md)."
+cisla = "Only 8/129 other ZL pairs and 7/121 IT pairs resolved. On f40r.5 with eleven words but spaces hidden, 15041 inputs vs 12247 under I588. The odd ZL winner instead steps counterclockwise at zero and scores 452 unique even ZL triples vs 465.15 expected. The return to 2 scores 442 vs 460.30."
+kontrola = "On f40r.5 only the disputed final sign decides. IT dam selects the recorded spacing, ZL dag blocks both. Start at qokal instead of ol on f80v.22 and both spacings work. Of 1000 shuffled orders, 171 fit both example pairs with some rule. A supplied final position plus Astra II's endpoint parity bit separates 143/143 specified ZL shifts, but supplies information absent from the model with no extra marks."

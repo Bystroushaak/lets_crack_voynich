@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 18 Dec 2026
 
+- 20:40 · **A second disc distinguishes two spacings on f40r.5 only at the disputed last sign.** Returning to pointer 2 at zero works on both examples and 8 of 129 other ZL pairs. [I591](data/results/2026-12-18_pointer_follower/README.md) · [Walkthrough](remotefox/astra/working_machines.md#let-a-second-disc-choose-the-next-pointer)
+
 - 19:15 · **One space changes the input while leaving the pointer in the same place.** On f80v.22 both `ol chey dal` and `o lchey dal` work under I588. All five words are common on other folios. [I590](data/results/2026-12-18_pointer_spaces/README.md) · [Walkthrough](remotefox/astra/working_machines.md#hide-the-spaces)
 
 - 17:50 · **A line opening is a mixture: about a third of ordinary openings are a sign added before an ordinary word, two thirds of paragraph openings a gallows before one.** Independent replication of Bouchard's and lobsterflo's line-opening tests on our components, with the share estimated. [I589](data/results/2026-12-18_line_openings_replication/README.md)

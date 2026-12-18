@@ -600,3 +600,57 @@ about what the scribe wrote.
 
 [I590 counts the alternatives](../../data/results/2026-12-18_pointer_spaces/README.md)
 and shows which five spaces suffice on f40r.5 if you know the word count.
+
+### Let a second disc choose the next pointer
+
+Here is a way to distinguish both pairs above without writing an extra
+mark. It depends on where the writer starts the second disc.
+
+1. Add a disc with positions 0 to 16. Put its zero at a fixed mark.
+   Use the same input slots and pointers as in section 13.
+2. Hold the second disc still while aiming for the first letter of
+   each word. For the remaining letters let it turn with the input
+   dial. Moving from slot 10 to slot 14 advances it four ticks.
+   Count a whole quarter of 17 slots as one circuit.
+3. At a space, look at the mark. **If it shows zero, start the next
+   word on pointer 2.** Otherwise keep the last pointer. Inputs 10
+   and 13 still take priority and start on pointer 1.
+
+Start the f80v.22 example on pointer 1 with the second disc at zero.
+
+| Write | Input slots | Second disc after word | Next pointer before overrides |
+|---|---|---:|---:|
+| ol | 10 14 | 4 | 4 |
+| chey | 12 4 16 | 8 | 2 |
+| dal | 11 | 8 | 2 |
+
+Try stopping after `o` instead. You have aimed once and the second
+disc is still at zero. The next word now starts on pointer 2. Slot 7
+there gives `rok`, so you cannot use it to start `lchey` with `l`.
+
+For f40r.5, start at zero before `lokar`. Its first and last inputs
+are both 14, so the disc comes home. Your finger is already on 2.
+By the end of `chedy` the disc shows 1. Follow the two readings from
+there, using a slash for a space.
+
+| Reading | Input slots | Disc after each word | Pointer for the following `ar` |
+|---|---|---|---:|
+| qokchd / ar | 1 16 12 10 / 3 | 10, 10 | 3 |
+| qokch / dar | 1 16 12 / 7 12 | 12, 0 | 2 |
+
+The second reading brings the disc home. You can still write `ar`
+on pointer 2 by using slot 14. Now write `or` with inputs 10 and 10
+in both readings. Both finish on pointer 4. The second disc still
+shows 10 in the first reading and zero in the second.
+
+**Only the last sign settles the choice.** With 10 showing, use
+pointer 4 for `da` and 3 for `m`. At zero you must start on 2,
+which offers `dal` or `dar`. So the IT ending `dam` selects the
+recorded spacing. The ZL ending `dag` blocks both. Cover that
+last sign and both spacings work.
+
+**Where it breaks.** The short example starts at the third word of
+f80v.22. Begin one word earlier at `qokal` and both spacings work.
+On f40r.5, hide all spaces and supply the word count. The new rule
+actually increases the number of possible input strings from 12,247
+to 15,041. [I591 tests all 120 rules and the remaining examples](../../data/results/2026-12-18_pointer_follower/README.md).

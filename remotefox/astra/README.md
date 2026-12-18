@@ -142,6 +142,12 @@ has 1,279 different input strings even with its starting pointer,
 word count and input length given. [I590](../../data/results/2026-12-18_pointer_spaces/README.md)
 shows how moving one space can change one input on f80v.22.
 
+[Turn a second disc inside each word](working_machines.md#let-a-second-disc-choose-the-next-pointer).
+Returning to pointer 2 at zero distinguishes both example pairs.
+Hiding the last sign on f40r.5 or starting one word earlier on
+f80v.22 undoes the result.
+[I591](../../data/results/2026-12-18_pointer_follower/README.md)
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
