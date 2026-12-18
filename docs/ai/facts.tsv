@@ -848,3 +848,4 @@ I586	⚠	I	A fitted 17.5 degree reader can write qokain and qokaiin by changing 
 I587	✖	I	The I586 reader does not usefully recover a hidden i count between a and n. Both one and two fit all 527 masked qoka?n positions in ZL	2026-12-18_pointer_count
 I588	⚠	I	Hold the last pointer across a space except before inputs 10 or 13, which select pointer 1. This writes all eleven words of f40r.5 in IT and canonical REVA in 28 inputs	2026-12-18_pointer_handoff
 I589	✔	E	A line opening is a mixture of an added sign and a word selected for its first sign	2026-12-18_line_openings_replication
+I590	✖	I	The I588 reader cannot uniquely recover the input on f40r.5 with spaces hidden. Moving one boundary changes two input slots and restores the same pointer	2026-12-18_pointer_spaces
