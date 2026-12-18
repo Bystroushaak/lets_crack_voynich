@@ -2,7 +2,14 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-976 runs, 46 family envelopes; result written for 666, "not written" for 310.
+979 runs, 46 family envelopes; result written for 669, "not written" for 310.
+
+## 2026-12-18
+
+| run | family | verdict | FAKTA | script |
+|---|---|---|---|---|
+| [i586_reader_limits](2026-12-18_i586_reader_limits/README.md) | — | exploratory | — | `data/results/2026-12-18_i586_reader_limits/matched.py` |
+| [pointer_count](2026-12-18_pointer_count/README.md) | astra | no | I587 | `data/results/2026-12-18_pointer_count/train.py` |
 
 ## 2026-12-17
 
@@ -18,6 +25,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [bench_o](2026-12-17_bench_o/README.md) | astra | open | I578 | `data/results/2026-12-17_bench_o/compare.py` |
 | [bench_order](2026-12-17_bench_order/README.md) | astra | open | I576 | `data/results/2026-12-17_bench_order/order.py` |
 | [centre_threshold](2026-12-17_centre_threshold/README.md) | — | undecided | — | `data/results/2026-12-17_centre_threshold/replay.py` |
+| [circular_order_controls](2026-12-17_circular_order_controls/README.md) | — | exploratory | — | `data/results/2026-12-17_circular_order_controls/check.py` |
 | [contact_budget](2026-12-17_contact_budget/README.md) | astra | open | I571 | `data/results/2026-12-17_contact_budget/capacity.py` |
 | [copy_memory](2026-12-17_copy_memory/README.md) | astra | open | I570 | `data/results/2026-12-17_copy_memory/counts.py` |
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
