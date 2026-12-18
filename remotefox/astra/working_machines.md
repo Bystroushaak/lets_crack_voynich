@@ -3,6 +3,11 @@
 These are ciphers you can run in both directions. Each entry shows how
 to use the machine and where its output disagrees with the manuscript.
 
+> !! **[Turn the wheel by hand](../../tools/wheel_by_hand/index.html)** in five interactive examples.
+> Try writing `aut ut ad` from position 34, then carry the setting forward
+> from the two preceding words on f81r.22. The keys were fitted to short
+> passages. Watch what happens to the first `a` when the start changes.
+
 ## 1. Turn both discs, return one
 
 **Why this version falls short.** It recovered all 1,200 test letters,

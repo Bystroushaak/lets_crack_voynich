@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn the f57v wheel · Voynich</title>
+<meta name="description" content="Five hand-operated examples of experimental keys for the Voynich manuscript. Step through the writing and compare it with the page.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #fbfaf6; --panel: #f2efe7; --text: #22201c; --muted: #625e54;
+  --line: #d7d1c4; --tick: #908779; --accent: #8a4b12; --wash: #f3e5cf;
+  --finger: #056460; --tint: #d8ece6; --wrong: #a3312c; --error: #f8dfd8;
+  --mono: ui-monospace, "DejaVu Sans Mono", monospace;
+  --sans: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181a; --panel: #1f2124; --text: #e3dfd6; --muted: #b8b2a7;
+    --line: #47484c; --tick: #948e82; --accent: #e8ad6b; --wash: #453221;
+    --finger: #86d6c9; --tint: #193937; --wrong: #ffa498; --error: #4a2526;
+  }
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0 auto; padding: 0 clamp(12px, 4vw, 48px) 2rem; max-width: 1152px;
+  background: var(--bg); color: var(--text); font: 17px/1.53 Georgia, "Noto Serif", "DejaVu Serif", serif;
+}
+h1, h2, p, figure { margin: 0 }
+h1, h2 { font-weight: 500; line-height: 1.15; text-wrap: balance }
+h1 { font-size: clamp(1.9rem, 4.1vw, 3rem); margin: .55em 0 .22em; letter-spacing: -.025em }
+h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem) }
+a, summary { color: var(--accent); text-underline-offset: .18em }
+a:hover { text-decoration-thickness: 2px }
+code, .word, .number { font-family: var(--mono); font-variant-ligatures: none }
+code { font-size: .92em; overflow-wrap: anywhere }
+p { max-width: 85ch }
+header, .heading, .scale, .buttons, .row, .legend, .options, .links, .keys, nav {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .7rem;
+}
+header, .heading, .buttons, .row, .scale { justify-content: space-between }
+header, nav, button, .label, .legend, .links, .option, .scale, summary, table {
+  font: 500 .88rem/1.4 var(--sans);
+}
+header { padding: .65rem 0; border-bottom: 1px solid var(--line) }
+header a { text-decoration: none }
+header a:hover { text-decoration: underline }
+.crumb { color: var(--muted); margin: 0 .45rem }
+button, .option {
+  appearance: none; padding: .52rem .76rem; background: var(--bg); color: var(--text);
+  border: 1px solid var(--tick); border-radius: .38rem; cursor: pointer;
+}
+button[aria-pressed="true"], .option[aria-current="page"] {
+  border-color: var(--finger); background: var(--tint); color: var(--finger); box-shadow: inset 0 0 0 1px;
+}
+button:disabled { opacity: .48; cursor: default }
+button:not(:disabled):hover, .option:hover { border-color: var(--finger); text-decoration: underline; text-underline-offset: .17em }
+button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 3px;
+}
+#language { padding: .38rem .72rem; color: var(--accent); border: 1px solid var(--line) }
+#intro { color: var(--muted) }
+nav { margin: 1.25rem 0; gap: .45rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--line) }
+.option { text-decoration: none; border-color: var(--line); background: var(--panel); text-align: center }
+.heading { margin: .25rem 0 .6rem }
+.stage {
+  display: grid; align-items: center; grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+  gap: clamp(1rem, 4vw, 4rem); margin: .4rem 0 1.45rem;
+}
+figure { width: min(100%, 470px); margin: 0 auto }
+#dial { display: block; width: 100%; height: auto; font-family: var(--mono); font-variant-ligatures: none }
+.legend { justify-content: center; gap: .4rem 1rem; text-align: center; color: var(--muted); font-size: .82rem }
+.legend span { display: inline-flex; gap: .4rem; align-items: center }
+.legend span::before { content: ""; height: .7rem; width: .7rem; background: var(--finger); border-radius: 50% }
+.legend span + span::before { border-radius: 1px; background: var(--accent) }
+.legend.double span:first-child::before { border-radius: 1px }
+.legend.double span + span::before { border-radius: 50% }
+.panel { display: grid; min-width: 0; gap: .95rem }
+.options, .keys { gap: .4rem }
+.label, .scale, th { color: var(--muted); font-size: .81rem }
+#sample, .block { display: grid; gap: .55rem; min-width: 0 }
+.block { gap: .2rem }
+.word {
+  font-size: clamp(1rem, 2.1vw, 1.26rem); line-height: 1.5; overflow-wrap: anywhere; min-width: 0;
+}
+mark { background: var(--tint); color: var(--finger); font-weight: bold; text-decoration: underline; text-underline-offset: .18em }
+.wrong { color: var(--wrong) }
+mark.wrong { background: var(--error) }
+.row { justify-content: flex-start }
+.row .number { margin-left: auto }
+.row button { min-width: 5.85rem }
+.row .word { font-size: 1rem }
+.keys button { font: 500 1.1rem var(--mono); min-width: 2.6rem }
+.keys button:nth-child(3) { margin-left: .5rem }
+table { width: 100%; border-collapse: collapse; font-weight: 400; font-variant-numeric: tabular-nums }
+th, td { padding: .23rem .5rem; border-bottom: 1px solid var(--line); text-align: left }
+td { font: .97rem/1.45 var(--mono) }
+th { font-weight: 500 }
+.changed { background: var(--wash); color: var(--accent) }
+.selected { font-weight: bold; background: var(--tint); color: var(--finger) }
+#stepper { border-bottom: 1px solid var(--line); padding-bottom: .75rem }
+#status { font-size: 1rem; min-height: 3.06em; margin-top: .6rem }
+#range { margin: .15rem 0 .5rem; width: 100%; height: 1.5rem; accent-color: var(--finger); cursor: pointer }
+#next { background: var(--finger); color: var(--bg); border-color: var(--finger) }
+.buttons { flex-wrap: nowrap; gap: .35rem }
+.buttons button { min-height: 2.75rem }
+#finding { padding: .9rem 1.15rem; background: var(--panel); border-left: 3px solid var(--accent) }
+details { margin-top: 1rem; border-bottom: 1px solid var(--line); padding-bottom: 1rem }
+summary { cursor: pointer; padding: .4rem 0; font-size: .98rem }
+#method { display: grid; gap: .75rem; margin: .6rem 0 }
+.key-grid { display: grid; gap: .8rem 1.4rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)) }
+.key-grid th, .key-grid td { padding: .34rem .42rem }
+.key-grid td { font-size: .88rem }
+#method .block { gap: .35rem }
+@media (max-width: 800px) {
+  .stage { grid-template-columns: minmax(0, 1fr); gap: 1.1rem }
+  figure { width: min(100%, 365px) }
+  body { max-width: 620px }
+  .panel { gap: .75rem }
+  header { gap: .35rem }
+  .heading { margin-top: .3rem }
+  #intro { font-size: .96rem }
+  nav { padding-bottom: .85rem; margin: .9rem 0; gap: .35rem }
+  nav a.option { flex: 1 1 auto; padding: .48rem .6rem }
+  #status { min-height: 0 }
+}
+@media (max-width: 480px) {
+  body { font-size: 16px }
+  #dial { max-width: 324px; margin: auto }
+  .crumb { margin: 0 .2rem }
+  header, #language { font-size: .8rem }
+  .row { gap: .5rem }
+  .row button { min-width: 5rem }
+  button, .option { padding: .5rem .62rem }
+  .keys button { min-width: 2.5rem }
+  .word { font-size: 1rem }
+}
+@media (pointer: coarse) {
+  button, nav a.option { min-height: 44px }
+  nav a.option { display: grid; place-items: center }
+  .keys button { min-width: 44px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div><a href="../../index.html">Voynich</a><span class="crumb">/</span><a id="guide" href="../../site/d/remotefox/astra/working_machines.html">Working machines</a></div>
+  <button type="button" id="language" lang="cs" hidden>Česky</button>
+</header>
+<main>
+  <h1 id="title">Turn the f57v wheel</h1>
+  <p id="intro">Try five examples using the 68 positions on <a href="../../site/g/i/data/scans/f57v.jpg.html">f57v</a>. We chose the letters and rules to fit short passages. The manuscript’s language remains unknown.</p>
+  <noscript><p>Enable JavaScript to turn the wheel, or follow the illustrated examples in <a href="../../site/d/remotefox/astra/working_machines.html">Working machines</a>.</p></noscript>
+  <div id="interactive" hidden>
+    <nav id="choices" aria-label="Examples">
+      <a class="option" href="#aut">aut ut ad</a>
+      <a class="option" href="#dain">dain / daiin</a>
+      <a class="option" href="#qokol">f88r.27 · qokol</a>
+      <a class="option" href="#ad-uno">f66r.54 · ad uno</a>
+      <a class="option" href="#qokeey">f66r.55 · qokeey</a>
+    </nav>
+    <section aria-labelledby="example">
+      <div class="heading"><h2 id="example"></h2><div class="links" id="scans"></div></div>
+      <div class="stage">
+        <figure>
+          <svg id="dial" xmlns="http://www.w3.org/2000/svg" role="img"></svg>
+          <figcaption class="legend" id="legend"></figcaption>
+        </figure>
+        <div class="panel">
+          <div id="stepper">
+            <div class="scale"><label id="count" for="range"></label><span id="phase"></span></div>
+            <input id="range" type="range" min="1" step="1">
+            <div class="buttons"><button type="button" id="back"></button><button type="button" id="next"></button></div>
+            <p id="status" role="status" aria-atomic="true"></p>
+          </div>
+          <div class="options" id="options" role="group"></div>
+          <div id="sample"></div>
+        </div>
+      </div>
+      <aside id="finding"></aside>
+      <details>
+        <summary id="how"></summary>
+        <div id="method"></div>
+      </details>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+(() => {
+// The pointer and all positions on the discs are numbered from 1.
+// Only a finger's clockwise distance from the pointer starts at 0.
+const wrap = n => ((n - 1) % 68 + 68) % 68 + 1;
+const slot = n => (n - 1) % 17;
+const oneHome = {
+  names: "eabcdfghilmtnorsu",
+  marks: "k y x sh m f a s v e ch o r aiin t l d".split(" "),
+  places: [18, 36, 20, 55, 5, 23, 41, 42, 43, 44, 45, 29, 47, 31, 49, 16, 51],
+  lengths: "31112112311121112" + "12222221111321211" + "12111111332211112" + "22112112222112212",
+  home: () => 11
+};
+const oresme = { ...oneHome, names: "esbcofghilmundrta" };
+const twoHomes = {
+  names: "msaebctfgidunhlor",
+  marks: "aiin y x l m f a s v e ch o r sh t k d".split(" "),
+  places: [1, 36, 20, 21, 5, 23, 41, 42, 43, 44, 45, 46, 47, 48, 49, 16, 51],
+  lengths: "12121232312122112" + "12121232313122121" + "12121232312122211" + "12121232311122132",
+  home: (first, hit) => first && !hit ? 11 : 45
+};
+
+function stroke(key, top, raw, first) {
+  const letter = raw === "v" ? "u" : raw;
+  const index = key.names.indexOf(letter);
+  if (index < 0) throw Error(raw);
+  const hit = first && index === slot(top);
+  const place = hit ? top : key.places[index];
+  const mark = hit ? "qok".slice(0, Number(key.lengths[top - 1])) : key.marks[index];
+  const finger = (place - top + 68) % 68;
+  const home = key.home(first, hit);
+  return { raw, letter, index, first, hit, top, mark, place, finger, home, end: wrap(home - finger) };
+}
+
+function write(key, top, words) {
+  return words.map(word => {
+    const path = Array.from(word, (letter, i) => {
+      const m = stroke(key, top, letter, i === 0);
+      top = m.end;
+      return m;
+    });
+    return { word, path };
+  });
+}
+
+// Read back the prescribed groups, checking each against the forward rule.
+function read(key, top, words) {
+  return words.map(ink => {
+    const start = top;
+    const path = [];
+    let i = 0;
+    while (i < ink.length) {
+      let index = -1;
+      if (i === 0 && ink[i] === "q") {
+        index = slot(top);
+      } else {
+        key.marks.forEach((s, j) => {
+          if (ink.startsWith(s, i) && (index < 0 || s.length > key.marks[index].length)) index = j;
+        });
+      }
+      if (index < 0) throw Error(ink);
+      const m = stroke(key, top, key.names[index], i === 0);
+      if (!ink.startsWith(m.mark, i)) throw Error(ink);
+      path.push(m);
+      top = m.end;
+      i += m.mark.length;
+    }
+    return { ink, path, start, end: top, word: path.map(m => m.letter).join("") };
+  });
+}
+
+const flatten = rows => rows.flatMap(row => row.path);
+const fromLeft = start => read(oresme, start, ["qotal", "chedy"])[1].end;
+const starts = [34, fromLeft(5), fromLeft(2)];
+const latin = starts.map(top => flatten(write(oresme, top, ["aut", "ut", "ad", "a"])));
+const target = ["q", "o", "l", "o", "l", "d", "aiin", "o"];
+
+// For the comparison only, suppose both endings have the input "o".
+// Keep the observed ink separate from what the key would actually write.
+const pairs = [2, 5].map((begin, cut) => [["qotey"], ["qol", "ol"]].map((words, side) => {
+  const prefix = flatten(read(oneHome, begin, words));
+  const ending = write(oneHome, prefix[prefix.length - 1].end, [cut ? "u" : "uo"])[0].path;
+  const observed = prefix.map(m => m.mark).concat("d");
+  if (!cut) observed.push(side ? "aiin" : "ain");
+  return { path: prefix.concat(ending), observed, rest: cut ? (side ? "aiin" : "ain") : "" };
+}));
+
+const f88 = ["due", "volte"].map(last =>
+  write(twoHomes, 11, ["dove", "due", "muove", "due", last]));
+const f88Start = i => flatten(f88[0].slice(0, i)).length;
+
+const previous = read(oneHome, 1, "qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary".split(" "));
+const lineEnd = previous[previous.length - 1].end;
+const lines = ["choekeey", "choekchy"].map(second =>
+  read(oneHome, wrap(lineEnd - 18), ["ykeeody", second, "okeody", "chekeody", "qokeey"]));
+
+// The two-disc demonstration uses its own key and ignores spaces in the input.
+const innerNames = "bcfsehulodigmnrat";
+const ordinary = { a: [16, "ke"], d: [61, "o"], u: [58, "d"], n: [31, "y"], o: [43, "te"] };
+const signAt = p => (p === 43 || p === 60) ? "p" : "f";
+function writeTwice() {
+  let outer = 53, inner = 35;
+  return Array.from("adunoaduno", letter => {
+    const opposite = wrap(53 + inner - outer);
+    const hit = innerNames[slot(opposite)] === letter;
+    const [place, mark] = hit
+      ? [opposite, signAt(opposite) === "p" ? "qokar" : "qo"]
+      : ordinary[letter];
+    const stop = wrap(outer + place - inner);
+    const back = hit ? place - slot(place) : 1;
+    const move = { letter, mark, outer, inner, place, stop, back, hit };
+    outer = stop;
+    inner = back;
+    return move;
+  });
+}
+const twice = writeTwice();
+
+const get = id => document.getElementById(id);
+let cs = new URLSearchParams(location.search).get("lang") === "cs";
+const tr = (en, cz) => cs ? cz : en;
+
+// Rotate only the paper. Keep the pointer, fingertip and centre caption still.
+function rotate(paper, cx, cy, turns) {
+  if (!turns || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+  const delta = ((turns + 102) % 68 - 34) * 360 / 68;
+  if (!delta) return;
+  const start = performance.now();
+  function frame(now) {
+    if (!paper.isConnected) return;
+    const t = Math.min(1, Math.max(0, now - start) / 440);
+    paper.setAttribute("transform", "rotate(" + (delta * (1 - t * t * (3 - 2 * t))) + " " + cx + " " + cy + ")");
+    if (t < 1) requestAnimationFrame(frame);
+  }
+  frame(start);
+}
+
+function draw(m, key, turned, animate) {
+  const svg = get("dial");
+  const w = Math.max(240, Math.round(svg.getBoundingClientRect().width) || 320);
+  const two = !key;
+  const cx = w / 2, radius = cx - (two ? 8 : 19), cy = radius + 26;
+  const height = cy + radius + (two ? 8 : 19);
+  const scale = w < 282 ? Math.max(.85, w / 300) : Math.min(1.25, Math.max(.94, w / 342));
+  const top = two ? m.stop : turned ? m.end : m.top;
+  const fg = "var(--text)", bg = "var(--bg)", edge = "var(--tick)";
+  const teal = "var(--finger)", amber = "var(--accent)";
+  svg.setAttribute("viewBox", [0, 0, w, height].join(" "));
+  svg.replaceChildren();
+  function part(parent, tag, attrs, value) {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [k,v] of Object.entries(attrs)) node.setAttribute(k, v);
+    if (value !== undefined) node.textContent = value;
+    parent.append(node);
+    return node;
+  }
+  const disk = part(svg, "g", {});
+  const xy = (r, n) => [cx + r * Math.sin(n * Math.PI / 34), cy - r * Math.cos(n * Math.PI / 34)];
+  function circle(parent, [x, y], r, fill, stroke = "none", weight = 1) {
+    part(parent, "circle", { cx: x, cy: y, r, fill, stroke, "stroke-width": weight });
+  }
+  function line(parent, [x1, y1], [x2, y2], stroke, width = 1) {
+    part(parent, "line", { x1, y1, x2, y2, stroke, "stroke-width": width });
+  }
+  function label(parent, [x, y], value, size, weight = 400, fill = fg) {
+    part(parent, "text", { x, y, "font-size": size * scale, "font-weight": weight,
+      "text-anchor": "middle", "dominant-baseline": "central", fill }, value);
+  }
+  circle(disk, [cx, cy], radius, "var(--panel)", edge);
+  const band = (two ? 34 : 14) * scale;
+  if (two) circle(disk, [cx, cy], radius - band + 3, bg, teal, 1.5);
+  circle(disk, [cx, cy], radius - band, bg, two ? amber : "var(--line)", two ? 1.5 : 1);
+  for (let i = 1; i <= 68; i++) {
+    const major = slot(i) === 0;
+    const n = i - top;
+    line(disk, xy(radius - 1, n), xy(radius - (major ? 12 : 7) * scale, n),
+      major ? fg : edge, major ? 2 : 1);
+    if (two) {
+      const inner = radius - band;
+      line(disk, xy(inner - 1, i - m.place), xy(inner - (major ? 11 : 6) * scale, i - m.place),
+        major ? amber : edge, major ? 2 : 1);
+    }
+  }
+
+  if (two) {
+    const [x, y] = xy(radius - 19 * scale, 53 - m.stop);
+    part(disk, "rect", { x: x - 13 * scale, y: y - 10 * scale, width: 26 * scale,
+      height: 20 * scale, rx: 2, fill: "var(--tint)", stroke: teal, "stroke-width": 2 });
+    label(disk, [x, y], 53, 14, 700, teal);
+  } else {
+    const [x, y] = xy(radius - 7 * scale, m.home - top);
+    part(disk, "rect", { x: x - 5 * scale, y: y - 5 * scale, width: 10 * scale, height: 10 * scale, fill: amber });
+    line(svg, xy(radius + 1, m.finger), xy(radius + 10, m.finger), teal, 2.5);
+    circle(svg, xy(radius + 10, m.finger), 6, teal);
+  }
+
+  // Show only the four copies of the input letter currently in play.
+  for (let p = slot(m.place) + 1; p <= 68; p += 17) {
+    const n = p - (two ? m.place : top);
+    const chosen = p === m.place;
+    const point = xy(radius - band - 19 * scale, n);
+    const colour = two ? amber : teal;
+    if (chosen) line(disk, xy(radius - band - 1, n), point, colour, 2.5);
+    circle(disk, point, 12 * scale, chosen ? (two ? "var(--wash)" : "var(--tint)") : bg,
+      chosen ? colour : edge, chosen ? 2.5 : 1);
+    label(disk, point, two && m.hit ? signAt(p) : m.letter, 16, chosen ? 700 : 400);
+    if (!two || w >= 319 || n % 34 === 0) {
+      label(disk, xy(radius - band - 42 * scale, n), p, 13, chosen ? 700 : 400);
+    }
+  }
+  part(svg, "path", { d: "M" + (cx - 7) + " 1h14l-7 11Z", fill: fg });
+  const result = m.letter + " → " + m.mark;
+  if (two) {
+    label(svg, [cx, cy - 11 * scale], result, w < 284 ? 16 : 19, 700);
+    label(svg, [cx, cy + 14 * scale], m.stop + " / " + m.place, 14);
+    svg.setAttribute("aria-label", result + ". " + tr("Outer ", "Vnější ") + m.stop + tr(", inner ", ", vnitřní ") + m.place);
+  } else {
+    const at = turned ? m.home : m.place;
+    const pointer = top + " · " + key.names[slot(top)];
+    label(svg, [cx, cy - 26 * scale], "↑ " + pointer, 14);
+    label(svg, [cx, cy], result, w < 284 ? 17 : 21, 700);
+    label(svg, [cx, cy + 26 * scale], tr("finger ", "prst ") + at, 13, 500, teal);
+    svg.setAttribute("aria-label", result + ". " + tr("At the pointer ", "Pod šipkou ") + pointer +
+      tr(", finger at ", ", prst u ") + at + tr(", return mark ", ", návratová značka ") + m.home);
+    if (animate) rotate(disk, cx, cy, turned ? m.end - m.top : m.top - m.end);
+  }
+}
+
+function element(tag, ...items) {
+  const node = document.createElement(tag);
+  node.append(...items);
+  return node;
+}
+function styled(tag, cls, ...items) {
+  const node = element(tag, ...items);
+  node.className = cls;
+  return node;
+}
+// A pair of vertical bars marks a literal transcription in the explanatory text.
+function prose(text) {
+  return element("p", ...text.split("|").map((s, i) => i % 2 ? element("code", s) : s));
+}
+function grid(headings, rows) {
+  const head = element("tr", ...headings.map(h => element("th", h)));
+  const body = element("tbody", ...rows.map(values => element("tr", ...values.map(v => element("td", v)))));
+  return element("table", element("thead", head), body);
+}
+const block = (title, ...items) => styled("div", "block", styled("span", "label", title), ...items);
+const ids = ["aut", "dain", "qokol", "ad-uno", "qokeey"];
+const states = {
+  aut: { step: 0, choice: 0 },
+  dain: { step: 6, choice: 0, side: 0 },
+  qokol: { step: f88Start(3), choice: 0 },
+  "ad-uno": { step: 4 },
+  qokeey: { step: 0, choice: 0 }
+};
+let active, state;
+
+function currentPath() {
+  switch (active) {
+    case "aut": return latin[state.choice];
+    case "dain": return pairs[state.choice][state.side].path;
+    case "qokol": return flatten(f88[state.choice]);
+    case "ad-uno": return twice;
+    case "qokeey": return lines[state.choice][4].path;
+  }
+}
+function currentKey() {
+  if (active === "ad-uno") return null;
+  if (active === "qokol") return twoHomes;
+  return active === "aut" ? oresme : oneHome;
+}
+
+function exampleText() {
+  switch (active) {
+    case "aut": return {
+      title: tr("What makes the second a different?", "Proč se druhé a zapíše jinak?"),
+      sources: ["f81r.22"],
+      finding: tr(
+        "From 34, |aut ut ad| gives |qol ol daiin|. The first |a| meets the pointer and writes |q|. The next one writes |d|. Try the preceding |qotal chedy| with either cut. Both starts spoil the first letter. Even from 34, the |a| of Oresme’s next word, |alienigenas|, gives |d| where the manuscript has |o|.",
+        "Ze 34 vyjde z |aut ut ad| zápis |qol ol daiin|. První |a| je pod šipkou a dá |q|. Další |a| dá |d|. Zkus navázat na předchozí |qotal chedy|. Při obou děleních se rozchází už první písmeno. I ze 34 pak počáteční |a| Oresmova dalšího slova |alienigenas| dá |d| tam, kde je v rukopisu |o|."),
+      extra: tr(
+        "The comparison uses Oresme’s |De monetis|. To reproduce the two inherited starts, read |qotal chedy| from 5 for |qo·tal| or 2 for |q·otal|. The wheel finishes at 10 or 60 respectively. The free start at 34 was picked for the match.",
+        "Srovnáváme s Oresmovým spisem |De monetis|. Přečti |qotal chedy| od 5 pro |qo·tal| nebo od 2 pro |q·otal|. Skončíš na 10, respektive 60. Volný začátek 34 jsme vybrali kvůli shodě.")
+    };
+    case "dain": return {
+      title: tr("Can the wheel choose between ain and aiin?", "Pozná kolečko, kdy napsat ain a kdy aiin?"),
+      sources: ["f116r.16", "f81r.22"],
+      finding: tr(
+        "Suppose |dain| and |daiin| both stand for |uo|. After an initial |q|, both routes reach 33 before |d| and 61 before the ending. The input and wheel position alone cannot tell the writer which spelling to use. Start with |qo| and both routes reach 51, where the rule forces |qo| instead of |d|.",
+        "Zkusme, že |dain| i |daiin| znamenají stejné |uo|. Po úvodním |q| se obě cesty sejdou na 33 před |d| a na 61 před koncovkou. Podle polohy a vstupu písař nepozná, kterou koncovku zvolit. Po úvodním |qo| dojdou obě cesty na 51, kde pravidlo vynutí |qo| místo |d|."),
+      extra: tr(
+        "Select either line to put its move on the wheel. The numbers are positions before the highlighted groups. The key normally writes |aiin| for |o|. Allowing |ain| for the same input and motion is the hypothesis being tested.",
+        "Vyber řádek, jehož tah chceš vidět na kole. Čísla udávají polohu před zvýrazněnou skupinou. Klíč běžně zapisuje |o| jako |aiin|. Zkoušíme, jestli by stejný vstup a pohyb mohl dát taky |ain|.")
+    };
+    case "qokol": return {
+      title: tr("Three ways to write qokol", "Třikrát qokol, pokaždé jinak"),
+      sources: ["f88r.27"],
+      finding: tr(
+        "The three copies of |qokol| start with |qo|, |q| and |qok|. The fitted input uses |due| three times. In Boccaccio’s commentary on the Inferno, |muove due| continues with |volte|. Try both fifth words from 68. The book gives |oktal| where the manuscript has |chol|.",
+        "Tři výskyty |qokol| začínají postupně |qo|, |q| a |qok|. Vstup sestavený pro ukázku obsahuje třikrát |due|. V Boccacciově komentáři k Peklu následuje po |muove due| slovo |volte|. Zkus obě pátá slova z polohy 68. Pokračování z knihy dá |oktal| tam, kde je v rukopisu |chol|."),
+      extra: tr(
+        "Begin at 11 and use |u| for |v|. For an ordinary first letter, bring 11 to the finger. For a first-letter match or any later letter, bring 45. A dot separates consecutive strokes. The five fitted words were chosen individually.",
+        "Začni na 11 a čti |v| jako |u|. Při běžném začátku slova přiveď k prstu 11. Při shodě prvního písmene nebo uvnitř slova přiveď 45. Tečka odděluje tahy. Pět ukázkových slov jsme vybrali jednotlivě.")
+    };
+    case "ad-uno": return {
+      title: tr("Write ad uno twice", "Napiš dvakrát ad uno"),
+      sources: ["f66r.54"],
+      finding: tr(
+        "Compare the two final |o|s. The first meets outer 53 at inner 9 and writes |qo|. The second meets it at 43 and writes |qokar|. The discs return to 53 and 35. This fitted cycle spans the end of word 2 and words 3–4 in |qokeody qokeody qokar|. The input spaces and the manuscript spaces fall in different places.",
+        "Porovnej obě koncová |o|. Poprvé stojí proti vnější 53 vnitřní 9 a písař opíše |qo|. Podruhé tam je 43 a opíše |qokar|. Kola jsou zase na 53 a 35. Tenhle sestavený cyklus pokrývá konec druhého slova a třetí a čtvrté slovo řádku, |qokeody qokeody qokar|. Mezery na vstupu a v rukopisu jsou jinde."),
+      extra: tr(
+        "Use two discs of 68 places. Repeat the inner alphabet four times. Put outer 53 and inner 35 under a fixed pointer. For this exercise, ignore input spaces. Turn the discs together until the designated inner copy reaches the pointer. Write its group. Leave the outer disc where it stops and return the inner one to 1.",
+        "Na dvě kola vyznač po 68 místech. Na malé napiš čtyřikrát abecedu. Pod pevnou šipku dej vnější 53 a vnitřní 35. Mezery na vstupu teď vynech. Toč oběma koly spolu, až pod šipku přijde určená kopie písmene. Opiš její skupinu. Vnější kolo nech stát a vnitřní vrať na 1.")
+    };
+    case "qokeey": return {
+      title: tr("Change word two and read word five", "Změň druhé slovo a přečti páté"),
+      sources: ["f66r.55"],
+      finding: tr(
+        "Both versions have |okeody chekeody| between the changed word and |qokeey|. The wheel still reaches the fifth word at 1 or 33. At 1 it takes |qok| in one stroke, at 33 only |q|. We chose the letters to make |ella| and |stella|. The seventh word, |chctho|, is outside this key’s inventory.",
+        "Mezi změněným slovem a |qokeey| je v obou přepisech |okeody chekeody|. Přesto dojde kolečko k pátému slovu jednou na 1 a podruhé na 33. Na 1 vezme naráz |qok|, na 33 jen |q|. Písmena jsme dosadili tak, aby vyšlo |ella| a |stella|. Sedmé slovo |chctho| už tímhle klíčem přečíst nejde."),
+      extra: tr(
+        "This uses a single disc with the same key as the endings example. Read f66r.54 from 1. After |kodary| the pointer shows 34. At the line break subtract 18 to start f66r.55 at 16. The rows show positions before and after each word. Only the fifth word is stepped through below the pointer.",
+        "Tady máme jedno kolečko se stejným klíčem jako u koncovek. Přečti f66r.54 od 1. Po |kodary| ukazuje šipka 34. Na konci řádku odečti 18 a začni f66r.55 na 16. V tabulce je poloha před každým slovem a po něm. Na kole projdeš po písmenech páté slovo.")
+    };
+  }
+}
+
+function showMethod(key, extra) {
+  const method = get("method");
+  const input = tr("Letter", "Písmeno"), place = tr("Position", "Poloha"), ink = tr("Write", "Zápis");
+  method.replaceChildren();
+  if (!key) {
+    method.append(prose(extra), prose(tr(
+      "Check outer 53 first. If the letter facing it is your input, use that copy instead. For the two |o|s here, an |f| at 9 or 26 gives |qo| and a |p| at 43 or 60 gives |qokar|. After this exception return the inner disc to the first place of that quarter (1, 18, 35 or 52).",
+      "Nejdřív se podívej proti vnější 53. Je-li tam vstupní písmeno, má tahle kopie přednost. Pro obě |o| tady platí, že |f| na 9 nebo 26 dává |qo| a |p| na 43 nebo 60 dává |qokar|. Po výjimce vrať vnitřní kolo na začátek příslušné čtvrtiny (1, 18, 35 nebo 52).")),
+      block(tr("Inner alphabet", "Vnitřní abeceda"), element("code", innerNames)),
+      block(tr("Ordinary copies used in this exercise", "Běžné kopie pro tuto ukázku"),
+        grid([input, place, ink], Object.entries(ordinary).map(([c, pair]) => [c, ...pair]))));
+    return;
+  }
+  method.append(prose(tr(
+    "Number a paper disc clockwise from 1 to 68. Write the alphabet four times around it. Draw a fixed pointer on the sheet underneath. Only the four copies of the current letter are shown here. Keep the word spaces. The disc stays still at a space.",
+    "Na papírové kolečko napiš po směru hodinových ručiček čísla 1 až 68 a čtyřikrát dokola abecedu. Na papír pod kolečkem nakresli pevnou šipku. Tady vidíš jen čtyři kopie právě použitého písmene. Mezery mezi slovy zachovej. Při mezeře se kolečkem nehýbe.")),
+    prose(tr(
+      "At the start of a word, if the input letter is under the pointer, use that copy and take the indicated number of signs from |qok|. Otherwise use the ordinary copy in the table. Write its group, hold your finger on the paper beside the chosen copy and turn the return mark to your finger.",
+      "Když je první písmeno slova pod šipkou, použij tuhle kopii a vezmi z |qok| tolik znaků, kolik udává číslice na daném místě. Jinak použij běžnou kopii z tabulky. Opiš skupinu, podrž prst na papíře vedle vybrané kopie a přitoč k němu návratovou značku.")));
+  if (key !== twoHomes) method.append(prose(tr(
+    "Bring 11 to the finger on every stroke. To read, take the indicated group at an initial |q|, otherwise find the ordinary group in the table. Recover its letter and repeat the same turn.",
+    "Po každém tahu přiveď k prstu 11. Při čtení vezmi u počátečního |q| předepsanou skupinu, jinak najdi běžnou skupinu v tabulce. Přečti příslušné písmeno a otoč stejně jako při zápisu.")));
+  method.append(prose(extra), block(tr("Alphabet in each quarter", "Abeceda v každé čtvrtině"), element("code", key.names)));
+  const groups = Array.from(key.names, (c, i) => [c, key.places[i], key.marks[i]]);
+  const rows = [0, 17, 34, 51].map(i => [(i + 1) + "–" + (i + 17), key.lengths.slice(i, i + 17)]);
+  method.append(styled("div", "key-grid",
+    block(tr("Ordinary copies", "Běžné kopie"), grid([input, place, ink], groups)),
+    element("div", block(tr("Initial match", "Shoda na začátku slova"),
+      grid([place, tr("Length at each position", "Délka na každé pozici")], rows),
+      element("code", "1 → q   ·   2 → qo   ·   3 → qok")))));
+}
+
+function jump(step, turned = false) {
+  const animate = state.step === step && !!state.turned !== turned;
+  state.step = step;
+  state.turned = turned;
+  refresh(animate);
+}
+function choice(id, text, selected, action) {
+  const b = element("button", text);
+  b.type = "button";
+  b.id = id;
+  b.setAttribute("aria-pressed", String(selected));
+  b.addEventListener("click", action);
+  return b;
+}
+function alternatives(title, labels) {
+  const options = get("options");
+  options.hidden = false;
+  options.setAttribute("aria-label", title);
+  labels.forEach((text, i) => options.append(choice("opt-" + i, text, state.choice === i, () => {
+    state.choice = i;
+    jump(0);
+  })));
+}
+function trace(path, select, value, suffix = "", dots = false, mismatch = () => false) {
+  const word = styled("div", "word");
+  path.forEach((m, i) => {
+    if (i && (dots || m.first)) word.append(m.first ? " " : "·");
+    const text = value(m, i);
+    word.append(i === select ? styled("mark", mismatch(i) ? "wrong" : "", text) : text);
+  });
+  word.append(suffix);
+  return word;
+}
+
+function showSample(path) {
+  const options = get("options"), sample = get("sample");
+  const focus = document.activeElement;
+  const restore = options.contains(focus) || sample.contains(focus);
+  options.replaceChildren();
+  options.hidden = true;
+  sample.replaceChildren();
+  const i = state.step;
+  if (active === "aut") {
+    const after = tr("After ", "Po ");
+    alternatives(tr("Start", "Začátek"), [tr("Free start", "Volný začátek"), after + "qo·tal chedy", after + "q·otal chedy"]
+      .map((label, j) => label + " · " + starts[j]));
+    const mismatch = j => path[j].mark !== target[j];
+    sample.append(
+      block(tr("Input", "Předloha") + " · Oresme, De monetis", trace(path, i, m => m.raw, "lienigenas")),
+      block(tr("Wheel", "Zápis kolečkem"), trace(path, i, m => m.mark, "…", false, mismatch)),
+      block(tr("Manuscript", "Rukopis") + " · f81r.22", trace(path, i, (m, j) => target[j], "l…", false, mismatch)));
+  } else if (active === "dain") {
+    alternatives(tr("Initial stroke", "První tah"), [tr("Begin with q", "Začít q"), tr("Begin with qo", "Začít qo")]);
+    sample.append(styled("span", "label", tr("Manuscript and position at the pointer", "Rukopis a poloha pod šipkou")));
+    pairs[state.choice].forEach((row, j) => {
+      const button = choice("side-" + j, j ? "f81r.22" : "f116r.16", state.side === j, () => {
+        state.side = j;
+        refresh();
+      });
+      const marks = trace(row.path, i, (m, k) => row.observed[k], row.rest, false,
+        k => row.observed[k] !== row.path[k].mark);
+      sample.append(styled("div", "row", button, marks, styled("span", "number", row.path[i].top)));
+    });
+    sample.append(block(tr("Assumed input for the selected line", "Předpokládaný vstup vybraného řádku"),
+      trace(path, i, m => m.letter, state.choice ? "…" : "")));
+  } else if (active === "qokol") {
+    sample.append(styled("span", "label", tr("Fitted input · read v as u", "Dosazená slova · čti v jako u")));
+    function addWord(row, j, book) {
+      const start = f88Start(j);
+      const selected = i >= start && i < start + row.path.length && (j !== 4 || book === state.choice);
+      const button = choice("word-" + j + "-" + book, (j + 1) + ". " + row.word, selected, () => {
+        if (j === 4) state.choice = book;
+        jump(start);
+      });
+      sample.append(styled("div", "row", button, trace(row.path, selected ? i - start : -1, m => m.mark, "", true),
+        styled("span", "number", row.path[0].top)));
+    }
+    f88[0].forEach((row, j) => addWord(row, j, 0));
+    sample.append(styled("span", "label", tr("Boccaccio’s next word after muove due", "U Boccaccia po muove due")));
+    addWord(f88[1][4], 4, 1);
+    sample.append(styled("span", "label", tr("Right-hand numbers give each word’s start.", "Čísla vpravo udávají začátky slov.")));
+  } else if (active === "ad-uno") {
+    for (let j = 0; j < 2; j++) {
+      const letters = styled("div", "keys");
+      const half = path.slice(5 * j, 5 * j + 5);
+      half.forEach((m, k) => {
+        const n = 5 * j + k;
+        const button = choice("ad-" + n, m.letter, i === n, () => jump(n));
+        button.setAttribute("aria-label", tr("Stroke ", "Tah ") + (n + 1) + ", " + m.letter);
+        letters.append(button);
+      });
+      sample.append(block((j + 1) + ". ad uno", letters, trace(half, i - 5 * j, m => m.mark)));
+    }
+    sample.append(block(tr("Manuscript · the cycle is in brackets", "Rukopis · cyklus je v závorkách"),
+      styled("div", "word", "qo[keody qokeody qokar]")));
+  } else {
+    alternatives(tr("Word 2 on f66r.55", "Druhé slovo na f66r.55"), ["choekeey · RemoteFox / ZL", "choekchy · IT"]);
+    const rows = lines[state.choice];
+    const table = grid([tr("Word", "Slovo"), tr("Before", "Před"), tr("After", "Po")],
+      rows.map(row => [row.ink, row.start, row.end]));
+    table.rows[2].className = "changed";
+    table.rows[5].className = "selected";
+    sample.append(block(tr("Line break", "Přechod na další řádek") + " · " + lineEnd + " − 18 → " + rows[0].start, table),
+      block(tr("Word 5 · reading with fitted letters", "Páté slovo · čtení s dosazenými písmeny"),
+        styled("div", "row", trace(path, i, m => m.mark, "", true), "→", trace(path, i, m => m.letter))));
+  }
+  if (restore) get(focus.id)?.focus({ preventScroll: true });
+}
+
+function describe(m, last) {
+  if (active === "ad-uno") {
+    const sign = m.hit ? " (" + signAt(m.place) + ")" : "";
+    return tr("Start ", "Začátek ") + m.outer + "/" + m.inner + tr(". Copy at ", ". Opis na ") +
+      m.stop + "/" + m.place + sign + ". " + m.letter + " → " + m.mark +
+      tr(". After the return ", ". Po návratu ") + m.stop + "/" + m.back + ".";
+  }
+  if (active === "dain" && last) {
+    if (state.choice) return tr("At 51 the rule requires qo. Both lines need d.", "Na 51 je povinné qo. Oba řádky potřebují d.");
+    return tr("Both routes reach 61 with o. The key writes aiin. The two endings differ.",
+      "Obě cesty došly na 61 s písmenem o. Klíč dá aiin. Koncovky se liší.");
+  }
+  const input = m.raw === "v" ? "v (u)" : m.letter;
+  let result = input + " → " + m.mark + ". ";
+  if (active === "aut" && target[state.step] !== m.mark) {
+    result += tr("The manuscript has ", "V rukopisu je ") + target[state.step] + ". ";
+  } else if (active === "qokol" && state.choice && state.step === f88Start(4)) {
+    result += tr("The manuscript starts with ch. ", "Rukopis začíná ch. ");
+  } else if (m.hit) {
+    result += tr("The first letter matches the pointer. ", "První písmeno je pod šipkou. ");
+  } else if (active === "dain" && m.top === 33) {
+    result += tr("Both routes meet here. ", "Tady se obě cesty sešly. ");
+  }
+  if (active === "dain") return result + tr("Top ", "Nahoře ") + m.top + " → " + m.end + ".";
+  if (state.turned) {
+    return result + tr("The finger now touches ", "Pod prstem je teď ") + m.home +
+      tr(". The pointer shows ", ". Šipka ukazuje ") + m.end + ".";
+  }
+  return result + tr("Hold at ", "Podrž prst u ") + m.place +
+    tr(" and bring ", " a přitoč k němu ") + m.home + tr(" to your finger.", ".");
+}
+
+function hasTurn() {
+  return active !== "ad-uno" && active !== "dain";
+}
+function paint(animate = false) {
+  const m = currentPath()[state.step];
+  draw(m, currentKey(), !!state.turned, animate);
+}
+function refresh(animate = false) {
+  const path = currentPath();
+  const i = state.step, m = path[i];
+  const last = i === path.length - 1;
+  const turn = hasTurn() && !state.turned;
+  const legend = get("legend");
+  if (active === "ad-uno") {
+    legend.className = "legend double";
+    legend.replaceChildren(element("span", tr("Outer disc", "Vnější kolo")), element("span", tr("Inner disc", "Vnitřní kolo")));
+  } else {
+    legend.className = "legend";
+    legend.replaceChildren(element("span", tr("Fixed finger", "Pevný prst")),
+      element("span", tr("Return mark ", "Návratová značka ") + m.home));
+  }
+  showSample(path);
+  const range = get("range");
+  range.max = path.length;
+  range.value = i + 1;
+  get("count").textContent = tr("Stroke ", "Tah ") + (i + 1) + " / " + path.length;
+  get("phase").textContent = active === "ad-uno" ? tr("At the pointer", "Při opisu")
+    : (state.turned ? tr("After turning", "Po otočení") : tr("Before turning", "Před otočením")) +
+      " · ↑ " + (state.turned ? m.end : m.top);
+  get("status").textContent = describe(m, last);
+  get("back").disabled = !i && !state.turned;
+  get("back").textContent = tr("← Back", "← Zpět");
+  get("next").textContent = turn ? tr("Turn to finger", "Otočit k prstu")
+    : last ? tr("Start over", "K začátku")
+    : hasTurn() ? tr("Next letter →", "Další písmeno →") : tr("Next stroke →", "Další tah →");
+  paint(animate);
+}
+
+function show() {
+  const requested = location.hash.slice(1);
+  active = ids.includes(requested) ? requested : "aut";
+  state = states[active];
+  document.documentElement.lang = cs ? "cs" : "en";
+  const lang = get("language");
+  lang.hidden = false;
+  lang.lang = cs ? "en" : "cs";
+  lang.textContent = cs ? "English" : "Česky";
+  get("guide").textContent = tr("Working machines", "Funkční stroje");
+  get("title").textContent = tr("Turn the f57v wheel", "Zkus si to s kolem z f57v");
+  const intro = get("intro");
+  intro.replaceChildren(tr("Try five examples using the 68 positions on ", "Vyzkoušej si pět ukázek s 68 polohami na "),
+    intro.querySelector("a"), tr(". We chose the letters and rules to fit short passages. The manuscript’s language remains unknown.",
+      ". Písmena a pravidla jsme vybrali tak, aby vyšla krátká místa v textu. Jazyk rukopisu pořád neznáme."));
+  get("choices").setAttribute("aria-label", tr("Examples", "Ukázky"));
+  for (const link of get("choices").children) {
+    if (link.getAttribute("href") === "#" + active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+  const info = exampleText();
+  document.title = info.title + " · f57v · Voynich";
+  get("example").textContent = info.title;
+  get("scans").replaceChildren(...info.sources.map(locus => {
+    const link = element("a", tr("See ", "Otevřít ") + locus + " ↗");
+    link.href = "../../site/g/i/data/scans/" + locus.split(".")[0] + ".jpg.html#" + locus;
+    return link;
+  }));
+  get("finding").replaceChildren(prose(info.finding));
+  get("how").textContent = tr("Try this key on paper", "Vyzkoušej si tenhle klíč na papíře");
+  showMethod(currentKey(), info.extra);
+  get("interactive").hidden = false;
+  refresh();
+}
+get("language").addEventListener("click", () => {
+  cs = !cs;
+  if (location.protocol === "https:" || location.protocol === "http:") {
+    const url = new URL(location.href);
+    if (cs) url.searchParams.set("lang", "cs");
+    else url.searchParams.delete("lang");
+    history.replaceState(null, "", url);
+  }
+  show();
+});
+get("range").addEventListener("input", e => jump(Number(e.target.value) - 1));
+get("back").addEventListener("click", () => {
+  if (state.turned) jump(state.step);
+  else if (state.step > 0) jump(state.step - 1, hasTurn());
+});
+get("next").addEventListener("click", () => {
+  if (hasTurn() && !state.turned) jump(state.step, true);
+  else jump((state.step + 1) % currentPath().length);
+});
+window.addEventListener("hashchange", show);
+window.addEventListener("resize", () => paint());
+show();
+})();
+</script>
+</body>
+</html>
