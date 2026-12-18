@@ -242,6 +242,7 @@ IMAGE_ORIGINS = [
     ("images/mechanismus/m[1-7]_*", "", ["scripts/archive/mechanism_figures.py"]),
     ("images/mechanismus/m[89]_*", "", ["scripts/archive/mark_figures.py"]),
     ("images/mechanismus/m1[01]_*", "", ["scripts/archive/mark_figures.py"]),
+    ("images/stroje/astra_two_discs_anim.svg", "", ["scripts/figures/astra_two_discs_anim.py"]),
     ("images/stroje/dily_ukazka.svg", "", ["scripts/figure_parts.py"]),
     ("images/stroje/f57v_0*", "", ["scripts/archive/analysis/f57v_device.py"]),
     ("images/stroje/mrizka_*", "", ["scripts/archive/grille_figures.py"]),

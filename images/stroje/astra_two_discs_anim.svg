@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="780" height="548" viewBox="0 0 780 548" role="img" aria-labelledby="title description">
+<title id="title">Writing i with two discs</title>
+<desc id="description">Start at outer 1, inner 32. Turn both clockwise by 23 places.
+At the pointer, outer 46 gives karody, inner 9 gives shes.
+Write karodyshes. Return only the inner disc to 32. Keep outer 46.</desc>
+<style>@media (prefers-reduced-motion:no-preference){
+@keyframes disc-outer{0%,10%{transform:rotate(0deg)}32%,100%{transform:rotate(121.76471deg)}}.disc-outer{animation:disc-outer 16s steps(23,end) infinite}
+@keyframes disc-inner{0%,10%{transform:rotate(0deg)}32%,62%{transform:rotate(121.76471deg)}83%,100%{transform:rotate(0deg)}}.disc-inner{animation:disc-inner 16s steps(23,end) infinite}
+@keyframes counter-outer{0%,10%{transform:translateY(0px)}32%,100%{transform:translateY(-1380px)}}.counter-outer{animation:counter-outer 16s steps(23,end) infinite}
+@keyframes counter-inner{0%,10%{transform:translateY(0px)}32%,62%{transform:translateY(-1380px)}83%,100%{transform:translateY(0px)}}.counter-inner{animation:counter-inner 16s steps(23,end) infinite}
+@keyframes upright-inner{0%,10%{transform:rotate(0deg)}32%,62%{transform:rotate(-121.76471deg)}83%,100%{transform:rotate(0deg)}}.upright-inner{animation:upright-inner 16s steps(23,end) infinite}
+@keyframes phase1{0%{opacity:1}10%,100%{opacity:0}}.phase1{animation:phase1 16s step-end infinite}
+@keyframes phase2{0%{opacity:0}10%{opacity:1}32%,100%{opacity:0}}.phase2{animation:phase2 16s step-end infinite}
+@keyframes phase3{0%{opacity:0}32%{opacity:1}48%,100%{opacity:0}}.phase3{animation:phase3 16s step-end infinite}
+@keyframes phase4{0%{opacity:0}48%{opacity:1}62%,100%{opacity:0}}.phase4{animation:phase4 16s step-end infinite}
+@keyframes phase5{0%{opacity:0}62%{opacity:1}83%,100%{opacity:0}}.phase5{animation:phase5 16s step-end infinite}
+@keyframes phase6{0%{opacity:0}83%{opacity:1}100%{opacity:1}}.phase6{animation:phase6 16s step-end infinite}
+@keyframes reading{0%{opacity:0}32%{opacity:1}62%,100%{opacity:0}}.reading{animation:reading 16s step-end infinite}
+@keyframes outer-ink{0%{opacity:0}32%{opacity:1}100%{opacity:1}}.outer-ink{animation:outer-ink 16s step-end infinite}
+@keyframes inner-ink{0%{opacity:0}48%{opacity:1}62%,100%{opacity:0}}.inner-ink{animation:inner-ink 16s step-end infinite}
+@keyframes wait-outer{0%{opacity:1}32%,100%{opacity:0}}.wait-outer{animation:wait-outer 16s step-end infinite}
+@keyframes wait-inner{0%{opacity:1}48%{opacity:0}62%,100%{opacity:1}}.wait-inner{animation:wait-inner 16s step-end infinite}
+@keyframes write0-0{0%{opacity:0}34%{opacity:1}100%{opacity:1}}.write0-0{animation:write0-0 16s step-end infinite}
+@keyframes write0-1{0%{opacity:0}36.1667%{opacity:1}100%{opacity:1}}.write0-1{animation:write0-1 16s step-end infinite}
+@keyframes write0-2{0%{opacity:0}38.3333%{opacity:1}100%{opacity:1}}.write0-2{animation:write0-2 16s step-end infinite}
+@keyframes write0-3{0%{opacity:0}40.5%{opacity:1}100%{opacity:1}}.write0-3{animation:write0-3 16s step-end infinite}
+@keyframes write0-4{0%{opacity:0}42.6667%{opacity:1}100%{opacity:1}}.write0-4{animation:write0-4 16s step-end infinite}
+@keyframes write0-5{0%{opacity:0}44.8333%{opacity:1}100%{opacity:1}}.write0-5{animation:write0-5 16s step-end infinite}
+@keyframes write1-0{0%{opacity:0}50%{opacity:1}100%{opacity:1}}.write1-0{animation:write1-0 16s step-end infinite}
+@keyframes write1-1{0%{opacity:0}52.75%{opacity:1}100%{opacity:1}}.write1-1{animation:write1-1 16s step-end infinite}
+@keyframes write1-2{0%{opacity:0}55.5%{opacity:1}100%{opacity:1}}.write1-2{animation:write1-2 16s step-end infinite}
+@keyframes write1-3{0%{opacity:0}58.25%{opacity:1}100%{opacity:1}}.write1-3{animation:write1-3 16s step-end infinite}
+@keyframes scene{0%,100%{opacity:0}2%,97%{opacity:1}}.scene{animation:scene 16s linear infinite}
+}</style>
+<defs><g id="outer-quarter"><path transform="rotate(0.00000)" d="M0 -151v17"/><path transform="rotate(5.29412)" d="M0 -151v6"/><path transform="rotate(10.58824)" d="M0 -151v6"/><path transform="rotate(15.88235)" d="M0 -151v6"/><path transform="rotate(21.17647)" d="M0 -151v10"/><path transform="rotate(26.47059)" d="M0 -151v6"/><path transform="rotate(31.76471)" d="M0 -151v6"/><path transform="rotate(37.05882)" d="M0 -151v6"/><path transform="rotate(42.35294)" d="M0 -151v10"/><path transform="rotate(47.64706)" d="M0 -151v6"/><path transform="rotate(52.94118)" d="M0 -151v6"/><path transform="rotate(58.23529)" d="M0 -151v6"/><path transform="rotate(63.52941)" d="M0 -151v10"/><path transform="rotate(68.82353)" d="M0 -151v6"/><path transform="rotate(74.11765)" d="M0 -151v6"/><path transform="rotate(79.41176)" d="M0 -151v6"/><path transform="rotate(84.70588)" d="M0 -151v10"/></g><g id="outer-ticks"><use xlink:href="#outer-quarter" transform="rotate(0)"/><use xlink:href="#outer-quarter" transform="rotate(90)"/><use xlink:href="#outer-quarter" transform="rotate(180)"/><use xlink:href="#outer-quarter" transform="rotate(270)"/></g><g id="inner-quarter"><path transform="rotate(0.00000)" d="M0 -103v17"/><path transform="rotate(5.29412)" d="M0 -103v6"/><path transform="rotate(10.58824)" d="M0 -103v6"/><path transform="rotate(15.88235)" d="M0 -103v6"/><path transform="rotate(21.17647)" d="M0 -103v10"/><path transform="rotate(26.47059)" d="M0 -103v6"/><path transform="rotate(31.76471)" d="M0 -103v6"/><path transform="rotate(37.05882)" d="M0 -103v6"/><path transform="rotate(42.35294)" d="M0 -103v10"/><path transform="rotate(47.64706)" d="M0 -103v6"/><path transform="rotate(52.94118)" d="M0 -103v6"/><path transform="rotate(58.23529)" d="M0 -103v6"/><path transform="rotate(63.52941)" d="M0 -103v10"/><path transform="rotate(68.82353)" d="M0 -103v6"/><path transform="rotate(74.11765)" d="M0 -103v6"/><path transform="rotate(79.41176)" d="M0 -103v6"/><path transform="rotate(84.70588)" d="M0 -103v10"/></g><g id="inner-ticks"><use xlink:href="#inner-quarter" transform="rotate(0)"/><use xlink:href="#inner-quarter" transform="rotate(90)"/><use xlink:href="#inner-quarter" transform="rotate(180)"/><use xlink:href="#inner-quarter" transform="rotate(270)"/></g></defs>
+<defs><clipPath id="slot"><rect x="-60" width="120" height="60"/></clipPath></defs>
+<rect width="780" height="548" fill="#fbf8f0"/>
+<g class="scene" font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#142f37">
+<text x="743" y="47" text-anchor="end" font-size="18" fill="#125956">I555 · MODEL</text>
+<path d="M33 75H745" stroke="#c5ccc1" stroke-width="2"/>
+
+<g class="phase1" opacity="0">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">1</text>
+  <text x="89" y="51" font-size="30">Set the starting marks</text>
+</g>
+<g class="phase2" opacity="0">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">2</text>
+  <text x="89" y="51" font-size="30">Turn both discs to i</text>
+</g>
+<g class="phase3" opacity="0">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">3</text>
+  <text x="89" y="51" font-size="30">Copy ring 1</text>
+</g>
+<g class="phase4" opacity="1">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">4</text>
+  <text x="89" y="51" font-size="30">Ring 4 is empty. Copy ring 3.</text>
+</g>
+<g class="phase5" opacity="0">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">5</text>
+  <text x="89" y="51" font-size="30">Return the inner disc</text>
+</g>
+<g class="phase6" opacity="0">
+  <circle cx="49" cy="40" r="21" fill="#142f37"/>
+  <text x="49" y="48" font-size="24" text-anchor="middle" fill="white">6</text>
+  <text x="89" y="51" font-size="30">Keep 46 for the next letter</text>
+</g>
+
+<g transform="translate(193 265)" stroke-linecap="round">
+  <circle r="159" fill="none" stroke="#c5ccc1"/>
+  <g class="disc-outer" transform="rotate(121.76471)">
+    <circle r="155" fill="#125956" stroke="#0a4644" stroke-width="2"/>
+    <use xlink:href="#outer-ticks" stroke="#bce0d4" stroke-width="2"/>
+    <circle cy="-126" r="8" fill="white"/>
+    <circle r="9" transform="rotate(-121.76471)" cy="-126" fill="none" stroke="#ffedbc" stroke-width="3"/>
+  </g>
+  <g class="disc-inner" transform="rotate(121.76471)">
+    <circle r="108" fill="#f6bc60" stroke="#fbf8f0" stroke-width="3"/>
+    <use xlink:href="#inner-ticks" stroke="#934415" stroke-width="1.8"/>
+    <circle cy="-76" r="8" fill="#142f37"/>
+    <g transform="rotate(-121.76471) translate(0 -76) rotate(121.76471)">
+      <circle r="17" fill="#c23c25" stroke="#fbf8f0" stroke-width="2"/>
+      <g class="upright-inner" transform="rotate(-121.76471)">
+        <text y="9" font-size="29" font-family="Georgia,serif" text-anchor="middle" fill="white">i</text>
+      </g>
+    </g>
+  </g>
+  <circle r="55" fill="#fbf8f0" stroke="#142f37" stroke-width="2"/>
+  <circle r="45" fill="none" stroke="#c5ccc1" stroke-width="1.5"/>
+  <circle r="17" fill="#142f37"/><path d="M-7 0H7" stroke="#f6bc60" stroke-width="4"/>
+  <g class="phase2" opacity="0" fill="#125956">
+    <path d="M-30 20A36 36 0 1 1 34 12" fill="none" stroke="#125956" stroke-width="5"/>
+    <path d="M23 6L46 13L29 24Z"/>
+  </g>
+  <g class="phase5" opacity="0" fill="#934415">
+    <path d="M30 20A36 36 0 1 0-34 12" fill="none" stroke="#934415" stroke-width="5"/>
+    <path d="M-23 6L-46 13L-29 24Z"/>
+  </g>
+  <path d="M-13 -179H13L0 -156Z" fill="#c23c25"/>
+  <path d="M0 -156V-140" stroke="#fbf8f0" stroke-width="5"/>
+  <path d="M0 -156V-140" stroke="#c23c25" stroke-width="2.5"/>
+  <g class="reading">
+    <path d="M0 -151V-96" stroke="#fff9de" stroke-width="5"/>
+    <path d="M0 -151V-96" stroke="#c23c25" stroke-width="2.5"/>
+    <circle cy="-126" r="9" fill="#fbf8f0"/><circle cy="-126" r="6" fill="#c23c25"/>
+  </g>
+  <circle class="phase3" opacity="0" cy="-126" r="18" fill="none" stroke="#ffdf84" stroke-width="4"/>
+  <circle class="phase4" cy="-76" r="21" fill="none" stroke="#c23c25" stroke-width="3"/>
+</g>
+
+<g transform="translate(390 111)" fill="white">
+  <rect width="352" height="60" rx="8" fill="#125956"/>
+  <circle cx="27" cy="30" r="7"/>
+  <text x="52" y="38" font-size="23" letter-spacing="1.6">OUTER</text>
+  <g transform="translate(290 0)" clip-path="url(#slot)" text-anchor="middle" font-size="42">
+    <g class="counter-outer" transform="translate(0 -1380)"><text y="45">1</text><text y="105">68</text><text y="165">67</text><text y="225">66</text><text y="285">65</text><text y="345">64</text><text y="405">63</text><text y="465">62</text><text y="525">61</text><text y="585">60</text><text y="645">59</text><text y="705">58</text><text y="765">57</text><text y="825">56</text><text y="885">55</text><text y="945">54</text><text y="1005">53</text><text y="1065">52</text><text y="1125">51</text><text y="1185">50</text><text y="1245">49</text><text y="1305">48</text><text y="1365">47</text><text y="1425">46</text></g>
+  </g>
+</g>
+
+<g transform="translate(390 184)" fill="#142f37">
+  <rect width="352" height="60" rx="8" fill="#f6bc60"/>
+  <circle cx="27" cy="30" r="7"/>
+  <text x="52" y="38" font-size="23" letter-spacing="1.6">INNER</text>
+  <g transform="translate(290 0)" clip-path="url(#slot)" text-anchor="middle" font-size="42">
+    <g class="counter-inner" transform="translate(0 -1380)"><text y="45">32</text><text y="105">31</text><text y="165">30</text><text y="225">29</text><text y="285">28</text><text y="345">27</text><text y="405">26</text><text y="465">25</text><text y="525">24</text><text y="585">23</text><text y="645">22</text><text y="705">21</text><text y="765">20</text><text y="825">19</text><text y="885">18</text><text y="945">17</text><text y="1005">16</text><text y="1065">15</text><text y="1125">14</text><text y="1185">13</text><text y="1245">12</text><text y="1305">11</text><text y="1365">10</text><text y="1425">9</text></g>
+  </g>
+</g>
+
+<g fill="#125956">
+  <text x="392" y="306" font-size="25">Ring 1</text>
+  <path class="wait-outer" opacity="0" d="M683 297h35" stroke="#c5ccc1" stroke-width="4"/>
+  <text class="outer-ink" x="723" y="306" font-family="monospace" font-size="36" text-anchor="end">karody</text>
+  <path class="phase3" opacity="0" d="M392 323H740" stroke="#125956" stroke-width="3"/>
+</g>
+<g fill="#934415">
+  <text x="392" y="379" font-size="25">Ring 3</text>
+  <path class="wait-inner" opacity="0" d="M683 370h35" stroke="#c5ccc1" stroke-width="4"/>
+  <text class="inner-ink" x="723" y="379" font-family="monospace" font-size="36" text-anchor="end">shes</text>
+  <path class="phase4" opacity="1" d="M392 396H740" stroke="#934415" stroke-width="3"/>
+</g>
+<path d="M33 441H745" stroke="#c5ccc1" stroke-width="2"/>
+<text x="36" y="502" font-size="21" letter-spacing="1">INPUT</text>
+<text x="156" y="513" font-family="Georgia,serif" font-size="55" fill="#c23c25">i</text>
+<path d="M217 494H344M327 481L344 494L327 507" fill="none" stroke="#142f37" stroke-width="3"/>
+<g font-family="monospace" font-size="50"><text class="write0-0" x="392" y="513" fill="#125956">k</text><text class="write0-1" x="423" y="513" fill="#125956">a</text><text class="write0-2" x="454" y="513" fill="#125956">r</text><text class="write0-3" x="485" y="513" fill="#125956">o</text><text class="write0-4" x="516" y="513" fill="#125956">d</text><text class="write0-5" x="547" y="513" fill="#125956">y</text><text class="write1-0" x="578" y="513" fill="#934415">s</text><text class="write1-1" x="609" y="513" fill="#934415">h</text><text class="write1-2" x="640" y="513" fill="#934415">e</text><text class="write1-3" x="671" y="513" fill="#934415">s</text></g>
+</g>
+</svg>
