@@ -1,0 +1,4 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+{'index': 2, 'rule': '+2', 'overrides': 0, 'step': 2, 'windows': 12326, 'paths': 361, 'unique': 324} ties 1
+{'index': 187, 'rule': '+2 12>4', 'overrides': 1, 'step': 2, 'windows': 12326, 'paths': 440, 'unique': 369} ties 1
+{'index': 4212, 'rule': '+1 10>1 13>1', 'overrides': 2, 'step': 1, 'windows': 12326, 'paths': 569, 'unique': 435} ties 1

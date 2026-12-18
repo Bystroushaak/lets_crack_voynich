@@ -59,6 +59,7 @@ context = "I540–546 benchshift through benchwide. Endings matter. Crossing hom
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
 [simultaneous]
+handoff = "I588 pointer_handoff. Keep the last pointer at a space except initial inputs 10 and 13 select pointer 1. Unique 28-input path on f40r.5 with final dam. Only four complete multiword even ZL lines. No unique triple excess over matched neighbours. Standalone hold_last.py."
 count = "I587 pointer_count. Hidden i counts. Both readings fit every qoka?n site. 2022 correct vs 2021 for always ii. I586 is physically possible in the stored nearest-centre model, but its trigram comparison leaves only six escapes of advantage. See i586_reader_limits."
 cost = "I586 pointer_cost. Best ZL mark 17.5 degrees still needs 7489/73722 outside signs with word resets. Pointer 3 slot 1 copies q, qo or qok according to the next piece. Fits qokain and qokaiin. Half-turn surplus vanishes with matched initials. Standalone lookahead.py."
 reset = "I585 pointer_reset. Switch only the active pointer. A new fitted 107.9 degree table writes all ten words on f108v.40 with three changes. Six q words loop without a change. Outside f108v only 10/3861 complete ZL lines pass with word resets. Standalone line.py."

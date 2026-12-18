@@ -1,0 +1,10 @@
+loc	first	text	route	expected	needed
+f75v.14	3	qokedy qokedy	2 [1 16 1 10 16] / 2 [1 16 1 10 16]	1	2
+f75v.46	4	qokedy qokedy	2 [1 16 1 10 16] / 2 [1 16 1 10 16]	1	2
+f75v.60	2	qokedy qoky	2 [1 16 1 10 16] / 3 [1 16]	1	3
+f13v.8	2	daiin y	3 [10 12 9 8] / 2 [16]	3	2
+f77r.41	1	daiin sh	3 [10 12 9 8] / 4 [16]	3	4
+f26v.2	5	sar y	1 [15 11 12] / 2 [16]	2	2
+f54r.5	1	sar sh	1 [15 11 12] / 4 [16]	2	4
+f8v.10	3	kchey pchy	1 [16 12 4 16] / 3 [14 16]	1	3
+f76v.22	9	chedy lal	1 [13 1 10 16] / 4 [14 16]	1	4

@@ -501,3 +501,66 @@ The rule still needs a way to choose the first pointer. Carrying
 the pointer straight across spaces works less often than expected
 after qokain and qokaiin. [I586 measures where a second operation
 would have to help](../../data/results/2026-12-17_pointer_cost/README.md).
+
+## 13. Keep your finger on the last pointer at a space
+
+On [f40r](../../data/scans/f40r.jpg), find the fifth line and
+follow it across the plant. The first ten words have the same
+spelling in ZL and IT. The last word is **dag** in ZL and **dam**
+in IT. The project's canonical REVA reading of ZL also gives dam.
+
+> lokar qokar okar   okol ol chedy qokchd ar ar or dam
+
+**One rule reads these eleven words in 28 turns with a single
+possible path.** The writer needs the first pointer and the input
+numbers grouped into words. All later pointer choices follow from
+these instructions.
+
+1. Keep the 17.5° mark and table of section 12. Start at pointer 4.
+   Within a word, move one pointer counterclockwise after each input.
+2. At a space, keep your finger on the pointer you **just used**.
+   Start the next word there. If its first input is **10 or 13**,
+   start it on pointer **1** instead.
+3. The copy rule for q in section 12 can look across a space.
+   At the very end there is no next piece.
+
+For lokar, use slots 14, 5 and 14 on pointers 4, 3 and 2.
+This leaves your finger on **2**. The first input for qokar
+is 1, so begin there on pointer **2**. Further down, the two
+copies of ar each take a single turn on pointer 3. At the next
+space, input 10 brings the writer back to 1 for or.
+
+| Word | Pointers | Input slots | Copy |
+|---|---|---|---|
+| lokar | 4 3 2 | 14 5 14 | l · ok · ar |
+| qokar | 2 1 4 3 | 1 16 11 12 | qo · k · a · r |
+| okar | 3 2 | 5 14 | ok · ar |
+| okol | 2 1 4 | 6 10 14 | ok · o · l |
+| ol | **1** 4 | **10** 14 | o · l |
+| chedy | **1** 4 3 2 | **13** 1 10 16 | ch · e · d · y |
+| qokchd | 2 1 4 3 | 1 16 12 10 | qo · k · ch · d |
+| ar | 3 | 3 | ar |
+| ar | 3 | 3 | ar |
+| or | **1** 4 | **10** 10 | o · r |
+| dam | 4 3 | 7 2 | da · m |
+
+Download [hold_last.py](../../data/results/2026-12-18_pointer_handoff/hold_last.py).
+Run `python3 hold_last.py` to try every initial pointer. It prints
+the unique path and the command to write the line back. To write
+just the first two words, run
+`python3 hold_last.py --write 14 5 14 / 1 16 11 12 --start 4`.
+
+### How far can we trust the example?
+
+The rule won on odd ZL folios. Of 8,980 rules, it is the only one
+that also reads the first ten words here on an even folio. The
+line caught our attention as the longest result after the search.
+Four of 48 distinct orders keeping the same initial signs at the
+same positions also give one path. For the last sign the machine
+allows d, e, k, m or r. It cannot settle the manuscript reading.
+
+On even ZL folios the rule gives 435 uniquely readable triples
+against 453.4 expected with matched neighbours. Only four of
+1,900 complete multiword ZL lines pass, five after canonical
+REVA conversion. The numbers in the table have no established
+Latin names. [I588 gives the other examples and controls](../../data/results/2026-12-18_pointer_handoff/README.md).

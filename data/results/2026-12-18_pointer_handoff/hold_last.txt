@@ -1,0 +1,13 @@
+Paths 1
+lokar      arms 4 3 2  slots 14 5 14  copy l · ok · ar
+qokar      arms 2 1 4 3  slots 1 16 11 12  copy qo · k · a · r
+okar       arms 3 2  slots 5 14  copy ok · ar
+okol       arms 2 1 4  slots 6 10 14  copy ok · o · l
+ol         arms 1 4  slots 10 14  copy o · l
+chedy      arms 1 4 3 2  slots 13 1 10 16  copy ch · e · d · y
+qokchd     arms 2 1 4 3  slots 1 16 12 10  copy qo · k · ch · d
+ar         arms 3  slots 3  copy ar
+ar         arms 3  slots 3  copy ar
+or         arms 1 4  slots 10 10  copy o · r
+dam        arms 4 3  slots 7 2  copy da · m
+python3 hold_last.py --write 14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2 --start 4
