@@ -1,0 +1,484 @@
+loc	pos	word	inputs	pointer	before	first	left	agree_word	agree_pair	mixed_left
+f1r.1	8	y	16	2	cthres	0	-	1	1	0
+f1r.2	4	y	16	2	or	0	1/10 10	1	1	0
+f1r.5	2	y	16	2	sair	1	-	1	0	0
+f1r.7	6	sh	16	4	oydar	0	1/10 17 3	0	0	0
+f1r.13	9	d	10	3	oldain	0	-	1	1	0
+f1r.16	6	d	10	3	kchy	0	-	0	0	0
+f1v.1	4	o	10	1	ol	0	1/10 14	0	0	0
+f1v.8	5	ky	9 16	3	chol	0	2/15 10 14	0	0	0
+f1v.9	5	ky	9 16	3	dol	0	-	1	1	0
+f1v.9	9	o	10	1	dchor	0	3/10 15 10 10	0	0	0
+f2r.3	3	y	16	2	cthey	0	-	1	1	0
+f2r.4	7	d	10	3	chokaiin	0	4/12 5 12 9 8	1	1	0
+f2r.6	3	d	10	3	dain	0	-	0	0	0
+f2r.12	6	an	11 8	1	yor	0	2/16 10 10	1	1	0
+f2v.6	9	o	10	1	daiin	0	3/10 12 9 8	0	0	1
+f3v.14	3	y	16	2	sheam	0	-	0	0	0
+f4v.3	7	o	10	1	qodaiin	0	-	1	1	0
+f5v.1	2	o	10	1	k	1	-	0	0	0
+f5v.4	9	y	16	2	okch	0	-	0	0	0
+f6r.1	2	y	16	2	foar	1	-	1	1	0
+f6r.14	3	y	16	2	taiin	0	-	1	1	0
+f6v.4	6	y	16	2	os	0	-	0	0	0
+f7v.3	5	ky	9 16	3	kshy	0	-	1	1	0
+f7v.3	9	o	10	1	cheey	0	1/13 1 4 16	0	0	0
+f7v.8	7	o	10	1	tey	0	-	0	0	0
+f8r.2	2	sh	16	4	tchty	1	-	1	1	0
+f8r.5	6	ky	9 16	3	dy	0	3/10 16	1	1	0
+f8r.11	5	y	16	2	do	0	-	0	0	0
+f8r.11	7	chot	12 15	4	tchody	0	1/14 12 8 16	0	0	0
+f8r.20	5	o	10	1	shey	0	4/16 4 16	0	0	1
+f8v.10	4	pchy	14 16	3	kchey	0	1/16 12 4 16	1	1	0
+f9r.3	9	d	10	3	ctho	0	-	0	0	0
+f9r.8	6	d	10	3	okain	0	-	1	1	0
+f9v.4	3	y	16	2	tch	0	1/14 12	0	0	0
+f9v.9	5	dary	7 12 16	4	chyty	0	-	1	1	0
+f10r.3	2	o	10	1	qotor	1	3/1 17 10 10	0	0	0
+f10r.7	3	y	16	2	qokchol	0	3/1 15 10 14	0	0	0
+f10v.5	9	ky	9 16	3	qokchy	0	-	0	0	0
+f10v.7	3	ky	9 16	3	chy	0	-	0	0	0
+f11r.2	3	y	16	2	qodor	0	3/1 9 10 10	1	1	0
+f11r.3	10	dod	10 9	3	daiin	0	3/10 12 9 8	0	0	0
+f11r.6	2	d	10	3	odl	1	2/9 7	0	0	0
+f11r.6	4	y	16	2	s	0	1/15	0	0	0
+f11v.1	8	y	16	2	dan	0	-	1	1	0
+f13r.3	2	y	16	2	s	1	1/15	1	1	0
+f13r.6	9	d	10	3	chckhy	0	-	1	1	0
+f13r.7	6	d	10	3	qokhy	0	-	1	1	0
+f13v.8	3	y	16	2	daiin	0	3/10 12 9 8	1	1	1
+f13v.8	7	o	10	1	okchy	0	-	0	0	0
+f13v.8	9	d	10	3	kald	0	-	0	0	0
+f13v.8	10	y	16	2	d	0	3/10	0	0	0
+f13v.9	5	y	16	2	ytal	0	-	1	1	0
+f14v.2	2	d	10	3	okchor	1	3/5 15 10 10	0	0	1
+f14v.3	5	yk	16 16	2	chcthy	0	-	0	0	0
+f14v.3	9	ky	9 16	3	ykhhy	0	-	0	0	0
+f14v.7	8	o	10	1	otchy	0	-	0	0	0
+f15r.9	7	y	16	2	s	0	1/15	1	1	0
+f16r.5	4	y	16	2	chs	0	2/15 15	0	0	0
+f16r.5	9	ky	9 16	3	ty	0	-	0	0	0
+f16r.6	6	d	10	3	aiin	0	2/12 9 8	0	0	1
+f16v.2	2	y	16	2	ytchor	1	-	1	1	0
+f16v.2	3	ky	9 16	3	y	0	2/16	1	1	0
+f16v.8	3	y	16	2	chol	0	2/15 10 14	1	1	0
+f17r.9	3	o	10	1	chckho	0	-	1	0	0
+f17r.10	5	y	16	2	sain	0	-	0	0	0
+f17r.12	2	y	16	2	ychod	1	-	0	0	0
+f17v.1	3	pchy	14 16	3	chor	0	2/15 10 10	0	0	0
+f17v.6	6	d	10	3	otaiin	0	3/15 12 9 8	1	1	0
+f18r.8	6	dary	7 12 16	4	dy	0	3/10 16	0	0	0
+f18r.14	2	y	16	2	ychekch	1	2/16 13 1 9 15	0	0	0
+f18v.8	2	sh	16	4	tolol	1	-	1	1	0
+f19r.7	3	ky	9 16	3	cho	0	2/15 10	0	0	0
+f19r.9	4	y	16	2	dor	0	-	1	1	0
+f19v.10	5	y	16	2	qokor	0	3/1 6 10 10	1	1	0
+f20v.8	7	d	10	3	daiin	0	3/10 12 9 8	1	1	1
+f21r.1	2	o	10	1	pchor	1	-	0	0	0
+f21r.1	4	o	10	1	eeockhy	0	-	0	0	0
+f21r.3	3	o	10	1	shy	0	-	0	0	0
+f21r.4	4	o	10	1	cthain	0	-	0	0	0
+f21r.6	2	y	16	2	dchor	1	3/10 15 10 10	1	1	0
+f21r.6	4	y	16	2	kol	0	-	0	0	0
+f21r.6	5	ky	9 16	3	y	0	2/16	0	0	0
+f21r.9	5	sh	16	4	chkaiin	0	4/12 9 12 9 8	0	0	0
+f21r.10	4	ky	9 16	3	chy	0	-	1	1	0
+f22r.2	4	o	10	1	shol	0	-	1	1	0
+f22r.3	3	o	10	1	dykaiin	0	-	0	0	0
+f22r.5	9	y	16	2	oky	0	3/5 16	1	1	0
+f22v.2	2	y	16	2	daiin	1	3/10 12 9 8	0	0	1
+f22v.5	2	y	16	2	dor	1	-	0	0	0
+f23r.1	8	y	16	2	opyaiin	0	-	1	1	0
+f23r.6	2	y	16	2	tshol	1	-	0	0	0
+f23r.9	9	y	16	2	qokeees	0	2/1 16 1 4 5 15	1	1	0
+f23v.3	5	o	10	1	eees	0	4/1 4 5 15	0	0	0
+f24r.1	3	y	16	2	or	0	1/10 10	0	0	0
+f24v.4	2	sh	16	4	ydal	1	-	1	1	0
+f25v.1	3	ky	9 16	3	qo	0	-	0	0	0
+f26r.3	8	y	16	2	dal	0	-	1	0	0
+f26v.2	6	y	16	2	sar	0	1/15 11 12	1	1	1
+f27r.10	4	y	16	2	s	0	1/15	1	1	0
+f27v.4	7	o	10	1	kod	0	-	1	1	0
+f27v.5	2	sh	16	4	qoky	1	3/1 16	0	0	0
+f28r.6	7	o	10	1	qokol	0	3/1 6 10 14	0	0	0
+f28v.2	10	o	10	1	cheor	0	-	1	1	0
+f28v.4	4	o	10	1	chor	0	2/15 10 10	1	1	1
+f28v.8	6	yk	16 16	2	dain	0	-	1	1	0
+f29v.2	9	dary	7 12 16	4	ytchor	0	-	0	0	0
+f29v.4	7	shot	16 15	4	ctos	0	-	1	1	0
+f29v.12	4	y	16	2	s	0	1/15	1	1	0
+f30r.1	8	d	10	3	ches	0	-	1	0	0
+f30r.1	9	o	10	1	d	0	3/10	1	1	0
+f30v.6	5	y	16	2	dair	0	-	0	0	0
+f31v.3	11	o	10	1	okees	0	1/10 6 4 5 15	0	0	0
+f31v.6	9	opal	10 9 16	1	alaiin	0	3/16 12 9 8	1	1	0
+f31v.8	6	o	10	1	cheor	0	-	0	0	0
+f31v.10	8	o	10	1	aiin	0	2/12 9 8	1	1	1
+f32r.9	2	dary	7 12 16	4	dytchor	1	-	1	1	0
+f32v.1	6	o	10	1	daiioam	0	-	1	1	0
+f32v.6	4	shal	16 16	4	chol	0	2/15 10 14	0	0	0
+f32v.8	8	d	10	3	otchy	0	-	1	1	0
+f33r.3	2	y	16	2	laiin	1	-	1	0	0
+f33v.10	6	o	10	1	lodaiin	0	4/14 8 12 9 8	0	0	0
+f34r.2	3	o	10	1	sheody	0	-	0	0	0
+f34r.8	5	ys	16 15	2	checkhy	0	-	0	0	0
+f34r.11	2	sh	16	4	qokeey	1	2/1 16 1 4 16	1	1	1
+f34r.14	3	y	16	2	ar	0	-	1	1	0
+f34r.15	7	yk	16 16	2	qokedy	0	2/1 16 1 10 16	1	1	0
+f34v.10	8	kain	10 9 8	2	chdy	0	4/12 10 16	1	1	0
+f35r.8	2	ky	9 16	3	qokeey	1	2/1 16 1 4 16	1	0	0
+f35r.11	6	lchal	7 12 16	1	chaiin	0	-	0	0	0
+f35v.2	2	o	10	1	qotchy	1	-	0	0	0
+f35v.12	2	d	10	3	dchaiin	1	-	0	0	0
+f35v.12	4	d	10	3	aiin	0	2/12 9 8	0	0	1
+f35v.16	3	d	10	3	okeey	0	4/2 4 16	0	0	0
+f35v.19	2	y	16	2	schokey	1	-	0	0	0
+f36r.5	6	o	10	1	s	0	1/15	1	1	0
+f36r.6	3	y	16	2	cthor	0	-	0	0	0
+f36r.6	7	an	11 8	1	dain	0	-	0	0	0
+f36v.4	2	y	16	2	qotchor	1	-	0	0	0
+f36v.4	3	ky	9 16	3	y	0	2/16	0	0	0
+f36v.7	4	o	10	1	okchor	0	3/5 15 10 10	0	0	1
+f36v.8	4	y	16	2	dol	0	-	0	0	0
+f36v.9	2	y	16	2	okaiin	1	3/5 12 9 8	0	0	0
+f37r.10	2	o	10	1	qoto	1	3/1 17 10	0	0	0
+f37v.10	3	o	10	1	chey	0	4/12 4 16	0	0	0
+f38r.4	8	d	10	3	odaiin	0	3/8 12 9 8	0	0	0
+f38r.5	4	kain	10 9 8	2	chey	0	4/12 4 16	0	0	0
+f38v.1	8	d	10	3	chor	0	2/15 10 10	1	1	1
+f38v.1	10	d	10	3	aiin	0	2/12 9 8	1	1	1
+f38v.2	10	o	10	1	okeaiin	0	1/10 6 4 12 9 8	0	0	0
+f38v.4	2	d	10	3	okeey	1	4/2 4 16	0	0	0
+f38v.4	9	d	10	3	aiiin	0	-	0	0	0
+f39r.4	10	aly	16 16	3	chees	0	4/12 4 5 15	1	1	0
+f39r.11	4	y	16	2	aiin	0	2/12 9 8	1	1	0
+f39v.4	11	o	10	1	dal	0	-	0	0	0
+f39v.4	12	d	10	3	o	0	1/10	0	0	0
+f39v.5	4	kain	10 9 8	2	sheky	0	-	1	1	0
+f39v.6	8	aly	16 16	3	or	0	1/10 10	1	1	0
+f39v.9	11	y	16	2	shd	0	4/16 10	0	0	0
+f39v.13	8	y	16	2	daiiin	0	-	0	0	0
+f42r.8	8	y	16	2	char	0	-	0	0	0
+f42r.13	3	shot	16 15	4	shol	0	-	1	1	0
+f42r.16	4	tsh	14 16	1	shaiin	0	-	1	1	0
+f42v.4	7	o	10	1	ykchy	0	-	0	0	0
+f42v.6	6	d	10	3	cthar	0	-	0	0	0
+f42v.10	9	d	10	3	tcheeb	0	-	1	0	0
+f42v.11	6	o	10	1	cheal	0	1/13 1 16	0	0	0
+f42v.11	11	d	10	3	teaiin	0	-	0	0	0
+f42v.12	8	y	16	2	taiin	0	-	1	1	0
+f43r.5	11	y	16	2	otain	0	-	0	0	0
+f43r.13	10	y	16	2	chckhy	0	-	0	0	0
+f43v.3	12	dary	7 12 16	4	ody	0	-	1	1	0
+f43v.15	8	dary	7 12 16	4	kol	0	-	0	0	0
+f44r.2	3	y	16	2	dyeees	0	-	0	0	0
+f44v.1	4	d	10	3	cthol	0	-	0	0	0
+f44v.4	7	y	16	2	sho	0	-	0	0	0
+f44v.6	5	y	16	2	dol	0	-	1	1	0
+f44v.9	4	o	10	1	l	0	-	0	0	0
+f45r.4	2	y	16	2	lor	1	-	0	0	0
+f45r.6	8	dary	7 12 16	4	dal	0	-	1	1	0
+f45r.7	3	y	16	2	qor	0	-	1	1	0
+f45v.1	8	dod	10 9	3	ykchy	0	-	1	1	0
+f45v.3	8	ky	9 16	3	chy	0	-	1	1	0
+f45v.7	4	o	10	1	dshy	0	-	0	0	0
+f46r.13	9	y	16	2	lain	0	-	0	0	0
+f46v.4	11	y	16	2	daiin	0	3/10 12 9 8	0	0	1
+f46v.12	2	aly	16 16	3	dair	1	-	1	1	0
+f47v.10	3	o	10	1	ltchey	0	-	1	1	0
+f48r.6	9	o	10	1	ched	0	1/13 1 10	0	0	0
+f48v.1	12	y	16	2	ypair	0	-	1	1	0
+f48v.3	3	y	16	2	kor	0	-	1	1	0
+f48v.4	10	y	16	2	oteed	0	2/17 2 1 10	1	1	0
+f48v.6	12	y	16	2	ok	0	-	0	0	0
+f48v.11	4	y	16	2	ykal	0	-	0	0	0
+f49r.13	3	y	16	2	chol	0	2/15 10 14	1	1	0
+f49v.30	2	d	10	3	dcho	1	3/10 15 10	1	1	0
+f49v.48	8	d	10	3	chaiin	0	-	0	0	0
+f50r.1	7	o	10	1	dair	0	-	0	0	0
+f50r.5	7	y	16	2	ar	0	-	1	1	0
+f50v.4	6	o	10	1	aiin	0	2/12 9 8	0	0	1
+f51v.5	9	y	16	2	dar	0	-	1	1	0
+f53r.8	8	o	10	1	ykeeod	0	2/16 16 1 4 9	0	0	0
+f53r.8	9	y	16	2	o	0	1/10	0	0	0
+f53v.4	7	d	10	3	dain	0	-	1	0	0
+f53v.8	6	opod	10 9 8	1	sheetchy	0	-	1	1	0
+f54r.3	8	y	16	2	or	0	1/10 10	1	1	0
+f54r.5	2	sh	16	4	sar	1	1/15 11 12	1	1	1
+f54r.12	3	o	10	1	shodal	0	-	1	1	0
+f54r.12	9	o	10	1	air	0	-	0	0	0
+f54v.8	2	d	10	3	daiino	1	-	0	0	0
+f55r.1	5	yk	16 16	2	okar	0	-	1	1	0
+f55r.2	6	y	16	2	ykair	0	-	1	1	0
+f55v.7	11	dary	7 12 16	4	aldy	0	1/11 14 10 16	1	1	0
+f55v.10	9	y	16	2	otar	0	-	0	0	0
+f55v.11	9	y	16	2	or	0	1/10 10	1	1	0
+f56r.6	6	y	16	2	daiin	0	3/10 12 9 8	1	1	1
+f56r.10	5	y	16	2	chok	0	-	0	0	0
+f56r.17	4	d	10	3	schey	0	1/15 12 4 16	0	0	0
+f56v.4	5	d	10	3	daiin	0	3/10 12 9 8	0	0	1
+f56v.10	7	y	16	2	chotor	0	-	0	0	0
+f56v.16	2	o	10	1	s	1	1/15	0	0	0
+f57r.2	8	sh	16	4	cheotey	0	-	0	0	0
+f65v.3	4	y	16	2	shky	0	4/16 9 16	1	1	0
+f65v.6	3	sh	16	4	ytchey	0	2/16 14 12 4 16	0	0	0
+f67r1.1	8	o	10	1	epaiin	0	-	0	0	0
+f67r1.3	3	o	10	1	s	0	1/15	1	1	0
+f67r1.4	7	o	10	1	s	0	1/15	0	0	0
+f67r2.16	4	y	16	2	oekain	0	-	1	1	0
+f67v2.10	2	opal	10 9 16	1	koain	1	-	0	0	0
+f68v2.1	7	shot	16 15	4	shdy	0	4/16 10 16	1	1	0
+f70r2.3	2	y	16	2	ykeeo	1	-	1	1	0
+f70r2.6	4	yol	16 10 14	2	al	0	-	0	0	0
+f70r2.9	6	y	16	2	dalal	0	2/11 11 14	0	0	0
+f70r2.13	3	y	16	2	che	0	-	0	0	0
+f75r.3	5	kain	10 9 8	2	qey	0	-	1	1	0
+f75r.14	11	aly	16 16	3	otar	0	-	1	1	0
+f75r.17	5	shal	16 16	4	dal	0	-	1	1	0
+f75r.30	10	o	10	1	chedy	0	1/13 1 10 16	0	0	0
+f75r.34	9	kain	10 9 8	2	ol	0	1/10 14	0	0	0
+f75v.5	3	kain	10 9 8	2	shckhy	0	-	1	1	0
+f75v.10	3	ky	9 16	3	chedy	0	1/13 1 10 16	1	1	0
+f75v.57	3	y	16	2	qek	0	-	0	0	0
+f75v.65	4	o	10	1	dain	0	-	0	0	0
+f76r.1	12	y	16	2	as	0	-	0	0	0
+f76r.13	10	y	16	2	dal	0	-	0	0	0
+f76r.16	6	kain	10 9 8	2	okeey	0	4/2 4 16	1	1	0
+f76r.25	7	ky	9 16	3	chey	0	4/12 4 16	1	1	0
+f76r.25	14	y	16	2	llaiir	0	-	0	0	0
+f76r.29	12	y	16	2	okain	0	-	0	0	0
+f76r.29	14	y	16	2	laiin	0	-	0	0	0
+f76r.36	14	o	10	1	ar	0	-	0	0	0
+f76r.54	11	y	16	2	aiin	0	2/12 9 8	0	0	0
+f76v.5	6	y	16	2	qoteed	0	3/1 17 2 1 10	0	0	0
+f76v.22	10	lal	14 16	4	chedy	0	1/13 1 10 16	1	1	0
+f76v.26	10	aly	16 16	3	lar	0	-	1	1	0
+f76v.27	9	o	10	1	ain	0	-	0	0	0
+f77r.15	8	y	16	2	qokeed	0	3/1 6 2 1 10	0	0	0
+f77r.32	8	dary	7 12 16	4	qeteiiin	0	-	1	0	0
+f77r.41	2	sh	16	4	daiin	1	3/10 12 9 8	1	1	1
+f77r.47	7	dary	7 12 16	4	tain	0	-	1	1	0
+f77v.33	7	y	16	2	dar	0	-	0	0	0
+f77v.35	8	dary	7 12 16	4	qokal	0	-	1	1	0
+f78r.33	4	y	16	2	ykedy	0	2/16 16 1 10 16	0	0	0
+f78r.34	7	o	10	1	okaiin	0	3/5 12 9 8	0	0	0
+f78r.35	8	y	16	2	daiin	0	3/10 12 9 8	0	0	1
+f78r.35	11	y	16	2	ol	0	1/10 14	0	0	0
+f78v.7	2	y	16	2	otor	1	2/17 10 10	0	0	0
+f78v.9	3	o	10	1	cheolk	0	-	0	0	0
+f78v.16	4	d	10	3	shedy	0	-	0	0	0
+f78v.20	4	op	10 9	1	qokain	0	3/1 10 9 8	0	0	0
+f78v.28	10	d	10	3	aiin	0	2/12 9 8	1	1	1
+f79r.3	6	y	16	2	qo	0	2/1	0	0	0
+f79r.5	8	shal	16 16	4	qol	0	2/1 7	1	1	0
+f79r.20	2	shal	16 16	4	y	1	2/16	1	1	0
+f79r.20	3	y	16	2	shal	0	4/16 16	0	0	0
+f79r.23	9	o	10	1	olkl	0	-	0	0	0
+f79r.24	8	y	16	2	okain	0	-	1	1	0
+f79r.28	4	o	10	1	qokain	0	3/1 10 9 8	0	0	0
+f79v.24	2	o	10	1	ycheear	1	2/16 13 1 4 14	1	1	0
+f79v.31	3	o	10	1	aiin	0	2/12 9 8	1	1	1
+f79v.32	7	o	10	1	ol	0	1/10 14	1	1	0
+f79v.35	3	kain	10 9 8	2	cheey	0	1/13 1 4 16	1	1	0
+f79v.37	3	shal	16 16	4	ol	0	1/10 14	1	1	0
+f79v.37	4	kain	10 9 8	2	shal	0	4/16 16	1	1	0
+f79v.42	7	y	16	2	ain	0	-	0	0	0
+f81v.2	7	kain	10 9 8	2	ol	0	1/10 14	1	1	0
+f81v.11	10	ky	9 16	3	olchy	0	-	0	0	0
+f81v.25	5	y	16	2	chedy	0	1/13 1 10 16	0	0	0
+f82v.7	2	o	10	1	dair	1	-	0	0	0
+f82v.17	12	aly	16 16	3	rches	0	-	0	0	0
+f82v.21	10	aly	16 16	3	okar	0	-	0	0	0
+f82v.32	6	o	10	1	qokain	0	3/1 10 9 8	0	0	0
+f83r.7	5	o	10	1	qoky	0	3/1 16	0	0	0
+f83r.10	12	lal	14 16	4	chky	0	4/12 9 16	0	0	0
+f83r.39	3	kain	10 9 8	2	shey	0	4/16 4 16	1	1	0
+f83v.13	13	lal	14 16	4	ol	0	1/10 14	1	1	0
+f84r.14	7	y	16	2	dal	0	-	0	0	0
+f84r.21	5	y	16	2	okal	0	-	0	0	0
+f84r.21	10	y	16	2	tor	0	-	0	0	0
+f84r.28	4	y	16	2	olaiin	0	-	0	0	0
+f84r.28	6	y	16	2	qol	0	2/1 7	0	0	0
+f84r.33	7	y	16	2	cheol	0	-	0	0	0
+f84v.15	3	y	16	2	qokeed	0	3/1 6 2 1 10	0	0	0
+f84v.16	10	y	16	2	dol	0	-	1	1	0
+f84v.21	7	y	16	2	ofched	0	-	0	0	0
+f84v.31	7	aly	16 16	3	chckhor	0	-	1	1	0
+f85r1.8	10	shdar	16 10 14	4	dal	0	-	1	1	0
+f85r1.16	4	y	16	2	okar	0	-	0	0	0
+f85r1.20	2	y	16	2	pcheo	1	3/14 5 10	0	0	0
+f85r1.31	2	shdar	16 10 14	4	podaiin	1	4/9 8 12 9 8	1	1	0
+f85r1.31	12	y	16	2	air	0	-	0	0	0
+f85r2.16	4	an	11 8	1	odain	0	-	1	1	0
+f86v6.7	2	y	16	2	qokaiin	1	3/1 12 9 8	0	0	0
+f86v6.22	4	kain	10 9 8	2	qokeedy	0	3/1 6 2 1 10 16	1	1	0
+f86v6.22	10	d	10	3	taikhy	0	-	0	0	0
+f86v6.27	5	shdar	16 10 14	4	kshd	0	1/16 16 10	1	1	0
+f86v6.28	9	d	10	3	shey	0	4/16 4 16	0	0	1
+f86v6.28	10	y	16	2	d	0	3/10	0	0	0
+f86v5.1	9	o	10	1	ypar	0	-	0	0	0
+f86v5.7	8	shdar	16 10 14	4	qopcheey	0	-	1	1	0
+f86v5.9	7	y	16	2	chaiin	0	-	0	0	0
+f86v5.17	3	y	16	2	ched	0	1/13 1 10	0	0	0
+f86v5.25	2	kain	10 9 8	2	sair	1	-	1	1	0
+f86v5.33	5	kain	10 9 8	2	ol	0	1/10 14	1	1	0
+f86v3.13	8	y	16	2	chedaiin	0	1/13 1 10 12 9 8	0	0	0
+f86v3.25	2	y	16	2	qodaiin	1	-	0	0	0
+f88v.9	3	y	16	2	keeod	0	1/16 1 4 9	0	0	0
+f89r1.18	7	daldal	11 8	2	al	0	-	1	1	0
+f89r2.23	3	o	10	1	cheok	0	-	0	0	0
+f89r2.24	8	ky	9 16	3	okeey	0	4/2 4 16	0	0	0
+f90v2.6	11	y	16	2	chody	0	-	1	1	0
+f90v1.5	9	sh	16	4	olcheey	0	-	0	0	0
+f94r.7	7	o	10	1	als	0	-	0	0	0
+f94v.9	6	y	16	2	otaiin	0	3/15 12 9 8	1	1	0
+f95r1.4	2	ky	9 16	3	ycheey	1	2/16 13 1 4 16	1	1	0
+f95r1.4	5	kain	10 9 8	2	chey	0	4/12 4 16	1	1	0
+f95r2.8	2	y	16	2	tedykaiin	1	-	0	0	0
+f95v2.2	10	y	16	2	qotaiin	0	-	0	0	0
+f95v2.6	6	y	16	2	olaiin	0	-	1	1	0
+f95v1.3	3	y	16	2	qokaiin	0	3/1 12 9 8	0	0	0
+f95v1.7	2	kain	10 9 8	2	dshey	1	-	1	1	0
+f96r.12	6	d	10	3	dy	0	3/10 16	1	1	0
+f96v.2	7	y	16	2	qoches	0	-	0	0	0
+f99v.22	3	o	10	1	otey	0	-	0	0	0
+f100r.24	5	yk	16 16	2	odeor	0	3/8 5 10 10	0	0	0
+f100v.18	8	sh	16	4	ckhod	0	-	0	0	0
+f101r.2	7	o	10	1	kol	0	-	0	0	0
+f101r.9	21	o	10	1	daiin	0	3/10 12 9 8	0	0	1
+f102r2.2	8	y	16	2	chefol	0	-	0	0	0
+f102r2.12	2	o	10	1	ytchy	1	-	0	0	0
+f102r2.19	5	y	16	2	l	0	-	0	0	0
+f102r2.20	7	d	10	3	ykeea	0	-	0	0	0
+f102r2.20	8	o	10	1	d	0	3/10	0	0	0
+f102v2.18	6	y	16	2	shy	0	-	0	0	0
+f102v2.19	3	o	10	1	qoeeor	0	-	0	0	0
+f102v2.19	6	o	10	1	cheos	0	-	0	0	0
+f102v2.19	8	o	10	1	l	0	-	0	0	0
+f102v2.19	10	o	10	1	r	0	-	0	0	0
+f103r.25	6	kain	10 9 8	2	chey	0	4/12 4 16	1	1	0
+f103r.31	8	shdar	16 10 14	4	qokal	0	-	1	1	0
+f103r.33	7	y	16	2	qokal	0	-	0	0	0
+f103r.35	5	kain	10 9 8	2	chey	0	4/12 4 16	1	1	0
+f103r.45	10	y	16	2	ltar	0	-	0	0	0
+f103v.9	2	shal	16 16	4	pchal	1	-	1	1	0
+f103v.21	2	shal	16 16	4	tokain	1	-	1	1	0
+f103v.24	11	y	16	2	ar	0	-	1	1	0
+f103v.24	12	kain	10 9 8	2	y	0	2/16	1	1	0
+f103v.28	11	y	16	2	aiin	0	2/12 9 8	0	0	0
+f103v.31	5	o	10	1	qokeey	0	2/1 16 1 4 16	0	0	0
+f103v.32	5	shal	16 16	4	chokaiin	0	4/12 5 12 9 8	1	1	0
+f104r.3	2	o	10	1	daiir	1	3/10 12 9 10	0	0	0
+f104r.16	7	sh	16	4	qoty	0	-	0	0	0
+f104v.1	9	aly	16 16	3	aiir	0	2/12 9 10	1	1	0
+f104v.7	8	o	10	1	ain	0	-	0	0	0
+f104v.17	4	ais	12 15	2	cheos	0	-	0	0	0
+f104v.42	3	lchal	7 12 16	1	qoeeda	0	-	1	1	0
+f104v.44	2	y	16	2	daiin	1	3/10 12 9 8	0	0	1
+f105r.11	2	o	10	1	pdar	1	4/9 10 14	0	0	0
+f105r.27	5	lal	14 16	4	r	0	-	1	1	0
+f105r.30	5	y	16	2	oiin	0	-	0	0	0
+f105v.9	3	y	16	2	qoeees	0	-	1	1	0
+f105v.10	2	ky	9 16	3	ykeey	1	2/16 16 1 4 16	1	1	0
+f105v.33	5	o	10	1	oteeo	0	-	0	0	0
+f106r.1	4	shal	16 16	4	yteedy	0	-	0	0	0
+f106r.19	10	y	16	2	qotchoraiin	0	-	1	1	0
+f106r.30	7	kain	10 9 8	2	l	0	-	0	0	0
+f106r.38	3	sh	16	4	opchy	0	-	0	0	0
+f106r.38	4	o	10	1	sh	0	4/16	0	0	0
+f106r.42	3	kain	10 9 8	2	shol	0	-	1	1	0
+f106v.1	10	aly	16 16	3	aiin	0	2/12 9 8	0	0	0
+f106v.2	4	y	16	2	sheeodar	0	4/16 4 5 10 7 12	0	0	0
+f106v.7	6	kain	10 9 8	2	shol	0	-	0	0	0
+f106v.18	7	shdar	16 10 14	4	ar	0	-	1	1	0
+f106v.34	4	ky	9 16	3	al	0	-	1	1	0
+f107r.9	4	kain	10 9 8	2	tcheol	0	-	1	1	0
+f107r.9	10	kain	10 9 8	2	chey	0	4/12 4 16	1	1	0
+f107r.9	11	an	11 8	1	kain	0	2/10 9 8	1	1	0
+f107r.11	5	y	16	2	ytain	0	-	0	0	0
+f107r.30	8	opal	10 9 16	1	opaichy	0	-	1	1	0
+f107r.30	10	ky	9 16	3	rary	0	4/10 3 16	1	1	0
+f107r.38	9	aly	16 16	3	otlchdain	0	-	1	1	0
+f107r.45	6	y	16	2	qokokil	0	-	1	1	0
+f107r.45	8	opal	10 9 16	1	chees	0	4/12 4 5 15	1	1	0
+f107r.50	7	y	16	2	qotaiin	0	-	0	0	0
+f107r.50	12	pal	9 16	4	pchdy	0	-	0	0	0
+f107v.9	7	y	16	2	qokaiin	0	3/1 12 9 8	0	0	0
+f107v.25	10	ky	9 16	3	al	0	-	1	1	0
+f107v.33	9	y	16	2	raiin	0	3/12 12 9 8	0	0	0
+f107v.37	2	o	10	1	poraiin	1	-	0	0	0
+f107v.39	10	y	16	2	okaiin	0	3/5 12 9 8	1	1	0
+f107v.44	2	o	10	1	kaich	1	-	0	0	0
+f107v.47	9	y	16	2	daiin	0	3/10 12 9 8	0	0	1
+f107v.49	5	y	16	2	qokeey	0	2/1 16 1 4 16	0	0	1
+f111r.6	13	dary	7 12 16	4	qotchedy	0	3/1 17 13 1 10 16	1	1	0
+f111r.8	2	o	10	1	daiin	1	3/10 12 9 8	1	1	1
+f111r.21	7	o	10	1	ox	0	-	0	0	0
+f111r.21	11	ky	9 16	3	chey	0	4/12 4 16	0	0	0
+f111r.29	4	rky	10 9 16	4	chckhy	0	-	1	1	0
+f111r.37	13	kain	10 9 8	2	okeal	0	-	0	0	0
+f111r.44	7	shal	16 16	4	teolkedain	0	-	1	1	0
+f111r.53	5	kain	10 9 8	2	shkeey	0	-	1	1	0
+f111v.5	2	o	10	1	qokeed	1	3/1 6 2 1 10	1	1	0
+f111v.7	6	kain	10 9 8	2	l	0	-	0	0	0
+f111v.7	11	kain	10 9 8	2	otal	0	2/17 11 14	0	0	0
+f111v.12	8	lchal	7 12 16	1	sho	0	-	1	1	0
+f111v.13	8	shal	16 16	4	okaiin	0	3/5 12 9 8	1	1	0
+f111v.14	11	lal	14 16	4	lkain	0	-	1	1	0
+f111v.17	10	lchal	7 12 16	1	ar	0	-	1	1	0
+f111v.18	10	o	10	1	alkain	0	3/16 10 9 8	1	1	0
+f111v.35	12	y	16	2	lkain	0	-	1	1	0
+f111v.38	2	o	10	1	ycheey	1	2/16 13 1 4 16	0	0	0
+f111v.49	11	o	10	1	qokain	0	3/1 10 9 8	0	0	0
+f112r.5	2	o	10	1	otair	1	-	0	0	0
+f112r.9	5	y	16	2	qokeey	0	2/1 16 1 4 16	0	0	1
+f112r.9	10	y	16	2	qokar	0	-	0	0	0
+f112r.19	2	o	10	1	polchdy	1	-	0	0	0
+f112r.19	5	y	16	2	otal	0	2/17 11 14	0	0	0
+f112r.34	4	shdar	16 10 14	4	l	0	-	0	0	0
+f112r.39	4	opal	10 9 16	1	otedy	0	-	1	1	0
+f112r.42	5	y	16	2	qokaiin	0	3/1 12 9 8	0	0	0
+f112r.45	3	o	10	1	aiin	0	2/12 9 8	0	0	1
+f112v.1	3	opal	10 9 16	1	chool	0	-	1	1	0
+f112v.1	5	y	16	2	otalair	0	-	1	1	0
+f112v.21	10	kain	10 9 8	2	qokeol	0	3/1 5 10 14	1	1	0
+f112v.29	4	kain	10 9 8	2	ol	0	1/10 14	1	1	0
+f112v.46	9	kain	10 9 8	2	chey	0	4/12 4 16	0	0	0
+f113r.27	6	y	16	2	kcheey	0	-	0	0	0
+f113r.31	5	shal	16 16	4	ckhar	0	-	1	1	0
+f113r.31	8	o	10	1	okain	0	-	0	0	0
+f113r.35	2	sh	16	4	y	1	2/16	0	0	0
+f113r.39	12	aly	16 16	3	rair	0	2/3 9 10	0	0	0
+f113v.14	11	o	10	1	okal	0	-	0	0	0
+f113v.19	10	lchal	7 12 16	1	ched	0	1/13 1 10	0	0	0
+f113v.22	11	aly	16 16	3	otar	0	-	1	1	0
+f113v.37	7	y	16	2	qokair	0	3/1 10 9 10	0	0	0
+f113v.48	8	kain	10 9 8	2	chedy	0	1/13 1 10 16	0	0	0
+f114r.2	4	o	10	1	dair	0	-	0	0	0
+f114r.6	11	dary	7 12 16	4	ykar	0	2/16 16 11 12	1	1	0
+f114r.15	6	y	16	2	chodar	0	-	1	1	0
+f114r.15	11	y	16	2	dalol	0	2/11 10 14	1	1	0
+f114r.18	3	y	16	2	okar	0	-	1	1	0
+f114r.34	2	o	10	1	ytain	1	-	0	0	0
+f114r.34	5	y	16	2	kaiin	0	3/9 12 9 8	0	0	0
+f114r.35	10	o	10	1	lked	0	-	0	0	0
+f114r.41	10	o	10	1	oqotaiiin	0	-	0	0	0
+f114v.20	10	dary	7 12 16	4	chdy	0	4/12 10 16	1	1	0
+f114v.36	3	op	10 9	1	oidal	0	-	1	0	0
+f114v.37	7	o	10	1	otal	0	2/17 11 14	0	0	0
+f114v.40	3	y	16	2	cheo	0	-	0	0	0
+f115r.12	7	o	10	1	chol	0	2/15 10 14	0	0	0
+f115r.38	3	chot	12 15	4	cheol	0	-	1	1	0
+f115v.16	6	y	16	2	kar	0	-	0	0	0
+f115v.34	5	shdar	16 10 14	4	ldar	0	-	1	1	0
+f115v.38	8	o	10	1	llchs	0	-	0	0	0
+f115v.45	5	dary	7 12 16	4	qokaiin	0	3/1 12 9 8	0	0	0
+f116r.4	12	y	16	2	aralar	0	-	0	0	0
+f116r.18	14	y	16	2	ar	0	-	0	0	0
+f116r.19	12	y	16	2	ot	0	-	0	0	0
+f116r.23	11	aly	16 16	3	ain	0	-	1	0	0
+f116r.28	9	ky	9 16	3	l	0	-	0	0	0
+f116r.34	6	y	16	2	okain	0	-	0	0	0
+f116r.37	4	y	16	2	l	0	-	0	0	0
+f116r.39	7	o	10	1	qokain	0	3/1 10 9 8	0	0	0
+f116r.48	8	y	16	2	dain	0	-	0	0	0
