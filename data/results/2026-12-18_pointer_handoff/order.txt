@@ -1,0 +1,31 @@
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+ZL lokar qokar okar okol ol chedy qokchd ar ar or dag
+IT lokar qokar okar okol ol chedy qokchd ar ar or dam
+REVA lokar qokar okar okol ol chedy qokchd ar ar or dam
+slots 28
+lokar 4 14 5 14 l ok ar 2 0
+qokar 2 1 16 11 12 qo k a r 3 0
+okar 3 5 14 ok ar 2 0
+okol 2 6 10 14 ok o l 4 0
+ol 1 10 14 o l 4 1
+chedy 1 13 1 10 16 ch e d y 2 1
+qokchd 2 1 16 12 10 qo k ch d 3 0
+ar 3 3 ar 3 0
+ar 3 3 ar 3 0
+or 1 10 10 o r 4 1
+dam 4 7 2 da m 3 0
+10 accepting and unique rules 1 1
+10 +1 paths 0
+10 +1 10>1 paths 0
+10 +1 13>1 paths 0
+10 +1 10>1 13>1 paths 1
+10 all 1814400 59412 89040
+10 heads 48 4 0
+11 accepting and unique rules 1 1
+11 +1 paths 0
+11 +1 10>1 paths 0
+11 +1 13>1 paths 0
+11 +1 10>1 13>1 paths 1
+11 all 19958400 268626 366636
+11 heads 48 4 0
