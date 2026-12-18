@@ -846,3 +846,4 @@ I584	⚠	I	A reversible fitted reader at 131.4 degrees on f57v writes the first 
 I585	⚠	I	A fitted 107.9 degree table writes all ten words of f108v.40 in 36 turns with three pointer resets. The original I584 table stops inside word seven even with free resets	2026-12-17_pointer_reset
 I586	⚠	I	A fitted 17.5 degree reader can write qokain and qokaiin by changing the second input and looking ahead at q. The last two turns stay the same	2026-12-17_pointer_cost
 I587	✖	I	The I586 reader does not usefully recover a hidden i count between a and n. Both one and two fit all 527 masked qoka?n positions in ZL	2026-12-18_pointer_count
+I589	✔	E	A line opening is a mixture of an added sign and a word selected for its first sign	2026-12-18_line_openings_replication
