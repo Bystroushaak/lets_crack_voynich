@@ -6789,3 +6789,11 @@ sekce = "I"
 fakt = "[Use the opposite copy of initial input 10 for prefix 10 12 9 or the complete word 10 16. This repairs the I593 daiin and dy entry conflict and reads all eight words on f54v.4](../data/results/2026-12-18_pointer_bench_entry/README.md)."
 cisla = "Outside the four I592 folios the narrow rule admits all 288/590 daiin and 113/219 dy with individually readable preceding words in ZL. On all eligible lines 709 newly admitted ZL spans and 749 IT, zero losses or changed counts on previously readable spans. Only 13/3587 complete outside ZL lines. Even ZL 416 unique triples vs 431.69 expected."
 kontrola = "Two-input ch/sh trigger wins among 136 pairs on both ZL halves and even IT but gains only one even ZL triple excluding daiin and dy. The narrow rule was fitted after checking losses. No internal osh or ochk prefix occurs here. Two of 120 orders preserving initial signs read on f54v.4. Both sources describe the same manuscript."
+
+[[fakt]]
+kod = "I595"
+stav = "⚠"
+sekce = "I"
+fakt = "[Five first-word traces require opposite choices for input 10 at agreed first gaps if all lines start in the same auxiliary state. Each conflict permits continuous motion at one gap](../data/results/2026-12-18_pointer_constraints/README.md)."
+cisla = "58 agreed first pairs with unique paths. Five misses using left trace and 10, zero with five continuous moves. On 619 agreed local pairs 156 misses fall to 23 with 170 continuous moves. Outside both target families 13 ZL and 12 IT occurrences of prefix 10 12 9 require P3."
+kontrola = "All 2893 candidate pairs verified by a second reader. Selected table and prefix. The five surviving forms share a visible beginning. Complete 10 16 also admits ral on P4, with another path on P2. No surviving forced choice for dy."
