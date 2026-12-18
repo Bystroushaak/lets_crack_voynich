@@ -801,3 +801,48 @@ keep an earlier internal `osh` or `ochk…` reading, although neither
 occurs in the tested lines. Of 3,587 multiword ZL lines outside
 the four fitting folios, only 13 read completely with this version.
 [I594 compares the shorter instruction, the losses and the order controls](../../data/results/2026-12-18_pointer_bench_entry/README.md).
+
+### Eight words at the end of f107r.19
+
+Try the last eight written words on
+[f107r.19](https://voynich.rfox.eu/site/g/i/data/scans/f107r.jpg.html#f107r.19.5).
+ZL marks the gap after `ylar` with a comma. IT gives it an ordinary
+space. Keep the written space in both cases.
+
+Use the narrow rule above. At an active gap, try one extra instruction.
+If the last contact was pointer 4 at input 8 and the incoming input
+is 15, start on the opposite pointer, 2. This takes precedence over
+the second disc. That one addition suffices for this example.
+
+1. Begin on pointer 2 with the second disc at 7. Write `ylar`.
+2. Leave a space but keep stepping as within a word. The input
+   stays at 12. Pointer 3 gave `r`, then pointer 2 gives `ai`.
+   Finish `aiin` on pointer 4 at input 8.
+3. Treat the six remaining spaces as active. At the first one,
+   input 15 invokes the extra instruction. Copy `ch` from pointer 2.
+   No further half-turn is needed.
+
+| Word | Inputs | Copied pieces | Disc after word |
+|---|---|---|---:|
+| ylar | 16 7 11 12 | y · l · a · r | 3 |
+| aiin | 12 9 8 | ai · i · n | 16 |
+| cholal | 15 10 14 16 | ch · o · l · al | 0 |
+| dy | 10 16 | d · y | 6 |
+| cheeody | 15 2 1 8 16 | ch · e · e · od · y | 7 |
+| okeeey | 6 2 1 4 16 | ok · e · e · e · y | 0 |
+| cheodaiin | 13 1 8 12 9 8 | ch · e · od · ai · i · n | 12 |
+| aldy | 11 14 10 16 | a · l · d · y | 0 |
+
+The 33 inputs finish on pointer 2 with the second disc back at zero.
+Across 17 initial disc positions and 128 ways to handle the gaps,
+only the combination above works. The previous word `sheey` has
+no path in the table. The starting position of 7 was selected by
+the search. We cannot derive it from the preceding text.
+
+Save [walk.py](../../data/results/2026-12-18_pointer_distance/walk.py)
+beside [hold_last.py](../../data/results/2026-12-18_pointer_handoff/hold_last.py)
+and run `python3 walk.py`. The demo includes two other half-turn
+conditions which never fire on this passage. The three conditions
+were fitted to the manuscript. On firm gaps the improvement in
+two-word readings is also typical of shuffled neighbours with the
+same visible initials. [I599 gives the controls and lost readings](../../data/results/2026-12-18_pointer_distance/README.md).

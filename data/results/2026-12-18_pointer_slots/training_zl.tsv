@@ -1,0 +1,808 @@
+src	word	visible	pointer	inputs	odd	even	example
+zl	aiil	ai	2	12 9 14	1	0	f105v.28.5
+zl	aiildy	ai	2	12 9 14 10 16	1	0	f105r.30.2
+zl	aiin	ai	2	12 9 8	215	190	f3r.20.6
+zl	aiinal	ai	2	12 9 8 16	2	0	f107r.12.5
+zl	aiinpchod	ai	2	12 9 8 14 9	1	0	f107r.24.10
+zl	aiip	ai	2	12 9 9	1	0	f111r.1.3
+zl	aiir	ai	2	12 9 10	8	13	f34r.6.9
+zl	aiiraly	ai	2	12 9 10 16 16	1	0	f107v.16.10
+zl	aiirod	ai	2	12 9 10 8	1	0	f107r.27.2
+zl	aiirody	ai	2	12 9 10 8 16	1	0	f105r.7.10
+zl	ail	ai	2	12 7	3	1	f105r.34.2
+zl	airod	ai	2	12 6	1	1	f104r.19.11
+zl	akal	ak	1	11 6 16	1	0	f113v.47.8
+zl	aky	ak	4	11 9 16	2	2	f104r.3.11
+zl	alaiin	al	3	16 12 9 8	3	1	f31v.6.8
+zl	alal	al	1	11 14 16	1	1	f70r2.8.2
+zl	alchl	al	3	16 15 7	1	1	f76v.4.12
+zl	alchor	al	3	16 15 10 10	1	0	f107r.36.2
+zl	ald	al	1	11 14 10	1	3	f39v.8.6
+zl	aldaiin	al	1	11 14 10 12 9 8	1	0	f67r2.72.2
+zl	aldy	al	1	11 14 10 16	7	3	f26r.4.10
+zl	alkaiin	al	1	11 14 9 12 9 8	4	0	f105v.26.9
+zl	alkain	al	3	16 10 9 8	5	1	f95v2.4.7
+zl	alkair	al	3	16 10 9 10	1	0	f105v.12.7
+zl	alkal	al	3	16 10 7	1	0	f107r.46.12
+zl	alkar	al	1	11 14 9 14	3	1	f86v6.17.12
+zl	alky	al	1	11 14 9 16	2	1	f86v6.40.12
+zl	alody	al	1	11 14 8 16	1	2	f86v5.15.3
+zl	aloky	al	1	11 14 5 16	1	0	f115r.44.12
+zl	alpchdar	al	1	11 14 14 4	1	0	f111v.26.11
+zl	aly	al	3	16 16	6	8	f39r.4.10
+zl	am	am	4	11 2	26	36	f1v.1.9
+zl	amy	am	4	11 2 16	1	0	f67r2.19.4
+zl	an	an	1	11 8	2	2	f2r.12.6
+zl	aran	ar	2	14 11 8	1	0	f79r.44.2
+zl	arash	ar	2	14 11 16	1	0	f113v.28.6
+zl	arl	ar	2	14 7	2	0	f33v.5.6
+zl	arody	ar	1	11 10 8 16	4	4	f85r2.14.4
+zl	arol	ar	2	14 10 14	4	1	f77r.41.10
+zl	aror	ar	2	14 10 10	3	3	f79r.17.7
+zl	chad	cha	1	13 11 10	1	0	f47r.2.5
+zl	chady	cha	1	13 11 10 16	1	0	f107r.4.8
+zl	chakal	cha	2	15 11 6 16	1	0	f93r.22.3
+zl	chalal	cha	2	15 11 14 16	1	0	f103r.42.4
+zl	chald	cha	2	15 11 14 10	1	0	f7r.3.6
+zl	chaldy	cha	2	15 11 14 10 16	1	0	f89r2.6.14
+zl	chalkain	cha	4	12 16 10 9 8	1	0	f111v.23.4
+zl	chalkar	cha	2	15 11 14 9 14	1	1	f86v3.14.5
+zl	chalr	cha	2	15 11 14 12	1	0	f103v.2.11
+zl	cham	cha	1	13 11 2	9	6	f3r.2.5
+zl	chan	cha	2	15 11 8	6	5	f2r.12.7
+zl	chchdy	chch	1	13 12 10 16	1	0	f115r.18.6
+zl	chcheey	chch	2	15 13 1 4 16	1	0	f113r.40.4
+zl	chchky	chch	1	13 12 9 16	1	1	f76v.37.6
+zl	chchoty	chch	1	13 12 15 16	1	0	f29r.2.7
+zl	chd	chd	4	12 10	2	3	f34r.3.5
+zl	chdaiin	chd	4	12 10 12 9 8	6	10	f34v.2.6
+zl	chdal	chd	2	15 8	7	10	f33r.3.6
+zl	chdam	chd	1	13 7 2	2	8	f39r.14.10
+zl	chdy	chd	4	12 10 16	55	61	f15r.6.4
+zl	chead	che	2	15 2 11 10	1	0	f89r1.22.8
+zl	cheaiin	che	4	12 4 12 9 8	2	2	f2v.7.7
+zl	cheal	che	1	13 1 16	13	4	f8v.3.2
+zl	chealy	che	1	13 1 16 16	2	1	f75v.44.12
+zl	cheam	che	2	15 2 11 2	2	2	f31v.11.8
+zl	cheamar	che	2	15 2 11 2 14	1	0	f111r.39.10
+zl	cheamy	che	2	15 2 11 2 16	1	0	f89r1.9.9
+zl	chechdaiin	che	2	15 2 12 10 12 9 8	1	0	f33r.3.7
+zl	chechey	che	2	15 2 12 4 16	1	1	f34v.5.5
+zl	ched	che	1	13 1 10	6	9	f46v.7.4
+zl	cheda	che	2	15 2 7	2	0	f31r.6.5
+zl	chedaiin	che	1	13 1 10 12 9 8	15	15	f31r.12.5
+zl	chedal	che	4	12 4 11	6	11	f31v.6.3
+zl	chedam	che	2	15 2 7 2	2	3	f104r.6.12
+zl	chedkain	che	1	13 1 10 10 9 8	1	0	f111v.11.9
+zl	chedy	che	1	13 1 10 16	232	191	f26v.2.12
+zl	chedykar	che	1	13 1 10 16 16 11 12	1	0	f75r.2.6
+zl	chedyo	che	1	13 1 10 16 10	1	0	f115r.29.10
+zl	chedyteey	che	1	13 1 10 16 14 1 4 16	1	0	f111r.9.9
+zl	cheeaiin	che	1	13 1 4 12 9 8	1	1	f83v.15.7
+zl	cheedaiin	che	2	15 2 1 10 12 9 8	1	4	f86v3.27.8
+zl	cheedy	che	2	15 2 1 10 16	24	22	f33r.4.9
+zl	cheeeo	che	1	13 1 4 5 10	1	0	f113r.28.7
+zl	cheeey	che	2	15 2 1 4 16	5	3	f8r.5.4
+zl	cheekaiin	che	2	15 2 1 9 12 9 8	1	0	f33r.7.6
+zl	cheekain	che	1	13 1 4 10 9 8	1	2	f104v.1.11
+zl	cheekeody	che	4	12 4 5 16 1 8 16	1	0	f57r.3.8
+zl	cheeky	che	2	15 2 1 9 16	8	10	f8v.15.8
+zl	cheeo	che	4	12 4 5 10	7	7	f104r.6.5
+zl	cheeodam	che	4	12 4 5 10 7 2	1	1	f24v.14.2
+zl	cheeody	che	2	15 2 1 8 16	8	4	f7v.8.4
+zl	cheeol	che	4	12 4 5 10 14	6	2	f17v.22.5
+zl	cheeor	che	4	12 4 5 10 10	3	9	f17v.18.2
+zl	chees	che	4	12 4 5 15	16	14	f2v.7.5
+zl	cheet	che	4	12 4 5 14	1	0	f49r.8.4
+zl	cheetam	che	4	12 4 5 14 11 2	1	0	f43v.13.8
+zl	cheeteey	che	4	12 4 5 14 1 4 16	1	2	f68r1.2.5
+zl	cheey	che	1	13 1 4 16	91	60	f7v.3.8
+zl	cheeykam	che	1	13 1 4 16 16 11 2	1	0	f3v.3.6
+zl	chekaiin	che	1	13 1 9 12 9 8	4	1	f26v.4.10
+zl	chekain	che	4	12 4 10 9 8	5	3	f1r.17.3
+zl	chekey	che	2	15 2 6 4 16	2	1	f33r.4.2
+zl	chekody	che	2	15 2 6 8 16	1	1	f67r2.41.2
+zl	cheky	che	1	13 1 9 16	27	24	f10v.7.5
+zl	chelal	che	2	15 2 14 16	1	0	f55r.12.7
+zl	cheodaiin	che	1	13 1 8 12 9 8	7	5	f7r.3.2
+zl	cheodal	che	4	12 4 9 11 14	5	2	f39v.12.8
+zl	cheodkedy	che	4	12 4 9 16 1 10 16	1	0	f105r.25.2
+zl	cheodor	che	4	12 4 9 10 10	1	1	f87r.4.3
+zl	cheokaiin	che	1	13 1 5 12 9 8	1	2	f85r1.15.8
+zl	cheokedy	che	2	15 2 2 10 16	2	0	f111r.3.9
+zl	cheokeey	che	2	15 2 2 4 16	2	2	f27r.12.2
+zl	cheokeol	che	1	13 1 5 5 10 14	1	1	f100v.21.9
+zl	cheokor	che	4	12 4 6 10 10	1	1	f52v.14.2
+zl	cheoky	che	1	13 1 5 16	4	2	f37v.15.2
+zl	cheotol	che	4	12 4 17 10 14	1	1	f5v.5.3
+zl	cheoty	che	1	13 1 15 16	2	3	f68v3.2.14
+zl	chep	che	2	15 2 9	3	1	f29r.1.4
+zl	chepchar	che	1	13 1 14 14	1	0	f113r.16.11
+zl	chepcheol	che	1	13 1 14 5 10 14	1	0	f87v.10.6
+zl	chepchy	che	1	13 1 14 16	1	1	f68v3.1.2
+zl	chey	che	4	12 4 16	166	122	f1r.20.3
+zl	cheyl	che	4	12 4 16 7	1	0	f89r1.17.2
+zl	cheyor	che	4	12 4 16 10 10	1	0	f113v.2.15
+zl	chkaiin	chk	4	12 9 12 9 8	7	7	f9v.2.3
+zl	chkal	chk	1	13 6 16	10	1	f46r.10.3
+zl	chkaly	chk	1	13 6 16 16	2	0	f35v.17.3
+zl	chkam	chk	2	15 16 11 2	2	0	f89v2.10.12
+zl	chkchol	chk	4	12 9 15 10 14	1	1	f96r.4.3
+zl	chkedy	chk	2	15 16 1 10 16	2	3	f41r.7.6
+zl	chkeeod	chk	2	15 16 1 4 9	1	0	f41r.6.6
+zl	chkeey	chk	2	15 16 1 4 16	7	4	f7v.3.3
+zl	chkey	chk	1	13 6 4 16	2	5	f25v.7.2
+zl	chkodal	chk	4	12 9 9 11 14	1	0	f53v.11.5
+zl	chky	chk	4	12 9 16	9	4	f3v.13.6
+zl	chldaiin	chl	1	13 14 10 12 9 8	1	0	f83r.16.4
+zl	cho	cho	2	15 10	41	21	f3r.4.6
+zl	choar	cho	2	15 10 11 12	2	0	f31v.10.2
+zl	chod	cho	4	12 8	3	5	f14r.10.2
+zl	chodaiin	cho	4	12 8 12 9 8	18	19	f1r.16.8
+zl	choer	cho	2	15 10 1 12	1	0	f67r2.49.2
+zl	chokaiin	cho	4	12 5 12 9 8	5	9	f2r.4.6
+zl	chokal	cho	2	15 10 6 16	1	2	f66v.5.4
+zl	chokaly	cho	2	15 10 6 16 16	1	0	f49v.48.4
+zl	chokcho	cho	4	12 5 15 10	1	1	f9r.4.2
+zl	chokchol	cho	4	12 5 15 10 14	1	1	f49r.19.5
+zl	chokedy	cho	1	13 2 10 16	2	0	f107v.10.5
+zl	chokeeo	cho	2	15 10 6 4 5 10	1	0	f35v.18.3
+zl	chokeeodol	cho	1	13 2 4 9 10 14	1	0	f49v.32.2
+zl	chokeeody	cho	4	12 5 5 2 5	1	0	f49v.26.2
+zl	chokeey	cho	1	13 2 4 16	2	6	f25v.5.2
+zl	chokeo	cho	4	12 5 5 10	2	0	f1v.4.2
+zl	chokeody	cho	1	13 2 8 16	2	2	f4v.10.5
+zl	chokody	cho	2	15 10 6 8 16	1	1	f1v.4.6
+zl	choky	cho	4	12 5 16	9	22	f6r.3.3
+zl	chol	cho	2	15 10 14	170	163	f1r.15.8
+zl	cholal	cho	2	15 10 14 16	2	0	f39r.7.3
+zl	cholalaiin	cho	2	15 10 14 16 12 9 8	1	0	f41v.5.5
+zl	chold	cho	2	15 10 14 10	1	0	f11v.7.6
+zl	choldaiin	cho	2	15 10 14 10 12 9 8	2	1	f17v.8.5
+zl	choldy	cho	2	15 10 14 10 16	5	2	f4v.2.8
+zl	cholkaiin	cho	2	15 10 14 9 12 9 8	2	3	f82v.13.6
+zl	cholky	cho	2	15 10 14 9 16	2	2	f43r.4.9
+zl	cholody	cho	2	15 10 14 8 16	2	2	f29v.8.3
+zl	chon	cho	2	15 10 8	1	0	f37v.3.3
+zl	chop	cho	2	15 10 9	1	0	f17r.1.7
+zl	chor	cho	2	15 10 10	92	91	f1r.8.9
+zl	chorar	cho	2	15 10 10 3	1	0	f115r.7.8
+zl	chordy	cho	2	15 10 10 10 16	1	0	f19r.10.5
+zl	chorody	cho	2	15 10 10 8 16	1	0	f37r.8.2
+zl	chot	cho	4	12 15	1	1	f8r.11.7
+zl	chotaiin	cho	4	12 15 12 9 8	5	1	f5v.5.8
+zl	chotaiir	cho	4	12 15 12 9 10	1	0	f107r.43.9
+zl	chotar	cho	4	12 15 14	4	4	f42r.3.3
+zl	choty	cho	4	12 15 16	18	10	f7r.8.3
+zl	chp	chp	1	13 9	1	0	f113v.21.8
+zl	chpal	chp	1	13 9 16	1	1	f54v.1.2
+zl	chpchar	chp	4	12 14 14	1	0	f115r.35.7
+zl	chpchy	chp	4	12 14 16	1	2	f86v6.2.7
+zl	chpdy	chp	1	13 9 10 16	1	0	f65v.1.8
+zl	chs	chs	2	15 15	10	3	f16r.5.3
+zl	chshd	chsh	1	13 16 10	1	0	f39r.1.2
+zl	chshoty	chsh	1	13 16 15 16	1	0	f9v.11.2
+zl	chtar	cht	2	15 14 11 12	2	0	f111r.30.4
+zl	chteey	cht	2	15 14 1 4 16	1	1	f68r1.1.2
+zl	chteody	cht	2	15 14 1 8 16	1	0	f57r.4.7
+zl	chtl	cht	2	15 14 14	2	0	f107r.49.6
+zl	chydaiin	chy	4	12 17 12 9 8	1	0	f1v.1.2
+zl	d	d	3	10	16	25	f1r.13.9
+zl	da	da	4	7	2	6	f14r.2.6
+zl	daar	da	4	7 3	1	0	f115r.3.9
+zl	dady	da	4	7 10 16	1	1	f21r.6.12
+zl	daiin	da	3	10 12 9 8	327	263	f1r.4.6
+zl	daiinar	da	3	10 12 9 8 3	1	0	f107r.6.4
+zl	daiindy	da	3	10 12 9 8 10 16	2	0	f105r.10.3
+zl	daiinody	da	3	10 12 9 8 8 16	2	0	f37v.18.3
+zl	daiir	da	3	10 12 9 10	5	4	f7v.9.3
+zl	daikeody	da	3	10 12 16 1 8 16	1	0	f89v2.20.10
+zl	dail	da	3	10 12 7	2	0	f45v.4.4
+zl	dairod	da	3	10 12 6	1	0	f13v.6.8
+zl	dais	da	3	10 12 15	1	0	f19v.12.6
+zl	dait	da	3	10 12 14	1	0	f21v.5.8
+zl	daky	da	4	7 9 16	2	0	f15r.15.5
+zl	dalal	da	2	11 11 14	2	1	f70r2.9.5
+zl	dalam	da	1	8 11 2	1	2	f70r2.8.3
+zl	dalary	da	1	8 11 12 16	1	0	f79v.23.8
+zl	dalchdy	da	1	8 12 10 16	2	1	f83r.15.7
+zl	dalchedy	da	2	11 13 1 10 16	3	1	f26r.7.11
+zl	dalchey	da	1	8 12 4 16	1	0	f99r.42.7
+zl	daldal	da	2	11 8	1	0	f89r1.18.7
+zl	dalo	da	2	11 10	2	1	f14r.5.3
+zl	dalody	da	1	8 5	1	0	f93r.3.3
+zl	dalol	da	2	11 10 14	1	3	f50v.3.5
+zl	dalor	da	2	11 10 10	2	1	f2r.11.4
+zl	dals	da	2	11 15	3	4	f2r.4.5
+zl	dalshal	da	1	8 16 16	1	0	f83v.24.5
+zl	dalshdy	da	1	8 16 10 16	3	1	f78r.20.3
+zl	dam	da	4	7 2	36	42	f1v.4.4
+zl	daraiin	da	4	7 12 12 9 8	2	0	f1r.3.8
+zl	daram	da	1	1 11 2	3	3	f17r.1.2
+zl	darchor	da	4	7 12 15 10 10	1	0	f5v.3.8
+zl	darody	da	1	1 5	1	1	f14v.4.6
+zl	dary	da	4	7 12 16	11	4	f9v.9.5
+zl	dchdal	dch	3	10 15 8	1	0	f85r1.31.9
+zl	dcheeey	dch	3	10 15 2 1 4 16	1	0	f49r.18.5
+zl	dcho	dch	3	10 15 10	2	1	f1v.2.5
+zl	dchol	dch	3	10 15 10 14	8	5	f2r.6.7
+zl	dchold	dch	3	10 15 10 14 10	1	0	f35v.8.5
+zl	dcholdy	dch	3	10 15 10 14 10 16	1	0	f45v.11.5
+zl	dchor	dch	3	10 15 10 10	6	6	f1v.9.8
+zl	dchsed	dch	3	10 15 15 1 10	1	0	f81v.13.2
+zl	deol	de	3	10 5 10 14	1	0	f7v.9.6
+zl	dkain	dk	3	10 10 9 8	1	0	f81v.8.7
+zl	dod	do	3	10 9	2	0	f11r.3.10
+zl	dodar	do	3	10 9 11 10	1	0	f49r.4.4
+zl	dodl	do	3	10 9 7	1	0	f33v.4.9
+zl	dodyd	do	3	10 9 17	1	0	f55v.1.5
+zl	dy	dy	3	10 16	116	103	f2r.4.3
+zl	dychear	dy	3	10 16 13 1 3	1	0	f17r.8.2
+zl	dychedy	dy	3	10 16 13 1 10 16	1	1	f34v.2.3
+zl	eais	ea	3	4 12 15	1	0	f89v2.15.7
+zl	eeedy	ee	2	5 2 1 10 16	3	2	f39r.3.6
+zl	eeeodaiin	ee	2	5 2 1 8 12 9 8	1	0	f105r.4.5
+zl	eees	ee	4	1 4 5 15	5	2	f17v.18.8
+zl	eeey	ee	1	2 1 4 16	2	2	f89v2.9.10
+zl	eekain	ee	4	1 4 10 9 8	1	0	f103r.14.11
+zl	een	ee	2	5 2 8	1	0	f3v.4.9
+zl	eeodaiin	ee	1	2 1 8 12 9 8	1	0	f85r1.32.9
+zl	eeol	ee	3	4 5 10 14	1	0	f105r.22.6
+zl	ees	ee	3	4 5 15	1	0	f3v.4.2
+zl	eey	ee	4	1 4 16	1	3	f3v.4.3
+zl	eeykeody	ee	4	1 4 16 16 1 8 16	1	0	f105v.21.8
+zl	ekedy	ek	2	5 16 1 10 16	1	0	f77v.18.3
+zl	eodam	eo	2	5 10 7 2	1	0	f57r.1.9
+zl	es	es	2	5 15	2	0	f1r.11.8
+zl	kaiin	ka	3	9 12 9 8	37	29	f1r.23.7
+zl	kain	ka	2	10 9 8	20	12	f34v.10.8
+zl	kair	ka	2	10 9 10	8	3	f1r.2.5
+zl	kairodl	ka	3	9 12 6 14	1	0	f105v.20.10
+zl	kaishd	ka	2	10 9 16 10	1	0	f105v.35.12
+zl	kalchdy	ka	2	10 7 12 10 16	1	1	f43r.4.8
+zl	kaly	ka	4	6 16 16	1	1	f39r.1.12
+zl	kam	ka	1	16 11 2	1	4	f8r.19.10
+zl	kas	ka	2	10 15	1	1	f79r.27.3
+zl	kchdaiin	kch	1	16 12 10 12 9 8	1	0	f113r.25.5
+zl	kchdal	kch	3	9 15 8	1	0	f47r.4.6
+zl	kchdy	kch	1	16 12 10 16	6	13	f6v.10.3
+zl	kcheed	kch	3	9 15 2 1 10	1	0	f27v.4.3
+zl	kcheedy	kch	3	9 15 2 1 10 16	1	0	f107r.20.2
+zl	kcheeor	kch	1	16 12 4 5 10 10	1	1	f106v.34.2
+zl	kchekain	kch	1	16 12 4 10 9 8	1	0	f107r.39.4
+zl	kcheody	kch	3	9 15 2 5	3	1	f104r.38.4
+zl	kchey	kch	1	16 12 4 16	11	4	f6v.2.7
+zl	kchky	kch	1	16 12 9 16	1	0	f13r.8.4
+zl	kcho	kch	3	9 15 10	4	2	f7v.8.8
+zl	kchod	kch	1	16 12 8	2	1	f7r.9.8
+zl	kchody	kch	1	16 12 8 16	1	1	f86v5.24.5
+zl	kchol	kch	3	9 15 10 14	9	12	f8v.7.2
+zl	kchor	kch	3	9 15 10 10	8	4	f13v.10.5
+zl	keaiin	ke	4	6 4 12 9 8	1	0	f17v.12.3
+zl	kechedy	ke	3	9 5 13 1 10 16	3	0	f105r.28.11
+zl	kedaiin	ke	1	16 1 10 12 9 8	1	0	f57r.6.8
+zl	kedaleey	ke	3	9 5 8 1 4 16	1	0	f41r.1.2
+zl	kedy	ke	1	16 1 10 16	15	23	f34v.7.6
+zl	keechey	ke	3	9 5 2 12 4 16	1	0	f113r.47.3
+zl	keeedal	ke	1	16 1 4 5 8	1	0	f107v.45.5
+zl	keeedy	ke	3	9 5 2 1 10 16	1	4	f79v.32.8
+zl	keeeo	ke	1	16 1 4 5 10	1	0	f107v.43.2
+zl	keeeol	ke	1	16 1 4 5 10 14	1	1	f90v1.11.2
+zl	keeo	ke	4	6 4 5 10	8	1	f7v.9.2
+zl	keeod	ke	1	16 1 4 9	1	1	f27r.9.2
+zl	keeodal	ke	1	16 1 4 9 11 14	2	0	f67r1.2.9
+zl	keeody	ke	3	9 5 2 5	6	5	f31v.2.7
+zl	keeol	ke	4	6 4 5 10 14	7	3	f31r.4.8
+zl	keeor	ke	4	6 4 5 10 10	4	2	f17v.2.2
+zl	keeshody	ke	3	9 5 2 16 8 16	1	0	f111r.23.4
+zl	keey	ke	1	16 1 4 16	34	12	f1r.26.7
+zl	keo	ke	3	9 5 10	5	0	f7r.2.2
+zl	keodaiin	ke	1	16 1 8 12 9 8	1	2	f50r.4.9
+zl	keodam	ke	3	9 5 10 7 2	1	0	f87v.11.7
+zl	keody	ke	1	16 1 8 16	5	9	f26v.6.2
+zl	keol	ke	3	9 5 10 14	5	11	f2r.10.7
+zl	keor	ke	3	9 5 10 10	2	3	f14r.12.3
+zl	key	ke	4	6 4 16	4	8	f4v.14.3
+zl	kl	kl	1	16 14	2	0	f105v.23.3
+zl	kodaiin	ko	4	6 8 12 9 8	1	0	f1r.13.3
+zl	kotchody	ko	3	9 17 13 5	1	0	f1v.3.7
+zl	kshdy	ksh	1	16 16 10 16	2	2	f43r.7.3
+zl	ksheeol	ksh	1	16 16 4 5 10 14	2	0	f105v.8.5
+zl	kshey	ksh	1	16 16 4 16	3	2	f42r.14.2
+zl	kshody	ksh	1	16 16 8 16	1	1	f53v.8.2
+zl	ky	ky	3	9 16	17	10	f1v.8.5
+zl	lal	la	4	14 16	4	1	f76v.22.10
+zl	lam	la	1	7 11 2	4	1	f34r.2.4
+zl	lch	lch	1	7 12	1	0	f75r.16.4
+zl	lchal	lch	1	7 12 16	4	1	f35r.11.6
+zl	lchar	lch	1	7 12 3	1	1	f76r.20.10
+zl	lcharar	lch	1	7 12 3 14	1	0	f103v.39.4
+zl	lchdy	lch	1	7 12 10 16	12	4	f39v.13.5
+zl	lchear	lch	1	7 12 4 14	1	0	f77r.45.3
+zl	lchedal	lch	1	7 12 4 11	1	0	f81v.21.7
+zl	lchedar	lch	1	7 12 4 4	1	1	f82r.26.4
+zl	lcheel	lch	1	7 12 4 5 7	1	0	f107r.33.9
+zl	lchey	lch	1	7 12 4 16	18	21	f31v.8.10
+zl	lchod	lch	1	7 12 8	1	0	f113r.26.4
+zl	ld	ld	4	14 10	2	1	f75v.17.6
+zl	ldaiin	ld	4	14 10 12 9 8	2	1	f76r.55.8
+zl	ldy	ld	4	14 10 16	15	6	f28r.1.9
+zl	lkaiin	lk	4	14 9 12 9 8	29	13	f75r.29.5
+zl	lkaiir	lk	4	14 9 12 9 10	1	1	f105v.19.4
+zl	lkal	lk	1	7 6 16	4	0	f107v.1.7
+zl	lkch	lk	4	14 9 15	1	0	f113v.33.9
+zl	lkchdal	lk	4	14 9 15 8	1	0	f105v.13.8
+zl	lkchor	lk	4	14 9 15 10 10	1	0	f113r.23.9
+zl	lkechedy	lk	4	14 9 5 13 1 10 16	1	1	f104r.31.7
+zl	lkeechey	lk	4	14 9 5 2 12 4 16	1	0	f113r.41.6
+zl	lkeeed	lk	4	14 9 5 2 1 10	1	0	f111v.35.10
+zl	lkeeedy	lk	4	14 9 5 2 1 10 16	3	0	f111r.32.9
+zl	lkeeo	lk	1	7 6 4 5 10	2	0	f107v.41.9
+zl	lkeeoar	lk	1	7 6 4 5 10 11 12	1	0	f113r.12.6
+zl	lkeeody	lk	4	14 9 5 2 5	5	0	f41v.4.6
+zl	lkeeol	lk	1	7 6 4 5 10 14	2	0	f107r.35.3
+zl	lkeeor	lk	1	7 6 4 5 10 10	1	1	f86v6.21.2
+zl	lkees	lk	1	7 6 4 5 15	1	0	f103v.4.5
+zl	lkeeshdy	lk	4	14 9 5 2 16 10 16	1	0	f115v.21.3
+zl	lkeo	lk	4	14 9 5 10	1	2	f43v.1.7
+zl	lkeol	lk	4	14 9 5 10 14	2	1	f94v.6.2
+zl	lkey	lk	1	7 6 4 16	3	4	f76r.33.2
+zl	lkody	lk	1	7 6 8 16	1	0	f1v.2.6
+zl	lky	lk	4	14 9 16	10	5	f76v.19.11
+zl	lldar	ll	1	7 14 10 14	1	0	f83v.12.4
+zl	lldy	ll	1	7 14 10 16	2	0	f107r.22.11
+zl	llm	ll	1	7 14 2	1	0	f111v.31.12
+zl	lod	lo	4	14 8	1	1	f77r.45.11
+zl	lodaiin	lo	4	14 8 12 9 8	1	0	f33v.10.5
+zl	lodar	lo	4	14 8 14	1	0	f115r.14.9
+zl	lotar	lo	4	14 15 14	1	0	f103r.40.9
+zl	loty	lo	4	14 15 16	4	0	f103r.4.8
+zl	lpar	lp	1	7 9 3	1	0	f103v.27.7
+zl	lraly	lr	1	7 10 16 16	1	0	f115v.29.5
+zl	lshdaiin	lsh	1	7 16 10 12 9 8	1	0	f113r.34.2
+zl	lshdy	lsh	1	7 16 10 16	2	1	f75v.15.11
+zl	lshekain	lsh	1	7 16 4 10 9 8	1	0	f111v.35.6
+zl	lsheok	lsh	1	7 16 4 6	1	0	f103v.37.6
+zl	lshey	lsh	1	7 16 4 16	8	4	f75r.4.4
+zl	mol	mo	2	2 10 14	1	0	f17r.10.6
+zl	n	n	4	8	1	2	f14v.6.10
+zl	o	o	1	10	54	51	f1v.1.4
+zl	oar	oa	1	10 11 12	3	3	f5r.1.5
+zl	ochedar	och	1	10 12 4 4	1	0	f81r.17.7
+zl	ochey	och	1	10 12 4 16	1	1	f34r.13.3
+zl	odaiin	od	3	8 12 9 8	29	15	f3r.20.3
+zl	odal	od	2	9 11 14	11	2	f17v.1.5
+zl	odam	od	1	10 7 2	3	3	f6r.5.6
+zl	odeeedy	od	3	8 5 2 1 10 16	1	0	f43r.13.3
+zl	odol	od	2	9 10 14	1	0	f93r.28.2
+zl	odor	od	2	9 10 10	5	2	f24v.13.4
+zl	ods	od	2	9 15	1	0	f17r.2.9
+zl	oear	oe	1	10 1 3	1	0	f67r2.33.2
+zl	oeear	oe	1	10 1 4 14	2	1	f7v.4.2
+zl	oeees	oe	1	10 1 4 5 15	2	4	f9v.3.8
+zl	oeey	oe	1	10 1 4 16	1	5	f86v6.34.7
+zl	oka	ok	2	6 11	1	0	f3v.8.5
+zl	okai	ok	3	5 12	1	1	f3v.3.7
+zl	okaii	ok	3	5 12 9	1	0	f39v.3.4
+zl	okaiin	ok	3	5 12 9 8	111	56	f1r.4.7
+zl	okaiir	ok	3	5 12 9 10	3	0	f23r.4.2
+zl	okail	ok	3	5 12 7	1	0	f83v.11.7
+zl	okaio	ok	3	5 12 10	1	0	f79r.42.2
+zl	okalaiin	ok	1	10 6 16 12 9 8	1	0	f95v2.4.8
+zl	okalal	ok	2	6 11 14 16	1	1	f106r.36.7
+zl	okalchol	ok	1	10 6 16 15 10 14	1	0	f101r.2.5
+zl	okaldy	ok	2	6 11 14 10 16	5	0	f33r.2.4
+zl	okalody	ok	2	6 11 14 8 16	1	0	f95v2.3.9
+zl	okaly	ok	1	10 6 16 16	3	7	f33v.10.9
+zl	okan	ok	2	6 11 8	3	1	f1r.4.9
+zl	okary	ok	1	10 6 3 16	2	3	f3v.10.6
+zl	okchal	ok	3	5 15 11 14	1	3	f13r.9.6
+zl	okchaldy	ok	3	5 15 11 14 10 16	1	0	f23v.2.3
+zl	okchan	ok	3	5 15 11 8	1	0	f19v.10.6
+zl	okchedam	ok	3	5 15 2 7 2	1	1	f114r.8.3
+zl	okchedy	ok	2	6 13 1 10 16	10	9	f50r.7.9
+zl	okcheod	ok	2	6 13 1 8	1	0	f93r.14.3
+zl	okcho	ok	3	5 15 10	3	3	f24v.2.10
+zl	okchody	ok	2	6 13 5	1	2	f9r.2.4
+zl	okchol	ok	3	5 15 10 14	7	4	f11r.7.2
+zl	okchor	ok	3	5 15 10 10	7	6	f13r.6.6
+zl	okeam	ok	2	6 2 11 2	1	2	f54r.8.8
+zl	okechdy	ok	2	6 2 12 10 16	2	1	f66v.3.5
+zl	okechedy	ok	3	5 5 13 1 10 16	3	1	f111r.23.9
+zl	okecheey	ok	3	5 5 13 1 4 16	1	0	f113r.11.3
+zl	okechoked	ok	3	5 5 13 2 10	1	0	f31v.8.9
+zl	oked	ok	4	2 10	2	0	f31v.4.6
+zl	okedam	ok	2	6 2 7 2	1	1	f31r.15.4
+zl	okedy	ok	4	2 10 16	33	46	f26r.9.3
+zl	okedyted	ok	4	2 10 16 14 1 10	1	0	f95r2.7.8
+zl	okeeaiin	ok	4	2 4 12 9 8	1	0	f25v.2.6
+zl	okeed	ok	2	6 2 1 10	1	2	f76r.17.11
+zl	okeedaky	ok	3	5 5 2 7 9 16	1	0	f103v.1.9
+zl	okeedy	ok	2	6 2 1 10 16	38	46	f26r.9.9
+zl	okeeedy	ok	3	5 5 2 1 10 16	2	4	f76v.13.5
+zl	okeeeo	ok	4	2 4 5 10	1	0	f115r.24.7
+zl	okeeeol	ok	4	2 4 5 10 14	1	0	f101r.6.6
+zl	okeeey	ok	2	6 2 1 4 16	13	9	f17v.4.5
+zl	okeeo	ok	1	10 6 4 5 10	11	2	f31v.2.3
+zl	okeeol	ok	1	10 6 4 5 10 14	6	3	f17v.14.3
+zl	okeeor	ok	1	10 6 4 5 10 10	4	6	f3v.2.3
+zl	okees	ok	1	10 6 4 5 15	3	3	f31v.3.10
+zl	okeeshey	ok	3	5 5 2 16 4 16	1	0	f111r.46.6
+zl	okeey	ok	4	2 4 16	70	43	f3r.14.3
+zl	okeeydy	ok	2	6 2 1 17 16	1	0	f105r.9.2
+zl	okeo	ok	3	5 5 10	3	2	f26v.4.9
+zl	okeodal	ok	1	10 6 4 9 11 14	1	0	f99v.24.5
+zl	okeol	ok	3	5 5 10 14	36	12	f3v.9.2
+zl	okeoldy	ok	3	5 5 10 14 10 16	1	0	f99v.23.3
+zl	okeor	ok	3	5 5 10 10	8	4	f15v.3.4
+zl	okeshdy	ok	2	6 2 16 10 16	1	0	f79v.37.9
+zl	okey	ok	1	10 6 4 16	16	27	f31v.3.5
+zl	okil	ok	2	6 9 14	1	0	f107r.24.3
+zl	oko	ok	2	6 10	1	1	f90r1.8.4
+zl	okody	ok	1	10 6 8 16	1	3	f6v.4.10
+zl	okokeedy	ok	3	5 6 2 1 10 16	1	0	f105v.29.5
+zl	okol	ok	2	6 10 14	31	24	f1v.9.2
+zl	okoldy	ok	2	6 10 14 10 16	4	1	f75r.44.6
+zl	okor	ok	2	6 10 10	13	8	f3v.2.4
+zl	okr	ok	1	10 6 12	1	0	f107r.32.6
+zl	oky	ok	3	5 16	38	41	f3r.8.4
+zl	ol	ol	1	10 14	231	185	f1v.1.3
+zl	olal	ol	1	10 14 16	3	0	f83v.12.11
+zl	olar	ol	1	10 14 3	6	2	f34r.1.2
+zl	old	ol	1	10 14 10	3	0	f41v.6.6
+zl	oldaiin	ol	1	10 14 10 12 9 8	5	4	f17v.3.4
+zl	oldar	ol	1	10 14 10 14	3	2	f23v.9.4
+zl	oldy	ol	1	10 14 10 16	18	7	f13r.7.7
+zl	oleeol	ol	1	10 14 4 5 10 14	1	1	f41v.4.4
+zl	olkaiin	ol	1	10 14 9 12 9 8	12	11	f39r.11.8
+zl	olkar	ol	1	10 14 9 14	7	7	f75r.3.8
+zl	olkeechdy	ol	1	10 14 9 5 2 12 10 16	1	0	f115r.4.3
+zl	olkeeedy	ol	1	10 14 9 5 2 1 10 16	1	1	f106r.4.3
+zl	olkeeody	ol	1	10 14 9 5 2 5	2	2	f86v5.37.7
+zl	olkeol	ol	1	10 14 9 5 10 14	2	1	f99v.42.3
+zl	olky	ol	1	10 14 9 16	9	4	f39v.2.7
+zl	oloky	ol	1	10 14 5 16	1	0	f77r.48.2
+zl	olr	ol	1	10 14 12	1	2	f111v.36.8
+zl	opal	op	1	10 9 16	4	2	f31v.6.9
+zl	opar	op	1	10 9 3	3	2	f76r.44.11
+zl	oparaiin	op	1	10 9 3 12 9 8	1	0	f113v.4.7
+zl	opod	op	1	10 9 8	1	0	f53v.8.6
+zl	opodaiin	op	1	10 9 8 12 9 8	1	0	f89v2.17.9
+zl	opydaiin	op	1	10 9 17 12 9 8	1	0	f17v.1.4
+zl	opydy	op	1	10 9 17 16	1	1	f17r.1.5
+zl	or	or	1	10 10	149	140	f1r.2.3
+zl	oral	or	1	10 10 16	4	5	f79r.19.5
+zl	oraly	or	1	10 10 16 16	2	0	f39v.7.5
+zl	orar	or	1	10 10 3	3	2	f99r.48.9
+zl	ordy	or	1	10 10 10 16	1	0	f39r.4.8
+zl	ore	or	1	10 10 4	1	0	f105r.10.2
+zl	oshdy	osh	1	10 16 10 16	1	0	f39v.1.12
+zl	oshey	osh	1	10 16 4 16	3	0	f79v.33.7
+zl	ota	ot	2	17 11	1	0	f113v.45.10
+zl	otaiilody	ot	3	15 12 9 14 8 16	1	0	f105v.27.11
+zl	otaiin	ot	3	15 12 9 8	56	68	f2v.1.4
+zl	otaiir	ot	3	15 12 9 10	2	1	f24v.2.7
+zl	otais	ot	3	15 12 15	1	0	f115r.35.5
+zl	otal	ot	2	17 11 14	52	48	f9v.7.6
+zl	otalal	ot	2	17 11 14 16	1	0	f107v.21.12
+zl	otalar	ot	2	17 11 14 3	1	0	f107r.16.4
+zl	otald	ot	2	17 11 14 10	1	0	f47v.13.6
+zl	otaldy	ot	2	17 11 14 10 16	2	1	f78v.26.9
+zl	otan	ot	2	17 11 8	2	1	f5r.3.2
+zl	otardy	ot	2	17 11 10 10 16	1	0	f95v1.7.11
+zl	otchal	ot	3	15 15 11 14	1	1	f2r.1.4
+zl	otchald	ot	3	15 15 11 14 10	1	0	f23r.4.10
+zl	otcham	ot	2	17 13 11 2	3	2	f3v.7.2
+zl	otchdal	ot	3	15 15 8	1	1	f18v.1.4
+zl	otchedy	ot	2	17 13 1 10 16	12	15	f33r.1.7
+zl	otcheedy	ot	3	15 15 2 1 10 16	1	0	f105v.35.5
+zl	otcheey	ot	2	17 13 1 4 16	2	0	f105r.12.8
+zl	otcho	ot	3	15 15 10	3	1	f37r.9.6
+zl	otchodar	ot	3	15 15 10 7 12	1	1	f49v.32.4
+zl	otchody	ot	2	17 13 5	1	2	f3r.9.4
+zl	otchol	ot	3	15 15 10 14	12	8	f1r.8.4
+zl	otchor	ot	3	15 15 10 10	6	4	f5v.3.5
+zl	oteal	ot	3	15 5 11 14	3	0	f103v.20.6
+zl	otechd	ot	2	17 2 12 10	1	0	f83v.25.3
+zl	otechdy	ot	2	17 2 12 10 16	3	1	f85r1.28.9
+zl	otedam	ot	2	17 2 7 2	2	0	f85r1.3.11
+zl	oteeal	ot	2	17 2 1 16	1	0	f103r.41.4
+zl	oteeam	ot	3	15 5 2 11 2	2	0	f103v.25.10
+zl	oteed	ot	2	17 2 1 10	4	2	f48v.4.9
+zl	oteedaiin	ot	2	17 2 1 10 12 9 8	2	0	f111r.11.5
+zl	oteedy	ot	2	17 2 1 10 16	44	33	f31v.1.4
+zl	oteeedy	ot	3	15 5 2 1 10 16	1	1	f79r.33.4
+zl	oteeey	ot	2	17 2 1 4 16	4	3	f104v.12.5
+zl	oteeod	ot	2	17 2 1 8	2	0	f57r.7.5
+zl	oteo	ot	3	15 5 10	2	2	f51v.4.7
+zl	oteodar	ot	3	15 5 10 7 12	2	0	f41v.5.8
+zl	oteody	ot	2	17 2 5	11	7	f41v.6.10
+zl	oteol	ot	3	15 5 10 14	17	10	f1r.12.4
+zl	otl	ot	2	17 7	1	0	f113v.4.10
+zl	otleey	ot	2	17 7 1 4 16	1	0	f105v.19.3
+zl	oto	ot	2	17 10	3	0	f39v.5.12
+zl	otod	ot	3	15 9	2	0	f37r.1.8
+zl	otodal	ot	3	15 9 11 14	1	0	f107r.13.8
+zl	otol	ot	2	17 10 14	24	24	f5v.4.3
+zl	otoldaiin	ot	2	17 10 14 10 12 9 8	1	0	f55v.1.4
+zl	otoldy	ot	2	17 10 14 10 16	2	4	f22r.11.5
+zl	otolpchy	ot	2	17 10 14 14 16	1	0	f89r2.12.11
+zl	otor	ot	2	17 10 10	12	15	f4v.8.5
+zl	oty	ot	3	15 16	43	43	f6v.5.6
+zl	otytam	ot	3	15 16 14 11 2	1	1	f45v.5.9
+zl	oydar	oy	1	10 17 3	1	0	f1r.7.5
+zl	p	p	4	9	1	1	f26r.7.9
+zl	pal	pa	4	9 16	1	0	f107r.50.12
+zl	pchar	pch	3	14 14	1	1	f6r.8.3
+zl	pchdar	pch	3	14 4	1	0	f105v.8.9
+zl	pchedar	pch	3	14 5 1	1	0	f83r.1.5
+zl	pcheol	pch	3	14 5 10 14	2	0	f77v.29.6
+zl	pchodal	pch	3	14 9 11 14	1	0	f51r.12.7
+zl	pchodar	pch	3	14 9 11 10	1	0	f115r.29.8
+zl	pchy	pch	3	14 16	1	1	f8v.10.4
+zl	podar	po	4	9 8 14	1	0	f95v2.1.2
+zl	qoal	qo	2	1 11 14	1	1	f83v.12.6
+zl	qoar	qo	2	1 11 10	2	3	f87v.13.2
+zl	qocheey	qo	2	1 13 1 4 16	1	1	f68r1.3.3
+zl	qod	qo	3	1 9	3	5	f22v.1.8
+zl	qodeedy	qo	3	1 9 2 1 10 16	2	1	f77r.12.3
+zl	qoden	qo	3	1 9 2 8	1	0	f105r.3.2
+zl	qodor	qo	3	1 9 10 10	2	0	f11r.2.2
+zl	qoear	qo	2	1 2 11 12	1	1	f24r.8.4
+zl	qoeear	qo	2	1 2 1 3	1	1	f86v6.32.2
+zl	qoeedaiin	qo	2	1 2 1 10 12 9 8	1	2	f104r.44.3
+zl	qoeedy	qo	2	1 2 1 10 16	4	9	f77r.38.3
+zl	qoeeey	qo	2	1 2 1 4 16	1	5	f5r.6.4
+zl	qoeeody	qo	2	1 2 1 8 16	1	1	f105r.12.4
+zl	qoek	qo	2	1 2 6	2	0	f105v.21.7
+zl	qoin	qo	2	1 9 8	1	0	f75v.41.5
+zl	qokaiin	qo	3	1 12 9 8	118	84	f9v.2.10
+zl	qokaiir	qo	3	1 12 9 10	1	1	f82v.27.4
+zl	qokain	qo	3	1 10 9 8	131	76	f24r.11.5
+zl	qokair	qo	3	1 10 9 10	9	4	f75r.11.2
+zl	qokaldy	qo	3	1 6 11 14 10 16	3	3	f33r.2.5
+zl	qokam	qo	2	1 16 11 2	10	10	f6v.12.3
+zl	qokan	qo	3	1 6 11 8	4	2	f75r.9.5
+zl	qokardy	qo	3	1 6 11 10 10 16	1	0	f75r.8.3
+zl	qokchd	qo	2	1 16 12 10	1	3	f104r.10.9
+zl	qokchdy	qo	2	1 16 12 10 16	16	27	f34r.7.7
+zl	qokched	qo	3	1 6 13 1 10	1	0	f79r.40.3
+zl	qokchedy	qo	3	1 6 13 1 10 16	16	15	f77v.17.4
+zl	qokcheedy	qo	3	1 15 2 1 10 16	1	1	f104r.33.2
+zl	qokcheey	qo	3	1 6 13 1 4 16	1	1	f56r.17.2
+zl	qokchey	qo	2	1 16 12 4 16	16	4	f20r.9.4
+zl	qokcho	qo	3	1 15 10	5	2	f9v.8.3
+zl	qokchod	qo	2	1 16 12 8	2	2	f49v.4.2
+zl	qokchol	qo	3	1 15 10 14	5	7	f10r.7.2
+zl	qokchor	qo	3	1 15 10 10	2	1	f3r.12.2
+zl	qokchs	qo	3	1 15 15	1	0	f19v.8.5
+zl	qokechdy	qo	3	1 6 2 12 10 16	3	0	f75r.37.6
+zl	qokechedy	qo	3	1 5 13 1 10 16	1	1	f82v.29.7
+zl	qokechey	qo	3	1 6 2 12 4 16	1	0	f79v.9.5
+zl	qoked	qo	2	1 16 1 10	4	2	f75r.31.7
+zl	qokedal	qo	3	1 5 8	2	1	f43v.6.3
+zl	qokedam	qo	3	1 6 2 7 2	2	0	f57r.8.8
+zl	qokedy	qo	2	1 16 1 10 16	118	98	f26r.4.4
+zl	qokeeal	qo	3	1 6 2 1 16	1	0	f111r.41.8
+zl	qokeeam	qo	3	1 5 2 11 2	1	0	f93v.7.8
+zl	qokeed	qo	3	1 6 2 1 10	8	4	f41r.2.9
+zl	qokeedaiin	qo	3	1 6 2 1 10 12 9 8	1	1	f114r.8.4
+zl	qokeedal	qo	2	1 16 1 4 11	2	1	f81v.7.5
+zl	qokeedy	qo	3	1 6 2 1 10 16	125	89	f26r.5.9
+zl	qokeeedy	qo	3	1 5 2 1 10 16	1	4	f68r1.2.3
+zl	qokeees	qo	2	1 16 1 4 5 15	2	1	f18v.6.4
+zl	qokeeey	qo	3	1 6 2 1 4 16	7	11	f82r.17.4
+zl	qokeeodal	qo	2	1 16 1 4 9 11 14	1	0	f3r.17.4
+zl	qokeey	qo	2	1 16 1 4 16	137	82	f3r.14.4
+zl	qokeeyl	qo	2	1 16 1 4 16 7	1	0	f89r2.25.8
+zl	qokeo	qo	3	1 5 10	1	5	f88v.7.4
+zl	qokeod	qo	2	1 16 1 8	3	3	f87v.7.4
+zl	qokeokedy	qo	3	1 6 2 2 10 16	1	0	f111r.40.6
+zl	qokeol	qo	3	1 5 10 14	21	22	f21r.6.8
+zl	qokeor	qo	3	1 5 10 10	5	10	f31r.5.3
+zl	qokeshe	qo	3	1 6 2 16 4	1	0	f103v.37.5
+zl	qokeshey	qo	3	1 6 2 16 4 16	1	0	f111r.23.3
+zl	qoko	qo	3	1 6 10	3	2	f30r.4.2
+zl	qokodar	qo	3	1 6 10 7 12	1	0	f51v.1.2
+zl	qokody	qo	2	1 16 5	4	4	f3r.13.4
+zl	qokol	qo	3	1 6 10 14	35	36	f3r.16.7
+zl	qokold	qo	3	1 6 10 14 10	1	0	f99r.30.9
+zl	qokolky	qo	3	1 6 10 14 9 16	1	0	f105r.30.9
+zl	qokor	qo	3	1 6 10 10	16	9	f15v.3.3
+zl	qokorar	qo	3	1 6 10 10 3	1	0	f89v2.20.11
+zl	qoksh	qo	2	1 16 16	1	0	f95v1.2.3
+zl	qokshdy	qo	2	1 16 16 10 16	2	2	f75r.7.2
+zl	qokshey	qo	2	1 16 16 4 16	2	4	f3r.13.5
+zl	qoky	qo	3	1 16	70	50	f7v.2.4
+zl	qol	qo	2	1 7	67	37	f18v.5.3
+zl	qolar	qo	2	1 7 11 12	1	1	f79v.19.3
+zl	qolchdy	qo	2	1 7 12 10 16	1	0	f83v.14.5
+zl	qolchey	qo	2	1 7 12 4 16	3	7	f76r.19.2
+zl	qolkary	qo	2	1 7 6 3 16	1	0	f75r.24.3
+zl	qolody	qo	2	1 7 5	1	0	f19r.11.2
+zl	qolshey	qo	2	1 7 16 4 16	1	0	f75v.42.4
+zl	qool	qo	2	1 10 14	1	3	f55v.3.4
+zl	qoor	qo	2	1 10 10	3	5	f6v.1.4
+zl	qos	qo	2	1 15	4	0	f7v.6.9
+zl	qotal	qo	3	1 17 11 14	27	20	f37v.19.3
+zl	qotalal	qo	3	1 17 11 14 16	1	0	f107r.22.5
+zl	qotaldar	qo	3	1 17 11 14 10 14	1	0	f81r.24.5
+zl	qotaldy	qo	3	1 17 11 14 10 16	1	0	f83v.3.6
+zl	qotam	qo	2	1 14 11 2	5	6	f52r.3.5
+zl	qotan	qo	3	1 17 11 8	2	0	f49r.5.5
+zl	qotary	qo	2	1 14 11 12 16	1	0	f77r.31.6
+zl	qotcham	qo	3	1 17 13 11 2	1	0	f3r.2.4
+zl	qotchd	qo	2	1 14 12 10	3	1	f85r2.10.5
+zl	qotchdy	qo	2	1 14 12 10 16	10	11	f50v.7.8
+zl	qotchedy	qo	3	1 17 13 1 10 16	14	9	f41r.1.7
+zl	qotchey	qo	2	1 14 12 4 16	7	8	f7v.8.5
+zl	qotchod	qo	2	1 14 12 8	1	1	f15v.4.5
+zl	qotea	qo	3	1 17 2 11	1	0	f53v.7.3
+zl	qoteal	qo	2	1 14 1 16	2	0	f111v.20.4
+zl	qoted	qo	2	1 14 1 10	1	3	f106r.1.10
+zl	qotedaiin	qo	2	1 14 1 10 12 9 8	2	0	f83r.22.6
+zl	qotedy	qo	2	1 14 1 10 16	36	37	f26v.5.5
+zl	qoteedaiin	qo	3	1 17 2 1 10 12 9 8	1	0	f111r.26.12
+zl	qoteedy	qo	3	1 17 2 1 10 16	31	25	f26v.5.3
+zl	qoteeey	qo	3	1 17 2 1 4 16	1	2	f2v.7.3
+zl	qoteeody	qo	3	1 17 2 1 8 16	1	4	f20r.11.2
+zl	qoteey	qo	2	1 14 1 4 16	15	19	f11v.6.2
+zl	qoto	qo	3	1 17 10	1	2	f23v.9.7
+zl	qotody	qo	2	1 14 5	6	4	f43r.5.4
+zl	qotoee	qo	3	1 17 10 1 4	1	0	f115v.41.6
+zl	qotol	qo	3	1 17 10 14	17	14	f4v.11.5
+zl	qotoldy	qo	3	1 17 10 14 10 16	1	0	f37v.1.3
+zl	qotor	qo	3	1 17 10 10	6	6	f9v.5.3
+zl	qotordy	qo	3	1 17 10 10 10 16	1	0	f37r.9.5
+zl	qotshdy	qo	2	1 14 16 10 16	2	1	f79r.13.3
+zl	raiin	ra	3	12 12 9 8	27	27	f8v.16.8
+zl	raiir	ra	3	12 12 9 10	1	0	f105r.26.8
+zl	rain	ra	2	3 9 8	7	10	f76r.32.12
+zl	rair	ra	2	3 9 10	2	1	f112r.21.8
+zl	ralchs	ra	4	10 16 15 15	1	0	f113r.48.10
+zl	raly	ra	4	10 16 16	2	1	f83r.52.3
+zl	raraiin	ra	4	10 3 12 9 8	1	1	f107v.28.5
+zl	rary	ra	4	10 3 16	2	0	f107r.30.9
+zl	rchedar	rch	3	12 15 2 7 12	1	0	f115v.30.5
+zl	rchl	rch	3	12 15 7	1	0	f115v.24.7
+zl	rchs	rch	3	12 15 15	1	0	f83r.10.2
+zl	rky	rk	4	10 9 16	1	0	f111r.29.4
+zl	rodaiin	ro	4	10 8 12 9 8	2	1	f90r2.5.7
+zl	rodam	ro	1	6 11 2	2	0	f115v.15.12
+zl	ry	ry	3	12 16	3	6	f8v.7.7
+zl	s	s	1	15	129	127	f1r.7.7
+zl	sa	sa	1	15 11	2	0	f45v.9.6
+zl	sakar	sa	1	15 11 9 14	1	0	f67v2.7.3
+zl	sam	sa	1	15 11 2	4	4	f3r.17.5
+zl	sar	sa	1	15 11 12	17	18	f6v.1.2
+zl	saraiin	sa	1	15 11 12 12 9 8	1	0	f87r.9.5
+zl	sary	sa	1	15 11 12 16	4	2	f9r.1.8
+zl	schar	sch	1	15 12 3	1	0	f17r.8.3
+zl	schdy	sch	1	15 12 10 16	2	1	f41r.4.4
+zl	schey	sch	1	15 12 4 16	1	2	f27r.7.5
+zl	schody	sch	1	15 12 8 16	1	0	f1v.10.5
+zl	seees	se	1	15 1 4 5 15	1	0	f3v.3.4
+zl	seey	se	1	15 1 4 16	1	0	f89r1.17.3
+zl	sh	sh	4	16	7	9	f1r.7.6
+zl	shal	sha	4	16 16	10	2	f32v.6.4
+zl	shar	sha	4	16 3	13	8	f1r.2.7
+zl	shd	shd	4	16 10	3	1	f33v.4.5
+zl	shdaiin	shd	4	16 10 12 9 8	3	1	f19r.9.7
+zl	shdar	shd	4	16 10 14	4	4	f85r1.8.10
+zl	shdy	shd	4	16 10 16	15	19	f26v.1.11
+zl	she	she	4	16 4	10	14	f1r.18.3
+zl	sheaiin	she	4	16 4 12 9 8	3	2	f8v.2.4
+zl	shear	she	4	16 4 14	11	7	f1r.23.6
+zl	shedal	she	4	16 4 11	10	1	f31v.3.3
+zl	shedar	she	4	16 4 4	5	2	f66v.13.6
+zl	shee	she	4	16 4 5	3	6	f46r.1.8
+zl	sheear	she	4	16 4 5 11 10	2	0	f25r.3.4
+zl	sheek	she	4	16 4 5 16	3	1	f65v.2.2
+zl	sheekar	she	4	16 4 5 16 11 12	1	1	f50r.8.3
+zl	sheekchey	she	4	16 4 5 16 12 4 16	1	0	f87r.3.6
+zl	sheekeey	she	4	16 4 5 16 1 4 16	2	0	f79r.4.5
+zl	sheeo	she	4	16 4 5 10	3	4	f31r.9.2
+zl	sheeol	she	4	16 4 5 10 14	8	2	f77r.14.3
+zl	sheeor	she	4	16 4 5 10 10	1	4	f4v.7.2
+zl	shees	she	4	16 4 5 15	5	2	f5v.4.2
+zl	sheet	she	4	16 4 5 14	3	1	f43v.1.4
+zl	shekain	she	4	16 4 10 9 8	2	1	f103r.14.2
+zl	shekal	she	4	16 4 10 7	3	0	f33r.5.11
+zl	sheod	she	4	16 4 9	5	2	f7v.6.2
+zl	sheodal	she	4	16 4 9 11 14	1	1	f89r2.22.12
+zl	sheodol	she	4	16 4 9 10 14	1	0	f99v.23.8
+zl	sheokar	she	4	16 4 6 11 10	1	0	f111r.28.5
+zl	sheot	she	4	16 4 17	1	0	f115v.29.8
+zl	shey	she	4	16 4 16	135	91	f1r.15.6
+zl	sheyk	she	4	16 4 16 16	1	0	f95v1.10.2
+zl	shkaiin	shk	4	16 9 12 9 8	5	0	f3v.13.2
+zl	shky	shk	4	16 9 16	3	6	f39v.4.14
+zl	shod	sho	4	16 8	3	5	f1r.3.5
+zl	shodaiin	sho	4	16 8 12 9 8	11	6	f2r.5.3
+zl	shody	sho	4	16 8 16	31	16	f1r.8.2
+zl	shodyol	sho	4	16 8 16 10 14	1	0	f103r.40.5
+zl	shok	sho	4	16 5	2	0	f101r.8.8
+zl	shoky	sho	4	16 5 16	1	4	f4v.9.5
+zl	shot	sho	4	16 15	1	2	f29v.4.7
+zl	shotcho	sho	4	16 15 15 10	1	0	f7v.7.4
+zl	shotchor	sho	4	16 15 15 10 10	1	0	f29v.8.2
+zl	shoteo	sho	4	16 15 5 10	1	0	f27r.1.3
+zl	shoteol	sho	4	16 15 5 10 14	1	0	f113r.20.3
+zl	shoty	sho	4	16 15 16	3	2	f14r.10.3
+zl	skal	sk	1	15 6 16	1	0	f83r.10.6
+zl	sl	sl	1	15 14	2	0	f55v.12.5
+zl	sokedy	so	1	15 2 10 16	1	0	f103r.21.2
+zl	sokeey	so	1	15 2 4 16	1	1	f90r2.4.6
+zl	sshey	ssh	1	15 16 4 16	1	0	f75r.23.5
+zl	sshr	ssh	1	15 16 12	1	0	f89r1.21.9
+zl	t	t	1	14	3	3	f27r.6.2
+zl	tam	ta	1	14 11 2	1	5	f34r.8.9
+zl	tar	ta	1	14 11 12	13	7	f35v.14.3
+zl	taraiin	ta	1	14 11 12 12 9 8	1	0	f107v.27.7
+zl	tch	tch	1	14 12	2	0	f9v.4.2
+zl	tchaly	tch	1	14 12 16 16	1	0	f15r.1.3
+zl	tchd	tch	1	14 12 10	1	0	f81v.25.11
+zl	tchdaiin	tch	1	14 12 10 12 9 8	1	0	f95v1.12.9
+zl	tchdy	tch	1	14 12 10 16	1	5	f84r.33.2
+zl	tchey	tch	1	14 12 4 16	11	4	f1r.17.2
+zl	tchodaiin	tch	1	14 12 8 12 9 8	1	0	f93v.7.5
+zl	tchody	tch	1	14 12 8 16	2	3	f7v.1.3
+zl	tdam	td	1	14 7 2	1	0	f85r1.5.10
+zl	tear	te	1	14 1 3	1	0	f111r.32.5
+zl	ted	te	1	14 1 10	1	0	f105r.36.6
+zl	tedaiin	te	1	14 1 10 12 9 8	1	1	f107v.5.7
+zl	tedar	te	1	14 1 10 14	1	0	f75v.57.4
+zl	tedy	te	1	14 1 10 16	19	17	f34v.10.3
+zl	tedyol	te	1	14 1 10 16 10 14	1	0	f79v.8.4
+zl	teear	te	1	14 1 4 14	1	0	f113v.38.8
+zl	teedar	te	1	14 1 4 4	2	0	f105r.20.13
+zl	teeodal	te	1	14 1 4 9 11 14	1	0	f87r.7.2
+zl	teey	te	1	14 1 4 16	10	5	f20r.4.3
+zl	teodar	te	1	14 1 8 14	1	1	f87r.12.3
+zl	teody	te	1	14 1 8 16	3	4	f1r.10.3
+zl	tody	to	1	14 5	4	4	f1v.5.7
+zl	tshdy	tsh	1	14 16 10 16	1	2	f48r.4.9
+zl	tshey	tsh	1	14 16 4 16	1	1	f20r.11.5
+zl	vor	vo	2	8 10 10	1	0	f3r.9.2
+zl	y	y	2	16	75	94	f1r.1.8
+zl	ychear	ych	2	16 13 1 3	1	1	f6v.10.2
+zl	ycheary	ych	2	16 13 1 3 16	1	0	f89r2.26.10
+zl	ychedy	ych	2	16 13 1 10 16	1	3	f85r1.22.5
+zl	ycheey	ych	2	16 13 1 4 16	1	0	f113v.2.4
+zl	ycheoky	ych	2	16 13 1 5 16	1	0	f41r.2.8
+zl	ydaiin	yd	3	17 12 9 8	4	5	f6r.6.7
+zl	ydam	yd	1	17 11 2	3	0	f39v.9.7
+zl	ydy	yd	3	17 16	2	3	f2r.3.6
+zl	yk	yk	2	16 16	1	4	f14v.3.5
+zl	ykam	yk	2	16 16 11 2	3	1	f18v.8.7
+zl	ykar	yk	2	16 16 11 12	9	14	f18v.6.8
+zl	ykchdy	yk	2	16 16 12 10 16	2	2	f46v.1.11
+zl	ykchey	yk	2	16 16 12 4 16	3	2	f44r.4.2
+zl	ykchodaiin	yk	2	16 16 12 8 12 9 8	1	0	f51r.6.4
+zl	ykchody	yk	2	16 16 12 8 16	1	1	f52v.12.3
+zl	ykedy	yk	2	16 16 1 10 16	7	8	f31r.13.4
+zl	ykeear	yk	2	16 16 1 4 14	1	1	f102v2.31.7
+zl	ykeeod	yk	2	16 16 1 4 9	1	1	f50v.10.5
+zl	ykeey	yk	2	16 16 1 4 16	15	21	f2r.13.2
+zl	ykeody	yk	2	16 16 1 8 16	4	4	f14r.13.5
+zl	ykl	yk	2	16 16 14	1	0	f105r.34.6
+zl	ykody	yk	2	16 16 5	1	1	f2r.9.6
+zl	yl	yl	2	16 7	1	1	f34r.1.3
+zl	ylar	yl	2	16 7 11 12	1	0	f107r.19.5
+zl	ypchdar	yp	4	13 10 14	1	0	f85r1.31.3
+zl	ypchdy	yp	4	13 10 16	2	2	f26v.1.9
+zl	ypchey	yp	4	13 4 16	2	2	f21r.1.6
+zl	ytady	yt	2	16 14 11 10 16	1	0	f51v.5.2
+zl	ytam	yt	2	16 14 11 2	5	5	f33v.2.8
+zl	ytar	yt	2	16 14 11 12	6	8	f19v.13.5
+zl	ytchar	yt	2	16 14 12 3	1	0	f27v.1.7
+zl	ytchdy	yt	2	16 14 12 10 16	1	4	f46r.7.4
+zl	ytchey	yt	2	16 14 12 4 16	3	3	f5v.1.5
+zl	ytchody	yt	2	16 14 12 8 16	2	0	f45r.6.4
+zl	ytchoky	yt	2	16 14 12 5 16	1	0	f11r.2.7
+zl	ytedy	yt	2	16 14 1 10 16	8	11	f26r.4.3
+zl	yteeeor	yt	2	16 14 1 4 5 10 10	1	0	f113v.17.7
+zl	yteey	yt	2	16 14 1 4 16	8	10	f43v.11.4
+zl	yteodaiin	yt	2	16 14 1 8 12 9 8	1	0	f87v.8.5
+zl	yteody	yt	2	16 14 1 8 16	3	2	f3r.17.3
+zl	ytody	yt	2	16 14 5	1	5	f6v.4.11

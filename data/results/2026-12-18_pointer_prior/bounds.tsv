@@ -1,0 +1,10 @@
+src	subset	n	active	continuous_only	impossible
+zl	all	5030	4263	28	739
+zl	multi	4771	4073	17	681
+zl	line_start	509	418	1	90
+it	all	5005	4250	25	730
+it	multi	4857	4148	15	694
+it	line_start	507	421	0	86
+firm	all	3282	2813	11	458
+firm	multi	3205	2752	8	445
+firm	line_start	379	311	0	68
