@@ -6765,3 +6765,11 @@ sekce = "I"
 fakt = "[A second disc follows input turns within words. At zero, return to pointer 2. Only this rule of 120 keeps both I590 examples and blocks their proposed alternatives from home](../data/results/2026-12-18_pointer_follower/README.md)."
 cisla = "Only 8/129 other ZL pairs and 7/121 IT pairs resolved. On f40r.5 with eleven words but spaces hidden, 15041 inputs vs 12247 under I588. The odd ZL winner instead steps counterclockwise at zero and scores 452 unique even ZL triples vs 465.15 expected. The return to 2 scores 442 vs 460.30."
 kontrola = "On f40r.5 only the disputed final sign decides. IT dam selects the recorded spacing, ZL dag blocks both. Start at qokal instead of ol on f80v.22 and both spacings work. Of 1000 shuffled orders, 171 fit both example pairs with some rule. A supplied final position plus Astra II's endpoint parity bit separates 143/143 specified ZL shifts, but supplies information absent from the model with no extra marks."
+
+[[fakt]]
+kod = "I592"
+stav = "⚠"
+sekce = "I"
+fakt = "[Three marks on a second disc let daror decide between qokal shedar and qokalsh edar on f77r.25 after identical inputs for dal chedy](../data/results/2026-12-18_pointer_delay/README.md)."
+cisla = "One of 240024 programs with up to three marks selects all four fitted examples. 9 sets pointer 4, 12 steps clockwise and 14 counterclockwise. Elsewhere 328 eligible ZL shifts yield 7 delayed decisions for the recorded break and 3 against. IT gives 7 and 5 of 317. The 812 unique ZL triples compare with 804.27 expected."
+kontrola = "Select pairs before reading the suffix. Of 4080 placements, 473 match or exceed the ZL delayed margin. All seven ZL successes fail one word earlier even with free initial phase. Five hit an unreadable word. The seven come from six lines and one crosses an illustration on f75r.6. IT dam required in the original f40r.5 training example."

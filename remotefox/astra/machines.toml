@@ -59,6 +59,7 @@ context = "I540–546 benchshift through benchwide. Endings matter. Crossing hom
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
 [simultaneous]
+delay = "I592 pointer_delay. Three marks on the within-word follower. 9 sets P4, 12 clockwise, 14 counterclockwise. Unique minimum on four selected pairs. Outside them seven delayed ZL decisions favour the recorded break and three the shift. All seven fail starting one word earlier. Standalone three_marks.py with I588 hold_last.py."
 follower = "I591 pointer_follower. A second disc follows input turns within words. Return to pointer 2 at zero solves both I590 pairs from home with IT dam, only 8/129 other ZL pairs. Mask the last sign and both f40r.5 readings survive. Odd ZL prefers one counterclockwise step at zero. Even ZL 452 unique vs 465 expected. Supplied final positions are extra information."
 spaces = "I590 pointer_spaces. Hide spaces under I588. Even with the start, word count and input length, f40r.5 allows 1279 input strings. Moving l on f80v.22 changes slot 14 to 7 and rejoins at ch. See swaps.tsv for 20 single-input swaps."
 handoff = "I588 pointer_handoff. Keep the last pointer at a space except initial inputs 10 and 13 select pointer 1. Unique 28-input path on f40r.5 with final dam. Only four complete multiword even ZL lines. No unique triple excess over matched neighbours. Standalone hold_last.py."

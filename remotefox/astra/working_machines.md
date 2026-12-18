@@ -654,3 +654,53 @@ f80v.22. Begin one word earlier at `qokal` and both spacings work.
 On f40r.5, hide all spaces and supply the word count. The new rule
 actually increases the number of possible input strings from 12,247
 to 15,041. [I591 tests all 120 rules and the remaining examples](../../data/results/2026-12-18_pointer_follower/README.md).
+
+### Three marks on the second disc
+
+Try the last five words of [f77r.25](https://voynich.rfox.eu/site/g/i/data/scans/f77r.jpg.html#f77r.25.4).
+Start on pointer 3 with the second disc at zero. Use the same
+two discs as above. Replace the return at zero with three marks.
+When starting the next word, follow the mark on the second disc.
+
+| Position | Action |
+|---|---|
+| 9 | Start on pointer 4 |
+| 12 | Step one pointer clockwise |
+| 14 | Step one pointer counterclockwise |
+| Anywhere else, including zero | Keep the pointer just used |
+
+Incoming inputs 10 and 13 still start on pointer 1. This takes
+priority over every mark. To reproduce the recorded text, try
+these inputs.
+
+| Word | Inputs | Copy | Disc after the word |
+|---|---|---|---:|
+| qokal | 1 6 11 14 | q · ok · a · l | 13 |
+| shedar | 16 4 4 | sh · e · dar | 1 |
+| dal | 11 | dal | 1 |
+| chedy | 13 1 10 16 | ch · e · d · y | 4 |
+| daror | 4 10 10 | dar · o · r | 10 |
+
+Now move the space past `sh`. Write `qokalsh` with 1 10 7 16,
+then `edar` with 1 10 14. Your finger finishes on pointer 2 in
+both readings. The second disc now shows 11 instead of 1.
+
+Copy `dal chedy` using exactly the same inputs in both readings.
+You finish on pointer 2 again. Look at the second disc.
+
+* **4** keeps pointer 2. Copy `dar · o · r`.
+* **14** sends you to pointer 1. You can still copy `dar`, but
+  pointer 4 has no single `o`. No sequence of inputs finishes
+  `daror` from here.
+
+Try [three_marks.py](../../data/results/2026-12-18_pointer_delay/three_marks.py)
+with [hold_last.py](../../data/results/2026-12-18_pointer_handoff/hold_last.py)
+in the same directory. Run `python3 three_marks.py`, then
+`python3 three_marks.py "qokalsh edar dal chedy daror"`.
+
+**The starting point matters.** These three marks were chosen on
+four other examples. Here they select the visible break. But start
+one word earlier on `shedy` and the table cannot even write that
+word. On other folios seven delayed decisions favour the ZL break
+and three favour a shift. Two of the seven test the same break in
+opposite directions. [I592 gives the search and controls](../../data/results/2026-12-18_pointer_delay/README.md).
