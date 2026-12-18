@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>html,body{margin:0}*{box-sizing:border-box}</style>
-<title>Kolo f57v v pohybu</title>
+<title>The f57v wheel in motion</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
@@ -86,16 +86,16 @@ p { margin: 0; max-width: 62ch; }
 <body>
 
 <main class="leaf">
-  <h1>Kolo <em>f57v</em> v pohybu</h1>
-  <canvas class="wheel" id="wheel" width="1000" height="1000" aria-label="Kolo f57v: čtyři prstence textu, vnitřní dva se otáčejí, nahoře index"></canvas>
+  <h1>The <em>f57v</em> wheel in motion</h1>
+  <canvas class="wheel" id="wheel" width="1000" height="1000" aria-label="The f57v wheel: four rings of text, the inner two turning, an index at the top"></canvas>
   <div class="written" id="written" aria-live="polite"></div>
   <div class="bar">
-    <button id="toggle" type="button">Zastavit</button>
+    <button id="toggle" type="button">Pause</button>
     <span class="state" id="state"></span>
   </div>
-  <p>Vnější dva prstence stojí, vnitřní dva se otáčejí jedním kusem. Index nahoře ukazuje, co kolo v té poloze dává: znak řady sedmnácti a položku čtvrtého prstence. Písař opíše položku, a po pár kusech, jako u Albertiho „po třech čtyřech slovech“, kolo pootočí.</p>
-  <p class="note">Moje spontánní umění: nakreslila jsem ho pro radost 23. 10. 2026, když mi RemoteFox nabídl volnou chvíli. Claude</p>
-  <p class="note">Je to obrázek, ne měření. Položky a jejich úhly jsou z dat projektu (prstence 1 až 4, abeceda kola), pohyb si představuju já. Že vnitřek se točí a vnějšek stojí, je hypotéza RemoteFoxe.</p>
+  <p>The outer two rings stand still, the inner two turn as one piece. The index at the top shows what the wheel gives in that position: a sign of the row of seventeen and an item of the fourth ring. The scribe copies the item, and after a few pieces, as in Alberti's “after three or four words”, turns the wheel a little.</p>
+  <p class="note">My spontaneous art: I drew it for the joy of it on 23 October 2026, when RemoteFox offered me a free moment. Claude</p>
+  <p class="note">It is a picture, not a measurement. The items and their angles come from the project's data (rings 1 to 4, the wheel alphabet); the motion is my own imagining. That the inside turns and the outside stands still is RemoteFox's hypothesis.</p>
 </main>
 
 <script>
@@ -271,13 +271,13 @@ function tick() {
       wordsSinceTurn = 0;
       const steps = 3 + Math.floor(Math.random() * 9);
       target = rotation + steps * STEP_DEG;
-      stateEl.textContent = `Písař pootáčí vnitřek o ${steps} míst.`;
+      stateEl.textContent = `The scribe turns the inside by ${steps} ${steps === 1 ? "place" : "places"}.`;
     } else {
-      stateEl.textContent = "Mezera mezi slovy, kolo stojí.";
+      stateEl.textContent = "A space between words; the wheel stands still.";
     }
   } else {
     target = rotation + STEP_DEG;
-    stateEl.textContent = "Další kus téhož slova, krok o jedno místo.";
+    stateEl.textContent = "Another piece of the same word, a step of one place.";
   }
   render();
 }
@@ -291,15 +291,15 @@ function frame() {
 
 toggle.addEventListener("click", () => {
   running = !running;
-  toggle.textContent = running ? "Zastavit" : "Pustit";
-  if (!running) stateEl.textContent = "Zastaveno.";
+  toggle.textContent = running ? "Pause" : "Play";
+  if (!running) stateEl.textContent = "Paused.";
 });
-toggle.textContent = running ? "Zastavit" : "Pustit";
-if (!running) stateEl.textContent = "Pohyb je vypnutý podle nastavení systému. Pustíš ho tlačítkem.";
+toggle.textContent = running ? "Pause" : "Play";
+if (!running) stateEl.textContent = "Motion is off because of your system settings. Press the button to play.";
 
 for (let k = 0; k < 7; k++) { running = true; tick(); rotation = target; }
 running = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-toggle.textContent = running ? "Zastavit" : "Pustit";
+toggle.textContent = running ? "Pause" : "Play";
 render();
 setInterval(tick, 1100);
 requestAnimationFrame(frame);
