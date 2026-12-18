@@ -1,0 +1,4 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+Excluded line f20r.5
+fold 0 {'sites': 1, 'pair': 0, 'called': 0, 'correct': 0, 'two': 0, 'short': 1, 'short_correct': 1, 'relax': 1, 'relax_correct': 1, 'readable': 0, 'n': 0, 'escapes': 0}
+fold 1 {'sites': 3, 'pair': 1, 'called': 1, 'correct': 0, 'two': 0, 'short': 2, 'short_correct': 2, 'relax': 3, 'relax_correct': 3, 'readable': 1, 'n': -2, 'escapes': 0}

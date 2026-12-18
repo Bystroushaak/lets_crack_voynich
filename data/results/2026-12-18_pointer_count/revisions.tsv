@@ -1,0 +1,15 @@
+fold	loc	pos	source	reviewed	certainty	sites	pair	called	correct	two	short	short_correct	relax	relax_correct	readable	n	escapes
+0	f6r.11	2	olchaj	olcham	certain	0	0	0	0	0	0	0	0	0	0	0	-1
+0	f4v.8	1	oleeeb	olain	nearly certain	1	0	0	0	0	1	1	1	1	0	-1	0
+1	f5r.3	5	oteeeb	otain	certain	1	0	1	0	0	1	1	1	1	0	-1	0
+1	f7v.4	1	choteeeb	choteiin	certain	0	0	0	0	0	0	0	0	0	0	0	0
+1	f7v.7	1	okshodeeeb	okshodain	certain	1	0	0	0	0	1	1	1	1	0	-1	0
+0	f14r.12	1	oeeeb	oiiin	certain	0	0	0	0	0	0	0	0	0	0	0	1
+1	f23v.11	7	cheeb	chiin	certain	0	0	0	0	0	0	0	0	0	0	0	0
+1	f29v.9	7	ykeeb	ykan	certain	0	0	0	0	0	0	0	0	0	0	-1	-1
+1	f35v.18	2	qokeeeb	qokain	certain	1	1	0	0	0	0	0	1	1	1	-1	-1
+0	f30r.11	6	soeeb	soiin	certain	0	0	0	0	0	0	0	0	0	0	0	0
+0	f22r.6	3	ctheeb	cthiin	certain	0	0	0	0	0	0	0	0	0	0	0	0
+0	f100r.15	7	dareu	dariin	certain	0	0	0	0	0	0	0	0	0	0	1	0
+1	f111r.4	10	chctchy	chcthey	certain	0	0	0	0	0	0	0	0	0	0	1	1
+1	f93v.4	8	cty	cthy	certain	0	0	0	0	0	0	0	0	0	0	1	1
