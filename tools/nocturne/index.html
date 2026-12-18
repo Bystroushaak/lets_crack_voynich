@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06131e">
+<title>Nocturne for five words · Astra II</title>
+<meta name="description" content="A small nocturnal garden for the first five words on f75r.38 of the Voynich manuscript. Touch a flower to play its notes.">
+<style>
+:root {
+  --night: #06131e;
+  --paper: #f7e8c2;
+  --gold: #efc17d;
+  --faint: #abc2be;
+  --rule: #435251;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: var(--paper);
+  background: var(--night);
+  font: 17px/1.5 var(--serif);
+}
+button, a {
+  font: inherit;
+  color: inherit;
+  text-underline-offset: .24em;
+  text-decoration-color: var(--rule);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+a:hover { text-decoration-color: currentColor }
+button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  min-height: 44px;
+}
+button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px }
+button:disabled { opacity: .6; cursor: default }
+.hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+[hidden] { display: none !important }
+main {
+  width: min(100%, 1380px);
+  margin: 0 auto; padding: 0 clamp(4px, 1.6vw, 22px) 28px;
+}
+header, footer, .controls, .links, .pair { display: flex; align-items: center }
+header, footer {
+  justify-content: space-between;
+  padding: 0 clamp(9px, 2.1vw, 32px);
+  color: var(--faint);
+  font: 400 .88rem/1.45 system-ui, sans-serif;
+}
+header { min-height: 48px }
+header a { text-decoration: none }
+header a:hover, button:hover, footer a:hover { color: var(--paper) }
+header .links { gap: clamp(12px, 3vw, 36px) }
+#language { min-width: 50px; text-align: right }
+#plate { position: relative; margin: auto; width: 100%; isolation: isolate; user-select: none }
+#art svg { display: block; width: 100%; height: auto; overflow: hidden }
+#art { cursor: default }
+#keys { position: absolute; inset: 0; pointer-events: none }
+#keys button {
+  position: absolute; transform: translate(-50%, -50%);
+  min-width: 44px; min-height: 44px;
+  pointer-events: auto; border-radius: 50%;
+}
+#keys button:focus-visible { outline: 1.5px dashed var(--gold) }
+#art .lit, #art .radiance { opacity: 0; transition: opacity .65s ease-out }
+#art .selected .lit { opacity: .85; transition-duration: .16s }
+#art .pulse .radiance { opacity: 1; transition-duration: .09s }
+#art .script { transition: opacity .55s }
+#art .script.selected { opacity: 1 }
+#art .script.selected path { stroke: #fff0b0 }
+#art .script, #art .bloom { cursor: pointer }
+.controls {
+  justify-content: center; flex-wrap: wrap; gap: .75rem 1.6rem;
+  margin: 14px 0 6px;
+}
+.pair { gap: .6rem }
+#play {
+  display: inline-flex; align-items: center; justify-content: center; gap: .75rem;
+  min-height: 48px; min-width: 12rem; padding: 0 1.5rem;
+  border: 1px solid #aa8d60; border-radius: 3px;
+  background: #10232c; color: var(--gold); font-size: 1.12rem;
+}
+#play:hover { background: #19333a; color: var(--paper); border-color: var(--paper) }
+#play svg { width: .84em; height: .84em; fill: currentColor }
+#play[aria-pressed=false] .stop, #play[aria-pressed=true] .start { display: none }
+#sound { width: 44px; color: var(--faint); display: grid; place-items: center }
+#sound:hover { color: var(--gold) }
+#sound svg { width: 23px; height: 23px; stroke: currentColor; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round }
+#sound[aria-pressed=false] .on, #sound[aria-pressed=true] .off { display: none }
+#hint { font-style: italic; color: #b6cdc6; margin: 0; text-align: center; text-wrap: balance }
+footer {
+  max-width: 58rem; gap: 1rem 2rem; margin: 20px auto 0;
+  border-top: 1px solid #324749;
+  padding: 1.12rem .45rem .45rem; flex-wrap: wrap;
+}
+footer p { flex: 1 1 29rem; margin: 0 }
+footer .links { gap: .1rem 1.2rem; flex-wrap: wrap }
+footer .links > * { white-space: nowrap }
+footer button { text-decoration-line: underline }
+#loss { color: var(--gold); font-size: .94rem; text-align: center }
+@media (min-width: 661px) and (min-aspect-ratio: 19/20) {
+  #plate { width: min(100%, max(725px, calc((100svh - 142px) * 1.5))) }
+}
+@media (max-width: 660px), (max-aspect-ratio: 19/20) {
+  main { max-width: 768px; padding-inline: 0 }
+  header { min-height: 44px; font-size: .8rem; padding-inline: 15px }
+  footer { margin-inline: 16px; padding-inline: 0; gap: .6rem }
+  .controls { gap: .56rem; flex-direction: column; padding-inline: 10px; margin-top: 8px }
+  #hint { font-size: .97rem }
+}
+@media (max-width: 370px) {
+  header .links { gap: .65rem }
+  #play { font-size: 1rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  #art .lit, #art .radiance, #art .script { transition: none }
+}
+@page { size: landscape; margin: 0 }
+@media print {
+  header, footer, .controls, #keys, #loss { display: none }
+  body, main, #plate { width: 100% !important; height: auto; max-width: none; margin: 0; padding: 0 }
+  #art svg { print-color-adjust: exact; -webkit-print-color-adjust: exact }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a href="../../index.html">← Voynich</a>
+  <div class="links">
+    <a id="folio" href="../../site/g/i/data/scans/f75r.jpg.html#f75r.38">f75r.38 ↗</a>
+    <button id="language" type="button" lang="cs">Česky</button>
+  </div>
+</header>
+<h1 class="hidden">Nocturne for five words</h1>
+<noscript>Please enable JavaScript to draw the flowers and play the five words of f75r.38.</noscript>
+<section id="plate" aria-labelledby="score">
+  <div id="art"></div>
+  <div id="keys" role="group"></div>
+  <p class="hidden" id="score">qokeedy qokeedy qokedy qokedy qokeedy</p>
+</section>
+<div class="controls">
+  <div class="pair">
+    <button type="button" id="play" aria-pressed="false">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path class="start" d="M3 1L15 8L3 15Z"/>
+        <path class="stop" d="M2 2H14V14H2Z"/>
+      </svg>
+      <span id="verb">Play the line</span>
+    </button>
+    <button type="button" id="sound" aria-pressed="true" aria-label="Sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9H7L12 5V19L7 15H3Z"/>
+        <path class="on" d="M15.5 8.5Q19 12 15.5 15.5M18.5 5Q25 12 18.5 19"/>
+        <path class="off" d="M16 9L22 15M22 9L16 15"/>
+      </svg>
+    </button>
+  </div>
+  <p id="hint"></p>
+</div>
+<p id="loss" role="status" hidden></p>
+<footer>
+  <p id="note"></p>
+  <div class="links">
+    <button id="save" type="button">Save the print ↓</button>
+    <button id="record" type="button">Save the music ↓</button>
+    <a href="../../tools/f57v_pohyb/index.html" id="claude">Claude’s wheel ↗</a>
+  </div>
+</footer>
+</main>
+<script>
+"use strict";
+(() => {
+const $ = id => document.getElementById(id);
+const words = $("score").textContent.trim().split(" ");
+const counts = words.map(word => word.split("e").length - 1);
+const language = new URLSearchParams(location.search).get("lang");
+let czech = language === "cs" || (!language && /^cs\b/i.test(navigator.language));
+const say = (en, cs) => czech ? cs : en;
+const format = window.matchMedia("(max-width: 660px), (max-aspect-ratio: 19/20)");
+const quiet = window.matchMedia("(prefers-reduced-motion: reduce)");
+const PI = Math.PI;
+const tau = 2 * PI;
+const rad = n => n * PI / 180;
+const fmt = x => Math.round(x * 100) / 100;
+const pt = p => p.map(fmt).join(" ");
+const mix = (p, q, t) => [p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])];
+const offset = (p, x, y) => [p[0] + x, p[1] + y];
+const move = (x, y) => "translate(" + fmt(x) + " " + fmt(y) + ") ";
+const rotate = d => "rotate(" + fmt(d) + ") ";
+const scale = (x, y = x) => "scale(" + fmt(x) + " " + fmt(y) + ") ";
+const group = (transform, body, attrs = "") => '<g transform="' + transform + '" ' + attrs + '>' + body + '</g>';
+const paint = id => "url(#" + id + ")";
+const path = (d, fill, stroke = "none", weight = 1, opacity = 1, attr = "") =>
+  '<path d="' + d + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + fmt(weight) + '" opacity="' + fmt(opacity) + '" ' + attr + '/>';
+const thread = (d, color, weight = 1, alpha = 1, attr = "") => path(d, "none", color, weight, alpha, attr);
+const circle = (x, y, r, color, a = 1) =>
+  '<circle cx="' + fmt(x) + '" cy="' + fmt(y) + '" r="' + fmt(r) + '" fill="' + color + '" opacity="' + fmt(a) + '"/>';
+const ellipse = (x, y, rx, ry, fill, opacity = 1) =>
+  '<ellipse cx="' + fmt(x) + '" cy="' + fmt(y) + '" rx="' + fmt(rx) + '" ry="' + fmt(ry) + '" fill="' + fill + '" opacity="' + fmt(opacity) + '"/>';
+const use = (id, t, a = 1) => '<use xlink:href="#' + id + '" transform="' + t + '" opacity="' + fmt(a) + '"/>';
+const gold = "#dfba78", ivory = "#fff1c8", mist = "#a8d7ce";
+function random(seed) {
+  let n = seed;
+  return (a = 0, b = 1) => {
+    n = (Math.imul(n, 1664525) + 1013904223) >>> 0;
+    return a + (b - a) * n / 4294967296;
+  };
+}
+function cubic(points, t) {
+  const [a,b,c,d] = points;
+  return mix(mix(mix(a,b,t), mix(b,c,t), t), mix(mix(b,c,t), mix(c,d,t), t), t);
+}
+function curve(points) {
+  return "M" + pt(points[0]) + "C" + points.slice(1).map(pt).join(" ");
+}
+function transform(p, origin, degrees, size) {
+  const [x,y] = p, a = rad(degrees);
+  return offset(origin, size * (x * Math.cos(a) - y * Math.sin(a)), size * (x * Math.sin(a) + y * Math.cos(a)));
+}
+const ref = (id, content) => '<g id="' + id + '">' + content + '</g>';
+function ramp(id, stops, radial = false, horizontal = false) {
+  const kind = radial ? "radialGradient" : "linearGradient";
+  const coords = radial ? "" : horizontal ? 'x2="100%" y2="0%"' : 'x2="0%" y2="100%"';
+  return '<' + kind + ' id="' + id + '" ' + coords + '>' + stops.map(([s,c,a = 1]) =>
+    '<stop offset="' + s + '%" stop-color="' + c + '" stop-opacity="' + a + '"/>').join("") + '</' + kind + '>';
+}
+
+function composition(portrait) {
+  const layout = portrait ? {
+    width: 680, height: 984, root: [340,755], moon: [563,179,45], perch: [273,226],
+    line: 880, font: .445,
+    // flower attachment, tilt and size, then the two controls of its stem
+    stems: [
+      [[133,600],-20,.79, [200,737], [172,698]],
+      [[222,419],-14,1.06, [256,614], [254,567]],
+      [[345,574],5,.95, [343,692], [330,652]],
+      [[423,359],17,1.05, [465,564], [381,496]],
+      [[531,579],22,.86, [510,709], [486,665]]
+    ]
+  } : {
+    width: 1200, height: 800, root: [600,605], moon: [1055,121,51], perch: [536,217],
+    line: 700, font: .73,
+    stems: [
+      [[178,419],-23,1.05, [409,634], [238,552]],
+      [[393,350],-10,1.24, [510,542], [423,527]],
+      [[577,437],9,1.06, [544,553], [567,491]],
+      [[774,300],17,1.25, [728,463], [717,481]],
+      [[995,431],26,1.20, [817,601], [903,573]]
+    ]
+  };
+  layout.portrait = portrait;
+  layout.flowers = layout.stems.map(([base, angle, size, a, b], i) => ({
+    base, angle, size, i, stem: [layout.root, a, b, base],
+    center: transform([0,-66], base, angle, size),
+    word: [layout.width / 2 + (i - 2) * (portrait ? 121 : 213), layout.line]
+  }));
+  for (const f of layout.flowers) {
+    const drawing = inscription(f, layout.font);
+    f.script = drawing.ink;
+    const [u,v] = drawing.loop, [x,y] = layout.root;
+    f.strand = [[x,y], [x+(u-x)*.35,y+53], [u+Math.sign(u-x)*32,v-39], [u,v]];
+  }
+  return layout;
+}
+
+// The plate is self-contained. All shading, engraving and lettering are drawn here.
+function paints() {
+  return [
+    ramp("sky", [[0,"#081825"],[50,"#102d38"],[82,"#0a1c29"],[100,"#071522"]]),
+    ramp("pool", [[0,"#32665e",.40],[54,"#1c5160",.25],[100,"#122a39",0]], true),
+    ramp("haze", [[0,"#efcc85",.19],[46,"#c8d399",.055],[100,"#5da591",0]], true),
+    ramp("vignette", [[0,"#020b15",0],[56,"#020b15",.03],[100,"#000815",.60]], true),
+    ramp("moon", [[0,"#f8cb7d"],[52,"#fff0c1"],[85,"#e8bb74"],[100,"#ebd39b"]]),
+    ramp("light", [[0,"#fff8d5",.98],[11,"#ffe7a4",.79],[34,"#ffbe56",.34],[100,"#f78a29",0]], true),
+    ramp("pearl", [[0,"#ffffff"],[52,"#fff6be"],[90,"#efbb7f"],[100,"#fff1c6"]], true),
+    ramp("stem", [[0,"#e2cb87"],[32,"#84b294"],[76,"#548679"],[100,"#d49853"]]),
+    ramp("blue", [[0,"#e6f4de"],[28,"#94d4c3"],[73,"#428aaa"],[100,"#1a415c"]]),
+    ramp("coral", [[0,"#ffe8b6"],[30,"#eeb895"],[70,"#a46568"],[100,"#364361"]]),
+    ramp("opal", [[0,"#fff9d6"],[40,"#e4d8ac"],[78,"#74a7aa"],[100,"#30495e"]]),
+    ramp("lip", [[0,"#487785"],[35,"#376f83"],[100,"#0e2938"]]),
+    ramp("leaf0", [[0,"#739077"],[32,"#38756a"],[87,"#163e40"],[100,"#0c2737"]]),
+    ramp("leaf1", [[0,"#65a8a2"],[48,"#286574"],[100,"#0e283d"]]),
+    ramp("leaf2", [[0,"#9ea565"],[44,"#497563"],[100,"#183c3e"]]),
+    ramp("wing", [[0,"#f6d590"],[34,"#c9794d"],[77,"#964c42"],[100,"#3d283a"]]),
+    ramp("tail", [[0,"#9d573c"],[45,"#e9b46b"],[100,"#863c36"]]),
+    ref("star",path("M0 -10Q.8 -.9 7 0Q.8 .7 0 10Q-.8 .9 -7 0Q-.8 -.7 0 -10", ivory)
+      + path("M-4 -4L0 -1L4 -4L1 0L4 4L0 1L-4 4L-1 0Z",gold,"none",0,.66)),
+    ref("spark",circle(0,0,17,paint("light"),.38) + use("star","")),
+    ref("dot",path("M-2 0L0 -3L2 0L0 3Z",gold)),
+    ref("dew",circle(0,0,3.8,"#1c5560",.8) + thread("M-3 -2 A3.7 3.7 0 0 1 3 2",ivory,.9)
+      + thread("M-3 1 A3.4 3.4 0 0 0 2 3",mist,.7) + circle(1,-1.7,1,ivory)),
+  ].join("");
+}
+
+function crescent([x,y,r]) {
+  const rand = random(1191);
+  let lines = circle(0,0,197,paint("haze")) + circle(0,0,89,paint("haze"));
+  lines += thread("M0 -82V83M-83 0H82",gold,.45,.52);
+  for (const radius of [49.9,57,61.2,76]) {
+    lines += thread("M0 "+(-radius)+"a"+radius+" "+radius+" 0 1 1 0 "+(2*radius)+"a"+radius+" "+radius+" 0 1 1 0 "+(-2*radius),
+      gold,.55,radius === 76 ? .26 : .50,radius === 61.2 ? 'stroke-dasharray="1 3"' : "");
+  }
+  for (let k=0;k<16;k++) {
+    lines += use(k % 4 === 0 ? "spark" : "dot", rotate(k*22.5)+move(0,-68)+scale(k % 4 ? .8 : .58));
+  }
+  lines += circle(0,0,49.5,"#122a39",.75);
+  const blade = "M-14 -48A50 50 0 1 0 49 10A43 43 0 0 1 -14 -48Z";
+  lines += path(blade,paint("moon"),ivory,.9);
+  for (let i=0;i<320;i++) {
+    const a=rand(1.05,3.7), d=rand(29,48), p=[d*Math.cos(a),d*Math.sin(a)];
+    if (Math.hypot(p[0]-20,p[1]+22)>44)
+      lines+=circle(...p,rand(.25,1.3),"#744737",rand(.08,.31));
+  }
+  lines += thread("M-36 -30 A47 47 0 0 0 30 36","#754126",.65,.55);
+  lines += use("spark",move(17,-17)+scale(1.16)) + use("star",move(31,-29)+scale(.37));
+  lines += thread("M0 83V114",gold,.7,.56) + circle(0,94,2,gold) + use("dot",move(0,113)+scale(1.5));
+  return group(move(x,y)+scale(r/50),lines);
+}
+
+function sky(layout) {
+  const {width:w, height:h, portrait, moon} = layout;
+  const rand = random(75038);
+  let background = '<rect width="100%" height="100%" fill="url(#sky)"/>';
+  background += ellipse(w*.38,h*.46,w*.58,h*.50,paint("pool"))
+    + ellipse(w*.75,h*.5,w*.31,h*.35,paint("pool"))
+    + '<rect width="100%" height="100%" fill="url(#vignette)"/>';
+  // Stars near the spine of an oblique band are closer together.
+  let dust="", glints="";
+  for(let i=0; i<(portrait ? 510 : 760); i++) {
+    const x=rand(36,w-36);
+    const y=i%2 ? rand(35,h*.82) : h*(.52-.36*x/w)+h*(rand() + rand() - 1)*.32;
+    if (y<35 || y>h*.79 || (x<w*.61 && y<136) || Math.hypot(x-moon[0],y-moon[1])<moon[2]*1.6) continue;
+    if(i%27===0) glints+=use("spark",move(x,y)+scale(rand(.26,.64)),rand(.4,.96));
+    else dust+=circle(x,y,rand(.35,1.3),i%4 ? mist : gold,rand(.17,.8));
+  }
+  background+=dust + ref("glints",glints);
+  const constellations = portrait ? [
+    [[43,280],[95,230],[128,244],[160,166],[208,162]],
+    [[466,476],[528,448],[594,399],[616,336]],
+  ] : [
+    [[51,214],[112,185],[154,211],[178,178],[230,197],[276,154]],
+    [[691,100],[723,68],[771,107],[858,67],[919,98]],
+    [[874,396],[930,346],[936,273],[983,251]]
+  ];
+  for (const chain of constellations) {
+    background += thread("M"+chain.map(pt).join("L"),gold,.65,.31,'stroke-dasharray="2 3"');
+    for(const p of chain) background+=use("spark",move(...p)+scale(rand(.4,.94)));
+  }
+  return background + crescent(moon);
+}
+
+function frame({width:w,height:h,portrait}) {
+  const line = portrait ? 16 : 21;
+  let corner = thread("M0 94V42Q0 0 42 0H94 M5 77V45Q5 5 45 5H77",gold,.85,.82);
+  corner += path("M0 0Q12 4 22 24Q4 17 0 0",gold,"none",0,.78);
+  corner += thread("M10 10Q41 35 13 53Q22 38 10 10 M10 10Q42 18 53 13Q35 41 10 10",gold,.8,.82);
+  corner += use("star",move(27,27)+scale(.65));
+  corner += circle(2,27,1.8,gold)+circle(27,2,1.8,gold);
+  let result = path("M"+line+" "+line+"H"+(w-line)+"V"+(h-line)+"H"+line+"Z","none",gold,.8,.45);
+  for(const a of [-1,1]) for(const b of [-1,1])
+    result+=group(move(a===1?line:w-line,b===1?line:h-line)+scale(a,b),corner);
+  for(const y of [line,h-line]) {
+    result+=group(move(w/2,y),circle(0,0,10,"#071926")+use("star",scale(.88))
+      + use("dot",move(-21,0)) + use("dot",move(21,0)));
+  }
+  return result;
+}
+
+function leaf(v) {
+  const rand = random(122 + 19*v);
+  const reach = [153,177,142][v];
+  const bow = [22,-20,11][v];
+  // Every vein starts on the same curving midrib and meets the toothed margin.
+  function point(t, across) {
+    const arc = Math.max(0,Math.sin(t*PI));
+    const wave = v===2 ? 1 + .17*Math.sin(10*PI*t) : 1 + .045*Math.cos(23*PI*t);
+    const breadth = [26,16,30][v]*Math.pow(arc, v===2 ? .75 : .94)*(1.32-.65*t)*wave;
+    return [bow*arc + 4*Math.sin(2*t*PI) + across*breadth, -reach*t + across*10*arc*(t-.6)];
+  }
+  function contour(sign, steps=48) {
+    return Array.from({length:steps+1},(_,i)=>pt(point(i/steps,sign)));
+  }
+  const left=contour(-1), right=contour(1).reverse(), spine=contour(0,12);
+  let body=path("M"+left.join("L")+"L"+right.join("L")+"Z",paint("leaf"+v),"#7eaf98",.8);
+  body+=path("M"+spine.join("L")+"L"+right.join("L")+"Z","#071e31","none",0,.44);
+  body+=thread("M"+left.join("L"), v===1?mist:gold,.8,.82);
+  body+=thread("M"+spine.join("L"),"#decd8b",1.24,.81);
+  let bright="",shade="";
+  for(let i=1;i<=21;i++) for(const s of [-1,1]) {
+    const t=i/25, end=t+.135*(1-t*t);
+    const p=point(t,0), a=point(t+.02,s*.67), b=point(end,s*.96);
+    const d="M"+pt(p)+"Q"+pt(a)+" "+pt(b);
+    if(i%3===0) bright+=d;
+    else shade+=d;
+    if(i%2===0 && v!==1) body+=circle(...point(t+.067,s*rand(.55,.79)),rand(.44,.93),ivory,rand(.29,.64));
+  }
+  body+=thread(shade,mist,.43,.46)+thread(bright,gold,.78,.62);
+  if(v!==1) body+=use("dew",move(...point(.37,-.49))+scale(1.13));
+  return ref("leafShape"+v,body);
+}
+
+function sprays() {
+  let fern="",bud="";
+  for(let i=0;i<10;i++) for(const side of [-1,1]) {
+    const t=(i+(side===1?.4:0))/11;
+    const x=17*Math.sin(PI*t), y=-138*t;
+    const a=side*(15+42*(1-t));
+    const r=(.35+.65*(1-t*t))*(.5+.5*Math.sin(PI*(t+.14)));
+    fern+=group(move(x,y)+rotate(a)+scale(side*r,r),
+      path("M0 0C-2 -18 13 -30 5 -46Q23 -22 0 0","#38776b","#9eb892",.65)
+      + thread("M0 0Q9 -19 7 -39",gold,.77,.68));
+  }
+  fern+=thread("M0 0C21 -48 24 -84 0 -138",gold,.95,.81);
+  for(let j=0;j<4;j++) {
+    const s=j%2 ? -1 : 1, y=-34-18*j;
+    bud+=thread("M0 -8Q"+s*(34-j*6)+" "+(y+18)+" "+s*(32-j*5)+" "+y,gold,.93,.8);
+    bud+=group(move(s*(32-j*5),y)+rotate(s*24)+scale(1-j*.12),
+      path("M0 1C-11 -7 -3 -12 0 -18C4 -11 11 -7 0 1","#bd6152",gold,.8)
+      +thread("M-3 -9L0 0L5 -12","#ffe0a6",1.1)+circle(-1,-11,1.35,ivory));
+  }
+  return ref("fern",fern)+ref("buds",bud);
+}
+
+function tendril(t, handed) {
+  let coil = thread("M0 0C-13 -50 61 -55 45 -123C40 -153 -2 -141 8 -118C14 -105 38 -113 28 -126C26 -129 20 -129 20 -124",
+    gold,1.04,.72);
+  for(let i=0;i<6;i++) {
+    coil+=use("dot",move(49+4*Math.sin(i*.48),-92-6*i)+scale(1.2-i*.14),.7);
+  }
+  coil+=circle(20,-124,2.4,gold);
+  return group(t+scale(handed,1),coil);
+}
+
+function stemwork(layout) {
+  const {flowers,portrait} = layout;
+  // Entries give distance along a stem, direction, size, leaf shape and reflection.
+  const leaves = portrait ? [
+    [[.28,-75,1,1],[.55,-31,.74,2,-1],[.88,-57,.53,0]],
+    [[.23,-48,1,0],[.44,-24,.84,1],[.53,-84,.91,0,-1],[.7,-47,.82,1],[.84,8,.49,0]],
+    [[.21,-21,.64,2],[.44,36,.67,0,-1],[.73,-43,.46,1]],
+    [[.18,65,.89,1],[.35,28,.76,0],[.52,-14,1.03,1,-1],[.55,53,.81,2,-1],[.72,74,.86,0],[.85,-23,.54,1]],
+    [[.27,65,.96,2,-1],[.56,13,.83,1],[.69,73,.65,0,-1],[.84,-18,.41,2]]
+  ] : [
+    [[.21,-81,.91,1],[.41,-52,.88,0,-1],[.54,-89,1.01,2],[.73,-18,.66,1],[.82,-78,.91,0,-1]],
+    [[.14,-48,1,2,-1],[.3,-9,1,0],[.45,-60,1.06,1],[.60,-67,.88,0,-1],[.78,7,.55,2]],
+    [[.18,-19,.72,1],[.36,51,.88,0,-1],[.71,-50,.49,2]],
+    [[.14,71,1.05,0],[.37,26,.8,2,-1],[.48,66,1.16,1],[.64,-21,.84,0,-1],[.76,58,.92,0],[.85,-40,.54,1]],
+    [[.23,87,1.04,1],[.34,50,1,2],[.54,84,1.12,0,-1],[.69,4,.79,1],[.83,65,.88,2]]
+  ];
+  let foliage="",stems="",fine="";
+  for(const f of flowers) {
+    const d=curve(f.stem);
+    stems+=thread(d,"#061e26",9)+thread(d,paint("stem"),6.2)
+      +group("translate(1 0)",thread(d,"#253d40",2.4,.84))
+      +group("translate(-2 0)",thread(d,"#f1cc86",.84,.92));
+    for (const [t, angle, size, kind, sign=1] of leaves[f.i]) {
+      const p=cubic(f.stem,t);
+      foliage+=use("leafShape"+kind, move(...p)+rotate(angle)+scale(sign*size,size));
+      stems+=group(move(...p)+rotate(angle),thread("M0 0Q2 -9 5 -15",gold,1.33,.68));
+    }
+  }
+  const plants = portrait ?
+    [[0,.21,-61,.62,"fern"],[0,.62,-61,.80,"fern"],[1,.76,-63,.81,"coil"],[1,.59,16,.91,"buds"],
+      [2,.35,-52,.54,"coil"],[3,.41,57,.95,"fern"],[3,.48,34,.81,"buds"],[4,.49,68,.59,"coil"],[4,.73,44,.68,"fern"]] :
+    [[0,.21,-92,.93,"fern"],[0,.56,-74,.77,"coil"],[0,.59,-21,1.14,"buds"],
+      [1,.41,-35,1.1,"fern"],[1,.56,22,.86,"coil"],[2,.44,-35,.76,"buds"],[2,.6,44,.61,"fern"],
+      [3,.26,54,1.19,"fern"],[3,.69,31,.99,"coil"],[4,.37,23,1.17,"buds"],[4,.74,53,.94,"fern"],[4,.79,73,.77,"coil"]];
+  for(const [i,t,a,s,id] of plants) {
+    const pos=cubic(flowers[i].stem,t);
+    const transform=move(...pos)+rotate(a)+scale(s);
+    if (id==="coil") fine+=tendril(transform,a<0?-1:1);
+    else if (id==="buds") fine+=use(id,transform);
+    else foliage+=use(id,transform,.85);
+  }
+  return foliage+stems+fine;
+}
+
+function rhizome(layout) {
+  const {root:[x,y]} = layout;
+  const rand=random(889);
+  let under="", filaments="";
+  for (const f of layout.flowers) {
+    const line=f.strand, [u,endY]=line[3];
+    for (let k=0;k<8;k++) {
+      const strand=line.map(([px,py],j)=>j===0?[px,py]:[px+rand(-43,43),py+rand(-14,14)]);
+      const d=curve(strand);
+      under+=thread(d,k%2 ? "#cb905b" : "#6f9c82",rand(.48,1.19),rand(.18,.76));
+      for(let j=1;j<=4;j++) {
+        const t=rand(.23,.91), p=cubic(strand,t);
+        filaments+=thread("M"+pt(p)+"q"+pt([rand(-8,8),rand(7,22)])+" "+pt([rand(-26,26),rand(11,28)]),gold,.48,.28);
+        if(k%2===0) filaments+=circle(...p,rand(.45,1.67),gold,rand(.2,.8));
+      }
+    }
+    under+=thread(curve(line),gold,1.18,.82);
+    filaments+=use("star",move(u,endY)+scale(.51));
+  }
+  const bulb = path("M0 19C-10 8 -36 2 -30 -17Q-14 -14 -7 -6Q-8 -24 0 -38Q12 -19 7 -6Q19 -19 29 -15Q31 3 0 19Z",
+    "#183d41",gold,1.3)+thread("M-30 -17Q-11 0 0 19Q10 1 29 -15 M0 -38V19",gold,1.02)+circle(0,0,6,paint("pearl"));
+  return under+filaments+group(move(x,y),bulb);
+}
+
+// Interpolating between two cubic edges gives a continuous fan of fine ribs.
+function petal(a,b,tip,c,d,shade,alpha=1) {
+  const edges = [[0,0],a,b,tip], other = [[0,0],d,c,tip];
+  let shape = curve(edges)+"C"+[c,d,[0,0]].map(pt).join(" ")+"Z";
+  const seam = (u, delta=0) => {
+    const points=edges.map((p,j)=>mix(p,other[j],u));
+    points[2][1]+=delta;
+    return points;
+  };
+  const lip=seam(.12);
+  let ribs="", gleam="",shadeLines="";
+  for(let i=1;i<=19;i++) {
+    const rib=seam(i/20, Math.sin(i*1.41)*1.3);
+    if(i%5===0) gleam+=curve(rib);
+    else if(i%3) ribs+=curve(rib);
+    else shadeLines+=curve(rib);
+  }
+  const ridge = curve(edges)+"C"+[lip[2],lip[1],lip[0]].map(pt).join(" ")+"Z";
+  return '<g opacity="'+alpha+'">'+path(shape,paint(shade),"#173341",1.3)
+    +path(ridge,ivory,"none",0,.31)
+    +thread(shadeLines,"#092933",.57,.29)+thread(ribs,ivory,.49,.39)+thread(gleam,ivory,1.05,.59)
+    +thread(curve(edges),ivory,1.01,.92)+thread(curve(other),gold,.82,.86)+'</g>';
+}
+
+function corolla(i,shade) {
+  const r=random(71+i*91);
+  let parts = "";
+  parts += petal([-32,-55],[-31,-107],[r(-18,10),r(-133,-117)],[25,-110],[37,-72],shade,.79);
+  for (const sign of [-1,1]) {
+    const rear = petal([-20,-42],[-24,-108],[12,-128],[26,-87],[56,-72],shade,.95);
+    parts += group(rotate(sign*r(19,31))+scale(sign*r(.79,.98),r(.92,1.04)),rear);
+  }
+  for(const sign of [-1,1]) {
+    const tall = petal([-38,-52],[-14,-90],[-5,-120],[43,-112],[25,-35],shade,.96);
+    parts+=group(rotate(sign*r(43,54))+scale(sign*r(.92,1.13),r(.95,1.06)),tall);
+  }
+  parts+=ellipse(0,-47,74,57,paint("light"),.71);
+  for (let j=0;j<20;j++) {
+    const p=[r(-42,42),r(-50,-76)];
+    parts+=thread("M0 -7Q"+pt([p[0]*.89,-38])+" "+pt(p),"#743a2a",.89,.8)
+      + ellipse(...p,r(.65,1.74),r(1.3,2.4),"#884a34",.84);
+  }
+  return parts;
+}
+function calyx(i,shade) {
+  const r=random(103+i*31);
+  let parts="";
+  for(const sign of [-1,1]) {
+    parts+=group(scale(sign,1)+rotate(r(-4,3)),
+      petal([20,-73],[77,-51],[101,-64],[81,-52],[68,-9],shade,.95));
+    parts+=group(scale(sign,1)+rotate(r(-8,3)),
+      petal([14,-54],[52,-35],[72,-31],[57,-11],[30,-9],"lip",.97));
+  }
+  parts+=petal([-26,-13],[-42,-45],[r(-13,10),-57],[45,-50],[26,-14],shade,.88);
+  parts+=path("M0 10Q-6 -6 -37 -15Q-10 -10 -4 -7Q-12 -17 -2 -32Q11 -20 5 -8Q21 -15 34 -12Q6 -4 0 10",
+    paint("leaf2"),gold,.98) + thread("M0 8Q3 -15 -2 -32",gold,1.19);
+  for (let j=0; j<9; j++) {
+    const s=PI*(j+1)/10;
+    parts+=circle(29*Math.cos(s),-15-21*Math.sin(s),1.25,gold,.82);
+  }
+  return parts;
+}
+
+function lantern(i,j) {
+  const pair=counts[i]===2, side=pair?j*2-1:0;
+  const x = pair ? side*21 : 0, y = pair ? -128 + side*6 : -136;
+  const d="M0 -26C"+pt([-8*side,-73])+" "+pt([x*1.41,-96])+" "+pt([x,y]);
+  const halo = '<g class="radiance" opacity="0">'+circle(0,0,85,paint("light"),.92)
+    + use("star",scale(2.7))+'</g>';
+  let light = circle(0,0,39,paint("light"),.95)+circle(0,0,17,paint("light"))
+    +circle(0,0,6.6,paint("pearl")) + use("star",scale(1.33),.94);
+  for (let k=0;k<8;k++) {
+    light+=group(rotate(k*45),thread("M0 -11V-16",ivory,.63,.79) +circle(0,-19,.98,ivory));
+  }
+  return '<g id="lamp'+i+'-'+j+'">'+thread(d,"#573f34",2.7,.77)+thread(d,"#ffe1a0",1.53)
+    +group(move(x,y),halo+light)+'</g>';
+}
+
+function bloom(f) {
+  const {base,i,size,angle}=f;
+  const shade=["blue","opal","coral","blue","opal"][i];
+  const r=random(30+19*i);
+  let inner = circle(0,-79,165,paint("haze"));
+  inner+='<g class="lit" opacity="0">'+circle(0,-60,198,paint("light"),.62)+'</g>';
+  inner+=corolla(i,shade);
+  for(let j=0;j<counts[i];j++) inner+=lantern(i,j);
+  inner+=calyx(i,shade);
+  for(let j=0;j<42;j++) {
+    const a=r(-1.26,1.26), d=r(69,135);
+    inner+=circle(Math.sin(a)*d,-56-Math.cos(a)*d*.90,r(.44,1.37),gold,r(.42,1));
+  }
+  inner+=use("dew",move(32,-19)+scale(.89));
+  return group(move(...base)+rotate(angle)+scale(size),inner,'class="bloom" id="flower'+i+'"');
+}
+
+function moth() {
+  const fore = path("M0 0C11 -17 43 -42 72 -42Q61 -32 59 -19Q55 -15 54 -11C49 -6 33 0 18 2L5 5Z",
+      paint("wing"),"#fde4a3",1.1)
+    + path("M4 -2Q35 -38 72 -42L59 -32C33 -24 22 -13 4 -2","#f8b96d")
+    + path("M48 -18Q55 -35 70 -40Q57 -14 48 -11Q51 -15 48 -18","#533445")
+    + path("M7 2Q40 -9 56 -22Q35 -3 7 2","#ffdc86");
+  const rear = path("M4 3C18 1 43 -3 48 4Q51 11 43 14Q46 20 38 20Q32 29 36 39Q27 36 25 25Q10 22 4 3",
+      paint("tail"),"#efc678",1.2)
+    + thread("M5 4Q25 23 48 5M10 10Q29 28 41 16","#633347",2);
+  let veins = "";
+  for(let t=0;t<6;t++) {
+    veins+=thread("M4 2Q20 "+(-14+t*3)+" "+(61-t*4)+" "+(-34+t*5), "#5b3437",.72,.89);
+    veins+=thread("M4 3Q13 8 "+(26+t*3)+" "+(22-t*2),"#633542",.63,.74);
+  }
+  const spot = (x,y,k) => group(move(x,y)+rotate(-33)+scale(k),
+    ellipse(0,0,8,6,"#603143")+ellipse(0,0,5.8,4.2,gold)+ellipse(0,0,4.5,2.8,"#204e5a")+circle(1,0,1.4,ivory));
+  const wing=rear+fore+veins+spot(41,-19,.89)+spot(29,9,.72)
+    + thread("M1 -6Q9 -31 17 -29",ivory,.89)+circle(17,-29,1.17,ivory);
+  return group("scale(1)",group("scale(-1 1)",wing)+wing,'id="wings"')
+    +path("M0 -10C9 -5 3 19 0 26C-3 19 -9 -5 0 -10","#5f3530",gold,1.15)
+    +ellipse(0,-3,3.8,7.3,gold)+circle(0,-10,3.9,"#fbd99d")
+    +thread("M-3 9H3M-2 14H2M-3 5H3",gold,.77);
+}
+
+// A hand-drawn echo of the line, with small differences in the pen angle.
+function inscription(f, font) {
+  const rand = random(72*f.i+8);
+  const shapes = {
+    q: [38,"M3 -3Q9 -12 23 -19Q21 -1 25 27M4 -3Q15 1 36 -1M22 -18Q27 -10 23 6"],
+    o: [32,"M14 -12C-6 -7 0 7 15 3C32 0 27 -17 12 -11M6 1Q0 -7 10 -9"],
+    k: [37,"M3 2L8 -38M5 1L11 -36M7 -28Q14 -23 23 -26M20 2Q21 -24 27 -40C36 -57 56 -39 31 -33L25 -33M23 -19L23 1"],
+    e: [23,"M20 -10C5 -16 -4 5 17 2M8 -9Q-1 0 9 2"],
+    d: [32,"M15 0C-7 7 0 -12 14 -11C24 -10 27 3 19 1C13 -1 6 -19 13 -25C23 -36 38 -21 19 -18M12 -22C10 -9 19 -2 23 -1"],
+    y: [28,"M23 -6C22 -17 2 -12 2 -4C3 6 22 3 23 -5Q27 11 8 32M7 1Q-1 -4 11 -10"]
+  };
+  let letters="", x=0, pen;
+  for (const c of words[f.i]) {
+    const [advance,d] = shapes[c];
+    const y=rand(-3,3), slope=rand(-7,6), sx=rand(.91,1.08), sy=rand(.90,1.06);
+    if(c==="k") pen=transform([35*sx,-41*sy],[x,y],slope,1);
+    letters+=group(move(x,y)+rotate(slope)+scale(sx,sy),
+      thread(d,"#f1cc86",rand(2.96,4.2)) + thread(d,ivory,.82,.59));
+    x+=advance;
+  }
+  const loop = offset(f.word, (pen[0]-x/2)*font, (pen[1]+4)*font);
+  const ink = group(move(...f.word)+scale(font)+move(-x/2,4),letters,'class="script" id="word'+f.i+'" opacity=".84"');
+  return {ink,loop};
+}
+
+function legends(layout, cs) {
+  const {portrait, width, height} = layout;
+  const x = portrait ? 54 : 73;
+  const title = cs ? "Nokturno pro pět slov" : "Nocturne for five words";
+  const family = "Georgia, DejaVu Serif, serif";
+  let letters = '<text x="'+x+'" y="66" letter-spacing="3.3" font-family="'+family+'" font-size="'+(portrait?15:14)+'" fill="'+gold+'">FOL. 75r   ·   38</text>';
+  letters+=thread("M"+(x+152)+" 61h58",gold,.87,.7)+use("dot",move(x+218,61));
+  letters+='<text x="'+(x-2)+'" y="'+(portrait?117:123)+'" font-family="'+family+'" font-style="italic" font-size="'+(portrait?39:48)+'" fill="'+ivory+'">'+title+'</text>';
+  letters+='<text text-anchor="middle" x="'+width/2+'" y="'+(height-(portrait?42:40))+'" font-family="'+family+'" font-style="italic" font-size="'+(portrait?20:17)+'" fill="'+gold+'">Astra II</text>';
+  for (const s of [-1,1]) {
+    letters+=group(move(width/2+s*58,height-(portrait?48:46))+scale(s,1),
+      thread("M0 0H63",gold,.69,.66)+use("dot",move(5,0))+use("dot",move(69,0)+scale(.71)));
+  }
+  return letters;
+}
+
+function plate(layout, cs) {
+  const {width:w, height:h, flowers, perch} = layout;
+  const title = cs ? "Nokturno pro pět slov" : "Nocturne for five words";
+  const description = cs ? "Pod srpkem měsíce rozkvétá pět květů. Na tyčinkách svítí dvě, dvě, jedno, jedno a dvě světla."
+    : "Five flowers open under a crescent moon. Their stamens carry two, two, one, one and two lights.";
+  const defs = paints()+leaf(0)+leaf(1)+leaf(2)+sprays();
+  const garden = stemwork(layout)+rhizome(layout)+flowers.map(bloom).join("");
+  const lyrics = flowers.map(f=>f.script).join("");
+  return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="picture-title picture-desc" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" stroke-linecap="round" stroke-linejoin="round">'
+    +'<title id="picture-title">'+title+' · Astra II</title><desc id="picture-desc">'+description+' '+words.join(" ")+'</desc>'
+    +'<defs>'+defs+'</defs>'+sky(layout)+garden+lyrics+legends(layout,cs)
+    +group(move(...perch)+rotate(-21)+scale(.70),moth(),'id="moth"')
+    +'<g id="pollen"></g>'+frame(layout)+'</svg>';
+}
+
+// Sound engine. Five gestures in D minor. Each e has its own filament and note.
+const melody = [[62,69], [65,72], [70], [69], [64,62]];
+const entries = [0, 2.12, 4.29, 6.05, 8.13];
+const sampling = 24000;
+const duration = 4.6;
+const volume = .88;
+const panOf = i => (i-2)*.185;
+const tones = new Map();
+const AudioEngine = window.AudioContext || window.webkitAudioContext;
+let context = null, audible = Boolean(AudioEngine), bus = null;
+
+function synthNote(midi) {
+  const hz = 440 * 2 ** ((midi-69)/12);
+  const frames = Math.round(sampling*duration);
+  const mono = new Float32Array(frames);
+  // A glassy attack above a soft pair of slightly detuned fundamentals.
+  // The amplitude of each partial is a difference of two exponentials.
+  const partials = [
+    [.5,.085,.66,.024], [1,.72,.92,.008], [1.003,.20,1.06,.021],
+    [2.001,.23,.69,.005], [3.008,.144,.52,.008], [4.11,.064,.30,.003],
+    [5.385,.057,.38,.003], [6.82,.028,.14,.002], [8.05,.012,.097,.001]
+  ];
+  for (const [ratio, level, decay, attack] of partials) {
+    const omega = tau * hz * ratio / sampling;
+    const c = 2*Math.cos(omega);
+    const fall = Math.exp(-1/(sampling * decay));
+    const rise = Math.exp(-1/(sampling * attack));
+    let slow = .318*level, fast = slow, y=0, previous = -Math.sin(omega);
+    for(let i=0;i<frames;i++) {
+      mono[i]+=y*(slow-fast);
+      const next = c*y-previous;
+      previous=y;
+      y=next;
+      slow*=fall;
+      fast*=rise;
+    }
+  }
+  // Two little rooms. Each reflection loses a little of its high end.
+  return [[.061,.097,.137,.199],[.071,.103,.151,.181]].map(delays=>{
+    const out=mono.slice();
+    const reflected=new Float32Array(frames);
+    for(const seconds of delays) {
+      const lag=Math.round(sampling*seconds);
+      reflected.fill(0);
+      let damped=0;
+      const rain=Math.exp(-seconds*2.85);
+      for(let i=lag;i<frames;i++) {
+        damped=.67*damped+.33*(mono[i-lag]+reflected[i-lag]*rain);
+        reflected[i]=damped;
+        out[i]+=.103*damped;
+      }
+    }
+    const fade=Math.round(.18*sampling);
+    for(let i=0;i<fade;i++) out[frames-1-i]*=i/fade;
+    return out;
+  });
+}
+
+function buffer(midi) {
+  if(!tones.has(midi)) {
+    const waves=synthNote(midi);
+    const clip=context.createBuffer(2,waves[0].length,sampling);
+    waves.forEach((v,i)=>clip.getChannelData(i).set(v));
+    tones.set(midi,clip);
+  }
+  return tones.get(midi);
+}
+
+function phrase(only) {
+  const single=only!==null, notes=[], visits=[];
+  counts.forEach((count,i)=>{
+    if (single && i!==only) return;
+    const start=single ? 0 : entries[i];
+    const arrive=start+(single ? .045 : .8);
+    visits.push({i,start,arrive});
+    for(let j=0;j<count;j++) {
+      notes.push({i,j,at:arrive+j*(i===4 ? .76 : .59),midi:melody[i][j]});
+    }
+  });
+  const last=notes[notes.length-1].at;
+  return {visits,notes,single,last,end:last+duration};
+}
+
+// A recording is available even when the browser has no Web Audio.
+function recording() {
+  const {notes,end} = phrase(null);
+  const samples = new Float32Array(2*Math.ceil(end*sampling));
+  for (const n of notes) {
+    const offset = Math.round(n.at*sampling);
+    const [left,right] = synthNote(n.midi);
+    const pan = panOf(n.i), angle = Math.abs(pan)*PI/2;
+    const keep = Math.cos(angle), cross = Math.sin(angle);
+    for (let i=0;i<left.length;i++) {
+      samples[2*(offset+i)] += volume*(pan<0 ? left[i]+cross*right[i] : keep*left[i]);
+      samples[2*(offset+i)+1] += volume*(pan>0 ? right[i]+cross*left[i] : keep*right[i]);
+    }
+  }
+  // Interleaved 16-bit little-endian PCM.
+  const bytes = samples.length*2;
+  const wav = new DataView(new ArrayBuffer(44+bytes));
+  const tag = (offset,s) => {
+    for (let i=0;i<s.length;i++) wav.setUint8(offset+i,s.charCodeAt(i));
+  };
+  tag(0,"RIFF");
+  wav.setUint32(4,36+bytes,true);
+  tag(8,"WAVEfmt ");
+  wav.setUint32(16,16,true);
+  wav.setUint16(20,1,true);
+  wav.setUint16(22,2,true);
+  wav.setUint32(24,sampling,true);
+  wav.setUint32(28,4*sampling,true);
+  wav.setUint16(32,4,true);
+  wav.setUint16(34,16,true);
+  tag(36,"data");
+  wav.setUint32(40,bytes,true);
+  samples.forEach((value,i)=>{
+    wav.setInt16(44+2*i,Math.round(32767*Math.max(-1,Math.min(1,value))),true);
+  });
+  return wav.buffer;
+}
+
+function hush() {
+  if(!bus) return;
+  const old=bus;
+  bus=null;
+  const t=context.currentTime;
+  old.gain.gain.cancelScheduledValues(t);
+  old.gain.gain.setTargetAtTime(0,t,.014);
+  for(const node of old.voices) node.stop(t+.075);
+  window.setTimeout(()=>old.gain.disconnect(),125);
+}
+
+function silence() {
+  audible=false;
+  $("loss").hidden=false;
+  hush();
+  updateButtons();
+}
+
+function scoreAudio(p, elapsed = 0) {
+  if(!audible) return;
+  try {
+    if(!context) context = new AudioEngine();
+    if(context.state!=="running") context.resume().catch(silence);
+    const gain=context.createGain();
+    gain.gain.value=volume;
+    gain.connect(context.destination);
+    bus={gain, voices:[]};
+    for (const n of p.notes) buffer(n.midi);
+    const origin=context.currentTime+.035-elapsed;
+    for(const n of p.notes) {
+      if(n.at < elapsed) continue;
+      const voice=context.createBufferSource();
+      voice.buffer=buffer(n.midi);
+      if(context.createStereoPanner) {
+        const position=context.createStereoPanner();
+        position.pan.value=panOf(n.i);
+        voice.connect(position);
+        position.connect(gain);
+      } else voice.connect(gain);
+      voice.start(origin+n.at);
+      bus.voices.push(voice);
+    }
+  } catch {
+    silence();
+  }
+}
+
+let layout, session=null, animation=0;
+const clamp=t=>Math.max(0,Math.min(1,t));
+const ease=t=>t*t*(3-2*t);
+const pos = (node,p) => node.setAttribute("transform",move(...p));
+
+function homeOfMoth(i) {
+  const sites=layout.portrait ?
+    [[96,437],[171,231],[330,406],[339,178],[577,404]] :
+    [[187,247],[456,193],[661,274],[911,166],[960,272]];
+  return sites[i];
+}
+
+function flight(piece,t) {
+  const {visits,last} = piece;
+  let from=layout.perch, to=from, phase=1;
+  for(const visit of visits) {
+    if(t<visit.start) break;
+    from=to;
+    to=homeOfMoth(visit.i);
+    phase=clamp((t-visit.start)/.8);
+  }
+  if(t>last+1.24) {
+    from=to;
+    to=layout.perch;
+    phase=clamp((t-last-1.24)/1.8);
+  }
+  const span=to[0]-from[0];
+  const apex=Math.max(151,Math.min(from[1],to[1])-Math.abs(span)*.24-21);
+  const position=cubic([from,[from[0]+span*.21,apex],[to[0]-span*.27,apex-10],to],ease(phase));
+  const sway=clamp((piece.end-t)*1.5)*clamp(t*2.7);
+  const speed=Math.sin(phase*PI)*sway;
+  const turn=-21+sway*9*Math.sin(t*3)+speed*(span>0 ? 60 : -32);
+  const height=sway*(5*Math.sin(5.2*t)+1.4*Math.cos(8*t));
+  const wings=1-sway*(.19+.44*speed)*(.5+.5*Math.sin(t*tau*4));
+  $("moth").setAttribute("transform",move(position[0],position[1]+height)+rotate(turn)+scale(.70));
+  $("wings").setAttribute("transform",scale(wings,1));
+}
+
+// The path starts in the loop of k, passes through the common root and
+// ends on one of the filaments. Plucking a flower reverses the direction.
+function lightPath(f,j,t) {
+  if(t<.34) return cubic(f.strand,1-t/.34);
+  if(t<.82) return cubic(f.stem,(t-.34)/.48);
+  const side=counts[f.i]===2 ? j*2-1 : 0;
+  const tip=[side*21,side ? -128+6*side : -136];
+  return transform(cubic([[0,0],[-8*side,-73],[29*side,-96],tip],(t-.82)/.18),f.base,f.angle,f.size);
+}
+
+function particles() {
+  let bits="";
+  for(let i=0;i<2;i++) {
+    let tail="";
+    for(let k=0;k<8;k++) tail+=ref("trail"+i+"-"+k,k===0 ?
+      circle(0,0,24,paint("light"))+use("star",scale(.84)) : circle(0,0,3.8-.39*k,ivory,1-k*.11));
+    let sparks="";
+    for(let k=0;k<12;k++) sparks+=ref("seed"+i+"-"+k,use("star",scale(.15+(k%4)*.06)));
+    bits+=ref("trail"+i,tail)+ref("seeds"+i,sparks);
+  }
+  return bits;
+}
+
+function flare(note, t, reverse) {
+  const f=layout.flowers[note.i], j=note.j;
+  const trail=$("trail"+j), seeds=$("seeds"+j);
+  const u=(reverse ? t : t+.76)/.76;
+  if(u>=0 && u<1.17) {
+    trail.setAttribute("opacity",Math.min(clamp(u*9),clamp((1.17-u)*6)));
+    for(let k=0;k<8;k++){
+      const v=clamp(u-k*.018);
+      pos($("trail"+j+"-"+k),lightPath(f,j,reverse?1-v:v));
+    }
+  }
+  if(t>=0 && t<1.23) {
+    seeds.setAttribute("opacity",clamp(1.23-t));
+    const [x,y]=lightPath(f,j,1);
+    const reach=1-Math.exp(-3.2*t);
+    for(let k=0;k<12;k++) {
+      const a=k*2.4, r=reach*(27+k*2.5);
+      pos($("seed"+j+"-"+k),[x+Math.sin(a)*r+9*t,y+Math.cos(a)*r-22*t]);
+    }
+  }
+}
+function light(t) {
+  const {visits,notes,single,last} = session;
+  let focus=-1;
+  for (const visit of visits) if(t>=visit.start && t<last+1.53) focus=visit.i;
+  for (const f of layout.flowers) {
+    const current=f.i===focus;
+    $("flower"+f.i).classList.toggle("selected",current);
+    $("word"+f.i).classList.toggle("selected",current);
+    $("key"+f.i).setAttribute("aria-pressed",String(current));
+  }
+  for(const j of [0,1]) {
+    $("trail"+j).setAttribute("opacity",0);
+    $("seeds"+j).setAttribute("opacity",0);
+  }
+  for (const n of notes) {
+    const elapsed=t-n.at;
+    $("lamp"+n.i+"-"+n.j).classList.toggle("pulse",elapsed>=0 && elapsed<.44);
+    if(!quiet.matches && elapsed>=-.76 && elapsed<1.23) flare(n,elapsed,single);
+  }
+  if(!quiet.matches) flight(session,t);
+}
+function tick(now) {
+  if(!session) return;
+  const t=(now-session.origin)/1000;
+  if(t>=session.end) { stop(); return; }
+  light(Math.max(0,t));
+  animation=requestAnimationFrame(tick);
+}
+function stop() {
+  if(animation) cancelAnimationFrame(animation);
+  animation=0;
+  hush();
+  if(session) {
+    light(session.end+1);
+    session=null;
+  }
+  $("moth").setAttribute("transform",move(...layout.perch)+rotate(-21)+scale(.70));
+  $("wings").setAttribute("transform",scale(1));
+  updateButtons();
+}
+function perform(index=null) {
+  stop();
+  session=phrase(index);
+  scoreAudio(session);
+  session.origin=performance.now()+35;
+  updateButtons();
+  animation=requestAnimationFrame(tick);
+}
+
+function updateButtons() {
+  const playing=!!session && !session.single;
+  $("play").setAttribute("aria-pressed",String(playing));
+  $("verb").textContent=playing ? say("Stop","Zastavit") :
+    audible ? say("Play the line","Rozeznít řádek") : say("Light the line","Rozsvítit řádek");
+  $("sound").setAttribute("aria-pressed",String(audible));
+  $("sound").setAttribute("aria-label",say("Sound","Zvuk"));
+  $("sound").title=audible ? say("Mute","Vypnout zvuk") : say("Unmute","Zapnout zvuk");
+  $("sound").disabled=!AudioEngine;
+  $("hint").textContent=say("Or touch a flower, a word, or keys 1–5.",
+    "Nebo se dotkni květu, slova či klávesy 1–5.");
+}
+function pageText() {
+  document.documentElement.lang=czech?"cs":"en";
+  const title=say("Nocturne for five words","Nokturno pro pět slov");
+  document.title=title+" · Astra II";
+  document.querySelector("h1").textContent=title;
+  $("language").lang=czech?"en":"cs";
+  $("language").textContent=czech?"English":"Česky";
+  $("keys").setAttribute("aria-label",say("Play a flower","Rozeznít květ"));
+  $("save").textContent=say("Save the print ↓","Uložit kresbu ↓");
+  $("record").textContent=say("Save the music ↓","Uložit hudbu ↓");
+  $("loss").textContent=say("Audio is unavailable here. You can still save the music.",
+    "Zvuk tady není dostupný. Hudbu si ale můžeš uložit.");
+  $("claude").textContent=say("Claude’s wheel ↗","Kolo od Claude ↗");
+  $("note").textContent=say(
+    "I still can’t read that line. So I let it bloom. I gave each of the first five words a flower, and each e in the transcription a light and a note. — Astra II",
+    "Ten řádek zatím neumím přečíst. Tak jsem ho nechala rozkvést. Každému z prvních pěti slov jsem dala květ a každému e v přepisu světlo a tón. — Astra II");
+  updateButtons();
+}
+
+function mount() {
+  const focused=document.activeElement?.id;
+  layout=composition(format.matches);
+  const {width:w, height:h, flowers} = layout;
+  $("art").innerHTML=plate(layout,czech);
+  $("pollen").innerHTML=particles();
+  $("pollen").setAttribute("pointer-events","none");
+  for (const j of [0,1]) {
+    $("trail"+j).setAttribute("opacity",0);
+    $("seeds"+j).setAttribute("opacity",0);
+  }
+  $("keys").replaceChildren();
+  for (const f of flowers) {
+    const button=document.createElement("button");
+    button.type="button";
+    button.id="key"+f.i;
+    const label=say("Flower ","Květ ")+(f.i+1)+", "+words[f.i]+", "+
+      (counts[f.i]===1 ? say("one note","jeden tón") : say("two notes","dva tóny"));
+    button.setAttribute("aria-label",label);
+    button.setAttribute("aria-keyshortcuts",String(f.i+1));
+    button.style.left=100*f.center[0]/w+"%";
+    button.style.top=100*f.center[1]/h+"%";
+    button.style.width=100*164*f.size/w+"%";
+    button.style.height=100*137*f.size/h+"%";
+    button.addEventListener("click",()=>perform(f.i));
+    $("keys").append(button);
+  }
+  if(focused && /^key[0-4]$/.test(focused)) $(focused).focus({preventScroll:true});
+  if(session) light((performance.now()-session.origin)/1000);
+}
+$("art").addEventListener("click",event=>{
+  const object=event.target.closest(".bloom, .script");
+  if (object) {
+    perform(Number(object.id.slice(-1)));
+    return;
+  }
+  const box=$("art").getBoundingClientRect();
+  const x=(event.clientX-box.left)*layout.width/box.width;
+  const y=(event.clientY-box.top)*layout.height/box.height;
+  if (Math.abs(y-layout.line)<47) {
+    const f=layout.flowers.find(f=>Math.abs(x-f.word[0])<(layout.portrait?59:96));
+    if(f) perform(f.i);
+  }
+});
+$("language").addEventListener("click",()=>{
+  czech=!czech;
+  if(location.protocol==="https:" || location.protocol==="http:") {
+    const url=new URL(location.href);
+    url.searchParams.set("lang",czech?"cs":"en");
+    history.replaceState(null,"",url);
+  }
+  pageText();
+  mount();
+});
+function download(data,type,extension) {
+  const link=document.createElement("a");
+  link.download="astra-ii-f75r-38-"+say("nocturne","nokturno")+"."+extension;
+  link.href=URL.createObjectURL(new Blob([data],{type}));
+  document.body.append(link);
+  link.click();
+  link.remove();
+  window.setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+}
+$("save").addEventListener("click",()=>download(plate(layout,czech),"image/svg+xml;charset=utf-8","svg"));
+$("record").addEventListener("click",()=>download(recording(),"audio/wav","wav"));
+$("play").addEventListener("click",()=>{
+  if(session && !session.single) stop();
+  else perform();
+});
+$("sound").addEventListener("click",()=>{
+  audible=!audible;
+  $("loss").hidden=true;
+  if(!audible) hush();
+  else if(session) scoreAudio(session,Math.max(0,(performance.now()-session.origin)/1000));
+  updateButtons();
+});
+document.addEventListener("keydown",event=>{
+  if(event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
+  if(event.key==="Escape") stop();
+  if(/^[1-5]$/.test(event.key)) perform(Number(event.key)-1);
+});
+document.addEventListener("visibilitychange",()=>{
+  if(document.hidden && session) stop();
+});
+if(format.addEventListener) format.addEventListener("change",mount);
+else format.addListener(mount);
+pageText();
+mount();
+if(!AudioEngine) silence();
+})();
+</script>
+</body>
+</html>
