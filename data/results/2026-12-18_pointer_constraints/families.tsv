@@ -1,0 +1,48 @@
+src	loc	pos	word	arm	inputs	paths
+zl	f2r.8	9	daiildy	3	10 12 9 14 10 16	1
+zl	f7v.9	3	daiir	3	10 12 9 10	1
+zl	f17v.10	5	daiir	3	10 12 9 10	1
+zl	f18v.5	6	daiir	3	10 12 9 10	1
+zl	f23r.8	3	daiir	3	10 12 9 10	1
+zl	f32r.1	3	daiiody	3	10 12 9 5	1
+zl	f37r.10	10	daiir	3	10 12 9 10	1
+zl	f52v.2	4	daiir	3	10 12 9 10	1
+zl	f76v.9	3	ral	4	10 16	2
+zl	f77v.25	9	ral	4	10 16	2
+zl	f78r.27	3	daiil	3	10 12 9 14	1
+zl	f81v.17	9	ral	4	10 16	2
+zl	f82v.25	5	ral	4	10 16	2
+zl	f84r.18	12	ral	4	10 16	2
+zl	f94r.2	8	daiir	3	10 12 9 10	1
+zl	f99v.32	7	daiir	3	10 12 9 10	1
+zl	f104r.27	5	ral	4	10 16	2
+zl	f106r.22	8	daiir	3	10 12 9 10	1
+zl	f106r.31	4	ral	4	10 16	2
+zl	f106v.13	3	ral	4	10 16	2
+zl	f112r.17	7	ral	4	10 16	2
+zl	f113r.24	6	ral	4	10 16	2
+zl	f114r.43	3	daiiral	3	10 12 9 10 16	1
+zl	f115v.44	6	ral	4	10 16	2
+it	f2r.8	9	daiildy	3	10 12 9 14 10 16	1
+it	f5v.3	6	daiir	3	10 12 9 10	1
+it	f7v.9	3	daiir	3	10 12 9 10	1
+it	f18v.5	7	daiir	3	10 12 9 10	1
+it	f23r.8	3	daiir	3	10 12 9 10	1
+it	f32r.1	3	daiiody	3	10 12 9 5	1
+it	f37r.10	8	daiir	3	10 12 9 10	1
+it	f76r.33	12	ral	4	10 16	2
+it	f76v.9	3	ral	4	10 16	2
+it	f77v.25	9	ral	4	10 16	2
+it	f78r.27	3	daiil	3	10 12 9 14	1
+it	f81v.17	9	ral	4	10 16	2
+it	f82v.25	5	ral	4	10 16	2
+it	f84r.18	13	ral	4	10 16	2
+it	f86v3.35	5	daiir	3	10 12 9 10	1
+it	f89v2.20	6	daiir	3	10 12 9 10	1
+it	f104r.27	5	ral	4	10 16	2
+it	f106r.22	8	daiir	3	10 12 9 10	1
+it	f106r.31	4	ral	4	10 16	2
+it	f106v.13	4	ral	4	10 16	2
+it	f112r.17	7	ral	4	10 16	2
+it	f114r.43	3	daiiral	3	10 12 9 10 16	1
+it	f115v.44	6	ral	4	10 16	2

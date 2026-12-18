@@ -1,0 +1,13 @@
+src	model	subset	total	unforced	P1	P2	P3	P4
+zl	free	all	1478	353	622	33	464	6
+zl	free	single	904	0	466	27	406	5
+zl	free	single_agreed	619	0	295	18	303	3
+zl	conditional	all	1478	314	698	0	466	0
+zl	conditional	single	904	32	466	0	406	0
+zl	conditional	single_agreed	619	21	295	0	303	0
+it	free	all	1415	310	575	33	490	7
+it	free	single	903	0	430	28	439	6
+it	free	single_agreed	619	0	295	18	303	3
+it	conditional	all	1415	271	650	0	494	0
+it	conditional	single	903	34	430	0	439	0
+it	conditional	single_agreed	619	21	295	0	303	0
