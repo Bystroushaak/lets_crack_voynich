@@ -6807,6 +6807,14 @@ cisla = "Three inputs give 626.33/767 expected correct on even ZL spellings afte
 kontrola = "IT 648.67/789 with 647/999 rotations matching or beating. All 4913 alignments for exact collisions. Inputs inferred under the table. Removing the visible two-sign family suppresses correct votes by construction. Earlier state and gap choice remain open."
 
 [[fakt]]
+kod = "I597"
+stav = "⚠"
+sekce = "I"
+fakt = "[At f108r.8.7–9 I594 gives qokar ch okeey from two inputs even with a known start, end, word lengths and visible spaces](../data/results/2026-12-18_pointer_plain_gap/README.md)."
+cisla = "Input 12 on P4 and 13 on P1 both give ch. Both excerpts end on P2/16 at phase 6. With active gaps 481 of 6013 outside ZL excerpts and 417 of 5700 IT admit different inputs at one start."
+kontrola = "The example is on a fitting folio. No outside ZL collision with all gaps active preserves both lengths and end. Allowing continuation across spaces raises ZL coverage to 8706 yet unique readings only from 4831 to 4902."
+
+[[fakt]]
 kod = "I598"
 stav = "⚠"
 sekce = "I"
@@ -6823,9 +6831,41 @@ cisla = "Only 1/2176 phase and gap combinations works in the three-contact versi
 kontrola = "Selected example. ZL comma vs IT dot after ylar. No earlier phase supplied by the manuscript. Net firm pair gain 144 vs 143.18 after matching initials on the same side. At least 8714/9999 shuffled orders match or beat either selected distance on even ZL."
 
 [[fakt]]
+kod = "I600"
+stav = "⚠"
+sekce = "I"
+fakt = "[At P3/1 three following contacts suffice for the tested q spelling to give at most one input sequence per written word and initial row](../data/results/2026-12-18_pointer_q_copy/README.md)."
+cisla = "On outside ZL words 323 fixed-row ambiguities fall to zero with 9 gains and 18 losses among 30147 occurrences. IT has 310 to zero, 10 gains and 18 losses among 30667."
+kontrola = "A starting row is supplied. Keeping every earlier row for isolated words by inspecting the entire remainder still loses 52 linked ZL excerpts with I594. With the three guarded I599 half-turns 486 ZL excerpts retain input conflicts at one start."
+
+[[fakt]]
+kod = "I601"
+stav = "⚠"
+sekce = "I"
+fakt = "[Requiring an exceptional entry to be uniquely readable after ruling out the ordinary row removes the remaining fixed-start conflicts. The order of the manuscript remains poorly predicted](../data/results/2026-12-18_pointer_first_read/README.md)."
+cisla = "Outside ZL 486 conflicts fall to zero with 6300 of 127390 excerpts admitted. IT 437 to zero with 6003 of 127311. ZL complete lines 13/3587 vs 11.26 expected after permutation, IT 15/3694 vs 13.14."
+kontrola = "All 1000 five-word Latin groups returned at known starts. Four distinct orders on f54v.4 preserve initials and work from zero. Even with free word starts, partial edges and every q length, 6050 ZL word occurrences made of available signs cannot follow the scheduled rows."
+
+[[fakt]]
+kod = "I602"
+stav = "⚠"
+sekce = "I"
+fakt = "[The same six written words on f76r.56 can represent six or seven input words with identical hand settings after each visible word](../data/results/2026-12-18_pointer_join/README.md)."
+cisla = "An ending on shedy and a hidden space between she and dy agree. Of 4027 outside ZL excerpts admitting a special ending 3034 also permit identical movements with a hidden input gap. IT 2870/3850."
+kontrola = "With any single recoverable cut per token 40 ZL lines are unique vs 38.54 after preserving initials. All twelve newly unique long lines contain a one-contact half. The ending rule was designed after inspection."
+
+[[fakt]]
 kod = "I603"
 stav = "⚠"
 sekce = "I"
 fakt = "[I599 uninterrupted reading with active gaps finishes 124 of 930 ZL runs against 121.40 after permuting words with the first fixed](../data/results/2026-12-18_pointer_runs/README.md)."
 cisla = "589 words reached beyond the second vs 557.25 expected, tail 0.0943. Hold the first two fixed and expectation rises to 586.41. Unknown initial phase gives 328 complete vs 319.05. Firm runs at zero 54 of 377 vs 59.67."
 kontrola = "All orders within each passage. Random-phase messages written by I599 and read from zero give 503 complete vs 179.32 shuffled. Input groups sampled independently. Tests a fitted writer with every gap active."
+
+[[fakt]]
+kod = "I604"
+stav = "⚠"
+sekce = "I"
+fakt = "[On adjacent lines f76v.13–14 the same last eleven I604 hand settings give both qol sheedy and qol cheedy. A departure from the ordinary row fails to predict the hook](../data/results/2026-12-19_pointer_marked/README.md)."
+cisla = "Masking the bench gives 632/1382 correct ZL predictions vs 891 always ch. Of 983 exceptional entries 362 carry sh vs 357.14 expected after matching page side and remainder. IT 358 vs 353.62. Optional marking adds 1622 ZL excerpts but only three lines."
+kontrola = "Each three-word excerpt has one of 68 starts. The same 18 of 1156 hands before qol allow both spellings. Neither excerpt extends right. Firm agreement and free phase leave 350 sites, only 24 variable under matching. Of 78 pairs two positions apart with matching remainders, 49 match the mark vs 44.73 expected. Both sources describe one manuscript."

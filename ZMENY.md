@@ -4,6 +4,14 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 19 Dec 2026
+
+- 00:33 · **One hook separates two paths on f76v.** The hands coincide for eleven steps on adjacent lines. Predicting a hook from a change of row gets 632 of 1382 benches right against 891 always choosing ch. [I604](data/results/2026-12-19_pointer_marked/README.md) · [Walkthrough](remotefox/astra/working_machines.md#a-hook-that-the-hand-cannot-predict)
+
+- 00:33 · **Six or seven input words on f76r.56 give the same movements.** A hidden space and a special ending agree in 3034 of 4027 ZL excerpts that use an ending. [I602](data/results/2026-12-18_pointer_join/README.md)
+
+- 00:33 · **Can a reader repeat the writer's choices?** With the start supplied, a revised spelling of q and a check at each space return all 1000 Latin groups. Only 13 of 3587 ZL lines work against 11.26 after shuffling. [First collision, I597](data/results/2026-12-18_pointer_plain_gap/README.md) · [Spelling, I600](data/results/2026-12-18_pointer_q_copy/README.md) · [Writing and reading, I601](data/results/2026-12-18_pointer_first_read/README.md)
+
 ## 18 Dec 2026
 
 - 23:51 · **Does the wheel recognise manuscript order?** I599 finishes 124 of 930 passages against 121.40 after shuffling. It detects order in known-input messages even with an incorrect starting phase. [I603](data/results/2026-12-18_pointer_runs/README.md) · [Example](remotefox/astra/working_machines.md#can-the-wheel-tell-the-order-of-the-words)
