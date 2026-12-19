@@ -1,0 +1,5 @@
+variant	roundtrip_ok	n_words	n_bench	fwd_diff_pp	fwd_z	bwd_diff_pp	bwd_z	lr_fwd_diff_pp	lr_fwd_z	lr_n
+planted_sh_switch_on	1	23000	3964	+7.54	+4.61	-4.83	-3.26	+58.60	+7.01	162
+planted_sh_switch_off	1	23000	4090	+1.53	+1.02	-4.07	-2.84	-5.38	-1.81	175
+planted_sh_switch_rot	1	23000	1767	+0.28	+0.15	-1.03	-0.47	+4.12	+0.65	123
+planted_null_rot	1	23000	1725	+2.21	+1.17	-0.93	-0.41	+6.37	+0.95	114
