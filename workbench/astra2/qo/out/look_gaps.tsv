@@ -1,0 +1,13 @@
+strict	policy	pairs	no_turn	groups	splits	best
+0	fixed	117	23	1	1	68
+0	end	117	23	2	2	91
+0	word	117	23	8	6	91
+0	one	117	23	15	4	95
+0	two	117	23	26	3	111
+0	three	117	23	29	0	117
+1	fixed	79	11	1	1	45
+1	end	79	11	2	2	56
+1	word	79	11	8	6	56
+1	one	79	11	13	4	59
+1	two	79	11	21	3	73
+1	three	79	11	24	0	79

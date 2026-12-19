@@ -1,0 +1,9 @@
+path	changes	pointer	first	second	c	d	old	new	delta
+5	5 10 51	1	8	8	o	n	12	1	6
+5	5 10 51	2	1	1	u	u	5	5	0
+5	5 10 51	3	4	15	m	i	7	5	15
+5	5 10 51	4	1	11	f	s	14		
+6	5 10 50	1	8	8	o	n	12	1	6
+6	5 10 50	2	1	1	u	u	5	5	0
+6	5 10 50	3	4	15	m	i	7	5	15
+6	5 10 50	4	1	1	f	i	14	4	7

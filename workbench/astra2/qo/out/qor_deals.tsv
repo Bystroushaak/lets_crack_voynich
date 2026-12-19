@@ -1,0 +1,11 @@
+key	panel	indicator	quarters	use_word	eligible	actual	median	minimum	maximum	at_least	total
+qor	plant	arrow	0	0	68	272	190	148	230	0	999
+qor	plant	q	0	0	68	272	183	142	215	0	999
+qor	held	arrow	0	0	24	24	19	8	27	94	999
+qor	held	arrow	0	1	24	4	3	0	8	473	999
+qor	held	arrow	1	0	24	24	19	8	27	94	999
+qor	held	arrow	1	1	24	4	3	0	8	473	999
+qor	held	q	0	0	24	21	18	8	27	261	999
+qor	held	q	0	1	24	8	5	0	8	144	999
+qor	held	q	1	0	24	21	18	8	27	261	999
+qor	held	q	1	1	24	8	5	0	8	144	999

@@ -1,0 +1,25 @@
+table	terms	d	k	forms
+0	a aiin d e k l o sh t y	1	1	qok|e|e|d|y qo|k|e|e|d|y q|o|k|e|e|d|y
+1	a aiin d e k l o she t y	1	1	qok|e|e|d|y qo|k|e|e|d|y q|o|k|e|e|d|y
+2	a aiin d e ke l o sh t y	1	0	qo|ke|e|d|y qok|e|e|d|y q|o|ke|e|d|y
+3	a aiin d e ke l o she t y	1	0	qo|ke|e|d|y qok|e|e|d|y q|o|ke|e|d|y
+4	a aiin d e kee l o sh t y	1	0	qo|kee|d|y q|o|kee|d|y qok|e|e|d|y
+5	a aiin d e kee l o she t y	1	0	qo|kee|d|y q|o|kee|d|y qok|e|e|d|y
+6	a aiin d e l o sh t y	1	0	qok|e|e|d|y
+7	a aiin d e l o she t y	1	0	qok|e|e|d|y
+8	aiin al d e k o sh t y	1	1	qok|e|e|d|y qo|k|e|e|d|y q|o|k|e|e|d|y
+9	aiin al d e k o she t y	1	1	qok|e|e|d|y qo|k|e|e|d|y q|o|k|e|e|d|y
+10	aiin al d e ke o sh t y	1	0	qo|ke|e|d|y qok|e|e|d|y q|o|ke|e|d|y
+11	aiin al d e ke o she t y	1	0	qo|ke|e|d|y qok|e|e|d|y q|o|ke|e|d|y
+12	aiin al d e kee o sh t y	1	0	qo|kee|d|y q|o|kee|d|y qok|e|e|d|y
+13	aiin al d e kee o she t y	1	0	qo|kee|d|y q|o|kee|d|y qok|e|e|d|y
+14	aiin al d e o sh t y	1	0	qok|e|e|d|y
+15	aiin al d e o she t y	1	0	qok|e|e|d|y
+16	aiin al daiin dy e k o sh t y	0	1	qok|e|e|dy qo|k|e|e|dy q|o|k|e|e|dy
+17	aiin al daiin dy e k o she t y	0	1	qok|e|e|dy qo|k|e|e|dy q|o|k|e|e|dy
+18	aiin al daiin dy e ke o sh t y	0	0	qo|ke|e|dy qok|e|e|dy q|o|ke|e|dy
+19	aiin al daiin dy e ke o she t y	0	0	qo|ke|e|dy qok|e|e|dy q|o|ke|e|dy
+20	aiin al daiin dy e kee o sh t y	0	0	qo|kee|dy q|o|kee|dy qok|e|e|dy
+21	aiin al daiin dy e kee o she t y	0	0	qo|kee|dy q|o|kee|dy qok|e|e|dy
+22	aiin al daiin dy e o sh t y	0	0	qok|e|e|dy
+23	aiin al daiin dy e o she t y	0	0	qok|e|e|dy

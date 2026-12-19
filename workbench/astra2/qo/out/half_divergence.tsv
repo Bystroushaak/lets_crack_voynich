@@ -1,0 +1,33 @@
+locus	start	end	text	mask	off	active	available
+f58v.20	4	6	qokeey otal chol	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f75v.45	8	10	qokeey qokeey otey	274	0	0	1 4 8
+f75v.45	9	10	qokeey otey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f79v.24	6	8	chedy qokeey oteey	130018	0	1	1 5 6 7 8 9 11 12 13 14 15 16
+f79v.24	7	8	qokeey oteey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f80r.37	1	7	sol olkeeey otar orchey qokeey ltalor olor	144456	0	0	3 6 10 12 13 17
+f80r.37	2	7	olkeeey otar orchey qokeey ltalor olor	144744	0	0	3 5 6 8 10 12 13 17
+f80r.37	3	7	otar orchey qokeey ltalor olor	212330	0	0	1 3 5 6 8 10 11 12 13 16 17
+f80r.37	4	7	orchey qokeey ltalor olor	245114	0	0	1 3 4 5 6 8 10 11 12 13 15 16 17
+f82r.24	4	9	sal raiin qokeey lkeey qokeey raiin	261119	1	1	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17
+f82r.24	4	10	sal raiin qokeey lkeey qokeey raiin ydy	261119	1	1	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17
+f82r.30	4	7	qoteey shedy qokeey lshedy	262015	1	1	1 2 3 4 5 6 8 9 10 11 12 13 14 15 16 17
+f82r.30	4	8	qoteey shedy qokeey lshedy qokeedy	262015	1	1	1 2 3 4 5 6 8 9 10 11 12 13 14 15 16 17
+f83v.7	1	2	qokeey oteey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f83v.14	5	6	qolchdy qol	512	0	0	9
+f83v.14	5	7	qolchdy qol rchedy	512	0	0	9
+f83v.14	5	8	qolchdy qol rchedy cheol	512	0	0	9
+f84r.13	2	4	chedy qokeey otedy	130018	0	1	1 5 6 7 8 9 11 12 13 14 15 16
+f84r.13	3	4	qokeey otedy	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f84v.5	1	2	qokeey oteedy	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f84v.5	1	3	qokeey oteedy shedy	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f100r.13	3	4	qokeey oteey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f102r2.10	8	8	qkeeey	261631	1	1	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16 17
+f107v.12	1	3	qokeey lcheol chol	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f111v.6	3	7	oteedy cheal qokeey lkeey chol	23986	0	1	1 4 5 7 8 10 11 12 14
+f111v.6	4	7	cheal qokeey lkeey chol	253938	0	1	1 4 5 6 7 8 9 10 11 12 14 15 16 17
+f111v.6	5	7	qokeey lkeey chol	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f112r.11	4	5	qokeey otey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f112r.11	4	6	qokeey otey qokeey	262142	0	1	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+f114v.33	2	6	sheey oaiin sheol qoteey qokeeedy	262127	1	1	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17
+f114v.33	3	6	oaiin sheol qoteey qokeeedy	262127	1	1	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17
+f114v.33	4	6	sheol qoteey qokeeedy	262127	1	1	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17

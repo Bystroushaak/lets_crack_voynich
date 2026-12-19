@@ -1,0 +1,2561 @@
+key	panel	line	sign	left	words	usable	indicator	quarters	use_word	eligible	starts	n	at	reading	decoded	next
+item	remotefox	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	q	0	1	1	0	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+item	remotefox	f66r.50	y	rary	9	9	q	1	1	1	0	0				pdaiin
+item	remotefox	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+item	remotefox	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+item	remotefox	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+item	remotefox	f66r.51	o	rary	9	9	arrow	0	1	1	0	0				sair
+item	remotefox	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+item	remotefox	f66r.51	o	rary	9	9	arrow	1	1	1	0	0				sair
+item	remotefox	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+item	remotefox	f66r.51	o	rary	9	9	q	0	1	1	0	0				sair
+item	remotefox	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+item	remotefox	f66r.51	o	rary	9	9	q	1	1	1	0	0				sair
+item	remotefox	f66r.52	s	sals	9	9	free	0	0	1	68	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	free	1	0	1	272	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	arrow	0	0	1	4	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	arrow	0	1	1	4	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	arrow	1	0	1	16	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	arrow	1	1	1	4	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	q	0	0	1	4	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	q	0	1	1	4	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	q	1	0	1	16	0				ykshedy
+item	remotefox	f66r.52	s	sals	9	9	q	1	1	1	4	0				ykshedy
+item	remotefox	f66r.53	sh	sals	10	9	free	0	0	1	68	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	free	1	0	1	272	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	arrow	0	0	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	arrow	0	1	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	arrow	1	0	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	arrow	1	1	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	q	0	0	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	q	0	1	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	q	1	0	0	0	0				shdy
+item	remotefox	f66r.53	sh	sals	10	9	q	1	1	0	0	0				shdy
+item	remotefox	f66r.54	y	qor	8	8	free	0	0	1	68	1	2/13 3/13 4/13 5/13 6/13 7/13 8/13 10/13 11/13 12/13 13/13 14/13 46/13 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 67/13 68/13	qokeeody	anai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	free	1	0	1	272	1	1/30 2/13 2/30 3/13 3/30 4/13 4/30 5/13 5/30 6/13 6/30 7/13 7/30 8/13 8/30 9/30 10/13 10/30 11/13 11/30 12/13 12/30 13/13 13/30 14/13 14/30 15/30 15/47 16/30 16/47 17/30 17/47 18/30 18/47 19/30 19/47 20/30 20/47 21/30 21/47 22/30 22/47 23/30 23/47 24/30 24/47 25/30 25/47 26/30 26/47 27/30 27/47 28/30 28/47 29/30 29/47 30/30 30/47 31/30 31/47 32/47 32/64 33/47 33/64 34/47 34/64 35/47 35/64 36/47 36/64 37/47 37/64 38/47 38/64 39/47 39/64 40/47 40/64 41/47 41/64 42/47 42/64 43/47 43/64 44/47 44/64 45/47 45/64 46/13 46/47 46/64 47/47 47/64 48/47 48/64 49/13 49/64 50/13 50/64 51/13 51/64 52/13 52/64 53/13 54/13 54/64 55/13 55/64 56/13 56/64 57/13 57/64 58/13 58/64 59/13 59/64 60/13 60/64 61/13 61/64 62/13 62/64 63/13 63/64 64/13 64/64 65/13 65/64 66/13 66/30 67/13 67/30 68/13 68/30	qokeeody	dcuaed	qokeody
+item	remotefox	f66r.54	y	qor	8	8	arrow	0	0	1	4	1	49/13 66/13	qokeeody	scuaed	qokeody
+item	remotefox	f66r.54	y	qor	8	8	arrow	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	arrow	1	0	1	16	1	15/30 15/47 32/47 32/64 49/13 49/64 66/13 66/30	qokeeody	snai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	arrow	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	q	0	0	1	4	1	51/13 68/13	qokeeody	gcuaed	qokeody
+item	remotefox	f66r.54	y	qor	8	8	q	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	q	1	0	1	16	1	17/30 17/47 34/47 34/64 51/13 51/64 68/13 68/30	qokeeody	gnai	qokeody
+item	remotefox	f66r.54	y	qor	8	8	q	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	remotefox	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	q	0	1	1	3	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+item	remotefox	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+item	remotefox	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	arrow	0	1	1	3	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+item	remotefox	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+item	remotefox	f66r.57	f	dary	10	2	free	0	0	1	68	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	free	1	0	1	272	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	arrow	0	0	1	2	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	arrow	0	1	1	0	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	arrow	1	0	1	8	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	arrow	1	1	1	0	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	q	0	0	1	2	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	q	0	1	1	0	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	q	1	0	1	8	0				tocpheey
+item	remotefox	f66r.57	f	dary	10	2	q	1	1	1	0	0				tocpheey
+item	remotefox	f66r.58	@169;	dary	10	0	free	0	0	0	68	0				
+item	remotefox	f66r.58	@169;	dary	10	0	free	1	0	0	272	0				
+item	remotefox	f66r.58	@169;	dary	10	0	arrow	0	0	0	4	0				
+item	remotefox	f66r.58	@169;	dary	10	0	arrow	0	1	0	0	0				
+item	remotefox	f66r.58	@169;	dary	10	0	arrow	1	0	0	16	0				
+item	remotefox	f66r.58	@169;	dary	10	0	arrow	1	1	0	0	0				
+item	remotefox	f66r.58	@169;	dary	10	0	q	0	0	0	4	0				
+item	remotefox	f66r.58	@169;	dary	10	0	q	0	1	0	0	0				
+item	remotefox	f66r.58	@169;	dary	10	0	q	1	0	0	16	0				
+item	remotefox	f66r.58	@169;	dary	10	0	q	1	1	0	0	0				
+item	remotefox	f66r.59	x	ykeol	9	4	free	0	0	1	68	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	free	1	0	1	272	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	arrow	0	0	1	4	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	arrow	0	1	1	0	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	arrow	1	0	1	16	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	arrow	1	1	1	0	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	q	0	0	1	4	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	q	0	1	1	0	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	q	1	0	1	16	0				qocheky
+item	remotefox	f66r.59	x	ykeol	9	4	q	1	1	1	0	0				qocheky
+item	remotefox	f66r.60	air	ykeol	9	4	free	0	0	1	68	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	free	1	0	1	272	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	arrow	0	0	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	arrow	0	1	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	arrow	1	0	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	arrow	1	1	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	q	0	0	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	q	0	1	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	q	1	0	0	0	0				shor
+item	remotefox	f66r.60	air	ykeol	9	4	q	1	1	0	0	0				shor
+item	remotefox	f66r.61	d	saly	9	9	free	0	0	1	68	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	free	1	0	1	272	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	arrow	0	0	1	4	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	arrow	0	1	1	1	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	arrow	1	0	1	16	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	arrow	1	1	1	1	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	q	0	0	1	4	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	q	0	1	1	0	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	q	1	0	1	16	0				qokchey
+item	remotefox	f66r.61	d	saly	9	9	q	1	1	1	0	0				qokchey
+item	remotefox	f66r.62	sh	saly	9	9	free	0	0	1	68	1	1/13 3/13 4/13 5/13 6/13 7/13 8/13 9/13 10/13 11/13 12/13 13/13 14/13 15/13 17/13 18/13 20/13 21/13 22/13 23/13 24/13 25/13 26/13 27/13 28/13 29/13 30/13 31/13 32/13 34/13 35/13 37/13 38/13 39/13 40/13 41/13 42/13 43/13 44/13 45/13 46/13 47/13 48/13 49/13 51/13 52/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 68/13	ol	al	cheeky
+item	remotefox	f66r.62	sh	saly	9	9	free	1	0	1	272	1	1/13 1/30 1/47 1/64 3/13 3/30 3/47 3/64 4/13 4/30 4/47 4/64 5/13 5/30 5/47 5/64 6/13 6/30 6/47 6/64 7/13 7/30 7/47 7/64 8/13 8/30 8/47 8/64 9/13 9/30 9/47 9/64 10/13 10/30 10/47 10/64 11/13 11/30 11/47 11/64 12/13 12/30 12/47 12/64 13/13 13/30 13/47 13/64 14/13 14/30 14/47 14/64 15/13 15/30 15/47 15/64 17/13 17/30 17/47 17/64 18/13 18/30 18/47 18/64 20/13 20/30 20/47 20/64 21/13 21/30 21/47 21/64 22/13 22/30 22/47 22/64 23/13 23/30 23/47 23/64 24/13 24/30 24/47 24/64 25/13 25/30 25/47 25/64 26/13 26/30 26/47 26/64 27/13 27/30 27/47 27/64 28/13 28/30 28/47 28/64 29/13 29/30 29/47 29/64 30/13 30/30 30/47 30/64 31/13 31/30 31/47 31/64 32/13 32/30 32/47 32/64 34/13 34/30 34/47 34/64 35/13 35/30 35/47 35/64 37/13 37/30 37/47 37/64 38/13 38/30 38/47 38/64 39/13 39/30 39/47 39/64 40/13 40/30 40/47 40/64 41/13 41/30 41/47 41/64 42/13 42/30 42/47 42/64 43/13 43/30 43/47 43/64 44/13 44/30 44/47 44/64 45/13 45/30 45/47 45/64 46/13 46/30 46/47 46/64 47/13 47/30 47/47 47/64 48/13 48/30 48/47 48/64 49/13 49/30 49/47 49/64 51/13 51/30 51/47 51/64 52/13 52/30 52/47 52/64 53/64 54/13 54/30 54/47 54/64 55/13 55/30 55/47 55/64 56/13 56/30 56/47 56/64 57/13 57/30 57/47 57/64 58/13 58/30 58/47 58/64 59/13 59/30 59/47 59/64 60/13 60/30 60/47 60/64 61/13 61/30 61/47 61/64 62/13 62/30 62/47 62/64 63/13 63/30 63/47 63/64 64/13 64/30 64/47 64/64 65/13 65/30 65/47 65/64 66/13 66/30 66/47 66/64 68/13 68/30 68/47 68/64	ol	al	cheeky
+item	remotefox	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+item	remotefox	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+item	remotefox	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	arrow	0	1	1	4	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	arrow	1	1	1	4	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	q	0	1	1	4	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+item	remotefox	f66r.63	y	salf	9	9	q	1	1	1	4	0				pchof
+item	remotefox	f66r.64	f	salf	10	9	free	0	0	1	68	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	free	1	0	1	272	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	arrow	0	0	1	2	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	arrow	0	1	1	2	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	arrow	1	0	1	8	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	arrow	1	1	1	4	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	q	0	0	1	2	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	q	0	1	1	1	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	q	1	0	1	8	0				dalcheeeky
+item	remotefox	f66r.64	f	salf	10	9	q	1	1	1	2	0				dalcheeeky
+item	remotefox	f66r.65	f	fary	10	10	free	0	0	1	68	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	free	1	0	1	272	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	arrow	0	0	1	2	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	arrow	0	1	1	0	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	arrow	1	0	1	8	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	arrow	1	1	1	0	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	q	0	0	1	2	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	q	0	1	1	0	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	q	1	0	1	8	0				dorshedy
+item	remotefox	f66r.65	f	fary	10	10	q	1	1	1	0	0				dorshedy
+item	remotefox	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+item	remotefox	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+item	remotefox	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+item	remotefox	f66r.66	y	fary	7	7	arrow	0	1	1	0	0				shor
+item	remotefox	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+item	remotefox	f66r.66	y	fary	7	7	arrow	1	1	1	0	0				shor
+item	remotefox	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+item	remotefox	f66r.66	y	fary	7	7	q	0	1	1	0	0				shor
+item	remotefox	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+item	remotefox	f66r.66	y	fary	7	7	q	1	1	1	0	0				shor
+item	remotefox	f66r.67	d	qotesy	9	8	free	0	0	1	68	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	free	1	0	1	272	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	arrow	0	0	1	4	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	arrow	0	1	1	0	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	arrow	1	0	1	16	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	arrow	1	1	1	0	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	q	0	0	1	4	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	q	0	1	1	0	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	q	1	0	1	16	0				psheody
+item	remotefox	f66r.67	d	qotesy	9	8	q	1	1	1	0	0				psheody
+item	remotefox	f66r.68	s	qotesy	12	11	free	0	0	1	68	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	free	1	0	1	272	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	arrow	0	0	1	4	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	arrow	0	1	1	0	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	arrow	1	0	1	16	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	arrow	1	1	1	0	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	q	0	0	1	4	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	q	0	1	1	0	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	q	1	0	1	16	0				sair
+item	remotefox	f66r.68	s	qotesy	12	11	q	1	1	1	0	0				sair
+item	remotefox	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	21/13	tosheo	gta	qokaldy
+item	remotefox	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	4/64 21/13 38/30 55/47	tosheo	gta	qokaldy
+item	remotefox	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+item	remotefox	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+item	remotefox	f66r.70	e	ykaly	11	11	free	0	0	1	68	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	free	1	0	1	272	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+item	remotefox	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+item	remotefox	f66r.71	@172;	ykaly	10	0	free	0	0	0	68	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	free	1	0	0	272	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	arrow	0	0	0	4	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	arrow	0	1	0	0	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	arrow	1	0	0	16	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	arrow	1	1	0	0	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	q	0	0	0	4	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	q	0	1	0	0	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	q	1	0	0	16	0				
+item	remotefox	f66r.71	@172;	ykaly	10	0	q	1	1	0	0	0				
+item	remotefox	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+item	remotefox	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+item	remotefox	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	q	0	1	1	0	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+item	remotefox	f66r.73	t	doly	10	10	q	1	1	1	0	0				ysheeod
+item	remotefox	f66r.74	@195;	saiin	9	9	free	0	0	1	68	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	free	1	0	1	272	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	arrow	0	1	1	4	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	arrow	1	1	1	4	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	q	0	0	1	4	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	q	0	1	1	4	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	q	1	0	1	16	0				ydaiin
+item	remotefox	f66r.74	@195;	saiin	9	9	q	1	1	1	4	0				ydaiin
+item	remotefox	f66r.75	l	saiin	11	11	free	0	0	1	68	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	free	1	0	1	272	1	53/30	tcheo	msa	sheor
+item	remotefox	f66r.75	l	saiin	11	11	arrow	0	0	1	4	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	arrow	0	1	1	4	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	arrow	1	0	1	16	1	53/30	tcheo	msa	sheor
+item	remotefox	f66r.75	l	saiin	11	11	arrow	1	1	1	4	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	q	0	0	1	4	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	q	0	1	1	4	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	q	1	0	1	16	0				tcheo
+item	remotefox	f66r.75	l	saiin	11	11	q	1	1	1	4	0				tcheo
+item	remotefox	f66r.76	r	qokal	9	9	free	0	0	1	68	2	12/13	daiin sheol	ital	qocthedy
+item	remotefox	f66r.76	r	qokal	9	9	free	1	0	1	272	2	12/13	daiin sheol	ital	qocthedy
+item	remotefox	f66r.76	r	qokal	9	9	arrow	0	0	1	4	1	4/13	daiin	ec	sheol
+item	remotefox	f66r.76	r	qokal	9	9	arrow	0	1	1	1	0				daiin
+item	remotefox	f66r.76	r	qokal	9	9	arrow	1	0	1	16	1	4/13	daiin	ec	sheol
+item	remotefox	f66r.76	r	qokal	9	9	arrow	1	1	1	1	0				daiin
+item	remotefox	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+item	remotefox	f66r.76	r	qokal	9	9	q	0	1	1	1	0				daiin
+item	remotefox	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+item	remotefox	f66r.76	r	qokal	9	9	q	1	1	1	1	0				daiin
+item	remotefox	f66r.77	t	qokal	10	10	free	0	0	1	68	2	49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13	qokey ar	scob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/30 2/30 3/30 4/30 5/30 6/30 7/30 8/30 9/30 10/30 11/30 12/30 13/30 14/30 15/47 16/47 17/47 18/47 19/47 20/47 21/47 22/47 23/47 24/47 25/47 26/47 27/47 28/47 29/47 30/47 31/47 32/64 33/64 34/64 35/64 36/64 37/64 38/64 39/64 40/64 41/64 42/64 43/64 44/64 45/64 46/64 47/64 48/64 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/30 67/30 68/30	qokey ar	dcob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	62/13	qokey ar	ocob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	arrow	0	1	1	1	0				qokey
+item	remotefox	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/30 28/47 45/64 62/13	qokey ar	ocob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	arrow	1	1	1	1	0				qokey
+item	remotefox	f66r.77	t	qokal	10	10	q	0	0	1	4	2	55/13	qokey ar	rcob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	q	0	1	1	1	0				qokey
+item	remotefox	f66r.77	t	qokal	10	10	q	1	0	1	16	2	4/30 21/47 38/64 55/13	qokey ar	rcob	olkeol
+item	remotefox	f66r.77	t	qokal	10	10	q	1	1	1	1	0				qokey
+item	remotefox	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	remotefox	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	remotefox	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+item	remotefox	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+item	remotefox	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+item	remotefox	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+item	remotefox	f66r.78	o	qolsa	9	9	q	0	0	1	4	2	31/13	dor aiin	raoc	sheeol
+item	remotefox	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+item	remotefox	f66r.78	o	qolsa	9	9	q	1	0	1	16	2	31/13	dor aiin	raoc	sheeol
+item	remotefox	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+item	remotefox	f66r.79	x	qolsa	8	8	free	0	0	1	68	1	57/13	sheol	tal	oteey
+item	remotefox	f66r.79	x	qolsa	8	8	free	1	0	1	272	1	57/13	sheol	tal	oteey
+item	remotefox	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	1	57/13	sheol	tal	oteey
+item	remotefox	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+item	remotefox	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	1	57/13	sheol	tal	oteey
+item	remotefox	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+item	remotefox	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+item	remotefox	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+item	remotefox	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+item	remotefox	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+item	remotefox	f66r.80	p	raral	9	9	free	0	0	1	68	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	remotefox	f66r.80	p	raral	9	9	free	1	0	1	272	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	remotefox	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	arrow	1	1	1	1	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	q	0	1	1	2	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+item	remotefox	f66r.80	p	raral	9	9	q	1	1	1	2	0				daiin
+item	remotefox	f66r.81	d	raral	5	5	free	0	0	1	68	1	21/13 22/13 45/13 52/13 60/13	lchey	lsn	lkeedy
+item	remotefox	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/30 4/64 5/64 9/30 11/47 18/47 21/13 22/13 26/47 28/64 35/64 38/30 39/30 43/64 45/13 52/13 55/47 56/47 60/13 62/30	lchey	lso	lkeedy
+item	remotefox	f66r.81	d	raral	5	5	arrow	0	0	1	4	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	arrow	0	1	1	4	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	arrow	1	0	1	16	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	arrow	1	1	1	4	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	q	0	0	1	4	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	q	0	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	remotefox	f66r.81	d	raral	5	5	q	1	0	1	16	0				lchey
+item	remotefox	f66r.81	d	raral	5	5	q	1	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	paper	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	q	0	1	1	0	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+item	paper	f66r.50	y	rary	9	9	q	1	1	1	0	0				pdaiin
+item	paper	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+item	paper	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+item	paper	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+item	paper	f66r.51	o	rary	9	9	arrow	0	1	1	0	0				sair
+item	paper	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+item	paper	f66r.51	o	rary	9	9	arrow	1	1	1	0	0				sair
+item	paper	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+item	paper	f66r.51	o	rary	9	9	q	0	1	1	0	0				sair
+item	paper	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+item	paper	f66r.51	o	rary	9	9	q	1	1	1	0	0				sair
+item	paper	f66r.52	s	sals	9	9	free	0	0	1	68	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	free	1	0	1	272	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	arrow	0	0	1	4	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	arrow	0	1	1	4	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	arrow	1	0	1	16	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	arrow	1	1	1	4	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	q	0	0	1	4	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	q	0	1	1	4	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	q	1	0	1	16	0				ykshedy
+item	paper	f66r.52	s	sals	9	9	q	1	1	1	4	0				ykshedy
+item	paper	f66r.53	sh	sals	10	9	free	0	0	1	68	0				shdy
+item	paper	f66r.53	sh	sals	10	9	free	1	0	1	272	0				shdy
+item	paper	f66r.53	sh	sals	10	9	arrow	0	0	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	arrow	0	1	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	arrow	1	0	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	arrow	1	1	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	q	0	0	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	q	0	1	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	q	1	0	0	0	0				shdy
+item	paper	f66r.53	sh	sals	10	9	q	1	1	0	0	0				shdy
+item	paper	f66r.54	y	qor	8	8	free	0	0	1	68	1	2/13 3/13 4/13 5/13 6/13 7/13 8/13 10/13 11/13 12/13 13/13 14/13 46/13 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 67/13 68/13	qokeeody	anai	qokeody
+item	paper	f66r.54	y	qor	8	8	free	1	0	1	272	1	1/30 2/13 2/30 3/13 3/30 4/13 4/30 5/13 5/30 6/13 6/30 7/13 7/30 8/13 8/30 9/30 10/13 10/30 11/13 11/30 12/13 12/30 13/13 13/30 14/13 14/30 15/30 15/47 16/30 16/47 17/30 17/47 18/30 18/47 19/30 19/47 20/30 20/47 21/30 21/47 22/30 22/47 23/30 23/47 24/30 24/47 25/30 25/47 26/30 26/47 27/30 27/47 28/30 28/47 29/30 29/47 30/30 30/47 31/30 31/47 32/47 32/64 33/47 33/64 34/47 34/64 35/47 35/64 36/47 36/64 37/47 37/64 38/47 38/64 39/47 39/64 40/47 40/64 41/47 41/64 42/47 42/64 43/47 43/64 44/47 44/64 45/47 45/64 46/13 46/47 46/64 47/47 47/64 48/47 48/64 49/13 49/64 50/13 50/64 51/13 51/64 52/13 52/64 53/13 54/13 54/64 55/13 55/64 56/13 56/64 57/13 57/64 58/13 58/64 59/13 59/64 60/13 60/64 61/13 61/64 62/13 62/64 63/13 63/64 64/13 64/64 65/13 65/64 66/13 66/30 67/13 67/30 68/13 68/30	qokeeody	dcuaed	qokeody
+item	paper	f66r.54	y	qor	8	8	arrow	0	0	1	4	1	49/13 66/13	qokeeody	scuaed	qokeody
+item	paper	f66r.54	y	qor	8	8	arrow	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	paper	f66r.54	y	qor	8	8	arrow	1	0	1	16	1	15/30 15/47 32/47 32/64 49/13 49/64 66/13 66/30	qokeeody	snai	qokeody
+item	paper	f66r.54	y	qor	8	8	arrow	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	paper	f66r.54	y	qor	8	8	q	0	0	1	4	1	51/13 68/13	qokeeody	gcuaed	qokeody
+item	paper	f66r.54	y	qor	8	8	q	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	paper	f66r.54	y	qor	8	8	q	1	0	1	16	1	17/30 17/47 34/47 34/64 51/13 51/64 68/13 68/30	qokeeody	gnai	qokeody
+item	paper	f66r.54	y	qor	8	8	q	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	paper	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	q	0	1	1	3	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+item	paper	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+item	paper	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+item	paper	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+item	paper	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+item	paper	f66r.56	o	qor	3	3	arrow	0	1	1	3	0				dsheol
+item	paper	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+item	paper	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+item	paper	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+item	paper	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+item	paper	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+item	paper	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+item	paper	f66r.57	f	dary	10	2	free	0	0	1	68	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	free	1	0	1	272	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	arrow	0	0	1	2	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	arrow	0	1	1	0	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	arrow	1	0	1	8	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	arrow	1	1	1	0	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	q	0	0	1	2	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	q	0	1	1	0	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	q	1	0	1	8	0				tocpheey
+item	paper	f66r.57	f	dary	10	2	q	1	1	1	0	0				tocpheey
+item	paper	f66r.58	@169;	dary	10	0	free	0	0	0	68	0				
+item	paper	f66r.58	@169;	dary	10	0	free	1	0	0	272	0				
+item	paper	f66r.58	@169;	dary	10	0	arrow	0	0	0	4	0				
+item	paper	f66r.58	@169;	dary	10	0	arrow	0	1	0	0	0				
+item	paper	f66r.58	@169;	dary	10	0	arrow	1	0	0	16	0				
+item	paper	f66r.58	@169;	dary	10	0	arrow	1	1	0	0	0				
+item	paper	f66r.58	@169;	dary	10	0	q	0	0	0	4	0				
+item	paper	f66r.58	@169;	dary	10	0	q	0	1	0	0	0				
+item	paper	f66r.58	@169;	dary	10	0	q	1	0	0	16	0				
+item	paper	f66r.58	@169;	dary	10	0	q	1	1	0	0	0				
+item	paper	f66r.59	x	ykeol	9	4	free	0	0	1	68	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	free	1	0	1	272	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	arrow	0	0	1	4	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	arrow	0	1	1	0	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	arrow	1	0	1	16	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	arrow	1	1	1	0	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	q	0	0	1	4	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	q	0	1	1	0	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	q	1	0	1	16	0				qocheky
+item	paper	f66r.59	x	ykeol	9	4	q	1	1	1	0	0				qocheky
+item	paper	f66r.60	air	ykeol	9	4	free	0	0	1	68	0				shor
+item	paper	f66r.60	air	ykeol	9	4	free	1	0	1	272	0				shor
+item	paper	f66r.60	air	ykeol	9	4	arrow	0	0	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	arrow	0	1	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	arrow	1	0	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	arrow	1	1	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	q	0	0	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	q	0	1	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	q	1	0	0	0	0				shor
+item	paper	f66r.60	air	ykeol	9	4	q	1	1	0	0	0				shor
+item	paper	f66r.61	d	saly	9	9	free	0	0	1	68	0				qokchey
+item	paper	f66r.61	d	saly	9	9	free	1	0	1	272	0				qokchey
+item	paper	f66r.61	d	saly	9	9	arrow	0	0	1	4	0				qokchey
+item	paper	f66r.61	d	saly	9	9	arrow	0	1	1	1	0				qokchey
+item	paper	f66r.61	d	saly	9	9	arrow	1	0	1	16	0				qokchey
+item	paper	f66r.61	d	saly	9	9	arrow	1	1	1	1	0				qokchey
+item	paper	f66r.61	d	saly	9	9	q	0	0	1	4	0				qokchey
+item	paper	f66r.61	d	saly	9	9	q	0	1	1	0	0				qokchey
+item	paper	f66r.61	d	saly	9	9	q	1	0	1	16	0				qokchey
+item	paper	f66r.61	d	saly	9	9	q	1	1	1	0	0				qokchey
+item	paper	f66r.62	sh	saly	9	9	free	0	0	1	68	1	1/13 3/13 4/13 5/13 6/13 7/13 8/13 9/13 10/13 11/13 12/13 13/13 14/13 15/13 17/13 18/13 20/13 21/13 22/13 23/13 24/13 25/13 26/13 27/13 28/13 29/13 30/13 31/13 32/13 34/13 35/13 37/13 38/13 39/13 40/13 41/13 42/13 43/13 44/13 45/13 46/13 47/13 48/13 49/13 51/13 52/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 68/13	ol	al	cheeky
+item	paper	f66r.62	sh	saly	9	9	free	1	0	1	272	1	1/13 1/30 1/47 1/64 3/13 3/30 3/47 3/64 4/13 4/30 4/47 4/64 5/13 5/30 5/47 5/64 6/13 6/30 6/47 6/64 7/13 7/30 7/47 7/64 8/13 8/30 8/47 8/64 9/13 9/30 9/47 9/64 10/13 10/30 10/47 10/64 11/13 11/30 11/47 11/64 12/13 12/30 12/47 12/64 13/13 13/30 13/47 13/64 14/13 14/30 14/47 14/64 15/13 15/30 15/47 15/64 17/13 17/30 17/47 17/64 18/13 18/30 18/47 18/64 20/13 20/30 20/47 20/64 21/13 21/30 21/47 21/64 22/13 22/30 22/47 22/64 23/13 23/30 23/47 23/64 24/13 24/30 24/47 24/64 25/13 25/30 25/47 25/64 26/13 26/30 26/47 26/64 27/13 27/30 27/47 27/64 28/13 28/30 28/47 28/64 29/13 29/30 29/47 29/64 30/13 30/30 30/47 30/64 31/13 31/30 31/47 31/64 32/13 32/30 32/47 32/64 34/13 34/30 34/47 34/64 35/13 35/30 35/47 35/64 37/13 37/30 37/47 37/64 38/13 38/30 38/47 38/64 39/13 39/30 39/47 39/64 40/13 40/30 40/47 40/64 41/13 41/30 41/47 41/64 42/13 42/30 42/47 42/64 43/13 43/30 43/47 43/64 44/13 44/30 44/47 44/64 45/13 45/30 45/47 45/64 46/13 46/30 46/47 46/64 47/13 47/30 47/47 47/64 48/13 48/30 48/47 48/64 49/13 49/30 49/47 49/64 51/13 51/30 51/47 51/64 52/13 52/30 52/47 52/64 53/64 54/13 54/30 54/47 54/64 55/13 55/30 55/47 55/64 56/13 56/30 56/47 56/64 57/13 57/30 57/47 57/64 58/13 58/30 58/47 58/64 59/13 59/30 59/47 59/64 60/13 60/30 60/47 60/64 61/13 61/30 61/47 61/64 62/13 62/30 62/47 62/64 63/13 63/30 63/47 63/64 64/13 64/30 64/47 64/64 65/13 65/30 65/47 65/64 66/13 66/30 66/47 66/64 68/13 68/30 68/47 68/64	ol	al	cheeky
+item	paper	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+item	paper	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+item	paper	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+item	paper	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+item	paper	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+item	paper	f66r.63	y	salf	9	9	arrow	0	1	1	4	0				pchof
+item	paper	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+item	paper	f66r.63	y	salf	9	9	arrow	1	1	1	4	0				pchof
+item	paper	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+item	paper	f66r.63	y	salf	9	9	q	0	1	1	4	0				pchof
+item	paper	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+item	paper	f66r.63	y	salf	9	9	q	1	1	1	4	0				pchof
+item	paper	f66r.64	f	salf	10	9	free	0	0	1	68	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	free	1	0	1	272	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	arrow	0	0	1	2	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	arrow	0	1	1	2	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	arrow	1	0	1	8	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	arrow	1	1	1	4	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	q	0	0	1	2	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	q	0	1	1	1	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	q	1	0	1	8	0				dalcheeeky
+item	paper	f66r.64	f	salf	10	9	q	1	1	1	2	0				dalcheeeky
+item	paper	f66r.65	f	fary	10	10	free	0	0	1	68	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	free	1	0	1	272	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	arrow	0	0	1	2	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	arrow	0	1	1	0	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	arrow	1	0	1	8	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	arrow	1	1	1	0	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	q	0	0	1	2	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	q	0	1	1	0	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	q	1	0	1	8	0				dorshedy
+item	paper	f66r.65	f	fary	10	10	q	1	1	1	0	0				dorshedy
+item	paper	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+item	paper	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+item	paper	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+item	paper	f66r.66	y	fary	7	7	arrow	0	1	1	0	0				shor
+item	paper	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+item	paper	f66r.66	y	fary	7	7	arrow	1	1	1	0	0				shor
+item	paper	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+item	paper	f66r.66	y	fary	7	7	q	0	1	1	0	0				shor
+item	paper	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+item	paper	f66r.66	y	fary	7	7	q	1	1	1	0	0				shor
+item	paper	f66r.67	d	qotesy	9	8	free	0	0	1	68	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	free	1	0	1	272	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	arrow	0	0	1	4	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	arrow	0	1	1	0	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	arrow	1	0	1	16	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	arrow	1	1	1	0	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	q	0	0	1	4	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	q	0	1	1	0	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	q	1	0	1	16	0				psheody
+item	paper	f66r.67	d	qotesy	9	8	q	1	1	1	0	0				psheody
+item	paper	f66r.68	s	qotesy	10	10	free	0	0	1	68	0				sair
+item	paper	f66r.68	s	qotesy	10	10	free	1	0	1	272	0				sair
+item	paper	f66r.68	s	qotesy	10	10	arrow	0	0	1	4	0				sair
+item	paper	f66r.68	s	qotesy	10	10	arrow	0	1	1	0	0				sair
+item	paper	f66r.68	s	qotesy	10	10	arrow	1	0	1	16	0				sair
+item	paper	f66r.68	s	qotesy	10	10	arrow	1	1	1	0	0				sair
+item	paper	f66r.68	s	qotesy	10	10	q	0	0	1	4	0				sair
+item	paper	f66r.68	s	qotesy	10	10	q	0	1	1	0	0				sair
+item	paper	f66r.68	s	qotesy	10	10	q	1	0	1	16	0				sair
+item	paper	f66r.68	s	qotesy	10	10	q	1	1	1	0	0				sair
+item	paper	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	21/13	tosheo	gta	qokaldy
+item	paper	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	4/64 21/13 38/30 55/47	tosheo	gta	qokaldy
+item	paper	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+item	paper	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+item	paper	f66r.70	e	ykaly	11	11	free	0	0	1	68	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	free	1	0	1	272	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+item	paper	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+item	paper	f66r.71	@172;	ykaly	10	0	free	0	0	0	68	0				
+item	paper	f66r.71	@172;	ykaly	10	0	free	1	0	0	272	0				
+item	paper	f66r.71	@172;	ykaly	10	0	arrow	0	0	0	4	0				
+item	paper	f66r.71	@172;	ykaly	10	0	arrow	0	1	0	0	0				
+item	paper	f66r.71	@172;	ykaly	10	0	arrow	1	0	0	16	0				
+item	paper	f66r.71	@172;	ykaly	10	0	arrow	1	1	0	0	0				
+item	paper	f66r.71	@172;	ykaly	10	0	q	0	0	0	4	0				
+item	paper	f66r.71	@172;	ykaly	10	0	q	0	1	0	0	0				
+item	paper	f66r.71	@172;	ykaly	10	0	q	1	0	0	16	0				
+item	paper	f66r.71	@172;	ykaly	10	0	q	1	1	0	0	0				
+item	paper	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+item	paper	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+item	paper	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+item	paper	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+item	paper	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+item	paper	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+item	paper	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+item	paper	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+item	paper	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+item	paper	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+item	paper	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	q	0	1	1	0	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+item	paper	f66r.73	t	doly	10	10	q	1	1	1	0	0				ysheeod
+item	paper	f66r.74	@195;	saiin	9	9	free	0	0	1	68	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	free	1	0	1	272	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	arrow	0	1	1	4	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	arrow	1	1	1	4	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	q	0	0	1	4	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	q	0	1	1	4	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	q	1	0	1	16	0				ydaiin
+item	paper	f66r.74	@195;	saiin	9	9	q	1	1	1	4	0				ydaiin
+item	paper	f66r.75	l	saiin	11	11	free	0	0	1	68	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	free	1	0	1	272	1	53/30	tcheo	msa	sheor
+item	paper	f66r.75	l	saiin	11	11	arrow	0	0	1	4	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	arrow	0	1	1	4	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	arrow	1	0	1	16	1	53/30	tcheo	msa	sheor
+item	paper	f66r.75	l	saiin	11	11	arrow	1	1	1	4	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	q	0	0	1	4	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	q	0	1	1	4	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	q	1	0	1	16	0				tcheo
+item	paper	f66r.75	l	saiin	11	11	q	1	1	1	4	0				tcheo
+item	paper	f66r.76	r	qokal	9	9	free	0	0	1	68	2	12/13	daiin sheol	ital	qocthedy
+item	paper	f66r.76	r	qokal	9	9	free	1	0	1	272	2	12/13	daiin sheol	ital	qocthedy
+item	paper	f66r.76	r	qokal	9	9	arrow	0	0	1	4	1	4/13	daiin	ec	sheol
+item	paper	f66r.76	r	qokal	9	9	arrow	0	1	1	1	0				daiin
+item	paper	f66r.76	r	qokal	9	9	arrow	1	0	1	16	1	4/13	daiin	ec	sheol
+item	paper	f66r.76	r	qokal	9	9	arrow	1	1	1	1	0				daiin
+item	paper	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+item	paper	f66r.76	r	qokal	9	9	q	0	1	1	1	0				daiin
+item	paper	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+item	paper	f66r.76	r	qokal	9	9	q	1	1	1	1	0				daiin
+item	paper	f66r.77	t	qokal	10	10	free	0	0	1	68	2	49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13	qokey ar	scob	olkeol
+item	paper	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/30 2/30 3/30 4/30 5/30 6/30 7/30 8/30 9/30 10/30 11/30 12/30 13/30 14/30 15/47 16/47 17/47 18/47 19/47 20/47 21/47 22/47 23/47 24/47 25/47 26/47 27/47 28/47 29/47 30/47 31/47 32/64 33/64 34/64 35/64 36/64 37/64 38/64 39/64 40/64 41/64 42/64 43/64 44/64 45/64 46/64 47/64 48/64 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/30 67/30 68/30	qokey ar	dcob	olkeol
+item	paper	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	62/13	qokey ar	ocob	olkeol
+item	paper	f66r.77	t	qokal	10	10	arrow	0	1	1	1	0				qokey
+item	paper	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/30 28/47 45/64 62/13	qokey ar	ocob	olkeol
+item	paper	f66r.77	t	qokal	10	10	arrow	1	1	1	1	0				qokey
+item	paper	f66r.77	t	qokal	10	10	q	0	0	1	4	2	55/13	qokey ar	rcob	olkeol
+item	paper	f66r.77	t	qokal	10	10	q	0	1	1	1	0				qokey
+item	paper	f66r.77	t	qokal	10	10	q	1	0	1	16	2	4/30 21/47 38/64 55/13	qokey ar	rcob	olkeol
+item	paper	f66r.77	t	qokal	10	10	q	1	1	1	1	0				qokey
+item	paper	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	paper	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	paper	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+item	paper	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+item	paper	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+item	paper	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+item	paper	f66r.78	o	qolsa	9	9	q	0	0	1	4	2	31/13	dor aiin	raoc	sheeol
+item	paper	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+item	paper	f66r.78	o	qolsa	9	9	q	1	0	1	16	2	31/13	dor aiin	raoc	sheeol
+item	paper	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+item	paper	f66r.79	x	qolsa	8	8	free	0	0	1	68	1	57/13	sheol	tal	oteey
+item	paper	f66r.79	x	qolsa	8	8	free	1	0	1	272	1	57/13	sheol	tal	oteey
+item	paper	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	1	57/13	sheol	tal	oteey
+item	paper	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+item	paper	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	1	57/13	sheol	tal	oteey
+item	paper	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+item	paper	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+item	paper	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+item	paper	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+item	paper	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+item	paper	f66r.80	p	raral	9	9	free	0	0	1	68	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	paper	f66r.80	p	raral	9	9	free	1	0	1	272	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	paper	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+item	paper	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+item	paper	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+item	paper	f66r.80	p	raral	9	9	arrow	1	1	1	1	0				daiin
+item	paper	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+item	paper	f66r.80	p	raral	9	9	q	0	1	1	2	0				daiin
+item	paper	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+item	paper	f66r.80	p	raral	9	9	q	1	1	1	2	0				daiin
+item	paper	f66r.81	d	raral	5	5	free	0	0	1	68	1	21/13 22/13 45/13 52/13 60/13	lchey	lsn	lkeedy
+item	paper	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/30 4/64 5/64 9/30 11/47 18/47 21/13 22/13 26/47 28/64 35/64 38/30 39/30 43/64 45/13 52/13 55/47 56/47 60/13 62/30	lchey	lso	lkeedy
+item	paper	f66r.81	d	raral	5	5	arrow	0	0	1	4	0				lchey
+item	paper	f66r.81	d	raral	5	5	arrow	0	1	1	4	0				lchey
+item	paper	f66r.81	d	raral	5	5	arrow	1	0	1	16	0				lchey
+item	paper	f66r.81	d	raral	5	5	arrow	1	1	1	4	0				lchey
+item	paper	f66r.81	d	raral	5	5	q	0	0	1	4	0				lchey
+item	paper	f66r.81	d	raral	5	5	q	0	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	paper	f66r.81	d	raral	5	5	q	1	0	1	16	0				lchey
+item	paper	f66r.81	d	raral	5	5	q	1	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	zl	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	q	0	1	1	0	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+item	zl	f66r.50	y	rary	9	9	q	1	1	1	0	0				pdaiin
+item	zl	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+item	zl	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+item	zl	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+item	zl	f66r.51	o	rary	9	9	arrow	0	1	1	0	0				sair
+item	zl	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+item	zl	f66r.51	o	rary	9	9	arrow	1	1	1	0	0				sair
+item	zl	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+item	zl	f66r.51	o	rary	9	9	q	0	1	1	0	0				sair
+item	zl	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+item	zl	f66r.51	o	rary	9	9	q	1	1	1	0	0				sair
+item	zl	f66r.52	s	sals	10	10	free	0	0	1	68	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	free	1	0	1	272	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	arrow	0	0	1	4	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	arrow	0	1	1	4	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	arrow	1	0	1	16	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	arrow	1	1	1	4	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	q	0	0	1	4	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	q	0	1	1	4	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	q	1	0	1	16	0				ykshedy
+item	zl	f66r.52	s	sals	10	10	q	1	1	1	4	0				ykshedy
+item	zl	f66r.53	sh	sals	11	11	free	0	0	1	68	0				shdy
+item	zl	f66r.53	sh	sals	11	11	free	1	0	1	272	0				shdy
+item	zl	f66r.53	sh	sals	11	11	arrow	0	0	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	arrow	0	1	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	arrow	1	0	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	arrow	1	1	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	q	0	0	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	q	0	1	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	q	1	0	0	0	0				shdy
+item	zl	f66r.53	sh	sals	11	11	q	1	1	0	0	0				shdy
+item	zl	f66r.54	y	qor	8	8	free	0	0	1	68	1	2/13 3/13 4/13 5/13 6/13 7/13 8/13 10/13 11/13 12/13 13/13 14/13 46/13 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 67/13 68/13	qokeeody	anai	qokeody
+item	zl	f66r.54	y	qor	8	8	free	1	0	1	272	1	1/30 2/13 2/30 3/13 3/30 4/13 4/30 5/13 5/30 6/13 6/30 7/13 7/30 8/13 8/30 9/30 10/13 10/30 11/13 11/30 12/13 12/30 13/13 13/30 14/13 14/30 15/30 15/47 16/30 16/47 17/30 17/47 18/30 18/47 19/30 19/47 20/30 20/47 21/30 21/47 22/30 22/47 23/30 23/47 24/30 24/47 25/30 25/47 26/30 26/47 27/30 27/47 28/30 28/47 29/30 29/47 30/30 30/47 31/30 31/47 32/47 32/64 33/47 33/64 34/47 34/64 35/47 35/64 36/47 36/64 37/47 37/64 38/47 38/64 39/47 39/64 40/47 40/64 41/47 41/64 42/47 42/64 43/47 43/64 44/47 44/64 45/47 45/64 46/13 46/47 46/64 47/47 47/64 48/47 48/64 49/13 49/64 50/13 50/64 51/13 51/64 52/13 52/64 53/13 54/13 54/64 55/13 55/64 56/13 56/64 57/13 57/64 58/13 58/64 59/13 59/64 60/13 60/64 61/13 61/64 62/13 62/64 63/13 63/64 64/13 64/64 65/13 65/64 66/13 66/30 67/13 67/30 68/13 68/30	qokeeody	dcuaed	qokeody
+item	zl	f66r.54	y	qor	8	8	arrow	0	0	1	4	1	49/13 66/13	qokeeody	scuaed	qokeody
+item	zl	f66r.54	y	qor	8	8	arrow	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	zl	f66r.54	y	qor	8	8	arrow	1	0	1	16	1	15/30 15/47 32/47 32/64 49/13 49/64 66/13 66/30	qokeeody	snai	qokeody
+item	zl	f66r.54	y	qor	8	8	arrow	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	zl	f66r.54	y	qor	8	8	q	0	0	1	4	1	51/13 68/13	qokeeody	gcuaed	qokeody
+item	zl	f66r.54	y	qor	8	8	q	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	zl	f66r.54	y	qor	8	8	q	1	0	1	16	1	17/30 17/47 34/47 34/64 51/13 51/64 68/13 68/30	qokeeody	gnai	qokeody
+item	zl	f66r.54	y	qor	8	8	q	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	zl	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	q	0	1	1	3	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+item	zl	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+item	zl	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+item	zl	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+item	zl	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+item	zl	f66r.56	o	qor	3	3	arrow	0	1	1	3	0				dsheol
+item	zl	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+item	zl	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+item	zl	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+item	zl	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+item	zl	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+item	zl	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+item	zl	f66r.57	f	dary	8	8	free	0	0	1	68	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	free	1	0	1	272	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	arrow	0	0	1	2	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	arrow	0	1	1	0	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	arrow	1	0	1	8	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	arrow	1	1	1	0	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	q	0	0	1	2	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	q	0	1	1	0	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	q	1	0	1	8	0				tocpheey
+item	zl	f66r.57	f	dary	8	8	q	1	1	1	0	0				tocpheey
+item	zl	f66r.58	@169;	dary	10	10	free	0	0	1	68	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	free	1	0	1	272	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	arrow	0	0	1	4	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	arrow	0	1	1	0	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	arrow	1	0	1	16	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	arrow	1	1	1	0	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	q	0	0	1	4	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	q	0	1	1	0	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	q	1	0	1	16	0				dsholdaiir
+item	zl	f66r.58	@169;	dary	10	10	q	1	1	1	0	0				dsholdaiir
+item	zl	f66r.59	x	ykeol	10	10	free	0	0	1	68	1	2/13 3/13 4/13 5/13 6/13 7/13 8/13 9/13 10/13 11/13 12/13 13/13 14/13 15/13 16/13 17/13 18/13 19/13 20/13 21/13 22/13 23/13 24/13 25/13 26/13 27/13 28/13 30/13 31/13 32/13 33/13 34/13 35/13 36/13 37/13 38/13 39/13 40/13 41/13 42/13 43/13 44/13 45/13 46/13 47/13 48/13 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 67/13 68/13	qo	a	cheky
+item	zl	f66r.59	x	ykeol	10	10	free	1	0	1	272	1	1/30 1/47 1/64 2/13 2/30 2/47 2/64 3/13 3/30 3/47 3/64 4/13 4/30 4/47 4/64 5/13 5/30 5/47 5/64 6/13 6/30 6/47 6/64 7/13 7/30 7/47 7/64 8/13 8/30 8/47 8/64 9/13 9/30 9/47 9/64 10/13 10/30 10/47 10/64 11/13 11/30 11/47 11/64 12/13 12/30 12/47 12/64 13/13 13/30 13/47 13/64 14/13 14/30 14/47 14/64 15/13 15/30 15/47 15/64 16/13 16/30 16/47 16/64 17/13 17/30 17/47 17/64 18/13 18/30 18/47 18/64 19/13 19/30 19/47 19/64 20/13 20/30 20/47 20/64 21/13 21/30 21/47 21/64 22/13 22/30 22/47 22/64 23/13 23/30 23/47 23/64 24/13 24/30 24/47 24/64 25/13 25/30 25/47 25/64 26/13 26/30 26/47 26/64 27/13 27/30 27/47 27/64 28/13 28/30 28/47 28/64 29/30 29/47 29/64 30/13 30/30 30/47 30/64 31/13 31/30 31/47 31/64 32/13 32/30 32/47 32/64 33/13 33/30 33/47 33/64 34/13 34/30 34/47 34/64 35/13 35/30 35/47 35/64 36/13 36/30 36/47 36/64 37/13 37/30 37/47 37/64 38/13 38/30 38/47 38/64 39/13 39/30 39/47 39/64 40/13 40/30 40/47 40/64 41/13 41/30 41/47 41/64 42/13 42/30 42/47 42/64 43/13 43/30 43/47 43/64 44/13 44/30 44/47 44/64 45/13 45/30 45/47 45/64 46/13 46/30 46/47 46/64 47/13 47/30 47/47 47/64 48/13 48/30 48/47 48/64 49/13 49/30 49/47 49/64 50/13 50/30 50/47 50/64 51/13 51/30 51/47 51/64 52/13 52/30 52/47 52/64 53/13 53/47 54/13 54/30 54/47 54/64 55/13 55/30 55/47 55/64 56/13 56/30 56/47 56/64 57/13 57/30 57/47 57/64 58/13 58/30 58/47 58/64 59/13 59/30 59/47 59/64 60/13 60/30 60/47 60/64 61/13 61/30 61/47 61/64 62/13 62/30 62/47 62/64 63/13 63/30 63/47 63/64 64/13 64/30 64/47 64/64 65/13 65/30 65/47 65/64 66/13 66/30 66/47 66/64 67/13 67/30 67/47 67/64 68/13 68/30 68/47 68/64	qo	d	cheky
+item	zl	f66r.59	x	ykeol	10	10	arrow	0	0	1	4	1	6/13 23/13 40/13 57/13	qo	u	cheky
+item	zl	f66r.59	x	ykeol	10	10	arrow	0	1	1	0	0				qo
+item	zl	f66r.59	x	ykeol	10	10	arrow	1	0	1	16	1	6/13 6/30 6/47 6/64 23/13 23/30 23/47 23/64 40/13 40/30 40/47 40/64 57/13 57/30 57/47 57/64	qo	u	cheky
+item	zl	f66r.59	x	ykeol	10	10	arrow	1	1	1	0	0				qo
+item	zl	f66r.59	x	ykeol	10	10	q	0	0	1	4	1	9/13 26/13 43/13 60/13	qo	ha	cheky
+item	zl	f66r.59	x	ykeol	10	10	q	0	1	1	0	0				qo
+item	zl	f66r.59	x	ykeol	10	10	q	1	0	1	16	1	9/13 9/30 9/47 9/64 26/13 26/30 26/47 26/64 43/13 43/30 43/47 43/64 60/13 60/30 60/47 60/64	qo	ha	cheky
+item	zl	f66r.59	x	ykeol	10	10	q	1	1	1	0	0				qo
+item	zl	f66r.60	air	ykeol	9	9	free	0	0	1	68	0				shor
+item	zl	f66r.60	air	ykeol	9	9	free	1	0	1	272	0				shor
+item	zl	f66r.60	air	ykeol	9	9	arrow	0	0	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	arrow	0	1	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	arrow	1	0	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	arrow	1	1	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	q	0	0	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	q	0	1	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	q	1	0	0	0	0				shor
+item	zl	f66r.60	air	ykeol	9	9	q	1	1	0	0	0				shor
+item	zl	f66r.61	d	saly	11	11	free	0	0	1	68	0				qokchey
+item	zl	f66r.61	d	saly	11	11	free	1	0	1	272	0				qokchey
+item	zl	f66r.61	d	saly	11	11	arrow	0	0	1	4	0				qokchey
+item	zl	f66r.61	d	saly	11	11	arrow	0	1	1	1	0				qokchey
+item	zl	f66r.61	d	saly	11	11	arrow	1	0	1	16	0				qokchey
+item	zl	f66r.61	d	saly	11	11	arrow	1	1	1	1	0				qokchey
+item	zl	f66r.61	d	saly	11	11	q	0	0	1	4	0				qokchey
+item	zl	f66r.61	d	saly	11	11	q	0	1	1	0	0				qokchey
+item	zl	f66r.61	d	saly	11	11	q	1	0	1	16	0				qokchey
+item	zl	f66r.61	d	saly	11	11	q	1	1	1	0	0				qokchey
+item	zl	f66r.62	sh	saly	9	9	free	0	0	1	68	1	1/13 3/13 4/13 5/13 6/13 7/13 8/13 9/13 10/13 11/13 12/13 13/13 14/13 15/13 17/13 18/13 20/13 21/13 22/13 23/13 24/13 25/13 26/13 27/13 28/13 29/13 30/13 31/13 32/13 34/13 35/13 37/13 38/13 39/13 40/13 41/13 42/13 43/13 44/13 45/13 46/13 47/13 48/13 49/13 51/13 52/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 68/13	ol	al	cheeky
+item	zl	f66r.62	sh	saly	9	9	free	1	0	1	272	1	1/13 1/30 1/47 1/64 3/13 3/30 3/47 3/64 4/13 4/30 4/47 4/64 5/13 5/30 5/47 5/64 6/13 6/30 6/47 6/64 7/13 7/30 7/47 7/64 8/13 8/30 8/47 8/64 9/13 9/30 9/47 9/64 10/13 10/30 10/47 10/64 11/13 11/30 11/47 11/64 12/13 12/30 12/47 12/64 13/13 13/30 13/47 13/64 14/13 14/30 14/47 14/64 15/13 15/30 15/47 15/64 17/13 17/30 17/47 17/64 18/13 18/30 18/47 18/64 20/13 20/30 20/47 20/64 21/13 21/30 21/47 21/64 22/13 22/30 22/47 22/64 23/13 23/30 23/47 23/64 24/13 24/30 24/47 24/64 25/13 25/30 25/47 25/64 26/13 26/30 26/47 26/64 27/13 27/30 27/47 27/64 28/13 28/30 28/47 28/64 29/13 29/30 29/47 29/64 30/13 30/30 30/47 30/64 31/13 31/30 31/47 31/64 32/13 32/30 32/47 32/64 34/13 34/30 34/47 34/64 35/13 35/30 35/47 35/64 37/13 37/30 37/47 37/64 38/13 38/30 38/47 38/64 39/13 39/30 39/47 39/64 40/13 40/30 40/47 40/64 41/13 41/30 41/47 41/64 42/13 42/30 42/47 42/64 43/13 43/30 43/47 43/64 44/13 44/30 44/47 44/64 45/13 45/30 45/47 45/64 46/13 46/30 46/47 46/64 47/13 47/30 47/47 47/64 48/13 48/30 48/47 48/64 49/13 49/30 49/47 49/64 51/13 51/30 51/47 51/64 52/13 52/30 52/47 52/64 53/64 54/13 54/30 54/47 54/64 55/13 55/30 55/47 55/64 56/13 56/30 56/47 56/64 57/13 57/30 57/47 57/64 58/13 58/30 58/47 58/64 59/13 59/30 59/47 59/64 60/13 60/30 60/47 60/64 61/13 61/30 61/47 61/64 62/13 62/30 62/47 62/64 63/13 63/30 63/47 63/64 64/13 64/30 64/47 64/64 65/13 65/30 65/47 65/64 66/13 66/30 66/47 66/64 68/13 68/30 68/47 68/64	ol	al	cheeky
+item	zl	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+item	zl	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+item	zl	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+item	zl	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+item	zl	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+item	zl	f66r.63	y	salf	9	9	arrow	0	1	1	4	0				pchof
+item	zl	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+item	zl	f66r.63	y	salf	9	9	arrow	1	1	1	4	0				pchof
+item	zl	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+item	zl	f66r.63	y	salf	9	9	q	0	1	1	4	0				pchof
+item	zl	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+item	zl	f66r.63	y	salf	9	9	q	1	1	1	4	0				pchof
+item	zl	f66r.64	f	salf	10	10	free	0	0	1	68	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	free	1	0	1	272	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	arrow	0	0	1	2	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	arrow	0	1	1	2	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	arrow	1	0	1	8	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	arrow	1	1	1	4	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	q	0	0	1	2	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	q	0	1	1	1	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	q	1	0	1	8	0				dalcheeeky
+item	zl	f66r.64	f	salf	10	10	q	1	1	1	2	0				dalcheeeky
+item	zl	f66r.65	f	fary	11	11	free	0	0	1	68	1	4/13 8/13 31/13 39/13	dor	eao	shedy
+item	zl	f66r.65	f	fary	11	11	free	1	0	1	272	1	4/13 8/13 31/13 39/13	dor	eao	shedy
+item	zl	f66r.65	f	fary	11	11	arrow	0	0	1	2	0				dor
+item	zl	f66r.65	f	fary	11	11	arrow	0	1	1	0	0				dor
+item	zl	f66r.65	f	fary	11	11	arrow	1	0	1	8	0				dor
+item	zl	f66r.65	f	fary	11	11	arrow	1	1	1	0	0				dor
+item	zl	f66r.65	f	fary	11	11	q	0	0	1	2	0				dor
+item	zl	f66r.65	f	fary	11	11	q	0	1	1	0	0				dor
+item	zl	f66r.65	f	fary	11	11	q	1	0	1	8	0				dor
+item	zl	f66r.65	f	fary	11	11	q	1	1	1	0	0				dor
+item	zl	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+item	zl	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+item	zl	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+item	zl	f66r.66	y	fary	7	7	arrow	0	1	1	0	0				shor
+item	zl	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+item	zl	f66r.66	y	fary	7	7	arrow	1	1	1	0	0				shor
+item	zl	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+item	zl	f66r.66	y	fary	7	7	q	0	1	1	0	0				shor
+item	zl	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+item	zl	f66r.66	y	fary	7	7	q	1	1	1	0	0				shor
+item	zl	f66r.67	d	qotesy	9	9	free	0	0	1	68	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	free	1	0	1	272	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	arrow	0	0	1	4	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	arrow	0	1	1	0	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	arrow	1	0	1	16	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	arrow	1	1	1	0	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	q	0	0	1	4	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	q	0	1	1	0	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	q	1	0	1	16	0				psheody
+item	zl	f66r.67	d	qotesy	9	9	q	1	1	1	0	0				psheody
+item	zl	f66r.68	s	qotesy	12	12	free	0	0	1	68	0				sair
+item	zl	f66r.68	s	qotesy	12	12	free	1	0	1	272	0				sair
+item	zl	f66r.68	s	qotesy	12	12	arrow	0	0	1	4	0				sair
+item	zl	f66r.68	s	qotesy	12	12	arrow	0	1	1	0	0				sair
+item	zl	f66r.68	s	qotesy	12	12	arrow	1	0	1	16	0				sair
+item	zl	f66r.68	s	qotesy	12	12	arrow	1	1	1	0	0				sair
+item	zl	f66r.68	s	qotesy	12	12	q	0	0	1	4	0				sair
+item	zl	f66r.68	s	qotesy	12	12	q	0	1	1	0	0				sair
+item	zl	f66r.68	s	qotesy	12	12	q	1	0	1	16	0				sair
+item	zl	f66r.68	s	qotesy	12	12	q	1	1	1	0	0				sair
+item	zl	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	21/13	tosheo	gta	qokaldy
+item	zl	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	4/64 21/13 38/30 55/47	tosheo	gta	qokaldy
+item	zl	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+item	zl	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+item	zl	f66r.70	e	ykaly	11	11	free	0	0	1	68	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	free	1	0	1	272	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+item	zl	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+item	zl	f66r.71	@172;	ykaly	10	10	free	0	0	1	68	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	free	1	0	1	272	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	arrow	0	0	1	4	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	arrow	0	1	1	0	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	arrow	1	0	1	16	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	arrow	1	1	1	0	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	q	0	0	1	4	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	q	0	1	1	0	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	q	1	0	1	16	0				saiir
+item	zl	f66r.71	@172;	ykaly	10	10	q	1	1	1	0	0				saiir
+item	zl	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+item	zl	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+item	zl	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+item	zl	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+item	zl	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+item	zl	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+item	zl	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+item	zl	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+item	zl	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+item	zl	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+item	zl	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	q	0	1	1	0	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+item	zl	f66r.73	t	doly	10	10	q	1	1	1	0	0				ysheeod
+item	zl	f66r.74	@195;	saiin	9	9	free	0	0	1	68	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	free	1	0	1	272	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	arrow	0	1	1	4	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	arrow	1	1	1	4	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	q	0	0	1	4	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	q	0	1	1	4	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	q	1	0	1	16	0				ydaiin
+item	zl	f66r.74	@195;	saiin	9	9	q	1	1	1	4	0				ydaiin
+item	zl	f66r.75	l	saiin	12	12	free	0	0	1	68	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	free	1	0	1	272	1	53/30	tcheo	msa	sheor
+item	zl	f66r.75	l	saiin	12	12	arrow	0	0	1	4	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	arrow	0	1	1	4	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	arrow	1	0	1	16	1	53/30	tcheo	msa	sheor
+item	zl	f66r.75	l	saiin	12	12	arrow	1	1	1	4	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	q	0	0	1	4	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	q	0	1	1	4	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	q	1	0	1	16	0				tcheo
+item	zl	f66r.75	l	saiin	12	12	q	1	1	1	4	0				tcheo
+item	zl	f66r.76	r	qokal	9	9	free	0	0	1	68	2	12/13	daiin sheol	ital	qocthedy
+item	zl	f66r.76	r	qokal	9	9	free	1	0	1	272	2	12/13	daiin sheol	ital	qocthedy
+item	zl	f66r.76	r	qokal	9	9	arrow	0	0	1	4	1	4/13	daiin	ec	sheol
+item	zl	f66r.76	r	qokal	9	9	arrow	0	1	1	1	0				daiin
+item	zl	f66r.76	r	qokal	9	9	arrow	1	0	1	16	1	4/13	daiin	ec	sheol
+item	zl	f66r.76	r	qokal	9	9	arrow	1	1	1	1	0				daiin
+item	zl	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+item	zl	f66r.76	r	qokal	9	9	q	0	1	1	1	0				daiin
+item	zl	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+item	zl	f66r.76	r	qokal	9	9	q	1	1	1	1	0				daiin
+item	zl	f66r.77	t	qokal	10	10	free	0	0	1	68	2	49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13	qokey ar	scob	olkeol
+item	zl	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/30 2/30 3/30 4/30 5/30 6/30 7/30 8/30 9/30 10/30 11/30 12/30 13/30 14/30 15/47 16/47 17/47 18/47 19/47 20/47 21/47 22/47 23/47 24/47 25/47 26/47 27/47 28/47 29/47 30/47 31/47 32/64 33/64 34/64 35/64 36/64 37/64 38/64 39/64 40/64 41/64 42/64 43/64 44/64 45/64 46/64 47/64 48/64 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/30 67/30 68/30	qokey ar	dcob	olkeol
+item	zl	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	62/13	qokey ar	ocob	olkeol
+item	zl	f66r.77	t	qokal	10	10	arrow	0	1	1	1	0				qokey
+item	zl	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/30 28/47 45/64 62/13	qokey ar	ocob	olkeol
+item	zl	f66r.77	t	qokal	10	10	arrow	1	1	1	1	0				qokey
+item	zl	f66r.77	t	qokal	10	10	q	0	0	1	4	2	55/13	qokey ar	rcob	olkeol
+item	zl	f66r.77	t	qokal	10	10	q	0	1	1	1	0				qokey
+item	zl	f66r.77	t	qokal	10	10	q	1	0	1	16	2	4/30 21/47 38/64 55/13	qokey ar	rcob	olkeol
+item	zl	f66r.77	t	qokal	10	10	q	1	1	1	1	0				qokey
+item	zl	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	zl	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	zl	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+item	zl	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+item	zl	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+item	zl	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+item	zl	f66r.78	o	qolsa	9	9	q	0	0	1	4	2	31/13	dor aiin	raoc	sheeol
+item	zl	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+item	zl	f66r.78	o	qolsa	9	9	q	1	0	1	16	2	31/13	dor aiin	raoc	sheeol
+item	zl	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+item	zl	f66r.79	x	qolsa	8	8	free	0	0	1	68	1	57/13	sheol	tal	oteey
+item	zl	f66r.79	x	qolsa	8	8	free	1	0	1	272	1	57/13	sheol	tal	oteey
+item	zl	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	1	57/13	sheol	tal	oteey
+item	zl	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+item	zl	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	1	57/13	sheol	tal	oteey
+item	zl	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+item	zl	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+item	zl	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+item	zl	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+item	zl	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+item	zl	f66r.80	p	raral	9	9	free	0	0	1	68	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	zl	f66r.80	p	raral	9	9	free	1	0	1	272	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	zl	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+item	zl	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+item	zl	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+item	zl	f66r.80	p	raral	9	9	arrow	1	1	1	1	0				daiin
+item	zl	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+item	zl	f66r.80	p	raral	9	9	q	0	1	1	2	0				daiin
+item	zl	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+item	zl	f66r.80	p	raral	9	9	q	1	1	1	2	0				daiin
+item	zl	f66r.81	d	raral	5	5	free	0	0	1	68	1	21/13 22/13 45/13 52/13 60/13	lchey	lsn	lkeedy
+item	zl	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/30 4/64 5/64 9/30 11/47 18/47 21/13 22/13 26/47 28/64 35/64 38/30 39/30 43/64 45/13 52/13 55/47 56/47 60/13 62/30	lchey	lso	lkeedy
+item	zl	f66r.81	d	raral	5	5	arrow	0	0	1	4	0				lchey
+item	zl	f66r.81	d	raral	5	5	arrow	0	1	1	4	0				lchey
+item	zl	f66r.81	d	raral	5	5	arrow	1	0	1	16	0				lchey
+item	zl	f66r.81	d	raral	5	5	arrow	1	1	1	4	0				lchey
+item	zl	f66r.81	d	raral	5	5	q	0	0	1	4	0				lchey
+item	zl	f66r.81	d	raral	5	5	q	0	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	zl	f66r.81	d	raral	5	5	q	1	0	1	16	0				lchey
+item	zl	f66r.81	d	raral	5	5	q	1	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	it	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+item	it	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+item	it	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+item	it	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+item	it	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+item	it	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+item	it	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+item	it	f66r.50	y	rary	9	9	q	0	1	1	0	0				pdaiin
+item	it	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+item	it	f66r.50	y	rary	9	9	q	1	1	1	0	0				pdaiin
+item	it	f66r.51	o	rary	9	9	free	0	0	1	68	0				rair
+item	it	f66r.51	o	rary	9	9	free	1	0	1	272	0				rair
+item	it	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				rair
+item	it	f66r.51	o	rary	9	9	arrow	0	1	1	0	0				rair
+item	it	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				rair
+item	it	f66r.51	o	rary	9	9	arrow	1	1	1	0	0				rair
+item	it	f66r.51	o	rary	9	9	q	0	0	1	4	0				rair
+item	it	f66r.51	o	rary	9	9	q	0	1	1	0	0				rair
+item	it	f66r.51	o	rary	9	9	q	1	0	1	16	0				rair
+item	it	f66r.51	o	rary	9	9	q	1	1	1	0	0				rair
+item	it	f66r.52	s	sals	10	10	free	0	0	1	68	0				ykshedy
+item	it	f66r.52	s	sals	10	10	free	1	0	1	272	0				ykshedy
+item	it	f66r.52	s	sals	10	10	arrow	0	0	1	4	0				ykshedy
+item	it	f66r.52	s	sals	10	10	arrow	0	1	1	4	0				ykshedy
+item	it	f66r.52	s	sals	10	10	arrow	1	0	1	16	0				ykshedy
+item	it	f66r.52	s	sals	10	10	arrow	1	1	1	4	0				ykshedy
+item	it	f66r.52	s	sals	10	10	q	0	0	1	4	0				ykshedy
+item	it	f66r.52	s	sals	10	10	q	0	1	1	4	0				ykshedy
+item	it	f66r.52	s	sals	10	10	q	1	0	1	16	0				ykshedy
+item	it	f66r.52	s	sals	10	10	q	1	1	1	4	0				ykshedy
+item	it	f66r.53	sh	sals	11	11	free	0	0	1	68	0				shdy
+item	it	f66r.53	sh	sals	11	11	free	1	0	1	272	0				shdy
+item	it	f66r.53	sh	sals	11	11	arrow	0	0	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	arrow	0	1	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	arrow	1	0	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	arrow	1	1	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	q	0	0	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	q	0	1	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	q	1	0	0	0	0				shdy
+item	it	f66r.53	sh	sals	11	11	q	1	1	0	0	0				shdy
+item	it	f66r.54	y	qor	8	8	free	0	0	1	68	1	2/13 3/13 4/13 5/13 6/13 7/13 8/13 10/13 11/13 12/13 13/13 14/13 46/13 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 67/13 68/13	qokeeody	anai	qokeody
+item	it	f66r.54	y	qor	8	8	free	1	0	1	272	1	1/30 2/13 2/30 3/13 3/30 4/13 4/30 5/13 5/30 6/13 6/30 7/13 7/30 8/13 8/30 9/30 10/13 10/30 11/13 11/30 12/13 12/30 13/13 13/30 14/13 14/30 15/30 15/47 16/30 16/47 17/30 17/47 18/30 18/47 19/30 19/47 20/30 20/47 21/30 21/47 22/30 22/47 23/30 23/47 24/30 24/47 25/30 25/47 26/30 26/47 27/30 27/47 28/30 28/47 29/30 29/47 30/30 30/47 31/30 31/47 32/47 32/64 33/47 33/64 34/47 34/64 35/47 35/64 36/47 36/64 37/47 37/64 38/47 38/64 39/47 39/64 40/47 40/64 41/47 41/64 42/47 42/64 43/47 43/64 44/47 44/64 45/47 45/64 46/13 46/47 46/64 47/47 47/64 48/47 48/64 49/13 49/64 50/13 50/64 51/13 51/64 52/13 52/64 53/13 54/13 54/64 55/13 55/64 56/13 56/64 57/13 57/64 58/13 58/64 59/13 59/64 60/13 60/64 61/13 61/64 62/13 62/64 63/13 63/64 64/13 64/64 65/13 65/64 66/13 66/30 67/13 67/30 68/13 68/30	qokeeody	dcuaed	qokeody
+item	it	f66r.54	y	qor	8	8	arrow	0	0	1	4	1	49/13 66/13	qokeeody	scuaed	qokeody
+item	it	f66r.54	y	qor	8	8	arrow	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	it	f66r.54	y	qor	8	8	arrow	1	0	1	16	1	15/30 15/47 32/47 32/64 49/13 49/64 66/13 66/30	qokeeody	snai	qokeody
+item	it	f66r.54	y	qor	8	8	arrow	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	it	f66r.54	y	qor	8	8	q	0	0	1	4	1	51/13 68/13	qokeeody	gcuaed	qokeody
+item	it	f66r.54	y	qor	8	8	q	0	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	it	f66r.54	y	qor	8	8	q	1	0	1	16	1	17/30 17/47 34/47 34/64 51/13 51/64 68/13 68/30	qokeeody	gnai	qokeody
+item	it	f66r.54	y	qor	8	8	q	1	1	1	4	1	10/13 61/13	qokeeody	tnai	qokeody
+item	it	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+item	it	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+item	it	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+item	it	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+item	it	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+item	it	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+item	it	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+item	it	f66r.55	d	qor	8	8	q	0	1	1	3	0				ykeeody
+item	it	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+item	it	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+item	it	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+item	it	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+item	it	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+item	it	f66r.56	o	qor	3	3	arrow	0	1	1	3	0				dsheol
+item	it	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+item	it	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+item	it	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+item	it	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+item	it	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+item	it	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+item	it	f66r.57	f	dary	9	9	free	0	0	1	68	0				tocpheey
+item	it	f66r.57	f	dary	9	9	free	1	0	1	272	0				tocpheey
+item	it	f66r.57	f	dary	9	9	arrow	0	0	1	2	0				tocpheey
+item	it	f66r.57	f	dary	9	9	arrow	0	1	1	0	0				tocpheey
+item	it	f66r.57	f	dary	9	9	arrow	1	0	1	8	0				tocpheey
+item	it	f66r.57	f	dary	9	9	arrow	1	1	1	0	0				tocpheey
+item	it	f66r.57	f	dary	9	9	q	0	0	1	2	0				tocpheey
+item	it	f66r.57	f	dary	9	9	q	0	1	1	0	0				tocpheey
+item	it	f66r.57	f	dary	9	9	q	1	0	1	8	0				tocpheey
+item	it	f66r.57	f	dary	9	9	q	1	1	1	0	0				tocpheey
+item	it	f66r.58	@169;	dary	12	0	free	0	0	0	68	0				
+item	it	f66r.58	@169;	dary	12	0	free	1	0	0	272	0				
+item	it	f66r.58	@169;	dary	12	0	arrow	0	0	0	4	0				
+item	it	f66r.58	@169;	dary	12	0	arrow	0	1	0	0	0				
+item	it	f66r.58	@169;	dary	12	0	arrow	1	0	0	16	0				
+item	it	f66r.58	@169;	dary	12	0	arrow	1	1	0	0	0				
+item	it	f66r.58	@169;	dary	12	0	q	0	0	0	4	0				
+item	it	f66r.58	@169;	dary	12	0	q	0	1	0	0	0				
+item	it	f66r.58	@169;	dary	12	0	q	1	0	0	16	0				
+item	it	f66r.58	@169;	dary	12	0	q	1	1	0	0	0				
+item	it	f66r.59	x	ykeol	10	10	free	0	0	1	68	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	free	1	0	1	272	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	arrow	0	0	1	4	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	arrow	0	1	1	0	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	arrow	1	0	1	16	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	arrow	1	1	1	0	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	q	0	0	1	4	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	q	0	1	1	0	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	q	1	0	1	16	0				qocheky
+item	it	f66r.59	x	ykeol	10	10	q	1	1	1	0	0				qocheky
+item	it	f66r.60	air	ykeol	9	9	free	0	0	1	68	0				shor
+item	it	f66r.60	air	ykeol	9	9	free	1	0	1	272	0				shor
+item	it	f66r.60	air	ykeol	9	9	arrow	0	0	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	arrow	0	1	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	arrow	1	0	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	arrow	1	1	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	q	0	0	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	q	0	1	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	q	1	0	0	0	0				shor
+item	it	f66r.60	air	ykeol	9	9	q	1	1	0	0	0				shor
+item	it	f66r.61	d	saly	11	11	free	0	0	1	68	0				qokchey
+item	it	f66r.61	d	saly	11	11	free	1	0	1	272	0				qokchey
+item	it	f66r.61	d	saly	11	11	arrow	0	0	1	4	0				qokchey
+item	it	f66r.61	d	saly	11	11	arrow	0	1	1	1	0				qokchey
+item	it	f66r.61	d	saly	11	11	arrow	1	0	1	16	0				qokchey
+item	it	f66r.61	d	saly	11	11	arrow	1	1	1	1	0				qokchey
+item	it	f66r.61	d	saly	11	11	q	0	0	1	4	0				qokchey
+item	it	f66r.61	d	saly	11	11	q	0	1	1	0	0				qokchey
+item	it	f66r.61	d	saly	11	11	q	1	0	1	16	0				qokchey
+item	it	f66r.61	d	saly	11	11	q	1	1	1	0	0				qokchey
+item	it	f66r.62	sh	saly	8	6	free	0	0	1	68	1	1/13 3/13 4/13 5/13 6/13 7/13 8/13 9/13 10/13 11/13 12/13 13/13 14/13 15/13 17/13 18/13 20/13 21/13 22/13 23/13 24/13 25/13 26/13 27/13 28/13 29/13 30/13 31/13 32/13 34/13 35/13 37/13 38/13 39/13 40/13 41/13 42/13 43/13 44/13 45/13 46/13 47/13 48/13 49/13 51/13 52/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/13 68/13	ol	al	cheeky
+item	it	f66r.62	sh	saly	8	6	free	1	0	1	272	1	1/13 1/30 1/47 1/64 3/13 3/30 3/47 3/64 4/13 4/30 4/47 4/64 5/13 5/30 5/47 5/64 6/13 6/30 6/47 6/64 7/13 7/30 7/47 7/64 8/13 8/30 8/47 8/64 9/13 9/30 9/47 9/64 10/13 10/30 10/47 10/64 11/13 11/30 11/47 11/64 12/13 12/30 12/47 12/64 13/13 13/30 13/47 13/64 14/13 14/30 14/47 14/64 15/13 15/30 15/47 15/64 17/13 17/30 17/47 17/64 18/13 18/30 18/47 18/64 20/13 20/30 20/47 20/64 21/13 21/30 21/47 21/64 22/13 22/30 22/47 22/64 23/13 23/30 23/47 23/64 24/13 24/30 24/47 24/64 25/13 25/30 25/47 25/64 26/13 26/30 26/47 26/64 27/13 27/30 27/47 27/64 28/13 28/30 28/47 28/64 29/13 29/30 29/47 29/64 30/13 30/30 30/47 30/64 31/13 31/30 31/47 31/64 32/13 32/30 32/47 32/64 34/13 34/30 34/47 34/64 35/13 35/30 35/47 35/64 37/13 37/30 37/47 37/64 38/13 38/30 38/47 38/64 39/13 39/30 39/47 39/64 40/13 40/30 40/47 40/64 41/13 41/30 41/47 41/64 42/13 42/30 42/47 42/64 43/13 43/30 43/47 43/64 44/13 44/30 44/47 44/64 45/13 45/30 45/47 45/64 46/13 46/30 46/47 46/64 47/13 47/30 47/47 47/64 48/13 48/30 48/47 48/64 49/13 49/30 49/47 49/64 51/13 51/30 51/47 51/64 52/13 52/30 52/47 52/64 53/64 54/13 54/30 54/47 54/64 55/13 55/30 55/47 55/64 56/13 56/30 56/47 56/64 57/13 57/30 57/47 57/64 58/13 58/30 58/47 58/64 59/13 59/30 59/47 59/64 60/13 60/30 60/47 60/64 61/13 61/30 61/47 61/64 62/13 62/30 62/47 62/64 63/13 63/30 63/47 63/64 64/13 64/30 64/47 64/64 65/13 65/30 65/47 65/64 66/13 66/30 66/47 66/64 68/13 68/30 68/47 68/64	ol	al	cheeky
+item	it	f66r.62	sh	saly	8	6	arrow	0	0	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	arrow	0	1	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	arrow	1	0	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	arrow	1	1	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	q	0	0	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	q	0	1	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	q	1	0	0	0	0				ol
+item	it	f66r.62	sh	saly	8	6	q	1	1	0	0	0				ol
+item	it	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+item	it	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+item	it	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+item	it	f66r.63	y	salf	9	9	arrow	0	1	1	4	0				pchof
+item	it	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+item	it	f66r.63	y	salf	9	9	arrow	1	1	1	4	0				pchof
+item	it	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+item	it	f66r.63	y	salf	9	9	q	0	1	1	4	0				pchof
+item	it	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+item	it	f66r.63	y	salf	9	9	q	1	1	1	4	0				pchof
+item	it	f66r.64	f	salf	10	10	free	0	0	1	68	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	free	1	0	1	272	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	arrow	0	0	1	2	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	arrow	0	1	1	2	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	arrow	1	0	1	8	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	arrow	1	1	1	4	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	q	0	0	1	2	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	q	0	1	1	1	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	q	1	0	1	8	0				dalcheeeky
+item	it	f66r.64	f	salf	10	10	q	1	1	1	2	0				dalcheeeky
+item	it	f66r.65	f	fary	11	11	free	0	0	1	68	1	4/13 8/13 31/13 39/13	dar	eb	shedy
+item	it	f66r.65	f	fary	11	11	free	1	0	1	272	1	4/13 8/13 31/13 39/13	dar	eb	shedy
+item	it	f66r.65	f	fary	11	11	arrow	0	0	1	2	0				dar
+item	it	f66r.65	f	fary	11	11	arrow	0	1	1	0	0				dar
+item	it	f66r.65	f	fary	11	11	arrow	1	0	1	8	0				dar
+item	it	f66r.65	f	fary	11	11	arrow	1	1	1	0	0				dar
+item	it	f66r.65	f	fary	11	11	q	0	0	1	2	0				dar
+item	it	f66r.65	f	fary	11	11	q	0	1	1	0	0				dar
+item	it	f66r.65	f	fary	11	11	q	1	0	1	8	0				dar
+item	it	f66r.65	f	fary	11	11	q	1	1	1	0	0				dar
+item	it	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+item	it	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+item	it	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+item	it	f66r.66	y	fary	7	7	arrow	0	1	1	0	0				shor
+item	it	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+item	it	f66r.66	y	fary	7	7	arrow	1	1	1	0	0				shor
+item	it	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+item	it	f66r.66	y	fary	7	7	q	0	1	1	0	0				shor
+item	it	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+item	it	f66r.66	y	fary	7	7	q	1	1	1	0	0				shor
+item	it	f66r.67	d	qotesy	9	9	free	0	0	1	68	0				psheody
+item	it	f66r.67	d	qotesy	9	9	free	1	0	1	272	0				psheody
+item	it	f66r.67	d	qotesy	9	9	arrow	0	0	1	4	0				psheody
+item	it	f66r.67	d	qotesy	9	9	arrow	0	1	1	0	0				psheody
+item	it	f66r.67	d	qotesy	9	9	arrow	1	0	1	16	0				psheody
+item	it	f66r.67	d	qotesy	9	9	arrow	1	1	1	0	0				psheody
+item	it	f66r.67	d	qotesy	9	9	q	0	0	1	4	0				psheody
+item	it	f66r.67	d	qotesy	9	9	q	0	1	1	0	0				psheody
+item	it	f66r.67	d	qotesy	9	9	q	1	0	1	16	0				psheody
+item	it	f66r.67	d	qotesy	9	9	q	1	1	1	0	0				psheody
+item	it	f66r.68	s	qotesy	13	13	free	0	0	1	68	0				sair
+item	it	f66r.68	s	qotesy	13	13	free	1	0	1	272	0				sair
+item	it	f66r.68	s	qotesy	13	13	arrow	0	0	1	4	0				sair
+item	it	f66r.68	s	qotesy	13	13	arrow	0	1	1	0	0				sair
+item	it	f66r.68	s	qotesy	13	13	arrow	1	0	1	16	0				sair
+item	it	f66r.68	s	qotesy	13	13	arrow	1	1	1	0	0				sair
+item	it	f66r.68	s	qotesy	13	13	q	0	0	1	4	0				sair
+item	it	f66r.68	s	qotesy	13	13	q	0	1	1	0	0				sair
+item	it	f66r.68	s	qotesy	13	13	q	1	0	1	16	0				sair
+item	it	f66r.68	s	qotesy	13	13	q	1	1	1	0	0				sair
+item	it	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	21/13	tosheo	gta	qokaldy
+item	it	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	4/64 21/13 38/30 55/47	tosheo	gta	qokaldy
+item	it	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+item	it	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+item	it	f66r.70	e	ykaly	11	11	free	0	0	1	68	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	free	1	0	1	272	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+item	it	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+item	it	f66r.71	@172;	ykaly	10	10	free	0	0	1	68	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	free	1	0	1	272	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	arrow	0	0	1	4	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	arrow	0	1	1	0	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	arrow	1	0	1	16	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	arrow	1	1	1	0	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	q	0	0	1	4	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	q	0	1	1	0	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	q	1	0	1	16	0				saiir
+item	it	f66r.71	@172;	ykaly	10	10	q	1	1	1	0	0				saiir
+item	it	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+item	it	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+item	it	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+item	it	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+item	it	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+item	it	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+item	it	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+item	it	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+item	it	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+item	it	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+item	it	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+item	it	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+item	it	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+item	it	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+item	it	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+item	it	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+item	it	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+item	it	f66r.73	t	doly	10	10	q	0	1	1	0	0				ysheeod
+item	it	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+item	it	f66r.73	t	doly	10	10	q	1	1	1	0	0				ysheeod
+item	it	f66r.74	@195;	saiin	9	9	free	0	0	1	68	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	free	1	0	1	272	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	arrow	0	1	1	4	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	arrow	1	1	1	4	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	q	0	0	1	4	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	q	0	1	1	4	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	q	1	0	1	16	0				ydaiin
+item	it	f66r.74	@195;	saiin	9	9	q	1	1	1	4	0				ydaiin
+item	it	f66r.75	l	saiin	12	12	free	0	0	1	68	0				tcheo
+item	it	f66r.75	l	saiin	12	12	free	1	0	1	272	1	53/30	tcheo	msa	sheor
+item	it	f66r.75	l	saiin	12	12	arrow	0	0	1	4	0				tcheo
+item	it	f66r.75	l	saiin	12	12	arrow	0	1	1	4	0				tcheo
+item	it	f66r.75	l	saiin	12	12	arrow	1	0	1	16	1	53/30	tcheo	msa	sheor
+item	it	f66r.75	l	saiin	12	12	arrow	1	1	1	4	0				tcheo
+item	it	f66r.75	l	saiin	12	12	q	0	0	1	4	0				tcheo
+item	it	f66r.75	l	saiin	12	12	q	0	1	1	4	0				tcheo
+item	it	f66r.75	l	saiin	12	12	q	1	0	1	16	0				tcheo
+item	it	f66r.75	l	saiin	12	12	q	1	1	1	4	0				tcheo
+item	it	f66r.76	r	qokal	9	9	free	0	0	1	68	2	12/13	daiin sheol	ital	qocthedy
+item	it	f66r.76	r	qokal	9	9	free	1	0	1	272	2	12/13	daiin sheol	ital	qocthedy
+item	it	f66r.76	r	qokal	9	9	arrow	0	0	1	4	1	4/13	daiin	ec	sheol
+item	it	f66r.76	r	qokal	9	9	arrow	0	1	1	1	0				daiin
+item	it	f66r.76	r	qokal	9	9	arrow	1	0	1	16	1	4/13	daiin	ec	sheol
+item	it	f66r.76	r	qokal	9	9	arrow	1	1	1	1	0				daiin
+item	it	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+item	it	f66r.76	r	qokal	9	9	q	0	1	1	1	0				daiin
+item	it	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+item	it	f66r.76	r	qokal	9	9	q	1	1	1	1	0				daiin
+item	it	f66r.77	t	qokal	10	10	free	0	0	1	68	2	49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13	qokey ar	scob	olkeol
+item	it	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/30 2/30 3/30 4/30 5/30 6/30 7/30 8/30 9/30 10/30 11/30 12/30 13/30 14/30 15/47 16/47 17/47 18/47 19/47 20/47 21/47 22/47 23/47 24/47 25/47 26/47 27/47 28/47 29/47 30/47 31/47 32/64 33/64 34/64 35/64 36/64 37/64 38/64 39/64 40/64 41/64 42/64 43/64 44/64 45/64 46/64 47/64 48/64 49/13 50/13 51/13 52/13 53/13 54/13 55/13 56/13 57/13 58/13 59/13 60/13 61/13 62/13 63/13 64/13 65/13 66/30 67/30 68/30	qokey ar	dcob	olkeol
+item	it	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	62/13	qokey ar	ocob	olkeol
+item	it	f66r.77	t	qokal	10	10	arrow	0	1	1	1	0				qokey
+item	it	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/30 28/47 45/64 62/13	qokey ar	ocob	olkeol
+item	it	f66r.77	t	qokal	10	10	arrow	1	1	1	1	0				qokey
+item	it	f66r.77	t	qokal	10	10	q	0	0	1	4	2	55/13	qokey ar	rcob	olkeol
+item	it	f66r.77	t	qokal	10	10	q	0	1	1	1	0				qokey
+item	it	f66r.77	t	qokal	10	10	q	1	0	1	16	2	4/30 21/47 38/64 55/13	qokey ar	rcob	olkeol
+item	it	f66r.77	t	qokal	10	10	q	1	1	1	1	0				qokey
+item	it	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	it	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	4/13 31/13 39/13	dor aiin	eaoc	sheeol
+item	it	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+item	it	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+item	it	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+item	it	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+item	it	f66r.78	o	qolsa	9	9	q	0	0	1	4	2	31/13	dor aiin	raoc	sheeol
+item	it	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+item	it	f66r.78	o	qolsa	9	9	q	1	0	1	16	2	31/13	dor aiin	raoc	sheeol
+item	it	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+item	it	f66r.79	x	qolsa	8	8	free	0	0	1	68	1	57/13	sheol	tal	oteey
+item	it	f66r.79	x	qolsa	8	8	free	1	0	1	272	1	57/13	sheol	tal	oteey
+item	it	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	1	57/13	sheol	tal	oteey
+item	it	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+item	it	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	1	57/13	sheol	tal	oteey
+item	it	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+item	it	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+item	it	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+item	it	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+item	it	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+item	it	f66r.80	p	raral	9	9	free	0	0	1	68	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	it	f66r.80	p	raral	9	9	free	1	0	1	272	1	4/13 8/13 12/13 31/13 39/13	daiin	ec	shey
+item	it	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+item	it	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+item	it	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+item	it	f66r.80	p	raral	9	9	arrow	1	1	1	1	0				daiin
+item	it	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+item	it	f66r.80	p	raral	9	9	q	0	1	1	2	0				daiin
+item	it	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+item	it	f66r.80	p	raral	9	9	q	1	1	1	2	0				daiin
+item	it	f66r.81	d	raral	5	5	free	0	0	1	68	1	21/13 22/13 45/13 52/13 60/13	lchey	lsn	lkeedy
+item	it	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/30 4/64 5/64 9/30 11/47 18/47 21/13 22/13 26/47 28/64 35/64 38/30 39/30 43/64 45/13 52/13 55/47 56/47 60/13 62/30	lchey	lso	lkeedy
+item	it	f66r.81	d	raral	5	5	arrow	0	0	1	4	0				lchey
+item	it	f66r.81	d	raral	5	5	arrow	0	1	1	4	0				lchey
+item	it	f66r.81	d	raral	5	5	arrow	1	0	1	16	0				lchey
+item	it	f66r.81	d	raral	5	5	arrow	1	1	1	4	0				lchey
+item	it	f66r.81	d	raral	5	5	q	0	0	1	4	0				lchey
+item	it	f66r.81	d	raral	5	5	q	0	1	1	4	1	22/13	lchey	lsi	lkeedy
+item	it	f66r.81	d	raral	5	5	q	1	0	1	16	0				lchey
+item	it	f66r.81	d	raral	5	5	q	1	1	1	4	1	22/13	lchey	lsi	lkeedy
+habent	remotefox	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	q	0	1	1	4	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+habent	remotefox	f66r.50	y	rary	9	9	q	1	1	1	4	0				pdaiin
+habent	remotefox	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	arrow	0	1	1	4	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	arrow	1	1	1	4	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	q	0	1	1	4	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+habent	remotefox	f66r.51	o	rary	9	9	q	1	1	1	4	0				sair
+habent	remotefox	f66r.52	s	sals	9	9	free	0	0	1	68	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	free	1	0	1	272	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	arrow	0	0	1	4	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	arrow	0	1	1	0	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	arrow	1	0	1	16	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	arrow	1	1	1	0	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	q	0	0	1	4	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	q	0	1	1	0	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	q	1	0	1	16	0				ykshedy
+habent	remotefox	f66r.52	s	sals	9	9	q	1	1	1	0	0				ykshedy
+habent	remotefox	f66r.53	sh	sals	10	9	free	0	0	1	68	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	free	1	0	1	272	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	arrow	0	0	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	arrow	0	1	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	arrow	1	0	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	arrow	1	1	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	q	0	0	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	q	0	1	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	q	1	0	0	0	0				shdy
+habent	remotefox	f66r.53	sh	sals	10	9	q	1	1	0	0	0				shdy
+habent	remotefox	f66r.54	y	qor	8	8	free	0	0	1	68	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	free	1	0	1	272	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	arrow	0	0	1	4	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	arrow	0	1	1	4	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	arrow	1	0	1	16	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	arrow	1	1	1	4	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	q	0	0	1	4	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	q	0	1	1	4	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	q	1	0	1	16	0				qokeeody
+habent	remotefox	f66r.54	y	qor	8	8	q	1	1	1	4	0				qokeeody
+habent	remotefox	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	q	0	1	1	4	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+habent	remotefox	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+habent	remotefox	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	arrow	0	1	1	4	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+habent	remotefox	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+habent	remotefox	f66r.57	f	dary	10	2	free	0	0	1	68	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	free	1	0	1	272	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	arrow	0	0	1	2	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	arrow	0	1	1	0	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	arrow	1	0	1	8	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	arrow	1	1	1	0	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	q	0	0	1	2	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	q	0	1	1	0	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	q	1	0	1	8	0				tocpheey
+habent	remotefox	f66r.57	f	dary	10	2	q	1	1	1	0	0				tocpheey
+habent	remotefox	f66r.58	@169;	dary	10	0	free	0	0	0	68	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	free	1	0	0	272	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	arrow	0	0	0	4	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	arrow	0	1	0	0	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	arrow	1	0	0	16	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	arrow	1	1	0	0	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	q	0	0	0	4	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	q	0	1	0	0	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	q	1	0	0	16	0				
+habent	remotefox	f66r.58	@169;	dary	10	0	q	1	1	0	0	0				
+habent	remotefox	f66r.59	x	ykeol	9	4	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 10/25 11/25 12/25 13/25 14/25 15/25 16/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 25/25 26/25 27/25 28/25 29/25 31/25 32/25 33/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 42/25 43/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qocheky	ong	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/42 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 11/8 11/25 11/42 11/59 12/8 12/25 12/42 12/59 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 25/59 26/8 26/25 26/42 26/59 27/25 27/42 27/59 28/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/8 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/42 44/59 45/8 45/25 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/25 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/59 62/8 62/25 62/42 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	qocheky	ong	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	arrow	0	0	1	4	1	6/25 23/25 40/25 57/25	qocheky	bng	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	arrow	0	1	1	0	0				qocheky
+habent	remotefox	f66r.59	x	ykeol	9	4	arrow	1	0	1	16	1	6/8 6/25 6/42 6/59 23/8 23/25 23/42 23/59 40/8 40/25 40/42 40/59 57/8 57/25 57/42 57/59	qocheky	bng	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	arrow	1	1	1	0	0				qocheky
+habent	remotefox	f66r.59	x	ykeol	9	4	q	0	0	1	4	1	4/25 21/25 38/25 55/25	qocheky	gng	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	q	0	1	1	0	0				qocheky
+habent	remotefox	f66r.59	x	ykeol	9	4	q	1	0	1	16	1	4/8 4/25 4/42 4/59 21/8 21/25 21/42 21/59 38/8 38/25 38/42 38/59 55/8 55/25 55/42 55/59	qocheky	gng	shcthy
+habent	remotefox	f66r.59	x	ykeol	9	4	q	1	1	1	0	0				qocheky
+habent	remotefox	f66r.60	air	ykeol	9	4	free	0	0	1	68	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	free	1	0	1	272	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	arrow	0	0	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	arrow	0	1	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	arrow	1	0	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	arrow	1	1	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	q	0	0	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	q	0	1	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	q	1	0	0	0	0				shor
+habent	remotefox	f66r.60	air	ykeol	9	4	q	1	1	0	0	0				shor
+habent	remotefox	f66r.61	d	saly	9	9	free	0	0	1	68	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	free	1	0	1	272	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	arrow	0	0	1	4	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	arrow	0	1	1	0	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	arrow	1	0	1	16	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	arrow	1	1	1	0	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	q	0	0	1	4	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	q	0	1	1	0	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	q	1	0	1	16	0				qokchey
+habent	remotefox	f66r.61	d	saly	9	9	q	1	1	1	0	0				qokchey
+habent	remotefox	f66r.62	sh	saly	9	9	free	0	0	1	68	2	4/25 6/25 7/25 8/25 9/25 10/25 12/25 13/25 14/25 15/25 16/25 17/25 19/25 21/25 23/25 24/25 25/25 26/25 27/25 29/25 30/25 31/25 32/25 33/25 34/25 38/25 40/25 41/25 42/25 43/25 44/25 46/25 47/25 48/25 49/25 50/25 51/25 55/25 57/25 58/25 60/25 61/25 63/25 64/25 66/25 67/25 68/25	ol cheeky	ernog	daiir
+habent	remotefox	f66r.62	sh	saly	9	9	free	1	0	1	272	2	2/8 4/8 4/25 4/42 4/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 10/59 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 19/25 21/8 21/25 21/42 21/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 26/8 26/25 26/42 26/59 27/8 27/25 27/42 27/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 36/42 38/8 38/25 38/42 38/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/25 44/42 44/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 53/59 55/8 55/25 55/42 55/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/42 61/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	ol cheeky	srnog	daiir
+habent	remotefox	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+habent	remotefox	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+habent	remotefox	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	arrow	0	1	1	0	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	arrow	1	1	1	0	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	q	0	1	1	0	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+habent	remotefox	f66r.63	y	salf	9	9	q	1	1	1	0	0				pchof
+habent	remotefox	f66r.64	f	salf	10	9	free	0	0	1	68	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	free	1	0	1	272	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	arrow	0	0	1	2	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	arrow	0	1	1	0	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	arrow	1	0	1	8	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	arrow	1	1	1	0	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	q	0	0	1	2	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	q	0	1	1	0	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	q	1	0	1	8	0				dalcheeeky
+habent	remotefox	f66r.64	f	salf	10	9	q	1	1	1	0	0				dalcheeeky
+habent	remotefox	f66r.65	f	fary	10	10	free	0	0	1	68	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	free	1	0	1	272	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	arrow	0	0	1	2	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	arrow	0	1	1	2	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	arrow	1	0	1	8	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	arrow	1	1	1	4	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	q	0	0	1	2	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	q	0	1	1	2	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	q	1	0	1	8	0				dorshedy
+habent	remotefox	f66r.65	f	fary	10	10	q	1	1	1	2	0				dorshedy
+habent	remotefox	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	arrow	0	1	1	4	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	arrow	1	1	1	4	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	q	0	1	1	1	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+habent	remotefox	f66r.66	y	fary	7	7	q	1	1	1	1	0				shor
+habent	remotefox	f66r.67	d	qotesy	9	8	free	0	0	1	68	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	free	1	0	1	272	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	arrow	0	0	1	4	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	arrow	0	1	1	2	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	arrow	1	0	1	16	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	arrow	1	1	1	2	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	q	0	0	1	4	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	q	0	1	1	2	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	q	1	0	1	16	0				psheody
+habent	remotefox	f66r.67	d	qotesy	9	8	q	1	1	1	2	0				psheody
+habent	remotefox	f66r.68	s	qotesy	12	11	free	0	0	1	68	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	free	1	0	1	272	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	arrow	0	0	1	4	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	arrow	0	1	1	2	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	arrow	1	0	1	16	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	arrow	1	1	1	2	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	q	0	0	1	4	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	q	0	1	1	2	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	q	1	0	1	16	0				sair
+habent	remotefox	f66r.68	s	qotesy	12	11	q	1	1	1	2	0				sair
+habent	remotefox	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	27/25	tosheo	mbo	qokaldy
+habent	remotefox	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	10/8 27/25 44/42 61/59	tosheo	mbo	qokaldy
+habent	remotefox	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+habent	remotefox	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+habent	remotefox	f66r.70	e	ykaly	11	11	free	0	0	1	68	1	21/25 25/25	todeeey	mrooou	keody
+habent	remotefox	f66r.70	e	ykaly	11	11	free	1	0	1	272	1	4/8 8/8 21/25 25/25 38/42 42/42 55/59 59/59	todeeey	mrooou	keody
+habent	remotefox	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+habent	remotefox	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+habent	remotefox	f66r.71	@172;	ykaly	10	0	free	0	0	0	68	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	free	1	0	0	272	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	arrow	0	0	0	4	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	arrow	0	1	0	0	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	arrow	1	0	0	16	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	arrow	1	1	0	0	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	q	0	0	0	4	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	q	0	1	0	0	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	q	1	0	0	16	0				
+habent	remotefox	f66r.71	@172;	ykaly	10	0	q	1	1	0	0	0				
+habent	remotefox	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+habent	remotefox	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+habent	remotefox	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	q	0	1	1	1	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+habent	remotefox	f66r.73	t	doly	10	10	q	1	1	1	1	0				ysheeod
+habent	remotefox	f66r.74	@195;	saiin	9	9	free	0	0	1	68	1	10/25 30/25 43/25	ydaiin	uha	shedy
+habent	remotefox	f66r.74	@195;	saiin	9	9	free	1	0	1	272	1	9/59 10/25 13/8 26/8 27/42 30/25 43/25 44/59 47/42 60/42 61/8 64/59	ydaiin	uca	shedy
+habent	remotefox	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+habent	remotefox	f66r.74	@195;	saiin	9	9	arrow	0	1	1	3	0				ydaiin
+habent	remotefox	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+habent	remotefox	f66r.74	@195;	saiin	9	9	arrow	1	1	1	3	0				ydaiin
+habent	remotefox	f66r.74	@195;	saiin	9	9	q	0	0	1	4	1	10/25	ydaiin	uha	shedy
+habent	remotefox	f66r.74	@195;	saiin	9	9	q	0	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	remotefox	f66r.74	@195;	saiin	9	9	q	1	0	1	16	1	10/25 27/42 44/59 61/8	ydaiin	uha	shedy
+habent	remotefox	f66r.74	@195;	saiin	9	9	q	1	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	remotefox	f66r.75	l	saiin	11	11	free	0	0	1	68	1	36/25 53/25	tcheo	lne	sheor
+habent	remotefox	f66r.75	l	saiin	11	11	free	1	0	1	272	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	remotefox	f66r.75	l	saiin	11	11	arrow	0	0	1	4	1	36/25 53/25	tcheo	lne	sheor
+habent	remotefox	f66r.75	l	saiin	11	11	arrow	0	1	1	1	0				tcheo
+habent	remotefox	f66r.75	l	saiin	11	11	arrow	1	0	1	16	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	remotefox	f66r.75	l	saiin	11	11	arrow	1	1	1	1	0				tcheo
+habent	remotefox	f66r.75	l	saiin	11	11	q	0	0	1	4	0				tcheo
+habent	remotefox	f66r.75	l	saiin	11	11	q	0	1	1	4	0				tcheo
+habent	remotefox	f66r.75	l	saiin	11	11	q	1	0	1	16	0				tcheo
+habent	remotefox	f66r.75	l	saiin	11	11	q	1	1	1	4	0				tcheo
+habent	remotefox	f66r.76	r	qokal	9	9	free	0	0	1	68	2	16/25	daiin sheol	habor	qocthedy
+habent	remotefox	f66r.76	r	qokal	9	9	free	1	0	1	272	2	16/25 33/42 50/59 67/8	daiin sheol	habor	qocthedy
+habent	remotefox	f66r.76	r	qokal	9	9	arrow	0	0	1	4	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	arrow	0	1	1	0	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	arrow	1	0	1	16	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	arrow	1	1	1	0	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	q	0	1	1	0	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+habent	remotefox	f66r.76	r	qokal	9	9	q	1	1	1	0	0				daiin
+habent	remotefox	f66r.77	t	qokal	10	10	free	0	0	1	68	2	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qokey ar	ocuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/25 1/42 2/25 2/42 3/25 3/42 4/25 4/42 5/25 5/42 6/25 6/42 7/25 7/42 8/25 8/42 9/25 9/42 10/42 11/42 11/59 12/42 12/59 13/42 13/59 14/42 14/59 15/42 15/59 16/42 16/59 17/42 17/59 18/42 18/59 19/42 19/59 20/42 20/59 21/42 21/59 22/42 22/59 23/42 23/59 24/42 24/59 25/42 25/59 26/42 26/59 27/59 28/8 28/59 29/8 29/59 30/8 30/59 31/8 31/59 32/8 32/59 33/8 33/59 34/8 34/59 35/8 35/59 36/8 36/59 37/8 37/59 38/8 38/59 39/8 39/59 40/8 40/59 41/8 41/59 42/8 42/59 43/8 43/59 44/8 45/8 45/25 46/8 46/25 47/8 47/25 48/8 48/25 49/8 49/25 50/8 50/25 51/8 51/25 52/8 52/25 53/8 53/25 54/8 54/25 55/8 55/25 56/8 56/25 57/8 57/25 58/8 58/25 59/8 59/25 60/8 60/25 61/25 62/25 62/42 63/25 63/42 64/25 64/42 65/25 65/42 66/25 66/42 67/25 67/42 68/25 68/42	qokey ar	ocuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	45/25 62/25	qokey ar	cuuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	arrow	0	1	1	0	0				qokey
+habent	remotefox	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/42 11/59 28/8 28/59 45/8 45/25 62/25 62/42	qokey ar	ccuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	arrow	1	1	1	0	0				qokey
+habent	remotefox	f66r.77	t	qokal	10	10	q	0	0	1	4	2	50/25 67/25	qokey ar	iuuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	q	0	1	1	0	0				qokey
+habent	remotefox	f66r.77	t	qokal	10	10	q	1	0	1	16	2	16/42 16/59 33/8 33/59 50/8 50/25 67/25 67/42	qokey ar	icuh	olkeol
+habent	remotefox	f66r.77	t	qokal	10	10	q	1	1	1	0	0				qokey
+habent	remotefox	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	16/25 36/25 49/25 53/25	dor aiin	heba	sheeol
+habent	remotefox	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	2/42 2/59 15/59 16/25 19/8 19/59 32/8 33/42 36/8 36/25 49/25 50/59 53/25 53/42 66/42 67/8	dor aiin	deba	sheeol
+habent	remotefox	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	q	0	0	1	4	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	q	1	0	1	16	0				dor
+habent	remotefox	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+habent	remotefox	f66r.79	x	qolsa	8	8	free	0	0	1	68	2	51/25	sheol oteey	boredou	ldaiin
+habent	remotefox	f66r.79	x	qolsa	8	8	free	1	0	1	272	2	17/59 34/8 51/25 68/42	sheol oteey	boredou	ldaiin
+habent	remotefox	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+habent	remotefox	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+habent	remotefox	f66r.80	p	raral	9	9	free	0	0	1	68	1	16/25 36/25 45/25 49/25 53/25	daiin	ha	shey
+habent	remotefox	f66r.80	p	raral	9	9	free	1	0	1	272	1	2/42 2/59 11/59 15/59 16/25 19/8 19/59 28/8 32/8 33/42 36/8 36/25 45/25 49/25 50/59 53/25 53/42 62/42 66/42 67/8	daiin	da	shey
+habent	remotefox	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	arrow	1	1	1	0	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	q	0	1	1	0	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+habent	remotefox	f66r.80	p	raral	9	9	q	1	1	1	0	0				daiin
+habent	remotefox	f66r.81	d	raral	5	5	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 11/25 12/25 13/25 14/25 15/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 26/25 28/25 29/25 30/25 31/25 32/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 43/25 44/25 46/25 47/25 48/25 49/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 60/25 62/25 63/25 64/25 65/25 66/25 68/25	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/25 9/8 9/25 9/42 9/59 10/59 11/8 11/25 11/42 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/42 26/8 26/25 26/42 26/59 27/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/59 43/8 43/25 43/42 43/59 44/25 45/8 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 60/8 60/25 60/42 60/59 61/42 62/8 62/25 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 68/8 68/25 68/42 68/59	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	arrow	0	0	1	4	1	3/25 20/25 37/25 54/25	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	arrow	0	1	1	0	0				lchey
+habent	remotefox	f66r.81	d	raral	5	5	arrow	1	0	1	16	1	3/8 3/25 3/42 3/59 20/8 20/25 20/42 20/59 37/8 37/25 37/42 37/59 54/8 54/25 54/42 54/59	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	arrow	1	1	1	0	0				lchey
+habent	remotefox	f66r.81	d	raral	5	5	q	0	0	1	4	1	7/25 24/25 41/25 58/25	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	q	0	1	1	0	0				lchey
+habent	remotefox	f66r.81	d	raral	5	5	q	1	0	1	16	1	7/8 7/25 7/42 7/59 24/8 24/25 24/42 24/59 41/8 41/25 41/42 41/59 58/8 58/25 58/42 58/59	lchey	rnu	lkeedy
+habent	remotefox	f66r.81	d	raral	5	5	q	1	1	1	0	0				lchey
+habent	paper	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	q	0	1	1	4	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+habent	paper	f66r.50	y	rary	9	9	q	1	1	1	4	0				pdaiin
+habent	paper	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+habent	paper	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+habent	paper	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+habent	paper	f66r.51	o	rary	9	9	arrow	0	1	1	4	0				sair
+habent	paper	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+habent	paper	f66r.51	o	rary	9	9	arrow	1	1	1	4	0				sair
+habent	paper	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+habent	paper	f66r.51	o	rary	9	9	q	0	1	1	4	0				sair
+habent	paper	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+habent	paper	f66r.51	o	rary	9	9	q	1	1	1	4	0				sair
+habent	paper	f66r.52	s	sals	9	9	free	0	0	1	68	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	free	1	0	1	272	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	arrow	0	0	1	4	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	arrow	0	1	1	0	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	arrow	1	0	1	16	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	arrow	1	1	1	0	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	q	0	0	1	4	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	q	0	1	1	0	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	q	1	0	1	16	0				ykshedy
+habent	paper	f66r.52	s	sals	9	9	q	1	1	1	0	0				ykshedy
+habent	paper	f66r.53	sh	sals	10	9	free	0	0	1	68	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	free	1	0	1	272	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	arrow	0	0	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	arrow	0	1	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	arrow	1	0	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	arrow	1	1	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	q	0	0	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	q	0	1	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	q	1	0	0	0	0				shdy
+habent	paper	f66r.53	sh	sals	10	9	q	1	1	0	0	0				shdy
+habent	paper	f66r.54	y	qor	8	8	free	0	0	1	68	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	free	1	0	1	272	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	arrow	0	0	1	4	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	arrow	0	1	1	4	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	arrow	1	0	1	16	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	arrow	1	1	1	4	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	q	0	0	1	4	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	q	0	1	1	4	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	q	1	0	1	16	0				qokeeody
+habent	paper	f66r.54	y	qor	8	8	q	1	1	1	4	0				qokeeody
+habent	paper	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	q	0	1	1	4	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+habent	paper	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+habent	paper	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	arrow	0	1	1	4	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+habent	paper	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+habent	paper	f66r.57	f	dary	10	2	free	0	0	1	68	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	free	1	0	1	272	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	arrow	0	0	1	2	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	arrow	0	1	1	0	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	arrow	1	0	1	8	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	arrow	1	1	1	0	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	q	0	0	1	2	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	q	0	1	1	0	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	q	1	0	1	8	0				tocpheey
+habent	paper	f66r.57	f	dary	10	2	q	1	1	1	0	0				tocpheey
+habent	paper	f66r.58	@169;	dary	10	0	free	0	0	0	68	0				
+habent	paper	f66r.58	@169;	dary	10	0	free	1	0	0	272	0				
+habent	paper	f66r.58	@169;	dary	10	0	arrow	0	0	0	4	0				
+habent	paper	f66r.58	@169;	dary	10	0	arrow	0	1	0	0	0				
+habent	paper	f66r.58	@169;	dary	10	0	arrow	1	0	0	16	0				
+habent	paper	f66r.58	@169;	dary	10	0	arrow	1	1	0	0	0				
+habent	paper	f66r.58	@169;	dary	10	0	q	0	0	0	4	0				
+habent	paper	f66r.58	@169;	dary	10	0	q	0	1	0	0	0				
+habent	paper	f66r.58	@169;	dary	10	0	q	1	0	0	16	0				
+habent	paper	f66r.58	@169;	dary	10	0	q	1	1	0	0	0				
+habent	paper	f66r.59	x	ykeol	9	4	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 10/25 11/25 12/25 13/25 14/25 15/25 16/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 25/25 26/25 27/25 28/25 29/25 31/25 32/25 33/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 42/25 43/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qocheky	ong	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/42 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 11/8 11/25 11/42 11/59 12/8 12/25 12/42 12/59 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 25/59 26/8 26/25 26/42 26/59 27/25 27/42 27/59 28/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/8 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/42 44/59 45/8 45/25 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/25 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/59 62/8 62/25 62/42 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	qocheky	ong	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	arrow	0	0	1	4	1	6/25 23/25 40/25 57/25	qocheky	bng	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	arrow	0	1	1	0	0				qocheky
+habent	paper	f66r.59	x	ykeol	9	4	arrow	1	0	1	16	1	6/8 6/25 6/42 6/59 23/8 23/25 23/42 23/59 40/8 40/25 40/42 40/59 57/8 57/25 57/42 57/59	qocheky	bng	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	arrow	1	1	1	0	0				qocheky
+habent	paper	f66r.59	x	ykeol	9	4	q	0	0	1	4	1	4/25 21/25 38/25 55/25	qocheky	gng	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	q	0	1	1	0	0				qocheky
+habent	paper	f66r.59	x	ykeol	9	4	q	1	0	1	16	1	4/8 4/25 4/42 4/59 21/8 21/25 21/42 21/59 38/8 38/25 38/42 38/59 55/8 55/25 55/42 55/59	qocheky	gng	shcthy
+habent	paper	f66r.59	x	ykeol	9	4	q	1	1	1	0	0				qocheky
+habent	paper	f66r.60	air	ykeol	9	4	free	0	0	1	68	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	free	1	0	1	272	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	arrow	0	0	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	arrow	0	1	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	arrow	1	0	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	arrow	1	1	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	q	0	0	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	q	0	1	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	q	1	0	0	0	0				shor
+habent	paper	f66r.60	air	ykeol	9	4	q	1	1	0	0	0				shor
+habent	paper	f66r.61	d	saly	9	9	free	0	0	1	68	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	free	1	0	1	272	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	arrow	0	0	1	4	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	arrow	0	1	1	0	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	arrow	1	0	1	16	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	arrow	1	1	1	0	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	q	0	0	1	4	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	q	0	1	1	0	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	q	1	0	1	16	0				qokchey
+habent	paper	f66r.61	d	saly	9	9	q	1	1	1	0	0				qokchey
+habent	paper	f66r.62	sh	saly	9	9	free	0	0	1	68	2	4/25 6/25 7/25 8/25 9/25 10/25 12/25 13/25 14/25 15/25 16/25 17/25 19/25 21/25 23/25 24/25 25/25 26/25 27/25 29/25 30/25 31/25 32/25 33/25 34/25 38/25 40/25 41/25 42/25 43/25 44/25 46/25 47/25 48/25 49/25 50/25 51/25 55/25 57/25 58/25 60/25 61/25 63/25 64/25 66/25 67/25 68/25	ol cheeky	ernog	daiir
+habent	paper	f66r.62	sh	saly	9	9	free	1	0	1	272	2	2/8 4/8 4/25 4/42 4/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 10/59 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 19/25 21/8 21/25 21/42 21/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 26/8 26/25 26/42 26/59 27/8 27/25 27/42 27/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 36/42 38/8 38/25 38/42 38/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/25 44/42 44/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 53/59 55/8 55/25 55/42 55/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/42 61/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	ol cheeky	srnog	daiir
+habent	paper	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+habent	paper	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+habent	paper	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+habent	paper	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+habent	paper	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+habent	paper	f66r.63	y	salf	9	9	arrow	0	1	1	0	0				pchof
+habent	paper	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+habent	paper	f66r.63	y	salf	9	9	arrow	1	1	1	0	0				pchof
+habent	paper	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+habent	paper	f66r.63	y	salf	9	9	q	0	1	1	0	0				pchof
+habent	paper	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+habent	paper	f66r.63	y	salf	9	9	q	1	1	1	0	0				pchof
+habent	paper	f66r.64	f	salf	10	9	free	0	0	1	68	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	free	1	0	1	272	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	arrow	0	0	1	2	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	arrow	0	1	1	0	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	arrow	1	0	1	8	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	arrow	1	1	1	0	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	q	0	0	1	2	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	q	0	1	1	0	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	q	1	0	1	8	0				dalcheeeky
+habent	paper	f66r.64	f	salf	10	9	q	1	1	1	0	0				dalcheeeky
+habent	paper	f66r.65	f	fary	10	10	free	0	0	1	68	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	free	1	0	1	272	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	arrow	0	0	1	2	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	arrow	0	1	1	2	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	arrow	1	0	1	8	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	arrow	1	1	1	4	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	q	0	0	1	2	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	q	0	1	1	2	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	q	1	0	1	8	0				dorshedy
+habent	paper	f66r.65	f	fary	10	10	q	1	1	1	2	0				dorshedy
+habent	paper	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+habent	paper	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+habent	paper	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+habent	paper	f66r.66	y	fary	7	7	arrow	0	1	1	4	0				shor
+habent	paper	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+habent	paper	f66r.66	y	fary	7	7	arrow	1	1	1	4	0				shor
+habent	paper	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+habent	paper	f66r.66	y	fary	7	7	q	0	1	1	1	0				shor
+habent	paper	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+habent	paper	f66r.66	y	fary	7	7	q	1	1	1	1	0				shor
+habent	paper	f66r.67	d	qotesy	9	8	free	0	0	1	68	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	free	1	0	1	272	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	arrow	0	0	1	4	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	arrow	0	1	1	2	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	arrow	1	0	1	16	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	arrow	1	1	1	2	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	q	0	0	1	4	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	q	0	1	1	2	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	q	1	0	1	16	0				psheody
+habent	paper	f66r.67	d	qotesy	9	8	q	1	1	1	2	0				psheody
+habent	paper	f66r.68	s	qotesy	10	10	free	0	0	1	68	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	free	1	0	1	272	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	arrow	0	0	1	4	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	arrow	0	1	1	2	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	arrow	1	0	1	16	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	arrow	1	1	1	2	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	q	0	0	1	4	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	q	0	1	1	2	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	q	1	0	1	16	0				sair
+habent	paper	f66r.68	s	qotesy	10	10	q	1	1	1	2	0				sair
+habent	paper	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	27/25	tosheo	mbo	qokaldy
+habent	paper	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	10/8 27/25 44/42 61/59	tosheo	mbo	qokaldy
+habent	paper	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+habent	paper	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+habent	paper	f66r.70	e	ykaly	11	11	free	0	0	1	68	1	21/25 25/25	todeeey	mrooou	keody
+habent	paper	f66r.70	e	ykaly	11	11	free	1	0	1	272	1	4/8 8/8 21/25 25/25 38/42 42/42 55/59 59/59	todeeey	mrooou	keody
+habent	paper	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+habent	paper	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+habent	paper	f66r.71	@172;	ykaly	10	0	free	0	0	0	68	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	free	1	0	0	272	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	arrow	0	0	0	4	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	arrow	0	1	0	0	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	arrow	1	0	0	16	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	arrow	1	1	0	0	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	q	0	0	0	4	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	q	0	1	0	0	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	q	1	0	0	16	0				
+habent	paper	f66r.71	@172;	ykaly	10	0	q	1	1	0	0	0				
+habent	paper	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+habent	paper	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+habent	paper	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	q	0	1	1	1	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+habent	paper	f66r.73	t	doly	10	10	q	1	1	1	1	0				ysheeod
+habent	paper	f66r.74	@195;	saiin	9	9	free	0	0	1	68	1	10/25 30/25 43/25	ydaiin	uha	shedy
+habent	paper	f66r.74	@195;	saiin	9	9	free	1	0	1	272	1	9/59 10/25 13/8 26/8 27/42 30/25 43/25 44/59 47/42 60/42 61/8 64/59	ydaiin	uca	shedy
+habent	paper	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+habent	paper	f66r.74	@195;	saiin	9	9	arrow	0	1	1	3	0				ydaiin
+habent	paper	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+habent	paper	f66r.74	@195;	saiin	9	9	arrow	1	1	1	3	0				ydaiin
+habent	paper	f66r.74	@195;	saiin	9	9	q	0	0	1	4	1	10/25	ydaiin	uha	shedy
+habent	paper	f66r.74	@195;	saiin	9	9	q	0	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	paper	f66r.74	@195;	saiin	9	9	q	1	0	1	16	1	10/25 27/42 44/59 61/8	ydaiin	uha	shedy
+habent	paper	f66r.74	@195;	saiin	9	9	q	1	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	paper	f66r.75	l	saiin	11	11	free	0	0	1	68	1	36/25 53/25	tcheo	lne	sheor
+habent	paper	f66r.75	l	saiin	11	11	free	1	0	1	272	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	paper	f66r.75	l	saiin	11	11	arrow	0	0	1	4	1	36/25 53/25	tcheo	lne	sheor
+habent	paper	f66r.75	l	saiin	11	11	arrow	0	1	1	1	0				tcheo
+habent	paper	f66r.75	l	saiin	11	11	arrow	1	0	1	16	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	paper	f66r.75	l	saiin	11	11	arrow	1	1	1	1	0				tcheo
+habent	paper	f66r.75	l	saiin	11	11	q	0	0	1	4	0				tcheo
+habent	paper	f66r.75	l	saiin	11	11	q	0	1	1	4	0				tcheo
+habent	paper	f66r.75	l	saiin	11	11	q	1	0	1	16	0				tcheo
+habent	paper	f66r.75	l	saiin	11	11	q	1	1	1	4	0				tcheo
+habent	paper	f66r.76	r	qokal	9	9	free	0	0	1	68	2	16/25	daiin sheol	habor	qocthedy
+habent	paper	f66r.76	r	qokal	9	9	free	1	0	1	272	2	16/25 33/42 50/59 67/8	daiin sheol	habor	qocthedy
+habent	paper	f66r.76	r	qokal	9	9	arrow	0	0	1	4	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	arrow	0	1	1	0	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	arrow	1	0	1	16	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	arrow	1	1	1	0	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	q	0	1	1	0	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+habent	paper	f66r.76	r	qokal	9	9	q	1	1	1	0	0				daiin
+habent	paper	f66r.77	t	qokal	10	10	free	0	0	1	68	2	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qokey ar	ocuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/25 1/42 2/25 2/42 3/25 3/42 4/25 4/42 5/25 5/42 6/25 6/42 7/25 7/42 8/25 8/42 9/25 9/42 10/42 11/42 11/59 12/42 12/59 13/42 13/59 14/42 14/59 15/42 15/59 16/42 16/59 17/42 17/59 18/42 18/59 19/42 19/59 20/42 20/59 21/42 21/59 22/42 22/59 23/42 23/59 24/42 24/59 25/42 25/59 26/42 26/59 27/59 28/8 28/59 29/8 29/59 30/8 30/59 31/8 31/59 32/8 32/59 33/8 33/59 34/8 34/59 35/8 35/59 36/8 36/59 37/8 37/59 38/8 38/59 39/8 39/59 40/8 40/59 41/8 41/59 42/8 42/59 43/8 43/59 44/8 45/8 45/25 46/8 46/25 47/8 47/25 48/8 48/25 49/8 49/25 50/8 50/25 51/8 51/25 52/8 52/25 53/8 53/25 54/8 54/25 55/8 55/25 56/8 56/25 57/8 57/25 58/8 58/25 59/8 59/25 60/8 60/25 61/25 62/25 62/42 63/25 63/42 64/25 64/42 65/25 65/42 66/25 66/42 67/25 67/42 68/25 68/42	qokey ar	ocuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	45/25 62/25	qokey ar	cuuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	arrow	0	1	1	0	0				qokey
+habent	paper	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/42 11/59 28/8 28/59 45/8 45/25 62/25 62/42	qokey ar	ccuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	arrow	1	1	1	0	0				qokey
+habent	paper	f66r.77	t	qokal	10	10	q	0	0	1	4	2	50/25 67/25	qokey ar	iuuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	q	0	1	1	0	0				qokey
+habent	paper	f66r.77	t	qokal	10	10	q	1	0	1	16	2	16/42 16/59 33/8 33/59 50/8 50/25 67/25 67/42	qokey ar	icuh	olkeol
+habent	paper	f66r.77	t	qokal	10	10	q	1	1	1	0	0				qokey
+habent	paper	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	16/25 36/25 49/25 53/25	dor aiin	heba	sheeol
+habent	paper	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	2/42 2/59 15/59 16/25 19/8 19/59 32/8 33/42 36/8 36/25 49/25 50/59 53/25 53/42 66/42 67/8	dor aiin	deba	sheeol
+habent	paper	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	q	0	0	1	4	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	q	1	0	1	16	0				dor
+habent	paper	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+habent	paper	f66r.79	x	qolsa	8	8	free	0	0	1	68	2	51/25	sheol oteey	boredou	ldaiin
+habent	paper	f66r.79	x	qolsa	8	8	free	1	0	1	272	2	17/59 34/8 51/25 68/42	sheol oteey	boredou	ldaiin
+habent	paper	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+habent	paper	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+habent	paper	f66r.80	p	raral	9	9	free	0	0	1	68	1	16/25 36/25 45/25 49/25 53/25	daiin	ha	shey
+habent	paper	f66r.80	p	raral	9	9	free	1	0	1	272	1	2/42 2/59 11/59 15/59 16/25 19/8 19/59 28/8 32/8 33/42 36/8 36/25 45/25 49/25 50/59 53/25 53/42 62/42 66/42 67/8	daiin	da	shey
+habent	paper	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+habent	paper	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+habent	paper	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+habent	paper	f66r.80	p	raral	9	9	arrow	1	1	1	0	0				daiin
+habent	paper	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+habent	paper	f66r.80	p	raral	9	9	q	0	1	1	0	0				daiin
+habent	paper	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+habent	paper	f66r.80	p	raral	9	9	q	1	1	1	0	0				daiin
+habent	paper	f66r.81	d	raral	5	5	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 11/25 12/25 13/25 14/25 15/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 26/25 28/25 29/25 30/25 31/25 32/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 43/25 44/25 46/25 47/25 48/25 49/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 60/25 62/25 63/25 64/25 65/25 66/25 68/25	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/25 9/8 9/25 9/42 9/59 10/59 11/8 11/25 11/42 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/42 26/8 26/25 26/42 26/59 27/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/59 43/8 43/25 43/42 43/59 44/25 45/8 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 60/8 60/25 60/42 60/59 61/42 62/8 62/25 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 68/8 68/25 68/42 68/59	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	arrow	0	0	1	4	1	3/25 20/25 37/25 54/25	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	arrow	0	1	1	0	0				lchey
+habent	paper	f66r.81	d	raral	5	5	arrow	1	0	1	16	1	3/8 3/25 3/42 3/59 20/8 20/25 20/42 20/59 37/8 37/25 37/42 37/59 54/8 54/25 54/42 54/59	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	arrow	1	1	1	0	0				lchey
+habent	paper	f66r.81	d	raral	5	5	q	0	0	1	4	1	7/25 24/25 41/25 58/25	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	q	0	1	1	0	0				lchey
+habent	paper	f66r.81	d	raral	5	5	q	1	0	1	16	1	7/8 7/25 7/42 7/59 24/8 24/25 24/42 24/59 41/8 41/25 41/42 41/59 58/8 58/25 58/42 58/59	lchey	rnu	lkeedy
+habent	paper	f66r.81	d	raral	5	5	q	1	1	1	0	0				lchey
+habent	zl	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	q	0	1	1	4	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+habent	zl	f66r.50	y	rary	9	9	q	1	1	1	4	0				pdaiin
+habent	zl	f66r.51	o	rary	9	9	free	0	0	1	68	0				sair
+habent	zl	f66r.51	o	rary	9	9	free	1	0	1	272	0				sair
+habent	zl	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				sair
+habent	zl	f66r.51	o	rary	9	9	arrow	0	1	1	4	0				sair
+habent	zl	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				sair
+habent	zl	f66r.51	o	rary	9	9	arrow	1	1	1	4	0				sair
+habent	zl	f66r.51	o	rary	9	9	q	0	0	1	4	0				sair
+habent	zl	f66r.51	o	rary	9	9	q	0	1	1	4	0				sair
+habent	zl	f66r.51	o	rary	9	9	q	1	0	1	16	0				sair
+habent	zl	f66r.51	o	rary	9	9	q	1	1	1	4	0				sair
+habent	zl	f66r.52	s	sals	10	10	free	0	0	1	68	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	free	1	0	1	272	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	arrow	0	0	1	4	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	arrow	0	1	1	0	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	arrow	1	0	1	16	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	arrow	1	1	1	0	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	q	0	0	1	4	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	q	0	1	1	0	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	q	1	0	1	16	0				ykshedy
+habent	zl	f66r.52	s	sals	10	10	q	1	1	1	0	0				ykshedy
+habent	zl	f66r.53	sh	sals	11	11	free	0	0	1	68	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	free	1	0	1	272	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	arrow	0	0	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	arrow	0	1	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	arrow	1	0	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	arrow	1	1	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	q	0	0	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	q	0	1	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	q	1	0	0	0	0				shdy
+habent	zl	f66r.53	sh	sals	11	11	q	1	1	0	0	0				shdy
+habent	zl	f66r.54	y	qor	8	8	free	0	0	1	68	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	free	1	0	1	272	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	arrow	0	0	1	4	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	arrow	0	1	1	4	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	arrow	1	0	1	16	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	arrow	1	1	1	4	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	q	0	0	1	4	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	q	0	1	1	4	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	q	1	0	1	16	0				qokeeody
+habent	zl	f66r.54	y	qor	8	8	q	1	1	1	4	0				qokeeody
+habent	zl	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	q	0	1	1	4	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+habent	zl	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+habent	zl	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	arrow	0	1	1	4	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+habent	zl	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+habent	zl	f66r.57	f	dary	8	8	free	0	0	1	68	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	free	1	0	1	272	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	arrow	0	0	1	2	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	arrow	0	1	1	0	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	arrow	1	0	1	8	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	arrow	1	1	1	0	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	q	0	0	1	2	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	q	0	1	1	0	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	q	1	0	1	8	0				tocpheey
+habent	zl	f66r.57	f	dary	8	8	q	1	1	1	0	0				tocpheey
+habent	zl	f66r.58	@169;	dary	10	10	free	0	0	1	68	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	free	1	0	1	272	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	arrow	0	0	1	4	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	arrow	0	1	1	0	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	arrow	1	0	1	16	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	arrow	1	1	1	0	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	q	0	0	1	4	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	q	0	1	1	0	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	q	1	0	1	16	0				dsholdaiir
+habent	zl	f66r.58	@169;	dary	10	10	q	1	1	1	0	0				dsholdaiir
+habent	zl	f66r.59	x	ykeol	10	10	free	0	0	1	68	2	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 10/25 11/25 12/25 13/25 14/25 15/25 16/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 25/25 26/25 27/25 28/25 29/25 31/25 32/25 33/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 42/25 43/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qo cheky	ong	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	free	1	0	1	272	2	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/42 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 11/8 11/25 11/42 11/59 12/8 12/25 12/42 12/59 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 25/59 26/8 26/25 26/42 26/59 27/25 27/42 27/59 28/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/8 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/42 44/59 45/8 45/25 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/25 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/59 62/8 62/25 62/42 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	qo cheky	ong	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	arrow	0	0	1	4	2	6/25 23/25 40/25 57/25	qo cheky	bng	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	arrow	0	1	1	0	0				qo
+habent	zl	f66r.59	x	ykeol	10	10	arrow	1	0	1	16	2	6/8 6/25 6/42 6/59 23/8 23/25 23/42 23/59 40/8 40/25 40/42 40/59 57/8 57/25 57/42 57/59	qo cheky	bng	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	arrow	1	1	1	0	0				qo
+habent	zl	f66r.59	x	ykeol	10	10	q	0	0	1	4	2	4/25 21/25 38/25 55/25	qo cheky	gng	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	q	0	1	1	0	0				qo
+habent	zl	f66r.59	x	ykeol	10	10	q	1	0	1	16	2	4/8 4/25 4/42 4/59 21/8 21/25 21/42 21/59 38/8 38/25 38/42 38/59 55/8 55/25 55/42 55/59	qo cheky	gng	shcthy
+habent	zl	f66r.59	x	ykeol	10	10	q	1	1	1	0	0				qo
+habent	zl	f66r.60	air	ykeol	9	9	free	0	0	1	68	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	free	1	0	1	272	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	arrow	0	0	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	arrow	0	1	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	arrow	1	0	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	arrow	1	1	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	q	0	0	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	q	0	1	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	q	1	0	0	0	0				shor
+habent	zl	f66r.60	air	ykeol	9	9	q	1	1	0	0	0				shor
+habent	zl	f66r.61	d	saly	11	11	free	0	0	1	68	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	free	1	0	1	272	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	arrow	0	0	1	4	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	arrow	0	1	1	0	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	arrow	1	0	1	16	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	arrow	1	1	1	0	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	q	0	0	1	4	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	q	0	1	1	0	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	q	1	0	1	16	0				qokchey
+habent	zl	f66r.61	d	saly	11	11	q	1	1	1	0	0				qokchey
+habent	zl	f66r.62	sh	saly	9	9	free	0	0	1	68	2	4/25 6/25 7/25 8/25 9/25 10/25 12/25 13/25 14/25 15/25 16/25 17/25 19/25 21/25 23/25 24/25 25/25 26/25 27/25 29/25 30/25 31/25 32/25 33/25 34/25 38/25 40/25 41/25 42/25 43/25 44/25 46/25 47/25 48/25 49/25 50/25 51/25 55/25 57/25 58/25 60/25 61/25 63/25 64/25 66/25 67/25 68/25	ol cheeky	ernog	daiir
+habent	zl	f66r.62	sh	saly	9	9	free	1	0	1	272	2	2/8 4/8 4/25 4/42 4/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 10/59 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 19/25 21/8 21/25 21/42 21/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 26/8 26/25 26/42 26/59 27/8 27/25 27/42 27/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 36/42 38/8 38/25 38/42 38/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/25 44/42 44/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 53/59 55/8 55/25 55/42 55/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/42 61/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	ol cheeky	srnog	daiir
+habent	zl	f66r.62	sh	saly	9	9	arrow	0	0	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	arrow	0	1	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	arrow	1	0	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	arrow	1	1	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	q	0	0	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	q	0	1	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	q	1	0	0	0	0				ol
+habent	zl	f66r.62	sh	saly	9	9	q	1	1	0	0	0				ol
+habent	zl	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+habent	zl	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+habent	zl	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+habent	zl	f66r.63	y	salf	9	9	arrow	0	1	1	0	0				pchof
+habent	zl	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+habent	zl	f66r.63	y	salf	9	9	arrow	1	1	1	0	0				pchof
+habent	zl	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+habent	zl	f66r.63	y	salf	9	9	q	0	1	1	0	0				pchof
+habent	zl	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+habent	zl	f66r.63	y	salf	9	9	q	1	1	1	0	0				pchof
+habent	zl	f66r.64	f	salf	10	10	free	0	0	1	68	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	free	1	0	1	272	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	arrow	0	0	1	2	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	arrow	0	1	1	0	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	arrow	1	0	1	8	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	arrow	1	1	1	0	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	q	0	0	1	2	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	q	0	1	1	0	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	q	1	0	1	8	0				dalcheeeky
+habent	zl	f66r.64	f	salf	10	10	q	1	1	1	0	0				dalcheeeky
+habent	zl	f66r.65	f	fary	11	11	free	0	0	1	68	1	16/25 36/25 49/25 53/25	dor	heb	shedy
+habent	zl	f66r.65	f	fary	11	11	free	1	0	1	272	1	2/42 2/59 15/59 16/25 19/8 19/59 32/8 33/42 36/8 36/25 49/25 50/59 53/25 53/42 66/42 67/8	dor	deb	shedy
+habent	zl	f66r.65	f	fary	11	11	arrow	0	0	1	2	0				dor
+habent	zl	f66r.65	f	fary	11	11	arrow	0	1	1	2	0				dor
+habent	zl	f66r.65	f	fary	11	11	arrow	1	0	1	8	0				dor
+habent	zl	f66r.65	f	fary	11	11	arrow	1	1	1	4	0				dor
+habent	zl	f66r.65	f	fary	11	11	q	0	0	1	2	0				dor
+habent	zl	f66r.65	f	fary	11	11	q	0	1	1	2	0				dor
+habent	zl	f66r.65	f	fary	11	11	q	1	0	1	8	0				dor
+habent	zl	f66r.65	f	fary	11	11	q	1	1	1	2	0				dor
+habent	zl	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+habent	zl	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+habent	zl	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+habent	zl	f66r.66	y	fary	7	7	arrow	0	1	1	4	0				shor
+habent	zl	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+habent	zl	f66r.66	y	fary	7	7	arrow	1	1	1	4	0				shor
+habent	zl	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+habent	zl	f66r.66	y	fary	7	7	q	0	1	1	1	0				shor
+habent	zl	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+habent	zl	f66r.66	y	fary	7	7	q	1	1	1	1	0				shor
+habent	zl	f66r.67	d	qotesy	9	9	free	0	0	1	68	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	free	1	0	1	272	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	arrow	0	0	1	4	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	arrow	0	1	1	2	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	arrow	1	0	1	16	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	arrow	1	1	1	2	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	q	0	0	1	4	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	q	0	1	1	2	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	q	1	0	1	16	0				psheody
+habent	zl	f66r.67	d	qotesy	9	9	q	1	1	1	2	0				psheody
+habent	zl	f66r.68	s	qotesy	12	12	free	0	0	1	68	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	free	1	0	1	272	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	arrow	0	0	1	4	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	arrow	0	1	1	2	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	arrow	1	0	1	16	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	arrow	1	1	1	2	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	q	0	0	1	4	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	q	0	1	1	2	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	q	1	0	1	16	0				sair
+habent	zl	f66r.68	s	qotesy	12	12	q	1	1	1	2	0				sair
+habent	zl	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	27/25	tosheo	mbo	qokaldy
+habent	zl	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	10/8 27/25 44/42 61/59	tosheo	mbo	qokaldy
+habent	zl	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+habent	zl	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+habent	zl	f66r.70	e	ykaly	11	11	free	0	0	1	68	1	21/25 25/25	todeeey	mrooou	keody
+habent	zl	f66r.70	e	ykaly	11	11	free	1	0	1	272	1	4/8 8/8 21/25 25/25 38/42 42/42 55/59 59/59	todeeey	mrooou	keody
+habent	zl	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+habent	zl	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+habent	zl	f66r.71	@172;	ykaly	10	10	free	0	0	1	68	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	free	1	0	1	272	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	arrow	0	0	1	4	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	arrow	0	1	1	0	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	arrow	1	0	1	16	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	arrow	1	1	1	0	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	q	0	0	1	4	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	q	0	1	1	0	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	q	1	0	1	16	0				saiir
+habent	zl	f66r.71	@172;	ykaly	10	10	q	1	1	1	0	0				saiir
+habent	zl	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+habent	zl	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+habent	zl	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	q	0	1	1	1	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+habent	zl	f66r.73	t	doly	10	10	q	1	1	1	1	0				ysheeod
+habent	zl	f66r.74	@195;	saiin	9	9	free	0	0	1	68	1	10/25 30/25 43/25	ydaiin	uha	shedy
+habent	zl	f66r.74	@195;	saiin	9	9	free	1	0	1	272	1	9/59 10/25 13/8 26/8 27/42 30/25 43/25 44/59 47/42 60/42 61/8 64/59	ydaiin	uca	shedy
+habent	zl	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+habent	zl	f66r.74	@195;	saiin	9	9	arrow	0	1	1	3	0				ydaiin
+habent	zl	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+habent	zl	f66r.74	@195;	saiin	9	9	arrow	1	1	1	3	0				ydaiin
+habent	zl	f66r.74	@195;	saiin	9	9	q	0	0	1	4	1	10/25	ydaiin	uha	shedy
+habent	zl	f66r.74	@195;	saiin	9	9	q	0	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	zl	f66r.74	@195;	saiin	9	9	q	1	0	1	16	1	10/25 27/42 44/59 61/8	ydaiin	uha	shedy
+habent	zl	f66r.74	@195;	saiin	9	9	q	1	1	1	4	1	43/25	ydaiin	uca	shedy
+habent	zl	f66r.75	l	saiin	12	12	free	0	0	1	68	1	36/25 53/25	tcheo	lne	sheor
+habent	zl	f66r.75	l	saiin	12	12	free	1	0	1	272	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	zl	f66r.75	l	saiin	12	12	arrow	0	0	1	4	1	36/25 53/25	tcheo	lne	sheor
+habent	zl	f66r.75	l	saiin	12	12	arrow	0	1	1	1	0				tcheo
+habent	zl	f66r.75	l	saiin	12	12	arrow	1	0	1	16	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	zl	f66r.75	l	saiin	12	12	arrow	1	1	1	1	0				tcheo
+habent	zl	f66r.75	l	saiin	12	12	q	0	0	1	4	0				tcheo
+habent	zl	f66r.75	l	saiin	12	12	q	0	1	1	4	0				tcheo
+habent	zl	f66r.75	l	saiin	12	12	q	1	0	1	16	0				tcheo
+habent	zl	f66r.75	l	saiin	12	12	q	1	1	1	4	0				tcheo
+habent	zl	f66r.76	r	qokal	9	9	free	0	0	1	68	2	16/25	daiin sheol	habor	qocthedy
+habent	zl	f66r.76	r	qokal	9	9	free	1	0	1	272	2	16/25 33/42 50/59 67/8	daiin sheol	habor	qocthedy
+habent	zl	f66r.76	r	qokal	9	9	arrow	0	0	1	4	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	arrow	0	1	1	0	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	arrow	1	0	1	16	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	arrow	1	1	1	0	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	q	0	1	1	0	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+habent	zl	f66r.76	r	qokal	9	9	q	1	1	1	0	0				daiin
+habent	zl	f66r.77	t	qokal	10	10	free	0	0	1	68	2	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qokey ar	ocuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/25 1/42 2/25 2/42 3/25 3/42 4/25 4/42 5/25 5/42 6/25 6/42 7/25 7/42 8/25 8/42 9/25 9/42 10/42 11/42 11/59 12/42 12/59 13/42 13/59 14/42 14/59 15/42 15/59 16/42 16/59 17/42 17/59 18/42 18/59 19/42 19/59 20/42 20/59 21/42 21/59 22/42 22/59 23/42 23/59 24/42 24/59 25/42 25/59 26/42 26/59 27/59 28/8 28/59 29/8 29/59 30/8 30/59 31/8 31/59 32/8 32/59 33/8 33/59 34/8 34/59 35/8 35/59 36/8 36/59 37/8 37/59 38/8 38/59 39/8 39/59 40/8 40/59 41/8 41/59 42/8 42/59 43/8 43/59 44/8 45/8 45/25 46/8 46/25 47/8 47/25 48/8 48/25 49/8 49/25 50/8 50/25 51/8 51/25 52/8 52/25 53/8 53/25 54/8 54/25 55/8 55/25 56/8 56/25 57/8 57/25 58/8 58/25 59/8 59/25 60/8 60/25 61/25 62/25 62/42 63/25 63/42 64/25 64/42 65/25 65/42 66/25 66/42 67/25 67/42 68/25 68/42	qokey ar	ocuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	45/25 62/25	qokey ar	cuuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	arrow	0	1	1	0	0				qokey
+habent	zl	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/42 11/59 28/8 28/59 45/8 45/25 62/25 62/42	qokey ar	ccuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	arrow	1	1	1	0	0				qokey
+habent	zl	f66r.77	t	qokal	10	10	q	0	0	1	4	2	50/25 67/25	qokey ar	iuuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	q	0	1	1	0	0				qokey
+habent	zl	f66r.77	t	qokal	10	10	q	1	0	1	16	2	16/42 16/59 33/8 33/59 50/8 50/25 67/25 67/42	qokey ar	icuh	olkeol
+habent	zl	f66r.77	t	qokal	10	10	q	1	1	1	0	0				qokey
+habent	zl	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	16/25 36/25 49/25 53/25	dor aiin	heba	sheeol
+habent	zl	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	2/42 2/59 15/59 16/25 19/8 19/59 32/8 33/42 36/8 36/25 49/25 50/59 53/25 53/42 66/42 67/8	dor aiin	deba	sheeol
+habent	zl	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	q	0	0	1	4	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	q	1	0	1	16	0				dor
+habent	zl	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+habent	zl	f66r.79	x	qolsa	8	8	free	0	0	1	68	2	51/25	sheol oteey	boredou	ldaiin
+habent	zl	f66r.79	x	qolsa	8	8	free	1	0	1	272	2	17/59 34/8 51/25 68/42	sheol oteey	boredou	ldaiin
+habent	zl	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+habent	zl	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+habent	zl	f66r.80	p	raral	9	9	free	0	0	1	68	1	16/25 36/25 45/25 49/25 53/25	daiin	ha	shey
+habent	zl	f66r.80	p	raral	9	9	free	1	0	1	272	1	2/42 2/59 11/59 15/59 16/25 19/8 19/59 28/8 32/8 33/42 36/8 36/25 45/25 49/25 50/59 53/25 53/42 62/42 66/42 67/8	daiin	da	shey
+habent	zl	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+habent	zl	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+habent	zl	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+habent	zl	f66r.80	p	raral	9	9	arrow	1	1	1	0	0				daiin
+habent	zl	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+habent	zl	f66r.80	p	raral	9	9	q	0	1	1	0	0				daiin
+habent	zl	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+habent	zl	f66r.80	p	raral	9	9	q	1	1	1	0	0				daiin
+habent	zl	f66r.81	d	raral	5	5	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 11/25 12/25 13/25 14/25 15/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 26/25 28/25 29/25 30/25 31/25 32/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 43/25 44/25 46/25 47/25 48/25 49/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 60/25 62/25 63/25 64/25 65/25 66/25 68/25	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/25 9/8 9/25 9/42 9/59 10/59 11/8 11/25 11/42 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/42 26/8 26/25 26/42 26/59 27/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/59 43/8 43/25 43/42 43/59 44/25 45/8 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 60/8 60/25 60/42 60/59 61/42 62/8 62/25 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 68/8 68/25 68/42 68/59	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	arrow	0	0	1	4	1	3/25 20/25 37/25 54/25	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	arrow	0	1	1	0	0				lchey
+habent	zl	f66r.81	d	raral	5	5	arrow	1	0	1	16	1	3/8 3/25 3/42 3/59 20/8 20/25 20/42 20/59 37/8 37/25 37/42 37/59 54/8 54/25 54/42 54/59	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	arrow	1	1	1	0	0				lchey
+habent	zl	f66r.81	d	raral	5	5	q	0	0	1	4	1	7/25 24/25 41/25 58/25	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	q	0	1	1	0	0				lchey
+habent	zl	f66r.81	d	raral	5	5	q	1	0	1	16	1	7/8 7/25 7/42 7/59 24/8 24/25 24/42 24/59 41/8 41/25 41/42 41/59 58/8 58/25 58/42 58/59	lchey	rnu	lkeedy
+habent	zl	f66r.81	d	raral	5	5	q	1	1	1	0	0				lchey
+habent	it	f66r.50	y	rary	9	9	free	0	0	1	68	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	free	1	0	1	272	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	arrow	0	0	1	4	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	arrow	0	1	1	1	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	arrow	1	0	1	16	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	arrow	1	1	1	1	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	q	0	0	1	4	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	q	0	1	1	4	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	q	1	0	1	16	0				pdaiin
+habent	it	f66r.50	y	rary	9	9	q	1	1	1	4	0				pdaiin
+habent	it	f66r.51	o	rary	9	9	free	0	0	1	68	0				rair
+habent	it	f66r.51	o	rary	9	9	free	1	0	1	272	0				rair
+habent	it	f66r.51	o	rary	9	9	arrow	0	0	1	4	0				rair
+habent	it	f66r.51	o	rary	9	9	arrow	0	1	1	4	0				rair
+habent	it	f66r.51	o	rary	9	9	arrow	1	0	1	16	0				rair
+habent	it	f66r.51	o	rary	9	9	arrow	1	1	1	4	0				rair
+habent	it	f66r.51	o	rary	9	9	q	0	0	1	4	0				rair
+habent	it	f66r.51	o	rary	9	9	q	0	1	1	4	0				rair
+habent	it	f66r.51	o	rary	9	9	q	1	0	1	16	0				rair
+habent	it	f66r.51	o	rary	9	9	q	1	1	1	4	0				rair
+habent	it	f66r.52	s	sals	10	10	free	0	0	1	68	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	free	1	0	1	272	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	arrow	0	0	1	4	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	arrow	0	1	1	0	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	arrow	1	0	1	16	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	arrow	1	1	1	0	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	q	0	0	1	4	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	q	0	1	1	0	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	q	1	0	1	16	0				ykshedy
+habent	it	f66r.52	s	sals	10	10	q	1	1	1	0	0				ykshedy
+habent	it	f66r.53	sh	sals	11	11	free	0	0	1	68	0				shdy
+habent	it	f66r.53	sh	sals	11	11	free	1	0	1	272	0				shdy
+habent	it	f66r.53	sh	sals	11	11	arrow	0	0	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	arrow	0	1	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	arrow	1	0	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	arrow	1	1	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	q	0	0	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	q	0	1	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	q	1	0	0	0	0				shdy
+habent	it	f66r.53	sh	sals	11	11	q	1	1	0	0	0				shdy
+habent	it	f66r.54	y	qor	8	8	free	0	0	1	68	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	free	1	0	1	272	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	arrow	0	0	1	4	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	arrow	0	1	1	4	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	arrow	1	0	1	16	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	arrow	1	1	1	4	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	q	0	0	1	4	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	q	0	1	1	4	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	q	1	0	1	16	0				qokeeody
+habent	it	f66r.54	y	qor	8	8	q	1	1	1	4	0				qokeeody
+habent	it	f66r.55	d	qor	8	8	free	0	0	1	68	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	free	1	0	1	272	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	arrow	0	0	1	4	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	arrow	0	1	1	4	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	arrow	1	0	1	16	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	arrow	1	1	1	4	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	q	0	0	1	4	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	q	0	1	1	4	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	q	1	0	1	16	0				ykeeody
+habent	it	f66r.55	d	qor	8	8	q	1	1	1	4	0				ykeeody
+habent	it	f66r.56	o	qor	3	3	free	0	0	1	68	0				dsheol
+habent	it	f66r.56	o	qor	3	3	free	1	0	1	272	0				dsheol
+habent	it	f66r.56	o	qor	3	3	arrow	0	0	1	4	0				dsheol
+habent	it	f66r.56	o	qor	3	3	arrow	0	1	1	4	0				dsheol
+habent	it	f66r.56	o	qor	3	3	arrow	1	0	1	16	0				dsheol
+habent	it	f66r.56	o	qor	3	3	arrow	1	1	1	4	0				dsheol
+habent	it	f66r.56	o	qor	3	3	q	0	0	1	4	0				dsheol
+habent	it	f66r.56	o	qor	3	3	q	0	1	1	4	0				dsheol
+habent	it	f66r.56	o	qor	3	3	q	1	0	1	16	0				dsheol
+habent	it	f66r.56	o	qor	3	3	q	1	1	1	4	0				dsheol
+habent	it	f66r.57	f	dary	9	9	free	0	0	1	68	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	free	1	0	1	272	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	arrow	0	0	1	2	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	arrow	0	1	1	0	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	arrow	1	0	1	8	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	arrow	1	1	1	0	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	q	0	0	1	2	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	q	0	1	1	0	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	q	1	0	1	8	0				tocpheey
+habent	it	f66r.57	f	dary	9	9	q	1	1	1	0	0				tocpheey
+habent	it	f66r.58	@169;	dary	12	0	free	0	0	0	68	0				
+habent	it	f66r.58	@169;	dary	12	0	free	1	0	0	272	0				
+habent	it	f66r.58	@169;	dary	12	0	arrow	0	0	0	4	0				
+habent	it	f66r.58	@169;	dary	12	0	arrow	0	1	0	0	0				
+habent	it	f66r.58	@169;	dary	12	0	arrow	1	0	0	16	0				
+habent	it	f66r.58	@169;	dary	12	0	arrow	1	1	0	0	0				
+habent	it	f66r.58	@169;	dary	12	0	q	0	0	0	4	0				
+habent	it	f66r.58	@169;	dary	12	0	q	0	1	0	0	0				
+habent	it	f66r.58	@169;	dary	12	0	q	1	0	0	16	0				
+habent	it	f66r.58	@169;	dary	12	0	q	1	1	0	0	0				
+habent	it	f66r.59	x	ykeol	10	10	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 10/25 11/25 12/25 13/25 14/25 15/25 16/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 25/25 26/25 27/25 28/25 29/25 31/25 32/25 33/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 42/25 43/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qocheky	ong	shetey
+habent	it	f66r.59	x	ykeol	10	10	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/42 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 11/8 11/25 11/42 11/59 12/8 12/25 12/42 12/59 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 25/59 26/8 26/25 26/42 26/59 27/25 27/42 27/59 28/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/8 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/42 44/59 45/8 45/25 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/25 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/59 62/8 62/25 62/42 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	qocheky	ong	shetey
+habent	it	f66r.59	x	ykeol	10	10	arrow	0	0	1	4	1	6/25 23/25 40/25 57/25	qocheky	bng	shetey
+habent	it	f66r.59	x	ykeol	10	10	arrow	0	1	1	0	0				qocheky
+habent	it	f66r.59	x	ykeol	10	10	arrow	1	0	1	16	1	6/8 6/25 6/42 6/59 23/8 23/25 23/42 23/59 40/8 40/25 40/42 40/59 57/8 57/25 57/42 57/59	qocheky	bng	shetey
+habent	it	f66r.59	x	ykeol	10	10	arrow	1	1	1	0	0				qocheky
+habent	it	f66r.59	x	ykeol	10	10	q	0	0	1	4	1	4/25 21/25 38/25 55/25	qocheky	gng	shetey
+habent	it	f66r.59	x	ykeol	10	10	q	0	1	1	0	0				qocheky
+habent	it	f66r.59	x	ykeol	10	10	q	1	0	1	16	1	4/8 4/25 4/42 4/59 21/8 21/25 21/42 21/59 38/8 38/25 38/42 38/59 55/8 55/25 55/42 55/59	qocheky	gng	shetey
+habent	it	f66r.59	x	ykeol	10	10	q	1	1	1	0	0				qocheky
+habent	it	f66r.60	air	ykeol	9	9	free	0	0	1	68	0				shor
+habent	it	f66r.60	air	ykeol	9	9	free	1	0	1	272	0				shor
+habent	it	f66r.60	air	ykeol	9	9	arrow	0	0	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	arrow	0	1	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	arrow	1	0	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	arrow	1	1	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	q	0	0	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	q	0	1	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	q	1	0	0	0	0				shor
+habent	it	f66r.60	air	ykeol	9	9	q	1	1	0	0	0				shor
+habent	it	f66r.61	d	saly	11	11	free	0	0	1	68	0				qokchey
+habent	it	f66r.61	d	saly	11	11	free	1	0	1	272	0				qokchey
+habent	it	f66r.61	d	saly	11	11	arrow	0	0	1	4	0				qokchey
+habent	it	f66r.61	d	saly	11	11	arrow	0	1	1	0	0				qokchey
+habent	it	f66r.61	d	saly	11	11	arrow	1	0	1	16	0				qokchey
+habent	it	f66r.61	d	saly	11	11	arrow	1	1	1	0	0				qokchey
+habent	it	f66r.61	d	saly	11	11	q	0	0	1	4	0				qokchey
+habent	it	f66r.61	d	saly	11	11	q	0	1	1	0	0				qokchey
+habent	it	f66r.61	d	saly	11	11	q	1	0	1	16	0				qokchey
+habent	it	f66r.61	d	saly	11	11	q	1	1	1	0	0				qokchey
+habent	it	f66r.62	sh	saly	8	6	free	0	0	1	68	2	4/25 6/25 7/25 8/25 9/25 10/25 12/25 13/25 14/25 15/25 16/25 17/25 19/25 21/25 23/25 24/25 25/25 26/25 27/25 29/25 30/25 31/25 32/25 33/25 34/25 38/25 40/25 41/25 42/25 43/25 44/25 46/25 47/25 48/25 49/25 50/25 51/25 55/25 57/25 58/25 60/25 61/25 63/25 64/25 66/25 67/25 68/25	ol cheeky	ernog	daiir
+habent	it	f66r.62	sh	saly	8	6	free	1	0	1	272	2	2/8 4/8 4/25 4/42 4/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/8 8/25 8/59 9/8 9/25 9/42 9/59 10/8 10/25 10/42 10/59 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/59 15/8 15/25 15/42 15/59 16/8 16/25 16/42 16/59 17/8 17/25 17/42 17/59 19/25 21/8 21/25 21/42 21/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/8 25/25 25/42 26/8 26/25 26/42 26/59 27/8 27/25 27/42 27/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 32/8 32/25 32/42 32/59 33/8 33/25 33/42 33/59 34/8 34/25 34/42 34/59 36/42 38/8 38/25 38/42 38/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/25 42/42 42/59 43/8 43/25 43/42 43/59 44/8 44/25 44/42 44/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/25 48/42 48/59 49/8 49/25 49/42 49/59 50/8 50/25 50/42 50/59 51/8 51/25 51/42 51/59 53/59 55/8 55/25 55/42 55/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 59/42 59/59 60/8 60/25 60/42 60/59 61/8 61/25 61/42 61/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/42 65/59 66/8 66/25 66/42 66/59 67/8 67/25 67/42 67/59 68/8 68/25 68/42 68/59	ol cheeky	srnog	daiir
+habent	it	f66r.62	sh	saly	8	6	arrow	0	0	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	arrow	0	1	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	arrow	1	0	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	arrow	1	1	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	q	0	0	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	q	0	1	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	q	1	0	0	0	0				ol
+habent	it	f66r.62	sh	saly	8	6	q	1	1	0	0	0				ol
+habent	it	f66r.63	y	salf	9	9	free	0	0	1	68	0				pchof
+habent	it	f66r.63	y	salf	9	9	free	1	0	1	272	0				pchof
+habent	it	f66r.63	y	salf	9	9	arrow	0	0	1	4	0				pchof
+habent	it	f66r.63	y	salf	9	9	arrow	0	1	1	0	0				pchof
+habent	it	f66r.63	y	salf	9	9	arrow	1	0	1	16	0				pchof
+habent	it	f66r.63	y	salf	9	9	arrow	1	1	1	0	0				pchof
+habent	it	f66r.63	y	salf	9	9	q	0	0	1	4	0				pchof
+habent	it	f66r.63	y	salf	9	9	q	0	1	1	0	0				pchof
+habent	it	f66r.63	y	salf	9	9	q	1	0	1	16	0				pchof
+habent	it	f66r.63	y	salf	9	9	q	1	1	1	0	0				pchof
+habent	it	f66r.64	f	salf	10	10	free	0	0	1	68	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	free	1	0	1	272	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	arrow	0	0	1	2	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	arrow	0	1	1	0	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	arrow	1	0	1	8	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	arrow	1	1	1	0	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	q	0	0	1	2	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	q	0	1	1	0	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	q	1	0	1	8	0				dalcheeeky
+habent	it	f66r.64	f	salf	10	10	q	1	1	1	0	0				dalcheeeky
+habent	it	f66r.65	f	fary	11	11	free	0	0	1	68	1	16/25 36/25 45/25 49/25 53/25	dar	hh	shedy
+habent	it	f66r.65	f	fary	11	11	free	1	0	1	272	1	2/42 2/59 11/59 15/59 16/25 19/8 19/59 28/8 32/8 33/42 36/8 36/25 45/25 49/25 50/59 53/25 53/42 62/42 66/42 67/8	dar	dh	shedy
+habent	it	f66r.65	f	fary	11	11	arrow	0	0	1	2	0				dar
+habent	it	f66r.65	f	fary	11	11	arrow	0	1	1	2	0				dar
+habent	it	f66r.65	f	fary	11	11	arrow	1	0	1	8	0				dar
+habent	it	f66r.65	f	fary	11	11	arrow	1	1	1	4	0				dar
+habent	it	f66r.65	f	fary	11	11	q	0	0	1	2	0				dar
+habent	it	f66r.65	f	fary	11	11	q	0	1	1	2	0				dar
+habent	it	f66r.65	f	fary	11	11	q	1	0	1	8	0				dar
+habent	it	f66r.65	f	fary	11	11	q	1	1	1	2	0				dar
+habent	it	f66r.66	y	fary	7	7	free	0	0	1	68	0				shor
+habent	it	f66r.66	y	fary	7	7	free	1	0	1	272	0				shor
+habent	it	f66r.66	y	fary	7	7	arrow	0	0	1	4	0				shor
+habent	it	f66r.66	y	fary	7	7	arrow	0	1	1	4	0				shor
+habent	it	f66r.66	y	fary	7	7	arrow	1	0	1	16	0				shor
+habent	it	f66r.66	y	fary	7	7	arrow	1	1	1	4	0				shor
+habent	it	f66r.66	y	fary	7	7	q	0	0	1	4	0				shor
+habent	it	f66r.66	y	fary	7	7	q	0	1	1	1	0				shor
+habent	it	f66r.66	y	fary	7	7	q	1	0	1	16	0				shor
+habent	it	f66r.66	y	fary	7	7	q	1	1	1	1	0				shor
+habent	it	f66r.67	d	qotesy	9	9	free	0	0	1	68	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	free	1	0	1	272	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	arrow	0	0	1	4	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	arrow	0	1	1	2	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	arrow	1	0	1	16	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	arrow	1	1	1	2	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	q	0	0	1	4	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	q	0	1	1	2	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	q	1	0	1	16	0				psheody
+habent	it	f66r.67	d	qotesy	9	9	q	1	1	1	2	0				psheody
+habent	it	f66r.68	s	qotesy	13	13	free	0	0	1	68	0				sair
+habent	it	f66r.68	s	qotesy	13	13	free	1	0	1	272	0				sair
+habent	it	f66r.68	s	qotesy	13	13	arrow	0	0	1	4	0				sair
+habent	it	f66r.68	s	qotesy	13	13	arrow	0	1	1	2	0				sair
+habent	it	f66r.68	s	qotesy	13	13	arrow	1	0	1	16	0				sair
+habent	it	f66r.68	s	qotesy	13	13	arrow	1	1	1	2	0				sair
+habent	it	f66r.68	s	qotesy	13	13	q	0	0	1	4	0				sair
+habent	it	f66r.68	s	qotesy	13	13	q	0	1	1	2	0				sair
+habent	it	f66r.68	s	qotesy	13	13	q	1	0	1	16	0				sair
+habent	it	f66r.68	s	qotesy	13	13	q	1	1	1	2	0				sair
+habent	it	f66r.69	f	ykaly	9	9	free	0	0	1	68	1	27/25	tosheo	mbo	qokaldy
+habent	it	f66r.69	f	ykaly	9	9	free	1	0	1	272	1	10/8 27/25 44/42 61/59	tosheo	mbo	qokaldy
+habent	it	f66r.69	f	ykaly	9	9	arrow	0	0	1	2	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	arrow	0	1	1	0	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	arrow	1	0	1	8	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	arrow	1	1	1	0	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	q	0	0	1	2	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	q	0	1	1	0	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	q	1	0	1	8	0				tosheo
+habent	it	f66r.69	f	ykaly	9	9	q	1	1	1	0	0				tosheo
+habent	it	f66r.70	e	ykaly	11	11	free	0	0	1	68	1	21/25 25/25	todeeey	mrooou	keody
+habent	it	f66r.70	e	ykaly	11	11	free	1	0	1	272	1	4/8 8/8 21/25 25/25 38/42 42/42 55/59 59/59	todeeey	mrooou	keody
+habent	it	f66r.70	e	ykaly	11	11	arrow	0	0	1	4	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	arrow	0	1	1	0	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	arrow	1	0	1	16	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	arrow	1	1	1	0	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	q	0	0	1	4	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	q	0	1	1	0	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	q	1	0	1	16	0				todeeey
+habent	it	f66r.70	e	ykaly	11	11	q	1	1	1	0	0				todeeey
+habent	it	f66r.71	@172;	ykaly	10	10	free	0	0	1	68	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	free	1	0	1	272	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	arrow	0	0	1	4	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	arrow	0	1	1	0	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	arrow	1	0	1	16	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	arrow	1	1	1	0	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	q	0	0	1	4	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	q	0	1	1	0	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	q	1	0	1	16	0				saiir
+habent	it	f66r.71	@172;	ykaly	10	10	q	1	1	1	0	0				saiir
+habent	it	f66r.72	x	doly	10	10	free	0	0	1	68	0				sshedy
+habent	it	f66r.72	x	doly	10	10	free	1	0	1	272	0				sshedy
+habent	it	f66r.72	x	doly	10	10	arrow	0	0	1	4	0				sshedy
+habent	it	f66r.72	x	doly	10	10	arrow	0	1	1	0	0				sshedy
+habent	it	f66r.72	x	doly	10	10	arrow	1	0	1	16	0				sshedy
+habent	it	f66r.72	x	doly	10	10	arrow	1	1	1	0	0				sshedy
+habent	it	f66r.72	x	doly	10	10	q	0	0	1	4	0				sshedy
+habent	it	f66r.72	x	doly	10	10	q	0	1	1	0	0				sshedy
+habent	it	f66r.72	x	doly	10	10	q	1	0	1	16	0				sshedy
+habent	it	f66r.72	x	doly	10	10	q	1	1	1	0	0				sshedy
+habent	it	f66r.73	t	doly	10	10	free	0	0	1	68	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	free	1	0	1	272	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	arrow	0	0	1	4	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	arrow	0	1	1	0	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	arrow	1	0	1	16	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	arrow	1	1	1	0	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	q	0	0	1	4	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	q	0	1	1	1	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	q	1	0	1	16	0				ysheeod
+habent	it	f66r.73	t	doly	10	10	q	1	1	1	1	0				ysheeod
+habent	it	f66r.74	@195;	saiin	9	9	free	0	0	1	68	1	10/25 30/25 43/25	ydaiin	uha	shody
+habent	it	f66r.74	@195;	saiin	9	9	free	1	0	1	272	1	9/59 10/25 13/8 26/8 27/42 30/25 43/25 44/59 47/42 60/42 61/8 64/59	ydaiin	uca	shody
+habent	it	f66r.74	@195;	saiin	9	9	arrow	0	0	1	4	0				ydaiin
+habent	it	f66r.74	@195;	saiin	9	9	arrow	0	1	1	3	0				ydaiin
+habent	it	f66r.74	@195;	saiin	9	9	arrow	1	0	1	16	0				ydaiin
+habent	it	f66r.74	@195;	saiin	9	9	arrow	1	1	1	3	0				ydaiin
+habent	it	f66r.74	@195;	saiin	9	9	q	0	0	1	4	1	10/25	ydaiin	uha	shody
+habent	it	f66r.74	@195;	saiin	9	9	q	0	1	1	4	1	43/25	ydaiin	uca	shody
+habent	it	f66r.74	@195;	saiin	9	9	q	1	0	1	16	1	10/25 27/42 44/59 61/8	ydaiin	uha	shody
+habent	it	f66r.74	@195;	saiin	9	9	q	1	1	1	4	1	43/25	ydaiin	uca	shody
+habent	it	f66r.75	l	saiin	12	12	free	0	0	1	68	1	36/25 53/25	tcheo	lne	sheor
+habent	it	f66r.75	l	saiin	12	12	free	1	0	1	272	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	it	f66r.75	l	saiin	12	12	arrow	0	0	1	4	1	36/25 53/25	tcheo	lne	sheor
+habent	it	f66r.75	l	saiin	12	12	arrow	0	1	1	1	0				tcheo
+habent	it	f66r.75	l	saiin	12	12	arrow	1	0	1	16	1	2/42 2/59 19/8 19/59 36/8 36/25 53/25 53/42	tcheo	lne	sheor
+habent	it	f66r.75	l	saiin	12	12	arrow	1	1	1	1	0				tcheo
+habent	it	f66r.75	l	saiin	12	12	q	0	0	1	4	0				tcheo
+habent	it	f66r.75	l	saiin	12	12	q	0	1	1	4	0				tcheo
+habent	it	f66r.75	l	saiin	12	12	q	1	0	1	16	0				tcheo
+habent	it	f66r.75	l	saiin	12	12	q	1	1	1	4	0				tcheo
+habent	it	f66r.76	r	qokal	9	9	free	0	0	1	68	2	16/25	daiin sheol	habor	qocthedy
+habent	it	f66r.76	r	qokal	9	9	free	1	0	1	272	2	16/25 33/42 50/59 67/8	daiin sheol	habor	qocthedy
+habent	it	f66r.76	r	qokal	9	9	arrow	0	0	1	4	0				daiin
+habent	it	f66r.76	r	qokal	9	9	arrow	0	1	1	0	0				daiin
+habent	it	f66r.76	r	qokal	9	9	arrow	1	0	1	16	0				daiin
+habent	it	f66r.76	r	qokal	9	9	arrow	1	1	1	0	0				daiin
+habent	it	f66r.76	r	qokal	9	9	q	0	0	1	4	0				daiin
+habent	it	f66r.76	r	qokal	9	9	q	0	1	1	0	0				daiin
+habent	it	f66r.76	r	qokal	9	9	q	1	0	1	16	0				daiin
+habent	it	f66r.76	r	qokal	9	9	q	1	1	1	0	0				daiin
+habent	it	f66r.77	t	qokal	10	10	free	0	0	1	68	2	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 45/25 46/25 47/25 48/25 49/25 50/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 59/25 60/25 61/25 62/25 63/25 64/25 65/25 66/25 67/25 68/25	qokey ar	ocuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	free	1	0	1	272	2	1/25 1/42 2/25 2/42 3/25 3/42 4/25 4/42 5/25 5/42 6/25 6/42 7/25 7/42 8/25 8/42 9/25 9/42 10/42 11/42 11/59 12/42 12/59 13/42 13/59 14/42 14/59 15/42 15/59 16/42 16/59 17/42 17/59 18/42 18/59 19/42 19/59 20/42 20/59 21/42 21/59 22/42 22/59 23/42 23/59 24/42 24/59 25/42 25/59 26/42 26/59 27/59 28/8 28/59 29/8 29/59 30/8 30/59 31/8 31/59 32/8 32/59 33/8 33/59 34/8 34/59 35/8 35/59 36/8 36/59 37/8 37/59 38/8 38/59 39/8 39/59 40/8 40/59 41/8 41/59 42/8 42/59 43/8 43/59 44/8 45/8 45/25 46/8 46/25 47/8 47/25 48/8 48/25 49/8 49/25 50/8 50/25 51/8 51/25 52/8 52/25 53/8 53/25 54/8 54/25 55/8 55/25 56/8 56/25 57/8 57/25 58/8 58/25 59/8 59/25 60/8 60/25 61/25 62/25 62/42 63/25 63/42 64/25 64/42 65/25 65/42 66/25 66/42 67/25 67/42 68/25 68/42	qokey ar	ocuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	arrow	0	0	1	4	2	45/25 62/25	qokey ar	cuuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	arrow	0	1	1	0	0				qokey
+habent	it	f66r.77	t	qokal	10	10	arrow	1	0	1	16	2	11/42 11/59 28/8 28/59 45/8 45/25 62/25 62/42	qokey ar	ccuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	arrow	1	1	1	0	0				qokey
+habent	it	f66r.77	t	qokal	10	10	q	0	0	1	4	2	50/25 67/25	qokey ar	iuuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	q	0	1	1	0	0				qokey
+habent	it	f66r.77	t	qokal	10	10	q	1	0	1	16	2	16/42 16/59 33/8 33/59 50/8 50/25 67/25 67/42	qokey ar	icuh	olkeol
+habent	it	f66r.77	t	qokal	10	10	q	1	1	1	0	0				qokey
+habent	it	f66r.78	o	qolsa	9	9	free	0	0	1	68	2	16/25 36/25 49/25 53/25	dor aiin	heba	sheeol
+habent	it	f66r.78	o	qolsa	9	9	free	1	0	1	272	2	2/42 2/59 15/59 16/25 19/8 19/59 32/8 33/42 36/8 36/25 49/25 50/59 53/25 53/42 66/42 67/8	dor aiin	deba	sheeol
+habent	it	f66r.78	o	qolsa	9	9	arrow	0	0	1	4	0				dor
+habent	it	f66r.78	o	qolsa	9	9	arrow	0	1	1	0	0				dor
+habent	it	f66r.78	o	qolsa	9	9	arrow	1	0	1	16	0				dor
+habent	it	f66r.78	o	qolsa	9	9	arrow	1	1	1	0	0				dor
+habent	it	f66r.78	o	qolsa	9	9	q	0	0	1	4	0				dor
+habent	it	f66r.78	o	qolsa	9	9	q	0	1	1	0	0				dor
+habent	it	f66r.78	o	qolsa	9	9	q	1	0	1	16	0				dor
+habent	it	f66r.78	o	qolsa	9	9	q	1	1	1	0	0				dor
+habent	it	f66r.79	x	qolsa	8	8	free	0	0	1	68	2	51/25	sheol oteey	boredou	ldaiin
+habent	it	f66r.79	x	qolsa	8	8	free	1	0	1	272	2	17/59 34/8 51/25 68/42	sheol oteey	boredou	ldaiin
+habent	it	f66r.79	x	qolsa	8	8	arrow	0	0	1	4	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	arrow	0	1	1	0	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	arrow	1	0	1	16	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	arrow	1	1	1	0	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	q	0	0	1	4	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	q	0	1	1	0	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	q	1	0	1	16	0				sheol
+habent	it	f66r.79	x	qolsa	8	8	q	1	1	1	0	0				sheol
+habent	it	f66r.80	p	raral	9	9	free	0	0	1	68	1	16/25 36/25 45/25 49/25 53/25	daiin	ha	shey
+habent	it	f66r.80	p	raral	9	9	free	1	0	1	272	1	2/42 2/59 11/59 15/59 16/25 19/8 19/59 28/8 32/8 33/42 36/8 36/25 45/25 49/25 50/59 53/25 53/42 62/42 66/42 67/8	daiin	da	shey
+habent	it	f66r.80	p	raral	9	9	arrow	0	0	1	2	0				daiin
+habent	it	f66r.80	p	raral	9	9	arrow	0	1	1	0	0				daiin
+habent	it	f66r.80	p	raral	9	9	arrow	1	0	1	8	0				daiin
+habent	it	f66r.80	p	raral	9	9	arrow	1	1	1	0	0				daiin
+habent	it	f66r.80	p	raral	9	9	q	0	0	1	2	0				daiin
+habent	it	f66r.80	p	raral	9	9	q	0	1	1	0	0				daiin
+habent	it	f66r.80	p	raral	9	9	q	1	0	1	8	0				daiin
+habent	it	f66r.80	p	raral	9	9	q	1	1	1	0	0				daiin
+habent	it	f66r.81	d	raral	5	5	free	0	0	1	68	1	1/25 2/25 3/25 4/25 5/25 6/25 7/25 8/25 9/25 11/25 12/25 13/25 14/25 15/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 26/25 28/25 29/25 30/25 31/25 32/25 34/25 35/25 36/25 37/25 38/25 39/25 40/25 41/25 43/25 44/25 46/25 47/25 48/25 49/25 51/25 52/25 53/25 54/25 55/25 56/25 57/25 58/25 60/25 62/25 63/25 64/25 65/25 66/25 68/25	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	free	1	0	1	272	1	1/8 1/25 1/42 1/59 2/8 2/25 2/42 2/59 3/8 3/25 3/42 3/59 4/8 4/25 4/42 4/59 5/8 5/25 5/42 5/59 6/8 6/25 6/42 6/59 7/8 7/25 7/42 7/59 8/25 9/8 9/25 9/42 9/59 10/59 11/8 11/25 11/42 12/8 12/25 12/42 12/59 13/8 13/25 13/42 13/59 14/8 14/25 14/42 14/59 15/8 15/25 15/42 15/59 17/8 17/25 17/42 17/59 18/8 18/25 18/42 18/59 19/8 19/25 19/42 19/59 20/8 20/25 20/42 20/59 21/8 21/25 21/42 21/59 22/8 22/25 22/42 22/59 23/8 23/25 23/42 23/59 24/8 24/25 24/42 24/59 25/42 26/8 26/25 26/42 26/59 27/8 28/25 28/42 28/59 29/8 29/25 29/42 29/59 30/8 30/25 30/42 30/59 31/8 31/25 31/42 31/59 32/8 32/25 32/42 32/59 34/8 34/25 34/42 34/59 35/8 35/25 35/42 35/59 36/8 36/25 36/42 36/59 37/8 37/25 37/42 37/59 38/8 38/25 38/42 38/59 39/8 39/25 39/42 39/59 40/8 40/25 40/42 40/59 41/8 41/25 41/42 41/59 42/59 43/8 43/25 43/42 43/59 44/25 45/8 45/42 45/59 46/8 46/25 46/42 46/59 47/8 47/25 47/42 47/59 48/8 48/25 48/42 48/59 49/8 49/25 49/42 49/59 51/8 51/25 51/42 51/59 52/8 52/25 52/42 52/59 53/8 53/25 53/42 53/59 54/8 54/25 54/42 54/59 55/8 55/25 55/42 55/59 56/8 56/25 56/42 56/59 57/8 57/25 57/42 57/59 58/8 58/25 58/42 58/59 59/8 60/8 60/25 60/42 60/59 61/42 62/8 62/25 62/59 63/8 63/25 63/42 63/59 64/8 64/25 64/42 64/59 65/8 65/25 65/42 65/59 66/8 66/25 66/42 66/59 68/8 68/25 68/42 68/59	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	arrow	0	0	1	4	1	3/25 20/25 37/25 54/25	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	arrow	0	1	1	0	0				lchey
+habent	it	f66r.81	d	raral	5	5	arrow	1	0	1	16	1	3/8 3/25 3/42 3/59 20/8 20/25 20/42 20/59 37/8 37/25 37/42 37/59 54/8 54/25 54/42 54/59	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	arrow	1	1	1	0	0				lchey
+habent	it	f66r.81	d	raral	5	5	q	0	0	1	4	1	7/25 24/25 41/25 58/25	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	q	0	1	1	0	0				lchey
+habent	it	f66r.81	d	raral	5	5	q	1	0	1	16	1	7/8 7/25 7/42 7/59 24/8 24/25 24/42 24/59 41/8 41/25 41/42 41/59 58/8 58/25 58/42 58/59	lchey	rnu	lkeedy
+habent	it	f66r.81	d	raral	5	5	q	1	1	1	0	0				lchey

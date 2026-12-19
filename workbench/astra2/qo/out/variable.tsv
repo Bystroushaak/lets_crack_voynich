@@ -1,0 +1,21 @@
+mode	reading	AABBA	AAA	BBB	AA	BB	AABB	skip1	skip2	skip3	skip4	skip5
+source	ordinary	0	1	103	123	13596	0	0	0	1	0	0
+source	ordinary_allow_equal	2	4	143	154	16677	3					
+source	last3	0	165	103	18324	13596	2					
+source	last2	1	4157	3081	150492	128910	98					
+source	last1	12987	266885	249196	1400360	1337915	54264					
+source	three_fused	0	103	103	13596	13596	4					
+source	two_fused	4	2318	2318	111750	111750	78					
+source	one_fused	14656	247153	247153	1280332	1280332	57043					
+source	any_three	43	1330	1330	65481	65481	136					
+source	any_two	659	36425	36425	466290	466290	3986					
+shuffled	ordinary	0	0	7	53	5846	0	0	0	0	0	0
+shuffled	ordinary_allow_equal	0	0	13	75	8584	0					
+shuffled	last3	0	7	7	5858	5846	0					
+shuffled	last2	1	1526	1514	96565	96538	29					
+shuffled	last1	9657	235660	234789	1334779	1332186	45749					
+shuffled	three_fused	0	7	7	5846	5846	0					
+shuffled	two_fused	0	1461	1461	96545	96545	20					
+shuffled	one_fused	9574	235437	235437	1332320	1332320	45781					
+shuffled	any_three	0	137	137	25763	25763	0					
+shuffled	any_two	96	20924	20924	372148	372148	1442					

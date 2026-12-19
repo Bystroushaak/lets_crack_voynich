@@ -1,0 +1,225 @@
+panel	sample	row	home	after	gap	pairs	conditions	kept	conflict	possible	example
+earlier	all	4	16	12	0	1055	225	39	2	0	
+earlier	qo	4	16	12	0	1029	207	45	3	0	
+earlier	all	9	16	3	3	1055	245	49	3	0	
+earlier	qo	9	16	3	3	1029	227	57	3	0	
+earlier	all	12	2	9	4	1055	236	46	3	0	
+earlier	qo	12	2	9	4	1029	223	56	0	1	q q qo qo q q qo qo q q qo q q q qo qo qok
+earlier	all	12	3	17	16	1055	225	42	4	0	
+earlier	qo	12	3	17	16	1029	210	55	4	0	
+earlier	all	37	13	9	2	1055	234	43	2	0	
+earlier	qo	37	13	9	2	1029	220	49	0	1	q qo qo qo qok qo q qo qo qok qo q q qo qo q q
+earlier	all	48	7	3	5	1055	234	49	2	0	
+earlier	qo	48	7	3	5	1029	218	53	0	1	q qo qo q q qo qo q q qo qok q q qok qo q q
+earlier	all	48	14	7	7	1055	192	42	3	0	
+earlier	qo	48	14	7	7	1029	177	40	5	0	
+earlier	all	63	1	14	9	1055	232	47	3	0	
+earlier	qo	63	1	14	9	1029	217	54	3	0	
+earlier	all	65	9	6	16	1055	246	53	5	0	
+earlier	qo	65	9	6	16	1029	228	59	5	0	
+earlier	all	83	11	2	8	1055	245	61	4	0	
+earlier	qo	83	11	2	8	1029	227	62	3	0	
+earlier	all	83	16	10	14	1055	249	51	3	0	
+earlier	qo	83	16	10	14	1029	229	59	3	0	
+earlier	all	90	11	3	16	1055	233	46	4	0	
+earlier	qo	90	11	3	16	1029	220	51	3	0	
+earlier	all	92	10	16	4	1055	220	46	3	0	
+earlier	qo	92	10	16	4	1029	207	51	4	0	
+earlier	all	101	11	9	7	1055	217	44	3	0	
+earlier	qo	101	11	9	7	1029	203	48	0	1	qo qo q qo q qo q qo q qok qo q qok qo q qo q
+earlier	all	101	11	15	13	1055	226	39	6	0	
+earlier	qo	101	11	15	13	1029	212	41	6	0	
+earlier	all	120	3	8	0	1055	202	45	2	0	
+earlier	qo	120	3	8	0	1029	190	53	6	0	
+earlier	all	120	14	13	6	1055	221	41	3	0	
+earlier	qo	120	14	13	6	1029	203	49	3	0	
+earlier	all	124	1	9	7	1055	221	49	4	0	
+earlier	qo	124	1	9	7	1029	205	62	0	1	q q qo qo q q qo qo q qok qo qo q q qo qok q
+earlier	all	143	8	2	2	1055	216	46	4	0	
+earlier	qo	143	8	2	2	1029	197	49	0	1	q q qo qo q qo q q qo qo qo q q qok qo qo qokar
+earlier	all	149	8	6	14	1055	218	43	2	0	
+earlier	qo	149	8	6	14	1029	203	51	0	1	q qok qok qo q q qok qo qo qo qo q qo qo q q q
+earlier	all	150	10	16	2	1055	215	45	3	0	
+earlier	qo	150	10	16	2	1029	200	50	5	0	
+earlier	all	158	9	10	4	1055	207	39	2	0	
+earlier	qo	158	9	10	4	1029	191	48	3	0	
+earlier	all	174	8	14	11	1055	242	51	3	0	
+earlier	qo	174	8	14	11	1029	224	58	3	0	
+earlier	all	189	10	16	2	1055	211	53	3	0	
+earlier	qo	189	10	16	2	1029	193	54	3	0	
+earlier	all	192	7	3	14	1055	229	50	3	0	
+earlier	qo	192	7	3	14	1029	211	56	0	1	qo q q q qo q q q q q qo qo qok qok qo qo qo
+earlier	all	199	4	4	16	1055	233	46	4	0	
+earlier	qo	199	4	4	16	1029	218	52	4	0	
+earlier	all	200	11	11	0	1055	234	46	3	0	
+earlier	qo	200	11	11	0	1029	216	53	9	0	
+earlier	all	205	15	7	2	1055	219	47	5	0	
+earlier	qo	205	15	7	2	1029	203	53	0	1	q q qo qo q q qo qo qok q q qo qo q q qo qok
+earlier	all	207	8	6	14	1055	229	43	2	0	
+earlier	qo	207	8	6	14	1029	212	46	3	0	
+earlier	all	211	1	7	13	1055	250	49	3	0	
+earlier	qo	211	1	7	13	1029	235	55	6	0	
+earlier	all	233	14	9	15	1055	190	44	3	0	
+earlier	qo	233	14	9	15	1029	174	53	0	1	q q qo qo qo qok q qok qo qo q q q qok qo qo q
+earlier	all	233	15	17	10	1055	239	50	3	0	
+earlier	qo	233	15	17	10	1029	224	56	4	0	
+earlier	all	246	14	7	2	1055	238	46	2	0	
+earlier	qo	246	14	7	2	1029	221	59	5	0	
+earlier	all	250	9	6	5	1055	221	45	2	0	
+earlier	qo	250	9	6	5	1029	209	52	4	0	
+earlier	all	252	14	4	16	1055	222	40	3	0	
+earlier	qo	252	14	4	16	1029	206	43	3	0	
+earlier	all	270	5	5	2	1055	241	56	2	0	
+earlier	qo	270	5	5	2	1029	222	65	5	0	
+earlier	all	281	11	9	16	1055	239	51	2	0	
+earlier	qo	281	11	9	16	1029	220	56	2	0	
+earlier	all	284	1	11	1	1055	243	45	2	0	
+earlier	qo	284	1	11	1	1029	230	47	6	0	
+earlier	all	287	4	10	14	1055	230	49	5	0	
+earlier	qo	287	4	10	14	1029	214	54	3	0	
+earlier	all	300	7	16	12	1055	239	53	2	0	
+earlier	qo	300	7	16	12	1029	224	63	2	0	
+earlier	all	317	13	17	4	1055	248	46	3	0	
+earlier	qo	317	13	17	4	1029	236	47	3	0	
+earlier	all	319	5	2	10	1055	210	41	3	0	
+earlier	qo	319	5	2	10	1029	193	44	4	0	
+earlier	all	319	11	7	16	1055	242	47	2	0	
+earlier	qo	319	11	7	16	1029	224	52	8	0	
+earlier	all	336	14	2	14	1055	219	49	9	0	
+earlier	qo	336	14	2	14	1029	204	56	10	0	
+earlier	all	347	13	16	6	1055	235	37	2	0	
+earlier	qo	347	13	16	6	1029	219	43	0	1	qo qo q qo q q qo q qo qo q q qo q q qo q
+earlier	all	358	6	7	10	1055	226	57	3	0	
+earlier	qo	358	6	7	10	1029	211	62	4	0	
+earlier	all	362	11	4	16	1055	227	45	3	0	
+earlier	qo	362	11	4	16	1029	214	52	0	1	qo q q qo qo q q qo qo q q q qo qo q q qo
+earlier	all	368	16	3	10	1055	213	51	3	0	
+earlier	qo	368	16	3	10	1029	198	55	4	0	
+earlier	all	380	15	17	3	1055	231	52	3	0	
+earlier	qo	380	15	17	3	1029	219	54	6	0	
+earlier	all	422	7	2	4	1055	226	40	2	0	
+earlier	qo	422	7	2	4	1029	203	46	4	0	
+earlier	all	427	16	17	2	1055	231	49	4	0	
+earlier	qo	427	16	17	2	1029	213	56	0	1	qo q q qo q qo qo q qo q q qo qo q qo q q
+earlier	all	435	13	7	4	1055	225	45	4	0	
+earlier	qo	435	13	7	4	1029	215	55	6	0	
+earlier	all	444	9	6	0	1055	230	45	4	0	
+earlier	qo	444	9	6	0	1029	215	52	4	0	
+earlier	all	451	11	15	1	1055	255	45	2	0	
+earlier	qo	451	11	15	1	1029	240	53	2	0	
+earlier	all	452	13	14	10	1055	242	41	2	0	
+earlier	qo	452	13	14	10	1029	226	48	2	0	
+earlier	all	457	6	9	14	1055	211	49	2	0	
+earlier	qo	457	6	9	14	1029	200	55	5	0	
+earlier	all	457	10	7	10	1055	248	46	2	0	
+earlier	qo	457	10	7	10	1029	229	60	7	0	
+earlier	all	460	11	2	8	1055	243	57	3	0	
+earlier	qo	460	11	2	8	1029	227	57	4	0	
+earlier	all	469	15	14	15	1055	203	40	4	0	
+earlier	qo	469	15	14	15	1029	191	46	10	0	
+earlier	all	473	2	12	4	1055	221	54	4	0	
+earlier	qo	473	2	12	4	1029	205	56	0	1	qo qok q q qo qo q q q qok qok qo qo qo q q q
+earlier	all	474	6	9	0	1055	237	52	2	0	
+earlier	qo	474	6	9	0	1029	222	56	2	0	
+earlier	all	478	11	15	13	1055	219	46	3	0	
+earlier	qo	478	11	15	13	1029	202	51	0	1	qo q qo qok q qo qo q qo qo q qok q qo q qo q
+earlier	all	482	10	16	15	1055	220	45	2	0	
+earlier	qo	482	10	16	15	1029	200	51	3	0	
+earlier	all	491	9	12	9	1055	228	47	3	0	
+earlier	qo	491	9	12	9	1029	214	54	3	0	
+earlier	all	504	10	12	13	1055	220	41	3	0	
+earlier	qo	504	10	12	13	1029	203	49	4	0	
+earlier	all	506	10	8	1	1055	223	45	4	0	
+earlier	qo	506	10	8	1	1029	207	49	7	0	
+earlier	all	524	12	3	1	1055	189	44	5	0	
+earlier	qo	524	12	3	1	1029	169	53	0	1	qo q q q q qo qo qo qo qok q q q q qo qo qo
+earlier	all	530	12	7	12	1055	210	36	3	0	
+earlier	qo	530	12	7	12	1029	194	37	0	1	q q qo q qo qo q q q q qo qo q q qo qok qo
+earlier	all	548	10	7	10	1055	237	56	4	0	
+earlier	qo	548	10	7	10	1029	222	65	6	0	
+earlier	all	575	8	7	4	1055	237	43	3	0	
+earlier	qo	575	8	7	4	1029	220	50	4	0	
+earlier	all	588	12	1	6	1055	197	36	3	0	
+earlier	qo	588	12	1	6	1029	180	37	0	1	q q qo q q qo q q qo q q q qo qo q qo qo
+earlier	all	624	9	13	4	1055	205	43	3	0	
+earlier	qo	624	9	13	4	1029	192	46	3	0	
+earlier	all	629	1	11	15	1055	239	51	3	0	
+earlier	qo	629	1	11	15	1029	227	56	3	0	
+earlier	all	647	14	3	13	1055	212	34	6	0	
+earlier	qo	647	14	3	13	1029	198	37	0	1	qo q q qo qo q q qo q qo qo q q q qo qo qo
+earlier	all	648	11	1	16	1055	231	55	4	0	
+earlier	qo	648	11	1	16	1029	217	65	8	0	
+earlier	all	649	16	15	16	1055	237	44	2	0	
+earlier	qo	649	16	15	16	1029	225	61	2	0	
+earlier	all	665	7	17	8	1055	254	56	3	0	
+earlier	qo	665	7	17	8	1029	239	60	9	0	
+earlier	all	666	7	4	12	1055	239	49	3	0	
+earlier	qo	666	7	4	12	1029	223	60	5	0	
+earlier	all	692	5	5	4	1055	243	56	3	0	
+earlier	qo	692	5	5	4	1029	228	69	3	0	
+earlier	all	693	11	4	10	1055	205	47	4	0	
+earlier	qo	693	11	4	10	1029	190	59	0	1	qo q q qo qo q q qo q q q q qo qo q qok q
+earlier	all	705	14	1	12	1055	227	48	4	0	
+earlier	qo	705	14	1	12	1029	213	57	4	0	
+earlier	all	710	1	15	4	1055	260	48	2	0	
+earlier	qo	710	1	15	4	1029	243	54	4	0	
+earlier	all	724	4	3	2	1055	233	45	7	0	
+earlier	qo	724	4	3	2	1029	220	50	6	0	
+earlier	all	728	7	11	14	1055	199	47	3	0	
+earlier	qo	728	7	11	14	1029	182	49	6	0	
+earlier	all	736	16	2	2	1055	229	47	6	0	
+earlier	qo	736	16	2	2	1029	215	49	6	0	
+full	all	37	13	9	2	1100	253	43	2	0	
+full	qo	37	13	9	2	1074	240	48	5	0	
+full	all	48	14	7	7	1100	203	43	3	0	
+full	qo	48	14	7	7	1074	188	42	5	0	
+full	all	83	16	10	14	1100	259	51	3	0	
+full	qo	83	16	10	14	1074	239	59	3	0	
+full	all	143	8	2	2	1100	228	51	4	0	
+full	qo	143	8	2	2	1074	209	53	4	0	
+full	all	149	8	6	14	1100	233	45	2	0	
+full	qo	149	8	6	14	1074	218	53	0	1	q q q qo q q qok qo qo qok qo qo qo qo q q q
+full	all	150	10	16	2	1100	224	46	3	0	
+full	qo	150	10	16	2	1074	210	51	5	0	
+full	all	192	7	3	14	1100	245	51	3	0	
+full	qo	192	7	3	14	1074	227	57	8	0	
+full	all	199	4	4	16	1100	247	46	4	0	
+full	qo	199	4	4	16	1074	232	50	4	0	
+full	all	205	15	7	2	1100	227	48	5	0	
+full	qo	205	15	7	2	1074	211	54	0	1	q q qo qo q q qo qo qok q q qo qo q q qo qok
+full	all	207	8	6	14	1100	242	44	2	0	
+full	qo	207	8	6	14	1074	225	48	3	0	
+full	all	233	15	17	10	1100	250	53	3	0	
+full	qo	233	15	17	10	1074	235	60	4	0	
+full	all	252	14	4	16	1100	234	40	3	0	
+full	qo	252	14	4	16	1074	218	44	3	0	
+full	all	300	7	16	12	1100	252	53	2	0	
+full	qo	300	7	16	12	1074	237	62	2	0	
+full	all	358	6	7	10	1100	239	56	2	0	
+full	qo	358	6	7	10	1074	225	60	7	0	
+full	all	362	11	4	16	1100	238	45	3	0	
+full	qo	362	11	4	16	1074	225	53	0	1	qo q q qo qo q q qo qo q q q qo qo q q qo
+full	all	368	16	3	10	1100	228	49	3	0	
+full	qo	368	16	3	10	1074	213	57	5	0	
+full	all	435	13	7	4	1100	234	47	4	0	
+full	qo	435	13	7	4	1074	224	57	4	0	
+full	all	457	6	9	14	1100	222	50	2	0	
+full	qo	457	6	9	14	1074	211	57	5	0	
+full	all	506	10	8	1	1100	230	46	4	0	
+full	qo	506	10	8	1	1074	215	51	7	0	
+full	all	548	10	7	10	1100	242	57	4	0	
+full	qo	548	10	7	10	1074	227	66	6	0	
+full	all	575	8	7	4	1100	247	44	2	0	
+full	qo	575	8	7	4	1074	230	51	4	0	
+full	all	588	12	1	6	1100	206	37	3	0	
+full	qo	588	12	1	6	1074	189	39	0	1	q q qo q q qo q q qo q q q qo qo q qo qo
+full	all	665	7	17	8	1100	265	58	3	0	
+full	qo	665	7	17	8	1074	251	61	10	0	
+full	all	693	11	4	10	1100	217	47	4	0	
+full	qo	693	11	4	10	1074	202	59	0	1	qo q q qo qo q q qo q q q q qo qo q qok q
+full	all	705	14	1	12	1100	239	49	4	0	
+full	qo	705	14	1	12	1074	225	60	4	0	
+full	all	728	7	11	14	1100	209	50	3	0	
+full	qo	728	7	11	14	1074	193	53	4	0	
+full	all	736	16	2	2	1100	240	48	6	0	
+full	qo	736	16	2	2	1074	226	50	6	0	

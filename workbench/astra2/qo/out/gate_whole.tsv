@@ -1,0 +1,513 @@
+k	o	t	home	after	gap	split_17	split_9	pair	fail_at_first	resolved	rounds	added	actions
+16	29	32	11	11	0	0	0	1	7	1	3	13	qo qo q q q q q qok qo q q q q q qo q q qo q q qok q qo qokar q qo qok qok qo qo q q q q qo qo q q q q q qo q q q q q qo qo qo q q q q qo qo qo q q qo qok qo qo qo q q qo q
+16	29	32	11	11	17	0	0	1	12	1	5	25	qo q qo qo q q qo qo qok qo qo q qo q qo q q q q q q q qo qo q q q q qok qo qo qo q qo qo q q qo qo qo qok q qo q qo qo q q q qo q qo q q qo q q q q q q qo q q qo qo q q
+16	29	32	11	11	34	0	0	0	-1	0	0	0	
+16	29	32	11	11	51	0	0	1	5	1	6	13	qo qo q q q q qok q qo qo qo q qo q q qo qo q qo q q q q q q qo q q q qo q qo q q q q q qo qo qo qo qo qok q qok qo qo qo qo q q q qo qo qo q q q q q q qo q q qo q q qo
+16	29	32	11	28	0	0	0	1	9	1	3	13	q q q qo qo qo q q qo qok qo qo qo q q qo q qo qo q q q q q qok qo q q q q q qo q q qo q q qok q qo qokar q qo qok qok qo qo q q q q qo qo q q q q q qo q q q q q qo qo qo q
+16	29	32	11	28	17	0	0	1	9	1	5	25	qo q q qo q q q q q q qo q q qo qo q q qo q qo qo q q qo qo qok qo qo q qo q qo q q q q q q q qo qo q q q q qok qo qo qo q qo qo q q qo qo qo qok q qo q qo qo q q q qo q
+16	29	32	11	28	34	0	0	0	-1	0	0	0	
+16	29	32	11	28	51	0	0	1	5	1	6	13	q qo qo qo q q q q q q qo q q qo q q qo qo qo q q q q qok q qo qo qo q qo q q qo qo q qo q q q q q q qo q q q qo q qo q q q q q qo qo qo qo qo qok q qok qo qo qo qo q q
+16	29	32	11	45	0	0	0	1	7	1	3	13	qo qo q q q q q qo q q q q q qo qo qo q q q q qo qo qo q q qo qok qo qo qo q q qo q qo qo q q q q q qok qo q q q q q qo q q qo q q qok q qo qokar q qo qok qok qo qo q q q q
+16	29	32	11	45	17	0	0	1	8	1	5	25	qo q q qo qo qo qok q qo q qo qo q q q qo q qo q q qo q q q q q q qo q q qo qo q q qo q qo qo q q qo qo qok qo qo q qo q qo q q q q q q q qo qo q q q q qok qo qo qo q qo
+16	29	32	11	45	34	0	0	0	-1	0	0	0	
+16	29	32	11	45	51	0	0	1	8	1	6	13	q q q qo qo qo qo qo qok q qok qo qo qo qo q q q qo qo qo q q q q q q qo q q qo q q qo qo qo q q q q qok q qo qo qo q qo q q qo qo q qo q q q q q q qo q q q qo q qo q q
+16	29	32	11	62	0	0	0	1	9	1	3	13	qo q q qok q qo qokar q qo qok qok qo qo q q q q qo qo q q q q q qo q q q q q qo qo qo q q q q qo qo qo q q qo qok qo qo qo q q qo q qo qo q q q q q qok qo q q q q q qo q q
+16	29	32	11	62	17	0	0	1	9	1	5	25	q q q q q qo qo q q q q qok qo qo qo q qo qo q q qo qo qo qok q qo q qo qo q q q qo q qo q q qo q q q q q q qo q q qo qo q q qo q qo qo q q qo qo qok qo qo q qo q qo q q
+16	29	32	11	62	34	0	0	0	-1	0	0	0	
+16	29	32	11	62	51	0	0	1	6	1	6	13	q qo q q q q q q qo q q q qo q qo q q q q q qo qo qo qo qo qok q qok qo qo qo qo q q q qo qo qo q q q q q q qo q q qo q q qo qo qo q q q q qok q qo qo qo q qo q q qo qo
+16	29	32	28	11	0	0	0	1	11	1	7	27	qo q qo q q qo qok q qo q qo q qo q qo q q q qo q q qo q qo qo qo q qok qo qo q q q q q q q qo qo q q q qo q qo q qo q qo q q q q q q q q qok q q qo q qo q qo q qo q
+16	29	32	28	11	17	0	0	1	7	1	2	10	qo q qo q q qo q q qo q qok q qo qo q q qo q qo q qo q q q q q qo q qo qo q qo q qo q q q qok q q qok q qo q qo q qo q qo q qo q q qo q q qo q q q qo q qo q qo q q q
+16	29	32	28	11	34	0	0	1	6	1	6	18	q q q q qok qo q qok qo q qo q qo q qo qo q q qo q q q q qok q q qo q q q q qo q qo q q qo q qo q q q q qok q qo q qo q q q qo q q q q q q qo q qo q qok qo qo q q qo
+16	29	32	28	11	51	0	0	1	12	1	6	19	qo q qo q qo q qok qo q q q qo q q qo q qo qo qokar q qo q qo q qo q q qo q q qo q q q qo q q q q qo q q qo q qo qok qo q q qo q q qo qo qok qo q q q qo q q q qo q qo q qo
+16	29	32	28	28	0	0	0	1	9	1	7	27	q q q q q q qok q q qo q qo q qo q qo q qo q qo q q qo qok q qo q qo q qo q qo q q q qo q q qo q qo qo qo q qok qo qo q q q q q q q qo qo q q q qo q qo q qo q qo q q
+16	29	32	28	28	17	0	0	1	7	1	2	10	q q qo q q qo q q q qo q qo q qo q q q qo q qo q q qo q q qo q qok q qo qo q q qo q qo q qo q q q q q qo q qo qo q qo q qo q q q qok q q qok q qo q qo q qo q qo q qo
+16	29	32	28	28	34	0	0	1	6	1	6	18	qo q q q q q q qo q qo q qok qo qo q q qo q q q q qok qo q qok qo q qo q qo q qo qo q q qo q q q q qok q q qo q q q q qo q qo q q qo q qo q q q q qok q qo q qo q q q
+16	29	32	28	28	51	0	0	1	12	1	6	19	q qo qo qok qo q q q qo q q q qo q qo q qo qo q qo q qo q qok qo q q q qo q q qo q qo qo qokar q qo q qo q qo q q qo q q qo q q q qo q q q q qo q q qo q qo qok qo q q qo q
+16	29	32	28	45	0	0	0	1	8	1	7	27	q q q qo qo q q q qo q qo q qo q qo q q q q q q q q qok q q qo q qo q qo q qo q qo q qo q q qo qok q qo q qo q qo q qo q q q qo q q qo q qo qo qo q qok qo qo q q q q
+16	29	32	28	45	17	0	0	1	7	1	2	10	q q q qok q q qok q qo q qo q qo q qo q qo q q qo q q qo q q q qo q qo q qo q q q qo q qo q q qo q q qo q qok q qo qo q q qo q qo q qo q q q q q qo q qo qo q qo q qo
+16	29	32	28	45	34	0	0	1	8	1	6	18	q q qo q qo q q q q qok q qo q qo q q q qo q q q q q q qo q qo q qok qo qo q q qo q q q q qok qo q qok qo q qo q qo q qo qo q q qo q q q q qok q q qo q q q q qo q qo
+16	29	32	28	45	51	0	0	1	11	1	6	19	qo q q q q qo q q qo q qo qok qo q q qo q q qo qo qok qo q q q qo q q q qo q qo q qo qo q qo q qo q qok qo q q q qo q q qo q qo qo qokar q qo q qo q qo q q qo q q qo q q q
+16	29	32	28	62	0	0	0	1	8	1	7	27	q qo q q qo q qo qo qo q qok qo qo q q q q q q q qo qo q q q qo q qo q qo q qo q q q q q q q q qok q q qo q qo q qo q qo q qo q qo q q qo qok q qo q qo q qo q qo q q
+16	29	32	28	62	17	0	0	1	7	1	2	10	q qo q qo q q q q q qo q qo qo q qo q qo q q q qok q q qok q qo q qo q qo q qo q qo q q qo q q qo q q q qo q qo q qo q q q qo q qo q q qo q q qo q qok q qo qo q q qo
+16	29	32	28	62	34	0	0	1	5	1	6	18	q qo q q q q qok q q qo q q q q qo q qo q q qo q qo q q q q qok q qo q qo q q q qo q q q q q q qo q qo q qok qo qo q q qo q q q q qok qo q qok qo q qo q qo q qo qo q
+16	29	32	28	62	51	0	0	1	8	1	6	19	qo qokar q qo q qo q qo q q qo q q qo q q q qo q q q q qo q q qo q qo qok qo q q qo q q qo qo qok qo q q q qo q q q qo q qo q qo qo q qo q qo q qok qo q q q qo q q qo q qo
+16	29	32	45	11	0	0	0	1	5	1	6	24	qo qo qo q qo q qo q q q qok q q qo q q q q q q qo qo q qok qokar qo q qok qo qo q q qo q q qo q q q q q qok qo q q q qo qo qo q q q q q q q qo q q qo qok qo q qo q q q qo
+16	29	32	45	11	17	0	0	1	5	1	10	32	q q q qo qo q q qo q q qo qo qo qo qo qo q q q q q qo qo q qok qo q q q q q qo q q qo qo qo q qo q q q qo qo qok q q q q q q q q q q q qo q q q q q qok qo q q q q
+16	29	32	45	11	34	0	0	1	9	0	7	43	
+16	29	32	45	11	51	0	0	1	7	1	3	11	qo q q q q q qok q q q qo q q qo q q q q qo q q q q qo q qo q q qok qo qo q q q qo qo qo qo qo q q q q qo q q q q q qo q q q q q q qo q q q qo qo qo qo qo q qo qo
+16	29	32	45	28	0	0	0	1	7	1	6	24	q q q q q qo q q qo qok qo q qo q q q qo qo qo qo q qo q qo q q q qok q q qo q q q q q q qo qo q qok qokar qo q qok qo qo q q qo q q qo q q q q q qok qo q q q qo qo qo q q
+16	29	32	45	28	17	0	0	1	5	1	10	32	q q q q q qo q q q q q qok qo q q q q q q q qo qo q q qo q q qo qo qo qo qo qo q q q q q qo qo q qok qo q q q q q qo q q qo qo qo q qo q q q qo qo qok q q q q q q
+16	29	32	45	28	34	0	0	1	8	0	7	43	
+16	29	32	45	28	51	0	0	1	7	1	3	11	q q q q q qo q q q qo qo qo qo qo q qo qo qo q q q q q qok q q q qo q q qo q q q q qo q q q q qo q qo q q qok qo qo q q q qo qo qo qo qo q q q q qo q q q q q qo q
+16	29	32	45	45	0	0	0	1	10	1	6	24	q qo q q q q q qok qo q q q qo qo qo q q q q q q q qo q q qo qok qo q qo q q q qo qo qo qo q qo q qo q q q qok q q qo q q q q q q qo qo q qok qokar qo q qok qo qo q q qo q
+16	29	32	45	45	17	0	0	1	7	1	10	32	qo qo qo q qo q q q qo qo qok q q q q q q q q q q q qo q q q q q qok qo q q q q q q q qo qo q q qo q q qo qo qo qo qo qo q q q q q qo qo q qok qo q q q q q qo q q
+16	29	32	45	45	34	0	0	1	7	0	7	43	
+16	29	32	45	45	51	0	0	1	9	1	3	11	qo qo qo qo qo q q q q qo q q q q q qo q q q q q q qo q q q qo qo qo qo qo q qo qo qo q q q q q qok q q q qo q q qo q q q q qo q q q q qo q qo q q qok qo qo q q q
+16	29	32	45	62	0	0	0	1	8	1	6	24	q q q qo qo q qok qokar qo q qok qo qo q q qo q q qo q q q q q qok qo q q q qo qo qo q q q q q q q qo q q qo qok qo q qo q q q qo qo qo qo q qo q qo q q q qok q q qo q q q
+16	29	32	45	62	17	0	0	1	8	1	10	32	q q q q qo qo q qok qo q q q q q qo q q qo qo qo q qo q q q qo qo qok q q q q q q q q q q q qo q q q q q qok qo q q q q q q q qo qo q q qo q q qo qo qo qo qo qo q
+16	29	32	45	62	34	0	0	1	10	0	7	43	
+16	29	32	45	62	51	0	0	1	8	1	3	11	q qo q q q q qo q qo q q qok qo qo q q q qo qo qo qo qo q q q q qo q q q q q qo q q q q q q qo q q q qo qo qo qo qo q qo qo qo q q q q q qok q q q qo q q qo q q q
+16	29	32	62	11	0	0	0	1	5	1	4	14	q qo q qo qo qo q q q qo q qok qo q q q q q qo q q q q q qok q qo q q qo q qo q q q qo q q q qo q qo q qok q qo qo qo qo q q q qo q qo qo q qo q qo qo qok qok q qo qo q qo
+16	29	32	62	11	17	0	0	1	8	1	5	22	qo qo q qo qo q q qok qo q qok qo qo q qo q q qo qo q q q q qok q q q q q q qo qo q q qo q q qo qokar qo qo qo qo q q q q q q qok q q q q qo qo q q qo qo qo q qo q q q q q
+16	29	32	62	11	34	0	0	1	5	1	6	27	q q qo q q qo q q q q q q q q qo qo q q qo q qo q q qo q qo q qok q q qo q q qo q q qo q qo qo qo q qok qo qo qo qo q q q q q qo qo qo q q q qok qo qo qok q q q qo q qo
+16	29	32	62	11	51	0	0	1	8	0	1	8	
+16	29	32	62	28	0	0	0	1	10	1	4	14	q qo q qo qo q qo q qo qo qok qok q qo qo q qo q qo q qo qo qo q q q qo q qok qo q q q q q qo q q q q q qok q qo q q qo q qo q q q qo q q q qo q qo q qok q qo qo qo qo q q
+16	29	32	62	28	17	0	0	1	8	1	5	22	q q q qo qo q q qo qo qo q qo q q q q q qo qo q qo qo q q qok qo q qok qo qo q qo q q qo qo q q q q qok q q q q q q qo qo q q qo q q qo qokar qo qo qo qo q q q q q q qok q
+16	29	32	62	28	34	0	0	1	5	1	6	27	q qo qo qo q q q qok qo qo qok q q q qo q qo q q qo q q qo q q q q q q q q qo qo q q qo q qo q q qo q qo q qok q q qo q q qo q q qo q qo qo qo q qok qo qo qo qo q q q q
+16	29	32	62	28	51	0	0	1	7	0	1	8	
+16	29	32	62	45	0	0	0	1	5	1	4	14	q qo q q q qo q qo q qok q qo qo qo qo q q q qo q qo qo q qo q qo qo qok qok q qo qo q qo q qo q qo qo qo q q q qo q qok qo q q q q q qo q q q q q qok q qo q q qo q qo q q
+16	29	32	62	45	17	0	0	1	8	1	5	22	qo q q qo qokar qo qo qo qo q q q q q q qok q q q q qo qo q q qo qo qo q qo q q q q q qo qo q qo qo q q qok qo q qok qo qo q qo q q qo qo q q q q qok q q q q q q qo qo q q
+16	29	32	62	45	34	0	0	1	7	1	6	27	q q qo q qo qo qo q qok qo qo qo qo q q q q q qo qo qo q q q qok qo qo qok q q q qo q qo q q qo q q qo q q q q q q q q qo qo q q qo q qo q q qo q qo q qok q q qo q q qo
+16	29	32	62	45	51	0	0	1	11	0	1	8	
+16	29	32	62	62	0	0	0	1	7	1	4	14	q qo q q q q q qok q qo q q qo q qo q q q qo q q q qo q qo q qok q qo qo qo qo q q q qo q qo qo q qo q qo qo qok qok q qo qo q qo q qo q qo qo qo q q q qo q qok qo q q q q
+16	29	32	62	62	17	0	0	1	7	1	5	22	qo qo q q q q qok q q q q q q qo qo q q qo q q qo qokar qo qo qo qo q q q q q q qok q q q q qo qo q q qo qo qo q qo q q q q q qo qo q qo qo q q qok qo q qok qo qo q qo q q
+16	29	32	62	62	34	0	0	1	8	1	6	27	q qo q qo q q qo q qo q qok q q qo q q qo q q qo q qo qo qo q qok qo qo qo qo q q q q q qo qo qo q q q qok qo qo qok q q q qo q qo q q qo q q qo q q q q q q q q qo qo q
+16	29	32	62	62	51	0	0	1	12	0	1	8	
+16	29	49	11	11	0	0	0	0	-1	0	0	0	
+16	29	49	11	11	17	0	0	1	6	1	6	13	q q qo q q qo qo qo q qo q q qo qo qo q q qo q q q q q q q qo qo q qok qo q q q qo q q q q qo qo qok q q q q q qo q qo q q qo q qo qo qo q q q q qo qo q q q q q qo
+16	29	49	11	11	34	0	0	0	-1	0	0	0	
+16	29	49	11	11	51	0	0	1	8	1	2	9	q qo q q qo qo qok q q qo q qo qo qo qo q q qo qo q q q q q q q qo q qo q q q q q qo q q q qo qo qo qo q q q q qo qo qok q q q q qo qok q q q q q qok qo qok q q q qo q
+16	29	49	11	28	0	0	0	0	-1	0	0	0	
+16	29	49	11	28	17	0	0	1	6	1	6	13	qo q qo qo qo q q q q qo qo q q q q q qo q q qo q q qo qo qo q qo q q qo qo qo q q qo q q q q q q q qo qo q qok qo q q q qo q q q q qo qo qok q q q q q qo q qo q q
+16	29	49	11	28	34	0	0	0	-1	0	0	0	
+16	29	49	11	28	51	0	0	1	6	1	2	9	q q qo qok q q q q q qok qo qok q q q qo q q qo q q qo qo qok q q qo q qo qo qo qo q q qo qo q q q q q q q qo q qo q q q q q qo q q q qo qo qo qo q q q q qo qo qok q q
+16	29	49	11	45	0	0	0	0	-1	0	0	0	
+16	29	49	11	45	17	0	0	1	10	1	6	13	q q q q qo qo qok q q q q q qo q qo q q qo q qo qo qo q q q q qo qo q q q q q qo q q qo q q qo qo qo q qo q q qo qo qo q q qo q q q q q q q qo qo q qok qo q q q qo
+16	29	49	11	45	34	0	0	0	-1	0	0	0	
+16	29	49	11	45	51	0	0	1	5	1	2	9	qo q q q qo qo qo qo q q q q qo qo qok q q q q qo qok q q q q q qok qo qok q q q qo q q qo q q qo qo qok q q qo q qo qo qo qo q q qo qo q q q q q q q qo q qo q q q q q
+16	29	49	11	62	0	0	0	0	-1	0	0	0	
+16	29	49	11	62	17	0	0	1	7	1	6	13	qo q q q q q q q qo qo q qok qo q q q qo q q q q qo qo qok q q q q q qo q qo q q qo q qo qo qo q q q q qo qo q q q q q qo q q qo q q qo qo qo q qo q q qo qo qo q q
+16	29	49	11	62	34	0	0	0	-1	0	0	0	
+16	29	49	11	62	51	0	0	1	2	1	2	9	qo qo q q q q q q q qo q qo q q q q q qo q q q qo qo qo qo q q q q qo qo qok q q q q qo qok q q q q q qok qo qok q q q qo q q qo q q qo qo qok q q qo q qo qo qo qo q q
+16	29	49	28	11	0	0	0	1	7	1	6	19	q qo q qok q q qok q qo q qo q q q q q q qo q q q q qo q qo qokar q qok q qo qo qo qo q qo q qo q qo q q q q qo q q qo q qo q q qo q q q q qo q qok q qo q qo qo qo q qo q
+16	29	49	28	11	17	0	0	1	10	1	6	22	q q qo q q q q q q q q qok qo qo qo qo q q qo q q qo q qo q q qo qo q qo q qo q qo q q qo q qo qo qok qo qo q qo q qo q qo q q qo qo q q q q q q q qo q qo q q q q q
+16	29	49	28	11	34	0	0	1	8	1	2	10	q q q qo q q qok qo q qok q qo q qo q qo q qo q q q q qo q qok q q qo q qo qo q qo qo qo q qo q qo q qo q qo q q q q q qok q q qo q q q q q qo qo q qo qok qo qo q qo qo q
+16	29	49	28	11	51	0	0	1	5	1	2	8	q q qo q qo qo qok qo q q qo q q qo q qo q qo q q q q qo qo q qo q qo q qo q q q q q qo q q q qo q q qo q qo qok qo q qo qo q q qo q qo q q q q qo q q qo q qo qo q qo
+16	29	49	28	28	0	0	0	1	8	1	6	19	qo q q q q qo q qok q qo q qo qo qo q qo q q qo q qok q q qok q qo q qo q q q q q q qo q q q q qo q qo qokar q qok q qo qo qo qo q qo q qo q qo q q q q qo q q qo q qo q q
+16	29	49	28	28	17	0	0	1	9	1	6	22	qo qo q q q q q q q qo q qo q q q q q q q qo q q q q q q q q qok qo qo qo qo q q qo q q qo q qo q q qo qo q qo q qo q qo q q qo q qo qo qok qo qo q qo q qo q qo q q
+16	29	49	28	28	34	0	0	1	7	1	2	10	qo q q q q q qo qo q qo qok qo qo q qo qo q q q q qo q q qok qo q qok q qo q qo q qo q qo q q q q qo q qok q q qo q qo qo q qo qo qo q qo q qo q qo q qo q q q q q qok q q
+16	29	49	28	28	51	0	0	1	3	1	2	8	q qo q qo q q q q qo q q qo q qo qo q qo q q qo q qo qo qok qo q q qo q q qo q qo q qo q q q q qo qo q qo q qo q qo q q q q q qo q q q qo q q qo q qo qok qo q qo qo q
+16	29	49	28	45	0	0	0	1	7	1	6	19	qo q qo q qo q q q q qo q q qo q qo q q qo q q q q qo q qok q qo q qo qo qo q qo q q qo q qok q q qok q qo q qo q q q q q q qo q q q q qo q qo qokar q qok q qo qo qo qo q
+16	29	49	28	45	17	0	0	1	8	1	6	22	q q qo q qo qo qok qo qo q qo q qo q qo q q qo qo q q q q q q q qo q qo q q q q q q q qo q q q q q q q q qok qo qo qo qo q q qo q q qo q qo q q qo qo q qo q qo q qo
+16	29	49	28	45	34	0	0	1	7	1	2	10	qo q qo q qo q qo q qo q q q q q qok q q qo q q q q q qo qo q qo qok qo qo q qo qo q q q q qo q q qok qo q qok q qo q qo q qo q qo q q q q qo q qok q q qo q qo qo q qo qo
+16	29	49	28	45	51	0	0	1	3	1	2	8	q qo q q q qo q q qo q qo qok qo q qo qo q q qo q qo q q q q qo q q qo q qo qo q qo q q qo q qo qo qok qo q q qo q q qo q qo q qo q q q q qo qo q qo q qo q qo q q q q
+16	29	49	28	62	0	0	0	1	9	1	6	19	qo q q q q qo q qo qokar q qok q qo qo qo qo q qo q qo q qo q q q q qo q q qo q qo q q qo q q q q qo q qok q qo q qo qo qo q qo q q qo q qok q q qok q qo q qo q q q q q q
+16	29	49	28	62	17	0	0	1	8	1	6	22	q qo q q qo q qo q q qo qo q qo q qo q qo q q qo q qo qo qok qo qo q qo q qo q qo q q qo qo q q q q q q q qo q qo q q q q q q q qo q q q q q q q q qok qo qo qo qo q
+16	29	49	28	62	34	0	0	1	8	1	2	10	qo q q q q qo q qok q q qo q qo qo q qo qo qo q qo q qo q qo q qo q q q q q qok q q qo q q q q q qo qo q qo qok qo qo q qo qo q q q q qo q q qok qo q qok q qo q qo q qo q
+16	29	49	28	62	51	0	0	1	3	1	2	8	qo q q q q qo qo q qo q qo q qo q q q q q qo q q q qo q q qo q qo qok qo q qo qo q q qo q qo q q q q qo q q qo q qo qo q qo q q qo q qo qo qok qo q q qo q q qo q qo q
+16	29	49	45	11	0	0	0	0	-1	0	0	0	
+16	29	49	45	11	17	0	0	1	9	1	4	18	q qo q qo qok q q qo qo qo qok qo q qo qo q q qo q q q qo q q qo q q qo q q q qo q q qo qo qo q q qo qok q qok qok q qo qo q q qo q q q qo qo q q qo q q q q q q qo q q qo
+16	29	49	45	11	34	0	0	1	10	1	6	27	qo qo q q q qo q qok q qo qok qo qo q q q q q qo q q q qo q qo q q q q q qo qo q qo q qo q q q q q qo qo qo q qok q qo qo q q q q q qo qo q q q q qo q q q q qo q q
+16	29	49	45	11	51	0	0	1	9	1	3	15	q q q q q q qok q q q q q q q q q q q qo q q qo q q qo qo q q q qo qo qo q q qo qo qo qo qok qo q q qo qo qok qo qo qo qo qo q qo q q q q q q q qo qo q qo qo q q qo qo
+16	29	49	45	28	0	0	0	0	-1	0	0	0	
+16	29	49	45	28	17	0	0	1	10	1	4	18	q q qo qo q q qo q q q q q q qo q q qo q qo q qo qok q q qo qo qo qok qo q qo qo q q qo q q q qo q q qo q q qo q q q qo q q qo qo qo q q qo qok q qok qok q qo qo q q qo q
+16	29	49	45	28	34	0	0	1	6	1	6	27	q q q qo qo q q q q qo q q q q qo q q qo qo q q q qo q qok q qo qok qo qo q q q q q qo q q q qo q qo q q q q q qo qo q qo q qo q q q q q qo qo qo q qok q qo qo q q
+16	29	49	45	28	51	0	0	1	10	1	3	15	qo q q q q q q q qo qo q qo qo q q qo qo q q q q q q qok q q q q q q q q q q q qo q q qo q q qo qo q q q qo qo qo q q qo qo qo qo qok qo q q qo qo qok qo qo qo qo qo q
+16	29	49	45	45	0	0	0	0	-1	0	0	0	
+16	29	49	45	45	17	0	0	1	5	1	4	18	qo qo qo q q qo qok q qok qok q qo qo q q qo q q q qo qo q q qo q q q q q q qo q q qo q qo q qo qok q q qo qo qo qok qo q qo qo q q qo q q q qo q q qo q q qo q q q qo q q
+16	29	49	45	45	34	0	0	1	10	1	6	27	q qo q q q q q qo qo qo q qok q qo qo q q q q q qo qo q q q q qo q q q q qo q q qo qo q q q qo q qok q qo qok qo qo q q q q q qo q q q qo q qo q q q q q qo qo q qo
+16	29	49	45	45	51	0	0	1	9	1	3	15	qo qo qo qo qok qo q q qo qo qok qo qo qo qo qo q qo q q q q q q q qo qo q qo qo q q qo qo q q q q q q qok q q q q q q q q q q q qo q q qo q q qo qo q q q qo qo qo q q
+16	29	49	45	62	0	0	0	0	-1	0	0	0	
+16	29	49	45	62	17	0	0	1	5	1	4	18	qo q q q qo q q qo q q qo q q q qo q q qo qo qo q q qo qok q qok qok q qo qo q q qo q q q qo qo q q qo q q q q q q qo q q qo q qo q qo qok q q qo qo qo qok qo q qo qo q q
+16	29	49	45	62	34	0	0	1	2	1	6	27	q qo q q q qo q qo q q q q q qo qo q qo q qo q q q q q qo qo qo q qok q qo qo q q q q q qo qo q q q q qo q q q q qo q q qo qo q q q qo q qok q qo qok qo qo q q q q
+16	29	49	45	62	51	0	0	1	9	1	3	15	q qo q q qo q q qo qo q q q qo qo qo q q qo qo qo qo qok qo q q qo qo qok qo qo qo qo qo q qo q q q q q q q qo qo q qo qo q q qo qo q q q q q q qok q q q q q q q q q q
+16	29	49	62	11	0	0	0	1	5	1	5	13	q qo q qo q qo q q q q q q qo qo q q q q qok q qo q qo q qo q qo q qo qo q qo qo qo q qo q q q qo q q qo qo q qo q qo q qo qo q qo q q q qo qok q qo qo q qok qo q q q q
+16	29	49	62	11	17	0	0	1	10	1	4	17	qo qokar qo q qo q q qok qo qo q q qo q qo q q qo qo qo q q q q q q qo qo q q q q qo q q q q q q qo q q q qo q qok q qo qo q q qo qok q q qo qo qo q q qok q q qo q q q q
+16	29	49	62	11	34	0	0	1	5	1	7	18	q qo qo qok q q q q q q qo q q qo q qok q qo qok q q q q q q qo q q qok qo qo q q q q q q q qo q q q qo qo qo qo q qo qo q q qo q qo q q qo qo qok q qok qo qo qo q qo qo q
+16	29	49	62	11	51	0	0	0	-1	0	0	0	
+16	29	49	62	28	0	0	0	1	5	1	5	13	q qo q q q qo qok q qo qo q qok qo q q q q q qo q qo q qo q q q q q q qo qo q q q q qok q qo q qo q qo q qo q qo qo q qo qo qo q qo q q q qo q q qo qo q qo q qo q qo qo
+16	29	49	62	28	17	0	0	1	6	1	4	17	qo qok q q qo qo qo q q qok q q qo q q q q qo qokar qo q qo q q qok qo qo q q qo q qo q q qo qo qo q q q q q q qo qo q q q q qo q q q q q q qo q q q qo q qok q qo qo q q
+16	29	49	62	28	34	0	0	1	10	1	7	18	qo q qo q q qo qo qok q qok qo qo qo q qo qo q q qo qo qok q q q q q q qo q q qo q qok q qo qok q q q q q q qo q q qok qo qo q q q q q q q qo q q q qo qo qo qo q qo qo q q
+16	29	49	62	28	51	0	0	0	-1	0	0	0	
+16	29	49	62	45	0	0	0	1	5	1	5	13	q qo q q q qo q q qo qo q qo q qo q qo qo q qo q q q qo qok q qo qo q qok qo q q q q q qo q qo q qo q q q q q q qo qo q q q q qok q qo q qo q qo q qo q qo qo q qo qo qo
+16	29	49	62	45	17	0	0	1	7	1	4	17	q q q q q qo q q q qo q qok q qo qo q q qo qok q q qo qo qo q q qok q q qo q q q q qo qokar qo q qo q q qok qo qo q q qo q qo q q qo qo qo q q q q q q qo qo q q q q qo q
+16	29	49	62	45	34	0	0	1	9	1	7	18	q q q q qo q q q qo qo qo qo q qo qo q q qo q qo q q qo qo qok q qok qo qo qo q qo qo q q qo qo qok q q q q q q qo q q qo q qok q qo qok q q q q q q qo q q qok qo qo q q q
+16	29	49	62	45	51	0	0	0	-1	0	0	0	
+16	29	49	62	62	0	0	0	1	6	1	5	13	q qok q qo q qo q qo q qo q qo qo q qo qo qo q qo q q q qo q q qo qo q qo q qo q qo qo q qo q q q qo qok q qo qo q qok qo q q q q q qo q qo q qo q q q q q q qo qo q q q
+16	29	49	62	62	17	0	0	1	7	1	4	17	qo qo qo q q q q q q qo qo q q q q qo q q q q q q qo q q q qo q qok q qo qo q q qo qok q q qo qo qo q q qok q q qo q q q q qo qokar qo q qo q q qok qo qo q q qo q qo q q
+16	29	49	62	62	34	0	0	1	9	1	7	18	qo qok q q q q q q qo q q qok qo qo q q q q q q q qo q q q qo qo qo qo q qo qo q q qo q qo q q qo qo qok q qok qo qo qo q qo qo q q qo qo qok q q q q q q qo q q qo q qok q
+16	29	49	62	62	51	0	0	0	-1	0	0	0	
+16	46	32	11	11	0	0	0	1	13	1	4	18	qo qo q q q q q qok qo q qo q qo qo q q q qo q qo qo q q q qo q qo q qok q q qo qo q q q q q qok qo qo q q q qok q q q qo qo q q qok q q qo q qo q q qo q qo qo q q qo q
+16	46	32	11	11	17	0	0	1	8	1	3	18	q qo q q qo q qo q qo q qo q qo qo qok qo qok qo qo q q q q q q q qo qo qo qo qo qo q qo q q q qo q q qo q qo q qo q q q q qo q q q q qo q qok qo qok q q q q q q q q q
+16	46	32	11	11	34	0	0	0	-1	0	0	0	
+16	46	32	11	11	51	0	0	1	8	1	1	7	q qo q q qo qo q qo qo q q q q qo qo qo q q qo q q q q q qok qo qo qo qo qo qo q q q qo q q q q q q qo qo qok qo qok q q q q q q qo q qo q qo qo q q q q q q qo q qo q
+16	46	32	11	28	0	0	0	1	13	1	4	18	q qok q q qo q qo q q qo q qo qo q q qo q qo qo q q q q q qok qo q qo q qo qo q q q qo q qo qo q q q qo q qo q qok q q qo qo q q q q q qok qo qo q q q qok q q q qo qo q
+16	46	32	11	28	17	0	0	1	5	1	3	18	q q q qo q qok qo qok q q q q q q q q q q qo q q qo q qo q qo q qo q qo qo qok qo qok qo qo q q q q q q q qo qo qo qo qo qo q qo q q q qo q q qo q qo q qo q q q q qo q
+16	46	32	11	28	34	0	0	0	-1	0	0	0	
+16	46	32	11	28	51	0	0	1	5	1	1	7	q qo q qo q qo qo q q q q q q qo q qo q q qo q q qo qo q qo qo q q q q qo qo qo q q qo q q q q q qok qo qo qo qo qo qo q q q qo q q q q q q qo qo qok qo qok q q q q q
+16	46	32	11	45	0	0	0	1	13	1	4	18	q q q q qok qo qo q q q qok q q q qo qo q q qok q q qo q qo q q qo q qo qo q q qo q qo qo q q q q q qok qo q qo q qo qo q q q qo q qo qo q q q qo q qo q qok q q qo qo q
+16	46	32	11	45	17	0	0	1	4	1	3	18	q q q qo q q qo q qo q qo q q q q qo q q q q qo q qok qo qok q q q q q q q q q q qo q q qo q qo q qo q qo q qo qo qok qo qok qo qo q q q q q q q qo qo qo qo qo qo q qo
+16	46	32	11	45	34	0	0	0	-1	0	0	0	
+16	46	32	11	45	51	0	0	1	9	1	1	7	qo q q q q q q qo qo qok qo qok q q q q q q qo q qo q qo qo q q q q q q qo q qo q q qo q q qo qo q qo qo q q q q qo qo qo q q qo q q q q q qok qo qo qo qo qo qo q q q
+16	46	32	11	62	0	0	0	1	9	1	4	18	qo q qo qo q q q qo q qo q qok q q qo qo q q q q q qok qo qo q q q qok q q q qo qo q q qok q q qo q qo q q qo q qo qo q q qo q qo qo q q q q q qok qo q qo q qo qo q q q
+16	46	32	11	62	17	0	0	1	3	1	3	18	qo qo q q q q q q q qo qo qo qo qo qo q qo q q q qo q q qo q qo q qo q q q q qo q q q q qo q qok qo qok q q q q q q q q q q qo q q qo q qo q qo q qo q qo qo qok qo qok
+16	46	32	11	62	34	0	0	0	-1	0	0	0	
+16	46	32	11	62	51	0	0	1	9	1	1	7	q qo q q q q q qok qo qo qo qo qo qo q q q qo q q q q q q qo qo qok qo qok q q q q q q qo q qo q qo qo q q q q q q qo q qo q q qo q q qo qo q qo qo q q q q qo qo qo q
+16	46	32	28	11	0	0	0	1	10	1	6	29	q q q q qo q qo q qo qo q qo qo q q q q qo qo qo q qo qo q q qo q q q qo qo qok q q qo qo q q qo q qok qokar q q q q q q q qo qo qok qo qo q q q qo q q qo q qo qo q qo qo qok
+16	46	32	28	11	17	0	0	1	7	1	2	7	qo qo q q qo q q qo q qo q q qo q qo q q q qo q q q q qok q q qo q qo q qo qo qok qo q q q q q q q q q qo qok qo qo q q q q q qo qo qok qo qo q q q qo q q qo q q q q
+16	46	32	28	11	34	0	0	1	7	0	4	21	
+16	46	32	28	11	51	0	0	1	5	1	5	22	qo q q q q q q qok qo q q q q q qo qo q qo qo q q q q qo q qo q qo qok qo q q q q q q q q qo qo q qo q q qok q qo q qo q q q q qo q qok qo qo qok qo qo qo q q q qo qok qo
+16	46	32	28	28	0	0	0	1	9	1	6	29	qok qo qo q q q qo q q qo q qo qo q qo qo qok q q q q qo q qo q qo qo q qo qo q q q q qo qo qo q qo qo q q qo q q q qo qo qok q q qo qo q q qo q qok qokar q q q q q q q qo qo
+16	46	32	28	28	17	0	0	1	3	1	2	7	q qo qo qok qo qo q q q qo q q qo q q q q qo qo q q qo q q qo q qo q q qo q qo q q q qo q q q q qok q q qo q qo q qo qo qok qo q q q q q q q q q qo qok qo qo q q q q
+16	46	32	28	28	34	0	0	1	6	0	4	21	
+16	46	32	28	28	51	0	0	1	7	1	5	22	q q qo q qok qo qo qok qo qo qo q q q qo qok qo qo q q q q q q qok qo q q q q q qo qo q qo qo q q q q qo q qo q qo qok qo q q q q q q q q qo qo q qo q q qok q qo q qo q q
+16	46	32	28	45	0	0	0	1	10	1	6	29	qo qo q q qo q qok qokar q q q q q q q qo qo qok qo qo q q q qo q q qo q qo qo q qo qo qok q q q q qo q qo q qo qo q qo qo q q q q qo qo qo q qo qo q q qo q q q qo qo qok q q
+16	46	32	28	45	17	0	0	1	6	1	2	7	q q q q q q q q q qo qok qo qo q q q q q qo qo qok qo qo q q q qo q q qo q q q q qo qo q q qo q q qo q qo q q qo q qo q q q qo q q q q qok q q qo q qo q qo qo qok qo
+16	46	32	28	45	34	0	0	1	9	0	4	21	
+16	46	32	28	45	51	0	0	1	7	1	5	22	q q q q qo qo q qo q q qok q qo q qo q q q q qo q qok qo qo qok qo qo qo q q q qo qok qo qo q q q q q q qok qo q q q q q qo qo q qo qo q q q q qo q qo q qo qok qo q q q q
+16	46	32	28	62	0	0	0	1	7	1	6	29	qo qo qo q qo qo q q qo q q q qo qo qok q q qo qo q q qo q qok qokar q q q q q q q qo qo qok qo qo q q q qo q q qo q qo qo q qo qo qok q q q q qo q qo q qo qo q qo qo q q q q
+16	46	32	28	62	17	0	0	1	4	1	2	7	q qo q q q q qok q q qo q qo q qo qo qok qo q q q q q q q q q qo qok qo qo q q q q q qo qo qok qo qo q q q qo q q qo q q q q qo qo q q qo q q qo q qo q q qo q qo q q
+16	46	32	28	62	34	0	0	1	9	0	4	21	
+16	46	32	28	62	51	0	0	1	8	1	5	22	qo qo q q q q qo q qo q qo qok qo q q q q q q q q qo qo q qo q q qok q qo q qo q q q q qo q qok qo qo qok qo qo qo q q q qo qok qo qo q q q q q q qok qo q q q q q qo qo q
+16	46	32	45	11	0	0	0	1	12	1	8	37	q qo q qo q q q q qo q qok q qo qo qo q q q q q q qo q qo qo qo q qo q qo q qo qo qo q qo q q qo qo q qok qo q qo q q qo qo q qo q q qo q q qo q qo q qo q qok q q q q q
+16	46	32	45	11	17	0	0	1	5	1	4	15	q q qo q qo q qo q qo q qo q qo q qo q q qo q qo q q q qok q q qo q q qo q qo q q qo q q q q qo q qo q qo qok q q qo q q qo q q q q qo qo q q q qo q qo qo qo q q q
+16	46	32	45	11	34	0	0	1	10	1	3	17	qo q q qok q q qok q qok q qo q q qo q q qo q q q q q q qo qo q qo qo qok qo q q q qo q qo q qo q qo q q q q q qo qo q qo q q q q q qo q qo q qo q qo q qo q q qo q q
+16	46	32	45	11	51	0	0	0	-1	0	0	0	
+16	46	32	45	28	0	0	0	1	9	1	8	37	q q qo q q qo q qo q qo q qok q q q q q q qo q qo q q q q qo q qok q qo qo qo q q q q q q qo q qo qo qo q qo q qo q qo qo qo q qo q q qo qo q qok qo q qo q q qo qo q qo
+16	46	32	45	28	17	0	0	1	5	1	4	15	q q q q qo qo q q q qo q qo qo qo q q q q q qo q qo q qo q qo q qo q qo q qo q q qo q qo q q q qok q q qo q q qo q qo q q qo q q q q qo q qo q qo qok q q qo q q qo
+16	46	32	45	28	34	0	0	1	10	1	3	17	q q q qo q qo q qo q qo q qo q q qo q q qo q q qok q q qok q qok q qo q q qo q q qo q q q q q q qo qo q qo qo qok qo q q q qo q qo q qo q qo q q q q q qo qo q qo q q
+16	46	32	45	28	51	0	0	0	-1	0	0	0	
+16	46	32	45	45	0	0	0	1	6	1	8	37	q qo q q qo qo q qok qo q qo q q qo qo q qo q q qo q q qo q qo q qo q qok q q q q q q qo q qo q q q q qo q qok q qo qo qo q q q q q q qo q qo qo qo q qo q qo q qo qo qo
+16	46	32	45	45	17	0	0	1	6	1	4	15	qo q q q q qo q qo q qo qok q q qo q q qo q q q q qo qo q q q qo q qo qo qo q q q q q qo q qo q qo q qo q qo q qo q qo q q qo q qo q q q qok q q qo q q qo q qo q q
+16	46	32	45	45	34	0	0	1	11	1	3	17	q qo q qo q qo q q q q q qo qo q qo q q q q q qo q qo q qo q qo q qo q q qo q q qo q q qok q q qok q qok q qo q q qo q q qo q q q q q q qo qo q qo qo qok qo q q q qo
+16	46	32	45	45	51	0	0	0	-1	0	0	0	
+16	46	32	45	62	0	0	0	1	9	1	8	37	q q q q qo q qo qo qo q qo q qo q qo qo qo q qo q q qo qo q qok qo q qo q q qo qo q qo q q qo q q qo q qo q qo q qok q q q q q q qo q qo q q q q qo q qok q qo qo qo q q
+16	46	32	45	62	17	0	0	1	7	1	4	15	qo q qo q q q qok q q qo q q qo q qo q q qo q q q q qo q qo q qo qok q q qo q q qo q q q q qo qo q q q qo q qo qo qo q q q q q qo q qo q qo q qo q qo q qo q qo q q
+16	46	32	45	62	34	0	0	1	7	1	3	17	q q q q q q qo qo q qo qo qok qo q q q qo q qo q qo q qo q q q q q qo qo q qo q q q q q qo q qo q qo q qo q qo q q qo q q qo q q qok q q qok q qok q qo q q qo q q qo
+16	46	32	45	62	51	0	0	0	-1	0	0	0	
+16	46	32	62	11	0	0	0	0	-1	0	0	0	
+16	46	32	62	11	17	0	0	1	12	1	9	22	q q q q q q q qo q qo q qo qo q qo qo q q qo q qok qo qo qok q q qo q q q qo q q qo q qo q q q q qo q q qo qok q q qo qok q qo q qo qo qo q qo qok q q qo qok q q q qo q q
+16	46	32	62	11	34	0	0	1	11	1	5	20	q q q q qo q qok q qo q q q qo q q q qo qo qo qo qo q qo q q qo qo qok q qo qo qok q q q q q q qo qo q q q qo qo q qo q qo q q qo qo qo q qo q qo q q q qo q qo q qo q q
+16	46	32	62	11	51	0	0	1	9	1	9	25	qo qo qo q q qo q q q q qok q qo qo qok qo q qo q q q qo q qok q qo qo qo qok q q q q q q q q q qo q q q qo q q q qo q qo qo q qo q qo q q qo qok q qo qo qo q q q q q q
+16	46	32	62	28	0	0	0	0	-1	0	0	0	
+16	46	32	62	28	17	0	0	1	8	1	9	22	q qo qo qo q qo qok q q qo qok q q q qo q q q q q q q q q qo q qo q qo qo q qo qo q q qo q qok qo qo qok q q qo q q q qo q q qo q qo q q q q qo q q qo qok q q qo qok q qo
+16	46	32	62	28	34	0	0	1	11	1	5	20	qo qo qo q qo q qo q q q qo q qo q qo q q q q q q qo q qok q qo q q q qo q q q qo qo qo qo qo q qo q q qo qo qok q qo qo qok q q q q q q qo qo q q q qo qo q qo q qo q q
+16	46	32	62	28	51	0	0	1	10	1	9	25	qo q qo q q qo qok q qo qo qo q q q q q q qo qo qo q q qo q q q q qok q qo qo qok qo q qo q q q qo q qok q qo qo qo qok q q q q q q q q q qo q q q qo q q q qo q qo qo q
+16	46	32	62	45	0	0	0	0	-1	0	0	0	
+16	46	32	62	45	17	0	0	1	8	1	9	22	q qo q q q q qo q q qo qok q q qo qok q qo q qo qo qo q qo qok q q qo qok q q q qo q q q q q q q q q qo q qo q qo qo q qo qo q q qo q qok qo qo qok q q qo q q q qo q q qo
+16	46	32	62	45	34	0	0	1	8	1	5	20	q q q q qo qo q q q qo qo q qo q qo q q qo qo qo q qo q qo q q q qo q qo q qo q q q q q q qo q qok q qo q q q qo q q q qo qo qo qo qo q qo q q qo qo qok q qo qo qok q q
+16	46	32	62	45	51	0	0	1	12	1	9	25	q q q q qo q q q qo q q q qo q qo qo q qo q qo q q qo qok q qo qo qo q q q q q q qo qo qo q q qo q q q q qok q qo qo qok qo q qo q q q qo q qok q qo qo qo qok q q q q q
+16	46	32	62	62	0	0	0	0	-1	0	0	0	
+16	46	32	62	62	17	0	0	1	8	1	9	22	q qo q qok qo qo qok q q qo q q q qo q q qo q qo q q q q qo q q qo qok q q qo qok q qo q qo qo qo q qo qok q q qo qok q q q qo q q q q q q q q q qo q qo q qo qo q qo qo q
+16	46	32	62	62	34	0	0	1	8	1	5	20	qo qo qo qo q qo q q qo qo qok q qo qo qok q q q q q q qo qo q q q qo qo q qo q qo q q qo qo qo q qo q qo q q q qo q qo q qo q q q q q q qo q qok q qo q q q qo q q q qo
+16	46	32	62	62	51	0	0	1	11	1	9	25	qo q q q qo q qok q qo qo qo qok q q q q q q q q q qo q q q qo q q q qo q qo qo q qo q qo q q qo qok q qo qo qo q q q q q q qo qo qo q q qo q q q q qok q qo qo qok qo q
+16	46	49	11	11	0	0	0	1	8	0	2	14	
+16	46	49	11	11	17	0	0	1	4	1	2	5	q qo q q qo q q q qo q qo qo qo q qo q qo q qo q q q q q q q qo q qo qo qo qo q qo q qo q q q qo qo q q q qok q q q qo qok q q qo q qo qo q qo qok q qo q q q q qo q q
+16	46	49	11	11	34	0	0	1	9	0	2	15	
+16	46	49	11	11	51	0	0	1	8	1	1	8	qo qo q q qo q qo qo q q qok qo qo qo q q qo qo q q q q q qo qok q qo q q q qo q q q q q q q qokar q qo q q q q q q q qo q q q qo q qo qo qo q q q qo q q q qo qo qo qo
+16	46	49	11	28	0	0	0	1	7	0	2	14	
+16	46	49	11	28	17	0	0	1	6	1	2	5	q qo q qo qo q qo qok q qo q q q q qo q q q qo q q qo q q q qo q qo qo qo q qo q qo q qo q q q q q q q qo q qo qo qo qo q qo q qo q q q qo qo q q q qok q q q qo qok q
+16	46	49	11	28	34	0	0	1	5	0	2	15	
+16	46	49	11	28	51	0	0	1	13	1	1	8	q qo q qo qo qo q q q qo q q q qo qo qo qo qo qo q q qo q qo qo q q qok qo qo qo q q qo qo q q q q q qo qok q qo q q q qo q q q q q q q qokar q qo q q q q q q q qo q q
+16	46	49	11	45	0	0	0	1	8	0	2	14	
+16	46	49	11	45	17	0	0	1	8	1	2	5	q qo q q q qo qo q q q qok q q q qo qok q q qo q qo qo q qo qok q qo q q q q qo q q q qo q q qo q q q qo q qo qo qo q qo q qo q qo q q q q q q q qo q qo qo qo qo q qo
+16	46	49	11	45	34	0	0	1	5	0	2	15	
+16	46	49	11	45	51	0	0	1	9	1	1	8	q q q q qokar q qo q q q q q q q qo q q q qo q qo qo qo q q q qo q q q qo qo qo qo qo qo q q qo q qo qo q q qok qo qo qo q q qo qo q q q q q qo qok q qo q q q qo q q q
+16	46	49	11	62	0	0	0	1	10	0	2	14	
+16	46	49	11	62	17	0	0	1	8	1	2	5	q qo q q q q q q q qo q qo qo qo qo q qo q qo q q q qo qo q q q qok q q q qo qok q q qo q qo qo q qo qok q qo q q q q qo q q q qo q q qo q q q qo q qo qo qo q qo q qo
+16	46	49	11	62	34	0	0	1	5	0	2	15	
+16	46	49	11	62	51	0	0	1	9	1	1	8	qo q q q q q qo qok q qo q q q qo q q q q q q q qokar q qo q q q q q q q qo q q q qo q qo qo qo q q q qo q q q qo qo qo qo qo qo q q qo q qo qo q q qok qo qo qo q q qo
+16	46	49	28	11	0	0	0	0	-1	0	0	0	
+16	46	49	28	11	17	0	0	1	7	1	3	15	qo q q q q qo qo qo q q q q q q qo qo qo q qo qo q q q qok q qo qo q qo qo qo qo q q q q q q qo qo q q q q q qo q q q q q q qo qo q q q q q qo qo qo qok qo q q q q
+16	46	49	28	11	34	0	0	1	6	0	3	17	
+16	46	49	28	11	51	0	0	1	12	1	5	24	qo q q q q qo qo qok q q qo q q q q qo q q qo q qo q qo q q q qok qo qok qo q qo q q q q qo q q qo qo qo qo qo q q q qo qo q qo qo q qo q qo q q q qok q qok qo qo qo q qo q
+16	46	49	28	28	0	0	0	0	-1	0	0	0	
+16	46	49	28	28	17	0	0	1	9	1	3	15	q qo qo q q q q q qo qo qo qok qo q q q q qo q q q q qo qo qo q q q q q q qo qo qo q qo qo q q q qok q qo qo q qo qo qo qo q q q q q q qo qo q q q q q qo q q q q q
+16	46	49	28	28	34	0	0	1	5	0	3	17	
+16	46	49	28	28	51	0	0	1	7	1	5	24	qo q qo q qo q q q qok q qok qo qo qo q qo q qo q q q q qo qo qok q q qo q q q q qo q q qo q qo q qo q q q qok qo qok qo q qo q q q q qo q q qo qo qo qo qo q q q qo qo q qo
+16	46	49	28	45	0	0	0	0	-1	0	0	0	
+16	46	49	28	45	17	0	0	1	9	1	3	15	q q q q qo qo q q q q q qo q q q q q q qo qo q q q q q qo qo qo qok qo q q q q qo q q q q qo qo qo q q q q q q qo qo qo q qo qo q q q qok q qo qo q qo qo qo qo q q
+16	46	49	28	45	34	0	0	1	5	0	3	17	
+16	46	49	28	45	51	0	0	1	8	1	5	24	q q qo q q qo qo qo qo qo q q q qo qo q qo qo q qo q qo q q q qok q qok qo qo qo q qo q qo q q q q qo qo qok q q qo q q q q qo q q qo q qo q qo q q q qok qo qok qo q qo q q
+16	46	49	28	62	0	0	0	0	-1	0	0	0	
+16	46	49	28	62	17	0	0	1	7	1	3	15	q qo qo q q q qok q qo qo q qo qo qo qo q q q q q q qo qo q q q q q qo q q q q q q qo qo q q q q q qo qo qo qok qo q q q q qo q q q q qo qo qo q q q q q q qo qo qo
+16	46	49	28	62	34	0	0	1	8	0	3	17	
+16	46	49	28	62	51	0	0	1	7	1	5	24	q qo q qo q qo q q q qok qo qok qo q qo q q q q qo q q qo qo qo qo qo q q q qo qo q qo qo q qo q qo q q q qok q qok qo qo qo q qo q qo q q q q qo qo qok q q qo q q q q qo q
+16	46	49	45	11	0	0	0	1	4	1	2	7	q qo q qo q qo q q qo q qo q qo qo qo q q q qo q q q qo qok qo q qo q q qo qo q qo qo qo qo q qo q qo qok q q qo q qo q qo qo q qo q q qo q q qo q q q qo q qok q q qo qo q
+16	46	49	45	11	17	0	0	1	8	1	3	16	qo q qo q qo q qo q q q q q q qo q qok qo q q qo q q qo q qok q qo q q q q qo q q qo q q q q qo q qo qo q qo qok qo qo q q qo q q q qo q qo q q q qo q q qo q qo q q
+16	46	49	45	11	34	0	0	1	7	1	4	17	qo q q q q q qok q q qo q qo qo q qo q qo q q q q q qo q qo q qo qok q q qo q qo q qo q qo q q q qo q qo q qo q qo qo qo q q qo q q qo q q qo qo qo q q q qo q q qo q
+16	46	49	45	11	51	0	0	1	3	1	4	8	q q qok qo q qo q qo q q qok q q qo q q q q q qo q q q qo q qo q qo q qo q qo q q qo q q q qo q qo q q qok qo q qo q q qo qo q qo q q q qo qok qo q qo q q q qo q qo q
+16	46	49	45	28	0	0	0	1	4	1	2	7	q q qo q q qo q q q qo q qok q q qo qo q q qo q qo q qo q q qo q qo q qo qo qo q q q qo q q q qo qok qo q qo q q qo qo q qo qo qo qo q qo q qo qok q q qo q qo q qo qo q qo
+16	46	49	45	28	17	0	0	1	10	1	3	16	q q q qo q qo q q q qo q q qo q qo q q qo q qo q qo q qo q q q q q q qo q qok qo q q qo q q qo q qok q qo q q q q qo q q qo q q q q qo q qo qo q qo qok qo qo q q qo
+16	46	49	45	28	34	0	0	1	7	1	4	17	qo q q qo q q qo qo qo q q q qo q q qo q qo q q q q q qok q q qo q qo qo q qo q qo q q q q q qo q qo q qo qok q q qo q qo q qo q qo q q q qo q qo q qo q qo qo qo q q
+16	46	49	45	28	51	0	0	1	4	1	4	8	q qo q q q qo qok qo q qo q q q qo q qo q q q qok qo q qo q qo q q qok q q qo q q q q q qo q q q qo q qo q qo q qo q qo q q qo q q q qo q qo q q qok qo q qo q q qo qo
+16	46	49	45	45	0	0	0	1	4	1	2	7	qo qo q qo q qo qok q q qo q qo q qo qo q qo q q qo q q qo q q q qo q qok q q qo qo q q qo q qo q qo q q qo q qo q qo qo qo q q q qo q q q qo qok qo q qo q q qo qo q qo qo
+16	46	49	45	45	17	0	0	1	9	1	3	16	qo q q q q qo q qo qo q qo qok qo qo q q qo q q q qo q qo q q q qo q q qo q qo q q qo q qo q qo q qo q q q q q q qo q qok qo q q qo q q qo q qok q qo q q q q qo q q
+16	46	49	45	45	34	0	0	1	11	1	4	17	qo q qo q q q qo q qo q qo q qo qo qo q q qo q q qo q q qo qo qo q q q qo q q qo q qo q q q q q qok q q qo q qo qo q qo q qo q q q q q qo q qo q qo qok q q qo q qo q
+16	46	49	45	45	51	0	0	1	4	1	4	8	qo q q q qo q qo q q qok qo q qo q q qo qo q qo q q q qo qok qo q qo q q q qo q qo q q q qok qo q qo q qo q q qok q q qo q q q q q qo q q q qo q qo q qo q qo q qo q q
+16	46	49	45	62	0	0	0	1	4	1	2	7	q qo q q q qo qok qo q qo q q qo qo q qo qo qo qo q qo q qo qok q q qo q qo q qo qo q qo q q qo q q qo q q q qo q qok q q qo qo q q qo q qo q qo q q qo q qo q qo qo qo q q
+16	46	49	45	62	17	0	0	1	8	1	3	16	q q qo q q qo q qok q qo q q q q qo q q qo q q q q qo q qo qo q qo qok qo qo q q qo q q q qo q qo q q q qo q q qo q qo q q qo q qo q qo q qo q q q q q q qo q qok qo
+16	46	49	45	62	34	0	0	1	10	1	4	17	q q q q q qo q qo q qo qok q q qo q qo q qo q qo q q q qo q qo q qo q qo qo qo q q qo q q qo q q qo qo qo q q q qo q q qo q qo q q q q q qok q q qo q qo qo q qo q qo
+16	46	49	45	62	51	0	0	1	3	1	4	8	q q qo q q q qo q qo q qo q qo q qo q q qo q q q qo q qo q q qok qo q qo q q qo qo q qo q q q qo qok qo q qo q q q qo q qo q q q qok qo q qo q qo q q qok q q qo q q q
+16	46	49	62	11	0	0	0	1	4	1	4	13	qo q q q qo qo q q qo qo q q qo q qo q q qo qo qo q qo qo qo qok q q q q qo q qo qo q q qo q q q q q q qo qo qo q q qo q qo q q q q q qo qok q q q q qok qo q q qok q q
+16	46	49	62	11	17	0	0	1	11	1	5	26	qo q q q q q q qo q q q q q qo q q q q q qo qo qo qo qok qo qo qo q qok q qo qo qo q qo q q q q qo q q q qo q q q q q qo qo qokar qo qo q q q qo q q qo qo qo qo q q q qo
+16	46	49	62	11	34	0	0	1	10	1	7	24	qo qo q q q q qo q qo qo q q q q q qo q q q qo q q q q q q qo qok qok qo qo qok qo q q q q q qok q q q q qo qo q q q q q q q q qo q qo qo qo qok q q q qo q qo qok qo qo
+16	46	49	62	11	51	0	0	0	-1	0	0	0	
+16	46	49	62	28	0	0	0	1	8	1	4	13	q q q q qo qok q q q q qok qo q q qok q q qo q q q qo qo q q qo qo q q qo q qo q q qo qo qo q qo qo qo qok q q q q qo q qo qo q q qo q q q q q q qo qo qo q q qo q qo q
+16	46	49	62	28	17	0	0	1	8	1	5	26	qokar qo qo q q q qo q q qo qo qo qo q q q qo qo q q q q q q qo q q q q q qo q q q q q qo qo qo qo qok qo qo qo q qok q qo qo qo q qo q q q q qo q q q qo q q q q q qo qo
+16	46	49	62	28	34	0	0	1	5	1	7	24	q q qo q qo qo qo qok q q q qo q qo qok qo qo qo qo q q q q qo q qo qo q q q q q qo q q q qo q q q q q q qo qok qok qo qo qok qo q q q q q qok q q q q qo qo q q q q q q
+16	46	49	62	28	51	0	0	0	-1	0	0	0	
+16	46	49	62	45	0	0	0	1	8	1	4	13	q qo q q q q q q qo qo qo q q qo q qo q q q q q qo qok q q q q qok qo q q qok q q qo q q q qo qo q q qo qo q q qo q qo q q qo qo qo q qo qo qo qok q q q q qo q qo qo q
+16	46	49	62	45	17	0	0	1	7	1	5	26	qo q q q q qo q q q qo q q q q q qo qo qokar qo qo q q q qo q q qo qo qo qo q q q qo qo q q q q q q qo q q q q q qo q q q q q qo qo qo qo qok qo qo qo q qok q qo qo qo q
+16	46	49	62	45	34	0	0	1	8	1	7	24	q q q q qok q q q q qo qo q q q q q q q q qo q qo qo qo qok q q q qo q qo qok qo qo qo qo q q q q qo q qo qo q q q q q qo q q q qo q q q q q q qo qok qok qo qo qok qo q
+16	46	49	62	45	51	0	0	0	-1	0	0	0	
+16	46	49	62	62	0	0	0	1	5	1	4	13	qo qo qo q qo qo qo qok q q q q qo q qo qo q q qo q q q q q q qo qo qo q q qo q qo q q q q q qo qok q q q q qok qo q q qok q q qo q q q qo qo q q qo qo q q qo q qo q q
+16	46	49	62	62	17	0	0	1	12	1	5	26	q q qo qo qo qo qok qo qo qo q qok q qo qo qo q qo q q q q qo q q q qo q q q q q qo qo qokar qo qo q q q qo q q qo qo qo qo q q q qo qo q q q q q q qo q q q q q qo q q q
+16	46	49	62	62	34	0	0	1	7	1	7	24	q q qo q q q q q q qo qok qok qo qo qok qo q q q q q qok q q q q qo qo q q q q q q q q qo q qo qo qo qok q q q qo q qo qok qo qo qo qo q q q q qo q qo qo q q q q q qo q
+16	46	49	62	62	51	0	0	0	-1	0	0	0	
+33	29	32	11	11	0	0	0	1	6	1	3	8	q qo qo q q q q qo q q q q qok q qo q q qo q q q q q q q q qo qo qok qo q qo qok qo qo qok qo qo q qo q qo qo qo q q qo q qo qo q q q q q q q q q q q q qo qo q qo q q
+33	29	32	11	11	17	0	0	1	10	1	6	32	qo q q q q qo q q qo qo q q qo q q q q q q q q qo q qok q qo qo q qo qo qo q qo q qo qo qo qo qo q q q q q q qo q q q qo q q q q q q qo q q q q qok qo q qo qo q q
+33	29	32	11	11	34	0	0	0	-1	0	0	0	
+33	29	32	11	11	51	0	0	1	9	1	7	29	qo qo q q qo qo q qok q qo q q qo q q qo qo q q q q q qo q qo q qo q qo qo qo qo q q qo q qo q q qo q qok q qok q qok q q q qo q qo qok q q q q q q q qo qo q q qo qo q qok
+33	29	32	11	28	0	0	0	1	4	1	3	8	q q q q q q q q q q q qo qo q qo q q q qo qo q q q q qo q q q q qok q qo q q qo q q q q q q q q qo qo qok qo q qo qok qo qo qok qo qo q qo q qo qo qo q q qo q qo qo q
+33	29	32	11	28	17	0	0	1	8	1	6	32	q q q q q qo q q q q qok qo q qo qo q q qo q q q q qo q q qo qo q q qo q q q q q q q q qo q qok q qo qo q qo qo qo q qo q qo qo qo qo qo q q q q q q qo q q q qo q
+33	29	32	11	28	34	0	0	0	-1	0	0	0	
+33	29	32	11	28	51	0	0	1	8	1	7	29	qo qok q q q q q q q qo qo q q qo qo q qok qo qo q q qo qo q qok q qo q q qo q q qo qo q q q q q qo q qo q qo q qo qo qo qo q q qo q qo q q qo q qok q qok q qok q q q qo q
+33	29	32	11	45	0	0	0	1	5	1	3	8	qo qok qo qo q qo q qo qo qo q q qo q qo qo q q q q q q q q q q q q qo qo q qo q q q qo qo q q q q qo q q q q qok q qo q q qo q q q q q q q q qo qo qok qo q qo qok qo
+33	29	32	11	45	17	0	0	1	6	1	6	32	qo qo qo qo qo q q q q q q qo q q q qo q q q q q q qo q q q q qok qo q qo qo q q qo q q q q qo q q qo qo q q qo q q q q q q q q qo q qok q qo qo q qo qo qo q qo q
+33	29	32	11	45	34	0	0	0	-1	0	0	0	
+33	29	32	11	45	51	0	0	1	8	1	7	29	qo q qo q q qo q qok q qok q qok q q q qo q qo qok q q q q q q q qo qo q q qo qo q qok qo qo q q qo qo q qok q qo q q qo q q qo qo q q q q q qo q qo q qo q qo qo qo qo q q
+33	29	32	11	62	0	0	0	1	11	1	3	8	qo q q q q q q q q qo qo qok qo q qo qok qo qo qok qo qo q qo q qo qo qo q q qo q qo qo q q q q q q q q q q q q qo qo q qo q q q qo qo q q q q qo q q q q qok q qo q q
+33	29	32	11	62	17	0	0	1	7	1	6	32	q q q q qo q qok q qo qo q qo qo qo q qo q qo qo qo qo qo q q q q q q qo q q q qo q q q q q q qo q q q q qok qo q qo qo q q qo q q q q qo q q qo qo q q qo q q q q
+33	29	32	11	62	34	0	0	0	-1	0	0	0	
+33	29	32	11	62	51	0	0	1	6	1	7	29	q q q q q qo q qo q qo q qo qo qo qo q q qo q qo q q qo q qok q qok q qok q q q qo q qo qok q q q q q q q qo qo q q qo qo q qok qo qo q q qo qo q qok q qo q q qo q q qo qo
+33	29	32	28	11	0	0	0	0	-1	0	0	0	
+33	29	32	28	11	17	0	0	0	-1	0	0	0	
+33	29	32	28	11	34	0	0	1	6	1	3	9	qo qo q qo q q qok q q qo qo q qo q qo q q q q qo q qo q q q q qo q q qo q qo q qo q q q qok q q qo qo q qo q qok q qo q q qo qo q q q q q qo q q qo q qo qo qo q qo q
+33	29	32	28	11	51	0	0	1	7	1	2	11	qo q q qo qo q q qo q qo q qo q q qo q qo q q qo q q q qo q q qo q qok q q qo q q qo qo qo q qo q q qo q qo q qo qo q qo q qo q q q q qo q qok qo q qo q q qo q qo q q
+33	29	32	28	28	0	0	0	0	-1	0	0	0	
+33	29	32	28	28	17	0	0	0	-1	0	0	0	
+33	29	32	28	28	34	0	0	1	6	1	3	9	qo q q q q q qo q q qo q qo qo qo q qo q qo qo q qo q q qok q q qo qo q qo q qo q q q q qo q qo q q q q qo q q qo q qo q qo q q q qok q q qo qo q qo q qok q qo q q qo
+33	29	32	28	28	51	0	0	1	7	1	2	11	q q q q qo q qok qo q qo q q qo q qo q q qo q q qo qo q q qo q qo q qo q q qo q qo q q qo q q q qo q q qo q qok q q qo q q qo qo qo q qo q q qo q qo q qo qo q qo q qo
+33	29	32	28	45	0	0	0	0	-1	0	0	0	
+33	29	32	28	45	17	0	0	0	-1	0	0	0	
+33	29	32	28	45	34	0	0	1	6	1	3	9	q q q qok q q qo qo q qo q qok q qo q q qo qo q q q q q qo q q qo q qo qo qo q qo q qo qo q qo q q qok q q qo qo q qo q qo q q q q qo q qo q q q q qo q q qo q qo q qo
+33	29	32	28	45	51	0	0	1	7	1	2	11	qo qo qo q qo q q qo q qo q qo qo q qo q qo q q q q qo q qok qo q qo q q qo q qo q q qo q q qo qo q q qo q qo q qo q q qo q qo q q qo q q q qo q q qo q qok q q qo q q
+33	29	32	28	62	0	0	0	0	-1	0	0	0	
+33	29	32	28	62	17	0	0	0	-1	0	0	0	
+33	29	32	28	62	34	0	0	1	6	1	3	9	q q qo q qo q q q q qo q q qo q qo q qo q q q qok q q qo qo q qo q qok q qo q q qo qo q q q q q qo q q qo q qo qo qo q qo q qo qo q qo q q qok q q qo qo q qo q qo q q
+33	29	32	28	62	51	0	0	1	7	1	2	11	q q qo q q q qo q q qo q qok q q qo q q qo qo qo q qo q q qo q qo q qo qo q qo q qo q q q q qo q qok qo q qo q q qo q qo q q qo q q qo qo q q qo q qo q qo q q qo q qo
+33	29	32	45	11	0	0	0	1	9	1	4	20	q q qo q q q q q q q q q qok q q q q q q q q qo q q q qo qo q q qo qo qo qo q qo qo qo q qok qo q q q qo qo q q q qok qo q q q qo q q qo qo qo q qo qo qok q q q q qo
+33	29	32	45	11	17	0	0	1	4	1	7	20	q qo q q q qo q qok q q q q qo q qo qo qo q q qo qo q q qo q qo qo qo q q qo qok q qok qo q q qo q q q q q qok q qok q q qo q q q qo q q q qo q qo q q qo qo qo qo qok q q
+33	29	32	45	11	34	0	0	1	8	1	3	11	q qo q qo qo q q qo q q q q qo q qo qo qok qo qo q q q qok qok q qo q q qo qo q q q q q q qo q q qo q q qo q q q q qo q q q q q q qo q qo qo qok q qo qo qo q qo qo q q
+33	29	32	45	11	51	0	0	1	7	1	6	34	qo qo q q q qo q qo qo q q q q qo q q q q qo q qo q qo qo q qo q qok qo q qo q q q q q q qo qo q q qok q qo q q q q qo qo q q qo q q q q q q q qo qo qo qo q q qo q
+33	29	32	45	28	0	0	0	1	8	1	4	20	q q qo q q qo qo qo q qo qo qok q q q q qo q q qo q q q q q q q q q qok q q q q q q q q qo q q q qo qo q q qo qo qo qo q qo qo qo q qok qo q q q qo qo q q q qok qo q
+33	29	32	45	28	17	0	0	1	6	1	7	20	q qo q q q qo q qo q q qo qo qo qo qok q q q qo q q q qo q qok q q q q qo q qo qo qo q q qo qo q q qo q qo qo qo q q qo qok q qok qo q q qo q q q q q qok q qok q q qo q q
+33	29	32	45	28	34	0	0	1	6	1	3	11	q q q qo q qo qo qok q qo qo qo q qo qo q q q qo q qo qo q q qo q q q q qo q qo qo qok qo qo q q q qok qok q qo q q qo qo q q q q q q qo q q qo q q qo q q q q qo q q q
+33	29	32	45	28	51	0	0	1	10	1	6	34	q qo q q q q q q q qo qo qo qo q q qo q qo qo q q q qo q qo qo q q q q qo q q q q qo q qo q qo qo q qo q qok qo q qo q q q q q q qo qo q q qok q qo q q q q qo qo q
+33	29	32	45	45	0	0	0	1	12	1	4	20	qo qo qo q qok qo q q q qo qo q q q qok qo q q q qo q q qo qo qo q qo qo qok q q q q qo q q qo q q q q q q q q q qok q q q q q q q q qo q q q qo qo q q qo qo qo qo q
+33	29	32	45	45	17	0	0	1	3	1	7	20	qo q q qo q q q q q qok q qok q q qo q q q qo q q q qo q qo q q qo qo qo qo qok q q q qo q q q qo q qok q q q q qo q qo qo qo q q qo qo q q qo q qo qo qo q q qo qok q qok
+33	29	32	45	45	34	0	0	1	5	1	3	11	q q qo q q qo q q qo q q q q qo q q q q q q qo q qo qo qok q qo qo qo q qo qo q q q qo q qo qo q q qo q q q q qo q qo qo qok qo qo q q q qok qok q qo q q qo qo q q q q
+33	29	32	45	45	51	0	0	1	9	1	6	34	q q q qo qo q q qok q qo q q q q qo qo q q qo q q q q q q q qo qo qo qo q q qo q qo qo q q q qo q qo qo q q q q qo q q q q qo q qo q qo qo q qo q qok qo q qo q q q
+33	29	32	45	62	0	0	0	1	9	1	4	20	q q q q qo q q q qo qo q q qo qo qo qo q qo qo qo q qok qo q q q qo qo q q q qok qo q q q qo q q qo qo qo q qo qo qok q q q q qo q q qo q q q q q q q q q qok q q q q
+33	29	32	45	62	17	0	0	1	8	1	7	20	q q qo qo q q qo q qo qo qo q q qo qok q qok qo q q qo q q q q q qok q qok q q qo q q q qo q q q qo q qo q q qo qo qo qo qok q q q qo q q q qo q qok q q q q qo q qo qo qo
+33	29	32	45	62	34	0	0	1	8	1	3	11	qo qo q q q qok qok q qo q q qo qo q q q q q q qo q q qo q q qo q q q q qo q q q q q q qo q qo qo qok q qo qo qo q qo qo q q q qo q qo qo q q qo q q q q qo q qo qo qok
+33	29	32	45	62	51	0	0	1	8	1	6	34	q qo q qo q qo qo q qo q qok qo q qo q q q q q q qo qo q q qok q qo q q q q qo qo q q qo q q q q q q q qo qo qo qo q q qo q qo qo q q q qo q qo qo q q q q qo q q q
+33	29	32	62	11	0	0	0	0	-1	0	0	0	
+33	29	32	62	11	17	0	0	1	8	1	7	25	qo qo q q qo q q q q q q qo qo qo qo qo q q q q q q q q qo q qo q qok q qo qo q q qo q q qo qo q q qo qo qo q qo q q qo qok qo q q q q qo qo qok qok qo qok q q q q q q q
+33	29	32	62	11	34	0	0	1	8	1	3	16	q q q q q q qok q qo qo q q qo q qo q qo q qo qo q q q qo q q qo qo qo q qo qo qo qo qo qo qo q qo q q q q qok qok qo qo q qo q q q q q q q q qo q q qo q qo q q q qo q
+33	29	32	62	11	51	0	0	1	10	1	3	15	qo qo qo q q qo q q q q qo qo qo qo qo q qo q q q q q q qo qok qo q q qo qo qo q q q q q q q qo q qo q q qo q q q q qo q qo q qo qo q qo q q q qo qo qo qok q q qo q q
+33	29	32	62	28	0	0	0	0	-1	0	0	0	
+33	29	32	62	28	17	0	0	1	5	1	7	25	q q q q qo qo qok qok qo qok q q q q q q q qo qo q q qo q q q q q q qo qo qo qo qo q q q q q q q q qo q qo q qok q qo qo q q qo q q qo qo q q qo qo qo q qo q q qo qok qo
+33	29	32	62	28	34	0	0	1	5	1	3	16	q q q q q q qo q q qo q qo q q q qo q q q q q q q qok q qo qo q q qo q qo q qo q qo qo q q q qo q q qo qo qo q qo qo qo qo qo qo qo q qo q q q q qok qok qo qo q qo q q
+33	29	32	62	28	51	0	0	1	7	1	3	15	q qo qo q qo q q q qo qo qo qok q q qo q q qo qo qo q q qo q q q q qo qo qo qo qo q qo q q q q q q qo qok qo q q qo qo qo q q q q q q q qo q qo q q qo q q q q qo q qo
+33	29	32	62	45	0	0	0	0	-1	0	0	0	
+33	29	32	62	45	17	0	0	1	5	1	7	25	qo q q qo qo q q qo qo qo q qo q q qo qok qo q q q q qo qo qok qok qo qok q q q q q q q qo qo q q qo q q q q q q qo qo qo qo qo q q q q q q q q qo q qo q qok q qo qo q q
+33	29	32	62	45	34	0	0	1	4	1	3	16	qo qo qo q qo q q q q qok qok qo qo q qo q q q q q q q q qo q q qo q qo q q q qo q q q q q q q qok q qo qo q q qo q qo q qo q qo qo q q q qo q q qo qo qo q qo qo qo qo
+33	29	32	62	45	51	0	0	1	6	1	3	15	q q q q qo q qo q q qo q q q q qo q qo q qo qo q qo q q q qo qo qo qok q q qo q q qo qo qo q q qo q q q q qo qo qo qo qo q qo q q q q q q qo qok qo q q qo qo qo q q q
+33	29	32	62	62	0	0	0	0	-1	0	0	0	
+33	29	32	62	62	17	0	0	1	9	1	7	25	q q q q q q q qo q qo q qok q qo qo q q qo q q qo qo q q qo qo qo q qo q q qo qok qo q q q q qo qo qok qok qo qok q q q q q q q qo qo q q qo q q q q q q qo qo qo qo qo q
+33	29	32	62	62	34	0	0	1	1	1	3	16	q qo qo q q q qo q q qo qo qo q qo qo qo qo qo qo qo q qo q q q q qok qok qo qo q qo q q q q q q q q qo q q qo q qo q q q qo q q q q q q q qok q qo qo q q qo q qo q qo
+33	29	32	62	62	51	0	0	1	5	1	3	15	q q q q q q qo qok qo q q qo qo qo q q q q q q q qo q qo q q qo q q q q qo q qo q qo qo q qo q q q qo qo qo qok q q qo q q qo qo qo q q qo q q q q qo qo qo qo qo q qo
+33	29	49	11	11	0	0	0	1	6	1	5	16	qo q qo qo qo q q qo qok q qok q qo qo q q q q q qo q q q q q q q q q qo qo qo qo qo q q qo q q qo qok qo q qok qo qo qo q qo qo q qo qo q q qo qo q q qo q qo q q q qo q q
+33	29	49	11	11	17	0	0	1	11	1	5	18	q qokar q qo q q q qo qo q q qo qo q qo qo q qo qo q q q qo q q q q qo qo q q qo qo q qo qo q q qo q q qok q q qo q qo q qo q qo qo q q qo q qo q q qo qo qok q qo q q q q
+33	29	49	11	11	34	0	0	1	8	1	5	16	qo q q qo q q qok qo qo qo q q q qo qok q qo q q q qo q q qo qo q q q qok qo q qo q q q q q q q q qo q q qok qo qo qo q q q q qo qo q qo qo qo q q q qo qo qok q qo qo q qo
+33	29	49	11	11	51	0	0	1	2	1	5	14	q qo qokar q qo qo q qok q q q qo qo q qo qo q qo q q q q qo q qo q qo qok qo q q qo q q qo q qo q q q q qo q qok q q qo qo qo q q qo q q q q qo qo q q qo q q q q q qo q
+33	29	49	11	28	0	0	0	1	5	1	5	16	qo qo q q qo qo q q qo q qo q q q qo q q qo q qo qo qo q q qo qok q qok q qo qo q q q q q qo q q q q q q q q q qo qo qo qo qo q q qo q q qo qok qo q qok qo qo qo q qo qo q
+33	29	49	11	28	17	0	0	1	11	1	5	18	qo q q qo q qo q q qo qo qok q qo q q q q q qokar q qo q q q qo qo q q qo qo q qo qo q qo qo q q q qo q q q q qo qo q q qo qo q qo qo q q qo q q qok q q qo q qo q qo q qo
+33	29	49	11	28	34	0	0	1	8	1	5	16	qo qo q qo qo qo q q q qo qo qok q qo qo q qo qo q q qo q q qok qo qo qo q q q qo qok q qo q q q qo q q qo qo q q q qok qo q qo q q q q q q q q qo q q qok qo qo qo q q q q
+33	29	49	11	28	51	0	0	1	7	1	5	14	qo q q q q qo qo q q qo q q q q q qo q q qo qokar q qo qo q qok q q q qo qo q qo qo q qo q q q q qo q qo q qo qok qo q q qo q q qo q qo q q q q qo q qok q q qo qo qo q q
+33	29	49	11	45	0	0	0	1	4	1	5	16	q q qo q q qo qok qo q qok qo qo qo q qo qo q qo qo q q qo qo q q qo q qo q q q qo q q qo q qo qo qo q q qo qok q qok q qo qo q q q q q qo q q q q q q q q q qo qo qo qo qo
+33	29	49	11	45	17	0	0	1	11	1	5	18	qo qo q q qo q q qok q q qo q qo q qo q qo qo q q qo q qo q q qo qo qok q qo q q q q q qokar q qo q q q qo qo q q qo qo q qo qo q qo qo q q q qo q q q q qo qo q q qo qo q
+33	29	49	11	45	34	0	0	1	6	1	5	16	q q q q q q qo q q qok qo qo qo q q q q qo qo q qo qo qo q q q qo qo qok q qo qo q qo qo q q qo q q qok qo qo qo q q q qo qok q qo q q q qo q q qo qo q q q qok qo q qo q q
+33	29	49	11	45	51	0	0	1	9	1	5	14	qo q qo q q q q qo q qok q q qo qo qo q q qo q q q q qo qo q q qo q q q q q qo q q qo qokar q qo qo q qok q q q qo qo q qo qo q qo q q q q qo q qo q qo qok qo q q qo q q
+33	29	49	11	62	0	0	0	1	7	1	5	16	q q qo q q q q q q q q q qo qo qo qo qo q q qo q q qo qok qo q qok qo qo qo q qo qo q qo qo q q qo qo q q qo q qo q q q qo q q qo q qo qo qo q q qo qok q qok q qo qo q q q
+33	29	49	11	62	17	0	0	1	9	1	5	18	qo qo q q q qo q q q q qo qo q q qo qo q qo qo q q qo q q qok q q qo q qo q qo q qo qo q q qo q qo q q qo qo qok q qo q q q q q qokar q qo q q q qo qo q q qo qo q qo qo q
+33	29	49	11	62	34	0	0	1	8	1	5	16	q q q qo q q qo qo q q q qok qo q qo q q q q q q q q qo q q qok qo qo qo q q q q qo qo q qo qo qo q q q qo qo qok q qo qo q qo qo q q qo q q qok qo qo qo q q q qo qok q qo
+33	29	49	11	62	51	0	0	1	10	1	5	14	qo q q q q qo q qo q qo qok qo q q qo q q qo q qo q q q q qo q qok q q qo qo qo q q qo q q q q qo qo q q qo q q q q q qo q q qo qokar q qo qo q qok q q q qo qo q qo qo q
+33	29	49	28	11	0	0	0	1	5	1	4	10	q qo q q q qo q qo q qo q qok qo q q q q q q q q qo q qo qo q qo q q qo q qo q qo q q q qo q q qo qok qo q q qo q qo q qo q qo q qo q q qo q q q q qo q qo q qo qo q
+33	29	49	28	11	17	0	0	1	5	0	2	9	
+33	29	49	28	11	34	0	0	1	10	1	4	23	q qo q qo q qo q qok q qo q qo q qo qo q q qo qo q q qo q qo qokar q q qo q q qo q q q qo q q qok q q qo qo q qo q qok q q q q q q qo q q qo qo qo q qo q qo q qo q q qo q
+33	29	49	28	11	51	0	0	1	4	1	2	5	qo q q qo qo qo q qo qo q qo q q qo q q qo qo q qo q q q q q qo q qo qok qo q qo q q q qo q q qo qo q qo q qo q q qo q qo q qo q q qo q q q qok qo q qo q qo q qo qo q q
+33	29	49	28	28	0	0	0	1	5	1	4	10	qo q qo q q qo q q q q qo q qo q qo qo q q qo q q q qo q qo q qo q qok qo q q q q q q q q qo q qo qo q qo q q qo q qo q qo q q q qo q q qo qok qo q q qo q qo q qo q
+33	29	49	28	28	17	0	0	1	5	0	2	9	
+33	29	49	28	28	34	0	0	1	10	1	4	23	q qo q q qo qo qo q qo q qo q qo q q qo q q qo q qo q qo q qok q qo q qo q qo qo q q qo qo q q qo q qo qokar q q qo q q qo q q q qo q q qok q q qo qo q qo q qok q q q q q
+33	29	49	28	28	51	0	0	1	3	1	2	5	q q qo q q q qok qo q qo q qo q qo qo q q qo q q qo qo qo q qo qo q qo q q qo q q qo qo q qo q q q q q qo q qo qok qo q qo q q q qo q q qo qo q qo q qo q q qo q qo q qo
+33	29	49	28	45	0	0	0	1	5	1	4	10	q q q qo q q qo qok qo q q qo q qo q qo q qo q qo q q qo q q q q qo q qo q qo qo q q qo q q q qo q qo q qo q qok qo q q q q q q q q qo q qo qo q qo q q qo q qo q qo
+33	29	49	28	45	17	0	0	1	5	0	2	9	
+33	29	49	28	45	34	0	0	1	10	1	4	23	qo q q qok q q qo qo q qo q qok q q q q q q qo q q qo qo qo q qo q qo q qo q q qo q q qo q qo q qo q qok q qo q qo q qo qo q q qo qo q q qo q qo qokar q q qo q q qo q q q
+33	29	49	28	45	51	0	0	1	3	1	2	5	q qo q q qo qo q qo q qo q q qo q qo q qo q q qo q q q qok qo q qo q qo q qo qo q q qo q q qo qo qo q qo qo q qo q q qo q q qo qo q qo q q q q q qo q qo qok qo q qo q q
+33	29	49	28	62	0	0	0	1	5	1	4	10	q q q q qo q qo qo q qo q q qo q qo q qo q q q qo q q qo qok qo q q qo q qo q qo q qo q qo q q qo q q q q qo q qo q qo qo q q qo q q q qo q qo q qo q qok qo q q q q
+33	29	49	28	62	17	0	0	1	7	0	2	9	
+33	29	49	28	62	34	0	0	1	10	1	4	23	qo qo q q qo q qo qokar q q qo q q qo q q q qo q q qok q q qo qo q qo q qok q q q q q q qo q q qo qo qo q qo q qo q qo q q qo q q qo q qo q qo q qok q qo q qo q qo qo q q
+33	29	49	28	62	51	0	0	1	3	1	2	5	qo q qo q q q q q qo q qo qok qo q qo q q q qo q q qo qo q qo q qo q q qo q qo q qo q q qo q q q qok qo q qo q qo q qo qo q q qo q q qo qo qo q qo qo q qo q q qo q q qo
+33	29	49	45	11	0	0	0	1	4	1	5	10	q q qo qo q q q q qo q q q qo qo qo q q q qo q q qo qo q q qo qo qo q qo q qo q q q q qo q q q qok q q q qo q q q qo qo qo qo q qo q q qo q qo qo q qo qok q q q q q
+33	29	49	45	11	17	0	0	1	6	1	5	17	q qo q qo q q qo qok q q q q q q qo q q qo qo q qo q q q q qo qo q q q q q qo q q qo q qo q qo q q qo qo qo qo qo qo q q q q q q q q qo q q q qo qok qo q qo qo q q
+33	29	49	45	11	34	0	0	1	7	0	2	10	
+33	29	49	45	11	51	0	0	1	10	1	3	15	q qo q q q q q q qo q q q q q q q q qo qo qo qo q qo qo q q q q q q q q q q q qo q qo q q q qok qo qo qo qo qo qo qo q q qo qo q q qo qok q q q q qo qo q q qo qo qok
+33	29	49	45	28	0	0	0	1	6	1	5	10	qo q qo q q qo q qo qo q qo qok q q q q q q q qo qo q q q q qo q q q qo qo qo q q q qo q q qo qo q q qo qo qo q qo q qo q q q q qo q q q qok q q q qo q q q qo qo qo
+33	29	49	45	28	17	0	0	1	10	1	5	17	q q q q q qo q q q qo qok qo q qo qo q q q qo q qo q q qo qok q q q q q q qo q q qo qo q qo q q q q qo qo q q q q q qo q q qo q qo q qo q q qo qo qo qo qo qo q q q
+33	29	49	45	28	34	0	0	1	6	0	2	10	
+33	29	49	45	28	51	0	0	1	8	1	3	15	qo qo q q qo qok q q q q qo qo q q qo qo qok q qo q q q q q q qo q q q q q q q q qo qo qo qo q qo qo q q q q q q q q q q q qo q qo q q q qok qo qo qo qo qo qo qo q q
+33	29	49	45	45	0	0	0	1	4	1	5	10	q q qo q q q qok q q q qo q q q qo qo qo qo q qo q q qo q qo qo q qo qok q q q q q q q qo qo q q q q qo q q q qo qo qo q q q qo q q qo qo q q qo qo qo q qo q qo q q
+33	29	49	45	45	17	0	0	1	9	1	5	17	q qo q qo q qo q q qo qo qo qo qo qo q q q q q q q q qo q q q qo qok qo q qo qo q q q qo q qo q q qo qok q q q q q q qo q q qo qo q qo q q q q qo qo q q q q q qo q
+33	29	49	45	45	34	0	0	1	7	0	2	10	
+33	29	49	45	45	51	0	0	1	7	1	3	15	q qo q qo q q q qok qo qo qo qo qo qo qo q q qo qo q q qo qok q q q q qo qo q q qo qo qok q qo q q q q q q qo q q q q q q q q qo qo qo qo q qo qo q q q q q q q q q q
+33	29	49	45	62	0	0	0	1	3	1	5	10	q qo q q qo qo q q qo qo qo q qo q qo q q q q qo q q q qok q q q qo q q q qo qo qo qo q qo q q qo q qo qo q qo qok q q q q q q q qo qo q q q q qo q q q qo qo qo q q
+33	29	49	45	62	17	0	0	1	6	1	5	17	qo qo q qo q q q q qo qo q q q q q qo q q qo q qo q qo q q qo qo qo qo qo qo q q q q q q q q qo q q q qo qok qo q qo qo q q q qo q qo q q qo qok q q q q q q qo q q
+33	29	49	45	62	34	0	0	1	8	0	2	10	
+33	29	49	45	62	51	0	0	1	8	1	3	15	qo qo qo qo q qo qo q q q q q q q q q q q qo q qo q q q qok qo qo qo qo qo qo qo q q qo qo q q qo qok q q q q qo qo q q qo qo qok q qo q q q q q q qo q q q q q q q q
+33	29	49	62	11	0	0	0	1	6	1	5	13	q q q q q qo q qo qo qo q q qo q qo q q q qo qo q qo q q qo q q q q qo q qo q qo q qo qo q q qo qok q q q q qok qo q qok q qo q q qo q q q qo qo q qo qo qok q q qo q q
+33	29	49	62	11	17	0	0	1	10	1	5	29	qo qo q q qo qo q q q q q q qo qo qo qo qo q q q qo q q q qo q qo q qok q q q qo q q q q qo q qo q qo qo qo q qok q q q q q qo q q q q q q qok q qo q qo qo qo qo q q
+33	29	49	62	11	34	0	0	1	10	1	8	32	q qo q qok q q q q qo q q qok q qo qo qo q q qo q q qo qo qo q qo qo q qo qo qo q qo qo qo qo q qo q qo qo qok q q q qo q q q q q qo q q q qo q q qo q q q qo q qo q q q
+33	29	49	62	11	51	0	0	0	-1	0	0	0	
+33	29	49	62	28	0	0	0	1	7	1	5	13	q q qo q q q qo qo q qo qo qok q q qo q q q q q q q qo q qo qo qo q q qo q qo q q q qo qo q qo q q qo q q q q qo q qo q qo q qo qo q q qo qok q q q q qok qo q qok q qo
+33	29	49	62	28	17	0	0	1	6	1	5	29	qo q q q q q q qok q qo q qo qo qo qo q q qo qo q q qo qo q q q q q q qo qo qo qo qo q q q qo q q q qo q qo q qok q q q qo q q q q qo q qo q qo qo qo q qok q q q q q
+33	29	49	62	28	34	0	0	1	8	1	8	32	qo q q q qo q q qo q q q qo q qo q q q q qo q qok q q q q qo q q qok q qo qo qo q q qo q q qo qo qo q qo qo q qo qo qo q qo qo qo qo q qo q qo qo qok q q q qo q q q q q
+33	29	49	62	28	51	0	0	0	-1	0	0	0	
+33	29	49	62	45	0	0	0	1	5	1	5	13	q qo qo q q qo qok q q q q qok qo q qok q qo q q qo q q q qo qo q qo qo qok q q qo q q q q q q q qo q qo qo qo q q qo q qo q q q qo qo q qo q q qo q q q q qo q qo q qo
+33	29	49	62	45	17	0	0	1	4	1	5	29	q q q qo q qo q qo qo qo q qok q q q q q qo q q q q q q qok q qo q qo qo qo qo q q qo qo q q qo qo q q q q q q qo qo qo qo qo q q q qo q q q qo q qo q qok q q q qo q
+33	29	49	62	45	34	0	0	1	3	1	8	32	qo qo q qo q qo qo qok q q q qo q q q q q qo q q q qo q q qo q q q qo q qo q q q q qo q qok q q q q qo q q qok q qo qo qo q q qo q q qo qo qo q qo qo q qo qo qo q qo qo
+33	29	49	62	45	51	0	0	0	-1	0	0	0	
+33	29	49	62	62	0	0	0	1	5	1	5	13	q qo qo q qo q q qo q q q q qo q qo q qo q qo qo q q qo qok q q q q qok qo q qok q qo q q qo q q q qo qo q qo qo qok q q qo q q q q q q q qo q qo qo qo q q qo q qo q q
+33	29	49	62	62	17	0	0	1	8	1	5	29	q q q qo q q q qo q qo q qok q q q qo q q q q qo q qo q qo qo qo q qok q q q q q qo q q q q q q qok q qo q qo qo qo qo q q qo qo q q qo qo q q q q q q qo qo qo qo qo
+33	29	49	62	62	34	0	0	1	7	1	8	32	q qo q q qo qo qo q qo qo q qo qo qo q qo qo qo qo q qo q qo qo qok q q q qo q q q q q qo q q q qo q q qo q q q qo q qo q q q q qo q qok q q q q qo q q qok q qo qo qo q
+33	29	49	62	62	51	0	0	0	-1	0	0	0	
+33	46	32	11	11	0	0	0	1	9	1	3	16	qo qo q q qo qo q qo q qo qo qok qo qo qo q q qo qo qo qo q q qok qo q qo q q q q qo qo qo q qok q q q q q q q qok q q q qo q q q q q q q q q q q q qo q qo qo q q q q
+33	46	32	11	11	17	0	0	1	5	1	1	5	q qo q q qo q q q qo qo q qo q q q q q q q q q q qo q qo q qo qok qo qo qo qo qo qo q q q q q qo q qok q q q q q q qo qo q qo qo q qo q q q qo q q q q q q q q q
+33	46	32	11	11	34	0	0	1	7	1	2	13	q qo q q q q q q qo qo qok qo q qo q qo q qo qo q q qo q q qok q q q q q q qo q q q qo q q qo qo qo q q q q qo q qo q q q qo q qo q qo q q q q qo q qo qo q qo q qo
+33	46	32	11	11	51	0	0	1	3	1	3	9	q q q q q qo qo qok q q q qo q q q q q qo qo qo q q qo q q qo qo q qo qo qo qo q q qo qo qo q q q q q qo qo q qo q qo qo qo qo q q q q qok q qo q q q qok qo q q q q qo
+33	46	32	11	28	0	0	0	1	6	1	3	16	q q q q q q q q q qo q qo qo q q q q qo qo q q qo qo q qo q qo qo qok qo qo qo q q qo qo qo qo q q qok qo q qo q q q q qo qo qo q qok q q q q q q q qok q q q qo q q q
+33	46	32	11	28	17	0	0	1	3	1	1	5	qo qo q qo q q q qo q q q q q q q q q q qo q q qo q q q qo qo q qo q q q q q q q q q q qo q qo q qo qok qo qo qo qo qo qo q q q q q qo q qok q q q q q q qo qo q
+33	46	32	11	28	34	0	0	1	11	1	2	13	qo q qo q qo q q q q qo q qo qo q qo q qo q qo q q q q q q qo qo qok qo q qo q qo q qo qo q q qo q q qok q q q q q q qo q q q qo q q qo qo qo q q q q qo q qo q q q
+33	46	32	11	28	51	0	0	1	8	1	3	9	q q q q qok q qo q q q qok qo q q q q qo q q q q q qo qo qok q q q qo q q q q q qo qo qo q q qo q q qo qo q qo qo qo qo q q qo qo qo q q q q q qo qo q qo q qo qo qo qo
+33	46	32	11	45	0	0	0	1	8	1	3	16	q qok q q q q q q q qok q q q qo q q q q q q q q q q q q qo q qo qo q q q q qo qo q q qo qo q qo q qo qo qok qo qo qo q q qo qo qo qo q q qok qo q qo q q q q qo qo qo
+33	46	32	11	45	17	0	0	1	6	1	1	5	q q q q q qo q qok q q q q q q qo qo q qo qo q qo q q q qo q q q q q q q q q q qo q q qo q q q qo qo q qo q q q q q q q q q q qo q qo q qo qok qo qo qo qo qo qo
+33	46	32	11	45	34	0	0	1	7	1	2	13	q qo q q qo qo qo q q q q qo q qo q q q qo q qo q qo q q q q qo q qo qo q qo q qo q qo q q q q q q qo qo qok qo q qo q qo q qo qo q q qo q q qok q q q q q q qo q q
+33	46	32	11	45	51	0	0	1	7	1	3	9	qo qo qo q q q q q qo qo q qo q qo qo qo qo q q q q qok q qo q q q qok qo q q q q qo q q q q q qo qo qok q q q qo q q q q q qo qo qo q q qo q q qo qo q qo qo qo qo q q
+33	46	32	11	62	0	0	0	1	7	1	3	16	qo qo qo qo q q qok qo q qo q q q q qo qo qo q qok q q q q q q q qok q q q qo q q q q q q q q q q q q qo q qo qo q q q q qo qo q q qo qo q qo q qo qo qok qo qo qo q q
+33	46	32	11	62	17	0	0	1	5	1	1	5	q q q q q qo q qo q qo qok qo qo qo qo qo qo q q q q q qo q qok q q q q q q qo qo q qo qo q qo q q q qo q q q q q q q q q q qo q q qo q q q qo qo q qo q q q q q
+33	46	32	11	62	34	0	0	1	8	1	2	13	qo qo q q qo q q qok q q q q q q qo q q q qo q q qo qo qo q q q q qo q qo q q q qo q qo q qo q q q q qo q qo qo q qo q qo q qo q q q q q q qo qo qok qo q qo q qo q
+33	46	32	11	62	51	0	0	1	9	1	3	9	qo qo qo q q qo q q qo qo q qo qo qo qo q q qo qo qo q q q q q qo qo q qo q qo qo qo qo q q q q qok q qo q q q qok qo q q q q qo q q q q q qo qo qok q q q qo q q q q q
+33	46	32	28	11	0	0	0	1	9	1	7	26	q qo q q q qo q q q q qok q qo q qok q q qo qo q q q q q q q qo qo q qo qo qo q q qok q q qo qo qo qo qok q q q q qo qo q q qo qok q qo qo q qo q q qo q qo qo qo q q qo qok
+33	46	32	28	11	17	0	0	0	-1	0	0	0	
+33	46	32	28	11	34	0	0	1	6	0	2	11	
+33	46	32	28	11	51	0	0	1	5	1	3	12	q q qo qo qo q q q q qo q q q q q qo q qo q qo q q q q q q q q q qo q qo q q q q qo q qo qo qok q qo qo qo qo qo q qo q qo qo q q q q qo q q q q qok qo q qo q q q
+33	46	32	28	28	0	0	0	1	9	1	7	26	qok q qo qo q qo q q qo q qo qo qo q q qo qok q qo q q q qo q q q q qok q qo q qok q q qo qo q q q q q q q qo qo q qo qo qo q q qok q q qo qo qo qo qok q q q q qo qo q q qo
+33	46	32	28	28	17	0	0	0	-1	0	0	0	
+33	46	32	28	28	34	0	0	1	10	0	2	11	
+33	46	32	28	28	51	0	0	1	3	1	3	12	qo q q q q qo q q q q qok qo q qo q q q q q qo qo qo q q q q qo q q q q q qo q qo q qo q q q q q q q q q qo q qo q q q q qo q qo qo qok q qo qo qo qo qo q qo q qo
+33	46	32	28	45	0	0	0	1	6	1	7	26	qok q q qo qo qo qo qok q q q q qo qo q q qo qok q qo qo q qo q q qo q qo qo qo q q qo qok q qo q q q qo q q q q qok q qo q qok q q qo qo q q q q q q q qo qo q qo qo qo q q
+33	46	32	28	45	17	0	0	0	-1	0	0	0	
+33	46	32	28	45	34	0	0	1	6	0	2	11	
+33	46	32	28	45	51	0	0	1	6	1	3	12	q q qo q qo qo qok q qo qo qo qo qo q qo q qo qo q q q q qo q q q q qok qo q qo q q q q q qo qo qo q q q q qo q q q q q qo q qo q qo q q q q q q q q q qo q qo q q
+33	46	32	28	62	0	0	0	1	11	1	7	26	qo qo q q q q q q q qo qo q qo qo qo q q qok q q qo qo qo qo qok q q q q qo qo q q qo qok q qo qo q qo q q qo q qo qo qo q q qo qok q qo q q q qo q q q q qok q qo q qok q q
+33	46	32	28	62	17	0	0	0	-1	0	0	0	
+33	46	32	28	62	34	0	0	1	8	0	2	11	
+33	46	32	28	62	51	0	0	1	7	1	3	12	qo q qo q q q q q q q q q qo q qo q q q q qo q qo qo qok q qo qo qo qo qo q qo q qo qo q q q q qo q q q q qok qo q qo q q q q q qo qo qo q q q q qo q q q q q qo q
+33	46	32	45	11	0	0	0	1	6	1	4	18	qo q q q q qo q qo qo q q q qo qo qok q q qo q qo q qo q qok q q qo q qo qo q qo q qo q qo q q q q qo q q qo q qok q q q q qo q qo qo q q q q q q qo q q q q q q q
+33	46	32	45	11	17	0	0	1	12	1	4	20	q qo qo q q q qok q q qo q qo q q qo q qo q qo q qok q q q qo q qo qok q qo qo q qo q qo q q q q qo q q q qo q qo q q q q q q qo q q qo q qok q q qok qo q qo qo qok q q
+33	46	32	45	11	34	0	0	1	8	1	2	19	qo q q q q q qo q q qo qok q qo q q q qo qo qo q q q qo q qo qo q qo q qo qo q qo q q q q q qo qo q q qo q q qo qo q qo q q q q qo q q q qok qo q qo q qo q q q qo q
+33	46	32	45	11	51	0	0	0	-1	0	0	0	
+33	46	32	45	28	0	0	0	1	8	1	4	18	q qo qo q q q q q q qo q q q q q q q qo q q q q qo q qo qo q q q qo qo qok q q qo q qo q qo q qok q q qo q qo qo q qo q qo q qo q q q q qo q q qo q qok q q q q qo
+33	46	32	45	28	17	0	0	1	11	1	4	20	q qo q q qo q qok q q qok qo q qo qo qok q q q qo qo q q q qok q q qo q qo q q qo q qo q qo q qok q q q qo q qo qok q qo qo q qo q qo q q q q qo q q q qo q qo q q q q q
+33	46	32	45	28	34	0	0	1	9	1	2	19	q q qo q q q qok qo q qo q qo q q q qo q qo q q q q q qo q q qo qok q qo q q q qo qo qo q q q qo q qo qo q qo q qo qo q qo q q q q q qo qo q q qo q q qo qo q qo q q
+33	46	32	45	28	51	0	0	0	-1	0	0	0	
+33	46	32	45	45	0	0	0	1	6	1	4	18	q qo q q q q qo q q qo q qok q q q q qo q qo qo q q q q q q qo q q q q q q q qo q q q q qo q qo qo q q q qo qo qok q q qo q qo q qo q qok q q qo q qo qo q qo q qo
+33	46	32	45	45	17	0	0	1	12	1	4	20	qo q q q q qo q q q qo q qo q q q q q q qo q q qo q qok q q qok qo q qo qo qok q q q qo qo q q q qok q q qo q qo q q qo q qo q qo q qok q q q qo q qo qok q qo qo q qo q
+33	46	32	45	45	34	0	0	1	5	1	2	19	q q q q qo qo q q qo q q qo qo q qo q q q q qo q q q qok qo q qo q qo q q q qo q qo q q q q q qo q q qo qok q qo q q q qo qo qo q q q qo q qo qo q qo q qo qo q qo q
+33	46	32	45	45	51	0	0	0	-1	0	0	0	
+33	46	32	45	62	0	0	0	1	6	1	4	18	qo q qo q qo q qok q q qo q qo qo q qo q qo q qo q q q q qo q q qo q qok q q q q qo q qo qo q q q q q q qo q q q q q q q qo q q q q qo q qo qo q q q qo qo qok q q
+33	46	32	45	62	17	0	0	1	12	1	4	20	q qo q qok q q q qo q qo qok q qo qo q qo q qo q q q q qo q q q qo q qo q q q q q q qo q q qo q qok q q qok qo q qo qo qok q q q qo qo q q q qok q q qo q qo q q qo q qo
+33	46	32	45	62	34	0	0	1	7	1	2	19	qo qo q q q qo q qo qo q qo q qo qo q qo q q q q q qo qo q q qo q q qo qo q qo q q q q qo q q q qok qo q qo q qo q q q qo q qo q q q q q qo q q qo qok q qo q q q qo
+33	46	32	45	62	51	0	0	0	-1	0	0	0	
+33	46	32	62	11	0	0	0	1	7	1	3	9	q q q q qok q q qok q q q q qo qo qo q q qo qo qo q q q q q qo q q qok q q qo qo q qo q q q q qo q q qo qo q q qo qo q qo q qo qo q qo qo qo q q q qo qo q q q q qo q
+33	46	32	62	11	17	0	0	1	8	1	3	16	qo q q q q q q q qo q q qok qo qo qo qo q q q q qo qo qo q qok qo q qo q qok q q qo qo q qo q q q q q q qo q qo q qo qo q qo qo q qo qo q qo qo qo qok qo q qo qo q q q q q
+33	46	32	62	11	34	0	0	1	7	1	2	9	q q q q q q q qo q q q q q qo q q qo q qo qo q q q q qo qo qo qok qo q q qo qo q qo qo q qo q qo q qo q q q qo qo q q q q q qo q qo q qo qok q q qo q qok q q qo q qo
+33	46	32	62	11	51	0	0	1	9	1	2	11	qo qo q q qo q q q qo qo q q qo qo q qo q q qo q q q qo q qok q qo qo q q q q q q q qo qo qo q q q q q q qo qok q qo qo q q q q q q qo q q qo qo q q qo q q qo qo qo
+33	46	32	62	28	0	0	0	1	8	1	3	9	qo qo q qo qo qo q q q qo qo q q q q qo q q q q q qok q q qok q q q q qo qo qo q q qo qo qo q q q q q qo q q qok q q qo qo q qo q q q q qo q q qo qo q q qo qo q qo q
+33	46	32	62	28	17	0	0	1	7	1	3	16	q qo qo q qo qo qo qok qo q qo qo q q q q q qo q q q q q q q qo q q qok qo qo qo qo q q q q qo qo qo q qok qo q qo q qok q q qo qo q qo q q q q q q qo q qo q qo qo q qo qo
+33	46	32	62	28	34	0	0	1	6	1	2	9	q qo q qo q qo qok q q qo q qok q q qo q qo q q q q q q q qo q q q q q qo q q qo q qo qo q q q q qo qo qo qok qo q q qo qo q qo qo q qo q qo q qo q q q qo qo q q q q
+33	46	32	62	28	51	0	0	1	9	1	2	11	q q q q qo q q qo qo q q qo q q qo qo qo qo qo q q qo q q q qo qo q q qo qo q qo q q qo q q q qo q qok q qo qo q q q q q q q qo qo qo q q q q q q qo qok q qo qo q q
+33	46	32	62	45	0	0	0	1	5	1	3	9	qo q q q q qo q q qo qo q q qo qo q qo q qo qo q qo qo qo q q q qo qo q q q q qo q q q q q qok q q qok q q q q qo qo qo q q qo qo qo q q q q q qo q q qok q q qo qo q
+33	46	32	62	45	17	0	0	1	10	1	3	16	q qo q q q q q q qo q qo q qo qo q qo qo q qo qo q qo qo qo qok qo q qo qo q q q q q qo q q q q q q q qo q q qok qo qo qo qo q q q q qo qo qo q qok qo q qo q qok q q qo qo
+33	46	32	62	45	34	0	0	1	6	1	2	9	qo qo q qo q qo q qo q q q qo qo q q q q q qo q qo q qo qok q q qo q qok q q qo q qo q q q q q q q qo q q q q q qo q q qo q qo qo q q q q qo qo qo qok qo q q qo qo q
+33	46	32	62	45	51	0	0	1	7	1	2	11	q qo qo qo q q q q q q qo qok q qo qo q q q q q q qo q q qo qo q q qo q q qo qo qo qo qo q q qo q q q qo qo q q qo qo q qo q q qo q q q qo q qok q qo qo q q q q q q
+33	46	32	62	62	0	0	0	1	8	1	3	9	qo qo qo q q q q q qo q q qok q q qo qo q qo q q q q qo q q qo qo q q qo qo q qo q qo qo q qo qo qo q q q qo qo q q q q qo q q q q q qok q q qok q q q q qo qo qo q q
+33	46	32	62	62	17	0	0	1	3	1	3	16	q q q qo qo qo q qok qo q qo q qok q q qo qo q qo q q q q q q qo q qo q qo qo q qo qo q qo qo q qo qo qo qok qo q qo qo q q q q q qo q q q q q q q qo q q qok qo qo qo qo q
+33	46	32	62	62	34	0	0	1	8	1	2	9	q qo qo q q q q qo qo qo qok qo q q qo qo q qo qo q qo q qo q qo q q q qo qo q q q q q qo q qo q qo qok q q qo q qok q q qo q qo q q q q q q q qo q q q q q qo q q qo
+33	46	32	62	62	51	0	0	1	5	1	2	11	q qo q q q qo q qok q qo qo q q q q q q q qo qo qo q q q q q q qo qok q qo qo q q q q q q qo q q qo qo q q qo q q qo qo qo qo qo q q qo q q q qo qo q q qo qo q qo q
+33	46	49	11	11	0	0	0	1	12	1	4	16	qo q qo q qo q qo qo qo qo q qok qo q qo q q q qo q qo q q qok q qo q qo q q qo qo q qo q q q q q qo q q q q q qo qo q qo qo q q qo q qo q q q q qo q q qo q q q q qo
+33	46	49	11	11	17	0	0	1	9	1	4	22	q qo q q q qo q q q qo q qo qo qo qo q qo qo q q q q qo q qo q q q q qo qo qo qo qo qo qo q q q qo q qok q q q q q q qo q qo q q q qok q q qo qo qo qo qo qok q q q q q
+33	46	49	11	11	34	0	0	0	-1	0	0	0	
+33	46	49	11	11	51	0	0	1	8	1	7	24	q qo q q q qo q q q q qo qo qo qo q q q qo q q q qo q q qok qo qo q qok qo qo qo q q q qo q qo q q qok q qo qok q q q qo qok qo qo q qo q qo qo qo qo q q q q qo q q qo qo q
+33	46	49	11	28	0	0	0	1	2	1	4	16	q qo q qo q q q q qo q q qo q q q q qo qo q qo q qo q qo qo qo qo q qok qo q qo q q q qo q qo q q qok q qo q qo q q qo qo q qo q q q q q qo q q q q q qo qo q qo qo q
+33	46	49	11	28	17	0	0	1	13	1	4	22	q q q qok q q qo qo qo qo qo qok q q q q q q qo q q q qo q q q qo q qo qo qo qo q qo qo q q q q qo q qo q q q q qo qo qo qo qo qo qo q q q qo q qok q q q q q q qo q qo
+33	46	49	11	28	34	0	0	0	-1	0	0	0	
+33	46	49	11	28	51	0	0	1	6	1	7	24	q qo q qo qo qo qo q q q q qo q q qo qo q q qo q q q qo q q q q qo qo qo qo q q q qo q q q qo q q qok qo qo q qok qo qo qo q q q qo q qo q q qok q qo qok q q q qo qok qo qo
+33	46	49	11	45	0	0	0	1	5	1	4	16	q q q q q qo q q q q q qo qo q qo qo q q qo q qo q q q q qo q q qo q q q q qo qo q qo q qo q qo qo qo qo q qok qo q qo q q q qo q qo q q qok q qo q qo q q qo qo q qo
+33	46	49	11	45	17	0	0	1	13	1	4	22	qo qo q q q qo q qok q q q q q q qo q qo q q q qok q q qo qo qo qo qo qok q q q q q q qo q q q qo q q q qo q qo qo qo qo q qo qo q q q q qo q qo q q q q qo qo qo qo qo
+33	46	49	11	45	34	0	0	0	-1	0	0	0	
+33	46	49	11	45	51	0	0	1	10	1	7	24	q qo q qo q q qok q qo qok q q q qo qok qo qo q qo q qo qo qo qo q q q q qo q q qo qo q q qo q q q qo q q q q qo qo qo qo q q q qo q q q qo q q qok qo qo q qok qo qo qo q q
+33	46	49	11	62	0	0	0	1	12	1	4	16	q qo q qo q q qok q qo q qo q q qo qo q qo q q q q q qo q q q q q qo qo q qo qo q q qo q qo q q q q qo q q qo q q q q qo qo q qo q qo q qo qo qo qo q qok qo q qo q q
+33	46	49	11	62	17	0	0	1	10	1	4	22	qo q q q q qo q qo q q q q qo qo qo qo qo qo qo q q q qo q qok q q q q q q qo q qo q q q qok q q qo qo qo qo qo qok q q q q q q qo q q q qo q q q qo q qo qo qo qo q qo
+33	46	49	11	62	34	0	0	0	-1	0	0	0	
+33	46	49	11	62	51	0	0	1	14	1	7	24	qo q q q qo q q qok qo qo q qok qo qo qo q q q qo q qo q q qok q qo qok q q q qo qok qo qo q qo q qo qo qo qo q q q q qo q q qo qo q q qo q q q qo q q q q qo qo qo qo q q q
+33	46	49	28	11	0	0	0	0	-1	0	0	0	
+33	46	49	28	11	17	0	0	1	7	1	5	14	q qo qo qo qo qo q q qo qo q q qo qo qo qo qo q qo q q q q q qok qo q qok qo qo q q q q qo qo q q q qo q q q q qo q q q q q q q q q q q q q q q qo qo q q q qok q q
+33	46	49	28	11	34	0	0	1	8	0	4	22	
+33	46	49	28	11	51	0	0	1	9	1	6	24	qo q q qo q q q qo qo q qo qok q q q qo q q q qo qo q qo qo q q q qok q qo q qo q q q q qo q q qo qok q qo qok q q q qo qo qo qo qo q q q q q q q q q q qo q qo q q q
+33	46	49	28	28	0	0	0	0	-1	0	0	0	
+33	46	49	28	28	17	0	0	1	8	1	5	14	q q q q q q q q q qo qo q q q qok q q q qo qo qo qo qo q q qo qo q q qo qo qo qo qo q qo q q q q q qok qo q qok qo qo q q q q qo qo q q q qo q q q q qo q q q q q q
+33	46	49	28	28	34	0	0	1	8	0	4	22	
+33	46	49	28	28	51	0	0	1	8	1	6	24	qo q q q q q q q q q q qo q qo q q q qo q q qo q q q qo qo q qo qok q q q qo q q q qo qo q qo qo q q q qok q qo q qo q q q q qo q q qo qok q qo qok q q q qo qo qo qo
+33	46	49	28	45	0	0	0	0	-1	0	0	0	
+33	46	49	28	45	17	0	0	1	8	1	5	14	qo qo q q q qo q q q q qo q q q q q q q q q q q q q q q qo qo q q q qok q q q qo qo qo qo qo q q qo qo q q qo qo qo qo qo q qo q q q q q qok qo q qok qo qo q q q q
+33	46	49	28	45	34	0	0	1	10	0	4	22	
+33	46	49	28	45	51	0	0	1	7	1	6	24	q q qo q q qo qok q qo qok q q q qo qo qo qo qo q q q q q q q q q q qo q qo q q q qo q q qo q q q qo qo q qo qok q q q qo q q q qo qo q qo qo q q q qok q qo q qo q q
+33	46	49	28	62	0	0	0	0	-1	0	0	0	
+33	46	49	28	62	17	0	0	1	10	1	5	14	q qo q q q q q qok qo q qok qo qo q q q q qo qo q q q qo q q q q qo q q q q q q q q q q q q q q q qo qo q q q qok q q q qo qo qo qo qo q q qo qo q q qo qo qo qo qo
+33	46	49	28	62	34	0	0	1	6	0	4	22	
+33	46	49	28	62	51	0	0	1	8	1	6	24	q q qo qo q qo qo q q q qok q qo q qo q q q q qo q q qo qok q qo qok q q q qo qo qo qo qo q q q q q q q q q q qo q qo q q q qo q q qo q q q qo qo q qo qok q q q qo q
+33	46	49	45	11	0	0	0	1	8	1	4	24	q q q qok q qo q qo q qo q qo qo qo qo q q q qo q q q q qok q q qo q q qo qo qo q qo q q qo q q q q q q qo q qok q q q q qo q qo qo q q qo q q qo q qo q q qo q q q
+33	46	49	45	11	17	0	0	1	8	1	3	20	qo qo qo q q q qok q q qo q q q qo q qo q qo q qo q q qo q qo qo q qo qok q q q q q q q q q q q q q q qo q qo qo qo q qo q q q qo q q q qok q q qo q qo qo qo qo q q
+33	46	49	45	11	34	0	0	1	11	1	7	21	q q q q qo q qo q q qo qo qok qo qo q q q q qo q q q qo q q q qo q q q qo q q q q q qo q qo qo q qo q qo q qo qo q qo q q qo q q qo q qo qok qo q qo q qo q qo qo q qo
+33	46	49	45	11	51	0	0	1	9	0	1	9	
+33	46	49	45	28	0	0	0	1	9	1	4	24	q qo qo q q qo q q qo q qo q q qo q q q q q q qok q qo q qo q qo q qo qo qo qo q q q qo q q q q qok q q qo q q qo qo qo q qo q q qo q q q q q q qo q qok q q q q qo
+33	46	49	45	28	17	0	0	1	9	1	3	20	q q qo q q q qok q q qo q qo qo qo qo q q qo qo qo q q q qok q q qo q q q qo q qo q qo q qo q q qo q qo qo q qo qok q q q q q q q q q q q q q q qo q qo qo qo q qo q
+33	46	49	45	28	34	0	0	1	12	1	7	21	qo q q qo q qo qok qo q qo q qo q qo qo q qo q q q q qo q qo q q qo qo qok qo qo q q q q qo q q q qo q q q qo q q q qo q q q q q qo q qo qo q qo q qo q qo qo q qo q q
+33	46	49	45	28	51	0	0	1	7	0	1	9	
+33	46	49	45	45	0	0	0	1	6	1	4	24	q q qo q q q q q q qo q qok q q q q qo q qo qo q q qo q q qo q qo q q qo q q q q q q qok q qo q qo q qo q qo qo qo qo q q q qo q q q q qok q q qo q q qo qo qo q qo
+33	46	49	45	45	17	0	0	1	8	1	3	20	q q q q q q q q q qo q qo qo qo q qo q q q qo q q q qok q q qo q qo qo qo qo q q qo qo qo q q q qok q q qo q q q qo q qo q qo q qo q q qo q qo qo q qo qok q q q q q
+33	46	49	45	45	34	0	0	1	7	1	7	21	q q qo q qo qo q qo q qo q qo qo q qo q q qo q q qo q qo qok qo q qo q qo q qo qo q qo q q q q qo q qo q q qo qo qok qo qo q q q q qo q q q qo q q q qo q q q qo q q q
+33	46	49	45	45	51	0	0	1	7	0	1	9	
+33	46	49	45	62	0	0	0	1	8	1	4	24	q qo q q q q qok q q qo q q qo qo qo q qo q q qo q q q q q q qo q qok q q q q qo q qo qo q q qo q q qo q qo q q qo q q q q q q qok q qo q qo q qo q qo qo qo qo q q
+33	46	49	45	62	17	0	0	1	9	1	3	20	qo q qo q q qo q qo qo q qo qok q q q q q q q q q q q q q q qo q qo qo qo q qo q q q qo q q q qok q q qo q qo qo qo qo q q qo qo qo q q q qok q q qo q q q qo q qo q
+33	46	49	45	62	34	0	0	1	8	1	7	21	q qo q q q qo q q q qo q q q qo q q q q q qo q qo qo q qo q qo q qo qo q qo q q qo q q qo q qo qok qo q qo q qo q qo qo q qo q q q q qo q qo q q qo qo qok qo qo q q q
+33	46	49	45	62	51	0	0	1	7	0	1	9	
+33	46	49	62	11	0	0	0	0	-1	0	0	0	
+33	46	49	62	11	17	0	0	1	11	1	6	23	qo q q q qo q q qo q q qok q q qo q q q q qo q q q q q q qo q qok qo qok qo q qo q q qo q qo q q qo q qo q q q q qo qo qo qo q q q qo qo q qo qok q qo qo qo qo q q q q
+33	46	49	62	11	34	0	0	1	10	1	5	34	q qo qo q qo qo q qo qok q qok q qo qo q q qo q q qo q q q qo q qo qo qo q qo qo qo qo q q qo q qo qo q qo qok q q qo q qo qo q q q q qo q q q q q q qok q qo q q qo q q qo
+33	46	49	62	11	51	0	0	1	9	1	4	22	qo qo q q qo q q q qo qo q q qo qo q qo q q q q q qok q qo q qo q q q qo qo qo q q qo qo qo qo q q qok qo qo q qo q q q qo qo q q qok qo q qo q qo qok qok q qok qo qo q q qo q
+33	46	49	62	28	0	0	0	0	-1	0	0	0	
+33	46	49	62	28	17	0	0	1	8	1	6	23	q q q qo qo q qo qok q qo qo qo qo q q q q qo q q q qo q q qo q q qok q q qo q q q q qo q q q q q q qo q qok qo qok qo q qo q q qo q qo q q qo q qo q q q q qo qo qo qo
+33	46	49	62	28	34	0	0	1	9	1	5	34	q qo q q q q q q qok q qo q q qo q q qo q qo qo q qo qo q qo qok q qok q qo qo q q qo q q qo q q q qo q qo qo qo q qo qo qo qo q q qo q qo qo q qo qok q q qo q qo qo q q q
+33	46	49	62	28	51	0	0	1	10	1	4	22	q qok qo q qo q qo qok qok q qok qo qo q q qo q qo qo q q qo q q q qo qo q q qo qo q qo q q q q q qok q qo q qo q q q qo qo qo q q qo qo qo qo q q qok qo qo q qo q q q qo qo q
+33	46	49	62	45	0	0	0	0	-1	0	0	0	
+33	46	49	62	45	17	0	0	1	9	1	6	23	q qo q qo q q qo q qo q q q q qo qo qo qo q q q qo qo q qo qok q qo qo qo qo q q q q qo q q q qo q q qo q q qok q q qo q q q q qo q q q q q q qo q qok qo qok qo q qo q
+33	46	49	62	45	34	0	0	1	11	1	5	34	q qo q qo qo q qo qok q q qo q qo qo q q q q qo q q q q q q qok q qo q q qo q q qo q qo qo q qo qo q qo qok q qok q qo qo q q qo q q qo q q q qo q qo qo qo q qo qo qo qo q
+33	46	49	62	45	51	0	0	1	10	1	4	22	qo qo qo qo q q qok qo qo q qo q q q qo qo q q qok qo q qo q qo qok qok q qok qo qo q q qo q qo qo q q qo q q q qo qo q q qo qo q qo q q q q q qok q qo q qo q q q qo qo qo q q
+33	46	49	62	62	0	0	0	0	-1	0	0	0	
+33	46	49	62	62	17	0	0	1	9	1	6	23	q qo q q q q q q qo q qok qo qok qo q qo q q qo q qo q q qo q qo q q q q qo qo qo qo q q q qo qo q qo qok q qo qo qo qo q q q q qo q q q qo q q qo q q qok q q qo q q q
+33	46	49	62	62	34	0	0	1	12	1	5	34	q q qo q q q qo q qo qo qo q qo qo qo qo q q qo q qo qo q qo qok q q qo q qo qo q q q q qo q q q q q q qok q qo q q qo q q qo q qo qo q qo qo q qo qok q qok q qo qo q q qo
+33	46	49	62	62	51	0	0	1	8	1	4	22	q q q q qok q qo q qo q q q qo qo qo q q qo qo qo qo q q qok qo qo q qo q q q qo qo q q qok qo q qo q qo qok qok q qok qo qo q q qo q qo qo q q qo q q q qo qo q q qo qo q qo q

@@ -1,0 +1,65 @@
+sample	mode	feature	plant	used	variants	repeated	repeated_slots	conflicts	errors	shuffles	mean	as_few
+zl	loop	word	0	4388	57	194	4093	35	49	0		
+zl	loop	side	0	4388	57	675	2691	20	20	0		
+zl	loop	line_start	0	4388	57	653	2501	18	18	0		
+zl	loop	last_unit	0	4312	55	544	1927	11	11	0		
+zl	loop	previous	0	4312	55	144	327	2	2	0		
+zl	loop	previous_next	0	3842	48	48	103	1	1	0		
+zl	loop	both_words	0	3842	48	7	14	0	0	0		
+zl	drop	word	0	5265	117	297	4797	45	59	0		
+zl	drop	side	0	5265	117	755	2933	8	8	0		
+zl	drop	line_start	0	5265	117	725	2714	6	6	0		
+zl	drop	last_unit	0	5171	115	598	2082	1	1	0		
+zl	drop	previous	0	5171	115	153	348	0	0	0		
+zl	drop	previous_next	0	4565	99	50	107	0	0	0		
+zl	drop	both_words	0	4565	99	8	16	0	0	0		
+zl	mixed	word	0	5265	117	289	4805	55	80	0		
+zl	mixed	side	0	5265	117	758	2950	22	22	0		
+zl	mixed	line_start	0	5265	117	729	2731	19	19	0		
+zl	mixed	last_unit	0	5171	115	602	2097	12	12	0		
+zl	mixed	previous	0	5171	115	155	352	2	2	0		
+zl	mixed	previous_next	0	4565	99	51	109	1	1	0		
+zl	mixed	both_words	0	4565	99	8	16	0	0	0		
+agreement	loop	last_unit	1	3398	2240	425	1444	0	0	999	242.6837	0
+agreement	loop	word	0	3599	42	174	3391	28	36	0		
+agreement	loop	side	0	3599	42	555	2150	14	14	0		
+agreement	loop	line_start	0	3599	42	537	1979	12	12	0		
+agreement	loop	last_unit	0	3398	37	425	1444	7	7	999	8.8909	124
+agreement	loop	previous	0	3398	37	114	262	1	1	999	0.8899	858
+agreement	loop	previous_next	0	2850	31	34	74	1	1	999	0.3213	999
+agreement	loop	both_words	0	2850	31	5	10	0	0	0		
+agreement	drop	word	0	4285	78	252	3931	33	41	0		
+agreement	drop	side	0	4285	78	619	2341	5	5	0		
+agreement	drop	line_start	0	4285	78	593	2144	3	3	0		
+agreement	drop	last_unit	0	4045	72	469	1564	1	1	999	2.3323	110
+agreement	drop	previous	0	4045	72	120	277	0	0	999	0.0	999
+agreement	drop	previous_next	0	3355	59	34	74	0	0	999	0.0	999
+agreement	drop	both_words	0	3355	59	6	12	0	0	0		
+agreement	mixed	word	0	4285	78	249	3942	43	57	0		
+agreement	mixed	side	0	4285	78	623	2356	16	16	0		
+agreement	mixed	line_start	0	4285	78	597	2158	13	13	0		
+agreement	mixed	last_unit	0	4045	72	472	1574	8	8	999	9.9059	123
+agreement	mixed	previous	0	4045	72	121	279	1	1	999	0.8849	847
+agreement	mixed	previous_next	0	3355	59	35	76	1	1	999	0.3213	999
+agreement	mixed	both_words	0	3355	59	6	12	0	0	0		
+it	loop	word	0	4397	59	197	4113	35	51	0		
+it	loop	side	0	4397	59	673	2687	22	22	0		
+it	loop	line_start	0	4397	59	647	2488	18	18	0		
+it	loop	last_unit	0	4364	58	537	1931	15	15	0		
+it	loop	previous	0	4364	58	148	334	2	2	0		
+it	loop	previous_next	0	4020	50	47	101	1	1	0		
+it	loop	both_words	0	4020	50	6	12	0	0	0		
+it	drop	word	0	5270	125	298	4804	47	63	0		
+it	drop	side	0	5270	125	750	2929	7	7	0		
+it	drop	line_start	0	5270	125	720	2709	5	5	0		
+it	drop	last_unit	0	5234	124	592	2099	3	3	0		
+it	drop	previous	0	5234	124	156	354	0	0	0		
+it	drop	previous_next	0	4824	110	48	103	0	0	0		
+it	drop	both_words	0	4824	110	7	14	0	0	0		
+it	mixed	word	0	5270	125	289	4810	56	85	0		
+it	mixed	side	0	5270	125	754	2950	24	24	0		
+it	mixed	line_start	0	5270	125	723	2726	19	19	0		
+it	mixed	last_unit	0	5234	124	596	2116	16	16	0		
+it	mixed	previous	0	5234	124	158	358	2	2	0		
+it	mixed	previous_next	0	4824	110	49	105	1	1	0		
+it	mixed	both_words	0	4824	110	7	14	0	0	0		

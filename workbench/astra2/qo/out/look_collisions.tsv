@@ -1,0 +1,58 @@
+mode	word	n	starts	slots
+free	dar	215	2 3	4 / 10 14
+free	qokar	122	3 3	1 6 11 10 / 1 14
+free	otar	92	2 3	17 11 10 / 15 14
+free	okar	91	2 3	6 11 10 / 5 14
+free	qokeody	23	2 3	1 16 1 8 16 / 1 6 2 5
+free	odar	13	2 3	9 11 10 / 8 14
+free	okeeody	11	2 3	6 2 1 8 16 / 5 5 2 5
+free	qokeeody	11	3 3	1 6 2 1 8 16 / 1 5 2 5
+free	qodar	9	3 3	1 9 11 10 / 1 4
+free	qoteody	9	2 3	1 14 1 8 16 / 1 17 2 5
+free	qoar	7	2 3	1 11 10 / 1 14
+free	qodal	6	3 3	1 9 11 14 / 1 11
+free	oteeody	6	2 3	17 2 1 8 16 / 15 5 2 5
+free	qokeedar	4	2 3	1 16 1 4 4 / 1 6 2 1 10 14
+free	daror	3	2 3	4 10 10 / 10 14 10 10
+free	qoteedar	3	2 3	1 14 1 4 4 / 1 17 2 1 10 14
+free	arar	3	2 3	14 11 10 / 3 14
+free	daral	2	2 3	4 11 14 / 10 14 11 14
+free	qokchody	2	2 3	1 16 12 8 16 / 1 6 13 5
+free	qotchody	2	2 3	1 14 12 8 16 / 1 17 13 5
+free	qokcheody	2	3 3	1 6 13 1 8 16 / 1 15 2 5
+free	okcheody	2	2 3	6 13 1 8 16 / 5 15 2 5
+free	qoeeody	2	2 3	1 2 1 8 16 / 1 5 2 5
+free	qokeee	1	2 3	1 16 1 4 5 / 1 5 2 1
+free	qokch	1	2 3	1 16 12 / 1 15
+free	darar	1	2 3	4 11 10 / 10 14 11 10
+free	darol	1	2 3	4 10 14 / 10 14 10 14
+free	darcheedal	1	2 3	4 13 1 4 11 / 10 14 13 1 4 11
+free	archeody	1	2 3	14 13 1 8 16 / 3 15 2 5
+free	darchedy	1	2 3	4 13 1 10 16 / 10 14 13 1 10 16
+free	ear	1	2 3	5 11 10 / 4 14
+free	qotchedar	1	2 3	1 14 12 4 4 / 1 17 13 1 10 14
+free	otcheody	1	2 3	17 13 1 8 16 / 15 15 2 5
+two	dar	215	2 3	4 / 10 14
+two	otar	92	2 3	17 11 10 / 15 14
+two	okar	91	2 3	6 11 10 / 5 14
+two	qokeody	23	2 3	1 16 1 8 16 / 1 6 2 5
+two	odar	13	2 3	9 11 10 / 8 14
+two	okeeody	11	2 3	6 2 1 8 16 / 5 5 2 5
+two	qoteody	9	2 3	1 14 1 8 16 / 1 17 2 5
+two	oteeody	6	2 3	17 2 1 8 16 / 15 5 2 5
+two	qokeedar	4	2 3	1 16 1 4 4 / 1 6 2 1 10 14
+two	daror	3	2 3	4 10 10 / 10 14 10 10
+two	qoteedar	3	2 3	1 14 1 4 4 / 1 17 2 1 10 14
+two	arar	3	2 3	14 11 10 / 3 14
+two	daral	2	2 3	4 11 14 / 10 14 11 14
+two	qokchody	2	2 3	1 16 12 8 16 / 1 6 13 5
+two	qotchody	2	2 3	1 14 12 8 16 / 1 17 13 5
+two	okcheody	2	2 3	6 13 1 8 16 / 5 15 2 5
+two	darar	1	2 3	4 11 10 / 10 14 11 10
+two	darol	1	2 3	4 10 14 / 10 14 10 14
+two	darcheedal	1	2 3	4 13 1 4 11 / 10 14 13 1 4 11
+two	archeody	1	2 3	14 13 1 8 16 / 3 15 2 5
+two	darchedy	1	2 3	4 13 1 10 16 / 10 14 13 1 10 16
+two	ear	1	2 3	5 11 10 / 4 14
+two	qotchedar	1	2 3	1 14 12 4 4 / 1 17 13 1 10 14
+two	otcheody	1	2 3	17 13 1 8 16 / 15 15 2 5

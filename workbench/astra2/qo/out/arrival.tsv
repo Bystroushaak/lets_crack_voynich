@@ -1,0 +1,16 @@
+sample	policy	events	words	branching	minorities	max_outputs	fixed_start_min	conflicting_lines	per_line_min
+zl	qo	923	210	0	0	1	1	0	1
+zl	k	923	210	58	245	2	4	13	3
+zl	k_ar	923	210	61	264	3	6	14	3
+zl	k_t	923	210	63	264	3	6	14	3
+zl	ar	923	210	15	25	2	3	1	2
+agreement	qo	729	176	0	0	1	1	0	1
+agreement	k	729	176	51	183	2	4	11	3
+agreement	k_ar	729	176	53	198	3	6	12	3
+agreement	k_t	729	176	54	200	3	5	12	3
+agreement	ar	729	176	12	19	2	3	1	2
+it	qo	932	211	0	0	1	1	0	1
+it	k	932	211	60	252	2	4	12	3
+it	k_ar	932	211	63	271	3	6	13	3
+it	k_t	932	211	65	271	3	6	13	3
+it	ar	932	211	16	25	2	3	1	2

@@ -1,0 +1,1635 @@
+book	test	limits	policy	match	routes	strings	triple1	triple2	triple3
+latin_aegidius_corboliensis_medicaminum	calibration	wide	0	0	0		0	2147	120096
+latin_aegidius_corboliensis_medicaminum	calibration	wide	3	0	0		0	2147	120096
+latin_aegidius_corboliensis_medicaminum	calibration	slice_raw	0	0	0		0	2147	87812
+latin_aegidius_corboliensis_medicaminum	calibration	slice_raw	3	0	0		0	2147	87812
+latin_aegidius_corboliensis_medicaminum	per_cut	wide	0	0	0		0	2296	150072
+latin_aegidius_corboliensis_medicaminum	per_cut	wide	1	0	0		0	2296	150072
+latin_aegidius_corboliensis_medicaminum	per_cut	wide	2	0	0		0	2296	150072
+latin_aegidius_corboliensis_medicaminum	per_cut	wide	3	0	0		0	2296	150072
+latin_aegidius_corboliensis_medicaminum	per_cut	signs	0	0	0		0	2296	141205
+latin_aegidius_corboliensis_medicaminum	per_cut	signs	1	0	0		0	2296	141205
+latin_aegidius_corboliensis_medicaminum	per_cut	signs	2	0	0		0	2296	141205
+latin_aegidius_corboliensis_medicaminum	per_cut	signs	3	0	0		0	2296	141205
+latin_aegidius_corboliensis_medicaminum	per_cut	two	0	0	0		0	2296	110197
+latin_aegidius_corboliensis_medicaminum	per_cut	two	1	0	0		0	2296	110197
+latin_aegidius_corboliensis_medicaminum	per_cut	two	2	0	0		0	2296	110197
+latin_aegidius_corboliensis_medicaminum	per_cut	two	3	0	0		0	2296	110197
+latin_aegidius_corboliensis_medicaminum	per_cut	two_raw	0	0	0		0	2296	119064
+latin_aegidius_corboliensis_medicaminum	per_cut	two_raw	1	0	0		0	2296	119064
+latin_aegidius_corboliensis_medicaminum	per_cut	two_raw	2	0	0		0	2296	119064
+latin_aegidius_corboliensis_medicaminum	per_cut	two_raw	3	0	0		0	2296	119064
+latin_aegidius_corboliensis_medicaminum	per_cut	slice_raw	0	0	0		0	2296	109599
+latin_aegidius_corboliensis_medicaminum	per_cut	slice_raw	1	0	0		0	2296	109599
+latin_aegidius_corboliensis_medicaminum	per_cut	slice_raw	2	0	0		0	2296	109599
+latin_aegidius_corboliensis_medicaminum	per_cut	slice_raw	3	0	0		0	2296	109599
+latin_aegidius_corboliensis_medicaminum	per_cut	slice	0	0	0		0	2296	100732
+latin_aegidius_corboliensis_medicaminum	per_cut	slice	1	0	0		0	2296	100732
+latin_aegidius_corboliensis_medicaminum	per_cut	slice	2	0	0		0	2296	100732
+latin_aegidius_corboliensis_medicaminum	per_cut	slice	3	0	0		0	2296	100732
+latin_aegidius_corboliensis_medicaminum	any	slice	0	0	0		0	2655	163728
+latin_aegidius_corboliensis_medicaminum	any	slice	1	0	0		0	2655	163728
+latin_aegidius_corboliensis_medicaminum	any	slice	2	0	0		0	2655	163728
+latin_aegidius_corboliensis_medicaminum	any	slice	3	0	0		0	2655	163728
+latin_aegidius_corboliensis_medicaminum	short_at_most_0	slice	3	0	0		0	641	38743
+latin_aegidius_corboliensis_medicaminum	short_at_most_1	slice	3	0	0		0	2317	114437
+latin_aegidius_corboliensis_medicaminum	short_at_most_2	slice	3	0	0		0	2655	157154
+latin_aegidius_corboliensis_medicaminum	only_short	slice	3	0	0		0	338	6574
+latin_aegidius_corboliensis_medicaminum	two_routes	slice	3	0	0		0	2655	0
+latin_aegidius_corboliensis_medicaminum	without_kee	wide	3	0	0		0	620	49280
+latin_alphita	calibration	wide	0	0	0		0	1764	209241
+latin_alphita	calibration	wide	3	0	0		0	1764	209241
+latin_alphita	calibration	slice_raw	0	0	0		0	1752	156658
+latin_alphita	calibration	slice_raw	3	0	0		0	1752	156658
+latin_alphita	per_cut	wide	0	0	0		0	1890	260980
+latin_alphita	per_cut	wide	1	0	0		0	1890	260980
+latin_alphita	per_cut	wide	2	0	0		0	1890	260980
+latin_alphita	per_cut	wide	3	0	0		0	1890	260980
+latin_alphita	per_cut	signs	0	0	0		0	1890	249443
+latin_alphita	per_cut	signs	1	0	0		0	1890	249443
+latin_alphita	per_cut	signs	2	0	0		0	1890	249443
+latin_alphita	per_cut	signs	3	0	0		0	1890	249443
+latin_alphita	per_cut	two	0	0	0		0	1877	202772
+latin_alphita	per_cut	two	1	0	0		0	1877	202772
+latin_alphita	per_cut	two	2	0	0		0	1877	202772
+latin_alphita	per_cut	two	3	0	0		0	1877	202772
+latin_alphita	per_cut	two_raw	0	0	0		0	1877	214309
+latin_alphita	per_cut	two_raw	1	0	0		0	1877	214309
+latin_alphita	per_cut	two_raw	2	0	0		0	1877	214309
+latin_alphita	per_cut	two_raw	3	0	0		0	1877	214309
+latin_alphita	per_cut	slice_raw	0	0	0		0	1877	195896
+latin_alphita	per_cut	slice_raw	1	0	0		0	1877	195896
+latin_alphita	per_cut	slice_raw	2	0	0		0	1877	195896
+latin_alphita	per_cut	slice_raw	3	0	0		0	1877	195896
+latin_alphita	per_cut	slice	0	0	0		0	1877	184359
+latin_alphita	per_cut	slice	1	0	0		0	1877	184359
+latin_alphita	per_cut	slice	2	0	0		0	1877	184359
+latin_alphita	per_cut	slice	3	0	0		0	1877	184359
+latin_alphita	any	slice	0	1	3	ic id st	0	1589	222301
+latin_alphita	any	slice	1	1	3	ic id st	0	1589	222301
+latin_alphita	any	slice	2	1	3	ic id st	0	1589	222301
+latin_alphita	any	slice	3	1	3	ic id st	0	1589	222301
+latin_alphita	short_at_most_0	slice	3	0	0		0	890	91312
+latin_alphita	short_at_most_1	slice	3	0	0		0	1896	215154
+latin_alphita	short_at_most_2	slice	3	0	0		0	2078	274740
+latin_alphita	only_short	slice	3	1	3	ic id st	0	127	6527
+latin_alphita	two_routes	slice	3	0	0		0	2078	0
+latin_alphita	without_kee	wide	3	0	0		0	878	107887
+latin_bacon_secretum_secretorum	calibration	wide	0	1	3	caf tulumd is	0	1234	256962
+latin_bacon_secretum_secretorum	calibration	wide	3	1	3	caf tu umde	0	1237	269240
+latin_bacon_secretum_secretorum	calibration	slice_raw	0	0	0		0	4889	574740
+latin_bacon_secretum_secretorum	calibration	slice_raw	3	0	0		0	4889	574740
+latin_bacon_secretum_secretorum	per_cut	wide	0	1	3	caf tulumd is	0	1313	323450
+latin_bacon_secretum_secretorum	per_cut	wide	1	1	3	caf tu umde	0	1316	337889
+latin_bacon_secretum_secretorum	per_cut	wide	2	1	3	caf tu umde	0	1316	337889
+latin_bacon_secretum_secretorum	per_cut	wide	3	1	3	caf tu umde	0	1316	337889
+latin_bacon_secretum_secretorum	per_cut	signs	0	1	3	caf tulumd is	0	1313	300461
+latin_bacon_secretum_secretorum	per_cut	signs	1	1	3	diu cue am	0	3692	612094
+latin_bacon_secretum_secretorum	per_cut	signs	2	0	0		0	5247	804979
+latin_bacon_secretum_secretorum	per_cut	signs	3	0	0		0	5247	804979
+latin_bacon_secretum_secretorum	per_cut	two	0	1	3	caf tulumd is	0	1306	262319
+latin_bacon_secretum_secretorum	per_cut	two	1	0	0		0	5240	702113
+latin_bacon_secretum_secretorum	per_cut	two	2	0	0		0	5240	702113
+latin_bacon_secretum_secretorum	per_cut	two	3	0	0		0	5240	702113
+latin_bacon_secretum_secretorum	per_cut	two_raw	0	1	3	caf tulumd is	0	1306	285308
+latin_bacon_secretum_secretorum	per_cut	two_raw	1	1	3	ss bdit larg	0	1533	330359
+latin_bacon_secretum_secretorum	per_cut	two_raw	2	0	0		0	5240	763317
+latin_bacon_secretum_secretorum	per_cut	two_raw	3	0	0		0	5240	763317
+latin_bacon_secretum_secretorum	per_cut	slice_raw	0	0	0		0	5239	724240
+latin_bacon_secretum_secretorum	per_cut	slice_raw	1	0	0		0	5239	724240
+latin_bacon_secretum_secretorum	per_cut	slice_raw	2	0	0		0	5239	724240
+latin_bacon_secretum_secretorum	per_cut	slice_raw	3	0	0		0	5239	724240
+latin_bacon_secretum_secretorum	per_cut	slice	0	0	0		0	5239	663036
+latin_bacon_secretum_secretorum	per_cut	slice	1	0	0		0	5239	663036
+latin_bacon_secretum_secretorum	per_cut	slice	2	0	0		0	5239	663036
+latin_bacon_secretum_secretorum	per_cut	slice	3	0	0		0	5239	663036
+latin_bacon_secretum_secretorum	any	slice	0	1	3	tribu tu et	0	3970	733350
+latin_bacon_secretum_secretorum	any	slice	1	0	0		0	5721	986369
+latin_bacon_secretum_secretorum	any	slice	2	0	0		0	5721	986369
+latin_bacon_secretum_secretorum	any	slice	3	0	0		0	5721	986369
+latin_bacon_secretum_secretorum	short_at_most_0	slice	3	0	0		0	2459	348913
+latin_bacon_secretum_secretorum	short_at_most_1	slice	3	0	0		0	5340	783288
+latin_bacon_secretum_secretorum	short_at_most_2	slice	3	0	0		0	5721	963087
+latin_bacon_secretum_secretorum	only_short	slice	3	0	0		0	381	23282
+latin_bacon_secretum_secretorum	two_routes	slice	3	0	0		0	5721	0
+latin_bacon_secretum_secretorum	without_kee	wide	3	0	0		0	2358	377695
+latin_baldo_novus_esopus	calibration	wide	0	0	0		0	408	6277
+latin_baldo_novus_esopus	calibration	wide	3	0	0		0	408	6277
+latin_baldo_novus_esopus	calibration	slice_raw	0	0	0		0	407	4776
+latin_baldo_novus_esopus	calibration	slice_raw	3	0	0		0	407	4776
+latin_baldo_novus_esopus	per_cut	wide	0	0	0		0	446	8004
+latin_baldo_novus_esopus	per_cut	wide	1	0	0		0	446	8004
+latin_baldo_novus_esopus	per_cut	wide	2	0	0		0	446	8004
+latin_baldo_novus_esopus	per_cut	wide	3	0	0		0	446	8004
+latin_baldo_novus_esopus	per_cut	signs	0	0	0		0	446	7567
+latin_baldo_novus_esopus	per_cut	signs	1	0	0		0	446	7567
+latin_baldo_novus_esopus	per_cut	signs	2	0	0		0	446	7567
+latin_baldo_novus_esopus	per_cut	signs	3	0	0		0	446	7567
+latin_baldo_novus_esopus	per_cut	two	0	0	0		0	445	5725
+latin_baldo_novus_esopus	per_cut	two	1	0	0		0	445	5725
+latin_baldo_novus_esopus	per_cut	two	2	0	0		0	445	5725
+latin_baldo_novus_esopus	per_cut	two	3	0	0		0	445	5725
+latin_baldo_novus_esopus	per_cut	two_raw	0	0	0		0	445	6162
+latin_baldo_novus_esopus	per_cut	two_raw	1	0	0		0	445	6162
+latin_baldo_novus_esopus	per_cut	two_raw	2	0	0		0	445	6162
+latin_baldo_novus_esopus	per_cut	two_raw	3	0	0		0	445	6162
+latin_baldo_novus_esopus	per_cut	slice_raw	0	0	0		0	445	6001
+latin_baldo_novus_esopus	per_cut	slice_raw	1	0	0		0	445	6001
+latin_baldo_novus_esopus	per_cut	slice_raw	2	0	0		0	445	6001
+latin_baldo_novus_esopus	per_cut	slice_raw	3	0	0		0	445	6001
+latin_baldo_novus_esopus	per_cut	slice	0	0	0		0	445	5564
+latin_baldo_novus_esopus	per_cut	slice	1	0	0		0	445	5564
+latin_baldo_novus_esopus	per_cut	slice	2	0	0		0	445	5564
+latin_baldo_novus_esopus	per_cut	slice	3	0	0		0	445	5564
+latin_baldo_novus_esopus	any	slice	0	0	0		0	516	11534
+latin_baldo_novus_esopus	any	slice	1	0	0		0	516	11534
+latin_baldo_novus_esopus	any	slice	2	0	0		0	516	11534
+latin_baldo_novus_esopus	any	slice	3	0	0		0	516	11534
+latin_baldo_novus_esopus	short_at_most_0	slice	3	0	0		0	88	1118
+latin_baldo_novus_esopus	short_at_most_1	slice	3	0	0		0	445	6373
+latin_baldo_novus_esopus	short_at_most_2	slice	3	0	0		0	516	10739
+latin_baldo_novus_esopus	only_short	slice	3	0	0		0	71	795
+latin_baldo_novus_esopus	two_routes	slice	3	0	0		0	516	0
+latin_baldo_novus_esopus	without_kee	wide	3	0	0		0	88	1501
+latin_bernard_gordon_de_crisi	calibration	wide	0	1	3	bus afi ul	0	1297	216438
+latin_bernard_gordon_de_crisi	calibration	wide	3	0	0		0	4596	1116450
+latin_bernard_gordon_de_crisi	calibration	slice_raw	0	1	3	sti ni tum	0	3409	670667
+latin_bernard_gordon_de_crisi	calibration	slice_raw	3	0	0		0	4592	941639
+latin_bernard_gordon_de_crisi	per_cut	wide	0	1	3	bus afi ul	0	1387	272587
+latin_bernard_gordon_de_crisi	per_cut	wide	1	0	0		0	4932	1409575
+latin_bernard_gordon_de_crisi	per_cut	wide	2	0	0		0	4932	1409575
+latin_bernard_gordon_de_crisi	per_cut	wide	3	0	0		0	4932	1409575
+latin_bernard_gordon_de_crisi	per_cut	signs	0	1	3	bus afi ul	0	1387	261166
+latin_bernard_gordon_de_crisi	per_cut	signs	1	0	0		0	4932	1296817
+latin_bernard_gordon_de_crisi	per_cut	signs	2	0	0		0	4932	1296817
+latin_bernard_gordon_de_crisi	per_cut	signs	3	0	0		0	4932	1296817
+latin_bernard_gordon_de_crisi	per_cut	two	0	1	3	bus afi ul	0	1387	223188
+latin_bernard_gordon_de_crisi	per_cut	two	1	0	0		0	4929	1136829
+latin_bernard_gordon_de_crisi	per_cut	two	2	0	0		0	4929	1136829
+latin_bernard_gordon_de_crisi	per_cut	two	3	0	0		0	4929	1136829
+latin_bernard_gordon_de_crisi	per_cut	two_raw	0	1	3	bus afi ul	0	1387	234609
+latin_bernard_gordon_de_crisi	per_cut	two_raw	1	0	0		0	4929	1249587
+latin_bernard_gordon_de_crisi	per_cut	two_raw	2	0	0		0	4929	1249587
+latin_bernard_gordon_de_crisi	per_cut	two_raw	3	0	0		0	4929	1249587
+latin_bernard_gordon_de_crisi	per_cut	slice_raw	0	1	3	sti ni ntu	0	3652	839902
+latin_bernard_gordon_de_crisi	per_cut	slice_raw	1	0	0		0	4928	1184520
+latin_bernard_gordon_de_crisi	per_cut	slice_raw	2	0	0		0	4928	1184520
+latin_bernard_gordon_de_crisi	per_cut	slice_raw	3	0	0		0	4928	1184520
+latin_bernard_gordon_de_crisi	per_cut	slice	0	0	0		0	4928	1071762
+latin_bernard_gordon_de_crisi	per_cut	slice	1	0	0		0	4928	1071762
+latin_bernard_gordon_de_crisi	per_cut	slice	2	0	0		0	4928	1071762
+latin_bernard_gordon_de_crisi	per_cut	slice	3	0	0		0	4928	1071762
+latin_bernard_gordon_de_crisi	any	slice	0	1	3	bu ca it	0	1480	317444
+latin_bernard_gordon_de_crisi	any	slice	1	0	0		0	5395	1577362
+latin_bernard_gordon_de_crisi	any	slice	2	0	0		0	5395	1577362
+latin_bernard_gordon_de_crisi	any	slice	3	0	0		0	5395	1577362
+latin_bernard_gordon_de_crisi	short_at_most_0	slice	3	0	0		0	2267	610634
+latin_bernard_gordon_de_crisi	short_at_most_1	slice	3	0	0		0	5025	1290480
+latin_bernard_gordon_de_crisi	short_at_most_2	slice	3	0	0		0	5395	1546342
+latin_bernard_gordon_de_crisi	only_short	slice	3	0	0		0	370	31020
+latin_bernard_gordon_de_crisi	two_routes	slice	3	0	0		0	5395	0
+latin_bernard_gordon_de_crisi	without_kee	wide	3	0	0		0	2171	654063
+latin_carpini_historia_mongalorum	calibration	wide	0	0	0		0	1298	133822
+latin_carpini_historia_mongalorum	calibration	wide	3	0	0		0	1298	133822
+latin_carpini_historia_mongalorum	calibration	slice_raw	0	0	0		0	1297	116778
+latin_carpini_historia_mongalorum	calibration	slice_raw	3	0	0		0	1297	116778
+latin_carpini_historia_mongalorum	per_cut	wide	0	0	0		0	1420	169502
+latin_carpini_historia_mongalorum	per_cut	wide	1	0	0		0	1420	169502
+latin_carpini_historia_mongalorum	per_cut	wide	2	0	0		0	1420	169502
+latin_carpini_historia_mongalorum	per_cut	wide	3	0	0		0	1420	169502
+latin_carpini_historia_mongalorum	per_cut	signs	0	0	0		0	1420	158103
+latin_carpini_historia_mongalorum	per_cut	signs	1	0	0		0	1420	158103
+latin_carpini_historia_mongalorum	per_cut	signs	2	0	0		0	1420	158103
+latin_carpini_historia_mongalorum	per_cut	signs	3	0	0		0	1420	158103
+latin_carpini_historia_mongalorum	per_cut	two	0	0	0		0	1419	142031
+latin_carpini_historia_mongalorum	per_cut	two	1	0	0		0	1419	142031
+latin_carpini_historia_mongalorum	per_cut	two	2	0	0		0	1419	142031
+latin_carpini_historia_mongalorum	per_cut	two	3	0	0		0	1419	142031
+latin_carpini_historia_mongalorum	per_cut	two_raw	0	0	0		0	1419	153430
+latin_carpini_historia_mongalorum	per_cut	two_raw	1	0	0		0	1419	153430
+latin_carpini_historia_mongalorum	per_cut	two_raw	2	0	0		0	1419	153430
+latin_carpini_historia_mongalorum	per_cut	two_raw	3	0	0		0	1419	153430
+latin_carpini_historia_mongalorum	per_cut	slice_raw	0	0	0		0	1419	147456
+latin_carpini_historia_mongalorum	per_cut	slice_raw	1	0	0		0	1419	147456
+latin_carpini_historia_mongalorum	per_cut	slice_raw	2	0	0		0	1419	147456
+latin_carpini_historia_mongalorum	per_cut	slice_raw	3	0	0		0	1419	147456
+latin_carpini_historia_mongalorum	per_cut	slice	0	0	0		0	1419	136057
+latin_carpini_historia_mongalorum	per_cut	slice	1	0	0		0	1419	136057
+latin_carpini_historia_mongalorum	per_cut	slice	2	0	0		0	1419	136057
+latin_carpini_historia_mongalorum	per_cut	slice	3	0	0		0	1419	136057
+latin_carpini_historia_mongalorum	any	slice	0	0	0		0	1604	208113
+latin_carpini_historia_mongalorum	any	slice	1	0	0		0	1604	208113
+latin_carpini_historia_mongalorum	any	slice	2	0	0		0	1604	208113
+latin_carpini_historia_mongalorum	any	slice	3	0	0		0	1604	208113
+latin_carpini_historia_mongalorum	short_at_most_0	slice	3	0	0		0	430	67462
+latin_carpini_historia_mongalorum	short_at_most_1	slice	3	0	0		0	1432	159644
+latin_carpini_historia_mongalorum	short_at_most_2	slice	3	0	0		0	1604	202166
+latin_carpini_historia_mongalorum	only_short	slice	3	0	0		0	172	5947
+latin_carpini_historia_mongalorum	two_routes	slice	3	0	0		0	1604	0
+latin_carpini_historia_mongalorum	without_kee	wide	3	0	0		0	417	68865
+latin_de_bury_philobiblon	calibration	wide	0	0	0		0	1510	52201
+latin_de_bury_philobiblon	calibration	wide	3	0	0		0	1510	52201
+latin_de_bury_philobiblon	calibration	slice_raw	0	0	0		0	1509	40550
+latin_de_bury_philobiblon	calibration	slice_raw	3	0	0		0	1509	40550
+latin_de_bury_philobiblon	per_cut	wide	0	0	0		0	1612	65452
+latin_de_bury_philobiblon	per_cut	wide	1	0	0		0	1612	65452
+latin_de_bury_philobiblon	per_cut	wide	2	0	0		0	1612	65452
+latin_de_bury_philobiblon	per_cut	wide	3	0	0		0	1612	65452
+latin_de_bury_philobiblon	per_cut	signs	0	0	0		0	1612	60932
+latin_de_bury_philobiblon	per_cut	signs	1	0	0		0	1612	60932
+latin_de_bury_philobiblon	per_cut	signs	2	0	0		0	1612	60932
+latin_de_bury_philobiblon	per_cut	signs	3	0	0		0	1612	60932
+latin_de_bury_philobiblon	per_cut	two	0	0	0		0	1611	49428
+latin_de_bury_philobiblon	per_cut	two	1	0	0		0	1611	49428
+latin_de_bury_philobiblon	per_cut	two	2	0	0		0	1611	49428
+latin_de_bury_philobiblon	per_cut	two	3	0	0		0	1611	49428
+latin_de_bury_philobiblon	per_cut	two_raw	0	0	0		0	1611	53884
+latin_de_bury_philobiblon	per_cut	two_raw	1	0	0		0	1611	53884
+latin_de_bury_philobiblon	per_cut	two_raw	2	0	0		0	1611	53884
+latin_de_bury_philobiblon	per_cut	two_raw	3	0	0		0	1611	53884
+latin_de_bury_philobiblon	per_cut	slice_raw	0	0	0		0	1611	50659
+latin_de_bury_philobiblon	per_cut	slice_raw	1	0	0		0	1611	50659
+latin_de_bury_philobiblon	per_cut	slice_raw	2	0	0		0	1611	50659
+latin_de_bury_philobiblon	per_cut	slice_raw	3	0	0		0	1611	50659
+latin_de_bury_philobiblon	per_cut	slice	0	0	0		0	1611	46203
+latin_de_bury_philobiblon	per_cut	slice	1	0	0		0	1611	46203
+latin_de_bury_philobiblon	per_cut	slice	2	0	0		0	1611	46203
+latin_de_bury_philobiblon	per_cut	slice	3	0	0		0	1611	46203
+latin_de_bury_philobiblon	any	slice	0	0	0		0	1817	76087
+latin_de_bury_philobiblon	any	slice	1	0	0		0	1817	76087
+latin_de_bury_philobiblon	any	slice	2	0	0		0	1817	76087
+latin_de_bury_philobiblon	any	slice	3	0	0		0	1817	76087
+latin_de_bury_philobiblon	short_at_most_0	slice	3	0	0		0	533	17436
+latin_de_bury_philobiblon	short_at_most_1	slice	3	0	0		0	1622	52352
+latin_de_bury_philobiblon	short_at_most_2	slice	3	0	0		0	1817	72861
+latin_de_bury_philobiblon	only_short	slice	3	0	0		0	195	3226
+latin_de_bury_philobiblon	two_routes	slice	3	0	0		0	1817	0
+latin_de_bury_philobiblon	without_kee	wide	3	0	0		0	522	21610
+latin_de_mirabilibus_mundi	calibration	wide	0	1	3	er mcu fer	0	256	47006
+latin_de_mirabilibus_mundi	calibration	wide	3	0	0		1	785	120135
+latin_de_mirabilibus_mundi	calibration	slice_raw	0	0	0		1	779	98201
+latin_de_mirabilibus_mundi	calibration	slice_raw	3	0	0		1	779	98201
+latin_de_mirabilibus_mundi	per_cut	wide	0	1	3	er mcu fer	0	274	58960
+latin_de_mirabilibus_mundi	per_cut	wide	1	0	0		1	842	153329
+latin_de_mirabilibus_mundi	per_cut	wide	2	0	0		1	842	153329
+latin_de_mirabilibus_mundi	per_cut	wide	3	0	0		1	842	153329
+latin_de_mirabilibus_mundi	per_cut	signs	0	1	3	er mcu fer	0	274	54407
+latin_de_mirabilibus_mundi	per_cut	signs	1	0	0		1	842	140048
+latin_de_mirabilibus_mundi	per_cut	signs	2	0	0		1	842	140048
+latin_de_mirabilibus_mundi	per_cut	signs	3	0	0		1	842	140048
+latin_de_mirabilibus_mundi	per_cut	two	0	0	0		1	841	118546
+latin_de_mirabilibus_mundi	per_cut	two	1	0	0		1	841	118546
+latin_de_mirabilibus_mundi	per_cut	two	2	0	0		1	841	118546
+latin_de_mirabilibus_mundi	per_cut	two	3	0	0		1	841	118546
+latin_de_mirabilibus_mundi	per_cut	two_raw	0	0	0		1	841	131827
+latin_de_mirabilibus_mundi	per_cut	two_raw	1	0	0		1	841	131827
+latin_de_mirabilibus_mundi	per_cut	two_raw	2	0	0		1	841	131827
+latin_de_mirabilibus_mundi	per_cut	two_raw	3	0	0		1	841	131827
+latin_de_mirabilibus_mundi	per_cut	slice_raw	0	0	0		1	835	124949
+latin_de_mirabilibus_mundi	per_cut	slice_raw	1	0	0		1	835	124949
+latin_de_mirabilibus_mundi	per_cut	slice_raw	2	0	0		1	835	124949
+latin_de_mirabilibus_mundi	per_cut	slice_raw	3	0	0		1	835	124949
+latin_de_mirabilibus_mundi	per_cut	slice	0	0	0		1	835	111668
+latin_de_mirabilibus_mundi	per_cut	slice	1	0	0		1	835	111668
+latin_de_mirabilibus_mundi	per_cut	slice	2	0	0		1	835	111668
+latin_de_mirabilibus_mundi	per_cut	slice	3	0	0		1	835	111668
+latin_de_mirabilibus_mundi	any	slice	0	0	0		1	934	168208
+latin_de_mirabilibus_mundi	any	slice	1	0	0		1	934	168208
+latin_de_mirabilibus_mundi	any	slice	2	0	0		1	934	168208
+latin_de_mirabilibus_mundi	any	slice	3	0	0		1	934	168208
+latin_de_mirabilibus_mundi	short_at_most_0	slice	3	0	0		0	278	53354
+latin_de_mirabilibus_mundi	short_at_most_1	slice	3	0	0		1	850	129424
+latin_de_mirabilibus_mundi	short_at_most_2	slice	3	0	0		1	934	163623
+latin_de_mirabilibus_mundi	only_short	slice	3	0	0		1	84	4585
+latin_de_mirabilibus_mundi	two_routes	slice	3	0	0		1	934	0
+latin_de_mirabilibus_mundi	without_kee	wide	3	0	0		0	269	62807
+latin_gesta_romanorum	calibration	wide	0	0	0		0	960	115872
+latin_gesta_romanorum	calibration	wide	3	0	0		0	960	115872
+latin_gesta_romanorum	calibration	slice_raw	0	0	0		0	959	99678
+latin_gesta_romanorum	calibration	slice_raw	3	0	0		0	959	99648
+latin_gesta_romanorum	per_cut	wide	0	0	0		0	1031	146669
+latin_gesta_romanorum	per_cut	wide	1	0	0		0	1031	146669
+latin_gesta_romanorum	per_cut	wide	2	0	0		0	1031	146669
+latin_gesta_romanorum	per_cut	wide	3	0	0		0	1031	146669
+latin_gesta_romanorum	per_cut	signs	0	0	0		0	1031	128579
+latin_gesta_romanorum	per_cut	signs	1	0	0		0	1031	128579
+latin_gesta_romanorum	per_cut	signs	2	0	0		0	1031	128579
+latin_gesta_romanorum	per_cut	signs	3	0	0		0	1031	128579
+latin_gesta_romanorum	per_cut	two	0	0	0		0	1030	114665
+latin_gesta_romanorum	per_cut	two	1	0	0		0	1030	114665
+latin_gesta_romanorum	per_cut	two	2	0	0		0	1030	114665
+latin_gesta_romanorum	per_cut	two	3	0	0		0	1030	114665
+latin_gesta_romanorum	per_cut	two_raw	0	0	0		0	1030	132755
+latin_gesta_romanorum	per_cut	two_raw	1	0	0		0	1030	132755
+latin_gesta_romanorum	per_cut	two_raw	2	0	0		0	1030	132755
+latin_gesta_romanorum	per_cut	two_raw	3	0	0		0	1030	132755
+latin_gesta_romanorum	per_cut	slice_raw	0	0	0		0	1030	126288
+latin_gesta_romanorum	per_cut	slice_raw	1	0	0		0	1030	126250
+latin_gesta_romanorum	per_cut	slice_raw	2	0	0		0	1030	126250
+latin_gesta_romanorum	per_cut	slice_raw	3	0	0		0	1030	126250
+latin_gesta_romanorum	per_cut	slice	0	0	0		0	1030	108198
+latin_gesta_romanorum	per_cut	slice	1	0	0		0	1030	108160
+latin_gesta_romanorum	per_cut	slice	2	0	0		0	1030	108160
+latin_gesta_romanorum	per_cut	slice	3	0	0		0	1030	108160
+latin_gesta_romanorum	any	slice	0	0	0		0	1171	165722
+latin_gesta_romanorum	any	slice	1	0	0		0	1171	165673
+latin_gesta_romanorum	any	slice	2	0	0		0	1171	165673
+latin_gesta_romanorum	any	slice	3	0	0		0	1171	165673
+latin_gesta_romanorum	short_at_most_0	slice	3	0	0		0	284	49295
+latin_gesta_romanorum	short_at_most_1	slice	3	0	0		0	1033	124726
+latin_gesta_romanorum	short_at_most_2	slice	3	0	0		0	1171	160625
+latin_gesta_romanorum	only_short	slice	3	0	0		0	138	5048
+latin_gesta_romanorum	two_routes	slice	3	0	0		0	1171	0
+latin_gesta_romanorum	without_kee	wide	3	0	0		0	281	57083
+latin_herbarium_egerton747	calibration	wide	0	0	0		1	13521	1118852
+latin_herbarium_egerton747	calibration	wide	3	0	0		1	13520	1118852
+latin_herbarium_egerton747	calibration	slice_raw	0	0	0		1	13503	971956
+latin_herbarium_egerton747	calibration	slice_raw	3	0	0		1	13503	971956
+latin_herbarium_egerton747	per_cut	wide	0	0	0		1	14508	1408393
+latin_herbarium_egerton747	per_cut	wide	1	0	0		1	14507	1408393
+latin_herbarium_egerton747	per_cut	wide	2	0	0		1	14507	1408393
+latin_herbarium_egerton747	per_cut	wide	3	0	0		1	14507	1408393
+latin_herbarium_egerton747	per_cut	signs	0	0	0		1	14508	1302101
+latin_herbarium_egerton747	per_cut	signs	1	0	0		1	14507	1302101
+latin_herbarium_egerton747	per_cut	signs	2	0	0		1	14507	1302101
+latin_herbarium_egerton747	per_cut	signs	3	0	0		1	14507	1302101
+latin_herbarium_egerton747	per_cut	two	0	0	0		1	14502	1167288
+latin_herbarium_egerton747	per_cut	two	1	0	0		1	14502	1167288
+latin_herbarium_egerton747	per_cut	two	2	0	0		1	14502	1167288
+latin_herbarium_egerton747	per_cut	two	3	0	0		1	14502	1167288
+latin_herbarium_egerton747	per_cut	two_raw	0	0	0		1	14502	1273580
+latin_herbarium_egerton747	per_cut	two_raw	1	0	0		1	14502	1273580
+latin_herbarium_egerton747	per_cut	two_raw	2	0	0		1	14502	1273580
+latin_herbarium_egerton747	per_cut	two_raw	3	0	0		1	14502	1273580
+latin_herbarium_egerton747	per_cut	slice_raw	0	0	0		1	14488	1222818
+latin_herbarium_egerton747	per_cut	slice_raw	1	0	0		1	14488	1222818
+latin_herbarium_egerton747	per_cut	slice_raw	2	0	0		1	14488	1222818
+latin_herbarium_egerton747	per_cut	slice_raw	3	0	0		1	14488	1222818
+latin_herbarium_egerton747	per_cut	slice	0	0	0		1	14488	1116526
+latin_herbarium_egerton747	per_cut	slice	1	0	0		1	14488	1116526
+latin_herbarium_egerton747	per_cut	slice	2	0	0		1	14488	1116526
+latin_herbarium_egerton747	per_cut	slice	3	0	0		1	14488	1116526
+latin_herbarium_egerton747	any	slice	0	0	0		1	15625	1676986
+latin_herbarium_egerton747	any	slice	1	0	0		1	15625	1676986
+latin_herbarium_egerton747	any	slice	2	0	0		1	15625	1676986
+latin_herbarium_egerton747	any	slice	3	0	0		1	15625	1676986
+latin_herbarium_egerton747	short_at_most_0	slice	3	0	0		0	7103	570525
+latin_herbarium_egerton747	short_at_most_1	slice	3	0	0		1	14704	1312632
+latin_herbarium_egerton747	short_at_most_2	slice	3	0	0		1	15625	1634161
+latin_herbarium_egerton747	only_short	slice	3	0	0		1	921	42825
+latin_herbarium_egerton747	two_routes	slice	3	0	0		1	15625	0
+latin_herbarium_egerton747	without_kee	wide	3	0	0		0	6897	597588
+latin_kalila_et_dimna	calibration	wide	0	0	0		2	2371	200108
+latin_kalila_et_dimna	calibration	wide	3	0	0		2	2371	200108
+latin_kalila_et_dimna	calibration	slice_raw	0	0	0		2	2365	167888
+latin_kalila_et_dimna	calibration	slice_raw	3	0	0		2	2365	167888
+latin_kalila_et_dimna	per_cut	wide	0	0	0		2	2534	254243
+latin_kalila_et_dimna	per_cut	wide	1	0	0		2	2534	254243
+latin_kalila_et_dimna	per_cut	wide	2	0	0		2	2534	254243
+latin_kalila_et_dimna	per_cut	wide	3	0	0		2	2534	254243
+latin_kalila_et_dimna	per_cut	signs	0	0	0		2	2534	236459
+latin_kalila_et_dimna	per_cut	signs	1	0	0		2	2534	236459
+latin_kalila_et_dimna	per_cut	signs	2	0	0		2	2534	236459
+latin_kalila_et_dimna	per_cut	signs	3	0	0		2	2534	236459
+latin_kalila_et_dimna	per_cut	two	0	0	0		2	2528	208290
+latin_kalila_et_dimna	per_cut	two	1	0	0		2	2528	208290
+latin_kalila_et_dimna	per_cut	two	2	0	0		2	2528	208290
+latin_kalila_et_dimna	per_cut	two	3	0	0		2	2528	208290
+latin_kalila_et_dimna	per_cut	two_raw	0	0	0		2	2528	226074
+latin_kalila_et_dimna	per_cut	two_raw	1	0	0		2	2528	226074
+latin_kalila_et_dimna	per_cut	two_raw	2	0	0		2	2528	226074
+latin_kalila_et_dimna	per_cut	two_raw	3	0	0		2	2528	226074
+latin_kalila_et_dimna	per_cut	slice_raw	0	0	0		2	2528	213466
+latin_kalila_et_dimna	per_cut	slice_raw	1	0	0		2	2528	213466
+latin_kalila_et_dimna	per_cut	slice_raw	2	0	0		2	2528	213466
+latin_kalila_et_dimna	per_cut	slice_raw	3	0	0		2	2528	213466
+latin_kalila_et_dimna	per_cut	slice	0	0	0		2	2528	195682
+latin_kalila_et_dimna	per_cut	slice	1	0	0		2	2528	195682
+latin_kalila_et_dimna	per_cut	slice	2	0	0		2	2528	195682
+latin_kalila_et_dimna	per_cut	slice	3	0	0		2	2528	195682
+latin_kalila_et_dimna	any	slice	0	0	0		2	2827	302056
+latin_kalila_et_dimna	any	slice	1	0	0		2	2827	302056
+latin_kalila_et_dimna	any	slice	2	0	0		2	2827	302056
+latin_kalila_et_dimna	any	slice	3	0	0		2	2827	302056
+latin_kalila_et_dimna	short_at_most_0	slice	3	0	0		2	866	87547
+latin_kalila_et_dimna	short_at_most_1	slice	3	0	0		2	2538	224832
+latin_kalila_et_dimna	short_at_most_2	slice	3	0	0		2	2827	292406
+latin_kalila_et_dimna	only_short	slice	3	0	0		0	289	9650
+latin_kalila_et_dimna	two_routes	slice	3	0	0		2	2827	0
+latin_kalila_et_dimna	without_kee	wide	3	0	0		2	860	95982
+latin_kempis_imitatio_christi	calibration	wide	0	1	3	ten at one	0	146	13830
+latin_kempis_imitatio_christi	calibration	wide	3	1	3	em uferom ame	0	1731	123329
+latin_kempis_imitatio_christi	calibration	slice_raw	0	0	0		0	3758	172200
+latin_kempis_imitatio_christi	calibration	slice_raw	3	0	0		0	3758	172200
+latin_kempis_imitatio_christi	per_cut	wide	0	1	3	ten at one	0	166	18239
+latin_kempis_imitatio_christi	per_cut	wide	1	1	3	em uferom ame	0	1882	156262
+latin_kempis_imitatio_christi	per_cut	wide	2	1	3	em uferom ame	0	1882	156262
+latin_kempis_imitatio_christi	per_cut	wide	3	1	3	em uferom ame	0	1882	156262
+latin_kempis_imitatio_christi	per_cut	signs	0	1	3	ten at one	0	166	16472
+latin_kempis_imitatio_christi	per_cut	signs	1	0	0		0	4063	267530
+latin_kempis_imitatio_christi	per_cut	signs	2	0	0		0	4063	267530
+latin_kempis_imitatio_christi	per_cut	signs	3	0	0		0	4063	267530
+latin_kempis_imitatio_christi	per_cut	two	0	1	3	em ufe omn	0	1882	119018
+latin_kempis_imitatio_christi	per_cut	two	1	0	0		0	4063	211945
+latin_kempis_imitatio_christi	per_cut	two	2	0	0		0	4063	211945
+latin_kempis_imitatio_christi	per_cut	two	3	0	0		0	4063	211945
+latin_kempis_imitatio_christi	per_cut	two_raw	0	1	3	em ufe omn	0	1882	129268
+latin_kempis_imitatio_christi	per_cut	two_raw	1	0	0		0	4063	231183
+latin_kempis_imitatio_christi	per_cut	two_raw	2	0	0		0	4063	231183
+latin_kempis_imitatio_christi	per_cut	two_raw	3	0	0		0	4063	231183
+latin_kempis_imitatio_christi	per_cut	slice_raw	0	0	0		0	4063	220201
+latin_kempis_imitatio_christi	per_cut	slice_raw	1	0	0		0	4063	220201
+latin_kempis_imitatio_christi	per_cut	slice_raw	2	0	0		0	4063	220201
+latin_kempis_imitatio_christi	per_cut	slice_raw	3	0	0		0	4063	220201
+latin_kempis_imitatio_christi	per_cut	slice	0	0	0		0	4063	200963
+latin_kempis_imitatio_christi	per_cut	slice	1	0	0		0	4063	200963
+latin_kempis_imitatio_christi	per_cut	slice	2	0	0		0	4063	200963
+latin_kempis_imitatio_christi	per_cut	slice	3	0	0		0	4063	200963
+latin_kempis_imitatio_christi	any	slice	0	1	3	em ufe om	0	2048	175701
+latin_kempis_imitatio_christi	any	slice	1	0	0		0	4476	319370
+latin_kempis_imitatio_christi	any	slice	2	0	0		0	4476	319370
+latin_kempis_imitatio_christi	any	slice	3	0	0		0	4476	319370
+latin_kempis_imitatio_christi	short_at_most_0	slice	3	0	0		0	1668	81237
+latin_kempis_imitatio_christi	short_at_most_1	slice	3	0	0		0	4085	227809
+latin_kempis_imitatio_christi	short_at_most_2	slice	3	0	0		0	4476	307411
+latin_kempis_imitatio_christi	only_short	slice	3	0	0		0	391	11959
+latin_kempis_imitatio_christi	two_routes	slice	3	0	0		0	4476	0
+latin_kempis_imitatio_christi	without_kee	wide	3	0	0		0	1646	102366
+latin_legenda_aurea	calibration	wide	0	1	3	frae ica cu	0	1208	124771
+latin_legenda_aurea	calibration	wide	3	0	0		0	1484	153373
+latin_legenda_aurea	calibration	slice_raw	0	0	0		0	1484	128255
+latin_legenda_aurea	calibration	slice_raw	3	0	0		0	1484	128255
+latin_legenda_aurea	per_cut	wide	0	1	3	frae ica cu	0	1291	157897
+latin_legenda_aurea	per_cut	wide	1	0	0		0	1601	194215
+latin_legenda_aurea	per_cut	wide	2	0	0		0	1601	194215
+latin_legenda_aurea	per_cut	wide	3	0	0		0	1601	194215
+latin_legenda_aurea	per_cut	signs	0	0	0		0	1601	178413
+latin_legenda_aurea	per_cut	signs	1	0	0		0	1601	178413
+latin_legenda_aurea	per_cut	signs	2	0	0		0	1601	178413
+latin_legenda_aurea	per_cut	signs	3	0	0		0	1601	178413
+latin_legenda_aurea	per_cut	two	0	0	0		0	1601	153042
+latin_legenda_aurea	per_cut	two	1	0	0		0	1601	153042
+latin_legenda_aurea	per_cut	two	2	0	0		0	1601	153042
+latin_legenda_aurea	per_cut	two	3	0	0		0	1601	153042
+latin_legenda_aurea	per_cut	two_raw	0	0	0		0	1601	168844
+latin_legenda_aurea	per_cut	two_raw	1	0	0		0	1601	168844
+latin_legenda_aurea	per_cut	two_raw	2	0	0		0	1601	168844
+latin_legenda_aurea	per_cut	two_raw	3	0	0		0	1601	168844
+latin_legenda_aurea	per_cut	slice_raw	0	0	0		0	1601	162023
+latin_legenda_aurea	per_cut	slice_raw	1	0	0		0	1601	162023
+latin_legenda_aurea	per_cut	slice_raw	2	0	0		0	1601	162023
+latin_legenda_aurea	per_cut	slice_raw	3	0	0		0	1601	162023
+latin_legenda_aurea	per_cut	slice	0	0	0		0	1601	146222
+latin_legenda_aurea	per_cut	slice	1	0	0		0	1601	146222
+latin_legenda_aurea	per_cut	slice	2	0	0		0	1601	146222
+latin_legenda_aurea	per_cut	slice	3	0	0		0	1601	146222
+latin_legenda_aurea	any	slice	0	0	0		0	1807	225528
+latin_legenda_aurea	any	slice	1	0	0		0	1807	225528
+latin_legenda_aurea	any	slice	2	0	0		0	1807	225528
+latin_legenda_aurea	any	slice	3	0	0		0	1807	225528
+latin_legenda_aurea	short_at_most_0	slice	3	0	0		0	476	66274
+latin_legenda_aurea	short_at_most_1	slice	3	0	0		0	1607	168519
+latin_legenda_aurea	short_at_most_2	slice	3	0	0		0	1807	218425
+latin_legenda_aurea	only_short	slice	3	0	0		0	200	7103
+latin_legenda_aurea	two_routes	slice	3	0	0		0	1807	0
+latin_legenda_aurea	without_kee	wide	3	0	0		0	470	75142
+latin_libellus_de_ingenio_bonae_nativitatis	calibration	wide	0	1	3	intel ectu ce	0	43	7700
+latin_libellus_de_ingenio_bonae_nativitatis	calibration	wide	3	0	0		0	1291	251314
+latin_libellus_de_ingenio_bonae_nativitatis	calibration	slice_raw	0	0	0		0	1285	212994
+latin_libellus_de_ingenio_bonae_nativitatis	calibration	slice_raw	3	0	0		0	1285	212994
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	wide	0	1	3	intel ectu ce	0	44	9783
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	wide	1	1	3	intel ectu ce	0	44	9783
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	wide	2	0	0		0	1389	319362
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	wide	3	0	0		0	1389	319362
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	signs	0	1	3	intel ectu ce	0	44	7378
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	signs	1	1	3	intel ectu ce	0	44	7378
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	signs	2	0	0		0	1389	303005
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	signs	3	0	0		0	1389	303005
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two	0	0	0		0	1386	270786
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two	1	0	0		0	1386	270786
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two	2	0	0		0	1386	270786
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two	3	0	0		0	1386	270786
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two_raw	0	0	0		0	1386	287143
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two_raw	1	0	0		0	1386	287143
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two_raw	2	0	0		0	1386	287143
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	two_raw	3	0	0		0	1386	287143
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice_raw	0	0	0		0	1383	271201
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice_raw	1	0	0		0	1383	271201
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice_raw	2	0	0		0	1383	271201
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice_raw	3	0	0		0	1383	271201
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice	0	0	0		0	1383	254873
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice	1	0	0		0	1383	254873
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice	2	0	0		0	1383	254873
+latin_libellus_de_ingenio_bonae_nativitatis	per_cut	slice	3	0	0		0	1383	254873
+latin_libellus_de_ingenio_bonae_nativitatis	any	slice	0	0	0		0	1533	380129
+latin_libellus_de_ingenio_bonae_nativitatis	any	slice	1	0	0		0	1533	380129
+latin_libellus_de_ingenio_bonae_nativitatis	any	slice	2	0	0		0	1533	380129
+latin_libellus_de_ingenio_bonae_nativitatis	any	slice	3	0	0		0	1533	380129
+latin_libellus_de_ingenio_bonae_nativitatis	short_at_most_0	slice	3	0	0		0	560	132643
+latin_libellus_de_ingenio_bonae_nativitatis	short_at_most_1	slice	3	0	0		0	1396	301024
+latin_libellus_de_ingenio_bonae_nativitatis	short_at_most_2	slice	3	0	0		0	1533	371074
+latin_libellus_de_ingenio_bonae_nativitatis	only_short	slice	3	0	0		0	137	9055
+latin_libellus_de_ingenio_bonae_nativitatis	two_routes	slice	3	0	0		0	1533	0
+latin_libellus_de_ingenio_bonae_nativitatis	without_kee	wide	3	0	0		0	550	137313
+latin_macer_floridus	calibration	wide	0	0	0		0	1174	37301
+latin_macer_floridus	calibration	wide	3	0	0		0	1174	37301
+latin_macer_floridus	calibration	slice_raw	0	0	0		0	1171	32639
+latin_macer_floridus	calibration	slice_raw	3	0	0		0	1171	32639
+latin_macer_floridus	per_cut	wide	0	0	0		0	1265	47020
+latin_macer_floridus	per_cut	wide	1	0	0		0	1265	47020
+latin_macer_floridus	per_cut	wide	2	0	0		0	1265	47020
+latin_macer_floridus	per_cut	wide	3	0	0		0	1265	47020
+latin_macer_floridus	per_cut	signs	0	0	0		0	1265	44218
+latin_macer_floridus	per_cut	signs	1	0	0		0	1265	44218
+latin_macer_floridus	per_cut	signs	2	0	0		0	1265	44218
+latin_macer_floridus	per_cut	signs	3	0	0		0	1265	44218
+latin_macer_floridus	per_cut	two	0	0	0		0	1261	39459
+latin_macer_floridus	per_cut	two	1	0	0		0	1261	39459
+latin_macer_floridus	per_cut	two	2	0	0		0	1261	39459
+latin_macer_floridus	per_cut	two	3	0	0		0	1261	39459
+latin_macer_floridus	per_cut	two_raw	0	0	0		0	1261	42261
+latin_macer_floridus	per_cut	two_raw	1	0	0		0	1261	42261
+latin_macer_floridus	per_cut	two_raw	2	0	0		0	1261	42261
+latin_macer_floridus	per_cut	two_raw	3	0	0		0	1261	42261
+latin_macer_floridus	per_cut	slice_raw	0	0	0		0	1261	41023
+latin_macer_floridus	per_cut	slice_raw	1	0	0		0	1261	41023
+latin_macer_floridus	per_cut	slice_raw	2	0	0		0	1261	41023
+latin_macer_floridus	per_cut	slice_raw	3	0	0		0	1261	41023
+latin_macer_floridus	per_cut	slice	0	0	0		0	1261	38221
+latin_macer_floridus	per_cut	slice	1	0	0		0	1261	38221
+latin_macer_floridus	per_cut	slice	2	0	0		0	1261	38221
+latin_macer_floridus	per_cut	slice	3	0	0		0	1261	38221
+latin_macer_floridus	any	slice	0	0	0		0	1451	63821
+latin_macer_floridus	any	slice	1	0	0		0	1451	63821
+latin_macer_floridus	any	slice	2	0	0		0	1451	63821
+latin_macer_floridus	any	slice	3	0	0		0	1451	63821
+latin_macer_floridus	short_at_most_0	slice	3	0	0		0	374	13429
+latin_macer_floridus	short_at_most_1	slice	3	0	0		0	1277	42995
+latin_macer_floridus	short_at_most_2	slice	3	0	0		0	1451	60937
+latin_macer_floridus	only_short	slice	3	0	0		0	174	2884
+latin_macer_floridus	two_routes	slice	3	0	0		0	1451	0
+latin_macer_floridus	without_kee	wide	3	0	0		0	358	13436
+latin_michael_scot_liber_introductorius	calibration	wide	0	1	3	cui am ort	0	5784	560924
+latin_michael_scot_liber_introductorius	calibration	wide	3	1	3	rte cu dam	0	5787	561434
+latin_michael_scot_liber_introductorius	calibration	slice_raw	0	1	3	liu cue am	0	6779	547028
+latin_michael_scot_liber_introductorius	calibration	slice_raw	3	0	0		1	8701	972993
+latin_michael_scot_liber_introductorius	per_cut	wide	0	1	3	est erb cu	0	5466	650006
+latin_michael_scot_liber_introductorius	per_cut	wide	1	1	3	cui am ort	0	6218	716349
+latin_michael_scot_liber_introductorius	per_cut	wide	2	1	3	cui am ort	0	6218	716349
+latin_michael_scot_liber_introductorius	per_cut	wide	3	1	3	rte cu dam	0	6221	716956
+latin_michael_scot_liber_introductorius	per_cut	signs	0	1	3	est erb cu	0	5466	609977
+latin_michael_scot_liber_introductorius	per_cut	signs	1	1	3	maliu cu dam	0	7280	815449
+latin_michael_scot_liber_introductorius	per_cut	signs	2	1	3	maliu cu dam	0	7280	815449
+latin_michael_scot_liber_introductorius	per_cut	signs	3	1	3	maliu cu dam	0	7280	815449
+latin_michael_scot_liber_introductorius	per_cut	two	0	1	3	est erb cu	0	5466	513936
+latin_michael_scot_liber_introductorius	per_cut	two	1	0	0		1	9348	1150447
+latin_michael_scot_liber_introductorius	per_cut	two	2	0	0		1	9348	1150447
+latin_michael_scot_liber_introductorius	per_cut	two	3	0	0		1	9348	1150447
+latin_michael_scot_liber_introductorius	per_cut	two_raw	0	1	3	est erb cu	0	5466	553965
+latin_michael_scot_liber_introductorius	per_cut	two_raw	1	1	3	liu cue am	1	7370	758545
+latin_michael_scot_liber_introductorius	per_cut	two_raw	2	1	3	liu cue am	1	7370	758545
+latin_michael_scot_liber_introductorius	per_cut	two_raw	3	0	0		1	9348	1291431
+latin_michael_scot_liber_introductorius	per_cut	slice_raw	0	1	3	liu cue am	0	7280	698240
+latin_michael_scot_liber_introductorius	per_cut	slice_raw	1	1	3	liu cue am	1	7370	716087
+latin_michael_scot_liber_introductorius	per_cut	slice_raw	2	1	3	liu cue am	1	7370	716087
+latin_michael_scot_liber_introductorius	per_cut	slice_raw	3	0	0		1	9348	1238125
+latin_michael_scot_liber_introductorius	per_cut	slice	0	1	3	aliu cue am	0	7280	644880
+latin_michael_scot_liber_introductorius	per_cut	slice	1	0	0		1	9348	1097141
+latin_michael_scot_liber_introductorius	per_cut	slice	2	0	0		1	9348	1097141
+latin_michael_scot_liber_introductorius	per_cut	slice	3	0	0		1	9348	1097141
+latin_michael_scot_liber_introductorius	any	slice	0	1	3	es herb cu	0	5994	726593
+latin_michael_scot_liber_introductorius	any	slice	1	1	3	tu no et	0	7629	926755
+latin_michael_scot_liber_introductorius	any	slice	2	1	3	tu no et	0	7629	926755
+latin_michael_scot_liber_introductorius	any	slice	3	1	3	tu no et	0	7629	926755
+latin_michael_scot_liber_introductorius	short_at_most_0	slice	3	0	0		1	3888	593639
+latin_michael_scot_liber_introductorius	short_at_most_1	slice	3	0	0		1	9422	1306991
+latin_michael_scot_liber_introductorius	short_at_most_2	slice	3	0	0		1	10275	1602780
+latin_michael_scot_liber_introductorius	only_short	slice	3	1	3	tu no et	0	627	24656
+latin_michael_scot_liber_introductorius	two_routes	slice	3	0	0		1	10275	0
+latin_michael_scot_liber_introductorius	without_kee	wide	3	0	0		1	3814	640777
+latin_oresme_de_monetis	calibration	wide	0	0	0		0	716	60253
+latin_oresme_de_monetis	calibration	wide	3	0	0		0	716	60253
+latin_oresme_de_monetis	calibration	slice_raw	0	0	0		0	716	53047
+latin_oresme_de_monetis	calibration	slice_raw	3	0	0		0	716	53047
+latin_oresme_de_monetis	per_cut	wide	0	0	0		0	773	75064
+latin_oresme_de_monetis	per_cut	wide	1	0	0		0	773	75064
+latin_oresme_de_monetis	per_cut	wide	2	0	0		0	773	75064
+latin_oresme_de_monetis	per_cut	wide	3	0	0		0	773	75064
+latin_oresme_de_monetis	per_cut	signs	0	0	0		0	773	69085
+latin_oresme_de_monetis	per_cut	signs	1	0	0		0	773	69085
+latin_oresme_de_monetis	per_cut	signs	2	0	0		0	773	69085
+latin_oresme_de_monetis	per_cut	signs	3	0	0		0	773	69085
+latin_oresme_de_monetis	per_cut	two	0	0	0		0	773	62253
+latin_oresme_de_monetis	per_cut	two	1	0	0		0	773	62253
+latin_oresme_de_monetis	per_cut	two	2	0	0		0	773	62253
+latin_oresme_de_monetis	per_cut	two	3	0	0		0	773	62253
+latin_oresme_de_monetis	per_cut	two_raw	0	0	0		0	773	68224
+latin_oresme_de_monetis	per_cut	two_raw	1	0	0		0	773	68224
+latin_oresme_de_monetis	per_cut	two_raw	2	0	0		0	773	68224
+latin_oresme_de_monetis	per_cut	two_raw	3	0	0		0	773	68224
+latin_oresme_de_monetis	per_cut	slice_raw	0	0	0		0	773	66213
+latin_oresme_de_monetis	per_cut	slice_raw	1	0	0		0	773	66213
+latin_oresme_de_monetis	per_cut	slice_raw	2	0	0		0	773	66213
+latin_oresme_de_monetis	per_cut	slice_raw	3	0	0		0	773	66213
+latin_oresme_de_monetis	per_cut	slice	0	0	0		0	773	60246
+latin_oresme_de_monetis	per_cut	slice	1	0	0		0	773	60246
+latin_oresme_de_monetis	per_cut	slice	2	0	0		0	773	60246
+latin_oresme_de_monetis	per_cut	slice	3	0	0		0	773	60246
+latin_oresme_de_monetis	any	slice	0	0	0		0	873	94839
+latin_oresme_de_monetis	any	slice	1	0	0		0	873	94839
+latin_oresme_de_monetis	any	slice	2	0	0		0	873	94839
+latin_oresme_de_monetis	any	slice	3	0	0		0	873	94839
+latin_oresme_de_monetis	short_at_most_0	slice	3	0	0		0	245	24163
+latin_oresme_de_monetis	short_at_most_1	slice	3	0	0		0	776	68018
+latin_oresme_de_monetis	short_at_most_2	slice	3	0	0		0	873	91362
+latin_oresme_de_monetis	only_short	slice	3	0	0		0	97	3477
+latin_oresme_de_monetis	two_routes	slice	3	0	0		0	873	0
+latin_oresme_de_monetis	without_kee	wide	3	0	0		0	242	25775
+latin_petrarch_contra_medicum	calibration	wide	0	0	0		0	1693	95563
+latin_petrarch_contra_medicum	calibration	wide	3	0	0		0	1693	95563
+latin_petrarch_contra_medicum	calibration	slice_raw	0	0	0		0	1688	78693
+latin_petrarch_contra_medicum	calibration	slice_raw	3	0	0		0	1688	78693
+latin_petrarch_contra_medicum	per_cut	wide	0	0	0		0	1816	120529
+latin_petrarch_contra_medicum	per_cut	wide	1	0	0		0	1816	120529
+latin_petrarch_contra_medicum	per_cut	wide	2	0	0		0	1816	120529
+latin_petrarch_contra_medicum	per_cut	wide	3	0	0		0	1816	120529
+latin_petrarch_contra_medicum	per_cut	signs	0	0	0		0	1816	114421
+latin_petrarch_contra_medicum	per_cut	signs	1	0	0		0	1816	114421
+latin_petrarch_contra_medicum	per_cut	signs	2	0	0		0	1816	114421
+latin_petrarch_contra_medicum	per_cut	signs	3	0	0		0	1816	114421
+latin_petrarch_contra_medicum	per_cut	two	0	0	0		0	1813	98795
+latin_petrarch_contra_medicum	per_cut	two	1	0	0		0	1813	98795
+latin_petrarch_contra_medicum	per_cut	two	2	0	0		0	1813	98795
+latin_petrarch_contra_medicum	per_cut	two	3	0	0		0	1813	98795
+latin_petrarch_contra_medicum	per_cut	two_raw	0	0	0		0	1813	104903
+latin_petrarch_contra_medicum	per_cut	two_raw	1	0	0		0	1813	104903
+latin_petrarch_contra_medicum	per_cut	two_raw	2	0	0		0	1813	104903
+latin_petrarch_contra_medicum	per_cut	two_raw	3	0	0		0	1813	104903
+latin_petrarch_contra_medicum	per_cut	slice_raw	0	0	0		0	1811	99507
+latin_petrarch_contra_medicum	per_cut	slice_raw	1	0	0		0	1811	99507
+latin_petrarch_contra_medicum	per_cut	slice_raw	2	0	0		0	1811	99507
+latin_petrarch_contra_medicum	per_cut	slice_raw	3	0	0		0	1811	99507
+latin_petrarch_contra_medicum	per_cut	slice	0	0	0		0	1811	93399
+latin_petrarch_contra_medicum	per_cut	slice	1	0	0		0	1811	93399
+latin_petrarch_contra_medicum	per_cut	slice	2	0	0		0	1811	93399
+latin_petrarch_contra_medicum	per_cut	slice	3	0	0		0	1811	93399
+latin_petrarch_contra_medicum	any	slice	0	0	0		0	2056	145765
+latin_petrarch_contra_medicum	any	slice	1	0	0		0	2056	145765
+latin_petrarch_contra_medicum	any	slice	2	0	0		0	2056	145765
+latin_petrarch_contra_medicum	any	slice	3	0	0		0	2056	145765
+latin_petrarch_contra_medicum	short_at_most_0	slice	3	0	0		0	596	40570
+latin_petrarch_contra_medicum	short_at_most_1	slice	3	0	0		0	1831	107790
+latin_petrarch_contra_medicum	short_at_most_2	slice	3	0	0		0	2056	141042
+latin_petrarch_contra_medicum	only_short	slice	3	0	0		0	225	4723
+latin_petrarch_contra_medicum	two_routes	slice	3	0	0		0	2056	0
+latin_petrarch_contra_medicum	without_kee	wide	3	0	0		0	576	43834
+latin_platearius_practica	calibration	wide	0	0	0		1	4810	689544
+latin_platearius_practica	calibration	wide	3	0	0		1	4810	689544
+latin_platearius_practica	calibration	slice_raw	0	0	0		1	4809	587114
+latin_platearius_practica	calibration	slice_raw	3	0	0		1	4809	587114
+latin_platearius_practica	per_cut	wide	0	0	0		1	5137	870818
+latin_platearius_practica	per_cut	wide	1	0	0		1	5137	870818
+latin_platearius_practica	per_cut	wide	2	0	0		1	5137	870818
+latin_platearius_practica	per_cut	wide	3	0	0		1	5137	870818
+latin_platearius_practica	per_cut	signs	0	0	0		1	5137	796869
+latin_platearius_practica	per_cut	signs	1	0	0		1	5137	796869
+latin_platearius_practica	per_cut	signs	2	0	0		1	5137	796869
+latin_platearius_practica	per_cut	signs	3	0	0		1	5137	796869
+latin_platearius_practica	per_cut	two	0	0	0		1	5137	701315
+latin_platearius_practica	per_cut	two	1	0	0		1	5137	701275
+latin_platearius_practica	per_cut	two	2	0	0		1	5137	701275
+latin_platearius_practica	per_cut	two	3	0	0		1	5137	701275
+latin_platearius_practica	per_cut	two_raw	0	0	0		1	5137	775264
+latin_platearius_practica	per_cut	two_raw	1	0	0		1	5137	775224
+latin_platearius_practica	per_cut	two_raw	2	0	0		1	5137	775224
+latin_platearius_practica	per_cut	two_raw	3	0	0		1	5137	775224
+latin_platearius_practica	per_cut	slice_raw	0	0	0		1	5136	740551
+latin_platearius_practica	per_cut	slice_raw	1	0	0		1	5136	740551
+latin_platearius_practica	per_cut	slice_raw	2	0	0		1	5136	740551
+latin_platearius_practica	per_cut	slice_raw	3	0	0		1	5136	740551
+latin_platearius_practica	per_cut	slice	0	0	0		1	5136	666610
+latin_platearius_practica	per_cut	slice	1	0	0		1	5136	666610
+latin_platearius_practica	per_cut	slice	2	0	0		1	5136	666610
+latin_platearius_practica	per_cut	slice	3	0	0		1	5136	666610
+latin_platearius_practica	any	slice	0	0	0		1	5611	991413
+latin_platearius_practica	any	slice	1	0	0		1	5611	991413
+latin_platearius_practica	any	slice	2	0	0		1	5611	991413
+latin_platearius_practica	any	slice	3	0	0		1	5611	991413
+latin_platearius_practica	short_at_most_0	slice	3	0	0		0	2193	351727
+latin_platearius_practica	short_at_most_1	slice	3	0	0		1	5208	789005
+latin_platearius_practica	short_at_most_2	slice	3	0	0		1	5611	968455
+latin_platearius_practica	only_short	slice	3	0	0		1	403	22958
+latin_platearius_practica	two_routes	slice	3	0	0		1	5611	0
+latin_platearius_practica	without_kee	wide	3	0	0		0	2121	380787
+latin_poggio_facetiae	calibration	wide	0	0	0		0	967	54421
+latin_poggio_facetiae	calibration	wide	3	0	0		0	967	54421
+latin_poggio_facetiae	calibration	slice_raw	0	0	0		0	966	46922
+latin_poggio_facetiae	calibration	slice_raw	3	0	0		0	966	46922
+latin_poggio_facetiae	per_cut	wide	0	0	0		0	1050	67893
+latin_poggio_facetiae	per_cut	wide	1	0	0		0	1050	67893
+latin_poggio_facetiae	per_cut	wide	2	0	0		0	1050	67893
+latin_poggio_facetiae	per_cut	wide	3	0	0		0	1050	67893
+latin_poggio_facetiae	per_cut	signs	0	0	0		0	1050	61301
+latin_poggio_facetiae	per_cut	signs	1	0	0		0	1050	61301
+latin_poggio_facetiae	per_cut	signs	2	0	0		0	1050	61301
+latin_poggio_facetiae	per_cut	signs	3	0	0		0	1050	61301
+latin_poggio_facetiae	per_cut	two	0	0	0		0	1049	54942
+latin_poggio_facetiae	per_cut	two	1	0	0		0	1049	54942
+latin_poggio_facetiae	per_cut	two	2	0	0		0	1049	54942
+latin_poggio_facetiae	per_cut	two	3	0	0		0	1049	54942
+latin_poggio_facetiae	per_cut	two_raw	0	0	0		0	1049	61534
+latin_poggio_facetiae	per_cut	two_raw	1	0	0		0	1049	61534
+latin_poggio_facetiae	per_cut	two_raw	2	0	0		0	1049	61534
+latin_poggio_facetiae	per_cut	two_raw	3	0	0		0	1049	61534
+latin_poggio_facetiae	per_cut	slice_raw	0	0	0		0	1049	58752
+latin_poggio_facetiae	per_cut	slice_raw	1	0	0		0	1049	58752
+latin_poggio_facetiae	per_cut	slice_raw	2	0	0		0	1049	58752
+latin_poggio_facetiae	per_cut	slice_raw	3	0	0		0	1049	58752
+latin_poggio_facetiae	per_cut	slice	0	0	0		0	1049	52160
+latin_poggio_facetiae	per_cut	slice	1	0	0		0	1049	52160
+latin_poggio_facetiae	per_cut	slice	2	0	0		0	1049	52160
+latin_poggio_facetiae	per_cut	slice	3	0	0		0	1049	52160
+latin_poggio_facetiae	any	slice	0	0	0		0	1219	84348
+latin_poggio_facetiae	any	slice	1	0	0		0	1219	84348
+latin_poggio_facetiae	any	slice	2	0	0		0	1219	84348
+latin_poggio_facetiae	any	slice	3	0	0		0	1219	84348
+latin_poggio_facetiae	short_at_most_0	slice	3	0	0		0	256	20479
+latin_poggio_facetiae	short_at_most_1	slice	3	0	0		0	1058	59254
+latin_poggio_facetiae	short_at_most_2	slice	3	0	0		0	1219	80989
+latin_poggio_facetiae	only_short	slice	3	0	0		0	161	3359
+latin_poggio_facetiae	two_routes	slice	3	0	0		0	1219	0
+latin_poggio_facetiae	without_kee	wide	3	0	0		0	248	22839
+latin_septem_sapientum	calibration	wide	0	0	0		0	462	51626
+latin_septem_sapientum	calibration	wide	3	0	0		0	462	51626
+latin_septem_sapientum	calibration	slice_raw	0	0	0		0	462	44490
+latin_septem_sapientum	calibration	slice_raw	3	0	0		0	462	44490
+latin_septem_sapientum	per_cut	wide	0	0	0		0	502	64726
+latin_septem_sapientum	per_cut	wide	1	0	0		0	502	64726
+latin_septem_sapientum	per_cut	wide	2	0	0		0	502	64726
+latin_septem_sapientum	per_cut	wide	3	0	0		0	502	64726
+latin_septem_sapientum	per_cut	signs	0	0	0		0	502	61018
+latin_septem_sapientum	per_cut	signs	1	0	0		0	502	61018
+latin_septem_sapientum	per_cut	signs	2	0	0		0	502	61018
+latin_septem_sapientum	per_cut	signs	3	0	0		0	502	61018
+latin_septem_sapientum	per_cut	two	0	0	0		0	502	54618
+latin_septem_sapientum	per_cut	two	1	0	0		0	502	54618
+latin_septem_sapientum	per_cut	two	2	0	0		0	502	54618
+latin_septem_sapientum	per_cut	two	3	0	0		0	502	54618
+latin_septem_sapientum	per_cut	two_raw	0	0	0		0	502	58318
+latin_septem_sapientum	per_cut	two_raw	1	0	0		0	502	58318
+latin_septem_sapientum	per_cut	two_raw	2	0	0		0	502	58318
+latin_septem_sapientum	per_cut	two_raw	3	0	0		0	502	58318
+latin_septem_sapientum	per_cut	slice_raw	0	0	0		0	502	55631
+latin_septem_sapientum	per_cut	slice_raw	1	0	0		0	502	55631
+latin_septem_sapientum	per_cut	slice_raw	2	0	0		0	502	55631
+latin_septem_sapientum	per_cut	slice_raw	3	0	0		0	502	55631
+latin_septem_sapientum	per_cut	slice	0	0	0		0	502	51931
+latin_septem_sapientum	per_cut	slice	1	0	0		0	502	51931
+latin_septem_sapientum	per_cut	slice	2	0	0		0	502	51931
+latin_septem_sapientum	per_cut	slice	3	0	0		0	502	51931
+latin_septem_sapientum	any	slice	0	0	0		0	569	80194
+latin_septem_sapientum	any	slice	1	0	0		0	569	80194
+latin_septem_sapientum	any	slice	2	0	0		0	569	80194
+latin_septem_sapientum	any	slice	3	0	0		0	569	80194
+latin_septem_sapientum	short_at_most_0	slice	3	0	0		0	150	23692
+latin_septem_sapientum	short_at_most_1	slice	3	0	0		0	505	59841
+latin_septem_sapientum	short_at_most_2	slice	3	0	0		0	569	77637
+latin_septem_sapientum	only_short	slice	3	0	0		0	64	2557
+latin_septem_sapientum	two_routes	slice	3	0	0		0	569	0
+latin_septem_sapientum	without_kee	wide	3	0	0		0	147	24791
+latin_torrella_imaginibus_astrologicis	calibration	wide	0	1	3	bor in tura	0	2042	234140
+latin_torrella_imaginibus_astrologicis	calibration	wide	3	0	0		1	4842	574642
+latin_torrella_imaginibus_astrologicis	calibration	slice_raw	0	0	0		1	4840	499898
+latin_torrella_imaginibus_astrologicis	calibration	slice_raw	3	0	0		1	4840	499898
+latin_torrella_imaginibus_astrologicis	per_cut	wide	0	1	3	bor in tura	0	2181	295715
+latin_torrella_imaginibus_astrologicis	per_cut	wide	1	0	0		1	5191	723458
+latin_torrella_imaginibus_astrologicis	per_cut	wide	2	0	0		1	5191	723458
+latin_torrella_imaginibus_astrologicis	per_cut	wide	3	0	0		1	5191	723458
+latin_torrella_imaginibus_astrologicis	per_cut	signs	0	1	3	bor in tural	0	2181	269025
+latin_torrella_imaginibus_astrologicis	per_cut	signs	1	0	0		1	5191	659350
+latin_torrella_imaginibus_astrologicis	per_cut	signs	2	0	0		1	5191	659350
+latin_torrella_imaginibus_astrologicis	per_cut	signs	3	0	0		1	5191	659350
+latin_torrella_imaginibus_astrologicis	per_cut	two	0	0	0		1	5190	596127
+latin_torrella_imaginibus_astrologicis	per_cut	two	1	0	0		1	5190	596127
+latin_torrella_imaginibus_astrologicis	per_cut	two	2	0	0		1	5190	596127
+latin_torrella_imaginibus_astrologicis	per_cut	two	3	0	0		1	5190	596127
+latin_torrella_imaginibus_astrologicis	per_cut	two_raw	0	0	0		1	5190	660235
+latin_torrella_imaginibus_astrologicis	per_cut	two_raw	1	0	0		1	5190	660235
+latin_torrella_imaginibus_astrologicis	per_cut	two_raw	2	0	0		1	5190	660235
+latin_torrella_imaginibus_astrologicis	per_cut	two_raw	3	0	0		1	5190	660235
+latin_torrella_imaginibus_astrologicis	per_cut	slice_raw	0	0	0		1	5189	628190
+latin_torrella_imaginibus_astrologicis	per_cut	slice_raw	1	0	0		1	5189	628190
+latin_torrella_imaginibus_astrologicis	per_cut	slice_raw	2	0	0		1	5189	628190
+latin_torrella_imaginibus_astrologicis	per_cut	slice_raw	3	0	0		1	5189	628190
+latin_torrella_imaginibus_astrologicis	per_cut	slice	0	0	0		1	5189	564082
+latin_torrella_imaginibus_astrologicis	per_cut	slice	1	0	0		1	5189	564082
+latin_torrella_imaginibus_astrologicis	per_cut	slice	2	0	0		1	5189	564082
+latin_torrella_imaginibus_astrologicis	per_cut	slice	3	0	0		1	5189	564082
+latin_torrella_imaginibus_astrologicis	any	slice	0	1	3	in tu al	0	2478	354612
+latin_torrella_imaginibus_astrologicis	any	slice	1	1	3	in tu al	0	2478	354612
+latin_torrella_imaginibus_astrologicis	any	slice	2	1	3	in tu al	0	2481	357683
+latin_torrella_imaginibus_astrologicis	any	slice	3	0	0		1	5857	850973
+latin_torrella_imaginibus_astrologicis	short_at_most_0	slice	3	0	0		0	1823	274670
+latin_torrella_imaginibus_astrologicis	short_at_most_1	slice	3	0	0		1	5246	657153
+latin_torrella_imaginibus_astrologicis	short_at_most_2	slice	3	0	0		1	5857	827920
+latin_torrella_imaginibus_astrologicis	only_short	slice	3	0	0		1	611	23053
+latin_torrella_imaginibus_astrologicis	two_routes	slice	3	0	0		1	5857	0
+latin_torrella_imaginibus_astrologicis	without_kee	wide	3	0	0		0	1766	297268
+latin_trotula	calibration	wide	0	0	0		0	1461	116732
+latin_trotula	calibration	wide	3	0	0		0	1461	116732
+latin_trotula	calibration	slice_raw	0	0	0		0	1460	95783
+latin_trotula	calibration	slice_raw	3	0	0		0	1460	95783
+latin_trotula	per_cut	wide	0	0	0		0	1559	146131
+latin_trotula	per_cut	wide	1	0	0		0	1559	146131
+latin_trotula	per_cut	wide	2	0	0		0	1559	146131
+latin_trotula	per_cut	wide	3	0	0		0	1559	146131
+latin_trotula	per_cut	signs	0	0	0		0	1559	137360
+latin_trotula	per_cut	signs	1	0	0		0	1559	137360
+latin_trotula	per_cut	signs	2	0	0		0	1559	137360
+latin_trotula	per_cut	signs	3	0	0		0	1559	137360
+latin_trotula	per_cut	two	0	0	0		0	1558	116944
+latin_trotula	per_cut	two	1	0	0		0	1558	116944
+latin_trotula	per_cut	two	2	0	0		0	1558	116944
+latin_trotula	per_cut	two	3	0	0		0	1558	116944
+latin_trotula	per_cut	two_raw	0	0	0		0	1558	125715
+latin_trotula	per_cut	two_raw	1	0	0		0	1558	125715
+latin_trotula	per_cut	two_raw	2	0	0		0	1558	125715
+latin_trotula	per_cut	two_raw	3	0	0		0	1558	125715
+latin_trotula	per_cut	slice_raw	0	0	0		0	1558	119679
+latin_trotula	per_cut	slice_raw	1	0	0		0	1558	119679
+latin_trotula	per_cut	slice_raw	2	0	0		0	1558	119679
+latin_trotula	per_cut	slice_raw	3	0	0		0	1558	119679
+latin_trotula	per_cut	slice	0	0	0		0	1558	110908
+latin_trotula	per_cut	slice	1	0	0		0	1558	110908
+latin_trotula	per_cut	slice	2	0	0		0	1558	110908
+latin_trotula	per_cut	slice	3	0	0		0	1558	110908
+latin_trotula	any	slice	0	0	0		0	1747	170335
+latin_trotula	any	slice	1	0	0		0	1747	170335
+latin_trotula	any	slice	2	0	0		0	1747	170335
+latin_trotula	any	slice	3	0	0		0	1747	170335
+latin_trotula	short_at_most_0	slice	3	0	0		0	576	50927
+latin_trotula	short_at_most_1	slice	3	0	0		0	1585	128032
+latin_trotula	short_at_most_2	slice	3	0	0		0	1747	165091
+latin_trotula	only_short	slice	3	0	0		0	162	5244
+latin_trotula	two_routes	slice	3	0	0		0	1747	0
+latin_trotula	without_kee	wide	3	0	0		0	549	56973
+latin_vita_caroli_iv	calibration	wide	0	0	0		0	1152	111588
+latin_vita_caroli_iv	calibration	wide	3	0	0		0	1152	111588
+latin_vita_caroli_iv	calibration	slice_raw	0	0	0		0	1149	95394
+latin_vita_caroli_iv	calibration	slice_raw	3	0	0		0	1148	95394
+latin_vita_caroli_iv	per_cut	wide	0	0	0		0	1237	140970
+latin_vita_caroli_iv	per_cut	wide	1	0	0		0	1237	140970
+latin_vita_caroli_iv	per_cut	wide	2	0	0		0	1237	140970
+latin_vita_caroli_iv	per_cut	wide	3	0	0		0	1237	140970
+latin_vita_caroli_iv	per_cut	signs	0	0	0		0	1237	132685
+latin_vita_caroli_iv	per_cut	signs	1	0	0		0	1237	132685
+latin_vita_caroli_iv	per_cut	signs	2	0	0		0	1237	132685
+latin_vita_caroli_iv	per_cut	signs	3	0	0		0	1237	132685
+latin_vita_caroli_iv	per_cut	two	0	0	0		0	1237	117163
+latin_vita_caroli_iv	per_cut	two	1	0	0		0	1237	117163
+latin_vita_caroli_iv	per_cut	two	2	0	0		0	1237	117163
+latin_vita_caroli_iv	per_cut	two	3	0	0		0	1237	117163
+latin_vita_caroli_iv	per_cut	two_raw	0	0	0		0	1237	125445
+latin_vita_caroli_iv	per_cut	two_raw	1	0	0		0	1237	125445
+latin_vita_caroli_iv	per_cut	two_raw	2	0	0		0	1237	125445
+latin_vita_caroli_iv	per_cut	two_raw	3	0	0		0	1237	125445
+latin_vita_caroli_iv	per_cut	slice_raw	0	0	0		0	1233	120382
+latin_vita_caroli_iv	per_cut	slice_raw	1	0	0		0	1232	120382
+latin_vita_caroli_iv	per_cut	slice_raw	2	0	0		0	1232	120382
+latin_vita_caroli_iv	per_cut	slice_raw	3	0	0		0	1232	120382
+latin_vita_caroli_iv	per_cut	slice	0	0	0		0	1233	112100
+latin_vita_caroli_iv	per_cut	slice	1	0	0		0	1232	112100
+latin_vita_caroli_iv	per_cut	slice	2	0	0		0	1232	112100
+latin_vita_caroli_iv	per_cut	slice	3	0	0		0	1232	112100
+latin_vita_caroli_iv	any	slice	0	0	0		0	1403	173174
+latin_vita_caroli_iv	any	slice	1	0	0		0	1402	173174
+latin_vita_caroli_iv	any	slice	2	0	0		0	1402	173174
+latin_vita_caroli_iv	any	slice	3	0	0		0	1402	173174
+latin_vita_caroli_iv	short_at_most_0	slice	3	0	0		0	444	49013
+latin_vita_caroli_iv	short_at_most_1	slice	3	0	0		0	1246	128436
+latin_vita_caroli_iv	short_at_most_2	slice	3	0	0		0	1402	167584
+latin_vita_caroli_iv	only_short	slice	3	0	0		0	156	5590
+latin_vita_caroli_iv	two_routes	slice	3	0	0		0	1402	0
+latin_vita_caroli_iv	without_kee	wide	3	0	0		0	431	52069
+latin_viterbo_de_balneis	calibration	wide	0	0	0		0	603	36219
+latin_viterbo_de_balneis	calibration	wide	3	0	0		0	603	36219
+latin_viterbo_de_balneis	calibration	slice_raw	0	0	0		0	600	31231
+latin_viterbo_de_balneis	calibration	slice_raw	3	0	0		0	600	31231
+latin_viterbo_de_balneis	per_cut	wide	0	0	0		0	647	47208
+latin_viterbo_de_balneis	per_cut	wide	1	0	0		0	647	47208
+latin_viterbo_de_balneis	per_cut	wide	2	0	0		0	647	47208
+latin_viterbo_de_balneis	per_cut	wide	3	0	0		0	647	47208
+latin_viterbo_de_balneis	per_cut	signs	0	0	0		0	647	45052
+latin_viterbo_de_balneis	per_cut	signs	1	0	0		0	647	45052
+latin_viterbo_de_balneis	per_cut	signs	2	0	0		0	647	45052
+latin_viterbo_de_balneis	per_cut	signs	3	0	0		0	647	45052
+latin_viterbo_de_balneis	per_cut	two	0	0	0		0	644	39603
+latin_viterbo_de_balneis	per_cut	two	1	0	0		0	644	39603
+latin_viterbo_de_balneis	per_cut	two	2	0	0		0	644	39603
+latin_viterbo_de_balneis	per_cut	two	3	0	0		0	644	39603
+latin_viterbo_de_balneis	per_cut	two_raw	0	0	0		0	644	41757
+latin_viterbo_de_balneis	per_cut	two_raw	1	0	0		0	644	41757
+latin_viterbo_de_balneis	per_cut	two_raw	2	0	0		0	644	41757
+latin_viterbo_de_balneis	per_cut	two_raw	3	0	0		0	644	41757
+latin_viterbo_de_balneis	per_cut	slice_raw	0	0	0		0	644	40813
+latin_viterbo_de_balneis	per_cut	slice_raw	1	0	0		0	644	40813
+latin_viterbo_de_balneis	per_cut	slice_raw	2	0	0		0	644	40813
+latin_viterbo_de_balneis	per_cut	slice_raw	3	0	0		0	644	40813
+latin_viterbo_de_balneis	per_cut	slice	0	0	0		0	644	38659
+latin_viterbo_de_balneis	per_cut	slice	1	0	0		0	644	38659
+latin_viterbo_de_balneis	per_cut	slice	2	0	0		0	644	38659
+latin_viterbo_de_balneis	per_cut	slice	3	0	0		0	644	38659
+latin_viterbo_de_balneis	any	slice	0	0	0		0	704	59305
+latin_viterbo_de_balneis	any	slice	1	0	0		0	704	59305
+latin_viterbo_de_balneis	any	slice	2	0	0		0	704	59305
+latin_viterbo_de_balneis	any	slice	3	0	0		0	704	59305
+latin_viterbo_de_balneis	short_at_most_0	slice	3	0	0		0	231	18595
+latin_viterbo_de_balneis	short_at_most_1	slice	3	0	0		0	646	45142
+latin_viterbo_de_balneis	short_at_most_2	slice	3	0	0		0	704	57558
+latin_viterbo_de_balneis	only_short	slice	3	0	0		0	58	1747
+latin_viterbo_de_balneis	two_routes	slice	3	0	0		0	704	0
+latin_viterbo_de_balneis	without_kee	wide	3	0	0		0	232	18745
+italian_anonimo_romano_cronica	calibration	wide	0	0	0		2	5369	497501
+italian_anonimo_romano_cronica	calibration	wide	3	0	0		2	5369	497501
+italian_anonimo_romano_cronica	calibration	slice_raw	0	0	0		2	5367	404585
+italian_anonimo_romano_cronica	calibration	slice_raw	3	0	0		2	5367	404570
+italian_anonimo_romano_cronica	per_cut	wide	0	0	0		2	5838	642083
+italian_anonimo_romano_cronica	per_cut	wide	1	0	0		2	5838	642083
+italian_anonimo_romano_cronica	per_cut	wide	2	0	0		2	5838	642083
+italian_anonimo_romano_cronica	per_cut	wide	3	0	0		2	5838	642083
+italian_anonimo_romano_cronica	per_cut	signs	0	0	0		2	5838	600817
+italian_anonimo_romano_cronica	per_cut	signs	1	0	0		2	5838	600817
+italian_anonimo_romano_cronica	per_cut	signs	2	0	0		2	5838	600817
+italian_anonimo_romano_cronica	per_cut	signs	3	0	0		2	5838	600817
+italian_anonimo_romano_cronica	per_cut	two	0	0	0		2	5836	514439
+italian_anonimo_romano_cronica	per_cut	two	1	0	0		2	5836	514439
+italian_anonimo_romano_cronica	per_cut	two	2	0	0		2	5836	514439
+italian_anonimo_romano_cronica	per_cut	two	3	0	0		2	5836	514439
+italian_anonimo_romano_cronica	per_cut	two_raw	0	0	0		2	5836	555705
+italian_anonimo_romano_cronica	per_cut	two_raw	1	0	0		2	5836	555705
+italian_anonimo_romano_cronica	per_cut	two_raw	2	0	0		2	5836	555705
+italian_anonimo_romano_cronica	per_cut	two_raw	3	0	0		2	5836	555705
+italian_anonimo_romano_cronica	per_cut	slice_raw	0	0	0		2	5836	522044
+italian_anonimo_romano_cronica	per_cut	slice_raw	1	0	0		2	5836	522022
+italian_anonimo_romano_cronica	per_cut	slice_raw	2	0	0		2	5836	522022
+italian_anonimo_romano_cronica	per_cut	slice_raw	3	0	0		2	5836	522022
+italian_anonimo_romano_cronica	per_cut	slice	0	0	0		2	5836	480778
+italian_anonimo_romano_cronica	per_cut	slice	1	0	0		2	5836	480756
+italian_anonimo_romano_cronica	per_cut	slice	2	0	0		2	5836	480756
+italian_anonimo_romano_cronica	per_cut	slice	3	0	0		2	5836	480756
+italian_anonimo_romano_cronica	any	slice	0	0	0		2	6478	729118
+italian_anonimo_romano_cronica	any	slice	1	0	0		2	6478	729083
+italian_anonimo_romano_cronica	any	slice	2	0	0		2	6478	729083
+italian_anonimo_romano_cronica	any	slice	3	0	0		2	6478	729083
+italian_anonimo_romano_cronica	short_at_most_0	slice	3	0	0		0	2180	231931
+italian_anonimo_romano_cronica	short_at_most_1	slice	3	0	0		2	5901	559305
+italian_anonimo_romano_cronica	short_at_most_2	slice	3	0	0		2	6478	708600
+italian_anonimo_romano_cronica	only_short	slice	3	0	0		2	577	20483
+italian_anonimo_romano_cronica	two_routes	slice	3	0	0		2	6478	0
+italian_anonimo_romano_cronica	without_kee	wide	3	0	0		0	2115	262009
+italian_boccaccio_comento_inferno	calibration	wide	0	0	0		0	17655	1679973
+italian_boccaccio_comento_inferno	calibration	wide	3	0	0		0	17655	1679973
+italian_boccaccio_comento_inferno	calibration	slice_raw	0	0	0		0	17655	1431142
+italian_boccaccio_comento_inferno	calibration	slice_raw	3	0	0		0	17655	1431142
+italian_boccaccio_comento_inferno	per_cut	wide	0	0	0		0	19269	2156829
+italian_boccaccio_comento_inferno	per_cut	wide	1	0	0		0	19269	2156829
+italian_boccaccio_comento_inferno	per_cut	wide	2	0	0		0	19269	2156829
+italian_boccaccio_comento_inferno	per_cut	wide	3	0	0		0	19269	2156829
+italian_boccaccio_comento_inferno	per_cut	signs	0	0	0		0	19269	1974340
+italian_boccaccio_comento_inferno	per_cut	signs	1	0	0		0	19269	1974340
+italian_boccaccio_comento_inferno	per_cut	signs	2	0	0		0	19269	1974340
+italian_boccaccio_comento_inferno	per_cut	signs	3	0	0		0	19269	1974340
+italian_boccaccio_comento_inferno	per_cut	two	0	0	0		0	19269	1745989
+italian_boccaccio_comento_inferno	per_cut	two	1	0	0		0	19269	1745989
+italian_boccaccio_comento_inferno	per_cut	two	2	0	0		0	19269	1745989
+italian_boccaccio_comento_inferno	per_cut	two	3	0	0		0	19269	1745989
+italian_boccaccio_comento_inferno	per_cut	two_raw	0	0	0		0	19269	1928476
+italian_boccaccio_comento_inferno	per_cut	two_raw	1	0	0		0	19269	1928476
+italian_boccaccio_comento_inferno	per_cut	two_raw	2	0	0		0	19269	1928476
+italian_boccaccio_comento_inferno	per_cut	two_raw	3	0	0		0	19269	1928476
+italian_boccaccio_comento_inferno	per_cut	slice_raw	0	0	0		0	19269	1838981
+italian_boccaccio_comento_inferno	per_cut	slice_raw	1	0	0		0	19269	1838981
+italian_boccaccio_comento_inferno	per_cut	slice_raw	2	0	0		0	19269	1838981
+italian_boccaccio_comento_inferno	per_cut	slice_raw	3	0	0		0	19269	1838981
+italian_boccaccio_comento_inferno	per_cut	slice	0	0	0		0	19269	1656494
+italian_boccaccio_comento_inferno	per_cut	slice	1	0	0		0	19269	1656494
+italian_boccaccio_comento_inferno	per_cut	slice	2	0	0		0	19269	1656494
+italian_boccaccio_comento_inferno	per_cut	slice	3	0	0		0	19269	1656494
+italian_boccaccio_comento_inferno	any	slice	0	1	3	med co os	0	1717	165821
+italian_boccaccio_comento_inferno	any	slice	1	0	0		0	21773	2559359
+italian_boccaccio_comento_inferno	any	slice	2	0	0		0	21773	2559359
+italian_boccaccio_comento_inferno	any	slice	3	0	0		0	21773	2559359
+italian_boccaccio_comento_inferno	short_at_most_0	slice	3	0	0		0	6375	772921
+italian_boccaccio_comento_inferno	short_at_most_1	slice	3	0	0		0	19415	1918467
+italian_boccaccio_comento_inferno	short_at_most_2	slice	3	0	0		0	21773	2478839
+italian_boccaccio_comento_inferno	only_short	slice	3	0	0		0	2358	80520
+italian_boccaccio_comento_inferno	two_routes	slice	3	0	0		0	21773	0
+italian_boccaccio_comento_inferno	without_kee	wide	3	0	0		0	6229	849713
+italian_caterina_da_siena_dialogo	calibration	wide	0	1	3	ore ell fe	0	3637	534802
+italian_caterina_da_siena_dialogo	calibration	wide	3	0	0		0	11575	1485818
+italian_caterina_da_siena_dialogo	calibration	slice_raw	0	1	3	ue ens ach	0	6491	747598
+italian_caterina_da_siena_dialogo	calibration	slice_raw	3	0	0		0	11575	1218077
+italian_caterina_da_siena_dialogo	per_cut	wide	0	1	3	ore ell fe	0	3982	684843
+italian_caterina_da_siena_dialogo	per_cut	wide	1	1	3	ore ell fe	0	3982	684843
+italian_caterina_da_siena_dialogo	per_cut	wide	2	0	0		0	12573	1897276
+italian_caterina_da_siena_dialogo	per_cut	wide	3	0	0		0	12573	1897276
+italian_caterina_da_siena_dialogo	per_cut	signs	0	1	3	ore ell fe	0	3982	628799
+italian_caterina_da_siena_dialogo	per_cut	signs	1	1	3	ore ell fe	0	3982	628799
+italian_caterina_da_siena_dialogo	per_cut	signs	2	0	0		0	12573	1752465
+italian_caterina_da_siena_dialogo	per_cut	signs	3	0	0		0	12573	1752465
+italian_caterina_da_siena_dialogo	per_cut	two	0	1	3	ore ell fe	0	3982	549486
+italian_caterina_da_siena_dialogo	per_cut	two	1	1	3	ore ell fe	0	3982	549486
+italian_caterina_da_siena_dialogo	per_cut	two	2	0	0		0	12573	1504373
+italian_caterina_da_siena_dialogo	per_cut	two	3	0	0		0	12573	1504373
+italian_caterina_da_siena_dialogo	per_cut	two_raw	0	1	3	ore ell fe	0	3982	605530
+italian_caterina_da_siena_dialogo	per_cut	two_raw	1	1	3	ore ell fe	0	3982	605530
+italian_caterina_da_siena_dialogo	per_cut	two_raw	2	0	0		0	12573	1649184
+italian_caterina_da_siena_dialogo	per_cut	two_raw	3	0	0		0	12573	1649184
+italian_caterina_da_siena_dialogo	per_cut	slice_raw	0	1	3	ue ens ach	0	7048	956935
+italian_caterina_da_siena_dialogo	per_cut	slice_raw	1	0	0		0	12573	1555599
+italian_caterina_da_siena_dialogo	per_cut	slice_raw	2	0	0		0	12573	1555599
+italian_caterina_da_siena_dialogo	per_cut	slice_raw	3	0	0		0	12573	1555599
+italian_caterina_da_siena_dialogo	per_cut	slice	0	1	3	ue ens ach	0	7048	866324
+italian_caterina_da_siena_dialogo	per_cut	slice	1	0	0		0	12573	1410796
+italian_caterina_da_siena_dialogo	per_cut	slice	2	0	0		0	12573	1410796
+italian_caterina_da_siena_dialogo	per_cut	slice	3	0	0		0	12573	1410796
+italian_caterina_da_siena_dialogo	any	slice	0	1	3	ue en ia	0	7802	1304063
+italian_caterina_da_siena_dialogo	any	slice	1	0	0		0	13970	2128949
+italian_caterina_da_siena_dialogo	any	slice	2	0	0		0	13970	2128949
+italian_caterina_da_siena_dialogo	any	slice	3	0	0		0	13970	2128949
+italian_caterina_da_siena_dialogo	short_at_most_0	slice	3	0	0		0	4786	684948
+italian_caterina_da_siena_dialogo	short_at_most_1	slice	3	0	0		0	12749	1641488
+italian_caterina_da_siena_dialogo	short_at_most_2	slice	3	0	0		0	13970	2070667
+italian_caterina_da_siena_dialogo	only_short	slice	3	0	0		0	1221	58282
+italian_caterina_da_siena_dialogo	two_routes	slice	3	0	0		0	13970	0
+italian_caterina_da_siena_dialogo	without_kee	wide	3	0	0		0	4610	778888
+italian_cecco_dascoli_acerba	calibration	wide	0	0	0		0	1328	107843
+italian_cecco_dascoli_acerba	calibration	wide	3	0	0		0	1328	107843
+italian_cecco_dascoli_acerba	calibration	slice_raw	0	0	0		0	1323	95425
+italian_cecco_dascoli_acerba	calibration	slice_raw	3	0	0		0	1323	95425
+italian_cecco_dascoli_acerba	per_cut	wide	0	0	0		0	1442	137710
+italian_cecco_dascoli_acerba	per_cut	wide	1	0	0		0	1442	137710
+italian_cecco_dascoli_acerba	per_cut	wide	2	0	0		0	1442	137710
+italian_cecco_dascoli_acerba	per_cut	wide	3	0	0		0	1442	137710
+italian_cecco_dascoli_acerba	per_cut	signs	0	0	0		0	1442	130732
+italian_cecco_dascoli_acerba	per_cut	signs	1	0	0		0	1442	130732
+italian_cecco_dascoli_acerba	per_cut	signs	2	0	0		0	1442	130732
+italian_cecco_dascoli_acerba	per_cut	signs	3	0	0		0	1442	130732
+italian_cecco_dascoli_acerba	per_cut	two	0	0	0		0	1437	117362
+italian_cecco_dascoli_acerba	per_cut	two	1	0	0		0	1437	117362
+italian_cecco_dascoli_acerba	per_cut	two	2	0	0		0	1437	117362
+italian_cecco_dascoli_acerba	per_cut	two	3	0	0		0	1437	117362
+italian_cecco_dascoli_acerba	per_cut	two_raw	0	0	0		0	1437	124340
+italian_cecco_dascoli_acerba	per_cut	two_raw	1	0	0		0	1437	124340
+italian_cecco_dascoli_acerba	per_cut	two_raw	2	0	0		0	1437	124340
+italian_cecco_dascoli_acerba	per_cut	two_raw	3	0	0		0	1437	124340
+italian_cecco_dascoli_acerba	per_cut	slice_raw	0	0	0		0	1437	121960
+italian_cecco_dascoli_acerba	per_cut	slice_raw	1	0	0		0	1437	121960
+italian_cecco_dascoli_acerba	per_cut	slice_raw	2	0	0		0	1437	121960
+italian_cecco_dascoli_acerba	per_cut	slice_raw	3	0	0		0	1437	121960
+italian_cecco_dascoli_acerba	per_cut	slice	0	0	0		0	1437	114982
+italian_cecco_dascoli_acerba	per_cut	slice	1	0	0		0	1437	114982
+italian_cecco_dascoli_acerba	per_cut	slice	2	0	0		0	1437	114982
+italian_cecco_dascoli_acerba	per_cut	slice	3	0	0		0	1437	114982
+italian_cecco_dascoli_acerba	any	slice	0	0	0		0	1703	188200
+italian_cecco_dascoli_acerba	any	slice	1	0	0		0	1703	188200
+italian_cecco_dascoli_acerba	any	slice	2	0	0		0	1703	188200
+italian_cecco_dascoli_acerba	any	slice	3	0	0		0	1703	188200
+italian_cecco_dascoli_acerba	short_at_most_0	slice	3	0	0		0	377	48682
+italian_cecco_dascoli_acerba	short_at_most_1	slice	3	0	0		0	1441	132178
+italian_cecco_dascoli_acerba	short_at_most_2	slice	3	0	0		0	1703	180574
+italian_cecco_dascoli_acerba	only_short	slice	3	0	0		0	262	7626
+italian_cecco_dascoli_acerba	two_routes	slice	3	0	0		0	1703	0
+italian_cecco_dascoli_acerba	without_kee	wide	3	0	0		0	373	49108
+italian_cennini_libro_dellarte	calibration	wide	0	0	0		0	2485	298594
+italian_cennini_libro_dellarte	calibration	wide	3	0	0		0	2485	298594
+italian_cennini_libro_dellarte	calibration	slice_raw	0	0	0		0	2485	258583
+italian_cennini_libro_dellarte	calibration	slice_raw	3	0	0		0	2485	258583
+italian_cennini_libro_dellarte	per_cut	wide	0	0	0		0	2692	378026
+italian_cennini_libro_dellarte	per_cut	wide	1	0	0		0	2692	378026
+italian_cennini_libro_dellarte	per_cut	wide	2	0	0		0	2692	378026
+italian_cennini_libro_dellarte	per_cut	wide	3	0	0		0	2692	378026
+italian_cennini_libro_dellarte	per_cut	signs	0	0	0		0	2692	347408
+italian_cennini_libro_dellarte	per_cut	signs	1	0	0		0	2692	347408
+italian_cennini_libro_dellarte	per_cut	signs	2	0	0		0	2692	347408
+italian_cennini_libro_dellarte	per_cut	signs	3	0	0		0	2692	347408
+italian_cennini_libro_dellarte	per_cut	two	0	0	0		0	2692	306813
+italian_cennini_libro_dellarte	per_cut	two	1	0	0		0	2692	306813
+italian_cennini_libro_dellarte	per_cut	two	2	0	0		0	2692	306813
+italian_cennini_libro_dellarte	per_cut	two	3	0	0		0	2692	306813
+italian_cennini_libro_dellarte	per_cut	two_raw	0	0	0		0	2692	337431
+italian_cennini_libro_dellarte	per_cut	two_raw	1	0	0		0	2692	337431
+italian_cennini_libro_dellarte	per_cut	two_raw	2	0	0		0	2692	337431
+italian_cennini_libro_dellarte	per_cut	two_raw	3	0	0		0	2692	337431
+italian_cennini_libro_dellarte	per_cut	slice_raw	0	0	0		0	2692	327305
+italian_cennini_libro_dellarte	per_cut	slice_raw	1	0	0		0	2692	327305
+italian_cennini_libro_dellarte	per_cut	slice_raw	2	0	0		0	2692	327305
+italian_cennini_libro_dellarte	per_cut	slice_raw	3	0	0		0	2692	327305
+italian_cennini_libro_dellarte	per_cut	slice	0	0	0		0	2692	296687
+italian_cennini_libro_dellarte	per_cut	slice	1	0	0		0	2692	296687
+italian_cennini_libro_dellarte	per_cut	slice	2	0	0		0	2692	296687
+italian_cennini_libro_dellarte	per_cut	slice	3	0	0		0	2692	296687
+italian_cennini_libro_dellarte	any	slice	0	0	0		0	3055	453067
+italian_cennini_libro_dellarte	any	slice	1	0	0		0	3055	453067
+italian_cennini_libro_dellarte	any	slice	2	0	0		0	3055	453067
+italian_cennini_libro_dellarte	any	slice	3	0	0		0	3055	453067
+italian_cennini_libro_dellarte	short_at_most_0	slice	3	0	0		0	1059	141092
+italian_cennini_libro_dellarte	short_at_most_1	slice	3	0	0		0	2727	344112
+italian_cennini_libro_dellarte	short_at_most_2	slice	3	0	0		0	3055	439661
+italian_cennini_libro_dellarte	only_short	slice	3	0	0		0	328	13406
+italian_cennini_libro_dellarte	two_routes	slice	3	0	0		0	3055	0
+italian_cennini_libro_dellarte	without_kee	wide	3	0	0		0	1024	151000
+italian_frezzi_quadriregio	calibration	wide	0	0	0		4	4173	174113
+italian_frezzi_quadriregio	calibration	wide	3	0	0		4	4173	174113
+italian_frezzi_quadriregio	calibration	slice_raw	0	0	0		4	4173	156881
+italian_frezzi_quadriregio	calibration	slice_raw	3	0	0		4	4173	156881
+italian_frezzi_quadriregio	per_cut	wide	0	0	0		4	4600	220698
+italian_frezzi_quadriregio	per_cut	wide	1	0	0		4	4600	220698
+italian_frezzi_quadriregio	per_cut	wide	2	0	0		4	4600	220698
+italian_frezzi_quadriregio	per_cut	wide	3	0	0		4	4600	220698
+italian_frezzi_quadriregio	per_cut	signs	0	0	0		4	4600	203525
+italian_frezzi_quadriregio	per_cut	signs	1	0	0		4	4600	203525
+italian_frezzi_quadriregio	per_cut	signs	2	0	0		4	4600	203525
+italian_frezzi_quadriregio	per_cut	signs	3	0	0		4	4600	203525
+italian_frezzi_quadriregio	per_cut	two	0	0	0		4	4600	187432
+italian_frezzi_quadriregio	per_cut	two	1	0	0		4	4600	187432
+italian_frezzi_quadriregio	per_cut	two	2	0	0		4	4600	187432
+italian_frezzi_quadriregio	per_cut	two	3	0	0		4	4600	187432
+italian_frezzi_quadriregio	per_cut	two_raw	0	0	0		4	4600	204605
+italian_frezzi_quadriregio	per_cut	two_raw	1	0	0		4	4600	204605
+italian_frezzi_quadriregio	per_cut	two_raw	2	0	0		4	4600	204605
+italian_frezzi_quadriregio	per_cut	two_raw	3	0	0		4	4600	204605
+italian_frezzi_quadriregio	per_cut	slice_raw	0	0	0		4	4600	198616
+italian_frezzi_quadriregio	per_cut	slice_raw	1	0	0		4	4600	198616
+italian_frezzi_quadriregio	per_cut	slice_raw	2	0	0		4	4600	198616
+italian_frezzi_quadriregio	per_cut	slice_raw	3	0	0		4	4600	198616
+italian_frezzi_quadriregio	per_cut	slice	0	0	0		4	4600	181443
+italian_frezzi_quadriregio	per_cut	slice	1	0	0		4	4600	181443
+italian_frezzi_quadriregio	per_cut	slice	2	0	0		4	4600	181443
+italian_frezzi_quadriregio	per_cut	slice	3	0	0		4	4600	181443
+italian_frezzi_quadriregio	any	slice	0	0	0		4	5412	319253
+italian_frezzi_quadriregio	any	slice	1	0	0		4	5412	319253
+italian_frezzi_quadriregio	any	slice	2	0	0		4	5412	319253
+italian_frezzi_quadriregio	any	slice	3	0	0		4	5412	319253
+italian_frezzi_quadriregio	short_at_most_0	slice	3	0	0		4	1459	63672
+italian_frezzi_quadriregio	short_at_most_1	slice	3	0	0		4	4662	204275
+italian_frezzi_quadriregio	short_at_most_2	slice	3	0	0		4	5412	302518
+italian_frezzi_quadriregio	only_short	slice	3	0	0		0	750	16735
+italian_frezzi_quadriregio	two_routes	slice	3	0	0		4	5412	0
+italian_frezzi_quadriregio	without_kee	wide	3	0	0		4	1397	66066
+italian_jacopone_da_todi_laude_1490	calibration	wide	0	1	3	gu rda eda	0	171	13757
+italian_jacopone_da_todi_laude_1490	calibration	wide	3	1	3	rea or mor	14	3351	213953
+italian_jacopone_da_todi_laude_1490	calibration	slice_raw	0	1	3	re mor amo	13	3239	161991
+italian_jacopone_da_todi_laude_1490	calibration	slice_raw	3	0	0		22	4629	213965
+italian_jacopone_da_todi_laude_1490	per_cut	wide	0	1	3	gu rda eda	0	178	18313
+italian_jacopone_da_todi_laude_1490	per_cut	wide	1	1	3	gu rda eda	0	178	18313
+italian_jacopone_da_todi_laude_1490	per_cut	wide	2	1	3	am amor ore	13	3631	278214
+italian_jacopone_da_todi_laude_1490	per_cut	wide	3	1	3	am amor ore	13	3631	278214
+italian_jacopone_da_todi_laude_1490	per_cut	signs	0	1	3	gu rda eda	0	178	17691
+italian_jacopone_da_todi_laude_1490	per_cut	signs	1	1	3	gu rda eda	0	178	17691
+italian_jacopone_da_todi_laude_1490	per_cut	signs	2	1	3	rea or mor	14	3684	266871
+italian_jacopone_da_todi_laude_1490	per_cut	signs	3	1	3	rea or mor	14	3684	266871
+italian_jacopone_da_todi_laude_1490	per_cut	two	0	1	3	gu rda eda	0	178	12381
+italian_jacopone_da_todi_laude_1490	per_cut	two	1	1	3	gu rda eda	0	178	12381
+italian_jacopone_da_todi_laude_1490	per_cut	two	2	1	3	rea or mor	14	3684	220561
+italian_jacopone_da_todi_laude_1490	per_cut	two	3	1	3	rea or mor	14	3684	220561
+italian_jacopone_da_todi_laude_1490	per_cut	two_raw	0	1	3	gu rda eda	0	178	13003
+italian_jacopone_da_todi_laude_1490	per_cut	two_raw	1	1	3	gu rda eda	0	178	13003
+italian_jacopone_da_todi_laude_1490	per_cut	two_raw	2	1	3	am amo mor	13	3637	232507
+italian_jacopone_da_todi_laude_1490	per_cut	two_raw	3	1	3	re mor mor	14	3684	232845
+italian_jacopone_da_todi_laude_1490	per_cut	slice_raw	0	1	3	re mor amo	13	3552	209386
+italian_jacopone_da_todi_laude_1490	per_cut	slice_raw	1	1	3	am amo mor	13	3637	223490
+italian_jacopone_da_todi_laude_1490	per_cut	slice_raw	2	1	3	am amo mor	13	3637	223490
+italian_jacopone_da_todi_laude_1490	per_cut	slice_raw	3	0	0		22	5087	281745
+italian_jacopone_da_todi_laude_1490	per_cut	slice	0	1	3	area or amo	13	3567	199476
+italian_jacopone_da_todi_laude_1490	per_cut	slice	1	0	0		22	5087	262941
+italian_jacopone_da_todi_laude_1490	per_cut	slice	2	0	0		22	5087	262941
+italian_jacopone_da_todi_laude_1490	per_cut	slice	3	0	0		22	5087	262941
+italian_jacopone_da_todi_laude_1490	any	slice	0	1	3	gu rd en	0	187	16246
+italian_jacopone_da_todi_laude_1490	any	slice	1	1	3	am amo nd	13	4042	333421
+italian_jacopone_da_todi_laude_1490	any	slice	2	1	3	mo am re	14	4105	335048
+italian_jacopone_da_todi_laude_1490	any	slice	3	1	3	mo am re	14	4105	335048
+italian_jacopone_da_todi_laude_1490	short_at_most_0	slice	3	0	0		22	2199	117360
+italian_jacopone_da_todi_laude_1490	short_at_most_1	slice	3	0	0		22	5126	302884
+italian_jacopone_da_todi_laude_1490	short_at_most_2	slice	3	1	3	amo am re	14	4105	323349
+italian_jacopone_da_todi_laude_1490	only_short	slice	3	1	3	mo am re	0	379	11700
+italian_jacopone_da_todi_laude_1490	two_routes	slice	3	0	0		22	5625	0
+italian_jacopone_da_todi_laude_1490	without_kee	wide	3	0	0		22	2166	134009
+italian_libro_della_cucina_sec14	calibration	wide	0	0	0		0	903	82145
+italian_libro_della_cucina_sec14	calibration	wide	3	0	0		0	903	82145
+italian_libro_della_cucina_sec14	calibration	slice_raw	0	0	0		0	903	71790
+italian_libro_della_cucina_sec14	calibration	slice_raw	3	0	0		0	903	71790
+italian_libro_della_cucina_sec14	per_cut	wide	0	0	0		0	959	104564
+italian_libro_della_cucina_sec14	per_cut	wide	1	0	0		0	959	104564
+italian_libro_della_cucina_sec14	per_cut	wide	2	0	0		0	959	104564
+italian_libro_della_cucina_sec14	per_cut	wide	3	0	0		0	959	104564
+italian_libro_della_cucina_sec14	per_cut	signs	0	0	0		0	959	95458
+italian_libro_della_cucina_sec14	per_cut	signs	1	0	0		0	959	95458
+italian_libro_della_cucina_sec14	per_cut	signs	2	0	0		0	959	95458
+italian_libro_della_cucina_sec14	per_cut	signs	3	0	0		0	959	95458
+italian_libro_della_cucina_sec14	per_cut	two	0	0	0		0	959	86393
+italian_libro_della_cucina_sec14	per_cut	two	1	0	0		0	959	86385
+italian_libro_della_cucina_sec14	per_cut	two	2	0	0		0	959	86385
+italian_libro_della_cucina_sec14	per_cut	two	3	0	0		0	959	86385
+italian_libro_della_cucina_sec14	per_cut	two_raw	0	0	0		0	959	95495
+italian_libro_della_cucina_sec14	per_cut	two_raw	1	0	0		0	959	95487
+italian_libro_della_cucina_sec14	per_cut	two_raw	2	0	0		0	959	95487
+italian_libro_della_cucina_sec14	per_cut	two_raw	3	0	0		0	959	95487
+italian_libro_della_cucina_sec14	per_cut	slice_raw	0	0	0		0	959	91528
+italian_libro_della_cucina_sec14	per_cut	slice_raw	1	0	0		0	959	91528
+italian_libro_della_cucina_sec14	per_cut	slice_raw	2	0	0		0	959	91528
+italian_libro_della_cucina_sec14	per_cut	slice_raw	3	0	0		0	959	91528
+italian_libro_della_cucina_sec14	per_cut	slice	0	0	0		0	959	82426
+italian_libro_della_cucina_sec14	per_cut	slice	1	0	0		0	959	82426
+italian_libro_della_cucina_sec14	per_cut	slice	2	0	0		0	959	82426
+italian_libro_della_cucina_sec14	per_cut	slice	3	0	0		0	959	82426
+italian_libro_della_cucina_sec14	any	slice	0	0	0		0	1075	125432
+italian_libro_della_cucina_sec14	any	slice	1	0	0		0	1075	125432
+italian_libro_della_cucina_sec14	any	slice	2	0	0		0	1075	125432
+italian_libro_della_cucina_sec14	any	slice	3	0	0		0	1075	125432
+italian_libro_della_cucina_sec14	short_at_most_0	slice	3	0	0		0	383	39901
+italian_libro_della_cucina_sec14	short_at_most_1	slice	3	0	0		0	965	95857
+italian_libro_della_cucina_sec14	short_at_most_2	slice	3	0	0		0	1075	121826
+italian_libro_della_cucina_sec14	only_short	slice	3	0	0		0	110	3606
+italian_libro_della_cucina_sec14	two_routes	slice	3	0	0		0	1075	0
+italian_libro_della_cucina_sec14	without_kee	wide	3	0	0		0	377	42024
+italian_libro_di_sidrach	calibration	wide	0	1	3	edel ol lal	0	2852	517535
+italian_libro_di_sidrach	calibration	wide	3	1	3	ii siii uis	1	6669	1378548
+italian_libro_di_sidrach	calibration	slice_raw	0	1	3	edel ol lal	0	2851	435252
+italian_libro_di_sidrach	calibration	slice_raw	3	0	0		2	7940	1402611
+italian_libro_di_sidrach	per_cut	wide	0	1	3	edel ol lal	0	3118	657010
+italian_libro_di_sidrach	per_cut	wide	1	1	3	iiii ii uiii	0	7327	1759342
+italian_libro_di_sidrach	per_cut	wide	2	1	3	iiii ii uiii	0	7327	1759342
+italian_libro_di_sidrach	per_cut	wide	3	1	3	iiii ii uiii	0	7327	1759342
+italian_libro_di_sidrach	per_cut	signs	0	1	3	are ae dell	0	3324	686475
+italian_libro_di_sidrach	per_cut	signs	1	1	3	iii ui iii	1	7327	1643581
+italian_libro_di_sidrach	per_cut	signs	2	1	3	iii ui iii	1	7327	1643581
+italian_libro_di_sidrach	per_cut	signs	3	1	3	iii ui iii	1	7327	1643581
+italian_libro_di_sidrach	per_cut	two	0	1	3	ii isiii sui	1	7333	1414683
+italian_libro_di_sidrach	per_cut	two	1	0	0		2	8856	1726777
+italian_libro_di_sidrach	per_cut	two	2	0	0		2	8856	1726777
+italian_libro_di_sidrach	per_cut	two	3	0	0		2	8856	1726777
+italian_libro_di_sidrach	per_cut	two_raw	0	1	3	edel ol lal	0	3117	580416
+italian_libro_di_sidrach	per_cut	two_raw	1	1	3	iii sui ii	1	7326	1530835
+italian_libro_di_sidrach	per_cut	two_raw	2	0	0		2	8856	1890150
+italian_libro_di_sidrach	per_cut	two_raw	3	0	0		2	8856	1890150
+italian_libro_di_sidrach	per_cut	slice_raw	0	1	3	edel ol lal	0	3117	552353
+italian_libro_di_sidrach	per_cut	slice_raw	1	0	0		2	8856	1790983
+italian_libro_di_sidrach	per_cut	slice_raw	2	0	0		2	8856	1790983
+italian_libro_di_sidrach	per_cut	slice_raw	3	0	0		2	8856	1790983
+italian_libro_di_sidrach	per_cut	slice	0	0	0		2	8856	1627610
+italian_libro_di_sidrach	per_cut	slice	1	0	0		2	8856	1627610
+italian_libro_di_sidrach	per_cut	slice	2	0	0		2	8856	1627610
+italian_libro_di_sidrach	per_cut	slice	3	0	0		2	8856	1627610
+italian_libro_di_sidrach	any	slice	0	1	3	ra no im	0	1455	366631
+italian_libro_di_sidrach	any	slice	1	1	3	ra no im	0	1455	366631
+italian_libro_di_sidrach	any	slice	2	1	3	ra no im	0	1455	366631
+italian_libro_di_sidrach	any	slice	3	1	3	ra no im	0	1455	366631
+italian_libro_di_sidrach	short_at_most_0	slice	3	0	0		2	3791	866310
+italian_libro_di_sidrach	short_at_most_1	slice	3	0	0		2	8971	1928461
+italian_libro_di_sidrach	short_at_most_2	slice	3	1	3	iii ii ui	0	8025	1934468
+italian_libro_di_sidrach	only_short	slice	3	1	3	ra no im	0	91	9040
+italian_libro_di_sidrach	two_routes	slice	3	0	0		2	9738	0
+italian_libro_di_sidrach	without_kee	wide	3	0	0		2	3676	952363
+italian_matteo_villani_cronica_vol1	calibration	wide	0	0	0		0	3593	476268
+italian_matteo_villani_cronica_vol1	calibration	wide	3	0	0		0	3593	476268
+italian_matteo_villani_cronica_vol1	calibration	slice_raw	0	0	0		0	3590	426027
+italian_matteo_villani_cronica_vol1	calibration	slice_raw	3	0	0		0	3590	426027
+italian_matteo_villani_cronica_vol1	per_cut	wide	0	0	0		0	3923	602942
+italian_matteo_villani_cronica_vol1	per_cut	wide	1	0	0		0	3923	602942
+italian_matteo_villani_cronica_vol1	per_cut	wide	2	0	0		0	3923	602942
+italian_matteo_villani_cronica_vol1	per_cut	wide	3	0	0		0	3923	602942
+italian_matteo_villani_cronica_vol1	per_cut	signs	0	0	0		0	3923	547266
+italian_matteo_villani_cronica_vol1	per_cut	signs	1	0	0		0	3923	547266
+italian_matteo_villani_cronica_vol1	per_cut	signs	2	0	0		0	3923	547266
+italian_matteo_villani_cronica_vol1	per_cut	signs	3	0	0		0	3923	547266
+italian_matteo_villani_cronica_vol1	per_cut	two	0	0	0		0	3920	503327
+italian_matteo_villani_cronica_vol1	per_cut	two	1	0	0		0	3920	503327
+italian_matteo_villani_cronica_vol1	per_cut	two	2	0	0		0	3920	503327
+italian_matteo_villani_cronica_vol1	per_cut	two	3	0	0		0	3920	503327
+italian_matteo_villani_cronica_vol1	per_cut	two_raw	0	0	0		0	3920	559003
+italian_matteo_villani_cronica_vol1	per_cut	two_raw	1	0	0		0	3920	559003
+italian_matteo_villani_cronica_vol1	per_cut	two_raw	2	0	0		0	3920	559003
+italian_matteo_villani_cronica_vol1	per_cut	two_raw	3	0	0		0	3920	559003
+italian_matteo_villani_cronica_vol1	per_cut	slice_raw	0	0	0		0	3919	540629
+italian_matteo_villani_cronica_vol1	per_cut	slice_raw	1	0	0		0	3919	540629
+italian_matteo_villani_cronica_vol1	per_cut	slice_raw	2	0	0		0	3919	540629
+italian_matteo_villani_cronica_vol1	per_cut	slice_raw	3	0	0		0	3919	540629
+italian_matteo_villani_cronica_vol1	per_cut	slice	0	0	0		0	3919	484953
+italian_matteo_villani_cronica_vol1	per_cut	slice	1	0	0		0	3919	484953
+italian_matteo_villani_cronica_vol1	per_cut	slice	2	0	0		0	3919	484953
+italian_matteo_villani_cronica_vol1	per_cut	slice	3	0	0		0	3919	484953
+italian_matteo_villani_cronica_vol1	any	slice	0	0	0		0	4372	735231
+italian_matteo_villani_cronica_vol1	any	slice	1	0	0		0	4372	735231
+italian_matteo_villani_cronica_vol1	any	slice	2	0	0		0	4372	735231
+italian_matteo_villani_cronica_vol1	any	slice	3	0	0		0	4372	735231
+italian_matteo_villani_cronica_vol1	short_at_most_0	slice	3	0	0		0	1209	235818
+italian_matteo_villani_cronica_vol1	short_at_most_1	slice	3	0	0		0	3935	565415
+italian_matteo_villani_cronica_vol1	short_at_most_2	slice	3	0	0		0	4372	714796
+italian_matteo_villani_cronica_vol1	only_short	slice	3	0	0		0	437	20435
+italian_matteo_villani_cronica_vol1	two_routes	slice	3	0	0		0	4372	0
+italian_matteo_villani_cronica_vol1	without_kee	wide	3	0	0		0	1194	245859
+italian_moise_da_palermo_mascalcia_volgarizzamento	calibration	wide	0	1	3	el afi tol	0	276	51800
+italian_moise_da_palermo_mascalcia_volgarizzamento	calibration	wide	3	0	0		0	1273	204134
+italian_moise_da_palermo_mascalcia_volgarizzamento	calibration	slice_raw	0	0	0		0	1273	173484
+italian_moise_da_palermo_mascalcia_volgarizzamento	calibration	slice_raw	3	0	0		0	1273	173484
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	wide	0	1	3	el afi tol	0	296	67815
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	wide	1	0	0		0	1371	265190
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	wide	2	0	0		0	1371	265190
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	wide	3	0	0		0	1371	265190
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	signs	0	1	3	el afi tol	0	296	63654
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	signs	1	0	0		0	1371	247436
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	signs	2	0	0		0	1371	247436
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	signs	3	0	0		0	1371	247436
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two	0	0	0		0	1371	214253
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two	1	0	0		0	1371	214253
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two	2	0	0		0	1371	214253
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two	3	0	0		0	1371	214253
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two_raw	0	0	0		0	1371	232007
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two_raw	1	0	0		0	1371	232007
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two_raw	2	0	0		0	1371	232007
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	two_raw	3	0	0		0	1371	232007
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice_raw	0	0	0		0	1371	225290
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice_raw	1	0	0		0	1371	225290
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice_raw	2	0	0		0	1371	225290
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice_raw	3	0	0		0	1371	225290
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice	0	0	0		0	1371	207536
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice	1	0	0		0	1371	207536
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice	2	0	0		0	1371	207536
+italian_moise_da_palermo_mascalcia_volgarizzamento	per_cut	slice	3	0	0		0	1371	207536
+italian_moise_da_palermo_mascalcia_volgarizzamento	any	slice	0	0	0		0	1526	308430
+italian_moise_da_palermo_mascalcia_volgarizzamento	any	slice	1	0	0		0	1526	308430
+italian_moise_da_palermo_mascalcia_volgarizzamento	any	slice	2	0	0		0	1526	308430
+italian_moise_da_palermo_mascalcia_volgarizzamento	any	slice	3	0	0		0	1526	308430
+italian_moise_da_palermo_mascalcia_volgarizzamento	short_at_most_0	slice	3	0	0		0	516	106453
+italian_moise_da_palermo_mascalcia_volgarizzamento	short_at_most_1	slice	3	0	0		0	1381	243618
+italian_moise_da_palermo_mascalcia_volgarizzamento	short_at_most_2	slice	3	0	0		0	1526	301011
+italian_moise_da_palermo_mascalcia_volgarizzamento	only_short	slice	3	0	0		0	145	7419
+italian_moise_da_palermo_mascalcia_volgarizzamento	two_routes	slice	3	0	0		0	1526	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	without_kee	wide	3	0	0		0	506	113719
+italian_northern_bonvesin_tre_scritture	calibration	wide	0	0	0		0	884	83409
+italian_northern_bonvesin_tre_scritture	calibration	wide	3	0	0		0	884	83409
+italian_northern_bonvesin_tre_scritture	calibration	slice_raw	0	0	0		0	876	69285
+italian_northern_bonvesin_tre_scritture	calibration	slice_raw	3	0	0		0	876	69285
+italian_northern_bonvesin_tre_scritture	per_cut	wide	0	0	0		0	968	105232
+italian_northern_bonvesin_tre_scritture	per_cut	wide	1	0	0		0	968	105232
+italian_northern_bonvesin_tre_scritture	per_cut	wide	2	0	0		0	968	105232
+italian_northern_bonvesin_tre_scritture	per_cut	wide	3	0	0		0	968	105232
+italian_northern_bonvesin_tre_scritture	per_cut	signs	0	0	0		0	968	98159
+italian_northern_bonvesin_tre_scritture	per_cut	signs	1	0	0		0	968	98159
+italian_northern_bonvesin_tre_scritture	per_cut	signs	2	0	0		0	968	98159
+italian_northern_bonvesin_tre_scritture	per_cut	signs	3	0	0		0	968	98159
+italian_northern_bonvesin_tre_scritture	per_cut	two	0	0	0		0	964	82587
+italian_northern_bonvesin_tre_scritture	per_cut	two	1	0	0		0	964	82559
+italian_northern_bonvesin_tre_scritture	per_cut	two	2	0	0		0	964	82559
+italian_northern_bonvesin_tre_scritture	per_cut	two	3	0	0		0	964	82559
+italian_northern_bonvesin_tre_scritture	per_cut	two_raw	0	0	0		0	964	89656
+italian_northern_bonvesin_tre_scritture	per_cut	two_raw	1	0	0		0	964	89628
+italian_northern_bonvesin_tre_scritture	per_cut	two_raw	2	0	0		0	964	89628
+italian_northern_bonvesin_tre_scritture	per_cut	two_raw	3	0	0		0	964	89628
+italian_northern_bonvesin_tre_scritture	per_cut	slice_raw	0	0	0		0	960	87082
+italian_northern_bonvesin_tre_scritture	per_cut	slice_raw	1	0	0		0	960	87082
+italian_northern_bonvesin_tre_scritture	per_cut	slice_raw	2	0	0		0	960	87082
+italian_northern_bonvesin_tre_scritture	per_cut	slice_raw	3	0	0		0	960	87082
+italian_northern_bonvesin_tre_scritture	per_cut	slice	0	0	0		0	960	80013
+italian_northern_bonvesin_tre_scritture	per_cut	slice	1	0	0		0	960	80013
+italian_northern_bonvesin_tre_scritture	per_cut	slice	2	0	0		0	960	80013
+italian_northern_bonvesin_tre_scritture	per_cut	slice	3	0	0		0	960	80013
+italian_northern_bonvesin_tre_scritture	any	slice	0	0	0		0	1107	127137
+italian_northern_bonvesin_tre_scritture	any	slice	1	0	0		0	1107	127137
+italian_northern_bonvesin_tre_scritture	any	slice	2	0	0		0	1107	127137
+italian_northern_bonvesin_tre_scritture	any	slice	3	0	0		0	1107	127137
+italian_northern_bonvesin_tre_scritture	short_at_most_0	slice	3	0	0		0	256	35160
+italian_northern_bonvesin_tre_scritture	short_at_most_1	slice	3	0	0		0	966	92151
+italian_northern_bonvesin_tre_scritture	short_at_most_2	slice	3	0	0		0	1107	122524
+italian_northern_bonvesin_tre_scritture	only_short	slice	3	0	0		0	141	4613
+italian_northern_bonvesin_tre_scritture	two_routes	slice	3	0	0		0	1107	0
+italian_northern_bonvesin_tre_scritture	without_kee	wide	3	0	0		0	250	38245
+italian_northern_giacomino_verona	calibration	wide	0	0	0		2	382	6194
+italian_northern_giacomino_verona	calibration	wide	3	0	0		2	382	6194
+italian_northern_giacomino_verona	calibration	slice_raw	0	0	0		2	381	5131
+italian_northern_giacomino_verona	calibration	slice_raw	3	0	0		2	381	5131
+italian_northern_giacomino_verona	per_cut	wide	0	0	0		2	429	7822
+italian_northern_giacomino_verona	per_cut	wide	1	0	0		2	429	7822
+italian_northern_giacomino_verona	per_cut	wide	2	0	0		2	429	7822
+italian_northern_giacomino_verona	per_cut	wide	3	0	0		2	429	7822
+italian_northern_giacomino_verona	per_cut	signs	0	0	0		2	429	7295
+italian_northern_giacomino_verona	per_cut	signs	1	0	0		2	429	7295
+italian_northern_giacomino_verona	per_cut	signs	2	0	0		2	429	7295
+italian_northern_giacomino_verona	per_cut	signs	3	0	0		2	429	7295
+italian_northern_giacomino_verona	per_cut	two	0	0	0		2	428	6704
+italian_northern_giacomino_verona	per_cut	two	1	0	0		2	428	6704
+italian_northern_giacomino_verona	per_cut	two	2	0	0		2	428	6704
+italian_northern_giacomino_verona	per_cut	two	3	0	0		2	428	6704
+italian_northern_giacomino_verona	per_cut	two_raw	0	0	0		2	428	7231
+italian_northern_giacomino_verona	per_cut	two_raw	1	0	0		2	428	7231
+italian_northern_giacomino_verona	per_cut	two_raw	2	0	0		2	428	7231
+italian_northern_giacomino_verona	per_cut	two_raw	3	0	0		2	428	7231
+italian_northern_giacomino_verona	per_cut	slice_raw	0	0	0		2	428	6430
+italian_northern_giacomino_verona	per_cut	slice_raw	1	0	0		2	428	6430
+italian_northern_giacomino_verona	per_cut	slice_raw	2	0	0		2	428	6430
+italian_northern_giacomino_verona	per_cut	slice_raw	3	0	0		2	428	6430
+italian_northern_giacomino_verona	per_cut	slice	0	0	0		2	428	5903
+italian_northern_giacomino_verona	per_cut	slice	1	0	0		2	428	5903
+italian_northern_giacomino_verona	per_cut	slice	2	0	0		2	428	5903
+italian_northern_giacomino_verona	per_cut	slice	3	0	0		2	428	5903
+italian_northern_giacomino_verona	any	slice	0	0	0		2	486	10740
+italian_northern_giacomino_verona	any	slice	1	0	0		2	486	10740
+italian_northern_giacomino_verona	any	slice	2	0	0		2	486	10740
+italian_northern_giacomino_verona	any	slice	3	0	0		2	486	10740
+italian_northern_giacomino_verona	short_at_most_0	slice	3	0	0		2	149	1828
+italian_northern_giacomino_verona	short_at_most_1	slice	3	0	0		2	437	6688
+italian_northern_giacomino_verona	short_at_most_2	slice	3	0	0		2	486	10151
+italian_northern_giacomino_verona	only_short	slice	3	0	0		0	49	589
+italian_northern_giacomino_verona	two_routes	slice	3	0	0		2	486	0
+italian_northern_giacomino_verona	without_kee	wide	3	0	0		2	140	2168
+italian_northern_uguccione_libro	calibration	wide	0	0	0		0	212	11250
+italian_northern_uguccione_libro	calibration	wide	3	0	0		0	212	11250
+italian_northern_uguccione_libro	calibration	slice_raw	0	0	0		0	211	9724
+italian_northern_uguccione_libro	calibration	slice_raw	3	0	0		0	211	9724
+italian_northern_uguccione_libro	per_cut	wide	0	0	0		0	224	14880
+italian_northern_uguccione_libro	per_cut	wide	1	0	0		0	224	14880
+italian_northern_uguccione_libro	per_cut	wide	2	0	0		0	224	14880
+italian_northern_uguccione_libro	per_cut	wide	3	0	0		0	224	14880
+italian_northern_uguccione_libro	per_cut	signs	0	0	0		0	224	13250
+italian_northern_uguccione_libro	per_cut	signs	1	0	0		0	224	13250
+italian_northern_uguccione_libro	per_cut	signs	2	0	0		0	224	13250
+italian_northern_uguccione_libro	per_cut	signs	3	0	0		0	224	13250
+italian_northern_uguccione_libro	per_cut	two	0	0	0		0	223	11496
+italian_northern_uguccione_libro	per_cut	two	1	0	0		0	223	11492
+italian_northern_uguccione_libro	per_cut	two	2	0	0		0	223	11492
+italian_northern_uguccione_libro	per_cut	two	3	0	0		0	223	11492
+italian_northern_uguccione_libro	per_cut	two_raw	0	0	0		0	223	13123
+italian_northern_uguccione_libro	per_cut	two_raw	1	0	0		0	223	13119
+italian_northern_uguccione_libro	per_cut	two_raw	2	0	0		0	223	13119
+italian_northern_uguccione_libro	per_cut	two_raw	3	0	0		0	223	13119
+italian_northern_uguccione_libro	per_cut	slice_raw	0	0	0		0	223	12952
+italian_northern_uguccione_libro	per_cut	slice_raw	1	0	0		0	223	12952
+italian_northern_uguccione_libro	per_cut	slice_raw	2	0	0		0	223	12952
+italian_northern_uguccione_libro	per_cut	slice_raw	3	0	0		0	223	12952
+italian_northern_uguccione_libro	per_cut	slice	0	0	0		0	223	11325
+italian_northern_uguccione_libro	per_cut	slice	1	0	0		0	223	11325
+italian_northern_uguccione_libro	per_cut	slice	2	0	0		0	223	11325
+italian_northern_uguccione_libro	per_cut	slice	3	0	0		0	223	11325
+italian_northern_uguccione_libro	any	slice	0	0	0		0	264	19807
+italian_northern_uguccione_libro	any	slice	1	0	0		0	264	19807
+italian_northern_uguccione_libro	any	slice	2	0	0		0	264	19807
+italian_northern_uguccione_libro	any	slice	3	0	0		0	264	19807
+italian_northern_uguccione_libro	short_at_most_0	slice	3	0	0		0	19	4164
+italian_northern_uguccione_libro	short_at_most_1	slice	3	0	0		0	223	12878
+italian_northern_uguccione_libro	short_at_most_2	slice	3	0	0		0	264	18807
+italian_northern_uguccione_libro	only_short	slice	3	0	0		0	41	1000
+italian_northern_uguccione_libro	two_routes	slice	3	0	0		0	264	0
+italian_northern_uguccione_libro	without_kee	wide	3	0	0		0	19	4602
+italian_novellino	calibration	wide	0	0	0		0	1731	301227
+italian_novellino	calibration	wide	3	0	0		0	1731	301227
+italian_novellino	calibration	slice_raw	0	0	0		0	1731	234008
+italian_novellino	calibration	slice_raw	3	0	0		0	1731	234008
+italian_novellino	per_cut	wide	0	0	0		0	1889	388489
+italian_novellino	per_cut	wide	1	0	0		0	1889	388489
+italian_novellino	per_cut	wide	2	0	0		0	1889	388489
+italian_novellino	per_cut	wide	3	0	0		0	1889	388489
+italian_novellino	per_cut	signs	0	0	0		0	1889	362449
+italian_novellino	per_cut	signs	1	0	0		0	1889	362449
+italian_novellino	per_cut	signs	2	0	0		0	1889	362449
+italian_novellino	per_cut	signs	3	0	0		0	1889	362449
+italian_novellino	per_cut	two	0	0	0		0	1888	293857
+italian_novellino	per_cut	two	1	0	0		0	1888	293857
+italian_novellino	per_cut	two	2	0	0		0	1888	293857
+italian_novellino	per_cut	two	3	0	0		0	1888	293857
+italian_novellino	per_cut	two_raw	0	0	0		0	1888	319897
+italian_novellino	per_cut	two_raw	1	0	0		0	1888	319897
+italian_novellino	per_cut	two_raw	2	0	0		0	1888	319897
+italian_novellino	per_cut	two_raw	3	0	0		0	1888	319897
+italian_novellino	per_cut	slice_raw	0	0	0		0	1888	301863
+italian_novellino	per_cut	slice_raw	1	0	0		0	1888	301863
+italian_novellino	per_cut	slice_raw	2	0	0		0	1888	301863
+italian_novellino	per_cut	slice_raw	3	0	0		0	1888	301863
+italian_novellino	per_cut	slice	0	0	0		0	1888	275823
+italian_novellino	per_cut	slice	1	0	0		0	1888	275823
+italian_novellino	per_cut	slice	2	0	0		0	1888	275823
+italian_novellino	per_cut	slice	3	0	0		0	1888	275823
+italian_novellino	any	slice	0	0	0		0	2133	414205
+italian_novellino	any	slice	1	0	0		0	2133	414205
+italian_novellino	any	slice	2	0	0		0	2133	414205
+italian_novellino	any	slice	3	0	0		0	2133	414205
+italian_novellino	short_at_most_0	slice	3	0	0		0	775	137739
+italian_novellino	short_at_most_1	slice	3	0	0		0	1912	323000
+italian_novellino	short_at_most_2	slice	3	0	0		0	2133	403519
+italian_novellino	only_short	slice	3	0	0		0	221	10686
+italian_novellino	two_routes	slice	3	0	0		0	2133	0
+italian_novellino	without_kee	wide	3	0	0		0	751	166060
+italian_rusio_mascalcia_siciliano	calibration	wide	0	1	3	uco or bla	0	105	10413
+italian_rusio_mascalcia_siciliano	calibration	wide	3	1	3	del cauall el	0	4449	670561
+italian_rusio_mascalcia_siciliano	calibration	slice_raw	0	0	0		0	4487	540687
+italian_rusio_mascalcia_siciliano	calibration	slice_raw	3	0	0		0	4487	540687
+italian_rusio_mascalcia_siciliano	per_cut	wide	0	1	3	uco or bla	0	113	13660
+italian_rusio_mascalcia_siciliano	per_cut	wide	1	1	3	del lesion ll	0	4887	893678
+italian_rusio_mascalcia_siciliano	per_cut	wide	2	1	3	del cauall el	0	4906	898317
+italian_rusio_mascalcia_siciliano	per_cut	wide	3	1	3	del cauall el	0	4906	898317
+italian_rusio_mascalcia_siciliano	per_cut	signs	0	1	3	uco or bla	0	113	13411
+italian_rusio_mascalcia_siciliano	per_cut	signs	1	1	3	del cauall del	0	4906	834524
+italian_rusio_mascalcia_siciliano	per_cut	signs	2	1	3	del cauall del	0	4906	834524
+italian_rusio_mascalcia_siciliano	per_cut	signs	3	1	3	del cauall del	0	4906	834524
+italian_rusio_mascalcia_siciliano	per_cut	two	0	1	3	del cauall de	0	4904	690604
+italian_rusio_mascalcia_siciliano	per_cut	two	1	0	0		0	4951	700698
+italian_rusio_mascalcia_siciliano	per_cut	two	2	0	0		0	4951	700698
+italian_rusio_mascalcia_siciliano	per_cut	two	3	0	0		0	4951	700698
+italian_rusio_mascalcia_siciliano	per_cut	two_raw	0	1	3	de ucaual ude	0	4904	754376
+italian_rusio_mascalcia_siciliano	per_cut	two_raw	1	0	0		0	4951	764788
+italian_rusio_mascalcia_siciliano	per_cut	two_raw	2	0	0		0	4951	764788
+italian_rusio_mascalcia_siciliano	per_cut	two_raw	3	0	0		0	4951	764788
+italian_rusio_mascalcia_siciliano	per_cut	slice_raw	0	0	0		0	4951	725968
+italian_rusio_mascalcia_siciliano	per_cut	slice_raw	1	0	0		0	4951	725968
+italian_rusio_mascalcia_siciliano	per_cut	slice_raw	2	0	0		0	4951	725968
+italian_rusio_mascalcia_siciliano	per_cut	slice_raw	3	0	0		0	4951	725968
+italian_rusio_mascalcia_siciliano	per_cut	slice	0	0	0		0	4951	661878
+italian_rusio_mascalcia_siciliano	per_cut	slice	1	0	0		0	4951	661878
+italian_rusio_mascalcia_siciliano	per_cut	slice	2	0	0		0	4951	661878
+italian_rusio_mascalcia_siciliano	per_cut	slice	3	0	0		0	4951	661878
+italian_rusio_mascalcia_siciliano	any	slice	0	1	3	el cau ll	0	639	141302
+italian_rusio_mascalcia_siciliano	any	slice	1	0	0		0	5525	993101
+italian_rusio_mascalcia_siciliano	any	slice	2	0	0		0	5525	993101
+italian_rusio_mascalcia_siciliano	any	slice	3	0	0		0	5525	993101
+italian_rusio_mascalcia_siciliano	short_at_most_0	slice	3	0	0		0	1855	330852
+italian_rusio_mascalcia_siciliano	short_at_most_1	slice	3	0	0		0	5011	775440
+italian_rusio_mascalcia_siciliano	short_at_most_2	slice	3	0	0		0	5525	967623
+italian_rusio_mascalcia_siciliano	only_short	slice	3	0	0		0	514	25478
+italian_rusio_mascalcia_siciliano	two_routes	slice	3	0	0		0	5525	0
+italian_rusio_mascalcia_siciliano	without_kee	wide	3	1	3	del cauall del	0	1761	378437
+italian_sacchetti_trecentonovelle	calibration	wide	0	0	0		8	12564	1252944
+italian_sacchetti_trecentonovelle	calibration	wide	3	0	0		8	12564	1252944
+italian_sacchetti_trecentonovelle	calibration	slice_raw	0	0	0		8	12564	1090307
+italian_sacchetti_trecentonovelle	calibration	slice_raw	3	0	0		8	12564	1090307
+italian_sacchetti_trecentonovelle	per_cut	wide	0	1	3	an ass che	4	4365	566496
+italian_sacchetti_trecentonovelle	per_cut	wide	1	0	0		8	13654	1580645
+italian_sacchetti_trecentonovelle	per_cut	wide	2	0	0		8	13654	1580645
+italian_sacchetti_trecentonovelle	per_cut	wide	3	0	0		8	13654	1580645
+italian_sacchetti_trecentonovelle	per_cut	signs	0	1	3	an ass che	4	4365	517495
+italian_sacchetti_trecentonovelle	per_cut	signs	1	0	0		8	13654	1445438
+italian_sacchetti_trecentonovelle	per_cut	signs	2	0	0		8	13654	1445438
+italian_sacchetti_trecentonovelle	per_cut	signs	3	0	0		8	13654	1445438
+italian_sacchetti_trecentonovelle	per_cut	two	0	0	0		8	13654	1303213
+italian_sacchetti_trecentonovelle	per_cut	two	1	0	0		8	13654	1303213
+italian_sacchetti_trecentonovelle	per_cut	two	2	0	0		8	13654	1303213
+italian_sacchetti_trecentonovelle	per_cut	two	3	0	0		8	13654	1303213
+italian_sacchetti_trecentonovelle	per_cut	two_raw	0	0	0		8	13654	1438148
+italian_sacchetti_trecentonovelle	per_cut	two_raw	1	0	0		8	13654	1438148
+italian_sacchetti_trecentonovelle	per_cut	two_raw	2	0	0		8	13654	1438148
+italian_sacchetti_trecentonovelle	per_cut	two_raw	3	0	0		8	13654	1438148
+italian_sacchetti_trecentonovelle	per_cut	slice_raw	0	0	0		8	13654	1373719
+italian_sacchetti_trecentonovelle	per_cut	slice_raw	1	0	0		8	13654	1373719
+italian_sacchetti_trecentonovelle	per_cut	slice_raw	2	0	0		8	13654	1373719
+italian_sacchetti_trecentonovelle	per_cut	slice_raw	3	0	0		8	13654	1373719
+italian_sacchetti_trecentonovelle	per_cut	slice	0	0	0		8	13654	1238784
+italian_sacchetti_trecentonovelle	per_cut	slice	1	0	0		8	13654	1238784
+italian_sacchetti_trecentonovelle	per_cut	slice	2	0	0		8	13654	1238784
+italian_sacchetti_trecentonovelle	per_cut	slice	3	0	0		8	13654	1238784
+italian_sacchetti_trecentonovelle	any	slice	0	0	0		8	15426	1883616
+italian_sacchetti_trecentonovelle	any	slice	1	0	0		8	15426	1883616
+italian_sacchetti_trecentonovelle	any	slice	2	0	0		8	15426	1883616
+italian_sacchetti_trecentonovelle	any	slice	3	0	0		8	15426	1883616
+italian_sacchetti_trecentonovelle	short_at_most_0	slice	3	0	0		4	5141	590367
+italian_sacchetti_trecentonovelle	short_at_most_1	slice	3	0	0		8	13795	1438755
+italian_sacchetti_trecentonovelle	short_at_most_2	slice	3	0	0		8	15426	1829646
+italian_sacchetti_trecentonovelle	only_short	slice	3	0	0		4	1631	53970
+italian_sacchetti_trecentonovelle	two_routes	slice	3	0	0		8	15426	0
+italian_sacchetti_trecentonovelle	without_kee	wide	3	0	0		4	5000	633081
+italian_zambrini_cura_degli_occhi_pietro_spano	calibration	wide	0	0	0		0	511	93352
+italian_zambrini_cura_degli_occhi_pietro_spano	calibration	wide	3	0	0		0	511	93352
+italian_zambrini_cura_degli_occhi_pietro_spano	calibration	slice_raw	0	0	0		0	510	75643
+italian_zambrini_cura_degli_occhi_pietro_spano	calibration	slice_raw	3	0	0		0	510	75643
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	wide	0	0	0		0	542	116342
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	wide	1	0	0		0	542	116342
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	wide	2	0	0		0	542	116342
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	wide	3	0	0		0	542	116342
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	signs	0	0	0		0	542	110413
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	signs	1	0	0		0	542	110413
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	signs	2	0	0		0	542	110413
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	signs	3	0	0		0	542	110413
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two	0	0	0		0	541	94457
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two	1	0	0		0	541	94457
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two	2	0	0		0	541	94457
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two	3	0	0		0	541	94457
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two_raw	0	0	0		0	541	100386
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two_raw	1	0	0		0	541	100386
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two_raw	2	0	0		0	541	100386
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	two_raw	3	0	0		0	541	100386
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice_raw	0	0	0		0	541	94255
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice_raw	1	0	0		0	541	94255
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice_raw	2	0	0		0	541	94255
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice_raw	3	0	0		0	541	94255
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice	0	0	0		0	541	88334
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice	1	0	0		0	541	88334
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice	2	0	0		0	541	88334
+italian_zambrini_cura_degli_occhi_pietro_spano	per_cut	slice	3	0	0		0	541	88334
+italian_zambrini_cura_degli_occhi_pietro_spano	any	slice	0	1	3	ll oc hi	0	517	88454
+italian_zambrini_cura_degli_occhi_pietro_spano	any	slice	1	1	3	ll oc hi	0	517	88454
+italian_zambrini_cura_degli_occhi_pietro_spano	any	slice	2	1	3	ll oc hi	0	517	88454
+italian_zambrini_cura_degli_occhi_pietro_spano	any	slice	3	0	0		0	609	132268
+italian_zambrini_cura_degli_occhi_pietro_spano	short_at_most_0	slice	3	0	0		0	210	44597
+italian_zambrini_cura_degli_occhi_pietro_spano	short_at_most_1	slice	3	0	0		0	546	103499
+italian_zambrini_cura_degli_occhi_pietro_spano	short_at_most_2	slice	3	0	0		0	609	128908
+italian_zambrini_cura_degli_occhi_pietro_spano	only_short	slice	3	0	0		0	63	3360
+italian_zambrini_cura_degli_occhi_pietro_spano	two_routes	slice	3	0	0		0	609	0
+italian_zambrini_cura_degli_occhi_pietro_spano	without_kee	wide	3	0	0		0	205	48783

@@ -1,0 +1,256 @@
+mask	subset	n	assignments	minimal	sides0	best0	sides1	best1
+1	qokedy	1	3458	0	60	f78r	57	f78r
+2	qokeedy	1	402	0	52	f108v	48	f108v
+4	kedy	1	34944	0	19	f78r	11	f78r
+8	okeedy	1	5026	0	43	f108r	34	f84v
+16	okedy	1	168168	0	40	f84v	36	f108r
+32	dy	1	556920	0	105	f75r	39	f75r
+64	qoky	1	556920	0	62	f83r	44	f75v
+128	or	1	567840	0	113	f86v6	71	f86v5
+3	qokedy qokeedy	2	16	0	44	f108r	39	f108r
+5	qokedy kedy	2	2002	0	16	f78r	9	f78r
+6	qokeedy kedy	2	110	0	15	f78r	9	f78r
+9	qokedy okeedy	2	162	0	33	f108r	26	f84v
+10	qokeedy okeedy	2	76	0	32	f108r	25	f108v
+12	kedy okeedy	2	1316	0	12	f84v	6	f78r
+17	qokedy okedy	2	1976	0	34	f108r	30	f108r
+18	qokeedy okedy	2	240	0	26	f108r	22	f108r
+20	kedy okedy	2	16068	0	13	f84v	9	f78r
+24	okeedy okedy	2	2892	0	27	f108r	22	f84v
+33	qokedy dy	2	3458	0	31	f75r	15	f75r
+34	qokeedy dy	2	396	0	30	f75r	12	f75r
+36	kedy dy	2	34762	0	13	f78r	3	f80v
+40	okeedy dy	2	4973	0	21	f84v	10	f84v
+48	okedy dy	2	160160	0	20	f84v	9	f84v
+65	qokedy qoky	2	3458	0	31	f83r	22	f75v
+66	qokeedy qoky	2	383	0	31	f83r	23	f83r
+68	kedy qoky	2	34580	0	11	f84v	4	f80v
+72	okeedy qoky	2	4619	0	25	f84v	17	f84v
+80	okedy qoky	2	139854	0	21	f84v	16	f84v
+96	dy qoky	2	445536	0	43	f84v	17	f84v
+129	qokedy or	2	3276	0	46	f78v	31	f78v
+130	qokeedy or	2	366	0	40	f79v	28	f80v
+132	kedy or	2	32214	0	17	f78r	9	f85r1
+136	okeedy or	2	4493	0	36	f79v	19	f84v
+144	okedy or	2	140140	0	34	f84r	21	f78v
+160	dy or	2	447720	0	58	f78r	12	f84v
+192	qoky or	2	422968	0	43	f79v	20	f86v6
+7	qokedy qokeedy kedy	3	11	0	14	f78r	7	f78r
+11	qokedy qokeedy okeedy	3	4	0	29	f108r	21	f108v
+13	qokedy kedy okeedy	3	131	0	11	f84v	5	f78r
+14	qokeedy kedy okeedy	3	26	0	10	f84v	5	f78r
+19	qokedy qokeedy okedy	3	9	0	24	f108r	19	f108r
+21	qokedy kedy okedy	3	1066	0	12	f84v	8	f78r
+22	qokeedy kedy okedy	3	67	0	10	f84v	7	f78r
+25	qokedy okeedy okedy	3	112	0	24	f108r	18	f84v
+26	qokeedy okeedy okedy	3	57	0	21	f108r	15	f108r
+28	kedy okeedy okedy	3	868	0	11	f84v	5	f78r
+35	qokedy qokeedy dy	3	16	0	25	f75r	11	f75r
+37	qokedy kedy dy	3	2002	0	11	f78r	3	f80v
+38	qokeedy kedy dy	3	107	0	11	f78r	2	f80v
+41	qokedy okeedy dy	3	162	0	15	f84v	8	f84v
+42	qokeedy okeedy dy	3	75	0	15	f84v	6	f84v
+44	kedy okeedy dy	3	1307	0	7	f84v	2	f80v
+49	qokedy okedy dy	3	1976	0	17	f84v	8	f84v
+50	qokeedy okedy dy	3	239	0	14	f84v	6	f84v
+52	kedy okedy dy	3	16029	0	7	f84v	2	f78v
+56	okeedy okedy dy	3	2882	0	13	f84v	6	f84v
+67	qokedy qokeedy qoky	3	16	0	29	f83r	19	f83r
+69	qokedy kedy qoky	3	2002	0	10	f84v	2	f80v
+70	qokeedy kedy qoky	3	110	0	10	f84v	4	f80v
+73	qokedy okeedy qoky	3	162	0	19	f84v	12	f84v
+74	qokeedy okeedy qoky	3	71	0	19	f84v	12	f84v
+76	kedy okeedy qoky	3	1307	0	8	f84v	2	f80v
+81	qokedy okedy qoky	3	1976	0	18	f84v	12	f84v
+82	qokeedy okedy qoky	3	222	0	17	f84v	12	f84v
+84	kedy okedy qoky	3	15951	0	7	f84v	2	f116r
+88	okeedy okedy qoky	3	2658	0	18	f84v	14	f84v
+97	qokedy dy qoky	3	3458	0	20	f84v	10	f84v
+98	qokeedy dy qoky	3	377	0	21	f84v	9	f84v
+100	kedy dy qoky	3	34398	0	8	f84v	1	f80v
+104	okeedy dy qoky	3	4575	0	15	f84v	8	f84v
+112	okedy dy qoky	3	135174	0	13	f84v	6	f84v
+131	qokedy qokeedy or	3	14	0	34	f79v	21	f84v
+133	qokedy kedy or	3	1820	0	15	f78r	7	f85r1
+134	qokeedy kedy or	3	107	0	14	f78r	8	f85r1
+137	qokedy okeedy or	3	145	0	29	f79v	16	f84v
+138	qokeedy okeedy or	3	69	0	29	f79v	16	f84v
+140	kedy okeedy or	3	1261	0	12	f84v	5	f80v
+145	qokedy okedy or	3	1937	0	29	f84r	17	f78v
+146	qokeedy okedy or	3	222	0	24	f84r	16	f84v
+148	kedy okedy or	3	15158	0	12	f84v	7	f85r1
+152	okeedy okedy or	3	2703	0	25	f84v	15	f84v
+161	qokedy dy or	3	3276	0	22	f78r	7	f84v
+162	qokeedy dy or	3	360	0	21	f78r	5	f84v
+164	kedy dy or	3	32032	0	12	f78r	3	f80v
+168	okeedy dy or	3	4446	0	17	f84v	6	f84v
+176	okedy dy or	3	133770	0	16	f84v	6	f84v
+193	qokedy qoky or	3	3276	0	25	f79v	12	f84v
+194	qokeedy qoky or	3	349	0	25	f79v	14	f86v6
+196	kedy qoky or	3	32032	0	11	f84v	4	f80v
+200	okeedy qoky or	3	4119	0	22	f79v	11	f84v
+208	okedy qoky or	3	116532	0	19	f84v	11	f84v
+224	dy qoky or	3	356902	0	30	f84v	5	f84v
+15	qokedy qokeedy kedy okeedy	4	3	0	10	f84v	4	f78r
+23	qokedy qokeedy kedy okedy	4	4	0	10	f84v	6	f78r
+27	qokedy qokeedy okeedy okedy	4	2	0	20	f108r	13	f108r
+29	qokedy kedy okeedy okedy	4	92	0	10	f84v	4	f78r
+30	qokeedy kedy okeedy okedy	4	21	0	9	f84v	4	f78r
+39	qokedy qokeedy kedy dy	4	11	0	10	f78r	2	f80v
+43	qokedy qokeedy okeedy dy	4	4	0	13	f84v	5	f84v
+45	qokedy kedy okeedy dy	4	131	0	7	f84v	2	f80v
+46	qokeedy kedy okeedy dy	4	25	0	6	f84v	1	f80v
+51	qokedy qokeedy okedy dy	4	9	0	13	f84v	5	f84v
+53	qokedy kedy okedy dy	4	1066	0	7	f84v	2	f78v
+54	qokeedy kedy okedy dy	4	67	0	6	f84v	1	f78v
+57	qokedy okeedy okedy dy	4	112	0	11	f84v	5	f84v
+58	qokeedy okeedy okedy dy	4	57	0	10	f84v	3	f84v
+60	kedy okeedy okedy dy	4	866	0	6	f84v	1	f34v
+71	qokedy qokeedy kedy qoky	4	11	0	10	f84v	2	f80v
+75	qokedy qokeedy okeedy qoky	4	4	0	18	f84v	10	f84v
+77	qokedy kedy okeedy qoky	4	131	0	7	f84v	1	f80v
+78	qokeedy kedy okeedy qoky	4	26	0	7	f84v	2	f80v
+83	qokedy qokeedy okedy qoky	4	9	0	16	f84v	10	f84v
+85	qokedy kedy okedy qoky	4	1066	0	6	f84v	1	f112r
+86	qokeedy kedy okedy qoky	4	67	0	6	f84v	2	f116r
+89	qokedy okeedy okedy qoky	4	112	0	15	f84v	10	f84v
+90	qokeedy okeedy okedy qoky	4	52	0	15	f84v	10	f84v
+92	kedy okeedy okedy qoky	4	867	0	7	f84v	1	f116r
+99	qokedy qokeedy dy qoky	4	16	0	19	f84v	8	f84v
+101	qokedy kedy dy qoky	4	2002	0	8	f84v	1	f80v
+102	qokeedy kedy dy qoky	4	107	0	8	f84v	1	f80v
+105	qokedy okeedy dy qoky	4	162	0	11	f84v	6	f84v
+106	qokeedy okeedy dy qoky	4	70	0	11	f84v	5	f84v
+108	kedy okeedy dy qoky	4	1298	0	5	f84v	1	f80v
+113	qokedy okedy dy qoky	4	1976	0	11	f84v	5	f84v
+114	qokeedy okedy dy qoky	4	221	0	11	f84v	4	f84v
+116	kedy okedy dy qoky	4	15912	0	4	f84v	0	-
+120	okeedy okedy dy qoky	4	2648	0	11	f84v	5	f84v
+135	qokedy qokeedy kedy or	4	9	0	14	f78r	6	f85r1
+139	qokedy qokeedy okeedy or	4	3	0	26	f79v	13	f84v
+141	qokedy kedy okeedy or	4	114	0	11	f84v	4	f80v
+142	qokeedy kedy okeedy or	4	25	0	10	f84v	4	f80v
+147	qokedy qokeedy okedy or	4	9	0	22	f84r	13	f84v
+149	qokedy kedy okedy or	4	1027	0	11	f84v	6	f85r1
+150	qokeedy kedy okedy or	4	66	0	10	f84v	6	f85r1
+153	qokedy okeedy okedy or	4	102	0	23	f84v	13	f84v
+154	qokeedy okeedy okedy or	4	55	0	21	f84v	12	f84v
+156	kedy okeedy okedy or	4	847	0	11	f84v	4	f78r
+163	qokedy qokeedy dy or	4	14	0	17	f78r	4	f84v
+165	qokedy kedy dy or	4	1820	0	11	f78r	3	f80v
+166	qokeedy kedy dy or	4	104	0	10	f78r	2	f80v
+169	qokedy okeedy dy or	4	145	0	13	f84v	5	f84v
+170	qokeedy okeedy dy or	4	68	0	13	f84v	4	f84v
+172	kedy okeedy dy or	4	1252	0	7	f84v	2	f80v
+177	qokedy okedy dy or	4	1937	0	14	f84v	5	f84v
+178	qokeedy okedy dy or	4	221	0	12	f84v	4	f84v
+180	kedy okedy dy or	4	15119	0	7	f84v	2	f78v
+184	okeedy okedy dy or	4	2694	0	12	f84v	5	f84v
+195	qokedy qokeedy qoky or	4	14	0	23	f79v	10	f84v
+197	qokedy kedy qoky or	4	1820	0	10	f84v	2	f80v
+198	qokeedy kedy qoky or	4	107	0	10	f84v	4	f80v
+201	qokedy okeedy qoky or	4	145	0	18	f79v	9	f84v
+202	qokeedy okeedy qoky or	4	64	0	18	f79v	10	f84v
+204	kedy okeedy qoky or	4	1253	0	8	f84v	2	f80v
+209	qokedy okedy qoky or	4	1937	0	17	f84v	9	f84v
+210	qokeedy okedy qoky or	4	206	0	16	f84v	10	f84v
+212	kedy okedy qoky or	4	15067	0	7	f84v	2	f116r
+216	okeedy okedy qoky or	4	2479	0	17	f84v	10	f84v
+225	qokedy dy qoky or	4	3276	0	15	f84v	4	f84v
+226	qokeedy dy qoky or	4	343	0	16	f84v	4	f84v
+228	kedy dy qoky or	4	31850	0	8	f84v	1	f80v
+232	okeedy dy qoky or	4	4081	0	13	f84v	5	f84v
+240	okedy dy qoky or	4	113165	0	11	f84v	4	f84v
+31	qokedy qokeedy kedy okeedy okedy	5	1	0	9	f84v	3	f78r
+47	qokedy qokeedy kedy okeedy dy	5	3	0	6	f84v	1	f80v
+55	qokedy qokeedy kedy okedy dy	5	4	0	6	f84v	1	f78v
+59	qokedy qokeedy okeedy okedy dy	5	2	0	9	f84v	2	f84v
+61	qokedy kedy okeedy okedy dy	5	92	0	6	f84v	1	f34v
+62	qokeedy kedy okeedy okedy dy	5	21	0	5	f84v	0	-
+79	qokedy qokeedy kedy okeedy qoky	5	3	0	7	f84v	1	f80v
+87	qokedy qokeedy kedy okedy qoky	5	4	0	6	f84v	1	f112r
+91	qokedy qokeedy okeedy okedy qoky	5	2	0	14	f84v	8	f84v
+93	qokedy kedy okeedy okedy qoky	5	92	0	6	f84v	0	-
+94	qokeedy kedy okeedy okedy qoky	5	21	0	6	f84v	1	f116r
+103	qokedy qokeedy kedy dy qoky	5	11	0	8	f84v	1	f80v
+107	qokedy qokeedy okeedy dy qoky	5	4	0	10	f84v	4	f84v
+109	qokedy kedy okeedy dy qoky	5	131	0	5	f84v	1	f80v
+110	qokeedy kedy okeedy dy qoky	5	25	0	5	f84v	1	f80v
+115	qokedy qokeedy okedy dy qoky	5	9	0	10	f84v	3	f84v
+117	qokedy kedy okedy dy qoky	5	1066	0	4	f84v	0	-
+118	qokeedy kedy okedy dy qoky	5	67	0	4	f84v	0	-
+121	qokedy okeedy okedy dy qoky	5	112	0	9	f84v	4	f84v
+122	qokeedy okeedy okedy dy qoky	5	52	0	9	f84v	3	f84v
+124	kedy okeedy okedy dy qoky	5	865	0	4	f84v	0	-
+143	qokedy qokeedy kedy okeedy or	5	2	0	10	f84v	3	f80v
+151	qokedy qokeedy kedy okedy or	5	4	0	10	f84v	5	f85r1
+155	qokedy qokeedy okeedy okedy or	5	2	0	20	f84v	10	f84v
+157	qokedy kedy okeedy okedy or	5	82	0	10	f84v	3	f78r
+158	qokeedy kedy okeedy okedy or	5	21	0	9	f84v	3	f78r
+167	qokedy qokeedy kedy dy or	5	9	0	10	f78r	2	f80v
+171	qokedy qokeedy okeedy dy or	5	3	0	11	f84v	3	f84v
+173	qokedy kedy okeedy dy or	5	114	0	7	f84v	2	f80v
+174	qokeedy kedy okeedy dy or	5	24	0	6	f84v	1	f80v
+179	qokedy qokeedy okedy dy or	5	9	0	11	f84v	3	f84v
+181	qokedy kedy okedy dy or	5	1027	0	7	f84v	2	f78v
+182	qokeedy kedy okedy dy or	5	66	0	6	f84v	1	f78v
+185	qokedy okeedy okedy dy or	5	102	0	11	f84v	4	f84v
+186	qokeedy okeedy okedy dy or	5	55	0	10	f84v	3	f84v
+188	kedy okeedy okedy dy or	5	845	0	6	f84v	1	f34v
+199	qokedy qokeedy kedy qoky or	5	9	0	10	f84v	2	f80v
+203	qokedy qokeedy okeedy qoky or	5	3	0	17	f79v	8	f84v
+205	qokedy kedy okeedy qoky or	5	114	0	7	f84v	1	f80v
+206	qokeedy kedy okeedy qoky or	5	25	0	7	f84v	2	f80v
+211	qokedy qokeedy okedy qoky or	5	9	0	15	f84v	8	f84v
+213	qokedy kedy okedy qoky or	5	1027	0	6	f84v	1	f112r
+214	qokeedy kedy okedy qoky or	5	66	0	6	f84v	2	f116r
+217	qokedy okeedy okedy qoky or	5	102	0	15	f84v	8	f84v
+218	qokeedy okeedy okedy qoky or	5	50	0	15	f84v	9	f84v
+220	kedy okeedy okedy qoky or	5	846	0	7	f84v	1	f116r
+227	qokedy qokeedy dy qoky or	5	14	0	14	f84v	3	f84v
+229	qokedy kedy dy qoky or	5	1820	0	8	f84v	1	f80v
+230	qokeedy kedy dy qoky or	5	104	0	8	f84v	1	f80v
+233	qokedy okeedy dy qoky or	5	145	0	10	f84v	4	f84v
+234	qokeedy okeedy dy qoky or	5	63	0	10	f84v	4	f84v
+236	kedy okeedy dy qoky or	5	1244	0	5	f84v	1	f80v
+241	qokedy okedy dy qoky or	5	1937	0	10	f84v	3	f84v
+242	qokeedy okedy dy qoky or	5	205	0	10	f84v	3	f84v
+244	kedy okedy dy qoky or	5	15028	0	4	f84v	0	-
+248	okeedy okedy dy qoky or	5	2470	0	10	f84v	4	f84v
+63	qokedy qokeedy kedy okeedy okedy dy	6	1	0	5	f84v	0	-
+95	qokedy qokeedy kedy okeedy okedy qoky	6	1	0	6	f84v	0	-
+111	qokedy qokeedy kedy okeedy dy qoky	6	3	0	5	f84v	1	f80v
+119	qokedy qokeedy kedy okedy dy qoky	6	4	0	4	f84v	0	-
+123	qokedy qokeedy okeedy okedy dy qoky	6	2	0	8	f84v	2	f84v
+125	qokedy kedy okeedy okedy dy qoky	6	92	0	4	f84v	0	-
+126	qokeedy kedy okeedy okedy dy qoky	6	21	0	4	f84v	0	-
+159	qokedy qokeedy kedy okeedy okedy or	6	1	0	9	f84v	2	f78r
+175	qokedy qokeedy kedy okeedy dy or	6	2	0	6	f84v	1	f80v
+183	qokedy qokeedy kedy okedy dy or	6	4	0	6	f84v	1	f78v
+187	qokedy qokeedy okeedy okedy dy or	6	2	0	9	f84v	2	f84v
+189	qokedy kedy okeedy okedy dy or	6	82	0	6	f84v	1	f34v
+190	qokeedy kedy okeedy okedy dy or	6	21	0	5	f84v	0	-
+207	qokedy qokeedy kedy okeedy qoky or	6	2	0	7	f84v	1	f80v
+215	qokedy qokeedy kedy okedy qoky or	6	4	0	6	f84v	1	f112r
+219	qokedy qokeedy okeedy okedy qoky or	6	2	0	14	f84v	7	f84v
+221	qokedy kedy okeedy okedy qoky or	6	82	0	6	f84v	0	-
+222	qokeedy kedy okeedy okedy qoky or	6	21	0	6	f84v	1	f116r
+231	qokedy qokeedy kedy dy qoky or	6	9	0	8	f84v	1	f80v
+235	qokedy qokeedy okeedy dy qoky or	6	3	0	9	f84v	3	f84v
+237	qokedy kedy okeedy dy qoky or	6	114	0	5	f84v	1	f80v
+238	qokeedy kedy okeedy dy qoky or	6	24	0	5	f84v	1	f80v
+243	qokedy qokeedy okedy dy qoky or	6	9	0	9	f84v	2	f84v
+245	qokedy kedy okedy dy qoky or	6	1027	0	4	f84v	0	-
+246	qokeedy kedy okedy dy qoky or	6	66	0	4	f84v	0	-
+249	qokedy okeedy okedy dy qoky or	6	102	0	9	f84v	3	f84v
+250	qokeedy okeedy okedy dy qoky or	6	50	0	9	f84v	3	f84v
+252	kedy okeedy okedy dy qoky or	6	844	0	4	f84v	0	-
+127	qokedy qokeedy kedy okeedy okedy dy qoky	7	1	0	4	f84v	0	-
+191	qokedy qokeedy kedy okeedy okedy dy or	7	1	0	5	f84v	0	-
+223	qokedy qokeedy kedy okeedy okedy qoky or	7	1	0	6	f84v	0	-
+239	qokedy qokeedy kedy okeedy dy qoky or	7	2	0	5	f84v	1	f80v
+247	qokedy qokeedy kedy okedy dy qoky or	7	4	0	4	f84v	0	-
+251	qokedy qokeedy okeedy okedy dy qoky or	7	2	0	8	f84v	2	f84v
+253	qokedy kedy okeedy okedy dy qoky or	7	82	0	4	f84v	0	-
+254	qokeedy kedy okeedy okedy dy qoky or	7	21	0	4	f84v	0	-
+255	qokedy qokeedy kedy okeedy okedy dy qoky or	8	1	0	4	f84v	0	-

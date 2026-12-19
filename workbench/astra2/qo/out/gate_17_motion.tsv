@@ -1,0 +1,13 @@
+inventory	mode	movement	tried	passed	keys	row	home	after	gap	table
+17	q	normal	12767	0	0					
+17	q	return	217039	0	0					
+17	q	gap	217039	0	0					
+17	q	both	3689663	0	0					
+17	qo	normal	12767	0	0					
+17	qo	return	217039	0	0					
+17	qo	gap	217039	0	0					
+17	qo	both	3689663	0	0					
+17	free	normal	12767	1	1	200	11	11	0	a7 aiin1 ch11 d17 e10 k16 l4 m5 o12 r13 s8 sh14 t15 y2 f6 x3 v9
+17	free	return	217039	5	5	4	16	12	0	a7 aiin1 ch11 d16 e10 k12 l14 m5 o17 r4 s13 sh8 t15 y2 f6 x3 v9
+17	free	gap	217039	4	4	199	4	4	16	a7 aiin8 ch11 d17 e10 k16 l4 m5 o12 r13 s1 sh14 t15 y2 f6 x3 v9
+17	free	both	3689663	85	84	4	16	12	0	a7 aiin1 ch11 d16 e10 k12 l14 m5 o17 r4 s13 sh8 t15 y2 f6 x3 v9

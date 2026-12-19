@@ -1,0 +1,21 @@
+mode	k	after	minimum	hits	books	tree	sum_ok	forced_sum	target	forced_target
+source	k	e d y	0	0	0	0	0	0	0	0
+source	k	e d y	56	0	0	0	0	0	0	0
+source	k	e dy	0	0	0	0	0	0	0	0
+source	k	e dy	56	0	0	0	0	0	0	0
+source	ke	d y	0	0	0	0	0	0	0	0
+source	ke	d y	56	0	0	0	0	0	0	0
+source	ke	dy	0	316	32	169	104	95	70	65
+source	ke	dy	56	276	31	149	94	85	64	59
+source	ked	y	0	316	32	169	104	95	93	87
+source	ked	y	56	276	31	149	94	85	84	78
+shuffled	k	e d y	0	0	0	0	0	0	0	0
+shuffled	k	e d y	56	0	0	0	0	0	0	0
+shuffled	k	e dy	0	0	0	0	0	0	0	0
+shuffled	k	e dy	56	0	0	0	0	0	0	0
+shuffled	ke	d y	0	0	0	0	0	0	0	0
+shuffled	ke	d y	56	0	0	0	0	0	0	0
+shuffled	ke	dy	0	20	9	9	5	5	3	3
+shuffled	ke	dy	56	20	9	9	5	5	3	3
+shuffled	ked	y	0	20	9	9	5	5	3	3
+shuffled	ked	y	56	20	9	9	5	5	3	3

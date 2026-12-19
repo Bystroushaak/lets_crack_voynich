@@ -1,0 +1,33 @@
+locus	start	end	text	size	ordinary	half	aligned	choices	mask
+f58v.20	4	6	qokeey otal chol	3	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f75v.45	8	10	qokeey qokeey otey	3	0	0	0	24	0x22401120000000000224011200000000002240112000000000022401120000
+f75v.45	9	10	qokeey otey	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f79v.24	6	8	chedy qokeey oteey	3	0	1	1	96	0x3f7c5fbe2000000003f7c5fbe2000000003f7c5fbe2000000003f7c5fbe20000
+f79v.24	7	8	qokeey oteey	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f80r.37	1	7	sol olkeeey otar orchey qokeey ltalor olor	7	0	0	0	48	0x4689234480000000046892344800000000468923448000000004689234480000
+f80r.37	2	7	olkeeey otar orchey qokeey ltalor olor	6	0	0	0	64	0x46ad235680000000046ad235680000000046ad235680000000046ad235680000
+f80r.37	3	7	otar orchey qokeey ltalor olor	5	0	0	0	88	0x67ad73d6a0000000067ad73d6a0000000067ad73d6a0000000067ad73d6a0000
+f80r.37	4	7	orchey qokeey ltalor olor	4	0	0	0	104	0x77af7bd7a0000000077af7bd7a0000000077af7bd7a0000000077af7bd7a0000
+f82r.24	4	9	sal raiin qokeey lkeey qokeey raiin	6	1	1	1	264	0xffffff7fffbffffffffffff7fffbffffffffffff7fffbffffffffffff7fffbffffff
+f82r.24	4	10	sal raiin qokeey lkeey qokeey raiin ydy	7	1	1	1	264	0xffffff7fffbffffffffffff7fffbffffffffffff7fffbffffffffffff7fffbffffff
+f82r.30	4	7	qoteey shedy qokeey lshedy	4	1	1	1	264	0xffffffeffff7fffffffffffeffff7fffffffffffeffff7fffffffffffeffff7fffff
+f82r.30	4	8	qoteey shedy qokeey lshedy qokeedy	5	1	1	1	264	0xffffffeffff7fffffffffffeffff7fffffffffffeffff7fffffffffffeffff7fffff
+f83v.7	1	2	qokeey oteey	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f83v.14	5	6	qolchdy qol	2	0	0	1	136	0xffffffffffffffffffffffffffffffffff0000000000000000000000000000000000
+f83v.14	5	7	qolchdy qol rchedy	3	0	0	1	136	0xffffffffffffffffffffffffffffffffff0000000000000000000000000000000000
+f83v.14	5	8	qolchdy qol rchedy cheol	4	0	0	1	136	0xffffffffffffffffffffffffffffffffff0000000000000000000000000000000000
+f84r.13	2	4	chedy qokeey otedy	3	0	1	1	96	0x3f7c5fbe2000000003f7c5fbe2000000003f7c5fbe2000000003f7c5fbe20000
+f84r.13	3	4	qokeey otedy	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f84v.5	1	2	qokeey oteedy	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f84v.5	1	3	qokeey oteedy shedy	3	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f100r.13	3	4	qokeey oteey	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f102r2.10	8	8	qkeeey	1	1	1	1	136	0xfffffffffffffffff0000000000000000000000000000000000fffffffffffffffff
+f107v.12	1	3	qokeey lcheol chol	3	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f111v.6	3	7	oteedy cheal qokeey lkeey chol	5	0	1	1	72	0xbb645db2000000000bb645db2000000000bb645db2000000000bb645db20000
+f111v.6	4	7	cheal qokeey lkeey chol	4	0	1	1	112	0x7bfe7dff2000000007bfe7dff2000000007bfe7dff2000000007bfe7dff20000
+f111v.6	5	7	qokeey lkeey chol	3	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f112r.11	4	5	qokeey otey	2	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f112r.11	4	6	qokeey otey qokeey	3	0	1	1	136	0x7fffffffe000000007fffffffe000000007fffffffe000000007fffffffe0000
+f114v.33	2	6	sheey oaiin sheol qoteey qokeeedy	5	1	1	1	264	0xfffffffdfffeffffffffffffdfffeffffffffffffdfffeffffffffffffdfffefffff
+f114v.33	3	6	oaiin sheol qoteey qokeeedy	4	1	1	1	264	0xfffffffdfffeffffffffffffdfffeffffffffffffdfffeffffffffffffdfffefffff
+f114v.33	4	6	sheol qoteey qokeeedy	3	1	1	1	264	0xfffffffdfffeffffffffffffdfffeffffffffffffdfffeffffffffffffdfffefffff

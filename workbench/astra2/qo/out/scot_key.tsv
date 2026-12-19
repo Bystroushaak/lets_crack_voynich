@@ -1,0 +1,56 @@
+family	case	word	compulsory	home	fixed_write	same_write	near_write	any_write	fixed_prefix	same_prefix	near_prefix	any_prefix
+Scot	1		0	13	0	0	1	1	0	0	0	0
+Scot	2	item	0	13	0	0	1	1	0	0	0	0
+Scot	3	survivors	0	13	0	0	0	0	0	0	0	0
+Scot	4	animalium	0	9	1	1	1	1	0	0	0	1
+Scot	5		0	11	0	1	1	1	0	1	1	1
+Scot	6		1	11	0	1	1	1	0	1	1	1
+Scot	7		1	11	0	1	1	1	0	1	1	1
+Scot	8		1	11	0	1	1	1	0	1	1	1
+Scot	9		1	14	0	0	0	0	0	0	0	0
+Scot	10		1	14	0	0	0	0	0	0	0	0
+Scot	11		1	14	0	0	0	0	0	0	0	0
+Scot	12		1	14	0	0	0	0	0	0	0	0
+Scot	13		1	14	0	0	0	0	0	0	0	0
+Scot	14		1	14	0	0	0	0	0	0	0	0
+Scot	15		1	14	0	0	0	0	0	0	0	0
+Scot	16		1	14	0	0	0	0	0	0	0	0
+Scot	17	habent	1	8	0	0	0	0	0	0	0	0
+Scot	18	habent	1	8	0	0	0	0	0	0	0	0
+Scot	19	habent	1	8	0	0	0	0	0	0	0	0
+Scot	20	habent	0	8	0	0	0	0	0	0	0	0
+Scot	21	habent	0	8	0	0	0	0	0	0	0	0
+Scot	22	habent	0	8	0	0	0	0	0	0	0	0
+Scot	23	habent	0	8	1	1	1	1	0	1	1	1
+Scot	24	habent	0	8	1	1	1	1	0	1	1	1
+Scot	25		0	8	1	1	1	1	0	1	1	1
+Scot	26	habent	0	8	1	1	1	1	0	1	1	1
+Scot	27		0	8	1	1	1	1	0	1	1	1
+Scot	28	habent	0	8	1	1	1	1	0	1	1	1
+Scot	29	habent	0	8	1	1	1	1	0	1	1	1
+Scot	30		0	8	1	1	1	1	0	1	1	1
+Scot	31	habent	1	8	0	0	0	0	0	0	0	0
+Scot	32	habent	1	8	0	0	0	0	0	0	0	0
+Scot	33	habent	1	8	0	0	0	0	0	0	0	0
+Scot	34	habent	0	8	0	0	0	0	0	0	0	0
+Scot	35	habent	0	8	0	0	0	0	0	0	0	0
+Scot	36	habent	0	8	0	0	0	0	0	0	0	0
+Scot	37		1	2	1	1	1	1	0	0	0	0
+Scot	38		1	2	1	1	1	1	0	0	0	0
+Scot	39		1	2	1	1	1	1	0	0	0	0
+Scot	40		1	2	1	1	1	1	0	0	0	0
+Scot	41		0	8	0	1	1	1	0	1	1	1
+Scot	42		0	8	0	1	1	1	0	1	1	1
+Scot	43		0	8	0	1	1	1	0	0	1	1
+Scot	44		0	8	0	1	1	1	0	0	1	1
+Scot	45		0	8	0	1	1	1	0	1	1	1
+Scot	46		0	8	0	1	1	1	0	1	1	1
+Scot	47		0	8	0	1	1	1	0	0	1	1
+Scot	48		0	8	0	1	1	1	0	1	1	1
+Scot	49		0	4	0	1	1	1	0	0	0	0
+Scot	50		0	4	0	1	1	1	0	0	0	0
+Scot	51		0	5	0	1	1	1	0	0	0	1
+Scot	52		0	5	0	1	1	1	0	0	0	0
+spliced	1	other94	1	3	0	1	1	1	0	0	0	0
+spliced	2	other94	1	3	0	1	1	1	0	0	0	0
+spliced	3	other181	1	3	1	1	1	1	0	0	0	0

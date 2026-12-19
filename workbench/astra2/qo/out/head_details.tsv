@@ -1,0 +1,46 @@
+page	word	tail	plus	minus	sites
+f17r	or	ol	0	1	f17r.3.2=chol+or f17r.4.4=qokol+qor
+f31r	okedy	edy	1	0	f31r.8.2=shedy+qokedy f31r.10.4=okedy+okedy f31r.10.5=okedy+qokedy
+f76r	okedy	edy	1	0	f76r.6.7=shedy+qokedy f76r.46.5=otedy+okedy
+f76v	okedy	edy	0	1	f76v.7.9=otedy+qokedy f76v.11.9=shedy+qokedy f76v.39.5=shedy+okedy f76v.41.4=chedy+qokedy
+f76v	okeedy	eedy	3	0	f76v.8.5=sheedy+qokeedy f76v.8.6=qokeedy+okeedy f76v.20.9=cheedy+qokeedy f76v.29.3=sheedy+qokeedy
+f76v	ol	edy	1	0	f76v.20.4=qokedy+ol f76v.41.6=chedy+qol
+f76v	okaiin	ey	1	0	f76v.31.7=otey+okaiin f76v.40.7=chey+qokaiin
+f77v	okal	edy	4	0	f77v.10.6=shedy+qokal f77v.12.4=qokedy+okal f77v.12.6=chedy+qokal f77v.13.8=chedy+qokal f77v.33.5=chedy+qokal
+f78r	okedy	edy	1	0	f78r.5.5=chedy+qokedy f78r.7.3=otedy+qokedy f78r.7.4=qokedy+qokedy f78r.7.7=qokedy+qokedy f78r.15.4=qokedy+okedy
+f78r	ol	edy	2	0	f78r.12.6=otedy+ol f78r.13.2=qokedy+ol f78r.40.2=shedy+qol
+f78v	ol	ey	0	1	f78v.13.5=qokey+qol f78v.22.3=shey+ol
+f79r	otain	edy	1	0	f79r.24.5=qokedy+otain f79r.41.3=shedy+qotain
+f79v	okedy	ey	1	0	f79v.8.3=qotey+okedy f79v.19.5=shey+qokedy
+f79v	okeedy	eey	1	0	f79v.9.4=sheey+qokeedy f79v.38.3=qokeey+okeedy
+f79v	okeey	edy	2	0	f79v.14.3=qokedy+okeey f79v.24.7=chedy+qokeey f79v.38.5=shedy+qokeey
+f79v	ol	eey	1	0	f79v.16.3=sheey+qol f79v.25.2=qokeey+ol
+f81r	okeedy	edy	0	1	f81r.9.3=qotedy+qokeedy f81r.18.5=shedy+okeedy
+f81r	ol	edy	2	2	f81r.12.3=tedy+ol f81r.13.4=qotedy+qol f81r.18.3=shedy+ol f81r.22.3=chedy+qol f81r.25.3=shedy+qol f81r.31.3=shedy+ol
+f84r	okedy	edy	2	0	f84r.15.4=shedy+qokedy f84r.22.6=shedy+qokedy f84r.46.6=okedy+okedy
+f84r	okain	edy	0	1	f84r.15.8=chedy+okain f84r.19.6=qotedy+qokain
+f84r	otedy	edy	0	2	f84r.17.6=tedy+qotedy f84r.25.6=shedy+otedy f84r.25.11=okedy+otedy f84r.44.2=ykedy+qotedy
+f84r	okal	edy	1	0	f84r.24.5=qokedy+okal f84r.31.5=shedy+qokal
+f84v	otedy	edy	0	1	f84v.3.3=shedy+otedy f84v.3.4=otedy+qotedy f84v.12.3=qokedy+otedy
+f84v	okedy	edy	12	3	f84v.7.4=kedy+okedy f84v.8.2=qokedy+okedy f84v.12.5=shedy+qokedy f84v.13.3=chedy+okedy f84v.14.6=otedy+okedy f84v.14.7=okedy+okedy f84v.14.8=okedy+qokedy f84v.16.13=shedy+qokedy f84v.17.8=chedy+okedy f84v.28.3=shedy+qokedy f84v.35.9=chedy+okedy
+f84v	okeedy	eedy	1	0	f84v.8.4=qokeedy+okeedy f84v.10.4=sheedy+qokeedy
+f84v	okey	edy	2	0	f84v.16.8=qokedy+qokey f84v.22.8=okedy+okey f84v.30.5=qokedy+qokey f84v.33.2=shedy+qokey f84v.36.4=kedy+okey
+f103r	okedy	edy	1	0	f103r.4.3=qokedy+okedy f103r.32.3=shedy+qokedy
+f103r	okeey	edy	3	2	f103r.4.4=okedy+qokeey f103r.13.4=qotedy+okeey f103r.15.2=qotedy+qokeey f103r.28.6=chedy+qokeey f103r.38.9=shedy+okeey f103r.46.7=shedy+qokeey f103r.53.7=chedy+qokeey
+f103r	okaiin	ey	1	0	f103r.19.5=shey+qokaiin f103r.30.4=qokey+okaiin
+f103v	okeey	eey	2	0	f103v.1.7=qokeey+qokeey f103v.4.3=cheey+qokeey f103v.4.4=qokeey+okeey f103v.26.2=yteey+qokeey f103v.35.4=ykeey+okeey
+f106r	okain	edy	0	1	f106r.25.7=shedy+okain f106r.43.5=otedy+qokain
+f108r	otal	edy	0	1	f108r.2.6=shedy+otal f108r.32.8=otedy+otal f108r.36.6=okedy+qotal
+f108r	okchedy	edy	0	1	f108r.7.3=okedy+qokchedy f108r.15.6=chedy+okchedy f108r.30.6=qokedy+okchedy
+f108r	okedy	edy	6	4	f108r.7.5=chedy+qokedy f108r.9.4=chedy+okedy f108r.18.7=chedy+qokedy f108r.26.8=qokedy+qokedy f108r.27.8=okedy+qokedy f108r.31.8=otedy+qokedy f108r.31.9=qokedy+qokedy f108r.32.6=otedy+okedy f108r.33.4=qokedy+okedy f108r.33.9=okedy+okedy
+f108r	okeey	ey	1	0	f108r.15.4=chey+qokeey f108r.37.3=qokey+okeey f108r.49.8=qokey+qokeey
+f108r	okeedy	edy	2	0	f108r.19.6=kedy+okeedy f108r.26.4=chedy+qokeedy f108r.29.8=otedy+okeedy f108r.31.4=qokedy+qokeedy
+f111r	okeey	eedy	2	0	f111r.4.3=oteedy+qokeey f111r.8.6=cheedy+qokeey f111r.20.10=qokeedy+okeey f111r.47.2=sheedy+qokeey
+f111v	okaiin	ain	0	1	f111v.15.5=otain+qokaiin f111v.36.2=shain+okaiin
+f112v	or	eey	0	1	f112v.1.8=oteey+qor f112v.3.4=sheey+or
+f112v	okaiin	edy	1	0	f112v.5.8=okedy+okaiin f112v.13.8=chedy+qokaiin
+f112v	otaiin	edy	0	1	f112v.20.6=qokedy+qotaiin f112v.25.3=shedy+otaiin
+f113v	otaiin	eey	1	0	f113v.14.4=sheey+qotaiin f113v.49.5=qokeey+otaiin
+f114v	okeedy	edy	1	0	f114v.4.7=qotedy+okeedy f114v.5.2=chedy+qokeedy
+f114v	otaiin	edaiin	1	0	f114v.10.3=chedaiin+qotaiin f114v.38.3=okedaiin+otaiin
+f116r	ol	ey	1	0	f116r.26.6=qotey+ol f116r.32.7=shey+ol f116r.49.6=chey+qol

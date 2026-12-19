@@ -1,0 +1,13 @@
+kind	test	samples	open_width	first	last
+pair	table	0	0.0		
+pair	fine	2	0.0125	202.26875	202.275
+pair	examples	30	0.1875	202.09375	202.275
+pair	both	2	0.0125	202.26875	202.275
+clip	table	0	0.0		
+clip	fine	0	0.0		
+clip	examples	0	0.0		
+clip	both	0	0.0		
+ink	table	0	0.0		
+ink	fine	0	0.0		
+ink	examples	0	0.0		
+ink	both	0	0.0		

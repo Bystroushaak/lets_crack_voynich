@@ -1,0 +1,222 @@
+book	number	line	at	body	slot	following	gap
+latin_bacon_secretum_secretorum	1	35	55242	is	3		6
+latin_bacon_secretum_secretorum	2	35	55251	is	3		72
+latin_bacon_secretum_secretorum	3	38	55326	caf	1	i	0
+latin_bacon_secretum_secretorum	4	38	55330	tulumd	2		2
+latin_bacon_secretum_secretorum	5	38	55339	is	3	o	43
+latin_bacon_secretum_secretorum	6	40	55385	caf	1	i	0
+latin_bacon_secretum_secretorum	7	40	55389	tulumd	2	e	0
+latin_bacon_secretum_secretorum	8	40	55396	caf	1	i	43
+latin_bacon_secretum_secretorum	9	42	55443	is	3		4
+latin_bacon_secretum_secretorum	10	42	55450	tulumd	2	e	54
+latin_bacon_secretum_secretorum	11	45	55511	caf	1	i	0
+latin_bacon_secretum_secretorum	12	45	55515	tulumd	2	e	38
+latin_bacon_secretum_secretorum	13	47	55560	caf	1	i	45
+latin_bacon_secretum_secretorum	14	49	55609	caf	1	i	12
+latin_bacon_secretum_secretorum	15	50	55625	is	3		43
+latin_bacon_secretum_secretorum	16	52	55671	caf	1	i	0
+latin_bacon_secretum_secretorum	17	52	55675	tulumd	2		
+latin_bernard_gordon_de_crisi	1	35	47545	ul	3		8
+latin_bernard_gordon_de_crisi	2	35	47556	ul	3		86
+latin_bernard_gordon_de_crisi	3	38	47645	afi	2	t	0
+latin_bernard_gordon_de_crisi	4	38	47649	ul	3		1
+latin_bernard_gordon_de_crisi	5	38	47653	afi	2	t	50
+latin_bernard_gordon_de_crisi	6	40	47707	libus	1	c	0
+latin_bernard_gordon_de_crisi	7	40	47713	afi	2	t	0
+latin_bernard_gordon_de_crisi	8	40	47717	ul	3	u	40
+latin_bernard_gordon_de_crisi	9	42	47760	libus	1		4
+latin_bernard_gordon_de_crisi	10	42	47770	ul	3	u	42
+latin_bernard_gordon_de_crisi	11	45	47815	libus	1	c	0
+latin_bernard_gordon_de_crisi	12	45	47821	afi	2	t	42
+latin_bernard_gordon_de_crisi	13	47	47867	libus	1	c	55
+latin_bernard_gordon_de_crisi	14	49	47928	afi	2	t	44
+latin_bernard_gordon_de_crisi	15	50	47976	afi	2		46
+latin_bernard_gordon_de_crisi	16	52	48026	afi	2	t	0
+latin_bernard_gordon_de_crisi	17	52	48030	ul	3		
+latin_de_mirabilibus_mundi	1	35	13338	er	2		5
+latin_de_mirabilibus_mundi	2	35	13346	er	2		89
+latin_de_mirabilibus_mundi	3	38	13438	er	2	u	0
+latin_de_mirabilibus_mundi	4	38	13441	mcu	3		1
+latin_de_mirabilibus_mundi	5	38	13446	er	2	u	21
+latin_de_mirabilibus_mundi	6	40	13470	ssasf	1	l	0
+latin_de_mirabilibus_mundi	7	40	13476	er	2	u	0
+latin_de_mirabilibus_mundi	8	40	13479	mcu	3	e	32
+latin_de_mirabilibus_mundi	9	42	13515	er	2		5
+latin_de_mirabilibus_mundi	10	42	13523	er	2	u	34
+latin_de_mirabilibus_mundi	11	45	13560	er	2	u	0
+latin_de_mirabilibus_mundi	12	45	13563	mcu	3	e	58
+latin_de_mirabilibus_mundi	13	47	13625	er	2	u	27
+latin_de_mirabilibus_mundi	14	49	13655	er	2	u	13
+latin_de_mirabilibus_mundi	15	50	13671	er	2		57
+latin_de_mirabilibus_mundi	16	52	13731	er	2	u	0
+latin_de_mirabilibus_mundi	17	52	13734	mcu	3		
+latin_kempis_imitatio_christi	1	35	14569	ten	1		3
+latin_kempis_imitatio_christi	2	35	14576	one	3		110
+latin_kempis_imitatio_christi	3	38	14690	at	2	i	0
+latin_kempis_imitatio_christi	4	38	14693	one	3		2
+latin_kempis_imitatio_christi	5	38	14699	ten	1	t	36
+latin_kempis_imitatio_christi	6	40	14739	ten	1	t	0
+latin_kempis_imitatio_christi	7	40	14743	at	2	i	0
+latin_kempis_imitatio_christi	8	40	14746	one	3	s	103
+latin_kempis_imitatio_christi	9	42	14853	ten	1		3
+latin_kempis_imitatio_christi	10	42	14860	one	3	s	32
+latin_kempis_imitatio_christi	11	45	14896	ten	1	t	0
+latin_kempis_imitatio_christi	12	45	14900	at	2	i	47
+latin_kempis_imitatio_christi	13	47	14950	ten	1	t	26
+latin_kempis_imitatio_christi	14	49	14980	at	2	i	23
+latin_kempis_imitatio_christi	15	50	15006	ten	1		101
+latin_kempis_imitatio_christi	16	52	15111	ten	1	t	0
+latin_kempis_imitatio_christi	17	52	15115	at	2		
+latin_legenda_aurea	1	35	103784	ica	2		10
+latin_legenda_aurea	2	35	103798	cu	3		28
+latin_legenda_aurea	3	38	103829	frae	1	d	0
+latin_legenda_aurea	4	38	103834	ica	2		2
+latin_legenda_aurea	5	38	103840	frae	1	d	48
+latin_legenda_aurea	6	40	103893	frae	1	d	0
+latin_legenda_aurea	7	40	103898	ica	2	s	0
+latin_legenda_aurea	8	40	103902	cu	3	i	56
+latin_legenda_aurea	9	42	103961	cu	3		4
+latin_legenda_aurea	10	42	103968	frae	1	d	130
+latin_legenda_aurea	11	45	104103	frae	1	d	0
+latin_legenda_aurea	12	45	104108	ica	2	s	33
+latin_legenda_aurea	13	47	104145	cu	3	i	90
+latin_legenda_aurea	14	49	104238	cu	3	i	48
+latin_legenda_aurea	15	50	104289	cu	3		66
+latin_legenda_aurea	16	52	104358	frae	1	d	0
+latin_legenda_aurea	17	52	104363	ica	2		
+latin_libellus_de_ingenio_bonae_nativitatis	1	35	2883	ce	3		8
+latin_libellus_de_ingenio_bonae_nativitatis	2	35	2894	ce	3		42
+latin_libellus_de_ingenio_bonae_nativitatis	3	38	2939	intel	1	l	0
+latin_libellus_de_ingenio_bonae_nativitatis	4	38	2945	ectu	2		3
+latin_libellus_de_ingenio_bonae_nativitatis	5	38	2953	ce	3	d	59
+latin_libellus_de_ingenio_bonae_nativitatis	6	40	3015	intel	1	l	0
+latin_libellus_de_ingenio_bonae_nativitatis	7	40	3021	ectu	2	m	0
+latin_libellus_de_ingenio_bonae_nativitatis	8	40	3026	intel	1	l	43
+latin_libellus_de_ingenio_bonae_nativitatis	9	42	3075	ectu	2		7
+latin_libellus_de_ingenio_bonae_nativitatis	10	42	3087	ectu	2	m	64
+latin_libellus_de_ingenio_bonae_nativitatis	11	45	3156	intel	1	l	0
+latin_libellus_de_ingenio_bonae_nativitatis	12	45	3162	ectu	2	m	22
+latin_libellus_de_ingenio_bonae_nativitatis	13	47	3189	intel	1	l	24
+latin_libellus_de_ingenio_bonae_nativitatis	14	49	3219	intel	1	l	22
+latin_libellus_de_ingenio_bonae_nativitatis	15	50	3247	ectu	2		43
+latin_libellus_de_ingenio_bonae_nativitatis	16	52	3295	intel	1	l	0
+latin_libellus_de_ingenio_bonae_nativitatis	17	52	3301	ectu	2		
+latin_michael_scot_liber_introductorius	1	35	280288	am	3		3
+latin_michael_scot_liber_introductorius	2	35	280294	am	3		32
+latin_michael_scot_liber_introductorius	3	38	280329	cui	2	d	0
+latin_michael_scot_liber_introductorius	4	38	280333	am	3		4
+latin_michael_scot_liber_introductorius	5	38	280340	cui	2	d	40
+latin_michael_scot_liber_introductorius	6	40	280384	mgrass	1	i	0
+latin_michael_scot_liber_introductorius	7	40	280391	cui	2	d	0
+latin_michael_scot_liber_introductorius	8	40	280395	am	3	f	22
+latin_michael_scot_liber_introductorius	9	42	280420	am	3		5
+latin_michael_scot_liber_introductorius	10	42	280428	cui	2	d	79
+latin_michael_scot_liber_introductorius	11	45	280511	cui	2	d	0
+latin_michael_scot_liber_introductorius	12	45	280515	am	3	f	18
+latin_michael_scot_liber_introductorius	13	47	280536	cui	2	d	31
+latin_michael_scot_liber_introductorius	14	49	280571	cui	2	d	9
+latin_michael_scot_liber_introductorius	15	50	280584	cui	2		63
+latin_michael_scot_liber_introductorius	16	52	280651	cui	2	d	0
+latin_michael_scot_liber_introductorius	17	52	280655	am	3		
+latin_torrella_imaginibus_astrologicis	1	35	136540	subor	1		3
+latin_torrella_imaginibus_astrologicis	2	35	136549	tura	3		129
+latin_torrella_imaginibus_astrologicis	3	38	136683	in	2	a	0
+latin_torrella_imaginibus_astrologicis	4	38	136686	tura	3		4
+latin_torrella_imaginibus_astrologicis	5	38	136695	in	2	a	33
+latin_torrella_imaginibus_astrologicis	6	40	136731	subor	1	d	0
+latin_torrella_imaginibus_astrologicis	7	40	136737	in	2	a	0
+latin_torrella_imaginibus_astrologicis	8	40	136740	tura	3	l	43
+latin_torrella_imaginibus_astrologicis	9	42	136788	subor	1		3
+latin_torrella_imaginibus_astrologicis	10	42	136797	tura	3	l	50
+latin_torrella_imaginibus_astrologicis	11	45	136852	subor	1	d	0
+latin_torrella_imaginibus_astrologicis	12	45	136858	in	2	a	20
+latin_torrella_imaginibus_astrologicis	13	47	136881	subor	1	d	27
+latin_torrella_imaginibus_astrologicis	14	49	136914	in	2	a	18
+latin_torrella_imaginibus_astrologicis	15	50	136935	subor	1		22
+latin_torrella_imaginibus_astrologicis	16	52	136963	subor	1	d	0
+latin_torrella_imaginibus_astrologicis	17	52	136969	in	2		
+italian_caterina_da_siena_dialogo	1	35	206320	ore	1		4
+italian_caterina_da_siena_dialogo	2	35	206328	fe	3		110
+italian_caterina_da_siena_dialogo	3	38	206441	fe	3	r	0
+italian_caterina_da_siena_dialogo	4	38	206444	fe	3		3
+italian_caterina_da_siena_dialogo	5	38	206450	fe	3	r	35
+italian_caterina_da_siena_dialogo	6	40	206488	ore	1	d	0
+italian_caterina_da_siena_dialogo	7	40	206492	ell	2	a	0
+italian_caterina_da_siena_dialogo	8	40	206496	fe	3	r	107
+italian_caterina_da_siena_dialogo	9	42	206606	fe	3		11
+italian_caterina_da_siena_dialogo	10	42	206620	ore	1	d	63
+italian_caterina_da_siena_dialogo	11	45	206687	ore	1	d	0
+italian_caterina_da_siena_dialogo	12	45	206691	ell	2	a	33
+italian_caterina_da_siena_dialogo	13	47	206728	ell	2	a	106
+italian_caterina_da_siena_dialogo	14	49	206838	fe	3	r	41
+italian_caterina_da_siena_dialogo	15	50	206882	fe	3		91
+italian_caterina_da_siena_dialogo	16	52	206976	fe	3	r	0
+italian_caterina_da_siena_dialogo	17	52	206979	fe	3		
+italian_jacopone_da_todi_laude_1490	1	35	10055	gu	2		3
+italian_jacopone_da_todi_laude_1490	2	35	10061	oguard	1		125
+italian_jacopone_da_todi_laude_1490	3	38	10193	gu	2	a	0
+italian_jacopone_da_todi_laude_1490	4	38	10196	rda	3		2
+italian_jacopone_da_todi_laude_1490	5	38	10202	rda	3	t	50
+italian_jacopone_da_todi_laude_1490	6	40	10256	oguard	1	a	0
+italian_jacopone_da_todi_laude_1490	7	40	10263	gu	2	a	0
+italian_jacopone_da_todi_laude_1490	8	40	10266	rda	3	t	57
+italian_jacopone_da_todi_laude_1490	9	42	10327	oguard	1		3
+italian_jacopone_da_todi_laude_1490	10	42	10337	rda	3	t	60
+italian_jacopone_da_todi_laude_1490	11	45	10401	gu	2	a	0
+italian_jacopone_da_todi_laude_1490	12	45	10404	rda	3	t	56
+italian_jacopone_da_todi_laude_1490	13	47	10464	gu	2	a	64
+italian_jacopone_da_todi_laude_1490	14	49	10531	gu	2	a	43
+italian_jacopone_da_todi_laude_1490	15	50	10577	gu	2		36
+italian_jacopone_da_todi_laude_1490	16	52	10616	gu	2	a	0
+italian_jacopone_da_todi_laude_1490	17	52	10619	rda	3		
+italian_libro_di_sidrach	1	35	147650	ol	2		9
+italian_libro_di_sidrach	2	35	147662	lal	3		125
+italian_libro_di_sidrach	3	38	147791	edel	1	s	0
+italian_libro_di_sidrach	4	38	147796	ol	2		4
+italian_libro_di_sidrach	5	38	147803	lal	3	u	76
+italian_libro_di_sidrach	6	40	147883	edel	1	s	0
+italian_libro_di_sidrach	7	40	147888	ol	2	e	0
+italian_libro_di_sidrach	8	40	147891	lal	3	u	67
+italian_libro_di_sidrach	9	42	147962	ol	2		10
+italian_libro_di_sidrach	10	42	147975	edel	1	s	68
+italian_libro_di_sidrach	11	45	148048	edel	1	s	0
+italian_libro_di_sidrach	12	45	148053	ol	2	e	37
+italian_libro_di_sidrach	13	47	148093	lal	3	u	24
+italian_libro_di_sidrach	14	49	148121	lal	3	u	47
+italian_libro_di_sidrach	15	50	148172	ol	2		76
+italian_libro_di_sidrach	16	52	148251	edel	1	s	0
+italian_libro_di_sidrach	17	52	148256	ol	2		
+italian_moise_da_palermo_mascalcia_volgarizzamento	1	35	15012	el	1		2
+italian_moise_da_palermo_mascalcia_volgarizzamento	2	35	15017	tol	3		58
+italian_moise_da_palermo_mascalcia_volgarizzamento	3	38	15079	afi	2	s	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	4	38	15083	tol	3		2
+italian_moise_da_palermo_mascalcia_volgarizzamento	5	38	15089	el	1	l	72
+italian_moise_da_palermo_mascalcia_volgarizzamento	6	40	15164	el	1	l	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	7	40	15167	afi	2	s	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	8	40	15171	tol	3	a	34
+italian_moise_da_palermo_mascalcia_volgarizzamento	9	42	15209	tol	3		6
+italian_moise_da_palermo_mascalcia_volgarizzamento	10	42	15219	el	1	l	64
+italian_moise_da_palermo_mascalcia_volgarizzamento	11	45	15286	afi	2	s	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	12	45	15290	tol	3	a	63
+italian_moise_da_palermo_mascalcia_volgarizzamento	13	47	15357	el	1	l	71
+italian_moise_da_palermo_mascalcia_volgarizzamento	14	49	15431	afi	2	s	25
+italian_moise_da_palermo_mascalcia_volgarizzamento	15	50	15460	el	1		90
+italian_moise_da_palermo_mascalcia_volgarizzamento	16	52	15553	el	1	l	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	17	52	15556	afi	2		
+italian_rusio_mascalcia_siciliano	1	35	4204	uco	1		3
+italian_rusio_mascalcia_siciliano	2	35	4211	or	2		100
+italian_rusio_mascalcia_siciliano	3	38	4314	uco	1	l	0
+italian_rusio_mascalcia_siciliano	4	38	4318	or	2		3
+italian_rusio_mascalcia_siciliano	5	38	4324	uco	1	l	20
+italian_rusio_mascalcia_siciliano	6	40	4348	uco	1	l	0
+italian_rusio_mascalcia_siciliano	7	40	4352	or	2	e	0
+italian_rusio_mascalcia_siciliano	8	40	4355	bla	3	n	32
+italian_rusio_mascalcia_siciliano	9	42	4391	uco	1		10
+italian_rusio_mascalcia_siciliano	10	42	4405	or	2	e	102
+italian_rusio_mascalcia_siciliano	11	45	4510	uco	1	l	0
+italian_rusio_mascalcia_siciliano	12	45	4514	or	2	e	29
+italian_rusio_mascalcia_siciliano	13	47	4546	or	2	e	39
+italian_rusio_mascalcia_siciliano	14	49	4588	or	2	e	11
+italian_rusio_mascalcia_siciliano	15	50	4602	bla	3		86
+italian_rusio_mascalcia_siciliano	16	52	4692	uco	1	l	0
+italian_rusio_mascalcia_siciliano	17	52	4696	or	2		

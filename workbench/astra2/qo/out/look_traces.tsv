@@ -1,0 +1,740 @@
+first	second	start	schedule	offset	direction	tenths	left	right	labels	keys	fixed	targets	fits_fixed_targets
+1a2o3f	4b1j2g3f	pair	fixed	3	1	2114	1.1=y 2.15=ke 3.6=dy	4.2=q 1.10=ok 2.7=e 3.6=dy	abcdefc	1	1	0	0
+1a2o3f	4b1j2o3f	pair	fixed	3	1	2114	1.1=y 2.15=ke 3.6=dy	4.2=q 1.10=o 2.15=ke 3.6=dy	abcdebc	1	1	0	0
+1a2o3f	4b1j2o3h4e1a	pair	fixed	3	1	2114	1.1=y 2.15=ke 3.6=dy	4.2=q 1.10=o 2.15=k 3.8=e 4.5=d 1.1=y	abcdebfga	1	0	0	0
+1a2o3h4e1a	4b1j2g3f	pair	fixed	3	1	2114	1.1=y 2.15=k 3.8=e 4.5=d 1.1=y	4.2=q 1.10=ok 2.7=e 3.6=dy	abcdaefgh	1	1	0	0
+1a2o3h4e1a	4b1j2o3f	pair	fixed	3	1	2114	1.1=y 2.15=k 3.8=e 4.5=d 1.1=y	4.2=q 1.10=o 2.15=ke 3.6=dy	abcdaefbg	1	0	0	0
+1a2o3h4e1a	4b1j2o3h4e1a	pair	fixed	3	1	2113	1.1=y 2.15=k 3.8=e 4.5=d 1.1=y	4.2=q 1.10=o 2.15=k 3.8=e 4.5=d 1.1=y	abcdaefbcda	2	2	0	0
+1a4a3h2c1a	4b3h2c1a	pair	fixed	3	-1	2108	1.1=y 4.1=k 3.8=e 2.3=d 1.1=y	4.2=qok 3.8=e 2.3=d 1.1=y	aabcadbca	1	1	0	0
+1b4o3n	2g1d4o3n	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=dy	2.7=q 1.4=o 4.15=ke 3.14=dy	abcdebc	1	1	0	0
+1b4o3n	2g1d4o3n2l	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=dy	2.7=q 1.4=o 4.15=ke 3.14=d 2.12=y	abcdebcf	1	0	0	0
+1b4o3n	2g1d4o3o2b1b	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=dy	2.7=q 1.4=o 4.15=k 3.15=e 2.2=d 1.2=y	abcdebbaa	1	0	0	0
+1b4o3n2l	2g1d4o3n	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=d 2.12=y	2.7=q 1.4=o 4.15=ke 3.14=dy	abcdefbc	1	0	0	0
+1b4o3n2l	2g1d4o3n2l	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=d 2.12=y	2.7=q 1.4=o 4.15=ke 3.14=d 2.12=y	abcdefbcd	1	1	0	0
+1b4o3n2l	2g1d4o3o2b1b	pair	fixed	0	-1	1390	1.2=y 4.15=ke 3.14=d 2.12=y	2.7=q 1.4=o 4.15=k 3.15=e 2.2=d 1.2=y	abcdefbbaa	1	0	0	0
+1b4o3o2b1b	2g1d4o3n	pair	fixed	0	-1	1390	1.2=y 4.15=k 3.15=e 2.2=d 1.2=y	2.7=q 1.4=o 4.15=ke 3.14=dy	abbaacdbe	1	0	0	0
+1b4o3o2b1b	2g1d4o3n2l	pair	fixed	0	-1	1390	1.2=y 4.15=k 3.15=e 2.2=d 1.2=y	2.7=q 1.4=o 4.15=ke 3.14=d 2.12=y	abbaacdbef	1	0	0	0
+1b4o3o2b1b	2g1d4o3o2b1b	pair	fixed	0	-1	1390	1.2=y 4.15=k 3.15=e 2.2=d 1.2=y	2.7=q 1.4=o 4.15=k 3.15=e 2.2=d 1.2=y	abbaacdbbaa	1	1	0	0
+1c2j3g	4d1j2p3g	pair	fixed	1	1	483	1.3=y 2.10=ke 3.7=dy	4.4=qo 1.10=k 2.16=e 3.7=dy	abcdbec	1	1	0	0
+1c2j3g	4d1k2p3g	pair	fixed	1	1	483	1.3=y 2.10=ke 3.7=dy	4.4=q 1.11=ok 2.16=e 3.7=dy	abcdefc	1	1	0	0
+1c2p3d4g	3a4c1i2g	pair	fixed	0	1	162	1.3=y 2.16=k 3.4=e 4.7=dy	3.1=qok 4.3=e 1.9=d 2.7=y	abcdeafd	1	1	0	0
+1c2p3d4g	3a4i1i2g	pair	fixed	0	1	162	1.3=y 2.16=k 3.4=e 4.7=dy	3.1=qo 4.9=ke 1.9=d 2.7=y	abcdeffd	1	1	0	0
+1c2p3d4g	4o1d2b	pair	fixed	0	1	162	1.3=y 2.16=k 3.4=e 4.7=dy	4.15=q 1.4=oke 2.2=dy	abcdecf	1	1	0	0
+1c2p3g	3a4c1i2g	pair	fixed	0	1	162	1.3=y 2.16=ke 3.7=dy	3.1=qok 4.3=e 1.9=d 2.7=y	abcdaec	1	1	0	0
+1c2p3g	3a4i1i2g	pair	fixed	0	1	162	1.3=y 2.16=ke 3.7=dy	3.1=qo 4.9=ke 1.9=d 2.7=y	abcdeec	1	1	0	0
+1c2p3g	4o1d2b	pair	fixed	0	1	162	1.3=y 2.16=ke 3.7=dy	4.15=q 1.4=oke 2.2=dy	abcdef	1	1	0	0
+1c4h3g	4d3i2e1c	pair	fixed	1	-1	482	1.3=y 4.8=ke 3.7=dy	4.4=qok 3.9=e 2.5=d 1.3=y	abcdefa	2	2	0	0
+1c4h3g	4d3j2j1m	pair	fixed	1	-1	483	1.3=y 4.8=ke 3.7=dy	4.4=q 3.10=o 2.10=ke 1.13=dy	abcdeef	1	1	0	0
+1c4i3g	3a2p1c	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	3.1=qo 2.16=ked 1.3=y	abcdea	1	1	0	0
+1c4i3g	3a2p1i4q	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	3.1=qo 2.16=ke 1.9=d 4.17=y	abcdebf	1	1	0	0
+1c4i3g	4o3d2b	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	4.15=qok 3.4=e 2.2=dy	abcdef	1	1	0	0
+1c4i3g	4o3e2b	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	4.15=q 3.5=oke 2.2=dy	abcdef	1	1	0	0
+1c4i3g	4o3e2p1c	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	4.15=q 3.5=o 2.16=ked 1.3=y	abcdefa	1	1	0	0
+1c4i3g	4o3e2p1i4q	pair	fixed	0	-1	162	1.3=y 4.9=ke 3.7=dy	4.15=q 3.5=o 2.16=ke 1.9=d 4.17=y	abcdefbg	1	1	0	0
+1c4l3i2o1c	4d3i2o1c	pair	fixed	2	-1	1374	1.3=y 4.12=k 3.9=e 2.15=d 1.3=y	4.4=qok 3.9=e 2.15=d 1.3=y	abcdaecda	1	1	0	0
+1d2d3q4c	1n2d3q4c	pair	follow	2	1	930	1.4=y 2.4=k 3.17=e 4.3=dy	1.14=qo 2.4=k 3.17=e 4.3=dy	aabcdabc	1	1	0	0
+1d2d3q4c	2p3h4c	pair	follow	2	1	930	1.4=y 2.4=k 3.17=e 4.3=dy	2.16=qo 3.8=ke 4.3=dy	aabcdec	1	1	0	0
+1d2d3q4c	2p3q4c	pair	follow	2	1	930	1.4=y 2.4=k 3.17=e 4.3=dy	2.16=qok 3.17=e 4.3=dy	aabcdbc	1	1	0	0
+1d2d3q4c	4m1f2h	pair	follow	2	1	930	1.4=y 2.4=k 3.17=e 4.3=dy	4.13=qo 1.6=ke 2.8=dy	aabcdef	1	1	0	0
+1d2d3q4c	4m1q2h	pair	follow	2	1	930	1.4=y 2.4=k 3.17=e 4.3=dy	4.13=qok 1.17=e 2.8=dy	aabcdbe	1	1	0	0
+1d2e3h	1b2e3h	clip	follow	0	1	2042	1.4=y 2.5=ke 3.8=dy	1.2=qo 2.5=ke 3.8=dy	abcdbc	1	1	1	0
+1d2e3h	2a3e4c1d	clip	follow	0	1	2038	1.4=y 2.5=ke 3.8=dy	2.1=qo 3.5=ke 4.3=d 1.4=y	abcdbea	3	3	3	2
+1d2f3h	4e1l2q3h	pair	fixed	1	1	526	1.4=y 2.6=ke 3.8=dy	4.5=q 1.12=ok 2.17=e 3.8=dy	abcdefc	1	1	0	0
+1d2f3j4g1d	4e1l2q3h	pair	fixed	1	1	526	1.4=y 2.6=k 3.10=e 4.7=d 1.4=y	4.5=q 1.12=ok 2.17=e 3.8=dy	abcdaefgh	1	1	0	0
+1d2i3d4h	2a3d4h	clip	follow	0	1	2034	1.4=y 2.9=k 3.4=e 4.8=dy	2.1=qok 3.4=e 4.8=dy	abacdac	3	3	3	0
+1d2i3d4h	2a3e4h	clip	follow	0	1	2034	1.4=y 2.9=k 3.4=e 4.8=dy	2.1=q 3.5=oke 4.8=dy	abacdec	3	3	3	0
+1d4e3h	1b4e3h	clip	follow	0	-1	2042	1.4=y 4.5=ke 3.8=dy	1.2=qo 4.5=ke 3.8=dy	abcdbc	1	1	1	0
+1d4e3h	1b4f3h	clip	follow	0	-1	2042	1.4=y 4.5=ke 3.8=dy	1.2=q 4.6=oke 3.8=dy	abcdec	1	1	1	0
+1d4e3h	2a1e4c3d	clip	follow	0	-1	2038	1.4=y 4.5=ke 3.8=dy	2.1=qo 1.5=ke 4.3=d 3.4=y	abcdbea	3	3	3	0
+1d4e3h	3a2p1e4c3d	clip	follow	0	-1	2038	1.4=y 4.5=ke 3.8=dy	3.1=q 2.16=o 1.5=ke 4.3=d 3.4=y	abcdebfa	3	3	3	2
+1d4i3d2h	2a1e4h	clip	follow	0	-1	2034	1.4=y 4.9=k 3.4=e 2.8=dy	2.1=q 1.5=oke 4.8=dy	abacdec	2	2	2	2
+1f2d3e4f1f	1o2d3e4f1f	pair	follow	1	1	137	1.6=y 2.4=k 3.5=e 4.6=d 1.6=y	1.15=qo 2.4=k 3.5=e 4.6=d 1.6=y	abcaadbcaa	3	3	0	0
+1f2d3e4f1f	1o2e3e4f1f	pair	follow	1	1	137	1.6=y 2.4=k 3.5=e 4.6=d 1.6=y	1.15=q 2.5=ok 3.5=e 4.6=d 1.6=y	abcaadccaa	3	3	0	0
+1f2d3e4f1f	2q3e4f1f	pair	follow	1	1	137	1.6=y 2.4=k 3.5=e 4.6=d 1.6=y	2.17=qok 3.5=e 4.6=d 1.6=y	abcaadcaa	3	3	0	0
+1f2d3e4f1f	2q3k4f1f	pair	follow	1	1	137	1.6=y 2.4=k 3.5=e 4.6=d 1.6=y	2.17=qo 3.11=ke 4.6=d 1.6=y	abcaadeaa	3	3	0	0
+1f2e3e4f1f	1o2e3e4f1f	pair	follow	1	1	141	1.6=y 2.5=k 3.5=e 4.6=d 1.6=y	1.15=qo 2.5=k 3.5=e 4.6=d 1.6=y	abbaacbbaa	1	1	0	0
+1f2e3e4f1f	1o2k3k4f1f	pair	follow	1	1	141	1.6=y 2.5=k 3.5=e 4.6=d 1.6=y	1.15=q 2.11=o 3.11=ke 4.6=d 1.6=y	abbaacddaa	1	1	0	0
+1f2e3e4f1f	2q3e4f1f	pair	follow	1	1	141	1.6=y 2.5=k 3.5=e 4.6=d 1.6=y	2.17=qok 3.5=e 4.6=d 1.6=y	abbaacbaa	1	1	0	0
+1f2e3e4f1f	2q3k4f1f	pair	follow	1	1	141	1.6=y 2.5=k 3.5=e 4.6=d 1.6=y	2.17=qo 3.11=ke 4.6=d 1.6=y	abbaacdaa	1	1	0	0
+1f2e3e4g	1o2e3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	1.15=qo 2.5=k 3.5=e 4.7=dy	abbcdbbc	3	3	0	0
+1f2e3e4g	1o2e3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	1.15=qo 2.5=k 3.5=e 4.7=d 1.6=y	abbcdbbca	2	0	0	0
+1f2e3e4g	1o2o3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	1.15=q 2.15=ok 3.5=e 4.7=dy	abbcddbc	3	3	0	0
+1f2e3e4g	1o2o3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	1.15=q 2.15=ok 3.5=e 4.7=d 1.6=y	abbcddbca	2	0	0	0
+1f2e3e4g	2q3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	2.17=qok 3.5=e 4.7=dy	abbcdbc	3	3	0	0
+1f2e3e4g	2q3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	2.17=qok 3.5=e 4.7=d 1.6=y	abbcdbca	2	0	0	0
+1f2e3e4g	2q3k4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	2.17=qo 3.11=ke 4.7=dy	abbcdec	3	3	0	0
+1f2e3e4g	2q3k4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=dy	2.17=qo 3.11=ke 4.7=d 1.6=y	abbcdeca	2	0	0	0
+1f2e3e4g1f	1o2e3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	1.15=qo 2.5=k 3.5=e 4.7=dy	abbcadbbc	2	0	0	0
+1f2e3e4g1f	1o2e3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	1.15=qo 2.5=k 3.5=e 4.7=d 1.6=y	abbcadbbca	2	2	0	0
+1f2e3e4g1f	1o2o3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	1.15=q 2.15=ok 3.5=e 4.7=dy	abbcaddbc	2	0	0	0
+1f2e3e4g1f	1o2o3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	1.15=q 2.15=ok 3.5=e 4.7=d 1.6=y	abbcaddbca	2	2	0	0
+1f2e3e4g1f	2q3e4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	2.17=qok 3.5=e 4.7=dy	abbcadbc	2	0	0	0
+1f2e3e4g1f	2q3e4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	2.17=qok 3.5=e 4.7=d 1.6=y	abbcadbca	2	2	0	0
+1f2e3e4g1f	2q3k4g	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	2.17=qo 3.11=ke 4.7=dy	abbcadec	2	0	0	0
+1f2e3e4g1f	2q3k4g1f	clip	follow	1	1	135	1.6=y 2.5=k 3.5=e 4.7=d 1.6=y	2.17=qo 3.11=ke 4.7=d 1.6=y	abbcadeca	2	2	0	0
+1f2h3p4c	1o2h3p4c	pair	follow	3	1	1827	1.6=y 2.8=ke 3.16=d 4.3=y	1.15=qo 2.8=ke 3.16=d 4.3=y	abcdebcd	2	2	0	0
+1f2h3p4c	1o2q3p4c	pair	follow	3	1	1827	1.6=y 2.8=ke 3.16=d 4.3=y	1.15=qok 2.17=e 3.16=d 4.3=y	abcdefcd	2	2	0	0
+1f2h3p4c	4m1c2q3p4c	pair	follow	3	1	1827	1.6=y 2.8=ke 3.16=d 4.3=y	4.13=qo 1.3=k 2.17=e 3.16=d 4.3=y	abcdedfcd	2	2	0	0
+1f2i3m4f	1o2c3m4f	pair	follow	1	1	131	1.6=y 2.9=ke 3.13=d 4.6=y	1.15=qok 2.3=e 3.13=d 4.6=y	abcadeca	2	2	0	0
+1f2i3m4f	1o2i3m4f	pair	follow	1	1	131	1.6=y 2.9=ke 3.13=d 4.6=y	1.15=qo 2.9=ke 3.13=d 4.6=y	abcadbca	2	2	0	0
+1f2k3i	1p2e3i	clip	follow	2	1	1036	1.6=y 2.11=ke 3.9=dy	1.16=qok 2.5=e 3.9=dy	abcdec	1	1	0	0
+1f2k3i	1p2k3i	clip	follow	2	1	1036	1.6=y 2.11=ke 3.9=dy	1.16=qo 2.11=ke 3.9=dy	abcdbc	1	1	0	0
+1f4b3l	2e1c4f3l	clip	fixed	0	-1	1253	1.6=y 4.2=ke 3.12=dy	2.5=qo 1.3=k 4.6=e 3.12=dy	abcdeac	2	2	0	0
+1f4b3l	2e1c4f3l2p	clip	fixed	0	-1	1253	1.6=y 4.2=ke 3.12=dy	2.5=qo 1.3=k 4.6=e 3.12=d 2.16=y	abcdeacf	2	0	0	0
+1f4b3l2p	2e1c4f3l	clip	fixed	0	-1	1253	1.6=y 4.2=ke 3.12=d 2.16=y	2.5=qo 1.3=k 4.6=e 3.12=dy	abcdefac	2	0	0	0
+1f4b3l2p	2e1c4f3l2p	clip	fixed	0	-1	1253	1.6=y 4.2=ke 3.12=d 2.16=y	2.5=qo 1.3=k 4.6=e 3.12=d 2.16=y	abcdefacd	2	2	0	0
+1f4e3o2a	1o4e3o2a	pair	fixed	3	-1	1831	1.6=y 4.5=k 3.15=ed 2.1=y	1.15=qo 4.5=k 3.15=ed 2.1=y	abcdcbcd	3	3	0	0
+1f4i3q2p1f	1o4i3q2p1f	pair	follow	3	-1	1827	1.6=y 4.9=k 3.17=e 2.16=d 1.6=y	1.15=qo 4.9=k 3.17=e 2.16=d 1.6=y	abcdaebcda	3	3	0	0
+1f4i3q2p1f	1o4q3p2f	pair	follow	3	-1	1827	1.6=y 4.9=k 3.17=e 2.16=d 1.6=y	1.15=q 4.17=oke 3.16=d 2.6=y	abcdaecda	2	2	0	0
+1f4i3q2p1f	4m3g2p1f	pair	follow	3	-1	1827	1.6=y 4.9=k 3.17=e 2.16=d 1.6=y	4.13=qo 3.7=ke 2.16=d 1.6=y	abcdaefda	3	3	0	0
+1f4i3q2p1f	4m3q2p1f	pair	follow	3	-1	1827	1.6=y 4.9=k 3.17=e 2.16=d 1.6=y	4.13=qok 3.17=e 2.16=d 1.6=y	abcdaecda	3	3	0	0
+1f4n3e2l1f	1o4d3e2l1f	pair	follow	1	-1	131	1.6=y 4.14=k 3.5=e 2.12=d 1.6=y	1.15=q 4.4=ok 3.5=e 2.12=d 1.6=y	abcdaefcda	3	3	0	0
+1f4n3e2l1f	1o4n3e2l1f	pair	follow	1	-1	131	1.6=y 4.14=k 3.5=e 2.12=d 1.6=y	1.15=qo 4.14=k 3.5=e 2.12=d 1.6=y	abcdaebcda	3	3	0	0
+1g2d3a	1p2d3a	pair	fixed	1	1	191	1.7=y 2.4=ke 3.1=dy	1.16=qo 2.4=ke 3.1=dy	abcdbc	2	2	0	0
+1g2d3a	1p2d3p4d	pair	fixed	1	1	191	1.7=y 2.4=ke 3.1=dy	1.16=qo 2.4=k 3.16=ed 4.4=y	abcdbdb	2	0	0	0
+1g2d3a	1p2h3a	pair	fixed	1	1	192	1.7=y 2.4=ke 3.1=dy	1.16=qok 2.8=e 3.1=dy	abcdec	1	1	0	0
+1g2d3a	1p2l3a	pair	fixed	1	1	191	1.7=y 2.4=ke 3.1=dy	1.16=q 2.12=oke 3.1=dy	abcdec	2	2	0	0
+1g2d3a	1p2l3p4d	pair	fixed	1	1	191	1.7=y 2.4=ke 3.1=dy	1.16=q 2.12=ok 3.16=ed 4.4=y	abcdedb	2	2	0	0
+1g2d3p4d	1p2d3a	pair	fixed	1	1	191	1.7=y 2.4=k 3.16=ed 4.4=y	1.16=qo 2.4=ke 3.1=dy	abcbcbd	2	0	0	0
+1g2d3p4d	1p2d3p4d	pair	fixed	1	1	191	1.7=y 2.4=k 3.16=ed 4.4=y	1.16=qo 2.4=k 3.16=ed 4.4=y	abcbcbcb	2	2	0	0
+1g2d3p4d	1p2h3a	pair	fixed	1	1	192	1.7=y 2.4=k 3.16=ed 4.4=y	1.16=qok 2.8=e 3.1=dy	abcbcde	1	1	0	0
+1g2d3p4d	1p2l3a	pair	fixed	1	1	191	1.7=y 2.4=k 3.16=ed 4.4=y	1.16=q 2.12=oke 3.1=dy	abcbcde	2	2	0	0
+1g2d3p4d	1p2l3p4d	pair	fixed	1	1	191	1.7=y 2.4=k 3.16=ed 4.4=y	1.16=q 2.12=ok 3.16=ed 4.4=y	abcbcdcb	2	2	0	0
+1g2i3c4g1g	2a3c4g1g	pair	follow	3	1	1073	1.7=y 2.9=k 3.3=e 4.7=d 1.7=y	2.1=qok 3.3=e 4.7=d 1.7=y	abcaadcaa	1	1	0	0
+1g2i3f	1p2c3f	pair	follow	3	1	1865	1.7=y 2.9=ke 3.6=dy	1.16=qok 2.3=e 3.6=dy	abcdec	6	6	0	0
+1g2i3f	1p2i3f	pair	follow	3	1	1865	1.7=y 2.9=ke 3.6=dy	1.16=qo 2.9=ke 3.6=dy	abcdbc	6	6	0	0
+1g2i3f	2o3h4d	pair	follow	3	1	1865	1.7=y 2.9=ke 3.6=dy	2.15=qo 3.8=ke 4.4=dy	abcdef	6	6	0	0
+1g2i3f	4n1b2g	pair	follow	3	1	1867	1.7=y 2.9=ke 3.6=dy	4.14=qok 1.2=e 2.7=dy	abcdea	4	4	0	0
+1g2i3f	4n1e2c3f	pair	follow	3	1	1867	1.7=y 2.9=ke 3.6=dy	4.14=q 1.5=ok 2.3=e 3.6=dy	abcdefc	3	3	0	0
+1g2i3f	4n1e2i3f	pair	follow	3	1	1867	1.7=y 2.9=ke 3.6=dy	4.14=q 1.5=o 2.9=ke 3.6=dy	abcdebc	3	3	0	0
+1g2i3f	4n1i2g	pair	follow	3	1	1867	1.7=y 2.9=ke 3.6=dy	4.14=qo 1.9=ke 2.7=dy	abcdba	4	4	0	0
+1g4c3e2n1g	4o3e2n1g	pair	follow	2	-1	1080	1.7=y 4.3=k 3.5=e 2.14=d 1.7=y	4.15=qok 3.5=e 2.14=d 1.7=y	abcdaecda	3	3	2	1
+1g4f3b2a1g	1p4a3b2a1g	pair	fixed	3	-1	1865	1.7=y 4.6=k 3.2=e 2.1=d 1.7=y	1.16=q 4.1=ok 3.2=e 2.1=d 1.7=y	abcdaedcda	2	2	0	0
+1g4f3b2a1g	1p4f3b2a1g	pair	fixed	3	-1	1865	1.7=y 4.6=k 3.2=e 2.1=d 1.7=y	1.16=qo 4.6=k 3.2=e 2.1=d 1.7=y	abcdaebcda	2	2	0	0
+1g4f3f	1p4f3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	1.16=qo 4.6=ke 3.6=dy	abbcbb	6	6	0	0
+1g4f3f	1p4f3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	1.16=qo 4.6=ke 3.6=d 2.17=y	abbcbbd	3	0	0	0
+1g4f3f	1p4q3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	1.16=qok 4.17=e 3.6=dy	abbcdb	6	6	0	0
+1g4f3f	1p4q3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	1.16=qok 4.17=e 3.6=d 2.17=y	abbcdbd	3	0	0	0
+1g4f3f	2o1b4d	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=qok 1.2=e 4.4=dy	abbcde	6	6	0	0
+1g4f3f	2o1e4f3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=q 1.5=o 4.6=ke 3.6=dy	abbcdbb	5	5	0	0
+1g4f3f	2o1e4f3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=q 1.5=o 4.6=ke 3.6=d 2.17=y	abbcdbbe	3	0	0	0
+1g4f3f	2o1e4q3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=q 1.5=ok 4.17=e 3.6=dy	abbcdeb	5	5	0	0
+1g4f3f	2o1e4q3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=q 1.5=ok 4.17=e 3.6=d 2.17=y	abbcdebe	3	0	0	0
+1g4f3f	2o1i4d	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=dy	2.15=qo 1.9=ke 4.4=dy	abbcde	6	6	0	0
+1g4f3f	4n3h2g	pair	follow	3	-1	1867	1.7=y 4.6=ke 3.6=dy	4.14=qo 3.8=ke 2.7=dy	abbcda	4	4	0	0
+1g4f3f2q	1p4f3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	1.16=qo 4.6=ke 3.6=dy	abbcdbb	3	0	0	0
+1g4f3f2q	1p4f3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	1.16=qo 4.6=ke 3.6=d 2.17=y	abbcdbbc	3	3	0	0
+1g4f3f2q	1p4q3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	1.16=qok 4.17=e 3.6=dy	abbcdcb	3	0	0	0
+1g4f3f2q	1p4q3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	1.16=qok 4.17=e 3.6=d 2.17=y	abbcdcbc	3	3	0	0
+1g4f3f2q	2o1b4d	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=qok 1.2=e 4.4=dy	abbcdef	3	3	0	0
+1g4f3f2q	2o1e4f3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=q 1.5=o 4.6=ke 3.6=dy	abbcdebb	3	0	0	0
+1g4f3f2q	2o1e4f3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=q 1.5=o 4.6=ke 3.6=d 2.17=y	abbcdebbc	3	3	0	0
+1g4f3f2q	2o1e4q3f	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=q 1.5=ok 4.17=e 3.6=dy	abbcdecb	3	0	0	0
+1g4f3f2q	2o1e4q3f2q	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=q 1.5=ok 4.17=e 3.6=d 2.17=y	abbcdecbc	3	3	0	0
+1g4f3f2q	2o1i4d	pair	follow	3	-1	1865	1.7=y 4.6=ke 3.6=d 2.17=y	2.15=qo 1.9=ke 4.4=dy	abbcdef	3	3	0	0
+1g4f3f2q	4n3h2g	pair	follow	3	-1	1867	1.7=y 4.6=ke 3.6=d 2.17=y	4.14=qo 3.8=ke 2.7=dy	abbcdea	1	1	0	0
+1g4f3p2c	1p4a3a	pair	fixed	1	-1	191	1.7=y 4.6=k 3.16=ed 2.3=y	1.16=qok 4.1=e 3.1=dy	abcdcee	2	2	0	0
+1g4f3p2c	1p4b3a	pair	fixed	1	-1	191	1.7=y 4.6=k 3.16=ed 2.3=y	1.16=q 4.2=oke 3.1=dy	abcdcef	2	2	0	0
+1g4f3p2c	1p4b3p2c	pair	fixed	1	-1	191	1.7=y 4.6=k 3.16=ed 2.3=y	1.16=q 4.2=ok 3.16=ed 2.3=y	abcdcecd	2	2	0	0
+1g4f3p2c	1p4f3p2c	pair	fixed	1	-1	191	1.7=y 4.6=k 3.16=ed 2.3=y	1.16=qo 4.6=k 3.16=ed 2.3=y	abcdcbcd	2	2	0	0
+1g4m3g2k	3e2i1h4g3g2k	pair	fixed	1	-1	1329	1.7=y 4.13=ke 3.7=d 2.11=y	3.5=q 2.9=o 1.8=k 4.7=e 3.7=d 2.11=y	abacdefaac	1	1	0	0
+1h2e3d4q	1q2e3d4q	pair	fixed	1	1	233	1.8=y 2.5=k 3.4=e 4.17=dy	1.17=qo 2.5=k 3.4=e 4.17=dy	abcddbcd	1	1	1	0
+1h2e3d4q	1q2e3l4e	pair	fixed	1	1	233	1.8=y 2.5=k 3.4=e 4.17=dy	1.17=qo 2.5=ke 3.12=d 4.5=y	abcddbeb	1	0	1	0
+1h2e3l4e	1q2e3d4q	pair	fixed	1	1	233	1.8=y 2.5=ke 3.12=d 4.5=y	1.17=qo 2.5=k 3.4=e 4.17=dy	abcbdbed	1	0	1	0
+1h2e3l4e	1q2e3l4e	pair	fixed	1	1	231	1.8=y 2.5=ke 3.12=d 4.5=y	1.17=qo 2.5=ke 3.12=d 4.5=y	abcbdbcb	3	3	3	0
+1h2k3k	4p1f2e3k	pair	follow	1	1	229	1.8=y 2.11=ke 3.11=dy	4.16=q 1.6=ok 2.5=e 3.11=dy	abbcdeb	1	1	1	0
+1h2k3k	4p1f2e3k4h	pair	follow	1	1	229	1.8=y 2.11=ke 3.11=dy	4.16=q 1.6=ok 2.5=e 3.11=d 4.8=y	abbcdeba	1	0	1	0
+1h2k3k4h	4p1f2e3k	pair	follow	1	1	229	1.8=y 2.11=ke 3.11=d 4.8=y	4.16=q 1.6=ok 2.5=e 3.11=dy	abbacdeb	1	0	1	0
+1h2k3k4h	4p1f2e3k4h	pair	follow	1	1	229	1.8=y 2.11=ke 3.11=d 4.8=y	4.16=q 1.6=ok 2.5=e 3.11=d 4.8=y	abbacdeba	1	1	1	0
+1h4p3b2a	1b4p3b2a	pair	fixed	0	-1	2061	1.8=y 4.16=k 3.2=ed 2.1=y	1.2=qo 4.16=k 3.2=ed 2.1=y	abcdcbcd	1	1	0	0
+1h4p3b2a	1b4p3e2a	pair	fixed	0	-1	2061	1.8=y 4.16=k 3.2=ed 2.1=y	1.2=qo 4.16=ke 3.5=d 2.1=y	abcdcbed	1	0	0	0
+1h4p3e2a	1b4p3b2a	pair	fixed	0	-1	2061	1.8=y 4.16=ke 3.5=d 2.1=y	1.2=qo 4.16=k 3.2=ed 2.1=y	abcdebed	1	0	0	0
+1h4p3e2a	1b4p3e2a	pair	fixed	0	-1	2061	1.8=y 4.16=ke 3.5=d 2.1=y	1.2=qo 4.16=ke 3.5=d 2.1=y	abcdebcd	1	1	0	0
+1i2i3g4h1i	4q1e2l	pair	follow	2	1	1179	1.9=y 2.9=k 3.7=e 4.8=d 1.9=y	4.17=qok 1.5=e 2.12=dy	aabcadef	1	1	0	0
+1i2i3g4h1i	4q1k2l	pair	follow	2	1	1179	1.9=y 2.9=k 3.7=e 4.8=d 1.9=y	4.17=qo 1.11=ke 2.12=dy	aabcadef	1	1	0	0
+1i2k3m	4j1c2k3m	pair	fixed	2	1	1673	1.9=y 2.11=ke 3.13=dy	4.10=q 1.3=o 2.11=ke 3.13=dy	abcdebc	2	2	0	0
+1i2k3m	4j1p2n3m	pair	fixed	2	1	1675	1.9=y 2.11=ke 3.13=dy	4.10=qo 1.16=k 2.14=e 3.13=dy	abcdefc	3	3	0	0
+1i2k3m	4j1q2n3m	pair	fixed	2	1	1675	1.9=y 2.11=ke 3.13=dy	4.10=q 1.17=ok 2.14=e 3.13=dy	abcdefc	1	1	0	0
+1i4b3m	4j3o2k1i	pair	fixed	2	-1	1675	1.9=y 4.2=ke 3.13=dy	4.10=q 3.15=o 2.11=ked 1.9=y	abcdefa	2	2	0	0
+1j2g3d	4a1h2n3d	pair	fixed	2	1	1238	1.10=y 2.7=ke 3.4=dy	4.1=q 1.8=ok 2.14=e 3.4=dy	abcdefc	2	2	0	0
+1j2g3d	4a1n2g3d	clip	fixed	2	1	1238	1.10=y 2.7=ke 3.4=dy	4.1=q 1.14=o 2.7=ke 3.4=dy	abcdebc	2	2	0	0
+1j2g3d	4a1n2g3f4h	clip	fixed	2	1	1238	1.10=y 2.7=ke 3.4=dy	4.1=q 1.14=o 2.7=k 3.6=e 4.8=dy	abcdebfg	2	0	0	0
+1j2g3d	4a1n2g3f4h1j	clip	fixed	2	1	1238	1.10=y 2.7=ke 3.4=dy	4.1=q 1.14=o 2.7=k 3.6=e 4.8=d 1.10=y	abcdebfga	2	0	0	0
+1j2g3d	4a1q2b3d	clip	fixed	1	1	340	1.10=y 2.7=ke 3.4=dy	4.1=q 1.17=ok 2.2=e 3.4=dy	abcdefc	1	1	0	0
+1j2g3d	4a1q2g3d	clip	fixed	1	1	340	1.10=y 2.7=ke 3.4=dy	4.1=q 1.17=o 2.7=ke 3.4=dy	abcdebc	1	1	0	0
+1j2g3d	4a1q2g3f4h	clip	fixed	1	1	340	1.10=y 2.7=ke 3.4=dy	4.1=q 1.17=o 2.7=k 3.6=e 4.8=dy	abcdebfg	1	0	0	0
+1j2g3e4l1j	4q1f2j	pair	follow	3	1	2031	1.10=y 2.7=k 3.5=e 4.12=d 1.10=y	4.17=qok 1.6=e 2.10=dy	abcdaefa	2	2	0	0
+1j2g3e4l1j	4q1f2j3i	pair	follow	3	1	2031	1.10=y 2.7=k 3.5=e 4.12=d 1.10=y	4.17=qok 1.6=e 2.10=d 3.9=y	abcdaefag	2	2	0	0
+1j2g3e4l1j	4q1q2g3e4l1j	pair	follow	3	1	2031	1.10=y 2.7=k 3.5=e 4.12=d 1.10=y	4.17=q 1.17=o 2.7=k 3.5=e 4.12=d 1.10=y	abcdaeebcda	2	2	0	0
+1j2g3f4h	4a1h2n3d	pair	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.8=ok 2.14=e 3.4=dy	abcdedfg	2	2	0	0
+1j2g3f4h	4a1n2g3d	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.14=o 2.7=ke 3.4=dy	abcdefbg	2	0	0	0
+1j2g3f4h	4a1n2g3f4h	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.14=o 2.7=k 3.6=e 4.8=dy	abcdefbcd	2	2	0	0
+1j2g3f4h	4a1n2g3f4h1j	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.14=o 2.7=k 3.6=e 4.8=d 1.10=y	abcdefbcda	2	0	0	0
+1j2g3f4h	4a1q2b3d	clip	fixed	1	1	340	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.17=ok 2.2=e 3.4=dy	abcdefgh	1	1	0	0
+1j2g3f4h	4a1q2g3d	clip	fixed	1	1	340	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.17=o 2.7=ke 3.4=dy	abcdefbg	1	0	0	0
+1j2g3f4h	4a1q2g3f4h	clip	fixed	1	1	340	1.10=y 2.7=k 3.6=e 4.8=dy	4.1=q 1.17=o 2.7=k 3.6=e 4.8=dy	abcdefbcd	1	1	0	0
+1j2g3f4h1j	4a1h2n3d	pair	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=d 1.10=y	4.1=q 1.8=ok 2.14=e 3.4=dy	abcdaedfg	2	2	0	0
+1j2g3f4h1j	4a1n2g3d	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=d 1.10=y	4.1=q 1.14=o 2.7=ke 3.4=dy	abcdaefbg	2	0	0	0
+1j2g3f4h1j	4a1n2g3f4h	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=d 1.10=y	4.1=q 1.14=o 2.7=k 3.6=e 4.8=dy	abcdaefbcd	2	0	0	0
+1j2g3f4h1j	4a1n2g3f4h1j	clip	fixed	2	1	1238	1.10=y 2.7=k 3.6=e 4.8=d 1.10=y	4.1=q 1.14=o 2.7=k 3.6=e 4.8=d 1.10=y	abcdaefbcda	2	2	0	0
+1j2g3k4n	3h4l1n2h3n	pair	fixed	2	1	2369	1.10=y 2.7=k 3.11=e 4.14=dy	3.8=q 4.12=ok 1.14=e 2.8=d 3.14=y	abcdefded	1	1	0	0
+1j2g3k4n1j	3h4l1n2h3n	pair	fixed	2	1	2369	1.10=y 2.7=k 3.11=e 4.14=d 1.10=y	3.8=q 4.12=ok 1.14=e 2.8=d 3.14=y	abcdaefded	1	1	0	0
+1j4d3e2j	4q3e2j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=dy	4.17=qok 3.5=e 2.10=dy	abcadca	2	2	0	0
+1j4d3e2j	4q3e2j1j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=dy	4.17=qok 3.5=e 2.10=d 1.10=y	abcadcaa	2	0	0	0
+1j4d3e2j	4q3k2j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=dy	4.17=qo 3.11=ke 2.10=dy	abcadea	2	2	0	0
+1j4d3e2j	4q3k2j1j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=dy	4.17=qo 3.11=ke 2.10=d 1.10=y	abcadeaa	2	0	0	0
+1j4d3e2j1j	4q3e2j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=d 1.10=y	4.17=qok 3.5=e 2.10=dy	abcaadca	2	0	0	0
+1j4d3e2j1j	4q3e2j1j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=d 1.10=y	4.17=qok 3.5=e 2.10=d 1.10=y	abcaadcaa	2	2	0	0
+1j4d3e2j1j	4q3k2j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=d 1.10=y	4.17=qo 3.11=ke 2.10=dy	abcaadea	2	0	0	0
+1j4d3e2j1j	4q3k2j1j	pair	follow	3	-1	2031	1.10=y 4.4=k 3.5=e 2.10=d 1.10=y	4.17=qo 3.11=ke 2.10=d 1.10=y	abcaadeaa	2	2	0	0
+1k2m3j4g1k	2f3j4g1k	pair	fixed	0	1	1337	1.11=y 2.13=k 3.10=e 4.7=d 1.11=y	2.6=qok 3.10=e 4.7=d 1.11=y	abcdaecda	1	1	1	0
+1k2m3j4g1k	2f3p4n1f	pair	fixed	0	1	1337	1.11=y 2.13=k 3.10=e 4.7=d 1.11=y	2.6=q 3.16=o 4.14=ke 1.6=dy	abcdaefge	1	1	1	0
+1k2m3n	4l1e2m3n	pair	fixed	1	1	877	1.11=y 2.13=ke 3.14=dy	4.12=q 1.5=o 2.13=ke 3.14=dy	abcdebc	1	1	0	0
+1k2m3n	4l1q2o3n	pair	fixed	1	1	877	1.11=y 2.13=ke 3.14=dy	4.12=qo 1.17=k 2.15=e 3.14=dy	abcdefc	1	1	0	0
+1k4d3n	4l3g2m1k	pair	fixed	1	-1	877	1.11=y 4.4=ke 3.14=dy	4.12=q 3.7=o 2.13=ked 1.11=y	abcdefa	1	1	0	0
+1k4l3l2i1k	3i2b1g4d3o	pair	fixed	2	-1	2422	1.11=y 4.12=k 3.12=e 2.9=d 1.11=y	3.9=q 2.2=o 1.7=k 4.4=e 3.15=dy	abbcacdefg	1	1	0	0
+1k4l3l2i1k	3i2b1g4o	pair	fixed	2	-1	2422	1.11=y 4.12=k 3.12=e 2.9=d 1.11=y	3.9=q 2.2=o 1.7=ke 4.15=dy	abbcacdef	1	1	0	0
+1k4p3l2j	3i2b1g4n3n	pair	fixed	1	-1	1529	1.11=y 4.16=k 3.12=e 2.10=dy	3.9=q 2.2=o 1.7=ke 4.14=d 3.14=y	abcdefghh	1	1	0	0
+1l2o3j4j	1j2e3j4j	clip	fixed	0	1	2489	1.12=y 2.15=k 3.10=e 4.10=dy	1.10=q 2.5=ok 3.10=e 4.10=dy	abcccdcc	2	2	0	0
+1l2o3j4j	1j2o3j4j	clip	fixed	0	1	2489	1.12=y 2.15=k 3.10=e 4.10=dy	1.10=qo 2.15=k 3.10=e 4.10=dy	abcccbcc	2	2	0	0
+1m4a3k2d1m	1k4a3k2d1m	pair	fixed	0	-1	2559	1.13=y 4.1=k 3.11=e 2.4=d 1.13=y	1.11=qo 4.1=k 3.11=e 2.4=d 1.13=y	abcdacbcda	1	1	0	0
+1n2g3i	4f1l2j3i	pair	fixed	1	1	579	1.14=y 2.7=ke 3.9=dy	4.6=qo 1.12=k 2.10=e 3.9=dy	abcdefc	1	1	0	0
+1n2g3i	4f1m2g3i	pair	fixed	1	1	579	1.14=y 2.7=ke 3.9=dy	4.6=q 1.13=o 2.7=ke 3.9=dy	abcdebc	2	2	0	0
+1n2g3i	4f1m2j3i	pair	fixed	1	1	579	1.14=y 2.7=ke 3.9=dy	4.6=q 1.13=ok 2.10=e 3.9=dy	abcdefc	1	1	0	0
+1n2l3i	4f1m2g3i	pair	fixed	1	1	581	1.14=y 2.12=ke 3.9=dy	4.6=q 1.13=ok 2.7=e 3.9=dy	abcdefc	1	1	1	0
+1n2l3i	4f1m2l3i	pair	fixed	1	1	581	1.14=y 2.12=ke 3.9=dy	4.6=q 1.13=o 2.12=ke 3.9=dy	abcdebc	1	1	1	0
+1p2h3l4e	1n2h3l4e	pair	follow	1	1	69	1.16=y 2.8=ke 3.12=d 4.5=y	1.14=qo 2.8=ke 3.12=d 4.5=y	abcdebcd	2	2	0	0
+1p2h3l4e	3q4g1e	pair	follow	1	1	69	1.16=y 2.8=ke 3.12=d 4.5=y	3.17=qo 4.7=ke 1.5=dy	abcdefd	2	2	0	0
+1p4e3e2b	4q3e2b	pair	fixed	3	-1	2863	1.16=y 4.5=k 3.5=e 2.2=dy	4.17=qok 3.5=e 2.2=dy	abbcdbc	1	1	0	0
+1p4e3e2b	4q3f2b	pair	fixed	3	-1	2863	1.16=y 4.5=k 3.5=e 2.2=dy	4.17=q 3.6=oke 2.2=dy	abbcdec	1	1	0	0
+1q2j3g	2q3c4d	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	2.17=qok 3.3=e 4.4=dy	abcade	3	3	0	0
+1q2j3g	2q3i4d	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	2.17=qo 3.9=ke 4.4=dy	abcade	3	3	0	0
+1q2j3g	3o4f1e	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	3.15=qo 4.6=ke 1.5=dy	abcdef	3	3	0	0
+1q2j3g	3o4f1e2h	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	3.15=qo 4.6=ke 1.5=d 2.8=y	abcdefg	2	2	0	0
+1q2j3g	3o4p1e	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	3.15=qok 4.16=e 1.5=dy	abcdef	3	3	0	0
+1q2j3g	3o4p1e2h	pair	follow	2	1	968	1.17=y 2.10=ke 3.7=dy	3.15=qok 4.16=e 1.5=d 2.8=y	abcdefg	2	2	0	0
+1q2k3a	4j1e2k3a	pair	fixed	0	1	3449	1.17=y 2.11=ke 3.1=dy	4.10=q 1.5=o 2.11=ke 3.1=dy	abcdebc	1	1	0	0
+1q4c3a	4j3j2k1q	pair	fixed	0	-1	3449	1.17=y 4.3=ke 3.1=dy	4.10=q 3.10=o 2.11=ked 1.17=y	abcddea	1	1	0	0
+1q4f3g	3o2j1e	pair	follow	2	-1	968	1.17=y 4.6=ke 3.7=dy	3.15=qo 2.10=ke 1.5=dy	abcdef	3	3	0	0
+1q4i3d2g	1a4e3d2g	clip	follow	0	-1	2016	1.17=y 4.9=k 3.4=e 2.7=dy	1.1=q 4.5=ok 3.4=e 2.7=dy	abcdefcd	1	1	1	0
+1q4i3d2g	1a4i3d2g	clip	follow	0	-1	2016	1.17=y 4.9=k 3.4=e 2.7=dy	1.1=qo 4.9=k 3.4=e 2.7=dy	abcdebcd	1	1	1	0
+1q4i3d2g	3a2d1g	clip	follow	0	-1	2016	1.17=y 4.9=k 3.4=e 2.7=dy	3.1=qok 2.4=e 1.7=dy	abcdecd	1	1	1	0
+1q4i3d2g	3a2e1g	clip	follow	0	-1	2016	1.17=y 4.9=k 3.4=e 2.7=dy	3.1=q 2.5=oke 1.7=dy	abcdefd	1	1	1	0
+1q4k3j	3d2p1b4j	pair	fixed	0	-1	311	1.17=y 4.11=ke 3.10=dy	3.4=q 2.16=o 1.2=ke 4.10=dy	abcdefc	2	2	0	0
+2a3k4l1j	4q1f2j	pair	follow	3	1	2031	2.1=y 3.11=ke 4.12=d 1.10=y	4.17=qok 1.6=e 2.10=dy	abcdefd	2	2	0	0
+2a3k4l1j	4q1f2j3i	pair	follow	3	1	2031	2.1=y 3.11=ke 4.12=d 1.10=y	4.17=qok 1.6=e 2.10=d 3.9=y	abcdefdg	2	2	0	0
+2a3k4l1j	4q1q2g3e4l1j	pair	follow	3	1	2031	2.1=y 3.11=ke 4.12=d 1.10=y	4.17=q 1.17=o 2.7=k 3.5=e 4.12=d 1.10=y	abcdeefgcd	2	2	0	0
+2a3n4b	1b2j3b4b	clip	fixed	3	1	1154	2.1=y 3.14=ke 4.2=dy	1.2=q 2.10=ok 3.2=e 4.2=dy	abccdcc	1	1	0	0
+2a3n4b	1b2j3n4b	clip	fixed	3	1	1154	2.1=y 3.14=ke 4.2=dy	1.2=q 2.10=o 3.14=ke 4.2=dy	abccdbc	1	1	0	0
+2b1k4h3b	4q3g2l	pair	follow	2	-1	1179	2.2=y 1.11=ke 4.8=d 3.2=y	4.17=qok 3.7=e 2.12=dy	abcadef	2	2	0	0
+2b1k4h3b	4q3i2i1e4h3b	pair	follow	2	-1	1179	2.2=y 1.11=ke 4.8=d 3.2=y	4.17=q 3.9=o 2.9=k 1.5=e 4.8=d 3.2=y	abcadeefca	1	1	0	0
+2b1k4h3b	4q3l2l	pair	follow	2	-1	1179	2.2=y 1.11=ke 4.8=d 3.2=y	4.17=qo 3.12=ke 2.12=dy	abcadee	2	2	0	0
+2b3c4c	1c2j3h4c	pair	fixed	3	1	1187	2.2=y 3.3=ke 4.3=dy	1.3=q 2.10=ok 3.8=e 4.3=dy	abbbcdb	1	1	0	0
+2b3c4e1e2b	1c2j3h4c	pair	fixed	3	1	1187	2.2=y 3.3=k 4.5=e 1.5=d 2.2=y	1.3=q 2.10=ok 3.8=e 4.3=dy	abccabdeb	1	1	0	0
+2b3l4h1i	4q1e2l	pair	follow	2	1	1179	2.2=y 3.12=ke 4.8=d 1.9=y	4.17=qok 1.5=e 2.12=dy	abcdefb	2	2	0	0
+2b3l4h1i	4q1k2l	pair	follow	2	1	1179	2.2=y 3.12=ke 4.8=d 1.9=y	4.17=qo 1.11=ke 2.12=dy	abcdefb	2	2	0	0
+2c1p4d3g	1a4d3g	pair	follow	0	-1	2011	2.3=y 1.16=k 4.4=e 3.7=dy	1.1=qok 4.4=e 3.7=dy	abcdecd	5	5	0	0
+2c1p4d3g	1a4e3d2g	pair	follow	0	-1	2013	2.3=y 1.16=k 4.4=e 3.7=dy	1.1=q 4.5=ok 3.4=e 2.7=dy	abcdefcd	3	3	0	0
+2c1p4d3g	1a4e3g	pair	follow	0	-1	2013	2.3=y 1.16=k 4.4=e 3.7=dy	1.1=q 4.5=oke 3.7=dy	abcdefd	3	3	0	0
+2c1p4d3g	1a4i3d2g	pair	follow	0	-1	2011	2.3=y 1.16=k 4.4=e 3.7=dy	1.1=qo 4.9=k 3.4=e 2.7=dy	abcdefcd	5	5	0	0
+2c3i4d1g	1a2d3g	clip	follow	0	1	2009	2.3=y 3.9=k 4.4=e 1.7=dy	1.1=qo 2.4=ke 3.7=dy	abcdecd	1	1	0	0
+2c3i4d1g	1a2e3g	clip	follow	0	1	2009	2.3=y 3.9=k 4.4=e 1.7=dy	1.1=q 2.5=oke 3.7=dy	abcdefd	1	1	0	0
+2d3e4m	1e2j3i4m	clip	fixed	1	1	3169	2.4=y 3.5=ked 4.13=y	1.5=qok 2.10=e 3.9=d 4.13=y	abcbdec	1	1	0	0
+2e1g4a3h	2a1c4a3h	pair	follow	2	-1	190	2.5=y 1.7=k 4.1=e 3.8=dy	2.1=q 1.3=ok 4.1=e 3.8=dy	abcdcecd	3	3	0	0
+2e1g4a3h	2a1g4a3h	pair	follow	2	-1	190	2.5=y 1.7=k 4.1=e 3.8=dy	2.1=qo 1.7=k 4.1=e 3.8=dy	abcdcbcd	3	3	0	0
+2e1g4a3j2e	2a1b4p	pair	follow	2	-1	183	2.5=y 1.7=k 4.1=e 3.10=d 2.5=y	2.1=qok 1.2=e 4.16=dy	abcdacef	2	2	0	0
+2e1g4a3j2e	2a1c4a3j2e	pair	follow	2	-1	183	2.5=y 1.7=k 4.1=e 3.10=d 2.5=y	2.1=q 1.3=ok 4.1=e 3.10=d 2.5=y	abcdacecda	2	2	0	0
+2e1g4a3j2e	2a1c4p	pair	follow	2	-1	183	2.5=y 1.7=k 4.1=e 3.10=d 2.5=y	2.1=q 1.3=oke 4.16=dy	abcdacef	2	2	0	0
+2e1g4a3j2e	2a1g4a3j2e	pair	follow	2	-1	183	2.5=y 1.7=k 4.1=e 3.10=d 2.5=y	2.1=qo 1.7=k 4.1=e 3.10=d 2.5=y	abcdacbcda	2	2	0	0
+2e1m4l3f2e	2n1m4l3f2e	pair	fixed	1	-1	2719	2.5=y 1.13=k 4.12=e 3.6=d 2.5=y	2.14=qo 1.13=k 4.12=e 3.6=d 2.5=y	abcdaebcda	6	6	0	0
+2e1m4l3f2e	2n1m4l3m	pair	fixed	1	-1	2719	2.5=y 1.13=k 4.12=e 3.6=d 2.5=y	2.14=qo 1.13=k 4.12=ed 3.13=y	abcdaebcb	6	0	0	0
+2e1m4l3m	2n1m4l3f2e	pair	fixed	1	-1	2719	2.5=y 1.13=k 4.12=ed 3.13=y	2.14=qo 1.13=k 4.12=e 3.6=d 2.5=y	abcbdbcea	6	0	0	0
+2e1m4l3m	2n1m4l3m	pair	fixed	1	-1	2719	2.5=y 1.13=k 4.12=ed 3.13=y	2.14=qo 1.13=k 4.12=ed 3.13=y	abcbdbcb	8	8	0	0
+2e3e4p	2a3a4a1a2e	pair	follow	2	1	185	2.5=y 3.5=ke 4.16=dy	2.1=q 3.1=ok 4.1=e 1.1=d 2.5=y	aabcccca	1	1	1	0
+2e3e4p	2a3e4p	pair	follow	2	1	185	2.5=y 3.5=ke 4.16=dy	2.1=qo 3.5=ke 4.16=dy	aabcab	1	1	1	0
+2e3i4a1a2e	2a3e4p	pair	follow	2	1	183	2.5=y 3.9=k 4.1=e 1.1=d 2.5=y	2.1=q 3.5=oke 4.16=dy	abccacad	2	2	2	0
+2e3i4a1a2e	2a3i4a1a2e	pair	follow	2	1	183	2.5=y 3.9=k 4.1=e 1.1=d 2.5=y	2.1=qo 3.9=k 4.1=e 1.1=d 2.5=y	abccacbcca	2	2	2	0
+2f1d4a3k2f	2o1d4a3k2f	clip	follow	0	-1	2784	2.6=y 1.4=k 4.1=e 3.11=d 2.6=y	2.15=qo 1.4=k 4.1=e 3.11=d 2.6=y	abcdaebcda	1	1	0	0
+2f1d4a3k2f	2o1n4a3k2f	clip	follow	0	-1	2784	2.6=y 1.4=k 4.1=e 3.11=d 2.6=y	2.15=q 1.14=ok 4.1=e 3.11=d 2.6=y	abcdaefcda	1	1	0	0
+2f1d4a3k2f	3p2d1d4a3k2f	clip	follow	0	-1	2784	2.6=y 1.4=k 4.1=e 3.11=d 2.6=y	3.16=q 2.4=o 1.4=k 4.1=e 3.11=d 2.6=y	abcdaebbcda	1	1	0	0
+2f1h4f3f	2o1h4f3f	pair	follow	0	-1	2778	2.6=y 1.8=ke 4.6=d 3.6=y	2.15=qo 1.8=ke 4.6=d 3.6=y	abaacbaa	1	1	0	0
+2f1h4f3f	2o1q4f3f	pair	follow	0	-1	2778	2.6=y 1.8=ke 4.6=d 3.6=y	2.15=qok 1.17=e 4.6=d 3.6=y	abaacdaa	1	1	0	0
+2f1h4f3f	3p2d1q4f3f	pair	follow	0	-1	2778	2.6=y 1.8=ke 4.6=d 3.6=y	3.16=q 2.4=ok 1.17=e 4.6=d 3.6=y	abaacdeaa	1	1	0	0
+2f1h4g	2o1h4g	pair	follow	0	-1	2779	2.6=y 1.8=ke 4.7=dy	2.15=qo 1.8=ke 4.7=dy	abcdbc	11	11	0	0
+2f1h4g	2o1q4g	pair	follow	0	-1	2779	2.6=y 1.8=ke 4.7=dy	2.15=qok 1.17=e 4.7=dy	abcdec	11	11	0	0
+2f1h4g	3p2c1q4g	pair	follow	0	-1	2783	2.6=y 1.8=ke 4.7=dy	3.16=qo 2.3=k 1.17=e 4.7=dy	abcdefc	2	2	0	0
+2f1h4g	3p2d1q4g	pair	follow	0	-1	2779	2.6=y 1.8=ke 4.7=dy	3.16=q 2.4=ok 1.17=e 4.7=dy	abcdefc	11	11	0	0
+2f3f4p	3a4c1a2f	pair	follow	1	1	2882	2.6=y 3.6=ke 4.16=dy	3.1=qo 4.3=ke 1.1=d 2.6=y	aabcdca	2	2	0	0
+2f3j4e1e	1n2d3d4e1e	pair	follow	1	1	79	2.6=y 3.10=ke 4.5=d 1.5=y	1.14=q 2.4=ok 3.4=e 4.5=d 1.5=y	abccdeecc	1	1	0	0
+2f3j4e1e	2p3d4e1e	pair	follow	1	1	79	2.6=y 3.10=ke 4.5=d 1.5=y	2.16=qok 3.4=e 4.5=d 1.5=y	abccdecc	1	1	0	0
+2f3j4e1e	2p3j4e1e	pair	follow	1	1	79	2.6=y 3.10=ke 4.5=d 1.5=y	2.16=qo 3.10=ke 4.5=d 1.5=y	abccdbcc	1	1	0	0
+2g1f4c	1n4e3f	clip	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	1.14=qo 4.5=ke 3.6=dy	abcdeb	2	2	0	0
+2g1f4c	1n4e3p2g	pair	follow	2	-1	925	2.7=y 1.6=ke 4.3=dy	1.14=qo 4.5=ke 3.16=d 2.7=y	abcdefa	2	2	0	0
+2g1f4c	1n4o3f	clip	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	1.14=qok 4.15=e 3.6=dy	abcdeb	2	2	0	0
+2g1f4c	1n4o3p2g	pair	follow	2	-1	925	2.7=y 1.6=ke 4.3=dy	1.14=qok 4.15=e 3.16=d 2.7=y	abcdefa	2	2	0	0
+2g1f4c	1n4p3f	clip	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	1.14=q 4.16=oke 3.6=dy	abcdeb	2	2	0	0
+2g1f4c	1n4p3p2g	pair	follow	2	-1	925	2.7=y 1.6=ke 4.3=dy	1.14=q 4.16=oke 3.16=d 2.7=y	abcdeea	4	4	0	0
+2g1f4c	2p1f4c	pair	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	2.16=qo 1.6=ke 4.3=dy	abcdbc	9	9	0	0
+2g1f4c	2p1q4c	pair	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	2.16=qok 1.17=e 4.3=dy	abcdec	9	9	0	0
+2g1f4c	3n2i1d	pair	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	3.14=qo 2.9=ke 1.4=dy	abcdef	4	4	0	0
+2g1f4c	4m3d2i1d	pair	follow	2	-1	922	2.7=y 1.6=ke 4.3=dy	4.13=q 3.4=o 2.9=ke 1.4=dy	abcdefe	2	2	0	0
+2g1f4c	4m3h2h	pair	follow	2	-1	924	2.7=y 1.6=ke 4.3=dy	4.13=qo 3.8=ke 2.8=dy	abcdee	7	7	0	0
+2g1f4c	4m3h2i1d	pair	follow	2	-1	928	2.7=y 1.6=ke 4.3=dy	4.13=qo 3.8=k 2.9=e 1.4=dy	abcdefg	1	1	0	0
+2g1f4c	4m3q2h	pair	follow	2	-1	925	2.7=y 1.6=ke 4.3=dy	4.13=qok 3.17=e 2.8=dy	abcdef	4	4	0	0
+2g1h4p3i	1o4d3e2h	clip	follow	1	-1	127	2.7=y 1.8=ke 4.16=d 3.9=y	1.15=qo 4.4=k 3.5=e 2.8=dy	abcdefgb	1	1	0	0
+2g1h4p3i	1o4n3e2h	clip	follow	1	-1	127	2.7=y 1.8=ke 4.16=d 3.9=y	1.15=q 4.14=ok 3.5=e 2.8=dy	abcdefgb	1	1	0	0
+2g1h4p3i	2q1h4p3i	clip	follow	1	-1	127	2.7=y 1.8=ke 4.16=d 3.9=y	2.17=qo 1.8=ke 4.16=d 3.9=y	abcdebcd	1	1	0	0
+2g1p4e3e	4a3h2c1k	pair	fixed	3	-1	2075	2.7=y 1.16=k 4.5=e 3.5=dy	4.1=q 3.8=o 2.3=ke 1.11=dy	abccdefg	3	3	0	0
+2g1q4c	1n4e3f	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	1.14=qo 4.5=ke 3.6=dy	abcdef	5	5	0	0
+2g1q4c	1n4o3f	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	1.14=qok 4.15=e 3.6=dy	abcdef	5	5	0	0
+2g1q4c	1n4p3f	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	1.14=q 4.16=oke 3.6=dy	abcdef	5	5	0	0
+2g1q4c	2p1q4c	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	2.16=qo 1.17=ke 4.3=dy	abcdbc	5	5	0	0
+2g1q4c	3n2b1d	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	3.14=qok 2.2=e 1.4=dy	abcdef	4	4	0	0
+2g1q4c	3n2i1d	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	3.14=qo 2.9=ke 1.4=dy	abcdef	5	5	0	0
+2g1q4c	4m3b2h	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	4.13=qok 3.2=e 2.8=dy	abcdef	3	3	0	0
+2g1q4c	4m3d2b1d	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	4.13=q 3.4=ok 2.2=e 1.4=dy	abcdefe	4	4	0	0
+2g1q4c	4m3d2i1d	clip	follow	2	-1	914	2.7=y 1.17=ke 4.3=dy	4.13=q 3.4=o 2.9=ke 1.4=dy	abcdefe	3	3	0	0
+2g1q4c	4m3h2h	clip	follow	2	-1	917	2.7=y 1.17=ke 4.3=dy	4.13=qo 3.8=ke 2.8=dy	abcdee	2	2	0	0
+2g3h4c	1n2b3f	clip	follow	2	1	917	2.7=y 3.8=ke 4.3=dy	1.14=qok 2.2=e 3.6=dy	abcdef	1	1	0	0
+2g3h4c	1n2d3q4c	pair	follow	2	1	928	2.7=y 3.8=ke 4.3=dy	1.14=qo 2.4=k 3.17=e 4.3=dy	abcdefc	1	1	0	0
+2g3h4c	1n2i3f	clip	follow	2	1	917	2.7=y 3.8=ke 4.3=dy	1.14=qo 2.9=ke 3.6=dy	abcdef	7	7	0	0
+2g3h4c	2p3d4e1d	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	2.16=q 3.4=o 4.5=ke 1.4=dy	abcdefe	2	2	0	0
+2g3h4c	2p3d4o1d	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	2.16=q 3.4=ok 4.15=e 1.4=dy	abcdefe	9	9	0	0
+2g3h4c	2p3h4c	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	2.16=qo 3.8=ke 4.3=dy	abcdbc	14	14	0	0
+2g3h4c	2p3h4o1d	pair	follow	2	1	924	2.7=y 3.8=ke 4.3=dy	2.16=qo 3.8=k 4.15=e 1.4=dy	abcdbef	7	0	0	0
+2g3h4c	2p3q4c	pair	follow	2	1	925	2.7=y 3.8=ke 4.3=dy	2.16=qok 3.17=e 4.3=dy	abcdec	4	4	0	0
+2g3h4c	3n4e1d	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	3.14=qo 4.5=ke 1.4=dy	abcdef	9	9	0	0
+2g3h4c	3n4o1d	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	3.14=qok 4.15=e 1.4=dy	abcdef	9	9	0	0
+2g3h4c	3n4p1d	pair	follow	2	1	922	2.7=y 3.8=ke 4.3=dy	3.14=q 4.16=oke 1.4=dy	abcdef	9	9	0	0
+2g3h4c	4m1f2h	pair	follow	2	1	924	2.7=y 3.8=ke 4.3=dy	4.13=qo 1.6=ke 2.8=dy	abcdeb	7	7	0	0
+2g3h4c	4m1f2h3f	pair	follow	2	1	924	2.7=y 3.8=ke 4.3=dy	4.13=qo 1.6=ke 2.8=d 3.6=y	abcdebe	5	5	0	0
+2g3h4c	4m1q2h	pair	follow	2	1	924	2.7=y 3.8=ke 4.3=dy	4.13=qok 1.17=e 2.8=dy	abcdeb	9	9	0	0
+2g3h4c	4m1q2h3f	pair	follow	2	1	924	2.7=y 3.8=ke 4.3=dy	4.13=qok 1.17=e 2.8=d 3.6=y	abcdebf	5	5	0	0
+2g3h4o1d	1n2i3f	clip	follow	2	1	920	2.7=y 3.8=k 4.15=e 1.4=dy	1.14=qo 2.9=ke 3.6=dy	abcdefg	4	4	0	0
+2g3h4o1d	2p3d4o1d	clip	follow	2	1	920	2.7=y 3.8=k 4.15=e 1.4=dy	2.16=q 3.4=ok 4.15=e 1.4=dy	abcdedcd	4	4	0	0
+2g3h4o1d	2p3h4c	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	2.16=qo 3.8=ke 4.3=dy	abcdebf	7	0	0	0
+2g3h4o1d	2p3h4o1d	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	2.16=qo 3.8=k 4.15=e 1.4=dy	abcdebcd	7	7	0	0
+2g3h4o1d	2p3q4c	pair	follow	2	1	925	2.7=y 3.8=k 4.15=e 1.4=dy	2.16=qok 3.17=e 4.3=dy	abcdefg	2	2	0	0
+2g3h4o1d	3n4e1d	clip	follow	2	1	920	2.7=y 3.8=k 4.15=e 1.4=dy	3.14=qo 4.5=ke 1.4=dy	abcdefd	4	4	0	0
+2g3h4o1d	3n4o1d	clip	follow	2	1	920	2.7=y 3.8=k 4.15=e 1.4=dy	3.14=qok 4.15=e 1.4=dy	abcdecd	4	4	0	0
+2g3h4o1d	3n4p1d	clip	follow	2	1	920	2.7=y 3.8=k 4.15=e 1.4=dy	3.14=q 4.16=oke 1.4=dy	abcdefd	4	4	0	0
+2g3h4o1d	4m1f2h	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	4.13=qo 1.6=ke 2.8=dy	abcdefb	5	5	0	0
+2g3h4o1d	4m1f2h3f	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	4.13=qo 1.6=ke 2.8=d 3.6=y	abcdefbf	3	3	0	0
+2g3h4o1d	4m1q2h	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	4.13=qok 1.17=e 2.8=dy	abcdefb	5	5	0	0
+2g3h4o1d	4m1q2h3f	pair	follow	2	1	924	2.7=y 3.8=k 4.15=e 1.4=dy	4.13=qok 1.17=e 2.8=d 3.6=y	abcdefbg	3	3	0	0
+2g3i4d1c2g	1a2e3d4h	pair	follow	0	1	2021	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y	1.1=q 2.5=ok 3.4=e 4.8=dy	abcdaefcg	3	3	3	0
+2g3k4f1f	1o2d3e4f1f	pair	follow	1	1	137	2.7=y 3.11=ke 4.6=d 1.6=y	1.15=qo 2.4=k 3.5=e 4.6=d 1.6=y	abccdefcc	3	3	0	0
+2g3k4f1f	1o2e3e4f1f	pair	follow	1	1	137	2.7=y 3.11=ke 4.6=d 1.6=y	1.15=q 2.5=ok 3.5=e 4.6=d 1.6=y	abccdeecc	5	5	0	0
+2g3k4f1f	1o2k3k4f1f	pair	follow	1	1	141	2.7=y 3.11=ke 4.6=d 1.6=y	1.15=q 2.11=o 3.11=ke 4.6=d 1.6=y	abccdbbcc	1	1	0	0
+2g3k4f1f	2q3e4f1f	pair	follow	1	1	137	2.7=y 3.11=ke 4.6=d 1.6=y	2.17=qok 3.5=e 4.6=d 1.6=y	abccdecc	5	5	0	0
+2g3k4f1f	2q3k4f1f	pair	follow	1	1	137	2.7=y 3.11=ke 4.6=d 1.6=y	2.17=qo 3.11=ke 4.6=d 1.6=y	abccdbcc	5	5	0	0
+2g3k4g	1o2e3e4g	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=dy	1.15=qo 2.5=k 3.5=e 4.7=dy	abacdda	3	3	0	0
+2g3k4g	1o2e3e4g1f	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=dy	1.15=qo 2.5=k 3.5=e 4.7=d 1.6=y	abacddae	2	0	0	0
+2g3k4g	1o2k3k4g	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=dy	1.15=q 2.11=o 3.11=ke 4.7=dy	abacbba	3	3	0	0
+2g3k4g	1o2k3k4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=dy	1.15=q 2.11=o 3.11=ke 4.7=d 1.6=y	abacbbad	3	0	0	0
+2g3k4g	1o2o3e4g	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=dy	1.15=q 2.15=ok 3.5=e 4.7=dy	abaccda	3	3	0	0
+2g3k4g	1o2o3e4g1f	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=dy	1.15=q 2.15=ok 3.5=e 4.7=d 1.6=y	abaccdae	2	0	0	0
+2g3k4g	2q3e4g	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=dy	2.17=qok 3.5=e 4.7=dy	abacda	6	6	0	0
+2g3k4g	2q3e4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=dy	2.17=qok 3.5=e 4.7=d 1.6=y	abacdae	5	0	0	0
+2g3k4g	2q3k4g	pair	follow	1	1	142	2.7=y 3.11=ke 4.7=dy	2.17=qo 3.11=ke 4.7=dy	abacba	8	8	0	0
+2g3k4g	2q3k4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=dy	2.17=qo 3.11=ke 4.7=d 1.6=y	abacbad	5	0	0	0
+2g3k4g1f	1o2e3e4g	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=qo 2.5=k 3.5=e 4.7=dy	abacdeea	2	0	0	0
+2g3k4g1f	1o2e3e4g1f	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=qo 2.5=k 3.5=e 4.7=d 1.6=y	abacdeeac	2	2	0	0
+2g3k4g1f	1o2k3k4g	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=q 2.11=o 3.11=ke 4.7=dy	abacdbba	3	0	0	0
+2g3k4g1f	1o2k3k4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=q 2.11=o 3.11=ke 4.7=d 1.6=y	abacdbbac	3	3	0	0
+2g3k4g1f	1o2o3e4g	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=q 2.15=ok 3.5=e 4.7=dy	abacddea	2	0	0	0
+2g3k4g1f	1o2o3e4g1f	clip	follow	1	1	135	2.7=y 3.11=ke 4.7=d 1.6=y	1.15=q 2.15=ok 3.5=e 4.7=d 1.6=y	abacddeac	2	2	0	0
+2g3k4g1f	2q3e4g	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	2.17=qok 3.5=e 4.7=dy	abacdea	5	0	0	0
+2g3k4g1f	2q3e4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	2.17=qok 3.5=e 4.7=d 1.6=y	abacdeac	5	5	0	0
+2g3k4g1f	2q3k4g	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	2.17=qo 3.11=ke 4.7=dy	abacdba	5	0	0	0
+2g3k4g1f	2q3k4g1f	clip	follow	1	1	132	2.7=y 3.11=ke 4.7=d 1.6=y	2.17=qo 3.11=ke 4.7=d 1.6=y	abacdbac	5	5	0	0
+2g3p4c1i2g	3a4c1i2g	pair	fixed	0	1	162	2.7=y 3.16=k 4.3=e 1.9=d 2.7=y	3.1=qok 4.3=e 1.9=d 2.7=y	abcdaecda	1	1	0	0
+2g3p4c1i2g	3a4i1i2g	pair	fixed	0	1	162	2.7=y 3.16=k 4.3=e 1.9=d 2.7=y	3.1=qo 4.9=ke 1.9=d 2.7=y	abcdaedda	1	1	0	0
+2g3p4c1i2g	4o1d2b	pair	fixed	0	1	162	2.7=y 3.16=k 4.3=e 1.9=d 2.7=y	4.15=q 1.4=oke 2.2=dy	abcdaefg	1	1	0	0
+2h1a4i	1i4k3i2h	pair	fixed	0	-1	2420	2.8=y 1.1=ke 4.9=dy	1.9=q 4.11=o 3.9=ked 2.8=y	abccdca	1	1	0	0
+2h1a4i	1i4k3i2p	pair	fixed	0	-1	2420	2.8=y 1.1=ke 4.9=dy	1.9=q 4.11=o 3.9=ke 2.16=dy	abccdce	1	1	0	0
+2h1e4b3g	2b1e4b3g	pair	follow	3	-1	1107	2.8=y 1.5=k 4.2=e 3.7=dy	2.2=qo 1.5=k 4.2=e 3.7=dy	abcdcbcd	2	2	0	0
+2h1e4b3g	2b1f4b3g	clip	follow	3	-1	1107	2.8=y 1.5=k 4.2=e 3.7=dy	2.2=q 1.6=ok 4.2=e 3.7=dy	abcdcecd	1	1	0	0
+2h1g4n3a2h	2q1b4n3a2h	pair	fixed	3	-1	964	2.8=y 1.7=k 4.14=e 3.1=d 2.8=y	2.17=q 1.2=ok 4.14=e 3.1=d 2.8=y	abcdaefcda	2	2	0	0
+2h1g4n3a2h	2q1g4n3a2h	pair	fixed	3	-1	964	2.8=y 1.7=k 4.14=e 3.1=d 2.8=y	2.17=qo 1.7=k 4.14=e 3.1=d 2.8=y	abcdaebcda	2	2	0	0
+2h3c4q1e	2q3c4q1e	pair	fixed	3	1	956	2.8=y 3.3=k 4.17=e 1.5=dy	2.17=qo 3.3=k 4.17=e 1.5=dy	abcdcbcd	2	2	0	0
+2h3c4q1e	2q3k4q1e	pair	fixed	3	1	956	2.8=y 3.3=k 4.17=e 1.5=dy	2.17=q 3.11=ok 4.17=e 1.5=dy	abcdcecd	2	2	0	0
+2h3i4d	2q3c4d	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	2.17=qok 3.3=e 4.4=dy	abcdec	2	2	0	0
+2h3i4d	2q3i4d	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	2.17=qo 3.9=ke 4.4=dy	abcdbc	2	2	0	0
+2h3i4d	3o4f1e	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	3.15=qo 4.6=ke 1.5=dy	abcdef	2	2	0	0
+2h3i4d	3o4f1e2h	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	3.15=qo 4.6=ke 1.5=d 2.8=y	abcdefa	2	2	0	0
+2h3i4d	3o4p1e	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	3.15=qok 4.16=e 1.5=dy	abcdef	2	2	0	0
+2h3i4d	3o4p1e2h	pair	follow	2	1	968	2.8=y 3.9=ke 4.4=dy	3.15=qok 4.16=e 1.5=d 2.8=y	abcdefa	2	2	0	0
+2h3j4d1c2h	3b4d1c2h	pair	fixed	2	1	2078	2.8=y 3.10=k 4.4=e 1.3=d 2.8=y	3.2=qok 4.4=e 1.3=d 2.8=y	abcdaecda	1	1	0	0
+2h3j4d1c2h	3b4j1c2h	pair	fixed	2	1	2078	2.8=y 3.10=k 4.4=e 1.3=d 2.8=y	3.2=qo 4.10=ke 1.3=d 2.8=y	abcdaebda	1	1	0	0
+2i1h4q3j2i	2q1d4q3j2i	pair	fixed	0	-1	1978	2.9=y 1.8=k 4.17=e 3.10=d 2.9=y	2.17=q 1.4=ok 4.17=e 3.10=d 2.9=y	abcdacecda	5	5	0	0
+2i1h4q3j2i	2q1h4q3j2i	pair	fixed	0	-1	1978	2.9=y 1.8=k 4.17=e 3.10=d 2.9=y	2.17=qo 1.8=k 4.17=e 3.10=d 2.9=y	abcdacbcda	5	5	0	0
+2i1j4g3g	4d3i2e1c	pair	fixed	1	-1	482	2.9=y 1.10=k 4.7=e 3.7=dy	4.4=qok 3.9=e 2.5=d 1.3=y	abccdaef	2	2	0	0
+2i1j4g3g	4d3j2j1m	pair	fixed	1	-1	483	2.9=y 1.10=k 4.7=e 3.7=dy	4.4=q 3.10=o 2.10=ke 1.13=dy	abccdbbe	1	1	0	0
+2i3k4m1i	1q2g3e4m1i	clip	follow	0	1	2926	2.9=y 3.11=ke 4.13=d 1.9=y	1.17=q 2.7=ok 3.5=e 4.13=d 1.9=y	abcadefca	2	2	2	0
+2j1e4a	1a4d3f2l1h	pair	fixed	2	-1	291	2.10=y 1.5=ke 4.1=dy	1.1=q 4.4=o 3.6=k 2.12=e 1.8=dy	abccdefg	2	2	0	0
+2j1i4q3e	1a4q3e	pair	fixed	2	-1	285	2.10=y 1.9=k 4.17=ed 3.5=y	1.1=qok 4.17=ed 3.5=y	abcdecd	1	1	0	0
+2j3f4a	1a2n3f4a	pair	fixed	2	1	290	2.10=y 3.6=ke 4.1=dy	1.1=q 2.14=o 3.6=ke 4.1=dy	abccdbc	3	3	0	0
+2k1h4g3g2k	3e2i1h4g3g2k	pair	fixed	1	-1	1329	2.11=y 1.8=k 4.7=e 3.7=d 2.11=y	3.5=q 2.9=o 1.8=k 4.7=e 3.7=d 2.11=y	abccadebcca	1	1	0	0
+2k1l4i3h2k	4f3a2g1e	pair	fixed	2	-1	1470	2.11=y 1.12=k 4.9=e 3.8=d 2.11=y	4.6=q 3.1=o 2.7=ked 1.5=y	abcdaefgh	2	2	0	0
+2k1l4i3h2k	4f3a2g1o	pair	fixed	2	-1	1470	2.11=y 1.12=k 4.9=e 3.8=d 2.11=y	4.6=q 3.1=o 2.7=ke 1.15=dy	abcdaefgh	2	2	0	0
+2k1l4i3h2k	4f3a2g1o4l	pair	fixed	2	-1	1470	2.11=y 1.12=k 4.9=e 3.8=d 2.11=y	4.6=q 3.1=o 2.7=ke 1.15=d 4.12=y	abcdaefghb	2	2	0	0
+2k1l4i3i	4f3a2g1e	pair	fixed	2	-1	1472	2.11=y 1.12=k 4.9=e 3.9=dy	4.6=q 3.1=o 2.7=ked 1.5=y	abccdefg	4	4	0	0
+2k1l4i3i	4f3a2g1o	pair	fixed	2	-1	1472	2.11=y 1.12=k 4.9=e 3.9=dy	4.6=q 3.1=o 2.7=ke 1.15=dy	abccdefg	4	4	0	0
+2k1l4i3i	4f3a2g1o4l	pair	fixed	2	-1	1472	2.11=y 1.12=k 4.9=e 3.9=dy	4.6=q 3.1=o 2.7=ke 1.15=d 4.12=y	abccdefgb	4	4	0	0
+2m1b4k3l2m	4h3c2i1g	pair	fixed	1	-1	669	2.13=y 1.2=k 4.11=e 3.12=d 2.13=y	4.8=q 3.3=o 2.9=ked 1.7=y	abcdaefgh	1	1	0	0
+2m1b4k3l2m	4h3c2i1p	pair	fixed	1	-1	669	2.13=y 1.2=k 4.11=e 3.12=d 2.13=y	4.8=q 3.3=o 2.9=ke 1.16=dy	abcdaefgh	1	1	0	0
+2n1c4h3j2n	1f4h3j2n	clip	fixed	1	-1	3223	2.14=y 1.3=k 4.8=e 3.10=d 2.14=y	1.6=qok 4.8=e 3.10=d 2.14=y	abcdaecda	2	2	0	0
+2n1c4h3j2n	1f4i3f2n	clip	fixed	1	-1	3223	2.14=y 1.3=k 4.8=e 3.10=d 2.14=y	1.6=q 4.9=o 3.6=ked 2.14=y	abcdaefea	2	2	0	0
+2n1c4k	3e2h1g4k	clip	fixed	2	-1	2231	2.14=y 1.3=ked 4.11=y	3.5=qok 2.8=e 1.7=d 4.11=y	abcdefc	2	2	0	0
+2n1e4c3d	2a1e4c3d	clip	follow	0	-1	2038	2.14=y 1.5=ke 4.3=d 3.4=y	2.1=qo 1.5=ke 4.3=d 3.4=y	abcdebcd	1	1	1	0
+2n1e4c3d	3a2p1e4c3d	clip	follow	0	-1	2038	2.14=y 1.5=ke 4.3=d 3.4=y	3.1=q 2.16=o 1.5=ke 4.3=d 3.4=y	abcdefbcd	1	1	1	1
+2n1f4e3f	2h1f4e3f	pair	fixed	2	-1	3270	2.14=y 1.6=k 4.5=ed 3.6=y	2.8=qo 1.6=k 4.5=ed 3.6=y	abcbdbcb	3	3	0	0
+2n1h4c3e2n	3b2d1f	clip	follow	1	-1	2908	2.14=y 1.8=k 4.3=e 3.5=d 2.14=y	3.2=qok 2.4=e 1.6=dy	abcdaefg	1	1	0	0
+2n1h4c3e2n	3b2e1f	clip	follow	1	-1	2908	2.14=y 1.8=k 4.3=e 3.5=d 2.14=y	3.2=q 2.5=oke 1.6=dy	abcdaedf	1	1	0	0
+2n3a4c1f	2a3a4c1f	clip	follow	1	1	2912	2.14=y 3.1=k 4.3=e 1.6=dy	2.1=qo 3.1=k 4.3=e 1.6=dy	abcdbbcd	3	3	0	0
+2n3a4c1f	2a3g4c1f	clip	follow	1	1	2912	2.14=y 3.1=k 4.3=e 1.6=dy	2.1=q 3.7=ok 4.3=e 1.6=dy	abcdbecd	3	3	0	0
+2n3a4c1f	3b4c1f	clip	follow	1	1	2908	2.14=y 3.1=k 4.3=e 1.6=dy	3.2=qok 4.3=e 1.6=dy	abcdecd	7	7	0	0
+2n3a4c1f	3b4d1f	clip	follow	1	1	2908	2.14=y 3.1=k 4.3=e 1.6=dy	3.2=q 4.4=oke 1.6=dy	abcdefd	7	7	0	0
+2n3e4c1d	2a3e4c1d	clip	follow	0	1	2038	2.14=y 3.5=ke 4.3=d 1.4=y	2.1=qo 3.5=ke 4.3=d 1.4=y	abcdebcd	1	1	1	1
+2o1i4m	3f2i1h4l	clip	fixed	2	-1	2287	2.15=y 1.9=ke 4.13=dy	3.6=qok 2.9=e 1.8=d 4.12=y	abcdbef	1	1	0	0
+2o1p4m3m	4j3o2k1i	pair	fixed	2	-1	1675	2.15=y 1.16=k 4.13=e 3.13=dy	4.10=q 3.15=o 2.11=ked 1.9=y	abccdaef	2	2	0	0
+2o3n4n1h2o	3f4a1i2g	clip	fixed	2	1	2288	2.15=y 3.14=k 4.14=e 1.8=d 2.15=y	3.6=q 4.1=o 1.9=ke 2.7=dy	abbcadefg	1	1	0	0
+2o3n4n1h2o	3f4j1d2o	clip	fixed	2	1	2288	2.15=y 3.14=k 4.14=e 1.8=d 2.15=y	3.6=qo 4.10=k 1.4=ed 2.15=y	abbcadefa	1	1	0	0
+2o3n4n1h2o	3f4n1h2o	clip	fixed	2	1	2288	2.15=y 3.14=k 4.14=e 1.8=d 2.15=y	3.6=qok 4.14=e 1.8=d 2.15=y	abbcadbca	1	1	0	0
+2p1c4f3l	2e1c4f3l	clip	fixed	0	-1	1252	2.16=y 1.3=k 4.6=e 3.12=dy	2.5=qo 1.3=k 4.6=e 3.12=dy	abcdebcd	3	3	0	0
+2p1c4f3l	2e1c4f3l2p	clip	fixed	0	-1	1252	2.16=y 1.3=k 4.6=e 3.12=dy	2.5=qo 1.3=k 4.6=e 3.12=d 2.16=y	abcdebcda	3	0	0	0
+2p1c4f3l2p	2e1c4f3l	clip	fixed	0	-1	1252	2.16=y 1.3=k 4.6=e 3.12=d 2.16=y	2.5=qo 1.3=k 4.6=e 3.12=dy	abcdaebcd	3	0	0	0
+2p1c4f3l2p	2e1c4f3l2p	clip	fixed	0	-1	1252	2.16=y 1.3=k 4.6=e 3.12=d 2.16=y	2.5=qo 1.3=k 4.6=e 3.12=d 2.16=y	abcdaebcda	3	3	0	0
+2p1c4o3f2p	2n1c4o3f2p	clip	fixed	1	-1	2698	2.16=y 1.3=k 4.15=e 3.6=d 2.16=y	2.14=qo 1.3=k 4.15=e 3.6=d 2.16=y	abcdaebcda	3	3	0	0
+2p1p4a3j2p	2a1p4a3j2p	pair	follow	2	-1	173	2.16=y 1.16=k 4.1=e 3.10=d 2.16=y	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y	aabcababca	4	4	2	0
+2p3h4o1m2p	2n3h4o1m2p	clip	fixed	1	1	2698	2.16=y 3.8=k 4.15=e 1.13=d 2.16=y	2.14=qo 3.8=k 4.15=e 1.13=d 2.16=y	abcdaebcda	3	3	0	0
+2q1i4d	1p4f3f	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	1.16=qo 4.6=ke 3.6=dy	abcdee	4	4	0	0
+2q1i4d	1p4f3f2q	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	1.16=qo 4.6=ke 3.6=d 2.17=y	abcdeea	3	3	0	0
+2q1i4d	1p4q3f	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	1.16=qok 4.17=e 3.6=dy	abcdae	4	4	0	0
+2q1i4d	1p4q3f2q	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	1.16=qok 4.17=e 3.6=d 2.17=y	abcdaea	3	3	0	0
+2q1i4d	2o1b4d	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=qok 1.2=e 4.4=dy	abcdec	4	4	0	0
+2q1i4d	2o1e4f3f	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=q 1.5=o 4.6=ke 3.6=dy	abcdeff	4	4	0	0
+2q1i4d	2o1e4f3f2q	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=q 1.5=o 4.6=ke 3.6=d 2.17=y	abcdeffa	3	3	0	0
+2q1i4d	2o1e4q3f	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=q 1.5=ok 4.17=e 3.6=dy	abcdeaf	4	4	0	0
+2q1i4d	2o1e4q3f2q	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=q 1.5=ok 4.17=e 3.6=d 2.17=y	abcdeafa	3	3	0	0
+2q1i4d	2o1i4d	pair	follow	3	-1	1865	2.17=y 1.9=ke 4.4=dy	2.15=qo 1.9=ke 4.4=dy	abcdbc	4	4	0	0
+2q1i4d	4n3h2g	pair	follow	3	-1	1867	2.17=y 1.9=ke 4.4=dy	4.14=qo 3.8=ke 2.7=dy	abcdef	2	2	0	0
+2q3h4d	1p2c3f	pair	follow	3	1	1865	2.17=y 3.8=ke 4.4=dy	1.16=qok 2.3=e 3.6=dy	abcdef	4	4	0	0
+2q3h4d	1p2i3f	pair	follow	3	1	1865	2.17=y 3.8=ke 4.4=dy	1.16=qo 2.9=ke 3.6=dy	abcdef	4	4	0	0
+2q3h4d	2o3h4d	pair	follow	3	1	1865	2.17=y 3.8=ke 4.4=dy	2.15=qo 3.8=ke 4.4=dy	abcdbc	4	4	0	0
+2q3h4d	4n1b2g	pair	follow	3	1	1867	2.17=y 3.8=ke 4.4=dy	4.14=qok 1.2=e 2.7=dy	abcdef	2	2	0	0
+2q3h4d	4n1e2c3f	pair	follow	3	1	1867	2.17=y 3.8=ke 4.4=dy	4.14=q 1.5=ok 2.3=e 3.6=dy	abcdefg	2	2	0	0
+2q3h4d	4n1e2i3f	pair	follow	3	1	1867	2.17=y 3.8=ke 4.4=dy	4.14=q 1.5=o 2.9=ke 3.6=dy	abcdefg	2	2	0	0
+2q3h4d	4n1i2g	pair	follow	3	1	1867	2.17=y 3.8=ke 4.4=dy	4.14=qo 1.9=ke 2.7=dy	abcdef	2	2	0	0
+2q3n4a1l	2d3j4a1l	clip	fixed	2	1	3079	2.17=y 3.14=k 4.1=ed 1.12=y	2.4=q 3.10=ok 4.1=ed 1.12=y	abcdefcd	1	1	0	0
+2q3n4a1l	2d3n4a1l	clip	fixed	2	1	3079	2.17=y 3.14=k 4.1=ed 1.12=y	2.4=qo 3.14=k 4.1=ed 1.12=y	abcdebcd	1	1	0	0
+3b2i1e4h3b	4q3g2l	pair	follow	2	-1	1179	3.2=y 2.9=k 1.5=e 4.8=d 3.2=y	4.17=qok 3.7=e 2.12=dy	abcdaefg	1	1	0	0
+3b2i1e4h3b	4q3i2i1e4h3b	pair	follow	2	-1	1179	3.2=y 2.9=k 1.5=e 4.8=d 3.2=y	4.17=q 3.9=o 2.9=k 1.5=e 4.8=d 3.2=y	abcdaebbcda	1	1	0	0
+3b2i1e4h3b	4q3l2l	pair	follow	2	-1	1179	3.2=y 2.9=k 1.5=e 4.8=d 3.2=y	4.17=qo 3.12=ke 2.12=dy	abcdaeff	1	1	0	0
+3d2e1h	1b4e3h	clip	follow	0	-1	2043	3.4=y 2.5=ke 1.8=dy	1.2=qo 4.5=ke 3.8=dy	abcdbc	2	2	2	0
+3d2e1h	1b4f3h	clip	follow	0	-1	2043	3.4=y 2.5=ke 1.8=dy	1.2=q 4.6=oke 3.8=dy	abcdec	2	2	2	0
+3d2e1h	3a2e1h	clip	follow	0	-1	2043	3.4=y 2.5=ke 1.8=dy	3.1=qo 2.5=ke 1.8=dy	abcdbc	2	2	2	0
+3d4e1h	1b2e3h	clip	follow	0	1	2043	3.4=y 4.5=ke 1.8=dy	1.2=qo 2.5=ke 3.8=dy	abcdbc	2	2	2	0
+3d4e1h	2a3q4e1h	clip	follow	0	1	2043	3.4=y 4.5=ke 1.8=dy	2.1=q 3.17=o 4.5=ke 1.8=dy	abcdebc	2	2	2	2
+3d4e1h	3a4e1h	clip	follow	0	1	2043	3.4=y 4.5=ke 1.8=dy	3.1=qo 4.5=ke 1.8=dy	abcdbc	2	2	2	0
+3d4e1h	3a4f1h	clip	follow	0	1	2043	3.4=y 4.5=ke 1.8=dy	3.1=q 4.6=oke 1.8=dy	abcdec	2	2	2	0
+3e2e1p4d3e	3n2e1p4d3e	pair	fixed	1	-1	1820	3.5=y 2.5=k 1.16=e 4.4=d 3.5=y	3.14=qo 2.5=k 1.16=e 4.4=d 3.5=y	aabcadabca	2	2	0	0
+3e2k1g	1a4o3e	clip	fixed	0	-1	2013	3.5=y 2.11=ke 1.7=dy	1.1=qok 4.15=ed 3.5=y	abcdea	3	3	0	0
+3e4c1a2f	3a4c1a2f	pair	follow	1	1	2884	3.5=y 4.3=ke 1.1=d 2.6=y	3.1=qo 4.3=ke 1.1=d 2.6=y	abcdcbcd	2	2	0	0
+3e4q1p2c	3n4q1p2c	pair	fixed	1	1	1820	3.5=y 4.17=k 1.16=e 2.3=dy	3.14=qo 4.17=k 1.16=e 2.3=dy	abcdebcd	2	2	0	0
+3f2c1q4g	2o1h4g	pair	follow	0	-1	2783	3.6=y 2.3=k 1.17=e 4.7=dy	2.15=qo 1.8=ke 4.7=dy	abcdefd	2	2	0	0
+3f2c1q4g	2o1q4g	pair	follow	0	-1	2783	3.6=y 2.3=k 1.17=e 4.7=dy	2.15=qok 1.17=e 4.7=dy	abcdecd	2	2	0	0
+3f2c1q4g	3p2c1q4g	pair	follow	0	-1	2783	3.6=y 2.3=k 1.17=e 4.7=dy	3.16=qo 2.3=k 1.17=e 4.7=dy	abcdebcd	2	2	0	0
+3f2c1q4g	3p2d1q4g	pair	follow	0	-1	2783	3.6=y 2.3=k 1.17=e 4.7=dy	3.16=q 2.4=ok 1.17=e 4.7=dy	abcdefcd	2	2	0	0
+3f2d1q4c	1n4p3p2g	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	1.14=q 4.16=oke 3.16=d 2.7=y	abcdeffg	1	1	0	0
+3f2d1q4c	2p1f4c	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	2.16=qo 1.6=ke 4.3=dy	abcdead	4	4	0	0
+3f2d1q4c	2p1q4c	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	2.16=qok 1.17=e 4.3=dy	abcdecd	4	4	0	0
+3f2d1q4c	4m3h2h	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	4.13=qo 3.8=ke 2.8=dy	abcdeff	3	3	0	0
+3f2d1q4c	4m3h2i1d	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	4.13=qo 3.8=k 2.9=e 1.4=dy	abcdefgb	2	2	0	0
+3f2d1q4c	4m3q2h	pair	follow	2	-1	928	3.6=y 2.4=k 1.17=e 4.3=dy	4.13=qok 3.17=e 2.8=dy	abcdecf	3	3	0	0
+3f2f1p4f3f	3o2b1p4f3f	clip	fixed	1	-1	1889	3.6=y 2.6=k 1.16=e 4.6=d 3.6=y	3.15=q 2.2=ok 1.16=e 4.6=d 3.6=y	aabaacdbaa	2	2	2	0
+3f2f1p4f3f	3o2f1p4f3f	clip	fixed	1	-1	1889	3.6=y 2.6=k 1.16=e 4.6=d 3.6=y	3.15=qo 2.6=k 1.16=e 4.6=d 3.6=y	aabaacabaa	2	2	2	0
+3f2h1f	1n4c3b2f	pair	follow	0	-1	2773	3.6=y 2.8=ke 1.6=dy	1.14=qo 4.3=k 3.2=e 2.6=dy	abacdea	1	1	0	0
+3f2h1f	2o1d4c3b2f	pair	follow	0	-1	2773	3.6=y 2.8=ke 1.6=dy	2.15=q 1.4=o 4.3=k 3.2=e 2.6=dy	abacdefa	1	1	0	0
+3f2h1f	3p2h1f	pair	follow	0	-1	2773	3.6=y 2.8=ke 1.6=dy	3.16=qo 2.8=ke 1.6=dy	abacba	1	1	0	0
+3f2h1f	4o3b2f	pair	follow	0	-1	2773	3.6=y 2.8=ke 1.6=dy	4.15=qok 3.2=e 2.6=dy	abacda	1	1	0	0
+3f2h1f	4o3h2f	pair	follow	0	-1	2773	3.6=y 2.8=ke 1.6=dy	4.15=qo 3.8=ke 2.6=dy	abacba	1	1	0	0
+3f2i1d	1n4e3p2g	pair	follow	2	-1	925	3.6=y 2.9=ke 1.4=dy	1.14=qo 4.5=ke 3.16=d 2.7=y	abcdefg	2	2	0	0
+3f2i1d	1n4o3p2g	pair	follow	2	-1	925	3.6=y 2.9=ke 1.4=dy	1.14=qok 4.15=e 3.16=d 2.7=y	abcdefg	2	2	0	0
+3f2i1d	1n4p3p2g	pair	follow	2	-1	925	3.6=y 2.9=ke 1.4=dy	1.14=q 4.16=oke 3.16=d 2.7=y	abcdeef	3	3	0	0
+3f2i1d	2p1f4c	pair	follow	2	-1	924	3.6=y 2.9=ke 1.4=dy	2.16=qo 1.6=ke 4.3=dy	abcdae	4	4	0	0
+3f2i1d	2p1q4c	pair	follow	2	-1	924	3.6=y 2.9=ke 1.4=dy	2.16=qok 1.17=e 4.3=dy	abcdef	4	4	0	0
+3f2i1d	4m3h2h	pair	follow	2	-1	924	3.6=y 2.9=ke 1.4=dy	4.13=qo 3.8=ke 2.8=dy	abcdee	4	4	0	0
+3f2i1d	4m3q2h	pair	follow	2	-1	925	3.6=y 2.9=ke 1.4=dy	4.13=qok 3.17=e 2.8=dy	abcdef	3	3	0	0
+3f2i1h	3o2i1h	pair	follow	3	-1	1879	3.6=y 2.9=ke 1.8=dy	3.15=qo 2.9=ke 1.8=dy	abcdbc	1	1	0	0
+3f2i1h	3o2i1h4d	pair	follow	3	-1	1879	3.6=y 2.9=ke 1.8=dy	3.15=qo 2.9=ke 1.8=d 4.4=y	abcdbce	1	0	0	0
+3f2i1h4d	3o2i1h	pair	follow	3	-1	1879	3.6=y 2.9=ke 1.8=d 4.4=y	3.15=qo 2.9=ke 1.8=dy	abcdebc	1	0	0	0
+3f2i1h4d	3o2i1h4d	pair	follow	3	-1	1879	3.6=y 2.9=ke 1.8=d 4.4=y	3.15=qo 2.9=ke 1.8=d 4.4=y	abcdebcd	1	1	0	0
+3f4e1d	2p3h4c	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	2.16=qo 3.8=ke 4.3=dy	abcdef	3	3	0	0
+3f4e1d	2p3h4o1d	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	2.16=qo 3.8=k 4.15=e 1.4=dy	abcdefc	3	3	0	0
+3f4e1d	2p3q4c	pair	follow	2	1	925	3.6=y 4.5=ke 1.4=dy	2.16=qok 3.17=e 4.3=dy	abcdef	2	2	0	0
+3f4e1d	4m1f2h	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	4.13=qo 1.6=ke 2.8=dy	abcdae	3	3	0	0
+3f4e1d	4m1f2h3f	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	4.13=qo 1.6=ke 2.8=d 3.6=y	abcdaea	3	3	0	0
+3f4e1d	4m1q2h	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	4.13=qok 1.17=e 2.8=dy	abcdef	3	3	0	0
+3f4e1d	4m1q2h3f	pair	follow	2	1	924	3.6=y 4.5=ke 1.4=dy	4.13=qok 1.17=e 2.8=d 3.6=y	abcdefa	3	3	0	0
+3f4h1p2p	3o4h1p2p	clip	fixed	1	1	1889	3.6=y 4.8=k 1.16=e 2.16=dy	3.15=qo 4.8=k 1.16=e 2.16=dy	abccdbcc	1	1	1	0
+3f4q1h	2h3n4q1h	pair	fixed	2	1	3270	3.6=y 4.17=ke 1.8=dy	2.8=q 3.14=o 4.17=ke 1.8=dy	abccdbc	3	3	0	0
+3g2a1h4j	2i1g4f3g	pair	fixed	2	-1	3324	3.7=y 2.1=ke 1.8=d 4.10=y	2.9=qo 1.7=k 4.6=ed 3.7=y	abcdeafa	1	1	0	0
+3h2h1e	3q2h1e	pair	follow	1	-1	69	3.8=y 2.8=ke 1.5=dy	3.17=qo 2.8=ke 1.5=dy	aabcab	2	2	0	0
+3h2h1e	3q2h1e4e	pair	follow	1	-1	69	3.8=y 2.8=ke 1.5=dy	3.17=qo 2.8=ke 1.5=d 4.5=y	aabcabb	2	0	0	0
+3h2h1e4e	3q2h1e	pair	follow	1	-1	69	3.8=y 2.8=ke 1.5=d 4.5=y	3.17=qo 2.8=ke 1.5=dy	aabbcab	2	0	0	0
+3h2h1e4e	3q2h1e4e	pair	follow	1	-1	69	3.8=y 2.8=ke 1.5=d 4.5=y	3.17=qo 2.8=ke 1.5=d 4.5=y	aabbcabb	2	2	0	0
+3h4g1e	1n2h3l4e	pair	follow	1	1	69	3.8=y 4.7=ke 1.5=dy	1.14=qo 2.8=ke 3.12=d 4.5=y	abcdaec	2	2	0	0
+3h4g1e	3q4g1e	pair	follow	1	1	69	3.8=y 4.7=ke 1.5=dy	3.17=qo 4.7=ke 1.5=dy	abcdbc	2	2	0	0
+3i2e1a	2a1q4o	pair	fixed	2	-1	2937	3.9=y 2.5=ke 1.1=dy	2.1=qo 1.17=ked 4.15=y	abccde	2	2	2	0
+3i2g1f4l3i	4q3e2j	pair	follow	3	-1	2031	3.9=y 2.7=k 1.6=e 4.12=d 3.9=y	4.17=qok 3.5=e 2.10=dy	abcdaefg	2	2	0	0
+3i2g1f4l3i	4q3e2j1j	pair	follow	3	-1	2031	3.9=y 2.7=k 1.6=e 4.12=d 3.9=y	4.17=qok 3.5=e 2.10=d 1.10=y	abcdaefgg	2	2	0	0
+3i2g1f4l3i	4q3k2j	pair	follow	3	-1	2031	3.9=y 2.7=k 1.6=e 4.12=d 3.9=y	4.17=qo 3.11=ke 2.10=dy	abcdaefg	2	2	0	0
+3i2g1f4l3i	4q3k2j1j	pair	follow	3	-1	2031	3.9=y 2.7=k 1.6=e 4.12=d 3.9=y	4.17=qo 3.11=ke 2.10=d 1.10=y	abcdaefgg	2	2	0	0
+3i2i1f	1o4d3e2h	clip	follow	1	-1	127	3.9=y 2.9=ke 1.6=dy	1.15=qo 4.4=k 3.5=e 2.8=dy	aabcdef	1	1	0	0
+3i2i1f	1o4h3e2g	clip	follow	1	-1	122	3.9=y 2.9=ke 1.6=dy	1.15=qo 4.8=k 3.5=e 2.7=dy	aabcdef	1	1	0	0
+3i2i1f	1o4n3e2h	clip	follow	1	-1	127	3.9=y 2.9=ke 1.6=dy	1.15=q 4.14=ok 3.5=e 2.8=dy	aabcdef	1	1	0	0
+3i2i1f	2q1h4p3i	clip	follow	1	-1	122	3.9=y 2.9=ke 1.6=dy	2.17=qo 1.8=ke 4.16=d 3.9=y	aabcdea	2	2	0	0
+3i2o1g4j	1e4c3e2d	pair	fixed	1	-1	3177	3.9=y 2.15=ke 1.7=d 4.10=y	1.5=qo 4.3=k 3.5=ed 2.4=y	abcdefeg	2	2	0	0
+3i4c1a	2a3k4j1a	pair	fixed	2	1	2937	3.9=y 4.3=ke 1.1=dy	2.1=qo 3.11=k 4.10=e 1.1=dy	abccdec	1	1	0	0
+3i4c1c2h	2a3k4j1a	pair	fixed	2	1	2937	3.9=y 4.3=k 1.3=e 2.8=dy	2.1=qo 3.11=k 4.10=e 1.1=dy	abbcdefd	1	1	0	0
+3i4c1c2n3i	3q4c1c2n3i	pair	follow	2	1	1081	3.9=y 4.3=k 1.3=e 2.14=d 3.9=y	3.17=qo 4.3=k 1.3=e 2.14=d 3.9=y	abbcadbbca	2	2	0	0
+3i4c1c2n3i	3q4d1c2n3i	pair	follow	2	1	1081	3.9=y 4.3=k 1.3=e 2.14=d 3.9=y	3.17=q 4.4=ok 1.3=e 2.14=d 3.9=y	abbcadebca	2	2	0	0
+3i4c1c2n3i	4o1c2n3i	pair	follow	2	1	1081	3.9=y 4.3=k 1.3=e 2.14=d 3.9=y	4.15=qok 1.3=e 2.14=d 3.9=y	abbcadbca	2	2	0	0
+3i4c1c2n3i	4o1i2n3i	pair	follow	2	1	1081	3.9=y 4.3=k 1.3=e 2.14=d 3.9=y	4.15=qo 1.9=ke 2.14=d 3.9=y	abbcadaca	2	2	0	0
+3i4d1f2j	4q1f2j	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=dy	4.17=qok 1.6=e 2.10=dy	abcdecd	2	2	0	0
+3i4d1f2j	4q1f2j3i	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=dy	4.17=qok 1.6=e 2.10=d 3.9=y	abcdecda	2	0	0	0
+3i4d1f2j	4q1q2g3e4l1j	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=dy	4.17=q 1.17=o 2.7=k 3.5=e 4.12=d 1.10=y	abcdeefghd	2	2	0	0
+3i4d1f2j3i	4q1f2j	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=d 3.9=y	4.17=qok 1.6=e 2.10=dy	abcdaecd	2	0	0	0
+3i4d1f2j3i	4q1f2j3i	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=d 3.9=y	4.17=qok 1.6=e 2.10=d 3.9=y	abcdaecda	2	2	0	0
+3i4d1f2j3i	4q1q2g3e4l1j	pair	follow	3	1	2031	3.9=y 4.4=k 1.6=e 2.10=d 3.9=y	4.17=q 1.17=o 2.7=k 3.5=e 4.12=d 1.10=y	abcdaeefghd	2	2	0	0
+3i4h1f	1o2i3m4f	clip	follow	1	1	122	3.9=y 4.8=ke 1.6=dy	1.15=qo 2.9=ke 3.13=d 4.6=y	abcdaec	1	1	0	0
+3i4h1f	2q3n4q1f	clip	follow	1	1	122	3.9=y 4.8=ke 1.6=dy	2.17=qo 3.14=k 4.17=e 1.6=dy	abcdedc	1	1	0	0
+3i4j1d2o	3f4a1i2g	clip	fixed	2	1	2287	3.9=y 4.10=k 1.4=ed 2.15=y	3.6=q 4.1=o 1.9=ke 2.7=dy	abcdefag	2	2	1	0
+3i4j1d2o	3f4j1d2o	clip	fixed	2	1	2287	3.9=y 4.10=k 1.4=ed 2.15=y	3.6=qo 4.10=k 1.4=ed 2.15=y	abcdebcd	2	2	1	0
+3i4j1d2o	3f4n1h2o	clip	fixed	2	1	2287	3.9=y 4.10=k 1.4=ed 2.15=y	3.6=qok 4.14=e 1.8=d 2.15=y	abcdefgd	2	2	1	0
+3i4n1h2l3i	1o2c3m4f	pair	follow	1	1	131	3.9=y 4.14=k 1.8=e 2.12=d 3.9=y	1.15=qok 2.3=e 3.13=d 4.6=y	abcdaefgh	1	1	0	0
+3i4n1h2l3i	1o2i3m4f	pair	follow	1	1	131	3.9=y 4.14=k 1.8=e 2.12=d 3.9=y	1.15=qo 2.9=ke 3.13=d 4.6=y	abcdaeafg	1	1	0	0
+3j2f1b	2b1d4j3j	pair	fixed	2	-1	2991	3.10=y 2.6=ke 1.2=dy	2.2=qok 1.4=e 4.10=d 3.10=y	abccdaa	1	1	0	0
+3j2l1i4f	1f4i3f2o	pair	fixed	2	-1	524	3.10=y 2.12=k 1.9=e 4.6=dy	1.6=q 4.9=o 3.6=ke 2.15=dy	abcddcde	1	1	0	0
+3j2l1i4f	1f4i3f2o1l	pair	fixed	2	-1	524	3.10=y 2.12=k 1.9=e 4.6=dy	1.6=q 4.9=o 3.6=ke 2.15=d 1.12=y	abcddcdeb	1	1	0	0
+3j4d1b	2b3n4d1b	pair	fixed	2	1	2991	3.10=y 4.4=ke 1.2=dy	2.2=q 3.14=o 4.4=ke 1.2=dy	abccdbc	1	1	0	0
+3j4d1b	2b3n4d1d2i	pair	fixed	2	1	2991	3.10=y 4.4=ke 1.2=dy	2.2=q 3.14=o 4.4=k 1.4=e 2.9=dy	abccdbbe	1	0	0	0
+3j4d1d2i	2b3n4d1b	pair	fixed	2	1	2991	3.10=y 4.4=k 1.4=e 2.9=dy	2.2=q 3.14=o 4.4=ke 1.2=dy	abbcdebd	1	0	0	0
+3j4d1d2i	2b3n4d1d2i	pair	fixed	2	1	2991	3.10=y 4.4=k 1.4=e 2.9=dy	2.2=q 3.14=o 4.4=k 1.4=e 2.9=dy	abbcdebbc	1	1	0	0
+3j4i1k	2k3o4p1k	clip	fixed	0	1	1610	3.10=y 4.9=ke 1.11=dy	2.11=qo 3.15=k 4.16=e 1.11=dy	abccdec	3	3	0	0
+3j4i1k	2k3p4p1k	clip	fixed	0	1	1610	3.10=y 4.9=ke 1.11=dy	2.11=q 3.16=ok 4.16=e 1.11=dy	abccddc	3	3	0	0
+3k4i1k2b3k	4a1k2b3k	clip	fixed	0	1	2971	3.11=y 4.9=k 1.11=e 2.2=d 3.11=y	4.1=qok 1.11=e 2.2=d 3.11=y	abacadaca	2	2	0	0
+3k4j1l	2l3p4q1l	pair	fixed	0	1	1678	3.11=y 4.10=ke 1.12=dy	2.12=qo 3.16=k 4.17=e 1.12=dy	abccdec	2	2	0	0
+3k4j1l	2l3q4q1l	pair	fixed	0	1	1678	3.11=y 4.10=ke 1.12=dy	2.12=q 3.17=ok 4.17=e 1.12=dy	abccddc	1	1	0	0
+3l2c1k	4a3h2c1k	clip	fixed	3	-1	2075	3.12=y 2.3=ke 1.11=dy	4.1=q 3.8=o 2.3=ke 1.11=dy	abcdebc	1	1	0	0
+3l2f1a	2n1f4k3l	pair	fixed	2	-1	3571	3.12=y 2.6=ke 1.1=dy	2.14=q 1.6=o 4.11=ked 3.12=y	abcdbea	2	2	0	0
+3l2f1d4o	2n1f4k3l	pair	fixed	2	-1	3573	3.12=y 2.6=ke 1.4=d 4.15=y	2.14=q 1.6=o 4.11=ked 3.12=y	abcdebfa	2	2	0	0
+3l2l1f4e3l	2d1f4e3l	pair	fixed	2	-1	3081	3.12=y 2.12=k 1.6=e 4.5=d 3.12=y	2.4=qok 1.6=e 4.5=d 3.12=y	aabcadbca	3	3	0	0
+3l4i1f2f3l	4a1f2f3l	clip	fixed	2	1	1226	3.12=y 4.9=k 1.6=e 2.6=d 3.12=y	4.1=qok 1.6=e 2.6=d 3.12=y	abccadcca	1	1	0	0
+3l4i1f2f3l	4a1l2f3l	clip	fixed	2	1	1226	3.12=y 4.9=k 1.6=e 2.6=d 3.12=y	4.1=qo 1.12=ke 2.6=d 3.12=y	abccadaca	1	1	0	0
+3l4k1a	2n3h4n1a	pair	fixed	2	1	3571	3.12=y 4.11=ke 1.1=dy	2.14=q 3.8=ok 4.14=e 1.1=dy	abcdedc	2	2	0	0
+3m2g1n	2n1m4l3m	pair	fixed	1	-1	2726	3.13=y 2.7=ke 1.14=dy	2.14=qo 1.13=k 4.12=ed 3.13=y	abccada	1	1	0	0
+3m2q1b	2n1p4l3f2p	pair	fixed	1	-1	2708	3.13=y 2.17=ke 1.2=dy	2.14=q 1.16=o 4.12=ke 3.6=d 2.16=y	abcdefge	1	1	0	0
+3m2q1b	2n1p4l3m	pair	fixed	1	-1	2708	3.13=y 2.17=ke 1.2=dy	2.14=q 1.16=o 4.12=ked 3.13=y	abcdefa	1	1	0	0
+3n2d1g	1a4d3g	clip	follow	0	-1	2009	3.14=y 2.4=ke 1.7=dy	1.1=qok 4.4=e 3.7=dy	abcdbc	1	1	1	0
+3n2d1g	1a4e3d2g	clip	follow	0	-1	2009	3.14=y 2.4=ke 1.7=dy	1.1=q 4.5=ok 3.4=e 2.7=dy	abcdebc	1	1	1	0
+3n2d1g	1a4e3g	clip	follow	0	-1	2009	3.14=y 2.4=ke 1.7=dy	1.1=q 4.5=oke 3.7=dy	abcdec	1	1	1	0
+3n2d1g	1a4i3d2g	clip	follow	0	-1	2009	3.14=y 2.4=ke 1.7=dy	1.1=qo 4.9=k 3.4=e 2.7=dy	abcdebc	1	1	1	0
+3n2g1n4n	3h2a1f4d	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=dy	3.8=q 2.1=o 1.6=ked 4.4=y	abaacdef	1	1	0	0
+3n2g1n4n	3h2a1f4n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=dy	3.8=q 2.1=o 1.6=ke 4.14=dy	abaacdea	1	1	0	0
+3n2g1n4n	3h2a1f4n3n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=dy	3.8=q 2.1=o 1.6=ke 4.14=d 3.14=y	abaacdeaa	1	0	0	0
+3n2g1n4n	3h2g1n4n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=dy	3.8=qo 2.7=k 1.14=e 4.14=dy	abaacbaa	1	1	0	0
+3n2g1n4n	3h2g1n4n3n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=dy	3.8=qo 2.7=k 1.14=e 4.14=d 3.14=y	abaacbaaa	1	0	0	0
+3n2g1n4n3n	3h2a1f4d	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=d 3.14=y	3.8=q 2.1=o 1.6=ked 4.4=y	abaaacdef	1	1	0	0
+3n2g1n4n3n	3h2a1f4n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=d 3.14=y	3.8=q 2.1=o 1.6=ke 4.14=dy	abaaacdea	1	0	0	0
+3n2g1n4n3n	3h2a1f4n3n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=d 3.14=y	3.8=q 2.1=o 1.6=ke 4.14=d 3.14=y	abaaacdeaa	1	1	0	0
+3n2g1n4n3n	3h2g1n4n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=d 3.14=y	3.8=qo 2.7=k 1.14=e 4.14=dy	abaaacbaa	1	0	0	0
+3n2g1n4n3n	3h2g1n4n3n	pair	fixed	2	-1	2369	3.14=y 2.7=k 1.14=e 4.14=d 3.14=y	3.8=qo 2.7=k 1.14=e 4.14=d 3.14=y	abaaacbaaa	1	1	0	0
+3n4i1d2g	1a2d3g	pair	follow	0	1	2015	3.14=y 4.9=k 1.4=e 2.7=dy	1.1=qok 2.4=e 3.7=dy	abcdecd	7	7	3	0
+3n4i1d2g	1a2e3g	pair	follow	0	1	2015	3.14=y 4.9=k 1.4=e 2.7=dy	1.1=q 2.5=oke 3.7=dy	abcdefd	7	7	3	0
+3n4i1d2g	3a4d1g	clip	follow	0	1	2013	3.14=y 4.9=k 1.4=e 2.7=dy	3.1=qok 4.4=e 1.7=dy	abcdecd	3	3	3	0
+3n4i1d2g	3a4e1d2g	clip	follow	0	1	2013	3.14=y 4.9=k 1.4=e 2.7=dy	3.1=q 4.5=ok 1.4=e 2.7=dy	abcdefcd	3	3	3	0
+3n4i1d2g	3a4e1g	clip	follow	0	1	2013	3.14=y 4.9=k 1.4=e 2.7=dy	3.1=q 4.5=oke 1.7=dy	abcdefd	3	3	3	0
+3n4i1d2g	3a4i1d2g	clip	follow	0	1	2013	3.14=y 4.9=k 1.4=e 2.7=dy	3.1=qo 4.9=k 1.4=e 2.7=dy	abcdebcd	3	3	3	0
+3p2h1b4p	3a2d1b4p	clip	follow	1	-1	2870	3.16=y 2.8=k 1.2=e 4.16=dy	3.1=q 2.4=ok 1.2=e 4.16=dy	abcadeca	1	1	1	0
+3p2h1b4p	3a2h1b4p	clip	follow	1	-1	2870	3.16=y 2.8=k 1.2=e 4.16=dy	3.1=qo 2.8=k 1.2=e 4.16=dy	abcadbca	1	1	1	0
+3q2i1b4m	4h3h2i1b4m	clip	fixed	0	-1	3320	3.17=y 2.9=k 1.2=e 4.13=dy	4.8=q 3.8=o 2.9=k 1.2=e 4.13=dy	abcdeebcd	1	1	0	0
+3q2i1b4m	4h3h2i1o	clip	fixed	0	-1	3320	3.17=y 2.9=k 1.2=e 4.13=dy	4.8=q 3.8=o 2.9=ked 1.15=y	abcdeebf	1	0	0	0
+3q2i1o	4h3h2i1b4m	clip	fixed	0	-1	3320	3.17=y 2.9=ked 1.15=y	4.8=q 3.8=o 2.9=k 1.2=e 4.13=dy	abcddbef	1	0	0	0
+3q2i1o	4h3h2i1o	clip	fixed	0	-1	3320	3.17=y 2.9=ked 1.15=y	4.8=q 3.8=o 2.9=ked 1.15=y	abcddbc	1	1	0	0
+3q2j1e	3o2j1e	pair	follow	2	-1	968	3.17=y 2.10=ke 1.5=dy	3.15=qo 2.10=ke 1.5=dy	abcdbc	2	2	0	0
+3q4f1e	2q3c4d	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	2.17=qok 3.3=e 4.4=dy	abcade	2	2	0	0
+3q4f1e	2q3i4d	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	2.17=qo 3.9=ke 4.4=dy	abcade	2	2	0	0
+3q4f1e	3o4f1e	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	3.15=qo 4.6=ke 1.5=dy	abcdbc	2	2	0	0
+3q4f1e	3o4f1e2h	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	3.15=qo 4.6=ke 1.5=d 2.8=y	abcdbce	2	0	0	0
+3q4f1e	3o4p1e	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	3.15=qok 4.16=e 1.5=dy	abcdec	2	2	0	0
+3q4f1e	3o4p1e2h	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=dy	3.15=qok 4.16=e 1.5=d 2.8=y	abcdecf	2	0	0	0
+3q4f1e2h	2q3c4d	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	2.17=qok 3.3=e 4.4=dy	abcdaef	2	2	0	0
+3q4f1e2h	2q3i4d	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	2.17=qo 3.9=ke 4.4=dy	abcdaef	2	2	0	0
+3q4f1e2h	3o4f1e	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	3.15=qo 4.6=ke 1.5=dy	abcdebc	2	0	0	0
+3q4f1e2h	3o4f1e2h	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	3.15=qo 4.6=ke 1.5=d 2.8=y	abcdebcd	2	2	0	0
+3q4f1e2h	3o4p1e	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	3.15=qok 4.16=e 1.5=dy	abcdefc	2	0	0	0
+3q4f1e2h	3o4p1e2h	pair	follow	2	1	968	3.17=y 4.6=ke 1.5=d 2.8=y	3.15=qok 4.16=e 1.5=d 2.8=y	abcdefcd	2	2	0	0
+3q4f1k2q	1p2c3f	pair	follow	3	1	1865	3.17=y 4.6=ke 1.11=d 2.17=y	1.16=qok 2.3=e 3.6=dy	abcadeb	3	3	0	0
+3q4f1k2q	1p2i3f	pair	follow	3	1	1865	3.17=y 4.6=ke 1.11=d 2.17=y	1.16=qo 2.9=ke 3.6=dy	abcadeb	3	3	0	0
+3q4f1k2q	2o3h4d	pair	follow	3	1	1865	3.17=y 4.6=ke 1.11=d 2.17=y	2.15=qo 3.8=ke 4.4=dy	abcadef	3	3	0	0
+3q4f1k2q	4n1b2g	pair	follow	3	1	1867	3.17=y 4.6=ke 1.11=d 2.17=y	4.14=qok 1.2=e 2.7=dy	abcadef	1	1	0	0
+3q4f1k2q	4n1e2c3f	pair	follow	3	1	1867	3.17=y 4.6=ke 1.11=d 2.17=y	4.14=q 1.5=ok 2.3=e 3.6=dy	abcadefb	1	1	0	0
+3q4f1k2q	4n1e2i3f	pair	follow	3	1	1867	3.17=y 4.6=ke 1.11=d 2.17=y	4.14=q 1.5=o 2.9=ke 3.6=dy	abcadefb	1	1	0	0
+3q4f1k2q	4n1i2g	pair	follow	3	1	1867	3.17=y 4.6=ke 1.11=d 2.17=y	4.14=qo 1.9=ke 2.7=dy	abcadef	1	1	0	0
+3q4k1a2a	4h1c2i3q	clip	fixed	0	1	3321	3.17=y 4.11=ke 1.1=d 2.1=y	4.8=q 1.3=ok 2.9=ed 3.17=y	abccdefa	1	1	0	0
+3q4k1a2a	4h1m2i3q	clip	fixed	0	1	3321	3.17=y 4.11=ke 1.1=d 2.1=y	4.8=qo 1.13=k 2.9=ed 3.17=y	abccdefa	1	1	0	0
+4c1c2q3p4c	1o2h3p4c	pair	follow	3	1	1827	4.3=y 1.3=k 2.17=e 3.16=d 4.3=y	1.15=qo 2.8=ke 3.16=d 4.3=y	aabcadeca	2	2	0	0
+4c1c2q3p4c	1o2q3p4c	pair	follow	3	1	1827	4.3=y 1.3=k 2.17=e 3.16=d 4.3=y	1.15=qok 2.17=e 3.16=d 4.3=y	aabcadbca	2	2	0	0
+4c1c2q3p4c	4m1c2q3p4c	pair	follow	3	1	1827	4.3=y 1.3=k 2.17=e 3.16=d 4.3=y	4.13=qo 1.3=k 2.17=e 3.16=d 4.3=y	aabcadabca	2	2	0	0
+4c1f2a3j	1q2a3j	clip	fixed	0	1	2922	4.3=y 1.6=k 2.1=ed 3.10=y	1.17=qok 2.1=ed 3.10=y	abcdecd	1	1	0	0
+4c1f2a3j	1q2f3c	clip	fixed	0	1	2922	4.3=y 1.6=k 2.1=ed 3.10=y	1.17=q 2.6=oke 3.3=dy	abcdeba	1	1	0	0
+4c1i2g	3f4j1g2g	pair	fixed	0	1	434	4.3=y 1.9=ke 2.7=dy	3.6=q 4.10=ok 1.7=e 2.7=dy	abcdecc	3	3	0	0
+4c1i2g	3f4j1i2g	pair	fixed	0	1	434	4.3=y 1.9=ke 2.7=dy	3.6=q 4.10=o 1.9=ke 2.7=dy	abcdebc	3	3	0	0
+4c1i2g	3f4j1i2i3a4c	pair	fixed	0	1	434	4.3=y 1.9=ke 2.7=dy	3.6=q 4.10=o 1.9=k 2.9=e 3.1=d 4.3=y	abcdebbfa	3	0	0	0
+4c1i2g	3f4m1g2g	pair	fixed	0	1	434	4.3=y 1.9=ke 2.7=dy	3.6=qo 4.13=k 1.7=e 2.7=dy	abcdecc	3	3	0	0
+4c1i2i3a4c	3f4j1g2g	pair	fixed	0	1	434	4.3=y 1.9=k 2.9=e 3.1=d 4.3=y	3.6=q 4.10=ok 1.7=e 2.7=dy	abbcadeff	3	3	0	0
+4c1i2i3a4c	3f4j1i2g	pair	fixed	0	1	434	4.3=y 1.9=k 2.9=e 3.1=d 4.3=y	3.6=q 4.10=o 1.9=ke 2.7=dy	abbcadebf	3	0	0	0
+4c1i2i3a4c	3f4j1i2i3a4c	pair	fixed	0	1	434	4.3=y 1.9=k 2.9=e 3.1=d 4.3=y	3.6=q 4.10=o 1.9=k 2.9=e 3.1=d 4.3=y	abbcadebbca	3	3	0	0
+4c1i2i3a4c	3f4m1g2g	pair	fixed	0	1	434	4.3=y 1.9=k 2.9=e 3.1=d 4.3=y	3.6=qo 4.13=k 1.7=e 2.7=dy	abbcadeff	3	3	0	0
+4c3e2n1l	4m3a2n1l	pair	fixed	2	-1	1830	4.3=y 3.5=k 2.14=ed 1.12=y	4.13=q 3.1=ok 2.14=ed 1.12=y	abcdefcd	2	2	2	0
+4c3e2n1l	4m3e2n1l	pair	fixed	2	-1	1830	4.3=y 3.5=k 2.14=ed 1.12=y	4.13=qo 3.5=k 2.14=ed 1.12=y	abcdebcd	2	2	2	0
+4c3g2p1f	1o4i3q2p1f	pair	follow	3	-1	1827	4.3=y 3.7=ke 2.16=d 1.6=y	1.15=qo 4.9=k 3.17=e 2.16=d 1.6=y	abcdefgcd	3	3	0	0
+4c3g2p1f	1o4q3p2f	pair	follow	3	-1	1827	4.3=y 3.7=ke 2.16=d 1.6=y	1.15=q 4.17=oke 3.16=d 2.6=y	abcdefcd	2	2	0	0
+4c3g2p1f	4m3g2p1f	pair	follow	3	-1	1827	4.3=y 3.7=ke 2.16=d 1.6=y	4.13=qo 3.7=ke 2.16=d 1.6=y	abcdebcd	5	5	0	0
+4c3g2p1f	4m3q2p1f	pair	follow	3	-1	1827	4.3=y 3.7=ke 2.16=d 1.6=y	4.13=qok 3.17=e 2.16=d 1.6=y	abcdefcd	5	5	0	0
+4d1f2h3n	3h4l1n2h3n	pair	fixed	2	1	2369	4.4=y 1.6=ke 2.8=d 3.14=y	3.8=q 4.12=ok 1.14=e 2.8=d 3.14=y	abcdcedcd	1	1	0	0
+4d1q2i	3h4l1i2i	pair	fixed	1	1	1468	4.4=y 1.17=ke 2.9=dy	3.8=q 4.12=ok 1.9=e 2.9=dy	abcdecc	3	3	0	0
+4d3c2i1h	3o2i1h	pair	follow	3	-1	1884	4.4=y 3.3=k 2.9=e 1.8=dy	3.15=qok 2.9=e 1.8=dy	abcdecd	2	2	0	0
+4d3c2i1h	4n3c2i1h	pair	follow	3	-1	1884	4.4=y 3.3=k 2.9=e 1.8=dy	4.14=qo 3.3=k 2.9=e 1.8=dy	abcdebcd	2	2	0	0
+4d3c2i1h	4n3d2i1h	pair	follow	3	-1	1884	4.4=y 3.3=k 2.9=e 1.8=dy	4.14=q 3.4=ok 2.9=e 1.8=dy	abcdeacd	2	2	0	0
+4d3e2i	2a1c4a3h	pair	follow	2	-1	190	4.4=y 3.5=ke 2.9=dy	2.1=q 1.3=ok 4.1=e 3.8=dy	abcdedf	2	2	0	0
+4d3e2i	2a1g4a3h	pair	follow	2	-1	190	4.4=y 3.5=ke 2.9=dy	2.1=qo 1.7=k 4.1=e 3.8=dy	abcdedf	2	2	0	0
+4d3g2k1o4d	3h2a1f4d	pair	fixed	1	-1	1473	4.4=y 3.7=k 2.11=e 1.15=d 4.4=y	3.8=q 2.1=o 1.6=ked 4.4=y	abcdaefga	3	3	0	0
+4d3g2k1o4d	3h2k1o4d	pair	fixed	1	-1	1473	4.4=y 3.7=k 2.11=e 1.15=d 4.4=y	3.8=qok 2.11=e 1.15=d 4.4=y	abcdaecda	3	3	0	0
+4e3j2f	3q2h1e	pair	follow	1	-1	69	4.5=y 3.10=ke 2.6=dy	3.17=qo 2.8=ke 1.5=dy	abcdea	2	2	0	0
+4e3j2f	3q2h1e4e	pair	follow	1	-1	69	4.5=y 3.10=ke 2.6=dy	3.17=qo 2.8=ke 1.5=d 4.5=y	abcdeaa	2	2	0	0
+4e3j2f1p	3q2h1e	pair	follow	1	-1	69	4.5=y 3.10=ke 2.6=d 1.16=y	3.17=qo 2.8=ke 1.5=dy	abcdefa	2	2	0	0
+4e3j2f1p	3q2h1e4e	pair	follow	1	-1	69	4.5=y 3.10=ke 2.6=d 1.16=y	3.17=qo 2.8=ke 1.5=d 4.5=y	abcdefaa	2	2	0	0
+4f1c2g	2a3a4c1f	clip	follow	1	1	2912	4.6=y 1.3=ke 2.7=dy	2.1=qo 3.1=k 4.3=e 1.6=dy	abcddba	3	3	0	0
+4f1c2g	2a3g4c1f	clip	follow	1	1	2912	4.6=y 1.3=ke 2.7=dy	2.1=q 3.7=ok 4.3=e 1.6=dy	abcdcba	3	3	0	0
+4f1c2g	3b4c1f	clip	follow	1	1	2910	4.6=y 1.3=ke 2.7=dy	3.2=qok 4.3=e 1.6=dy	abcdba	5	5	0	0
+4f1c2g	3b4d1f	clip	follow	1	1	2910	4.6=y 1.3=ke 2.7=dy	3.2=q 4.4=oke 1.6=dy	abcdea	5	5	0	0
+4f1h2f	4o1h2f	pair	follow	0	1	2773	4.6=y 1.8=ke 2.6=dy	4.15=qo 1.8=ke 2.6=dy	abacba	3	3	0	0
+4f1h2g	1o2i3m4f	clip	follow	1	1	122	4.6=y 1.8=ke 2.7=dy	1.15=qo 2.9=ke 3.13=d 4.6=y	abcdefa	1	1	0	0
+4f1h2g	2q3n4q1f	clip	follow	1	1	122	4.6=y 1.8=ke 2.7=dy	2.17=qo 3.14=k 4.17=e 1.6=dy	abcdeda	1	1	0	0
+4f1h2g3i	1o2i3m4f	clip	follow	1	1	122	4.6=y 1.8=ke 2.7=d 3.9=y	1.15=qo 2.9=ke 3.13=d 4.6=y	abcdedfa	1	1	0	0
+4f1h2g3i	2q3n4q1f	clip	follow	1	1	122	4.6=y 1.8=ke 2.7=d 3.9=y	2.17=qo 3.14=k 4.17=e 1.6=dy	abcdefea	1	1	0	0
+4f1h2h	1o2c3m4f	clip	follow	1	1	127	4.6=y 1.8=ke 2.8=dy	1.15=qok 2.3=e 3.13=d 4.6=y	abbcdea	1	1	0	0
+4f1h2h	1o2i3m4f	clip	follow	1	1	127	4.6=y 1.8=ke 2.8=dy	1.15=qo 2.9=ke 3.13=d 4.6=y	abbcdea	1	1	0	0
+4f1i2n3i	3q4c1c2n3i	pair	follow	2	1	1081	4.6=y 1.9=ke 2.14=d 3.9=y	3.17=qo 4.3=k 1.3=e 2.14=d 3.9=y	abcbdeecb	2	2	0	0
+4f1i2n3i	3q4d1c2n3i	pair	follow	2	1	1081	4.6=y 1.9=ke 2.14=d 3.9=y	3.17=q 4.4=ok 1.3=e 2.14=d 3.9=y	abcbdefcb	2	2	0	0
+4f1i2n3i	4o1c2n3i	pair	follow	2	1	1081	4.6=y 1.9=ke 2.14=d 3.9=y	4.15=qok 1.3=e 2.14=d 3.9=y	abcbdecb	2	2	0	0
+4f1i2n3i	4o1i2n3i	pair	follow	2	1	1077	4.6=y 1.9=ke 2.14=d 3.9=y	4.15=qo 1.9=ke 2.14=d 3.9=y	abcbdbcb	6	6	2	0
+4f3a2d1f	2a1k4h3f2g	clip	follow	1	-1	2912	4.6=y 3.1=k 2.4=e 1.6=dy	2.1=q 1.11=o 4.8=k 3.6=e 2.7=dy	abcabdeaf	3	3	0	0
+4f3a2d1f	3b2d1f	clip	follow	1	-1	2910	4.6=y 3.1=k 2.4=e 1.6=dy	3.2=qok 2.4=e 1.6=dy	abcadca	5	5	0	0
+4f3a2d1f	3b2e1f	clip	follow	1	-1	2910	4.6=y 3.1=k 2.4=e 1.6=dy	3.2=q 2.5=oke 1.6=dy	abcadea	5	5	0	0
+4f3f2f1g	3q2f1g	pair	follow	2	-1	1079	4.6=y 3.6=k 2.6=e 1.7=dy	3.17=qok 2.6=e 1.7=dy	aaabcab	1	1	0	0
+4f3f2f1g	3q2f1g4f	pair	follow	2	-1	1079	4.6=y 3.6=k 2.6=e 1.7=dy	3.17=qok 2.6=e 1.7=d 4.6=y	aaabcaba	1	0	0	0
+4f3f2f1g	4o3f2f1g	pair	follow	2	-1	1077	4.6=y 3.6=k 2.6=e 1.7=dy	4.15=qo 3.6=k 2.6=e 1.7=dy	aaabcaab	3	3	0	0
+4f3f2f1g	4o3f2f1g4f	pair	follow	2	-1	1077	4.6=y 3.6=k 2.6=e 1.7=dy	4.15=qo 3.6=k 2.6=e 1.7=d 4.6=y	aaabcaaba	3	0	0	0
+4f3f2f1g4f	3q2f1g	pair	follow	2	-1	1079	4.6=y 3.6=k 2.6=e 1.7=d 4.6=y	3.17=qok 2.6=e 1.7=dy	aaabacab	1	0	0	0
+4f3f2f1g4f	3q2f1g4f	pair	follow	2	-1	1079	4.6=y 3.6=k 2.6=e 1.7=d 4.6=y	3.17=qok 2.6=e 1.7=d 4.6=y	aaabacaba	1	1	0	0
+4f3f2f1g4f	4o3f2f1g	pair	follow	2	-1	1077	4.6=y 3.6=k 2.6=e 1.7=d 4.6=y	4.15=qo 3.6=k 2.6=e 1.7=dy	aaabacaab	3	0	0	0
+4f3f2f1g4f	4o3f2f1g4f	pair	follow	2	-1	1077	4.6=y 3.6=k 2.6=e 1.7=d 4.6=y	4.15=qo 3.6=k 2.6=e 1.7=d 4.6=y	aaabacaaba	3	3	0	0
+4f3h2f	1n4c3b2f	pair	follow	0	-1	2773	4.6=y 3.8=ke 2.6=dy	1.14=qo 4.3=k 3.2=e 2.6=dy	abacdea	3	3	0	0
+4f3h2f	2o1d4c3b2f	pair	follow	0	-1	2773	4.6=y 3.8=ke 2.6=dy	2.15=q 1.4=o 4.3=k 3.2=e 2.6=dy	abacdefa	3	3	0	0
+4f3h2f	3p2h1f	pair	follow	0	-1	2773	4.6=y 3.8=ke 2.6=dy	3.16=qo 2.8=ke 1.6=dy	abacba	3	3	0	0
+4f3h2f	4o3b2f	pair	follow	0	-1	2773	4.6=y 3.8=ke 2.6=dy	4.15=qok 3.2=e 2.6=dy	abacda	3	3	0	0
+4f3h2f	4o3d2h1f	pair	follow	0	-1	2775	4.6=y 3.8=ke 2.6=dy	4.15=q 3.4=ok 2.8=e 1.6=dy	abacdba	1	1	0	0
+4f3h2f	4o3h2f	pair	follow	0	-1	2773	4.6=y 3.8=ke 2.6=dy	4.15=qo 3.8=ke 2.6=dy	abacba	3	3	0	0
+4f3j2h1n4f	2e1q4b3c	pair	fixed	2	-1	3119	4.6=y 3.10=k 2.8=e 1.14=d 4.6=y	2.5=q 1.17=o 4.2=ked 3.3=y	abcdaefgh	1	1	0	0
+4f3j2h1n4f	2e1q4b3i2k	pair	fixed	2	-1	3119	4.6=y 3.10=k 2.8=e 1.14=d 4.6=y	2.5=q 1.17=o 4.2=k 3.9=e 2.11=dy	abcdaefghi	1	1	0	0
+4f3j2h1n4f	2e1q4b3m	pair	fixed	2	-1	3119	4.6=y 3.10=k 2.8=e 1.14=d 4.6=y	2.5=q 1.17=o 4.2=ke 3.13=dy	abcdaefgh	1	1	0	0
+4f3k2h	1o4m3e2h	clip	follow	1	-1	131	4.6=y 3.11=ke 2.8=dy	1.15=q 4.13=ok 3.5=e 2.8=dy	abcdefc	4	4	1	0
+4f3k2h	2q1h4g	clip	follow	1	-1	132	4.6=y 3.11=ke 2.8=dy	2.17=qok 1.8=e 4.7=dy	abcdce	3	3	1	0
+4f3k2h	2q1h4g3i	clip	follow	1	-1	132	4.6=y 3.11=ke 2.8=dy	2.17=qok 1.8=e 4.7=d 3.9=y	abcdcef	3	3	1	0
+4f3k2l1f	1o4d3e2l1f	pair	follow	1	-1	131	4.6=y 3.11=ke 2.12=d 1.6=y	1.15=q 4.4=ok 3.5=e 2.12=d 1.6=y	abcadefca	3	3	0	0
+4f3k2l1f	1o4j3k2l1f	pair	follow	1	-1	134	4.6=y 3.11=ke 2.12=d 1.6=y	1.15=q 4.10=o 3.11=ke 2.12=d 1.6=y	abcadebca	1	1	1	0
+4f3k2l1f	1o4m3e2l1f	pair	follow	1	-1	135	4.6=y 3.11=ke 2.12=d 1.6=y	1.15=q 4.13=ok 3.5=e 2.12=d 1.6=y	abcadefca	2	2	2	2
+4f3k2l1f	1o4n3e2l1f	pair	follow	1	-1	131	4.6=y 3.11=ke 2.12=d 1.6=y	1.15=qo 4.14=k 3.5=e 2.12=d 1.6=y	abcadefca	3	3	0	0
+4g1c2q3b4g	4p1c2q3b4g	pair	fixed	3	1	2807	4.7=y 1.3=k 2.17=e 3.2=d 4.7=y	4.16=qo 1.3=k 2.17=e 3.2=d 4.7=y	abcdaebcda	3	3	3	0
+4g1c2q3b4g	4p1k2q3b4g	pair	fixed	3	1	2807	4.7=y 1.3=k 2.17=e 3.2=d 4.7=y	4.16=q 1.11=ok 2.17=e 3.2=d 4.7=y	abcdaefcda	3	3	3	0
+4g1j2k	4p1d2k	pair	follow	2	1	1128	4.7=y 1.10=ke 2.11=dy	4.16=qok 1.4=e 2.11=dy	abcdec	1	1	1	0
+4g1j2k	4p1j2k	pair	follow	2	1	1126	4.7=y 1.10=ke 2.11=dy	4.16=qo 1.10=ke 2.11=dy	abcdbc	4	4	4	0
+4g1k2b	4q1d2b	pair	fixed	2	1	2028	4.7=y 1.11=ke 2.2=dy	4.17=q 1.4=oke 2.2=dy	abcdec	1	1	0	0
+4g1k2b	4q1k2b	pair	fixed	2	1	2028	4.7=y 1.11=ke 2.2=dy	4.17=qo 1.11=ke 2.2=dy	abcdbc	1	1	0	0
+4g1p2d3g	1a2d3g	pair	follow	0	1	2015	4.7=y 1.16=k 2.4=e 3.7=dy	1.1=qok 2.4=e 3.7=dy	abcadca	1	1	0	0
+4g1p2d3g	1a2e3g	pair	follow	0	1	2015	4.7=y 1.16=k 2.4=e 3.7=dy	1.1=q 2.5=oke 3.7=dy	abcadea	1	1	0	0
+4g3f2f1n4g	4q3f2f1n4g	pair	follow	3	-1	2036	4.7=y 3.6=k 2.6=e 1.14=d 4.7=y	4.17=qo 3.6=k 2.6=e 1.14=d 4.7=y	abbcadbbca	1	1	0	0
+4g3k2j	4q3e2j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=dy	4.17=qok 3.5=e 2.10=dy	abcdec	2	2	0	0
+4g3k2j	4q3e2j1j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=dy	4.17=qok 3.5=e 2.10=d 1.10=y	abcdecc	2	0	0	0
+4g3k2j	4q3k2j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=dy	4.17=qo 3.11=ke 2.10=dy	abcdbc	2	2	0	0
+4g3k2j	4q3k2j1j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=dy	4.17=qo 3.11=ke 2.10=d 1.10=y	abcdbcc	2	0	0	0
+4g3k2j1j	4q3e2j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=d 1.10=y	4.17=qok 3.5=e 2.10=dy	abccdec	2	0	0	0
+4g3k2j1j	4q3e2j1j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=d 1.10=y	4.17=qok 3.5=e 2.10=d 1.10=y	abccdecc	2	2	0	0
+4g3k2j1j	4q3k2j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=d 1.10=y	4.17=qo 3.11=ke 2.10=dy	abccdbc	2	0	0	0
+4g3k2j1j	4q3k2j1j	pair	follow	3	-1	2031	4.7=y 3.11=ke 2.10=d 1.10=y	4.17=qo 3.11=ke 2.10=d 1.10=y	abccdbcc	2	2	0	0
+4h1d2b	4q1d2b	pair	fixed	3	1	2854	4.8=y 1.4=ke 2.2=dy	4.17=qo 1.4=ke 2.2=dy	abcdbc	3	3	1	0
+4h3e2b	4q3e2b	pair	fixed	3	-1	2854	4.8=y 3.5=ke 2.2=dy	4.17=qo 3.5=ke 2.2=dy	abcdbc	2	2	0	0
+4h3j2e1c4h	3b2e1c4h	pair	fixed	2	-1	2078	4.8=y 3.10=k 2.5=e 1.3=d 4.8=y	3.2=qok 2.5=e 1.3=d 4.8=y	abcdaecda	1	1	0	0
+4h3l2l	4q3g2l	clip	follow	2	-1	1173	4.8=y 3.12=ke 2.12=dy	4.17=qok 3.7=e 2.12=dy	abbcdb	1	1	0	0
+4h3l2l	4q3i2m1i	clip	follow	2	-1	1173	4.8=y 3.12=ke 2.12=dy	4.17=q 3.9=ok 2.13=e 1.9=dy	abbcded	1	1	0	0
+4h3l2l	4q3i2m1i4h	clip	follow	2	-1	1173	4.8=y 3.12=ke 2.12=dy	4.17=q 3.9=ok 2.13=e 1.9=d 4.8=y	abbcdeda	1	1	0	0
+4h3l2l	4q3l2l	clip	follow	2	-1	1165	4.8=y 3.12=ke 2.12=dy	4.17=qo 3.12=ke 2.12=dy	abbcbb	6	6	2	0
+4i1f2k3p	2h3n4q1h	pair	fixed	2	1	3270	4.9=y 1.6=k 2.11=e 3.16=dy	2.8=q 3.14=o 4.17=ke 1.8=dy	abcdefge	3	3	0	0
+4j1b2e	3d4n1b2e	clip	fixed	2	1	2177	4.10=y 1.2=ke 2.5=dy	3.4=q 4.14=o 1.2=ke 2.5=dy	abcdebc	3	3	0	0
+4j3l2g1f4j	3d2g1f4j	clip	fixed	2	-1	2179	4.10=y 3.12=k 2.7=e 1.6=d 4.10=y	3.4=qok 2.7=e 1.6=d 4.10=y	abcdaecda	2	2	0	0
+4j3n2l1h4j	2i1g4f3g	pair	fixed	2	-1	3320	4.10=y 3.14=k 2.12=e 1.8=d 4.10=y	2.9=qo 1.7=k 4.6=ed 3.7=y	abcdaefgf	5	5	0	0
+4k1c2n	3e4o1c2n	clip	fixed	2	1	2232	4.11=y 1.3=ked 2.14=y	3.5=q 4.15=o 1.3=ked 2.14=y	abcdebc	1	1	0	0
+4l1i2g	3f4a1i2g	clip	fixed	2	1	2287	4.12=y 1.9=ke 2.7=dy	3.6=q 4.1=o 1.9=ke 2.7=dy	abcdebc	1	1	1	0
+4l1i2g	3f4j1d2o	clip	fixed	2	1	2287	4.12=y 1.9=ke 2.7=dy	3.6=qo 4.10=k 1.4=ed 2.15=y	abcdefg	1	1	1	0
+4l1i2g	3f4n1h2o	clip	fixed	2	1	2287	4.12=y 1.9=ke 2.7=dy	3.6=qok 4.14=e 1.8=d 2.15=y	abcdefg	1	1	1	0
+4l3b2i1n4l	3f2i1n4l	pair	fixed	2	-1	2276	4.12=y 3.2=k 2.9=e 1.14=d 4.12=y	3.6=qok 2.9=e 1.14=d 4.12=y	abcdaecda	1	1	0	0
+4l3g2k1o	4f3g2k1o	clip	fixed	2	-1	1462	4.12=y 3.7=k 2.11=e 1.15=dy	4.6=qo 3.7=k 2.11=e 1.15=dy	abcdebcd	1	1	0	0
+4l3g2p1o	4f3g2p1o	clip	fixed	2	-1	1467	4.12=y 3.7=k 2.16=e 1.15=dy	4.6=qo 3.7=k 2.16=e 1.15=dy	abcdebcd	1	1	0	0
+4l3g2p1o	4f3g2p1o4l	clip	fixed	2	-1	1467	4.12=y 3.7=k 2.16=e 1.15=dy	4.6=qo 3.7=k 2.16=e 1.15=d 4.12=y	abcdebcda	1	0	0	0
+4l3g2p1o4l	4f3g2p1o	clip	fixed	2	-1	1467	4.12=y 3.7=k 2.16=e 1.15=d 4.12=y	4.6=qo 3.7=k 2.16=e 1.15=dy	abcdaebcd	1	0	0	0
+4l3g2p1o4l	4f3g2p1o4l	clip	fixed	2	-1	1467	4.12=y 3.7=k 2.16=e 1.15=d 4.12=y	4.6=qo 3.7=k 2.16=e 1.15=d 4.12=y	abcdaebcda	1	1	0	0
+4m1g2l3f4m	1h2l3f4m	pair	follow	1	1	3321	4.13=y 1.7=k 2.12=e 3.6=d 4.13=y	1.8=qok 2.12=e 3.6=d 4.13=y	abcdaecda	3	3	0	0
+4m1g2l3f4m	1h2m3f4m	pair	follow	1	1	3321	4.13=y 1.7=k 2.12=e 3.6=d 4.13=y	1.8=q 2.13=oke 3.6=d 4.13=y	abcdaeada	3	3	0	0
+4m1g2l3f4m	4h1g2l3f4m	pair	follow	1	1	3321	4.13=y 1.7=k 2.12=e 3.6=d 4.13=y	4.8=qo 1.7=k 2.12=e 3.6=d 4.13=y	abcdaebcda	3	3	0	0
+4m1g2l3f4m	4h1k2o	pair	follow	1	1	3321	4.13=y 1.7=k 2.12=e 3.6=d 4.13=y	4.8=qok 1.11=e 2.15=dy	abcdaefg	3	3	0	0
+4m1g2l3f4m	4h1l2o	pair	follow	1	1	3321	4.13=y 1.7=k 2.12=e 3.6=d 4.13=y	4.8=q 1.12=oke 2.15=dy	abcdaecf	3	3	0	0
+4m1m2i3q	4h1c2i3q	clip	fixed	0	1	3321	4.13=y 1.13=k 2.9=ed 3.17=y	4.8=q 1.3=ok 2.9=ed 3.17=y	aabcdebc	1	1	0	0
+4m1m2i3q	4h1m2i3q	clip	fixed	0	1	3321	4.13=y 1.13=k 2.9=ed 3.17=y	4.8=qo 1.13=k 2.9=ed 3.17=y	aabcdabc	1	1	0	0
+4m1p2n3m	4k1f2n3m	pair	fixed	0	1	3500	4.13=y 1.16=k 2.14=e 3.13=dy	4.11=q 1.6=ok 2.14=e 3.13=dy	abcadeca	2	2	0	0
+4m1p2n3m	4k1p2n3m	pair	fixed	0	1	3500	4.13=y 1.16=k 2.14=e 3.13=dy	4.11=qo 1.16=k 2.14=e 3.13=dy	abcadbca	2	2	0	0
+4n3b2b	4h3b2b	pair	follow	3	-1	1578	4.14=y 3.2=ke 2.2=dy	4.8=qo 3.2=ke 2.2=dy	abbcbb	2	2	0	0
+4n3b2b	4h3m2b	pair	follow	3	-1	1578	4.14=y 3.2=ke 2.2=dy	4.8=qok 3.13=e 2.2=dy	abbcdb	2	2	0	0
+4o1o2m3l	4i1o2m3l	pair	fixed	2	1	1627	4.15=y 1.15=k 2.13=e 3.12=dy	4.9=qo 1.15=k 2.13=e 3.12=dy	aabcdabc	1	1	0	0
+4o1o2m3l	4i1p2m3l	pair	fixed	2	1	1627	4.15=y 1.15=k 2.13=e 3.12=dy	4.9=q 1.16=ok 2.13=e 3.12=dy	aabcdebc	1	1	0	0
+4o1q2h	2a3k4j1a	pair	fixed	2	1	2937	4.15=y 1.17=ke 2.8=dy	2.1=qo 3.11=k 4.10=e 1.1=dy	abcdefd	1	1	0	0
+4o3i2d1j4o	1a4e3d2h	pair	follow	0	-1	2033	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	1.1=q 4.5=ok 3.4=e 2.8=dy	abcdaefcg	1	1	1	1
+4o3i2d1j4o	1a4i3d2h	pair	follow	0	-1	2033	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	1.1=qo 4.9=k 3.4=e 2.8=dy	abcdaebcf	1	1	1	1
+4o3i2d1j4o	2a1e4h	pair	follow	0	-1	2033	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	2.1=q 1.5=oke 4.8=dy	abcdaefg	3	3	3	3
+4o3i2d1j4o	3a2d1j4o	pair	follow	0	-1	2028	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	3.1=qok 2.4=e 1.10=d 4.15=y	abcdaecda	8	8	4	1
+4o3i2d1j4o	3a2e1d4h	pair	follow	0	-1	2028	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	3.1=q 2.5=ok 1.4=e 4.8=dy	abcdaefcg	1	1	1	0
+4o3i2d1j4o	3a2e1j4o	pair	follow	0	-1	2028	4.15=y 3.9=k 2.4=e 1.10=d 4.15=y	3.1=q 2.5=oke 1.10=d 4.15=y	abcdaefda	8	8	4	1
+4o3k2h	2a1q4o	pair	fixed	2	-1	2937	4.15=y 3.11=ke 2.8=dy	2.1=qo 1.17=ked 4.15=y	abcdea	2	2	2	0
+4p1l2f3l	4a1f2f3l	clip	fixed	2	1	1226	4.16=y 1.12=ke 2.6=d 3.12=y	4.1=qok 1.6=e 2.6=d 3.12=y	abcbdccb	1	1	0	0
+4p1l2f3l	4a1l2f3l	clip	fixed	2	1	1226	4.16=y 1.12=ke 2.6=d 3.12=y	4.1=qo 1.12=ke 2.6=d 3.12=y	abcbdbcb	1	1	0	0
+4p1p2l3a	4k1p2l3a	pair	fixed	1	1	828	4.16=y 1.16=k 2.12=e 3.1=dy	4.11=qo 1.16=k 2.12=e 3.1=dy	aabcdabc	1	1	0	0
+4p1p2l3a	4k1q2l3a	pair	fixed	1	1	828	4.16=y 1.16=k 2.12=e 3.1=dy	4.11=q 1.17=ok 2.12=e 3.1=dy	aabcdebc	1	1	0	0
+4p1p2n3m	4j1p2n3m	pair	fixed	2	1	1675	4.16=y 1.16=k 2.14=e 3.13=dy	4.10=qo 1.16=k 2.14=e 3.13=dy	aabcdabc	2	2	0	0
+4p1p2n3m	4j1q2n3m	pair	fixed	2	1	1675	4.16=y 1.16=k 2.14=e 3.13=dy	4.10=q 1.17=ok 2.14=e 3.13=dy	aabcdebc	1	1	0	0
+4p3f2j1m	4e3f2j1m	clip	fixed	0	-1	3159	4.16=y 3.6=k 2.10=e 1.13=dy	4.5=qo 3.6=k 2.10=e 1.13=dy	abcdebcd	2	2	1	0
+4p3f2j1m	4e3f2j1m4p	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=dy	4.5=qo 3.6=k 2.10=e 1.13=d 4.16=y	abcdebcda	1	0	0	0
+4p3f2j1m	4e3j2p1m	clip	fixed	0	-1	3159	4.16=y 3.6=k 2.10=e 1.13=dy	4.5=q 3.10=o 2.16=ke 1.13=dy	abcdecad	2	2	1	0
+4p3f2j1m	4e3j2p1m4p	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=dy	4.5=q 3.10=o 2.16=ke 1.13=d 4.16=y	abcdecada	1	0	0	0
+4p3f2j1m4p	4e3f2j1m	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=d 4.16=y	4.5=qo 3.6=k 2.10=e 1.13=dy	abcdaebcd	1	0	0	0
+4p3f2j1m4p	4e3f2j1m4p	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=d 4.16=y	4.5=qo 3.6=k 2.10=e 1.13=d 4.16=y	abcdaebcda	1	1	0	0
+4p3f2j1m4p	4e3j2p1m	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=d 4.16=y	4.5=q 3.10=o 2.16=ke 1.13=dy	abcdaecad	1	0	0	0
+4p3f2j1m4p	4e3j2p1m4p	clip	fixed	0	-1	3160	4.16=y 3.6=k 2.10=e 1.13=d 4.16=y	4.5=q 3.10=o 2.16=ke 1.13=d 4.16=y	abcdaecada	1	1	0	0
+4p3k2h	2a1q4p	pair	fixed	2	-1	2942	4.16=y 3.11=ke 2.8=dy	2.1=qo 1.17=ked 4.16=y	abcdea	2	2	0	0
+4p3k2o1b4p	4j3k2o1b4p	pair	fixed	2	-1	1671	4.16=y 3.11=k 2.15=e 1.2=d 4.16=y	4.10=qo 3.11=k 2.15=e 1.2=d 4.16=y	abcdaebcda	2	2	0	0
+4q1c2h3l	2e3o4b1f	clip	fixed	0	1	1253	4.17=y 1.3=k 2.8=e 3.12=dy	2.5=q 3.15=o 4.2=ked 1.6=y	abcdefgh	2	2	0	0
+4q1c2h3l4q	2e3o4b1f	clip	fixed	0	1	1253	4.17=y 1.3=k 2.8=e 3.12=d 4.17=y	2.5=q 3.15=o 4.2=ked 1.6=y	abcdaefgh	2	2	0	0
+4q3k2h	1o4m3e2h	pair	follow	1	-1	140	4.17=y 3.11=ke 2.8=dy	1.15=q 4.13=ok 3.5=e 2.8=dy	abcdefc	2	2	2	2

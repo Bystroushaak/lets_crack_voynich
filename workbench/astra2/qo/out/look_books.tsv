@@ -1,0 +1,1041 @@
+book	language	sample	kind	letters	tokens	keys	max_rarest	total_here	example
+latin_aegidius_corboliensis_medicaminum	latin	ordered	four	191833	31673	1	1	60	ofus olus flus lus
+latin_aegidius_corboliensis_medicaminum	latin	ordered	three	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	seven	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	eight	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	bridge	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	tail	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	double	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	ordered	six	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	four	191833	31673	58	1	10	utos ueos teos eos
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	three	191833	31673	20	1	58	ia sa iaisa
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	seven	191833	31673	3	1	44	tnru teru neru eru ts ns tstns
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	eight	191833	31673	0	0	0	
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	bridge	191833	31673	13	1	6	toac tfac ofac fac tsrton
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	tail	191833	31673	2	1	50	ui ai uiuai utcuai
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	double	191833	31673	672	1	37	uiet uret iret ret ia
+latin_aegidius_corboliensis_medicaminum	latin	shuffled	six	191833	31673	661	1	62	eiso erso irso rso eu iu
+latin_alphita	latin	ordered	four	73965	13168	0	0	0	
+latin_alphita	latin	ordered	three	73965	13168	0	0	0	
+latin_alphita	latin	ordered	seven	73965	13168	0	0	0	
+latin_alphita	latin	ordered	eight	73965	13168	0	0	0	
+latin_alphita	latin	ordered	bridge	73965	13168	0	0	0	
+latin_alphita	latin	ordered	tail	73965	13168	0	0	0	
+latin_alphita	latin	ordered	double	73965	13168	0	0	0	
+latin_alphita	latin	ordered	six	73965	13168	0	0	0	
+latin_alphita	latin	shuffled	four	73965	13168	14	1	7	ctie cuie tuie uie
+latin_alphita	latin	shuffled	three	73965	13168	9	1	41	ti ui titui
+latin_alphita	latin	shuffled	seven	73965	13168	0	0	0	
+latin_alphita	latin	shuffled	eight	73965	13168	0	0	0	
+latin_alphita	latin	shuffled	bridge	73965	13168	0	0	0	
+latin_alphita	latin	shuffled	tail	73965	13168	0	0	0	
+latin_alphita	latin	shuffled	double	73965	13168	163	1	32	fias fcas icas cas iu
+latin_alphita	latin	shuffled	six	73965	13168	157	1	45	mens mtns etns tns mi ei
+latin_bacon_secretum_secretorum	latin	ordered	four	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	three	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	seven	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	eight	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	bridge	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	tail	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	double	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	ordered	six	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	shuffled	four	222842	39337	288	1	18	toie tnie onie nie
+latin_bacon_secretum_secretorum	latin	shuffled	three	222842	39337	23	1	191	ti ei titei
+latin_bacon_secretum_secretorum	latin	shuffled	seven	222842	39337	26	1	196	temc tumc eumc umc ti ei titei
+latin_bacon_secretum_secretorum	latin	shuffled	eight	222842	39337	0	0	0	
+latin_bacon_secretum_secretorum	latin	shuffled	bridge	222842	39337	71	1	12	esai euai suai uai etoesr
+latin_bacon_secretum_secretorum	latin	shuffled	tail	222842	39337	2	1	192	ti ei titei tnutei
+latin_bacon_secretum_secretorum	latin	shuffled	double	222842	39337	3425	1	117	uits uats iats ats ie
+latin_bacon_secretum_secretorum	latin	shuffled	six	222842	39337	3394	1	199	tiua tsua isua sua te ie
+latin_baldo_novus_esopus	latin	ordered	four	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	three	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	seven	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	eight	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	bridge	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	tail	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	double	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	ordered	six	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	shuffled	four	47757	9058	6	1	6	naue niue aiue iue
+latin_baldo_novus_esopus	latin	shuffled	three	47757	9058	6	1	19	us as usuas
+latin_baldo_novus_esopus	latin	shuffled	seven	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	shuffled	eight	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	shuffled	bridge	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	shuffled	tail	47757	9058	0	0	0	
+latin_baldo_novus_esopus	latin	shuffled	double	47757	9058	55	1	16	naue niue aiue iue ac
+latin_baldo_novus_esopus	latin	shuffled	six	47757	9058	51	1	18	naue niue aiue iue nc ac
+latin_bernard_gordon_de_crisi	latin	ordered	four	197328	34958	1	2	44	unam uiam niam iam
+latin_bernard_gordon_de_crisi	latin	ordered	three	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	ordered	seven	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	ordered	eight	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	ordered	bridge	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	ordered	tail	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	ordered	double	197328	34958	2	2	47	unam uiam niam iam ne
+latin_bernard_gordon_de_crisi	latin	ordered	six	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	shuffled	four	197328	34958	190	1	14	utse uise tise ise
+latin_bernard_gordon_de_crisi	latin	shuffled	three	197328	34958	16	1	152	ie te ieite
+latin_bernard_gordon_de_crisi	latin	shuffled	seven	197328	34958	15	1	118	icns itns ctns tns ie ce ieice
+latin_bernard_gordon_de_crisi	latin	shuffled	eight	197328	34958	0	0	0	
+latin_bernard_gordon_de_crisi	latin	shuffled	bridge	197328	34958	52	1	15	tase tise aise ise trntad
+latin_bernard_gordon_de_crisi	latin	shuffled	tail	197328	34958	2	1	106	ui ni uiuni uoeuni
+latin_bernard_gordon_de_crisi	latin	shuffled	double	197328	34958	2258	1	96	reuo rsuo esuo suo ei
+latin_bernard_gordon_de_crisi	latin	shuffled	six	197328	34958	2235	1	156	uest uast east ast ui ei
+latin_carpini_historia_mongalorum	latin	ordered	four	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	three	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	seven	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	eight	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	bridge	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	tail	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	double	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	ordered	six	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	shuffled	four	67070	12229	12	1	9	ouie otie utie tie
+latin_carpini_historia_mongalorum	latin	shuffled	three	67070	12229	6	1	35	ou iu ouoiu
+latin_carpini_historia_mongalorum	latin	shuffled	seven	67070	12229	1	1	30	oaes oies aies ies or ar oroar
+latin_carpini_historia_mongalorum	latin	shuffled	eight	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	shuffled	bridge	67070	12229	1	1	5	atin asin tsin sin aulatr
+latin_carpini_historia_mongalorum	latin	shuffled	tail	67070	12229	0	0	0	
+latin_carpini_historia_mongalorum	latin	shuffled	double	67070	12229	132	1	29	ouie otie utie tie ua
+latin_carpini_historia_mongalorum	latin	shuffled	six	67070	12229	118	1	40	eitu eatu iatu atu en in
+latin_de_bury_philobiblon	latin	ordered	four	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	three	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	seven	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	eight	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	bridge	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	tail	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	double	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	ordered	six	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	shuffled	four	97317	14755	6	1	5	tnus teus neus eus
+latin_de_bury_philobiblon	latin	shuffled	three	97317	14755	8	1	25	rt it rtrit
+latin_de_bury_philobiblon	latin	shuffled	seven	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	shuffled	eight	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	shuffled	bridge	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	shuffled	tail	97317	14755	0	0	0	
+latin_de_bury_philobiblon	latin	shuffled	double	97317	14755	64	1	23	besa busa eusa usa et
+latin_de_bury_philobiblon	latin	shuffled	six	97317	14755	55	1	38	tnus teus neus eus ti ni
+latin_de_mirabilibus_mundi	latin	ordered	four	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	three	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	seven	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	eight	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	bridge	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	tail	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	double	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	ordered	six	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	shuffled	four	50575	9277	2	1	4	uiea ucea icea cea
+latin_de_mirabilibus_mundi	latin	shuffled	three	50575	9277	6	1	37	ie ce ieice
+latin_de_mirabilibus_mundi	latin	shuffled	seven	50575	9277	1	1	30	uiea ucea icea cea um im umuim
+latin_de_mirabilibus_mundi	latin	shuffled	eight	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	shuffled	bridge	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	shuffled	tail	50575	9277	0	0	0	
+latin_de_mirabilibus_mundi	latin	shuffled	double	50575	9277	23	1	20	uiea ucea icea cea it
+latin_de_mirabilibus_mundi	latin	shuffled	six	50575	9277	21	1	41	eura enra unra nra ei ui
+latin_gesta_romanorum	latin	ordered	four	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	three	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	seven	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	eight	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	bridge	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	tail	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	double	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	ordered	six	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	shuffled	four	82373	15731	51	1	8	nesi nmsi emsi msi
+latin_gesta_romanorum	latin	shuffled	three	82373	15731	7	1	70	ei ti eieti
+latin_gesta_romanorum	latin	shuffled	seven	82373	15731	2	1	29	umar uear mear ear uc mc ucumc
+latin_gesta_romanorum	latin	shuffled	eight	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	shuffled	bridge	82373	15731	8	1	6	iema ioma eoma oma iufied
+latin_gesta_romanorum	latin	shuffled	tail	82373	15731	0	0	0	
+latin_gesta_romanorum	latin	shuffled	double	82373	15731	591	1	50	seoa smoa emoa moa ei
+latin_gesta_romanorum	latin	shuffled	six	82373	15731	569	1	83	uear umar emar mar ui ei
+latin_herbarium_egerton747	latin	ordered	four	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	three	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	seven	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	eight	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	bridge	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	tail	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	double	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	ordered	six	484364	84548	0	0	0	
+latin_herbarium_egerton747	latin	shuffled	four	484364	84548	2286	2	22	cmet ciet miet iet
+latin_herbarium_egerton747	latin	shuffled	three	484364	84548	52	1	323	ae ie aeaie
+latin_herbarium_egerton747	latin	shuffled	seven	484364	84548	553	1	332	aiur asur isur sur ae ie aeaie
+latin_herbarium_egerton747	latin	shuffled	eight	484364	84548	56	1	290	uaeo uneo aneo neo ui ai uiuai uscuai
+latin_herbarium_egerton747	latin	shuffled	bridge	484364	84548	1604	1	21	uaet uiet aiet iet urfuam
+latin_herbarium_egerton747	latin	shuffled	tail	484364	84548	12	1	282	ui ai uiuai uscuai
+latin_herbarium_egerton747	latin	shuffled	double	484364	84548	27411	2	155	sati suti auti uti ae
+latin_herbarium_egerton747	latin	shuffled	six	484364	84548	27387	2	290	tuin trin urin rin te ue
+latin_kalila_et_dimna	latin	ordered	four	160047	30132	1	1	111	uiro uero iero ero
+latin_kalila_et_dimna	latin	ordered	three	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	ordered	seven	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	ordered	eight	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	ordered	bridge	160047	30132	1	1	112	uiro uero iero ero utcuid
+latin_kalila_et_dimna	latin	ordered	tail	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	ordered	double	160047	30132	3	1	660	uiro uero iero ero in
+latin_kalila_et_dimna	latin	ordered	six	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	shuffled	four	160047	30132	217	1	14	ncei nuei cuei uei
+latin_kalila_et_dimna	latin	shuffled	three	160047	30132	16	1	136	ue ie ueuie
+latin_kalila_et_dimna	latin	shuffled	seven	160047	30132	11	1	130	eonr eanr oanr anr ei oi eieoi
+latin_kalila_et_dimna	latin	shuffled	eight	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	shuffled	bridge	160047	30132	43	1	15	ncei nuei cuei uei ntanco
+latin_kalila_et_dimna	latin	shuffled	tail	160047	30132	0	0	0	
+latin_kalila_et_dimna	latin	shuffled	double	160047	30132	2565	1	90	oens ouns euns uns ei
+latin_kalila_et_dimna	latin	shuffled	six	160047	30132	2530	1	139	iuof isof usof sof ie ue
+latin_kempis_imitatio_christi	latin	ordered	four	223847	41752	1	1	41	scit suit cuit uit
+latin_kempis_imitatio_christi	latin	ordered	three	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	seven	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	eight	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	bridge	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	tail	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	double	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	ordered	six	223847	41752	0	0	0	
+latin_kempis_imitatio_christi	latin	shuffled	four	223847	41752	548	2	10	uset uaet saet aet
+latin_kempis_imitatio_christi	latin	shuffled	three	223847	41752	26	1	184	ti ei titei
+latin_kempis_imitatio_christi	latin	shuffled	seven	223847	41752	72	1	189	teuc tmuc emuc muc ti ei titei
+latin_kempis_imitatio_christi	latin	shuffled	eight	223847	41752	4	1	174	isut icut scut cut ie se ieise iaoise
+latin_kempis_imitatio_christi	latin	shuffled	bridge	223847	41752	148	1	14	tfai teai feai eai trmtfs
+latin_kempis_imitatio_christi	latin	shuffled	tail	223847	41752	3	1	167	ie se ieise iaoise
+latin_kempis_imitatio_christi	latin	shuffled	double	223847	41752	6562	2	68	uset uaet saet aet si
+latin_kempis_imitatio_christi	latin	shuffled	six	223847	41752	6556	2	131	uset uaet saet aet ui si
+latin_legenda_aurea	latin	ordered	four	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	three	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	seven	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	eight	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	bridge	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	tail	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	double	132154	22997	0	0	0	
+latin_legenda_aurea	latin	ordered	six	132154	22997	0	0	0	
+latin_legenda_aurea	latin	shuffled	four	132154	22997	59	1	10	euti esti usti sti
+latin_legenda_aurea	latin	shuffled	three	132154	22997	16	1	73	ie se ieise
+latin_legenda_aurea	latin	shuffled	seven	132154	22997	1	1	51	euti esti usti sti em um emeum
+latin_legenda_aurea	latin	shuffled	eight	132154	22997	0	0	0	
+latin_legenda_aurea	latin	shuffled	bridge	132154	22997	14	1	7	uian uran iran ran uomuie
+latin_legenda_aurea	latin	shuffled	tail	132154	22997	0	0	0	
+latin_legenda_aurea	latin	shuffled	double	132154	22997	685	1	51	teca tuca euca uca ei
+latin_legenda_aurea	latin	shuffled	six	132154	22997	660	1	92	esnt eant sant ant ei si
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	four	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	three	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	seven	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	eight	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	bridge	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	tail	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	double	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	ordered	six	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	four	78892	13492	13	1	7	utis uais tais ais
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	three	78892	13492	8	1	41	iu au iuiau
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	seven	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	eight	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	bridge	78892	13492	3	1	5	oaie ocie acie cie ofuoag
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	tail	78892	13492	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	double	78892	13492	137	1	32	ainc atnc itnc tnc iu
+latin_libellus_de_ingenio_bonae_nativitatis	latin	shuffled	six	78892	13492	127	1	45	ainc atnc itnc tnc au iu
+latin_macer_floridus	latin	ordered	four	82512	14123	1	1	21	ofus olus flus lus
+latin_macer_floridus	latin	ordered	three	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	seven	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	eight	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	bridge	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	tail	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	double	82512	14123	0	0	0	
+latin_macer_floridus	latin	ordered	six	82512	14123	0	0	0	
+latin_macer_floridus	latin	shuffled	four	82512	14123	12	1	6	nfie nsie fsie sie
+latin_macer_floridus	latin	shuffled	three	82512	14123	10	1	17	si ei sisei
+latin_macer_floridus	latin	shuffled	seven	82512	14123	0	0	0	
+latin_macer_floridus	latin	shuffled	eight	82512	14123	0	0	0	
+latin_macer_floridus	latin	shuffled	bridge	82512	14123	1	1	5	ifce ioce foce oce iutifa
+latin_macer_floridus	latin	shuffled	tail	82512	14123	0	0	0	
+latin_macer_floridus	latin	shuffled	double	82512	14123	119	1	20	ueat uiat eiat iat es
+latin_macer_floridus	latin	shuffled	six	82512	14123	103	1	26	ifce ioce foce oce iu fu
+latin_michael_scot_liber_introductorius	latin	ordered	four	427208	79174	2	1	223	furo fero uero ero
+latin_michael_scot_liber_introductorius	latin	ordered	three	427208	79174	0	0	0	
+latin_michael_scot_liber_introductorius	latin	ordered	seven	427208	79174	0	0	0	
+latin_michael_scot_liber_introductorius	latin	ordered	eight	427208	79174	0	0	0	
+latin_michael_scot_liber_introductorius	latin	ordered	bridge	427208	79174	0	0	0	
+latin_michael_scot_liber_introductorius	latin	ordered	tail	427208	79174	0	0	0	
+latin_michael_scot_liber_introductorius	latin	ordered	double	427208	79174	4	1	996	furo fero uero ero ut
+latin_michael_scot_liber_introductorius	latin	ordered	six	427208	79174	1	1	383	usta uita sita ita ue se
+latin_michael_scot_liber_introductorius	latin	shuffled	four	427208	79174	2636	2	18	reni rsni esni sni
+latin_michael_scot_liber_introductorius	latin	shuffled	three	427208	79174	49	1	333	ti ei titei
+latin_michael_scot_liber_introductorius	latin	shuffled	seven	427208	79174	520	1	343	teur taur eaur aur ti ei titei
+latin_michael_scot_liber_introductorius	latin	shuffled	eight	427208	79174	72	1	344	teur taur eaur aur ti ei titei tsdtei
+latin_michael_scot_liber_introductorius	latin	shuffled	bridge	427208	79174	1795	1	24	sciu seiu ceiu eiu sndscr
+latin_michael_scot_liber_introductorius	latin	shuffled	tail	427208	79174	10	1	334	ti ei titei tsdtei
+latin_michael_scot_liber_introductorius	latin	shuffled	double	427208	79174	31617	2	182	uetn urtn ertn rtn ei
+latin_michael_scot_liber_introductorius	latin	shuffled	six	427208	79174	31600	2	330	uetn urtn ertn rtn ui ei
+latin_oresme_de_monetis	latin	ordered	four	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	three	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	seven	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	eight	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	bridge	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	tail	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	double	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	ordered	six	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	shuffled	four	56302	9768	4	1	7	istr ietr setr etr
+latin_oresme_de_monetis	latin	shuffled	three	56302	9768	3	1	24	eu iu eueiu
+latin_oresme_de_monetis	latin	shuffled	seven	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	shuffled	eight	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	shuffled	bridge	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	shuffled	tail	56302	9768	0	0	0	
+latin_oresme_de_monetis	latin	shuffled	double	56302	9768	40	1	20	istr ietr setr etr su
+latin_oresme_de_monetis	latin	shuffled	six	56302	9768	36	1	31	istr ietr setr etr iu su
+latin_petrarch_contra_medicum	latin	ordered	four	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	three	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	seven	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	eight	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	bridge	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	tail	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	double	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	ordered	six	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	shuffled	four	124162	22176	80	1	8	tine tsne isne sne
+latin_petrarch_contra_medicum	latin	shuffled	three	124162	22176	18	2	20	es rs esers
+latin_petrarch_contra_medicum	latin	shuffled	seven	124162	22176	6	1	63	tioa tcoa icoa coa te ie tetie
+latin_petrarch_contra_medicum	latin	shuffled	eight	124162	22176	0	0	0	
+latin_petrarch_contra_medicum	latin	shuffled	bridge	124162	22176	12	1	9	tine tsne isne sne tartid
+latin_petrarch_contra_medicum	latin	shuffled	tail	124162	22176	2	1	67	ie ue ieiue irciue
+latin_petrarch_contra_medicum	latin	shuffled	double	124162	22176	922	1	44	leos luos euos uos ei
+latin_petrarch_contra_medicum	latin	shuffled	six	124162	22176	890	1	77	iesc iosc eosc osc iu eu
+latin_platearius_practica	latin	ordered	four	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	three	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	seven	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	eight	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	bridge	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	tail	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	double	234608	40741	0	0	0	
+latin_platearius_practica	latin	ordered	six	234608	40741	0	0	0	
+latin_platearius_practica	latin	shuffled	four	234608	40741	262	1	12	tlia teia leia eia
+latin_platearius_practica	latin	shuffled	three	234608	40741	25	1	134	it et itiet
+latin_platearius_practica	latin	shuffled	seven	234608	40741	32	1	139	ieun iaun eaun aun it et itiet
+latin_platearius_practica	latin	shuffled	eight	234608	40741	1	1	121	euit enit unit nit ea ua eaeua eoleua
+latin_platearius_practica	latin	shuffled	bridge	234608	40741	81	1	11	saut siut aiut iut sefsar
+latin_platearius_practica	latin	shuffled	tail	234608	40741	2	1	115	ea ua eaeua eoleua
+latin_platearius_practica	latin	shuffled	double	234608	40741	3125	1	81	siut saut iaut aut ie
+latin_platearius_practica	latin	shuffled	six	234608	40741	3104	1	148	etar esar tsar sar ei ti
+latin_poggio_facetiae	latin	ordered	four	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	three	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	seven	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	eight	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	bridge	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	tail	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	double	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	ordered	six	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	shuffled	four	81934	13958	12	1	6	atom auom tuom uom
+latin_poggio_facetiae	latin	shuffled	three	81934	13958	10	1	56	ei si eiesi
+latin_poggio_facetiae	latin	shuffled	seven	81934	13958	1	1	23	sian suan iuan uan sc ic scsic
+latin_poggio_facetiae	latin	shuffled	eight	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	shuffled	bridge	81934	13958	4	1	6	tsue tiue siue iue toatsn
+latin_poggio_facetiae	latin	shuffled	tail	81934	13958	0	0	0	
+latin_poggio_facetiae	latin	shuffled	double	81934	13958	132	1	35	sian suan iuan uan ie
+latin_poggio_facetiae	latin	shuffled	six	81934	13958	121	1	50	sian suan iuan uan se ie
+latin_septem_sapientum	latin	ordered	four	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	three	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	seven	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	eight	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	bridge	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	tail	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	double	39776	7976	0	0	0	
+latin_septem_sapientum	latin	ordered	six	39776	7976	0	0	0	
+latin_septem_sapientum	latin	shuffled	four	39776	7976	5	1	9	rste rite site ite
+latin_septem_sapientum	latin	shuffled	three	39776	7976	7	1	35	et it eteit
+latin_septem_sapientum	latin	shuffled	seven	39776	7976	0	0	0	
+latin_septem_sapientum	latin	shuffled	eight	39776	7976	0	0	0	
+latin_septem_sapientum	latin	shuffled	bridge	39776	7976	0	0	0	
+latin_septem_sapientum	latin	shuffled	tail	39776	7976	0	0	0	
+latin_septem_sapientum	latin	shuffled	double	39776	7976	54	1	21	uiel utel itel tel is
+latin_septem_sapientum	latin	shuffled	six	39776	7976	49	1	30	uiel utel itel tel us is
+latin_torrella_imaginibus_astrologicis	latin	ordered	four	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	three	295276	49224	1	1	101	se te seste
+latin_torrella_imaginibus_astrologicis	latin	ordered	seven	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	eight	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	bridge	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	tail	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	double	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	ordered	six	295276	49224	0	0	0	
+latin_torrella_imaginibus_astrologicis	latin	shuffled	four	295276	49224	535	2	10	snue saue naue aue
+latin_torrella_imaginibus_astrologicis	latin	shuffled	three	295276	49224	17	1	150	ti ei titei
+latin_torrella_imaginibus_astrologicis	latin	shuffled	seven	295276	49224	34	1	158	teua tcua ecua cua ti ei titei
+latin_torrella_imaginibus_astrologicis	latin	shuffled	eight	295276	49224	2	1	90	tula tela uela ela ts us tstus tfotus
+latin_torrella_imaginibus_astrologicis	latin	shuffled	bridge	295276	49224	199	1	15	isea iuea suea uea idlist
+latin_torrella_imaginibus_astrologicis	latin	shuffled	tail	295276	49224	2	1	120	ae ie aeaie antaie
+latin_torrella_imaginibus_astrologicis	latin	shuffled	double	295276	49224	6407	2	53	snue saue naue aue ni
+latin_torrella_imaginibus_astrologicis	latin	shuffled	six	295276	49224	6404	2	110	snue saue naue aue si ni
+latin_trotula	latin	ordered	four	86961	15990	0	0	0	
+latin_trotula	latin	ordered	three	86961	15990	0	0	0	
+latin_trotula	latin	ordered	seven	86961	15990	0	0	0	
+latin_trotula	latin	ordered	eight	86961	15990	0	0	0	
+latin_trotula	latin	ordered	bridge	86961	15990	0	0	0	
+latin_trotula	latin	ordered	tail	86961	15990	0	0	0	
+latin_trotula	latin	ordered	double	86961	15990	0	0	0	
+latin_trotula	latin	ordered	six	86961	15990	0	0	0	
+latin_trotula	latin	shuffled	four	86961	15990	15	1	7	saei suei auei uei
+latin_trotula	latin	shuffled	three	86961	15990	6	1	77	ua ia uauia
+latin_trotula	latin	shuffled	seven	86961	15990	0	0	0	
+latin_trotula	latin	shuffled	eight	86961	15990	0	0	0	
+latin_trotula	latin	shuffled	bridge	86961	15990	3	1	7	ersl easl rasl asl ecberu
+latin_trotula	latin	shuffled	tail	86961	15990	0	0	0	
+latin_trotula	latin	shuffled	double	86961	15990	174	1	43	muea mtea utea tea ui
+latin_trotula	latin	shuffled	six	86961	15990	168	1	60	ersl easl rasl asl ei ri
+latin_vita_caroli_iv	latin	ordered	four	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	three	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	seven	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	eight	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	bridge	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	tail	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	double	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	ordered	six	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	shuffled	four	86352	15148	12	1	8	daeu dieu aieu ieu
+latin_vita_caroli_iv	latin	shuffled	three	86352	15148	15	1	57	ti ei titei
+latin_vita_caroli_iv	latin	shuffled	seven	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	shuffled	eight	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	shuffled	bridge	86352	15148	4	1	6	oant ount aunt unt odmoal
+latin_vita_caroli_iv	latin	shuffled	tail	86352	15148	0	0	0	
+latin_vita_caroli_iv	latin	shuffled	double	86352	15148	140	1	39	culi coli uoli oli ue
+latin_vita_caroli_iv	latin	shuffled	six	86352	15148	134	1	54	uoti unti onti nti ue oe
+latin_viterbo_de_balneis	latin	ordered	four	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	three	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	seven	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	eight	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	bridge	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	tail	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	double	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	ordered	six	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	shuffled	four	29369	4815	1	1	4	atei afei tfei fei
+latin_viterbo_de_balneis	latin	shuffled	three	29369	4815	1	1	10	ei ni eieni
+latin_viterbo_de_balneis	latin	shuffled	seven	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	shuffled	eight	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	shuffled	bridge	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	shuffled	tail	29369	4815	0	0	0	
+latin_viterbo_de_balneis	latin	shuffled	double	29369	4815	11	1	11	atei afei tfei fei tu
+latin_viterbo_de_balneis	latin	shuffled	six	29369	4815	9	1	18	atei afei tfei fei au tu
+italian_anonimo_romano_cronica	italian	ordered	four	293490	61500	3	2	452	cura cera uera era
+italian_anonimo_romano_cronica	italian	ordered	three	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	ordered	seven	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	ordered	eight	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	ordered	bridge	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	ordered	tail	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	ordered	double	293490	61500	3	2	542	cura cera uera era un
+italian_anonimo_romano_cronica	italian	ordered	six	293490	61500	0	0	0	
+italian_anonimo_romano_cronica	italian	shuffled	four	293490	61500	1018	2	17	nleo nieo lieo ieo
+italian_anonimo_romano_cronica	italian	shuffled	three	293490	61500	53	2	174	oi ci oioci
+italian_anonimo_romano_cronica	italian	shuffled	seven	293490	61500	284	1	351	eaud eiud aiud iud eo ao eoeao
+italian_anonimo_romano_cronica	italian	shuffled	eight	293490	61500	30	1	352	eaud eiud aiud iud eo ao eoeao enceao
+italian_anonimo_romano_cronica	italian	shuffled	bridge	293490	61500	600	1	20	luoi laoi uaoi aoi lrflus
+italian_anonimo_romano_cronica	italian	shuffled	tail	293490	61500	11	1	346	eo ao eoeao enceao
+italian_anonimo_romano_cronica	italian	shuffled	double	293490	61500	12191	2	181	tein tain eain ain eo
+italian_anonimo_romano_cronica	italian	shuffled	six	293490	61500	12162	2	260	eaol enol anol nol ei ai
+italian_boccaccio_comento_inferno	italian	ordered	four	1249606	263766	8	3	669	cura cera uera era
+italian_boccaccio_comento_inferno	italian	ordered	three	1249606	263766	2	2	62	ua ea uauea
+italian_boccaccio_comento_inferno	italian	ordered	seven	1249606	263766	0	0	0	
+italian_boccaccio_comento_inferno	italian	ordered	eight	1249606	263766	0	0	0	
+italian_boccaccio_comento_inferno	italian	ordered	bridge	1249606	263766	0	0	0	
+italian_boccaccio_comento_inferno	italian	ordered	tail	1249606	263766	1	1	63	ua ea uauea uoluea
+italian_boccaccio_comento_inferno	italian	ordered	double	1249606	263766	31	3	1450	cura cera uera era un
+italian_boccaccio_comento_inferno	italian	ordered	six	1249606	263766	15	3	962	cura cera uera era ci ui
+italian_boccaccio_comento_inferno	italian	shuffled	four	1249606	263766	23118	4	63	toie taie oaie aie
+italian_boccaccio_comento_inferno	italian	shuffled	three	1249606	263766	165	4	1122	oe ie oeoie
+italian_boccaccio_comento_inferno	italian	shuffled	seven	1249606	263766	17048	2	1154	oila onla inla nla oe ie oeoie
+italian_boccaccio_comento_inferno	italian	shuffled	eight	1249606	263766	7634	1	1162	iasl iosl aosl osl ie ae ieiae iftiae
+italian_boccaccio_comento_inferno	italian	shuffled	bridge	1249606	263766	48818	2	35	eaoc enoc anoc noc esieat
+italian_boccaccio_comento_inferno	italian	shuffled	tail	1249606	263766	131	1	1135	ie ae ieiae isoiae
+italian_boccaccio_comento_inferno	italian	shuffled	double	1249606	263766	277251	4	635	ceoa croa eroa roa ei
+italian_boccaccio_comento_inferno	italian	shuffled	six	1249606	263766	277091	4	914	raou riou aiou iou re ae
+italian_caterina_da_siena_dialogo	italian	ordered	four	634411	144257	8	3	864	furo fero uero ero
+italian_caterina_da_siena_dialogo	italian	ordered	three	634411	144257	0	0	0	
+italian_caterina_da_siena_dialogo	italian	ordered	seven	634411	144257	0	0	0	
+italian_caterina_da_siena_dialogo	italian	ordered	eight	634411	144257	0	0	0	
+italian_caterina_da_siena_dialogo	italian	ordered	bridge	634411	144257	0	0	0	
+italian_caterina_da_siena_dialogo	italian	ordered	tail	634411	144257	0	0	0	
+italian_caterina_da_siena_dialogo	italian	ordered	double	634411	144257	24	3	1069	furo fero uero ero ui
+italian_caterina_da_siena_dialogo	italian	ordered	six	634411	144257	15	3	1112	furo fero uero ero fa ua
+italian_caterina_da_siena_dialogo	italian	shuffled	four	634411	144257	5980	3	51	naio neio aeio eio
+italian_caterina_da_siena_dialogo	italian	shuffled	three	634411	144257	89	3	547	eo so eoeso
+italian_caterina_da_siena_dialogo	italian	shuffled	seven	634411	144257	2446	2	629	neta nsta esta sta no eo noneo
+italian_caterina_da_siena_dialogo	italian	shuffled	eight	634411	144257	591	1	749	aioc asoc isoc soc ae ie aeaie andaie
+italian_caterina_da_siena_dialogo	italian	shuffled	bridge	634411	144257	5730	1	50	saio seio aeio eio sdlsau
+italian_caterina_da_siena_dialogo	italian	shuffled	tail	634411	144257	33	1	740	ae ie aeaie andaie
+italian_caterina_da_siena_dialogo	italian	shuffled	double	634411	144257	71760	3	423	neio nrio erio rio ea
+italian_caterina_da_siena_dialogo	italian	shuffled	six	634411	144257	71760	3	594	neio nrio erio rio na ea
+italian_cecco_dascoli_acerba	italian	ordered	four	134090	33143	3	5	33	fura fera uera era
+italian_cecco_dascoli_acerba	italian	ordered	three	134090	33143	0	0	0	
+italian_cecco_dascoli_acerba	italian	ordered	seven	134090	33143	0	0	0	
+italian_cecco_dascoli_acerba	italian	ordered	eight	134090	33143	0	0	0	
+italian_cecco_dascoli_acerba	italian	ordered	bridge	134090	33143	0	0	0	
+italian_cecco_dascoli_acerba	italian	ordered	tail	134090	33143	0	0	0	
+italian_cecco_dascoli_acerba	italian	ordered	double	134090	33143	5	5	74	fura fera uera era un
+italian_cecco_dascoli_acerba	italian	ordered	six	134090	33143	1	1	39	fura fera uera era fi ui
+italian_cecco_dascoli_acerba	italian	shuffled	four	134090	33143	135	1	15	hnea hoea noea oea
+italian_cecco_dascoli_acerba	italian	shuffled	three	134090	33143	21	2	103	ao so aoaso
+italian_cecco_dascoli_acerba	italian	shuffled	seven	134090	33143	19	1	156	onia ouia nuia uia oe ne oeone
+italian_cecco_dascoli_acerba	italian	shuffled	eight	134090	33143	2	1	104	ecal enal cnal nal ei ci eieci eroeci
+italian_cecco_dascoli_acerba	italian	shuffled	bridge	134090	33143	33	1	14	soae siae oiae iae sgbsof
+italian_cecco_dascoli_acerba	italian	shuffled	tail	134090	33143	3	1	182	oe ae oeoae ocnoae
+italian_cecco_dascoli_acerba	italian	shuffled	double	134090	33143	1615	1	109	teco tico eico ico ea
+italian_cecco_dascoli_acerba	italian	shuffled	six	134090	33143	1609	1	191	cail coil aoil oil ce ae
+italian_cennini_libro_dellarte	italian	ordered	four	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	three	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	seven	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	eight	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	bridge	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	tail	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	double	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	ordered	six	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	shuffled	four	156173	36315	279	1	16	ftoa feoa teoa eoa
+italian_cennini_libro_dellarte	italian	shuffled	three	156173	36315	25	1	139	oa ia oaoia
+italian_cennini_libro_dellarte	italian	shuffled	seven	156173	36315	15	1	145	oile orle irle rle oa ia oaoia
+italian_cennini_libro_dellarte	italian	shuffled	eight	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	shuffled	bridge	156173	36315	58	1	11	teoa tioa eioa ioa tcutes
+italian_cennini_libro_dellarte	italian	shuffled	tail	156173	36315	0	0	0	
+italian_cennini_libro_dellarte	italian	shuffled	double	156173	36315	3347	1	105	seia snia enia nia eo
+italian_cennini_libro_dellarte	italian	shuffled	six	156173	36315	3346	1	178	eilu ealu ialu alu eo io
+italian_frezzi_quadriregio	italian	ordered	four	353516	87979	5	11	264	fura fera uera era
+italian_frezzi_quadriregio	italian	ordered	three	353516	87979	0	0	0	
+italian_frezzi_quadriregio	italian	ordered	seven	353516	87979	0	0	0	
+italian_frezzi_quadriregio	italian	ordered	eight	353516	87979	0	0	0	
+italian_frezzi_quadriregio	italian	ordered	bridge	353516	87979	1	1	19	curo caro uaro aro cincue
+italian_frezzi_quadriregio	italian	ordered	tail	353516	87979	0	0	0	
+italian_frezzi_quadriregio	italian	ordered	double	353516	87979	15	11	724	fura fera uera era un
+italian_frezzi_quadriregio	italian	ordered	six	353516	87979	8	11	312	fura fera uera era fo uo
+italian_frezzi_quadriregio	italian	shuffled	four	353516	87979	2733	3	30	olai oeai leai eai
+italian_frezzi_quadriregio	italian	shuffled	three	353516	87979	68	2	286	ei ri eieri
+italian_frezzi_quadriregio	italian	shuffled	seven	353516	87979	797	1	386	ieso irso erso rso ia ea iaiea
+italian_frezzi_quadriregio	italian	shuffled	eight	353516	87979	57	1	387	ieso irso erso rso ia ea iaiea infiea
+italian_frezzi_quadriregio	italian	shuffled	bridge	353516	87979	1779	1	31	olai oeai leai eai ordolt
+italian_frezzi_quadriregio	italian	shuffled	tail	353516	87979	13	1	375	ia ea iaiea infiea
+italian_frezzi_quadriregio	italian	shuffled	double	353516	87979	32796	3	119	olai oeai leai eai ln
+italian_frezzi_quadriregio	italian	shuffled	six	353516	87979	32796	3	219	olai oeai leai eai on ln
+italian_jacopone_da_todi_laude_1490	italian	ordered	four	227899	54016	5	4	111	cura cera uera era
+italian_jacopone_da_todi_laude_1490	italian	ordered	three	227899	54016	0	0	0	
+italian_jacopone_da_todi_laude_1490	italian	ordered	seven	227899	54016	0	0	0	
+italian_jacopone_da_todi_laude_1490	italian	ordered	eight	227899	54016	0	0	0	
+italian_jacopone_da_todi_laude_1490	italian	ordered	bridge	227899	54016	0	0	0	
+italian_jacopone_da_todi_laude_1490	italian	ordered	tail	227899	54016	0	0	0	
+italian_jacopone_da_todi_laude_1490	italian	ordered	double	227899	54016	18	4	201	cura cera uera era un
+italian_jacopone_da_todi_laude_1490	italian	ordered	six	227899	54016	7	4	258	cura cera uera era co uo
+italian_jacopone_da_todi_laude_1490	italian	shuffled	four	227899	54016	456	1	31	nmae noae moae oae
+italian_jacopone_da_todi_laude_1490	italian	shuffled	three	227899	54016	21	1	358	ea oa eaeoa
+italian_jacopone_da_todi_laude_1490	italian	shuffled	seven	227899	54016	40	1	364	eour etur otur tur ea oa eaeoa
+italian_jacopone_da_todi_laude_1490	italian	shuffled	eight	227899	54016	2	1	365	eosr ensr onsr nsr ea oa eaeoa edteoa
+italian_jacopone_da_todi_laude_1490	italian	shuffled	bridge	227899	54016	212	1	18	ueoi uaoi eaoi aoi urtueg
+italian_jacopone_da_todi_laude_1490	italian	shuffled	tail	227899	54016	2	1	359	ea oa eaeoa edteoa
+italian_jacopone_da_todi_laude_1490	italian	shuffled	double	227899	54016	5428	1	228	seor stor etor tor ea
+italian_jacopone_da_todi_laude_1490	italian	shuffled	six	227899	54016	5398	1	379	oasc ousc ausc usc oe ae
+italian_libro_della_cucina_sec14	italian	ordered	four	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	three	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	seven	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	eight	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	bridge	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	tail	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	double	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	ordered	six	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	shuffled	four	49204	11403	3	1	4	rsia reia seia eia
+italian_libro_della_cucina_sec14	italian	shuffled	three	49204	11403	7	1	64	ie oe ieioe
+italian_libro_della_cucina_sec14	italian	shuffled	seven	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	shuffled	eight	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	shuffled	bridge	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	shuffled	tail	49204	11403	0	0	0	
+italian_libro_della_cucina_sec14	italian	shuffled	double	49204	11403	35	1	24	reia rsia esia sia eo
+italian_libro_della_cucina_sec14	italian	shuffled	six	49204	11403	27	1	36	reia rsia esia sia ro eo
+italian_libro_di_sidrach	italian	ordered	four	418924	99512	8	1	259	scui slui clui lui
+italian_libro_di_sidrach	italian	ordered	three	418924	99512	0	0	0	
+italian_libro_di_sidrach	italian	ordered	seven	418924	99512	0	0	0	
+italian_libro_di_sidrach	italian	ordered	eight	418924	99512	0	0	0	
+italian_libro_di_sidrach	italian	ordered	bridge	418924	99512	0	0	0	
+italian_libro_di_sidrach	italian	ordered	tail	418924	99512	0	0	0	
+italian_libro_di_sidrach	italian	ordered	double	418924	99512	27	1	2957	dlui dsui lsui sui lo
+italian_libro_di_sidrach	italian	ordered	six	418924	99512	16	1	2995	clui csui lsui sui co lo
+italian_libro_di_sidrach	italian	shuffled	four	418924	99512	3922	2	36	nleo naeo laeo aeo
+italian_libro_di_sidrach	italian	shuffled	three	418924	99512	70	2	443	oa ea oaoea
+italian_libro_di_sidrach	italian	shuffled	seven	418924	99512	1239	1	499	iorn iarn oarn arn ie oe ieioe
+italian_libro_di_sidrach	italian	shuffled	eight	418924	99512	150	1	459	oenl oinl einl inl oa ea oaoea oruoea
+italian_libro_di_sidrach	italian	shuffled	bridge	418924	99512	2939	1	37	inea ioea noea oea ilgins
+italian_libro_di_sidrach	italian	shuffled	tail	418924	99512	16	1	444	oa ea oaoea oruoea
+italian_libro_di_sidrach	italian	shuffled	double	418924	99512	47064	2	289	iaor iuor auor uor ae
+italian_libro_di_sidrach	italian	shuffled	six	418924	99512	47064	2	511	iaor iuor auor uor ie ae
+italian_matteo_villani_cronica_vol1	italian	ordered	four	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	three	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	seven	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	eight	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	bridge	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	tail	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	double	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	ordered	six	339798	72478	0	0	0	
+italian_matteo_villani_cronica_vol1	italian	shuffled	four	339798	72478	774	2	12	tnao trao nrao rao
+italian_matteo_villani_cronica_vol1	italian	shuffled	three	339798	72478	37	1	295	ie ae ieiae
+italian_matteo_villani_cronica_vol1	italian	shuffled	seven	339798	72478	134	1	303	iaon iron aron ron ie ae ieiae
+italian_matteo_villani_cronica_vol1	italian	shuffled	eight	339798	72478	7	1	200	oiae orae irae rae on in onoin ogloin
+italian_matteo_villani_cronica_vol1	italian	shuffled	bridge	339798	72478	326	1	24	anie aoie noie oie acuant
+italian_matteo_villani_cronica_vol1	italian	shuffled	tail	339798	72478	3	1	290	eo ao eoeao etneao
+italian_matteo_villani_cronica_vol1	italian	shuffled	double	339798	72478	9272	2	177	teao tnao enao nao ei
+italian_matteo_villani_cronica_vol1	italian	shuffled	six	339798	72478	9261	2	257	teao tnao enao nao ti ei
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	four	64551	15634	2	1	26	cnra cera nera era
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	three	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	seven	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	eight	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	bridge	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	tail	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	double	64551	15634	3	1	89	furo fero uero ero un
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	ordered	six	64551	15634	2	1	103	furo fero uero ero fa ua
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	four	64551	15634	32	1	8	floe fioe lioe ioe
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	three	64551	15634	12	1	70	ea la eaela
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	seven	64551	15634	1	1	52	nroa nloa rloa loa ne re nenre
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	eight	64551	15634	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	bridge	64551	15634	5	1	6	eali ecli acli cli euream
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	tail	64551	15634	1	1	53	ao io aoaio afeaio
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	double	64551	15634	375	1	49	faoe fioe aioe ioe al
+italian_moise_da_palermo_mascalcia_volgarizzamento	italian	shuffled	six	64551	15634	363	1	85	eacr eocr aocr ocr el al
+italian_northern_bonvesin_tre_scritture	italian	ordered	four	71826	18663	3	1	17	duls dols uols ols
+italian_northern_bonvesin_tre_scritture	italian	ordered	three	71826	18663	1	1	53	ne te nente
+italian_northern_bonvesin_tre_scritture	italian	ordered	seven	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	ordered	eight	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	ordered	bridge	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	ordered	tail	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	ordered	double	71826	18663	12	1	73	duls dols uols ols un
+italian_northern_bonvesin_tre_scritture	italian	ordered	six	71826	18663	7	1	512	duls dols uols ols de ue
+italian_northern_bonvesin_tre_scritture	italian	shuffled	four	71826	18663	24	1	9	ogse oase gase ase
+italian_northern_bonvesin_tre_scritture	italian	shuffled	three	71826	18663	10	1	112	io eo ioieo
+italian_northern_bonvesin_tre_scritture	italian	shuffled	seven	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	shuffled	eight	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	shuffled	bridge	71826	18663	0	0	0	
+italian_northern_bonvesin_tre_scritture	italian	shuffled	tail	71826	18663	1	1	58	ed td edetd eonetd
+italian_northern_bonvesin_tre_scritture	italian	shuffled	double	71826	18663	284	1	88	teco tdco edco dco ea
+italian_northern_bonvesin_tre_scritture	italian	shuffled	six	71826	18663	283	1	108	lrsi ldsi rdsi dsi le re
+italian_northern_giacomino_verona	italian	ordered	four	19850	5677	1	1	13	fura fora uora ora
+italian_northern_giacomino_verona	italian	ordered	three	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	ordered	seven	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	ordered	eight	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	ordered	bridge	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	ordered	tail	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	ordered	double	19850	5677	2	1	53	fura fora uora ora un
+italian_northern_giacomino_verona	italian	ordered	six	19850	5677	1	1	36	fura fora uora ora fe ue
+italian_northern_giacomino_verona	italian	shuffled	four	19850	5677	2	1	4	rnca rmca nmca mca
+italian_northern_giacomino_verona	italian	shuffled	three	19850	5677	4	1	37	le ce lelce
+italian_northern_giacomino_verona	italian	shuffled	seven	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	shuffled	eight	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	shuffled	bridge	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	shuffled	tail	19850	5677	0	0	0	
+italian_northern_giacomino_verona	italian	shuffled	double	19850	5677	20	1	16	rica rnca inca nca io
+italian_northern_giacomino_verona	italian	shuffled	six	19850	5677	18	1	28	rica rnca inca nca ro io
+italian_northern_uguccione_libro	italian	ordered	four	21251	5682	3	1	14	fura fora uora ora
+italian_northern_uguccione_libro	italian	ordered	three	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	ordered	seven	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	ordered	eight	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	ordered	bridge	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	ordered	tail	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	ordered	double	21251	5682	6	1	38	fura fora uora ora un
+italian_northern_uguccione_libro	italian	ordered	six	21251	5682	3	1	50	fura fera uera era fo uo
+italian_northern_uguccione_libro	italian	shuffled	four	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	three	21251	5682	4	1	41	ae ne aeane
+italian_northern_uguccione_libro	italian	shuffled	seven	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	eight	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	bridge	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	tail	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	double	21251	5682	0	0	0	
+italian_northern_uguccione_libro	italian	shuffled	six	21251	5682	0	0	0	
+italian_novellino	italian	ordered	four	115687	26552	0	0	0	
+italian_novellino	italian	ordered	three	115687	26552	0	0	0	
+italian_novellino	italian	ordered	seven	115687	26552	0	0	0	
+italian_novellino	italian	ordered	eight	115687	26552	0	0	0	
+italian_novellino	italian	ordered	bridge	115687	26552	0	0	0	
+italian_novellino	italian	ordered	tail	115687	26552	0	0	0	
+italian_novellino	italian	ordered	double	115687	26552	0	0	0	
+italian_novellino	italian	ordered	six	115687	26552	0	0	0	
+italian_novellino	italian	shuffled	four	115687	26552	57	1	11	tire tare iare are
+italian_novellino	italian	shuffled	three	115687	26552	16	1	118	ia oa iaioa
+italian_novellino	italian	shuffled	seven	115687	26552	5	1	122	ioud ieud oeud eud ia oa iaioa
+italian_novellino	italian	shuffled	eight	115687	26552	0	0	0	
+italian_novellino	italian	shuffled	bridge	115687	26552	6	1	10	cora cera oera era ctdcos
+italian_novellino	italian	shuffled	tail	115687	26552	2	1	105	oe te oeote osaote
+italian_novellino	italian	shuffled	double	115687	26552	684	1	91	ciao crao irao rao ie
+italian_novellino	italian	shuffled	six	115687	26552	680	1	137	laio lnio anio nio le ae
+italian_rusio_mascalcia_siciliano	italian	ordered	four	262399	57783	10	6	199	fune fane uane ane
+italian_rusio_mascalcia_siciliano	italian	ordered	three	262399	57783	1	1	137	ne te nente
+italian_rusio_mascalcia_siciliano	italian	ordered	seven	262399	57783	0	0	0	
+italian_rusio_mascalcia_siciliano	italian	ordered	eight	262399	57783	0	0	0	
+italian_rusio_mascalcia_siciliano	italian	ordered	bridge	262399	57783	1	1	6	cine cone ione one calcis
+italian_rusio_mascalcia_siciliano	italian	ordered	tail	262399	57783	0	0	0	
+italian_rusio_mascalcia_siciliano	italian	ordered	double	262399	57783	43	6	218	fune fane uane ane ut
+italian_rusio_mascalcia_siciliano	italian	ordered	six	262399	57783	21	4	318	sule sale uale ale si ui
+italian_rusio_mascalcia_siciliano	italian	shuffled	four	262399	57783	2475	3	25	ctea cuea tuea uea
+italian_rusio_mascalcia_siciliano	italian	shuffled	three	262399	57783	35	1	445	le ae lelae
+italian_rusio_mascalcia_siciliano	italian	shuffled	seven	262399	57783	357	1	452	latu lstu astu stu le ae lelae
+italian_rusio_mascalcia_siciliano	italian	shuffled	eight	262399	57783	28	1	402	easi ecsi acsi csi eu au eueau elteau
+italian_rusio_mascalcia_siciliano	italian	shuffled	bridge	262399	57783	776	1	25	ifeu iaeu faeu aeu icgifn
+italian_rusio_mascalcia_siciliano	italian	shuffled	tail	262399	57783	5	1	394	eu au eueau elteau
+italian_rusio_mascalcia_siciliano	italian	shuffled	double	262399	57783	29621	3	98	ctea cuea tuea uea tl
+italian_rusio_mascalcia_siciliano	italian	shuffled	six	262399	57783	29543	3	175	ctea cuea tuea uea cl tl
+italian_sacchetti_trecentonovelle	italian	ordered	four	807807	186200	2	11	1049	cura cera uera era
+italian_sacchetti_trecentonovelle	italian	ordered	three	807807	186200	0	0	0	
+italian_sacchetti_trecentonovelle	italian	ordered	seven	807807	186200	0	0	0	
+italian_sacchetti_trecentonovelle	italian	ordered	eight	807807	186200	0	0	0	
+italian_sacchetti_trecentonovelle	italian	ordered	bridge	807807	186200	0	0	0	
+italian_sacchetti_trecentonovelle	italian	ordered	tail	807807	186200	0	0	0	
+italian_sacchetti_trecentonovelle	italian	ordered	double	807807	186200	6	11	2279	cura cera uera era un
+italian_sacchetti_trecentonovelle	italian	ordered	six	807807	186200	4	11	1678	cura cera uera era ci ui
+italian_sacchetti_trecentonovelle	italian	shuffled	four	807807	186200	11739	4	49	orie oaie raie aie
+italian_sacchetti_trecentonovelle	italian	shuffled	three	807807	186200	114	2	774	ea ia eaeia
+italian_sacchetti_trecentonovelle	italian	shuffled	seven	807807	186200	6177	2	794	eiuo etuo ituo tuo ea ia eaeia
+italian_sacchetti_trecentonovelle	italian	shuffled	eight	807807	186200	2282	1	851	oesi orsi ersi rsi oa ea oaoea otloea
+italian_sacchetti_trecentonovelle	italian	shuffled	bridge	807807	186200	17053	1	65	riea roea ioea oea rtlric
+italian_sacchetti_trecentonovelle	italian	shuffled	tail	807807	186200	70	1	829	oa ea oaoea otloea
+italian_sacchetti_trecentonovelle	italian	shuffled	double	807807	186200	140868	4	269	noie naie oaie aie oc
+italian_sacchetti_trecentonovelle	italian	shuffled	six	807807	186200	140868	4	414	orie oaie raie aie on rn
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	four	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	three	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	seven	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	eight	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	bridge	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	tail	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	double	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	ordered	six	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	four	33730	7579	1	1	5	srio saio raio aio
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	three	33730	7579	4	1	35	ae re aeare
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	seven	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	eight	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	bridge	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	tail	33730	7579	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	double	33730	7579	11	1	16	srio saio raio aio re
+italian_zambrini_cura_degli_occhi_pietro_spano	italian	shuffled	six	33730	7579	11	1	28	srio saio raio aio se re
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	four	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	three	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	seven	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	eight	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	bridge	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	tail	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	double	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	ordered	six	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	four	54796	12062	4	1	5	teoa tnoa enoa noa
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	three	54796	12062	11	1	36	oa ea oaoea
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	seven	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	eight	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	bridge	54796	12062	0	0	0	
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	tail	54796	12062	1	1	37	oa ea oaoea onsoea
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	double	54796	12062	41	1	23	teoa tnoa enoa noa es
+italianmed_aldobrandino_libro_cura_malattie	italianmed	shuffled	six	54796	12062	38	1	30	igea isea gsea sea io go
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	four	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	three	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	seven	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	eight	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	bridge	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	tail	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	double	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	ordered	six	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	four	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	three	19743	4403	5	1	19	ie ae ieiae
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	seven	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	eight	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	bridge	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	tail	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	double	19743	4403	0	0	0	
+italianmed_aldobrandino_libro_segrete_cose_donne	italianmed	shuffled	six	19743	4403	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	four	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	three	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	seven	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	eight	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	bridge	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	tail	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	double	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	ordered	six	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	four	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	three	20911	4859	1	1	27	oa ma oaoma
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	seven	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	eight	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	bridge	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	tail	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	double	20911	4859	0	0	0	
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	italianmed	shuffled	six	20911	4859	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	four	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	three	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	seven	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	eight	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	bridge	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	tail	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	double	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	ordered	six	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	four	49174	9470	4	1	5	elia ecia lcia cia
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	three	49174	9470	2	1	45	ao io aoaio
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	seven	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	eight	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	bridge	49174	9470	3	1	6	elia ecia lcia cia euoelm
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	tail	49174	9470	0	0	0	
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	double	49174	9470	45	1	26	ncru naru caru aru ci
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	italianmed	shuffled	six	49174	9470	39	1	39	ncru naru caru aru ni ci
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	four	143307	32613	1	1	18	cura cera uera era
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	three	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	seven	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	eight	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	bridge	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	tail	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	double	143307	32613	7	1	110	cura cera uera era un
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	six	143307	32613	4	1	91	cura cera uera era ci ui
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	four	143307	32613	131	1	14	idea ioea doea oea
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	three	143307	32613	31	1	145	ea oa eaeoa
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	seven	143307	32613	16	1	126	oaes ores ares res oi ai oioai
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	eight	143307	32613	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	bridge	143307	32613	36	1	10	teia toia eoia oia tfster
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	tail	143307	32613	3	1	98	ei fi eiefi ecdefi
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	double	143307	32613	1559	1	94	nosi nasi oasi asi oe
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	shuffled	six	143307	32613	1545	1	168	iods iads oads ads ie oe
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	four	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	three	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	seven	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	eight	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	bridge	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	tail	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	double	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	ordered	six	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	four	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	three	4262	1112	1	1	5	co eo coceo
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	seven	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	eight	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	bridge	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	tail	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	double	4262	1112	0	0	0	
+italianmed_fisiognomia_versione_trecento	italianmed	shuffled	six	4262	1112	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	four	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	three	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	seven	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	eight	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	bridge	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	tail	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	double	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	ordered	six	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	four	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	three	28892	6500	6	1	19	ie fe ieife
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	seven	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	eight	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	bridge	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	tail	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	double	28892	6500	0	0	0	
+italianmed_frammento_libro_cucina_sec14_guerrini	italianmed	shuffled	six	28892	6500	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	four	36846	7990	1	1	10	cura cera uera era
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	three	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	seven	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	eight	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	bridge	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	tail	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	double	36846	7990	2	1	13	cura cera uera era un
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	ordered	six	36846	7990	1	1	13	cura cera uera era ci ui
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	four	36846	7990	1	1	4	ifle iole fole ole
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	three	36846	7990	6	1	64	oe ae oeoae
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	seven	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	eight	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	bridge	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	tail	36846	7990	0	0	0	
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	double	36846	7990	12	1	16	ifle iole fole ole fn
+italianmed_ippolito_lunense_lapidario_estratti	italianmed	shuffled	six	36846	7990	12	1	31	ifle iole fole ole ia fa
+italianmed_libro_dei_colori_sec15	italianmed	ordered	four	139123	34964	4	3	13	cura cera uera era
+italianmed_libro_dei_colori_sec15	italianmed	ordered	three	139123	34964	2	3	27	co to cocto
+italianmed_libro_dei_colori_sec15	italianmed	ordered	seven	139123	34964	0	0	0	
+italianmed_libro_dei_colori_sec15	italianmed	ordered	eight	139123	34964	0	0	0	
+italianmed_libro_dei_colori_sec15	italianmed	ordered	bridge	139123	34964	0	0	0	
+italianmed_libro_dei_colori_sec15	italianmed	ordered	tail	139123	34964	0	0	0	
+italianmed_libro_dei_colori_sec15	italianmed	ordered	double	139123	34964	29	3	43	cura cera uera era ui
+italianmed_libro_dei_colori_sec15	italianmed	ordered	six	139123	34964	16	3	52	cura cera uera era ci ui
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	four	139123	34964	346	2	14	tsoe taoe saoe aoe
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	three	139123	34964	24	2	148	io ao ioiao
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	seven	139123	34964	45	1	201	eait enit anit nit eo ao eoeao
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	eight	139123	34964	6	1	139	aefi asfi esfi sfi al el alael anrael
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	bridge	139123	34964	74	1	11	itoa iloa tloa loa iucitf
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	tail	139123	34964	6	1	138	eo fo eoefo eadefo
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	double	139123	34964	4112	2	51	luae lnae unae nae uo
+italianmed_libro_dei_colori_sec15	italianmed	shuffled	six	139123	34964	4082	2	97	luae lnae unae nae lo uo
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	four	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	three	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	seven	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	eight	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	bridge	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	tail	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	double	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	six	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	four	53333	13553	21	1	11	tfeo taeo faeo aeo
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	three	53333	13553	4	1	61	ae se aease
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	seven	53333	13553	1	1	22	eota esta osta sta eb ob ebeob
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	eight	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	bridge	53333	13553	2	1	9	tloe taoe laoe aoe trutlh
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	tail	53333	13553	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	double	53333	13553	237	1	44	micr mocr iocr ocr ie
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	shuffled	six	53333	13553	224	1	65	saot scot acot cot se ae
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	four	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	three	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	seven	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	eight	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	bridge	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	tail	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	double	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	six	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	four	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	three	22071	5310	4	1	20	es os eseos
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	seven	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	eight	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	bridge	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	tail	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	double	22071	5310	0	0	0	
+italianmed_libro_nature_uccelli_re_danchi	italianmed	shuffled	six	22071	5310	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	four	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	three	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	seven	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	eight	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	bridge	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	tail	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	double	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	ordered	six	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	four	39271	9380	5	1	5	frea fiea riea iea
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	three	39271	9380	4	1	32	ie ce ieice
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	seven	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	eight	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	bridge	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	tail	39271	9380	0	0	0	
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	double	39271	9380	53	1	25	aict aoct ioct oct ie
+italianmed_lvii_ricette_libro_cucina_riccardiano	italianmed	shuffled	six	39271	9380	48	1	38	aict aoct ioct oct ae ie
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	four	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	three	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	seven	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	eight	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	bridge	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	tail	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	double	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	ordered	six	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	four	21769	4827	1	1	4	fnao fiao niao iao
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	three	21769	4827	3	1	17	ae de aeade
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	seven	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	eight	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	bridge	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	tail	21769	4827	0	0	0	
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	double	21769	4827	8	1	12	fnao fiao niao iao ne
+italianmed_manuzzi_libro_cura_febbri	italianmed	shuffled	six	21769	4827	6	1	15	fnao fiao niao iao fe ne
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	four	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	three	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	seven	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	eight	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	bridge	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	tail	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	double	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	ordered	six	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	four	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	three	27322	6190	7	1	44	ea ia eaeia
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	seven	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	eight	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	bridge	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	tail	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	double	27322	6190	0	0	0	
+italianmed_pronostichi_ippocrate_volgarizzati	italianmed	shuffled	six	27322	6190	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	four	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	three	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	seven	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	eight	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	bridge	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	tail	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	double	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	ordered	six	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	four	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	three	17855	4208	5	1	25	ie le ieile
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	seven	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	eight	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	bridge	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	tail	17855	4208	1	1	26	ie le ieile iruile
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	double	17855	4208	0	0	0	
+italianmed_regimento_viaggio_rasis_bencivenni	italianmed	shuffled	six	17855	4208	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	ordered	four	75568	17236	1	1	10	fura fora uora ora
+italianmed_ricettario_galante_sec16	italianmed	ordered	three	75568	17236	1	1	171	gi li gigli
+italianmed_ricettario_galante_sec16	italianmed	ordered	seven	75568	17236	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	ordered	eight	75568	17236	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	ordered	bridge	75568	17236	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	ordered	tail	75568	17236	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	ordered	double	75568	17236	3	1	207	fura fora uora ora un
+italianmed_ricettario_galante_sec16	italianmed	ordered	six	75568	17236	1	1	29	fura fora uora ora fi ui
+italianmed_ricettario_galante_sec16	italianmed	shuffled	four	75568	17236	31	1	9	iuoa ieoa ueoa eoa
+italianmed_ricettario_galante_sec16	italianmed	shuffled	three	75568	17236	13	1	108	ei ai eieai
+italianmed_ricettario_galante_sec16	italianmed	shuffled	seven	75568	17236	3	1	100	oirs ocrs icrs crs oa ia oaoia
+italianmed_ricettario_galante_sec16	italianmed	shuffled	eight	75568	17236	0	0	0	
+italianmed_ricettario_galante_sec16	italianmed	shuffled	bridge	75568	17236	1	1	9	orti oati rati ati omuorf
+italianmed_ricettario_galante_sec16	italianmed	shuffled	tail	75568	17236	3	1	80	ot at otoat oseoat
+italianmed_ricettario_galante_sec16	italianmed	shuffled	double	75568	17236	366	1	64	reao rsao esao sao ei
+italianmed_ricettario_galante_sec16	italianmed	shuffled	six	75568	17236	364	1	122	einl ernl irnl rnl ea ia
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	four	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	three	82548	18611	1	1	22	ti ui titui
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	seven	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	eight	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	bridge	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	tail	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	double	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	ordered	six	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	four	82548	18611	14	1	9	nial neal ieal eal
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	three	82548	18611	7	1	68	ae ne aeane
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	seven	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	eight	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	bridge	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	tail	82548	18611	0	0	0	
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	double	82548	18611	160	1	38	loeu lieu oieu ieu oa
+italianmed_spezi_due_trattati_uccelli	italianmed	shuffled	six	82548	18611	157	1	78	alde agde lgde gde ai li
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	four	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	three	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	seven	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	eight	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	bridge	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	tail	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	double	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	ordered	six	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	four	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	three	11376	2540	1	1	7	te oe tetoe
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	seven	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	eight	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	bridge	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	tail	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	double	11376	2540	0	0	0	
+italianmed_taddeo_alderotti_libello_conservare_sanita	italianmed	shuffled	six	11376	2540	0	0	0	
+pooled	latin	ordered	four	3654824	646200	100	8	747	ofus olus flus lus
+pooled	latin	ordered	three	3654824	646200	4	2	4648	es as eseas
+pooled	latin	ordered	seven	3654824	646200	0	0	0	
+pooled	latin	ordered	eight	3654824	646200	0	0	0	
+pooled	latin	ordered	bridge	3654824	646200	56	4	2421	cuam ciam uiam iam crocus
+pooled	latin	ordered	tail	3654824	646200	1	1	20	co to cocto cuncto
+pooled	latin	ordered	double	3654824	646200	493	8	765	ofus olus flus lus fr
+pooled	latin	ordered	six	3654824	646200	210	8	794	ofus olus flus lus or fr
+pooled	all	ordered	four	9757203	2030167	937	232	4612	cura cera uera era
+pooled	all	ordered	three	9757203	2030167	19	55	738	co to cocto
+pooled	all	ordered	seven	9757203	2030167	63	4	4033	fine fone ione one fa ia fafia
+pooled	all	ordered	eight	9757203	2030167	17	2	20106	lira lera iera era lo io lolio luglio
+pooled	all	ordered	bridge	9757203	2030167	748	18	3654	uira uera iera era uoluit
+pooled	all	ordered	tail	9757203	2030167	16	7	2633	fa ia fafia frofia
+pooled	all	ordered	double	9757203	2030167	9256	232	9214	cura cera uera era un
+pooled	all	ordered	six	9757203	2030167	7138	232	6854	cura cera uera era ci ui
+pooled	latin	shuffled	four	3654824	646200	106731	12	120	umie utie mtie tie
+pooled	latin	shuffled	three	3654824	646200	336	6	2310	ti ei titei
+pooled	latin	shuffled	seven	3654824	646200	147963	6	2356	tesu tcsu ecsu csu ti ei titei
+pooled	latin	shuffled	eight	3654824	646200	133501	2	2164	isau inau snau nau ie se ieise iftise
+pooled	latin	shuffled	bridge	3654824	646200	554369	2	123	taeu tieu aieu ieu tsrtac
+pooled	latin	shuffled	tail	3654824	646200	547	2	2099	ie se ieise iftise
+pooled	latin	shuffled	double	3654824	646200	1280772	12	532	umie utie mtie tie ma
+pooled	latin	shuffled	six	3654824	646200	1280772	12	1294	umie utie mtie tie ua ma
+pooled	all	shuffled	four	9757203	2030167	285642	22	419	noie naie oaie aie
+pooled	all	shuffled	three	9757203	2030167	847	9	7582	oa ea oaoea
+pooled	all	shuffled	seven	9757203	2030167	858929	9	7769	oetu oitu eitu itu oa ea oaoea
+pooled	all	shuffled	eight	9757203	2030167	1983534	3	7333	isan ioan soan oan ie se ieise iftise
+pooled	all	shuffled	bridge	9757203	2030167	4026256	3	230	isan ioan soan oan iftise
+pooled	all	shuffled	tail	9757203	2030167	3321	3	7106	ie se ieise iftise
+pooled	all	shuffled	double	9757203	2030167	3427704	22	2379	noie naie oaie aie ot
+pooled	all	shuffled	six	9757203	2030167	3427704	22	4185	isoe iaoe saoe aoe it st
+pooled	italian	ordered	four	5254212	1188139	307	108	3954	cura cera uera era
+pooled	italian	ordered	three	5254212	1188139	11	11	216	sa ia sasia
+pooled	italian	ordered	seven	5254212	1188139	10	3	2404	fiue foue ioue oue fa ia fafia
+pooled	italian	ordered	eight	5254212	1188139	1	1	17893	lira lera iera era lo io lolio luglio
+pooled	italian	ordered	bridge	5254212	1188139	76	5	475	cira cura iura ura coscie
+pooled	italian	ordered	tail	5254212	1188139	10	5	1985	fa ia fafia frofia
+pooled	italian	ordered	double	5254212	1188139	2062	108	7992	cura cera uera era un
+pooled	italian	ordered	six	5254212	1188139	1063	108	5846	cura cera uera era ci ui
+pooled	italian	shuffled	four	5254212	1188139	176889	15	271	orie oaie raie aie
+pooled	italian	shuffled	three	5254212	1188139	565	8	5367	oa ea oaoea
+pooled	italian	shuffled	seven	5254212	1188139	379758	8	5469	oeil onil enil nil oa ea oaoea
+pooled	italian	shuffled	eight	5254212	1188139	589312	2	5958	aino alno ilno lno ae ie aeaie afsaie
+pooled	italian	shuffled	bridge	5254212	1188139	1445584	3	132	amne alne mlne lne aoiamc
+pooled	italian	shuffled	tail	5254212	1188139	1497	2	5850	ae ie aeaie afsaie
+pooled	italian	shuffled	double	5254212	1188139	2122668	15	1837	iaoe isoe asoe soe an
+pooled	italian	shuffled	six	5254212	1188139	2122668	15	3516	eaoi enoi anoi noi el al
+pooled	italianmed	ordered	four	848167	195828	90	9	271	cura cera uera era
+pooled	italianmed	ordered	three	848167	195828	8	14	100	co to cocto
+pooled	italianmed	ordered	seven	848167	195828	1	1	417	tura tora uora ora ti ui titui
+pooled	italianmed	ordered	eight	848167	195828	0	0	0	
+pooled	italianmed	ordered	bridge	848167	195828	10	1	316	cura cora uora ora cincue
+pooled	italianmed	ordered	tail	848167	195828	4	2	102	co to cocto cincto
+pooled	italianmed	ordered	double	848167	195828	804	9	811	cura cera uera era un
+pooled	italianmed	ordered	six	848167	195828	583	9	530	cura cera uera era ci ui
+pooled	italianmed	shuffled	four	848167	195828	13882	5	42	icae ioae coae oae
+pooled	italianmed	shuffled	three	848167	195828	127	2	956	ea oa eaeoa
+pooled	italianmed	shuffled	seven	848167	195828	8342	2	968	eocs elcs olcs lcs ea oa eaeoa
+pooled	italianmed	shuffled	eight	848167	195828	2868	1	1009	oait orit arit rit oe ae oeoae ocnoae
+pooled	italianmed	shuffled	bridge	848167	195828	21673	1	62	inea ioea noea oea icmins
+pooled	italianmed	shuffled	tail	848167	195828	83	1	990	oe ae oeoae oiloae
+pooled	italianmed	shuffled	double	848167	195828	166584	5	200	icae ioae coae oae ct
+pooled	italianmed	shuffled	six	848167	195828	166584	5	424	icae ioae coae oae it ct

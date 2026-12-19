@@ -1,0 +1,6 @@
+rule	kind	offset	d	tenths	left	last	next	trace
+pair	fixed	0	-1	3219	qopchypcho	2=od 2=ods 2=of 2=ofo 2=or 2=ork	d f r	4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of
+pair	fixed	0	-1	3220	qopchypcho	2=od 2=ods 2=of 2=ofo 2=or 2=ork	d f r	4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of
+clip	fixed	2	-1	1343	qopchypcho	2=od 2=ods 2=of 2=ofo 2=ok 2=oke 2=os 2=oso	d f k s	4.3=qo 3.2=p 2.13=ch 1.12=y 4.14=p 3.1=ch 2.2=of
+pair	follow	2	1	169	shor	2=ra 2=ram 2=rod 2=rop	a o	4.16=sh 1.10=o 2.3=ra
+pair	follow	2	1	170	shor	2=ra 2=ram 2=ro 2=rop	a o	4.16=sh 1.10=o 2.3=ra

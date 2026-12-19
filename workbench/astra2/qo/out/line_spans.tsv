@@ -1,0 +1,703 @@
+key	locus	position	n	text	starts	outer	source
+item	f3r.3	1	3	ochor qocheor chol	39	9	arossaorl
+item	f8r.4	1	3	qotor chor chor	66	2	agororo
+item	f10r.8	1	3	qotchor chor otol	16	32	smroroagl
+item	f10r.8	1	4	qotchor chor otol chol	16	32	smroroaglrl
+item	f19v.10	2	3	chor daiin qokor	1	8	rorcdfao
+item	f21r.5	5	3	otol chol qotcheol	10	26	aglrlsmsal
+item	f21v.3	5	3	choty chor qotol	46	2	rfroogl
+item	f22v.7	1	3	ychor chor qokchol	1	16	urorobfrl
+item	f24r.8	1	4	ychor s om qoear	4	1	drodatdeb
+item	f24r.8	2	3	s om qoear	55	2	datmeb
+item	f28v.2	4	3	dy qokchol chor	1	31	riufrlro
+item	f31r.2	4	3	qokees s aiin	34	15	scddc
+item	f32v.5	4	3	chor qo kaiin	14	9	rosfc
+item	f36r.5	1	3	daiin qor chol	5	4	ecborl
+item	f37r.1	3	3	qotor ofchor oty	66	2	agoahroaf
+item	f39r.7	2	3	chedy cholal qokedar	2	10	srirlmffeeb
+item	f41v.6	7	3	oteol qokal or	1	67	ralgfmao
+item	f42v.11	1	3	qo aiin qokeey	17	32	scico
+item	f45r.2	4	3	qokol qokaiin chol	16	32	sfaltfcrl
+item	f45r.2	4	4	qokol qokaiin chol chol	16	32	sfaltfcrlrl
+item	f45r.2	5	3	qokaiin chol chol	16	32	sfcrlrl
+item	f45v.3	3	3	or cheol qotol	48	1	aosallgl
+item	f45v.3	3	4	or cheol qotol qotol	36	1	aosallglbgl
+item	f45v.3	4	3	cheol qotol qotol	44	1	saliglbgl
+item	f46r.3	8	3	qokol s aiin	16	32	sfaldc
+item	f48r.3	5	3	ody qoteo l	1	31	ariumeal
+item	f49v.36	1	3	qotcho cheol chol	16	32	smrsalrl
+item	f49v.42	1	3	qokeaiin cheo chor	34	9	habcsaro
+item	f50r.4	5	3	qokaiin or ar	16	32	sfcaob
+item	f50r.4	5	4	qokaiin or ar alol	16	32	sfcaobmal
+item	f52v.8	3	3	qokeey s ol	32	2	anddal
+item	f53r.9	4	4	os orol chod qoty	2	12	adaoalrilf
+item	f53r.9	5	3	orol chod qoty	2	13	aoalrilf
+item	f58r.30	2	3	ar alom qokalor	12	3	bmatffmao
+item	f58v.17	7	3	qokeal cheol chos	17	9	habmsalrd
+item	f58v.18	8	3	qokeey qoaiin aral	16	15	scolcbm
+item	f67r2.74	2	3	qokeeody cheos oeeos	1	46	malaiusadaeead
+item	f75v.40	3	3	dal qol qol	2	4	emilel
+item	f75v.40	3	4	dal qol qol ol	2	4	emilelal
+item	f75v.40	4	3	qol qol ol	65	2	alelal
+item	f75v.44	5	3	ol chedy qol	3	7	alsriul
+item	f75v.45	7	3	qokeed qokeey qokeey	17	15	sceendaco
+item	f76r.30	4	3	chedy qo qokey	1	18	siumaco
+item	f76v.41	5	3	chedy qol r	3	10	sriulo
+item	f77r.17	6	3	saiin sheety qokeedy	1	67	dctefgcued
+item	f77r.29	1	3	saiin cheeol qokeedy	25	4	dcsealscued
+item	f77r.29	1	4	saiin cheeol qokeedy qokeedy	12	21	dcsealsnimaliu
+item	f77r.29	2	3	cheeol qokeedy qokeedy	15	11	sealsnimaliu
+item	f77r.42	3	3	qokeedy qokeedy qokeey	1	46	maliumcuedaco
+item	f77r.45	1	3	qokaiin ches lchear	16	32	sfcsdlsb
+item	f77v.10	7	3	chedy qokedy qol	1	10	sriufeedal
+item	f77v.14	8	3	cheey qol rar	5	5	sedblob
+item	f77v.14	8	4	cheey qol rar ar	5	5	sedblobb
+item	f77v.14	9	3	qol rar ar	65	2	alobb
+item	f77v.33	3	3	rar chedy qokal	1	7	obsriufm
+item	f77v.36	5	3	lchedy qokedy qol	1	7	lsriufeedal
+item	f77v.40	4	3	cheey qokaiin saiin	1	62	seiufcdc
+item	f78v.25	3	3	qolcheol ol or	65	2	alsalalao
+item	f79r.14	4	3	qotal qol cheey	16	32	smmllsed
+item	f79v.5	4	3	saiin ory qokedy	1	65	dcaoiufeed
+item	f80r.37	7	3	olor qokaiin ol	13	38	alaosfcal
+item	f80r.53	3	3	lchey qokal cheol	1	22	lsiufmsal
+item	f80r.53	3	4	lchey qokal cheol lchor	1	22	lsiufmsallro
+item	f80r.53	4	3	qokal cheol lchor	16	32	sfmsallro
+item	f80v.4	4	3	chedy qol qol	3	10	sriulel
+item	f80v.24	3	3	qokey qoty qotol	17	49	scolfbgl
+item	f80v.35	4	3	y qol qol	6	1	dalel
+item	f80v.40	7	3	ol chedy qotal	1	7	alsriumm
+item	f81r.15	2	3	ol cheedy qokeedy	1	14	alseimaliu
+item	f81r.20	3	3	chedy qokeey odaiin	1	51	sedacoac
+item	f81r.22	2	3	chedy qol ol	3	10	sriulal
+item	f81r.22	3	3	qol ol daiin	16	2	alalec
+item	f81r.22	3	4	qol ol daiin ol	16	2	alalecal
+item	f81r.26	2	3	qokey oteol qol	17	49	scoralgl
+item	f82r.24	4	3	sal raiin qokeey	23	2	dmocbco
+item	f82v.5	2	3	olfchedy qokeedy qokedal	1	35	alhsimaliumcem
+item	f82v.26	3	3	qokol chol qol	16	32	sfalrlol
+item	f83r.2	1	3	sol cheey qokaiin	1	58	dalseiufc
+item	f83r.3	6	3	chey lchedy qokaiin	1	36	sdlsriufc
+item	f83r.20	4	3	qokedy sol cheeety	16	32	sfeeddalseef
+item	f83r.20	5	3	sol cheeety qokedy	10	2	dalseefhfeed
+item	f83r.53	2	3	cheol qotar ol	14	8	salsmbal
+item	f83v.28	3	3	cheedy qol oqo	3	20	seedalae
+item	f84r.13	2	3	chedy qokeey otedy	1	51	sedacorri
+item	f84v.16	2	3	ol chedy qol	3	7	alsriul
+item	f85r1.6	4	3	qokeey chor ol	15	2	androal
+item	f85r1.21	8	3	otedy qotaiin chor	1	67	rriumcro
+item	f85r1.27	5	3	qokal saiin ol	16	32	sfmdcal
+item	f86v6.40	1	3	daiin ar qotal	1	31	rcbcmm
+item	f86v5.14	5	3	ar aiin qokeeey	1	8	bchabeeo
+item	f86v5.18	7	3	al ody qotar	1	58	mariumb
+item	f86v3.33	4	3	qotar chear or	16	32	smbsbao
+item	f88r.10	1	3	qokeol cheol saiin	17	9	habalsaldc
+item	f88r.10	1	4	qokeol cheol saiin cheos	16	32	sfealsaldcsad
+item	f88r.10	1	5	qokeol cheol saiin cheos cheol	16	32	sfealsaldcsadsal
+item	f88r.27	2	3	chol qokol qokol	13	2	rlnfaltfal
+item	f88r.27	2	4	chol qokol qokol chol	13	2	rlnfaltfalrl
+item	f88r.27	3	3	qokol qokol chol	16	32	sfaltfalrl
+item	f88r.29	2	3	chey qokol cheol	1	25	siufalsal
+item	f88v.16	6	3	chees cheody qokeody	1	25	sedsariufeaed
+item	f88v.18	3	4	otol cheeol cheody qotody	1	22	aglsealsaimaged
+item	f88v.18	4	3	cheeol cheody qotody	1	61	sealsaimaged
+item	f89r1.17	3	3	seey qotey qokeeol	3	6	deedamhabeal
+item	f89r1.17	3	4	seey qotey qokeeol daiin	1	51	deeiumedbnalec
+item	f89r1.17	4	3	qotey qokeeol daiin	16	32	smedbnalec
+item	f89r2.24	11	3	cheey qokeey saiin	4	5	sedbnddc
+item	f89r2.25	13	3	qo qol cheo	35	9	haalsa
+item	f89r2.28	7	3	daiin qoaiin ol	2	31	rcdcal
+item	f90r2.3	3	3	qokeo chol ol	18	9	habarlal
+item	f96r.5	4	3	tol sheor qokeol	1	18	gltaoucal
+item	f99r.17	7	3	oraiin chor qokeeor	20	1	aocrornao
+item	f99v.23	4	3	qokol qokeolo lchol	16	32	sfaltfealalrl
+item	f99v.32	3	3	qokeeo dy qokeeol	33	2	anaimalal
+item	f99v.34	8	3	qokeeor or aiin	33	2	anaoaoc
+item	f99v.35	3	3	oqoeeol cheol chody	15	15	aseealsalred
+item	f100r.14	6	3	qokeol so raiin	18	9	habaldaoc
+item	f100r.15	3	3	qokeeol chor chol	35	9	habealrorl
+item	f100r.15	3	4	qokeeol chor chol qokeeody	17	49	scualrorlfcuaed
+item	f100r.15	4	3	chor chol qokeeody	23	1	rorlicuaed
+item	f100r.26	4	4	cholody chos olchor qokeol	1	34	rlairdalronfeal
+item	f100r.26	5	3	chos olchor qokeol	23	1	rdalrohcal
+item	f100v.15	7	3	chol cheey qokeol	1	27	rlseiufeal
+item	f102v1.22	2	3	chodaiin qokeos cheol	3	40	recbcadsal
+item	f103r.46	2	3	keey qokeey cheol	1	2	bentcosal
+item	f103r.46	2	4	keey qokeey cheol chorol	1	2	bentcosalroal
+item	f103r.46	3	3	qokeey cheol chorol	32	2	andsalroal
+item	f103r.48	3	3	qotolaiin qokeey qokeey	49	2	aglcccolnd
+item	f103r.52	4	3	keedy qokeey qoty	1	53	cuedacolf
+item	f103r.53	6	3	chedy qokeey qokeey	1	51	sedacolnd
+item	f103v.1	5	3	dy qokeey qokeey	1	4	edacolnd
+item	f103v.3	2	3	or chedy qokey	1	27	aosiumco
+item	f103v.6	3	3	qokeedy cheol qoeeor	17	49	scuedsalheeao
+item	f103v.24	2	3	lchey qokeey ror	3	21	lsntcooao
+item	f103v.24	2	4	lchey qokeey ror aiin	3	21	lsntcooaoc
+item	f103v.24	3	3	qokeey ror aiin	32	2	andoaoc
+item	f103v.31	2	3	l chey qokeey	3	21	lsntco
+item	f104r.9	2	3	qokecho qokol cheeo	17	49	scrufalsea
+item	f104r.20	4	3	qokaiin chol rar	16	32	sfcrlob
+item	f104r.39	6	3	chol qoar aiin	55	2	rlnbc
+item	f104r.44	4	3	qokeey ar cheol	32	2	andbsal
+item	f104r.45	7	3	ar chedy qokaiin	1	66	bsriufc
+item	f104v.4	6	3	chol chey qol	5	13	rlsdal
+item	f104v.9	5	3	qokaiin cheor ol	16	32	sfcsaoal
+item	f104v.9	6	4	cheor ol chedaiin qotar	1	63	saoalsrcdmb
+item	f104v.9	7	3	ol chedaiin qotar	1	7	alsrcdmb
+item	f104v.11	6	3	qotol qokol qokol	16	2	aglbfaltfal
+item	f105r.3	10	3	qokeedy qokeey rol	17	49	scuedacooal
+item	f105r.14	8	3	cheody oeey qokeeody	1	18	saiuaeedbnai
+item	f105r.21	5	3	qokedal saiin otol	16	32	sfeemdcagl
+item	f105v.9	1	3	lcheey qoeees y	2	14	lsedaeeedn
+item	f106r.25	3	3	lo lchey qokaiin	1	19	lalsiufc
+item	f106r.28	2	5	ol lcho rcheo raiin qokaiin	8	4	allrosaocgfc
+item	f106r.28	3	4	lcho rcheo raiin qokaiin	9	5	lrosaocsfc
+item	f106r.28	4	3	rcheo raiin qokaiin	11	40	osaocsfc
+item	f106v.33	1	3	choaiin ody qotar	1	10	rcariumb
+item	f107r.10	4	3	lchedy qokal lor	1	7	lsriufmlao
+item	f107r.11	1	3	cheeo cheeol qokaiin	10	2	seasealbfc
+item	f107r.35	7	3	chedy qotaiin al	1	10	sriumcm
+item	f107r.35	7	4	chedy qotaiin al ol	1	10	sriumcmal
+item	f107r.35	8	3	qotaiin al ol	16	32	smcmal
+item	f107r.46	4	3	qokaiin ol cheor	16	32	sfcalsao
+item	f107v.12	1	3	qokeey lcheol chol	16	2	andlsalrl
+item	f107v.12	8	3	odar choty qokaiin	1	31	arbrftfc
+item	f107v.35	8	3	chedy qokeedy lol	2	18	siumcuedlal
+item	f108r.6	1	3	ol cheol qo	51	1	alsalo
+item	f108r.6	1	4	ol cheol qo qokeey	13	1	alsaloaco
+item	f108r.6	1	5	ol cheol qo qokeey qokeey	13	1	alsaloacolnd
+item	f108r.6	2	3	cheol qo qokeey	15	1	saliaco
+item	f108r.6	2	4	cheol qo qokeey qokeey	15	1	saliacolnd
+item	f108r.6	2	5	cheol qo qokeey qokeey qokeedy	1	53	salhaandacolni
+item	f108r.6	3	3	qo qokeey qokeey	17	9	haandaco
+item	f108r.6	3	4	qo qokeey qokeey qokeedy	1	9	haandacolni
+item	f108r.6	4	3	qokeey qokeey qokeedy	16	2	andacolni
+item	f108r.49	2	3	lchedy qokeedy qokeedy	1	45	lsimaliumcued
+item	f108r.49	3	3	qokeedy qokeedy qokeo	15	2	animaliumca
+item	f108r.49	6	3	lchedy qokey qokeey	1	15	lsiumcolnd
+item	f111r.7	6	3	chol sheeol qokeody	1	22	rltealsfeaed
+item	f111r.7	6	4	chol sheeol qokeody raiin	1	22	rltealsfeaedoc
+item	f111r.7	7	3	sheeol qokeody raiin	1	57	tealsfeaedoc
+item	f111r.18	3	3	oteody qochey qokeey	1	67	rariusdbnd
+item	f111r.29	8	3	al ar qokeedy	29	1	mbncued
+item	f111r.30	8	3	aiin chedy qokeey	1	62	csedaco
+item	f111r.41	7	3	lchedy qokeeal daiin	1	45	lsimalmi
+item	f111v.5	1	3	qokeed o aiin	34	15	sceac
+item	f111v.5	2	4	o aiin otedy qokedy	1	10	acrriufeed
+item	f111v.5	3	3	aiin otedy qokedy	1	10	crriufeed
+item	f111v.5	6	3	chedy qokeey qokeedy	1	51	sedacolni
+item	f112r.17	4	3	cheey qor cheo	5	5	sedbosa
+item	f112r.17	4	4	cheey qor cheo ral	5	5	sedbosaom
+item	f112r.17	5	3	qor cheo ral	66	2	aosaom
+item	f112r.20	1	3	qoaiin or aiin	33	2	acaoc
+item	f112r.20	1	4	qoaiin or aiin cheol	33	2	acaocsal
+item	f112r.30	5	4	chol ol chedy qokedy	1	40	rlalsriufeed
+item	f112r.30	5	5	chol ol chedy qokedy cheom	1	40	rlalsriufeedsat
+item	f112r.30	6	3	ol chedy qokedy	1	7	alsriufeed
+item	f112r.30	6	4	ol chedy qokedy cheom	1	7	alsriufeedsat
+item	f112r.30	7	3	chedy qokedy cheom	1	10	sriufeedsat
+item	f112v.16	6	3	chedy qokeey qokeey	1	51	sedacolnd
+item	f112v.18	3	3	aiin chey qokeedy	2	6	csumcued
+item	f112v.22	2	4	ol cheol chedy qokeey	1	24	alsalsedaco
+item	f112v.22	3	3	cheol chedy qokeey	1	27	salsedaco
+item	f112v.37	7	3	ar qokaiin chol	15	20	bsfcrl
+item	f113r.5	2	3	osaiin cheoar qokaiin	11	9	adcsabsfc
+item	f113v.26	11	3	otol qotody loty	1	7	aglmagedlaf
+item	f113v.37	1	3	qol aiin olaiin	65	2	alcalc
+item	f113v.42	3	3	dy qoeees aiin	4	1	imaeeedc
+item	f114v.10	2	3	chedaiin qotaiin olchedaiin	1	10	srcdmcalsic
+item	f114v.15	7	3	cheedy qotody cheol	1	17	seimagedsal
+item	f115r.2	6	3	cheody qokeeo qokeo	1	48	saimalaefea
+item	f115r.2	6	4	cheody qokeeo qokeo rorol	1	48	saimalaefeaoaoal
+item	f115r.2	7	3	qokeeo qokeo rorol	2	9	habeaofeaoaoal
+item	f115r.20	7	5	chor al alor cheey qol	2	34	rommaoseiul
+item	f115r.20	8	4	al alor cheey qol	3	19	mmaoseoll
+item	f115r.20	9	3	alor cheey qol	4	30	maoseiul
+item	f115r.24	1	3	dcheol qokeol or	1	39	isalufealao
+item	f115r.24	1	4	dcheol qokeol or ar	1	39	isalufealaob
+item	f115r.24	1	5	dcheol qokeol or ar aiin	1	39	isalufealaobc
+item	f115r.24	2	3	qokeol or ar	17	9	habalaob
+item	f115r.24	2	4	qokeol or ar aiin	17	9	habalaobc
+item	f115r.32	4	3	qokeey qokeedy qoaiin	16	15	scolnimac
+item	f116r.26	4	3	shechol qotey ol	1	57	trllmedal
+item	f116r.38	8	3	chedy qokeedy raiin	2	18	siumcuedoc
+item	f116r.49	5	3	chey qol or	6	24	sntlao
+item	f116r.49	7	3	or cheey qor	4	3	aoseiuo
+habent	f2v.2	5	3	qotcho loeees qoty	31	27	nlireoootllu
+habent	f3r.3	1	3	ochor qocheor chol	54	1	eibsnebir
+habent	f3r.3	2	3	qocheor chol daiin	1	36	tenebirca
+habent	f3v.4	1	3	qodar ees eey	1	36	tehhootoou
+habent	f6r.7	1	3	daiin qodaiin cho	3	16	hahdai
+habent	f6r.7	1	4	daiin qodaiin cho s	3	16	hahdait
+habent	f6r.7	2	3	qodaiin cho s	32	27	ndait
+habent	f6r.7	2	4	qodaiin cho s chol	1	36	tehaitir
+habent	f8r.4	1	3	qotor chor chor	65	1	ombibib
+habent	f10r.8	1	3	qotchor chor otol	31	27	nlibibemr
+habent	f10r.8	1	4	qotchor chor otol chol	16	45	clibibemrir
+habent	f13r.7	2	3	qoky chol dy	1	36	tegirrr
+habent	f16r.2	5	3	ody otody qoy	1	1	ecuemhudu
+habent	f16v.3	2	3	dy choy qoty	6	6	iiuol
+habent	f18v.2	1	3	qoeees or oaiin	1	13	usoootebea
+habent	f19v.3	3	3	daiin qotol ytol	4	16	hahlerumr
+habent	f20r.1	3	3	cheey qotchol qotoeey	28	4	neuilirlleoou
+habent	f20r.6	3	3	qotol cheey daiin	1	36	temrnouha
+habent	f21r.5	5	3	otol chol qotcheol	25	2	emrirslner
+habent	f21r.10	4	3	ky qotaiin qotchol	30	1	gilaclir
+habent	f21v.3	4	4	tcho choty chor qotol	1	36	liilibnler
+habent	f21v.3	5	3	choty chor qotol	49	2	ilibsler
+habent	f23r.9	8	3	qokeees y oly	34	1	ocootueru
+habent	f24r.14	1	3	qor cheey qod	33	1	obnousd
+habent	f26r.8	3	3	qokeedy qoteedar s	16	45	cumcumdocht
+habent	f28r.4	6	3	otol choky qoty	44	2	emrigolu
+habent	f30r.11	1	3	qotchor cheor chey	15	27	nlibnebnu
+habent	f30r.11	1	4	qotchor cheor chey cheor	15	27	nlibnebnuneb
+habent	f30r.11	1	5	qotchor cheor chey cheor chey	15	27	nlibnebnunebnu
+habent	f31r.2	4	3	qokees s aiin	51	1	ocotta
+habent	f31r.3	2	3	chey daiin qokeey	2	1	nuhahumu
+habent	f31v.1	4	3	oteedy qotolcheo s	5	6	edohudmrnet
+habent	f36r.5	1	3	daiin qor chol	4	16	hahbir
+habent	f37r.1	3	3	qotor ofchor oty	1	13	usmbesibel
+habent	f37r.1	3	4	qotor ofchor oty chory	1	13	usmbesibelibu
+habent	f42r.11	1	3	qotor cho chody	32	1	ombiirr
+habent	f42v.11	1	3	qo aiin qokeey	50	1	oaoumu
+habent	f43v.16	1	6	ol eees aiin oloaiin oteos qoky	22	2	eroootaereaedeteg
+habent	f43v.16	1	7	ol eees aiin oloaiin oteos qoky chey	22	2	eroootaereaedetegnu
+habent	f43v.16	2	5	eees aiin oloaiin oteos qoky	26	2	oootaereaedetsg
+habent	f43v.16	2	6	eees aiin oloaiin oteos qoky chey	26	2	oootaereaedetsgnu
+habent	f43v.16	3	4	aiin oloaiin oteos qoky	31	1	aereaedetng
+habent	f43v.16	3	5	aiin oloaiin oteos qoky chey	31	1	aereaedetngnu
+habent	f43v.16	4	3	oloaiin oteos qoky	36	2	ereaedetmg
+habent	f43v.16	4	4	oloaiin oteos qoky chey	36	2	ereaedetmgnu
+habent	f43v.16	5	3	oteos qoky chey	53	1	edetdgnu
+habent	f45v.3	3	3	or cheol qotol	50	1	ebnercmr
+habent	f45v.3	3	4	or cheol qotol qotol	50	1	ebnercmramr
+habent	f45v.3	4	3	cheol qotol qotol	56	1	neroleramr
+habent	f48r.3	5	3	ody qoteo l	4	26	eilloer
+habent	f49v.36	1	3	qotcho cheol chol	31	27	nlinerir
+habent	f49v.42	1	3	qokeaiin cheo chor	33	1	ocaneib
+habent	f49v.42	1	4	qokeaiin cheo chor choteey	16	45	cuaneibidou
+habent	f49v.48	1	3	qotcheol chey chor	31	27	nlnernuib
+habent	f52v.8	3	3	qokeey s ol	34	10	nfuter
+habent	f53r.7	1	3	sodar otos qoy	2	48	terhemtcu
+habent	f53r.9	4	4	os orol chod qoty	2	44	eteberirelu
+habent	f53r.9	5	3	orol chod qoty	2	41	eberirelu
+habent	f54v.2	3	4	s ar cheor qodaiin	23	1	thnebeda
+habent	f54v.2	4	3	ar cheor qodaiin	22	1	hnebeda
+habent	f56r.3	3	3	chey keey qokeey	2	1	nucuuscu
+habent	f56r.3	4	3	keey qokeey chokeey	2	2	couhumuicu
+habent	f56v.3	1	4	ochey chol chol qotchey	24	1	enuirirdlnu
+habent	f56v.3	2	3	chol chol qotchey	28	34	irirclnu
+habent	f58r.9	3	3	yteodaiin qoar aiin	1	17	udecaeha
+habent	f58r.9	3	4	yteodaiin qoar aiin arary	1	17	udecaehahhu
+habent	f58r.9	4	3	qoar aiin arary	65	1	ohahhu
+habent	f58v.7	1	3	y daiin qokeey	2	10	uhahumu
+habent	f58v.35	5	3	okeey qokeeos olar	3	19	scugcoeterh
+habent	f75r.7	7	3	lol chedy qoky	4	5	rernhudg
+habent	f75r.20	3	3	qor chey lchey	65	1	obnurnu
+habent	f75r.41	2	3	qokeedy oteedy qoky	17	1	ocorredmcumg
+habent	f75r.45	6	3	oty otedy qotedy	1	58	eledilloa
+habent	f75v.12	3	3	qol chey ol	32	13	usrnuer
+habent	f75v.12	3	4	qol chey ol chey	32	13	usrnuernu
+habent	f75v.40	4	3	qol qol ol	50	1	orurer
+habent	f75v.44	5	3	ol chedy qol	4	15	erncumr
+habent	f75v.45	7	3	qokeed qokeey qokeey	16	45	cumcbcouhumu
+habent	f75v.45	8	3	qokeey qokeey otey	18	10	nfumfuedu
+habent	f75v.45	8	4	qokeey qokeey otey qoky	2	13	uscugcouedufg
+habent	f75v.45	9	3	qokeey otey qoky	19	1	ocouedufg
+habent	f75v.62	4	3	ol olsheey qoly	1	1	ererbeuiru
+habent	f76r.3	2	3	qokeey qokey qokeed	1	13	uscugcuicor
+habent	f76r.19	2	3	qolchey qokeey qokeey	50	1	ornuccouhumu
+habent	f76r.20	4	3	lchedy qokey qolchey	2	30	rnhudcuirnu
+habent	f76r.30	4	3	chedy qo qokey	3	7	nhudtcu
+habent	f76v.2	7	3	chedy qokeedy oly	4	7	nhudcorreru
+habent	f76v.3	3	4	oteedy chedaiin chey qokeedy	1	6	edohunhanufcorr
+habent	f76v.3	4	3	chedaiin chey qokeedy	2	7	nhanufcorr
+habent	f76v.13	9	3	oleeedy qoteedy lo	1	15	eroomcumdocure
+habent	f76v.14	1	3	qokeedy qol cheedy	16	10	nfilrnoi
+habent	f76v.31	8	3	otedy qotar chedy	1	4	edamlhni
+habent	f76v.37	8	3	qokey qoky saiin	17	1	ocuigta
+habent	f76v.41	5	3	chedy qol r	5	7	nhudrb
+habent	f76v.41	5	4	chedy qol r aiin	5	7	nhudrba
+habent	f76v.41	6	3	qol r aiin	66	1	orba
+habent	f77r.16	6	3	qolcheedy qokeedy lol	1	13	usrnorriumcurer
+habent	f77r.17	6	3	saiin sheety qokeedy	1	52	tabelaumcu
+habent	f77r.19	2	3	lchey lsheey qokeedy	1	14	rnurbeuiumcu
+habent	f77r.19	2	4	lchey lsheey qokeedy qokeedy	1	14	rnurbeuiumcumfi
+habent	f77r.19	3	3	lsheey qokeedy qokeedy	1	6	rbeuiumcumfi
+habent	f77r.19	7	3	qokeey laiin chey	34	10	nfuranu
+habent	f77r.29	1	3	saiin cheeol qokeedy	37	1	tanoerofi
+habent	f77r.29	1	4	saiin cheeol qokeedy qokeedy	28	5	taneerocorriumcu
+habent	f77r.29	2	3	cheeol qokeedy qokeedy	30	4	neerocorriumcu
+habent	f77r.33	1	3	daiin chedy qol	1	45	ranamr
+habent	f77r.42	1	3	qokeedy qotedy qokeedy	16	10	nfilloamumcu
+habent	f77r.42	1	4	qokeedy qotedy qokeedy qokeedy	16	10	nfilloamumcumfi
+habent	f77r.42	2	3	qotedy qokeedy qokeedy	15	27	nloamumcumfi
+habent	f77r.42	3	3	qokeedy qokeedy qokeey	17	1	ocorriumcumfu
+habent	f77r.44	3	3	qol cheedy qokear	1	13	usrnorriuh
+habent	f77r.44	4	3	cheedy qokear cheey	1	23	nohudchnou
+habent	f77v.14	8	3	cheey qol rar	55	1	nouhrbh
+habent	f77v.14	8	4	cheey qol rar ar	55	1	nouhrbhh
+habent	f77v.14	9	3	qol rar ar	66	1	orbhh
+habent	f77v.23	5	3	doraiin ol qoky	4	16	hebaerog
+habent	f77v.23	5	4	doraiin ol qoky ches	4	16	hebaerognt
+habent	f77v.23	5	5	doraiin ol qoky ches ol	4	16	hebaerognter
+habent	f77v.23	6	3	ol qoky ches	60	1	erlgnt
+habent	f77v.23	6	4	ol qoky ches ol	60	1	erlgnter
+habent	f77v.23	7	3	qoky ches ol	65	1	ognter
+habent	f77v.36	7	3	qol raiin chey	66	1	orbanu
+habent	f78v.13	6	3	chedy qokeedy lchey	3	21	namumcurnu
+habent	f78v.18	7	3	qol oteedy qor	16	10	nredoilb
+habent	f79r.4	1	3	teey dar qotar	1	68	doudhilh
+habent	f79r.4	9	3	olchey qoky ol	52	1	ernudger
+habent	f79r.9	5	3	sheol qolchey qoty	1	51	borrrnrilu
+habent	f79r.14	5	3	qol cheey chey	65	1	ornounu
+habent	f79r.29	1	3	lcheey qochey qody	24	34	rnounnuhdu
+habent	f79r.32	1	3	sol cheedy qoteedy	2	14	ternocumdocu
+habent	f79v.4	4	4	sol chedy rchey qoky	4	23	ternibnuag
+habent	f79v.4	5	3	chedy rchey qoky	4	7	nhubnuog
+habent	f79v.8	6	3	qokeey qoteedy lol	16	10	nfumdocurer
+habent	f79v.9	2	3	ol sheey qokeedy	1	26	erbeuiumcu
+habent	f79v.9	4	3	qokeedy qokechey qol	17	1	ocorriunubr
+habent	f79v.18	2	3	sheey qokeey teey	1	51	beuiumudou
+habent	f79v.18	2	4	sheey qokeey teey oteey	1	51	beuiumudouedou
+habent	f79v.18	3	3	qokeey teey oteey	34	10	nfudouedou
+habent	f79v.24	6	3	chedy qokeey oteey	4	7	nhudcouedou
+habent	f80r.32	1	3	solchey qoky r	41	1	ternudgb
+habent	f80r.38	1	3	sor olky qoty	42	4	tebergalu
+habent	f80v.4	4	3	chedy qol qol	3	7	nhudrur
+habent	f80v.24	2	3	qokeey qokey qoty	34	1	ocouhuusl
+habent	f80v.24	2	4	qokeey qokey qoty qotol	34	1	ocouhuuslmler
+habent	f80v.24	3	3	qokey qoty qotol	33	1	ocuilmmr
+habent	f80v.24	7	3	ol chedy qoky	4	15	erncumg
+habent	f80v.25	2	3	qoty olol cheey	66	1	olerernou
+habent	f80v.35	4	3	y qol qol	48	1	udrur
+habent	f81r.8	2	3	qokeey oty qotey	19	1	ocoueldlou
+habent	f81r.8	2	4	qokeey oty qotey oteey	17	1	ocoueldlouedou
+habent	f81r.8	2	5	qokeey oty qotey oteey oly	17	1	ocoueldlouedoueru
+habent	f81r.8	3	3	oty qotey oteey	14	37	elnlouedou
+habent	f81r.8	3	4	oty qotey oteey oly	14	37	elnlouedoueru
+habent	f81r.8	4	3	qotey oteey oly	16	27	nlouedoueru
+habent	f81r.9	1	3	qoteesy qotedy qokeedy	15	27	nlootualoamumcu
+habent	f81r.15	2	3	ol cheedy qokeedy	6	12	ernoamumcu
+habent	f81r.22	2	3	chedy qol ol	5	7	nhudrer
+habent	f81r.26	2	3	qokey oteol qol	33	1	ocuederir
+habent	f81v.11	4	3	oky ykeey qoky	2	57	egucugg
+habent	f81v.24	4	3	okeey qol cheedy	1	36	ecuusrnorr
+habent	f82r.7	6	3	qokeey qoky ls	51	1	ocouhgrt
+habent	f82r.7	6	4	qokeey qoky ls cheey	51	1	ocouhgrtnou
+habent	f82r.7	7	3	qoky ls cheey	66	1	ogrtnou
+habent	f82r.13	2	3	olchedy qokeedy qotedy	1	15	erncumfilloa
+habent	f82r.16	2	3	lchedy qokeedy cheey	2	30	rnhudcorrnou
+habent	f82r.21	5	3	daiin chey qol	5	16	hanufr
+habent	f82r.30	1	3	qoteey raiin cheol	64	1	odoubaner
+habent	f82r.30	1	4	qoteey raiin cheol qoteey	64	1	odoubaneriloou
+habent	f82r.30	2	3	raiin cheol qoteey	50	2	banersdou
+habent	f82r.31	4	3	lchedy qoty lcheeor	2	30	rnhudlrnoeb
+habent	f82v.11	2	3	dar qokeey cheeky	4	16	hhacounog
+habent	f82v.11	9	3	rol qotedy rol	14	12	beucloaber
+habent	f82v.21	2	3	chey qokeeey qoky	45	1	nuifouug
+habent	f82v.29	1	3	daiin chey qoky	5	16	hanufg
+habent	f83r.25	1	3	qokeedy qolchey qokeey	33	1	ocorrirnriumu
+habent	f83r.26	2	3	qokeey qoky tol	51	1	ocouhgmr
+habent	f83r.53	2	3	cheol qotar ol	14	1	nerolher
+habent	f83v.12	3	3	qoeeo lldar cheey	1	13	usooerrrhnou
+habent	f83v.14	6	3	qol rchedy cheol	1	36	terbncuner
+habent	f83v.28	3	3	cheedy qol oqo	4	13	noilros
+habent	f84r.17	4	3	teol tedy qotedy	2	13	deudilloa
+habent	f84r.17	4	4	teol tedy qotedy qokeedy	2	13	deudilloamumcu
+habent	f84r.17	4	5	teol tedy qotedy qokeedy qokeey	2	13	deudilloamumcumfu
+habent	f84r.17	4	6	teol tedy qotedy qokeedy qokeey ol	2	13	deudilloamumcumfuer
+habent	f84r.17	5	3	tedy qotedy qokeedy	1	28	dilloamumcu
+habent	f84r.17	5	4	tedy qotedy qokeedy qokeey	1	28	dilloamumcumfu
+habent	f84r.17	5	5	tedy qotedy qokeedy qokeey ol	1	28	dilloamumcumfuer
+habent	f84r.17	6	3	qotedy qokeedy qokeey	15	27	nloamumcumfu
+habent	f84r.17	6	4	qotedy qokeedy qokeey ol	15	27	nloamumcumfuer
+habent	f84r.17	7	3	qokeedy qokeey ol	33	1	ocorriumuer
+habent	f84r.23	7	3	qolchey oteey qol	50	1	ornuedounr
+habent	f84r.25	6	3	otedy qoty qotedy	1	23	edcumlmloa
+habent	f84r.25	6	4	otedy qoty qotedy ol	1	23	edcumlmloaer
+habent	f84r.25	7	3	qoty qotedy ol	16	10	nlmloaer
+habent	f84v.16	2	3	ol chedy qol	4	15	erncumr
+habent	f85r1.6	4	3	qokeey chor ol	35	1	ocouiber
+habent	f85r1.21	7	3	olor otedy qotaiin	2	20	erebedamla
+habent	f85r1.21	7	4	olor otedy qotaiin chor	2	20	erebedamlaib
+habent	f85r1.21	8	3	otedy qotaiin chor	2	4	edamlaib
+habent	f86v4.5	2	3	oedy qokeol qoeol	2	52	eohudcerooer
+habent	f86v4.6	5	3	qokey or aiin	33	1	ocueba
+habent	f86v5.4	3	3	sheeey qoty qotaiin	1	51	beouhluola
+habent	f86v5.14	4	4	ody ar aiin qokeeey	2	1	ecuhaucoou
+habent	f86v5.14	4	5	ody ar aiin qokeeey cheey	2	1	ecuhaucoounou
+habent	f86v5.14	4	6	ody ar aiin qokeeey cheey qotaiin	2	1	ecuhaucoounouhla
+habent	f86v5.14	5	3	ar aiin qokeeey	42	2	haaumou
+habent	f86v5.14	5	4	ar aiin qokeeey cheey	42	2	haaumounou
+habent	f86v5.14	5	5	ar aiin qokeeey cheey qotaiin	29	2	haaumounougla
+habent	f86v5.14	6	3	aiin qokeeey cheey	46	1	ahumounou
+habent	f86v5.14	6	4	aiin qokeeey cheey qotaiin	32	1	ahumounougla
+habent	f86v5.14	7	3	qokeeey cheey qotaiin	34	1	ocoounouhla
+habent	f86v5.18	8	3	ody qotar ytedy	2	50	eamlhudcu
+habent	f86v5.21	7	3	qokees aiin yteey	51	1	ocotaudou
+habent	f86v5.21	7	4	qokees aiin yteey qotey	34	1	ocotaudouodu
+habent	f86v5.21	8	3	aiin yteey qotey	35	4	audouclou
+habent	f86v3.27	1	4	teeos aiin yteey qoteey	39	1	doetaudouoloou
+habent	f86v3.27	2	3	aiin yteey qoteey	48	4	audoucloou
+habent	f86v3.33	4	3	qotar chear or	31	27	nlhnheb
+habent	f88r.10	1	3	qokeol cheol saiin	33	1	ocernerta
+habent	f88r.10	1	4	qokeol cheol saiin cheos	33	1	ocernertanet
+habent	f88r.10	1	5	qokeol cheol saiin cheos cheol	33	1	ocernertanetner
+habent	f88r.30	2	4	cheor cheotey cheol qokeor	19	2	nebnedunercueb
+habent	f88r.30	3	3	cheotey cheol qokeor	23	2	nedunerlceb
+habent	f88v.19	3	3	ol qokeey olaiin	32	13	orrumuera
+habent	f88v.19	4	3	qokeey olaiin cheody	1	36	tecuoranea
+habent	f89r1.8	2	3	chol qodaiin chol	31	19	iucdair
+habent	f89r1.17	3	3	seey qotey qokeeol	25	3	tooucduaumer
+habent	f89r2.13	5	3	okeeol qoor ol	3	19	scerbsber
+habent	f89r2.13	5	4	okeeol qoor ol chor	2	19	scerbsberib
+habent	f89r2.13	6	3	qoor ol chor	18	10	nsberib
+habent	f89r2.13	6	4	qoor ol chor cheky	2	13	useberibng
+habent	f89r2.24	1	3	yokeeol cheol qokeey	2	21	uecernerbumu
+habent	f89r2.24	1	4	yokeeol cheol qokeey qokeol	2	21	uecernerbumuguer
+habent	f89r2.24	1	5	yokeeol cheol qokeey qokeol chey	2	21	uecernerbumuguernu
+habent	f89r2.24	2	3	cheol qokeey qokeol	30	4	norrumuguer
+habent	f89r2.24	2	4	cheol qokeey qokeol chey	30	4	norrumuguernu
+habent	f89r2.24	3	3	qokeey qokeol chey	34	1	ocouhuernu
+habent	f89r2.24	11	3	cheey qokeey saiin	29	4	neuiumuta
+habent	f89r2.24	11	4	cheey qokeey saiin oteos	29	4	neuiumutaedet
+habent	f89r2.24	12	3	qokeey saiin oteos	33	10	nfutaedet
+habent	f89r2.25	3	4	sheol s aiin qocheey	1	51	bortadnou
+habent	f89r2.25	4	3	s aiin qocheey	58	1	tahnou
+habent	f89r2.28	7	3	daiin qoaiin ol	4	16	hahaer
+habent	f89v1.8	2	3	orarol cheoky qoy	29	1	ebhernegru
+habent	f89v1.18	7	3	qoeey saiin ols	50	1	oooutaert
+habent	f90r1.8	5	3	ykeey qokeey qodar	1	1	ucugcouhdh
+habent	f90r1.8	5	4	ykeey qokeey qodar qokeed	1	1	ucugcouhdhicor
+habent	f90r1.8	5	5	ykeey qokeey qodar qokeed s	1	1	ucugcouhdhicort
+habent	f90r1.8	5	6	ykeey qokeey qodar qokeed s choky	1	1	ucugcouhdhicortig
+habent	f90r1.8	6	3	qokeey qodar qokeed	33	1	ocouhdhicor
+habent	f90r1.8	6	4	qokeey qodar qokeed s	33	1	ocouhdhicort
+habent	f90r1.8	6	5	qokeey qodar qokeed s choky	33	1	ocouhdhicortig
+habent	f90r1.8	7	3	qodar qokeed s	32	27	ndhiumct
+habent	f90r1.8	7	4	qodar qokeed s choky	32	27	ndhiumctig
+habent	f90r1.8	8	3	qokeed s choky	33	1	ocortig
+habent	f90r2.3	3	3	qokeo chol ol	33	1	oceirer
+habent	f90v2.5	3	3	qoar cheol chos	65	1	ohnorit
+habent	f90v1.9	1	3	sheor ol qokeeoky	1	51	boberofeg
+habent	f96r.5	4	3	tol sheor qokeol	1	50	mrbobncer
+habent	f96r.8	2	3	secheeol sheol qokeeey	1	32	tonoerborrumou
+habent	f99r.17	7	3	oraiin chor qokeeor	32	1	ebaiblcoeb
+habent	f99r.17	7	4	oraiin chor qokeeor chory	22	1	ebaiblcoebibu
+habent	f99r.17	8	3	chor qokeeor chory	29	1	ibhcoebibu
+habent	f99r.31	1	3	chees okeey qotol	1	17	notecugmr
+habent	f99v.34	8	3	qokeeor or aiin	51	1	ocoebeba
+habent	f99v.35	2	3	okeeey oqoeeol cheol	1	36	ecouecooerner
+habent	f99v.35	3	3	oqoeeol cheol chody	15	14	ecooernericu
+habent	f100r.14	6	3	qokeol so raiin	33	1	ocerteba
+habent	f100r.15	3	3	qokeeol chor chol	1	36	teceribir
+habent	f100r.26	5	3	chos olchor qokeol	23	1	iteribccer
+habent	f100v.15	7	3	chol cheey qokeol	23	1	irnouscer
+habent	f101r.8	9	3	chol chol qoky	52	1	irirmg
+habent	f101v.21	6	3	cheeods oraiin qoeey	1	8	noectebafoou
+habent	f101v.26	5	3	ches sheey qoor	1	25	ntbeuieb
+habent	f101v.27	17	3	qodaiin cheol qokeey	1	36	tehanerhfu
+habent	f102r1.8	4	4	chofol daiin oteol qoteol	1	12	iserraedergder
+habent	f102r1.8	5	3	daiin oteol qoteol	2	16	haederhloer
+habent	f102r1.13	1	3	teesody qoeol olcheor	1	22	dotecumoereoneb
+habent	f102v1.22	2	3	chodaiin qokeos cheol	2	29	icaeuetner
+habent	f102v1.22	2	4	chodaiin qokeos cheol qool	2	29	icaeuetnereer
+habent	f102v1.22	3	3	qokeos cheol qool	33	1	ocetnerdsr
+habent	f103r.41	1	3	cheol sheeey qotey	1	17	nerbeouhlou
+habent	f103r.46	2	3	keey qokeey cheol	5	2	couhumuner
+habent	f103r.46	2	4	keey qokeey cheol chorol	4	2	couhumuneriber
+habent	f103r.46	3	3	qokeey cheol chorol	34	1	ocouneriber
+habent	f103r.46	7	3	qokeey qokeey ol	51	1	ocouhumuer
+habent	f103r.48	3	3	qotolaiin qokeey qokeey	2	13	usmradumugumu
+habent	f103r.49	7	3	qokeey sheol qokeedy	17	1	ocouborrumcu
+habent	f103r.52	4	3	keedy qokeey qoty	2	2	corriumuglu
+habent	f103r.53	6	3	chedy qokeey qokeey	4	7	nhudcouhumu
+habent	f103v.1	2	3	dar olfchey qoky	5	16	hhersnusg
+habent	f103v.1	5	3	dy qokeey qokeey	6	16	hudcouhumu
+habent	f103v.3	2	3	or chedy qokey	2	48	ebnhudcu
+habent	f103v.6	3	3	qokeedy cheol qoeeor	49	1	ocorrneucooeb
+habent	f103v.17	2	3	chedy qoteey oteedy	1	65	nilloouedoa
+habent	f103v.23	11	3	ar keey qoty	2	5	hcugl
+habent	f103v.24	1	3	ykeey lchey qokeey	2	1	ucurnuucou
+habent	f103v.24	2	3	lchey qokeey ror	27	18	rnunfubeb
+habent	f103v.24	2	4	lchey qokeey ror aiin	27	18	rnunfubeba
+habent	f103v.24	3	3	qokeey ror aiin	33	10	nfubeba
+habent	f103v.26	1	3	yteey qokeey sheety	11	19	udouncoubel
+habent	f103v.31	1	4	okeey l chey qokeey	3	19	scurnuucou
+habent	f103v.31	2	3	l chey qokeey	43	1	rnuncou
+habent	f103v.32	1	3	qokeeey chey qotey	18	10	nfounucdu
+habent	f104r.12	4	3	qoteode lo sar	16	10	nderoreth
+habent	f104r.39	6	3	chol qoar aiin	58	1	irfha
+habent	f104r.44	4	3	qokeey ar cheol	51	1	ocoutner
+habent	f104v.4	6	3	chol chey qol	50	1	irnuusr
+habent	f104v.4	9	3	chedy qoeeey qokeedy	4	21	namoooucfi
+habent	f104v.8	9	3	chedy qoeky qoteeo	5	7	nhudogodoe
+habent	f104v.8	9	4	chedy qoeky qoteeo lo	3	7	nhudogodoere
+habent	f104v.8	10	3	qoeky qoteeo lo	34	1	oogodoere
+habent	f104v.9	6	4	cheor ol chedaiin qotar	1	14	nebernhahlh
+habent	f104v.9	7	3	ol chedaiin qotar	2	15	erncaelh
+habent	f104v.12	5	3	oteeey oteedy qoty	6	3	edoeuedmcuml
+habent	f104v.20	3	3	lcheedy qokeey qochey	5	7	rnorriumugnu
+habent	f104v.23	3	3	qochey qodeey qodaiin	15	27	nnuhdooueda
+habent	f105r.3	9	3	otedy qokeedy qokeey	2	4	edamumcumfu
+habent	f105r.3	9	4	otedy qokeedy qokeey rol	2	4	edamumcumfubeu
+habent	f105r.3	10	3	qokeedy qokeey rol	33	1	ocorriumuber
+habent	f105r.4	6	3	yteey ochedy qokeeey	1	67	udouenamumou
+habent	f105r.4	7	3	ochedy qokeeey oy	3	19	snhudcooueu
+habent	f105r.28	4	3	qoteedy qoeey qokeedy	16	10	ndocumoouncorr
+habent	f105v.9	1	3	lcheey qoeees y	49	1	rnorioootu
+habent	f106r.6	9	3	olchedy qokeol qoky	2	50	ernhudcerog
+habent	f106r.12	2	3	lcheedy olkeey qokeeo	1	7	rnorrercugcoe
+habent	f106v.10	2	3	cheol oteey qodaiin	21	1	neredouhda
+habent	f106v.29	1	4	ycheey olchey chedy qotaiin	3	39	rnouernunamla
+habent	f106v.29	1	5	ycheey olchey chedy qotaiin cheos	3	39	rnouernunamlanet
+habent	f106v.29	2	3	olchey chedy qotaiin	3	25	ernunilla
+habent	f106v.29	2	4	olchey chedy qotaiin cheos	3	25	ernunillanet
+habent	f106v.29	3	3	chedy qotaiin cheos	3	21	namlanet
+habent	f106v.33	1	3	choaiin ody qotar	3	24	iaeillh
+habent	f106v.33	1	4	choaiin ody qotar chey	3	24	iaeillhnu
+habent	f106v.33	1	5	choaiin ody qotar chey ol	3	24	iaeillhnuer
+habent	f106v.33	2	3	ody qotar chey	3	26	eillhnu
+habent	f106v.33	2	4	ody qotar chey ol	3	26	eillhnuer
+habent	f106v.33	3	3	qotar chey ol	31	27	nlhnuer
+habent	f106v.38	7	3	qol rody raiin	17	1	orbeiba
+habent	f106v.38	7	4	qol rody raiin oty	17	1	orbeibael
+habent	f106v.40	3	3	qody ches aiin	32	27	ndunta
+habent	f106v.41	1	3	otedy qoar cheey	4	4	edamhnou
+habent	f106v.41	7	3	oteey qoteedy choty	12	1	edouhdocuil
+habent	f107r.2	1	3	dchey qoteos aiin	5	16	hnuideta
+habent	f107r.2	5	3	oteed qor aiin	3	6	edohoba
+habent	f107r.2	11	3	chey qeeey lor	1	66	nuuooorreb
+habent	f107r.8	2	3	sheeey oteeol qokeey	1	51	beouedoerocou
+habent	f107r.38	2	3	orar ofchey qoteedy	10	2	ebhesnusdocu
+habent	f107r.46	1	3	sar cheey qodaiin	25	9	thnounda
+habent	f107v.6	5	3	qokeey qotaiin oky	33	1	ocouhlaeg
+habent	f107v.11	6	3	qokeey qotaiin otol	33	1	ocouhlaemr
+habent	f107v.11	6	4	qokeey qotaiin otol qoteedy	33	1	ocouhlaemrldocu
+habent	f107v.11	7	3	qotaiin otol qoteedy	16	45	claemrldocu
+habent	f107v.12	1	3	qokeey lcheol chol	51	1	ocournerir
+habent	f107v.35	8	3	chedy qokeedy lol	4	7	nhudcorrrer
+habent	f107v.48	1	3	oteedy qokey qokeedy	3	6	edohudcuicorr
+habent	f108r.6	1	3	ol cheol qo	56	1	ernerl
+habent	f108r.6	1	4	ol cheol qo qokeey	56	1	ernerltumu
+habent	f108r.6	1	5	ol cheol qo qokeey qokeey	56	1	ernerltumugumu
+habent	f108r.6	1	6	ol cheol qo qokeey qokeey qokeedy	56	1	ernerltumugumugumcu
+habent	f108r.6	2	3	cheol qo qokeey	56	1	nerotecu
+habent	f108r.6	2	4	cheol qo qokeey qokeey	56	1	nerotecuuscu
+habent	f108r.6	2	5	cheol qo qokeey qokeey qokeedy	56	1	nerotecuuscugcorr
+habent	f108r.6	3	3	qo qokeey qokeey	66	1	otcouhumu
+habent	f108r.6	3	4	qo qokeey qokeey qokeedy	66	1	otcouhumugumcu
+habent	f108r.6	4	3	qokeey qokeey qokeedy	51	1	ocouhumugumcu
+habent	f108r.15	2	3	cheey chey qokeey	36	1	nounuffu
+habent	f108r.26	3	3	chedy qokeedy oteor	4	7	nhudcorredeb
+habent	f108r.42	1	3	okeey qokeey qokeedy	3	19	scugcouhumcu
+habent	f108r.42	1	4	okeey qokeey qokeedy qokeey	3	19	scugcouhumcumfu
+habent	f108r.42	2	3	qokeey qokeedy qokeey	34	1	ocouhumcumfu
+habent	f108r.49	2	3	lchedy qokeedy qokeedy	2	30	rnhudcorriumcu
+habent	f108r.49	6	3	lchedy qokey qokeey	2	30	rnhudcuicou
+habent	f111r.3	4	3	lchedy qokeey qokear	2	30	rnhudcouhuh
+habent	f111r.4	1	3	saiin oteedy qokeey	2	7	taedohudcou
+habent	f111r.8	4	3	daiin cheedy qokeey	1	49	canocumfu
+habent	f111r.10	4	3	qokear ochey reeey	17	1	ochenubooou
+habent	f111r.10	4	4	qokear ochey reeey qokeey	17	1	ochenuboooumcou
+habent	f111r.10	5	3	ochey reeey qokeey	28	1	enubooouocou
+habent	f111r.17	5	3	olcheody qokeey chey	2	28	eonecumfunu
+habent	f111r.18	3	3	oteody qochey qokeey	2	24	edeamnuhcou
+habent	f111r.18	3	4	oteody qochey qokeey chey	1	24	edeamnuhcounu
+habent	f111r.18	3	5	oteody qochey qokeey chey teey	1	24	edeamnuhcounudou
+habent	f111r.18	4	3	qochey qokeey chey	34	1	onuhfunu
+habent	f111r.18	4	4	qochey qokeey chey teey	34	1	onuhfunudou
+habent	f111r.18	4	5	qochey qokeey chey teey qokeedy	18	1	onuhfunudoumcorr
+habent	f111r.18	4	6	qochey qokeey chey teey qokeedy qokeedy	18	1	onuhfunudoumcorriumcu
+habent	f111r.18	5	3	qokeey chey teey	34	1	ocounudou
+habent	f111r.18	5	4	qokeey chey teey qokeedy	17	10	nfunudoumcorr
+habent	f111r.18	5	5	qokeey chey teey qokeedy qokeedy	17	10	nfunudoumcorriumcu
+habent	f111r.18	6	3	chey teey qokeedy	37	1	nudououmcu
+habent	f111r.18	6	4	chey teey qokeedy qokeedy	24	1	nudououmcumfi
+habent	f111r.18	7	3	teey qokeedy qokeedy	26	9	doriumcumfi
+habent	f111r.19	1	3	saiin okeeol qokeedy	1	28	taecerbfi
+habent	f111r.19	1	4	saiin okeeol qokeedy lchey	1	28	taecerbfirnu
+habent	f111r.19	2	3	okeeol qokeedy lchey	2	19	scerbfirnu
+habent	f111r.29	8	3	al ar qokeedy	1	44	nhgcorr
+habent	f111r.30	8	3	aiin chedy qokeey	3	25	anhudcou
+habent	f111v.5	6	3	chedy qokeey qokeedy	4	7	nhudcouhumcu
+habent	f111v.5	7	3	qokeey qokeedy qokeol	1	13	uscugcorriuer
+habent	f112r.9	2	3	ol okeey qokeey	1	2	erecugcou
+habent	f112r.11	4	3	qokeey otey qokeey	19	1	ocoueduffu
+habent	f112r.17	3	3	olkeear cheey qor	1	50	erchnouib
+habent	f112r.17	3	4	olkeear cheey qor cheo	1	50	erchnouibne
+habent	f112r.17	4	3	cheey qor cheo	55	1	nouhbne
+habent	f112r.17	6	4	cheo ral cheey qokey	1	8	nebnnouocu
+habent	f112r.17	6	5	cheo ral cheey qokey teey	1	8	nebnnouocudou
+habent	f112r.17	7	3	ral cheey qokey	1	65	bnnouocu
+habent	f112r.17	7	4	ral cheey qokey teey	1	65	bnnouocudou
+habent	f112r.17	8	3	cheey qokey teey	27	1	nouhcudou
+habent	f112r.20	1	3	qoaiin or aiin	66	1	oaeba
+habent	f112r.20	1	4	qoaiin or aiin cheol	2	13	usaebaner
+habent	f112r.29	7	3	oteey qokeey olor	40	1	edouhfuereb
+habent	f112v.1	5	4	y fcheol oteey qor	39	1	usneredorib
+habent	f112v.1	5	5	y fcheol oteey qor eees	39	1	usneredoribooot
+habent	f112v.1	6	3	fcheol oteey qor	41	1	sneredoueb
+habent	f112v.1	6	4	fcheol oteey qor eees	41	1	sneredouebooot
+habent	f112v.1	7	3	oteey qor eees	50	1	edouhbooot
+habent	f112v.4	3	3	oeeeody oteey qokeedy	1	50	eoooeaedouccorr
+habent	f112v.4	6	3	okeey qokeedy qoky	2	19	scugcorrig
+habent	f112v.12	4	3	oteey sheeol qokeedy	1	35	edoubeerocorr
+habent	f112v.16	6	3	chedy qokeey qokeey	4	7	nhudcouhumu
+habent	f112v.18	3	3	aiin chey qokeedy	40	1	anufcorr
+habent	f112v.18	3	4	aiin chey qokeedy qokeeey	27	1	anufcorriumou
+habent	f112v.18	4	3	chey qokeedy qokeeey	29	30	nriumcumfou
+habent	f112v.22	2	4	ol cheol chedy qokeey	3	16	ernernhudcou
+habent	f112v.22	3	3	cheol chedy qokeey	3	6	nerncumfu
+habent	f112v.27	2	3	aiin teeedy qoeey	4	10	adooiloou
+habent	f112v.44	3	3	qaiin otol teol	1	13	uaemrdeo
+habent	f113r.38	1	3	daiin sheor qoteey	1	16	habobndou
+habent	f113v.5	3	3	otedy otodaiin qokeey	1	23	edcuemhahumu
+habent	f113v.14	3	3	sheey qotaiin chor	1	51	beuilaib
+habent	f113v.30	1	3	ysheey qoeey or	1	45	ubeuiooueb
+habent	f113v.37	1	3	qol aiin olaiin	2	13	usraera
+habent	f113v.37	1	4	qol aiin olaiin oteeey	2	13	usraeraedoou
+habent	f113v.42	3	3	dy qoeees aiin	7	6	ilooota
+habent	f113v.49	2	3	teeo oteedy qokeey	3	10	doeedoamumu
+habent	f114r.40	6	3	qoteeedy qotar otees	1	36	tedooamlhedot
+habent	f114r.40	6	4	qoteeedy qotar otees chos	1	36	tedooamlhedotit
+habent	f114r.40	7	3	qotar otees chos	31	27	nlhedotit
+habent	f114v.16	2	3	qool chey ol	17	10	nsrnuer
+habent	f114v.18	3	3	aiin qotaiin otody	15	1	ahlaemcu
+habent	f114v.33	3	3	oaiin sheol qoteey	1	21	eaborrloou
+habent	f115r.2	3	3	qokeeo qoky qokeeor	51	1	ocoerghumeb
+habent	f115r.2	6	3	cheody qokeeo qokeo	1	60	necumfeaue
+habent	f115r.9	2	3	qoteeedy qokeedy qoteo	18	1	odoohudcorriloe
+habent	f115r.9	2	4	qoteeedy qokeedy qoteo lor	17	1	odoohudcorriloereb
+habent	f115r.9	3	3	qokeedy qoteo lor	33	1	ocorriloereb
+habent	f115r.20	9	3	alor cheey qol	1	44	nebnoucr
+habent	f115r.24	1	3	dcheol qokeol or	1	45	rnerecereb
+habent	f115r.24	1	4	dcheol qokeol or ar	1	45	rnerecerebh
+habent	f115r.24	1	5	dcheol qokeol or ar aiin	1	45	rnerecerebha
+habent	f115r.24	1	6	dcheol qokeol or ar aiin cheey	1	45	rnerecerebhanou
+habent	f115r.24	2	3	qokeol or ar	33	1	ocerebh
+habent	f115r.24	2	4	qokeol or ar aiin	33	1	ocerebha
+habent	f115r.24	2	5	qokeol or ar aiin cheey	17	1	ocerebhanou
+habent	f115r.27	1	5	ysheeo los ar chey qoky	1	45	ubeerethnufg
+habent	f115r.27	2	4	los ar chey qoky	52	1	rethnulg
+habent	f115r.27	3	3	ar chey qoky	55	1	hnuog
+habent	f115r.32	4	3	qokeey qokeedy qoaiin	50	1	ocouhumcuma
+habent	f115r.32	7	3	chedy qotaiin chety	3	21	namlanl
+habent	f115r.32	7	4	chedy qotaiin chety laiin	3	21	namlanlra
+habent	f115r.32	8	3	qotaiin chety laiin	31	27	nlanlra
+habent	f115v.22	6	3	qokeedy qokeedy qotedy	16	45	cumcumfilloa
+habent	f115v.22	6	4	qokeedy qokeedy qotedy rosy	16	45	cumcumfilloabetu
+habent	f115v.22	7	3	qokeedy qotedy rosy	16	10	nfilloabetu
+habent	f116r.8	2	3	yteedy chedy qokeey	1	48	udohunhudcou
+habent	f116r.9	1	3	qokeey lchey qokeedy	34	10	nfurnugcorr
+habent	f116r.19	5	3	qotar ar arody	16	45	clhhhecu
+habent	f116r.26	4	3	shechol qotey ol	1	51	birnduer
+habent	f116r.27	1	3	daiin chey qokey	4	16	hanufcu
+habent	f116r.38	8	3	chedy qokeedy raiin	4	7	nhudcorrba
+habent	f116r.49	5	3	chey qol or	59	1	nuireb
+habent	f116r.49	5	4	chey qol or cheey	44	1	nuirebnou
+habent	f116r.49	5	5	chey qol or cheey qor	44	1	nuirebnoueb
+habent	f116r.49	6	3	qol or cheey	50	1	orebnou
+habent	f116r.49	6	4	qol or cheey qor	50	1	orebnoueb
+habent	f116r.49	7	3	or cheey qor	44	1	ebnounb

@@ -1,0 +1,10 @@
+mode	book	size	x	y	min_span	start	end	distance	ordered	top	bottom	first	second
+source	italian_boccaccio_comento_inferno	1249606	er	an	706418	2508	708925	70252	111569	214469	144217	an OC an T an	er SEU er AM an TOU an IF er
+source	italian_boccaccio_comento_inferno	1249606	re	er	211733	641084	852816	4	30279	819731	819727	er EEF er GOU er	re GGE re EF er GOU er NA re
+source	italian_boccaccio_comento_inferno	1249606	in	en	337625	818509	1156133	371	371	896895	897266	en SAS en SOS en	in AED in T en DIM en TI in
+source	italian_boccaccio_comento_inferno	1249606	to	er	772553	297575	1070127	1295	1295	1068827	1070122	er EF er LOU er	to LAU to REF er AU er FAT to
+source	italian_boccaccio_comento_inferno	1249606	at	es	407134	454942	862075	7587	7587	488704	496291	es TO es SER es	at ON at ALE es SER es T at
+source	italian_caterina_da_siena_dialogo	634411	on	fe	160847	138470	299316	25304	25304	228048	253352	fe RLA fe R fe	on TIS on NOA fe R fe CSI on
+shuffled	italian_caterina_da_siena_dialogo	634411	ae	ea	504313	105697	610009	5	12410	118109	118104	ea L ea RG ea	ae OO ae AL ea RG ea CIN ae
+shuffled	italian_caterina_da_siena_dialogo	634411	ei	eo	455411	12200	467610	1798	1798	136050	137848	eo A eo A eo	ei FF ei ASA eo IEA eo RF ei
+source	italian_sacchetti_trecentonovelle	807807	an	er	406803	136394	543196	5319	5319	432140	437459	er EF er C er	an D an DOC er TAM er C an

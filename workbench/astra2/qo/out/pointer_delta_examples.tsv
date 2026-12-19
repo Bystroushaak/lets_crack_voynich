@@ -1,0 +1,5 @@
+sample	book	at	lag	word	state	labels	contacts
+shuffled	latin_bacon_secretum_secretorum	36719	4	maiitcisdeilncieueihesif	16 5 5 2 1 2 14 3 0	{10: 0, 0: 16, 8: 5, 15: 2, 2: 13, 14: 7, 3: 4, 4: 10, 9: 9, 11: 6, 16: 8, 7: 11, 5: 12}	{(1, 8): 2, (1, 15): 1, (2, 1): 2, (3, 4): 14, (3, 15): 3, (4, 1): 0}
+shuffled	latin_kalila_et_dimna	37048	4	ucarouiusstntnsliloeaeum	4 7 3 14 13 15 13 1 2	{16: 0, 2: 4, 0: 7, 13: 3, 12: 15, 8: 9, 14: 13, 15: 11, 11: 14, 9: 10, 4: 6, 10: 2}	{(1, 8): 14, (1, 15): 13, (2, 1): 15, (3, 4): 13, (3, 15): 1, (4, 1): 2}
+ordered	latin_michael_scot_liber_introductorius	242857	4	umfonatursubascellareddi	13 15 6 11 15 12 6 0 1	{16: 0, 10: 13, 5: 15, 12: 6, 11: 12, 0: 2, 15: 16, 13: 7, 14: 8, 1: 11, 2: 1, 4: 9, 9: 14, 3: 3, 8: 5}	{(1, 8): 11, (1, 15): 15, (2, 1): 12, (3, 4): 6, (3, 15): 0, (4, 1): 1}
+ordered	latin_michael_scot_liber_introductorius	312349	4	etclauditnonualentemsugg	4 13 16 13 9 2 2 11 1	{4: 0, 15: 4, 2: 13, 9: 16, 0: 2, 16: 6, 3: 14, 8: 12, 11: 8, 12: 15, 10: 9, 14: 10, 6: 1}	{(1, 8): 13, (1, 15): 9, (2, 1): 2, (3, 4): 2, (3, 15): 11, (4, 1): 1}

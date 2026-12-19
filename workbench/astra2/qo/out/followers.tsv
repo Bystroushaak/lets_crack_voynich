@@ -1,0 +1,14 @@
+name	width	sites	value	attempts	passing	first_fail	id	phase	index	at	last	trace	prefix	prefix_id	prefix_phase	prefix_index
+zl_exact	119	28	5	159724800	0	f108v.42.6	294	10	12078	205095	207453	tietiiiiiiuteeimimeetiueuute	19	105	15	11150
+zl_wide	122	75	9	159688080	0	f108v.16.3	4	4	2737	47258	49414	iturrdasenrdeeetauuestitaasiasneeatsranareisesraeestrteennturernannasisauau	19	214	4	2791
+zl_plus_exact	120	28	5	159712560	0	f108v.40.4	442	2	9202	157911	159641	tisiiesuuiiiiieiueisuitustst	17	10	3	3412
+zl_plus_wide	123	75	9	159675840	0	f108v.16.3	29	7	1370	23334	25732	fiitsisetrtuutsoeitreeinseniesoinftisoroenieeiiuirroeneuuroettsuoisnnrsnris	19	214	4	2791
+it_exact	119	28	5	159724800	0	f108v.42.6	294	10	12078	205095	207453	tietiiiiiiuteeimimeetiueuute	19	105	15	11150
+it_wide	122	76	9	159688080	0	f108v.16.3	4	4	2737	47258	49414	iturrdasenrdeeetauuestitaasiasneeatsranareisesraeestrterennturernannasisauau	19	214	4	2791
+common_exact	119	28	5	159724800	0	f108v.42.6	294	10	12078	205095	207453	tietiiiiiiuteeimimeetiueuute	19	105	15	11150
+common_wide	122	74	9	159688080	0	f108v.19.1	4	4	2737	47258	49414	iturrdasenrdeeetauustitaasiasneeatsranareisesraeestrteennturernannasisauau	21	214	4	2791
+common_plus_exact	120	28	5	159712560	0	f108v.40.4	442	2	9202	157911	159641	tisiiesuuiiiiieiueisuitustst	17	10	3	3412
+common_plus_wide	123	74	9	159675840	0	f108v.19.1	15	10	4080	67435	69666	ictrcicnriiucrrecetiinetsitiaiurnenciienaistniaritcaeiirtuunaiesrruuuuasst	21	214	4	2791
+tally_122	122	122	70	159688080	0		72	8	66	1254	3102	eeeiiteemnaaassetdilirebeedseiciniustdseicgeneneafelisgasnegtaeunsuitsdieeiiiisuutsesaisfeetreitesnbifeaeenoiesieirnsniese				
+tally_123	123	123	70	159675840	0		72	2	11958	204246	206127	tttouirudfnetnttesideeicieccnstillioieielittsaiediennlietunireueemfseetidiuiletiuicttcdntrteseiteitiieauihattruteasiutigict				
+edge_77	215	215	169	158550480	0		175	7	7916	134402	137869	ntduusonausncooncanriiimrnstnsdfiuclutauuhsrnldcaiutmoufiemoiuiinassuicistnuidaaidrfiscfaolltunstritiiruiadocisuftboluunstonooiiinnfotsidslscntfnlmtflutufsidlotiscegimalesidetnuoicuobieuouimiutrodniimifuuiiueniutuss				

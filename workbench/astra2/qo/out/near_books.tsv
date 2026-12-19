@@ -1,0 +1,517 @@
+book	mode	length	distinct	once	twice	four	starts	heads	arcs	key	factor	checked
+latin_aegidius_corboliensis_medicaminum	source	7	3	0	0	1	82784 83130 83226 83428	7777	576	amargar uaform itons	2.8595041322314048	1976
+latin_aegidius_corboliensis_medicaminum	source	7	2	0	0	0					0.0	10
+latin_aegidius_corboliensis_medicaminum	source	7	1	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	source	6	3	0	1	1	22880 23024 23290 24062	4444	665	mflusu uineu sang	1.8293838862559242	6426
+latin_aegidius_corboliensis_medicaminum	source	6	2	0	0	0					0.0	31
+latin_aegidius_corboliensis_medicaminum	source	6	1	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	shuffled	7	3	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	shuffled	7	2	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	shuffled	7	1	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	shuffled	6	3	0	0	0					0.0	1
+latin_aegidius_corboliensis_medicaminum	shuffled	6	2	0	0	0					0.0	0
+latin_aegidius_corboliensis_medicaminum	shuffled	6	1	0	0	0					0.0	0
+latin_alphita	source	7	3	0	1	1	63837 63865 64348 64381	5555	667	etaturc ondiui terfr	1.48159509202454	4727
+latin_alphita	source	7	2	0	0	0					0.0	24
+latin_alphita	source	7	1	0	0	0					0.0	0
+latin_alphita	source	6	3	1	1	1	25392 25481 25521 25591	4444	556	taturi niect rfre	0.7355371900826446	1004
+latin_alphita	source	6	2	0	0	0					0.0	52
+latin_alphita	source	6	1	0	0	0					0.0	0
+latin_alphita	shuffled	7	3	0	0	0					0.0	0
+latin_alphita	shuffled	7	2	0	0	0					0.0	0
+latin_alphita	shuffled	7	1	0	0	0					0.0	0
+latin_alphita	shuffled	6	3	0	0	0					0.0	0
+latin_alphita	shuffled	6	2	0	0	0					0.0	0
+latin_alphita	shuffled	6	1	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	source	7	3	1	1	1	47058 47161 47329 47421	5555	676	otuante lumdem afitu	0.8512396694214877	180
+latin_bacon_secretum_secretorum	source	7	2	0	0	0					0.0	55
+latin_bacon_secretum_secretorum	source	7	1	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	source	6	3	1	1	1	165927 166038 166115 166178	4444	566	anciae siuit ubst	0.9173553719008265	331
+latin_bacon_secretum_secretorum	source	6	2	0	0	0					0.0	178
+latin_bacon_secretum_secretorum	source	6	1	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	7	3	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	7	2	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	7	1	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	6	3	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	6	2	0	0	0					0.0	0
+latin_bacon_secretum_secretorum	shuffled	6	1	0	0	0					0.0	0
+latin_baldo_novus_esopus	source	7	3	0	0	0					0.0	32
+latin_baldo_novus_esopus	source	7	2	0	0	0					0.0	0
+latin_baldo_novus_esopus	source	7	1	0	0	0					0.0	0
+latin_baldo_novus_esopus	source	6	3	0	0	0					0.0	238
+latin_baldo_novus_esopus	source	6	2	0	0	0					0.0	2
+latin_baldo_novus_esopus	source	6	1	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	7	3	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	7	2	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	7	1	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	6	3	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	6	2	0	0	0					0.0	0
+latin_baldo_novus_esopus	shuffled	6	1	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	source	7	3	1	1	1	104544 104638 104837 105122	5555	676	mniaist caturo gnifi	0.7768595041322314	800
+latin_bernard_gordon_de_crisi	source	7	2	0	0	0					0.0	60
+latin_bernard_gordon_de_crisi	source	7	1	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	source	6	3	1	1	1	31987 32018 32089 32364	4444	665	ueetsc temau afos	0.6516587677725119	9
+latin_bernard_gordon_de_crisi	source	6	2	0	0	0					0.0	169
+latin_bernard_gordon_de_crisi	source	6	1	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	shuffled	7	3	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	shuffled	7	2	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	shuffled	7	1	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	shuffled	6	3	0	0	0					0.0	0
+latin_bernard_gordon_de_crisi	shuffled	6	2	0	0	0					0.0	2
+latin_bernard_gordon_de_crisi	shuffled	6	1	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	source	7	3	0	0	0					0.0	2238
+latin_carpini_historia_mongalorum	source	7	2	0	0	0					0.0	10
+latin_carpini_historia_mongalorum	source	7	1	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	source	6	3	0	0	1	33181 33481 33960 34003	4444	556	ratori sestm imfe	2.479338842975207	5517
+latin_carpini_historia_mongalorum	source	6	2	0	0	0					0.0	44
+latin_carpini_historia_mongalorum	source	6	1	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	shuffled	7	3	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	shuffled	7	2	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	shuffled	7	1	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	shuffled	6	3	0	0	0					0.0	0
+latin_carpini_historia_mongalorum	shuffled	6	2	0	0	0					0.0	1
+latin_carpini_historia_mongalorum	shuffled	6	1	0	0	0					0.0	0
+latin_de_bury_philobiblon	source	7	3	0	0	0					0.0	725
+latin_de_bury_philobiblon	source	7	2	0	0	0					0.0	8
+latin_de_bury_philobiblon	source	7	1	0	0	0					0.0	0
+latin_de_bury_philobiblon	source	6	3	0	0	1	10476 10728 10908 10973	4644	455	emiums ntiae afie	2.0826446280991737	2762
+latin_de_bury_philobiblon	source	6	2	0	0	0					0.0	37
+latin_de_bury_philobiblon	source	6	1	0	0	0					0.0	0
+latin_de_bury_philobiblon	shuffled	7	3	0	0	0					0.0	0
+latin_de_bury_philobiblon	shuffled	7	2	0	0	0					0.0	0
+latin_de_bury_philobiblon	shuffled	7	1	0	0	0					0.0	0
+latin_de_bury_philobiblon	shuffled	6	3	0	0	0					0.0	0
+latin_de_bury_philobiblon	shuffled	6	2	0	0	0					0.0	1
+latin_de_bury_philobiblon	shuffled	6	1	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	source	7	3	0	0	0					0.0	2742
+latin_de_mirabilibus_mundi	source	7	2	0	0	0					0.0	6
+latin_de_mirabilibus_mundi	source	7	1	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	source	6	3	1	1	1	38684 38706 39001 39113	5555	465	edinem fingu dein	0.9049079754601227	3014
+latin_de_mirabilibus_mundi	source	6	2	0	0	0					0.0	35
+latin_de_mirabilibus_mundi	source	6	1	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	7	3	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	7	2	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	7	1	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	6	3	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	6	2	0	0	0					0.0	0
+latin_de_mirabilibus_mundi	shuffled	6	1	0	0	0					0.0	0
+latin_gesta_romanorum	source	7	3	0	0	1	22472 22806 23521 24652	5555	676	lleimfe stueti alise	2.760330578512397	3160
+latin_gesta_romanorum	source	7	2	0	0	0					0.0	5
+latin_gesta_romanorum	source	7	1	0	0	0					0.0	0
+latin_gesta_romanorum	source	6	3	0	1	1	31654 31782 31901 32228	4664	455	afulch dinef ritu	1.0578512396694215	7819
+latin_gesta_romanorum	source	6	2	0	0	0					0.0	31
+latin_gesta_romanorum	source	6	1	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	7	3	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	7	2	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	7	1	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	6	3	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	6	2	0	0	0					0.0	0
+latin_gesta_romanorum	shuffled	6	1	0	0	0					0.0	0
+latin_herbarium_egerton747	source	7	3	1	1	1	36573 36692 36802 37064	5556	676	iuscumf sucuse detur	0.9834710743801653	793
+latin_herbarium_egerton747	source	7	2	0	0	0					0.0	120
+latin_herbarium_egerton747	source	7	1	0	0	0					0.0	0
+latin_herbarium_egerton747	source	6	3	1	1	1	405386 405460 405568 405661	4444	566	arbaru mcumc reub	0.6115702479338843	589
+latin_herbarium_egerton747	source	6	2	0	0	0					0.0	441
+latin_herbarium_egerton747	source	6	1	0	0	0					0.0	0
+latin_herbarium_egerton747	shuffled	7	3	0	0	0					0.0	0
+latin_herbarium_egerton747	shuffled	7	2	0	0	0					0.0	0
+latin_herbarium_egerton747	shuffled	7	1	0	0	0					0.0	0
+latin_herbarium_egerton747	shuffled	6	3	0	0	0					0.0	0
+latin_herbarium_egerton747	shuffled	6	2	0	0	0					0.0	3
+latin_herbarium_egerton747	shuffled	6	1	0	0	0					0.0	0
+latin_kalila_et_dimna	source	7	3	0	0	0					0.0	4191
+latin_kalila_et_dimna	source	7	2	0	0	0					0.0	2
+latin_kalila_et_dimna	source	7	1	0	0	0					0.0	0
+latin_kalila_et_dimna	source	6	3	1	1	1	118592 118685 118926 119313	5555	546	gofote esfon dite	0.9170616113744076	3882
+latin_kalila_et_dimna	source	6	2	0	0	0					0.0	63
+latin_kalila_et_dimna	source	6	1	0	0	0					0.0	4674
+latin_kalila_et_dimna	shuffled	7	3	0	0	0					0.0	0
+latin_kalila_et_dimna	shuffled	7	2	0	0	0					0.0	0
+latin_kalila_et_dimna	shuffled	7	1	0	0	0					0.0	0
+latin_kalila_et_dimna	shuffled	6	3	0	0	0					0.0	0
+latin_kalila_et_dimna	shuffled	6	2	0	0	0					0.0	1
+latin_kalila_et_dimna	shuffled	6	1	0	0	0					0.0	0
+latin_kempis_imitatio_christi	source	7	3	1	1	1	160601 160661 160805 160962	5555	667	ationet uaneca onsol	0.49586776859504134	530
+latin_kempis_imitatio_christi	source	7	2	0	0	0					0.0	29
+latin_kempis_imitatio_christi	source	7	1	0	0	0					0.0	0
+latin_kempis_imitatio_christi	source	6	3	1	1	1	160604 160664 160808 160965	4444	565	uaneca ionet olat	0.49586776859504134	672
+latin_kempis_imitatio_christi	source	6	2	0	0	0					0.0	131
+latin_kempis_imitatio_christi	source	6	1	0	0	0					0.0	0
+latin_kempis_imitatio_christi	shuffled	7	3	0	0	0					0.0	0
+latin_kempis_imitatio_christi	shuffled	7	2	0	0	0					0.0	0
+latin_kempis_imitatio_christi	shuffled	7	1	0	0	0					0.0	0
+latin_kempis_imitatio_christi	shuffled	6	3	0	0	0					0.0	1
+latin_kempis_imitatio_christi	shuffled	6	2	0	0	0					0.0	2
+latin_kempis_imitatio_christi	shuffled	6	1	0	0	0					0.0	0
+latin_legenda_aurea	source	7	3	0	1	1	31715 31936 32074 32593	5555	667	tofhoru snesci chris	1.8264462809917354	3322
+latin_legenda_aurea	source	7	2	0	0	0					0.0	5
+latin_legenda_aurea	source	7	1	0	0	0					0.0	0
+latin_legenda_aurea	source	6	3	1	1	1	32595 32641 32900 33132	4444	556	ofhoru sessi rist	0.7944785276073619	1131
+latin_legenda_aurea	source	6	2	0	0	0					0.0	43
+latin_legenda_aurea	source	6	1	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	7	3	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	7	2	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	7	1	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	6	3	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	6	2	0	0	0					0.0	0
+latin_legenda_aurea	shuffled	6	1	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	source	7	3	1	1	1	41998 42071 42252 42376	6666	577	cionisi genera nuiro	0.6033057851239669	2748
+latin_libellus_de_ingenio_bonae_nativitatis	source	7	2	0	0	0					0.0	13
+latin_libellus_de_ingenio_bonae_nativitatis	source	7	1	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	source	6	3	1	1	1	56368 56415 56496 56590	4444	665	uorumc ciumc erci	0.3884297520661157	13
+latin_libellus_de_ingenio_bonae_nativitatis	source	6	2	0	0	0					0.0	47
+latin_libellus_de_ingenio_bonae_nativitatis	source	6	1	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	7	3	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	7	2	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	7	1	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	6	3	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	6	2	0	0	0					0.0	0
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	6	1	0	0	0					0.0	0
+latin_macer_floridus	source	7	3	0	0	0					0.0	747
+latin_macer_floridus	source	7	2	0	0	0					0.0	2
+latin_macer_floridus	source	7	1	0	0	0					0.0	0
+latin_macer_floridus	source	6	3	1	1	1	23808 23894 24193 24407	4444	565	tacums raddi sufe	0.9171779141104295	282
+latin_macer_floridus	source	6	2	0	0	0					0.0	23
+latin_macer_floridus	source	6	1	0	0	0					0.0	0
+latin_macer_floridus	shuffled	7	3	0	0	0					0.0	0
+latin_macer_floridus	shuffled	7	2	0	0	0					0.0	0
+latin_macer_floridus	shuffled	7	1	0	0	0					0.0	0
+latin_macer_floridus	shuffled	6	3	0	0	0					0.0	0
+latin_macer_floridus	shuffled	6	2	0	0	0					0.0	0
+latin_macer_floridus	shuffled	6	1	0	0	0					0.0	0
+latin_michael_scot_liber_introductorius	source	7	3	1	1	1	397733 397849 398113 398294	5555	676	itocufi minemc catho	0.9586776859504132	553
+latin_michael_scot_liber_introductorius	source	7	2	0	0	0					0.0	112
+latin_michael_scot_liber_introductorius	source	7	1	0	0	0					0.0	2241
+latin_michael_scot_liber_introductorius	source	6	3	1	1	1	424830 424908 425151 425398	4444	665	taofor nomis hiso	0.745398773006135	77
+latin_michael_scot_liber_introductorius	source	6	2	0	0	1	185142 185545 186361 187550	5465	545	luctus maris estu	3.330578512396694	301
+latin_michael_scot_liber_introductorius	source	6	1	0	0	0					0.0	0
+latin_michael_scot_liber_introductorius	shuffled	7	3	0	0	0					0.0	0
+latin_michael_scot_liber_introductorius	shuffled	7	2	0	0	0					0.0	0
+latin_michael_scot_liber_introductorius	shuffled	7	1	0	0	0					0.0	0
+latin_michael_scot_liber_introductorius	shuffled	6	3	0	0	0					0.0	11
+latin_michael_scot_liber_introductorius	shuffled	6	2	0	0	0					0.0	4
+latin_michael_scot_liber_introductorius	shuffled	6	1	0	0	0					0.0	0
+latin_oresme_de_monetis	source	7	3	0	0	0					0.0	1626
+latin_oresme_de_monetis	source	7	2	0	0	0					0.0	3
+latin_oresme_de_monetis	source	7	1	0	0	0					0.0	0
+latin_oresme_de_monetis	source	6	3	0	1	1	21901 21931 22348 22566	4544	546	ortion icuam frof	1.2791411042944785	4429
+latin_oresme_de_monetis	source	6	2	0	0	0					0.0	31
+latin_oresme_de_monetis	source	6	1	0	0	0					0.0	0
+latin_oresme_de_monetis	shuffled	7	3	0	0	0					0.0	0
+latin_oresme_de_monetis	shuffled	7	2	0	0	0					0.0	0
+latin_oresme_de_monetis	shuffled	7	1	0	0	0					0.0	0
+latin_oresme_de_monetis	shuffled	6	3	0	0	0					0.0	0
+latin_oresme_de_monetis	shuffled	6	2	0	0	0					0.0	1
+latin_oresme_de_monetis	shuffled	6	1	0	0	0					0.0	0
+latin_petrarch_contra_medicum	source	7	3	1	1	1	51667 51721 51826 52210	5555	676	umfrinc sofhor fhilo	0.909952606635071	73
+latin_petrarch_contra_medicum	source	7	2	0	0	0					0.0	4
+latin_petrarch_contra_medicum	source	7	1	0	0	0					0.0	0
+latin_petrarch_contra_medicum	source	6	3	1	1	1	66601 66689 66954 66967	4444	665	amlaud sofhi hilo	0.8128834355828221	12
+latin_petrarch_contra_medicum	source	6	2	0	0	0					0.0	28
+latin_petrarch_contra_medicum	source	6	1	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	7	3	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	7	2	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	7	1	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	6	3	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	6	2	0	0	0					0.0	0
+latin_petrarch_contra_medicum	shuffled	6	1	0	0	0					0.0	0
+latin_platearius_practica	source	7	3	1	1	1	182328 182377 182526 182786	7555	667	miditat isuelc sethu	0.6161137440758294	8976
+latin_platearius_practica	source	7	2	0	0	0					0.0	81
+latin_platearius_practica	source	7	1	0	0	0					0.0	0
+latin_platearius_practica	source	6	3	1	1	1	76851 76869 77021 77136	4444	665	sfarte ocuee uand	0.4662576687116564	186
+latin_platearius_practica	source	6	2	1	1	1	29444 29504 29793 30086	4444	645	? esisa fren	0.8865030674846626	3
+latin_platearius_practica	source	6	1	0	0	0					0.0	0
+latin_platearius_practica	shuffled	7	3	0	0	0					0.0	0
+latin_platearius_practica	shuffled	7	2	0	0	0					0.0	0
+latin_platearius_practica	shuffled	7	1	0	0	0					0.0	0
+latin_platearius_practica	shuffled	6	3	0	0	0					0.0	2
+latin_platearius_practica	shuffled	6	2	0	0	0					0.0	0
+latin_platearius_practica	shuffled	6	1	0	0	0					0.0	0
+latin_poggio_facetiae	source	7	3	0	0	0					0.0	1275
+latin_poggio_facetiae	source	7	2	0	0	0					0.0	4
+latin_poggio_facetiae	source	7	1	0	0	0					0.0	0
+latin_poggio_facetiae	source	6	3	0	1	1	22415 22495 22919 23759	4444	556	tantia eciue cons	1.990521327014218	3904
+latin_poggio_facetiae	source	6	2	0	0	0					0.0	21
+latin_poggio_facetiae	source	6	1	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	7	3	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	7	2	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	7	1	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	6	3	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	6	2	0	0	0					0.0	0
+latin_poggio_facetiae	shuffled	6	1	0	0	0					0.0	0
+latin_septem_sapientum	source	7	3	0	0	0					0.0	1055
+latin_septem_sapientum	source	7	2	0	0	0					0.0	8
+latin_septem_sapientum	source	7	1	0	0	0					0.0	0
+latin_septem_sapientum	source	6	3	1	1	1	14594 14649 14722 14780	4444	556	liario esitu onsi	0.45454545454545453	298
+latin_septem_sapientum	source	6	2	0	0	0					0.0	9
+latin_septem_sapientum	source	6	1	0	0	0					0.0	0
+latin_septem_sapientum	shuffled	7	3	0	0	0					0.0	0
+latin_septem_sapientum	shuffled	7	2	0	0	0					0.0	0
+latin_septem_sapientum	shuffled	7	1	0	0	0					0.0	0
+latin_septem_sapientum	shuffled	6	3	0	0	0					0.0	0
+latin_septem_sapientum	shuffled	6	2	0	0	0					0.0	2
+latin_septem_sapientum	shuffled	6	1	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	source	7	3	1	1	1	136516 136542 136679 136706	7777	656	bordina turalt amase	0.42024539877300615	8719
+latin_torrella_imaginibus_astrologicis	source	7	2	0	0	0					0.0	48
+latin_torrella_imaginibus_astrologicis	source	7	1	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	source	6	3	1	1	1	136519 136545 136682 136709	4444	556	turalt amase dina	0.42024539877300615	3264
+latin_torrella_imaginibus_astrologicis	source	6	2	0	0	0					0.0	172
+latin_torrella_imaginibus_astrologicis	source	6	1	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	shuffled	7	3	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	shuffled	7	2	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	shuffled	7	1	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	shuffled	6	3	0	0	0					0.0	0
+latin_torrella_imaginibus_astrologicis	shuffled	6	2	0	0	0					0.0	5
+latin_torrella_imaginibus_astrologicis	shuffled	6	1	0	0	0					0.0	0
+latin_trotula	source	7	3	0	0	0					0.0	2703
+latin_trotula	source	7	2	0	0	0					0.0	13
+latin_trotula	source	7	1	0	0	0					0.0	0
+latin_trotula	source	6	3	0	1	1	7955 8031 8642 8893	4644	455	lcuiac ocuec uand	1.8742331288343559	6550
+latin_trotula	source	6	2	0	0	0					0.0	35
+latin_trotula	source	6	1	0	0	0					0.0	0
+latin_trotula	shuffled	7	3	0	0	0					0.0	0
+latin_trotula	shuffled	7	2	0	0	0					0.0	0
+latin_trotula	shuffled	7	1	0	0	0					0.0	0
+latin_trotula	shuffled	6	3	0	0	0					0.0	1
+latin_trotula	shuffled	6	2	0	0	0					0.0	0
+latin_trotula	shuffled	6	1	0	0	0					0.0	0
+latin_vita_caroli_iv	source	7	3	0	0	1	58756 58876 59883 60728	5555	676	ucedici geliol neuan	3.088957055214724	2633
+latin_vita_caroli_iv	source	7	2	0	0	0					0.0	8
+latin_vita_caroli_iv	source	7	1	0	0	0					0.0	0
+latin_vita_caroli_iv	source	6	3	1	1	1	27453 27466 27493 27700	4644	455	sregiu isdef mill	0.490521327014218	1852
+latin_vita_caroli_iv	source	6	2	0	0	0					0.0	35
+latin_vita_caroli_iv	source	6	1	0	0	0					0.0	0
+latin_vita_caroli_iv	shuffled	7	3	0	0	0					0.0	0
+latin_vita_caroli_iv	shuffled	7	2	0	0	0					0.0	0
+latin_vita_caroli_iv	shuffled	7	1	0	0	0					0.0	0
+latin_vita_caroli_iv	shuffled	6	3	0	0	0					0.0	0
+latin_vita_caroli_iv	shuffled	6	2	0	0	0					0.0	1
+latin_vita_caroli_iv	shuffled	6	1	0	0	0					0.0	0
+latin_viterbo_de_balneis	source	7	3	0	0	1	27166 27604 27925 28599	5775	566	tuirtut maestu esfri	3.6198347107438016	1157
+latin_viterbo_de_balneis	source	7	2	0	0	0					0.0	10
+latin_viterbo_de_balneis	source	7	1	0	0	0					0.0	0
+latin_viterbo_de_balneis	source	6	3	0	1	1	9558 9598 10006 10331	5555	465	biense uiter mbut	1.2515337423312884	2462
+latin_viterbo_de_balneis	source	6	2	0	0	0					0.0	30
+latin_viterbo_de_balneis	source	6	1	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	7	3	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	7	2	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	7	1	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	6	3	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	6	2	0	0	0					0.0	0
+latin_viterbo_de_balneis	shuffled	6	1	0	0	0					0.0	0
+italian_anonimo_romano_cronica	source	7	3	1	1	1	19069 19131 19379 19448	5555	667	uanouno tabarr forta	0.7607361963190185	1463
+italian_anonimo_romano_cronica	source	7	2	0	0	0					0.0	48
+italian_anonimo_romano_cronica	source	7	1	0	0	0					0.0	0
+italian_anonimo_romano_cronica	source	6	3	1	1	1	19226 19270 19449 19535	4444	565	nacafe uanou orta	0.549079754601227	1965
+italian_anonimo_romano_cronica	source	6	2	0	0	1	104667 104769 105110 106088	5446	446	fontad leuad ella	2.3175355450236967	211
+italian_anonimo_romano_cronica	source	6	1	0	0	0					0.0	0
+italian_anonimo_romano_cronica	shuffled	7	3	0	0	0					0.0	0
+italian_anonimo_romano_cronica	shuffled	7	2	0	0	0					0.0	0
+italian_anonimo_romano_cronica	shuffled	7	1	0	0	0					0.0	0
+italian_anonimo_romano_cronica	shuffled	6	3	0	0	0					0.0	2
+italian_anonimo_romano_cronica	shuffled	6	2	0	0	0					0.0	2
+italian_anonimo_romano_cronica	shuffled	6	1	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	source	7	3	1	1	1	512286 512323 512480 512629	5555	676	onsonod ssatin batte	0.4815950920245399	931
+italian_boccaccio_comento_inferno	source	7	2	0	0	0					0.0	112
+italian_boccaccio_comento_inferno	source	7	1	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	source	6	3	1	1	1	511675 511726 511947 512268	4444	665	ellafr simod atte	0.7606635071090048	45
+italian_boccaccio_comento_inferno	source	6	2	0	0	0					0.0	590
+italian_boccaccio_comento_inferno	source	6	1	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	shuffled	7	3	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	shuffled	7	2	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	shuffled	7	1	0	0	0					0.0	0
+italian_boccaccio_comento_inferno	shuffled	6	3	0	0	0					0.0	1
+italian_boccaccio_comento_inferno	shuffled	6	2	0	0	0					0.0	13
+italian_boccaccio_comento_inferno	shuffled	6	1	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	source	7	3	1	1	1	84049 84150 84262 84534	5555	676	uafummo ordiat seric	0.8347107438016529	3161
+italian_caterina_da_siena_dialogo	source	7	2	1	1	1	615251 615351 615599 615780	5575	556	chehalo ensiao bbedi	0.8264462809917356	126
+italian_caterina_da_siena_dialogo	source	7	1	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	source	6	3	1	1	1	622255 622323 622622 622813	4444	566	ensiac ollum bedi	0.9171779141104295	752
+italian_caterina_da_siena_dialogo	source	6	2	0	0	1	348870 349011 349055 350010	4464	545	ntodel anima edel	2.2630331753554502	490
+italian_caterina_da_siena_dialogo	source	6	1	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	shuffled	7	3	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	shuffled	7	2	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	shuffled	7	1	0	0	0					0.0	0
+italian_caterina_da_siena_dialogo	shuffled	6	3	0	0	0					0.0	2
+italian_caterina_da_siena_dialogo	shuffled	6	2	0	0	0					0.0	5
+italian_caterina_da_siena_dialogo	shuffled	6	1	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	source	7	3	0	0	0					0.0	1318
+italian_cecco_dascoli_acerba	source	7	2	0	0	0					0.0	6
+italian_cecco_dascoli_acerba	source	7	1	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	source	6	3	1	1	1	2738 2761 2823 2854	5655	545	nuerti altri ched	0.1901840490797546	2149
+italian_cecco_dascoli_acerba	source	6	2	0	0	0					0.0	45
+italian_cecco_dascoli_acerba	source	6	1	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	shuffled	7	3	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	shuffled	7	2	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	shuffled	7	1	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	shuffled	6	3	0	0	0					0.0	0
+italian_cecco_dascoli_acerba	shuffled	6	2	0	0	0					0.0	2
+italian_cecco_dascoli_acerba	shuffled	6	1	0	0	0					0.0	0
+italian_cennini_libro_dellarte	source	7	3	0	1	1	30359 30488 30916 31287	5555	667	colores iadofe uesto	1.312883435582822	7469
+italian_cennini_libro_dellarte	source	7	2	0	0	0					0.0	35
+italian_cennini_libro_dellarte	source	7	1	0	0	0					0.0	0
+italian_cennini_libro_dellarte	source	6	3	1	1	1	22972 23054 23165 23329	4644	455	sicome erito frof	0.6776859504132231	3827
+italian_cennini_libro_dellarte	source	6	2	0	1	1	4038 4214 4438 4473	6456	445	easciu auole ttat	1.4545454545454546	130
+italian_cennini_libro_dellarte	source	6	1	0	0	0					0.0	0
+italian_cennini_libro_dellarte	shuffled	7	3	0	0	0					0.0	0
+italian_cennini_libro_dellarte	shuffled	7	2	0	0	0					0.0	0
+italian_cennini_libro_dellarte	shuffled	7	1	0	0	0					0.0	0
+italian_cennini_libro_dellarte	shuffled	6	3	0	0	0					0.0	0
+italian_cennini_libro_dellarte	shuffled	6	2	0	0	0					0.0	1
+italian_cennini_libro_dellarte	shuffled	6	1	0	0	0					0.0	0
+italian_frezzi_quadriregio	source	7	3	0	0	0					0.0	2149
+italian_frezzi_quadriregio	source	7	2	0	0	0					0.0	24
+italian_frezzi_quadriregio	source	7	1	0	0	0					0.0	0
+italian_frezzi_quadriregio	source	6	3	0	0	0					0.0	7809
+italian_frezzi_quadriregio	source	6	2	0	0	0					0.0	99
+italian_frezzi_quadriregio	source	6	1	0	0	0					0.0	2085
+italian_frezzi_quadriregio	shuffled	7	3	0	0	0					0.0	0
+italian_frezzi_quadriregio	shuffled	7	2	0	0	0					0.0	0
+italian_frezzi_quadriregio	shuffled	7	1	0	0	0					0.0	0
+italian_frezzi_quadriregio	shuffled	6	3	0	0	0					0.0	0
+italian_frezzi_quadriregio	shuffled	6	2	0	0	0					0.0	6
+italian_frezzi_quadriregio	shuffled	6	1	0	0	0					0.0	0
+italian_jacopone_da_todi_laude_1490	source	7	3	0	0	1	156095 156419 157034 157421	5555	676	icetace lettod ontel	2.677685950413223	4807
+italian_jacopone_da_todi_laude_1490	source	7	2	0	0	0					0.0	64
+italian_jacopone_da_todi_laude_1490	source	7	1	0	0	0					0.0	4254
+italian_jacopone_da_todi_laude_1490	source	6	3	1	1	1	206486 206504 206726 207135	4444	565	himeth glioc tofi	0.9691943127962085	1072
+italian_jacopone_da_todi_laude_1490	source	6	2	0	1	1	139438 139571 139785 139852	5645	554	eadato amore toda	1.0991735537190082	377
+italian_jacopone_da_todi_laude_1490	source	6	1	0	1	1	192797 192969 193024 193167	4545	456	tantom amore more	1.421487603305785	10413
+italian_jacopone_da_todi_laude_1490	shuffled	7	3	0	0	0					0.0	0
+italian_jacopone_da_todi_laude_1490	shuffled	7	2	0	0	0					0.0	0
+italian_jacopone_da_todi_laude_1490	shuffled	7	1	0	0	0					0.0	0
+italian_jacopone_da_todi_laude_1490	shuffled	6	3	0	0	0					0.0	0
+italian_jacopone_da_todi_laude_1490	shuffled	6	2	0	0	0					0.0	7
+italian_jacopone_da_todi_laude_1490	shuffled	6	1	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	source	7	3	0	0	1	18182 18564 18722 18988	7777	566	edistem onouae ferac	3.15702479338843	3446
+italian_libro_della_cucina_sec14	source	7	2	0	0	0					0.0	13
+italian_libro_della_cucina_sec14	source	7	1	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	source	6	3	1	1	1	39451 39547 39813 39901	4444	556	mferac onace iste	0.8159509202453987	894
+italian_libro_della_cucina_sec14	source	6	2	0	0	0					0.0	45
+italian_libro_della_cucina_sec14	source	6	1	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	shuffled	7	3	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	shuffled	7	2	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	shuffled	7	1	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	shuffled	6	3	0	0	0					0.0	0
+italian_libro_della_cucina_sec14	shuffled	6	2	0	0	0					0.0	1
+italian_libro_della_cucina_sec14	shuffled	6	1	0	0	0					0.0	0
+italian_libro_di_sidrach	source	7	3	1	1	1	275853 275882 276186 276598	5555	776	ieassii mentos salta	0.976303317535545	155
+italian_libro_di_sidrach	source	7	2	0	0	0					0.0	109
+italian_libro_di_sidrach	source	7	1	0	0	0					0.0	0
+italian_libro_di_sidrach	source	6	3	1	1	1	317195 317249 317416 317471	4444	566	riraal lamad aafa	0.5122699386503068	670
+italian_libro_di_sidrach	source	6	2	1	1	1	273122 273175 273386 273564	6445	445	ntefer uelli chec	0.647239263803681	436
+italian_libro_di_sidrach	source	6	1	0	0	0					0.0	0
+italian_libro_di_sidrach	shuffled	7	3	0	0	0					0.0	0
+italian_libro_di_sidrach	shuffled	7	2	0	0	0					0.0	0
+italian_libro_di_sidrach	shuffled	7	1	0	0	0					0.0	0
+italian_libro_di_sidrach	shuffled	6	3	0	0	0					0.0	0
+italian_libro_di_sidrach	shuffled	6	2	0	0	0					0.0	19
+italian_libro_di_sidrach	shuffled	6	1	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	source	7	3	0	1	1	97844 98028 98408 98779	6666	576	ouannid ssergi emanf	1.5206611570247934	15963
+italian_matteo_villani_cronica_vol1	source	7	2	0	0	0					0.0	25
+italian_matteo_villani_cronica_vol1	source	7	1	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	source	6	3	1	1	1	59075 59109 59303 59535	4444	565	hesicr schic ance	0.5950920245398773	618
+italian_matteo_villani_cronica_vol1	source	6	2	0	0	1	334521 334948 335393 335843	5466	445	uenesi catal anie	3.5289256198347108	146
+italian_matteo_villani_cronica_vol1	source	6	1	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	shuffled	7	3	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	shuffled	7	2	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	shuffled	7	1	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	shuffled	6	3	0	0	0					0.0	0
+italian_matteo_villani_cronica_vol1	shuffled	6	2	0	0	0					0.0	6
+italian_matteo_villani_cronica_vol1	shuffled	6	1	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	7	3	0	1	1	34237 34278 34502 35101	6666	576	llocheh ilcaua asemf	1.419431279620853	4793
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	7	2	0	0	0					0.0	17
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	7	1	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	6	3	1	1	1	15079 15167 15431 15556	4444	565	ellogl tolad afis	0.8098159509202454	152
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	6	2	0	0	0					0.0	55
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	6	1	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	7	3	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	7	2	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	7	1	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	6	3	0	0	0					0.0	0
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	6	2	0	0	0					0.0	1
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	6	1	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	source	7	3	0	0	0					0.0	1565
+italian_northern_bonvesin_tre_scritture	source	7	2	0	0	0					0.0	4
+italian_northern_bonvesin_tre_scritture	source	7	1	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	source	6	3	0	1	1	27206 27305 27851 28415	4644	455	ecelha udhoc ferd	1.6748466257668713	3852
+italian_northern_bonvesin_tre_scritture	source	6	2	0	0	0					0.0	22
+italian_northern_bonvesin_tre_scritture	source	6	1	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	7	3	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	7	2	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	7	1	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	6	3	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	6	2	0	0	0					0.0	0
+italian_northern_bonvesin_tre_scritture	shuffled	6	1	0	0	0					0.0	0
+italian_northern_giacomino_verona	source	7	3	0	0	0					0.0	112
+italian_northern_giacomino_verona	source	7	2	0	0	0					0.0	1
+italian_northern_giacomino_verona	source	7	1	0	0	0					0.0	0
+italian_northern_giacomino_verona	source	6	3	0	0	0					0.0	376
+italian_northern_giacomino_verona	source	6	2	0	0	0					0.0	6
+italian_northern_giacomino_verona	source	6	1	0	0	0					0.0	1902
+italian_northern_giacomino_verona	shuffled	7	3	0	0	0					0.0	0
+italian_northern_giacomino_verona	shuffled	7	2	0	0	0					0.0	0
+italian_northern_giacomino_verona	shuffled	7	1	0	0	0					0.0	0
+italian_northern_giacomino_verona	shuffled	6	3	0	0	0					0.0	0
+italian_northern_giacomino_verona	shuffled	6	2	0	0	0					0.0	0
+italian_northern_giacomino_verona	shuffled	6	1	0	0	0					0.0	0
+italian_northern_uguccione_libro	source	7	3	0	0	0					0.0	178
+italian_northern_uguccione_libro	source	7	2	0	0	0					0.0	0
+italian_northern_uguccione_libro	source	7	1	0	0	0					0.0	0
+italian_northern_uguccione_libro	source	6	3	0	0	0					0.0	518
+italian_northern_uguccione_libro	source	6	2	0	0	0					0.0	0
+italian_northern_uguccione_libro	source	6	1	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	7	3	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	7	2	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	7	1	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	6	3	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	6	2	0	0	0					0.0	0
+italian_northern_uguccione_libro	shuffled	6	1	0	0	0					0.0	0
+italian_novellino	source	7	3	1	1	1	28815 28936 29017 29415	6666	576	radoref olomfe ederi	1.0	3257
+italian_novellino	source	7	2	0	0	0					0.0	8
+italian_novellino	source	7	1	0	0	0					0.0	0
+italian_novellino	source	6	3	1	1	1	28589 28669 28818 28888	4444	566	adorel iface mfer	0.6611570247933884	169
+italian_novellino	source	6	2	0	0	0					0.0	50
+italian_novellino	source	6	1	0	0	0					0.0	0
+italian_novellino	shuffled	7	3	0	0	0					0.0	0
+italian_novellino	shuffled	7	2	0	0	0					0.0	0
+italian_novellino	shuffled	7	1	0	0	0					0.0	0
+italian_novellino	shuffled	6	3	0	0	0					0.0	0
+italian_novellino	shuffled	6	2	0	0	0					0.0	0
+italian_novellino	shuffled	6	1	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	source	7	3	1	1	1	225891 225964 226128 226232	5555	677	aualluc ullacu deluc	0.6033057851239669	198
+italian_rusio_mascalcia_siciliano	source	7	2	0	0	0					0.0	37
+italian_rusio_mascalcia_siciliano	source	7	1	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	source	6	3	1	1	1	208251 208340 208427 208489	4444	565	ontinu muric lihu	0.7355371900826446	1663
+italian_rusio_mascalcia_siciliano	source	6	2	0	0	0					0.0	292
+italian_rusio_mascalcia_siciliano	source	6	1	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	shuffled	7	3	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	shuffled	7	2	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	shuffled	7	1	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	shuffled	6	3	0	0	0					0.0	0
+italian_rusio_mascalcia_siciliano	shuffled	6	2	0	0	0					0.0	5
+italian_rusio_mascalcia_siciliano	shuffled	6	1	0	0	0					0.0	0
+italian_sacchetti_trecentonovelle	source	7	3	1	1	1	101125 101236 101402 101527	5555	676	iceanon ntinod ferra	0.9173553719008265	1535
+italian_sacchetti_trecentonovelle	source	7	2	0	0	0					0.0	69
+italian_sacchetti_trecentonovelle	source	7	1	0	0	0					0.0	2004
+italian_sacchetti_trecentonovelle	source	6	3	1	1	1	738299 738385 738608 738693	4444	665	lcaual ninoi gian	0.7107438016528925	193
+italian_sacchetti_trecentonovelle	source	6	2	0	0	1	341845 342276 342666 343059	4454	466	itorea oband band	3.56198347107438	430
+italian_sacchetti_trecentonovelle	source	6	1	0	1	1	367436 367484 367740 368428	4544	456	risieg musci asse	1.6303317535545023	2523
+italian_sacchetti_trecentonovelle	shuffled	7	3	0	0	0					0.0	0
+italian_sacchetti_trecentonovelle	shuffled	7	2	0	0	0					0.0	0
+italian_sacchetti_trecentonovelle	shuffled	7	1	0	0	0					0.0	0
+italian_sacchetti_trecentonovelle	shuffled	6	3	0	0	0					0.0	4
+italian_sacchetti_trecentonovelle	shuffled	6	2	0	0	0					0.0	13
+italian_sacchetti_trecentonovelle	shuffled	6	1	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	source	7	3	0	0	1	12563 12593 13558 14607	5555	676	osebull dettec lefre	2.960122699386503	1854
+italian_zambrini_cura_degli_occhi_pietro_spano	source	7	2	0	0	0					0.0	4
+italian_zambrini_cura_degli_occhi_pietro_spano	source	7	1	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	source	6	3	1	1	1	9476 9596 9797 9814	5655	545	ficare glioc chie	0.9917355371900827	1802
+italian_zambrini_cura_degli_occhi_pietro_spano	source	6	2	0	0	0					0.0	7
+italian_zambrini_cura_degli_occhi_pietro_spano	source	6	1	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	7	3	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	7	2	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	7	1	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	6	3	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	6	2	0	0	0					0.0	0
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	6	1	0	0	0					0.0	0

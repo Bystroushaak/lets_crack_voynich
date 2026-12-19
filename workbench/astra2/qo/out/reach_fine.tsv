@@ -1,0 +1,1345 @@
+rule	schedule	offset	direction	merge	table	test	any	good	first	first_good	angle	angle_good
+pair	follow	0	1	0	unique	pair	0	0			0.0	0.0
+pair	follow	0	1	0	unique	carry	0	0			0.0	0.0
+pair	follow	0	1	0	unique	exact	0	0			0.0	0.0
+pair	follow	0	1	0	unique	left	0	0			0.0	0.0
+pair	follow	0	1	0	unique	both	0	0			0.0	0.0
+pair	follow	0	1	0	unique	shor	0	0			0.0	0.0
+pair	follow	0	1	0	unique	begin	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	pair	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	carry	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	exact	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	left	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	both	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	shor	0	0			0.0	0.0
+pair	follow	0	-1	0	unique	begin	0	0			0.0	0.0
+pair	follow	0	1	0	any	pair	0	0			0.0	0.0
+pair	follow	0	1	0	any	carry	0	0			0.0	0.0
+pair	follow	0	1	0	any	exact	0	0			0.0	0.0
+pair	follow	0	1	0	any	left	0	0			0.0	0.0
+pair	follow	0	1	0	any	both	0	0			0.0	0.0
+pair	follow	0	1	0	any	shor	0	0			0.0	0.0
+pair	follow	0	1	0	any	begin	0	0			0.0	0.0
+pair	follow	0	-1	0	any	pair	0	0			0.0	0.0
+pair	follow	0	-1	0	any	carry	0	0			0.0	0.0
+pair	follow	0	-1	0	any	exact	0	0			0.0	0.0
+pair	follow	0	-1	0	any	left	0	0			0.0	0.0
+pair	follow	0	-1	0	any	both	0	0			0.0	0.0
+pair	follow	0	-1	0	any	shor	0	0			0.0	0.0
+pair	follow	0	-1	0	any	begin	0	0			0.0	0.0
+pair	follow	0	1	1	unique	pair	340	30	200.95625	201.01875	2.125	0.1875
+pair	follow	0	1	1	unique	carry	68	0	204.58125		0.425	0.0
+pair	follow	0	1	1	unique	exact	254	30	200.95625	201.01875	1.5875	0.1875
+pair	follow	0	1	1	unique	left	278	30	200.95625	201.01875	1.7375	0.1875
+pair	follow	0	1	1	unique	both	0	0			0.0	0.0
+pair	follow	0	1	1	unique	shor	0	0			0.0	0.0
+pair	follow	0	1	1	unique	begin	0	0			0.0	0.0
+pair	follow	0	-1	1	unique	pair	300	30	200.95625	201.01875	1.875	0.1875
+pair	follow	0	-1	1	unique	carry	74	0	204.58125		0.4625	0.0
+pair	follow	0	-1	1	unique	exact	264	30	200.95625	201.01875	1.65	0.1875
+pair	follow	0	-1	1	unique	left	264	30	200.95625	201.01875	1.65	0.1875
+pair	follow	0	-1	1	unique	both	0	0			0.0	0.0
+pair	follow	0	-1	1	unique	shor	0	0			0.0	0.0
+pair	follow	0	-1	1	unique	begin	0	0			0.0	0.0
+pair	follow	0	1	1	any	pair	1724	328	200.76875	201.01875	10.775	2.05
+pair	follow	0	1	1	any	carry	1444	246	201.53125	201.53125	9.025	1.5375
+pair	follow	0	1	1	any	exact	1704	328	200.76875	201.01875	10.65	2.05
+pair	follow	0	1	1	any	left	1618	328	200.76875	201.01875	10.1125	2.05
+pair	follow	0	1	1	any	both	0	0			0.0	0.0
+pair	follow	0	1	1	any	shor	0	0			0.0	0.0
+pair	follow	0	1	1	any	begin	0	0			0.0	0.0
+pair	follow	0	-1	1	any	pair	1834	266	200.76875	201.01875	11.4625	1.6625
+pair	follow	0	-1	1	any	carry	1342	266	200.76875	201.01875	8.3875	1.6625
+pair	follow	0	-1	1	any	exact	1694	266	200.76875	201.01875	10.5875	1.6625
+pair	follow	0	-1	1	any	left	1628	266	200.76875	201.01875	10.175	1.6625
+pair	follow	0	-1	1	any	both	0	0			0.0	0.0
+pair	follow	0	-1	1	any	shor	0	0			0.0	0.0
+pair	follow	0	-1	1	any	begin	0	0			0.0	0.0
+pair	follow	1	1	0	unique	pair	0	0			0.0	0.0
+pair	follow	1	1	0	unique	carry	0	0			0.0	0.0
+pair	follow	1	1	0	unique	exact	0	0			0.0	0.0
+pair	follow	1	1	0	unique	left	0	0			0.0	0.0
+pair	follow	1	1	0	unique	both	0	0			0.0	0.0
+pair	follow	1	1	0	unique	shor	0	0			0.0	0.0
+pair	follow	1	1	0	unique	begin	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	pair	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	carry	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	exact	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	left	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	both	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	shor	0	0			0.0	0.0
+pair	follow	1	-1	0	unique	begin	0	0			0.0	0.0
+pair	follow	1	1	0	any	pair	0	0			0.0	0.0
+pair	follow	1	1	0	any	carry	0	0			0.0	0.0
+pair	follow	1	1	0	any	exact	0	0			0.0	0.0
+pair	follow	1	1	0	any	left	0	0			0.0	0.0
+pair	follow	1	1	0	any	both	0	0			0.0	0.0
+pair	follow	1	1	0	any	shor	0	0			0.0	0.0
+pair	follow	1	1	0	any	begin	0	0			0.0	0.0
+pair	follow	1	-1	0	any	pair	0	0			0.0	0.0
+pair	follow	1	-1	0	any	carry	0	0			0.0	0.0
+pair	follow	1	-1	0	any	exact	0	0			0.0	0.0
+pair	follow	1	-1	0	any	left	0	0			0.0	0.0
+pair	follow	1	-1	0	any	both	0	0			0.0	0.0
+pair	follow	1	-1	0	any	shor	0	0			0.0	0.0
+pair	follow	1	-1	0	any	begin	0	0			0.0	0.0
+pair	follow	1	1	1	unique	pair	236	0	290.44375		1.475	0.0
+pair	follow	1	1	1	unique	carry	64	0	290.44375		0.4	0.0
+pair	follow	1	1	1	unique	exact	90	0	294.60625		0.5625	0.0
+pair	follow	1	1	1	unique	left	138	0	290.79375		0.8625	0.0
+pair	follow	1	1	1	unique	both	0	0			0.0	0.0
+pair	follow	1	1	1	unique	shor	0	0			0.0	0.0
+pair	follow	1	1	1	unique	begin	0	0			0.0	0.0
+pair	follow	1	-1	1	unique	pair	476	82	290.18125	293.00625	2.975	0.5125
+pair	follow	1	-1	1	unique	carry	174	0	290.48125		1.0875	0.0
+pair	follow	1	-1	1	unique	exact	146	0	291.00625		0.9125	0.0
+pair	follow	1	-1	1	unique	left	192	0	298.73125		1.2	0.0
+pair	follow	1	-1	1	unique	both	0	0			0.0	0.0
+pair	follow	1	-1	1	unique	shor	0	0			0.0	0.0
+pair	follow	1	-1	1	unique	begin	0	0			0.0	0.0
+pair	follow	1	1	1	any	pair	1806	108	289.48125	292.84375	11.2875	0.675
+pair	follow	1	1	1	any	carry	1240	108	289.48125	292.84375	7.75	0.675
+pair	follow	1	1	1	any	exact	1396	108	289.48125	292.84375	8.725	0.675
+pair	follow	1	1	1	any	left	1348	108	289.48125	292.84375	8.425	0.675
+pair	follow	1	1	1	any	both	68	0	291.20625		0.425	0.0
+pair	follow	1	1	1	any	shor	68	0	291.20625		0.425	0.0
+pair	follow	1	1	1	any	begin	68	0	291.20625		0.425	0.0
+pair	follow	1	-1	1	any	pair	3342	370	286.94375	286.94375	20.8875	2.3125
+pair	follow	1	-1	1	any	carry	1938	192	288.93125	292.31875	12.1125	1.2
+pair	follow	1	-1	1	any	exact	2644	276	286.94375	286.94375	16.525	1.725
+pair	follow	1	-1	1	any	left	2436	276	286.94375	286.94375	15.225	1.725
+pair	follow	1	-1	1	any	both	82	70	286.94375	286.94375	0.5125	0.4375
+pair	follow	1	-1	1	any	shor	82	70	286.94375	286.94375	0.5125	0.4375
+pair	follow	1	-1	1	any	begin	82	70	286.94375	286.94375	0.5125	0.4375
+pair	follow	2	1	0	unique	pair	0	0			0.0	0.0
+pair	follow	2	1	0	unique	carry	0	0			0.0	0.0
+pair	follow	2	1	0	unique	exact	0	0			0.0	0.0
+pair	follow	2	1	0	unique	left	0	0			0.0	0.0
+pair	follow	2	1	0	unique	both	0	0			0.0	0.0
+pair	follow	2	1	0	unique	shor	0	0			0.0	0.0
+pair	follow	2	1	0	unique	begin	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	pair	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	carry	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	exact	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	left	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	both	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	shor	0	0			0.0	0.0
+pair	follow	2	-1	0	unique	begin	0	0			0.0	0.0
+pair	follow	2	1	0	any	pair	0	0			0.0	0.0
+pair	follow	2	1	0	any	carry	0	0			0.0	0.0
+pair	follow	2	1	0	any	exact	0	0			0.0	0.0
+pair	follow	2	1	0	any	left	0	0			0.0	0.0
+pair	follow	2	1	0	any	both	0	0			0.0	0.0
+pair	follow	2	1	0	any	shor	0	0			0.0	0.0
+pair	follow	2	1	0	any	begin	0	0			0.0	0.0
+pair	follow	2	-1	0	any	pair	0	0			0.0	0.0
+pair	follow	2	-1	0	any	carry	0	0			0.0	0.0
+pair	follow	2	-1	0	any	exact	0	0			0.0	0.0
+pair	follow	2	-1	0	any	left	0	0			0.0	0.0
+pair	follow	2	-1	0	any	both	0	0			0.0	0.0
+pair	follow	2	-1	0	any	shor	0	0			0.0	0.0
+pair	follow	2	-1	0	any	begin	0	0			0.0	0.0
+pair	follow	2	1	1	unique	pair	542	70	15.51875	16.79375	3.3875	0.4375
+pair	follow	2	1	1	unique	carry	138	0	20.68125		0.8625	0.0
+pair	follow	2	1	1	unique	exact	368	70	15.51875	16.79375	2.3	0.4375
+pair	follow	2	1	1	unique	left	434	38	15.51875	16.79375	2.7125	0.2375
+pair	follow	2	1	1	unique	both	200	38	15.95625	16.79375	1.25	0.2375
+pair	follow	2	1	1	unique	shor	0	0			0.0	0.0
+pair	follow	2	1	1	unique	begin	0	0			0.0	0.0
+pair	follow	2	-1	1	unique	pair	614	108	16.79375	16.79375	3.8375	0.675
+pair	follow	2	-1	1	unique	carry	160	0	19.20625		1.0	0.0
+pair	follow	2	-1	1	unique	exact	444	46	16.79375	16.79375	2.775	0.2875
+pair	follow	2	-1	1	unique	left	326	60	16.79375	16.79375	2.0375	0.375
+pair	follow	2	-1	1	unique	both	70	6	16.79375	16.79375	0.4375	0.0375
+pair	follow	2	-1	1	unique	shor	0	0			0.0	0.0
+pair	follow	2	-1	1	unique	begin	0	0			0.0	0.0
+pair	follow	2	1	1	any	pair	2408	202	15.51875	16.79375	15.05	1.2625
+pair	follow	2	1	1	any	carry	1486	202	16.79375	16.79375	9.2875	1.2625
+pair	follow	2	1	1	any	exact	1942	202	15.51875	16.79375	12.1375	1.2625
+pair	follow	2	1	1	any	left	1646	62	15.51875	16.79375	10.2875	0.3875
+pair	follow	2	1	1	any	both	330	38	15.95625	16.79375	2.0625	0.2375
+pair	follow	2	1	1	any	shor	330	38	15.95625	16.79375	2.0625	0.2375
+pair	follow	2	1	1	any	begin	330	38	15.95625	16.79375	2.0625	0.2375
+pair	follow	2	-1	1	any	pair	2888	336	15.51875	16.79375	18.05	2.1
+pair	follow	2	-1	1	any	carry	2238	310	15.51875	16.79375	13.9875	1.9375
+pair	follow	2	-1	1	any	exact	2572	336	15.51875	16.79375	16.075	2.1
+pair	follow	2	-1	1	any	left	2350	270	15.51875	16.79375	14.6875	1.6875
+pair	follow	2	-1	1	any	both	270	38	16.18125	16.79375	1.6875	0.2375
+pair	follow	2	-1	1	any	shor	226	38	16.21875	16.79375	1.4125	0.2375
+pair	follow	2	-1	1	any	begin	226	38	16.21875	16.79375	1.4125	0.2375
+pair	follow	3	1	0	unique	pair	0	0			0.0	0.0
+pair	follow	3	1	0	unique	carry	0	0			0.0	0.0
+pair	follow	3	1	0	unique	exact	0	0			0.0	0.0
+pair	follow	3	1	0	unique	left	0	0			0.0	0.0
+pair	follow	3	1	0	unique	both	0	0			0.0	0.0
+pair	follow	3	1	0	unique	shor	0	0			0.0	0.0
+pair	follow	3	1	0	unique	begin	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	pair	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	carry	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	exact	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	left	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	both	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	shor	0	0			0.0	0.0
+pair	follow	3	-1	0	unique	begin	0	0			0.0	0.0
+pair	follow	3	1	0	any	pair	0	0			0.0	0.0
+pair	follow	3	1	0	any	carry	0	0			0.0	0.0
+pair	follow	3	1	0	any	exact	0	0			0.0	0.0
+pair	follow	3	1	0	any	left	0	0			0.0	0.0
+pair	follow	3	1	0	any	both	0	0			0.0	0.0
+pair	follow	3	1	0	any	shor	0	0			0.0	0.0
+pair	follow	3	1	0	any	begin	0	0			0.0	0.0
+pair	follow	3	-1	0	any	pair	0	0			0.0	0.0
+pair	follow	3	-1	0	any	carry	0	0			0.0	0.0
+pair	follow	3	-1	0	any	exact	0	0			0.0	0.0
+pair	follow	3	-1	0	any	left	0	0			0.0	0.0
+pair	follow	3	-1	0	any	both	0	0			0.0	0.0
+pair	follow	3	-1	0	any	shor	0	0			0.0	0.0
+pair	follow	3	-1	0	any	begin	0	0			0.0	0.0
+pair	follow	3	1	1	unique	pair	592	0	105.54375		3.7	0.0
+pair	follow	3	1	1	unique	carry	38	0	110.03125		0.2375	0.0
+pair	follow	3	1	1	unique	exact	398	0	105.54375		2.4875	0.0
+pair	follow	3	1	1	unique	left	440	0	105.54375		2.75	0.0
+pair	follow	3	1	1	unique	both	0	0			0.0	0.0
+pair	follow	3	1	1	unique	shor	0	0			0.0	0.0
+pair	follow	3	1	1	unique	begin	0	0			0.0	0.0
+pair	follow	3	-1	1	unique	pair	534	6	105.36875	110.69375	3.3375	0.0375
+pair	follow	3	-1	1	unique	carry	86	0	114.51875		0.5375	0.0
+pair	follow	3	-1	1	unique	exact	346	0	105.84375		2.1625	0.0
+pair	follow	3	-1	1	unique	left	436	0	105.36875		2.725	0.0
+pair	follow	3	-1	1	unique	both	0	0			0.0	0.0
+pair	follow	3	-1	1	unique	shor	0	0			0.0	0.0
+pair	follow	3	-1	1	unique	begin	0	0			0.0	0.0
+pair	follow	3	1	1	any	pair	2162	194	105.36875	106.76875	13.5125	1.2125
+pair	follow	3	1	1	any	carry	1072	74	107.49375	107.49375	6.7	0.4625
+pair	follow	3	1	1	any	exact	1872	188	105.36875	106.76875	11.7	1.175
+pair	follow	3	1	1	any	left	1606	48	105.36875	106.76875	10.0375	0.3
+pair	follow	3	1	1	any	both	0	0			0.0	0.0
+pair	follow	3	1	1	any	shor	0	0			0.0	0.0
+pair	follow	3	1	1	any	begin	0	0			0.0	0.0
+pair	follow	3	-1	1	any	pair	2202	34	105.36875	110.69375	13.7625	0.2125
+pair	follow	3	-1	1	any	carry	1970	34	105.36875	110.69375	12.3125	0.2125
+pair	follow	3	-1	1	any	exact	1876	28	105.36875	113.06875	11.725	0.175
+pair	follow	3	-1	1	any	left	1740	28	105.36875	113.06875	10.875	0.175
+pair	follow	3	-1	1	any	both	0	0			0.0	0.0
+pair	follow	3	-1	1	any	shor	0	0			0.0	0.0
+pair	follow	3	-1	1	any	begin	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	left	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	both	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	0	1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	left	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	both	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	0	-1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	0	1	0	any	pair	0	0			0.0	0.0
+pair	fixed	0	1	0	any	carry	0	0			0.0	0.0
+pair	fixed	0	1	0	any	exact	0	0			0.0	0.0
+pair	fixed	0	1	0	any	left	0	0			0.0	0.0
+pair	fixed	0	1	0	any	both	0	0			0.0	0.0
+pair	fixed	0	1	0	any	shor	0	0			0.0	0.0
+pair	fixed	0	1	0	any	begin	0	0			0.0	0.0
+pair	fixed	0	-1	0	any	pair	174	31	37.30625	321.85625	1.0875	0.2
+pair	fixed	0	-1	0	any	carry	0	0			0.0	0.0
+pair	fixed	0	-1	0	any	exact	174	31	37.30625	321.85625	1.0875	0.2
+pair	fixed	0	-1	0	any	left	84	31	321.85625	321.85625	0.525	0.2
+pair	fixed	0	-1	0	any	both	84	31	321.85625	321.85625	0.525	0.2
+pair	fixed	0	-1	0	any	shor	20	0	327.85625		0.125	0.0
+pair	fixed	0	-1	0	any	begin	0	0			0.0	0.0
+pair	fixed	0	1	1	unique	pair	108	10	36.13125	321.73125	0.675	0.0625
+pair	fixed	0	1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	0	1	1	unique	exact	48	10	36.13125	321.73125	0.3	0.0625
+pair	fixed	0	1	1	unique	left	94	10	36.13125	321.73125	0.5875	0.0625
+pair	fixed	0	1	1	unique	both	48	10	36.13125	321.73125	0.3	0.0625
+pair	fixed	0	1	1	unique	shor	48	10	36.13125	321.73125	0.3	0.0625
+pair	fixed	0	1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	0	-1	1	unique	pair	46	2	36.04375	43.34375	0.2875	0.0125
+pair	fixed	0	-1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	0	-1	1	unique	exact	46	2	36.04375	43.34375	0.2875	0.0125
+pair	fixed	0	-1	1	unique	left	0	0			0.0	0.0
+pair	fixed	0	-1	1	unique	both	0	0			0.0	0.0
+pair	fixed	0	-1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	0	-1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	0	1	1	any	pair	4294	223	2.51875	36.25625	26.8375	1.4
+pair	fixed	0	1	1	any	carry	0	0			0.0	0.0
+pair	fixed	0	1	1	any	exact	4294	223	2.51875	36.25625	26.8375	1.4
+pair	fixed	0	1	1	any	left	2496	190	2.51875	36.25625	15.6	1.1875
+pair	fixed	0	1	1	any	both	2488	190	2.51875	36.25625	15.55	1.1875
+pair	fixed	0	1	1	any	shor	2262	190	2.51875	36.25625	14.1375	1.1875
+pair	fixed	0	1	1	any	begin	744	146	2.51875	36.25625	4.65	0.9125
+pair	fixed	0	-1	1	any	pair	1940	53	3.49375	43.34375	12.125	0.3375
+pair	fixed	0	-1	1	any	carry	300	0	17.04375		1.875	0.0
+pair	fixed	0	-1	1	any	exact	1940	53	3.49375	43.34375	12.125	0.3375
+pair	fixed	0	-1	1	any	left	1200	51	17.04375	321.73125	7.5	0.325
+pair	fixed	0	-1	1	any	both	1182	51	17.04375	321.73125	7.3875	0.325
+pair	fixed	0	-1	1	any	shor	1082	14	17.04375	321.73125	6.7625	0.0875
+pair	fixed	0	-1	1	any	begin	126	0	23.25625		0.7875	0.0
+pair	fixed	1	1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	left	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	both	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	1	1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	left	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	both	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	1	-1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	1	1	0	any	pair	0	0			0.0	0.0
+pair	fixed	1	1	0	any	carry	0	0			0.0	0.0
+pair	fixed	1	1	0	any	exact	0	0			0.0	0.0
+pair	fixed	1	1	0	any	left	0	0			0.0	0.0
+pair	fixed	1	1	0	any	both	0	0			0.0	0.0
+pair	fixed	1	1	0	any	shor	0	0			0.0	0.0
+pair	fixed	1	1	0	any	begin	0	0			0.0	0.0
+pair	fixed	1	-1	0	any	pair	78	0	329.61875		0.4875	0.0
+pair	fixed	1	-1	0	any	carry	0	0			0.0	0.0
+pair	fixed	1	-1	0	any	exact	78	0	329.61875		0.4875	0.0
+pair	fixed	1	-1	0	any	left	68	0	329.68125		0.425	0.0
+pair	fixed	1	-1	0	any	both	68	0	329.68125		0.425	0.0
+pair	fixed	1	-1	0	any	shor	68	0	329.68125		0.425	0.0
+pair	fixed	1	-1	0	any	begin	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	pair	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	exact	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	left	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	both	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	1	1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	1	-1	1	unique	pair	50	0	34.18125		0.3125	0.0
+pair	fixed	1	-1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	1	-1	1	unique	exact	50	0	34.18125		0.3125	0.0
+pair	fixed	1	-1	1	unique	left	44	0	63.45625		0.275	0.0
+pair	fixed	1	-1	1	unique	both	44	0	63.45625		0.275	0.0
+pair	fixed	1	-1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	1	-1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	1	1	1	any	pair	4636	605	7.90625	22.86875	28.975	3.7875
+pair	fixed	1	1	1	any	carry	0	0			0.0	0.0
+pair	fixed	1	1	1	any	exact	4636	605	7.90625	22.86875	28.975	3.7875
+pair	fixed	1	1	1	any	left	2742	469	7.90625	22.86875	17.1375	2.9375
+pair	fixed	1	1	1	any	both	2656	469	7.90625	22.86875	16.6	2.9375
+pair	fixed	1	1	1	any	shor	2348	413	7.90625	22.86875	14.675	2.5875
+pair	fixed	1	1	1	any	begin	1018	251	22.86875	22.86875	6.3625	1.575
+pair	fixed	1	-1	1	any	pair	2388	52	8.06875	270.26875	14.925	0.325
+pair	fixed	1	-1	1	any	carry	0	0			0.0	0.0
+pair	fixed	1	-1	1	any	exact	2388	52	8.06875	270.26875	14.925	0.325
+pair	fixed	1	-1	1	any	left	1041	0	8.06875		6.5125	0.0
+pair	fixed	1	-1	1	any	both	1041	0	8.06875		6.5125	0.0
+pair	fixed	1	-1	1	any	shor	973	0	8.06875		6.0875	0.0
+pair	fixed	1	-1	1	any	begin	389	0	8.06875		2.4375	0.0
+pair	fixed	2	1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	left	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	both	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	2	1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	left	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	both	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	2	-1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	2	1	0	any	pair	0	0			0.0	0.0
+pair	fixed	2	1	0	any	carry	0	0			0.0	0.0
+pair	fixed	2	1	0	any	exact	0	0			0.0	0.0
+pair	fixed	2	1	0	any	left	0	0			0.0	0.0
+pair	fixed	2	1	0	any	both	0	0			0.0	0.0
+pair	fixed	2	1	0	any	shor	0	0			0.0	0.0
+pair	fixed	2	1	0	any	begin	0	0			0.0	0.0
+pair	fixed	2	-1	0	any	pair	106	0	133.81875		0.6625	0.0
+pair	fixed	2	-1	0	any	carry	0	0			0.0	0.0
+pair	fixed	2	-1	0	any	exact	106	0	133.81875		0.6625	0.0
+pair	fixed	2	-1	0	any	left	0	0			0.0	0.0
+pair	fixed	2	-1	0	any	both	0	0			0.0	0.0
+pair	fixed	2	-1	0	any	shor	0	0			0.0	0.0
+pair	fixed	2	-1	0	any	begin	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	pair	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	exact	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	left	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	both	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	2	1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	2	-1	1	unique	pair	88	0	108.79375		0.55	0.0
+pair	fixed	2	-1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	2	-1	1	unique	exact	88	0	108.79375		0.55	0.0
+pair	fixed	2	-1	1	unique	left	0	0			0.0	0.0
+pair	fixed	2	-1	1	unique	both	0	0			0.0	0.0
+pair	fixed	2	-1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	2	-1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	2	1	1	any	pair	5856	1151	3.16875	12.84375	36.6	7.2
+pair	fixed	2	1	1	any	carry	0	0			0.0	0.0
+pair	fixed	2	1	1	any	exact	5856	1151	3.16875	12.84375	36.6	7.2
+pair	fixed	2	1	1	any	left	3446	897	3.16875	12.84375	21.5375	5.6125
+pair	fixed	2	1	1	any	both	3334	897	3.16875	12.84375	20.8375	5.6125
+pair	fixed	2	1	1	any	shor	2674	619	3.16875	12.84375	16.7125	3.875
+pair	fixed	2	1	1	any	begin	956	338	12.84375	12.84375	5.975	2.1125
+pair	fixed	2	-1	1	any	pair	2476	88	13.89375	14.19375	15.475	0.55
+pair	fixed	2	-1	1	any	carry	48	0	344.68125		0.3	0.0
+pair	fixed	2	-1	1	any	exact	2476	88	13.89375	14.19375	15.475	0.55
+pair	fixed	2	-1	1	any	left	794	32	83.08125	223.48125	4.9625	0.2
+pair	fixed	2	-1	1	any	both	760	32	83.08125	223.48125	4.75	0.2
+pair	fixed	2	-1	1	any	shor	668	0	83.08125		4.175	0.0
+pair	fixed	2	-1	1	any	begin	508	0	83.08125		3.175	0.0
+pair	fixed	3	1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	left	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	both	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	3	1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	pair	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	carry	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	exact	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	left	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	both	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	shor	0	0			0.0	0.0
+pair	fixed	3	-1	0	unique	begin	0	0			0.0	0.0
+pair	fixed	3	1	0	any	pair	0	0			0.0	0.0
+pair	fixed	3	1	0	any	carry	0	0			0.0	0.0
+pair	fixed	3	1	0	any	exact	0	0			0.0	0.0
+pair	fixed	3	1	0	any	left	0	0			0.0	0.0
+pair	fixed	3	1	0	any	both	0	0			0.0	0.0
+pair	fixed	3	1	0	any	shor	0	0			0.0	0.0
+pair	fixed	3	1	0	any	begin	0	0			0.0	0.0
+pair	fixed	3	-1	0	any	pair	62	0	41.74375		0.3875	0.0
+pair	fixed	3	-1	0	any	carry	0	0			0.0	0.0
+pair	fixed	3	-1	0	any	exact	62	0	41.74375		0.3875	0.0
+pair	fixed	3	-1	0	any	left	36	0	41.74375		0.225	0.0
+pair	fixed	3	-1	0	any	both	36	0	41.74375		0.225	0.0
+pair	fixed	3	-1	0	any	shor	36	0	41.74375		0.225	0.0
+pair	fixed	3	-1	0	any	begin	0	0			0.0	0.0
+pair	fixed	3	1	1	unique	pair	182	0	40.98125		1.1375	0.0
+pair	fixed	3	1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	3	1	1	unique	exact	124	0	87.50625		0.775	0.0
+pair	fixed	3	1	1	unique	left	112	0	40.98125		0.7	0.0
+pair	fixed	3	1	1	unique	both	4	0	232.16875		0.025	0.0
+pair	fixed	3	1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	3	1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	3	-1	1	unique	pair	66	46	137.78125	211.44375	0.4125	0.2875
+pair	fixed	3	-1	1	unique	carry	0	0			0.0	0.0
+pair	fixed	3	-1	1	unique	exact	42	32	254.29375	292.84375	0.2625	0.2
+pair	fixed	3	-1	1	unique	left	32	32	292.84375	292.84375	0.2	0.2
+pair	fixed	3	-1	1	unique	both	0	0			0.0	0.0
+pair	fixed	3	-1	1	unique	shor	0	0			0.0	0.0
+pair	fixed	3	-1	1	unique	begin	0	0			0.0	0.0
+pair	fixed	3	1	1	any	pair	4144	342	1.81875	57.26875	25.9	2.1375
+pair	fixed	3	1	1	any	carry	0	0			0.0	0.0
+pair	fixed	3	1	1	any	exact	4144	342	1.81875	57.26875	25.9	2.1375
+pair	fixed	3	1	1	any	left	2982	224	1.81875	95.89375	18.6375	1.4
+pair	fixed	3	1	1	any	both	2948	224	1.81875	95.89375	18.425	1.4
+pair	fixed	3	1	1	any	shor	2728	224	1.81875	95.89375	17.05	1.4
+pair	fixed	3	1	1	any	begin	1208	20	6.46875	115.01875	7.55	0.125
+pair	fixed	3	-1	1	any	pair	2546	76	1.81875	92.78125	15.9125	0.475
+pair	fixed	3	-1	1	any	carry	0	0			0.0	0.0
+pair	fixed	3	-1	1	any	exact	2546	76	1.81875	92.78125	15.9125	0.475
+pair	fixed	3	-1	1	any	left	1044	52	1.81875	115.01875	6.525	0.325
+pair	fixed	3	-1	1	any	both	1030	52	1.81875	115.01875	6.4375	0.325
+pair	fixed	3	-1	1	any	shor	956	52	1.81875	115.01875	5.975	0.325
+pair	fixed	3	-1	1	any	begin	378	20	1.81875	115.01875	2.3625	0.125
+clip	follow	0	1	0	unique	pair	0	0			0.0	0.0
+clip	follow	0	1	0	unique	carry	0	0			0.0	0.0
+clip	follow	0	1	0	unique	exact	0	0			0.0	0.0
+clip	follow	0	1	0	unique	left	0	0			0.0	0.0
+clip	follow	0	1	0	unique	both	0	0			0.0	0.0
+clip	follow	0	1	0	unique	shor	0	0			0.0	0.0
+clip	follow	0	1	0	unique	begin	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	pair	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	carry	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	exact	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	left	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	both	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	shor	0	0			0.0	0.0
+clip	follow	0	-1	0	unique	begin	0	0			0.0	0.0
+clip	follow	0	1	0	any	pair	0	0			0.0	0.0
+clip	follow	0	1	0	any	carry	0	0			0.0	0.0
+clip	follow	0	1	0	any	exact	0	0			0.0	0.0
+clip	follow	0	1	0	any	left	0	0			0.0	0.0
+clip	follow	0	1	0	any	both	0	0			0.0	0.0
+clip	follow	0	1	0	any	shor	0	0			0.0	0.0
+clip	follow	0	1	0	any	begin	0	0			0.0	0.0
+clip	follow	0	-1	0	any	pair	0	0			0.0	0.0
+clip	follow	0	-1	0	any	carry	0	0			0.0	0.0
+clip	follow	0	-1	0	any	exact	0	0			0.0	0.0
+clip	follow	0	-1	0	any	left	0	0			0.0	0.0
+clip	follow	0	-1	0	any	both	0	0			0.0	0.0
+clip	follow	0	-1	0	any	shor	0	0			0.0	0.0
+clip	follow	0	-1	0	any	begin	0	0			0.0	0.0
+clip	follow	0	1	1	unique	pair	68	0	204.45625		0.425	0.0
+clip	follow	0	1	1	unique	carry	44	0	204.45625		0.275	0.0
+clip	follow	0	1	1	unique	exact	24	0	204.45625		0.15	0.0
+clip	follow	0	1	1	unique	left	60	0	204.45625		0.375	0.0
+clip	follow	0	1	1	unique	both	0	0			0.0	0.0
+clip	follow	0	1	1	unique	shor	0	0			0.0	0.0
+clip	follow	0	1	1	unique	begin	0	0			0.0	0.0
+clip	follow	0	-1	1	unique	pair	292	10	201.53125	201.53125	1.825	0.0625
+clip	follow	0	-1	1	unique	carry	80	2	204.29375	204.29375	0.5	0.0125
+clip	follow	0	-1	1	unique	exact	240	2	204.29375	204.29375	1.5	0.0125
+clip	follow	0	-1	1	unique	left	94	2	204.29375	204.29375	0.5875	0.0125
+clip	follow	0	-1	1	unique	both	0	0			0.0	0.0
+clip	follow	0	-1	1	unique	shor	0	0			0.0	0.0
+clip	follow	0	-1	1	unique	begin	0	0			0.0	0.0
+clip	follow	0	1	1	any	pair	1756	466	199.65625	200.80625	10.975	2.9125
+clip	follow	0	1	1	any	carry	1500	396	199.80625	201.43125	9.375	2.475
+clip	follow	0	1	1	any	exact	1756	466	199.65625	200.80625	10.975	2.9125
+clip	follow	0	1	1	any	left	1612	400	199.65625	200.80625	10.075	2.5
+clip	follow	0	1	1	any	both	0	0			0.0	0.0
+clip	follow	0	1	1	any	shor	0	0			0.0	0.0
+clip	follow	0	1	1	any	begin	0	0			0.0	0.0
+clip	follow	0	-1	1	any	pair	2090	358	199.65625	200.80625	13.0625	2.2375
+clip	follow	0	-1	1	any	carry	1620	358	199.65625	200.80625	10.125	2.2375
+clip	follow	0	-1	1	any	exact	1938	358	200.40625	200.80625	12.1125	2.2375
+clip	follow	0	-1	1	any	left	1794	358	200.40625	200.80625	11.2125	2.2375
+clip	follow	0	-1	1	any	both	0	0			0.0	0.0
+clip	follow	0	-1	1	any	shor	0	0			0.0	0.0
+clip	follow	0	-1	1	any	begin	0	0			0.0	0.0
+clip	follow	1	1	0	unique	pair	0	0			0.0	0.0
+clip	follow	1	1	0	unique	carry	0	0			0.0	0.0
+clip	follow	1	1	0	unique	exact	0	0			0.0	0.0
+clip	follow	1	1	0	unique	left	0	0			0.0	0.0
+clip	follow	1	1	0	unique	both	0	0			0.0	0.0
+clip	follow	1	1	0	unique	shor	0	0			0.0	0.0
+clip	follow	1	1	0	unique	begin	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	pair	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	carry	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	exact	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	left	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	both	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	shor	0	0			0.0	0.0
+clip	follow	1	-1	0	unique	begin	0	0			0.0	0.0
+clip	follow	1	1	0	any	pair	0	0			0.0	0.0
+clip	follow	1	1	0	any	carry	0	0			0.0	0.0
+clip	follow	1	1	0	any	exact	0	0			0.0	0.0
+clip	follow	1	1	0	any	left	0	0			0.0	0.0
+clip	follow	1	1	0	any	both	0	0			0.0	0.0
+clip	follow	1	1	0	any	shor	0	0			0.0	0.0
+clip	follow	1	1	0	any	begin	0	0			0.0	0.0
+clip	follow	1	-1	0	any	pair	0	0			0.0	0.0
+clip	follow	1	-1	0	any	carry	0	0			0.0	0.0
+clip	follow	1	-1	0	any	exact	0	0			0.0	0.0
+clip	follow	1	-1	0	any	left	0	0			0.0	0.0
+clip	follow	1	-1	0	any	both	0	0			0.0	0.0
+clip	follow	1	-1	0	any	shor	0	0			0.0	0.0
+clip	follow	1	-1	0	any	begin	0	0			0.0	0.0
+clip	follow	1	1	1	unique	pair	246	24	291.03125	291.03125	1.5375	0.15
+clip	follow	1	1	1	unique	carry	8	0	300.63125		0.05	0.0
+clip	follow	1	1	1	unique	exact	210	24	291.03125	291.03125	1.3125	0.15
+clip	follow	1	1	1	unique	left	238	24	291.03125	291.03125	1.4875	0.15
+clip	follow	1	1	1	unique	both	0	0			0.0	0.0
+clip	follow	1	1	1	unique	shor	0	0			0.0	0.0
+clip	follow	1	1	1	unique	begin	0	0			0.0	0.0
+clip	follow	1	-1	1	unique	pair	174	0	293.00625		1.0875	0.0
+clip	follow	1	-1	1	unique	carry	18	0	298.73125		0.1125	0.0
+clip	follow	1	-1	1	unique	exact	84	0	298.73125		0.525	0.0
+clip	follow	1	-1	1	unique	left	74	0	299.59375		0.4625	0.0
+clip	follow	1	-1	1	unique	both	0	0			0.0	0.0
+clip	follow	1	-1	1	unique	shor	0	0			0.0	0.0
+clip	follow	1	-1	1	unique	begin	0	0			0.0	0.0
+clip	follow	1	1	1	any	pair	1874	168	285.83125	290.34375	11.7125	1.05
+clip	follow	1	1	1	any	carry	1240	168	289.48125	290.34375	7.75	1.05
+clip	follow	1	1	1	any	exact	1770	168	285.83125	290.34375	11.0625	1.05
+clip	follow	1	1	1	any	left	1666	158	285.83125	290.70625	10.4125	0.9875
+clip	follow	1	1	1	any	both	54	54	291.20625	291.20625	0.3375	0.3375
+clip	follow	1	1	1	any	shor	54	54	291.20625	291.20625	0.3375	0.3375
+clip	follow	1	1	1	any	begin	54	54	291.20625	291.20625	0.3375	0.3375
+clip	follow	1	-1	1	any	pair	3220	244	285.83125	286.51875	20.125	1.525
+clip	follow	1	-1	1	any	carry	2344	132	288.93125	291.20625	14.65	0.825
+clip	follow	1	-1	1	any	exact	2924	244	285.83125	286.51875	18.275	1.525
+clip	follow	1	-1	1	any	left	2430	244	285.83125	286.51875	15.1875	1.525
+clip	follow	1	-1	1	any	both	138	54	291.20625	291.20625	0.8625	0.3375
+clip	follow	1	-1	1	any	shor	124	54	291.20625	291.20625	0.775	0.3375
+clip	follow	1	-1	1	any	begin	54	54	291.20625	291.20625	0.3375	0.3375
+clip	follow	2	1	0	unique	pair	0	0			0.0	0.0
+clip	follow	2	1	0	unique	carry	0	0			0.0	0.0
+clip	follow	2	1	0	unique	exact	0	0			0.0	0.0
+clip	follow	2	1	0	unique	left	0	0			0.0	0.0
+clip	follow	2	1	0	unique	both	0	0			0.0	0.0
+clip	follow	2	1	0	unique	shor	0	0			0.0	0.0
+clip	follow	2	1	0	unique	begin	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	pair	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	carry	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	exact	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	left	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	both	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	shor	0	0			0.0	0.0
+clip	follow	2	-1	0	unique	begin	0	0			0.0	0.0
+clip	follow	2	1	0	any	pair	0	0			0.0	0.0
+clip	follow	2	1	0	any	carry	0	0			0.0	0.0
+clip	follow	2	1	0	any	exact	0	0			0.0	0.0
+clip	follow	2	1	0	any	left	0	0			0.0	0.0
+clip	follow	2	1	0	any	both	0	0			0.0	0.0
+clip	follow	2	1	0	any	shor	0	0			0.0	0.0
+clip	follow	2	1	0	any	begin	0	0			0.0	0.0
+clip	follow	2	-1	0	any	pair	0	0			0.0	0.0
+clip	follow	2	-1	0	any	carry	0	0			0.0	0.0
+clip	follow	2	-1	0	any	exact	0	0			0.0	0.0
+clip	follow	2	-1	0	any	left	0	0			0.0	0.0
+clip	follow	2	-1	0	any	both	0	0			0.0	0.0
+clip	follow	2	-1	0	any	shor	0	0			0.0	0.0
+clip	follow	2	-1	0	any	begin	0	0			0.0	0.0
+clip	follow	2	1	1	unique	pair	156	0	14.88125		0.975	0.0
+clip	follow	2	1	1	unique	carry	0	0			0.0	0.0
+clip	follow	2	1	1	unique	exact	24	0	14.88125		0.15	0.0
+clip	follow	2	1	1	unique	left	156	0	14.88125		0.975	0.0
+clip	follow	2	1	1	unique	both	0	0			0.0	0.0
+clip	follow	2	1	1	unique	shor	0	0			0.0	0.0
+clip	follow	2	1	1	unique	begin	0	0			0.0	0.0
+clip	follow	2	-1	1	unique	pair	212	0	14.90625		1.325	0.0
+clip	follow	2	-1	1	unique	carry	62	0	20.14375		0.3875	0.0
+clip	follow	2	-1	1	unique	exact	176	0	20.14375		1.1	0.0
+clip	follow	2	-1	1	unique	left	164	0	20.14375		1.025	0.0
+clip	follow	2	-1	1	unique	both	0	0			0.0	0.0
+clip	follow	2	-1	1	unique	shor	0	0			0.0	0.0
+clip	follow	2	-1	1	unique	begin	0	0			0.0	0.0
+clip	follow	2	1	1	any	pair	2744	148	14.40625	16.34375	17.15	0.925
+clip	follow	2	1	1	any	carry	1614	110	14.40625	16.34375	10.0875	0.6875
+clip	follow	2	1	1	any	exact	2360	148	14.40625	16.34375	14.75	0.925
+clip	follow	2	1	1	any	left	2150	110	14.40625	16.34375	13.4375	0.6875
+clip	follow	2	1	1	any	both	236	0	15.95625		1.475	0.0
+clip	follow	2	1	1	any	shor	236	0	15.95625		1.475	0.0
+clip	follow	2	1	1	any	begin	236	0	15.95625		1.475	0.0
+clip	follow	2	-1	1	any	pair	2906	110	14.40625	16.76875	18.1625	0.6875
+clip	follow	2	-1	1	any	carry	2240	110	14.40625	16.76875	14.0	0.6875
+clip	follow	2	-1	1	any	exact	2774	110	14.40625	16.76875	17.3375	0.6875
+clip	follow	2	-1	1	any	left	2552	44	14.40625	16.76875	15.95	0.275
+clip	follow	2	-1	1	any	both	220	0	15.95625		1.375	0.0
+clip	follow	2	-1	1	any	shor	220	0	15.95625		1.375	0.0
+clip	follow	2	-1	1	any	begin	220	0	15.95625		1.375	0.0
+clip	follow	3	1	0	unique	pair	0	0			0.0	0.0
+clip	follow	3	1	0	unique	carry	0	0			0.0	0.0
+clip	follow	3	1	0	unique	exact	0	0			0.0	0.0
+clip	follow	3	1	0	unique	left	0	0			0.0	0.0
+clip	follow	3	1	0	unique	both	0	0			0.0	0.0
+clip	follow	3	1	0	unique	shor	0	0			0.0	0.0
+clip	follow	3	1	0	unique	begin	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	pair	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	carry	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	exact	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	left	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	both	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	shor	0	0			0.0	0.0
+clip	follow	3	-1	0	unique	begin	0	0			0.0	0.0
+clip	follow	3	1	0	any	pair	0	0			0.0	0.0
+clip	follow	3	1	0	any	carry	0	0			0.0	0.0
+clip	follow	3	1	0	any	exact	0	0			0.0	0.0
+clip	follow	3	1	0	any	left	0	0			0.0	0.0
+clip	follow	3	1	0	any	both	0	0			0.0	0.0
+clip	follow	3	1	0	any	shor	0	0			0.0	0.0
+clip	follow	3	1	0	any	begin	0	0			0.0	0.0
+clip	follow	3	-1	0	any	pair	0	0			0.0	0.0
+clip	follow	3	-1	0	any	carry	0	0			0.0	0.0
+clip	follow	3	-1	0	any	exact	0	0			0.0	0.0
+clip	follow	3	-1	0	any	left	0	0			0.0	0.0
+clip	follow	3	-1	0	any	both	0	0			0.0	0.0
+clip	follow	3	-1	0	any	shor	0	0			0.0	0.0
+clip	follow	3	-1	0	any	begin	0	0			0.0	0.0
+clip	follow	3	1	1	unique	pair	258	0	114.44375		1.6125	0.0
+clip	follow	3	1	1	unique	carry	98	0	114.44375		0.6125	0.0
+clip	follow	3	1	1	unique	exact	206	0	114.44375		1.2875	0.0
+clip	follow	3	1	1	unique	left	242	0	114.44375		1.5125	0.0
+clip	follow	3	1	1	unique	both	0	0			0.0	0.0
+clip	follow	3	1	1	unique	shor	0	0			0.0	0.0
+clip	follow	3	1	1	unique	begin	0	0			0.0	0.0
+clip	follow	3	-1	1	unique	pair	280	6	110.63125	110.69375	1.75	0.0375
+clip	follow	3	-1	1	unique	carry	102	0	114.41875		0.6375	0.0
+clip	follow	3	-1	1	unique	exact	216	0	114.44375		1.35	0.0
+clip	follow	3	-1	1	unique	left	214	0	114.36875		1.3375	0.0
+clip	follow	3	-1	1	unique	both	0	0			0.0	0.0
+clip	follow	3	-1	1	unique	shor	0	0			0.0	0.0
+clip	follow	3	-1	1	unique	begin	0	0			0.0	0.0
+clip	follow	3	1	1	any	pair	2598	122	104.25625	105.45625	16.2375	0.7625
+clip	follow	3	1	1	any	carry	1510	100	106.91875	107.00625	9.4375	0.625
+clip	follow	3	1	1	any	exact	2428	116	104.25625	105.45625	15.175	0.725
+clip	follow	3	1	1	any	left	2112	36	104.25625	105.45625	13.2	0.225
+clip	follow	3	1	1	any	both	0	0			0.0	0.0
+clip	follow	3	1	1	any	shor	0	0			0.0	0.0
+clip	follow	3	1	1	any	begin	0	0			0.0	0.0
+clip	follow	3	-1	1	any	pair	2250	22	104.25625	105.45625	14.0625	0.1375
+clip	follow	3	-1	1	any	carry	1732	14	105.00625	105.45625	10.825	0.0875
+clip	follow	3	-1	1	any	exact	2160	16	104.25625	105.45625	13.5	0.1
+clip	follow	3	-1	1	any	left	1996	16	104.25625	105.45625	12.475	0.1
+clip	follow	3	-1	1	any	both	0	0			0.0	0.0
+clip	follow	3	-1	1	any	shor	0	0			0.0	0.0
+clip	follow	3	-1	1	any	begin	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	left	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	both	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	0	1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	left	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	both	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	0	-1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	0	1	0	any	pair	0	0			0.0	0.0
+clip	fixed	0	1	0	any	carry	0	0			0.0	0.0
+clip	fixed	0	1	0	any	exact	0	0			0.0	0.0
+clip	fixed	0	1	0	any	left	0	0			0.0	0.0
+clip	fixed	0	1	0	any	both	0	0			0.0	0.0
+clip	fixed	0	1	0	any	shor	0	0			0.0	0.0
+clip	fixed	0	1	0	any	begin	0	0			0.0	0.0
+clip	fixed	0	-1	0	any	pair	202	0	37.30625		1.2625	0.0
+clip	fixed	0	-1	0	any	carry	0	0			0.0	0.0
+clip	fixed	0	-1	0	any	exact	202	0	37.30625		1.2625	0.0
+clip	fixed	0	-1	0	any	left	12	0	334.91875		0.075	0.0
+clip	fixed	0	-1	0	any	both	12	0	334.91875		0.075	0.0
+clip	fixed	0	-1	0	any	shor	12	0	334.91875		0.075	0.0
+clip	fixed	0	-1	0	any	begin	0	0			0.0	0.0
+clip	fixed	0	1	1	unique	pair	58	0	36.73125		0.3625	0.0
+clip	fixed	0	1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	0	1	1	unique	exact	58	0	36.73125		0.3625	0.0
+clip	fixed	0	1	1	unique	left	22	0	301.61875		0.1375	0.0
+clip	fixed	0	1	1	unique	both	22	0	301.61875		0.1375	0.0
+clip	fixed	0	1	1	unique	shor	6	0	301.61875		0.0375	0.0
+clip	fixed	0	1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	0	-1	1	unique	pair	258	0	22.25625		1.6125	0.0
+clip	fixed	0	-1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	0	-1	1	unique	exact	240	0	22.25625		1.5	0.0
+clip	fixed	0	-1	1	unique	left	54	0	263.78125		0.3375	0.0
+clip	fixed	0	-1	1	unique	both	46	0	263.78125		0.2875	0.0
+clip	fixed	0	-1	1	unique	shor	8	0	263.86875		0.05	0.0
+clip	fixed	0	-1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	0	1	1	any	pair	5514	124	1.81875	160.93125	34.4625	0.775
+clip	fixed	0	1	1	any	carry	218	36	22.11875	250.50625	1.3625	0.225
+clip	fixed	0	1	1	any	exact	5514	124	1.81875	160.93125	34.4625	0.775
+clip	fixed	0	1	1	any	left	3570	32	1.81875	160.93125	22.3125	0.2
+clip	fixed	0	1	1	any	both	3502	32	1.81875	160.93125	21.8875	0.2
+clip	fixed	0	1	1	any	shor	3404	32	1.81875	160.93125	21.275	0.2
+clip	fixed	0	1	1	any	begin	1176	0	14.18125		7.35	0.0
+clip	fixed	0	-1	1	any	pair	2994	44	2.90625	160.93125	18.7125	0.275
+clip	fixed	0	-1	1	any	carry	284	0	17.04375		1.775	0.0
+clip	fixed	0	-1	1	any	exact	2990	44	2.90625	160.93125	18.6875	0.275
+clip	fixed	0	-1	1	any	left	1320	8	2.90625	160.93125	8.25	0.05
+clip	fixed	0	-1	1	any	both	1312	8	2.90625	160.93125	8.2	0.05
+clip	fixed	0	-1	1	any	shor	1260	8	2.90625	160.93125	7.875	0.05
+clip	fixed	0	-1	1	any	begin	232	0	28.93125		1.45	0.0
+clip	fixed	1	1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	left	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	both	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	1	1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	1	-1	0	unique	pair	22	0	45.73125		0.1375	0.0
+clip	fixed	1	-1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	1	-1	0	unique	exact	22	0	45.73125		0.1375	0.0
+clip	fixed	1	-1	0	unique	left	0	0			0.0	0.0
+clip	fixed	1	-1	0	unique	both	0	0			0.0	0.0
+clip	fixed	1	-1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	1	-1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	1	1	0	any	pair	0	0			0.0	0.0
+clip	fixed	1	1	0	any	carry	0	0			0.0	0.0
+clip	fixed	1	1	0	any	exact	0	0			0.0	0.0
+clip	fixed	1	1	0	any	left	0	0			0.0	0.0
+clip	fixed	1	1	0	any	both	0	0			0.0	0.0
+clip	fixed	1	1	0	any	shor	0	0			0.0	0.0
+clip	fixed	1	1	0	any	begin	0	0			0.0	0.0
+clip	fixed	1	-1	0	any	pair	330	0	45.73125		2.0625	0.0
+clip	fixed	1	-1	0	any	carry	0	0			0.0	0.0
+clip	fixed	1	-1	0	any	exact	330	0	45.73125		2.0625	0.0
+clip	fixed	1	-1	0	any	left	218	0	234.88125		1.3625	0.0
+clip	fixed	1	-1	0	any	both	218	0	234.88125		1.3625	0.0
+clip	fixed	1	-1	0	any	shor	204	0	234.88125		1.275	0.0
+clip	fixed	1	-1	0	any	begin	0	0			0.0	0.0
+clip	fixed	1	1	1	unique	pair	26	0	348.64375		0.1625	0.0
+clip	fixed	1	1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	1	1	1	unique	exact	26	0	348.64375		0.1625	0.0
+clip	fixed	1	1	1	unique	left	0	0			0.0	0.0
+clip	fixed	1	1	1	unique	both	0	0			0.0	0.0
+clip	fixed	1	1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	1	1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	1	-1	1	unique	pair	104	0	14.03125		0.65	0.0
+clip	fixed	1	-1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	1	-1	1	unique	exact	80	0	14.03125		0.5	0.0
+clip	fixed	1	-1	1	unique	left	4	0	278.35625		0.025	0.0
+clip	fixed	1	-1	1	unique	both	0	0			0.0	0.0
+clip	fixed	1	-1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	1	-1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	1	1	1	any	pair	5014	82	7.61875	138.29375	31.3375	0.5125
+clip	fixed	1	1	1	any	carry	0	0			0.0	0.0
+clip	fixed	1	1	1	any	exact	5014	82	7.61875	138.29375	31.3375	0.5125
+clip	fixed	1	1	1	any	left	3312	60	7.61875	138.29375	20.7	0.375
+clip	fixed	1	1	1	any	both	3186	56	7.61875	138.29375	19.9125	0.35
+clip	fixed	1	1	1	any	shor	2912	56	7.61875	138.29375	18.2	0.35
+clip	fixed	1	1	1	any	begin	342	46	22.00625	138.29375	2.1375	0.2875
+clip	fixed	1	-1	1	any	pair	4446	138	4.55625	33.94375	27.7875	0.8625
+clip	fixed	1	-1	1	any	carry	14	0	255.55625		0.0875	0.0
+clip	fixed	1	-1	1	any	exact	4390	138	4.55625	33.94375	27.4375	0.8625
+clip	fixed	1	-1	1	any	left	2100	36	4.55625	180.19375	13.125	0.225
+clip	fixed	1	-1	1	any	both	1954	32	4.55625	180.19375	12.2125	0.2
+clip	fixed	1	-1	1	any	shor	1900	32	4.55625	180.19375	11.875	0.2
+clip	fixed	1	-1	1	any	begin	758	22	4.55625	180.19375	4.7375	0.1375
+clip	fixed	2	1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	left	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	both	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	2	1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	left	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	both	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	2	-1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	2	1	0	any	pair	0	0			0.0	0.0
+clip	fixed	2	1	0	any	carry	0	0			0.0	0.0
+clip	fixed	2	1	0	any	exact	0	0			0.0	0.0
+clip	fixed	2	1	0	any	left	0	0			0.0	0.0
+clip	fixed	2	1	0	any	both	0	0			0.0	0.0
+clip	fixed	2	1	0	any	shor	0	0			0.0	0.0
+clip	fixed	2	1	0	any	begin	0	0			0.0	0.0
+clip	fixed	2	-1	0	any	pair	230	16	133.58125	134.38125	1.4375	0.1
+clip	fixed	2	-1	0	any	carry	0	0			0.0	0.0
+clip	fixed	2	-1	0	any	exact	230	16	133.58125	134.38125	1.4375	0.1
+clip	fixed	2	-1	0	any	left	74	0	139.69375		0.4625	0.0
+clip	fixed	2	-1	0	any	both	74	0	139.69375		0.4625	0.0
+clip	fixed	2	-1	0	any	shor	74	0	139.69375		0.4625	0.0
+clip	fixed	2	-1	0	any	begin	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	pair	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	exact	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	left	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	both	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	2	1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	2	-1	1	unique	pair	140	0	28.93125		0.875	0.0
+clip	fixed	2	-1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	2	-1	1	unique	exact	140	0	28.93125		0.875	0.0
+clip	fixed	2	-1	1	unique	left	30	0	28.93125		0.1875	0.0
+clip	fixed	2	-1	1	unique	both	10	0	292.21875		0.0625	0.0
+clip	fixed	2	-1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	2	-1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	2	1	1	any	pair	5952	124	2.05625	14.19375	37.2	0.775
+clip	fixed	2	1	1	any	carry	0	0			0.0	0.0
+clip	fixed	2	1	1	any	exact	5952	124	2.05625	14.19375	37.2	0.775
+clip	fixed	2	1	1	any	left	3628	80	2.05625	127.80625	22.675	0.5
+clip	fixed	2	1	1	any	both	3628	80	2.05625	127.80625	22.675	0.5
+clip	fixed	2	1	1	any	shor	3234	46	2.68125	127.80625	20.2125	0.2875
+clip	fixed	2	1	1	any	begin	416	36	28.93125	127.80625	2.6	0.225
+clip	fixed	2	-1	1	any	pair	4986	76	8.60625	14.19375	31.1625	0.475
+clip	fixed	2	-1	1	any	carry	154	0	201.76875		0.9625	0.0
+clip	fixed	2	-1	1	any	exact	4986	76	8.60625	14.19375	31.1625	0.475
+clip	fixed	2	-1	1	any	left	2396	0	27.51875		14.975	0.0
+clip	fixed	2	-1	1	any	both	2350	0	27.51875		14.6875	0.0
+clip	fixed	2	-1	1	any	shor	2272	0	27.51875		14.2	0.0
+clip	fixed	2	-1	1	any	begin	1218	0	28.93125		7.6125	0.0
+clip	fixed	3	1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	left	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	both	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	3	1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	pair	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	carry	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	exact	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	left	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	both	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	shor	0	0			0.0	0.0
+clip	fixed	3	-1	0	unique	begin	0	0			0.0	0.0
+clip	fixed	3	1	0	any	pair	0	0			0.0	0.0
+clip	fixed	3	1	0	any	carry	0	0			0.0	0.0
+clip	fixed	3	1	0	any	exact	0	0			0.0	0.0
+clip	fixed	3	1	0	any	left	0	0			0.0	0.0
+clip	fixed	3	1	0	any	both	0	0			0.0	0.0
+clip	fixed	3	1	0	any	shor	0	0			0.0	0.0
+clip	fixed	3	1	0	any	begin	0	0			0.0	0.0
+clip	fixed	3	-1	0	any	pair	450	0	41.30625		2.8125	0.0
+clip	fixed	3	-1	0	any	carry	0	0			0.0	0.0
+clip	fixed	3	-1	0	any	exact	450	0	41.30625		2.8125	0.0
+clip	fixed	3	-1	0	any	left	178	0	41.30625		1.1125	0.0
+clip	fixed	3	-1	0	any	both	178	0	41.30625		1.1125	0.0
+clip	fixed	3	-1	0	any	shor	178	0	41.30625		1.1125	0.0
+clip	fixed	3	-1	0	any	begin	0	0			0.0	0.0
+clip	fixed	3	1	1	unique	pair	32	0	215.85625		0.2	0.0
+clip	fixed	3	1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	3	1	1	unique	exact	32	0	215.85625		0.2	0.0
+clip	fixed	3	1	1	unique	left	8	0	215.85625		0.05	0.0
+clip	fixed	3	1	1	unique	both	0	0			0.0	0.0
+clip	fixed	3	1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	3	1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	3	-1	1	unique	pair	190	0	17.58125		1.1875	0.0
+clip	fixed	3	-1	1	unique	carry	0	0			0.0	0.0
+clip	fixed	3	-1	1	unique	exact	50	0	17.58125		0.3125	0.0
+clip	fixed	3	-1	1	unique	left	80	0	17.58125		0.5	0.0
+clip	fixed	3	-1	1	unique	both	0	0			0.0	0.0
+clip	fixed	3	-1	1	unique	shor	0	0			0.0	0.0
+clip	fixed	3	-1	1	unique	begin	0	0			0.0	0.0
+clip	fixed	3	1	1	any	pair	5812	12	1.81875	114.78125	36.325	0.075
+clip	fixed	3	1	1	any	carry	0	0			0.0	0.0
+clip	fixed	3	1	1	any	exact	5812	12	1.81875	114.78125	36.325	0.075
+clip	fixed	3	1	1	any	left	3512	12	1.81875	114.78125	21.95	0.075
+clip	fixed	3	1	1	any	both	3416	12	1.81875	114.78125	21.35	0.075
+clip	fixed	3	1	1	any	shor	3266	12	1.81875	114.78125	20.4125	0.075
+clip	fixed	3	1	1	any	begin	1434	12	5.85625	114.78125	8.9625	0.075
+clip	fixed	3	-1	1	any	pair	4426	12	1.81875	114.78125	27.6625	0.075
+clip	fixed	3	-1	1	any	carry	0	0			0.0	0.0
+clip	fixed	3	-1	1	any	exact	4426	12	1.81875	114.78125	27.6625	0.075
+clip	fixed	3	-1	1	any	left	1618	12	1.81875	114.78125	10.1125	0.075
+clip	fixed	3	-1	1	any	both	1618	12	1.81875	114.78125	10.1125	0.075
+clip	fixed	3	-1	1	any	shor	1618	12	1.81875	114.78125	10.1125	0.075
+clip	fixed	3	-1	1	any	begin	788	12	1.81875	114.78125	4.925	0.075
+ink	follow	0	1	0	unique	pair	0	0			0.0	0.0
+ink	follow	0	1	0	unique	carry	0	0			0.0	0.0
+ink	follow	0	1	0	unique	exact	0	0			0.0	0.0
+ink	follow	0	1	0	unique	left	0	0			0.0	0.0
+ink	follow	0	1	0	unique	both	0	0			0.0	0.0
+ink	follow	0	1	0	unique	shor	0	0			0.0	0.0
+ink	follow	0	1	0	unique	begin	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	pair	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	carry	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	exact	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	left	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	both	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	shor	0	0			0.0	0.0
+ink	follow	0	-1	0	unique	begin	0	0			0.0	0.0
+ink	follow	0	1	0	any	pair	0	0			0.0	0.0
+ink	follow	0	1	0	any	carry	0	0			0.0	0.0
+ink	follow	0	1	0	any	exact	0	0			0.0	0.0
+ink	follow	0	1	0	any	left	0	0			0.0	0.0
+ink	follow	0	1	0	any	both	0	0			0.0	0.0
+ink	follow	0	1	0	any	shor	0	0			0.0	0.0
+ink	follow	0	1	0	any	begin	0	0			0.0	0.0
+ink	follow	0	-1	0	any	pair	0	0			0.0	0.0
+ink	follow	0	-1	0	any	carry	0	0			0.0	0.0
+ink	follow	0	-1	0	any	exact	0	0			0.0	0.0
+ink	follow	0	-1	0	any	left	0	0			0.0	0.0
+ink	follow	0	-1	0	any	both	0	0			0.0	0.0
+ink	follow	0	-1	0	any	shor	0	0			0.0	0.0
+ink	follow	0	-1	0	any	begin	0	0			0.0	0.0
+ink	follow	0	1	1	unique	pair	494	4	200.88125	201.18125	3.0875	0.025
+ink	follow	0	1	1	unique	carry	192	0	204.23125		1.2	0.0
+ink	follow	0	1	1	unique	exact	372	4	200.88125	201.18125	2.325	0.025
+ink	follow	0	1	1	unique	left	322	4	200.88125	201.18125	2.0125	0.025
+ink	follow	0	1	1	unique	both	0	0			0.0	0.0
+ink	follow	0	1	1	unique	shor	0	0			0.0	0.0
+ink	follow	0	1	1	unique	begin	0	0			0.0	0.0
+ink	follow	0	-1	1	unique	pair	384	4	200.88125	201.18125	2.4	0.025
+ink	follow	0	-1	1	unique	carry	142	0	204.68125		0.8875	0.0
+ink	follow	0	-1	1	unique	exact	328	4	200.88125	201.18125	2.05	0.025
+ink	follow	0	-1	1	unique	left	288	4	200.88125	201.18125	1.8	0.025
+ink	follow	0	-1	1	unique	both	0	0			0.0	0.0
+ink	follow	0	-1	1	unique	shor	0	0			0.0	0.0
+ink	follow	0	-1	1	unique	begin	0	0			0.0	0.0
+ink	follow	0	1	1	any	pair	1870	348	200.76875	201.18125	11.6875	2.175
+ink	follow	0	1	1	any	carry	1710	332	201.28125	201.28125	10.6875	2.075
+ink	follow	0	1	1	any	exact	1826	348	200.76875	201.18125	11.4125	2.175
+ink	follow	0	1	1	any	left	1658	308	200.76875	201.18125	10.3625	1.925
+ink	follow	0	1	1	any	both	0	0			0.0	0.0
+ink	follow	0	1	1	any	shor	0	0			0.0	0.0
+ink	follow	0	1	1	any	begin	0	0			0.0	0.0
+ink	follow	0	-1	1	any	pair	2046	286	200.76875	201.18125	12.7875	1.7875
+ink	follow	0	-1	1	any	carry	1552	286	200.76875	201.18125	9.7	1.7875
+ink	follow	0	-1	1	any	exact	1942	286	200.76875	201.18125	12.1375	1.7875
+ink	follow	0	-1	1	any	left	1828	286	200.76875	201.18125	11.425	1.7875
+ink	follow	0	-1	1	any	both	0	0			0.0	0.0
+ink	follow	0	-1	1	any	shor	0	0			0.0	0.0
+ink	follow	0	-1	1	any	begin	0	0			0.0	0.0
+ink	follow	1	1	0	unique	pair	0	0			0.0	0.0
+ink	follow	1	1	0	unique	carry	0	0			0.0	0.0
+ink	follow	1	1	0	unique	exact	0	0			0.0	0.0
+ink	follow	1	1	0	unique	left	0	0			0.0	0.0
+ink	follow	1	1	0	unique	both	0	0			0.0	0.0
+ink	follow	1	1	0	unique	shor	0	0			0.0	0.0
+ink	follow	1	1	0	unique	begin	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	pair	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	carry	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	exact	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	left	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	both	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	shor	0	0			0.0	0.0
+ink	follow	1	-1	0	unique	begin	0	0			0.0	0.0
+ink	follow	1	1	0	any	pair	0	0			0.0	0.0
+ink	follow	1	1	0	any	carry	0	0			0.0	0.0
+ink	follow	1	1	0	any	exact	0	0			0.0	0.0
+ink	follow	1	1	0	any	left	0	0			0.0	0.0
+ink	follow	1	1	0	any	both	0	0			0.0	0.0
+ink	follow	1	1	0	any	shor	0	0			0.0	0.0
+ink	follow	1	1	0	any	begin	0	0			0.0	0.0
+ink	follow	1	-1	0	any	pair	0	0			0.0	0.0
+ink	follow	1	-1	0	any	carry	0	0			0.0	0.0
+ink	follow	1	-1	0	any	exact	0	0			0.0	0.0
+ink	follow	1	-1	0	any	left	0	0			0.0	0.0
+ink	follow	1	-1	0	any	both	0	0			0.0	0.0
+ink	follow	1	-1	0	any	shor	0	0			0.0	0.0
+ink	follow	1	-1	0	any	begin	0	0			0.0	0.0
+ink	follow	1	1	1	unique	pair	486	0	290.40625		3.0375	0.0
+ink	follow	1	1	1	unique	carry	118	0	290.40625		0.7375	0.0
+ink	follow	1	1	1	unique	exact	200	0	291.63125		1.25	0.0
+ink	follow	1	1	1	unique	left	232	0	290.40625		1.45	0.0
+ink	follow	1	1	1	unique	both	0	0			0.0	0.0
+ink	follow	1	1	1	unique	shor	0	0			0.0	0.0
+ink	follow	1	1	1	unique	begin	0	0			0.0	0.0
+ink	follow	1	-1	1	unique	pair	658	172	290.38125	291.83125	4.1125	1.075
+ink	follow	1	-1	1	unique	carry	308	0	290.48125		1.925	0.0
+ink	follow	1	-1	1	unique	exact	278	84	290.38125	291.83125	1.7375	0.525
+ink	follow	1	-1	1	unique	left	310	56	290.38125	292.00625	1.9375	0.35
+ink	follow	1	-1	1	unique	both	0	0			0.0	0.0
+ink	follow	1	-1	1	unique	shor	0	0			0.0	0.0
+ink	follow	1	-1	1	unique	begin	0	0			0.0	0.0
+ink	follow	1	1	1	any	pair	2014	108	289.38125	292.84375	12.5875	0.675
+ink	follow	1	1	1	any	carry	1482	108	289.40625	292.84375	9.2625	0.675
+ink	follow	1	1	1	any	exact	1646	108	289.38125	292.84375	10.2875	0.675
+ink	follow	1	1	1	any	left	1552	108	289.38125	292.84375	9.7	0.675
+ink	follow	1	1	1	any	both	104	0	291.05625		0.65	0.0
+ink	follow	1	1	1	any	shor	104	0	291.05625		0.65	0.0
+ink	follow	1	1	1	any	begin	104	0	291.05625		0.65	0.0
+ink	follow	1	-1	1	any	pair	3440	464	286.94375	286.94375	21.5	2.9
+ink	follow	1	-1	1	any	carry	2290	270	290.48125	291.83125	14.3125	1.6875
+ink	follow	1	-1	1	any	exact	2870	368	286.94375	286.94375	17.9375	2.3
+ink	follow	1	-1	1	any	left	2476	340	286.94375	286.94375	15.475	2.125
+ink	follow	1	-1	1	any	both	106	70	286.94375	286.94375	0.6625	0.4375
+ink	follow	1	-1	1	any	shor	106	70	286.94375	286.94375	0.6625	0.4375
+ink	follow	1	-1	1	any	begin	106	70	286.94375	286.94375	0.6625	0.4375
+ink	follow	2	1	0	unique	pair	0	0			0.0	0.0
+ink	follow	2	1	0	unique	carry	0	0			0.0	0.0
+ink	follow	2	1	0	unique	exact	0	0			0.0	0.0
+ink	follow	2	1	0	unique	left	0	0			0.0	0.0
+ink	follow	2	1	0	unique	both	0	0			0.0	0.0
+ink	follow	2	1	0	unique	shor	0	0			0.0	0.0
+ink	follow	2	1	0	unique	begin	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	pair	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	carry	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	exact	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	left	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	both	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	shor	0	0			0.0	0.0
+ink	follow	2	-1	0	unique	begin	0	0			0.0	0.0
+ink	follow	2	1	0	any	pair	0	0			0.0	0.0
+ink	follow	2	1	0	any	carry	0	0			0.0	0.0
+ink	follow	2	1	0	any	exact	0	0			0.0	0.0
+ink	follow	2	1	0	any	left	0	0			0.0	0.0
+ink	follow	2	1	0	any	both	0	0			0.0	0.0
+ink	follow	2	1	0	any	shor	0	0			0.0	0.0
+ink	follow	2	1	0	any	begin	0	0			0.0	0.0
+ink	follow	2	-1	0	any	pair	0	0			0.0	0.0
+ink	follow	2	-1	0	any	carry	0	0			0.0	0.0
+ink	follow	2	-1	0	any	exact	0	0			0.0	0.0
+ink	follow	2	-1	0	any	left	0	0			0.0	0.0
+ink	follow	2	-1	0	any	both	0	0			0.0	0.0
+ink	follow	2	-1	0	any	shor	0	0			0.0	0.0
+ink	follow	2	-1	0	any	begin	0	0			0.0	0.0
+ink	follow	2	1	1	unique	pair	670	48	15.51875	16.79375	4.1875	0.3
+ink	follow	2	1	1	unique	carry	202	0	20.98125		1.2625	0.0
+ink	follow	2	1	1	unique	exact	504	48	15.51875	16.79375	3.15	0.3
+ink	follow	2	1	1	unique	left	520	18	15.51875	16.79375	3.25	0.1125
+ink	follow	2	1	1	unique	both	172	18	15.80625	16.79375	1.075	0.1125
+ink	follow	2	1	1	unique	shor	0	0			0.0	0.0
+ink	follow	2	1	1	unique	begin	0	0			0.0	0.0
+ink	follow	2	-1	1	unique	pair	714	76	15.85625	16.79375	4.4625	0.475
+ink	follow	2	-1	1	unique	carry	414	38	16.80625	16.80625	2.5875	0.2375
+ink	follow	2	-1	1	unique	exact	508	56	15.85625	16.80625	3.175	0.35
+ink	follow	2	-1	1	unique	left	390	46	15.85625	16.79375	2.4375	0.2875
+ink	follow	2	-1	1	unique	both	84	16	15.85625	16.80625	0.525	0.1
+ink	follow	2	-1	1	unique	shor	0	0			0.0	0.0
+ink	follow	2	-1	1	unique	begin	0	0			0.0	0.0
+ink	follow	2	1	1	any	pair	2590	226	15.51875	16.79375	16.1875	1.4125
+ink	follow	2	1	1	any	carry	1596	226	16.79375	16.79375	9.975	1.4125
+ink	follow	2	1	1	any	exact	2244	226	15.51875	16.79375	14.025	1.4125
+ink	follow	2	1	1	any	left	1896	70	15.51875	16.79375	11.85	0.4375
+ink	follow	2	1	1	any	both	456	36	15.80625	16.79375	2.85	0.225
+ink	follow	2	1	1	any	shor	434	36	15.80625	16.79375	2.7125	0.225
+ink	follow	2	1	1	any	begin	434	36	15.80625	16.79375	2.7125	0.225
+ink	follow	2	-1	1	any	pair	3168	338	15.51875	16.79375	19.8	2.1125
+ink	follow	2	-1	1	any	carry	2650	314	15.51875	16.79375	16.5625	1.9625
+ink	follow	2	-1	1	any	exact	2910	338	15.51875	16.79375	18.1875	2.1125
+ink	follow	2	-1	1	any	left	2642	258	15.51875	16.79375	16.5125	1.6125
+ink	follow	2	-1	1	any	both	414	36	15.80625	16.79375	2.5875	0.225
+ink	follow	2	-1	1	any	shor	242	18	16.41875	16.79375	1.5125	0.1125
+ink	follow	2	-1	1	any	begin	242	18	16.41875	16.79375	1.5125	0.1125
+ink	follow	3	1	0	unique	pair	0	0			0.0	0.0
+ink	follow	3	1	0	unique	carry	0	0			0.0	0.0
+ink	follow	3	1	0	unique	exact	0	0			0.0	0.0
+ink	follow	3	1	0	unique	left	0	0			0.0	0.0
+ink	follow	3	1	0	unique	both	0	0			0.0	0.0
+ink	follow	3	1	0	unique	shor	0	0			0.0	0.0
+ink	follow	3	1	0	unique	begin	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	pair	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	carry	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	exact	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	left	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	both	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	shor	0	0			0.0	0.0
+ink	follow	3	-1	0	unique	begin	0	0			0.0	0.0
+ink	follow	3	1	0	any	pair	0	0			0.0	0.0
+ink	follow	3	1	0	any	carry	0	0			0.0	0.0
+ink	follow	3	1	0	any	exact	0	0			0.0	0.0
+ink	follow	3	1	0	any	left	0	0			0.0	0.0
+ink	follow	3	1	0	any	both	0	0			0.0	0.0
+ink	follow	3	1	0	any	shor	0	0			0.0	0.0
+ink	follow	3	1	0	any	begin	0	0			0.0	0.0
+ink	follow	3	-1	0	any	pair	0	0			0.0	0.0
+ink	follow	3	-1	0	any	carry	0	0			0.0	0.0
+ink	follow	3	-1	0	any	exact	0	0			0.0	0.0
+ink	follow	3	-1	0	any	left	0	0			0.0	0.0
+ink	follow	3	-1	0	any	both	0	0			0.0	0.0
+ink	follow	3	-1	0	any	shor	0	0			0.0	0.0
+ink	follow	3	-1	0	any	begin	0	0			0.0	0.0
+ink	follow	3	1	1	unique	pair	766	0	105.70625		4.7875	0.0
+ink	follow	3	1	1	unique	carry	148	0	110.05625		0.925	0.0
+ink	follow	3	1	1	unique	exact	566	0	105.70625		3.5375	0.0
+ink	follow	3	1	1	unique	left	520	0	105.70625		3.25	0.0
+ink	follow	3	1	1	unique	both	0	0			0.0	0.0
+ink	follow	3	1	1	unique	shor	0	0			0.0	0.0
+ink	follow	3	1	1	unique	begin	0	0			0.0	0.0
+ink	follow	3	-1	1	unique	pair	488	0	105.38125		3.05	0.0
+ink	follow	3	-1	1	unique	carry	138	0	114.43125		0.8625	0.0
+ink	follow	3	-1	1	unique	exact	300	0	106.05625		1.875	0.0
+ink	follow	3	-1	1	unique	left	408	0	105.38125		2.55	0.0
+ink	follow	3	-1	1	unique	both	4	0	106.20625		0.025	0.0
+ink	follow	3	-1	1	unique	shor	0	0			0.0	0.0
+ink	follow	3	-1	1	unique	begin	0	0			0.0	0.0
+ink	follow	3	1	1	any	pair	2778	254	105.36875	106.76875	17.3625	1.5875
+ink	follow	3	1	1	any	carry	1422	138	107.49375	107.49375	8.8875	0.8625
+ink	follow	3	1	1	any	exact	2492	254	105.36875	106.76875	15.575	1.5875
+ink	follow	3	1	1	any	left	1902	118	105.36875	106.76875	11.8875	0.7375
+ink	follow	3	1	1	any	both	92	56	106.20625	107.95625	0.575	0.35
+ink	follow	3	1	1	any	shor	92	56	106.20625	107.95625	0.575	0.35
+ink	follow	3	1	1	any	begin	92	56	106.20625	107.95625	0.575	0.35
+ink	follow	3	-1	1	any	pair	2390	60	105.36875	108.16875	14.9375	0.375
+ink	follow	3	-1	1	any	carry	2142	38	105.36875	113.06875	13.3875	0.2375
+ink	follow	3	-1	1	any	exact	2134	60	105.36875	108.16875	13.3375	0.375
+ink	follow	3	-1	1	any	left	1860	60	105.36875	108.16875	11.625	0.375
+ink	follow	3	-1	1	any	both	26	22	106.20625	108.16875	0.1625	0.1375
+ink	follow	3	-1	1	any	shor	26	22	106.20625	108.16875	0.1625	0.1375
+ink	follow	3	-1	1	any	begin	26	22	106.20625	108.16875	0.1625	0.1375
+ink	fixed	0	1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	left	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	both	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	0	1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	left	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	both	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	0	-1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	0	1	0	any	pair	0	0			0.0	0.0
+ink	fixed	0	1	0	any	carry	0	0			0.0	0.0
+ink	fixed	0	1	0	any	exact	0	0			0.0	0.0
+ink	fixed	0	1	0	any	left	0	0			0.0	0.0
+ink	fixed	0	1	0	any	both	0	0			0.0	0.0
+ink	fixed	0	1	0	any	shor	0	0			0.0	0.0
+ink	fixed	0	1	0	any	begin	0	0			0.0	0.0
+ink	fixed	0	-1	0	any	pair	140	31	37.43125	139.13125	0.875	0.2
+ink	fixed	0	-1	0	any	carry	0	0			0.0	0.0
+ink	fixed	0	-1	0	any	exact	140	31	37.43125	139.13125	0.875	0.2
+ink	fixed	0	-1	0	any	left	32	11	321.98125	321.98125	0.2	0.075
+ink	fixed	0	-1	0	any	both	32	11	321.98125	321.98125	0.2	0.075
+ink	fixed	0	-1	0	any	shor	12	0	327.90625		0.075	0.0
+ink	fixed	0	-1	0	any	begin	0	0			0.0	0.0
+ink	fixed	0	1	1	unique	pair	270	22	36.10625	160.53125	1.6875	0.1375
+ink	fixed	0	1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	0	1	1	unique	exact	102	22	36.10625	160.53125	0.6375	0.1375
+ink	fixed	0	1	1	unique	left	114	4	160.60625	160.60625	0.7125	0.025
+ink	fixed	0	1	1	unique	both	8	4	160.60625	160.60625	0.05	0.025
+ink	fixed	0	1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	0	1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	0	-1	1	unique	pair	70	18	36.04375	43.50625	0.4375	0.1125
+ink	fixed	0	-1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	0	-1	1	unique	exact	70	18	36.04375	43.50625	0.4375	0.1125
+ink	fixed	0	-1	1	unique	left	0	0			0.0	0.0
+ink	fixed	0	-1	1	unique	both	0	0			0.0	0.0
+ink	fixed	0	-1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	0	-1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	0	1	1	any	pair	5846	375	2.51875	36.25625	36.5375	2.35
+ink	fixed	0	1	1	any	carry	0	0			0.0	0.0
+ink	fixed	0	1	1	any	exact	5846	375	2.51875	36.25625	36.5375	2.35
+ink	fixed	0	1	1	any	left	2312	182	2.51875	96.53125	14.45	1.1375
+ink	fixed	0	1	1	any	both	2274	182	2.51875	96.53125	14.2125	1.1375
+ink	fixed	0	1	1	any	shor	2058	170	2.51875	96.53125	12.8625	1.0625
+ink	fixed	0	1	1	any	begin	742	100	2.51875	96.53125	4.6375	0.625
+ink	fixed	0	-1	1	any	pair	2982	211	3.49375	43.50625	18.6375	1.325
+ink	fixed	0	-1	1	any	carry	510	0	16.91875		3.1875	0.0
+ink	fixed	0	-1	1	any	exact	2936	211	3.49375	43.50625	18.35	1.325
+ink	fixed	0	-1	1	any	left	1423	63	17.03125	126.10625	8.9	0.4
+ink	fixed	0	-1	1	any	both	1423	63	17.03125	126.10625	8.9	0.4
+ink	fixed	0	-1	1	any	shor	1307	32	17.03125	126.10625	8.175	0.2
+ink	fixed	0	-1	1	any	begin	340	12	23.28125	126.10625	2.125	0.075
+ink	fixed	1	1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	left	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	both	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	1	1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	left	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	both	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	1	-1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	1	1	0	any	pair	0	0			0.0	0.0
+ink	fixed	1	1	0	any	carry	0	0			0.0	0.0
+ink	fixed	1	1	0	any	exact	0	0			0.0	0.0
+ink	fixed	1	1	0	any	left	0	0			0.0	0.0
+ink	fixed	1	1	0	any	both	0	0			0.0	0.0
+ink	fixed	1	1	0	any	shor	0	0			0.0	0.0
+ink	fixed	1	1	0	any	begin	0	0			0.0	0.0
+ink	fixed	1	-1	0	any	pair	130	0	139.98125		0.8125	0.0
+ink	fixed	1	-1	0	any	carry	0	0			0.0	0.0
+ink	fixed	1	-1	0	any	exact	130	0	139.98125		0.8125	0.0
+ink	fixed	1	-1	0	any	left	96	0	329.70625		0.6	0.0
+ink	fixed	1	-1	0	any	both	96	0	329.70625		0.6	0.0
+ink	fixed	1	-1	0	any	shor	96	0	329.70625		0.6	0.0
+ink	fixed	1	-1	0	any	begin	0	0			0.0	0.0
+ink	fixed	1	1	1	unique	pair	6	0	279.41875		0.0375	0.0
+ink	fixed	1	1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	1	1	1	unique	exact	6	0	279.41875		0.0375	0.0
+ink	fixed	1	1	1	unique	left	6	0	279.41875		0.0375	0.0
+ink	fixed	1	1	1	unique	both	0	0			0.0	0.0
+ink	fixed	1	1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	1	1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	1	-1	1	unique	pair	124	20	33.98125	270.73125	0.775	0.125
+ink	fixed	1	-1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	1	-1	1	unique	exact	124	20	33.98125	270.73125	0.775	0.125
+ink	fixed	1	-1	1	unique	left	32	0	63.45625		0.2	0.0
+ink	fixed	1	-1	1	unique	both	32	0	63.45625		0.2	0.0
+ink	fixed	1	-1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	1	-1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	1	1	1	any	pair	6244	525	7.70625	22.86875	39.025	3.2875
+ink	fixed	1	1	1	any	carry	0	0			0.0	0.0
+ink	fixed	1	1	1	any	exact	6244	525	7.70625	22.86875	39.025	3.2875
+ink	fixed	1	1	1	any	left	2456	259	7.80625	22.86875	15.35	1.6125
+ink	fixed	1	1	1	any	both	2418	259	7.80625	22.86875	15.1125	1.6125
+ink	fixed	1	1	1	any	shor	2122	153	7.80625	22.86875	13.2625	0.95
+ink	fixed	1	1	1	any	begin	706	74	22.86875	22.86875	4.4125	0.4625
+ink	fixed	1	-1	1	any	pair	3480	94	8.06875	270.26875	21.75	0.5875
+ink	fixed	1	-1	1	any	carry	0	0			0.0	0.0
+ink	fixed	1	-1	1	any	exact	3480	94	8.06875	270.26875	21.75	0.5875
+ink	fixed	1	-1	1	any	left	1249	0	8.06875		7.8125	0.0
+ink	fixed	1	-1	1	any	both	1249	0	8.06875		7.8125	0.0
+ink	fixed	1	-1	1	any	shor	1181	0	8.06875		7.3875	0.0
+ink	fixed	1	-1	1	any	begin	505	0	8.06875		3.1625	0.0
+ink	fixed	2	1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	left	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	both	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	2	1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	left	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	both	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	2	-1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	2	1	0	any	pair	0	0			0.0	0.0
+ink	fixed	2	1	0	any	carry	0	0			0.0	0.0
+ink	fixed	2	1	0	any	exact	0	0			0.0	0.0
+ink	fixed	2	1	0	any	left	0	0			0.0	0.0
+ink	fixed	2	1	0	any	both	0	0			0.0	0.0
+ink	fixed	2	1	0	any	shor	0	0			0.0	0.0
+ink	fixed	2	1	0	any	begin	0	0			0.0	0.0
+ink	fixed	2	-1	0	any	pair	160	0	133.81875		1.0	0.0
+ink	fixed	2	-1	0	any	carry	0	0			0.0	0.0
+ink	fixed	2	-1	0	any	exact	160	0	133.81875		1.0	0.0
+ink	fixed	2	-1	0	any	left	0	0			0.0	0.0
+ink	fixed	2	-1	0	any	both	0	0			0.0	0.0
+ink	fixed	2	-1	0	any	shor	0	0			0.0	0.0
+ink	fixed	2	-1	0	any	begin	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	pair	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	exact	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	left	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	both	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	2	1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	2	-1	1	unique	pair	106	10	27.71875	27.73125	0.6625	0.0625
+ink	fixed	2	-1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	2	-1	1	unique	exact	106	10	27.71875	27.73125	0.6625	0.0625
+ink	fixed	2	-1	1	unique	left	6	0	202.46875		0.0375	0.0
+ink	fixed	2	-1	1	unique	both	0	0			0.0	0.0
+ink	fixed	2	-1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	2	-1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	2	1	1	any	pair	7334	1210	3.16875	7.83125	45.8375	7.5625
+ink	fixed	2	1	1	any	carry	0	0			0.0	0.0
+ink	fixed	2	1	1	any	exact	7334	1210	3.16875	7.83125	45.8375	7.5625
+ink	fixed	2	1	1	any	left	3646	842	3.33125	7.83125	22.7875	5.2625
+ink	fixed	2	1	1	any	both	3596	842	3.33125	7.83125	22.475	5.2625
+ink	fixed	2	1	1	any	shor	2610	530	3.33125	12.84375	16.3125	3.3125
+ink	fixed	2	1	1	any	begin	1034	326	12.84375	12.84375	6.4625	2.0375
+ink	fixed	2	-1	1	any	pair	3552	160	13.89375	27.73125	22.2	1.0
+ink	fixed	2	-1	1	any	carry	90	0	202.46875		0.5625	0.0
+ink	fixed	2	-1	1	any	exact	3552	160	13.89375	27.73125	22.2	1.0
+ink	fixed	2	-1	1	any	left	786	36	83.50625	223.33125	4.9125	0.225
+ink	fixed	2	-1	1	any	both	768	36	83.50625	223.33125	4.8	0.225
+ink	fixed	2	-1	1	any	shor	668	0	83.50625		4.175	0.0
+ink	fixed	2	-1	1	any	begin	560	0	88.01875		3.5	0.0
+ink	fixed	3	1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	left	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	both	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	3	1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	pair	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	carry	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	exact	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	left	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	both	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	shor	0	0			0.0	0.0
+ink	fixed	3	-1	0	unique	begin	0	0			0.0	0.0
+ink	fixed	3	1	0	any	pair	0	0			0.0	0.0
+ink	fixed	3	1	0	any	carry	0	0			0.0	0.0
+ink	fixed	3	1	0	any	exact	0	0			0.0	0.0
+ink	fixed	3	1	0	any	left	0	0			0.0	0.0
+ink	fixed	3	1	0	any	both	0	0			0.0	0.0
+ink	fixed	3	1	0	any	shor	0	0			0.0	0.0
+ink	fixed	3	1	0	any	begin	0	0			0.0	0.0
+ink	fixed	3	-1	0	any	pair	94	0	41.74375		0.5875	0.0
+ink	fixed	3	-1	0	any	carry	0	0			0.0	0.0
+ink	fixed	3	-1	0	any	exact	94	0	41.74375		0.5875	0.0
+ink	fixed	3	-1	0	any	left	0	0			0.0	0.0
+ink	fixed	3	-1	0	any	both	0	0			0.0	0.0
+ink	fixed	3	-1	0	any	shor	0	0			0.0	0.0
+ink	fixed	3	-1	0	any	begin	0	0			0.0	0.0
+ink	fixed	3	1	1	unique	pair	258	24	1.66875	293.08125	1.6125	0.15
+ink	fixed	3	1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	3	1	1	unique	exact	164	0	1.66875		1.025	0.0
+ink	fixed	3	1	1	unique	left	180	24	1.66875	293.08125	1.125	0.15
+ink	fixed	3	1	1	unique	both	8	0	192.68125		0.05	0.0
+ink	fixed	3	1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	3	1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	3	-1	1	unique	pair	130	42	1.66875	211.44375	0.8125	0.2625
+ink	fixed	3	-1	1	unique	carry	0	0			0.0	0.0
+ink	fixed	3	-1	1	unique	exact	68	18	1.66875	292.84375	0.425	0.1125
+ink	fixed	3	-1	1	unique	left	26	18	1.66875	292.84375	0.1625	0.1125
+ink	fixed	3	-1	1	unique	both	8	0	1.66875		0.05	0.0
+ink	fixed	3	-1	1	unique	shor	0	0			0.0	0.0
+ink	fixed	3	-1	1	unique	begin	0	0			0.0	0.0
+ink	fixed	3	1	1	any	pair	5632	324	1.55625	57.38125	35.2	2.025
+ink	fixed	3	1	1	any	carry	0	0			0.0	0.0
+ink	fixed	3	1	1	any	exact	5632	324	1.55625	57.38125	35.2	2.025
+ink	fixed	3	1	1	any	left	3016	144	1.55625	92.80625	18.85	0.9
+ink	fixed	3	1	1	any	both	2952	144	1.55625	92.80625	18.45	0.9
+ink	fixed	3	1	1	any	shor	2710	140	1.55625	96.33125	16.9375	0.875
+ink	fixed	3	1	1	any	begin	1244	0	1.55625		7.775	0.0
+ink	fixed	3	-1	1	any	pair	3258	70	1.66875	92.80625	20.3625	0.4375
+ink	fixed	3	-1	1	any	carry	0	0			0.0	0.0
+ink	fixed	3	-1	1	any	exact	3258	70	1.66875	92.80625	20.3625	0.4375
+ink	fixed	3	-1	1	any	left	940	24	1.66875	191.34375	5.875	0.15
+ink	fixed	3	-1	1	any	both	910	24	1.66875	191.34375	5.6875	0.15
+ink	fixed	3	-1	1	any	shor	882	24	1.66875	191.34375	5.5125	0.15
+ink	fixed	3	-1	1	any	begin	116	0	1.66875		0.725	0.0

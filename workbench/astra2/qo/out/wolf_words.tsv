@@ -1,0 +1,11 @@
+number	word	start	source	moves	end
+1	daiin	1	ub	d|aiin	51
+2	sheeal	51	hlr	she|e|al	5
+3	qokeedy	5	ealluf	qo|k|e|e|d|y	31
+4	qokeedy	31	oalluf	qo|k|e|e|d|y	31
+5	qokeedy	31	oalluf	qo|k|e|e|d|y	31
+6	qotey	31	oelf	qo|t|e|y	43
+7	qokeey	43	mallf	qo|k|e|e|y	49
+8	qokeey	49	gallf	qo|k|e|e|y	49
+9	otedy	49	ieluf	o|t|e|d|y	46
+10	qotaiin	46	heb	qo|t|aiin	33

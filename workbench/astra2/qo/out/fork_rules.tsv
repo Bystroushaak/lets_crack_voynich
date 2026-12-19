@@ -1,0 +1,117 @@
+test	maximum	k_reset	after_q	route	extra	control	passes	one_cutting
+same_side	2	0	common	q/o	kal	288	0	
+same_side	2	0	common	q/o	kals	288	0	
+same_side	2	0	common	q/o	ke	288	0	
+same_side	2	0	common	q/o	ked	288	0	
+same_side	2	0	common	q/o	kedam	288	0	
+same_side	2	0	common	q/o	kee	288	0	
+same_side	2	0	common	q/o	keeo	288	0	
+same_side	2	0	common	q/o	keeod	288	0	
+same_side	2	0	common	q/o	keeol	288	0	
+same_side	2	0	common	q/o	kees	288	0	
+same_side	2	0	common	q/o	key	288	0	
+same_side	2	0	common	q/o	ky	288	0	
+same_side	2	0	common	qo	kal	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	kals	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	ke	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	ked	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	kedam	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	kee	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	keeo	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	keeod	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	keeol	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	kees	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	key	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side	2	0	common	qo	ky	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	q/o	kal	288	0	
+same_side_by_cut	2	0	by_cut	q/o	kals	288	0	
+same_side_by_cut	2	0	by_cut	q/o	ke	288	0	
+same_side_by_cut	2	0	by_cut	q/o	ked	288	0	
+same_side_by_cut	2	0	by_cut	q/o	kedam	288	0	
+same_side_by_cut	2	0	by_cut	q/o	kee	288	0	
+same_side_by_cut	2	0	by_cut	q/o	keeo	288	0	
+same_side_by_cut	2	0	by_cut	q/o	keeod	288	0	
+same_side_by_cut	2	0	by_cut	q/o	keeol	288	0	
+same_side_by_cut	2	0	by_cut	q/o	kees	288	0	
+same_side_by_cut	2	0	by_cut	q/o	key	288	0	
+same_side_by_cut	2	0	by_cut	q/o	ky	288	0	
+same_side_by_cut	2	0	by_cut	qo	kal	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	kals	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	ke	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	ked	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	kedam	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	kee	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	keeo	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	keeod	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	keeol	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	kees	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	key	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_by_cut	2	0	by_cut	qo	ky	288	16	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_whole	3	0	common	q/o	ke	1200	256	qo/k/ch/e/y/q/e/k/ch/d/y  qok/ch/e/y/qo/k/aiin
+same_side_whole	3	0	common	qo	ke	1200	288	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_history	2	0	unshared	q/o	ke	512	512	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_history	2	0	unshared	qo	ke	512	512	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_first_changed	2	0	common	q/o	ke	152	4	qo/k/ch/e/y/qo/k/ch/d/y  qo/k/ch/e/y/qo/k/aiin
+same_side_first_changed	2	0	common	qo	ke	152	4	q/o/k/ch/e/y/q/o/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin
+same_side_second_changed	2	0	common	q/o	ke	624	32	qo/k/ch/e/y/q/e/k/ch/d/y  qo/k/ch/e/y/q/o/ke/d/y
+same_side_second_changed	2	0	common	qo	ke	624	32	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/e/d/y
+direct_only	2	0	common	q/o	kal	2	2	q/k/o/r
+direct_only	2	0	common	q/o	kals	2	2	q/k/o/r
+direct_only	2	0	common	q/o	ke	2	2	q/k/o/r
+direct_only	2	0	common	q/o	ked	2	2	q/k/o/r
+direct_only	2	0	common	q/o	kedam	2	2	q/k/o/r
+direct_only	2	0	common	q/o	kee	2	2	q/k/o/r
+direct_only	2	0	common	q/o	keeo	2	2	q/k/o/r
+direct_only	2	0	common	q/o	keeod	2	2	q/k/o/r
+direct_only	2	0	common	q/o	keeol	2	2	q/k/o/r
+direct_only	2	0	common	q/o	kees	2	2	q/k/o/r
+direct_only	2	0	common	q/o	key	2	2	q/k/o/r
+direct_only	2	0	common	q/o	ky	2	2	q/k/o/r
+direct_only	2	0	common	qo	kal	2	0	
+direct_only	2	0	common	qo	kals	2	0	
+direct_only	2	0	common	qo	ke	2	0	
+direct_only	2	0	common	qo	ked	2	0	
+direct_only	2	0	common	qo	kedam	2	0	
+direct_only	2	0	common	qo	kee	2	0	
+direct_only	2	0	common	qo	keeo	2	0	
+direct_only	2	0	common	qo	keeod	2	0	
+direct_only	2	0	common	qo	keeol	2	0	
+direct_only	2	0	common	qo	kees	2	0	
+direct_only	2	0	common	qo	key	2	0	
+direct_only	2	0	common	qo	ky	2	0	
+two_only	2	0	common	q/o	ke	64	32	qo/k/ch/e/y/q/e/k/ch/d/y  q/k/o/r
+two_only	2	0	common	qo	ke	64	0	
+all_three	2	0	common	q/o	ke	576	0	
+all_three	2	0	common	qo	ke	576	0	
+all_three_by_cut	2	0	by_cut	q/o	ke	576	0	
+all_three_by_cut	2	0	by_cut	qo	ke	576	32	q/o/k/ch/e/y/q/e/k/ch/d/y  q/o/k/ch/e/y/q/o/k/aiin  q/k/o/r
+other_sides	4	1	common	q/o	kal	28	0	
+other_sides	4	1	common	q/o	kals	28	0	
+other_sides	4	1	common	q/o	ke	28	0	
+other_sides	4	1	common	q/o	ked	28	0	
+other_sides	4	1	common	q/o	kedam	28	0	
+other_sides	4	1	common	q/o	kee	28	0	
+other_sides	4	1	common	q/o	keeo	28	0	
+other_sides	4	1	common	q/o	keeod	28	0	
+other_sides	4	1	common	q/o	keeol	28	0	
+other_sides	4	1	common	q/o	kees	28	0	
+other_sides	4	1	common	q/o	key	28	0	
+other_sides	4	1	common	q/o	ky	28	0	
+other_sides	4	1	common	qo	kal	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	kals	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	ke	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	ked	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	kedam	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	kee	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	keeo	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	keeod	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	keeol	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	kees	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	key	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides	4	1	common	qo	ky	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides_by_cut	4	1	by_cut	q/o	ke	28	0	
+other_sides_by_cut	4	1	by_cut	qo	ke	28	28	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+other_sides_free_k	4	0	common	q/o	ke	168	112	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/qo/k/a/m
+other_sides_free_k	4	0	common	qo	ke	168	112	o/k/ch/d/y/q/e/k/e/d/y  o/k/ch/d/y/q/o/k/a/m
+both_pairs	4	1	common	q/o	ke	3360	0	
+both_pairs	4	1	common	qo	ke	3360	0	

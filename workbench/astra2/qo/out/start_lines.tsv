@@ -1,0 +1,10 @@
+sample	key	total	success	longest	longest_part
+zl	ends	1932	1	1	6
+zl	second	1932	1	1	6
+zl	all	1932	1	1	6
+agreement	ends	1120	0	0	6
+agreement	second	1120	0	0	6
+agreement	all	1120	1	1	6
+it	ends	3355	1	1	6
+it	second	3355	1	1	6
+it	all	3355	1	1	6

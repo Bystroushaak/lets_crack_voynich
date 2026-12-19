@@ -1,0 +1,217 @@
+inventory	mode	line	start	words	forced
+17	q	f2r.10	1	qoky cholaiin shol sheky daiin	q-4-sh
+17	q	f5v.3	1	qotcho ytor daiin daiin otchor	q-2-y
+17	q	f7r.4	1	qokcho cho lochey daiin	q-2-ch
+17	q	f10r.8	1	qotchor chor otol chol cholor	q-5-ch
+17	q	f10v.2	6	qot chodaiin	q-2-ch
+17	q	f11r.7	1	qotchy okchol	q-2-o
+17	q	f13r.6	4	qotchol okchy okchor	q-2-o
+17	q	f15r.2	2	qokchor oly	q-2-o
+17	q	f18v.9	3	qokchy ytol doky dy	q-3-d
+17	q	f19r.1	3	qotshy dy tchy	q-2-d
+17	q	f21r.2	5	qotchol oteos sheey	q-2-o
+17	q	f21r.5	7	qotcheol okeoaiin	q-2-o
+17	q	f22r.5	3	qokchy dar daiin chor oldor oky	q-4-ch
+17	q	f22v.14	1	qotchy olshly shol daiin	q-2-o
+17	q	f23r.9	8	qokeees y oly	q-3-o
+17	q	f25v.4	2	qokcho shol daiin	q-3-d
+17	q	f29v.7	1	qotcho kchor daiin ykaiin dy	q-5-d
+17	q	f29v.12	1	qekeochor otchey	q-2-o
+17	q	f30r.9	2	qochar chol keeaiin	q-3-k
+17	q	f31r.12	1	qoaiin yches okedy sheey chedaiin	q-3-o
+17	q	f34r.5	1	qoteedy shedy shedy ol	q-2-sh
+17	q	f35r.14	4	qotchy otchor daiin	q-2-o
+17	q	f40r.4	5	qokol okaiin okar oky okoldy ol	q-6-o
+17	q	f40v.11	2	qokol chedy dalor	q-3-d
+17	q	f41v.4	3	qokeody oleeol lkedy	q-3-l
+17	q	f41v.6	8	qokal or oteody	q-3-o
+17	q	f44r.10	1	qokchor okchy	q-2-o
+17	q	f46r.1	2	qotedy chety dy	q-3-d
+17	q	f46v.6	5	qotedy sheedy	q-2-sh
+17	q	f49v.48	1	qotcheol chey chor chokaly chor	q-4-ch
+17	q	f52r.4	4	qotchy oty dar oty dam	q-2-o
+17	q	f52v.8	3	qokeey s ol	q-3-o
+17	q	f58v.18	9	qoaiin aral	q-2-a
+17	q	f58v.19	4	qokor olkam cheol dar chokeey okalchy	q-5-ch
+17	q	f58v.32	4	qokey ky ykar cheal otal kol	q-4-ch
+17	q	f65v.6	1	qo ytchey	q-2-y
+17	q	f66v.12	1	qekar okedy cheky dal chekal	q-2-o
+17	q	f67r2.74	2	qokeeody cheos oeeos	q-3-o
+17	q	f75r.44	4	qokedy otedy okoldy otar otam olaiin	q-3-o
+17	q	f75v.7	2	qokal dal ol chety lchdy	q-5-l
+17	q	f75v.40	5	qol ol sheedy cheey	q-2-o
+17	q	f76r.6	7	qokedy sheey okees al al	q-4-a
+17	q	f76r.43	4	qokar sheeoldy chol oly chaly lol chdy	q-3-ch
+17	q	f77r.40	6	qotaiin shody	q-2-sh
+17	q	f78r.4	2	qokedy shedy tchedy otar olkedy dam	q-4-o
+17	q	f78r.8	4	qokedy shedy ykedy shedy	q-4-sh
+17	q	f78r.10	3	qokeedy otedy otal tedy otey	q-3-o
+17	q	f78r.24	1	qokeedy kedy	q-2-k
+17	q	f78r.28	3	qokeedy kchol tchal	q-2-k
+17	q	f78v.3	3	qolshedy okedy dol	q-3-d
+17	q	f78v.11	3	qol okeey ykal ol chdy	q-2-o
+17	q	f78v.18	7	qol oteedy	q-2-o
+17	q	f79r.15	1	qokl shey	q-2-sh
+17	q	f79r.29	4	qokal olor okchd dchol dchy oly	q-4-d
+17	q	f79r.32	3	qoteedy okaiin ol	q-3-o
+17	q	f79v.8	2	qotey okedy tedyol sheedy	q-3-t
+17	q	f79v.16	3	qol olkshey	q-2-o
+17	q	f79v.16	7	qol okaiin oly	q-2-o
+17	q	f80r.26	5	qol olcheedy	q-2-o
+17	q	f80v.18	2	qol okaiin olkedy or	q-2-o
+17	q	f81r.22	3	qol ol daiin ol	q-2-o
+17	q	f81v.12	1	qol ol chdy shedy	q-2-o
+17	q	f81v.12	5	qokedy ytedy chetedy lkedey ytedy	q-5-y
+17	q	f81v.25	2	qotedy shol chedy	q-2-sh
+17	q	f82v.5	4	qokedal shol	q-2-sh
+17	q	f82v.16	1	qokedy lchey cheey raiin shes	q-5-sh
+17	q	f82v.25	4	qoty ral tchdarol sheytchdy	q-4-sh
+17	q	f83v.12	3	qoeeo lldar cheey	q-2-l
+17	q	f84r.31	10	qoky chedy daiin	q-3-d
+17	q	f84v.22	5	qokedy kchdy okedy okey dy okedy olshdy	q-2-k
+17	q	f84v.26	4	qol otedy olchedy	q-2-o
+17	q	f84v.33	3	qokedy chey dar okey okeshy olchy	q-3-d
+17	q	f84v.38	2	qokeedy okedy dolor ol chedy oteol olol	q-6-o
+17	q	f85r1.3	7	qokchdy otedy cheol saiin otedam	q-3-ch
+17	q	f86v6.3	1	qolchy olkeedy chdal	q-3-ch
+17	q	f86v6.3	8	qokchdy chdal okar chdy otaiin	q-5-o
+17	q	f88v.16	5	qoky chees cheody	q-3-ch
+17	q	f89r1.21	5	qokchy ykchdy otcham ol	q-3-o
+17	q	f89r2.14	14	qokol okeey dal cheeody	q-3-d
+17	q	f89v1.7	1	qokey daiin cheey	q-3-ch
+17	q	f89v1.10	5	qokol daiin chekal	q-3-ch
+17	q	f89v1.18	7	qoeey saiin ols chokaiin	q-4-ch
+17	q	f89v1.19	5	qotchy okol ycheo	q-2-o
+17	q	f94r.8	2	qokaiin ykal chdy	q-3-ch
+17	q	f99r.42	4	qokeeey chs chey	q-3-ch
+17	q	f99r.50	1	qokeeo okeey	q-2-o
+17	q	f100r.25	2	qkeeody chol daiin	q-3-d
+17	q	f101r.9	3	qokcheol ykeor dar ol otechy ykeor dor aiin	q-3-d
+17	q	f101v.27	19	qokeey daiin cheodam	q-3-ch
+17	q	f103r.43	7	qokal sheedy okeshedy shokey	q-3-o
+17	q	f103v.3	8	qoty shdy okeedy	q-3-o
+17	q	f104r.5	3	qoshedy ol chl ol	q-4-o
+17	q	f105v.37	4	qoeeo lkaiin	q-2-l
+17	q	f107v.2	6	qokedy otal chedy oteos aiin otar	q-6-o
+17	q	f108r.2	4	qokeor shedy otal otaiin otedy	q-3-o
+17	q	f108r.12	6	qokaiin chlam okaiin okal	q-3-o
+17	q	f108r.26	8	qokedy otaiin otedar chalkeedy	q-3-o
+17	q	f108r.30	5	qokedy okchedy saiin	q-3-s
+17	q	f108r.40	4	qokeedy okeeom cheykeeed chol	q-4-ch
+17	q	f108v.2	9	qokeedar araiin okam	q-2-a
+17	q	f108v.51	2	qokeeo okeey	q-2-o
+17	q	f111r.10	4	qokear ochey reeey	q-3-r
+17	q	f111v.6	5	qokeey lkeey chol	q-3-ch
+17	q	f113r.38	3	qoteey daiin okchedy sheos aiin	q-4-sh
+17	q	f114v.2	2	qoteody choddy otol chedal	q-4-ch
+17	q	f114v.23	5	qotchdar cheeos olteody otoydy	q-2-ch
+17	q	f115r.20	6	qoky chor al alor cheey	q-5-ch
+17	q	f115r.24	2	qokeol or ar aiin cheey	q-3-a
+17	q	f115r.40	5	qokl sheedy	q-2-sh
+17	q	f115v.27	5	qot cheody lor aiin oteed chkal kchetam	q-2-ch
+17	q	f116r.49	6	qol or cheey	q-2-o
+17	qo	f2r.8	3	qoy s shol	qo-2-s
+17	qo	f5v.3	7	qo darchor	qo-2-d
+17	qo	f6r.7	2	qodaiin cho s chol okaiin	qo-3-s
+17	qo	f7v.3	1	qokchy dykchy chkeey kshy ky ty dor cheey	qo-6-t
+17	qo	f19v.8	3	qo dchol	qo-2-d
+17	qo	f22r.11	3	qokchy oky otoldy yty dol or	qo-5-d
+17	qo	f22v.8	3	qokol daiin dam	qo-3-d
+17	qo	f25r.3	2	qotshy cheesees sheear s	qo-2-ch
+17	qo	f25v.5	5	qochol dol cho daiin daiin	qo-5-d
+17	qo	f29r.9	2	qor chey kor cheod ychom	qo-4-ch
+17	qo	f30r.9	2	qochar chol keeaiin	qo-3-k
+17	qo	f31r.2	4	qokees s aiin	qo-2-s
+17	qo	f31r.8	2	qokedy cheol cheod	qo-3-ch
+17	qo	f31r.12	1	qoaiin yches okedy sheey chedaiin	qo-5-ch
+17	qo	f33r.2	2	qokar cheky okaldy	qo-3-o
+17	qo	f35v.11	1	qotcheeaiin chodaiin	qo-2-ch
+17	qo	f37v.16	1	qotor daiin chotaiin	qo-2-d
+17	qo	f38v.3	1	qokeey keor daiin okey keey daiin	qo-4-o
+17	qo	f41r.9	1	qokeedy okedy chekedy chedy	qo-3-ch
+17	qo	f46r.5	7	qotsheod ytedy ytey cheor	qo-3-y
+17	qo	f48r.3	6	qoteo l kedy dol	qo-3-k
+17	qo	f49r.2	6	qo dor daiin	qo-2-d
+17	qo	f49v.36	1	qotcho cheol chol	qo-2-ch
+17	qo	f50r.4	5	qokaiin or ar alol keodaiin	qo-3-a
+17	qo	f50r.7	2	qotal kaiin otaiin otal she kar	qo-3-o
+17	qo	f52r.6	3	qodal dy chokam otchordy	qo-4-o
+17	qo	f58r.9	4	qoar aiin arary sheey daiin	qo-4-sh
+17	qo	f58v.9	6	qokaiinos orcheey olaly	qo-2-o
+17	qo	f58v.23	7	qokalar dal	qo-2-d
+17	qo	f76v.23	4	qokol shedy shedy chedy	qo-3-sh
+17	qo	f77r.22	1	qoteedy al lchedy r	qo-4-r
+17	qo	f77r.44	5	qokear cheey loly dy	qo-3-l
+17	qo	f77r.45	1	qokaiin ches lchear dal chr	qo-5-ch
+17	qo	f77v.17	5	qokeey daiin olol	qo-3-o
+17	qo	f79v.18	3	qokeey teey oteey	qo-2-t
+17	qo	f80r.53	4	qokal cheol lchor otlol	qo-4-o
+17	qo	f80v.7	5	qotshey saly kchey	qo-2-s
+17	qo	f80v.39	8	qokeedy tchdy aral	qo-2-t
+17	qo	f80v.42	7	qokol chdy ldol dar al	qo-5-a
+17	qo	f81r.22	3	qol ol daiin ol	qo-3-d
+17	qo	f81v.18	1	qokchdy chey ol cheky ol shedy	qo-4-ch
+17	qo	f82v.20	3	qolkedy rshedy	qo-2-r
+17	qo	f82v.25	4	qoty ral tchdarol sheytchdy	qo-3-t
+17	qo	f83r.3	2	qotal chkeedy chey daiin chey lchedy	qo-5-ch
+17	qo	f83r.4	1	qokshedy chedy	qo-2-ch
+17	qo	f83r.4	3	qokedy chkedy daiin shetar shedy	qo-3-d
+17	qo	f83v.16	7	qokaiin chedy sar al	qo-4-a
+17	qo	f84r.13	3	qokeey otedy dytedy okeedy olshed	qo-4-o
+17	qo	f84v.17	1	qokeey otol chedy daiin dol sheedy chedy okedy	qo-6-sh
+17	qo	f84v.22	5	qokedy kchdy okedy okey dy okedy olshdy	qo-4-o
+17	qo	f84v.29	3	qokeey daiin okedy oldy	qo-3-o
+17	qo	f84v.37	5	qokeey daiin okaiin	qo-3-o
+17	qo	f84v.38	2	qokeedy okedy dolor ol chedy oteol olol	qo-4-o
+17	qo	f85r1.4	6	qokeedy doltshdy otar otchdy	qo-3-o
+17	qo	f85r1.8	7	qodal daiin dal shdar oram	qo-5-o
+17	qo	f85r1.18	8	qokshey schdy dam	qo-3-d
+17	qo	f86v6.3	8	qokchdy chdal okar chdy otaiin	qo-4-ch
+17	qo	f86v6.38	8	qoedy lkaiin oltam	qo-2-l
+17	qo	f86v5.10	6	qokar chor or ykaiin otam ytam	qo-6-y
+17	qo	f86v3.29	3	qokchedy shedy	qo-2-sh
+17	qo	f88r.10	1	qokeol cheol saiin cheos cheol doleeey or cheom	qo-3-s
+17	qo	f88r.29	3	qokol cheol chody	qo-3-ch
+17	qo	f95r2.3	4	qokol chkar ol otaiin	qo-3-o
+17	qo	f95r2.6	5	qotar chdy chdy	qo-3-ch
+17	qo	f95v1.4	2	qokal oty shekshey otaldy okshey ytshedy	qo-5-o
+17	qo	f95v1.6	2	qokshy dchdy shedy dkshey	qo-4-d
+17	qo	f95v1.11	4	qotches or	qo-2-o
+17	qo	f99v.34	8	qokeeor or aiin	qo-2-o
+17	qo	f100v.17	3	qokeol okol chol chotor	qo-3-ch
+17	qo	f102r2.18	8	qokol daiin oky oky	qo-4-o
+17	qo	f103r.26	3	qotchy shey olcheedar shey	qo-2-sh
+17	qo	f103v.1	7	qokeey daiin okeedaky	qo-3-o
+17	qo	f104r.18	3	qolar or	qo-2-o
+17	qo	f104r.37	3	qoaiin okar oraiin okar oteody	qo-4-o
+17	qo	f105r.6	6	qoteody aiin yteody	qo-2-aiin
+17	qo	f105r.8	8	qokedy oteedy lchedy oesal	qo-4-o
+17	qo	f105v.18	5	qolkaiin oltchdy	qo-2-o
+17	qo	f106r.21	2	qokchedy cheo lkeedy chearaiin	qo-3-l
+17	qo	f107r.10	5	qokal lor sheal cheedaiin chey	qo-2-l
+17	qo	f107v.5	3	qotol chdor otechdy teol tedaiin	qo-5-t
+17	qo	f107v.12	7	qokaly odar choty	qo-3-ch
+17	qo	f108r.7	5	qokedy okar chdy okar char chkaiin chsy	qo-3-ch
+17	qo	f108r.24	3	qokal lkedy	qo-2-l
+17	qo	f108v.23	1	qokeeor okeey	qo-2-o
+17	qo	f108v.35	8	qokeedy oteedy lchedam	qo-3-l
+17	qo	f111r.4	3	qokeey daiin okedal chedy	qo-3-o
+17	qo	f111r.6	8	qokeedy teedy chdy keedy	qo-2-t
+17	qo	f111r.12	2	qokeedy otchedey lshey lkeedy oteey	qo-5-o
+17	qo	f111r.27	4	qokeody otey lkeedy chl lkeey daiin	qo-6-d
+17	qo	f111r.30	3	qotchey chtar ar chkeey lkar aiin chedy	qo-4-ch
+17	qo	f111v.36	4	qokar ar ar	qo-3-a
+17	qo	f112r.20	6	qol keol okeeey dal	qo-4-d
+17	qo	f113r.49	5	qokeey lkeeey okeeey lkchey	qo-3-o
+17	qo	f114r.27	4	qodaiin ksam chodal olchedy	qo-4-o
+17	qo	f114r.32	7	qotcho chdy	qo-2-ch
+17	qo	f114v.2	2	qoteody choddy otol chedal	qo-4-ch
+17	qo	f114v.11	4	qotedy tedaiin	qo-2-t
+17	qo	f114v.14	6	qokchedy shody	qo-2-sh
+17	qo	f114v.15	8	qotody cheol kchedy ldy	qo-3-k
+17	qo	f115r.2	8	qokeo rorol kcheody	qo-2-r
+17	qo	f115r.20	6	qoky chor al alor cheey	qo-4-a
+17	qo	f115r.27	10	qoetar chol	qo-2-ch
+17	qo	f115r.31	4	qotchedy dchol daiin	qo-3-d
+17	qo	f115r.32	8	qotaiin chety laiin chedy	qo-3-l
+17	qo	f115v.44	5	qokchey ral rchos oty lchedy	qo-5-l
