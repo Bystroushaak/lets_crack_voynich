@@ -1,0 +1,11 @@
+text	policy	recovered	lifts	unique_route	unique_input	unique_actions	given_actions
+Latin	fixed	500	0	451	451	500	451
+Latin	free	500	214	446	446	494	451
+Latin	short	500	204	451	451	500	451
+Latin	whole	500	213	450	450	499	451
+Latin	reverse	500	214	338	456	364	462
+shuffled	fixed	500	0	438	438	500	438
+shuffled	free	500	224	429	429	491	438
+shuffled	short	500	207	434	434	496	438
+shuffled	whole	500	219	433	433	495	438
+shuffled	reverse	500	224	321	435	358	445

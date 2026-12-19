@@ -1,0 +1,81 @@
+loc	variant	text	mode	phase	n	inputs
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	plain	0	1	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	move	0	0	
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	stay	0	1	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	local	0	1	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	optional	0	1	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	plain	0	0	
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	move	0	0	
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	stay	0	0	
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	local	0	0	
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	optional	0	0	
+f80v.22	original	ol chey dal	plain	0	1	10 14 / 12 4 16 / 11
+f80v.22	original	ol chey dal	move	0	1	10 14 / 12 4 16 / 11
+f80v.22	original	ol chey dal	stay	0	1	10 14 / 12 4 16 / 11
+f80v.22	original	ol chey dal	local	0	1	10 14 / 12 4 16 / 11
+f80v.22	original	ol chey dal	optional	0	1	10 14 / 12 4 16 / 11
+f80v.22	moved	o lchey dal	plain	0	0	
+f80v.22	moved	o lchey dal	move	0	0	
+f80v.22	moved	o lchey dal	stay	0	0	
+f80v.22	moved	o lchey dal	local	0	0	
+f80v.22	moved	o lchey dal	optional	0	0	
+f58v.31	original	chor kar okal qokeey	plain	0	1	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16
+f58v.31	original	chor kar okal qokeey	move	0	1	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16
+f58v.31	original	chor kar okal qokeey	stay	0	0	
+f58v.31	original	chor kar okal qokeey	local	0	1	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16
+f58v.31	original	chor kar okal qokeey	optional	0	1	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16
+f58v.31	moved	chork ar okal qokeey	plain	0	0	
+f58v.31	moved	chork ar okal qokeey	move	0	0	
+f58v.31	moved	chork ar okal qokeey	stay	0	0	
+f58v.31	moved	chork ar okal qokeey	local	0	0	
+f58v.31	moved	chork ar okal qokeey	optional	0	0	
+f108r.33	original	okeol chdy okar okedy	plain	0	1	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16
+f108r.33	original	okeol chdy okar okedy	move	0	1	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16
+f108r.33	original	okeol chdy okar okedy	stay	0	1	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16
+f108r.33	original	okeol chdy okar okedy	local	0	1	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16
+f108r.33	original	okeol chdy okar okedy	optional	0	1	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16
+f108r.33	moved	okeo lchdy okar okedy	plain	0	0	
+f108r.33	moved	okeo lchdy okar okedy	move	0	0	
+f108r.33	moved	okeo lchdy okar okedy	stay	0	0	
+f108r.33	moved	okeo lchdy okar okedy	local	0	0	
+f108r.33	moved	okeo lchdy okar okedy	optional	0	0	
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	plain	0	1	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	move	0	1	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	stay	0	0	
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	local	0	1	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	optional	0	1	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16
+f108r.8	7-9	qokar ch okeey	plain	0	1	1 6 11 10 / 12 / 2 4 16
+f108r.8	7-9	qokar ch okeey	move	0	1	1 6 11 10 / 12 / 2 4 16
+f108r.8	7-9	qokar ch okeey	stay	0	1	1 6 11 10 / 12 / 2 4 16
+f108r.8	7-9	qokar ch okeey	local	0	1	1 6 11 10 / 12 / 2 4 16
+f108r.8	7-9	qokar ch okeey	optional	0	1	1 6 11 10 / 12 / 2 4 16
+f76r.56	1-6	qokaiin ol shedy qokeey or shdy	plain	0	0	
+f76r.56	1-6	qokaiin ol shedy qokeey or shdy	move	0	0	
+f76r.56	1-6	qokaiin ol shedy qokeey or shdy	stay	0	0	
+f76r.56	1-6	qokaiin ol shedy qokeey or shdy	local	0	0	
+f76r.56	1-6	qokaiin ol shedy qokeey or shdy	optional	0	0	
+f76r.56	2-4	ol shedy qokeey	plain	0	0	
+f76r.56	2-4	ol shedy qokeey	move	0	1	10 14 / 13 1 10 16 / 1 16 1 4 16
+f76r.56	2-4	ol shedy qokeey	stay	0	0	
+f76r.56	2-4	ol shedy qokeey	local	0	0	
+f76r.56	2-4	ol shedy qokeey	optional	0	1	10 14 / 13 1 10 16 / 1 16 1 4 16
+f51v.7	3-4	qokcheody cho	plain	0	1	1 6 13 1 8 16 / 15 10
+f51v.7	3-4	qokcheody cho	move	0	1	1 6 13 1 8 16 / 15 10
+f51v.7	3-4	qokcheody cho	stay	0	0	
+f51v.7	3-4	qokcheody cho	local	0	1	1 6 13 1 8 16 / 15 10
+f51v.7	3-4	qokcheody cho	optional	0	1	1 6 13 1 8 16 / 15 10
+f89r2.6	1-2	qokcheody cheodal	plain	0	1	1 6 13 1 8 16 / 12 4 9 11 14
+f89r2.6	1-2	qokcheody cheodal	move	0	0	
+f89r2.6	1-2	qokcheody cheodal	stay	0	1	1 6 13 1 8 16 / 12 4 9 11 14
+f89r2.6	1-2	qokcheody cheodal	local	0	1	1 6 13 1 8 16 / 12 4 9 11 14
+f89r2.6	1-2	qokcheody cheodal	optional	0	1	1 6 13 1 8 16 / 12 4 9 11 14
+f76v.13	3-4	qol sheedy	plain	0	0	
+f76v.13	3-4	qol sheedy	move	0	0	
+f76v.13	3-4	qol sheedy	stay	0	0	
+f76v.13	3-4	qol sheedy	local	0	0	
+f76v.13	3-4	qol sheedy	optional	0	0	
+f76v.14	2-3	qol cheedy	plain	0	0	
+f76v.14	2-3	qol cheedy	move	0	0	
+f76v.14	2-3	qol cheedy	stay	0	0	
+f76v.14	2-3	qol cheedy	local	0	0	
+f76v.14	2-3	qol cheedy	optional	0	0	

@@ -1,0 +1,13 @@
+Each raw row is prefix-free. The raw qok spelling therefore decodes with a known start.
+1 contacts, 68 inputs. Repeated start, spelling, size and final state = 0
+2 contacts, 1156 inputs. Repeated start, spelling, size and final state = 0
+3 contacts, 19652 inputs. Repeated start, spelling, size and final state = 0
+4 contacts, 334084 inputs. Repeated start, spelling, size and final state = 17
+P3, 1 6 12 x = 1 16 11 x in output and end setting, all 17 final inputs and phases.
+zl words containing qokya across all line types = 0
+it words containing qokya across all line types = 0
+f108r.7 words 3-9, qokchedy chedy qokedy okar chdy okar char. 6 active paths. P3 and AAAAAA, collision at phases [0, 3].
+f108r.8 words 7-9, qokar ch okeey. 2 active paths. P3 and AA, collision at phases [0, 13].
+f58v.23 words 7-8, qokalar dal. 0 active paths. P3 and C, collision at phases [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].
+P1 to P4, required equalities 11 to 6 and 13 to 12. None of the 34 rotations and reflections meets both.
+Adding chkaiin at f108r.7.10 gives zero active readings at the same initial phase.

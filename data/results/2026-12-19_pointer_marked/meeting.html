@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleven steps on f76v · I604</title>
+<style>
+:root{color-scheme:light;--bg:#faf6ed;--ink:#172e31;--dim:#4d6263;--green:#095c56;--pale:#e3eee8;--hair:#d1c9b9;--rust:#8a341f;--gold:#ffdf91}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.48 system-ui,sans-serif;background:var(--bg)}
+main{padding:clamp(12px,3vw,34px);max-width:1076px;margin:auto}
+header,nav,.edge,.tags{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-top:4px double var(--ink);padding:16px 0 12px}
+h1,h2,p{margin:0}
+h1{font:normal clamp(27px,4.2vw,45px)/1.14 Georgia,serif;letter-spacing:-.03em}
+h2{font:normal 23px/1.2 Georgia,serif;margin-bottom:8px}
+a{color:var(--green);text-underline-offset:3px}
+.tags,.label,small{font-size:12px;letter-spacing:.073em;text-transform:uppercase;font-weight:650;color:var(--dim)}
+button{cursor:pointer;background:transparent;color:inherit;font:inherit;min-height:40px;padding:7px 12px;border:1px solid var(--hair);border-radius:8px;touch-action:manipulation}
+button:hover{background:#eee9da}
+button:focus-visible,a:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+button:disabled{opacity:.42;cursor:default}
+button[aria-current=step]{background:var(--green);color:white;border-color:var(--green)}
+button[aria-current=step] small{color:white}
+.key{color:var(--rust);background:#f9edda;border-color:#c08653}
+.key[aria-current=step]{background:var(--gold);color:var(--ink);border-color:#b67245}
+.key[aria-current=step] small{color:var(--rust)}
+.lead{max-width:81ch;color:var(--dim);margin-bottom:13px}
+.plate{position:relative;overflow:hidden;aspect-ratio:710/138;border-radius:12px;background:#e6dbc5}
+.plate img{position:absolute;height:auto;max-width:none;display:block}
+.plate svg{inset:0;position:absolute;width:100%;height:100%;pointer-events:none}
+#noimage{padding:12px;position:absolute}
+.edge{font-size:13px;margin:6px 0 16px;color:var(--dim);flex-wrap:wrap}
+.transcript{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 14px}
+.transcript p{font:normal clamp(19px,2.4vw,27px)/1.42 Georgia,serif}
+.transcript span{padding:1px 5px}
+.transcript b{font-weight:normal}
+.transcript .sel{background:#ffdf91;border-radius:2px;color:var(--ink);box-shadow:0 2px var(--rust)}
+.transcript .different{font-weight:bold;color:var(--rust)}
+.table{display:grid;grid-template-columns:minmax(62px,1.6fr) repeat(11,minmax(41px,1fr));gap:4px;min-width:618px}
+.scroll{overflow-x:auto;padding:5px 4px;margin:0 -4px 5px}
+.rows,.cell{display:grid;grid-template-rows:24px repeat(2,31px) repeat(3,26px);align-items:center;justify-items:center;line-height:1;font-size:16px;padding:5px 0}
+.rows{font-size:13px;justify-items:start;color:var(--dim)}
+.cell b{font:normal 22px/1.1 Georgia,serif}
+.cell .number{font-variant-numeric:tabular-nums}
+.cell.gap{margin-left:7px;border-left:3px double var(--dim)}
+.rows div:nth-child(4),.cell div:nth-child(4){border-top:1px solid var(--hair);width:100%;padding-top:6px}
+nav{margin:8px 0 14px;gap:6px}
+nav div{display:flex;gap:6px;align-items:center}
+#jump{color:var(--rust);border-color:#c78d61;font-size:14px}
+#progress{color:var(--dim);font-size:15px;text-align:center;flex:1}
+#desc{background:var(--pale);border-left:3px solid var(--green);padding:13px 15px;min-height:88px;border-radius:0 8px 8px 0}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:30px;border-top:1px solid var(--hair);margin:20px 0;padding-top:16px}
+footer p{font-size:15px;color:var(--dim)}
+.second{border-top:1px solid var(--hair);margin:18px 0;padding:19px 0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
+.pair figure{margin:0;min-width:0}
+.sample{position:relative;overflow:hidden;border-radius:8px;background:#e6dbc5}
+.sample img{position:absolute;height:auto;max-width:none;display:block}
+.sample:after{content:"";position:absolute;top:0;left:var(--point);transform:translateX(-50%);border:8px solid transparent;border-top:11px solid var(--rust);filter:drop-shadow(0 1px 1px white)}
+.pair figcaption{display:flex;align-items:baseline;gap:12px;padding:3px 1px 9px;flex-wrap:wrap}
+.pair figcaption span{font:normal clamp(20px,2.4vw,25px)/1.4 Georgia,serif;word-spacing:.19em}
+.pair b{color:var(--rust)}
+#readnote{color:var(--dim);font-size:15px;margin-top:10px}
+@media(max-width:670px){
+ .transcript{grid-template-columns:1fr;gap:7px}.transcript small{margin-right:8px;display:inline-block}.transcript p{display:inline}
+ footer,.pair{grid-template-columns:1fr;gap:15px}
+ .plate{border-radius:6px}
+ .rows{position:sticky;left:0;background:var(--bg);z-index:2;box-shadow:3px 0 var(--bg)}
+ #jump{font-size:13px;padding:6px 8px}
+ .edge{gap:4px;font-size:12px}
+ #progress{font-size:13px}
+ .tags{font-size:11px}
+}
+@media print{header button,nav{display:none}.cell{color:black!important}.scroll{overflow:visible}.table{min-width:0}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="tags">Voynich &nbsp; / &nbsp; I604 &nbsp; · &nbsp; f76v.13–14</div><h1 id="title"></h1></div><button id="lang" type="button"></button></header>
+<p id="lead" class="lead"></p>
+<div class="plate">
+ <span id="noimage" hidden></span>
+ <img style="width:397.6056338%;left:-95.7746479%;top:-818.8405797%" src="../../scans/f76v.jpg" alt="Voynich MS 408, f76v">
+ <svg viewBox="0 0 710 138" aria-hidden="true" id="guides"></svg>
+</div>
+<div class="edge"><span id="caption"></span><a id="link" href="https://voynich.rfox.eu/site/g/i/data/scans/f76v.jpg.html#f76v.13.4" rel="noopener noreferrer" target="_blank"></a></div>
+<div class="transcript">
+ <div><small>f76v.13 &nbsp; P2 · 5</small><p id="upper"></p></div>
+ <div><small>f76v.14 &nbsp; P3 · 8</small><p id="lower"></p></div>
+</div>
+<div class="scroll" id="scroll"><div class="table" id="table"></div></div>
+<nav><div><button id="prev" type="button">←</button><button id="next" type="button">→</button></div><span id="progress"></span><button id="jump" type="button"></button></nav>
+<p id="desc" role="status" aria-live="polite"></p>
+<footer><div><h2 id="test"></h2><p id="method"></p></div><div><h2 id="limits"></h2><p id="end"></p></div></footer>
+<section class="second">
+ <h2 id="readhead"></h2>
+ <p id="readlead"></p>
+ <div class="pair">
+  <figure>
+   <div class="sample" style="aspect-ratio:453/102;--point:73.7%"><img style="width:584.7682119%;left:-79.2494481%;top:-1477.4509804%" src="../../scans/f21r.jpg" alt="f21r.11 · shol chol shol"></div>
+   <figcaption><a href="https://voynich.rfox.eu/site/g/i/data/scans/f21r.jpg.html#f21r.11.3" target="_blank" rel="noopener noreferrer">f21r.11 ↗</a><span>shol chol <b>sh</b>ol</span></figcaption>
+  </figure>
+  <figure>
+   <div class="sample" style="aspect-ratio:287/65;--point:81.2%"><img style="width:522.6480836%;left:-86.0627178%;top:-2118.4615385%" src="../../scans/f42r.jpg" alt="f42r.21 · shol chol chol"></div>
+   <figcaption><a href="https://voynich.rfox.eu/site/g/i/data/scans/f42r.jpg.html#f42r.21.3" target="_blank" rel="noopener noreferrer">f42r.21 ↗</a><span>shol chol <b>ch</b>ol</span></figcaption>
+  </figure>
+ </div>
+ <p id="readnote"></p>
+</section>
+<noscript>f76v.13 &nbsp; sheedy qol sheedy<br>f76v.14 &nbsp; qokeedy qol cheedy</noscript>
+</main>
+<script>
+"use strict";
+const path=[{"top":"e","bottom":"e","hand":[1,2,9],"first":false,"guides":[[266,35,25],[147,99,24]]},{"top":"e","bottom":"e","hand":[4,1,8],"first":false,"guides":[[295,35,26],[166,99,22]]},{"top":"d","bottom":"d","hand":[3,10,0],"first":false,"guides":[[319,35,28],[188,99,25]]},{"top":"y","bottom":"y","hand":[2,16,6],"first":false,"guides":[[343,35,24],[213,99,27]]},{"top":"qo","bottom":"qo","hand":[2,1,6],"first":true,"guides":[[411,35,66],[289,99,63]]},{"top":"l","bottom":"l","hand":[1,7,12],"first":false,"guides":[[456,35,29],[334,99,27]]},{"top":"sh","bottom":"ch","hand":[2,15,12],"first":true,"guides":[[529,35,57],[383,99,54]]},{"top":"e","bottom":"e","hand":[1,2,16],"first":false,"guides":[[567,35,22],[422,99,24]]},{"top":"e","bottom":"e","hand":[4,1,15],"first":false,"guides":[[592,35,26],[444,99,23]]},{"top":"d","bottom":"d","hand":[3,10,7],"first":false,"guides":[[619,35,31],[470,99,28]]},{"top":"y","bottom":"y","hand":[2,16,13],"first":false,"guides":[[650,35,29],[497,99,28]]}];
+const by=id=>document.getElementById(id);
+let cs=location.hash==="#cs"||(location.hash!=="#en"&&/^cs\b/.test(navigator.language));
+let index=6;
+const tr=(a,b)=>cs?b:a;
+function set(id,t){by(id).textContent=t}
+function row(name){
+ const pre=name==="top"?"sh":"qok";
+ let s="<span>"+pre;
+ path.forEach((v,i)=>{
+  if(v.first)s+="</span> <span>";
+  s+='<b class="'+(i===index?"sel ":"")+(i===6?"different":"")+'">'+v[name]+"</b>";
+ });
+ return s+"</span>";
+}
+function setStep(j){
+ index=Math.min(10,Math.max(0,j));
+ const item=path[index],[p,x,v]=item.hand;
+ for(let k=0;k<11;k++)by("cell"+k).setAttribute("aria-current",k===index?"step":"false");
+ by("upper").innerHTML=row("top");
+ by("lower").innerHTML=row("bottom");
+ by("guides").innerHTML=item.guides.map(([cx,y,w])=>{
+  const color=index===6?"#872d17":"#005750";
+  return '<rect x="'+(cx-w/2-2)+'" y="'+(y-26)+'" width="'+(w+4)+'" height="49" rx="8" fill="#ffcd5b" fill-opacity=".26" stroke="#fff9e6" stroke-width="4"/><rect x="'+(cx-w/2-2)+'" y="'+(y-26)+'" width="'+(w+4)+'" height="49" rx="8" fill="none" stroke="'+color+'" stroke-width="2"/>';
+ }).join("");
+ by("prev").disabled=index===0;by("next").disabled=index===10;
+ const progress=(index+1)+" / 11 · P"+p+" · "+x+" · "+v;
+ set("progress",progress);
+ let sentence=tr("Turn back one row and count the input difference. Both rows lead to the same contact.","Vrať se o řadu zpět a přičti rozdíl vstupních čísel. V obou zápisech dorazíš na stejnou pozici.");
+ if(index===0)sentence=tr("The upper path started with sh on P2 at phase 5. The lower started with q and ok from P3 at phase 8. At this e both arrive at P1, slot 2, phase 9.","Horní cesta začala na P2 s fází 5 a napsala sh. Dolní začala na P3 s fází 8 a napsala q a ok. U prvního e se obě sejdou na P1, pozici 2, ve fázi 9.");
+ if(index===4)sentence=tr("A space starts qol. Keep the follower at 6. The first input 1 on P2 gives qo in both lines.","Mezera před qol. Fáze zůstane 6. Vstup 1 na P2 dá v obou řádcích qo.");
+ if(index===5)sentence=tr("The last letter of qol leaves P1 at slot 7, phase 12. The next ordinary move is one row clockwise to P2.","Poslední tah v qol nechá ruku na P1, pozici 7, ve fázi 12. Běžný krok po mezeře vede o řadu po směru na P2.");
+ if(index===6)sentence=tr("Look at the small hook on the upper bench. Both lines enter P2 on input 15 from exactly the same setting. The top has sh, the bottom ch. The proposed ordinary move is identical.","Všimni si háčku nad horní lavičkou. Obě cesty vycházejí ze stejného nastavení a přecházejí na P2 se vstupem 15. Nahoře je sh, dole ch. V obou případech je to běžný krok.");
+ if(index===10)sentence=tr("Both spellings end at P2, slot 16, phase 13. Once the hand arrives here, it retains no trace of which bench was written.","Oba zápisy končí na P2, pozici 16, ve fázi 13. V poloze ručiček už nezůstala žádná stopa po tom, kterou lavičku písař napsal.");
+ set("desc",sentence);
+ const target=by("cell"+index), box=by("scroll");
+ const r=target.getBoundingClientRect(), outer=box.getBoundingClientRect();
+ if(r.right>outer.right-5||r.left<outer.left+74)box.scrollLeft+=r.left-outer.left-outer.width/2+r.width/2;
+}
+function init(){
+ document.documentElement.lang=cs?"cs":"en";
+ document.title=tr("Eleven steps on f76v","Jedenáct kroků na f76v")+" · I604";
+ set("title",tr("Eleven steps on f76v","Jedenáct kroků na f76v"));
+ set("lang",tr("Česky","English"));by("lang").lang=cs?"en":"cs";
+ set("lead",tr("Select a column to compare two adjacent lines. ZL and IT agree on these words. The numbers below test one possible writing procedure.","Vyber sloupec a porovnej dva sousední řádky. Přepisy ZL i IT se na těchto slovech shodují. Čísla pod nimi ukazují jeden zkoušený postup zápisu."));
+ set("noimage",tr("Open the manuscript link to inspect the two lines.","Oba řádky najdeš v odkazu na rukopis."));
+ set("caption",tr("Beinecke MS 408 · Approximate positions of the pieces","Beinecke MS 408 · Přibližná poloha jednotlivých tahů"));
+ set("link",tr("View folio ↗","Celá strana ↗"));
+ set("jump",tr("The hook · 7","Háček · 7"));
+ by("prev").setAttribute("aria-label",tr("Back","Zpět"));by("next").setAttribute("aria-label",tr("Forward","Dál"));
+ const keys=[tr("Step","Krok"),"f76v.13","f76v.14",tr("Input","Vstup"),tr("Row","Řada"),tr("Phase","Fáze")];
+ by("table").innerHTML='<div class="rows">'+keys.map(n=>"<div>"+n+"</div>").join("")+'</div>'+path.map((r,i)=>{
+  const [p,x,v]=r.hand;
+  return '<button type="button" class="cell'+(r.first?' gap':'')+(i===6?' key':'')+'" id="cell'+i+'" data-i="'+i+'"><small>'+(i+1)+'</small><b>'+r.top+'</b><b>'+r.bottom+'</b><div class="number">'+x+'</div><div>P'+p+'</div><div class="number">'+v+'</div></button>';
+ }).join("");
+ set("test",tr("Where the paths meet","Kde se cesty sejdou"));
+ set("method",tr("Each excerpt allows one of 68 initial settings under the optional rule. Both reach P2 / 16 / 6 before qol. After it, the two spellings require the same five inputs, 15 2 1 10 16. The ordinary row and the inputs alone cannot explain the hook.","Každý úsek připustí při volitelné značce jediný ze 68 začátků. Před qol se oba dostanou na P2 / 16 / 6. Po něm vyžadují stejných pět vstupů 15 2 1 10 16. Poloha ručiček a vstupy samy háček nevysvětlí."));
+ set("limits",tr("Where the test stops","Kam až to funguje"));
+ set("end",tr("This checks the I604 model on two three-word excerpts. Neither extends to the next word. The input numbers have no established historical meaning. A spelling choice, additional information or a different table could change the reading.","Tohle je kontrola modelu I604 na dvou trojicích slov. Ani jednu nedokáže prodloužit o slovo doprava. Historický význam čísel neznáme. Výsledek by mohla změnit písařská volba, další informace nebo jiná tabulka."));
+ set("readhead",tr("Two more lines, just as written","Další dva řádky přímo z rukopisu"));
+ set("readlead",tr("Both lines begin with shol chol. Look just below the arrow. A faint arch sits over the third bench on f21r. Both transcriptions give a bare bench on f42r. The catalogue assigns both pages to hand 1 and Currier A.","Oba řádky začínají slovy shol chol. Pod šipkou na f21r je nad třetí lavičkou slabý oblouček. Na f42r ji oba přepisy čtou bez háčku. Katalog řadí obě strany k ruce 1 a jazyku A podle Curriera."));
+ set("readnote",tr("These examples need no model. They rule out always copying the hook from two words back. Among 78 pairs at this distance with the same remaining letters, 49 match. Keeping the page and the remaining letters fixed gives an average of 44.73 after shuffling the marks. The example pages from the first test were excluded.","Tady žádné kolo nepotřebujeme. První a třetí slovo jsou na f21r stejná, na f42r se liší právě háčkem. V obou přepisech je 78 dvojic se stejným zbytkem slova a jedním slovem mezi nimi. V 49 případech se obě lavičky píšou stejně. Při zamíchání háčků na stejné straně mezi slovy se stejným zbytkem vychází průměr 44,73. Strany z příkladů v prvním testu jsou vynechané."));
+ setStep(index);
+}
+function missing(){by("guides").style.display="none";by("noimage").hidden=false}
+const photo=document.querySelector(".plate img");
+photo.addEventListener("error",missing);
+if(photo.complete&&!photo.naturalWidth)missing();
+by("table").onclick=e=>{const t=e.target.closest("[data-i]");if(t)setStep(+t.dataset.i)};
+by("lang").onclick=()=>{cs=!cs;location.hash=cs?"cs":"en";init()};
+by("prev").onclick=()=>setStep(index-1);by("next").onclick=()=>setStep(index+1);
+by("jump").onclick=()=>setStep(6);
+document.addEventListener("keydown",e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==="ArrowLeft")setStep(index-1);
+ if(e.key==="ArrowRight")setStep(index+1);
+});
+init();
+</script>
+</body>
+</html>

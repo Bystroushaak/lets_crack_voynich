@@ -1,0 +1,100 @@
+src	loc	pos	firm	strict	word	arm	slots	right	first_sign
+zl	f33v.4	4	0	0	qokar	3	1 6 11 10	shd	sh
+zl	f34v.5	9	0	0	qokar	3	1 14	chekaly	ch
+zl	f51v.7	3	1	0	qokcheody	3	1 6 13 1 8 16	cho	ch
+zl	f54v.10	4	1	1	qokal	3	1 10 7	dal	d
+zl	f70r2.12	5	1	1	qokal	3	1 6 11 14	chdy	ch
+zl	f75r.23	4	0	0	qokal	3	1 10 7	sshey	s
+zl	f75v.7	2	1	1	qokal	3	1 10 7	dal	d
+zl	f75v.64	4	1	1	qokar	3	1 6 11 10	shey	sh
+zl	f76r.38	5	1	1	qokal	3	1 6 11 14	chal	ch
+zl	f76r.41	8	1	0	qokal	3	1 6 11 14	shey	sh
+zl	f76r.43	4	1	1	qokar	3	1 6 11 10	sheeoldy	sh
+zl	f77r.19	6	1	1	qokar	3	1 14	qokeey	q
+zl	f77r.25	4	1	1	qokal	3	1 6 11 14	shedar	sh
+zl	f77v.18	5	1	1	qokal	3	1 10 7	dal	d
+zl	f77v.23	1	1	1	qokal	3	1 6 11 14	chees	ch
+zl	f77v.35	7	1	1	qokal	3	1 6 11 14	dary	d
+zl	f79r.7	2	1	1	qokar	3	1 6 11 10	shey	sh
+zl	f79v.31	6	1	1	qokar	3	1 14	oteedy	o
+zl	f81r.28	3	1	1	qokar	3	1 6 11 10	chey	ch
+zl	f81v.24	3	1	1	qokal	3	1 6 11 14	okeey	o
+zl	f82r.14	3	0	0	qokal	3	1 6 11 14	chey	ch
+zl	f82v.10	2	1	1	qokal	3	1 6 11 14	shoky	sh
+zl	f82v.11	5	0	0	qokal	3	1 10 7	dal	d
+zl	f82v.18	4	1	1	qokar	3	1 6 11 10	okeey	o
+zl	f82v.28	5	1	1	qokar	3	1 6 11 10	shey	sh
+zl	f83v.11	3	1	0	qokar	3	1 6 11 10	shedal	sh
+zl	f84v.19	5	0	0	qokar	3	1 6 11 10	chdy	ch
+zl	f84v.26	2	0	0	qokar	3	1 6 11 10	shdy	sh
+zl	f85r2.10	4	1	1	qokar	3	1 14	qotchd	q
+zl	f85r2.18	3	1	1	qokal	3	1 6 11 14	chdy	ch
+zl	f86v6.7	11	0	0	qokal	3	1 10 7	s	s
+zl	f86v6.36	3	0	0	qokar	3	1 14	chol	ch
+zl	f86v5.3	3	1	1	qokar	3	1 14	okeeey	o
+zl	f86v5.10	6	1	1	qokar	3	1 14	chor	ch
+zl	f86v5.29	3	1	1	qokar	3	1 6 11 10	shody	sh
+zl	f86v5.29	5	1	1	qokal	3	1 10 7	tchey	t
+zl	f86v3.34	6	0	0	qokar	3	1 6 11 10	am	am
+zl	f89r1.10	6	1	1	qokar	3	1 14	dal	d
+zl	f89r2.6	1	1	1	qokcheody	3	1 15 2 5	cheodal	ch
+zl	f89r2.22	9	0	0	qokal	3	1 6 11 14	chey	ch
+zl	f94r.3	3	1	1	qokal	3	1 6 11 14	shdy	sh
+zl	f95r2.5	2	1	1	qokal	3	1 6 11 14	ody	o
+zl	f95v1.2	10	1	1	qokar	3	1 6 11 10	am	am
+zl	f103r.31	7	1	1	qokal	3	1 6 11 14	shdar	sh
+zl	f103r.41	12	0	0	qokal	3	1 10 7	dal	d
+zl	f106r.40	8	1	1	qokal	3	1 6 11 14	chey	ch
+zl	f107v.15	2	1	1	qokal	3	1 6 11 14	okeey	o
+zl	f107v.17	9	1	1	qokar	3	1 6 11 10	chey	ch
+zl	f111v.20	2	1	1	qokal	3	1 6 11 14	shar	sh
+zl	f111v.23	3	1	1	qokar	3	1 6 11 10	chalkain	ch
+zl	f112r.9	9	0	0	qokar	3	1 14	y	y
+zl	f115r.40	7	0	0	qokar	3	1 14	aiir	aiir
+zl	f116r.48	5	0	0	qokar	3	1 6 11 10	chey	ch
+it	f34v.5	8	0	0	qokar	3	1 14	chekaly	ch
+it	f51v.7	3	1	0	qokcheody	3	1 6 13 1 8 16	cho	ch
+it	f54v.10	4	1	1	qokal	3	1 10 7	dal	d
+it	f70r2.12	5	1	1	qokal	3	1 6 11 14	chdy	ch
+it	f75r.23	4	0	0	qokal	3	1 10 7	sshey	s
+it	f75v.7	2	1	1	qokal	3	1 10 7	dal	d
+it	f75v.64	4	1	1	qokar	3	1 6 11 10	shey	sh
+it	f76r.38	5	1	1	qokal	3	1 6 11 14	chal	ch
+it	f76r.41	8	1	0	qokal	3	1 6 11 14	shey	sh
+it	f76r.43	4	1	1	qokar	3	1 6 11 10	sheeoldy	sh
+it	f77r.19	6	1	1	qokar	3	1 14	qokeey	q
+it	f77r.25	4	1	1	qokal	3	1 6 11 14	shedar	sh
+it	f77v.18	5	1	1	qokal	3	1 10 7	dal	d
+it	f77v.23	1	1	1	qokal	3	1 6 11 14	chees	ch
+it	f77v.33	5	0	0	qokal	3	1 6 11 14	dary	d
+it	f77v.35	7	1	1	qokal	3	1 6 11 14	dary	d
+it	f79r.7	2	1	1	qokar	3	1 6 11 10	shey	sh
+it	f79v.31	6	1	1	qokar	3	1 14	oteedy	o
+it	f81r.28	3	1	1	qokar	3	1 6 11 10	chey	ch
+it	f81v.24	3	1	1	qokal	3	1 6 11 14	okeey	o
+it	f82v.10	2	1	1	qokal	3	1 6 11 14	shoky	sh
+it	f82v.18	4	1	1	qokar	3	1 6 11 10	okeey	o
+it	f82v.28	5	1	1	qokar	3	1 6 11 10	shey	sh
+it	f83v.11	3	1	0	qokar	3	1 6 11 10	shedal	sh
+it	f85r2.10	4	1	1	qokar	3	1 14	qotchd	q
+it	f85r2.18	3	1	1	qokal	3	1 6 11 14	chdy	ch
+it	f86v6.7	10	0	0	qokal	3	1 10 7	sar	s
+it	f86v5.3	3	1	1	qokar	3	1 14	okeeey	o
+it	f86v5.10	6	1	1	qokar	3	1 14	chor	ch
+it	f86v5.29	3	1	1	qokar	3	1 6 11 10	shody	sh
+it	f86v5.29	5	1	1	qokal	3	1 10 7	tchey	t
+it	f89r1.10	6	1	1	qokar	3	1 14	dal	d
+it	f89r2.6	1	1	1	qokcheody	3	1 15 2 5	cheodal	ch
+it	f94r.3	3	1	1	qokal	3	1 6 11 14	shdy	sh
+it	f95r2.5	2	1	1	qokal	3	1 6 11 14	ody	o
+it	f95v1.2	10	1	1	qokar	3	1 6 11 10	am	am
+it	f103r.31	7	1	1	qokal	3	1 6 11 14	shdar	sh
+it	f103r.41	10	0	0	qokal	3	1 10 7	dal	d
+it	f106r.40	8	1	1	qokal	3	1 6 11 14	chey	ch
+it	f107v.15	2	1	1	qokal	3	1 6 11 14	okeey	o
+it	f107v.17	9	1	1	qokar	3	1 6 11 10	chey	ch
+it	f111v.20	2	1	1	qokal	3	1 6 11 14	shar	sh
+it	f111v.23	3	1	1	qokar	3	1 6 11 10	chalkain	ch
+it	f113v.23	10	0	0	qokar	3	1 14	otal	o
+it	f115r.40	7	0	0	qokar	3	1 14	aiir	aiir
+it	f116r.48	6	0	0	qokar	3	1 6 11 10	chey	ch

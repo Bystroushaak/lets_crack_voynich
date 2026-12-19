@@ -1,0 +1,184 @@
+routes	src	loc	rule	n	words	start	inputs	input_words	singletons	joins	short_halves	parts
+2	zl	f1r.21	any	2	otol daiiin	2	17 10 14 / 10 12 9 / 9 8	3	0	1	0	otol daii in
+2	zl	f1r.21	any	2	otol daiiin	3	15 / 10 14 / 10 12 9 / 9 8	4	1	2	1	ot ol daii in
+1	zl	f1r.21	min2	2	otol daiiin	2	17 10 14 / 10 12 9 / 9 8	3	0	1	0	otol daii in
+1	zl	f6v.20	any	4	dchor choldar okol daiin	3	10 15 10 10 / 12 / 10 14 10 14 / 6 10 14 / 10 12 9 8	5	1	1	1	dchor ch oldar okol daiin
+1	zl	f13v.5	any	2	qoky daiin	3	1 16 / 10 12 9 8	2	0	0	0	qoky daiin
+1	zl	f13v.5	min2	2	qoky daiin	3	1 16 / 10 12 9 8	2	0	0	0	qoky daiin
+1	zl	f16v.13	any	2	sokar oaorar	1	15 / 10 6 3 / 10 11 / 10 10 3	4	1	2	1	s okar oa orar
+1	zl	f19r.12	any	4	ykchor chor daiin daiinol	2	16 16 12 / 10 10 / 12 / 10 10 / 10 12 9 8 / 10 12 9 8 / 10 14	7	1	3	1	ykch or ch or daiin daiin ol
+1	zl	f24r.16	any	5	sham okeal dal dam dal	4	16 / 11 2 / 5 5 11 14 / 7 / 14 / 7 2 / 7 / 7	8	5	3	5	sh am okeal da l dam da l
+1	zl	f25r.6	any	2	okal chotaiin	2	6 11 14 / 12 15 12 9 8	2	0	0	0	okal chotaiin
+1	zl	f25r.6	min2	2	okal chotaiin	2	6 11 14 / 12 15 12 9 8	2	0	0	0	okal chotaiin
+1	zl	f26r.6	any	2	rchedy qokedy	4	10 / 13 1 10 16 / 1 16 1 10 16	3	1	1	1	r chedy qokedy
+1	zl	f26r.6	min2	2	rchedy qokedy	3	12 15 2 / 10 16 / 1 16 1 10 16	3	0	1	0	rche dy qokedy
+1	zl	f28v.6	any	2	daiin chkaiin	3	10 12 9 8 / 12 9 12 9 8	2	0	0	0	daiin chkaiin
+1	zl	f28v.6	min2	2	daiin chkaiin	3	10 12 9 8 / 12 9 12 9 8	2	0	0	0	daiin chkaiin
+1	zl	f30v.11	any	4	sol chokcheey daiin kchydy	1	15 / 10 14 / 12 5 / 13 1 4 16 / 10 12 9 8 / 6 / 12 17 16	7	2	3	2	s ol chok cheey daiin k chydy
+1	zl	f31r.5	any	3	daiin sheeody qokeor	3	10 12 9 8 / 16 4 5 10 / 10 16 / 1 16 1 / 10 10	5	0	2	0	daiin sheeo dy qoke or
+1	zl	f31r.5	min2	3	daiin sheeody qokeor	3	10 12 9 8 / 16 4 5 10 / 10 16 / 1 16 1 / 10 10	5	0	2	0	daiin sheeo dy qoke or
+2	zl	f32r.8	any	4	qo ar daiin dam	2	1 / 14 / 10 12 9 8 / 7 2	4	2	0	0	qo ar daiin dam
+2	zl	f32r.8	any	4	qo ar daiin dam	3	1 / 3 / 10 12 9 8 / 7 2	4	2	0	0	qo ar daiin dam
+2	zl	f32r.8	min2	4	qo ar daiin dam	2	1 / 14 / 10 12 9 8 / 7 2	4	2	0	0	qo ar daiin dam
+2	zl	f32r.8	min2	4	qo ar daiin dam	3	1 / 3 / 10 12 9 8 / 7 2	4	2	0	0	qo ar daiin dam
+1	zl	f32r.9	any	2	dytchor dary	3	10 16 14 12 / 10 10 / 7 12 16	3	0	1	0	dytch or dary
+1	zl	f32r.9	min2	2	dytchor dary	3	10 16 14 12 / 10 10 / 7 12 16	3	0	1	0	dytch or dary
+1	zl	f35v.11	any	2	qotcheeaiin chodaiin	3	1 17 13 1 4 12 9 8 / 12 8 12 9 8	2	0	0	0	qotcheeaiin chodaiin
+1	zl	f35v.11	min2	2	qotcheeaiin chodaiin	3	1 17 13 1 4 12 9 8 / 12 8 12 9 8	2	0	0	0	qotcheeaiin chodaiin
+1	zl	f36v.10	any	3	ykchotchy daiin daiild	2	16 16 12 15 15 / 16 / 10 12 9 8 / 10 12 9 14 10	4	1	1	1	ykchotch y daiin daiild
+1	zl	f37v.7	any	2	qotchor daiin	2	1 14 12 / 10 10 / 10 12 9 8	3	0	1	0	qotch or daiin
+1	zl	f37v.7	min2	2	qotchor daiin	2	1 14 12 / 10 10 / 10 12 9 8	3	0	1	0	qotch or daiin
+1	zl	f37v.9	any	5	dor chor sho daiiin daiin	3	10 / 10 10 / 12 / 10 10 / 16 / 10 / 10 12 9 / 9 8 / 10 12 9 8	9	4	4	4	d or ch or sh o daii in daiin
+2	zl	f37v.16	any	3	qotor daiin chotaiin	2	1 14 / 10 10 / 10 12 9 8 / 12 15 12 9 8	4	0	1	0	qot or daiin chotaiin
+2	zl	f37v.16	any	3	qotor daiin chotaiin	3	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3	0	0	0	qotor daiin chotaiin
+2	zl	f37v.16	min2	3	qotor daiin chotaiin	2	1 14 / 10 10 / 10 12 9 8 / 12 15 12 9 8	4	0	1	0	qot or daiin chotaiin
+2	zl	f37v.16	min2	3	qotor daiin chotaiin	3	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3	0	0	0	qotor daiin chotaiin
+1	zl	f37v.23	any	3	yto chol daiin	2	16 14 / 10 / 13 / 10 14 / 10 12 9 8	5	2	2	2	yt o ch ol daiin
+1	zl	f42r.20	any	8	shol chol shoky okol sho chol shol chal	4	16 / 10 14 / 12 / 10 14 / 16 5 16 / 6 10 14 / 16 / 10 / 13 / 10 14 / 16 / 10 14 / 12 16	13	6	5	6	sh ol ch ol shoky okol sh o ch ol sh ol chal
+2	zl	f42v.15	any	3	chokey chol okey	1	13 / 10 6 4 16 / 15 10 14 / 10 6 4 16	4	1	1	1	ch okey chol okey
+2	zl	f42v.15	any	3	chokey chol okey	2	15 10 6 4 16 / 15 10 14 / 10 6 4 16	3	0	0	0	chokey chol okey
+2	zl	f42v.15	min2	3	chokey chol okey	2	15 10 6 4 16 / 15 10 14 / 10 6 4 16	3	0	0	0	chokey chol okey
+2	zl	f42v.15	min2	3	chokey chol okey	4	12 5 / 4 16 / 15 10 14 / 10 6 4 16	4	0	1	0	chok ey chol okey
+1	zl	f46v.13	any	2	ykar chedy	2	16 16 11 12 / 13 1 10 16	2	0	0	0	ykar chedy
+1	zl	f46v.13	min2	2	ykar chedy	2	16 16 11 12 / 13 1 10 16	2	0	0	0	ykar chedy
+1	zl	f49v.10	any	3	shol shodaiin qotchar	4	16 / 10 14 / 16 8 12 9 8 / 1 14 12 3	4	1	1	1	sh ol shodaiin qotchar
+1	zl	f49v.12	any	3	qotchy chokchy choky	3	1 17 13 / 16 / 12 5 15 / 16 / 12 5 16	5	2	2	2	qotch y chokch y choky
+1	zl	f49v.14	any	3	chotchy chodaiin dan	4	12 15 15 / 16 / 12 8 12 9 8 / 7 / 8	5	3	2	3	chotch y chodaiin da n
+1	zl	f51v.13	any	3	daiin cheol cheodain	3	10 12 9 8 / 12 4 / 10 14 / 12 4 9 11 / 9 8	5	0	2	0	daiin che ol cheoda in
+1	zl	f51v.13	min2	3	daiin cheol cheodain	3	10 12 9 8 / 12 4 / 10 14 / 12 4 9 11 / 9 8	5	0	2	0	daiin che ol cheoda in
+1	zl	f54v.4	any	8	dar chor cheky chol okaiin chody chol dy	2	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	8	1	0	0	dar chor cheky chol okaiin chody chol dy
+1	zl	f54v.4	min2	8	dar chor cheky chol okaiin chody chol dy	2	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	8	1	0	0	dar chor cheky chol okaiin chody chol dy
+1	zl	f54v.16	any	3	daiin chol oldaiin	3	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	3	0	0	0	daiin chol oldaiin
+1	zl	f54v.16	min2	3	daiin chol oldaiin	3	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	3	0	0	0	daiin chol oldaiin
+1	zl	f56v.15	any	5	otchol chol chol daiin chotaiin	3	15 15 10 14 / 12 / 10 14 / 12 / 10 14 / 10 12 9 8 / 12 15 12 9 8	7	2	2	2	otchol ch ol ch ol daiin chotaiin
+1	zl	f56v.16	any	6	s o kchol chol chol daiin	1	15 / 10 / 16 12 / 10 14 / 12 / 10 14 / 12 / 10 14 / 10 12 9 8	9	4	3	2	s o kch ol ch ol ch ol daiin
+2	zl	f57r.5	any	3	qokcho daiin cheeodam	2	1 16 12 / 10 / 10 12 9 8 / 12 4 5 10 7 2	4	1	1	1	qokch o daiin cheeodam
+2	zl	f57r.5	any	3	qokcho daiin cheeodam	3	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	3	0	0	0	qokcho daiin cheeodam
+1	zl	f57r.5	min2	3	qokcho daiin cheeodam	3	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	3	0	0	0	qokcho daiin cheeodam
+1	zl	f67r2.18	any	3	qopchy daiin dal	3	1 / 14 16 / 10 12 9 8 / 7 / 14	5	3	2	3	qo pchy daiin da l
+1	zl	f67r2.30	any	2	ochol olol	1	10 12 / 10 14 / 10 14 / 10 14	4	0	2	0	och ol ol ol
+1	zl	f67r2.30	min2	2	ochol olol	1	10 12 / 10 14 / 10 14 / 10 14	4	0	2	0	och ol ol ol
+1	zl	f67r2.36	any	3	ytor daiin or	2	16 14 / 10 10 / 10 12 9 8 / 10 10	4	0	1	0	yt or daiin or
+1	zl	f67r2.36	min2	3	ytor daiin or	2	16 14 / 10 10 / 10 12 9 8 / 10 10	4	0	1	0	yt or daiin or
+1	zl	f67r2.39	any	3	sor chedaiin dy	1	15 / 10 10 / 13 1 10 12 9 8 / 10 16	4	1	1	1	s or chedaiin dy
+1	zl	f67r2.46	any	2	yekees oraly	2	16 2 6 4 5 15 / 10 10 16 16	2	0	0	0	yekees oraly
+1	zl	f67r2.46	min2	2	yekees oraly	2	16 2 6 4 5 15 / 10 10 16 16	2	0	0	0	yekees oraly
+2	zl	f75r.48	any	2	daly ychey	2	11 / 16 / 16 / 12 4 16	4	3	2	3	dal y y chey
+2	zl	f75r.48	any	2	daly ychey	3	10 / 16 16 / 16 / 12 4 16	4	2	2	2	d aly y chey
+1	zl	f75v.49	any	6	por shey okain chedy qolsheol olchedy	4	9 / 10 10 / 16 4 16 / 6 11 / 9 8 / 13 1 10 16 / 1 7 16 4 / 10 14 / 10 14 / 13 1 10 16	10	1	4	1	p or shey oka in chedy qolshe ol ol chedy
+1	zl	f75v.59	any	3	qokeedy qokol olkol	3	1 6 2 1 10 16 / 1 16 / 10 14 / 10 14 9 / 10 14	5	0	2	0	qokeedy qok ol olk ol
+1	zl	f75v.59	min2	3	qokeedy qokol olkol	3	1 6 2 1 10 16 / 1 16 / 10 14 / 10 14 9 / 10 14	5	0	2	0	qokeedy qok ol olk ol
+1	zl	f76r.56	min2	6	qokaiin ol shedy qokeey or shdy	3	1 12 9 8 / 10 14 / 16 4 / 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	7	0	1	0	qokaiin ol she dy qokeey or shdy
+1	zl	f77r.48	any	2	sodar oloky	1	15 / 10 7 12 / 10 14 5 16	3	1	1	1	s odar oloky
+1	zl	f77v.28	min2	6	ychedy qokedy qoked ol sheor olchdy	2	16 13 1 10 16 / 1 16 1 10 16 / 1 16 1 10 / 10 14 / 16 4 / 10 10 / 10 14 / 12 10 16	8	0	2	0	ychedy qokedy qoked ol she or ol chdy
+1	zl	f78v.22	min2	10	okol shey ol shedy okal okchey okeol ol chedy qol	1	10 6 / 10 14 / 16 4 16 / 10 14 / 16 4 / 10 16 / 6 11 14 / 10 6 / 12 4 16 / 6 2 / 10 14 / 10 14 / 13 1 10 16 / 1 7	14	0	4	0	ok ol shey ol she dy okal ok chey oke ol ol chedy qol
+1	zl	f83r.49	any	3	sol daiiin chedy	1	15 / 10 14 / 10 12 9 / 9 8 / 13 1 10 16	5	1	2	1	s ol daii in chedy
+1	zl	f84r.46	min2	6	dchedy qokedy ar oror okedy okedy	3	10 15 2 / 10 16 / 1 16 1 10 16 / 14 / 10 10 / 10 10 / 2 10 16 / 6 2 / 10 16	9	1	3	0	dche dy qokedy ar or or okedy oke dy
+1	zl	f84v.27	min2	6	y or shedy qolkeedy olchedy olkal	2	16 / 10 10 / 16 4 / 10 16 / 1 7 6 4 5 / 10 16 / 10 14 / 13 1 10 16 / 10 14 / 6 16	10	1	4	0	y or she dy qolkee dy ol chedy ol kal
+1	zl	f86v3.33	any	7	ytchey otaiin kshd qotar chear or am	2	16 14 12 4 16 / 17 / 12 9 8 / 6 / 16 10 / 1 17 11 10 / 12 4 14 / 10 10 / 11 2	9	2	2	2	ytchey ot aiin k shd qotar chear or am
+2	zl	f89v1.12	any	2	qokar odaiin	2	1 16 11 12 / 8 12 9 8	2	0	0	0	qokar odaiin
+2	zl	f89v1.12	any	2	qokar odaiin	3	1 6 11 10 / 10 / 10 12 9 8	3	1	1	1	qokar o daiin
+1	zl	f89v1.12	min2	2	qokar odaiin	2	1 16 11 12 / 8 12 9 8	2	0	0	0	qokar odaiin
+1	zl	f103r.4	min2	9	ychedy qokedy okedy qokeey okey chdar ol loty chedaraly	2	16 13 1 10 16 / 1 16 1 10 16 / 6 2 / 10 16 / 1 16 1 4 16 / 10 6 4 16 / 15 1 / 10 14 / 14 15 16 / 15 2 7 12 / 16 16	11	0	2	0	ychedy qokedy oke dy qokeey okey chdar ol loty chedar aly
+1	zl	f103r.34	any	3	sheod oshey cheedalaiin	4	16 4 9 / 10 16 4 16 / 15 2 1 10 / 16 12 9 8	4	0	1	0	sheod oshey cheed alaiin
+1	zl	f103r.34	min2	3	sheod oshey cheedalaiin	4	16 4 9 / 10 16 4 16 / 15 2 1 10 / 16 12 9 8	4	0	1	0	sheod oshey cheed alaiin
+1	zl	f107r.23	any	3	chodaiin shar chodaiin	2	15 10 / 10 12 9 8 / 16 3 / 15 10 / 10 12 9 8	5	0	2	0	cho daiin shar cho daiin
+1	zl	f107r.23	min2	3	chodaiin shar chodaiin	2	15 10 / 10 12 9 8 / 16 3 / 15 10 / 10 12 9 8	5	0	2	0	cho daiin shar cho daiin
+1	zl	f107v.44	any	7	kaich o l air arody qokeey qokeey	1	16 11 / 9 12 / 10 / 7 / 11 / 9 10 / 11 12 / 8 16 / 1 16 1 4 16 / 1 16 1 4 16	10	3	3	1	ka ich o l a ir ar ody qokeey qokeey
+1	zl	f113v.27	any	5	y cheeo l cheeo alkeedy	2	16 / 12 4 5 10 / 7 / 13 1 4 / 10 / 11 14 9 5 2 / 10 16	7	3	2	1	y cheeo l chee o alkee dy
+2	it	f1r.21	any	2	otol daiiin	2	17 10 14 / 10 12 9 / 9 8	3	0	1	0	otol daii in
+2	it	f1r.21	any	2	otol daiiin	3	15 / 10 14 / 10 12 9 / 9 8	4	1	2	1	ot ol daii in
+1	it	f1r.21	min2	2	otol daiiin	2	17 10 14 / 10 12 9 / 9 8	3	0	1	0	otol daii in
+1	it	f3r.4	any	6	schey chor chal cham cham cho	1	15 12 4 16 / 15 10 10 / 12 16 / 13 11 2 / 13 11 2 / 12 / 10	7	2	1	2	schey chor chal cham cham ch o
+1	it	f6r.11	any	4	ychar olchad ol chokaiin	2	16 13 11 12 / 10 14 / 13 11 10 / 10 14 / 12 5 12 9 8	5	0	1	0	ychar ol chad ol chokaiin
+1	it	f6r.11	min2	4	ychar olchad ol chokaiin	2	16 13 11 12 / 10 14 / 13 11 10 / 10 14 / 12 5 12 9 8	5	0	1	0	ychar ol chad ol chokaiin
+1	it	f6v.20	any	4	dchor choldar okol daiin	3	10 15 10 10 / 12 / 10 14 10 14 / 6 10 14 / 10 12 9 8	5	1	1	1	dchor ch oldar okol daiin
+1	it	f8r.8	any	2	ocho daiin	1	10 12 / 10 / 10 12 9 8	3	1	1	1	och o daiin
+1	it	f13v.5	any	2	qoky daiin	3	1 16 / 10 12 9 8	2	0	0	0	qoky daiin
+1	it	f13v.5	min2	2	qoky daiin	3	1 16 / 10 12 9 8	2	0	0	0	qoky daiin
+1	it	f16v.13	any	2	sokar oaorar	1	15 / 10 6 3 / 10 11 / 10 10 3	4	1	2	1	s okar oa orar
+1	it	f19r.12	any	4	ykchor chor daiin daiinol	2	16 16 12 / 10 10 / 12 / 10 10 / 10 12 9 8 / 10 12 9 8 / 10 14	7	1	3	1	ykch or ch or daiin daiin ol
+1	it	f24r.16	any	5	sham okeal dal dam dal	4	16 / 11 2 / 5 5 11 14 / 7 / 14 / 7 2 / 7 / 7	8	5	3	5	sh am okeal da l dam da l
+1	it	f25r.6	any	2	okal chotaiin	2	6 11 14 / 12 15 12 9 8	2	0	0	0	okal chotaiin
+1	it	f25r.6	min2	2	okal chotaiin	2	6 11 14 / 12 15 12 9 8	2	0	0	0	okal chotaiin
+1	it	f26r.6	any	2	rchedy qokedy	4	10 / 13 1 10 16 / 1 16 1 10 16	3	1	1	1	r chedy qokedy
+1	it	f26r.6	min2	2	rchedy qokedy	3	12 15 2 / 10 16 / 1 16 1 10 16	3	0	1	0	rche dy qokedy
+1	it	f28v.6	any	2	daiin chkaiin	3	10 12 9 8 / 12 9 12 9 8	2	0	0	0	daiin chkaiin
+1	it	f28v.6	min2	2	daiin chkaiin	3	10 12 9 8 / 12 9 12 9 8	2	0	0	0	daiin chkaiin
+1	it	f30v.11	any	4	sol chokcheey daiin kchydy	1	15 / 10 14 / 12 5 / 13 1 4 16 / 10 12 9 8 / 6 / 12 17 16	7	2	3	2	s ol chok cheey daiin k chydy
+2	it	f32r.8	any	3	qoar daiin dam	2	1 11 10 / 10 12 9 8 / 7 2	3	0	0	0	qoar daiin dam
+2	it	f32r.8	any	3	qoar daiin dam	3	1 14 / 10 12 9 8 / 7 2	3	0	0	0	qoar daiin dam
+2	it	f32r.8	min2	3	qoar daiin dam	2	1 11 10 / 10 12 9 8 / 7 2	3	0	0	0	qoar daiin dam
+2	it	f32r.8	min2	3	qoar daiin dam	3	1 14 / 10 12 9 8 / 7 2	3	0	0	0	qoar daiin dam
+1	it	f32r.9	any	2	dytchor dary	3	10 16 14 12 / 10 10 / 7 12 16	3	0	1	0	dytch or dary
+1	it	f32r.9	min2	2	dytchor dary	3	10 16 14 12 / 10 10 / 7 12 16	3	0	1	0	dytch or dary
+1	it	f35v.11	any	2	qotcheeaiin chodaiin	3	1 17 13 1 4 12 9 8 / 12 8 12 9 8	2	0	0	0	qotcheeaiin chodaiin
+1	it	f35v.11	min2	2	qotcheeaiin chodaiin	3	1 17 13 1 4 12 9 8 / 12 8 12 9 8	2	0	0	0	qotcheeaiin chodaiin
+2	it	f35v.16	any	3	ydaiin okeey daiin	2	16 / 10 12 9 8 / 2 4 16 / 10 12 9 8	4	1	1	1	y daiin okeey daiin
+2	it	f35v.16	any	3	ydaiin okeey daiin	3	17 12 9 8 / 2 4 16 / 10 12 9 8	3	0	0	0	ydaiin okeey daiin
+1	it	f35v.16	min2	3	ydaiin okeey daiin	3	17 12 9 8 / 2 4 16 / 10 12 9 8	3	0	0	0	ydaiin okeey daiin
+1	it	f36v.10	any	3	ykchotchy daiin daiild	2	16 16 12 15 15 / 16 / 10 12 9 8 / 10 12 9 14 10	4	1	1	1	ykchotch y daiin daiild
+1	it	f37v.7	any	2	qotchor daiin	2	1 14 12 / 10 10 / 10 12 9 8	3	0	1	0	qotch or daiin
+1	it	f37v.7	min2	2	qotchor daiin	2	1 14 12 / 10 10 / 10 12 9 8	3	0	1	0	qotch or daiin
+1	it	f37v.9	any	5	dor chor sho daiiin daiin	3	10 / 10 10 / 12 / 10 10 / 16 / 10 / 10 12 9 / 9 8 / 10 12 9 8	9	4	4	4	d or ch or sh o daii in daiin
+2	it	f37v.16	any	3	qotor daiin chotaiin	2	1 14 / 10 10 / 10 12 9 8 / 12 15 12 9 8	4	0	1	0	qot or daiin chotaiin
+2	it	f37v.16	any	3	qotor daiin chotaiin	3	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3	0	0	0	qotor daiin chotaiin
+2	it	f37v.16	min2	3	qotor daiin chotaiin	2	1 14 / 10 10 / 10 12 9 8 / 12 15 12 9 8	4	0	1	0	qot or daiin chotaiin
+2	it	f37v.16	min2	3	qotor daiin chotaiin	3	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3	0	0	0	qotor daiin chotaiin
+1	it	f37v.23	any	3	yto chol daiin	2	16 14 / 10 / 13 / 10 14 / 10 12 9 8	5	2	2	2	yt o ch ol daiin
+1	it	f42r.20	any	8	shol chol shoky okol sho chol chol chal	4	16 / 10 14 / 12 / 10 14 / 16 5 16 / 6 10 14 / 16 / 10 / 13 / 10 14 / 12 / 10 14 / 12 16	13	6	5	6	sh ol ch ol shoky okol sh o ch ol ch ol chal
+2	it	f42v.15	any	3	chokey chol okey	1	13 / 10 6 4 16 / 15 10 14 / 10 6 4 16	4	1	1	1	ch okey chol okey
+2	it	f42v.15	any	3	chokey chol okey	2	15 10 6 4 16 / 15 10 14 / 10 6 4 16	3	0	0	0	chokey chol okey
+2	it	f42v.15	min2	3	chokey chol okey	2	15 10 6 4 16 / 15 10 14 / 10 6 4 16	3	0	0	0	chokey chol okey
+2	it	f42v.15	min2	3	chokey chol okey	4	12 5 / 4 16 / 15 10 14 / 10 6 4 16	4	0	1	0	chok ey chol okey
+1	it	f46v.13	any	2	ykar chedy	2	16 16 11 12 / 13 1 10 16	2	0	0	0	ykar chedy
+1	it	f46v.13	min2	2	ykar chedy	2	16 16 11 12 / 13 1 10 16	2	0	0	0	ykar chedy
+1	it	f49v.10	any	3	shol shodaiin qotchar	4	16 / 10 14 / 16 8 12 9 8 / 1 14 12 3	4	1	1	1	sh ol shodaiin qotchar
+1	it	f49v.12	any	3	qotchy chokchy choky	3	1 17 13 / 16 / 12 5 15 / 16 / 12 5 16	5	2	2	2	qotch y chokch y choky
+1	it	f49v.14	any	3	chotchy chodaiin dan	4	12 15 15 / 16 / 12 8 12 9 8 / 7 / 8	5	3	2	3	chotch y chodaiin da n
+1	it	f51v.13	any	3	daiin cheol cheodain	3	10 12 9 8 / 12 4 / 10 14 / 12 4 9 11 / 9 8	5	0	2	0	daiin che ol cheoda in
+1	it	f51v.13	min2	3	daiin cheol cheodain	3	10 12 9 8 / 12 4 / 10 14 / 12 4 9 11 / 9 8	5	0	2	0	daiin che ol cheoda in
+1	it	f54v.4	any	8	dar chor cheky chol okaiin chody chol dy	2	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	8	1	0	0	dar chor cheky chol okaiin chody chol dy
+1	it	f54v.4	min2	8	dar chor cheky chol okaiin chody chol dy	2	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	8	1	0	0	dar chor cheky chol okaiin chody chol dy
+1	it	f54v.16	any	3	daiin chol oldaiin	3	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	3	0	0	0	daiin chol oldaiin
+1	it	f54v.16	min2	3	daiin chol oldaiin	3	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	3	0	0	0	daiin chol oldaiin
+1	it	f56r.4	any	7	qotchor chor chokor chkar chy okar chdy	2	1 14 12 / 10 10 / 12 / 10 10 / 12 5 / 10 10 / 12 9 14 / 15 / 16 / 6 11 10 / 12 10 16	11	3	4	3	qotch or ch or chok or chkar ch y okar chdy
+1	it	f56v.15	any	5	otchol chol chol daiin chotaiin	3	15 15 10 14 / 12 / 10 14 / 12 / 10 14 / 10 12 9 8 / 12 15 12 9 8	7	2	2	2	otchol ch ol ch ol daiin chotaiin
+2	it	f57r.5	any	3	qokcho daiin cheeodam	2	1 16 12 / 10 / 10 12 9 8 / 12 4 5 10 7 2	4	1	1	1	qokch o daiin cheeodam
+2	it	f57r.5	any	3	qokcho daiin cheeodam	3	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	3	0	0	0	qokcho daiin cheeodam
+1	it	f57r.5	min2	3	qokcho daiin cheeodam	3	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	3	0	0	0	qokcho daiin cheeodam
+1	it	f67r2.21	any	3	rain am or	2	3 9 8 / 11 2 / 10 10	3	0	0	0	rain am or
+1	it	f67r2.21	min2	3	rain am or	2	3 9 8 / 11 2 / 10 10	3	0	0	0	rain am or
+1	it	f67r2.30	any	2	ochol olol	1	10 12 / 10 14 / 10 14 / 10 14	4	0	2	0	och ol ol ol
+1	it	f67r2.30	min2	2	ochol olol	1	10 12 / 10 14 / 10 14 / 10 14	4	0	2	0	och ol ol ol
+3	it	f67r2.35	any	3	chol daiin okol	1	13 / 10 14 / 10 12 9 8 / 10 6 / 10 14	5	1	2	1	ch ol daiin ok ol
+3	it	f67r2.35	any	3	chol daiin okol	2	15 10 14 / 10 12 9 8 / 5 / 10 14	4	1	1	1	chol daiin ok ol
+3	it	f67r2.35	any	3	chol daiin okol	4	12 / 10 14 / 10 12 9 8 / 10 6 / 10 14	5	1	2	1	ch ol daiin ok ol
+1	it	f67r2.36	any	3	ytor daiin or	2	16 14 / 10 10 / 10 12 9 8 / 10 10	4	0	1	0	yt or daiin or
+1	it	f67r2.36	min2	3	ytor daiin or	2	16 14 / 10 10 / 10 12 9 8 / 10 10	4	0	1	0	yt or daiin or
+1	it	f67r2.39	any	3	sor chedaiin dy	1	15 / 10 10 / 13 1 10 12 9 8 / 10 16	4	1	1	1	s or chedaiin dy
+1	it	f67r2.46	any	2	yekees oraly	2	16 2 6 4 5 15 / 10 10 16 16	2	0	0	0	yekees oraly
+1	it	f67r2.46	min2	2	yekees oraly	2	16 2 6 4 5 15 / 10 10 16 16	2	0	0	0	yekees oraly
+3	it	f67v2.9	any	5	okeol chol ar okol dam	1	10 6 4 / 10 14 / 12 / 10 14 / 11 12 / 5 / 10 14 / 7 2	8	2	3	2	oke ol ch ol ar ok ol dam
+3	it	f67v2.9	any	5	okeol chol ar okol dam	3	5 5 10 14 / 12 / 10 14 / 11 12 / 6 10 14 / 7 2	6	1	1	1	okeol ch ol ar okol dam
+3	it	f67v2.9	any	5	okeol chol ar okol dam	4	2 / 10 14 / 12 / 10 14 / 11 12 / 10 6 / 10 14 / 7 2	8	2	3	2	oke ol ch ol ar ok ol dam
+2	it	f75r.48	any	2	daly ychey	2	11 / 16 / 16 / 12 4 16	4	3	2	3	dal y y chey
+2	it	f75r.48	any	2	daly ychey	3	10 / 16 16 / 16 / 12 4 16	4	2	2	2	d aly y chey
+1	it	f75v.59	any	3	qokeedy qokol olkol	3	1 6 2 1 10 16 / 1 16 / 10 14 / 10 14 9 / 10 14	5	0	2	0	qokeedy qok ol olk ol
+1	it	f75v.59	min2	3	qokeedy qokol olkol	3	1 6 2 1 10 16 / 1 16 / 10 14 / 10 14 9 / 10 14	5	0	2	0	qokeedy qok ol olk ol
+1	it	f76r.56	min2	6	qokaiin ol shedy qokeey or shdy	3	1 12 9 8 / 10 14 / 16 4 / 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	7	0	1	0	qokaiin ol she dy qokeey or shdy
+1	it	f77r.25	min2	8	otedy qokor shedy qokal shedar dal chedy daror	2	17 2 / 10 16 / 1 16 / 10 10 / 16 4 / 10 16 / 1 16 / 11 14 / 16 4 4 / 11 / 13 1 10 16 / 7 12 / 10 10	13	1	5	0	ote dy qok or she dy qok al shedar dal chedy dar or
+1	it	f77r.48	any	2	sodar oloky	1	15 / 10 7 12 / 10 14 5 16	3	1	1	1	s odar oloky
+1	it	f83r.49	any	3	sol daiiin chedy	1	15 / 10 14 / 10 12 9 / 9 8 / 13 1 10 16	5	1	2	1	s ol daii in chedy
+1	it	f84v.27	min2	6	y or shedy qolkeedy olchedy olkal	2	16 / 10 10 / 16 4 / 10 16 / 1 7 6 4 5 / 10 16 / 10 14 / 13 1 10 16 / 10 14 / 6 16	10	1	4	0	y or she dy qolkee dy ol chedy ol kal
+1	it	f86v3.33	any	7	ytchey otaiin kshd qotar chear or am	2	16 14 12 4 16 / 17 / 12 9 8 / 6 / 16 10 / 1 17 11 10 / 12 4 14 / 10 10 / 11 2	9	2	2	2	ytchey ot aiin k shd qotar chear or am
+2	it	f89v1.12	any	2	qokar odaiin	2	1 16 11 12 / 8 12 9 8	2	0	0	0	qokar odaiin
+2	it	f89v1.12	any	2	qokar odaiin	3	1 6 11 10 / 10 / 10 12 9 8	3	1	1	1	qokar o daiin
+1	it	f89v1.12	min2	2	qokar odaiin	2	1 16 11 12 / 8 12 9 8	2	0	0	0	qokar odaiin
+1	it	f103r.4	min2	9	ychedy qokedy okedy qokeey okey chdarol loty chedar aly	2	16 13 1 10 16 / 1 16 1 10 16 / 6 2 / 10 16 / 1 16 1 4 16 / 10 6 4 16 / 12 10 14 10 14 / 14 15 16 / 15 2 7 12 / 16 16	10	0	1	0	ychedy qokedy oke dy qokeey okey chdarol loty chedar aly
+1	it	f103r.34	any	3	sheod oshey cheedalaiin	4	16 4 9 / 10 16 4 16 / 15 2 1 10 / 16 12 9 8	4	0	1	0	sheod oshey cheed alaiin
+1	it	f103r.34	min2	3	sheod oshey cheedalaiin	4	16 4 9 / 10 16 4 16 / 15 2 1 10 / 16 12 9 8	4	0	1	0	sheod oshey cheed alaiin
+1	it	f107r.23	any	3	chodaiin shar chodaiin	2	15 10 / 10 12 9 8 / 16 3 / 15 10 / 10 12 9 8	5	0	2	0	cho daiin shar cho daiin
+1	it	f107r.23	min2	3	chodaiin shar chodaiin	2	15 10 / 10 12 9 8 / 16 3 / 15 10 / 10 12 9 8	5	0	2	0	cho daiin shar cho daiin
+1	it	f113v.27	min2	3	ycheeol cheeo alkeedy	2	16 13 1 4 / 10 14 / 12 4 5 10 / 11 14 9 5 2 / 10 16	5	0	2	0	ychee ol cheeo alkee dy
+1	it	f115r.34	any	5	cheeo lkeeey okeey raiin cheky	4	12 4 5 10 / 7 6 4 / 1 4 16 / 10 / 16 1 4 16 / 3 9 / 9 8 / 13 1 9 16	8	1	3	1	cheeo lke eey o keey rai in cheky

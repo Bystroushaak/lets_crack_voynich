@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>At the writing desk · I601</title>
+<style>
+:root{color-scheme:light;--text:#172d32;--muted:#496065;--leaf:#075e57;--gold:#ffdf91;--rule:#c9c5b5;--paper:#f9f6ec;--stone:#eae5d5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:16px/1.5 system-ui,sans-serif;background:var(--paper)}
+main{max-width:1180px;margin:auto;padding:clamp(14px,3vw,40px)}
+h1,h2,p{margin:0}
+header,.meta,.tabs,.bar,.badge,.legend,.toggle,.source,.matrix,.duo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.bar,.source,.matrix{justify-content:space-between}
+header{border-top:4px double var(--text);padding:16px 0}
+h1{font:normal clamp(30px,5vw,47px)/1.08 Georgia,serif;letter-spacing:-.03em}
+h2{font:normal 24px/1.22 Georgia,serif;margin:3px 0 8px}
+.meta,.caps,.legend{font-size:12px;letter-spacing:.08em;font-weight:650;text-transform:uppercase;text-wrap:pretty}
+.meta,.legend,.sub,.source,.hint{color:var(--muted)}
+button,a{color:var(--leaf);font:inherit;text-underline-offset:.18em}
+button{color:var(--text);border:1px solid var(--rule);border-radius:8px;cursor:pointer;background:transparent;min-height:40px;padding:7px 12px;touch-action:manipulation}
+button:hover{background:#f0ebdc}
+button[aria-pressed=true],button.on{color:white;background:var(--leaf);border-color:var(--leaf)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #aa511b;outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}
+.small{font-size:14px}
+.tabs{gap:7px;margin:8px 0 16px}
+.tabs button{font-size:15px;flex:1 0 auto;white-space:nowrap}
+.sub{max-width:74ch;line-height:1.55}
+.scene{display:grid;grid-template-columns: minmax(320px,1fr) minmax(360px,1fr);gap:clamp(12px,3.8vw,52px);align-items:start;padding:12px 0 18px}
+.figure{min-width:0}
+svg{width:100%;height:auto;display:block;margin:auto;max-width:570px}
+svg text{font-family:Georgia,'DejaVu Serif',serif;text-anchor:middle}
+svg .num{font-family:system-ui,sans-serif;font-size:17px;font-weight:600}
+.legend{justify-content:center;letter-spacing:.02em;text-transform:none;font-weight:500;gap:10px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--leaf)}
+.legend i.gold{background:var(--gold);border:1px solid #bf8a2e}
+.legend i.mark{background:#993e24}
+.badge{font-weight:600;font-size:13px;letter-spacing:.05em;color:var(--muted)}
+.source{margin-bottom:10px;gap:8px;font-size:14px}
+.matrix{min-height:75px;border-block:1px solid var(--rule);padding:8px 0;margin-bottom:12px;gap:6px;justify-content:center;text-align:center}
+.matrix>span{display:grid;line-height:1.28;min-width:18%;font-size:12px;font-weight:600;color:var(--muted)}
+.matrix b{font:normal 31px/1.2 Georgia,serif;color:var(--text)}
+.matrix em{font-size:18px;font-style:normal;color:var(--leaf)}
+.readout{background:#eeeadc;border-left:3px solid var(--leaf);padding:12px 15px;border-radius:0 10px 10px 0;min-height:108px}
+.readout p{font-size:15px}
+.bar{margin:14px 0 8px;gap:6px}
+.bar button{font-size:22px;line-height:1;min-width:44px}
+.bar .badge{justify-content:center;flex:1}
+input[type=range]{width:100%;margin:0 0 10px;accent-color:var(--leaf);min-height:28px;cursor:pointer}
+.sequence{display:flex;gap:8px 12px;flex-wrap:wrap;margin:8px 0 14px;align-items:start}
+.word{display:flex;border-radius:7px;box-shadow:0 0 0 1px var(--rule);overflow:hidden}
+.word button{min-width:31px;border:none;border-radius:0;padding:4px 5px 5px;line-height:1.18}
+.word button+button{border-left:1px solid var(--rule)}
+.word b{display:block;font:normal 21px/1.2 Georgia,serif}
+.word small{display:block;font-size:13px;font-variant-numeric:tabular-nums}
+.word button.now{color:var(--text);background:var(--gold);box-shadow:inset 0 -3px #8f4527}
+.word button.done{color:white;background:var(--leaf)}
+.word button:focus-visible{outline-offset:-3px}
+.toggle{gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+.toggle button{padding:6px 10px;font-size:14px}
+[hidden]{display:none!important}
+.hint{font-size:14px;max-width:73ch}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid var(--rule);padding:20px 0}
+.note p{max-width:68ch;font-size:15px}
+footer{padding-top:16px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+@media(max-width:775px){
+ .scene{display:flex;flex-direction:column;gap:18px}
+ .figure,.steps{width:100%}
+ svg{max-width:min(100%,54vh)}
+ .note{grid-template-columns:1fr;gap:16px}
+ .tabs button{flex-basis:45%;padding:6px}
+ header{gap:8px}.meta{font-size:11px}.tabs{margin-bottom:4px}.readout{min-height:auto}
+}
+@media(max-width:400px){
+ .matrix b{font-size:25px}.tabs button{font-size:14px}.matrix>span{min-width:16%}.legend{gap:6px}.sub{font-size:15px}
+}
+@media print{body{background:white}main{padding:0}.tabs,.bar,.toggle,input,#lang{display:none}.scene{display:grid;grid-template-columns:1fr 1fr}.word{border:1px solid #bbb}.sequence .word button{color:black}.note{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><div class="meta">Voynich · I601 &nbsp; / &nbsp; <span id="kicker"></span></div><h1 id="title"></h1></div>
+ <button type="button" class="small" id="lang" lang="cs">Česky</button>
+</header>
+<p id="intro" class="sub"></p>
+<nav class="tabs" id="tabs"></nav>
+<section class="scene">
+ <div class="figure">
+  <div id="wheel"></div>
+  <div class="legend"><span><i></i><span id="row"></span></span><span><i class="gold"></i><span id="slot"></span></span><span><i class="mark"></i><span id="mark"></span></span></div>
+ </div>
+ <div class="steps">
+  <div class="source"><span class="caps" id="which"></span><a id="scan" rel="noopener noreferrer" target="_blank"></a></div>
+  <div id="move" aria-live="polite" aria-atomic="true">
+   <div id="matrix" class="matrix"></div>
+   <div class="readout"><h2 id="action"></h2><p id="reason"></p></div>
+  </div>
+  <div class="bar">
+   <button id="first" type="button">↤</button><button id="prev" type="button">←</button>
+   <span class="badge" id="progress"></span>
+   <button id="next" type="button">→</button><button id="last" type="button">↦</button>
+  </div>
+  <input id="scrub" min="0" max="22" value="0" type="range">
+  <div class="caps" id="pairing"></div>
+  <div id="sequence" class="sequence"></div>
+  <div class="toggle" id="switches">
+   <button type="button" id="swap1">chor ⇄ chol</button>
+   <button type="button" id="swap2">chody ⇄ chol</button>
+   <button type="button" id="reset"></button>
+  </div>
+  <div class="toggle" id="recode"><button type="button" id="other"></button></div>
+  <p id="help" class="hint"></p>
+ </div>
+</section>
+<section class="note">
+ <div><h2 id="why"></h2><p id="insight"></p></div>
+ <div><h2 id="how"></h2><p id="method"></p></div>
+</section>
+<footer id="limit"></footer>
+<noscript>Open this local file with JavaScript enabled to step through the eight verified traces.</noscript>
+</main>
+<script>
+"use strict";
+const DATA=@TRACES@;
+const by=id=>document.getElementById(id);
+let cs = location.hash==="#cs" || (location.hash!=="#en" && /^cs\b/.test(navigator.language));
+let sample=0, cursor=DATA.traces[0].focus;
+const tr=(a,b)=>cs?b:a;
+const trace=()=>DATA.traces[sample];
+const T=Math.PI*2;
+function point(r,u) {
+ const a=T*u/17;
+ return [340+r*Math.sin(a),340-r*Math.cos(a)].map(x=>Number(x.toFixed(2)));
+}
+function sector(r1,r2,o) {
+ const a=point(r1,o-.484), b=point(r2,o-.484), c=point(r2,o+.484), d=point(r1,o+.484);
+ return "M"+a+" L"+b+" A"+r2+","+r2+" 0 0,1 "+c+" L"+d+" A"+r1+","+r1+" 0 0,0 "+a+"Z";
+}
+function dial(s) {
+ const [p,x,v]=s.hand;
+ const navy="#172d32",leaf="#075e57",ink="#993e24";
+ const alt=tr("Row","Řada")+" P"+p+", "+tr("slot","pozice")+" "+x+", "+tr("phase","fáze")+" "+v;
+ const out=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="'+alt+'"><title>'+alt+'</title>'];
+ function circle(r,fill,stroke,width=1){out.push('<circle cx="340" cy="340" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'"/>')}
+ function label(r,o,text,color,size,weight=400,kind=""){
+  const [a,b]=point(r,o);
+  out.push('<text x="'+a+'" y="'+(b+size*.33)+'" text-anchor="middle" fill="'+color+'" font-size="'+size+'" font-family="DejaVu Serif,Georgia,serif" font-weight="'+weight+'" class="'+kind+'">'+text+'</text>');
+ }
+ circle(333,"#efeada",navy,1.3);
+ circle(327,"none","#b2b5a3");
+ circle(296,"#f9f6ec","#898e7b");
+ for(let i=0;i<17;i++){
+  const col=i+1===x;
+  if(col)out.push('<path d="'+sector(296,326,i)+'" fill="'+navy+'"/>');
+  label(311,i,i+1,col?"#fff":navy,17,600,"num");
+  DATA.table.forEach((row,k)=>{
+   const active=p===k+1, target=col&&active, r=272-k*44;
+   const color=target?"#ffdf91":active?leaf:col?"#faedcb":k%2?"#efeada":"#e6e4d7";
+   out.push('<path d="'+sector(r-21,r+21,i)+'" fill="'+color+'"/>');
+   label(r,i,row[i],target?navy:active?"#fff":navy,row[i].length>3?16:19,target?700:400);
+  });
+ }
+ circle(116,"#fffdf4","#888b7b");
+ circle(106,"none","#d2c9b0");
+ for(let i=0;i<17;i++){
+  const [a,b]=point(96,i), special=[9,12,14].includes(i), now=v===i;
+  if(now||special)out.push('<circle cx="'+a+'" cy="'+b+'" r="11" fill="'+(now?ink:"#f4e3bf")+'"/>');
+  label(96,i,i,now?"#fff":special?ink:"#4a5c60",13,now||special?700:400);
+ }
+ const tip=point(82,v),l=point(70,v-.19),r=point(70,v+.19);
+ out.push('<path d="M'+l+' L'+tip+' L'+r+' Z" fill="'+ink+'"/>');
+ label(23,0,"P"+p+" · "+x,navy,25);
+ label(8,8.5,s.text,leaf,29,700);
+ label(37,8.5,tr("phase ","fáze ")+v,ink,16);
+ out.push("</svg>");
+ return out.join("");
+}
+const cases=["f54v.4","f108r.8","f51v.7","f89r2.6"];
+const entry=[0,4,5,6];
+function set(id,value){by(id).textContent=value}
+function pressed(el,value){el.setAttribute("aria-pressed",String(Boolean(value)))}
+function cap(id,value){by(id).title=value;by(id).setAttribute("aria-label",value)}
+function join(a){return a.join(" ")}
+function describe(s,t){
+ const [p,x,v]=s.hand,[q,y,u]=s.prior;
+ const word=t.words[s.word],f=word+" · P"+p;
+ let title=f, detail="";
+ if(!cursor){
+  title=tr("Start at ","Začátek na ")+"P"+p;
+  detail=tr("Begin with phase 0. Take the first input in this row. The initial setting is supplied.","Začínáme ve fázi 0. První číslo hledej v této řadě. Počáteční nastavení je zadané.");
+ }else if(s.piece){
+  title=tr("Inside ","Uvnitř ")+word;
+  detail=tr("Move one row back","Posuň se o řadu zpět")+" P"+q+" → P"+p+". "+tr("Count the turn","Přičti otočení")+" "+u+" + ("+x+" − "+y+") ≡ "+v+" (mod 17).";
+ }else{
+  const head=tr("At the space before ","Mezera před ")+word;
+  title=head;
+  if(s.base!==p){
+   detail=tr("The ordinary row P"+s.base+" cannot read this word. Use the only legible proposal, P"+p+".","Běžná řada P"+s.base+" tohle slovo nepřečte. Jediný čitelný návrh vede na P"+p+".");
+   if(word==="cheodal") detail+=tr(" The previous P2/16 and the new 12 allow a half-turn."," Předchozí P2/16 a nové číslo 12 dovolí půlotáčku.");
+   if(word==="dy") detail+=tr(" The complete input 10 16 selects P3."," Celý vstup 10 16 vybírá P3.");
+  }else if(word==="ypch"&&t.synthetic){
+   detail=tr("Input 13 proposes ch on P1. The ordinary P4 would read ch as 12, so stay on P4. Cell 13 writes ypch.","Číslo 13 nabízí ch na P1. Běžná P4 by ch přečetla jako 12, proto zůstaň na P4. V buňce 13 najdeš ypch.");
+  }else if(word==="ch"&&t.loc==="f108r.8"){
+   detail=tr("At phase 9 the ordinary row is P4. Its ch reads 12. P1 could also write ch using 13, so that exceptional move is barred.","Fáze 9 vybírá P4. Tam ch znamená 12. Na P1 by šlo zapsat ch také pomocí 13, proto se tenhle odskok nesmí použít.");
+  }else{
+   const rule={9:tr("choose P4","vyber P4"),12:tr("step clockwise","krok po směru"),14:tr("step counterclockwise","krok proti směru")}[u]||tr("stay on this row","zůstaň v řadě");
+   detail=tr("Phase ","Fáze ")+u+" · "+rule+". "+tr("The ordinary row reads ","Běžná řada přečte ")+word+".";
+  }
+  detail+=tr(" Phase stays at "," Fáze zůstane ")+v+".";
+ }
+ if(p===3&&x===1&&s.text!=="qok")detail+=tr(" The local spelling of qok here is "," V této pozici se qok zkrátí na ")+s.text+".";
+ return [title,detail];
+}
+function captions(){
+ const t=trace();
+ const first=sample<4, middle=t.loc==='f108r.8';
+ document.documentElement.lang=cs?"cs":"en";
+ document.title=tr("At the writing desk","Písařův krok")+" · I601";
+ set("title",tr("At the writing desk","Písařův krok"));
+ set("kicker",tr("A trial reading","Zkušební čtení"));
+ set("lang",tr("Česky","English"));by("lang").lang=cs?"en":"cs";
+ set("intro",tr("Follow one input at a time. The number picks a column, the pointer picks a row. The small inner dial remembers how far the hand has moved within words.","Krok za krokem. Číslo vybírá sloupec, ručička řadu. Malý vnitřní kruh si pamatuje, o kolik se ruka otočila uvnitř slov."));
+ set("row",tr("P1 outside → P4 inside","P1 vně → P4 uvnitř"));
+ set("slot",tr("current cell","vybraná buňka"));
+ set("mark",tr("phase","fáze"));
+ set("which",t.loc+" · "+t.first+"–"+t.last+" · "+(t.synthetic?tr("constructed","pokusný zápis"):t.mask?tr("swap","výměna"):tr("as recorded","podle přepisu")));
+ const folio=t.loc.split(".")[0];
+ const page=folio==="f89r2"?"c_88v_and_89r":folio;
+ by("scan").href="https://voynich.rfox.eu/site/g/i/data/scans/"+page+".jpg.html#"+t.loc+"."+t.first;
+ set("scan",tr("See manuscript ↗","Rukopis ↗"));
+ set("pairing",tr("Written pieces above, inputs below","Nahoře zápis, dole vstup"));
+ by("switches").hidden=!first;
+ by("recode").hidden=!middle;
+ set("other",t.synthetic?tr("Return to input 12 · ch","Vrátit vstup 12 · ch"):tr("Try input 13 instead","Zkusit vstup 13"));
+ by("which").style.color=t.synthetic?"#993e24":"";
+ pressed(by("swap1"),t.mask&1);pressed(by("swap2"),t.mask&2);
+ set("reset",tr("Original","Původní"));by("reset").disabled=!t.mask;
+ set("help",tr("Select a piece or use ← and →. The outer labels are input numbers. The middle shows what reaches the page.","Vyber kousek zápisu nebo použij ← a →. Čísla po obvodu jsou vstupy. Uprostřed vidíš, co se dostane na papír."));
+ set("how",tr("Reading back","Čtení zpátky"));
+ set("method",tr("Start in the indicated row. At each space try the ordinary row first. Phase 9 selects P4, 12 advances one row and 14 goes one back. Otherwise stay. Use an exceptional entry only when the ordinary one fails and exactly one allowed alternative works. Check by writing the word again.","Začni v udané řadě. Po mezeře zkus jako první běžnou řadu. Fáze 9 vybírá P4, 12 přidá jednu řadu, 14 jednu ubere. Jinak zůstaň. Výjimka platí jen při neúspěchu běžné řady a jediné možné odbočce. Ověř slovo zpětným zápisem."));
+ if(first){
+  set("why",tr("Four possible orders","Čtyři možná pořadí"));
+  set("insight",tr("Keep the initial signs in place. Four of 120 distinct orders work. Try the swaps. After okaiin all four arrive at P4 / 8 / 0. After dy all four end at P2 / 16 / 9. Two gaps in ZL are uncertain. Here every gap separates input words.","Když začátky slov zůstanou na místě, projdou čtyři ze 120 různých pořadí. Zkus obě výměny. Za okaiin se všechna sejdou na P4 / 8 / 0 a za dy skončí na P2 / 16 / 9. Dvě mezery má ZL nejisté. Tady každá mezera odděluje vstupní slova."));
+ }else if(middle){
+  set("why",tr("The cost of a choice","Cena za volbu"));
+  set("insight",tr("The older I594 admits 12 and 13 for ch, even with both the starting and final settings supplied. Both paths end at P2 / 16 / 6. Try 13. Only the middle spelling changes. This is a constructed variant. The manuscript has ch.","Starší I594 dovoluje pro ch čísla 12 i 13, i když znáš počáteční a konečné nastavení. Obě cesty dojdou na P2 / 16 / 6. Zkus 13. Změní se pouze prostřední slovo. Je to pokusná varianta. V rukopisu stojí ch."));
+ }else{
+  set("why",tr("Two words beginning ch","Dvě slova na ch"));
+  set("insight",tr("Compare f51v.7 and f89r2.6. Both copies of qokcheody take 1 6 13 1 8 16. The hand reaches P2 / 16 / 15. To write cho use 15 on P2. For cheodal use 12 on P4. Both choices put ch on the page. ZL marks the break after cho as uncertain.","Porovnej f51v.7 a f89r2.6. Obě qokcheody používají 1 6 13 1 8 16. Ruka dojde na P2 / 16 / 15. Pro cho vezmi 15 na P2. Pro cheodal vezmi 12 na P4. Obojí napíše ch. Hranice za cho je v ZL nejistá."));
+ }
+ set("limit",tr("The rings show a trial arrangement of the I586 table. Their geometry is illustrative. The historical alphabet is unknown. With phase zero the model admits 13 of 3,587 outside ZL lines. Reordering the same words gives an average of 11.26.","Kruhy znázorňují zkušební uspořádání tabulky I586. Geometrie slouží k vysvětlení. Historickou abecedu neznáme. Při nulové fázi model mimo čtyři vybraná folia přečte 13 z 3 587 řádků ZL. Po přeházení stejných slov je průměr 11,26."));
+ cap("tabs",tr("Example","Příklad"));cap("first",tr("First step","První krok"));cap("last",tr("Last step","Poslední krok"));
+ cap("prev",tr("Previous step","Předchozí krok"));cap("next",tr("Next step","Další krok"));cap("scrub",tr("Step","Krok"));
+ by("tabs").innerHTML=cases.map((loc,i)=>'<button type="button" data-tab="'+entry[i]+'" aria-pressed="'+(entry[i]===(first?0:middle?4:sample))+'">'+loc+" · "+["okaiin","ch","cho","cheodal"][i]+"</button>").join("");
+}
+function populate(){
+ const t=trace();
+ captions();
+ by("scrub").max=t.steps.length-1;
+ by("sequence").innerHTML=t.words.map((w,i)=>'<div class="word" role="group" aria-label="'+w+'">'+t.steps.map((s,k)=>s.word!==i?"":'<button type="button" id="step'+k+'" data-go="'+k+'" aria-label="'+w+" · "+s.text+" · "+s.hand[1]+'"><b>'+s.text+'</b><small>'+s.hand[1]+'</small></button>').join("")+"</div>").join("");
+ show(cursor);
+}
+function show(index){
+ const t=trace();
+ cursor=Math.min(Math.max(0,index),t.steps.length-1);
+ const s=t.steps[cursor],[p,x,v]=s.hand;
+ by("wheel").innerHTML=dial(s);
+ const fields=[[tr("Input","Vstup"),x],[tr("Row","Řada"),"P"+p],[tr("On paper","Zápis"),s.text],[tr("Phase","Fáze"),v]];
+ by("matrix").innerHTML=fields.map(([n,val])=>"<span>"+n+"<b>"+val+"</b></span>").join("<em>·</em>");
+ const [a,b]=describe(s,t);
+ set("action",a);set("reason",b);
+ by("first").disabled=by("prev").disabled=cursor===0;
+ by("last").disabled=by("next").disabled=cursor===t.steps.length-1;
+ by("scrub").value=cursor;
+ set("progress",(cursor+1)+" / "+t.steps.length+" · "+t.words[s.word]);
+ t.steps.forEach((v,k)=>{
+  const el=by("step"+k);
+  el.className=k===cursor?"now":k<cursor?"done":"";
+  el.setAttribute("aria-current",k===cursor?"step":"false");
+ });
+}
+function choose(index,keep=false){
+ sample=index;
+ if(!keep)cursor=trace().focus;
+ populate();
+}
+by("lang").onclick=()=>{cs=!cs;location.hash=cs?"cs":"en";populate();by("lang").focus()};
+by("tabs").onclick=e=>{const el=e.target.closest("[data-tab]");if(el){choose(Number(el.dataset.tab));by("tabs").querySelector('[aria-pressed="true"]').focus()}};
+by("sequence").onclick=e=>{const el=e.target.closest("[data-go]");if(el)show(Number(el.dataset.go))};
+by("other").onclick=()=>choose(sample===4?7:4);
+by("swap1").onclick=()=>choose(sample^1,true);
+by("swap2").onclick=()=>choose(sample^2,true);
+by("reset").onclick=()=>choose(0,true);
+by("first").onclick=()=>show(0);by("last").onclick=()=>show(trace().steps.length-1);
+by("prev").onclick=()=>show(cursor-1);by("next").onclick=()=>show(cursor+1);
+by("scrub").oninput=e=>show(Number(e.target.value));
+document.addEventListener("keydown",event=>{
+ if(event.target.tagName==="INPUT"||event.altKey||event.ctrlKey||event.metaKey)return;
+ if(event.key==="ArrowLeft")show(cursor-1);
+ if(event.key==="ArrowRight")show(cursor+1);
+});
+populate();
+</script>
+</body>
+</html>

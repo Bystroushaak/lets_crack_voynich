@@ -1,0 +1,1994 @@
+src	fragment	n	kind	tokens	firm	alone	in_inventory_word	example	word	possible	forced
+zl	h	1	missing_sign	1868	1287	63	0	f1r.1.7	cthres		
+zl	c	1	missing_sign	1866	1277	81	0	f1r.1.7	cthres		
+zl	sh e d y	4	rows	556	425	518	554	f26r.5.2	shedy	1 2	
+zl	d a i n	4	rows	344	238	295	342	f1r.8.8	dain	2 3	
+zl	f	1	missing_sign	338	213	228	0	f1r.1.1	fachys		
+zl	s a i	3	rows	254	166	219	253	f1r.5.1	sair	1 2	
+zl	sh o l	3	rows	228	163	197	220	f1r.1.5	shol	1	1
+zl	o i i	3	rows	204	142	34	197	f1r.4.1	soiin	2	2
+zl	t a i n	4	rows	178	137	94	178	f1r.11.5	ytain	2 3	
+zl	i i i	3	rows	162	95	99	157	f1r.21.2	daiiin	2	2
+zl	q o p	3	rows	148	111	110	147	f3r.1.2	qopal	1 2	
+zl	e o s	3	rows	141	99	122	133	f1r.4.3	oteos	2	2
+zl	sh o r	3	rows	138	108	123	136	f1r.1.6	shory	1	1
+zl	q o t a i	5	rows	131	100	76	131	f2r.3.1	qotaiin	1 3 4	
+zl	sh e o l	4	rows	126	99	110	124	f3r.9.3	sheoldam	1 2	
+zl	s o l	3	rows	112	69	77	110	f2r.9.11	daiisol	1	1
+zl	sh e e d y	5	rows	107	80	97	107	f31v.1.2	sheedy	1 2 3	
+zl	g	1	missing_sign	101	23	84	0	f3r.1.5	daimg		
+zl	l k e e d y	6	rows	94	76	86	94	f48r.6.2	lkeedy	2 3 4	
+zl	o l a i	4	rows	85	65	57	83	f2r.10.2	cholaiin	2 3	
+zl	y sh	2	rows	80	62	42	77	f1r.8.1	yshey	1	1
+zl	s a l	3	rows	78	43	63	75	f2r.12.11	sal	1 2	
+zl	s o r	3	rows	70	47	64	70	f1r.2.1	sory	1	1
+zl	ch o s	3	rows	64	39	57	63	f3v.10.1	ochos	2	2
+zl	o l ch e d y	6	rows	64	46	42	64	f26r.3.6	olchedy	2 3 4	
+zl	y t a i	4	rows	62	47	42	62	f1r.11.5	ytain	2 3	
+zl	p sh	2	rows	59	43	27	58	f1r.17.5	pshol	1	1
+zl	p a i	3	rows	58	40	46	56	f10v.1.1	paiin	1 2	
+zl	o l s	3	rows	57	35	34	55	f1r.11.3	ols	2	2
+zl	q o d a i	5	rows	56	48	43	55	f3r.7.2	qodaiin	1 2 3 4	
+zl	o l o r	4	rows	53	35	41	51	f6r.1.4	cholor	2	2
+zl	sh e o r	4	rows	51	39	43	51	f3r.8.1	ysheor	1 2	
+zl	i m	2	rows	44	28	32	42	f3r.1.5	daimg	1	1
+zl	o l t	3	rows	43	31	27	43	f8r.6.3	koltoldy	2	2
+zl	sh a i	3	rows	39	33	34	36	f1r.22.2	shaiin	1	1
+zl	p ch o l	4	rows	36	25	19	36	f2r.1.2	ypchol	1 2	
+zl	o l o l	4	rows	35	26	27	34	f3r.5.2	chololy	2	2
+zl	o l k a i n	6	rows	34	29	26	34	f39r.15.1	qolkain	2 5	
+zl	l a i n	4	rows	33	20	10	32	f39r.2.5	qolain	2 3	
+zl	o p ch d y	5	rows	31	22	16	31	f34v.1.5	qopchdy	2 3	
+zl	s o i	3	rows	30	19	5	29	f1r.4.1	soiin	1 2	1 2
+zl	y k e e d y	6	rows	30	22	30	30	f26r.3.5	ykeedy	2 3 4	
+zl	ch a i n	4	rows	29	25	17	29	f2r.11.1	ychain	2 3	
+zl	sh e k y	4	rows	29	22	27	28	f1r.3.2	sheky	1 2	
+zl	k o i	3	rows	28	21	2	28	f2v.8.1	chokoishe	2	2
+zl	y t e e d y	6	rows	28	20	28	28	f26v.6.12	yteedy	2 3 4	
+zl	o l k e d y	6	rows	27	18	24	27	f39r.13.7	sheolkedy	2 3 4	
+zl	o r o l	4	rows	27	16	21	27	f30r.6.1	dchorol	2	2
+zl	p ch o r	4	rows	27	19	22	27	f2v.1.3	pchor	1 2	
+zl	sh e d a i	5	rows	27	21	11	27	f31r.15.1	yshedair	1 2	
+zl	ch o m	3	rows	25	13	23	24	f3r.7.3	chom	2	2
+zl	d o i	3	rows	25	18	2	23	f1r.23.1	ydoin	2	2
+zl	e o m	3	rows	22	15	21	22	f3r.16.6	qokeom	2	2
+zl	l k ch e d y	6	rows	22	18	21	22	f77v.34.1	solkchedy	2 3 4	
+zl	y k o l	4	rows	22	11	17	22	f1v.7.7	ykol	2	2
+zl	o a i n	4	rows	21	15	16	20	f17v.17.1	qoain	2 3	
+zl	y t o l	4	rows	20	11	19	20	f2r.6.6	ytoldy	2	2
+zl	ch o i	3	rows	19	14	1	17	f4r.11.1	qotchoiin	2	2
+zl	o r sh	3	rows	19	10	6	18	f13r.1.1	torshor	2	2
+zl	t e e o l	5	rows	19	15	17	19	f3v.2.2	qoteeol	1 2 3	
+zl	o r o r	4	rows	18	10	14	17	f13r.10.3	okorory	2	2
+zl	sh e a l	4	rows	18	13	14	18	f8v.4.6	shealy	1 2	
+zl	t o d a i	5	rows	18	14	11	17	f8r.15.7	ctodaiin	1 2 3 4	
+zl	y t o r	4	rows	18	13	16	18	f5v.3.2	ytor	2	2
+zl	l ch e o l	5	rows	17	12	13	17	f17v.4.4	olcheol	2 3	
+zl	p o l ch	4	rows	17	12	6	17	f41r.6.2	polchedy	2 3	
+zl	sh e t	3	rows	17	15	15	17	f16v.3.7	koshet	1 2	
+zl	x	1	missing_sign	17	8	12	0	f46r.1.5	chepchx		
+zl	y k a i n	5	rows	17	11	13	16	f23r.10.10	ykain	1 3 4	
+zl	i d y	3	rows	16	9	11	15	f2r.4.1	coaiidy	1	1
+zl	l o s	3	rows	16	12	11	16	f24v.4.6	dlos	2	2
+zl	sh e s	3	rows	16	14	13	16	f8r.4.6	shesed	1 2	
+zl	sh t	2	rows	16	8	16	16	f2v.1.8	shty	1	1
+zl	y k a l	4	rows	16	11	15	16	f1r.1.2	ykal	1 2 3	
+zl	e a i n	4	rows	15	8	8	14	f8r.19.2	cheain	2 3	
+zl	e d o r	4	rows	15	14	12	15	f26v.4.5	okedor	2	2
+zl	t o i	3	rows	15	11	0	13	f4v.5.4	otoiin	2	2
+zl	y ch o r	4	rows	15	15	15	15	f6v.8.1	ychor	1 2	
+zl	y t a l	4	rows	15	12	13	15	f6r.5.4	ytaly	2 3	
+zl	b	1	missing_sign	14	0	12	0	f4v.8.1	oleeeb		
+zl	r o i	3	rows	14	5	1	13	f16v.1.1	pchroiin	2	2
+zl	sh o i	3	rows	14	12	0	9	f10v.4.2	shoiin	1 2	1 2
+zl	sh o s	3	rows	14	11	11	14	f1r.9.2	shos	1 2	1 2
+zl	e d o l	4	rows	13	8	9	11	f43v.5.3	otedol	2	2
+zl	k ch a i	4	rows	13	9	10	13	f10r.7.4	kchaiin	2 3	
+zl	l o m	3	rows	13	7	11	12	f3r.18.7	otolom	2	2
+zl	sh e k e	4	rows	13	11	13	13	f31r.2.7	shekeey	1 2	
+zl	y p ch e d y	6	rows	13	9	12	13	f26r.1.6	ypchedy	3 4	
+zl	ch o p ch	4	rows	12	9	9	12	f4v.1.4	chopchy	2 3	
+zl	l o i	3	rows	12	9	1	12	f52v.7.2	sholoiin	2	2
+zl	q o t ch o l	6	rows	12	8	11	11	f4r.4.1	qotchol	1 3 4	
+zl	q o t ch o r	6	rows	12	11	11	12	f10r.8.1	qotchor	1 3 4	
+zl	s o d a	4	rows	12	9	10	12	f14r.13.1	sodaiin	1	1
+zl	t ch e o l	5	rows	12	10	11	12	f17v.16.5	otcheolom	2 3	
+zl	y ch o l	4	rows	12	10	10	12	f6r.8.1	ychol	1 2	
+zl	y t ch o r	5	rows	12	7	12	12	f15v.5.4	ytchor	2 3	
+zl	ch t a i	4	rows	11	8	5	11	f1r.2.6	chtaiin	2 3	
+zl	d o m	3	rows	11	7	11	11	f3r.18.1	pcheoldom	2	2
+zl	i i s	3	rows	11	3	5	10	f2r.9.11	daiisol	2	2
+zl	q o t e o l	6	rows	11	8	11	11	f3r.19.6	qoteol	1 3 4	
+zl	sh d a l	4	rows	11	9	9	11	f39r.6.10	shdalo	1 2	
+zl	sh s	2	rows	11	6	5	11	f31r.10.2	shso	1	1
+zl	t e e s	4	rows	11	8	11	11	f48v.6.6	otees	1 2 3	
+zl	t o l ch	4	rows	11	7	7	11	f20r.4.4	otolchey	2 3	
+zl	y k e e o l	6	rows	11	8	10	11	f37v.17.3	ykeeols	1 2 3 4	
+zl	ch o k a i n	6	rows	10	7	10	10	f8v.13.4	chokain	2 4 5	
+zl	ch o l ch	4	rows	10	5	4	9	f17v.19.5	cholchom	2 3	
+zl	d a s	3	rows	10	3	10	10	f17r.9.4	das	2	2
+zl	e o l ch	4	rows	10	5	7	9	f34r.15.8	cheolchcthy	2 3	
+zl	e t a i	4	rows	10	7	5	10	f8v.5.5	etaiin	2 3	
+zl	i r a m	4	rows	10	4	4	10	f50v.7.10	dairam	2	2
+zl	i r o l	4	rows	10	7	7	10	f23v.1.1	podairol	2	2
+zl	k ch e o l	5	rows	10	7	9	10	f3v.4.4	kcheol	2 3	
+zl	o l k a m	5	rows	10	4	9	10	f55r.5.10	olkam	2 3	
+zl	o l k sh	4	rows	10	8	7	10	f8v.8.1	okcholksh	2 3	
+zl	o r a m	4	rows	10	6	9	9	f33v.11.4	oram	2 3	
+zl	s o t	3	rows	10	8	8	10	f13r.10.1	sotchy	1	1
+zl	y a i	3	rows	10	8	9	10	f1r.3.1	syaiir	1 2	
+zl	y ch e o l	5	rows	10	6	9	10	f17v.9.1	ycheol	2 3	
+zl	y t ch e d y	6	rows	10	9	10	10	f33r.2.1	ytchedy	2 3 4	
+zl	ch d o r	4	rows	9	8	9	9	f48v.10.6	chdor	2	2
+zl	j	1	missing_sign	9	0	8	0	f6r.11.2	olchaj		
+zl	k o l ch	4	rows	9	4	5	9	f82r.11.1	kolchdy	2 3	
+zl	l p ch e d y	6	rows	9	7	9	9	f81r.1.5	olpchedy	2 3 4	
+zl	l t e e d y	6	rows	9	7	4	9	f76v.12.3	lteedy	2 3 4	
+zl	t ch a i	4	rows	9	6	6	9	f2r.5.6	ytchaiin	2 3	
+zl	t o s	3	rows	9	7	7	7	f25r.7.3	otosy	2	2
+zl	y k o r	4	rows	9	8	8	9	f13r.3.6	ykor	2	2
+zl	ch o a i	4	rows	8	6	8	8	f4v.4.6	choaiin	2 3	
+zl	d o l ch	4	rows	8	6	3	7	f1v.6.7	dolchey	2 3	
+zl	k o a i	4	rows	8	7	4	7	f3v.1.1	koaiin	2 3	
+zl	k o m	3	rows	8	4	7	7	f2v.5.4	chckom	2	2
+zl	q o k e e o l	7	rows	8	6	7	8	f89r1.17.5	qokeeol	1 2 3 4 5	
+zl	sh o a	3	rows	8	5	6	8	f36v.1.4	shoaiin	1	1
+zl	y k ch e d y	6	rows	8	7	8	8	f65v.6.5	ykchedy	2 3 4	
+zl	a r o m	4	rows	7	4	4	5	f3r.15.1	tsheoarom	3	3
+zl	d ch a i	4	rows	7	6	6	7	f1r.28.1	dchaiin	2 3	
+zl	e k e e d y	6	rows	7	6	7	7	f33r.3.10	chekeedy	2 3 4	
+zl	e k o l	4	rows	7	3	7	7	f41r.9.6	chekol	2	2
+zl	e o k a i n	6	rows	7	5	6	7	f79v.15.5	cheokain	2 4 5	
+zl	k ch e o r	5	rows	7	4	7	7	f4v.11.2	kcheor	2 3	
+zl	l k o l	4	rows	7	4	6	7	f41v.8.3	lkol	2	2
+zl	o l k ch d y	6	rows	7	5	6	7	f43v.6.1	tolkchdy	2 3 4	
+zl	q o k e e o r	7	rows	7	7	7	7	f30v.6.1	qokeeor	1 2 3 4 5	
+zl	r o s	3	rows	7	3	6	7	f15r.11.6	choross	2	2
+zl	s d y	3	rows	7	6	5	7	f75r.32.6	chsdy	1	1
+zl	s o e	3	rows	7	4	5	6	f3r.17.1	soeom	1	1
+zl	s o s	3	rows	7	5	5	7	f20v.2.1	sos	1 2	1 2
+zl	sh a m	3	rows	7	3	6	7	f24r.16.1	sham	1	1
+zl	sh ch	2	rows	7	4	6	7	f22r.6.2	chokshchy	1	1
+zl	sh e o y	4	rows	7	6	6	7	f20v.7.5	sheoy	1 2	
+zl	sh l	2	rows	7	7	5	7	f22v.14.2	olshly	1	1
+zl	t a s	3	rows	7	4	6	7	f31v.4.10	otas	2	2
+zl	t e e o r	5	rows	7	3	7	7	f52v.3.5	chteeor	1 2 3	
+zl	t o l sh	4	rows	7	4	3	7	f20v.3.8	tolshy	2 3	
+zl	y ch e e d y	6	rows	7	6	7	7	f75v.48.5	ycheedy	1 2 3 4	
+zl	y ch e o r	5	rows	7	6	6	7	f3r.2.1	ycheor	2 3	
+zl	ch d o l	4	rows	6	6	4	6	f43v.6.7	pchdol	2	2
+zl	ch o r a i	5	rows	6	3	4	6	f30r.3.7	chorain	2 3	
+zl	ch o t sh	4	rows	6	5	3	6	f21v.6.3	chotshol	2 3	
+zl	ch t o l	4	rows	6	5	5	6	f15r.1.5	chtols	2	2
+zl	d a i r a	5	rows	6	3	3	6	f50v.7.10	dairam	2 3	
+zl	d o l sh	4	rows	6	3	3	6	f70r2.9.1	dolshol	2 3	
+zl	d o s	3	rows	6	1	4	5	f32v.5.9	dosg	2	2
+zl	e a s	3	rows	6	1	5	6	f6v.2.5	cheas	2	2
+zl	i r i	3	rows	6	3	5	5	f1r.12.3	otairin	2	2
+zl	k o s	3	rows	6	2	6	6	f1r.8.10	kos	2	2
+zl	l ch e s	4	rows	6	4	2	6	f48r.7.5	otolches	2 3	
+zl	l k o r	4	rows	6	3	6	6	f79v.1.2	olkory	2	2
+zl	n o l	3	rows	6	2	3	6	f19r.12.4	daiinol	1	1
+zl	o l d a l	5	rows	6	6	5	6	f52r.2.5	koldal	2 3 4	
+zl	o o i	3	rows	6	5	1	6	f2v.1.1	kooiin	2	2
+zl	p ch e e d y	6	rows	6	5	4	6	f85r1.11.4	qopcheedy	1 2 3 4	
+zl	p o l sh	4	rows	6	4	4	6	f75r.32.1	polshy	2 3	
+zl	p o r a i	5	rows	6	5	5	6	f86v5.12.1	poraiiidy	2 3	
+zl	q k o	3	rows	6	5	6	6	f7r.1.3	qko	1	1
+zl	q o k e e s	6	rows	6	6	6	6	f31r.2.4	qokees	1 2 3 4 5	
+zl	q o l k a i	6	rows	6	4	2	6	f39r.15.1	qolkain	1 2 3 4	
+zl	s o a	3	rows	6	4	5	6	f20v.7.8	soaiin	1	1
+zl	sh a n	3	rows	6	3	6	6	f2r.11.5	shan	1	1
+zl	sh e p	3	rows	6	6	4	6	f28v.1.5	shepchy	1 2	
+zl	sh o y	3	rows	6	5	6	6	f1r.12.2	kshoy	1	1
+zl	t e a i	4	rows	6	3	3	6	f23r.10.5	yteain	1 2 3	
+zl	u	1	missing_sign	6	0	5	0	f11v.4.8	tu		
+zl	y k e e o r	6	rows	6	3	6	6	f75r.6.1	pcheykeeor	1 2 3 4	
+zl	ch o ch o r	5	rows	5	3	4	4	f37r.10.3	kchochor	2 3	
+zl	d ch e o l	5	rows	5	4	5	5	f49v.36.7	dcheol	2 3	
+zl	e o a i	4	rows	5	2	4	5	f21r.5.8	okeoaiin	2 3	
+zl	e o i	3	rows	5	2	0	2	f20v.6.4	cheoikhy	2	2
+zl	e o l sh	4	rows	5	4	4	5	f103r.10.11	teolshy	2 3	
+zl	e o r a i	5	rows	5	0	4	5	f49r.3.6	cheoraiin	2 3	
+zl	e t a l	4	rows	5	5	3	5	f76v.10.7	lsheetal	2 3	
+zl	k i i	3	rows	5	5	3	5	f107r.27.3	qokiir	2	2
+zl	l ch e o r	5	rows	5	4	5	5	f102r1.13.3	olcheor	2 3	
+zl	l o r a i	5	rows	5	2	4	5	f43v.6.9	dalorain	2 3	
+zl	l t a i	4	rows	5	4	1	5	f17v.9.4	choltaiin	2 3	
+zl	o i t	3	rows	5	3	0	0	f6r.4.5	choithy	2	2
+zl	o p ch a l	5	rows	5	4	3	5	f10r.1.6	chopchal	2 3 4	
+zl	o r l	3	rows	5	4	4	5	f19r.8.6	dorl	2	2
+zl	o r o m	4	rows	5	2	4	4	f16r.1.10	orom	2 3	2 3
+zl	p ch s	3	rows	5	5	3	5	f26r.7.5	ypchseds	1 2	
+zl	p o s	3	rows	5	3	2	5	f29r.1.1	posaiin	2	2
+zl	q o e d y	5	rows	5	4	5	5	f86v6.38.8	qoedy	1 2 3	
+zl	q o sh	3	rows	5	3	1	3	f43r.13.2	qosheckhey	1 2	
+zl	r i i	3	rows	5	4	4	5	f8r.11.9	otariin	2	2
+zl	s a n	3	rows	5	4	3	5	f55v.2.6	ykeesan	1 2	
+zl	s ch e d y	5	rows	5	5	5	5	f77v.37.1	schedy	1 2 3	
+zl	s o y	3	rows	5	3	5	5	f11v.6.1	soydy	1	1
+zl	sh e e o d y	6	rows	5	3	3	5	f31r.5.2	sheeody	1 2 3 4	
+zl	sh e o e	4	rows	5	4	3	5	f31v.9.2	sheoeky	1 2	
+zl	sh e o k a i	6	rows	5	4	3	5	f86v5.3.5	sheokaiin	1 2 4 5	
+zl	sh o e	3	rows	5	4	3	3	f21r.7.1	shoeor	1	1
+zl	sh o t o l	5	rows	5	4	5	5	f22v.13.3	shotoly	1 3	
+zl	t a l sh	4	rows	5	4	4	5	f79v.28.5	otalshdy	2 3	
+zl	t ch e o r	5	rows	5	5	4	5	f15r.12.3	tcheor	2 3	
+zl	t o a i	4	rows	5	3	4	5	f1v.5.8	otoaiin	2 3	
+zl	t o m	3	rows	5	2	5	5	f17r.12.3	chotom	2	2
+zl	y t ch o l	5	rows	5	3	5	5	f10r.2.7	otytchol	2 3	
+zl	y t e o l	5	rows	5	4	4	5	f21r.11.8	yteol	2 3	
+zl	ch k o l	4	rows	4	3	4	4	f7r.6.4	chkoldy	2	2
+zl	ch k o r	4	rows	4	1	3	4	f9r.10.3	chkor	2	2
+zl	ch o e t	4	rows	4	1	3	4	f8r.6.5	choety	2 3	
+zl	ch o k sh	4	rows	4	4	2	4	f14v.8.1	chokshor	2 3	
+zl	ch o l sh	4	rows	4	1	3	4	f47v.1.3	cholsho	2 3	
+zl	ch o r ch	4	rows	4	2	2	4	f7v.7.2	chorcheor	2 3	
+zl	d ch e o r	5	rows	4	2	4	4	f17r.10.3	dcheor	2 3	
+zl	d l s	3	rows	4	3	2	4	f2r.9.1	dls	2	2
+zl	e d sh	3	rows	4	3	1	4	f31r.10.8	shedshey	2	2
+zl	e k o r	4	rows	4	3	3	4	f17v.6.1	oekor	2	2
+zl	e o a l	4	rows	4	3	3	4	f68r2.4.7	cheoal	2 3	
+zl	i r ch	3	rows	4	2	3	4	f46v.6.2	aiirchar	1 2	
+zl	k a l o l	5	rows	4	2	4	4	f75r.30.11	kalol	3	3
+zl	k o r a i	5	rows	4	2	4	4	f9r.8.4	koraiin	2 3	
+zl	l k e sh	4	rows	4	3	4	4	f78v.14.1	qolkeshdy	2 3	
+zl	l p ch d y	5	rows	4	3	4	4	f75v.60.4	lpchdy	2 3	
+zl	l t a l	4	rows	4	4	2	4	f78v.30.8	oltal	2 3	
+zl	o ch a i	4	rows	4	4	4	4	f19v.1.1	pochaiin	2 3	
+zl	o d e e s	5	rows	4	3	2	3	f1r.22.5	tshodeesy	2 3 4	
+zl	o l ch e e d y	7	rows	4	4	3	4	f77r.16.6	qolcheedy	2 3 4 5	
+zl	o l ch o r	5	rows	4	1	1	4	f21r.4.7	tolchory	2 3	
+zl	p o i	3	rows	4	4	0	4	f17v.7.3	poiis	2	2
+zl	q k e	3	rows	4	4	4	4	f90v2.8.2	qkeody	1	1
+zl	q o k d y	5	rows	4	3	4	4	f46r.10.5	qokdy	1 2 3	
+zl	q o k e a i	6	rows	4	2	1	4	f49v.42.1	qokeaiin	1 2 3 4 5	
+zl	q o t e o r	6	rows	4	2	4	4	f82r.8.10	qoteor	1 3 4	
+zl	s a r a l	5	rows	4	2	3	4	f67r2.20.2	saral	1 2 3	
+zl	s a r o l	5	rows	4	2	3	4	f39v.11.1	sarol	1 3	
+zl	s i	2	rows	4	0	4	4	f49v.42.8	daisin	1	1
+zl	s k a i	4	rows	4	4	3	4	f6r.9.3	skaiiodar	1 2	
+zl	sh e o a	4	rows	4	4	1	4	f3r.15.1	tsheoarom	1 2	
+zl	sh o d a l	5	rows	4	4	3	4	f54r.1.2	shodal	1 3	
+zl	t a l ch	4	rows	4	1	3	4	f67r2.72.10	ytalchos	1 2 3	
+zl	t a l s	4	rows	4	3	3	4	f70r2.8.1	ytals	3	3
+zl	t a r a i n	6	rows	4	0	4	4	f76r.46.10	otarain	2 4 5	
+zl	t a r a m	5	rows	4	2	4	4	f79v.3.7	otaram	3 4	
+zl	t d a i	4	rows	4	3	1	4	f19r.3.3	tdaiin	1 3	
+zl	t e o d a l	6	rows	4	3	4	4	f66v.2.1	teodal	1 2 3 4 5	
+zl	t o r ch	4	rows	4	3	4	4	f4v.7.1	torchy	2 3	
+zl	y ch a i	4	rows	4	4	1	4	f2r.11.1	ychain	2 3	
+zl	y t o d a	5	rows	4	2	1	4	f36r.9.1	ytodaly	2	2
+zl	ch d a l d y	6	rows	3	2	3	3	f41r.10.4	dchdaldy	2 3 4	
+zl	ch d l	3	rows	3	1	1	2	f47v.13.3	chdlety	2	2
+zl	ch o a l	4	rows	3	2	2	3	f11r.1.2	schoal	2 3	
+zl	ch o e e s	5	rows	3	1	2	3	f1v.7.3	choees	2 3 4	
+zl	ch o l k a l	6	rows	3	2	2	3	f39r.16.2	cholkal	2 3 4	
+zl	ch o o l	4	rows	3	1	3	3	f48v.2.10	choolkeey	2	2
+zl	ch t a l	4	rows	3	2	3	3	f95v1.8.5	chtal	2 3	
+zl	d a i r y	5	rows	3	3	3	3	f83r.38.4	dairydy	2 3	
+zl	d d l	3	rows	3	2	2	2	f70r2.5.6	ddlar	2	2
+zl	d i i	3	rows	3	1	0	3	f55r.11.10	otaldiin	2	2
+zl	d o r ch	4	rows	3	1	1	3	f2r.2.1	dorchory	2 3	
+zl	e a l o l	5	rows	3	2	2	3	f77r.12.7	shealol	3	3
+zl	e d a n	4	rows	3	2	3	3	f94v.1.8	oteedan	2 3	
+zl	e d d y	4	rows	3	3	1	3	f105v.1.8	ypcheddy	2	2
+zl	e d l	3	rows	3	2	2	3	f48v.11.7	cheedls	2	2
+zl	e d s	3	rows	3	2	1	2	f26r.7.5	ypchseds	2	2
+zl	e d y q	4	rows	3	0	1	3	f75r.23.7	chedyqokam	3	3
+zl	e i i	3	rows	3	0	0	3	f67r2.16.1	odaeiin	2	2
+zl	e o d sh	4	rows	3	1	2	3	f49v.8.1	okeodsho	3	3
+zl	e o o r	4	rows	3	3	2	3	f67r2.26.1	yteoor	2	2
+zl	e o p ch	4	rows	3	2	0	3	f67r2.41.1	ytoeopchey	2 3	
+zl	e p ch e d y	6	rows	3	3	2	3	f77r.44.2	qepchedy	2 3 4	
+zl	e y k a i	5	rows	3	2	1	3	f39v.1.6	sheykaiiin	2 3 4	
+zl	e y q	3	rows	3	0	0	3	f75v.61.1	oksheyqolkeey	2	2
+zl	i i d a l	5	rows	3	0	2	3	f23r.6.9	daiidal	2 4	
+zl	k a l ch e d y	7	rows	3	0	3	3	f77v.32.3	qokalchedy	3 4 5	
+zl	k o l sh	4	rows	3	0	1	3	f1v.8.1	okolshol	2 3	
+zl	k o r ch	4	rows	3	2	3	3	f56r.2.4	korchy	2 3	
+zl	l d sh	3	rows	3	3	2	3	f17r.7.3	choldshy	2	2
+zl	l l a i	4	rows	3	0	2	3	f76r.25.13	llaiir	2 3	
+zl	l o a i	4	rows	3	3	1	3	f43v.16.4	oloaiin	2 3	
+zl	l r o r	4	rows	3	3	2	2	f83r.16.8	chealror	2	2
+zl	m d y	3	rows	3	1	3	3	f94v.3.5	tamdy	1	1
+zl	n ch	2	rows	3	1	1	3	f22v.16.1	saiinchy	1	1
+zl	n l	2	rows	3	0	2	3	f35r.4.7	dainl	1	1
+zl	o ch e o l	5	rows	3	1	3	3	f89r2.27.12	ocheol	2 3	
+zl	o l ch s	4	rows	3	3	1	2	f3r.15.5	olchsy	2 3	
+zl	o l k e d a i	7	rows	3	3	2	3	f39v.2.11	olkedaiin	2 3 4	
+zl	p y ch	3	rows	3	2	1	3	f49r.1.1	pychol	1	1
+zl	p y k	3	rows	3	3	3	3	f45r.1.1	pykydal	1	1
+zl	q o d a m	5	rows	3	2	3	3	f17r.3.4	qodam	1 2 3 4	
+zl	q o e d a i	6	rows	3	3	3	3	f105v.3.2	qoedaiin	1 2 3 5	
+zl	q o e e o l	6	rows	3	3	3	3	f99v.35.3	oqoeeol	2 3 4	
+zl	q o e e o r	6	rows	3	3	3	3	f90r2.5.3	qoeeor	2 3 4	
+zl	q o t ch e e d y	8	rows	3	3	3	3	f104v.20.6	qotcheedy	1 3 4 5 6	
+zl	q o t e e e d y	8	rows	3	3	3	3	f77r.33.5	qoteeedy	1 3 4 5 6	
+zl	q s	2	rows	3	2	0	2	f67r2.43.4	qsg	1	1
+zl	r a r a m	5	rows	3	1	3	3	f86v6.25.10	araram	3 4	
+zl	r ch a i	4	rows	3	1	1	3	f25v.7.6	orchaiin	2 3	
+zl	r o l ch	4	rows	3	1	2	3	f77v.38.6	rolchedy	2 3	
+zl	s ch o l	4	rows	3	3	3	3	f8r.21.1	schol	1 2	
+zl	s ch o r	4	rows	3	2	3	3	f22r.4.8	schor	1 2	
+zl	s e e s	4	rows	3	2	1	2	f25r.3.3	cheesees	1 2 3	
+zl	s o k a	4	rows	3	3	3	3	f16v.13.1	sokar	1	1
+zl	s o k ch	4	rows	3	3	3	3	f16r.11.1	sokchy	1	1
+zl	sh e a m	4	rows	3	1	3	3	f3v.14.2	sheam	1 2	
+zl	sh e d e	4	rows	3	3	2	2	f41r.6.1	shedey	1 2	
+zl	sh e d o	4	rows	3	3	0	3	f78r.3.1	tshedor	1 2	
+zl	sh e k a i i	6	rows	3	2	2	3	f76v.31.2	shekaiiin	1 2 5	
+zl	sh e k ch	4	rows	3	2	3	3	f41r.3.7	shekchy	1 2	
+zl	sh e k o	4	rows	3	1	1	3	f43r.5.3	shekody	1 2	
+zl	sh e k sh	4	rows	3	3	2	3	f39r.2.4	shekshey	1 2	
+zl	sh e o d a i	6	rows	3	2	2	3	f7v.6.3	sheodaiin	1 2 4 5	
+zl	sh e o p	4	rows	3	1	0	3	f66v.6.9	sheopam	1 2	
+zl	sh o ch	3	rows	3	3	3	3	f13r.8.1	shochy	1	1
+zl	sh o m	3	rows	3	3	3	3	f3r.7.4	shom	1 2	1 2
+zl	sh o sh	3	rows	3	1	2	3	f1r.11.6	shoshy	1	1
+zl	sh y t	3	rows	3	1	3	3	f4r.6.2	shytchy	1	1
+zl	t a l a i	5	rows	3	0	2	3	f94r.1.7	otalaiin	1 3	
+zl	t d y	3	rows	3	2	2	3	f22v.1.5	otdy	1	1
+zl	y ch d y	4	rows	3	1	3	3	f41r.3.4	ychdykchdy	1 2	
+zl	y ch t	3	rows	3	2	1	3	f3r.6.1	ychtaiin	1 2	
+zl	y k e e s	5	rows	3	2	2	3	f55v.2.6	ykeesan	1 2 3 4	
+zl	y l k a i	5	rows	3	0	3	3	f105r.22.10	ylkaiin	1 2 3	
+zl	z	1	missing_sign	3	0	2	0	f17r.7.4	zepchy		
+zl	ch a l s	4	rows	2	0	2	2	f27r.7.7	chals	3	3
+zl	ch a r a i n	6	rows	2	1	2	2	f106v.20.9	okcharain	2 4 5	
+zl	ch a s	3	rows	2	1	2	2	f9r.10.1	ytchas	2	2
+zl	ch d d y	4	rows	2	1	2	2	f48v.4.2	tchddy	2	2
+zl	ch d e d y	5	rows	2	1	2	2	f105r.26.10	chdedy	2 3	
+zl	ch k e e d y	6	rows	2	2	2	2	f83r.3.3	chkeedy	2 3 4	
+zl	ch l s	3	rows	2	0	1	2	f39r.12.6	chls	2	2
+zl	ch o d sh	4	rows	2	2	2	2	f19v.12.2	okchodshy	3	3
+zl	ch o k a m	5	rows	2	2	2	2	f52r.6.5	chokam	2 3 4	
+zl	ch o o r	4	rows	2	2	2	2	f8r.7.3	choor	2	2
+zl	ch o t a m	5	rows	2	2	2	2	f88v.18.8	chotam	2 3 4	
+zl	ch o t ch d y	6	rows	2	1	2	2	f115r.26.7	chotchdy	2 3 4	
+zl	ch p o r	4	rows	2	1	2	2	f68r1.2.7	chpor	2	2
+zl	ch t o r	4	rows	2	1	2	2	f1r.26.10	chtor	2	2
+zl	ch y k a i	5	rows	2	1	1	2	f94r.8.7	chykaidy	2 3 4	
+zl	d a i p	4	rows	2	0	0	0	f81v.13.6	ykedaiphy	2 3	
+zl	d ch y k	4	rows	2	2	2	2	f55r.8.1	dchykey	2	2
+zl	d d o r	4	rows	2	1	2	2	f19v.9.7	ddor	2	2
+zl	d o a i	4	rows	2	2	2	2	f13r.7.9	doaiin	2 3	
+zl	d o a l	4	rows	2	1	1	1	f3v.9.3	cthodoaly	2 3	
+zl	d o r a i	5	rows	2	2	2	2	f42r.6.1	dorain	2 3	
+zl	e a l o r	5	rows	2	1	1	2	f77r.32.5	chealor	3	3
+zl	e a l s	4	rows	2	0	1	2	f8r.2.3	kcheals	3	3
+zl	e a l sh	4	rows	2	0	1	2	f103v.28.5	otealshey	2 3	
+zl	e d ch d y	5	rows	2	2	2	2	f55v.1.1	kcheedchdy	2 3	
+zl	e d y d y	5	rows	2	1	2	2	f43r.13.11	kedydy	2 3	
+zl	e d y k a i	6	rows	2	0	1	2	f78v.4.9	olkedykain	3 4 5	
+zl	e k a n	4	rows	2	0	2	2	f104r.20.8	cheeekan	2 3	
+zl	e o k a m	5	rows	2	2	2	2	f88v.8.9	cheokam	2 3 4	
+zl	e o o l	4	rows	2	2	1	2	f104v.8.3	cheeool	2	2
+zl	e p ch d y	5	rows	2	2	1	2	f33r.1.3	shepchdy	2 3	
+zl	e p o e	4	rows	2	1	0	1	f68v3.19.2	ctheepoey	2	2
+zl	e p o l	4	rows	2	2	1	2	f76v.16.8	oshepols	2	2
+zl	i d a i	4	rows	2	0	0	1	f99v.41.6	aiidaiim	1 3	
+zl	i e e s	4	rows	2	1	1	2	f24r.11.2	cheoiees	1 2 3	
+zl	i e s	3	rows	2	0	1	2	f6v.17.2	chaies	1 2	
+zl	i i k a m	5	rows	2	1	2	2	f105v.21.11	aiikam	2 3	
+zl	i i o l	4	rows	2	1	2	2	f25v.7.3	daiiol	2	2
+zl	i i t	3	rows	2	1	1	1	f25v.3.9	daiity	2	2
+zl	i l s	3	rows	2	2	0	1	f1r.13.5	cphodaiils	2	2
+zl	i r a i	4	rows	2	2	1	2	f111r.30.11	qoirain	1 2	
+zl	i r o m	4	rows	2	1	0	1	f99r.52.4	agairom	2 3	2 3
+zl	i r o r	4	rows	2	2	1	2	f115r.13.8	airorlchy	2	2
+zl	i t a i	4	rows	2	0	0	2	f104v.13.11	cheitaiin	2 3	
+zl	k a l o r	5	rows	2	1	2	2	f76r.17.12	qokaloro	3	3
+zl	k a r a i n	6	rows	2	2	2	2	f106r.25.11	ykarain	2 4 5	
+zl	k ch e s	4	rows	2	1	2	2	f113r.47.8	kches	2 3	
+zl	k ch e t	4	rows	2	2	2	2	f49v.38.4	cheokchet	2 3	
+zl	k o d sh	4	rows	2	2	1	2	f1r.18.4	kodshey	3	3
+zl	k o l d a m	6	rows	2	1	1	2	f54v.3.6	ykoldam	2 3 4	
+zl	l ch a i	4	rows	2	2	0	2	f112r.36.4	olchain	2 3	
+zl	l d o r	4	rows	2	1	2	2	f22r.5.7	oldor	2	2
+zl	l k e e d a i	7	rows	2	2	0	2	f111r.44.3	lkeedain	2 3 4 6	
+zl	l k i	3	rows	2	2	0	2	f107v.3.12	olkiir	2	2
+zl	l k l ch	4	rows	2	0	1	2	f76r.25.10	lklchey	2 3	
+zl	l l s	3	rows	2	1	1	2	f105r.14.4	dlls	2	2
+zl	l o a l	4	rows	2	0	1	2	f100v.20.5	saraloaly	2 3	
+zl	l o e e s	5	rows	2	1	2	2	f34v.2.8	loees	2 3 4	
+zl	l o k a m	5	rows	2	1	2	2	f82v.6.10	lokam	2 3 4	
+zl	l o l ch	4	rows	2	0	0	2	f23r.2.8	lolchor	2 3	
+zl	l o l sh	4	rows	2	0	1	2	f103r.11.4	lolshedy	2 3	
+zl	l t ch e d y	6	rows	2	0	1	2	f34r.4.7	oltchedy	2 3 4	
+zl	m a m	3	rows	2	1	1	1	f43v.13.10	amam	1 2	
+zl	n a m	3	rows	2	1	1	2	f107r.16.9	otaiinam	1	1
+zl	n o r	3	rows	2	1	0	2	f22v.1.1	pysaiinor	1	1
+zl	o ch e o r	5	rows	2	2	2	2	f3r.3.2	qocheor	2 3	
+zl	o d d y	4	rows	2	2	2	2	f49v.6.4	koddy	2	2
+zl	o l a n	4	rows	2	2	2	2	f103v.24.6	olan	2 3	
+zl	o l ch a m	5	rows	2	1	1	2	f104r.31.10	cholcham	2 3	
+zl	o l ch l	4	rows	2	1	0	2	f77r.36.5	dolchl	2 3	
+zl	o l e e d y	6	rows	2	2	2	2	f105r.18.2	oleedy	2 3 4	
+zl	o l e e e d y	7	rows	2	1	2	2	f76v.13.9	oleeedy	2 3 4 5	
+zl	o l l ch	4	rows	2	2	2	2	f76r.34.8	ollchy	2 3	
+zl	o l o a	4	rows	2	2	0	2	f43v.16.4	oloaiin	2	2
+zl	o l o e	4	rows	2	0	1	2	f50v.10.4	oloeedy	2	2
+zl	o o s	3	rows	2	2	2	2	f7r.1.5	qoos	2	2
+zl	o r a n	4	rows	2	1	1	2	f49v.50.6	chokoran	2 3	
+zl	o r ch d y	5	rows	2	2	0	2	f85r1.30.1	dorchdy	2 3	
+zl	o r ch e d y	6	rows	2	2	1	2	f79v.2.7	qorchedy	2 3 4	
+zl	o r s	3	rows	2	0	2	2	f47r.9.8	kchorsy	2	2
+zl	p a l sh	4	rows	2	2	0	2	f76v.25.2	opalshedy	2 3	
+zl	p o a i	4	rows	2	1	1	2	f89v2.19.7	psheoepoain	2 3	
+zl	p o a l	4	rows	2	2	0	2	f87r.1.1	poalshsal	2 3	
+zl	q e e d y	5	rows	2	2	2	2	f76v.36.6	qeedy	1 2 3	
+zl	q e k a i	5	rows	2	2	2	2	f50v.5.5	qekaiin	1 2 3 4	
+zl	q e p	3	rows	2	2	0	2	f77r.44.2	qepchedy	1 2	
+zl	q k ch	3	rows	2	0	2	2	f54r.6.8	qkchol	1	1
+zl	q o e e e s	6	rows	2	2	2	2	f105v.9.2	qoeees	1 2 3 4 5	
+zl	q o l a l	5	rows	2	1	2	2	f76r.25.9	qolal	1 2 3 4	
+zl	q o o d a i	6	rows	2	1	1	2	f103r.25.9	qoodain	2 3 4 5	
+zl	q o r ch	4	rows	2	2	0	2	f79v.2.7	qorchedy	2	2
+zl	q o t ch s	5	rows	2	2	1	2	f84r.22.1	qotchsdy	1 3 4	
+zl	q o t e d a l	7	rows	2	2	2	2	f111v.5.11	qotedal	1 3 4 5 6	
+zl	q o t e s	5	rows	2	1	2	2	f76r.16.1	qotes	1 3 4	
+zl	r ch e o l	5	rows	2	1	2	2	f88v.9.7	okearcheol	2 3	
+zl	r ch e s	4	rows	2	0	2	2	f82v.17.11	rches	2 3	
+zl	r o l sh	4	rows	2	1	0	2	f77v.37.3	sarolsheedy	2 3	
+zl	s a s	3	rows	2	0	2	2	f65v.3.5	sas	2	2
+zl	s ch e d a i	6	rows	2	2	2	2	f83r.22.1	schedair	1 2 3	
+zl	s ch e o r	5	rows	2	2	2	2	f19r.3.1	oscheor	2 3	
+zl	s ch s	3	rows	2	1	1	2	f27v.7.5	chschsy	1 2	
+zl	s e ch	3	rows	2	2	2	2	f96r.8.2	secheeol	1 2	
+zl	s e e k e	5	rows	2	1	2	2	f41r.1.4	seekeeey	1 2 3	
+zl	s e s	3	rows	2	0	2	2	f81r.6.3	eses	1 2	
+zl	s o k e e d y	7	rows	2	2	2	2	f75r.41.1	sokeedy	1 4 5	
+zl	s o k o	4	rows	2	2	2	2	f78r.11.7	sokol	1	1
+zl	s o m	3	rows	2	0	2	2	f36r.4.4	som	1 2	1 2
+zl	s o sh	3	rows	2	1	2	2	f25r.1.2	soshy	1	1
+zl	s y k	3	rows	2	2	2	2	f16r.1.3	sykaiin	1	1
+zl	s y s	3	rows	2	0	0	1	f106v.30.4	oeesysarx	1	1
+zl	sh a l k y	5	rows	2	1	2	2	f103r.37.9	shalky	1 3	
+zl	sh d o l	4	rows	2	1	2	2	f85r1.1.2	shdol	2	2
+zl	sh d o r	4	rows	2	2	2	2	f33r.1.2	shdor	2	2
+zl	sh e d a m	5	rows	2	2	2	2	f76v.11.10	shedam	1 2	
+zl	sh e e e s	5	rows	2	1	2	2	f49r.6.3	sheees	1 2 3 4	
+zl	sh e e o d a i	7	rows	2	1	1	2	f113r.22.2	sheeodaiin	1 2 3 4 6	
+zl	sh e e p	4	rows	2	1	1	2	f57r.1.7	sheep	1 2 3	
+zl	sh e k a m	5	rows	2	2	2	2	f39v.11.3	shekam	1 2 4	
+zl	sh e sh	3	rows	2	1	2	2	f50v.9.3	sheshy	1 2	
+zl	sh k ch e d y	6	rows	2	2	2	2	f113r.30.9	shkchedy	2 3 4	
+zl	sh k e o d y	6	rows	2	1	2	2	f87r.6.7	shkeody	1 2 3 4	
+zl	sh k o l	4	rows	2	1	2	2	f27v.5.6	shkol	2	2
+zl	sh o d o l	5	rows	2	2	2	2	f51v.5.4	shodol	1 3	
+zl	sh o k o l	5	rows	2	0	2	2	f90r1.9.3	shokol	1 3	
+zl	sh o o	3	rows	2	1	2	2	f106v.27.4	shoor	1	1
+zl	sh o p	3	rows	2	1	2	2	f7r.1.2	shopchey	1	1
+zl	sh o t sh	4	rows	2	1	2	2	f5r.6.8	shotshy	3	3
+zl	sh sh	2	rows	2	1	2	2	f70r2.4.6	shshy	1	1
+zl	sh y k	3	rows	2	1	2	2	f32r.1.2	shykeody	1	1
+zl	t a l a m	5	rows	2	2	2	2	f55v.5.8	talam	2 3	
+zl	t a l d a l	6	rows	2	0	2	2	f70r2.6.8	otaldal	1 3 4	
+zl	t a l o r	5	rows	2	2	2	2	f76r.36.8	talor	3	3
+zl	t a r d a m	6	rows	2	1	2	2	f33r.2.10	otardam	3 4	
+zl	t ch e s	4	rows	2	2	2	2	f95v1.11.4	qotches	2 3	
+zl	t ch o d o l	6	rows	2	1	2	2	f89r2.7.11	tchodol	2 4	
+zl	t ch y k	4	rows	2	0	2	2	f14r.12.5	tchyky	2	2
+zl	t d o	3	rows	2	2	1	1	f52r.1.1	tdokchcfhy	1	1
+zl	t e y t	4	rows	2	1	0	1	f76v.5.11	teyteg	1 2	
+zl	t o ch s	4	rows	2	2	2	2	f46v.1.9	tochsy	2 3	
+zl	t o e e d y	6	rows	2	2	2	2	f26v.6.1	toeedy	2 3 4	
+zl	t o k a i	5	rows	2	1	2	2	f103v.21.1	tokain	1 2 3 4	
+zl	t o r a i	5	rows	2	2	2	2	f79r.1.1	torain	2 3	
+zl	y ch e d a l	6	rows	2	2	2	2	f112v.26.1	ychedal	1 2 3 4	
+zl	y ch e e o d a i	8	rows	2	2	1	2	f111r.9.1	ycheeodain	1 2 3 4 6 7	
+zl	y ch e e s	5	rows	2	2	2	2	f76v.35.1	ychees	1 2 3 4	
+zl	y ch e s	4	rows	2	2	2	2	f31r.12.2	yches	2 3	
+zl	y k a n	4	rows	2	2	1	2	f55v.5.4	ykan	2 3	
+zl	y k e e d a i	7	rows	2	2	1	2	f43v.14.1	dykeedain	2 3 4 6	
+zl	y k e sh	4	rows	2	1	2	2	f81v.13.1	ykeshey	2 3	
+zl	y k o a	4	rows	2	2	0	2	f3v.1.6	ykoaiin	2	2
+zl	y o i	3	rows	2	1	0	2	f85r1.2.1	yoiin	2	2
+zl	y p o	3	rows	2	1	2	2	f17r.1.6	ypod	1	1
+zl	y q o l	4	rows	2	0	0	2	f75r.29.7	okeedyqol	1 2 3	
+zl	y t ch o y	5	rows	2	2	2	2	f4v.6.1	ytchoy	2 3	
+zl	y t e ch	4	rows	2	2	1	2	f31v.9.1	ytecheol	2 3	
+zl	y t e o r	5	rows	2	2	2	2	f96v.2.2	yteor	2 3	
+zl	a ch y s	4	rows	1	1	0	0	f1r.1.1	fachys	2	2
+zl	a d o l	4	rows	1	0	1	1	f46r.10.7	adoldy	2	2
+zl	a d o r	4	rows	1	0	1	1	f39r.15.9	ador	2	2
+zl	a k e e d y	6	rows	1	1	0	1	f41r.1.8	shkakeedy	2 3 4	
+zl	a k o l	4	rows	1	0	0	1	f90r2.1.2	shakol	2	2
+zl	a o s	3	rows	1	0	1	1	f79r.21.5	okaos	2	2
+zl	a p ch e d y	6	rows	1	0	1	1	f104v.6.12	apchedy	2 3 4	
+zl	a t a i	4	rows	1	1	1	1	f1r.1.4	ataiin	2 3	
+zl	a t o l	4	rows	1	1	0	0	f87v.14.7	atolg	2	2
+zl	ch a l l	4	rows	1	1	1	1	f116r.31.1	pchallarar	2 3	
+zl	ch a l o l	5	rows	1	1	1	1	f83v.15.10	chaloly	3	3
+zl	ch a l o r	5	rows	1	1	1	1	f112v.19.9	chalor	3	3
+zl	ch a r a m	5	rows	1	1	1	1	f106v.4.8	charam	3 4	
+zl	ch ch e t	4	rows	1	0	1	1	f70r2.2.7	chchet	2 3	
+zl	ch d o d a i	6	rows	1	1	1	1	f114r.10.2	chdodaiin	2 4 5	
+zl	ch d s	3	rows	1	1	0	1	f15r.10.5	dolchds	2	2
+zl	ch d y k a i	6	rows	1	0	0	1	f95v2.7.3	chdykain	3 4 5	
+zl	ch i i	3	rows	1	1	1	1	f35r.15.3	chiin	2	2
+zl	ch k o y	4	rows	1	1	1	1	f5r.1.3	chkoy	2	2
+zl	ch l a i	4	rows	1	0	0	1	f76v.27.11	chlaiiin	2 3	
+zl	ch l o l	4	rows	1	1	1	1	f18r.5.5	chlol	2	2
+zl	ch l o r	4	rows	1	1	1	1	f115v.30.3	chlor	2	2
+zl	ch o a n	4	rows	1	1	1	1	f8r.7.2	kchoan	2 3	
+zl	ch o ch s	4	rows	1	1	1	1	f104v.26.5	chochs	2 3	
+zl	ch o k ch o d a i	8	rows	1	1	1	1	f49v.30.4	chokchodaiin	2 3 4 5 7	
+zl	ch o l d a m	6	rows	1	0	1	1	f53v.6.5	choldam	2 3 4	
+zl	ch o o p	4	rows	1	1	0	1	f66v.1.3	ychoopy	2	2
+zl	ch o p o l	5	rows	1	0	1	1	f14r.1.3	chopol	3	3
+zl	ch o p o r	5	rows	1	1	0	0	f5v.2.8	ychopordg	3	3
+zl	ch o t e d y	6	rows	1	1	1	1	f104v.8.7	chotedy	2 3 4	
+zl	ch p ch d y	5	rows	1	1	1	1	f81v.14.8	lchpchdy	2 3	
+zl	ch p ch e d y	6	rows	1	1	1	1	f76v.4.6	chpchedy	2 3 4	
+zl	ch p ch sh	4	rows	1	1	1	1	f113r.25.6	chpchshdy	2 3	
+zl	ch t ch o l	5	rows	1	0	1	1	f113r.29.4	chtchol	2 3	
+zl	ch t ch o r	5	rows	1	1	1	1	f10r.4.8	chtchor	2 3	
+zl	ch t e o r	5	rows	1	1	1	1	f29v.11.2	chteor	2 3	
+zl	ch t o d a	5	rows	1	1	0	1	f89v2.7.6	chtodaiin	2	2
+zl	ch y k e o r	6	rows	1	0	1	1	f113r.8.10	chykeor	2 3 4	
+zl	ch y o k e o r	7	rows	1	0	1	1	f102v2.18.2	chyokeor	2 3 4 5	
+zl	d a e i	4	rows	1	0	0	1	f67r2.16.1	odaeiin	2 3	
+zl	d a i l d a i	7	rows	1	1	0	1	f114r.18.7	daildain	2 3 4 6	
+zl	d a i l d o	6	rows	1	1	1	1	f114r.14.10	opdaildo	2 3 4	
+zl	d a i r o d a i	8	rows	1	0	0	1	f88v.22.1	dairodain	2 3 6 7	
+zl	d a o r	4	rows	1	1	1	1	f102r1.14.4	daor	2	2
+zl	d a r a i sh	6	rows	1	1	1	1	f1r.6.1	ydaraishy	2 4 5	
+zl	d a t	3	rows	1	0	1	1	f101r.4.16	dateody	2	2
+zl	d a y t	4	rows	1	1	1	1	f9r.4.9	dayty	2	2
+zl	d ch e o a	5	rows	1	0	0	1	f106v.47.1	dcheoaiin	2 3	
+zl	d ch o k o l	6	rows	1	1	1	1	f78v.13.1	dchokol	2 4	
+zl	d ch y t	4	rows	1	1	1	1	f36v.3.1	dchytchy	2	2
+zl	d k o l	4	rows	1	0	1	1	f2r.6.4	dkol	2	2
+zl	d k o r	4	rows	1	0	1	1	f106v.40.12	podkor	2	2
+zl	d l e t	4	rows	1	0	0	1	f47v.13.3	chdlety	2 3	
+zl	d o e o e	5	rows	1	0	1	1	f102r1.16.7	doeoear	2 3	
+zl	d o l d a m	6	rows	1	0	1	1	f99v.34.11	doldam	2 3 4	
+zl	d o l e o d a i	8	rows	1	1	1	1	f102r1.10.7	doleodaiin	2 3 4 6 7	
+zl	d t a l	4	rows	1	0	1	1	f116r.21.11	dtal	2 3	
+zl	d t ch a n	5	rows	1	1	1	1	f15v.1.4	dtchan	2 3	
+zl	e a l ch a m	6	rows	1	1	1	1	f8r.18.8	rchealcham	3 4 5	
+zl	e a r a m	5	rows	1	0	1	1	f113v.34.9	chearam	3 4	
+zl	e a t	3	rows	1	1	1	1	f56v.1.1	kcheat	2	2
+zl	e ch e o l	5	rows	1	1	0	1	f31v.9.1	ytecheol	2 3	
+zl	e ch e o r	5	rows	1	1	1	1	f90v1.8.4	qotecheor	2 3	
+zl	e ch e s	4	rows	1	1	1	1	f113r.13.4	lkeches	2 3	
+zl	e ch y s	4	rows	1	1	1	1	f79r.10.8	otechys	2	2
+zl	e d a l a i	6	rows	1	1	1	1	f103r.34.3	cheedalaiin	2 4 5	
+zl	e d a l d y	6	rows	1	1	1	1	f78v.19.6	shedaldy	2 3 4	
+zl	e d e d y	5	rows	1	1	1	1	f78r.14.7	qokededy	2 3	
+zl	e d e e d y	6	rows	1	1	1	1	f114r.29.6	keedeedy	2 3 4	
+zl	e d e o d y	6	rows	1	0	1	1	f105v.32.6	qoeedeody	2 3 4	
+zl	e d k e d y	6	rows	1	1	0	1	f83r.9.7	shedkedy	2 3 4	
+zl	e d p	3	rows	1	0	1	1	f41r.6.7	ypchedpy	2	2
+zl	e d y m	4	rows	1	0	0	1	f111v.6.12	alkeedym	3	3
+zl	e d y p	4	rows	1	1	0	0	f105v.24.8	fchedypaiin	2 3	
+zl	e d y r a	5	rows	1	0	0	1	f112r.7.8	oteedyram	3	3
+zl	e i t	3	rows	1	0	0	1	f104v.13.11	cheitaiin	2	2
+zl	e k o a	4	rows	1	0	0	1	f103v.8.5	chekoal	2	2
+zl	e k s	3	rows	1	1	1	1	f99r.44.10	oeksa	2	2
+zl	e o a r k e	6	rows	1	0	0	1	f113r.8.2	cheoarkeeol	2 3 4	
+zl	e o ch o r	5	rows	1	1	0	1	f29v.12.1	qekeochor	2 3	
+zl	e o d a l o l	7	rows	1	0	1	1	f104v.7.13	cheodalol	2 5	
+zl	e o e e s	5	rows	1	1	0	1	f93r.6.7	sheoees	2 3 4	
+zl	e o e k a m	6	rows	1	1	0	1	f111r.19.5	lcheoekam	2 3 4	
+zl	e o e p o	5	rows	1	0	0	1	f89v2.19.7	psheoepoain	2 3	
+zl	e o e sh	4	rows	1	1	1	1	f113r.23.1	ykeoeshy	2 3	
+zl	e o e t	4	rows	1	1	1	1	f26v.7.3	cheoet	2 3	
+zl	e o l d a m	6	rows	1	0	0	1	f3r.9.3	sheoldam	2 3 4	
+zl	e o o k y	5	rows	1	1	1	1	f57r.3.2	cheooky	2	2
+zl	e o p a m	5	rows	1	0	0	1	f66v.6.9	sheopam	2 3	
+zl	e o p o l	5	rows	1	0	1	1	f89r2.12.14	lkeopol	3	3
+zl	e o q	3	rows	1	0	1	1	f87v.12.1	ytcheoqo	2	2
+zl	e p ch a m	5	rows	1	1	1	1	f111r.48.9	chepcham	2 3	
+zl	e p o a	4	rows	1	0	0	1	f89v2.19.7	psheoepoain	2	2
+zl	e t a n	4	rows	1	0	1	1	f42v.5.4	chetan	2 3	
+zl	e t ch e o d ch s	8	rows	1	1	0	1	f43v.8.1	shetcheodchs	2 3 4 6 7	
+zl	e t ch o l	5	rows	1	0	1	1	f68v3.3.11	cheeetchol	2 3	
+zl	e t e i	4	rows	1	0	0	1	f77r.32.7	qeteiiin	2 3	
+zl	e t s	3	rows	1	1	0	1	f76v.31.3	shets	2	2
+zl	e t y r	4	rows	1	0	0	1	f81r.13.6	chetyry	2	2
+zl	e y r a	4	rows	1	0	0	1	f106v.44.5	keeyrain	2	2
+zl	e y r y	4	rows	1	0	0	1	f79r.21.8	dalkeeeyry	2	2
+zl	i ch o r	4	rows	1	1	0	1	f100r.24.1	saiichor	1 2	
+zl	i e o l	4	rows	1	0	0	1	f51r.13.3	ykieol	1 2	
+zl	i i o a	4	rows	1	0	1	1	f32v.1.5	daiioam	2	2
+zl	i i o d a	5	rows	1	1	0	1	f6r.9.3	skaiiodar	2	2
+zl	i i o r	4	rows	1	0	0	1	f86v3.10.10	qotaiior	2	2
+zl	i l ch e d y	6	rows	1	1	1	1	f115r.19.4	darailchedy	2 3 4	
+zl	i o s	3	rows	1	0	1	1	f23v.12.2	aiios	2	2
+zl	i r a p	4	rows	1	0	1	1	f105v.32.10	rairapy	2	2
+zl	i r l	3	rows	1	1	1	1	f44v.13.3	dairl	2	2
+zl	i r n	3	rows	1	0	1	1	f102v1.8.1	dairn	2	2
+zl	i r o a	4	rows	1	0	1	1	f86v6.22.7	tairoar	2	2
+zl	i r o e	4	rows	1	0	1	1	f105r.5.7	aiiroekey	2	2
+zl	i r o y	4	rows	1	1	1	1	f114r.26.9	airoy	2	2
+zl	i r s	3	rows	1	1	1	1	f114r.28.1	pchedairs	2	2
+zl	i r y l	4	rows	1	0	0	1	f106v.22.9	shdykairylam	1 2	
+zl	k a r a l a m	7	rows	1	0	1	1	f67v2.6.1	ykaralam	2 4 5	
+zl	k a r a m	5	rows	1	1	1	1	f115r.27.12	qokaram	3 4	
+zl	k a r ch e e s	7	rows	1	0	1	1	f86v6.4.11	karchees	3 4 5 6	
+zl	k a r d a m	6	rows	1	0	1	1	f55r.7.8	olkardam	3 4	
+zl	k a r sh	4	rows	1	0	1	1	f111v.37.2	lkarshar	3	3
+zl	k ch e a n	5	rows	1	1	1	1	f30r.10.3	chkchean	2 3 4	
+zl	k ch e d a r a m	8	rows	1	1	1	1	f106r.24.9	chkchedaram	2 3 6 7	
+zl	k ch e o a	5	rows	1	0	1	1	f106v.15.1	kcheoakar	2 3	
+zl	k ch e o ch	5	rows	1	1	1	1	f104r.44.1	okcheochy	2 3	
+zl	k ch e o e	5	rows	1	1	1	1	f68r2.5.1	kcheoey	2 3	
+zl	k ch o d a l	6	rows	1	1	1	1	f93r.4.3	qokchodal	2 3 4 5	
+zl	k ch o d a n	6	rows	1	1	1	1	f42r.9.4	kchodan	2 4 5	
+zl	k ch o k e e d y	8	rows	1	1	1	1	f105r.22.1	olkchokeedy	2 4 5 6	
+zl	k ch o k o l	6	rows	1	0	1	1	f49v.30.7	okchokol	2 4	
+zl	k ch y k	4	rows	1	1	0	1	f68r1.7.1	chkchykoly	2	2
+zl	k d ch o d y	6	rows	1	1	1	1	f20r.1.1	kdchody	2 3 4	
+zl	k l a i	4	rows	1	1	1	1	f107v.17.7	qoklaiin	2 3	
+zl	k l o r	4	rows	1	0	1	1	f105v.17.8	lklor	2	2
+zl	k o a l	4	rows	1	0	0	1	f103v.8.5	chekoal	2 3	
+zl	k o ch o r	5	rows	1	1	1	1	f102v1.10.1	kochor	2 3	
+zl	k o d a l ch	6	rows	1	1	1	1	f4r.1.1	kodalchy	2 3 4 5	
+zl	k o e a m	5	rows	1	0	1	1	f1r.16.10	koeam	2 3	
+zl	k o e e s	5	rows	1	1	1	1	f44r.1.3	koees	2 3 4	
+zl	k o e o r	5	rows	1	0	1	1	f24v.10.1	okoeor	2 3	
+zl	k o e s	4	rows	1	0	1	1	f67r2.16.2	okoes	2 3	
+zl	k o l p y	5	rows	1	0	1	1	f76r.44.12	kolpy	2 3	
+zl	k o o a	4	rows	1	1	0	0	f8r.5.9	ckooaiin	2	2
+zl	k o o l	4	rows	1	1	1	1	f103r.36.1	okool	2	2
+zl	l a i r y	5	rows	1	1	0	1	f105v.1.1	polairy	2 3	
+zl	l a l a d	5	rows	1	0	1	1	f67v2.6.2	olalade	2 3	
+zl	l a l ch d y	6	rows	1	1	1	1	f76r.39.1	polalchdy	2 3 4	
+zl	l a l o r	5	rows	1	0	1	1	f106v.1.8	alalor	3	3
+zl	l a r a m	5	rows	1	0	1	1	f113r.11.14	laram	3 4	
+zl	l a s	3	rows	1	0	1	1	f8v.3.9	dolas	2	2
+zl	l ch e o e	5	rows	1	1	0	1	f111r.19.5	lcheoekam	2 3	
+zl	l d a l d y	6	rows	1	0	1	1	f89v1.14.10	daldaldy	2 3 4	
+zl	l d a n	4	rows	1	1	1	1	f45r.11.4	laldan	2 3	
+zl	l d ch o d y	6	rows	1	1	1	1	f11v.1.1	poldchody	2 3 4	
+zl	l d d y	4	rows	1	1	0	1	f83r.26.6	qokylddy	2	2
+zl	l d e a m	5	rows	1	0	1	1	f66v.1.9	daldeam	2 3 4	
+zl	l d i	3	rows	1	1	0	1	f55r.11.10	otaldiin	2	2
+zl	l d l	3	rows	1	0	1	1	f111v.37.12	aldl	2	2
+zl	l d o l	4	rows	1	1	1	1	f77v.26.9	ldol	2	2
+zl	l d s	3	rows	1	0	1	1	f4v.1.5	dolds	2	2
+zl	l k a l d y	6	rows	1	1	1	1	f90r1.3.7	lkaldy	2 3 4	
+zl	l k a n	4	rows	1	1	1	1	f116r.49.12	lkan	2 3	
+zl	l k e ch d y	6	rows	1	0	1	1	f115v.16.8	lkechdy	2 3 4	
+zl	l k e e d o	6	rows	1	1	0	1	f115v.37.5	lkeedol	2 3 4	
+zl	l k e e e y r	7	rows	1	0	0	1	f79r.21.8	dalkeeeyry	2 3 4 5	
+zl	l k e e p ch	6	rows	1	1	1	1	f43r.6.5	cheolkeepchy	2 3 4 5	
+zl	l l ch s	4	rows	1	0	1	1	f115v.38.7	llchs	2 3	
+zl	l l o r	4	rows	1	0	1	1	f113v.13.12	llor	2	2
+zl	l o ch e d y	6	rows	1	1	1	1	f82r.27.8	lochedy	2 3 4	
+zl	l o e e d y	6	rows	1	0	0	1	f50v.10.4	oloeedy	2 3 4	
+zl	l o k a i n	6	rows	1	1	1	1	f103r.38.7	lokain	2 4 5	
+zl	l o q	3	rows	1	0	1	1	f85r2.8.6	oloqorain	2	2
+zl	l p ch d a i	6	rows	1	1	0	1	f115v.18.5	lpchdain	2 3	
+zl	l t ch s	4	rows	1	0	1	1	f111v.26.10	ltchs	2 3	
+zl	l t e a m	5	rows	1	0	1	1	f113v.36.11	lteam	2 3	
+zl	l t e e a l	6	rows	1	1	1	1	f111r.44.9	lteeal	2 3 4	
+zl	l t e e e d y	7	rows	1	1	0	1	f106r.32.6	olteeedy	2 3 4 5	
+zl	l t e o sh	5	rows	1	1	1	1	f43v.1.2	dalteoshy	2 3	
+zl	l t o l	4	rows	1	0	0	1	f8r.6.3	koltoldy	2	2
+zl	l y r d	4	rows	1	0	1	1	f75v.5.6	dalyrd	2	2
+zl	m d a m	4	rows	1	0	1	1	f112v.45.10	kamdam	1	1
+zl	m o m	3	rows	1	0	1	1	f86v6.22.11	amom	2	2
+zl	m sh	2	rows	1	1	1	1	f86v6.27.12	ramshy	1	1
+zl	n a l d y	5	rows	1	1	0	1	f89r1.18.5	dainaldy	1 3	
+zl	n d l	3	rows	1	1	0	1	f104v.14.7	daindl	2	2
+zl	n o p	3	rows	1	0	1	1	f106r.13.11	daiinopal	1	1
+zl	n o s	3	rows	1	0	1	1	f113v.43.12	aiinos	1 2	1 2
+zl	n s	2	rows	1	0	1	1	f96v.8.3	daiins	1	1
+zl	n sh	2	rows	1	0	0	1	f85r1.17.10	aiinsham	1	1
+zl	o a i p	4	rows	1	1	0	0	f88r.18.1	koaiphhy	2 3	
+zl	o a i r a	5	rows	1	1	1	1	f89v2.15.2	oairar	2 3	
+zl	o a l l	4	rows	1	0	1	1	f68v2.5.9	oallchdm	2 3	
+zl	o a l sh	4	rows	1	1	0	1	f87r.1.1	poalshsal	2 3	
+zl	o a o r	4	rows	1	1	1	1	f16v.13.2	oaorar	2	2
+zl	o a r k e e o l	8	rows	1	0	0	1	f113r.8.2	cheoarkeeol	3 4 5 6	
+zl	o a s	3	rows	1	0	1	1	f77v.31.1	qoas	2	2
+zl	o ch e s	4	rows	1	0	1	1	f96v.2.6	qoches	2 3	
+zl	o d a l a i	6	rows	1	1	0	1	f50r.7.1	todalain	2 4 5	
+zl	o d k a i i	6	rows	1	1	1	1	f86v5.22.7	teodkaiin	2 3 5	
+zl	o i d a l	5	rows	1	0	1	1	f114v.36.2	oidal	2 4	
+zl	o i s	3	rows	1	0	1	1	f90v2.2.7	ois	2	2
+zl	o l a l d y	6	rows	1	0	1	1	f99v.40.7	olaldy	2 3 4	
+zl	o l a r d y	6	rows	1	0	1	1	f84r.15.12	olardy	2 3 4	
+zl	o l a r o l	6	rows	1	0	0	1	f82r.13.8	solarol	2 4	
+zl	o l ch e d a i	7	rows	1	1	1	1	f114v.10.4	olchedaiin	2 3 4	
+zl	o l ch e k y	6	rows	1	1	1	1	f50v.5.7	olcheky	2 3 4	
+zl	o l ch i	4	rows	1	0	0	1	f87v.6.3	solchiyd	2 3	
+zl	o l ch k a l	6	rows	1	1	0	1	f83r.53.1	solchkal	2 3 4	
+zl	o l ch o l	5	rows	1	1	0	0	f20v.5.2	folchol	2 3	
+zl	o l ch o y	5	rows	1	0	0	1	f81r.1.1	polchoy	2 3	
+zl	o l ch sh	4	rows	1	0	1	1	f77v.9.3	qolchshy	2 3	
+zl	o l k a y	5	rows	1	0	0	0	f89v1.19.10	olkaycthy	2 3	
+zl	o l k e e e s	7	rows	1	1	1	1	f106r.22.2	olkeees	2 3 4 5 6	
+zl	o l k e e o d a l	9	rows	1	1	1	1	f104r.24.6	olkeeodal	2 3 4 5 6 8	
+zl	o l k e e y r	7	rows	1	1	1	1	f82v.37.10	olkeeyr	2 3 4 5	
+zl	o l k l	4	rows	1	1	1	1	f79r.23.8	olkl	2 3	
+zl	o l o d a l	6	rows	1	1	1	1	f24v.13.7	otolodal	2 4	
+zl	o l o sh	4	rows	1	0	1	1	f21r.4.5	tolosheey	2	2
+zl	o l o y	4	rows	1	0	1	1	f26r.3.4	oloy	2	2
+zl	o l y l	4	rows	1	0	1	1	f75v.63.6	olyly	2	2
+zl	o l y t	4	rows	1	1	0	1	f3v.2.5	olytol	2	2
+zl	o o a i	4	rows	1	1	0	0	f8r.5.9	ckooaiin	2 3	
+zl	o o e e o r	6	rows	1	1	1	1	f112v.43.1	ooeeor	2 3 4	
+zl	o o l k a l	6	rows	1	0	1	1	f76r.34.3	qoolkal	2 3 4	
+zl	o p ch d a i	6	rows	1	1	0	1	f115r.40.10	opchdain	2 3 5	
+zl	o p ch e e o l	7	rows	1	1	1	1	f68r1.1.6	opcheeol	2 3 4 5	
+zl	o p ch e e s	6	rows	1	0	1	1	f115v.24.5	opchees	2 3 4 5	
+zl	o p ch e o d a l	8	rows	1	1	1	1	f49v.28.4	opcheodal	2 3 4 5 6 7	
+zl	o r a r y d a i	8	rows	1	0	1	1	f100r.13.6	rorarydaiin	2 3 4 5 6 7	
+zl	o r ch e d ch	6	rows	1	0	0	1	f79r.22.9	dorchedchey	2 3 4	
+zl	o r d a m	5	rows	1	0	1	1	f102r1.16.2	chordam	2 3	
+zl	o r i	3	rows	1	1	0	1	f49r.20.6	oriin	2	2
+zl	o r k ch d y	6	rows	1	0	1	1	f105v.27.6	orkchdy	2 3 4	
+zl	o r o ch	4	rows	1	1	1	1	f115r.28.7	arorochees	2	2
+zl	o y k ch o r	6	rows	1	1	1	1	f10r.9.1	oykchor	2 3 4	
+zl	p a d y	4	rows	1	1	1	1	f4r.1.2	chpady	1 2	
+zl	p a k a m	5	rows	1	1	1	1	f85r1.11.12	opakam	2 3 4	
+zl	p a l a m	5	rows	1	0	1	1	f103v.12.13	opalam	2 3	
+zl	p a l ch d y	6	rows	1	0	1	1	f112v.44.8	epalchdy	2 3 4	
+zl	p a l e p	5	rows	1	0	1	1	f93r.1.4	opalepam	2 3 4	
+zl	p a l k a m	6	rows	1	1	1	1	f107v.20.10	opalkam	3 4 5	
+zl	p a l o r	5	rows	1	1	1	1	f113v.33.8	opalor	3	3
+zl	p a r a d a m	7	rows	1	1	1	1	f105v.23.10	paradam	1 3 4	
+zl	p a r a m	5	rows	1	1	1	1	f70r2.8.6	oparam	3 4	
+zl	p a r ch d y	6	rows	1	1	1	1	f41r.7.1	parchdy	3 4	
+zl	p ch a l d y	6	rows	1	0	0	1	f45r.5.6	opchaldy	1 2 3 4	
+zl	p ch e a d y	6	rows	1	0	1	1	f102v2.30.3	pcheady	1 2 3 4	
+zl	p ch e a m	5	rows	1	1	1	1	f103r.21.1	pcheam	1 2 3 4	
+zl	p ch e p y	5	rows	1	1	1	1	f115v.31.9	opchepy	1 2 3	
+zl	p ch k sh	4	rows	1	1	1	1	f93r.1.5	oepchksheey	1 2 3	
+zl	p ch o e	4	rows	1	1	0	1	f116r.15.1	pchoetal	1 2	
+zl	p ch o o	4	rows	1	1	0	1	f4v.1.1	pchooiin	1 2	
+zl	p ch t	3	rows	1	1	1	1	f55r.5.7	pchtchdy	1 2	
+zl	p d i	3	rows	1	0	0	1	f89v2.7.7	pdiin	2	2
+zl	p d s	3	rows	1	1	0	1	f43v.1.1	pdsairy	2	2
+zl	p d sh	3	rows	1	1	1	1	f85r1.1.1	pdsheody	2	2
+zl	p o a r a l	6	rows	1	0	1	1	f107r.38.1	poaral	2 3 4	
+zl	p o ch e d y	6	rows	1	1	1	1	f50v.3.1	pochedy	2 3 4	
+zl	p o ch o r	5	rows	1	1	1	1	f86v5.26.1	pochor	2 3	
+zl	p o d sh	4	rows	1	1	0	1	f106r.24.1	podshedy	3	3
+zl	p o e p y	5	rows	1	1	0	1	f114v.6.8	qepoepy	2 3	
+zl	p o k a i n	6	rows	1	1	1	1	f75v.43.1	pokain	2 5	
+zl	p o l d a k	6	rows	1	1	1	1	f83v.1.1	poldaky	2 3 4	
+zl	p o l d a r a i	8	rows	1	0	1	1	f77r.9.1	poldarais	2 3 4 6 7	
+zl	p o l e e d a r a n	10	rows	1	1	1	1	f76r.44.1	poleedaran	2 3 4 5 8 9	
+zl	p o l l	4	rows	1	0	0	1	f111v.45.1	pollaiin	2 3	
+zl	p o r a ch	5	rows	1	0	0	1	f89r2.12.1	porachol	2 3	
+zl	p o r ch	4	rows	1	1	1	1	f116r.19.1	porchey	2 3	
+zl	p o t o y	5	rows	1	1	1	1	f1v.5.1	potoy	1 3	
+zl	p y o	3	rows	1	1	0	1	f106v.37.1	pyoaly	1	1
+zl	p y s	3	rows	1	1	0	1	f22v.1.1	pysaiinor	1	1
+zl	q a a	3	rows	1	0	1	1	f111r.2.5	qaal	1	1
+zl	q ch o d a l	6	rows	1	1	1	1	f51r.9.4	qchodal	2 3 5	
+zl	q e a i	4	rows	1	1	1	1	f89r1.17.1	qeaiin	1 2 3	
+zl	q e d y	4	rows	1	1	1	1	f77v.14.6	qedy	1 2	
+zl	q e e d e	5	rows	1	1	1	1	f77v.14.3	qeedeey	1 2 3	
+zl	q e e o y	5	rows	1	1	1	1	f107r.16.6	qeeoy	1 2 3	
+zl	q e k a l	5	rows	1	1	1	1	f111v.48.3	qekal	1 2 3 4	
+zl	q e k e o ch	6	rows	1	1	0	1	f29v.12.1	qekeochor	1 2 3 4	
+zl	q e y k	4	rows	1	0	1	1	f67r2.73.4	qeykeey	1 2	
+zl	q k a i i	5	rows	1	0	1	1	f37v.19.2	qkaiin	1 4	
+zl	q o d y k	5	rows	1	1	1	1	f77v.8.4	qodykey	1 2 3	
+zl	q o e a i	5	rows	1	1	1	1	f89r1.15.2	qoeair	2 3 4	
+zl	q o e d e	5	rows	1	1	1	1	f114r.10.3	qoedeey	1 2 3	
+zl	q o e e k a i n	8	rows	1	1	1	1	f112v.29.2	qoeekain	1 2 3 4 7	
+zl	q o e e s	5	rows	1	1	1	1	f113r.41.9	qoees	2 3 4	
+zl	q o e k a i	6	rows	1	1	1	1	f48r.5.6	qoekaiin	1 2 3 4 5	
+zl	q o e k e o l	7	rows	1	1	1	1	f88v.8.4	qoekeol	1 2 3 4 5	
+zl	q o e k e o r	7	rows	1	1	1	1	f88r.31.5	qoekeor	1 2 3 4 5	
+zl	q o e p ch	5	rows	1	1	1	1	f104r.16.4	qoepchy	1 2 3 4	
+zl	q o k e e o a	7	rows	1	0	1	1	f113r.20.2	qokeeoar	1 2 3 4 5	
+zl	q o k e e o y	7	rows	1	0	1	1	f99v.32.1	qokeeoy	1 2 3 4 5	
+zl	q o k e o d o l	8	rows	1	1	1	1	f102r1.11.6	qokeodol	1 2 3 4 6	
+zl	q o k e y l	6	rows	1	1	1	1	f52v.9.4	qokeyl	1 2 3 4	
+zl	q o k e y s	6	rows	1	0	1	1	f90v1.5.10	qokeys	1 2 3 4	
+zl	q o k o d a i	7	rows	1	1	1	1	f114r.25.6	qokodaiin	1 2 3 4 5 6	
+zl	q o l d y	5	rows	1	1	1	1	f81v.20.6	qoldy	1 2 3	
+zl	q o l k ch	5	rows	1	0	1	1	f76v.8.9	qolkchey	1 2 3 4	
+zl	q o r a i i	6	rows	1	1	1	1	f77v.19.1	qoraiin	2 5	
+zl	q o t ch d a l	7	rows	1	0	1	1	f115v.43.2	qotchdal	1 3 4 5 6	
+zl	q o t e i	5	rows	1	0	0	1	f103v.1.10	qoteiir	1 3 4	
+zl	q o t e o a	6	rows	1	0	1	1	f113r.10.9	qoteoar	1 3 4	
+zl	q o t o t	5	rows	1	1	1	1	f115r.11.7	qototeeey	1 3 4	
+zl	q o y p	4	rows	1	1	0	1	f36r.4.3	qoypchol	1 2 3	
+zl	q p	2	rows	1	1	1	1	f101r.1.9	qpol	1	1
+zl	q y k a i	5	rows	1	1	1	1	f77r.39.5	qykaiin	2 3 4	
+zl	r a ch o l	5	rows	1	0	0	1	f89r2.12.1	porachol	2 3	
+zl	r a l o a	5	rows	1	0	0	1	f100v.20.5	saraloaly	3	3
+zl	r a l o l	5	rows	1	0	1	1	f99v.42.6	oraloly	3	3
+zl	r a l o r	5	rows	1	1	1	1	f116r.18.1	pcharalor	3	3
+zl	r a r a i n	6	rows	1	0	1	1	f94v.10.6	tararain	2 4 5	
+zl	r ch e o r	5	rows	1	0	0	1	f7v.7.2	chorcheor	2 3	
+zl	r ch y t	4	rows	1	0	0	1	f95v2.3.1	archytaiin	2	2
+zl	r d a r d y	6	rows	1	0	1	1	f75r.36.7	dardardy	2 3 4	
+zl	r k o r	4	rows	1	0	1	1	f79r.39.5	orkor	2	2
+zl	r l a i	4	rows	1	1	1	1	f113r.19.3	rlaiin	2 3	
+zl	r o t e d y	6	rows	1	0	1	1	f82v.6.8	darotedy	2 3 4	
+zl	r p ch d y	5	rows	1	0	1	1	f79r.1.6	otarpchdy	2 3	
+zl	r t a i	4	rows	1	1	0	1	f83r.55.2	rtain	2 3	
+zl	s a r a i n	6	rows	1	1	1	1	f104v.18.7	sarain	2 5	
+zl	s a r a m	5	rows	1	1	1	1	f106v.32.11	saram	3	3
+zl	s a r o sh	5	rows	1	0	1	1	f99r.16.1	saroshy	1 3	
+zl	s a t	3	rows	1	1	1	1	f8v.13.7	satar	2	2
+zl	s ch a i	4	rows	1	1	1	1	f35r.6.1	schaiin	2	2
+zl	s ch e s	4	rows	1	1	1	1	f26v.6.6	sches	2 3	
+zl	s ch e t	4	rows	1	0	1	1	f83r.17.6	schety	2 3	
+zl	s ch o a	4	rows	1	1	0	1	f11r.1.2	schoal	1 2	
+zl	s ch o d a m	6	rows	1	0	1	1	f3r.12.4	schodam	1 2 4	
+zl	s d a l	4	rows	1	0	1	1	f94v.3.4	sdal	1 3	
+zl	s e a r i	5	rows	1	0	0	1	f24v.3.3	oesearies	1 2 4	
+zl	s e e o r	5	rows	1	1	1	1	f30r.6.8	chseeor	1 2 3	
+zl	s k ch	3	rows	1	0	1	1	f95v1.9.11	skchdy	1 2	
+zl	s k e e o d y	7	rows	1	1	1	1	f86v3.16.2	skeeody	1 2 3 4 5	
+zl	s o ch	3	rows	1	0	1	1	f1v.4.5	sochey	1	1
+zl	s q	2	rows	1	0	1	1	f88v.20.1	sqokeodaiin	1	1
+zl	s s	2	rows	1	1	0	1	f15r.11.6	choross	1	1
+zl	s y a	3	rows	1	1	0	1	f1r.3.1	syaiir	1	1
+zl	s y t	3	rows	1	1	1	1	f87r.2.6	syty	1	1
+zl	sh a ch	3	rows	1	0	1	1	f25r.2.7	shachy	1	1
+zl	sh a k	3	rows	1	0	0	1	f90r2.1.2	shakol	1	1
+zl	sh a l k a i i	7	rows	1	1	1	1	f107r.30.3	shalkaiin	1 3 6	
+zl	sh a l s	4	rows	1	0	1	1	f82v.31.10	olshalsy	3	3
+zl	sh a l sh	4	rows	1	1	1	1	f116r.28.5	lshalshy	3	3
+zl	sh a r a m	5	rows	1	1	1	1	f112r.28.8	sharam	3	3
+zl	sh a r d y	5	rows	1	0	1	1	f49v.40.6	kshardy	1 3	
+zl	sh a r p	4	rows	1	0	1	1	f79r.21.3	sharpchey	1 3	
+zl	sh a r t	4	rows	1	0	1	1	f111v.12.11	kshartar	1 3	
+zl	sh a s	3	rows	1	0	1	1	f103v.41.7	shas	1 2	1 2
+zl	sh d a m	4	rows	1	1	1	1	f86v5.6.5	shdam	1 2	
+zl	sh d ch d y	5	rows	1	1	1	1	f41v.2.7	shdchdy	2 3	
+zl	sh d p	3	rows	1	1	1	1	f103v.33.8	shdpchy	2	2
+zl	sh d y d y	5	rows	1	1	1	1	f34v.1.6	shdydy	2 3	
+zl	sh d y k a i	6	rows	1	0	0	1	f106v.22.9	shdykairylam	3 4 5	
+zl	sh e d ch	4	rows	1	1	1	1	f106r.2.1	shedchy	1 2	
+zl	sh e d k	4	rows	1	1	0	1	f83r.9.7	shedkedy	1 2	
+zl	sh e e d o	5	rows	1	1	1	1	f114r.16.2	sheedo	1 2 3	
+zl	sh e e k a i	6	rows	1	1	1	1	f111v.30.3	sheekain	1 2 3 4 5	
+zl	sh e e k a l	6	rows	1	1	1	1	f54r.8.5	sheekal	1 2 3 4 5	
+zl	sh e e k a s	6	rows	1	1	1	1	f114r.35.6	sheekas	1 2 3 5	
+zl	sh e e o d e	6	rows	1	1	0	1	f105v.26.2	sheeodees	1 2 3 4	
+zl	sh e e o t	5	rows	1	1	1	1	f111r.32.1	dsheeoteey	1 2 3 4	
+zl	sh e e y k	5	rows	1	0	1	1	f106v.31.1	sheeyko	1 2 3	
+zl	sh e e y l	5	rows	1	1	1	1	f90v2.7.3	sheeyl	1 2 3	
+zl	sh e o t a i	6	rows	1	0	0	1	f89v2.15.8	sheotain	1 2 4 5	
+zl	sh k a i n	5	rows	1	1	1	1	f116r.42.6	shkain	1 4	
+zl	sh k a k	4	rows	1	1	0	1	f41r.1.8	shkakeedy	1 2	
+zl	sh k a l	4	rows	1	1	1	1	f70r2.12.2	shkal	1 2	
+zl	sh k ch d y	5	rows	1	1	1	1	f81v.17.1	sshkchdy	1 2 3	
+zl	sh k sh	3	rows	1	1	1	1	f23v.6.3	shkshy	1 2	
+zl	sh o d a m	5	rows	1	1	1	1	f93r.9.1	shodam	1 3	
+zl	sh o d a n	5	rows	1	1	1	1	f1r.16.3	shodan	1 3	
+zl	sh o d p	4	rows	1	1	1	1	f44r.1.1	tshodpy	3	3
+zl	sh o d sh	4	rows	1	1	1	1	f56v.2.1	shodshey	3	3
+zl	sh o k a i n	6	rows	1	0	1	1	f75r.16.5	shokain	5	5
+zl	sh o k a l	5	rows	1	0	1	1	f70r2.10.1	shokal	1 3	
+zl	sh o k e e o l	7	rows	1	1	1	1	f5v.5.1	shokeeol	1 3 4 5	
+zl	sh o k e e s	6	rows	1	1	1	1	f100v.20.2	shokeesy	1 3 4 5	
+zl	sh o k e o d y	7	rows	1	1	1	1	f31r.6.1	tshokeody	1 3 4 5	
+zl	sh o k e sh	5	rows	1	1	1	1	f66v.4.1	shokeshy	1 3 4	
+zl	sh o k sh	4	rows	1	1	0	1	f14v.4.4	shokshor	3	3
+zl	sh o n	3	rows	1	0	1	1	f13v.7.7	shon	1	1
+zl	sh o q	3	rows	1	1	1	1	f49r.14.2	shoqoky	1 2	1 2
+zl	sh o t ch d y	6	rows	1	1	1	1	f50v.1.4	shotchdy	3 4	
+zl	sh o t ch o t	6	rows	1	1	1	1	f56v.9.1	shotchot	3 4 5	
+zl	sh o t e d y	6	rows	1	1	1	1	f113r.25.2	shotedy	3 4	
+zl	sh o t o k o d y	8	rows	1	0	1	1	f8r.12.3	shotokody	1 3 5 6	
+zl	sh y l	3	rows	1	0	1	1	f37v.12.2	shyly	1	1
+zl	sh y p	3	rows	1	1	0	1	f106v.5.4	shypchedy	1	1
+zl	t a ch s	4	rows	1	0	1	1	f100v.18.1	tachso	2 3	
+zl	t a i p	4	rows	1	0	1	1	f50r.8.8	taipar	2 3	
+zl	t a i r a	5	rows	1	1	1	1	f114r.8.5	otairar	2 3	
+zl	t a l d a m	6	rows	1	0	1	1	f3r.6.4	otaldam	2 3 4	
+zl	t a l k a i n	7	rows	1	1	1	1	f114r.32.5	otalkain	1 3 6	
+zl	t a l k sh	5	rows	1	0	0	1	f104r.18.6	otalkshedy	3 4	
+zl	t a l o l	5	rows	1	1	1	1	f111v.34.5	talol	3	3
+zl	t a o l	4	rows	1	0	1	1	f67v2.7.1	taol	2	2
+zl	t a o r	4	rows	1	1	1	1	f1v.10.1	taor	2	2
+zl	t a r a i r y	7	rows	1	1	1	1	f107v.15.9	tarairy	2 4 5	
+zl	t a r a s	5	rows	1	1	1	1	f106r.43.11	otaras	2 4	
+zl	t a y k	4	rows	1	0	0	1	f44r.3.6	ototaykal	2	2
+zl	t ch e o ch	5	rows	1	1	1	1	f104v.18.6	otcheochy	2 3	
+zl	t ch e o sh	5	rows	1	0	1	1	f26r.9.1	tcheoshy	2 3	
+zl	t ch o d l	5	rows	1	1	0	1	f104v.8.1	tchodls	2 4	
+zl	t ch o d o r	6	rows	1	0	1	1	f96r.10.4	otchodor	2 4	
+zl	t ch o k o r	6	rows	1	0	1	1	f76r.1.1	potchokor	2 4	
+zl	t ch y t	4	rows	1	1	0	1	f10v.4.1	qotchytor	2	2
+zl	t d d	3	rows	1	1	1	1	f76r.2.2	qotddyar	1	1
+zl	t e ch e e d y	7	rows	1	1	1	1	f113v.34.6	otecheedy	1 2 3 4 5	
+zl	t e ch o e	5	rows	1	1	1	1	f87v.7.1	qotechoep	1 2 3	
+zl	t e ch o l	5	rows	1	1	1	1	f87v.9.1	techol	1 2 3	
+zl	t e e d a r a m	8	rows	1	0	1	1	f104r.2.14	teedaram	1 2 3 6 7	
+zl	t e e o a	5	rows	1	1	1	1	f113v.31.3	teeoar	1 2 3	
+zl	t e e o ch	5	rows	1	0	1	1	f104r.1.8	oteeochey	1 2 3	
+zl	t e e o d a m	7	rows	1	0	1	1	f86v3.11.12	oteeodam	1 2 3 5 6	
+zl	t e e o e	5	rows	1	1	1	1	f67r1.1.5	yteeoey	1 2 3	
+zl	t e o d l	5	rows	1	1	1	1	f105r.22.5	oteodl	1 2 4	
+zl	t e y s	4	rows	1	0	1	1	f103r.18.9	oteys	1 2	
+zl	t i i	3	rows	1	1	1	1	f107r.27.4	otiir	2	2
+zl	t k ch e d y	6	rows	1	1	1	1	f104v.17.5	otkchedy	2 3 4	
+zl	t l a i	4	rows	1	1	1	1	f115r.24.12	otlaiin	2 3	
+zl	t o ch o l	5	rows	1	1	1	1	f24v.6.1	tochol	2 3	
+zl	t o ch o n	5	rows	1	1	1	1	f29v.5.1	tochon	2 3	
+zl	t o ch o r	5	rows	1	1	1	1	f2r.5.1	otochor	2 3	
+zl	t o e e e d ch	7	rows	1	1	1	1	f86v3.29.1	toeeedchy	2 3 4 5	
+zl	t o e e s	5	rows	1	0	1	1	f7r.6.3	qotoees	2 3 4	
+zl	t o e o p	5	rows	1	1	0	1	f67r2.41.1	ytoeopchey	2 3	
+zl	t y d a i	5	rows	1	1	1	1	f86v5.19.1	ycheeytydaiin	1 2 3 4	
+zl	t y m	3	rows	1	0	1	1	f23r.5.3	ytym	2	2
+zl	t y q	3	rows	1	1	0	1	f82v.12.9	qoteytyqoky	2	2
+zl	t y r y	4	rows	1	0	0	1	f81r.13.6	chetyry	2	2
+zl	y ch d a i	5	rows	1	0	0	1	f30r.12.8	ychdain	1 2 4	
+zl	y ch e a i	5	rows	1	1	0	1	f107r.25.1	ycheain	1 2 3	
+zl	y ch e e d a i	7	rows	1	1	1	1	f115v.30.1	ycheedaiin	1 2 3 4	
+zl	y ch e e o l	6	rows	1	0	1	1	f115v.40.1	ycheeol	1 2 3 4	
+zl	y ch e e o y	6	rows	1	1	1	1	f104r.9.1	ycheeoy	1 2 3 4	
+zl	y ch e e t	5	rows	1	1	1	1	f68v2.4.4	ycheety	1 2 3 4	
+zl	y ch e k e e o r	8	rows	1	0	1	1	f31v.8.4	ychekeeor	1 2 3 4 5 6	
+zl	y ch e o a	5	rows	1	1	1	1	f106r.47.1	ycheoar	2 3	
+zl	y ch e o ch	5	rows	1	1	1	1	f105r.32.1	ycheochy	2 3	
+zl	y ch e o o	5	rows	1	1	0	1	f106r.39.1	ycheool	2 3	
+zl	y ch k l	4	rows	1	0	1	1	f107r.37.1	ychklkaiin	1 2 3	
+zl	y ch o e	4	rows	1	0	0	1	f18v.5.1	ychoees	1 2	
+zl	y ch o o	4	rows	1	1	0	1	f66v.1.3	ychoopy	1 2	
+zl	y ch o p	4	rows	1	1	0	0	f5v.2.8	ychopordg	1 2	
+zl	y ch o y	4	rows	1	1	1	1	f19v.6.1	ychoy	1 2	
+zl	y ch y k	4	rows	1	1	1	1	f16r.2.1	ychykchy	2	2
+zl	y d a l s	5	rows	1	1	1	1	f24v.2.1	ydals	1 4	
+zl	y d o l	4	rows	1	1	1	1	f67r2.72.9	ydoly	2	2
+zl	y d o r	4	rows	1	1	1	1	f16r.3.1	ydor	2	2
+zl	y d s	3	rows	1	0	0	0	f1r.18.9	ckhyds	2	2
+zl	y e e e s	5	rows	1	1	1	1	f44r.2.2	dyeees	1 2 3 4	
+zl	y k a i r y	6	rows	1	0	0	1	f106v.22.9	shdykairylam	1 3 4	
+zl	y k ch e d o	6	rows	1	1	0	1	f104v.11.3	ykchedor	2 3 4	
+zl	y k ch e o d a i	8	rows	1	1	0	1	f115v.4.1	ykcheodain	2 3 4 6 7	
+zl	y k d a i	5	rows	1	1	1	1	f85r1.3.4	ykdair	1 2 4	
+zl	y k d y	4	rows	1	1	1	1	f39r.16.5	ykdy	1 2	
+zl	y k e e a l	6	rows	1	0	0	1	f86v6.12.1	ykeealor	1 2 3 4 5	
+zl	y k e e o ch	6	rows	1	1	1	1	f115v.2.1	ykeeochody	1 2 3 4	
+zl	y k e e o d a i	8	rows	1	1	0	1	f100r.13.5	ykeeodain	2 3 4 6 7	
+zl	y k e e o d a m	8	rows	1	1	1	1	f48r.7.8	ykeeodam	1 2 3 4 6 7	
+zl	y k e n	4	rows	1	0	1	1	f39r.11.5	yken	2 3	
+zl	y k e o d a l	7	rows	1	0	1	1	f102r1.9.5	lshodykeodal	1 2 3 4 5 6	
+zl	y k i	3	rows	1	0	0	1	f51r.13.3	ykieol	2	2
+zl	y k o d a i	6	rows	1	0	1	1	f89v2.8.2	ykodaiir	1 2 4 5	
+zl	y l d d	4	rows	1	1	0	1	f83r.26.6	qokylddy	1 2	
+zl	y l o r	4	rows	1	0	1	1	f79v.23.5	otylor	2	2
+zl	y o a l	4	rows	1	1	0	1	f106v.37.1	pyoaly	2 3	
+zl	y o ch o r	5	rows	1	1	1	1	f106r.17.1	yochor	2 3	
+zl	y o e e s	5	rows	1	1	1	1	f51r.12.1	yoees	2 3 4	
+zl	y o k o r	5	rows	1	1	1	1	f37v.6.1	yokor	1 3	
+zl	y o t e d y	6	rows	1	0	1	1	f48v.2.6	yotedy	2 3 4	
+zl	y p ch a m	5	rows	1	1	1	1	f17r.9.5	chypcham	3	3
+zl	y p ch e d d	6	rows	1	1	0	1	f105v.1.8	ypcheddy	3 4	
+zl	y p d	3	rows	1	0	1	1	f46v.1.3	ypdy	1	1
+zl	y q o k a m	6	rows	1	0	0	1	f75r.23.7	chedyqokam	1 3 4 5	
+zl	y q o k e d y	7	rows	1	0	0	1	f84r.17.11	teyqokedy	1 2 3 4 5	
+zl	y r a i n	5	rows	1	0	0	1	f106v.44.5	keeyrain	1 4	
+zl	y r a m	4	rows	1	0	0	1	f112r.7.8	oteedyram	2	2
+zl	y t a p y	5	rows	1	1	1	1	f86v3.7.3	ytapy	2 3	
+zl	y t ch ch	4	rows	1	1	1	1	f93r.3.4	ytchchy	2 3	
+zl	y t ch d a m	6	rows	1	0	1	1	f52r.5.8	ytchdam	2 3 4	
+zl	y t e e d a i	7	rows	1	0	0	1	f111r.27.11	chedyteedain	2 3 4	
+zl	y t e e e d y	7	rows	1	1	1	1	f86v3.32.3	yteeedy	2 3 4 5	
+zl	y t e e e o d y	8	rows	1	1	1	1	f105r.5.3	yteeeody	2 3 4 5 6	
+zl	y t e e o d a i	8	rows	1	0	1	1	f86v6.21.6	otyteeodaiin	2 3 4 6 7	
+zl	y t e o d a m	7	rows	1	1	1	1	f87r.2.4	yteodam	2 3 5	
+zl	y t e o o	5	rows	1	1	0	1	f67r2.26.1	yteoor	2 3	
+zl	y t e o p	5	rows	1	0	1	1	f112r.42.10	araryteop	2 3	
+zl	y t o e	4	rows	1	1	0	1	f67r2.41.1	ytoeopchey	2	2
+zl	y t o y	4	rows	1	1	1	1	f4r.1.9	ytoy	2	2
+zl	y t y ch	4	rows	1	1	1	1	f14v.4.1	ytychy	2	2
+it	c	1	missing_sign	1963	1277	83	0	f1r.1.7	cthres		
+it	h	1	missing_sign	1937	1287	51	0	f1r.1.7	cthres		
+it	sh e d y	4	rows	569	425	531	567	f26r.5.2	shedy	1 2	
+it	f	1	missing_sign	378	213	255	0	f1r.1.1	fachys		
+it	d a i n	4	rows	367	238	316	365	f1r.8.7	dain	2 3	
+it	s a i	3	rows	292	166	247	290	f1r.18.6	dasain	1 2	
+it	o i i	3	rows	235	142	37	228	f1r.14.2	oiin	2	2
+it	sh o l	3	rows	234	163	208	230	f1r.1.5	shol	1	1
+it	t a i n	4	rows	188	137	105	188	f5r.4.1	otain	2 3	
+it	i i i	3	rows	157	95	93	155	f1r.21.2	daiiin	2	2
+it	q o p	3	rows	151	111	108	150	f3r.1.2	qopal	1 2	
+it	e o s	3	rows	150	99	128	140	f2v.7.4	chokeos	2	2
+it	sh o r	3	rows	144	108	132	142	f1r.1.6	shory	1	1
+it	q o t a i	5	rows	135	100	78	135	f2r.3.1	qotaiin	1 3 4	
+it	sh e o l	4	rows	131	99	117	131	f3r.11.4	sheol	1 2	
+it	s o l	3	rows	123	69	87	120	f3r.11.3	sols	1	1
+it	sh e e d y	5	rows	106	80	97	106	f31v.1.2	sheedy	1 2 3	
+it	l k e e d y	6	rows	98	76	88	98	f48r.6.2	lkeedy	2 3 4	
+it	o l a i	4	rows	88	65	59	87	f2r.10.2	cholaiin	2 3	
+it	y sh	2	rows	88	62	44	87	f1r.8.1	yshey	1	1
+it	s o r	3	rows	79	47	71	79	f1r.2.1	sory	1	1
+it	s a l	3	rows	78	43	65	76	f2r.12.11	sal	1 2	
+it	g	1	missing_sign	69	23	59	0	f3r.16.9	soleeg		
+it	ch o s	3	rows	64	39	54	63	f6v.3.8	rychos	2	2
+it	y t a i	4	rows	64	47	48	64	f6r.3.7	ytaiin	2 3	
+it	p a i	3	rows	63	40	48	60	f10v.1.1	paiin	1 2	
+it	o l ch e d y	6	rows	62	46	43	62	f26r.3.6	olchedy	2 3 4	
+it	o l s	3	rows	61	35	33	58	f1r.19.7	cthols	2	2
+it	p sh	2	rows	59	43	26	59	f1r.17.5	pshol	1	1
+it	q o d a i	5	rows	59	48	44	58	f3r.7.2	qodaiin	1 2 3 4	
+it	i m	2	rows	58	28	43	57	f3r.1.5	daimm	1	1
+it	o l o r	4	rows	54	35	43	52	f3r.20.7	okolor	2	2
+it	sh e o r	4	rows	54	39	48	54	f3r.8.1	ysheor	1 2	
+it	o l t	3	rows	48	31	28	48	f1v.1.4	oltchey	2	2
+it	o l o l	4	rows	39	26	31	39	f3r.5.2	chololy	2	2
+it	d o i	3	rows	38	18	3	37	f4r.1.7	doiin	2	2
+it	sh a i	3	rows	38	33	33	35	f2r.8.2	shaiin	1	1
+it	p ch o l	4	rows	36	25	21	36	f2r.1.2	ypchol	1 2	
+it	l a i n	4	rows	35	20	10	35	f39r.2.5	qolain	2 3	
+it	o l k a i n	6	rows	34	29	26	34	f39r.15.1	qolkain	2 5	
+it	s o i	3	rows	33	19	4	33	f4r.12.1	soiin	1 2	1 2
+it	ch a i n	4	rows	32	25	18	31	f2r.4.1	chaindy	2 3	
+it	o l k e d y	6	rows	31	18	28	31	f39r.13.7	sheolkedy	2 3 4	
+it	o p ch d y	5	rows	31	22	16	31	f34v.1.5	qopchdy	2 3	
+it	y k e e d y	6	rows	31	22	31	31	f26r.3.5	ykeedy	2 3 4	
+it	ch o m	3	rows	29	13	28	28	f1r.16.9	kchom	2	2
+it	o r o l	4	rows	29	16	22	28	f30r.6.1	dchorol	2	2
+it	sh e k y	4	rows	29	22	29	29	f1r.3.2	sheky	1 2	
+it	e o m	3	rows	28	15	24	27	f3r.16.6	qokeom	2	2
+it	k o i	3	rows	28	21	2	28	f2v.8.1	chokoishe	2	2
+it	o a i n	4	rows	27	15	18	26	f9r.6.1	pshoain	2 3	
+it	p ch o r	4	rows	26	19	20	26	f2v.1.3	pchor	1 2	
+it	sh e d a i	5	rows	26	21	11	26	f31r.15.1	yshedair	1 2	
+it	y t e e d y	6	rows	26	20	26	26	f41r.5.3	yteedy	2 3 4	
+it	l k ch e d y	6	rows	24	18	23	24	f50r.6.3	olkchedy	2 3 4	
+it	ch o i	3	rows	22	14	1	20	f4r.11.1	qotchoiin	2	2
+it	t e e o l	5	rows	22	15	19	22	f3v.2.2	qoteeol	1 2 3	
+it	l ch e o l	5	rows	21	12	16	21	f17v.4.4	olcheol	2 3	
+it	t o d a i	5	rows	21	14	12	20	f8r.15.7	etodaiin	1 2 3 4	
+it	x	1	missing_sign	21	8	17	0	f46r.1.5	chepchx		
+it	y k o l	4	rows	21	11	17	21	f1v.7.7	ykol	2	2
+it	i i s	3	rows	20	3	8	15	f17v.7.3	poiis	2	2
+it	l o i	3	rows	20	9	1	20	f15v.11.1	soloiin	2	2
+it	sh e s	3	rows	20	14	15	20	f8r.4.6	shesed	1 2	
+it	sh e t	3	rows	19	15	17	19	f16v.3.7	koshet	1 2	
+it	sh t	2	rows	19	8	19	19	f2v.1.9	shty	1	1
+it	t o i	3	rows	19	11	0	17	f4v.5.4	otoiin	2	2
+it	y k a l	4	rows	19	11	18	19	f1r.1.2	ykal	1 2 3	
+it	sh o s	3	rows	18	11	10	18	f1r.9.2	shos	1 2	1 2
+it	y t a l	4	rows	18	12	17	18	f6r.5.4	ytaly	2 3	
+it	y t o l	4	rows	18	11	17	18	f2r.6.5	ytoldy	2	2
+it	y t o r	4	rows	18	13	16	18	f5v.3.2	ytor	2	2
+it	e d o l	4	rows	17	8	12	14	f43v.5.4	otedol	2	2
+it	e d o r	4	rows	17	14	12	17	f26v.4.5	okedor	2	2
+it	l o s	3	rows	17	12	12	17	f24v.4.6	dlos	2	2
+it	o r o r	4	rows	17	10	15	17	f13r.10.3	okorory	2	2
+it	sh e a l	4	rows	17	13	15	17	f8v.4.6	shealy	1 2	
+it	l o m	3	rows	16	7	14	15	f3r.18.7	otolom	2	2
+it	o r sh	3	rows	16	10	5	14	f13r.1.1	torshor	2	2
+it	r o i	3	rows	16	5	3	16	f22r.4.5	doroiin	2	2
+it	y ch o r	4	rows	16	15	16	16	f6v.8.1	ychor	1 2	
+it	d o m	3	rows	15	7	12	13	f3r.18.1	pcheoldom	2	2
+it	p o l ch	4	rows	15	12	7	15	f41r.6.2	polchedy	2 3	
+it	q o t ch o r	6	rows	15	11	14	15	f10r.8.1	qotchor	1 3 4	
+it	s o d a	4	rows	15	9	12	15	f14r.13.1	sodaiin	1	1
+it	sh s	2	rows	15	6	7	15	f31r.10.2	shso	1	1
+it	d a s	3	rows	14	3	12	14	f1r.18.6	dasain	2	2
+it	e a i n	4	rows	14	8	9	14	f8r.19.2	cheain	2 3	
+it	q o t ch o l	6	rows	14	8	14	14	f4r.4.1	qotchol	1 3 4	
+it	sh o i	3	rows	14	12	1	9	f10v.4.2	shoiin	1 2	1 2
+it	y ch e o l	5	rows	14	6	13	13	f17v.9.1	ycheol	2 3	
+it	y t ch o r	5	rows	14	7	14	14	f15v.5.4	ytchor	2 3	
+it	i d y	3	rows	13	9	11	13	f3v.2.1	daiidy	1	1
+it	i r o l	4	rows	13	7	7	12	f2r.9.10	daiirol	2	2
+it	k o m	3	rows	13	4	12	13	f3v.3.1	okom	2	2
+it	s o s	3	rows	13	5	9	13	f6v.4.4	sos	1 2	1 2
+it	t ch e o l	5	rows	13	10	11	13	f17v.16.5	otcheolom	2 3	
+it	t o s	3	rows	13	7	11	11	f25r.7.3	otosy	2	2
+it	y a i	3	rows	13	8	11	12	f1r.3.1	syaiir	1 2	
+it	y ch o l	4	rows	13	10	12	13	f6r.8.1	ychol	1 2	
+it	y k a i n	5	rows	13	11	11	12	f23r.10.10	ykain	1 3 4	
+it	y p ch e d y	6	rows	13	9	12	13	f26r.1.6	ypchedy	3 4	
+it	k ch a i	4	rows	12	9	9	12	f10r.7.3	ykchaiin	2 3	
+it	sh e k e	4	rows	12	11	12	12	f41v.3.5	shekey	1 2	
+it	ch o p ch	4	rows	11	9	8	11	f4v.1.4	chopchy	2 3	
+it	ch t a i	4	rows	11	8	5	11	f1r.2.6	chtaiin	2 3	
+it	l t e e d y	6	rows	11	7	5	11	f76v.12.4	lteedy	2 3 4	
+it	q o t e o l	6	rows	11	8	11	11	f3r.19.6	qoteol	1 3 4	
+it	sh d a l	4	rows	11	9	8	11	f39r.6.10	shdalo	1 2	
+it	t e e s	4	rows	11	8	10	11	f48v.6.6	otees	1 2 3	
+it	y k e e o l	6	rows	11	8	10	11	f37v.17.3	ykeeols	1 2 3 4	
+it	ch d o r	4	rows	10	8	10	10	f48v.10.6	chdor	2	2
+it	ch o k a i n	6	rows	10	7	10	10	f1r.17.3	chokain	2 4 5	
+it	d o l ch	4	rows	10	6	3	9	f1v.6.6	dolchey	2 3	
+it	e t a i	4	rows	10	7	5	10	f8v.5.5	etaiin	2 3	
+it	k ch e o l	5	rows	10	7	9	9	f3v.4.4	kcheol	2 3	
+it	k o a i	4	rows	10	7	7	9	f3v.1.1	koaiin	2 3	
+it	o r a m	4	rows	10	6	9	9	f33v.11.4	oram	2 3	
+it	p o r a i	5	rows	10	5	8	10	f29r.1.1	poraiin	2 3	
+it	s o t	3	rows	10	8	8	10	f13r.10.1	sotchy	1	1
+it	sh ch	2	rows	10	4	8	10	f22r.6.2	chokshchy	1	1
+it	sh o a	3	rows	10	5	7	10	f9r.6.1	pshoain	1	1
+it	t ch a i	4	rows	10	6	7	10	f2r.5.6	ytchaiin	2 3	
+it	y k o r	4	rows	10	8	10	10	f13r.3.6	ykor	2	2
+it	y t ch e d y	6	rows	10	9	10	10	f33r.2.1	ytchedy	2 3 4	
+it	ch d o l	4	rows	9	6	7	9	f22r.7.5	chdoly	2	2
+it	ch o l ch	4	rows	9	5	5	9	f19v.14.1	otcholcheaiin	2 3	
+it	e a s	3	rows	9	1	8	9	f6v.2.5	cheas	2	2
+it	e o k a i n	6	rows	9	5	8	9	f79v.15.5	cheokain	2 4 5	
+it	e o l ch	4	rows	9	5	6	8	f34r.15.8	cheolchcthy	2 3	
+it	i r a m	4	rows	9	4	3	9	f17v.10.5	doiiram	2	2
+it	k ch e o r	5	rows	9	4	8	9	f4v.11.2	kcheor	2 3	
+it	l p ch e d y	6	rows	9	7	9	9	f81r.1.5	olpchedy	2 3 4	
+it	o l k sh	4	rows	9	8	6	9	f46r.14.2	sholkshy	2 3	
+it	r i i	3	rows	9	4	6	9	f8r.11.8	otariin	2	2
+it	s d y	3	rows	9	6	5	8	f66v.8.1	dchekcsdy	1	1
+it	t a s	3	rows	9	4	8	9	f31v.4.10	otas	2	2
+it	t o l ch	4	rows	9	7	7	9	f20r.4.4	otolchey	2 3	
+it	ch o a i	4	rows	8	6	8	8	f4v.4.6	choaiin	2 3	
+it	l k o r	4	rows	8	3	8	8	f79v.1.2	olkory	2	2
+it	o l d a l	5	rows	8	6	7	8	f23v.4.4	oldal	2 3 4	
+it	o l k a m	5	rows	8	4	8	8	f55r.5.10	olkam	2 3	
+it	q o k e e o r	7	rows	8	7	8	8	f30v.6.1	qokeeor	1 2 3 4 5	
+it	sh l	2	rows	8	7	6	8	f22v.14.2	olshly	1	1
+it	y ch e o r	5	rows	8	6	7	8	f3r.2.1	ycheor	2 3	
+it	ch o r a i	5	rows	7	3	5	7	f4r.2.8	choraiin	2 3	
+it	d a i r a	5	rows	7	3	4	7	f81v.10.8	dairam	2 3	
+it	d ch a i	4	rows	7	6	6	7	f1r.28.1	dchaiin	2 3	
+it	e o a i	4	rows	7	2	3	7	f21r.5.8	okeoaiin	2 3	
+it	e t a l	4	rows	7	5	4	7	f70r2.2.7	chchetal	2 3	
+it	k o l ch	4	rows	7	4	4	7	f82r.11.1	kolchdy	2 3	
+it	l k o l	4	rows	7	4	7	7	f41v.8.3	lkol	2	2
+it	o l k ch d y	6	rows	7	5	6	7	f43v.6.1	tolkchdy	2 3 4	
+it	p ch e e d y	6	rows	7	5	5	7	f85r1.11.4	qopcheedy	1 2 3 4	
+it	q o k e e o l	7	rows	7	6	7	7	f89r1.17.5	qokeeol	1 2 3 4 5	
+it	s o a	3	rows	7	4	6	7	f20v.7.8	soaiin	1	1
+it	s o e	3	rows	7	4	5	6	f3r.17.1	soeom	1	1
+it	sh a m	3	rows	7	3	7	7	f24r.16.1	sham	1	1
+it	sh e o y	4	rows	7	6	6	7	f20v.7.5	sheoy	1 2	
+it	sh e p	3	rows	7	6	5	7	f28v.1.5	shepchy	1 2	
+it	t o m	3	rows	7	2	7	7	f17r.12.2	chotom	2	2
+it	y ch e e d y	6	rows	7	6	7	7	f75v.48.5	ycheedy	1 2 3 4	
+it	y k ch e d y	6	rows	7	7	7	7	f79r.8.5	ykchedy	2 3 4	
+it	y t ch o l	5	rows	7	3	6	7	f10r.2.7	otytchol	2 3	
+it	a r o m	4	rows	6	4	3	4	f3r.15.1	tsheoarom	3	3
+it	ch o t sh	4	rows	6	5	3	6	f21v.6.3	chotshol	2 3	
+it	ch t o l	4	rows	6	5	5	6	f15r.1.5	chtols	2	2
+it	e d l	3	rows	6	2	4	5	f34r.5.7	ykeedl	2	2
+it	e k e e d y	6	rows	6	6	6	6	f33r.3.10	chekeedy	2 3 4	
+it	e k o l	4	rows	6	3	6	6	f53v.2.3	sheekol	2	2
+it	e o l sh	4	rows	6	4	4	6	f103r.10.11	teolshy	2 3	
+it	i r o r	4	rows	6	2	4	6	f85r1.26.1	pchdairor	2	2
+it	l ch e o r	5	rows	6	4	6	6	f102r1.13.3	olcheor	2 3	
+it	l ch e s	4	rows	6	4	3	6	f48r.7.5	otolches	2 3	
+it	o r l	3	rows	6	4	5	6	f19r.8.6	dorl	2	2
+it	o r o m	4	rows	6	2	5	5	f16r.1.10	orom	2 3	2 3
+it	p ch s	3	rows	6	5	3	6	f26r.7.5	ypchseds	1 2	
+it	p o i	3	rows	6	4	1	6	f17v.7.3	poiis	2	2
+it	q k e	3	rows	6	4	6	6	f90v2.8.2	qkeody	1	1
+it	q k o	3	rows	6	5	6	6	f7r.1.3	qko	1	1
+it	q o k e e s	6	rows	6	6	6	6	f31r.2.4	qokees	1 2 3 4 5	
+it	q o l k a i	6	rows	6	4	2	6	f39r.15.1	qolkain	1 2 3 4	
+it	r o l ch	4	rows	6	1	3	6	f77v.38.6	rolchedy	2 3	
+it	s ch o l	4	rows	6	3	6	6	f8r.21.1	schol	1 2	
+it	sh o e	3	rows	6	4	4	4	f21r.7.1	shoeor	1	1
+it	sh o y	3	rows	6	5	5	5	f1r.12.2	kshoy	1	1
+it	t ch e o r	5	rows	6	5	5	6	f15r.12.3	tcheor	2 3	
+it	ch k o l	4	rows	5	3	5	5	f7r.6.3	chkoldy	2	2
+it	ch o k sh	4	rows	5	4	2	4	f14v.8.1	chokshor	2 3	
+it	d a i r y	5	rows	5	3	5	5	f30v.6.4	dairy	2 3	
+it	d ch e o l	5	rows	5	4	5	5	f49v.36.7	dcheol	2 3	
+it	e k o r	4	rows	5	3	4	5	f17v.6.1	oekor	2	2
+it	e o i	3	rows	5	2	1	3	f24r.11.2	cheoiees	2	2
+it	i r i	3	rows	5	3	5	5	f1r.12.3	otairin	2	2
+it	k i i	3	rows	5	5	3	5	f107r.27.3	qokiir	2	2
+it	k o s	3	rows	5	2	5	5	f1r.8.9	kos	2	2
+it	l t a i	4	rows	5	4	1	5	f17v.9.4	choltaiin	2 3	
+it	l t a l	4	rows	5	4	2	5	f78v.30.8	oltal	2 3	
+it	o l ch o r	5	rows	5	1	1	4	f21r.4.6	tolchory	2 3	
+it	o o i	3	rows	5	5	0	5	f2v.1.1	kooiin	2	2
+it	o p ch a l	5	rows	5	4	3	5	f10r.1.6	chopchal	2 3 4	
+it	p o l sh	4	rows	5	4	3	5	f75r.32.1	polshy	2 3	
+it	q o sh	3	rows	5	3	2	3	f37r.3.1	qoshy	1 2	
+it	s a n	3	rows	5	4	3	5	f55v.2.6	ykeesan	1 2	
+it	s ch e d y	5	rows	5	5	5	5	f77v.37.1	schedy	1 2 3	
+it	s e e s	4	rows	5	2	2	5	f25r.3.3	cheesees	1 2 3	
+it	s o y	3	rows	5	3	5	5	f11v.6.1	soydy	1	1
+it	sh a n	3	rows	5	3	5	5	f2r.11.5	shan	1	1
+it	sh e o a	4	rows	5	4	1	5	f3r.15.1	tsheoarom	1 2	
+it	sh e o e	4	rows	5	4	3	5	f31v.9.2	sheoeky	1 2	
+it	sh o t o l	5	rows	5	4	5	5	f22v.13.3	shotoly	1 3	
+it	t a l sh	4	rows	5	4	3	5	f79v.28.5	otalshdy	2 3	
+it	t d a i	4	rows	5	3	2	5	f19r.3.3	tdaiin	1 3	
+it	t e a i	4	rows	5	3	4	5	f23r.10.5	yteair	1 2 3	
+it	t e e o r	5	rows	5	3	5	5	f52v.3.5	chteeor	1 2 3	
+it	t o a i	4	rows	5	3	3	5	f1v.5.8	otoaiin	2 3	
+it	t o l sh	4	rows	5	4	2	5	f46v.11.1	tolshey	2 3	
+it	y t o d a	5	rows	5	2	2	5	f36r.9.1	ytodaly	2	2
+it	ch l s	3	rows	4	0	3	4	f39r.12.5	chls	2	2
+it	ch o ch o r	5	rows	4	3	3	3	f37r.10.2	okchochor	2 3	
+it	ch o r ch	4	rows	4	2	3	4	f10r.1.4	chorchy	2 3	
+it	ch t a l	4	rows	4	2	4	4	f95v1.8.5	chtal	2 3	
+it	d ch e o r	5	rows	4	2	4	4	f96r.12.1	dcheor	2 3	
+it	d d l	3	rows	4	2	3	3	f70r2.5.6	ddl	2	2
+it	d i i	3	rows	4	1	1	4	f18r.2.8	diiin	2	2
+it	d l s	3	rows	4	3	2	4	f2r.9.1	dlssho	2	2
+it	e d s	3	rows	4	2	2	3	f26r.7.5	ypchseds	2	2
+it	e o a l	4	rows	4	3	3	4	f68r2.4.7	cheoal	2 3	
+it	e o o r	4	rows	4	3	2	4	f67r2.26.1	yteoor	2	2
+it	i r a i	4	rows	4	2	1	4	f89v2.22.8	dairair	1 2	
+it	i r ch	3	rows	4	2	3	4	f8r.15.9	daiiirchy	1 2	
+it	k a l o l	5	rows	4	2	4	4	f75r.30.9	okalol	3	3
+it	k o r a i	5	rows	4	2	4	4	f4r.9.4	koraiin	2 3	
+it	l ch a i	4	rows	4	2	1	4	f21v.7.3	cholchaiin	2 3	
+it	l k e sh	4	rows	4	3	4	4	f78v.14.1	qolkeshdy	2 3	
+it	l o a i	4	rows	4	3	1	4	f43v.16.4	oloaiin	2 3	
+it	l p ch d y	5	rows	4	3	4	4	f75v.60.4	lpchdy	2 3	
+it	o ch a i	4	rows	4	4	4	4	f19v.1.1	pochaiin	2 3	
+it	o i t	3	rows	4	3	0	0	f30v.3.8	chtoithy	2	2
+it	o l ch e e d y	7	rows	4	4	3	4	f77r.16.6	qolcheedy	2 3 4 5	
+it	p y k	3	rows	4	3	4	4	f45r.1.1	pykydal	1	1
+it	q o e d y	5	rows	4	4	4	4	f86v6.38.8	qoedy	1 2 3	
+it	q o k d y	5	rows	4	3	4	4	f46r.10.5	qokdy	1 2 3	
+it	q o k e a i	6	rows	4	2	1	4	f49v.42.1	qokeaiin	1 2 3 4 5	
+it	q o t ch e e d y	8	rows	4	3	4	4	f41r.1.7	qotcheedy	1 3 4 5 6	
+it	q o t e o r	6	rows	4	2	4	4	f82r.8.9	qoteor	1 3 4	
+it	r o s	3	rows	4	3	2	4	f15r.11.6	choross	2	2
+it	s a r a l	5	rows	4	2	4	4	f67r2.20.2	saral	1 2 3	
+it	s k a i	4	rows	4	4	3	4	f6r.9.3	skaiiodar	1 2	
+it	s o k ch	4	rows	4	3	4	4	f16r.11.1	sokchy	1	1
+it	s o sh	3	rows	4	1	3	3	f14r.8.1	soshy	1	1
+it	s s	2	rows	4	1	2	4	f15r.11.6	choross	1	1
+it	s y k	3	rows	4	2	4	4	f16r.1.3	sykaiin	1	1
+it	sh e d o	4	rows	4	3	1	4	f46r.3.7	dalshedo	1 2	
+it	sh e e o d y	6	rows	4	3	2	4	f93r.8.2	sheeody	1 2 3 4	
+it	sh e k ch	4	rows	4	2	3	4	f41r.1.4	shekchey	1 2	
+it	sh e k sh	4	rows	4	3	3	4	f39r.2.4	shekshey	1 2	
+it	sh e o k a i	6	rows	4	4	3	4	f86v5.3.5	sheokaiin	1 2 4 5	
+it	sh o d a l	5	rows	4	4	3	4	f54r.1.2	shodal	1 3	
+it	t a r a m	5	rows	4	2	4	4	f79v.3.8	otaram	3 4	
+it	t ch e s	4	rows	4	2	4	4	f86v5.30.2	otches	2 3	
+it	t e o d a l	6	rows	4	3	4	4	f66v.2.1	teodal	1 2 3 4 5	
+it	y ch a i	4	rows	4	4	1	4	f2r.11.1	ychain	2 3	
+it	y ch t	3	rows	4	2	1	4	f3r.6.1	ychtaiin	1 2	
+it	y k e e d a i	7	rows	4	2	1	4	f43v.14.1	dykeedain	2 3 4 6	
+it	y k e e o r	6	rows	4	3	4	4	f87v.4.3	ykeeor	1 2 3 4	
+it	y t e o l	5	rows	4	4	4	4	f21r.11.8	yteol	2 3	
+it	ch d a l d y	6	rows	3	2	3	3	f41r.10.5	dchdaldy	2 3 4	
+it	ch o a l	4	rows	3	2	2	3	f11r.1.2	schoal	2 3	
+it	ch o e t	4	rows	3	1	2	3	f29r.7.5	choety	2 3	
+it	ch o k a m	5	rows	3	2	3	3	f49v.24.5	chokam	2 3 4	
+it	ch o l k a l	6	rows	3	2	2	3	f39r.16.2	cholkal	2 3 4	
+it	ch o o l	4	rows	3	1	3	3	f48v.2.10	choolkeey	2	2
+it	ch o t a m	5	rows	3	2	3	3	f88v.18.8	chotam	2 3 4	
+it	d o l sh	4	rows	3	3	2	3	f82v.9.3	dolshedy	2 3	
+it	d o s	3	rows	3	1	3	3	f67r2.38.1	otoldos	2	2
+it	e d d y	4	rows	3	3	1	3	f105v.1.8	ypcheddy	2	2
+it	e d sh	3	rows	3	3	1	3	f31r.10.8	shedshey	2	2
+it	e d y d y	5	rows	3	1	3	3	f33r.6.3	tchedydy	2 3	
+it	e o p ch	4	rows	3	2	1	3	f67r2.41.1	ytoeopchey	2 3	
+it	e p ch e d y	6	rows	3	3	2	3	f77r.44.2	qepchedy	2 3 4	
+it	i i d a l	5	rows	3	0	2	3	f23r.6.8	daiidal	2 4	
+it	i i o l	4	rows	3	1	2	3	f25v.7.3	daiiol	2	2
+it	k a l o r	5	rows	3	1	3	3	f76r.17.12	qokaloro	3	3
+it	k ch e s	4	rows	3	1	3	3	f30r.1.1	okchesy	2 3	
+it	l d sh	3	rows	3	3	2	3	f17r.7.3	choldshy	2	2
+it	l o r a i	5	rows	3	2	2	3	f43v.6.9	dalorain	2 3	
+it	l r o r	4	rows	3	3	2	2	f83r.16.8	chealror	2	2
+it	m d y	3	rows	3	1	1	3	f33v.3.9	komdy	1	1
+it	m o m	3	rows	3	0	1	2	f86v6.22.10	damom	2	2
+it	n o l	3	rows	3	2	1	3	f19r.12.4	daiinol	1	1
+it	o ch e o r	5	rows	3	2	3	3	f3r.3.2	qocheor	2 3	
+it	o d e e s	5	rows	3	3	1	2	f20r.9.1	fchodees	2 3 4	
+it	o l a n	4	rows	3	2	3	3	f103v.24.6	olan	2 3	
+it	o l ch l	4	rows	3	1	0	3	f77r.36.5	dolchl	2 3	
+it	o l ch s	4	rows	3	3	1	2	f3r.15.5	olchsy	2 3	
+it	o l e e d y	6	rows	3	2	3	3	f105r.18.2	oleedy	2 3 4	
+it	o l k e d a i	7	rows	3	3	2	3	f39v.2.11	olkedaiin	2 3 4	
+it	o l o e	4	rows	3	0	1	3	f50v.10.4	oloeedy	2	2
+it	o o s	3	rows	3	2	3	3	f7r.1.5	qoos	2	2
+it	o r i	3	rows	3	1	0	3	f49r.20.6	oriin	2	2
+it	p o m	3	rows	3	0	2	3	f24v.1.3	opom	2	2
+it	p o s	3	rows	3	3	1	3	f82r.20.1	posalshy	2	2
+it	p y ch	3	rows	3	2	1	3	f90r1.5.3	lpychol	1	1
+it	q e k a i	5	rows	3	2	3	3	f50v.5.5	qekaiin	1 2 3 4	
+it	q e p	3	rows	3	2	1	3	f77r.44.2	qepchedy	1 2	
+it	q o e d a i	6	rows	3	3	3	3	f105v.3.2	qoedaiin	1 2 3 5	
+it	q o e e e s	6	rows	3	2	3	3	f18v.2.1	qoeees	1 2 3 4 5	
+it	q o e e o l	6	rows	3	3	3	3	f99v.35.3	oqoeeol	2 3 4	
+it	q o e e o r	6	rows	3	3	3	3	f90r2.5.3	qoeeor	2 3 4	
+it	q o t e e e d y	8	rows	3	3	3	3	f77r.33.5	qoteeedy	1 3 4 5 6	
+it	r a r a m	5	rows	3	1	3	3	f86v6.25.9	araram	3 4	
+it	r ch e o l	5	rows	3	1	3	3	f82v.36.8	rcheold	2 3	
+it	s a r a i n	6	rows	3	1	3	3	f103r.10.13	sarain	2 5	
+it	s a r o l	5	rows	3	2	3	3	f39v.11.1	sarol	1 3	
+it	s ch e s	4	rows	3	1	3	3	f26v.6.6	sches	2 3	
+it	s ch o r	4	rows	3	2	3	3	f22r.4.8	schor	1 2	
+it	s e ch	3	rows	3	2	3	3	f52v.2.6	esechor	1 2	
+it	s e e d y	5	rows	3	0	1	1	f79v.3.5	cseedy	1 2 3	
+it	s m	2	rows	3	0	1	2	f27v.4.9	doeeeesm	1	1
+it	s o k a	4	rows	3	3	3	3	f16v.13.1	sokar	1	1
+it	s o k e e d y	7	rows	3	2	3	3	f75r.41.1	sokeedy	1 4 5	
+it	sh d o l	4	rows	3	1	3	3	f85r1.1.2	shdol	2	2
+it	sh e d e	4	rows	3	3	2	2	f41r.6.1	shedey	1 2	
+it	sh e e d o	5	rows	3	1	2	3	f46r.6.7	sheedo	1 2 3	
+it	sh e o d a i	6	rows	3	2	3	3	f7v.6.3	sheodaiin	1 2 4 5	
+it	sh o ch	3	rows	3	3	3	3	f13r.8.1	shochy	1	1
+it	sh o d o l	5	rows	3	2	3	3	f51v.5.4	shodol	1 3	
+it	sh o k o l	5	rows	3	0	3	3	f90r2.1.2	shokol	1 3	
+it	sh o m	3	rows	3	3	3	3	f3r.7.4	shom	1 2	1 2
+it	sh o p	3	rows	3	1	3	3	f7r.1.2	shopchey	1	1
+it	sh sh	2	rows	3	1	2	3	f49r.6.2	shshes	1	1
+it	sh y t	3	rows	3	1	3	3	f4r.6.2	shytchy	1	1
+it	t a l a i	5	rows	3	0	2	3	f94r.1.8	otalaiin	1 3	
+it	t a l s	4	rows	3	3	3	3	f70r2.11.5	chotals	3	3
+it	t d y	3	rows	3	2	2	3	f22v.1.5	otdy	1	1
+it	t e y t	4	rows	3	1	1	2	f76v.5.10	teyteg	1 2	
+it	t o r ch	4	rows	3	3	3	3	f4v.7.1	torchy	2 3	
+it	y k e e s	5	rows	3	2	2	3	f55v.2.6	ykeesan	1 2 3 4	
+it	y t e ch	4	rows	3	2	2	3	f31v.9.1	ytecheol	2 3	
+it	a t a i	4	rows	2	1	1	2	f1r.1.4	ataiin	2 3	
+it	ch a l s	4	rows	2	0	2	2	f27r.7.7	chals	3	3
+it	ch a r a m	5	rows	2	1	2	2	f106v.4.8	charam	3 4	
+it	ch a s	3	rows	2	1	2	2	f9r.10.1	ytchas	2	2
+it	ch d d y	4	rows	2	1	2	2	f48v.4.2	tchddy	2	2
+it	ch d e d y	5	rows	2	1	2	2	f105r.26.10	chdedy	2 3	
+it	ch d l	3	rows	2	1	1	1	f47v.13.3	chdlcty	2	2
+it	ch k e e d y	6	rows	2	2	2	2	f83r.3.3	chkeedy	2 3 4	
+it	ch o d sh	4	rows	2	2	2	2	f19v.12.2	okchodshy	3	3
+it	ch o e e s	5	rows	2	1	1	2	f18v.5.2	ychoees	2 3 4	
+it	ch o l sh	4	rows	2	1	2	2	f20r.7.1	ocholshod	2 3	
+it	ch o o r	4	rows	2	2	2	2	f8r.7.3	choor	2	2
+it	ch o t ch d y	6	rows	2	1	2	2	f115r.26.6	chotchdy	2 3 4	
+it	ch p o r	4	rows	2	1	2	2	f68r1.2.7	chpor	2	2
+it	d ch y k	4	rows	2	2	2	2	f55r.8.1	dchykey	2	2
+it	d d o r	4	rows	2	1	2	2	f19v.9.7	ddor	2	2
+it	d o a i	4	rows	2	2	2	2	f13r.7.9	doaiin	2 3	
+it	d o a l	4	rows	2	1	1	1	f3v.9.3	cthodoaly	2 3	
+it	d o r a i	5	rows	2	2	2	2	f42r.6.1	dorain	2 3	
+it	d o r ch	4	rows	2	1	1	2	f2r.2.1	dorchory	2 3	
+it	e a l o l	5	rows	2	2	2	2	f103r.48.7	opchealol	3	3
+it	e d a n	4	rows	2	2	2	2	f94v.1.8	oteedan	2 3	
+it	e d ch d y	5	rows	2	2	2	2	f55v.1.1	kcheedchdy	2 3	
+it	e k a n	4	rows	2	0	2	2	f104r.20.8	cheekan	2 3	
+it	e o e e s	5	rows	2	1	1	2	f6r.3.5	cheoees	2 3 4	
+it	e o k a m	5	rows	2	2	2	2	f88v.8.9	cheokam	2 3 4	
+it	e o o l	4	rows	2	2	1	2	f104v.8.3	cheeool	2	2
+it	e o p o l	5	rows	2	0	1	2	f89r2.12.15	lkeopol	3	3
+it	e o r a i	5	rows	2	0	0	2	f85r2.8.6	oloeorain	2 3	
+it	e o t a m	5	rows	2	0	2	2	f69r.3.8	cheotam	2 3 4	
+it	e p ch d y	5	rows	2	2	1	2	f33r.1.3	shepchdy	2 3	
+it	e p o l	4	rows	2	2	1	2	f76v.16.8	oshepols	2	2
+it	e t o d a	5	rows	2	0	0	1	f8r.15.7	etodaiin	2	2
+it	e t s	3	rows	2	1	0	2	f42v.14.5	etsees	2	2
+it	e y k a i	5	rows	2	2	1	2	f39v.1.6	sheykaiiin	2 3 4	
+it	i e e s	4	rows	2	1	1	2	f24r.11.2	cheoiees	1 2 3	
+it	i i k a m	5	rows	2	1	2	2	f105v.21.9	aiikam	2 3	
+it	i i o r	4	rows	2	0	0	2	f23v.12.1	olaiior	2	2
+it	i i t	3	rows	2	1	1	1	f25v.3.8	daiity	2	2
+it	i l s	3	rows	2	2	0	1	f1r.13.5	cphodaiils	2	2
+it	i r l	3	rows	2	1	2	2	f44v.13.3	dairl	2	2
+it	i r o m	4	rows	2	1	1	2	f39r.8.10	dairom	2 3	2 3
+it	i r s	3	rows	2	1	1	1	f67r2.74.12	oirsg	2	2
+it	k a l ch e d y	7	rows	2	0	2	2	f105v.15.8	kalchedy	3 4 5	
+it	k a r a i n	6	rows	2	2	2	2	f106r.25.11	ykarain	2 4 5	
+it	k a r sh	4	rows	2	0	2	2	f90r1.3.6	ykarshy	3	3
+it	k ch e t	4	rows	2	2	2	2	f49v.38.4	cheokchet	2 3	
+it	k ch y k	4	rows	2	1	1	2	f10v.5.8	qokchyky	2	2
+it	k l a i	4	rows	2	1	1	2	f107v.17.7	qoklaiin	2 3	
+it	k o d sh	4	rows	2	2	1	2	f1r.18.4	kodshey	3	3
+it	k o l sh	4	rows	2	0	1	2	f45r.5.1	kolsho	2 3	
+it	k o r ch	4	rows	2	2	2	2	f68r1.2.8	cheokorchey	2 3	
+it	k y k a i	5	rows	2	0	2	2	f14v.3.5	ykykaiin	2 3 4	
+it	l a i r y	5	rows	2	1	0	2	f85r1.31.10	cholairy	2 3	
+it	l a l o r	5	rows	2	0	2	2	f76r.36.9	olalor	3	3
+it	l d o r	4	rows	2	1	2	2	f22r.5.7	oldor	2	2
+it	l k e e d a i	7	rows	2	2	0	2	f111r.44.3	lkeedain	2 3 4 6	
+it	l k e e d o	6	rows	2	1	0	2	f115v.25.10	lkeedor	2 3 4	
+it	l k i	3	rows	2	2	0	2	f107v.3.12	olkiir	2	2
+it	l l a i	4	rows	2	0	1	2	f76r.25.14	llaiiry	2 3	
+it	l l s	3	rows	2	1	1	2	f105r.14.4	dlls	2	2
+it	l o a l	4	rows	2	0	1	2	f100v.20.5	soraloaly	2 3	
+it	l o e e s	5	rows	2	1	2	2	f34v.2.8	loees	2 3 4	
+it	l o k a i n	6	rows	2	1	1	2	f22r.13.4	ykalokain	2 4 5	
+it	l o k a m	5	rows	2	1	2	2	f82v.6.11	lokam	2 3 4	
+it	l t e e e d y	7	rows	2	1	0	2	f106r.32.6	olteeedy	2 3 4 5	
+it	m a m	3	rows	2	1	1	2	f43v.13.10	amam	1 2	
+it	m sh	2	rows	2	1	1	2	f86v6.27.12	ramshy	1	1
+it	n ch	2	rows	2	1	0	2	f4v.9.2	iiincheom	1	1
+it	n l	2	rows	2	0	1	2	f35r.4.6	dainl	1	1
+it	n o r	3	rows	2	1	0	2	f22v.1.1	pysaiinor	1	1
+it	o d d y	4	rows	2	2	2	2	f49v.6.4	koddy	2	2
+it	o l ch a m	5	rows	2	1	1	2	f104r.31.10	cholcham	2 3	
+it	o l e e e d y	7	rows	2	1	2	2	f76v.13.9	oleeedy	2 3 4 5	
+it	o l l ch	4	rows	2	2	2	2	f76r.34.8	ollchy	2 3	
+it	o l o a	4	rows	2	2	0	2	f43v.16.4	oloaiin	2	2
+it	o r a n	4	rows	2	1	1	2	f49v.50.6	chokoran	2 3	
+it	o r ch d y	5	rows	2	2	0	2	f85r1.30.1	dorchdy	2 3	
+it	o r ch e d y	6	rows	2	2	1	2	f79v.2.7	qorchedy	2 3 4	
+it	o r o ch	4	rows	2	1	2	2	f7r.1.7	chorochy	2	2
+it	p a l sh	4	rows	2	2	0	2	f76v.25.2	opalshedy	2 3	
+it	p o a i	4	rows	2	1	1	2	f89v2.19.6	psheoepoain	2 3	
+it	p o a l	4	rows	2	2	0	2	f87r.1.1	poalshsal	2 3	
+it	p o r ch	4	rows	2	1	1	2	f67r2.23.1	eoporchy	2 3	
+it	q e e d y	5	rows	2	2	2	2	f76v.36.6	qeedy	1 2 3	
+it	q o d a m	5	rows	2	2	2	2	f17r.3.4	qodam	1 2 3 4	
+it	q o l a l	5	rows	2	1	2	2	f76r.25.9	qolal	1 2 3 4	
+it	q o r ch	4	rows	2	2	0	2	f79v.2.7	qorchedy	2	2
+it	q o t ch s	5	rows	2	2	1	2	f84r.22.1	qotchsdy	1 3 4	
+it	q o t e d a l	7	rows	2	2	2	2	f111v.5.11	qotedal	1 3 4 5 6	
+it	q o t e s	5	rows	2	1	2	2	f76r.16.1	qotes	1 3 4	
+it	q p	2	rows	2	1	2	2	f83r.13.7	qpchedy	1	1
+it	q s	2	rows	2	2	0	2	f82v.35.3	qsain	1	1
+it	q t	2	rows	2	0	2	2	f85r2.10.1	qtchedy	1	1
+it	r ch a i	4	rows	2	1	1	2	f25v.7.6	orchaiin	2 3	
+it	r o l sh	4	rows	2	1	1	2	f82r.21.4	rolshey	2 3	
+it	s a s	3	rows	2	0	2	2	f26r.7.10	sas	2	2
+it	s ch a i	4	rows	2	1	1	2	f7r.10.1	schain	2	2
+it	s ch e d a i	6	rows	2	2	2	2	f83r.22.1	schedair	1 2 3	
+it	s ch e o l	5	rows	2	0	2	2	f87v.12.6	scheol	2 3	
+it	s ch e o r	5	rows	2	2	2	2	f19r.3.1	oscheor	2 3	
+it	s ch s	3	rows	2	1	1	2	f27v.7.6	chschsa	1 2	
+it	s e e k y	5	rows	2	0	0	0	f81v.14.3	cseeky	1 2 3	
+it	s e o l	4	rows	2	0	0	0	f84v.9.1	cseol	1 2	
+it	s o ch	3	rows	2	0	2	2	f1v.4.5	sochey	1	1
+it	s o k o	4	rows	2	2	2	2	f78r.11.7	sokol	1	1
+it	s t	2	rows	2	0	1	2	f56r.1.2	chchsty	1	1
+it	sh d o r	4	rows	2	2	2	2	f33r.1.2	shdor	2	2
+it	sh e a m	4	rows	2	1	2	2	f3v.14.2	sheam	1 2	
+it	sh e d a m	5	rows	2	2	2	2	f76v.11.10	shedam	1 2	
+it	sh e e e s	5	rows	2	1	1	2	f87r.12.1	ysheees	1 2 3 4	
+it	sh e e o d a i	7	rows	2	1	1	2	f113r.22.2	sheeodaiin	1 2 3 4 6	
+it	sh e e p	4	rows	2	1	1	2	f57r.1.8	sheep	1 2 3	
+it	sh e k a i i	6	rows	2	2	1	2	f76v.31.2	shekaiiin	1 2 5	
+it	sh e k a m	5	rows	2	2	2	2	f39v.11.3	shekam	1 2 4	
+it	sh k a i n	5	rows	2	1	2	2	f103r.15.5	shkain	1 4	
+it	sh k ch e d y	6	rows	2	2	2	2	f113r.30.9	shkchedy	2 3 4	
+it	sh k e o d y	6	rows	2	1	2	2	f87r.6.7	shkeody	1 2 3 4	
+it	sh k o l	4	rows	2	1	2	2	f27v.5.4	shkol	2	2
+it	sh o k sh	4	rows	2	1	1	2	f14v.4.4	shokshor	3	3
+it	sh o o	3	rows	2	1	2	2	f106v.27.4	shoor	1	1
+it	sh y k	3	rows	2	1	2	2	f32r.1.2	shykeody	1	1
+it	t a i p	4	rows	2	0	1	1	f24r.19.5	otaiphy	2 3	
+it	t a l a m	5	rows	2	2	2	2	f55v.5.8	talam	2 3	
+it	t a l ch	4	rows	2	1	1	2	f67r2.72.10	ytalchos	1 2 3	
+it	t a l o r	5	rows	2	2	2	2	f76r.36.8	talor	3	3
+it	t ch y k	4	rows	2	0	2	2	f19r.9.5	tchykchy	2	2
+it	t d o	3	rows	2	2	1	1	f52r.1.1	tdokchcfhy	1	1
+it	t e e e n	5	rows	2	0	2	2	f5r.3.5	oteeen	1 2 3 4	
+it	t i i	3	rows	2	1	1	2	f107r.27.4	otiir	2	2
+it	t o ch s	4	rows	2	2	2	2	f46v.1.9	tochsy	2 3	
+it	t o e e d y	6	rows	2	2	2	2	f26v.6.1	toeedy	2 3 4	
+it	t o k a i	5	rows	2	1	2	2	f103v.21.1	tokain	1 2 3 4	
+it	t o r a i	5	rows	2	2	2	2	f79r.1.1	torain	2 3	
+it	y ch d y	4	rows	2	1	2	2	f78r.20.5	qokychdy	1 2	
+it	y ch e d a l	6	rows	2	2	2	2	f112v.26.1	ychedal	1 2 3 4	
+it	y ch e e o d a i	8	rows	2	2	1	2	f111r.9.1	ycheeodain	1 2 3 4 6 7	
+it	y ch e e s	5	rows	2	2	2	2	f76v.35.1	ychees	1 2 3 4	
+it	y ch e s	4	rows	2	2	2	2	f31r.12.2	yches	2 3	
+it	y d s	3	rows	2	0	1	1	f1r.18.8	ckhyds	2	2
+it	y k a n	4	rows	2	2	1	2	f55v.5.4	ykan	2 3	
+it	y k o a	4	rows	2	2	0	2	f3v.1.6	ykoaiin	2	2
+it	y l k a i	5	rows	2	0	2	2	f105r.22.9	ylkaiin	1 2 3	
+it	y o i	3	rows	2	1	0	2	f85r1.2.1	yoiin	2	2
+it	y p d	3	rows	2	0	1	2	f46v.1.3	ypdy	1	1
+it	y p o	3	rows	2	1	2	2	f17r.1.5	ypod	1	1
+it	y t ch o y	5	rows	2	2	2	2	f4v.6.1	ytchoy	2 3	
+it	y t e o r	5	rows	2	2	2	2	f96v.2.2	yteor	2 3	
+it	y t o y	4	rows	2	1	2	2	f4r.1.9	ytoy	2	2
+it	a ch y s	4	rows	1	1	0	0	f1r.1.1	fachys	2	2
+it	a d o r	4	rows	1	0	1	1	f39r.15.8	ador	2	2
+it	a k a n	4	rows	1	0	1	1	f67r2.33.1	dakan	2 3	
+it	a k ch e d y	6	rows	1	0	1	1	f111v.48.9	akchedy	2 3 4	
+it	a k e e d y	6	rows	1	1	0	1	f41r.1.8	shkakeedy	2 3 4	
+it	a o s	3	rows	1	0	1	1	f79r.21.6	okaos	2	2
+it	a p ch e d y	6	rows	1	0	0	0	f26r.7.8	shapchedyfeey	2 3 4	
+it	a p o r	4	rows	1	0	0	1	f105v.32.10	aporair	2	2
+it	a r o a l	5	rows	1	0	1	1	f103r.8.1	daroal	3 4	
+it	a t o l	4	rows	1	1	0	0	f87v.14.7	atolg	2	2
+it	ch a k a i n	6	rows	1	0	1	1	f113r.31.11	chakain	2 5	
+it	ch a l l	4	rows	1	1	1	1	f116r.31.1	pchallarar	2 3	
+it	ch a l o l	5	rows	1	1	1	1	f83v.15.10	chaloly	3	3
+it	ch a l o r	5	rows	1	1	1	1	f112v.19.9	chalor	3	3
+it	ch a r a i n	6	rows	1	1	1	1	f106v.24.9	charain	2 4 5	
+it	ch a r a s	5	rows	1	0	1	1	f36v.1.1	pcharasy	2 4	
+it	ch a t	3	rows	1	0	0	1	f104v.13.11	chataiin	2	2
+it	ch ch e t	4	rows	1	0	0	1	f70r2.2.7	chchetal	2 3	
+it	ch d a l k a i	7	rows	1	0	1	1	f106r.45.6	chdalkair	2 3 4 5 6	
+it	ch d o d a i	6	rows	1	1	1	1	f114r.10.2	chdodaiin	2 4 5	
+it	ch d s	3	rows	1	1	0	1	f15r.10.5	dolchds	2	2
+it	ch d y p	4	rows	1	0	0	1	f114r.22.6	chdypdaiin	2 3	
+it	ch i i	3	rows	1	1	1	1	f35r.15.3	chiin	2	2
+it	ch k o r	4	rows	1	1	1	1	f17v.13.5	chkor	2	2
+it	ch k o y	4	rows	1	1	1	1	f5r.1.3	chkoy	2	2
+it	ch l a i	4	rows	1	0	0	1	f76v.27.12	chlaiiin	2 3	
+it	ch l o l	4	rows	1	1	1	1	f18r.5.5	chlol	2	2
+it	ch l o r	4	rows	1	1	1	1	f115v.30.3	chlor	2	2
+it	ch o a n	4	rows	1	1	1	1	f8r.7.2	kchoan	2 3	
+it	ch o a r o r	6	rows	1	0	0	1	f113r.48.1	tchoarorshy	2 4	
+it	ch o ch s	4	rows	1	1	1	1	f104v.26.5	chochs	2 3	
+it	ch o k ch o d a i	8	rows	1	1	1	1	f49v.30.4	chokchodaiin	2 3 4 5 7	
+it	ch o o p	4	rows	1	1	0	1	f66v.1.3	ychoopy	2	2
+it	ch o p o l	5	rows	1	0	1	1	f14r.1.2	chopol	3	3
+it	ch o p o r	5	rows	1	1	0	0	f5v.2.8	ychopordg	3	3
+it	ch o t ch e y t	7	rows	1	0	0	1	f56r.9.4	chotcheytchol	2 3 4 5	
+it	ch o t e d y	6	rows	1	1	1	1	f104v.8.7	chotedy	2 3 4	
+it	ch p ch d y	5	rows	1	1	1	1	f81v.14.8	lchpchdy	2 3	
+it	ch p ch e d y	6	rows	1	1	1	1	f76v.4.6	chpchedy	2 3 4	
+it	ch p ch sh	4	rows	1	1	1	1	f113r.25.6	chpchshdy	2 3	
+it	ch t ch o l	5	rows	1	0	1	1	f113r.29.3	chtchol	2 3	
+it	ch t ch o r	5	rows	1	1	1	1	f10r.4.8	chtchor	2 3	
+it	ch t e o r	5	rows	1	1	1	1	f29v.11.2	chteor	2 3	
+it	ch t o d a	5	rows	1	1	0	1	f89v2.7.6	chtodaiin	2	2
+it	ch t o r	4	rows	1	1	1	1	f53r.8.4	chtor	2	2
+it	ch y k a i	5	rows	1	1	1	1	f107r.43.6	chykaiin	2 3 4	
+it	ch y k e o r	6	rows	1	0	1	1	f113r.8.11	chykeor	2 3 4	
+it	ch y q	3	rows	1	0	1	1	f28r.1.7	chyqo	2	2
+it	d a i l d a i	7	rows	1	1	0	1	f114r.18.7	daildain	2 3 4 6	
+it	d a i l d o	6	rows	1	1	1	1	f114r.14.10	opdaildo	2 3 4	
+it	d a i r d	5	rows	1	0	1	1	f8r.10.8	daird	2 3	
+it	d a o r	4	rows	1	1	1	1	f102r1.14.4	daor	2	2
+it	d a r a i sh	6	rows	1	1	1	1	f1r.6.1	ydaraishy	2 4 5	
+it	d a y t	4	rows	1	1	1	1	f9r.4.9	dayty	2	2
+it	d ch e o a	5	rows	1	0	0	1	f106v.47.1	dcheoain	2 3	
+it	d ch o k o l	6	rows	1	1	1	1	f78v.13.1	dchokol	2 4	
+it	d ch y t	4	rows	1	1	1	1	f36v.3.1	dchytchy	2	2
+it	d k o l	4	rows	1	0	1	1	f2r.6.3	dkol	2	2
+it	d k o r	4	rows	1	0	1	1	f106v.40.11	podkor	2	2
+it	d o e e e e s	7	rows	1	0	0	1	f27v.4.9	doeeeesm	2 3 4 5 6	
+it	d o e o e	5	rows	1	0	0	1	f102r1.16.7	doeoeas	2 3	
+it	d o l e d y	6	rows	1	0	1	1	f84r.46.1	doledy	2 3 4	
+it	d o l e o d a i	8	rows	1	1	1	1	f102r1.10.7	doleodaiin	2 3 4 6 7	
+it	d o r e a n	6	rows	1	0	1	1	f100r.15.7	dorean	2 3 4	
+it	d p ch e d y	6	rows	1	0	1	1	f115v.11.9	dpchedy	2 3 4	
+it	d r o l	4	rows	1	0	1	1	f78r.40.5	drol	2	2
+it	d t a l	4	rows	1	0	1	1	f116r.21.10	dtal	2 3	
+it	d t ch a n	5	rows	1	1	1	1	f15v.1.4	dtchan	2 3	
+it	d t o a	4	rows	1	0	0	1	f16r.6.6	dtoaiin	2	2
+it	e a l ch a m	6	rows	1	1	1	1	f8r.18.8	rchealcham	3 4 5	
+it	e a l o r	5	rows	1	1	1	1	f77r.32.5	chealor	3	3
+it	e a l s	4	rows	1	0	1	1	f8r.2.3	kcheals	3	3
+it	e a t	3	rows	1	1	1	1	f56v.1.1	kcheat	2	2
+it	e ch e o l	5	rows	1	1	0	1	f31v.9.1	ytecheol	2 3	
+it	e ch e o r	5	rows	1	1	1	1	f90v1.8.4	qotecheor	2 3	
+it	e ch e s	4	rows	1	1	1	1	f113r.13.4	lkeches	2 3	
+it	e ch y s	4	rows	1	1	1	1	f79r.10.8	otechys	2	2
+it	e d a l a i	6	rows	1	1	1	1	f103r.34.3	cheedalaiin	2 4 5	
+it	e d a l d y	6	rows	1	1	1	1	f78v.19.6	shedaldy	2 3 4	
+it	e d e d y	5	rows	1	1	1	1	f78r.14.7	qokededy	2 3	
+it	e d e e d y	6	rows	1	1	1	1	f114r.29.6	keedeedy	2 3 4	
+it	e d e o d y	6	rows	1	0	1	1	f105v.32.7	qoeedeody	2 3 4	
+it	e d k e d y	6	rows	1	1	0	1	f83r.9.7	shedkedy	2 3 4	
+it	e d p	3	rows	1	0	1	1	f41r.6.7	ypchedpy	2	2
+it	e d y k a i	6	rows	1	0	0	1	f75v.17.2	shedykain	3 4 5	
+it	e d y p	4	rows	1	1	0	0	f105v.24.8	fchedypaiin	2 3	
+it	e i i	3	rows	1	0	0	1	f112r.38.5	qokeeiin	2	2
+it	e k s	3	rows	1	1	1	1	f99r.44.10	oeksa	2	2
+it	e l a i	4	rows	1	0	0	1	f50r.8.6	shelain	2 3	
+it	e o ch o r	5	rows	1	1	0	1	f29v.12.1	qekeochor	2 3	
+it	e o d a l o l	7	rows	1	0	1	1	f104v.7.11	cheodalol	2 5	
+it	e o d sh	4	rows	1	1	0	1	f87r.11.1	psheodshy	3	3
+it	e o e k a m	6	rows	1	1	0	1	f111r.19.5	lcheoekam	2 3 4	
+it	e o e p o	5	rows	1	0	0	1	f89v2.19.6	psheoepoain	2 3	
+it	e o e sh	4	rows	1	1	1	1	f113r.23.1	ykeoeshy	2 3	
+it	e o e t	4	rows	1	1	1	1	f26v.7.3	cheoet	2 3	
+it	e o o d a	5	rows	1	0	1	1	f114r.43.2	qeoodaiin	2	2
+it	e o o k y	5	rows	1	1	1	1	f57r.3.2	cheooky	2	2
+it	e o p o r	5	rows	1	0	0	1	f67r2.23.1	eoporchy	3	3
+it	e p a k e	5	rows	1	0	1	1	f31r.1.6	chepakeo	2 3	
+it	e p ch a m	5	rows	1	1	1	1	f111r.48.9	chepcham	2 3	
+it	e p o a	4	rows	1	0	0	1	f89v2.19.6	psheoepoain	2	2
+it	e p o e	4	rows	1	1	0	1	f114v.6.8	qepoepy	2	2
+it	e r l	3	rows	1	0	1	1	f82r.25.3	sheeerl	2	2
+it	e t a n	4	rows	1	0	1	1	f42v.5.3	chetan	2 3	
+it	e t ch e o d ch s	8	rows	1	1	0	1	f43v.8.1	shetcheodchs	2 3 4 6 7	
+it	e t ch o l	5	rows	1	0	1	1	f68v3.3.10	cheeetchol	2 3	
+it	e t e e d y	6	rows	1	0	1	1	f112r.8.2	eteedy	2 3 4	
+it	e t e o r	5	rows	1	0	1	1	f24r.6.2	eteor	2 3	
+it	e t o l	4	rows	1	0	0	0	f101r.3.1	etolctheol	2	2
+it	i ch o r	4	rows	1	1	0	1	f100r.24.1	saiichor	1 2	
+it	i d a i	4	rows	1	0	0	1	f113v.6.4	cheodoiidaiin	1 3	
+it	i i o a	4	rows	1	0	1	1	f32v.1.5	daiioam	2	2
+it	i i o d a	5	rows	1	1	0	1	f6r.9.3	skaiiodar	2	2
+it	i l ch e d y	6	rows	1	1	1	1	f115r.19.4	darailchedy	2 3 4	
+it	i r n	3	rows	1	0	0	1	f83r.30.4	sairn	2	2
+it	i r o o	4	rows	1	0	0	1	f86v6.22.7	tairoor	2	2
+it	i r o y	4	rows	1	1	1	1	f114r.26.9	airoy	2	2
+it	i r sh	3	rows	1	0	0	1	f88v.21.1	toairshy	2	2
+it	i t a i	4	rows	1	0	0	1	f111v.11.9	shedaitain	2 3	
+it	k a r a m	5	rows	1	1	1	1	f115r.27.12	qokaram	3 4	
+it	k a r ch e e s	7	rows	1	0	1	1	f86v6.4.10	lkarchees	3 4 5 6	
+it	k a r d a m	6	rows	1	0	1	1	f55r.7.7	olkardam	3 4	
+it	k ch e a n	5	rows	1	1	1	1	f30r.10.3	chkchean	2 3 4	
+it	k ch e d a r a m	8	rows	1	1	1	1	f106r.24.9	chkchedaram	2 3 6 7	
+it	k ch e o ch	5	rows	1	1	1	1	f104r.44.1	okcheochy	2 3	
+it	k ch e o e	5	rows	1	1	1	1	f68r2.5.1	kcheoey	2 3	
+it	k ch o d a l	6	rows	1	1	1	1	f93r.4.3	qokchodal	2 3 4 5	
+it	k ch o d a n	6	rows	1	1	1	1	f42r.9.4	kchodan	2 4 5	
+it	k ch o k e e d y	8	rows	1	1	1	1	f105r.22.1	olkchokeedy	2 4 5 6	
+it	k ch o k o l	6	rows	1	0	1	1	f49v.30.7	okchokol	2 4	
+it	k d ch o d y	6	rows	1	1	1	1	f20r.1.1	kdchody	2 3 4	
+it	k i l ch	4	rows	1	0	0	1	f107r.24.3	okilcheol	2 3	
+it	k l o r	4	rows	1	0	1	1	f105v.17.7	lklor	2	2
+it	k o ch o r	5	rows	1	1	1	1	f102v1.10.1	kochor	2 3	
+it	k o d a l ch	6	rows	1	1	1	1	f4r.1.1	kodalchy	2 3 4 5	
+it	k o e e s	5	rows	1	1	1	1	f44r.1.3	koees	2 3 4	
+it	k o k ch o d m	7	rows	1	0	1	1	f8r.13.1	okokchodm	2 3 4 5	
+it	k o l d a k	6	rows	1	0	1	1	f15r.15.4	koldaky	2 3 4	
+it	k o l d a m	6	rows	1	1	0	1	f54v.3.6	ykoldam	2 3 4	
+it	k o l p y	5	rows	1	0	1	1	f76r.44.11	kolpy	2 3	
+it	k o o a	4	rows	1	1	0	0	f8r.5.9	ckooaiin	2	2
+it	k o o l	4	rows	1	1	1	1	f103r.36.1	okool	2	2
+it	k o o r	4	rows	1	0	1	1	f90v2.2.8	qokoor	2	2
+it	k y r a	4	rows	1	0	0	1	f67v2.6.1	ykyral	2	2
+it	l a e n	4	rows	1	0	1	1	f4v.8.1	olaen	2 3	
+it	l a l ch d y	6	rows	1	1	1	1	f76r.39.1	polalchdy	2 3 4	
+it	l a l s	4	rows	1	0	1	1	f29v.1.4	olals	3	3
+it	l a s	3	rows	1	0	0	0	f34r.10.5	chefalas	2	2
+it	l ch e o e	5	rows	1	1	0	1	f111r.19.5	lcheoekam	2 3	
+it	l d a n	4	rows	1	1	1	1	f45r.11.4	laldan	2 3	
+it	l d ch o d y	6	rows	1	1	1	1	f11v.1.1	poldchody	2 3 4	
+it	l d d y	4	rows	1	1	0	1	f83r.26.6	qokylddy	2	2
+it	l d e a m	5	rows	1	0	1	1	f66v.1.8	daldeam	2 3 4	
+it	l d i	3	rows	1	1	0	1	f55r.11.10	otaldiin	2	2
+it	l d l	3	rows	1	0	1	1	f111v.37.11	raldl	2	2
+it	l d o l	4	rows	1	1	1	1	f77v.26.9	ldol	2	2
+it	l d s	3	rows	1	0	1	1	f4v.1.5	dolds	2	2
+it	l i i	3	rows	1	0	0	1	f113r.11.13	liiram	2	2
+it	l k a l d y	6	rows	1	1	1	1	f90r1.3.7	lkaldy	2 3 4	
+it	l k a n	4	rows	1	1	1	1	f116r.49.12	lkan	2 3	
+it	l k e ch d y	6	rows	1	0	1	1	f115v.16.7	lkechdy	2 3 4	
+it	l k e e d e	6	rows	1	0	1	1	f114r.30.3	lkeede	2 3 4	
+it	l k e e p ch	6	rows	1	1	1	1	f43r.6.5	cheolkeepchy	2 3 4 5	
+it	l k l ch	4	rows	1	0	0	1	f113r.20.5	lklcheol	2 3	
+it	l l ch s	4	rows	1	0	1	1	f115v.38.6	llchs	2 3	
+it	l l o r	4	rows	1	0	1	1	f113v.13.12	llor	2	2
+it	l o ch e d y	6	rows	1	1	1	1	f82r.27.8	lochedy	2 3 4	
+it	l o e e d y	6	rows	1	0	0	1	f50v.10.4	oloeedy	2 3 4	
+it	l o e o r	5	rows	1	0	0	1	f85r2.8.6	oloeorain	2 3	
+it	l o l ch	4	rows	1	0	0	1	f23r.2.7	lolchor	2 3	
+it	l o l sh	4	rows	1	0	0	1	f111v.4.5	alolshedy	2 3	
+it	l o t a m	5	rows	1	0	1	1	f51r.11.5	kolotam	2 3 4	
+it	l p ch d a i	6	rows	1	1	0	1	f115v.18.5	lpchdain	2 3	
+it	l r a m	4	rows	1	0	1	1	f86v6.2.12	lram	2 3	
+it	l t ch e d a i	7	rows	1	0	0	1	f114r.39.2	cheoltchedaiin	2 3 4	
+it	l t ch e d y	6	rows	1	0	0	1	f34r.4.7	oltchedy	2 3 4	
+it	l t ch s	4	rows	1	0	1	1	f111v.26.9	ltchs	2 3	
+it	l t e a m	5	rows	1	0	1	1	f113v.36.9	lteam	2 3	
+it	l t e e a l	6	rows	1	1	1	1	f111r.44.9	lteeal	2 3 4	
+it	l t e e d a m	7	rows	1	0	0	1	f31v.7.1	olteedam	2 3 4	
+it	l t e o sh	5	rows	1	1	1	1	f43v.1.2	dalteoshy	2 3	
+it	l t o l	4	rows	1	0	0	1	f8r.6.3	koltoldy	2	2
+it	m d a m	4	rows	1	0	1	1	f112v.45.11	kamdam	1	1
+it	n a l d y	5	rows	1	1	0	1	f89r1.18.5	dainaldy	1 3	
+it	n a m	3	rows	1	1	0	1	f116r.2.14	ykanam	1	1
+it	n d l	3	rows	1	1	0	1	f104v.14.7	daindl	2	2
+it	n o s	3	rows	1	0	0	1	f115v.38.3	otainos	1 2	1 2
+it	n y s	3	rows	1	0	0	0	f106v.30.4	oinysarx	1	1
+it	o a a n	4	rows	1	0	1	1	f79r.44.2	oaan	2 3	
+it	o a i p	4	rows	1	1	0	0	f88r.18.1	koaiphhy	2 3	
+it	o a i r a	5	rows	1	1	1	1	f89v2.15.2	oairar	2 3	
+it	o a l ch d m	6	rows	1	0	1	1	f68v2.5.8	oalchdm	2 3 4	
+it	o a l sh	4	rows	1	1	0	1	f87r.1.1	poalshsal	2 3	
+it	o a o r	4	rows	1	1	1	1	f16v.13.2	oaorar	2	2
+it	o a s	3	rows	1	0	0	1	f96v.1.1	psheoas	2	2
+it	o ch e o l	5	rows	1	1	1	1	f111v.14.1	qocheol	2 3	
+it	o ch e s	4	rows	1	0	1	1	f96v.2.6	qoches	2 3	
+it	o d a l a i	6	rows	1	1	0	1	f50r.7.1	todalain	2 4 5	
+it	o d e a i	5	rows	1	0	1	1	f105r.28.8	odeaiin	2 3 4	
+it	o d e e e n	6	rows	1	0	1	1	f7v.7.1	okshodeeen	2 3 4 5	
+it	o d k a i i	6	rows	1	1	1	1	f86v5.22.7	teodkaiin	2 3 5	
+it	o i s	3	rows	1	0	0	1	f103r.8.7	qoisol	2	2
+it	o l a l d y	6	rows	1	0	1	1	f99v.40.7	olaldy	2 3 4	
+it	o l ch a d	5	rows	1	0	1	1	f6r.11.2	olchad	2 3	
+it	o l ch e d a i	7	rows	1	1	1	1	f114v.10.4	olchedaiin	2 3 4	
+it	o l ch e d r	6	rows	1	0	1	1	f76v.23.8	olchedr	2 3 4	
+it	o l ch e e m	6	rows	1	0	1	1	f99r.48.9	olcheem	2 3 4 5	
+it	o l ch e k y	6	rows	1	1	1	1	f50v.5.7	olcheky	2 3 4	
+it	o l ch k a l	6	rows	1	1	0	1	f83r.53.1	solchkal	2 3 4	
+it	o l ch o l	5	rows	1	1	0	0	f20v.5.2	folchol	2 3	
+it	o l ch o y	5	rows	1	0	0	1	f89v1.17.8	dolchoy	2 3	
+it	o l k a d	5	rows	1	0	1	1	f50r.6.7	olkady	2 3	
+it	o l k e e e s	7	rows	1	1	1	1	f106r.22.2	olkeees	2 3 4 5 6	
+it	o l k e e o d a l	9	rows	1	1	1	1	f104r.24.6	olkeeodal	2 3 4 5 6 8	
+it	o l k e e y r	7	rows	1	1	1	1	f82v.37.10	olkeeyr	2 3 4 5	
+it	o l k l	4	rows	1	1	1	1	f79r.23.8	olkl	2 3	
+it	o l o ch	4	rows	1	0	0	1	f7r.6.1	ksholochey	2	2
+it	o l o d a l	6	rows	1	1	1	1	f24v.13.7	otolodal	2 4	
+it	o l o k e e d y	8	rows	1	0	1	1	f84v.35.7	tolokeedy	2 4 5 6	
+it	o l o sh	4	rows	1	0	1	1	f21r.4.4	otolosheey	2	2
+it	o l o y	4	rows	1	0	1	1	f26r.3.4	oloy	2	2
+it	o l y k	4	rows	1	0	1	1	f21r.6.3	kolyky	2	2
+it	o l y t	4	rows	1	1	0	1	f3v.2.5	olytol	2	2
+it	o o a i	4	rows	1	1	0	0	f8r.5.9	ckooaiin	2 3	
+it	o o e e o r	6	rows	1	1	1	1	f112v.43.1	ooeeor	2 3 4	
+it	o o k a m	5	rows	1	0	1	1	f105v.9.13	ookam	2 3 4	
+it	o o l k a l	6	rows	1	0	1	1	f76r.34.3	qoolkal	2 3 4	
+it	o p ch d a i	6	rows	1	1	0	1	f115r.40.10	opchdain	2 3 5	
+it	o p ch e a i	6	rows	1	0	1	1	f8v.1.7	opcheaiin	2 3 4 5	
+it	o p ch e e o l	7	rows	1	1	1	1	f68r1.1.6	opcheeol	2 3 4 5	
+it	o p ch e e s	6	rows	1	0	1	1	f115v.24.5	opchees	2 3 4 5	
+it	o p ch e o d a l	8	rows	1	1	1	1	f49v.28.4	opcheodal	2 3 4 5 6 7	
+it	o r k ch d y	6	rows	1	0	1	1	f105v.27.5	orkchdy	2 3 4	
+it	o r s	3	rows	1	0	1	1	f85r1.29.4	ors	2	2
+it	o y k ch o r	6	rows	1	1	1	1	f10r.9.1	oykchor	2 3 4	
+it	p a d y	4	rows	1	1	1	1	f4r.1.2	chpady	1 2	
+it	p a k a m	5	rows	1	1	1	1	f85r1.11.12	opakam	2 3 4	
+it	p a l a m	5	rows	1	0	1	1	f103v.12.12	opalam	2 3	
+it	p a l ch d y	6	rows	1	0	1	1	f112v.44.8	opalchdy	2 3 4	
+it	p a l k a m	6	rows	1	1	1	1	f107v.20.10	opalkam	3 4 5	
+it	p a l o r	5	rows	1	1	1	1	f113v.33.8	opalor	3	3
+it	p a r a d a m	7	rows	1	1	1	1	f105v.23.10	paradam	1 3 4	
+it	p a r a m	5	rows	1	1	1	1	f70r2.8.6	oparam	3 4	
+it	p a r ch d y	6	rows	1	1	1	1	f41r.7.1	parchdy	3 4	
+it	p ch a l d y	6	rows	1	0	0	1	f45r.5.5	opchaldy	1 2 3 4	
+it	p ch e a m	5	rows	1	1	1	1	f103r.21.1	pcheam	1 2 3 4	
+it	p ch e p y	5	rows	1	1	1	1	f115v.31.9	opchepy	1 2 3	
+it	p ch k sh	4	rows	1	1	1	1	f93r.1.5	oepchksheey	1 2 3	
+it	p ch o e	4	rows	1	1	0	1	f116r.15.1	pchoetal	1 2	
+it	p ch o o	4	rows	1	1	0	1	f4v.1.1	pchooiin	1 2	
+it	p ch t	3	rows	1	1	1	1	f55r.5.7	pchtchdy	1 2	
+it	p d a n	4	rows	1	0	1	1	f89v2.7.7	pdan	2	2
+it	p d o l	4	rows	1	0	0	1	f89v2.7.11	qopdol	2	2
+it	p d s	3	rows	1	1	0	1	f43v.1.1	pdsairy	2	2
+it	p d sh	3	rows	1	1	1	1	f85r1.1.1	pdsheody	2	2
+it	p o a r a l	6	rows	1	0	1	1	f107r.38.1	poaral	2 3 4	
+it	p o ch a r a l	7	rows	1	0	1	1	f103r.5.1	pocharal	2 3 5	
+it	p o ch e d y	6	rows	1	1	1	1	f50v.3.1	pochedy	2 3 4	
+it	p o ch o r	5	rows	1	1	1	1	f86v5.26.1	pochor	2 3	
+it	p o d sh	4	rows	1	1	0	1	f106r.24.1	podshedy	3	3
+it	p o e p y	5	rows	1	1	0	1	f114v.6.8	qepoepy	2 3	
+it	p o k a i n	6	rows	1	1	1	1	f75v.43.1	pokain	2 5	
+it	p o l d a k	6	rows	1	1	1	1	f83v.1.1	poldaky	2 3 4	
+it	p o l e e d a r a n	10	rows	1	1	1	1	f76r.44.1	poleedaran	2 3 4 5 8 9	
+it	p o t o l	5	rows	1	0	1	1	f1r.19.6	potol	1 3	
+it	p o t o y	5	rows	1	1	1	1	f1v.5.1	potoy	1 3	
+it	p y o	3	rows	1	1	0	1	f106v.37.1	pyoaly	1	1
+it	p y s	3	rows	1	1	0	1	f22v.1.1	pysaiinor	1	1
+it	q a i r a	5	rows	1	0	1	1	f112r.22.3	qairal	3	3
+it	q a k	3	rows	1	0	1	1	f33r.5.12	qakar	1	1
+it	q a l	3	rows	1	0	0	1	f76r.25.1	qaloin	1	1
+it	q ch e d y	5	rows	1	0	1	1	f78r.21.1	qchedy	1 2 3	
+it	q ch o d a l	6	rows	1	1	1	1	f51r.9.4	qchodal	2 3 5	
+it	q e a i	4	rows	1	1	1	1	f89r1.17.1	qeaiin	1 2 3	
+it	q e d a i	5	rows	1	0	1	1	f106v.17.4	qedaiin	1 2	
+it	q e d y	4	rows	1	1	1	1	f77v.14.6	qedy	1 2	
+it	q e e a l	5	rows	1	0	1	1	f111r.2.5	qeeal	1 2 3 4	
+it	q e e d e	5	rows	1	1	1	1	f77v.14.3	qeedeey	1 2 3	
+it	q e e o y	5	rows	1	1	1	1	f107r.16.6	qeeoy	1 2 3	
+it	q e k a l	5	rows	1	1	1	1	f111v.48.3	qekal	1 2 3 4	
+it	q e k e o ch	6	rows	1	1	0	1	f29v.12.1	qekeochor	1 2 3 4	
+it	q e y k	4	rows	1	0	1	1	f67r2.73.3	qeykeey	1 2	
+it	q l	2	rows	1	0	1	1	f105r.17.11	qlky	1	1
+it	q o ch d a i	6	rows	1	0	1	1	f111v.18.3	qochdaiin	1 2 3 5	
+it	q o ch e e o l	7	rows	1	0	1	1	f104r.35.2	qocheeol	1 2 3 4 5	
+it	q o ch o d a i	7	rows	1	0	1	1	f8r.12.1	qochodaiin	1 2 3 4 6	
+it	q o d y k	5	rows	1	1	1	1	f77v.8.4	qodykey	1 2 3	
+it	q o e a i	5	rows	1	1	1	1	f89r1.15.2	qoeair	2 3 4	
+it	q o e d e	5	rows	1	1	1	1	f114r.10.3	qoedeey	1 2 3	
+it	q o e e e a n	7	rows	1	0	1	1	f112r.17.1	qoeeean	1 2 3 4 5	
+it	q o e e k a i n	8	rows	1	1	1	1	f112v.29.2	qoeekain	1 2 3 4 7	
+it	q o e e s	5	rows	1	1	1	1	f113r.41.9	qoees	2 3 4	
+it	q o e k a i	6	rows	1	1	1	1	f48r.5.6	qoekaiin	1 2 3 4 5	
+it	q o e k e o l	7	rows	1	1	1	1	f88v.8.4	qoekeol	1 2 3 4 5	
+it	q o e k e o r	7	rows	1	1	1	1	f88r.31.5	qoekeor	1 2 3 4 5	
+it	q o e p ch	5	rows	1	1	1	1	f104r.16.4	qoepchy	1 2 3 4	
+it	q o k e e a sh	7	rows	1	0	1	1	f69r.1.6	qokeeashdy	1 2 3 4 5 6	
+it	q o k e e e n	7	rows	1	0	1	1	f35v.18.2	qokeeen	1 2 3 4 5 6	
+it	q o k e e i	6	rows	1	0	0	1	f112r.38.5	qokeeiin	1 2 3 4 5	
+it	q o k e o d o l	8	rows	1	1	1	1	f102r1.11.6	qokeodol	1 2 3 4 6	
+it	q o k e y l	6	rows	1	1	1	1	f52v.9.4	qokeyl	1 2 3 4	
+it	q o k o d a i	7	rows	1	1	1	1	f114r.25.6	qokodaiin	1 2 3 4 5 6	
+it	q o l d y	5	rows	1	1	1	1	f81v.20.6	qoldy	1 2 3	
+it	q o l e e ch e d y	9	rows	1	0	1	1	f114v.39.1	qoleechedy	1 2 3 4 5 6 7	
+it	q o l k ch	5	rows	1	0	1	1	f75v.61.2	qolkchy	1 2 3 4	
+it	q o o d a i	6	rows	1	1	0	1	f103r.25.9	qoodain	2 3 4 5	
+it	q o r a i i	6	rows	1	1	1	1	f77v.19.1	qoraiin	2 5	
+it	q o t ch d a l	7	rows	1	0	1	1	f115v.43.3	qotchdal	1 3 4 5 6	
+it	q o t e o o	6	rows	1	0	0	1	f113r.10.9	qoteoor	1 3 4	
+it	q o t o t	5	rows	1	1	1	1	f115r.11.7	qototeeey	1 3 4	
+it	q o t y l	5	rows	1	0	1	1	f83r.43.4	qotyl	1 3	
+it	q o y p	4	rows	1	1	0	1	f36r.4.3	qoypchol	1 2 3	
+it	q y k a i	5	rows	1	1	1	1	f77r.39.5	qykaiin	2 3 4	
+it	r a l o a	5	rows	1	0	0	1	f100v.20.5	soraloaly	3	3
+it	r a l o l	5	rows	1	0	1	1	f99v.42.5	oraloly	3	3
+it	r a l o r	5	rows	1	1	1	1	f116r.18.1	pcharalor	3	3
+it	r a l s	4	rows	1	0	1	1	f104v.32.11	arals	3	3
+it	r ch e s	4	rows	1	0	1	1	f82v.17.10	rches	2 3	
+it	r l a i	4	rows	1	1	1	1	f113r.19.3	rlaiin	2 3	
+it	r o o r	4	rows	1	0	0	1	f86v6.22.7	tairoor	2	2
+it	r t a i	4	rows	1	1	0	1	f83r.55.2	rtain	2 3	
+it	r t e o l	5	rows	1	0	1	1	f116r.10.10	rteol	2 3	
+it	s a r a m	5	rows	1	1	1	1	f106v.32.11	saram	3	3
+it	s a r a s	5	rows	1	0	1	1	f96v.1.7	ysarasod	2	2
+it	s a t	3	rows	1	1	1	1	f8v.13.7	satar	2	2
+it	s ch e t	4	rows	1	0	1	1	f83r.17.7	schety	2 3	
+it	s ch o a	4	rows	1	1	0	1	f11r.1.2	schoal	1 2	
+it	s ch o d a m	6	rows	1	0	1	1	f3r.12.3	qoschodam	1 2 4	
+it	s ch o sh	4	rows	1	0	1	1	f53r.2.3	schoshe	1 2	
+it	s d a l	4	rows	1	0	1	1	f94v.3.4	sdal	1 3	
+it	s e a r e e s	7	rows	1	0	1	1	f24v.3.3	oesearees	1 2 4 5 6	
+it	s e e k e	5	rows	1	1	1	1	f68v2.5.2	seekey	1 2 3	
+it	s e e o r	5	rows	1	1	1	1	f30r.6.8	chseeor	1 2 3	
+it	s e o a	4	rows	1	0	1	1	f31v.10.2	seoar	1 2	
+it	s e o k o l	6	rows	1	0	1	1	f90r1.9.3	seokol	1 2 4	
+it	s e o r	4	rows	1	0	1	1	f34v.3.2	seor	1 2	
+it	s e s	3	rows	1	0	1	1	f81r.6.3	eses	1 2	
+it	s e y k	4	rows	1	0	0	0	f68v3.2.1	scseykcheol	1 2	
+it	s i	2	rows	1	0	1	1	f101r.4.18	daisin	1	1
+it	s k ch	3	rows	1	0	1	1	f95v1.9.10	skchdy	1 2	
+it	s k e e o d y	7	rows	1	1	1	1	f86v3.16.2	skeeody	1 2 3 4 5	
+it	s k e k y	5	rows	1	0	1	1	f102r2.9.9	skekyd	1 2 3	
+it	s l s	3	rows	1	0	1	1	f77r.45.6	sls	2	2
+it	s o o	3	rows	1	0	0	0	f8v.1.2	soocth	1	1
+it	s o p	3	rows	1	0	0	1	f66v.6.9	shsopam	1	1
+it	s p ch	3	rows	1	0	1	1	f78v.1.4	spchy	1 2	
+it	s q	2	rows	1	0	1	1	f88v.20.1	sqokeo	1	1
+it	s y a	3	rows	1	1	0	1	f1r.3.1	syaiir	1	1
+it	s y o	3	rows	1	0	0	1	f116r.44.1	syokeedy	1	1
+it	s y t	3	rows	1	1	1	1	f87r.2.6	syty	1	1
+it	sh a l k a i i	7	rows	1	1	1	1	f107r.30.3	shalkaiin	1 3 6	
+it	sh a l k l	5	rows	1	0	1	1	f111v.37.5	shalkl	3	3
+it	sh a l k y	5	rows	1	1	1	1	f103r.37.9	shalky	1 3	
+it	sh a l s	4	rows	1	0	1	1	f82v.31.8	olshalsy	3	3
+it	sh a l sh	4	rows	1	1	1	1	f116r.28.5	lshalshy	3	3
+it	sh a p	3	rows	1	0	0	0	f26r.7.8	shapchedyfeey	1	1
+it	sh a r a m	5	rows	1	1	1	1	f112r.28.8	sharam	3	3
+it	sh a r d y	5	rows	1	0	1	1	f49v.40.6	kshardy	1 3	
+it	sh d a m	4	rows	1	1	1	1	f86v5.6.5	shdam	1 2	
+it	sh d ch d y	5	rows	1	1	1	1	f41v.2.7	shdchdy	2 3	
+it	sh d p	3	rows	1	1	1	1	f103v.33.8	shdpchy	2	2
+it	sh d y d y	5	rows	1	1	1	1	f34v.1.6	shdydy	2 3	
+it	sh d y k a i	6	rows	1	0	0	1	f106v.22.9	shdykairy	3 4 5	
+it	sh d y q	4	rows	1	0	1	1	f75v.15.11	lshdyqo	3	3
+it	sh e d ch	4	rows	1	1	1	1	f106r.2.1	shedchy	1 2	
+it	sh e d k	4	rows	1	1	0	1	f83r.9.7	shedkedy	1 2	
+it	sh e e k a i	6	rows	1	1	1	1	f111v.30.3	sheekain	1 2 3 4 5	
+it	sh e e k a l	6	rows	1	1	1	1	f54r.8.5	sheekal	1 2 3 4 5	
+it	sh e e k a s	6	rows	1	1	1	1	f114r.35.6	sheekas	1 2 3 5	
+it	sh e e o d e	6	rows	1	1	0	1	f105v.26.2	sheeodees	1 2 3 4	
+it	sh e e o t	5	rows	1	1	1	1	f111r.32.1	dsheeoteey	1 2 3 4	
+it	sh e e y l	5	rows	1	1	1	1	f90v2.7.3	sheeyl	1 2 3	
+it	sh e k o	4	rows	1	1	0	1	f88r.8.5	shekor	1 2	
+it	sh e l	3	rows	1	0	0	1	f50r.8.6	shelain	1 2	
+it	sh e o k e o l	7	rows	1	0	1	1	f48r.1.7	sheokeol	1 2 4 5	
+it	sh e o o	4	rows	1	0	1	1	f31r.5.2	sheoody	1 2	
+it	sh e o p	4	rows	1	1	0	1	f106r.18.7	sheopchy	1 2	
+it	sh e o t a i	6	rows	1	0	0	1	f89v2.15.9	sheotain	1 2 4 5	
+it	sh e o t e o l	7	rows	1	0	1	1	f46r.2.4	sheoteoly	1 2 4 5	
+it	sh e sh	3	rows	1	1	1	1	f50v.9.3	sheshy	1 2	
+it	sh k a k	4	rows	1	1	0	1	f41r.1.8	shkakeedy	1 2	
+it	sh k a l	4	rows	1	1	1	1	f70r2.12.2	shkal	1 2	
+it	sh k ch d y	5	rows	1	1	1	1	f81v.17.1	sshkchdy	1 2 3	
+it	sh k sh	3	rows	1	1	1	1	f23v.6.3	shkshy	1 2	
+it	sh o d a m	5	rows	1	1	1	1	f93r.9.1	shodam	1 3	
+it	sh o d a n	5	rows	1	1	1	1	f1r.16.3	shodan	1 3	
+it	sh o d o r	5	rows	1	0	1	1	f104r.11.5	shodor	1 3	
+it	sh o d p	4	rows	1	1	1	1	f44r.1.1	tshodpy	3	3
+it	sh o d sh	4	rows	1	1	1	1	f56v.2.1	shodshey	3	3
+it	sh o d y p	5	rows	1	0	0	1	f26v.9.3	shodypshey	1 3 4	
+it	sh o k a i n	6	rows	1	0	1	1	f75r.16.5	shokain	5	5
+it	sh o k e e o l	7	rows	1	1	1	1	f5v.5.1	shokeeol	1 3 4 5	
+it	sh o k e e s	6	rows	1	1	1	1	f100v.20.2	shokeesy	1 3 4 5	
+it	sh o k e o d y	7	rows	1	1	1	1	f31r.6.1	tshokeody	1 3 4 5	
+it	sh o k e sh	5	rows	1	1	1	1	f66v.4.1	shokeshy	1 3 4	
+it	sh o q	3	rows	1	1	1	1	f49r.14.2	shoqoky	1 2	1 2
+it	sh o sh	3	rows	1	1	1	1	f1v.5.9	shoshy	1	1
+it	sh o t ch d y	6	rows	1	1	1	1	f50v.1.4	shotchdy	3 4	
+it	sh o t ch o t	6	rows	1	1	1	1	f56v.9.1	shotchot	3 4 5	
+it	sh o t e d y	6	rows	1	1	1	1	f113r.25.2	shotedy	3 4	
+it	sh o t o k o d y	8	rows	1	0	1	1	f8r.12.2	shotokody	1 3 5 6	
+it	sh o t sh	4	rows	1	1	1	1	f5r.6.8	shotshy	3	3
+it	sh y d a l	5	rows	1	0	1	1	f9r.6.7	shydal	1 3	
+it	sh y p	3	rows	1	1	0	1	f106v.5.4	shypchedy	1	1
+it	t a i r a	5	rows	1	1	1	1	f114r.8.5	otairar	2 3	
+it	t a l d a l	6	rows	1	0	1	1	f112v.17.8	otaldal	1 3 4	
+it	t a l k a i n	7	rows	1	1	1	1	f114r.32.5	otalkain	1 3 6	
+it	t a l o l	5	rows	1	1	1	1	f111v.34.5	talol	3	3
+it	t a o r	4	rows	1	1	1	1	f1v.10.1	taor	2	2
+it	t a r a i n	6	rows	1	0	1	1	f114r.36.3	otarain	2 4 5	
+it	t a r a i r y	7	rows	1	1	1	1	f107v.15.9	tarairy	2 4 5	
+it	t a r a s	5	rows	1	1	1	1	f106r.43.11	otaras	2 4	
+it	t a r d a m	6	rows	1	1	1	1	f33r.2.10	otardam	3 4	
+it	t ch e e n	5	rows	1	0	1	1	f42v.10.8	tcheen	2 3 4	
+it	t ch e o ch	5	rows	1	1	1	1	f104v.18.6	otcheochy	2 3	
+it	t ch o d l	5	rows	1	1	0	1	f104v.8.1	tchodls	2 4	
+it	t ch o d o l	6	rows	1	1	1	1	f89r2.7.11	tchodol	2 4	
+it	t ch o d o r	6	rows	1	0	1	1	f96r.10.5	otchodor	2 4	
+it	t ch o t o r	6	rows	1	0	1	1	f79r.40.5	otchotor	2 4	
+it	t ch y t	4	rows	1	1	0	1	f10v.4.1	qotchytor	2	2
+it	t d d	3	rows	1	1	1	1	f76r.2.2	qotddyar	1	1
+it	t e ch e e d y	7	rows	1	1	1	1	f113v.34.6	otecheedy	1 2 3 4 5	
+it	t e ch o e	5	rows	1	1	1	1	f87v.7.1	qotechoep	1 2 3	
+it	t e ch o l	5	rows	1	1	1	1	f87v.9.1	techol	1 2 3	
+it	t e d a l o l	7	rows	1	0	1	1	f86v6.1.9	otedalol	1 2 5	
+it	t e e ch y p	6	rows	1	0	1	1	f103r.1.3	yteechypchy	1 2 3 4	
+it	t e e d a r a m	8	rows	1	0	1	1	f104r.2.11	teedaram	1 2 3 6 7	
+it	t e e o a	5	rows	1	1	1	1	f113v.31.3	teeoar	1 2 3	
+it	t e e o e	5	rows	1	1	1	1	f67r1.1.5	yteeoey	1 2 3	
+it	t e e o y	5	rows	1	0	1	1	f99v.32.1	qoteeoy	1 2 3	
+it	t e o d l	5	rows	1	1	1	1	f105r.22.5	oteodl	1 2 4	
+it	t e o t o r	6	rows	1	0	1	1	f23v.2.1	qoteotor	1 2 4	
+it	t e y s	4	rows	1	0	1	1	f103r.18.10	oteys	1 2	
+it	t k ch e d y	6	rows	1	1	1	1	f104v.17.5	otkchedy	2 3 4	
+it	t l a i	4	rows	1	1	1	1	f115r.24.12	otlaiin	2 3	
+it	t o a l	4	rows	1	0	1	1	f67v2.7.1	toal	2 3	
+it	t o ch o l	5	rows	1	1	1	1	f24v.6.1	tochol	2 3	
+it	t o ch o n	5	rows	1	1	1	1	f29v.5.1	tochon	2 3	
+it	t o ch o r	5	rows	1	1	1	1	f2r.5.1	otochor	2 3	
+it	t o e e e d ch	7	rows	1	1	1	1	f86v3.29.1	toeeedchy	2 3 4 5	
+it	t o e e s	5	rows	1	0	1	1	f7r.6.2	qotoees	2 3 4	
+it	t o e e t	5	rows	1	0	1	1	f115v.41.6	qotoeetchy	2 3 4	
+it	t o e o p	5	rows	1	1	0	1	f67r2.41.1	ytoeopchey	2 3	
+it	t o l k a l	6	rows	1	0	1	1	f107v.16.8	tolkal	2 3 4	
+it	t y d a i	5	rows	1	1	1	1	f86v5.19.1	ycheeytydaiin	1 2 3 4	
+it	t y o k ch	5	rows	1	0	1	1	f16r.11.3	chotyokchy	2 3 4	
+it	t y q	3	rows	1	1	0	1	f82v.12.9	qoteytyqoky	2	2
+it	y ch a l	4	rows	1	0	0	1	f106v.42.1	pychal	1 2 3	
+it	y ch d a i	5	rows	1	0	0	1	f30r.12.8	ychdain	1 2 4	
+it	y ch e a i	5	rows	1	1	0	1	f107r.25.1	ycheain	1 2 3	
+it	y ch e e a l	6	rows	1	0	1	1	f115v.40.1	ycheealkaiin	1 2 3 4	
+it	y ch e e d a i	7	rows	1	1	1	1	f115v.30.1	ycheedaiin	1 2 3 4	
+it	y ch e e o l	6	rows	1	0	1	1	f113v.27.1	ycheeol	1 2 3 4	
+it	y ch e e o y	6	rows	1	1	1	1	f104r.9.1	ycheeoy	1 2 3 4	
+it	y ch e e t	5	rows	1	1	1	1	f68v2.4.4	ycheety	1 2 3 4	
+it	y ch e o a	5	rows	1	1	1	1	f106r.47.1	ycheoar	2 3	
+it	y ch e o ch	5	rows	1	1	1	1	f105r.32.1	ycheochy	2 3	
+it	y ch e o o	5	rows	1	1	0	1	f106r.39.1	ycheool	2 3	
+it	y ch k l	4	rows	1	0	1	1	f107r.37.1	ychkl	1 2 3	
+it	y ch o d a	5	rows	1	0	1	1	f51r.6.1	ychodaiin	1 2	
+it	y ch o e	4	rows	1	0	0	1	f18v.5.2	ychoees	1 2	
+it	y ch o k ch	5	rows	1	0	1	1	f16r.12.1	dychokchy	1 2	
+it	y ch o o	4	rows	1	1	0	1	f66v.1.3	ychoopy	1 2	
+it	y ch o p	4	rows	1	1	0	0	f5v.2.8	ychopordg	1 2	
+it	y ch o y	4	rows	1	1	1	1	f19v.6.1	ychoy	1 2	
+it	y ch y k	4	rows	1	1	1	1	f16r.2.1	ychykchy	2	2
+it	y d a l s	5	rows	1	1	1	1	f24v.2.1	ydals	1 4	
+it	y d e e d y	6	rows	1	0	1	1	f111r.21.9	kydeedy	2 3 4	
+it	y d o l	4	rows	1	1	1	1	f67r2.72.9	ydoly	2	2
+it	y d o r	4	rows	1	1	1	1	f16r.3.1	ydor	2	2
+it	y e e e s	5	rows	1	1	1	1	f44r.2.2	dyeees	1 2 3 4	
+it	y k a i p	5	rows	1	0	1	1	f95v2.2.11	ykaipy	1 3 4	
+it	y k a i r y	6	rows	1	0	0	1	f106v.22.9	shdykairy	1 3 4	
+it	y k ch e d a i	7	rows	1	0	0	1	f115v.45.1	ykchedain	2 3 4 6	
+it	y k ch e d o	6	rows	1	1	0	1	f104v.11.3	ykchedor	2 3 4	
+it	y k ch e o d a i	8	rows	1	1	0	1	f115v.4.1	ykcheodain	2 3 4 6 7	
+it	y k ch n	4	rows	1	0	1	1	f29v.9.7	ykchn	2 3	
+it	y k d a i	5	rows	1	1	1	1	f85r1.3.4	ykdair	1 2 4	
+it	y k d y	4	rows	1	1	1	1	f39r.16.5	ykdy	1 2	
+it	y k e e a l	6	rows	1	0	1	1	f86v6.12.1	ykeealar	1 2 3 4 5	
+it	y k e e o ch	6	rows	1	1	1	1	f115v.2.1	ykeeochody	1 2 3 4	
+it	y k e e o d a i	8	rows	1	1	0	1	f100r.13.5	ykeeodain	2 3 4 6 7	
+it	y k e e o d a m	8	rows	1	1	1	1	f48r.7.8	ykeeodam	1 2 3 4 6 7	
+it	y k e e o y	6	rows	1	0	1	1	f113v.1.8	cheykeeoy	1 2 3 4	
+it	y k e sh	4	rows	1	1	1	1	f86v5.31.9	ykeshy	2 3	
+it	y k o d a i	6	rows	1	0	1	1	f89v2.8.2	ykodair	1 2 4 5	
+it	y k o e	4	rows	1	0	1	1	f102v2.31.7	ykoear	2	2
+it	y l a i	4	rows	1	0	1	1	f76r.29.12	ylaiin	2 3	
+it	y l ch e d o	6	rows	1	0	0	1	f86v6.7.2	ylchedor	2 3 4	
+it	y l ch e d y	6	rows	1	0	1	1	f103v.27.3	okeeylchedy	2 3 4	
+it	y l d d	4	rows	1	1	0	1	f83r.26.6	qokylddy	1 2	
+it	y l o r	4	rows	1	0	1	1	f79v.23.5	okylor	2	2
+it	y o a l	4	rows	1	1	0	1	f106v.37.1	pyoaly	2 3	
+it	y o ch e d y	6	rows	1	0	1	1	f86v3.25.2	yochedy	2 3 4	
+it	y o ch o r	5	rows	1	1	1	1	f106r.17.1	yochor	2 3	
+it	y o e e s	5	rows	1	1	1	1	f51r.12.1	yoees	2 3 4	
+it	y o k e e d y	7	rows	1	0	0	1	f116r.44.1	syokeedy	1 3 4 5	
+it	y o k o r	5	rows	1	1	1	1	f37v.6.1	yokor	1 3	
+it	y o l sh	4	rows	1	0	1	1	f78r.33.4	yolsheey	2 3	
+it	y o m	3	rows	1	0	1	1	f114v.12.11	yom	2	2
+it	y o t e d y	6	rows	1	0	1	1	f48v.2.6	yotedy	2 3 4	
+it	y p ch a m	5	rows	1	1	1	1	f17r.9.5	chypcham	3	3
+it	y p ch e d d	6	rows	1	1	0	1	f105v.1.8	ypcheddy	3 4	
+it	y p ch e r y	6	rows	1	0	1	1	f86v5.4.1	ypchery	3 4	
+it	y r a l	4	rows	1	0	0	1	f67v2.6.1	ykyral	1 2	
+it	y r l	3	rows	1	0	1	1	f67r2.43.4	yrl	2	2
+it	y r sh	3	rows	1	0	1	1	f116r.34.6	yrshey	2	2
+it	y t a p y	5	rows	1	1	1	1	f86v3.7.3	ytapy	2 3	
+it	y t ch ch	4	rows	1	1	1	1	f93r.3.4	ytchchy	2 3	
+it	y t ch d a m	6	rows	1	0	1	1	f52r.5.8	ytchdam	2 3 4	
+it	y t e a m	5	rows	1	0	1	1	f3v.14.3	yteam	2 3	
+it	y t e e a y	6	rows	1	0	1	1	f1v.2.1	yteeay	2 3 4	
+it	y t e e e d y	7	rows	1	1	1	1	f86v3.32.3	yteeedy	2 3 4 5	
+it	y t e e e o d y	8	rows	1	1	1	1	f105r.5.3	yteeeody	2 3 4 5 6	
+it	y t e e o d a i	8	rows	1	0	0	1	f86v6.21.6	otyteeodain	2 3 4 6 7	
+it	y t e o d a m	7	rows	1	1	1	1	f87r.2.4	yteodam	2 3 5	
+it	y t e o o	5	rows	1	1	0	1	f67r2.26.1	yteoor	2 3	
+it	y t e o p	5	rows	1	0	1	1	f112r.42.9	oraryteop	2 3	
+it	y t o e	4	rows	1	1	0	1	f67r2.41.1	ytoeopchey	2	2
+it	y t y ch	4	rows	1	1	1	1	f14v.4.1	ytychy	2	2
+it	z	1	missing_sign	1	0	1	0	f17r.7.4	zepchy		

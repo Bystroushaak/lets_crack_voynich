@@ -1,0 +1,73 @@
+loc	variant	rule	n	text	separate
+f40r.5	original	plain	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	l	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	y	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	r	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	s	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	first	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	last	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	any	2	lokar qokar okar okol ol chedy qokchd ar ar or dam	l okar qokar okar ok ol ol chedy qokchd ar ar or dam|lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	original	min2	1	lokar qokar okar okol ol chedy qokchd ar ar or dam	lokar qokar okar okol ol chedy qokchd ar ar or dam
+f40r.5	moved	plain	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	l	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	y	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	r	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	s	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	first	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	last	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f40r.5	moved	any	1	lokar qokar okar okol ol chedy qokch dar ar or dam	l okar qokar okar ok ol ol chedy qokch dar ar or dam
+f40r.5	moved	min2	0	lokar qokar okar okol ol chedy qokch dar ar or dam	
+f80v.22	original	plain	1	ol chey dal	ol chey dal
+f80v.22	original	l	1	ol chey dal	ol chey dal
+f80v.22	original	y	1	ol chey dal	ol chey dal
+f80v.22	original	r	1	ol chey dal	ol chey dal
+f80v.22	original	s	1	ol chey dal	ol chey dal
+f80v.22	original	first	1	ol chey dal	ol chey dal
+f80v.22	original	last	1	ol chey dal	ol chey dal
+f80v.22	original	any	1	ol chey dal	ol chey dal
+f80v.22	original	min2	1	ol chey dal	ol chey dal
+f80v.22	moved	plain	0	o lchey dal	
+f80v.22	moved	l	0	o lchey dal	
+f80v.22	moved	y	0	o lchey dal	
+f80v.22	moved	r	0	o lchey dal	
+f80v.22	moved	s	0	o lchey dal	
+f80v.22	moved	first	1	o lchey dal	o lchey da l
+f80v.22	moved	last	1	o lchey dal	o lchey da l
+f80v.22	moved	any	1	o lchey dal	o lchey da l
+f80v.22	moved	min2	0	o lchey dal	
+f58v.31	original	plain	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	l	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	y	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	r	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	s	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	first	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	last	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	any	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	original	min2	1	chor kar okal qokeey	chor kar okal qokeey
+f58v.31	moved	plain	0	chork ar okal qokeey	
+f58v.31	moved	l	0	chork ar okal qokeey	
+f58v.31	moved	y	0	chork ar okal qokeey	
+f58v.31	moved	r	0	chork ar okal qokeey	
+f58v.31	moved	s	0	chork ar okal qokeey	
+f58v.31	moved	first	0	chork ar okal qokeey	
+f58v.31	moved	last	0	chork ar okal qokeey	
+f58v.31	moved	any	0	chork ar okal qokeey	
+f58v.31	moved	min2	0	chork ar okal qokeey	
+f108r.33	original	plain	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	l	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	y	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	r	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	s	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	first	2	okeol chdy okar okedy	ok eol chdy okar okedy|okeol chdy okar okedy
+f108r.33	original	last	1	okeol chdy okar okedy	okeol chdy okar okedy
+f108r.33	original	any	2	okeol chdy okar okedy	oke ol chdy okar okedy|okeol chdy okar okedy
+f108r.33	original	min2	3	okeol chdy okar okedy	oke ol chdy okar okedy|oke ol chdy okar okedy|okeol chdy okar okedy
+f108r.33	moved	plain	0	okeo lchdy okar okedy	
+f108r.33	moved	l	0	okeo lchdy okar okedy	
+f108r.33	moved	y	0	okeo lchdy okar okedy	
+f108r.33	moved	r	0	okeo lchdy okar okedy	
+f108r.33	moved	s	0	okeo lchdy okar okedy	
+f108r.33	moved	first	3	okeo lchdy okar okedy	ok eo lchdy okar o kedy|okeo lchdy okar o kedy|oke o lchdy okar o kedy
+f108r.33	moved	last	2	okeo lchdy okar okedy	oke o lchdy okar okedy|oke o lchdy okar okedy
+f108r.33	moved	any	1	okeo lchdy okar okedy	oke o lchdy okar okedy
+f108r.33	moved	min2	1	okeo lchdy okar okedy	okeo lchdy okar oke dy

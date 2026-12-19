@@ -1,0 +1,3721 @@
+src	phase	loc	index	firm	left	form	move	mark	rows
+zl	zero	f1r.5	3	1	y	chear	0	0	2>2
+zl	zero	f1r.7	6	0	oydar	sh	1	1	3>1
+zl	zero	f1r.16	9	0	chodaiin	sho	1	1	4>2
+zl	zero	f1r.17	3	0	tchey	chekain	1	0	2>4
+zl	zero	f1v.1	7	0	tchey	char	0	0	2>2
+zl	zero	f1v.2	2	0	yteey	char	0	0	2>2
+zl	zero	f1v.6	2	1	choky	chol	0	0	2>2
+zl	zero	f1v.8	9	0	chody	chol	0	0	2>2
+zl	zero	f2r.12	7	1	an	chan	1	0	3>2
+zl	zero	f2r.13	3	1	ykeey	chey	1	0	2>4
+zl	zero	f2v.7	6	1	chees	chr	0	0	1>1
+zl	zero	f3r.2	5	1	qotcham	cham	1	0	3>1
+zl	zero	f3r.4	2	1	schey	chor	0	0	2>2
+zl	zero	f3r.5	4	1	s	cham	0	0	1>1
+zl	zero	f3r.13	6	0	qokshey	cheody	0	0	2>2
+zl	zero	f3r.20	4	1	odaiin	chol	1	0	4>2
+zl	zero	f4r.1	5	0	ol	sheey	1	1	4>1
+zl	zero	f4v.10	5	0	chol	chokeody	1	0	4>1
+zl	zero	f4v.12	6	1	keey	shar	0	1	2>2
+zl	zero	f4v.12	7	0	shar	char	1	0	3>1
+zl	zero	f4v.13	5	1	chokody	shodaiin	1	1	2>4
+zl	zero	f4v.14	4	0	key	chtody	0	0	2>2
+zl	zero	f5v.5	7	1	dal	chol	0	0	2>2
+zl	zero	f6r.1	3	1	y	shol	0	1	2>2
+zl	zero	f6r.4	2	1	dar	cho	0	0	2>2
+zl	zero	f6v.1	3	0	sar	cheekar	0	0	2>2
+zl	zero	f6v.1	8	0	s	chear	0	0	1>1
+zl	zero	f6v.2	8	1	kchey	chor	0	0	2>2
+zl	zero	f6v.9	3	1	dal	chor	0	0	2>2
+zl	zero	f7r.3	3	1	cheodaiin	sheey	0	1	1>1
+zl	zero	f7r.7	7	1	shody	shol	0	1	2>2
+zl	zero	f7r.8	7	1	keey	choty	1	0	2>4
+zl	zero	f7v.6	3	1	sheod	sheodaiin	1	1	2>1
+zl	zero	f7v.8	4	0	cho	cheeody	0	0	2>2
+zl	zero	f8r.4	4	1	chor	sheey	0	1	1>1
+zl	zero	f8r.10	2	1	daiin	cheey	1	0	4>1
+zl	zero	f8r.11	7	0	tchody	chot	1	0	2>4
+zl	zero	f8r.17	4	1	qokar	chl	1	0	3>1 4>1
+zl	zero	f8r.18	6	1	daiin	chor	1	0	4>2
+zl	zero	f8r.18	7	1	chor	cha	0	0	1>1
+zl	zero	f8r.19	7	1	kaiin	shol	1	1	4>2
+zl	zero	f8v.2	5	1	sheaiin	shor	1	1	4>2
+zl	zero	f8v.3	6	1	chear	shol	0	1	2>2
+zl	zero	f8v.12	2	1	pchar	cho	0	0	2>2
+zl	zero	f8v.12	6	0	shear	chchotaiin	1	0	2>1
+zl	zero	f8v.12	7	0	chchotaiin	chal	1	0	1>2
+zl	zero	f8v.15	9	1	cheeky	chor	0	0	2>2
+zl	zero	f9r.5	2	1	daiin	chor	1	0	4>2
+zl	zero	f9v.7	2	0	qo	chol	0	0	2>2
+zl	zero	f10v.7	4	0	ky	chol	0	0	2>2
+zl	zero	f10v.7	5	0	chol	cheky	1	0	4>1
+zl	zero	f11v.6	4	0	qot	chor	0	0	2>2
+zl	zero	f13r.7	3	1	qoky	chol	0	0	2>2
+zl	zero	f13r.9	2	1	oldy	shey	1	1	2>4
+zl	zero	f13r.9	3	1	shey	chol	0	0	2>2
+zl	zero	f13v.6	6	1	oty	shor	0	1	2>2
+zl	zero	f13v.9	6	1	y	cho	0	0	2>2
+zl	zero	f14r.11	4	1	dy	shey	1	1	2>4
+zl	zero	f15r.3	5	1	daiin	chol	1	0	4>2
+zl	zero	f15v.4	3	1	choky	shol	0	1	2>2
+zl	zero	f15v.6	2	1	qotchey	choty	1	0	2>4
+zl	zero	f15v.8	6	1	oty	shol	0	1	2>2
+zl	zero	f16r.12	2	0	dy	cho	0	0	2>2
+zl	zero	f16r.13	4	1	dy	shey	1	1	2>4
+zl	zero	f16v.6	5	0	oty	chkar	0	0	2>2
+zl	zero	f16v.6	6	0	chkar	chol	0	0	2>2
+zl	zero	f16v.8	2	1	daiin	chol	1	0	4>2
+zl	zero	f16v.8	7	0	qot	char	0	0	1>1 2>2
+zl	zero	f16v.9	4	1	okaiin	chol	1	0	4>2
+zl	zero	f17r.11	4	1	okaiin	chol	1	0	4>2
+zl	zero	f17v.8	5	1	dy	choldaiin	0	0	2>2
+zl	zero	f17v.17	3	1	sar	she	0	1	2>2
+zl	zero	f18r.10	2	1	dar	shor	0	1	2>2
+zl	zero	f19r.7	2	0	qok	cho	0	0	2>2
+zl	zero	f19r.8	5	1	dal	chor	0	0	2>2
+zl	zero	f19v.9	3	1	oky	chor	0	0	2>2
+zl	zero	f19v.10	2	1	daiin	chor	1	0	4>2
+zl	zero	f20r.3	2	1	qoteey	cho	0	0	2>2
+zl	zero	f20r.3	4	1	chodaiin	sho	1	1	4>2
+zl	zero	f20r.6	4	1	qotol	cheey	1	0	4>1
+zl	zero	f20r.8	4	1	r	cheody	1	0	3>1 4>1
+zl	zero	f20r.13	4	0	chor	cheey	0	0	1>1
+zl	zero	f20v.4	4	1	aiin	shol	1	1	4>2
+zl	zero	f20v.8	3	1	choraly	sho	0	1	2>2
+zl	zero	f21r.1	9	0	otaiin	chan	1	0	4>2
+zl	zero	f21r.2	4	0	oky	sheaiin	1	1	2>4
+zl	zero	f21r.3	8	0	qokchey	chey	1	0	2>4
+zl	zero	f21r.6	6	0	ky	chol	0	0	2>2
+zl	zero	f21r.7	4	1	chokeody	cho	0	0	2>2
+zl	zero	f21r.9	2	1	okaiin	sho	1	1	4>2
+zl	zero	f21r.12	2	0	ykeey	chor	0	0	2>2
+zl	zero	f21r.12	3	1	chor	sheey	0	1	1>1
+zl	zero	f21v.3	6	1	choty	chor	0	0	2>2
+zl	zero	f21v.4	4	1	choty	chol	0	0	2>2
+zl	zero	f22r.5	6	1	daiin	chor	1	0	4>2
+zl	zero	f22v.9	3	1	shody	chol	0	0	2>2
+zl	zero	f23r.2	3	1	ar	chor	0	0	2>2
+zl	zero	f23v.5	3	1	chear	shor	0	1	2>2
+zl	zero	f24r.1	4	0	y	chor	0	0	2>2
+zl	zero	f24r.5	2	1	qodar	cho	0	0	2>2
+zl	zero	f24r.14	4	1	qod	char	0	0	2>2
+zl	zero	f24r.18	4	0	daiin	chol	1	0	4>2
+zl	zero	f26r.3	9	1	y	sheey	1	1	2>1
+zl	zero	f26r.8	2	1	daiin	shedy	1	1	4>1
+zl	zero	f26r.9	10	0	okeedy	cheky	1	0	2>1
+zl	zero	f26v.2	12	1	alys	chedy	0	0	1>1
+zl	zero	f26v.4	10	1	okeo	chekaiin	0	0	1>1
+zl	zero	f26v.6	3	1	keody	shedy	1	1	2>1
+zl	zero	f26v.6	11	1	chey	cheky	1	0	2>1
+zl	zero	f27r.1	3	1	shey	shoteo	1	1	2>4
+zl	zero	f27r.2	6	1	dar	shokyd	0	1	2>2
+zl	zero	f27r.4	3	1	chor	char	0	0	1>1
+zl	zero	f27r.7	2	1	kchey	chey	1	0	2>4
+zl	zero	f27r.12	3	1	cheokeey	chey	1	0	2>4
+zl	zero	f27v.1	4	1	cho	sho	0	1	2>2
+zl	zero	f27v.4	4	1	kcheed	chl	1	0	3>1
+zl	zero	f27v.5	2	0	qoky	sh	0	1	2>2
+zl	zero	f28r.2	8	1	dchar	chakod	1	0	4>1
+zl	zero	f28v.7	6	1	daiin	sho	1	1	4>2
+zl	zero	f29r.1	4	1	aiin	chep	1	0	4>2
+zl	zero	f29r.2	5	0	oky	cho	0	0	2>2
+zl	zero	f29r.2	8	0	chchoty	choky	1	0	2>4
+zl	zero	f29v.3	9	1	s	she	0	1	1>1
+zl	zero	f29v.9	6	1	ydaiin	cho	1	0	4>2
+zl	zero	f29v.10	3	1	okaiin	cho	1	0	4>2
+zl	zero	f30r.2	3	1	chey	chkeey	0	0	2>2
+zl	zero	f30r.2	8	1	shey	she	0	1	2>2
+zl	zero	f30r.3	2	0	chodaiin	cho	1	0	4>2
+zl	zero	f30r.3	4	0	ry	chey	1	0	2>4
+zl	zero	f30r.9	7	1	chor	cheky	0	0	1>1
+zl	zero	f30r.12	5	1	daiin	chkeaiin	1	0	4>1
+zl	zero	f30r.13	2	1	chodaiin	chtchey	1	0	4>2
+zl	zero	f30r.13	3	1	chtchey	chear	0	0	2>2
+zl	zero	f30v.4	3	1	daiin	chor	1	0	4>2
+zl	zero	f30v.9	3	1	chor	sheey	0	1	1>1
+zl	zero	f31r.4	7	0	ar	cheey	1	0	2>1 3>1 4>1
+zl	zero	f31r.4	9	0	keeol	chedy	1	0	4>1
+zl	zero	f31r.5	2	0	daiin	sheeody	1	1	4>2
+zl	zero	f31r.12	4	1	okedy	sheey	0	1	1>1
+zl	zero	f31r.14	3	1	or	chedy	1	0	4>1
+zl	zero	f31v.2	5	0	s	cheody	0	0	1>1
+zl	zero	f31v.10	2	0	dar	choar	0	0	2>2
+zl	zero	f32v.6	3	0	kchan	chol	1	0	4>2
+zl	zero	f33r.2	3	1	qokar	cheky	1	0	3>1 4>1
+zl	zero	f33r.3	3	1	y	cheky	1	0	2>1
+zl	zero	f33r.3	5	1	qokedy	shedy	1	1	2>1
+zl	zero	f33r.4	9	0	dar	cheedy	0	0	2>2
+zl	zero	f33r.4	10	0	cheedy	chkeey	0	0	2>2
+zl	zero	f33r.6	5	0	dy	chekar	0	0	2>2
+zl	zero	f33r.7	6	1	aiin	cheekaiin	1	0	4>2
+zl	zero	f33v.5	12	1	ykar	cheky	1	0	3>1
+zl	zero	f33v.6	6	1	chdy	chdy	1	0	2>4
+zl	zero	f33v.8	3	0	ar	sheey	1	1	2>1 3>1 4>1
+zl	zero	f33v.9	4	1	aiin	chor	1	0	4>2
+zl	zero	f34r.2	2	1	ytar	sheody	1	1	3>1
+zl	zero	f34r.5	2	1	qoteedy	shedy	1	1	2>1
+zl	zero	f34r.6	7	1	daiin	cheky	1	0	4>1
+zl	zero	f34r.11	2	1	qokeey	sh	0	1	2>2
+zl	zero	f34r.13	8	1	qokchdy	chor	0	0	2>2
+zl	zero	f34r.14	10	0	qokal	chedy	0	0	1>1
+zl	zero	f34r.15	3	1	chekar	cheky	1	0	2>1 3>1
+zl	zero	f34r.15	4	1	cheky	shek	0	1	2>2
+zl	zero	f34v.4	3	1	chekal	shedy	1	1	2>1 3>1
+zl	zero	f34v.4	8	1	qoldar	chedy	1	0	3>1
+zl	zero	f34v.5	8	0	kair	chedy	1	0	4>1
+zl	zero	f34v.5	11	0	chekaly	chalky	0	0	2>2
+zl	zero	f34v.6	2	0	pchedar	shear	0	1	1>1
+zl	zero	f34v.6	7	1	ypchdaiin	chedy	0	0	1>1
+zl	zero	f34v.7	3	1	chedy	chey	1	0	2>4
+zl	zero	f34v.8	9	1	oldar	chdar	0	0	2>2
+zl	zero	f34v.9	6	1	kchdy	chedy	1	0	2>1
+zl	zero	f34v.9	8	1	qokedy	chdy	1	0	2>4
+zl	zero	f34v.11	7	0	okal	shedy	1	1	3>1 4>1
+zl	zero	f35r.10	6	1	r	chl	1	0	3>1 4>1
+zl	zero	f36v.12	4	0	oty	chd	1	0	2>4
+zl	zero	f36v.13	2	1	oky	she	0	1	2>2
+zl	zero	f37r.2	8	0	qokaiin	sho	1	1	4>2
+zl	zero	f38v.2	4	0	key	sho	0	1	2>2
+zl	zero	f38v.5	3	1	daiin	chol	1	0	4>2
+zl	zero	f39r.3	2	1	qokalchdy	chekaiin	1	0	2>1
+zl	zero	f39r.3	9	0	ar	cheey	1	0	2>1 3>1 4>1
+zl	zero	f39r.4	9	1	ordy	chees	1	0	2>4
+zl	zero	f39r.7	2	1	dchdar	chedy	0	0	1>1
+zl	zero	f39r.7	3	1	chedy	cholal	0	0	2>2
+zl	zero	f39r.8	4	1	qokaiin	chkeey	1	0	4>2
+zl	zero	f39r.10	2	1	pchdar	shedy	1	1	2>1
+zl	zero	f39r.13	5	1	qokaiin	chor	1	0	4>2
+zl	zero	f39r.14	6	1	daiin	chedy	1	0	4>1
+zl	zero	f39r.14	10	1	otal	chdam	1	0	3>1
+zl	zero	f39v.2	4	0	kar	chol	0	0	2>2
+zl	zero	f39v.3	2	1	daiin	chor	1	0	4>2
+zl	zero	f39v.4	3	1	okeey	chody	0	0	1>1
+zl	zero	f39v.5	3	1	or	sheky	1	1	4>1
+zl	zero	f39v.10	10	1	ar	sheedy	0	1	2>2
+zl	zero	f39v.11	5	1	qokar	chl	1	0	3>1 4>1
+zl	zero	f39v.14	4	1	okaiin	cholody	1	0	4>2
+zl	zero	f41r.7	8	1	qokedy	chedy	1	0	2>1
+zl	zero	f41r.10	2	0	sshok	shedy	1	1	3>1
+zl	zero	f41v.3	5	1	aiin	shekey	1	1	4>2
+zl	zero	f42r.7	5	1	shotaiin	cham	1	0	4>1
+zl	zero	f42r.11	3	1	cho	chody	1	0	2>1
+zl	zero	f42r.11	5	0	daiin	shol	1	1	4>2
+zl	zero	f42r.12	5	1	chokaiin	choeky	1	0	4>2
+zl	zero	f42r.14	3	1	kshey	choty	1	0	2>4
+zl	zero	f42v.3	5	1	oky	chol	0	0	2>2
+zl	zero	f42v.11	5	1	kchol	cheal	1	0	4>1
+zl	zero	f42v.15	2	1	chokey	chol	0	0	2>2
+zl	zero	f43r.3	4	0	oty	she	0	1	2>2
+zl	zero	f43r.4	9	0	kalchdy	cholky	0	0	2>2
+zl	zero	f43r.5	2	0	ykar	chedy	1	0	3>1
+zl	zero	f43r.5	3	0	chedy	shekody	0	1	2>2
+zl	zero	f43r.7	7	1	okedy	chdy	1	0	1>4
+zl	zero	f43r.8	3	1	chedy	cheody	0	0	2>2
+zl	zero	f43r.11	7	0	oteedy	shdy	1	1	2>4
+zl	zero	f43r.12	4	0	qokol	shedy	1	1	4>1
+zl	zero	f43v.3	7	1	oky	chdy	1	0	2>4
+zl	zero	f43v.6	4	0	qokedal	shedy	0	1	1>1
+zl	zero	f43v.8	4	1	oteody	chedy	1	0	4>1
+zl	zero	f43v.11	5	0	yteey	cheody	0	0	2>2
+zl	zero	f43v.11	11	0	chdy	choty	1	0	2>4
+zl	zero	f43v.14	4	1	okeedy	chedal	1	0	2>4
+zl	zero	f43v.16	7	1	qoky	chey	1	0	2>4
+zl	zero	f44r.5	4	0	qoteey	char	0	0	2>2
+zl	zero	f44r.5	6	1	cheeky	sheey	1	1	2>1
+zl	zero	f44r.10	6	1	choky	choky	1	0	2>4
+zl	zero	f44r.10	7	1	choky	chol	0	0	2>2
+zl	zero	f44v.2	7	1	daiin	shol	1	1	4>2
+zl	zero	f44v.4	6	1	shky	sho	0	1	2>2
+zl	zero	f44v.8	4	1	odaiin	shol	1	1	4>2
+zl	zero	f45r.1	4	1	oty	shey	1	1	2>4
+zl	zero	f45r.2	6	1	qokaiin	chol	1	0	4>2
+zl	zero	f46r.2	10	0	sheet	shedy	0	1	1>1
+zl	zero	f46r.3	2	1	daiin	shor	1	1	4>2
+zl	zero	f46r.4	2	1	tshedar	chol	0	0	2>2
+zl	zero	f46r.5	6	1	chdy	shky	1	1	2>4
+zl	zero	f46r.6	3	1	dytedy	shee	0	1	2>2
+zl	zero	f46r.6	12	1	dykedy	chdam	1	0	2>1
+zl	zero	f46r.8	6	1	shdy	chky	1	0	2>4
+zl	zero	f46r.9	2	1	tshdy	shdy	1	1	2>4
+zl	zero	f46r.13	3	0	akaiin	shol	1	1	3>2
+zl	zero	f46r.14	7	1	dam	chdam	1	0	4>1
+zl	zero	f46v.4	8	1	tar	cham	1	0	3>1
+zl	zero	f46v.5	2	1	lodaiin	shedy	1	1	4>1
+zl	zero	f46v.5	4	1	qokedy	chdy	1	0	2>4
+zl	zero	f46v.5	8	1	daiin	chedy	1	0	4>1
+zl	zero	f46v.6	6	1	qotedy	sheedy	0	1	2>2
+zl	zero	f46v.7	4	0	dam	ched	1	0	4>1
+zl	zero	f46v.12	3	1	aly	chdam	1	0	2>1
+zl	zero	f46v.13	2	1	ykar	chedy	1	0	3>1
+zl	zero	f47r.6	7	1	aiin	shol	1	1	4>2
+zl	zero	f47v.4	2	1	qotol	sheey	1	1	4>1
+zl	zero	f48r.6	8	0	otal	ched	1	0	3>1
+zl	zero	f48v.3	7	1	chody	chedy	1	0	2>1 4>1
+zl	zero	f48v.6	14	0	tar	chedy	1	0	3>1
+zl	zero	f48v.8	2	1	oteody	chkey	1	0	4>1
+zl	zero	f48v.9	5	1	otchedy	cheky	1	0	2>1
+zl	zero	f49r.1	3	1	dy	shor	0	1	2>2
+zl	zero	f49r.6	3	0	or	sheees	1	1	4>1
+zl	zero	f49r.7	2	1	qokeor	cheey	1	0	4>1
+zl	zero	f49r.17	4	0	chey	chey	1	0	2>4
+zl	zero	f49r.18	4	1	od	cho	0	0	2>2
+zl	zero	f49r.19	3	1	r	cheey	1	0	3>1 4>1
+zl	zero	f49v.40	4	1	daiin	chol	1	0	4>2
+zl	zero	f49v.44	2	1	chokaiin	cho	1	0	4>2
+zl	zero	f49v.48	3	1	chey	chor	0	0	2>2
+zl	zero	f49v.48	5	1	chokaly	chor	0	0	2>2
+zl	zero	f49v.52	3	1	r	cheey	1	0	3>1 4>1
+zl	zero	f50r.3	3	1	kar	sheedy	0	1	2>2
+zl	zero	f50r.4	3	0	qokas	chedy	1	0	4>1
+zl	zero	f50r.7	6	1	otal	she	1	1	3>1
+zl	zero	f50v.2	4	1	okaiin	shedy	1	1	4>1
+zl	zero	f50v.2	9	1	keody	cheey	1	0	2>1
+zl	zero	f50v.5	9	1	chedy	chkedy	0	0	2>2
+zl	zero	f50v.6	10	1	otar	chkeey	0	0	2>2
+zl	zero	f51r.4	4	1	okol	cheody	1	0	4>1
+zl	zero	f51r.10	6	1	kchey	shol	0	1	2>2
+zl	zero	f51v.7	4	1	qokcheody	cho	0	0	2>2
+zl	zero	f51v.11	2	1	ycheoky	sheey	1	1	2>1
+zl	zero	f51v.11	4	1	ykeey	chey	1	0	2>4
+zl	zero	f51v.12	3	0	daiin	cho	1	0	4>2
+zl	zero	f52r.2	2	1	oty	shor	0	1	2>2
+zl	zero	f52r.5	2	1	oky	chor	0	0	2>2
+zl	zero	f52r.6	2	1	daiin	shedaiin	1	1	4>1
+zl	zero	f52r.8	2	0	or	cheey	1	0	4>1
+zl	zero	f52r.8	7	0	s	cheey	0	0	1>1
+zl	zero	f52v.2	2	1	ytchey	chol	0	0	2>2
+zl	zero	f52v.11	2	1	daiin	shor	1	1	4>2
+zl	zero	f53r.2	5	0	cho	she	0	1	2>2
+zl	zero	f53r.6	8	1	ykchdy	chees	1	0	2>4
+zl	zero	f53v.11	4	0	chear	sheod	1	1	2>1 3>1
+zl	zero	f54r.5	2	1	sar	sh	0	1	2>2
+zl	zero	f54r.7	3	1	s	sheey	0	1	1>1
+zl	zero	f54r.7	7	1	or	cheey	1	0	4>1
+zl	zero	f54v.1	2	1	pcheodar	chpal	1	0	3>1
+zl	zero	f54v.3	4	1	oky	cham	1	0	2>1
+zl	zero	f54v.3	5	1	cham	chody	1	0	3>1
+zl	zero	f54v.4	2	0	dar	chor	0	0	2>2
+zl	zero	f54v.4	3	1	chor	cheky	0	0	1>1
+zl	zero	f54v.4	4	1	cheky	chol	0	0	2>2
+zl	zero	f54v.4	7	1	chody	chol	0	0	2>2
+zl	zero	f54v.13	2	0	y	chol	0	0	2>2
+zl	zero	f54v.16	2	1	daiin	chol	1	0	4>2
+zl	zero	f55r.3	6	1	chky	chdy	1	0	2>4
+zl	zero	f55r.12	7	1	okaiin	chelal	1	0	4>2
+zl	zero	f55v.3	6	0	al	chedy	1	0	3>1 4>1
+zl	zero	f55v.5	7	1	daiin	chedy	1	0	4>1
+zl	zero	f55v.12	3	0	ar	cheky	1	0	2>1 3>1 4>1
+zl	zero	f56r.2	7	0	choty	shokaiin	1	1	2>4
+zl	zero	f56r.3	6	1	qokeey	chokeey	1	0	2>1
+zl	zero	f56r.4	2	0	qot	chor	0	0	2>2
+zl	zero	f56v.3	2	1	ochey	chol	0	0	2>2
+zl	zero	f57r.3	4	1	qokeody	sheey	1	1	2>1 4>1
+zl	zero	f57r.3	7	1	cheody	cheeody	0	0	2>2
+zl	zero	f57r.3	8	1	cheeody	cheekeody	1	0	2>4
+zl	zero	f57r.4	7	1	okeeody	chteody	0	0	2>2
+zl	zero	f57r.4	8	1	chteody	cheody	0	0	2>2
+zl	zero	f57r.9	9	1	daiin	chedy	1	0	4>1
+zl	zero	f57r.10	3	1	kedy	shedaiin	1	1	2>1
+zl	zero	f65v.4	3	0	otar	shedy	1	1	2>1 4>1
+zl	zero	f65v.4	5	1	yteey	sheody	0	1	2>2
+zl	zero	f65v.5	6	1	choky	chokeody	1	0	2>1
+zl	zero	f65v.6	3	0	ytchey	sh	0	1	2>2
+zl	zero	f66v.3	9	1	otal	chody	1	0	3>1
+zl	zero	f66v.3	10	1	chody	cheky	1	0	2>1 4>1
+zl	zero	f66v.4	10	0	dal	chekal	0	0	2>2
+zl	zero	f66v.5	4	1	qokedy	chokal	0	0	2>2
+zl	zero	f66v.6	2	1	tchod	sheody	1	1	3>1
+zl	zero	f66v.6	8	1	keody	chepar	0	0	2>2
+zl	zero	f66v.9	2	1	pody	sheody	0	1	2>2
+zl	zero	f66v.9	4	1	chpadar	sheey	1	1	4>1
+zl	zero	f66v.11	3	1	aiin	shekeod	1	1	4>2
+zl	zero	f66v.11	8	0	otar	chedy	1	0	2>1 4>1
+zl	zero	f66v.12	3	1	okedy	cheky	0	0	1>1
+zl	zero	f66v.12	5	1	dal	chekal	0	0	2>2
+zl	zero	f66v.12	10	1	dar	chkchody	0	0	2>2
+zl	zero	f67r1.4	9	0	ar	cheey	1	0	2>1 3>1 4>1
+zl	zero	f68r1.2	5	1	cheey	cheeteey	1	0	2>4
+zl	zero	f68r1.3	4	1	qocheey	chokal	0	0	2>2
+zl	zero	f68r2.1	3	1	chor	sheal	0	1	1>1
+zl	zero	f68v3.1	10	0	chey	shodaiin	1	1	2>4
+zl	zero	f68v3.2	8	0	chal	sheey	1	1	3>1 4>1
+zl	zero	f68v3.2	14	0	chor	cheoty	0	0	1>1
+zl	zero	f68v3.3	5	1	chor	cheky	0	0	1>1
+zl	zero	f68v2.1	6	1	ykeody	shdy	1	1	2>4
+zl	zero	f68v2.1	7	1	shdy	shot	1	1	2>4
+zl	zero	f69r.1	5	1	chey	shey	1	1	2>4
+zl	zero	f69r.2	10	1	otol	cham	1	0	3>1
+zl	zero	f70r2.1	4	1	chkey	shep	0	1	2>2
+zl	zero	f70r2.12	2	1	qokal	shkal	0	1	1>1
+zl	zero	f70r2.13	7	0	chdy	cham	1	0	2>1
+zl	zero	f75r.1	7	0	qotar	shedy	1	1	3>1 4>1
+zl	zero	f75r.3	6	1	kain	sheeky	1	1	4>2
+zl	zero	f75r.4	7	1	dy	shey	1	1	2>4
+zl	zero	f75r.11	8	1	okar	shedy	1	1	3>1 4>1
+zl	zero	f75r.12	7	1	ol	cheey	1	0	4>1
+zl	zero	f75r.12	8	1	cheey	shey	1	1	2>4
+zl	zero	f75r.15	8	0	or	shedy	1	1	4>1
+zl	zero	f75r.16	9	1	qokain	chedy	1	0	4>1
+zl	zero	f75r.17	2	1	pchedar	shepchy	0	1	1>1
+zl	zero	f75r.18	4	1	qol	shedy	0	1	1>1
+zl	zero	f75r.20	2	0	ry	shey	1	1	2>4
+zl	zero	f75r.22	4	1	qokain	chedy	1	0	4>1
+zl	zero	f75r.22	8	1	kar	chedy	1	0	2>1 3>1
+zl	zero	f75r.29	11	1	qokeedy	chedy	1	0	2>1
+zl	zero	f75r.30	6	0	qokain	cheky	1	0	4>1
+zl	zero	f75r.31	5	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f75r.32	9	0	qotar	shedy	1	1	3>1 4>1
+zl	zero	f75r.40	4	1	qokain	shedy	1	1	4>1
+zl	zero	f75r.46	8	0	otol	chedy	1	0	3>1
+zl	zero	f75v.10	2	1	qokeed	chedy	1	0	4>1
+zl	zero	f75v.15	8	1	qokar	chedy	1	0	3>1 4>1
+zl	zero	f75v.38	10	0	okar	sheky	1	1	3>1 4>1
+zl	zero	f75v.40	11	0	ol	sheey	1	1	4>1
+zl	zero	f75v.41	12	0	qol	cheey	0	0	1>1
+zl	zero	f75v.41	13	1	cheey	chl	0	0	2>2
+zl	zero	f75v.44	6	1	ol	chedy	1	0	4>1
+zl	zero	f75v.44	8	1	qol	chedy	0	0	1>1
+zl	zero	f75v.47	6	1	ol	shedy	1	1	4>1
+zl	zero	f75v.48	2	0	qokear	chedy	1	0	3>1
+zl	zero	f76r.2	8	1	qokeor	shedy	1	1	4>1
+zl	zero	f76r.3	6	1	okedy	shky	1	1	1>4
+zl	zero	f76r.3	12	0	ol	chedy	1	0	4>1
+zl	zero	f76r.5	13	0	qokal	chdam	0	0	1>1
+zl	zero	f76r.6	8	1	qokedy	sheey	1	1	2>1
+zl	zero	f76r.8	6	1	qokeey	shedy	1	1	2>1
+zl	zero	f76r.11	4	1	oteedy	chedy	1	0	2>1
+zl	zero	f76r.12	12	0	ar	shedy	1	1	2>1 3>1 4>1
+zl	zero	f76r.13	12	0	kal	chedy	1	0	3>1 4>1
+zl	zero	f76r.19	5	1	qokeey	chedy	1	0	2>1
+zl	zero	f76r.19	7	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f76r.20	3	1	qo	chedy	1	0	2>1 3>1
+zl	zero	f76r.21	7	0	ot	shedy	1	1	2>1 3>1
+zl	zero	f76r.23	3	1	qokedy	chedy	1	0	2>1
+zl	zero	f76r.23	4	1	chedy	chedy	1	0	2>1
+zl	zero	f76r.25	8	1	ky	chey	1	0	2>4
+zl	zero	f76r.29	2	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f76r.29	5	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f76r.32	13	1	rain	chedy	1	0	4>1
+zl	zero	f76r.33	4	1	kal	shedy	1	1	3>1 4>1
+zl	zero	f76r.33	15	0	ol	sheey	1	1	4>1
+zl	zero	f76r.34	7	1	shey	shedy	1	1	2>1
+zl	zero	f76r.35	9	1	otar	chedy	1	0	2>1 4>1
+zl	zero	f76r.36	2	1	qokal	shedy	0	1	1>1
+zl	zero	f76r.42	9	1	qotal	shedy	1	1	4>1
+zl	zero	f76r.43	6	1	sheeoldy	chol	0	0	2>2
+zl	zero	f76r.44	8	0	ol	shedy	1	1	4>1
+zl	zero	f76r.45	2	0	y	shedy	1	1	2>1
+zl	zero	f76r.46	9	1	okar	chedy	1	0	3>1 4>1
+zl	zero	f76r.47	5	0	aiin	sheey	1	1	4>1
+zl	zero	f76r.49	4	1	oky	shol	0	1	2>2
+zl	zero	f76r.49	9	0	kar	chedy	1	0	2>1 3>1
+zl	zero	f76r.52	8	1	okar	shedy	1	1	3>1 4>1
+zl	zero	f76r.53	3	1	qol	shedy	0	1	1>1
+zl	zero	f76r.53	7	1	chal	shed	1	1	3>1 4>1
+zl	zero	f76r.53	11	1	okal	chedyl	1	0	3>1 4>1
+zl	zero	f76r.54	3	0	or	chedy	1	0	4>1
+zl	zero	f76r.56	3	1	ol	shedy	1	1	4>1
+zl	zero	f76v.2	6	1	okor	shedy	1	1	4>1
+zl	zero	f76v.3	4	1	oteedy	chedaiin	1	0	2>1
+zl	zero	f76v.5	9	0	okedy	chedy	0	0	1>1
+zl	zero	f76v.11	8	1	oteedy	shedy	1	1	2>1
+zl	zero	f76v.11	10	1	qokedy	shedam	0	1	2>2
+zl	zero	f76v.12	6	0	qotal	chedy	1	0	4>1
+zl	zero	f76v.12	10	0	qokol	chedy	1	0	4>1
+zl	zero	f76v.13	7	1	qoteedy	chedy	1	0	2>1
+zl	zero	f76v.15	4	1	chedal	chedy	1	0	2>1
+zl	zero	f76v.16	5	1	qokedy	shedy	1	1	2>1
+zl	zero	f76v.18	6	1	qokedy	chol	0	0	2>2
+zl	zero	f76v.19	5	1	otar	shedy	1	1	2>1 4>1
+zl	zero	f76v.22	4	1	qotedy	chey	1	0	2>4
+zl	zero	f76v.22	9	1	qokedy	chedy	1	0	2>1
+zl	zero	f76v.22	11	0	lal	chedy	1	0	3>1
+zl	zero	f76v.29	2	1	sar	sheedy	0	1	2>2
+zl	zero	f76v.30	8	1	chkaiin	sheky	1	1	4>1
+zl	zero	f76v.31	10	1	qotar	chedy	1	0	3>1 4>1
+zl	zero	f76v.32	6	1	qokaiin	chedy	1	0	4>1
+zl	zero	f76v.34	3	1	okeedy	chedy	1	0	2>1
+zl	zero	f76v.38	3	0	chedy	shedy	1	1	2>1
+zl	zero	f76v.39	4	1	qokaiin	shedy	1	1	4>1
+zl	zero	f76v.40	5	1	daiin	shedy	1	1	4>1
+zl	zero	f76v.40	8	1	qokaiin	cheedy	1	0	4>2
+zl	zero	f76v.41	3	1	shey	chedy	1	0	2>1
+zl	zero	f76v.41	5	1	qokedy	chedy	1	0	2>1
+zl	zero	f76v.41	9	1	aiin	shedy	1	1	4>1
+zl	zero	f77r.11	3	1	qokaiin	shedy	1	1	4>1
+zl	zero	f77r.11	5	1	chol	shedy	1	1	4>1
+zl	zero	f77r.11	9	1	oteedy	cham	1	0	2>1
+zl	zero	f77r.12	4	0	qodeedy	chedaiin	1	0	2>1
+zl	zero	f77r.12	5	0	chedaiin	chedy	0	0	1>1
+zl	zero	f77r.12	6	1	chedy	shedaiin	1	1	2>1
+zl	zero	f77r.13	6	0	tedy	chedy	1	0	2>1
+zl	zero	f77r.14	6	1	qokaiin	shedy	1	1	4>1
+zl	zero	f77r.15	2	1	qokeedy	shedy	1	1	2>1
+zl	zero	f77r.15	4	1	qotol	shedy	1	1	4>1
+zl	zero	f77r.16	5	1	qokaiin	shedy	1	1	4>1
+zl	zero	f77r.17	4	1	qokedy	sheed	0	1	2>2
+zl	zero	f77r.18	2	1	daiin	cheedy	1	0	4>2
+zl	zero	f77r.20	6	1	qokain	sheey	1	1	4>1
+zl	zero	f77r.21	2	1	chedaiin	shedy	0	1	1>1
+zl	zero	f77r.21	6	1	qokeey	chedy	1	0	2>1
+zl	zero	f77r.21	7	1	chedy	shear	0	1	2>2
+zl	zero	f77r.22	8	1	chedaiin	cheey	0	0	1>1
+zl	zero	f77r.23	3	1	qokaiin	chedy	1	0	4>1
+zl	zero	f77r.23	7	1	qokeedy	chedy	1	0	2>1
+zl	zero	f77r.25	3	0	qokar	shedy	1	1	3>1 4>1
+zl	zero	f77r.25	5	1	qokal	shedar	0	1	1>1
+zl	zero	f77r.27	4	1	okaiin	shedy	1	1	4>1
+zl	zero	f77r.33	2	1	daiin	chedy	1	0	4>1
+zl	zero	f77r.34	2	1	qokaiin	shedy	1	1	4>1
+zl	zero	f77r.35	3	1	okaiin	chedy	1	0	4>1
+zl	zero	f77r.35	5	1	qokain	sheedy	1	1	4>2
+zl	zero	f77r.35	7	1	qokaiin	chedaiin	1	0	4>1
+zl	zero	f77r.35	8	1	chedaiin	chealy	0	0	1>1
+zl	zero	f77r.37	5	1	qokain	cheedy	1	0	4>2
+zl	zero	f77r.37	6	1	cheedy	cheey	1	0	2>1
+zl	zero	f77r.43	2	0	d	chee	1	0	3>1
+zl	zero	f77r.44	6	1	qokear	cheey	1	0	3>1
+zl	zero	f77v.8	2	1	qokeeey	shedy	1	1	2>1
+zl	zero	f77v.9	11	0	qokedy	chedy	1	0	2>1
+zl	zero	f77v.10	7	1	qokal	chedy	0	0	1>1
+zl	zero	f77v.10	10	1	qol	shedy	0	1	1>1
+zl	zero	f77v.11	6	1	qokal	chedy	0	0	1>1
+zl	zero	f77v.12	5	1	okal	chedy	1	0	3>1 4>1
+zl	zero	f77v.12	7	1	qokal	shedy	0	1	1>1
+zl	zero	f77v.13	9	1	qokal	chedy	0	0	1>1
+zl	zero	f77v.14	8	0	or	cheey	1	0	4>1
+zl	zero	f77v.16	4	1	okaiin	shedy	1	1	4>1
+zl	zero	f77v.17	3	0	qol	shedy	0	1	1>1
+zl	zero	f77v.20	5	0	qokal	shed	0	1	1>1
+zl	zero	f77v.22	3	1	qol	chedy	0	0	1>1
+zl	zero	f77v.23	4	1	ol	shedy	1	1	4>1
+zl	zero	f77v.25	7	1	dal	sheedy	0	1	2>2
+zl	zero	f77v.30	3	1	ol	sheey	1	1	4>1
+zl	zero	f77v.30	9	1	daiin	chedy	1	0	4>1
+zl	zero	f77v.33	2	1	qokaiin	cheky	1	0	4>1
+zl	zero	f77v.33	4	1	rar	chedy	1	0	2>1 3>1
+zl	zero	f77v.36	3	1	qokal	shedy	0	1	1>1
+zl	zero	f77v.37	5	0	qokain	cheey	1	0	4>1
+zl	zero	f77v.39	6	1	qokal	shedy	0	1	1>1
+zl	zero	f78r.4	3	1	qokedy	shedy	1	1	2>1
+zl	zero	f78r.8	5	1	qokedy	shedy	1	1	2>1
+zl	zero	f78r.8	7	1	ykedy	shedy	1	1	2>1
+zl	zero	f78r.9	6	1	qokain	chedy	1	0	4>1
+zl	zero	f78r.21	3	1	qokain	cheeky	1	0	4>2
+zl	zero	f78r.26	5	0	or	shedy	1	1	4>1
+zl	zero	f78r.31	5	0	otal	shedy	1	1	3>1
+zl	zero	f78r.32	4	1	qokain	chedy	1	0	4>1
+zl	zero	f78r.35	5	1	qokain	cheeky	1	0	4>2
+zl	zero	f78r.38	6	1	aiin	chedy	1	0	4>1
+zl	zero	f78v.6	4	0	or	cheey	1	0	4>1
+zl	zero	f78v.7	3	0	y	shedy	1	1	2>1
+zl	zero	f78v.11	2	1	qol	chedy	0	0	1>1
+zl	zero	f78v.13	6	1	qol	chedy	0	0	1>1
+zl	zero	f78v.14	3	1	qol	shedy	0	1	1>1
+zl	zero	f78v.14	6	0	okol	chedy	1	0	4>1
+zl	zero	f78v.16	3	0	r	shedy	1	1	3>1 4>1
+zl	zero	f78v.19	4	1	chedar	shedy	1	1	2>1 4>1
+zl	zero	f78v.20	5	0	op	chedy	1	0	4>1
+zl	zero	f78v.21	7	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f78v.22	4	1	ol	shedy	1	1	4>1
+zl	zero	f78v.22	9	0	ol	chedy	1	0	4>1
+zl	zero	f78v.23	2	1	qol	chedy	0	0	1>1
+zl	zero	f78v.23	7	0	ol	shedy	1	1	4>1
+zl	zero	f78v.24	8	1	kshdy	shol	0	1	2>2
+zl	zero	f78v.25	9	1	ol	sham	1	1	4>1
+zl	zero	f78v.26	6	1	ol	shedy	1	1	4>1
+zl	zero	f78v.27	3	1	kar	shr	1	1	2>1 3>1
+zl	zero	f78v.27	9	1	ol	chedy	1	0	4>1
+zl	zero	f78v.29	4	1	qol	chedy	0	0	1>1
+zl	zero	f78v.29	10	1	ol	shedy	1	1	4>1
+zl	zero	f79r.1	5	1	or	shek	1	1	4>1
+zl	zero	f79r.1	9	0	otal	shedy	1	1	3>1
+zl	zero	f79r.2	7	0	qol	sheey	0	1	1>1
+zl	zero	f79r.3	7	0	y	chey	1	0	2>4
+zl	zero	f79r.5	2	1	qokal	shedy	0	1	1>1
+zl	zero	f79r.7	6	1	ol	cheey	1	0	4>1
+zl	zero	f79r.8	4	1	qokal	shed	0	1	1>1
+zl	zero	f79r.14	6	1	qol	cheey	0	0	1>1
+zl	zero	f79r.14	7	1	cheey	chey	1	0	2>4
+zl	zero	f79r.15	4	1	qokal	chedy	0	0	1>1
+zl	zero	f79r.16	6	1	otal	sheey	1	1	3>1
+zl	zero	f79r.19	3	1	cheey	chol	0	0	2>2
+zl	zero	f79r.20	2	1	y	shal	0	1	2>2
+zl	zero	f79r.20	4	0	y	chedar	0	0	2>2
+zl	zero	f79r.22	3	0	dal	sheedy	0	1	2>2
+zl	zero	f79r.25	6	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f79r.27	2	1	qokeedy	sheey	1	1	2>1
+zl	zero	f79r.27	4	1	kas	cheey	0	0	1>1
+zl	zero	f79r.30	2	0	y	shedy	1	1	2>1
+zl	zero	f79r.33	2	1	daiin	shedy	1	1	4>1
+zl	zero	f79r.33	6	1	oteedy	chey	1	0	2>4
+zl	zero	f79r.36	4	1	ol	cheey	1	0	4>1
+zl	zero	f79r.37	4	0	ol	sheey	1	1	4>1
+zl	zero	f79r.40	2	0	y	shedy	1	1	2>1
+zl	zero	f79r.41	2	1	qokain	shedy	1	1	4>1
+zl	zero	f79r.41	8	1	ol	chedy	1	0	4>1
+zl	zero	f79r.42	3	0	okaio	chedy	0	0	1>1
+zl	zero	f79r.43	2	0	y	shey	1	1	2>4
+zl	zero	f79r.43	9	1	ar	cheedy	0	0	2>2
+zl	zero	f79v.3	4	0	qokain	sheedy	1	1	4>2
+zl	zero	f79v.6	6	1	qokain	chedy	1	0	4>1
+zl	zero	f79v.6	8	0	ol	shedy	1	1	4>1
+zl	zero	f79v.9	3	1	ol	sheey	1	1	4>1
+zl	zero	f79v.17	2	1	qol	sheey	0	1	1>1
+zl	zero	f79v.18	2	1	qokain	sheey	1	1	4>1
+zl	zero	f79v.20	9	1	oty	shey	1	1	2>4
+zl	zero	f79v.30	2	1	qokain	sheeky	1	1	4>2
+zl	zero	f79v.33	9	0	qoky	chey	1	0	2>4
+zl	zero	f79v.38	4	1	okeedy	shedy	1	1	2>1
+zl	zero	f79v.39	3	1	ykeey	sheey	1	1	2>1
+zl	zero	f79v.42	3	1	qokain	sheky	1	1	4>1
+zl	zero	f81r.1	3	1	qokedy	shol	0	1	2>2
+zl	zero	f81r.2	7	0	otar	chedy	1	0	2>1 4>1
+zl	zero	f81r.3	6	0	ol	chedy	1	0	4>1
+zl	zero	f81r.3	8	0	okar	shedy	1	1	3>1 4>1
+zl	zero	f81r.13	2	1	dchol	shedy	1	1	4>1
+zl	zero	f81r.13	5	1	qol	chedy	0	0	1>1
+zl	zero	f81r.17	4	0	okeedy	shey	1	1	2>4
+zl	zero	f81r.18	4	1	ol	shedy	1	1	4>1
+zl	zero	f81r.19	2	1	qokedy	sheedy	0	1	2>2
+zl	zero	f81r.20	3	1	qol	chedy	0	0	1>1
+zl	zero	f81r.22	2	1	qotal	chedy	1	0	4>1
+zl	zero	f81r.25	2	1	sar	shedy	1	1	2>1
+zl	zero	f81r.25	7	1	okal	chedy	1	0	3>1 4>1
+zl	zero	f81r.29	2	0	y	sheedy	0	1	2>2
+zl	zero	f81v.6	4	0	ol	chedy	1	0	4>1
+zl	zero	f81v.8	3	0	or	shedy	1	1	4>1
+zl	zero	f81v.12	4	1	chdy	shedy	1	1	2>1
+zl	zero	f81v.15	2	1	qokal	chedy	0	0	1>1
+zl	zero	f81v.15	4	1	ol	sheey	1	1	4>1
+zl	zero	f81v.15	8	1	r	chedy	1	0	3>1 4>1
+zl	zero	f81v.17	4	1	ol	shedy	1	1	4>1
+zl	zero	f81v.18	2	1	qokchdy	chey	1	0	2>4
+zl	zero	f81v.18	4	1	ol	cheky	1	0	4>1
+zl	zero	f81v.18	6	1	ol	shedy	1	1	4>1
+zl	zero	f81v.19	3	1	ol	shedy	1	1	4>1
+zl	zero	f81v.20	3	0	chekal	chedy	1	0	2>1 3>1
+zl	zero	f81v.25	3	1	qotedy	shol	0	1	2>2
+zl	zero	f81v.25	6	0	y	shchey	1	1	2>1
+zl	zero	f81v.25	10	0	qol	chedy	0	0	1>1
+zl	zero	f81v.27	5	1	tedy	cheky	1	0	2>1
+zl	zero	f82r.1	6	1	okeeor	cheey	1	0	4>1
+zl	zero	f82r.6	2	0	sar	shedy	1	1	2>1
+zl	zero	f82r.6	4	1	qol	shedaiin	0	1	1>1
+zl	zero	f82r.6	7	1	okal	sheky	1	1	3>1 4>1
+zl	zero	f82r.7	4	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f82r.8	6	0	r	cheey	1	0	3>1 4>1
+zl	zero	f82r.8	9	0	qotal	chedy	1	0	4>1
+zl	zero	f82r.9	3	0	qokaiin	chkedy	1	0	4>2
+zl	zero	f82r.11	7	0	qotal	chedy	1	0	4>1
+zl	zero	f82r.13	5	1	qotedy	chedar	0	0	2>2
+zl	zero	f82r.13	6	1	chedar	cheey	1	0	2>1 4>1
+zl	zero	f82r.16	4	1	qokeedy	cheey	1	0	2>1
+zl	zero	f82r.17	3	1	qoteey	chedy	1	0	2>1
+zl	zero	f82r.18	6	1	dal	chedar	0	0	1>1 2>2
+zl	zero	f82r.20	8	1	lkaiin	shedy	1	1	4>1
+zl	zero	f82r.21	2	1	daiin	cheoky	1	0	4>1
+zl	zero	f82r.21	8	1	qol	chedy	0	0	1>1
+zl	zero	f82r.25	9	0	lar	sheey	1	1	3>1
+zl	zero	f82r.26	3	1	qokeedy	cheal	1	0	2>1
+zl	zero	f82r.29	2	0	d	cheey	1	0	3>1
+zl	zero	f82r.30	5	1	qoteey	shedy	1	1	2>1
+zl	zero	f82r.31	8	1	qokain	cheedy	1	0	4>2
+zl	zero	f82v.8	4	1	qoteedy	chedy	1	0	2>1
+zl	zero	f82v.8	8	1	qokol	chedy	1	0	4>1
+zl	zero	f82v.8	9	1	chedy	chedy	1	0	2>1
+zl	zero	f82v.10	5	1	qokal	chedy	0	0	1>1
+zl	zero	f82v.11	4	1	qokeey	cheeky	0	0	2>2
+zl	zero	f82v.12	2	1	dal	shol	0	1	2>2
+zl	zero	f82v.12	7	1	qol	chedy	0	0	1>1
+zl	zero	f82v.13	6	1	qokain	cholkaiin	1	0	4>2
+zl	zero	f82v.16	3	1	lchey	cheey	1	0	4>1
+zl	zero	f82v.17	5	0	qok	char	0	0	1>1 2>2
+zl	zero	f82v.17	10	0	qotedy	chtedy	0	0	2>2
+zl	zero	f82v.18	3	1	qokeedy	chedy	1	0	2>1
+zl	zero	f82v.19	2	1	qokol	chedy	1	0	4>1
+zl	zero	f82v.19	3	1	chedy	cheal	1	0	2>1
+zl	zero	f82v.19	4	1	cheal	chedy	1	0	3>1
+zl	zero	f82v.19	6	0	oty	chdy	1	0	2>4
+zl	zero	f82v.19	10	0	otal	chl	1	0	3>1
+zl	zero	f82v.22	2	1	qokain	chedy	1	0	4>1
+zl	zero	f82v.26	8	1	qokal	shedy	0	1	1>1
+zl	zero	f82v.27	2	1	qokain	sheal	1	1	4>1
+zl	zero	f82v.27	6	1	olkaiin	shedy	1	1	4>1
+zl	zero	f82v.29	4	1	qoky	shedy	1	1	2>1
+zl	zero	f82v.30	5	1	qokain	shedy	1	1	4>1
+zl	zero	f82v.34	3	1	qokain	cheky	1	0	4>1
+zl	zero	f82v.38	2	1	pcheol	shedy	1	1	4>1
+zl	zero	f82v.38	4	1	qokaiin	sholdy	1	1	4>2
+zl	zero	f83r.1	6	1	pchedar	shedy	0	1	1>1
+zl	zero	f83r.2	4	1	qokaiin	shol	1	1	4>2
+zl	zero	f83r.2	10	1	ar	chedy	1	0	2>1 3>1 4>1
+zl	zero	f83r.4	4	1	qokedy	chkedy	0	0	2>2
+zl	zero	f83r.6	6	1	qokaiin	chedy	1	0	4>1
+zl	zero	f83r.8	5	1	qoky	chedy	1	0	2>1
+zl	zero	f83r.13	3	1	tar	shedy	1	1	3>1
+zl	zero	f83r.14	3	1	qokeedy	shedy	1	1	2>1
+zl	zero	f83r.16	3	1	qokchdy	cheedar	0	0	2>2
+zl	zero	f83r.16	5	1	chldaiin	chedy	0	0	1>1
+zl	zero	f83r.18	4	0	otor	shedy	1	1	4>1
+zl	zero	f83r.19	2	0	sar	shedaiin	1	1	2>1
+zl	zero	f83r.19	6	1	ched	shedy	1	1	2>1
+zl	zero	f83r.23	4	1	qokal	shedy	0	1	1>1
+zl	zero	f83r.23	9	1	otor	chedy	1	0	4>1
+zl	zero	f83r.25	5	1	qokedy	chedy	1	0	2>1
+zl	zero	f83r.28	3	1	cheeky	sheey	1	1	2>1
+zl	zero	f83r.28	5	1	qokedy	shedy	1	1	2>1
+zl	zero	f83r.37	5	1	qokol	shedy	1	1	4>1
+zl	zero	f83r.44	2	1	skar	shedy	1	1	3>1
+zl	zero	f83r.47	3	1	qokchdy	shedal	1	1	2>4
+zl	zero	f83v.1	7	0	qotal	chedy	1	0	4>1
+zl	zero	f83v.2	4	1	qokedy	shedy	1	1	2>1
+zl	zero	f83v.5	2	1	qokal	shedy	0	1	1>1
+zl	zero	f83v.5	8	1	otaiin	shedy	1	1	4>1
+zl	zero	f83v.8	4	1	okaiin	ched	1	0	4>1
+zl	zero	f83v.11	8	1	okail	shedy	0	1	1>1
+zl	zero	f83v.12	5	1	lldar	cheey	1	0	2>1
+zl	zero	f83v.12	9	1	olkar	sheedy	0	1	2>2
+zl	zero	f83v.13	7	1	qokal	chedy	0	0	1>1
+zl	zero	f83v.13	8	1	chedy	chedy	1	0	2>1
+zl	zero	f83v.14	3	0	qol	shedy	0	1	1>1
+zl	zero	f83v.16	5	1	qokeey	chal	0	0	2>2
+zl	zero	f83v.16	8	1	qokaiin	chedy	1	0	4>1
+zl	zero	f83v.18	7	0	okaiin	chedy	1	0	4>1
+zl	zero	f83v.24	6	1	dalshal	shldy	1	1	3>1
+zl	zero	f83v.25	2	1	y	shey	1	1	2>4
+zl	zero	f83v.26	5	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f83v.27	5	1	qokaiin	cheeky	1	0	4>2
+zl	zero	f83v.29	2	1	ol	cheal	1	0	4>1
+zl	zero	f83v.29	3	1	cheal	shedy	1	1	3>1
+zl	zero	f83v.30	2	1	qokaiin	chedy	1	0	4>1
+zl	zero	f83v.30	5	0	otal	chedy	1	0	3>1
+zl	zero	f83v.31	4	1	qokal	chedy	0	0	1>1
+zl	zero	f84r.14	3	0	or	sheey	1	1	4>1
+zl	zero	f84r.14	8	0	y	shedy	1	1	2>1
+zl	zero	f84r.15	7	1	qokedy	chedy	1	0	2>1
+zl	zero	f84r.18	4	0	qokedy	shedy	1	1	2>1
+zl	zero	f84r.19	7	1	qokain	shedy	1	1	4>1
+zl	zero	f84r.21	2	1	qokaiin	chol	1	0	4>2
+zl	zero	f84r.21	3	1	chol	cheky	1	0	4>1
+zl	zero	f84r.21	6	0	y	chey	1	0	2>4
+zl	zero	f84r.21	8	0	okal	chedy	1	0	3>1 4>1
+zl	zero	f84r.22	5	1	ol	shedy	1	1	4>1
+zl	zero	f84r.22	9	1	qokeedy	chedy	1	0	2>1
+zl	zero	f84r.23	10	1	qol	shedy	0	1	1>1
+zl	zero	f84r.24	3	1	tar	shedy	1	1	3>1
+zl	zero	f84r.24	11	1	qokchedy	chey	1	0	2>4
+zl	zero	f84r.29	9	1	otar	chedy	1	0	2>1 4>1
+zl	zero	f84r.30	11	0	rain	shedy	1	1	4>1
+zl	zero	f84r.31	4	1	arar	shedy	1	1	2>1 4>1
+zl	zero	f84r.31	7	1	daiin	shedy	1	1	4>1
+zl	zero	f84r.31	11	1	qoky	chedy	1	0	2>1
+zl	zero	f84r.34	4	0	ol	shedy	1	1	4>1
+zl	zero	f84r.36	6	1	aiin	shedy	1	1	4>1
+zl	zero	f84r.36	11	1	qoky	chedy	1	0	2>1
+zl	zero	f84r.39	4	1	qokedy	chedy	1	0	2>1
+zl	zero	f84r.41	4	1	qotar	chekar	1	0	3>1 4>1
+zl	zero	f84r.42	4	0	qokain	shedy	1	1	4>1
+zl	zero	f84v.5	3	1	oteedy	shedy	1	1	2>1
+zl	zero	f84v.8	5	1	okeedy	shedy	1	1	2>1
+zl	zero	f84v.11	4	1	ol	cheey	1	0	4>1
+zl	zero	f84v.14	12	1	ol	chedy	1	0	4>1
+zl	zero	f84v.15	9	0	kedy	chedy	1	0	2>1
+zl	zero	f84v.16	3	1	ol	chedy	1	0	4>1
+zl	zero	f84v.16	6	0	tedy	shey	1	1	2>4
+zl	zero	f84v.16	12	0	ol	shedy	1	1	4>1
+zl	zero	f84v.17	3	1	otol	chedy	1	0	3>1
+zl	zero	f84v.18	5	1	qokor	shedy	1	1	4>1
+zl	zero	f84v.19	3	1	olokar	sheky	1	1	2>1
+zl	zero	f84v.19	11	1	okedy	shedy	0	1	1>1
+zl	zero	f84v.20	4	1	qokedy	shedy	1	1	2>1
+zl	zero	f84v.23	4	1	okol	shedy	1	1	4>1
+zl	zero	f84v.24	2	0	y	cheey	1	0	2>1
+zl	zero	f84v.25	5	0	okal	chedy	1	0	3>1 4>1
+zl	zero	f84v.25	6	1	chedy	chedy	1	0	2>1
+zl	zero	f84v.27	3	1	or	shedy	1	1	4>1
+zl	zero	f84v.28	4	1	qokedy	shedy	1	1	2>1
+zl	zero	f84v.32	2	1	qokedy	shey	1	1	2>4
+zl	zero	f84v.33	4	1	qokedy	chey	1	0	2>4
+zl	zero	f84v.34	3	1	ol	chedy	1	0	4>1
+zl	zero	f84v.35	8	0	okeedy	chedy	1	0	2>1
+zl	zero	f84v.36	9	1	ol	shedy	1	1	4>1
+zl	zero	f84v.38	6	1	ol	chedy	1	0	4>1
+zl	zero	f84v.41	5	0	otol	chedy	1	0	3>1
+zl	zero	f85r1.6	5	1	qokeey	chor	0	0	2>2
+zl	zero	f85r1.6	7	1	ol	shedy	1	1	4>1
+zl	zero	f85r1.8	10	1	dal	shdar	0	1	1>1 2>2
+zl	zero	f85r1.11	6	1	dal	chdal	0	0	2>2
+zl	zero	f85r1.14	8	0	aiin	cheedy	1	0	4>2
+zl	zero	f85r1.16	5	0	y	cheey	1	0	2>1
+zl	zero	f85r1.21	2	0	daiir	cheody	1	0	4>1
+zl	zero	f85r1.21	11	1	chor	chedy	0	0	1>1
+zl	zero	f85r1.22	3	1	tar	chedy	1	0	3>1
+zl	zero	f85r1.23	8	1	aiin	chol	1	0	4>2
+zl	zero	f85r1.24	6	0	qokar	chedy	1	0	3>1 4>1
+zl	zero	f85r1.26	3	0	or	shshdar	1	1	4>1
+zl	zero	f85r1.28	8	0	ar	chedy	1	0	2>1 3>1 4>1
+zl	zero	f85r1.29	7	0	s	cheey	0	0	1>1
+zl	zero	f85r1.30	6	1	okedy	chdy	1	0	1>4
+zl	zero	f85r1.30	7	1	chdy	chdy	1	0	2>4
+zl	zero	f85r2.5	3	0	olkar	shoral	0	1	2>2
+zl	zero	f85r2.11	3	1	aiin	shedaiin	1	1	4>1
+zl	zero	f85r2.13	2	1	or	shedy	1	1	4>1
+zl	zero	f85r2.20	8	1	qokal	shedy	0	1	1>1
+zl	zero	f86v4.6	4	0	ol	sheey	1	1	4>1
+zl	zero	f86v4.6	12	1	ol	sheey	1	1	4>1
+zl	zero	f86v6.2	2	1	ochody	chol	0	0	2>2
+zl	zero	f86v6.2	10	1	qoky	chedy	1	0	2>1
+zl	zero	f86v6.3	4	0	chdal	chedy	0	0	1>1
+zl	zero	f86v6.3	5	1	chedy	chor	0	0	2>2
+zl	zero	f86v6.3	9	1	qokchdy	chdal	0	0	2>2
+zl	zero	f86v6.4	3	1	shdy	shor	0	1	2>2
+zl	zero	f86v6.4	9	1	oteor	chdar	0	0	1>1
+zl	zero	f86v6.6	5	1	or	chedy	1	0	4>1
+zl	zero	f86v6.7	10	0	or	shedy	1	1	4>1
+zl	zero	f86v6.8	6	1	ytar	chody	1	0	3>1
+zl	zero	f86v6.11	5	1	or	cheeaiin	1	0	4>1
+zl	zero	f86v6.19	7	1	qokaiin	cholkar	1	0	4>2
+zl	zero	f86v6.23	4	1	otor	chedy	1	0	4>1
+zl	zero	f86v6.24	3	1	keody	choty	1	0	2>4
+zl	zero	f86v6.27	5	1	kshd	shdar	1	1	3>1
+zl	zero	f86v6.27	6	1	shdar	shedy	1	1	2>1
+zl	zero	f86v6.45	7	1	otalky	chear	0	0	2>2
+zl	zero	f86v5.1	3	1	choky	sheody	0	1	2>2
+zl	zero	f86v5.3	5	1	okeeey	sheokaiin	1	1	2>1
+zl	zero	f86v5.4	3	1	oky	sheeey	0	1	2>2
+zl	zero	f86v5.10	4	0	kar	shedy	1	1	2>1 3>1
+zl	zero	f86v5.14	8	1	qokeeey	cheey	1	0	2>1
+zl	zero	f86v5.23	8	1	qokar	cheey	1	0	3>1 4>1
+zl	zero	f86v5.30	4	1	chey	chodaiin	1	0	2>4
+zl	zero	f86v5.30	5	1	chodaiin	shedy	1	1	4>1
+zl	zero	f86v5.31	4	1	ytchdy	chol	0	0	2>2
+zl	zero	f86v5.37	2	1	dchol	chedy	1	0	4>1
+zl	zero	f86v5.37	6	1	ol	cheody	1	0	4>1
+zl	zero	f86v5.39	2	1	yteody	chedy	1	0	2>1
+zl	zero	f86v3.10	6	0	qotchedar	sheedy	0	1	2>2
+zl	zero	f86v3.11	10	0	aiir	sheey	1	1	4>1
+zl	zero	f86v3.13	7	0	olkar	chedaiin	1	0	2>1
+zl	zero	f86v3.13	9	0	y	chedy	1	0	2>1
+zl	zero	f86v3.19	7	1	kchdy	chol	0	0	2>2
+zl	zero	f86v3.21	4	1	tchdy	shdy	1	1	2>4
+zl	zero	f86v3.23	3	1	ypchey	shdy	1	1	2>4
+zl	zero	f86v3.26	4	1	oteedy	shedaiin	1	1	2>1
+zl	zero	f86v3.27	7	1	qoteeody	cheeor	1	0	2>4
+zl	zero	f86v3.29	4	1	qokchedy	shedy	1	1	2>1
+zl	zero	f86v3.34	3	1	dy	chedy	1	0	2>1
+zl	zero	f87r.5	9	0	dar	chor	0	0	2>2
+zl	zero	f87r.11	3	1	dal	shee	0	1	1>1 2>2
+zl	zero	f87r.13	6	0	s	chody	0	0	1>1
+zl	zero	f87r.14	2	1	daiin	shol	1	1	4>2
+zl	zero	f87v.10	6	0	r	chepcheol	1	0	3>1 4>1
+zl	zero	f88r.20	7	0	aiin	chor	1	0	4>2
+zl	zero	f88r.22	3	1	okaiin	chol	1	0	4>2
+zl	zero	f88r.27	6	1	chol	cheey	1	0	4>1
+zl	zero	f88r.31	3	1	chear	chol	0	0	2>2
+zl	zero	f88v.16	6	1	qoky	chees	1	0	2>4
+zl	zero	f88v.16	7	1	chees	cheody	0	0	1>1
+zl	zero	f88v.17	3	0	qokeody	chor	0	0	2>2
+zl	zero	f88v.18	5	1	cheeol	cheody	1	0	4>1
+zl	zero	f89r1.8	5	1	chol	cheody	1	0	4>1
+zl	zero	f89r1.9	9	0	qokain	cheamy	1	0	4>2
+zl	zero	f89r1.10	4	1	chol	cheoky	1	0	4>1
+zl	zero	f89r1.10	5	0	cheoky	cheody	0	0	2>2
+zl	zero	f89r1.10	8	1	dal	chor	0	0	2>2
+zl	zero	f89r1.18	4	1	dal	cheody	0	0	1>1 2>2
+zl	zero	f89r2.6	2	1	qokcheody	cheodal	1	0	2>4
+zl	zero	f89r2.6	6	0	qokedy	cheal	1	0	2>1
+zl	zero	f89r2.7	10	0	chody	cheedy	0	0	2>2
+zl	zero	f89r2.8	12	0	oky	cheody	0	0	2>2
+zl	zero	f89r2.8	13	0	cheody	cheoky	1	0	2>1 4>1
+zl	zero	f89r2.12	13	0	dar	cho	0	0	2>2
+zl	zero	f89r2.13	9	1	chor	cheky	0	0	1>1
+zl	zero	f89r2.13	10	0	cheky	chol	0	0	2>2
+zl	zero	f89r2.13	12	0	daiin	chol	1	0	4>2
+zl	zero	f89r2.14	17	1	dal	cheeody	0	0	2>2
+zl	zero	f89r2.22	8	1	shody	sholdy	0	1	2>2
+zl	zero	f89r2.22	12	1	oldy	sheodal	1	1	2>4
+zl	zero	f89r2.24	6	0	chey	cheokor	1	0	2>4
+zl	zero	f89r2.24	11	0	qokeol	cheey	1	0	4>1
+zl	zero	f89r2.25	10	1	qokeody	chol	0	0	2>2
+zl	zero	f89r2.27	9	0	qokeol	cheal	1	0	4>1
+zl	zero	f89v2.9	5	0	daiin	chor	1	0	4>2
+zl	zero	f89v2.10	12	0	daiin	chkam	1	0	4>2
+zl	zero	f89v2.19	12	0	otol	sheey	1	1	3>1
+zl	zero	f89v2.20	12	1	qokorar	sheody	1	1	3>1
+zl	zero	f89v1.7	3	1	daiin	cheey	1	0	4>1
+zl	zero	f89v1.9	4	1	okol	chekaiin	1	0	4>1
+zl	zero	f89v1.10	9	0	dals	chear	0	0	1>1
+zl	zero	f89v1.16	7	1	dal	chodar	0	0	2>2
+zl	zero	f89v1.18	5	1	dal	chol	0	0	2>2
+zl	zero	f90r2.2	8	0	s	cheey	0	0	1>1
+zl	zero	f90v2.6	6	1	qokeol	cheody	1	0	4>1
+zl	zero	f90v2.7	3	1	s	sheeyl	0	1	1>1
+zl	zero	f90v1.3	11	0	or	cheey	1	0	4>1
+zl	zero	f93r.7	4	1	ody	cheodaiin	1	0	2>1 4>1
+zl	zero	f93r.14	4	0	okcheod	chr	1	0	3>1
+zl	zero	f93r.19	4	0	r	sheoky	1	1	3>1 4>1
+zl	zero	f93r.25	3	1	chotar	shody	1	1	2>1
+zl	zero	f93v.3	5	1	oky	cheodaiin	1	0	2>1
+zl	zero	f93v.4	6	1	qokchody	chol	0	0	2>2
+zl	zero	f93v.8	2	1	dcho	chody	0	0	1>1
+zl	zero	f93v.9	2	0	odeeeodl	cheodar	0	0	1>1
+zl	zero	f94r.4	5	0	kchdy	cheedy	0	0	2>2
+zl	zero	f94r.4	7	0	kalchdy	chedaiin	1	0	2>1
+zl	zero	f95r1.2	3	1	chdy	chdy	1	0	2>4
+zl	zero	f95r1.3	5	1	ody	chekaiin	1	0	2>1 4>1
+zl	zero	f95r1.3	6	1	chekaiin	chekaiin	0	0	1>1
+zl	zero	f95r1.4	6	1	kain	cholky	1	0	4>2
+zl	zero	f95r1.4	7	1	cholky	chedy	1	0	2>1
+zl	zero	f95r1.7	9	1	chdy	chkam	0	0	2>2
+zl	zero	f95r1.8	3	0	chdaiin	cholkaiin	1	0	4>2
+zl	zero	f95r1.8	6	0	qoky	chey	1	0	2>4
+zl	zero	f95r1.11	4	1	chdy	chekain	1	0	2>4
+zl	zero	f95r1.11	10	0	ldar	chekal	0	0	2>2
+zl	zero	f95r2.5	6	1	okal	chedy	1	0	3>1 4>1
+zl	zero	f95r2.6	7	1	chdy	chdy	1	0	2>4
+zl	zero	f95r2.8	5	1	okal	chedy	1	0	3>1 4>1
+zl	zero	f95r2.8	6	1	chedy	shdy	1	1	2>4
+zl	zero	f95v2.1	3	1	podar	shody	1	1	2>1
+zl	zero	f95v2.1	8	1	qotedaiin	shor	1	1	4>2
+zl	zero	f95v1.3	4	0	y	char	0	0	2>2
+zl	zero	f95v1.5	2	1	otal	shedy	1	1	3>1
+zl	zero	f95v1.6	10	1	shedar	chdam	1	0	2>1
+zl	zero	f95v1.10	3	1	sheyk	chody	0	0	1>1
+zl	zero	f95v1.11	7	0	aiin	shekaiin	1	1	4>1
+zl	zero	f96r.8	5	1	qokeeey	chol	0	0	2>2
+zl	zero	f96r.11	7	0	aiin	chokey	1	0	4>2
+zl	zero	f96v.10	3	0	oral	char	1	0	3>1
+zl	zero	f99r.42	5	1	qokeeey	chs	0	0	2>2
+zl	zero	f99r.43	6	1	oldy	sheey	1	1	2>1
+zl	zero	f99r.44	3	1	chkeey	chey	1	0	2>4
+zl	zero	f99v.23	2	1	qokeey	chol	0	0	2>2
+zl	zero	f99v.38	2	0	ol	cheey	1	0	4>1
+zl	zero	f99v.39	2	0	dar	shol	0	1	2>2
+zl	zero	f100r.24	6	0	yk	sheey	0	1	1>1
+zl	zero	f100v.15	8	1	chol	cheey	1	0	4>1
+zl	zero	f100v.20	4	1	qokeey	chokeol	1	0	2>4
+zl	zero	f100v.21	8	1	okar	cheeeal	1	0	3>1 4>1
+zl	zero	f100v.21	9	1	cheeeal	cheokeol	1	0	4>1
+zl	zero	f100v.22	2	1	daiin	cheky	1	0	4>1
+zl	zero	f101r.2	3	1	chokeey	chkey	1	0	2>1
+zl	zero	f101r.2	16	0	qok	chal	0	0	2>2
+zl	zero	f101r.6	4	1	shody	sho	0	1	2>2
+zl	zero	f102r2.11	8	1	ol	sheody	1	1	4>1
+zl	zero	f102r2.12	6	0	okeey	cheody	0	0	1>1
+zl	zero	f102r2.17	10	0	chkey	choky	1	0	2>4
+zl	zero	f102r2.20	5	1	ydeeal	cheody	1	0	3>1
+zl	zero	f102v2.23	3	1	okey	shey	1	1	2>4
+zl	zero	f102v2.30	7	0	qokeod	sheey	1	1	3>1
+zl	zero	f102v2.32	9	1	oky	cheeor	1	0	2>4
+zl	zero	f102v2.36	2	1	okeeor	cheey	1	0	4>1
+zl	zero	f102v1.9	4	1	qokeol	sheky	1	1	4>1
+zl	zero	f102v1.21	6	0	okody	cheodaiin	1	0	2>1
+zl	zero	f102v1.21	7	0	cheodaiin	cheody	0	0	1>1
+zl	zero	f103r.3	3	0	sheek	cheoty	0	0	1>1
+zl	zero	f103r.3	5	0	eeokal	chedy	1	0	4>1
+zl	zero	f103r.4	6	0	okey	chdar	0	0	2>2
+zl	zero	f103r.7	3	0	chey	shs	0	1	2>2
+zl	zero	f103r.7	9	0	ol	shedy	1	1	4>1
+zl	zero	f103r.10	10	1	otaiin	shedy	1	1	4>1
+zl	zero	f103r.13	8	1	qokain	chedy	1	0	4>1
+zl	zero	f103r.14	3	1	shekain	chedy	1	0	4>1
+zl	zero	f103r.14	6	1	qoky	shey	1	1	2>4
+zl	zero	f103r.15	3	1	qokeey	shol	0	1	2>2
+zl	zero	f103r.16	4	0	shdaiin	cheey	1	0	4>1
+zl	zero	f103r.16	11	1	tchey	shky	1	1	2>4
+zl	zero	f103r.19	6	1	qokaiin	chedy	1	0	4>1
+zl	zero	f103r.20	6	0	qokaiin	shedy	1	1	4>1
+zl	zero	f103r.22	6	1	qokeedy	shedy	1	1	2>1
+zl	zero	f103r.24	3	1	okeal	shedy	1	1	2>1 4>1
+zl	zero	f103r.27	5	1	lkeeody	sheey	1	1	4>1
+zl	zero	f103r.28	5	1	okaiin	chedy	1	0	4>1
+zl	zero	f103r.28	10	1	ol	cheey	1	0	4>1
+zl	zero	f103r.29	5	1	qokeey	chal	0	0	2>2
+zl	zero	f103r.29	6	1	chal	chedy	1	0	3>1 4>1
+zl	zero	f103r.30	5	1	okaiin	shedy	1	1	4>1
+zl	zero	f103r.31	8	1	qokal	shdar	0	1	1>1
+zl	zero	f103r.31	9	1	shdar	shchdy	1	1	2>1
+zl	zero	f103r.32	2	1	okeey	shedy	0	1	1>1
+zl	zero	f103r.33	8	0	y	shedy	1	1	2>1
+zl	zero	f103r.36	6	1	qokeey	shdy	1	1	2>4
+zl	zero	f103r.39	5	1	qotal	shedy	1	1	4>1
+zl	zero	f103r.40	2	1	qokeey	sheeol	1	1	2>4
+zl	zero	f103r.43	2	1	tar	cheal	1	0	3>1
+zl	zero	f103r.43	4	1	ol	sheey	1	1	4>1
+zl	zero	f103r.43	6	1	qotal	sheal	1	1	4>1
+zl	zero	f103r.44	3	1	qokeey	shey	1	1	2>4
+zl	zero	f103r.44	4	1	shey	sheal	1	1	2>1
+zl	zero	f103r.45	3	1	qokeedy	shol	0	1	2>2
+zl	zero	f103r.45	5	1	shedar	chedy	1	0	2>1
+zl	zero	f103r.49	10	1	qokeedy	shedy	1	1	2>1
+zl	zero	f103r.50	5	0	qol	cheey	0	0	1>1
+zl	zero	f103r.50	6	0	cheey	chey	1	0	2>4
+zl	zero	f103r.50	10	0	qokain	cheey	1	0	4>1
+zl	zero	f103r.53	6	1	qokeey	chedy	1	0	2>1
+zl	zero	f103v.2	4	1	qokal	shedy	0	1	1>1
+zl	zero	f103v.3	3	1	or	chedy	1	0	4>1
+zl	zero	f103v.4	2	0	y	cheey	1	0	2>1
+zl	zero	f103v.6	8	1	qoky	shedy	1	1	2>1
+zl	zero	f103v.6	10	1	qokaiin	chedy	1	0	4>1
+zl	zero	f103v.7	3	1	shey	chol	0	0	2>2
+zl	zero	f103v.7	8	1	okaiin	shedy	1	1	4>1
+zl	zero	f103v.9	6	0	okaiin	shedy	1	1	4>1
+zl	zero	f103v.10	2	1	or	cheey	1	0	4>1
+zl	zero	f103v.11	5	0	qokal	shed	0	1	1>1
+zl	zero	f103v.12	8	0	ol	shedy	1	1	4>1
+zl	zero	f103v.14	5	1	qokeedy	shedy	1	1	2>1
+zl	zero	f103v.16	5	1	qol	shedy	0	1	1>1
+zl	zero	f103v.17	2	1	qokeedy	chedy	1	0	2>1
+zl	zero	f103v.19	5	1	chalkar	cheeey	0	0	2>2
+zl	zero	f103v.20	9	1	qotal	shedy	1	1	4>1
+zl	zero	f103v.21	5	1	oteedy	sheoky	1	1	2>1
+zl	zero	f103v.22	7	0	qokain	shedy	1	1	4>1
+zl	zero	f103v.23	4	1	ar	cheey	1	0	2>1 3>1 4>1
+zl	zero	f103v.31	7	0	qokeey	chedy	1	0	2>1
+zl	zero	f103v.32	2	1	qokeeey	chey	1	0	2>4
+zl	zero	f103v.32	6	1	shal	chedy	1	0	3>1
+zl	zero	f103v.34	2	1	daiin	sheey	1	1	4>1
+zl	zero	f103v.38	6	0	chey	chey	1	0	2>4
+zl	zero	f103v.38	7	0	chey	chol	0	0	2>2
+zl	zero	f103v.39	5	1	lcharar	shol	0	1	2>2
+zl	zero	f103v.40	2	1	yteey	sheal	1	1	2>1
+zl	zero	f103v.41	10	0	otar	shedy	1	1	2>1 4>1
+zl	zero	f103v.45	3	0	ol	cheey	1	0	4>1
+zl	zero	f104r.1	2	1	pchdar	chedy	1	0	2>1
+zl	zero	f104r.1	3	1	chedy	char	0	0	2>2
+zl	zero	f104r.4	5	0	qokeedy	chedal	1	0	2>4
+zl	zero	f104r.5	5	1	ol	chl	1	0	4>1
+zl	zero	f104r.6	2	0	y	cheeody	0	0	2>2
+zl	zero	f104r.11	6	0	shodar	cheey	1	0	2>1
+zl	zero	f104r.13	7	1	okar	cheody	1	0	3>1 4>1
+zl	zero	f104r.15	8	0	kaiin	cheodaiin	1	0	4>1
+zl	zero	f104r.17	5	1	qokar	chedy	1	0	3>1 4>1
+zl	zero	f104r.20	5	1	qokaiin	chol	1	0	4>2
+zl	zero	f104r.26	2	1	shar	sheey	1	1	3>1
+zl	zero	f104r.28	5	0	aror	sheey	1	1	4>1
+zl	zero	f104r.32	7	1	kaiin	shoda	1	1	4>2
+zl	zero	f104r.33	5	1	qokal	char	0	0	1>1
+zl	zero	f104r.34	5	1	qokal	chedy	0	0	1>1
+zl	zero	f104r.35	6	1	chey	chol	0	0	2>2
+zl	zero	f104r.45	8	1	ar	chedy	1	0	2>1 3>1 4>1
+zl	zero	f104v.1	10	1	aly	cheodaiin	1	0	2>1
+zl	zero	f104v.1	11	1	cheodaiin	cheekain	0	0	1>1
+zl	zero	f104v.3	2	1	shod	chedy	1	0	4>1
+zl	zero	f104v.4	2	1	qoteedy	chedaiin	1	0	2>1
+zl	zero	f104v.4	3	1	chedaiin	chokar	1	0	1>2
+zl	zero	f104v.4	9	1	qol	chedy	0	0	1>1
+zl	zero	f104v.6	8	1	chedy	shedy	1	1	2>1
+zl	zero	f104v.6	10	1	qokain	cheedy	1	0	4>2
+zl	zero	f104v.7	4	1	lchody	cheey	1	0	4>1
+zl	zero	f104v.7	9	0	o	chedy	0	0	1>1
+zl	zero	f104v.7	10	0	chedy	cheedy	0	0	2>2
+zl	zero	f104v.7	11	0	cheedy	chedy	1	0	2>1
+zl	zero	f104v.8	9	1	qotchedy	chedy	1	0	2>1
+zl	zero	f104v.9	8	1	ol	chedaiin	1	0	4>1
+zl	zero	f104v.9	10	0	qotar	chedy	1	0	3>1 4>1
+zl	zero	f104v.14	6	1	aiin	cheky	1	0	4>1
+zl	zero	f104v.25	8	0	daiin	cheey	1	0	4>1
+zl	zero	f104v.25	12	0	aiin	chedy	1	0	4>1
+zl	zero	f104v.31	5	0	chol	sheody	1	1	4>1
+zl	zero	f104v.33	6	1	qokaiin	cheey	1	0	4>1
+zl	zero	f104v.37	3	0	ytedar	chedy	1	0	2>1
+zl	zero	f104v.38	2	1	okechey	chedy	1	0	2>1
+zl	zero	f104v.41	8	0	raiin	cheedy	1	0	4>2
+zl	zero	f104v.42	6	1	qoteey	sheey	1	1	2>1
+zl	zero	f104v.42	9	1	dar	cheed	0	0	2>2
+zl	zero	f104v.44	3	0	y	cheeo	1	0	2>4
+zl	zero	f105r.2	9	1	or	cheey	1	0	4>1
+zl	zero	f105r.5	5	1	yl	cheod	0	0	1>1
+zl	zero	f105r.11	3	0	o	shedy	0	1	1>1
+zl	zero	f105r.12	9	0	otcheey	chey	1	0	2>4
+zl	zero	f105r.13	4	1	chedy	chedy	1	0	2>1
+zl	zero	f105r.13	7	1	qoked	shedy	1	1	4>1
+zl	zero	f105r.13	9	1	qoteody	cheedy	0	0	2>2
+zl	zero	f105r.18	5	0	al	chedy	1	0	3>1 4>1
+zl	zero	f105r.18	7	1	okeeey	chdaiin	1	0	2>4
+zl	zero	f105r.21	8	1	otol	shody	1	1	3>1
+zl	zero	f105r.21	9	1	shody	chedy	1	0	2>1
+zl	zero	f105r.25	2	1	deeedy	cheodkedy	1	0	2>4
+zl	zero	f105r.25	3	1	cheodkedy	chedy	1	0	2>1
+zl	zero	f105r.29	6	0	aiin	chol	1	0	4>2
+zl	zero	f105r.31	10	0	lkar	chedy	1	0	2>1 3>1
+zl	zero	f105r.34	3	1	ail	cheky	1	0	2>1
+zl	zero	f105r.36	5	1	ol	chedy	1	0	4>1
+zl	zero	f105v.4	8	1	keeol	chedaiin	1	0	4>1
+zl	zero	f105v.5	4	1	daiin	chedy	1	0	4>1
+zl	zero	f105v.10	3	1	ky	che	0	0	2>2
+zl	zero	f105v.10	10	0	kair	chedy	1	0	4>1
+zl	zero	f105v.16	2	1	daiin	cheey	1	0	4>1
+zl	zero	f105v.16	4	1	dal	chl	0	0	1>1 2>2
+zl	zero	f105v.22	2	1	daiin	cheodaiin	1	0	4>1
+zl	zero	f105v.22	6	1	okaiin	cheey	1	0	4>1
+zl	zero	f105v.26	10	1	alkaiin	chs	1	0	3>2
+zl	zero	f105v.29	8	1	qoeedy	sho	0	1	2>2
+zl	zero	f105v.34	8	1	otaiin	chedaiin	1	0	4>1
+zl	zero	f105v.35	6	0	otcheedy	chor	0	0	2>2
+zl	zero	f105v.35	9	0	odaiin	chedy	1	0	4>1
+zl	zero	f105v.37	6	1	lkaiin	chs	1	0	4>2
+zl	zero	f105v.37	9	1	tchdy	sheeey	0	1	2>2
+zl	zero	f106r.2	8	0	qokeedy	ched	1	0	2>1
+zl	zero	f106r.2	9	1	ched	chedy	1	0	2>1
+zl	zero	f106r.2	10	1	chedy	chedy	1	0	2>1
+zl	zero	f106r.7	7	1	qokor	cheees	1	0	4>1
+zl	zero	f106r.8	5	0	kaiin	shedy	1	1	4>1
+zl	zero	f106r.11	8	1	chokar	cholky	0	0	2>2
+zl	zero	f106r.13	2	1	pcheol	sheokaiin	1	1	4>1
+zl	zero	f106r.14	7	1	otal	chedy	1	0	3>1
+zl	zero	f106r.16	12	1	otar	chdam	1	0	2>1 4>1
+zl	zero	f106r.20	8	1	chedy	cheodal	1	0	2>4
+zl	zero	f106r.24	5	1	otchodar	cho	0	0	2>2
+zl	zero	f106r.24	7	1	lky	chedar	0	0	2>2
+zl	zero	f106r.25	6	1	qokaiin	shedy	1	1	4>1
+zl	zero	f106r.27	8	1	rody	chlar	0	0	2>2
+zl	zero	f106r.28	8	1	chey	chokaiin	1	0	2>4
+zl	zero	f106r.29	3	0	chal	chlal	1	0	3>1 4>1
+zl	zero	f106r.30	3	1	lkaiin	cho	1	0	4>2
+zl	zero	f106r.30	8	0	kain	shor	1	1	4>2
+zl	zero	f106r.36	10	1	otaiin	shedy	1	1	4>1
+zl	zero	f106r.40	4	1	aiin	sheey	1	1	4>1
+zl	zero	f106r.40	6	1	lkaiin	sheedy	1	1	4>2
+zl	zero	f106r.46	8	1	qokain	cheedy	1	0	4>2
+zl	zero	f106v.2	10	0	otar	shed	1	1	2>1 4>1
+zl	zero	f106v.4	7	1	chdal	chdam	0	0	1>1
+zl	zero	f106v.5	8	1	otaiin	chepar	1	0	4>2
+zl	zero	f106v.6	7	1	shkar	chody	1	0	2>1
+zl	zero	f106v.11	7	0	qotar	shedy	1	1	3>1 4>1
+zl	zero	f106v.11	11	0	kaiin	sham	1	1	4>1
+zl	zero	f106v.16	8	1	qotar	shedy	1	1	3>1 4>1
+zl	zero	f106v.19	4	0	otal	chedy	1	0	3>1
+zl	zero	f106v.22	6	1	qokar	shedy	1	1	3>1 4>1
+zl	zero	f106v.23	7	0	chdy	chol	0	0	2>2
+zl	zero	f106v.23	8	0	chol	chedy	1	0	4>1
+zl	zero	f106v.24	6	1	chdaiin	chdal	1	0	4>2
+zl	zero	f106v.36	4	1	qokaiin	cholkaiin	1	0	4>2
+zl	zero	f106v.41	3	1	qoar	cheey	1	0	2>1 4>1
+zl	zero	f106v.41	9	1	qoteedy	choty	1	0	2>4
+zl	zero	f106v.42	3	0	chal	shedy	1	1	3>1 4>1
+zl	zero	f106v.43	5	0	okeey	sheey	0	1	1>1
+zl	zero	f106v.46	4	1	cheokaiin	chedy	0	0	1>1
+zl	zero	f106v.46	6	1	okeeey	chkaiin	1	0	2>4
+zl	zero	f107r.2	4	1	aiin	shedy	1	1	4>1
+zl	zero	f107r.5	7	1	qokear	chedy	1	0	3>1
+zl	zero	f107r.9	2	0	okaiin	sheey	1	1	4>1
+zl	zero	f107r.9	6	1	okeey	chedy	0	0	1>1
+zl	zero	f107r.12	2	0	y	chol	0	0	2>2
+zl	zero	f107r.13	3	1	aiin	sheky	1	1	4>1
+zl	zero	f107r.13	9	1	otodal	shedy	1	1	4>1
+zl	zero	f107r.19	4	1	rar	sheey	1	1	2>1 3>1
+zl	zero	f107r.19	7	1	aiin	cholal	1	0	4>2
+zl	zero	f107r.19	9	1	dy	cheeody	0	0	2>2
+zl	zero	f107r.19	11	1	okeeey	cheodaiin	1	0	2>1
+zl	zero	f107r.25	4	1	kal	chedy	1	0	3>1 4>1
+zl	zero	f107r.25	9	1	qokal	char	0	0	1>1
+zl	zero	f107r.26	4	0	shey	cheey	1	0	2>1
+zl	zero	f107r.26	9	0	okal	cheody	1	0	3>1 4>1
+zl	zero	f107r.28	7	1	aiin	cheey	1	0	4>1
+zl	zero	f107r.29	3	0	ar	shol	0	1	2>2
+zl	zero	f107r.35	7	1	lkaiin	chedy	1	0	4>1
+zl	zero	f107r.45	7	1	y	chees	1	0	2>4
+zl	zero	f107r.46	2	1	sar	cheey	1	0	2>1
+zl	zero	f107r.51	5	0	ol	cheey	1	0	4>1
+zl	zero	f107v.1	11	0	otal	cheey	1	0	3>1
+zl	zero	f107v.2	5	1	daiin	chkal	1	0	4>1
+zl	zero	f107v.2	8	1	otal	chedy	1	0	3>1
+zl	zero	f107v.3	5	1	qokaiin	shol	1	1	4>2
+zl	zero	f107v.10	5	1	qokaiin	chokedy	1	0	4>1
+zl	zero	f107v.11	3	1	okal	shedy	1	1	3>1 4>1
+zl	zero	f107v.11	5	1	qokchey	chky	1	0	2>4
+zl	zero	f107v.14	7	1	qokal	cheody	0	0	1>1
+zl	zero	f107v.20	6	1	okaiin	chpal	1	0	4>1
+zl	zero	f107v.20	7	1	chpal	cheody	1	0	3>1
+zl	zero	f107v.21	4	1	kaiin	chol	1	0	4>2
+zl	zero	f107v.27	8	1	taraiin	sho	1	1	4>2
+zl	zero	f107v.27	10	0	qokor	cheey	1	0	4>1
+zl	zero	f107v.29	3	1	okeol	cheody	1	0	4>1
+zl	zero	f107v.30	6	1	otaiin	chol	1	0	4>2
+zl	zero	f107v.31	4	1	lkaiin	chedy	1	0	4>1
+zl	zero	f107v.34	6	1	raiin	sheey	1	1	4>1
+zl	zero	f107v.35	6	1	lkar	shedy	1	1	2>1 3>1
+zl	zero	f107v.35	8	1	qokaiin	chedy	1	0	4>1
+zl	zero	f107v.37	4	0	kal	chedy	1	0	3>1 4>1
+zl	zero	f107v.45	6	1	keeedal	shedy	1	1	4>1
+zl	zero	f107v.46	6	0	al	chedy	1	0	3>1 4>1
+zl	zero	f107v.47	2	0	y	cheey	1	0	2>1
+zl	zero	f107v.49	6	0	y	cheey	1	0	2>1
+zl	zero	f111r.1	7	1	sheek	shear	0	1	1>1
+zl	zero	f111r.2	2	0	daiin	sheeky	1	1	4>2
+zl	zero	f111r.3	9	0	qokeear	cheokedy	0	0	2>2
+zl	zero	f111r.5	4	0	ol	shedy	1	1	4>1
+zl	zero	f111r.6	4	1	qoky	chedy	1	0	2>1
+zl	zero	f111r.8	5	1	daiin	cheedy	1	0	4>2
+zl	zero	f111r.9	9	0	chedy	chedyteey	1	0	2>1
+zl	zero	f111r.10	3	1	shekain	shedy	1	1	4>1
+zl	zero	f111r.11	6	0	oteedaiin	sheedy	1	1	4>2
+zl	zero	f111r.12	10	1	ar	shedam	0	1	2>2
+zl	zero	f111r.13	14	0	teey	cheodaiin	1	0	2>1
+zl	zero	f111r.15	3	1	aiin	sheey	1	1	4>1
+zl	zero	f111r.15	7	1	oteedy	chey	1	0	2>4
+zl	zero	f111r.17	7	1	qokeey	chey	1	0	2>4
+zl	zero	f111r.18	6	1	qokeey	chey	1	0	2>4
+zl	zero	f111r.21	10	0	shey	chey	1	0	2>4
+zl	zero	f111r.22	11	0	qo	chedy	1	0	2>1 3>1
+zl	zero	f111r.25	8	0	s	chedar	0	0	1>1
+zl	zero	f111r.29	5	1	rky	chey	1	0	2>4
+zl	zero	f111r.29	7	1	okeeo	chr	0	0	1>1
+zl	zero	f111r.30	4	1	qotchey	chtar	0	0	2>2
+zl	zero	f111r.30	6	1	ar	chkeey	0	0	2>2
+zl	zero	f111r.30	9	1	aiin	chedy	1	0	4>1
+zl	zero	f111r.31	7	0	qokeedy	chkal	1	0	2>1
+zl	zero	f111r.33	9	0	cheda	chkal	1	0	4>1
+zl	zero	f111r.39	8	1	okechedy	chedy	1	0	2>1
+zl	zero	f111r.39	10	1	qokeey	cheamar	0	0	2>2
+zl	zero	f111r.42	8	0	chedy	chedy	1	0	2>1
+zl	zero	f111r.43	5	1	okeedy	chedy	1	0	2>1
+zl	zero	f111r.46	2	1	y	cheeo	1	0	2>4
+zl	zero	f111r.46	7	0	okeeshey	chey	1	0	2>4
+zl	zero	f111r.47	3	1	qokeey	sheey	1	1	2>1
+zl	zero	f111r.47	7	1	al	chedy	1	0	3>1 4>1
+zl	zero	f111r.47	9	1	okeey	chedy	0	0	1>1
+zl	zero	f111r.50	4	0	chedy	cheekain	1	0	2>1
+zl	zero	f111r.52	5	1	qokaiin	sheal	1	1	4>1
+zl	zero	f111v.1	9	0	okeal	shedy	1	1	2>1 4>1
+zl	zero	f111v.3	3	1	chedy	shedal	1	1	2>4
+zl	zero	f111v.4	11	0	okedy	chedy	0	0	1>1
+zl	zero	f111v.5	6	1	qokedy	chedy	1	0	2>1
+zl	zero	f111v.5	10	1	qokeol	shedy	1	1	4>1
+zl	zero	f111v.6	4	1	oteedy	cheal	1	0	2>1
+zl	zero	f111v.11	9	0	qokain	chedkain	1	0	4>1
+zl	zero	f111v.12	9	0	lchal	sheey	1	1	4>1
+zl	zero	f111v.16	9	1	qotal	shedy	1	1	4>1
+zl	zero	f111v.17	4	1	okaiin	sheey	1	1	4>1
+zl	zero	f111v.17	6	1	qokain	chkal	1	0	4>1
+zl	zero	f111v.19	2	1	qokaiin	cheal	1	0	4>1
+zl	zero	f111v.20	3	1	qokal	shar	0	1	1>1
+zl	zero	f111v.27	2	1	ol	sheey	1	1	4>1
+zl	zero	f111v.27	5	0	alkar	sheey	1	1	2>1
+zl	zero	f111v.30	5	1	qokain	chechey	1	0	4>2
+zl	zero	f111v.31	4	1	chekain	cheal	1	0	4>1
+zl	zero	f111v.32	8	1	qol	chedy	0	0	1>1
+zl	zero	f111v.35	8	1	qotal	shedy	1	1	4>1
+zl	zero	f111v.37	5	0	qokain	shalky	1	1	4>2
+zl	zero	f111v.38	8	0	chear	chedy	1	0	2>1 3>1
+zl	zero	f111v.39	3	1	qokal	chedy	0	0	1>1
+zl	zero	f111v.39	6	1	qokain	chedy	1	0	4>1
+zl	zero	f111v.39	10	1	qokain	chedy	1	0	4>1
+zl	zero	f111v.41	8	0	okedy	chedy	0	0	1>1
+zl	zero	f111v.42	4	0	keey	chear	0	0	2>2
+zl	zero	f111v.42	10	0	chedy	chedy	1	0	2>1
+zl	zero	f111v.43	3	1	daiin	sheeky	1	1	4>2
+zl	zero	f112r.3	3	1	chedar	cheey	1	0	2>1 4>1
+zl	zero	f112r.4	5	1	otar	chedy	1	0	2>1 4>1
+zl	zero	f112r.9	6	0	y	chedy	1	0	2>1
+zl	zero	f112r.10	3	1	al	chedy	1	0	3>1 4>1
+zl	zero	f112r.12	4	1	otchedy	chdy	1	0	2>4
+zl	zero	f112r.17	4	1	olkeear	cheey	1	0	3>1
+zl	zero	f112r.18	4	1	key	chey	1	0	2>4
+zl	zero	f112r.18	9	1	chody	chedy	1	0	2>1 4>1
+zl	zero	f112r.18	10	1	chedy	cham	1	0	2>1
+zl	zero	f112r.19	7	0	raiin	sheky	1	1	4>1
+zl	zero	f112r.25	7	1	kedy	chor	0	0	2>2
+zl	zero	f112r.26	3	1	chedy	chedam	0	0	2>2
+zl	zero	f112r.29	11	1	al	chealy	1	0	3>1 4>1
+zl	zero	f112r.30	7	1	ol	chedy	1	0	4>1
+zl	zero	f112r.32	8	0	ol	shedy	1	1	4>1
+zl	zero	f112r.33	6	1	okeeor	chedy	1	0	4>1
+zl	zero	f112r.33	7	1	chedy	shdal	0	1	2>2
+zl	zero	f112r.35	6	1	okeal	chedy	1	0	2>1 4>1
+zl	zero	f112r.42	3	0	ar	shedy	1	1	2>1 3>1 4>1
+zl	zero	f112r.45	6	0	teey	shkar	0	1	2>2
+zl	zero	f112v.3	3	1	ar	sheey	1	1	2>1 3>1 4>1
+zl	zero	f112v.5	6	1	otal	chear	1	0	3>1
+zl	zero	f112v.9	6	1	otaiin	cheekain	1	0	4>1
+zl	zero	f112v.13	4	1	otchedy	chedy	1	0	2>1
+zl	zero	f112v.13	7	1	chedal	chedy	1	0	2>1
+zl	zero	f112v.15	6	1	qokain	sheey	1	1	4>1
+zl	zero	f112v.16	3	1	okeey	sheey	0	1	1>1
+zl	zero	f112v.17	3	0	chear	chedy	1	0	2>1 3>1
+zl	zero	f112v.17	7	0	chdaiin	cheedy	1	0	4>2
+zl	zero	f112v.21	5	1	qoeedy	chol	0	0	2>2
+zl	zero	f112v.21	8	1	qokaiin	shedy	1	1	4>1
+zl	zero	f112v.23	7	1	cheedaiin	sheedy	1	1	4>2
+zl	zero	f112v.24	9	0	cheedaiin	cheedy	1	0	4>2
+zl	zero	f112v.25	4	1	otaiin	cheedy	1	0	4>2
+zl	zero	f112v.25	8	0	keeedy	cheey	1	0	2>1
+zl	zero	f112v.29	7	0	chedal	sheody	0	1	2>2
+zl	zero	f112v.33	6	1	qokeedy	chedaiin	1	0	2>1
+zl	zero	f112v.34	6	1	qokeedy	chkaiin	1	0	2>4
+zl	zero	f112v.35	5	0	okees	chedy	0	0	1>1
+zl	zero	f112v.36	7	1	qokeedy	cheky	1	0	2>1
+zl	zero	f112v.37	5	1	otaiin	shedy	1	1	4>1
+zl	zero	f112v.37	9	1	qokaiin	chol	1	0	4>2
+zl	zero	f112v.38	6	1	al	chedy	1	0	3>1 4>1
+zl	zero	f112v.38	7	1	chedy	chol	0	0	2>2
+zl	zero	f112v.43	6	1	chol	chl	1	0	4>1
+zl	zero	f112v.45	2	1	ycheey	chokeey	1	0	2>1
+zl	zero	f112v.46	10	0	kain	chdal	1	0	4>2
+zl	zero	f113r.5	12	0	okol	chedy	1	0	4>1
+zl	zero	f113r.5	13	0	chedy	chedy	1	0	2>1
+zl	zero	f113r.6	11	0	alchl	sheey	0	1	1>1
+zl	zero	f113r.7	6	1	okeey	char	0	0	1>1
+zl	zero	f113r.9	5	1	qokaiin	cho	1	0	4>2
+zl	zero	f113r.9	7	0	okaiin	cheodaiin	1	0	4>1
+zl	zero	f113r.11	4	0	okecheey	chokeo	1	0	2>4
+zl	zero	f113r.11	11	0	keody	chor	0	0	2>2
+zl	zero	f113r.16	4	1	qokeedy	shdy	1	1	2>4
+zl	zero	f113r.16	11	1	aiin	chepchar	1	0	4>1
+zl	zero	f113r.17	6	0	qok	chol	0	0	2>2
+zl	zero	f113r.17	7	0	chol	chedaiin	1	0	4>1
+zl	zero	f113r.17	11	0	chotar	chokar	0	0	2>2
+zl	zero	f113r.18	6	1	chkaiin	cheeey	1	0	4>2
+zl	zero	f113r.25	8	1	rair	shedy	1	1	4>1
+zl	zero	f113r.27	11	0	tchey	sheoky	1	1	2>1
+zl	zero	f113r.28	7	1	daiin	cheeeo	1	0	4>1
+zl	zero	f113r.32	10	1	okaiin	chedy	1	0	4>1
+zl	zero	f113r.35	2	0	y	sh	0	1	2>2
+zl	zero	f113r.40	2	1	tarar	cheey	1	0	2>1
+zl	zero	f113r.40	3	1	cheey	cheokeol	1	0	2>1
+zl	zero	f113r.41	4	1	okaiin	cheey	1	0	4>1
+zl	zero	f113r.43	8	1	aiin	cheeey	1	0	4>2
+zl	zero	f113r.43	10	1	ol	chedy	1	0	4>1
+zl	zero	f113r.46	4	1	lkaiin	chkal	1	0	4>1
+zl	zero	f113r.46	6	1	kar	cheeody	0	0	2>2
+zl	zero	f113v.13	5	1	okol	shedy	1	1	4>1
+zl	zero	f113v.14	3	1	al	sheey	1	1	3>1 4>1
+zl	zero	f113v.17	2	1	saraiin	shedy	1	1	4>1
+zl	zero	f113v.19	9	0	okal	ched	1	0	3>1 4>1
+zl	zero	f113v.21	8	0	kaiin	chp	1	0	4>1
+zl	zero	f113v.22	3	1	okaiin	cheeky	1	0	4>2
+zl	zero	f113v.23	9	1	al	cheody	1	0	3>1 4>1
+zl	zero	f113v.27	2	0	y	cheeo	1	0	2>4
+zl	zero	f113v.35	5	0	r	chedy	1	0	3>1 4>1
+zl	zero	f113v.36	9	0	p	chedy	1	0	4>1
+zl	zero	f113v.44	2	1	daiin	cheal	1	0	4>1
+zl	zero	f113v.46	3	0	lkaiin	cheey	1	0	4>1
+zl	zero	f113v.46	6	0	al	cheey	1	0	3>1 4>1
+zl	zero	f113v.48	7	0	qokaiin	chedy	1	0	4>1
+zl	zero	f114r.4	8	1	cheokaiin	shedy	0	1	1>1
+zl	zero	f114r.12	10	1	sheod	chody	1	0	2>1
+zl	zero	f114r.15	5	1	okod	chodar	0	0	2>2
+zl	zero	f114r.15	13	1	qokaiin	ched	1	0	4>1
+zl	zero	f114r.16	14	0	otol	chedy	1	0	3>1
+zl	zero	f114r.18	4	1	y	cheodeeey	1	0	2>4
+zl	zero	f114r.25	4	1	qokeedy	chedy	1	0	2>1
+zl	zero	f114r.27	3	1	daiin	sheedy	1	1	4>2
+zl	zero	f114r.29	11	1	ar	shol	0	1	2>2
+zl	zero	f114r.30	2	0	y	chedar	0	0	2>2
+zl	zero	f114v.3	9	1	qotchedy	choty	1	0	2>4
+zl	zero	f114v.4	9	0	daiin	chedaiin	1	0	4>1
+zl	zero	f114v.9	11	1	qotal	chedy	1	0	4>1
+zl	zero	f114v.16	8	1	chdaiin	chdal	1	0	4>2
+zl	zero	f114v.16	11	1	choky	chol	0	0	2>2
+zl	zero	f114v.20	4	1	qokol	shedy	1	1	4>1
+zl	zero	f114v.24	2	1	olkaiin	cheotaiin	1	0	4>1
+zl	zero	f114v.27	10	0	qokaiin	chokeey	1	0	4>1
+zl	zero	f114v.29	5	1	otcheed	chedy	1	0	4>1
+zl	zero	f114v.30	2	0	y	cheey	1	0	2>1
+zl	zero	f114v.33	2	1	kaiin	sheey	1	1	4>1
+zl	zero	f115r.3	6	0	qol	chedy	0	0	1>1
+zl	zero	f115r.4	4	1	olkeechdy	chor	0	0	2>2
+zl	zero	f115r.7	5	0	chedy	chedar	0	0	2>2
+zl	zero	f115r.10	6	1	qokor	chedaiin	1	0	4>1
+zl	zero	f115r.11	2	1	daiin	chedy	1	0	4>1
+zl	zero	f115r.11	3	1	chedy	chol	0	0	2>2
+zl	zero	f115r.11	4	1	chol	chedy	1	0	4>1
+zl	zero	f115r.14	10	1	lodar	chtar	0	0	2>2
+zl	zero	f115r.15	6	0	qokar	chedy	1	0	3>1 4>1
+zl	zero	f115r.17	2	1	qol	cheey	0	0	1>1
+zl	zero	f115r.20	7	1	qoky	chor	0	0	2>2
+zl	zero	f115r.23	4	1	qokeod	chody	1	0	3>1
+zl	zero	f115r.24	6	1	aiin	cheey	1	0	4>1
+zl	zero	f115r.24	9	0	or	chl	1	0	4>1
+zl	zero	f115r.25	6	1	qokeeody	choar	0	0	2>2
+zl	zero	f115r.25	7	1	choar	cheey	1	0	2>1
+zl	zero	f115r.27	6	0	qoky	chol	0	0	2>2
+zl	zero	f115r.29	10	0	ol	chedyo	1	0	4>1
+zl	zero	f115r.33	2	0	y	cheey	1	0	2>1
+zl	zero	f115r.33	8	0	aiin	cheey	1	0	4>1
+zl	zero	f115r.34	6	0	raiin	cheky	1	0	4>1
+zl	zero	f115r.36	2	0	daiin	cheey	1	0	4>1
+zl	zero	f115r.38	11	0	daiin	shedy	1	1	4>1
+zl	zero	f115r.39	2	0	y	chey	1	0	2>4
+zl	zero	f115r.42	9	1	qokain	chep	1	0	4>2
+zl	zero	f115r.43	7	1	qokchedy	chotar	1	0	2>4
+zl	zero	f115v.2	8	1	qokchdy	chdar	0	0	2>2
+zl	zero	f115v.6	7	1	qokor	shed	1	1	4>1
+zl	zero	f115v.21	4	1	lkeeshdy	cheeo	1	0	2>4
+zl	zero	f115v.24	8	1	rchl	cho	0	0	2>2
+zl	zero	f115v.26	6	1	al	chokedy	1	0	3>1 4>1
+zl	zero	f115v.27	6	1	qot	cheody	0	0	1>1 2>2
+zl	zero	f115v.27	10	1	oteed	chkal	1	0	3>1
+zl	zero	f115v.28	2	0	y	chey	1	0	2>4
+zl	zero	f115v.28	6	0	chedy	chol	0	0	2>2
+zl	zero	f115v.28	7	0	chol	chedy	1	0	4>1
+zl	zero	f115v.28	8	0	chedy	chdy	1	0	2>4
+zl	zero	f115v.29	9	0	sheot	shedy	1	1	2>1
+zl	zero	f115v.34	8	1	qoky	shedy	1	1	2>1
+zl	zero	f115v.42	3	0	al	sheey	1	1	3>1 4>1
+zl	zero	f115v.44	2	1	ototar	sheey	0	1	1>1
+zl	zero	f115v.45	2	0	yk	chedaiin	0	0	1>1
+zl	zero	f115v.45	3	0	chedaiin	chody	0	0	1>1
+zl	zero	f116r.2	11	1	oky	char	0	0	2>2
+zl	zero	f116r.5	5	1	otal	chedy	1	0	3>1
+zl	zero	f116r.11	3	1	aiin	shed	1	1	4>1
+zl	zero	f116r.11	8	1	okedy	chedy	0	0	1>1
+zl	zero	f116r.13	7	1	okey	chedy	1	0	2>1
+zl	zero	f116r.16	3	1	chedy	sheedy	0	1	2>2
+zl	zero	f116r.17	8	1	qol	chedy	0	0	1>1
+zl	zero	f116r.21	6	1	qol	chl	0	0	1>1
+zl	zero	f116r.22	5	1	qokain	chedy	1	0	4>1
+zl	zero	f116r.23	4	1	lkar	shedy	1	1	2>1 3>1
+zl	zero	f116r.23	6	1	qokal	shedy	0	1	1>1
+zl	zero	f116r.24	5	1	oty	shedy	1	1	2>1
+zl	zero	f116r.24	10	1	kedy	chey	1	0	2>4
+zl	zero	f116r.25	2	1	chol	sheky	1	1	4>1
+zl	zero	f116r.28	10	0	ky	chedy	1	0	2>1
+zl	zero	f116r.29	5	0	lshey	chl	1	0	4>1
+zl	zero	f116r.37	13	0	cheam	sham	1	1	3>1
+zl	zero	f116r.38	8	0	okaiin	chedy	1	0	4>1
+zl	zero	f116r.40	9	0	ol	chedy	1	0	4>1
+zl	zero	f116r.41	3	1	shar	shar	1	1	3>1
+zl	zero	f116r.42	10	1	qokan	cham	1	0	4>1
+zl	zero	f116r.49	8	1	or	cheey	1	0	4>1
+zl	free	f1r.16	9	0	chodaiin	sho	1	1	1>2 3>2 4>2
+zl	free	f1r.20	2	1	shok	chor	0	0	2>2
+zl	free	f1v.6	2	1	choky	chol	0	0	2>2
+zl	free	f1v.6	5	0	l	shol	0	1	2>2
+zl	free	f1v.8	9	0	chody	chol	0	0	2>2
+zl	free	f2r.8	5	1	s	shol	0	1	2>2
+zl	free	f2r.12	7	1	an	chan	1	0	1>2 3>2 4>2
+zl	free	f3r.2	5	1	qotcham	cham	1	0	2>1 3>1 4>1
+zl	free	f3r.4	2	1	schey	chor	0	0	2>2
+zl	free	f3r.4	6	1	cham	cho	0	0	2>2
+zl	free	f3r.20	4	1	odaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f3v.7	3	1	otcham	chor	0	0	2>2
+zl	free	f4v.10	4	1	okeody	chol	0	0	2>2
+zl	free	f4v.14	4	0	key	chtody	0	0	2>2
+zl	free	f5v.5	7	1	dal	chol	0	0	2>2
+zl	free	f6r.1	3	1	y	shol	0	1	2>2
+zl	free	f6r.4	2	1	dar	cho	0	0	2>2
+zl	free	f6r.7	5	1	s	chol	0	0	2>2
+zl	free	f6v.2	8	1	kchey	chor	0	0	2>2
+zl	free	f6v.5	3	0	cha	chodam	0	0	2>2
+zl	free	f6v.9	3	1	dal	chor	0	0	2>2
+zl	free	f6v.13	4	1	s	chor	0	0	2>2
+zl	free	f7r.2	4	0	r	shor	0	1	2>2
+zl	free	f7r.4	2	1	qokcho	cho	0	0	2>2
+zl	free	f7r.7	7	1	shody	shol	0	1	2>2
+zl	free	f7v.8	3	0	r	cho	0	0	2>2
+zl	free	f7v.8	4	0	cho	cheeody	0	0	2>2
+zl	free	f8r.5	4	1	r	cheeey	0	0	2>2
+zl	free	f8r.18	6	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f8r.19	7	1	kaiin	shol	1	1	1>2 3>2 4>2
+zl	free	f8v.2	5	1	sheaiin	shor	1	1	1>2 3>2 4>2
+zl	free	f8v.3	6	1	chear	shol	0	1	2>2
+zl	free	f8v.12	2	1	pchar	cho	0	0	2>2
+zl	free	f8v.15	8	1	char	cheeky	0	0	2>2
+zl	free	f8v.15	9	1	cheeky	chor	0	0	2>2
+zl	free	f9r.5	2	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f9v.7	2	0	qo	chol	0	0	2>2
+zl	free	f10v.7	4	0	ky	chol	0	0	2>2
+zl	free	f11v.6	4	0	qot	chor	0	0	2>2
+zl	free	f11v.7	6	0	s	chold	0	0	2>2
+zl	free	f13r.7	3	1	qoky	chol	0	0	2>2
+zl	free	f13r.9	3	1	shey	chol	0	0	2>2
+zl	free	f13v.6	6	1	oty	shor	0	1	2>2
+zl	free	f13v.9	6	1	y	cho	0	0	2>2
+zl	free	f15r.3	5	1	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f15r.4	3	1	chodaiin	chl	0	0	1>1
+zl	free	f15r.5	3	0	r	shor	0	1	2>2
+zl	free	f15r.11	3	1	otaiin	chl	0	0	1>1
+zl	free	f15v.4	3	1	choky	shol	0	1	2>2
+zl	free	f15v.8	6	1	oty	shol	0	1	2>2
+zl	free	f16r.12	2	0	dy	cho	0	0	2>2
+zl	free	f16v.6	6	0	chkar	chol	0	0	2>2
+zl	free	f16v.8	2	1	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f16v.8	8	0	char	chor	0	0	2>2
+zl	free	f16v.9	4	1	okaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f17r.11	4	1	okaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f17v.8	5	1	dy	choldaiin	0	0	2>2
+zl	free	f18r.10	2	1	dar	shor	0	1	2>2
+zl	free	f19r.7	2	0	qok	cho	0	0	2>2
+zl	free	f19r.8	5	1	dal	chor	0	0	2>2
+zl	free	f19v.9	3	1	oky	chor	0	0	2>2
+zl	free	f19v.10	2	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f20r.3	2	1	qoteey	cho	0	0	2>2
+zl	free	f20r.3	4	1	chodaiin	sho	1	1	1>2 3>2 4>2
+zl	free	f20v.4	4	1	aiin	shol	1	1	1>2 3>2 4>2
+zl	free	f20v.8	3	1	choraly	sho	0	1	2>2
+zl	free	f21r.1	9	0	otaiin	chan	1	0	1>2 3>2 4>2
+zl	free	f21r.6	6	0	ky	chol	0	0	2>2
+zl	free	f21r.7	4	1	chokeody	cho	0	0	2>2
+zl	free	f21r.9	2	1	okaiin	sho	1	1	1>2 3>2 4>2
+zl	free	f21r.12	2	0	ykeey	chor	0	0	2>2
+zl	free	f21v.3	6	1	choty	chor	0	0	2>2
+zl	free	f21v.4	4	1	choty	chol	0	0	2>2
+zl	free	f21v.5	5	1	l	sho	0	1	2>2
+zl	free	f22r.5	6	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f22v.9	3	1	shody	chol	0	0	2>2
+zl	free	f23r.2	3	1	ar	chor	0	0	2>2
+zl	free	f23v.5	3	1	chear	shor	0	1	2>2
+zl	free	f24r.1	4	0	y	chor	0	0	2>2
+zl	free	f24r.5	2	1	qodar	cho	0	0	2>2
+zl	free	f24r.18	4	0	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f24v.14	3	0	cheeodam	sho	0	1	2>2
+zl	free	f25r.4	6	1	s	chan	0	0	2>2
+zl	free	f25v.4	3	1	qokcho	shol	0	1	2>2
+zl	free	f27r.2	6	1	dar	shokyd	0	1	2>2
+zl	free	f27r.8	4	0	t	chol	0	0	2>2
+zl	free	f27v.1	4	1	cho	sho	0	1	2>2
+zl	free	f27v.4	5	1	chl	chol	0	0	2>2
+zl	free	f28v.7	6	1	daiin	sho	1	1	1>2 3>2 4>2
+zl	free	f29r.1	4	1	aiin	chep	1	0	1>2 3>2 4>2
+zl	free	f29r.2	5	0	oky	cho	0	0	2>2
+zl	free	f29v.2	3	0	s	chol	0	0	2>2
+zl	free	f29v.4	8	1	shot	sho	0	1	2>2
+zl	free	f29v.9	6	1	ydaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f29v.10	3	1	okaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f30r.2	3	1	chey	chkeey	0	0	2>2
+zl	free	f30r.3	2	0	chodaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f30r.9	3	1	qochar	chol	0	0	2>2
+zl	free	f30r.13	2	1	chodaiin	chtchey	1	0	1>2 3>2 4>2
+zl	free	f30v.4	3	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f31r.5	2	0	daiin	sheeody	1	1	1>2 3>2 4>2
+zl	free	f31v.2	9	0	daiin	cheody	0	0	1>1
+zl	free	f31v.10	2	0	dar	choar	0	0	2>2
+zl	free	f32v.4	3	1	chr	chor	0	0	2>2
+zl	free	f32v.6	3	0	kchan	chol	1	0	1>2 3>2 4>2
+zl	free	f33r.3	7	1	chdal	chechdaiin	0	0	2>2
+zl	free	f33r.4	9	0	dar	cheedy	0	0	2>2
+zl	free	f33r.4	10	0	cheedy	chkeey	0	0	2>2
+zl	free	f33r.7	6	1	aiin	cheekaiin	1	0	1>2 3>2 4>2
+zl	free	f33v.5	12	1	ykar	cheky	1	0	2>1 3>1 4>1
+zl	free	f33v.9	4	1	aiin	chor	1	0	1>2 3>2 4>2
+zl	free	f34r.13	8	1	qokchdy	chor	0	0	2>2
+zl	free	f34v.4	8	1	qoldar	chedy	1	0	2>1 3>1 4>1
+zl	free	f34v.5	10	0	qokar	chekaly	0	0	2>2
+zl	free	f34v.5	11	0	chekaly	chalky	0	0	2>2
+zl	free	f34v.9	10	0	kal	shs	0	1	2>2
+zl	free	f35r.6	3	1	char	chan	0	0	2>2
+zl	free	f36r.2	2	1	oral	shor	0	1	2>2
+zl	free	f37r.2	8	0	qokaiin	sho	1	1	1>2 3>2 4>2
+zl	free	f38v.2	4	0	key	sho	0	1	2>2
+zl	free	f38v.2	7	1	s	chol	0	0	2>2
+zl	free	f38v.5	3	1	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f39r.7	3	1	chedy	cholal	0	0	2>2
+zl	free	f39r.8	4	1	qokaiin	chkeey	1	0	1>2 3>2 4>2
+zl	free	f39r.13	5	1	qokaiin	chor	1	0	1>2 3>2 4>2
+zl	free	f39v.2	4	0	kar	chol	0	0	2>2
+zl	free	f39v.3	2	1	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f39v.7	4	1	qokar	sheedy	0	1	2>2
+zl	free	f39v.10	10	1	ar	sheedy	0	1	2>2
+zl	free	f39v.14	4	1	okaiin	cholody	1	0	1>2 3>2 4>2
+zl	free	f41r.7	6	0	okedy	chkedy	0	0	2>2
+zl	free	f41r.10	2	0	sshok	shedy	1	1	2>1 3>1 4>1
+zl	free	f41v.3	5	1	aiin	shekey	1	1	1>2 3>2 4>2
+zl	free	f42r.7	6	1	cham	shan	0	1	2>2
+zl	free	f42r.11	5	0	daiin	shol	1	1	1>2 3>2 4>2
+zl	free	f42r.12	5	1	chokaiin	choeky	1	0	1>2 3>2 4>2
+zl	free	f42r.13	4	1	shot	shol	0	1	2>2
+zl	free	f42v.3	5	1	oky	chol	0	0	2>2
+zl	free	f42v.15	2	1	chokey	chol	0	0	2>2
+zl	free	f43r.4	9	0	kalchdy	cholky	0	0	2>2
+zl	free	f43r.5	2	0	ykar	chedy	1	0	2>1 3>1 4>1
+zl	free	f43r.5	3	0	chedy	shekody	0	1	2>2
+zl	free	f43v.8	7	1	daiin	sheody	0	1	1>1
+zl	free	f44r.5	5	0	char	cheeky	0	0	2>2
+zl	free	f44r.10	7	1	choky	chol	0	0	2>2
+zl	free	f44v.1	5	0	d	chor	0	0	2>2
+zl	free	f44v.2	7	1	daiin	shol	1	1	1>2 3>2 4>2
+zl	free	f44v.4	6	1	shky	sho	0	1	2>2
+zl	free	f44v.8	4	1	odaiin	shol	1	1	1>2 3>2 4>2
+zl	free	f44v.11	2	0	okal	chol	0	0	2>2
+zl	free	f45r.2	6	1	qokaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f46r.3	2	1	daiin	shor	1	1	1>2 3>2 4>2
+zl	free	f46r.4	2	1	tshedar	chol	0	0	2>2
+zl	free	f46r.13	3	0	akaiin	shol	1	1	1>2 3>2 4>2
+zl	free	f46r.13	5	0	okeey	chol	0	0	2>2
+zl	free	f46r.14	7	1	dam	chdam	1	0	2>1 3>1 4>1
+zl	free	f46r.15	2	0	qokar	shol	0	1	2>2
+zl	free	f46v.4	8	1	tar	cham	1	0	2>1 3>1 4>1
+zl	free	f46v.6	6	1	qotedy	sheedy	0	1	2>2
+zl	free	f46v.7	4	0	dam	ched	1	0	2>1 3>1 4>1
+zl	free	f46v.13	2	1	ykar	chedy	1	0	2>1 3>1 4>1
+zl	free	f47r.6	7	1	aiin	shol	1	1	1>2 3>2 4>2
+zl	free	f47r.9	5	1	okal	chol	0	0	2>2
+zl	free	f47v.5	3	1	shees	chor	0	0	2>2
+zl	free	f48v.6	14	0	tar	chedy	1	0	2>1 3>1 4>1
+zl	free	f49r.1	3	1	dy	shor	0	1	2>2
+zl	free	f49r.8	2	0	chot	chor	0	0	2>2
+zl	free	f49r.18	4	1	od	cho	0	0	2>2
+zl	free	f49r.21	2	0	odcho	chor	0	0	2>2
+zl	free	f49v.4	3	1	qokchod	sho	0	1	2>2
+zl	free	f49v.26	6	0	s	chol	0	0	2>2
+zl	free	f49v.30	3	1	d	chol	0	0	2>2
+zl	free	f49v.36	5	1	s	cho	0	0	2>2
+zl	free	f49v.38	2	1	chokeo	sho	0	1	2>2
+zl	free	f49v.40	4	1	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f49v.44	2	1	chokaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f49v.48	3	1	chey	chor	0	0	2>2
+zl	free	f49v.48	5	1	chokaly	chor	0	0	2>2
+zl	free	f50r.3	3	1	kar	sheedy	0	1	2>2
+zl	free	f50v.5	9	1	chedy	chkedy	0	0	2>2
+zl	free	f50v.6	10	1	otar	chkeey	0	0	2>2
+zl	free	f51r.10	6	1	kchey	shol	0	1	2>2
+zl	free	f51v.7	4	1	qokcheody	cho	0	0	2>2
+zl	free	f51v.12	3	0	daiin	cho	1	0	1>2 3>2 4>2
+zl	free	f52r.2	2	1	oty	shor	0	1	2>2
+zl	free	f52r.5	2	1	oky	chor	0	0	2>2
+zl	free	f52r.5	5	1	okchar	shor	0	1	2>2
+zl	free	f52v.2	2	1	ytchey	chol	0	0	2>2
+zl	free	f52v.11	2	1	daiin	shor	1	1	1>2 3>2 4>2
+zl	free	f53r.2	4	0	s	cho	0	0	2>2
+zl	free	f54r.9	10	0	s	sho	0	1	2>2
+zl	free	f54v.1	2	1	pcheodar	chpal	1	0	2>1 3>1 4>1
+zl	free	f54v.4	2	0	dar	chor	0	0	2>2
+zl	free	f54v.4	4	1	cheky	chol	0	0	2>2
+zl	free	f54v.4	7	1	chody	chol	0	0	2>2
+zl	free	f54v.7	2	1	daiin	sheody	0	1	1>1
+zl	free	f54v.13	2	0	y	chol	0	0	2>2
+zl	free	f54v.16	2	1	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f55r.5	5	1	okal	chol	0	0	2>2
+zl	free	f55r.12	7	1	okaiin	chelal	1	0	1>2 3>2 4>2
+zl	free	f56r.4	2	0	qot	chor	0	0	2>2
+zl	free	f56r.10	2	0	yt	chor	0	0	2>2
+zl	free	f56r.14	2	0	s	chol	0	0	2>2
+zl	free	f56v.3	2	1	ochey	chol	0	0	2>2
+zl	free	f56v.5	2	1	qoteees	sho	0	1	2>2
+zl	free	f57r.3	7	1	cheody	cheeody	0	0	2>2
+zl	free	f57r.4	7	1	okeeody	chteody	0	0	2>2
+zl	free	f57r.7	6	0	oteeod	shekey	0	1	2>2
+zl	free	f66v.5	4	1	qokedy	chokal	0	0	2>2
+zl	free	f66v.6	8	1	keody	chepar	0	0	2>2
+zl	free	f66v.11	3	1	aiin	shekeod	1	1	1>2 3>2 4>2
+zl	free	f66v.12	10	1	dar	chkchody	0	0	2>2
+zl	free	f68r1.3	4	1	qocheey	chokal	0	0	2>2
+zl	free	f68v3.2	10	0	daiin	sheody	0	1	1>1
+zl	free	f69r.4	7	0	chkal	shol	0	1	2>2
+zl	free	f70r2.1	4	1	chkey	shep	0	1	2>2
+zl	free	f70r2.11	4	1	qokal	chol	0	0	2>2
+zl	free	f75r.3	6	1	kain	sheeky	1	1	1>2 3>2 4>2
+zl	free	f75r.16	3	1	qokar	sheedy	0	1	2>2
+zl	free	f75r.28	9	0	l	sheedy	0	1	2>2
+zl	free	f75v.10	2	1	qokeed	chedy	1	0	2>1 3>1 4>1
+zl	free	f75v.39	4	0	qol	sheedy	0	1	2>2
+zl	free	f75v.48	2	0	qokear	chedy	1	0	2>1 3>1 4>1
+zl	free	f75v.66	2	1	okal	sheedy	0	1	2>2
+zl	free	f76r.24	3	0	qol	sheedy	0	1	2>2
+zl	free	f76r.43	6	1	sheeoldy	chol	0	0	2>2
+zl	free	f76r.49	4	1	oky	shol	0	1	2>2
+zl	free	f76v.9	7	1	al	cheedy	0	0	2>2
+zl	free	f76v.11	10	1	qokedy	shedam	0	1	2>2
+zl	free	f76v.13	4	1	qol	sheedy	0	1	2>2
+zl	free	f76v.14	3	1	qol	cheedy	0	0	2>2
+zl	free	f76v.18	6	1	qokedy	chol	0	0	2>2
+zl	free	f76v.22	11	0	lal	chedy	1	0	2>1 3>1 4>1
+zl	free	f76v.29	2	1	sar	sheedy	0	1	2>2
+zl	free	f76v.40	8	1	qokaiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f77r.13	3	0	qol	sheedy	0	1	2>2
+zl	free	f77r.17	4	1	qokedy	sheed	0	1	2>2
+zl	free	f77r.18	2	1	daiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f77r.18	10	0	qol	cheedy	0	0	2>2
+zl	free	f77r.35	5	1	qokain	sheedy	1	1	1>2 3>2 4>2
+zl	free	f77r.37	5	1	qokain	cheedy	1	0	1>2 3>2 4>2
+zl	free	f77r.44	4	1	qol	cheedy	0	0	2>2
+zl	free	f77r.44	6	1	qokear	cheey	1	0	2>1 3>1 4>1
+zl	free	f77v.7	9	0	chs	shdal	0	1	2>2
+zl	free	f77v.25	7	1	dal	sheedy	0	1	2>2
+zl	free	f78r.19	6	1	qokain	chl	0	0	1>1
+zl	free	f78r.21	3	1	qokain	cheeky	1	0	1>2 3>2 4>2
+zl	free	f78r.35	5	1	qokain	cheeky	1	0	1>2 3>2 4>2
+zl	free	f78v.17	2	1	qol	sheedy	0	1	2>2
+zl	free	f78v.24	8	1	kshdy	shol	0	1	2>2
+zl	free	f79r.19	3	1	cheey	chol	0	0	2>2
+zl	free	f79r.22	3	0	dal	sheedy	0	1	2>2
+zl	free	f79r.43	9	1	ar	cheedy	0	0	2>2
+zl	free	f79v.3	4	0	qokain	sheedy	1	1	1>2 3>2 4>2
+zl	free	f79v.21	3	1	qokal	sheedy	0	1	2>2
+zl	free	f79v.30	2	1	qokain	sheeky	1	1	1>2 3>2 4>2
+zl	free	f79v.35	4	1	kain	chl	0	0	1>1
+zl	free	f81r.1	3	1	qokedy	shol	0	1	2>2
+zl	free	f81r.19	2	1	qokedy	sheedy	0	1	2>2
+zl	free	f81r.25	2	1	sar	shedy	1	1	2>1 3>1 4>1
+zl	free	f81r.29	2	0	y	sheedy	0	1	2>2
+zl	free	f81v.24	6	1	qol	cheedy	0	0	2>2
+zl	free	f81v.25	3	1	qotedy	shol	0	1	2>2
+zl	free	f82r.6	2	0	sar	shedy	1	1	2>1 3>1 4>1
+zl	free	f82r.9	3	0	qokaiin	chkedy	1	0	1>2 3>2 4>2
+zl	free	f82r.25	9	0	lar	sheey	1	1	2>1 3>1 4>1
+zl	free	f82r.29	2	0	d	cheey	1	0	2>1 3>1 4>1
+zl	free	f82r.31	8	1	qokain	cheedy	1	0	1>2 3>2 4>2
+zl	free	f82v.5	5	1	qokedal	shol	0	1	2>2
+zl	free	f82v.11	4	1	qokeey	cheeky	0	0	2>2
+zl	free	f82v.12	2	1	dal	shol	0	1	2>2
+zl	free	f82v.13	6	1	qokain	cholkaiin	1	0	1>2 3>2 4>2
+zl	free	f82v.17	10	0	qotedy	chtedy	0	0	2>2
+zl	free	f82v.19	4	1	cheal	chedy	1	0	2>1 3>1 4>1
+zl	free	f82v.26	6	1	qol	sheedy	0	1	2>2
+zl	free	f82v.38	4	1	qokaiin	sholdy	1	1	1>2 3>2 4>2
+zl	free	f83r.2	4	1	qokaiin	shol	1	1	1>2 3>2 4>2
+zl	free	f83r.4	4	1	qokedy	chkedy	0	0	2>2
+zl	free	f83r.13	3	1	tar	shedy	1	1	2>1 3>1 4>1
+zl	free	f83r.19	2	0	sar	shedaiin	1	1	2>1 3>1 4>1
+zl	free	f83r.19	6	1	ched	shedy	1	1	2>1 3>1 4>1
+zl	free	f83r.44	2	1	skar	shedy	1	1	2>1 3>1 4>1
+zl	free	f83v.12	9	1	olkar	sheedy	0	1	2>2
+zl	free	f83v.24	6	1	dalshal	shldy	1	1	2>1 3>1 4>1
+zl	free	f83v.27	5	1	qokaiin	cheeky	1	0	1>2 3>2 4>2
+zl	free	f83v.28	2	1	qol	shol	0	1	2>2
+zl	free	f83v.29	3	1	cheal	shedy	1	1	2>1 3>1 4>1
+zl	free	f84r.21	2	1	qokaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f84r.24	3	1	tar	shedy	1	1	2>1 3>1 4>1
+zl	free	f85r1.6	5	1	qokeey	chor	0	0	2>2
+zl	free	f85r1.11	6	1	dal	chdal	0	0	2>2
+zl	free	f85r1.11	7	1	chdal	chor	0	0	2>2
+zl	free	f85r1.14	8	0	aiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f85r1.22	3	1	tar	chedy	1	0	2>1 3>1 4>1
+zl	free	f85r1.23	8	1	aiin	chol	1	0	1>2 3>2 4>2
+zl	free	f85r1.31	10	0	dchdal	chol	0	0	2>2
+zl	free	f85r2.5	3	0	olkar	shoral	0	1	2>2
+zl	free	f86v6.2	2	1	ochody	chol	0	0	2>2
+zl	free	f86v6.3	5	1	chedy	chor	0	0	2>2
+zl	free	f86v6.3	9	1	qokchdy	chdal	0	0	2>2
+zl	free	f86v6.4	3	1	shdy	shor	0	1	2>2
+zl	free	f86v6.19	7	1	qokaiin	cholkar	1	0	1>2 3>2 4>2
+zl	free	f86v6.36	4	0	qokar	chol	0	0	2>2
+zl	free	f86v5.2	6	1	qokar	shor	0	1	2>2
+zl	free	f86v5.4	3	1	oky	sheeey	0	1	2>2
+zl	free	f86v5.10	7	1	qokar	chor	0	0	2>2
+zl	free	f86v5.31	4	1	ytchdy	chol	0	0	2>2
+zl	free	f86v3.10	6	0	qotchedar	sheedy	0	1	2>2
+zl	free	f86v3.19	5	1	qokam	chol	0	0	2>2
+zl	free	f86v3.19	7	1	kchdy	chol	0	0	2>2
+zl	free	f87r.5	9	0	dar	chor	0	0	2>2
+zl	free	f87r.14	2	1	daiin	shol	1	1	1>2 3>2 4>2
+zl	free	f88r.20	7	0	aiin	chor	1	0	1>2 3>2 4>2
+zl	free	f88r.22	3	1	okaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f88r.31	3	1	chear	chol	0	0	2>2
+zl	free	f88v.17	3	0	qokeody	chor	0	0	2>2
+zl	free	f89r1.9	9	0	qokain	cheamy	1	0	1>2 3>2 4>2
+zl	free	f89r1.10	8	1	dal	chor	0	0	2>2
+zl	free	f89r2.7	10	0	chody	cheedy	0	0	2>2
+zl	free	f89r2.12	13	0	dar	cho	0	0	2>2
+zl	free	f89r2.13	10	0	cheky	chol	0	0	2>2
+zl	free	f89r2.13	12	0	daiin	chol	1	0	1>2 3>2 4>2
+zl	free	f89r2.14	17	1	dal	cheeody	0	0	2>2
+zl	free	f89r2.22	8	1	shody	sholdy	0	1	2>2
+zl	free	f89r2.25	10	1	qokeody	chol	0	0	2>2
+zl	free	f89v2.9	5	0	daiin	chor	1	0	1>2 3>2 4>2
+zl	free	f89v2.10	12	0	daiin	chkam	1	0	1>2 3>2 4>2
+zl	free	f89v1.18	5	1	dal	chol	0	0	2>2
+zl	free	f89v1.20	7	0	okal	choldy	0	0	2>2
+zl	free	f90r2.3	4	1	qokeo	chol	0	0	2>2
+zl	free	f90v1.1	11	0	r	cheokeey	0	0	2>2
+zl	free	f93r.2	3	1	s	chol	0	0	2>2
+zl	free	f93r.6	4	1	s	cho	0	0	2>2
+zl	free	f93r.6	6	1	s	chol	0	0	2>2
+zl	free	f93v.4	6	1	qokchody	chol	0	0	2>2
+zl	free	f94r.4	5	0	kchdy	cheedy	0	0	2>2
+zl	free	f94r.5	2	1	daiin	chekar	0	0	1>1
+zl	free	f95r1.4	6	1	kain	cholky	1	0	1>2 3>2 4>2
+zl	free	f95r1.7	9	1	chdy	chkam	0	0	2>2
+zl	free	f95r1.8	3	0	chdaiin	cholkaiin	1	0	1>2 3>2 4>2
+zl	free	f95v2.1	8	1	qotedaiin	shor	1	1	1>2 3>2 4>2
+zl	free	f95v2.4	5	1	shar	shekydy	0	1	2>2
+zl	free	f95v1.9	5	0	k	shol	0	1	2>2
+zl	free	f96r.8	5	1	qokeeey	chol	0	0	2>2
+zl	free	f96r.11	7	0	aiin	chokey	1	0	1>2 3>2 4>2
+zl	free	f99r.16	4	0	s	shor	0	1	2>2
+zl	free	f99r.42	5	1	qokeeey	chs	0	0	2>2
+zl	free	f99v.23	2	1	qokeey	chol	0	0	2>2
+zl	free	f99v.39	2	0	dar	shol	0	1	2>2
+zl	free	f101r.6	4	1	shody	sho	0	1	2>2
+zl	free	f101r.8	9	1	shok	chol	0	0	2>2
+zl	free	f101r.9	11	0	aiin	chl	0	0	1>1
+zl	free	f102v2.30	7	0	qokeod	sheey	1	1	2>1 3>1 4>1
+zl	free	f102v1.11	9	1	daiin	cheody	0	0	1>1
+zl	free	f102v1.21	7	0	cheodaiin	cheody	0	0	1>1
+zl	free	f103r.7	3	0	chey	shs	0	1	2>2
+zl	free	f103r.15	3	1	qokeey	shol	0	1	2>2
+zl	free	f103r.37	9	0	eeey	shalky	0	1	2>2
+zl	free	f103r.43	2	1	tar	cheal	1	0	2>1 3>1 4>1
+zl	free	f103r.43	8	1	qokal	sheedy	0	1	2>2
+zl	free	f103r.45	3	1	qokeedy	shol	0	1	2>2
+zl	free	f103v.7	3	1	shey	chol	0	0	2>2
+zl	free	f103v.19	5	1	chalkar	cheeey	0	0	2>2
+zl	free	f103v.32	6	1	shal	chedy	1	0	2>1 3>1 4>1
+zl	free	f103v.33	6	1	okaiin	cheody	0	0	1>1
+zl	free	f103v.38	7	0	chey	chol	0	0	2>2
+zl	free	f103v.39	5	1	lcharar	shol	0	1	2>2
+zl	free	f104r.4	3	0	l	sheedy	0	1	2>2
+zl	free	f104r.6	2	0	y	cheeody	0	0	2>2
+zl	free	f104r.20	5	1	qokaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f104r.26	2	1	shar	sheey	1	1	2>1 3>1 4>1
+zl	free	f104r.32	7	1	kaiin	shoda	1	1	1>2 3>2 4>2
+zl	free	f104r.34	8	1	otaiin	cheody	0	0	1>1
+zl	free	f104r.35	6	1	chey	chol	0	0	2>2
+zl	free	f104r.36	3	1	qotar	chopar	0	0	2>2
+zl	free	f104v.3	2	1	shod	chedy	1	0	2>1 3>1 4>1
+zl	free	f104v.4	6	1	qotched	chol	0	0	2>2
+zl	free	f104v.6	10	1	qokain	cheedy	1	0	1>2 3>2 4>2
+zl	free	f104v.7	10	0	chedy	cheedy	0	0	2>2
+zl	free	f104v.19	9	1	qotched	sho	0	1	2>2
+zl	free	f104v.29	12	0	l	cheed	0	0	2>2
+zl	free	f104v.30	3	1	kaiin	cheody	0	0	1>1
+zl	free	f104v.41	8	0	raiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f104v.42	4	1	lchal	cheedy	0	0	2>2
+zl	free	f104v.42	9	1	dar	cheed	0	0	2>2
+zl	free	f105r.13	7	1	qoked	shedy	1	1	2>1 3>1 4>1
+zl	free	f105r.13	9	1	qoteody	cheedy	0	0	2>2
+zl	free	f105r.29	6	0	aiin	chol	1	0	1>2 3>2 4>2
+zl	free	f105v.26	10	1	alkaiin	chs	1	0	1>2 3>2 4>2
+zl	free	f105v.29	8	1	qoeedy	sho	0	1	2>2
+zl	free	f105v.35	6	0	otcheedy	chor	0	0	2>2
+zl	free	f105v.37	6	1	lkaiin	chs	1	0	1>2 3>2 4>2
+zl	free	f105v.37	9	1	tchdy	sheeey	0	1	2>2
+zl	free	f106r.2	9	1	ched	chedy	1	0	2>1 3>1 4>1
+zl	free	f106r.11	8	1	chokar	cholky	0	0	2>2
+zl	free	f106r.24	5	1	otchodar	cho	0	0	2>2
+zl	free	f106r.30	3	1	lkaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f106r.30	8	0	kain	shor	1	1	1>2 3>2 4>2
+zl	free	f106r.33	3	1	chokaiin	sheody	0	1	1>1
+zl	free	f106r.39	5	1	aiin	cheody	0	0	1>1
+zl	free	f106r.40	6	1	lkaiin	sheedy	1	1	1>2 3>2 4>2
+zl	free	f106r.42	2	1	pcheodar	shol	0	1	2>2
+zl	free	f106r.46	8	1	qokain	cheedy	1	0	1>2 3>2 4>2
+zl	free	f106v.3	6	0	al	cho	0	0	2>2
+zl	free	f106v.5	8	1	otaiin	chepar	1	0	1>2 3>2 4>2
+zl	free	f106v.21	7	0	okal	sheedy	0	1	2>2
+zl	free	f106v.23	4	0	shar	chor	0	0	2>2
+zl	free	f106v.23	7	0	chdy	chol	0	0	2>2
+zl	free	f106v.24	6	1	chdaiin	chdal	1	0	1>2 3>2 4>2
+zl	free	f106v.25	5	1	shar	chol	0	0	2>2
+zl	free	f106v.36	4	1	qokaiin	cholkaiin	1	0	1>2 3>2 4>2
+zl	free	f107r.5	7	1	qokear	chedy	1	0	2>1 3>1 4>1
+zl	free	f107r.12	2	0	y	chol	0	0	2>2
+zl	free	f107r.19	7	1	aiin	cholal	1	0	1>2 3>2 4>2
+zl	free	f107r.19	9	1	dy	cheeody	0	0	2>2
+zl	free	f107r.28	3	1	aiin	chl	0	0	1>1
+zl	free	f107r.29	3	0	ar	shol	0	1	2>2
+zl	free	f107r.35	2	1	daiin	shl	0	1	1>1
+zl	free	f107r.43	4	1	daiin	sheody	0	1	1>1
+zl	free	f107r.46	2	1	sar	cheey	1	0	2>1 3>1 4>1
+zl	free	f107v.3	5	1	qokaiin	shol	1	1	1>2 3>2 4>2
+zl	free	f107v.21	4	1	kaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f107v.26	4	1	qokain	cheody	0	0	1>1
+zl	free	f107v.27	8	1	taraiin	sho	1	1	1>2 3>2 4>2
+zl	free	f107v.30	6	1	otaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f111r.2	2	0	daiin	sheeky	1	1	1>2 3>2 4>2
+zl	free	f111r.3	9	0	qokeear	cheokedy	0	0	2>2
+zl	free	f111r.8	5	1	daiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f111r.11	6	0	oteedaiin	sheedy	1	1	1>2 3>2 4>2
+zl	free	f111r.12	10	1	ar	shedam	0	1	2>2
+zl	free	f111r.28	4	1	qokeod	cheokeey	0	0	2>2
+zl	free	f111r.30	4	1	qotchey	chtar	0	0	2>2
+zl	free	f111r.30	6	1	ar	chkeey	0	0	2>2
+zl	free	f111r.39	10	1	qokeey	cheamar	0	0	2>2
+zl	free	f111r.41	3	1	raiin	cheody	0	0	1>1
+zl	free	f111v.12	9	0	lchal	sheey	1	1	2>1 3>1 4>1
+zl	free	f111v.22	9	1	al	chan	0	0	2>2
+zl	free	f111v.30	5	1	qokain	chechey	1	0	1>2 3>2 4>2
+zl	free	f111v.37	5	0	qokain	shalky	1	1	1>2 3>2 4>2
+zl	free	f111v.43	3	1	daiin	sheeky	1	1	1>2 3>2 4>2
+zl	free	f112r.17	4	1	olkeear	cheey	1	0	2>1 3>1 4>1
+zl	free	f112r.25	7	1	kedy	chor	0	0	2>2
+zl	free	f112r.26	3	1	chedy	chedam	0	0	2>2
+zl	free	f112r.30	5	1	okeody	chol	0	0	2>2
+zl	free	f112r.33	7	1	chedy	shdal	0	1	2>2
+zl	free	f112v.17	7	0	chdaiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f112v.21	5	1	qoeedy	chol	0	0	2>2
+zl	free	f112v.23	7	1	cheedaiin	sheedy	1	1	1>2 3>2 4>2
+zl	free	f112v.24	9	0	cheedaiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f112v.25	4	1	otaiin	cheedy	1	0	1>2 3>2 4>2
+zl	free	f112v.37	9	1	qokaiin	chol	1	0	1>2 3>2 4>2
+zl	free	f112v.38	7	1	chedy	chol	0	0	2>2
+zl	free	f112v.43	5	0	al	chol	0	0	2>2
+zl	free	f112v.46	10	0	kain	chdal	1	0	1>2 3>2 4>2
+zl	free	f113r.9	5	1	qokaiin	cho	1	0	1>2 3>2 4>2
+zl	free	f113r.11	11	0	keody	chor	0	0	2>2
+zl	free	f113r.14	4	0	l	chol	0	0	2>2
+zl	free	f113r.17	3	1	shar	shol	0	1	2>2
+zl	free	f113r.17	6	0	qok	chol	0	0	2>2
+zl	free	f113r.18	6	1	chkaiin	cheeey	1	0	1>2 3>2 4>2
+zl	free	f113r.43	8	1	aiin	cheeey	1	0	1>2 3>2 4>2
+zl	free	f113r.43	14	1	am	chedam	0	0	2>2
+zl	free	f113r.46	6	1	kar	cheeody	0	0	2>2
+zl	free	f113v.16	2	1	daiin	chl	0	0	1>1
+zl	free	f113v.22	3	1	okaiin	cheeky	1	0	1>2 3>2 4>2
+zl	free	f113v.22	7	1	okaiin	cheody	0	0	1>1
+zl	free	f113v.41	7	0	aiin	cheody	0	0	1>1
+zl	free	f114r.26	8	1	okaiin	cheody	0	0	1>1
+zl	free	f114r.27	3	1	daiin	sheedy	1	1	1>2 3>2 4>2
+zl	free	f114r.29	11	1	ar	shol	0	1	2>2
+zl	free	f114r.41	3	1	daiin	sheody	0	1	1>1
+zl	free	f114v.16	8	1	chdaiin	chdal	1	0	1>2 3>2 4>2
+zl	free	f114v.16	11	1	choky	chol	0	0	2>2
+zl	free	f114v.29	5	1	otcheed	chedy	1	0	2>1 3>1 4>1
+zl	free	f115r.4	4	1	olkeechdy	chor	0	0	2>2
+zl	free	f115r.6	11	0	qotar	chedam	0	0	2>2
+zl	free	f115r.11	3	1	chedy	chol	0	0	2>2
+zl	free	f115r.14	10	1	lodar	chtar	0	0	2>2
+zl	free	f115r.20	7	1	qoky	chor	0	0	2>2
+zl	free	f115r.25	6	1	qokeeody	choar	0	0	2>2
+zl	free	f115r.25	7	1	choar	cheey	1	0	2>1 3>1 4>1
+zl	free	f115r.27	6	0	qoky	chol	0	0	2>2
+zl	free	f115r.40	6	1	qokl	sheedy	0	1	2>2
+zl	free	f115r.42	9	1	qokain	chep	1	0	1>2 3>2 4>2
+zl	free	f115v.15	5	1	qokain	chl	0	0	1>1
+zl	free	f115v.24	2	1	pcheo	cheeody	0	0	2>2
+zl	free	f115v.24	8	1	rchl	cho	0	0	2>2
+zl	free	f115v.27	10	1	oteed	chkal	1	0	2>1 3>1 4>1
+zl	free	f115v.28	6	0	chedy	chol	0	0	2>2
+zl	free	f115v.37	2	1	tshar	shor	0	1	2>2
+zl	free	f115v.40	5	0	s	cho	0	0	2>2
+zl	free	f116r.16	3	1	chedy	sheedy	0	1	2>2
+zl	free	f116r.29	10	0	aiin	chl	0	0	1>1
+zl	free	f116r.34	4	1	raiin	shek	0	1	1>1
+zl	free	f116r.37	13	0	cheam	sham	1	1	2>1 3>1 4>1
+zl	free	f116r.47	9	1	okal	chedkaly	0	0	2>2
+it	zero	f1r.5	3	1	y	chear	0	0	2>2
+it	zero	f1r.16	8	0	chodaiin	sho	1	1	4>2
+it	zero	f1v.6	2	1	choky	chol	0	0	2>2
+it	zero	f1v.8	10	0	chody	chol	0	0	2>2
+it	zero	f2r.12	7	1	an	chan	1	0	3>2
+it	zero	f2r.13	3	1	ykeey	chey	1	0	2>4
+it	zero	f2v.7	6	1	chees	chr	0	0	1>1
+it	zero	f3r.2	5	1	qotcham	cham	1	0	3>1
+it	zero	f3r.4	2	1	schey	chor	0	0	2>2
+it	zero	f3r.4	4	0	chal	cham	1	0	3>1 4>1
+it	zero	f3r.4	5	0	cham	cham	1	0	3>1
+it	zero	f3r.5	4	1	s	cham	0	0	1>1
+it	zero	f3r.13	6	0	qokchey	cheody	0	0	2>2
+it	zero	f3r.20	4	1	odaiin	chol	1	0	4>2
+it	zero	f3v.8	4	0	chor	chekeol	0	0	1>1
+it	zero	f4r.1	5	0	ol	sheey	1	1	4>1
+it	zero	f4v.10	5	0	chol	chokeody	1	0	4>1
+it	zero	f4v.12	6	1	keey	shar	0	1	2>2
+it	zero	f4v.12	7	0	shar	char	1	0	3>1
+it	zero	f4v.13	5	1	chokody	shodaiin	1	1	2>4
+it	zero	f5v.5	7	1	dal	chol	0	0	2>2
+it	zero	f6r.1	3	1	y	shol	0	1	2>2
+it	zero	f6r.4	2	1	dar	cho	0	0	2>2
+it	zero	f6v.1	6	0	qoar	shor	0	1	2>2
+it	zero	f6v.1	9	0	s	chear	0	0	1>1
+it	zero	f6v.2	8	1	kchey	chor	0	0	2>2
+it	zero	f6v.9	3	1	dal	chor	0	0	2>2
+it	zero	f7r.3	3	1	cheodaiin	sheey	0	1	1>1
+it	zero	f7r.7	7	1	shody	shol	0	1	2>2
+it	zero	f7r.8	7	1	keey	choty	1	0	2>4
+it	zero	f7v.6	3	1	sheod	sheodaiin	1	1	2>1
+it	zero	f8r.4	4	1	chor	sheey	0	1	1>1
+it	zero	f8r.9	9	0	daiin	shor	1	1	4>2
+it	zero	f8r.10	2	1	daiin	cheey	1	0	4>1
+it	zero	f8r.11	6	0	ytchody	chot	1	0	2>4
+it	zero	f8r.14	9	0	lody	cholal	0	0	2>2
+it	zero	f8r.17	4	1	qokar	chl	1	0	3>1 4>1
+it	zero	f8r.18	6	1	daiin	chor	1	0	4>2
+it	zero	f8r.18	7	1	chor	cha	0	0	1>1
+it	zero	f8r.19	7	1	kaiin	shol	1	1	4>2
+it	zero	f8v.2	5	1	sheaiin	shor	1	1	4>2
+it	zero	f8v.3	6	1	chear	shol	0	1	2>2
+it	zero	f8v.12	2	1	pchar	cho	0	0	2>2
+it	zero	f8v.12	6	0	shear	cheeotaiin	0	0	2>2
+it	zero	f8v.15	9	1	cheeky	chor	0	0	2>2
+it	zero	f8v.16	2	0	chor	chear	0	0	1>1
+it	zero	f9r.5	2	1	daiin	chor	1	0	4>2
+it	zero	f10v.7	4	0	chol	cheky	1	0	4>1
+it	zero	f13r.7	3	1	qoky	chol	0	0	2>2
+it	zero	f13r.9	2	1	oldy	shey	1	1	2>4
+it	zero	f13r.9	3	1	shey	chol	0	0	2>2
+it	zero	f13v.6	6	1	oty	shor	0	1	2>2
+it	zero	f13v.9	6	1	y	cho	0	0	2>2
+it	zero	f14r.11	4	1	dy	shey	1	1	2>4
+it	zero	f15r.3	5	1	daiin	chol	1	0	4>2
+it	zero	f15v.4	3	1	choky	shol	0	1	2>2
+it	zero	f15v.6	2	1	qotchey	choty	1	0	2>4
+it	zero	f15v.8	6	1	oty	shol	0	1	2>2
+it	zero	f16r.13	4	1	dy	shey	1	1	2>4
+it	zero	f16v.6	4	0	oty	chkar	0	0	2>2
+it	zero	f16v.6	5	0	chkar	chol	0	0	2>2
+it	zero	f16v.8	2	1	daiin	chol	1	0	4>2
+it	zero	f16v.9	4	1	okaiin	chol	1	0	4>2
+it	zero	f17r.11	4	1	okaiin	chol	1	0	4>2
+it	zero	f17v.8	5	1	dy	choldaiin	0	0	2>2
+it	zero	f17v.17	3	1	sar	she	0	1	2>2
+it	zero	f18r.10	2	1	dar	shor	0	1	2>2
+it	zero	f19r.6	2	0	y	shor	0	1	2>2
+it	zero	f19r.8	5	1	dal	chor	0	0	2>2
+it	zero	f19v.9	3	1	oky	chor	0	0	2>2
+it	zero	f19v.10	2	1	daiin	chor	1	0	4>2
+it	zero	f20r.3	2	1	qoteey	cho	0	0	2>2
+it	zero	f20r.3	4	1	chodaiin	sho	1	1	4>2
+it	zero	f20r.6	4	1	qotol	cheey	1	0	4>1
+it	zero	f20r.8	4	1	r	cheody	1	0	3>1 4>1
+it	zero	f20r.13	4	0	chor	cheey	0	0	1>1
+it	zero	f20v.4	4	1	aiin	shol	1	1	4>2
+it	zero	f20v.8	3	1	choraly	sho	0	1	2>2
+it	zero	f20v.9	3	0	keody	cho	0	0	2>2
+it	zero	f21r.1	7	0	otaiin	chan	1	0	4>2
+it	zero	f21r.2	4	0	oky	sheaiin	1	1	2>4
+it	zero	f21r.3	7	0	qokchey	chey	1	0	2>4
+it	zero	f21r.7	4	1	chokeody	cho	0	0	2>2
+it	zero	f21r.9	2	1	okaiin	sho	1	1	4>2
+it	zero	f21r.12	3	1	chor	sheey	0	1	1>1
+it	zero	f21v.3	6	1	choty	chor	0	0	2>2
+it	zero	f21v.4	4	1	choty	chol	0	0	2>2
+it	zero	f22r.5	6	1	daiin	chor	1	0	4>2
+it	zero	f22r.8	6	0	qoky	chotaiin	1	0	2>4
+it	zero	f22v.9	3	1	shody	chol	0	0	2>2
+it	zero	f23r.2	3	1	ar	chor	0	0	2>2
+it	zero	f23v.5	3	1	chear	shor	0	1	2>2
+it	zero	f24r.5	2	1	qodar	cho	0	0	2>2
+it	zero	f24r.14	4	1	qod	char	0	0	2>2
+it	zero	f24r.18	5	0	daiin	chol	1	0	4>2
+it	zero	f25r.2	3	0	chor	chrky	0	0	1>1
+it	zero	f25r.2	7	0	qod	sho	0	1	2>2
+it	zero	f26r.3	9	1	y	sheey	1	1	2>1
+it	zero	f26r.8	2	1	daiin	shedy	1	1	4>1
+it	zero	f26r.9	11	0	okeedy	cheky	1	0	2>1
+it	zero	f26v.2	12	1	alys	chedy	0	0	1>1
+it	zero	f26v.3	9	0	odar	chedy	1	0	2>1 3>1 4>1
+it	zero	f26v.4	10	1	okeo	chekaiin	0	0	1>1
+it	zero	f26v.6	3	1	keody	shedy	1	1	2>1
+it	zero	f26v.6	11	1	chey	cheky	1	0	2>1
+it	zero	f27r.1	3	1	shey	shoteo	1	1	2>4
+it	zero	f27r.2	6	1	dar	shokyd	0	1	2>2
+it	zero	f27r.4	3	1	chor	char	0	0	1>1
+it	zero	f27r.7	2	1	kchey	chey	1	0	2>4
+it	zero	f27r.9	3	0	keeod	sho	0	1	2>2
+it	zero	f27r.9	5	0	tchey	chol	0	0	2>2
+it	zero	f27r.12	3	1	cheokeey	chey	1	0	2>4
+it	zero	f27v.1	4	1	cho	sho	0	1	2>2
+it	zero	f27v.4	4	1	kcheed	chl	1	0	3>1
+it	zero	f27v.5	2	0	qoky	shkeeo	1	1	2>1
+it	zero	f28r.2	8	1	dchar	chakod	1	0	4>1
+it	zero	f28v.7	6	1	daiin	sho	1	1	4>2
+it	zero	f29r.1	4	1	aiin	chep	1	0	4>2
+it	zero	f29r.2	5	0	oky	chol	0	0	2>2
+it	zero	f29r.2	6	0	chol	chchoty	1	0	4>1
+it	zero	f29r.2	7	0	chchoty	choky	1	0	2>4
+it	zero	f29v.3	9	1	s	she	0	1	1>1
+it	zero	f29v.9	6	1	ydaiin	cho	1	0	4>2
+it	zero	f29v.10	3	1	okaiin	cho	1	0	4>2
+it	zero	f30r.2	3	1	chey	chkeey	0	0	2>2
+it	zero	f30r.2	8	1	shey	she	0	1	2>2
+it	zero	f30r.9	7	1	chor	cheky	0	0	1>1
+it	zero	f30r.12	5	1	daiin	chkeaiin	1	0	4>1
+it	zero	f30r.13	2	1	chodaiin	chtchey	1	0	4>2
+it	zero	f30r.13	3	1	chtchey	chear	0	0	2>2
+it	zero	f30v.1	6	0	chepchy	shor	0	1	2>2
+it	zero	f30v.4	3	1	daiin	chor	1	0	4>2
+it	zero	f30v.9	3	1	chor	sheey	0	1	1>1
+it	zero	f31r.3	2	0	qokeey	chey	1	0	2>4
+it	zero	f31r.6	4	0	qotedy	chepar	0	0	2>2
+it	zero	f31r.6	5	0	chepar	chedy	1	0	3>1
+it	zero	f31r.12	4	1	okedy	sheey	0	1	1>1
+it	zero	f31r.14	3	1	or	chedy	1	0	4>1
+it	zero	f32r.6	3	0	tchey	chedy	1	0	2>1
+it	zero	f32v.6	2	0	okchan	chol	1	0	4>2
+it	zero	f33r.2	3	1	qokar	cheky	1	0	3>1 4>1
+it	zero	f33r.3	3	1	y	cheky	1	0	2>1
+it	zero	f33r.3	5	1	qokedy	shedy	1	1	2>1
+it	zero	f33r.4	8	0	dar	cheedy	0	0	2>2
+it	zero	f33r.4	9	0	cheedy	chkeey	0	0	2>2
+it	zero	f33r.7	6	1	aiin	cheekaiin	1	0	4>2
+it	zero	f33v.5	12	1	ykar	cheky	1	0	3>1
+it	zero	f33v.6	6	1	chdy	chdy	1	0	2>4
+it	zero	f33v.8	2	0	darar	sheey	1	1	2>1 3>1 4>1
+it	zero	f33v.9	4	1	aiin	chor	1	0	4>2
+it	zero	f34r.2	2	1	ytar	sheody	1	1	3>1
+it	zero	f34r.5	2	1	qoteedy	shedy	1	1	2>1
+it	zero	f34r.6	7	1	daiin	cheky	1	0	4>1
+it	zero	f34r.11	2	1	qokeey	sh	0	1	2>2
+it	zero	f34r.13	8	1	qokchdy	chor	0	0	2>2
+it	zero	f34r.14	10	0	qokal	chedy	0	0	1>1
+it	zero	f34r.15	3	1	chekar	cheky	1	0	2>1 3>1
+it	zero	f34r.15	4	1	cheky	shek	0	1	2>2
+it	zero	f34v.4	3	1	chekal	shedy	1	1	2>1 3>1
+it	zero	f34v.4	8	1	qoldar	chedy	1	0	3>1
+it	zero	f34v.5	7	0	kair	chedy	1	0	4>1
+it	zero	f34v.5	10	0	chekaly	cholky	0	0	2>2
+it	zero	f34v.6	7	1	ypchdaiin	chedy	0	0	1>1
+it	zero	f34v.7	3	1	chedy	chey	1	0	2>4
+it	zero	f34v.8	9	1	oldar	chdar	0	0	2>2
+it	zero	f34v.9	6	1	kchdy	chedy	1	0	2>1
+it	zero	f34v.9	8	1	qokedy	chdy	1	0	2>4
+it	zero	f34v.11	7	0	okal	shedy	1	1	3>1 4>1
+it	zero	f35r.1	6	0	choty	char	0	0	2>2
+it	zero	f35r.9	5	0	chear	shor	0	1	2>2
+it	zero	f35r.10	6	1	r	chl	1	0	3>1 4>1
+it	zero	f36v.7	6	0	cho	shan	0	1	2>2
+it	zero	f36v.12	4	0	oty	chd	1	0	2>4
+it	zero	f36v.13	2	1	oky	she	0	1	2>2
+it	zero	f37r.2	7	0	qokaiin	sho	1	1	4>2
+it	zero	f37r.4	5	0	dar	chol	0	0	2>2
+it	zero	f38r.2	2	0	okseey	chodys	1	0	2>4
+it	zero	f38v.5	3	1	daiin	chol	1	0	4>2
+it	zero	f39r.3	2	1	qokalchdy	chekaiin	1	0	2>1
+it	zero	f39r.3	10	0	or	cheey	1	0	4>1
+it	zero	f39r.4	9	1	ordy	chees	1	0	2>4
+it	zero	f39r.7	2	1	dchdar	chedy	0	0	1>1
+it	zero	f39r.7	3	1	chedy	cholal	0	0	2>2
+it	zero	f39r.8	4	1	qokaiin	chkeey	1	0	4>2
+it	zero	f39r.10	2	1	pchdar	shedy	1	1	2>1
+it	zero	f39r.13	5	1	qokaiin	chor	1	0	4>2
+it	zero	f39r.14	6	1	daiin	chedy	1	0	4>1
+it	zero	f39r.14	10	1	otal	chdam	1	0	3>1
+it	zero	f39v.3	2	1	daiin	chor	1	0	4>2
+it	zero	f39v.4	3	1	okeey	chody	0	0	1>1
+it	zero	f39v.5	3	1	or	sheky	1	1	4>1
+it	zero	f39v.10	10	1	ar	sheedy	0	1	2>2
+it	zero	f39v.11	5	1	qokar	chl	1	0	3>1 4>1
+it	zero	f39v.14	4	1	okaiin	cholody	1	0	4>2
+it	zero	f41r.7	6	0	ykedy	chkedy	0	0	2>2
+it	zero	f41r.7	8	1	qokedy	chedy	1	0	2>1
+it	zero	f41r.10	3	0	shok	shedy	1	1	3>1
+it	zero	f41v.3	5	1	aiin	shekey	1	1	4>2
+it	zero	f42r.7	5	1	shotaiin	cham	1	0	4>1
+it	zero	f42r.11	3	1	cho	chody	1	0	2>1
+it	zero	f42r.11	5	0	daiin	chol	1	0	4>2
+it	zero	f42r.12	5	1	chokaiin	choeky	1	0	4>2
+it	zero	f42r.14	3	1	kshey	choty	1	0	2>4
+it	zero	f42v.3	5	1	oky	chol	0	0	2>2
+it	zero	f42v.11	5	1	kchol	cheal	1	0	4>1
+it	zero	f42v.15	2	1	chokey	chol	0	0	2>2
+it	zero	f43r.7	7	1	okedy	chdy	1	0	1>4
+it	zero	f43r.8	3	1	chedy	cheody	0	0	2>2
+it	zero	f43r.12	4	0	qokol	shedy	1	1	4>1
+it	zero	f43v.3	7	1	oky	chdy	1	0	2>4
+it	zero	f43v.8	4	1	oteody	chedy	1	0	4>1
+it	zero	f43v.11	2	0	y	sheey	1	1	2>1
+it	zero	f43v.11	6	0	yteey	cheody	0	0	2>2
+it	zero	f43v.11	12	0	chdy	choty	1	0	2>4
+it	zero	f43v.12	2	0	y	shee	0	1	2>2
+it	zero	f43v.12	8	0	ekaiin	chedy	1	0	4>1
+it	zero	f43v.14	4	1	okeedy	chedal	1	0	2>4
+it	zero	f43v.16	7	1	qoky	chey	1	0	2>4
+it	zero	f44r.5	4	0	qoteey	chor	0	0	2>2
+it	zero	f44r.5	6	1	cheeky	sheey	1	1	2>1
+it	zero	f44r.10	6	1	choky	choky	1	0	2>4
+it	zero	f44r.10	7	1	choky	chol	0	0	2>2
+it	zero	f44v.2	7	1	daiin	shol	1	1	4>2
+it	zero	f44v.4	6	1	shky	sho	0	1	2>2
+it	zero	f44v.8	4	1	odaiin	shol	1	1	4>2
+it	zero	f45r.1	4	1	oty	shey	1	1	2>4
+it	zero	f45r.2	6	1	qokaiin	chol	1	0	4>2
+it	zero	f46r.3	2	1	daiin	shor	1	1	4>2
+it	zero	f46r.4	2	1	tshedar	chol	0	0	2>2
+it	zero	f46r.5	6	1	chdy	shky	1	1	2>4
+it	zero	f46r.6	3	1	dytedy	shee	0	1	2>2
+it	zero	f46r.6	12	1	dykedy	chdam	1	0	2>1
+it	zero	f46r.8	6	1	shdy	chky	1	0	2>4
+it	zero	f46r.9	2	1	tshdy	shdy	1	1	2>4
+it	zero	f46r.11	8	0	ldy	shear	0	1	2>2
+it	zero	f46r.14	7	1	dam	chdam	1	0	4>1
+it	zero	f46v.4	8	1	tar	cham	1	0	3>1
+it	zero	f46v.5	2	1	lodaiin	shedy	1	1	4>1
+it	zero	f46v.5	4	1	qokedy	chdy	1	0	2>4
+it	zero	f46v.5	8	1	daiin	chedy	1	0	4>1
+it	zero	f46v.6	6	1	qotedy	sheedy	0	1	2>2
+it	zero	f46v.7	4	0	dam	ched	1	0	4>1
+it	zero	f46v.7	7	0	chedy	chedy	1	0	2>1
+it	zero	f46v.12	3	1	aly	chdam	1	0	2>1
+it	zero	f46v.13	2	1	ykar	chedy	1	0	3>1
+it	zero	f47r.1	4	0	sheaiin	shol	1	1	4>2
+it	zero	f47r.6	7	1	aiin	shol	1	1	4>2
+it	zero	f47v.4	2	1	qotol	sheey	1	1	4>1
+it	zero	f47v.12	2	0	cho	cho	0	0	2>2
+it	zero	f48r.6	8	0	otal	ched	1	0	3>1
+it	zero	f48v.1	10	0	tchdy	chdy	1	0	2>4
+it	zero	f48v.3	7	1	chody	chedy	1	0	2>1 4>1
+it	zero	f48v.6	13	0	ytar	chedy	1	0	3>1
+it	zero	f48v.8	2	1	oteody	chkey	1	0	4>1
+it	zero	f48v.9	5	1	otchedy	cheky	1	0	2>1
+it	zero	f49r.1	3	1	dy	shor	0	1	2>2
+it	zero	f49r.7	2	1	qokeor	cheey	1	0	4>1
+it	zero	f49r.18	4	1	od	cho	0	0	2>2
+it	zero	f49r.19	3	1	r	cheey	1	0	3>1 4>1
+it	zero	f49v.8	2	0	okeod	sho	0	1	2>2
+it	zero	f49v.40	4	1	daiin	chol	1	0	4>2
+it	zero	f49v.44	2	1	chokaiin	cho	1	0	4>2
+it	zero	f49v.48	3	1	chey	chor	0	0	2>2
+it	zero	f49v.48	5	1	chokaly	chor	0	0	2>2
+it	zero	f49v.52	3	1	r	cheey	1	0	3>1 4>1
+it	zero	f50r.3	3	1	kar	sheedy	0	1	2>2
+it	zero	f50r.4	3	0	qokar	chedy	1	0	3>1 4>1
+it	zero	f50r.7	6	1	otal	she	1	1	3>1
+it	zero	f50v.2	4	1	okaiin	shedy	1	1	4>1
+it	zero	f50v.2	9	1	keody	cheey	1	0	2>1
+it	zero	f50v.5	9	1	chedy	chkedy	0	0	2>2
+it	zero	f50v.6	10	1	otar	chkeey	0	0	2>2
+it	zero	f51r.4	4	1	okol	cheody	1	0	4>1
+it	zero	f51r.10	6	1	kchey	shol	0	1	2>2
+it	zero	f51v.7	4	1	qokcheody	cho	0	0	2>2
+it	zero	f51v.11	2	1	ycheoky	sheey	1	1	2>1
+it	zero	f51v.11	4	1	ykeey	chey	1	0	2>4
+it	zero	f52r.2	2	1	oty	shor	0	1	2>2
+it	zero	f52r.5	2	1	oky	chor	0	0	2>2
+it	zero	f52r.6	2	1	daiin	shedaiin	1	1	4>1
+it	zero	f52r.8	6	0	s	cheey	0	0	1>1
+it	zero	f52v.2	2	1	ytchey	chol	0	0	2>2
+it	zero	f52v.11	2	1	daiin	shor	1	1	4>2
+it	zero	f53r.6	8	1	ykchdy	chees	1	0	2>4
+it	zero	f54r.5	2	1	sar	sh	0	1	2>2
+it	zero	f54r.5	4	0	okeodaiin	chokey	1	0	4>2
+it	zero	f54r.7	3	1	s	sheey	0	1	1>1
+it	zero	f54r.7	7	1	or	cheey	1	0	4>1
+it	zero	f54v.1	2	1	pcheodar	chpal	1	0	3>1
+it	zero	f54v.3	4	1	oky	cham	1	0	2>1
+it	zero	f54v.3	5	1	cham	chody	1	0	3>1
+it	zero	f54v.4	2	0	dar	chor	0	0	2>2
+it	zero	f54v.4	3	1	chor	cheky	0	0	1>1
+it	zero	f54v.4	4	1	cheky	chol	0	0	2>2
+it	zero	f54v.4	7	1	chody	chol	0	0	2>2
+it	zero	f54v.16	2	1	daiin	chol	1	0	4>2
+it	zero	f55r.3	6	1	chky	chdy	1	0	2>4
+it	zero	f55r.6	3	0	daiin	sho	1	1	4>2
+it	zero	f55r.12	7	1	okaiin	chelal	1	0	4>2
+it	zero	f55v.3	6	0	al	chedy	1	0	3>1 4>1
+it	zero	f55v.5	7	1	daiin	chedy	1	0	4>1
+it	zero	f55v.12	3	0	or	cheky	1	0	4>1
+it	zero	f56r.2	8	0	choty	sho	0	1	2>2
+it	zero	f56r.3	6	1	qokeey	chokeey	1	0	2>1
+it	zero	f56v.3	2	1	ochey	chol	0	0	2>2
+it	zero	f57r.3	4	1	qokeody	sheey	1	1	2>1 4>1
+it	zero	f57r.3	7	1	cheody	cheeody	0	0	2>2
+it	zero	f57r.3	8	1	cheeody	cheekeody	1	0	2>4
+it	zero	f57r.4	7	1	okeeody	chteody	0	0	2>2
+it	zero	f57r.4	8	1	chteody	cheody	0	0	2>2
+it	zero	f57r.9	9	1	daiin	chedy	1	0	4>1
+it	zero	f57r.10	3	1	kedy	shedaiin	1	1	2>1
+it	zero	f65v.4	3	0	otor	shedy	1	1	4>1
+it	zero	f65v.4	5	1	yteey	sheody	0	1	2>2
+it	zero	f65v.5	6	1	choky	chokeody	1	0	2>1
+it	zero	f66v.3	4	0	ar	sheeky	0	1	2>2
+it	zero	f66v.3	9	1	otal	chody	1	0	3>1
+it	zero	f66v.3	10	1	chody	cheky	1	0	2>1 4>1
+it	zero	f66v.5	4	1	qokedy	chokal	0	0	2>2
+it	zero	f66v.6	2	1	tchod	sheody	1	1	3>1
+it	zero	f66v.6	8	1	keody	chepar	0	0	2>2
+it	zero	f66v.7	4	0	chekeor	chody	1	0	3>1
+it	zero	f66v.9	2	1	pody	sheody	0	1	2>2
+it	zero	f66v.9	4	1	chpadar	sheey	1	1	4>1
+it	zero	f66v.11	3	1	aiin	shekeod	1	1	4>2
+it	zero	f66v.11	9	0	otar	chedy	1	0	2>1 4>1
+it	zero	f66v.12	3	1	okedy	cheky	0	0	1>1
+it	zero	f66v.12	5	1	dal	chekal	0	0	2>2
+it	zero	f66v.12	10	1	dar	chkchody	0	0	2>2
+it	zero	f68r1.2	5	1	cheey	cheeteey	1	0	2>4
+it	zero	f68r1.3	4	1	qocheey	chokal	0	0	2>2
+it	zero	f68r2.1	3	1	chor	sheal	0	1	1>1
+it	zero	f68v3.2	7	0	chal	sheey	1	1	3>1 4>1
+it	zero	f68v3.2	13	0	chor	cheoty	0	0	1>1
+it	zero	f68v3.3	5	1	chor	cheky	0	0	1>1
+it	zero	f68v2.1	6	1	ykeody	shdy	1	1	2>4
+it	zero	f68v2.1	7	1	shdy	shot	1	1	2>4
+it	zero	f69r.1	5	1	chey	shey	1	1	2>4
+it	zero	f69r.2	10	1	otol	cham	1	0	3>1
+it	zero	f70r2.1	4	1	chkey	shep	0	1	2>2
+it	zero	f70r2.12	2	1	qokal	shkal	0	1	1>1
+it	zero	f70r2.13	6	0	chdy	cham	1	0	2>1
+it	zero	f75r.1	8	0	qotar	shedy	1	1	3>1 4>1
+it	zero	f75r.3	6	1	kain	sheeky	1	1	4>2
+it	zero	f75r.4	7	1	dy	shey	1	1	2>4
+it	zero	f75r.11	8	1	okar	shedy	1	1	3>1 4>1
+it	zero	f75r.12	7	1	ol	cheey	1	0	4>1
+it	zero	f75r.12	8	1	cheey	shey	1	1	2>4
+it	zero	f75r.12	11	0	ol	shedy	1	1	4>1
+it	zero	f75r.15	9	0	or	shedy	1	1	4>1
+it	zero	f75r.16	9	1	qokain	chedy	1	0	4>1
+it	zero	f75r.17	2	1	pchedar	shepchy	0	1	1>1
+it	zero	f75r.17	5	0	dal	shal	0	1	2>2
+it	zero	f75r.18	4	1	qol	shedy	0	1	1>1
+it	zero	f75r.20	2	0	ry	shey	1	1	2>4
+it	zero	f75r.22	4	1	qokain	chedy	1	0	4>1
+it	zero	f75r.22	8	1	kar	chedy	1	0	2>1 3>1
+it	zero	f75r.23	7	0	qol	chedy	0	0	1>1
+it	zero	f75r.29	11	1	qokeedy	chedy	1	0	2>1
+it	zero	f75r.30	5	0	qokain	cheky	1	0	4>1
+it	zero	f75r.31	5	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f75r.32	9	0	qokar	shedy	1	1	3>1 4>1
+it	zero	f75r.33	4	0	qol	chedy	0	0	1>1
+it	zero	f75r.40	4	1	qokain	shedy	1	1	4>1
+it	zero	f75r.46	8	0	otol	chedy	1	0	3>1
+it	zero	f75v.10	2	1	qokeed	chedy	1	0	4>1
+it	zero	f75v.15	8	1	qokar	chedy	1	0	3>1 4>1
+it	zero	f75v.16	6	0	or	shedy	1	1	4>1
+it	zero	f75v.38	11	0	okar	sheky	1	1	3>1 4>1
+it	zero	f75v.40	11	0	ol	sheey	1	1	4>1
+it	zero	f75v.41	12	0	qol	cheey	0	0	1>1
+it	zero	f75v.41	13	1	cheey	chl	0	0	2>2
+it	zero	f75v.42	2	0	ol	sheey	1	1	4>1
+it	zero	f75v.44	6	1	ol	chedy	1	0	4>1
+it	zero	f75v.44	8	1	qol	chedy	0	0	1>1
+it	zero	f75v.47	6	1	ol	shedy	1	1	4>1
+it	zero	f75v.48	2	0	qokeor	chedy	1	0	4>1
+it	zero	f76r.2	8	1	qokeor	shedy	1	1	4>1
+it	zero	f76r.3	6	1	okedy	shky	1	1	1>4
+it	zero	f76r.3	12	0	ol	chedy	1	0	4>1
+it	zero	f76r.5	12	0	qokal	chdam	0	0	1>1
+it	zero	f76r.6	8	1	qokedy	sheey	1	1	2>1
+it	zero	f76r.8	6	1	qokeey	shedy	1	1	2>1
+it	zero	f76r.11	4	1	oteedy	chedy	1	0	2>1
+it	zero	f76r.12	12	0	sar	shedy	1	1	2>1
+it	zero	f76r.15	2	0	chor	shedy	0	1	1>1
+it	zero	f76r.19	5	1	qokeey	chedy	1	0	2>1
+it	zero	f76r.19	7	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f76r.20	3	1	qo	chedy	1	0	2>1 3>1
+it	zero	f76r.23	3	1	qokedy	chedy	1	0	2>1
+it	zero	f76r.23	4	1	chedy	chedy	1	0	2>1
+it	zero	f76r.25	8	1	ky	chey	1	0	2>4
+it	zero	f76r.29	2	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f76r.29	5	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f76r.32	13	1	rain	chedy	1	0	4>1
+it	zero	f76r.33	4	1	kal	shedy	1	1	3>1 4>1
+it	zero	f76r.34	7	1	shey	shedy	1	1	2>1
+it	zero	f76r.35	9	1	otar	chedy	1	0	2>1 4>1
+it	zero	f76r.36	2	1	qokal	shedy	0	1	1>1
+it	zero	f76r.42	9	1	qotal	shedy	1	1	4>1
+it	zero	f76r.43	6	1	sheeoldy	chol	0	0	2>2
+it	zero	f76r.46	9	1	okar	chedy	1	0	3>1 4>1
+it	zero	f76r.49	4	1	oky	shol	0	1	2>2
+it	zero	f76r.49	8	0	lkar	chedy	1	0	2>1 3>1
+it	zero	f76r.52	8	1	okar	shedy	1	1	3>1 4>1
+it	zero	f76r.53	3	1	qol	shedy	0	1	1>1
+it	zero	f76r.53	7	1	chal	shed	1	1	3>1 4>1
+it	zero	f76r.53	11	1	okal	chedyl	1	0	3>1 4>1
+it	zero	f76r.54	3	0	or	chedy	1	0	4>1
+it	zero	f76r.56	3	1	ol	shedy	1	1	4>1
+it	zero	f76v.2	6	1	okor	shedy	1	1	4>1
+it	zero	f76v.3	4	1	oteedy	chedaiin	1	0	2>1
+it	zero	f76v.5	8	0	okedy	chedy	0	0	1>1
+it	zero	f76v.6	9	0	otar	cheedy	0	0	2>2
+it	zero	f76v.11	8	1	oteedy	shedy	1	1	2>1
+it	zero	f76v.11	10	1	qokedy	shedam	0	1	2>2
+it	zero	f76v.12	7	0	qotal	chedy	1	0	4>1
+it	zero	f76v.12	11	0	qokol	chedy	1	0	4>1
+it	zero	f76v.13	7	1	qoteedy	chedy	1	0	2>1
+it	zero	f76v.15	4	1	chedal	chedy	1	0	2>1
+it	zero	f76v.16	5	1	qokedy	shedy	1	1	2>1
+it	zero	f76v.18	6	1	qokedy	chol	0	0	2>2
+it	zero	f76v.19	3	0	ar	sheey	1	1	2>1 3>1 4>1
+it	zero	f76v.19	5	1	otar	shedy	1	1	2>1 4>1
+it	zero	f76v.20	8	0	qokeedy	cheedy	0	0	2>2
+it	zero	f76v.20	10	0	qokeedy	shl	0	1	2>2
+it	zero	f76v.22	4	1	qotedy	chey	1	0	2>4
+it	zero	f76v.22	9	1	qokedy	chedy	1	0	2>1
+it	zero	f76v.22	11	0	lal	chedy	1	0	3>1
+it	zero	f76v.23	5	0	qokol	shedy	1	1	4>1
+it	zero	f76v.29	2	1	sar	sheedy	0	1	2>2
+it	zero	f76v.30	8	1	chkaiin	sheky	1	1	4>1
+it	zero	f76v.31	10	1	qotar	chedy	1	0	3>1 4>1
+it	zero	f76v.32	6	1	qokaiin	chedy	1	0	4>1
+it	zero	f76v.34	3	1	okeedy	chedy	1	0	2>1
+it	zero	f76v.38	3	0	chedy	shedy	1	1	2>1
+it	zero	f76v.39	4	1	qokaiin	shedy	1	1	4>1
+it	zero	f76v.40	5	1	daiin	shedy	1	1	4>1
+it	zero	f76v.40	8	1	qokaiin	cheedy	1	0	4>2
+it	zero	f76v.41	3	1	shey	chedy	1	0	2>1
+it	zero	f76v.41	5	1	qokedy	chedy	1	0	2>1
+it	zero	f76v.41	9	1	aiin	shedy	1	1	4>1
+it	zero	f77r.11	3	1	qokaiin	shedy	1	1	4>1
+it	zero	f77r.11	5	1	chol	shedy	1	1	4>1
+it	zero	f77r.11	9	1	oteedy	cham	1	0	2>1
+it	zero	f77r.12	4	0	qodeedy	shedaiin	1	1	2>1
+it	zero	f77r.12	6	1	chedy	shedaiin	1	1	2>1
+it	zero	f77r.12	9	0	ol	ched	1	0	4>1
+it	zero	f77r.13	5	0	tedy	chedy	1	0	2>1
+it	zero	f77r.14	6	1	qokaiin	shedy	1	1	4>1
+it	zero	f77r.15	2	1	qokeedy	shedy	1	1	2>1
+it	zero	f77r.15	4	1	qotol	shedy	1	1	4>1
+it	zero	f77r.16	5	1	qokaiin	shedy	1	1	4>1
+it	zero	f77r.17	4	1	qokedy	sheed	0	1	2>2
+it	zero	f77r.18	2	1	daiin	cheedy	1	0	4>2
+it	zero	f77r.20	6	1	qokain	sheey	1	1	4>1
+it	zero	f77r.21	2	1	chedaiin	shedy	0	1	1>1
+it	zero	f77r.21	6	1	qokeey	chedy	1	0	2>1
+it	zero	f77r.21	7	1	chedy	shear	0	1	2>2
+it	zero	f77r.22	8	1	chedaiin	cheey	0	0	1>1
+it	zero	f77r.23	3	1	qokaiin	chedy	1	0	4>1
+it	zero	f77r.23	7	1	qokeedy	chedy	1	0	2>1
+it	zero	f77r.25	3	0	qokor	shedy	1	1	4>1
+it	zero	f77r.25	5	1	qokal	shedar	0	1	1>1
+it	zero	f77r.27	4	1	okaiin	shedy	1	1	4>1
+it	zero	f77r.33	2	1	daiin	chedy	1	0	4>1
+it	zero	f77r.34	2	1	qokaiin	shedy	1	1	4>1
+it	zero	f77r.34	5	0	qol	chedy	0	0	1>1
+it	zero	f77r.35	3	1	okaiin	chedy	1	0	4>1
+it	zero	f77r.35	5	1	qokain	sheedy	1	1	4>2
+it	zero	f77r.35	7	1	qokaiin	chedaiin	1	0	4>1
+it	zero	f77r.35	8	1	chedaiin	chealy	0	0	1>1
+it	zero	f77r.37	5	1	qokain	cheedy	1	0	4>2
+it	zero	f77r.37	6	1	cheedy	cheey	1	0	2>1
+it	zero	f77r.44	6	1	qokear	cheey	1	0	3>1
+it	zero	f77v.8	2	1	qokeeey	shedy	1	1	2>1
+it	zero	f77v.9	12	0	qokedy	chedy	1	0	2>1
+it	zero	f77v.10	7	1	qokal	chedy	0	0	1>1
+it	zero	f77v.10	10	1	qol	shedy	0	1	1>1
+it	zero	f77v.11	6	1	qokal	chedy	0	0	1>1
+it	zero	f77v.12	5	1	okal	chedy	1	0	3>1 4>1
+it	zero	f77v.12	7	1	qokal	shedy	0	1	1>1
+it	zero	f77v.13	9	1	qokal	chedy	0	0	1>1
+it	zero	f77v.14	8	0	or	cheey	1	0	4>1
+it	zero	f77v.16	4	1	okaiin	shedy	1	1	4>1
+it	zero	f77v.17	3	0	qol	shedy	0	1	1>1
+it	zero	f77v.20	6	0	qokal	shed	0	1	1>1
+it	zero	f77v.22	3	1	qol	chedy	0	0	1>1
+it	zero	f77v.23	4	1	ol	shedy	1	1	4>1
+it	zero	f77v.25	7	1	dal	sheedy	0	1	2>2
+it	zero	f77v.30	3	1	ol	sheey	1	1	4>1
+it	zero	f77v.30	9	1	daiin	chedy	1	0	4>1
+it	zero	f77v.31	2	0	qoar	shedy	1	1	2>1 4>1
+it	zero	f77v.32	4	0	qokal	chedy	0	0	1>1
+it	zero	f77v.33	2	1	qokaiin	cheky	1	0	4>1
+it	zero	f77v.33	4	1	rar	chedy	1	0	2>1 3>1
+it	zero	f77v.36	3	1	qokal	shedy	0	1	1>1
+it	zero	f77v.37	6	0	qokain	cheey	1	0	4>1
+it	zero	f77v.39	6	1	qokal	shedy	0	1	1>1
+it	zero	f78r.4	3	1	qokedy	shedy	1	1	2>1
+it	zero	f78r.8	5	1	qokedy	shedy	1	1	2>1
+it	zero	f78r.8	7	1	ykedy	shedy	1	1	2>1
+it	zero	f78r.9	6	1	qokain	chedy	1	0	4>1
+it	zero	f78r.18	2	0	ol	chedy	1	0	4>1
+it	zero	f78r.21	3	1	qokain	cheeky	1	0	4>2
+it	zero	f78r.29	2	0	s	sheky	0	1	1>1
+it	zero	f78r.31	5	0	otal	shedy	1	1	3>1
+it	zero	f78r.32	4	1	qokain	chedy	1	0	4>1
+it	zero	f78r.35	5	1	qokain	cheeky	1	0	4>2
+it	zero	f78r.38	6	1	aiin	chedy	1	0	4>1
+it	zero	f78r.40	3	0	qol	shedy	0	1	1>1
+it	zero	f78v.6	4	0	or	sheey	1	1	4>1
+it	zero	f78v.10	4	0	or	shedy	1	1	4>1
+it	zero	f78v.11	2	1	qol	chedy	0	0	1>1
+it	zero	f78v.13	6	1	qol	chedy	0	0	1>1
+it	zero	f78v.14	3	1	qol	shedy	0	1	1>1
+it	zero	f78v.14	6	0	okol	chedy	1	0	4>1
+it	zero	f78v.15	3	0	qol	chedy	0	0	1>1
+it	zero	f78v.19	4	1	chedar	shedy	1	1	2>1 4>1
+it	zero	f78v.21	7	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f78v.22	4	1	ol	shedy	1	1	4>1
+it	zero	f78v.23	2	1	qol	chedy	0	0	1>1
+it	zero	f78v.24	8	1	kshdy	shol	0	1	2>2
+it	zero	f78v.25	9	1	ol	sham	1	1	4>1
+it	zero	f78v.26	6	1	ol	shedy	1	1	4>1
+it	zero	f78v.27	3	1	kar	shr	1	1	2>1 3>1
+it	zero	f78v.27	9	1	ol	chedy	1	0	4>1
+it	zero	f78v.29	4	1	qol	chedy	0	0	1>1
+it	zero	f78v.29	10	1	ol	shedy	1	1	4>1
+it	zero	f79r.1	5	1	or	shek	1	1	4>1
+it	zero	f79r.1	10	0	otal	shedy	1	1	3>1
+it	zero	f79r.2	8	0	qol	sheey	0	1	1>1
+it	zero	f79r.5	2	1	qokal	shedy	0	1	1>1
+it	zero	f79r.6	8	0	ol	cheey	1	0	4>1
+it	zero	f79r.7	6	1	ol	cheey	1	0	4>1
+it	zero	f79r.8	4	1	qokal	shed	0	1	1>1
+it	zero	f79r.12	4	0	ldaiin	shedy	1	1	4>1
+it	zero	f79r.14	6	1	qol	cheey	0	0	1>1
+it	zero	f79r.14	7	1	cheey	chey	1	0	2>4
+it	zero	f79r.15	4	1	qokal	chedy	0	0	1>1
+it	zero	f79r.16	6	1	otal	sheey	1	1	3>1
+it	zero	f79r.19	3	1	cheey	chol	0	0	2>2
+it	zero	f79r.20	2	1	y	shal	0	1	2>2
+it	zero	f79r.21	3	0	shar	shar	1	1	3>1
+it	zero	f79r.22	3	0	dal	sheedy	0	1	2>2
+it	zero	f79r.25	6	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f79r.27	2	1	qokeedy	sheey	1	1	2>1
+it	zero	f79r.27	4	1	kas	cheey	0	0	1>1
+it	zero	f79r.33	2	1	daiin	shedy	1	1	4>1
+it	zero	f79r.33	6	1	oteedy	chey	1	0	2>4
+it	zero	f79r.35	3	0	chedy	shedy	1	1	2>1
+it	zero	f79r.35	7	0	ody	chekes	1	0	2>1 4>1
+it	zero	f79r.36	4	1	ol	cheey	1	0	4>1
+it	zero	f79r.37	4	0	ol	sheey	1	1	4>1
+it	zero	f79r.40	2	0	y	shedy	1	1	2>1
+it	zero	f79r.41	2	1	qokain	shedy	1	1	4>1
+it	zero	f79r.41	8	1	ol	chedy	1	0	4>1
+it	zero	f79r.43	2	0	y	shey	1	1	2>4
+it	zero	f79r.43	7	0	daiin	chkam	1	0	4>2
+it	zero	f79r.43	9	1	ar	cheedy	0	0	2>2
+it	zero	f79v.6	6	1	qokain	chedy	1	0	4>1
+it	zero	f79v.9	3	1	ol	sheey	1	1	4>1
+it	zero	f79v.17	2	1	qol	sheey	0	1	1>1
+it	zero	f79v.18	2	1	qokain	sheey	1	1	4>1
+it	zero	f79v.20	9	1	oty	shey	1	1	2>4
+it	zero	f79v.30	2	1	qokain	sheeky	1	1	4>2
+it	zero	f79v.33	9	0	qoky	chey	1	0	2>4
+it	zero	f79v.38	4	1	okeedy	shedy	1	1	2>1
+it	zero	f79v.39	3	1	ykeey	sheey	1	1	2>1
+it	zero	f79v.42	3	1	qokain	sheky	1	1	4>1
+it	zero	f81r.1	3	1	qokedy	shol	0	1	2>2
+it	zero	f81r.2	7	0	otar	chedy	1	0	2>1 4>1
+it	zero	f81r.3	5	0	ol	chedy	1	0	4>1
+it	zero	f81r.3	7	0	okar	shedy	1	1	3>1 4>1
+it	zero	f81r.13	2	1	dchol	shedy	1	1	4>1
+it	zero	f81r.13	5	1	qol	chedy	0	0	1>1
+it	zero	f81r.17	3	0	okeedy	shey	1	1	2>4
+it	zero	f81r.18	4	1	ol	shedy	1	1	4>1
+it	zero	f81r.19	2	1	qokedy	sheedy	0	1	2>2
+it	zero	f81r.20	3	1	qol	chedy	0	0	1>1
+it	zero	f81r.22	2	1	qotal	chedy	1	0	4>1
+it	zero	f81r.25	2	1	sar	shedy	1	1	2>1
+it	zero	f81r.25	7	1	okal	chedy	1	0	3>1 4>1
+it	zero	f81r.29	2	0	y	sheedy	0	1	2>2
+it	zero	f81v.6	4	0	ol	chedy	1	0	4>1
+it	zero	f81v.8	3	0	or	shedy	1	1	4>1
+it	zero	f81v.12	4	1	chdy	shedy	1	1	2>1
+it	zero	f81v.15	2	1	qokal	chedy	0	0	1>1
+it	zero	f81v.15	4	1	ol	sheey	1	1	4>1
+it	zero	f81v.15	8	1	r	chedy	1	0	3>1 4>1
+it	zero	f81v.17	4	1	ol	shedy	1	1	4>1
+it	zero	f81v.18	2	1	qokchdy	chey	1	0	2>4
+it	zero	f81v.18	4	1	ol	cheky	1	0	4>1
+it	zero	f81v.18	6	1	ol	shedy	1	1	4>1
+it	zero	f81v.19	3	1	ol	shedy	1	1	4>1
+it	zero	f81v.20	3	0	chekal	chody	1	0	2>1 3>1
+it	zero	f81v.25	3	1	qotedy	shol	0	1	2>2
+it	zero	f81v.25	9	0	qol	chedy	0	0	1>1
+it	zero	f81v.27	5	1	tedy	cheky	1	0	2>1
+it	zero	f82r.1	6	1	okeeor	cheey	1	0	4>1
+it	zero	f82r.6	4	1	qol	shedaiin	0	1	1>1
+it	zero	f82r.6	7	1	okal	sheky	1	1	3>1 4>1
+it	zero	f82r.7	4	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f82r.8	2	0	qokeey	sheedy	0	1	2>2
+it	zero	f82r.8	8	0	qotal	chedy	1	0	4>1
+it	zero	f82r.9	4	0	qokaiin	chkedy	1	0	4>2
+it	zero	f82r.11	7	0	qotal	chedy	1	0	4>1
+it	zero	f82r.13	5	1	qotedy	chedar	0	0	2>2
+it	zero	f82r.13	6	1	chedar	cheey	1	0	2>1 4>1
+it	zero	f82r.16	4	1	qokeedy	cheey	1	0	2>1
+it	zero	f82r.17	3	1	qoteey	chedy	1	0	2>1
+it	zero	f82r.18	6	1	dal	chedar	0	0	1>1 2>2
+it	zero	f82r.20	8	1	lkaiin	shedy	1	1	4>1
+it	zero	f82r.21	2	1	daiin	cheoky	1	0	4>1
+it	zero	f82r.21	8	1	qol	chedy	0	0	1>1
+it	zero	f82r.26	3	1	qokeedy	cheal	1	0	2>1
+it	zero	f82r.30	5	1	qoteey	shedy	1	1	2>1
+it	zero	f82r.31	8	1	qokain	cheedy	1	0	4>2
+it	zero	f82v.7	3	0	ol	chedy	1	0	4>1
+it	zero	f82v.8	4	1	qoteedy	chedy	1	0	2>1
+it	zero	f82v.8	8	1	qokol	chedy	1	0	4>1
+it	zero	f82v.8	9	1	chedy	chedy	1	0	2>1
+it	zero	f82v.10	5	1	qokal	chedy	0	0	1>1
+it	zero	f82v.10	7	0	qotal	shedy	1	1	4>1
+it	zero	f82v.11	4	1	qokeey	cheeky	0	0	2>2
+it	zero	f82v.12	2	1	dal	shol	0	1	2>2
+it	zero	f82v.12	7	1	qol	chedy	0	0	1>1
+it	zero	f82v.13	6	1	qokain	cholkaiin	1	0	4>2
+it	zero	f82v.15	5	0	qokain	cheal	1	0	4>1
+it	zero	f82v.16	3	1	lchey	cheey	1	0	4>1
+it	zero	f82v.17	4	0	qok	char	0	0	1>1 2>2
+it	zero	f82v.17	9	0	qotedy	chtedy	0	0	2>2
+it	zero	f82v.18	3	1	qokeedy	chedy	1	0	2>1
+it	zero	f82v.19	2	1	qokol	chedy	1	0	4>1
+it	zero	f82v.19	3	1	chedy	cheal	1	0	2>1
+it	zero	f82v.19	4	1	cheal	chedy	1	0	3>1
+it	zero	f82v.19	6	0	oty	chdy	1	0	2>4
+it	zero	f82v.22	2	1	qokain	chedy	1	0	4>1
+it	zero	f82v.24	5	0	qokal	shedy	0	1	1>1
+it	zero	f82v.26	8	1	qokal	shedy	0	1	1>1
+it	zero	f82v.27	2	1	qokain	sheal	1	1	4>1
+it	zero	f82v.27	6	1	olkaiin	shedy	1	1	4>1
+it	zero	f82v.29	4	1	qoky	shedy	1	1	2>1
+it	zero	f82v.30	5	1	qokain	shedy	1	1	4>1
+it	zero	f82v.34	3	1	qokain	cheky	1	0	4>1
+it	zero	f82v.38	2	1	pcheol	shedy	1	1	4>1
+it	zero	f82v.38	4	1	qokaiin	sholdy	1	1	4>2
+it	zero	f83r.1	6	1	pchedar	shedy	0	1	1>1
+it	zero	f83r.2	4	1	qokaiin	shol	1	1	4>2
+it	zero	f83r.2	10	1	ar	chedy	1	0	2>1 3>1 4>1
+it	zero	f83r.4	4	1	qokedy	chkedy	0	0	2>2
+it	zero	f83r.6	6	1	qokaiin	chedy	1	0	4>1
+it	zero	f83r.8	5	1	qoky	chedy	1	0	2>1
+it	zero	f83r.13	3	1	tar	shedy	1	1	3>1
+it	zero	f83r.14	3	1	qokeedy	shedy	1	1	2>1
+it	zero	f83r.16	3	1	qokchdy	cheedar	0	0	2>2
+it	zero	f83r.16	5	1	chldaiin	chedy	0	0	1>1
+it	zero	f83r.18	5	0	otor	shedy	1	1	4>1
+it	zero	f83r.19	6	1	ched	shedy	1	1	2>1
+it	zero	f83r.23	4	1	qokal	shedy	0	1	1>1
+it	zero	f83r.23	9	1	otor	chedy	1	0	4>1
+it	zero	f83r.25	5	1	qokedy	chedy	1	0	2>1
+it	zero	f83r.28	3	1	cheeky	sheey	1	1	2>1
+it	zero	f83r.28	5	1	qokedy	shedy	1	1	2>1
+it	zero	f83r.37	5	1	qokol	shedy	1	1	4>1
+it	zero	f83r.44	2	1	skar	shedy	1	1	3>1
+it	zero	f83r.47	3	1	qokchdy	shedal	1	1	2>4
+it	zero	f83v.1	7	0	qotal	shedy	1	1	4>1
+it	zero	f83v.2	4	1	qokedy	shedy	1	1	2>1
+it	zero	f83v.5	2	1	qokal	shedy	0	1	1>1
+it	zero	f83v.5	8	1	otaiin	shedy	1	1	4>1
+it	zero	f83v.6	8	0	okeol	shedy	1	1	4>1
+it	zero	f83v.6	10	0	qokol	chedy	1	0	4>1
+it	zero	f83v.8	4	1	okaiin	ched	1	0	4>1
+it	zero	f83v.11	8	1	okail	shedy	0	1	1>1
+it	zero	f83v.12	5	1	lldar	cheey	1	0	2>1
+it	zero	f83v.12	9	1	olkar	sheedy	0	1	2>2
+it	zero	f83v.13	7	1	qokal	chedy	0	0	1>1
+it	zero	f83v.13	8	1	chedy	chedy	1	0	2>1
+it	zero	f83v.14	3	0	qol	shedy	0	1	1>1
+it	zero	f83v.16	5	1	qokeey	chal	0	0	2>2
+it	zero	f83v.16	8	1	qokaiin	chedy	1	0	4>1
+it	zero	f83v.18	6	0	okaiin	chedy	1	0	4>1
+it	zero	f83v.24	6	1	dalshal	shldy	1	1	3>1
+it	zero	f83v.25	2	1	y	shey	1	1	2>4
+it	zero	f83v.26	5	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f83v.27	5	1	qokaiin	cheeky	1	0	4>2
+it	zero	f83v.29	2	1	ol	cheal	1	0	4>1
+it	zero	f83v.29	3	1	cheal	shedy	1	1	3>1
+it	zero	f83v.30	2	1	qokaiin	chedy	1	0	4>1
+it	zero	f83v.30	5	0	otal	chedy	1	0	3>1
+it	zero	f83v.31	4	1	qokal	chedy	0	0	1>1
+it	zero	f84r.13	2	0	kal	chedy	1	0	3>1 4>1
+it	zero	f84r.14	3	0	or	sheey	1	1	4>1
+it	zero	f84r.15	7	1	qokedy	chedy	1	0	2>1
+it	zero	f84r.18	3	0	ol	shedy	1	1	4>1
+it	zero	f84r.18	5	0	qokedy	shedy	1	1	2>1
+it	zero	f84r.19	7	1	qokain	shedy	1	1	4>1
+it	zero	f84r.21	2	1	qokaiin	chol	1	0	4>2
+it	zero	f84r.21	3	1	chol	cheky	1	0	4>1
+it	zero	f84r.21	5	0	okaly	chey	1	0	2>4
+it	zero	f84r.21	7	0	okal	chedy	1	0	3>1 4>1
+it	zero	f84r.22	5	1	ol	shedy	1	1	4>1
+it	zero	f84r.22	9	1	qokeedy	chedy	1	0	2>1
+it	zero	f84r.23	10	1	qol	shedy	0	1	1>1
+it	zero	f84r.24	3	1	tar	shedy	1	1	3>1
+it	zero	f84r.24	11	1	qokchedy	chey	1	0	2>4
+it	zero	f84r.29	9	1	otar	chedy	1	0	2>1 4>1
+it	zero	f84r.31	4	1	arar	shedy	1	1	2>1 4>1
+it	zero	f84r.31	7	1	daiin	shedy	1	1	4>1
+it	zero	f84r.31	11	1	qoky	chedy	1	0	2>1
+it	zero	f84r.34	5	0	ol	shedy	1	1	4>1
+it	zero	f84r.36	6	1	aiin	shedy	1	1	4>1
+it	zero	f84r.36	11	1	qoky	chedy	1	0	2>1
+it	zero	f84r.39	4	1	qokedy	chedy	1	0	2>1
+it	zero	f84r.41	4	1	qotar	chekar	1	0	3>1 4>1
+it	zero	f84r.41	6	0	or	shedy	1	1	4>1
+it	zero	f84v.5	3	1	oteedy	shedy	1	1	2>1
+it	zero	f84v.8	5	1	okeedy	shedy	1	1	2>1
+it	zero	f84v.11	4	1	ol	cheey	1	0	4>1
+it	zero	f84v.14	12	1	ol	chedy	1	0	4>1
+it	zero	f84v.15	8	0	kedy	chedy	1	0	2>1
+it	zero	f84v.16	3	1	ol	chedy	1	0	4>1
+it	zero	f84v.16	6	0	kedy	shey	1	1	2>4
+it	zero	f84v.16	12	0	ol	shedy	1	1	4>1
+it	zero	f84v.17	3	1	otol	chedy	1	0	3>1
+it	zero	f84v.18	5	1	qokor	shedy	1	1	4>1
+it	zero	f84v.19	3	1	olokar	sheky	1	1	2>1
+it	zero	f84v.19	11	1	okedy	shedy	0	1	1>1
+it	zero	f84v.20	4	1	qokedy	shedy	1	1	2>1
+it	zero	f84v.23	4	1	okol	shedy	1	1	4>1
+it	zero	f84v.25	5	0	okal	chedy	1	0	3>1 4>1
+it	zero	f84v.25	6	1	chedy	chedy	1	0	2>1
+it	zero	f84v.26	3	0	qokar	shedy	1	1	3>1 4>1
+it	zero	f84v.27	3	1	or	shedy	1	1	4>1
+it	zero	f84v.28	4	1	qokedy	shedy	1	1	2>1
+it	zero	f84v.32	2	1	qokedy	shey	1	1	2>4
+it	zero	f84v.33	4	1	qokedy	chey	1	0	2>4
+it	zero	f84v.34	3	1	ol	chedy	1	0	4>1
+it	zero	f84v.35	6	0	ol	shedy	1	1	4>1
+it	zero	f84v.36	9	1	ol	shedy	1	1	4>1
+it	zero	f84v.38	6	1	ol	chedy	1	0	4>1
+it	zero	f84v.41	6	0	otol	chedy	1	0	3>1
+it	zero	f85r1.6	5	1	qokeey	chor	0	0	2>2
+it	zero	f85r1.6	7	1	ol	shedy	1	1	4>1
+it	zero	f85r1.8	10	1	dal	shdar	0	1	1>1 2>2
+it	zero	f85r1.11	6	1	dal	chdal	0	0	2>2
+it	zero	f85r1.14	7	0	aiin	cheedy	1	0	4>2
+it	zero	f85r1.16	4	0	okary	cheey	1	0	2>1
+it	zero	f85r1.17	11	0	aiin	sham	1	1	4>1
+it	zero	f85r1.21	11	1	chor	chedy	0	0	1>1
+it	zero	f85r1.22	3	1	tar	chedy	1	0	3>1
+it	zero	f85r1.23	8	1	aiin	chol	1	0	4>2
+it	zero	f85r1.24	6	0	qokor	chedy	1	0	4>1
+it	zero	f85r1.28	8	0	or	chedy	1	0	4>1
+it	zero	f85r1.30	6	1	okedy	chdy	1	0	1>4
+it	zero	f85r1.30	7	1	chdy	chdy	1	0	2>4
+it	zero	f85r1.35	2	0	sar	chedar	0	0	2>2
+it	zero	f85r2.11	3	1	aiin	shedaiin	1	1	4>1
+it	zero	f85r2.13	2	1	or	shedy	1	1	4>1
+it	zero	f85r2.20	8	1	qokal	shedy	0	1	1>1
+it	zero	f85r2.22	3	0	ar	shedy	1	1	2>1 3>1 4>1
+it	zero	f86v4.6	12	1	ol	sheey	1	1	4>1
+it	zero	f86v6.2	2	1	ochody	chol	0	0	2>2
+it	zero	f86v6.2	10	1	qoky	chedy	1	0	2>1
+it	zero	f86v6.3	4	0	chdal	chedy	0	0	1>1
+it	zero	f86v6.3	5	1	chedy	chor	0	0	2>2
+it	zero	f86v6.3	9	1	qokchdy	chdal	0	0	2>2
+it	zero	f86v6.4	3	1	shdy	shor	0	1	2>2
+it	zero	f86v6.4	9	1	oteor	chdar	0	0	1>1
+it	zero	f86v6.6	5	1	or	chedy	1	0	4>1
+it	zero	f86v6.7	9	0	or	shedy	1	1	4>1
+it	zero	f86v6.8	6	1	ytar	chody	1	0	3>1
+it	zero	f86v6.11	5	1	or	cheeaiin	1	0	4>1
+it	zero	f86v6.19	7	1	qokaiin	cholkar	1	0	4>2
+it	zero	f86v6.23	4	1	otor	chedy	1	0	4>1
+it	zero	f86v6.24	3	1	keody	choty	1	0	2>4
+it	zero	f86v6.27	5	1	kshd	shdar	1	1	3>1
+it	zero	f86v6.27	6	1	shdar	shedy	1	1	2>1
+it	zero	f86v6.45	7	1	otalky	chear	0	0	2>2
+it	zero	f86v5.1	3	1	choky	sheody	0	1	2>2
+it	zero	f86v5.3	5	1	okeeey	sheokaiin	1	1	2>1
+it	zero	f86v5.4	3	1	oky	sheeey	0	1	2>2
+it	zero	f86v5.10	4	0	kar	shedy	1	1	2>1 3>1
+it	zero	f86v5.14	8	1	qokeeey	cheey	1	0	2>1
+it	zero	f86v5.23	8	1	qokar	cheey	1	0	3>1 4>1
+it	zero	f86v5.30	4	1	chey	chodaiin	1	0	2>4
+it	zero	f86v5.30	5	1	chodaiin	shedy	1	1	4>1
+it	zero	f86v5.31	4	1	ytchdy	chol	0	0	2>2
+it	zero	f86v5.37	2	1	dchol	chedy	1	0	4>1
+it	zero	f86v5.37	6	1	ol	cheody	1	0	4>1
+it	zero	f86v5.39	2	1	yteody	chedy	1	0	2>1
+it	zero	f86v3.10	7	0	qotchedar	sheedy	0	1	2>2
+it	zero	f86v3.13	3	0	or	sheey	1	1	4>1
+it	zero	f86v3.13	8	0	olkar	chedaiin	1	0	2>1
+it	zero	f86v3.19	7	1	kchdy	chol	0	0	2>2
+it	zero	f86v3.21	4	1	tchdy	shdy	1	1	2>4
+it	zero	f86v3.22	3	0	dar	shol	0	1	2>2
+it	zero	f86v3.23	3	1	ypchey	shdy	1	1	2>4
+it	zero	f86v3.26	4	1	oteedy	shedaiin	1	1	2>1
+it	zero	f86v3.27	7	1	qoteeody	cheeor	1	0	2>4
+it	zero	f86v3.29	4	1	qokchedy	shedy	1	1	2>1
+it	zero	f86v3.30	3	0	yteey	chdal	0	0	2>2
+it	zero	f86v3.30	5	0	or	cheey	1	0	4>1
+it	zero	f86v3.34	3	1	dy	chedy	1	0	2>1
+it	zero	f87r.5	8	0	dar	chor	0	0	2>2
+it	zero	f87r.11	3	1	dal	shee	0	1	1>1 2>2
+it	zero	f87r.14	2	1	daiin	shol	1	1	4>2
+it	zero	f88r.22	3	1	okaiin	chol	1	0	4>2
+it	zero	f88r.27	6	1	chol	cheey	1	0	4>1
+it	zero	f88r.31	3	1	chear	chol	0	0	2>2
+it	zero	f88v.16	6	1	qoky	chees	1	0	2>4
+it	zero	f88v.16	7	1	chees	cheody	0	0	1>1
+it	zero	f88v.18	5	1	cheeol	cheody	1	0	4>1
+it	zero	f89r1.8	5	1	chol	cheody	1	0	4>1
+it	zero	f89r1.9	8	0	qokain	cheamy	1	0	4>2
+it	zero	f89r1.10	4	1	chol	cheoky	1	0	4>1
+it	zero	f89r1.10	8	1	dal	chor	0	0	2>2
+it	zero	f89r1.18	4	1	dal	cheody	0	0	1>1 2>2
+it	zero	f89r1.23	3	0	oteor	cheody	0	0	1>1
+it	zero	f89r2.6	2	1	qokcheody	cheodal	1	0	2>4
+it	zero	f89r2.6	6	0	qokedy	cheyd	0	0	2>2
+it	zero	f89r2.8	14	0	oky	cheody	0	0	2>2
+it	zero	f89r2.8	15	0	cheody	cheoky	1	0	2>1 4>1
+it	zero	f89r2.12	14	0	dar	cho	0	0	2>2
+it	zero	f89r2.13	9	1	chor	cheky	0	0	1>1
+it	zero	f89r2.13	10	0	cheky	shol	0	1	2>2
+it	zero	f89r2.14	17	1	dal	cheeody	0	0	2>2
+it	zero	f89r2.22	8	1	shody	sholdy	0	1	2>2
+it	zero	f89r2.22	12	1	oldy	sheodal	1	1	2>4
+it	zero	f89r2.23	13	0	ees	cheey	0	0	1>1
+it	zero	f89r2.24	11	0	qokeol	cheey	1	0	4>1
+it	zero	f89r2.25	10	1	qokeody	chol	0	0	2>2
+it	zero	f89r2.27	8	0	r	cheey	1	0	3>1 4>1
+it	zero	f89r2.27	10	0	qokeol	cheal	1	0	4>1
+it	zero	f89v2.10	11	0	daiin	chkam	1	0	4>2
+it	zero	f89v2.19	11	0	otol	sheey	1	1	3>1
+it	zero	f89v2.20	12	1	qokorar	sheody	1	1	3>1
+it	zero	f89v1.7	3	1	daiin	cheey	1	0	4>1
+it	zero	f89v1.9	4	1	okol	chekaiin	1	0	4>1
+it	zero	f89v1.10	10	0	s	chear	0	0	1>1
+it	zero	f89v1.16	7	1	dal	chodar	0	0	2>2
+it	zero	f89v1.18	5	1	dal	chol	0	0	2>2
+it	zero	f90r1.1	4	0	qokchod	chody	1	0	3>1
+it	zero	f90r2.2	8	0	s	cheey	0	0	1>1
+it	zero	f90r2.2	9	0	cheey	chor	0	0	2>2
+it	zero	f90v2.6	6	1	qokeol	cheody	1	0	4>1
+it	zero	f90v2.7	3	1	s	sheeyl	0	1	1>1
+it	zero	f90v1.7	2	0	ksheodal	sheody	1	1	4>1
+it	zero	f93r.7	4	1	ody	cheodaiin	1	0	2>1 4>1
+it	zero	f93r.19	4	0	s	sheoky	0	1	1>1
+it	zero	f93r.25	3	1	chotar	shody	1	1	2>1
+it	zero	f93v.3	5	1	oky	cheodaiin	1	0	2>1
+it	zero	f93v.4	6	1	qokchody	chol	0	0	2>2
+it	zero	f93v.8	2	1	dcho	chody	0	0	1>1
+it	zero	f93v.9	2	0	odeeeeodl	cheodar	0	0	1>1
+it	zero	f94r.4	6	0	kalchdy	ched	1	0	2>1
+it	zero	f95r1.2	3	1	chdy	chdy	1	0	2>4
+it	zero	f95r1.3	5	1	ody	chekaiin	1	0	2>1 4>1
+it	zero	f95r1.3	6	1	chekaiin	chekaiin	0	0	1>1
+it	zero	f95r1.4	6	1	kain	cholky	1	0	4>2
+it	zero	f95r1.4	7	1	cholky	chedy	1	0	2>1
+it	zero	f95r1.5	2	0	ytar	chedy	1	0	3>1
+it	zero	f95r1.7	9	1	chdy	chkam	0	0	2>2
+it	zero	f95r1.8	3	0	chdaiin	chol	1	0	4>2
+it	zero	f95r1.8	7	0	qoky	chedy	1	0	2>1
+it	zero	f95r1.11	4	1	chdy	chekain	1	0	2>4
+it	zero	f95r2.5	6	1	okal	chedy	1	0	3>1 4>1
+it	zero	f95r2.6	7	1	chdy	chdy	1	0	2>4
+it	zero	f95r2.8	5	1	okal	chedy	1	0	3>1 4>1
+it	zero	f95r2.8	6	1	chedy	shdy	1	1	2>4
+it	zero	f95v2.1	3	1	podar	shody	1	1	2>1
+it	zero	f95v2.1	8	1	qotedaiin	shor	1	1	4>2
+it	zero	f95v1.5	2	1	otal	shedy	1	1	3>1
+it	zero	f95v1.6	10	1	shedar	chdam	1	0	2>1
+it	zero	f95v1.10	3	1	sheyk	chody	0	0	1>1
+it	zero	f96r.8	5	1	qokeeey	chol	0	0	2>2
+it	zero	f99r.42	5	1	qokeeey	chs	0	0	2>2
+it	zero	f99r.43	6	1	oldy	sheey	1	1	2>1
+it	zero	f99r.44	3	1	chkeey	chey	1	0	2>4
+it	zero	f99v.23	2	1	qokeey	chol	0	0	2>2
+it	zero	f100r.24	7	0	chol	sheody	1	1	4>1
+it	zero	f100v.14	6	0	ar	chor	0	0	2>2
+it	zero	f100v.15	8	1	chol	cheey	1	0	4>1
+it	zero	f100v.20	4	1	qokeey	chokeol	1	0	2>4
+it	zero	f100v.21	8	1	okar	cheeeal	1	0	3>1 4>1
+it	zero	f100v.21	9	1	cheeeal	cheokeol	1	0	4>1
+it	zero	f100v.22	2	1	daiin	cheky	1	0	4>1
+it	zero	f101r.2	3	1	chokeey	chkey	1	0	2>1
+it	zero	f101r.2	22	0	aiin	chol	1	0	4>2
+it	zero	f101r.3	19	0	otol	sheey	1	1	3>1
+it	zero	f101r.6	4	1	shody	sho	0	1	2>2
+it	zero	f101r.8	22	0	daiin	shea	1	1	4>2
+it	zero	f102r2.11	8	1	ol	sheody	1	1	4>1
+it	zero	f102r2.12	4	0	okeey	cheody	0	0	1>1
+it	zero	f102r2.17	10	0	chkey	cheky	1	0	2>1
+it	zero	f102r2.20	5	1	ydeeal	cheody	1	0	3>1
+it	zero	f102v2.22	7	0	chol	sheey	1	1	4>1
+it	zero	f102v2.23	3	1	okey	shey	1	1	2>4
+it	zero	f102v2.30	7	0	qokeod	sheey	1	1	3>1
+it	zero	f102v2.32	9	1	oky	cheeor	1	0	2>4
+it	zero	f102v2.36	2	1	okeeor	cheey	1	0	4>1
+it	zero	f102v1.9	4	1	qokeol	sheky	1	1	4>1
+it	zero	f102v1.22	2	0	ykchody	chodaiin	1	0	2>4
+it	zero	f103r.1	8	0	qotal	shedy	1	1	4>1
+it	zero	f103r.4	6	0	okey	chdarol	1	0	2>4
+it	zero	f103r.4	8	0	loty	chedar	0	0	2>2
+it	zero	f103r.5	7	0	lkar	sheeky	0	1	2>2
+it	zero	f103r.7	3	0	chey	she	0	1	2>2
+it	zero	f103r.8	3	0	okey	chedy	1	0	2>1
+it	zero	f103r.9	3	0	ar	cheal	1	0	2>1 3>1 4>1
+it	zero	f103r.9	5	0	okeey	shey	1	1	1>4
+it	zero	f103r.10	10	1	otaiin	shedy	1	1	4>1
+it	zero	f103r.13	8	1	qokain	chedy	1	0	4>1
+it	zero	f103r.14	3	1	shekain	chedy	1	0	4>1
+it	zero	f103r.14	6	1	qoky	shey	1	1	2>4
+it	zero	f103r.15	3	1	qokeey	shol	0	1	2>2
+it	zero	f103r.16	4	0	sedaiin	cheey	1	0	4>1
+it	zero	f103r.16	11	1	tchey	shky	1	1	2>4
+it	zero	f103r.19	6	1	qokaiin	chedy	1	0	4>1
+it	zero	f103r.20	6	0	qokain	shedy	1	1	4>1
+it	zero	f103r.22	6	1	qokeedy	shedy	1	1	2>1
+it	zero	f103r.24	3	1	okeal	shedy	1	1	2>1 4>1
+it	zero	f103r.27	5	1	lkeeody	sheey	1	1	4>1
+it	zero	f103r.28	5	1	okaiin	chedy	1	0	4>1
+it	zero	f103r.28	10	1	ol	cheey	1	0	4>1
+it	zero	f103r.29	5	1	qokeey	chal	0	0	2>2
+it	zero	f103r.29	6	1	chal	chedy	1	0	3>1 4>1
+it	zero	f103r.30	5	1	okaiin	shedy	1	1	4>1
+it	zero	f103r.31	8	1	qokal	shdar	0	1	1>1
+it	zero	f103r.31	9	1	shdar	shchdy	1	1	2>1
+it	zero	f103r.32	2	1	okeey	shedy	0	1	1>1
+it	zero	f103r.36	6	1	qokeey	shdy	1	1	2>4
+it	zero	f103r.37	9	0	shey	shalky	0	1	2>2
+it	zero	f103r.39	5	1	qotal	shedy	1	1	4>1
+it	zero	f103r.40	2	1	qokeey	sheeol	1	1	2>4
+it	zero	f103r.43	2	1	tar	cheal	1	0	3>1
+it	zero	f103r.43	4	1	ol	sheey	1	1	4>1
+it	zero	f103r.43	6	1	qotal	sheal	1	1	4>1
+it	zero	f103r.44	3	1	qokeey	shey	1	1	2>4
+it	zero	f103r.44	4	1	shey	sheal	1	1	2>1
+it	zero	f103r.45	3	1	qokeedy	shol	0	1	2>2
+it	zero	f103r.45	5	1	shedar	chedy	1	0	2>1
+it	zero	f103r.49	10	1	qokeedy	shedy	1	1	2>1
+it	zero	f103r.50	4	0	qol	cheey	0	0	1>1
+it	zero	f103r.50	5	0	cheey	chey	1	0	2>4
+it	zero	f103r.50	9	0	qokain	cheey	1	0	4>1
+it	zero	f103r.53	6	1	qokeey	chedy	1	0	2>1
+it	zero	f103v.1	11	0	qotear	shedy	1	1	3>1
+it	zero	f103v.2	2	0	daiin	sheey	1	1	4>1
+it	zero	f103v.2	4	1	qokal	shedy	0	1	1>1
+it	zero	f103v.3	3	1	or	chedy	1	0	4>1
+it	zero	f103v.4	2	0	y	cheey	1	0	2>1
+it	zero	f103v.6	8	1	qoky	shedy	1	1	2>1
+it	zero	f103v.6	10	1	qokaiin	chedy	1	0	4>1
+it	zero	f103v.7	3	1	shey	chol	0	0	2>2
+it	zero	f103v.7	8	1	okaiin	shedy	1	1	4>1
+it	zero	f103v.10	2	1	or	cheey	1	0	4>1
+it	zero	f103v.11	5	0	qokal	shed	0	1	1>1
+it	zero	f103v.14	5	1	qokeedy	shedy	1	1	2>1
+it	zero	f103v.16	5	1	qol	shedy	0	1	1>1
+it	zero	f103v.17	2	1	qokeedy	chedy	1	0	2>1
+it	zero	f103v.19	5	1	chalkar	cheeey	0	0	2>2
+it	zero	f103v.20	9	1	qotal	shedy	1	1	4>1
+it	zero	f103v.21	5	1	oteedy	sheoky	1	1	2>1
+it	zero	f103v.22	4	0	qotal	sheey	1	1	4>1
+it	zero	f103v.22	8	0	qokain	shedy	1	1	4>1
+it	zero	f103v.23	4	1	ar	cheey	1	0	2>1 3>1 4>1
+it	zero	f103v.32	2	1	qokeeey	chey	1	0	2>4
+it	zero	f103v.32	6	1	shal	chedy	1	0	3>1
+it	zero	f103v.34	2	1	daiin	sheey	1	1	4>1
+it	zero	f103v.38	5	0	chey	chey	1	0	2>4
+it	zero	f103v.38	6	0	chey	chol	0	0	2>2
+it	zero	f103v.39	5	1	lcharar	shol	0	1	2>2
+it	zero	f103v.40	2	1	yteey	sheal	1	1	2>1
+it	zero	f103v.41	9	0	otar	shedy	1	1	2>1 4>1
+it	zero	f103v.45	3	0	ol	cheey	1	0	4>1
+it	zero	f104r.1	2	1	pchdar	chedy	1	0	2>1
+it	zero	f104r.1	3	1	chedy	char	0	0	2>2
+it	zero	f104r.2	5	0	cheodaiin	cheodar	0	0	1>1
+it	zero	f104r.4	4	0	qokeedy	chedal	1	0	2>4
+it	zero	f104r.5	5	1	ol	chl	1	0	4>1
+it	zero	f104r.13	7	1	okar	cheody	1	0	3>1 4>1
+it	zero	f104r.15	9	0	kaiin	cheodaiin	1	0	4>1
+it	zero	f104r.17	5	1	qokar	chedy	1	0	3>1 4>1
+it	zero	f104r.20	5	1	qokaiin	chol	1	0	4>2
+it	zero	f104r.24	8	0	lkaiin	chalkeeedy	1	0	4>2
+it	zero	f104r.26	2	1	shar	sheey	1	1	3>1
+it	zero	f104r.32	7	1	kaiin	shoda	1	1	4>2
+it	zero	f104r.33	5	1	qokal	char	0	0	1>1
+it	zero	f104r.34	5	1	qokal	chedy	0	0	1>1
+it	zero	f104r.35	6	1	chey	chol	0	0	2>2
+it	zero	f104r.45	8	1	ar	chedy	1	0	2>1 3>1 4>1
+it	zero	f104v.1	10	1	aly	cheodaiin	1	0	2>1
+it	zero	f104v.1	11	1	cheodaiin	cheekain	0	0	1>1
+it	zero	f104v.3	2	1	shod	chedy	1	0	4>1
+it	zero	f104v.4	2	1	qoteedy	chedaiin	1	0	2>1
+it	zero	f104v.4	3	1	chedaiin	chokar	1	0	1>2
+it	zero	f104v.4	9	1	qol	chedy	0	0	1>1
+it	zero	f104v.6	8	1	chedy	shedy	1	1	2>1
+it	zero	f104v.6	10	1	qokain	cheedy	1	0	4>2
+it	zero	f104v.7	4	1	lchody	cheey	1	0	4>1
+it	zero	f104v.7	9	0	cheedy	chedy	1	0	2>1
+it	zero	f104v.8	9	1	qotchedy	chedy	1	0	2>1
+it	zero	f104v.9	8	1	ol	chedaiin	1	0	4>1
+it	zero	f104v.9	10	0	qotar	ched	1	0	3>1 4>1
+it	zero	f104v.14	6	1	aiin	cheky	1	0	4>1
+it	zero	f104v.25	7	0	daiin	cheey	1	0	4>1
+it	zero	f104v.25	11	0	aiin	chedy	1	0	4>1
+it	zero	f104v.31	4	0	chol	sheody	1	1	4>1
+it	zero	f104v.33	6	1	qokaiin	cheey	1	0	4>1
+it	zero	f104v.37	3	0	ytedar	chedy	1	0	2>1
+it	zero	f104v.38	2	1	okechey	chedy	1	0	2>1
+it	zero	f104v.39	8	0	shey	cheey	1	0	2>1
+it	zero	f104v.41	7	0	raiin	cheedy	1	0	4>2
+it	zero	f104v.42	6	1	qoteey	sheey	1	1	2>1
+it	zero	f104v.42	9	1	dar	cheed	0	0	2>2
+it	zero	f105r.1	9	0	in	cheedy	1	0	4>2
+it	zero	f105r.2	9	1	or	cheey	1	0	4>1
+it	zero	f105r.5	5	1	yl	cheod	0	0	1>1
+it	zero	f105r.12	8	0	otcheey	chey	1	0	2>4
+it	zero	f105r.13	4	1	chedy	chedy	1	0	2>1
+it	zero	f105r.13	7	1	qoked	shedy	1	1	4>1
+it	zero	f105r.13	9	1	qoteody	cheedy	0	0	2>2
+it	zero	f105r.17	5	0	qokedy	shol	0	1	2>2
+it	zero	f105r.18	5	0	al	chedy	1	0	3>1 4>1
+it	zero	f105r.18	7	1	okeeey	chdaiin	1	0	2>4
+it	zero	f105r.21	8	1	otol	shody	1	1	3>1
+it	zero	f105r.21	9	1	shody	chedy	1	0	2>1
+it	zero	f105r.25	2	1	deeedy	cheodkedy	1	0	2>4
+it	zero	f105r.25	3	1	cheodkedy	chedy	1	0	2>1
+it	zero	f105r.29	5	0	raiin	chol	1	0	4>2
+it	zero	f105r.34	3	1	ail	cheky	1	0	2>1
+it	zero	f105r.36	5	1	ol	chedy	1	0	4>1
+it	zero	f105v.4	8	1	keeol	chedaiin	1	0	4>1
+it	zero	f105v.5	4	1	daiin	chedy	1	0	4>1
+it	zero	f105v.10	3	1	ky	che	0	0	2>2
+it	zero	f105v.16	2	1	daiin	cheey	1	0	4>1
+it	zero	f105v.16	4	1	dal	chl	0	0	1>1 2>2
+it	zero	f105v.22	2	1	daiin	cheodaiin	1	0	4>1
+it	zero	f105v.22	6	1	okaiin	cheey	1	0	4>1
+it	zero	f105v.26	10	1	alkaiin	chs	1	0	3>2
+it	zero	f105v.29	8	1	qoeedy	sho	0	1	2>2
+it	zero	f105v.34	8	1	otaiin	chedaiin	1	0	4>1
+it	zero	f105v.35	5	0	otcheedy	chor	0	0	2>2
+it	zero	f105v.35	8	0	odaiin	chedy	1	0	4>1
+it	zero	f105v.37	6	1	lkaiin	chs	1	0	4>2
+it	zero	f105v.37	9	1	tchdy	sheeey	0	1	2>2
+it	zero	f106r.2	8	0	qoteedy	ched	1	0	2>1
+it	zero	f106r.2	9	1	ched	chedy	1	0	2>1
+it	zero	f106r.2	10	1	chedy	chedy	1	0	2>1
+it	zero	f106r.7	7	1	qokor	cheees	1	0	4>1
+it	zero	f106r.8	4	0	olkaiin	shedy	1	1	4>1
+it	zero	f106r.11	8	1	chokar	cholky	0	0	2>2
+it	zero	f106r.13	2	1	pcheol	sheokaiin	1	1	4>1
+it	zero	f106r.14	7	1	otal	chedy	1	0	3>1
+it	zero	f106r.16	12	1	otar	chdam	1	0	2>1 4>1
+it	zero	f106r.20	8	1	chedy	cheodal	1	0	2>4
+it	zero	f106r.24	5	1	otchodar	cho	0	0	2>2
+it	zero	f106r.24	7	1	lky	chedar	0	0	2>2
+it	zero	f106r.25	6	1	qokaiin	shedy	1	1	4>1
+it	zero	f106r.27	8	1	rody	chlar	0	0	2>2
+it	zero	f106r.28	8	1	chey	chokaiin	1	0	2>4
+it	zero	f106r.30	3	1	lkaiin	cho	1	0	4>2
+it	zero	f106r.30	7	0	kain	shor	1	1	4>2
+it	zero	f106r.36	10	1	otaiin	shedy	1	1	4>1
+it	zero	f106r.40	4	1	aiin	sheey	1	1	4>1
+it	zero	f106r.40	6	1	lkaiin	sheedy	1	1	4>2
+it	zero	f106r.41	4	0	sheod	shedy	1	1	2>1
+it	zero	f106r.41	6	0	chol	chedy	1	0	4>1
+it	zero	f106r.46	8	1	qokain	cheedy	1	0	4>2
+it	zero	f106v.2	9	0	okar	shed	1	1	3>1 4>1
+it	zero	f106v.4	7	1	chdal	chdam	0	0	1>1
+it	zero	f106v.5	8	1	otaiin	chepar	1	0	4>2
+it	zero	f106v.6	7	1	shkar	chody	1	0	2>1
+it	zero	f106v.11	8	0	qotar	shedy	1	1	3>1 4>1
+it	zero	f106v.11	12	0	kaiin	sham	1	1	4>1
+it	zero	f106v.15	3	0	okar	shedy	1	1	3>1 4>1
+it	zero	f106v.16	8	1	qotar	shedy	1	1	3>1 4>1
+it	zero	f106v.19	5	0	otal	chedy	1	0	3>1
+it	zero	f106v.22	6	1	qokar	shedy	1	1	3>1 4>1
+it	zero	f106v.23	6	0	chdy	chol	0	0	2>2
+it	zero	f106v.23	7	0	chol	chedy	1	0	4>1
+it	zero	f106v.24	6	1	chdaiin	chdal	1	0	4>2
+it	zero	f106v.36	4	1	qokaiin	cholkaiin	1	0	4>2
+it	zero	f106v.41	3	1	qoar	cheey	1	0	2>1 4>1
+it	zero	f106v.41	9	1	qoteedy	choty	1	0	2>4
+it	zero	f106v.43	5	0	okeey	cheey	0	0	1>1
+it	zero	f106v.46	4	1	cheokaiin	chedy	0	0	1>1
+it	zero	f106v.46	6	1	okeeey	chkaiin	1	0	2>4
+it	zero	f107r.2	4	1	aiin	shedy	1	1	4>1
+it	zero	f107r.5	7	1	qokear	chedy	1	0	3>1
+it	zero	f107r.9	6	1	okeey	chedy	0	0	1>1
+it	zero	f107r.13	3	1	aiin	sheky	1	1	4>1
+it	zero	f107r.13	9	1	otodal	shedy	1	1	4>1
+it	zero	f107r.19	4	1	rar	sheey	1	1	2>1 3>1
+it	zero	f107r.19	7	1	aiin	cholal	1	0	4>2
+it	zero	f107r.19	9	1	dy	cheeody	0	0	2>2
+it	zero	f107r.19	11	1	okeeey	cheodaiin	1	0	2>1
+it	zero	f107r.25	4	1	kal	chedy	1	0	3>1 4>1
+it	zero	f107r.25	9	1	qokal	char	0	0	1>1
+it	zero	f107r.26	3	0	shey	cheey	1	0	2>1
+it	zero	f107r.26	8	0	okal	cheody	1	0	3>1 4>1
+it	zero	f107r.28	7	1	aiin	cheey	1	0	4>1
+it	zero	f107r.29	4	0	ar	shol	0	1	2>2
+it	zero	f107r.35	7	1	lkaiin	chedy	1	0	4>1
+it	zero	f107r.45	7	1	y	chees	1	0	2>4
+it	zero	f107r.46	2	1	sar	cheey	1	0	2>1
+it	zero	f107v.1	11	0	otal	cheey	1	0	3>1
+it	zero	f107v.2	5	1	daiin	chkal	1	0	4>1
+it	zero	f107v.2	8	1	otal	chedy	1	0	3>1
+it	zero	f107v.3	5	1	qokaiin	shol	1	1	4>2
+it	zero	f107v.10	5	1	qokaiin	chokedy	1	0	4>1
+it	zero	f107v.11	3	1	okal	shedy	1	1	3>1 4>1
+it	zero	f107v.11	5	1	qokchey	chky	1	0	2>4
+it	zero	f107v.14	7	1	qokal	cheody	0	0	1>1
+it	zero	f107v.20	6	1	okaiin	chpal	1	0	4>1
+it	zero	f107v.20	7	1	chpal	cheody	1	0	3>1
+it	zero	f107v.21	4	1	kaiin	chol	1	0	4>2
+it	zero	f107v.27	8	1	taraiin	sho	1	1	4>2
+it	zero	f107v.27	10	0	qokar	cheey	1	0	3>1 4>1
+it	zero	f107v.29	3	1	okeol	cheody	1	0	4>1
+it	zero	f107v.30	6	1	otaiin	chol	1	0	4>2
+it	zero	f107v.31	4	1	lkaiin	chedy	1	0	4>1
+it	zero	f107v.34	6	1	raiin	sheey	1	1	4>1
+it	zero	f107v.35	6	1	lkar	shedy	1	1	2>1 3>1
+it	zero	f107v.35	8	1	qokaiin	chedy	1	0	4>1
+it	zero	f107v.37	3	0	okal	chedy	1	0	3>1 4>1
+it	zero	f107v.45	6	1	keeedal	shedy	1	1	4>1
+it	zero	f107v.46	7	0	al	chedy	1	0	3>1 4>1
+it	zero	f111r.1	7	1	sheek	shear	0	1	1>1
+it	zero	f111r.5	4	0	ol	shedy	1	1	4>1
+it	zero	f111r.6	4	1	qoky	chedy	1	0	2>1
+it	zero	f111r.8	5	1	daiin	cheedy	1	0	4>2
+it	zero	f111r.9	9	0	chedy	chedy	1	0	2>1
+it	zero	f111r.10	3	1	shekain	shedy	1	1	4>1
+it	zero	f111r.12	10	1	ar	shedam	0	1	2>2
+it	zero	f111r.15	3	1	aiin	sheey	1	1	4>1
+it	zero	f111r.15	7	1	oteedy	chey	1	0	2>4
+it	zero	f111r.17	7	1	qokeey	chey	1	0	2>4
+it	zero	f111r.18	6	1	qokeey	chey	1	0	2>4
+it	zero	f111r.18	10	0	qokeedy	cheal	1	0	2>1
+it	zero	f111r.21	8	0	shey	chey	1	0	2>4
+it	zero	f111r.27	11	0	chedar	chedy	1	0	2>1 4>1
+it	zero	f111r.29	5	1	rky	chey	1	0	2>4
+it	zero	f111r.29	7	1	okeeo	chr	0	0	1>1
+it	zero	f111r.30	4	1	qotchey	chtar	0	0	2>2
+it	zero	f111r.30	6	1	ar	chkeey	0	0	2>2
+it	zero	f111r.30	9	1	aiin	chedy	1	0	4>1
+it	zero	f111r.31	8	0	qokeedy	chkal	1	0	2>1
+it	zero	f111r.33	8	0	cheda	chkal	1	0	4>1
+it	zero	f111r.39	8	1	okechedy	chedy	1	0	2>1
+it	zero	f111r.39	10	1	qokeey	cheamar	0	0	2>2
+it	zero	f111r.43	5	1	okeedy	chedy	1	0	2>1
+it	zero	f111r.46	2	1	y	cheeo	1	0	2>4
+it	zero	f111r.47	3	1	qokeey	sheey	1	1	2>1
+it	zero	f111r.47	7	1	al	chedy	1	0	3>1 4>1
+it	zero	f111r.47	9	1	okeey	chedy	0	0	1>1
+it	zero	f111r.52	5	1	qokaiin	sheal	1	1	4>1
+it	zero	f111v.1	9	0	okeal	shedy	1	1	2>1 4>1
+it	zero	f111v.3	3	1	chedy	shedal	1	1	2>4
+it	zero	f111v.4	10	0	okedy	chedy	0	0	1>1
+it	zero	f111v.5	6	1	qokedy	chedy	1	0	2>1
+it	zero	f111v.5	10	1	qokeol	shedy	1	1	4>1
+it	zero	f111v.6	4	1	oteedy	cheal	1	0	2>1
+it	zero	f111v.11	8	0	qokain	chedkain	1	0	4>1
+it	zero	f111v.15	8	0	kain	chedy	1	0	4>1
+it	zero	f111v.16	9	1	qotal	shedy	1	1	4>1
+it	zero	f111v.17	4	1	okaiin	sheey	1	1	4>1
+it	zero	f111v.17	6	1	qokain	chkal	1	0	4>1
+it	zero	f111v.19	2	1	qokaiin	cheal	1	0	4>1
+it	zero	f111v.20	3	1	qokal	shar	0	1	1>1
+it	zero	f111v.27	2	1	ol	sheey	1	1	4>1
+it	zero	f111v.27	5	0	olkar	sheey	1	1	2>1
+it	zero	f111v.30	5	1	qokain	chechey	1	0	4>2
+it	zero	f111v.31	4	1	chekain	cheal	1	0	4>1
+it	zero	f111v.32	8	1	qol	chedy	0	0	1>1
+it	zero	f111v.33	7	0	qokan	chan	1	0	4>2
+it	zero	f111v.33	10	0	cheal	char	1	0	3>1
+it	zero	f111v.35	8	1	qotal	shedy	1	1	4>1
+it	zero	f111v.38	7	0	chear	chedy	1	0	2>1 3>1
+it	zero	f111v.39	3	1	qokal	chedy	0	0	1>1
+it	zero	f111v.39	6	1	qokain	chedy	1	0	4>1
+it	zero	f111v.39	10	1	qokain	chedy	1	0	4>1
+it	zero	f111v.41	7	0	okedy	chedy	0	0	1>1
+it	zero	f111v.42	3	0	lkeeo	chear	0	0	1>1
+it	zero	f111v.42	9	0	chedy	chedy	1	0	2>1
+it	zero	f111v.43	3	1	daiin	sheeky	1	1	4>2
+it	zero	f111v.47	4	0	qokeey	chey	1	0	2>4
+it	zero	f111v.47	8	0	okeeedy	chekain	1	0	2>4
+it	zero	f112r.3	3	1	chedar	cheey	1	0	2>1 4>1
+it	zero	f112r.4	5	1	otar	chedy	1	0	2>1 4>1
+it	zero	f112r.9	6	0	o	chedy	0	0	1>1
+it	zero	f112r.10	3	1	al	chedy	1	0	3>1 4>1
+it	zero	f112r.12	4	1	otchedy	chdy	1	0	2>4
+it	zero	f112r.17	4	1	olkeear	cheey	1	0	3>1
+it	zero	f112r.18	4	1	key	chey	1	0	2>4
+it	zero	f112r.18	9	1	chody	chedy	1	0	2>1 4>1
+it	zero	f112r.18	10	1	chedy	cham	1	0	2>1
+it	zero	f112r.25	7	1	kedy	chor	0	0	2>2
+it	zero	f112r.26	3	1	chedy	chedam	0	0	2>2
+it	zero	f112r.29	11	1	al	chealy	1	0	3>1 4>1
+it	zero	f112r.30	7	1	ol	chedy	1	0	4>1
+it	zero	f112r.33	6	1	okeeor	chedy	1	0	4>1
+it	zero	f112r.33	7	1	chedy	shdal	0	1	2>2
+it	zero	f112r.35	6	1	okeal	chedy	1	0	2>1 4>1
+it	zero	f112v.3	3	1	ar	sheey	1	1	2>1 3>1 4>1
+it	zero	f112v.5	6	1	otal	chear	1	0	3>1
+it	zero	f112v.9	6	1	otaiin	cheekain	1	0	4>1
+it	zero	f112v.13	4	1	otchedy	chedy	1	0	2>1
+it	zero	f112v.13	7	1	chedal	chedy	1	0	2>1
+it	zero	f112v.14	6	0	qokeedy	chedaiin	1	0	2>1
+it	zero	f112v.15	6	1	qokain	sheey	1	1	4>1
+it	zero	f112v.16	3	1	okeey	sheey	0	1	1>1
+it	zero	f112v.17	6	0	chdaiin	cheedy	1	0	4>2
+it	zero	f112v.21	5	1	qoeedy	chol	0	0	2>2
+it	zero	f112v.21	8	1	qokaiin	shedy	1	1	4>1
+it	zero	f112v.23	7	1	cheedaiin	sheedy	1	1	4>2
+it	zero	f112v.24	9	0	cheedaiin	chedy	1	0	4>1
+it	zero	f112v.25	4	1	otaiin	cheedy	1	0	4>2
+it	zero	f112v.25	7	0	lkeeedy	cheey	1	0	2>1
+it	zero	f112v.33	6	1	qokeedy	chedaiin	1	0	2>1
+it	zero	f112v.34	6	1	qokeedy	chkaiin	1	0	2>4
+it	zero	f112v.35	5	0	okar	chedy	1	0	3>1 4>1
+it	zero	f112v.36	7	1	qokeedy	cheky	1	0	2>1
+it	zero	f112v.37	5	1	otaiin	shedy	1	1	4>1
+it	zero	f112v.37	9	1	qokaiin	chol	1	0	4>2
+it	zero	f112v.38	6	1	al	chedy	1	0	3>1 4>1
+it	zero	f112v.38	7	1	chedy	chol	0	0	2>2
+it	zero	f112v.43	6	1	chol	chl	1	0	4>1
+it	zero	f112v.45	2	1	ycheey	chokeey	1	0	2>1
+it	zero	f112v.46	9	0	kain	chdal	1	0	4>2
+it	zero	f113r.1	11	0	alar	chedy	1	0	2>1 4>1
+it	zero	f113r.5	11	0	okol	chedy	1	0	4>1
+it	zero	f113r.5	12	0	chedy	chedy	1	0	2>1
+it	zero	f113r.6	11	0	alchl	sheey	0	1	1>1
+it	zero	f113r.7	6	1	okeey	char	0	0	1>1
+it	zero	f113r.9	5	1	qokaiin	cho	1	0	4>2
+it	zero	f113r.11	4	0	okecheey	chokeol	1	0	2>4
+it	zero	f113r.11	10	0	keody	chor	0	0	2>2
+it	zero	f113r.16	4	1	qokeedy	shdy	1	1	2>4
+it	zero	f113r.16	11	1	aiin	chepchar	1	0	4>1
+it	zero	f113r.17	6	0	qokchol	chedaiin	1	0	4>1
+it	zero	f113r.17	10	0	chotar	chokar	0	0	2>2
+it	zero	f113r.18	6	1	chkaiin	cheeey	1	0	4>2
+it	zero	f113r.23	3	0	qokaiin	chol	1	0	4>2
+it	zero	f113r.25	8	1	rair	shedy	1	1	4>1
+it	zero	f113r.27	10	0	tchey	sheoky	1	1	2>1
+it	zero	f113r.28	7	1	daiin	cheeeo	1	0	4>1
+it	zero	f113r.32	10	1	okaiin	chedy	1	0	4>1
+it	zero	f113r.40	2	1	tarar	cheey	1	0	2>1
+it	zero	f113r.40	3	1	cheey	cheokeol	1	0	2>1
+it	zero	f113r.41	4	1	okaiin	cheey	1	0	4>1
+it	zero	f113r.43	8	1	aiin	cheeey	1	0	4>2
+it	zero	f113r.43	10	1	ol	chedy	1	0	4>1
+it	zero	f113r.46	4	1	lkaiin	chkal	1	0	4>1
+it	zero	f113r.46	6	1	kar	cheeody	0	0	2>2
+it	zero	f113v.13	5	1	okol	shedy	1	1	4>1
+it	zero	f113v.14	3	1	al	sheey	1	1	3>1 4>1
+it	zero	f113v.17	2	1	saraiin	shedy	1	1	4>1
+it	zero	f113v.22	3	1	okaiin	cheeky	1	0	4>2
+it	zero	f113v.23	9	1	al	cheody	1	0	3>1 4>1
+it	zero	f113v.44	2	1	daiin	cheal	1	0	4>1
+it	zero	f113v.46	2	0	olkaiin	cheey	1	0	4>1
+it	zero	f113v.46	5	0	al	cheey	1	0	3>1 4>1
+it	zero	f113v.48	6	0	qokaiin	chedy	1	0	4>1
+it	zero	f114r.4	8	1	cheokaiin	shedy	0	1	1>1
+it	zero	f114r.12	10	1	sheod	chody	1	0	2>1
+it	zero	f114r.15	5	1	okod	chodar	0	0	2>2
+it	zero	f114r.15	13	1	qokaiin	ched	1	0	4>1
+it	zero	f114r.16	13	0	otol	chedy	1	0	3>1
+it	zero	f114r.18	4	1	y	cheodeeey	1	0	2>4
+it	zero	f114r.25	4	1	qokeedy	chedy	1	0	2>1
+it	zero	f114r.27	3	1	daiin	sheedy	1	1	4>2
+it	zero	f114r.29	11	1	ar	shol	0	1	2>2
+it	zero	f114r.34	4	0	ykar	chdar	1	0	3>1
+it	zero	f114r.35	6	0	qokchey	sheekas	1	1	2>1
+it	zero	f114r.38	3	0	qokchedy	cheey	1	0	2>1
+it	zero	f114r.44	2	0	ydaiin	chedy	1	0	4>1
+it	zero	f114r.44	4	0	qoal	cheey	1	0	4>1
+it	zero	f114v.3	9	1	qotchedy	choty	1	0	2>4
+it	zero	f114v.9	11	1	qotal	chedy	1	0	4>1
+it	zero	f114v.16	8	1	chdaiin	chdal	1	0	4>2
+it	zero	f114v.16	11	1	choky	chol	0	0	2>2
+it	zero	f114v.18	7	0	qokal	sheody	0	1	1>1
+it	zero	f114v.20	4	1	qokol	shedy	1	1	4>1
+it	zero	f114v.24	2	1	olkaiin	cheotaiin	1	0	4>1
+it	zero	f114v.27	8	0	qokaiin	chokeey	1	0	4>1
+it	zero	f114v.29	5	1	otcheed	chedy	1	0	4>1
+it	zero	f114v.33	2	1	kaiin	sheey	1	1	4>1
+it	zero	f114v.41	4	0	okeey	cheody	0	0	1>1
+it	zero	f115r.3	5	0	qol	chedy	0	0	1>1
+it	zero	f115r.4	4	1	olkeechdy	chor	0	0	2>2
+it	zero	f115r.7	4	0	chedy	chedar	0	0	2>2
+it	zero	f115r.10	6	1	qokor	chedaiin	1	0	4>1
+it	zero	f115r.11	2	1	daiin	chedy	1	0	4>1
+it	zero	f115r.11	3	1	chedy	chol	0	0	2>2
+it	zero	f115r.11	4	1	chol	chedy	1	0	4>1
+it	zero	f115r.14	10	1	lodar	chtar	0	0	2>2
+it	zero	f115r.15	5	0	qokar	chedy	1	0	3>1 4>1
+it	zero	f115r.17	2	1	qol	cheey	0	0	1>1
+it	zero	f115r.20	7	1	qoky	chor	0	0	2>2
+it	zero	f115r.23	4	1	qokeod	chody	1	0	3>1
+it	zero	f115r.24	6	1	aiin	cheey	1	0	4>1
+it	zero	f115r.25	6	1	qokeeody	choar	0	0	2>2
+it	zero	f115r.25	7	1	choar	cheey	1	0	2>1
+it	zero	f115r.30	8	0	qol	cheey	0	0	1>1
+it	zero	f115r.33	7	0	aiin	cheey	1	0	4>1
+it	zero	f115r.34	5	0	raiin	cheky	1	0	4>1
+it	zero	f115r.38	11	0	daiin	sheey	1	1	4>1
+it	zero	f115r.42	9	1	qokain	chep	1	0	4>2
+it	zero	f115r.43	7	1	qokchedy	chotar	1	0	2>4
+it	zero	f115v.2	8	1	qokchdy	chdar	0	0	2>2
+it	zero	f115v.6	7	1	qokor	shed	1	1	4>1
+it	zero	f115v.21	4	1	lkeeshdy	cheeo	1	0	2>4
+it	zero	f115v.24	8	1	rchl	cho	0	0	2>2
+it	zero	f115v.26	6	1	al	chokedy	1	0	3>1 4>1
+it	zero	f115v.27	6	1	qot	cheody	0	0	1>1 2>2
+it	zero	f115v.27	10	1	oteed	chkal	1	0	3>1
+it	zero	f115v.28	5	0	chedy	chol	0	0	2>2
+it	zero	f115v.28	6	0	chol	chedy	1	0	4>1
+it	zero	f115v.28	7	0	chedy	chdy	1	0	2>4
+it	zero	f115v.29	8	0	sheot	shedy	1	1	2>1
+it	zero	f115v.34	8	1	qoky	shedy	1	1	2>1
+it	zero	f115v.34	10	0	qokar	cheky	1	0	3>1 4>1
+it	zero	f115v.42	3	0	al	sheey	1	1	3>1 4>1
+it	zero	f115v.44	2	1	ototar	sheey	0	1	1>1
+it	zero	f116r.2	11	1	oky	char	0	0	2>2
+it	zero	f116r.5	5	1	otal	chedy	1	0	3>1
+it	zero	f116r.10	6	0	qokeedy	shdy	1	1	2>4
+it	zero	f116r.10	8	0	rain	sheedy	1	1	4>2
+it	zero	f116r.11	3	1	aiin	shed	1	1	4>1
+it	zero	f116r.11	8	1	okedy	chedy	0	0	1>1
+it	zero	f116r.12	3	0	ar	chol	0	0	2>2
+it	zero	f116r.13	7	1	okey	chedy	1	0	2>1
+it	zero	f116r.14	3	0	chey	chear	0	0	2>2
+it	zero	f116r.16	3	1	chedy	sheedy	0	1	2>2
+it	zero	f116r.17	8	1	qol	chedy	0	0	1>1
+it	zero	f116r.20	4	0	ol	cheey	1	0	4>1
+it	zero	f116r.20	7	0	y	chedy	1	0	2>1
+it	zero	f116r.21	6	1	qol	chl	0	0	1>1
+it	zero	f116r.22	5	1	qokain	chedy	1	0	4>1
+it	zero	f116r.23	4	1	lkar	shedy	1	1	2>1 3>1
+it	zero	f116r.23	6	1	qokal	shedy	0	1	1>1
+it	zero	f116r.24	5	1	oty	shedy	1	1	2>1
+it	zero	f116r.24	10	1	kedy	chey	1	0	2>4
+it	zero	f116r.25	2	1	chol	sheky	1	1	4>1
+it	zero	f116r.28	9	0	lky	chedy	1	0	2>1
+it	zero	f116r.33	6	0	qokain	sheey	1	1	4>1
+it	zero	f116r.37	11	0	cheam	sham	1	1	3>1
+it	zero	f116r.40	9	0	ol	chedy	1	0	4>1
+it	zero	f116r.41	3	1	shar	shar	1	1	3>1
+it	zero	f116r.42	10	1	qokan	cham	1	0	4>1
+it	zero	f116r.49	8	1	or	cheey	1	0	4>1
+it	free	f1r.16	8	0	chodaiin	sho	1	1	1>2 3>2 4>2
+it	free	f1r.20	2	1	shok	chor	0	0	2>2
+it	free	f1v.6	2	1	choky	chol	0	0	2>2
+it	free	f1v.8	10	0	chody	chol	0	0	2>2
+it	free	f2r.8	5	1	s	shol	0	1	2>2
+it	free	f2r.12	7	1	an	chan	1	0	1>2 3>2 4>2
+it	free	f3r.2	5	1	qotcham	cham	1	0	2>1 3>1 4>1
+it	free	f3r.4	2	1	schey	chor	0	0	2>2
+it	free	f3r.4	5	0	cham	cham	1	0	2>1 3>1 4>1
+it	free	f3r.4	6	1	cham	cho	0	0	2>2
+it	free	f3r.20	4	1	odaiin	chol	1	0	1>2 3>2 4>2
+it	free	f3v.7	3	1	otcham	chor	0	0	2>2
+it	free	f4v.10	4	1	okeody	chol	0	0	2>2
+it	free	f5v.5	7	1	dal	chol	0	0	2>2
+it	free	f6r.1	3	1	y	shol	0	1	2>2
+it	free	f6r.4	2	1	dar	cho	0	0	2>2
+it	free	f6r.7	5	1	s	chol	0	0	2>2
+it	free	f6v.1	6	0	qoar	shor	0	1	2>2
+it	free	f6v.2	8	1	kchey	chor	0	0	2>2
+it	free	f6v.9	3	1	dal	chor	0	0	2>2
+it	free	f6v.13	4	1	s	chor	0	0	2>2
+it	free	f7r.4	2	1	qokcho	cho	0	0	2>2
+it	free	f7r.7	7	1	shody	shol	0	1	2>2
+it	free	f7v.8	3	0	rcho	cheeody	0	0	2>2
+it	free	f8r.5	4	1	r	cheeey	0	0	2>2
+it	free	f8r.9	9	0	daiin	shor	1	1	1>2 3>2 4>2
+it	free	f8r.14	9	0	lody	cholal	0	0	2>2
+it	free	f8r.18	6	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f8r.19	7	1	kaiin	shol	1	1	1>2 3>2 4>2
+it	free	f8v.2	5	1	sheaiin	shor	1	1	1>2 3>2 4>2
+it	free	f8v.3	6	1	chear	shol	0	1	2>2
+it	free	f8v.12	2	1	pchar	cho	0	0	2>2
+it	free	f8v.12	6	0	shear	cheeotaiin	0	0	2>2
+it	free	f8v.15	8	1	char	cheeky	0	0	2>2
+it	free	f8v.15	9	1	cheeky	chor	0	0	2>2
+it	free	f9r.5	2	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f10r.11	2	0	rotcho	shor	0	1	2>2
+it	free	f13r.7	3	1	qoky	chol	0	0	2>2
+it	free	f13r.9	3	1	shey	chol	0	0	2>2
+it	free	f13v.6	6	1	oty	shor	0	1	2>2
+it	free	f13v.9	6	1	y	cho	0	0	2>2
+it	free	f15r.3	5	1	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f15r.4	3	1	chodaiin	chl	0	0	1>1
+it	free	f15r.5	3	0	r	shor	0	1	2>2
+it	free	f15r.11	3	1	otaiin	chl	0	0	1>1
+it	free	f15v.4	3	1	choky	shol	0	1	2>2
+it	free	f15v.8	6	1	oty	shol	0	1	2>2
+it	free	f16v.6	5	0	chkar	chol	0	0	2>2
+it	free	f16v.8	2	1	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f16v.8	7	0	qotchar	chor	0	0	2>2
+it	free	f16v.9	4	1	okaiin	chol	1	0	1>2 3>2 4>2
+it	free	f17r.11	4	1	okaiin	chol	1	0	1>2 3>2 4>2
+it	free	f17v.8	5	1	dy	choldaiin	0	0	2>2
+it	free	f18r.10	2	1	dar	shor	0	1	2>2
+it	free	f19r.6	2	0	y	shor	0	1	2>2
+it	free	f19r.8	5	1	dal	chor	0	0	2>2
+it	free	f19v.9	3	1	oky	chor	0	0	2>2
+it	free	f19v.10	2	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f20r.3	2	1	qoteey	cho	0	0	2>2
+it	free	f20r.3	4	1	chodaiin	sho	1	1	1>2 3>2 4>2
+it	free	f20v.4	4	1	aiin	shol	1	1	1>2 3>2 4>2
+it	free	f20v.8	3	1	choraly	sho	0	1	2>2
+it	free	f20v.9	3	0	keody	cho	0	0	2>2
+it	free	f21r.1	7	0	otaiin	chan	1	0	1>2 3>2 4>2
+it	free	f21r.7	4	1	chokeody	cho	0	0	2>2
+it	free	f21r.9	2	1	okaiin	sho	1	1	1>2 3>2 4>2
+it	free	f21v.3	6	1	choty	chor	0	0	2>2
+it	free	f21v.4	4	1	choty	chol	0	0	2>2
+it	free	f21v.5	5	1	l	sho	0	1	2>2
+it	free	f22r.5	6	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f22v.9	3	1	shody	chol	0	0	2>2
+it	free	f23r.2	3	1	ar	chor	0	0	2>2
+it	free	f23v.5	3	1	chear	shor	0	1	2>2
+it	free	f24r.5	2	1	qodar	cho	0	0	2>2
+it	free	f24r.18	5	0	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f24v.14	3	0	cheekdam	sho	0	1	2>2
+it	free	f25r.2	7	0	qod	sho	0	1	2>2
+it	free	f25r.4	6	1	s	chan	0	0	2>2
+it	free	f25v.4	3	1	qokcho	shol	0	1	2>2
+it	free	f25v.6	6	0	qokoral	cho	0	0	2>2
+it	free	f27r.2	6	1	dar	shokyd	0	1	2>2
+it	free	f27r.9	3	0	keeod	sho	0	1	2>2
+it	free	f27r.9	5	0	tchey	chol	0	0	2>2
+it	free	f27v.1	4	1	cho	sho	0	1	2>2
+it	free	f27v.4	5	1	chl	chol	0	0	2>2
+it	free	f28v.7	6	1	daiin	sho	1	1	1>2 3>2 4>2
+it	free	f29r.1	4	1	aiin	chep	1	0	1>2 3>2 4>2
+it	free	f29r.2	5	0	oky	chol	0	0	2>2
+it	free	f29v.4	8	1	shot	sho	0	1	2>2
+it	free	f29v.9	6	1	ydaiin	cho	1	0	1>2 3>2 4>2
+it	free	f29v.10	3	1	okaiin	cho	1	0	1>2 3>2 4>2
+it	free	f30r.2	3	1	chey	chkeey	0	0	2>2
+it	free	f30r.9	3	1	qochar	chol	0	0	2>2
+it	free	f30r.13	2	1	chodaiin	chtchey	1	0	1>2 3>2 4>2
+it	free	f30v.1	6	0	chepchy	shor	0	1	2>2
+it	free	f30v.4	3	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f31r.6	4	0	qotedy	chepar	0	0	2>2
+it	free	f31r.6	5	0	chepar	chedy	1	0	2>1 3>1 4>1
+it	free	f31v.2	8	0	daiin	cheody	0	0	1>1
+it	free	f32v.4	3	1	chr	chor	0	0	2>2
+it	free	f32v.6	2	0	okchan	chol	1	0	1>2 3>2 4>2
+it	free	f33r.3	7	1	chdal	chechdaiin	0	0	2>2
+it	free	f33r.4	8	0	dar	cheedy	0	0	2>2
+it	free	f33r.4	9	0	cheedy	chkeey	0	0	2>2
+it	free	f33r.7	6	1	aiin	cheekaiin	1	0	1>2 3>2 4>2
+it	free	f33v.5	12	1	ykar	cheky	1	0	2>1 3>1 4>1
+it	free	f33v.9	4	1	aiin	chor	1	0	1>2 3>2 4>2
+it	free	f34r.13	8	1	qokchdy	chor	0	0	2>2
+it	free	f34v.4	8	1	qoldar	chedy	1	0	2>1 3>1 4>1
+it	free	f34v.5	9	0	qokar	chekaly	0	0	2>2
+it	free	f34v.5	10	0	chekaly	cholky	0	0	2>2
+it	free	f34v.9	10	0	kal	shs	0	1	2>2
+it	free	f35r.6	3	1	char	chan	0	0	2>2
+it	free	f35r.9	5	0	chear	shor	0	1	2>2
+it	free	f35v.1	2	0	par	chor	0	0	2>2
+it	free	f36r.2	2	1	oral	shor	0	1	2>2
+it	free	f36v.2	2	0	qotar	chol	0	0	2>2
+it	free	f36v.7	6	0	cho	shan	0	1	2>2
+it	free	f37r.2	7	0	qokaiin	sho	1	1	1>2 3>2 4>2
+it	free	f37r.4	5	0	dar	chol	0	0	2>2
+it	free	f38v.2	4	0	keo	sho	0	1	2>2
+it	free	f38v.2	7	1	s	chol	0	0	2>2
+it	free	f38v.5	3	1	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f39r.7	3	1	chedy	cholal	0	0	2>2
+it	free	f39r.8	4	1	qokaiin	chkeey	1	0	1>2 3>2 4>2
+it	free	f39r.13	5	1	qokaiin	chor	1	0	1>2 3>2 4>2
+it	free	f39v.3	2	1	daiin	chor	1	0	1>2 3>2 4>2
+it	free	f39v.6	5	0	kam	cho	0	0	2>2
+it	free	f39v.7	4	1	qokar	sheedy	0	1	2>2
+it	free	f39v.10	10	1	ar	sheedy	0	1	2>2
+it	free	f39v.14	4	1	okaiin	cholody	1	0	1>2 3>2 4>2
+it	free	f41r.7	6	0	ykedy	chkedy	0	0	2>2
+it	free	f41r.10	3	0	shok	shedy	1	1	2>1 3>1 4>1
+it	free	f41v.3	5	1	aiin	shekey	1	1	1>2 3>2 4>2
+it	free	f42r.7	6	1	cham	shan	0	1	2>2
+it	free	f42r.11	5	0	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f42r.12	5	1	chokaiin	choeky	1	0	1>2 3>2 4>2
+it	free	f42r.13	4	1	shot	shol	0	1	2>2
+it	free	f42r.19	4	0	chot	sho	0	1	2>2
+it	free	f42v.3	5	1	oky	chol	0	0	2>2
+it	free	f42v.15	2	1	chokey	chol	0	0	2>2
+it	free	f43v.8	7	1	daiin	sheody	0	1	1>1
+it	free	f43v.10	2	0	tar	chor	0	0	2>2
+it	free	f44r.5	4	0	qoteey	chor	0	0	2>2
+it	free	f44r.10	7	1	choky	chol	0	0	2>2
+it	free	f44v.2	7	1	daiin	shol	1	1	1>2 3>2 4>2
+it	free	f44v.4	6	1	shky	sho	0	1	2>2
+it	free	f44v.8	4	1	odaiin	shol	1	1	1>2 3>2 4>2
+it	free	f45r.2	6	1	qokaiin	chol	1	0	1>2 3>2 4>2
+it	free	f46r.3	2	1	daiin	shor	1	1	1>2 3>2 4>2
+it	free	f46r.4	2	1	tshedar	chol	0	0	2>2
+it	free	f46r.11	3	0	shd	shepdaiin	0	1	2>2
+it	free	f46r.13	4	0	okeey	chol	0	0	2>2
+it	free	f46r.14	7	1	dam	chdam	1	0	2>1 3>1 4>1
+it	free	f46v.4	8	1	tar	cham	1	0	2>1 3>1 4>1
+it	free	f46v.6	6	1	qotedy	sheedy	0	1	2>2
+it	free	f46v.7	4	0	dam	ched	1	0	2>1 3>1 4>1
+it	free	f46v.13	2	1	ykar	chedy	1	0	2>1 3>1 4>1
+it	free	f47r.1	4	0	sheaiin	shol	1	1	1>2 3>2 4>2
+it	free	f47r.6	7	1	aiin	shol	1	1	1>2 3>2 4>2
+it	free	f47r.9	5	1	okal	chol	0	0	2>2
+it	free	f47v.5	3	1	shees	chor	0	0	2>2
+it	free	f47v.12	2	0	cho	cho	0	0	2>2
+it	free	f48v.6	13	0	ytar	chedy	1	0	2>1 3>1 4>1
+it	free	f49r.1	3	1	dy	shor	0	1	2>2
+it	free	f49r.8	2	0	chot	chor	0	0	2>2
+it	free	f49r.18	4	1	od	cho	0	0	2>2
+it	free	f49v.4	3	1	qokchod	sho	0	1	2>2
+it	free	f49v.8	2	0	okeod	sho	0	1	2>2
+it	free	f49v.30	3	1	d	chol	0	0	2>2
+it	free	f49v.36	5	1	s	cho	0	0	2>2
+it	free	f49v.38	2	1	chokeo	sho	0	1	2>2
+it	free	f49v.40	4	1	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f49v.44	2	1	chokaiin	cho	1	0	1>2 3>2 4>2
+it	free	f49v.46	4	0	r	cho	0	0	2>2
+it	free	f49v.48	3	1	chey	chor	0	0	2>2
+it	free	f49v.48	5	1	chokaly	chor	0	0	2>2
+it	free	f50r.3	3	1	kar	sheedy	0	1	2>2
+it	free	f50v.5	9	1	chedy	chkedy	0	0	2>2
+it	free	f50v.6	10	1	otar	chkeey	0	0	2>2
+it	free	f51r.10	6	1	kchey	shol	0	1	2>2
+it	free	f51v.7	4	1	qokcheody	cho	0	0	2>2
+it	free	f52r.2	2	1	oty	shor	0	1	2>2
+it	free	f52r.5	2	1	oky	chor	0	0	2>2
+it	free	f52r.5	5	1	okchar	shor	0	1	2>2
+it	free	f52v.2	2	1	ytchey	chol	0	0	2>2
+it	free	f52v.11	2	1	daiin	shor	1	1	1>2 3>2 4>2
+it	free	f54r.5	4	0	okeodaiin	chokey	1	0	1>2 3>2 4>2
+it	free	f54r.9	11	0	s	sho	0	1	2>2
+it	free	f54v.1	2	1	pcheodar	chpal	1	0	2>1 3>1 4>1
+it	free	f54v.4	2	0	dar	chor	0	0	2>2
+it	free	f54v.4	4	1	cheky	chol	0	0	2>2
+it	free	f54v.4	7	1	chody	chol	0	0	2>2
+it	free	f54v.7	2	1	daiin	sheody	0	1	1>1
+it	free	f54v.16	2	1	daiin	chol	1	0	1>2 3>2 4>2
+it	free	f55r.5	5	1	okal	chol	0	0	2>2
+it	free	f55r.6	3	0	daiin	sho	1	1	1>2 3>2 4>2
+it	free	f55r.12	7	1	okaiin	chelal	1	0	1>2 3>2 4>2
+it	free	f56r.2	8	0	choty	sho	0	1	2>2
+it	free	f56v.3	2	1	ochey	chol	0	0	2>2
+it	free	f56v.5	2	1	qoteees	sho	0	1	2>2
+it	free	f57r.3	7	1	cheody	cheeody	0	0	2>2
+it	free	f57r.4	7	1	okeeody	chteody	0	0	2>2
+it	free	f66v.3	4	0	ar	sheeky	0	1	2>2
+it	free	f66v.5	4	1	qokedy	chokal	0	0	2>2
+it	free	f66v.6	8	1	keody	chepar	0	0	2>2
+it	free	f66v.11	3	1	aiin	shekeod	1	1	1>2 3>2 4>2
+it	free	f66v.12	10	1	dar	chkchody	0	0	2>2
+it	free	f68r1.3	4	1	qocheey	chokal	0	0	2>2
+it	free	f68v3.2	9	0	daiin	sheody	0	1	1>1
+it	free	f69r.4	8	0	chkal	shol	0	1	2>2
+it	free	f70r2.1	4	1	chkey	shep	0	1	2>2
+it	free	f70r2.7	6	0	qokal	chol	0	0	2>2
+it	free	f70r2.10	2	0	yokal	chol	0	0	2>2
+it	free	f70r2.11	4	1	qokal	chol	0	0	2>2
+it	free	f75r.3	6	1	kain	sheeky	1	1	1>2 3>2 4>2
+it	free	f75r.16	3	1	qokar	sheedy	0	1	2>2
+it	free	f75r.28	10	0	l	sheedy	0	1	2>2
+it	free	f75v.10	2	1	qokeed	chedy	1	0	2>1 3>1 4>1
+it	free	f75v.39	4	0	qol	sheedy	0	1	2>2
+it	free	f75v.66	2	1	okal	sheedy	0	1	2>2
+it	free	f76r.12	12	0	sar	shedy	1	1	2>1 3>1 4>1
+it	free	f76r.24	3	0	qol	sheedy	0	1	2>2
+it	free	f76r.43	6	1	sheeoldy	chol	0	0	2>2
+it	free	f76r.49	4	1	oky	shol	0	1	2>2
+it	free	f76v.6	9	0	otar	cheedy	0	0	2>2
+it	free	f76v.9	7	1	al	cheedy	0	0	2>2
+it	free	f76v.11	10	1	qokedy	shedam	0	1	2>2
+it	free	f76v.13	4	1	qol	sheedy	0	1	2>2
+it	free	f76v.14	3	1	qol	cheedy	0	0	2>2
+it	free	f76v.18	6	1	qokedy	chol	0	0	2>2
+it	free	f76v.20	8	0	qokeedy	cheedy	0	0	2>2
+it	free	f76v.22	11	0	lal	chedy	1	0	2>1 3>1 4>1
+it	free	f76v.29	2	1	sar	sheedy	0	1	2>2
+it	free	f76v.40	8	1	qokaiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f77r.17	4	1	qokedy	sheed	0	1	2>2
+it	free	f77r.18	2	1	daiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f77r.18	9	0	qol	cheedy	0	0	2>2
+it	free	f77r.35	5	1	qokain	sheedy	1	1	1>2 3>2 4>2
+it	free	f77r.37	5	1	qokain	cheedy	1	0	1>2 3>2 4>2
+it	free	f77r.41	7	0	rain	chlr	0	0	1>1
+it	free	f77r.44	4	1	qol	cheedy	0	0	2>2
+it	free	f77r.44	6	1	qokear	cheey	1	0	2>1 3>1 4>1
+it	free	f77v.7	9	0	chr	shdal	0	1	2>2
+it	free	f77v.25	7	1	dal	sheedy	0	1	2>2
+it	free	f78r.19	6	1	qokain	chl	0	0	1>1
+it	free	f78r.21	3	1	qokain	cheeky	1	0	1>2 3>2 4>2
+it	free	f78r.35	5	1	qokain	cheeky	1	0	1>2 3>2 4>2
+it	free	f78v.17	2	1	qol	sheedy	0	1	2>2
+it	free	f78v.24	8	1	kshdy	shol	0	1	2>2
+it	free	f79r.19	3	1	cheey	chol	0	0	2>2
+it	free	f79r.22	3	0	dal	sheedy	0	1	2>2
+it	free	f79r.43	7	0	daiin	chkam	1	0	1>2 3>2 4>2
+it	free	f79r.43	9	1	ar	cheedy	0	0	2>2
+it	free	f79v.21	3	1	qokal	sheedy	0	1	2>2
+it	free	f79v.30	2	1	qokain	sheeky	1	1	1>2 3>2 4>2
+it	free	f79v.35	4	1	kain	chl	0	0	1>1
+it	free	f81r.1	3	1	qokedy	shol	0	1	2>2
+it	free	f81r.14	3	0	qol	sheedy	0	1	2>2
+it	free	f81r.19	2	1	qokedy	sheedy	0	1	2>2
+it	free	f81r.25	2	1	sar	shedy	1	1	2>1 3>1 4>1
+it	free	f81r.29	2	0	y	sheedy	0	1	2>2
+it	free	f81v.24	6	1	qol	cheedy	0	0	2>2
+it	free	f81v.25	3	1	qotedy	shol	0	1	2>2
+it	free	f82r.8	2	0	qokeey	sheedy	0	1	2>2
+it	free	f82r.9	4	0	qokaiin	chkedy	1	0	1>2 3>2 4>2
+it	free	f82r.31	8	1	qokain	cheedy	1	0	1>2 3>2 4>2
+it	free	f82v.5	5	1	qokedal	shol	0	1	2>2
+it	free	f82v.11	4	1	qokeey	cheeky	0	0	2>2
+it	free	f82v.12	2	1	dal	shol	0	1	2>2
+it	free	f82v.13	6	1	qokain	cholkaiin	1	0	1>2 3>2 4>2
+it	free	f82v.17	9	0	qotedy	chtedy	0	0	2>2
+it	free	f82v.19	4	1	cheal	chedy	1	0	2>1 3>1 4>1
+it	free	f82v.26	6	1	qol	sheedy	0	1	2>2
+it	free	f82v.38	4	1	qokaiin	sholdy	1	1	1>2 3>2 4>2
+it	free	f83r.2	4	1	qokaiin	shol	1	1	1>2 3>2 4>2
+it	free	f83r.4	4	1	qokedy	chkedy	0	0	2>2
+it	free	f83r.13	3	1	tar	shedy	1	1	2>1 3>1 4>1
+it	free	f83r.19	6	1	ched	shedy	1	1	2>1 3>1 4>1
+it	free	f83r.44	2	1	skar	shedy	1	1	2>1 3>1 4>1
+it	free	f83v.12	9	1	olkar	sheedy	0	1	2>2
+it	free	f83v.17	6	0	qokear	cheedy	0	0	2>2
+it	free	f83v.24	6	1	dalshal	shldy	1	1	2>1 3>1 4>1
+it	free	f83v.27	5	1	qokaiin	cheeky	1	0	1>2 3>2 4>2
+it	free	f83v.28	2	1	qol	shol	0	1	2>2
+it	free	f83v.29	3	1	cheal	shedy	1	1	2>1 3>1 4>1
+it	free	f84r.21	2	1	qokaiin	chol	1	0	1>2 3>2 4>2
+it	free	f84r.24	3	1	tar	shedy	1	1	2>1 3>1 4>1
+it	free	f85r1.6	5	1	qokeey	chor	0	0	2>2
+it	free	f85r1.11	6	1	dal	chdal	0	0	2>2
+it	free	f85r1.11	7	1	chdal	chor	0	0	2>2
+it	free	f85r1.14	7	0	aiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f85r1.21	2	0	daiin	cheody	0	0	1>1
+it	free	f85r1.22	3	1	tar	chedy	1	0	2>1 3>1 4>1
+it	free	f85r1.23	8	1	aiin	chol	1	0	1>2 3>2 4>2
+it	free	f86v6.2	2	1	ochody	chol	0	0	2>2
+it	free	f86v6.3	5	1	chedy	chor	0	0	2>2
+it	free	f86v6.3	9	1	qokchdy	chdal	0	0	2>2
+it	free	f86v6.4	3	1	shdy	shor	0	1	2>2
+it	free	f86v6.19	7	1	qokaiin	cholkar	1	0	1>2 3>2 4>2
+it	free	f86v5.2	6	1	qokar	shor	0	1	2>2
+it	free	f86v5.4	3	1	oky	sheeey	0	1	2>2
+it	free	f86v5.10	7	1	qokar	chor	0	0	2>2
+it	free	f86v5.31	4	1	ytchdy	chol	0	0	2>2
+it	free	f86v3.10	7	0	qotchedar	sheedy	0	1	2>2
+it	free	f86v3.19	5	1	qokam	chol	0	0	2>2
+it	free	f86v3.19	7	1	kchdy	chol	0	0	2>2
+it	free	f86v3.22	3	0	dar	shol	0	1	2>2
+it	free	f86v3.30	3	0	yteey	chdal	0	0	2>2
+it	free	f87r.5	8	0	dar	chor	0	0	2>2
+it	free	f87r.14	2	1	daiin	shol	1	1	1>2 3>2 4>2
+it	free	f88r.22	3	1	okaiin	chol	1	0	1>2 3>2 4>2
+it	free	f88r.31	3	1	chear	chol	0	0	2>2
+it	free	f88v.20	3	0	daiin	cheody	0	0	1>1
+it	free	f89r1.9	8	0	qokain	cheamy	1	0	1>2 3>2 4>2
+it	free	f89r1.10	8	1	dal	chor	0	0	2>2
+it	free	f89r2.12	14	0	dar	cho	0	0	2>2
+it	free	f89r2.13	10	0	cheky	shol	0	1	2>2
+it	free	f89r2.14	17	1	dal	cheeody	0	0	2>2
+it	free	f89r2.22	8	1	shody	sholdy	0	1	2>2
+it	free	f89r2.25	10	1	qokeody	chol	0	0	2>2
+it	free	f89v2.8	15	0	al	chor	0	0	2>2
+it	free	f89v2.10	11	0	daiin	chkam	1	0	1>2 3>2 4>2
+it	free	f89v1.17	6	0	am	shol	0	1	2>2
+it	free	f89v1.18	5	1	dal	chol	0	0	2>2
+it	free	f89v1.20	7	0	okal	choldy	0	0	2>2
+it	free	f90r2.2	9	0	cheey	chor	0	0	2>2
+it	free	f90r2.3	4	1	qokeo	chol	0	0	2>2
+it	free	f93r.2	3	1	s	chol	0	0	2>2
+it	free	f93r.6	4	1	s	cho	0	0	2>2
+it	free	f93r.6	6	1	s	chol	0	0	2>2
+it	free	f93r.14	4	0	okcheod	chs	0	0	2>2
+it	free	f93r.17	3	0	l	cho	0	0	2>2
+it	free	f93v.4	6	1	qokchody	chol	0	0	2>2
+it	free	f94r.5	2	1	daiin	chekar	0	0	1>1
+it	free	f95r1.4	6	1	kain	cholky	1	0	1>2 3>2 4>2
+it	free	f95r1.5	2	0	ytar	chedy	1	0	2>1 3>1 4>1
+it	free	f95r1.7	9	1	chdy	chkam	0	0	2>2
+it	free	f95r1.8	3	0	chdaiin	chol	1	0	1>2 3>2 4>2
+it	free	f95v2.1	8	1	qotedaiin	shor	1	1	1>2 3>2 4>2
+it	free	f95v2.4	5	1	shar	shekydy	0	1	2>2
+it	free	f96r.8	5	1	qokeeey	chol	0	0	2>2
+it	free	f96v.10	3	0	oral	chor	0	0	2>2
+it	free	f99r.42	5	1	qokeeey	chs	0	0	2>2
+it	free	f99v.23	2	1	qokeey	chol	0	0	2>2
+it	free	f100v.14	6	0	ar	chor	0	0	2>2
+it	free	f101r.2	6	0	okal	chol	0	0	2>2
+it	free	f101r.2	22	0	aiin	chol	1	0	1>2 3>2 4>2
+it	free	f101r.6	4	1	shody	sho	0	1	2>2
+it	free	f101r.8	9	1	shok	chol	0	0	2>2
+it	free	f101r.8	22	0	daiin	shea	1	1	1>2 3>2 4>2
+it	free	f102v2.30	7	0	qokeod	sheey	1	1	2>1 3>1 4>1
+it	free	f102v1.11	9	1	daiin	cheody	0	0	1>1
+it	free	f103r.5	7	0	lkar	sheeky	0	1	2>2
+it	free	f103r.15	3	1	qokeey	shol	0	1	2>2
+it	free	f103r.37	9	0	shey	shalky	0	1	2>2
+it	free	f103r.43	2	1	tar	cheal	1	0	2>1 3>1 4>1
+it	free	f103r.43	8	1	qokal	sheedy	0	1	2>2
+it	free	f103r.45	3	1	qokeedy	shol	0	1	2>2
+it	free	f103v.1	11	0	qotear	shedy	1	1	2>1 3>1 4>1
+it	free	f103v.7	3	1	shey	chol	0	0	2>2
+it	free	f103v.19	5	1	chalkar	cheeey	0	0	2>2
+it	free	f103v.32	6	1	shal	chedy	1	0	2>1 3>1 4>1
+it	free	f103v.33	6	1	okaiin	cheody	0	0	1>1
+it	free	f103v.38	6	0	chey	chol	0	0	2>2
+it	free	f103v.39	5	1	lcharar	shol	0	1	2>2
+it	free	f104r.20	5	1	qokaiin	chol	1	0	1>2 3>2 4>2
+it	free	f104r.24	8	0	lkaiin	chalkeeedy	1	0	1>2 3>2 4>2
+it	free	f104r.26	2	1	shar	sheey	1	1	2>1 3>1 4>1
+it	free	f104r.32	7	1	kaiin	shoda	1	1	1>2 3>2 4>2
+it	free	f104r.34	8	1	otaiin	cheody	0	0	1>1
+it	free	f104r.35	6	1	chey	chol	0	0	2>2
+it	free	f104r.36	3	1	qotar	chopar	0	0	2>2
+it	free	f104v.3	2	1	shod	chedy	1	0	2>1 3>1 4>1
+it	free	f104v.4	6	1	qotched	chol	0	0	2>2
+it	free	f104v.6	10	1	qokain	cheedy	1	0	1>2 3>2 4>2
+it	free	f104v.19	9	1	qotched	sho	0	1	2>2
+it	free	f104v.30	3	1	kaiin	cheody	0	0	1>1
+it	free	f104v.41	7	0	raiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f104v.42	4	1	lchal	cheedy	0	0	2>2
+it	free	f104v.42	9	1	dar	cheed	0	0	2>2
+it	free	f105r.1	9	0	in	cheedy	1	0	1>2 3>2 4>2
+it	free	f105r.13	7	1	qoked	shedy	1	1	2>1 3>1 4>1
+it	free	f105r.13	9	1	qoteody	cheedy	0	0	2>2
+it	free	f105r.17	5	0	qokedy	shol	0	1	2>2
+it	free	f105r.29	5	0	raiin	chol	1	0	1>2 3>2 4>2
+it	free	f105v.26	10	1	alkaiin	chs	1	0	1>2 3>2 4>2
+it	free	f105v.29	8	1	qoeedy	sho	0	1	2>2
+it	free	f105v.35	5	0	otcheedy	chor	0	0	2>2
+it	free	f105v.37	6	1	lkaiin	chs	1	0	1>2 3>2 4>2
+it	free	f105v.37	9	1	tchdy	sheeey	0	1	2>2
+it	free	f106r.2	9	1	ched	chedy	1	0	2>1 3>1 4>1
+it	free	f106r.11	8	1	chokar	cholky	0	0	2>2
+it	free	f106r.24	5	1	otchodar	cho	0	0	2>2
+it	free	f106r.30	3	1	lkaiin	cho	1	0	1>2 3>2 4>2
+it	free	f106r.30	7	0	kain	shor	1	1	1>2 3>2 4>2
+it	free	f106r.33	3	1	chokaiin	sheody	0	1	1>1
+it	free	f106r.39	5	1	aiin	cheody	0	0	1>1
+it	free	f106r.40	6	1	lkaiin	sheedy	1	1	1>2 3>2 4>2
+it	free	f106r.42	2	1	pcheodar	shol	0	1	2>2
+it	free	f106r.46	8	1	qokain	cheedy	1	0	1>2 3>2 4>2
+it	free	f106v.5	8	1	otaiin	chepar	1	0	1>2 3>2 4>2
+it	free	f106v.21	6	0	okal	sheedy	0	1	2>2
+it	free	f106v.23	6	0	chdy	chol	0	0	2>2
+it	free	f106v.24	6	1	chdaiin	chdal	1	0	1>2 3>2 4>2
+it	free	f106v.25	5	1	shar	chol	0	0	2>2
+it	free	f106v.36	4	1	qokaiin	cholkaiin	1	0	1>2 3>2 4>2
+it	free	f107r.5	7	1	qokear	chedy	1	0	2>1 3>1 4>1
+it	free	f107r.19	7	1	aiin	cholal	1	0	1>2 3>2 4>2
+it	free	f107r.19	9	1	dy	cheeody	0	0	2>2
+it	free	f107r.28	3	1	aiin	chl	0	0	1>1
+it	free	f107r.29	4	0	ar	shol	0	1	2>2
+it	free	f107r.35	2	1	daiin	shl	0	1	1>1
+it	free	f107r.43	4	1	daiin	sheody	0	1	1>1
+it	free	f107r.46	2	1	sar	cheey	1	0	2>1 3>1 4>1
+it	free	f107v.3	5	1	qokaiin	shol	1	1	1>2 3>2 4>2
+it	free	f107v.21	4	1	kaiin	chol	1	0	1>2 3>2 4>2
+it	free	f107v.26	4	1	qokain	cheody	0	0	1>1
+it	free	f107v.27	8	1	taraiin	sho	1	1	1>2 3>2 4>2
+it	free	f107v.30	6	1	otaiin	chol	1	0	1>2 3>2 4>2
+it	free	f111r.8	5	1	daiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f111r.12	10	1	ar	shedam	0	1	2>2
+it	free	f111r.20	11	0	okeey	cho	0	0	2>2
+it	free	f111r.28	4	1	qokeod	cheokeey	0	0	2>2
+it	free	f111r.30	4	1	qotchey	chtar	0	0	2>2
+it	free	f111r.30	6	1	ar	chkeey	0	0	2>2
+it	free	f111r.39	10	1	qokeey	cheamar	0	0	2>2
+it	free	f111r.41	3	1	raiin	cheody	0	0	1>1
+it	free	f111v.22	9	1	al	chan	0	0	2>2
+it	free	f111v.30	5	1	qokain	chechey	1	0	1>2 3>2 4>2
+it	free	f111v.33	7	0	qokan	chan	1	0	1>2 3>2 4>2
+it	free	f111v.43	3	1	daiin	sheeky	1	1	1>2 3>2 4>2
+it	free	f112r.17	4	1	olkeear	cheey	1	0	2>1 3>1 4>1
+it	free	f112r.25	7	1	kedy	chor	0	0	2>2
+it	free	f112r.26	3	1	chedy	chedam	0	0	2>2
+it	free	f112r.30	5	1	okeody	chol	0	0	2>2
+it	free	f112r.33	7	1	chedy	shdal	0	1	2>2
+it	free	f112v.17	6	0	chdaiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f112v.21	5	1	qoeedy	chol	0	0	2>2
+it	free	f112v.23	7	1	cheedaiin	sheedy	1	1	1>2 3>2 4>2
+it	free	f112v.25	4	1	otaiin	cheedy	1	0	1>2 3>2 4>2
+it	free	f112v.37	9	1	qokaiin	chol	1	0	1>2 3>2 4>2
+it	free	f112v.38	7	1	chedy	chol	0	0	2>2
+it	free	f112v.46	9	0	kain	chdal	1	0	1>2 3>2 4>2
+it	free	f113r.9	5	1	qokaiin	cho	1	0	1>2 3>2 4>2
+it	free	f113r.11	10	0	keody	chor	0	0	2>2
+it	free	f113r.17	3	1	shar	shol	0	1	2>2
+it	free	f113r.18	6	1	chkaiin	cheeey	1	0	1>2 3>2 4>2
+it	free	f113r.23	3	0	qokaiin	chol	1	0	1>2 3>2 4>2
+it	free	f113r.43	8	1	aiin	cheeey	1	0	1>2 3>2 4>2
+it	free	f113r.43	14	1	am	chedam	0	0	2>2
+it	free	f113r.46	6	1	kar	cheeody	0	0	2>2
+it	free	f113v.16	2	1	daiin	chl	0	0	1>1
+it	free	f113v.22	3	1	okaiin	cheeky	1	0	1>2 3>2 4>2
+it	free	f113v.22	7	1	okaiin	cheody	0	0	1>1
+it	free	f113v.41	6	0	aiin	cheody	0	0	1>1
+it	free	f114r.26	8	1	okaiin	cheody	0	0	1>1
+it	free	f114r.27	3	1	daiin	sheedy	1	1	1>2 3>2 4>2
+it	free	f114r.29	11	1	ar	shol	0	1	2>2
+it	free	f114r.38	8	0	al	chol	0	0	2>2
+it	free	f114r.41	3	1	daiin	sheody	0	1	1>1
+it	free	f114v.16	8	1	chdaiin	chdal	1	0	1>2 3>2 4>2
+it	free	f114v.16	11	1	choky	chol	0	0	2>2
+it	free	f114v.29	5	1	otcheed	chedy	1	0	2>1 3>1 4>1
+it	free	f115r.4	4	1	olkeechdy	chor	0	0	2>2
+it	free	f115r.6	10	0	qotar	chedam	0	0	2>2
+it	free	f115r.11	3	1	chedy	chol	0	0	2>2
+it	free	f115r.14	10	1	lodar	chtar	0	0	2>2
+it	free	f115r.20	7	1	qoky	chor	0	0	2>2
+it	free	f115r.25	6	1	qokeeody	choar	0	0	2>2
+it	free	f115r.25	7	1	choar	cheey	1	0	2>1 3>1 4>1
+it	free	f115r.35	6	0	otais	chs	0	0	2>2
+it	free	f115r.40	6	1	qokl	sheedy	0	1	2>2
+it	free	f115r.42	9	1	qokain	chep	1	0	1>2 3>2 4>2
+it	free	f115v.15	5	1	qokain	chl	0	0	1>1
+it	free	f115v.24	2	1	pcheo	cheeody	0	0	2>2
+it	free	f115v.24	8	1	rchl	cho	0	0	2>2
+it	free	f115v.27	10	1	oteed	chkal	1	0	2>1 3>1 4>1
+it	free	f115v.28	5	0	chedy	chol	0	0	2>2
+it	free	f115v.37	2	1	tshar	shor	0	1	2>2
+it	free	f116r.10	8	0	rain	sheedy	1	1	1>2 3>2 4>2
+it	free	f116r.12	3	0	ar	chol	0	0	2>2
+it	free	f116r.16	3	1	chedy	sheedy	0	1	2>2
+it	free	f116r.29	5	0	lshey	chll	0	0	2>2
+it	free	f116r.29	9	0	aiin	chl	0	0	1>1
+it	free	f116r.34	4	1	raiin	shek	0	1	1>1
+it	free	f116r.37	11	0	cheam	sham	1	1	2>1 3>1 4>1
+it	free	f116r.47	9	1	okal	chedkaly	0	0	2>2

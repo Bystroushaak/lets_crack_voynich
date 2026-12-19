@@ -769,10 +769,57 @@ three-word line.
 | daiin | 10 12 9 8 | d · ai · i · n | 7 |
 | cheeodam | 12 4 5 10 7 2 | ch · e · e · o · da · m | 14 |
 
+### A hook that the hand cannot predict
+
+On [f76v, lines 13 and 14](https://voynich.rfox.eu/site/g/i/data/scans/f76v.jpg.html#f76v.13.4)
+find the two copies of `qol`. Look at the bench immediately to the
+right of each copy. Both transcriptions record a small hook in the
+upper line and a bare bench in the lower one.
+
+| Position | First word | Middle word | Following word |
+|---|---|---|---|
+| f76v.13.2–4 | sheedy | qol | **sh**eedy |
+| f76v.14.1–3 | qokeedy | qol | **ch**eedy |
+
+Try a rule that lets the writer add a hook to initial ch wherever
+a literal sh is unavailable. Use the [I601 entry rule](../../data/results/2026-12-18_pointer_first_read/README.md).
+The first word starts on pointer 2 at disc position 5 above and
+pointer 3 at position 8 below. Each excerpt allows just one of
+the 68 settings.
+
+1. At the first e of the first word, both hands reach pointer 1,
+   slot 2, disc position 9.
+2. Finish `e d y` and write `qo l`. You are on pointer 1, slot 7,
+   disc position 12 in both lines.
+3. Move one pointer clockwise to 2. Input 15 gives ch. Use
+   `2 1 10 16` to finish `e e d y`. In the upper line add a hook
+   to ch. In the lower line leave it bare.
+
+The settings agree for six steps before the choice. The five
+inputs of the last word also agree. A writer remembering only
+those steps and inputs would have no way to choose the hook.
+Neither excerpt extends one more word to the right.
+
+If we cover up 1,382 initial benches in ZL and predict a hook
+whenever the pointer departs from its ordinary row, we get 632
+right. Always choosing ch gives 891. The optional spelling adds
+1,622 readable excerpts and only three complete lines.
+[See I604 for the scan guide, other cases and matched controls](../../data/results/2026-12-19_pointer_marked/README.md).
+
+Try a check without wheels. Read the beginnings of
+[f21r.11](https://voynich.rfox.eu/site/g/i/data/scans/f21r.jpg.html#f21r.11.3)
+and [f42r.21](https://voynich.rfox.eu/site/g/i/data/scans/f42r.jpg.html#f42r.21.3).
+Both start with `shol chol`. The third word is `shol` on f21r
+and `chol` on f42r. Both transcriptions agree. Both pages are
+assigned to hand 1 and Currier A in the catalogue. Even knowing
+every preceding word in the line and the letters after the bench
+leaves this choice open.
+
 ### Eight words on f54v
 
 On [f54v.4](https://voynich.rfox.eu/site/g/i/data/scans/f54v.jpg.html#f54v.4.1)
-the change matters at the last word. Start on pointer 2 at zero.
+return to the I594 rule for input 10. The change matters at the
+last word. Start on pointer 2 at zero.
 
 | Word | Inputs | Copy | Disc after the word |
 |---|---|---|---:|
