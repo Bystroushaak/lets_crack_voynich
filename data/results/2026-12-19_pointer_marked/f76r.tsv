@@ -1,0 +1,6 @@
+loc	mode	settings	inputs	original_zero	orders	admitted	at_zero	fixed	fixed_admitted	fixed_zero	as_many	fixed_as_many
+f76r.56	plain	0	0	0	720	0	0	8	0	0	720	8
+f76r.56	move	12	1	0	720	318	43	8	6	2	68	4
+f76r.56	stay	1	1	0	720	55	0	8	3	0	55	3
+f76r.56	local	2	1	0	720	181	10	8	4	0	63	2
+f76r.56	optional	13	1	0	720	358	43	8	6	2	60	4

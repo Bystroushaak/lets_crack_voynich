@@ -1,7 +1,7 @@
 # Read this first. Selected searches, not a list of all possible machines.
 # Each value gives the operation, evidence and limit. Look up I-codes in facts.
 # Compare the input, motion, readout, carried state and control before rerunning.
-as_of = 2026-12-18
+as_of = 2026-12-19
 facts = "docs/fakta/fakta.toml"
 theories = "docs/teorie/teorie.toml"
 proposals = "docs/hypotezy_agenti/mechanismus.md"
@@ -69,6 +69,11 @@ start = "I593 pointer_start. A free start bypasses the 10 and 13 overrides. Slot
 delay = "I592 pointer_delay. Three marks on the within-word follower. 9 sets P4, 12 clockwise, 14 counterclockwise. Unique minimum on four selected pairs. Outside them seven delayed ZL decisions favour the recorded break and three the shift. All seven fail starting one word earlier. Standalone three_marks.py with I588 hold_last.py."
 follower = "I591 pointer_follower. A second disc follows input turns within words. Return to pointer 2 at zero solves both I590 pairs from home with IT dam, only 8/129 other ZL pairs. Mask the last sign and both f40r.5 readings survive. Odd ZL prefers one counterclockwise step at zero. Even ZL 452 unique vs 465 expected. Supplied final positions are extra information."
 spaces = "I590 pointer_spaces. Hide spaces under I588. Even with the start, word count and input length, f40r.5 allows 1279 input strings. Moving l on f80v.22 changes slot 14 to 7 and rejoins at ch. See swaps.tsv for 20 single-input swaps."
+plain_gap = "I597 pointer_plain_gap. Even with fixed active gaps, P3 and both endpoint settings, f108r.8 qokar ch okeey reads ch as 12 or 13. Outside fitted folios 481/6013 ZL clips have fixed-start conflicts, none preserves the end. See replay.tsv."
+q_copy = "I600 pointer_q_copy. Try the P3/1 spelling against up to three following contacts. One input per supplied row on isolated words. Outside ZL +9 −18 occurrences. With the I599 half-turn both qokcheody pairs take 1 6 13 1 8 16. See joint_examples.tsv."
+first_read = "I601 pointer_first_read. Stay ordinary if the proposed entry can be misread. 1000/1000 Latin groups recovered given the start. ZL conflicts at one start 486 to 0, whole lines 13/3587 vs 11.26 permuted. Step through walkthrough.html."
+join = "I602 pointer_join. At f76r.56 she dy and shedy with a special ending give identical hand settings. One recoverable hidden space per token gives 40 unique ZL lines vs 38.54 preserving initials. See dual_lines.tsv."
+marked = "I604 pointer_marked. Optional initial ch to sh gains 1622 ZL excerpts but marking every exceptional entry predicts 632/1382 vs 891 always ch. Adjacent f76v.13–14 reach the same hand before qol and differ at the next bench. See meeting.html and masked.tsv."
 handoff = "I588 pointer_handoff. Keep the last pointer at a space except initial inputs 10 and 13 select pointer 1. Unique 28-input path on f40r.5 with final dam. Only four complete multiword even ZL lines. No unique triple excess over matched neighbours. Standalone hold_last.py."
 count = "I587 pointer_count. Hidden i counts. Both readings fit every qoka?n site. 2022 correct vs 2021 for always ii. I586 is physically possible in the stored nearest-centre model, but its trigram comparison leaves only six escapes of advantage. See i586_reader_limits."
 cost = "I586 pointer_cost. Best ZL mark 17.5 degrees still needs 7489/73722 outside signs with word resets. Pointer 3 slot 1 copies q, qo or qok according to the next piece. Fits qokain and qokaiin. Half-turn surplus vanishes with matched initials. Standalone lookahead.py."

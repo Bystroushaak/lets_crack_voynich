@@ -1,0 +1,223 @@
+src	rule	loc	n	start	prior	count	words	cuts	inputs	phase
+zl	plain	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	ol	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	dy	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	or	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	both	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	optional	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+zl	plain	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	ol	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	dy	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	or	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	both	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	optional	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+zl	dy	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+zl	both	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+zl	optional	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+zl	plain	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	ol	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	dy	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	or	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	both	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	optional	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+zl	plain	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	plain	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	ol	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	ol	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	dy	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	dy	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	or	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	or	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	both	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	both	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	optional	f32r.8	4	2	2	2	qo ar daiin dam	0	1 / 14 / 10 12 9 8 / 7 2	10
+zl	optional	f32r.8	4	3	2	2	qo ar daiin dam	0	1 / 3 / 10 12 9 8 / 7 2	10
+zl	or	f32r.9	2	3	0	1	dytch|or dary	1	10 16 14 12 10 10 / 7 12 16	11
+zl	plain	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	ol	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	dy	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	or	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	both	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	optional	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+zl	or	f37v.7	2	2	0	2	qotch|or daiin	1	1 14 12 10 10 / 10 12 9 8	9
+zl	or	f37v.7	2	3	0	2	qotch|or daiin	1	1 17 13 10 10 / 10 12 9 8	10
+zl	plain	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	ol	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	dy	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	or	f37v.16	3	2	1	2	qot|or daiin chotaiin	1	1 14 10 10 / 10 12 9 8 / 12 15 12 9 8	7
+zl	or	f37v.16	3	3	1	2	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	both	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	optional	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+zl	plain	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	ol	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	dy	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	or	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	both	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	optional	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+zl	plain	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	ol	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	dy	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	or	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	both	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	optional	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+zl	plain	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	ol	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	dy	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	or	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	both	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	optional	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+zl	plain	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	ol	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	dy	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	or	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	both	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	optional	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+zl	plain	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	ol	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	dy	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	or	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	both	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	optional	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+zl	ol	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+zl	both	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+zl	optional	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+zl	or	f67r2.36	3	2	0	1	yt|or daiin or	1	16 14 10 10 / 10 12 9 8 / 10 10	13
+zl	plain	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	ol	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	dy	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	or	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	both	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	optional	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+zl	ol	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+zl	both	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+zl	optional	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+zl	dy	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+zl	both	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+zl	optional	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+zl	both	f78r.24	5	2	0	1	qokee|dy ke|dy qokeey qokedy ol|ol	3	1 16 1 4 10 16 / 6 4 10 16 / 1 16 1 4 16 / 1 16 1 10 16 / 10 14 10 14	0
+zl	optional	f78r.24	5	2	0	1	qokee|dy ke|dy qokeey qokedy ol|ol	3	1 16 1 4 10 16 / 6 4 10 16 / 1 16 1 4 16 / 1 16 1 10 16 / 10 14 10 14	0
+zl	plain	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+zl	ol	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+zl	dy	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+zl	or	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+zl	both	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+zl	optional	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	plain	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	ol	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	dy	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	or	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	both	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	optional	f13v.5	2	3	1	1	qoky daiin	0	1 16 / 10 12 9 8	13
+it	plain	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	ol	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	dy	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	or	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	both	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	optional	f25r.6	2	2	1	1	okal chotaiin	0	6 11 14 / 12 15 12 9 8	4
+it	dy	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+it	both	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+it	optional	f26r.6	2	3	0	1	rche|dy qokedy	1	12 15 2 10 16 / 1 16 1 10 16	11
+it	plain	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	ol	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	dy	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	or	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	both	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	optional	f28v.6	2	3	1	1	daiin chkaiin	0	10 12 9 8 / 12 9 12 9 8	11
+it	plain	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	plain	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	ol	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	ol	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	dy	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	dy	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	or	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	or	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	both	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	both	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	optional	f32r.8	3	2	2	2	qoar daiin dam	0	1 11 10 / 10 12 9 8 / 7 2	2
+it	optional	f32r.8	3	3	2	2	qoar daiin dam	0	1 14 / 10 12 9 8 / 7 2	6
+it	or	f32r.9	2	3	0	1	dytch|or dary	1	10 16 14 12 10 10 / 7 12 16	11
+it	plain	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	ol	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	dy	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	or	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	both	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	optional	f35v.11	2	3	1	1	qotcheeaiin chodaiin	0	1 17 13 1 4 12 9 8 / 12 8 12 9 8	3
+it	plain	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	ol	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	dy	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	or	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	both	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	optional	f35v.16	3	3	1	1	ydaiin okeey daiin	0	17 12 9 8 / 2 4 16 / 10 12 9 8	3
+it	or	f37v.7	2	2	0	2	qotch|or daiin	1	1 14 12 10 10 / 10 12 9 8	9
+it	or	f37v.7	2	3	0	2	qotch|or daiin	1	1 17 13 10 10 / 10 12 9 8	10
+it	plain	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	ol	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	dy	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	or	f37v.16	3	2	1	2	qot|or daiin chotaiin	1	1 14 10 10 / 10 12 9 8 / 12 15 12 9 8	7
+it	or	f37v.16	3	3	1	2	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	both	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	optional	f37v.16	3	3	1	1	qotor daiin chotaiin	0	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	3
+it	plain	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	ol	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	dy	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	or	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	both	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	optional	f42v.15	3	2	1	1	chokey chol okey	0	15 10 6 4 16 / 15 10 14 / 10 6 4 16	6
+it	plain	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	ol	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	dy	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	or	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	both	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	optional	f46v.13	2	2	1	1	ykar chedy	0	16 16 11 12 / 13 1 10 16	16
+it	plain	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	ol	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	dy	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	or	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	both	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	optional	f54v.4	8	2	1	1	dar chor cheky chol okaiin chody chol dy	0	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+it	plain	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	ol	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	dy	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	or	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	both	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	optional	f54v.16	3	3	1	1	daiin chol oldaiin	0	10 12 9 8 / 15 10 14 / 10 14 10 12 9 8	12
+it	plain	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	ol	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	dy	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	or	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	both	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	optional	f57r.5	3	3	1	1	qokcho daiin cheeodam	0	1 15 10 / 10 12 9 8 / 12 4 5 10 7 2	14
+it	plain	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	ol	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	dy	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	or	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	both	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	optional	f67r2.21	3	2	1	1	rain am or	0	3 9 8 / 11 2 / 10 10	13
+it	ol	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+it	both	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+it	optional	f67r2.30	2	1	0	1	och|ol ol|ol	2	10 12 10 14 / 10 14 10 14	14
+it	or	f67r2.36	3	2	0	1	yt|or daiin or	1	16 14 10 10 / 10 12 9 8 / 10 10	13
+it	plain	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	ol	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	dy	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	or	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	both	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	optional	f67r2.46	2	2	1	1	yekees oraly	0	16 2 6 4 5 15 / 10 10 16 16	5
+it	ol	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+it	both	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+it	optional	f75v.59	3	3	0	1	qokeedy qok|ol olk|ol	2	1 6 2 1 10 16 / 1 16 10 14 / 10 14 9 10 14	3
+it	dy	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+it	both	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+it	optional	f76r.56	6	3	0	1	qokaiin ol she|dy qokeey or shdy	1	1 12 9 8 / 10 14 / 16 4 10 16 / 1 16 1 4 16 / 10 10 / 16 10 16	3
+it	both	f78r.24	5	2	0	1	qokee|dy ke|dy qokeey qokedy ol|ol	3	1 16 1 4 10 16 / 6 4 10 16 / 1 16 1 4 16 / 1 16 1 10 16 / 10 14 10 14	0
+it	optional	f78r.24	5	2	0	1	qokee|dy ke|dy qokeey qokedy ol|ol	3	1 16 1 4 10 16 / 6 4 10 16 / 1 16 1 4 16 / 1 16 1 10 16 / 10 14 10 14	0
+it	plain	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	ol	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	dy	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	or	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	both	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	optional	f89v1.12	2	2	1	1	qokar odaiin	0	1 16 11 12 / 8 12 9 8	11
+it	dy	f103r.4	9	2	0	1	ychedy qokedy oke|dy qokeey okey chdarol loty chedar aly	1	16 13 1 10 16 / 1 16 1 10 16 / 6 2 10 16 / 1 16 1 4 16 / 10 6 4 16 / 12 10 14 10 14 / 14 15 16 / 15 2 7 12 / 16 16	5
+it	optional	f103r.4	9	2	0	1	ychedy qokedy oke|dy qokeey okey chdarol loty chedar aly	1	16 13 1 10 16 / 1 16 1 10 16 / 6 2 10 16 / 1 16 1 4 16 / 10 6 4 16 / 12 10 14 10 14 / 14 15 16 / 15 2 7 12 / 16 16	5
+it	both	f113v.27	3	2	0	1	ychee|ol cheeo alkee|dy	2	16 13 1 4 10 14 / 12 4 5 10 / 11 14 9 5 2 10 16	4
+it	optional	f113v.27	3	2	0	1	ychee|ol cheeo alkee|dy	2	16 13 1 4 10 14 / 12 4 5 10 / 11 14 9 5 2 10 16	4

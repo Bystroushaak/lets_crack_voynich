@@ -1,0 +1,71 @@
+loc	variant	text	phase	rule	n	arms	inputs	final
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	ordinary	0			
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	prefix	0			
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	single	1	4 2 3 2 1 1 2 3 3 1 4	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	5
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	exact	1	4 2 3 2 1 1 2 3 3 1 4	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	5
+f40r.5	original	lokar qokar okar okol ol chedy qokchd ar ar or dam	0	optional	1	4 2 3 2 1 1 2 3 3 1 4	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	5
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	0	ordinary	0			
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	0	prefix	0			
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	0	single	0			
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	0	exact	0			
+f40r.5	moved	lokar qokar okar okol ol chedy qokch dar ar or dam	0	optional	0			
+f80v.22	original	ol chey dal	0	ordinary	1	1 4 2	10 14 / 12 4 16 / 11	8
+f80v.22	original	ol chey dal	0	prefix	1	1 4 2	10 14 / 12 4 16 / 11	8
+f80v.22	original	ol chey dal	0	single	1	1 4 2	10 14 / 12 4 16 / 11	8
+f80v.22	original	ol chey dal	0	exact	1	1 4 2	10 14 / 12 4 16 / 11	8
+f80v.22	original	ol chey dal	0	optional	1	1 4 2	10 14 / 12 4 16 / 11	8
+f80v.22	moved	o lchey dal	0	ordinary	0			
+f80v.22	moved	o lchey dal	0	prefix	0			
+f80v.22	moved	o lchey dal	0	single	0			
+f80v.22	moved	o lchey dal	0	exact	0			
+f80v.22	moved	o lchey dal	0	optional	0			
+f58v.31	original	chor kar okal qokeey	0	ordinary	0			
+f58v.31	original	chor kar okal qokeey	0	prefix	0			
+f58v.31	original	chor kar okal qokeey	0	single	0			
+f58v.31	original	chor kar okal qokeey	0	exact	1	2 1 1 2	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16	12
+f58v.31	original	chor kar okal qokeey	0	optional	1	2 1 1 2	15 10 10 / 16 11 12 / 10 6 16 / 1 16 1 4 16	12
+f58v.31	moved	chork ar okal qokeey	0	ordinary	0			
+f58v.31	moved	chork ar okal qokeey	0	prefix	0			
+f58v.31	moved	chork ar okal qokeey	0	single	0			
+f58v.31	moved	chork ar okal qokeey	0	exact	0			
+f58v.31	moved	chork ar okal qokeey	0	optional	0			
+f108r.33	original	okeol chdy okar okedy	0	ordinary	1	3 4 2 4	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16	14
+f108r.33	original	okeol chdy okar okedy	0	prefix	1	3 4 2 4	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16	14
+f108r.33	original	okeol chdy okar okedy	0	single	1	3 4 2 4	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16	14
+f108r.33	original	okeol chdy okar okedy	0	exact	1	3 4 2 4	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16	14
+f108r.33	original	okeol chdy okar okedy	0	optional	1	3 4 2 4	5 5 10 14 / 12 10 16 / 6 11 10 / 2 10 16	14
+f108r.33	moved	okeo lchdy okar okedy	0	ordinary	0			
+f108r.33	moved	okeo lchdy okar okedy	0	prefix	0			
+f108r.33	moved	okeo lchdy okar okedy	0	single	0			
+f108r.33	moved	okeo lchdy okar okedy	0	exact	0			
+f108r.33	moved	okeo lchdy okar okedy	0	optional	0			
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	0	ordinary	0			
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	0	prefix	1	2 2 1 2 3 4 2 3	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	0	single	1	2 2 1 2 3 4 2 3	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	0	exact	1	2 2 1 2 3 4 2 3	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+f54v.4	1-8	dar chor cheky chol okaiin chody chol dy	0	optional	1	2 2 1 2 3 4 2 3	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	9
+f108r.7	3-9	qokchedy chedy qokedy okar chdy okar char	0	ordinary	0			
+f108r.7	3-9	qokchedy chedy qokedy okar chdy okar char	0	prefix	0			
+f108r.7	3-9	qokchedy chedy qokedy okar chdy okar char	0	single	1	3 1 2 2 4 2 4	1 6 13 1 10 16 / 13 1 10 16 / 1 16 1 10 16 / 6 11 10 / 12 10 16 / 6 11 10 / 12 3	2
+f108r.7	3-9	qokchedy chedy qokedy okar chdy okar char	0	exact	1	3 1 2 2 4 2 4	1 6 13 1 10 16 / 13 1 10 16 / 1 16 1 10 16 / 6 11 10 / 12 10 16 / 6 11 10 / 12 3	2
+f108r.7	3-9	qokchedy chedy qokedy okar chdy okar char	0	optional	1	3 1 2 2 4 2 4	1 6 13 1 10 16 / 13 1 10 16 / 1 16 1 10 16 / 6 11 10 / 12 10 16 / 6 11 10 / 12 3	2
+f108r.8	7-9	qokar ch okeey	0	ordinary	1	3 4 4	1 6 11 10 / 12 / 2 4 16	6
+f108r.8	7-9	qokar ch okeey	0	prefix	1	3 4 4	1 6 11 10 / 12 / 2 4 16	6
+f108r.8	7-9	qokar ch okeey	0	single	1	3 4 4	1 6 11 10 / 12 / 2 4 16	6
+f108r.8	7-9	qokar ch okeey	0	exact	1	3 4 4	1 6 11 10 / 12 / 2 4 16	6
+f108r.8	7-9	qokar ch okeey	0	optional	1	3 4 4	1 6 11 10 / 12 / 2 4 16	6
+f51v.7	3-4	qokcheody cho	0	ordinary	1	3 2	1 6 13 1 8 16 / 15 10	10
+f51v.7	3-4	qokcheody cho	0	prefix	1	3 2	1 6 13 1 8 16 / 15 10	10
+f51v.7	3-4	qokcheody cho	0	single	1	3 2	1 6 13 1 8 16 / 15 10	10
+f51v.7	3-4	qokcheody cho	0	exact	1	3 2	1 6 13 1 8 16 / 15 10	10
+f51v.7	3-4	qokcheody cho	0	optional	1	3 2	1 6 13 1 8 16 / 15 10	10
+f89r2.6	1-2	qokcheody cheodal	0	ordinary	0			
+f89r2.6	1-2	qokcheody cheodal	0	prefix	0			
+f89r2.6	1-2	qokcheody cheodal	0	single	1	3 4	1 6 13 1 8 16 / 12 4 9 11 14	0
+f89r2.6	1-2	qokcheody cheodal	0	exact	1	3 4	1 6 13 1 8 16 / 12 4 9 11 14	0
+f89r2.6	1-2	qokcheody cheodal	0	optional	1	3 4	1 6 13 1 8 16 / 12 4 9 11 14	0
+f107r.19	join_first	ylaraiin cholal dy cheeody okeeey cheodaiin aldy	7	ordinary	0			
+f107r.19	join_first	ylaraiin cholal dy cheeody okeeey cheodaiin aldy	7	prefix	0			
+f107r.19	join_first	ylaraiin cholal dy cheeody okeeey cheodaiin aldy	7	single	1	2 2 3 2 2 1 1	16 7 11 12 12 9 8 / 15 10 14 16 / 10 16 / 15 2 1 8 16 / 6 2 1 4 16 / 13 1 8 12 9 8 / 11 14 10 16	0
+f107r.19	join_first	ylaraiin cholal dy cheeody okeeey cheodaiin aldy	7	exact	1	2 2 3 2 2 1 1	16 7 11 12 12 9 8 / 15 10 14 16 / 10 16 / 15 2 1 8 16 / 6 2 1 4 16 / 13 1 8 12 9 8 / 11 14 10 16	0
+f107r.19	join_first	ylaraiin cholal dy cheeody okeeey cheodaiin aldy	7	optional	1	2 2 3 2 2 1 1	16 7 11 12 12 9 8 / 15 10 14 16 / 10 16 / 15 2 1 8 16 / 6 2 1 4 16 / 13 1 8 12 9 8 / 11 14 10 16	0

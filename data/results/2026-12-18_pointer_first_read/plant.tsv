@@ -1,0 +1,11 @@
+src	rule	known_start	unique_inputs_free_start	unique_start	gaps	proposed	moved	stayed
+Latin	ordinary	1000	962	962	4000	126	0	126
+Latin	prefix	1000	957	957	4000	125	83	42
+Latin	single	1000	958	958	4000	126	95	31
+Latin	exact	1000	957	957	4000	125	105	20
+Latin	optional	1000	957	957	4000	125	105	20
+shuffled	ordinary	1000	970	970	4000	298	0	298
+shuffled	prefix	1000	965	965	4000	299	192	107
+shuffled	single	1000	953	953	4000	301	251	50
+shuffled	exact	1000	952	952	4000	301	281	20
+shuffled	optional	1000	951	951	4000	301	281	20

@@ -1,0 +1,21 @@
+src	loc	pos	agree	words	start	original	alternative	actions	end_arm	end_slot	end_disc
+zl	f23v.3	3	0	okeol eees o l daiin	3	5 5 10 14 / 1 4 5 15 / 10 / 7 / 10 12 9 8	5 5 10 14 / 1 4 5 15 / 10 / 14 / 10 12 9 8	AACC	4	8	4
+zl	f23v.3	3	0	okeol eees o l daiin okeeor	3	5 5 10 14 / 1 4 5 15 / 10 / 7 / 10 12 9 8 / 10 6 4 5 10 10	5 5 10 14 / 1 4 5 15 / 10 / 14 / 10 12 9 8 / 10 6 4 5 10 10	AACCA	4	10	4
+zl	f23v.3	3	0	okeol eees o l daiin okeeor daiin	3	5 5 10 14 / 1 4 5 15 / 10 / 7 / 10 12 9 8 / 10 6 4 5 10 10 / 10 12 9 8	5 5 10 14 / 1 4 5 15 / 10 / 14 / 10 12 9 8 / 10 6 4 5 10 10 / 10 12 9 8	AACCAA	4	8	2
+zl	f23v.3	5	0	o l daiin	1	10 / 7 / 10 12 9 8	10 / 14 / 10 12 9 8	CC	4	8	15
+zl	f23v.3	5	0	o l daiin okeeor	1	10 / 7 / 10 12 9 8 / 10 6 4 5 10 10	10 / 14 / 10 12 9 8 / 10 6 4 5 10 10	CCA	4	10	15
+zl	f23v.3	5	0	o l daiin okeeor daiin	1	10 / 7 / 10 12 9 8 / 10 6 4 5 10 10 / 10 12 9 8	10 / 14 / 10 12 9 8 / 10 6 4 5 10 10 / 10 12 9 8	CCAA	4	8	13
+zl	f40r.5	4	1	okol ol chedy qokchd ar ar or	2	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10	AAACAC	4	10	7
+zl	f40r.5	5	1	ol chedy qokchd ar ar or	1	10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10	10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10	AACAC	4	10	16
+zl	f77r.43	1	0	d chee ol	3	10 / 13 1 4 / 10 14	10 / 15 2 1 / 10 14	CA	4	14	12
+zl	f79v.33	5	0	teey okar oshey qoky	1	14 1 4 16 / 6 11 10 / 10 16 4 16 / 1 16	14 1 4 16 / 10 6 3 / 10 16 4 16 / 1 16	CAA	2	16	10
+zl	f108r.7	5	1	qokedy okar chdy okar char chkaiin	2	1 16 1 10 16 / 6 11 10 / 12 10 16 / 6 11 10 / 13 11 12 / 12 9 12 9 8	1 16 1 10 16 / 6 11 10 / 12 10 16 / 10 6 3 / 13 11 12 / 12 9 12 9 8	AACAA	4	8	5
+zl	f115v.29	5	0	lraly l shey	1	7 10 16 16 / 14 / 16 4 16	7 10 16 16 / 7 / 16 4 16	CC	2	16	9
+zl	f115v.29	5	0	lraly l shey sheot	1	7 10 16 16 / 14 / 16 4 16 / 16 4 17	7 10 16 16 / 7 / 16 4 16 / 16 4 17	CCA	2	17	10
+it	f40r.5	4	1	okol ol chedy qokchd ar ar or	2	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10	AAACAC	4	10	7
+it	f40r.5	4	0	okol ol chedy qokchd ar ar or dam	2	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10 / 7 2	AAACACA	3	2	2
+it	f40r.5	5	1	ol chedy qokchd ar ar or	1	10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10	10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10	AACAC	4	10	16
+it	f40r.5	5	0	ol chedy qokchd ar ar or dam	1	10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	10 14 / 13 1 10 16 / 1 16 12 10 / 14 / 14 / 10 10 / 7 2	AACACA	3	2	11
+it	f108r.7	5	1	qokedy okar chdy okar char chkaiin	2	1 16 1 10 16 / 6 11 10 / 12 10 16 / 6 11 10 / 13 11 12 / 12 9 12 9 8	1 16 1 10 16 / 6 11 10 / 12 10 16 / 10 6 3 / 13 11 12 / 12 9 12 9 8	AACAA	4	8	5
+it	f112v.45	1	0	ycheey chokeey okar al	2	16 13 1 4 16 / 13 2 4 16 / 10 6 3 / 16	16 13 1 4 16 / 13 2 4 16 / 6 11 10 / 16	AAC	3	16	13
+it	f112v.45	2	0	chokeey okar al	1	13 2 4 16 / 10 6 3 / 16	13 2 4 16 / 6 11 10 / 16	AC	3	16	13

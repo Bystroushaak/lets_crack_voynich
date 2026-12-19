@@ -1,0 +1,25 @@
+loc	path	pos	word	slots	arms	pieces	marks
+f108r.7	a	3	qokchedy	1 6 13 1 10 16	3 2 1 4 3 2	q ok ch e d y	0 5 12 0 9 15
+f108r.7	a	4	chedy	13 1 10 16	1 4 3 2	ch e d y	15 3 12 1
+f108r.7	a	5	qokedy	1 16 1 10 16	2 1 4 3 2	qo k e d y	1 16 1 10 16
+f108r.7	a	6	okar	10 6 3	1 4 3	o k ar	16 12 9
+f108r.7	a	7	chdy	12 10 16	4 3 2	ch d y	9 7 13
+f108r.7	a	8	okar	6 11 10	2 1 4	ok a r	13 1 0
+f108r.7	a	9	char	13 11 12	1 4 3	ch a r	0 15 16
+f108r.7	b	3	qokchedy	1 6 13 1 10 16	3 2 1 4 3 2	q ok ch e d y	0 5 12 0 9 15
+f108r.7	b	4	chedy	13 1 10 16	1 4 3 2	ch e d y	15 3 12 1
+f108r.7	b	5	qokedy	1 16 1 10 16	2 1 4 3 2	qo k e d y	1 16 1 10 16
+f108r.7	b	6	okar	6 11 10	2 1 4	ok a r	16 4 3
+f108r.7	b	7	chdy	12 10 16	4 3 2	ch d y	3 1 7
+f108r.7	b	8	okar	10 6 3	1 4 3	o k ar	7 3 0
+f108r.7	b	9	char	13 11 12	1 4 3	ch a r	0 15 16
+f108r.8	a	7	qokar	1 6 11 10	3 2 1 4	q ok a r	0 5 10 9
+f108r.8	a	8	ch	13	1	ch	9
+f108r.8	a	9	okeey	2 4 16	4 3 2	oke e y	9 11 6
+f108r.8	b	7	qokar	1 6 11 10	3 2 1 4	q ok a r	0 5 10 9
+f108r.8	b	8	ch	12	4	ch	9
+f108r.8	b	9	okeey	2 4 16	4 3 2	oke e y	9 11 6
+f58v.23	a	7	qokalar	1 6 11 14 3	3 2 1 4 3	q ok a l ar	0 5 10 13 2
+f58v.23	a	8	dal	11	2	dal	10
+f58v.23	b	7	qokalar	1 10 7 11 12	3 2 1 4 3	qo ka l a r	0 9 6 10 11
+f58v.23	b	8	dal	11	2	dal	10

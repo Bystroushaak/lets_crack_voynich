@@ -1,0 +1,14 @@
+Prediction: inverse recovers every emitting route, including shuffled letters.
+Prediction: a different letter string with the same full end state exists within three contacts.
+Latin control latin_bacon_secretum_secretorum abcdefghilmnorstu includes the contact counts of f54v.4 and f57r.5
+Latin recovered 500
+Latin unique input 326
+Latin unique input given actions 463
+shuffled recovered 500
+shuffled unique input 334
+shuffled unique input given actions 464
+1 contacts 68 traces, repeated keys 0 different inputs 0 also same active count 0
+2 contacts 2312 traces, repeated keys 2 different inputs 0 also same active count 0
+3 contacts 78608 traces, repeated keys 654 different inputs 417 also same active count 334
+Same count and same slot histogram t l ch t l ch State(arm=1, slot=13, disc=0)
+Lookahead across visible gaps passed.

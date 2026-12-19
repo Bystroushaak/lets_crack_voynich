@@ -1,0 +1,34 @@
+src	loc	transfer	words	I594	short	whole	short_actions	short_inputs	whole_actions
+zl	f13v.5	1	qoky daiin	1	1	1	A	1 16 / 10 12 9 8	A
+zl	f25r.6	1	okal chotaiin	1	1	1	A	6 11 14 / 12 15 12 9 8	A
+zl	f28v.6	1	daiin chkaiin	1	1	1	A	10 12 9 8 / 12 9 12 9 8	A
+zl	f32r.8	0	qo ar daiin dam	1	1	1	AAA	1 / 14 / 10 12 9 8 / 7 2	AAA
+zl	f35v.11	1	qotcheeaiin chodaiin	1	1	1	A	1 17 13 1 4 12 9 8 / 12 8 12 9 8	A
+zl	f35v.13	1	ol char od ar chear	1	1	1	AAAA	10 14 / 13 11 12 / 8 / 3 / 13 1 3	AAAA
+zl	f37v.16	1	qotor daiin chotaiin	1	1	1	CA	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	CA
+zl	f40v.6	0	qoeedaiin ol chedy daiin	1	1	1	AAA	1 2 1 10 12 9 8 / 10 14 / 13 1 10 16 / 10 12 9 8	AAA
+zl	f40v.8	0	chodaiin chkalykedy okal	2	1	1	AA	12 8 12 9 8 / 13 6 16 16 16 1 10 16 / 6 11 14	AA
+zl	f42v.15	1	chokey chol okey	1	1	1	AA	15 10 6 4 16 / 15 10 14 / 10 6 4 16	AA
+zl	f46v.13	1	ykar chedy	1	1	1	A	16 16 11 12 / 13 1 10 16	A
+zl	f54v.4	0	dar chor cheky chol okaiin chody chol dy	1	1	1	AAAAAAC	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	AAAAAAC
+zl	f57r.5	1	qokcho daiin cheeodam	1	0	0			
+zl	f67r2.46	1	yekees oraly	1	1	1	A	16 2 6 4 5 15 / 10 10 16 16	A
+zl	f89v1.12	1	qokar odaiin	1	1	1	A	1 16 11 12 / 8 12 9 8	A
+zl	f94r.9	1	otar chdy dytchdy	0	1	1	AA	17 11 10 / 12 10 16 / 10 16 14 12 10 16	AA
+it	f13v.5	1	qoky daiin	1	1	1	A	1 16 / 10 12 9 8	A
+it	f25r.6	1	okal chotaiin	1	1	1	A	6 11 14 / 12 15 12 9 8	A
+it	f28v.6	1	daiin chkaiin	1	1	1	A	10 12 9 8 / 12 9 12 9 8	A
+it	f32r.8	0	qoar daiin dam	1	1	1	CA	1 11 10 / 10 12 9 8 / 7 2	CA
+it	f35v.11	1	qotcheeaiin chodaiin	1	1	1	A	1 17 13 1 4 12 9 8 / 12 8 12 9 8	A
+it	f35v.13	1	ol char od ar chear	1	1	1	AAAA	10 14 / 13 11 12 / 8 / 3 / 13 1 3	AAAA
+it	f35v.16	1	ydaiin okeey daiin	1	1	1	AA	17 12 9 8 / 2 4 16 / 10 12 9 8	AA
+it	f37v.16	1	qotor daiin chotaiin	1	1	1	CA	1 17 10 10 / 10 12 9 8 / 12 15 12 9 8	CA
+it	f40r.5	0	lokar qokar okar okol ol chedy qokchd ar ar or dam	1	1	1	AAAAAAAAAA	14 5 14 / 1 16 11 12 / 5 14 / 6 10 14 / 10 14 / 13 1 10 16 / 1 16 12 10 / 3 / 3 / 10 10 / 7 2	AAAAAAAAAA
+it	f42v.15	1	chokey chol okey	1	1	1	AA	15 10 6 4 16 / 15 10 14 / 10 6 4 16	AA
+it	f46v.13	1	ykar chedy	1	1	1	A	16 16 11 12 / 13 1 10 16	A
+it	f54v.4	0	dar chor cheky chol okaiin chody chol dy	1	1	1	AAAAAAC	4 / 15 10 10 / 13 1 9 16 / 15 10 14 / 5 12 9 8 / 12 8 16 / 15 10 14 / 10 16	AAAAAAC
+it	f57r.5	1	qokcho daiin cheeodam	1	0	0			
+it	f67r2.21	1	rain am or	1	1	1	AA	3 9 8 / 11 2 / 10 10	AA
+it	f67r2.46	1	yekees oraly	1	1	1	A	16 2 6 4 5 15 / 10 10 16 16	A
+it	f89v1.12	1	qokar odaiin	1	1	1	A	1 16 11 12 / 8 12 9 8	A
+it	f94r.9	1	otar chdy dytchdy	0	1	1	AA	17 11 10 / 12 10 16 / 10 16 14 12 10 16	AA

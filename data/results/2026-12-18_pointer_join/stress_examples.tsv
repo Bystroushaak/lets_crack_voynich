@@ -1,0 +1,17 @@
+src	loc	mode	rule	orders	admitted	unique
+zl	f42r.20	shuffle	any	40320	6836	5652
+zl	f42r.20	shuffle	min2	40320	0	0
+zl	f42r.20	initials	any	144	60	60
+zl	f42r.20	initials	min2	144	0	0
+zl	f54v.4	shuffle	any	40320	23992	7778
+zl	f54v.4	shuffle	min2	40320	1340	1308
+zl	f54v.4	initials	any	240	80	32
+zl	f54v.4	initials	min2	240	8	8
+it	f42r.20	shuffle	any	40320	12744	9018
+it	f42r.20	shuffle	min2	40320	0	0
+it	f42r.20	initials	any	144	96	96
+it	f42r.20	initials	min2	144	0	0
+it	f54v.4	shuffle	any	40320	23992	7778
+it	f54v.4	shuffle	min2	40320	1340	1308
+it	f54v.4	initials	any	240	80	32
+it	f54v.4	initials	min2	240	8	8

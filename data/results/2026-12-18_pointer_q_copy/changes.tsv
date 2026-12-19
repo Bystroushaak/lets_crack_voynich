@@ -1,0 +1,324 @@
+src	method	word	following	old	new	old_arms	new_arms	n	transfer
+zl	rest	qokal		2	1	33	3	149	86
+zl	shared	qokal		2	1	33	3	149	86
+zl	three	qokal		2	1	33	3	149	86
+zl	rest	qokar		3	2	233	23	125	76
+zl	shared	qokar		3	1	233	2	125	76
+zl	three	qokar		3	2	233	23	125	76
+zl	shared	qokeol		1	0	3		47	33
+zl	shared	qokeor		1	0	3		17	10
+zl	rest	qokeeody		2	1	33	3	14	12
+zl	shared	qokchol		1	0	3		14	14
+zl	shared	qokeeody		2	1	33	3	14	12
+zl	three	qokeeody		2	1	33	3	14	12
+zl	rest	qodar		2	2	23	23	11	9
+zl	shared	qodar		2	2	23	23	11	9
+zl	three	qodar		2	2	23	23	11	9
+zl	shared	qokcho		1	0	3		9	8
+zl	rest	qo	c	1	2	2	23	7	6
+zl	rest	qo	o	1	2	2	23	7	7
+zl	rest	qoar		1	2	2	23	7	4
+zl	rest	qodal		2	2	23	23	7	6
+zl	rest	qokedar		3	2	233	23	7	4
+zl	shared	qo	c	1	2	2	23	7	6
+zl	shared	qo	o	1	2	2	23	7	7
+zl	shared	qoar		1	2	2	23	7	4
+zl	shared	qodal		2	2	23	23	7	6
+zl	shared	qokchor		1	0	3		7	5
+zl	shared	qokedar		3	2	233	23	7	4
+zl	shared	qokeo		1	0	3		7	5
+zl	three	qo	c	1	2	2	23	7	6
+zl	three	qo	o	1	2	2	23	7	7
+zl	three	qoar		1	2	2	23	7	4
+zl	three	qodal		2	2	23	23	7	6
+zl	three	qokedar		3	2	233	23	7	4
+zl	rest	qo	l	1	2	2	23	6	4
+zl	rest	qo	q	1	2	2	23	6	4
+zl	shared	qo	l	1	2	2	23	6	4
+zl	shared	qo	q	1	2	2	23	6	4
+zl	shared	qokaldy		1	0	3		6	6
+zl	shared	qokan		1	0	3		6	3
+zl	three	qo	l	1	2	2	23	6	4
+zl	three	qo	q	1	2	2	23	6	4
+zl	three	qokaldy		1	0	3		6	6
+zl	rest	qokear		3	2	233	23	5	2
+zl	shared	qoeol		0	1		3	5	2
+zl	shared	qokear		3	2	233	23	5	2
+zl	shared	qokeeedy		1	0	3		5	5
+zl	three	qokear		3	2	233	23	5	2
+zl	three	qokeeedy		1	0	3		5	5
+zl	rest	qo	d	1	2	2	23	4	3
+zl	rest	qo	s	1	2	2	23	4	4
+zl	rest	qo	t	1	2	2	23	4	4
+zl	rest	qok	c	3	2	233	23	4	4
+zl	rest	qok	s	3	2	233	23	4	1
+zl	shared	qo	d	1	2	2	23	4	3
+zl	shared	qo	s	1	2	2	23	4	4
+zl	shared	qo	t	1	2	2	23	4	4
+zl	shared	qok	c	3	2	233	23	4	4
+zl	shared	qok	s	3	2	233	23	4	1
+zl	three	qo	d	1	2	2	23	4	3
+zl	three	qo	s	1	2	2	23	4	4
+zl	three	qo	t	1	2	2	23	4	4
+zl	three	qok	c	3	2	233	23	4	4
+zl	three	qok	s	3	2	233	23	4	1
+zl	rest	qo	a	1	2	2	23	3	1
+zl	rest	qoeeody		1	2	2	23	3	2
+zl	rest	qokcheody		2	1	33	3	3	3
+zl	shared	qo	a	1	2	2	23	3	1
+zl	shared	qoeeedy		0	1		3	3	3
+zl	shared	qoeeody		1	2	2	23	3	2
+zl	shared	qoekeey		0	1		3	3	2
+zl	shared	qokcheody		2	1	33	3	3	3
+zl	shared	qokechedy		1	0	3		3	1
+zl	shared	qokedal		1	0	3		3	3
+zl	shared	qorain		0	1		3	3	2
+zl	three	qo	a	1	2	2	23	3	1
+zl	three	qoeeedy		0	1		3	3	3
+zl	three	qoeeody		1	2	2	23	3	2
+zl	three	qoekeey		0	1		3	3	2
+zl	three	qokcheody		2	1	33	3	3	3
+zl	three	qokechedy		1	0	3		3	1
+zl	rest	qo	y	1	2	2	23	2	2
+zl	rest	qoear		1	2	2	23	2	2
+zl	rest	qoeear		1	2	2	23	2	1
+zl	rest	qoek		1	2	2	23	2	2
+zl	rest	qoka		3	2	233	23	2	1
+zl	rest	qokeear		3	2	233	23	2	1
+zl	shared	qo	y	1	2	2	23	2	2
+zl	shared	qoear		1	2	2	23	2	2
+zl	shared	qoeear		1	2	2	23	2	1
+zl	shared	qoeeda		0	1		3	2	1
+zl	shared	qoek		1	2	2	23	2	2
+zl	shared	qoekedy		0	1		3	2	2
+zl	shared	qoeor		0	1		3	2	2
+zl	shared	qoka		3	2	233	23	2	1
+zl	shared	qokcheedy		1	0	3		2	2
+zl	shared	qokeal		2	1	23	2	2	1
+zl	shared	qokeear		3	2	233	23	2	1
+zl	three	qo	y	1	2	2	23	2	2
+zl	three	qoear		1	2	2	23	2	2
+zl	three	qoeear		1	2	2	23	2	1
+zl	three	qoek		1	2	2	23	2	2
+zl	three	qoekedy		0	1		3	2	2
+zl	three	qoka		3	2	233	23	2	1
+zl	three	qokcheedy		1	0	3		2	2
+zl	three	qokeear		3	2	233	23	2	1
+zl	rest	olqo	d	0	1		1	1	1
+zl	rest	qo		1	2	2	23	1	0
+zl	rest	qochar		1	2	2	23	1	1
+zl	rest	qoeeear		1	2	2	23	1	1
+zl	rest	qoekar		1	2	2	23	1	1
+zl	rest	qok	a	3	2	233	23	1	1
+zl	rest	qokaldar		2	1	33	3	1	1
+zl	rest	qokch		3	2	233	23	1	1
+zl	rest	qokcha		2	1	33	3	1	1
+zl	rest	qokchar		3	2	233	23	1	1
+zl	rest	qokchdar		3	2	233	23	1	1
+zl	rest	qokeedar		3	2	233	23	1	1
+zl	rest	qokeee		3	2	233	23	1	1
+zl	shared	olqo	d	0	1		1	1	1
+zl	shared	qo		1	2	2	23	1	0
+zl	shared	qochar		1	2	2	23	1	1
+zl	shared	qocho		0	1		3	1	1
+zl	shared	qochol		0	1		3	1	1
+zl	shared	qoeechdy		0	1		3	1	1
+zl	shared	qoeeear		1	2	2	23	1	1
+zl	shared	qoekar		1	2	2	23	1	1
+zl	shared	qoekchar		0	1		3	1	1
+zl	shared	qoesedy		0	1		3	1	1
+zl	shared	qoetam		0	1		3	1	1
+zl	shared	qoetar		0	1		3	1	1
+zl	shared	qoetchey		0	1		3	1	1
+zl	shared	qoeteey		0	1		3	1	0
+zl	shared	qok	a	3	2	233	23	1	1
+zl	shared	qokaldar		2	1	33	3	1	1
+zl	shared	qokardy		1	0	3		1	0
+zl	shared	qokch		3	2	233	23	1	1
+zl	shared	qokcha		2	1	33	3	1	1
+zl	shared	qokchal		2	1	23	2	1	1
+zl	shared	qokchar		3	2	233	23	1	1
+zl	shared	qokchdar		3	2	233	23	1	1
+zl	shared	qokchon		1	0	3		1	1
+zl	shared	qokchs		1	0	3		1	1
+zl	shared	qokeeam		1	0	3		1	1
+zl	shared	qokeechey		1	0	3		1	0
+zl	shared	qokeedar		3	2	233	23	1	1
+zl	shared	qokeee		3	2	233	23	1	1
+zl	shared	qokes		1	0	3		1	1
+zl	shared	qoqokeey		0	1		3	1	0
+zl	shared	qoykam		0	1		3	1	1
+zl	shared	qoykeey		0	1		3	1	1
+zl	three	olqo	d	0	1		1	1	1
+zl	three	qo		1	2	2	23	1	0
+zl	three	qochar		1	2	2	23	1	1
+zl	three	qoeeear		1	2	2	23	1	1
+zl	three	qoekar		1	2	2	23	1	1
+zl	three	qok	a	3	2	233	23	1	1
+zl	three	qokaldar		2	1	33	3	1	1
+zl	three	qokardy		1	0	3		1	0
+zl	three	qokch		3	2	233	23	1	1
+zl	three	qokcha		2	1	33	3	1	1
+zl	three	qokchar		3	2	233	23	1	1
+zl	three	qokchdar		3	2	233	23	1	1
+zl	three	qokeeam		1	0	3		1	1
+zl	three	qokeedar		3	2	233	23	1	1
+zl	three	qokeee		3	2	233	23	1	1
+it	rest	qokal		2	1	33	3	145	82
+it	shared	qokal		2	1	33	3	145	82
+it	three	qokal		2	1	33	3	145	82
+it	rest	qokar		3	2	233	23	126	73
+it	shared	qokar		3	1	233	2	126	73
+it	three	qokar		3	2	233	23	126	73
+it	shared	qokeol		1	0	3		47	33
+it	shared	qokchol		1	0	3		18	17
+it	shared	qokeor		1	0	3		18	11
+it	rest	qoar		1	2	2	23	11	7
+it	rest	qodar		2	2	23	23	11	9
+it	rest	qokeeody		2	1	33	3	11	11
+it	shared	qoar		1	2	2	23	11	7
+it	shared	qodar		2	2	23	23	11	9
+it	shared	qokchor		1	0	3		11	9
+it	shared	qokeeody		2	1	33	3	11	11
+it	three	qoar		1	2	2	23	11	7
+it	three	qodar		2	2	23	23	11	9
+it	three	qokeeody		2	1	33	3	11	11
+it	shared	qokcho		1	0	3		10	10
+it	rest	qo	o	1	2	2	23	7	7
+it	rest	qodal		2	2	23	23	7	6
+it	rest	qokedar		3	2	233	23	7	4
+it	shared	qo	o	1	2	2	23	7	7
+it	shared	qodal		2	2	23	23	7	6
+it	shared	qokan		1	0	3		7	3
+it	shared	qokedar		3	2	233	23	7	4
+it	three	qo	o	1	2	2	23	7	7
+it	three	qodal		2	2	23	23	7	6
+it	three	qokedar		3	2	233	23	7	4
+it	rest	qo	q	1	2	2	23	6	4
+it	rest	qokear		3	2	233	23	6	2
+it	shared	qo	q	1	2	2	23	6	4
+it	shared	qokaldy		1	0	3		6	6
+it	shared	qokear		3	2	233	23	6	2
+it	shared	qokeo		1	0	3		6	4
+it	three	qo	q	1	2	2	23	6	4
+it	three	qokaldy		1	0	3		6	6
+it	three	qokear		3	2	233	23	6	2
+it	shared	qoeol		0	1		3	5	2
+it	shared	qokeeedy		1	0	3		5	5
+it	three	qokeeedy		1	0	3		5	5
+it	rest	qo	c	1	2	2	23	4	4
+it	shared	qo	c	1	2	2	23	4	4
+it	shared	qorain		0	1		3	4	3
+it	three	qo	c	1	2	2	23	4	4
+it	rest	qo	d	1	2	2	23	3	3
+it	rest	qoear		1	2	2	23	3	3
+it	rest	qoeeody		1	2	2	23	3	2
+it	rest	qokcheody		2	1	33	3	3	3
+it	shared	qo	d	1	2	2	23	3	3
+it	shared	qoear		1	2	2	23	3	3
+it	shared	qoeeedy		0	1		3	3	3
+it	shared	qoeeody		1	2	2	23	3	2
+it	shared	qokcheody		2	1	33	3	3	3
+it	shared	qokechedy		1	0	3		3	1
+it	shared	qokedal		1	0	3		3	2
+it	three	qo	d	1	2	2	23	3	3
+it	three	qoear		1	2	2	23	3	3
+it	three	qoeeedy		0	1		3	3	3
+it	three	qoeeody		1	2	2	23	3	2
+it	three	qokcheody		2	1	33	3	3	3
+it	three	qokechedy		1	0	3		3	1
+it	rest	qo	l	1	2	2	23	2	1
+it	rest	qo	s	1	2	2	23	2	2
+it	rest	qok	s	3	2	233	23	2	1
+it	rest	qokeear		3	2	233	23	2	1
+it	shared	qo	l	1	2	2	23	2	1
+it	shared	qo	s	1	2	2	23	2	2
+it	shared	qocho		0	1		3	2	2
+it	shared	qochol		0	1		3	2	2
+it	shared	qoekedy		0	1		3	2	2
+it	shared	qoekeey		0	1		3	2	1
+it	shared	qoeor		0	1		3	2	2
+it	shared	qok	s	3	2	233	23	2	1
+it	shared	qokcheedy		1	0	3		2	2
+it	shared	qokeal		2	1	23	2	2	1
+it	shared	qokeear		3	2	233	23	2	1
+it	three	qo	l	1	2	2	23	2	1
+it	three	qo	s	1	2	2	23	2	2
+it	three	qoekedy		0	1		3	2	2
+it	three	qoekeey		0	1		3	2	1
+it	three	qok	s	3	2	233	23	2	1
+it	three	qokcheedy		1	0	3		2	2
+it	three	qokeear		3	2	233	23	2	1
+it	rest	olqo	d	0	1		1	1	1
+it	rest	qo	a	1	2	2	23	1	1
+it	rest	qo	y	1	2	2	23	1	1
+it	rest	qochar		1	2	2	23	1	1
+it	rest	qoeear		1	2	2	23	1	0
+it	rest	qoek		1	2	2	23	1	1
+it	rest	qoekar		1	2	2	23	1	1
+it	rest	qok	a	3	2	233	23	1	1
+it	rest	qok	c	3	2	233	23	1	1
+it	rest	qokaldar		2	1	33	3	1	1
+it	rest	qokch		3	2	233	23	1	1
+it	rest	qokchar		3	2	233	23	1	1
+it	rest	qokchdar		3	2	233	23	1	1
+it	rest	qokeedar		3	2	233	23	1	1
+it	rest	qokeee		3	2	233	23	1	1
+it	shared	olqo	d	0	1		1	1	1
+it	shared	qo	a	1	2	2	23	1	1
+it	shared	qo	y	1	2	2	23	1	1
+it	shared	qochar		1	2	2	23	1	1
+it	shared	qoda		1	0	3		1	1
+it	shared	qodan		1	0	3		1	1
+it	shared	qoeear		1	2	2	23	1	0
+it	shared	qoeechdy		0	1		3	1	1
+it	shared	qoeeda		0	1		3	1	1
+it	shared	qoeeeey		0	1		3	1	1
+it	shared	qoek		1	2	2	23	1	1
+it	shared	qoekar		1	2	2	23	1	1
+it	shared	qoekchar		0	1		3	1	1
+it	shared	qoekeeykeody		0	1		3	1	1
+it	shared	qoesedy		0	1		3	1	1
+it	shared	qoetam		0	1		3	1	1
+it	shared	qoetar		0	1		3	1	1
+it	shared	qoete		0	1		3	1	1
+it	shared	qoeteey		0	1		3	1	0
+it	shared	qok	a	3	2	233	23	1	1
+it	shared	qok	c	3	2	233	23	1	1
+it	shared	qokaldar		2	1	33	3	1	1
+it	shared	qokch		3	2	233	23	1	1
+it	shared	qokchal		2	1	23	2	1	1
+it	shared	qokchar		3	2	233	23	1	1
+it	shared	qokchdar		3	2	233	23	1	1
+it	shared	qokchkeey		1	0	3		1	0
+it	shared	qokchon		1	0	3		1	1
+it	shared	qokchs		1	0	3		1	1
+it	shared	qokeeam		1	0	3		1	1
+it	shared	qokeechey		1	0	3		1	0
+it	shared	qokeedar		3	2	233	23	1	1
+it	shared	qokeee		3	2	233	23	1	1
+it	shared	qokeel		1	0	3		1	0
+it	shared	qokeoda		1	0	3		1	1
+it	shared	qokes		1	0	3		1	1
+it	shared	qokyl		1	0	3		1	0
+it	shared	qoqokeey		0	1		3	1	0
+it	shared	qoykeey		0	1		3	1	1
+it	three	olqo	d	0	1		1	1	1
+it	three	qo	a	1	2	2	23	1	1
+it	three	qo	y	1	2	2	23	1	1
+it	three	qochar		1	2	2	23	1	1
+it	three	qoeear		1	2	2	23	1	0
+it	three	qoeeeey		0	1		3	1	1
+it	three	qoek		1	2	2	23	1	1
+it	three	qoekar		1	2	2	23	1	1
+it	three	qoekeeykeody		0	1		3	1	1
+it	three	qok	a	3	2	233	23	1	1
+it	three	qok	c	3	2	233	23	1	1
+it	three	qokaldar		2	1	33	3	1	1
+it	three	qokch		3	2	233	23	1	1
+it	three	qokchar		3	2	233	23	1	1
+it	three	qokchdar		3	2	233	23	1	1
+it	three	qokchkeey		1	0	3		1	0
+it	three	qokeeam		1	0	3		1	1
+it	three	qokeedar		3	2	233	23	1	1
+it	three	qokeee		3	2	233	23	1	1
