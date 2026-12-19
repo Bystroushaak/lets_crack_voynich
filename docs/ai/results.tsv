@@ -692,10 +692,15 @@ folder	date	verdict	question	result	facts
 2026-12-18_pointer_count	2026-12-18	no	Can the reader recover one, two or three i signs from the remaining writing?	The frozen demonstration gets 2022 of 2836 decisions right versus 2021 for always two, abstaining at another 2219 sites.	I587
 2026-12-18_pointer_delay	2026-12-18	open	Can later words distinguish two histories with the same pointer but different disc positions?	Three marks fit four selected examples.	I592
 2026-12-18_pointer_distance	2026-12-18	open	Does the shared circular ordering help select opposite pointers across a gap?	The selected distances gain 36 and 44 even ZL pairs.	I599
+2026-12-18_pointer_first_read	2026-12-18	open	Can a reader recover each input word at a known start without waiting for its neighbour?	All 1000 Latin groups returned at known starts.	I601
 2026-12-18_pointer_follower	2026-12-18	open	Can the extra disc distinguish I590 alternatives without a supplied final position?	At home, return to pointer 2.	I591
 2026-12-18_pointer_handoff	2026-12-18	open	Can the writer select the next pointer without separately transmitting a reset?	Holding the last pointer except before slots 10 and 13 gives the only rule of 8980 that reads the first ten words of f40r.5.	I588
+2026-12-18_pointer_join	2026-12-18	open	Can a visible token distinguish a hidden boundary from an ending?	At f76r.56 identical hand settings follow six visible words from six or seven input words.	I602
+2026-12-18_pointer_plain_gap	2026-12-18	open	Can the same starting hand, spaces, input lengths and final hand give different inputs?	At f108r.8 inputs 12 and 13 both give ch with identical endpoints.	I597
 2026-12-18_pointer_prior	2026-12-18	open	Does the previous pointer help select among the conflicting spellings in I596?	At firm gaps the P4 to P4 excess falls from 31.88 to -0.31 after matching the final sign.	I598
+2026-12-18_pointer_q_copy	2026-12-18	open	Can q, qo and qok be distinguished without losing the hand needed by the next word?	Three following contacts suffice for the tested spelling.	I600
 2026-12-18_pointer_runs	2026-12-18	open	Does I599 carry enough state to distinguish the recorded order across several gaps?	124/930 ZL runs finish vs 121.40 after shuffling.	I603
 2026-12-18_pointer_slots	2026-12-18	open	Do unseen spellings select a pointer more reliably under the fitted alignment than under relative row rotations?	Three inputs give 626.33/767 ZL correct.	I596
 2026-12-18_pointer_spaces	2026-12-18	no	Does the writing determine the input even when the word boundaries are lost?	With the starting pointer, word count and input length given, f40r.5 still admits 1279 input strings.	I590
 2026-12-18_pointer_start	2026-12-18	open	Do the earlier starts in I592 fail because the writer needs a reset?	Slot 10 forced to pointer 1 blocks 590 internal daiin and 219 dy in outside ZL.	I593
+2026-12-19_pointer_marked	2026-12-19	negative	Does the departure from the ordinary row predict which bench is marked?	Move predicts 632 of 1382 ZL sites against 891 always ch.	I604
