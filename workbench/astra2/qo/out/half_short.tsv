@@ -1,0 +1,14 @@
+mode	home	n	word	letters
+full	2	3	arf	au
+full	2	3	arq	ae
+full	2	3	ars	as
+full	36	3	are	ce
+full	36	3	arl	cb
+full	36	3	eoq	ede
+full	36	3	oeq	dee
+full	36	3	tvq	lfe
+full	36	3	vtq	fle
+full	36	3	yyq	ooe
+prefix	2	3	arf	au
+prefix	36	3	are	ce
+prefix	36	3	arl	cb

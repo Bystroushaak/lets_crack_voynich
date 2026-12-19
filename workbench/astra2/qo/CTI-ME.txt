@@ -1,0 +1,307 @@
+Co dělá ruka, než napíše q?
+
+Začni v out/sedmnact-mist.pdf. Na prvním listu jsou čtyři řady
+na f57v, na druhém 34 položek z okraje f66r. Dvě s stojí přesně
+17 míst od sebe. Alespoň jedna dvojice libovolných stejných znaků
+by ale vyšla proti sobě i ve dvou třetinách náhodných pořadí.
+
+U obou vystřihovánek polož nehet na papír vedle
+zvoleného políčka. Nehet nech na místě a podjeď pod něj příslušným
+číslem na kolečku. Potom prst pusť. Když budeš zápis číst, otáčej
+kolem stejně jako při psaní.
+
+Černá písmena a červené číslice na obvodu jsem doplnila. Oba klíče
+jsem vybrala podle hotového textu. Na f57v takové klíče doložené
+nemáme. Ukázky umějí zapsat a přečíst vybrané kusy rukopisu.
+Při delší zkoušce obě kola selžou. Italská slova v příkladech
+jsem vybrala schválně, žádná souvislá věta mi z toho nevyšla.
+
+Všech 13 PDF najdeš v adresáři out. Při tisku vystřihovánek ponech
+všem příslušným stránkám stejné měřítko. K papíru Python nepotřebuješ.
+Příkazy můžeš pouštět z rozbalené složky s tímto návodem. Stačí Python
+3.10 nebo novější, žádné další knihovny.
+
+
+Nejkratší zkouška trvá dvě slova
+
+Vezmi out/jedna-otacka.pdf. Na první straně najdeš dva výřezy.
+Po qotey i po qol ol stojíš na 33. Na obou řádcích sáhneš na stejné
+d a ocitneš se na 61. Jenže jednou čteš dain a podruhé daiin.
+
+python3 one_lap.py --trace
+python3 one_lap.py --way short
+
+První příkaz nechá čísla pod šipkou pořád klesat. Druhý pokaždé
+zvolí kratší cestu. Už se neliší ani celkový součet pohybů u prvních
+dvou příkladů. Černé uo v předloze znamená jen dvě pojmenovaná místa.
+Pokud se v předloze liší, písař vůbec nemusí rozhodovat o počtu čárek
+z polohy kola.
+
+Na straně 7 zkus uo a uoo. Za dvě o se otočíš jen jednou.
+Druhý příkaz obrací dohodu o tom, která koncovka znamená pár.
+
+python3 one_echo.py --trace
+python3 one_echo.py --reverse
+python3 one_echo.py --start 2 --read "qol ol daiin"
+
+
+Co napíšeš za aut ut ad?
+
+Na straně 8 máš předlohu přímo z knihy. Na začátku zvol 34.
+Černá písmena čti podle klíče níže.
+Ostatní pravidla na vystřihovánce ze strany 2 zůstávají stejná.
+
+python3 one_home.py --names esbcofghilmundrta --start 34 --write "aut ut ad" --trace
+python3 one_home.py --names esbcofghilmundrta --start 34 --read "qol ol daiin"
+python3 one_home.py --names esbcofghilmundrta --start 34 --write "aut ut ad alienigenas"
+python3 one_home.py --names esbcofghilmundrta --start 10 --write "aut ut ad"
+python3 one_home.py --names esbcofghilmundrta --start 60 --write "aut ut ad"
+
+Na 34 sedí všechna tři slova. Z dalšího a vyjde d, přitom na f81r.22
+následuje o. Po prvních dvou slovech skutečného řádku začínáš na 10
+nebo 60. V obou případech se liší už první znak. V out/dain_joins.tsv
+najdeš všech pět míst, kde takhle seděla tři slova za sebou.
+
+
+A. Třikrát qokol na f88r.27
+
+Otevři out/trikrat-qokol.pdf. Dej 11 pod šipku. V předloze máš
+dove due muove due due. Místo v použij u. Na začátku slova se
+podívej, jestli první písmeno leží pod šipkou. Když ano, číslice
+ti řekne, jak dlouhý kus qokar opsat. Nehet polož k šipce a přivez
+k němu 45. Jinak vyhledej zelenou značku u svého písmene a opiš
+ji. K nehtu vedle ní přivez 11 pro běžný začátek slova a 45 pro
+další písmena. Na mezeře nech kolo stát.
+
+dove    qo · k · o · l       po slově 29
+due     ch · o · l                    18
+muove   q · o · k · o · l             28
+due     qok · o · l                   68
+due     ch · o · l                    57
+
+Teď si zakryj vstup a zkus znovu od 11 číst jen hotový zápis.
+Z jednoho due je někdy chol, jindy qokol. Délku tahu znáš už ve
+chvíli, kdy se rozhodneš napsat q. Mezery musíš v předloze znát.
+
+python3 gate_four.py --boccaccio --write "doue due muoue due due" --trace
+python3 gate_four.py --boccaccio --read "qokol chol qokol qokol chol" --trace
+python3 gate_four.py --boccaccio
+python3 gate_four.py --boccaccio --start 18 --write "muoue due uolte"
+
+Posledním příkazem zkus skutečná tři slova z Boccaccia. Místo
+očekávaného chol vznikne oktal. Na stranách 8 a 9 si všimni, jak
+o délce čtvrtého slova rozhoduje mezera před sedmým slovem or.
+Při výběru bez tohoto řádku zbude 705 nejjednodušších tabulek.
+Až k cheey dojde 509, přes následující o už jen osm. Slepením
+cheeyor dojde všech 509 až na konec. Po povolení dalšího děleného
+místa už čtvrté slovo nemusí znamenat totéž co chol.
+
+Na posledních listech potkáš dvě různé věty začínající daiin.
+Tady už nestačí, aby začátek kola určovalo první vstupní slovo.
+Malý příklad „aa“ a „a a“ ukazuje, proč je důležitá mezera.
+
+python3 gate_start.py --trace
+python3 read_gate.py --trace
+
+
+B. Ella a stella na f66r.55
+
+Vezmi out/ella-stella.pdf. Je to jiné kolečko. Po každém tahu přivez
+k nehtu 11. Na mezeře nic, při změně řádku vrať číslo pod šipkou
+o 18 míst zpátky. Přepis RemoteFox a ZL dává ve druhém slově choekeey,
+IT čte choekchy. Po dvou dalších, shodných slovech vidíš pod šipkou
+1 nebo 33. Na obou cestách je pak napsáno qokeey.
+
+python3 one_home.py --compare
+python3 one_home.py --names eabcdfghilmtnorsu --start 1 --write ella --trace
+python3 one_home.py --names eabcdfghilmtnorsu --start 33 --write stella --trace
+python3 one_home.py --names eabcdfghilmtnorsu --start 33 --read qokeey
+python3 one_home.py --miss
+
+První cesta bere qok, e, e, y. Druhá q, o, k, e, e, y. Čtenář
+už nepotřebuje vědět, co se stalo před třemi slovy. Má to pod
+šipkou. Poslední příkaz ukáže f111r.13. Tam by při každém začátku
+muselo vzniknout ještě jedno q. Přepsání číslic nepomůže.
+
+
+Na straně 7 zkusíš spojit dvě značky do cth. Písař i čtenář udělají
+oba pohyby. Tím dočteš všech 19 slov f66r.54–56. Ve třetím příkazu
+je kolečko po dyky na 27 a kousek předlohy mmrt dá chctho.
+
+python3 one_bench.py
+python3 one_bench.py --also-k
+python3 one_bench.py --start 27 --order cht --write mmrt
+python3 one_bench.py --start 27 --order cht --read chctho
+
+Na straně 9 jsou tři výřezy se stejným slovem a třemi různými
+rozepsanými podobami. S dohodnutou zkratkou může písař rozhodnutí
+nechat na ruce. Čtenář přesto dojde na stejné místo. Zkus schválně
+nechat značky oddělené, když je po ch nebo sh nahoře r. Na kole
+jsou to čtyři místa. Z jedničky a z patnáctky se slovo mmea napíše
+pokaždé jinak.
+
+python3 one_choice.py
+python3 one_choice.py --start 1 --write mmea --separate 15 32 49 66
+python3 one_choice.py --start 15 --write mmea --separate 15 32 49 66
+
+Na straně 5 v out/jedna-otacka.pdf dostane červená číslice ještě
+druhý úkol. Volí počet i. Tento pokus má dvě jinak zvolená místa,
+kde písař nespojuje. Obě jsem vybrala až podle hotových řádků.
+Podívej se, proč tak pěkná shoda selže na tvém f66r.
+
+python3 one_ticks.py --trace
+python3 one_ticks.py --after
+
+
+Další způsoby čtení
+
+
+1. Uměla bych to zapsat i přečíst?
+
+Začni v out/al-lupo.pdf. Postup je na straně 2, vystřihovánky
+na 7 a 8. Na pevnou rysku nastav b. Chci napsat al lupo.
+V naší zjednodušené abecedě splyne p s f, takže hledám a l l u f o.
+
+Najdu první a. Jestli je přímo u rysky, opíšu tamní výjimku,
+jinak jeho obyčejnou značku. Nehtem si na podložce podržím místo,
+kde a leželo. Posunu pod nehet b. Pustím. Totéž pro další písmeno.
+
+Na papíře postupně zbude k e e d y qo. Jsem zase na b. Když dostanu
+jen keedyqo a výchozí polohu, dokážu udělat stejné pohyby dopředu
+a dostanu allufo. Původní pravopis ani mezery tím nezískám.
+
+python3 finger.py --key wolf
+python3 finger.py --key wolf --start 1 --decode keedyqo
+
+V delší verzi se po třech opakováních ozve vlk v Sacchettiho knize.
+Sousední písmena nesedí. Číslo 33 patří velkému kolu o 68 místech.
+
+python3 readwolf.py --start 33 --decode "al qokeedy qokeedy qokeedy qot"
+
+V out/ad-uno.pdf se při stejném vstupu dvakrát po sobě změní poslední
+tah. V obou případech píšu o. Poprvé má ryska u o značku f, podruhé p.
+V téhle ukázce to znamená qo a qokar. Délku znám dřív, než napíšu q.
+
+python3 finger.py --key ad
+python3 finger.py --key ad --start 35 --decode keodyqokeodyqokar
+
+V prvních pěti slovech f66r.54 tak dostanu i kus italské věty.
+Šesté slovo by potřebovalo rgn, kniha pokračuje ele.
+
+python3 read54.py --names bcfsehulodigmnrat --trace
+
+
+2. Co takové kolo opravdu nemůže?
+
+V out/kdy-prijde-q.pdf vezmi první vystřihovánku a zkus čtyři
+slova qotedy dokedy dol lkeey z f84v.13. Vždy po q se vracím
+na stejnou značku. Když pod rysku padne hledané písmeno, musím
+použít q. Začni po q a pak znovu po qo. V jednom čtení narazíš
+na k v dokedy, ve druhém na k v lkeey. V obou případech by ruka
+musela napsat další q. Na stránce tam stojí k.
+
+python3 eight_hands.py --card A f84v.13
+python3 eight_hands.py --card B f107v.8
+python3 eight.py
+
+Poslední příkaz bere pouze out/eight_sites.tsv, výběr 1 585 míst,
+kde se shodují dva přepisy. Přepočítá všechny různé pohyby pro
+osm určených značek na sedmnácti místech až na volbu měřítka.
+Když ponecháš jen první tři slova a obě ukázkové řádky vynecháš,
+zůstane jediná možnost. Se čtvrtým slovem neprojde žádná.
+
+Test předpokládá společný klíč, pevnou obyčejnou značku pro písmeno,
+povinné q při setkání s ryskou v kterékoli kopii, stejný návrat
+po každém tahu a čtení libovolných slepených vstupů. Změna pravidla
+na mezeře, slovník nebo další úprava zápisu může závěr změnit.
+
+
+3. Kdo u čtyř šipek řekne, kterou začít?
+
+V out/ctyri-sipky.pdf používám zvolené nastavení Astry z pokusu I585.
+První slovo začíná čtvrtou šipkou. U dalších slov začni třetí,
+na prvním místě druhou a na sedmnáctém čtvrtou. Dál jdeš dokola.
+Písař musí vědět, kde má udělat mezeru. Zde ji už má na vstupu.
+
+python3 word_start.py --edges --trace --alphabet tbcadefighlmnrosu
+python3 word_start.py --edges --alphabet tbcadefighlmnrosu --write "fl uas tati tati tati toto tato tato oti toll"
+
+Česká písmena jsem volila schválně, aby uprostřed vyšlo tati tati
+tati toto tato tato. Podstatné je opakování stejných míst. Ani
+změnou jmen písmen se toho opakování nezbavím. V porovnávaných
+61 knihách takové čtení středu nevyšlo. Další celý víceslovný
+řádek ve výběru se tímhle postupem zapsat nepodařilo.
+
+Pro porovnání zkus dva další klíče na stejném řádku f108v.40
+v out/dva-klice.pdf. Tentokrát mohou mezery v předloze padnout
+jinam než v zápisu. Dva souvislé úryvky ze stejné knihy umějí dát
+ten samý celý řádek. Oba selžou u sousedů.
+
+python3 line40.py
+
+V out/ctyri-navraty.pdf jsou čtyři možné návraty na velkém kole.
+Program read68.py předvede jejich použití. Program readqor.py
+ukazuje další vymyšlený klíč pro tři řádky na f66r.
+
+python3 read68.py
+python3 readqor.py --trace
+
+
+4. Stačí se podívat na další písmeno předlohy?
+
+V out/dare-dire.pdf jsou čtyři šipky z pokusu I586. Při psaní dare
+a dire potřebuju dvě délky u jediné šipky. Když se řídím pouze
+příštím písmenem, dvě různé pětice vstupů dají stejné qokaikar
+a skončí na stejné šipce. Pohled o písmeno dál umožní přesné čtení
+při známém začátku. V souvislém rukopisu tím projde málo řádků.
+
+python3 look_two.py --write "dare dire" --trace
+python3 look_two.py --read "qokain qokaiin" --trace
+python3 aqua.py --after l --write "acua acua accua" --trace
+
+Poslední příklad uvažuje, že qo nebo y může být značka před
+prvním písmenem. U f39v.4 tak dostanu aqua aqua. V knihách
+taková dvojice je, sousední slova zase nesedí.
+
+
+5. Co když stačí při dvojitém písmenu na chvilku zůstat?
+
+V out/podrz-pismeno.pdf zkus dvě písmena jedním tahem. V italském
+příkladu nese q písmeno, v latinském se na začátku jen přidá.
+Písmena pro sano a sanno jsem si doplnila. V použité knize ta
+dvě slova nejsou. S přesnějšími úhly se změní tři políčka tabulky.
+
+python3 hold.py --trace
+python3 hold.py --marker --trace
+python3 hold.py --marker --fine --read "qokedy qokeedy qotedy qoteedy chedy cheedy qokain qokaiin"
+python3 hold.py --seam --after y --write "sum suum"
+
+V out/kam-dosahne-sipka.pdf zkus najít q a f při jediném nastavení.
+Když se vstupní čtvrtina mění spolu s růžovou šipkou, chybí nejméně
+25,9375 stupně, i s rezervou tří značek na každou stranu. Na f9v.1
+obě písmena vidíš v jediném slově qofol. Následuje zkouška dalšího
+způsobu nastavení i možnost, že f a p splynou.
+
+
+Podklady
+
+Přepisy, značky a texty pocházejí z projektu Voynich, výchozí
+verze e56d5b80. Pokusy I585 a I586 druhé Astry jsem porovnávala
+i s verzemi 1fe5f792 a ec45ff06. V běžném textu má RemoteFox vlastní
+přepis na f49v, f58r, f66r a f85r1. Jinde tento režim přebírá ZL.
+Kolo má samostatné čtení. U f88r a f9v jsem kontrolovala ZL, IT
+a snímek téže stránky.
+
+V out jsou i tabulky s vybranými výsledky. V column_readings.tsv
+najdeš jednotlivá čtení sloupce, v column_membership.tsv výskyty
+na kole a v column_pairs.tsv srovnání obou polovin sloupce.
+Soubor gate_28.tsv ukáže,
+kam dojedeš po každém slově f88r.27. Soubor gate_joins.tsv
+porovnává přesuny mezer. V one_lines.tsv jsou oba průchody f66r,
+v one_miss.tsv nevyhnutelné chyby a v reach_tails.tsv vynucená
+pokračování u f9v.1. Dvojice slov najdeš v bench_pairs.tsv, počty
+otáček v dain_three.tsv a výměny koncovek v dain_shift.tsv.
+V dain_books.tsv jsem zachovala pořadí slov a přidala promíchanou
+variantu. V dain_vocab.tsv se na pořadí vůbec neptám. Úplné výpočty
+a původ dat jsou v pracovním adresáři workbench/astra2/qo vedle
+souhrn.md a reproduce.md.

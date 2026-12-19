@@ -1,0 +1,953 @@
+n	outer	sign	line	left	complete	passed	next	letters	end
+26	1	o	53		0	0	shdy		1
+26	1	o	54		0	2	qokeody	bnrmtlgr	11
+26	1	o	54	qor	1	8		bfonrmtlgritlgridsnrltgralmr	33
+26	1	o	55		0	1	choekeey	rnr	4
+26	1	o	55	qor	0	1	choekeey	bfrnr	27
+26	1	o	56		0	0	dsheol		1
+26	1	o	56	qor	0	0	dsheol	bf	24
+26	2	l	53		0	0	shdy		2
+26	2	l	54		0	2	qokeody	anrmtlgr	11
+26	2	l	54	qor	1	8		afonrmtlgritlgridsnrltgralmr	33
+26	2	l	55		0	1	choekeey	rnr	5
+26	2	l	55	qor	0	1	choekeey	afrnr	27
+26	2	l	56		0	0	dsheol		2
+26	2	l	56	qor	0	0	dsheol	af	24
+26	3	d	53		0	0	shdy		3
+26	3	d	54		1	8		unrmtlgritlgridsnrltgralmr	16
+26	3	d	54	qor	0	2	qokeody	ufonrmtlgr	62
+26	3	d	55		0	1	choekeey	rnr	6
+26	3	d	55	qor	0	1	choekeey	ufrnr	44
+26	3	d	56		0	0	dsheol		3
+26	3	d	56	qor	0	0	dsheol	uf	41
+26	4	r	53		0	0	shdy		4
+26	4	r	54		1	8		tnrmtlgritlgridsnrltgralmr	16
+26	4	r	54	qor	0	2	qokeody	tfonrmtlgr	62
+26	4	r	55		0	1	choekeey	rnr	7
+26	4	r	55	qor	0	1	choekeey	tfrnr	44
+26	4	r	56		0	0	dsheol		4
+26	4	r	56	qor	0	0	dsheol	tf	41
+26	5	v	53		0	0	shdy		5
+26	5	v	54		1	8		snrmtlgritlgridsnrltgralmr	16
+26	5	v	54	qor	0	2	qokeody	sfonrmtlgr	62
+26	5	v	55		0	1	choekeey	rnr	8
+26	5	v	55	qor	0	1	choekeey	sfrnr	44
+26	5	v	56		0	0	dsheol		5
+26	5	v	56	qor	0	0	dsheol	sf	41
+26	6	x	53		0	0	shdy		6
+26	6	x	54		1	8		rnrmtlgritlgridsnrltgralmr	16
+26	6	x	54	qor	0	2	qokeody	rfonrmtlgr	62
+26	6	x	55		0	0	ykeeody		6
+26	6	x	55	qor	0	1	choekeey	rfrnr	44
+26	6	x	56		0	0	dsheol		6
+26	6	x	56	qor	0	0	dsheol	rf	41
+26	7	k	53		0	0	shdy		7
+26	7	k	54		1	8		onrmtlgritlgridsnrltgralmr	16
+26	7	k	54	qor	0	2	qokeody	ofonrmtlgr	62
+26	7	k	55		0	1	choekeey	rnr	10
+26	7	k	55	qor	0	1	choekeey	ofrnr	44
+26	7	k	56		0	0	dsheol		7
+26	7	k	56	qor	0	0	dsheol	of	41
+26	8	m	53		0	0	shdy		8
+26	8	m	54		1	8		nnrmtlgritlgridsnrltgralmr	16
+26	8	m	54	qor	0	2	qokeody	nfonrmtlgr	62
+26	8	m	55		0	1	choekeey	rnr	11
+26	8	m	55	qor	0	1	choekeey	nfrnr	44
+26	8	m	56		0	0	dsheol		8
+26	8	m	56	qor	0	0	dsheol	nf	41
+26	9	f	53		0	0	shdy		9
+26	9	f	54		1	8		mnrmtlgritlgridsnrltgralmr	16
+26	9	f	54	qor	0	2	qokeody	mfonrmtlgr	62
+26	9	f	55		0	1	choekeey	rnr	12
+26	9	f	55	qor	0	1	choekeey	mfrnr	44
+26	9	f	56		0	0	dsheol		9
+26	9	f	56	qor	0	0	dsheol	mf	41
+26	10	@169;v	53		0	0	shdy		10
+26	10	@169;v	54		1	8		lnrmtlgritlgridsnrltgralmr	16
+26	10	@169;v	54	qor	0	2	qokeody	lfonrmtlgr	62
+26	10	@169;v	55		0	1	choekeey	rnr	13
+26	10	@169;v	55	qor	0	1	choekeey	lfrnr	44
+26	10	@169;v	56		0	0	dsheol		10
+26	10	@169;v	56	qor	0	0	dsheol	lf	41
+26	11	t	53		0	0	shdy		11
+26	11	t	54		0	0	qokeeody		11
+26	11	t	54	qor	0	-1	qor		11
+26	11	t	55		0	1	choekeey	rnr	14
+26	11	t	55	qor	0	-1	qor		11
+26	11	t	56		0	0	dsheol		11
+26	11	t	56	qor	0	-1	qor		11
+26	12	s	53		0	0	shdy		12
+26	12	s	54		1	8		hnrmtlgritlgridsnrltgralmr	16
+26	12	s	54	qor	0	2	qokeody	hfonrmtlgr	62
+26	12	s	55		0	0	ykeeody		12
+26	12	s	55	qor	0	1	choekeey	hfrnr	44
+26	12	s	56		0	0	dsheol		12
+26	12	s	56	qor	0	0	dsheol	hf	41
+26	13	@170;	53		0	0	shdy		13
+26	13	@170;	54		1	8		gnrmtlgritlgridsnrltgralmr	16
+26	13	@170;	54	qor	0	2	qokeody	gfonrmtlgr	62
+26	13	@170;	55		0	1	choekeey	rnr	16
+26	13	@170;	55	qor	0	1	choekeey	gfrnr	44
+26	13	@170;	56		0	0	dsheol		13
+26	13	@170;	56	qor	0	0	dsheol	gf	41
+26	14	@171;	53		0	0	shdy		14
+26	14	@171;	54		1	8		fnrmtlgritlgridsnrltgralmr	16
+26	14	@171;	54	qor	0	2	qokeody	ffonrmtlgr	62
+26	14	@171;	55		0	1	choekeey	rnr	17
+26	14	@171;	55	qor	0	1	choekeey	ffrnr	44
+26	14	@171;	56		0	0	dsheol		14
+26	14	@171;	56	qor	0	0	dsheol	ff	41
+26	15	y	53		0	0	shdy		15
+26	15	y	54		1	8		enrmtlgritlgridsnrltgralmr	16
+26	15	y	54	qor	0	2	qokeody	efonrmtlgr	62
+26	15	y	55		0	1	choekeey	rnr	18
+26	15	y	55	qor	0	1	choekeey	efrnr	44
+26	15	y	56		0	0	dsheol		15
+26	15	y	56	qor	0	0	dsheol	ef	41
+26	16	e	53		0	0	shdy		16
+26	16	e	54		1	8		dnrmtlgritlgridsnrltgralmr	16
+26	16	e	54	qor	0	2	qokeody	dfonrmtlgr	62
+26	16	e	55		0	0	ykeeody		16
+26	16	e	55	qor	0	1	choekeey	dfrnr	44
+26	16	e	56		0	0	dsheol		16
+26	16	e	56	qor	0	0	dsheol	df	41
+26	17	@172;	53		0	0	shdy		17
+26	17	@172;	54		1	8		cnrmtlgritlgridsnrltgralmr	16
+26	17	@172;	54	qor	0	2	qokeody	cfonrmtlgr	62
+26	17	@172;	55		0	1	choekeey	rnr	20
+26	17	@172;	55	qor	0	1	choekeey	cfrnr	44
+26	17	@172;	56		0	0	dsheol		17
+26	17	@172;	56	qor	0	0	dsheol	cf	41
+26	18	o	53		0	0	shdy		18
+26	18	o	54		1	8		bnrmtlgritlgridsnrltgralmr	16
+26	18	o	54	qor	0	2	qokeody	bfonrmtlgr	62
+26	18	o	55		0	1	choekeey	rnr	21
+26	18	o	55	qor	0	1	choekeey	bfrnr	44
+26	18	o	56		0	0	dsheol		18
+26	18	o	56	qor	0	0	dsheol	bf	41
+26	19	l	53		0	0	shdy		19
+26	19	l	54		1	8		anrmtlgritlgridsnrltgralmr	16
+26	19	l	54	qor	0	2	qokeody	afonrmtlgr	62
+26	19	l	55		0	1	choekeey	rnr	22
+26	19	l	55	qor	0	1	choekeey	afrnr	44
+26	19	l	56		0	0	dsheol		19
+26	19	l	56	qor	0	0	dsheol	af	41
+26	20	d	53		0	0	shdy		20
+26	20	d	54		1	8		unrmtlgritlgridsnrltgralmr	33
+26	20	d	54	qor	0	2	qokeody	ufonrmtlgr	11
+26	20	d	55		0	1	choekeey	rnr	23
+26	20	d	55	qor	0	1	choekeey	ufrnr	61
+26	20	d	56		0	0	dsheol		20
+26	20	d	56	qor	0	0	dsheol	uf	58
+26	21	r	53		0	0	shdy		21
+26	21	r	54		1	8		tnrmtlgritlgridsnrltgralmr	33
+26	21	r	54	qor	0	2	qokeody	tfonrmtlgr	11
+26	21	r	55		0	1	choekeey	rnr	24
+26	21	r	55	qor	0	1	choekeey	tfrnr	61
+26	21	r	56		0	0	dsheol		21
+26	21	r	56	qor	0	0	dsheol	tf	58
+26	22	v	53		0	0	shdy		22
+26	22	v	54		1	8		snrmtlgritlgridsnrltgralmr	33
+26	22	v	54	qor	0	2	qokeody	sfonrmtlgr	11
+26	22	v	55		0	1	choekeey	rnr	25
+26	22	v	55	qor	0	1	choekeey	sfrnr	61
+26	22	v	56		0	0	dsheol		22
+26	22	v	56	qor	0	0	dsheol	sf	58
+26	23	x	53		0	0	shdy		23
+26	23	x	54		1	8		rnrmtlgritlgridsnrltgralmr	33
+26	23	x	54	qor	0	2	qokeody	rfonrmtlgr	11
+26	23	x	55		0	0	ykeeody		23
+26	23	x	55	qor	0	1	choekeey	rfrnr	61
+26	23	x	56		0	0	dsheol		23
+26	23	x	56	qor	0	0	dsheol	rf	58
+26	24	k	53		0	0	shdy		24
+26	24	k	54		1	8		onrmtlgritlgridsnrltgralmr	33
+26	24	k	54	qor	0	2	qokeody	ofonrmtlgr	11
+26	24	k	55		0	1	choekeey	rnr	27
+26	24	k	55	qor	0	1	choekeey	ofrnr	61
+26	24	k	56		0	0	dsheol		24
+26	24	k	56	qor	0	0	dsheol	of	58
+26	25	m	53		0	0	shdy		25
+26	25	m	54		1	8		nnrmtlgritlgridsnrltgralmr	33
+26	25	m	54	qor	0	2	qokeody	nfonrmtlgr	11
+26	25	m	55		0	1	choekeey	rnr	28
+26	25	m	55	qor	0	1	choekeey	nfrnr	61
+26	25	m	56		0	0	dsheol		25
+26	25	m	56	qor	0	0	dsheol	nf	58
+26	26	f	53		0	0	shdy		26
+26	26	f	54		1	8		mnrmtlgritlgridsnrltgralmr	33
+26	26	f	54	qor	0	2	qokeody	mfonrmtlgr	11
+26	26	f	55		0	1	choekeey	rnr	29
+26	26	f	55	qor	0	1	choekeey	mfrnr	61
+26	26	f	56		0	0	dsheol		26
+26	26	f	56	qor	0	0	dsheol	mf	58
+26	27	@169;v	53		0	0	shdy		27
+26	27	@169;v	54		1	8		lnrmtlgritlgridsnrltgralmr	33
+26	27	@169;v	54	qor	0	2	qokeody	lfonrmtlgr	11
+26	27	@169;v	55		0	1	choekeey	rnr	30
+26	27	@169;v	55	qor	0	1	choekeey	lfrnr	61
+26	27	@169;v	56		0	0	dsheol		27
+26	27	@169;v	56	qor	0	0	dsheol	lf	58
+26	28	t	53		0	0	shdy		28
+26	28	t	54		1	8		inrmtlgritlgridsnrltgralmr	33
+26	28	t	54	qor	0	2	qokeody	ifonrmtlgr	11
+26	28	t	55		0	1	choekeey	rnr	31
+26	28	t	55	qor	0	1	choekeey	ifrnr	61
+26	28	t	56		0	0	dsheol		28
+26	28	t	56	qor	0	0	dsheol	if	58
+26	29	s	53		0	0	shdy		29
+26	29	s	54		1	8		hnrmtlgritlgridsnrltgralmr	33
+26	29	s	54	qor	0	2	qokeody	hfonrmtlgr	11
+26	29	s	55		0	0	ykeeody		29
+26	29	s	55	qor	0	1	choekeey	hfrnr	61
+26	29	s	56		0	0	dsheol		29
+26	29	s	56	qor	0	0	dsheol	hf	58
+26	30	@170;	53		0	0	shdy		30
+26	30	@170;	54		1	8		gnrmtlgritlgridsnrltgralmr	33
+26	30	@170;	54	qor	0	2	qokeody	gfonrmtlgr	11
+26	30	@170;	55		0	1	choekeey	rnr	33
+26	30	@170;	55	qor	0	1	choekeey	gfrnr	61
+26	30	@170;	56		0	0	dsheol		30
+26	30	@170;	56	qor	0	0	dsheol	gf	58
+26	31	@171;	53		0	0	shdy		31
+26	31	@171;	54		1	8		fnrmtlgritlgridsnrltgralmr	33
+26	31	@171;	54	qor	0	2	qokeody	ffonrmtlgr	11
+26	31	@171;	55		0	1	choekeey	rnr	34
+26	31	@171;	55	qor	0	1	choekeey	ffrnr	61
+26	31	@171;	56		0	0	dsheol		31
+26	31	@171;	56	qor	0	0	dsheol	ff	58
+26	32	y	53		0	0	shdy		32
+26	32	y	54		1	8		enrmtlgritlgridsnrltgralmr	33
+26	32	y	54	qor	0	2	qokeody	efonrmtlgr	11
+26	32	y	55		0	1	choekeey	rnr	35
+26	32	y	55	qor	0	1	choekeey	efrnr	61
+26	32	y	56		0	0	dsheol		32
+26	32	y	56	qor	0	0	dsheol	ef	58
+26	33	e	53		0	0	shdy		33
+26	33	e	54		1	8		dnrmtlgritlgridsnrltgralmr	33
+26	33	e	54	qor	0	2	qokeody	dfonrmtlgr	11
+26	33	e	55		0	0	ykeeody		33
+26	33	e	55	qor	0	1	choekeey	dfrnr	61
+26	33	e	56		0	0	dsheol		33
+26	33	e	56	qor	0	0	dsheol	df	58
+26	34	@172;	53		0	0	shdy		34
+26	34	@172;	54		1	8		cnrmtlgritlgridsnrltgralmr	33
+26	34	@172;	54	qor	0	2	qokeody	cfonrmtlgr	11
+26	34	@172;	55		0	1	choekeey	rnr	37
+26	34	@172;	55	qor	0	1	choekeey	cfrnr	61
+26	34	@172;	56		0	0	dsheol		34
+26	34	@172;	56	qor	0	0	dsheol	cf	58
+26	35	o	53		0	0	shdy		35
+26	35	o	54		1	8		bnrmtlgritlgridsnrltgralmr	33
+26	35	o	54	qor	0	2	qokeody	bfonrmtlgr	11
+26	35	o	55		0	1	choekeey	rnr	38
+26	35	o	55	qor	0	1	choekeey	bfrnr	61
+26	35	o	56		0	0	dsheol		35
+26	35	o	56	qor	0	0	dsheol	bf	58
+26	36	l	53		0	0	shdy		36
+26	36	l	54		1	8		anrmtlgritlgridsnrltgralmr	33
+26	36	l	54	qor	0	2	qokeody	afonrmtlgr	11
+26	36	l	55		0	1	choekeey	rnr	39
+26	36	l	55	qor	0	1	choekeey	afrnr	61
+26	36	l	56		0	0	dsheol		36
+26	36	l	56	qor	0	0	dsheol	af	58
+26	37	d	53		0	0	shdy		37
+26	37	d	54		0	2	qokeody	unrmtlgr	62
+26	37	d	54	qor	1	8		ufonrmtlgritlgridsnrltgralmr	16
+26	37	d	55		0	1	choekeey	rnr	40
+26	37	d	55	qor	0	1	choekeey	ufrnr	10
+26	37	d	56		0	0	dsheol		37
+26	37	d	56	qor	0	0	dsheol	uf	7
+26	38	r	53		0	0	shdy		38
+26	38	r	54		0	2	qokeody	tnrmtlgr	62
+26	38	r	54	qor	1	8		tfonrmtlgritlgridsnrltgralmr	16
+26	38	r	55		0	1	choekeey	rnr	41
+26	38	r	55	qor	0	1	choekeey	tfrnr	10
+26	38	r	56		0	0	dsheol		38
+26	38	r	56	qor	0	0	dsheol	tf	7
+26	39	v	53		0	0	shdy		39
+26	39	v	54		0	2	qokeody	snrmtlgr	62
+26	39	v	54	qor	1	8		sfonrmtlgritlgridsnrltgralmr	16
+26	39	v	55		0	1	choekeey	rnr	42
+26	39	v	55	qor	0	1	choekeey	sfrnr	10
+26	39	v	56		0	0	dsheol		39
+26	39	v	56	qor	0	0	dsheol	sf	7
+26	40	x	53		0	0	shdy		40
+26	40	x	54		0	2	qokeody	rnrmtlgr	62
+26	40	x	54	qor	1	8		rfonrmtlgritlgridsnrltgralmr	16
+26	40	x	55		0	0	ykeeody		40
+26	40	x	55	qor	0	1	choekeey	rfrnr	10
+26	40	x	56		0	0	dsheol		40
+26	40	x	56	qor	0	0	dsheol	rf	7
+26	41	k	53		0	0	shdy		41
+26	41	k	54		0	2	qokeody	onrmtlgr	62
+26	41	k	54	qor	1	8		ofonrmtlgritlgridsnrltgralmr	16
+26	41	k	55		0	1	choekeey	rnr	44
+26	41	k	55	qor	0	1	choekeey	ofrnr	10
+26	41	k	56		0	0	dsheol		41
+26	41	k	56	qor	0	0	dsheol	of	7
+26	42	m	53		0	0	shdy		42
+26	42	m	54		0	2	qokeody	nnrmtlgr	62
+26	42	m	54	qor	1	8		nfonrmtlgritlgridsnrltgralmr	16
+26	42	m	55		0	1	choekeey	rnr	45
+26	42	m	55	qor	0	1	choekeey	nfrnr	10
+26	42	m	56		0	0	dsheol		42
+26	42	m	56	qor	0	0	dsheol	nf	7
+26	43	p	53		0	0	shdy		43
+26	43	p	54		0	2	qokeody	mnrmtlgr	62
+26	43	p	54	qor	1	8		mfonrmtlgritlgridsnrltgralmr	16
+26	43	p	55		0	1	choekeey	rnr	46
+26	43	p	55	qor	0	1	choekeey	mfrnr	10
+26	43	p	56		0	0	dsheol		43
+26	43	p	56	qor	0	0	dsheol	mf	7
+26	44	@169;v	53		0	0	shdy		44
+26	44	@169;v	54		0	2	qokeody	lnrmtlgr	62
+26	44	@169;v	54	qor	1	8		lfonrmtlgritlgridsnrltgralmr	16
+26	44	@169;v	55		0	1	choekeey	rnr	47
+26	44	@169;v	55	qor	0	1	choekeey	lfrnr	10
+26	44	@169;v	56		0	0	dsheol		44
+26	44	@169;v	56	qor	0	0	dsheol	lf	7
+26	45	t	53		0	0	shdy		45
+26	45	t	54		0	2	qokeody	inrmtlgr	62
+26	45	t	54	qor	1	8		ifonrmtlgritlgridsnrltgralmr	16
+26	45	t	55		0	1	choekeey	rnr	48
+26	45	t	55	qor	0	1	choekeey	ifrnr	10
+26	45	t	56		0	0	dsheol		45
+26	45	t	56	qor	0	0	dsheol	if	7
+26	46	s	53		0	0	shdy		46
+26	46	s	54		0	2	qokeody	hnrmtlgr	62
+26	46	s	54	qor	1	8		hfonrmtlgritlgridsnrltgralmr	16
+26	46	s	55		0	0	ykeeody		46
+26	46	s	55	qor	0	1	choekeey	hfrnr	10
+26	46	s	56		0	0	dsheol		46
+26	46	s	56	qor	0	0	dsheol	hf	7
+26	47	@170;	53		0	0	shdy		47
+26	47	@170;	54		0	2	qokeody	gnrmtlgr	62
+26	47	@170;	54	qor	1	8		gfonrmtlgritlgridsnrltgralmr	16
+26	47	@170;	55		0	1	choekeey	rnr	50
+26	47	@170;	55	qor	0	1	choekeey	gfrnr	10
+26	47	@170;	56		0	0	dsheol		47
+26	47	@170;	56	qor	0	0	dsheol	gf	7
+26	48	@171;	53		0	0	shdy		48
+26	48	@171;	54		0	2	qokeody	fnrmtlgr	62
+26	48	@171;	54	qor	1	8		ffonrmtlgritlgridsnrltgralmr	16
+26	48	@171;	55		0	1	choekeey	rnr	51
+26	48	@171;	55	qor	0	1	choekeey	ffrnr	10
+26	48	@171;	56		0	0	dsheol		48
+26	48	@171;	56	qor	0	0	dsheol	ff	7
+26	49	y	53		0	0	shdy		49
+26	49	y	54		0	2	qokeody	enrmtlgr	62
+26	49	y	54	qor	1	8		efonrmtlgritlgridsnrltgralmr	16
+26	49	y	55		0	1	choekeey	rnr	52
+26	49	y	55	qor	0	1	choekeey	efrnr	10
+26	49	y	56		0	0	dsheol		49
+26	49	y	56	qor	0	0	dsheol	ef	7
+26	50	e	53		0	0	shdy		50
+26	50	e	54		0	2	qokeody	dnrmtlgr	62
+26	50	e	54	qor	1	8		dfonrmtlgritlgridsnrltgralmr	16
+26	50	e	55		0	0	ykeeody		50
+26	50	e	55	qor	0	1	choekeey	dfrnr	10
+26	50	e	56		0	0	dsheol		50
+26	50	e	56	qor	0	0	dsheol	df	7
+26	51	@172;	53		0	0	shdy		51
+26	51	@172;	54		0	2	qokeody	cnrmtlgr	62
+26	51	@172;	54	qor	1	8		cfonrmtlgritlgridsnrltgralmr	16
+26	51	@172;	55		0	1	choekeey	rnr	54
+26	51	@172;	55	qor	0	1	choekeey	cfrnr	10
+26	51	@172;	56		0	0	dsheol		51
+26	51	@172;	56	qor	0	0	dsheol	cf	7
+26	52	o	53		0	0	shdy		52
+26	52	o	54		0	2	qokeody	bnrmtlgr	62
+26	52	o	54	qor	1	8		bfonrmtlgritlgridsnrltgralmr	16
+26	52	o	55		0	1	choekeey	rnr	55
+26	52	o	55	qor	0	1	choekeey	bfrnr	10
+26	52	o	56		0	0	dsheol		52
+26	52	o	56	qor	0	0	dsheol	bf	7
+26	53	l	53		0	0	shdy		53
+26	53	l	54		0	2	qokeody	anrmtlgr	62
+26	53	l	54	qor	1	8		afonrmtlgritlgridsnrltgralmr	16
+26	53	l	55		0	1	choekeey	rnr	56
+26	53	l	55	qor	0	1	choekeey	afrnr	10
+26	53	l	56		0	0	dsheol		53
+26	53	l	56	qor	0	0	dsheol	af	7
+26	54	d	53		0	0	shdy		54
+26	54	d	54		0	2	qokeody	unrmtlgr	11
+26	54	d	54	qor	1	8		ufonrmtlgritlgridsnrltgralmr	33
+26	54	d	55		0	1	choekeey	rnr	57
+26	54	d	55	qor	0	1	choekeey	ufrnr	27
+26	54	d	56		0	0	dsheol		54
+26	54	d	56	qor	0	0	dsheol	uf	24
+26	55	r	53		0	0	shdy		55
+26	55	r	54		0	2	qokeody	tnrmtlgr	11
+26	55	r	54	qor	1	8		tfonrmtlgritlgridsnrltgralmr	33
+26	55	r	55		0	1	choekeey	rnr	58
+26	55	r	55	qor	0	1	choekeey	tfrnr	27
+26	55	r	56		0	0	dsheol		55
+26	55	r	56	qor	0	0	dsheol	tf	24
+26	56	v	53		0	0	shdy		56
+26	56	v	54		0	2	qokeody	snrmtlgr	11
+26	56	v	54	qor	1	8		sfonrmtlgritlgridsnrltgralmr	33
+26	56	v	55		0	1	choekeey	rnr	59
+26	56	v	55	qor	0	1	choekeey	sfrnr	27
+26	56	v	56		0	0	dsheol		56
+26	56	v	56	qor	0	0	dsheol	sf	24
+26	57	x	53		0	0	shdy		57
+26	57	x	54		0	2	qokeody	rnrmtlgr	11
+26	57	x	54	qor	1	8		rfonrmtlgritlgridsnrltgralmr	33
+26	57	x	55		0	0	ykeeody		57
+26	57	x	55	qor	0	1	choekeey	rfrnr	27
+26	57	x	56		0	0	dsheol		57
+26	57	x	56	qor	0	0	dsheol	rf	24
+26	58	k	53		0	0	shdy		58
+26	58	k	54		0	2	qokeody	onrmtlgr	11
+26	58	k	54	qor	1	8		ofonrmtlgritlgridsnrltgralmr	33
+26	58	k	55		0	1	choekeey	rnr	61
+26	58	k	55	qor	0	1	choekeey	ofrnr	27
+26	58	k	56		0	0	dsheol		58
+26	58	k	56	qor	0	0	dsheol	of	24
+26	59	m	53		0	0	shdy		59
+26	59	m	54		0	2	qokeody	nnrmtlgr	11
+26	59	m	54	qor	1	8		nfonrmtlgritlgridsnrltgralmr	33
+26	59	m	55		0	1	choekeey	rnr	62
+26	59	m	55	qor	0	1	choekeey	nfrnr	27
+26	59	m	56		0	0	dsheol		59
+26	59	m	56	qor	0	0	dsheol	nf	24
+26	60	p	53		0	0	shdy		60
+26	60	p	54		0	2	qokeody	mnrmtlgr	11
+26	60	p	54	qor	1	8		mfonrmtlgritlgridsnrltgralmr	33
+26	60	p	55		0	1	choekeey	rnr	63
+26	60	p	55	qor	0	1	choekeey	mfrnr	27
+26	60	p	56		0	0	dsheol		60
+26	60	p	56	qor	0	0	dsheol	mf	24
+26	61	@169;v	53		0	0	shdy		61
+26	61	@169;v	54		0	2	qokeody	lnrmtlgr	11
+26	61	@169;v	54	qor	1	8		lfonrmtlgritlgridsnrltgralmr	33
+26	61	@169;v	55		0	1	choekeey	rnr	64
+26	61	@169;v	55	qor	0	1	choekeey	lfrnr	27
+26	61	@169;v	56		0	0	dsheol		61
+26	61	@169;v	56	qor	0	0	dsheol	lf	24
+26	62	t	53		0	0	shdy		62
+26	62	t	54		0	0	qokeeody		62
+26	62	t	54	qor	0	-1	qor		62
+26	62	t	55		0	1	choekeey	rnr	65
+26	62	t	55	qor	0	-1	qor		62
+26	62	t	56		0	0	dsheol		62
+26	62	t	56	qor	0	-1	qor		62
+26	63	s	53		0	0	shdy		63
+26	63	s	54		0	2	qokeody	hnrmtlgr	11
+26	63	s	54	qor	1	8		hfonrmtlgritlgridsnrltgralmr	33
+26	63	s	55		0	0	ykeeody		63
+26	63	s	55	qor	0	1	choekeey	hfrnr	27
+26	63	s	56		0	0	dsheol		63
+26	63	s	56	qor	0	0	dsheol	hf	24
+26	64	@170;	53		0	0	shdy		64
+26	64	@170;	54		0	2	qokeody	gnrmtlgr	11
+26	64	@170;	54	qor	1	8		gfonrmtlgritlgridsnrltgralmr	33
+26	64	@170;	55		0	1	choekeey	rnr	67
+26	64	@170;	55	qor	0	1	choekeey	gfrnr	27
+26	64	@170;	56		0	0	dsheol		64
+26	64	@170;	56	qor	0	0	dsheol	gf	24
+26	65	@171;	53		0	0	shdy		65
+26	65	@171;	54		0	2	qokeody	fnrmtlgr	11
+26	65	@171;	54	qor	1	8		ffonrmtlgritlgridsnrltgralmr	33
+26	65	@171;	55		0	1	choekeey	rnr	68
+26	65	@171;	55	qor	0	1	choekeey	ffrnr	27
+26	65	@171;	56		0	0	dsheol		65
+26	65	@171;	56	qor	0	0	dsheol	ff	24
+26	66	y	53		0	0	shdy		66
+26	66	y	54		0	2	qokeody	enrmtlgr	11
+26	66	y	54	qor	1	8		efonrmtlgritlgridsnrltgralmr	33
+26	66	y	55		0	1	choekeey	rnr	1
+26	66	y	55	qor	0	1	choekeey	efrnr	27
+26	66	y	56		0	0	dsheol		66
+26	66	y	56	qor	0	0	dsheol	ef	24
+26	67	e	53		0	0	shdy		67
+26	67	e	54		0	2	qokeody	dnrmtlgr	11
+26	67	e	54	qor	1	8		dfonrmtlgritlgridsnrltgralmr	33
+26	67	e	55		0	0	ykeeody		67
+26	67	e	55	qor	0	1	choekeey	dfrnr	27
+26	67	e	56		0	0	dsheol		67
+26	67	e	56	qor	0	0	dsheol	df	24
+26	68	@172;	53		0	0	shdy		68
+26	68	@172;	54		0	2	qokeody	cnrmtlgr	11
+26	68	@172;	54	qor	1	8		cfonrmtlgritlgridsnrltgralmr	33
+26	68	@172;	55		0	1	choekeey	rnr	3
+26	68	@172;	55	qor	0	1	choekeey	cfrnr	27
+26	68	@172;	56		0	0	dsheol		68
+26	68	@172;	56	qor	0	0	dsheol	cf	24
+28	1	o	53		0	0	shdy		1
+28	1	o	54		1	8		aeeimdeimieimidoeeimiaemaitr	47
+28	1	o	54	qor	0	-1	qor		1
+28	1	o	55		0	6	chctho	raeeimuieaeeriaeimueaeimdeermar	18
+28	1	o	55	qor	0	-1	qor		1
+28	1	o	56		0	0	dsheol		1
+28	1	o	56	qor	0	-1	qor		1
+28	2	l	53		0	0	shdy		2
+28	2	l	54		0	2	qokeody	ueeimdeim	10
+28	2	l	54	qor	0	-1	qor		2
+28	2	l	55		0	0	ykeeody		2
+28	2	l	55	qor	0	-1	qor		2
+28	2	l	56		0	0	dsheol		2
+28	2	l	56	qor	0	-1	qor		2
+28	3	d	53		0	0	shdy		3
+28	3	d	54		0	2	qokeody	teeimdeim	10
+28	3	d	54	qor	0	-1	qor		3
+28	3	d	55		0	1	choekeey	raeeim	14
+28	3	d	55	qor	0	-1	qor		3
+28	3	d	56		0	0	dsheol		3
+28	3	d	56	qor	0	-1	qor		3
+28	4	r	53		0	0	shdy		4
+28	4	r	54		0	2	qokeody	seeimdeim	10
+28	4	r	54	qor	0	-1	qor		4
+28	4	r	55		0	0	ykeeody		4
+28	4	r	55	qor	0	-1	qor		4
+28	4	r	56		0	0	dsheol		4
+28	4	r	56	qor	0	-1	qor		4
+28	5	v	53		0	0	shdy		5
+28	5	v	54		0	2	qokeody	reeimdeim	10
+28	5	v	54	qor	0	-1	qor		5
+28	5	v	55		0	0	ykeeody		5
+28	5	v	55	qor	0	-1	qor		5
+28	5	v	56		0	0	dsheol		5
+28	5	v	56	qor	0	-1	qor		5
+28	6	x	53		0	0	shdy		6
+28	6	x	54		0	2	qokeody	oeeimdeim	10
+28	6	x	54	qor	0	-1	qor		6
+28	6	x	55		0	6	chctho	raeeimuieaeeriaeimueaeimteermar	35
+28	6	x	55	qor	0	-1	qor		6
+28	6	x	56		0	0	dsheol		6
+28	6	x	56	qor	0	-1	qor		6
+28	7	k	53		0	0	shdy		7
+28	7	k	54		0	2	qokeody	neeimdeim	10
+28	7	k	54	qor	0	-1	qor		7
+28	7	k	55		0	6	chctho	raeeimuieaeeriaeimueaeimseermar	35
+28	7	k	55	qor	0	-1	qor		7
+28	7	k	56		0	0	dsheol		7
+28	7	k	56	qor	0	-1	qor		7
+28	8	m	53		0	0	shdy		8
+28	8	m	54		0	2	qokeody	meeimdeim	10
+28	8	m	54	qor	0	-1	qor		8
+28	8	m	55		0	0	ykeeody		8
+28	8	m	55	qor	0	-1	qor		8
+28	8	m	56		0	0	dsheol		8
+28	8	m	56	qor	0	-1	qor		8
+28	9	f	53		0	0	shdy		9
+28	9	f	54		0	2	qokeody	leeimdeim	10
+28	9	f	54	qor	0	-1	qor		9
+28	9	f	55		0	6	chctho	raeeimuieaeeriaeimueaeimoeermar	35
+28	9	f	55	qor	0	-1	qor		9
+28	9	f	56		0	0	dsheol		9
+28	9	f	56	qor	0	-1	qor		9
+28	10	@169;v	53		0	0	shdy		10
+28	10	@169;v	54		0	0	qokeeody		10
+28	10	@169;v	54	qor	0	-1	qor		10
+28	10	@169;v	55		0	1	choekeey	raeeim	21
+28	10	@169;v	55	qor	0	-1	qor		10
+28	10	@169;v	56		0	0	dsheol		10
+28	10	@169;v	56	qor	0	-1	qor		10
+28	11	t	53		0	0	shdy		11
+28	11	t	54		0	2	qokeody	heeimdeim	10
+28	11	t	54	qor	0	-1	qor		11
+28	11	t	55		0	0	ykeeody		11
+28	11	t	55	qor	0	-1	qor		11
+28	11	t	56		0	0	dsheol		11
+28	11	t	56	qor	0	-1	qor		11
+28	12	s	53		0	0	shdy		12
+28	12	s	54		0	2	qokeody	geeimdeim	10
+28	12	s	54	qor	0	-1	qor		12
+28	12	s	55		0	6	chctho	raeeimuieaeeriaeimueaeimleermar	35
+28	12	s	55	qor	0	-1	qor		12
+28	12	s	56		0	0	dsheol		12
+28	12	s	56	qor	0	-1	qor		12
+28	13	@170;	53		0	0	shdy		13
+28	13	@170;	54		0	2	qokeody	feeimdeim	10
+28	13	@170;	54	qor	0	-1	qor		13
+28	13	@170;	55		0	2	okeody	raeeimuieaeer	46
+28	13	@170;	55	qor	0	-1	qor		13
+28	13	@170;	56		0	0	dsheol		13
+28	13	@170;	56	qor	0	-1	qor		13
+28	14	@171;	53		0	0	shdy		14
+28	14	@171;	54		0	2	qokeody	eeeimdeim	10
+28	14	@171;	54	qor	0	-1	qor		14
+28	14	@171;	55		0	3	chekeody	raeeimuieaeeriaeim	14
+28	14	@171;	55	qor	0	-1	qor		14
+28	14	@171;	56		0	0	dsheol		14
+28	14	@171;	56	qor	0	-1	qor		14
+28	15	y	53		0	0	shdy		15
+28	15	y	54		0	2	qokeody	deeimdeim	10
+28	15	y	54	qor	0	-1	qor		15
+28	15	y	55		0	6	chctho	raeeimuieaeeriaeimueaeimgeermar	35
+28	15	y	55	qor	0	-1	qor		15
+28	15	y	56		0	0	dsheol		15
+28	15	y	56	qor	0	-1	qor		15
+28	16	e	53		0	0	shdy		16
+28	16	e	54		0	2	qokeody	ceeimdeim	10
+28	16	e	54	qor	0	-1	qor		16
+28	16	e	55		0	0	ykeeody		16
+28	16	e	55	qor	0	-1	qor		16
+28	16	e	56		0	0	dsheol		16
+28	16	e	56	qor	0	-1	qor		16
+28	17	@172;	53		0	0	shdy		17
+28	17	@172;	54		0	2	qokeody	beeimdeim	10
+28	17	@172;	54	qor	0	-1	qor		17
+28	17	@172;	55		0	1	choekeey	raeeim	28
+28	17	@172;	55	qor	0	-1	qor		17
+28	17	@172;	56		0	0	dsheol		17
+28	17	@172;	56	qor	0	-1	qor		17
+28	18	o	53		0	0	shdy		18
+28	18	o	54		0	2	qokeody	aeeimdeim	10
+28	18	o	54	qor	0	-1	qor		18
+28	18	o	55		0	6	chctho	raeeimuieaeeriaeimueaeimdeermar	35
+28	18	o	55	qor	0	-1	qor		18
+28	18	o	56		0	0	dsheol		18
+28	18	o	56	qor	0	-1	qor		18
+28	19	l	53		0	0	shdy		19
+28	19	l	54		0	2	qokeody	ueeimdeim	27
+28	19	l	54	qor	0	-1	qor		19
+28	19	l	55		0	0	ykeeody		19
+28	19	l	55	qor	0	-1	qor		19
+28	19	l	56		0	0	dsheol		19
+28	19	l	56	qor	0	-1	qor		19
+28	20	d	53		0	0	shdy		20
+28	20	d	54		0	2	qokeody	teeimdeim	27
+28	20	d	54	qor	0	-1	qor		20
+28	20	d	55		0	1	choekeey	raeeim	31
+28	20	d	55	qor	0	-1	qor		20
+28	20	d	56		0	0	dsheol		20
+28	20	d	56	qor	0	-1	qor		20
+28	21	r	53		0	0	shdy		21
+28	21	r	54		0	2	qokeody	seeimdeim	27
+28	21	r	54	qor	0	-1	qor		21
+28	21	r	55		0	0	ykeeody		21
+28	21	r	55	qor	0	-1	qor		21
+28	21	r	56		0	0	dsheol		21
+28	21	r	56	qor	0	-1	qor		21
+28	22	v	53		0	0	shdy		22
+28	22	v	54		0	2	qokeody	reeimdeim	27
+28	22	v	54	qor	0	-1	qor		22
+28	22	v	55		0	0	ykeeody		22
+28	22	v	55	qor	0	-1	qor		22
+28	22	v	56		0	0	dsheol		22
+28	22	v	56	qor	0	-1	qor		22
+28	23	x	53		0	0	shdy		23
+28	23	x	54		0	2	qokeody	oeeimdeim	27
+28	23	x	54	qor	0	-1	qor		23
+28	23	x	55		0	6	chctho	raeeimuieaeeriaeimueaeimteermar	52
+28	23	x	55	qor	0	-1	qor		23
+28	23	x	56		0	0	dsheol		23
+28	23	x	56	qor	0	-1	qor		23
+28	24	k	53		0	0	shdy		24
+28	24	k	54		0	2	qokeody	neeimdeim	27
+28	24	k	54	qor	0	-1	qor		24
+28	24	k	55		0	6	chctho	raeeimuieaeeriaeimueaeimseermar	52
+28	24	k	55	qor	0	-1	qor		24
+28	24	k	56		0	0	dsheol		24
+28	24	k	56	qor	0	-1	qor		24
+28	25	m	53		0	0	shdy		25
+28	25	m	54		0	2	qokeody	meeimdeim	27
+28	25	m	54	qor	0	-1	qor		25
+28	25	m	55		0	0	ykeeody		25
+28	25	m	55	qor	0	-1	qor		25
+28	25	m	56		0	0	dsheol		25
+28	25	m	56	qor	0	-1	qor		25
+28	26	f	53		0	0	shdy		26
+28	26	f	54		0	2	qokeody	leeimdeim	27
+28	26	f	54	qor	0	-1	qor		26
+28	26	f	55		0	6	chctho	raeeimuieaeeriaeimueaeimoeermar	52
+28	26	f	55	qor	0	-1	qor		26
+28	26	f	56		0	0	dsheol		26
+28	26	f	56	qor	0	-1	qor		26
+28	27	@169;v	53		0	0	shdy		27
+28	27	@169;v	54		0	0	qokeeody		27
+28	27	@169;v	54	qor	0	-1	qor		27
+28	27	@169;v	55		0	1	choekeey	raeeim	38
+28	27	@169;v	55	qor	0	-1	qor		27
+28	27	@169;v	56		0	0	dsheol		27
+28	27	@169;v	56	qor	0	-1	qor		27
+28	28	t	53		0	0	shdy		28
+28	28	t	54		0	2	qokeody	heeimdeim	27
+28	28	t	54	qor	0	-1	qor		28
+28	28	t	55		0	0	ykeeody		28
+28	28	t	55	qor	0	-1	qor		28
+28	28	t	56		0	0	dsheol		28
+28	28	t	56	qor	0	-1	qor		28
+28	29	s	53		0	0	shdy		29
+28	29	s	54		0	2	qokeody	geeimdeim	27
+28	29	s	54	qor	0	-1	qor		29
+28	29	s	55		0	6	chctho	raeeimuieaeeriaeimueaeimleermar	52
+28	29	s	55	qor	0	-1	qor		29
+28	29	s	56		0	0	dsheol		29
+28	29	s	56	qor	0	-1	qor		29
+28	30	@170;	53		0	0	shdy		30
+28	30	@170;	54		0	2	qokeody	feeimdeim	27
+28	30	@170;	54	qor	0	-1	qor		30
+28	30	@170;	55		0	2	okeody	raeeimuieaeer	63
+28	30	@170;	55	qor	0	-1	qor		30
+28	30	@170;	56		0	0	dsheol		30
+28	30	@170;	56	qor	0	-1	qor		30
+28	31	@171;	53		0	0	shdy		31
+28	31	@171;	54		0	2	qokeody	eeeimdeim	27
+28	31	@171;	54	qor	0	-1	qor		31
+28	31	@171;	55		0	3	chekeody	raeeimuieaeeriaeim	31
+28	31	@171;	55	qor	0	-1	qor		31
+28	31	@171;	56		0	0	dsheol		31
+28	31	@171;	56	qor	0	-1	qor		31
+28	32	y	53		0	0	shdy		32
+28	32	y	54		0	2	qokeody	deeimdeim	27
+28	32	y	54	qor	0	-1	qor		32
+28	32	y	55		0	6	chctho	raeeimuieaeeriaeimueaeimgeermar	52
+28	32	y	55	qor	0	-1	qor		32
+28	32	y	56		0	0	dsheol		32
+28	32	y	56	qor	0	-1	qor		32
+28	33	e	53		0	0	shdy		33
+28	33	e	54		0	2	qokeody	ceeimdeim	27
+28	33	e	54	qor	0	-1	qor		33
+28	33	e	55		0	0	ykeeody		33
+28	33	e	55	qor	0	-1	qor		33
+28	33	e	56		0	0	dsheol		33
+28	33	e	56	qor	0	-1	qor		33
+28	34	@172;	53		0	0	shdy		34
+28	34	@172;	54		0	2	qokeody	beeimdeim	27
+28	34	@172;	54	qor	0	-1	qor		34
+28	34	@172;	55		0	1	choekeey	raeeim	45
+28	34	@172;	55	qor	0	-1	qor		34
+28	34	@172;	56		0	0	dsheol		34
+28	34	@172;	56	qor	0	-1	qor		34
+28	35	o	53		0	0	shdy		35
+28	35	o	54		0	2	qokeody	aeeimdeim	27
+28	35	o	54	qor	0	-1	qor		35
+28	35	o	55		0	6	chctho	raeeimuieaeeriaeimueaeimdeermar	52
+28	35	o	55	qor	0	-1	qor		35
+28	35	o	56		0	0	dsheol		35
+28	35	o	56	qor	0	-1	qor		35
+28	36	l	53		0	0	shdy		36
+28	36	l	54		1	8		ueeimdeimieimihdeeeimiaemaitr	30
+28	36	l	54	qor	0	-1	qor		36
+28	36	l	55		0	0	ykeeody		36
+28	36	l	55	qor	0	-1	qor		36
+28	36	l	56		0	0	dsheol		36
+28	36	l	56	qor	0	-1	qor		36
+28	37	d	53		0	0	shdy		37
+28	37	d	54		1	8		teeimdeimieimihdeeeimiaemaitr	30
+28	37	d	54	qor	0	-1	qor		37
+28	37	d	55		0	1	choekeey	raeeim	48
+28	37	d	55	qor	0	-1	qor		37
+28	37	d	56		0	0	dsheol		37
+28	37	d	56	qor	0	-1	qor		37
+28	38	r	53		0	0	shdy		38
+28	38	r	54		1	8		seeimdeimieimihdeeeimiaemaitr	30
+28	38	r	54	qor	0	-1	qor		38
+28	38	r	55		0	0	ykeeody		38
+28	38	r	55	qor	0	-1	qor		38
+28	38	r	56		0	0	dsheol		38
+28	38	r	56	qor	0	-1	qor		38
+28	39	v	53		0	0	shdy		39
+28	39	v	54		1	8		reeimdeimieimihdeeeimiaemaitr	30
+28	39	v	54	qor	0	-1	qor		39
+28	39	v	55		0	0	ykeeody		39
+28	39	v	55	qor	0	-1	qor		39
+28	39	v	56		0	0	dsheol		39
+28	39	v	56	qor	0	-1	qor		39
+28	40	x	53		0	0	shdy		40
+28	40	x	54		1	8		oeeimdeimieimihdeeeimiaemaitr	30
+28	40	x	54	qor	0	-1	qor		40
+28	40	x	55		0	6	chctho	raeeimuieaeeriaeimueaeimteermar	1
+28	40	x	55	qor	0	-1	qor		40
+28	40	x	56		0	0	dsheol		40
+28	40	x	56	qor	0	-1	qor		40
+28	41	k	53		0	0	shdy		41
+28	41	k	54		1	8		neeimdeimieimihdeeeimiaemaitr	30
+28	41	k	54	qor	0	-1	qor		41
+28	41	k	55		0	6	chctho	raeeimuieaeeriaeimueaeimseermar	1
+28	41	k	55	qor	0	-1	qor		41
+28	41	k	56		0	0	dsheol		41
+28	41	k	56	qor	0	-1	qor		41
+28	42	m	53		0	0	shdy		42
+28	42	m	54		1	8		meeimdeimieimihdeeeimiaemaitr	30
+28	42	m	54	qor	0	-1	qor		42
+28	42	m	55		0	0	ykeeody		42
+28	42	m	55	qor	0	-1	qor		42
+28	42	m	56		0	0	dsheol		42
+28	42	m	56	qor	0	-1	qor		42
+28	43	p	53		0	0	shdy		43
+28	43	p	54		1	8		leeimdeimieimihdeeeimiaemaitr	30
+28	43	p	54	qor	0	-1	qor		43
+28	43	p	55		0	6	chctho	raeeimuieaeeriaeimueaeimoeermar	1
+28	43	p	55	qor	0	-1	qor		43
+28	43	p	56		0	0	dsheol		43
+28	43	p	56	qor	0	-1	qor		43
+28	44	@169;v	53		0	0	shdy		44
+28	44	@169;v	54		1	8		ieeimdeimieimihdeeeimiaemaitr	30
+28	44	@169;v	54	qor	0	-1	qor		44
+28	44	@169;v	55		0	1	choekeey	raeeim	55
+28	44	@169;v	55	qor	0	-1	qor		44
+28	44	@169;v	56		0	0	dsheol		44
+28	44	@169;v	56	qor	0	-1	qor		44
+28	45	t	53		0	0	shdy		45
+28	45	t	54		1	8		heeimdeimieimihdeeeimiaemaitr	30
+28	45	t	54	qor	0	-1	qor		45
+28	45	t	55		0	0	ykeeody		45
+28	45	t	55	qor	0	-1	qor		45
+28	45	t	56		0	0	dsheol		45
+28	45	t	56	qor	0	-1	qor		45
+28	46	s	53		0	0	shdy		46
+28	46	s	54		1	8		geeimdeimieimihdeeeimiaemaitr	30
+28	46	s	54	qor	0	-1	qor		46
+28	46	s	55		0	6	chctho	raeeimuieaeeriaeimueaeimleermar	1
+28	46	s	55	qor	0	-1	qor		46
+28	46	s	56		0	0	dsheol		46
+28	46	s	56	qor	0	-1	qor		46
+28	47	@170;	53		0	0	shdy		47
+28	47	@170;	54		1	8		feeimdeimieimihdeeeimiaemaitr	30
+28	47	@170;	54	qor	0	-1	qor		47
+28	47	@170;	55		0	2	okeody	raeeimuieaeer	12
+28	47	@170;	55	qor	0	-1	qor		47
+28	47	@170;	56		0	0	dsheol		47
+28	47	@170;	56	qor	0	-1	qor		47
+28	48	@171;	53		0	0	shdy		48
+28	48	@171;	54		1	8		eeeimdeimieimihdeeeimiaemaitr	30
+28	48	@171;	54	qor	0	-1	qor		48
+28	48	@171;	55		0	3	chekeody	raeeimuieaeeriaeim	48
+28	48	@171;	55	qor	0	-1	qor		48
+28	48	@171;	56		0	0	dsheol		48
+28	48	@171;	56	qor	0	-1	qor		48
+28	49	y	53		0	0	shdy		49
+28	49	y	54		1	8		deeimdeimieimihdeeeimiaemaitr	30
+28	49	y	54	qor	0	-1	qor		49
+28	49	y	55		0	6	chctho	raeeimuieaeeriaeimueaeimgeermar	1
+28	49	y	55	qor	0	-1	qor		49
+28	49	y	56		0	0	dsheol		49
+28	49	y	56	qor	0	-1	qor		49
+28	50	e	53		0	0	shdy		50
+28	50	e	54		1	8		ceeimdeimieimihdeeeimiaemaitr	30
+28	50	e	54	qor	0	-1	qor		50
+28	50	e	55		0	0	ykeeody		50
+28	50	e	55	qor	0	-1	qor		50
+28	50	e	56		0	0	dsheol		50
+28	50	e	56	qor	0	-1	qor		50
+28	51	@172;	53		0	0	shdy		51
+28	51	@172;	54		1	8		beeimdeimieimihdeeeimiaemaitr	30
+28	51	@172;	54	qor	0	-1	qor		51
+28	51	@172;	55		0	1	choekeey	raeeim	62
+28	51	@172;	55	qor	0	-1	qor		51
+28	51	@172;	56		0	0	dsheol		51
+28	51	@172;	56	qor	0	-1	qor		51
+28	52	o	53		0	0	shdy		52
+28	52	o	54		1	8		aeeimdeimieimihdeeeimiaemaitr	30
+28	52	o	54	qor	0	-1	qor		52
+28	52	o	55		0	6	chctho	raeeimuieaeeriaeimueaeimdeermar	1
+28	52	o	55	qor	0	-1	qor		52
+28	52	o	56		0	0	dsheol		52
+28	52	o	56	qor	0	-1	qor		52
+28	53	l	53		0	0	shdy		53
+28	53	l	54		1	8		ueeimdeimieimidoeeimiaemaitr	47
+28	53	l	54	qor	0	-1	qor		53
+28	53	l	55		0	0	ykeeody		53
+28	53	l	55	qor	0	-1	qor		53
+28	53	l	56		0	0	dsheol		53
+28	53	l	56	qor	0	-1	qor		53
+28	54	d	53		0	0	shdy		54
+28	54	d	54		1	8		teeimdeimieimidoeeimiaemaitr	47
+28	54	d	54	qor	0	-1	qor		54
+28	54	d	55		0	1	choekeey	raeeim	65
+28	54	d	55	qor	0	-1	qor		54
+28	54	d	56		0	0	dsheol		54
+28	54	d	56	qor	0	-1	qor		54
+28	55	r	53		0	0	shdy		55
+28	55	r	54		1	8		seeimdeimieimidoeeimiaemaitr	47
+28	55	r	54	qor	0	-1	qor		55
+28	55	r	55		0	0	ykeeody		55
+28	55	r	55	qor	0	-1	qor		55
+28	55	r	56		0	0	dsheol		55
+28	55	r	56	qor	0	-1	qor		55
+28	56	v	53		0	0	shdy		56
+28	56	v	54		1	8		reeimdeimieimidoeeimiaemaitr	47
+28	56	v	54	qor	0	-1	qor		56
+28	56	v	55		0	0	ykeeody		56
+28	56	v	55	qor	0	-1	qor		56
+28	56	v	56		0	0	dsheol		56
+28	56	v	56	qor	0	-1	qor		56
+28	57	x	53		0	0	shdy		57
+28	57	x	54		1	8		oeeimdeimieimidoeeimiaemaitr	47
+28	57	x	54	qor	0	-1	qor		57
+28	57	x	55		0	6	chctho	raeeimuieaeeriaeimueaeimteermar	18
+28	57	x	55	qor	0	-1	qor		57
+28	57	x	56		0	0	dsheol		57
+28	57	x	56	qor	0	-1	qor		57
+28	58	k	53		0	0	shdy		58
+28	58	k	54		1	8		neeimdeimieimidoeeimiaemaitr	47
+28	58	k	54	qor	0	-1	qor		58
+28	58	k	55		0	6	chctho	raeeimuieaeeriaeimueaeimseermar	18
+28	58	k	55	qor	0	-1	qor		58
+28	58	k	56		0	0	dsheol		58
+28	58	k	56	qor	0	-1	qor		58
+28	59	m	53		0	0	shdy		59
+28	59	m	54		1	8		meeimdeimieimidoeeimiaemaitr	47
+28	59	m	54	qor	0	-1	qor		59
+28	59	m	55		0	0	ykeeody		59
+28	59	m	55	qor	0	-1	qor		59
+28	59	m	56		0	0	dsheol		59
+28	59	m	56	qor	0	-1	qor		59
+28	60	p	53		0	0	shdy		60
+28	60	p	54		1	8		leeimdeimieimidoeeimiaemaitr	47
+28	60	p	54	qor	0	-1	qor		60
+28	60	p	55		0	6	chctho	raeeimuieaeeriaeimueaeimoeermar	18
+28	60	p	55	qor	0	-1	qor		60
+28	60	p	56		0	0	dsheol		60
+28	60	p	56	qor	0	-1	qor		60
+28	61	@169;v	53		0	0	shdy		61
+28	61	@169;v	54		1	8		ieeimdeimieimidoeeimiaemaitr	47
+28	61	@169;v	54	qor	0	-1	qor		61
+28	61	@169;v	55		0	1	choekeey	raeeim	4
+28	61	@169;v	55	qor	0	-1	qor		61
+28	61	@169;v	56		0	0	dsheol		61
+28	61	@169;v	56	qor	0	-1	qor		61
+28	62	t	53		0	0	shdy		62
+28	62	t	54		1	8		heeimdeimieimidoeeimiaemaitr	47
+28	62	t	54	qor	0	-1	qor		62
+28	62	t	55		0	0	ykeeody		62
+28	62	t	55	qor	0	-1	qor		62
+28	62	t	56		0	0	dsheol		62
+28	62	t	56	qor	0	-1	qor		62
+28	63	s	53		0	0	shdy		63
+28	63	s	54		1	8		geeimdeimieimidoeeimiaemaitr	47
+28	63	s	54	qor	0	-1	qor		63
+28	63	s	55		0	6	chctho	raeeimuieaeeriaeimueaeimleermar	18
+28	63	s	55	qor	0	-1	qor		63
+28	63	s	56		0	0	dsheol		63
+28	63	s	56	qor	0	-1	qor		63
+28	64	@170;	53		0	0	shdy		64
+28	64	@170;	54		1	8		feeimdeimieimidoeeimiaemaitr	47
+28	64	@170;	54	qor	0	-1	qor		64
+28	64	@170;	55		0	2	okeody	raeeimuieaeer	29
+28	64	@170;	55	qor	0	-1	qor		64
+28	64	@170;	56		0	0	dsheol		64
+28	64	@170;	56	qor	0	-1	qor		64
+28	65	@171;	53		0	0	shdy		65
+28	65	@171;	54		1	8		eeeimdeimieimidoeeimiaemaitr	47
+28	65	@171;	54	qor	0	-1	qor		65
+28	65	@171;	55		0	3	chekeody	raeeimuieaeeriaeim	65
+28	65	@171;	55	qor	0	-1	qor		65
+28	65	@171;	56		0	0	dsheol		65
+28	65	@171;	56	qor	0	-1	qor		65
+28	66	y	53		0	0	shdy		66
+28	66	y	54		1	8		deeimdeimieimidoeeimiaemaitr	47
+28	66	y	54	qor	0	-1	qor		66
+28	66	y	55		0	6	chctho	raeeimuieaeeriaeimueaeimgeermar	18
+28	66	y	55	qor	0	-1	qor		66
+28	66	y	56		0	0	dsheol		66
+28	66	y	56	qor	0	-1	qor		66
+28	67	e	53		0	0	shdy		67
+28	67	e	54		1	8		ceeimdeimieimidoeeimiaemaitr	47
+28	67	e	54	qor	0	-1	qor		67
+28	67	e	55		0	0	ykeeody		67
+28	67	e	55	qor	0	-1	qor		67
+28	67	e	56		0	0	dsheol		67
+28	67	e	56	qor	0	-1	qor		67
+28	68	@172;	53		0	0	shdy		68
+28	68	@172;	54		1	8		beeimdeimieimidoeeimiaemaitr	47
+28	68	@172;	54	qor	0	-1	qor		68
+28	68	@172;	55		0	1	choekeey	raeeim	11
+28	68	@172;	55	qor	0	-1	qor		68
+28	68	@172;	56		0	0	dsheol		68
+28	68	@172;	56	qor	0	-1	qor		68

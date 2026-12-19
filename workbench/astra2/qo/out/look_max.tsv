@@ -1,0 +1,17 @@
+variant	src	fold	tokens	covered	q	unknown_start_multiple	extra_pairs
+initial	zl	odd	16189	8315	1539	1413	0
+initial	zl	even	16145	8178	1478	1421	0
+initial	it	odd	16326	8151	1535	1275	0
+initial	it	even	16576	8156	1528	1313	0
+brief	zl	odd	16189	8417	1641	1469	0
+brief	zl	even	16145	8269	1570	1505	0
+brief	it	odd	16326	8255	1639	1340	0
+brief	it	even	16576	8244	1617	1403	0
+four	zl	odd	16189	8429	1653	1500	0
+four	zl	even	16145	8273	1573	1531	0
+four	it	odd	16326	8264	1648	1359	0
+four	it	even	16576	8253	1625	1425	0
+best	zl	odd	16189	8432	1656	1500	3
+best	zl	even	16145	8274	1574	1531	3
+best	it	odd	16326	8267	1651	1359	3
+best	it	even	16576	8254	1626	1425	3

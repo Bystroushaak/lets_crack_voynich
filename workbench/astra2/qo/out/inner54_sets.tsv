@@ -1,0 +1,46 @@
+length	prefix	used	long	terms	witness
+26	0	8	0	d dar k ke keeod o sheky y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeod|y o|ke|d|y k|o|dar|y
+27	0	8	0	ar d k ke keeod o sheky y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeod|y o|ke|d|y k|o|d|ar|y
+27	0	8	0	d dar k ke keeod o shek y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeod|y o|ke|d|y k|o|dar|y
+28	0	9	0	a d k ke keeod o r sheky y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeod|y o|ke|d|y k|o|d|a|r|y
+28	0	8	0	ar d k ke keeod o shek y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeod|y o|ke|d|y k|o|d|ar|y
+28	0	8	0	d dar k ke keeo o sheky y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeo|d|y o|ke|d|y k|o|dar|y
+28	0	8	0	d dar k ke keeod o she y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeod|y o|ke|d|y k|o|dar|y
+28	1	7	0	dar dy e k o sheky y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qokar sheky qok|e|e|o|dy o|k|e|dy k|o|dar|y
+29	0	9	0	a d k ke keeod o r shek y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeod|y o|ke|d|y k|o|d|a|r|y
+29	0	8	0	ar d k ke keeo o sheky y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeo|d|y o|ke|d|y k|o|d|ar|y
+29	0	8	0	ar d k ke keeod o she y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeod|y o|ke|d|y k|o|d|ar|y
+29	1	8	0	ar dar dy e k o sheky y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|ar sheky qok|e|e|o|dy o|k|e|dy k|o|dar|y
+29	0	8	0	d dar k ke keeo o shek y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeo|d|y o|ke|d|y k|o|dar|y
+29	1	7	0	dar dy e k o shek y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qokar shek|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+30	0	9	0	a d k ke keeo o r sheky y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|keeo|d|y o|ke|d|y k|o|d|a|r|y
+30	0	9	0	a d k ke keeod o r she y	qo|keeod|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeod|y o|ke|d|y k|o|d|a|r|y
+30	1	9	0	a dar dy e k o r sheky y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|a|r sheky qok|e|e|o|dy o|k|e|dy k|o|dar|y
+30	0	8	0	ar d k ke keeo o shek y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeo|d|y o|ke|d|y k|o|d|ar|y
+30	1	8	0	ar dar dy e k o shek y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|ar shek|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+30	0	8	0	d dar k ke kee o sheky y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|kee|o|d|y o|ke|d|y k|o|dar|y
+30	0	8	0	d dar k ke keeo o she y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeo|d|y o|ke|d|y k|o|dar|y
+30	1	7	0	dar dy e k o she y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qokar she|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+31	0	9	0	a d k ke keeo o r shek y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|keeo|d|y o|ke|d|y k|o|d|a|r|y
+31	1	9	0	a dar dy e k o r shek y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|a|r shek|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+31	0	8	0	ar d k ke kee o sheky y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|kee|o|d|y o|ke|d|y k|o|d|ar|y
+31	0	8	0	ar d k ke keeo o she y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeo|d|y o|ke|d|y k|o|d|ar|y
+31	1	8	0	ar dar dy e k o she y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|ar she|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+31	0	8	0	d dar k ke kee o shek y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|kee|o|d|y o|ke|d|y k|o|dar|y
+31	1	7	0	dar dy e k o sh y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qokar sh|e|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+32	0	9	0	a d k ke kee o r sheky y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar sheky qo|kee|o|d|y o|ke|d|y k|o|d|a|r|y
+32	0	9	0	a d k ke keeo o r she y	qo|keeo|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|keeo|d|y o|ke|d|y k|o|d|a|r|y
+32	1	9	0	a dar dy e k o r she y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|a|r she|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+32	0	8	0	ar d k ke kee o shek y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|kee|o|d|y o|ke|d|y k|o|d|ar|y
+32	1	8	0	ar dar dy e k o sh y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|ar sh|e|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+32	0	8	0	d dar k ke kee o she y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|kee|o|d|y o|ke|d|y k|o|dar|y
+33	0	9	0	a d k ke kee o r shek y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar shek|y qo|kee|o|d|y o|ke|d|y k|o|d|a|r|y
+33	1	9	0	a dar dy e k o r sh y	qok|e|e|o|dy qok|e|o|dy qok|e|o|dy qok|a|r sh|e|k|y qok|e|e|o|dy o|k|e|dy k|o|dar|y
+33	0	8	0	ar d k ke kee o she y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|kee|o|d|y o|ke|d|y k|o|d|ar|y
+33	0	7	0	d dar e k o sheky y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar sheky qok|e|e|o|d|y o|k|e|d|y k|o|dar|y
+34	0	9	0	a d k ke kee o r she y	qo|kee|o|d|y qo|ke|o|d|y qo|ke|o|d|y qokar she|k|y qo|kee|o|d|y o|ke|d|y k|o|d|a|r|y
+34	1	7	0	ar d e k o sheky y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar sheky qok|e|e|o|d|y o|k|e|d|y k|o|d|ar|y
+34	0	7	0	d dar e k o shek y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar shek|y qok|e|e|o|d|y o|k|e|d|y k|o|dar|y
+35	1	8	0	a d e k o r sheky y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar sheky qok|e|e|o|d|y o|k|e|d|y k|o|d|a|r|y
+35	1	7	0	ar d e k o shek y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar shek|y qok|e|e|o|d|y o|k|e|d|y k|o|d|ar|y
+35	0	7	0	d dar e k o she y	qok|e|e|o|d|y qok|e|o|d|y qok|e|o|d|y qokar she|k|y qok|e|e|o|d|y o|k|e|d|y k|o|dar|y

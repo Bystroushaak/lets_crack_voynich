@@ -1,0 +1,65 @@
+sample	pair	n	width	alphabet
+zl	a i	6239	21	c ch d e f g h i k l m n o p q r s sh t x y
+zl	a l	2168	18	a c ch d e f g k l o p q r s sh t x y
+zl	a r	2409	19	a c ch d e f g i k l o p q r s sh t x y
+zl	ch e	4663	17	a c ch d e f g i k l o p r s sh t y
+zl	ch o	2353	20	a c ch d e f g i k l m n o p q r s sh t y
+zl	d a	3658	17	a c ch d e g i k l m n o q r s t y
+zl	d y	5427	21	a c ch d e f g i k l m n o p q r s sh t x y
+zl	e d	4757	16	a c ch d e i k l o p q r s sh u y
+zl	e e	4623	22	a b c ch d e f g i k l m n o p q r s sh t u y
+zl	e o	2717	20	a c ch d e f g i j k l m o p q r s sh t y
+zl	e y	3431	18	a c ch d e f i k l m o p q r s sh t y
+zl	i i	4379	18	c ch d e g h i j k l m n o p r s t y
+zl	i n	4876	18	a c ch d e f g i k l o p q r s sh t y
+zl	k a	2854	13	ch d g h i k l m n o r s y
+zl	k e	3556	14	a c ch d e g i l n o r s sh y
+zl	o k	5553	15	a c ch d e g h i l o q r s sh y
+zl	o l	4563	21	a c ch d e f g i k l m n o p q r s sh t x y
+zl	o r	2185	18	a c ch d e f g i k l o p q r s sh t y
+zl	o t	3196	13	a c ch d e i k l o q s sh y
+zl	q o	5154	17	a c ch d e f i k l o p q r s sh t y
+zl	sh e	2423	16	a c ch d e f g k l o p q s sh t y
+zl	y o	2248	20	a c ch d e f g i k l m o p q r s sh t x y
+zl	y q	3395	9	a c e f k o p s y
+agreement	a i	4760	16	ch d f i k l m n o p r s sh t x y
+agreement	ch e	3652	16	a c ch d e f g k l o p r s sh t y
+agreement	d a	2831	12	c d g i k l m n o r s y
+agreement	d y	4089	18	a c ch d e f g k l m o p q r s sh t y
+agreement	e d	3846	14	a c ch d e k l o p q r s sh y
+agreement	e e	3561	17	a c ch d e f g k l n o p q s sh t y
+agreement	e o	2076	19	a c ch d e f g i k l m o p q r s sh t y
+agreement	e y	2421	17	a c ch d e f i k l o p q r s sh t y
+agreement	i i	3366	14	c ch d i k l m n o p r s t y
+agreement	i n	3489	16	a c ch d e f k l o p q r s sh t y
+agreement	k a	2170	12	ch d g i k l m n o r s y
+agreement	k e	2789	9	a ch d e o r s sh y
+agreement	o k	4483	12	a ch d e h i l o q s sh y
+agreement	o l	3489	21	a c ch d e f g i k l m n o p q r s sh t x y
+agreement	o t	2510	11	a ch d e i k l o s sh y
+agreement	q o	4220	17	a c ch d e f i k l o p q r s sh t y
+agreement	y q	2621	9	a c e f k o p s y
+it	a i	6245	19	c ch d e f i k l m n o p q r s sh t x y
+it	a l	2291	19	a c ch d e f g k l m o p q r s sh t x y
+it	a r	2539	20	a c ch d e f g i k l m o p q r s sh t x y
+it	ch e	4634	16	a c ch d e f g k l o p r s sh t y
+it	ch o	2438	20	a c ch d e f g i k l m n o p q r s sh t y
+it	d a	3660	17	a c ch d e g i k l m n o q r s sh y
+it	d y	5548	21	a c ch d e f g i k l m n o p q r s sh t x y
+it	e d	4767	15	a c ch d e i k l o p q r s sh y
+it	e e	4625	20	a c ch d e f g i k l m n o p q r s sh t y
+it	e o	2897	19	a c ch d e f g i k l m o p q r s sh t y
+it	e y	3498	17	a c ch d e f i k l o p q r s sh t y
+it	i i	4359	16	c ch d f i k l m n o p r s sh t y
+it	i n	4999	19	a c ch d e f g i k l m o p q r s sh t y
+it	k a	2828	13	ch d e g i k l m n o r s y
+it	k e	3529	15	a c ch d e g h k l m o r s sh y
+it	o d	2038	18	a c ch d e f g i k l m o p q r s sh y
+it	o k	5611	15	a c ch d e g h i l o q r s sh y
+it	o l	5090	21	a c ch d e f g i k l m n o p q r s sh t x y
+it	o r	2503	20	a c ch d e f g i k l m o p q r s sh t x y
+it	o t	3245	12	a ch d e i k l o q s sh y
+it	q o	5175	17	a c ch d e f i k l o p q r s sh t y
+it	sh e	2429	17	a c ch d e f g k l o p q r s sh t y
+it	y o	2287	19	a c ch d e f i k l m o p q r s sh t x y
+it	y q	3426	11	a c e f k l o p s t y

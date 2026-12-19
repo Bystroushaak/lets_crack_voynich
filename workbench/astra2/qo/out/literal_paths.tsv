@@ -1,0 +1,27 @@
+word	cuts	allowed	left	right
+qokeedy	qo|kee|dy	0	d|y	dy
+qokeedy	q|o|kee|dy	0	d|y	dy
+qokeedy	qo|ke|e|dy	0	d|y	dy
+qokeedy	qo|kee|d|y	0	k|e|e	kee
+qokeedy	qok|e|e|dy	0	d|y	dy
+qokeedy	q|o|ke|e|dy	0	d|y	dy
+qokeedy	q|o|kee|d|y	0	k|e|e	kee
+qokeedy	qo|k|e|e|dy	0	d|y	dy
+qokeedy	qo|ke|e|d|y	0	k|e	ke
+qokeedy	qok|e|e|d|y	1		
+qokeedy	q|o|k|e|e|dy	0	d|y	dy
+qokeedy	q|o|ke|e|d|y	0	k|e	ke
+qokeedy	qo|k|e|e|d|y	1		
+qokeedy	q|o|k|e|e|d|y	1		
+qoteedy	qo|tee|dy	0	d|y	dy
+qoteedy	q|o|tee|dy	0	d|y	dy
+qoteedy	qo|te|e|dy	0	d|y	dy
+qoteedy	qo|tee|d|y	0	t|e|e	tee
+qoteedy	q|o|te|e|dy	0	d|y	dy
+qoteedy	q|o|tee|d|y	0	t|e|e	tee
+qoteedy	qo|t|e|e|dy	0	d|y	dy
+qoteedy	qo|te|e|d|y	0	t|e	te
+qoteedy	q|o|t|e|e|dy	0	d|y	dy
+qoteedy	q|o|te|e|d|y	0	t|e	te
+qoteedy	qo|t|e|e|d|y	1		
+qoteedy	q|o|t|e|e|d|y	1		

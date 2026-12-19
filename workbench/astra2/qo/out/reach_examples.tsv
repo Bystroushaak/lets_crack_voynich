@@ -1,0 +1,1135 @@
+rule	kind	offset	d	tenths	word	possible	trace
+pair	fixed	0	1	161	qofol	3	4.15=q 1.1=of 2.13=o 3.9=l
+pair	fixed	0	1	162	qofol	3	4.15=q 1.1=of 2.13=o 3.9=l
+pair	fixed	0	1	363	qofol	1	3.5=q 4.9=o 1.11=f 2.17=o 3.12=l
+pair	fixed	0	1	434	qofol	1	3.6=q 4.10=o 1.1=fol
+pair	fixed	0	1	434	qofchedy	2	3.6=q 4.10=o 1.12=fch 2.9=e 3.1=d 4.3=y
+pair	fixed	0	1	435	qofol	1	3.6=q 4.10=o 1.1=fol
+pair	fixed	0	1	435	qofchedy	2	3.6=q 4.10=o 1.12=fch 2.9=e 3.1=d 4.3=y
+pair	fixed	0	1	436	qofol	1	3.6=q 4.10=o 1.1=fol
+pair	fixed	0	1	436	qofchedy	2	3.6=q 4.10=o 1.12=fch 2.9=e 3.1=d 4.3=y
+pair	fixed	0	1	637	qofol	1	3.10=q 4.13=o 1.5=fol
+pair	fixed	0	1	1034	qofol	1	3.16=q 4.12=o 1.12=fol
+pair	fixed	0	1	1476	qofol	1	2.9=q 3.3=o 4.3=fol
+pair	fixed	0	1	1477	qofol	1	2.9=q 3.3=o 4.3=fol
+pair	fixed	0	1	1978	qofol	1	2.17=q 3.12=o 4.12=fol
+pair	fixed	0	1	1979	qofol	1	2.17=q 3.12=o 4.12=fol
+pair	fixed	0	1	1980	qofol	1	2.17=q 3.12=o 4.12=fol
+pair	fixed	0	1	1981	qofol	1	2.17=q 3.12=o 4.12=fol
+pair	fixed	0	1	1982	qofol	1	2.17=q 3.12=o 4.12=fol
+pair	fixed	0	1	2341	qofchedy	1	1.7=q 2.13=o 3.9=f 4.3=ch 1.10=e 2.15=dy
+pair	fixed	0	1	2342	qofchedy	2	1.7=q 2.13=o 3.9=f 4.3=ch 1.10=e 2.15=d 3.11=y
+pair	fixed	0	1	2343	qofchedy	2	1.7=q 2.13=o 3.9=f 4.3=ch 1.10=e 2.15=d 3.11=y
+pair	fixed	0	1	2344	qofchedy	2	1.7=q 2.13=o 3.9=f 4.3=ch 1.10=e 2.15=d 3.11=y
+pair	fixed	0	1	2376	qofol	2	1.8=q 2.3=o 3.5=fo 4.15=l
+pair	fixed	0	1	2376	qofchedy	1	1.8=q 2.3=o 3.15=fche 4.8=dy
+pair	fixed	0	1	2377	qofol	2	1.8=q 2.3=o 3.5=fo 4.15=l
+pair	fixed	0	1	2377	qofchedy	1	1.8=q 2.3=o 3.15=fche 4.8=dy
+pair	fixed	0	1	2378	qofol	2	1.8=q 2.3=o 3.5=fo 4.15=l
+pair	fixed	0	1	2378	qofchedy	1	1.8=q 2.3=o 3.15=fche 4.8=dy
+pair	fixed	0	1	2559	qofchedy	1	1.11=qo 2.3=fch 3.11=e 4.11=dy
+pair	fixed	0	1	2972	qofol	1	4.1=q 1.8=o 2.4=fo 3.2=l
+pair	fixed	0	1	2973	qofol	1	4.1=q 1.8=o 2.4=fo 3.2=l
+pair	fixed	0	1	3425	qofchedy	1	4.10=qo 1.1=fch 2.17=e 3.12=dy
+pair	fixed	0	1	3449	qofol	1	4.10=q 1.5=o 2.13=fo 3.3=l
+pair	fixed	0	1	3500	qofol	1	4.11=q 1.6=o 2.13=fo 3.4=l
+pair	fixed	0	1	3501	qofol	1	4.11=q 1.6=o 2.13=fo 3.4=l
+pair	fixed	0	-1	161	qopol	1	4.15=q 3.11=op 2.13=ol
+pair	fixed	0	-1	162	qopol	1	4.15=qo 3.11=p 2.13=ol
+pair	fixed	0	-1	310	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	310	qofchedy	1	3.4=q 2.16=of 1.10=che 4.10=dy
+pair	fixed	0	-1	311	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	311	qofchedy	1	3.4=q 2.16=of 1.10=che 4.10=dy
+pair	fixed	0	-1	312	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	312	qofchedy	1	3.4=q 2.16=of 1.10=che 4.10=dy
+pair	fixed	0	-1	313	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	313	qofchedy	2	3.4=q 2.16=of 1.10=ch 4.11=e 3.10=dy
+pair	fixed	0	-1	314	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	314	qofchedy	2	3.4=q 2.16=of 1.10=ch 4.11=e 3.10=dy
+pair	fixed	0	-1	315	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	315	qofchedy	2	3.4=q 2.16=of 1.10=ch 4.11=e 3.10=dy
+pair	fixed	0	-1	316	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	316	qofchedy	2	3.4=q 2.16=of 1.10=ch 4.11=e 3.10=dy
+pair	fixed	0	-1	317	qofol	1	3.4=q 2.16=ofo 1.9=l
+pair	fixed	0	-1	317	qofchedy	1	3.4=q 2.16=of 1.10=che 4.10=dy
+pair	fixed	0	-1	363	qofol	2	3.5=q 2.17=o 1.11=f 4.9=o 3.12=l
+pair	fixed	0	-1	434	qofol	1	3.6=q 2.4=o 1.1=fol
+pair	fixed	0	-1	434	qopchy	1	3.6=qo 2.3=pch 1.8=y
+pair	fixed	0	-1	435	qofol	1	3.6=q 2.4=o 1.1=fol
+pair	fixed	0	-1	435	qopchy	1	3.6=qo 2.3=pch 1.8=y
+pair	fixed	0	-1	436	qofol	1	3.6=q 2.4=o 1.1=fol
+pair	fixed	0	-1	436	qopchy	1	3.6=qo 2.3=pch 1.8=y
+pair	fixed	0	-1	437	qofol	1	3.6=q 2.4=o 1.1=fol
+pair	fixed	0	-1	437	qopchy	1	3.6=qo 2.3=pch 1.8=y
+pair	fixed	0	-1	438	qopol	1	3.6=qo 2.3=p 1.1=ol
+pair	fixed	0	-1	438	qopchy	1	3.6=qo 2.3=pch 1.8=y
+pair	fixed	0	-1	438	qofchedy	1	3.6=q 2.4=o 1.12=fche 4.12=dy
+pair	fixed	0	-1	637	qofol	1	3.10=q 2.8=o 1.5=fol
+pair	fixed	0	-1	652	qopol	2	3.10=q 2.4=op 1.5=ol
+pair	fixed	0	-1	654	qopol	2	3.10=q 2.4=op 1.5=ol
+pair	fixed	0	-1	1214	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1215	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1216	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1217	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1218	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1219	qofol	1	2.4=q 1.15=o 4.3=f 3.14=ol
+pair	fixed	0	-1	1265	qofol	1	2.5=q 1.16=o 4.4=f 3.15=ol
+pair	fixed	0	-1	1266	qofol	1	2.5=q 1.16=o 4.4=f 3.15=ol
+pair	fixed	0	-1	1267	qofol	1	2.5=q 1.16=o 4.4=f 3.15=ol
+pair	fixed	0	-1	1334	qopchy	1	2.6=qo 1.2=pch 4.7=y
+pair	fixed	0	-1	1335	qopchy	1	2.6=qo 1.2=pch 4.7=y
+pair	fixed	0	-1	1336	qopchy	1	2.6=qo 1.2=pch 4.7=y
+pair	fixed	0	-1	1336	qopchedy	1	2.6=qo 1.2=pch 4.11=e 3.13=dy
+pair	fixed	0	-1	1386	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1386	qopchedy	2	2.7=qo 1.3=p 4.12=che 3.14=d 2.12=y
+pair	fixed	0	-1	1387	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1387	qopchedy	4	2.7=qo 1.3=p 4.12=che 3.14=d 2.12=y
+pair	fixed	0	-1	1388	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1388	qopchedy	5	2.7=qo 1.3=p 4.12=ch 3.15=e 2.2=d 1.2=y
+pair	fixed	0	-1	1389	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1389	qopchedy	5	2.7=qo 1.3=p 4.12=ch 3.15=e 2.2=d 1.2=y
+pair	fixed	0	-1	1390	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1390	qopchedy	5	2.7=qo 1.3=p 4.12=ch 3.15=e 2.2=d 1.2=y
+pair	fixed	0	-1	1391	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1391	qopchedy	2	2.7=qo 1.3=p 4.12=che 3.14=dy
+pair	fixed	0	-1	1392	qopol	1	2.7=qo 1.3=p 4.1=ol
+pair	fixed	0	-1	1392	qopchy	1	2.7=qo 1.3=p 4.12=ch 3.6=y
+pair	fixed	0	-1	1392	qopchedy	2	2.7=qo 1.3=p 4.12=che 3.14=dy
+pair	fixed	0	-1	1471	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1472	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1473	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1474	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1475	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1476	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1477	qofol	1	2.9=q 1.11=o 4.3=fol
+pair	fixed	0	-1	1478	qopol	1	2.9=qo 1.1=p 4.3=ol
+pair	fixed	0	-1	1479	qopol	1	2.9=qo 1.1=p 4.3=ol
+pair	fixed	0	-1	1480	qopol	1	2.9=qo 1.1=p 4.3=ol
+pair	fixed	0	-1	1481	qopol	1	2.9=qo 1.1=p 4.3=ol
+pair	fixed	0	-1	1482	qopol	1	2.9=qo 1.1=p 4.3=ol
+pair	fixed	0	-1	1483	qopchy	1	2.9=qo 1.5=pch 4.10=y
+pair	fixed	0	-1	1484	qopchy	1	2.9=qo 1.5=pch 4.10=y
+pair	fixed	0	-1	1551	qopchy	1	2.10=qo 1.6=pch 4.11=y
+pair	fixed	0	-1	1552	qopchy	1	2.10=qo 1.6=pch 4.11=y
+pair	fixed	0	-1	1553	qopchy	1	2.10=qo 1.6=pch 4.11=y
+pair	fixed	0	-1	1604	qopchy	1	2.11=qo 1.7=pch 4.12=y
+pair	fixed	0	-1	1605	qopchy	1	2.11=qo 1.7=pch 4.12=y
+pair	fixed	0	-1	1678	qopol	1	2.12=qo 1.5=p 4.7=o 3.2=l
+pair	fixed	0	-1	1679	qopol	1	2.12=qo 1.5=p 4.7=o 3.2=l
+pair	fixed	0	-1	1680	qopol	1	2.12=qo 1.5=p 4.11=o 3.2=l
+pair	fixed	0	-1	2029	qofol	2	1.1=q 4.13=ofo 3.17=l
+pair	fixed	0	-1	2030	qofol	2	1.1=q 4.13=ofo 3.17=l
+pair	fixed	0	-1	2031	qofol	2	1.1=q 4.13=ofo 3.17=l
+pair	fixed	0	-1	2032	qofol	2	1.1=q 4.13=ofo 3.17=l
+pair	fixed	0	-1	2217	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2218	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2219	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2220	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2221	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2221	qopchy	1	1.5=qo 4.1=pch 3.9=y
+pair	fixed	0	-1	2222	qofol	1	1.5=q 4.16=ofo 3.1=l
+pair	fixed	0	-1	2222	qopchy	1	1.5=qo 4.1=pch 3.9=y
+pair	fixed	0	-1	2285	qofol	1	1.6=q 4.17=of 3.3=ol
+pair	fixed	0	-1	2285	qopol	1	1.6=qo 4.2=p 3.3=ol
+pair	fixed	0	-1	2285	qopchy	1	1.6=qo 4.2=pch 3.10=y
+pair	fixed	0	-1	2286	qofol	1	1.6=q 4.17=of 3.3=ol
+pair	fixed	0	-1	2287	qofol	1	1.6=q 4.17=of 3.3=ol
+pair	fixed	0	-1	2288	qofol	1	1.6=q 4.17=of 3.3=ol
+pair	fixed	0	-1	2289	qofol	1	1.6=q 4.17=of 3.3=ol
+pair	fixed	0	-1	2290	qofol	2	1.6=qo 4.17=f 3.3=ol
+pair	fixed	0	-1	2376	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2377	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2378	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2378	qopchedy	1	1.8=qo 4.4=pch 3.8=ed 2.15=y
+pair	fixed	0	-1	2379	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2379	qopchy	1	1.8=qo 4.4=p 3.15=ch 2.15=y
+pair	fixed	0	-1	2379	qopchedy	3	1.8=qo 4.4=p 3.15=che 2.1=d 1.13=y
+pair	fixed	0	-1	2380	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2380	qopchy	1	1.8=qo 4.4=p 3.15=ch 2.15=y
+pair	fixed	0	-1	2380	qopchedy	3	1.8=qo 4.4=p 3.15=che 2.1=d 1.13=y
+pair	fixed	0	-1	2381	qofol	1	1.8=q 4.5=o 3.5=fol
+pair	fixed	0	-1	2420	qofol	1	1.9=q 4.11=o 3.11=fo 2.9=l
+pair	fixed	0	-1	2437	qopchedy	4	1.9=q 4.2=op 3.16=ch 2.13=e 1.14=dy
+pair	fixed	0	-1	2438	qopchy	1	1.9=qo 4.5=pch 3.1=y
+pair	fixed	0	-1	2438	qopchedy	4	1.9=q 4.2=op 3.16=ch 2.13=e 1.14=dy
+pair	fixed	0	-1	2439	qopchy	3	1.9=q 4.2=op 3.16=ch 2.9=y
+pair	fixed	0	-1	2439	qopchedy	2	1.9=q 4.2=op 3.16=ch 2.13=e 1.14=dy
+pair	fixed	0	-1	2440	qopchy	3	1.9=q 4.2=op 3.16=ch 2.9=y
+pair	fixed	0	-1	2440	qopchedy	2	1.9=q 4.2=op 3.16=ch 2.13=e 1.14=dy
+pair	fixed	0	-1	2933	qopol	1	1.17=q 4.11=op 3.14=ol
+pair	fixed	0	-1	2934	qopol	1	1.17=q 4.11=op 3.14=ol
+pair	fixed	0	-1	2935	qopol	1	1.17=q 4.11=op 3.14=ol
+pair	fixed	0	-1	2936	qopol	1	1.17=q 4.11=op 3.14=ol
+pair	fixed	0	-1	2956	qofol	1	4.1=q 3.15=ofo 2.9=l
+pair	fixed	0	-1	2960	qofol	1	4.1=q 3.15=ofo 2.9=l
+pair	fixed	0	-1	2961	qofol	1	4.1=q 3.15=ofo 2.9=l
+pair	fixed	0	-1	2961	qofchedy	1	4.1=q 3.15=of 2.10=che 1.10=dy
+pair	fixed	0	-1	2962	qofol	1	4.1=q 3.15=ofo 2.9=l
+pair	fixed	0	-1	2962	qofchedy	1	4.1=q 3.15=of 2.10=che 1.10=dy
+pair	fixed	0	-1	2963	qofol	1	4.1=q 3.15=ofo 2.9=l
+pair	fixed	0	-1	2963	qofchedy	1	4.1=q 3.15=of 2.10=che 1.10=dy
+pair	fixed	0	-1	2974	qofol	1	4.1=qo 3.15=fol
+pair	fixed	0	-1	2975	qofol	1	4.1=qo 3.15=fol
+pair	fixed	0	-1	3219	qopchy	1	4.6=qo 3.1=p 2.14=ch 1.5=y
+pair	fixed	0	-1	3220	qopchy	1	4.6=qo 3.1=p 2.14=ch 1.5=y
+pair	fixed	0	-1	3372	qofol	1	4.9=q 3.13=o 2.11=fo 1.9=l
+pair	fixed	0	-1	3373	qofol	1	4.9=q 3.13=o 2.11=fo 1.9=l
+pair	fixed	0	-1	3449	qofol	1	4.10=q 3.10=o 2.13=fo 1.10=l
+pair	fixed	0	-1	3449	qopol	1	4.10=qo 3.9=p 2.8=ol
+pair	fixed	0	-1	3500	qofol	1	4.11=q 3.15=o 2.13=fo 1.1=l
+pair	fixed	0	-1	3500	qopol	2	4.11=qo 3.10=p 2.9=o 1.1=l
+pair	fixed	0	-1	3500	qopchedy	1	4.11=qo 3.10=pch 2.14=e 1.4=d 4.13=y
+pair	fixed	0	-1	3501	qopol	2	4.11=qo 3.10=p 2.9=o 1.1=l
+pair	fixed	0	-1	3501	qopchedy	1	4.11=qo 3.10=pch 2.14=e 1.4=d 4.13=y
+pair	fixed	1	1	230	qofchedy	1	1.17=qo 2.9=fche 3.12=d 4.5=y
+pair	fixed	1	1	231	qofchedy	1	1.17=qo 2.9=fche 3.12=d 4.5=y
+pair	fixed	1	1	234	qofol	1	1.17=qo 2.2=f 3.14=ol
+pair	fixed	1	1	235	qofol	1	1.17=qo 2.2=f 3.14=ol
+pair	fixed	1	1	519	qofol	1	4.5=q 1.12=o 2.8=fo 3.15=l
+pair	fixed	1	1	519	qofchedy	1	4.5=q 1.12=o 2.14=fche 3.8=dy
+pair	fixed	1	1	520	qofol	1	4.5=q 1.12=o 2.8=fo 3.15=l
+pair	fixed	1	1	520	qofchedy	1	4.5=q 1.12=o 2.14=fche 3.8=dy
+pair	fixed	1	1	521	qofol	1	4.5=q 1.12=o 2.8=fo 3.15=l
+pair	fixed	1	1	521	qofchedy	1	4.5=q 1.12=o 2.14=fche 3.8=dy
+pair	fixed	1	1	579	qofol	1	4.6=q 1.13=o 2.9=fo 3.16=l
+pair	fixed	1	1	579	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	580	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	581	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	582	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	583	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	584	qofchedy	1	4.6=q 1.13=o 2.15=fche 3.9=dy
+pair	fixed	1	1	877	qofol	1	4.12=q 1.5=o 2.14=fo 3.4=l
+pair	fixed	1	1	878	qofol	1	4.12=q 1.5=o 2.14=fo 3.4=l
+pair	fixed	1	1	1329	qofchedy	1	3.5=q 4.9=o 1.12=fche 2.6=dy
+pair	fixed	1	1	1330	qofchedy	1	3.5=q 4.9=o 1.12=fche 2.6=dy
+pair	fixed	1	1	1331	qofchedy	1	3.5=q 4.9=o 1.12=fche 2.6=dy
+pair	fixed	1	1	1390	qofol	1	3.6=q 4.15=o 1.6=fo 2.5=l
+pair	fixed	1	1	1390	qofchedy	1	3.6=q 4.15=o 1.13=fche 2.7=dy
+pair	fixed	1	1	1525	qofchedy	1	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.14=d 1.11=y
+pair	fixed	1	1	1526	qofchedy	1	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.14=d 1.11=y
+pair	fixed	1	1	1527	qofchedy	1	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.14=d 1.11=y
+pair	fixed	1	1	1528	qofchedy	1	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.14=d 1.11=y
+pair	fixed	1	1	1529	qofchedy	1	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.14=d 1.11=y
+pair	fixed	1	1	2718	qofol	1	2.14=q 3.7=o 4.14=fo 1.4=l
+pair	fixed	1	1	2719	qofol	1	2.14=q 3.7=o 4.14=fo 1.4=l
+pair	fixed	1	1	2720	qofol	1	2.14=q 3.7=o 4.14=fo 1.4=l
+pair	fixed	1	1	2721	qofol	1	2.14=q 3.7=o 4.14=fo 1.4=l
+pair	fixed	1	1	2726	qofchedy	1	2.14=qo 3.5=fch 4.12=e 1.14=dy
+pair	fixed	1	1	3525	qofol	1	1.12=q 2.5=o 3.14=fo 4.1=l
+pair	fixed	1	-1	191	qopchedy	1	1.16=qo 4.13=pch 3.16=ed 2.3=y
+pair	fixed	1	-1	192	qopchedy	1	1.16=qo 4.13=pch 3.16=ed 2.3=y
+pair	fixed	1	-1	230	qopol	1	1.17=qo 4.10=p 3.5=o 2.17=l
+pair	fixed	1	-1	231	qopol	1	1.17=qo 4.10=p 3.5=o 2.17=l
+pair	fixed	1	-1	234	qopol	1	1.17=qo 4.10=p 3.14=ol
+pair	fixed	1	-1	235	qopol	1	1.17=qo 4.10=p 3.14=ol
+pair	fixed	1	-1	346	qofol	2	4.1=qo 3.16=fo 2.10=l
+pair	fixed	1	-1	346	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+pair	fixed	1	-1	347	qofol	2	4.1=qo 3.16=fo 2.10=l
+pair	fixed	1	-1	347	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+pair	fixed	1	-1	348	qofol	2	4.1=qo 3.16=fo 2.10=l
+pair	fixed	1	-1	348	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+pair	fixed	1	-1	349	qofol	2	4.1=qo 3.16=fo 2.10=l
+pair	fixed	1	-1	350	qofol	2	4.1=qo 3.16=fo 2.10=l
+pair	fixed	1	-1	519	qopol	1	4.5=qo 3.3=p 2.2=ol
+pair	fixed	1	-1	519	qopchy	1	4.5=qo 3.3=pch 2.10=y
+pair	fixed	1	-1	520	qopol	1	4.5=qo 3.3=p 2.2=ol
+pair	fixed	1	-1	520	qopchy	1	4.5=qo 3.3=pch 2.10=y
+pair	fixed	1	-1	574	qofol	1	4.6=q 3.1=o 2.9=fo 1.17=l
+pair	fixed	1	-1	584	qopchy	1	4.6=qo 3.5=pch 2.11=y
+pair	fixed	1	-1	585	qopchy	1	4.6=qo 3.5=pch 2.11=y
+pair	fixed	1	-1	586	qopchy	1	4.6=qo 3.5=pch 2.11=y
+pair	fixed	1	-1	586	qopchedy	1	4.6=qo 3.5=pch 2.7=e 1.14=d 4.9=y
+pair	fixed	1	-1	669	qofol	1	4.8=q 3.3=o 2.11=fo 1.8=l
+pair	fixed	1	-1	670	qofol	1	4.8=q 3.3=o 2.11=fo 1.8=l
+pair	fixed	1	-1	727	qopchy	1	4.9=qo 3.8=pch 2.1=y
+pair	fixed	1	-1	728	qopchy	1	4.9=qo 3.8=pch 2.1=y
+pair	fixed	1	-1	774	qofol	2	4.10=q 3.5=o 2.8=fo 1.10=l
+pair	fixed	1	-1	775	qofol	2	4.10=q 3.5=o 2.8=fo 1.10=l
+pair	fixed	1	-1	828	qofol	1	4.11=q 3.6=o 2.9=fol
+pair	fixed	1	-1	1158	qofol	1	3.1=q 2.15=ofo 1.7=l
+pair	fixed	1	-1	1318	qopchy	1	3.5=qo 2.1=pch 1.7=y
+pair	fixed	1	-1	1319	qopchy	1	3.5=qo 2.1=pch 1.7=y
+pair	fixed	1	-1	1320	qopchy	1	3.5=qo 2.1=pch 1.7=y
+pair	fixed	1	-1	1321	qopchy	1	3.5=qo 2.1=pch 1.7=y
+pair	fixed	1	-1	1322	qopchy	1	3.5=qo 2.1=pch 1.7=y
+pair	fixed	1	-1	1326	qofchedy	1	3.5=q 2.9=o 1.12=fch 4.7=e 3.7=d 2.11=y
+pair	fixed	1	-1	1329	qofchedy	1	3.5=q 2.9=o 1.12=fch 4.7=e 3.7=d 2.11=y
+pair	fixed	1	-1	1379	qofol	1	3.6=q 2.10=o 1.6=f 4.15=ol
+pair	fixed	1	-1	1380	qofol	1	3.6=q 2.10=o 1.6=f 4.15=ol
+pair	fixed	1	-1	1471	qopol	1	3.8=q 2.1=op 1.2=ol
+pair	fixed	1	-1	1472	qopol	1	3.8=q 2.1=op 1.2=ol
+pair	fixed	1	-1	1473	qopol	1	3.8=q 2.1=op 1.2=ol
+pair	fixed	1	-1	1474	qopol	1	3.8=q 2.1=op 1.2=ol
+pair	fixed	1	-1	1525	qopol	1	3.9=q 2.2=op 1.3=ol
+pair	fixed	1	-1	1526	qopol	1	3.9=q 2.2=op 1.3=ol
+pair	fixed	1	-1	1527	qopol	1	3.9=q 2.2=op 1.3=ol
+pair	fixed	1	-1	2052	qofol	1	2.1=q 1.14=ofo 4.6=l
+pair	fixed	1	-1	2052	qofchedy	1	2.1=q 1.14=of 4.7=che 3.10=dy
+pair	fixed	1	-1	2053	qofol	1	2.1=q 1.14=ofo 4.6=l
+pair	fixed	1	-1	2054	qofol	1	2.1=q 1.14=ofo 4.6=l
+pair	fixed	1	-1	2055	qofol	1	2.1=q 1.14=ofo 4.6=l
+pair	fixed	1	-1	2056	qofol	1	2.1=q 1.14=ofo 4.6=l
+pair	fixed	1	-1	2372	qopol	1	2.8=qo 1.3=p 4.1=ol
+pair	fixed	1	-1	2372	qopchy	1	2.8=qo 1.3=pch 4.9=y
+pair	fixed	1	-1	2372	qopchedy	1	2.8=qo 1.3=pch 4.5=ed 3.6=y
+pair	fixed	1	-1	2373	qopchy	1	2.8=qo 1.3=pch 4.9=y
+pair	fixed	1	-1	2373	qopchedy	1	2.8=qo 1.3=pch 4.5=ed 3.6=y
+pair	fixed	1	-1	2723	qofol	1	2.14=q 1.7=o 4.9=fol
+pair	fixed	1	-1	2724	qofol	1	2.14=q 1.7=o 4.9=fol
+pair	fixed	1	-1	2725	qofol	1	2.14=q 1.7=o 4.9=fol
+pair	fixed	1	-1	2726	qofol	1	2.14=q 1.7=o 4.9=fol
+pair	fixed	1	-1	2995	qofol	1	1.1=q 4.14=ofo 3.9=l
+pair	fixed	1	-1	2995	qofchedy	2	1.1=q 4.14=of 3.10=ch 2.12=e 1.8=dy
+pair	fixed	1	-1	2996	qofol	1	1.1=q 4.14=ofo 3.9=l
+pair	fixed	1	-1	2996	qofchedy	2	1.1=q 4.14=of 3.10=ch 2.12=e 1.8=dy
+pair	fixed	1	-1	3009	qofol	1	1.1=q 4.14=ofo 3.9=l
+pair	fixed	1	-1	3010	qofol	1	1.1=q 4.14=ofo 3.9=l
+pair	fixed	1	-1	3011	qofol	2	1.1=q 4.14=of 3.4=o 2.15=l
+pair	fixed	1	-1	3177	qofol	1	1.5=q 4.17=of 3.1=ol
+pair	fixed	1	-1	3178	qofol	1	1.5=q 4.17=ofo 3.1=l
+pair	fixed	1	-1	3179	qofol	1	1.5=q 4.17=ofo 3.1=l
+pair	fixed	2	1	147	qofol	1	2.17=qo 3.1=fo 4.7=l
+pair	fixed	2	1	290	qofchedy	1	1.1=q 2.14=o 3.10=fche 4.1=dy
+pair	fixed	2	1	343	qofol	1	1.2=q 2.15=o 3.4=fo 4.11=l
+pair	fixed	2	1	344	qofol	1	1.2=q 2.15=o 3.4=fo 4.11=l
+pair	fixed	2	1	345	qofol	1	1.2=q 2.15=o 3.4=fo 4.11=l
+pair	fixed	2	1	523	qofol	1	1.6=q 2.13=o 3.8=fo 4.14=l
+pair	fixed	2	1	523	qofchedy	2	1.6=q 2.13=o 3.8=f 4.1=ch 1.9=e 2.15=d 3.10=y
+pair	fixed	2	1	524	qofol	1	1.6=q 2.13=o 3.8=fo 4.14=l
+pair	fixed	2	1	524	qofchedy	2	1.6=q 2.13=o 3.8=f 4.1=ch 1.9=e 2.15=d 3.10=y
+pair	fixed	2	1	525	qofol	1	1.6=q 2.13=o 3.8=fo 4.14=l
+pair	fixed	2	1	525	qofchedy	2	1.6=q 2.13=o 3.8=f 4.1=ch 1.9=e 2.15=d 3.10=y
+pair	fixed	2	1	526	qofol	1	1.6=q 2.13=o 3.8=fo 4.14=l
+pair	fixed	2	1	526	qofchedy	2	1.6=q 2.13=o 3.8=f 4.1=ch 1.9=e 2.15=d 3.10=y
+pair	fixed	2	1	1027	qofchedy	1	1.16=qo 2.7=fch 3.2=e 4.16=dy
+pair	fixed	2	1	1028	qofchedy	2	1.16=qo 2.7=fch 3.2=e 4.16=d 1.6=y
+pair	fixed	2	1	1029	qofchedy	2	1.16=qo 2.7=fch 3.2=e 4.16=d 1.6=y
+pair	fixed	2	1	1030	qofchedy	1	1.16=qo 2.7=fch 3.2=e 4.16=dy
+pair	fixed	2	1	1031	qofchedy	1	1.16=qo 2.7=fch 3.2=e 4.16=dy
+pair	fixed	2	1	1034	qofol	1	1.16=qo 2.7=f 3.17=o 4.14=l
+pair	fixed	2	1	1413	qofol	1	4.5=q 1.12=o 2.8=fo 3.16=l
+pair	fixed	2	1	1414	qofol	1	4.5=q 1.12=o 2.8=fo 3.16=l
+pair	fixed	2	1	1414	qofchedy	2	4.5=q 1.12=o 2.8=f 3.3=ch 4.8=e 1.14=d 2.10=y
+pair	fixed	2	1	1415	qofol	1	4.5=q 1.12=o 2.8=fo 3.16=l
+pair	fixed	2	1	1415	qofchedy	2	4.5=q 1.12=o 2.8=f 3.3=ch 4.8=e 1.14=d 2.10=y
+pair	fixed	2	1	1476	qofol	2	4.6=q 1.13=o 2.9=f 3.1=o 4.1=l
+pair	fixed	2	1	1477	qofol	2	4.6=q 1.13=o 2.9=f 3.1=o 4.1=l
+pair	fixed	2	1	1478	qofol	1	4.6=q 1.13=o 2.9=fo 3.17=l
+pair	fixed	2	1	1478	qofchedy	1	4.6=q 1.13=o 2.16=fche 3.9=dy
+pair	fixed	2	1	1479	qofol	1	4.6=q 1.13=o 2.9=fo 3.17=l
+pair	fixed	2	1	1479	qofchedy	1	4.6=q 1.13=o 2.16=fche 3.9=dy
+pair	fixed	2	1	1480	qofol	1	4.6=q 1.13=o 2.9=fo 3.17=l
+pair	fixed	2	1	1480	qofchedy	1	4.6=q 1.13=o 2.16=fche 3.9=dy
+pair	fixed	2	1	1525	qofchedy	1	4.7=q 1.14=o 2.10=f 3.5=ch 4.10=e 1.16=dy
+pair	fixed	2	1	1526	qofol	1	4.7=q 1.14=o 2.10=f 3.2=o 4.15=l
+pair	fixed	2	1	1526	qofchedy	1	4.7=q 1.14=o 2.10=f 3.5=ch 4.10=e 1.16=dy
+pair	fixed	2	1	1527	qofol	2	4.7=q 1.14=o 2.10=f 3.2=o 4.15=l
+pair	fixed	2	1	1527	qofchedy	1	4.7=q 1.14=o 2.10=f 3.5=ch 4.10=e 1.16=dy
+pair	fixed	2	1	1671	qofol	1	4.10=q 1.3=o 2.13=fo 3.2=l
+pair	fixed	2	1	1672	qofol	1	4.10=q 1.3=o 2.13=fo 3.2=l
+pair	fixed	2	1	1830	qofchedy	1	4.13=qo 1.4=fch 2.14=e 3.16=dy
+pair	fixed	2	1	1831	qofchedy	1	4.13=qo 1.4=fch 2.14=e 3.16=dy
+pair	fixed	2	1	1929	qofchedy	1	4.15=qo 1.6=fch 2.2=e 3.1=d 4.5=y
+pair	fixed	2	1	1930	qofchedy	1	4.15=qo 1.6=fch 2.2=e 3.1=d 4.5=y
+pair	fixed	2	1	1981	qofchedy	1	4.16=qo 1.7=fche 2.1=dy
+pair	fixed	2	1	1982	qofchedy	2	4.16=qo 1.7=fch 2.3=e 3.2=d 4.6=y
+pair	fixed	2	1	1983	qofchedy	2	4.16=qo 1.7=fch 2.3=e 3.2=d 4.6=y
+pair	fixed	2	1	1984	qofchedy	2	4.16=qo 1.7=fch 2.3=e 3.2=d 4.6=y
+pair	fixed	2	1	1985	qofchedy	1	4.16=qo 1.7=fche 2.1=dy
+pair	fixed	2	1	1986	qofchedy	1	4.16=qo 1.7=fche 2.1=dy
+pair	fixed	2	1	1987	qofchedy	1	4.16=qo 1.7=fche 2.1=dy
+pair	fixed	2	1	1988	qofchedy	1	4.16=qo 1.7=fche 2.1=dy
+pair	fixed	2	1	2028	qofchedy	1	4.17=qo 1.8=fche 2.2=dy
+pair	fixed	2	1	2029	qofol	1	4.17=q 1.1=ofo 2.14=l
+pair	fixed	2	1	2029	qofchedy	1	4.17=qo 1.8=fche 2.2=dy
+pair	fixed	2	1	2030	qofol	1	4.17=q 1.1=ofo 2.14=l
+pair	fixed	2	1	2030	qofchedy	1	4.17=qo 1.8=fche 2.2=dy
+pair	fixed	2	1	2031	qofol	1	4.17=q 1.1=ofo 2.14=l
+pair	fixed	2	1	2031	qofchedy	1	4.17=qo 1.8=fche 2.2=dy
+pair	fixed	2	1	2422	qofchedy	2	3.9=q 4.13=o 1.9=f 2.5=ch 3.12=e 4.15=d 1.11=y
+pair	fixed	2	1	3317	qofol	1	2.9=q 3.6=o 4.8=fo 1.17=l
+pair	fixed	2	1	3317	qofchedy	2	2.9=q 3.6=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3318	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3318	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3319	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3319	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3320	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3320	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3321	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3321	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3322	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3322	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3323	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3323	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	1	3324	qofol	1	2.9=q 3.1=o 4.8=fo 1.17=l
+pair	fixed	2	1	3324	qofchedy	2	2.9=q 3.1=o 4.8=f 1.4=ch 2.12=e 3.17=d 4.10=y
+pair	fixed	2	-1	147	qofol	1	2.17=q 1.14=o 4.11=fol
+pair	fixed	2	-1	284	qofol	1	1.1=qo 4.14=fol
+pair	fixed	2	-1	285	qofol	1	1.1=qo 4.14=fol
+pair	fixed	2	-1	286	qofol	1	1.1=qo 4.14=fol
+pair	fixed	2	-1	287	qofol	1	1.1=qo 4.14=fol
+pair	fixed	2	-1	290	qofol	1	1.1=qo 4.14=fol
+pair	fixed	2	-1	290	qofchedy	1	1.1=q 4.4=o 3.10=fch 2.12=e 1.8=dy
+pair	fixed	2	-1	291	qofol	2	1.1=qo 4.14=fo 3.9=l
+pair	fixed	2	-1	291	qofchedy	1	1.1=qo 4.14=f 3.10=ch 2.12=e 1.8=dy
+pair	fixed	2	-1	292	qofol	2	1.1=qo 4.14=fo 3.9=l
+pair	fixed	2	-1	292	qofchedy	1	1.1=qo 4.14=f 3.10=ch 2.12=e 1.8=dy
+pair	fixed	2	-1	293	qofol	2	1.1=qo 4.14=fo 3.9=l
+pair	fixed	2	-1	293	qofchedy	1	1.1=qo 4.14=f 3.10=ch 2.12=e 1.8=dy
+pair	fixed	2	-1	294	qofol	2	1.1=qo 4.14=fo 3.9=l
+pair	fixed	2	-1	294	qofchedy	1	1.1=qo 4.14=f 3.10=ch 2.12=e 1.8=dy
+pair	fixed	2	-1	295	qofol	2	1.1=qo 4.14=fo 3.9=l
+pair	fixed	2	-1	295	qofchedy	1	1.1=qo 4.14=f 3.10=ch 2.12=e 1.8=dy
+pair	fixed	2	-1	342	qofol	1	1.2=q 4.15=of 3.5=o 2.12=l
+pair	fixed	2	-1	343	qofol	1	1.2=q 4.15=of 3.5=o 2.12=l
+pair	fixed	2	-1	345	qofol	2	1.2=q 4.5=o 3.4=fo 2.12=l
+pair	fixed	2	-1	345	qofchedy	1	1.2=q 4.5=o 3.11=fch 2.13=e 1.9=dy
+pair	fixed	2	-1	424	qofol	1	1.4=q 4.17=ofo 3.11=l
+pair	fixed	2	-1	425	qofol	1	1.4=q 4.17=ofo 3.11=l
+pair	fixed	2	-1	426	qofol	1	1.4=q 4.17=ofo 3.11=l
+pair	fixed	2	-1	1032	qopol	1	1.16=qo 4.8=p 3.17=o 2.16=l
+pair	fixed	2	-1	1033	qopol	1	1.16=qo 4.8=p 3.17=o 2.16=l
+pair	fixed	2	-1	1034	qopchy	1	1.16=qo 4.12=pch 3.8=y
+pair	fixed	2	-1	1225	qofol	1	4.1=q 3.17=o 2.4=f 1.14=ol
+pair	fixed	2	-1	1226	qofol	1	4.1=q 3.17=o 2.4=f 1.14=ol
+pair	fixed	2	-1	1233	qofchedy	1	4.1=q 3.17=o 2.11=fch 1.6=e 4.8=dy
+pair	fixed	2	-1	1234	qofchedy	1	4.1=q 3.17=o 2.11=fch 1.6=e 4.8=dy
+pair	fixed	2	-1	1275	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1276	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1277	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1278	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1279	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1280	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1281	qofchedy	1	4.2=q 3.8=o 2.12=fche 1.11=dy
+pair	fixed	2	-1	1413	qopchy	1	4.5=qo 3.3=pch 2.10=y
+pair	fixed	2	-1	1413	qopchedy	1	4.5=qo 3.3=pch 2.14=e 1.14=dy
+pair	fixed	2	-1	1470	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1471	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1472	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1473	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1474	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1475	qofol	1	4.6=q 3.1=o 2.9=fo 1.6=l
+pair	fixed	2	-1	1476	qofol	2	4.6=q 3.1=o 2.9=f 1.13=o 4.1=l
+pair	fixed	2	-1	1477	qofol	1	4.6=q 3.1=o 2.9=f 1.13=o 4.1=l
+pair	fixed	2	-1	1478	qofchedy	1	4.6=q 3.1=o 2.16=fche 1.15=dy
+pair	fixed	2	-1	1479	qofchedy	1	4.6=q 3.1=o 2.16=fche 1.15=dy
+pair	fixed	2	-1	1525	qofol	1	4.7=q 3.2=o 2.10=fo 1.7=l
+pair	fixed	2	-1	1526	qofol	2	4.7=q 3.2=o 2.10=f 1.14=o 4.15=l
+pair	fixed	2	-1	1527	qofol	2	4.7=q 3.2=o 2.10=f 1.14=o 4.15=l
+pair	fixed	2	-1	1622	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1623	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1624	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1625	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1626	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1627	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1628	qofol	1	4.9=q 3.4=o 2.12=fo 1.9=l
+pair	fixed	2	-1	1675	qofol	1	4.10=q 3.15=o 2.8=fol
+pair	fixed	2	-1	1676	qofol	1	4.10=q 3.15=o 2.8=fol
+pair	fixed	2	-1	1826	qofol	1	4.13=q 3.1=o 2.16=fo 1.13=l
+pair	fixed	2	-1	1827	qofol	1	4.13=q 3.1=o 2.16=fo 1.13=l
+pair	fixed	2	-1	1828	qofol	1	4.13=q 3.1=o 2.16=fo 1.13=l
+pair	fixed	2	-1	1829	qofol	1	4.13=q 3.1=o 2.16=fo 1.13=l
+pair	fixed	2	-1	1980	qopol	1	4.16=q 3.11=op 2.14=o 1.16=l
+pair	fixed	2	-1	1981	qopol	1	4.16=q 3.11=op 2.14=o 1.16=l
+pair	fixed	2	-1	1982	qopol	1	4.16=q 3.11=op 2.14=o 1.16=l
+pair	fixed	2	-1	1983	qopol	1	4.16=q 3.11=op 2.14=o 1.16=l
+pair	fixed	2	-1	1987	qopol	1	4.16=q 3.11=op 2.4=o 1.16=l
+pair	fixed	2	-1	1988	qopol	1	4.16=qo 3.11=p 2.4=o 1.16=l
+pair	fixed	2	-1	2068	qofol	1	3.2=q 2.16=ofo 1.7=l
+pair	fixed	2	-1	2069	qofol	1	3.2=q 2.16=ofo 1.7=l
+pair	fixed	2	-1	2070	qofol	1	3.2=q 2.16=ofo 1.7=l
+pair	fixed	2	-1	2071	qofol	1	3.2=q 2.16=ofo 1.7=l
+pair	fixed	2	-1	2072	qofol	1	3.2=q 2.16=ofo 1.7=l
+pair	fixed	2	-1	2088	qofol	1	3.2=qo 2.16=fol
+pair	fixed	2	-1	2088	qofchedy	1	3.2=q 2.6=o 1.9=fche 4.9=dy
+pair	fixed	2	-1	2089	qofol	3	3.2=q 2.6=o 1.2=f 4.12=ol
+pair	fixed	2	-1	2089	qofchedy	1	3.2=qo 2.16=f 1.9=che 4.9=dy
+pair	fixed	2	-1	2090	qofol	3	3.2=q 2.6=o 1.2=fo 4.12=l
+pair	fixed	2	-1	2090	qofchedy	1	3.2=qo 2.16=f 1.9=che 4.9=dy
+pair	fixed	2	-1	2091	qofol	3	3.2=q 2.6=o 1.2=fo 4.12=l
+pair	fixed	2	-1	2091	qofchedy	1	3.2=qo 2.16=f 1.9=che 4.9=dy
+pair	fixed	2	-1	2092	qofol	2	3.2=qo 2.16=fo 1.8=l
+pair	fixed	2	-1	2092	qofchedy	2	3.2=qo 2.16=f 1.9=ch 4.10=e 3.9=dy
+pair	fixed	2	-1	2178	qofol	1	3.4=q 2.8=o 1.4=f 4.14=ol
+pair	fixed	2	-1	2179	qofol	1	3.4=q 2.8=o 1.4=f 4.14=ol
+pair	fixed	2	-1	2180	qofol	1	3.4=q 2.8=o 1.4=f 4.14=ol
+pair	fixed	2	-1	2237	qopchy	1	3.5=qo 2.2=pch 1.7=y
+pair	fixed	2	-1	2924	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2925	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2926	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2927	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2928	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2929	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2930	qofol	2	2.1=q 1.14=o 4.7=f 3.13=ol
+pair	fixed	2	-1	2937	qofol	1	2.1=q 1.14=o 4.1=f 3.13=ol
+pair	fixed	2	-1	2941	qofol	2	2.1=q 1.4=o 4.1=f 3.13=ol
+pair	fixed	2	-1	2942	qofol	2	2.1=qo 1.14=fo 4.6=l
+pair	fixed	2	-1	2943	qofol	2	2.1=qo 1.14=fo 4.6=l
+pair	fixed	2	-1	2972	qofol	1	2.2=q 1.15=o 4.8=f 3.14=ol
+pair	fixed	2	-1	2972	qofchedy	1	2.2=q 1.15=o 4.8=fche 3.10=dy
+pair	fixed	2	-1	2973	qofol	1	2.2=q 1.15=o 4.8=f 3.14=ol
+pair	fixed	2	-1	2973	qofchedy	1	2.2=q 1.15=o 4.8=fche 3.10=dy
+pair	fixed	2	-1	2991	qofol	1	2.2=q 1.15=ofo 4.17=l
+pair	fixed	2	-1	3071	qofol	1	2.4=q 1.17=o 4.10=f 3.16=ol
+pair	fixed	2	-1	3071	qofchedy	1	2.4=q 1.17=o 4.10=fche 3.12=dy
+pair	fixed	2	-1	3072	qofol	1	2.4=q 1.17=o 4.10=f 3.16=ol
+pair	fixed	2	-1	3072	qofchedy	1	2.4=q 1.17=o 4.10=fche 3.12=dy
+pair	fixed	2	-1	3086	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3087	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3088	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3089	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3090	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3091	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3092	qofol	1	2.4=q 1.17=ofo 4.9=l
+pair	fixed	2	-1	3322	qofol	1	2.9=q 1.1=o 4.8=fo 3.8=l
+pair	fixed	2	-1	3323	qofol	1	2.9=q 1.1=o 4.8=fo 3.8=l
+pair	fixed	2	-1	3324	qofol	1	2.9=q 1.1=o 4.8=fo 3.8=l
+pair	fixed	2	-1	3375	qofol	1	2.10=q 1.2=o 4.9=fo 3.9=l
+pair	fixed	2	-1	3375	qofchedy	1	2.10=q 1.2=o 4.16=fche 3.1=d 2.16=y
+pair	fixed	2	-1	3376	qofol	1	2.10=q 1.2=o 4.9=fo 3.9=l
+pair	fixed	2	-1	3376	qofchedy	1	2.10=q 1.2=o 4.16=fche 3.1=d 2.16=y
+pair	fixed	2	-1	3377	qofol	1	2.10=q 1.2=o 4.9=fo 3.9=l
+pair	fixed	2	-1	3377	qofchedy	1	2.10=q 1.2=o 4.16=fche 3.1=d 2.16=y
+pair	fixed	2	-1	3571	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3572	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3573	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3574	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3575	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3576	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3577	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	2	-1	3578	qofol	1	2.14=q 1.6=o 4.8=fol
+pair	fixed	3	1	956	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	956	qofchedy	1	2.17=qo 3.8=fch 4.17=e 1.5=dy
+pair	fixed	3	1	957	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	957	qofchedy	1	2.17=qo 3.8=fch 4.17=e 1.5=dy
+pair	fixed	3	1	958	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	958	qofchedy	1	2.17=qo 3.8=fch 4.17=e 1.5=dy
+pair	fixed	3	1	959	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	960	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	961	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	962	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	963	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	964	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	965	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	966	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	966	qofchedy	1	2.17=qo 3.8=fch 4.14=e 1.17=dy
+pair	fixed	3	1	967	qofol	1	2.17=qo 3.8=f 4.11=ol
+pair	fixed	3	1	967	qofchedy	1	2.17=qo 3.8=fch 4.14=e 1.17=dy
+pair	fixed	3	1	1150	qofchedy	1	1.2=q 2.17=o 3.11=fche 4.2=dy
+pair	fixed	3	1	1151	qofchedy	1	1.2=q 2.17=o 3.11=fche 4.2=dy
+pair	fixed	3	1	1865	qofchedy	1	1.16=qo 2.8=fch 3.2=e 4.16=dy
+pair	fixed	3	1	1866	qofchedy	1	1.16=qo 2.8=fch 3.2=e 4.16=dy
+pair	fixed	3	1	2113	qofchedy	1	4.2=q 1.10=o 2.12=fch 3.8=e 4.5=d 1.1=y
+pair	fixed	3	1	2114	qofchedy	2	4.2=q 1.10=o 2.12=fch 3.8=e 4.5=d 1.1=y
+pair	fixed	3	1	2807	qofchedy	1	4.16=qo 1.8=fch 2.17=e 3.2=d 4.7=y
+pair	fixed	3	1	2808	qofchedy	1	4.16=qo 1.8=fch 2.17=e 3.2=d 4.7=y
+pair	fixed	3	1	2809	qofchedy	1	4.16=qo 1.8=fch 2.17=e 3.2=d 4.7=y
+pair	fixed	3	1	2812	qofchedy	1	4.16=qo 1.8=fch 2.17=e 3.10=d 4.7=y
+pair	fixed	3	1	2813	qofchedy	1	4.16=qo 1.8=fch 2.17=e 3.10=d 4.7=y
+pair	fixed	3	1	2818	qofol	1	4.16=qo 1.8=f 2.14=o 3.17=l
+pair	fixed	3	1	2819	qofol	1	4.16=qo 1.8=f 2.14=o 3.17=l
+pair	fixed	3	1	2820	qofol	1	4.16=qo 1.8=f 2.14=o 3.17=l
+pair	fixed	3	1	2860	qofol	1	4.17=q 1.1=of 2.15=o 3.10=l
+pair	fixed	3	1	2861	qofol	1	4.17=q 1.1=of 2.15=o 3.10=l
+pair	fixed	3	1	2862	qofol	1	4.17=q 1.1=of 2.15=o 3.10=l
+pair	fixed	3	1	2863	qofol	2	4.17=q 1.1=of 2.15=o 3.10=l
+pair	fixed	3	1	2864	qofol	2	4.17=q 1.1=of 2.15=o 3.10=l
+pair	fixed	3	1	2931	qofchedy	1	3.3=q 4.16=o 1.10=fche 2.4=dy
+pair	fixed	3	1	2932	qofchedy	1	3.3=q 4.16=o 1.10=fche 2.4=dy
+pair	fixed	3	-1	209	qofol	1	2.2=q 1.15=ofo 4.17=l
+pair	fixed	3	-1	210	qofol	1	2.2=q 1.15=ofo 4.17=l
+pair	fixed	3	-1	569	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	570	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	571	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	572	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	573	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	574	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	575	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	576	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	577	qopol	1	2.10=q 1.1=op 4.4=o 3.9=l
+pair	fixed	3	-1	768	qofol	1	2.13=q 1.6=o 4.8=fol
+pair	fixed	3	-1	769	qofol	1	2.13=q 1.6=o 4.8=fol
+pair	fixed	3	-1	770	qofol	1	2.13=q 1.6=o 4.8=fol
+pair	fixed	3	-1	889	qofol	1	2.15=q 1.4=o 4.10=fol
+pair	fixed	3	-1	890	qofol	1	2.15=q 1.4=o 4.10=fol
+pair	fixed	3	-1	891	qofol	1	2.15=q 1.4=o 4.10=fol
+pair	fixed	3	-1	892	qofol	1	2.15=q 1.4=o 4.10=fol
+pair	fixed	3	-1	957	qofol	1	2.17=q 1.2=o 4.16=fo 3.6=l
+pair	fixed	3	-1	960	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	961	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	962	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	963	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	964	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	965	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	966	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	967	qopol	1	2.17=q 1.10=op 4.11=ol
+pair	fixed	3	-1	972	qopol	2	2.17=q 1.10=op 4.15=o 3.16=l
+pair	fixed	3	-1	1124	qofol	1	1.1=qo 4.14=fol
+pair	fixed	3	-1	1125	qofol	1	1.1=qo 4.14=fol
+pair	fixed	3	-1	1126	qofol	1	1.1=qo 4.14=fol
+pair	fixed	3	-1	1127	qofol	1	1.1=qo 4.14=fol
+pair	fixed	3	-1	1128	qofol	1	1.1=qo 4.14=fol
+pair	fixed	3	-1	1150	qofol	1	1.2=q 4.15=ofo 3.10=l
+pair	fixed	3	-1	1151	qofol	1	1.2=q 4.15=ofo 3.10=l
+pair	fixed	3	-1	1186	qofol	1	1.3=qo 4.15=fol
+pair	fixed	3	-1	1187	qofol	1	1.3=qo 4.15=fol
+pair	fixed	3	-1	1831	qofol	1	1.15=q 4.4=o 3.17=fo 2.15=l
+pair	fixed	3	-1	1865	qopchedy	1	1.16=qo 4.12=pch 3.2=e 2.1=d 1.7=y
+pair	fixed	3	-1	1866	qopol	2	1.16=q 4.9=op 3.3=o 2.16=l
+pair	fixed	3	-1	1866	qopchedy	1	1.16=qo 4.12=pch 3.2=e 2.1=d 1.7=y
+pair	fixed	3	-1	1913	qopchedy	1	1.17=qo 4.13=pch 3.17=ed 2.16=y
+pair	fixed	3	-1	1914	qopchedy	1	1.17=qo 4.13=pch 3.17=ed 2.16=y
+pair	fixed	3	-1	2068	qofol	2	4.1=qo 3.17=fo 2.10=l
+pair	fixed	3	-1	2069	qofol	2	4.1=qo 3.17=fo 2.10=l
+pair	fixed	3	-1	2070	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2071	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2072	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2073	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2074	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2075	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2076	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2077	qofol	1	4.1=qo 3.17=fol
+pair	fixed	3	-1	2862	qopol	1	4.17=qo 3.12=p 2.15=o 1.17=l
+pair	fixed	3	-1	2863	qopol	1	4.17=qo 3.12=p 2.15=o 1.17=l
+pair	fixed	3	-1	2864	qopol	1	4.17=qo 3.12=p 2.15=o 1.17=l
+pair	fixed	3	-1	2929	qofol	1	3.3=qo 2.16=fol
+pair	fixed	3	-1	2930	qofol	1	3.3=qo 2.16=fol
+pair	fixed	3	-1	2931	qofol	1	3.3=qo 2.16=fol
+pair	fixed	3	-1	2932	qofol	1	3.3=qo 2.16=fol
+pair	fixed	3	-1	3154	qopol	1	3.8=qo 2.4=p 1.1=ol
+pair	fixed	3	-1	3155	qopol	1	3.8=qo 2.4=p 1.1=ol
+pair	fixed	3	-1	3156	qofol	1	3.8=q 2.11=o 1.8=f 4.17=ol
+pair	fixed	3	-1	3156	qopol	1	3.8=qo 2.4=p 1.1=ol
+pair	follow	0	1	2011	qopol	1	1.1=q 2.12=o 3.15=p 4.8=o 1.9=l
+pair	follow	0	1	2011	qopchypcho	1	1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o
+pair	follow	0	1	2011	qopchedy	2	1.1=q 2.12=o 3.15=p 4.14=ch 1.4=e 2.7=dy
+pair	follow	0	1	2012	qopol	2	1.1=q 2.12=o 3.15=p 4.8=o 1.9=l
+pair	follow	0	1	2012	qopchypcho	2	1.1=q 2.12=o 3.15=p 4.14=ch 1.14=yp 2.14=ch 3.12=o
+pair	follow	0	1	2012	qopchedy	2	1.1=q 2.12=o 3.15=p 4.14=ch 1.4=e 2.7=dy
+pair	follow	0	1	2024	qopchypcho	1	1.1=q 2.12=op 3.15=ch 4.15=ypch 1.5=o
+pair	follow	0	1	2028	qopchy	1	1.1=qo 2.12=p 3.15=ch 4.15=y
+pair	follow	0	1	2029	qopchy	1	1.1=qo 2.12=p 3.15=ch 4.15=y
+pair	follow	0	1	2030	qopchy	1	1.1=qo 2.12=p 3.15=ch 4.15=y
+pair	follow	0	1	2031	qopchy	1	1.1=qo 2.12=p 3.15=ch 4.15=y
+pair	follow	0	1	2032	qopchy	1	1.1=qo 2.12=p 3.15=ch 4.15=y
+pair	follow	0	1	2033	qopchypcho	3	1.1=q 2.5=o 3.12=p 4.14=chy 1.14=pch 2.5=o
+pair	follow	0	1	2033	qopchy	3	1.1=q 2.5=o 3.12=p 4.14=chy
+pair	follow	0	1	2034	qopchypcho	1	2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o
+pair	follow	0	1	2034	qopchy	1	2.1=qo 3.12=p 4.14=chy
+pair	follow	0	1	2035	qopchypcho	1	2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o
+pair	follow	0	1	2035	qopchy	1	2.1=qo 3.12=p 4.14=chy
+pair	follow	0	-1	2011	qopol	1	1.1=q 4.8=o 3.15=p 2.12=o 1.9=l
+pair	follow	0	-1	2011	qopchypcho	1	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o
+pair	follow	0	-1	2011	qopchy	1	1.1=q 4.8=o 3.15=pch 2.3=y
+pair	follow	0	-1	2011	qopchedy	1	1.1=q 4.8=o 3.15=pch 2.4=e 1.7=dy
+pair	follow	0	-1	2012	qopol	1	1.1=q 4.8=o 3.15=p 2.12=o 1.9=l
+pair	follow	0	-1	2012	qopchypcho	2	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=yp 4.14=ch 3.12=o
+pair	follow	0	-1	2012	qopchy	1	1.1=q 4.8=o 3.15=pch 2.3=y
+pair	follow	0	-1	2012	qopchedy	1	1.1=q 4.8=o 3.15=pch 2.4=e 1.7=dy
+pair	follow	0	-1	2029	qopchedy	1	1.1=q 4.12=op 3.15=ch 2.4=e 1.10=d 4.15=y
+pair	follow	0	-1	2030	qopchedy	1	1.1=q 4.12=op 3.15=ch 2.4=e 1.10=d 4.15=y
+pair	follow	0	-1	2031	qopchedy	1	1.1=q 4.12=op 3.15=ch 2.4=e 1.10=d 4.15=y
+pair	follow	0	-1	2032	qopchedy	1	1.1=q 4.12=op 3.15=ch 2.4=e 1.10=d 4.15=y
+pair	follow	0	-1	2033	qopchypcho	4	2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=o
+pair	follow	0	-1	2033	qopchy	4	2.1=qo 1.14=p 4.14=chy
+pair	follow	0	-1	2033	qopchedy	3	1.1=q 4.12=op 3.15=ch 2.4=e 1.10=d 4.15=y
+pair	follow	0	-1	2034	qopchypcho	4	2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=o
+pair	follow	0	-1	2034	qopchy	4	2.1=qo 1.14=p 4.14=chy
+pair	follow	0	-1	2034	qopchedy	2	2.1=qo 1.14=p 4.14=ch 3.4=e 2.8=dy
+pair	follow	0	-1	2035	qopchypcho	4	2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=o
+pair	follow	0	-1	2035	qopchy	4	2.1=qo 1.14=p 4.14=chy
+pair	follow	0	-1	2035	qopchedy	2	2.1=qo 1.14=p 4.14=ch 3.4=e 2.8=dy
+pair	follow	1	1	2878	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2879	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2880	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2881	qopchypcho	1	3.1=q 4.10=op 1.13=ch 2.6=y 3.16=p 4.12=ch 1.14=o
+pair	follow	1	1	2881	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2882	qopchypcho	1	3.1=q 4.10=op 1.13=ch 2.6=y 3.16=p 4.12=ch 1.14=o
+pair	follow	1	1	2882	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2883	qopchypcho	1	3.1=q 4.10=op 1.13=ch 2.6=y 3.16=p 4.12=ch 1.14=o
+pair	follow	1	1	2883	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2884	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2885	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+pair	follow	1	1	2887	qopchypcho	2	3.1=q 4.6=o 1.10=p 2.14=chy 3.16=pch 4.6=o
+pair	follow	1	1	2887	qopchy	2	3.1=q 4.6=o 1.10=p 2.14=ch 3.5=y
+pair	follow	1	1	2888	qopchypcho	3	3.1=q 4.6=o 1.10=p 2.14=chy 3.16=pch 4.6=o
+pair	follow	1	1	2888	qopchy	2	3.1=q 4.6=o 1.10=p 2.14=ch 3.5=y
+pair	follow	1	1	2888	qopchedy	1	3.1=qo 4.10=p 1.13=ch 2.3=e 3.9=dy
+pair	follow	1	-1	2870	qopol	1	3.1=q 2.11=op 1.10=o 4.14=l
+pair	follow	1	-1	2871	qopol	1	3.1=q 2.11=op 1.10=o 4.14=l
+pair	follow	1	-1	2888	qopchypcho	1	3.1=qo 2.11=p 1.13=ch 4.13=ypch 3.13=o
+pair	follow	1	-1	2888	qopchedy	1	3.1=qo 2.11=p 1.13=ch 4.3=e 3.9=dy
+pair	follow	1	-1	2919	qopchypcho	1	3.2=qo 2.15=pch 1.14=yp 4.13=ch 3.7=o
+pair	follow	1	-1	2930	qopol	1	3.3=qo 2.12=p 1.4=o 4.15=l
+pair	follow	1	-1	2931	qopol	1	3.3=qo 2.12=p 1.4=o 4.15=l
+pair	follow	1	-1	2932	qopol	1	3.3=qo 2.12=p 1.4=o 4.15=l
+pair	follow	1	-1	2933	qopol	1	3.3=qo 2.12=p 1.4=o 4.15=l
+pair	follow	1	-1	2934	qopol	1	3.3=qo 2.12=p 1.4=o 4.15=l
+pair	follow	1	-1	3317	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3318	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3319	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3320	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3321	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3322	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	1	-1	3323	qopol	1	1.8=q 4.17=op 3.5=ol
+pair	follow	2	1	169	qopol	2	2.1=q 3.5=o 4.9=p 1.10=o 2.10=l
+pair	follow	2	1	169	qopchypcho	2	2.1=q 3.5=o 4.9=p 1.13=ch 2.16=ypch 3.5=o
+pair	follow	2	1	170	qopol	2	2.1=q 3.5=o 4.9=p 1.10=o 2.10=l
+pair	follow	2	1	170	qopchypcho	2	2.1=q 3.5=o 4.9=p 1.13=ch 2.16=ypch 3.5=o
+pair	follow	2	1	171	qopol	2	2.1=q 3.5=o 4.9=p 1.10=o 2.10=l
+pair	follow	2	1	171	qopchypcho	2	2.1=q 3.5=o 4.9=p 1.13=ch 2.16=ypch 3.5=o
+pair	follow	2	1	172	qopol	1	3.1=qo 4.9=p 1.10=o 2.10=l
+pair	follow	2	1	173	qopchypcho	1	2.1=qo 3.14=pch 4.13=ypch 1.10=o
+pair	follow	2	1	173	qopchy	1	3.1=qo 4.9=p 1.13=ch 2.16=y
+pair	follow	2	1	174	qopchypcho	1	2.1=qo 3.14=pch 4.13=ypch 1.10=o
+pair	follow	2	1	174	qopchy	1	3.1=qo 4.9=p 1.13=ch 2.16=y
+pair	follow	2	1	175	qopchypcho	1	2.1=qo 3.14=pch 4.13=ypch 1.10=o
+pair	follow	2	1	175	qopchy	1	3.1=qo 4.9=p 1.13=ch 2.16=y
+pair	follow	2	1	176	qopchypcho	1	2.1=qo 3.14=pch 4.13=ypch 1.10=o
+pair	follow	2	1	176	qopchy	1	3.1=qo 4.9=p 1.13=ch 2.16=y
+pair	follow	2	1	180	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	181	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	182	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	183	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	183	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	184	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	184	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	185	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	185	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	186	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	186	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	187	qopchypcho	2	2.1=qo 3.14=p 4.12=ch 1.14=ypch 2.13=o
+pair	follow	2	1	187	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	187	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	188	qopchypcho	2	2.1=qo 3.14=p 4.12=ch 1.14=ypch 2.13=o
+pair	follow	2	1	188	qopchy	1	2.1=qo 3.14=p 4.12=chy
+pair	follow	2	1	188	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.1=d 2.5=y
+pair	follow	2	1	193	qopchypcho	4	2.1=q 3.15=o 4.13=p 1.13=chy 2.16=p 3.14=ch 4.2=o
+pair	follow	2	1	193	qopchy	2	2.1=q 3.15=o 4.13=p 1.13=ch 2.5=y
+pair	follow	2	1	233	qopchy	1	2.3=qo 3.15=pch 4.5=y
+pair	follow	2	-1	169	qopol	1	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l
+pair	follow	2	-1	170	qopol	1	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l
+pair	follow	2	-1	171	qopol	1	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l
+pair	follow	2	-1	171	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	172	qopol	1	3.1=qo 2.12=p 1.10=o 4.14=l
+pair	follow	2	-1	172	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	173	qopol	1	3.1=qo 2.12=p 1.10=o 4.14=l
+pair	follow	2	-1	173	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	173	qopchedy	1	3.1=qo 2.12=p 1.13=ch 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	174	qopol	1	3.1=qo 2.12=p 1.10=o 4.14=l
+pair	follow	2	-1	174	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	174	qopchedy	1	3.1=qo 2.12=p 1.13=ch 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	175	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	176	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	177	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	178	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	179	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	179	qopchedy	1	3.1=qo 2.16=pch 1.2=e 4.16=dy
+pair	follow	2	-1	180	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	180	qopchedy	1	3.1=qo 2.16=pch 1.2=e 4.16=dy
+pair	follow	2	-1	181	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	182	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	183	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	184	qopchy	1	2.1=q 1.10=op 4.12=chy
+pair	follow	2	-1	185	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	186	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	186	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	187	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	187	qopchypcho	1	2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o
+pair	follow	2	-1	187	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	188	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	188	qopchypcho	1	2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o
+pair	follow	2	-1	188	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	189	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	189	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	190	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	190	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	191	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	191	qopchy	1	2.1=qo 1.10=p 4.12=chy
+pair	follow	2	-1	193	qopol	1	2.1=qo 1.10=p 4.2=o 3.16=l
+pair	follow	2	-1	233	qopchypcho	1	2.3=q 1.11=op 4.13=chy 3.15=pch 2.10=o
+pair	follow	2	-1	233	qopchy	1	2.3=q 1.11=op 4.13=chy
+pair	follow	3	1	1073	qopchypcho	2	2.1=q 3.11=o 4.9=p 1.14=chy 2.14=pch 3.11=o
+pair	follow	3	1	1073	qopchy	2	2.1=q 3.11=o 4.9=p 1.14=chy
+pair	follow	3	1	1074	qopchy	1	2.1=q 3.11=op 4.12=ch 1.7=y
+pair	follow	3	1	1075	qopchy	2	2.1=q 3.11=op 4.12=ch 1.7=y
+pair	follow	3	1	1076	qopchy	4	2.1=q 3.11=op 4.12=ch 1.7=y
+pair	follow	3	1	1077	qopchypcho	1	2.1=q 3.4=o 4.9=p 1.14=chy 2.14=pch 3.4=o
+pair	follow	3	1	1077	qopchy	1	2.1=q 3.4=o 4.9=p 1.14=chy
+pair	follow	3	1	1077	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.8=dy
+pair	follow	3	1	1078	qopchypcho	1	2.1=q 3.4=o 4.9=p 1.14=chy 2.14=pch 3.4=o
+pair	follow	3	1	1078	qopchy	1	2.1=q 3.4=o 4.9=p 1.14=chy
+pair	follow	3	1	1078	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.8=dy
+pair	follow	3	1	1079	qopchypcho	1	2.1=q 3.4=o 4.9=p 1.14=chy 2.14=pch 3.4=o
+pair	follow	3	1	1079	qopchy	1	2.1=q 3.4=o 4.9=p 1.14=chy
+pair	follow	3	1	1079	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.8=dy
+pair	follow	3	1	1107	qopol	1	2.2=q 3.12=op 4.10=o 1.10=l
+pair	follow	3	-1	1107	qopchy	2	2.2=q 1.12=op 4.13=ch 3.3=y
+pair	follow	3	-1	1107	qopchedy	1	2.2=qo 1.15=pch 4.2=e 3.7=dy
+pair	follow	3	-1	1132	qopchy	1	1.1=qo 4.10=p 3.14=chy
+pair	follow	3	-1	1133	qopchy	1	1.1=qo 4.10=p 3.14=chy
+clip	fixed	0	1	1253	qofol	2	2.5=q 3.15=o 4.4=f 1.15=ol
+clip	fixed	0	1	1254	qofol	2	2.5=q 3.15=o 4.4=f 1.15=ol
+clip	fixed	0	1	1477	qofol	1	2.9=q 3.3=o 4.3=fol
+clip	fixed	0	1	1610	qofchedy	1	2.11=qo 3.2=fch 4.16=e 1.11=dy
+clip	fixed	0	1	1611	qofchedy	1	2.11=qo 3.2=fch 4.16=e 1.11=dy
+clip	fixed	0	1	1612	qofchedy	1	2.11=qo 3.2=fch 4.16=e 1.11=dy
+clip	fixed	0	1	2014	qofol	1	1.1=q 2.8=o 3.3=fo 4.12=l
+clip	fixed	0	1	2015	qofol	1	1.1=q 2.8=o 3.3=fo 4.12=l
+clip	fixed	0	1	2016	qofol	1	1.1=q 2.8=o 3.3=fo 4.12=l
+clip	fixed	0	1	2375	qofol	1	1.8=q 2.3=o 3.10=fo 4.15=l
+clip	fixed	0	1	2375	qofchedy	1	1.8=q 2.3=o 3.15=fche 4.8=dy
+clip	fixed	0	1	2376	qofol	1	1.8=q 2.3=o 3.5=fol
+clip	fixed	0	1	2376	qofchedy	1	1.8=q 2.3=o 3.15=fche 4.8=dy
+clip	fixed	0	1	2506	qofol	1	1.10=qo 2.2=f 3.7=ol
+clip	fixed	0	1	2507	qofol	1	1.10=qo 2.2=f 3.7=ol
+clip	fixed	0	1	2922	qofol	2	1.17=qo 2.3=f 3.6=o 4.15=l
+clip	fixed	0	1	2923	qofol	1	1.17=qo 2.3=f 3.6=o 4.15=l
+clip	fixed	0	1	2956	qofol	1	1.17=qo 2.4=fo 3.14=l
+clip	fixed	0	1	2968	qofol	1	4.1=q 1.8=o 2.4=fo 3.2=l
+clip	fixed	0	1	2969	qofol	1	4.1=q 1.8=o 2.4=fo 3.2=l
+clip	fixed	0	1	2970	qofol	1	4.1=q 1.8=o 2.4=fo 3.2=l
+clip	fixed	0	-1	355	qofol	1	3.5=q 2.17=ofo 1.10=l
+clip	fixed	0	-1	652	qopol	2	3.10=q 2.4=op 1.5=ol
+clip	fixed	0	-1	652	qopchy	1	3.10=qo 2.7=pch 1.1=y
+clip	fixed	0	-1	653	qopol	2	3.10=q 2.4=op 1.5=ol
+clip	fixed	0	-1	653	qopchy	1	3.10=qo 2.7=pch 1.1=y
+clip	fixed	0	-1	654	qopol	2	3.10=q 2.4=op 1.5=ol
+clip	fixed	0	-1	654	qopchy	1	3.10=qo 2.7=pch 1.1=y
+clip	fixed	0	-1	1252	qofol	1	2.5=q 1.16=ofo 4.9=l
+clip	fixed	0	-1	1252	qofchedy	2	2.5=q 1.16=of 4.10=che 3.12=d 2.16=y
+clip	fixed	0	-1	1253	qofol	1	2.5=q 1.16=ofo 4.9=l
+clip	fixed	0	-1	1253	qofchedy	2	2.5=q 1.16=of 4.10=che 3.12=d 2.16=y
+clip	fixed	0	-1	1254	qofol	1	2.5=q 1.16=ofo 4.9=l
+clip	fixed	0	-1	1254	qofchedy	2	2.5=q 1.16=of 4.10=che 3.12=d 2.16=y
+clip	fixed	0	-1	1386	qopol	1	2.7=qo 1.3=p 4.1=ol
+clip	fixed	0	-1	1386	qopchedy	1	2.7=qo 1.3=p 4.12=che 3.14=dy
+clip	fixed	0	-1	1477	qopchy	1	2.9=qo 1.5=pch 4.10=y
+clip	fixed	0	-1	1477	qopchedy	1	2.9=qo 1.5=pch 4.6=ed 3.15=y
+clip	fixed	0	-1	2029	qofol	2	1.1=q 4.13=ofo 3.17=l
+clip	fixed	0	-1	2375	qopchedy	1	1.8=qo 4.4=pch 3.8=ed 2.15=y
+clip	fixed	0	-1	2376	qofol	1	1.8=q 4.5=o 3.5=fol
+clip	fixed	0	-1	2376	qopchedy	1	1.8=qo 4.4=pch 3.8=ed 2.15=y
+clip	fixed	0	-1	2489	qopchy	1	1.10=qo 4.6=pch 3.2=y
+clip	fixed	0	-1	2489	qopchedy	2	1.10=qo 4.6=pch 3.10=e 2.3=d 1.12=y
+clip	fixed	0	-1	2490	qopchy	1	1.10=qo 4.6=pch 3.2=y
+clip	fixed	0	-1	2490	qopchedy	2	1.10=qo 4.6=pch 3.10=e 2.3=d 1.12=y
+clip	fixed	0	-1	2505	qopol	1	1.10=q 4.3=op 3.7=ol
+clip	fixed	0	-1	2505	qopchy	1	1.10=q 4.3=op 3.17=ch 2.10=y
+clip	fixed	0	-1	2506	qopol	1	1.10=q 4.3=op 3.7=ol
+clip	fixed	0	-1	2506	qopchy	1	1.10=q 4.3=op 3.17=ch 2.10=y
+clip	fixed	0	-1	2506	qopchedy	1	1.10=q 4.3=op 3.17=che 2.17=d 1.15=y
+clip	fixed	0	-1	2507	qopol	1	1.10=q 4.3=op 3.7=ol
+clip	fixed	0	-1	2507	qopchy	1	1.10=q 4.3=op 3.17=ch 2.10=y
+clip	fixed	0	-1	2507	qopchedy	1	1.10=q 4.3=op 3.17=che 2.17=d 1.15=y
+clip	fixed	0	-1	2956	qofol	1	4.1=q 3.15=ofo 2.9=l
+clip	fixed	0	-1	2956	qofchedy	1	4.1=q 3.15=of 2.10=che 1.10=dy
+clip	fixed	0	-1	2974	qofol	1	4.1=qo 3.15=fol
+clip	fixed	0	-1	2984	qofol	1	4.2=qo 3.15=fol
+clip	fixed	0	-1	2985	qofol	1	4.2=qo 3.15=fol
+clip	fixed	0	-1	2986	qofol	1	4.2=qo 3.15=fol
+clip	fixed	0	-1	3159	qofol	2	4.5=q 3.10=o 2.8=f 1.16=ol
+clip	fixed	0	-1	3160	qofol	2	4.5=q 3.10=o 2.8=f 1.16=ol
+clip	fixed	0	-1	3319	qofol	1	4.8=q 3.8=o 2.11=fo 1.8=l
+clip	fixed	0	-1	3321	qofchedy	1	4.8=q 3.8=o 2.16=fche 1.1=d 4.13=y
+clip	fixed	0	-1	3322	qofchedy	1	4.8=q 3.8=o 2.16=fche 1.1=d 4.13=y
+clip	fixed	0	-1	3323	qofchedy	1	4.8=q 3.8=o 2.16=fche 1.1=d 4.13=y
+clip	fixed	1	1	1384	qofol	1	3.6=q 4.15=o 1.6=fo 2.5=l
+clip	fixed	1	1	1384	qofchedy	1	3.6=q 4.15=o 1.13=fche 2.7=dy
+clip	fixed	1	1	1385	qofol	1	3.6=q 4.15=o 1.6=fo 2.5=l
+clip	fixed	1	1	1385	qofchedy	1	3.6=q 4.15=o 1.13=fche 2.7=dy
+clip	fixed	1	1	1390	qofol	1	3.6=q 4.11=o 1.6=fo 2.5=l
+clip	fixed	1	1	1390	qofchedy	1	3.6=q 4.11=o 1.13=fche 2.7=dy
+clip	fixed	1	1	1889	qofol	2	3.15=q 4.5=o 1.11=fol
+clip	fixed	1	1	1889	qofchedy	1	3.15=qo 4.4=fch 1.16=e 2.16=dy
+clip	fixed	1	1	1890	qofol	1	3.15=q 4.5=o 1.11=fol
+clip	fixed	1	1	2698	qofol	1	2.14=q 3.5=o 4.13=fo 1.12=l
+clip	fixed	1	-1	52	qopol	1	1.14=q 4.7=op 3.11=ol
+clip	fixed	1	-1	53	qopol	1	1.14=q 4.7=op 3.11=ol
+clip	fixed	1	-1	54	qopol	1	1.14=q 4.7=op 3.11=ol
+clip	fixed	1	-1	55	qopol	1	1.14=q 4.7=op 3.11=ol
+clip	fixed	1	-1	340	qofol	1	4.1=q 3.16=ofo 2.10=l
+clip	fixed	1	-1	340	qofchedy	1	4.1=q 3.16=of 2.11=che 1.11=dy
+clip	fixed	1	-1	341	qofol	2	4.1=q 3.16=of 2.17=o 1.1=l
+clip	fixed	1	-1	341	qofchedy	1	4.1=q 3.16=of 2.11=che 1.11=dy
+clip	fixed	1	-1	342	qofol	1	4.1=q 3.16=ofo 2.10=l
+clip	fixed	1	-1	342	qofchedy	1	4.1=q 3.16=of 2.11=che 1.11=dy
+clip	fixed	1	-1	343	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	343	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	344	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	344	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	345	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	345	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	346	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	346	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	347	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	347	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	348	qofol	2	4.1=qo 3.16=fo 2.10=l
+clip	fixed	1	-1	348	qofchedy	1	4.1=qo 3.16=f 2.11=che 1.11=dy
+clip	fixed	1	-1	349	qofol	3	4.1=q 3.17=ofo 2.10=l
+clip	fixed	1	-1	654	qopchedy	1	4.8=qo 3.6=pch 2.13=e 1.16=dy
+clip	fixed	1	-1	655	qopchedy	1	4.8=qo 3.6=pch 2.13=e 1.16=dy
+clip	fixed	1	-1	656	qopchedy	1	4.8=qo 3.6=pch 2.13=e 1.16=dy
+clip	fixed	1	-1	657	qopchedy	1	4.8=qo 3.6=pch 2.13=e 1.16=dy
+clip	fixed	1	-1	913	qopol	1	4.13=q 3.8=op 2.11=o 1.2=l
+clip	fixed	1	-1	1607	qopol	1	3.11=q 2.4=op 1.5=ol
+clip	fixed	1	-1	1607	qopchy	1	3.11=q 2.4=op 1.16=ch 4.7=y
+clip	fixed	1	-1	1607	qopchedy	2	3.11=q 2.4=op 1.16=che 4.16=dy
+clip	fixed	1	-1	1608	qopol	1	3.11=q 2.4=op 1.5=ol
+clip	fixed	1	-1	1608	qopchy	1	3.11=q 2.4=op 1.16=ch 4.7=y
+clip	fixed	1	-1	1608	qopchedy	2	3.11=q 2.4=op 1.16=che 4.16=dy
+clip	fixed	1	-1	1660	qofol	1	3.12=q 2.5=o 1.12=fo 4.9=l
+clip	fixed	1	-1	1660	qopol	1	3.12=q 2.5=op 1.6=ol
+clip	fixed	1	-1	1660	qopchedy	1	3.12=q 2.5=op 1.17=che 4.17=dy
+clip	fixed	1	-1	1889	qopchedy	1	3.15=qo 2.13=pch 1.16=e 4.6=d 3.6=y
+clip	fixed	1	-1	1890	qofol	1	3.15=q 2.2=o 1.11=fol
+clip	fixed	1	-1	1890	qopchedy	1	3.15=qo 2.13=pch 1.16=e 4.6=d 3.6=y
+clip	fixed	1	-1	2270	qopchy	1	2.6=qo 1.1=pch 4.7=y
+clip	fixed	1	-1	2359	qopol	1	2.8=qo 1.3=p 4.1=ol
+clip	fixed	1	-1	2359	qopchy	1	2.8=qo 1.3=pch 4.9=y
+clip	fixed	1	-1	2363	qopol	1	2.8=qo 1.3=p 4.1=ol
+clip	fixed	1	-1	2506	qopchy	1	2.11=qo 1.6=pch 4.12=y
+clip	fixed	1	-1	2562	qopchy	1	2.12=qo 1.7=pch 4.13=y
+clip	fixed	1	-1	2563	qopchy	1	2.12=qo 1.7=pch 4.13=y
+clip	fixed	1	-1	2698	qopchedy	1	2.14=qo 1.10=pch 4.15=e 3.6=d 2.16=y
+clip	fixed	1	-1	2699	qopchedy	1	2.14=qo 1.10=pch 4.15=e 3.6=d 2.16=y
+clip	fixed	1	-1	2700	qopchedy	1	2.14=qo 1.10=pch 4.15=e 3.6=d 2.16=y
+clip	fixed	1	-1	3167	qofol	1	1.5=q 4.17=of 3.1=ol
+clip	fixed	1	-1	3168	qofol	1	1.5=q 4.17=of 3.1=ol
+clip	fixed	1	-1	3169	qofol	1	1.5=q 4.17=of 3.1=ol
+clip	fixed	1	-1	3171	qofol	1	1.5=q 4.17=of 3.1=ol
+clip	fixed	1	-1	3464	qopol	1	1.11=q 4.3=op 3.7=ol
+clip	fixed	1	-1	3465	qopol	1	1.11=q 4.3=op 3.7=ol
+clip	fixed	1	-1	3466	qopol	1	1.11=q 4.3=op 3.7=ol
+clip	fixed	2	1	142	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	143	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	144	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	145	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	146	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	147	qofol	1	2.17=qo 3.1=fo 4.7=l
+clip	fixed	2	1	1238	qofchedy	3	4.1=q 1.14=o 2.11=fch 3.6=e 4.8=d 1.10=y
+clip	fixed	2	1	1239	qofchedy	3	4.1=q 1.14=o 2.11=fch 3.6=e 4.8=d 1.10=y
+clip	fixed	2	1	1462	qofol	1	4.6=q 1.13=o 2.9=fo 3.17=l
+clip	fixed	2	1	1462	qofchedy	1	4.6=q 1.13=o 2.9=f 3.4=ch 4.9=e 1.15=dy
+clip	fixed	2	1	2177	qofol	1	3.4=q 4.14=o 1.4=fo 2.17=l
+clip	fixed	2	1	2178	qofol	1	3.4=q 4.14=o 1.4=fo 2.17=l
+clip	fixed	2	1	2179	qofol	1	3.4=q 4.14=o 1.4=fo 2.17=l
+clip	fixed	2	1	2180	qofol	1	3.4=q 4.14=o 1.4=fo 2.17=l
+clip	fixed	2	1	2232	qofchedy	1	3.5=q 4.15=o 1.12=fche 2.6=dy
+clip	fixed	2	1	2287	qofol	1	3.6=q 4.1=o 1.6=fo 2.5=l
+clip	fixed	2	1	2287	qofchedy	1	3.6=q 4.1=o 1.13=fche 2.7=dy
+clip	fixed	2	1	2288	qofol	1	3.6=q 4.1=o 1.6=fo 2.5=l
+clip	fixed	2	1	2288	qofchedy	1	3.6=q 4.1=o 1.13=fche 2.7=dy
+clip	fixed	2	-1	146	qofol	1	2.17=q 1.14=o 4.11=fol
+clip	fixed	2	-1	147	qofol	1	2.17=q 1.14=o 4.11=fol
+clip	fixed	2	-1	516	qofol	1	1.6=q 4.9=o 3.8=fo 2.6=l
+clip	fixed	2	-1	517	qofol	1	1.6=q 4.9=o 3.8=fo 2.6=l
+clip	fixed	2	-1	1343	qopchy	1	4.3=qo 3.2=p 2.13=ch 1.12=y
+clip	fixed	2	-1	1343	qopchedy	2	4.3=qo 3.2=p 2.13=ch 1.14=e 4.10=dy
+clip	fixed	2	-1	1462	qopol	1	4.6=q 3.1=op 2.3=ol
+clip	fixed	2	-1	1462	qopchy	1	4.6=q 3.1=op 2.15=ch 1.5=y
+clip	fixed	2	-1	1462	qopchedy	1	4.6=q 3.1=op 2.15=che 1.15=dy
+clip	fixed	2	-1	1466	qopol	1	4.6=q 3.1=op 2.3=ol
+clip	fixed	2	-1	1466	qopchedy	1	4.6=q 3.1=op 2.15=che 1.15=dy
+clip	fixed	2	-1	1467	qopchedy	2	4.6=q 3.1=op 2.15=che 1.15=d 4.12=y
+clip	fixed	2	-1	2224	qofol	1	3.5=q 2.9=o 1.5=f 4.15=ol
+clip	fixed	2	-1	2287	qopchedy	1	3.6=qo 2.3=pch 1.4=ed 4.12=y
+clip	fixed	2	-1	2408	qopol	1	3.9=q 2.2=op 1.3=ol
+clip	fixed	2	-1	2408	qopchedy	1	3.9=q 2.2=op 1.15=che 4.15=dy
+clip	fixed	2	-1	2409	qopol	1	3.9=q 2.2=op 1.3=ol
+clip	fixed	2	-1	2409	qopchedy	1	3.9=q 2.2=op 1.15=che 4.15=dy
+clip	fixed	2	-1	2410	qopol	1	3.9=q 2.2=op 1.3=ol
+clip	fixed	2	-1	2410	qopchedy	1	3.9=q 2.2=op 1.15=che 4.15=dy
+clip	fixed	2	-1	2411	qofol	1	3.9=q 2.2=o 1.9=fo 4.6=l
+clip	fixed	2	-1	2411	qopol	1	3.9=q 2.2=op 1.3=ol
+clip	fixed	2	-1	2411	qopchedy	1	3.9=q 2.2=op 1.15=che 4.15=dy
+clip	fixed	2	-1	2412	qofol	1	3.9=q 2.2=o 1.9=fo 4.6=l
+clip	fixed	2	-1	2412	qopol	1	3.9=q 2.2=op 1.3=ol
+clip	fixed	2	-1	2412	qopchedy	1	3.9=q 2.2=op 1.15=che 4.15=dy
+clip	fixed	2	-1	2918	qofol	1	2.1=q 1.14=ofo 4.16=l
+clip	fixed	2	-1	3047	qofol	2	2.3=qo 1.16=fo 4.8=l
+clip	fixed	2	-1	3263	qopol	1	2.8=qo 1.3=p 4.1=ol
+clip	fixed	2	-1	3263	qopchy	1	2.8=qo 1.3=pch 4.9=y
+clip	fixed	3	-1	199	qofol	1	2.2=q 1.15=ofo 4.17=l
+clip	fixed	3	-1	1152	qofol	1	1.2=q 4.15=ofo 3.10=l
+clip	fixed	3	-1	1152	qofchedy	1	1.2=q 4.15=of 3.11=ch 2.8=e 1.9=dy
+clip	fixed	3	-1	1153	qofol	1	1.2=q 4.15=ofo 3.10=l
+clip	fixed	3	-1	1153	qofchedy	1	1.2=q 4.15=of 3.11=ch 2.8=e 1.9=dy
+clip	fixed	3	-1	1154	qofol	1	1.2=q 4.15=ofo 3.10=l
+clip	fixed	3	-1	1154	qofchedy	1	1.2=q 4.15=of 3.11=ch 2.8=e 1.9=dy
+clip	fixed	3	-1	2060	qofol	1	4.1=q 3.17=ofo 2.10=l
+clip	fixed	3	-1	2060	qofchedy	1	4.1=q 3.17=of 2.11=che 1.11=dy
+clip	fixed	3	-1	2063	qofol	1	4.1=q 3.17=ofo 2.10=l
+clip	fixed	3	-1	2063	qofchedy	1	4.1=q 3.17=of 2.11=che 1.11=dy
+clip	fixed	3	-1	2064	qofol	2	4.1=q 3.17=of 2.4=o 1.15=l
+clip	fixed	3	-1	2064	qofchedy	2	4.1=q 3.17=of 2.11=che 1.11=d 4.16=y
+clip	fixed	3	-1	2075	qofol	1	4.1=qo 3.17=fol
+clip	fixed	3	-1	2076	qofol	1	4.1=qo 3.17=fol
+clip	fixed	3	-1	2077	qofol	1	4.1=qo 3.17=fol
+clip	fixed	3	-1	2314	qopol	1	4.7=q 3.1=op 2.4=ol
+clip	fixed	3	-1	3346	qopol	2	3.11=q 2.5=op 1.6=ol
+clip	follow	0	1	2021	qopchy	3	2.1=q 3.12=op 4.14=chy
+clip	follow	0	1	2022	qopchy	3	2.1=q 3.12=op 4.14=chy
+clip	follow	0	1	2023	qopchy	3	2.1=q 3.12=op 4.14=chy
+clip	follow	0	1	2024	qopchy	2	1.1=q 2.12=op 3.15=ch 4.15=y
+clip	follow	0	1	2025	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2026	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2027	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2028	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2029	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2030	qopchy	2	1.1=qo 2.12=p 3.15=ch 4.15=y
+clip	follow	0	1	2031	qopchy	1	2.1=qo 3.12=p 4.14=chy
+clip	follow	0	1	2032	qopchy	1	2.1=qo 3.12=p 4.14=chy
+clip	follow	0	1	2033	qopchy	1	2.1=qo 3.12=p 4.14=chy
+clip	follow	0	1	2034	qopchy	3	2.1=qo 3.12=p 4.14=ch 1.4=y
+clip	follow	0	1	2035	qopchy	3	2.1=qo 3.12=p 4.14=ch 1.4=y
+clip	follow	0	1	2036	qopchy	3	2.1=qo 3.12=p 4.14=ch 1.4=y
+clip	follow	0	1	2037	qopchy	1	3.1=qo 4.15=pch 1.4=y
+clip	follow	0	1	2038	qopchypcho	2	2.1=q 3.17=o 4.15=pch 1.4=y 2.15=pch 3.17=o
+clip	follow	0	1	2038	qopchy	2	2.1=q 3.17=o 4.15=pch 1.4=y
+clip	follow	0	1	2039	qopchypcho	2	2.1=q 3.17=o 4.15=pch 1.4=y 2.15=pch 3.17=o
+clip	follow	0	1	2039	qopchy	2	2.1=q 3.17=o 4.15=pch 1.4=y
+clip	follow	0	1	2040	qopchypcho	2	2.1=q 3.17=o 4.15=pch 1.4=y 2.15=pch 3.17=o
+clip	follow	0	1	2040	qopchy	2	2.1=q 3.17=o 4.15=pch 1.4=y
+clip	follow	0	1	2041	qopchypcho	2	2.1=q 3.17=o 4.15=pch 1.4=y 2.15=pch 3.17=o
+clip	follow	0	1	2041	qopchy	2	2.1=q 3.17=o 4.15=pch 1.4=y
+clip	follow	0	1	2042	qopchypcho	3	1.2=qo 2.15=pch 3.4=y 4.15=p 1.14=ch 2.16=o
+clip	follow	0	1	2042	qopchy	3	1.2=qo 2.15=pch 3.4=y
+clip	follow	0	1	2043	qopchypcho	1	1.2=qo 2.15=pch 3.4=y 4.15=p 1.14=ch 2.16=o
+clip	follow	0	1	2043	qopchy	1	1.2=qo 2.15=pch 3.4=y
+clip	follow	0	1	2044	qopchypcho	1	1.2=qo 2.15=pch 3.4=y 4.15=p 1.14=ch 2.16=o
+clip	follow	0	1	2044	qopchy	1	1.2=qo 2.15=pch 3.4=y
+clip	follow	0	1	2061	qopchy	4	1.2=q 2.13=op 3.15=ch 4.16=y
+clip	follow	0	-1	2013	qopchy	1	3.1=q 2.12=op 1.13=chy
+clip	follow	0	-1	2013	qopchedy	1	3.1=q 2.12=op 1.13=ch 4.4=e 3.7=dy
+clip	follow	0	-1	2014	qopchy	1	3.1=q 2.12=op 1.13=chy
+clip	follow	0	-1	2014	qopchedy	1	3.1=q 2.12=op 1.13=ch 4.4=e 3.7=dy
+clip	follow	0	-1	2015	qopol	1	3.1=q 2.12=op 1.5=o 4.17=l
+clip	follow	0	-1	2015	qopchy	1	3.1=q 2.12=op 1.13=chy
+clip	follow	0	-1	2015	qopchedy	1	3.1=q 2.12=op 1.13=ch 4.4=e 3.7=dy
+clip	follow	0	-1	2016	qopol	1	3.1=q 2.12=op 1.5=o 4.17=l
+clip	follow	0	-1	2016	qopchy	1	3.1=q 2.12=op 1.13=chy
+clip	follow	0	-1	2017	qopchy	1	3.1=q 2.12=op 1.13=chy
+clip	follow	0	-1	2021	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2022	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2023	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2024	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2025	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2026	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2027	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2028	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2029	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2030	qopchy	1	2.1=qo 1.14=pch 4.15=y
+clip	follow	0	-1	2031	qopchy	3	1.1=q 4.12=op 3.15=ch 2.15=y
+clip	follow	0	-1	2032	qopchy	3	1.1=q 4.12=op 3.15=ch 2.15=y
+clip	follow	0	-1	2033	qopchy	5	1.1=q 4.12=op 3.15=ch 2.15=y
+clip	follow	0	-1	2033	qopchedy	2	1.1=qo 4.15=pch 3.4=e 2.8=dy
+clip	follow	0	-1	2034	qopchy	2	2.1=qo 1.14=p 4.14=ch 3.16=y
+clip	follow	0	-1	2034	qopchedy	1	2.1=qo 1.14=p 4.14=ch 3.4=e 2.8=dy
+clip	follow	0	-1	2035	qopchy	3	2.1=qo 1.14=p 4.14=ch 3.16=y
+clip	follow	0	-1	2035	qopchedy	1	2.1=qo 1.14=p 4.14=ch 3.4=e 2.8=dy
+clip	follow	0	-1	2036	qopchy	4	2.1=qo 1.14=p 4.14=ch 3.16=y
+clip	follow	0	-1	2036	qopchedy	1	2.1=qo 1.14=p 4.14=ch 3.4=e 2.8=dy
+clip	follow	0	-1	2037	qopchy	1	3.1=qo 2.15=pch 1.4=y
+clip	follow	0	-1	2038	qopchypcho	2	3.1=qo 2.15=pch 1.4=y 4.15=p 3.15=ch 2.16=o
+clip	follow	0	-1	2038	qopchy	1	3.1=qo 2.15=pch 1.4=y
+clip	follow	0	-1	2039	qopchypcho	2	3.1=qo 2.15=pch 1.4=y 4.15=p 3.15=ch 2.16=o
+clip	follow	0	-1	2039	qopchy	1	3.1=qo 2.15=pch 1.4=y
+clip	follow	0	-1	2040	qopchypcho	2	3.1=qo 2.15=pch 1.4=y 4.15=p 3.15=ch 2.16=o
+clip	follow	0	-1	2040	qopchy	1	3.1=qo 2.15=pch 1.4=y
+clip	follow	0	-1	2041	qopchypcho	2	3.1=qo 2.15=pch 1.4=y 4.15=p 3.15=ch 2.16=o
+clip	follow	0	-1	2041	qopchy	1	3.1=qo 2.15=pch 1.4=y
+clip	follow	0	-1	2042	qopchypcho	2	3.1=qo 2.15=pch 1.4=y 4.15=p 3.15=ch 2.16=o
+clip	follow	0	-1	2042	qopchy	2	1.2=qo 4.15=pch 3.4=y
+clip	follow	0	-1	2043	qopol	2	1.2=q 4.12=op 3.17=o 2.17=l
+clip	follow	0	-1	2043	qopchy	1	1.2=qo 4.15=pch 3.4=y
+clip	follow	0	-1	2044	qopol	2	1.2=q 4.12=op 3.17=o 2.17=l
+clip	follow	0	-1	2044	qopchy	1	1.2=qo 4.15=pch 3.4=y
+clip	follow	0	-1	2061	qopchy	6	1.2=qo 4.12=p 3.15=ch 2.8=y
+clip	follow	1	1	2870	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+clip	follow	1	1	2871	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+clip	follow	1	1	2872	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+clip	follow	1	1	2873	qopchy	1	3.1=q 4.10=op 1.13=ch 2.6=y
+clip	follow	1	1	2908	qopchy	2	3.2=qo 4.13=p 1.13=ch 2.14=y
+clip	follow	1	1	2909	qopol	1	3.2=qo 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2909	qopchy	2	3.2=qo 4.13=p 1.13=ch 2.14=y
+clip	follow	1	1	2910	qopol	1	3.2=qo 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2910	qopchypcho	1	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o
+clip	follow	1	1	2910	qopchy	2	3.2=qo 4.13=p 1.13=ch 2.14=y
+clip	follow	1	1	2910	qopchedy	1	3.2=qo 4.13=p 1.13=ch 2.4=e 3.5=d 4.6=y
+clip	follow	1	1	2911	qopol	1	3.2=qo 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2911	qopchypcho	1	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o
+clip	follow	1	1	2911	qopchy	2	3.2=qo 4.13=p 1.13=ch 2.14=y
+clip	follow	1	1	2911	qopchedy	1	3.2=qo 4.13=p 1.13=ch 2.4=e 3.5=d 4.6=y
+clip	follow	1	1	2912	qopol	2	2.1=q 3.7=o 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2913	qopol	2	2.1=q 3.7=o 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2913	qopchy	1	2.1=qo 3.17=pch 4.6=y
+clip	follow	1	1	2913	qopchedy	1	2.1=qo 3.17=pch 4.3=e 1.6=dy
+clip	follow	1	1	2914	qopol	2	2.1=q 3.7=o 4.13=p 1.11=o 2.17=l
+clip	follow	1	1	2914	qopchy	1	2.1=qo 3.17=pch 4.6=y
+clip	follow	1	1	2914	qopchedy	1	2.1=qo 3.17=pch 4.3=e 1.6=dy
+clip	follow	1	1	2922	qopchy	1	2.1=qo 3.17=pch 4.3=y
+clip	follow	1	-1	2870	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2871	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2872	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2873	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2874	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2875	qopchy	1	3.1=q 2.11=op 1.13=ch 4.2=y
+clip	follow	1	-1	2908	qopchy	2	3.2=q 2.12=op 1.13=chy
+clip	follow	1	-1	2908	qopchedy	2	3.2=q 2.12=op 1.13=ch 4.3=e 3.5=d 2.14=y
+clip	follow	1	-1	2909	qopchy	2	3.2=q 2.12=op 1.13=chy
+clip	follow	1	-1	2909	qopchedy	2	3.2=q 2.12=op 1.13=ch 4.3=e 3.5=d 2.14=y
+clip	follow	1	-1	2910	qopchypcho	2	3.2=q 2.12=op 1.13=chy 4.13=pch 3.7=o
+clip	follow	1	-1	2910	qopchy	4	3.2=q 2.12=op 1.13=ch 4.6=y
+clip	follow	1	-1	2910	qopchedy	2	3.2=q 2.12=op 1.13=ch 4.3=e 3.5=d 2.14=y
+clip	follow	1	-1	2911	qopchypcho	2	3.2=q 2.12=op 1.13=chy 4.13=pch 3.7=o
+clip	follow	1	-1	2911	qopchy	4	3.2=q 2.12=op 1.13=ch 4.6=y
+clip	follow	1	-1	2911	qopchedy	2	3.2=q 2.12=op 1.13=ch 4.3=e 3.5=d 2.14=y
+clip	follow	1	-1	2912	qopol	1	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l
+clip	follow	1	-1	2912	qopchy	1	2.1=q 1.11=o 4.13=p 3.16=ch 2.14=y
+clip	follow	1	-1	2912	qopchedy	2	2.1=q 1.11=o 4.13=p 3.16=ch 2.4=e 1.6=dy
+clip	follow	1	-1	2913	qopol	1	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l
+clip	follow	1	-1	2913	qopchy	1	2.1=q 1.11=o 4.13=p 3.16=ch 2.14=y
+clip	follow	1	-1	2913	qopchedy	2	2.1=q 1.11=o 4.13=p 3.16=ch 2.4=e 1.6=dy
+clip	follow	1	-1	2914	qopol	1	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l
+clip	follow	1	-1	2914	qopchy	1	2.1=q 1.11=o 4.13=p 3.16=ch 2.14=y
+clip	follow	1	-1	2914	qopchedy	2	2.1=q 1.11=o 4.13=p 3.16=ch 2.4=e 1.6=dy
+clip	follow	1	-1	2916	qopchypcho	1	3.2=qo 2.15=pch 1.14=yp 4.13=ch 3.7=o
+clip	follow	1	-1	2921	qopchy	1	2.1=q 1.11=op 4.13=ch 3.15=y
+clip	follow	1	-1	2922	qopchy	1	2.1=qo 1.14=pch 4.3=y
+clip	follow	2	1	164	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	165	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	166	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	167	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	168	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	169	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	170	qopchy	2	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	171	qopchy	1	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	1	172	qopchy	1	2.1=qo 3.14=pch 4.4=y
+clip	follow	2	-1	164	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	165	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	166	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	167	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	168	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	169	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	170	qopchy	1	3.1=qo 2.12=p 1.13=ch 4.4=y
+clip	follow	2	-1	171	qopchy	1	2.1=q 1.10=op 4.12=chy
+clip	follow	2	-1	172	qopchy	1	2.1=q 1.10=op 4.12=chy
+clip	follow	2	-1	173	qopchy	1	2.1=q 1.10=op 4.12=chy
+clip	follow	2	-1	174	qopchy	2	2.1=q 1.10=op 4.12=chy
+clip	follow	3	1	1078	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.8=dy
+clip	follow	3	1	1079	qopchedy	1	2.1=qo 3.14=pch 4.1=e 1.8=dy
+clip	follow	3	1	1127	qopchy	1	3.1=qo 4.10=p 1.15=ch 2.5=y
+clip	follow	3	1	1128	qopchy	1	3.1=qo 4.10=p 1.15=ch 2.5=y
+clip	follow	3	1	1129	qopchy	1	3.1=qo 4.10=p 1.15=ch 2.5=y
+clip	follow	3	1	1130	qopchy	1	3.1=qo 4.10=p 1.15=ch 2.5=y
+clip	follow	3	1	1132	qopchy	1	1.1=qo 2.15=pch 3.15=y
+clip	follow	3	-1	1078	qopchy	2	2.1=q 1.12=op 4.12=ch 3.6=y
+clip	follow	3	-1	1079	qopchy	2	2.1=q 1.12=op 4.12=ch 3.6=y
+clip	follow	3	-1	1107	qopchy	2	2.2=q 1.12=op 4.13=ch 3.3=y
+clip	follow	3	-1	1107	qopchedy	1	2.2=qo 1.15=pch 4.2=e 3.7=dy
+clip	follow	3	-1	1127	qopchy	2	1.1=qo 4.10=p 3.14=ch 2.5=y
+clip	follow	3	-1	1128	qopchy	2	1.1=qo 4.10=p 3.14=ch 2.5=y
+clip	follow	3	-1	1129	qopchy	2	1.1=qo 4.10=p 3.14=ch 2.5=y
+clip	follow	3	-1	1130	qopchy	2	1.1=qo 4.10=p 3.14=ch 2.5=y
+clip	follow	3	-1	1132	qopchy	1	1.1=qo 4.14=pch 3.15=y

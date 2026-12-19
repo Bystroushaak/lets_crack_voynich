@@ -1,0 +1,775 @@
+book	mode	word	cuts	anchors	passing	pairs	singles	open_pairs	visible	example
+latin_aegidius_corboliensis_medicaminum	source	qokeedy	12	80	1	21	347	23	391	138633 dolorem,contra 767 67 21 347 23 379
+latin_aegidius_corboliensis_medicaminum	source	qokeedy	23	26	0	4	120	4	246	35306 robati,scuef 565 56 2 46 2 246
+latin_aegidius_corboliensis_medicaminum	source	qokeedy	13	34	0	5	307	5	321	65049 emficos,ontra 577 77 2 307 2 317
+latin_aegidius_corboliensis_medicaminum	source	qokedy	12	36	0	4	120	4	246	35306 robati,scuef 565 56 2 46 2 246
+latin_aegidius_corboliensis_medicaminum	source	qokedy	23	127	3	21	460	21	902	15256 membr,orum 454 45 21 254 21 298
+latin_aegidius_corboliensis_medicaminum	source	qokedy	13	71	0	10	514	15	1101	130842 oluitn,ares 464 46 2 88 15 454
+latin_aegidius_corboliensis_medicaminum	source	qokEEdy	12	36	0	4	120	4	246	35306 robati,scuef 565 56 2 46 2 246
+latin_aegidius_corboliensis_medicaminum	source	qokEEdy	23	78	3	21	460	21	902	15256 membr,orum 454 45 21 254 21 298
+latin_aegidius_corboliensis_medicaminum	source	qokEEdy	13	51	0	10	514	15	1101	145368 corfor,ibus 464 46 8 514 8 539
+latin_aegidius_corboliensis_medicaminum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_aegidius_corboliensis_medicaminum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_aegidius_corboliensis_medicaminum	shuffled	qokeedy	13	1	0	2	3	2	11	137039 atiusin,isuna 575 57 2 3 2 11
+latin_aegidius_corboliensis_medicaminum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_aegidius_corboliensis_medicaminum	shuffled	qokedy	23	15	0	2	27	2	200	124631 uodsa,eisa 454 45 2 27 2 200
+latin_aegidius_corboliensis_medicaminum	shuffled	qokedy	13	9	0	2	17	2	187	18458 itmisf,tiec 464 46 2 17 2 187
+latin_aegidius_corboliensis_medicaminum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_aegidius_corboliensis_medicaminum	shuffled	qokEEdy	23	11	0	2	27	2	200	124631 uodsa,eisa 454 45 2 27 2 200
+latin_aegidius_corboliensis_medicaminum	shuffled	qokEEdy	13	6	0	2	17	2	187	18458 itmisf,tiec 464 46 2 17 2 187
+latin_alphita	source	qokeedy	12	54	0	4	159	4	159	44792 dicitur,cresso 766 66 4 159 4 159
+latin_alphita	source	qokeedy	23	82	0	6	150	6	545	49336 idestc,assia 565 56 6 70 6 545
+latin_alphita	source	qokeedy	13	50	0	4	163	4	573	63958 machusi,desto 575 57 2 26 2 573
+latin_alphita	source	qokedy	12	141	0	6	516	6	545	49335 cassia,idest 656 56 6 516 6 530
+latin_alphita	source	qokedy	23	121	3	15	519	19	1156	21583 turet,dici 545 45 8 196 19 310
+latin_alphita	source	qokedy	13	109	0	10	519	11	1150	36430 lacter,ides 644 44 6 519 6 992
+latin_alphita	source	qokEEdy	12	141	0	6	516	6	545	49335 cassia,idest 656 56 6 516 6 530
+latin_alphita	source	qokEEdy	23	76	1	15	359	19	407	21582 etdic,itur 454 45 15 359 16 407
+latin_alphita	source	qokEEdy	13	88	0	10	345	11	633	44795 cresso,itur 466 66 4 345 4 385
+latin_alphita	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_alphita	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_alphita	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_alphita	shuffled	qokedy	12	1	0	2	4	2	11	47470 soarrt,letiu 655 55 2 4 2 11
+latin_alphita	shuffled	qokedy	23	3	0	2	10	2	65	28611 uruui,aoii 544 44 2 7 2 65
+latin_alphita	shuffled	qokedy	13	4	0	2	9	2	59	28610 iuruui,aoii 644 44 2 7 2 59
+latin_alphita	shuffled	qokEEdy	12	1	0	2	4	2	11	47470 soarrt,letiu 655 55 2 4 2 11
+latin_alphita	shuffled	qokEEdy	23	1	0	2	10	2	44	47472 letiu,arrt 455 55 2 10 2 44
+latin_alphita	shuffled	qokEEdy	13	1	0	2	4	2	59	70126 nlensn,sire 464 46 2 4 2 59
+latin_bacon_secretum_secretorum	source	qokeedy	12	177	0	8	210	8	465	70745 fresumf,cionem 767 67 2 156 2 465
+latin_bacon_secretum_secretorum	source	qokeedy	23	153	0	29	461	45	786	20068 stella,rumet 565 56 6 219 6 310
+latin_bacon_secretum_secretorum	source	qokeedy	13	183	0	8	377	15	806	190276 etuolun,tatem 575 57 4 205 5 466
+latin_bacon_secretum_secretorum	source	qokedy	12	236	0	29	461	45	786	94951 comest,ionem 656 56 5 221 15 616
+latin_bacon_secretum_secretorum	source	qokedy	23	328	16	35	918	35	1385	64389 fossi,bile 545 45 9 94 17 369
+latin_bacon_secretum_secretorum	source	qokedy	13	359	8	46	805	66	1319	54310 itorum,subd 646 46 25 92 25 258
+latin_bacon_secretum_secretorum	source	qokEEdy	12	236	0	29	461	45	786	94951 comest,ionem 656 56 5 221 15 616
+latin_bacon_secretum_secretorum	source	qokEEdy	23	217	3	35	918	35	1323	109501 raria,cont 454 45 11 156 32 803
+latin_bacon_secretum_secretorum	source	qokEEdy	13	280	1	46	798	66	1319	54312 subdit,orum 464 46 26 596 26 625
+latin_bacon_secretum_secretorum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_bacon_secretum_secretorum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_bacon_secretum_secretorum	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_bacon_secretum_secretorum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_bacon_secretum_secretorum	shuffled	qokedy	23	14	0	2	26	2	308	47963 iotbm,eaeu 544 44 2 26 2 267
+latin_bacon_secretum_secretorum	shuffled	qokedy	13	13	0	2	53	2	406	116183 soiiia,ieee 464 46 2 53 2 402
+latin_bacon_secretum_secretorum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_bacon_secretum_secretorum	shuffled	qokEEdy	23	9	0	2	25	2	308	16674 betmi,eteo 454 45 2 25 2 280
+latin_bacon_secretum_secretorum	shuffled	qokEEdy	13	7	0	2	53	2	402	116183 soiiia,ieee 464 46 2 53 2 402
+latin_baldo_novus_esopus	source	qokeedy	12	1	0	2	8	2	8	9849 sedumcu,esufer 676 67 2 8 2 8
+latin_baldo_novus_esopus	source	qokeedy	23	1	0	2	7	2	23	22979 scietm,emini 565 56 2 7 2 23
+latin_baldo_novus_esopus	source	qokeedy	13	1	0	2	4	2	14	16460 iscauea,tsicu 575 57 2 4 2 14
+latin_baldo_novus_esopus	source	qokedy	12	1	0	2	7	2	23	22979 scietm,emini 565 56 2 7 2 23
+latin_baldo_novus_esopus	source	qokedy	23	16	0	7	91	8	330	589 nibus,cuis 544 44 7 68 7 319
+latin_baldo_novus_esopus	source	qokedy	13	19	0	7	113	8	306	15522 samodo,cuis 644 44 7 55 8 306
+latin_baldo_novus_esopus	source	qokEEdy	12	1	0	2	7	2	23	22979 scietm,emini 565 56 2 7 2 23
+latin_baldo_novus_esopus	source	qokEEdy	23	4	0	2	49	2	185	43821 sumfs,eris 454 45 2 49 2 185
+latin_baldo_novus_esopus	source	qokEEdy	13	7	0	3	113	3	169	18094 efarat,umcu 464 46 3 113 3 160
+latin_baldo_novus_esopus	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_baldo_novus_esopus	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_baldo_novus_esopus	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_baldo_novus_esopus	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_baldo_novus_esopus	shuffled	qokedy	23	4	0	2	6	2	34	29642 soobc,taut 454 45 2 3 2 34
+latin_baldo_novus_esopus	shuffled	qokedy	13	11	0	2	10	2	57	14064 meaaeu,eist 644 44 2 7 2 57
+latin_baldo_novus_esopus	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_baldo_novus_esopus	shuffled	qokEEdy	23	1	0	2	3	2	34	29642 soobc,taut 454 45 2 3 2 34
+latin_baldo_novus_esopus	shuffled	qokEEdy	13	4	0	2	6	2	43	1011 cnecue,iris 464 46 2 6 2 43
+latin_bernard_gordon_de_crisi	source	qokeedy	12	150	0	49	276	49	401	7855 uitufer,acione 767 67 2 276 2 354
+latin_bernard_gordon_de_crisi	source	qokeedy	23	133	3	14	410	17	671	115065 debili,tatem 565 56 14 200 17 334
+latin_bernard_gordon_de_crisi	source	qokeedy	13	203	0	11	400	15	666	82287 ficatet,signi 575 57 11 211 14 429
+latin_bernard_gordon_de_crisi	source	qokedy	12	205	8	14	410	23	671	18767 aliset,natur 656 56 6 322 13 360
+latin_bernard_gordon_de_crisi	source	qokedy	23	343	20	38	673	55	1703	75000 entis,faci 545 45 24 194 24 338
+latin_bernard_gordon_de_crisi	source	qokedy	13	317	18	115	673	122	1676	48240 incifi,tafr 646 46 12 204 15 329
+latin_bernard_gordon_de_crisi	source	qokEEdy	12	205	6	14	410	23	671	115064 itatem,debil 656 56 14 192 17 278
+latin_bernard_gordon_de_crisi	source	qokEEdy	23	227	5	38	673	55	1703	75001 facie,ntis 454 45 24 146 24 529
+latin_bernard_gordon_de_crisi	source	qokEEdy	13	248	9	115	673	122	1676	3132 cianai,nter 464 46 11 174 15 535
+latin_bernard_gordon_de_crisi	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_bernard_gordon_de_crisi	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_bernard_gordon_de_crisi	shuffled	qokeedy	13	1	0	2	3	2	17	63419 nscutst,reise 575 57 2 3 2 17
+latin_bernard_gordon_de_crisi	shuffled	qokedy	12	1	0	2	3	2	10	47841 unscen,oinat 655 55 2 3 2 10
+latin_bernard_gordon_de_crisi	shuffled	qokedy	23	12	0	2	43	2	327	150526 atner,iiee 544 44 2 43 2 327
+latin_bernard_gordon_de_crisi	shuffled	qokedy	13	7	0	2	40	2	316	150525 eatner,iiee 644 44 2 40 2 316
+latin_bernard_gordon_de_crisi	shuffled	qokEEdy	12	1	0	2	3	2	10	47841 unscen,oinat 655 55 2 3 2 10
+latin_bernard_gordon_de_crisi	shuffled	qokEEdy	23	7	0	2	25	2	168	77694 tisfd,eseo 454 45 2 16 2 167
+latin_bernard_gordon_de_crisi	shuffled	qokEEdy	13	2	0	2	17	2	121	159554 antrda,uaao 464 46 2 7 2 121
+latin_carpini_historia_mongalorum	source	qokeedy	12	24	0	3	44	3	98	5244 scentum,alicui 676 67 2 44 2 98
+latin_carpini_historia_mongalorum	source	qokeedy	23	30	0	5	74	6	125	63216 contra,aciem 565 56 2 74 2 101
+latin_carpini_historia_mongalorum	source	qokeedy	13	26	0	6	98	6	114	5276 isdecem,alicu 575 57 2 98 2 98
+latin_carpini_historia_mongalorum	source	qokedy	12	47	0	5	74	6	125	63216 contra,aciem 565 56 2 74 2 101
+latin_carpini_historia_mongalorum	source	qokedy	23	45	1	49	311	49	368	12377 homin,ibus 454 45 29 311 29 332
+latin_carpini_historia_mongalorum	source	qokedy	13	65	1	22	275	22	519	24935 tartar,orum 464 46 22 275 22 277
+latin_carpini_historia_mongalorum	source	qokEEdy	12	47	0	5	74	6	125	63216 contra,aciem 565 56 2 74 2 101
+latin_carpini_historia_mongalorum	source	qokEEdy	23	31	1	49	311	49	368	12377 homin,ibus 454 45 29 311 29 332
+latin_carpini_historia_mongalorum	source	qokEEdy	13	52	1	22	275	22	519	24935 tartar,orum 464 46 22 275 22 277
+latin_carpini_historia_mongalorum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_carpini_historia_mongalorum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_carpini_historia_mongalorum	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_carpini_historia_mongalorum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_carpini_historia_mongalorum	shuffled	qokedy	23	13	0	2	10	2	83	16507 ataus,ietu 454 45 2 9 2 83
+latin_carpini_historia_mongalorum	shuffled	qokedy	13	4	0	2	7	2	46	24795 faeini,oiid 644 44 2 7 2 46
+latin_carpini_historia_mongalorum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_carpini_historia_mongalorum	shuffled	qokEEdy	23	8	0	2	10	2	83	16507 ataus,ietu 454 45 2 9 2 83
+latin_carpini_historia_mongalorum	shuffled	qokEEdy	13	1	0	2	4	2	33	18593 emiumi,ucne 464 46 2 4 2 33
+latin_de_bury_philobiblon	source	qokeedy	12	7	0	2	48	2	112	26135 iudices,nostri 676 67 2 48 2 112
+latin_de_bury_philobiblon	source	qokeedy	23	51	0	3	136	6	340	58987 ruming,entia 565 56 2 136 2 291
+latin_de_bury_philobiblon	source	qokeedy	13	20	0	2	94	5	364	64070 rincifi,orumf 575 57 2 55 5 364
+latin_de_bury_philobiblon	source	qokedy	12	79	0	3	136	6	340	58987 ruming,entia 565 56 2 136 2 291
+latin_de_bury_philobiblon	source	qokedy	23	92	5	14	447	17	577	48112 nostr,orum 454 45 14 447 14 468
+latin_de_bury_philobiblon	source	qokedy	13	61	2	16	381	22	445	11975 criftu,raes 646 46 6 80 14 304
+latin_de_bury_philobiblon	source	qokEEdy	12	79	0	3	136	6	340	58987 ruming,entia 565 56 2 136 2 291
+latin_de_bury_philobiblon	source	qokEEdy	23	62	0	14	447	17	577	48112 nostr,orum 454 45 14 447 14 468
+latin_de_bury_philobiblon	source	qokEEdy	13	50	0	16	381	22	429	4412 ositum,frof 464 46 3 103 3 298
+latin_de_bury_philobiblon	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_de_bury_philobiblon	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_de_bury_philobiblon	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_de_bury_philobiblon	shuffled	qokedy	12	1	0	2	3	2	3	47992 uunori,nuect 655 55 2 3 2 3
+latin_de_bury_philobiblon	shuffled	qokedy	23	9	0	2	16	2	86	84417 metdt,ueti 544 44 2 16 2 86
+latin_de_bury_philobiblon	shuffled	qokedy	13	8	0	2	15	2	109	45456 nsihst,irit 464 46 2 10 2 109
+latin_de_bury_philobiblon	shuffled	qokEEdy	12	1	0	2	3	2	3	47992 uunori,nuect 655 55 2 3 2 3
+latin_de_bury_philobiblon	shuffled	qokEEdy	23	3	0	2	10	2	82	74690 roaua,eruu 454 45 2 9 2 82
+latin_de_bury_philobiblon	shuffled	qokEEdy	13	3	0	2	12	2	109	45456 nsihst,irit 464 46 2 10 2 109
+latin_de_mirabilibus_mundi	source	qokeedy	12	21	0	5	16	5	28	9823 iditate,etfrig 767 67 5 16 5 19
+latin_de_mirabilibus_mundi	source	qokeedy	23	16	0	3	43	4	138	21354 tincid,iture 565 56 2 32 2 138
+latin_de_mirabilibus_mundi	source	qokeedy	13	17	0	3	41	12	135	27807 tconsum,iture 575 57 2 30 2 135
+latin_de_mirabilibus_mundi	source	qokedy	12	22	0	3	43	4	138	21354 tincid,iture 565 56 2 32 2 138
+latin_de_mirabilibus_mundi	source	qokedy	23	47	1	14	163	16	270	31673 etdic,itur 454 45 14 160 16 270
+latin_de_mirabilibus_mundi	source	qokedy	13	49	0	5	160	13	237	31373 lacium,enti 464 46 2 100 2 237
+latin_de_mirabilibus_mundi	source	qokEEdy	12	22	0	3	43	4	138	21354 tincid,iture 565 56 2 32 2 138
+latin_de_mirabilibus_mundi	source	qokEEdy	23	32	0	14	163	16	270	31673 etdic,itur 454 45 14 160 16 270
+latin_de_mirabilibus_mundi	source	qokEEdy	13	39	0	5	108	13	237	31373 lacium,enti 464 46 2 100 2 237
+latin_de_mirabilibus_mundi	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokedy	23	5	0	2	11	2	75	26112 eieiu,aiie 544 44 2 11 2 75
+latin_de_mirabilibus_mundi	shuffled	qokedy	13	9	0	2	11	2	93	32508 aautse,eees 464 46 2 8 2 93
+latin_de_mirabilibus_mundi	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokEEdy	23	0	0	0	0	0	0	
+latin_de_mirabilibus_mundi	shuffled	qokEEdy	13	4	0	2	11	2	93	32508 aautse,eees 464 46 2 8 2 93
+latin_gesta_romanorum	source	qokeedy	12	20	0	4	41	4	89	53567 tascend,erunte 676 67 2 27 2 89
+latin_gesta_romanorum	source	qokeedy	23	12	0	4	33	4	112	17343 statua,taito 566 66 2 31 2 112
+latin_gesta_romanorum	source	qokeedy	13	7	0	2	183	2	187	29437 imeiest,domin 575 57 2 183 2 187
+latin_gesta_romanorum	source	qokedy	12	17	0	4	37	4	112	17343 statua,taito 566 66 2 31 2 112
+latin_gesta_romanorum	source	qokedy	23	58	3	82	255	82	565	27802 imfer,ator 545 45 82 242 82 259
+latin_gesta_romanorum	source	qokedy	13	65	0	8	214	10	413	24014 atrice,mfer 464 46 5 214 7 261
+latin_gesta_romanorum	source	qokEEdy	12	17	0	4	37	4	112	17343 statua,taito 566 66 2 31 2 112
+latin_gesta_romanorum	source	qokEEdy	23	37	1	82	255	82	565	27803 atori,mfer 454 45 27 255 82 383
+latin_gesta_romanorum	source	qokEEdy	13	46	0	8	214	8	413	6638 sfonsa,uero 464 46 3 118 3 268
+latin_gesta_romanorum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_gesta_romanorum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_gesta_romanorum	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_gesta_romanorum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_gesta_romanorum	shuffled	qokedy	23	3	0	2	9	2	72	82271 uisti,mtiu 544 44 2 9 2 72
+latin_gesta_romanorum	shuffled	qokedy	13	5	0	2	12	2	73	75759 corsan,oeet 644 44 2 12 2 73
+latin_gesta_romanorum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_gesta_romanorum	shuffled	qokEEdy	23	2	0	2	5	2	34	35331 ntril,otsc 454 45 2 5 2 34
+latin_gesta_romanorum	shuffled	qokEEdy	13	2	0	2	12	2	69	29241 eaigua,imtu 464 46 2 12 2 69
+latin_herbarium_egerton747	source	qokeedy	12	364	15	204	1284	220	1392	10745 uirtute,mhabet 767 67 204 585 220 681
+latin_herbarium_egerton747	source	qokeedy	23	492	127	146	1340	146	2020	20982 etdiss,uriam 565 56 146 315 146 335
+latin_herbarium_egerton747	source	qokeedy	13	503	22	71	820	71	1134	3070 essicca,turet 575 57 15 462 16 670
+latin_herbarium_egerton747	source	qokedy	12	770	187	146	1340	146	2020	20982 uriame,tdiss 656 56 98 245 146 348
+latin_herbarium_egerton747	source	qokedy	23	1227	167	105	1761	108	4220	189090 licuo,cuma 455 55 9 367 17 2213
+latin_herbarium_egerton747	source	qokedy	13	980	97	149	1734	149	4089	30080 domest,icum 646 46 19 363 19 1278
+latin_herbarium_egerton747	source	qokEEdy	12	770	179	146	1340	146	2020	20982 uriame,tdiss 656 56 98 245 146 348
+latin_herbarium_egerton747	source	qokEEdy	23	756	91	105	1761	108	4220	22657 ethum,idum 454 45 20 366 21 471
+latin_herbarium_egerton747	source	qokEEdy	13	726	70	149	1734	149	4007	8854 aromat,icum 464 46 17 385 22 1315
+latin_herbarium_egerton747	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_herbarium_egerton747	shuffled	qokeedy	23	4	0	2	8	2	71	100076 inrmfc,euieu 565 56 2 8 2 70
+latin_herbarium_egerton747	shuffled	qokeedy	13	7	0	2	6	2	27	267316 rleinit,tesss 575 57 2 5 2 27
+latin_herbarium_egerton747	shuffled	qokedy	12	6	0	2	8	2	71	100076 inrmfc,euieu 565 56 2 8 2 70
+latin_herbarium_egerton747	shuffled	qokedy	23	21	0	2	64	3	733	462235 nefio,uiei 454 45 2 64 2 566
+latin_herbarium_egerton747	shuffled	qokedy	13	21	0	2	63	2	702	288927 lusien,uiei 644 44 2 63 2 557
+latin_herbarium_egerton747	shuffled	qokEEdy	12	6	0	2	8	2	71	100076 inrmfc,euieu 565 56 2 8 2 70
+latin_herbarium_egerton747	shuffled	qokEEdy	23	11	0	2	64	2	733	462235 nefio,uiei 454 45 2 64 2 566
+latin_herbarium_egerton747	shuffled	qokEEdy	13	12	0	2	44	2	361	184965 cctime,oiie 464 46 2 44 2 355
+latin_kalila_et_dimna	source	qokeedy	12	48	0	6	92	6	122	89853 testudo,uidens 767 67 2 92 2 120
+latin_kalila_et_dimna	source	qokeedy	23	63	0	6	141	37	272	159527 rioimf,erato 565 56 2 118 2 272
+latin_kalila_et_dimna	source	qokeedy	13	41	0	4	302	4	335	118895 eisicut,disit 575 57 2 302 2 335
+latin_kalila_et_dimna	source	qokedy	12	109	0	6	151	37	317	23481 ?,selem 555 65 6 151 6 317
+latin_kalila_et_dimna	source	qokedy	23	123	7	34	401	34	1003	23481 selem,? 555 54 6 368 13 955
+latin_kalila_et_dimna	source	qokedy	13	140	4	37	398	116	941	8945 imfera,tori 646 46 37 188 116 418
+latin_kalila_et_dimna	source	qokEEdy	12	109	0	6	151	37	317	23481 ?,selem 555 65 6 151 6 317
+latin_kalila_et_dimna	source	qokEEdy	23	88	2	16	377	20	1003	67887 safie,ntem 454 45 10 252 20 843
+latin_kalila_et_dimna	source	qokEEdy	13	107	1	37	342	116	940	8945 ratori,imfe 464 46 37 193 116 333
+latin_kalila_et_dimna	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_kalila_et_dimna	shuffled	qokeedy	23	2	0	2	4	2	15	84637 neosft,timen 565 56 2 4 2 15
+latin_kalila_et_dimna	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_kalila_et_dimna	shuffled	qokedy	12	3	0	2	4	2	15	84637 neosft,timen 565 56 2 4 2 15
+latin_kalila_et_dimna	shuffled	qokedy	23	13	0	2	40	2	291	13733 srifs,ieie 454 45 2 40 2 291
+latin_kalila_et_dimna	shuffled	qokedy	13	10	0	2	19	2	153	72792 sitndr,useu 464 46 2 18 2 153
+latin_kalila_et_dimna	shuffled	qokEEdy	12	3	0	2	4	2	15	84637 neosft,timen 565 56 2 4 2 15
+latin_kalila_et_dimna	shuffled	qokEEdy	23	8	0	2	40	2	291	13733 srifs,ieie 454 45 2 40 2 291
+latin_kalila_et_dimna	shuffled	qokEEdy	13	5	0	2	18	2	153	72792 sitndr,useu 464 46 2 18 2 153
+latin_kempis_imitatio_christi	source	qokeedy	12	96	0	3	290	5	443	14691 ettenta,tiones 676 67 3 121 4 443
+latin_kempis_imitatio_christi	source	qokeedy	23	83	0	15	251	15	564	132230 confus,iones 565 56 4 156 13 564
+latin_kempis_imitatio_christi	source	qokeedy	13	111	0	6	448	11	637	51499 ethumil,itate 575 57 5 268 6 465
+latin_kempis_imitatio_christi	source	qokedy	12	132	1	15	251	25	564	157487 fassio,nibus 565 56 15 251 15 254
+latin_kempis_imitatio_christi	source	qokedy	23	265	43	38	611	57	1524	216227 idesi,deri 545 45 10 101 16 389
+latin_kempis_imitatio_christi	source	qokedy	13	293	45	59	609	60	1354	74126 ustuus,seru 646 46 13 172 13 416
+latin_kempis_imitatio_christi	source	qokEEdy	12	132	0	15	251	25	564	132230 confus,iones 565 56 4 156 13 564
+latin_kempis_imitatio_christi	source	qokEEdy	23	153	3	29	611	30	1334	103915 sanct,orum 454 45 29 417 29 444
+latin_kempis_imitatio_christi	source	qokEEdy	13	188	6	59	609	60	1354	23779 uirtut,ibus 464 46 17 506 17 620
+latin_kempis_imitatio_christi	shuffled	qokeedy	12	3	0	2	3	2	4	191272 eretfuu,daoies 767 67 2 3 2 4
+latin_kempis_imitatio_christi	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_kempis_imitatio_christi	shuffled	qokeedy	13	4	0	2	7	2	32	97642 citmesc,eeutu 575 57 2 7 2 32
+latin_kempis_imitatio_christi	shuffled	qokedy	12	1	0	2	5	2	21	189216 cotmmi,osiis 655 55 2 5 2 21
+latin_kempis_imitatio_christi	shuffled	qokedy	23	19	0	2	36	2	409	18285 iauie,eeia 544 44 2 36 2 409
+latin_kempis_imitatio_christi	shuffled	qokedy	13	15	0	2	37	2	392	126874 mtcnta,iuit 464 46 2 37 2 281
+latin_kempis_imitatio_christi	shuffled	qokEEdy	12	1	0	2	5	2	21	189216 cotmmi,osiis 655 55 2 5 2 21
+latin_kempis_imitatio_christi	shuffled	qokEEdy	23	11	0	2	24	2	297	73152 tferu,ieta 454 45 2 24 2 297
+latin_kempis_imitatio_christi	shuffled	qokEEdy	13	8	0	2	37	2	281	126874 mtcnta,iuit 464 46 2 37 2 281
+latin_legenda_aurea	source	qokeedy	12	47	0	3	142	3	146	70149 ianicui,christ 676 67 3 142 3 146
+latin_legenda_aurea	source	qokeedy	23	19	0	5	157	6	266	48354 frocid,entes 565 56 2 105 2 266
+latin_legenda_aurea	source	qokeedy	13	15	0	3	52	4	315	9138 tfaufer,ibuse 575 57 3 52 4 315
+latin_legenda_aurea	source	qokedy	12	32	0	5	157	6	266	48354 frocid,entes 565 56 2 105 2 266
+latin_legenda_aurea	source	qokedy	23	76	0	11	315	11	819	43592 erent,cuid 544 44 7 220 9 817
+latin_legenda_aurea	source	qokedy	13	95	0	7	311	7	744	352 minaet,cuid 644 44 7 148 7 712
+latin_legenda_aurea	source	qokEEdy	12	32	0	5	157	6	266	48354 frocid,entes 565 56 2 105 2 266
+latin_legenda_aurea	source	qokEEdy	23	46	0	11	315	11	819	966 esset,cuis 454 45 4 106 5 819
+latin_legenda_aurea	source	qokEEdy	13	70	0	4	311	6	744	25130 afraes,enti 464 46 2 197 3 705
+latin_legenda_aurea	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_legenda_aurea	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_legenda_aurea	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_legenda_aurea	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_legenda_aurea	shuffled	qokedy	23	13	0	2	34	2	246	131326 ieita,eiii 544 44 2 34 2 246
+latin_legenda_aurea	shuffled	qokedy	13	13	0	2	33	2	224	131325 oieita,eiii 644 44 2 33 2 224
+latin_legenda_aurea	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_legenda_aurea	shuffled	qokEEdy	23	3	0	2	13	2	156	49742 itosr,esia 454 45 2 13 2 156
+latin_legenda_aurea	shuffled	qokEEdy	13	6	0	2	17	2	128	31718 smfdrn,eiri 464 46 2 17 2 128
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokeedy	12	45	0	3	108	4	185	44985 etnutri,cionem 676 67 3 108 3 185
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokeedy	23	45	0	5	114	14	176	58502 itatem,cuant 565 56 4 114 6 176
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokeedy	13	38	0	3	158	5	159	26022 nonista,autem 575 57 2 158 2 159
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokedy	12	72	0	5	161	14	176	58502 itatem,cuant 565 56 4 114 6 176
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokedy	23	73	2	38	270	39	479	33689 natur,alis 545 45 17 156 36 479
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokedy	13	68	2	14	293	14	389	70967 animal,ibus 646 46 14 289 14 307
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokEEdy	12	72	0	5	161	14	176	58502 itatem,cuant 565 56 4 114 6 176
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokEEdy	23	47	1	38	270	39	456	59770 tumad,cuan 454 45 38 129 39 363
+latin_libellus_de_ingenio_bonae_nativitatis	source	qokEEdy	13	48	0	12	293	12	389	45841 temfor,ibus 464 46 12 293 12 304
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokedy	23	6	0	2	20	2	137	6144 aasic,eiet 544 44 2 20 2 137
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokedy	13	8	0	2	19	2	134	6143 naasic,eiet 644 44 2 19 2 134
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokEEdy	23	2	0	2	7	2	59	23170 inoii,tuas 454 45 2 5 2 59
+latin_libellus_de_ingenio_bonae_nativitatis	shuffled	qokEEdy	13	5	0	2	12	2	76	26316 uinimm,eeni 464 46 2 12 2 76
+latin_macer_floridus	source	qokeedy	12	21	0	2	11	2	23	13164 althaea,nteris 677 77 2 6 2 23
+latin_macer_floridus	source	qokeedy	23	7	0	3	14	3	55	41416 omburi,tcuec 565 56 2 9 2 55
+latin_macer_floridus	source	qokeedy	13	28	0	3	39	3	88	13165 althaea,teris 577 77 2 27 2 88
+latin_macer_floridus	source	qokedy	12	13	0	3	80	3	104	30363 ubditu,silli 655 55 2 61 2 104
+latin_macer_floridus	source	qokedy	23	77	0	6	150	9	418	5989 ommis,tumc 454 45 4 96 6 409
+latin_macer_floridus	source	qokedy	13	66	0	11	152	12	421	26824 raedic,tisf 464 46 6 55 11 290
+latin_macer_floridus	source	qokEEdy	12	13	0	3	80	3	104	19899 breuis,herba 655 55 2 80 2 85
+latin_macer_floridus	source	qokEEdy	23	46	0	6	150	9	409	74833 nigru,mcue 454 45 4 99 5 278
+latin_macer_floridus	source	qokEEdy	13	44	0	11	152	12	421	80922 uimmem,orem 464 46 4 135 4 321
+latin_macer_floridus	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_macer_floridus	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_macer_floridus	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_macer_floridus	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_macer_floridus	shuffled	qokedy	23	2	0	2	14	2	102	50715 seioe,eiis 454 45 2 14 2 102
+latin_macer_floridus	shuffled	qokedy	13	5	0	2	10	2	79	32190 aurtei,ciet 464 46 2 10 2 79
+latin_macer_floridus	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_macer_floridus	shuffled	qokEEdy	23	1	0	2	14	2	102	50715 seioe,eiis 454 45 2 14 2 102
+latin_macer_floridus	shuffled	qokEEdy	13	4	0	2	10	2	79	32190 aurtei,ciet 464 46 2 10 2 79
+latin_michael_scot_liber_introductorius	source	qokeedy	12	298	1	22	608	24	614	335779 ?,cuedam 666 66 20 608 20 614
+latin_michael_scot_liber_introductorius	source	qokeedy	23	271	3	27	658	29	1239	335779 cuedam,? 666 66 20 658 20 1239
+latin_michael_scot_liber_introductorius	source	qokeedy	13	253	1	29	451	31	892	397922 mconuen,iente 575 57 29 254 31 432
+latin_michael_scot_liber_introductorius	source	qokedy	12	415	7	27	658	29	1239	335779 cuedam,? 666 66 20 658 20 1239
+latin_michael_scot_liber_introductorius	source	qokedy	23	588	117	139	1374	141	3256	11854 cresc,itet 545 45 14 218 14 1084
+latin_michael_scot_liber_introductorius	source	qokedy	13	600	44	113	1236	124	3341	335779 cuedam,? 666 66 20 1236 20 3341
+latin_michael_scot_liber_introductorius	source	qokEEdy	12	415	3	27	658	29	1239	335779 cuedam,? 666 66 20 658 20 1239
+latin_michael_scot_liber_introductorius	source	qokEEdy	23	393	55	139	1043	141	3256	7424 ethum,idus 454 45 30 197 43 422
+latin_michael_scot_liber_introductorius	source	qokEEdy	13	463	12	35	1236	72	3341	335779 cuedam,? 666 66 20 1236 20 3341
+latin_michael_scot_liber_introductorius	shuffled	qokeedy	12	1	0	2	3	2	4	36658 lmlimlu,mdeees 676 67 2 3 2 4
+latin_michael_scot_liber_introductorius	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_michael_scot_liber_introductorius	shuffled	qokeedy	13	1	0	2	5	2	24	401478 naoneus,iicrc 575 57 2 5 2 24
+latin_michael_scot_liber_introductorius	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_michael_scot_liber_introductorius	shuffled	qokedy	23	30	0	2	71	2	687	325756 tnauu,iiut 454 45 2 65 2 585
+latin_michael_scot_liber_introductorius	shuffled	qokedy	13	27	0	2	70	2	712	181286 teissf,eiit 644 44 2 70 2 690
+latin_michael_scot_liber_introductorius	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_michael_scot_liber_introductorius	shuffled	qokEEdy	23	19	0	2	65	2	608	325756 tnauu,iiut 454 45 2 65 2 585
+latin_michael_scot_liber_introductorius	shuffled	qokEEdy	13	15	0	2	59	2	510	31326 sanmdg,eetu 464 46 2 59 2 510
+latin_oresme_de_monetis	source	qokeedy	12	20	0	2	128	2	154	26541 muelmut,atione 676 67 2 128 2 154
+latin_oresme_de_monetis	source	qokeedy	23	13	0	2	56	2	110	27727 mcuian,atura 565 56 2 56 2 106
+latin_oresme_de_monetis	source	qokeedy	13	16	0	6	155	6	236	16229 eaffell,ation 575 57 4 155 4 189
+latin_oresme_de_monetis	source	qokedy	12	18	0	3	56	3	110	27727 mcuian,atura 565 56 2 56 2 106
+latin_oresme_de_monetis	source	qokedy	23	36	0	4	241	7	454	30069 usura,cuam 455 55 4 93 4 272
+latin_oresme_de_monetis	source	qokedy	13	30	0	8	250	9	454	25304 lucrum,cuod 464 46 8 233 8 308
+latin_oresme_de_monetis	source	qokEEdy	12	18	0	3	56	3	110	27727 mcuian,atura 565 56 2 56 2 106
+latin_oresme_de_monetis	source	qokEEdy	23	24	0	4	241	5	454	52559 escaf,tion 454 45 2 241 2 334
+latin_oresme_de_monetis	source	qokEEdy	13	26	0	8	233	9	454	25304 lucrum,cuod 464 46 8 233 8 308
+latin_oresme_de_monetis	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_oresme_de_monetis	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_oresme_de_monetis	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_oresme_de_monetis	shuffled	qokedy	12	1	0	2	3	2	5	49180 amrnta,ueric 655 55 2 3 2 5
+latin_oresme_de_monetis	shuffled	qokedy	23	4	0	2	9	2	51	55308 suttu,ierf 454 45 2 4 2 51
+latin_oresme_de_monetis	shuffled	qokedy	13	2	0	2	8	2	42	26765 odrtie,ctia 644 44 2 8 2 42
+latin_oresme_de_monetis	shuffled	qokEEdy	12	1	0	2	3	2	5	49180 amrnta,ueric 655 55 2 3 2 5
+latin_oresme_de_monetis	shuffled	qokEEdy	23	2	0	2	4	2	51	55308 suttu,ierf 454 45 2 4 2 51
+latin_oresme_de_monetis	shuffled	qokEEdy	13	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	source	qokeedy	12	39	0	2	129	12	139	66953 ofhiama,fhilos 676 67 2 129 12 139
+latin_petrarch_contra_medicum	source	qokeedy	23	39	0	4	116	5	298	63045 stesar,cuide 565 56 2 116 2 298
+latin_petrarch_contra_medicum	source	qokeedy	13	36	0	4	106	4	169	32119 rogatus,inter 575 57 3 106 3 169
+latin_petrarch_contra_medicum	source	qokedy	12	58	0	4	116	5	298	2432 sedsci,entia 565 56 2 69 2 262
+latin_petrarch_contra_medicum	source	qokedy	23	80	1	11	300	13	993	93824 umest,cuis 544 44 11 193 13 993
+latin_petrarch_contra_medicum	source	qokedy	13	96	0	11	298	11	913	7655 isisti,cuis 644 44 11 134 11 891
+latin_petrarch_contra_medicum	source	qokEEdy	12	58	0	4	116	5	298	63045 stesar,cuide 565 56 2 116 2 298
+latin_petrarch_contra_medicum	source	qokEEdy	23	50	0	5	297	7	669	69618 sseal,icui 454 45 2 117 3 431
+latin_petrarch_contra_medicum	source	qokEEdy	13	66	0	6	298	6	583	59424 nobili,tate 464 46 4 127 6 284
+latin_petrarch_contra_medicum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	shuffled	qokedy	23	9	0	2	12	3	125	72934 ritet,etue 544 44 2 10 3 125
+latin_petrarch_contra_medicum	shuffled	qokedy	13	10	0	2	21	3	144	50332 ttalto,uieu 464 46 2 21 2 144
+latin_petrarch_contra_medicum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_petrarch_contra_medicum	shuffled	qokEEdy	23	5	0	2	12	2	119	70845 ulcaa,essi 454 45 2 12 2 119
+latin_petrarch_contra_medicum	shuffled	qokEEdy	13	6	0	2	21	2	144	50332 ttalto,uieu 464 46 2 21 2 144
+latin_platearius_practica	source	qokeedy	12	215	0	24	280	36	428	105083 sfrigid,itatee 676 67 7 106 36 428
+latin_platearius_practica	source	qokeedy	23	120	1	27	432	36	595	156955 dissin,teria 565 56 27 152 36 345
+latin_platearius_practica	source	qokeedy	13	145	9	20	441	27	653	36693 ethumid,itate 575 57 10 393 15 497
+latin_platearius_practica	source	qokedy	12	203	7	27	432	36	595	156949 dissin,teria 656 56 27 152 36 345
+latin_platearius_practica	source	qokedy	23	254	37	24	677	63	2218	39586 licuo,inea 455 55 19 119 20 722
+latin_platearius_practica	source	qokedy	13	327	30	47	692	79	2190	54446 melanc,olia 646 46 47 133 79 321
+latin_platearius_practica	source	qokEEdy	12	203	2	27	432	36	595	156949 dissin,teria 656 56 27 152 36 345
+latin_platearius_practica	source	qokEEdy	23	173	14	24	677	63	2208	39586 licuo,inea 455 55 19 119 20 722
+latin_platearius_practica	source	qokEEdy	13	251	23	47	692	79	2170	9744 citrin,orum 464 46 28 532 30 564
+latin_platearius_practica	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_platearius_practica	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_platearius_practica	shuffled	qokeedy	13	1	0	2	3	2	6	220868 lclluil,taorl 575 57 2 3 2 6
+latin_platearius_practica	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_platearius_practica	shuffled	qokedy	23	21	0	2	26	2	249	130903 cirua,aees 454 45 2 21 2 249
+latin_platearius_practica	shuffled	qokedy	13	19	0	2	25	2	260	1389 mamudo,iist 464 46 2 22 2 260
+latin_platearius_practica	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_platearius_practica	shuffled	qokEEdy	23	9	0	2	22	2	249	130903 cirua,aees 454 45 2 21 2 249
+latin_platearius_practica	shuffled	qokEEdy	13	10	0	2	22	2	260	1389 mamudo,iist 464 46 2 22 2 260
+latin_poggio_facetiae	source	qokeedy	12	22	0	3	30	4	59	67167 autsafi,entiam 676 67 2 30 2 59
+latin_poggio_facetiae	source	qokeedy	23	10	0	3	36	4	156	51995 clafid,ibusa 565 56 3 19 4 156
+latin_poggio_facetiae	source	qokeedy	13	27	0	3	37	4	166	38221 uaerent,ibusc 575 57 2 36 4 163
+latin_poggio_facetiae	source	qokedy	12	13	0	3	36	4	156	51995 clafid,ibusa 565 56 3 19 4 156
+latin_poggio_facetiae	source	qokedy	23	39	0	4	189	7	536	3004 cuaer,enti 454 45 4 189 5 536
+latin_poggio_facetiae	source	qokedy	13	35	0	2	159	3	487	64969 fatern,ecue 464 46 2 68 2 319
+latin_poggio_facetiae	source	qokEEdy	12	13	0	3	36	4	156	51995 clafid,ibusa 565 56 3 19 4 156
+latin_poggio_facetiae	source	qokEEdy	23	26	0	4	189	7	536	3004 cuaer,enti 454 45 4 189 5 536
+latin_poggio_facetiae	source	qokEEdy	13	25	0	2	159	3	487	70212 cumnos,esse 464 46 2 159 2 262
+latin_poggio_facetiae	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokedy	23	1	0	2	7	2	52	72515 erfnn,tate 544 44 2 7 2 52
+latin_poggio_facetiae	shuffled	qokedy	13	2	0	2	11	2	60	68969 nusios,unii 464 46 2 11 2 60
+latin_poggio_facetiae	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokEEdy	23	0	0	0	0	0	0	
+latin_poggio_facetiae	shuffled	qokEEdy	13	1	0	2	11	2	60	68969 nusios,unii 464 46 2 11 2 60
+latin_septem_sapientum	source	qokeedy	12	10	0	2	12	2	13	22087 eegotue,cuchar 676 67 2 12 2 12
+latin_septem_sapientum	source	qokeedy	23	12	0	3	44	3	60	4136 nosego,inter 565 56 3 44 3 52
+latin_septem_sapientum	source	qokeedy	13	7	0	2	53	3	56	1775 ntiorem,safie 575 57 2 53 3 54
+latin_septem_sapientum	source	qokedy	12	17	0	3	44	3	60	4136 nosego,inter 565 56 3 44 3 52
+latin_septem_sapientum	source	qokedy	23	31	0	3	65	11	235	7105 amcol,uite 454 45 2 60 2 235
+latin_septem_sapientum	source	qokedy	13	17	0	5	110	5	235	29772 euenit,cuid 464 46 5 95 5 235
+latin_septem_sapientum	source	qokEEdy	12	17	0	3	44	3	60	4136 nosego,inter 565 56 3 44 3 52
+latin_septem_sapientum	source	qokEEdy	23	19	0	3	65	11	235	7105 amcol,uite 454 45 2 60 2 235
+latin_septem_sapientum	source	qokEEdy	13	15	0	5	110	5	235	29772 euenit,cuid 464 46 5 95 5 235
+latin_septem_sapientum	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_septem_sapientum	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_septem_sapientum	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_septem_sapientum	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_septem_sapientum	shuffled	qokedy	23	2	0	2	6	2	22	36240 oitre,eami 454 45 2 6 2 22
+latin_septem_sapientum	shuffled	qokedy	13	4	0	2	9	2	56	18505 ftuteo,itet 464 46 2 9 2 56
+latin_septem_sapientum	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_septem_sapientum	shuffled	qokEEdy	23	1	0	2	6	2	22	36240 oitre,eami 454 45 2 6 2 22
+latin_septem_sapientum	shuffled	qokEEdy	13	3	0	2	9	2	56	18505 ftuteo,itet 464 46 2 9 2 56
+latin_torrella_imaginibus_astrologicis	source	qokeedy	12	67	0	8	392	11	702	286205 uitufer,atione 767 67 2 392 2 579
+latin_torrella_imaginibus_astrologicis	source	qokeedy	23	111	19	44	701	65	1080	9496 caeles,tibus 565 56 44 432 44 432
+latin_torrella_imaginibus_astrologicis	source	qokeedy	13	132	7	24	701	25	1056	34785 suferio,ribus 575 57 24 230 24 313
+latin_torrella_imaginibus_astrologicis	source	qokedy	12	170	28	44	701	65	1080	30966 ibusca,elest 656 56 36 302 44 398
+latin_torrella_imaginibus_astrologicis	source	qokedy	23	293	65	36	1076	74	2360	4019 corum,medi 545 45 13 269 13 292
+latin_torrella_imaginibus_astrologicis	source	qokedy	13	313	106	59	1077	83	1984	48147 oribus,doct 646 46 19 264 19 331
+latin_torrella_imaginibus_astrologicis	source	qokEEdy	12	170	25	44	701	65	1080	30966 ibusca,elest 656 56 36 302 44 398
+latin_torrella_imaginibus_astrologicis	source	qokEEdy	23	173	12	35	1076	74	2016	29228 alicu,orum 454 45 15 1023 15 1064
+latin_torrella_imaginibus_astrologicis	source	qokEEdy	13	216	52	59	1077	83	1960	25782 suferi,orum 464 46 49 785 49 918
+latin_torrella_imaginibus_astrologicis	shuffled	qokeedy	12	1	0	2	3	2	4	139488 oscreue,uaiotm 766 66 2 3 2 4
+latin_torrella_imaginibus_astrologicis	shuffled	qokeedy	23	2	0	2	8	2	36	263492 otcesi,issie 565 56 2 8 2 36
+latin_torrella_imaginibus_astrologicis	shuffled	qokeedy	13	1	0	2	3	2	19	135673 colmeif,tamer 575 57 2 3 2 19
+latin_torrella_imaginibus_astrologicis	shuffled	qokedy	12	3	0	2	8	2	36	263492 otcesi,issie 565 56 2 8 2 36
+latin_torrella_imaginibus_astrologicis	shuffled	qokedy	23	34	0	2	53	2	371	159258 mocii,uiei 454 45 2 53 2 371
+latin_torrella_imaginibus_astrologicis	shuffled	qokedy	13	30	0	2	35	2	371	70851 usfunn,aein 464 46 2 35 2 371
+latin_torrella_imaginibus_astrologicis	shuffled	qokEEdy	12	3	0	2	8	2	36	263492 otcesi,issie 565 56 2 8 2 36
+latin_torrella_imaginibus_astrologicis	shuffled	qokEEdy	23	20	0	2	53	2	371	159258 mocii,uiei 454 45 2 53 2 371
+latin_torrella_imaginibus_astrologicis	shuffled	qokEEdy	13	17	0	2	35	2	371	70851 usfunn,aein 464 46 2 35 2 371
+latin_trotula	source	qokeedy	12	42	0	4	71	4	98	62921 isdolor,matric 676 67 4 71 4 98
+latin_trotula	source	qokeedy	23	31	0	4	95	5	186	51970 remoue,acuam 565 56 2 42 2 186
+latin_trotula	source	qokeedy	13	51	0	4	124	4	150	23066 uelminu,tione 575 57 3 124 3 137
+latin_trotula	source	qokedy	12	43	0	4	95	5	186	51970 remoue,acuam 565 56 2 42 2 186
+latin_trotula	source	qokedy	23	77	1	23	246	24	475	61527 calid,acua 454 45 23 246 24 380
+latin_trotula	source	qokedy	13	94	0	17	251	17	447	77724 resolu,atur 464 46 5 250 5 340
+latin_trotula	source	qokEEdy	12	43	0	4	95	5	186	51970 remoue,acuam 565 56 2 42 2 186
+latin_trotula	source	qokEEdy	23	55	1	23	246	24	475	61527 calid,acua 454 45 23 246 24 380
+latin_trotula	source	qokEEdy	13	65	0	17	251	17	447	77724 resolu,atur 464 46 5 250 5 340
+latin_trotula	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_trotula	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_trotula	shuffled	qokeedy	13	2	0	2	3	2	9	13441 ueeaesu,tieto 575 57 2 3 2 9
+latin_trotula	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_trotula	shuffled	qokedy	23	3	0	2	9	2	68	4607 aacta,unel 454 45 2 9 2 68
+latin_trotula	shuffled	qokedy	13	1	0	2	6	2	25	69179 ncrcst,sfaf 464 46 2 6 2 25
+latin_trotula	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_trotula	shuffled	qokEEdy	23	3	0	2	9	2	68	4607 aacta,unel 454 45 2 9 2 68
+latin_trotula	shuffled	qokEEdy	13	1	0	2	6	2	25	69179 ncrcst,sfaf 464 46 2 6 2 25
+latin_vita_caroli_iv	source	qokeedy	12	14	0	2	24	2	34	74081 nusamor,edomin 766 66 2 24 2 24
+latin_vita_caroli_iv	source	qokeedy	23	22	0	4	62	4	118	13299 treuer,ensis 565 56 2 62 2 118
+latin_vita_caroli_iv	source	qokeedy	13	23	0	5	70	5	116	69885 lemouic,ensis 575 57 2 59 2 115
+latin_vita_caroli_iv	source	qokedy	12	32	0	4	62	4	118	13299 treuer,ensis 565 56 2 62 2 118
+latin_vita_caroli_iv	source	qokedy	23	64	0	5	245	6	436	6645 ersis,feru 454 45 4 64 5 436
+latin_vita_caroli_iv	source	qokedy	13	103	1	9	176	12	480	18208 nensis,uero 646 46 9 122 12 439
+latin_vita_caroli_iv	source	qokEEdy	12	32	0	4	62	4	118	13299 treuer,ensis 565 56 2 62 2 118
+latin_vita_caroli_iv	source	qokEEdy	23	43	0	5	245	6	436	60013 teduc,ente 454 45 4 135 5 296
+latin_vita_caroli_iv	source	qokEEdy	13	73	0	9	176	12	480	18209 sueron,ensi 464 46 3 118 4 320
+latin_vita_caroli_iv	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_vita_caroli_iv	shuffled	qokeedy	23	1	0	2	3	2	4	72010 ninaas,feric 565 56 2 3 2 4
+latin_vita_caroli_iv	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_vita_caroli_iv	shuffled	qokedy	12	1	0	2	3	2	4	72010 ninaas,feric 565 56 2 3 2 4
+latin_vita_caroli_iv	shuffled	qokedy	23	9	0	2	12	2	88	86047 detua,ecie 454 45 2 7 2 88
+latin_vita_caroli_iv	shuffled	qokedy	13	5	0	2	12	2	76	33974 ntetmu,auiu 644 44 2 7 2 76
+latin_vita_caroli_iv	shuffled	qokEEdy	12	1	0	2	3	2	4	72010 ninaas,feric 565 56 2 3 2 4
+latin_vita_caroli_iv	shuffled	qokEEdy	23	4	0	2	10	2	88	86047 detua,ecie 454 45 2 7 2 88
+latin_vita_caroli_iv	shuffled	qokEEdy	13	2	0	2	8	2	46	24455 orondb,usau 464 46 2 8 2 46
+latin_viterbo_de_balneis	source	qokeedy	12	2	0	2	10	2	21	200 fatriet,domino 766 66 2 3 2 21
+latin_viterbo_de_balneis	source	qokeedy	23	11	0	9	35	9	122	22432 uammar,ibusc 565 56 3 21 3 122
+latin_viterbo_de_balneis	source	qokeedy	13	16	0	5	21	7	129	13946 ccident,ibusa 575 57 5 21 7 129
+latin_viterbo_de_balneis	source	qokedy	12	16	0	9	35	9	122	22432 uammar,ibusc 565 56 3 21 3 122
+latin_viterbo_de_balneis	source	qokedy	23	72	0	17	151	17	267	8029 ndent,este 454 45 4 30 4 267
+latin_viterbo_de_balneis	source	qokedy	13	39	1	31	160	32	339	8204 alneum,estb 646 46 28 105 32 339
+latin_viterbo_de_balneis	source	qokEEdy	12	16	0	9	35	9	122	22432 uammar,ibusc 565 56 3 21 3 122
+latin_viterbo_de_balneis	source	qokEEdy	23	52	0	17	151	17	267	8029 ndent,este 454 45 4 30 4 267
+latin_viterbo_de_balneis	source	qokEEdy	13	30	0	28	160	31	232	8204 umestb,alne 464 46 27 160 31 172
+latin_viterbo_de_balneis	shuffled	qokeedy	12	0	0	0	0	0	0	
+latin_viterbo_de_balneis	shuffled	qokeedy	23	0	0	0	0	0	0	
+latin_viterbo_de_balneis	shuffled	qokeedy	13	0	0	0	0	0	0	
+latin_viterbo_de_balneis	shuffled	qokedy	12	0	0	0	0	0	0	
+latin_viterbo_de_balneis	shuffled	qokedy	23	4	0	2	8	2	59	10383 erein,ieeo 454 45 2 7 2 59
+latin_viterbo_de_balneis	shuffled	qokedy	13	2	0	2	6	2	33	19684 iiiune,esie 644 44 2 6 2 33
+latin_viterbo_de_balneis	shuffled	qokEEdy	12	0	0	0	0	0	0	
+latin_viterbo_de_balneis	shuffled	qokEEdy	23	1	0	2	7	2	59	10383 erein,ieeo 454 45 2 7 2 59
+latin_viterbo_de_balneis	shuffled	qokEEdy	13	0	0	0	0	0	0	
+italian_anonimo_romano_cronica	source	qokeedy	12	164	0	9	349	23	751	4604 oebenea,cauall 767 67 3 130 3 291
+italian_anonimo_romano_cronica	source	qokeedy	23	121	2	25	793	28	1198	13754 legato,dello 565 56 15 527 15 1198
+italian_anonimo_romano_cronica	source	qokeedy	13	121	1	14	802	34	1089	229772 alassod,ellof 575 57 12 235 21 1026
+italian_anonimo_romano_cronica	source	qokedy	12	203	2	25	793	28	1198	13754 legato,dello 565 56 15 527 15 1198
+italian_anonimo_romano_cronica	source	qokedy	23	364	40	108	1171	111	3054	17338 lloca,stie 545 45 24 192 25 690
+italian_anonimo_romano_cronica	source	qokedy	13	328	12	18	1176	26	2833	58171 lamort,edel 464 46 12 420 24 1729
+italian_anonimo_romano_cronica	source	qokEEdy	12	203	2	25	793	28	1198	13754 legato,dello 565 56 15 527 15 1198
+italian_anonimo_romano_cronica	source	qokEEdy	23	242	28	108	1171	111	2855	4296 casti,ello 454 45 84 1053 84 2773
+italian_anonimo_romano_cronica	source	qokEEdy	13	242	7	18	1176	26	2833	58171 lamort,edel 464 46 12 420 24 1729
+italian_anonimo_romano_cronica	shuffled	qokeedy	12	1	0	2	3	2	9	253933 roratso,neelal 766 66 2 3 2 9
+italian_anonimo_romano_cronica	shuffled	qokeedy	23	1	0	2	5	2	16	253935 neelal,ratso 566 66 2 5 2 16
+italian_anonimo_romano_cronica	shuffled	qokeedy	13	3	0	2	6	2	40	136282 oueisde,aeuee 575 57 2 6 2 40
+italian_anonimo_romano_cronica	shuffled	qokedy	12	1	0	2	5	2	16	253935 neelal,ratso 566 66 2 5 2 16
+italian_anonimo_romano_cronica	shuffled	qokedy	23	23	0	2	60	2	559	156202 losoe,oeie 454 45 2 60 2 421
+italian_anonimo_romano_cronica	shuffled	qokedy	13	23	0	2	53	2	527	251136 foaoof,iiae 464 46 2 53 2 290
+italian_anonimo_romano_cronica	shuffled	qokEEdy	12	1	0	2	5	2	16	253935 neelal,ratso 566 66 2 5 2 16
+italian_anonimo_romano_cronica	shuffled	qokEEdy	23	12	0	2	60	2	559	156202 losoe,oeie 454 45 2 60 2 421
+italian_anonimo_romano_cronica	shuffled	qokEEdy	13	15	0	2	53	2	324	251136 foaoof,iiae 464 46 2 53 2 290
+italian_boccaccio_comento_inferno	source	qokeedy	12	363	1	21	1437	21	2625	293065 cagione,ferche 766 66 21 561 21 654
+italian_boccaccio_comento_inferno	source	qokeedy	23	371	12	64	4002	88	5218	293066 eferch,agion 566 66 29 776 37 1824
+italian_boccaccio_comento_inferno	source	qokeedy	13	425	19	51	3499	137	5349	125381 uncueal,cuant 575 57 15 1035 30 1404
+italian_boccaccio_comento_inferno	source	qokedy	12	582	28	129	4002	137	5218	293066 eferch,agion 566 66 29 776 37 1824
+italian_boccaccio_comento_inferno	source	qokedy	23	1057	293	1011	6819	1055	13345	57529 eglid,oncu 455 55 6 403 31 3333
+italian_boccaccio_comento_inferno	source	qokedy	13	1009	162	276	5312	292	10709	293067 eferch,gion 466 66 29 869 37 2474
+italian_boccaccio_comento_inferno	source	qokEEdy	12	582	21	129	4002	137	5218	293066 eferch,agion 566 66 29 776 37 1824
+italian_boccaccio_comento_inferno	source	qokEEdy	23	733	167	1011	6819	1055	13345	313475 cuiui,ncia 455 55 24 817 24 1594
+italian_boccaccio_comento_inferno	source	qokEEdy	13	790	98	276	5312	292	10709	293067 eferch,gion 466 66 29 869 37 2474
+italian_boccaccio_comento_inferno	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_boccaccio_comento_inferno	shuffled	qokeedy	23	4	0	2	32	2	235	944602 seogtr,iaeee 565 56 2 29 2 235
+italian_boccaccio_comento_inferno	shuffled	qokeedy	13	8	0	2	23	2	175	801924 udacoii,ceeea 575 57 2 23 2 175
+italian_boccaccio_comento_inferno	shuffled	qokedy	12	5	0	2	32	2	235	944602 seogtr,iaeee 565 56 2 29 2 235
+italian_boccaccio_comento_inferno	shuffled	qokedy	23	92	0	2	353	3	2519	50251 dcaos,euee 544 44 2 186 3 1336
+italian_boccaccio_comento_inferno	shuffled	qokedy	13	57	0	2	297	3	2315	152910 liceuo,acie 644 44 2 123 3 763
+italian_boccaccio_comento_inferno	shuffled	qokEEdy	12	5	0	2	32	2	235	944602 seogtr,iaeee 565 56 2 29 2 235
+italian_boccaccio_comento_inferno	shuffled	qokEEdy	23	52	0	2	240	2	2342	10015 eshas,iiai 454 45 2 153 2 1371
+italian_boccaccio_comento_inferno	shuffled	qokEEdy	13	33	0	2	297	2	2315	16423 aenecc,ieei 464 46 2 229 2 2306
+italian_caterina_da_siena_dialogo	source	qokeedy	12	370	15	45	1179	196	1669	224352 carital,acuale 767 67 13 349 21 782
+italian_caterina_da_siena_dialogo	source	qokeedy	23	343	40	245	2088	246	3369	217443 ferche,mente 566 66 16 1780 16 2610
+italian_caterina_da_siena_dialogo	source	qokeedy	13	346	16	43	1872	195	2351	25592 itensia,lafen 575 57 26 167 26 415
+italian_caterina_da_siena_dialogo	source	qokedy	12	528	85	245	2088	246	3369	217443 ferche,mente 566 66 16 1780 16 2610
+italian_caterina_da_siena_dialogo	source	qokedy	23	681	272	273	3018	321	7853	21790 minis,tria 545 45 6 210 87 1006
+italian_caterina_da_siena_dialogo	source	qokedy	13	662	129	141	3356	198	7248	45789 riceue,iche 466 66 17 1384 21 1720
+italian_caterina_da_siena_dialogo	source	qokEEdy	12	528	62	245	2088	246	3369	217443 ferche,mente 566 66 16 1780 16 2610
+italian_caterina_da_siena_dialogo	source	qokEEdy	23	468	154	273	3018	321	7853	7098 lumil,itae 454 45 13 571 32 2761
+italian_caterina_da_siena_dialogo	source	qokEEdy	13	514	79	141	3356	142	7029	45789 riceue,iche 466 66 17 1384 21 1720
+italian_caterina_da_siena_dialogo	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_caterina_da_siena_dialogo	shuffled	qokeedy	23	2	0	2	4	2	38	272581 utuenu,nsaet 565 56 2 4 2 38
+italian_caterina_da_siena_dialogo	shuffled	qokeedy	13	1	0	2	12	2	47	444994 oraaooa,eicoe 575 57 2 12 2 47
+italian_caterina_da_siena_dialogo	shuffled	qokedy	12	4	0	2	14	2	64	548211 drirto,eiece 655 55 2 14 2 64
+italian_caterina_da_siena_dialogo	shuffled	qokedy	23	62	0	3	207	3	1886	500196 naeoo,enei 454 45 3 100 3 1030
+italian_caterina_da_siena_dialogo	shuffled	qokedy	13	37	0	2	138	3	1803	287171 oeasoh,ceee 644 44 2 114 3 750
+italian_caterina_da_siena_dialogo	shuffled	qokEEdy	12	4	0	2	14	2	64	548211 drirto,eiece 655 55 2 14 2 64
+italian_caterina_da_siena_dialogo	shuffled	qokEEdy	23	40	0	3	207	3	1886	553 iette,oeao 454 45 2 104 2 951
+italian_caterina_da_siena_dialogo	shuffled	qokEEdy	13	18	0	2	138	2	1263	223474 fciioi,aeea 464 46 2 138 2 1232
+italian_cecco_dascoli_acerba	source	qokeedy	12	14	0	2	135	2	143	132305 sifrodi,ferche 676 67 2 135 2 143
+italian_cecco_dascoli_acerba	source	qokeedy	23	22	0	3	254	4	271	43553 listac,uesta 565 56 2 129 2 271
+italian_cecco_dascoli_acerba	source	qokeedy	13	35	0	4	96	4	234	33043 ebellao,cuant 575 57 2 96 4 234
+italian_cecco_dascoli_acerba	source	qokedy	12	37	0	5	254	5	271	15913 enubee,cuest 565 56 3 248 4 261
+italian_cecco_dascoli_acerba	source	qokedy	23	66	1	15	393	32	1032	123534 accid,ente 454 45 15 311 32 670
+italian_cecco_dascoli_acerba	source	qokedy	13	48	0	6	359	10	1509	5207 aterra,chel 464 46 6 319 6 1509
+italian_cecco_dascoli_acerba	source	qokEEdy	12	37	0	5	254	5	271	43553 listac,uesta 565 56 2 129 2 271
+italian_cecco_dascoli_acerba	source	qokEEdy	23	46	1	15	380	32	1032	123534 accid,ente 454 45 15 311 32 670
+italian_cecco_dascoli_acerba	source	qokEEdy	13	37	0	6	359	10	1509	5207 aterra,chel 464 46 6 319 6 1509
+italian_cecco_dascoli_acerba	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_cecco_dascoli_acerba	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_cecco_dascoli_acerba	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_cecco_dascoli_acerba	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_cecco_dascoli_acerba	shuffled	qokedy	23	6	0	2	69	3	417	51278 iseur,eeee 544 44 2 69 3 417
+italian_cecco_dascoli_acerba	shuffled	qokedy	13	12	0	2	68	3	409	51277 oiseur,eeee 644 44 2 68 3 409
+italian_cecco_dascoli_acerba	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_cecco_dascoli_acerba	shuffled	qokEEdy	23	2	0	2	21	2	317	89291 daeao,eeac 454 45 2 21 2 317
+italian_cecco_dascoli_acerba	shuffled	qokEEdy	13	8	0	2	45	2	409	17620 tebrdo,eeea 464 46 2 45 2 409
+italian_cennini_libro_dellarte	source	qokeedy	12	105	0	29	330	29	676	58256 temfera,cuesta 677 77 7 308 7 676
+italian_cennini_libro_dellarte	source	qokeedy	23	55	1	53	247	53	365	41778 chiara,accua 566 66 53 247 53 312
+italian_cennini_libro_dellarte	source	qokeedy	13	74	1	33	539	36	734	27903 cuestoc,olore 575 57 33 242 36 659
+italian_cennini_libro_dellarte	source	qokedy	12	103	1	53	375	53	597	41778 chiara,accua 566 66 53 247 53 312
+italian_cennini_libro_dellarte	source	qokedy	23	176	18	37	533	43	1313	8729 afoco,ente 455 55 15 314 15 603
+italian_cennini_libro_dellarte	source	qokedy	13	107	2	18	464	20	1203	49646 ritrou,ando 464 46 18 464 18 541
+italian_cennini_libro_dellarte	source	qokEEdy	12	103	1	53	375	53	597	41778 chiara,accua 566 66 53 247 53 312
+italian_cennini_libro_dellarte	source	qokEEdy	23	124	11	37	533	43	1313	8729 afoco,ente 455 55 15 314 15 603
+italian_cennini_libro_dellarte	source	qokEEdy	13	86	1	18	464	20	1203	49646 ritrou,ando 464 46 18 464 18 541
+italian_cennini_libro_dellarte	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_cennini_libro_dellarte	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_cennini_libro_dellarte	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_cennini_libro_dellarte	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_cennini_libro_dellarte	shuffled	qokedy	23	19	0	2	25	2	246	39654 utaeh,aeie 544 44 2 25 2 245
+italian_cennini_libro_dellarte	shuffled	qokedy	13	12	0	2	25	2	240	39653 iutaeh,aeie 644 44 2 25 2 240
+italian_cennini_libro_dellarte	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_cennini_libro_dellarte	shuffled	qokEEdy	23	11	0	2	24	2	246	132228 afatf,ieea 454 45 2 20 2 246
+italian_cennini_libro_dellarte	shuffled	qokEEdy	13	5	0	2	16	2	123	59431 fadssl,oete 464 46 2 16 2 123
+italian_frezzi_quadriregio	source	qokeedy	12	94	0	17	488	17	567	214480 intorno,mostri 677 77 16 97 16 261
+italian_frezzi_quadriregio	source	qokeedy	23	66	0	4	342	4	771	13913 enondi,ferch 565 56 2 320 3 541
+italian_frezzi_quadriregio	source	qokeedy	13	106	4	17	707	17	996	56530 intorno,tutta 577 77 16 112 16 361
+italian_frezzi_quadriregio	source	qokedy	12	128	1	12	500	12	771	180207 cuanto,afoco 655 55 12 271 12 386
+italian_frezzi_quadriregio	source	qokedy	23	224	6	23	1011	30	4143	61684 afoco,enon 455 55 12 499 12 761
+italian_frezzi_quadriregio	source	qokedy	13	206	1	11	1184	55	3953	102544 onuien,chec 464 46 11 422 55 3942
+italian_frezzi_quadriregio	source	qokEEdy	12	128	0	12	500	12	771	180207 cuanto,afoco 655 55 12 271 12 386
+italian_frezzi_quadriregio	source	qokEEdy	23	157	1	23	1011	30	3903	212441 checu,esto 454 45 23 660 30 1842
+italian_frezzi_quadriregio	source	qokEEdy	13	159	1	11	1184	55	3953	102544 onuien,chec 464 46 11 422 55 3942
+italian_frezzi_quadriregio	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_frezzi_quadriregio	shuffled	qokeedy	23	1	0	2	4	2	45	264406 faanaa,ateet 565 56 2 4 2 45
+italian_frezzi_quadriregio	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_frezzi_quadriregio	shuffled	qokedy	12	1	0	2	4	2	45	264406 faanaa,ateet 565 56 2 4 2 45
+italian_frezzi_quadriregio	shuffled	qokedy	23	30	0	2	83	2	632	291783 alfee,oaee 454 45 2 73 2 507
+italian_frezzi_quadriregio	shuffled	qokedy	13	16	0	2	82	2	653	101890 oeotmo,eeae 644 44 2 82 2 653
+italian_frezzi_quadriregio	shuffled	qokEEdy	12	1	0	2	4	2	45	264406 faanaa,ateet 565 56 2 4 2 45
+italian_frezzi_quadriregio	shuffled	qokEEdy	23	22	0	2	73	2	568	291783 alfee,oaee 454 45 2 73 2 507
+italian_frezzi_quadriregio	shuffled	qokEEdy	13	10	0	2	36	2	653	42402 aufioo,iele 464 46 2 36 2 276
+italian_jacopone_da_todi_laude_1490	source	qokeedy	12	117	0	7	163	11	332	205808 ?,figlio 666 66 7 163 7 332
+italian_jacopone_da_todi_laude_1490	source	qokeedy	23	149	9	20	345	45	893	147793 alfoco,? 666 65 18 259 40 739
+italian_jacopone_da_todi_laude_1490	source	qokeedy	13	87	0	7	257	11	749	205809 figliof,iglio 575 57 7 134 11 353
+italian_jacopone_da_todi_laude_1490	source	qokedy	12	290	40	24	429	51	990	205809 igliof,? 666 66 6 270 14 859
+italian_jacopone_da_todi_laude_1490	source	qokedy	23	406	87	50	990	76	2663	164125 temfo,? 555 55 7 786 13 2041
+italian_jacopone_da_todi_laude_1490	source	qokedy	13	427	57	36	825	54	2086	205808 figlio,? 666 66 11 825 12 2086
+italian_jacopone_da_todi_laude_1490	source	qokEEdy	12	290	35	24	429	51	990	147793 alfoco,? 666 65 18 259 40 739
+italian_jacopone_da_todi_laude_1490	source	qokEEdy	23	274	50	50	990	76	2663	169091 reamo,? 555 55 21 808 22 2023
+italian_jacopone_da_todi_laude_1490	source	qokEEdy	13	295	18	28	825	54	2086	147793 alfoco,? 666 64 25 739 25 1932
+italian_jacopone_da_todi_laude_1490	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	shuffled	qokedy	23	14	0	2	35	2	408	224212 hotra,oeat 454 45 2 35 2 408
+italian_jacopone_da_todi_laude_1490	shuffled	qokedy	13	12	0	2	34	2	315	94607 lsoeoa,reao 464 46 2 34 2 263
+italian_jacopone_da_todi_laude_1490	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	shuffled	qokEEdy	23	8	0	2	35	2	408	224212 hotra,oeat 454 45 2 35 2 408
+italian_jacopone_da_todi_laude_1490	shuffled	qokEEdy	13	6	0	2	34	2	297	168246 eaoetn,neat 464 46 2 27 2 297
+italian_libro_della_cucina_sec14	source	qokeedy	12	43	0	4	74	4	173	36254 aseffia,toglil 767 67 2 25 2 173
+italian_libro_della_cucina_sec14	source	qokeedy	23	24	0	6	121	6	229	29054 togliu,entre 565 56 4 24 4 229
+italian_libro_della_cucina_sec14	source	qokeedy	13	42	0	6	91	6	150	5001 etoglic,ifoll 575 57 4 91 4 150
+italian_libro_della_cucina_sec14	source	qokedy	12	39	0	6	183	6	247	4939 esensa,oglio 656 56 2 70 2 247
+italian_libro_della_cucina_sec14	source	qokedy	23	43	1	11	199	20	381	21683 ardoe,conl 454 45 6 96 20 381
+italian_libro_della_cucina_sec14	source	qokedy	13	40	1	52	190	52	299	14975 altram,ente 464 46 52 184 52 299
+italian_libro_della_cucina_sec14	source	qokEEdy	12	39	0	6	183	6	247	4939 esensa,oglio 656 56 2 70 2 247
+italian_libro_della_cucina_sec14	source	qokEEdy	23	32	0	11	199	20	381	21683 ardoe,conl 454 45 6 96 20 381
+italian_libro_della_cucina_sec14	source	qokEEdy	13	34	1	52	184	52	299	14975 altram,ente 464 46 52 184 52 299
+italian_libro_della_cucina_sec14	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_libro_della_cucina_sec14	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_libro_della_cucina_sec14	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_libro_della_cucina_sec14	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_libro_della_cucina_sec14	shuffled	qokedy	23	8	0	2	11	2	80	10554 eucld,ieae 544 44 2 11 2 80
+italian_libro_della_cucina_sec14	shuffled	qokedy	13	3	0	2	11	2	80	10553 aeucld,ieae 644 44 2 11 2 80
+italian_libro_della_cucina_sec14	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_libro_della_cucina_sec14	shuffled	qokEEdy	23	5	0	2	11	2	55	20371 odose,enai 454 45 2 11 2 54
+italian_libro_della_cucina_sec14	shuffled	qokEEdy	13	0	0	0	0	0	0	
+italian_libro_di_sidrach	source	qokeedy	12	231	1	18	449	19	1103	198529 delferm,amento 676 67 18 318 18 603
+italian_libro_di_sidrach	source	qokeedy	23	246	9	34	1147	59	2033	60463 natura,della 565 56 15 699 20 1059
+italian_libro_di_sidrach	source	qokeedy	13	322	6	37	1150	98	1952	36873 lecosee,tutte 575 57 14 270 64 978
+italian_libro_di_sidrach	source	qokedy	12	385	10	34	1147	59	2033	97812 edella,terra 656 56 34 641 34 799
+italian_libro_di_sidrach	source	qokedy	23	637	165	532	2227	532	5537	340941 ?,iiiu 444 54 9 1112 17 2416
+italian_libro_di_sidrach	source	qokedy	13	423	46	62	2037	71	5127	35842 edella,ccua 646 46 15 443 17 642
+italian_libro_di_sidrach	source	qokEEdy	12	385	10	34	1147	59	2033	97812 edella,terra 656 56 34 641 34 799
+italian_libro_di_sidrach	source	qokEEdy	23	446	91	532	2227	532	5537	15163 cielo,edel 454 45 28 904 28 1605
+italian_libro_di_sidrach	source	qokEEdy	13	328	25	60	2037	65	4496	5845 lanima,edel 464 46 14 880 15 1561
+italian_libro_di_sidrach	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_libro_di_sidrach	shuffled	qokeedy	23	3	0	2	15	2	76	180759 adoiun,oeioe 565 56 2 15 2 76
+italian_libro_di_sidrach	shuffled	qokeedy	13	4	0	2	7	2	26	389785 ooaebda,useae 575 57 2 7 2 26
+italian_libro_di_sidrach	shuffled	qokedy	12	6	0	2	15	2	76	180759 adoiun,oeioe 565 56 2 15 2 76
+italian_libro_di_sidrach	shuffled	qokedy	23	37	0	2	158	4	1171	162406 tnesc,eaeo 544 44 2 99 4 861
+italian_libro_di_sidrach	shuffled	qokedy	13	36	0	2	125	4	896	162405 ntnesc,eaeo 644 44 2 99 4 852
+italian_libro_di_sidrach	shuffled	qokEEdy	12	6	0	2	15	2	76	180759 adoiun,oeioe 565 56 2 15 2 76
+italian_libro_di_sidrach	shuffled	qokEEdy	23	17	0	2	158	2	1171	7226 lcrlr,eeee 454 45 2 158 2 1171
+italian_libro_di_sidrach	shuffled	qokEEdy	13	18	0	2	90	2	896	210489 ntuoti,ieea 464 46 2 90 2 784
+italian_matteo_villani_cronica_vol1	source	qokeedy	12	50	0	5	232	8	390	199019 elreggi,mentod 676 67 4 116 4 270
+italian_matteo_villani_cronica_vol1	source	qokeedy	23	71	1	16	655	60	1103	109165 masnad,ierie 565 56 16 210 60 486
+italian_matteo_villani_cronica_vol1	source	qokeedy	13	77	1	19	774	28	1104	158396 guardia,della 575 57 19 774 28 1081
+italian_matteo_villani_cronica_vol1	source	qokedy	12	116	2	16	655	60	1103	109165 masnad,ierie 565 56 16 210 60 486
+italian_matteo_villani_cronica_vol1	source	qokedy	23	215	45	82	1132	106	2406	34072 della,casa 545 45 29 699 29 1278
+italian_matteo_villani_cronica_vol1	source	qokedy	13	188	30	111	1167	113	2440	244604 uenesi,ania 646 46 7 123 73 617
+italian_matteo_villani_cronica_vol1	source	qokEEdy	12	116	1	16	655	60	1103	109165 masnad,ierie 565 56 16 210 60 486
+italian_matteo_villani_cronica_vol1	source	qokEEdy	23	153	29	82	1132	106	2406	34072 acasa,dell 454 45 29 976 32 1930
+italian_matteo_villani_cronica_vol1	source	qokEEdy	13	153	12	111	1167	113	2440	23192 lamort,edel 464 46 14 621 16 1422
+italian_matteo_villani_cronica_vol1	shuffled	qokeedy	12	1	0	2	3	2	5	210799 nrtlooi,delnln 766 66 2 3 2 5
+italian_matteo_villani_cronica_vol1	shuffled	qokeedy	23	1	0	2	3	2	21	210801 delnln,tlooi 566 66 2 3 2 21
+italian_matteo_villani_cronica_vol1	shuffled	qokeedy	13	1	0	2	10	2	32	205769 nleeotr,eefoe 575 57 2 10 2 32
+italian_matteo_villani_cronica_vol1	shuffled	qokedy	12	2	0	2	5	2	21	210801 delnln,tlooi 566 66 2 3 2 21
+italian_matteo_villani_cronica_vol1	shuffled	qokedy	23	25	0	2	80	3	592	327120 aeaae,oaee 454 45 2 80 3 592
+italian_matteo_villani_cronica_vol1	shuffled	qokedy	13	22	0	2	64	2	599	280251 oifsea,ieea 464 46 2 64 2 599
+italian_matteo_villani_cronica_vol1	shuffled	qokEEdy	12	2	0	2	5	2	21	210801 delnln,tlooi 566 66 2 3 2 21
+italian_matteo_villani_cronica_vol1	shuffled	qokEEdy	23	13	0	2	80	3	592	327120 aeaae,oaee 454 45 2 80 3 592
+italian_matteo_villani_cronica_vol1	shuffled	qokEEdy	13	10	0	2	64	2	599	280251 oifsea,ieea 464 46 2 64 2 599
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokeedy	12	39	0	25	276	25	287	38062 oemolti,cauall 676 67 2 275 9 287
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokeedy	23	18	0	14	279	15	386	19417 ifiedi,edell 565 56 14 181 15 267
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokeedy	13	28	0	5	230	6	368	44141 fecorae,della 575 57 2 152 2 356
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokedy	12	29	1	14	279	15	386	19417 ifiedi,edell 565 56 14 181 15 267
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokedy	23	75	9	90	457	91	782	22919 della,cura 545 45 10 298 18 514
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokedy	13	110	18	81	455	83	905	46411 delcau,allo 646 46 81 364 81 593
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokEEdy	12	29	0	14	279	15	386	19417 ifiedi,edell 565 56 14 181 15 267
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokEEdy	23	49	4	90	457	90	782	22919 acura,dell 454 45 15 457 19 732
+italian_moise_da_palermo_mascalcia_volgarizzamento	source	qokEEdy	13	85	8	81	390	82	905	36103 ifiedi,dell 464 46 15 390 20 669
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokeedy	23	1	0	2	3	2	4	30702 onacac,ctled 565 56 2 3 2 4
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokedy	12	3	0	2	4	2	11	57090 luleoa,efela 655 55 2 4 2 11
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokedy	23	9	0	2	15	2	91	22286 ouoiu,aaoe 454 45 2 15 2 91
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokedy	13	5	0	2	15	2	86	25883 uhleis,ooeo 644 44 2 15 2 86
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokEEdy	12	3	0	2	4	2	11	57090 luleoa,efela 655 55 2 4 2 11
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokEEdy	23	5	0	2	15	2	91	22286 ouoiu,aaoe 454 45 2 15 2 91
+italian_moise_da_palermo_mascalcia_volgarizzamento	shuffled	qokEEdy	13	0	0	0	0	0	0	
+italian_northern_bonvesin_tre_scritture	source	qokeedy	12	17	0	5	65	5	96	69497 mirabel,gloria 767 67 2 65 2 88
+italian_northern_bonvesin_tre_scritture	source	qokeedy	23	21	0	5	82	5	82	56686 aneuoi,glori 565 56 2 82 2 82
+italian_northern_bonvesin_tre_scritture	source	qokeedy	13	11	0	4	27	4	49	21579 uontera,morir 575 57 4 27 4 34
+italian_northern_bonvesin_tre_scritture	source	qokedy	12	29	0	5	82	7	130	30899 ngusti,eurea 656 56 4 60 7 130
+italian_northern_bonvesin_tre_scritture	source	qokedy	23	47	0	11	261	12	444	59538 ocomc,uest 454 45 7 124 7 245
+italian_northern_bonvesin_tre_scritture	source	qokedy	13	37	1	7	260	17	376	47541 issima,dolc 464 46 6 102 17 347
+italian_northern_bonvesin_tre_scritture	source	qokEEdy	12	29	0	5	82	7	130	30899 ngusti,eurea 656 56 4 60 7 130
+italian_northern_bonvesin_tre_scritture	source	qokEEdy	23	28	0	11	166	12	444	59537 tocom,cues 454 45 3 103 4 383
+italian_northern_bonvesin_tre_scritture	source	qokEEdy	13	29	0	7	197	17	376	47541 issima,dolc 464 46 6 102 17 347
+italian_northern_bonvesin_tre_scritture	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_northern_bonvesin_tre_scritture	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_northern_bonvesin_tre_scritture	shuffled	qokeedy	13	1	0	2	3	2	10	56483 ournolc,ealag 575 57 2 3 2 10
+italian_northern_bonvesin_tre_scritture	shuffled	qokedy	12	1	0	2	3	2	5	68009 onrrtm,crcaf 655 55 2 3 2 5
+italian_northern_bonvesin_tre_scritture	shuffled	qokedy	23	6	0	2	12	2	114	58903 gemeb,aeoo 454 45 2 12 2 114
+italian_northern_bonvesin_tre_scritture	shuffled	qokedy	13	4	0	2	17	2	126	55480 eamehe,oeef 464 46 2 10 2 126
+italian_northern_bonvesin_tre_scritture	shuffled	qokEEdy	12	1	0	2	3	2	5	68009 onrrtm,crcaf 655 55 2 3 2 5
+italian_northern_bonvesin_tre_scritture	shuffled	qokEEdy	23	5	0	2	12	2	114	58903 gemeb,aeoo 454 45 2 12 2 114
+italian_northern_bonvesin_tre_scritture	shuffled	qokEEdy	13	3	0	2	17	2	126	55480 eamehe,oeef 464 46 2 10 2 126
+italian_northern_giacomino_verona	source	qokeedy	12	10	0	4	20	4	30	4915 sanctus,? 777 77 4 20 4 30
+italian_northern_giacomino_verona	source	qokeedy	23	3	0	2	26	2	29	19075 dentro,locor 565 56 2 26 2 29
+italian_northern_giacomino_verona	source	qokeedy	13	10	0	4	30	4	67	4915 sanctus,? 777 77 4 30 4 67
+italian_northern_giacomino_verona	source	qokedy	12	11	0	3	26	3	32	14728 ?,amaca 555 65 3 21 3 32
+italian_northern_giacomino_verona	source	qokedy	23	28	0	4	68	4	159	14728 amaca,? 555 55 4 68 4 159
+italian_northern_giacomino_verona	source	qokedy	13	18	0	3	65	4	101	15413 orceen,cuel 464 46 2 65 2 90
+italian_northern_giacomino_verona	source	qokEEdy	12	11	0	3	26	3	32	14728 ?,amaca 555 65 3 21 3 32
+italian_northern_giacomino_verona	source	qokEEdy	23	20	0	4	68	4	159	14728 amaca,? 555 55 4 68 4 159
+italian_northern_giacomino_verona	source	qokEEdy	13	11	0	3	65	4	101	15413 orceen,cuel 464 46 2 65 2 90
+italian_northern_giacomino_verona	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokedy	23	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokedy	13	2	0	2	5	2	20	12944 ralsmf,nene 464 46 2 5 2 20
+italian_northern_giacomino_verona	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokEEdy	23	0	0	0	0	0	0	
+italian_northern_giacomino_verona	shuffled	qokEEdy	13	2	0	2	5	2	20	12944 ralsmf,nene 464 46 2 5 2 20
+italian_northern_uguccione_libro	source	qokeedy	12	1	0	2	10	2	10	1206 afosent,eglori 676 67 2 10 2 10
+italian_northern_uguccione_libro	source	qokeedy	23	0	0	0	0	0	0	
+italian_northern_uguccione_libro	source	qokeedy	13	1	0	2	4	2	6	7256 deuamar,euora 575 57 2 4 2 6
+italian_northern_uguccione_libro	source	qokedy	12	0	0	0	0	0	0	
+italian_northern_uguccione_libro	source	qokedy	23	1	0	2	17	2	73	877 dedel,efen 454 45 2 17 2 73
+italian_northern_uguccione_libro	source	qokedy	13	4	0	2	23	4	68	2987 iliata,ntom 464 46 2 7 2 68
+italian_northern_uguccione_libro	source	qokEEdy	12	0	0	0	0	0	0	
+italian_northern_uguccione_libro	source	qokEEdy	23	1	0	2	17	2	73	877 dedel,efen 454 45 2 17 2 73
+italian_northern_uguccione_libro	source	qokEEdy	13	3	0	2	19	4	68	2987 iliata,ntom 464 46 2 7 2 68
+italian_northern_uguccione_libro	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokedy	23	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokedy	13	3	0	2	18	2	87	2490 uaidsr,eeee 464 46 2 18 2 87
+italian_northern_uguccione_libro	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokEEdy	23	0	0	0	0	0	0	
+italian_northern_uguccione_libro	shuffled	qokEEdy	13	3	0	2	18	2	87	2490 uaidsr,eeee 464 46 2 18 2 87
+italian_novellino	source	qokeedy	12	50	0	7	189	7	203	44356 maestro,edisse 767 67 7 189 7 203
+italian_novellino	source	qokeedy	23	59	0	56	222	57	249	53201 ieriel,caual 565 56 3 222 18 248
+italian_novellino	source	qokeedy	13	38	0	3	114	5	239	89573 etoglie,ssero 575 57 2 48 2 239
+italian_novellino	source	qokedy	12	107	0	56	222	57	249	53201 ieriel,caual 565 56 3 222 18 248
+italian_novellino	source	qokedy	23	84	0	12	334	18	1017	13759 secom,edis 454 45 5 230 18 622
+italian_novellino	source	qokedy	13	87	0	14	340	16	781	6075 lgiull,arei 646 46 3 72 16 433
+italian_novellino	source	qokEEdy	12	107	0	56	222	57	249	53201 ieriel,caual 565 56 3 222 18 248
+italian_novellino	source	qokEEdy	23	57	0	12	334	18	1017	13759 secom,edis 454 45 5 230 18 622
+italian_novellino	source	qokEEdy	13	60	0	14	340	14	781	35771 elamog,lier 464 46 3 213 6 311
+italian_novellino	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_novellino	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_novellino	shuffled	qokeedy	13	1	0	2	3	2	8	67782 uuafeda,miner 575 57 2 3 2 8
+italian_novellino	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_novellino	shuffled	qokedy	23	11	0	2	35	2	232	68890 lrlah,eeoo 454 45 2 35 2 232
+italian_novellino	shuffled	qokedy	13	8	0	2	10	2	109	79074 imfoen,liec 464 46 2 7 2 109
+italian_novellino	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_novellino	shuffled	qokEEdy	23	5	0	2	35	2	232	68890 lrlah,eeoo 454 45 2 35 2 232
+italian_novellino	shuffled	qokEEdy	13	3	0	2	10	2	109	79074 imfoen,liec 464 46 2 7 2 109
+italian_rusio_mascalcia_siciliano	source	qokeedy	12	131	1	114	807	115	872	52717 medenmu,cuellu 676 67 114 336 115 482
+italian_rusio_mascalcia_siciliano	source	qokeedy	23	121	11	208	1068	410	1645	83099 auallu,deluc 565 56 208 1068 214 1645
+italian_rusio_mascalcia_siciliano	source	qokeedy	13	104	6	18	879	52	1121	26974 ualluch,eluca 575 57 15 560 52 811
+italian_rusio_mascalcia_siciliano	source	qokedy	12	176	25	208	1068	410	1645	11685 emente,maiur 656 56 14 305 14 336
+italian_rusio_mascalcia_siciliano	source	qokedy	23	285	100	664	1573	680	2766	72355 ntene,inco 455 55 39 129 40 400
+italian_rusio_mascalcia_siciliano	source	qokedy	13	248	20	409	1404	662	2671	239819 elucau,allu 646 46 409 1239 413 1818
+italian_rusio_mascalcia_siciliano	source	qokEEdy	12	176	20	208	1068	410	1645	243366 elucau,allus 656 56 93 588 409 1358
+italian_rusio_mascalcia_siciliano	source	qokEEdy	23	191	60	664	1573	680	2703	72355 ntene,inco 455 55 39 129 40 400
+italian_rusio_mascalcia_siciliano	source	qokEEdy	13	187	11	409	1404	662	2671	11357 cheluc,aual 464 46 47 945 47 1107
+italian_rusio_mascalcia_siciliano	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_rusio_mascalcia_siciliano	shuffled	qokeedy	23	1	0	2	4	2	13	252834 eeatlf,deeie 565 56 2 4 2 13
+italian_rusio_mascalcia_siciliano	shuffled	qokeedy	13	1	0	2	4	2	44	195991 lofhlus,unaes 575 57 2 4 2 44
+italian_rusio_mascalcia_siciliano	shuffled	qokedy	12	3	0	2	6	2	59	189070 eaeool,taeei 655 55 2 6 2 59
+italian_rusio_mascalcia_siciliano	shuffled	qokedy	23	21	0	2	120	2	770	210066 allua,eece 545 45 2 77 2 458
+italian_rusio_mascalcia_siciliano	shuffled	qokedy	13	25	0	2	101	2	680	11295 rurant,aueu 464 46 2 69 2 552
+italian_rusio_mascalcia_siciliano	shuffled	qokEEdy	12	3	0	2	6	2	59	189070 eaeool,taeei 655 55 2 6 2 59
+italian_rusio_mascalcia_siciliano	shuffled	qokEEdy	23	12	0	2	120	2	770	177257 ttras,eaee 454 45 2 120 2 770
+italian_rusio_mascalcia_siciliano	shuffled	qokEEdy	13	16	0	2	101	2	680	157925 iliaff,eele 464 46 2 101 2 593
+italian_sacchetti_trecentonovelle	source	qokeedy	12	357	0	8	697	15	1553	419315 andaree,uoglio 676 67 3 202 15 539
+italian_sacchetti_trecentonovelle	source	qokeedy	23	263	3	21	1899	29	3495	80150 sertin,accio 565 56 18 208 18 520
+italian_sacchetti_trecentonovelle	source	qokeedy	13	316	0	20	1897	22	2369	570680 emesser,uieri 575 57 13 289 13 348
+italian_sacchetti_trecentonovelle	source	qokedy	12	454	10	21	1899	29	3495	54292 allufo,? 666 65 9 1840 17 3495
+italian_sacchetti_trecentonovelle	source	qokedy	23	927	275	363	5032	373	10037	11345 fatto,sifu 455 55 16 640 16 1704
+italian_sacchetti_trecentonovelle	source	qokedy	13	744	86	42	3995	76	9732	54292 allufo,? 666 64 15 3495 19 9398
+italian_sacchetti_trecentonovelle	source	qokEEdy	12	454	5	21	1899	29	3495	80144 sertin,accio 656 56 18 208 18 520
+italian_sacchetti_trecentonovelle	source	qokEEdy	23	585	100	363	5032	373	10037	11345 fatto,sifu 455 55 16 640 16 1704
+italian_sacchetti_trecentonovelle	source	qokEEdy	13	520	18	35	3995	76	9732	54292 allufo,? 666 64 15 3495 19 9398
+italian_sacchetti_trecentonovelle	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_sacchetti_trecentonovelle	shuffled	qokeedy	23	4	0	2	11	2	167	513223 lranot,aeeac 565 56 2 11 2 167
+italian_sacchetti_trecentonovelle	shuffled	qokeedy	13	2	0	2	16	2	86	376282 nnieuti,eaale 575 57 2 16 2 80
+italian_sacchetti_trecentonovelle	shuffled	qokedy	12	5	0	2	11	2	167	513223 lranot,aeeac 565 56 2 11 2 167
+italian_sacchetti_trecentonovelle	shuffled	qokedy	23	57	0	2	208	3	1569	152899 iocdn,oeau 544 44 2 69 3 1276
+italian_sacchetti_trecentonovelle	shuffled	qokedy	13	55	0	2	214	3	1479	152898 aiocdn,oeau 644 44 2 68 3 1253
+italian_sacchetti_trecentonovelle	shuffled	qokEEdy	12	5	0	2	11	2	167	513223 lranot,aeeac 565 56 2 11 2 167
+italian_sacchetti_trecentonovelle	shuffled	qokEEdy	23	26	0	2	208	2	1569	1263 octes,enie 454 45 2 103 2 796
+italian_sacchetti_trecentonovelle	shuffled	qokEEdy	13	24	0	2	214	2	1479	26729 aounfs,eeoe 464 46 2 214 2 1479
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokeedy	12	29	0	4	14	4	16	5175 colliri,orosso 767 67 4 14 4 14
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokeedy	23	16	0	3	18	3	20	22770 etmond,ifica 565 56 2 18 2 20
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokeedy	13	12	0	3	51	3	65	18330 itemlos,angue 575 57 2 51 3 65
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokedy	12	26	0	3	18	4	44	14368 labrof,essoa 656 56 2 4 3 44
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokedy	23	11	0	12	103	16	209	30850 oluer,edif 454 45 2 71 9 209
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokedy	13	32	0	6	244	6	268	20830 adello,cchi 464 46 5 244 6 268
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokEEdy	12	26	0	3	18	4	44	14368 labrof,essoa 656 56 2 4 3 44
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokEEdy	23	8	0	12	103	16	209	10383 sangu,edel 454 45 12 103 16 189
+italian_zambrini_cura_degli_occhi_pietro_spano	source	qokEEdy	13	27	0	6	244	6	268	20830 adello,cchi 464 46 5 244 6 268
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokeedy	12	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokeedy	23	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokeedy	13	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokedy	12	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokedy	23	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokedy	13	4	0	2	9	2	40	12070 eieteo,alee 464 46 2 9 2 38
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokEEdy	12	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokEEdy	23	0	0	0	0	0	0	
+italian_zambrini_cura_degli_occhi_pietro_spano	shuffled	qokEEdy	13	3	0	2	9	2	40	12070 eieteo,alee 464 46 2 9 2 38

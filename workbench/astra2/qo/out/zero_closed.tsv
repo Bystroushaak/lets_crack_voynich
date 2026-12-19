@@ -1,0 +1,11 @@
+sample	step	unit	new	survive	witness
+complete	1	o	1	1	o1
+complete	2	k	2	15	o1 k2
+complete	3	e	24	94	o1 k2 e3
+complete	4	y	31	644	o1 k2 e3 y0
+complete	5	d	50	2309	o1 k2 e3 y0 d6
+complete	6	t	46	3708	o1 k2 e3 y0 d6 t8
+complete	7	ch	96	2971	o1 k2 e3 y0 d7 t5 ch10
+complete	8	l	116	216	o1 k2 e3 y0 d14 t7 ch4 l6
+complete	9	sh	110	25	o1 k2 e10 y0 d7 t12 ch3 l9 sh13
+complete	10	a	58	12	o1 k3 e2 y0 d7 t10 ch8 l13 sh12 a4

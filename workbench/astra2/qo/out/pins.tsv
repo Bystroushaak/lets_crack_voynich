@@ -1,0 +1,10 @@
+sample	inventory	E	EE	EEE	EEEE	CE	CEE	CEEE	CEEEE	CECE	CECEE	CEECE	EE_overlap	EEE_overlap	EEEE_overlap	visible_ee
+zl	inner_odd	13418	2997	272	5	4363	651	22	0	2	0	0	3269	277	5	4276
+zl	with_outer	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4276
+zl	all_inner	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4276
+agreement	inner_odd	10346	2353	193	3	3350	515	17	0	1	0	0	2546	196	3	3320
+agreement	with_outer	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3320
+agreement	all_inner	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3320
+it	inner_odd	13762	3121	290	10	4528	686	20	0	2	0	0	3411	300	10	4266
+it	with_outer	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4266
+it	all_inner	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4266

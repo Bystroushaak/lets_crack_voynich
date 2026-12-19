@@ -1,0 +1,35 @@
+mode	word	input	slots	trace	pieces
+letter	qokedy	uole	1 5 4 8	1.1=q 2.5=ok 3.4=e 4.8=dy	q ok e dy
+letter	qokeedy	uolle	1 5 4 4 8	1.1=q 2.5=ok 3.4=ee 4.8=dy	q ok ee dy
+letter	qotedy	uile	1 15 4 8	1.1=qo 2.15=t 3.4=e 4.8=dy	qo t e dy
+letter	qoteedy	uille	1 15 4 4 8	1.1=qo 2.15=t 3.4=ee 4.8=dy	qo t ee dy
+letter	chedy	ale	14 4 8	2.14=ch 3.4=e 4.8=dy	ch e dy
+letter	cheedy	alle	14 4 4 8	2.14=ch 3.4=ee 4.8=dy	ch ee dy
+letter	qokain	uobmh	1 5 2 11 10	1.1=q 2.5=ok 3.2=a 4.11=i 1.10=n	q ok a i n
+letter	qokaiin	uobmmh	1 5 2 11 11 10	1.1=q 2.5=ok 3.2=a 4.11=ii 1.10=n	q ok a ii n
+letter	daiin	crmmh	3 13 11 11 10	1.3=d 2.13=a 3.11=i 4.11=i 1.10=n	d a i i n
+letter	aiin	rmmh	13 11 11 10	2.13=a 3.11=i 4.11=i 1.10=n	a i i n
+letter	raiin	bbmmh	2 2 11 11 10	2.2=r 3.2=a 4.11=ii 1.10=n	r a ii n
+letter	dy	cf	3 7	1.3=d 2.7=y	d y
+letter	ykedy	fglcf	7 9 4 3 7	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y	y k e d y
+letter	okedy	ole	5 4 8	2.5=ok 3.4=e 4.8=dy	ok e dy
+letter	okeedy	olle	5 4 4 8	2.5=ok 3.4=ee 4.8=dy	ok ee dy
+letter	ar	rr	13 13	2.13=a 3.13=r	a r
+letter	dal	h	10	2.10=dal	dal
+letter	dar	crr	3 13 13	1.3=d 2.13=a 3.13=r	d a r
+marker	qokedy	sum	5 4 8	1.1=q 2.5=ok 3.4=e 4.8=dy	q ok e dy
+marker	qokeedy	suum	5 4 4 8	1.1=q 2.5=ok 3.4=ee 4.8=dy	q ok ee dy
+marker	qotedy	tum	15 4 8	1.1=qo 2.15=t 3.4=e 4.8=dy	qo t e dy
+marker	qoteedy	tuum	15 4 4 8	1.1=qo 2.15=t 3.4=ee 4.8=dy	qo t ee dy
+marker	chedy	cum	14 4 8	2.14=ch 3.4=e 4.8=dy	ch e dy
+marker	cheedy	cuum	14 4 4 8	2.14=ch 3.4=ee 4.8=dy	ch ee dy
+marker	qokain	sano	5 2 11 10	1.1=q 2.5=ok 3.2=a 4.11=i 1.10=n	q ok a i n
+marker	qokaiin	sanno	5 2 11 11 10	1.1=q 2.5=ok 3.2=a 4.11=ii 1.10=n	q ok a ii n
+marker	daiin	dinno	3 13 11 11 10	1.3=d 2.13=a 3.11=i 4.11=i 1.10=n	d a i i n
+marker	aiin	inno	13 11 11 10	2.13=a 3.11=i 4.11=i 1.10=n	a i i n
+marker	raiin	aanno	2 2 11 11 10	2.2=r 3.2=a 4.11=ii 1.10=n	r a ii n
+marker	dy	df	3 7	1.3=d 2.7=y	d y
+marker	ykedy	fgudf	7 9 4 3 7	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y	y k e d y
+marker	ar	ii	13 13	2.13=a 3.13=r	a r
+marker	dal	o	10	2.10=dal	dal
+marker	dar	dii	3 13 13	1.3=d 2.13=a 3.13=r	d a r

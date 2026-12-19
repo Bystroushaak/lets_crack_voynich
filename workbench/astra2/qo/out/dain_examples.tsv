@@ -1,0 +1,1729 @@
+book	order	mode	kind	index	word	example
+latin_aegidius_corboliensis_medicaminum	ordered	same	first	59	es	sicut es
+latin_aegidius_corboliensis_medicaminum	ordered	same	first	306	ad	minor ad
+latin_aegidius_corboliensis_medicaminum	ordered	same	first	469	de	eruta de
+latin_aegidius_corboliensis_medicaminum	ordered	same	repeat	23250	et	et et
+latin_aegidius_corboliensis_medicaminum	ordered	same	repeat	29547	et	et et
+latin_aegidius_corboliensis_medicaminum	ordered	long	first	59	es	sicut es
+latin_aegidius_corboliensis_medicaminum	ordered	long	first	306	ad	minor ad
+latin_aegidius_corboliensis_medicaminum	ordered	long	first	469	de	eruta de
+latin_aegidius_corboliensis_medicaminum	ordered	short	repeat	23250	et	et et
+latin_aegidius_corboliensis_medicaminum	ordered	short	repeat	29547	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	same	first	319	in	calor in
+latin_aegidius_corboliensis_medicaminum	permuted	same	first	374	os	detur os
+latin_aegidius_corboliensis_medicaminum	permuted	same	first	570	ne	facto ne
+latin_aegidius_corboliensis_medicaminum	permuted	same	repeat	55	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	same	repeat	77	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	same	repeat	377	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	same	previous	11633	in	et in in
+latin_aegidius_corboliensis_medicaminum	permuted	same	previous	25005	si	et si si
+latin_aegidius_corboliensis_medicaminum	permuted	long	first	319	in	calor in
+latin_aegidius_corboliensis_medicaminum	permuted	long	first	374	os	detur os
+latin_aegidius_corboliensis_medicaminum	permuted	long	first	570	ne	facto ne
+latin_aegidius_corboliensis_medicaminum	permuted	short	repeat	55	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	short	repeat	77	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	short	repeat	377	et	et et
+latin_aegidius_corboliensis_medicaminum	permuted	short	previous	11633	in	et in in
+latin_aegidius_corboliensis_medicaminum	permuted	short	previous	25005	si	et si si
+latin_alphita	ordered	same	first	114	et	nigra et
+latin_alphita	ordered	same	first	133	et	longa et
+latin_alphita	ordered	same	first	323	et	minor et
+latin_alphita	ordered	long	first	114	et	nigra et
+latin_alphita	ordered	long	first	133	et	longa et
+latin_alphita	ordered	long	first	323	et	minor et
+latin_alphita	permuted	same	first	272	et	omnis et
+latin_alphita	permuted	same	first	302	id	inter id
+latin_alphita	permuted	same	first	445	in	herba in
+latin_alphita	permuted	same	repeat	38	ut	ut ut
+latin_alphita	permuted	same	repeat	166	id	id id
+latin_alphita	permuted	same	repeat	258	id	id id
+latin_alphita	permuted	same	previous	2224	ut	id ut ut
+latin_alphita	permuted	same	previous	4503	ut	in ut ut
+latin_alphita	permuted	same	previous	8924	id	et id id
+latin_alphita	permuted	long	first	272	et	omnis et
+latin_alphita	permuted	long	first	302	id	inter id
+latin_alphita	permuted	long	first	445	in	herba in
+latin_alphita	permuted	short	repeat	38	ut	ut ut
+latin_alphita	permuted	short	repeat	166	id	id id
+latin_alphita	permuted	short	repeat	258	id	id id
+latin_alphita	permuted	short	previous	2224	ut	id ut ut
+latin_alphita	permuted	short	previous	4503	ut	in ut ut
+latin_alphita	permuted	short	previous	8924	id	et id id
+latin_bacon_secretum_secretorum	ordered	same	first	32	de	bacun de
+latin_bacon_secretum_secretorum	ordered	same	first	63	et	locis et
+latin_bacon_secretum_secretorum	ordered	same	first	246	et	libro et
+latin_bacon_secretum_secretorum	ordered	long	first	32	de	bacun de
+latin_bacon_secretum_secretorum	ordered	long	first	63	et	locis et
+latin_bacon_secretum_secretorum	ordered	long	first	246	et	libro et
+latin_bacon_secretum_secretorum	ordered	short	first	489	hi	tamen hii
+latin_bacon_secretum_secretorum	permuted	same	first	80	et	farui et
+latin_bacon_secretum_secretorum	permuted	same	first	90	et	omnia et
+latin_bacon_secretum_secretorum	permuted	same	first	263	et	lunam et
+latin_bacon_secretum_secretorum	permuted	same	repeat	48	et	et et
+latin_bacon_secretum_secretorum	permuted	same	repeat	81	et	et et
+latin_bacon_secretum_secretorum	permuted	same	repeat	105	et	et et
+latin_bacon_secretum_secretorum	permuted	same	previous	1505	et	in et et
+latin_bacon_secretum_secretorum	permuted	same	previous	3079	in	et in in
+latin_bacon_secretum_secretorum	permuted	same	previous	4139	et	ad et et
+latin_bacon_secretum_secretorum	permuted	long	first	80	et	farui et
+latin_bacon_secretum_secretorum	permuted	long	first	90	et	omnia et
+latin_bacon_secretum_secretorum	permuted	long	first	263	et	lunam et
+latin_bacon_secretum_secretorum	permuted	short	repeat	48	et	et et
+latin_bacon_secretum_secretorum	permuted	short	repeat	81	et	et et
+latin_bacon_secretum_secretorum	permuted	short	repeat	105	et	et et
+latin_bacon_secretum_secretorum	permuted	short	previous	1505	et	in et et
+latin_bacon_secretum_secretorum	permuted	short	previous	3079	in	et in in
+latin_bacon_secretum_secretorum	permuted	short	previous	4139	et	ad et et
+latin_baldo_novus_esopus	ordered	same	first	345	ut	moris ut
+latin_baldo_novus_esopus	ordered	same	first	490	ut	memor ut
+latin_baldo_novus_esopus	ordered	same	first	529	et	simul et
+latin_baldo_novus_esopus	ordered	long	first	345	ut	moris ut
+latin_baldo_novus_esopus	ordered	long	first	490	ut	memor ut
+latin_baldo_novus_esopus	ordered	long	first	529	et	simul et
+latin_baldo_novus_esopus	ordered	short	first	6333	hi	tamen hii
+latin_baldo_novus_esopus	permuted	same	first	259	ne	catus ne
+latin_baldo_novus_esopus	permuted	same	first	288	id	secum id
+latin_baldo_novus_esopus	permuted	same	first	310	ut	minas ut
+latin_baldo_novus_esopus	permuted	same	repeat	2370	et	et et
+latin_baldo_novus_esopus	permuted	same	repeat	6195	et	et et
+latin_baldo_novus_esopus	permuted	long	first	259	ne	catus ne
+latin_baldo_novus_esopus	permuted	long	first	288	id	secum id
+latin_baldo_novus_esopus	permuted	long	first	310	ut	minas ut
+latin_baldo_novus_esopus	permuted	short	repeat	2370	et	et et
+latin_baldo_novus_esopus	permuted	short	repeat	6195	et	et et
+latin_bernard_gordon_de_crisi	ordered	same	first	17	et	ardua et
+latin_bernard_gordon_de_crisi	ordered	same	first	53	in	autem in
+latin_bernard_gordon_de_crisi	ordered	same	first	212	et	bonus et
+latin_bernard_gordon_de_crisi	ordered	same	right	1837	et	acuas et cuod
+latin_bernard_gordon_de_crisi	ordered	long	first	17	et	ardua et
+latin_bernard_gordon_de_crisi	ordered	long	first	53	in	autem in
+latin_bernard_gordon_de_crisi	ordered	long	first	212	et	bonus et
+latin_bernard_gordon_de_crisi	ordered	long	right	1837	et	acuas et cuod
+latin_bernard_gordon_de_crisi	ordered	short	first	31010	ui	omnes uii
+latin_bernard_gordon_de_crisi	permuted	same	first	20	in	eadem in
+latin_bernard_gordon_de_crisi	permuted	same	first	95	et	cibum et
+latin_bernard_gordon_de_crisi	permuted	same	first	122	in	farte in
+latin_bernard_gordon_de_crisi	permuted	same	repeat	149	et	et et
+latin_bernard_gordon_de_crisi	permuted	same	repeat	180	et	et et
+latin_bernard_gordon_de_crisi	permuted	same	repeat	297	et	et et
+latin_bernard_gordon_de_crisi	permuted	same	previous	179	et	in et et
+latin_bernard_gordon_de_crisi	permuted	same	previous	3955	et	in et et
+latin_bernard_gordon_de_crisi	permuted	same	previous	4165	et	si et et
+latin_bernard_gordon_de_crisi	permuted	long	first	20	in	eadem in
+latin_bernard_gordon_de_crisi	permuted	long	first	95	et	cibum et
+latin_bernard_gordon_de_crisi	permuted	long	first	122	in	farte in
+latin_bernard_gordon_de_crisi	permuted	short	repeat	149	et	et et
+latin_bernard_gordon_de_crisi	permuted	short	repeat	180	et	et et
+latin_bernard_gordon_de_crisi	permuted	short	repeat	297	et	et et
+latin_bernard_gordon_de_crisi	permuted	short	previous	179	et	in et et
+latin_bernard_gordon_de_crisi	permuted	short	previous	3955	et	in et et
+latin_bernard_gordon_de_crisi	permuted	short	previous	4165	et	si et et
+latin_carpini_historia_mongalorum	ordered	same	first	61	ad	frius ad
+latin_carpini_historia_mongalorum	ordered	same	first	498	ad	frofe ad
+latin_carpini_historia_mongalorum	ordered	same	first	512	et	eorum et
+latin_carpini_historia_mongalorum	ordered	long	first	61	ad	frius ad
+latin_carpini_historia_mongalorum	ordered	long	first	498	ad	frofe ad
+latin_carpini_historia_mongalorum	ordered	long	first	512	et	eorum et
+latin_carpini_historia_mongalorum	permuted	same	first	14	in	acuam in
+latin_carpini_historia_mongalorum	permuted	same	first	72	id	fanem id
+latin_carpini_historia_mongalorum	permuted	same	first	183	et	eorum et
+latin_carpini_historia_mongalorum	permuted	same	repeat	119	et	et et
+latin_carpini_historia_mongalorum	permuted	same	repeat	126	et	et et
+latin_carpini_historia_mongalorum	permuted	same	repeat	127	et	et et
+latin_carpini_historia_mongalorum	permuted	same	previous	7991	de	in de de
+latin_carpini_historia_mongalorum	permuted	same	previous	8254	et	in et et
+latin_carpini_historia_mongalorum	permuted	same	previous	9415	et	in et et
+latin_carpini_historia_mongalorum	permuted	long	first	14	in	acuam in
+latin_carpini_historia_mongalorum	permuted	long	first	72	id	fanem id
+latin_carpini_historia_mongalorum	permuted	long	first	183	et	eorum et
+latin_carpini_historia_mongalorum	permuted	short	repeat	119	et	et et
+latin_carpini_historia_mongalorum	permuted	short	repeat	126	et	et et
+latin_carpini_historia_mongalorum	permuted	short	repeat	127	et	et et
+latin_carpini_historia_mongalorum	permuted	short	previous	7991	de	in de de
+latin_carpini_historia_mongalorum	permuted	short	previous	8254	et	in et et
+latin_carpini_historia_mongalorum	permuted	short	previous	9415	et	in et et
+latin_de_bury_philobiblon	ordered	same	first	565	de	solum de
+latin_de_bury_philobiblon	ordered	same	first	571	de	magis de
+latin_de_bury_philobiblon	ordered	same	first	776	in	uscue in
+latin_de_bury_philobiblon	ordered	long	first	565	de	solum de
+latin_de_bury_philobiblon	ordered	long	first	571	de	magis de
+latin_de_bury_philobiblon	ordered	long	first	776	in	uscue in
+latin_de_bury_philobiblon	permuted	same	first	124	si	tamen si
+latin_de_bury_philobiblon	permuted	same	first	1208	ad	locis ad
+latin_de_bury_philobiblon	permuted	same	first	1300	de	libro de
+latin_de_bury_philobiblon	permuted	same	repeat	1209	ad	ad ad
+latin_de_bury_philobiblon	permuted	same	repeat	1716	et	et et
+latin_de_bury_philobiblon	permuted	same	repeat	2999	et	et et
+latin_de_bury_philobiblon	permuted	same	previous	6333	et	in et et
+latin_de_bury_philobiblon	permuted	long	first	124	si	tamen si
+latin_de_bury_philobiblon	permuted	long	first	1208	ad	locis ad
+latin_de_bury_philobiblon	permuted	long	first	1300	de	libro de
+latin_de_bury_philobiblon	permuted	short	repeat	1209	ad	ad ad
+latin_de_bury_philobiblon	permuted	short	repeat	1716	et	et et
+latin_de_bury_philobiblon	permuted	short	repeat	2999	et	et et
+latin_de_bury_philobiblon	permuted	short	previous	6333	et	in et et
+latin_de_mirabilibus_mundi	ordered	same	first	239	et	omnia et
+latin_de_mirabilibus_mundi	ordered	same	first	519	in	aftus in
+latin_de_mirabilibus_mundi	ordered	same	first	586	in	horae in
+latin_de_mirabilibus_mundi	ordered	same	repeat	6156	et	et et
+latin_de_mirabilibus_mundi	ordered	long	first	239	et	omnia et
+latin_de_mirabilibus_mundi	ordered	long	first	519	in	aftus in
+latin_de_mirabilibus_mundi	ordered	long	first	586	in	horae in
+latin_de_mirabilibus_mundi	ordered	short	repeat	6156	et	et et
+latin_de_mirabilibus_mundi	permuted	same	first	35	ea	ifsum ea
+latin_de_mirabilibus_mundi	permuted	same	first	72	et	omnia et
+latin_de_mirabilibus_mundi	permuted	same	first	216	et	uulgo et
+latin_de_mirabilibus_mundi	permuted	same	repeat	25	et	et et
+latin_de_mirabilibus_mundi	permuted	same	repeat	48	et	et et
+latin_de_mirabilibus_mundi	permuted	same	repeat	83	et	et et
+latin_de_mirabilibus_mundi	permuted	same	previous	2152	et	in et et
+latin_de_mirabilibus_mundi	permuted	same	previous	3027	et	in et et
+latin_de_mirabilibus_mundi	permuted	same	previous	3681	et	ad et et
+latin_de_mirabilibus_mundi	permuted	long	first	35	ea	ifsum ea
+latin_de_mirabilibus_mundi	permuted	long	first	72	et	omnia et
+latin_de_mirabilibus_mundi	permuted	long	first	216	et	uulgo et
+latin_de_mirabilibus_mundi	permuted	short	repeat	25	et	et et
+latin_de_mirabilibus_mundi	permuted	short	repeat	48	et	et et
+latin_de_mirabilibus_mundi	permuted	short	repeat	83	et	et et
+latin_de_mirabilibus_mundi	permuted	short	previous	2152	et	in et et
+latin_de_mirabilibus_mundi	permuted	short	previous	3027	et	in et et
+latin_de_mirabilibus_mundi	permuted	short	previous	3681	et	ad et et
+latin_gesta_romanorum	ordered	same	first	1335	in	ifsum in
+latin_gesta_romanorum	ordered	same	first	1368	in	fulsa in
+latin_gesta_romanorum	ordered	same	first	1429	ob	fater ob
+latin_gesta_romanorum	ordered	long	first	1335	in	ifsum in
+latin_gesta_romanorum	ordered	long	first	1368	in	fulsa in
+latin_gesta_romanorum	ordered	long	first	1429	ob	fater ob
+latin_gesta_romanorum	permuted	same	first	67	in	ifsum in
+latin_gesta_romanorum	permuted	same	first	154	me	solus me
+latin_gesta_romanorum	permuted	same	first	468	et	magis et
+latin_gesta_romanorum	permuted	same	repeat	329	ad	ad ad
+latin_gesta_romanorum	permuted	same	repeat	339	in	in in
+latin_gesta_romanorum	permuted	same	repeat	406	et	et et
+latin_gesta_romanorum	permuted	same	previous	2087	et	ad et et
+latin_gesta_romanorum	permuted	same	previous	3015	et	ab et et
+latin_gesta_romanorum	permuted	same	previous	3568	et	ad et et
+latin_gesta_romanorum	permuted	long	first	67	in	ifsum in
+latin_gesta_romanorum	permuted	long	first	154	me	solus me
+latin_gesta_romanorum	permuted	long	first	468	et	magis et
+latin_gesta_romanorum	permuted	short	repeat	329	ad	ad ad
+latin_gesta_romanorum	permuted	short	repeat	339	in	in in
+latin_gesta_romanorum	permuted	short	repeat	406	et	et et
+latin_gesta_romanorum	permuted	short	previous	2087	et	ad et et
+latin_gesta_romanorum	permuted	short	previous	3015	et	ab et et
+latin_gesta_romanorum	permuted	short	previous	3568	et	ad et et
+latin_herbarium_egerton747	ordered	same	first	355	de	ligno de
+latin_herbarium_egerton747	ordered	same	first	366	de	casto de
+latin_herbarium_egerton747	ordered	same	first	388	de	aniso de
+latin_herbarium_egerton747	ordered	same	repeat	36257	fu	fu fu
+latin_herbarium_egerton747	ordered	same	previous	36256	fu	de fu fu
+latin_herbarium_egerton747	ordered	long	first	355	de	ligno de
+latin_herbarium_egerton747	ordered	long	first	366	de	casto de
+latin_herbarium_egerton747	ordered	long	first	388	de	aniso de
+latin_herbarium_egerton747	ordered	short	repeat	36257	fu	fu fu
+latin_herbarium_egerton747	ordered	short	previous	36256	fu	de fu fu
+latin_herbarium_egerton747	permuted	same	first	371	et	magis et
+latin_herbarium_egerton747	permuted	same	first	603	ad	fleno ad
+latin_herbarium_egerton747	permuted	same	first	642	et	uinum et
+latin_herbarium_egerton747	permuted	same	repeat	471	et	et et
+latin_herbarium_egerton747	permuted	same	repeat	844	et	et et
+latin_herbarium_egerton747	permuted	same	repeat	913	es	es es
+latin_herbarium_egerton747	permuted	same	previous	3136	in	et in in
+latin_herbarium_egerton747	permuted	same	previous	7590	et	in et et
+latin_herbarium_egerton747	permuted	same	previous	9196	in	et in in
+latin_herbarium_egerton747	permuted	long	first	371	et	magis et
+latin_herbarium_egerton747	permuted	long	first	603	ad	fleno ad
+latin_herbarium_egerton747	permuted	long	first	642	et	uinum et
+latin_herbarium_egerton747	permuted	short	repeat	471	et	et et
+latin_herbarium_egerton747	permuted	short	repeat	844	et	et et
+latin_herbarium_egerton747	permuted	short	repeat	913	es	es es
+latin_herbarium_egerton747	permuted	short	previous	3136	in	et in in
+latin_herbarium_egerton747	permuted	short	previous	7590	et	in et et
+latin_herbarium_egerton747	permuted	short	previous	9196	in	et in in
+latin_kalila_et_dimna	ordered	same	first	124	et	indos et
+latin_kalila_et_dimna	ordered	same	first	128	de	omnia de
+latin_kalila_et_dimna	ordered	same	first	157	et	ifsum et
+latin_kalila_et_dimna	ordered	long	first	124	et	indos et
+latin_kalila_et_dimna	ordered	long	first	128	de	omnia de
+latin_kalila_et_dimna	ordered	long	first	157	et	ifsum et
+latin_kalila_et_dimna	permuted	same	first	239	in	facto in
+latin_kalila_et_dimna	permuted	same	first	726	et	bonum et
+latin_kalila_et_dimna	permuted	same	first	814	et	fugna et
+latin_kalila_et_dimna	permuted	same	repeat	20	et	et et
+latin_kalila_et_dimna	permuted	same	repeat	30	et	et et
+latin_kalila_et_dimna	permuted	same	repeat	111	et	et et
+latin_kalila_et_dimna	permuted	same	previous	3015	et	si et et
+latin_kalila_et_dimna	permuted	same	previous	7132	et	ad et et
+latin_kalila_et_dimna	permuted	same	previous	10797	et	in et et
+latin_kalila_et_dimna	permuted	long	first	239	in	facto in
+latin_kalila_et_dimna	permuted	long	first	726	et	bonum et
+latin_kalila_et_dimna	permuted	long	first	814	et	fugna et
+latin_kalila_et_dimna	permuted	short	first	28471	me	oculo mee
+latin_kalila_et_dimna	permuted	short	repeat	20	et	et et
+latin_kalila_et_dimna	permuted	short	repeat	30	et	et et
+latin_kalila_et_dimna	permuted	short	repeat	111	et	et et
+latin_kalila_et_dimna	permuted	short	previous	3015	et	si et et
+latin_kalila_et_dimna	permuted	short	previous	7132	et	ad et et
+latin_kalila_et_dimna	permuted	short	previous	10797	et	in et et
+latin_kempis_imitatio_christi	ordered	same	first	57	es	multi es
+latin_kempis_imitatio_christi	ordered	same	first	176	se	altum se
+latin_kempis_imitatio_christi	ordered	same	first	303	cu	omnia cu
+latin_kempis_imitatio_christi	ordered	same	repeat	23859	es	es es
+latin_kempis_imitatio_christi	ordered	same	repeat	38290	tu	tu tu
+latin_kempis_imitatio_christi	ordered	long	first	57	es	multi es
+latin_kempis_imitatio_christi	ordered	long	first	176	se	altum se
+latin_kempis_imitatio_christi	ordered	long	first	303	cu	omnia cu
+latin_kempis_imitatio_christi	ordered	short	first	39244	il	manus ill
+latin_kempis_imitatio_christi	ordered	short	repeat	23859	es	es es
+latin_kempis_imitatio_christi	ordered	short	repeat	38290	tu	tu tu
+latin_kempis_imitatio_christi	permuted	same	first	45	et	furam et
+latin_kempis_imitatio_christi	permuted	same	first	47	et	solus et
+latin_kempis_imitatio_christi	permuted	same	first	59	et	mundo et
+latin_kempis_imitatio_christi	permuted	same	repeat	87	et	et et
+latin_kempis_imitatio_christi	permuted	same	repeat	88	et	et et
+latin_kempis_imitatio_christi	permuted	same	repeat	136	te	te te
+latin_kempis_imitatio_christi	permuted	same	previous	5366	et	ad et et
+latin_kempis_imitatio_christi	permuted	same	previous	6326	ad	in ad ad
+latin_kempis_imitatio_christi	permuted	same	previous	6445	et	in et et
+latin_kempis_imitatio_christi	permuted	long	first	45	et	furam et
+latin_kempis_imitatio_christi	permuted	long	first	47	et	solus et
+latin_kempis_imitatio_christi	permuted	long	first	59	et	mundo et
+latin_kempis_imitatio_christi	permuted	short	repeat	87	et	et et
+latin_kempis_imitatio_christi	permuted	short	repeat	88	et	et et
+latin_kempis_imitatio_christi	permuted	short	repeat	136	te	te te
+latin_kempis_imitatio_christi	permuted	short	previous	5366	et	ad et et
+latin_kempis_imitatio_christi	permuted	short	previous	6326	ad	in ad ad
+latin_kempis_imitatio_christi	permuted	short	previous	6445	et	in et et
+latin_legenda_aurea	ordered	same	first	283	in	ifsum in
+latin_legenda_aurea	ordered	same	first	304	in	modum in
+latin_legenda_aurea	ordered	same	first	445	ad	autem ad
+latin_legenda_aurea	ordered	long	first	283	in	ifsum in
+latin_legenda_aurea	ordered	long	first	304	in	modum in
+latin_legenda_aurea	ordered	long	first	445	ad	autem ad
+latin_legenda_aurea	permuted	same	first	37	in	autem in
+latin_legenda_aurea	permuted	same	first	141	et	locum et
+latin_legenda_aurea	permuted	same	first	255	te	morsu te
+latin_legenda_aurea	permuted	same	repeat	507	ut	ut ut
+latin_legenda_aurea	permuted	same	repeat	875	et	et et
+latin_legenda_aurea	permuted	same	repeat	882	et	et et
+latin_legenda_aurea	permuted	same	previous	1608	et	si et et
+latin_legenda_aurea	permuted	same	previous	7475	ad	in ad ad
+latin_legenda_aurea	permuted	same	previous	7978	ut	me ut ut
+latin_legenda_aurea	permuted	long	first	37	in	autem in
+latin_legenda_aurea	permuted	long	first	141	et	locum et
+latin_legenda_aurea	permuted	long	first	255	te	morsu te
+latin_legenda_aurea	permuted	short	repeat	507	ut	ut ut
+latin_legenda_aurea	permuted	short	repeat	875	et	et et
+latin_legenda_aurea	permuted	short	repeat	882	et	et et
+latin_legenda_aurea	permuted	short	previous	1608	et	si et et
+latin_legenda_aurea	permuted	short	previous	7475	ad	in ad ad
+latin_legenda_aurea	permuted	short	previous	7978	ut	me ut ut
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	same	first	208	ad	autem ad
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	same	first	421	et	racio et
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	same	first	491	et	adhuc et
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	long	first	208	ad	autem ad
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	long	first	421	et	racio et
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	long	first	491	et	adhuc et
+latin_libellus_de_ingenio_bonae_nativitatis	ordered	short	first	3977	ui	eodem uii
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	first	125	ne	sicut ne
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	first	392	et	bonum et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	first	444	ad	sicut ad
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	repeat	105	et	et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	repeat	204	in	in in
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	repeat	454	in	in in
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	previous	1347	et	in et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	previous	5507	et	si et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	same	previous	10083	et	ad et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	long	first	125	ne	sicut ne
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	long	first	392	et	bonum et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	long	first	444	ad	sicut ad
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	repeat	105	et	et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	repeat	204	in	in in
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	repeat	454	in	in in
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	previous	1347	et	in et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	previous	5507	et	si et et
+latin_libellus_de_ingenio_bonae_nativitatis	permuted	short	previous	10083	et	ad et et
+latin_macer_floridus	ordered	same	first	278	et	micas et
+latin_macer_floridus	ordered	same	first	448	se	trita se
+latin_macer_floridus	ordered	same	first	754	si	curat si
+latin_macer_floridus	ordered	long	first	278	et	micas et
+latin_macer_floridus	ordered	long	first	448	se	trita se
+latin_macer_floridus	ordered	long	first	754	si	curat si
+latin_macer_floridus	permuted	same	first	620	si	aceto si
+latin_macer_floridus	permuted	same	first	630	si	fotum si
+latin_macer_floridus	permuted	same	first	788	in	istam in
+latin_macer_floridus	permuted	same	repeat	1241	et	et et
+latin_macer_floridus	permuted	same	repeat	2685	et	et et
+latin_macer_floridus	permuted	same	repeat	3829	si	si si
+latin_macer_floridus	permuted	same	previous	4971	et	in et et
+latin_macer_floridus	permuted	same	previous	8564	si	et si si
+latin_macer_floridus	permuted	long	first	620	si	aceto si
+latin_macer_floridus	permuted	long	first	630	si	fotum si
+latin_macer_floridus	permuted	long	first	788	in	istam in
+latin_macer_floridus	permuted	short	repeat	1241	et	et et
+latin_macer_floridus	permuted	short	repeat	2685	et	et et
+latin_macer_floridus	permuted	short	repeat	3829	si	si si
+latin_macer_floridus	permuted	short	previous	4971	et	in et et
+latin_macer_floridus	permuted	short	previous	8564	si	et si si
+latin_michael_scot_liber_introductorius	ordered	same	first	105	in	autem in
+latin_michael_scot_liber_introductorius	ordered	same	first	330	in	uelut in
+latin_michael_scot_liber_introductorius	ordered	same	first	362	in	sufra in
+latin_michael_scot_liber_introductorius	ordered	same	right	20841	ut	aeris ut erga
+latin_michael_scot_liber_introductorius	ordered	same	repeat	9325	in	in in
+latin_michael_scot_liber_introductorius	ordered	same	repeat	9326	in	in in
+latin_michael_scot_liber_introductorius	ordered	same	repeat	18525	se	se se
+latin_michael_scot_liber_introductorius	ordered	long	first	105	in	autem in
+latin_michael_scot_liber_introductorius	ordered	long	first	330	in	uelut in
+latin_michael_scot_liber_introductorius	ordered	long	first	362	in	sufra in
+latin_michael_scot_liber_introductorius	ordered	long	right	20841	ut	aeris ut erga
+latin_michael_scot_liber_introductorius	ordered	short	first	52488	hi	faule hii
+latin_michael_scot_liber_introductorius	ordered	short	repeat	9325	in	in in
+latin_michael_scot_liber_introductorius	ordered	short	repeat	9326	in	in in
+latin_michael_scot_liber_introductorius	ordered	short	repeat	18525	se	se se
+latin_michael_scot_liber_introductorius	permuted	same	first	164	ut	eodem ut
+latin_michael_scot_liber_introductorius	permuted	same	first	204	id	sesum id
+latin_michael_scot_liber_introductorius	permuted	same	first	239	et	cuasi et
+latin_michael_scot_liber_introductorius	permuted	same	repeat	207	et	et et
+latin_michael_scot_liber_introductorius	permuted	same	repeat	341	et	et et
+latin_michael_scot_liber_introductorius	permuted	same	repeat	406	ut	ut ut
+latin_michael_scot_liber_introductorius	permuted	same	previous	1265	ac	et ac ac
+latin_michael_scot_liber_introductorius	permuted	same	previous	1788	et	in et et
+latin_michael_scot_liber_introductorius	permuted	same	previous	3012	et	si et et
+latin_michael_scot_liber_introductorius	permuted	long	first	164	ut	eodem ut
+latin_michael_scot_liber_introductorius	permuted	long	first	204	id	sesum id
+latin_michael_scot_liber_introductorius	permuted	long	first	239	et	cuasi et
+latin_michael_scot_liber_introductorius	permuted	short	repeat	207	et	et et
+latin_michael_scot_liber_introductorius	permuted	short	repeat	341	et	et et
+latin_michael_scot_liber_introductorius	permuted	short	repeat	406	ut	ut ut
+latin_michael_scot_liber_introductorius	permuted	short	previous	1265	ac	et ac ac
+latin_michael_scot_liber_introductorius	permuted	short	previous	1788	et	in et et
+latin_michael_scot_liber_introductorius	permuted	short	previous	3012	et	si et et
+latin_oresme_de_monetis	ordered	same	first	204	de	alius de
+latin_oresme_de_monetis	ordered	same	first	702	et	cofia et
+latin_oresme_de_monetis	ordered	same	first	921	si	aurea si
+latin_oresme_de_monetis	ordered	same	second	9355	ad	aut ut ad
+latin_oresme_de_monetis	ordered	long	first	204	de	alius de
+latin_oresme_de_monetis	ordered	long	first	702	et	cofia et
+latin_oresme_de_monetis	ordered	long	first	921	si	aurea si
+latin_oresme_de_monetis	ordered	short	second	9355	ad	aut ut ad
+latin_oresme_de_monetis	permuted	same	first	27	es	aliud es
+latin_oresme_de_monetis	permuted	same	first	624	es	notum es
+latin_oresme_de_monetis	permuted	same	first	722	de	malum de
+latin_oresme_de_monetis	permuted	same	repeat	156	et	et et
+latin_oresme_de_monetis	permuted	same	repeat	685	ad	ad ad
+latin_oresme_de_monetis	permuted	same	repeat	1197	et	et et
+latin_oresme_de_monetis	permuted	same	previous	684	ad	et ad ad
+latin_oresme_de_monetis	permuted	same	previous	2419	et	in et et
+latin_oresme_de_monetis	permuted	long	first	27	es	aliud es
+latin_oresme_de_monetis	permuted	long	first	624	es	notum es
+latin_oresme_de_monetis	permuted	long	first	722	de	malum de
+latin_oresme_de_monetis	permuted	short	repeat	156	et	et et
+latin_oresme_de_monetis	permuted	short	repeat	685	ad	ad ad
+latin_oresme_de_monetis	permuted	short	repeat	1197	et	et et
+latin_oresme_de_monetis	permuted	short	previous	684	ad	et ad ad
+latin_oresme_de_monetis	permuted	short	previous	2419	et	in et et
+latin_petrarch_contra_medicum	ordered	same	first	79	ad	cogis ad
+latin_petrarch_contra_medicum	ordered	same	first	552	se	ultro se
+latin_petrarch_contra_medicum	ordered	same	first	780	et	uario et
+latin_petrarch_contra_medicum	ordered	same	repeat	10881	se	se se
+latin_petrarch_contra_medicum	ordered	same	repeat	13653	se	se se
+latin_petrarch_contra_medicum	ordered	same	repeat	16122	se	se se
+latin_petrarch_contra_medicum	ordered	long	first	79	ad	cogis ad
+latin_petrarch_contra_medicum	ordered	long	first	552	se	ultro se
+latin_petrarch_contra_medicum	ordered	long	first	780	et	uario et
+latin_petrarch_contra_medicum	ordered	short	first	14170	di	omnes dii
+latin_petrarch_contra_medicum	ordered	short	repeat	10881	se	se se
+latin_petrarch_contra_medicum	ordered	short	repeat	13653	se	se se
+latin_petrarch_contra_medicum	ordered	short	repeat	16122	se	se se
+latin_petrarch_contra_medicum	permuted	same	first	91	ut	omnes ut
+latin_petrarch_contra_medicum	permuted	same	first	460	tu	urbis tu
+latin_petrarch_contra_medicum	permuted	same	first	482	ab	nomen ab
+latin_petrarch_contra_medicum	permuted	same	repeat	149	et	et et
+latin_petrarch_contra_medicum	permuted	same	repeat	1244	de	de de
+latin_petrarch_contra_medicum	permuted	same	repeat	1405	te	te te
+latin_petrarch_contra_medicum	permuted	same	previous	4859	tu	de tu tu
+latin_petrarch_contra_medicum	permuted	same	previous	5645	si	et si si
+latin_petrarch_contra_medicum	permuted	same	previous	11296	in	ab in in
+latin_petrarch_contra_medicum	permuted	long	first	91	ut	omnes ut
+latin_petrarch_contra_medicum	permuted	long	first	460	tu	urbis tu
+latin_petrarch_contra_medicum	permuted	long	first	482	ab	nomen ab
+latin_petrarch_contra_medicum	permuted	short	repeat	149	et	et et
+latin_petrarch_contra_medicum	permuted	short	repeat	1244	de	de de
+latin_petrarch_contra_medicum	permuted	short	repeat	1405	te	te te
+latin_petrarch_contra_medicum	permuted	short	previous	4859	tu	de tu tu
+latin_petrarch_contra_medicum	permuted	short	previous	5645	si	et si si
+latin_petrarch_contra_medicum	permuted	short	previous	11296	in	ab in in
+latin_platearius_practica	ordered	same	first	30	et	signa et
+latin_platearius_practica	ordered	same	first	57	et	signa et
+latin_platearius_practica	ordered	same	first	368	et	lauri et
+latin_platearius_practica	ordered	long	first	30	et	signa et
+latin_platearius_practica	ordered	long	first	57	et	signa et
+latin_platearius_practica	ordered	long	first	368	et	lauri et
+latin_platearius_practica	ordered	short	first	9816	he	fiunt hee
+latin_platearius_practica	permuted	same	first	5	et	uinum et
+latin_platearius_practica	permuted	same	first	20	in	cocte in
+latin_platearius_practica	permuted	same	first	123	et	docui et
+latin_platearius_practica	permuted	same	repeat	54	et	et et
+latin_platearius_practica	permuted	same	repeat	146	et	et et
+latin_platearius_practica	permuted	same	repeat	289	in	in in
+latin_platearius_practica	permuted	same	previous	3142	et	si et et
+latin_platearius_practica	permuted	same	previous	7561	et	si et et
+latin_platearius_practica	permuted	same	previous	7632	in	et in in
+latin_platearius_practica	permuted	long	first	5	et	uinum et
+latin_platearius_practica	permuted	long	first	20	in	cocte in
+latin_platearius_practica	permuted	long	first	123	et	docui et
+latin_platearius_practica	permuted	short	first	28903	ui	aceto uii
+latin_platearius_practica	permuted	short	repeat	54	et	et et
+latin_platearius_practica	permuted	short	repeat	146	et	et et
+latin_platearius_practica	permuted	short	repeat	289	in	in in
+latin_platearius_practica	permuted	short	previous	3142	et	si et et
+latin_platearius_practica	permuted	short	previous	7561	et	si et et
+latin_platearius_practica	permuted	short	previous	7632	in	et in in
+latin_poggio_facetiae	ordered	same	first	22	et	modum et
+latin_poggio_facetiae	ordered	same	first	40	et	iocis et
+latin_poggio_facetiae	ordered	same	first	122	et	curis et
+latin_poggio_facetiae	ordered	same	repeat	891	ho	ho ho
+latin_poggio_facetiae	ordered	same	repeat	1330	ho	ho ho
+latin_poggio_facetiae	ordered	long	first	22	et	modum et
+latin_poggio_facetiae	ordered	long	first	40	et	iocis et
+latin_poggio_facetiae	ordered	long	first	122	et	curis et
+latin_poggio_facetiae	ordered	short	repeat	891	ho	ho ho
+latin_poggio_facetiae	ordered	short	repeat	1330	ho	ho ho
+latin_poggio_facetiae	permuted	same	first	46	et	animo et
+latin_poggio_facetiae	permuted	same	first	94	se	dicta se
+latin_poggio_facetiae	permuted	same	first	205	ad	domus ad
+latin_poggio_facetiae	permuted	same	repeat	620	ut	ut ut
+latin_poggio_facetiae	permuted	same	repeat	1085	et	et et
+latin_poggio_facetiae	permuted	same	repeat	1141	ad	ad ad
+latin_poggio_facetiae	permuted	same	previous	2519	in	ad in in
+latin_poggio_facetiae	permuted	long	first	46	et	animo et
+latin_poggio_facetiae	permuted	long	first	94	se	dicta se
+latin_poggio_facetiae	permuted	long	first	205	ad	domus ad
+latin_poggio_facetiae	permuted	short	repeat	620	ut	ut ut
+latin_poggio_facetiae	permuted	short	repeat	1085	et	et et
+latin_poggio_facetiae	permuted	short	repeat	1141	ad	ad ad
+latin_poggio_facetiae	permuted	short	previous	2519	in	ad in in
+latin_septem_sapientum	ordered	same	first	107	et	alius et
+latin_septem_sapientum	ordered	same	first	183	in	ualde in
+latin_septem_sapientum	ordered	same	first	282	et	horam et
+latin_septem_sapientum	ordered	long	first	107	et	alius et
+latin_septem_sapientum	ordered	long	first	183	in	ualde in
+latin_septem_sapientum	ordered	long	first	282	et	horam et
+latin_septem_sapientum	ordered	short	first	4487	me	cufit mee
+latin_septem_sapientum	permuted	same	first	459	si	inter si
+latin_septem_sapientum	permuted	same	first	644	ne	malum ne
+latin_septem_sapientum	permuted	same	first	697	ad	ficus ad
+latin_septem_sapientum	permuted	same	repeat	246	et	et et
+latin_septem_sapientum	permuted	same	repeat	406	et	et et
+latin_septem_sapientum	permuted	same	repeat	540	et	et et
+latin_septem_sapientum	permuted	same	previous	245	et	os et et
+latin_septem_sapientum	permuted	same	previous	1327	in	et in in
+latin_septem_sapientum	permuted	same	previous	4531	ad	et ad ad
+latin_septem_sapientum	permuted	long	first	459	si	inter si
+latin_septem_sapientum	permuted	long	first	644	ne	malum ne
+latin_septem_sapientum	permuted	long	first	697	ad	ficus ad
+latin_septem_sapientum	permuted	short	repeat	246	et	et et
+latin_septem_sapientum	permuted	short	repeat	406	et	et et
+latin_septem_sapientum	permuted	short	repeat	540	et	et et
+latin_septem_sapientum	permuted	short	previous	245	et	os et et
+latin_septem_sapientum	permuted	short	previous	1327	in	et in in
+latin_septem_sapientum	permuted	short	previous	4531	ad	et ad ad
+latin_torrella_imaginibus_astrologicis	ordered	same	first	16	ac	utile ac
+latin_torrella_imaginibus_astrologicis	ordered	same	first	52	in	farte in
+latin_torrella_imaginibus_astrologicis	ordered	same	first	129	in	multa in
+latin_torrella_imaginibus_astrologicis	ordered	long	first	16	ac	utile ac
+latin_torrella_imaginibus_astrologicis	ordered	long	first	52	in	farte in
+latin_torrella_imaginibus_astrologicis	ordered	long	first	129	in	multa in
+latin_torrella_imaginibus_astrologicis	ordered	short	first	13910	si	gradu sii
+latin_torrella_imaginibus_astrologicis	permuted	same	first	58	in	facto in
+latin_torrella_imaginibus_astrologicis	permuted	same	first	92	in	image in
+latin_torrella_imaginibus_astrologicis	permuted	same	first	615	in	talem in
+latin_torrella_imaginibus_astrologicis	permuted	same	repeat	315	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	same	repeat	586	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	same	repeat	1248	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	same	previous	10667	in	et in in
+latin_torrella_imaginibus_astrologicis	permuted	same	previous	10790	et	ab et et
+latin_torrella_imaginibus_astrologicis	permuted	same	previous	11880	de	ab de de
+latin_torrella_imaginibus_astrologicis	permuted	long	first	58	in	facto in
+latin_torrella_imaginibus_astrologicis	permuted	long	first	92	in	image in
+latin_torrella_imaginibus_astrologicis	permuted	long	first	615	in	talem in
+latin_torrella_imaginibus_astrologicis	permuted	short	first	9220	si	caelo sii
+latin_torrella_imaginibus_astrologicis	permuted	short	first	42233	ui	solam uii
+latin_torrella_imaginibus_astrologicis	permuted	short	repeat	315	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	short	repeat	586	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	short	repeat	1248	et	et et
+latin_torrella_imaginibus_astrologicis	permuted	short	previous	10667	in	et in in
+latin_torrella_imaginibus_astrologicis	permuted	short	previous	10790	et	ab et et
+latin_torrella_imaginibus_astrologicis	permuted	short	previous	11880	de	ab de de
+latin_trotula	ordered	same	first	164	in	cuare in
+latin_trotula	ordered	same	first	235	et	earum et
+latin_trotula	ordered	same	first	237	et	signa et
+latin_trotula	ordered	long	first	164	in	cuare in
+latin_trotula	ordered	long	first	235	et	earum et
+latin_trotula	ordered	long	first	237	et	signa et
+latin_trotula	permuted	same	first	15	ut	sfica ut
+latin_trotula	permuted	same	first	96	et	bolus et
+latin_trotula	permuted	same	first	158	es	utrum es
+latin_trotula	permuted	same	repeat	25	et	et et
+latin_trotula	permuted	same	repeat	243	et	et et
+latin_trotula	permuted	same	repeat	925	et	et et
+latin_trotula	permuted	same	previous	2061	in	ad in in
+latin_trotula	permuted	same	previous	5343	et	in et et
+latin_trotula	permuted	same	previous	6658	et	id et et
+latin_trotula	permuted	long	first	15	ut	sfica ut
+latin_trotula	permuted	long	first	96	et	bolus et
+latin_trotula	permuted	long	first	158	es	utrum es
+latin_trotula	permuted	short	repeat	25	et	et et
+latin_trotula	permuted	short	repeat	243	et	et et
+latin_trotula	permuted	short	repeat	925	et	et et
+latin_trotula	permuted	short	previous	2061	in	ad in in
+latin_trotula	permuted	short	previous	5343	et	in et et
+latin_trotula	permuted	short	previous	6658	et	id et et
+latin_vita_caroli_iv	ordered	same	first	363	in	autem in
+latin_vita_caroli_iv	ordered	same	first	742	de	fanis de
+latin_vita_caroli_iv	ordered	same	first	754	et	fanis et
+latin_vita_caroli_iv	ordered	long	first	363	in	autem in
+latin_vita_caroli_iv	ordered	long	first	742	de	fanis de
+latin_vita_caroli_iv	ordered	long	first	754	et	fanis et
+latin_vita_caroli_iv	ordered	short	first	7262	hi	omnes hii
+latin_vita_caroli_iv	ordered	short	first	9163	hi	bonam hii
+latin_vita_caroli_iv	permuted	same	first	595	et	uobis et
+latin_vita_caroli_iv	permuted	same	first	873	et	maris et
+latin_vita_caroli_iv	permuted	same	first	971	et	nobis et
+latin_vita_caroli_iv	permuted	same	repeat	347	et	et et
+latin_vita_caroli_iv	permuted	same	repeat	480	me	me me
+latin_vita_caroli_iv	permuted	same	repeat	1147	et	et et
+latin_vita_caroli_iv	permuted	same	previous	2527	in	et in in
+latin_vita_caroli_iv	permuted	same	previous	8640	et	in et et
+latin_vita_caroli_iv	permuted	same	previous	11425	in	de in in
+latin_vita_caroli_iv	permuted	long	first	595	et	uobis et
+latin_vita_caroli_iv	permuted	long	first	873	et	maris et
+latin_vita_caroli_iv	permuted	long	first	971	et	nobis et
+latin_vita_caroli_iv	permuted	short	repeat	347	et	et et
+latin_vita_caroli_iv	permuted	short	repeat	480	me	me me
+latin_vita_caroli_iv	permuted	short	repeat	1147	et	et et
+latin_vita_caroli_iv	permuted	short	previous	2527	in	et in in
+latin_vita_caroli_iv	permuted	short	previous	8640	et	in et et
+latin_vita_caroli_iv	permuted	short	previous	11425	in	de in in
+latin_viterbo_de_balneis	ordered	same	first	193	es	ualui es
+latin_viterbo_de_balneis	ordered	same	first	485	et	uisum et
+latin_viterbo_de_balneis	ordered	same	first	1195	in	habet in
+latin_viterbo_de_balneis	ordered	long	first	193	es	ualui es
+latin_viterbo_de_balneis	ordered	long	first	485	et	uisum et
+latin_viterbo_de_balneis	ordered	long	first	1195	in	habet in
+latin_viterbo_de_balneis	permuted	same	first	232	et	earum et
+latin_viterbo_de_balneis	permuted	same	first	1065	et	frima et
+latin_viterbo_de_balneis	permuted	same	first	1251	et	iunio et
+latin_viterbo_de_balneis	permuted	same	repeat	233	et	et et
+latin_viterbo_de_balneis	permuted	same	repeat	579	et	et et
+latin_viterbo_de_balneis	permuted	same	repeat	1051	et	et et
+latin_viterbo_de_balneis	permuted	long	first	232	et	earum et
+latin_viterbo_de_balneis	permuted	long	first	1065	et	frima et
+latin_viterbo_de_balneis	permuted	long	first	1251	et	iunio et
+latin_viterbo_de_balneis	permuted	short	repeat	233	et	et et
+latin_viterbo_de_balneis	permuted	short	repeat	579	et	et et
+latin_viterbo_de_balneis	permuted	short	repeat	1051	et	et et
+italian_anonimo_romano_cronica	ordered	same	first	40	lo	nanti lo
+italian_anonimo_romano_cronica	ordered	same	first	73	se	cuali se
+italian_anonimo_romano_cronica	ordered	same	first	90	le	erano le
+italian_anonimo_romano_cronica	ordered	same	repeat	28219	da	da da
+italian_anonimo_romano_cronica	ordered	same	repeat	28220	da	da da
+italian_anonimo_romano_cronica	ordered	same	repeat	51372	la	la la
+italian_anonimo_romano_cronica	ordered	long	first	40	lo	nanti lo
+italian_anonimo_romano_cronica	ordered	long	first	73	se	cuali se
+italian_anonimo_romano_cronica	ordered	long	first	90	le	erano le
+italian_anonimo_romano_cronica	ordered	short	repeat	28219	da	da da
+italian_anonimo_romano_cronica	ordered	short	repeat	28220	da	da da
+italian_anonimo_romano_cronica	ordered	short	repeat	51372	la	la la
+italian_anonimo_romano_cronica	permuted	same	first	69	le	conti le
+italian_anonimo_romano_cronica	permuted	same	first	119	de	frimo de
+italian_anonimo_romano_cronica	permuted	same	first	653	de	tanto de
+italian_anonimo_romano_cronica	permuted	same	second	37015	ad	sio io ad
+italian_anonimo_romano_cronica	permuted	same	repeat	155	de	de de
+italian_anonimo_romano_cronica	permuted	same	repeat	845	fu	fu fu
+italian_anonimo_romano_cronica	permuted	same	repeat	1094	lo	lo lo
+italian_anonimo_romano_cronica	permuted	same	previous	844	fu	ne fu fu
+italian_anonimo_romano_cronica	permuted	same	previous	3987	se	lo se se
+italian_anonimo_romano_cronica	permuted	same	previous	9177	lo	de lo lo
+italian_anonimo_romano_cronica	permuted	long	first	69	le	conti le
+italian_anonimo_romano_cronica	permuted	long	first	119	de	frimo de
+italian_anonimo_romano_cronica	permuted	long	first	653	de	tanto de
+italian_anonimo_romano_cronica	permuted	short	first	50927	di	tanto dii
+italian_anonimo_romano_cronica	permuted	short	second	37015	ad	sio io ad
+italian_anonimo_romano_cronica	permuted	short	repeat	155	de	de de
+italian_anonimo_romano_cronica	permuted	short	repeat	845	fu	fu fu
+italian_anonimo_romano_cronica	permuted	short	repeat	1094	lo	lo lo
+italian_anonimo_romano_cronica	permuted	short	previous	844	fu	ne fu fu
+italian_anonimo_romano_cronica	permuted	short	previous	3987	se	lo se se
+italian_anonimo_romano_cronica	permuted	short	previous	9177	lo	de lo lo
+italian_boccaccio_comento_inferno	ordered	same	first	39	di	usato di
+italian_boccaccio_comento_inferno	ordered	same	first	122	in	stare in
+italian_boccaccio_comento_inferno	ordered	same	first	142	di	uolta di
+italian_boccaccio_comento_inferno	ordered	same	repeat	2607	di	di di
+italian_boccaccio_comento_inferno	ordered	same	repeat	6473	di	di di
+italian_boccaccio_comento_inferno	ordered	same	repeat	9678	di	di di
+italian_boccaccio_comento_inferno	ordered	same	previous	38674	se	in se se
+italian_boccaccio_comento_inferno	ordered	same	previous	54038	di	tu di di
+italian_boccaccio_comento_inferno	ordered	long	first	39	di	usato di
+italian_boccaccio_comento_inferno	ordered	long	first	122	in	stare in
+italian_boccaccio_comento_inferno	ordered	long	first	142	di	uolta di
+italian_boccaccio_comento_inferno	ordered	long	repeat	206324	ec	ecc ecc
+italian_boccaccio_comento_inferno	ordered	short	first	16446	ec	frima ecc
+italian_boccaccio_comento_inferno	ordered	short	first	50379	de	frima dee
+italian_boccaccio_comento_inferno	ordered	short	first	50988	ec	bruno ecc
+italian_boccaccio_comento_inferno	ordered	short	repeat	2607	di	di di
+italian_boccaccio_comento_inferno	ordered	short	repeat	6473	di	di di
+italian_boccaccio_comento_inferno	ordered	short	repeat	9678	di	di di
+italian_boccaccio_comento_inferno	ordered	short	previous	38674	se	in se se
+italian_boccaccio_comento_inferno	ordered	short	previous	54038	di	tu di di
+italian_boccaccio_comento_inferno	permuted	same	first	244	il	umano il
+italian_boccaccio_comento_inferno	permuted	same	first	474	fu	oltre fu
+italian_boccaccio_comento_inferno	permuted	same	first	829	li	canto li
+italian_boccaccio_comento_inferno	permuted	same	second	154519	fu	gli li fu
+italian_boccaccio_comento_inferno	permuted	same	repeat	517	in	in in
+italian_boccaccio_comento_inferno	permuted	same	repeat	864	il	il il
+italian_boccaccio_comento_inferno	permuted	same	repeat	2691	di	di di
+italian_boccaccio_comento_inferno	permuted	same	previous	6739	la	in la la
+italian_boccaccio_comento_inferno	permuted	same	previous	19085	il	sa il il
+italian_boccaccio_comento_inferno	permuted	same	previous	31838	or	fu or or
+italian_boccaccio_comento_inferno	permuted	long	first	244	il	umano il
+italian_boccaccio_comento_inferno	permuted	long	first	474	fu	oltre fu
+italian_boccaccio_comento_inferno	permuted	long	first	829	li	canto li
+italian_boccaccio_comento_inferno	permuted	short	first	44535	ec	tanto ecc
+italian_boccaccio_comento_inferno	permuted	short	first	71523	ec	cuasi ecc
+italian_boccaccio_comento_inferno	permuted	short	first	75832	de	alcun dee
+italian_boccaccio_comento_inferno	permuted	short	second	154519	fu	gli li fu
+italian_boccaccio_comento_inferno	permuted	short	repeat	517	in	in in
+italian_boccaccio_comento_inferno	permuted	short	repeat	864	il	il il
+italian_boccaccio_comento_inferno	permuted	short	repeat	2691	di	di di
+italian_boccaccio_comento_inferno	permuted	short	previous	6739	la	in la la
+italian_boccaccio_comento_inferno	permuted	short	previous	19085	il	sa il il
+italian_boccaccio_comento_inferno	permuted	short	previous	31838	or	fu or or
+italian_caterina_da_siena_dialogo	ordered	same	first	78	de	anima de
+italian_caterina_da_siena_dialogo	ordered	same	first	103	di	onore di
+italian_caterina_da_siena_dialogo	ordered	same	first	133	di	bonta di
+italian_caterina_da_siena_dialogo	ordered	same	right	132429	ch	segno ch egli
+italian_caterina_da_siena_dialogo	ordered	same	right	132465	ch	segno ch egli
+italian_caterina_da_siena_dialogo	ordered	same	second	135266	do	gli li do
+italian_caterina_da_siena_dialogo	ordered	same	repeat	745	di	di di
+italian_caterina_da_siena_dialogo	ordered	same	repeat	82953	si	si si
+italian_caterina_da_siena_dialogo	ordered	same	repeat	88958	lo	lo lo
+italian_caterina_da_siena_dialogo	ordered	same	previous	95181	fa	el fa fa
+italian_caterina_da_siena_dialogo	ordered	same	previous	95861	se	in se se
+italian_caterina_da_siena_dialogo	ordered	same	previous	113067	di	el di di
+italian_caterina_da_siena_dialogo	ordered	long	first	78	de	anima de
+italian_caterina_da_siena_dialogo	ordered	long	first	103	di	onore di
+italian_caterina_da_siena_dialogo	ordered	long	first	133	di	bonta di
+italian_caterina_da_siena_dialogo	ordered	long	right	132429	ch	segno ch egli
+italian_caterina_da_siena_dialogo	ordered	long	right	132465	ch	segno ch egli
+italian_caterina_da_siena_dialogo	ordered	short	first	128212	al	corse all
+italian_caterina_da_siena_dialogo	ordered	short	first	131132	al	amore all
+italian_caterina_da_siena_dialogo	ordered	short	second	135266	do	gli li do
+italian_caterina_da_siena_dialogo	ordered	short	repeat	745	di	di di
+italian_caterina_da_siena_dialogo	ordered	short	repeat	82953	si	si si
+italian_caterina_da_siena_dialogo	ordered	short	repeat	88958	lo	lo lo
+italian_caterina_da_siena_dialogo	ordered	short	previous	95181	fa	el fa fa
+italian_caterina_da_siena_dialogo	ordered	short	previous	95861	se	in se se
+italian_caterina_da_siena_dialogo	ordered	short	previous	113067	di	el di di
+italian_caterina_da_siena_dialogo	permuted	same	first	436	il	uerbo il
+italian_caterina_da_siena_dialogo	permuted	same	first	457	la	uerbo la
+italian_caterina_da_siena_dialogo	permuted	same	first	564	se	colui se
+italian_caterina_da_siena_dialogo	permuted	same	second	27393	de	mio io de
+italian_caterina_da_siena_dialogo	permuted	same	second	56520	in	del el in
+italian_caterina_da_siena_dialogo	permuted	same	second	139774	tu	del el tu
+italian_caterina_da_siena_dialogo	permuted	same	repeat	454	la	la la
+italian_caterina_da_siena_dialogo	permuted	same	repeat	471	la	la la
+italian_caterina_da_siena_dialogo	permuted	same	repeat	1079	lo	lo lo
+italian_caterina_da_siena_dialogo	permuted	same	previous	2293	se	ti se se
+italian_caterina_da_siena_dialogo	permuted	same	previous	4528	la	io la la
+italian_caterina_da_siena_dialogo	permuted	same	previous	6831	in	la in in
+italian_caterina_da_siena_dialogo	permuted	long	first	436	il	uerbo il
+italian_caterina_da_siena_dialogo	permuted	long	first	457	la	uerbo la
+italian_caterina_da_siena_dialogo	permuted	long	first	564	se	colui se
+italian_caterina_da_siena_dialogo	permuted	short	first	6990	al	uirtu all
+italian_caterina_da_siena_dialogo	permuted	short	second	27393	de	mio io de
+italian_caterina_da_siena_dialogo	permuted	short	second	56520	in	del el in
+italian_caterina_da_siena_dialogo	permuted	short	second	139774	tu	del el tu
+italian_caterina_da_siena_dialogo	permuted	short	repeat	454	la	la la
+italian_caterina_da_siena_dialogo	permuted	short	repeat	471	la	la la
+italian_caterina_da_siena_dialogo	permuted	short	repeat	1079	lo	lo lo
+italian_caterina_da_siena_dialogo	permuted	short	previous	2293	se	ti se se
+italian_caterina_da_siena_dialogo	permuted	short	previous	4528	la	io la la
+italian_caterina_da_siena_dialogo	permuted	short	previous	6831	in	la in in
+italian_cecco_dascoli_acerba	ordered	same	first	119	de	forma de
+italian_cecco_dascoli_acerba	ordered	same	first	183	se	signa se
+italian_cecco_dascoli_acerba	ordered	same	first	196	de	ombra de
+italian_cecco_dascoli_acerba	ordered	same	repeat	9540	se	se se
+italian_cecco_dascoli_acerba	ordered	same	previous	9539	se	ma se se
+italian_cecco_dascoli_acerba	ordered	long	first	119	de	forma de
+italian_cecco_dascoli_acerba	ordered	long	first	183	se	signa se
+italian_cecco_dascoli_acerba	ordered	long	first	196	de	ombra de
+italian_cecco_dascoli_acerba	ordered	short	repeat	9540	se	se se
+italian_cecco_dascoli_acerba	ordered	short	previous	9539	se	ma se se
+italian_cecco_dascoli_acerba	permuted	same	first	53	ne	grato ne
+italian_cecco_dascoli_acerba	permuted	same	first	167	fa	uerso fa
+italian_cecco_dascoli_acerba	permuted	same	first	777	se	cuali se
+italian_cecco_dascoli_acerba	permuted	same	repeat	1466	de	de de
+italian_cecco_dascoli_acerba	permuted	same	repeat	1765	lo	lo lo
+italian_cecco_dascoli_acerba	permuted	same	repeat	2488	in	in in
+italian_cecco_dascoli_acerba	permuted	same	previous	2487	in	fo in in
+italian_cecco_dascoli_acerba	permuted	same	previous	5880	de	li de de
+italian_cecco_dascoli_acerba	permuted	same	previous	17305	la	se la la
+italian_cecco_dascoli_acerba	permuted	long	first	53	ne	grato ne
+italian_cecco_dascoli_acerba	permuted	long	first	167	fa	uerso fa
+italian_cecco_dascoli_acerba	permuted	long	first	777	se	cuali se
+italian_cecco_dascoli_acerba	permuted	short	first	16577	al	segno all
+italian_cecco_dascoli_acerba	permuted	short	repeat	1466	de	de de
+italian_cecco_dascoli_acerba	permuted	short	repeat	1765	lo	lo lo
+italian_cecco_dascoli_acerba	permuted	short	repeat	2488	in	in in
+italian_cecco_dascoli_acerba	permuted	short	previous	2487	in	fo in in
+italian_cecco_dascoli_acerba	permuted	short	previous	5880	de	li de de
+italian_cecco_dascoli_acerba	permuted	short	previous	17305	la	se la la
+italian_cennini_libro_dellarte	ordered	same	first	233	di	ombra di
+italian_cennini_libro_dellarte	ordered	same	first	419	il	fadre il
+italian_cennini_libro_dellarte	ordered	same	first	423	fu	fadre fu
+italian_cennini_libro_dellarte	ordered	same	repeat	3546	se	se se
+italian_cennini_libro_dellarte	ordered	same	repeat	3580	di	di di
+italian_cennini_libro_dellarte	ordered	same	repeat	4045	ec	ec ec
+italian_cennini_libro_dellarte	ordered	long	first	233	di	ombra di
+italian_cennini_libro_dellarte	ordered	long	first	419	il	fadre il
+italian_cennini_libro_dellarte	ordered	long	first	423	fu	fadre fu
+italian_cennini_libro_dellarte	ordered	short	first	12994	al	scuro all
+italian_cennini_libro_dellarte	ordered	short	first	34304	al	omero all
+italian_cennini_libro_dellarte	ordered	short	repeat	3546	se	se se
+italian_cennini_libro_dellarte	ordered	short	repeat	3580	di	di di
+italian_cennini_libro_dellarte	ordered	short	repeat	4045	ec	ec ec
+italian_cennini_libro_dellarte	permuted	same	first	239	ed	sofra ed
+italian_cennini_libro_dellarte	permuted	same	first	343	ad	alito ad
+italian_cennini_libro_dellarte	permuted	same	first	431	te	sofra te
+italian_cennini_libro_dellarte	permuted	same	repeat	293	si	si si
+italian_cennini_libro_dellarte	permuted	same	repeat	860	di	di di
+italian_cennini_libro_dellarte	permuted	same	repeat	1381	su	su su
+italian_cennini_libro_dellarte	permuted	same	previous	859	di	un di di
+italian_cennini_libro_dellarte	permuted	same	previous	3344	in	la in in
+italian_cennini_libro_dellarte	permuted	same	previous	3506	su	ch su su
+italian_cennini_libro_dellarte	permuted	long	first	239	ed	sofra ed
+italian_cennini_libro_dellarte	permuted	long	first	343	ad	alito ad
+italian_cennini_libro_dellarte	permuted	long	first	431	te	sofra te
+italian_cennini_libro_dellarte	permuted	short	first	6196	al	scuri all
+italian_cennini_libro_dellarte	permuted	short	first	23961	al	lungo all
+italian_cennini_libro_dellarte	permuted	short	repeat	293	si	si si
+italian_cennini_libro_dellarte	permuted	short	repeat	860	di	di di
+italian_cennini_libro_dellarte	permuted	short	repeat	1381	su	su su
+italian_cennini_libro_dellarte	permuted	short	previous	859	di	un di di
+italian_cennini_libro_dellarte	permuted	short	previous	3344	in	la in in
+italian_cennini_libro_dellarte	permuted	short	previous	3506	su	ch su su
+italian_frezzi_quadriregio	ordered	same	first	18	di	regno di
+italian_frezzi_quadriregio	ordered	same	first	170	ch	colei ch
+italian_frezzi_quadriregio	ordered	same	first	189	le	forti le
+italian_frezzi_quadriregio	ordered	same	right	22385	ch	regna ch egli
+italian_frezzi_quadriregio	ordered	same	repeat	2347	se	se se
+italian_frezzi_quadriregio	ordered	same	repeat	6770	su	su su
+italian_frezzi_quadriregio	ordered	same	repeat	9032	fa	fa fa
+italian_frezzi_quadriregio	ordered	same	previous	80509	se	da se se
+italian_frezzi_quadriregio	ordered	long	first	18	di	regno di
+italian_frezzi_quadriregio	ordered	long	first	170	ch	colei ch
+italian_frezzi_quadriregio	ordered	long	first	189	le	forti le
+italian_frezzi_quadriregio	ordered	long	right	22385	ch	regna ch egli
+italian_frezzi_quadriregio	ordered	short	first	6475	al	forti all
+italian_frezzi_quadriregio	ordered	short	first	26132	el	cuand ell
+italian_frezzi_quadriregio	ordered	short	first	31842	el	funto ell
+italian_frezzi_quadriregio	ordered	short	repeat	2347	se	se se
+italian_frezzi_quadriregio	ordered	short	repeat	6770	su	su su
+italian_frezzi_quadriregio	ordered	short	repeat	9032	fa	fa fa
+italian_frezzi_quadriregio	ordered	short	previous	80509	se	da se se
+italian_frezzi_quadriregio	permuted	same	first	100	ed	limbo ed
+italian_frezzi_quadriregio	permuted	same	first	120	se	roman se
+italian_frezzi_quadriregio	permuted	same	first	122	la	uenir la
+italian_frezzi_quadriregio	permuted	same	repeat	596	il	il il
+italian_frezzi_quadriregio	permuted	same	repeat	988	la	la la
+italian_frezzi_quadriregio	permuted	same	repeat	2013	di	di di
+italian_frezzi_quadriregio	permuted	same	previous	12036	il	fa il il
+italian_frezzi_quadriregio	permuted	same	previous	12367	un	ma un un
+italian_frezzi_quadriregio	permuted	same	previous	14581	la	ch la la
+italian_frezzi_quadriregio	permuted	long	first	100	ed	limbo ed
+italian_frezzi_quadriregio	permuted	long	first	120	se	roman se
+italian_frezzi_quadriregio	permuted	long	first	122	la	uenir la
+italian_frezzi_quadriregio	permuted	short	first	11121	al	corfi all
+italian_frezzi_quadriregio	permuted	short	first	28691	si	oltre sii
+italian_frezzi_quadriregio	permuted	short	first	32450	al	uertu all
+italian_frezzi_quadriregio	permuted	short	repeat	596	il	il il
+italian_frezzi_quadriregio	permuted	short	repeat	988	la	la la
+italian_frezzi_quadriregio	permuted	short	repeat	2013	di	di di
+italian_frezzi_quadriregio	permuted	short	previous	12036	il	fa il il
+italian_frezzi_quadriregio	permuted	short	previous	12367	un	ma un un
+italian_frezzi_quadriregio	permuted	short	previous	14581	la	ch la la
+italian_jacopone_da_todi_laude_1490	ordered	same	first	172	da	sensi da
+italian_jacopone_da_todi_laude_1490	ordered	same	first	758	me	altra me
+italian_jacopone_da_todi_laude_1490	ordered	same	first	791	ch	altra ch
+italian_jacopone_da_todi_laude_1490	ordered	same	repeat	25333	se	se se
+italian_jacopone_da_todi_laude_1490	ordered	same	repeat	25878	se	se se
+italian_jacopone_da_todi_laude_1490	ordered	same	repeat	37986	se	se se
+italian_jacopone_da_todi_laude_1490	ordered	long	first	172	da	sensi da
+italian_jacopone_da_todi_laude_1490	ordered	long	first	758	me	altra me
+italian_jacopone_da_todi_laude_1490	ordered	long	first	791	ch	altra ch
+italian_jacopone_da_todi_laude_1490	ordered	short	first	51484	al	torni all
+italian_jacopone_da_todi_laude_1490	ordered	short	first	53791	ci	amore cii
+italian_jacopone_da_todi_laude_1490	ordered	short	repeat	25333	se	se se
+italian_jacopone_da_todi_laude_1490	ordered	short	repeat	25878	se	se se
+italian_jacopone_da_todi_laude_1490	ordered	short	repeat	37986	se	se se
+italian_jacopone_da_todi_laude_1490	permuted	same	first	175	fa	regno fa
+italian_jacopone_da_todi_laude_1490	permuted	same	first	297	da	amori da
+italian_jacopone_da_todi_laude_1490	permuted	same	first	439	ha	credi ha
+italian_jacopone_da_todi_laude_1490	permuted	same	second	40116	ha	mio io ha
+italian_jacopone_da_todi_laude_1490	permuted	same	second	41202	la	ben en la
+italian_jacopone_da_todi_laude_1490	permuted	same	repeat	22	fa	fa fa
+italian_jacopone_da_todi_laude_1490	permuted	same	repeat	634	en	en en
+italian_jacopone_da_todi_laude_1490	permuted	same	repeat	716	la	la la
+italian_jacopone_da_todi_laude_1490	permuted	same	previous	21	fa	om fa fa
+italian_jacopone_da_todi_laude_1490	permuted	same	previous	1401	la	io la la
+italian_jacopone_da_todi_laude_1490	permuted	same	previous	3085	en	su en en
+italian_jacopone_da_todi_laude_1490	permuted	long	first	175	fa	regno fa
+italian_jacopone_da_todi_laude_1490	permuted	long	first	297	da	amori da
+italian_jacopone_da_todi_laude_1490	permuted	long	first	439	ha	credi ha
+italian_jacopone_da_todi_laude_1490	permuted	short	second	40116	ha	mio io ha
+italian_jacopone_da_todi_laude_1490	permuted	short	second	41202	la	ben en la
+italian_jacopone_da_todi_laude_1490	permuted	short	repeat	22	fa	fa fa
+italian_jacopone_da_todi_laude_1490	permuted	short	repeat	634	en	en en
+italian_jacopone_da_todi_laude_1490	permuted	short	repeat	716	la	la la
+italian_jacopone_da_todi_laude_1490	permuted	short	previous	21	fa	om fa fa
+italian_jacopone_da_todi_laude_1490	permuted	short	previous	1401	la	io la la
+italian_jacopone_da_todi_laude_1490	permuted	short	previous	3085	en	su en en
+italian_libro_della_cucina_sec14	ordered	same	first	7	de	libro de
+italian_libro_della_cucina_sec14	ordered	same	first	49	et	oglio et
+italian_libro_della_cucina_sec14	ordered	same	first	174	di	carne di
+italian_libro_della_cucina_sec14	ordered	same	repeat	1812	di	di di
+italian_libro_della_cucina_sec14	ordered	same	repeat	10667	di	di di
+italian_libro_della_cucina_sec14	ordered	long	first	7	de	libro de
+italian_libro_della_cucina_sec14	ordered	long	first	49	et	oglio et
+italian_libro_della_cucina_sec14	ordered	long	first	174	di	carne di
+italian_libro_della_cucina_sec14	ordered	short	repeat	1812	di	di di
+italian_libro_della_cucina_sec14	ordered	short	repeat	10667	di	di di
+italian_libro_della_cucina_sec14	permuted	same	first	124	su	trota su
+italian_libro_della_cucina_sec14	permuted	same	first	146	tu	caldo tu
+italian_libro_della_cucina_sec14	permuted	same	first	243	su	monde su
+italian_libro_della_cucina_sec14	permuted	same	repeat	13	di	di di
+italian_libro_della_cucina_sec14	permuted	same	repeat	1149	tu	tu tu
+italian_libro_della_cucina_sec14	permuted	same	repeat	1782	di	di di
+italian_libro_della_cucina_sec14	permuted	same	previous	3362	si	de si si
+italian_libro_della_cucina_sec14	permuted	long	first	124	su	trota su
+italian_libro_della_cucina_sec14	permuted	long	first	146	tu	caldo tu
+italian_libro_della_cucina_sec14	permuted	long	first	243	su	monde su
+italian_libro_della_cucina_sec14	permuted	short	repeat	13	di	di di
+italian_libro_della_cucina_sec14	permuted	short	repeat	1149	tu	tu tu
+italian_libro_della_cucina_sec14	permuted	short	repeat	1782	di	di di
+italian_libro_della_cucina_sec14	permuted	short	previous	3362	si	de si si
+italian_libro_di_sidrach	ordered	same	first	5	si	cuale si
+italian_libro_di_sidrach	ordered	same	first	112	di	tenfo di
+italian_libro_di_sidrach	ordered	same	first	202	il	mando il
+italian_libro_di_sidrach	ordered	same	repeat	6842	si	si si
+italian_libro_di_sidrach	ordered	same	repeat	9232	si	si si
+italian_libro_di_sidrach	ordered	same	repeat	22452	di	di di
+italian_libro_di_sidrach	ordered	long	first	5	si	cuale si
+italian_libro_di_sidrach	ordered	long	first	112	di	tenfo di
+italian_libro_di_sidrach	ordered	long	first	202	il	mando il
+italian_libro_di_sidrach	ordered	short	first	13106	al	denti all
+italian_libro_di_sidrach	ordered	short	first	22229	ui	facto uii
+italian_libro_di_sidrach	ordered	short	first	39351	de	niuno dee
+italian_libro_di_sidrach	ordered	short	repeat	6842	si	si si
+italian_libro_di_sidrach	ordered	short	repeat	9232	si	si si
+italian_libro_di_sidrach	ordered	short	repeat	22452	di	di di
+italian_libro_di_sidrach	permuted	same	first	383	la	fiero la
+italian_libro_di_sidrach	permuted	same	first	560	lo	fiace lo
+italian_libro_di_sidrach	permuted	same	first	688	lo	niuna lo
+italian_libro_di_sidrach	permuted	same	second	28269	ch	udi di ch
+italian_libro_di_sidrach	permuted	same	repeat	484	re	re re
+italian_libro_di_sidrach	permuted	same	repeat	590	lo	lo lo
+italian_libro_di_sidrach	permuted	same	repeat	758	lo	lo lo
+italian_libro_di_sidrach	permuted	same	previous	1997	lo	re lo lo
+italian_libro_di_sidrach	permuted	same	previous	5504	si	le si si
+italian_libro_di_sidrach	permuted	same	previous	6108	lo	ch lo lo
+italian_libro_di_sidrach	permuted	long	first	383	la	fiero la
+italian_libro_di_sidrach	permuted	long	first	560	lo	fiace lo
+italian_libro_di_sidrach	permuted	long	first	688	lo	niuna lo
+italian_libro_di_sidrach	permuted	short	first	4265	de	niuno dee
+italian_libro_di_sidrach	permuted	short	first	7599	de	uirtu dee
+italian_libro_di_sidrach	permuted	short	first	14102	al	frode all
+italian_libro_di_sidrach	permuted	short	second	28269	ch	udi di ch
+italian_libro_di_sidrach	permuted	short	repeat	484	re	re re
+italian_libro_di_sidrach	permuted	short	repeat	590	lo	lo lo
+italian_libro_di_sidrach	permuted	short	repeat	758	lo	lo lo
+italian_libro_di_sidrach	permuted	short	previous	1997	lo	re lo lo
+italian_libro_di_sidrach	permuted	short	previous	5504	si	le si si
+italian_libro_di_sidrach	permuted	short	previous	6108	lo	ch lo lo
+italian_matteo_villani_cronica_vol1	ordered	same	first	18	la	animo la
+italian_matteo_villani_cronica_vol1	ordered	same	first	155	si	forte si
+italian_matteo_villani_cronica_vol1	ordered	same	first	200	il	usare il
+italian_matteo_villani_cronica_vol1	ordered	same	repeat	3756	di	di di
+italian_matteo_villani_cronica_vol1	ordered	same	repeat	8536	di	di di
+italian_matteo_villani_cronica_vol1	ordered	same	repeat	16931	di	di di
+italian_matteo_villani_cronica_vol1	ordered	long	first	18	la	animo la
+italian_matteo_villani_cronica_vol1	ordered	long	first	155	si	forte si
+italian_matteo_villani_cronica_vol1	ordered	long	first	200	il	usare il
+italian_matteo_villani_cronica_vol1	ordered	short	first	5667	al	regno all
+italian_matteo_villani_cronica_vol1	ordered	short	first	13318	al	animo all
+italian_matteo_villani_cronica_vol1	ordered	short	first	31997	al	aiuto all
+italian_matteo_villani_cronica_vol1	ordered	short	repeat	3756	di	di di
+italian_matteo_villani_cronica_vol1	ordered	short	repeat	8536	di	di di
+italian_matteo_villani_cronica_vol1	ordered	short	repeat	16931	di	di di
+italian_matteo_villani_cronica_vol1	permuted	same	first	213	da	entro da
+italian_matteo_villani_cronica_vol1	permuted	same	first	307	le	erano le
+italian_matteo_villani_cronica_vol1	permuted	same	first	400	al	forti al
+italian_matteo_villani_cronica_vol1	permuted	same	repeat	676	di	di di
+italian_matteo_villani_cronica_vol1	permuted	same	repeat	729	di	di di
+italian_matteo_villani_cronica_vol1	permuted	same	repeat	745	di	di di
+italian_matteo_villani_cronica_vol1	permuted	same	previous	4417	in	lo in in
+italian_matteo_villani_cronica_vol1	permuted	same	previous	4857	di	re di di
+italian_matteo_villani_cronica_vol1	permuted	same	previous	6043	in	la in in
+italian_matteo_villani_cronica_vol1	permuted	long	first	213	da	entro da
+italian_matteo_villani_cronica_vol1	permuted	long	first	307	le	erano le
+italian_matteo_villani_cronica_vol1	permuted	long	first	400	al	forti al
+italian_matteo_villani_cronica_vol1	permuted	short	first	32921	al	cuore all
+italian_matteo_villani_cronica_vol1	permuted	short	repeat	676	di	di di
+italian_matteo_villani_cronica_vol1	permuted	short	repeat	729	di	di di
+italian_matteo_villani_cronica_vol1	permuted	short	repeat	745	di	di di
+italian_matteo_villani_cronica_vol1	permuted	short	previous	4417	in	lo in in
+italian_matteo_villani_cronica_vol1	permuted	short	previous	4857	di	re di di
+italian_matteo_villani_cronica_vol1	permuted	short	previous	6043	in	la in in
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	same	first	6	in	greco in
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	same	first	167	in	fuose in
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	same	first	883	li	furga li
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	long	first	6	in	greco in
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	long	first	167	in	fuose in
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	long	first	883	li	furga li
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	short	first	8648	al	nuoce all
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	short	first	8671	al	nuoce all
+italian_moise_da_palermo_mascalcia_volgarizzamento	ordered	short	first	9394	al	nuoce all
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	first	166	lo	stare lo
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	first	202	il	temfo il
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	first	326	ma	fuote ma
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	repeat	102	la	la la
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	repeat	103	la	la la
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	repeat	1125	un	un un
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	same	previous	2838	di	ha di di
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	long	first	166	lo	stare lo
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	long	first	202	il	temfo il
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	long	first	326	ma	fuote ma
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	short	first	10051	al	umori all
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	short	repeat	102	la	la la
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	short	repeat	103	la	la la
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	short	repeat	1125	un	un un
+italian_moise_da_palermo_mascalcia_volgarizzamento	permuted	short	previous	2838	di	ha di di
+italian_northern_bonvesin_tre_scritture	ordered	same	first	20	de	farol de
+italian_northern_bonvesin_tre_scritture	ordered	same	first	68	da	libro da
+italian_northern_bonvesin_tre_scritture	ordered	same	first	140	la	forte la
+italian_northern_bonvesin_tre_scritture	ordered	same	repeat	7681	de	de de
+italian_northern_bonvesin_tre_scritture	ordered	same	repeat	9132	de	de de
+italian_northern_bonvesin_tre_scritture	ordered	same	repeat	10066	de	de de
+italian_northern_bonvesin_tre_scritture	ordered	long	first	20	de	farol de
+italian_northern_bonvesin_tre_scritture	ordered	long	first	68	da	libro da
+italian_northern_bonvesin_tre_scritture	ordered	long	first	140	la	forte la
+italian_northern_bonvesin_tre_scritture	ordered	short	repeat	7681	de	de de
+italian_northern_bonvesin_tre_scritture	ordered	short	repeat	9132	de	de de
+italian_northern_bonvesin_tre_scritture	ordered	short	repeat	10066	de	de de
+italian_northern_bonvesin_tre_scritture	permuted	same	first	7	mi	latro mi
+italian_northern_bonvesin_tre_scritture	permuted	same	first	14	la	forte la
+italian_northern_bonvesin_tre_scritture	permuted	same	first	39	fo	altre fo
+italian_northern_bonvesin_tre_scritture	permuted	same	repeat	88	no	no no
+italian_northern_bonvesin_tre_scritture	permuted	same	repeat	114	no	no no
+italian_northern_bonvesin_tre_scritture	permuted	same	repeat	181	in	in in
+italian_northern_bonvesin_tre_scritture	permuted	same	previous	87	no	de no no
+italian_northern_bonvesin_tre_scritture	permuted	same	previous	2517	de	in de de
+italian_northern_bonvesin_tre_scritture	permuted	same	previous	2719	eo	ai eo eo
+italian_northern_bonvesin_tre_scritture	permuted	long	first	7	mi	latro mi
+italian_northern_bonvesin_tre_scritture	permuted	long	first	14	la	forte la
+italian_northern_bonvesin_tre_scritture	permuted	long	first	39	fo	altre fo
+italian_northern_bonvesin_tre_scritture	permuted	short	repeat	88	no	no no
+italian_northern_bonvesin_tre_scritture	permuted	short	repeat	114	no	no no
+italian_northern_bonvesin_tre_scritture	permuted	short	repeat	181	in	in in
+italian_northern_bonvesin_tre_scritture	permuted	short	previous	87	no	de no no
+italian_northern_bonvesin_tre_scritture	permuted	short	previous	2517	de	in de de
+italian_northern_bonvesin_tre_scritture	permuted	short	previous	2719	eo	ai eo eo
+italian_northern_giacomino_verona	ordered	same	first	147	si	altre si
+italian_northern_giacomino_verona	ordered	same	first	179	ce	farto ce
+italian_northern_giacomino_verona	ordered	same	first	285	de	cuano de
+italian_northern_giacomino_verona	ordered	long	first	147	si	altre si
+italian_northern_giacomino_verona	ordered	long	first	179	ce	farto ce
+italian_northern_giacomino_verona	ordered	long	first	285	de	cuano de
+italian_northern_giacomino_verona	ordered	short	first	2557	el	cuant ell
+italian_northern_giacomino_verona	ordered	short	first	3536	el	cuand ell
+italian_northern_giacomino_verona	permuted	same	first	2	li	enfra li
+italian_northern_giacomino_verona	permuted	same	first	284	ce	baron ce
+italian_northern_giacomino_verona	permuted	same	first	550	si	entro si
+italian_northern_giacomino_verona	permuted	same	repeat	209	la	la la
+italian_northern_giacomino_verona	permuted	same	repeat	322	le	le le
+italian_northern_giacomino_verona	permuted	same	repeat	337	de	de de
+italian_northern_giacomino_verona	permuted	same	previous	336	de	no de de
+italian_northern_giacomino_verona	permuted	same	previous	764	ce	mo ce ce
+italian_northern_giacomino_verona	permuted	same	previous	1573	de	mo de de
+italian_northern_giacomino_verona	permuted	long	first	2	li	enfra li
+italian_northern_giacomino_verona	permuted	long	first	284	ce	baron ce
+italian_northern_giacomino_verona	permuted	long	first	550	si	entro si
+italian_northern_giacomino_verona	permuted	short	repeat	209	la	la la
+italian_northern_giacomino_verona	permuted	short	repeat	322	le	le le
+italian_northern_giacomino_verona	permuted	short	repeat	337	de	de de
+italian_northern_giacomino_verona	permuted	short	previous	336	de	no de de
+italian_northern_giacomino_verona	permuted	short	previous	764	ce	mo ce ce
+italian_northern_giacomino_verona	permuted	short	previous	1573	de	mo de de
+italian_northern_uguccione_libro	ordered	same	first	15	li	adora li
+italian_northern_uguccione_libro	ordered	same	first	20	li	menor li
+italian_northern_uguccione_libro	ordered	same	first	48	ce	calor ce
+italian_northern_uguccione_libro	ordered	same	repeat	58	en	en en
+italian_northern_uguccione_libro	ordered	long	first	15	li	adora li
+italian_northern_uguccione_libro	ordered	long	first	20	li	menor li
+italian_northern_uguccione_libro	ordered	long	first	48	ce	calor ce
+italian_northern_uguccione_libro	ordered	short	repeat	58	en	en en
+italian_northern_uguccione_libro	permuted	same	first	47	de	emfio de
+italian_northern_uguccione_libro	permuted	same	first	179	ch	cuand ch
+italian_northern_uguccione_libro	permuted	same	first	256	eu	altor eu
+italian_northern_uguccione_libro	permuted	same	repeat	38	de	de de
+italian_northern_uguccione_libro	permuted	same	repeat	162	ce	ce ce
+italian_northern_uguccione_libro	permuted	same	repeat	222	eu	eu eu
+italian_northern_uguccione_libro	permuted	same	previous	161	ce	lo ce ce
+italian_northern_uguccione_libro	permuted	same	previous	4425	no	ce no no
+italian_northern_uguccione_libro	permuted	long	first	47	de	emfio de
+italian_northern_uguccione_libro	permuted	long	first	179	ch	cuand ch
+italian_northern_uguccione_libro	permuted	long	first	256	eu	altor eu
+italian_northern_uguccione_libro	permuted	short	repeat	38	de	de de
+italian_northern_uguccione_libro	permuted	short	repeat	162	ce	ce ce
+italian_northern_uguccione_libro	permuted	short	repeat	222	eu	eu eu
+italian_northern_uguccione_libro	permuted	short	previous	161	ce	lo ce ce
+italian_northern_uguccione_libro	permuted	short	previous	4425	no	ce no no
+italian_novellino	ordered	same	first	375	in	greco in
+italian_novellino	ordered	same	first	452	di	greco di
+italian_novellino	ordered	same	first	473	lo	auisa lo
+italian_novellino	ordered	same	second	4774	ne	mio io ne
+italian_novellino	ordered	same	repeat	9991	di	di di
+italian_novellino	ordered	same	repeat	14710	si	si si
+italian_novellino	ordered	same	repeat	15896	si	si si
+italian_novellino	ordered	same	previous	19367	di	un di di
+italian_novellino	ordered	long	first	375	in	greco in
+italian_novellino	ordered	long	first	452	di	greco di
+italian_novellino	ordered	long	first	473	lo	auisa lo
+italian_novellino	ordered	short	second	4774	ne	mio io ne
+italian_novellino	ordered	short	repeat	9991	di	di di
+italian_novellino	ordered	short	repeat	14710	si	si si
+italian_novellino	ordered	short	repeat	15896	si	si si
+italian_novellino	ordered	short	previous	19367	di	un di di
+italian_novellino	permuted	same	first	162	di	fonte di
+italian_novellino	permuted	same	first	403	di	aurae di
+italian_novellino	permuted	same	first	462	se	farli se
+italian_novellino	permuted	same	repeat	696	la	la la
+italian_novellino	permuted	same	repeat	937	di	di di
+italian_novellino	permuted	same	repeat	1297	et	et et
+italian_novellino	permuted	same	previous	1630	un	li un un
+italian_novellino	permuted	same	previous	7112	di	la di di
+italian_novellino	permuted	same	previous	21125	la	ch la la
+italian_novellino	permuted	long	first	162	di	fonte di
+italian_novellino	permuted	long	first	403	di	aurae di
+italian_novellino	permuted	long	first	462	se	farli se
+italian_novellino	permuted	short	repeat	696	la	la la
+italian_novellino	permuted	short	repeat	937	di	di di
+italian_novellino	permuted	short	repeat	1297	et	et et
+italian_novellino	permuted	short	previous	1630	un	li un un
+italian_novellino	permuted	short	previous	7112	di	la di di
+italian_novellino	permuted	short	previous	21125	la	ch la la
+italian_rusio_mascalcia_siciliano	ordered	same	first	23	li	creau li
+italian_rusio_mascalcia_siciliano	ordered	same	first	35	de	forma de
+italian_rusio_mascalcia_siciliano	ordered	same	first	174	li	inter li
+italian_rusio_mascalcia_siciliano	ordered	same	repeat	2636	se	se se
+italian_rusio_mascalcia_siciliano	ordered	same	repeat	3441	se	se se
+italian_rusio_mascalcia_siciliano	ordered	same	repeat	8726	se	se se
+italian_rusio_mascalcia_siciliano	ordered	same	previous	12924	se	ca se se
+italian_rusio_mascalcia_siciliano	ordered	same	previous	56803	se	ma se se
+italian_rusio_mascalcia_siciliano	ordered	same	previous	57765	se	la se se
+italian_rusio_mascalcia_siciliano	ordered	long	first	23	li	creau li
+italian_rusio_mascalcia_siciliano	ordered	long	first	35	de	forma de
+italian_rusio_mascalcia_siciliano	ordered	long	first	174	li	inter li
+italian_rusio_mascalcia_siciliano	ordered	short	first	10710	al	uscue all
+italian_rusio_mascalcia_siciliano	ordered	short	first	20685	al	uscue all
+italian_rusio_mascalcia_siciliano	ordered	short	first	21347	al	uscue all
+italian_rusio_mascalcia_siciliano	ordered	short	repeat	2636	se	se se
+italian_rusio_mascalcia_siciliano	ordered	short	repeat	3441	se	se se
+italian_rusio_mascalcia_siciliano	ordered	short	repeat	8726	se	se se
+italian_rusio_mascalcia_siciliano	ordered	short	previous	12924	se	ca se se
+italian_rusio_mascalcia_siciliano	ordered	short	previous	56803	se	ma se se
+italian_rusio_mascalcia_siciliano	ordered	short	previous	57765	se	la se se
+italian_rusio_mascalcia_siciliano	permuted	same	first	147	de	sufra de
+italian_rusio_mascalcia_siciliano	permuted	same	first	326	in	tastu in
+italian_rusio_mascalcia_siciliano	permuted	same	first	337	da	autem da
+italian_rusio_mascalcia_siciliano	permuted	same	second	37570	de	flu lu de
+italian_rusio_mascalcia_siciliano	permuted	same	second	49874	in	alu lu in
+italian_rusio_mascalcia_siciliano	permuted	same	repeat	116	et	et et
+italian_rusio_mascalcia_siciliano	permuted	same	repeat	534	et	et et
+italian_rusio_mascalcia_siciliano	permuted	same	repeat	584	de	de de
+italian_rusio_mascalcia_siciliano	permuted	same	previous	741	de	la de de
+italian_rusio_mascalcia_siciliano	permuted	same	previous	881	et	lu et et
+italian_rusio_mascalcia_siciliano	permuted	same	previous	2155	lu	in lu lu
+italian_rusio_mascalcia_siciliano	permuted	long	first	147	de	sufra de
+italian_rusio_mascalcia_siciliano	permuted	long	first	326	in	tastu in
+italian_rusio_mascalcia_siciliano	permuted	long	first	337	da	autem da
+italian_rusio_mascalcia_siciliano	permuted	short	first	9254	al	decti all
+italian_rusio_mascalcia_siciliano	permuted	short	first	27766	al	modum all
+italian_rusio_mascalcia_siciliano	permuted	short	first	27941	al	intru all
+italian_rusio_mascalcia_siciliano	permuted	short	second	37570	de	flu lu de
+italian_rusio_mascalcia_siciliano	permuted	short	second	49874	in	alu lu in
+italian_rusio_mascalcia_siciliano	permuted	short	repeat	116	et	et et
+italian_rusio_mascalcia_siciliano	permuted	short	repeat	534	et	et et
+italian_rusio_mascalcia_siciliano	permuted	short	repeat	584	de	de de
+italian_rusio_mascalcia_siciliano	permuted	short	previous	741	de	la de de
+italian_rusio_mascalcia_siciliano	permuted	short	previous	881	et	lu et et
+italian_rusio_mascalcia_siciliano	permuted	short	previous	2155	lu	in lu lu
+italian_sacchetti_trecentonovelle	ordered	same	first	152	so	grand so
+italian_sacchetti_trecentonovelle	ordered	same	first	436	fu	animo fu
+italian_sacchetti_trecentonovelle	ordered	same	first	613	fu	altro fu
+italian_sacchetti_trecentonovelle	ordered	same	second	123042	te	mio io te
+italian_sacchetti_trecentonovelle	ordered	same	second	158774	ue	mio io ue
+italian_sacchetti_trecentonovelle	ordered	same	repeat	6900	di	di di
+italian_sacchetti_trecentonovelle	ordered	same	repeat	6967	di	di di
+italian_sacchetti_trecentonovelle	ordered	same	repeat	7184	ne	ne ne
+italian_sacchetti_trecentonovelle	ordered	same	previous	97066	di	un di di
+italian_sacchetti_trecentonovelle	ordered	same	previous	108527	di	un di di
+italian_sacchetti_trecentonovelle	ordered	same	previous	181433	fi	su fi fi
+italian_sacchetti_trecentonovelle	ordered	long	first	152	so	grand so
+italian_sacchetti_trecentonovelle	ordered	long	first	436	fu	animo fu
+italian_sacchetti_trecentonovelle	ordered	long	first	613	fu	altro fu
+italian_sacchetti_trecentonovelle	ordered	short	first	49088	al	morti all
+italian_sacchetti_trecentonovelle	ordered	short	first	176464	al	iudeo all
+italian_sacchetti_trecentonovelle	ordered	short	first	185516	de	uirtu dee
+italian_sacchetti_trecentonovelle	ordered	short	second	123042	te	mio io te
+italian_sacchetti_trecentonovelle	ordered	short	second	158774	ue	mio io ue
+italian_sacchetti_trecentonovelle	ordered	short	repeat	6900	di	di di
+italian_sacchetti_trecentonovelle	ordered	short	repeat	6967	di	di di
+italian_sacchetti_trecentonovelle	ordered	short	repeat	7184	ne	ne ne
+italian_sacchetti_trecentonovelle	ordered	short	previous	97066	di	un di di
+italian_sacchetti_trecentonovelle	ordered	short	previous	108527	di	un di di
+italian_sacchetti_trecentonovelle	ordered	short	previous	181433	fi	su fi fi
+italian_sacchetti_trecentonovelle	permuted	same	first	78	tu	forni tu
+italian_sacchetti_trecentonovelle	permuted	same	first	453	mi	beuto mi
+italian_sacchetti_trecentonovelle	permuted	same	first	510	il	forse il
+italian_sacchetti_trecentonovelle	permuted	same	right	148466	la	udito la dice
+italian_sacchetti_trecentonovelle	permuted	same	repeat	711	un	un un
+italian_sacchetti_trecentonovelle	permuted	same	repeat	1073	di	di di
+italian_sacchetti_trecentonovelle	permuted	same	repeat	1731	di	di di
+italian_sacchetti_trecentonovelle	permuted	same	previous	2960	ed	la ed ed
+italian_sacchetti_trecentonovelle	permuted	same	previous	9124	me	fu me me
+italian_sacchetti_trecentonovelle	permuted	same	previous	13080	la	ch la la
+italian_sacchetti_trecentonovelle	permuted	long	first	78	tu	forni tu
+italian_sacchetti_trecentonovelle	permuted	long	first	453	mi	beuto mi
+italian_sacchetti_trecentonovelle	permuted	long	first	510	il	forse il
+italian_sacchetti_trecentonovelle	permuted	long	right	148466	la	udito la dice
+italian_sacchetti_trecentonovelle	permuted	short	first	60577	de	tanto dee
+italian_sacchetti_trecentonovelle	permuted	short	first	90606	al	fiore all
+italian_sacchetti_trecentonovelle	permuted	short	first	120298	de	carlo dee
+italian_sacchetti_trecentonovelle	permuted	short	repeat	711	un	un un
+italian_sacchetti_trecentonovelle	permuted	short	repeat	1073	di	di di
+italian_sacchetti_trecentonovelle	permuted	short	repeat	1731	di	di di
+italian_sacchetti_trecentonovelle	permuted	short	previous	2960	ed	la ed ed
+italian_sacchetti_trecentonovelle	permuted	short	previous	9124	me	fu me me
+italian_sacchetti_trecentonovelle	permuted	short	previous	13080	la	ch la la
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	same	first	52	di	uolfe di
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	same	first	311	de	umori de
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	same	first	383	un	uolta un
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	long	first	52	di	uolfe di
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	long	first	311	de	umori de
+italian_zambrini_cura_degli_occhi_pietro_spano	ordered	long	first	383	un	uolta un
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	first	810	lo	uerdi lo
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	first	831	di	altro di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	first	1041	di	ebano di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	repeat	265	la	la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	repeat	505	la	la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	repeat	636	le	le le
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	previous	504	la	io la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	previous	5306	di	ne di di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	same	previous	5909	di	la di di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	long	first	810	lo	uerdi lo
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	long	first	831	di	altro di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	long	first	1041	di	ebano di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	repeat	265	la	la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	repeat	505	la	la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	repeat	636	le	le le
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	previous	504	la	io la la
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	previous	5306	di	ne di di
+italian_zambrini_cura_degli_occhi_pietro_spano	permuted	short	previous	5909	di	la di di
+italianmed_aldobrandino_libro_cura_malattie	ordered	same	first	213	in	foste in
+italianmed_aldobrandino_libro_cura_malattie	ordered	same	first	436	di	terso di
+italianmed_aldobrandino_libro_cura_malattie	ordered	same	first	799	di	salce di
+italianmed_aldobrandino_libro_cura_malattie	ordered	same	repeat	6015	di	di di
+italianmed_aldobrandino_libro_cura_malattie	ordered	long	first	213	in	foste in
+italianmed_aldobrandino_libro_cura_malattie	ordered	long	first	436	di	terso di
+italianmed_aldobrandino_libro_cura_malattie	ordered	long	first	799	di	salce di
+italianmed_aldobrandino_libro_cura_malattie	ordered	short	repeat	6015	di	di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	first	338	di	fuote di
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	first	640	se	lungo se
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	first	703	se	umori se
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	repeat	357	di	di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	repeat	528	di	di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	repeat	658	se	se se
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	previous	896	di	ne di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	same	previous	9171	la	di la la
+italianmed_aldobrandino_libro_cura_malattie	permuted	long	first	338	di	fuote di
+italianmed_aldobrandino_libro_cura_malattie	permuted	long	first	640	se	lungo se
+italianmed_aldobrandino_libro_cura_malattie	permuted	long	first	703	se	umori se
+italianmed_aldobrandino_libro_cura_malattie	permuted	short	repeat	357	di	di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	short	repeat	528	di	di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	short	repeat	658	se	se se
+italianmed_aldobrandino_libro_cura_malattie	permuted	short	previous	896	di	ne di di
+italianmed_aldobrandino_libro_cura_malattie	permuted	short	previous	9171	la	di la la
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	same	first	348	di	farte di
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	same	first	438	il	anche il
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	same	first	467	di	farte di
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	long	first	348	di	farte di
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	long	first	438	il	anche il
+italianmed_aldobrandino_libro_segrete_cose_donne	ordered	long	first	467	di	farte di
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	first	133	li	farte li
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	first	286	al	omero al
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	first	338	fu	cosce fu
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	repeat	119	la	la la
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	repeat	182	in	in in
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	repeat	1686	la	la la
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	same	previous	2810	la	di la la
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	long	first	133	li	farte li
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	long	first	286	al	omero al
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	long	first	338	fu	cosce fu
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	short	repeat	119	la	la la
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	short	repeat	182	in	in in
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	short	repeat	1686	la	la la
+italianmed_aldobrandino_libro_segrete_cose_donne	permuted	short	previous	2810	la	di la la
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	same	first	64	in	laude in
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	same	first	128	de	onbra de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	same	first	227	et	sfira et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	same	repeat	3878	la	la la
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	long	first	64	in	laude in
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	long	first	128	de	onbra de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	long	first	227	et	sfira et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	ordered	short	repeat	3878	la	la la
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	first	143	de	archo de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	first	147	et	cuali et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	first	342	lo	tucte lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	repeat	30	la	la la
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	repeat	70	lo	lo lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	repeat	192	de	de de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	previous	1315	et	lo et et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	previous	1859	lo	te lo lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	same	previous	1874	et	in et et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	long	first	143	de	archo de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	long	first	147	et	cuali et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	long	first	342	lo	tucte lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	repeat	30	la	la la
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	repeat	70	lo	lo lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	repeat	192	de	de de
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	previous	1315	et	lo et et
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	previous	1859	lo	te lo lo
+italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15	permuted	short	previous	1874	et	in et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	first	84	et	uario et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	first	377	de	molti de
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	first	441	si	fuote si
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	repeat	169	lo	lo lo
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	repeat	1765	di	di di
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	same	repeat	7238	an	an an
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	long	first	84	et	uario et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	long	first	377	de	molti de
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	long	first	441	si	fuote si
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	short	repeat	169	lo	lo lo
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	short	repeat	1765	di	di di
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	ordered	short	repeat	7238	an	an an
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	first	153	et	sofra et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	first	403	in	lardo in
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	first	762	an	fuore an
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	repeat	25	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	repeat	861	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	repeat	862	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	previous	860	et	lo et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	previous	2966	et	la et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	same	previous	7677	et	di et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	long	first	153	et	sofra et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	long	first	403	in	lardo in
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	long	first	762	an	fuore an
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	repeat	25	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	repeat	861	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	repeat	862	et	et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	previous	860	et	lo et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	previous	2966	et	la et et
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento	permuted	short	previous	7677	et	di et et
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	same	first	326	di	molte di
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	same	first	367	il	anche il
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	same	first	454	ma	altre ma
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	same	repeat	8265	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	same	repeat	9404	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	long	first	326	di	molte di
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	long	first	367	il	anche il
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	long	first	454	ma	altre ma
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	short	first	2996	al	contr all
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	short	first	4373	al	contr all
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	short	first	14461	al	contr all
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	short	repeat	8265	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	ordered	short	repeat	9404	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	first	155	si	sofra si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	first	280	si	fonga si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	first	284	si	anche si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	repeat	216	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	repeat	281	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	repeat	921	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	previous	215	si	la si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	previous	920	si	la si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	same	previous	7606	si	ha si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	long	first	155	si	sofra si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	long	first	280	si	fonga si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	long	first	284	si	anche si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	first	25977	de	uirtu dee
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	repeat	216	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	repeat	281	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	repeat	921	si	si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	previous	215	si	la si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	previous	920	si	la si si
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	permuted	short	previous	7606	si	ha si si
+italianmed_fisiognomia_versione_trecento	ordered	same	first	58	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	same	first	85	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	same	first	117	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	same	repeat	170	si	si si
+italianmed_fisiognomia_versione_trecento	ordered	same	repeat	224	si	si si
+italianmed_fisiognomia_versione_trecento	ordered	long	first	58	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	long	first	85	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	long	first	117	di	segno di
+italianmed_fisiognomia_versione_trecento	ordered	short	repeat	170	si	si si
+italianmed_fisiognomia_versione_trecento	ordered	short	repeat	224	si	si si
+italianmed_fisiognomia_versione_trecento	permuted	same	first	254	la	scuro la
+italianmed_fisiognomia_versione_trecento	permuted	same	first	400	ha	segno ha
+italianmed_fisiognomia_versione_trecento	permuted	same	first	492	ma	coste ma
+italianmed_fisiognomia_versione_trecento	permuted	same	repeat	37	si	si si
+italianmed_fisiognomia_versione_trecento	permuted	same	repeat	156	di	di di
+italianmed_fisiognomia_versione_trecento	permuted	same	repeat	182	ha	ha ha
+italianmed_fisiognomia_versione_trecento	permuted	long	first	254	la	scuro la
+italianmed_fisiognomia_versione_trecento	permuted	long	first	400	ha	segno ha
+italianmed_fisiognomia_versione_trecento	permuted	long	first	492	ma	coste ma
+italianmed_fisiognomia_versione_trecento	permuted	short	repeat	37	si	si si
+italianmed_fisiognomia_versione_trecento	permuted	short	repeat	156	di	di di
+italianmed_fisiognomia_versione_trecento	permuted	short	repeat	182	ha	ha ha
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	same	first	42	fa	altre fa
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	same	first	149	le	sofra le
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	same	first	226	in	lardo in
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	long	first	42	fa	altre fa
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	long	first	149	le	sofra le
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	long	first	226	in	lardo in
+italianmed_frammento_libro_cucina_sec14_guerrini	ordered	short	first	5852	cs	buoni css
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	first	141	di	entro di
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	first	220	le	lardo le
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	first	257	si	aceto si
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	repeat	713	la	la la
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	repeat	1555	di	di di
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	same	repeat	2391	et	et et
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	long	first	141	di	entro di
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	long	first	220	le	lardo le
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	long	first	257	si	aceto si
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	short	repeat	713	la	la la
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	short	repeat	1555	di	di di
+italianmed_frammento_libro_cucina_sec14_guerrini	permuted	short	repeat	2391	et	et et
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	first	76	et	caldo et
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	first	87	li	usano li
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	first	246	de	digna de
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	repeat	940	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	repeat	2823	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	ordered	same	repeat	5561	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	ordered	long	first	76	et	caldo et
+italianmed_ippolito_lunense_lapidario_estratti	ordered	long	first	87	li	usano li
+italianmed_ippolito_lunense_lapidario_estratti	ordered	long	first	246	de	digna de
+italianmed_ippolito_lunense_lapidario_estratti	ordered	short	repeat	940	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	ordered	short	repeat	2823	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	ordered	short	repeat	5561	se	se se
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	first	5	el	dicto el
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	first	65	ha	nigro ha
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	first	96	et	libro et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	repeat	59	et	et et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	repeat	160	in	in in
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	repeat	174	et	et et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	previous	3084	ma	se ma ma
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	previous	3579	ma	in ma ma
+italianmed_ippolito_lunense_lapidario_estratti	permuted	same	previous	5475	se	da se se
+italianmed_ippolito_lunense_lapidario_estratti	permuted	long	first	5	el	dicto el
+italianmed_ippolito_lunense_lapidario_estratti	permuted	long	first	65	ha	nigro ha
+italianmed_ippolito_lunense_lapidario_estratti	permuted	long	first	96	et	libro et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	repeat	59	et	et et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	repeat	160	in	in in
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	repeat	174	et	et et
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	previous	3084	ma	se ma ma
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	previous	3579	ma	in ma ma
+italianmed_ippolito_lunense_lapidario_estratti	permuted	short	previous	5475	se	da se se
+italianmed_libro_dei_colori_sec15	ordered	same	first	117	de	gocia de
+italianmed_libro_dei_colori_sec15	ordered	same	first	297	se	gradi se
+italianmed_libro_dei_colori_sec15	ordered	same	first	395	ma	altro ma
+italianmed_libro_dei_colori_sec15	ordered	same	repeat	5607	se	se se
+italianmed_libro_dei_colori_sec15	ordered	same	repeat	10670	se	se se
+italianmed_libro_dei_colori_sec15	ordered	same	repeat	12621	in	in in
+italianmed_libro_dei_colori_sec15	ordered	same	previous	29485	la	ic la la
+italianmed_libro_dei_colori_sec15	ordered	long	first	117	de	gocia de
+italianmed_libro_dei_colori_sec15	ordered	long	first	297	se	gradi se
+italianmed_libro_dei_colori_sec15	ordered	long	first	395	ma	altro ma
+italianmed_libro_dei_colori_sec15	ordered	short	repeat	5607	se	se se
+italianmed_libro_dei_colori_sec15	ordered	short	repeat	10670	se	se se
+italianmed_libro_dei_colori_sec15	ordered	short	repeat	12621	in	in in
+italianmed_libro_dei_colori_sec15	ordered	short	previous	29485	la	ic la la
+italianmed_libro_dei_colori_sec15	permuted	same	first	74	in	uolte in
+italianmed_libro_dei_colori_sec15	permuted	same	first	104	lo	cuasi lo
+italianmed_libro_dei_colori_sec15	permuted	same	first	212	in	altra in
+italianmed_libro_dei_colori_sec15	permuted	same	second	542	in	ila la in
+italianmed_libro_dei_colori_sec15	permuted	same	repeat	16	de	de de
+italianmed_libro_dei_colori_sec15	permuted	same	repeat	499	de	de de
+italianmed_libro_dei_colori_sec15	permuted	same	repeat	1140	de	de de
+italianmed_libro_dei_colori_sec15	permuted	same	previous	1320	in	ad in in
+italianmed_libro_dei_colori_sec15	permuted	same	previous	2583	de	lo de de
+italianmed_libro_dei_colori_sec15	permuted	same	previous	4090	de	lo de de
+italianmed_libro_dei_colori_sec15	permuted	long	first	74	in	uolte in
+italianmed_libro_dei_colori_sec15	permuted	long	first	104	lo	cuasi lo
+italianmed_libro_dei_colori_sec15	permuted	long	first	212	in	altra in
+italianmed_libro_dei_colori_sec15	permuted	short	first	1651	si	sofra sii
+italianmed_libro_dei_colori_sec15	permuted	short	first	21819	si	cento sii
+italianmed_libro_dei_colori_sec15	permuted	short	first	22434	ur	sfiga urr
+italianmed_libro_dei_colori_sec15	permuted	short	second	542	in	ila la in
+italianmed_libro_dei_colori_sec15	permuted	short	repeat	16	de	de de
+italianmed_libro_dei_colori_sec15	permuted	short	repeat	499	de	de de
+italianmed_libro_dei_colori_sec15	permuted	short	repeat	1140	de	de de
+italianmed_libro_dei_colori_sec15	permuted	short	previous	1320	in	ad in in
+italianmed_libro_dei_colori_sec15	permuted	short	previous	2583	de	lo de de
+italianmed_libro_dei_colori_sec15	permuted	short	previous	4090	de	lo de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	same	first	3	se	amido se
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	same	first	19	de	libra de
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	same	first	101	le	sofra le
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	same	repeat	11738	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	same	repeat	12017	di	di di
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	long	first	3	se	amido se
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	long	first	19	de	libra de
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	long	first	101	le	sofra le
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	short	first	11656	so	barbe soo
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	short	repeat	11738	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	ordered	short	repeat	12017	di	di di
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	first	519	in	altro in
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	first	726	li	lonsa li
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	first	1114	la	cocti la
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	repeat	51	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	repeat	828	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	repeat	928	le	le le
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	previous	827	de	tu de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	previous	3041	tu	de tu tu
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	same	previous	6617	de	ma de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	long	first	519	in	altro in
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	long	first	726	li	lonsa li
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	long	first	1114	la	cocti la
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	first	2770	si	folfe sii
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	first	10160	st	seria stt
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	repeat	51	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	repeat	828	de	de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	repeat	928	le	le le
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	previous	827	de	tu de de
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	previous	3041	tu	de tu tu
+italianmed_libro_di_cucina_sec14_frati_casanatense	permuted	short	previous	6617	de	ma de de
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	first	173	lo	stare lo
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	first	234	en	fasto en
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	first	359	si	entro si
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	repeat	1929	li	li li
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	repeat	2711	no	no no
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	previous	1928	li	tu li li
+italianmed_libro_nature_uccelli_re_danchi	ordered	same	previous	2710	no	se no no
+italianmed_libro_nature_uccelli_re_danchi	ordered	long	first	173	lo	stare lo
+italianmed_libro_nature_uccelli_re_danchi	ordered	long	first	234	en	fasto en
+italianmed_libro_nature_uccelli_re_danchi	ordered	long	first	359	si	entro si
+italianmed_libro_nature_uccelli_re_danchi	ordered	short	repeat	1929	li	li li
+italianmed_libro_nature_uccelli_re_danchi	ordered	short	repeat	2711	no	no no
+italianmed_libro_nature_uccelli_re_danchi	ordered	short	previous	1928	li	tu li li
+italianmed_libro_nature_uccelli_re_danchi	ordered	short	previous	2710	no	se no no
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	first	45	eh	usano eh
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	first	173	li	forte li
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	first	218	in	uolte in
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	repeat	104	la	la la
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	repeat	2626	se	se se
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	repeat	2948	de	de de
+italianmed_libro_nature_uccelli_re_danchi	permuted	same	previous	3791	tu	al tu tu
+italianmed_libro_nature_uccelli_re_danchi	permuted	long	first	45	eh	usano eh
+italianmed_libro_nature_uccelli_re_danchi	permuted	long	first	173	li	forte li
+italianmed_libro_nature_uccelli_re_danchi	permuted	long	first	218	in	uolte in
+italianmed_libro_nature_uccelli_re_danchi	permuted	short	repeat	104	la	la la
+italianmed_libro_nature_uccelli_re_danchi	permuted	short	repeat	2626	se	se se
+italianmed_libro_nature_uccelli_re_danchi	permuted	short	repeat	2948	de	de de
+italianmed_libro_nature_uccelli_re_danchi	permuted	short	previous	3791	tu	al tu tu
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	same	first	451	di	testo di
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	same	first	965	di	torta di
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	same	first	1034	di	fogle di
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	long	first	451	di	testo di
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	long	first	965	di	torta di
+italianmed_lvii_ricette_libro_cucina_riccardiano	ordered	long	first	1034	di	fogle di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	first	456	si	sofra si
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	first	674	di	fogle di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	first	695	di	tante di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	repeat	370	in	in in
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	repeat	780	di	di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	repeat	858	di	di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	previous	3004	di	fa di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	same	previous	8874	di	se di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	long	first	456	si	sofra si
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	long	first	674	di	fogle di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	long	first	695	di	tante di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	long	repeat	5358	si	sii sii
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	first	5172	si	menta sii
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	repeat	370	in	in in
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	repeat	780	di	di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	repeat	858	di	di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	previous	3004	di	fa di di
+italianmed_lvii_ricette_libro_cucina_riccardiano	permuted	short	previous	8874	di	se di di
+italianmed_manuzzi_libro_cura_febbri	ordered	same	first	54	di	carne di
+italianmed_manuzzi_libro_cura_febbri	ordered	same	first	136	di	terso di
+italianmed_manuzzi_libro_cura_febbri	ordered	same	first	657	al	nuoce al
+italianmed_manuzzi_libro_cura_febbri	ordered	same	repeat	2539	di	di di
+italianmed_manuzzi_libro_cura_febbri	ordered	long	first	54	di	carne di
+italianmed_manuzzi_libro_cura_febbri	ordered	long	first	136	di	terso di
+italianmed_manuzzi_libro_cura_febbri	ordered	long	first	657	al	nuoce al
+italianmed_manuzzi_libro_cura_febbri	ordered	short	repeat	2539	di	di di
+italianmed_manuzzi_libro_cura_febbri	permuted	same	first	778	od	altri od
+italianmed_manuzzi_libro_cura_febbri	permuted	same	first	1049	la	fuori la
+italianmed_manuzzi_libro_cura_febbri	permuted	same	first	1292	in	altra in
+italianmed_manuzzi_libro_cura_febbri	permuted	same	repeat	373	di	di di
+italianmed_manuzzi_libro_cura_febbri	permuted	same	repeat	719	di	di di
+italianmed_manuzzi_libro_cura_febbri	permuted	same	repeat	2439	la	la la
+italianmed_manuzzi_libro_cura_febbri	permuted	long	first	778	od	altri od
+italianmed_manuzzi_libro_cura_febbri	permuted	long	first	1049	la	fuori la
+italianmed_manuzzi_libro_cura_febbri	permuted	long	first	1292	in	altra in
+italianmed_manuzzi_libro_cura_febbri	permuted	short	repeat	373	di	di di
+italianmed_manuzzi_libro_cura_febbri	permuted	short	repeat	719	di	di di
+italianmed_manuzzi_libro_cura_febbri	permuted	short	repeat	2439	la	la la
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	same	first	255	ma	segno ma
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	same	first	396	di	segno di
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	same	first	688	la	asfro la
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	long	first	255	ma	segno ma
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	long	first	396	di	segno di
+italianmed_pronostichi_ippocrate_volgarizzati	ordered	long	first	688	la	asfro la
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	first	100	il	sfuto il
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	first	113	la	segno la
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	first	134	se	orina se
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	repeat	143	et	et et
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	repeat	227	di	di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	repeat	353	et	et et
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	previous	226	di	et di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	previous	863	di	et di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	same	previous	3784	et	lo et et
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	long	first	100	il	sfuto il
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	long	first	113	la	segno la
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	long	first	134	se	orina se
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	first	5329	ui	segno uii
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	repeat	143	et	et et
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	repeat	227	di	di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	repeat	353	et	et et
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	previous	226	di	et di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	previous	863	di	et di di
+italianmed_pronostichi_ippocrate_volgarizzati	permuted	short	previous	3784	et	lo et et
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	same	first	46	et	caldo et
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	same	first	59	ce	colui ce
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	same	first	102	in	tucto in
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	same	repeat	1674	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	same	repeat	4051	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	long	first	46	et	caldo et
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	long	first	59	ce	colui ce
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	long	first	102	in	tucto in
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	short	repeat	1674	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	ordered	short	repeat	4051	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	first	28	in	cuale in
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	first	86	im	molta im
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	first	106	de	alito de
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	second	2339	la	usi si la
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	next_one	2339	la	usi si la si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	next_two	2339	la	usi si la si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	repeat	131	et	et et
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	repeat	212	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	repeat	224	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	previous	211	si	et si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	previous	223	si	le si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	same	previous	378	et	di et et
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	long	first	28	in	cuale in
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	long	first	86	im	molta im
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	long	first	106	de	alito de
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	long	repeat	1942	de	dee dee
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	first	376	si	temfo sii
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	second	2339	la	usi si la
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	next_one	2339	la	usi si la si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	next_two	2339	la	usi si la si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	repeat	131	et	et et
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	repeat	212	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	repeat	224	si	si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	previous	211	si	et si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	previous	223	si	le si si
+italianmed_regimento_viaggio_rasis_bencivenni	permuted	short	previous	378	et	di et et
+italianmed_ricettario_galante_sec16	ordered	same	first	102	di	legno di
+italianmed_ricettario_galante_sec16	ordered	same	first	252	in	festo in
+italianmed_ricettario_galante_sec16	ordered	same	first	289	et	sofra et
+italianmed_ricettario_galante_sec16	ordered	same	repeat	8079	di	di di
+italianmed_ricettario_galante_sec16	ordered	same	repeat	11810	il	il il
+italianmed_ricettario_galante_sec16	ordered	long	first	102	di	legno di
+italianmed_ricettario_galante_sec16	ordered	long	first	252	in	festo in
+italianmed_ricettario_galante_sec16	ordered	long	first	289	et	sofra et
+italianmed_ricettario_galante_sec16	ordered	short	repeat	8079	di	di di
+italianmed_ricettario_galante_sec16	ordered	short	repeat	11810	il	il il
+italianmed_ricettario_galante_sec16	permuted	same	first	132	di	altro di
+italianmed_ricettario_galante_sec16	permuted	same	first	134	un	certa un
+italianmed_ricettario_galante_sec16	permuted	same	first	214	et	cuali et
+italianmed_ricettario_galante_sec16	permuted	same	repeat	48	et	et et
+italianmed_ricettario_galante_sec16	permuted	same	repeat	280	di	di di
+italianmed_ricettario_galante_sec16	permuted	same	repeat	330	et	et et
+italianmed_ricettario_galante_sec16	permuted	same	previous	47	et	fa et et
+italianmed_ricettario_galante_sec16	permuted	same	previous	329	et	si et et
+italianmed_ricettario_galante_sec16	permuted	same	previous	596	et	di et et
+italianmed_ricettario_galante_sec16	permuted	long	first	132	di	altro di
+italianmed_ricettario_galante_sec16	permuted	long	first	134	un	certa un
+italianmed_ricettario_galante_sec16	permuted	long	first	214	et	cuali et
+italianmed_ricettario_galante_sec16	permuted	short	repeat	48	et	et et
+italianmed_ricettario_galante_sec16	permuted	short	repeat	280	di	di di
+italianmed_ricettario_galante_sec16	permuted	short	repeat	330	et	et et
+italianmed_ricettario_galante_sec16	permuted	short	previous	47	et	fa et et
+italianmed_ricettario_galante_sec16	permuted	short	previous	329	et	si et et
+italianmed_ricettario_galante_sec16	permuted	short	previous	596	et	di et et
+italianmed_spezi_due_trattati_uccelli	ordered	same	first	423	de	libro de
+italianmed_spezi_due_trattati_uccelli	ordered	same	first	431	di	garuf di
+italianmed_spezi_due_trattati_uccelli	ordered	same	first	507	de	frimo de
+italianmed_spezi_due_trattati_uccelli	ordered	same	repeat	5421	ne	ne ne
+italianmed_spezi_due_trattati_uccelli	ordered	same	repeat	6688	di	di di
+italianmed_spezi_due_trattati_uccelli	ordered	same	repeat	11093	di	di di
+italianmed_spezi_due_trattati_uccelli	ordered	long	first	423	de	libro de
+italianmed_spezi_due_trattati_uccelli	ordered	long	first	431	di	garuf di
+italianmed_spezi_due_trattati_uccelli	ordered	long	first	507	de	frimo de
+italianmed_spezi_due_trattati_uccelli	ordered	short	first	6122	de	fasto dee
+italianmed_spezi_due_trattati_uccelli	ordered	short	first	11279	al	cuore all
+italianmed_spezi_due_trattati_uccelli	ordered	short	repeat	5421	ne	ne ne
+italianmed_spezi_due_trattati_uccelli	ordered	short	repeat	6688	di	di di
+italianmed_spezi_due_trattati_uccelli	ordered	short	repeat	11093	di	di di
+italianmed_spezi_due_trattati_uccelli	permuted	same	first	69	ad	sfigo ad
+italianmed_spezi_due_trattati_uccelli	permuted	same	first	330	di	anche di
+italianmed_spezi_due_trattati_uccelli	permuted	same	first	364	tu	carne tu
+italianmed_spezi_due_trattati_uccelli	permuted	same	repeat	703	la	la la
+italianmed_spezi_due_trattati_uccelli	permuted	same	repeat	987	di	di di
+italianmed_spezi_due_trattati_uccelli	permuted	same	repeat	1221	di	di di
+italianmed_spezi_due_trattati_uccelli	permuted	same	previous	11026	di	la di di
+italianmed_spezi_due_trattati_uccelli	permuted	same	previous	17508	di	le di di
+italianmed_spezi_due_trattati_uccelli	permuted	same	previous	18608	di	lo di di
+italianmed_spezi_due_trattati_uccelli	permuted	long	first	69	ad	sfigo ad
+italianmed_spezi_due_trattati_uccelli	permuted	long	first	330	di	anche di
+italianmed_spezi_due_trattati_uccelli	permuted	long	first	364	tu	carne tu
+italianmed_spezi_due_trattati_uccelli	permuted	long	repeat	7288	al	all all
+italianmed_spezi_due_trattati_uccelli	permuted	long	previous	7287	al	di all all
+italianmed_spezi_due_trattati_uccelli	permuted	short	repeat	703	la	la la
+italianmed_spezi_due_trattati_uccelli	permuted	short	repeat	987	di	di di
+italianmed_spezi_due_trattati_uccelli	permuted	short	repeat	1221	di	di di
+italianmed_spezi_due_trattati_uccelli	permuted	short	previous	11026	di	la di di
+italianmed_spezi_due_trattati_uccelli	permuted	short	previous	17508	di	le di di
+italianmed_spezi_due_trattati_uccelli	permuted	short	previous	18608	di	lo di di
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	same	first	176	se	caldo se
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	same	first	184	ti	anche ti
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	same	first	309	di	temfo di
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	long	first	176	se	caldo se
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	long	first	184	ti	anche ti
+italianmed_taddeo_alderotti_libello_conservare_sanita	ordered	long	first	309	di	temfo di
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	first	202	di	temfo di
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	first	475	se	altro se
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	first	577	un	amico un
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	repeat	752	lo	lo lo
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	repeat	1272	di	di di
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	repeat	1398	la	la la
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	same	previous	751	lo	in lo lo
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	long	first	202	di	temfo di
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	long	first	475	se	altro se
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	long	first	577	un	amico un
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	short	repeat	752	lo	lo lo
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	short	repeat	1272	di	di di
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	short	repeat	1398	la	la la
+italianmed_taddeo_alderotti_libello_conservare_sanita	permuted	short	previous	751	lo	in lo lo

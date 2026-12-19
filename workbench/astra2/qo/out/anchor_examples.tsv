@@ -1,0 +1,39 @@
+short	long	same_page	same_line	interior	same_slot	anchor	anchor_n	before	after	previous	body	following	reset	target
+f113v.22.2	f113v.19.5	1	0	0	0	0	0	1	0	okaiin	okaiin		k	k
+f113v.22.9	f113v.19.5	1	0	1	0	0	0	1	0	okaiin	okaiin		k	k
+f31r.10.4	f31r.10.5	1	1	1	0	0	0	1	0	okedy	okedy		k	k
+f84v.14.7	f84v.14.8	1	1	0	0	0	0	1	0	okedy	okedy		k	k
+f108r.33.9	f108r.27.8	1	0	1	0	0	0	1	0	okedy	okedy		k	k
+f111r.47.8	f111r.30.10	1	0	1	0	0	0	1	0	chedy	okeey		ch	k
+f111r.47.8	f111r.39.9	1	0	1	0	0	0	1	0	chedy	okeey		ch	k
+f108r.9.4	f108r.7.5	1	0	1	0	0	0	1	0	chedy	okedy		ch	k
+f108r.9.4	f108r.18.7	1	0	1	0	0	0	1	1	chedy	okedy	lkedy	ch	k
+f108r.32.6	f108r.31.8	1	0	0	0	0	0	1	0	otedy	okedy		t	k
+f76r.46.8	f76r.19.6	1	0	1	0	0	0	1	0	chedy	okar		ch	k
+f84r.29.2	f84r.17.8	1	0	0	0	1	1	1	0	qokeedy	okeey		k	k
+f78r.15.4	f78r.7.4	1	0	1	1	1	1	1	1	qokedy	okedy	dal	k	k
+f78r.15.4	f78r.7.7	1	0	1	0	1	1	1	0	qokedy	okedy		k	k
+f108r.33.4	f108r.26.8	1	0	1	0	1	1	1	0	qokedy	okedy		k	k
+f108r.33.4	f108r.31.9	1	0	1	0	1	1	1	0	qokedy	okedy		k	k
+f108v.8.5	f108v.38.3	1	0	1	0	1	1	1	0	qokeedy	okeedy		k	k
+f108v.8.5	f108v.40.4	1	0	1	0	1	1	1	0	qokeedy	okeedy		k	k
+f108v.8.5	f108v.40.5	1	0	1	1	1	1	1	0	qokeedy	okeedy		k	k
+f108v.8.5	f108v.45.7	1	0	1	0	1	1	1	0	qokeedy	okeedy		k	k
+f108v.8.5	f108v.52.4	1	0	1	0	1	1	1	0	qokeedy	okeedy		k	k
+f108v.35.9	f108v.42.10	1	0	0	0	1	1	1	0	qokeedy	oteedy		k	t
+f75r.45.4	f75r.46.2	1	0	0	0	1	1	1	0	qokey	okedy		k	k
+f111v.32.9	f111v.22.6	1	0	1	0	0	0	1	0	chedy	okain		ch	k
+f76r.16.5	f76r.19.4	1	0	1	0	1	1	1	0	qokeey	okeey		k	k
+f103v.4.4	f103v.1.7	1	0	1	0	1	1	1	0	qokeey	okeey		k	k
+f111r.41.6	f111r.8.7	1	0	1	0	1	1	1	0	qokeey	okedy		k	k
+f111r.41.6	f111r.23.6	1	0	1	1	1	1	1	0	qokeey	okedy		k	k
+f79v.5.7	f79v.12.4	1	0	1	0	1	1	1	0	qokedy	oteedy		k	t
+f84r.13.4	f84r.42.6	1	0	0	0	1	1	1	0	qokeey	otedy		k	t
+f108v.8.6	f108v.50.6	1	0	1	1	0	0	1	0	okeedy	okeedy		k	k
+f108r.37.3	f108r.49.8	1	0	1	0	1	1	1	0	qokey	okeey		k	k
+f116r.4.9	f116r.13.8	1	0	1	0	0	0	1	0	chedy	oteedy		ch	t
+f103r.13.4	f103r.15.2	1	0	0	0	1	1	1	0	qotedy	okeey		t	k
+f104r.34.7	f104r.27.3	1	0	1	0	1	1	1	0	qokaiin	otaiin		k	t
+f104r.45.10	f104r.27.3	1	0	0	0	1	1	1	0	qokaiin	otaiin		k	t
+f107v.26.7	f107v.13.6	1	0	0	0	0	0	1	0	otal	okaiin		t	k
+f114v.25.4	f114v.12.8	1	0	1	0	0	0	1	0	otchedy	otaiin		ch	t

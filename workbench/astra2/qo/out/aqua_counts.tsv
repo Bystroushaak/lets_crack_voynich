@@ -1,0 +1,6 @@
+sample	total	read	other	other_read	lines	complete_multi	longest
+zl_even	16145	3031	15554	2486	1915	0	
+zl_odd	16189	2965	15596	2412	1937	0	
+it_even	16576	2947	15959	2379	1993	0	
+it_odd	16326	2804	15728	2247	1975	0	
+agreement	19642	3768	18707	2917	-	-	

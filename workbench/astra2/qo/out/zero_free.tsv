@@ -1,0 +1,15 @@
+sample	step	unit	new	survive	witness
+core	1	o	1	1	o1
+core	2	k	4	14	o1 k2
+core	3	e	26	85	o1 k2 e3
+core	4	y	34	513	o1 k2 e3 y0
+core	5	d	60	1830	o1 k2 e3 y0 d6
+core	6	t	51	3016	o1 k2 e3 y0 d6 t8
+core	7	ch	123	1544	o1 k2 e3 y0 d7 t5 ch10
+core	8	l	147	36	o1 k2 e6 y11 d0 t12 ch13 l4
+core	9	sh	120	1	o1 k14 e7 y0 d4 t12 ch10 l13 sh6
+core	10	a	131	0	
+core	11	r	125	0	
+core	12	aiin	125	0	
+core	13	s	39	0	
+core	14	m	4	0	

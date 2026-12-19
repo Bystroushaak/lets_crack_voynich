@@ -1,0 +1,371 @@
+panel	row	before	after	left	right	exits	entries	steps
+equal	200	f86v5.31	f86v5.32	qodaiin ytody ykeshy ar	dshey ytchy dy qotal shdy or aiin chody chey ol teody aiin	1 17	3 4 5 6 7 8 9 10 11 12 13 14 15 16	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	200	f114v.23	f114v.24	okaiin qotchedy qotchdar cheeos olteody otoydy	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	200	f86v5.31	f86v5.32	qodaiin ytody ykeshy ar	dshey ytchy dy qotal shdy or aiin chody chey ol teody aiin	1 17	3 4 5 6 7 8 9 10 11 12 13 14 15 16	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	200	f111v.5	f111v.6	qokeed o aiin otedy qokedy chedy qokeey qokeedy qokeol shedy qotedal lol	okeeo okchor oteedy cheal qokeey lkeey chol	8 9	1 2 3 4 5 6 7 10 11 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	200	f113v.28	f113v.29	okalchdy qotol oky	ykeeol chedy qokeey olkeeey okaiin	16	1 3 4 5 6 7 8 9 10 11 12 13 14 15 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	200	f114v.23	f114v.24	okaiin qotchedy qotchdar cheeos olteody otoydy	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+equal	37	f3r.7	f3r.8	otchol qodaiin chom shom damo	ysheor chor chol oky	2	1 4 5 6 7 8 9 10 12 13 14 15 16 17	2 3 4 5 6 7 8 10 11 12 13 14 15 16
+equal	37	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	3 17	1 2 4 5 6 7 8 9 11 12 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	1 15	2 3 4 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f82r.6	f82r.7	okal sheky qotaiin chedol	dshedy sotaiin qokar shedy solshedy qokeey qoky ls cheey	9	1 2 3 4 5 6 7 8 10 12 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f102v1.9	f102v1.10	qoteor dar	kochor ol ydaiin choraiin	12	3 4 5 6 7 8 9 11 13 14 15 16 17	1 2 3 4 5 8 9 10 11 12 13 14 16
+equal	37	f103v.6	f103v.7	shey qokeedy cheol qoeeor lshor qoky shedy qokaiin chedy qokam	daiin shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy	2 4 5	1 7 8 9 10 12 14 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f104v.8	f104v.9	ykeedy chotedy qotchedy chedy qoeky qoteeo lo	ycheo lcheod otaiin qokeedy qokaiin cheor ol chedaiin qotar	2 16	1 3 4 5 6 7 8 10 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	11 14	9 10 12 15 16 17	1 2 3 4 5 6 12 13 15 16
+equal	37	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	37	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	2 3 17	1 4 5 6 7 8 9 10 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f3r.7	f3r.8	otchol qodaiin chom shom damo	ysheor chor chol oky	2	1 4 5 6 7 8 9 10 12 13 14 15 16 17	2 3 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	37	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	3 17	1 2 4 5 6 7 8 9 11 12 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	1 15	2 3 4 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f82r.6	f82r.7	okal sheky qotaiin chedol	dshedy sotaiin qokar shedy solshedy qokeey qoky ls cheey	9	1 2 3 4 5 6 7 8 10 12 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f102v1.9	f102v1.10	qoteor dar	kochor ol ydaiin choraiin	12	3 4 5 6 7 8 9 11 13 14 15 16 17	1 2 3 4 5 8 9 10 11 12 13 14 16
+aligned	37	f103v.6	f103v.7	shey qokeedy cheol qoeeor lshor qoky shedy qokaiin chedy qokam	daiin shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy	2 4 5	1 7 8 9 10 12 14 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f104v.8	f104v.9	ykeedy chotedy qotchedy chedy qoeky qoteeo lo	ycheo lcheod otaiin qokeedy qokaiin cheor ol chedaiin qotar	2 16	1 3 4 5 6 7 8 10 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy		1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	
+aligned	37	f106r.2	f106r.3	ched chedy chedy qotar rod	dshes lchedy lkchedy ytchdy	6 9	1 2 3 4 5 7 8 10 12 13 15 16 17	1 2 3 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	11 14	9 10 12 15 16 17	1 2 3 4 5 6 12 13 15 16
+aligned	37	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy	11	1 2 4 6 7 8 9 10 12 14 16 17	1 3 5 6 7 8 10 12 13 14 15 16
+aligned	37	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	37	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	2 3 17	1 4 5 6 7 8 9 10 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	48	f79r.27	f79r.28	qokeedy sheey kas cheey olkaiin ol ory cholor oty oky	y	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	48	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	11	1 3 4 6 7 8 9 10 12 13 14 15 16	1 2 3 4 5 7 9 10 12 13 14 15 16
+aligned	48	f21r.5	f21r.6	otol chol qotcheol okeoaiin	dchor y	10 11	1 2 3 4 5 6 7 8 9 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	48	f79r.27	f79r.28	qokeedy sheey kas cheey olkaiin ol ory cholor oty oky	y	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	48	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	
+aligned	48	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	11	1 3 4 6 7 8 9 10 12 13 14 15 16	1 2 3 4 5 7 9 10 12 13 14 15 16
+equal	83	f15v.4	f15v.5	choky shol qoky qotchod	otchor chor chor ytchor	1 17	2 3 4 5 6 7 9 10 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	83	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	2 16 17	1 5 6 7 8 9 10 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	83	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	7 8	1 2 3 5 6 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	83	f84v.26	f84v.27	qol otedy olchedy	y or shedy qolkeedy olchedy olkal	11 12	1 2 3 4 5 6 7 8 9 10 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	83	f86v5.36	f86v5.37	shody qoty chody ytody olkey otoloty oltal oky dam	dchol chedy	16	1 2 3 4 5 6 8 9 10 11 12 13 14 15 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16
+equal	83	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	12 13	1 2 6 7 9 11 14 15 16	1 2 3 4 5 6 7 10 11 12 13 14 15 16
+equal	83	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	13 14 16	1 2 3 4 5 6 7 8 10 11 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	83	f15v.4	f15v.5	choky shol qoky qotchod	otchor chor chor ytchor	1 17	2 3 4 5 6 7 9 10 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	83	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	2 16 17	1 5 6 7 8 9 10 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	83	f20v.3	f20v.4	qotchy	sho or aiin shol daiin	3 4	1 2 5 6 7 9 12 13 14 15 16 17	1 2 3 4 5 6 8 9 10 11 12 13 14 15 16
+aligned	83	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	7 8	1 2 3 5 6 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	83	f84v.26	f84v.27	qol otedy olchedy	y or shedy qolkeedy olchedy olkal	11 12	1 2 3 4 5 6 7 8 9 10 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	83	f86v5.36	f86v5.37	shody qoty chody ytody olkey otoloty oltal oky dam	dchol chedy	16	1 2 3 4 5 6 8 9 10 11 12 13 14 15 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16
+aligned	83	f106r.4	f106r.5	lchedy qokam	ysheor aiin char okaiin qokeechy	13 14 16	1 2 3 5 6 7 8 9 10 11 12 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	83	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	12 13	1 2 6 7 9 11 14 15 16	1 2 3 4 5 6 7 10 11 12 13 14 15 16
+aligned	83	f113v.11	f113v.12	otar qotar okar oko lkedal ram	solchedy otsheody arl olchey oror	3	2 4 5 6 7 9 10 11 12 13 14 15 17	1 2 3 4 6 7 8 9 10 11 12 14 16
+aligned	83	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	13 14 16	1 2 3 4 5 6 7 8 10 11 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+equal	143	f28v.1	f28v.2	qoty dy shory	ykcholy qoty	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	143	f58v.7	f58v.8	y daiin qokeey qokar lchedy qokalor sheols oteor aiin cheky	taiin	15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	143	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	8 17	1 2 4 5 6 7 9 10 12 13 14 15	1 2 4 5 6 7 9 10 11 12 13 14 15 16
+equal	143	f99r.41	f99r.42	qkory	sol sheol keshey qokeeey chs chey	14	1 3 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 6 8 9 10 11 12 13 14 15 16
+equal	143	f105r.3	f105r.4	odeey kcheody cheeo ar yteey ytchy otedy qokeedy qokeey rol	ykaiin olkeedy odaiin okar eeeodaiin yteey ochedy qokeeey oy teedy qotam	1 10	2 5 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	143	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	6 14	2 3 4 5 7 9 10 11 12 13 15 16	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16
+equal	143	f111r.6	f111r.7	shedy qoky chedy qok shed olchedy qokeedy teedy chdy keedy qotchedy dary	sshedy qokeey	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	143	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	6	1 3 4 5 7 8 9 11 12 13 14 15 17	1 2 3 5 6 7 8 9 11 12 14 15 16
+aligned	143	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin	16	1 2 3 4 5 6 7 8 9 10 11 12 13 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	143	f28v.1	f28v.2	qoty dy shory	ykcholy qoty	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	143	f58v.7	f58v.8	y daiin qokeey qokar lchedy qokalor sheols oteor aiin cheky	taiin	15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	143	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	8 17	1 2 4 5 6 7 9 10 12 13 14 15	1 2 4 5 6 7 9 10 11 12 13 14 15 16
+aligned	143	f88v.15	f88v.16	qoteody yfolaiin oraiin	ysheod sheo sheody qokeody qoky chees cheody qokeody dal	8	1 2 3 5 6 7 9 11 12 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 14 15 16
+aligned	143	f99r.41	f99r.42	qkory	sol sheol keshey qokeeey chs chey	14	1 3 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 6 8 9 10 11 12 13 14 15 16
+aligned	143	f105r.3	f105r.4	odeey kcheody cheeo ar yteey ytchy otedy qokeedy qokeey rol	ykaiin olkeedy odaiin okar eeeodaiin yteey ochedy qokeeey oy teedy qotam	1 10	2 5 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	143	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	6 14	2 3 4 5 7 9 10 11 12 13 15 16	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16
+aligned	143	f111r.6	f111r.7	shedy qoky chedy qok shed olchedy qokeedy teedy chdy keedy qotchedy dary	sshedy qokeey	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	143	f113v.11	f113v.12	otar qotar okar oko lkedal ram	solchedy otsheody arl olchey oror	13	1 2 3 4 7 8 9 10 11 12 15 16 17	2 3 4 5 6 7 8 11 12 13 14 15 16
+aligned	143	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	6	1 3 4 5 7 8 9 11 12 13 14 15 17	1 2 3 5 6 7 8 9 11 12 14 15 16
+equal	149	f14r.2	f14r.3	chok qokchy da okol	ydaiin olchy kchor daiin olol	2 4 11	1 5 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	149	f82v.11	f82v.12	rol qotedy rol	dal shol dar	6 14	1 3 4 5 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	149	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	2	1 3 4 5 6 8 9 10 11 12 13 14 15 16	1 2 3 4 6 7 8 9 10 11 12 13 14 16
+equal	149	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	5	1 3 4 6 7 9 10 12 13 14 17	1 2 4 5 7 8 9 12 13 15 16
+equal	149	f106r.32	f106r.33	al karchy qotedary	ycheol chokaiin sheody chody qokaiin ar	4 12	1 2 3 5 6 7 8 9 10 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	149	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	10	1 2 3 4 5 6 7 8 11 12 13 15 17	1 2 3 5 7 8 9 10 11 12 13 14 15
+equal	149	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	15	1 3 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 5 7 8 9 10 11 12 13 14 15 16
+aligned	149	f14r.2	f14r.3	chok qokchy da okol	ydaiin olchy kchor daiin olol	2 4 11	1 5 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	149	f82v.11	f82v.12	rol qotedy rol	dal shol dar	6 14	1 3 4 5 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	149	f85r1.8	f85r1.9	qokchdy otchy qodal daiin dal shdar oram	tsheed lchey qokeshy	15	1 2 3 4 6 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 8 9 10 11 12 13 14 15 16
+aligned	149	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	2	1 3 4 5 6 8 9 10 11 12 13 14 15 16	1 2 3 4 6 7 8 9 10 11 12 13 14 16
+aligned	149	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	149	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	5	1 3 4 6 7 9 10 12 13 14 17	1 2 4 5 7 8 9 12 13 15 16
+aligned	149	f106r.32	f106r.33	al karchy qotedary	ycheol chokaiin sheody chody qokaiin ar	4 12	1 2 3 5 6 7 8 9 10 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	149	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy		1 2 4 5 6 7 8 9 10 11 12 16 17	
+aligned	149	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	
+aligned	149	f111v.38	f111v.39	qotl chear chedy qokeey okeedy lkeey	dsheey qokal chedy		1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	
+aligned	149	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	10	1 2 3 4 5 6 7 8 11 12 13 15 17	1 2 3 5 7 8 9 10 11 12 13 14 15
+aligned	149	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	15	1 3 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 5 7 8 9 10 11 12 13 14 15 16
+equal	150	f28v.4	f28v.5	cheor chor o chty qotol sheol shor daiin qoty	otol chol daiin chkaiin	8 15	1 2 3 4 5 6 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+equal	150	f46r.3	f46r.4	qokol s aiin shee ykar daiin	tshedar chol kaldy	8 15	2 3 4 5 6 7 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+equal	150	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	6 16	1 2 3 4 7 8 9 10 11 12 13 14 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+equal	150	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	5 16	3 4 6 7 8 9 10 11 12 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	150	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	9	1 3 4 6 7 11 12 13 15 16 17	2 3 4 6 7 8 9 11 12 14 15
+equal	150	f116r.26	f116r.27	qotam	daiin chey qokey lshedy	10 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	150	f28v.4	f28v.5	cheor chor o chty qotol sheol shor daiin qoty	otol chol daiin chkaiin	8 15	1 2 3 4 5 6 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	150	f46r.3	f46r.4	qokol s aiin shee ykar daiin	tshedar chol kaldy	8 15	2 3 4 5 6 7 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+aligned	150	f76v.14	f76v.15	qoeekeedy deedy	tchedy lsheedy chedal chedy	6 16	1 2 3 4 7 8 9 10 11 12 13 14 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	150	f86v6.28	f86v6.29	qotol dytshy dy	dchedy		1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17	
+aligned	150	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	5 16	3 4 6 7 8 9 10 11 12 13 14 15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	150	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy		2 4 5 6 7 8 11 12 13 14 15 16 17	
+aligned	150	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey	16	1 2 3 4 5 6 7 8 9 10 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	150	f113v.11	f113v.12	otar qotar okar oko lkedal ram	solchedy otsheody arl olchey oror	1 11	2 3 4 5 7 8 9 10 12 14 16 17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	150	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	9	1 3 4 6 7 11 12 13 15 16 17	2 3 4 6 7 8 9 11 12 14 15
+aligned	150	f116r.26	f116r.27	qotam	daiin chey qokey lshedy	10 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	192	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	6 14	2 3 7 8 9 10 12	1 2 3 4 5 6 10 11 12 13 14 15
+equal	192	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	2	3 4 6 7 8 9 10 11 12 13 14 15 16 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15
+equal	192	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	192	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	17	3 4 5 6 7 8 9 10 12 13 14 15 16	3 4 5 6 7 8 9 10 12 13 14 15 16
+aligned	192	f49r.17	f49r.18	chey kchy qotchol chosory	sheor cheol od cho dcheeey	8 16	1 2 3 4 5 6 9 10 11 12 13 15 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16
+aligned	192	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	6 14	2 3 7 8 9 10 12	1 2 3 4 5 6 10 11 12 13 14 15
+aligned	192	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	2	3 4 6 7 8 9 10 11 12 13 14 15 16 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	192	f111v.4	f111v.5	qotedy qokedar oteedy okedy chedy lkam	qokeed o aiin otedy qokedy chedy qokeey qokeedy qokeol shedy qotedal lol		1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	
+aligned	192	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	192	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	17	3 4 5 6 7 8 9 10 12 13 14 15 16	3 4 5 6 7 8 9 10 12 13 14 15 16
+equal	199	f83r.52	f83r.53	solkeey qekey raly ol	solchkal cheol qotar ol	1	2 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	199	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	12 17	2 3 4 5 7 8 9 10 11 13 14 15 16	1 2 3 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	199	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin	1	2 3 4 5 6 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	199	f21r.6	f21r.7	qoteeol dady	shoeor cheor chokeody	16	1 2 3 4 5 6 7 8 9 10 11 13 15 16	0 2 3 4 5 6 7 8 9 10 11 12 14 16
+aligned	199	f83r.52	f83r.53	solkeey qekey raly ol	solchkal cheol qotar ol	1	2 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	199	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	12 17	2 3 4 5 7 8 9 10 11 13 14 15 16	1 2 3 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	199	f111r.45	f111r.46	lkeey lkeedy qoky	y cheeo lkeey oteed lkeedy	4 7 12	1 3 4 7 9 11 12 13 14 15 16 17	0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	199	f114r.40	f114r.41	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	oshey daiin sheody qoty cheey taiin qokaiin qokeeedy	2	1 2 3 5 6 7 8 9 10 11 13 14 15 16	0 1 3 4 5 6 7 8 9 11 12 13 14 16
+equal	205	f20r.12	f20r.13	cheody otchey otchy tchy qoteey daiin dar	ochaiin chor	15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	205	f80v.4	f80v.5	qoly	okeedy chedy olkeedy	13 15	1 2 3 4 5 6 7 8 9 10 11 12 14 16	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	205	f83r.19	f83r.20	ched shedy qetal dal shedy shey lchedy	solkeedy qoteedy qokeey qokedy sol cheeety qokedy qoky saiin	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	205	f104v.8	f104v.9	ykeedy chotedy qotchedy chedy qoeky qoteeo lo	ycheo lcheod otaiin qokeedy qokaiin cheor ol chedaiin qotar	2 4	1 3 5 6 7 8 9 10 11 12 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	205	f108v.7	f108v.8	okedy otedal lkedeed okedar okeey qoteol lkedy otey raiin am	ysheedy okeedy oteedy qokeedy okeedy okeedy chedal	4	1 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+equal	205	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	5	1 2 3 6 7 8 9 11 12 14 15 16 17	1 2 3 4 6 7 9 10 11 12 13 14 15
+equal	205	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	15	1 2 3 5 6 7 8 9 11 12 16	1 3 4 5 7 8 9 10 11 13 14
+aligned	205	f20r.12	f20r.13	cheody otchey otchy tchy qoteey daiin dar	ochaiin chor	15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f35v.11	f35v.12	qotcheeaiin chodaiin	dchaiin	10	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f80v.4	f80v.5	qoly	okeedy chedy olkeedy	13 15	1 2 3 4 5 6 7 8 9 10 11 12 14 16	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f83r.19	f83r.20	ched shedy qetal dal shedy shey lchedy	solkeedy qoteedy qokeey qokedy sol cheeety qokedy qoky saiin	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f104r.13	f104r.14	okar cheody okeeody qodam chdy	daiin choaiin qokechy qotal	10	1 2 3 4 5 6 7 8 9 11 13 14 15 16 17	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f104v.8	f104v.9	ykeedy chotedy qotchedy chedy qoeky qoteeo lo	ycheo lcheod otaiin qokeedy qokaiin cheor ol chedaiin qotar	2 4	1 3 5 6 7 8 9 10 11 12 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	205	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy	3 5	1 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	205	f108v.7	f108v.8	okedy otedal lkedeed okedar okeey qoteol lkedy otey raiin am	ysheedy okeedy oteedy qokeedy okeedy okeedy chedal	4	1 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	205	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	5	1 2 3 6 7 8 9 11 12 14 15 16 17	1 2 3 4 6 7 9 10 11 12 13 14 15
+aligned	205	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	15	1 2 3 5 6 7 8 9 11 12 16	1 3 4 5 7 8 9 10 11 13 14
+equal	207	f14r.2	f14r.3	chok qokchy da okol	ydaiin olchy kchor daiin olol	2 4 11	1 5 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	207	f83r.19	f83r.20	ched shedy qetal dal shedy shey lchedy	solkeedy qoteedy qokeey qokedy sol cheeety qokedy qoky saiin	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	207	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	5	1 2 3 6 7 9 10 12 13 15 17	1 2 4 5 7 8 10 12 13 14 15
+equal	207	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	10	1 2 5 6 7 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 12 13 14 16
+equal	207	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	15	1 3 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 5 7 8 9 10 11 12 13 14 15 16
+aligned	207	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin	5	1 2 3 4 6 7 9 10 11 12 13 14 15 16 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	207	f14r.2	f14r.3	chok qokchy da okol	ydaiin olchy kchor daiin olol	2 4 11	1 5 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	207	f21r.6	f21r.7	qoteeol dady	shoeor cheor chokeody	14	1 2 3 4 5 6 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 12 13 14 15 16
+aligned	207	f77r.13	f77r.14	shol tedy chedy lsheedy qokedy qolal chedy	sokcheey	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	207	f83r.19	f83r.20	ched shedy qetal dal shedy shey lchedy	solkeedy qoteedy qokeey qokedy sol cheeety qokedy qoky saiin	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	207	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	207	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	5	1 2 3 6 7 9 10 12 13 15 17	1 2 4 5 7 8 10 12 13 14 15
+aligned	207	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	
+aligned	207	f111v.38	f111v.39	qotl chear chedy qokeey okeedy lkeey	dsheey qokal chedy		1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	
+aligned	207	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	10	1 2 5 6 7 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 12 13 14 16
+aligned	207	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	15	1 3 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 5 7 8 9 10 11 12 13 14 15 16
+equal	233	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	1 16	2 3 4 5 8 9 10 11 12 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+equal	233	f103r.31	f103r.32	qokal shdar shchdy okaiin chty	okeey shedy qokedy qokal shety otedy	12	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16	1 2 3 4 6 7 8 9 10 11 12 13 14 15 16
+equal	233	f108r.29	f108r.30	okeolkey teedy qotaiin otedy okeedy otedam	ykeol chedal chokedy o qokedy okchedy saiin	4	1 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14
+equal	233	f112v.27	f112v.28	aiin teeedy qoeey okeedy qokeear al okedal olkeedy qotedy	shey keedal aiin cheol keeeody	6 8	1 2 3 4 5 7 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+equal	233	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	1	2 4 5 6 7 8 9 11 12 14 15 16 17	1 3 4 5 6 7 8 10 11 13 14 15 16
+aligned	233	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	1 16	2 3 4 5 8 9 10 11 12 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	233	f103r.31	f103r.32	qokal shdar shchdy okaiin chty	okeey shedy qokedy qokal shety otedy	12	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16	1 2 3 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	233	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy	7	1 2 3 4 5 6 8 9 10 11 12 14 15	1 2 3 4 5 7 8 11 12 13 14 15 16
+aligned	233	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 6 7 8 9 10 12 13 14 15 16 17	
+aligned	233	f108r.29	f108r.30	okeolkey teedy qotaiin otedy okeedy otedam	ykeol chedal chokedy o qokedy okchedy saiin	4	1 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14
+aligned	233	f112v.27	f112v.28	aiin teeedy qoeey okeedy qokeear al okedal olkeedy qotedy	shey keedal aiin cheol keeeody	6 8	1 2 3 4 5 7 9 10 11 12 13 14 16	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	233	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	1	2 4 5 6 7 8 9 11 12 14 15 16 17	1 3 4 5 6 7 8 10 11 13 14 15 16
+aligned	233	f116r.47	f116r.48	qokey lkechy okeey okal chedkaly	sykar	13	1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	252	f84v.26	f84v.27	qol otedy olchedy	y or shedy qolkeedy olchedy olkal	6	1 2 3 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+equal	252	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	14 17	1 2 3 4 5 6 7 8 9 10 11 12 13 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	252	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	5 17	1 2 3 4 6 8 9 10 11 12 13 14	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	252	f84v.26	f84v.27	qol otedy olchedy	y or shedy qolkeedy olchedy olkal	6	1 2 3 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	252	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	14 17	1 2 3 4 5 6 7 8 9 10 11 12 13 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	252	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	5 17	1 2 3 4 6 8 9 10 11 12 13 14	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	252	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy		2 3 4 6 7 8 9 10 14 15 16 17	
+equal	300	f20r.12	f20r.13	cheody otchey otchy tchy qoteey daiin dar	ochaiin chor	9	1 2 3 4 5 6 7 8 11 12 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	300	f58v.35	f58v.36	okeey qokeeos olar sheo daly dalychs	tcheody okeor	15	1 2 3 4 5 6 7 8 9 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+equal	300	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	7 10	1 2 3 4 5 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	300	f111r.17	f111r.18	otes lchey lshedy qoteedy olcheody qokeey chey kal chekeedy oteed keedy otam	daiin	11	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	300	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin	5	2 3 4 5 6 7 8 9 10 11 12 13 14 16 17	0 1 2 3 4 5 6 7 8 9 11 12 14 15 16
+aligned	300	f20r.12	f20r.13	cheody otchey otchy tchy qoteey daiin dar	ochaiin chor	9	1 2 3 4 5 6 7 8 11 12 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	300	f20v.3	f20v.4	qotchy	sho or aiin shol daiin	5 8	1 2 3 6 9 10 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	300	f58v.35	f58v.36	okeey qokeeos olar sheo daly dalychs	tcheody okeor	15	1 2 3 4 5 6 7 8 9 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	300	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	7 10	1 2 3 4 5 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	300	f81r.12	f81r.13	ychedy tedy ol sheedy qokeey loly	dchol shedy qotedy qol chedy	10 15	1 2 3 4 5 7 8 9 10 12 13 14 15 16 17	0 1 2 3 4 5 6 7 8 9 10 11 12 14 15 16
+aligned	300	f88v.15	f88v.16	qoteody yfolaiin oraiin	ysheod sheo sheody qokeody qoky chees cheody qokeody dal	1 4	1 3 4 5 6 7 8 9 10 11 12 13 15 16	0 1 2 3 4 5 6 7 8 9 10 11 12 14 15 16
+aligned	300	f107r.4	f107r.5	chady otokcho qoked okchedy	olkchedy tedy oteeey okchedy qokeed qokear chedy chokchedy	1 10	3 4 5 6 7 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	300	f111r.17	f111r.18	otes lchey lshedy qoteedy olcheody qokeey chey kal chekeedy oteed keedy otam	daiin	11	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	300	f114r.40	f114r.41	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	oshey daiin sheody qoty cheey taiin qokaiin qokeeedy	3	1 2 4 5 6 7 8 9 11 12 14 15 16 17	1 2 3 4 5 6 8 9 11 12 13 14 15 16
+equal	358	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	2 5 11	1 3 6 9 10 12 13 15 16	1 2 4 5 7 8 9 10 11 12 13 14 15 16
+equal	358	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	1	2 3 4 5 6 7 8 10 11 12 13 14 15 16	1 2 3 4 5 6 7 9 10 11 12 13 14 15
+equal	358	f84v.12	f84v.13	qokees qokedy otedy shedy qokedy dol olkeedy dol teedam	shedol chedy okedy	1	2 3 4 5 6 7 8 10 11 12 13 15 16 17	1 2 3 4 5 6 7 9 10 11 12 14 15 16
+equal	358	f86v5.21	f86v5.22	okaiin yteey ytaiin qokees aiin yteey qotey lkey	ykaiin ykeey ykal	3 6	1 2 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	358	f114v.8	f114v.9	qoeedy qotey qotaiin	soes oeeos aiin olkeey keol qotcheedy	3 17	2 4 5 6 7 8 9 10 11 12 14 15	1 2 3 4 5 6 7 8 9 10 11 12 14 15 16
+equal	358	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	11	1 2 3 4 5 6 7 9 10 12 13 14 15 16	1 2 3 4 5 7 8 9 10 11 12 13 15 16
+equal	358	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	10 13	1 3 4 5 6 7 9 11 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	358	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	2 5 11	1 3 6 9 10 12 13 15 16	1 2 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	358	f20v.3	f20v.4	qotchy	sho or aiin shol daiin	2 16	1 3 4 5 6 7 8 9 10 11 12 17	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16
+aligned	358	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	1	2 3 4 5 6 7 8 10 11 12 13 14 15 16	1 2 3 4 5 6 7 9 10 11 12 13 14 15
+aligned	358	f84v.12	f84v.13	qokees qokedy otedy shedy qokedy dol olkeedy dol teedam	shedol chedy okedy	1	2 3 4 5 6 7 8 10 11 12 13 15 16 17	1 2 3 4 5 6 7 9 10 11 12 14 15 16
+aligned	358	f86v5.21	f86v5.22	okaiin yteey ytaiin qokees aiin yteey qotey lkey	ykaiin ykeey ykal	3 6	1 2 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	358	f114v.8	f114v.9	qoeedy qotey qotaiin	soes oeeos aiin olkeey keol qotcheedy	3 17	2 4 5 6 7 8 9 10 11 12 14 15	1 2 3 4 5 6 7 8 9 10 11 12 14 15 16
+aligned	358	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	11	1 2 3 4 5 6 7 9 10 12 13 14 15 16	1 2 3 4 5 7 8 9 10 11 12 13 15 16
+aligned	358	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	10 13	1 3 4 5 6 7 9 11 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	362	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	4	1 2 3 5 6 8 10 11 12 13 14 15 16	1 2 4 6 7 8 9 10 11 12 14 15 16
+equal	362	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	3 5	1 4 7 8 9 10 11 12 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	362	f108r.33	f108r.34	solkedy okchd qokedy okedy okeol chdy okar okedy okedy chlar	ycheol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	362	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	14	1 3 4 5 6 7 8 9 10 11 12 13 16	2 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	362	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin		1 2 3 4 5 6 9 10 11 12 13 14 15 16 17	
+aligned	362	f44v.1	f44v.2	otol shol tol qotshol otoldy	yolkol cheol	5	1 2 3 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aligned	362	f45r.9	f45r.10	ykolody ytaiin qotchol kol dy	okaiin shar yky oky	4	1 2 3 5 6 8 10 11 12 13 14 15 16	1 2 4 6 7 8 9 10 11 12 14 15 16
+aligned	362	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	3 5	1 4 7 8 9 10 11 12 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	362	f106r.2	f106r.3	ched chedy chedy qotar rod	dshes lchedy lkchedy ytchdy	15 17	1 2 3 4 5 6 7 9 10 11 12 13 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	362	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 5 6 7 9 10 12 13 14 15 16 17	
+aligned	362	f108r.33	f108r.34	solkedy okchd qokedy okedy okeol chdy okar okedy okedy chlar	ycheol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	362	f114r.40	f114r.41	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	oshey daiin sheody qoty cheey taiin qokaiin qokeeedy	11	1 2 3 4 5 6 7 8 10 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	362	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	14	1 3 4 5 6 7 8 9 10 11 12 13 16	2 4 6 7 8 9 10 11 12 13 14 15 16
+equal	368	f20r.3	f20r.4	sho qochy chey tcheodal daral	ochol ol teey otolchey	11	1 2 3 5 6 7 8 9 12 13 15 16 17	1 2 4 5 6 7 8 9 11 12 13 14 15
+equal	368	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	3 14	1 2 5 6 7 8 9 11 12 13 15 17	1 2 3 4 5 6 8 9 10 11 12 14 15 16
+equal	368	f77v.40	f77v.41	qokeey rol chdor cheey qokaiin saiin shedy qokeedy qokam	chedy lchedy lkaiin dy qokal dar	6 13 17	1 2 3 4 5 7 8 9 10 11 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	368	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	1 7	3 5 6 9 11 12 14 15 16	2 4 5 7 8 9 10 11 13 14 15 16
+equal	368	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	3 14	2 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	368	f20r.3	f20r.4	sho qochy chey tcheodal daral	ochol ol teey otolchey	11	1 2 3 5 6 7 8 9 12 13 15 16 17	1 2 4 5 6 7 8 9 11 12 13 14 15
+aligned	368	f49r.17	f49r.18	chey kchy qotchol chosory	sheor cheol od cho dcheeey	10	1 2 3 4 6 7 8 12 13 15 16 17	2 3 5 6 7 8 9 10 11 13 14 15
+aligned	368	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	3 14	1 2 5 6 7 8 9 11 12 13 15 17	1 2 3 4 5 6 8 9 10 11 12 14 15 16
+aligned	368	f77v.40	f77v.41	qokeey rol chdor cheey qokaiin saiin shedy qokeedy qokam	chedy lchedy lkaiin dy qokal dar	6 13 17	1 2 3 4 5 7 8 9 10 11 12 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	368	f85r1.8	f85r1.9	qokchdy otchy qodal daiin dal shdar oram	tsheed lchey qokeshy	15	1 2 3 4 5 6 7 8 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16
+aligned	368	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	1 7	3 5 6 9 11 12 14 15 16	2 4 5 7 8 9 10 11 13 14 15 16
+aligned	368	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	3 14	2 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	435	f17v.8	f17v.9	qokeey kchar ol dy choldaiin sy	ycheol shol kchol choltaiin ol	2	3 5 6 7 8 10 11 12 13 14 15 16 17	1 3 4 5 6 8 9 10 11 12 13 14 15
+equal	435	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	4	1 2 3 5 6 7 9 12 13 14 15 16 17	1 2 3 5 8 9 10 11 12 13 14 15 16
+equal	435	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	435	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	2 16	1 3 4 5 6 7 8 9 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	435	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	7 10 17	2 3 5 6 8 9 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	435	f17v.8	f17v.9	qokeey kchar ol dy choldaiin sy	ycheol shol kchol choltaiin ol	2	3 5 6 7 8 10 11 12 13 14 15 16 17	1 3 4 5 6 8 9 10 11 12 13 14 15
+aligned	435	f20v.3	f20v.4	qotchy	sho or aiin shol daiin	14 17	1 2 3 4 5 6 7 9 10 11 13 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	435	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy		1 2 3 4 5 6 7 9 11 12 13 14 15	
+aligned	435	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	4	1 2 3 5 6 7 9 12 13 14 15 16 17	1 2 3 5 8 9 10 11 12 13 14 15 16
+aligned	435	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	2	1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	435	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	2 16	1 3 4 5 6 7 8 9 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	435	f116r.15	f116r.16	otedal otal oteedy olr daiin okeedy qoky dar al keedy shdy	dar chedy sheedy otal al lchedy	7 10 17	2 3 5 6 8 9 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	457	f46r.3	f46r.4	qokol s aiin shee ykar daiin	tshedar chol kaldy	15	1 2 3 4 5 7 8 9 10 11 12 13 16 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15
+equal	457	f99r.41	f99r.42	qkory	sol sheol keshey qokeeey chs chey	5	2 3 4 6 7 9 10 11 12 13 14 15 16 17	1 2 4 5 6 7 8 9 10 11 12 14 15 16
+equal	457	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	12	1 2 3 4 5 6 8 9 10 11 13 15 16 17	1 3 4 5 6 7 8 9 10 11 13 14 15 16
+equal	457	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	3 9	1 2 5 6 7 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	457	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	6	1 2 3 4 5 7 10 11 12 13 14 16 17	1 4 5 6 7 8 10 11 12 13 14 15 16
+equal	457	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	10 16	1 2 3 4 5 6 7 8 9 11 12 13 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	457	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	9	1 2 3 4 6 7 8 10 11 12 13 15 16	1 2 3 4 6 7 9 10 11 12 14 15 16
+aligned	457	f46r.3	f46r.4	qokol s aiin shee ykar daiin	tshedar chol kaldy	15	1 2 3 4 5 7 8 9 10 11 12 13 16 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15
+aligned	457	f99r.41	f99r.42	qkory	sol sheol keshey qokeeey chs chey	5	2 3 4 6 7 9 10 11 12 13 14 15 16 17	1 2 4 5 6 7 8 9 10 11 12 14 15 16
+aligned	457	f103r.40	f103r.41	otedy qoteey lotar otam	cheol sheeey qotey oteeal oteedy	11	1 2 3 4 5 6 7 8 9 10 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	457	f104v.19	f104v.20	cholkshedy qotol sheedy qokchy qotched sho fchor ols aiin chekal	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	12	1 2 3 4 5 6 8 9 10 11 13 15 16 17	1 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	457	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	3 9	1 2 5 6 7 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	457	f106v.13	f106v.14	qoeeey ral ches al ytar shsy lchey ykaiin shy lkam	schedy raiin char arshey chedy	12	1 2 3 4 5 6 9 10 11 14 15 17	2 3 5 6 7 8 9 10 11 14 15 16
+aligned	457	f113v.28	f113v.29	okalchdy qotol oky	ykeeol chedy qokeey olkeeey okaiin	14	1 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	457	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	6	1 2 3 4 5 7 10 11 12 13 14 16 17	1 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	457	f115r.4	f115r.5	qokeedy olkeechdy chor chey kchor orchedar otar sheod qoteedy dardyr	ycheedy chedar olkees sheed	10 16	1 2 3 4 5 6 7 8 9 11 12 13 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	457	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	9	1 2 3 4 6 7 8 10 11 12 13 15 16	1 2 3 4 6 7 9 10 11 12 14 15 16
+equal	506	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	7 14 16	1 2 4 5 6 8 9 10 12 13	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	506	f86v5.21	f86v5.22	okaiin yteey ytaiin qokees aiin yteey qotey lkey	ykaiin ykeey ykal	7 14	1 2 3 4 5 6 8 9 10 11 12 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	506	f86v5.31	f86v5.32	qodaiin ytody ykeshy ar	dshey ytchy dy qotal shdy or aiin chody chey ol teody aiin	6	1 2 3 4 5 7 8 9 10 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+equal	506	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	3	4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 6 7 8 9 10 11 12 13 14
+aligned	506	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	7 14 16	1 2 4 5 6 8 9 10 12 13	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	506	f77v.36	f77v.37	qotchy qokal shedy qokedy lchedy qokedy qol raiin chey	schedy qotar	1	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	506	f86v5.21	f86v5.22	okaiin yteey ytaiin qokees aiin yteey qotey lkey	ykaiin ykeey ykal	7 14	1 2 3 4 5 6 8 9 10 11 12 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	506	f86v5.31	f86v5.32	qodaiin ytody ykeshy ar	dshey ytchy dy qotal shdy or aiin chody chey ol teody aiin	6	1 2 3 4 5 7 8 9 10 11 12 13 14 15 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+aligned	506	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	3	4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 6 7 8 9 10 11 12 13 14
+equal	548	f6r.7	f6r.8	daiin qodaiin cho s chol okaiin s	ychol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	548	f103r.31	f103r.32	qokal shdar shchdy okaiin chty	okeey shedy qokedy qokal shety otedy	3	1 2 4 5 6 7 8 9 10 11 13 14 15 16 17	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+equal	548	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	1	2 3 4 5 7 8 9 10 11 12 14 15 16	1 2 3 4 6 7 8 9 10 11 13 14 15
+equal	548	f108r.29	f108r.30	okeolkey teedy qotaiin otedy okeedy otedam	ykeol chedal chokedy o qokedy okchedy saiin	4	1 2 3 5 6 7 8 10 12 13 14 15 16 17	1 2 3 4 6 8 9 10 11 12 13 14 15 16
+equal	548	f108v.7	f108v.8	okedy otedal lkedeed okedar okeey qoteol lkedy otey raiin am	ysheedy okeedy oteedy qokeedy okeedy okeedy chedal	4	1 2 3 6 7 8 10 11 12 13 14 15 16 17	2 3 4 6 7 8 9 10 11 12 13 14 15 16
+equal	548	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	13	2 3 4 5 6 7 9 11 12 14 15 16 17	1 2 3 4 6 7 8 9 10 11 13 15 16
+equal	548	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	10	1 2 3 5 6 7 8 9 12 13 14 16 17	2 3 4 6 7 8 9 10 12 13 14 15 16
+equal	548	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	2 4	1 3 5 6 7 8 9 10 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	548	f6r.7	f6r.8	daiin qodaiin cho s chol okaiin s	ychol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	548	f20v.3	f20v.4	qotchy	sho or aiin shol daiin	6 8	1 2 3 4 7 9 10 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	548	f103r.31	f103r.32	qokal shdar shchdy okaiin chty	okeey shedy qokedy qokal shety otedy	3	1 2 4 5 6 7 8 9 10 11 13 14 15 16 17	1 2 3 4 5 6 7 8 10 11 12 13 14 15 16
+aligned	548	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	
+aligned	548	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	1	2 3 4 5 7 8 9 10 11 12 14 15 16	1 2 3 4 6 7 8 9 10 11 13 14 15
+aligned	548	f108r.29	f108r.30	okeolkey teedy qotaiin otedy okeedy otedam	ykeol chedal chokedy o qokedy okchedy saiin	4	1 2 3 5 6 7 8 10 12 13 14 15 16 17	1 2 3 4 6 8 9 10 11 12 13 14 15 16
+aligned	548	f108v.7	f108v.8	okedy otedal lkedeed okedar okeey qoteol lkedy otey raiin am	ysheedy okeedy oteedy qokeedy okeedy okeedy chedal	4	1 2 3 6 7 8 10 11 12 13 14 15 16 17	2 3 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	548	f111v.5	f111v.6	qokeed o aiin otedy qokedy chedy qokeey qokeedy qokeol shedy qotedal lol	okeeo okchor oteedy cheal qokeey lkeey chol	4	1 2 3 5 6 7 8 9 10 11 13 14 16 17	1 2 3 4 5 6 7 9 10 12 13 14 15 16
+aligned	548	f113v.11	f113v.12	otar qotar okar oko lkedal ram	solchedy otsheody arl olchey oror	4	2 3 5 6 7 8 10 11 12 13 14 15 17	1 2 3 4 6 7 8 9 10 11 13 15 16
+aligned	548	f114v.24	f114v.25	olkaiin cheotaiin qoteody qokod sheoeed qodeedy yteedy aiin am	sor aiin otchedy otaiin	13	2 3 4 5 6 7 9 11 12 14 15 16 17	1 2 3 4 6 7 8 9 10 11 13 15 16
+aligned	548	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	10	1 2 3 5 6 7 8 9 12 13 14 16 17	2 3 4 6 7 8 9 10 12 13 14 15 16
+aligned	548	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	2 4	1 3 5 6 7 8 9 10 12 13 14 15 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	575	f76r.19	f76r.20	dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl	dshedy qo chedy lchedy qokey qolchey	17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	575	f85r1.18	f85r1.19	otshey qokshey schdy dam	okchy okchdy otchedy dam lam	12 17	1 2 3 4 5 6 8 9 11 14 15 16	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+equal	575	f86v6.9	f86v6.10	qoteeos aiin	sarar ykaiin	8	1 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16
+equal	575	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	15	1 2 3 4 6 7 9 10 12 13 14 16 17	1 2 3 4 5 6 8 9 11 12 14 15 16
+equal	575	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	17	1 5 6 8 9 11 12 13 14 15 16	1 5 6 8 9 11 12 13 14 15 16
+aligned	575	f76r.19	f76r.20	dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl	dshedy qo chedy lchedy qokey qolchey	17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	575	f85r1.18	f85r1.19	otshey qokshey schdy dam	okchy okchdy otchedy dam lam	12 17	1 2 3 4 5 6 8 9 11 14 15 16	1 2 3 4 5 6 7 8 9 10 11 13 14 15 16
+aligned	575	f86v6.9	f86v6.10	qoteeos aiin	sarar ykaiin	8	1 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16
+aligned	575	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	15	1 2 3 4 6 7 9 10 12 13 14 16 17	1 2 3 4 5 6 8 9 11 12 14 15 16
+aligned	575	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	17	1 5 6 8 9 11 12 13 14 15 16	1 5 6 8 9 11 12 13 14 15 16
+equal	588	f6r.7	f6r.8	daiin qodaiin cho s chol okaiin s	ychol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	588	f50v.6	f50v.7	okal chody qokedy okar okchey okedy otar chkeey	tedaiin odaiin or okaiin ykor daiin choky qotchdy	15 17	2 3 4 5 6 8 10 12 14 16	1 2 3 4 5 6 7 8 10 12 14 16
+equal	588	f51r.9	f51r.10	qchodal dal qody qoetam	ykchol dor shey qokeol kchey shol okam	4 6	1 2 3 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	588	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	15 17	1 2 3 4 6 7 8 9 11 12 13 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	588	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	588	f6r.7	f6r.8	daiin qodaiin cho s chol okaiin s	ychol	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	588	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin		1 2 3 4 6 7 9 10 11 12 13 14 15 16 17	
+aligned	588	f50v.6	f50v.7	okal chody qokedy okar okchey okedy otar chkeey	tedaiin odaiin or okaiin ykor daiin choky qotchdy	15 17	2 3 4 5 6 8 10 12 14 16	1 2 3 4 5 6 7 8 10 12 14 16
+aligned	588	f51r.9	f51r.10	qchodal dal qody qoetam	ykchol dor shey qokeol kchey shol okam	4 6	1 2 3 5 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	588	f68v2.3	f68v2.4	shteody qoteeody dam	okeey sheoy keol ycheety okeody shey qokey chol chekody	15 17	1 2 3 4 6 7 8 9 11 12 13 16	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	588	f111v.5	f111v.6	qokeed o aiin otedy qokedy chedy qokeey qokeedy qokeol shedy qotedal lol	okeeo okchor oteedy cheal qokeey lkeey chol	3	1 2 4 5 6 7 8 9 11 12 13 14 17	1 2 3 4 5 6 8 9 10 11 14 15 16
+aligned	588	f114r.39	f114r.40	qetchar	yteedy qotey qoedaiin qokchedy teedy qoteeedy qotar otees chos otchdy	4	1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	665	f43r.10	f43r.11	daiin qokedy dydydy qotar	ytchedy ty shol toldy shody	2 16	1 3 4 6 7 8 9 11 12 13 15 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	665	f86v3.27	f86v3.28	teeos aiin yteey qoteey otchey qoteeody cheeor cheedaiin	ycheeody	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	665	f86v3.32	f86v3.33	yteeedy chedy qotaiin cheody	ytchey otaiin kshd qotar chear	14	2 3 4 5 7 8 9 10 11 12 13 15 16 17	1 2 3 5 6 7 8 10 11 12 13 14 15 16
+equal	665	f102v1.9	f102v1.10	qoteor dar	kochor ol ydaiin choraiin	3	1 2 5 6 7 8 9 10 11 13 15 16 17	2 3 4 5 6 7 8 10 12 13 14 15 16
+equal	665	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	3 17	4 7 8 11 13 15 16	1 4 5 7 8 10 11 12 13 15 16
+equal	665	f106r.24	f106r.25	qokchedy lkechor otchodar cho lky chedar otaiin chkchedaram	soraiin cheeo lo lchey qokaiin shedy	1	2 3 6 7 8 9 10 11 12 13 14 16 17	1 2 5 6 7 8 9 10 11 12 13 15 16
+aligned	665	f35v.11	f35v.12	qotcheeaiin chodaiin	dchaiin	11	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	665	f43r.10	f43r.11	daiin qokedy dydydy qotar	ytchedy ty shol toldy shody	2 16	1 3 4 6 7 8 9 11 12 13 15 17	1 2 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	665	f81v.24	f81v.25	ytey okchedy qokal okeey qol cheedy sal teol dchdy ly	oshedy qotedy shol chedy	10	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	665	f86v3.27	f86v3.28	teeos aiin yteey qoteey otchey qoteeody cheeor cheedaiin	ycheeody	14	1 2 3 4 5 6 7 8 9 10 11 12 13 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	665	f86v3.32	f86v3.33	yteeedy chedy qotaiin cheody	ytchey otaiin kshd qotar chear	14	2 3 4 5 7 8 9 10 11 12 13 15 16 17	1 2 3 5 6 7 8 10 11 12 13 14 15 16
+aligned	665	f102v1.9	f102v1.10	qoteor dar	kochor ol ydaiin choraiin	3	1 2 5 6 7 8 9 10 11 13 15 16 17	2 3 4 5 6 7 8 10 12 13 14 15 16
+aligned	665	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy	11	1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	665	f106r.10	f106r.11	cheoly qokedy lchedy qokedy otedy qotoky	sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey	3 17	4 7 8 11 13 15 16	1 4 5 7 8 10 11 12 13 15 16
+aligned	665	f106r.24	f106r.25	qokchedy lkechor otchodar cho lky chedar otaiin chkchedaram	soraiin cheeo lo lchey qokaiin shedy	1	2 3 6 7 8 9 10 11 12 13 14 16 17	1 2 5 6 7 8 9 10 11 12 13 15 16
+aligned	665	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 5 6 8 9 10 11 12 13 14 15 16	
+equal	693	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	14 15	2 3 4 5 8 11 12 13	4 5 6 7 8 10 11 13 14 15 16
+equal	693	f83r.52	f83r.53	solkeey qekey raly ol	solchkal cheol qotar ol	1	2 3 4 5 6 7 8 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16
+equal	693	f89v1.18	f89v1.19	qoeey saiin ols chokaiin	sar a daiin	1	2 3 4 5 6 7 8 9 10 11 12 13 16 17	1 2 3 4 5 6 7 8 9 10 11 12 15 16
+aligned	693	f19r.1	f19r.2	qodchy qotshy dy tchy qotchy qoky daiin dchydy	dshy chor y tchy chol dytchy chordy daiin dyty	14 15	2 3 4 5 8 11 12 13	4 5 6 7 8 10 11 13 14 15 16
+aligned	693	f83r.52	f83r.53	solkeey qekey raly ol	solchkal cheol qotar ol	1	2 3 4 5 6 7 8 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16
+aligned	693	f89v1.18	f89v1.19	qoeey saiin ols chokaiin	sar a daiin	1	2 3 4 5 6 7 8 9 10 11 12 13 16 17	1 2 3 4 5 6 7 8 9 10 11 12 15 16
+aligned	693	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy		1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16	
+equal	705	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	13	1 2 4 5 6 7 8 9 11 14 16 17	1 3 4 5 6 8 9 10 11 12 13 15
+equal	705	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	14	1 3 4 5 6 7 8 9 11 12 13 16 17	2 3 4 6 7 8 9 10 11 12 14 15 16
+equal	705	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	8	1 2 3 4 5 6 7 10 12 14 15 16 17	2 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	705	f85r1.8	f85r1.9	qokchdy otchy qodal daiin dal shdar oram	tsheed lchey qokeshy	15	1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	705	f88v.15	f88v.16	qoteody yfolaiin oraiin	ysheod sheo sheody qokeody qoky chees cheody qokeody dal	2	1 3 5 6 8 9 10 11 12 13 14 15 16 17	1 3 4 6 7 8 9 10 11 12 13 14 15 16
+aligned	705	f106r.27	f106r.28	lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly	okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol	13	1 2 4 5 6 7 8 9 11 14 16 17	1 3 4 5 6 8 9 10 11 12 13 15
+aligned	705	f106v.42	f106v.43	shedy qoteedy cheyky okedaiin otedy odaiin chdy chy keedy lkey	chedy okeey qokeedy okeey		1 2 3 4 6 7 8 9 10 11 12 13 14 15 16	
+aligned	705	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	14	1 3 4 5 6 7 8 9 11 12 13 16 17	2 3 4 6 7 8 9 10 11 12 14 15 16
+aligned	705	f113v.16	f113v.17	okalchedy qokar olkam ar	saraiin shedy lcheey olkar okaiin	12	1 2 3 4 5 6 7 10 11 13 15 16 17	1 3 4 5 6 7 8 9 10 11 12 15 16
+aligned	705	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	8	1 2 3 4 5 6 7 10 12 14 15 16 17	2 4 6 7 8 9 10 11 12 13 14 15 16
+equal	728	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	13 15	1 3 5 6 7 8 9 10 11 16 17	1 2 3 4 5 7 8 9 10 11 12 13 14 15
+equal	728	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	12 14	2 3 4 6 8 9 10 13 15 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+equal	728	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	2 4	1 3 5 8 9 10 11 12 13 14 15 16	1 3 4 5 6 7 8 9 10 11 12 13 14 16
+aligned	728	f10r.3	f10r.4	qotchy chol or yty dy dy	sor chaiin	8 10	1 2 3 4 5 6 7 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	728	f78v.18	f78v.19	oteedy qor	lchedy ol chedar shedy lor shedaldy	13 15	1 3 5 6 7 8 9 10 11 16 17	1 2 3 4 5 7 8 9 10 11 12 13 14 15
+aligned	728	f86v3.21	f86v3.22	dshedy kshey tchdy shdy ralkchedy ytchol qoty okshy tam	ytchdy dar	2	1 3 4 5 6 7 8 10 11 12 13 14 15 16 17	1 2 3 4 5 6 8 9 10 11 12 13 14 15 16
+aligned	728	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	12 14	2 3 4 6 8 9 10 13 15 16 17	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16
+aligned	728	f108r.5	f108r.6	qotedy otol	ol cheol qo qokeey qokeey qokeedy sheoky otedy qotey qokchey chdar	7 9	1 2 3 4 5 6 8 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	728	f115v.22	f115v.23	qokeedy qokeedy qotedy rosy	lshes sheet chdy otedy shdy lchedy	2 4	1 3 5 8 9 10 11 12 13 14 15 16	1 3 4 5 6 7 8 9 10 11 12 13 14 16
+equal	736	f86v6.9	f86v6.10	qoteeos aiin	sarar ykaiin	8	1 2 3 4 5 6 7 10 11 12 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	736	f86v3.29	f86v3.30	toeeedchy okchey qokchedy shedy ytcheodar	ytchey yteey chdal or cheey daiin	2 8 15	1 4 5 6 7 9 10 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	736	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	14	1 3 4 6 7 9 10 12 15 16 17	1 2 3 4 6 7 9 10 12 13 15
+equal	736	f106r.24	f106r.25	qokchedy lkechor otchodar cho lky chedar otaiin chkchedaram	soraiin cheeo lo lchey qokaiin shedy	8	3 4 5 6 7 9 10 11 12 13 15 16 17	1 2 3 4 5 7 8 9 12 13 14 15 16
+equal	736	f107r.2	f107r.3	chey qeeey lor	olcheey	10	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+equal	736	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	11	2 3 4 5 6 7 9 10 12 13 14 15 16 17	1 2 3 4 5 6 8 9 10 11 12 13 15 16
+equal	736	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	10	1 2 3 4 5 6 7 8 9 13 14 15 17	3 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	736	f86v6.9	f86v6.10	qoteeos aiin	sarar ykaiin	8	1 2 3 4 5 6 7 10 11 12 13 14 15 16 17	2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	736	f86v6.36	f86v6.37	qokeey lkaiin olkaiin araiin	lshar okar qoeedy qotar otal olky qokal ol kaiin		1 2 3 5 6 7 8 9 10 11 12 14 15 16 17	
+aligned	736	f86v3.29	f86v3.30	toeeedchy okchey qokchedy shedy ytcheodar	ytchey yteey chdal or cheey daiin	2 8 15	1 4 5 6 7 9 10 12 13 14 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	736	f105r.12	f105r.13	qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry	dyteey qokdy chedy chedy		1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17	
+aligned	736	f106r.1	f106r.2	korchy sheky otchedy okshed qotedy qoted yteeody	shedchy ytchedy chees otshes okcho chdy	14	1 3 4 6 7 9 10 12 15 16 17	1 2 3 4 6 7 9 10 12 13 15
+aligned	736	f106r.24	f106r.25	qokchedy lkechor otchodar cho lky chedar otaiin chkchedaram	soraiin cheeo lo lchey qokaiin shedy	8	3 4 5 6 7 9 10 11 12 13 15 16 17	1 2 3 4 5 7 8 9 12 13 14 15 16
+aligned	736	f107r.2	f107r.3	chey qeeey lor	olcheey	10	1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+aligned	736	f107v.18	f107v.19	qokchey qekchdy okaiin lkl chol raiin otaiin alkaiin dal	soral olaiin chor okaiin	11	2 3 4 5 6 7 9 10 12 13 14 15 16 17	1 2 3 4 5 6 8 9 10 11 12 13 15 16
+aligned	736	f115r.10	f115r.11	qotchedy qotcheedy qekor	daiin chedy chol chedy	10	1 2 3 4 5 6 7 8 9 13 14 15 17	3 4 5 7 8 9 10 11 12 13 14 15 16
+aligned	736	f116r.47	f116r.48	qokey lkechy okeey okal chedkaly	sykar	8	1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16

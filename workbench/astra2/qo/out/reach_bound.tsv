@@ -1,0 +1,17 @@
+mode	domain	kind	scope	pair	carry	exact	prev	next	left	right	both	shor	begin
+literal	unique	fixed	original	0	0	0	2	544	0	0	0	0	0
+literal	unique	fixed	all	1	0	1	28	8426	0	1	0	0	0
+literal	unique	follow	original	0	0	0	166	0	0	0	0	0	0
+literal	unique	follow	all	0	0	0	1725	0	0	0	0	0	0
+literal	any	fixed	original	3	0	3	2	2183	2	3	2	0	0
+literal	any	fixed	all	97	0	97	52	41755	42	97	42	37	0
+literal	any	follow	original	0	0	0	274	0	0	0	0	0	0
+literal	any	follow	all	0	0	0	2559	0	0	0	0	0	0
+merged	unique	fixed	original	2	0	1	22	674	1	1	0	0	0
+merged	unique	fixed	all	83	0	60	532	12751	29	51	11	3	0
+merged	unique	follow	original	23	1	11	166	23	9	3	2	0	0
+merged	unique	follow	all	313	74	208	1725	1497	211	16	15	0	0
+merged	any	fixed	original	186	2	186	119	2276	119	182	117	89	45
+merged	any	fixed	all	4003	57	4001	2399	45461	2223	3948	2176	2000	682
+merged	any	follow	original	211	171	201	274	117	164	20	16	16	16
+merged	any	follow	all	2294	1607	2039	2559	2563	1831	98	82	78	74

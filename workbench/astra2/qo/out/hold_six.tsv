@@ -1,0 +1,73 @@
+book	mode	key	forms	source	counts	min	pairs	same_types	same_tokens	five	source_pairs
+latin_baldo_novus_esopus	marker	estum	eum euum sum suum tum tuum	eum euum sum suum tum tuum	2 2 1 2 1 1	1	0	0	0	0	
+latin_baldo_novus_esopus	marker	etsum	eum euum tum tuum sum suum	eum euum tum tuum sum suum	2 2 1 1 1 2	1	0	0	0	0	
+latin_baldo_novus_esopus	marker	setum	sum suum eum euum tum tuum	sum suum eum euum tum tuum	1 2 2 2 1 1	1	0	0	0	0	
+latin_baldo_novus_esopus	marker	steum	sum suum tum tuum eum euum	sum suum tum tuum eum euum	1 2 1 1 2 2	1	0	0	0	0	
+latin_baldo_novus_esopus	marker	tesum	tum tuum eum euum sum suum	tum tuum eum euum sum suum	1 1 2 2 1 2	1	0	0	0	0	
+latin_baldo_novus_esopus	marker	tseum	tum tuum sum suum eum euum	tum tuum sum suum eum euum	1 1 1 2 2 2	1	0	0	0	0	
+latin_kempis_imitatio_christi	marker	cstum	cum cuum sum suum tum tuum	cum quum sum suum tum tuum	226 1 80 15 2 91	1	1	0	0	0	tuum+cum
+latin_kempis_imitatio_christi	marker	ctsum	cum cuum tum tuum sum suum	cum quum tum tuum sum suum	226 1 2 91 80 15	1	1	1	3	0	tuum+cum
+latin_kempis_imitatio_christi	marker	sctum	sum suum cum cuum tum tuum	sum suum cum quum tum tuum	80 15 226 1 2 91	1	1	0	0	0	tuum+cum
+latin_kempis_imitatio_christi	marker	stcum	sum suum tum tuum cum cuum	sum suum tum tuum cum quum	80 15 2 91 226 1	1	1	1	2	0	tuum+cum
+latin_kempis_imitatio_christi	marker	tcsum	tum tuum cum cuum sum suum	tum tuum cum quum sum suum	2 91 226 1 80 15	1	1	1	2	0	tuum+cum
+latin_kempis_imitatio_christi	marker	tscum	tum tuum sum suum cum cuum	tum tuum sum suum cum quum	2 91 80 15 226 1	1	1	1	5	0	tuum+cum
+latin_michael_scot_liber_introductorius	marker	dhuis	dis diis his hiis uis uiis	dis diis his hiis vis viis	1 6 6 28 8 6	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	duhis	dis diis uis uiis his hiis	dis diis vis viis his hiis	1 6 8 6 6 28	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	hduis	his hiis dis diis uis uiis	his hiis dis diis vis viis	6 28 1 6 8 6	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	hudis	his hiis uis uiis dis diis	his hiis vis viis dis diis	6 28 8 6 1 6	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	udhis	uis uiis dis diis his hiis	vis viis dis diis his hiis	8 6 1 6 6 28	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	uhdis	uis uiis his hiis dis diis	vis viis his hiis dis diis	8 6 6 28 1 6	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	estum	eum euum sum suum tum tuum	eum evum sum suum tum tuum	64 1 6 37 1 8	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	etsum	eum euum tum tuum sum suum	eum evum tum tuum sum suum	64 1 1 8 6 37	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	setum	sum suum eum euum tum tuum	sum suum eum evum tum tuum	6 37 64 1 1 8	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	steum	sum suum tum tuum eum euum	sum suum tum tuum eum evum	6 37 1 8 64 1	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	tesum	tum tuum eum euum sum suum	tum tuum eum evum sum suum	1 8 64 1 6 37	1	0	0	0	0	
+latin_michael_scot_liber_introductorius	marker	tseum	tum tuum sum suum eum euum	tum tuum sum suum eum evum	1 8 6 37 64 1	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	estum	eum euum sum suum tum tuum	eum evum sum suum tum tuum	16 1 29 7 8 27	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	etsum	eum euum tum tuum sum suum	eum evum tum tuum sum suum	16 1 8 27 29 7	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	setum	sum suum eum euum tum tuum	sum suum eum evum tum tuum	29 7 16 1 8 27	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	steum	sum suum tum tuum eum euum	sum suum tum tuum eum evum	29 7 8 27 16 1	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	tesum	tum tuum eum euum sum suum	tum tuum eum evum sum suum	8 27 16 1 29 7	1	0	0	0	0	
+latin_petrarch_contra_medicum	marker	tseum	tum tuum sum suum eum euum	tum tuum sum suum eum evum	8 27 29 7 16 1	1	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	cstum	cum cuum sum suum tum tuum	cum quum sum suum tum tuum	171 197 6 15 15 2	2	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	ctsum	cum cuum tum tuum sum suum	cum quum tum tuum sum suum	171 197 15 2 6 15	2	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	sctum	sum suum cum cuum tum tuum	sum suum cum quum tum tuum	6 15 171 197 15 2	2	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	stcum	sum suum tum tuum cum cuum	sum suum tum tuum cum quum	6 15 15 2 171 197	2	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	tcsum	tum tuum cum cuum sum suum	tum tuum cum quum sum suum	15 2 171 197 6 15	2	0	0	0	0	
+latin_torrella_imaginibus_astrologicis	marker	tscum	tum tuum sum suum cum cuum	tum tuum sum suum cum quum	15 2 6 15 171 197	2	0	0	0	0	
+italian_boccaccio_comento_inferno	letter	feoali	feli felli foli folli ali alli	peli pelli poli folli ali alli	3 5 1 1 1 25	1	0	0	0	0	
+italian_boccaccio_comento_inferno	letter	foeali	foli folli feli felli ali alli	poli folli peli pelli ali alli	1 1 3 5 1 25	1	0	0	0	0	
+italian_frezzi_quadriregio	letter	uioale	uile uille uole uolle ale alle	vile ville vole volle ale alle	14 1 7 24 5 64	1	0	0	0	0	
+italian_frezzi_quadriregio	letter	uoiale	uole uolle uile uille ale alle	vole volle vile ville ale alle	7 24 14 1 5 64	1	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	letter	foulsi	fosi fossi fusi fussi lsi lssi	posi possi pusi fussi lxi lxxi	1 10 3 2 1 1	1	0	0	0	0	
+italian_jacopone_da_todi_laude_1490	letter	fuolsi	fusi fussi fosi fossi lsi lssi	pusi fussi posi possi lxi lxxi	3 2 1 10 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	cdlsi	csi cssi dsi dssi lsi lssi	cxi cxxi dxi dxxi lxi lxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	cldsi	csi cssi lsi lssi dsi dssi	cxi cxxi lxi lxxi dxi dxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	dclsi	dsi dssi csi cssi lsi lssi	dxi dxxi cxi cxxi lxi lxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	dlcsi	dsi dssi lsi lssi csi cssi	dxi dxxi lxi lxxi cxi cxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	lcdsi	lsi lssi csi cssi dsi dssi	lxi lxxi cxi cxxi dxi dxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	ldcsi	lsi lssi dsi dssi csi cssi	lxi lxxi dxi dxxi cxi cxxi	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	cdlsu	csu cssu dsu dssu lsu lssu	cxv cxxv dxv dxxv lxv lxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	cldsu	csu cssu lsu lssu dsu dssu	cxv cxxv lxv lxxv dxv dxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	dclsu	dsu dssu csu cssu lsu lssu	dxv dxxv cxv cxxv lxv lxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	dlcsu	dsu dssu lsu lssu csu cssu	dxv dxxv lxv lxxv cxv cxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	lcdsu	lsu lssu csu cssu dsu dssu	lxv lxxv cxv cxxv dxv dxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_libro_di_sidrach	marker	ldcsu	lsu lssu dsu dssu csu cssu	lxv lxxv dxv dxxv cxv cxxv	1 1 1 1 1 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	letter	couale	cole colle cule culle ale alle	cole colle cule culle ale alle	9 1 25 1 60 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	letter	cuoale	cule culle cole colle ale alle	cule culle cole colle ale alle	25 1 9 1 60 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	letter	fouera	fora forra fura furra era erra	fora porra pura purra era erra	9 14 3 1 6 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	letter	fuoera	fura furra fora forra era erra	pura purra fora porra era erra	3 1 9 14 6 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	aoune	ane anne one onne une unne	ane anne one onne une unne	69 1 1 95 49 63	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	auone	ane anne une unne one onne	ane anne une unne one onne	69 1 49 63 1 95	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	oaune	one onne ane anne une unne	one onne ane anne une unne	1 95 69 1 49 63	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	ouane	one onne une unne ane anne	one onne une unne ane anne	1 95 49 63 69 1	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	uaone	une unne ane anne one onne	une unne ane anne one onne	49 63 69 1 1 95	1	0	0	0	0	
+italian_rusio_mascalcia_siciliano	marker	uoane	une unne one onne ane anne	une unne one onne ane anne	49 63 1 95 69 1	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	cglsu	csu cssu gsu gssu lsu lssu	cxu cxxv gxv gxxv lxv lxxv	1 1 2 1 2 3	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	clgsu	csu cssu lsu lssu gsu gssu	cxu cxxv lxv lxxv gxv gxxv	1 1 2 3 2 1	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	gclsu	gsu gssu csu cssu lsu lssu	gxv gxxv cxu cxxv lxv lxxv	2 1 1 1 2 3	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	glcsu	gsu gssu lsu lssu csu cssu	gxv gxxv lxv lxxv cxu cxxv	2 1 2 3 1 1	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	lcgsu	lsu lssu csu cssu gsu gssu	lxv lxxv cxu cxxv gxv gxxv	2 3 1 1 2 1	1	0	0	0	0	
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	marker	lgcsu	lsu lssu gsu gssu csu cssu	lxv lxxv gxv gxxv cxu cxxv	2 3 2 1 1 1	1	0	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	letter	caolsi	casi cassi cosi cossi lsi lssi	casi cassi cosi cossi lxi lxxi	14 4 3 4 1 1	1	0	0	0	0	
+italianmed_libro_di_cucina_sec14_frati_casanatense	letter	coalsi	cosi cossi casi cassi lsi lssi	cosi cossi casi cassi lxi lxxi	3 4 14 4 1 1	1	0	0	0	0	

@@ -1,0 +1,41 @@
+card	mode	text	starts	first	input	end	pairs	triples	long
+primary	literal	sheol qokchdy qokchdy qoty dy	0				19652	19652	136
+primary	literal	qokchey qekchdy	0				19652	19652	136
+primary	literal	okchey qokchey qokaiin	48	1	ilshemushemuo	3	19652	19652	136
+primary	literal	shedy qekaiin chedy	6	5	chnobhdoshne	50	19652	19652	136
+primary	literal	okchdy qokam	0				19652	19652	136
+primary	drop	sheol qokchdy qokchdy qoty dy	0				21828	41352	136
+primary	drop	qokchey qekchdy	64	1	eushemhdsno	63	21828	41352	136
+primary	drop	okchey qokchey qokaiin	48	1	ilshemushemuo	3	21828	41352	136
+primary	drop	shedy qekaiin chedy	36	2	chneihdoshne	50	21828	41352	136
+primary	drop	okchdy qokam	0				21828	41352	136
+primary	loop	sheol qokchdy qokchdy qoty dy	0				20036	26588	136
+primary	loop	qokchey qekchdy	64	1	eushemusno	63	20036	26588	136
+primary	loop	okchey qokchey qokaiin	48	1	ilshemushemuo	3	20036	26588	136
+primary	loop	shedy qekaiin chedy	36	2	chneiuoshne	50	20036	26588	136
+primary	loop	okchdy qokam	0				20036	26588	136
+primary	mixed	sheol qokchdy qokchdy qoty dy	0				22020	45012	136
+primary	mixed	qokchey qekchdy	64	1	eushemusno	63	22020	45012	136
+primary	mixed	okchey qokchey qokaiin	48	1	ilshemushemuo	3	22020	45012	136
+primary	mixed	shedy qekaiin chedy	36	2	chneiuoshne	50	22020	45012	136
+primary	mixed	okchdy qokam	0				22020	45012	136
+three	literal	sheol qokchdy qokchdy qoty dy	4	14	chihbsnebusnobimene	28	19652	19652	136
+three	literal	qokchey qekchdy	0				19652	19652	136
+three	literal	okchey qokchey qokaiin	48	1	ilshemushemuo	3	19652	19652	136
+three	literal	shedy qekaiin chedy	4	5	chnobhdoshne	50	19652	19652	136
+three	literal	okchdy qokam	0				19652	19652	136
+three	drop	sheol qokchdy qokchdy qoty dy	4	14	chihbsnebusnobimene	28	21860	41656	136
+three	drop	qokchey qekchdy	66	1	eushemhdsno	63	21860	41656	136
+three	drop	okchey qokchey qokaiin	48	1	ilshemushemuo	3	21860	41656	136
+three	drop	shedy qekaiin chedy	35	2	chneihdoshne	50	21860	41656	136
+three	drop	okchdy qokam	0				21860	41656	136
+three	loop	sheol qokchdy qokchdy qoty dy	4	14	chihbsnebusnobimene	28	20042	26690	136
+three	loop	qokchey qekchdy	66	1	eushemusno	63	20042	26690	136
+three	loop	okchey qokchey qokaiin	48	1	ilshemushemuo	3	20042	26690	136
+three	loop	shedy qekaiin chedy	35	2	chneiuoshne	50	20042	26690	136
+three	loop	okchdy qokam	0				20042	26690	136
+three	mixed	sheol qokchdy qokchdy qoty dy	4	14	chihbsnebusnobimene	28	22055	45370	136
+three	mixed	qokchey qekchdy	66	1	eushemusno	63	22055	45370	136
+three	mixed	okchey qokchey qokaiin	48	1	ilshemushemuo	3	22055	45370	136
+three	mixed	shedy qekaiin chedy	35	2	chneiuoshne	50	22055	45370	136
+three	mixed	okchdy qokam	0				22055	45370	136

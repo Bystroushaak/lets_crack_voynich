@@ -1,0 +1,9 @@
+ring	column	split	hits	absent
+transliteration	table	0	27	3 4 9 11 13 20 27
+transliteration	remotefox	0	26	3 4 9 11 13 20 22 27
+transliteration	table	1	28	3 4 11 13 20 27
+transliteration	remotefox	1	27	3 4 11 13 20 22 27
+remotefox	table	0	28	4 9 11 13 22 27
+remotefox	remotefox	0	29	4 9 11 13 27
+remotefox	table	1	29	4 11 13 22 27
+remotefox	remotefox	1	30	4 11 13 27

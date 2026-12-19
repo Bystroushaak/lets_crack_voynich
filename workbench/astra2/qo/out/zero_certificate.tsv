@@ -1,0 +1,20 @@
+sample	word	sites	loss	paths
+page	kar	f108v.41.9	k	k|ar k|a|r
+page	lchedam	f108v.35.10	d l	l|ched|a|m l|che|d|a|m l|ch|e|d|a|m
+page	otam	f108v.38.10	o t	o|t|a|m
+page	rcheetey	f108v.43.4	d e r	r|che|e|tey r|ch|e|e|tey r|che|e|te|y r|ch|e|e|te|y r|che|e|t|e|y r|ch|e|e|t|e|y
+page	saiin	f108v.46.1 f108v.49.1 f108v.52.1	aiin s	s|aiin
+page	shechy	f108v.36.2	ch d y	she|ch|y sh|e|ch|y
+page	sholkeedy	f108v.35.4	d sh	sh|ol|kee|dy sh|o|l|kee|dy sh|ol|ke|e|dy sh|ol|kee|d|y sh|o|l|ke|e|dy sh|o|l|kee|d|y sh|ol|k|e|e|dy sh|ol|ke|e|d|y sh|o|l|k|e|e|dy sh|o|l|ke|e|d|y sh|ol|k|e|e|d|y sh|o|l|k|e|e|d|y
+interior	daiin	f108v.52.9	d	daiin d|aiin
+interior	lkaiin	f108v.49.4	k l	l|k|aiin
+interior	otam	f108v.38.10	a d m o t	o|t|a|m
+interior	rcheetey	f108v.43.4	e r	r|che|e|tey r|ch|e|e|tey r|che|e|te|y r|ch|e|e|te|y r|che|e|t|e|y r|ch|e|e|t|e|y
+interior	shechy	f108v.36.2	ch y	she|ch|y sh|e|ch|y
+interior	sholkeedy	f108v.35.4	sh	sh|ol|kee|dy sh|o|l|kee|dy sh|ol|ke|e|dy sh|ol|kee|d|y sh|o|l|ke|e|dy sh|o|l|kee|d|y sh|ol|k|e|e|dy sh|ol|ke|e|d|y sh|o|l|k|e|e|dy sh|o|l|ke|e|d|y sh|ol|k|e|e|d|y sh|o|l|k|e|e|d|y
+all	chsd	f105v.34.3	d s	ch|s|d
+all	ltam	f107v.29.9	a l m t	l|t|a|m
+all	raiin	f76r.51.6 f77v.36.8 f78r.25.5 f82r.24.5 f82r.24.9 f82r.30.2 f82v.16.4 f84r.22.10 f86v3.1.5 f100r.24.10 f105r.2.4 f106r.11.6 f106r.27.5 f106v.14.2 f106v.38.9 f106v.46.9 f107r.3.8 f107r.15.9 f107v.18.7 f107v.33.8 f107v.34.5 f107v.39.6 f108r.13.2 f108v.7.10 f108v.13.6 f111r.7.9 f111r.41.2 f113v.22.4 f114r.38.4 f115r.38.7 f115r.42.2 f115v.20.4 f116r.34.3 f116r.35.7 f116r.38.10	r	r|aiin
+all	shokchy	f4v.6.2 f8r.3.5 f29r.7.3 f54r.4.3 f58v.1.2 f113r.21.5 f115v.31.10	k o	sh|o|k|ch|y
+all	shx	f105r.31.3	x	sh|x
+all	yefaiin	f79v.39.7	e f	y|e|f|aiin

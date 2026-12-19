@@ -1,0 +1,59 @@
+site	trace	mode	sample	sizes	windows	arm	arm_words	offset	offset_words	shared	shared_words
+f39v.4	YS	normal	ordered	5 5	9756654	103	0	103	0	0	0
+f39v.4	YS	drop_first	ordered	4 4	9756776	1006	115	1006	115	34	3
+f39v.4	YS	drop_q	ordered	5 3	9756776	4481	12	4481	12	86	0
+f75v.14	SS	normal	ordered	5 5	9756654	642	162	642	162	3	0
+f75v.14	SS	drop_first	ordered	4 4	9756776	1006	115	1006	115	34	3
+f75v.14	SS	drop_q	ordered	3 3	9756898	5486	100	5486	100	5141	95
+f75r.38	LL	normal	ordered	6 6	9756532	356	94	353	94	23	0
+f75r.38	LL	drop_first	ordered	5 5	9756654	642	162	642	162	274	79
+f75r.38	LL	drop_q	ordered	5 5	9756654	642	162	642	162	274	79
+f75r.38	SL	normal	ordered	5 6	9756593	7555	205	6793	198	4	0
+f75r.38	SL	drop_first	ordered	4 5	9756715	9043	81	9005	80	374	0
+f75r.38	SL	drop_q	ordered	3 5	9756776	67489	528	66902	526	2568	22
+f75r.38	LS	normal	ordered	6 5	9756593	7256	72	6664	66	62	0
+f75r.38	LS	drop_first	ordered	5 4	9756715	5171	57	5130	55	74	2
+f75r.38	LS	drop_q	ordered	5 3	9756776	52121	295	51571	295	1919	10
+f84v.18	LY	normal	ordered	6 5	9756593	251	2	242	2	0	0
+f84v.18	LY	drop_first	ordered	5 4	9756715	5171	57	5130	55	74	2
+f84v.18	LY	drop_q	ordered	5 5	9756654	275	2	274	2	3	0
+f79v.19	SSS	normal	ordered	5 5 5	9756349	31	11	31	11	0	0
+f79v.19	SSS	drop_first	ordered	4 4 4	9756532	7	3	7	3	0	0
+f79v.19	SSS	drop_q	ordered	3 3 3	9756715	10	4	10	4	10	4
+f108v.40	LLL	normal	ordered	6 6 6	9756166	11	3	11	3	2	0
+f108v.40	LLL	drop_first	ordered	5 5 5	9756349	31	11	31	11	15	5
+f108v.40	LLL	drop_q	ordered	5 5 5	9756349	31	11	31	11	15	5
+f75r.38	LLSSL	normal	ordered	6 6 5 5 6	9755556	0	0	0	0	0	0
+f75r.38	LLSSL	drop_first	ordered	5 5 4 4 5	9755861	0	0	0	0	0	0
+f75r.38	LLSSL	drop_q	ordered	5 5 3 3 5	9755983	0	0	0	0	0	0
+f75r.13	SSSN	normal	ordered	5 5 5 4	9756105	19	0	5	0	0	0
+f75r.13	SSSN	drop_first	ordered	4 4 4 3	9756349	5	1	5	1	0	0
+f39v.4	YS	normal	shuffled	5 5	9756654	41	0	41	0	2	0
+f39v.4	YS	drop_first	shuffled	4 4	9756776	321	0	321	0	23	0
+f39v.4	YS	drop_q	shuffled	5 3	9756776	5187	17	5187	17	296	1
+f75v.14	SS	normal	shuffled	5 5	9756654	27	0	27	0	0	0
+f75v.14	SS	drop_first	shuffled	4 4	9756776	321	0	321	0	23	0
+f75v.14	SS	drop_q	shuffled	3 3	9756898	4588	16	4588	16	3184	12
+f75r.38	LL	normal	shuffled	6 6	9756532	0	0	0	0	0	0
+f75r.38	LL	drop_first	shuffled	5 5	9756654	27	0	27	0	11	0
+f75r.38	LL	drop_q	shuffled	5 5	9756654	27	0	27	0	11	0
+f75r.38	SL	normal	shuffled	5 6	9756593	3017	9	2636	8	3	0
+f75r.38	SL	drop_first	shuffled	4 5	9756715	3925	19	3876	18	128	1
+f75r.38	SL	drop_q	shuffled	3 5	9756776	50355	235	49600	231	1584	5
+f75r.38	LS	normal	shuffled	6 5	9756593	2979	6	2611	6	2	0
+f75r.38	LS	drop_first	shuffled	5 4	9756715	3925	9	3871	9	128	2
+f75r.38	LS	drop_q	shuffled	5 3	9756776	50164	234	49451	231	1615	8
+f84v.18	LY	normal	shuffled	6 5	9756593	333	0	313	0	0	0
+f84v.18	LY	drop_first	shuffled	5 4	9756715	3925	9	3871	9	128	2
+f84v.18	LY	drop_q	shuffled	5 5	9756654	371	1	365	1	11	0
+f79v.19	SSS	normal	shuffled	5 5 5	9756349	0	0	0	0	0	0
+f79v.19	SSS	drop_first	shuffled	4 4 4	9756532	0	0	0	0	0	0
+f79v.19	SSS	drop_q	shuffled	3 3 3	9756715	3	0	3	0	2	0
+f108v.40	LLL	normal	shuffled	6 6 6	9756166	0	0	0	0	0	0
+f108v.40	LLL	drop_first	shuffled	5 5 5	9756349	0	0	0	0	0	0
+f108v.40	LLL	drop_q	shuffled	5 5 5	9756349	0	0	0	0	0	0
+f75r.38	LLSSL	normal	shuffled	6 6 5 5 6	9755556	0	0	0	0	0	0
+f75r.38	LLSSL	drop_first	shuffled	5 5 4 4 5	9755861	0	0	0	0	0	0
+f75r.38	LLSSL	drop_q	shuffled	5 5 3 3 5	9755983	0	0	0	0	0	0
+f75r.13	SSSN	normal	shuffled	5 5 5 4	9756105	0	0	0	0	0	0
+f75r.13	SSSN	drop_first	shuffled	4 4 4 3	9756349	0	0	0	0	0	0

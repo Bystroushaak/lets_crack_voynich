@@ -1,0 +1,5 @@
+mark	key	home	short_at	long_at	readable	train	held	control	change	median	ge	deals
+q	34	27	55	53	1	217	45	absolute	45	47.0	629	999
+q	34	27	55	53	1	217	45	always_qo	-25	-19.0	747	999
+qo	51	33	55	53	1	217	45	absolute	45	44.0	452	999
+qo	51	33	55	53	1	217	45	always_qo	-16	-22.0	208	999

@@ -1,0 +1,341 @@
+start	line55	rf	rf_word	it	it_word	end_rf	end_it	pins	minimum
+1	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 66=qo	1
+1	41	26	itella	58	gtella	2	2	1=qok 24=qo 26=q 33=qok 58=q 66=qo	0
+2	16	1	ella	33	stella	27	2	1=qok 2=q 6=q 15=q 33=q 41=q	0
+2	16	1	ella	33	slla	27	27	1=qok 2=q 6=q 15=q 33=qok 41=q	0
+2	34	19	aella	51	uella	20	20	2=q 6=q 15=qo 19=qo 41=q 51=qo	0
+2	41	26	itella	58	gtella	2	2	2=q 6=q 15=qok 26=q 41=q 58=q	0
+2	41	26	itella	58	glla	2	27	2=q 6=q 15=qok 26=q 41=q 58=qok	0
+2	16	1	ella	33	stella	27	2	1=qok 2=qo 24=qo 33=q 59=qo	1
+2	41	26	itella	58	gtella	2	2	2=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+2	16	1	ella	33	stella	27	2	1=qok 2=qok 24=qo 33=q 66=qo	0
+2	41	26	itella	58	gtella	2	2	2=qok 24=qo 26=q 33=qok 58=q 66=qo	0
+3	16	1	ella	33	stella	27	2	1=qok 3=q 6=q 15=q 33=q 41=q	1
+3	16	1	ella	33	slla	27	27	1=qok 3=q 6=q 15=q 33=qok 41=q	0
+3	34	19	aella	51	uella	20	20	3=q 6=q 15=qo 19=qo 41=q 51=qo	1
+3	41	26	itella	58	gtella	2	2	3=q 6=q 15=qok 26=q 41=q 58=q	1
+3	41	26	itella	58	glla	2	27	3=q 6=q 15=qok 26=q 41=q 58=qok	1
+3	16	1	ella	33	stella	27	2	1=qok 3=qo 24=qo 33=q 59=qo	0
+3	41	26	itella	58	gtella	2	2	3=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+3	16	1	ella	33	stella	27	2	1=qok 3=qok 24=qo 33=q 66=qo	0
+3	41	26	itella	58	gtella	2	2	3=qok 24=qo 26=q 33=qok 58=q 66=qo	0
+4	16	1	ella	33	stella	27	2	1=qok 4=q 6=q 15=q 33=q 41=q	1
+4	16	1	ella	33	slla	27	27	1=qok 4=q 6=q 15=q 33=qok 41=q	0
+4	34	19	aella	51	uella	20	20	4=q 6=q 15=qo 19=qo 41=q 51=qo	1
+4	41	26	itella	58	gtella	2	2	4=q 6=q 15=qok 26=q 41=q 58=q	1
+4	41	26	itella	58	glla	2	27	4=q 6=q 15=qok 26=q 41=q 58=qok	1
+4	16	1	ella	33	stella	27	2	1=qok 4=qo 24=qo 33=q 59=qo	1
+4	41	26	itella	58	gtella	2	2	4=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+4	16	1	ella	33	stella	27	2	1=qok 4=qok 24=qo 33=q 66=qo	0
+5	16	1	ella	33	stella	27	2	1=qok 5=qo 24=qo 33=q 59=qo	1
+5	41	26	itella	58	gtella	2	2	5=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+6	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q	1
+6	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q	0
+6	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo	1
+6	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q	1
+6	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok	1
+7	16	1	ella	33	stella	27	2	1=qok 6=q 7=q 15=q 33=q 41=q	1
+7	16	1	ella	33	slla	27	27	1=qok 6=q 7=q 15=q 33=qok 41=q	0
+7	34	19	aella	51	uella	20	20	6=q 7=q 15=qo 19=qo 41=q 51=qo	1
+7	41	26	itella	58	gtella	2	2	6=q 7=q 15=qok 26=q 41=q 58=q	1
+7	41	26	itella	58	glla	2	27	6=q 7=q 15=qok 26=q 41=q 58=qok	1
+7	16	1	ella	33	stella	27	2	1=qok 7=qo 24=qo 33=q 59=qo	1
+7	41	26	itella	58	gtella	2	2	7=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+8	16	1	ella	33	stella	27	2	1=qok 8=qo 24=qo 33=q 59=qo	1
+8	41	26	itella	58	gtella	2	2	8=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+9	16	1	ella	33	stella	27	2	1=qok 9=qok 24=qo 33=q 66=qo	1
+9	41	26	itella	58	gtella	2	2	9=qok 24=qo 26=q 33=qok 58=q 66=qo	0
+10	16	1	ella	33	stella	27	2	1=qok 6=q 10=q 15=q 33=q 41=q	1
+10	16	1	ella	33	slla	27	27	1=qok 6=q 10=q 15=q 33=qok 41=q	0
+10	34	19	aella	51	uella	20	20	6=q 10=q 15=qo 19=qo 41=q 51=qo	1
+10	41	26	itella	58	gtella	2	2	6=q 10=q 15=qok 26=q 41=q 58=q	1
+10	41	26	itella	58	glla	2	27	6=q 10=q 15=qok 26=q 41=q 58=qok	1
+11	16	1	ella	33	stella	27	2	1=qok 6=q 11=q 15=q 33=q 41=q	1
+11	16	1	ella	33	slla	27	27	1=qok 6=q 11=q 15=q 33=qok 41=q	0
+11	34	19	aella	51	uella	20	20	6=q 11=q 15=qo 19=qo 41=q 51=qo	1
+11	41	26	itella	58	gtella	2	2	6=q 11=q 15=qok 26=q 41=q 58=q	1
+11	41	26	itella	58	glla	2	27	6=q 11=q 15=qok 26=q 41=q 58=qok	1
+11	16	1	ella	33	stella	27	2	1=qok 11=qo 24=qo 33=q 59=qo	1
+11	41	26	itella	58	gtella	2	2	11=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+12	16	1	ella	33	stella	27	2	1=qok 6=q 12=q 15=q 33=q 41=q	1
+12	16	1	ella	33	slla	27	27	1=qok 6=q 12=q 15=q 33=qok 41=q	0
+12	34	19	aella	51	uella	20	20	6=q 12=q 15=qo 19=qo 41=q 51=qo	1
+12	41	26	itella	58	gtella	2	2	6=q 12=q 15=qok 26=q 41=q 58=q	1
+12	41	26	itella	58	glla	2	27	6=q 12=q 15=qok 26=q 41=q 58=qok	1
+13	16	1	ella	33	stella	27	2	1=qok 6=q 13=q 15=q 33=q 41=q	1
+13	16	1	ella	33	slla	27	27	1=qok 6=q 13=q 15=q 33=qok 41=q	0
+13	34	19	aella	51	uella	20	20	6=q 13=q 15=qo 19=qo 41=q 51=qo	1
+13	41	26	itella	58	gtella	2	2	6=q 13=q 15=qok 26=q 41=q 58=q	1
+13	41	26	itella	58	glla	2	27	6=q 13=q 15=qok 26=q 41=q 58=qok	1
+13	16	1	ella	33	stella	27	2	1=qok 13=qo 24=qo 33=q 59=qo	0
+14	16	1	ella	33	stella	27	2	1=qok 6=q 14=q 15=q 33=q 41=q	0
+14	16	1	ella	33	slla	27	27	1=qok 6=q 14=q 15=q 33=qok 41=q	0
+14	34	19	aella	51	uella	20	20	6=q 14=q 15=qo 19=qo 41=q 51=qo	0
+14	41	26	itella	58	gtella	2	2	6=q 14=q 15=qok 26=q 41=q 58=q	0
+14	41	26	itella	58	glla	2	27	6=q 14=q 15=qok 26=q 41=q 58=qok	0
+14	16	1	ella	33	stella	27	2	1=qok 14=qo 24=qo 33=q 59=qo	1
+14	41	26	itella	58	gtella	2	2	14=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+15	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q	1
+15	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q	0
+15	16	1	ella	33	stella	27	2	1=qok 15=qo 24=qo 33=q 59=qo	1
+15	41	26	itella	58	gtella	2	2	15=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+15	16	1	ella	33	stella	27	2	1=qok 15=qok 24=qo 33=q 66=qo	1
+15	41	26	itella	58	gtella	2	2	15=qok 24=qo 26=q 33=qok 58=q 66=qo	0
+16	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 16=q 33=q 41=q	1
+16	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 16=q 33=qok 41=q	0
+16	34	19	aella	51	uella	20	20	6=q 15=qo 16=q 19=qo 41=q 51=qo	1
+16	41	26	itella	58	gtella	2	2	6=q 15=qok 16=q 26=q 41=q 58=q	1
+16	41	26	itella	58	glla	2	27	6=q 15=qok 16=q 26=q 41=q 58=qok	1
+17	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 17=q 33=q 41=q	0
+17	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 17=q 33=qok 41=q	0
+17	34	19	aella	51	uella	20	20	6=q 15=qo 17=q 19=qo 41=q 51=qo	0
+17	41	26	itella	58	gtella	2	2	6=q 15=qok 17=q 26=q 41=q 58=q	0
+17	16	1	ella	33	stella	27	2	1=qok 17=qo 24=qo 33=q 59=qo	1
+17	41	26	itella	58	gtella	2	2	17=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+18	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 18=q 33=q 41=q	1
+18	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 18=q 33=qok 41=q	0
+18	34	19	aella	51	uella	20	20	6=q 15=qo 18=q 19=qo 41=q 51=qo	1
+18	41	26	itella	58	gtella	2	2	6=q 15=qok 18=q 26=q 41=q 58=q	1
+18	41	26	itella	58	glla	2	27	6=q 15=qok 18=q 26=q 41=q 58=qok	1
+19	16	1	ella	33	stella	27	2	1=qok 19=qo 24=qo 33=q 59=qo	1
+19	41	26	itella	58	gtella	2	2	19=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+20	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 20=q 33=q 41=q	1
+20	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 20=q 33=qok 41=q	0
+20	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 20=q 41=q 51=qo	1
+20	41	26	itella	58	gtella	2	2	6=q 15=qok 20=q 26=q 41=q 58=q	1
+20	41	26	itella	58	glla	2	27	6=q 15=qok 20=q 26=q 41=q 58=qok	1
+20	16	1	ella	33	stella	27	2	1=qok 20=qo 24=qo 33=q 59=qo	0
+20	41	26	itella	58	gtella	2	2	20=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+21	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 21=q 33=q 41=q	1
+21	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 21=q 33=qok 41=q	0
+21	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 21=q 41=q 51=qo	1
+21	41	26	itella	58	gtella	2	2	6=q 15=qok 21=q 26=q 41=q 58=q	1
+21	41	26	itella	58	glla	2	27	6=q 15=qok 21=q 26=q 41=q 58=qok	1
+21	16	1	ella	33	stella	27	2	1=qok 21=qo 24=qo 33=q 59=qo	1
+21	41	26	itella	58	gtella	2	2	21=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+22	16	1	ella	33	stella	27	2	1=qok 22=qo 24=qo 33=q 59=qo	1
+22	41	26	itella	58	gtella	2	2	22=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+23	16	1	ella	33	stella	27	2	1=qok 23=qo 24=qo 33=q 59=qo	1
+23	41	26	itella	58	gtella	2	2	23=qo 24=qo 26=q 33=qok 58=q 59=qo	0
+24	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo	1
+24	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo	0
+25	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 25=q 33=q 41=q	1
+25	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 25=q 33=qok 41=q	0
+25	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 25=q 41=q 51=qo	1
+25	41	26	itella	58	gtella	2	2	6=q 15=qok 25=q 26=q 41=q 58=q	1
+25	41	26	itella	58	glla	2	27	6=q 15=qok 25=q 26=q 41=q 58=qok	1
+25	16	1	ella	33	stella	27	2	1=qok 24=qo 25=qo 33=q 59=qo	1
+25	41	26	itella	58	gtella	2	2	24=qo 25=qo 26=q 33=qok 58=q 59=qo	0
+26	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 26=q 33=q 41=q	1
+26	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 26=q 33=qok 41=q	0
+26	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 26=q 41=q 51=qo	1
+26	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q	1
+26	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok	1
+27	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 27=q 33=q 41=q	1
+27	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 27=q 33=qok 41=q	0
+27	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 27=q 41=q 51=qo	1
+27	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 27=q 41=q 58=q	1
+27	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 27=q 41=q 58=qok	1
+28	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 28=q 33=q 41=q	0
+28	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 28=q 41=q 51=qo	0
+28	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 28=q 41=q 58=q	0
+28	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 28=q 41=q 58=qok	0
+28	16	1	ella	33	stella	27	2	1=qok 24=qo 28=qo 33=q 59=qo	1
+28	41	26	itella	58	gtella	2	2	24=qo 26=q 28=qo 33=qok 58=q 59=qo	0
+29	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 29=q 33=q 41=q	1
+29	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 29=q 41=q 51=qo	1
+29	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 29=q 41=q 58=qok	1
+29	16	1	ella	33	stella	27	2	1=qok 24=qo 29=qo 33=q 59=qo	1
+29	41	26	itella	58	gtella	2	2	24=qo 26=q 29=qo 33=qok 58=q 59=qo	0
+29	16	1	ella	33	stella	27	2	1=qok 24=qo 29=qok 33=q 66=qo	1
+30	16	1	ella	33	stella	27	2	1=qok 24=qo 30=qo 33=q 59=qo	1
+30	41	26	itella	58	gtella	2	2	24=qo 26=q 30=qo 33=qok 58=q 59=qo	0
+31	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 31=q 33=q 41=q	0
+31	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 31=q 41=q 51=qo	0
+31	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 31=q 41=q 58=q	0
+31	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 31=q 41=q 58=qok	0
+31	16	1	ella	33	stella	27	2	1=qok 24=qo 31=qo 33=q 59=qo	1
+31	41	26	itella	58	gtella	2	2	24=qo 26=q 31=qo 33=qok 58=q 59=qo	0
+32	16	1	ella	33	stella	27	2	1=qok 24=qo 32=qo 33=q 59=qo	1
+32	41	26	itella	58	gtella	2	2	24=qo 26=q 32=qo 33=qok 58=q 59=qo	0
+33	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q	1
+33	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 33=q 41=q 51=qo	1
+33	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 33=q 41=q 58=q	1
+33	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 33=q 41=q 58=qok	1
+33	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 66=qo	0
+34	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 34=q 41=q	0
+34	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 34=q 41=q	0
+34	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 34=q 41=q 51=qo	0
+34	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 34=q 41=q 58=q	0
+34	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 34=q 41=q 58=qok	0
+34	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 34=qo 59=qo	1
+34	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 34=qo 58=q 59=qo	0
+34	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 34=qok 66=qo	0
+34	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 34=qok 58=q 66=qo	0
+35	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 35=q 41=q	1
+35	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 35=q 41=q 51=qo	1
+35	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 35=q 41=q 58=q	1
+35	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 35=q 41=q 58=qok	1
+35	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 35=qo 59=qo	0
+35	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 35=qo 58=q 59=qo	0
+35	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 35=qok 66=qo	0
+35	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 35=qok 58=q 66=qo	0
+36	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 36=qo 59=qo	1
+36	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 36=qo 58=q 59=qo	0
+37	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 37=q 41=q	1
+37	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 37=q 41=q	0
+37	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 37=q 41=q 51=qo	1
+37	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 37=q 41=q 58=q	1
+37	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 37=q 41=q 58=qok	1
+38	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 38=q 41=q	1
+38	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 38=q 41=q	0
+38	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 38=q 41=q 51=qo	1
+38	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 38=q 41=q 58=q	1
+38	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 38=q 41=q 58=qok	1
+39	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 39=q 41=q	1
+39	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 39=q 41=q	0
+39	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 39=q 41=q 51=qo	1
+39	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 39=q 41=q 58=q	1
+39	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 39=q 41=q 58=qok	1
+40	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 40=q 41=q	1
+40	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 40=q 41=q	0
+40	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 40=q 41=q 51=qo	1
+40	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 40=q 41=q 58=q	1
+40	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 40=q 41=q 58=qok	1
+41	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q	1
+41	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q	0
+41	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo	1
+41	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q	1
+41	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok	1
+42	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 42=q	1
+42	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 42=q	0
+42	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 42=q 51=qo	1
+42	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 42=q 58=q	1
+42	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 42=qok 66=qo	1
+43	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 43=qok 66=qo	1
+43	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 43=qok 58=q 66=qo	0
+44	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 44=q	1
+44	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 44=q	0
+44	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 44=q 51=qo	1
+44	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 44=q 58=q	1
+44	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 44=q 58=qok	1
+44	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 44=qo 59=qo	1
+44	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 44=qo 58=q 59=qo	0
+44	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 44=qok 66=qo	1
+44	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 44=qok 58=q 66=qo	0
+45	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 45=qo 59=qo	1
+45	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 45=qo 58=q 59=qo	0
+46	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 46=q	1
+46	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 46=q	0
+46	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 46=q 51=qo	1
+46	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 46=q 58=q	1
+46	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 46=q 58=qok	1
+46	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 46=qo 59=qo	0
+47	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 47=q	1
+47	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 47=q	0
+47	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 47=q 51=qo	1
+47	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 47=q 58=q	1
+47	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 47=q 58=qok	1
+47	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 47=qo 59=qo	0
+47	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 47=qok 66=qo	1
+48	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 48=q	1
+48	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 48=q	0
+48	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 48=q 51=qo	1
+48	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 48=q 58=q	1
+48	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 48=q 58=qok	1
+49	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 49=q	1
+49	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 49=q	0
+49	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 49=q 51=qo	1
+49	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 49=q 58=q	1
+49	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 49=q 58=qok	1
+50	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 50=q	1
+50	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 50=q	0
+50	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 50=q 51=qo	1
+50	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 50=q 58=q	1
+50	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 50=q 58=qok	1
+51	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 51=qo 59=qo	1
+51	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 51=qo 58=q 59=qo	0
+52	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 52=q	1
+52	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 52=q	0
+52	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 52=q	1
+52	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 52=q 58=q	1
+52	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 52=q 58=qok	1
+52	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 52=qo 59=qo	0
+52	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 52=qo 58=q 59=qo	0
+53	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 53=q	0
+53	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 53=q	0
+53	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 53=q 58=q	0
+53	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 53=q 58=qok	0
+53	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 53=qo 59=qo	1
+53	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 53=qo 58=q 59=qo	0
+53	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 53=qok 66=qo	0
+53	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 53=qok 58=q 66=qo	0
+54	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 54=q	1
+54	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 54=q	0
+54	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 54=q	1
+54	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 54=q 58=q	1
+54	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 54=q 58=qok	1
+55	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 55=q	1
+55	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 55=q	0
+55	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 55=q	1
+55	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 55=q 58=q	1
+55	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 55=q 58=qok	1
+56	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 56=qo 59=qo	1
+56	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 56=qo 58=q 59=qo	0
+57	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 57=q	1
+57	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 57=q	0
+57	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 57=q	1
+57	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 57=q 58=q	1
+57	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 57=q 58=qok	1
+57	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 57=qo 59=qo	1
+57	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 57=qo 58=q 59=qo	0
+57	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 57=qok 66=qo	1
+57	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 57=qok 58=q 66=qo	0
+58	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 58=q	1
+58	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 58=q	0
+58	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 58=q	1
+58	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q	1
+58	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 58=qok 66=qo	1
+59	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo	1
+59	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo	0
+60	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 60=qo	1
+60	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 60=qo	0
+61	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 61=q	1
+61	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 61=q	0
+61	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 61=q	1
+61	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q 61=q	1
+61	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 61=qo	1
+61	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 61=qo	0
+62	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 62=qo	1
+62	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 62=qo	0
+63	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 63=q	0
+63	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 63=q	0
+63	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q 63=q	0
+63	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok 63=q	0
+63	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 63=qo	1
+63	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 63=qo	0
+64	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 64=q	1
+64	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 64=q	0
+64	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 64=q	1
+64	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q 64=q	1
+64	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok 64=q	1
+65	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 65=q	1
+65	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 65=q	1
+65	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok 65=q	1
+65	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 65=qo	1
+65	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 65=qo	0
+65	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 65=qok 66=qo	1
+65	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 65=qok 66=qo	0
+66	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 66=qo	1
+66	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 66=qo	0
+67	16	1	ella	33	stella	27	2	1=qok 6=q 15=q 33=q 41=q 67=q	1
+67	16	1	ella	33	slla	27	27	1=qok 6=q 15=q 33=qok 41=q 67=q	0
+67	34	19	aella	51	uella	20	20	6=q 15=qo 19=qo 41=q 51=qo 67=q	1
+67	41	26	itella	58	gtella	2	2	6=q 15=qok 26=q 41=q 58=q 67=q	1
+67	41	26	itella	58	glla	2	27	6=q 15=qok 26=q 41=q 58=qok 67=q	1
+67	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 67=qo	1
+67	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 67=qo	0
+67	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 66=qo 67=qok	0
+67	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 66=qo 67=qok	0
+68	16	1	ella	33	stella	27	2	1=qok 24=qo 33=q 59=qo 68=qo	1
+68	41	26	itella	58	gtella	2	2	24=qo 26=q 33=qok 58=q 59=qo 68=qo	0

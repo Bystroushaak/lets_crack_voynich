@@ -1,0 +1,63 @@
+book	language	sample	shape	labels	words	n
+latin_aegidius_corboliensis_medicaminum	latin	ordered	short_end	ceum	cum cuum eum euum	428 1 10 8
+latin_aegidius_corboliensis_medicaminum	latin	ordered	short_end	huis	his hiis uis uiis	18 11 67 1
+latin_bacon_secretum_secretorum	latin	ordered	short_end	stum	sum suum tum tuum	6 33 1 32
+latin_baldo_novus_esopus	latin	ordered	short_end	esum	eum euum sum suum	2 2 1 2
+latin_baldo_novus_esopus	latin	ordered	short_end	etum	eum euum tum tuum	2 2 1 1
+latin_baldo_novus_esopus	latin	ordered	short_end	stum	sum suum tum tuum	1 2 1 1
+latin_bernard_gordon_de_crisi	latin	ordered	short_end	suia	sia siia uia uiia	1 1 6 11
+latin_de_bury_philobiblon	latin	ordered	short_end	ctum	cum cuum tum tuum	69 1 4 1
+latin_kempis_imitatio_christi	latin	ordered	short_end	csum	cum cuum sum suum	226 1 80 15
+latin_kempis_imitatio_christi	latin	ordered	short_end	ctum	cum cuum tum tuum	226 1 2 91
+latin_kempis_imitatio_christi	latin	ordered	short_end	stum	sum suum tum tuum	80 15 2 91
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	dhis	dis diis his hiis	1 6 6 28
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	duis	dis diis uis uiis	1 6 8 6
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	esum	eum euum sum suum	64 1 6 37
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	etum	eum euum tum tuum	64 1 1 8
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	huis	his hiis uis uiis	6 28 8 6
+latin_michael_scot_liber_introductorius	latin	ordered	short_end	stum	sum suum tum tuum	6 37 1 8
+latin_petrarch_contra_medicum	latin	ordered	short_end	esum	eum euum sum suum	16 1 29 7
+latin_petrarch_contra_medicum	latin	ordered	short_end	etum	eum euum tum tuum	16 1 8 27
+latin_petrarch_contra_medicum	latin	ordered	short_end	stum	sum suum tum tuum	29 7 8 27
+latin_platearius_practica	latin	ordered	short_end	stum	sum suum tum tuum	2 2 19 3
+latin_poggio_facetiae	latin	ordered	short_end	stum	sum suum tum tuum	5 10 73 2
+latin_torrella_imaginibus_astrologicis	latin	ordered	short_end	csum	cum cuum sum suum	171 197 6 15
+latin_torrella_imaginibus_astrologicis	latin	ordered	short_end	ctum	cum cuum tum tuum	171 197 15 2
+latin_torrella_imaginibus_astrologicis	latin	ordered	short_end	stum	sum suum tum tuum	6 15 15 2
+italian_boccaccio_comento_inferno	italian	ordered	short_end	stum	sum suum tum tuum	7 6 2 1
+italian_caterina_da_siena_dialogo	italian	ordered	literal	clsiu	csiu cssiu lsiu lssiu	1 1 1 1
+italian_caterina_da_siena_dialogo	italian	ordered	literal	clsui	csui cssui lsui lssui	1 1 1 1
+italian_caterina_da_siena_dialogo	italian	ordered	six	clsiu	ciu csiu cssiu liu lsiu lssiu	1 1 1 1 1 1
+italian_caterina_da_siena_dialogo	italian	ordered	six	clsui	cui csui cssui lui lsui lssui	113 1 1 162 1 1
+italian_caterina_da_siena_dialogo	italian	ordered	short_end	clsi	csi cssi lsi lssi	1 1 1 1
+italian_caterina_da_siena_dialogo	italian	ordered	short_end	clsu	csu cssu lsu lssu	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	literal	cdsui	csui cssui dsui dssui	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	literal	clsiu	csiu cssiu lsiu lssiu	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	literal	clsui	csui cssui lsui lssui	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	literal	dlsui	dsui dssui lsui lssui	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	six	cdsui	cui csui cssui dui dsui dssui	41 1 1 1 1 1
+italian_libro_di_sidrach	italian	ordered	six	clsiu	ciu csiu cssiu liu lsiu lssiu	1 1 1 1 1 1
+italian_libro_di_sidrach	italian	ordered	six	clsui	cui csui cssui lui lsui lssui	41 1 1 255 1 1
+italian_libro_di_sidrach	italian	ordered	six	dlsui	dui dsui dssui lui lsui lssui	1 1 1 255 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	cdsi	csi cssi dsi dssi	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	cdsu	csu cssu dsu dssu	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	clsi	csi cssi lsi lssi	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	clsu	csu cssu lsu lssu	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	dlsi	dsi dssi lsi lssi	1 1 1 1
+italian_libro_di_sidrach	italian	ordered	short_end	dlsu	dsu dssu lsu lssu	1 1 1 1
+italian_rusio_mascalcia_siciliano	italian	ordered	literal	clsiu	csiu cssiu lsiu lssiu	1 1 1 1
+italian_rusio_mascalcia_siciliano	italian	ordered	six	clsiu	ciu csiu cssiu liu lsiu lssiu	1 1 1 1 1 1
+italian_rusio_mascalcia_siciliano	italian	ordered	short_end	aelu	alu allu elu ellu	224 2 3 7
+italian_rusio_mascalcia_siciliano	italian	ordered	short_end	aone	ane anne one onne	69 1 1 95
+italian_rusio_mascalcia_siciliano	italian	ordered	short_end	aune	ane anne une unne	69 1 49 63
+italian_rusio_mascalcia_siciliano	italian	ordered	short_end	oune	one onne une unne	1 95 49 63
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	literal	cgsui	csui cssui gsui gssui	1 1 1 1
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	literal	glsiu	gsiu gssiu lsiu lssiu	2 2 2 2
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	six	cgsui	cui csui cssui gui gsui gssui	37 1 1 1 1 1
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	six	glsiu	giu gsiu gssiu liu lsiu lssiu	2 2 2 2 2 2
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	short_end	cgsu	csu cssu gsu gssu	1 1 2 1
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	short_end	clsu	csu cssu lsu lssu	1 1 2 3
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento	italianmed	ordered	short_end	glsu	gsu gssu lsu lssu	2 1 2 3
+italianmed_libro_dei_colori_sec15	italianmed	ordered	short_end	aoli	ali alli oli olli	3 1 1 1
+italianmed_libro_di_cucina_sec14_frati_casanatense	italianmed	ordered	literal	clsui	csui cssui lsui lssui	1 1 1 1
+italianmed_libro_nature_uccelli_re_danchi	italianmed	ordered	short_end	aeli	ali alli eli elli	3 1 1 25

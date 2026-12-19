@@ -1,0 +1,13 @@
+tag	locus	span	phrase	starts	example	s
+short	f107v.18	chosen	qokchey qekchdy	1	bshe rhdsno	12
+short	f107v.18	left	qokain qokchey qekchdy	0		
+short	f107v.18	right	qokchey qekchdy okaiin	1	bshe rhdsno iao	12
+long	f107v.38	chosen	qokchey qokaiin	63	eushe muo	1
+long	f107v.38	left	okchey qokchey qokaiin	48	ilshe mushe muo	1
+long	f107v.38	right	qokchey qokaiin olkeey	63	eushe muo ifiuhe	1
+prev	f107v.38	chosen	okchey qokchey qokaiin	48	ilshe mushe muo	1
+prev	f107v.38	left	dain okchey qokchey qokaiin	0		
+prev	f107v.38	right	okchey qokchey qokaiin olkeey	48	ilshe mushe muo ifiuhe	1
+check	f107v.27	chosen	okchey qokshy	48	ilshe mumo	1
+check	f107v.27	left	okain okchey qokshy	0		
+check	f107v.27	right	okchey qokshy okol	48	ilshe mumo iaif	1

@@ -1,0 +1,7 @@
+maximum	after_q	total	expanded	example
+2	common	88	0	
+2	by_cut	88	0	
+2	unshared	640	384	q/o/k/ch/d/y/q/o/k/ch/d/y q/o/k/ch/d/y/q/o/ke/d/y
+3	common	732	96	q/o/k/ch/d/y/q/o/k/ch/d/y qok/ch/d/y/qo/ke/d/y
+3	by_cut	732	96	q/o/k/ch/d/y/q/o/k/ch/d/y qok/ch/d/y/qo/ke/d/y
+3	unshared	2592	1296	q/o/k/ch/d/y/q/o/k/ch/d/y q/o/k/ch/d/y/q/o/ke/d/y

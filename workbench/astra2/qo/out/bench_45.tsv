@@ -1,0 +1,22 @@
+order	first	word	raw	top	ordinary	command	after
+tch	q	1	qo	2	0	q	61
+tch	q	2	chtchy	61	45	qo	66
+tch	q	3	kchol	66	18	qo	2
+tch	q	4	daiin	2	51	q	10
+tch	q	5	qoaiin	10	0	q	41
+tch	qo	1	qo	5	0	qo	11
+tch	qo	2	chtchy	11	45	q	
+cht	q	1	qo	2	0	q	61
+cht	q	2	chchty	61	45	qo	66
+cht	q	3	kchol	66	18	qo	2
+cht	q	4	daiin	2	51	q	10
+cht	q	5	qoaiin	10	0	q	41
+cht	qo	1	qo	5	0	qo	11
+cht	qo	2	chchty	11	45	q	
+t	q	1	qo	2	0	q	61
+t	q	2	chty	61	45	qo	32
+t	q	3	kchol	32	18	qo	36
+t	q	4	daiin	36	51	qo	44
+t	q	5	qoaiin	44	0	qok	
+t	qo	1	qo	5	0	qo	11
+t	qo	2	chty	11	45	q	

@@ -1,0 +1,118 @@
+start	schedule	offset	direction	tenths	first	second	carry	fixed	targets	fixed_targets	same_e	joined_e	word	walk
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	ykedy	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokedy	1.1=q 2.5=ok 3.4=e 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokeedy	1.1=q 2.5=ok 3.4=ee 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qotedy	1.1=qo 2.15=t 3.4=e 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qoteedy	1.1=qo 2.15=t 3.4=ee 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	chedy	2.14=ch 3.4=e 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	cheedy	2.14=ch 3.4=ee 4.8=dy
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokain	1.1=q 2.5=ok 3.2=a 4.11=i 1.10=n
+pair	follow	0	1	2021	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokaiin	1.1=qok 2.13=a 3.11=i 4.11=i 1.10=n
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	ykedy	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokedy	1.1=q 2.5=ok 3.4=e 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokeedy	1.1=q 2.5=ok 3.4=ee 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qotedy	1.1=qo 2.15=t 3.4=e 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qoteedy	1.1=qo 2.15=t 3.4=ee 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	chedy	2.14=ch 3.4=e 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	cheedy	2.14=ch 3.4=ee 4.8=dy
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokain	1.1=q 2.5=ok 3.2=a 4.11=i 1.10=n
+pair	follow	0	1	2022	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokaiin	1.1=qok 2.13=a 3.11=i 4.11=i 1.10=n
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	ykedy	2.7=y 3.9=k 4.4=e 1.3=d 2.7=y
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokedy	1.1=q 2.5=ok 3.4=e 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokeedy	1.1=q 2.5=ok 3.4=ee 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qotedy	1.1=qo 2.15=t 3.4=e 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qoteedy	1.1=qo 2.15=t 3.4=ee 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	chedy	2.14=ch 3.4=e 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	cheedy	2.14=ch 3.4=ee 4.8=dy
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokain	1.1=q 2.5=ok 3.2=a 4.11=i 1.10=n
+pair	follow	0	1	2023	2g3i4d1c2g	1a2e3d4h	0	1	1	0	1	1	qokaiin	1.1=qok 2.13=a 3.11=i 4.11=i 1.10=n
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	ykedy	2.16=y 1.16=k 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokedy	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokeedy	2.1=qo 1.16=k 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qotedy	2.1=qo 1.14=t 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qoteedy	2.1=qo 1.14=t 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	chedy	1.13=ch 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	cheedy	1.13=ch 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokain	3.1=qo 2.10=ka 1.9=i 4.8=n
+pair	follow	2	-1	175	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokaiin	3.1=qok 2.12=ai 1.9=i 4.8=n
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	ykedy	2.16=y 1.16=k 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokedy	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokeedy	2.1=qo 1.16=k 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qotedy	2.1=qo 1.14=t 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qoteedy	2.1=qo 1.14=t 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	chedy	1.13=ch 4.1=e 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	cheedy	1.13=ch 4.1=ee 3.10=d 2.16=y
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokain	3.1=qo 2.10=ka 1.9=i 4.8=n
+pair	follow	2	-1	176	2p1p4a3j2p	2a1p4a3j2p	0	1	1	0	1	1	qokaiin	3.1=qok 2.12=ai 1.9=i 4.8=n
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokedy	3.1=q 4.5=ok 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokeedy	3.1=q 4.5=ok 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2013	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokedy	3.1=qo 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokeedy	3.1=qo 4.9=k 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2013	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokedy	3.1=q 4.5=ok 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokeedy	3.1=q 4.5=ok 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2014	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokedy	3.1=qo 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokeedy	3.1=qo 4.9=k 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2014	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokedy	3.1=q 4.5=ok 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokeedy	3.1=q 4.5=ok 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2015	3n4i1d2g	3a4e1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	ykedy	3.14=y 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokedy	3.1=qo 4.9=k 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokeedy	3.1=qo 4.9=k 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qotedy	3.1=q 4.16=ot 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qoteedy	3.1=q 4.16=ot 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	chedy	4.14=ch 1.4=e 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	cheedy	4.14=ch 1.4=ee 2.7=dy
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokain	3.1=qok 4.11=ai 1.10=n
+clip	follow	0	1	2015	3n4i1d2g	3a4i1d2g	1	1	1	0	1	1	qokaiin	3.1=q 4.5=ok 1.2=a 2.11=iin
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	ykedy	3.16=y 2.8=k 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qokedy	3.1=q 2.4=ok 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qokeedy	3.1=q 2.4=ok 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qotedy	3.1=q 2.15=ot 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qoteedy	3.1=q 2.15=ot 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	chedy	2.14=ch 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	cheedy	2.14=ch 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qokain	3.1=q 2.4=ok 1.12=a 4.9=in
+clip	follow	1	-1	2870	3p2h1b4p	3a2d1b4p	1	1	1	0	1	1	qokaiin	3.1=qok 2.13=a 1.9=i 4.9=in
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	ykedy	3.16=y 2.8=k 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qokedy	3.1=qo 2.8=k 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qokeedy	3.1=qo 2.8=k 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qotedy	3.1=q 2.15=ot 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qoteedy	3.1=q 2.15=ot 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	chedy	2.14=ch 1.2=e 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	cheedy	2.14=ch 1.2=ee 4.16=dy
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qokain	3.1=q 2.4=ok 1.12=a 4.9=in
+clip	follow	1	-1	2870	3p2h1b4p	3a2h1b4p	1	1	1	0	1	1	qokaiin	3.1=qok 2.13=a 1.9=i 4.9=in

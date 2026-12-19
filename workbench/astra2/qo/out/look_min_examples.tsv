@@ -1,0 +1,40 @@
+source	page	size	words	possible	minimal	strict_pages	omit	key	forms	n
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	qokain	ctliaoun	ctli cali tali cocto cuncto aali	0 5 357 55 5 1
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	qokaiin	sinouafe	sino suno iuno sasia sfesia uuno	29 0 11 11 2 1
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	daiin	sitouafe	sito suto iuto sasia sfesia uuto	22 7 0 11 2 3
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	qokedy	cauisoer	caui csui asui cocao cercao ssui	5 5 2 0 1 31
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	qokeedy	finoua__	fino funo iuno fafia f__fia uuno	202 1 11 7 0 1
+folded	f82r	6	qokain qokaiin daiin qokedy qokeedy raiin	0	1	5	raiin	sintuaco	sint sunt iunt sasia scosia uunt	351 2899 1 11 3 0
+folded	f84v	2	qokedy ykedy	0	1	4	qokedy	lt___u__	lultu uultu	0 15
+folded	f84v	2	qokedy ykedy	0	1	4	ykedy	ct___o__	cocto oocto	55 0
+folded	f84v	2	qokeedy ykedy	0	1	3	qokeedy	lt___u__	l__ltu uultu	0 15
+folded	f84v	2	qokeedy ykedy	0	1	3	ykedy	ar___end	andare eeare	506 0
+folded	f84v	2	qoeedy ykedy	0	1	1	qoeedy	lt___u__	l_ltu uultu	0 15
+folded	f84v	2	qoeedy ykedy	0	1	1	ykedy	or___e_n	onore eeore	400 0
+folded	f84v	3	qokedy qokeedy qoeedy	0	1	5	qokedy	at___orm	aoato armato amato	0 49 59
+folded	f84v	3	qokedy qokeedy qoeedy	0	1	5	qokeedy	ct___o_e	cocto c_ecto cecto	55 0 1
+folded	f84v	3	qokedy qokeedy qoeedy	0	1	5	qoeedy	ct___oun	cocto cuncto cncto	55 5 0
+literal	f82r	4	qokain daiin qokedy raiin	0	1	8	qokain	ctasuo__	ctas tuas cocto uuas	0 30 55 5
+literal	f82r	4	qokain daiin qokedy raiin	0	1	8	daiin	pierja__	pier ijer papia jjer	12 0 7 1
+literal	f82r	4	qokain daiin qokedy raiin	0	1	8	qokedy	sauil___	saui alui s_sa_ llui	3 1 0 31
+literal	f82r	4	qokain daiin qokedy raiin	0	1	8	raiin	ctusho__	ctus thus cocto hhus	1 16 55 0
+literal	f82r	5	qokain qokaiin qokedy qokeedy raiin	0	1	7	qokain	ctvixoun	ctvi cxvi cocto cuncto xxvi	0 4 55 5 30
+literal	f82r	5	qokain qokaiin qokedy qokeedy raiin	0	1	7	qokaiin	chiaseon	chia csia ceche conche ssia	3 0 4 9 2
+literal	f82r	5	qokain qokaiin qokedy qokeedy raiin	0	1	7	qokedy	aguilocr	agui alui aoago acrago llui	1 1 0 1 31
+literal	f82r	5	qokain qokaiin qokedy qokeedy raiin	0	1	7	qokeedy	veliao__	veli vali voveo v__veo aali	3 1 4 0 1
+literal	f82r	5	qokain qokaiin qokedy qokeedy raiin	0	1	7	raiin	ctieloun	ctie clie cocto cuncto llie	1 18 55 5 0
+literal	f84v	2	qokedy ykedy	0	1	4	qokedy	lt___u__	lultu uultu	0 6
+literal	f84v	2	qokedy ykedy	0	1	4	ykedy	ct___o__	cocto oocto	55 0
+literal	f84v	2	qokeedy ykedy	0	1	3	qokeedy	lt___u__	l__ltu uultu	0 6
+literal	f84v	2	qokeedy ykedy	0	1	3	ykedy	ar___end	andare eeare	506 0
+literal	f84v	2	qoeedy ykedy	0	1	1	qoeedy	lt___u__	l_ltu uultu	0 6
+literal	f84v	2	qoeedy ykedy	0	1	1	ykedy	or___e_n	onore eeore	400 0
+literal	f84v	3	qokedy qokeedy qoeedy	0	1	5	qokedy	at___orm	aoato armato amato	0 49 59
+literal	f84v	3	qokedy qokeedy qoeedy	0	1	5	qokeedy	ct___o_e	cocto c_ecto cecto	55 0 1
+literal	f84v	3	qokedy qokeedy qoeedy	0	1	5	qoeedy	ct___oun	cocto cuncto cncto	55 5 0
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	qokain	ctliao_e	ctli cali tali ali cocto cecto	0 5 357 95 55 1
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	qokaiin	pinoua_e	pino puno iuno uno papia pepia	46 0 11 4107 7 1
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	daiin	piumla_e	pium plum ilum lum papia pepia	15 1 0 4 7 1
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	aiin	arteui_v	arte aute rute ute aiari avari	452 1 39 0 1 29
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	qokedy	orisue_n	oris ouis ruis uis oeore onore	136 1 1 65 0 400
+literal	f84v	6	qokain qokaiin daiin aiin qokedy qoeedy	0	1	2	qoeedy	piueoa__	piue poue ioue oue papia p_pia	15 1 15 2 7 0

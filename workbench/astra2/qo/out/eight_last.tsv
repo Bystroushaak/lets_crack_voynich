@@ -1,0 +1,10 @@
+line	start	words	cut	path	stop
+f66v.8	4	qokol keedy cheky chety kody	q	o=1 k=9 o=10 l=13 k=21 e=28 e=35 d=35 y=48 ch=62 e=69 k=77 y=90 ch=104 e=111 t=115 y=128 k=136	136
+f66v.8	4	qokol keedy cheky chety kody	qo	k=8 o=9 l=12 k=20 e=27 e=34	34
+f66v.8	4	qokol keedy cheky chety kody	qok	o=1 l=4 k=12 e=19 e=26 d=26 y=39 ch=53 e=60 k=68	68
+f84v.13	6	qotedy dokedy dol lkeey	q	o=1 t=5 e=12 d=12 y=25 d=25 o=26 k=34	34
+f84v.13	6	qotedy dokedy dol lkeey	qo	t=4 e=11 d=11 y=24 d=24 o=25 k=33 e=40 d=40 y=53 d=53 o=54 l=57 l=60 k=68	68
+f102v1.21	1	qoeeody ychey okeody deody okody	q	o=1 e=8 e=15 o=16 d=16 y=29 y=42 ch=56 e=63 y=76 o=77 k=85	85
+f102v1.21	1	qoeeody ychey okeody deody okody	qo	e=7 e=14 o=15 d=15 y=28 y=41 ch=55 e=62 y=75 o=76 k=84 e=91 o=92 d=92 y=105 d=105 e=112 o=113 d=113 y=126 o=127 k=135 o=136	136
+f114v.15	8	qotody cheol kchedy ldy	q	o=1 t=5 o=6 d=6 y=19 ch=33 e=40 o=41 l=44 k=52 ch=66 e=73 d=73 y=86 l=89 d=89 y=102	102
+f114v.15	8	qotody cheol kchedy ldy	qo	t=4 o=5 d=5 y=18 ch=32 e=39 o=40 l=43 k=51	51

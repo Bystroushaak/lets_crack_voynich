@@ -1,0 +1,273 @@
+rule	g	o	d	h	word	relaxed	pointer	slot	possible
+pair	fixed	0	-1	905	1	4	1	1	ro rot
+pair	fixed	0	-1	905	1	4	1	2	ai aii
+pair	fixed	0	-1	905	1	4	1	3	yd yda
+pair	fixed	0	-1	905	1	4	1	4	ys ysy
+pair	fixed	0	-1	905	1	4	1	5	yt yty
+pair	fixed	0	-1	905	1	4	1	6	l ly lyt
+pair	fixed	0	-1	905	1	4	1	7	dd dda
+pair	fixed	0	-1	905	1	4	1	8	rd rdd
+pair	fixed	0	-1	905	1	4	1	9	s sa sar
+pair	fixed	0	-1	905	1	4	1	10	f fo fol
+pair	fixed	0	-1	905	1	4	1	11	sh sho shof
+pair	fixed	0	-1	905	1	4	1	12	am amsh
+pair	fixed	0	-1	905	1	4	1	13	rk rke
+pair	fixed	0	-1	905	1	4	1	14	of ofo
+pair	fixed	0	-1	905	1	4	1	15	de def
+pair	fixed	0	-1	905	1	4	1	16	e ey eyd
+pair	fixed	0	-1	905	1	4	1	17	os oso
+pair	fixed	0	-1	905	1	4	2	1	e ee eey
+pair	fixed	0	-1	905	1	4	2	2	ok oke
+pair	fixed	0	-1	905	1	4	2	3	v vr vro
+pair	fixed	0	-1	905	1	4	2	4	yv yvr
+pair	fixed	0	-1	905	1	4	2	5	r ro rod
+pair	fixed	0	-1	905	1	4	2	6	lk lka
+pair	fixed	0	-1	905	1	4	2	7	n nd nda
+pair	fixed	0	-1	905	1	4	2	8	ai aii
+pair	fixed	0	-1	905	1	4	2	9	op opa
+pair	fixed	0	-1	905	1	4	2	10	ar aro
+pair	fixed	0	-1	905	1	4	2	11	ch chch chchy
+pair	fixed	0	-1	905	1	4	2	12	t ty typ
+pair	fixed	0	-1	905	1	4	2	13	ls lso
+pair	fixed	0	-1	905	1	4	2	14	d dk dka
+pair	fixed	0	-1	905	1	4	2	15	sh shd shdy
+pair	fixed	0	-1	905	1	4	2	16	yd ydsh
+pair	fixed	0	-1	905	1	4	2	17	ot ote
+pair	fixed	0	-1	905	1	4	3	1	rs rsa
+pair	fixed	0	-1	905	1	4	3	2	e er ers
+pair	fixed	0	-1	905	1	4	3	3	ksh kshe
+pair	fixed	0	-1	905	1	4	3	4	oksh
+pair	fixed	0	-1	905	1	4	3	5	as aso
+pair	fixed	0	-1	905	1	4	3	6	dy dyd
+pair	fixed	0	-1	905	1	4	3	7	al ald
+pair	fixed	0	-1	905	1	4	3	8	sh shk shke
+pair	fixed	0	-1	905	1	4	3	9	l lsh lshk
+pair	fixed	0	-1	905	1	4	3	10	do dol
+pair	fixed	0	-1	905	1	4	3	11	oka
+pair	fixed	0	-1	905	1	4	3	12	ka kal
+pair	fixed	0	-1	905	1	4	3	13	ar aro
+pair	fixed	0	-1	905	1	4	3	14	q qo qok
+pair	fixed	0	-1	905	1	4	3	15	ra ram
+pair	fixed	0	-1	905	1	4	3	16	y yd yda
+pair	fixed	0	-1	905	1	4	3	17	ke kee
+pair	fixed	0	-1	905	1	4	4	1	sos
+pair	fixed	0	-1	905	1	4	4	2	m ms mso
+pair	fixed	0	-1	905	1	4	4	3	sl slm
+pair	fixed	0	-1	905	1	4	4	4	e ef efch
+pair	fixed	0	-1	905	1	4	4	5	d ds dso
+pair	fixed	0	-1	905	1	4	4	6	sod
+pair	fixed	0	-1	905	1	4	4	7	ke kee
+pair	fixed	0	-1	905	1	4	4	8	ro rok
+pair	fixed	0	-1	905	1	4	4	9	sa sar
+pair	fixed	0	-1	905	1	4	4	10	sv svs
+pair	fixed	0	-1	905	1	4	4	11	soe
+pair	fixed	0	-1	905	1	4	4	12	a al aly
+pair	fixed	0	-1	905	1	4	4	13	v vs vsa
+pair	fixed	0	-1	905	1	4	4	14	i in inv
+pair	fixed	0	-1	905	1	4	4	15	rs rsa
+pair	fixed	0	-1	905	1	4	4	16	sh she sher
+pair	fixed	0	-1	905	1	4	4	17	ksh kshe
+pair	fixed	2	-1	1471	0	3	1	1	ro rok
+pair	fixed	2	-1	1471	0	3	1	2	sar
+pair	fixed	2	-1	1471	0	3	1	3	sv svs
+pair	fixed	2	-1	1471	0	3	1	4	oe oeo
+pair	fixed	2	-1	1471	0	3	1	5	y ys yso
+pair	fixed	2	-1	1471	0	3	1	6	l ly lys
+pair	fixed	2	-1	1471	0	3	1	7	sal
+pair	fixed	2	-1	1471	0	3	1	8	v vs vsa
+pair	fixed	2	-1	1471	0	3	1	9	i ii iin
+pair	fixed	2	-1	1471	0	3	1	10	rs rsa
+pair	fixed	2	-1	1471	0	3	1	11	she sher
+pair	fixed	2	-1	1471	0	3	1	12	k ksh kshe
+pair	fixed	2	-1	1471	0	3	1	13	ok oksh
+pair	fixed	2	-1	1471	0	3	1	14	as aso
+pair	fixed	2	-1	1471	0	3	1	15	d dy dyd
+pair	fixed	2	-1	1471	0	3	1	16	al ald
+pair	fixed	2	-1	1471	0	3	1	17	shk shke
+pair	fixed	2	-1	1471	0	3	2	1	r rd rdd
+pair	fixed	2	-1	1471	0	3	2	2	a ar ard
+pair	fixed	2	-1	1471	0	3	2	3	ls lsa
+pair	fixed	2	-1	1471	0	3	2	4	of ofo
+pair	fixed	2	-1	1471	0	3	2	5	sh sho shof
+pair	fixed	2	-1	1471	0	3	2	6	m msh msho
+pair	fixed	2	-1	1471	0	3	2	7	k ke ked
+pair	fixed	2	-1	1471	0	3	2	8	or ork
+pair	fixed	2	-1	1471	0	3	2	9	f fo for
+pair	fixed	2	-1	1471	0	3	2	10	efo
+pair	fixed	2	-1	1471	0	3	2	11	y yd yde
+pair	fixed	2	-1	1471	0	3	2	12	ok oke
+pair	fixed	2	-1	1471	0	3	2	13	s so sos
+pair	fixed	2	-1	1471	0	3	2	14	lm lms
+pair	fixed	2	-1	1471	0	3	2	15	ee ees
+pair	fixed	2	-1	1471	0	3	2	16	efch
+pair	fixed	2	-1	1471	0	3	2	17	d ds dso
+pair	fixed	2	-1	1471	0	3	3	1	o op opa
+pair	fixed	2	-1	1471	0	3	3	2	rop
+pair	fixed	2	-1	1471	0	3	3	3	ya yar
+pair	fixed	2	-1	1471	0	3	3	4	ch chch chchy
+pair	fixed	2	-1	1471	0	3	3	5	yp ypch
+pair	fixed	2	-1	1471	0	3	3	6	s so sot
+pair	fixed	2	-1	1471	0	3	3	7	k ka kal
+pair	fixed	2	-1	1471	0	3	3	8	d dk dka
+pair	fixed	2	-1	1471	0	3	3	9	sh shd shdy
+pair	fixed	2	-1	1471	0	3	3	10	ydsh
+pair	fixed	2	-1	1471	0	3	3	11	t te tey
+pair	fixed	2	-1	1471	0	3	3	12	rot
+pair	fixed	2	-1	1471	0	3	3	13	a ai aii
+pair	fixed	2	-1	1471	0	3	3	14	yda
+pair	fixed	2	-1	1471	0	3	3	15	ys ysy
+pair	fixed	2	-1	1471	0	3	3	16	yt yty
+pair	fixed	2	-1	1471	0	3	3	17	l ly lyt
+pair	fixed	2	-1	1471	0	3	4	1	ld ldo
+pair	fixed	2	-1	1471	0	3	4	2	k ka kal
+pair	fixed	2	-1	1471	0	3	4	3	al alo
+pair	fixed	2	-1	1471	0	3	4	4	r ro rok
+pair	fixed	2	-1	1471	0	3	4	5	ar aro
+pair	fixed	2	-1	1471	0	3	4	6	q qo qok
+pair	fixed	2	-1	1471	0	3	4	7	am amq
+pair	fixed	2	-1	1471	0	3	4	8	dar
+pair	fixed	2	-1	1471	0	3	4	9	e ey eyd
+pair	fixed	2	-1	1471	0	3	4	10	ok oke
+pair	fixed	2	-1	1471	0	3	4	11	v vr vro
+pair	fixed	2	-1	1471	0	3	4	12	y yv yvr
+pair	fixed	2	-1	1471	0	3	4	13	od ody
+pair	fixed	2	-1	1471	0	3	4	14	lk lka
+pair	fixed	2	-1	1471	0	3	4	15	dal
+pair	fixed	2	-1	1471	0	3	4	16	i in ind
+pair	fixed	2	-1	1471	0	3	4	17	op opa
+clip	fixed	0	-1	3159	0	2	1	1	sar
+clip	fixed	0	-1	3159	0	2	1	2	v vs vsa
+clip	fixed	0	-1	3159	0	2	1	3	e eo eos
+clip	fixed	0	-1	3159	0	2	1	4	y ys yso
+clip	fixed	0	-1	3159	0	2	1	5	aly
+clip	fixed	0	-1	3159	0	2	1	6	sal
+clip	fixed	0	-1	3159	0	2	1	7	n nv nvs
+clip	fixed	0	-1	3159	0	2	1	8	ai aii
+clip	fixed	0	-1	3159	0	2	1	9	r rs rsa
+clip	fixed	0	-1	3159	0	2	1	10	sh she sher
+clip	fixed	0	-1	3159	0	2	1	11	ok oksh
+clip	fixed	0	-1	3159	0	2	1	12	da das
+clip	fixed	0	-1	3159	0	2	1	13	dy dyd
+clip	fixed	0	-1	3159	0	2	1	14	k ke kea
+clip	fixed	0	-1	3159	0	2	1	15	l lsh lshk
+clip	fixed	0	-1	3159	0	2	1	16	ol olsh
+clip	fixed	0	-1	3159	0	2	1	17	ald
+clip	fixed	0	-1	3159	0	2	2	1	ard
+clip	fixed	0	-1	3159	0	2	2	2	sa sar
+clip	fixed	0	-1	3159	0	2	2	3	of ofo
+clip	fixed	0	-1	3159	0	2	2	4	sh sho shof
+clip	fixed	0	-1	3159	0	2	2	5	m msh msho
+clip	fixed	0	-1	3159	0	2	2	6	r rk rke
+clip	fixed	0	-1	3159	0	2	2	7	or ork
+clip	fixed	0	-1	3159	0	2	2	8	f fo for
+clip	fixed	0	-1	3159	0	2	2	9	d de def
+clip	fixed	0	-1	3159	0	2	2	10	e ey eyd
+clip	fixed	0	-1	3159	0	2	2	11	sos
+clip	fixed	0	-1	3159	0	2	2	12	l lm lms
+clip	fixed	0	-1	3159	0	2	2	13	ch che chee
+clip	fixed	0	-1	3159	0	2	2	14	soe
+clip	fixed	0	-1	3159	0	2	2	15	od ods
+clip	fixed	0	-1	3159	0	2	2	16	k ke kee
+clip	fixed	0	-1	3159	0	2	2	17	aro
+clip	fixed	0	-1	3159	0	2	3	1	r ro rop
+clip	fixed	0	-1	3159	0	2	3	2	ar aro
+clip	fixed	0	-1	3159	0	2	3	3	ch chch chchy
+clip	fixed	0	-1	3159	0	2	3	4	t ty typ
+clip	fixed	0	-1	3159	0	2	3	5	so sot
+clip	fixed	0	-1	3159	0	2	3	6	k ka kal
+clip	fixed	0	-1	3159	0	2	3	7	dk dka
+clip	fixed	0	-1	3159	0	2	3	8	sh shd shdy
+clip	fixed	0	-1	3159	0	2	3	9	dsh dshd
+clip	fixed	0	-1	3159	0	2	3	10	o ot ote
+clip	fixed	0	-1	3159	0	2	3	11	ai aii
+clip	fixed	0	-1	3159	0	2	3	12	yd yda
+clip	fixed	0	-1	3159	0	2	3	13	ys ysy
+clip	fixed	0	-1	3159	0	2	3	14	yt yty
+clip	fixed	0	-1	3159	0	2	3	15	da dal
+clip	fixed	0	-1	3159	0	2	3	16	dd dda
+clip	fixed	0	-1	3159	0	2	3	17	sa sar
+clip	fixed	0	-1	3159	0	2	4	1	kal
+clip	fixed	0	-1	3159	0	2	4	2	l lo lok
+clip	fixed	0	-1	3159	0	2	4	3	oka
+clip	fixed	0	-1	3159	0	2	4	4	a ar aro
+clip	fixed	0	-1	3159	0	2	4	5	q qo qok
+clip	fixed	0	-1	3159	0	2	4	6	ra ram
+clip	fixed	0	-1	3159	0	2	4	7	d da dar
+clip	fixed	0	-1	3159	0	2	4	8	e ee eey
+clip	fixed	0	-1	3159	0	2	4	9	oke
+clip	fixed	0	-1	3159	0	2	4	10	v vr vro
+clip	fixed	0	-1	3159	0	2	4	11	od ody
+clip	fixed	0	-1	3159	0	2	4	12	kar
+clip	fixed	0	-1	3159	0	2	4	13	n nd nda
+clip	fixed	0	-1	3159	0	2	4	14	pa pai
+clip	fixed	0	-1	3159	0	2	4	15	ro rop
+clip	fixed	0	-1	3159	0	2	4	16	y ya yar
+clip	fixed	0	-1	3159	0	2	4	17	pch pchch
+clip	follow	3	1	1079	1	3	1	1	am amq
+clip	follow	3	1	1079	1	3	1	2	ara
+clip	follow	3	1	1079	1	3	1	3	dar
+clip	follow	3	1	1079	1	3	1	4	e ee eey
+clip	follow	3	1	1079	1	3	1	5	ok oke
+clip	follow	3	1	1079	1	3	1	6	r ro rok
+clip	follow	3	1	1079	1	3	1	7	v vr vro
+clip	follow	3	1	1079	1	3	1	8	dy dyv
+clip	follow	3	1	1079	1	3	1	9	k ka kar
+clip	follow	3	1	1079	1	3	1	10	dal
+clip	follow	3	1	1079	1	3	1	11	i ii iin
+clip	follow	3	1	1079	1	3	1	12	op opa
+clip	follow	3	1	1079	1	3	1	13	aro
+clip	follow	3	1	1079	1	3	1	14	ch chy chya
+clip	follow	3	1	1079	1	3	1	15	y yp ypch
+clip	follow	3	1	1079	1	3	1	16	ot oty
+clip	follow	3	1	1079	1	3	1	17	l ls lso
+clip	follow	3	1	1079	1	3	2	1	q qo qok
+clip	follow	3	1	1079	1	3	2	2	m mq mqo
+clip	follow	3	1	1079	1	3	2	3	ar ara
+clip	follow	3	1	1079	1	3	2	4	yd yda
+clip	follow	3	1	1079	1	3	2	5	ok oke
+clip	follow	3	1	1079	1	3	2	6	rok
+clip	follow	3	1	1079	1	3	2	7	v vr vro
+clip	follow	3	1	1079	1	3	2	8	od ody
+clip	follow	3	1	1079	1	3	2	9	k ka kar
+clip	follow	3	1	1079	1	3	2	10	da dal
+clip	follow	3	1	1079	1	3	2	11	ai aii
+clip	follow	3	1	1079	1	3	2	12	rop
+clip	follow	3	1	1079	1	3	2	13	ya yar
+clip	follow	3	1	1079	1	3	2	14	p pch pchch
+clip	follow	3	1	1079	1	3	2	15	ot oty
+clip	follow	3	1	1079	1	3	2	16	al als
+clip	follow	3	1	1079	1	3	2	17	dk dka
+clip	follow	3	1	1079	1	3	3	1	ra ram
+clip	follow	3	1	1079	1	3	3	2	da dar
+clip	follow	3	1	1079	1	3	3	3	e ee eey
+clip	follow	3	1	1079	1	3	3	4	ok oke
+clip	follow	3	1	1079	1	3	3	5	rok
+clip	follow	3	1	1079	1	3	3	6	y yv yvr
+clip	follow	3	1	1079	1	3	3	7	rod
+clip	follow	3	1	1079	1	3	3	8	kar
+clip	follow	3	1	1079	1	3	3	9	al alk
+clip	follow	3	1	1079	1	3	3	10	i in ind
+clip	follow	3	1	1079	1	3	3	11	pa pai
+clip	follow	3	1	1079	1	3	3	12	rop
+clip	follow	3	1	1079	1	3	3	13	ar aro
+clip	follow	3	1	1079	1	3	3	14	pch pchch
+clip	follow	3	1	1079	1	3	3	15	ot oty
+clip	follow	3	1	1079	1	3	3	16	kal
+clip	follow	3	1	1079	1	3	3	17	dk dka
+clip	follow	3	1	1079	1	3	4	1	e ey eyd
+clip	follow	3	1	1079	1	3	4	2	ok oke
+clip	follow	3	1	1079	1	3	4	3	rok
+clip	follow	3	1	1079	1	3	4	4	v vr vro
+clip	follow	3	1	1079	1	3	4	5	od ody
+clip	follow	3	1	1079	1	3	4	6	kar
+clip	follow	3	1	1079	1	3	4	7	da dal
+clip	follow	3	1	1079	1	3	4	8	n nd nda
+clip	follow	3	1	1079	1	3	4	9	pa pai
+clip	follow	3	1	1079	1	3	4	10	rop
+clip	follow	3	1	1079	1	3	4	11	a ar aro
+clip	follow	3	1	1079	1	3	4	12	ch chy chya
+clip	follow	3	1	1079	1	3	4	13	pch pchch
+clip	follow	3	1	1079	1	3	4	14	ot oty
+clip	follow	3	1	1079	1	3	4	15	kal
+clip	follow	3	1	1079	1	3	4	16	dk dka
+clip	follow	3	1	1079	1	3	4	17	sh shd shdy

@@ -1,0 +1,11 @@
+test	pattern	starts
+YY	demrdem	66
+YYY	demrdemrdem	66
+YXY	demramrdem	66
+YYX	demrdemram	66
+XXYYX	cuedamhdemrdemram	58
+XXYYX	amramrdemrdemram	4
+XXYYX	abedamhdemrdemram	4
+line	cuedamhdemrdemrambm	58
+line	amramrdemrdemrambm	4
+line	abedamhdemrdemrambm	4

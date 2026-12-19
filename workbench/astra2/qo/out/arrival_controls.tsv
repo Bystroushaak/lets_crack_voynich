@@ -1,0 +1,13 @@
+policy	metric	actual	deals	median	low	high	le	ge
+k	minorities	183	199	195	170	225	27	174
+k	fixed_start_min	4	199	3	2	4	199	51
+k	conflicting_lines	11	199	5	0	12	197	2
+k	per_line_min	3	199	2	1	3	199	17
+k_ar	minorities	198	199	208	182	234	42	162
+k_ar	fixed_start_min	6	199	4	3	6	199	2
+k_ar	conflicting_lines	12	199	6	0	12	199	2
+k_ar	per_line_min	3	199	2	1	3	199	18
+k_t	minorities	200	199	211	185	241	43	163
+k_t	fixed_start_min	5	199	4	4	7	191	94
+k_t	conflicting_lines	12	199	6	0	12	199	2
+k_t	per_line_min	3	199	2	1	3	199	22

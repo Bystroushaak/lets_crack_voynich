@@ -1,0 +1,12 @@
+words	residues	universal	home	checked
+sucuse	203	1	19	1
+iuscumf	17654	1	19	1
+detur	9304	1	19	1
+sucuse iuscumf	27	1	32	2
+sucuse detur	33	1	19	1
+iuscumf detur	24979	1	19	1
+sucuse iuscumf detur	0	0	0	68
+sucuse iuscumf d	32	1	32	2
+sucuse iuscumf de	6	1	6	8
+sucuse iuscumf det	25	1	6	8
+sucuse iuscumf detu	0	0	0	68

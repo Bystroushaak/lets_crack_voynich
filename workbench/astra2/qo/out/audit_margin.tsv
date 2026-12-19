@@ -1,0 +1,15 @@
+case	variant	home	line	outer_class	source	matched	printed	steps	next_input	next_output
+1	1	11	7	4	acalidaestetsic				a	s
+1	1	11	15	2	ndietdiaforetic	n	o	n12/o/3	d	r
+1	1	11	15	2	ndietdiaforetic	n	or	n12/or/3	d	o
+1	2	11	7	4	acalidaestetsic				a	s
+1	2	11	15	11	ndietdiaforetic	n	o	n12/o/12	d	r
+1	2	11	15	11	ndietdiaforetic	n	or	n12/or/12	d	o
+2	1	6	7	5	egosumdamihiint	eg	sk	e7/s/6 g1/k/1	o	a
+2	1	6	15	7	moriamurnonsicd	m	o	m4/o/5	o	r
+2	1	6	15	7	moriamurnonsicd	m	o	m6/o/7	o	r
+2	1	6	15	7	moriamurnonsicd	m	o	m9/o/10	o	r
+2	1	6	15	7	moriamurnonsicd	m	o	m12/o/13	o	r
+2	1	6	15	7	moriamurnonsicd	m	or	m12/or/13	o	o
+3	1	6	7	5	egosumdamihiint	eg	sk	e7/s/6 g1/k/1	o	a
+3	1	6	15	5	oriamurnonsicdo				o	o

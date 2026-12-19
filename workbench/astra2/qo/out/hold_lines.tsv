@@ -1,0 +1,63 @@
+sample	mode	line	words
+zl_even	letter	f108r.13	ykeey raiin ar ail odaiin
+zl_even	marker	f108r.13	ykeey raiin ar ail odaiin
+zl_even	bare	f108r.13	ykeey raiin ar ail odaiin
+zl_even	seam	f108r.13	ykeey raiin ar ail odaiin
+zl_even	opposite	f108r.13	ykeey raiin ar ail odaiin
+zl_even_fine	letter	f108r.13	ykeey raiin ar ail odaiin
+zl_even_fine	marker	f108r.13	ykeey raiin ar ail odaiin
+zl_even_fine	bare	f108r.13	ykeey raiin ar ail odaiin
+zl_even_fine	seam	f108r.13	ykeey raiin ar ail odaiin
+zl_even_fine	opposite	f108r.13	ykeey raiin ar ail odaiin
+zl_odd	letter	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd	letter	f67r2.21	sain am ar
+zl_odd	letter	f75r.47	sal okeedy
+zl_odd	marker	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd	marker	f67r2.21	sain am ar
+zl_odd	bare	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd	bare	f67r2.21	sain am ar
+zl_odd	bare	f75r.47	sal okeedy
+zl_odd	seam	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd	seam	f67r2.21	sain am ar
+zl_odd	seam	f75r.47	sal okeedy
+zl_odd	opposite	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd	opposite	f67r2.21	sain am ar
+zl_odd_fine	letter	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd_fine	letter	f67r2.21	sain am ar
+zl_odd_fine	letter	f75r.47	sal okeedy
+zl_odd_fine	marker	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd_fine	marker	f67r2.21	sain am ar
+zl_odd_fine	bare	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd_fine	bare	f67r2.21	sain am ar
+zl_odd_fine	bare	f75r.47	sal okeedy
+zl_odd_fine	seam	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd_fine	seam	f67r2.21	sain am ar
+zl_odd_fine	seam	f75r.47	sal okeedy
+zl_odd_fine	opposite	f35v.12	dchaiin d aiin d aiin dal s
+zl_odd_fine	opposite	f67r2.21	sain am ar
+it_even	letter	f108r.13	ykeey raiin ar ail odaiin
+it_even	marker	f108r.13	ykeey raiin ar ail odaiin
+it_even	bare	f108r.13	ykeey raiin ar ail odaiin
+it_even	seam	f108r.13	ykeey raiin ar ail odaiin
+it_even	opposite	f108r.13	ykeey raiin ar ail odaiin
+it_even_fine	letter	f108r.13	ykeey raiin ar ail odaiin
+it_even_fine	marker	f108r.13	ykeey raiin ar ail odaiin
+it_even_fine	bare	f108r.13	ykeey raiin ar ail odaiin
+it_even_fine	seam	f108r.13	ykeey raiin ar ail odaiin
+it_even_fine	opposite	f108r.13	ykeey raiin ar ail odaiin
+it_odd	letter	f35v.12	dchaiin daiin daiin dal s
+it_odd	letter	f75r.47	sal okeedy
+it_odd	marker	f35v.12	dchaiin daiin daiin dal s
+it_odd	bare	f35v.12	dchaiin daiin daiin dal s
+it_odd	bare	f75r.47	sal okeedy
+it_odd	seam	f35v.12	dchaiin daiin daiin dal s
+it_odd	seam	f75r.47	sal okeedy
+it_odd	opposite	f35v.12	dchaiin daiin daiin dal s
+it_odd_fine	letter	f35v.12	dchaiin daiin daiin dal s
+it_odd_fine	letter	f75r.47	sal okeedy
+it_odd_fine	marker	f35v.12	dchaiin daiin daiin dal s
+it_odd_fine	bare	f35v.12	dchaiin daiin daiin dal s
+it_odd_fine	bare	f75r.47	sal okeedy
+it_odd_fine	seam	f35v.12	dchaiin daiin daiin dal s
+it_odd_fine	seam	f75r.47	sal okeedy
+it_odd_fine	opposite	f35v.12	dchaiin daiin daiin dal s

@@ -1,0 +1,34 @@
+sample	policy	first	settings	starts
+zl	qo	qo	1	f3r.12.2
+zl	k	qo	3	f79v.12.4 f115r.5.6 f77r.12.2
+zl	k	qok	4	f41r.10.6 f111r.29.10 f75r.42.3 f77r.20.3
+zl	k_ar	qo	3	f10r.11.2 f58v.32.2 f79r.9.7
+zl	k_ar	qok	6	f75r.38.1 f77r.19.4 f77r.29.3 f75r.42.3 f77r.20.3 f77r.19.5
+zl	k_ar	qokar	2	f58v.32.3 f85r2.10.4
+zl	k_t	qo	3	f5r.6.4 f102v2.37.7 f112v.19.5
+zl	k_t	qok	6	f79v.12.3 f83r.7.8 f111r.29.11 f75r.37.4 f75r.42.2 f77r.13.8
+zl	k_t	qot	4	f79v.12.4 f115r.5.6 f77r.12.2 f77r.17.1
+zl	ar	qo	3	f75r.38.1 f77r.19.4 f77r.19.5
+zl	ar	qokar	1	f58v.32.3
+agreement	qo	qo	1	f3r.13.1
+agreement	k	qo	3	f79v.12.4 f115r.5.6 f77r.12.2
+agreement	k	qok	4	f76r.16.8 f108v.40.5 f75r.38.1 f77r.29.3
+agreement	k_ar	qo	3	f10v.6.4 f58v.32.2 f79r.9.7
+agreement	k_ar	qok	6	f76r.16.8 f108v.40.5 f75r.38.1 f77r.19.4 f77r.29.3 f77r.19.5
+agreement	k_ar	qokar	2	f58v.32.3 f85r2.10.4
+agreement	k_t	qo	3	f51r.9.6 f79r.29.3 f105r.6.5
+agreement	k_t	qok	5	f76r.16.8 f108v.40.5 f75r.38.1 f77r.29.3 f76r.6.2
+agreement	k_t	qot	4	f79v.12.4 f115r.5.6 f77r.12.2 f77r.17.1
+agreement	ar	qo	3	f75r.38.1 f77r.19.4 f77r.19.5
+agreement	ar	qokar	1	f58v.32.3
+it	qo	qo	1	f3r.12.2
+it	k	qo	3	f79v.12.4 f115r.5.6 f77r.12.2
+it	k	qok	4	f41r.10.7 f111r.29.10 f76r.16.8 f108v.40.5
+it	k_ar	qo	3	f10r.11.3 f58v.32.2 f79r.9.7
+it	k_ar	qok	6	f75r.38.1 f77r.19.4 f77r.29.3 f76r.16.8 f108v.40.5 f75v.47.8
+it	k_ar	qokar	2	f58v.32.3 f85r2.10.4
+it	k_t	qo	3	f5r.6.4 f102v2.37.7 f112v.19.4
+it	k_t	qok	6	f79v.12.3 f83r.7.7 f111r.29.11 f78v.13.3 f84v.30.4 f77r.13.7
+it	k_t	qot	4	f79v.12.4 f115r.5.6 f77r.12.2 f77r.17.1
+it	ar	qo	3	f75r.38.1 f77r.19.4 f75v.47.8
+it	ar	qokar	1	f58v.32.3

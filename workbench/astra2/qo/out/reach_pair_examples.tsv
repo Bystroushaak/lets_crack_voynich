@@ -1,0 +1,1652 @@
+rule	kind	offset	d	tenths	mode	test	words	trace	omit_start	omit_end
+pair	fixed	0	1	161	literal	next	qofol shol	4.15=q 1.1=of 2.13=ol 2.14=sho 3.9=l	0	0
+pair	fixed	0	1	161	merged	next	qofol shol	4.15=q 1.1=of 2.13=ol 2.14=sho 3.9=l	0	0
+pair	fixed	0	1	162	literal	next	qofol shol	4.15=q 1.1=of 2.13=ol 2.14=sho 3.9=l	0	0
+pair	fixed	0	1	162	merged	next	qofol shol	4.15=q 1.1=of 2.13=ol 2.14=sho 3.9=l	0	0
+pair	fixed	0	1	363	literal	next	qofol shol	3.5=q 4.9=o 1.11=f 2.17=o 3.12=l 1.1=sho 2.13=ly	0	1
+pair	fixed	0	1	363	merged	next	qofol shol	3.5=q 4.9=o 1.11=f 2.17=o 3.12=l 1.1=sho 2.13=ly	0	1
+pair	fixed	0	1	434	literal	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	434	merged	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	435	literal	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	435	merged	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	436	literal	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	436	merged	next	qofol shol	3.6=q 4.10=o 1.1=fol 1.2=sho 2.5=lso	0	2
+pair	fixed	0	1	637	literal	next	qofol shol	3.10=q 4.13=o 1.5=fol 1.6=sho 2.1=lk	0	1
+pair	fixed	0	1	637	merged	next	qofol shol	3.10=q 4.13=o 1.5=fol 1.6=sho 2.1=lk	0	1
+pair	fixed	0	1	1034	literal	next	qofol shol	3.16=q 4.12=o 1.12=fol 1.13=sho 2.15=l	0	0
+pair	fixed	0	1	1034	merged	next	qofol shol	3.16=q 4.12=o 1.12=fol 1.13=sho 2.15=l	0	0
+pair	fixed	0	1	1907	literal	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1907	merged	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1908	literal	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1908	merged	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1909	literal	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1909	merged	next	qofol shol	2.16=mq 3.1=ofo 4.7=l 1.16=sh 2.11=ol	1	0
+pair	fixed	0	1	1978	literal	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1978	merged	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1979	literal	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1979	merged	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1980	literal	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1980	merged	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1981	literal	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1981	merged	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1982	literal	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	1982	merged	next	qofol shol	2.17=q 3.12=o 4.12=fol 1.17=sh 2.12=ol	0	0
+pair	fixed	0	1	2376	literal	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2376	merged	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2377	literal	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2377	merged	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2378	literal	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2378	merged	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+pair	fixed	0	1	2665	literal	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2665	merged	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2666	literal	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2666	merged	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2667	literal	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2667	merged	next	qofol shol	1.13=mqo 2.5=f 3.10=ol 2.17=sh 3.10=ol	1	0
+pair	fixed	0	1	2731	literal	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 3.12=sho 4.12=l	1	0
+pair	fixed	0	1	2731	merged	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 3.12=sho 4.12=l	1	0
+pair	fixed	0	1	2732	literal	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2732	merged	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2733	literal	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2733	merged	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2734	literal	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2734	merged	next	qofol shol	1.14=mqo 2.6=f 3.11=ol 4.14=sh 1.9=ol	1	0
+pair	fixed	0	1	2800	literal	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2800	merged	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2801	literal	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2801	merged	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2802	literal	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2802	merged	next	qofol shol	1.15=mq 2.1=of 3.12=ol 4.15=sh 1.10=ol	1	0
+pair	fixed	0	1	2862	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2862	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2863	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2863	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2864	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2864	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2865	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2865	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2866	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2866	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2867	literal	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2867	merged	next	qofol shol	1.16=mqo 2.2=f 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	0	1	2901	literal	next	qofol shol	1.17=amq 2.3=ofo 3.13=l 3.15=sho 4.8=l	2	0
+pair	fixed	0	1	2901	merged	next	qofol shol	1.17=amq 2.3=ofo 3.13=l 3.15=sho 4.8=l	2	0
+pair	fixed	0	1	2902	literal	next	qofol shol	1.17=mq 2.3=ofo 3.13=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2902	merged	next	qofol shol	1.17=mq 2.3=ofo 3.13=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2903	literal	next	qofol shol	1.17=mq 2.3=ofo 3.13=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2903	merged	next	qofol shol	1.17=mq 2.3=ofo 3.13=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2904	literal	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2904	merged	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2905	literal	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2905	merged	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2906	literal	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2906	merged	next	qofol shol	1.17=mq 2.3=of 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2907	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2907	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2908	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2908	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2909	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2909	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2910	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2910	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2911	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2911	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 3.15=sho 4.8=l	1	0
+pair	fixed	0	1	2912	literal	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 4.17=sh 1.12=ol	1	0
+pair	fixed	0	1	2912	merged	next	qofol shol	1.17=mqo 2.3=f 3.14=o 4.8=l 4.17=sh 1.12=ol	1	0
+pair	fixed	0	1	2922	literal	next	qofol shol	1.17=mqo 2.3=fo 3.11=l 4.17=sh 1.12=ol	1	0
+pair	fixed	0	1	2922	merged	next	qofol shol	1.17=mqo 2.3=fo 3.11=l 4.17=sh 1.12=ol	1	0
+pair	fixed	0	1	3218	merged	prev	daiin qopchypcho	4.8=da 1.9=iin 4.6=q 1.12=o 2.14=fch 3.5=ypch 4.4=o	0	0
+pair	fixed	0	1	3449	literal	next	qofol shol	4.10=q 1.5=o 2.13=fo 3.3=l 1.14=sh 2.8=ol	0	0
+pair	fixed	0	1	3449	merged	next	qofol shol	4.10=q 1.5=o 2.13=fo 3.3=l 1.14=sh 2.8=ol	0	0
+pair	fixed	0	1	3500	literal	next	qofol shol	4.11=q 1.6=o 2.13=fo 3.4=l 1.15=sh 2.9=ol	0	0
+pair	fixed	0	1	3500	merged	next	qofol shol	4.11=q 1.6=o 2.13=fo 3.4=l 1.15=sh 2.9=ol	0	0
+pair	fixed	0	1	3501	literal	next	qofol shol	4.11=q 1.6=o 2.13=fo 3.4=l 1.15=sh 2.9=ol	0	0
+pair	fixed	0	1	3501	merged	next	qofol shol	4.11=q 1.6=o 2.13=fo 3.4=l 1.15=sh 2.9=ol	0	0
+pair	fixed	0	-1	161	merged	next	qofol shol	4.15=q 3.11=op 2.13=ol 2.14=sho 1.6=lm	0	1
+pair	fixed	0	-1	162	merged	next	qofol shol	4.15=qo 3.11=p 2.13=ol 2.14=sho 1.6=lm	0	1
+pair	fixed	0	-1	310	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	310	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	311	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	311	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	312	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	312	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	313	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	313	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	314	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	314	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	315	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	315	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	316	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	316	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	317	literal	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	317	merged	next	qofol shol	3.4=q 2.16=ofo 1.9=l 2.17=sho 1.9=l	0	0
+pair	fixed	0	-1	363	literal	next	qofol shol	3.5=q 2.17=ofo 1.10=l 1.1=sho 4.2=ly	0	1
+pair	fixed	0	-1	363	merged	next	qofol shol	3.5=q 2.17=ofo 1.10=l 1.1=sho 4.2=ly	0	1
+pair	fixed	0	-1	434	literal	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	434	merged	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	435	literal	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	435	merged	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	436	literal	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	436	merged	next	qofol shol	3.6=q 2.4=o 1.1=fol 1.2=sho 4.12=ld	0	1
+pair	fixed	0	-1	438	merged	next	qofol shol	3.6=qo 2.3=p 1.1=ol 1.3=sho 4.14=lsh	0	2
+pair	fixed	0	-1	637	literal	next	qofol shol	3.10=q 2.8=o 1.5=fol 1.6=sho 4.7=ly	0	1
+pair	fixed	0	-1	637	merged	next	qofol shol	3.10=q 2.8=o 1.5=fol 1.6=sho 4.7=ly	0	1
+pair	fixed	0	-1	652	merged	next	qofol shol	3.10=q 2.4=op 1.5=ol 2.11=sh 1.5=ol	0	0
+pair	fixed	0	-1	654	merged	next	qofol shol	3.10=q 2.4=op 1.5=ol 2.11=sh 1.5=ol	0	0
+pair	fixed	0	-1	809	merged	next	qofol shol	3.13=mq 2.7=op 1.8=ol 3.6=sh 2.7=o 1.4=ly	1	1
+pair	fixed	0	-1	993	merged	next	qofol shol	3.16=mqo 2.10=p 1.11=ol 1.12=sho 4.4=lm	1	1
+pair	fixed	0	-1	995	merged	next	qofol shol	3.16=mqo 2.10=p 1.11=ol 1.12=sho 4.4=lm	1	1
+pair	fixed	0	-1	996	merged	next	qofol shol	3.16=mqo 2.10=p 1.11=ol 1.12=sho 4.4=lm	1	1
+pair	fixed	0	-1	1034	literal	next	qofol shol	2.1=mqo 1.12=fol 1.13=sho 4.5=l	1	0
+pair	fixed	0	-1	1034	merged	next	qofol shol	2.1=mqo 1.12=fol 1.13=sho 4.5=l	1	0
+pair	fixed	0	-1	1035	literal	next	qofol shol	2.1=mqo 1.12=fol 1.13=sho 4.5=l	1	0
+pair	fixed	0	-1	1035	merged	next	qofol shol	2.1=mqo 1.12=fol 1.13=sho 4.5=l	1	0
+pair	fixed	0	-1	1386	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1387	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1388	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1389	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1390	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1391	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1392	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+pair	fixed	0	-1	1471	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1471	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1472	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1472	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1473	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1473	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1474	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1474	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1475	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1475	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1476	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1476	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1477	literal	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1477	merged	next	qofol shol	2.9=q 1.11=o 4.3=fol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1478	merged	next	qofol shol	2.9=qo 1.1=p 4.3=ol 3.17=sh 2.3=ol	0	0
+pair	fixed	0	-1	1479	merged	next	qofol shol	2.9=qo 1.1=p 4.3=ol 4.4=sho 3.8=ly	0	1
+pair	fixed	0	-1	1480	merged	next	qofol shol	2.9=qo 1.1=p 4.3=ol 4.4=sho 3.8=ly	0	1
+pair	fixed	0	-1	1481	merged	next	qofol shol	2.9=qo 1.1=p 4.3=ol 4.4=sho 3.8=ly	0	1
+pair	fixed	0	-1	1482	merged	next	qofol shol	2.9=qo 1.1=p 4.3=ol 4.4=sho 3.8=ly	0	1
+pair	fixed	0	-1	1678	merged	next	qofol shol	2.12=qo 1.5=p 4.7=o 3.2=l 4.8=sho 3.2=l	0	0
+pair	fixed	0	-1	1679	merged	next	qofol shol	2.12=qo 1.5=p 4.7=o 3.2=l 4.8=sho 3.2=l	0	0
+pair	fixed	0	-1	1680	merged	next	qofol shol	2.12=qo 1.5=p 4.11=o 3.2=l 4.8=sho 3.2=l	0	0
+pair	fixed	0	-1	1971	literal	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1971	merged	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1972	literal	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1972	merged	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1973	literal	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1973	merged	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1974	literal	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1974	merged	next	qofol shol	1.1=amq 4.12=ofo 3.16=l 4.13=sho 3.16=l	2	0
+pair	fixed	0	-1	1979	literal	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1979	merged	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1980	literal	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1980	merged	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1981	literal	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1981	merged	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1982	literal	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	1982	merged	next	qofol shol	1.1=mqo 4.12=fol 4.13=sho 3.16=l	1	0
+pair	fixed	0	-1	2029	literal	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2029	merged	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2030	literal	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2030	merged	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2031	literal	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2031	merged	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2032	literal	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2032	merged	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+pair	fixed	0	-1	2036	literal	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2036	merged	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2037	literal	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2037	merged	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2038	literal	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2038	merged	next	qofol shol	1.2=mq 4.13=ofo 3.17=l 4.14=sho 3.17=l	1	0
+pair	fixed	0	-1	2217	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2217	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2218	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2218	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2219	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2219	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2220	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2220	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2221	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2221	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2222	literal	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2222	merged	next	qofol shol	1.5=q 4.16=ofo 3.1=l 3.3=sh 2.16=ol	0	0
+pair	fixed	0	-1	2285	literal	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2285	merged	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2286	literal	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2286	merged	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2287	literal	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2287	merged	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2288	literal	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2288	merged	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2289	literal	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2289	merged	next	qofol shol	1.6=q 4.17=of 3.3=ol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2290	literal	next	qofol shol	1.6=qo 4.17=fol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2290	merged	next	qofol shol	1.6=qo 4.17=fol 3.4=sh 2.17=ol	0	0
+pair	fixed	0	-1	2376	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 2.17=sh 1.2=ol	0	0
+pair	fixed	0	-1	2376	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 2.17=sh 1.2=ol	0	0
+pair	fixed	0	-1	2377	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 2.17=sh 1.2=ol	0	0
+pair	fixed	0	-1	2377	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 2.17=sh 1.2=ol	0	0
+pair	fixed	0	-1	2378	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2378	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2379	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2379	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2380	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2380	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2381	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2381	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+pair	fixed	0	-1	2420	literal	next	qofol shol	1.9=q 4.11=o 3.11=fo 2.9=l 2.13=sh 1.3=ol	0	0
+pair	fixed	0	-1	2420	merged	next	qofol shol	1.9=q 4.11=o 3.11=fo 2.9=l 2.13=sh 1.3=ol	0	0
+pair	fixed	0	-1	2596	merged	next	qofol shol	1.12=mq 4.5=op 3.9=ol 2.16=sh 1.6=ol	1	0
+pair	fixed	0	-1	2662	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2663	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2664	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2665	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2666	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2667	merged	next	qofol shol	1.13=mq 4.6=op 3.10=ol 2.17=sh 1.8=ol	1	0
+pair	fixed	0	-1	2732	merged	next	qofol shol	1.14=mqo 4.7=p 3.11=ol 4.14=sh 3.11=ol	1	0
+pair	fixed	0	-1	2733	merged	next	qofol shol	1.14=mqo 4.7=p 3.11=ol 4.14=sh 3.11=ol	1	0
+pair	fixed	0	-1	2734	merged	next	qofol shol	1.14=mqo 4.7=p 3.11=ol 4.14=sh 3.11=ol	1	0
+pair	fixed	0	-1	2800	merged	next	qofol shol	1.15=mq 4.9=op 3.12=ol 4.15=sh 3.12=ol	1	0
+pair	fixed	0	-1	2801	merged	next	qofol shol	1.15=mq 4.9=op 3.12=ol 4.15=sh 3.12=ol	1	0
+pair	fixed	0	-1	2802	merged	next	qofol shol	1.15=mq 4.9=op 3.12=ol 4.15=sh 3.12=ol	1	0
+pair	fixed	0	-1	2863	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	0	-1	2864	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	0	-1	2865	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	0	-1	2866	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	0	-1	2867	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	0	-1	2868	merged	next	qofol shol	1.16=mq 4.10=op 3.13=ol 3.14=sho 2.7=lm	1	1
+pair	fixed	0	-1	2903	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2903	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2904	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2904	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2905	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2905	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2906	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2906	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2907	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2907	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2908	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2908	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2909	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2909	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2910	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2910	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2911	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2911	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2912	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2912	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2913	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2913	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+pair	fixed	0	-1	2933	merged	next	qofol shol	1.17=q 4.11=op 3.14=ol 3.15=sho 2.17=l	0	0
+pair	fixed	0	-1	2934	merged	next	qofol shol	1.17=q 4.11=op 3.14=ol 3.15=sho 2.17=l	0	0
+pair	fixed	0	-1	2935	merged	next	qofol shol	1.17=q 4.11=op 3.14=ol 3.15=sho 2.17=l	0	0
+pair	fixed	0	-1	2936	merged	next	qofol shol	1.17=q 4.11=op 3.14=ol 3.15=sho 2.17=l	0	0
+pair	fixed	0	-1	2956	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2956	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2960	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2960	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2961	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2961	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2962	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2962	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2963	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2963	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+pair	fixed	0	-1	2964	literal	next	qofol shol	4.1=q 3.15=o 2.4=fo 1.12=lsh 4.5=o 3.14=l	0	0
+pair	fixed	0	-1	2964	merged	next	qofol shol	4.1=q 3.15=o 2.4=fo 1.12=lsh 4.5=o 3.14=l	0	0
+pair	fixed	0	-1	2965	literal	next	qofol shol	4.1=q 3.15=o 2.4=fo 1.12=lsh 4.5=o 3.14=l	0	0
+pair	fixed	0	-1	2965	merged	next	qofol shol	4.1=q 3.15=o 2.4=fo 1.12=lsh 4.5=o 3.14=l	0	0
+pair	fixed	0	-1	2986	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+pair	fixed	0	-1	2986	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+pair	fixed	0	-1	3218	merged	prev	daiin qopchypcho	2.1=dda 1.9=iin 4.6=q 3.11=o 2.14=fch 1.5=y 4.15=p 3.4=ch 2.4=of	1	1
+pair	fixed	0	-1	3219	literal	prev	daiin qopchypcho	2.1=dda 1.9=iin 4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of	1	1
+pair	fixed	0	-1	3219	merged	prev	daiin qopchypcho	2.1=dda 1.9=iin 4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of	1	1
+pair	fixed	0	-1	3220	literal	prev	daiin qopchypcho	2.1=dda 1.9=iin 4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of	1	1
+pair	fixed	0	-1	3220	merged	prev	daiin qopchypcho	2.1=dda 1.9=iin 4.6=qo 3.1=p 2.14=ch 1.5=y 4.15=p 3.4=ch 2.4=of	1	1
+pair	fixed	0	-1	3372	literal	next	qofol shol	4.9=q 3.13=o 2.11=fo 1.9=l 1.13=sh 4.3=ol	0	0
+pair	fixed	0	-1	3372	merged	next	qofol shol	4.9=q 3.13=o 2.11=fo 1.9=l 1.13=sh 4.3=ol	0	0
+pair	fixed	0	-1	3373	literal	next	qofol shol	4.9=q 3.13=o 2.11=fo 1.9=l 1.13=sh 4.3=ol	0	0
+pair	fixed	0	-1	3373	merged	next	qofol shol	4.9=q 3.13=o 2.11=fo 1.9=l 1.13=sh 4.3=ol	0	0
+pair	fixed	0	-1	3449	literal	next	qofol shol	4.10=q 3.10=o 2.13=fo 1.10=l 1.14=sh 4.5=ol	0	0
+pair	fixed	0	-1	3449	merged	next	qofol shol	4.10=qo 3.9=p 2.8=ol 1.14=sh 4.5=ol	0	0
+pair	fixed	0	-1	3500	literal	next	qofol shol	4.11=q 3.15=o 2.13=fo 1.1=l 2.10=sho 1.1=l	0	0
+pair	fixed	0	-1	3500	merged	next	qofol shol	4.11=qo 3.10=p 2.9=ol 2.10=sho 1.1=l	0	0
+pair	fixed	0	-1	3501	merged	next	qofol shol	4.11=qo 3.10=p 2.9=ol 2.10=sho 1.1=l	0	0
+pair	fixed	1	1	156	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	156	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	157	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	157	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	158	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	158	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	159	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	159	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	160	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	160	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	161	literal	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	161	merged	next	qofol shol	1.16=mqo 2.1=f 3.13=ol 3.14=sho 4.6=l	1	0
+pair	fixed	1	1	162	literal	next	qofol shol	1.16=mq 2.1=of 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	1	1	162	merged	next	qofol shol	1.16=mq 2.1=of 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	1	1	163	literal	next	qofol shol	1.16=mq 2.1=of 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	1	1	163	merged	next	qofol shol	1.16=mq 2.1=of 3.13=ol 4.16=sh 1.11=ol	1	0
+pair	fixed	1	1	216	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	216	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	217	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	217	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	218	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	218	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	219	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	219	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	220	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	220	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	221	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	221	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	222	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	222	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	223	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	223	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	224	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	224	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	225	literal	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	225	merged	next	qofol shol	1.17=mq 2.2=ofo 3.10=l 4.17=sh 1.12=ol	1	0
+pair	fixed	1	1	234	literal	next	qofol shol	1.17=qo 2.2=f 3.14=ol 3.15=sho 4.8=lk	0	1
+pair	fixed	1	1	234	merged	next	qofol shol	1.17=qo 2.2=f 3.14=ol 3.15=sho 4.8=lk	0	1
+pair	fixed	1	1	235	literal	next	qofol shol	1.17=qo 2.2=f 3.14=ol 3.15=sho 4.8=lk	0	1
+pair	fixed	1	1	235	merged	next	qofol shol	1.17=qo 2.2=f 3.14=ol 3.15=sho 4.8=lk	0	1
+pair	fixed	1	1	519	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	519	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	520	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	520	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	521	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	521	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.15=l 2.4=sho 3.15=l	0	0
+pair	fixed	1	1	579	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.16=l 2.5=sho 3.16=l	0	0
+pair	fixed	1	1	579	merged	prev	daiin qopchypcho	2.1=rd 3.13=ai 4.15=in 4.6=q 1.13=o 2.15=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	1	1	579	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.16=l 2.5=sho 3.16=l	0	0
+pair	fixed	1	1	580	merged	prev	daiin qopchypcho	2.1=rd 3.13=ai 4.15=in 4.6=q 1.13=o 2.15=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	1	1	581	merged	prev	daiin qopchypcho	2.1=rd 3.13=aii 4.15=n 4.6=q 1.13=o 2.15=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	1	1	582	merged	prev	daiin qopchypcho	2.1=rd 3.13=aii 4.15=n 4.6=q 1.13=o 2.15=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	1	1	583	merged	prev	daiin qopchypcho	2.1=rd 3.13=aii 4.15=n 4.6=q 1.13=o 2.15=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	1	1	877	literal	next	qofol shol	4.12=q 1.5=o 2.14=fo 3.4=l 2.11=sho 3.4=l	0	0
+pair	fixed	1	1	877	merged	next	qofol shol	4.12=q 1.5=o 2.14=fo 3.4=l 2.11=sho 3.4=l	0	0
+pair	fixed	1	1	878	literal	next	qofol shol	4.12=q 1.5=o 2.14=fo 3.4=l 2.11=sho 3.4=l	0	0
+pair	fixed	1	1	878	merged	next	qofol shol	4.12=q 1.5=o 2.14=fo 3.4=l 2.11=sho 3.4=l	0	0
+pair	fixed	1	1	1163	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1163	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1164	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1164	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1165	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1165	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1166	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1166	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1167	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1167	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1168	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1168	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1169	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1169	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1170	literal	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1170	merged	next	qofol shol	4.17=mq 1.2=of 2.15=o 3.10=l 2.16=sho 3.10=l	1	0
+pair	fixed	1	1	1390	literal	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+pair	fixed	1	1	1390	merged	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+pair	fixed	1	1	1528	literal	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=l	0	0
+pair	fixed	1	1	1528	merged	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=l	0	0
+pair	fixed	1	1	1529	literal	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=l	0	0
+pair	fixed	1	1	1529	merged	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=l	0	0
+pair	fixed	1	1	2462	literal	next	qofol shol	2.10=mq 3.3=o 4.9=fo 1.17=l 4.5=sho 1.17=l	1	0
+pair	fixed	1	1	2462	merged	next	qofol shol	2.10=mq 3.3=o 4.9=fo 1.17=l 4.5=sho 1.17=l	1	0
+pair	fixed	1	1	2698	literal	next	qofol shol	2.14=mq 3.5=o 4.13=fo 1.12=l 4.10=sho 1.12=l	1	0
+pair	fixed	1	1	2698	merged	next	qofol shol	2.14=mq 3.5=o 4.13=fo 1.12=l 4.10=sho 1.12=l	1	0
+pair	fixed	1	1	2718	literal	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2718	merged	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2719	literal	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2719	merged	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2720	literal	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2720	merged	prev	daiin qopchypcho	4.1=yda 1.6=iin 2.14=q 3.7=o 4.14=f 1.10=ch 2.5=y 3.5=fch 4.9=of	1	1
+pair	fixed	1	1	2720	merged	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2721	literal	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	2721	merged	prev	daiin qopchypcho	4.1=yda 1.6=iin 2.14=q 3.7=o 4.14=f 1.10=ch 2.5=y 3.5=fch 4.9=of	1	1
+pair	fixed	1	1	2721	merged	next	qofol shol	2.14=q 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	0	0
+pair	fixed	1	1	3525	literal	next	qofol shol	1.12=q 2.5=o 3.14=fo 4.1=l 3.10=sho 4.1=l	0	0
+pair	fixed	1	1	3525	merged	next	qofol shol	1.12=q 2.5=o 3.14=fo 4.1=l 3.10=sho 4.1=l	0	0
+pair	fixed	1	-1	95	merged	next	qofol shol	1.15=mq 4.8=op 3.12=ol 3.13=sho 2.5=l	1	0
+pair	fixed	1	-1	96	merged	next	qofol shol	1.15=mq 4.8=op 3.12=ol 3.13=sho 2.5=l	1	0
+pair	fixed	1	-1	97	merged	next	qofol shol	1.15=mq 4.8=op 3.12=ol 3.13=sho 2.5=l	1	0
+pair	fixed	1	-1	98	merged	next	qofol shol	1.15=mq 4.8=op 3.12=ol 3.13=sho 2.5=l	1	0
+pair	fixed	1	-1	156	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 3.14=sho 2.6=l	1	0
+pair	fixed	1	-1	157	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 3.14=sho 2.6=l	1	0
+pair	fixed	1	-1	158	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 3.14=sho 2.6=l	1	0
+pair	fixed	1	-1	159	literal	next	qofol shol	1.16=mq 4.9=o 3.17=fo 2.6=l 3.14=sho 2.6=l	1	0
+pair	fixed	1	-1	159	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 3.14=sho 2.6=l	1	0
+pair	fixed	1	-1	160	literal	next	qofol shol	1.16=mq 4.9=o 3.17=fo 2.6=l 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	160	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	161	literal	next	qofol shol	1.16=mq 4.9=o 3.17=fo 2.6=l 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	161	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	162	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	163	merged	next	qofol shol	1.16=mq 4.9=op 3.13=ol 4.16=sh 3.13=ol	1	0
+pair	fixed	1	-1	217	merged	next	qofol shol	1.17=mq 4.10=op 3.14=o 2.7=l 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	218	merged	next	qofol shol	1.17=mq 4.10=op 3.14=o 2.7=l 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	219	merged	next	qofol shol	1.17=mq 4.10=op 3.14=o 2.7=l 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	220	merged	next	qofol shol	1.17=mq 4.10=op 3.14=o 2.7=l 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	223	literal	next	qofol shol	1.17=mq 4.14=o 3.14=fol 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	223	merged	next	qofol shol	1.17=mq 4.14=o 3.14=fol 3.15=sho 2.7=l	1	0
+pair	fixed	1	-1	224	literal	next	qofol shol	1.17=mq 4.14=o 3.14=fol 1.4=sh 4.14=o 3.10=l	1	0
+pair	fixed	1	-1	224	merged	next	qofol shol	1.17=mq 4.14=o 3.14=fol 1.4=sh 4.14=o 3.10=l	1	0
+pair	fixed	1	-1	225	literal	next	qofol shol	1.17=mq 4.14=o 3.14=fol 1.4=sh 4.14=o 3.10=l	1	0
+pair	fixed	1	-1	225	merged	next	qofol shol	1.17=mq 4.14=o 3.14=fol 1.4=sh 4.14=o 3.10=l	1	0
+pair	fixed	1	-1	228	merged	next	qofol shol	1.17=mqo 4.10=p 3.5=o 2.17=l 3.15=sho 2.17=l	1	0
+pair	fixed	1	-1	229	merged	next	qofol shol	1.17=mqo 4.10=p 3.5=o 2.17=l 3.15=sho 2.17=l	1	0
+pair	fixed	1	-1	230	merged	next	qofol shol	1.17=qo 4.10=p 3.5=o 2.17=l 3.15=sho 2.17=l	0	0
+pair	fixed	1	-1	231	merged	next	qofol shol	1.17=qo 4.10=p 3.5=o 2.17=l 3.15=sho 2.17=l	0	0
+pair	fixed	1	-1	234	merged	next	qofol shol	1.17=qo 4.10=p 3.14=ol 3.15=sho 2.8=lm	0	1
+pair	fixed	1	-1	235	merged	next	qofol shol	1.17=qo 4.10=p 3.14=ol 3.15=sho 2.8=lm	0	1
+pair	fixed	1	-1	299	literal	next	qofol shol	4.1=mqo 3.15=fol 3.16=sho 2.9=l	1	0
+pair	fixed	1	-1	299	merged	next	qofol shol	4.1=mqo 3.15=fol 3.16=sho 2.9=l	1	0
+pair	fixed	1	-1	300	literal	next	qofol shol	4.1=mqo 3.15=fol 3.16=sho 2.9=l	1	0
+pair	fixed	1	-1	300	merged	next	qofol shol	4.1=mqo 3.15=fol 3.16=sho 2.9=l	1	0
+pair	fixed	1	-1	346	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	346	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	347	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	347	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	348	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	348	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	349	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	349	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	350	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	350	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+pair	fixed	1	-1	364	literal	next	qofol shol	4.2=mq 3.17=ofo 2.10=l 2.1=sh 1.14=ol	1	0
+pair	fixed	1	-1	364	merged	next	qofol shol	4.2=mq 3.17=ofo 2.10=l 2.1=sh 1.14=ol	1	0
+pair	fixed	1	-1	365	literal	next	qofol shol	4.2=mq 3.17=ofo 2.10=l 2.1=sh 1.14=ol	1	0
+pair	fixed	1	-1	365	merged	next	qofol shol	4.2=mq 3.17=ofo 2.10=l 2.1=sh 1.14=ol	1	0
+pair	fixed	1	-1	519	merged	next	qofol shol	4.5=qo 3.3=p 2.2=ol 2.4=sho 1.5=ly	0	1
+pair	fixed	1	-1	520	merged	next	qofol shol	4.5=qo 3.3=p 2.2=ol 2.4=sho 1.5=ly	0	1
+pair	fixed	1	-1	574	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.17=l 2.5=sho 1.17=l	0	0
+pair	fixed	1	-1	574	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.17=l 2.5=sho 1.17=l	0	0
+pair	fixed	1	-1	669	literal	next	qofol shol	4.8=q 3.3=o 2.11=fo 1.8=l 1.13=sh 4.2=ol	0	0
+pair	fixed	1	-1	669	merged	next	qofol shol	4.8=q 3.3=o 2.11=fo 1.8=l 1.13=sh 4.2=ol	0	0
+pair	fixed	1	-1	670	literal	next	qofol shol	4.8=q 3.3=o 2.11=fo 1.8=l 1.13=sh 4.2=ol	0	0
+pair	fixed	1	-1	670	merged	next	qofol shol	4.8=q 3.3=o 2.11=fo 1.8=l 1.13=sh 4.2=ol	0	0
+pair	fixed	1	-1	774	literal	next	qofol shol	4.10=q 3.5=o 2.8=fol 2.9=sho 1.10=l	0	0
+pair	fixed	1	-1	774	merged	next	qofol shol	4.10=q 3.5=o 2.8=fol 2.9=sho 1.10=l	0	0
+pair	fixed	1	-1	775	literal	next	qofol shol	4.10=q 3.5=o 2.8=fol 2.9=sho 1.10=l	0	0
+pair	fixed	1	-1	775	merged	next	qofol shol	4.10=q 3.5=o 2.8=fol 2.9=sho 1.10=l	0	0
+pair	fixed	1	-1	828	literal	next	qofol shol	4.11=q 3.6=o 2.9=fol 1.15=sh 4.5=ol	0	0
+pair	fixed	1	-1	828	merged	next	qofol shol	4.11=q 3.6=o 2.9=fol 1.15=sh 4.5=ol	0	0
+pair	fixed	1	-1	1126	literal	next	qofol shol	3.1=mqo 2.14=fol 2.15=sho 1.6=l	1	0
+pair	fixed	1	-1	1126	merged	next	qofol shol	3.1=mqo 2.14=fol 2.15=sho 1.6=l	1	0
+pair	fixed	1	-1	1158	literal	next	qofol shol	3.1=q 2.15=ofo 1.7=l 2.16=sho 1.7=l	0	0
+pair	fixed	1	-1	1158	merged	next	qofol shol	3.1=q 2.15=ofo 1.7=l 2.16=sho 1.7=l	0	0
+pair	fixed	1	-1	1159	literal	next	qofol shol	3.2=mq 2.15=ofo 1.7=l 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1159	merged	next	qofol shol	3.2=mq 2.15=ofo 1.7=l 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1160	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1160	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1161	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1161	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1162	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1162	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1163	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1163	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1164	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1164	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1165	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1165	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1166	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1166	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1167	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1167	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1168	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1168	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1169	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1169	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1170	literal	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1170	merged	next	qofol shol	3.2=mq 2.15=o 1.1=f 4.12=ol 2.16=sho 1.7=l	1	0
+pair	fixed	1	-1	1379	literal	next	qofol shol	3.6=q 2.10=o 1.6=f 4.15=ol 1.2=sh 4.15=ol	0	0
+pair	fixed	1	-1	1379	merged	next	qofol shol	3.6=q 2.10=o 1.6=f 4.15=ol 1.2=sh 4.15=ol	0	0
+pair	fixed	1	-1	1380	literal	next	qofol shol	3.6=q 2.10=o 1.6=f 4.15=ol 1.2=sh 4.15=ol	0	0
+pair	fixed	1	-1	1380	merged	next	qofol shol	3.6=q 2.10=o 1.6=f 4.15=ol 1.2=sh 4.15=ol	0	0
+pair	fixed	1	-1	1471	merged	next	qofol shol	3.8=q 2.1=op 1.2=ol 1.4=sh 4.17=ol	0	0
+pair	fixed	1	-1	1472	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1472	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1473	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1473	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1474	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1474	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1475	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1475	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1476	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1476	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.16=lsh 3.2=ol	0	0
+pair	fixed	1	-1	1525	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1525	merged	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1526	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1526	merged	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1527	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1527	merged	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1528	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1528	merged	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1529	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1529	merged	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.17=lsh 3.3=ol	0	0
+pair	fixed	1	-1	1773	literal	next	qofol shol	3.14=amq 2.7=o 1.14=fo 4.11=l 1.10=sho 4.11=l	2	0
+pair	fixed	1	-1	1773	merged	next	qofol shol	3.14=amq 2.7=o 1.14=fo 4.11=l 1.10=sho 4.11=l	2	0
+pair	fixed	1	-1	2054	literal	next	qofol shol	2.1=q 1.14=of 4.10=o 3.13=lsh 2.16=o 1.10=l	0	0
+pair	fixed	1	-1	2054	merged	next	qofol shol	2.1=q 1.14=of 4.10=o 3.13=lsh 2.16=o 1.10=l	0	0
+pair	fixed	1	-1	2055	literal	next	qofol shol	2.1=q 1.14=of 4.10=o 3.13=lsh 2.16=o 1.10=l	0	0
+pair	fixed	1	-1	2055	merged	next	qofol shol	2.1=q 1.14=of 4.10=o 3.13=lsh 2.16=o 1.10=l	0	0
+pair	fixed	1	-1	2056	literal	next	qofol shol	2.1=q 1.14=ofo 4.6=l 1.15=sho 4.6=l	0	0
+pair	fixed	1	-1	2056	merged	next	qofol shol	2.1=q 1.14=ofo 4.6=l 1.15=sho 4.6=l	0	0
+pair	fixed	1	-1	2063	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2063	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2064	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2064	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2065	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2065	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2066	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2066	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2067	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2067	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2068	literal	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2068	merged	next	qofol shol	2.2=mq 1.14=ofo 4.6=l 1.15=sho 4.6=l	1	0
+pair	fixed	1	-1	2372	merged	next	qofol shol	2.8=qo 1.3=p 4.1=ol 3.17=sh 2.2=ol	0	0
+pair	fixed	1	-1	2461	merged	next	qofol shol	2.10=mqo 1.1=p 4.3=ol 1.10=sh 4.3=ol	1	0
+pair	fixed	1	-1	2462	literal	next	qofol shol	2.10=mq 1.6=o 4.9=fo 3.9=l 1.10=sh 4.3=ol	1	0
+pair	fixed	1	-1	2462	merged	next	qofol shol	2.10=mqo 1.1=p 4.3=ol 1.10=sh 4.3=ol	1	0
+pair	fixed	1	-1	2463	literal	next	qofol shol	2.10=mq 1.6=o 4.9=fo 3.9=l 1.10=sh 4.3=ol	1	0
+pair	fixed	1	-1	2463	merged	next	qofol shol	2.10=mqo 1.1=p 4.3=ol 1.10=sh 4.3=ol	1	0
+pair	fixed	1	-1	2723	literal	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2723	merged	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2724	literal	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2724	merged	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2725	literal	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2725	merged	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2726	literal	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	2726	merged	next	qofol shol	2.14=q 1.7=o 4.9=fol 4.10=sho 3.3=l	0	0
+pair	fixed	1	-1	3009	literal	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3009	merged	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3010	literal	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3010	merged	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3011	literal	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3011	merged	next	qofol shol	1.1=q 4.14=ofo 3.9=l 4.15=sho 3.9=l	0	0
+pair	fixed	1	-1	3012	literal	next	qofol shol	1.2=mq 4.14=o 3.3=f 2.14=ol 4.15=sho 3.9=l	1	0
+pair	fixed	1	-1	3012	merged	next	qofol shol	1.2=mq 4.14=o 3.3=f 2.14=ol 4.15=sho 3.9=l	1	0
+pair	fixed	1	-1	3013	literal	next	qofol shol	1.2=mq 4.14=o 3.3=f 2.14=ol 4.15=sho 3.9=l	1	0
+pair	fixed	1	-1	3013	merged	next	qofol shol	1.2=mq 4.14=o 3.3=f 2.14=ol 4.15=sho 3.9=l	1	0
+pair	fixed	1	-1	3064	literal	next	qofol shol	1.3=mq 4.15=ofo 3.10=l 4.16=sho 3.10=l	1	0
+pair	fixed	1	-1	3064	merged	next	qofol shol	1.3=mq 4.15=ofo 3.10=l 4.16=sho 3.10=l	1	0
+pair	fixed	1	-1	3177	literal	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+pair	fixed	1	-1	3177	merged	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+pair	fixed	1	-1	3178	literal	next	qofol shol	1.5=q 4.17=ofo 3.1=l 3.3=sh 2.17=ol	0	0
+pair	fixed	1	-1	3178	merged	next	qofol shol	1.5=q 4.17=ofo 3.1=l 3.3=sh 2.17=ol	0	0
+pair	fixed	1	-1	3179	literal	next	qofol shol	1.5=q 4.17=ofo 3.1=l 3.3=sh 2.17=ol	0	0
+pair	fixed	1	-1	3179	merged	next	qofol shol	1.5=q 4.17=ofo 3.1=l 3.3=sh 2.17=ol	0	0
+pair	fixed	2	1	21	literal	next	qofol shol	2.15=mq 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	1	0
+pair	fixed	2	1	21	merged	next	qofol shol	2.15=mq 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	1	0
+pair	fixed	2	1	22	literal	next	qofol shol	2.15=mq 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	1	0
+pair	fixed	2	1	22	merged	next	qofol shol	2.15=mq 3.7=o 4.14=fo 1.4=l 4.10=sho 1.4=l	1	0
+pair	fixed	2	1	147	literal	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.14=l	0	0
+pair	fixed	2	1	147	merged	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.14=l	0	0
+pair	fixed	2	1	344	literal	next	qofol shol	1.2=q 2.15=o 3.4=fo 4.11=l 4.16=sh 1.9=o 2.12=l	0	0
+pair	fixed	2	1	344	merged	next	qofol shol	1.2=q 2.15=o 3.4=fo 4.11=l 4.16=sh 1.9=o 2.12=l	0	0
+pair	fixed	2	1	523	literal	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	523	merged	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	524	literal	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	524	merged	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	525	literal	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	525	merged	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	526	literal	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	526	merged	next	qofol shol	1.6=q 2.13=o 3.8=fo 4.14=l 3.4=sho 4.14=l	0	0
+pair	fixed	2	1	1034	literal	next	qofol shol	1.16=qo 2.7=f 3.17=o 4.14=l 3.14=sho 4.14=l	0	0
+pair	fixed	2	1	1034	merged	prev	daiin qopchypcho	1.6=yd 2.12=a 3.4=ii 4.7=n 1.16=qo 2.7=fch 3.8=y 4.12=pch 1.4=oksh	1	3
+pair	fixed	2	1	1034	merged	next	qofol shol	1.16=qo 2.7=f 3.17=o 4.14=l 3.14=sho 4.14=l	0	0
+pair	fixed	2	1	1075	literal	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1075	merged	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1076	literal	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1076	merged	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1077	literal	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1077	merged	next	qofol shol	1.17=mq 2.1=ofo 3.13=l 4.17=sh 1.11=ol	1	0
+pair	fixed	2	1	1203	literal	next	qofol shol	4.1=mq 1.17=o 2.3=f 3.16=ol 3.17=sho 4.9=lk	1	1
+pair	fixed	2	1	1203	merged	next	qofol shol	4.1=mq 1.17=o 2.3=f 3.16=ol 3.17=sho 4.9=lk	1	1
+pair	fixed	2	1	1377	merged	prev	daiin qopchypcho	2.5=ed 3.11=ai 4.14=in 4.4=q 1.11=o 2.14=fch 3.3=ypch 4.2=oka	1	2
+pair	fixed	2	1	1413	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1413	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1414	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1414	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1415	literal	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1415	merged	next	qofol shol	4.5=q 1.12=o 2.8=fo 3.16=l 2.4=sho 3.16=l	0	0
+pair	fixed	2	1	1476	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1476	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1477	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1477	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1478	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1478	merged	prev	daiin qopchypcho	2.1=dd 3.13=ai 4.16=in 4.6=q 1.13=o 2.16=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	2	1	1478	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1479	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1479	merged	prev	daiin qopchypcho	2.1=dda 3.13=i 4.16=in 4.6=q 1.13=o 2.16=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	2	1	1479	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1480	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1480	merged	prev	daiin qopchypcho	2.1=dda 3.13=i 4.16=in 4.6=q 1.13=o 2.16=fch 3.5=ypch 4.4=oka	1	2
+pair	fixed	2	1	1480	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+pair	fixed	2	1	1526	literal	next	qofol shol	4.7=q 1.14=o 2.10=f 3.2=o 4.15=l 3.10=sh 4.1=ol	0	0
+pair	fixed	2	1	1526	merged	next	qofol shol	4.7=q 1.14=o 2.10=f 3.2=o 4.15=l 3.10=sh 4.1=ol	0	0
+pair	fixed	2	1	1527	literal	next	qofol shol	4.7=q 1.14=o 2.10=fo 3.8=l 2.6=sho 3.8=l	0	0
+pair	fixed	2	1	1527	merged	next	qofol shol	4.7=q 1.14=o 2.10=fo 3.8=l 2.6=sho 3.8=l	0	0
+pair	fixed	2	1	1671	literal	next	qofol shol	4.10=q 1.3=o 2.13=fo 3.2=l 3.13=sh 4.4=ol	0	0
+pair	fixed	2	1	1671	merged	next	qofol shol	4.10=q 1.3=o 2.13=fo 3.2=l 3.13=sh 4.4=ol	0	0
+pair	fixed	2	1	1672	literal	next	qofol shol	4.10=q 1.3=o 2.13=fo 3.2=l 3.13=sh 4.4=ol	0	0
+pair	fixed	2	1	1672	merged	next	qofol shol	4.10=q 1.3=o 2.13=fo 3.2=l 3.13=sh 4.4=ol	0	0
+pair	fixed	2	1	1858	literal	next	qofol shol	4.14=mq 1.5=o 2.17=fo 3.6=l 2.13=sho 3.6=l	1	0
+pair	fixed	2	1	1858	merged	next	qofol shol	4.14=mq 1.5=o 2.17=fo 3.6=l 2.13=sho 3.6=l	1	0
+pair	fixed	2	1	2017	literal	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2017	merged	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2018	literal	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2018	merged	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2019	literal	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2019	merged	next	qofol shol	4.17=mq 1.1=of 2.15=o 3.9=l 2.16=sho 3.9=l	1	0
+pair	fixed	2	1	2422	literal	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=ls	0	1
+pair	fixed	2	1	2422	merged	next	qofol shol	3.9=q 4.13=o 1.9=f 2.2=o 3.2=lsh 4.13=o 1.3=ls	0	1
+pair	fixed	2	1	2992	literal	next	qofol shol	2.3=amq 3.14=o 4.1=fo 1.14=l 1.16=sh 2.2=o 3.1=ly	2	1
+pair	fixed	2	1	2992	merged	next	qofol shol	2.3=amq 3.14=o 4.1=fo 1.14=l 1.16=sh 2.2=o 3.1=ly	2	1
+pair	fixed	2	1	2995	literal	next	qofol shol	2.3=mq 3.14=o 4.1=fo 1.14=l 1.16=sh 2.2=o 3.1=ly	1	1
+pair	fixed	2	1	2995	merged	next	qofol shol	2.3=mq 3.14=o 4.1=fo 1.14=l 1.16=sh 2.2=o 3.1=ly	1	1
+pair	fixed	2	1	3317	literal	next	qofol shol	2.9=q 3.6=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3317	merged	next	qofol shol	2.9=q 3.6=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3318	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3318	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3319	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3319	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3320	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3320	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3321	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3321	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3322	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3322	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3323	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3323	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3324	literal	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	1	3324	merged	next	qofol shol	2.9=q 3.1=o 4.8=fo 1.17=l 1.9=sh 2.3=ol	0	0
+pair	fixed	2	-1	147	literal	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=l	0	0
+pair	fixed	2	-1	147	merged	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=l	0	0
+pair	fixed	2	-1	291	literal	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	291	merged	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	292	literal	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	292	merged	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	293	literal	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	293	merged	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	294	literal	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	294	merged	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	295	literal	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	295	merged	next	qofol shol	1.1=qo 4.14=fol 4.15=sho 3.9=l	0	0
+pair	fixed	2	-1	313	literal	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	313	merged	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	314	literal	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	314	merged	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	315	literal	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	315	merged	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	316	literal	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	316	merged	next	qofol shol	1.2=mq 4.15=ofo 3.9=l 4.16=sho 3.9=l	1	0
+pair	fixed	2	-1	342	literal	next	qofol shol	1.2=q 4.15=of 3.5=o 2.12=l 4.16=sh 3.5=o 2.12=l	0	0
+pair	fixed	2	-1	342	merged	next	qofol shol	1.2=q 4.15=of 3.5=o 2.12=l 4.16=sh 3.5=o 2.12=l	0	0
+pair	fixed	2	-1	343	literal	next	qofol shol	1.2=q 4.15=of 3.5=o 2.12=l 4.16=sh 3.5=o 2.12=l	0	0
+pair	fixed	2	-1	343	merged	next	qofol shol	1.2=q 4.15=of 3.5=o 2.12=l 4.16=sh 3.5=o 2.12=l	0	0
+pair	fixed	2	-1	347	literal	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	347	merged	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	348	literal	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	348	merged	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	349	literal	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	349	merged	next	qofol shol	1.3=mqo 4.15=fol 4.16=sho 3.10=l	1	0
+pair	fixed	2	-1	424	literal	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	424	merged	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	425	literal	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	425	merged	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	426	literal	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	426	merged	next	qofol shol	1.4=q 4.17=ofo 3.11=l 3.2=sh 2.17=ol	0	0
+pair	fixed	2	-1	1032	merged	next	qofol shol	1.16=qo 4.8=p 3.17=o 2.16=l 3.14=sho 2.16=l	0	0
+pair	fixed	2	-1	1033	merged	next	qofol shol	1.16=qo 4.8=p 3.17=o 2.16=l 3.14=sho 2.16=l	0	0
+pair	fixed	2	-1	1200	literal	next	qofol shol	4.1=mqo 3.16=fol 3.17=sho 2.9=l	1	0
+pair	fixed	2	-1	1200	merged	next	qofol shol	4.1=mqo 3.16=fol 3.17=sho 2.9=l	1	0
+pair	fixed	2	-1	1201	literal	next	qofol shol	4.1=mqo 3.16=fol 3.17=sho 2.9=l	1	0
+pair	fixed	2	-1	1201	merged	next	qofol shol	4.1=mqo 3.16=fol 3.17=sho 2.9=l	1	0
+pair	fixed	2	-1	1255	literal	next	qofol shol	4.2=mqo 3.17=fol 2.1=sho 1.11=ld	1	1
+pair	fixed	2	-1	1255	merged	next	qofol shol	4.2=mqo 3.17=fol 2.1=sho 1.11=ld	1	1
+pair	fixed	2	-1	1470	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1470	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1471	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1471	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1472	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1472	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1473	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1473	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1474	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1474	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1475	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1475	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1476	literal	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1476	merged	next	qofol shol	4.6=q 3.1=o 2.9=fo 1.6=l 2.5=sho 1.6=l	0	0
+pair	fixed	2	-1	1477	literal	next	qofol shol	4.6=q 3.1=o 2.9=f 1.13=o 4.1=l 2.5=sho 1.6=ly	0	1
+pair	fixed	2	-1	1477	merged	next	qofol shol	4.6=q 3.1=o 2.9=f 1.13=o 4.1=l 2.5=sho 1.6=ly	0	1
+pair	fixed	2	-1	1525	literal	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 1.12=sh 4.1=ol	0	0
+pair	fixed	2	-1	1525	merged	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 1.12=sh 4.1=ol	0	0
+pair	fixed	2	-1	1526	literal	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 2.6=sho 1.7=l	0	0
+pair	fixed	2	-1	1526	merged	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 2.6=sho 1.7=l	0	0
+pair	fixed	2	-1	1527	literal	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 2.6=sho 1.7=l	0	0
+pair	fixed	2	-1	1527	merged	next	qofol shol	4.7=q 3.2=o 2.10=fo 1.7=l 2.6=sho 1.7=l	0	0
+pair	fixed	2	-1	1622	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1622	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1623	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1623	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1624	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1624	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1625	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1625	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1626	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1626	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1627	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1627	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1628	literal	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1628	merged	next	qofol shol	4.9=q 3.4=o 2.12=fo 1.9=l 1.14=sh 4.3=ol	0	0
+pair	fixed	2	-1	1675	literal	next	qofol shol	4.10=q 3.15=o 2.8=fol 1.15=sh 4.4=ol	0	0
+pair	fixed	2	-1	1675	merged	next	qofol shol	4.10=q 3.15=o 2.8=fol 1.15=sh 4.4=ol	0	0
+pair	fixed	2	-1	1676	literal	next	qofol shol	4.10=q 3.15=o 2.8=fol 1.15=sh 4.4=ol	0	0
+pair	fixed	2	-1	1676	merged	next	qofol shol	4.10=q 3.15=o 2.8=fol 1.15=sh 4.4=ol	0	0
+pair	fixed	2	-1	1826	literal	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1826	merged	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1827	literal	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1827	merged	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1828	literal	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1828	merged	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1829	literal	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1829	merged	next	qofol shol	4.13=q 3.1=o 2.16=fo 1.13=l 2.12=sho 1.13=l	0	0
+pair	fixed	2	-1	1858	literal	next	qofol shol	4.14=mq 3.9=o 2.17=fo 1.3=l 2.13=sho 1.3=l	1	0
+pair	fixed	2	-1	1858	merged	next	qofol shol	4.14=mq 3.9=op 2.11=ol 2.13=sho 1.3=l	1	0
+pair	fixed	2	-1	1911	literal	next	qofol shol	4.15=mq 3.10=o 2.17=fo 1.4=l 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1911	merged	next	qofol shol	4.15=mq 3.10=op 2.12=ol 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1912	literal	next	qofol shol	4.15=mq 3.10=o 2.17=fo 1.4=l 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1912	merged	next	qofol shol	4.15=mq 3.10=o 2.17=fo 1.4=l 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1913	literal	next	qofol shol	4.15=mq 3.10=o 2.17=fo 1.4=l 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1913	merged	next	qofol shol	4.15=mq 3.10=o 2.17=fo 1.4=l 2.14=sho 1.4=l	1	0
+pair	fixed	2	-1	1966	merged	next	qofol shol	4.16=mq 3.11=op 2.14=o 1.5=l 2.15=sho 1.5=l	1	0
+pair	fixed	2	-1	1967	merged	next	qofol shol	4.16=mq 3.11=op 2.14=o 1.5=l 2.15=sho 1.5=l	1	0
+pair	fixed	2	-1	1980	literal	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1980	merged	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1981	literal	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1981	merged	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1982	literal	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1982	merged	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1983	literal	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1983	merged	next	qofol shol	3.1=amq 2.14=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1984	literal	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1984	merged	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1985	literal	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1985	merged	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1986	literal	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1986	merged	next	qofol shol	3.1=amq 2.14=ofo 1.16=l 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1987	literal	next	qofol shol	3.1=amq 2.4=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1987	merged	next	qofol shol	3.1=amq 2.4=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1988	literal	next	qofol shol	3.1=amq 2.4=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	1988	merged	next	qofol shol	3.1=amq 2.4=o 1.7=f 4.10=ol 2.15=sho 1.16=l	2	0
+pair	fixed	2	-1	2016	literal	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2016	merged	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2017	literal	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2017	merged	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2018	literal	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2018	merged	next	qofol shol	3.1=mq 2.15=ofo 1.6=l 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2019	literal	next	qofol shol	3.1=mq 2.15=o 1.8=f 4.11=ol 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2019	merged	next	qofol shol	3.1=mq 2.15=o 1.8=f 4.11=ol 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2020	literal	next	qofol shol	3.1=mq 2.15=o 1.8=f 4.11=ol 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2020	merged	next	qofol shol	3.1=mq 2.15=o 1.8=f 4.11=ol 2.16=sho 1.6=l	1	0
+pair	fixed	2	-1	2064	literal	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2064	merged	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2065	literal	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2065	merged	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2066	literal	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2066	merged	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2067	literal	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2067	merged	next	qofol shol	3.2=mq 2.16=ofo 1.7=l 2.17=sho 1.7=l	1	0
+pair	fixed	2	-1	2068	literal	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2068	merged	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2069	literal	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2069	merged	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2070	literal	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2070	merged	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2071	literal	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2071	merged	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2072	literal	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2072	merged	next	qofol shol	3.2=q 2.16=ofo 1.7=l 2.17=sho 1.7=l	0	0
+pair	fixed	2	-1	2089	literal	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2089	merged	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2090	literal	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2090	merged	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2091	literal	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2091	merged	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2092	literal	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2092	merged	next	qofol shol	3.2=qo 2.16=fol 2.17=sho 1.8=l	0	0
+pair	fixed	2	-1	2235	merged	prev	daiin qopchypcho	4.11=yda 3.15=iin 3.5=q 2.9=o 1.12=fch 4.11=y 3.16=p 2.1=ch 1.4=or	1	1
+pair	fixed	2	-1	2236	merged	prev	daiin qopchypcho	4.11=yda 3.15=iin 3.5=q 2.9=o 1.12=fch 4.11=y 3.16=p 2.1=ch 1.4=or	1	1
+pair	fixed	2	-1	2369	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.17=lsh 3.2=ol	0	0
+pair	fixed	2	-1	2369	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.17=lsh 3.2=ol	0	0
+pair	fixed	2	-1	2370	literal	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.17=lsh 3.2=ol	0	0
+pair	fixed	2	-1	2370	merged	next	qofol shol	3.8=q 2.1=o 1.8=fo 4.17=lsh 3.2=ol	0	0
+pair	fixed	2	-1	2422	literal	next	qofol shol	3.9=q 2.2=o 1.9=f 4.13=o 3.2=lsh 2.2=o 1.3=ls	0	1
+pair	fixed	2	-1	2422	merged	next	qofol shol	3.9=q 2.2=o 1.9=f 4.13=o 3.2=lsh 2.2=o 1.3=ls	0	1
+pair	fixed	2	-1	2811	literal	next	qofol shol	3.17=mq 2.10=o 1.17=fo 4.3=l 1.13=sho 4.3=l	1	0
+pair	fixed	2	-1	2811	merged	next	qofol shol	3.17=mq 2.10=op 1.11=ol 1.13=sho 4.3=l	1	0
+pair	fixed	2	-1	2812	literal	next	qofol shol	3.17=mq 2.10=o 1.17=fo 4.3=l 1.13=sho 4.3=l	1	0
+pair	fixed	2	-1	2812	merged	next	qofol shol	3.17=mq 2.10=op 1.11=ol 1.13=sho 4.3=l	1	0
+pair	fixed	2	-1	2922	literal	next	qofol shol	2.1=mq 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	1	0
+pair	fixed	2	-1	2922	merged	next	qofol shol	2.1=mq 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	1	0
+pair	fixed	2	-1	2923	literal	next	qofol shol	2.1=mq 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	1	0
+pair	fixed	2	-1	2923	merged	next	qofol shol	2.1=mq 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	1	0
+pair	fixed	2	-1	2924	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2924	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2925	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2925	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2926	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2926	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2927	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2927	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2928	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2928	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2929	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2929	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2930	literal	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2930	merged	next	qofol shol	2.1=q 1.14=o 4.7=f 3.13=ol 1.15=sho 4.16=l	0	0
+pair	fixed	2	-1	2937	literal	next	qofol shol	2.1=q 1.14=o 4.1=f 3.13=ol 1.15=sho 4.6=lm	0	1
+pair	fixed	2	-1	2937	merged	next	qofol shol	2.1=q 1.14=o 4.1=f 3.13=ol 1.15=sho 4.6=lm	0	1
+pair	fixed	2	-1	2941	literal	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=lm	0	1
+pair	fixed	2	-1	2941	merged	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=lm	0	1
+pair	fixed	2	-1	2942	literal	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=l	0	0
+pair	fixed	2	-1	2942	merged	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=l	0	0
+pair	fixed	2	-1	2943	literal	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=l	0	0
+pair	fixed	2	-1	2943	merged	next	qofol shol	2.1=qo 1.14=fol 1.15=sho 4.6=l	0	0
+pair	fixed	2	-1	2991	literal	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	2	-1	2991	merged	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	2	-1	3322	literal	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3322	merged	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3323	literal	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3323	merged	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3324	literal	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3324	merged	next	qofol shol	2.9=q 1.1=o 4.8=fo 3.8=l 4.4=sho 3.8=l	0	0
+pair	fixed	2	-1	3375	literal	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 3.14=sh 2.4=ol	0	0
+pair	fixed	2	-1	3375	merged	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 3.14=sh 2.4=ol	0	0
+pair	fixed	2	-1	3376	literal	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	2	-1	3376	merged	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	2	-1	3377	literal	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	2	-1	3377	merged	next	qofol shol	2.10=q 1.2=o 4.9=fo 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	2	-1	3570	literal	next	qofol shol	2.14=mq 1.6=o 4.13=fo 3.13=l 4.9=sho 3.13=l	1	0
+pair	fixed	2	-1	3570	merged	next	qofol shol	2.14=mq 1.6=o 4.13=fo 3.13=l 4.9=sho 3.13=l	1	0
+pair	fixed	2	-1	3571	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3571	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3572	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3572	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3573	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3573	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3574	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3574	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3575	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3575	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3576	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3576	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3577	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3577	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3578	literal	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	2	-1	3578	merged	next	qofol shol	2.14=q 1.6=o 4.8=fol 4.9=sho 3.13=l	0	0
+pair	fixed	3	1	956	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	956	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	957	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	957	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	958	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	958	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	959	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	959	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	960	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	960	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	961	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	961	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	962	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	962	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	963	literal	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	963	merged	next	qofol shol	2.17=qo 3.8=f 4.11=ol 4.12=sho 1.7=l	0	0
+pair	fixed	3	1	1578	literal	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	1578	merged	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	1579	literal	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	1579	merged	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	1580	literal	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	1580	merged	next	qofol shol	1.11=mqo 2.1=f 3.8=ol 2.16=sh 3.8=ol	1	0
+pair	fixed	3	1	2115	literal	next	qofol shol	4.3=mq 1.10=o 2.6=fo 3.17=l 2.1=sho 3.17=l	1	0
+pair	fixed	3	1	2115	merged	next	qofol shol	4.3=mq 1.10=o 2.6=fo 3.17=l 2.1=sho 3.17=l	1	0
+pair	fixed	3	1	2116	literal	next	qofol shol	4.3=mq 1.10=o 2.6=fo 3.17=l 2.1=sho 3.17=l	1	0
+pair	fixed	3	1	2116	merged	next	qofol shol	4.3=mq 1.10=o 2.6=fo 3.17=l 2.1=sho 3.17=l	1	0
+pair	fixed	3	1	2818	literal	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2818	merged	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2819	literal	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2819	merged	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2820	literal	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2820	merged	next	qofol shol	4.16=qo 1.8=f 2.14=o 3.17=l 2.15=sho 3.17=l	0	0
+pair	fixed	3	1	2860	literal	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2860	merged	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2861	literal	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2861	merged	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2862	literal	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2862	merged	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2863	literal	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2863	merged	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2864	literal	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	1	2864	merged	next	qofol shol	4.17=q 1.1=of 2.15=o 3.10=l 2.16=sho 3.10=l	0	0
+pair	fixed	3	-1	2	literal	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	2	merged	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	3	literal	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	3	merged	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	4	literal	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	4	merged	next	qofol shol	3.16=mq 2.2=o 1.11=fol 1.12=sho 4.3=lm	1	1
+pair	fixed	3	-1	149	literal	next	qofol shol	2.1=mq 1.14=ofo 4.6=l 3.6=sh 2.12=o 1.10=ly	1	1
+pair	fixed	3	-1	149	merged	next	qofol shol	2.1=mq 1.14=ofo 4.6=l 3.6=sh 2.12=o 1.10=ly	1	1
+pair	fixed	3	-1	209	literal	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	3	-1	209	merged	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	3	-1	210	literal	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	3	-1	210	merged	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+pair	fixed	3	-1	569	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	570	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	571	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	572	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	573	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	574	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	575	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	576	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	577	merged	next	qofol shol	2.10=q 1.1=op 4.4=o 3.9=l 4.5=sho 3.9=l	0	0
+pair	fixed	3	-1	768	literal	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=lm	0	1
+pair	fixed	3	-1	768	merged	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=lm	0	1
+pair	fixed	3	-1	769	literal	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=lm	0	1
+pair	fixed	3	-1	769	merged	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=lm	0	1
+pair	fixed	3	-1	770	literal	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=l	0	0
+pair	fixed	3	-1	770	merged	next	qofol shol	2.13=q 1.6=o 4.8=fol 4.9=sho 3.1=l	0	0
+pair	fixed	3	-1	957	literal	next	qofol shol	2.17=q 1.2=o 4.16=fo 3.6=l 1.17=sh 4.11=ol	0	0
+pair	fixed	3	-1	957	merged	next	qofol shol	2.17=q 1.2=o 4.16=fo 3.6=l 1.17=sh 4.11=ol	0	0
+pair	fixed	3	-1	960	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	961	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	962	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	963	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	964	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	965	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	966	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	967	merged	next	qofol shol	2.17=q 1.10=op 4.11=ol 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	972	merged	next	qofol shol	2.17=q 1.10=op 4.15=o 3.16=l 4.12=sho 3.16=l	0	0
+pair	fixed	3	-1	1103	literal	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1103	merged	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1109	literal	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1109	merged	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1110	literal	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1110	merged	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1111	literal	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1111	merged	next	qofol shol	1.1=mq 4.14=ofo 3.9=l 4.15=sho 3.9=l	1	0
+pair	fixed	3	-1	1150	literal	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+pair	fixed	3	-1	1150	merged	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+pair	fixed	3	-1	1151	literal	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+pair	fixed	3	-1	1151	merged	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+pair	fixed	3	-1	1578	merged	next	qofol shol	1.11=mq 4.3=op 3.8=ol 2.16=sh 1.5=ol	1	0
+pair	fixed	3	-1	1579	merged	next	qofol shol	1.11=mq 4.3=op 3.8=ol 2.16=sh 1.5=ol	1	0
+pair	fixed	3	-1	1580	merged	next	qofol shol	1.11=mq 4.3=op 3.8=ol 2.16=sh 1.5=ol	1	0
+pair	fixed	3	-1	1866	merged	next	qofol shol	1.16=q 4.9=op 3.3=o 2.16=l 3.14=sho 2.16=l	0	0
+pair	fixed	3	-1	2049	literal	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2049	merged	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2050	literal	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2050	merged	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2051	literal	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2051	merged	next	qofol shol	4.1=mq 3.17=ofo 2.10=l 1.7=sh 4.12=o 3.1=ls	1	1
+pair	fixed	3	-1	2053	literal	next	qofol shol	4.1=mq 3.17=o 2.4=fo 1.13=lsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2053	merged	next	qofol shol	4.1=mq 3.17=o 2.4=fo 1.13=lsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2054	literal	next	qofol shol	4.1=mq 3.17=o 2.4=fo 1.13=lsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2054	merged	next	qofol shol	4.1=mq 3.17=o 2.4=fo 1.13=lsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2055	literal	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2055	merged	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.1=lso	1	2
+pair	fixed	3	-1	2056	literal	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.16=l	1	0
+pair	fixed	3	-1	2056	merged	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.16=l	1	0
+pair	fixed	3	-1	2057	literal	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.16=l	1	0
+pair	fixed	3	-1	2057	merged	next	qofol shol	4.1=mq 3.17=o 2.4=f 1.14=olsh 4.6=o 3.16=l	1	0
+pair	fixed	3	-1	2071	literal	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.15=ld	0	1
+pair	fixed	3	-1	2071	merged	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.15=ld	0	1
+pair	fixed	3	-1	2072	literal	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.15=ld	0	1
+pair	fixed	3	-1	2072	merged	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.15=ld	0	1
+pair	fixed	3	-1	2073	literal	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.1=ly	0	1
+pair	fixed	3	-1	2073	merged	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.1=ly	0	1
+pair	fixed	3	-1	2074	literal	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.1=ly	0	1
+pair	fixed	3	-1	2074	merged	next	qofol shol	4.1=qo 3.17=fol 3.5=sh 2.4=o 1.1=ly	0	1
+pair	fixed	3	-1	2110	literal	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2110	merged	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2111	literal	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2111	merged	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2112	literal	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2112	merged	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2113	literal	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2113	merged	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2114	literal	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2114	merged	pair	qopchypcho qofol	4.2=q 3.2=o 2.12=fch 1.1=y 4.17=pch 3.2=o 4.2=q 3.2=o 2.6=fo 1.2=ly	0	1
+pair	fixed	3	-1	2114	merged	next	qofol shol	4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2114	merged	right	qopchypcho qofol shol	4.2=q 3.2=o 2.12=fch 1.1=y 4.17=pch 3.2=o 4.2=q 3.2=o 2.6=fo 1.14=lsh 4.7=o 3.3=lso	0	2
+pair	fixed	3	-1	2116	literal	next	qofol shol	4.3=mq 3.2=o 2.6=f 1.10=o 4.11=l 2.1=sho 1.2=ly	1	1
+pair	fixed	3	-1	2116	merged	next	qofol shol	4.3=mq 3.2=o 2.6=f 1.10=o 4.11=l 2.1=sho 1.2=ly	1	1
+pair	fixed	3	-1	2858	literal	next	qofol shol	3.1=mq 2.15=of 1.1=o 4.11=lsh 3.6=o 2.11=ly	1	1
+pair	fixed	3	-1	2858	merged	next	qofol shol	3.1=mq 2.15=of 1.1=o 4.11=lsh 3.6=o 2.11=ly	1	1
+pair	fixed	3	-1	2861	literal	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2861	merged	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2862	literal	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2862	merged	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2863	literal	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2863	merged	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2864	literal	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2864	merged	next	qofol shol	3.1=mq 2.15=ofo 1.17=l 2.16=sho 1.17=l	1	0
+pair	fixed	3	-1	2929	merged	pair	qopchypcho qofol	3.3=q 2.7=o 1.10=fch 4.9=y 3.17=pch 2.7=o 3.3=qo 2.16=fol	0	0
+pair	fixed	3	-1	2929	merged	exact	qopchypcho qofol	3.3=q 2.7=o 1.10=fch 4.9=y 3.17=pch 2.7=o 3.3=qo 2.16=fol	0	0
+pair	fixed	3	-1	2929	merged	prev	daiin qopchypcho	2.4=shd 1.14=a 4.3=iin 3.3=q 2.7=o 1.10=fch 4.9=y 3.17=pch 2.7=o	2	0
+pair	fixed	3	-1	2929	merged	left	daiin qopchypcho qofol	2.4=shd 1.14=a 4.3=iin 3.3=q 2.7=o 1.10=fch 4.9=y 3.17=pch 2.7=o 3.3=qo 2.16=fol	2	0
+pair	fixed	3	-1	2931	literal	next	qofol shol	3.3=qo 2.16=fol 4.6=sh 3.10=o 2.12=ly	0	1
+pair	fixed	3	-1	2931	merged	next	qofol shol	3.3=qo 2.16=fol 4.6=sh 3.10=o 2.12=ly	0	1
+pair	fixed	3	-1	2932	literal	next	qofol shol	3.3=qo 2.16=fol 4.6=sh 3.10=o 2.12=ly	0	1
+pair	fixed	3	-1	2932	merged	next	qofol shol	3.3=qo 2.16=fol 4.6=sh 3.10=o 2.12=ly	0	1
+pair	fixed	3	-1	3154	merged	next	qofol shol	3.8=qo 2.4=p 1.1=ol 1.3=sh 4.17=ol	0	0
+pair	fixed	3	-1	3155	merged	next	qofol shol	3.8=qo 2.4=p 1.1=ol 1.3=sh 4.17=ol	0	0
+pair	fixed	3	-1	3156	literal	next	qofol shol	3.8=q 2.11=o 1.8=f 4.17=ol 1.3=sh 4.17=ol	0	0
+pair	fixed	3	-1	3156	merged	next	qofol shol	3.8=qo 2.4=p 1.1=ol 1.3=sh 4.17=ol	0	0
+pair	fixed	3	-1	3312	merged	next	qofol shol	3.11=mq 2.4=op 1.5=ol 1.7=sho 4.8=ly	1	1
+pair	follow	0	1	2011	literal	prev	daiin qopchypcho	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o	0	0
+pair	follow	0	1	2011	merged	pair	qopchypcho qofol	2.1=mq 3.12=op 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=o 3.15=p 4.8=o 1.9=l	1	0
+pair	follow	0	1	2011	merged	exact	qopchypcho qofol	1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=o 3.15=p 4.8=o 1.9=l	0	0
+pair	follow	0	1	2011	merged	prev	daiin qopchypcho	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o	0	0
+pair	follow	0	1	2011	merged	left	daiin qopchypcho qofol	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=o 3.15=p 4.8=o 1.9=l	0	0
+pair	follow	0	1	2012	literal	prev	daiin qopchypcho	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o	0	0
+pair	follow	0	1	2012	merged	pair	qopchypcho qofol	2.1=mq 3.12=op 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=op 3.12=o 4.17=l	1	0
+pair	follow	0	1	2012	merged	exact	qopchypcho qofol	1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=op 3.12=o 4.17=l	0	0
+pair	follow	0	1	2012	merged	prev	daiin qopchypcho	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o	0	0
+pair	follow	0	1	2012	merged	left	daiin qopchypcho qofol	1.3=da 2.11=iin 1.1=q 2.12=o 3.15=p 4.14=ch 1.14=ypch 2.12=o 1.1=q 2.12=op 3.12=o 4.17=l	0	0
+pair	follow	0	1	2024	literal	prev	daiin qopchypcho	1.4=eyd 2.13=a 3.11=iin 1.1=q 2.12=op 3.15=ch 4.15=ypch 1.5=o	2	0
+pair	follow	0	1	2024	merged	prev	daiin qopchypcho	1.4=eyd 2.13=a 3.11=iin 1.1=q 2.12=op 3.15=ch 4.15=ypch 1.5=o	2	0
+pair	follow	0	1	2025	literal	prev	daiin qopchypcho	1.4=eyd 2.13=a 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2025	merged	prev	daiin qopchypcho	1.4=eyd 2.13=a 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2026	literal	prev	daiin qopchypcho	2.4=eyd 3.2=a 4.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2026	merged	prev	daiin qopchypcho	2.4=eyd 3.2=a 4.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2027	literal	prev	daiin qopchypcho	2.4=eyd 3.2=a 4.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2027	merged	prev	daiin qopchypcho	2.4=eyd 3.2=a 4.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	2	1
+pair	follow	0	1	2028	literal	prev	daiin qopchypcho	2.11=nda 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2028	merged	prev	daiin qopchypcho	2.11=nda 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2029	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2029	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2030	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2030	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2031	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2031	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+pair	follow	0	1	2032	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	0	1
+pair	follow	0	1	2032	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	0	1
+pair	follow	0	1	2033	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	0	1
+pair	follow	0	1	2033	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	0	1
+pair	follow	0	1	2034	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o	0	0
+pair	follow	0	1	2034	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o	0	0
+pair	follow	0	1	2035	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o	0	0
+pair	follow	0	1	2035	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=o	0	0
+pair	follow	0	-1	2011	literal	prev	daiin qopchypcho	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o	1	0
+pair	follow	0	-1	2011	merged	pair	qopchypcho qofol	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	0	0
+pair	follow	0	-1	2011	merged	exact	qopchypcho qofol	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	0	0
+pair	follow	0	-1	2011	merged	prev	daiin qopchypcho	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o	1	0
+pair	follow	0	-1	2011	merged	left	daiin qopchypcho qofol	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	1	0
+pair	follow	0	-1	2012	literal	prev	daiin qopchypcho	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o	1	0
+pair	follow	0	-1	2012	merged	pair	qopchypcho qofol	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	0	0
+pair	follow	0	-1	2012	merged	exact	qopchypcho qofol	1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	0	0
+pair	follow	0	-1	2012	merged	prev	daiin qopchypcho	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o	1	0
+pair	follow	0	-1	2012	merged	left	daiin qopchypcho qofol	3.3=yda 2.11=iin 1.1=q 4.8=o 3.15=p 2.14=ch 1.14=ypch 4.8=o 1.1=q 4.8=o 3.15=p 2.12=o 1.9=l	1	0
+pair	follow	0	-1	2029	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2029	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2030	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2030	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2031	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2031	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2032	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2032	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=q 4.12=op 3.15=ch 2.15=ypch 1.5=ok	1	1
+pair	follow	0	-1	2033	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	0	-1	2033	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	0	-1	2034	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	0	-1	2034	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	0	-1	2035	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	0	-1	2035	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	2	1
+pair	follow	1	1	2878	literal	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	1	1
+pair	follow	1	1	2878	merged	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	1	1
+pair	follow	1	1	2879	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2879	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2880	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2880	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2881	literal	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2881	merged	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2882	literal	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2882	merged	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2883	literal	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2883	merged	prev	daiin qopchypcho	2.2=d 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	0	1
+pair	follow	1	1	2884	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2884	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2885	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2885	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.6=od	2	1
+pair	follow	1	1	2886	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.15=ypch 3.9=od	2	1
+pair	follow	1	1	2886	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=q 4.10=op 1.13=ch 2.15=ypch 3.9=od	2	1
+pair	follow	1	1	2887	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=qo 4.10=p 1.13=ch 2.15=ypch 3.9=od	2	1
+pair	follow	1	1	2887	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=qo 4.10=p 1.13=ch 2.15=ypch 3.9=od	2	1
+pair	follow	1	1	2888	literal	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=qo 4.10=p 1.13=ch 2.15=ypch 3.13=o	2	0
+pair	follow	1	1	2888	merged	prev	daiin qopchypcho	2.3=eyd 3.12=aii 4.9=n 3.1=qo 4.10=p 1.13=ch 2.15=ypch 3.13=o	2	0
+pair	follow	1	-1	2879	literal	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2879	merged	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2880	literal	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2880	merged	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2881	literal	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2881	merged	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.6=ok	1	1
+pair	follow	1	-1	2882	literal	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2882	merged	prev	daiin qopchypcho	4.2=yd 3.12=ai 2.10=in 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2883	literal	prev	daiin qopchypcho	4.2=yd 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2883	merged	prev	daiin qopchypcho	4.2=yd 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2884	literal	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2884	merged	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2885	literal	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2885	merged	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2886	literal	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2886	merged	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=q 2.11=op 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2887	literal	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=qo 2.11=p 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2887	merged	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=qo 2.11=p 1.13=ch 4.13=ypch 3.9=od	1	1
+pair	follow	1	-1	2888	literal	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=qo 2.11=p 1.13=ch 4.13=ypch 3.13=o	1	0
+pair	follow	1	-1	2888	merged	prev	daiin qopchypcho	4.6=od 3.12=aii 2.10=n 3.1=qo 2.11=p 1.13=ch 4.13=ypch 3.13=o	1	0
+pair	follow	1	-1	2930	merged	pair	qopchypcho qofol	4.1=mqo 3.17=pch 2.16=ypch 1.4=o 3.3=qo 2.12=p 1.4=o 4.15=l	1	0
+pair	follow	1	-1	2931	merged	pair	qopchypcho qofol	4.1=mqo 3.17=pch 2.16=ypch 1.4=o 3.3=qo 2.12=p 1.4=o 4.15=l	1	0
+pair	follow	1	-1	2932	merged	pair	qopchypcho qofol	4.1=mqo 3.17=pch 2.16=ypch 1.4=o 3.3=qo 2.12=p 1.4=o 4.15=l	1	0
+pair	follow	1	-1	2933	merged	pair	qopchypcho qofol	4.1=mqo 3.17=pch 2.16=ypch 1.4=o 3.3=qo 2.12=p 1.4=o 4.15=l	1	0
+pair	follow	1	-1	2934	merged	pair	qopchypcho qofol	4.1=mqo 3.17=pch 2.16=ypch 1.4=o 3.3=qo 2.12=p 1.4=o 4.15=l	1	0
+pair	follow	1	-1	3317	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3318	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3319	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3320	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3321	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3322	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	1	-1	3323	merged	next	qofol shol	1.8=q 4.17=op 3.5=olsh 2.3=ol	0	0
+pair	follow	2	1	111	merged	next	qofol shol	3.1=amq 4.8=op 1.9=o 2.9=l 4.15=sh 1.9=o 2.9=l	2	0
+pair	follow	2	1	112	merged	next	qofol shol	3.1=amq 4.8=op 1.9=o 2.9=l 4.15=sh 1.9=o 2.9=l	2	0
+pair	follow	2	1	113	merged	next	qofol shol	3.1=amq 4.8=op 1.9=o 2.9=l 4.15=sh 1.9=o 2.9=l	2	0
+pair	follow	2	1	169	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o	0	0
+pair	follow	2	1	169	merged	pair	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	169	merged	exact	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	169	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o	0	0
+pair	follow	2	1	169	merged	next	qofol shol	3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	169	merged	left	daiin qopchypcho qofol	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	169	merged	right	qopchypcho qofol shol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	169	merged	both	daiin qopchypcho qofol shol	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o	0	0
+pair	follow	2	1	170	merged	pair	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	merged	exact	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o	0	0
+pair	follow	2	1	170	merged	next	qofol shol	3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	merged	left	daiin qopchypcho qofol	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	merged	right	qopchypcho qofol shol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	170	merged	both	daiin qopchypcho qofol shol	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	171	merged	pair	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	171	merged	exact	qopchypcho qofol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l	0	0
+pair	follow	2	1	171	merged	next	qofol shol	3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	171	merged	right	qopchypcho qofol shol	3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=o 3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	172	merged	next	qofol shol	3.1=qo 4.9=p 1.10=o 2.10=l 4.16=sh 1.10=o 2.10=l	0	0
+pair	follow	2	1	180	literal	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	180	merged	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	181	literal	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	181	merged	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	182	literal	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	182	merged	prev	daiin qopchypcho	2.5=eyd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	2	1
+pair	follow	2	1	183	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	183	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	184	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	184	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	185	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	185	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	186	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	186	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	187	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	187	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	188	literal	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	188	merged	prev	daiin qopchypcho	2.5=yd 3.11=aii 4.8=n 2.1=qo 3.14=pch 4.13=ypch 1.3=ok	1	1
+pair	follow	2	1	193	literal	prev	daiin qopchypcho	1.1=da 2.12=iin 2.1=q 3.15=o 4.13=pch 1.14=ypch 2.13=o	0	0
+pair	follow	2	1	193	merged	prev	daiin qopchypcho	1.1=da 2.12=iin 2.1=q 3.15=o 4.13=pch 1.14=ypch 2.13=o	0	0
+pair	follow	2	-1	169	merged	next	qofol shol	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l 4.16=sh 3.5=o 2.10=l	0	0
+pair	follow	2	-1	170	merged	next	qofol shol	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l 4.16=sh 3.5=o 2.10=l	0	0
+pair	follow	2	-1	171	merged	next	qofol shol	2.1=q 1.10=o 4.9=p 3.5=o 2.10=l 4.16=sh 3.5=o 2.10=l	0	0
+pair	follow	2	-1	175	literal	prev	daiin qopchypcho	3.4=eyd 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.6=ok	2	1
+pair	follow	2	-1	175	merged	prev	daiin qopchypcho	3.4=eyd 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.6=ok	2	1
+pair	follow	2	-1	176	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.6=ok	1	1
+pair	follow	2	-1	176	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.6=ok	1	1
+pair	follow	2	-1	177	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=p 1.13=ch 4.13=ypch 3.5=ok	1	1
+pair	follow	2	-1	177	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=p 1.13=ch 4.13=ypch 3.5=ok	1	1
+pair	follow	2	-1	178	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	178	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	179	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	179	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	180	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	180	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 3.1=qo 2.16=pch 1.14=ypch 4.2=ok	1	1
+pair	follow	2	-1	181	literal	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	181	merged	prev	daiin qopchypcho	3.8=od 2.12=ai 1.9=in 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	182	literal	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	182	merged	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	183	literal	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	183	merged	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	184	literal	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	184	merged	prev	daiin qopchypcho	3.8=od 2.12=aii 1.9=n 2.1=q 1.10=op 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	185	literal	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	185	merged	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	186	literal	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	186	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	186	merged	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.9=od	1	1
+pair	follow	2	-1	187	literal	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o	1	0
+pair	follow	2	-1	187	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	187	merged	exact	qopchypcho qofol	2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o 2.1=qo 1.10=p 4.2=o 3.16=l	0	0
+pair	follow	2	-1	187	merged	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o	1	0
+pair	follow	2	-1	187	merged	left	daiin qopchypcho qofol	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	188	literal	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o	1	0
+pair	follow	2	-1	188	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	188	merged	exact	qopchypcho qofol	2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o 2.1=qo 1.10=p 4.2=o 3.16=l	0	0
+pair	follow	2	-1	188	merged	prev	daiin qopchypcho	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o	1	0
+pair	follow	2	-1	188	merged	left	daiin qopchypcho qofol	3.4=yd 2.12=aii 1.9=n 2.1=qo 1.10=p 4.12=chy 3.14=pch 2.13=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	189	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	190	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	191	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	193	merged	pair	qopchypcho qofol	3.2=mqo 2.16=pch 1.14=ypch 4.2=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	193	merged	carry	qopchypcho qofol	3.2=mq 2.13=op 1.13=chy 4.13=pch 3.15=o 2.1=qo 1.10=p 4.2=o 3.16=l	1	0
+pair	follow	2	-1	233	literal	prev	daiin qopchypcho	3.5=yd 2.13=ai 1.10=in 2.3=q 1.11=op 4.13=chy 3.15=pch 2.10=o	1	0
+pair	follow	2	-1	233	merged	prev	daiin qopchypcho	3.5=yd 2.13=ai 1.10=in 2.3=q 1.11=op 4.13=chy 3.15=pch 2.10=o	1	0
+pair	follow	3	1	1079	literal	prev	daiin qopchypcho	4.7=da 1.11=iin 2.1=qo 3.14=pch 4.13=ypch 1.5=ok	0	1
+pair	follow	3	1	1079	merged	prev	daiin qopchypcho	4.7=da 1.11=iin 2.1=qo 3.14=pch 4.13=ypch 1.5=ok	0	1
+pair	follow	3	1	1132	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+pair	follow	3	1	1132	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+pair	follow	3	1	1133	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+pair	follow	3	1	1133	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+pair	follow	3	-1	1107	merged	pair	qopchypcho qofol	1.1=mq 4.10=op 3.14=ch 2.8=y 1.15=pch 4.10=o 2.2=q 1.12=op 4.10=o 3.9=lk	1	1
+pair	follow	3	-1	1132	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+pair	follow	3	-1	1132	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+pair	follow	3	-1	1133	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+pair	follow	3	-1	1133	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+clip	fixed	0	1	1253	literal	next	qofol shol	2.5=q 3.15=o 4.4=f 1.15=ol 1.17=sho 2.12=l	0	0
+clip	fixed	0	1	1253	merged	next	qofol shol	2.5=q 3.15=o 4.4=f 1.15=ol 1.17=sho 2.12=l	0	0
+clip	fixed	0	1	1254	literal	next	qofol shol	2.5=q 3.15=o 4.4=f 1.15=ol 1.17=sho 2.12=l	0	0
+clip	fixed	0	1	1254	merged	next	qofol shol	2.5=q 3.15=o 4.4=f 1.15=ol 1.17=sho 2.12=l	0	0
+clip	fixed	0	1	2015	literal	next	qofol shol	1.1=q 2.8=o 3.3=fo 4.12=l 4.14=sh 1.5=o 2.1=ly	0	1
+clip	fixed	0	1	2015	merged	next	qofol shol	1.1=q 2.8=o 3.3=fo 4.12=l 4.14=sh 1.5=o 2.1=ly	0	1
+clip	fixed	0	1	2016	literal	next	qofol shol	1.1=q 2.8=o 3.3=fo 4.12=l 4.14=sh 1.5=o 2.1=l	0	0
+clip	fixed	0	1	2016	merged	next	qofol shol	1.1=q 2.8=o 3.3=fo 4.12=l 4.14=sh 1.5=o 2.1=l	0	0
+clip	fixed	0	1	2375	literal	next	qofol shol	1.8=q 2.3=o 3.10=fo 4.15=l 3.6=sho 4.15=l	0	0
+clip	fixed	0	1	2375	merged	next	qofol shol	1.8=q 2.3=o 3.10=fo 4.15=l 3.6=sho 4.15=l	0	0
+clip	fixed	0	1	2376	literal	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+clip	fixed	0	1	2376	merged	next	qofol shol	1.8=q 2.3=o 3.5=fol 3.6=sho 4.15=l	0	0
+clip	fixed	0	1	2506	literal	next	qofol shol	1.10=qo 2.2=f 3.7=ol 3.9=sho 4.17=l	0	0
+clip	fixed	0	1	2506	merged	next	qofol shol	1.10=qo 2.2=f 3.7=ol 3.9=sho 4.17=l	0	0
+clip	fixed	0	1	2507	literal	next	qofol shol	1.10=qo 2.2=f 3.7=ol 3.9=sho 4.17=l	0	0
+clip	fixed	0	1	2507	merged	next	qofol shol	1.10=qo 2.2=f 3.7=ol 3.9=sho 4.17=l	0	0
+clip	fixed	0	1	2922	literal	next	qofol shol	1.17=qo 2.3=fo 3.11=l 4.17=sh 1.12=ol	0	0
+clip	fixed	0	1	2922	merged	next	qofol shol	1.17=qo 2.3=fo 3.11=l 4.17=sh 1.12=ol	0	0
+clip	fixed	0	1	2923	literal	next	qofol shol	1.17=qo 2.3=f 3.6=o 4.15=l 4.17=sh 1.12=ol	0	0
+clip	fixed	0	1	2923	merged	next	qofol shol	1.17=qo 2.3=f 3.6=o 4.15=l 4.17=sh 1.12=ol	0	0
+clip	fixed	0	1	2968	literal	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	2968	merged	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	2969	literal	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	2969	merged	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	2970	literal	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	2970	merged	next	qofol shol	4.1=q 1.8=o 2.4=fo 3.2=l 2.1=sho 3.2=l	0	0
+clip	fixed	0	1	3323	merged	prev	daiin qopchypcho	3.14=dai 4.16=in 4.8=q 1.3=o 2.16=fch 3.7=ypch 4.6=ok	0	1
+clip	fixed	0	-1	355	literal	next	qofol shol	3.5=q 2.17=ofo 1.10=l 1.1=sho 4.2=ly	0	1
+clip	fixed	0	-1	355	merged	next	qofol shol	3.5=q 2.17=ofo 1.10=l 1.1=sho 4.2=ly	0	1
+clip	fixed	0	-1	652	merged	next	qofol shol	3.10=q 2.4=op 1.5=ol 2.11=sh 1.5=ol	0	0
+clip	fixed	0	-1	653	merged	next	qofol shol	3.10=q 2.4=op 1.5=ol 2.11=sh 1.5=ol	0	0
+clip	fixed	0	-1	654	merged	next	qofol shol	3.10=q 2.4=op 1.5=ol 2.11=sh 1.5=ol	0	0
+clip	fixed	0	-1	937	literal	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	937	merged	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	938	literal	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	938	merged	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	939	literal	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	939	merged	next	qofol shol	3.15=mq 2.13=o 1.15=fo 4.3=l 4.17=sh 3.10=ol	1	0
+clip	fixed	0	-1	1252	literal	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1252	merged	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1253	literal	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1253	merged	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1254	literal	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1254	merged	next	qofol shol	2.5=q 1.16=ofo 4.9=l 1.17=sho 4.9=l	0	0
+clip	fixed	0	-1	1386	merged	next	qofol shol	2.7=qo 1.3=p 4.1=ol 4.3=sh 3.17=ol	0	0
+clip	fixed	0	-1	2029	literal	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+clip	fixed	0	-1	2029	merged	next	qofol shol	1.1=q 4.13=ofo 3.17=l 4.14=sho 3.17=l	0	0
+clip	fixed	0	-1	2376	literal	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+clip	fixed	0	-1	2376	merged	next	qofol shol	1.8=q 4.5=o 3.5=fol 3.6=sho 2.8=ly	0	1
+clip	fixed	0	-1	2505	merged	next	qofol shol	1.10=q 4.3=op 3.7=ol 1.3=sh 4.3=o 3.16=l	0	0
+clip	fixed	0	-1	2506	merged	next	qofol shol	1.10=q 4.3=op 3.7=ol 1.3=sh 4.3=o 3.16=l	0	0
+clip	fixed	0	-1	2903	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2903	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2904	literal	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2904	merged	next	qofol shol	4.1=amq 3.14=ofo 2.8=l 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2905	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2905	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2906	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2906	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2907	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2907	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2908	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2908	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2909	literal	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2909	merged	next	qofol shol	4.1=amq 3.14=o 2.3=f 1.12=ol 3.15=sho 2.8=l	2	0
+clip	fixed	0	-1	2956	literal	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+clip	fixed	0	-1	2956	merged	next	qofol shol	4.1=q 3.15=ofo 2.9=l 3.16=sho 2.9=l	0	0
+clip	fixed	0	-1	2974	literal	next	qofol shol	4.1=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2974	merged	next	qofol shol	4.1=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2979	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2979	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2980	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2980	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2981	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2981	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2982	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2982	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2983	literal	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2983	merged	next	qofol shol	4.2=mqo 3.15=fol 2.1=sh 1.13=ol	1	0
+clip	fixed	0	-1	2984	literal	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2984	merged	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2985	literal	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2985	merged	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2986	literal	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	2986	merged	next	qofol shol	4.2=qo 3.15=fol 2.1=sh 1.13=ol	0	0
+clip	fixed	0	-1	3159	literal	next	qofol shol	4.5=q 3.10=o 2.8=f 1.16=ol 2.4=sh 1.16=ol	0	0
+clip	fixed	0	-1	3159	merged	next	qofol shol	4.5=q 3.10=o 2.8=f 1.16=ol 2.4=sh 1.16=ol	0	0
+clip	fixed	0	-1	3160	literal	next	qofol shol	4.5=q 3.10=o 2.8=f 1.16=ol 2.4=sh 1.16=ol	0	0
+clip	fixed	0	-1	3160	merged	next	qofol shol	4.5=q 3.10=o 2.8=f 1.16=ol 2.4=sh 1.16=ol	0	0
+clip	fixed	0	-1	3319	literal	next	qofol shol	4.8=q 3.8=o 2.11=fo 1.8=l 2.7=sho 1.8=l	0	0
+clip	fixed	0	-1	3319	merged	next	qofol shol	4.8=q 3.8=o 2.11=fo 1.8=l 2.7=sho 1.8=l	0	0
+clip	fixed	1	1	1384	literal	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1384	merged	prev	daiin qopchypcho	2.12=dai 3.15=in 3.6=q 4.15=o 1.13=fch 2.3=ypch 3.4=oka	0	2
+clip	fixed	1	1	1384	merged	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1385	literal	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1385	merged	prev	daiin qopchypcho	2.12=dai 3.15=in 3.6=q 4.15=o 1.13=fch 2.3=ypch 3.4=oka	0	2
+clip	fixed	1	1	1385	merged	next	qofol shol	3.6=q 4.15=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1390	literal	next	qofol shol	3.6=q 4.11=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1390	merged	next	qofol shol	3.6=q 4.11=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	1	1	1890	literal	next	qofol shol	3.15=q 4.5=o 1.11=fol 1.13=sh 2.2=o 3.7=ld	0	1
+clip	fixed	1	1	1890	merged	next	qofol shol	3.15=q 4.5=o 1.11=fol 1.13=sh 2.2=o 3.7=ld	0	1
+clip	fixed	1	1	2698	literal	next	qofol shol	2.14=q 3.5=o 4.13=fo 1.12=l 1.14=sh 2.9=ol	0	0
+clip	fixed	1	1	2698	merged	next	qofol shol	2.14=q 3.5=o 4.13=fo 1.12=l 1.14=sh 2.9=ol	0	0
+clip	fixed	1	-1	18	merged	next	qofol shol	1.14=amq 4.6=op 3.11=o 2.3=l 3.12=sho 2.3=l	2	0
+clip	fixed	1	-1	52	merged	next	qofol shol	1.14=q 4.7=op 3.11=ol 4.14=sh 3.11=ol	0	0
+clip	fixed	1	-1	53	merged	next	qofol shol	1.14=q 4.7=op 3.11=ol 4.14=sh 3.11=ol	0	0
+clip	fixed	1	-1	54	merged	next	qofol shol	1.14=q 4.7=op 3.11=ol 4.14=sh 3.11=ol	0	0
+clip	fixed	1	-1	55	merged	next	qofol shol	1.14=q 4.7=op 3.11=ol 4.14=sh 3.11=ol	0	0
+clip	fixed	1	-1	299	literal	next	qofol shol	4.1=mqo 3.15=fol 3.17=sho 2.9=l	1	0
+clip	fixed	1	-1	299	merged	next	qofol shol	4.1=mqo 3.15=fol 3.17=sho 2.9=l	1	0
+clip	fixed	1	-1	340	literal	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	340	merged	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	341	literal	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	341	merged	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	342	literal	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	342	merged	next	qofol shol	4.1=q 3.16=ofo 2.10=l 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	343	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	343	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	344	literal	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	344	merged	next	qofol shol	4.1=qo 3.16=fol 3.17=sho 2.10=l	0	0
+clip	fixed	1	-1	345	literal	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	345	merged	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	346	literal	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	346	merged	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	347	literal	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	347	merged	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	348	literal	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	348	merged	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	349	literal	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	349	merged	next	qofol shol	4.1=qo 3.16=fol 2.1=sh 1.14=ol	0	0
+clip	fixed	1	-1	913	merged	next	qofol shol	4.13=q 3.8=op 2.11=o 1.2=l 1.17=sh 4.7=ol	0	0
+clip	fixed	1	-1	1607	merged	next	qofol shol	3.11=q 2.4=op 1.5=ol 2.12=sh 1.5=ol	0	0
+clip	fixed	1	-1	1608	merged	next	qofol shol	3.11=q 2.4=op 1.5=ol 2.12=sh 1.5=ol	0	0
+clip	fixed	1	-1	1660	literal	next	qofol shol	3.12=q 2.5=o 1.12=fo 4.9=l 1.8=sho 4.9=l	0	0
+clip	fixed	1	-1	1660	merged	next	qofol shol	3.12=q 2.5=op 1.6=ol 1.8=sho 4.9=l	0	0
+clip	fixed	1	-1	1890	literal	next	qofol shol	3.15=q 2.2=o 1.11=fol 1.13=sho 4.13=l	0	0
+clip	fixed	1	-1	1890	merged	next	qofol shol	3.15=q 2.2=o 1.11=fol 1.13=sho 4.13=l	0	0
+clip	fixed	1	-1	2359	merged	next	qofol shol	2.8=qo 1.3=p 4.1=ol 1.8=sh 4.1=ol	0	0
+clip	fixed	1	-1	2363	merged	next	qofol shol	2.8=qo 1.3=p 4.1=ol 1.8=sh 4.1=ol	0	0
+clip	fixed	1	-1	3167	literal	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3167	merged	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3168	literal	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3168	merged	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3169	literal	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3169	merged	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3171	literal	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3171	merged	next	qofol shol	1.5=q 4.17=of 3.1=ol 3.3=sh 2.17=ol	0	0
+clip	fixed	1	-1	3464	merged	next	qofol shol	1.11=q 4.3=op 3.7=ol 2.15=sh 1.5=ol	0	0
+clip	fixed	1	-1	3465	merged	next	qofol shol	1.11=q 4.3=op 3.7=ol 2.15=sh 1.5=ol	0	0
+clip	fixed	1	-1	3466	merged	next	qofol shol	1.11=q 4.3=op 3.7=ol 2.15=sh 1.5=ol	0	0
+clip	fixed	2	1	146	literal	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.11=lsh	0	2
+clip	fixed	2	1	146	merged	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.11=lsh	0	2
+clip	fixed	2	1	147	literal	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.11=lsh	0	2
+clip	fixed	2	1	147	merged	next	qofol shol	2.17=qo 3.1=fo 4.7=l 4.13=sh 1.14=o 2.11=lsh	0	2
+clip	fixed	2	1	1462	literal	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+clip	fixed	2	1	1462	merged	next	qofol shol	4.6=q 1.13=o 2.9=fo 3.17=l 2.5=sho 3.17=l	0	0
+clip	fixed	2	1	2287	literal	next	qofol shol	3.6=q 4.1=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	2	1	2287	merged	next	qofol shol	3.6=q 4.1=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	2	1	2288	literal	next	qofol shol	3.6=q 4.1=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	2	1	2288	merged	next	qofol shol	3.6=q 4.1=o 1.6=fo 2.5=l 1.2=sho 2.5=l	0	0
+clip	fixed	2	-1	146	literal	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=lm	0	1
+clip	fixed	2	-1	146	merged	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=lm	0	1
+clip	fixed	2	-1	147	literal	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=l	0	0
+clip	fixed	2	-1	147	merged	next	qofol shol	2.17=q 1.14=o 4.11=fol 4.13=sho 3.6=l	0	0
+clip	fixed	2	-1	516	literal	next	qofol shol	1.6=q 4.9=o 3.8=fo 2.6=l 3.4=sho 2.6=l	0	0
+clip	fixed	2	-1	516	merged	next	qofol shol	1.6=q 4.9=o 3.8=fo 2.6=l 3.4=sho 2.6=l	0	0
+clip	fixed	2	-1	517	literal	next	qofol shol	1.6=q 4.9=o 3.8=fo 2.6=l 3.4=sho 2.6=l	0	0
+clip	fixed	2	-1	517	merged	next	qofol shol	1.6=q 4.9=o 3.8=fo 2.6=l 3.4=sho 2.6=l	0	0
+clip	fixed	2	-1	1183	literal	next	qofol shol	4.1=amq 3.16=of 2.14=o 1.10=l 3.17=sh 2.14=o 1.10=l	2	0
+clip	fixed	2	-1	1183	merged	next	qofol shol	4.1=amq 3.16=of 2.14=o 1.10=l 3.17=sh 2.14=o 1.10=l	2	0
+clip	fixed	2	-1	1184	literal	next	qofol shol	4.1=amq 3.16=of 2.14=o 1.10=l 3.17=sh 2.14=o 1.10=l	2	0
+clip	fixed	2	-1	1184	merged	next	qofol shol	4.1=amq 3.16=of 2.14=o 1.10=l 3.17=sh 2.14=o 1.10=l	2	0
+clip	fixed	2	-1	1462	merged	next	qofol shol	4.6=q 3.1=op 2.3=ol 3.9=sh 2.3=ol	0	0
+clip	fixed	2	-1	1466	merged	next	qofol shol	4.6=q 3.1=op 2.3=ol 3.9=sh 2.3=ol	0	0
+clip	fixed	2	-1	2224	literal	next	qofol shol	3.5=q 2.9=o 1.5=f 4.15=ol 1.1=sh 4.15=ol	0	0
+clip	fixed	2	-1	2224	merged	next	qofol shol	3.5=q 2.9=o 1.5=f 4.15=ol 1.1=sh 4.15=ol	0	0
+clip	fixed	2	-1	2408	merged	next	qofol shol	3.9=q 2.2=op 1.3=ol 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2409	merged	next	qofol shol	3.9=q 2.2=op 1.3=ol 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2410	merged	next	qofol shol	3.9=q 2.2=op 1.3=ol 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2411	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.6=l 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2411	merged	next	qofol shol	3.9=q 2.2=op 1.3=ol 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2412	literal	next	qofol shol	3.9=q 2.2=o 1.9=fo 4.6=l 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2412	merged	next	qofol shol	3.9=q 2.2=op 1.3=ol 2.10=sh 1.3=ol	0	0
+clip	fixed	2	-1	2918	literal	next	qofol shol	2.1=q 1.14=ofo 4.16=l 1.15=sho 4.16=l	0	0
+clip	fixed	2	-1	2918	merged	next	qofol shol	2.1=q 1.14=ofo 4.16=l 1.15=sho 4.16=l	0	0
+clip	fixed	2	-1	3047	literal	next	qofol shol	2.3=qo 1.16=fol 1.17=sho 4.8=l	0	0
+clip	fixed	2	-1	3047	merged	next	qofol shol	2.3=qo 1.16=fol 1.17=sho 4.8=l	0	0
+clip	fixed	2	-1	3263	merged	next	qofol shol	2.8=qo 1.3=p 4.1=ol 1.8=sh 4.1=ol	0	0
+clip	fixed	3	-1	199	literal	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+clip	fixed	3	-1	199	merged	next	qofol shol	2.2=q 1.15=ofo 4.17=l 1.16=sho 4.17=l	0	0
+clip	fixed	3	-1	1152	literal	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	1152	merged	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	1153	literal	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	1153	merged	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	1154	literal	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	1154	merged	next	qofol shol	1.2=q 4.15=ofo 3.10=l 4.16=sho 3.10=l	0	0
+clip	fixed	3	-1	2064	literal	next	qofol shol	4.1=q 3.17=ofo 2.10=l 3.5=sh 2.4=o 1.15=l	0	0
+clip	fixed	3	-1	2064	merged	next	qofol shol	4.1=q 3.17=ofo 2.10=l 3.5=sh 2.4=o 1.15=l	0	0
+clip	fixed	3	-1	2314	merged	next	qofol shol	4.7=q 3.1=op 2.4=ol 3.10=sh 2.4=ol	0	0
+clip	fixed	3	-1	3310	merged	next	qofol shol	3.11=mq 2.4=op 1.5=ol 4.13=sh 3.5=ol	1	0
+clip	fixed	3	-1	3311	merged	next	qofol shol	3.11=mq 2.4=op 1.5=ol 4.13=sh 3.5=ol	1	0
+clip	fixed	3	-1	3346	merged	next	qofol shol	3.11=q 2.5=op 1.6=ol 2.12=sh 1.6=ol	0	0
+clip	follow	0	1	2021	literal	prev	daiin qopchypcho	2.8=od 3.2=a 4.11=iin 2.1=qo 3.15=pch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2021	merged	prev	daiin qopchypcho	2.8=od 3.2=a 4.11=iin 2.1=qo 3.15=pch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2028	literal	prev	daiin qopchypcho	2.11=nda 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2028	merged	prev	daiin qopchypcho	2.11=nda 3.11=iin 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2029	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2029	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2030	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2030	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 1.1=qo 2.12=p 3.15=ch 4.15=ypch 1.5=ok	1	1
+clip	follow	0	1	2031	literal	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	1	1
+clip	follow	0	1	2031	merged	prev	daiin qopchypcho	2.11=nda 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	1	1
+clip	follow	0	1	2032	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2032	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2033	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2033	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2034	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2034	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2035	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2035	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2036	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2036	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 2.1=qo 3.12=p 4.14=chy 1.14=pch 2.5=ok	0	1
+clip	follow	0	1	2037	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.5=ok	0	1
+clip	follow	0	1	2037	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.5=ok	0	1
+clip	follow	0	1	2038	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2038	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2039	literal	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2039	merged	prev	daiin qopchypcho	2.3=da 3.11=i 4.11=in 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2040	literal	prev	daiin qopchypcho	4.3=d 1.11=aii 2.11=n 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2040	merged	prev	daiin qopchypcho	4.3=d 1.11=aii 2.11=n 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	0	0
+clip	follow	0	1	2041	literal	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	1	0
+clip	follow	0	1	2041	merged	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 3.1=qo 4.15=pch 1.4=y 2.15=pch 3.17=o	1	0
+clip	follow	0	1	2042	literal	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2042	merged	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2043	literal	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2043	merged	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2044	literal	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2044	merged	prev	daiin qopchypcho	4.4=yd 1.11=aii 2.11=n 1.2=qo 2.15=pch 3.4=y 4.15=pch 1.1=ok	1	1
+clip	follow	0	1	2061	literal	prev	daiin qopchypcho	1.4=da 2.12=iin 1.2=q 2.13=op 3.15=ch 4.16=ypch 1.6=ok	0	1
+clip	follow	0	1	2061	merged	prev	daiin qopchypcho	1.4=da 2.12=iin 1.2=q 2.13=op 3.15=ch 4.16=ypch 1.6=ok	0	1
+clip	follow	0	-1	2015	merged	pair	qopchypcho qofol	2.1=mqo 1.11=p 4.14=chy 3.15=p 2.14=ch 1.5=o 3.1=q 2.12=op 1.5=o 4.17=l	1	0
+clip	follow	0	-1	2021	literal	prev	daiin qopchypcho	2.8=od 1.2=a 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2021	merged	prev	daiin qopchypcho	2.8=od 1.2=a 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2022	literal	prev	daiin qopchypcho	2.8=od 1.2=a 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2022	merged	prev	daiin qopchypcho	2.8=od 1.2=a 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2024	literal	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2024	merged	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2025	literal	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2025	merged	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2026	literal	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2026	merged	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2027	literal	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2027	merged	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2028	literal	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2028	merged	prev	daiin qopchypcho	1.10=da 4.11=iin 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	0	1
+clip	follow	0	-1	2029	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2029	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2030	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2030	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 2.1=qo 1.14=pch 4.15=ypch 3.5=ok	1	1
+clip	follow	0	-1	2031	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	1	1
+clip	follow	0	-1	2031	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	1	1
+clip	follow	0	-1	2032	literal	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	1	1
+clip	follow	0	-1	2032	merged	prev	daiin qopchypcho	1.4=yda 4.11=i 3.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	1	1
+clip	follow	0	-1	2033	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2033	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 1.1=qo 4.15=pch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2034	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2034	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2035	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2035	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2036	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2036	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 2.1=qo 1.14=p 4.14=ch 3.16=ypch 2.5=ok	2	1
+clip	follow	0	-1	2037	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.5=ok	2	1
+clip	follow	0	-1	2037	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.5=ok	2	1
+clip	follow	0	-1	2038	literal	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	2	0
+clip	follow	0	-1	2038	merged	prev	daiin qopchypcho	2.4=eyd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	2	0
+clip	follow	0	-1	2039	literal	prev	daiin qopchypcho	2.4=yd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2039	merged	prev	daiin qopchypcho	2.4=yd 1.11=ai 4.11=in 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2040	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2040	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2041	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2041	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 3.1=qo 2.15=pch 1.4=y 4.15=pch 3.17=o	1	0
+clip	follow	0	-1	2042	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	0	-1	2042	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	0	-1	2043	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	0	-1	2043	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	0	-1	2044	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	0	-1	2044	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.11=n 1.2=qo 4.15=pch 3.4=y 2.15=pch 1.1=ok	1	1
+clip	follow	1	1	2870	literal	prev	daiin qopchypcho	4.2=yd 1.12=a 2.10=iin 3.1=q 4.10=op 1.13=ch 2.6=y 3.12=p 4.12=ch 1.10=op	1	1
+clip	follow	1	1	2870	merged	prev	daiin qopchypcho	4.2=yd 1.12=a 2.10=iin 3.1=q 4.10=op 1.13=ch 2.6=y 3.12=p 4.12=ch 1.10=op	1	1
+clip	follow	1	1	2871	literal	prev	daiin qopchypcho	4.2=yd 1.12=a 2.10=iin 3.1=q 4.10=op 1.13=ch 2.6=y 3.12=p 4.12=ch 1.10=op	1	1
+clip	follow	1	1	2871	merged	prev	daiin qopchypcho	4.2=yd 1.12=a 2.10=iin 3.1=q 4.10=op 1.13=ch 2.6=y 3.12=p 4.12=ch 1.10=op	1	1
+clip	follow	1	1	2872	literal	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.3=ok	1	1
+clip	follow	1	1	2872	merged	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.3=ok	1	1
+clip	follow	1	1	2873	literal	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.3=ok	1	1
+clip	follow	1	1	2873	merged	prev	daiin qopchypcho	4.2=yda 1.9=i 2.10=in 3.1=q 4.10=op 1.13=ch 2.6=y 3.16=pch 4.3=ok	1	1
+clip	follow	1	1	2910	merged	pair	qopchypcho qofol	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o 3.2=qo 4.13=p 1.11=o 2.17=l	0	0
+clip	follow	1	1	2910	merged	exact	qopchypcho qofol	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o 3.2=qo 4.13=p 1.11=o 2.17=l	0	0
+clip	follow	1	1	2911	literal	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2911	merged	pair	qopchypcho qofol	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o 3.2=qo 4.13=p 1.11=o 2.17=l	0	0
+clip	follow	1	1	2911	merged	exact	qopchypcho qofol	3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o 3.2=qo 4.13=p 1.11=o 2.17=l	0	0
+clip	follow	1	1	2911	merged	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2911	merged	left	daiin qopchypcho qofol	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=p 1.13=chy 2.15=pch 3.7=o 3.2=qo 4.13=p 1.11=o 2.17=l	1	0
+clip	follow	1	1	2912	literal	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2912	merged	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2912	merged	next	qofol shol	3.2=qo 4.13=p 1.11=o 2.17=l 4.17=sh 1.11=o 2.17=l	0	0
+clip	follow	1	1	2913	literal	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2913	merged	prev	daiin qopchypcho	1.17=yd 2.11=aii 3.12=n 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2913	merged	next	qofol shol	3.2=qo 4.13=p 1.11=o 2.17=l 4.17=sh 1.11=o 2.17=l	0	0
+clip	follow	1	1	2914	literal	prev	daiin qopchypcho	4.9=da 1.10=iin 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	0	1
+clip	follow	1	1	2914	merged	prev	daiin qopchypcho	4.9=da 1.10=iin 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	0	1
+clip	follow	1	1	2914	merged	next	qofol shol	3.2=qo 4.13=p 1.11=o 2.17=l 4.17=sh 1.11=o 2.17=l	0	0
+clip	follow	1	1	2915	literal	prev	daiin qopchypcho	4.3=yda 1.10=iin 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2915	merged	prev	daiin qopchypcho	4.3=yda 1.10=iin 3.2=qo 4.13=pch 1.14=ypch 2.5=ok	1	1
+clip	follow	1	1	2922	literal	prev	daiin qopchypcho	3.5=da 4.10=iin 2.1=qo 3.17=pch 4.3=y 1.14=pch 2.5=ok	0	1
+clip	follow	1	1	2922	merged	prev	daiin qopchypcho	3.5=da 4.10=iin 2.1=qo 3.17=pch 4.3=y 1.14=pch 2.5=ok	0	1
+clip	follow	1	-1	2870	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=iin 3.1=q 2.11=op 1.13=ch 4.2=y 3.12=p 2.14=ch 1.10=op	1	1
+clip	follow	1	-1	2870	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=iin 3.1=q 2.11=op 1.13=ch 4.2=y 3.12=p 2.14=ch 1.10=op	1	1
+clip	follow	1	-1	2871	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=iin 3.1=q 2.11=op 1.13=ch 4.2=y 3.12=p 2.14=ch 1.10=op	1	1
+clip	follow	1	-1	2871	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=iin 3.1=q 2.11=op 1.13=ch 4.2=y 3.12=p 2.14=ch 1.10=op	1	1
+clip	follow	1	-1	2872	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2872	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2873	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2873	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2874	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2874	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2875	literal	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2875	merged	prev	daiin qopchypcho	4.2=yd 3.14=a 2.10=i 1.9=in 3.1=q 2.11=op 1.13=ch 4.2=y 3.16=pch 2.4=ok	1	1
+clip	follow	1	-1	2911	literal	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2911	merged	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2912	literal	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2912	merged	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2912	merged	next	qofol shol	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l 4.17=sh 3.7=o 2.17=l	0	0
+clip	follow	1	-1	2913	literal	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2913	merged	prev	daiin qopchypcho	1.17=yd 4.10=aii 3.12=n 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	1	1
+clip	follow	1	-1	2913	merged	next	qofol shol	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l 4.17=sh 3.7=o 2.17=l	0	0
+clip	follow	1	-1	2914	literal	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2914	merged	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2914	merged	next	qofol shol	2.1=q 1.11=o 4.13=p 3.7=o 2.17=l 4.17=sh 3.7=o 2.17=l	0	0
+clip	follow	1	-1	2915	literal	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2915	merged	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2916	literal	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2916	merged	prev	daiin qopchypcho	3.5=d 2.11=a 1.10=iin 3.2=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2921	literal	prev	daiin qopchypcho	3.5=da 2.11=iin 3.3=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2921	merged	prev	daiin qopchypcho	3.5=da 2.11=iin 3.3=qo 2.15=pch 1.14=ypch 4.4=ok	0	1
+clip	follow	1	-1	2922	literal	prev	daiin qopchypcho	3.5=da 2.11=iin 2.1=qo 1.14=pch 4.3=y 3.17=pch 2.5=ok	0	1
+clip	follow	1	-1	2922	merged	prev	daiin qopchypcho	3.5=da 2.11=iin 2.1=qo 1.14=pch 4.3=y 3.17=pch 2.5=ok	0	1
+clip	follow	2	1	164	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	164	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	165	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	165	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	166	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	166	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	167	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	167	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	168	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	168	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=q 4.9=op 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	169	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	169	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	170	literal	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	1	170	merged	prev	daiin qopchypcho	4.7=da 1.9=iin 3.1=qo 4.9=p 1.13=ch 2.16=ypch 3.5=ok	0	1
+clip	follow	2	-1	164	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	164	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	165	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	165	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	166	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	166	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	167	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	167	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	168	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	168	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	169	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	169	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	170	literal	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	2	-1	170	merged	prev	daiin qopchypcho	3.4=eyd 2.14=a 1.9=iin 3.1=qo 2.12=p 1.13=ch 4.4=y 3.14=pch 2.6=ok	2	1
+clip	follow	3	1	1129	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1129	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1130	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1130	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1131	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1131	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1132	literal	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	1	1132	merged	prev	daiin qopchypcho	4.2=yd 1.12=aii 2.11=n 1.1=qo 2.15=pch 3.15=ypch 4.3=ok	1	1
+clip	follow	3	-1	1078	literal	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.8=n 2.1=q 1.12=op 4.12=chy 3.14=pch 2.5=ok	1	1
+clip	follow	3	-1	1078	merged	prev	daiin qopchypcho	2.4=yd 1.11=aii 4.8=n 2.1=q 1.12=op 4.12=chy 3.14=pch 2.5=ok	1	1
+clip	follow	3	-1	1079	literal	prev	daiin qopchypcho	2.4=yda 1.11=iin 2.1=q 1.12=op 4.12=chy 3.14=pch 2.5=ok	1	1
+clip	follow	3	-1	1079	merged	prev	daiin qopchypcho	2.4=yda 1.11=iin 2.1=q 1.12=op 4.12=chy 3.14=pch 2.5=ok	1	1
+clip	follow	3	-1	1129	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+clip	follow	3	-1	1129	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+clip	follow	3	-1	1130	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+clip	follow	3	-1	1130	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.10=p 3.14=chy 2.15=pch 1.6=ok	1	1
+clip	follow	3	-1	1131	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.14=pch 3.15=ypch 2.2=oka	1	2
+clip	follow	3	-1	1131	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.14=pch 3.15=ypch 2.2=oka	1	2
+clip	follow	3	-1	1132	literal	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.14=pch 3.15=ypch 2.2=oka	1	2
+clip	follow	3	-1	1132	merged	prev	daiin qopchypcho	2.5=yd 1.12=aii 4.9=n 1.1=qo 4.14=pch 3.15=ypch 2.2=oka	1	2

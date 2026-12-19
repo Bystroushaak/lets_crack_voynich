@@ -1,0 +1,687 @@
+<div id="astra-cteni-dvou-kol" lang="cs">
+  <style>
+    #astra-cteni-dvou-kol {color:var(--foreground); min-width:0;}
+    #astra-cteni-dvou-kol [role="tabpanel"] {margin-top:14px;}
+    #astra-otaceni, #astra-jeden, #astra-otacka, #astra-oresme {
+      display:grid; gap:10px; min-width:0;
+      --prst:color-mix(in srgb,var(--viz-series-1) 76%,var(--foreground));
+      --domu:color-mix(in srgb,var(--viz-series-2) 76%,var(--foreground));
+      --sip:color-mix(in srgb,var(--foreground) 46%,var(--background));
+      --kraj:color-mix(in srgb,var(--foreground) 19%,var(--background));
+      --krok:color-mix(in srgb,var(--viz-series-1) 15%,var(--background));
+      --slovo:color-mix(in srgb,var(--viz-series-2) 15%,var(--background));
+    }
+    #astra-cteni-dvou-kol .work {display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:space-evenly;}
+    #astra-cteni-dvou-kol .disc {display:grid; gap:8px; width:min(100%,328px); min-width:0; justify-items:center;}
+    #astra-cteni-dvou-kol .one {width:100%; min-width:0; display:block;}
+    #astra-cteni-dvou-kol .sample {display:grid; gap:8px; min-width:0; max-width:100%;}
+    #astra-otaceni .forms {display:grid; gap:6px; justify-items:start; align-items:center; grid-template-columns:max-content auto;}
+    #astra-cteni-dvou-kol .letters {font:500 17px ui-monospace,monospace; white-space:nowrap; padding-left:6px;}
+    #astra-cteni-dvou-kol .letters strong {font-weight:700; background:var(--krok); text-decoration:underline; text-underline-offset:3px;}
+    #astra-cteni-dvou-kol .key {display:flex; gap:7px 16px; flex-wrap:wrap; align-items:center; justify-content:center;}
+    #astra-cteni-dvou-kol .key span:before {display:inline-block; content:""; width:10px; height:10px; margin-right:6px; border-radius:50%; background:var(--prst);}
+    #astra-cteni-dvou-kol .key span+span:before {border-radius:1px; background:var(--domu);}
+    #astra-cteni-dvou-kol .step {text-align:center; font-variant-numeric:tabular-nums;}
+    #astra-jeden .route {font:400 15px ui-monospace,monospace; display:grid; gap:5px 16px; grid-template-columns:max-content auto;}
+    #astra-jeden .route :nth-last-child(-n+2) {font-weight:700;}
+    #astra-jeden .route .change {background:var(--slovo); text-decoration:underline; text-underline-offset:2px;}
+    #astra-jeden .sample {width:min(100%,262px); gap:10px;}
+    #astra-jeden .letters {display:flex; gap:12px; flex-wrap:wrap; padding:0;}
+    #astra-otacka .sample, #astra-oresme .sample {width:min(100%,284px);gap:10px;}
+    #astra-otacka .pathlines {display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 12px;}
+    #astra-otacka .trace, #astra-oresme .trace {font:500 17px ui-monospace,monospace;white-space:pre;}
+    #astra-otacka .trace strong, #astra-oresme .trace strong {text-decoration:underline;text-underline-offset:3px;background:var(--slovo);}
+    #astra-oresme .entry {display:grid;gap:3px;}
+    #astra-otacka .reading {font-weight:500;line-height:1.55;}
+    #astra-otacka .pos {font:500 18px ui-monospace,monospace;}
+  </style>
+  <div class="nav nav-pills" role="tablist" aria-label="Pokusný klíč">
+    <button class="nav-link active" id="a2-aut" role="tab" aria-controls="a2-oresme" aria-selected="true" type="button">aut ut ad</button>
+    <button class="nav-link" id="a2-lap" role="tab" aria-controls="a2-lap-panel" aria-selected="false" type="button">dain / daiin</button>
+    <button class="nav-link" id="a2-f88" role="tab" aria-controls="a2-88r" aria-selected="false" type="button">f88r.27</button>
+    <button class="nav-link" id="a2-f66" role="tab" aria-controls="a2-66r" aria-selected="false" type="button">f66r.54</button>
+    <button class="nav-link" id="a2-f55" role="tab" aria-controls="a2-55" aria-selected="false" type="button">f66r.55</button>
+  </div>
+  <div role="tabpanel" id="a2-oresme" aria-labelledby="a2-aut">
+    <div id="astra-oresme">
+      <div class="viz-controls" role="group" aria-label="Poloha před prvním a">
+        <button type="button" class="btn free" aria-pressed="true">Volný start · 34</button>
+        <button type="button" class="btn fromqo" aria-pressed="false">Po qo·tal chedy · 10</button>
+        <button type="button" class="btn fromq" aria-pressed="false">Po q·otal chedy · 60</button>
+      </div>
+      <div class="work">
+        <div class="disc">
+          <svg class="one" role="img" aria-label="Poloha při zápisu latiny"></svg>
+          <div class="key text-small"><span>Prst</span><span>K prstu 11</span></div>
+        </div>
+        <div class="sample">
+          <div class="entry"><span class="text-small">Předloha · Oresme, De monetis</span><span class="trace"></span></div>
+          <div class="entry"><span class="text-small">Zápis zkušebním klíčem</span><span class="trace"></span></div>
+          <div class="entry"><span class="text-small">Rukopis · f81r.22</span><span class="trace"></span></div>
+          <hr>
+          <div class="result"></div>
+          <div class="viz-controls">
+            <button type="button" class="btn prev">Zpět</button>
+            <button type="button" class="btn btn-primary go">Otočit k prstu</button>
+          </div>
+        </div>
+      </div>
+      <div class="step" aria-live="polite"></div>
+    </div>
+  </div>
+  <div role="tabpanel" id="a2-lap-panel" aria-labelledby="a2-lap" hidden>
+    <div id="astra-otacka">
+      <div class="viz-controls" role="group" aria-label="První tah">
+        <button type="button" class="btn short" aria-pressed="true">Začít q</button>
+        <button type="button" class="btn long" aria-pressed="false">Začít qo</button>
+      </div>
+      <div class="work">
+        <div class="disc">
+          <svg class="one" role="img" aria-label="Poloha před koncovkou"></svg>
+          <div class="key text-small"><span>Prst</span><span>K prstu 11</span></div>
+        </div>
+        <div class="sample">
+          <div class="text-small">Rukopis a číslo pod šipkou</div>
+          <div class="pathlines">
+            <button type="button" class="btn left" aria-pressed="true">f116r.16</button><span class="text-small">Poloha</span>
+            <span class="trace"></span><span class="pos"></span>
+            <button type="button" class="btn right" aria-pressed="false">f81r.22</button><span></span>
+            <span class="trace"></span><span class="pos"></span>
+          </div>
+          <hr>
+          <div class="text-small">Vstup s dosazenými písmeny</div>
+          <div class="trace named"></div>
+          <div class="reading"></div>
+          <div class="viz-controls">
+            <button type="button" class="btn prev">Zpět</button>
+            <button type="button" class="btn btn-primary go">K začátku</button>
+          </div>
+        </div>
+      </div>
+      <div class="step" aria-live="polite"></div>
+    </div>
+  </div>
+  <div role="tabpanel" id="a2-88r" aria-labelledby="a2-f88" hidden>
+    <div id="astra-otaceni">
+      <div>
+        <h3>Jedno kolečko a prst</h3>
+        <div class="text-small text-muted">Pokusné dosazení písmen · u i za v</div>
+      </div>
+      <div class="work">
+        <div class="disc">
+          <svg class="one" role="img" aria-label="Čtyři kopie jednoho písmene na 68 polohách"></svg>
+          <div class="key text-small"><span>Prst na papíře</span><span class="return"></span></div>
+          <div class="viz-controls">
+            <button type="button" class="btn prev">Zpět</button>
+            <button type="button" class="btn btn-primary go">Otočit</button>
+          </div>
+        </div>
+        <div class="sample">
+          <div class="text-small">Předloha a tahy na f88r.27</div>
+          <div class="forms fitted" role="group" aria-label="Pět ukázkových slov"></div>
+          <div class="text-small">U Boccaccia po muove due</div>
+          <div class="forms source" role="group" aria-label="Skutečné pokračování v knize"></div>
+        </div>
+      </div>
+      <div class="step" aria-live="polite"></div>
+    </div>
+  </div>
+  <div role="tabpanel" id="a2-66r" aria-labelledby="a2-f66" hidden>
+  <div id="astra-f66-aduno" lang="cs">
+  <style>
+    #astra-f66-aduno {
+      --rim: color-mix(in srgb,var(--foreground) 47%,var(--background));
+      --rule: color-mix(in srgb,var(--foreground) 21%,var(--background));
+      --outer: color-mix(in srgb,var(--viz-series-1) 76%,var(--foreground));
+      --inner: color-mix(in srgb,var(--viz-series-2) 76%,var(--foreground));
+      --wash: color-mix(in srgb,var(--viz-series-2) 16%,var(--background));
+      display:grid; gap:12px; color:var(--foreground); min-width:0;
+    }
+    #astra-f66-aduno .movement { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-evenly; gap:12px; }
+    #astra-f66-aduno .choices { display:grid; gap:17px; max-width:100%; }
+    #astra-f66-aduno .track { display:grid; gap:6px; justify-items:center; }
+    #astra-f66-aduno .keys { display:flex; flex-wrap:wrap; gap:4px; justify-content:center; }
+    #astra-f66-aduno .ink { font:500 18px ui-monospace,monospace; white-space:nowrap; }
+    #astra-f66-aduno .ink strong { font-weight:700; color:var(--foreground); background:var(--wash); text-decoration:underline; text-underline-offset:3px; }
+    #astra-f66-aduno .wheel { width:min(100%,328px); min-width:0; display:block; }
+    #astra-f66-aduno .stop { text-align:center; font-variant-numeric:tabular-nums; }
+    #astra-f66-aduno .legend { display:flex; gap:6px 18px; flex-wrap:wrap; justify-content:center; }
+    #astra-f66-aduno .legend span:before { content:""; display:inline-block; width:10px; height:10px; margin-right:6px; background:var(--outer); }
+    #astra-f66-aduno .legend span+span:before { background:var(--inner); border-radius:50%; }
+  </style>
+  <div>
+    <h3>Dvakrát ad uno</h3>
+    <div class="text-small text-muted">Pokusný klíč k f66r.54</div>
+  </div>
+  <div class="movement">
+    <svg class="wheel" role="img" aria-label="Obě kola v okamžiku opisu"></svg>
+    <div class="choices">
+      <div class="track">
+        <div class="text-small">První ad uno</div>
+        <div class="keys" role="group" aria-label="První ad uno"></div>
+        <div class="ink"></div>
+      </div>
+      <div class="track">
+        <div class="text-small">Druhé ad uno</div>
+        <div class="keys" role="group" aria-label="Druhé ad uno"></div>
+        <div class="ink"></div>
+      </div>
+    </div>
+  </div>
+  <div class="stop" aria-live="polite"></div>
+  <div class="legend text-small"><span>Velké kolo</span><span>Malé kolo</span></div>
+  </div>
+  </div>
+  <div role="tabpanel" id="a2-55" aria-labelledby="a2-f55" hidden>
+    <div id="astra-jeden">
+      <div>
+        <h3>Jedno kolečko a dvě čtení</h3>
+        <div class="text-small text-muted">Pokusná jména písmen · návrat na 11</div>
+      </div>
+      <div class="viz-controls" role="group" aria-label="Čtení druhého slova na f66r.55">
+        <button class="btn rf" type="button" aria-pressed="true">choekeey · RemoteFox a ZL</button>
+        <button class="btn it" type="button" aria-pressed="false">choekchy · IT</button>
+      </div>
+      <div class="work">
+        <div class="disc">
+          <svg class="one" role="img" aria-label="Polohy při čtení slova qokeey"></svg>
+          <div class="key text-small"><span>Prst na papíře</span><span>K prstu 11</span></div>
+          <div class="viz-controls">
+            <button type="button" class="btn prev">Zpět</button>
+            <button type="button" class="btn btn-primary go">Otočit k prstu</button>
+          </div>
+        </div>
+        <div class="sample">
+          <div class="text-small">Konec f66r.54 · 34 → nový řádek · 16</div>
+          <div class="text-small">Slovo a poloha před ním a po něm</div>
+          <div class="route"></div>
+          <hr>
+          <div class="text-small">Páté slovo po tazích</div>
+          <div class="letters"><span class="plain"></span><span class="code"></span></div>
+        </div>
+      </div>
+      <div class="step" aria-live="polite"></div>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const shell=document.getElementById("astra-cteni-dvou-kol");
+    const pages = [shell.querySelector("#a2-f88"),shell.querySelector("#a2-f66"),shell.querySelector("#a2-f55"),shell.querySelector("#a2-lap"),shell.querySelector("#a2-aut")];
+    const panels = [shell.querySelector("#a2-88r"),shell.querySelector("#a2-66r"),shell.querySelector("#a2-55"),shell.querySelector("#a2-lap-panel"),shell.querySelector("#a2-oresme")];
+    const page=shell.querySelector("#astra-otaceni");
+    const wheel=page.querySelector(".one");
+    const note=page.querySelector(".step");
+    const back=page.querySelector(".prev");
+    const go=page.querySelector(".go");
+    const key=page.querySelector(".return");
+    const names="msaebctfgidunhlor";
+    const signs="aiin y x l m f a s v e ch o r sh t k d".split(" ");
+    const rim=[1,36,20,21,5,23,41,42,43,44,45,46,47,48,49,16,51];
+    const cuts="12121232312122112"+"12121232313122121"+"12121232312122211"+"12121232311122132";
+    const words=["dove","due","muove","due","due","volte"];
+    const nameAt=x=>names[(x-1)%17];
+    const actions=[];
+    let up=11;
+    for (let i=0;i<words.length;i++) {
+      if(i===5) up=actions[4][0].top;
+      const word=[];
+      for (const raw of words[i]) {
+        const c=raw==="v"?"u":raw;
+        const first=word.length===0;
+        const match=first && c===nameAt(up);
+        const slot=names.indexOf(c);
+        const near=match?up:rim[slot];
+        const text=match?"qok".slice(0,Number(cuts[up-1])):signs[slot];
+        const home=first&&!match?11:45;
+        const nail=(near-up+68)%68;
+        const end=(home+67-nail)%68+1;
+        word.push({c,raw,first,match,slot,top:up,near,nail,home,text,end});
+        up=end;
+      }
+      actions.push(word);
+    }
+    const lines=[];
+    let selected=3, stroke=0, after=false, which=0;
+    words.forEach((word,index)=>{
+      const b=document.createElement("button");
+      b.type="button"; b.className="btn";
+      b.textContent=(Math.min(index+1,5))+". "+word;
+      const letters=document.createElement("div");
+      letters.className="letters";
+      const parent=page.querySelector(index===5?".source":".fitted");
+      parent.append(b);
+      parent.append(letters);
+      lines.push({b,letters});
+      b.addEventListener("click",()=>{selected=index;stroke=0;after=false;update();});
+    });
+    back.addEventListener("click",()=>{
+      if(after) after=false;
+      else if(stroke>0) {stroke--;after=true;}
+      else if(selected>0) {selected=selected===5?3:selected-1;stroke=actions[selected].length-1;after=true;}
+      update();
+    });
+    go.addEventListener("click",()=>{
+      if(!after) after=true;
+      else if(stroke+1<actions[selected].length){stroke++;after=false;}
+      else if(selected<4) {selected++;stroke=0;after=false;}
+      update();
+    });
+    function showDisc() {
+      draw(wheel,actions[selected][stroke],after,nameAt,words[selected],stroke);
+    }
+    function draw(wheel,m,after,nameAt,wordName,stroke) {
+      const pos=after?m.end:m.top;
+      const at=after?m.home:m.near;
+      const w=Math.round(wheel.getBoundingClientRect().width)||300;
+      const cx=w/2, R=cx-17, cy=R+25;
+      const fg="var(--foreground)",bg="var(--background)",a="var(--prst)",b="var(--domu)";
+      wheel.setAttribute("viewBox","0 0 "+w+" "+(cy+R+18));
+      wheel.replaceChildren();
+      const xy=(r,n)=>[cx+r*Math.sin(n*Math.PI/34),cy-r*Math.cos(n*Math.PI/34)];
+      const part=(tag,attrs,text)=>{
+        const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+        for(const [k,v] of Object.entries(attrs))node.setAttribute(k,String(v));
+        if(text!==undefined) node.textContent=text;
+        wheel.append(node);
+      };
+      const ball=([x,y],r,fill,edge="none",width=1)=>part("circle",{cx:x,cy:y,r,fill,stroke:edge,"stroke-width":width});
+      const line=([x1,y1],[x2,y2],color,width=1)=>part("line",{x1,y1,x2,y2,stroke:color,"stroke-width":width});
+      const label=([x,y],value,size=12,weight=500)=>part("text",{x,y,"font-family":"ui-monospace,monospace","font-size":size,"font-weight":weight,"text-anchor":"middle","dominant-baseline":"central",fill:fg},value);
+      ball([cx,cy],R,bg,"var(--sip)");
+      ball([cx,cy],R-11,bg,"var(--kraj)");
+      for(let i=1;i<=68;i++){
+        const q=i-pos;
+        const quarter=i%17===1;
+        line(xy(R-1,q),xy(R-(quarter?11:7),q),quarter?"var(--sip)":"var(--kraj)",quarter?2:1);
+      }
+      const [hx,hy]=xy(R-5,m.home-pos);
+      part("rect",{x:hx-4.5,y:hy-4.5,width:9,height:9,fill:b});
+      for(let i=m.slot+1;i<=68;i+=17) {
+        const q=i-pos;
+        const point=xy(R-26,q);
+        if(i===m.near) line(xy(R-16,q),xy(R-11,q),a,2);
+        ball(point,11,i===m.near?"var(--krok)":bg,i===m.near?a:"var(--sip)",i===m.near?2.3:1);
+        label(point,m.c,15,i===m.near?700:500);
+        label(xy(R-48,q),i,12,i===m.near?700:500);
+      }
+      part("path",{d:"M"+(cx-7)+" 1h14l-7 11Z",fill:fg});
+      line(xy(R+2,m.nail),xy(R+8,m.nail),a,2.4);
+      ball(xy(R+8,m.nail),5.2,a);
+      label([cx,cy-24],"↑ "+pos+" · "+nameAt(pos),13);
+      label([cx,cy],m.c+" → "+m.text,w<294?16:19,700);
+      label([cx,cy+24],"prst "+at,12);
+      const summary=wordName+" · "+(stroke+1)+". písmeno · "+m.raw+" → "+m.text+" · "+(after?"Po otočení":"Před otočením");
+      wheel.setAttribute("aria-label",summary+", nahoře "+pos+" ("+nameAt(pos)+"), prst u "+at+", k prstu "+m.home);
+    }
+    function showSteps(){
+      const m=actions[selected][stroke];
+      lines.forEach(({b,letters},i)=>{
+        b.setAttribute("aria-pressed",String(i===selected));
+        letters.replaceChildren();
+        actions[i].forEach((value,j)=>{
+          if(j) {
+            const dot=document.createElement("span");
+            dot.textContent="·"; letters.append(dot);
+          }
+          const item=document.createElement(i===selected&&j===stroke?"strong":"span");
+          item.textContent=value.text;letters.append(item);
+        });
+      });
+      back.disabled=!after&&selected===0&&stroke===0;
+      const last=stroke+1===actions[selected].length;
+      go.disabled=after&&last&&selected>=4;
+      go.textContent=!after?"Otočit k prstu":!last?"Další písmeno":selected>=4?"Konec":"Další slovo";
+      key.textContent="K prstu "+m.home;
+      const why=m.match?"Shoda na začátku":m.first?"Běžný začátek":"Uvnitř slova";
+      note.textContent=why+" · "+words[selected]+" · "+(stroke+1)+". písmeno · "+(after?"Po otočení":"Před otočením")+" · nahoře "+(after?m.end:m.top);
+      showDisc();
+    }
+    const sheet=shell.querySelector("#astra-jeden");
+    const oneCircle=sheet.querySelector(".one"),route=sheet.querySelector(".route");
+    const beforeOne=sheet.querySelector(".prev"),nextOne=sheet.querySelector(".go");
+    const reading=[sheet.querySelector(".rf"),sheet.querySelector(".it")];
+    const oneNames="eabcdfghilmtnorsu";
+    const oneMarks="k y x sh m f a s v e ch o r aiin t l d".split(" ");
+    const oneRim=[18,36,20,55,5,23,41,42,43,44,45,29,47,31,49,16,51];
+    const oneCuts="31112112311121112"+"12222221111321211"+"12111111332211112"+"22112112222112212";
+    const oneAt=x=>oneNames[(x-1)%17];
+    function decipher(ink,top) {
+      const path=[];
+      let letters="",offset=0;
+      while(offset<ink.length) {
+        const first=offset===0,match=first&&ink[0]==="q";
+        const slot=match?(top-1)%17:oneMarks.reduce((best,p,j)=>{
+          return ink.startsWith(p,offset)&&(best<0||p.length>oneMarks[best].length)?j:best;
+        },-1);
+        const text=match?"qok".slice(0,Number(oneCuts[top-1])):oneMarks[slot];
+        if(slot<0||!ink.startsWith(text,offset)||(first&&!match&&slot===(top-1)%17)) throw Error(ink);
+        const near=match?top:oneRim[slot],nail=(near-top+68)%68;
+        const end=(78-nail)%68+1,c=oneNames[slot];
+        path.push({c,raw:c,first,match,slot,top,near,nail,home:11,text,end});
+        offset+=text.length; letters+=c; top=end;
+      }
+      return {ink,path,letters,top:path[0].top,end:top};
+    }
+    let tail=1;
+    for (const word of "qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary".split(" ")) {
+      tail=decipher(word,tail).end;
+    }
+    const routes=["choekeey","choekchy"].map(second=>{
+      let top=(tail+49)%68+1;
+      return ["ykeeody",second,"okeody","chekeody","qokeey"].map(ink=>{
+        const part=decipher(ink,top);
+        top=part.end;
+        return part;
+      });
+    });
+    let version=0,beat=0,turned=false;
+    function showAlternative() {
+      const sequence=routes[version],fifth=sequence[4],m=fifth.path[beat];
+      reading.forEach((b,j)=>b.setAttribute("aria-pressed",String(version===j)));
+      route.replaceChildren();
+      sequence.forEach((r,i)=>{
+        const entry=document.createElement("span"),positions=document.createElement("span");
+        entry.textContent=(i+1)+". "+r.ink;
+        positions.textContent=r.top+" → "+r.end;
+        if(i===1) entry.className="change";
+        route.append(entry,positions);
+      });
+      const plain=sheet.querySelector(".plain"),code=sheet.querySelector(".code");
+      plain.replaceChildren();code.replaceChildren();
+      fifth.path.forEach((row,i)=>{
+        const tag=i===beat?"strong":"span",c=document.createElement(tag),part=document.createElement(tag);
+        c.textContent=row.c;part.textContent=row.text;
+        if(i)code.append("·");
+        plain.append(c);code.append(part);
+      });
+      beforeOne.disabled=beat===0&&!turned;
+      const last=beat+1===fifth.path.length;
+      nextOne.disabled=last&&turned;
+      nextOne.textContent=turned?(last?"Konec":"Další písmeno"):"Otočit k prstu";
+      sheet.querySelector(".step").textContent=sequence[1].ink+" · "+fifth.letters+" · tah "+(beat+1)+" z "+fifth.path.length+" · "+m.c+" → "+m.text+" · "+(turned?"po otočení":"před otočením")+" · nahoře "+(turned?m.end:m.top);
+      draw(oneCircle,m,turned,oneAt,fifth.letters,beat);
+    }
+    reading.forEach((b,i)=>b.addEventListener("click",()=>{
+      version=i;beat=0;turned=false;showAlternative();save();
+    }));
+    beforeOne.addEventListener("click",()=>{
+      if(turned)turned=false;
+      else if(beat>0){beat--;turned=true;}
+      showAlternative();save();
+    });
+    nextOne.addEventListener("click",()=>{
+      if(!turned)turned=true;
+      else if(beat+1<routes[version][4].path.length){beat++;turned=false;}
+      showAlternative();save();
+    });
+    const lap=shell.querySelector("#astra-otacka"),lapDisc=lap.querySelector(".one");
+    const forms=[lap.querySelector(".short"),lap.querySelector(".long")];
+    const samples=[lap.querySelector(".left"),lap.querySelector(".right")];
+    const prevLap=lap.querySelector(".prev"),nextLap=lap.querySelector(".go");
+    const branches=[2,5].map((begin,cutIndex)=>[["qotey"],["qol","ol"]].map((list,side)=>{
+      let n=begin;
+      const seq=[];
+      list.forEach(ink=>{
+        const row=decipher(ink,n);
+        seq.push(...row.path);
+        n=row.end;
+      });
+      if(!cutIndex){
+        const dx=decipher("daiin",n).path;
+        seq.push(dx[0],{...dx[1],text:"?"});
+      }else{
+        const entry=decipher("qo",n).path[0];
+        seq.push({...entry,text:"q…"});
+      }
+      const parts=seq.map((m,i)=>({gap:m.first&&i?" ":"",text:i===seq.length-1?(cutIndex?"d":side?"aiin":"ain"):m.text}));
+      return {seq,parts};
+    }));
+    let cutIndex=0,side=0,cursor=6;
+    function highlight(node,pieces,ink){
+      node.replaceChildren();
+      pieces.forEach((v,i)=>{
+        if(v.gap)node.append(" ");
+        const item=document.createElement(i===cursor?"strong":"span");
+        item.textContent=ink?v.text:branches[cutIndex][side].seq[i].c;
+        node.append(item);
+      });
+    }
+    function showLap(){
+      const duo=branches[cutIndex],current=duo[side];
+      const m=current.seq[cursor],last=cursor===current.seq.length-1;
+      const texts=lap.querySelectorAll(".trace"),values=lap.querySelectorAll(".pos");
+      for(let j=0;j<2;j++){
+        forms[j].setAttribute("aria-pressed",String(cutIndex===j));
+        samples[j].setAttribute("aria-pressed",String(side===j));
+        highlight(texts[j],duo[j].parts,true);
+        if(cutIndex)texts[j].append(j?"aiin":"ain");
+        values[j].textContent=duo[j].seq[cursor].top;
+      }
+      highlight(texts[2],current.parts,false);
+      prevLap.disabled=cursor===0;
+      nextLap.textContent=last?"K začátku":"Další tah";
+      const detail=last?(cutIndex?"Na 51 povinné q · v rukopisu d":"Totéž uo · koncovky ain a aiin"):
+        (!cutIndex&&cursor===5?"Začátek obou slov na 33":m.c+" → "+m.text+" · "+m.top+" → "+m.end);
+      lap.querySelector(".reading").textContent=detail;
+      lap.querySelector(".step").textContent=samples[side].textContent+" · tah "+(cursor+1)+" z "+current.seq.length+" · nahoře "+m.top+" · "+(last?"před zápisem":"k prstu 11");
+      draw(lapDisc,m,false,oneAt,samples[side].textContent,cursor);
+    }
+    forms.forEach((b,j)=>b.addEventListener("click",()=>{
+      cutIndex=j;cursor=0;showLap();save();
+    }));
+    samples.forEach((b,j)=>b.addEventListener("click",()=>{
+      side=j;showLap();save();
+    }));
+    prevLap.addEventListener("click",()=>{cursor=Math.max(0,cursor-1);showLap();save();});
+    nextLap.addEventListener("click",()=>{cursor=(cursor+1)%branches[cutIndex][side].seq.length;showLap();save();});
+    const ore=shell.querySelector("#astra-oresme"),oreDisc=ore.querySelector(".one");
+    const origin=[".free",".fromqo",".fromq"].map(tag=>ore.querySelector(tag));
+    const oreBack=ore.querySelector(".prev"),oreNext=ore.querySelector(".go");
+    const oreNames="esbcofghilmundrta",oreAt=x=>oreNames[(x-1)%17];
+    const expected=["q","o","l","o","l","d","aiin","o"];
+    const arrival=first=>decipher("chedy",decipher("qotal",first).end).end;
+    const oresme=[34,arrival(5),arrival(2)].map(begin=>{
+      let top=begin;
+      const seq=[];
+      for(const token of ["aut","ut","ad","a"]){
+        Array.from(token).forEach((c,j)=>{
+          const first=j===0,match=first&&c===oreAt(top);
+          const slot=oreNames.indexOf(c),near=match?top:oneRim[slot];
+          const nail=(near-top+68)%68,end=(78-nail)%68+1;
+          const text=match?"qok".slice(0,Number(oneCuts[top-1])):oneMarks[slot];
+          seq.push({c,raw:c,first,match,slot,top,near,nail,home:11,text,end});
+          top=end;
+        });
+      }
+      return seq;
+    });
+    let mode=0,letter=0,rotated=false;
+    function showOre(){
+      const path=oresme[mode],act=path[letter];
+      origin.forEach((b,j)=>b.setAttribute("aria-pressed",String(mode===j)));
+      const fields=ore.querySelectorAll(".trace");
+      fields.forEach((el,k)=>{
+        el.replaceChildren();
+        path.forEach((m,j)=>{
+          if(m.first&&j)el.append(" ");
+          const tag=document.createElement(j===letter?"strong":"span");
+          tag.textContent=k===0?m.c:k===1?m.text:expected[j];
+          el.append(tag);
+        });
+        el.append(k===0?"lienigenas":"…");
+      });
+      oreBack.disabled=!letter&&!rotated;
+      oreNext.textContent=rotated?(letter+1===path.length?"K začátku":"Další písmeno"):"Otočit k prstu";
+      const comparison=act.text===expected[letter]?"Shoda · "+act.c+" → "+act.text:
+        "Rozdíl · "+act.c+" → "+act.text+" · v rukopisu "+expected[letter];
+      ore.querySelector(".result").textContent=comparison;
+      ore.querySelector(".step").textContent="Tah "+(letter+1)+" z "+path.length+" · "+(rotated?"po otočení":"před otočením")+" · nahoře "+(rotated?act.end:act.top)+" · "+comparison;
+      draw(oreDisc,act,rotated,oreAt,"aut ut ad alienigenas",letter);
+    }
+    origin.forEach((b,j)=>b.addEventListener("click",()=>{
+      mode=j;letter=0;rotated=false;showOre();save();
+    }));
+    oreBack.addEventListener("click",()=>{
+      if(rotated)rotated=false;
+      else if(letter>0){letter--;rotated=true;}
+      showOre();save();
+    });
+    oreNext.addEventListener("click",()=>{
+      if(!rotated)rotated=true;
+      else {letter=(letter+1)%oresme[mode].length;rotated=false;}
+      showOre();save();
+    });
+    function save() {
+      const m=actions[selected][stroke],other=moves[pick];
+      const pickState={zaznam:["f88r.27","f66r.54","f66r.55","dain","f81r.22"][which]};
+      if(which===4){
+        const path=oresme[mode],m=path[letter];
+        Object.assign(pickState,{vstup:m.c,opis:m.text,rukopis:expected[letter],predloha:"Oresme",zacatek:path[0].top,tah:letter+1,nahore:rotated?m.end:m.top,poOtoceni:rotated});
+      }else if(which===3){
+        const current=branches[cutIndex][side].seq[cursor];
+        Object.assign(pickState,{list:samples[side].textContent,prvni:cutIndex?"qo":"q",tah:cursor+1,vstup:current.c,opis:current.text,nahore:current.top});
+      }else if(which===2) {
+        const path=routes[version],f=path[4],turn=f.path[beat];
+        Object.assign(pickState,{druheSlovo:path[1].ink,slovo:f.letters,poradi:5,vstup:turn.c,opis:turn.text,pismeno:beat+1,nahore:turned?turn.end:turn.top,poOtoceni:turned});
+      } else if(which===1)Object.assign(pickState,{tah:pick+1,vstup:other.letter,opis:other.mark});
+      else Object.assign(pickState,{vstup:m.c,opis:m.text,slovo:words[selected],poradi:Math.min(5,selected+1),pismeno:stroke+1,nahore:after?m.end:m.top,poOtoceni:after});
+      window.openai?.setWidgetState?.({modelContent:pickState,privateContent:{selected,stroke,after,pick,version,beat,turned,cutIndex,side,cursor,mode,letter,rotated}})?.catch(()=>{});
+    }
+    function update(){showSteps();save();}
+    function restore(state) {
+      const value=state?.privateContent;
+      const valid=Number.isInteger(value?.selected)&&actions[value.selected]&&Number.isInteger(value.stroke)&&actions[value.selected][value.stroke];
+      which=state?.modelContent?.zaznam==="f66r.55"?2:state?.modelContent?.zaznam==="f66r.54"?1:state?.modelContent?.zaznam==="f88r.27"?0:state?.modelContent?.zaznam==="dain"?3:4;
+      mode=Number.isInteger(value?.mode)&&oresme[value.mode]?value.mode:0;
+      const inRange=Number.isInteger(value?.letter)&&oresme[mode][value.letter];
+      letter=inRange?value.letter:0;
+      rotated=!!inRange&&value.rotated===true;
+      cutIndex=value?.cutIndex===1?1:0;
+      side=value?.side===1?1:0;
+      const seq=branches[cutIndex][side].seq;
+      cursor=Number.isInteger(value?.cursor)&&seq[value.cursor]?value.cursor:seq.length-1;
+      version=value?.version===1?1:0;
+      const good=Number.isInteger(value?.beat)&&routes[version][4].path[value.beat];
+      beat=good?value.beat:0;
+      turned=good&&value.turned===true?true:false;
+      selected=valid?value.selected:3;
+      stroke=valid?value.stroke:0;
+      after=valid&&value.after===true?true:false;
+      pick=Number.isInteger(value?.pick)&&moves[value.pick]?value.pick:saved(state);
+      pages.forEach((t,i)=>{
+        t.classList.toggle("active",which===i);
+        t.setAttribute("aria-selected",String(which===i));
+        panels[i].hidden=which!==i;
+      });
+      showSteps();paint();showAlternative();showLap();showOre();
+    }
+    pages.forEach((element,i)=>element.addEventListener("click",()=>{which=i;save();}));
+    const root = document.getElementById("astra-f66-aduno");
+    const svg = root.querySelector(".wheel");
+    const status = root.querySelector(".stop");
+    const bars = root.querySelectorAll(".keys");
+    const ink = root.querySelectorAll(".ink");
+    const abc = "bcfsehulodigmnrat";
+    const ordinary = {a:[16,"ke"], d:[61,"o"], u:[58,"d"], n:[31,"y"], o:[43,"te"]};
+    const cycle = n => ((n+67)%68)+1;
+    const phrase = "adunoaduno";
+    let s = 53, h = 35;
+    const moves = Array.from(phrase, letter => {
+      const q = cycle(53+h-s);
+      const hit = abc[(q-1)%17] === letter;
+      const [p,mark] = hit ? [q, q===43 || q===60 ? "qokar" : "qo"] : ordinary[letter];
+      const stop = cycle(s+p-h);
+      const back = hit ? 1 + 17*Math.floor((p-1)/17) : 1;
+      const action = {letter,p,mark,s,h,stop,back,hit};
+      s=stop;
+      h=back;
+      return action;
+    });
+    const saved = state => {
+      const n = state?.modelContent?.tah;
+      return Number.isInteger(n) && n>0 && n<=10 ? n-1 : 4;
+    };
+    let pick = saved(window.openai?.widgetState);
+    const buttons = [];
+    moves.forEach((m,i) => {
+      const button = document.createElement("button");
+      button.className = "btn";
+      button.type = "button";
+      button.textContent = m.letter;
+      button.setAttribute("aria-label","Tah "+(i+1)+", "+m.letter);
+      button.addEventListener("click",() => {
+        pick=i;
+        paint();
+        save();
+      });
+      buttons.push(button);
+      bars[Math.floor(i/5)].append(button);
+    });
+    function paint() {
+      const m = moves[pick];
+      buttons.forEach((b,i) => b.setAttribute("aria-pressed",String(i===pick)));
+      for (let k=0;k<2;k++) {
+        ink[k].replaceChildren();
+        for(let i=5*k;i<5*k+5;i++) {
+          const bit = document.createElement(i===pick ? "strong" : "span");
+          bit.textContent = moves[i].mark;
+          ink[k].append(bit);
+        }
+      }
+      const w = Math.max(220,Math.round(svg.getBoundingClientRect().width) || 300);
+      const cx = w/2, R = cx-8, cy=R+25;
+      const xy = (r,a) => [cx+r*Math.sin(a*2*Math.PI/68),cy-r*Math.cos(a*2*Math.PI/68)];
+      const fg="var(--foreground)", bg="var(--background)", rim="var(--rim)", rule="var(--rule)";
+      const outer="var(--outer)", inner="var(--inner)";
+      svg.setAttribute("viewBox","0 0 "+w+" "+(cy+R+7));
+      svg.replaceChildren();
+      function part(tag,attrs,t) {
+        const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+        for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+        if(t!==undefined) el.textContent=t;
+        svg.append(el);
+      }
+      const circ=([x,y],r,fill,stroke="none",width=1) => part("circle",{cx:x,cy:y,r,fill,stroke,"stroke-width":width});
+      const line=([x1,y1],[x2,y2],stroke,width=1) => part("line",{x1,y1,x2,y2,stroke,"stroke-width":width});
+      const txt=([x,y],text,size=13,color=fg,weight=500) => part("text",{x,y,"font-family":"ui-monospace,monospace","font-size":size,"font-weight":weight,"text-anchor":"middle","dominant-baseline":"central",fill:color},text);
+      circ([cx,cy],R,bg,rim);
+      circ([cx,cy],R-32,bg,outer,1.3);
+      circ([cx,cy],R-34,bg,inner,1.3);
+      for (let i=1;i<=68;i++) {
+        line(xy(R-7,i-m.stop),xy(R-1,i-m.stop),i===53 ? outer : rule,i===53 ? 2 : 1);
+        const main = (i-1)%17===0;
+        line(xy(R-(main?45:40),i-m.p),xy(R-35,i-m.p),main ? inner : rule,main?2:1);
+      }
+      const [x,y]=xy(R-19,53-m.stop);
+      part("rect",{x:x-12,y:y-10,width:24,height:20,rx:3,fill:"color-mix(in srgb,var(--viz-series-1) 16%,var(--background))",stroke:outer});
+      txt([x,y],"53",14,fg,700);
+      for(let p=1+(m.p-1)%17;p<=68;p+=17) {
+        const a=p-m.p;
+        const point=xy(R-53,a);
+        circ(point,10,p===m.p ? "var(--wash)" : bg,inner,p===m.p?2:1);
+        txt(point,m.hit ? (p>26?"p":"f") : m.letter,14,fg,700);
+        if (w>=300 || a%34===0) txt(xy(R-73,a),p,12,fg);
+      }
+      part("path",{d:"M"+(cx-6)+" 6h12l-6 14Z",fill:fg});
+      txt([cx,cy-9],m.letter+" → "+m.mark,w<290?15:18,fg,700);
+      txt([cx,cy+11],"tah "+(pick+1)+" / 10",12);
+      const shown = m.hit ? " · "+(m.p>26?"p":"f") : "";
+      const aligned = "Velká "+m.stop+" · malá "+m.p+shown;
+      svg.setAttribute("aria-label",aligned+" · "+m.letter+" dává "+m.mark);
+      status.textContent = "Před tahem "+m.s+"/"+m.h+"  ·  "+aligned+"  ·  Po návratu "+m.stop+"/"+m.back;
+    }
+    restore(window.openai?.widgetState);
+    if(typeof ResizeObserver!=="undefined") {
+      new ResizeObserver(paint).observe(svg);
+      new ResizeObserver(showDisc).observe(wheel);
+      new ResizeObserver(showAlternative).observe(oneCircle);
+      new ResizeObserver(showLap).observe(lapDisc);
+      new ResizeObserver(showOre).observe(oreDisc);
+    }
+    window.addEventListener("openai:set_globals",e => {
+      const next = e.detail?.globals;
+      if(next && "widgetState" in next) restore(next.widgetState);
+    });
+  })();
+  </script>
+</div>

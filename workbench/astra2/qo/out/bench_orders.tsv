@@ -1,0 +1,25 @@
+extra	after	order	total	free	fit
+0	0	ain aiin iiin	1882	1873	1500
+0	0	ain iiin aiin	1882	1873	1237
+0	0	aiin ain iiin	1882	1873	1525
+0	0	aiin iiin ain	1882	1873	1409
+0	0	iiin ain aiin	1882	1873	1095
+0	0	iiin aiin ain	1882	1873	1242
+0	1	ain aiin iiin	1882	1873	1568
+0	1	ain iiin aiin	1882	1873	1189
+0	1	aiin ain iiin	1882	1873	1593
+0	1	aiin iiin ain	1882	1873	1377
+0	1	iiin ain aiin	1882	1873	1173
+0	1	iiin aiin ain	1882	1873	1331
+1	0	ain aiin iiin	557	553	464
+1	0	ain iiin aiin	557	553	394
+1	0	aiin ain iiin	557	553	469
+1	0	aiin iiin ain	557	553	441
+1	0	iiin ain aiin	557	553	350
+1	0	iiin aiin ain	557	553	398
+1	1	ain aiin iiin	557	553	482
+1	1	ain iiin aiin	557	553	374
+1	1	aiin ain iiin	557	553	486
+1	1	aiin iiin ain	557	553	432
+1	1	iiin ain aiin	557	553	370
+1	1	iiin aiin ain	557	553	423

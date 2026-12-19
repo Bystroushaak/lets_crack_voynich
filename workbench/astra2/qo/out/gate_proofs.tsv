@@ -1,0 +1,761 @@
+panel	sample	row	home	after	gap	condition	line	start	first	second	at_next	requires	clause
+earlier	all	4	16	12	0	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=1	q	1
+earlier	all	4	16	12	0	2	f90v2.8	2	qkeody	qokchy oteeol	q=1	qo qok	6
+earlier	qo	4	16	12	0	1	f81v.21	2	qokey lshedy lshedy chedy	qolky lchedal	qok=15	qo	144115188075855872
+earlier	qo	4	16	12	0	2	f106r.1	9	qotedy	qoted yteeody	q=15 qo=16	q	1224979098644774912
+earlier	qo	4	16	12	0	3	f85r1.3	6	qotedy	qokchdy otedy cheol saiin otedam	q=15 qo=16	qok	4899916394579099648
+earlier	all	9	16	3	3	1	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=2	q qo	48
+earlier	all	9	16	3	3	2	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q qo	196608
+earlier	all	9	16	3	3	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5 qo=2	qok	262208
+earlier	qo	9	16	3	3	1	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=2	q qo	48
+earlier	qo	9	16	3	3	2	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q qo	196608
+earlier	qo	9	16	3	3	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5 qo=2	qok	262208
+earlier	all	12	2	9	4	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=5	q	65536
+earlier	all	12	2	9	4	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=7	q	16777216
+earlier	all	12	2	9	4	3	f10v.5	4	qotchy	qotor chol daiin	q=7 qo=5	qo	33685504
+earlier	all	12	3	17	16	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=4	q	4096
+earlier	all	12	3	17	16	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=10	q	68719476736
+earlier	all	12	3	17	16	3	f10v.5	4	qotchy	qotor chol daiin	q=7 qo=4	qo	33562624
+earlier	all	12	3	17	16	4	f111r.18	4	qochey	qokeey chey teey	q=10 qo=7	qok	274945015808
+earlier	qo	12	3	17	16	1	f77r.44	3	qol cheedy	qokear cheey loly dy	q=7 qo=4	q	16781312
+earlier	qo	12	3	17	16	2	f10v.5	4	qotchy	qotor chol daiin	q=7 qo=4	qo	33562624
+earlier	qo	12	3	17	16	3	f104v.42	2	qoeeda lchal cheedy	qoteey sheey	qo=10	q qo	206158430208
+earlier	qo	12	3	17	16	4	f111r.18	4	qochey	qokeey chey teey	q=10 qo=7	qok	274945015808
+earlier	all	37	13	9	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=9	q	4294967296
+earlier	all	37	13	9	2	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=9	qo	8589934592
+earlier	all	48	7	3	5	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=2	q	16
+earlier	all	48	7	3	5	2	f86v6.37	4	qotar otal olky	qokal ol kaiin	q=2	qo qok	96
+earlier	all	48	14	7	7	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=7	q	16777216
+earlier	all	48	14	7	7	2	f78v.11	1	qol chedy	qol okeey ykal ol chdy	q=8 qo=7	qo	570425344
+earlier	all	48	14	7	7	3	f58r.19	2	qotey chaly dal	qokaldy otary okalal	qo=8	q qok	1342177280
+earlier	qo	48	14	7	7	1	f53r.8	1	qotchol dar	qoty chtor oltsho	q=6 qo=5	qo	2228224
+earlier	qo	48	14	7	7	2	f78v.11	1	qol chedy	qol okeey ykal ol chdy	q=8 qo=7	qo	570425344
+earlier	qo	48	14	7	7	3	f58r.19	2	qotey chaly dal	qokaldy otary okalal	qo=8	q qok	1342177280
+earlier	qo	48	14	7	7	4	f115r.9	3	qokeedy	qoteo lor	q=6 qo=5 qok=7	q	17891328
+earlier	qo	48	14	7	7	5	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=6 qo=5 qok=7	qok	71565312
+earlier	all	63	1	14	9	1	f19r.1	3	qotshy dy tchy	qotchy	q=7	q qo	50331648
+earlier	all	63	1	14	9	2	f47v.4	1	qotol sheey kol sho keechy	qoty	q=13	q qo	844424930131968
+earlier	all	63	1	14	9	3	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	qo=13 qok=7	qok	1125899973951488
+earlier	qo	63	1	14	9	1	f19r.1	3	qotshy dy tchy	qotchy	q=7	q qo	50331648
+earlier	qo	63	1	14	9	2	f47v.4	1	qotol sheey kol sho keechy	qoty	q=13	q qo	844424930131968
+earlier	qo	63	1	14	9	3	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	qo=13 qok=7	qok	1125899973951488
+earlier	all	65	9	6	16	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+earlier	all	65	9	6	16	2	f108r.8	10	qaiin okeedy	qetam	q=15	q	72057594037927936
+earlier	all	65	9	6	16	3	f88v.8	1	qoaiin cheoy olcheody	qoekeol cho	q=6 qo=7	qo	35651584
+earlier	all	65	9	6	16	4	f80v.24	4	qoty	qotol otaiin ol chedy	q=7 qo=8	q	285212672
+earlier	all	65	9	6	16	5	f111r.28	3	qokeod cheokeey sheokar shekeey	qotees al	q=15 qok=8	qo	144115188612726784
+earlier	qo	65	9	6	16	1	f76r.30	5	qo	qokey dalaiin sheeky	q=6 qo=7	q	17825792
+earlier	qo	65	9	6	16	2	f88v.8	1	qoaiin cheoy olcheody	qoekeol cho	q=6 qo=7	qo	35651584
+earlier	qo	65	9	6	16	3	f83v.14	5	qolchdy	qol rchedy cheol	q=13 qo=14	q	4785074604081152
+earlier	qo	65	9	6	16	4	f114v.38	4	qotchey	qoteeody otaiin okal	q=13 qo=14	qo	9570149208162304
+earlier	qo	65	9	6	16	5	f108v.47	4	qokeedy	qokeey okeedal okeol lkeey lchedy lchedy	q=13 qo=14 qok=6	qok	19140298420518912
+earlier	all	83	11	2	8	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=1	q	1
+earlier	all	83	11	2	8	2	f108r.8	10	qaiin okeedy	qetam	q=15	q	72057594037927936
+earlier	all	83	11	2	8	3	f103v.17	1	qokeedy chedy	qoteey oteedy lkedy shedy	q=5 qok=1	qo	131074
+earlier	all	83	11	2	8	4	f41v.4	1	qokeody okey	qokeody oleeol lkedy	qo=15 qok=5	qok	288230376151973888
+earlier	qo	83	11	2	8	1	f76v.22	3	qotedy chey dytey teedy lchey	qokedy chedy lal	qo=5	q qo	196608
+earlier	qo	83	11	2	8	2	f76r.53	2	qol shedy ol chedor chal shed	qoteedy	qo=15	q qo	216172782113783808
+earlier	qo	83	11	2	8	3	f41v.4	1	qokeody okey	qokeody oleeol lkedy	qo=15 qok=5	qok	288230376151973888
+earlier	all	83	16	10	14	1	f83r.4	3	qokedy chkedy daiin shetar shedy	qekaiin chedy	q=5	q	65536
+earlier	all	83	16	10	14	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+earlier	all	83	16	10	14	3	f86v6.37	3	qoeedy	qotar otal olky	q=5 qo=6	qo	2228224
+earlier	qo	83	16	10	14	1	f104v.35	3	qotchedar oteedy	qotaiin	qo=14	q qo	13510798882111488
+earlier	qo	83	16	10	14	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=15	q qo	216172782113783808
+earlier	qo	83	16	10	14	3	f79r.29	3	qody	qokal olor okchd dchol dchy oly	q=14 qo=15	qok	306244774661193728
+earlier	all	90	11	3	16	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=5	qo	131072
+earlier	all	90	11	3	16	2	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	q=12	q	17592186044416
+earlier	all	90	11	3	16	3	f77r.17	3	qokedy sheed	qeey saiin sheety	q=5 qok=11	q	1099511693312
+earlier	all	90	11	3	16	4	f80v.16	3	qotar dy	qotal dy keedy	q=12 qo=11	qo	37383395344384
+earlier	qo	90	11	3	16	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	q=12	q	17592186044416
+earlier	qo	90	11	3	16	2	f115r.20	6	qoky chor al alor cheey	qol	qok=13	q qo	844424930131968
+earlier	qo	90	11	3	16	3	f108r.7	3	qokchedy chedy	qokedy okar chdy okar char chkaiin chsy	q=13 qo=12	qok	1196268651020288
+earlier	all	92	10	16	4	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=12	q	17592186044416
+earlier	all	92	10	16	4	2	f86v6.37	4	qotar otal olky	qokal ol kaiin	qo=5	q qok	327680
+earlier	all	92	10	16	4	3	f103v.9	8	qotchedy	qotar ol	q=5 qo=12	qo	35184372219904
+earlier	qo	92	10	16	4	1	f82r.30	4	qoteey shedy	qokeey lshedy	qo=2	q qo	48
+earlier	qo	92	10	16	4	2	f111r.28	3	qokeod cheokeey sheokar shekeey	qotees al	qo=9	q qo	12884901888
+earlier	qo	92	10	16	4	3	f78v.23	1	qol chedy okeshy	qoteedy okeedy	qo=17	q qo	55340232221128654848
+earlier	qo	92	10	16	4	4	f115r.20	5	qokchedy	qoky chor al alor cheey	q=2 qo=9 qok=17	qok	73786976312018075712
+earlier	all	101	11	9	7	1	f108r.8	10	qaiin okeedy	qetam	q=2	q	16
+earlier	all	101	11	9	7	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=3	q	256
+earlier	all	101	11	9	7	3	f76r.30	5	qo	qokey dalaiin sheeky	q=3 qo=2	qo qok	1632
+earlier	all	101	11	15	13	1	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=15	qo	144115188075855872
+earlier	all	101	11	15	13	2	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=2 qo=1	qo	34
+earlier	all	101	11	15	13	3	f88v.16	5	qoky chees cheody	qokeody dal	q=2	q qok	80
+earlier	all	101	11	15	13	4	f114r.40	6	qoteeedy	qotar otees chos otchdy	q=16 qo=15	q	1224979098644774912
+earlier	all	101	11	15	13	5	f114v.23	4	qotchedy	qotchdar cheeos olteody otoydy	q=1 qo=17	q	18446744073709551617
+earlier	all	101	11	15	13	6	f79r.14	4	qotal	qol cheey chey	q=17 qo=16	qo	39199331156632797184
+earlier	qo	101	11	15	13	1	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=15	qo	144115188075855872
+earlier	qo	101	11	15	13	2	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=2 qo=1	qo	34
+earlier	qo	101	11	15	13	3	f88v.16	5	qoky chees cheody	qokeody dal	q=2	q qok	80
+earlier	qo	101	11	15	13	4	f114r.40	6	qoteeedy	qotar otees chos otchdy	q=16 qo=15	q	1224979098644774912
+earlier	qo	101	11	15	13	5	f114v.23	4	qotchedy	qotchdar cheeos olteody otoydy	q=1 qo=17	q	18446744073709551617
+earlier	qo	101	11	15	13	6	f79r.14	4	qotal	qol cheey chey	q=17 qo=16	qo	39199331156632797184
+earlier	all	120	3	8	0	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=17	q	18446744073709551616
+earlier	all	120	3	8	0	2	f107r.2	2	qoteos aiin shedy oteed	qor aiin	qo=17	qo	36893488147419103232
+earlier	qo	120	3	8	0	1	f107r.2	2	qoteos aiin shedy oteed	qor aiin	qo=17	qo	36893488147419103232
+earlier	qo	120	3	8	0	2	f85r1.3	6	qotedy	qokchdy otedy cheol saiin otedam	q=7 qo=14	qo	9007199288295424
+earlier	qo	120	3	8	0	3	f19r.11	1	qotchy	qolody choldy	q=10 qo=17	q	18446744142429028352
+earlier	qo	120	3	8	0	4	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	q=14 qok=17	q	18451247673336922112
+earlier	qo	120	3	8	0	5	f79v.2	2	qokchey	qoty lshey	q=17 qo=7 qok=3	q	18446744073726329088
+earlier	qo	120	3	8	0	6	f76v.18	4	qolkeedy	qokedy chol chedchey daiin olkedy	q=3 qo=10	qo qok	412316861952
+earlier	all	120	14	13	6	1	f108r.8	10	qaiin okeedy	qetam	q=11	q	1099511627776
+earlier	all	120	14	13	6	2	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=7	q qo	50331648
+earlier	all	120	14	13	6	3	f76v.18	4	qolkeedy	qokedy chol chedchey daiin olkedy	q=11 qo=7	qok	4398113619968
+earlier	qo	120	14	13	6	1	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=7	q qo	50331648
+earlier	qo	120	14	13	6	2	f52r.3	2	qoty okchol tchody	qotam oky	q=11	q qo	3298534883328
+earlier	qo	120	14	13	6	3	f76v.18	4	qolkeedy	qokedy chol chedchey daiin olkedy	q=11 qo=7	qok	4398113619968
+earlier	all	124	1	9	7	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=8	q	268435456
+earlier	all	124	1	9	7	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+earlier	all	124	1	9	7	3	f77r.15	1	qokeedy shedy	qotol shedy	q=16 qo=14 qok=8	qo	2314850209005305856
+earlier	all	124	1	9	7	4	f108r.26	7	qokedy	qokedy otaiin otedar chalkeedy	q=16 qo=14 qok=8	qok	4629700418010611712
+earlier	all	143	8	2	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=5	q	65536
+earlier	all	143	8	2	2	2	f112r.11	2	qoteey	qeol	q=14 qo=6	q	4503599628419072
+earlier	all	143	8	2	2	3	f103r.1	6	qoteey	qotal shedy yshdal	q=14 qo=6	qo	9007199256838144
+earlier	all	143	8	2	2	4	f111r.18	4	qochey	qokeey chey teey	q=5 qo=14	qok	18014398509744128
+earlier	all	149	8	6	14	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+earlier	all	149	8	6	14	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=10	qo	137438953472
+earlier	all	150	10	16	2	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=6	q	1048576
+earlier	all	150	10	16	2	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+earlier	all	150	10	16	2	3	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=16 qo=6	qo	2305843009215791104
+earlier	qo	150	10	16	2	1	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=9	q	4294967296
+earlier	qo	150	10	16	2	2	f24r.14	1	qor cheey	qod char	q=3	q qo	768
+earlier	qo	150	10	16	2	3	f108r.6	9	qotey	qokchey chdar aiin	q=6 qo=13	q	281474977759232
+earlier	qo	150	10	16	2	4	f111r.28	3	qokeod cheokeey sheokar shekeey	qotees al	q=6 qo=13	qo	562949955518464
+earlier	qo	150	10	16	2	5	f107r.10	2	qokeedy okeol lchedy	qokal lor sheal cheedaiin chey	q=13 qo=3 qok=9	qok	1125917086712832
+earlier	all	158	9	10	4	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=2	q	16
+earlier	all	158	9	10	4	2	f102r1.13	2	qoeol olcheor	qokey okshey	q=2	qo qok	96
+earlier	qo	158	9	10	4	1	f104v.4	5	qotched chol chey	qol chedy	qo=13	q	281474976710656
+earlier	qo	158	9	10	4	2	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	qo=11	q qo	3298534883328
+earlier	qo	158	9	10	4	3	f111r.6	3	qoky chedy	qok shed olchedy	q=13 qok=11	qok	1130297953353728
+earlier	all	174	8	14	11	1	f76v.17	6	qekchdy	qoeeedy	q=9	q qo	12884901888
+earlier	all	174	8	14	11	2	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	qo=13	q qo	844424930131968
+earlier	all	174	8	14	11	3	f81v.12	1	qol ol chdy shedy	qokedy ytedy chetedy lkedey ytedy	q=9 qo=13	qok	1125917086711808
+earlier	qo	174	8	14	11	1	f104v.4	1	qoteedy chedaiin chokar	qotol	q=9	q qo	12884901888
+earlier	qo	174	8	14	11	2	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	qo=13	q qo	844424930131968
+earlier	qo	174	8	14	11	3	f81v.12	1	qol ol chdy shedy	qokedy ytedy chetedy lkedey ytedy	q=9 qo=13	qok	1125917086711808
+earlier	all	189	10	16	2	1	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q	65536
+earlier	all	189	10	16	2	2	f24r.14	1	qor cheey	qod char	q=7	q qo	50331648
+earlier	all	189	10	16	2	3	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=5 qok=7	qok	67371008
+earlier	qo	189	10	16	2	1	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q	65536
+earlier	qo	189	10	16	2	2	f24r.14	1	qor cheey	qod char	q=7	q qo	50331648
+earlier	qo	189	10	16	2	3	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=5 qok=7	qok	67371008
+earlier	all	192	7	3	14	1	f84r.29	1	qokeedy okeey dar olchedy	qsolkeedy rar	q=9	q	4294967296
+earlier	all	192	7	3	14	2	f108r.8	10	qaiin okeedy	qetam	q=17	q	18446744073709551616
+earlier	all	192	7	3	14	3	f75v.40	4	qol	qol ol sheedy cheey	q=17 qo=9	qo	36893488156009037824
+earlier	all	199	4	4	16	1	f81v.21	6	qolky lchedal	qol	qo=1	q qo	3
+earlier	all	199	4	4	16	2	f77v.7	2	qolsheedy	qy	q=15 qo=6	q	72057594038976512
+earlier	all	199	4	4	16	3	f80r.14	6	qotchy	qotal dy	q=15 qo=6	qo	144115188077953024
+earlier	all	199	4	4	16	4	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin	q=15 qo=6 qok=1	qok	288230376155906052
+earlier	qo	199	4	4	16	1	f81v.21	6	qolky lchedal	qol	qo=1	q qo	3
+earlier	qo	199	4	4	16	2	f10v.5	4	qotchy	qotor chol daiin	q=15 qo=6	q	72057594038976512
+earlier	qo	199	4	4	16	3	f80r.14	6	qotchy	qotal dy	q=15 qo=6	qo	144115188077953024
+earlier	qo	199	4	4	16	4	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin	q=15 qo=6 qok=1	qok	288230376155906052
+earlier	all	200	11	11	0	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=1	q	1
+earlier	all	200	11	11	0	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=17	q	18446744073709551616
+earlier	all	200	11	11	0	3	f79r.14	4	qotal	qol cheey chey	q=17 qo=1	qo	36893488147419103234
+earlier	qo	200	11	11	0	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=1	q	1
+earlier	qo	200	11	11	0	2	f80v.16	3	qotar dy	qotal dy keedy	q=11 qo=12	qo	37383395344384
+earlier	qo	200	11	11	0	3	f20r.1	4	qotchol	qotoeey dchor	q=12 qo=13	q	299067162755072
+earlier	qo	200	11	11	0	4	f19r.1	2	qodchy	qotshy dy tchy	q=13 qo=14	qo	9570149208162304
+earlier	qo	200	11	11	0	5	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	q=14 qo=15	q	76561193665298432
+earlier	qo	200	11	11	0	6	f80r.14	6	qotchy	qotal dy	q=15 qo=16	qo	2449958197289549824
+earlier	qo	200	11	11	0	7	f103r.45	2	qokeedy shol shedar chedy	qoteedy oteedy olkeol	q=11 qok=17	q	18446745173221179392
+earlier	qo	200	11	11	0	8	f104r.5	2	qotaiin	qoshedy ol chl ol	q=16 qo=17	q	19599665578316398592
+earlier	qo	200	11	11	0	9	f79r.14	4	qotal	qol cheey chey	q=17 qo=1	qo	36893488147419103234
+earlier	all	205	15	7	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=10	q	68719476736
+earlier	all	205	15	7	2	2	f108r.8	10	qaiin okeedy	qetam	q=16	q	1152921504606846976
+earlier	all	205	15	7	2	3	f80v.16	3	qotar dy	qotal dy keedy	q=10 qo=12	qo	35321811042304
+earlier	all	205	15	7	2	4	f115r.10	9	qotcheedy	qekor	q=12 qo=14	q	4521191813414912
+earlier	all	205	15	7	2	5	f80v.24	4	qoty	qotol otaiin ol chedy	q=14 qo=16	qo	2314850208468434944
+earlier	all	207	8	6	14	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+earlier	all	207	8	6	14	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=10	qo	137438953472
+earlier	qo	207	8	6	14	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	q=15	q	72057594037927936
+earlier	qo	207	8	6	14	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=7	q qo	50331648
+earlier	qo	207	8	6	14	3	f108v.52	4	qokeedy chedy	qokeey cheal llchey daiin okeey	q=15 qo=7	qok	288230376218820608
+earlier	all	211	1	7	13	1	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q qo	196608
+earlier	all	211	1	7	13	2	f76v.17	6	qekchdy	qoeeedy	q=7	q qo	50331648
+earlier	all	211	1	7	13	3	f79r.8	1	qokol cheedy	qokal shed ykchedy	qo=7 qok=5	qok	67371008
+earlier	qo	211	1	7	13	1	f88v.8	1	qoaiin cheoy olcheody	qoekeol cho	q=3	q qo	768
+earlier	qo	211	1	7	13	2	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=5	q qo	196608
+earlier	qo	211	1	7	13	3	f114v.15	6	qokol cheedy	qotody cheol kchedy ldy	qo=7 qok=5	qo	33685504
+earlier	qo	211	1	7	13	4	f79r.8	1	qokol cheedy	qokal shed ykchedy	qo=7 qok=5	qok	67371008
+earlier	qo	211	1	7	13	5	f81r.22	1	qotal chedy	qol ol daiin ol	q=13 qo=5	q	281474976776192
+earlier	qo	211	1	7	13	6	f108r.6	5	qokeey	qokeedy sheoky otedy	q=13 qo=5 qok=3	qok	1125899907105792
+earlier	all	233	14	9	15	1	f108r.8	10	qaiin okeedy	qetam	q=3	q	256
+earlier	all	233	14	9	15	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=6	q	1048576
+earlier	all	233	14	9	15	3	f104v.15	6	qotcheo dlchd chedy tchdy	qotchdy ram	q=3 qo=6	qo	2097664
+earlier	all	233	15	17	10	1	f51r.9	4	qchodal dal	qody	q=3	q qo	768
+earlier	all	233	15	17	10	2	f76v.6	1	qotees olkeey okeedy	qoeeedy	qo=5	q qo	196608
+earlier	all	233	15	17	10	3	f104r.33	2	qokcheedy okchdal	qokal char olkeeey olcheo lkaiin chey	q=3 qo=5	qok	263168
+earlier	qo	233	15	17	10	1	f58r.17	2	qotoly daiin ykal dalchdy	qoky dal ytchody	qo=7	qok	67108864
+earlier	qo	233	15	17	10	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=3 qo=5	qo	131584
+earlier	qo	233	15	17	10	3	f104r.33	2	qokcheedy okchdal	qokal char olkeeey olcheo lkaiin chey	q=3 qo=5	qok	263168
+earlier	qo	233	15	17	10	4	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	q=5 qo=7	q	16842752
+earlier	all	246	14	7	2	1	f108r.8	10	qaiin okeedy	qetam	q=6	q	1048576
+earlier	all	246	14	7	2	2	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=6	qo	2097152
+earlier	qo	246	14	7	2	1	f81v.12	1	qol ol chdy shedy	qokedy ytedy chetedy lkedey ytedy	q=4	qo	8192
+earlier	qo	246	14	7	2	2	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=6	qo	2097152
+earlier	qo	246	14	7	2	3	f114v.24	4	qokod sheoeed	qodeedy yteedy aiin am	qo=1 qok=3	q	257
+earlier	qo	246	14	7	2	4	f58r.17	2	qotoly daiin ykal dalchdy	qoky dal ytchody	qo=3	qo qok	1536
+earlier	qo	246	14	7	2	5	f83r.25	3	qokeey	qokedy chedy otal	q=1 qo=4 qok=6	qok	4210692
+earlier	all	250	9	6	5	1	f108r.8	10	qaiin okeedy	qetam	q=14	q	4503599627370496
+earlier	all	250	9	6	5	2	f84r.22	1	qotchsdy ykeedy	qokal ol shedy	qo=14	qo qok	27021597764222976
+earlier	qo	250	9	6	5	1	f77r.15	3	qotol shedy	qokaiin sheety	qo=5	q qo	196608
+earlier	qo	250	9	6	5	2	f28v.4	6	qotol sheol shor daiin	qoty	qo=7	q qo	50331648
+earlier	qo	250	9	6	5	3	f52r.3	2	qoty okchol tchody	qotam oky	q=15	q qo	216172782113783808
+earlier	qo	250	9	6	5	4	f76r.43	3	qokey	qokar sheeoldy chol oly chaly lol chdy	q=7 qo=15 qok=5	qok	288230376219082752
+earlier	all	252	14	4	16	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=3	q qo	768
+earlier	all	252	14	4	16	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=8	q qo	805306368
+earlier	all	252	14	4	16	3	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=3 qok=8	qok	1073742848
+earlier	qo	252	14	4	16	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=3	q qo	768
+earlier	qo	252	14	4	16	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=8	q qo	805306368
+earlier	qo	252	14	4	16	3	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=3 qok=8	qok	1073742848
+earlier	all	270	5	5	2	1	f108r.8	10	qaiin okeedy	qetam	q=4	q	4096
+earlier	all	270	5	5	2	2	f107v.12	7	qokaly odar choty	qokaiin otam	q=4	qo qok	24576
+earlier	qo	270	5	5	2	1	f47v.4	1	qotol sheey kol sho keechy	qoty	q=4	q qo	12288
+earlier	qo	270	5	5	2	2	f113r.45	8	qotor sheol	qotody tedy	q=1 qo=8	qo	536870914
+earlier	qo	270	5	5	2	3	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy	qo=8 qok=4	qok	1073758208
+earlier	qo	270	5	5	2	4	f104r.44	3	qoeedaiin	qokeey ar cheol	q=11 qo=1	q	1099511627777
+earlier	qo	270	5	5	2	5	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=4 qo=11	qok	4398046527488
+earlier	all	281	11	9	16	1	f114v.3	6	qotchd dol	qotchedy choty ol	q=7	q	16777216
+earlier	all	281	11	9	16	2	f78v.23	1	qol chedy okeshy	qoteedy okeedy	qo=7	qo	33554432
+earlier	qo	281	11	9	16	1	f114v.3	6	qotchd dol	qotchedy choty ol	q=7	q	16777216
+earlier	qo	281	11	9	16	2	f78v.23	1	qol chedy okeshy	qoteedy okeedy	qo=7	qo	33554432
+earlier	all	284	1	11	1	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+earlier	all	284	1	11	1	2	f5r.5	3	qoaiin cholols sho	qotcheo daiin shodaiin	qo=6	qo	2097152
+earlier	qo	284	1	11	1	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	qo=3	qo	512
+earlier	qo	284	1	11	1	2	f5r.5	3	qoaiin cholols sho	qotcheo daiin shodaiin	qo=6	qo	2097152
+earlier	qo	284	1	11	1	3	f81v.21	2	qokey lshedy lshedy chedy	qolky lchedal	qo=3 qok=14	q	4503599627370752
+earlier	qo	284	1	11	1	4	f104r.5	2	qotaiin	qoshedy ol chl ol	q=14 qo=13	qo	9570149208162304
+earlier	qo	284	1	11	1	5	f112v.12	6	qokeedy	qochaiin oteey	q=13 qo=12 qok=6	q	299067163803648
+earlier	qo	284	1	11	1	6	f78r.4	1	qokeedy	qokedy shedy tchedy otar olkedy dam	q=13 qo=12 qok=6	qok	1196268655214592
+earlier	all	287	4	10	14	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=9	q	4294967296
+earlier	all	287	4	10	14	2	f24r.14	1	qor cheey	qod char	q=3 qo=9	qo	8589935104
+earlier	all	287	4	10	14	3	f104v.4	4	qotol	qotched chol chey	q=14 qo=3	q	4503599627370752
+earlier	all	287	4	10	14	4	f80r.14	6	qotchy	qotal dy	q=8 qo=14	qo	9007199791611904
+earlier	all	287	4	10	14	5	f21v.2	4	qotchy	qokchy choty tchol daiin	q=8 qo=14	qok	18014399583223808
+earlier	qo	287	4	10	14	1	f25r.3	1	qotchy	qotshy cheesees sheear s	q=8 qo=14	q	4503599895805952
+earlier	qo	287	4	10	14	2	f80r.14	6	qotchy	qotal dy	q=8 qo=14	qo	9007199791611904
+earlier	qo	287	4	10	14	3	f21v.2	4	qotchy	qokchy choty tchol daiin	q=8 qo=14	qok	18014399583223808
+earlier	all	300	7	16	12	1	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	qok	262144
+earlier	all	300	7	16	12	2	f76v.17	6	qekchdy	qoeeedy	q=5	q qo	196608
+earlier	qo	300	7	16	12	1	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	qok	262144
+earlier	qo	300	7	16	12	2	f83v.12	3	qoeeo lldar cheey	qoal	q=5	q qo	196608
+earlier	all	317	13	17	4	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+earlier	all	317	13	17	4	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=13	q	281474976710656
+earlier	all	317	13	17	4	3	f106r.1	9	qotedy	qoted yteeody	q=13 qo=10	qo	563087392374784
+earlier	qo	317	13	17	4	1	f84r.23	7	qolchey oteey	qol shedy ol	q=17	qo	36893488147419103232
+earlier	qo	317	13	17	4	2	f53v.7	3	qotea dchy	qotod odaiin	q=17 qo=14	q	18451247673336922112
+earlier	qo	317	13	17	4	3	f77r.11	1	qoteedy	qokaiin shedy chol shedy	q=17 qo=14	qok	73804990693347688448
+earlier	all	319	5	2	10	1	f77v.6	1	qetedy shedy	qotol odal chal dar	q=4	q	4096
+earlier	all	319	5	2	10	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+earlier	all	319	5	2	10	3	f116r.23	5	qokal shedy	qoteedy ches	q=4 qo=16	qo	2305843009213702144
+earlier	qo	319	5	2	10	1	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	q=1	qo	2
+earlier	qo	319	5	2	10	2	f107r.2	2	qoteos aiin shedy oteed	qor aiin	q=11	q	1099511627776
+earlier	qo	319	5	2	10	3	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	qo=16	q qo	3458764513820540928
+earlier	qo	319	5	2	10	4	f104r.20	3	qokchdy	qokaiin chol rar cheody	q=16 qo=11 qok=1	qok	4611690416473899012
+earlier	all	319	11	7	16	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=5	q	65536
+earlier	all	319	11	7	16	2	f76v.40	3	qoky daiin shedy chey	qokaiin cheedy	qo=5	qo qok	393216
+earlier	qo	319	11	7	16	1	f111r.6	8	qokeedy teedy chdy keedy	qotchedy dary	qo=6 qok=7	qo	35651584
+earlier	qo	319	11	7	16	2	f19r.1	2	qodchy	qotshy dy tchy	q=12 qo=1	qo	35184372088834
+earlier	qo	319	11	7	16	3	f104v.28	5	qokchy daiin chody	qodaiin cheody	qok=17	q qo	55340232221128654848
+earlier	qo	319	11	7	16	4	f79v.17	1	qol sheey chol ol dar	qokaiin cheekey	q=17	qo qok	110680464442257309696
+earlier	qo	319	11	7	16	5	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin	q=11 qo=17 qok=1	q	18446745173221179393
+earlier	qo	319	11	7	16	6	f50r.5	3	qokchdy	qokchdy okar ar y	q=11 qo=17 qok=1	qok	73786980692884717572
+earlier	qo	319	11	7	16	7	f77r.16	6	qolcheedy	qokeedy lol	q=6 qo=12	q qok	87960935464960
+earlier	qo	319	11	7	16	8	f106v.22	3	qokaiin okshy	qokar shedy shey	q=17 qok=7	q qok	92233720368631644160
+earlier	all	336	14	2	14	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=13	q	281474976710656
+earlier	all	336	14	2	14	2	f21r.10	5	qotaiin	qotchol ty	q=8 qo=4	q	268439552
+earlier	all	336	14	2	14	3	f84r.23	7	qolchey oteey	qol shedy ol	q=10 qo=6	q	68720525312
+earlier	all	336	14	2	14	4	f82v.22	3	qolkshey	qotal shey	q=10 qo=6	qo	137441050624
+earlier	all	336	14	2	14	5	f86v6.41	4	qotal lkalol sheol	qotaiin	q=14	q qo	13510798882111488
+earlier	all	336	14	2	14	6	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	q=17 qo=13	qo	36894051097372524544
+earlier	all	336	14	2	14	7	f17r.4	3	qokol	qor olaiin	q=8 qo=4 qok=2	qo	536879136
+earlier	all	336	14	2	14	8	f112v.33	4	qokedy	qokeedy chedaiin okeeedy otaiin cheekey chol	q=14 qo=10 qok=8	qok	18014674461130752
+earlier	all	336	14	2	14	9	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=6 qo=2 qok=17	qok	73786976294842400832
+earlier	qo	336	14	2	14	1	f21r.10	5	qotaiin	qotchol ty	q=8 qo=4	q	268439552
+earlier	qo	336	14	2	14	2	f34v.9	3	qokeey keedy kchdy chedy	qokedy chdy kal	qok=9	qo qok	25769803776
+earlier	qo	336	14	2	14	3	f84r.23	7	qolchey oteey	qol shedy ol	q=10 qo=6	q	68720525312
+earlier	qo	336	14	2	14	4	f82v.22	3	qolkshey	qotal shey	q=10 qo=6	qo	137441050624
+earlier	qo	336	14	2	14	5	f78v.14	1	qolkeshdy	qol shedy olkedy okol	q=13 qo=9	q	281479271677952
+earlier	qo	336	14	2	14	6	f86v6.41	4	qotal lkalol sheol	qotaiin	q=14	q qo	13510798882111488
+earlier	qo	336	14	2	14	7	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	q=17 qo=13	qo	36894051097372524544
+earlier	qo	336	14	2	14	8	f17r.4	3	qokol	qor olaiin	q=8 qo=4 qok=2	qo	536879136
+earlier	qo	336	14	2	14	9	f112v.33	4	qokedy	qokeedy chedaiin okeeedy otaiin cheekey chol	q=14 qo=10 qok=8	qok	18014674461130752
+earlier	qo	336	14	2	14	10	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=6 qo=2 qok=17	qok	73786976294842400832
+earlier	all	347	13	16	6	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=2	q	16
+earlier	all	347	13	16	6	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=2	qo	32
+earlier	all	358	6	7	10	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=11	q	1099511627776
+earlier	all	358	6	7	10	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=14	q	4503599627370496
+earlier	all	358	6	7	10	3	f86v6.37	3	qoeedy	qotar otal olky	q=11 qo=14	qo	9009398277996544
+earlier	qo	358	6	7	10	1	f106v.16	6	qotchdy	qotar shedy chodal chedy	q=5 qo=8	q	268500992
+earlier	qo	358	6	7	10	2	f79r.14	4	qotal	qol cheey chey	q=5 qo=8	qo	537001984
+earlier	qo	358	6	7	10	3	f84r.32	1	qotar ytedy tedy dar olkedy	qotedy	qo=14	q qo	13510798882111488
+earlier	qo	358	6	7	10	4	f78r.4	1	qokeedy	qokedy shedy tchedy otar olkedy dam	q=5 qo=8 qok=14	qok	18014399583485952
+earlier	all	362	11	4	16	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=2	q	16
+earlier	all	362	11	4	16	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=4	q	4096
+earlier	all	362	11	4	16	3	f104v.17	7	qotchdy	qotol sheedy	q=4 qo=2	qo	8224
+earlier	all	368	16	3	10	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=5	q	65536
+earlier	all	368	16	3	10	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=11	q	1099511627776
+earlier	all	368	16	3	10	3	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	q=11 qo=5	qo	2199023386624
+earlier	qo	368	16	3	10	1	f83r.2	3	qokaiin shol lchs shey	qoteedy	qok=6	q qo	3145728
+earlier	qo	368	16	3	10	2	f104v.15	6	qotcheo dlchd chedy tchdy	qotchdy ram	q=13	q qo	844424930131968
+earlier	qo	368	16	3	10	3	f104v.10	4	qoteedy otaiin oteedy	qotedor	q=17	q qo	55340232221128654848
+earlier	qo	368	16	3	10	4	f84v.38	1	qokchey	qokeedy okedy dolor ol chedy oteol olol	q=6 qo=17 qok=13	qok	73788102194749243392
+earlier	all	380	15	17	3	1	f108r.8	10	qaiin okeedy	qetam	q=12	q	17592186044416
+earlier	all	380	15	17	3	2	f58r.17	2	qotoly daiin ykal dalchdy	qoky dal ytchody	q=12 qo=14	qo	9042383626829824
+earlier	all	380	15	17	3	3	f112r.11	3	qeol	qokeey otey	q=14	q qok	22517998136852480
+earlier	qo	380	15	17	3	1	f103r.45	2	qokeedy shol shedar chedy	qoteedy oteedy olkeol	qo=4	q qo	12288
+earlier	qo	380	15	17	3	2	f81v.12	1	qol ol chdy shedy	qokedy ytedy chetedy lkedey ytedy	q=5	qo qok	393216
+earlier	qo	380	15	17	3	3	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	qo=6	q qo	3145728
+earlier	qo	380	15	17	3	4	f104v.17	7	qotchdy	qotol sheedy	q=5 qo=7	q	16842752
+earlier	qo	380	15	17	3	5	f78v.14	1	qolkeshdy	qol shedy olkedy okol	q=7 qo=9	qo	8623489024
+earlier	qo	380	15	17	3	6	f105r.21	4	qokedy	qokedal saiin otol shody chedy okaiin	q=4 qo=6 qok=9	qok	17184079872
+earlier	all	422	7	2	4	1	f108r.8	10	qaiin okeedy	qetam	q=13	q	281474976710656
+earlier	all	422	7	2	4	2	f104v.42	2	qoeeda lchal cheedy	qoteey sheey	qo=13	qo	562949953421312
+earlier	qo	422	7	2	4	1	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	qo=3	qo	512
+earlier	qo	422	7	2	4	2	f77r.11	1	qoteedy	qokaiin shedy chol shedy	q=4 qo=3	qok	17408
+earlier	qo	422	7	2	4	3	f104r.5	2	qotaiin	qoshedy ol chl ol	q=5 qo=4	q	69632
+earlier	qo	422	7	2	4	4	f105r.6	5	qody	qoteody aiin yteody	q=5 qo=4	qo	139264
+earlier	all	427	16	17	2	1	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=2	q	16
+earlier	all	427	16	17	2	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+earlier	all	427	16	17	2	3	f108r.8	10	qaiin okeedy	qetam	q=9	q	4294967296
+earlier	all	427	16	17	2	4	f116r.23	5	qokal shedy	qoteedy ches	q=6 qo=2 qok=9	qo	8592031776
+earlier	all	435	13	7	4	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=12	q	17592186044416
+earlier	all	435	13	7	4	2	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy	q=2	q qok	80
+earlier	all	435	13	7	4	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	q qok	327680
+earlier	all	435	13	7	4	4	f76v.14	1	qokeedy	qol cheedy otedy	q=5 qo=2 qok=12	qo	35184372219936
+earlier	qo	435	13	7	4	1	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy	q=2	q qok	80
+earlier	qo	435	13	7	4	2	f76v.6	1	qotees olkeey okeedy	qoeeedy	qo=5	q qo	196608
+earlier	qo	435	13	7	4	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	q qok	327680
+earlier	qo	435	13	7	4	4	f104v.23	4	qodeey	qodaiin chodaiin	q=15 qo=12	q	72075186223972352
+earlier	qo	435	13	7	4	5	f76v.14	1	qokeedy	qol cheedy otedy	q=5 qo=2 qok=12	qo	35184372219936
+earlier	qo	435	13	7	4	6	f81r.28	1	qokesdy chedy	qokar chey taiin otey lchl	q=15 qo=12 qok=5	qok qokar	864902234688454656
+earlier	all	444	9	6	0	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=7	q	16777216
+earlier	all	444	9	6	0	2	f52r.3	2	qoty okchol tchody	qotam oky	q=12	q qo	52776558133248
+earlier	all	444	9	6	0	3	f76v.17	6	qekchdy	qoeeedy	q=15	q qo	216172782113783808
+earlier	all	444	9	6	0	4	f115r.20	5	qokchedy	qoky chor al alor cheey	q=12 qo=15 qok=7	qok	288300744962998272
+earlier	qo	444	9	6	0	1	f107r.2	2	qoteos aiin shedy oteed	qor aiin	q=7	q qo	50331648
+earlier	qo	444	9	6	0	2	f52r.3	2	qoty okchol tchody	qotam oky	q=12	q qo	52776558133248
+earlier	qo	444	9	6	0	3	f77r.38	6	qol ltaiin shedy	qol	q=15	q qo	216172782113783808
+earlier	qo	444	9	6	0	4	f115r.20	5	qokchedy	qoky chor al alor cheey	q=12 qo=15 qok=7	qok	288300744962998272
+earlier	all	451	11	15	1	1	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=4	q	4096
+earlier	all	451	11	15	1	2	f76v.40	3	qoky daiin shedy chey	qokaiin cheedy	qok=4	qo qok	24576
+earlier	qo	451	11	15	1	1	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=4	q	4096
+earlier	qo	451	11	15	1	2	f76v.40	3	qoky daiin shedy chey	qokaiin cheedy	qok=4	qo qok	24576
+earlier	all	452	13	14	10	1	f77v.6	1	qetedy shedy	qotol odal chal dar	q=9	q	4294967296
+earlier	all	452	13	14	10	2	f112r.17	5	qor cheo ral cheey	qokey teey am	q=9	qok	17179869184
+earlier	qo	452	13	14	10	1	f115v.2	5	qor chodaiin	qokchdy chdar okchdy	q=4	qok	16384
+earlier	qo	452	13	14	10	2	f103v.2	6	qoteor shey	qoty	qo=4	q qo	12288
+earlier	all	457	6	9	14	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	qo=9	q	4294967296
+earlier	all	457	6	9	14	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=9	qo	8589934592
+earlier	qo	457	6	9	14	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	qo=9	q	4294967296
+earlier	qo	457	6	9	14	2	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=2	q qok	80
+earlier	qo	457	6	9	14	3	f80r.28	4	qotey	qoty rchedy	q=2 qo=8	qo	536870944
+earlier	qo	457	6	9	14	4	f46v.3	7	qokar oty	qoty shedy chedy dam	qo=15 qok=8	q	72057594306363392
+earlier	qo	457	6	9	14	5	f83v.13	5	qolky	qokal chedy chedy daiin	q=9 qo=15	qo qok	432345589997371392
+earlier	all	457	10	7	10	1	f108r.40	4	qokeedy okeeom cheykeeed chol	qekeey or	qo=17	q	18446744073709551616
+earlier	all	457	10	7	10	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=17	qo	36893488147419103232
+earlier	qo	457	10	7	10	1	f76v.6	1	qotees olkeey okeedy	qoeeedy	qo=2	q qo	48
+earlier	qo	457	10	7	10	2	f112v.4	2	qo oeeeody oteey	qokeedy okeey	qo=2	qo qok	96
+earlier	qo	457	10	7	10	3	f10v.5	4	qotchy	qotor chol daiin	q=2 qo=4	q	4112
+earlier	qo	457	10	7	10	4	f107r.10	2	qokeedy okeol lchedy	qokal lor sheal cheedaiin chey	qok=11	q qok	5497558138880
+earlier	qo	457	10	7	10	5	f76v.7	2	qo okaiin oteedy otedy cheolchdy okeedy otedy	qokedy okedar	qo=11	qo qok	6597069766656
+earlier	qo	457	10	7	10	6	f108r.49	7	qokey	qokeey lkedy lkedy	q=2 qo=4 qok=10	qok	274877923392
+earlier	qo	457	10	7	10	7	f76r.19	6	qokar shedy shedy lshedy	qolchedy otedyl	q=10 qokar=11	q qo	3504693313536
+earlier	all	460	11	2	8	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=4	q	4096
+earlier	all	460	11	2	8	2	f108r.8	10	qaiin okeedy	qetam	q=15	q	72057594037927936
+earlier	all	460	11	2	8	3	f100r.14	5	qoteold	qokeol so raiin otal	q=15 qo=4	qo	144115188075864064
+earlier	qo	460	11	2	8	1	f76v.22	3	qotedy chey dytey teedy lchey	qokedy chedy lal	qo=5	q qo	196608
+earlier	qo	460	11	2	8	2	f25r.3	1	qotchy	qotshy cheesees sheear s	q=15 qo=4	q	72057594037932032
+earlier	qo	460	11	2	8	3	f100r.14	5	qoteold	qokeol so raiin otal	q=15 qo=4	qo	144115188075864064
+earlier	qo	460	11	2	8	4	f41v.4	1	qokeody okey	qokeody oleeol lkedy	qo=15 qok=5	qok	288230376151973888
+earlier	all	469	15	14	15	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=1	q	1
+earlier	all	469	15	14	15	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+earlier	all	469	15	14	15	3	f104r.27	2	qokaiin	qotaiin dl ral cheodl	q=1 qo=3 qok=6	qo	2097666
+earlier	all	469	15	14	15	4	f58v.9	5	qokaiin	qokaiinos orcheey olaly	q=1 qo=3 qok=6	qok	4195332
+earlier	qo	469	15	14	15	1	f113r.45	8	qotor sheol	qotody tedy	qo=2	q	16
+earlier	qo	469	15	14	15	2	f77r.40	6	qotaiin shody	qoty	qo=1	q qo	3
+earlier	qo	469	15	14	15	3	f104v.23	4	qodeey	qodaiin chodaiin	q=4 qo=6	q	1052672
+earlier	qo	469	15	14	15	4	f21r.10	5	qotaiin	qotchol ty	q=4 qo=6	qo	2105344
+earlier	qo	469	15	14	15	5	f84v.10	4	qokeedy	qoeedy okeedy dam	q=1 qo=3 qok=6	q	1048833
+earlier	qo	469	15	14	15	6	f104r.27	2	qokaiin	qotaiin dl ral cheodl	q=1 qo=3 qok=6	qo	2097666
+earlier	qo	469	15	14	15	7	f58v.9	5	qokaiin	qokaiinos orcheey olaly	q=1 qo=3 qok=6	qok	4195332
+earlier	qo	469	15	14	15	8	f112v.18	7	qokeeody	qotam olaiin	q=16 qo=1 qok=4	q	1152921504606851073
+earlier	qo	469	15	14	15	9	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=1 qok=4	qo qok	24582
+earlier	qo	469	15	14	15	10	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy	qo=16 qok=2	qo qok	6917529027641081952
+earlier	all	473	2	12	4	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=2	q	16
+earlier	all	473	2	12	4	2	f108r.8	10	qaiin okeedy	qetam	q=4	q	4096
+earlier	all	473	2	12	4	3	f77v.14	3	qeedeey olchey lchey	qedy or	q=16	q	1152921504606846976
+earlier	all	473	2	12	4	4	f84v.12	1	qokees	qokedy otedy shedy	q=4 qo=2 qok=16	qok	4611686018427404352
+earlier	all	474	6	9	0	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	qo=16	q	1152921504606846976
+earlier	all	474	6	9	0	2	f111r.6	8	qokeedy teedy chdy keedy	qotchedy dary	qo=16	qo	2305843009213693952
+earlier	qo	474	6	9	0	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	qo=16	q	1152921504606846976
+earlier	qo	474	6	9	0	2	f111r.6	8	qokeedy teedy chdy keedy	qotchedy dary	qo=16	qo	2305843009213693952
+earlier	all	478	11	15	13	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=3	q	256
+earlier	all	478	11	15	13	2	f88v.16	5	qoky chees cheody	qokeody dal	q=2	q qok	80
+earlier	all	478	11	15	13	3	f83v.14	5	qolchdy	qol rchedy cheol	q=3 qo=2	qo	544
+earlier	all	482	10	16	15	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=5	q	65536
+earlier	all	482	10	16	15	2	f90v2.8	2	qkeody	qokchy oteeol	q=5	qo qok	393216
+earlier	qo	482	10	16	15	1	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=11	q	1099511627776
+earlier	qo	482	10	16	15	2	f58r.19	2	qotey chaly dal	qokaldy otary okalal	q=17	qok	73786976294838206464
+earlier	qo	482	10	16	15	3	f104v.15	5	qotcheo	qotcheo dlchd chedy tchdy	q=11 qo=17	qo	36893490346442358784
+earlier	all	491	9	12	9	1	f76v.13	8	qotedy oleeedy	qoteedy	q=1	q qo	3
+earlier	all	491	9	12	9	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=11	q qo	3298534883328
+earlier	all	491	9	12	9	3	f108r.6	9	qotey	qokchey chdar aiin	q=11 qo=1	qok	4398046511108
+earlier	qo	491	9	12	9	1	f112r.17	5	qor cheo ral cheey	qokey teey am	qo=5	q qok	327680
+earlier	qo	491	9	12	9	2	f43r.5	4	qotody	qotar okedy dar choetchy dam	q=5 qo=12	qo	35184372219904
+earlier	qo	491	9	12	9	3	f101v.27	17	qodaiin cheol	qokeey daiin cheodam	q=12	q qok	87960930222080
+earlier	all	504	10	12	13	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=1	q	1
+earlier	all	504	10	12	13	2	f108r.8	10	qaiin okeedy	qetam	q=9	q	4294967296
+earlier	all	504	10	12	13	3	f103r.45	2	qokeedy shol shedar chedy	qoteedy oteedy olkeol	q=9 qok=1	qo	8589934594
+earlier	qo	504	10	12	13	1	f112v.27	4	qoeey okeedy	qokeear al okedal olkeedy	qo=4	q	4096
+earlier	qo	504	10	12	13	2	f81v.21	6	qolky lchedal	qol	qo=6	q qo	3145728
+earlier	qo	504	10	12	13	3	f81v.21	2	qokey lshedy lshedy chedy	qolky lchedal	q=14 qo=4	qo	9007199254749184
+earlier	qo	504	10	12	13	4	f108v.52	4	qokeedy chedy	qokeey cheal llchey daiin okeey	q=14 qo=4 qok=6	qok	18014398513692672
+earlier	all	506	10	8	1	1	f108r.8	10	qaiin okeedy	qetam	q=12	q	17592186044416
+earlier	all	506	10	8	1	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=14	q	4503599627370496
+earlier	all	506	10	8	1	3	f90v2.8	2	qkeody	qokchy oteeol	q=5	q qok	327680
+earlier	all	506	10	8	1	4	f77v.36	6	qokedy	qol raiin chey	q=5 qo=12 qok=14	qo	9042383626960896
+earlier	qo	506	10	8	1	1	f86v6.41	4	qotal lkalol sheol	qotaiin	qo=5	q qo	196608
+earlier	qo	506	10	8	1	2	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	qo=12	q qo	52776558133248
+earlier	qo	506	10	8	1	3	f114v.3	6	qotchd dol	qotchedy choty ol	q=14 qo=4	qo	9007199254749184
+earlier	qo	506	10	8	1	4	f82r.30	1	qoteey raiin cheol	qoteey shedy	q=16 qo=6	qo	2305843009215791104
+earlier	qo	506	10	8	1	5	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=16 qo=6	qok	4611686018431582208
+earlier	qo	506	10	8	1	6	f99v.23	4	qokol	qokeolo lchol okeol sheodol	q=14 qo=4 qok=6	q	4503599628423168
+earlier	qo	506	10	8	1	7	f105r.21	4	qokedy	qokedal saiin otol shody chedy okaiin	q=5 qo=12 qok=14	qok	18084767253921792
+earlier	all	524	12	3	1	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+earlier	all	524	12	3	1	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=15	q	72057594037927936
+earlier	all	524	12	3	1	3	f80v.23	5	qoteedy	qotol shy kolshd	q=4 qo=9	q	4294971392
+earlier	all	524	12	3	1	4	f114r.40	6	qoteeedy	qotar otees chos otchdy	q=4 qo=9	qo	8589942784
+earlier	all	524	12	3	1	5	f75r.11	4	qokeedy dy	qokal okar shedy dor chekam	q=10 qo=15 qok=4	qok	288230651029635072
+earlier	all	530	12	7	12	1	f108r.8	10	qaiin okeedy	qetam	q=12	q	17592186044416
+earlier	all	530	12	7	12	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=14	q	4503599627370496
+earlier	all	530	12	7	12	3	f83v.32	4	qo	qokal sheol	q=14 qo=12	qo qok	27127150880489472
+earlier	all	548	10	7	10	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=4	q qo	12288
+earlier	all	548	10	7	10	2	f112r.11	2	qoteey	qeol	q=13 qo=15	q	72339069014638592
+earlier	all	548	10	7	10	3	f84r.25	7	qoty	qotedy ol	q=13 qo=15	qo	144678138029277184
+earlier	all	548	10	7	10	4	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=13 qo=15 qok=4	qok	289356276058570752
+earlier	qo	548	10	7	10	1	f53r.8	1	qotchol dar	qoty chtor oltsho	q=2 qo=4	q	4112
+earlier	qo	548	10	7	10	2	f86v6.27	9	qotedy olkeey	qokchdy ramshy	qo=10	q qok	343597383680
+earlier	qo	548	10	7	10	3	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=13 qo=15	q	72339069014638592
+earlier	qo	548	10	7	10	4	f84r.25	7	qoty	qotedy ol	q=13 qo=15	qo	144678138029277184
+earlier	qo	548	10	7	10	5	f104v.10	3	qokaiin	qoteedy otaiin oteedy	q=2 qo=4 qok=10	qo	137438961696
+earlier	qo	548	10	7	10	6	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=13 qo=15 qok=4	qok	289356276058570752
+earlier	all	575	8	7	4	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=11	q	1099511627776
+earlier	all	575	8	7	4	2	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=15	qo	144115188075855872
+earlier	all	575	8	7	4	3	f79r.29	3	qody	qokal olor okchd dchol dchy oly	q=11 qo=15	qok	288234774198222848
+earlier	qo	575	8	7	4	1	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=15	qo	144115188075855872
+earlier	qo	575	8	7	4	2	f112v.36	6	qokeedy cheky lkedy	qotedy raram	q=7 qo=11	q	1099528404992
+earlier	qo	575	8	7	4	3	f86v6.37	3	qoeedy	qotar otal olky	q=7 qo=11	qo	2199056809984
+earlier	qo	575	8	7	4	4	f79r.29	3	qody	qokal olor okchd dchol dchy oly	q=11 qo=15	qok	288234774198222848
+earlier	all	588	12	1	6	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=9	q	4294967296
+earlier	all	588	12	1	6	2	f76v.22	3	qotedy chey dytey teedy lchey	qokedy chedy lal	qo=7	q qok	83886080
+earlier	all	588	12	1	6	3	f86v5.21	7	qokees aiin yteey	qotey lkey	q=9 qo=7	qo	8623489024
+earlier	all	624	9	13	4	1	f82r.30	1	qoteey raiin cheol	qoteey shedy	qo=9	q	4294967296
+earlier	all	624	9	13	4	2	f76v.6	1	qotees olkeey okeedy	qoeeedy	q=1	q qo	3
+earlier	all	624	9	13	4	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=1 qo=9	qok	17179869188
+earlier	qo	624	9	13	4	1	f82r.30	1	qoteey raiin cheol	qoteey shedy	qo=9	q	4294967296
+earlier	qo	624	9	13	4	2	f76v.6	1	qotees olkeey okeedy	qoeeedy	q=1	q qo	3
+earlier	qo	624	9	13	4	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=1 qo=9	qok	17179869188
+earlier	all	629	1	11	15	1	f76v.17	6	qekchdy	qoeeedy	q=8	q qo	805306368
+earlier	all	629	1	11	15	2	f115r.37	4	qokcho raiin chkshy	qos aiin okchey	q=9	q qo	12884901888
+earlier	all	629	1	11	15	3	f76v.18	4	qolkeedy	qokedy chol chedchey daiin olkedy	q=9 qo=8	qok	18253611008
+earlier	qo	629	1	11	15	1	f28v.4	6	qotol sheol shor daiin	qoty	qo=8	q qo	805306368
+earlier	qo	629	1	11	15	2	f115r.37	4	qokcho raiin chkshy	qos aiin okchey	q=9	q qo	12884901888
+earlier	qo	629	1	11	15	3	f76v.18	4	qolkeedy	qokedy chol chedchey daiin olkedy	q=9 qo=8	qok	18253611008
+earlier	all	647	14	3	13	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=6	q	1048576
+earlier	all	647	14	3	13	2	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=6 qo=4	qo	2105344
+earlier	all	647	14	3	13	3	f111r.47	4	qoteedy	qeear al chedy okeey chedy	q=15 qo=13	q	72339069014638592
+earlier	all	647	14	3	13	4	f108r.38	3	qokeedy otedy	qeeey chey	qo=17 qok=4	q	18446744073709555712
+earlier	all	647	14	3	13	5	f84r.23	5	qotedy rshedy	qolchey oteey	q=17 qo=15	qo	37037603335494959104
+earlier	all	647	14	3	13	6	f76v.3	2	qokeedy oteedy chedaiin chey	qokeedy olkedy ror	qo=13 qok=17	qo qok	110682153292117573632
+earlier	all	648	11	1	16	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=13	q	281474976710656
+earlier	all	648	11	1	16	2	f103v.17	3	qoteey oteedy lkedy shedy	qokal ol	q=5	qo qok	393216
+earlier	all	648	11	1	16	3	f108r.40	4	qokeedy okeeom cheykeeed chol	qekeey or	q=5 qo=6	q	1114112
+earlier	all	648	11	1	16	4	f23r.8	4	qokaiin olol	qoaiin ykchy	qo=6 qok=13	qo	562949955518464
+earlier	qo	648	11	1	16	1	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	qo=8	q qo	805306368
+earlier	qo	648	11	1	16	2	f86v6.27	7	qody sheey	qotedy olkeey	qo=9	q qo	12884901888
+earlier	qo	648	11	1	16	3	f82v.25	1	qok sheol kechey	qoty ral tchdarol sheytchdy	q=7 qok=15	qo	144115188109410304
+earlier	qo	648	11	1	16	4	f88v.8	1	qoaiin cheoy olcheody	qoekeol cho	q=14 qo=15	qo	153122387330596864
+earlier	qo	648	11	1	16	5	f75v.40	4	qol	qol ol sheedy cheey	q=15 qo=16	q	1224979098644774912
+earlier	qo	648	11	1	16	6	f89r1.8	1	qokeol chol	qodaiin chol cheody	q=6 qo=7 qok=14	q	4503599645196288
+earlier	qo	648	11	1	16	7	f88v.16	4	qokeody	qoky chees cheody	q=15 qo=16 qok=6	qo	2449958197291646976
+earlier	qo	648	11	1	16	8	f111r.41	5	qokeey okedy lchedy	qokeeal daiin otaral	q=8 qo=9 qok=16	qok	4611686036680998912
+earlier	all	649	16	15	16	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=1	q	1
+earlier	all	649	16	15	16	2	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	qo=1	qo	2
+earlier	qo	649	16	15	16	1	f81v.21	2	qokey lshedy lshedy chedy	qolky lchedal	qok=11	q	1099511627776
+earlier	qo	649	16	15	16	2	f76v.7	2	qo okaiin oteedy otedy cheolchdy okeedy otedy	qokedy okedar	q=11	qo qok	6597069766656
+earlier	all	665	7	17	8	1	f83r.4	3	qokedy chkedy daiin shetar shedy	qekaiin chedy	q=9 qo=12	q	17596481011712
+earlier	all	665	7	17	8	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=9 qo=12	qo	35192962023424
+earlier	all	665	7	17	8	3	f115r.25	4	qotchedy	qokeeody choar cheey	q=9 qo=12	qok	70385924046848
+earlier	qo	665	7	17	8	1	f81v.21	6	qolky lchedal	qol	q=2	q qo	48
+earlier	qo	665	7	17	8	2	f115r.25	4	qotchedy	qokeeody choar cheey	q=9 qo=12	qok	70385924046848
+earlier	qo	665	7	17	8	3	f19r.11	1	qotchy	qolody choldy	q=15 qo=1	q	72057594037927937
+earlier	qo	665	7	17	8	4	f82r.30	1	qoteey raiin cheol	qoteey shedy	q=12 qo=15	qo	144150372447944704
+earlier	qo	665	7	17	8	5	f115v.2	5	qor chodaiin	qokchdy chdar okchdy	q=15 qo=1	qok	288230376151711748
+earlier	qo	665	7	17	8	6	f2v.2	5	qotcho loeees	qoty	qo=16	q qo	3458764513820540928
+earlier	qo	665	7	17	8	7	f24r.12	1	qokchy	qotchy tol tod	q=1 qo=4 qok=9	qo	8589942786
+earlier	qo	665	7	17	8	8	f104r.12	3	qokoeey	qoteode lo sar al	q=4 qo=7 qok=12	q	17592202825728
+earlier	qo	665	7	17	8	9	f84v.38	1	qokchey	qokeedy okedy dolor ol chedy oteol olol	q=16 qo=2 qok=7	qok	4611686018494496832
+earlier	all	666	7	4	12	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=11	q	1099511627776
+earlier	all	666	7	4	12	2	f108r.8	10	qaiin okeedy	qetam	q=14	q	4503599627370496
+earlier	all	666	7	4	12	3	f82r.30	1	qoteey raiin cheol	qoteey shedy	q=11 qo=14	qo	9009398277996544
+earlier	qo	666	7	4	12	1	f79r.4	6	qokeey okey	qolshy olchey	q=12 qok=3	q	17592186044672
+earlier	qo	666	7	4	12	2	f53r.8	1	qotchol dar	qoty chtor oltsho	q=9 qo=12	qo	35192962023424
+earlier	qo	666	7	4	12	3	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	q=9 qok=17	q	18446744078004518912
+earlier	qo	666	7	4	12	4	f104v.42	2	qoeeda lchal cheedy	qoteey sheey	q=17 qo=3	qo	36893488147419103744
+earlier	qo	666	7	4	12	5	f84v.33	2	qokey	qokedy chey dar okey okeshy olchy	q=9 qo=12 qok=17	qok	73787046680762253312
+earlier	all	692	5	5	4	1	f84r.25	7	qoty	qotedy ol	q=5 qo=9	q	4295032832
+earlier	all	692	5	5	4	2	f106r.1	9	qotedy	qoted yteeody	q=5 qo=9	qo	8590065664
+earlier	all	692	5	5	4	3	f83v.7	1	qokeey oteey	qokalol chedy dy dol	q=5 qo=9	qok	17180131328
+earlier	qo	692	5	5	4	1	f84r.25	7	qoty	qotedy ol	q=5 qo=9	q	4295032832
+earlier	qo	692	5	5	4	2	f106r.1	9	qotedy	qoted yteeody	q=5 qo=9	qo	8590065664
+earlier	qo	692	5	5	4	3	f83v.7	1	qokeey oteey	qokalol chedy dy dol	q=5 qo=9	qok	17180131328
+earlier	all	693	11	4	10	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+earlier	all	693	11	4	10	2	f84r.29	1	qokeedy okeey dar olchedy	qsolkeedy rar	q=15 qok=14	q	76561193665298432
+earlier	all	693	11	4	10	3	f105r.6	5	qody	qoteody aiin yteody	q=16 qo=14	qo	2314850208468434944
+earlier	all	693	11	4	10	4	f31r.10	5	qokedy	qokeedy dar shedshey	q=16 qo=14 qok=15	qok	4917930793088581632
+earlier	all	705	14	1	12	1	f86v6.27	7	qody sheey	qotedy olkeey	qo=3	q qo	768
+earlier	all	705	14	1	12	2	f53r.8	1	qotchol dar	qoty chtor oltsho	q=9 qo=5	q	4295032832
+earlier	all	705	14	1	12	3	f104v.20	7	qotchedy	qokol chor chorol chdar otam	q=9 qo=5	qo	8590065664
+earlier	all	705	14	1	12	4	f45r.2	4	qokol	qokaiin chol chol ykaiin dar om	q=9 qo=5 qok=3	qok	17180132352
+earlier	qo	705	14	1	12	1	f86v6.27	7	qody sheey	qotedy olkeey	qo=3	q qo	768
+earlier	qo	705	14	1	12	2	f53r.8	1	qotchol dar	qoty chtor oltsho	q=9 qo=5	q	4295032832
+earlier	qo	705	14	1	12	3	f104v.20	7	qotchedy	qokol chor chorol chdar otam	q=9 qo=5	qo	8590065664
+earlier	qo	705	14	1	12	4	f45r.2	4	qokol	qokaiin chol chol ykaiin dar om	q=9 qo=5 qok=3	qok	17180132352
+earlier	all	710	1	15	4	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=7	q	16777216
+earlier	all	710	1	15	4	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy	q=7	qo	33554432
+earlier	qo	710	1	15	4	1	f83v.28	1	qol shol cheedy	qol	q=2	q qo	48
+earlier	qo	710	1	15	4	2	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	qo=4	q qo	12288
+earlier	qo	710	1	15	4	3	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=10	q qo	206158430208
+earlier	qo	710	1	15	4	4	f78r.4	1	qokeedy	qokedy shedy tchedy otar olkedy dam	q=2 qo=10 qok=4	qok	274877923392
+earlier	all	724	4	3	2	1	f108r.8	10	qaiin okeedy	qetam	q=1	q	1
+earlier	all	724	4	3	2	2	f77v.14	3	qeedeey olchey lchey	qedy or	q=8	q	268435456
+earlier	all	724	4	3	2	3	f75r.11	4	qokeedy dy	qokal okar shedy dor chekam	qo=10 qok=1	qo	137438953474
+earlier	all	724	4	3	2	4	f107v.11	7	qotaiin otol	qoteedy	q=13	q qo	844424930131968
+earlier	all	724	4	3	2	5	f21v.2	4	qotchy	qokchy choty tchol daiin	q=13 qo=2	qok	1125899906842688
+earlier	all	724	4	3	2	6	f112r.11	2	qoteey	qeol	q=10 qo=16	q	1152921573326323712
+earlier	all	724	4	3	2	7	f44r.10	1	qokchor okchy	qoto ykol choky choky chol	q=2 qo=8 qok=16	qo	2305843009750564896
+earlier	qo	724	4	3	2	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	qo=5	qo	131072
+earlier	qo	724	4	3	2	2	f107v.11	7	qotaiin otol	qoteedy	q=13	q qo	844424930131968
+earlier	qo	724	4	3	2	3	f21v.2	4	qotchy	qokchy choty tchol daiin	q=13 qo=2	qok	1125899906842688
+earlier	qo	724	4	3	2	4	f44r.10	1	qokchor okchy	qoto ykol choky choky chol	q=2 qo=8 qok=16	qo	2305843009750564896
+earlier	qo	724	4	3	2	5	f89v2.20	11	qokorar sheody	qoko ltcheody otal	q=8 qok=5	q qok	1342504960
+earlier	qo	724	4	3	2	6	f107r.10	2	qokeedy okeol lchedy	qokal lor sheal cheedaiin chey	q=16 qo=5	q qok	5764607523034562560
+earlier	all	728	7	11	14	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=3	q	256
+earlier	all	728	7	11	14	2	f108r.8	10	qaiin okeedy	qetam	q=5	q	65536
+earlier	all	728	7	11	14	3	f113v.13	8	qotor	qoteedar roral	q=3 qo=5	qo	131584
+earlier	qo	728	7	11	14	1	f114v.3	6	qotchd dol	qotchedy choty ol	q=1 qo=3	q	257
+earlier	qo	728	7	11	14	2	f82v.5	4	qokedal shol	qotal otdal	qo=13 qok=1	q	281474976710657
+earlier	qo	728	7	11	14	3	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=15	q qok	360287970189639680
+earlier	qo	728	7	11	14	4	f44r.10	1	qokchor okchy	qoto ykol choky choky chol	q=16 qo=1	qo	2305843009213693954
+earlier	qo	728	7	11	14	5	f111r.6	5	qok shed olchedy	qokeedy teedy chdy keedy	q=16	q qok	5764607523034234880
+earlier	qo	728	7	11	14	6	f104v.10	3	qokaiin	qoteedy otaiin oteedy	q=13 qo=15 qok=3	qo	144678138029277696
+earlier	all	736	16	2	2	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=9	q	4294967296
+earlier	all	736	16	2	2	2	f51r.9	4	qchodal dal	qody	q=4	q qo	12288
+earlier	all	736	16	2	2	3	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	q=8	q qo	805306368
+earlier	all	736	16	2	2	4	f80v.16	3	qotar dy	qotal dy keedy	q=9 qo=3	qo	8589935104
+earlier	all	736	16	2	2	5	f10v.5	4	qotchy	qotor chol daiin	q=3 qo=14	q	4503599627370752
+earlier	all	736	16	2	2	6	f108r.49	7	qokey	qokeey lkedy lkedy	q=14 qo=8 qok=4	qok	18014399583240192
+earlier	qo	736	16	2	2	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=9	q	4294967296
+earlier	qo	736	16	2	2	2	f76v.13	8	qotedy oleeedy	qoteedy	q=4	q qo	12288
+earlier	qo	736	16	2	2	3	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	q=8	q qo	805306368
+earlier	qo	736	16	2	2	4	f80v.16	3	qotar dy	qotal dy keedy	q=9 qo=3	qo	8589935104
+earlier	qo	736	16	2	2	5	f10v.5	4	qotchy	qotor chol daiin	q=3 qo=14	q	4503599627370752
+earlier	qo	736	16	2	2	6	f108r.49	7	qokey	qokeey lkedy lkedy	q=14 qo=8 qok=4	qok	18014399583240192
+full	all	37	13	9	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=9	q	4294967296
+full	all	37	13	9	2	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=9	qo	8589934592
+full	qo	37	13	9	2	1	f84r.23	5	qotedy rshedy	qolchey oteey	q=12	q	17592186044416
+full	qo	37	13	9	2	2	f104v.8	8	qotchedy chedy	qoeky	q=7	q qo	50331648
+full	qo	37	13	9	2	3	f104v.9	5	qokaiin cheor ol chedaiin	qotar	qok=10	q qo	206158430208
+full	qo	37	13	9	2	4	f104r.36	5	qotsheod	qotechy kaiin okar	q=9 qo=12	qo	35192962023424
+full	qo	37	13	9	2	5	f104v.9	4	qokeedy	qokaiin cheor ol chedaiin	q=7 qo=10 qok=9	qok	292124884992
+full	all	48	14	7	7	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=7	q	16777216
+full	all	48	14	7	7	2	f78v.11	1	qol chedy	qol okeey ykal ol chdy	q=8 qo=7	qo	570425344
+full	all	48	14	7	7	3	f58r.19	2	qotey chaly dal	qokaldy otary okalal	qo=8	q qok	1342177280
+full	qo	48	14	7	7	1	f53r.8	1	qotchol dar	qoty chtor oltsho	q=6 qo=5	qo	2228224
+full	qo	48	14	7	7	2	f78v.11	1	qol chedy	qol okeey ykal ol chdy	q=8 qo=7	qo	570425344
+full	qo	48	14	7	7	3	f58r.19	2	qotey chaly dal	qokaldy otary okalal	qo=8	q qok	1342177280
+full	qo	48	14	7	7	4	f115r.9	3	qokeedy	qoteo lor	q=6 qo=5 qok=7	q	17891328
+full	qo	48	14	7	7	5	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=6 qo=5 qok=7	qok	71565312
+full	all	83	16	10	14	1	f83r.4	3	qokedy chkedy daiin shetar shedy	qekaiin chedy	q=5	q	65536
+full	all	83	16	10	14	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=6	q	1048576
+full	all	83	16	10	14	3	f86v6.37	3	qoeedy	qotar otal olky	q=5 qo=6	qo	2228224
+full	qo	83	16	10	14	1	f104v.35	3	qotchedar oteedy	qotaiin	qo=14	q qo	13510798882111488
+full	qo	83	16	10	14	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=15	q qo	216172782113783808
+full	qo	83	16	10	14	3	f79r.29	3	qody	qokal olor okchd dchol dchy oly	q=14 qo=15	qok	306244774661193728
+full	all	143	8	2	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=5	q	65536
+full	all	143	8	2	2	2	f112r.11	2	qoteey	qeol	q=14 qo=6	q	4503599628419072
+full	all	143	8	2	2	3	f103r.1	6	qoteey	qotal shedy yshdal	q=14 qo=6	qo	9007199256838144
+full	all	143	8	2	2	4	f111r.18	4	qochey	qokeey chey teey	q=5 qo=14	qok	18014398509744128
+full	qo	143	8	2	2	1	f76r.53	2	qol shedy ol chedor chal shed	qoteedy	q=7	q qo	50331648
+full	qo	143	8	2	2	2	f47v.4	1	qotol sheey kol sho keechy	qoty	q=15	q qo	216172782113783808
+full	qo	143	8	2	2	3	f95v2.1	4	qofaiin ofchdy otedy	qotedaiin shor	q=17	q qo	55340232221128654848
+full	qo	143	8	2	2	4	f76r.43	3	qokey	qokar sheeoldy chol oly chaly lol chdy	q=15 qo=7 qok=17	qokar	148150413342114054144
+full	all	149	8	6	14	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+full	all	149	8	6	14	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy okedyd	q=10	qo	137438953472
+full	all	150	10	16	2	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=6	q	1048576
+full	all	150	10	16	2	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+full	all	150	10	16	2	3	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=16 qo=6	qo	2305843009215791104
+full	qo	150	10	16	2	1	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=9	q	4294967296
+full	qo	150	10	16	2	2	f24r.14	1	qor cheey	qod char	q=3	q qo	768
+full	qo	150	10	16	2	3	f108r.6	9	qotey	qokchey chdar aiin	q=6 qo=13	q	281474977759232
+full	qo	150	10	16	2	4	f111r.28	3	qokeod cheokeey sheokar shekeey	qotees al	q=6 qo=13	qo	562949955518464
+full	qo	150	10	16	2	5	f107r.10	2	qokeedy okeol lchedy	qokal lor sheal cheedaiin chey	q=13 qo=3 qok=9	qok	1125917086712832
+full	all	192	7	3	14	1	f84r.29	1	qokeedy okeey dar olchedy	qsolkeedy rar	q=9	q	4294967296
+full	all	192	7	3	14	2	f108r.8	10	qaiin okeedy	qetam	q=17	q	18446744073709551616
+full	all	192	7	3	14	3	f75v.40	4	qol	qol ol sheedy cheey	q=17 qo=9	qo	36893488156009037824
+full	qo	192	7	3	14	1	f77r.40	6	qotaiin shody	qoty	q=4	q qo	12288
+full	qo	192	7	3	14	2	f80v.16	3	qotar dy	qotal dy keedy	qo=7	q qo	50331648
+full	qo	192	7	3	14	3	f43r.5	4	qotody	qotar okedy dar choetchy dam	q=9 qo=1	q	4294967297
+full	qo	192	7	3	14	4	f114r.40	6	qoteeedy	qotar otees chos otchdy	q=9 qo=1	qo	8589934594
+full	qo	192	7	3	14	5	f114v.11	2	qotaiin chdy	qotedy tedaiin	q=16 qo=8	qo	2305843009750564864
+full	qo	192	7	3	14	6	f103r.14	4	qokeechy	qoky shey lol s	q=4 qo=13 qok=1	qok	1125899906859012
+full	qo	192	7	3	14	7	f104r.12	3	qokoeey	qoteode lo sar al	q=16 qo=8 qok=13	q	1153202979851993088
+full	qo	192	7	3	14	8	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy ols	q=7 qo=16 qok=4	qok	4611686018494513152
+full	all	199	4	4	16	1	f81v.21	6	qolky lchedal	qol otar	qo=1	q qo	3
+full	all	199	4	4	16	2	f77v.7	2	qolsheedy	qy	q=15 qo=6	q	72057594038976512
+full	all	199	4	4	16	3	f80r.14	6	qotchy	qotal dy	q=15 qo=6	qo	144115188077953024
+full	all	199	4	4	16	4	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin oteo fcheey otedar am	q=15 qo=6 qok=1	qok	288230376155906052
+full	qo	199	4	4	16	1	f81v.21	6	qolky lchedal	qol otar	qo=1	q qo	3
+full	qo	199	4	4	16	2	f10v.5	4	qotchy	qotor chol daiin	q=15 qo=6	q	72057594038976512
+full	qo	199	4	4	16	3	f80r.14	6	qotchy	qotal dy	q=15 qo=6	qo	144115188077953024
+full	qo	199	4	4	16	4	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin oteo fcheey otedar am	q=15 qo=6 qok=1	qok	288230376155906052
+full	all	205	15	7	2	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=10	q	68719476736
+full	all	205	15	7	2	2	f108r.8	10	qaiin okeedy	qetam	q=16	q	1152921504606846976
+full	all	205	15	7	2	3	f80v.16	3	qotar dy	qotal dy keedy	q=10 qo=12	qo	35321811042304
+full	all	205	15	7	2	4	f115r.10	9	qotcheedy	qekor	q=12 qo=14	q	4521191813414912
+full	all	205	15	7	2	5	f80v.24	4	qoty	qotol otaiin ol chedy	q=14 qo=16	qo	2314850208468434944
+full	all	207	8	6	14	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+full	all	207	8	6	14	2	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy okedyd	q=10	qo	137438953472
+full	qo	207	8	6	14	1	f21v.3	1	qotol keeees chotchy tcho choty chor	qotol daiin dal	q=15	q	72057594037927936
+full	qo	207	8	6	14	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=7	q qo	50331648
+full	qo	207	8	6	14	3	f108v.52	4	qokeedy chedy	qokeey cheal llchey daiin okeey	q=15 qo=7	qok	288230376218820608
+full	all	233	15	17	10	1	f51r.9	4	qchodal dal	qody	q=3	q qo	768
+full	all	233	15	17	10	2	f76v.6	1	qotees olkeey okeedy	qoeeedy	qo=5	q qo	196608
+full	all	233	15	17	10	3	f104r.33	2	qokcheedy okchdal	qokal char olkeeey olcheo lkaiin chey	q=3 qo=5	qok	263168
+full	qo	233	15	17	10	1	f58r.17	2	qotoly daiin ykal dalchdy	qoky dal ytchody s	qo=7	qok	67108864
+full	qo	233	15	17	10	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=3 qo=5	qo	131584
+full	qo	233	15	17	10	3	f104r.33	2	qokcheedy okchdal	qokal char olkeeey olcheo lkaiin chey	q=3 qo=5	qok	263168
+full	qo	233	15	17	10	4	f107r.35	5	qokor lkaiin chedy	qotaiin al ol	q=5 qo=7	q	16842752
+full	all	252	14	4	16	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=3	q qo	768
+full	all	252	14	4	16	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=8	q qo	805306368
+full	all	252	14	4	16	3	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=3 qok=8	qok	1073742848
+full	qo	252	14	4	16	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=3	q qo	768
+full	qo	252	14	4	16	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	qo=8	q qo	805306368
+full	qo	252	14	4	16	3	f83r.4	1	qokshedy chedy	qokedy chkedy daiin shetar shedy	q=3 qok=8	qok	1073742848
+full	all	300	7	16	12	1	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	qok	262144
+full	all	300	7	16	12	2	f76v.17	6	qekchdy	qoeeedy	q=5	q qo	196608
+full	qo	300	7	16	12	1	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	qok	262144
+full	qo	300	7	16	12	2	f83v.12	3	qoeeo lldar cheey	qoal	q=5	q qo	196608
+full	all	358	6	7	10	1	f108r.8	10	qaiin okeedy	qetam	q=10	q	68719476736
+full	all	358	6	7	10	2	f76v.13	8	qotedy oleeedy	qoteedy lo	q=10	qo	137438953472
+full	qo	358	6	7	10	1	f95v2.1	4	qofaiin ofchdy otedy	qotedaiin shor	qo=1	q qo	3
+full	qo	358	6	7	10	2	f106r.1	9	qotedy	qoted yteeody	q=6 qo=9	qo	8592031744
+full	qo	358	6	7	10	3	f113v.26	4	qoteeol otar ar otchey otaiin al otaiin otol	qotody loty	q=12	q qo	52776558133248
+full	qo	358	6	7	10	4	f76r.3	4	qokeed okedy shky	qotedy otedy shol	q=17 qo=3	q	18446744073709551872
+full	qo	358	6	7	10	5	f21r.10	5	qotaiin	qotchol ty	q=17 qo=3	qo	36893488147419103744
+full	qo	358	6	7	10	6	f25v.4	1	qokaiin	qokcho shol daiin	q=3 qo=6 qok=12	qok	70368748372992
+full	qo	358	6	7	10	7	f108r.26	7	qokedy	qokedy otaiin otedar chalkeedy	q=9 qo=12 qok=1	qok	70385924046852
+full	all	362	11	4	16	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=2	q	16
+full	all	362	11	4	16	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=4	q	4096
+full	all	362	11	4	16	3	f104v.17	7	qotchdy	qotol sheedy	q=4 qo=2	qo	8224
+full	all	368	16	3	10	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=5	q	65536
+full	all	368	16	3	10	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=11	q	1099511627776
+full	all	368	16	3	10	3	f86v3.27	4	qoteey otchey	qoteeody cheeor cheedaiin	q=11 qo=5	qo	2199023386624
+full	qo	368	16	3	10	1	f83r.2	3	qokaiin shol lchs shey	qoteedy	qok=6	q qo	3145728
+full	qo	368	16	3	10	2	f95v2.1	4	qofaiin ofchdy otedy	qotedaiin shor	q=13 qo=7	q	281474993487872
+full	qo	368	16	3	10	3	f19v.5	1	qotchy	qoteey daiin doty	q=13 qo=7	qo	562949986975744
+full	qo	368	16	3	10	4	f104v.10	4	qoteedy otaiin oteedy	qotedor	q=17	q qo	55340232221128654848
+full	qo	368	16	3	10	5	f84v.38	1	qokchey	qokeedy okedy dolor ol chedy oteol olol	q=6 qo=17 qok=13	qok	73788102194749243392
+full	all	435	13	7	4	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=12	q	17592186044416
+full	all	435	13	7	4	2	f85r1.4	2	qokechy daiin chekchy olshedy	qokeedy doltshdy otar otchdy ols	q=2	q qok	80
+full	all	435	13	7	4	3	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=5	q qok	327680
+full	all	435	13	7	4	4	f76v.14	1	qokeedy	qol cheedy otedy	q=5 qo=2 qok=12	qo	35184372219936
+full	qo	435	13	7	4	1	f89r1.8	3	qodaiin chol cheody	qokechy daiin	q=4	q qo	12288
+full	qo	435	13	7	4	2	f114v.23	4	qotchedy	qotchdar cheeos olteody otoydy	q=14 qo=11	q	4504699138998272
+full	qo	435	13	7	4	3	f115r.17	1	qol cheey	qotchy daiin daiin	q=14 qo=11	qo	9009398277996544
+full	qo	435	13	7	4	4	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin oteo fcheey otedar am	q=14 qo=11 qok=4	qok	18018796556009472
+full	all	457	6	9	14	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	qo=9	q	4294967296
+full	all	457	6	9	14	2	f77v.6	1	qetedy shedy	qotol odal chal dar	q=9	qo	8589934592
+full	qo	457	6	9	14	1	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	qo=9	q	4294967296
+full	qo	457	6	9	14	2	f77v.23	1	qokal chees ol shedy doraiin ol	qoky ches ol	qo=2	q qok	80
+full	qo	457	6	9	14	3	f80r.28	4	qotey	qoty rchedy	q=2 qo=8	qo	536870944
+full	qo	457	6	9	14	4	f46v.3	7	qokar oty	qoty shedy chedy dam	qo=15 qok=8	q	72057594306363392
+full	qo	457	6	9	14	5	f83v.13	5	qolky	qokal chedy chedy daiin	q=9 qo=15	qo qok	432345589997371392
+full	all	506	10	8	1	1	f108r.8	10	qaiin okeedy	qetam	q=12	q	17592186044416
+full	all	506	10	8	1	2	f77v.14	2	qeedy	qeedeey olchey lchey	q=14	q	4503599627370496
+full	all	506	10	8	1	3	f90v2.8	2	qkeody	qokchy oteeol	q=5	q qok	327680
+full	all	506	10	8	1	4	f77v.36	6	qokedy	qol raiin chey	q=5 qo=12 qok=14	qo	9042383626960896
+full	qo	506	10	8	1	1	f86v6.41	4	qotal lkalol sheol	qotaiin	qo=5	q qo	196608
+full	qo	506	10	8	1	2	f112r.20	1	qoaiin or aiin cheol keody	qol keol okeeey dal	qo=12	q qo	52776558133248
+full	qo	506	10	8	1	3	f114v.3	6	qotchd dol	qotchedy choty ol	q=14 qo=4	qo	9007199254749184
+full	qo	506	10	8	1	4	f82r.30	1	qoteey raiin cheol	qoteey shedy	q=16 qo=6	qo	2305843009215791104
+full	qo	506	10	8	1	5	f111r.17	4	qoteedy olcheody	qokeey chey kal chekeedy oteed keedy otam	q=16 qo=6	qok	4611686018431582208
+full	qo	506	10	8	1	6	f99v.23	4	qokol	qokeolo lchol okeol sheodol	q=14 qo=4 qok=6	q	4503599628423168
+full	qo	506	10	8	1	7	f105r.21	4	qokedy	qokedal saiin otol shody chedy okaiin	q=5 qo=12 qok=14	qok	18084767253921792
+full	all	548	10	7	10	1	f50v.5	5	qekaiin	qodaiin olcheky chedy chkedy okedyd	q=4	q qo	12288
+full	all	548	10	7	10	2	f112r.11	2	qoteey	qeol	q=13 qo=15	q	72339069014638592
+full	all	548	10	7	10	3	f84r.25	7	qoty	qotedy ol	q=13 qo=15	qo	144678138029277184
+full	all	548	10	7	10	4	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=13 qo=15 qok=4	qok	289356276058570752
+full	qo	548	10	7	10	1	f53r.8	1	qotchol dar	qoty chtor oltsho	q=2 qo=4	q	4112
+full	qo	548	10	7	10	2	f86v6.27	9	qotedy olkeey	qokchdy ramshy	qo=10	q qok	343597383680
+full	qo	548	10	7	10	3	f115r.32	6	qoaiin chedy	qotaiin chety laiin chedy	q=13 qo=15	q	72339069014638592
+full	qo	548	10	7	10	4	f84r.25	7	qoty	qotedy ol	q=13 qo=15	qo	144678138029277184
+full	qo	548	10	7	10	5	f104v.10	3	qokaiin	qoteedy otaiin oteedy	q=2 qo=4 qok=10	qo	137438961696
+full	qo	548	10	7	10	6	f84v.12	2	qokedy otedy shedy	qokedy dol olkeedy dol teedam	q=13 qo=15 qok=4	qok	289356276058570752
+full	all	575	8	7	4	1	f108r.8	10	qaiin okeedy	qetam	q=2	q	16
+full	all	575	8	7	4	2	f51v.7	1	qotol chodaiin	qokcheody cho	qo=2	qo qok	96
+full	qo	575	8	7	4	1	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	qo=15	qo	144115188075855872
+full	qo	575	8	7	4	2	f112v.36	6	qokeedy cheky lkedy	qotedy raram	q=7 qo=11	q	1099528404992
+full	qo	575	8	7	4	3	f86v6.37	3	qoeedy	qotar otal olky	q=7 qo=11	qo	2199056809984
+full	qo	575	8	7	4	4	f79r.29	3	qody	qokal olor okchd dchol dchy oly	q=11 qo=15	qok	288234774198222848
+full	all	588	12	1	6	1	f77v.14	3	qeedeey olchey lchey	qedy or	q=9	q	4294967296
+full	all	588	12	1	6	2	f76v.22	3	qotedy chey dytey teedy lchey	qokedy chedy lal	qo=7	q qok	83886080
+full	all	588	12	1	6	3	f86v5.21	7	qokees aiin yteey	qotey lkey	q=9 qo=7	qo	8623489024
+full	all	665	7	17	8	1	f83r.4	3	qokedy chkedy daiin shetar shedy	qekaiin chedy	q=9 qo=12	q	17596481011712
+full	all	665	7	17	8	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=9 qo=12	qo	35192962023424
+full	all	665	7	17	8	3	f115r.25	4	qotchedy	qokeeody choar cheey	q=9 qo=12	qok	70385924046848
+full	qo	665	7	17	8	1	f81v.21	6	qolky lchedal	qol otar	q=2	q qo	48
+full	qo	665	7	17	8	2	f76v.13	3	qol sheedy okeeedy	qoteedy chedy	q=9 qo=12	qo	35192962023424
+full	qo	665	7	17	8	3	f19v.5	2	qoteey daiin doty	qot	q=12	q qo	52776558133248
+full	qo	665	7	17	8	4	f115r.25	4	qotchedy	qokeeody choar cheey	q=9 qo=12	qok	70385924046848
+full	qo	665	7	17	8	5	f19r.11	1	qotchy	qolody choldy	q=15 qo=1	q	72057594037927937
+full	qo	665	7	17	8	6	f115v.2	5	qor chodaiin	qokchdy chdar okchdy	q=15 qo=1	qok	288230376151711748
+full	qo	665	7	17	8	7	f2v.2	5	qotcho loeees	qoty	qo=16	q qo	3458764513820540928
+full	qo	665	7	17	8	8	f24r.12	1	qokchy	qotchy tol tod	q=1 qo=4 qok=9	qo	8589942786
+full	qo	665	7	17	8	9	f104r.12	3	qokoeey	qoteode lo sar al	q=4 qo=7 qok=12	q	17592202825728
+full	qo	665	7	17	8	10	f84v.38	1	qokchey	qokeedy okedy dolor ol chedy oteol olol	q=16 qo=2 qok=7	qok	4611686018494496832
+full	all	693	11	4	10	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=16	q	1152921504606846976
+full	all	693	11	4	10	2	f84r.29	1	qokeedy okeey dar olchedy	qsolkeedy rar	q=15 qok=14	q	76561193665298432
+full	all	693	11	4	10	3	f105r.6	5	qody	qoteody aiin yteody	q=16 qo=14	qo	2314850208468434944
+full	all	693	11	4	10	4	f31r.10	5	qokedy	qokeedy dar shedshey	q=16 qo=14 qok=15	qok	4917930793088581632
+full	all	705	14	1	12	1	f86v6.27	7	qody sheey	qotedy olkeey	qo=3	q qo	768
+full	all	705	14	1	12	2	f53r.8	1	qotchol dar	qoty chtor oltsho	q=9 qo=5	q	4295032832
+full	all	705	14	1	12	3	f104v.20	7	qotchedy	qokol chor chorol chdar otam	q=9 qo=5	qo	8590065664
+full	all	705	14	1	12	4	f45r.2	4	qokol	qokaiin chol chol ykaiin dar om	q=9 qo=5 qok=3	qok	17180132352
+full	qo	705	14	1	12	1	f86v6.27	7	qody sheey	qotedy olkeey	qo=3	q qo	768
+full	qo	705	14	1	12	2	f53r.8	1	qotchol dar	qoty chtor oltsho	q=9 qo=5	q	4295032832
+full	qo	705	14	1	12	3	f104v.20	7	qotchedy	qokol chor chorol chdar otam	q=9 qo=5	qo	8590065664
+full	qo	705	14	1	12	4	f45r.2	4	qokol	qokaiin chol chol ykaiin dar om	q=9 qo=5 qok=3	qok	17180132352
+full	all	728	7	11	14	1	f77v.14	2	qeedy	qeedeey olchey lchey	q=3	q	256
+full	all	728	7	11	14	2	f108r.8	10	qaiin okeedy	qetam	q=5	q	65536
+full	all	728	7	11	14	3	f113v.13	8	qotor	qoteedar roral fchee	q=3 qo=5	qo	131584
+full	qo	728	7	11	14	1	f82v.5	4	qokedal shol	qotal otdal	qo=13 qok=1	q	281474976710657
+full	qo	728	7	11	14	2	f108v.1	2	qokeedar otedy	qokeedy lky ltal aiin oteo fcheey otedar am	qo=13 qok=1	qok	1125899906842628
+full	qo	728	7	11	14	3	f44r.10	1	qokchor okchy	qoto ykol choky choky chol	q=16 qo=1	qo	2305843009213693954
+full	qo	728	7	11	14	4	f111r.6	5	qok shed olchedy	qokeedy teedy chdy keedy	q=16	q qok	5764607523034234880
+full	all	736	16	2	2	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=9	q	4294967296
+full	all	736	16	2	2	2	f51r.9	4	qchodal dal	qody	q=4	q qo	12288
+full	all	736	16	2	2	3	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	q=8	q qo	805306368
+full	all	736	16	2	2	4	f80v.16	3	qotar dy	qotal dy keedy	q=9 qo=3	qo	8589935104
+full	all	736	16	2	2	5	f10v.5	4	qotchy	qotor chol daiin	q=3 qo=14	q	4503599627370752
+full	all	736	16	2	2	6	f108r.49	7	qokey	qokeey lkedy lkedy	q=14 qo=8 qok=4	qok	18014399583240192
+full	qo	736	16	2	2	1	f114v.3	6	qotchd dol	qotchedy choty ol	qo=9	q	4294967296
+full	qo	736	16	2	2	2	f76v.13	8	qotedy oleeedy	qoteedy lo	q=4	q qo	12288
+full	qo	736	16	2	2	3	f115r.4	2	qokeedy olkeechdy chor chey kchor orchedar otar sheod	qoteedy dardyr	q=8	q qo	805306368
+full	qo	736	16	2	2	4	f80v.16	3	qotar dy	qotal dy keedy	q=9 qo=3	qo	8589935104
+full	qo	736	16	2	2	5	f10v.5	4	qotchy	qotor chol daiin	q=3 qo=14	q	4503599627370752
+full	qo	736	16	2	2	6	f108r.49	7	qokey	qokeey lkedy lkedy	q=14 qo=8 qok=4	qok	18014399583240192

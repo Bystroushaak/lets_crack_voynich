@@ -1,0 +1,32 @@
+ink	first	slots	trace	fixed
+ykedy	2	16 16 1 10 16	2.16=y 1.16=k 4.1=e 3.10=d 2.16=y	1
+qokedy	2	1 16 1 10 16	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y	1
+qokain	3	1 10 9 8	3.1=qo 2.10=ka 1.9=i 4.8=n	1
+qokain	3	1 10 9	3.1=qo 2.10=ka 1.9=in	1
+qokaiin	3	1 12 9 8	3.1=qok 2.12=ai 1.9=i 4.8=n	1
+qokaiin	3	1 12 9	3.1=qok 2.12=ai 1.9=in	1
+qoky	3	1 16	3.1=qok 2.16=y	1
+qokeedy	2	1 16 1 10 16	2.1=qo 1.16=k 4.1=ee 3.10=d 2.16=y	1
+qokeedy	2	1 2 1 10 16	2.1=qok 1.2=e 4.1=e 3.10=d 2.16=y	1
+qokeedy	3	1 6 2 1 10 16	3.1=q 2.6=ok 1.2=e 4.1=e 3.10=d 2.16=y	1
+qokeedy	3	1 10 2 1 10 16	3.1=qo 2.10=k 1.2=e 4.1=e 3.10=d 2.16=y	1
+qotedy	2	1 14 1 10 16	2.1=qo 1.14=t 4.1=e 3.10=d 2.16=y	1
+qoteedy	2	1 14 1 10 16	2.1=qo 1.14=t 4.1=ee 3.10=d 2.16=y	1
+qoteedy	3	1 17 2 1 10 16	3.1=q 2.17=ot 1.2=e 4.1=e 3.10=d 2.16=y	1
+chedy	1	13 1 10 16	1.13=ch 4.1=e 3.10=d 2.16=y	1
+cheedy	1	13 1 10 16	1.13=ch 4.1=ee 3.10=d 2.16=y	1
+cheedy	2	15 2 1 10 16	2.15=ch 1.2=e 4.1=e 3.10=d 2.16=y	1
+chodal	1	13 5 16	1.13=ch 4.5=od 3.16=al	1
+chodal	2	15 10 7	2.15=ch 1.10=o 4.7=dal	1
+dal	1	8	1.8=dal	1
+dal	2	11	2.11=dal	1
+dal	3	10	3.10=dal	1
+dal	4	7	4.7=dal	1
+kedy	1	16 1 10 16	1.16=k 4.1=e 3.10=d 2.16=y	1
+keedy	1	16 1 10 16	1.16=k 4.1=ee 3.10=d 2.16=y	1
+keedy	2	10 2 1 10 16	2.10=k 1.2=e 4.1=e 3.10=d 2.16=y	1
+okedy	4	2 10 16	4.2=oke 3.10=d 2.16=y	1
+aiin	2	12 9 8	2.12=ai 1.9=i 4.8=n	1
+aiin	2	12 9	2.12=ai 1.9=in	1
+daiin	3	10 12 9 8	3.10=d 2.12=ai 1.9=i 4.8=n	1
+daiin	3	10 12 9	3.10=d 2.12=ai 1.9=in	1
