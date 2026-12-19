@@ -1,0 +1,58 @@
+# Concrete State Walkthroughs (Working Machine #14)
+
+
+## f58v.18: taiin chal sheal qockhy dar aiin ockhey qokeey qoaiin aral
+  [ 0] state=(q=0, M=0) | taiin        -> H=t   (Q1) E=aiin(Q3) | next=(q=3, M=0) | demo_pair=ci
+  [ 1] state=(q=3, M=0) | chal         -> H=ch  (Q3) E=al  (Q0) | next=(q=0, M=0) | demo_pair=ir
+  [ 2] state=(q=0, M=0) | sheal        -> H=sh  (Q3) E=al  (Q0) | next=(q=0, M=1) | demo_pair=tr
+  [ 3] state=(q=0, M=1) | qockhy       -> H=qockh(Q?) E=hy  (Q1) | next=(q=1, M=1) | demo_pair=??
+  [ 4] state=(q=1, M=1) | dar          -> H=d   (Q1) E=ar  (Q3) | next=(q=3, M=1) | demo_pair=ra
+  [ 5] state=(q=3, M=1) | aiin         -> H=-   (Q3) E=aiin(Q3) | next=(q=3, M=1) | demo_pair=ni
+  [ 6] state=(q=3, M=1) | ockhey       -> H=ockh(Q?) E=ey  (Q1) | next=(q=1, M=1) | demo_pair=??
+  [ 7] state=(q=1, M=1) | qokeey       -> H=qok (Q2) E=eey (Q1) | next=(q=1, M=0) | demo_pair=eo
+  [ 8] state=(q=1, M=0) | qoaiin       -> H=qo  (Q2) E=aiin(Q3) | next=(q=3, M=0) | demo_pair=bi
+  [ 9] state=(q=3, M=0) | aral         -> H=-   (Q3) E=al  (Q0) | next=(q=0, M=0) | demo_pair=er
+  -> top-17 (H, E) coverage on this line: 8/10
+
+## f58v.23: pchshy sheoltey shopalchedy sheolkeal qokar aldaiin qokalar dal
+  [ 0] state=(q=0, M=0) | pchshy       -> H=p   (Q?) E=hy  (Q1) | next=(q=1, M=0) | demo_pair=??
+  [ 1] state=(q=1, M=0) | sheoltey     -> H=sh  (Q3) E=ey  (Q1) | next=(q=1, M=1) | demo_pair=cs
+  [ 2] state=(q=1, M=1) | shopalchedy  -> H=sh  (Q3) E=edy (Q2) | next=(q=2, M=1) | demo_pair=te
+  [ 3] state=(q=2, M=1) | sheolkeal    -> H=sh  (Q3) E=al  (Q0) | next=(q=0, M=1) | demo_pair=tr
+  [ 4] state=(q=0, M=1) | qokar        -> H=qok (Q2) E=ar  (Q3) | next=(q=3, M=0) | demo_pair=ea
+  [ 5] state=(q=3, M=0) | aldaiin      -> H=-   (Q3) E=aiin(Q3) | next=(q=3, M=0) | demo_pair=ei
+  [ 6] state=(q=3, M=0) | qokalar      -> H=qok (Q2) E=ar  (Q3) | next=(q=3, M=0) | demo_pair=da
+  [ 7] state=(q=3, M=0) | dal          -> H=d   (Q1) E=al  (Q0) | next=(q=0, M=0) | demo_pair=nr
+  -> top-17 (H, E) coverage on this line: 7/8
+
+## f58v.25: qotain okeor sheey qokeol okeoly qokaly qokair or tas ykal
+  [ 0] state=(q=0, M=0) | qotain       -> H=qot (Q2) E=ain (Q3) | next=(q=3, M=0) | demo_pair=pn
+  [ 1] state=(q=3, M=0) | okeor        -> H=ok  (Q0) E=or  (Q3) | next=(q=3, M=0) | demo_pair=sm
+  [ 2] state=(q=3, M=0) | sheey        -> H=sh  (Q3) E=eey (Q1) | next=(q=1, M=1) | demo_pair=ao
+  [ 3] state=(q=1, M=1) | qokeol       -> H=qok (Q2) E=ol  (Q0) | next=(q=0, M=0) | demo_pair=eu
+  [ 4] state=(q=0, M=0) | okeoly       -> H=ok  (Q0) E=ly  (Q?) | next=(q=0, M=0) | demo_pair=??
+  [ 5] state=(q=0, M=0) | qokaly       -> H=qok (Q2) E=ly  (Q?) | next=(q=0, M=0) | demo_pair=??
+  [ 6] state=(q=0, M=0) | qokair       -> H=qok (Q2) E=r   (Q3) | next=(q=3, M=0) | demo_pair=db
+  [ 7] state=(q=3, M=0) | or           -> H=-   (Q3) E=or  (Q3) | next=(q=3, M=0) | demo_pair=em
+  [ 8] state=(q=3, M=0) | tas          -> H=t   (Q1) E=s   (Q3) | next=(q=3, M=0) | demo_pair=cd
+  [ 9] state=(q=3, M=0) | ykal         -> H=y   (Q3) E=al  (Q0) | next=(q=0, M=0) | demo_pair=ur
+  -> top-17 (H, E) coverage on this line: 8/10
+
+## f58v.28: ycheockhy okey okal otaly okaldy okeor sheey
+  [ 0] state=(q=0, M=0) | ycheockhy    -> H=y   (Q3) E=hy  (Q1) | next=(q=1, M=0) | demo_pair=rc
+  [ 1] state=(q=1, M=0) | okey         -> H=ok  (Q0) E=ey  (Q1) | next=(q=1, M=0) | demo_pair=ss
+  [ 2] state=(q=1, M=0) | okal         -> H=ok  (Q0) E=al  (Q0) | next=(q=0, M=0) | demo_pair=sr
+  [ 3] state=(q=0, M=0) | otaly        -> H=ot  (Q0) E=ly  (Q?) | next=(q=0, M=0) | demo_pair=??
+  [ 4] state=(q=0, M=0) | okaldy       -> H=ok  (Q0) E=dy  (Q2) | next=(q=2, M=0) | demo_pair=st
+  [ 5] state=(q=2, M=0) | okeor        -> H=ok  (Q0) E=or  (Q3) | next=(q=3, M=0) | demo_pair=sm
+  [ 6] state=(q=3, M=0) | sheey        -> H=sh  (Q3) E=eey (Q1) | next=(q=1, M=1) | demo_pair=ao
+  -> top-17 (H, E) coverage on this line: 6/7
+
+## f75r.38: qokeedy qokeedy qokedy qokedy qokeedy ldy
+  [ 0] state=(q=0, M=0) | qokeedy      -> H=qok (Q2) E=eedy(Q2) | next=(q=2, M=0) | demo_pair=dl
+  [ 1] state=(q=2, M=0) | qokeedy      -> H=qok (Q2) E=eedy(Q2) | next=(q=2, M=0) | demo_pair=el
+  [ 2] state=(q=2, M=0) | qokedy       -> H=qok (Q2) E=edy (Q2) | next=(q=2, M=0) | demo_pair=ee
+  [ 3] state=(q=2, M=0) | qokedy       -> H=qok (Q2) E=edy (Q2) | next=(q=2, M=0) | demo_pair=ee
+  [ 4] state=(q=2, M=0) | qokeedy      -> H=qok (Q2) E=eedy(Q2) | next=(q=2, M=0) | demo_pair=el
+  [ 5] state=(q=2, M=0) | ldy          -> H=l   (Q1) E=dy  (Q2) | next=(q=2, M=0) | demo_pair=at
+  -> top-17 (H, E) coverage on this line: 6/6

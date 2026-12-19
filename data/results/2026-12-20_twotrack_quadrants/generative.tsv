@@ -1,0 +1,8 @@
+metric	value
+sh_to_qo_len<=4	+28.2 pp (sh=46.0% vs ch=17.8%)
+sh_to_qo_len=5	+5.0 pp (sh=15.5% vs ch=10.5%)
+sh_to_qo_len>=6	-12.8 pp (sh=25.4% vs ch=38.2%)
+hq0_delta_sh_vs_ch	+0.83 pp
+cross_space_mi	0.462 bits (top-3 SVD=64.3%)
+rare_burstiness_raw	1.44x (within-page recombined=0.91x)
+same_quadrant_runs	len>=4: 165, len>=5: 43
