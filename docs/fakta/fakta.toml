@@ -6869,3 +6869,19 @@ sekce = "I"
 fakt = "[On adjacent lines f76v.13–14 the same last eleven I604 hand settings give both qol sheedy and qol cheedy. A departure from the ordinary row fails to predict the hook](../data/results/2026-12-19_pointer_marked/README.md)."
 cisla = "Masking the bench gives 632/1382 correct ZL predictions vs 891 always ch. Of 983 exceptional entries 362 carry sh vs 357.14 expected after matching page side and remainder. IT 358 vs 353.62. Optional marking adds 1622 ZL excerpts but only three lines."
 kontrola = "Each three-word excerpt has one of 68 starts. The same 18 of 1156 hands before qol allow both spellings. Neither excerpt extends right. Firm agreement and free phase leave 350 sites, only 24 variable under matching. Of 78 pairs two positions apart with matching remainders, 49 match the mark vs 44.73 expected. Both sources describe one manuscript."
+
+[[fakt]]
+kod = "I605"
+stav = "✔"
+sekce = "I"
+fakt = "[On interior words, initial sh (vs ch) carries a strict one-word forward signal raising the rate of qo- on the following word across both Currier B and A, ZL and IT, and all seven hand-language groups](../data/results/2026-12-19_sh_forward_qo/README.md)."
+cisla = "ZL Currier B MH (page, pos, end) +14.35 pp (z=+8.89, p=0.0020, 1825 sh vs 3026 ch) and exact-tail +12.27 pp (z=+5.03); Currier A +10.72 pp (z=+5.49, p=0.0020) and exact-tail +7.47 pp (z=+2.62). IT matches (+13.71 pp B, +11.07 pp A), firm ZL∩IT matches (+14.38 pp B, +9.23 pp A). Strongest on A_H3 (f58r/v facing f57v: +29.5 pp raw / +41.8 pp exact tail)."
+kontrola = "500 within-stratum sh/ch permutations. Backward difference on w[i-1] is negative (-3.99 pp B, -2.60 pp A), lag+2 vanishes (+1.63 / +0.72 pp), line-initial i=0 vanishes raw (+0.41 / -1.99 pp), and cross-line weakens (+3.94 / +1.20 pp). Reversible planted two-step Latin control detects switch on vs off cleanly."
+
+[[fakt]]
+kod = "I606"
+stav = "✖"
+sekce = "I"
+fakt = "[A self-synchronizing discrete four-quadrant + slow sh->qo two-track wheel (Working Machine #14) is refuted as a polyalphabetic permutation of word heads on both ZL and IT; direct END[i-1] -> END[i] coupling at fixed HEAD[i] survives 100/100 in Currier B](../data/results/2026-12-20_twotrack_quadrants/README.md)."
+cisla = "Blind odd/even Hungarian unwinding raises held-out I(HEAD; END) by +0.1451 bits (100/100) on planted Latin, but lowers it below raw I(HEAD; END) in all 12/12 real Voynich rows (ZL and IT, B and A: -0.0025 to -0.0494 bits). Model-free I(END_i; END_QUAD[i-1] | HEAD_i) beats 100/100 within-page shuffles in both folds in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746)."
+kontrola = "Pre-registered plan.md committed before code. 100% exact round-trip on 123,598 folded Caesar letters (61,799 words). Strictly separated odd/even folio folds and 100 within-page word shuffles per fold. Recombined rare-word burstiness collapses to 0.91x on planted Latin vs 2.02x in real Voynich B."

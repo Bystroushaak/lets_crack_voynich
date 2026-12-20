@@ -4,7 +4,13 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 20 Dec 2026
+
+- 02:23 · **Does a discrete four-quadrant two-track wheel permute word heads? No.** Working Machine #14 passes 100% round-trip on 123,598 folded Caesar letters and gains +0.1451 bits (100/100) after blind odd/even unwinding on planted Latin, but drops below raw I(HEAD; END) across all 12/12 real Voynich ZL and IT rows (-0.0025 to -0.0494 bits). Direct ending-to-ending coupling at fixed HEAD survives 100/100 in both folds of Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746). [I606](data/results/2026-12-20_twotrack_quadrants/README.md) · [Machine entry](remotefox/astra/machines.toml)
+
 ## 19 Dec 2026
+
+- 18:10 · **The hook on sh predicts qo- on the very next word.** On interior words, initial sh vs ch raises next-word qo- by +14.35 pp in Currier B (z=+8.89, p=0.002) and +10.72 pp in Currier A (z=+5.49, p=0.002) under page, position and ending stratification, holding across ZL, IT, firm ZL∩IT, and all 7/7 hand-language groups (strongest on f58r/v facing f57v); backward and lag+2 signals vanish. [I605](data/results/2026-12-19_sh_forward_qo/README.md)
 
 - 00:33 · **One hook separates two paths on f76v.** The hands coincide for eleven steps on adjacent lines. Predicting a hook from a change of row gets 632 of 1382 benches right against 891 always choosing ch. [I604](data/results/2026-12-19_pointer_marked/README.md) · [Walkthrough](remotefox/astra/working_machines.md#a-hook-that-the-hand-cannot-predict)
 

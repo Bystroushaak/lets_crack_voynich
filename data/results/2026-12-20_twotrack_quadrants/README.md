@@ -1,4 +1,23 @@
-# Working Machine #14 — Discrete 4-Quadrant Two-Track Wheel (`2026-12-20_twotrack_quadrants`)
+# Does a discrete four-quadrant two-track wheel permute word heads? (I606)
+
+```toml
+datum = "2026-12-20"
+jmeno = "twotrack_quadrants"
+rodina = "neon"
+co = "Build and invert a self-synchronizing discrete four-quadrant + slow sh->qo two-track cipher (Working Machine #14) encoding two letters (HEAD, END) per word."
+otazka = "Does the cross-space four-quadrant state q or slow sh->qo register M act as a polyalphabetic permutation scrambling HEAD -> END identity?"
+mira = "Odd/even folio held-out within-word mutual information I(unwound HEAD; END) after blind Hungarian alignment, compared against raw I(HEAD; END) and 100 within-page word shuffles, plus model-free I(END_i; state_i | HEAD_i)."
+nula = "Raw un-unwound I(HEAD; END) on held-out folios, 100 within-page word shuffles preserving line lengths and page word multisets, and planted Latin round-trip ciphertext from the same machine."
+kontrola = "100% round-trip assertion on 123,598 folded Caesar letters, blind power calibration on planted Latin, two-fold odd/even folio split across both ZL and IT in Currier B and A, and pre-registered plan.md committed before code."
+skript = "data/results/2026-12-20_twotrack_quadrants/machine14.py"
+verdikt = "negative"
+vysledek = "Planted Latin gains +0.1451 bits (+59%, 100/100) after blind odd/even unwinding, whereas real Voynich loses MI below I_raw in all 12/12 ZL and IT rows (-0.0025 to -0.0494 bits), refuting polyalphabetic HEAD permutation. Model-free I(END_i; END_QUAD[i-1] | HEAD_i) survives 100/100 in both folds in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746)."
+fakta = ["I606"]
+skripty = ["data/results/2026-12-20_twotrack_quadrants/machine14.py"]
+soubory = ["plan.md", "walkthrough.txt", "generative.tsv", "gate3.tsv"]
+data_v_gitu = true
+vyplneno = "20 Dec 2026"
+```
 
 **Verdict: `✖` (Refuted as a polyalphabetic `HEAD` permutation cipher; live `END[i-1] → END[i] | HEAD[i]` coupling survives `100/100` in both `ZL` and `IT`.)**
 
