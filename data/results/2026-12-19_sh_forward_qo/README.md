@@ -1,17 +1,17 @@
-# Does the hook on sh predict the next word? (I605)
+# Does the hook on sh leave a device-state trace across the space? (I605)
 
 ```toml
 datum = "2026-12-19"
 jmeno = "sh_forward_qo"
 rodina = "neon"
-co = "Test the forward one-word effect of the bench hook (sh vs ch) on the following word's initial qo-, continuing from I604."
-otazka = "While I604 found that incoming hand states fail to predict sh vs ch, does sh carry a directional forward signal into the next word?"
+co = "Measure the one-word forward trace across the space after initial sh vs ch on the following word's initial qo-, continuing from I604."
+otazka = "While I604 found that incoming hand states fail to distinguish sh from ch, does sh leave a directional trace of device state across the space into the following word's opening?"
 mira = "Mantel-Haenszel risk difference (sh - ch) on P(next word begins with qo), stratified by page, line position, word ending and exact remainder, plus 500 within-stratum permutations."
 nula = "Within-stratum sh/ch permutation, backward check on the preceding word w[i-1], lag+2 check on w[i+2], line-initial i=0 check, and planted two-step cipher with switch on vs off."
-kontrola = "Both transcriptions (ZL, IT), firm agreed boundaries (ZL∩IT), all seven language/hand groups separately, internal sh vs ch, and reversible planted Latin round-trip control."
+kontrola = "Both transcriptions (ZL, IT), firm agreed boundaries (ZL∩IT), all seven language/hand groups separately, internal sh vs ch, and reversible planted Latin round-trip control. Limit: does not decide between a one-word carried state switch and a mark written looking ahead to the next word."
 skript = "data/results/2026-12-19_sh_forward_qo/sh_forward.py"
 verdikt = "positive"
-vysledek = "Across interior words, initial sh raises next-word qo- by +14.35 pp in B (z=+8.89, p=0.002) and +10.72 pp in A (z=+5.49, p=0.002) under page+position+ending stratification, holding in ZL, IT, firm ZL∩IT, and all 7/7 hand groups; backward difference is negative (-3.99 / -2.60 pp) and lag+2 vanishes (+1.63 / +0.72 pp)."
+vysledek = "Across interior words, initial sh vs ch leaves a one-word forward trace of device state across the space raising next-word qo- by +14.35 pp in B (z=+8.89, p=0.002) and +10.72 pp in A (z=+5.49, p=0.002) under page+position+ending stratification, holding in ZL, IT, firm ZL∩IT, and all 7/7 hand groups; backward difference is negative (-3.99 / -2.60 pp) and lag+2 vanishes (+1.63 / +0.72 pp). Open limit: it is not decided whether sh is a one-word state switch or a mark written ahead."
 fakta = ["I605"]
 skripty = ["data/results/2026-12-19_sh_forward_qo/sh_forward.py"]
 soubory = ["summary.tsv", "stratified.tsv", "hands.tsv", "next_classes.tsv", "examples.tsv", "planted.tsv"]
@@ -42,7 +42,7 @@ Adding the previous word's final unit to the stratum (`page+pos+end+prev_last`, 
 
 ## Consistent across all seven language/hand groups
 
-All 7/7 groups have a positive forward sign in both `ZL` and `IT`, while the backward check stays near zero or negative (`hands.tsv`). Notably, `A_H3` (which includes `f58r`, directly facing the `f57v` wheel) shows the strongest matched-tail jump in the manuscript.
+All 7/7 groups have a positive forward sign in both `ZL` and `IT`, while the backward check stays near zero or negative (`hands.tsv`). The smaller `A_H3` group (`n = 151`, which includes `f58r` facing `f57v`) also stays positive in both transcriptions (`+29.46 pp` ZL, `+20.32 pp` IT).
 
 | Group | n(ZL) | ZL MH (page,pos,end) | ZL MH (page,exact tail) | IT MH (page,pos,end) | IT MH (page,exact tail) | ZL bwd MH |
 |---|---:|---:|---:|---:|---:|---:|

@@ -1,17 +1,17 @@
-# Does a discrete four-quadrant two-track wheel permute word heads? (I606)
+# Does a word-level four-group two-track state model permute word heads? (I606)
 
 ```toml
 datum = "2026-12-20"
 jmeno = "twotrack_quadrants"
 rodina = "neon"
-co = "Build and invert a self-synchronizing discrete four-quadrant + slow sh->qo two-track cipher (Working Machine #14) encoding two letters (HEAD, END) per word."
-otazka = "Does the cross-space four-quadrant state q or slow sh->qo register M act as a polyalphabetic permutation scrambling HEAD -> END identity?"
-mira = "Odd/even folio held-out within-word mutual information I(unwound HEAD; END) after blind Hungarian alignment, compared against raw I(HEAD; END) and 100 within-page word shuffles, plus model-free I(END_i; state_i | HEAD_i)."
-nula = "Raw un-unwound I(HEAD; END) on held-out folios, 100 within-page word shuffles preserving line lengths and page word multisets, and planted Latin round-trip ciphertext from the same machine."
-kontrola = "100% round-trip assertion on 123,598 folded Caesar letters, blind power calibration on planted Latin, two-fold odd/even folio split across both ZL and IT in Currier B and A, and pre-registered plan.md committed before code."
+co = "Build and invert a self-synchronizing word-level four-group + two-state (sh->qo) model encoding two letters (HEAD, END) per word using hand-grouped word-opening and word-ending classes (does not call box.wheel or test f57v geometry)."
+otazka = "Does a four-group ending state q or slow sh->qo state M act as a polyalphabetic permutation scrambling HEAD -> END identity?"
+mira = "Odd/even folio held-out within-word mutual information I(unwound HEAD; END) after blind Hungarian alignment, compared against raw I(HEAD; END) and 100 within-page word shuffles, plus exploratory model-free I(END_i; state_i | HEAD_i)."
+nula = "Raw un-unwound I(HEAD; END) on held-out folios, 100 within-page word shuffles preserving line lengths and page word multisets (note: does not preserve within-line position or adjacent repetitions), and planted Latin round-trip ciphertext from the same model."
+kontrola = "100% round-trip assertion on 123,598 folded Caesar letters, blind power calibration on planted Latin, two-fold odd/even folio split across both ZL and IT in Currier B and A, and pre-registered plan.md committed before code. Scope limit: word-level model only (box.wheel is not called; physical wheel geometry is not tested). Secondary I(END_i; q_i | HEAD_i) remains open pending line-position-preserving and non-repetition nulls."
 skript = "data/results/2026-12-20_twotrack_quadrants/machine14.py"
 verdikt = "negative"
-vysledek = "Planted Latin gains +0.1451 bits (+59%, 100/100) after blind odd/even unwinding, whereas real Voynich loses MI below I_raw in all 12/12 ZL and IT rows (-0.0025 to -0.0494 bits), refuting polyalphabetic HEAD permutation. Model-free I(END_i; END_QUAD[i-1] | HEAD_i) survives 100/100 in both folds in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746)."
+vysledek = "Planted Latin gains +0.1451 bits (+59%, 100/100) after blind odd/even unwinding, whereas real Voynich loses MI below I_raw in all 12/12 ZL and IT rows (-0.0025 to -0.0494 bits), refuting polyalphabetic HEAD permutation in this word-level model. Model-free I(END_i; END_QUAD[i-1] | HEAD_i) is higher than within-page shuffles in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746), recorded as open because the within-page shuffle does not preserve line position or exclude adjacent repetitions."
 fakta = ["I606"]
 skripty = ["data/results/2026-12-20_twotrack_quadrants/machine14.py"]
 soubory = ["plan.md", "walkthrough.txt", "generative.tsv", "gate3.tsv"]
@@ -19,16 +19,16 @@ data_v_gitu = true
 vyplneno = "20 Dec 2026"
 ```
 
-**Verdict: `✖` (Refuted as a polyalphabetic `HEAD` permutation cipher; live `END[i-1] → END[i] | HEAD[i]` coupling survives `100/100` in both `ZL` and `IT`.)**
+**Verdict: `✖` (Refuted as a polyalphabetic `HEAD` permutation model on words; does not test `f57v` wheel geometry. Secondary `END[i-1] → END[i] | HEAD[i]` excess is open pending line-position and no-adjacent-repeat controls.)**
 
 Pre-registered in [plan.md](plan.md) before writing [machine14.py](machine14.py).
 
 ## 1. What Was Built and Tested
 
-A 100% reversible, self-synchronizing discrete two-track cipher encoding 2 plaintext letters `(a, b) ∈ {0..16}²` per Voynich word `(HEAD, END)` using the top-17 `HEAD` inventory (`97.7%` Currier B, `95.6%` Currier A) and top-17 `END` inventory (`90.8%` B, `89.9%` A):
-- **Fast state `q_i ∈ {0, 1, 2, 3}`:** ending quadrant of `w[i-1]` (`END-Q0..Q3`, capturing `67.7%` of full 17×17 cross-space MI; top 3 SVD modes = `88.0%`).
+A 100% reversible, self-synchronizing **word-level** two-track model encoding 2 plaintext letters `(a, b) ∈ {0..16}²` per Voynich word `(HEAD, END)` using hand-written / SVD-grouped top-17 `HEAD` (`97.7%` Currier B, `95.6%` Currier A) and top-17 `END` (`90.8%` B, `89.9%` A) classes (`box.wheel` is not called, so this run tests a word-level state machine rather than physical `f57v` geometry):
+- **Fast state `q_i ∈ {0, 1, 2, 3}`:** four-group ending class of `w[i-1]` (`END-Q0..Q3`, capturing `67.7%` of full 17×17 cross-space MI; top 3 SVD modes = `88.0%`).
 - **Slow state `M_i ∈ {0, 1}`:** frozen across the body of `w[i]`; set to `1` by `sh`, discharged to `0` by `HEAD-Q2` (`qo*`) or `HEAD-Q0` (`ok/ot/op`), carried across neutral words.
-- **Hypothesis under test:** `s_i = (q_i, M_i)` selects a discrete Ring-2 permutation `π_{s_i}` mapping plaintext letter `a_i` to `HEAD_i`, while `E_i = φ(b_i)` encodes `b_i`.
+- **Hypothesis under test:** `s_i = (q_i, M_i)` selects a permutation `π_{s_i}` mapping plaintext letter `a_i` to `HEAD_i`, while `E_i = φ(b_i)` encodes `b_i`.
 
 ## 2. Results Across the Three Pre-Registered Gates
 
@@ -66,8 +66,8 @@ Saved in [gate3.tsv](gate3.tsv) (two-fold odd→even and even→odd folio split;
 
 1. **Detector power verified, hypothesis cleanly falsified:** On planted Latin, blind odd/even Hungarian alignment recovered **`+0.1451 bits`** (`+59%` over raw `I(H; E)`) and beat `100/100` within-page shuffles. On real Voynich (`ZL` and `IT`, Currier B and A), unwinding `(q, M)` lowered held-out `I(a; E)` below raw `I(H; E)` in **all 12/12 rows** (`-0.0025` to `-0.0494 bits`).
    - *Control note:* Raw `I_real > I_shuf` (`100/100`) without `I_real > I_raw` would be a trap: the learned alignment leaves frequent real-order `(s, H)` pairs at identity and only adds noisy swaps on cells that are rare in real order but frequent after shuffling. Pre-registering `I_real > I_raw` prevented a false positive.
-2. **Physical conclusion:** Neither the 4-quadrant ending state `q` nor the slow `sh → qo` state `M` acts as a polyalphabetic permutation scrambling `HEAD` identity (`qok` keeps the same `HEAD → END` meaning whether preceded by `sh`, `ch`, or any `END-Q`).
-3. **Live signal surviving Gate 3 (`100/100` in both `ZL` and `IT` in Currier B):** The model-free conditional mutual information `I(E_i; q_i | H_i)` — direct coupling from `w[i-1]`'s ending quadrant to `w[i]`'s ending **even at fixed `HEAD[i]`** — exceeds within-page shuffles in **`100/100` draws on both folds in both `ZL` (`0.0947` vs `0.0744`) and `IT` (`0.0988` vs `0.0746`)**, whereas `M` alone adds virtually zero conditional coupling to `E_i` (`0.0263` vs `0.0244`).
+2. **Physical conclusion (scoped to this word-level model):** Neither the four-group ending state `q` nor the slow `sh → qo` state `M` acts as a polyalphabetic permutation scrambling `HEAD` identity (`qok` keeps the same `HEAD → END` distribution whether preceded by `sh`, `ch`, or any ending group). Because `HEAD_QUAD` and `END_QUAD` are hand-grouped word classes and `box.wheel` is not called, this falsifies the word-level permutation model without testing physical `f57v` wheel geometry.
+3. **Open secondary observation (`I(E_i; q_i | H_i)` — exploratory, not established):** The model-free conditional mutual information `I(E_i; q_i | H_i)` in Currier B exceeds within-page shuffles in both folds in both `ZL` (`0.0947` vs `0.0744`) and `IT` (`0.0988` vs `0.0746`), whereas `M` alone adds almost nothing (`0.0263` vs `0.0244`). This remains **open** rather than positive because `shuffle_pages_within_page` destroys within-line position and adjacent exact repetitions (e.g., `qokeedy qokeedy`); confirming a genuine non-repetition device-state trace requires a null preserving within-line position and a run excluding adjacent repetitions (compare [I603](../2026-12-18_pointer_runs/README.md), where excess lived only on the first gap).
 
 ## 4. Files
 
