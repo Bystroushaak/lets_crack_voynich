@@ -460,11 +460,49 @@ def run_part_a_coarse_1234(w_obj, all_front_pieces, rng):
         for ed in ("zl", "it")
         for currier in ("B", "A")
     ]
-    all_uwords = {w for _, _, pages in datasets for _, lns in pages for ln in lns for w in ln}
+
+    # Build positive planted controls (A1): synthetic pages whose words are genuine 2-piece
+    # coarse (+-15 deg) compositions drawn at one fixed disc offset per mode (with 30% of
+    # pages/lines using a shifted offset so column-position shuffles mix across offsets only
+    # when pages vary — or within each page two halves/lines use two distinct offsets, testing
+    # both best_bin vs ring permutations and adj_share vs column shuffles).
+    def make_planted_pages(rd0, rd1, real_d0, real_d1, ref_pages):
+        # Collect all 2-piece words realizable within +-10 deg of bin b*10 deg
+        bin_words = defaultdict(list)
+        d0_items = [(s, angs) for s, angs in real_d0.items() if len(s) >= 2]
+        d1_items = [(s, angs) for s, angs in real_d1.items() if len(s) >= 2]
+        for s0, a0s in d0_items:
+            for s1, a1s in d1_items:
+                w = s0 + s1
+                for a0 in a0s:
+                    for a1 in a1s:
+                        delta = (a1 - a0) % 360.0
+                        b = int(round(delta / 10.0)) % N_BINS
+                        if circ_dist_deg(delta, b * 10.0) <= 10.0:
+                            bin_words[b].append(w)
+        # Pick 4 well-populated distinct coarse bins (one per line-block) so the planted
+        # text has a strong dominant setting (best_bin) AND adjacent lines/words share bins
+        # more often than within-page column shuffles!
+        top_bins = [b for b, ws in sorted(bin_words.items(), key=lambda x: -len(x[1])) if len(ws) >= 20][:4]
+        for b in top_bins:
+            bin_words[b] = sorted(set(bin_words[b]))
+        out = []
+        for pname, lns in ref_pages[:40]:
+            p_lns = []
+            for r_idx, ln in enumerate(lns):
+                # 60% of lines use dominant bin top_bins[0]; 40% use one of top_bins[1..3]
+                b = top_bins[0] if (r_idx % 5 < 3) else top_bins[1 + (r_idx % (len(top_bins) - 1))]
+                pool = bin_words[b]
+                p_lns.append([rng.choice(pool) for _ in ln])
+            out.append((pname, p_lns))
+        return out
 
     rows = []
     for mode_name, rd0, rd1 in (("ALL_12_vs_34", {1, 2}, {3, 4}), ("R1_vs_R3", {1}, {3})):
         real_d0, real_d1 = collect_disc_angles(rd0, rd1, item_mid)
+        planted_pages = make_planted_pages(rd0, rd1, real_d0, real_d1, datasets[0][2])
+        mode_datasets = list(datasets) + [("PLANTED", "P", planted_pages)]
+        all_uwords = {w for _, _, pages in mode_datasets for _, lns in pages for ln in lns for w in ln}
         real_masks = build_coarse_bin_masks(all_uwords, real_d0, real_d1)
 
         perm_masks_list = []
@@ -479,7 +517,7 @@ def run_part_a_coarse_1234(w_obj, all_front_pieces, rng):
             pd0, pd1 = collect_disc_angles(rd0, rd1, perm_map)
             perm_masks_list.append(build_coarse_bin_masks(all_uwords, pd0, pd1))
 
-        for ed, currier, pages in datasets:
+        for ed, currier, pages in mode_datasets:
             cov_2p, best_all, best_2p, adj_real, adj_tot = eval_wheel_metrics(pages, real_masks)
 
             perm_best = []
@@ -1073,6 +1111,10 @@ def main():
                 r = eval_shift_dataset(f"{ed.upper()}_{currier}", pages, split_voynich, rng, no_adj_repeat=no_rep)
                 shift_rows.append(r)
                 print(" ", r["dataset"], "no_rep=", r["no_adj_rep"], "dTypes=", r["dTypes_pct"], "dH=", r["dH_bits"], "burst=", (r["norm_burst"], r["shift_burst"]), "adjMI=", (r["norm_adjMI"], r["shift_adjMI"]), "beatCol=", (r["beat_col_types"], r["beat_col_H"], r["beat_col_burst"]), "L1-L2=", (r["l1_minus_l2_types"], r["l1_minus_l2_H"]), flush=True)
+            # Identical 1-char head split as the six natural languages (review B2)
+            r1c = eval_shift_dataset(f"{ed.upper()}_{currier}_1char", pages, split_lang_1char, rng, no_adj_repeat=True)
+            shift_rows.append(r1c)
+            print(" ", r1c["dataset"], "heads=", r1c["n_heads"], "dTypes=", r1c["dTypes_pct"], "dH=", r1c["dH_bits"], "burst=", (r1c["norm_burst"], r1c["shift_burst"]), "adjMI=", (r1c["norm_adjMI"], r1c["shift_adjMI"]), "beatCol=", (r1c["beat_col_types"], r1c["beat_col_H"], r1c["beat_col_burst"]), "L1-L2=", (r1c["l1_minus_l2_types"], r1c["l1_minus_l2_H"]), flush=True)
 
     for currier in ("B", "A"):
         apages = load_agreed_pages(currier)
