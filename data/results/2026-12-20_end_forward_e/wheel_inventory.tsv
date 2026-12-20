@@ -1,0 +1,29 @@
+ring	ring_len	sign	exact_count	exact_places	in_words_count	sample_words
+1	51	o	4	6,15,43,47	15	2:soeos,5:okees,8:soefchees,11:sos,12:okey,13:defo
+1	51	e	0		10	2:soeos,5:okees,8:soefchees,12:okey,13:defo,16:rkedam
+1	51	l	2	9,44	8	1:saly,18:ofol,20:ddal,27:dkals,33:dal,40:okal
+1	51	r	2	31,36	8	4:ar,16:rkedam,19:sar,24:daiir,34:karody,38:daram
+1	51	a	1	30	17	1:saly,4:ar,16:rkedam,19:sar,20:ddal,24:daiir
+1	51	al	0		7	1:saly,20:ddal,27:dkals,33:dal,40:okal,41:okal
+1	51	ar	1	4	4	19:sar,34:karody,38:daram,39:qokar
+1	51	ol	0		1	18:ofol
+2	68	o	4	0,17,34,51	0	
+2	68	e	4	15,32,49,66	0	
+2	68	l	4	1,18,35,52	0	
+2	68	r	4	3,20,37,54	0	
+3	31	o	2	4,8	10	1:otey,2:ofchey,6:okeeod,9:lkeeol,12:aros,19:deeodal
+3	31	e	0		10	1:otey,2:ofchey,3:shes,6:okeeod,9:lkeeol,10:dkedar
+3	31	l	1	7	4	9:lkeeol,19:deeodal,24:dal,28:otal
+3	31	r	0		5	10:dkedar,12:aros,21:tchor,23:kedar,29:daro
+3	31	a	0		11	0:daiin,10:dkedar,12:aros,15:chedaiin,19:deeodal,23:kedar
+3	31	al	0		3	19:deeodal,24:dal,28:otal
+3	31	ar	0		4	10:dkedar,12:aros,23:kedar,29:daro
+3	31	ol	0		1	9:lkeeol
+3	31	or	0		1	21:tchor
+4	36	o	2	0,19	3	29:teodar,30:otodal,32:oteeody
+4	36	e	1	8	3	29:teodar,31:sheky,32:oteeody
+4	36	l	5	2,12,15,23,35	1	30:otodal
+4	36	r	2	3,16	2	18:ar,29:teodar
+4	36	a	0		5	5:aiin,18:ar,28:as,29:teodar,30:otodal
+4	36	al	0		1	30:otodal
+4	36	ar	1	18	1	29:teodar
