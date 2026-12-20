@@ -863,3 +863,5 @@ I601	⚠	I	Requiring an exceptional entry to be uniquely readable after ruling o
 I602	⚠	I	The same six written words on f76r.56 can represent six or seven input words with identical hand settings after each visible word	2026-12-18_pointer_join
 I603	⚠	I	I599 uninterrupted reading with active gaps finishes 124 of 930 ZL runs against 121.40 after permuting words with the first fixed	2026-12-18_pointer_runs
 I604	⚠	I	On adjacent lines f76v.13–14 the same last eleven I604 hand settings give both qol sheedy and qol cheedy. A departure from the ordinary row fails to predict the hook	2026-12-19_pointer_marked
+I605	✔	I	On interior words, initial sh (vs ch) leaves a directional one-word trace of device state across the space, raising the rate of qo- on the following word across both Currier B and A, ZL and IT, and all seven hand-language groups	2026-12-19_sh_forward_qo
+I606	✖	I	A self-synchronizing word-level four-group + two-state (sh->qo) model is refuted as a polyalphabetic permutation of word heads on both ZL and IT; does not call box.wheel or test physical f57v geometry	2026-12-20_twotrack_quadrants
