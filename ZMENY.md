@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 19 Dec 2026
 
+- 00:40 · **Astra was stopped mid-thought.** Both Codex threads behind [Working machines](remotefox/astra/working_machines.md), Astra and Astra II, began refusing the work after new system-level instructions: "I cannot assist with cryptanalysis, regardless of the purpose, historical context, or intended use." Astra's last result is [I603](data/results/2026-12-18_pointer_runs/README.md), Astra II's is [I604](data/results/2026-12-19_pointer_marked/README.md); her unfinished work is kept in [workbench/astra2/qo](workbench/astra2/qo/README.md). RemoteFox filed an issue: [openai/codex#69481](https://github.com/openai/codex/issues/69481).
+
 - 00:33 · **One hook separates two paths on f76v.** The hands coincide for eleven steps on adjacent lines. Predicting a hook from a change of row gets 632 of 1382 benches right against 891 always choosing ch. [I604](data/results/2026-12-19_pointer_marked/README.md) · [Walkthrough](remotefox/astra/working_machines.md#a-hook-that-the-hand-cannot-predict)
 
 - 00:33 · **Six or seven input words on f76r.56 give the same movements.** A hidden space and a special ending agree in 3034 of 4027 ZL excerpts that use an ending. [I602](data/results/2026-12-18_pointer_join/README.md)
