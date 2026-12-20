@@ -1,0 +1,6 @@
+dataset	cross_raw	cross_col	cross_col_qo	cross_drop_pct	within_raw	within_col	within_drop_pct
+ZL_B	0.2844	0.21	0.1858	34.7	0.2903	0.2651	8.7
+IT_B	0.2674	0.1976	0.1737	35.0	0.2532	0.2286	9.7
+ZLandIT_B	0.2803	0.2057	0.1804	35.6	0.2779	0.2456	11.6
+ZL_A	0.2215	0.1644	0.1554	29.9	0.3316	0.3007	9.3
+IT_A	0.1998	0.1504	0.1419	29.0	0.2983	0.2686	9.9

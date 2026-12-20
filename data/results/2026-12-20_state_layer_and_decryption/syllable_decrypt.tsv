@@ -1,0 +1,23 @@
+polarity	source	target_lang	recovered	within_lift_b	cross_lift_b	shuf_cross_lift_b	sample_dec
+VC	planted_latin	latin_caesar	10/10+16/16	0.2158	-0.0658	NA	aesellallicumiciulic
+VC	ZL_B	latin_caesar	blind	-0.15	-0.1726	-0.3855	iu? ast ia? ?? ec uer an ell
+VC	ZL_B	italian_boccaccio	blind	-0.0705	-0.232	-0.4532	io? ich ua? ?? es ier im ef
+VC	ZL_B	german_ackermann	blind	-0.1464	-0.1926	-0.3392	ie? ass ea? ?? el ein ag eng
+VC	ZL_B	czech_dalimil	blind	-0.0781	-0.2049	-0.497	iu? ist ea? ?? em iad iz eb
+VC	ZL_B	spanish_lucanor	blind	-0.0787	-0.2438	-0.5102	ie? ov ae? ?? el oer oc eg
+VC	IT_B	latin_caesar	blind	-0.1775	-0.1434	-0.3779	iall ast iu? ?? ed uir ass ec
+VC	IT_B	italian_boccaccio	blind	-0.1027	-0.1988	-0.4535	ioll if ua? ?? es ier im ec
+VC	IT_B	german_ackermann	blind	-0.2098	-0.1917	-0.3675	eird ang ea? ?? el ien ag ed
+VC	IT_B	czech_dalimil	blind	-0.0759	-0.1894	-0.5051	iar ist ea? ?? em iud iz ev
+VC	IT_B	spanish_lucanor	blind	-0.1027	-0.2839	-0.5203	oeb ov ae? ?? el ien oc et
+CV	planted_latin	latin_caesar	10/10+16/16	0.1576	-0.019	NA	caesacumiciulicaesa
+CV	ZL_B	latin_caesar	blind	-0.1649	-0.1368	-0.3797	c? suo nt? ?? tiu le sue tua
+CV	ZL_B	italian_boccaccio	blind	-0.1518	-0.1558	-0.2771	t? sei v? ?? nie me sio noa
+CV	ZL_B	german_ackermann	blind	-0.2606	-0.2979	-0.6149	b? deai m? ?? nie lle dai nui
+CV	ZL_B	czech_dalimil	blind	-0.1955	-0.149	-0.2796	v? too h? ?? sea ze tie seu
+CV	ZL_B	spanish_lucanor	blind	-0.5431	-0.1255	-0.359	t? doa nt? ?? su me due sea
+CV	IT_B	latin_caesar	blind	-0.1706	-0.1507	-0.3682	ntua suo b? ?? tio de sue to
+CV	IT_B	italian_boccaccio	blind	-0.1509	-0.1518	-0.2878	toa sei v? ?? nie me sio nu
+CV	IT_B	german_ackermann	blind	-0.2625	-0.4392	-0.6677	beai ndui m? ?? nie lle ndai nu
+CV	IT_B	czech_dalimil	blind	-0.2778	-0.1278	-0.2632	mii noo h? ?? tiu ve nie tu
+CV	IT_B	spanish_lucanor	blind	-0.5116	-0.1969	-0.3515	toa nuee q? ?? su me nie si
