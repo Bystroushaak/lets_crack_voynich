@@ -1,0 +1,24 @@
+dataset	mode	coverage_pct	real_H	null_H_mean	beat_lower_100	extra
+planted_latin_ct_diff	ct_diff_best120	100.0	3.8434	4.0171	100/100	roundtrip_30000_exact
+planted_latin_pt_autokey	pt_autokey_minus	100.0	3.8446	4.0868	100/100	roundtrip_30000_exact
+planted_latin_alberti_k3	alberti_char_step	100.0	3.8446	4.0869	recovered_k=3	IC 0.0588->0.0773
+ZL_B	ct_diff_best120	99.98	3.7466	3.7666	68/100	{'ch': 9, 'sh': 13, 'a': 12, 'i': 4, 'n': 16}
+ZL_B	ct_sum_best120	99.98	3.8874	3.7775	0/100	{'ch': 4, 'sh': 16, 'a': 12, 'i': 9, 'n': 13}
+ZL_B	pt_autokey_minus	99.98	4.0868	4.0865	22/100	using_best_diff_spec5
+ZL_B	alberti_word_step	99.98	4.0565	3.7783	best_k=1	IC 0.0827->0.0614
+ZL_B	alberti_char_step	99.98	4.0873	3.7783	best_k=9	IC 0.0827->0.0588
+ZL_A	ct_diff_best120	99.87	3.8613	3.8477	39/100	{'ch': 9, 'sh': 16, 'a': 12, 'i': 13, 'n': 4}
+ZL_A	ct_sum_best120	99.87	3.8665	3.8428	17/100	{'ch': 12, 'sh': 9, 'a': 4, 'i': 16, 'n': 13}
+ZL_A	pt_autokey_minus	99.87	4.086	4.086	50/100	using_best_diff_spec5
+ZL_A	alberti_word_step	99.87	4.0457	3.7762	best_k=3	IC 0.0861->0.0623
+ZL_A	alberti_char_step	99.87	4.087	3.7762	best_k=3	IC 0.0861->0.0588
+IT_B	ct_diff_best120	99.98	3.7513	3.7604	66/100	{'ch': 9, 'sh': 13, 'a': 12, 'i': 4, 'n': 16}
+IT_B	ct_sum_best120	99.98	3.8906	3.7874	0/100	{'ch': 4, 'sh': 16, 'a': 12, 'i': 9, 'n': 13}
+IT_B	pt_autokey_minus	99.98	4.0869	4.0865	12/100	using_best_diff_spec5
+IT_B	alberti_word_step	99.98	4.0549	3.7795	best_k=1	IC 0.0827->0.0615
+IT_B	alberti_char_step	99.98	4.0872	3.7795	best_k=2	IC 0.0827->0.0588
+IT_A	ct_diff_best120	99.89	3.8624	3.8507	39/100	{'ch': 9, 'sh': 16, 'a': 12, 'i': 13, 'n': 4}
+IT_A	ct_sum_best120	99.89	3.866	3.842	21/100	{'ch': 12, 'sh': 9, 'a': 4, 'i': 16, 'n': 13}
+IT_A	pt_autokey_minus	99.89	4.0864	4.0859	16/100	using_best_diff_spec5
+IT_A	alberti_word_step	99.89	4.0444	3.7767	best_k=3	IC 0.0863->0.0624
+IT_A	alberti_char_step	99.89	4.0871	3.7767	best_k=6	IC 0.0863->0.0588
