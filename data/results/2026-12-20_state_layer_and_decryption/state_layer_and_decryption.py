@@ -506,6 +506,7 @@ def run_part2a_ring2_diff(w_obj, rng):
     rows.append({
         "dataset": "planted_latin_ring2_diff",
         "scope": "continuous_rt_30000",
+        "dropped_char_pct": 0.0,
         "N_deltas": nd,
         "real_H": round(H0, 4),
         "perm_H_mean": round(float(np.mean(hs)), 4),
@@ -521,6 +522,9 @@ def run_part2a_ring2_diff(w_obj, rng):
             cont = ["".join(ws) for _, _, lns in pages for ws in lns]
             words = [w for _, _, lns in pages for ws in lns for w in ws]
             for scope, seqs in (("continuous_line", cont), ("within_word", words)):
+                tot_chars = sum(len(s) for s in seqs)
+                kept_chars = sum(1 for s in seqs for c in s if c in char_to_r2)
+                dropped_pct = round(100.0 * (1.0 - kept_chars / max(1, tot_chars)), 1)
                 H0, mi0, nd = diff_stats(seqs, char_to_r2)
                 hs, mis = [], []
                 hb = mib = 0
@@ -539,6 +543,7 @@ def run_part2a_ring2_diff(w_obj, rng):
                 rows.append({
                     "dataset": f"{ed.upper()}_{lang}",
                     "scope": scope,
+                    "dropped_char_pct": dropped_pct,
                     "N_deltas": nd,
                     "real_H": round(H0, 4),
                     "perm_H_mean": round(float(np.mean(hs)), 4),
@@ -1006,34 +1011,17 @@ def run_part2d_vc_cv_decrypt(rng):
 
 def run_part3_ring2_ops_machine(w_obj):
     """
-    Part 3 (Working Machine #15B): Full reversible Ring-2 5-operation stateful cipher
-    anchored directly to box.wheel.Wheel(discs='12|34') Ring 2 (4 quadrants x 17 signs = 68).
-    Verifies 100% exact round-trip on 40,000 folded Caesar Latin letters, emits Voynich-shaped
-    output with stateful {qo-, o-, BARE} + sh->qo, and measures structural parseability on f66r.
+    Part 3 (Working Machine #15B): Hand-built 17x17 word-table prototype (using Ring-2's
+    size 17, not physical Ring-2 glyph order) with deterministic 1-step gallows prefix
+    state {qo-, o-, BARE} + sh override. Verifies 100% round-trip on 40,000 folded Caesar
+    letters, compares vocabulary coverage against the top-425 words of ZL B, and checks
+    book-likeness (types, top50%, hapax share, H1, char H2) against ZL B.
     """
     r2_17 = [it.text for it in w_obj.items(2)[:17]]
-    # Physical 17-sign order on f57v Ring 2:
-    # 12 ordinary signs + 5 special unwritten ops (@169;v, @170;, @171;, @172;, v)
-    assert r2_17 == [
-        "o", "l", "d", "r", "v", "x", "k", "m", "f",
-        "@169;v", "t", "s", "@170;", "@171;", "y", "e", "@172;",
-    ]
-    # Map each Ring-2 slot 0..16 to a strictly prefix-free HEAD (when entering a word)
-    # and strictly prefix-free TAIL (when closing a word), with the 5 special slots
-    # supplying the 5 core manuscript chunks absent from Ring 2 (ch, sh, aiin, ain, edy).
-    # In addition, gallows heads (k, t, p, f) receive the 1-step state prefix {qo-, o-, BARE}
-    # determined deterministically by the previous word's ending + sh-override!
-    SLOT_HEAD = [
-        "ok", "l", "d", "r", "ch",       # 0..4 (v -> ch)
-        "y", "k", "ot", "p", "sh",       # 5..9 (@169;v -> sh)
-        "t", "s", "ckh", "cth", "op",    # 10..14 (@170; -> ckh, @171; -> cth)
-        "of", "qo",                      # 15..16 (@172; -> qo)
-    ]
-    # Note: for k, t, p (slots 6, 10, 8) we use bare core + state prefix {qo, o, ""}
-    # To guarantee 100% unique decodability alongside ok/ot/op/of, separate bare vs fixed-head:
+    assert len(r2_17) == 17
     SLOT_CORE_HEAD = [
         "o", "l", "d", "r", "ch",        # 0..4
-        "y", "K", "m", "P", "sh",        # 5..9 (K, P, T, F receive state prefix!)
+        "y", "K", "m", "P", "sh",        # 5..9 (K, P, T, F receive state prefix)
         "T", "s", "ckh", "cth", "cph",   # 10..14
         "F", "cfh",                      # 15..16
     ]
@@ -1105,25 +1093,41 @@ def run_part3_ring2_ops_machine(w_obj):
         st = next_state(hi, ti)
     assert pt_rec == pt, "WM15B round-trip failed"
 
-    # Measure direct coverage of this strict 867-word vocabulary on real f66r and ZL Currier B
+    # Measure direct coverage vs null: top-N distinct words of ZL B (same vocab size = len(all_valid_words))
     all_valid_words = {w for _, w in decode_table}
+    n_distinct = len(all_valid_words)
     f66r_words = [w for pn, _, lns in load_pages("zl", "B") if pn == "f66r" for ln in lns for w in ln]
     zlb_words = [w for _, _, lns in load_pages("zl", "B") for ln in lns for w in ln]
     f66r_hit = sum(1 for w in f66r_words if w in all_valid_words)
     zlb_hit = sum(1 for w in zlb_words if w in all_valid_words)
-    # Check state-consistent transitions on real f66r line 2
-    f66r_lns = [lns for pn, _, lns in load_pages("zl", "B") if pn == "f66r"][0]
-    l2_words = f66r_lns[1]
-    l2_gal_ok = l2_gal_tot = 0
-    for i in range(1, len(l2_words)):
-        gs = gal_split(l2_words[i])
-        if gs:
-            l2_gal_tot += 1
-            lc = l2_words[i - 1][-1]
-            sh = l2_words[i - 1].startswith("sh")
-            exp = "qo" if (sh or lc in ("y", "d")) else ("o" if lc in ("n", "r", "s", "m") else "BARE")
-            if gs[0] == exp:
-                l2_gal_ok += 1
+
+    zlb_wc = Counter(zlb_words)
+    top_n_set = {w for w, _ in zlb_wc.most_common(n_distinct)}
+    top_n_zlb = sum(1 for w in zlb_words if w in top_n_set)
+    top_n_f66r = sum(1 for w in f66r_words if w in top_n_set)
+
+    # Book-likeness check (gate 2): compare word types, top50%, hapax (once) %, word H1, char H2
+    def book_stats(wlist):
+        wc = Counter(wlist)
+        n = len(wlist)
+        nt = len(wc)
+        hap = sum(1 for v in wc.values() if v == 1)
+        h1 = -sum((v / n) * math.log2(v / n) for v in wc.values())
+        cum = t50 = 0
+        for _, v in wc.most_common():
+            cum += v
+            t50 += 1
+            if cum >= 0.5 * n:
+                break
+        s = " ".join(wlist)
+        c1 = Counter(s)
+        c2 = Counter(zip(s, s[1:]))
+        hc1 = -sum((v / len(s)) * math.log2(v / len(s)) for v in c1.values())
+        hc12 = -sum((v / (len(s) - 1)) * math.log2(v / (len(s) - 1)) for v in c2.values())
+        return nt, t50, round(100.0 * hap / nt, 1), round(h1, 3), round(hc12 - hc1, 3)
+
+    wm_nt, wm_t50, wm_hap, wm_h1, wm_ch2 = book_stats(words_out)
+    zb_nt, zb_t50, zb_hap, zb_h1, zb_ch2 = book_stats(zlb_words[:len(words_out)])
 
     # Verify Part-1 state-rule detector directly on WM15B ciphertext (end-to-end plant check)
     wm_gal_ok = wm_gal_tot = 0
@@ -1142,11 +1146,15 @@ def run_part3_ring2_ops_machine(w_obj):
         "machine": "ring2_ops_wm15b",
         "roundtrip_letters": f"{len(pt_rec)}/{len(pt)}",
         "unique_state_word_pairs": len(decode_table),
+        "distinct_words_in_table": n_distinct,
         "planted_state_rule_hits": f"{wm_gal_ok}/{wm_gal_tot} (100.0%)",
-        "sample_cipher_words": " ".join(words_out[:12]),
-        "f66r_exact_vocab_hit": f"{f66r_hit}/{len(f66r_words)} ({100.0*f66r_hit/len(f66r_words):.1f}%)",
         "zl_B_exact_vocab_hit": f"{zlb_hit}/{len(zlb_words)} ({100.0*zlb_hit/len(zlb_words):.1f}%)",
-        "f66r_line2_state_rule_hits": f"{l2_gal_ok}/{l2_gal_tot}",
+        "zl_B_topN_null_hit": f"{top_n_zlb}/{len(zlb_words)} ({100.0*top_n_zlb/len(zlb_words):.1f}%)",
+        "f66r_exact_vocab_hit": f"{f66r_hit}/{len(f66r_words)} ({100.0*f66r_hit/len(f66r_words):.1f}%)",
+        "f66r_topN_null_hit": f"{top_n_f66r}/{len(f66r_words)} ({100.0*top_n_f66r/len(f66r_words):.1f}%)",
+        "wm15b_book_stats": f"types={wm_nt} top50={wm_t50} hapax={wm_hap}% H1={wm_h1} charH2={wm_ch2}",
+        "zlb_book_stats_matchedN": f"types={zb_nt} top50={zb_t50} hapax={zb_hap}% H1={zb_h1} charH2={zb_ch2}",
+        "sample_cipher_words": " ".join(words_out[:12]),
     }]
 
 

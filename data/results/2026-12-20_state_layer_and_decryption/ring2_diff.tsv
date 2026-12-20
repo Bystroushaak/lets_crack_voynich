@@ -1,10 +1,10 @@
-dataset	scope	N_deltas	real_H	perm_H_mean	beat_lower_H	real_MI	perm_MI_mean	beat_higher_MI
-planted_latin_ring2_diff	continuous_rt_30000	29400	3.8441	4.0328	200/200	0.451	0.0572	200/200
-ZL_B	continuous_line	73536	3.9155	3.8415	18/200	0.7069	0.6227	172/200
-ZL_B	within_word	53382	3.8062	3.7041	28/200	0.9548	0.9212	113/200
-ZL_A	continuous_line	31493	3.989	3.9273	19/200	0.4876	0.4866	102/200
-ZL_A	within_word	21892	3.9175	3.8052	11/200	0.8195	0.7847	126/200
-IT_B	continuous_line	73574	3.9189	3.8399	24/200	0.7024	0.6142	168/200
-IT_B	within_word	53713	3.8144	3.7251	24/200	0.9496	0.9308	103/200
-IT_A	continuous_line	31506	3.9892	3.9301	18/200	0.4881	0.4821	111/200
-IT_A	within_word	22087	3.9187	3.8099	15/200	0.8209	0.7795	130/200
+dataset	scope	dropped_char_pct	N_deltas	real_H	perm_H_mean	beat_lower_H	real_MI	perm_MI_mean	beat_higher_MI
+planted_latin_ring2_diff	continuous_rt_30000	0.0	29400	3.8441	4.0328	200/200	0.451	0.057	200/200
+ZL_B	continuous_line	35.5	73536	3.9155	3.8401	21/200	0.7069	0.6185	172/200
+ZL_B	within_word	35.5	53382	3.8062	3.7173	35/200	0.9548	0.9405	101/200
+ZL_A	continuous_line	39.0	31493	3.989	3.9219	17/200	0.4876	0.4786	117/200
+ZL_A	within_word	39.0	21892	3.9175	3.8068	16/200	0.8195	0.783	131/200
+IT_B	continuous_line	35.3	73574	3.9189	3.8394	19/200	0.7024	0.6131	169/200
+IT_B	within_word	35.3	53713	3.8144	3.731	24/200	0.9496	0.9412	99/200
+IT_A	continuous_line	38.9	31506	3.9892	3.9239	17/200	0.4881	0.482	115/200
+IT_A	within_word	38.9	22087	3.9187	3.8045	6/200	0.8209	0.7794	139/200
