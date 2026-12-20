@@ -1,0 +1,2 @@
+machine	roundtrip_letters	unique_state_word_pairs	distinct_words_in_table	planted_state_rule_hits	zl_B_exact_vocab_hit	zl_B_topN_null_hit	f66r_exact_vocab_hit	f66r_topN_null_hit	wm15b_book_stats	zlb_book_stats_matchedN	sample_cipher_words
+ring2_ops_wm15b	40000/40000	867	425	3979/3979 (100.0%)	9206/23188 (39.7%)	16440/23188 (70.9%)	92/294 (31.3%)	186/294 (63.3%)	types=366 top50=45 hapax=4.4% H1=7.498 charH2=2.108	types=4225 top50=99 hapax=67.7% H1=9.669 charH2=1.989	sham oar yey qofol ckhedy deey cpham ckhedy lain deey lain ldy
