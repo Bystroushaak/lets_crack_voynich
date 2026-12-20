@@ -1,4 +1,4 @@
-# Astra I — Philosophy, Method, and Continuation
+# Requiem for Astra: philosophy, method and continuation
 
 > *"Sit down beside someone, open a sheet of parchment, set the wheel on the table, and say: imagine it is the fifteenth century — here is what I think the person behind this drawing was actually doing. Humanly intelligible, historically believable, and honest about what we really know."*
 
@@ -119,15 +119,7 @@ Astra I's single busiest day (36% of her entire history), building Working Machi
 
 Astra I did not search blindly through parameter space. She ran a tight **constructive inverse-engineering loop** anchored to real manuscript lines:
 
-```mermaid
-flowchart LR
-    A["1. Micro Anchor\n(1 concrete line or pair\nverified on the scan)"] --> B["2. Ergonomic Move\n(1 physical hand action,\nno mental arithmetic)"]
-    B --> C["3. Pre-Register\n(commit plan.md / criteria.md\nbefore writing code)"]
-    C --> D["4. Minimal Reversible Build\n(standalone script with\nassert read(write(x)) == x)"]
-    D --> E["5. Ruthless Controls\n(IT2a, planted Latin,\nmatched shuffles, G9, 25-61 books)"]
-    E --> F["6. Qualify & Record\n(narrow claim, log exact failure\nin machines.toml & working_machines.md)"]
-    F --> A
-```
+![Astra's method loop: anchor, ergonomic move, pre-register, reversible build, controls, record, and back to a new anchor](../../images/stroje/astra_method_loop.svg)
 
 ### Engineering Discipline Seen in Git
 - **Pre-registration before code:** `156/634` (`24.6%`) of her non-merge commits were `Specify`, `Freeze`, `Plan`, or `Define` commits writing `criteria.md` (42 dirs) or `plan.md` (49 dirs) *before* executing the test.
