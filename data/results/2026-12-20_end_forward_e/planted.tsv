@@ -1,0 +1,3 @@
+variant	round_trip	fwd_mh_pp	fwd_z	fwd_p	bwd_mh_pp	bwd_z	lag2_mh_pp	lag2_z
+planted_oa_switch_on	OK	+88.92	+10.32	0.0050	-2.52	-0.44	+0.04	+0.01
+planted_oa_switch_off	OK	+2.00	+0.56	0.7512	-8.95	-2.09	-2.77	-0.64

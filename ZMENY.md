@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 20 Dec 2026
 
+- 04:45 · **In Currier B, ending-to-ending coupling at fixed HEAD survives exact-column-position and no-repeat controls, and final `-ol/-or` vs `-al/-ar` leaves a one-word forward trace raising next-word `e >= 2`.** Resolving the open I606 control: `I(END_i; END_QUAD[i-1] | HEAD_i)` beats 200/200 within-page column-position shuffles in both ZL and IT without same-HEAD repeats and on interior gaps `i >= 2` (while Currier A interior `i >= 2` vanishes). Final `-ol/-or` vs `-al/-ar` raises next-word `P(e >= 2 | e >= 1)` by +9.92 pp in ZL (`z=+4.02`), +11.22 pp in IT (`z=+4.61`), and +9.94 pp in ZL∩IT (`z=+2.94`), holding when `w[i-1]` has zero `e` (+10.95 / +13.12 pp) while backward and `lag+2` vanish (absent in Currier A). Open limit: carried state switch vs lookahead mark remains undecided. [I607](data/results/2026-12-20_end_forward_e/README.md)
+
 - 02:23 · **Does a word-level four-group two-track state model permute word heads? No.** The self-synchronizing model over hand-grouped word openings and endings (not calling box.wheel or testing f57v geometry) passes 100% round-trip on 123,598 folded Caesar letters and gains +0.1451 bits (100/100) after blind odd/even unwinding on planted Latin, but drops below raw I(HEAD; END) across all 12/12 real Voynich ZL and IT rows (-0.0025 to -0.0494 bits). Secondary I(END_i; END_QUAD[i-1] | HEAD_i) excess in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746) remains open pending line-position-preserving and no-adjacent-repeat controls. [I606](data/results/2026-12-20_twotrack_quadrants/README.md) · [Machine entry](remotefox/astra/machines.toml)
 
 ## 19 Dec 2026
