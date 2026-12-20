@@ -1,0 +1,9 @@
+edition	currier	scope	n_tokens	pct_1	pct_1_2	pct_1_3	pct_unreach
+ZL	B	all_front_0_5	23188	21.37	61.63	81.44	13.63
+ZL	B	rings_1_4	23188	20.37	59.82	80.57	14.15
+ZL	A	all_front_0_5	11337	24.27	61.7	79.18	16.09
+ZL	A	rings_1_4	11337	23.55	60.88	78.41	16.67
+IT	B	all_front_0_5	22823	19.63	60.74	81.27	13.74
+IT	B	rings_1_4	22823	18.58	58.9	80.35	14.26
+IT	A	all_front_0_5	11133	22.43	60.76	78.89	16.11
+IT	A	rings_1_4	11133	21.76	59.94	78.15	16.71
