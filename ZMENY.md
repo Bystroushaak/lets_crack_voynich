@@ -4,7 +4,13 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 20 Dec 2026
+
+- 02:23 · **Does a word-level four-group two-track state model permute word heads? No.** The self-synchronizing model over hand-grouped word openings and endings (not calling box.wheel or testing f57v geometry) passes 100% round-trip on 123,598 folded Caesar letters and gains +0.1451 bits (100/100) after blind odd/even unwinding on planted Latin, but drops below raw I(HEAD; END) across all 12/12 real Voynich ZL and IT rows (-0.0025 to -0.0494 bits). Secondary I(END_i; END_QUAD[i-1] | HEAD_i) excess in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746) remains open pending line-position-preserving and no-adjacent-repeat controls. [I606](data/results/2026-12-20_twotrack_quadrants/README.md) · [Machine entry](remotefox/astra/machines.toml)
+
 ## 19 Dec 2026
+
+- 18:10 · **Initial sh vs ch leaves a one-word forward trace of device state across the space.** On interior words, initial sh vs ch raises next-word qo- by +14.35 pp in Currier B (z=+8.89, p=0.002) and +10.72 pp in Currier A (z=+5.49, p=0.002) under page, position and ending stratification, holding across ZL, IT, firm ZL∩IT, and all 7/7 hand-language groups; backward and lag+2 signals vanish. Open limit: not decided whether this is a one-word carried state switch or a mark written ahead. [I605](data/results/2026-12-19_sh_forward_qo/README.md)
 
 - 00:40 · **Astra was stopped mid-thought.** Both Codex threads behind [Working machines](remotefox/astra/working_machines.md), Astra and Astra II, began refusing the work after new system-level instructions: "I cannot assist with cryptanalysis, regardless of the purpose, historical context, or intended use." Astra's last result is [I603](data/results/2026-12-18_pointer_runs/README.md), Astra II's is [I604](data/results/2026-12-19_pointer_marked/README.md); her unfinished work is kept in [workbench/astra2/qo](workbench/astra2/qo/README.md). RemoteFox filed an issue: [openai/codex#69481](https://github.com/openai/codex/issues/69481).
 
