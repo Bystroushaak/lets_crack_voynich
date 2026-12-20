@@ -164,80 +164,102 @@ def mh_bin_with_perm(strata, n_perm=N_PERM, seed=SEED):
 
 def run_part1_cmi_controls():
     """
-    Resolve I606's open I(END_i; END_QUAD[i-1] | HEAD_i) with exact-column-position
-    shuffles within each page (N_COL_SHUF=200) and no-repeat / i>=2 slices.
+    Test I(END_i; END_QUAD[i-1] | HEAD_i) vs lag+2 I(END_i; END_QUAD[i-2] | HEAD_i)
+    under exact-column-position shuffles within each page (N_COL_SHUF=200),
+    both on the 17x17-filtered stream and preserving true manuscript column/adjacency
+    (where out-of-inventory words remain as None placeholders and break adjacency).
     """
     rng = random.Random(SEED + 1)
     rows = []
-    print("=== PART 1: STRICT COLUMN-POSITION & NO-REPEAT CONTROL ON I(END_i; END_QUAD[i-1] | HEAD_i) ===")
+    print("=== PART 1: COLUMN-POSITION & NO-REPEAT CONTROL (LAG+1 vs LAG+2, TRUE ADJACENCY) ===")
     for lang in ("B", "A"):
         for reading in ("zl", "it"):
             pages = [pg for pg in sources.pages(reading) if pg.language == lang]
-            p_data = []
+            p_data_filt = []
+            p_data_true = []
             for pg in pages:
-                lns = []
+                lns_f = []
+                lns_t = []
                 for ln in pg.lines():
                     ws = [wtext(w) for w in ln if wtext(w)]
-                    toks = []
+                    toks_f = []
+                    toks_t = []
                     for w in ws:
                         h, e = parse_he(w)
                         if h in HEAD_IDX and e in END_IDX:
-                            toks.append((w, HEAD_IDX[h], END_IDX[e], END_QUAD[e]))
-                    if len(toks) >= 2:
-                        lns.append(toks)
-                if lns:
-                    p_data.append((pg.name, lns))
+                            tok = (w, HEAD_IDX[h], END_IDX[e], END_QUAD[e])
+                            toks_f.append(tok)
+                            toks_t.append(tok)
+                        else:
+                            toks_t.append(None)
+                    if len(toks_f) >= 2:
+                        lns_f.append(toks_f)
+                    if len(toks_t) >= 2:
+                        lns_t.append(toks_t)
+                if lns_f:
+                    p_data_filt.append((pg.name, lns_f))
+                if lns_t:
+                    p_data_true.append((pg.name, lns_t))
 
-            slices = [
-                ("all_i>=1", lambda ln, i: i >= 1),
-                ("no_exact_repeat", lambda ln, i: i >= 1 and ln[i][0] != ln[i - 1][0]),
-                ("no_same_head_repeat", lambda ln, i: i >= 1 and ln[i][1] != ln[i - 1][1]),
-                ("only_gap_0_1", lambda ln, i: i == 1 and ln[i][0] != ln[i - 1][0]),
-                ("only_interior_i>=2", lambda ln, i: i >= 2 and ln[i][0] != ln[i - 1][0]),
-            ]
-            # Pre-generate column-shuffled page sets once per (lang, reading)
-            shuf_sets = []
-            for _ in range(N_COL_SHUF):
-                sp = []
-                for name, lns in p_data:
-                    by_col = defaultdict(list)
-                    for ln in lns:
-                        for i, tok in enumerate(ln):
-                            by_col[i].append(tok)
-                    for col_lst in by_col.values():
-                        rng.shuffle(col_lst)
-                    col_ptr = defaultdict(int)
-                    new_lns = []
-                    for ln in lns:
-                        nl = []
-                        for i in range(len(ln)):
-                            nl.append(by_col[i][col_ptr[i]])
-                            col_ptr[i] += 1
-                        new_lns.append(nl)
-                    sp.append((name, new_lns))
-                shuf_sets.append(sp)
-
-            for sname, fn in slices:
-                def collect(pd):
-                    ss, hs, es = [], [], []
-                    for _, lns in pd:
+            def make_col_shufs(pd):
+                shufs = []
+                for _ in range(N_COL_SHUF):
+                    sp = []
+                    for name, lns in pd:
+                        by_col = defaultdict(list)
                         for ln in lns:
-                            for i in range(1, len(ln)):
+                            for i, tok in enumerate(ln):
+                                by_col[i].append(tok)
+                        for col_lst in by_col.values():
+                            rng.shuffle(col_lst)
+                        col_ptr = defaultdict(int)
+                        new_lns = []
+                        for ln in lns:
+                            nl = []
+                            for i in range(len(ln)):
+                                nl.append(by_col[i][col_ptr[i]])
+                                col_ptr[i] += 1
+                            new_lns.append(nl)
+                        sp.append((name, new_lns))
+                    shufs.append(sp)
+                return shufs
+
+            shuf_f = make_col_shufs(p_data_filt)
+            shuf_t = make_col_shufs(p_data_true)
+
+            specs = [
+                ("filt_no_exact_rep_L1", p_data_filt, shuf_f, 1, lambda ln, i: i >= 1 and ln[i][0] != ln[i - 1][0]),
+                ("filt_no_same_head_L1", p_data_filt, shuf_f, 1, lambda ln, i: i >= 1 and ln[i][1] != ln[i - 1][1]),
+                ("filt_interior_i>=2_L1", p_data_filt, shuf_f, 1, lambda ln, i: i >= 2 and ln[i][0] != ln[i - 1][0]),
+                ("filt_lag2_all", p_data_filt, shuf_f, 2, lambda ln, i: i >= 2 and ln[i][0] != ln[i - 2][0]),
+                ("filt_lag2_no_same_head", p_data_filt, shuf_f, 2, lambda ln, i: i >= 2 and ln[i][1] != ln[i - 2][1]),
+                ("true_adj_no_same_head_L1", p_data_true, shuf_t, 1, lambda ln, i: i >= 1 and ln[i] is not None and ln[i - 1] is not None and ln[i][1] != ln[i - 1][1]),
+                ("true_adj_interior_i>=2_L1", p_data_true, shuf_t, 1, lambda ln, i: i >= 2 and ln[i] is not None and ln[i - 1] is not None and ln[i][0] != ln[i - 1][0]),
+                ("true_adj_lag2_no_same_head", p_data_true, shuf_t, 2, lambda ln, i: i >= 2 and ln[i] is not None and ln[i - 2] is not None and ln[i][1] != ln[i - 2][1]),
+            ]
+
+            for sname, pd, shufs, lag, fn in specs:
+                def collect(data):
+                    ss, hs, es = [], [], []
+                    for _, lns in data:
+                        for ln in lns:
+                            for i in range(lag, len(ln)):
                                 if fn(ln, i):
-                                    ss.append(ln[i - 1][3])
+                                    ss.append(ln[i - lag][3])
                                     hs.append(ln[i][1])
                                     es.append(ln[i][2])
                     return ss, hs, es
 
-                rs, rh, re_ = collect(p_data)
+                rs, rh, re_ = collect(pd)
                 real_cmi = cond_mi(rs, rh, re_)
-                svals = [cond_mi(*collect(sp)) for sp in shuf_sets]
+                svals = [cond_mi(*collect(sp)) for sp in shufs]
                 smean = float(np.mean(svals))
                 beat = sum(1 for v in svals if real_cmi > v)
                 row = {
                     "lang": lang,
                     "source": reading.upper(),
                     "slice": sname,
+                    "lag": lag,
                     "n": len(rs),
                     "real_cmi": f"{real_cmi:.4f}",
                     "col_shuf_mean": f"{smean:.4f}",
@@ -246,7 +268,7 @@ def run_part1_cmi_controls():
                 }
                 rows.append(row)
                 print(
-                    f"  {lang} {reading.upper():2s} | {sname:20s} | N={len(rs):5d} | "
+                    f"  {lang} {reading.upper():2s} | {sname:26s} | N={len(rs):5d} | "
                     f"real={real_cmi:.4f} vs col={smean:.4f} ({real_cmi - smean:+.4f}) | {beat:3d}/{N_COL_SHUF}"
                 )
     with (OUT_DIR / "cmi_col_control.tsv").open("w", newline="") as f:
@@ -278,6 +300,11 @@ def run_part2_oa_forward_e():
             st_all = defaultdict(list)
             st_e0 = defaultdict(list)
             st_ep = defaultdict(list)
+            st_frame_pg_h = defaultdict(list)   # (page, HEAD[i], prev_frame)
+            st_frame_pg = defaultdict(list)     # (page, prev_frame)
+            st_frame_all = defaultdict(list)    # (page, pos, HEAD[i], prev_frame)
+            st_short_prev = defaultdict(list)   # prev len <= 3 (ol/qol/or vs al/qal/ar)
+            st_long_prev = defaultdict(list)    # prev len >= 4 (qokol/otol/dol vs qokal/otal/dal)
             st_ol = defaultdict(list)
             st_or = defaultdict(list)
             st_i1 = defaultdict(list)
@@ -326,8 +353,16 @@ def run_part2_oa_forward_e():
                             hc = parse_he(wc)[0]
                             k = (pg.name, pb, hc)
                             er_p = min(e_run(wp), 2)
+                            pframe = wp[:-2] + "V" + wp[-1]
                             st_all[k].append((tr, y))
                             st_ep[(pg.name, pb, hc, er_p)].append((tr, y))
+                            st_frame_pg_h[(pg.name, hc, pframe)].append((tr, y))
+                            st_frame_pg[(pg.name, pframe)].append((tr, y))
+                            st_frame_all[(pg.name, pb, hc, pframe)].append((tr, y))
+                            if len(wp) <= 3:
+                                st_short_prev[k].append((tr, y))
+                            else:
+                                st_long_prev[k].append((tr, y))
                             st_hand[hand][k].append((tr, y))
                             if er_p == 0:
                                 st_e0[k].append((tr, y))
@@ -373,6 +408,11 @@ def run_part2_oa_forward_e():
                 ("fwd_all", st_all),
                 ("fwd_e_prev_0", st_e0),
                 ("fwd_strat_e_prev", st_ep),
+                ("fwd_frame_pg", st_frame_pg),
+                ("fwd_frame_pg_head", st_frame_pg_h),
+                ("fwd_frame_full", st_frame_all),
+                ("fwd_short_prev<=3", st_short_prev),
+                ("fwd_long_prev>=4", st_long_prev),
                 ("fwd_ol_vs_al", st_ol),
                 ("fwd_or_vs_ar", st_or),
                 ("fwd_gap_0_1", st_i1),
@@ -397,7 +437,20 @@ def run_part2_oa_forward_e():
                     "z": f"{z:+.2f}",
                     "perm_p": f"{pval:.4f}",
                 })
-                if sname in ("fwd_all", "fwd_e_prev_0", "fwd_ol_vs_al", "fwd_or_vs_ar", "fwd_interior_i>=2", "fwd_edy_vs_eedy", "bwd_reverse", "fwd_lag2"):
+                if sname in (
+                    "fwd_all",
+                    "fwd_e_prev_0",
+                    "fwd_frame_pg",
+                    "fwd_frame_pg_head",
+                    "fwd_frame_full",
+                    "fwd_short_prev<=3",
+                    "fwd_long_prev>=4",
+                    "fwd_ol_vs_al",
+                    "fwd_or_vs_ar",
+                    "fwd_interior_i>=2",
+                    "bwd_reverse",
+                    "fwd_lag2",
+                ):
                     print(f"  {sname:18s}: MH {d:+6.2f} pp (z={z:+5.2f}, p={pval:.4f}) | o={o1:3d}/{n1:4d} vs a={o0:3d}/{n0:4d}")
 
             if lang == "B" and src_lbl in ("ZL", "IT"):
