@@ -76,3 +76,25 @@ EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
 OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE AND DATASETS.
+
+## Additional samples (not from the study)
+
+These files are not in `gib.zip` or in the authors' metadata.
+
+| File | Writer | Script | Words |
+| --- | --- | --- | ---: |
+| `remotefox_01_latin.txt` | RemoteFox, 21 Dec 2026 | Latin letters | 208 |
+| `remotefox_02_symbols.txt` | RemoteFox, 21 Dec 2026 | invented symbols | 24 |
+
+Both were written by hand on paper, then
+photographed and transcribed with line breaks kept. The writer knows the
+Voynich manuscript well, so the samples belong with the study's `Experimenter`
+group, not with the naive volunteers. Capital letters appear only after a full
+stop. Crossed-out letters are left out.
+
+The symbol sample has no key from the writer. Each invented shape was given
+one Latin letter for counting: triangle `D`, upturned T `T`, ampersand-like
+loop `G`, circle `O`, plain stroke `I`, dotted stroke `J`, question-mark hook
+`Q`, `Z`-shaped hook `Z`, exclamation mark `X`, `E` `E`, `7` `S`, bow-tie box
+`B`, right-pointing triangle `P`, right angle `L`. The letters carry no sound
+value. Telling `Q` from `Z` and `I` from `J` in the photograph is uncertain.
