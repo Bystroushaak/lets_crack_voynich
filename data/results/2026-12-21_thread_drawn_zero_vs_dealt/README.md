@@ -1,0 +1,105 @@
+# Is the Drawn Relative Disc Position (`Δ = 0°`) Special on `box.wheel.thread` Against Dealt Wheels? (I639)
+
+```toml
+datum = "2026-12-21"
+jmeno = "thread_drawn_zero_vs_dealt"
+rodina = "thread_wheel"
+co = "Direct test of whether the drawn relative disc position (Delta = 0 deg) on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN, ALL_RINGS) stands out more strongly on drawn f57v than on three pre-registered wheel nulls (200x DEALT_MATCHED via box.wheel.dealt_items.install_at_source(matched=True, pooled=False), 200x DEALT_POOLED_MATCHED(matched=True, pooled=True), and 200x RING_ROT independent rigid rotations of Rings 1/3/4 with Ring 2 fixed) across 12 primary word classes in both ZL and IT (5 stripped o- remainder classes, 2 whole o- word classes, 5 non-o- / all-prose classes) plus a 16-bucket diagnostic prefix breakdown (Group D)"
+otazka = "Under box.wheel.thread (12|34), does the drawn relative disc position Delta = 0 deg stand out more strongly on drawn f57v (both rank0_ty and width-adjusted excess ex0_ty) than on matched dealt wheels (DEALT_MATCHED, DEALT_POOLED_MATCHED) and rigidly rotated rings (RING_ROT) — for stripped o- remainders, whole o- words, and words not starting with o?"
+mira = "Pre-registered H_drawn_zero_special: a (class, null) cell is evaluable iff exact real-density PLANT_100 clears >= 196/200 on both rank0_ty and ex0_ty (strict '<') and specificity control PLANT_ALT_100 (137 deg) stays < 196/200 on rank0_ty; an evaluable class passes a null iff drawn f57v clears >= 196/200 on both rank0_ty and ex0_ty in both ZL and IT"
+nula = "200x DEALT_MATCHED (per-ring sign-length-matched dealt Rings 1,3,4 keeping knife.SPECIAL), 200x DEALT_POOLED_MATCHED (pooled sign-length-matched across Rings 1,3,4 keeping knife.SPECIAL), and 200x RING_ROT (independent uniform rigid rotations of Rings (1,5), 3, (4,0) with Ring 2 fixed at 0 deg)"
+kontrola = "Pre-registered exact real-density controls (PLANT_100 at 0 deg, PLANT_50 sparse 50%, PLANT_ALT_100 at 137 deg) evaluated on the exact same 3 x 200 null wheels: DEALT_POOLED_MATCHED passes 12/12 PLANT_100 (10/12 PLANT_50, 12/12 PLANT_ALT clean -> 12/12 evaluable); RING_ROT passes 12/12 PLANT_100 (8/12 PLANT_50, 12/12 PLANT_ALT clean -> 12/12 evaluable); DEALT_MATCHED passes 4/12 PLANT_100 (o_lbl_rest_H12, o_lbl_whole_ALL, o_prose_whole_ALL, nono_lbl_whole_ALL -> 4/12 evaluable; 8/12 miss rank0_ty >= 196/200 at 170-193/200 due to Ring-4 fixed/pair length buckets and are marked not evaluable)"
+skript = "data/results/2026-12-21_thread_drawn_zero_vs_dealt/thread_drawn_zero_vs_dealt.py"
+verdikt = "partly"
+vysledek = "The drawn relative disc position Delta = 0 deg on box.wheel.thread (12|34) IS genuinely special against matched dealt and rotated wheels for stripped o- remainders, and NOT for whole o- words or general non-o- words: o_lbl_rest_H12 passes ALL THREE evaluable nulls in both ZL and IT (DM 200/200 & 199/200, DP 200/200, RR 200/200); o_lbl_rest_ALL and o_lbl_rest_H4 pass both evaluable nulls DP and RR (199-200/200; DM not evaluable on PLANT_100, real 194-200/200); o_prose_rest_H12 passes DP in both ZL and IT (198/199) and RR in ZL (197/199; IT 193/199). By contrast, 0/7 whole o- word and non-o- / all-prose primary classes pass any evaluable null in both ZL and IT (o_prose_whole_ALL is flat/negative at 0 deg: rk0 164/145, ex0 -0.07/-0.32 pp; all_prose_whole_ALL rk0 303/261, DP 171/156, RR 172/145). Diagnostic Group D prefix breakdown localizes the 0 deg spike to three specific initial-sign groups: stripped ok- remainders (ok_prose_rest +20.98/+20.09 pp, ok_lbl_rest +26.91/+32.80 pp; 197-200/200 on DP & RR), whole k- words (k_prose +13.18/+13.71 pp; RR 198/197), and whole y- words (y_prose +13.60/+10.21 pp; DM 197/196, DP 199/199, RR 199/198), whereas ot- remainders (ot_prose_rest rk0 183/155, +0.43/-0.70 pp), o_other remainders, t-, ch-, sh-, d-, s- are flat at 0 deg and q- words avoid 0 deg (rk0 51/44, -3.56/-3.60 pp, peaking at 326 deg)."
+fakta = ["I639"]
+skripty = ["data/results/2026-12-21_thread_drawn_zero_vs_dealt/thread_drawn_zero_vs_dealt.py"]
+soubory = [
+  "data/results/2026-12-21_thread_drawn_zero_vs_dealt/plan.md",
+  "data/results/2026-12-21_thread_drawn_zero_vs_dealt/drawn_zero_main.tsv",
+  "data/results/2026-12-21_thread_drawn_zero_vs_dealt/drawn_zero_prefixes.tsv",
+]
+data_v_gitu = true
+vyplneno = true
+```
+
+Directly calls `box.wheel.thread` (`12|34`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`, `ALL_RINGS`, `Composition.region`, `Region.holds`), `box.wheel.envelope`, `box.wheel.arcs`, `box.wheel.dealt_items.install_at_source`, `box.wheel.knife.SPECIAL`, and `box.sources.pages`. Blind pre-registration: [plan.md](plan.md) (committed before code at `d106614e`, seed `20261221`, zero parameter deviations; only `N_WORKERS` was adjusted from `10` to `12` before the completed run). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).
+
+## 1. Pre-Registered Verdict — By the Letter First
+
+1. **Control Gate (`PLANT_100`, `PLANT_50`, `PLANT_ALT_100` on the exact same `3 × 200` null wheels):**
+   - **`DEALT_POOLED_MATCHED`:** **12/12 classes PASS** `PLANT_100` (`rank0_ty 196–200/200`, `ex0_ty 200/200`) and `PLANT_ALT_100` (`rank0_ty 51–188/200 < 196`, `peak_ex_ty 200/200`); `10/12` also pass `PLANT_50` → **12/12 evaluable**.
+   - **`RING_ROT`:** **12/12 classes PASS** `PLANT_100` (`rank0_ty 199–200/200`, `ex0_ty 200/200`) and `PLANT_ALT_100` (`rank0_ty 25–184/200`, `peak_ex_ty 200/200`); `8/12` also pass `PLANT_50` → **12/12 evaluable**.
+   - **`DEALT_MATCHED` (`pooled=False`):** **4/12 classes PASS** `PLANT_100` (`o_lbl_rest_H12` `200/200`, `o_lbl_whole_ALL` `200/200`, `o_prose_whole_ALL` `199/200`, `nono_lbl_whole_ALL` `197/200`; all `12/12` pass `ex0_ty = 200/200` and `PLANT_ALT_100` `32–191/200`), while **8/12 miss `rank0_ty >= 196/200` (`170–193/200`) and are marked `not evaluable` on `DEALT_MATCHED` by the pre-registered gate** (on Ring `4`, `len=7` has `1` moving item `oteeody` and `len=4`/`len=6` have `2` each, shifting `DEALT_MATCHED`'s null mean `rank0_ty` to `207–234` and creating exact `359/359` ties on `PLANT_100`).
+2. **Pre-Registered `H_drawn_zero_special` Verdict (`verdikt = "partly"`, `stav = "⚠"`):**
+   - **PASSES (`>= 196/200` on BOTH `rank0_ty` and `ex0_ty` in BOTH `ZL` and `IT`):**
+     - `o_lbl_rest_H12`: **PASSES ALL 3/3 evaluable nulls** (`DEALT_MATCHED` `200/200` `ZL` & `199/200` `IT`; `DEALT_POOLED_MATCHED` `200/200` & `200/200`; `RING_ROT` `200/200` & `200/200`; token-weighted also `197–200/200` on all 3 nulls).
+     - `o_lbl_rest_ALL`: **PASSES BOTH evaluable nulls** (`DP 200/200` & `200/200`; `RR 199/200` & `200/200`; `DM` `not evaluable`, real `199/200` & `198/200`).
+     - `o_lbl_rest_H4`: **PASSES BOTH evaluable nulls** (`DP 200/200` & `200/200`; `RR 200/200` & `200/200`; `DM` `not evaluable`, real `194/200` & `198/200`).
+     - `o_prose_rest_H12`: **PASSES `DEALT_POOLED_MATCHED`** (`198/199` `ZL` & `198/199` `IT`) and clears `RING_ROT` in `ZL` (`197/199`) while missing `rank0_ty` in `IT` (`193/199`); `DM` `not evaluable` (token-weighted passes `197–200/200` on all 3 nulls in both `ZL` and `IT`).
+   - **FAILS (`0/8` remaining primary classes pass any evaluable null in both `ZL` and `IT`):**
+     - `o_prose_rest_ALL` passes `DP` in `ZL` (`196/200`) but misses in `IT` (`192/197`, `RR 184/189`; peaks at `278°`).
+     - `o_lbl_whole_ALL` fails all 3 nulls (`DM 185/182`, `DP 187/187`, `RR 185/182`; peaks at `279°`).
+     - `o_prose_whole_ALL` is flat/negative at `0°` (`rk0 164/145`, `ex0 -0.07/-0.32 pp`, `DM 81/66`, `DP 89/77`, `RR 85/82`).
+     - All `5` non-`o-` and all-prose classes (`nono_lbl_whole_ALL`, `nono_prose_whole_H1`, `nono_prose_whole_H2`, `nono_prose_whole_ALL`, `all_prose_whole_ALL`) fail every evaluable null in both `ZL` and `IT` (`all_prose_whole_ALL`: `rk0 303/261`, `ex0 +1.75/+1.18 pp`, `DP 171/177` `ZL` & `156/170` `IT`, `RR 172/177` & `145/161`).
+
+## 2. Startup Sanity Checks
+
+1. **Exact `I638` anchor:** `o_lbl_rest_ALL` matched `I638` identically — `ZL n=621` (`n_info=325`, `rk0=357`, `ex0=+10.29`), `IT n=519` (`n_info=279`, `rk0=359`, `ex0=+13.58`).
+2. **Exact rasterizer verification:** `8,000` random `(word, angle)` checks matched `Region.holds` `100%` (`8` IEEE-754 `±1e-6°` boundary tolerance hits) + `I290` `qokeeody`/`qokeody` anchor verified.
+3. **Null structural invariants:** verified in fresh spawned processes before any cut — `DEALT_MATCHED` moved `79` items preserving per-ring counts, slot sign counts, `knife.SPECIAL`, and Ring `2`; `DEALT_POOLED_MATCHED` swapped across all `3` rings preserving global sign-count buckets, `knife.SPECIAL`, and Ring `2`; `RING_ROT` preserved exact per-ring item angular spans and kept Ring `2` at `0.0°`.
+
+## 3. Primary Results Summary (`drawn_zero_main.tsv`, `N_NULL = 200`)
+
+Win counts are reported as `wins_rank0_ty / wins_ex0_ty` out of `200` (strict `<`); `*` marks cells `not evaluable` on `DEALT_MATCHED` (`PLANT_100 rank0_ty < 196`).
+
+| Class | Corpus | `n_info_ty` | `rk0` (`/359`) | `ex0` (`pp`) | `pk@arg` | `DEALT_MATCHED` (`mRk`) | `DEALT_POOLED` (`mRk`) | `RING_ROT` (`mRk`) |
+|---|---|---:|---:|---:|---|---|---|---|
+| `o_lbl_rest_H12` | `ZL` / `IT` | 92 / 88 | `357` / `357` | +12.54 / +15.62 | 17.97@358 / 17.90@359 | **200/200** / **199/200** (164/191) | **200/200** / **200/200** (163/167) | **200/200** / **200/200** (161/164) |
+| `o_lbl_rest_ALL` | `ZL` / `IT` | 229 / 210 | `357` / `359` | +10.29 / +13.58 | 12.03@359 / 13.58@0 | 199/200* / 198/200* (218/216) | **200/200** / **200/200** (186/182) | **199/200** / **200/200** (170/168) |
+| `o_lbl_rest_H4` | `ZL` / `IT` | 164 / 143 | `358` / `359` | +13.08 / +14.77 | 13.08@0 / 14.77@0 | 194/200* / 198/200* (234/227) | **200/200** / **200/200** (194/195) | **200/200** / **200/200** (171/170) |
+| `o_prose_rest_H12` | `ZL` / `IT` | 392 / 412 | `355` / `354` | +7.19 / +6.50 | 7.95@359 / 7.22@359 | 195/200* / 194/198* (208/207) | **198/199** / **198/199** (190/186) | 197/199 / 193/199 (176/178) |
+| `o_prose_rest_ALL` | `ZL` / `IT` | 601 / 625 | `350` / `337` | +5.24 / +3.87 | 6.90@278 / 6.43@278 | 187/199* / 183/192* (215/194) | 196/200 / 192/197 (186/175) | 194/197 / 184/189 (172/174) |
+| `o_lbl_whole_ALL` | `ZL` / `IT` | 249 / 217 | `336` / `329` | +5.78 / +5.70 | 10.20@279 / 13.07@279 | 185/191 / 182/189 (179/191) | 187/194 / 187/193 (186/173) | 185/190 / 182/186 (171/174) |
+| `o_prose_whole_ALL` | `ZL` / `IT` | 639 / 654 | `164` / `145` | -0.07 / -0.32 | 6.34@104 / 6.71@279 | 81/84 / 66/71 (191/192) | 89/95 / 77/84 (187/186) | 85/97 / 82/99 (180/178) |
+| `nono_lbl_whole_ALL` | `ZL` / `IT` | 157 / 151 | `316` / `329` | +4.13 / +5.26 | 9.23@244 / 11.89@244 | 172/171 / 175/182 (194/197) | 194/197 / 196/196 (145/157) | 189/189 / 191/192 (177/185) |
+| `nono_prose_whole_H1` | `ZL` / `IT` | 823 / 797 | `344` / `327` | +3.92 / +3.14 | 5.38@297 / 5.77@247 | 187/190* / 175/186* (185/183) | 193/196 / 188/193 (181/175) | 192/195 / 185/190 (180/182) |
+| `nono_prose_whole_H2` | `ZL` / `IT` | 732 / 737 | `339` / `332` | +3.20 / +2.98 | 4.84@201 / 4.34@299 | 183/181* / 182/185* (211/189) | 189/189 / 186/190 (177/170) | 187/183 / 182/184 (178/179) |
+| `nono_prose_whole_ALL` | `ZL` / `IT` | 1857 / 1850 | `332` / `292` | +2.38 / +1.71 | 4.27@245 / 4.20@245 | 185/188* / 173/182* (188/167) | 186/193 / 173/188 (179/163) | 187/188 / 160/175 (179/178) |
+| `all_prose_whole_ALL` | `ZL` / `IT` | 2496 / 2504 | `303` / `261` | +1.75 / +1.18 | 3.56@104 / 3.94@104 | 175/182* / 162/175* (195/178) | 171/177 / 156/170 (185/171) | 172/177 / 145/161 (180/179) |
+
+## 4. Group D Diagnostic Prefix Breakdown (`drawn_zero_prefixes.tsv`)
+
+Pre-registered as a diagnostic table (outside the primary pass/fail gate) to localize which word starts drive the `Δ = 0°` spike:
+
+| Prefix bucket | Corpus | `n_info_ty` | `rk0` (`/359`) | `ex0` (`pp`) | `pk@arg` | `DM` (`rk/ex`) | `DP` (`rk/ex`) | `RR` (`rk/ex`) |
+|---|---|---:|---:|---:|---|---|---|---|
+| **`ok_prose_rest`** | `ZL` / `IT` | 132 / 136 | `358` / `358` | **+20.98 / +20.09** | 20.98@0 / 20.09@0 | **199/200** / **199/200** | **197/200** / **198/200** | **199/200** / **199/200** |
+| **`ok_lbl_rest`** | `ZL` / `IT` | 66 / 63 | `358` / `358` | **+26.91 / +32.80** | 28.43@359 / 32.80@0 | 198/200 / 195/200 | **198/200** / **197/200** | **199/200** / **199/200** |
+| `ot_prose_rest` | `ZL` / `IT` | 158 / 160 | `183` / `155` | +0.43 / -0.70 | 10.56@48 / 13.05@48 | 93/96 / 71/72 | 123/128 / 106/106 | 106/114 / 90/88 |
+| `ot_lbl_rest` | `ZL` / `IT` | 70 / 75 | `274` / `320` | +4.23 / +6.87 | 14.23@303 / 12.20@299 | 126/122 / 164/157 | 178/177 / 188/188 | 163/165 / 188/181 |
+| `o_other_prose_rest` | `ZL` / `IT` | 311 / 329 | `224` / `145` | +1.00 / -0.61 | 8.07@281 / 8.20@281 | 163/164 / 124/121 | 155/156 / 116/114 | 122/128 / 77/71 |
+| **`k_prose`** (whole) | `ZL` / `IT` | 125 / 118 | `353` / `354` | **+13.18 / +13.71** | 15.58@105 / 15.41@81 | 196/199 / 192/199 | 193/199 / 190/198 | **198/199** / **197/198** |
+| **`y_prose`** (whole) | `ZL` / `IT` | 163 / 176 | `357` / `352` | **+13.60 / +10.21** | 15.44@359 / 12.49@359 | **197/200** / **196/199** | **199/200** / **199/200** | **199/200** / **198/200** |
+| `q_prose` (whole) | `ZL` / `IT` | 198 / 199 | `51` / `44` | **-3.56 / -3.60** | 17.14@326 / 17.00@326 | 5/4 / 6/5 | 18/18 / 12/13 | 42/36 / 38/39 |
+| `t_prose` (whole) | `ZL` / `IT` | 110 / 105 | `224` / `180` | +1.77 / +0.24 | 15.40@305 / 15.48@305 | 107/105 / 90/91 | 144/144 / 115/115 | 141/136 / 119/120 |
+| `ch_prose` / `sh_prose` | `ZL` / `IT` | 221–238 | `136–214` | -0.85 to +0.87 | @207 / @76 | 91–133 / 98–144 | 103–140 / 116–147 | 87–119 / 97–123 |
+| `d_prose` / `s_prose` | `ZL` / `IT` | 98–227 | `105–217` | -3.18 to +1.30 | @329 / @30–56 | 82–114 / 83–110 | 81–134 / 85–135 | 67–131 / 63–133 |
+| `l_prose` (whole) | `ZL` / `IT` | 174 / 178 | `317` / `307` | +4.40 / +4.01 | 12.45@105 / 14.13@106 | 197/197 / 195/196 | 186/185 / 185/188 | 174/174 / 166/165 |
+
+Three sharp empirical facts emerge from Group D:
+1. Inside stripped `o-` remainders, **`ot-` and `o_other-` are completely flat at `Δ = 0°`** (`ot_prose_rest` `rk0 183/155`, `+0.43/-0.70 pp`, peaking at `48°`); the entire `o-` remainder spike sits in **`ok-` remainders** (`ok_prose_rest` `+20.98/+20.09 pp`, `ok_lbl_rest` `+26.91/+32.80 pp`, `197–200/200` on `DP` & `RR` and `195–200/200` on `DM`).
+2. Among whole words not starting with `o`, **`y_prose`** (`rk0 357/352`, `+13.60/+10.21 pp`) clears `>= 196/200` on **ALL THREE nulls** (`DM 197/196`, `DP 199/199`, `RR 199/198`) in both `ZL` and `IT`, and **`k_prose`** (`rk0 353/354`, `+13.18/+13.71 pp`) clears `RING_ROT` (`198/197` on `rk0`, `199/198` on `ex0`) and `ex0_ty` on `DM`/`DP` (`198–199/200`, while `rank0_ty` sits at `190–196/200` because dealt wheels already average `mRk = 209–240` on `k_prose`).
+3. Conversely, **`q_prose` (`qo-`) strongly avoids `Δ = 0°`** (`rk0 51/44`, `-3.56/-3.60 pp`, `DM 5/4` & `6/5`), peaking at `326°` (`-34°`, `+17.14/+17.00 pp`).
+
+## 5. Drawn `f57v` Inspection Under `k` and `y` on Ring 2 (`Δ = 0°`, factual reading only)
+
+Directly reading `box.sources.wheel.glyphs` on drawn `f57v` at `Δ = 0°` (factual observation, not a tested causal mechanism):
+- Under Ring-2 **`k`**: `p=6` (`339.6–341.6°`) meets R3 `ofchey`, R4 `aiin`; `p=23` (`74.8–77.4°`) meets R3 `yf`, R4 `@1171;`; `p=40` (`164.3–167.4°`) meets R3 `deeodal`, R4 `as`; `p=57` (`242.7–246.0°`) meets R3 `daiin`, R4 `sheky`.
+- Under Ring-2 **`y`**: `p=14` (`28.4–30.7°`) meets R3 `o`, R4 `y`; `p=31` (`119.9–122.0°`) meets R3 `chedaiin`, R4 `t`; `p=48` (`206.2–208.0°`) meets R3 `kedar`, R4 `otodal`; `p=65` (`289.9–291.9°`) meets empty gaps on R3/R4.
+
+## 6. Honest Limits
+
+- **Scope:** Tests `box.wheel.thread` (`12|34`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`) at `Δ = 0°` only. Does **not** test `3-disc` or `4-disc` groupings, `INNER`/`SIGN` cuts, two-position thread words, or non-thread procedures, and does **not** establish why drawn `f57v` places `aiin`/`deeodal`/`daiin`/`sheky`/`ofchey` under Ring-2 `k` and `chedaiin`/`kedar`/`otodal` under Ring-2 `y` (whether intentional design of a resting/reference disc alignment, a shared scribe-lexicon coincidence on a small number of radial spots, or another mechanism requires a separate constructive test).
+- **`DEALT_MATCHED` (`pooled=False`) control power:** Because Ring `4` has `1` moving item of length `7` (`oteeody`) and `2` each of lengths `4` (`aiin`, `sheky`) and `6` (`teodar`, `otodal`), `8/12` primary classes fail the strict `PLANT_100 rank0_ty >= 196/200` gate on `DEALT_MATCHED` (`170–193/200`) and are therefore `not evaluable` on that null alone; `DEALT_POOLED_MATCHED` and `RING_ROT` pass `12/12` `PLANT_100` cleanly and confirm the exact same split (`o_lbl_rest` & `o_prose_rest_H12` pass, whole `o-` and general non-`o-` fail).
+- **Group D multiple-bucket status:** Group D (`16` prefix buckets) was pre-registered as a diagnostic breakdown without a planted-control gate or multiple-testing correction; its sharp localization (`ok-` remainders, whole `k-`, whole `y-` vs flat `ot-`/`t-`/`ch-`/`sh-`/`d-`/`s-` and anti-aligned `q-`) is therefore a concrete empirical target for follow-up, not a separate primary verdict.
