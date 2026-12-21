@@ -1,0 +1,9 @@
+page	reading	n_lines_total	n_grouped_lines	n_info_grouped	pooled_pct	pooled_shuf_mean	gt_pooled	lolo_pct	lolo_shuf_mean	gt_lolo
+f66r	PLANT_GROUP	32	24	169	100.00	88.03	200/200	94.31	64.15	200/200
+f66r	remotefox	32	24	112	54.46	57.82	16/200	28.74	32.05	44/200
+f66r	zl	32	24	110	53.64	58.28	6/200	27.31	32.55	19/200
+f66r	it	32	24	109	55.05	57.86	32/200	28.63	31.70	51/200
+f49v	PLANT_GROUP	26	21	93	100.00	81.98	200/200	88.32	51.69	200/200
+f49v	remotefox	26	21	35	60.00	61.54	59/200	21.13	26.33	48/200
+f49v	zl	20	16	28	57.14	60.29	43/200	26.05	26.21	93/200
+f49v	it	20	17	28	64.29	64.43	63/200	31.73	27.27	162/200
