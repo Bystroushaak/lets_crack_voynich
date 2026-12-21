@@ -1,7 +1,7 @@
 # Pre-registration Plan: `I644` — Pair-Level Substitution Inversion on Physical `f57v` (`inverze_substituci`)
 
 **Status:** Pre-registered before any test code is written or run.
-**Theory target:** `inverze_substituci` (RemoteFox, 11 Oct 2026: *"what was substituted is no longer in the text, and they are pairs"*; theory registry: *"What the rule of the wheel replaced is not in the text; pairs, never one sign. A hole in the book determines the side of a pair = narrows the key."*).
+**Theory target:** `inverze_substituci` — verbatim quote from `remotefox/remotefox_analyza_kola.md` (11 Oct 2026, quote corrected after review, no parameter changed): *"We have those substitution rules wrong, that other thread was again looking for a generator. It looked for what is in the text, we are looking for the inversion. What was substituted is therefore no longer in the text. And they are pairs, never one sign."* Theory registry note (`docs/teorie/teorie.toml`): *"A hole in the book determines the side of a pair = narrows the key."* (Note: this plan tests one operationalization — adjacent 2-unit pairs inside wheel items — not the page's mark-pair-plus-adjacent-word reading.)
 **Nearest prior facts (non-overlapping):**
 - `I194` (`✖`): tested single-sign substitution inversion (`X -> Y` stability `18/34` vs `58/103`, `p = 0.84`) under the pre-7-Nov alphabet (`ch = ee`, `sh = e+s/r/d+e`), without `IT`, without planted controls, and explicitly noted in the theory registry: *"only as a substitution of one sign: no … but the theory does not claim that … in the form of pairs not tested"*.
 - `I195` (`⚠`): tested `"nothing"` at single unwritten wheel signs (`v`, `x`, `@169..@172`, `p = 0.11`, weak).
