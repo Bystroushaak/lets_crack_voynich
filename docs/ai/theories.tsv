@@ -24,8 +24,8 @@ klic_podle_stavu	zkouseno_blbe	Every state (a class of word, a part of a line, t
 pary_znacek_prepis	zkouseno_blbe	Pairs of marks and angles of the wheel are rewriting rules (`o d` = `o` → `d`; an item ↔ the row above it).	I114, I116, I193
 inverze_substituci	nezkouseno	What the rule of the wheel replaced is not in the text; pairs, never one sign.	I194, I195
 rada_abeceda_zobacek	zkouseno	Latin letters lie on the row of seventeen (ring 2, four times around, a word may go into the next quadrant), or on ring 4 with the same signs; signs of the row are input, not output (`v`, 169 to 172 …	I93, I109, E19, I238, I244, I246, I247
-nastav_znakem	zkouseno_blbe	The inner disc is turned so that the beak points at a sign of the row; the setting is read from what is written on the page: on f66r the signs before the lines (one at each line, blocks of two to …	I100, I210, A23, I72, I99, I159, I245, I549, I635
-slovo_sloupce_blok	nezkouseno	The word of the f66r column sets the wheel for its block (two to three lines under it); the sign at a line fine-tunes the line within the block.	I245
+nastav_znakem	zkouseno_blbe	The inner disc is turned so that the beak points at a sign of the row; the setting is read from what is written on the page: on f66r the signs before the lines (one at each line, blocks of two to …	I100, I210, A23, I72, I99, I159, I245, I549, I635, I636
+slovo_sloupce_blok	nezkouseno	The word of the f66r column sets the wheel for its block (two to three lines under it); the sign at a line fine-tunes the line within the block.	I245, I636
 disky_radek_stranka	nezkouseno	The wheel has several rotating discs: one carries the key of the line (the sign at the line), the other the key of the page; on one page the page part is constant.	I245, I302, I634, I635
 popisek_jako_radek	nezkouseno	A label stands on its own and its start (almost always `ok-`) says how it is copied from the wheel.	D9, I3, D16, D17, I34, A23, I210, I227
 jadro_slabika	zkouseno_blbe	The core of a word is a syllable or two letters, the frame is a state (`cap2`, `unit`, `frame`).	I204
