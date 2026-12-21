@@ -266,9 +266,10 @@ poznamka = "Rings 1 and 3 as rewrite rules = his hypothesis in the analysis of t
 id = "inverze_substituci"
 text = "What the rule of the wheel replaced is not in the text; pairs, never one sign."
 kdo = "RemoteFox"
+remotefox = "11 Oct (remotefox/remotefox_analyza_kola.md): \"We have those substitution rules wrong, that other thread was again looking for a generator. It looked for what is in the text, we are looking for the inversion. What was substituted is therefore no longer in the text. And they are pairs, never one sign.\""
 stav = "nezkouseno"
-verdikt = "only as a substitution of one sign: ne (stability 18 of 34 against 58 of 103, p 0.84; I194), but the theory does not claim that; at the place of `v`, `x`, 169 to 172 the book writes more often nothing, slabé, p 0.11 (I195); in the form of pairs not tested"
-fakta = "I194, I195"
+verdikt = "only as a substitution of one sign: ne (stability 18 of 34 against 58 of 103, p 0.84; I194), but the theory does not claim that; at the place of `v`, `x`, 169 to 172 the book writes more often nothing, slabé, p 0.11 (I195); in the form of pairs not tested; I644: contiguous two-unit reading inside ring items, frame inversion not evaluable, holes not enriched; the page's reading (mark pairs as rules, wheel-only words beside them as the form before replacement) still untested"
+fakta = "I194, I195, I644"
 osa = "F, H"
 poznamka = "RemoteFox 11 Oct. A hole in the book determines the side of a pair = narrows the key."
 
