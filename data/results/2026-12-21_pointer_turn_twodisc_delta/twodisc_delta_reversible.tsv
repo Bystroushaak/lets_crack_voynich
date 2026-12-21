@@ -1,0 +1,6 @@
+config	arm_rings	n_rev_total	n_rev_uniq_tbl	dealt_nrev_mean	dealt_nrev_gt_real	pert_nrev_mean	zl_sel	zl_even_2w	zl_even_2w_tot	zl_even_2w_pct	zl_ord_shuf_mean	zl_gt_ord	zl_even_run	zl_even_w4	dealt_zl_2w_mean	gt_dealt_zl_2w	pert_zl_2w_mean	gt_pert_zl_2w	it_sel	it_even_2w	it_even_2w_tot	it_ord_shuf_mean	it_gt_ord	it_even_run	it_even_w4	gt_dealt_it_2w	gt_pert_it_2w
+R1_R3_alt	1,3,1,3	3118	1424	34400.5	50/50	1763.9	follow/1/d=-1/ho=284.0/hi=96.8/D=172.8	941	10348	9.09	876.2	20/20	1	1624	788.9	46/50	867.0	38/50	follow/1/d=-1/ho=284.0/hi=96.8/D=172.8	774	10154	729.8	20/20	1	1627	45/50	37/50
+R1_R3_pair	1,1,3,3	1908	684	39526.6	49/50	2696.1	follow/0/d=-1/ho=280.2/hi=6.9/D=86.7	966	10348	9.34	850.8	20/20	1	1346	846.5	40/50	830.6	46/50	follow/0/d=-1/ho=280.2/hi=6.9/D=86.7	796	10154	721.1	20/20	1	1338	40/50	45/50
+R1_R4_alt	1,4,1,4	0	0	0.0	0/50	0.0	none	0	10348	0.00		0/20	0	0	0.0	0/50	0.0	0/50	none	0	10154		0/20	0	0	0/50	0/50
+R1_R4_pair	1,1,4,4	0	0	0.0	0/50	0.0	none	0	10348	0.00		0/20	0	0	0.0	0/50	0.0	0/50	none	0	10154		0/20	0	0	0/50	0/50
+PLANT_TWO_REV_DELTA(RT=8x1000)	1,3,1,3	3118	1424				fixed/1/d=1/ho=209.7/hi=179.4/D=329.7	994	2230	44.57	463.6	20/20	352	438	112.7	50/50	224.9	50/50	dealt_run=50/50(m=0.2)	994	2230	pert_run=50/50(m=14.6)	20/20	352	438	50/50	50/50
