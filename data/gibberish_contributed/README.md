@@ -12,6 +12,7 @@ and give the source, so the credit travels with the file:
 
 ```
 # author: <name the writer wants to be credited under>
+# link: <optional, a page of the writer's choice>
 # date: <YYYY-MM-DD when it was written>
 # source: <how it was written and transcribed>
 # script: <Latin letters / invented symbols / ...>
@@ -42,7 +43,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | --- | --- | --- | ---: |
 | `remotefox_01_latin.txt` | RemoteFox | Latin letters | 208 |
 | `remotefox_02_symbols.txt` | RemoteFox | invented symbols | 24 |
-| `pasky_01_keyboard.txt` | pasky | Latin letters, typed from what he heard in his head | 151 |
+| `pasky_01_keyboard.txt` | [pasky](https://x.com/xpasky) | Latin letters, typed from what he heard in his head | 151 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
