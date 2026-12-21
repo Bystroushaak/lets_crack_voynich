@@ -1,0 +1,9 @@
+pair	mode	real_n_rev	real_n_uniq	dealt_gt_real	dealt_mean	dealt_med	shift_gt_real	shift_mean	real_D0_miss	real_win2deg_miss	dealt_D0_lt_real	shift_D0_lt_real
+R1_R4	c1_c1	28	18	69	82.5	56.5	63	36.0	4	2	61	47
+R1_R4	c2_c1	1714	1185	79	2161.1	2173.0	51	1711.0	0	0	0	0
+R1_R4	c1_c2	306	217	90	957.0	891.5	19	277.3	4	1	98	95
+R1_R4	head_tail_ray	2627	1811	4	1722.8	1745.0	45	2621.6	0	0	0	0
+R1_R3	c1_c1	61	51	87	173.3	141.5	51	65.6	4	2	67	62
+R1_R3	c2_c1	1445	1212	98	2338.3	2333.0	50	1441.0	1	0	63	42
+R1_R3	c1_c2	1034	878	93	1655.0	1637.5	68	1065.8	3	1	97	89
+R1_R3	head_tail_ray	3030	2593	15	2739.2	2734.0	39	3024.2	0	0	0	0
