@@ -1,0 +1,11 @@
+metric	reading	evaluable	n_blocks	n_lines	n_info	obs_pct	shuf_mean_pct	gt_colword_shuf	arc_mean_pct	gt_arc_shift
+colword_max	PLANT_MATCHED_100	yes	8	18	90	100.00	88.32	199/200	84.63	200/200
+colword_mean	PLANT_MATCHED_100	no	8	18	90	49.30	47.53	186/200	46.90	190/200
+colword_max	PLANT_MATCHED_50	yes	8	18	90	71.11	65.99	198/200	65.01	200/200
+colword_mean	PLANT_MATCHED_50	no	8	18	90	38.05	35.46	199/200	34.54	199/200
+colword_max	remotefox	yes	8	18	90	50.00	51.58	31/200	49.04	118/200
+colword_mean	remotefox	no	8	18	90	24.49	24.40	103/200	23.16	182/200
+colword_max	zl	yes	8	18	86	48.84	50.13	47/200	48.72	88/200
+colword_mean	zl	no	8	18	86	23.78	23.59	113/200	22.66	173/200
+colword_max	it	yes	8	18	88	48.86	49.39	63/200	47.40	120/200
+colword_mean	it	no	8	18	88	22.43	22.79	73/200	21.83	141/200
