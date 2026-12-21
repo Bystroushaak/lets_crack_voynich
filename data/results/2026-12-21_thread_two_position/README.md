@@ -71,7 +71,7 @@ Reported strictly by the letter against the pre-registered `>= 98/100` gate on A
 ## 5. Limits
 
 - Closes `I296`'s specific two-position mechanism (`qo`/`qok` from position 1 + 1-thread `12|34` remainder under a shared paragraph turn `delta`) on `box.wheel.thread` (`PROTOTYPE_CUTS`, `CLEAN`), distinct from `I425` (`o`-omission) and `I426` (per-word turn at fixed `qokar`).
-- **Open observation (`QO_ONLY` below `100/100` `PARA_SHUF`):** Real `QO_ONLY` `para_carry_diff` sits below all `100/100` permuted-paragraph draws in both `ZL_B` (`26.50%` vs `30.56%`) and `IT_B` (`26.93%` vs `31.86%`). Neither of the two candidate readings (`diff_word` conditioning artifact vs. real line-to-line alternation) was tested here; the first should be checked first before interpreting this as a manuscript effect.
+- **Open observation (`QO_ONLY` below `100/100` `PARA_SHUF`):** Real `QO_ONLY` `para_carry_diff` sits below all `100/100` permuted-paragraph draws in both `ZL_B` (`26.50%` vs `30.56%`) and `IT_B` (`26.93%` vs `31.86%`). Neither of the two candidate readings (`diff_word` conditioning artifact vs. real line-to-line alternation) was tested here; symmetric `PARA_SHUF_SYM` in `I629` removes the downward shift on `BASELINE_1T` (`4/100 → 50/100` `ZL_B`, `2/100 → 31/100` `IT_B`), while `QO_ONLY` itself was not re-run under the symmetric null.
 - Unconstrained two-position splits (`GENERAL_2POS`) collapse `76–77%` of Currier B tokens into `360°` jokers and are underpowered even on `PLANT_TWO_POS_PARA` (`not evaluable`); other explicit geometric constraints binding the second thread position (e.g. a fixed angular step between thread 1 and thread 2, or a turn per line with a different 3-disc grouping) are not tested here.
 
 ## 6. Files
