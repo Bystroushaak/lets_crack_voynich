@@ -1,0 +1,9 @@
+corpus_ref	dataset	metric	evaluable	n_eval	obs_pct	prose_mean_pct	gt_prose_matched	arc_mean_pct	gt_arc_shift
+ZL	PLANT_MATCHED_100	token_diff_carry	yes	73	97.26	29.34	200/200	55.30	200/200
+ZL	PLANT_MATCHED_100	type_carry	yes	80	96.50	31.07	200/200	52.15	200/200
+ZL	PLANT_MATCHED_50	token_diff_carry	yes	114	47.56	29.34	200/200	35.15	200/200
+ZL	PLANT_MATCHED_50	type_carry	yes	119	45.64	31.07	200/200	32.08	200/200
+ZL	ZL	token_diff_carry	yes	163	26.05	29.34	43/200	24.68	138/200
+ZL	ZL	type_carry	yes	160	32.41	31.07	119/200	24.75	200/200
+IT	IT	token_diff_carry	yes	137	35.21	30.60	167/200	26.51	200/200
+IT	IT	type_carry	yes	145	39.66	31.05	197/200	26.49	200/200
