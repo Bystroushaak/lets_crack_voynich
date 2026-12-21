@@ -63,3 +63,20 @@ Testing `I610` Part A2's `12|34` carrier-stem piece builder (`len >= 2` cuts, `�
 - **Explanation confirmed:** Both pre-registered criteria pass cleanly. Real `f57v` generates the exact same total vocabulary (`12,243` producible stems; `375` `ZL_B` stems) as `dealt_rings(matched=True)`, yet puts **significantly fewer distinct stems into each `±15°` window** (`0/200` on `ZL_B` and `IT_B`, `4/200` on `f66r`), matching the behavior of the planted clustered-ring control (`0/200`).
 - **Direct physical cause:** Adjacent and `±15°`-nearby items on `f57v` share significantly higher normalized-stem 2-gram Jaccard similarity than `200×` dealt rings (`195/200` adj, `192/200` win15 pooled across `R1+R3+R4`), driven primarily by **Ring 3** (`192/200` adj, `190/200` win15 — e.g. `dal/daiin/aiin/otal/daro`, cf. `I608`), with a weaker positive trend on Ring 1 (`179/200` adj). Because similar items sit physically together on `f57v`, they collide on the same carrier stems inside a `±15°` window instead of spreading uniformly across the circle.
 - **Per-stem normalization:** Dividing token coverage by distinct stems per bin removes the mean-bin deficit on Currier B (`29/200` `ZL_B`, `36/200` `IT_B`) and turns `f66r` slightly positive (`194/200`, `z = +1.79`), while best-bin coverage per stem on Currier B remains modestly below null (`4–11/200`, reflecting larger max-of-36 variance when high-frequency stems scatter independently).
+
+### 2.1 Concrete Single-Window Example (`bin 33`, `330° ± 15°`)
+The highest-coverage `ZL_B` window on physical `f57v` is **`bin 33` (`330° ± 15°`, i.e. `Δ = R3/4 - R1 ∈ [315°, 345°]`)**, which hits `123` distinct `ZL_B` stems (`24.59%` of tokens). Inside this single window, clustered physical neighbors on `f57v` (Ring 1 `206°–244°`: `okeey | daram | qokar | okal | okal`; Ring 3 `214°–310°`: `kedar | dal | daiin | aiin | otal | daro | daiin`) collide repeatedly onto the same stems instead of generating new ones:
+
+| Stem in `bin 33` (`330° ± 15°`) | `ZL_B` tokens | Distinct item-pairs colliding in `bin 33` | Concrete `R1` + `R3/R4` pairs (`Δ`) |
+| --- | ---: | ---: | --- |
+| `chedy` | `1,048` | `1` | `R1:sher(che)` + `R4:oteeody(dy)` (`326.5°`) |
+| `koin` | `927` | `1` | `R1:okey(k)` + `R4:aiin(oin)` (`318.4°`) |
+| `key` | `591` | `1` | `R1:okees(k)` + `R3:otey(ey)` (`334.4°`) |
+| `kol` | `367` | `2` (3 hits) | `R1:okeey(k)` + `R3:deeodal(ol)` (`315.9°`), **`R1:okal@236` + `R4:otodal` (`337.1°`)**, **`R1:okal@244` + `R4:otodal` (`329.6°`)** |
+| `toin` | `365` | `1` | `R1:oty(t)` + `R3:chedaiin(oin)` (`325.4°`) |
+| `kor` | `331` | **`5`** | `R1:okeey(k)` + `R3:tchor(or)` (`343.2°`), `R1:okeey(k)` + `R4:teodar(or)` (`340.7°`), `R1:qokar(k)` + `R3:tchor(or)` (`322.2°`), ... |
+| `tor` | `252` | `2` | `R1:otey(t)` + `R3:aros(or)` (`325.7°`), `R1:otey(t)` + `R4:ar(or)` (`332.6°`) |
+| `cheol` / `chol` | `212 / 200` | `2` | `R1:sh(ch)` + `R3:lkeeol(eol/ol)` (`342.1°`), `R1:sher(che)` + `R3:otal(ol)` (`340.4°`) |
+| `soin` | `157` | **`4`** | `R1:soeos(so)` + `R3:daiin(in)` (`343.1°`), `R1:soefchees(so)` + `R4:aiin(in)` (`339.7°`), ... |
+
+Note: Part 2 calls `box.wheel.Wheel(discs="12|34")` and `box.wheel.dealt_items.dealt_rings(..., matched=True)` directly; both item identity and physical angular position on `f57v` directly drive the result (Part 1 is wheel-independent word-entropy decomposition).
