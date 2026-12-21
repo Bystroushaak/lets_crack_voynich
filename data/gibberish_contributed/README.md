@@ -44,6 +44,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | `remotefox_01_latin.txt` | RemoteFox | Latin letters | 208 |
 | `remotefox_02_symbols.txt` | RemoteFox | invented symbols | 24 |
 | `pasky_01_keyboard.txt` | [pasky](https://x.com/xpasky) | Latin letters, typed from what he heard in his head | 151 |
+| `anonymous_01_keyboard.txt` | anonymous | Latin letters with Czech diacritics, typed | 307 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
