@@ -1,0 +1,13 @@
+source	target_lang	recovered_slots	heldout_within_lift_b	heldout_cross_lift_b	shuf_cross_lift_b	sample_decoded
+planted_wm16_latin	latin_caesar	17/17+8/8+17/17	0.4188	0.5159	NA	TRUE:caesarbellumgallicumiciu | DEC:caesarbellumgallicumiciu
+planted_wm16_30pct_oov	latin_caesar	17/17+8/8+17/17	0.4221	0.5014	NA	30pct_words_masked_to_UNK
+ZL_B	latin_caesar	blind_14+12+16	0.2466	-0.2171	-0.4728	r?p e?l ne l?o i?e c?i en i?a i?i
+ZL_B	italian_boccaccio	blind_14+12+16	0.3234	-0.2424	-0.5268	s?f i?g ce g?p e?e t?i il e?a e?i
+ZL_B	german_ackermann	blind_14+12+16	0.1189	-0.1217	-0.3821	d?c e?l ae l?f u?e c?n et u?a u?n
+ZL_B	czech_dalimil	blind_14+12+16	0.1822	-0.2501	-0.5897	n?l a?b me b?o e?e t?i an e?a e?i
+ZL_B	spanish_lucanor	blind_14+12+16	0.2068	-0.235	-0.5465	t?o o?g ct d?p a?t u?e ol a?a a?e
+IT_B	latin_caesar	blind_14+12+16	0.1931	-0.1621	-0.4938	c?l e?p ne d?o i?e r?i ec i?i
+IT_B	italian_boccaccio	blind_14+12+16	0.2751	-0.2849	-0.5802	s?f i?c ce g?p e?e t?i ir e?i
+IT_B	german_ackermann	blind_14+12+16	0.1675	-0.1751	-0.57	t?b u?r ce d?f e?e a?u ud e?u
+IT_B	czech_dalimil	blind_14+12+16	0.224	-0.2405	-0.5586	n?m a?l de b?o e?e t?i an e?i
+IT_B	spanish_lucanor	blind_14+12+16	0.1537	-0.423	-0.7963	c?f o?m ta m?t a?a u?e or a?e

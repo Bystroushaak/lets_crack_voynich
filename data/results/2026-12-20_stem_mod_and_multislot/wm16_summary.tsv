@@ -1,0 +1,2 @@
+machine	roundtrip_letters	n_cipher_words	mean_pt_letters_per_word	pct_3slot_words	unique_state_word_pairs	wm16_book_stats	zlb_book_stats_matchedN	wm16_cross_seam_MI	wm16_within_MI	zlb_3slot_cov_pct	f66r_3slot_cov_pct	sample_wm16_words
+slot_expansion_wm16	44998/44998	16622	2.707	70.7	7395	types=1645 top50=155 hapax=24.3% H1=9.477 charH2=2.288	types=3720 top50=99 hapax=68.4% H1=9.603 charH2=1.998	0.8422	0.3085	70.0	62.2	rody qotohy mem ctheeel cfhom ctheer shl qokr okeeem okr lein lay
