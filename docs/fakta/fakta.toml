@@ -2302,7 +2302,7 @@ sekce = "I"
 fakt = "The colour of the line (share of the two loops, count of `e`, share of words A) [is the colour of the page](../remotefox_analyza_kola_pokusy.md#where-does-the-colour-of-a-line-come-from-from-the-line-or-from-the-page): the page and the paragraph explain 22–28% of the variance (null 6%), the linkage to the line above it disappears after subtracting the page"
 veta = "The colour of a line (loop share, `e` count, share of A words) is the colour of the page: page and paragraph explain 22–28% of variance, the line above adds nothing."
 cisla = "page R² 0.22/0.26/0.27, paragraph 0.23/0.27/0.28, section up to 0.07, first glyph up to 0.05, length 0.02; the line above it r +0.25–0.30, without the page +0.04/+0.05 (hand 1 nothing)"
-kontrola = "null values scrambled 200×; corrects the reading of I110; `scripts/archive/analysis/line_colour_sources.py`"
+kontrola = "null values scrambled 200×; corrects the reading of I110; `scripts/archive/analysis/line_colour_sources.py`; at word level a small coupling to the line above survives the page, consistent with +0.04/+0.05 here: [I617](../data/results/2026-12-21_vertical_column_coupling/README.md)"
 
 [[fakt]]
 kod = "I113"
