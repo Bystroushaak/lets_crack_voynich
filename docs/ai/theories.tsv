@@ -22,7 +22,7 @@ first1_last1	nezkouseno	The scribe takes from an item only the first or the last
 stroj_podle_teorie	zkouseno_blbe	A Latin letter on the row of seventeen → an item of ring 4 → ring 3 or 1, the wheel turned per page or line.	I123
 klic_podle_stavu	zkouseno_blbe	Every state (a class of word, a part of a line, the sign before, a place in a word, a page) has its own substitution.	I36, I113, I115, I117
 pary_znacek_prepis	zkouseno_blbe	Pairs of marks and angles of the wheel are rewriting rules (`o d` = `o` → `d`; an item ↔ the row above it).	I114, I116, I193
-inverze_substituci	nezkouseno	What the rule of the wheel replaced is not in the text; pairs, never one sign.	I194, I195
+inverze_substituci	nezkouseno	What the rule of the wheel replaced is not in the text; pairs, never one sign.	I194, I195, I644
 rada_abeceda_zobacek	zkouseno	Latin letters lie on the row of seventeen (ring 2, four times around, a word may go into the next quadrant), or on ring 4 with the same signs; signs of the row are input, not output (`v`, 169 to 172 …	I93, I109, E19, I238, I244, I246, I247
 nastav_znakem	zkouseno_blbe	The inner disc is turned so that the beak points at a sign of the row; the setting is read from what is written on the page: on f66r the signs before the lines (one at each line, blocks of two to …	I100, I210, A23, I72, I99, I159, I245, I549, I635, I636
 slovo_sloupce_blok	nezkouseno	The word of the f66r column sets the wheel for its block (two to three lines under it); the sign at a line fine-tunes the line within the block.	I245, I636
