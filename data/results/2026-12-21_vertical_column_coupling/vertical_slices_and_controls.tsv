@@ -1,0 +1,31 @@
+category	label	axis	n	r_col0	r_adj	delta_col	obs_gt_null_col0	obs_gt_null_delta	extra
+folio_or_hand_slice	ZL_B_odd	sh_ch	540	0.08	0.0098	0.0703	478	416	dl2=-0.0405
+folio_or_hand_slice	ZL_B_odd	ee_e	1832	0.0391	0.0004	0.0387	489	426	dl2=-0.0120
+folio_or_hand_slice	ZL_B_even	sh_ch	581	0.0397	0.0085	0.0312	434	327	dl2=-0.0021
+folio_or_hand_slice	ZL_B_even	ee_e	1777	0.0441	0.019	0.0251	488	345	dl2=+0.0253
+folio_or_hand_slice	ZL_B_hand2	sh_ch	470	0.0982	-0.0091	0.1073	495	479	dl2=-0.0343
+folio_or_hand_slice	ZL_B_hand2	ee_e	1497	0.0598	0.0053	0.0545	499	469	dl2=+0.0173
+folio_or_hand_slice	ZL_B_hand3	sh_ch	564	0.0317	0.0241	0.0076	366	189	dl2=-0.0128
+folio_or_hand_slice	ZL_B_hand3	ee_e	1839	0.0376	0.0052	0.0324	489	386	dl2=+0.0082
+match_rate_neg_control	ZL_B	eq_word	15127	1.19	1.052	0.138	-1	-1	pct_match_n_adj=27465
+match_rate_neg_control	ZL_B	eq_stem	15127	2.81	2.723	0.086	-1	-1	pct_match_n_adj=27465
+match_rate_neg_control	ZL_B	eq_end4_ds	14702	30.901	30.569	0.332	-1	-1	pct_match_n_adj=26717
+match_rate_neg_control	ZL_B	eq_gal_ds	1970	48.376	47.987	0.389	-1	-1	pct_match_n_adj=3701
+folio_or_hand_slice	IT_B_odd	sh_ch	526	0.0943	-0.0019	0.0963	494	439	dl2=+0.0229
+folio_or_hand_slice	IT_B_odd	ee_e	1684	0.0697	0.0245	0.0452	498	468	dl2=+0.0001
+folio_or_hand_slice	IT_B_even	sh_ch	555	0.0545	0.0408	0.0136	447	295	dl2=-0.0624
+folio_or_hand_slice	IT_B_even	ee_e	1926	0.031	-0.0003	0.0313	493	401	dl2=-0.0184
+folio_or_hand_slice	IT_B_hand2	sh_ch	472	0.1173	0.014	0.1033	495	466	dl2=-0.0609
+folio_or_hand_slice	IT_B_hand2	ee_e	1488	0.0403	0.0139	0.0264	480	356	dl2=-0.0128
+folio_or_hand_slice	IT_B_hand3	sh_ch	523	0.0365	0.0233	0.0132	357	230	dl2=+0.0124
+folio_or_hand_slice	IT_B_hand3	ee_e	1868	0.0633	0.0021	0.0612	500	493	dl2=+0.0053
+match_rate_neg_control	IT_B	eq_word	14896	1.161	1.078	0.084	-1	-1	pct_match_n_adj=27001
+match_rate_neg_control	IT_B	eq_stem	14896	2.9	2.752	0.148	-1	-1	pct_match_n_adj=27001
+match_rate_neg_control	IT_B	eq_end4_ds	14464	31.547	31.042	0.505	-1	-1	pct_match_n_adj=26258
+match_rate_neg_control	IT_B	eq_gal_ds	1957	48.288	47.884	0.405	-1	-1	pct_match_n_adj=3780
+synthetic_control_5x	PLANT_PARAGRAPH_DRIFT	sh_ch	5	0.0486	0.0532	-0.0046	2	3	left=+0.0486 right=+0.0393 widxONLY=+0.0541 charONLY=+0.0357
+synthetic_control_5x	PLANT_PARAGRAPH_DRIFT	ee_e	5	0.0551	0.0523	0.0028	4	1	left=+0.0551 right=+0.0334 widxONLY=+0.0718 charONLY=+0.0478
+synthetic_control_5x	PLANT_VERT_WIDX	sh_ch	5	0.2301	-0.0405	0.2706	5	0	left=+0.2301 right=+0.0203 widxONLY=+0.2285 charONLY=-0.0246
+synthetic_control_5x	PLANT_VERT_WIDX	ee_e	5	0.2225	-0.0098	0.2323	5	0	left=+0.2225 right=+0.0512 widxONLY=+0.2265 charONLY=-0.0010
+synthetic_control_5x	PLANT_VERT_CHARX	sh_ch	5	0.1112	0.0246	0.0866	0	5	left=+0.1112 right=+0.0274 widxONLY=-0.0146 charONLY=+0.1930
+synthetic_control_5x	PLANT_VERT_CHARX	ee_e	5	0.1128	0.0516	0.0612	0	5	left=+0.1128 right=+0.0725 widxONLY=+0.0014 charONLY=+0.2258
