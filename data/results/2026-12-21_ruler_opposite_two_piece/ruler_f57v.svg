@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="510" viewBox="0 0 940 510">
+  <style>
+    .title { font: bold 17px sans-serif; fill: #1a202c; }
+    .sub { font: 12.5px sans-serif; fill: #4a5568; }
+    .mono { font: bold 12px monospace; fill: #1a202c; }
+    .lbl { font: 11.5px monospace; fill: #2d3748; }
+  </style>
+  <rect width="940" height="510" fill="#ffffff"/>
+  <text x="22" y="32" class="title">Straight Ruler Across the Centre of Drawn f57v (theta &amp; theta + 180 deg, Rings 1-4 Only, I641)</text>
+  <text x="22" y="52" class="sub">Strictly 2-piece opposite-end compositions (CROSS_DISC 12|34 at Delta = 0 deg) — tested against 3 x 200 dealt/rotated wheels.</text>
+  <circle cx="230" cy="265" r="165" fill="#f7fafc" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="230" cy="265" r="108" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5"/>
+  <circle cx="230" cy="265" r="18" fill="#ffffff" stroke="#2d3748" stroke-width="2"/>
+  <text x="230" y="269" text-anchor="middle" class="lbl">pin</text>
+  <text x="230" y="90" text-anchor="middle" class="lbl">0° (top)</text>
+  <text x="413" y="269" text-anchor="start" class="lbl">90°</text>
+  <text x="230" y="448" text-anchor="middle" class="lbl">180°</text>
+  <text x="47" y="269" text-anchor="end" class="lbl">270°</text>
+  <text x="445" y="95" class="mono">Top Currier B words on drawn f57v straight ruler (Delta=0°):</text>
+  <line x1="385.0" y1="321.5" x2="75.9" y2="206.0" stroke="#c53030" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="385.0" cy="321.5" r="4.5" fill="#c53030"/>
+  <circle cx="75.9" cy="206.0" r="4.5" fill="#c53030"/>
+  <rect x="445" y="111" width="470" height="46" rx="5" fill="#f7fafc" stroke="#c53030" stroke-width="1.5"/>
+  <text x="455" y="129" class="mono" fill="#c53030">1. chedy (ZL n=458)</text>
+  <text x="455" y="147" class="lbl">R3@15:chedaiin[left=ched@110d] + R2@65:y[whole=y@291d]</text>
+  <line x1="187.3" y1="105.6" x2="269.7" y2="425.2" stroke="#2b6cb0" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="187.3" cy="105.6" r="4.5" fill="#2b6cb0"/>
+  <circle cx="269.7" cy="425.2" r="4.5" fill="#2b6cb0"/>
+  <rect x="445" y="169" width="470" height="46" rx="5" fill="#f7fafc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="455" y="187" class="mono" fill="#2b6cb0">2. ol (ZL n=390)</text>
+  <text x="455" y="205" class="lbl">R1@5:okees[left=o@345d] + R3@19:deeodal[right=l@166d]</text>
+  <line x1="287.9" y1="419.5" x2="172.0" y2="110.5" stroke="#2f855a" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="287.9" cy="419.5" r="4.5" fill="#2f855a"/>
+  <circle cx="172.0" cy="110.5" r="4.5" fill="#2f855a"/>
+  <rect x="445" y="227" width="470" height="46" rx="5" fill="#f7fafc" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="455" y="245" class="mono" fill="#2f855a">3. aiin (ZL n=361)</text>
+  <text x="455" y="263" class="lbl">R1@30:a[whole=a@159d] + R4@5:aiin[right=iin@339d]</text>
+  <line x1="322.0" y1="128.0" x2="132.3" y2="398.0" stroke="#b7791f" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="322.0" cy="128.0" r="4.5" fill="#b7791f"/>
+  <circle cx="132.3" cy="398.0" r="4.5" fill="#b7791f"/>
+  <rect x="445" y="285" width="470" height="46" rx="5" fill="#f7fafc" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="455" y="303" class="mono" fill="#b7791f">4. or (ZL n=238)</text>
+  <text x="455" y="321" class="lbl">R1@13:defo[right=o@34d] + R3@23:kedar[right=r@216d]</text>
+  <line x1="343.2" y1="385.0" x2="121.0" y2="141.1" stroke="#805ad5" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="343.2" cy="385.0" r="4.5" fill="#805ad5"/>
+  <circle cx="121.0" cy="141.1" r="4.5" fill="#805ad5"/>
+  <rect x="445" y="343" width="470" height="46" rx="5" fill="#f7fafc" stroke="#805ad5" stroke-width="1.5"/>
+  <text x="455" y="361" class="mono" fill="#805ad5">5. chey (ZL n=230)</text>
+  <text x="455" y="379" class="lbl">R3@17:chety[left=che@137d] + R1@1:saly[right=y@319d]</text>
+  <line x1="392.5" y1="236.3" x2="67.3" y2="292.5" stroke="#d53f8c" stroke-width="2.2" opacity="0.82"/>
+  <circle cx="392.5" cy="236.3" r="4.5" fill="#d53f8c"/>
+  <circle cx="67.3" cy="292.5" r="4.5" fill="#d53f8c"/>
+  <rect x="445" y="401" width="470" height="46" rx="5" fill="#f7fafc" stroke="#d53f8c" stroke-width="1.5"/>
+  <text x="455" y="419" class="mono" fill="#d53f8c">6. daiin (ZL n=209)</text>
+  <text x="455" y="437" class="lbl">R1@20:ddal[left=d@80d] + R3@27:aiin[whole=aiin@260d]</text>
+  <text x="22" y="485" class="sub">Outer circle = disc 12 (Rings 1 &amp; 2); inner circle = disc 34 (Rings 3 &amp; 4). Every line passes through the centre pin (180° opposite ends).</text>
+</svg>
