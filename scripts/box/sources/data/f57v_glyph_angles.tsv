@@ -326,11 +326,11 @@ outside	0	dairal	along	5	l	315.53	316.63	1207	1267	edge	0.05
 3	21	tchor	ring	4	r	191.10	196.15	690	778	edge	0.05
 3	22	sh	ring	0	s	198.90	201.10	690	778	joined	0.40
 3	22	sh	ring	1	h	201.10	203.45	690	778	edge	0.05
-3	23	kedar	ring	0	k	207.20	209.10	690	778	gap	0.05
-3	23	kedar	ring	1	e	209.10	210.35	690	778	joined	0.15
-3	23	kedar	ring	2	d	210.35	212.25	690	778	joined	0.05
-3	23	kedar	ring	3	a	212.25	217.40	690	778	gap	0.15
-3	23	kedar	ring	4	r	217.40	220.35	690	778	edge	0.05
+3	23	tedar	ring	0	t	207.20	210.30	690	778	joined	0.10
+3	23	tedar	ring	1	e	210.30	212.25	690	778	joined	0.05
+3	23	tedar	ring	2	d	212.25	214.55	690	778	joined	0.05
+3	23	tedar	ring	3	a	214.55	217.40	690	778	gap	0.15
+3	23	tedar	ring	4	r	217.40	220.35	690	778	edge	0.05
 3	24	dal	ring	0	d	223.30	226.40	690	778	joined	0.55
 3	24	dal	ring	1	a	226.40	228.55	690	778	gap	0.15
 3	24	dal	ring	2	l	228.55	230.75	690	778	edge	0.05

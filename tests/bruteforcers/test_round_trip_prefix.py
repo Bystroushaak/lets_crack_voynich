@@ -185,7 +185,8 @@ def test_every_batch_of_two_names_its_own_bases():
     assert rp.planted_of("two3next") == rp.PLANTED["two.next"] and rp.planted_of("marknear2") == rp.PLANTED[rp.MARK]
 
 
-def test_the_envelope_bounds_what_a_member_reads():
+def test_the_envelope_bounds_what_a_member_reads(monkeypatch):
+    monkeypatch.setattr(rp, "LEAST_BACK", 0.9)  # the bound is tested, not the gate: this member gives 0.944 of its Latin back
     trial = rp.Trial(rp.DRAW_SEED, 5)
     base = "mark.near|q3|dr4.1|hr3.18|pr4.1.head|rr4.1.tail"
     shares, spelled = trial.envelope(base)

@@ -17,7 +17,9 @@ Read      READ: the sixteenth place of the row (`I` in the first quarter, a slip
           sign 170) are read `e` (RemoteFox, 11 Oct 2026, after looking at ten bare `c` of the book: one
           bow, the same as `e`; the bench `ch` is two bows joined by a bar and `cth` is `e t e`; till then
           read `c`); `{ch'}` in ring 3, written once in the whole manuscript, is read as a `sh` whose hook
-          came out as a short stroke.
+          came out as a short stroke. `kedar` of ring 3 (207.20 to 220.35 degrees; IT has `tedas`) is read `tedar`
+          (RemoteFox, 21 Dec 2026, on the scan): its gallows has the loop on the left, as the t of `tchor` and `chety`
+          on the same ring; the k of `dkedar` has none.
           CENTRE: the same for the centre: `ara?arar` of the transliteration, read `aralarar`; the fourth
           sign is whole on the scan, and after `ar` the script writes `al` twice as often as `ar`.
           `a` of ring 4 (111.40 to 114.55 degrees; the transliteration has `[a:?]`) is read `y` (RemoteFox,
@@ -51,7 +53,7 @@ MARKED = "#b00000"
 NUMBERED = "#7b1fa2"
 JOINED = {"prstenec1": [("sal", "y"), ("dy", "das"), ("s", "aiin")]}
 PIECES = {("prstenec1", "saly"): (("sa", 311.60, 315.35), ("l", 316.20, 318.20), ("y", 319.25, 321.00))}
-READ = {("prstenec3", "ch'"): "sh", ("prstenec3", "eeety"): "chety", ("prstenec2", "I"): "e", ("prstenec2", "c"): "e", ("prstenec4", "c"): "e", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
+READ = {("prstenec3", "ch'"): "sh", ("prstenec3", "eeety"): "chety", ("prstenec3", "kedar"): "tedar", ("prstenec2", "I"): "e", ("prstenec2", "c"): "e", ("prstenec4", "c"): "e", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
 DOUBT = "#00a651"
 DOUBTED = {("prstenec2", 8.85), ("prstenec2", 98.70), ("prstenec2", 189.50), ("prstenec2", 272.20), ("prstenec4", 103.95)}
 DOUBTED_AS = "s"
