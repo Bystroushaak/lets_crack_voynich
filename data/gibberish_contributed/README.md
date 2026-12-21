@@ -1,0 +1,54 @@
+# Contributed nonsense texts
+
+Hand-written texts invented to look like writing but meant to have no meaning,
+given to this project by their writers. They complement the 38 study texts in
+[`../gibberish/`](../gibberish/README.md) and are kept apart from them, so that
+folder stays identical to the published dataset.
+
+## File format
+
+Each file is UTF-8 plain text. It starts with header lines that begin with `#`
+and give the source, so the credit travels with the file:
+
+```
+# author: <name the writer wants to be credited under>
+# date: <YYYY-MM-DD when it was written>
+# source: <how it was written and transcribed>
+# script: <Latin letters / invented symbols / ...>
+# knows the Voynich manuscript: <yes / no>
+```
+
+One empty line follows the header, then the text with its original line
+breaks. Capital letters are kept as written; crossed-out letters are left out.
+Tools must skip the leading `#` lines before counting words.
+
+## How to contribute
+
+Write about a page or more by hand, inventing text that looks like writing but
+means nothing; any script is fine. Do not look at other texts while writing.
+Send a photo of each page together with:
+
+- the name you want to be credited under (or "anonymous");
+- whether you know the Voynich manuscript;
+- your consent to publish the text in this public repository.
+
+The transcription keeps your line breaks and is sent back to you to check.
+
+## Files
+
+| File | Writer | Script | Words |
+| --- | --- | --- | ---: |
+| `remotefox_01_latin.txt` | RemoteFox | Latin letters | 208 |
+| `remotefox_02_symbols.txt` | RemoteFox | invented symbols | 24 |
+
+A writer who knows the manuscript belongs with the study's `Experimenter`
+group, not with its naive volunteers.
+
+## Key for `remotefox_02_symbols.txt`
+
+The writer gave no key. Each invented shape was given one Latin letter for
+counting: triangle `D`, upturned T `T`, ampersand-like loop `G`, circle `O`,
+plain stroke `I`, dotted stroke `J`, question-mark hook `Q`, `Z`-shaped hook
+`Z`, exclamation mark `X`, `E` `E`, `7` `S`, bow-tie box `B`, right-pointing
+triangle `P`, right angle `L`. The letters carry no sound value. Telling `Q`
+from `Z` and `I` from `J` in the photograph is uncertain.
