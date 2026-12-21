@@ -1,16 +1,25 @@
+# Parameter-Free Minimal Prefix-Free (`1–4` Sign) Reversible Pink-Pointer Machine on Physical `f57v` (I623)
+
 ```toml
-[meta]
-code = "I623"
-date = "2026-12-21"
-status = "refuted"
-seed = 20261221
-pre_registered = "plan.md (b184f9e7)"
-box_wheel = "box.wheel.angle_rings.load() (A=3600 exact 0.1-deg centers, pink v pointers)"
+datum = "2026-12-21"
+jmeno = "pointer_turn_prefix_free"
+rodina = "neon"
+co = "Directly calls box.wheel.angle_rings.load() (exact scanned 0.1-deg glyph centers on Rings 1-4, A=3600, Ring-2 4x17 letter middles, pink v pointers at 329.7/65.1/155.0/235.5 deg) to evaluate the exact, parameter-free minimal prefix-free (1-4 sign, instantaneously decodable without spaces) reversible pink-pointer machine uniquely determined by physical f57v across all L=4-reversible (schedule, h) settings in 28,800 x 2 directions on R1x4 (1,1,1,1), R3x4 (3,3,3,3), R1_R3_alt (1,3,1,3), and R1_R1_R3_R4 (1,1,3,4) at Delta=0, out-of-sample (odd->even folios) on ZL_B and IT_B Currier B prose vs 50x DEALT_MATCHED, 50x PERTURBED_CROSS, 20x within-line word-order shuffles, and calibrated positive control PLANT_PF_REV (8x1,000 spaceless RT)."
+otazka = "Does variable-length minimal prefix-free (1-4 sign) reversible pink-pointer copying uniquely determined by physical f57v read continuous Currier B consecutive 2-word pairs and whole lines above length-matched dealt rings, perturbed crosses, and within-line word-order shuffles at Delta=0?"
+mira = "Odd-selected held-out even_2word_pf (exact boundary-aligned deterministic decoding of consecutive 2-word pairs without spaces), 20x within-line word-order rank (even_2word_ord, plus 5 spot-checked PERTURBED_CROSS draws on R1x4 and R1_R3_alt), even_run_pf (complete held-out runs), even_word_pf, core word admissibility, and mean_k on ZL_B and IT_B vs 50x DEALT_MATCHED and 50x PERTURBED_CROSS."
+nula = "50x DEALT_MATCHED (length-matched item permutations per ring keeping exact scanned 0.1-deg sign middles fixed) and 50x PERTURBED_CROSS (real f57v rings with 4 uniform random arm angles), each with full exact odd_2word_pf refitting across all unique minimal prefix-free 4-tables; plus 20x within-line word-order shuffles and calibrated positive control PLANT_PF_REV (8x1,000 spaceless round-trip)."
+kontrola = "100% blind pre-registration (plan.md committed before code @ b184f9e7, seed 20261221); zero parameter deviations. Directly calls box.wheel.angle_rings.load(). Built-in startup sanity checks passed 100%: (1) L=4 reversible counts reproduced I622 identically (R1x4 19,156, R3x4 177, R1_R3_alt 1,259, R1_R1_R3_R4 97); (2) 64-table uint64 bitpacked prefix-free DP matched the deterministic scalar decoder 100% on 500 pairs x 70 tables (best=126). Calibrated positive control PLANT_PF_REV (R1_R3_alt fixed/0/d=+1/h=1.8 deg, mean_k=1.662, RT=8x1,000 spaceless) passed every gate: exact blind recovery of the planted setting, even_2word_pf=967/2,040 (47.40%, 20/20 word-order vs 533.2, 50/50 DEALT_MATCHED mean 225.2, 50/50 PERTURBED_CROSS mean 215.5), and even_run_pf=363/500 (50/50 dealt mean 2.3, 50/50 pert mean 2.9). ZL and IT are two transcriptions of the same sites (transcription independence, not independent replication). Limits: tests parameter-free minimal prefix-free (1-4 sign) clockwise copies at Delta=0 without silent gaps, word resets, hand-adjusted lengths, item-bounded (to_end) reading, or dynamic per-word/line Delta turns."
+skript = "data/results/2026-12-21_pointer_turn_prefix_free/pointer_turn_prefix_free.py"
+verdikt = "refuted"
+vysledek = "Pre-registered H_prefix_free_rev is cleanly refuted (0/4 real configs pass; PLANT_PF_REV passes 50/50 on both nulls for 2-word pairs and whole runs with 363/500 runs and 20/20 word order). Variable-length minimal prefix-free copying removes fixed-width word-length misalignment and lifts R1x4 held-out consecutive 2-word decoding from 3.61% (I622 L=3) to 15.97% (1,653/10,348 ZL_B; follow/1/d=-1/h=310.9 deg, mean_k=2.015; admitting 5/6 core words qokee/qokeedy/chedy/qokaiin/daiin and 6,216 isolated words) with candidate-count symmetry at L=4 saturation (19,156 real vs I622 dealt median 19,188.5), yet null wheels gain equally: R1x4 33/50 DEALT_MATCHED (mean 1,582.8) and exact median 25/50 PERTURBED_CROSS (mean 1,692.5; IT_B 1,521 33/50 & 25/50), R1_R3_alt 1,341 (12.96%, 34/50 dealt, 35-36/50 pert), R3x4 973 (9.40%, 19/50, 24/50), and R1_R1_R3_R4 684 (6.61%, 10-13/50, 11-12/50). Complete held-out runs stay at 2-6/1,216 (0.16-0.49%), and the 20/20 within-line word-order excess (+81.0 on R1x4 and R1_R3_alt) is matched or exceeded by spot-5 perturbed crosses (R1x4 3/5 above +81.0 up to +199; R1_R3_alt 4/5 at 20/20 up to +107) via Currier B's 1-step seam (-y qo-)."
+fakta = ["I623"]
+skripty = ["data/results/2026-12-21_pointer_turn_prefix_free/pointer_turn_prefix_free.py"]
+soubory = ["plan.md", "prefix_free_currier_b.tsv"]
+data_v_gitu = true
+vyplneno = "21 Dec 2026"
 ```
 
-# Parameter-Free Minimal Prefix-Free (`1–4` Sign) Reversible Pink-Pointer Machine on Physical `f57v` (`I623`)
-
-Directly calls `box.wheel.angle_rings.load()` (`A = 3,600` exact scanned `0.1°` glyph centers on Rings 1–4, exact Ring-2 `4 × 17` letter middles, exact pink `v` pointers `PINK = (3297, 651, 1550, 2355)`). 100% blind pre-registration ([plan.md](plan.md) committed before code at `b184f9e7`, zero parameter deviations).
+Pre-registered blindly in [plan.md](plan.md) (`b184f9e7`, seed `20261221`) before writing [pointer_turn_prefix_free.py](pointer_turn_prefix_free.py) and executed with zero parameter deviations. **Directly calls `box.wheel.angle_rings.load()`** (`A = 3,600` exact scanned `0.1°` glyph centers on Rings 1–4, Ring-2 `4 × 17` letter middles, and exact pink `v` pointers `PINK = (3297, 651, 1550, 2355)`). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).
 
 ## 1. Question
 
