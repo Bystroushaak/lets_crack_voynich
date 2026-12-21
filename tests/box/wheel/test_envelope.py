@@ -259,9 +259,9 @@ def test_bench_mode_reproduces_the_catalogue_of_1_november() -> None:
     pieces = envelope.index("bench")
     words = [word for page in envelope.PAGES for word in envelope.catalog(page, "bench").words()]
 
-    assert (len(pieces), sum(map(len, pieces.values()))) == (599, 1480)  # 598 before ring 4's 171 read @1171; (5 Nov)
+    assert (len(pieces), sum(map(len, pieces.values()))) == (602, 1480)  # 599 before ring 3's `kedar` read `tedar` (21 Dec)
     assert len(words) == 1135
     assert sum(len(word.variants) for word in words) == 4286  # 4300 before his `_` in braces read as "defined" (2 Nov)
-    assert sum(word.count() for word in words) == 408258
+    assert sum(word.count() for word in words) == 408744
     fewest = Counter(word.fewest() for word in words)
-    assert fewest == {1: 270, 2: 583, 3: 244, 4: 31, 5: 6, 6: 1}
+    assert fewest == {1: 270, 2: 584, 3: 243, 4: 31, 5: 6, 6: 1}

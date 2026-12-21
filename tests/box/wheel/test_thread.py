@@ -98,7 +98,7 @@ def test_i290_line_walks_in_few_positions(paper) -> None:
 
 @pytest.mark.parametrize("line,clicks,one", [
     (1, 24.3, ["okal", "okedy", "okedy"]),
-    (4, 8.7, ["qokeeody", "qokar", "sheky", "qokeeody", "okedy"]),
+    (4, 9.5, ["qokeeody", "qokar", "sheky", "qokeeody", "okedy"]),
 ])
 def test_agrees_with_the_prototype_at_minus_24(paper, line, clicks, one) -> None:
     words = paper[line]
@@ -194,8 +194,8 @@ def test_four_discs_are_a_default_grouping_and_nothing_is_cut_silently() -> None
         return sum(len(thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=groupings)) for v in variants)
 
     assert thread.BASIC in thread.GROUPINGS
-    assert count("okal", (thread.BASIC,)) == count("okal", thread.GROUPINGS) == 13838
-    assert count("ltsholy", thread.GROUPINGS) == 1003
+    assert count("okal", (thread.BASIC,)) == count("okal", thread.GROUPINGS) == 12845
+    assert count("ltsholy", thread.GROUPINGS) == 1044
     assert count("ykchdy", ("12|34", *thread.TWO_TURN_GROUPINGS)) == 0
     assert count("ykchdy", thread.GROUPINGS) == 656
     assert count("sholfosdaiin", thread.GROUPINGS) == 0
@@ -284,13 +284,14 @@ def test_row_singles_keep_the_greedy_ties_whose_single_letters_are_row_signs(pap
     assert all(spot.ring != 2 for c in kept for spot in c.spots if len(spot.letters) > 1)
 
 
-def test_row_singles_pin_the_row_in_qokeedy_and_crack_kodary(paper) -> None:
+def test_row_singles_pin_the_row_in_qokedy_and_crack_kodary_and_qokeedy(paper) -> None:
     def kept(word: str) -> list[thread.Composition]:
         found = next(w for line in paper for w in line if w.written == word)
         return readers.greedy(envelope.decompose(found).variants, thread.LEFT, ties=readers.ROW_SINGLES)
 
-    assert kept("qokeedy") and all(c.basic[1] is not None for c in kept("qokeedy"))
+    assert kept("qokedy") and all(c.basic[1] is not None for c in kept("qokedy"))
     assert kept("kodary") == []
+    assert kept("qokeedy") == []  # q + okee + dy, and q is no sign of the row; `ke` began an item only in the misread `kedar`
 
 
 def test_a_thread_through_the_middle_of_the_arc_of_any_piece_cuts_that_piece() -> None:

@@ -22,7 +22,7 @@ Part 1  WHEEL (the main measure). Every contiguous stretch of units of every ite
 Part 2  TEXT, fixed canonical reading per word: merging (tokens whose written type reads the same as another written
         type), seam (I(last unit; first unit of the next word) in a line, minus words permuted within the page),
         word build (I(unit; place in word) / H(unit), minus units shuffled within the word), and the row of
-        ring 3 (count of e in ofchey shes okeeod lkeeol dkedar aros and chedaiin chety deeodal tchor kedar dal,
+        ring 3 (count of e in ofchey shes okeeod lkeeol dkedar aros and chedaiin chety deeodal tchor tedar dal,
         pokus 27 hypothesis 6: 3 3 2 2 1 0 twice).
 Part 3  CHECK for part 1: Latin written by the wheel (key letter -> item cell of rings 1, 3, 4, word driver +1 turn,
         an edit per machine: whole, first2, last2, half1, half2), the shape of the five pages, foreign units F 0.3
@@ -109,7 +109,7 @@ UNIT_EVA = re.compile(r"@\d+;|ai*[nr]|a[lm]|c[ktpf]h|ch|sh|i+|.")
 A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
 BENCH_SIGN = re.compile(r"c[ktpf]h?|ch|sh")
 SINGLE_EVA = {"c": ("e",), "g": ("m",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("an",)}
-RING3_ROWS = (("ofchey", "shes", "okeeod", "lkeeol", "dkedar", "aros"), ("chedaiin", "chety", "deeodal", "tchor", "kedar", "dal"))
+RING3_ROWS = (("ofchey", "shes", "okeeod", "lkeeol", "dkedar", "aros"), ("chedaiin", "chety", "deeodal", "tchor", "tedar", "dal"))
 EDITS = ("whole", "first2", "last2", "half1", "half2")
 SKIP_NOTES = ("popisek", "znak ve sloupci")
 

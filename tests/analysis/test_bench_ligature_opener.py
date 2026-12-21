@@ -68,7 +68,7 @@ def test_ring_2_holds_no_run_the_measure_reads() -> None:
 def test_planted_scribes_write_what_their_explanation_says() -> None:
     items = blo.wheel_items(ROW)
     pieces = blo.pieces_of(items)
-    shapes = [(5, 1, gallows) for gallows in "ktpf" for _ in range(30)]
+    shapes = [(5, 1, gallows) for gallows in "ktpf" for _ in range(120)]
 
     shares = {
         mechanism: blo.measure(
