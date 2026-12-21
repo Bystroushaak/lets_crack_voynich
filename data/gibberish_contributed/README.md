@@ -1,6 +1,6 @@
 # Contributed nonsense texts
 
-Hand-written texts invented to look like writing but meant to have no meaning,
+Texts invented to look like writing but meant to have no meaning,
 given to this project by their writers. They complement the 38 study texts in
 [`../gibberish/`](../gibberish/README.md) and are kept apart from them, so that
 folder stays identical to the published dataset.
@@ -15,7 +15,8 @@ and give the source, so the credit travels with the file:
 # date: <YYYY-MM-DD when it was written>
 # source: <how it was written and transcribed>
 # script: <Latin letters / invented symbols / ...>
-# knows the Voynich manuscript: <yes / no>
+# knows the Voynich manuscript: <yes / no / in the writer's words>
+# note: <optional, anything else the writer said about it>
 ```
 
 One empty line follows the header, then the text with its original line
@@ -24,9 +25,10 @@ Tools must skip the leading `#` lines before counting words.
 
 ## How to contribute
 
-Write about a page or more by hand, inventing text that looks like writing but
+Write about a page or more, preferably by hand, inventing text that looks like writing but
 means nothing; any script is fine. Do not look at other texts while writing.
-Send a photo of each page together with:
+Typed text is welcome too if it is labelled as typed. Send a photo of each
+hand-written page, or the typed text, together with:
 
 - the name you want to be credited under (or "anonymous");
 - whether you know the Voynich manuscript;
@@ -40,6 +42,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | --- | --- | --- | ---: |
 | `remotefox_01_latin.txt` | RemoteFox | Latin letters | 208 |
 | `remotefox_02_symbols.txt` | RemoteFox | invented symbols | 24 |
+| `pasky_01_keyboard.txt` | pasky | Latin letters, typed from what he heard in his head | 151 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
