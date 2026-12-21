@@ -1,0 +1,6 @@
+config	unit	zl_sel	n_in_sched	zl_distinct_delta	zl_even_B_2w	zl_even_B_total	zl_even_B_pct	zl_shuf_mean	zl_gt_shuf	dealt_zl_mean	gt_dealt_zl	pert_zl_mean	gt_pert_zl	it_sel	it_even_B_2w	it_even_B_pct	it_shuf_mean	it_gt_shuf	gt_dealt_it	gt_pert_it
+R1_R3_alt	folio	follow/1/d=-1/h=284.0	16	5	101	5079	1.99	97.2	15/20	104.5	22/50	111.7	20/50	follow/1/d=-1/h=284.0	89	1.79	80.5	18/20	25/50	20/50
+R1_R3_alt	paragraph	follow/1/d=-1/h=284.0	16	11	70	4716	1.48	70.9	6/20	100.9	4/50	113.0	0/50	follow/0/d=1/h=186.8	53	1.15	53.0	0/20	4/50	0/50
+R1_R3_pair	folio	follow/0/d=-1/h=280.2	2	2	115	5079	2.26	106.2	20/20	103.9	34/50	99.6	41/50	follow/0/d=-1/h=280.2	96	1.93	90.0	19/20	32/50	38/50
+R1_R3_pair	paragraph	fixed/1/d=1/h=278.9	1	1	105	4716	2.23	105.0	0/20	110.8	19/50	101.5	29/50	fixed/1/d=1/h=278.9	92	2.00	92.0	0/20	27/50	33/50
+PLANT_FOLIO_DELTA(R1_R3_alt)	folio	fixed/0/d=1/h=1.5|exact=True	49	19	312	617	50.57	138.2	20/20	22.9	50/50	55.1	50/50	-	-	-	-	-	-	-
