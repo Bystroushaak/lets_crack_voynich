@@ -144,7 +144,7 @@ The `+21 pp` (`ok_prose_rest`) and `+14 pp` (`y_prose`) spikes are **not** carri
 
 ### 5.2 Peak Width Profile `ex_ty(Δ)` for `Δ = -10°..+10°` (`drawn_zero_peak_width.tsv`)
 
-Physical redrawing tolerance check (half a row place ≈ `±2.6°`, RemoteFox 25 Nov 2026): the `ok-`/`k-` peak is a **`~6°`-wide plateau (`-3°` to `+3°`, FWHM `≈ 5–6°`)** that comfortably survives `±2.6°` redrawing error; `y_prose` is slightly asymmetric, centered at `-1°` (`359°`, FWHM `≈ 4–5°`, strong from `-4°` to `0°`, dropping faster on `+1°..+2°`).
+Physical redrawing tolerance check (half a row place ≈ `±2.6°`, RemoteFox 25 Nov 2026): the `ok-`/`k-` peak is a **`~6°`-wide plateau (`-3°` to `+3°`, FWHM `≈ 5–6°`)** that comfortably survives `±2.6°` redrawing error; `y_prose` is slightly asymmetric, centered at `-1°` (`359°`, FWHM `≈ 4–5°`, strong from `-4°` to `0°`, dropping faster on `+1°..+2°`). Note also that on drawn `f57v`, `0°` is **not** the only prominent peak for `ok-` remainders: a secondary peak sits near one quarter-turn away at **`81°`** (`ok_prose_rest`: `+17.95` `ZL` / `+17.89` `IT` vs `+20.98/+20.09` at `0°`, with `80°–82°` in the top 6 angles; `ok_lbl_rest`: `81°` and `278°` at `+20.85` `ZL` / `+21.69` `IT`; `k_prose` `IT` peaks at `81°` `+15.41` vs `+13.71` at `0°`). Full null-wheel angle curves were not saved to disk, so how often dealt wheels show two peaks of this height was not measured.
 
 | Class (`ZL` / `IT`) | `-6°` | `-4°` | `-3°` | `-2°` | `-1°` | **`0°`** | `+1°` | `+2°` | `+3°` | `+4°` | `+6°` |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
