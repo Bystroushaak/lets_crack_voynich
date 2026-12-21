@@ -83,7 +83,7 @@ Bijective 17-unit substitution in State 0 and State 1 (top-17 EVA units cover `9
 
 Using `box.wheel.Wheel(discs="12|34")` over `36` coarse `10°` relative phase bins (`±15°` window, `R1/R2` piece + `R3/R4` piece of `len >= 2`), selecting `(Delta_0, Delta_1)` on `odd` folios and scoring strictly out-of-sample on `even` folios against `100× box.wheel.dealt_items.dealt_rings(..., matched=True)` and `100× STATE_RAND_STICKY`.
 
-**Phase sign convention:** `Delta = (mid_deg(R34) - mid_deg(R12)) mod 360`. Under `box.wheel.Wheel(discs="12|34")`, `R1:qokar` (`222.30°–231.45°`, `mid = 226.88°`) + `R4:oteeody` (`248.85°–269.00°`, `mid = 258.93°`, composing `qokeeody` and `qokeody`) sits at `Delta = +32.05°` (bins `20°`, `30°`, `40°` under `±15°`), which is the exact opposite sign of turning inner disc `34` backward by `-32.05°` (`327.95°`, bin `33` = `330°` in `I611`):
+**Phase sign convention:** `Delta = (mid_deg(R34) - mid_deg(R12)) mod 360`. Under `box.wheel.Wheel(discs="12|34")`, `R1:qokar` (`222.30°–231.45°`, `mid = 226.88°`) + `R4:oteeody` (`248.85°–269.00°`, `mid = 258.93°`, composing `qokeeody` and `qokeody` as in `I290`) sits at `Delta = +32.05°` (bins `20°`, `30°`, `40°` under `±15°`), which is the opposite sign of turning inner disc `34` backward by `-32.05°` (`327.95°`); note that `I611`'s `bin 33` (`330°`) uses the same `R34 - R12` sign convention and is a mirror phase pairing different normalized-stem items (e.g. `sher + oteeody` at `326.5°`):
 
 | Dataset | State mode | `odd` `(D0, D1)` | `even cov_2angle` (`1angle`) | `gain_vs_1angle` | `> dealt cov2` | `> dealt gain` (`mean`) | `> rand gain` | `> dealt ring L1` | `> dealt quad L1` |
 | --- | --- | --- | --- | ---: | --- | --- | --- | --- | --- |
