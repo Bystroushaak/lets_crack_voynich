@@ -4,7 +4,7 @@ Pre-registered before writing code in this directory.
 
 ## 1. Motivation and Relation to `I609` and `I290`
 
-`I609` showed that only `~14%` of gallows-prefix entropy (`{qo-, o-, BARE}`) is explained by the preceding word (`59–61%` accuracy), leaving `~86%` either in the plaintext message itself or in a state not visible on the preceding word. That connects directly to RemoteFox's hypothesis of 4 Dec ("the wheel supplies a carrier stem, the message sits in its modification") and the `I290` single-line example (`f66r.5`: `qokeeody qokeody qokeody qokar` from one `12|34` wheel position). Meanwhile, `I609` Test 2A omitted `35–39%` of manuscript characters absent from Ring 2 (`a, q, c, h, i, n`), and `WM15B` used a fixed 2-slot table covering only `39.7%` of `ZL_B`.
+`I609` showed that only `~14%` of gallows-prefix entropy (`{qo-, o-, BARE}`) is explained by the preceding word (`59–61%` accuracy), leaving `~86%` either in the plaintext message itself or in a state not visible on the preceding word. That connects directly to a summary he confirmed on 4 Dec: the wheel supplies a carrier stem and the message sits in its modification, and to the `I290` single-line example (`f66r.5`: `qokeeody qokeody qokeody qokar` from one `12|34` wheel position). Meanwhile, `I609` Test 2A omitted `35–39%` of manuscript characters absent from Ring 2 (`a, q, c, h, i, n`), and `WM15B` used a fixed 2-slot table covering only `39.7%` of `ZL_B`.
 
 ## 2. Three Linked Parts (Every Test Verified on Its Own Positive Planted Control)
 
