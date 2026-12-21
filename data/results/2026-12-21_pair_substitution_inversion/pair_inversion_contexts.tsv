@@ -1,0 +1,23 @@
+source	ring	item	L	pair	R	oe	obs	exp	repl_tot	top1_share	top3_replacements
+ZL_FULL	1	soeos	s	o+e	o+s	0.1206	430	3568.5	7	0.571	Ø:4; ch+e:1; ch:1
+ZL_FULL	1	soefchees	s	o+e	f+ch+e+e+s	0.1206	430	3568.5	0	0.000	
+ZL_FULL	1	defo		d+e	f+o	0.0759	139	1837.5	2	0.500	ch+o:1; al:1
+ZL_FULL	1	rkedam		r+k	e+d+am	0.0542	12	230.0	23	0.261	ch:6; o+t:4; o+k:3
+ZL_FULL	1	dkals		d+k	al+s	0.0329	29	897.3	25	0.360	d:9; Ø:5; ch:2
+ZL_FULL	1	pchchy	p	ch+ch	y	0.0212	17	825.3	34	0.294	ch+d:10; ch+e:8; Ø:3
+ZL_FULL	1	karody	k	ar+o	d+y	0.2215	131	593.2	215	0.288	e+e:62; e:47; ch+e:22
+ZL_FULL	1	shkeal		sh+k	e+al	0.1571	48	308.1	90	0.333	ch:30; sh:18; o+k:14
+ZL_FULL	1	dydas	d	y+d	a+s	0.1190	188	1583.9	4	0.750	Ø:3; o+l:1
+ZL_FULL	3	dkedar		d+k	e+d+ar	0.0329	29	897.3	113	0.301	ch:34; o+t:13; p+ch:11
+ZL_FULL	3	deeodal		d+e	e+o+d+al	0.0759	139	1837.5	34	0.206	ch:7; o+t:6; sh:4
+IT_FULL	1	soeos	s	o+e	o+s	0.1205	423	3514.9	9	0.778	Ø:7; ch+e:1; ch:1
+IT_FULL	1	soefchees	s	o+e	f+ch+e+e+s	0.1205	423	3514.9	0	0.000	
+IT_FULL	1	defo		d+e	f+o	0.0735	131	1788.8	1	1.000	al:1
+IT_FULL	1	rkedam		r+k	e+d+am	0.0734	17	237.8	21	0.286	ch:6; o+k:3; o+t:3
+IT_FULL	1	dkals		d+k	al+s	0.0359	31	878.0	21	0.286	d:6; Ø:4; ch:2
+IT_FULL	1	pchchy	p	ch+ch	y	0.0212	17	823.3	36	0.333	ch+e:12; ch+d:11; ch:2
+IT_FULL	1	karody	k	ar+o	d+y	0.2211	123	558.1	214	0.248	e+e:53; e:44; e+o:22
+IT_FULL	1	shkeal		sh+k	e+al	0.1750	53	305.2	85	0.353	ch:30; sh:19; o+k:12
+IT_FULL	1	dydas	d	y+d	a+s	0.1208	187	1552.1	7	0.571	Ø:4; al:1; ch+d:1
+IT_FULL	3	dkedar		d+k	e+d+ar	0.0359	31	878.0	102	0.294	ch:30; p+ch:11; o+t:11
+IT_FULL	3	deeodal		d+e	e+o+d+al	0.0735	131	1788.8	33	0.212	ch:7; o+t:6; sh:4
