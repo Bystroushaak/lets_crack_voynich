@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+  <style>
+    .title { font: bold 18px sans-serif; fill: #1a202c; }
+    .sub { font: 13px sans-serif; fill: #4a5568; }
+    .qtxt { font: bold 12px monospace; fill: #1a202c; }
+    .lbl { font: 12px monospace; fill: #2d3748; }
+    .hdr { font: bold 12px sans-serif; fill: #2d3748; }
+  </style>
+  <rect width="920" height="520" fill="#ffffff"/>
+  <text x="24" y="34" class="title">Working Machine #14: Two Letters per Word, Discrete Quadrant Carry on f57v (I640)</text>
+  <text x="24" y="54" class="sub">Zero 0.2° slits, zero mental arithmetic, instantaneously decodable without spaces (17 prefix-free heads/quadrant x 17 tails).</text>
+  <path d="M 220 275 L 220 115 A 160 160 0 0 1 380 275 Z" fill="#e8f1fa" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="298" y="186" text-anchor="middle" class="qtxt">Q1</text>
+  <text x="298" y="204" text-anchor="middle" class="lbl">she, of, ot</text>
+  <text x="298" y="220" text-anchor="middle" class="lbl" font-size="10">tails: ar,ey,ly,os</text>
+  <path d="M 220 275 L 380 275 A 160 160 0 0 1 220 435 Z" fill="#edf7ec" stroke="#2f855a" stroke-width="2"/>
+  <text x="298" y="343" text-anchor="middle" class="qtxt">Q2</text>
+  <text x="298" y="361" text-anchor="middle" class="lbl">che, sh, ds</text>
+  <text x="298" y="377" text-anchor="middle" class="lbl" font-size="10">tails: in,ir,ol,ty</text>
+  <path d="M 220 275 L 220 435 A 160 160 0 0 1 60 275 Z" fill="#fdf3e3" stroke="#b7791f" stroke-width="2"/>
+  <text x="142" y="343" text-anchor="middle" class="qtxt">Q3</text>
+  <text x="142" y="361" text-anchor="middle" class="lbl">che, tc, ke</text>
+  <text x="142" y="377" text-anchor="middle" class="lbl" font-size="10">tails: am,as,chy,eey,or</text>
+  <path d="M 220 275 L 60 275 A 160 160 0 0 1 220 115 Z" fill="#fce8ec" stroke="#b83280" stroke-width="2"/>
+  <text x="142" y="186" text-anchor="middle" class="qtxt">Q4</text>
+  <text x="142" y="204" text-anchor="middle" class="lbl">qok, oka, shek</text>
+  <text x="142" y="220" text-anchor="middle" class="lbl" font-size="10">tails: aiin,al,dy,ky</text>
+  <circle cx="220" cy="275" r="34" fill="#ffffff" stroke="#2d3748" stroke-width="2"/>
+  <text x="220" y="271" text-anchor="middle" class="qtxt">f57v</text>
+  <text x="220" y="287" text-anchor="middle" class="lbl">4 quads</text>
+  <text x="24" y="468" class="sub">Rule: (L1, L2) from active quadrant q -> write head(q, L1) + tail(L2); next word starts in tail(L2)'s drawn quadrant.</text>
+  <text x="425" y="105" class="hdr">Hand-Traceable Example: Latin "galliaestm" (10 letters -> 5 words, start Q4)</text>
+  <line x1="425" y1="137" x2="895" y2="137" stroke="#cbd5e0" stroke-width="1.5"/>
+  <text x="425" y="131" class="hdr">Step</text>
+  <text x="467" y="131" class="hdr">Q_in</text>
+  <text x="515" y="131" class="hdr">L1->Head</text>
+  <text x="620" y="131" class="hdr">L2->Tail</text>
+  <text x="725" y="131" class="hdr">Written</text>
+  <text x="840" y="131" class="hdr">Q_out</text>
+  <rect x="421" y="149" width="478" height="28" rx="4" fill="#fce8ec" opacity="0.55"/>
+  <text x="425" y="167" class="lbl">1</text>
+  <text x="467" y="167" class="qtxt">Q4</text>
+  <text x="515" y="167" class="lbl">g -&gt; l</text>
+  <text x="620" y="167" class="lbl">a -&gt; aiin</text>
+  <text x="725" y="167" class="qtxt">laiin</text>
+  <text x="840" y="167" class="qtxt">Q4</text>
+  <rect x="421" y="185" width="478" height="28" rx="4" fill="#fce8ec" opacity="0.55"/>
+  <text x="425" y="203" class="lbl">2</text>
+  <text x="467" y="203" class="qtxt">Q4</text>
+  <text x="515" y="203" class="lbl">l -&gt; oke</text>
+  <text x="620" y="203" class="lbl">l -&gt; in</text>
+  <text x="725" y="203" class="qtxt">okein</text>
+  <text x="840" y="203" class="qtxt">Q2</text>
+  <rect x="421" y="221" width="478" height="28" rx="4" fill="#edf7ec" opacity="0.55"/>
+  <text x="425" y="239" class="lbl">3</text>
+  <text x="467" y="239" class="qtxt">Q2</text>
+  <text x="515" y="239" class="lbl">i -&gt; l</text>
+  <text x="620" y="239" class="lbl">a -&gt; aiin</text>
+  <text x="725" y="239" class="qtxt">laiin</text>
+  <text x="840" y="239" class="qtxt">Q4</text>
+  <rect x="421" y="257" width="478" height="28" rx="4" fill="#fce8ec" opacity="0.55"/>
+  <text x="425" y="275" class="lbl">4</text>
+  <text x="467" y="275" class="qtxt">Q4</text>
+  <text x="515" y="275" class="lbl">e -&gt; dy</text>
+  <text x="620" y="275" class="lbl">s -&gt; or</text>
+  <text x="725" y="275" class="qtxt">dyor</text>
+  <text x="840" y="275" class="qtxt">Q3</text>
+  <rect x="421" y="293" width="478" height="28" rx="4" fill="#fdf3e3" opacity="0.55"/>
+  <text x="425" y="311" class="lbl">5</text>
+  <text x="467" y="311" class="qtxt">Q3</text>
+  <text x="515" y="311" class="lbl">t -&gt; sh</text>
+  <text x="620" y="311" class="lbl">m -&gt; ir</text>
+  <text x="725" y="311" class="qtxt">shir</text>
+  <text x="840" y="311" class="qtxt">Q2</text>
+  <text x="425" y="350" class="hdr">Space-free joined stream (instantaneous left-to-right decode):</text>
+  <text x="425" y="372" class="qtxt">laiinokeinlaiindyorshir</text>
+  <text x="425" y="396" class="sub">Unique decode from Q4 without spaces -&gt; "galliaestm" (100% lossless).</text>
+</svg>

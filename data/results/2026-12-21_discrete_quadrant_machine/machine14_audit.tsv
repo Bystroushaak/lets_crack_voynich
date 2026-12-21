@@ -1,0 +1,8 @@
+dataset	n_words	n_types	word_hits	word_pct	adj_pairs	pair_carry_hits	pair_carry_pct	longest_carry_run	mean_word_len	word_entropy_b
+CAESAR_LATIN_5000W	5000	579	5000	100.00	4999	4999	100.00	5000	4.78	8.55
+ZL_f58rv	753	459	184	24.44	673	20	2.97	3	4.94	8.36
+ZL_Currier_B	22333	4767	5905	26.44	19934	653	3.28	4	5.09	9.82
+ZL_Currier_A	11194	3277	2281	20.38	9663	211	2.18	3	4.79	9.79
+IT_f58rv	732	467	178	24.32	652	19	2.91	3	5.08	8.46
+IT_Currier_B	21979	4723	5914	26.91	19592	668	3.41	4	5.16	9.86
+IT_Currier_A	10991	3258	2256	20.53	9460	217	2.29	3	4.88	9.81
