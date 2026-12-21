@@ -102,7 +102,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** Measurement of 15 Nov (I335, solver without a program, wheel `12|3|4`): the form of l. 5, the beginning of one item before the mark and the end of another after the mark, is also had on his four pages by other words with few ways (`shckheody`, `qoteeod`, `qokeol`, `qokchey`, `qotcho`, `chokeey`, `cheeky`, `pchof`, `sharam`, `ofaram`, `odalaly`, `shekaly`); the position of the wheel is read precisely by such words. The other words with few ways are held mostly only by a free piece of one sign.
 
-![I290: qokeeody = qok (r1 qokar, left part) + eeody (r4 oteeody, right part), thread at d q4, beak of r3 and r4 at 170 q4 (−30°).](../images/loupani/qokeeody_9655533695.png)
+![I290: qokeeody = qok (r1 qokar, left part) + eeody (r4 oteeody, right part), thread at d q4, beak of r3 and r4 at 170 q4 (−30°).](../images/loupani/qokeeody_7487de564d.png)
 
 *I290: qokeeody = qok (r1 qokar, left part) + eeody (r4 oteeody, right part), thread at d q4, beak of r3 and r4 at 170 q4 (−30°).*
 
@@ -118,11 +118,11 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** The mirror of the families holds as a property of the items (I297). At the mode −43° (beak at t q4) the mirror makes `chol` = `ch` (r3 `chedaiin`, left) + `ol` (r1 `ofol`, right).
 
-![The mirror to I290: chedy = che (r3 chedaiin, left part) + dy (r1 dshdy, right part); the beginning from the inner ring, the end from the outer. Turn auto.](../images/loupani/chedy_4afe4fed42.png)
+![The mirror to I290: chedy = che (r3 chedaiin, left part) + dy (r1 dshdy, right part); the beginning from the inner ring, the end from the outer. Turn auto.](../images/loupani/chedy_11bbe49452.png)
 
 *The mirror to I290: chedy = che (r3 chedaiin, left part) + dy (r1 dshdy, right part); the beginning from the inner ring, the end from the outer. Turn auto.*
 
-![chol with the beak at t q4 (−41.6°, Opus K5): ch (r3 chedaiin, left) + ol (r1 ofol, right).](../images/loupani/chol_e04c98a028.png)
+![chol with the beak at t q4 (−41.6°, Opus K5): ch (r3 chedaiin, left) + ol (r1 ofol, right).](../images/loupani/chol_f97ecff6cb.png)
 
 *chol with the beak at t q4 (−41.6°, Opus K5): ch (r3 chedaiin, left) + ol (r1 ofol, right).*
 
@@ -140,7 +140,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** To drawing K8: with `qokeeody` the glyph `e` under the thread on r4 is copied, with `qokeody` it stays up. A question for the rule of choice (L16): what on the wheel decided it?
 
-![Babble on one thread: qokeeody (in red) and qokeody (in blue) take the same items, they differ only in whether the e under the thread on r4 is copied (dashed box).](../images/loupani/qokeeody_qokeody_241cf27fa4.png)
+![Babble on one thread: qokeeody (in red) and qokeody (in blue) take the same items, they differ only in whether the e under the thread on r4 is copied (dashed box).](../images/loupani/qokeeody_qokeody_16a7099c99.png)
 
 *Babble on one thread: qokeeody (in red) and qokeody (in blue) take the same items, they differ only in whether the e under the thread on r4 is copied (dashed box).*
 
@@ -180,7 +180,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** Weak, on the edge of chance (51 of 207 pages against a null maximum of 48; I298 ⚠).
 
-![The mode with the beak at 170 q3 (−113°): shedy = she (r4 sheky, left) + dy (r1 dshdy, right).](../images/loupani/shedy_6f2458d589.png)
+![The mode with the beak at 170 q3 (−113°): shedy = she (r4 sheky, left) + dy (r1 dshdy, right).](../images/loupani/shedy_cc2eb1c269.png)
 
 *The mode with the beak at 170 q3 (−113°): shedy = she (r4 sheky, left) + dy (r1 dshdy, right).*
 
@@ -206,7 +206,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** Single signs as pieces are mostly the sign of the row under the thread (ring 2).
 
-![One sign from the row under the thread (Opus K6): axor = a (r1) + x (row, the thread points at x q3) + or (r3 tchor, right).](../images/loupani/axor_472555da4b.png)
+![One sign from the row under the thread (Opus K6): axor = a (r1) + x (row, the thread points at x q3) + or (r3 tchor, right).](../images/loupani/axor_c3d3695609.png)
 
 *One sign from the row under the thread (Opus K6): axor = a (r1) + x (row, the thread points at x q3) + or (r3 tchor, right).*
 
@@ -220,7 +220,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** On f66r 109 pieces from inside (62 two-glyph); inside an item 7 of them lie against 5.6 expected (f58r 3 against 5.6). `inner` is only an upper bound.
 
-![shekeefy with the beak at 171 q3 at the edge toward 170 q3 (−110°, wlri, extraction listing f66r l. 21): kee cut from inside r1 okees, two positions of the thread (e q2, f/p q1).](../images/loupani/shekeefy_2d91ffef8c.png)
+![shekeefy with the beak at 171 q3 at the edge toward 170 q3 (−110°, wlri, extraction listing f66r l. 21): kee cut from inside r1 okees, two positions of the thread (e q2, f/p q1).](../images/loupani/shekeefy_11b6f04c84.png)
 
 *shekeefy with the beak at 171 q3 at the edge toward 170 q3 (−110°, wlri, extraction listing f66r l. 21): kee cut from inside r1 okees, two positions of the thread (e q2, f/p q1).*
 
@@ -236,11 +236,11 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** The controller's example `qokedy`: under `12|34` the form I290 does not work, because no item ends in `-edy`; the controller's step B omits `o` from `oteeody`. Under four discs `qokedy` does not need B (L14).
 
-![An omitted glyph under the thread: cheoal = che (r3 chedaiin) + o + al from r1 okal, the k under the thread is not copied. Turn auto.](../images/loupani/cheoal_d835bf1611.png)
+![An omitted glyph under the thread: cheoal = che (r3 chedaiin) + o + al from r1 okal, the k under the thread is not copied. Turn auto.](../images/loupani/cheoal_0c78cf31e3.png)
 
 *An omitted glyph under the thread: cheoal = che (r3 chedaiin) + o + al from r1 okal, the k under the thread is not copied. Turn auto.*
 
-![qokedy with the beak at 170 q4 (−30°; one thread and one rotating disc): the form I290 does not write it from one thread, the solver needs two positions of the thread.](../images/loupani/qokedy_25e48a5d1d.png)
+![qokedy with the beak at 170 q4 (−30°; one thread and one rotating disc): the form I290 does not write it from one thread, the solver needs two positions of the thread.](../images/loupani/qokedy_6783dbc868.png)
 
 *qokedy with the beak at 170 q4 (−30°; one thread and one rotating disc): the form I290 does not write it from one thread, the solver needs two positions of the thread.*
 
@@ -278,11 +278,11 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** Upper bound: in decompositions with the fewest positions (`12|34`) at most 118 of 287 words of f66r have two pieces from one ring (center as its own part) / 136 (center with r4), f58r 141 / 161 of 373; such words would not go from one position even with four discs. After unglueing the words (L20) the numbers drop.
 
-![qokedy under four discs from one position (Opus K7): qok (r1 qokar) + e (row) + dy (center arkaldy). Turn auto.](../images/loupani/qokedy_528d0e1ac5.png)
+![qokedy under four discs from one position (Opus K7): qok (r1 qokar) + e (row) + dy (center arkaldy). Turn auto.](../images/loupani/qokedy_4b9817d5c4.png)
 
 *qokedy under four discs from one position (Opus K7): qok (r1 qokar) + e (row) + dy (center arkaldy). Turn auto.*
 
-![lsheody under four discs (Fable A10): l (r1 dal, right) + sh (r3) + eody (r4 oteeody, right); under 12|34 it does not go from one position. Turn auto.](../images/loupani/lsheody_ac1649285a.png)
+![lsheody under four discs (Fable A10): l (r1 dal, right) + sh (r3) + eody (r4 oteeody, right); under 12|34 it does not go from one position. Turn auto.](../images/loupani/lsheody_d4a1c891f7.png)
 
 *lsheody under four discs (Fable A10): l (r1 dal, right) + sh (r3) + eody (r4 oteeody, right); under 12|34 it does not go from one position. Turn auto.*
 
@@ -296,11 +296,11 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** From Fable's examples (11:11): `ykshedy`, `ltsholy`, `lsheody` and I290 look like this, `tosheo` starts with the row, `lpchees` goes from the inside out. Under `12|34` the order of rings preferred nothing (Fable 02:32).
 
-![ykshedy from the outside in, Fable's composition: y (r1 dshdy) + k (row) + she (r3 shes) + dy (r4 oteeody). Turn auto.](../images/loupani/ykshedy_0e272eb4c7.png)
+![ykshedy from the outside in, Fable's composition: y (r1 dshdy) + k (row) + she (r3 shes) + dy (r4 oteeody). Turn auto.](../images/loupani/ykshedy_9821672614.png)
 
 *ykshedy from the outside in, Fable's composition: y (r1 dshdy) + k (row) + she (r3 shes) + dy (r4 oteeody). Turn auto.*
 
-![ykshedy, Opus's composition (K3): y (center oparairdly) + k (row) + she (r3 shes) + dy (r1 dshdy); thread over k q1 of the row, start of the row on r1 between y (yty) and s, beak of r3 at 172 q4, r4 at o q3 (thread 127°, δ r2 +146.4°, r3 +136.2°, r4 −26.9°).](../images/loupani/ykshedy_dc171f8fe8.png)
+![ykshedy, Opus's composition (K3): y (center oparairdly) + k (row) + she (r3 shes) + dy (r1 dshdy); thread over k q1 of the row, start of the row on r1 between y (yty) and s, beak of r3 at 172 q4, r4 at o q3 (thread 127°, δ r2 +146.4°, r3 +136.2°, r4 −26.9°).](../images/loupani/ykshedy_fd29ba1812.png)
 
 *ykshedy, Opus's composition (K3): y (center oparairdly) + k (row) + she (r3 shes) + dy (r1 dshdy); thread over k q1 of the row, start of the row on r1 between y (yty) and s, beak of r3 at 172 q4, r4 at o q3 (thread 127°, δ r2 +146.4°, r3 +136.2°, r4 −26.9°).*
 
@@ -330,7 +330,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** The strong form (every space is a move) directly shoots down f66r l. 5: four words with spaces stand on one position of the thread. Under `1|2|3|4` the hypothesis could be saved only by a disc that those words do not use, and that cannot be refuted. The weak form "merged pieces are always one position" failed: 0.62 against a ceiling of 1.0 and a null of 0.59 (Fable's wording 11:28). A plant is not needed here, a string from one position gives 1.0 by definition, so the power is known: with 84 strings the error is about 0.05 and the share of strings truly from one position would be visible roughly from 0.3. The form "sometimes" with a share under 0.3 is not excluded and under `1|2|3|4` this measure does not distinguish it (neighbors across a space 0.94).
 
-![A counterexample: four words of f66r l. 5 with spaces on one thread d q4 with the beak at 170 q4 (−30°), no turn between them.](../images/loupani/qokeeody_qokeody_qokeody_qokar_3c2c135ecc.png)
+![A counterexample: four words of f66r l. 5 with spaces on one thread d q4 with the beak at 170 q4 (−30°), no turn between them.](../images/loupani/qokeeody_qokeody_qokeody_qokar_6db639e4d0.png)
 
 *A counterexample: four words of f66r l. 5 with spaces on one thread d q4 with the beak at 170 q4 (−30°), no turn between them.*
 
@@ -356,15 +356,15 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Opus):** Under `1|2|3|4` all five go from one position. Under `12|34` `ltsholy` needs three positions of the thread. For `ltsholy` under four discs Fable and Opus each have a different composition (both work).
 
-![ltsholy under 12|34 with the beak between r q4 and v q4 (−76°, turn of the line in the extraction listing f66r): five pieces on three positions of the thread.](../images/loupani/ltsholy_c0722f8e1b.png)
+![ltsholy under 12|34 with the beak between r q4 and v q4 (−76°, turn of the line in the extraction listing f66r): five pieces on three positions of the thread.](../images/loupani/ltsholy_ba6412e1c9.png)
 
 *ltsholy under 12|34 with the beak between r q4 and v q4 (−76°, turn of the line in the extraction listing f66r): five pieces on three positions of the thread.*
 
-![ltsholy under four discs, Fable's composition (A12): l (r1 dal) + t (row) + sh (r3) + o (r4) + ly (center otardaly), one position of the thread. Turn auto.](../images/loupani/ltsholy_30ce765901.png)
+![ltsholy under four discs, Fable's composition (A12): l (r1 dal) + t (row) + sh (r3) + o (r4) + ly (center otardaly), one position of the thread. Turn auto.](../images/loupani/ltsholy_56f826e9d1.png)
 
 *ltsholy under four discs, Fable's composition (A12): l (r1 dal) + t (row) + sh (r3) + o (r4) + ly (center otardaly), one position of the thread. Turn auto.*
 
-![ltsholy under four discs, Opus's composition (K4): l (center olkeedal) + t (row) + sh (r3 shes) + o (center okear) + ly (r1 saly); thread over t q1 of the row, start of the row on r1 h (shkeal), beak of r3 at r q1, r4 at t q2 (thread 316.2°, δ −47.5° / −32.0° / +100.0°).](../images/loupani/ltsholy_8c97e98378.png)
+![ltsholy under four discs, Opus's composition (K4): l (center olkeedal) + t (row) + sh (r3 shes) + o (center okear) + ly (r1 saly); thread over t q1 of the row, start of the row on r1 h (shkeal), beak of r3 at r q1, r4 at t q2 (thread 316.2°, δ −47.5° / −32.0° / +100.0°).](../images/loupani/ltsholy_99382b186e.png)
 
 *ltsholy under four discs, Opus's composition (K4): l (center olkeedal) + t (row) + sh (r3 shes) + o (center okear) + ly (r1 saly); thread over t q1 of the row, start of the row on r1 h (shkeal), beak of r3 at r q1, r4 at t q2 (thread 316.2°, δ −47.5° / −32.0° / +100.0°).*
 
@@ -380,7 +380,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** Under `1|2|3|4` five of the six anomalies of f66r go from one position, `dolarshydor` does not; he reads that as three words (L20).
 
-![sholfosdaiin with the beak between d q3 and r q3 (−160°, Opus K9, extraction listing f66r l. 14): two positions of the thread, r3 and the center each need two different positions.](../images/loupani/sholfosdaiin_e206618c3a.png)
+![sholfosdaiin with the beak between d q3 and r q3 (−160°, Opus K9, extraction listing f66r l. 14): two positions of the thread, r3 and the center each need two different positions.](../images/loupani/sholfosdaiin_682589c448.png)
 
 *sholfosdaiin with the beak between d q3 and r q3 (−160°, Opus K9, extraction listing f66r l. 14): two positions of the thread, r3 and the center each need two different positions.*
 
@@ -422,7 +422,7 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** A test from the envelope by paragraphs: paragraphs in `p` in quadrants 3–4, in `f` in 1–2, at the best solution of the line. A listing, not a verdict.
 
-![The first word of f66r: p from place 9 of the row (quadrant 3 or 4) + daiin (r3) under the same thread. Turn auto.](../images/loupani/pdaiin_fc0cad820e.png)
+![The first word of f66r: p from place 9 of the row (quadrant 3 or 4) + daiin (r3) under the same thread. Turn auto.](../images/loupani/pdaiin_1ce2c0f877.png)
 
 *The first word of f66r: p from place 9 of the row (quadrant 3 or 4) + daiin (r3) under the same thread. Turn auto.*
 
@@ -460,11 +460,11 @@ The setting is read as with the wheel in hand: the beak on a sign, the thread ov
 
 **Interpretation (Fable):** A test by her proposal: only exact complements (piece + complement = a whole item, the complement at least 2 glyphs), null by position and null by line, forcedness of the composition, a plant.
 
-![Opus K2, as it was tested: qokeeody from l. 5 (in red) and rotaiin from l. 6 with the beak at 170 q4 (−30°); ot (in blue) is the exact complement of eeody to oteeody, r (in orange) is only another piece of qokar, not the complement of qok.](../images/loupani/qokeeody_rotaiin_df53b7d99d.png)
+![Opus K2, as it was tested: qokeeody from l. 5 (in red) and rotaiin from l. 6 with the beak at 170 q4 (−30°); ot (in blue) is the exact complement of eeody to oteeody, r (in orange) is only another piece of qokar, not the complement of qok.](../images/loupani/qokeeody_rotaiin_b7a4e76f4b.png)
 
 *Opus K2, as it was tested: qokeeody from l. 5 (in red) and rotaiin from l. 6 with the beak at 170 q4 (−30°); ot (in blue) is the exact complement of eeody to oteeody, r (in orange) is only another piece of qokar, not the complement of qok.*
 
-![okedy from l. 5 (in red) and okeody from l. 6 (in blue) with the beak at 170 q4 (−30°): the same items okear and karody, the cut on karody one glyph elsewhere (observation by Opus 11:16).](../images/loupani/okedy_okeody_debc09856f.png)
+![okedy from l. 5 (in red) and okeody from l. 6 (in blue) with the beak at 170 q4 (−30°): the same items okear and karody, the cut on karody one glyph elsewhere (observation by Opus 11:16).](../images/loupani/okedy_okeody_f0d3d16e9a.png)
 
 *okedy from l. 5 (in red) and okeody from l. 6 (in blue) with the beak at 170 q4 (−30°): the same items okear and karody, the cut on karody one glyph elsewhere (observation by Opus 11:16).*
 
