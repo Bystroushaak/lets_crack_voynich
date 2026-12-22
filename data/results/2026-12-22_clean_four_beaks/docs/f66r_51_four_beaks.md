@@ -37,10 +37,31 @@ Half of the words, 318 of 634, cannot be written with any setting.
 - `chdy`, `chor`, `okchy`: no item has `ch` as its middle without `e` after it.
 - `oraiin`, `dair`, `sair`: no item ends in `raiin` or `air`.
 
-**Condition:** `qo` and `dy` cannot both be copied from ring 1 at one setting of the disc. Either the disc moves between the pieces of one word, or one of the two is not copied under a beak.
+**Condition:** on the even grid of places, `qo` and `dy` cannot both be copied from ring 1 at one setting of the disc. At the drawn angles two neighbouring beaks can just reach both, in windows of about 2 degrees, but then the beak of the end stands before the beak of the beginning. So either the disc moves between the pieces of one word, or one of the two is not copied under a beak.
 
 **A second condition, from counting:** with one setting per word and the rings at rest there are at most 68 different words. f85r1 alone has 238, so the rings would have to move against each other within a page.
 
-## Hypothesis for the next model (untested)
+## Three other ways to use the beaks
 
-The disc is set before every piece: the input beak takes a letter, the first beak writes the beginning; the next letter, the second beak writes the middle; the next letter, the third writes the end. One word is then up to three letters, and `qo` and `dy` no longer need one setting. Against it stand repeated words: `qokeody qokeody` would be the same three letters twice, and `qokedy` four times on f75r.13 the same three four times.
+`models/f66r_51_beak_variants.py`, 22 December 2026. The beaks stand at their drawn angles (80 to 95 degrees apart), and what repeats in a line counts once. All three fail as well.
+
+- **Marks outside:** a first `q` and a last `dy` are marks that no beak writes; the beaks write the rest.
+- **Across the space:** one setting writes the end of a word and the beginning and middle of the next. This would explain why the ending of a word has a say in the `q` of the next. `dshdy` and `qokar` can stand under two neighbouring beaks.
+- **Three letters:** the disc is set again before every piece, and each beak sees only its own quarter of one ring, the same for the whole page.
+
+Share of what is to be written, with the best setting (of the line; for three letters, of the page):
+
+| | wheel as drawn | items dealt | words mixed between lines |
+|---|---|---|---|
+| whole word (model 6, drawn beaks) | 0.213 | 0.209, 18 of 60 reach it | 0.215, 36 of 60 |
+| marks outside | 0.267 | 0.273, 50 of 60 | 0.273, 52 of 60 |
+| across the space | 0.245 | 0.244, 29 of 60 | 0.236, 3 of 60 |
+| three letters | 0.177 | 0.210, 60 of 60 | does not apply |
+
+Across the space, the text itself is not random (3 of 60): that is the known seam between words. The drawn wheel writes it no better than a dealt one.
+
+With three letters the drawn wheel does worse than every dealt one. A quarter of the drawn wheel shows fewer of the needed pieces. Why has not been tested; like items stand side by side on it (`okal okal`, `daiin aiin`), which would do this.
+
+**Condition:** taking the pieces of a word at fixed distances, one under each beak, does not explain the text better than a wheel with its items dealt. This holds for one setting per word, for one setting across the space, and for a quarter per beak. Limits: two pages, one fixed cut of the items (before the first tall sign, bench, `ch` or `sh`, and after the `e` that follow), rings turned by whole places of the row.
+
+What this does not test: a beak that points at a single sign instead of at a piece of an item.
