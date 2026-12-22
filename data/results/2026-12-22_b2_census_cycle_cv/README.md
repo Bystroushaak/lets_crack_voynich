@@ -12,7 +12,7 @@ kontrola = "Dual transcriptions (ZL3b-n strict merge-,/split-<-> and IT2a-n spli
 skript = "data/results/2026-12-22_b2_census_cycle_cv/verify_b_3state_cycle.py"
 verdikt = "partly"
 vysledek = "0/598 texts (87 languages) match 3/4 or 4/4 Currier B coordinates. Currier A's F~0 drop is real (20/20 matched-size B resamples beat A). Currier B's Lag-2 y/n tent collapses under qo- compaction; its underlying 1-way Markov-1 cycle (non-qo -n -> -edy/-ey/-dy -> qo-* -> -n) survives EXCL_TOP20 (+3.32/+11.82/+6.44z ZL; +2.71/+10.97/+5.88z IT), unique-pair deduplication, and 45/62 >=100-token ZL folios (18/19 in Q13), whereas Arabic Ibn Sina Qanun collapses under EXCL_TOP20 into 'fasl fi al-'. Across 180/183 Yale IIIF folios, <-> breaks track pigment-occupied big gaps (rho=+0.349, p=2.41e-6 vs non-pigment -0.195), all three scribes put extra gallows ink above paragraph openers (H1/H2/H3 med +0.036/+0.045/+0.045, MW H3 vs H1 p=0.661; aligns with I255/I642 while showing pixel density alone cannot separate p/f from k/t), and ',' comma rate is null at 1200px whole-line projection (p50 rho=+0.058, p=0.451)."
-fakta = []
+fakta = ["I646"]
 skripty = [
   "data/results/2026-12-22_b2_census_cycle_cv/full_period_census_88langs.py",
   "data/results/2026-12-22_b2_census_cycle_cv/test_a_vs_b_sparsity_v2.py",
