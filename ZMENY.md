@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 23 Dec 2026
 
+- 00:45 · **The same word before and the same word do not always give the same `q`.** On one page of B a repeated pair comes out both ways in 49 of 166 cases (IT 53 of 170): f108v after `qokeedy` writes `okeedy` twice and `qokeedy` five times. `q` carries something these words, the line and the leaf do not contain. → `docs/fakta/fakta.toml` (I662), `data/results/2026-12-23_clean_q_same_word/README.md`
+
 - 00:30 · **The level of `q` is shared by the two sides of a leaf.** In f75–f84 the two sides differ by 0.05 against 0.16 for random pages (0 of 5,000), in f103–f116 more weakly; facing pages are not alike; the level acts before `k` and `t` alike. Whether this is a setting held for a leaf or pages written one after another is open. → `docs/fakta/fakta.toml` (I660, I661), `data/results/2026-12-23_clean_q_pages/README.md`
 
 ## 22 Dec 2026

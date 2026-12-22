@@ -7325,3 +7325,11 @@ sekce = "I"
 fakt = "[On pages with little `q` the hand does not take starts from rings 3 and 4 (`otey`, `otal`, `otodal`, `oteeody`): the page level of `q` in `ok` does not go with the share of `ot` (-0.09 / -0.02)](../data/results/2026-12-23_clean_q_pages/docs/f66r_54_joint.md)"
 cisla = "correlation of the q level in ok with the ot share -0.09 (3,656 of 5,000) and -0.02 (4,635); recount -0.01 and -0.02"
 kontrola = "One wheel prediction that fell; pages with at least 30 ok and 15 ot. See I660"
+
+[[fakt]]
+kod = "I662"
+stav = "✖"
+sekce = "I"
+fakt = "[`q` is not a function of the page (leaf), the word before and the word itself: the same pair word before + word without `q` comes out both ways on one page of Currier B in 49 of 166 repeated cases (IT 53 of 170), and the agreement of the choice for the same word before and the same word on one leaf is 0.729 against 0.668 with `q` dealt within the leaf; it carries something these words do not contain](../data/results/2026-12-23_clean_q_same_word/docs/f66r_54_joint.md)"
+cisla = "repeated pairs: groups of two 129, three 27, four 8, five and seven 1 each; same word before + gallows 0.686 vs 0.656 (1 of 1,000); same word before + same word 0.729 vs 0.668 (1 of 1,000); examples: f108v after qokeedy okeedy on l. 8 and 42, qokeedy on l. 38, 40 (2x), 45, 52; f84r after shedy qokedy on l. 15, 22, 24, okedy on l. 18 (IT has both on l. 18); f66r.54 after qokeeody qokeody and okedy (same word before, same gallows, different words)"
+kontrola = "Only pairs repeated on the same page, mostly twice; a misread word before breaks a pair, but 49 and 53 in two transcriptions cannot be explained by reading. The visible candidates are covered: words two to four before or after (I656), place in line and q of the word before (I659), the leaf (I660); what remains is the plaintext or a state not visible in these words, not something the scribe adds. Related I335, I253, I441, I398. Agreement table not rerun here"
