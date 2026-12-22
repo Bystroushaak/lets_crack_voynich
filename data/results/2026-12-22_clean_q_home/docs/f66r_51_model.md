@@ -33,6 +33,20 @@ Many breaks on the two pages are words in `ot` and `op` after `y`. The wheel has
 
 The direction is right, the rule is not: half of the words in `t` have `q` after `y`, and `qot` is not on the wheel at all. The ending before and the tall sign after act side by side; neither replaces the other.
 
+## It is not `y` that is special
+
+The same share by what stands before the word, line starts included (`counts_q_home.py`):
+
+| before the word | words in `(q)ok` | words in `(q)ot` |
+|---|---|---|
+| line start | 76 % of 270 | 45 % of 78 |
+| `y` | 75 % of 2411 | 50 % of 1137 |
+| `o` or `d` | 76 % of 86 | 44 % of 54 |
+| `l`, `r`, `s` or `n` | 47 % of 290 | 28 % of 174 |
+| `aiin`, `ar`, `al` and the rest of the family | 32 % of 827 | 16 % of 686 |
+
+After `y` a word starts as it does at the start of a line. The unusual group is the family `a`, which keeps `q` away. The reading "`y` lifts the hand" is therefore the wrong way round: a new start is the ordinary case, and after the family `a` something goes on.
+
 **Condition:** `q` is not decided by the ending of the word before, nor by that ending together with the tall sign. A model has to write `qokeeody okedy` as well as `okedy qokeedy`, and it needs a source for `qot`.
 
 ## Hypothesis for the next model (untested)

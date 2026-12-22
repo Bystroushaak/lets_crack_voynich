@@ -5,6 +5,7 @@ Run with the scripts of the larger project on the path:
 PYTHONPATH=<project>/scripts python3 counts_q_home.py
 """
 
+import re
 import sys
 import random
 import argparse
@@ -18,6 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "models"))
 
 import f66r_51_q_home as q_home
 
+A_FAMILY = re.compile(r"ai*[nrlm]")
+GROUPS = ("line start", "y", "o or d", "l, r, s or n", "a-family")
 TALL_SIGNS = ("k", "t", "p", "f", "bench")
 
 
@@ -34,6 +37,7 @@ def main() -> None:
     print(f"other pages of language B, {len(lines)} lines:")
     q_home.print_decisions(lines, random.Random(1), args.rounds)
     print_last_signs(lines)
+    print_groups(lines)
     print_tall_signs(lines, random.Random(1), args.rounds)
 
 
@@ -46,6 +50,40 @@ def print_last_signs(lines: list[list[str]]) -> None:
     print("  share with q by the last sign of the word before:")
     for sign, counts in sorted(table.items(), key=lambda entry: -entry[1].total())[:14]:
         print(f"    {sign:5} {counts[True] / counts.total():.2f}  of {counts.total()}")
+
+
+def print_groups(lines: list[list[str]]) -> None:
+    """Show the share of words with `q` by the group of signs before the word, a line start being a group too."""
+    table = Counter()
+    for words in lines:
+        for left, right in zip([None, *words], words):
+            if q_home.DECIDED.match(right):
+                table[find_group(left), find_tall(right), right.startswith("q")] += 1
+    print("  share with q by what stands before the word:")
+    for group in GROUPS:
+        shares = [
+            f"{tall} {table[group, tall, True] / (table[group, tall, True] + table[group, tall, False]):.2f}"
+            f" of {table[group, tall, True] + table[group, tall, False]}"
+            for tall in ("k", "t")
+        ]
+        print(f"    {group:15} {'; '.join(shares)}")
+
+
+def find_group(word: str | None) -> str:
+    if word is None:
+        return "line start"
+    last = writing.split_signs(word)[-1]
+    if A_FAMILY.fullmatch(last):
+        return "a-family"
+
+    return next(
+        (
+            group
+            for group in ("y", "o or d", "l, r, s or n")
+            if last in group.replace(" or ", " ").split(" ") or f"{last}," in group
+        ),
+        "other",
+    )
 
 
 def print_tall_signs(lines: list[list[str]], rng: random.Random, rounds: int) -> None:
