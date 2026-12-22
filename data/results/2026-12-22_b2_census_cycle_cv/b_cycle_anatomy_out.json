@@ -1,0 +1,3197 @@
+{
+  "meta": {
+    "runtime_s": 21.11
+  },
+  "results": {
+    "ZL_B_anatomy": {
+      "pos_pct": {
+        "pos0_first": {
+          "n": 2582,
+          "n_pct": 20.6,
+          "y_pct": 32.8,
+          "qo_pct": 12.4,
+          "l_pct": 10.7,
+          "r_pct": 16.1,
+          "short<=3_pct": 9.6,
+          "long>=6_pct": 58.1
+        },
+        "pos1": {
+          "n": 2582,
+          "n_pct": 12.9,
+          "y_pct": 41.2,
+          "qo_pct": 18.9,
+          "l_pct": 11.0,
+          "r_pct": 10.6,
+          "short<=3_pct": 11.3,
+          "long>=6_pct": 47.1
+        },
+        "interior": {
+          "n": 11081,
+          "n_pct": 13.6,
+          "y_pct": 37.1,
+          "qo_pct": 21.9,
+          "l_pct": 10.8,
+          "r_pct": 11.7,
+          "short<=3_pct": 11.6,
+          "long>=6_pct": 47.7
+        },
+        "penult": {
+          "n": 2438,
+          "n_pct": 15.8,
+          "y_pct": 39.1,
+          "qo_pct": 18.5,
+          "l_pct": 9.4,
+          "r_pct": 12.3,
+          "short<=3_pct": 11.6,
+          "long>=6_pct": 46.8
+        },
+        "last": {
+          "n": 2582,
+          "n_pct": 10.0,
+          "y_pct": 36.7,
+          "qo_pct": 12.3,
+          "l_pct": 10.6,
+          "r_pct": 7.5,
+          "short<=3_pct": 21.5,
+          "long>=6_pct": 40.9
+        }
+      },
+      "sub_family_edges": {
+        "aiin->edy": "218:127 (1.72x)",
+        "aiin->ey": "188:168 (1.12x)",
+        "aiin->dy_oth": "118:76 (1.55x)",
+        "aiin->y_oth": "213:102 (2.09x)",
+        "ain->edy": "106:68 (1.56x)",
+        "ain->ey": "142:103 (1.38x)",
+        "ain->dy_oth": "32:25 (1.28x)",
+        "ain->y_oth": "106:64 (1.66x)",
+        "n_oth->edy": "22:12 (1.83x)",
+        "n_oth->ey": "34:10 (3.40x)",
+        "n_oth->y_oth": "27:13 (2.08x)",
+        "edy->qok": "682:415 (1.64x)",
+        "edy->qot": "223:123 (1.81x)",
+        "edy->qo_oth": "158:94 (1.68x)",
+        "ey->qok": "367:219 (1.68x)",
+        "ey->qot": "82:43 (1.91x)",
+        "ey->qo_oth": "130:56 (2.32x)",
+        "dy_oth->qok": "151:113 (1.34x)",
+        "dy_oth->qot": "68:47 (1.45x)",
+        "dy_oth->qo_oth": "58:40 (1.45x)",
+        "y_oth->qok": "190:244 (0.78x)",
+        "y_oth->qot": "58:74 (0.78x)",
+        "y_oth->qo_oth": "51:41 (1.24x)",
+        "qok->aiin": "138:67 (2.06x)",
+        "qok->ain": "88:49 (1.80x)",
+        "qot->aiin": "46:25 (1.84x)",
+        "qot->ain": "20:12 (1.67x)",
+        "qo_oth->aiin": "53:18 (2.94x)",
+        "qo_oth->ain": "27:10 (2.70x)"
+      },
+      "qo_internal_ending_edges": {
+        "qo_n->qo_y": "29:117 (0.25x)",
+        "nq_n->qo_y": "77:178 (0.43x)",
+        "nq_n->qo_n": "54:99 (0.55x)",
+        "nq_y->qo_y": "1175:687 (1.71x)",
+        "nq_y->qo_n": "447:354 (1.26x)",
+        "qo_y->nq_n": "178:77 (2.31x)",
+        "qo_n->nq_y": "354:447 (0.79x)"
+      },
+      "trigram_vs_markov1": {
+        "n->y->qo": {
+          "obs": 327,
+          "exp_m1": 326.4,
+          "ratio": 1.002
+        },
+        "y->qo->n": {
+          "obs": 213,
+          "exp_m1": 215.1,
+          "ratio": 0.99
+        },
+        "qo->n->y": {
+          "obs": 160,
+          "exp_m1": 158.1,
+          "ratio": 1.012
+        },
+        "y->qo->y": {
+          "obs": 847,
+          "exp_m1": 817.6,
+          "ratio": 1.036
+        },
+        "n->qo->n": {
+          "obs": 26,
+          "exp_m1": 19.6,
+          "ratio": 1.33
+        },
+        "qo->y->qo": {
+          "obs": 484,
+          "exp_m1": 421.3,
+          "ratio": 1.149
+        },
+        "y->n->y": {
+          "obs": 323,
+          "exp_m1": 295.9,
+          "ratio": 1.091
+        },
+        "n->y->n": {
+          "obs": 147,
+          "exp_m1": 114.2,
+          "ratio": 1.287
+        },
+        "qo->y->n": {
+          "obs": 131,
+          "exp_m1": 147.4,
+          "ratio": 0.889
+        }
+      },
+      "folio_fraction": {
+        "n_folios_all": 83,
+        "n_folios_ge100": 62,
+        "ny_gt_yn_ge100": "56/62 (90.3%)",
+        "yq_gt_qy_ge100": "56/62 (90.3%)",
+        "qn_gt_nq_ge100": "52/62 (83.9%)",
+        "all3_fwd_ge100": "45/62 (72.6%)"
+      },
+      "section_summary": {
+        "H": {
+          "n_folios": 32,
+          "ny_pos": 21,
+          "yq_pos": 21,
+          "qn_pos": 17,
+          "all3": 8,
+          "ny": [
+            163,
+            129
+          ],
+          "yq": [
+            180,
+            138
+          ],
+          "qn": [
+            30,
+            19
+          ]
+        },
+        "T": {
+          "n_folios": 5,
+          "ny_pos": 5,
+          "yq_pos": 4,
+          "qn_pos": 3,
+          "all3": 3,
+          "ny": [
+            108,
+            61
+          ],
+          "yq": [
+            169,
+            128
+          ],
+          "qn": [
+            29,
+            19
+          ]
+        },
+        "B": {
+          "n_folios": 19,
+          "ny_pos": 18,
+          "yq_pos": 19,
+          "qn_pos": 19,
+          "all3": 18,
+          "ny": [
+            282,
+            156
+          ],
+          "yq": [
+            853,
+            628
+          ],
+          "qn": [
+            107,
+            18
+          ]
+        },
+        "C": {
+          "n_folios": 4,
+          "ny_pos": 2,
+          "yq_pos": 3,
+          "qn_pos": 1,
+          "all3": 1,
+          "ny": [
+            27,
+            18
+          ],
+          "yq": [
+            41,
+            24
+          ],
+          "qn": [
+            7,
+            4
+          ]
+        },
+        "S": {
+          "n_folios": 23,
+          "ny_pos": 23,
+          "yq_pos": 23,
+          "qn_pos": 19,
+          "all3": 19,
+          "ny": [
+            634,
+            412
+          ],
+          "yq": [
+            975,
+            591
+          ],
+          "qn": [
+            224,
+            131
+          ]
+        }
+      },
+      "reversing_folios_ge100": [
+        {
+          "page": "f33v",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "5:4",
+          "yq:qy": "0:0",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34r",
+          "sec": "H",
+          "n_tok": 133,
+          "ny:yn": "5:6",
+          "yq:qy": "7:6",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43r",
+          "sec": "H",
+          "n_tok": 143,
+          "ny:yn": "6:8",
+          "yq:qy": "9:8",
+          "qn:nq": "1:1",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f46v",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "4:7",
+          "yq:qy": "5:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v5",
+          "sec": "T",
+          "n_tok": 366,
+          "ny:yn": "18:16",
+          "yq:qy": "19:19",
+          "qn:nq": "5:6",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        }
+      ],
+      "top_edges": {
+        "n->y": [
+          [
+            "daiin chey",
+            10
+          ],
+          [
+            "daiin chedy",
+            9
+          ],
+          [
+            "daiin shey",
+            8
+          ],
+          [
+            "dain chey",
+            7
+          ],
+          [
+            "okaiin shedy",
+            6
+          ],
+          [
+            "okain chey",
+            6
+          ],
+          [
+            "daiin shedy",
+            5
+          ],
+          [
+            "okaiin chckhy",
+            5
+          ]
+        ],
+        "y->qo": [
+          [
+            "chedy qokeey",
+            19
+          ],
+          [
+            "shedy qokedy",
+            18
+          ],
+          [
+            "shedy qokaiin",
+            17
+          ],
+          [
+            "chedy qokain",
+            16
+          ],
+          [
+            "chedy qokedy",
+            14
+          ],
+          [
+            "shey qokain",
+            14
+          ],
+          [
+            "shedy qokeedy",
+            13
+          ],
+          [
+            "shedy qokeey",
+            12
+          ]
+        ],
+        "qo->n": [
+          [
+            "qokeey daiin",
+            6
+          ],
+          [
+            "qokaiin okain",
+            5
+          ],
+          [
+            "qoky daiin",
+            5
+          ],
+          [
+            "qokain okain",
+            5
+          ],
+          [
+            "qokedy okain",
+            4
+          ],
+          [
+            "qokain okaiin",
+            4
+          ],
+          [
+            "qokaiin otaiin",
+            4
+          ],
+          [
+            "qokal dain",
+            3
+          ]
+        ]
+      },
+      "folio_rows": [
+        {
+          "page": "f26r",
+          "sec": "H",
+          "n_tok": 82,
+          "ny:yn": "4:2",
+          "yq:qy": "4:1",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f26v",
+          "sec": "H",
+          "n_tok": 87,
+          "ny:yn": "3:1",
+          "yq:qy": "5:5",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f31r",
+          "sec": "H",
+          "n_tok": 92,
+          "ny:yn": "6:6",
+          "yq:qy": "7:5",
+          "qn:nq": "0:1",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f31v",
+          "sec": "H",
+          "n_tok": 100,
+          "ny:yn": "4:3",
+          "yq:qy": "4:1",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f33r",
+          "sec": "H",
+          "n_tok": 71,
+          "ny:yn": "2:1",
+          "yq:qy": "4:4",
+          "qn:nq": "0:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f33v",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "5:4",
+          "yq:qy": "0:0",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34r",
+          "sec": "H",
+          "n_tok": 133,
+          "ny:yn": "5:6",
+          "yq:qy": "7:6",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34v",
+          "sec": "H",
+          "n_tok": 111,
+          "ny:yn": "7:5",
+          "yq:qy": "6:7",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f39r",
+          "sec": "H",
+          "n_tok": 149,
+          "ny:yn": "13:10",
+          "yq:qy": "5:6",
+          "qn:nq": "3:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f39v",
+          "sec": "H",
+          "n_tok": 134,
+          "ny:yn": "10:4",
+          "yq:qy": "2:3",
+          "qn:nq": "2:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f40r",
+          "sec": "H",
+          "n_tok": 96,
+          "ny:yn": "5:2",
+          "yq:qy": "4:2",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f40v",
+          "sec": "H",
+          "n_tok": 99,
+          "ny:yn": "6:2",
+          "yq:qy": "6:4",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f41r",
+          "sec": "H",
+          "n_tok": 93,
+          "ny:yn": "0:1",
+          "yq:qy": "10:11",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f41v",
+          "sec": "H",
+          "n_tok": 62,
+          "ny:yn": "3:2",
+          "yq:qy": "6:3",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43r",
+          "sec": "H",
+          "n_tok": 143,
+          "ny:yn": "6:8",
+          "yq:qy": "9:8",
+          "qn:nq": "1:1",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43v",
+          "sec": "H",
+          "n_tok": 144,
+          "ny:yn": "7:3",
+          "yq:qy": "6:8",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f46r",
+          "sec": "H",
+          "n_tok": 155,
+          "ny:yn": "6:5",
+          "yq:qy": "9:7",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f46v",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "4:7",
+          "yq:qy": "5:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f48r",
+          "sec": "H",
+          "n_tok": 82,
+          "ny:yn": "6:3",
+          "yq:qy": "6:4",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f48v",
+          "sec": "H",
+          "n_tok": 118,
+          "ny:yn": "2:0",
+          "yq:qy": "2:1",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f50r",
+          "sec": "H",
+          "n_tok": 88,
+          "ny:yn": "3:6",
+          "yq:qy": "6:3",
+          "qn:nq": "1:3",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f50v",
+          "sec": "H",
+          "n_tok": 96,
+          "ny:yn": "6:5",
+          "yq:qy": "7:5",
+          "qn:nq": "2:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f55r",
+          "sec": "H",
+          "n_tok": 118,
+          "ny:yn": "7:2",
+          "yq:qy": "6:1",
+          "qn:nq": "2:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f55v",
+          "sec": "H",
+          "n_tok": 94,
+          "ny:yn": "6:3",
+          "yq:qy": "4:2",
+          "qn:nq": "1:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f57r",
+          "sec": "H",
+          "n_tok": 82,
+          "ny:yn": "2:4",
+          "yq:qy": "3:5",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f66r",
+          "sec": "T",
+          "n_tok": 266,
+          "ny:yn": "6:2",
+          "yq:qy": "20:19",
+          "qn:nq": "1:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f66v",
+          "sec": "H",
+          "n_tok": 111,
+          "ny:yn": "0:2",
+          "yq:qy": "5:3",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f75r",
+          "sec": "B",
+          "n_tok": 390,
+          "ny:yn": "15:5",
+          "yq:qy": "61:46",
+          "qn:nq": "2:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f75v",
+          "sec": "B",
+          "n_tok": 297,
+          "ny:yn": "12:5",
+          "yq:qy": "53:31",
+          "qn:nq": "7:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f76r",
+          "sec": "T",
+          "n_tok": 515,
+          "ny:yn": "44:21",
+          "yq:qy": "61:46",
+          "qn:nq": "7:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f76v",
+          "sec": "B",
+          "n_tok": 376,
+          "ny:yn": "24:13",
+          "yq:qy": "49:38",
+          "qn:nq": "6:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f77r",
+          "sec": "B",
+          "n_tok": 298,
+          "ny:yn": "20:12",
+          "yq:qy": "43:33",
+          "qn:nq": "9:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f77v",
+          "sec": "B",
+          "n_tok": 306,
+          "ny:yn": "15:8",
+          "yq:qy": "53:32",
+          "qn:nq": "6:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f78r",
+          "sec": "B",
+          "n_tok": 262,
+          "ny:yn": "13:9",
+          "yq:qy": "32:26",
+          "qn:nq": "2:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f78v",
+          "sec": "B",
+          "n_tok": 267,
+          "ny:yn": "5:6",
+          "yq:qy": "34:25",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f79r",
+          "sec": "B",
+          "n_tok": 353,
+          "ny:yn": "16:9",
+          "yq:qy": "43:36",
+          "qn:nq": "7:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f79v",
+          "sec": "B",
+          "n_tok": 326,
+          "ny:yn": "17:13",
+          "yq:qy": "46:43",
+          "qn:nq": "6:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f80r",
+          "sec": "B",
+          "n_tok": 408,
+          "ny:yn": "26:15",
+          "yq:qy": "71:51",
+          "qn:nq": "6:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f80v",
+          "sec": "B",
+          "n_tok": 348,
+          "ny:yn": "14:3",
+          "yq:qy": "60:32",
+          "qn:nq": "13:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f81r",
+          "sec": "B",
+          "n_tok": 194,
+          "ny:yn": "7:4",
+          "yq:qy": "19:16",
+          "qn:nq": "2:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f81v",
+          "sec": "B",
+          "n_tok": 238,
+          "ny:yn": "16:7",
+          "yq:qy": "25:19",
+          "qn:nq": "6:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f82r",
+          "sec": "B",
+          "n_tok": 264,
+          "ny:yn": "14:7",
+          "yq:qy": "49:38",
+          "qn:nq": "4:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f82v",
+          "sec": "B",
+          "n_tok": 284,
+          "ny:yn": "13:6",
+          "yq:qy": "53:40",
+          "qn:nq": "8:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f83r",
+          "sec": "B",
+          "n_tok": 327,
+          "ny:yn": "19:9",
+          "yq:qy": "51:30",
+          "qn:nq": "5:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f83v",
+          "sec": "B",
+          "n_tok": 241,
+          "ny:yn": "7:1",
+          "yq:qy": "35:26",
+          "qn:nq": "7:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f84r",
+          "sec": "B",
+          "n_tok": 311,
+          "ny:yn": "14:10",
+          "yq:qy": "42:36",
+          "qn:nq": "5:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f84v",
+          "sec": "B",
+          "n_tok": 320,
+          "ny:yn": "15:14",
+          "yq:qy": "34:30",
+          "qn:nq": "5:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f85r1",
+          "sec": "T",
+          "n_tok": 322,
+          "ny:yn": "17:12",
+          "yq:qy": "28:19",
+          "qn:nq": "4:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f85r2",
+          "sec": "C",
+          "n_tok": 97,
+          "ny:yn": "6:2",
+          "yq:qy": "7:8",
+          "qn:nq": "1:2",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "fRos",
+          "sec": "C",
+          "n_tok": 34,
+          "ny:yn": "2:3",
+          "yq:qy": "2:1",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v4",
+          "sec": "C",
+          "n_tok": 40,
+          "ny:yn": "2:2",
+          "yq:qy": "4:0",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v6",
+          "sec": "T",
+          "n_tok": 448,
+          "ny:yn": "23:10",
+          "yq:qy": "41:25",
+          "qn:nq": "12:7",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f86v5",
+          "sec": "T",
+          "n_tok": 366,
+          "ny:yn": "18:16",
+          "yq:qy": "19:19",
+          "qn:nq": "5:6",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v3",
+          "sec": "C",
+          "n_tok": 266,
+          "ny:yn": "17:11",
+          "yq:qy": "28:15",
+          "qn:nq": "6:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f94r",
+          "sec": "H",
+          "n_tok": 74,
+          "ny:yn": "4:5",
+          "yq:qy": "7:4",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f94v",
+          "sec": "H",
+          "n_tok": 89,
+          "ny:yn": "9:6",
+          "yq:qy": "11:4",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f95r1",
+          "sec": "H",
+          "n_tok": 94,
+          "ny:yn": "7:11",
+          "yq:qy": "8:9",
+          "qn:nq": "1:2",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95r2",
+          "sec": "H",
+          "n_tok": 76,
+          "ny:yn": "5:3",
+          "yq:qy": "5:6",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95v2",
+          "sec": "H",
+          "n_tok": 58,
+          "ny:yn": "5:1",
+          "yq:qy": "4:2",
+          "qn:nq": "0:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95v1",
+          "sec": "H",
+          "n_tok": 108,
+          "ny:yn": "5:6",
+          "yq:qy": "7:4",
+          "qn:nq": "4:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f103r",
+          "sec": "S",
+          "n_tok": 490,
+          "ny:yn": "30:20",
+          "yq:qy": "73:54",
+          "qn:nq": "9:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f103v",
+          "sec": "S",
+          "n_tok": 420,
+          "ny:yn": "35:18",
+          "yq:qy": "49:38",
+          "qn:nq": "5:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f104r",
+          "sec": "S",
+          "n_tok": 416,
+          "ny:yn": "17:6",
+          "yq:qy": "41:23",
+          "qn:nq": "11:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f104v",
+          "sec": "S",
+          "n_tok": 433,
+          "ny:yn": "16:13",
+          "yq:qy": "54:27",
+          "qn:nq": "16:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f105r",
+          "sec": "S",
+          "n_tok": 354,
+          "ny:yn": "19:15",
+          "yq:qy": "24:14",
+          "qn:nq": "7:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f105v",
+          "sec": "S",
+          "n_tok": 373,
+          "ny:yn": "20:18",
+          "yq:qy": "15:6",
+          "qn:nq": "7:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f106r",
+          "sec": "S",
+          "n_tok": 397,
+          "ny:yn": "26:15",
+          "yq:qy": "36:22",
+          "qn:nq": "6:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f106v",
+          "sec": "S",
+          "n_tok": 408,
+          "ny:yn": "26:22",
+          "yq:qy": "41:20",
+          "qn:nq": "8:4",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f107r",
+          "sec": "S",
+          "n_tok": 452,
+          "ny:yn": "32:30",
+          "yq:qy": "30:16",
+          "qn:nq": "14:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f107v",
+          "sec": "S",
+          "n_tok": 431,
+          "ny:yn": "32:23",
+          "yq:qy": "46:33",
+          "qn:nq": "5:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f108r",
+          "sec": "S",
+          "n_tok": 462,
+          "ny:yn": "24:15",
+          "yq:qy": "54:39",
+          "qn:nq": "7:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f108v",
+          "sec": "S",
+          "n_tok": 538,
+          "ny:yn": "32:19",
+          "yq:qy": "59:39",
+          "qn:nq": "10:4",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f111r",
+          "sec": "S",
+          "n_tok": 570,
+          "ny:yn": "36:25",
+          "yq:qy": "53:37",
+          "qn:nq": "8:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f111v",
+          "sec": "S",
+          "n_tok": 519,
+          "ny:yn": "41:25",
+          "yq:qy": "52:33",
+          "qn:nq": "14:11",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f112r",
+          "sec": "S",
+          "n_tok": 360,
+          "ny:yn": "23:10",
+          "yq:qy": "33:22",
+          "qn:nq": "4:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f112v",
+          "sec": "S",
+          "n_tok": 391,
+          "ny:yn": "31:20",
+          "yq:qy": "42:18",
+          "qn:nq": "10:4",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f113r",
+          "sec": "S",
+          "n_tok": 490,
+          "ny:yn": "33:21",
+          "yq:qy": "37:18",
+          "qn:nq": "7:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f113v",
+          "sec": "S",
+          "n_tok": 450,
+          "ny:yn": "21:16",
+          "yq:qy": "38:14",
+          "qn:nq": "8:7",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f114r",
+          "sec": "S",
+          "n_tok": 411,
+          "ny:yn": "26:17",
+          "yq:qy": "28:16",
+          "qn:nq": "21:9",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f114v",
+          "sec": "S",
+          "n_tok": 351,
+          "ny:yn": "19:17",
+          "yq:qy": "29:24",
+          "qn:nq": "17:16",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f115r",
+          "sec": "S",
+          "n_tok": 429,
+          "ny:yn": "21:10",
+          "yq:qy": "48:25",
+          "qn:nq": "7:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f115v",
+          "sec": "S",
+          "n_tok": 378,
+          "ny:yn": "20:11",
+          "yq:qy": "35:23",
+          "qn:nq": "10:10",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f116r",
+          "sec": "S",
+          "n_tok": 511,
+          "ny:yn": "54:26",
+          "yq:qy": "58:30",
+          "qn:nq": "13:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        }
+      ]
+    },
+    "IT_B_anatomy": {
+      "pos_pct": {
+        "pos0_first": {
+          "n": 2586,
+          "n_pct": 19.4,
+          "y_pct": 30.7,
+          "qo_pct": 12.5,
+          "l_pct": 12.5,
+          "r_pct": 16.6,
+          "short<=3_pct": 13.0,
+          "long>=6_pct": 52.3
+        },
+        "pos1": {
+          "n": 2586,
+          "n_pct": 12.8,
+          "y_pct": 39.9,
+          "qo_pct": 17.0,
+          "l_pct": 11.9,
+          "r_pct": 11.8,
+          "short<=3_pct": 14.5,
+          "long>=6_pct": 40.8
+        },
+        "interior": {
+          "n": 12416,
+          "n_pct": 13.1,
+          "y_pct": 36.3,
+          "qo_pct": 20.9,
+          "l_pct": 12.0,
+          "r_pct": 12.3,
+          "short<=3_pct": 14.0,
+          "long>=6_pct": 42.5
+        },
+        "penult": {
+          "n": 2475,
+          "n_pct": 16.5,
+          "y_pct": 36.6,
+          "qo_pct": 17.5,
+          "l_pct": 10.8,
+          "r_pct": 13.4,
+          "short<=3_pct": 15.3,
+          "long>=6_pct": 40.2
+        },
+        "last": {
+          "n": 2586,
+          "n_pct": 9.9,
+          "y_pct": 37.4,
+          "qo_pct": 10.8,
+          "l_pct": 10.9,
+          "r_pct": 7.2,
+          "short<=3_pct": 28.1,
+          "long>=6_pct": 31.3
+        }
+      },
+      "sub_family_edges": {
+        "aiin->edy": "209:120 (1.74x)",
+        "aiin->ey": "180:158 (1.14x)",
+        "aiin->dy_oth": "117:78 (1.50x)",
+        "aiin->y_oth": "211:100 (2.11x)",
+        "ain->edy": "112:74 (1.51x)",
+        "ain->ey": "146:114 (1.28x)",
+        "ain->dy_oth": "28:24 (1.17x)",
+        "ain->y_oth": "118:64 (1.84x)",
+        "n_oth->edy": "25:14 (1.79x)",
+        "n_oth->ey": "33:7 (4.71x)",
+        "n_oth->y_oth": "28:12 (2.33x)",
+        "edy->qok": "705:418 (1.69x)",
+        "edy->qot": "222:124 (1.79x)",
+        "edy->qo_oth": "161:105 (1.53x)",
+        "ey->qok": "377:220 (1.71x)",
+        "ey->qot": "89:50 (1.78x)",
+        "ey->qo_oth": "135:66 (2.05x)",
+        "dy_oth->qok": "152:113 (1.35x)",
+        "dy_oth->qot": "68:45 (1.51x)",
+        "dy_oth->qo_oth": "62:40 (1.55x)",
+        "y_oth->qok": "193:245 (0.79x)",
+        "y_oth->qot": "56:72 (0.78x)",
+        "y_oth->qo_oth": "49:41 (1.20x)",
+        "qok->aiin": "136:66 (2.06x)",
+        "qok->ain": "88:49 (1.80x)",
+        "qot->aiin": "48:25 (1.92x)",
+        "qot->ain": "22:12 (1.83x)",
+        "qo_oth->aiin": "56:19 (2.95x)",
+        "qo_oth->ain": "28:8 (3.50x)"
+      },
+      "qo_internal_ending_edges": {
+        "qo_n->qo_y": "27:110 (0.25x)",
+        "nq_n->qo_y": "76:181 (0.42x)",
+        "nq_n->qo_n": "52:94 (0.55x)",
+        "nq_y->qo_y": "1181:680 (1.74x)",
+        "nq_y->qo_n": "451:356 (1.27x)",
+        "qo_y->nq_n": "181:76 (2.38x)",
+        "qo_n->nq_y": "356:451 (0.79x)"
+      },
+      "trigram_vs_markov1": {
+        "n->y->qo": {
+          "obs": 327,
+          "exp_m1": 322.3,
+          "ratio": 1.015
+        },
+        "y->qo->n": {
+          "obs": 214,
+          "exp_m1": 223.5,
+          "ratio": 0.958
+        },
+        "qo->n->y": {
+          "obs": 158,
+          "exp_m1": 156.7,
+          "ratio": 1.008
+        },
+        "y->qo->y": {
+          "obs": 889,
+          "exp_m1": 845.1,
+          "ratio": 1.052
+        },
+        "n->qo->n": {
+          "obs": 28,
+          "exp_m1": 19.6,
+          "ratio": 1.431
+        },
+        "qo->y->qo": {
+          "obs": 505,
+          "exp_m1": 426.0,
+          "ratio": 1.185
+        },
+        "y->n->y": {
+          "obs": 315,
+          "exp_m1": 285.1,
+          "ratio": 1.105
+        },
+        "n->y->n": {
+          "obs": 141,
+          "exp_m1": 109.8,
+          "ratio": 1.284
+        },
+        "qo->y->n": {
+          "obs": 135,
+          "exp_m1": 145.1,
+          "ratio": 0.93
+        }
+      },
+      "folio_fraction": {
+        "n_folios_all": 82,
+        "n_folios_ge100": 68,
+        "ny_gt_yn_ge100": "59/68 (86.8%)",
+        "yq_gt_qy_ge100": "60/68 (88.2%)",
+        "qn_gt_nq_ge100": "56/68 (82.4%)",
+        "all3_fwd_ge100": "49/68 (72.1%)"
+      },
+      "section_summary": {
+        "H": {
+          "n_folios": 32,
+          "ny_pos": 21,
+          "yq_pos": 20,
+          "qn_pos": 14,
+          "all3": 8,
+          "ny": [
+            157,
+            129
+          ],
+          "yq": [
+            177,
+            135
+          ],
+          "qn": [
+            28,
+            20
+          ]
+        },
+        "T": {
+          "n_folios": 5,
+          "ny_pos": 5,
+          "yq_pos": 5,
+          "qn_pos": 4,
+          "all3": 4,
+          "ny": [
+            106,
+            58
+          ],
+          "yq": [
+            175,
+            127
+          ],
+          "qn": [
+            31,
+            20
+          ]
+        },
+        "B": {
+          "n_folios": 19,
+          "ny_pos": 17,
+          "yq_pos": 19,
+          "qn_pos": 19,
+          "all3": 17,
+          "ny": [
+            288,
+            167
+          ],
+          "yq": [
+            886,
+            652
+          ],
+          "qn": [
+            110,
+            18
+          ]
+        },
+        "C": {
+          "n_folios": 3,
+          "ny_pos": 2,
+          "yq_pos": 2,
+          "qn_pos": 1,
+          "all3": 1,
+          "ny": [
+            24,
+            15
+          ],
+          "yq": [
+            40,
+            23
+          ],
+          "qn": [
+            8,
+            5
+          ]
+        },
+        "S": {
+          "n_folios": 23,
+          "ny_pos": 23,
+          "yq_pos": 23,
+          "qn_pos": 21,
+          "all3": 21,
+          "ny": [
+            640,
+            404
+          ],
+          "yq": [
+            991,
+            602
+          ],
+          "qn": [
+            230,
+            128
+          ]
+        }
+      },
+      "reversing_folios_ge100": [
+        {
+          "page": "f31r",
+          "sec": "H",
+          "n_tok": 100,
+          "ny:yn": "6:6",
+          "yq:qy": "6:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f33v",
+          "sec": "H",
+          "n_tok": 109,
+          "ny:yn": "5:3",
+          "yq:qy": "0:0",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34r",
+          "sec": "H",
+          "n_tok": 144,
+          "ny:yn": "5:6",
+          "yq:qy": "7:5",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f39v",
+          "sec": "H",
+          "n_tok": 142,
+          "ny:yn": "9:4",
+          "yq:qy": "2:2",
+          "qn:nq": "1:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43r",
+          "sec": "H",
+          "n_tok": 150,
+          "ny:yn": "6:6",
+          "yq:qy": "10:9",
+          "qn:nq": "1:1",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f46v",
+          "sec": "H",
+          "n_tok": 111,
+          "ny:yn": "4:6",
+          "yq:qy": "4:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f85r2",
+          "sec": "C",
+          "n_tok": 106,
+          "ny:yn": "6:3",
+          "yq:qy": "8:8",
+          "qn:nq": "1:2",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95r1",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "8:13",
+          "yq:qy": "9:11",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        }
+      ],
+      "top_edges": {
+        "n->y": [
+          [
+            "daiin chey",
+            11
+          ],
+          [
+            "daiin chedy",
+            10
+          ],
+          [
+            "aiin chey",
+            8
+          ],
+          [
+            "daiin shey",
+            7
+          ],
+          [
+            "okain chedy",
+            7
+          ],
+          [
+            "dain chey",
+            7
+          ],
+          [
+            "okain chey",
+            7
+          ],
+          [
+            "okaiin chckhy",
+            6
+          ]
+        ],
+        "y->qo": [
+          [
+            "shedy qokedy",
+            21
+          ],
+          [
+            "chedy qokeey",
+            19
+          ],
+          [
+            "shedy qokaiin",
+            18
+          ],
+          [
+            "shey qokain",
+            18
+          ],
+          [
+            "chedy qokain",
+            18
+          ],
+          [
+            "shedy qokeedy",
+            16
+          ],
+          [
+            "chedy qokedy",
+            14
+          ],
+          [
+            "chedy qol",
+            14
+          ]
+        ],
+        "qo->n": [
+          [
+            "qoky daiin",
+            6
+          ],
+          [
+            "qokeey daiin",
+            6
+          ],
+          [
+            "qokaiin okain",
+            5
+          ],
+          [
+            "qokedy okain",
+            4
+          ],
+          [
+            "qokain okaiin",
+            4
+          ],
+          [
+            "qokeey raiin",
+            4
+          ],
+          [
+            "qokain okain",
+            4
+          ],
+          [
+            "qokal dain",
+            3
+          ]
+        ]
+      },
+      "folio_rows": [
+        {
+          "page": "f26r",
+          "sec": "H",
+          "n_tok": 85,
+          "ny:yn": "4:2",
+          "yq:qy": "4:1",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f26v",
+          "sec": "H",
+          "n_tok": 89,
+          "ny:yn": "2:1",
+          "yq:qy": "5:6",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f31r",
+          "sec": "H",
+          "n_tok": 100,
+          "ny:yn": "6:6",
+          "yq:qy": "6:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f31v",
+          "sec": "H",
+          "n_tok": 108,
+          "ny:yn": "3:2",
+          "yq:qy": "4:1",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f33r",
+          "sec": "H",
+          "n_tok": 72,
+          "ny:yn": "2:1",
+          "yq:qy": "4:4",
+          "qn:nq": "0:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f33v",
+          "sec": "H",
+          "n_tok": 109,
+          "ny:yn": "5:3",
+          "yq:qy": "0:0",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34r",
+          "sec": "H",
+          "n_tok": 144,
+          "ny:yn": "5:6",
+          "yq:qy": "7:5",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f34v",
+          "sec": "H",
+          "n_tok": 115,
+          "ny:yn": "7:5",
+          "yq:qy": "6:7",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f39r",
+          "sec": "H",
+          "n_tok": 154,
+          "ny:yn": "12:10",
+          "yq:qy": "5:6",
+          "qn:nq": "3:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f39v",
+          "sec": "H",
+          "n_tok": 142,
+          "ny:yn": "9:4",
+          "yq:qy": "2:2",
+          "qn:nq": "1:1",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f40r",
+          "sec": "H",
+          "n_tok": 97,
+          "ny:yn": "4:2",
+          "yq:qy": "4:2",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f40v",
+          "sec": "H",
+          "n_tok": 106,
+          "ny:yn": "4:2",
+          "yq:qy": "6:5",
+          "qn:nq": "2:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f41r",
+          "sec": "H",
+          "n_tok": 97,
+          "ny:yn": "0:1",
+          "yq:qy": "8:9",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f41v",
+          "sec": "H",
+          "n_tok": 67,
+          "ny:yn": "3:1",
+          "yq:qy": "6:3",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43r",
+          "sec": "H",
+          "n_tok": 150,
+          "ny:yn": "6:6",
+          "yq:qy": "10:9",
+          "qn:nq": "1:1",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f43v",
+          "sec": "H",
+          "n_tok": 153,
+          "ny:yn": "6:3",
+          "yq:qy": "6:7",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f46r",
+          "sec": "H",
+          "n_tok": 157,
+          "ny:yn": "6:4",
+          "yq:qy": "8:7",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f46v",
+          "sec": "H",
+          "n_tok": 111,
+          "ny:yn": "4:6",
+          "yq:qy": "4:4",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f48r",
+          "sec": "H",
+          "n_tok": 89,
+          "ny:yn": "6:3",
+          "yq:qy": "6:4",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f48v",
+          "sec": "H",
+          "n_tok": 126,
+          "ny:yn": "2:0",
+          "yq:qy": "2:1",
+          "qn:nq": "1:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f50r",
+          "sec": "H",
+          "n_tok": 89,
+          "ny:yn": "2:5",
+          "yq:qy": "6:3",
+          "qn:nq": "1:3",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f50v",
+          "sec": "H",
+          "n_tok": 98,
+          "ny:yn": "6:5",
+          "yq:qy": "7:5",
+          "qn:nq": "2:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f55r",
+          "sec": "H",
+          "n_tok": 124,
+          "ny:yn": "7:3",
+          "yq:qy": "6:2",
+          "qn:nq": "2:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f55v",
+          "sec": "H",
+          "n_tok": 104,
+          "ny:yn": "7:4",
+          "yq:qy": "3:1",
+          "qn:nq": "1:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f57r",
+          "sec": "H",
+          "n_tok": 87,
+          "ny:yn": "2:4",
+          "yq:qy": "3:4",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f66r",
+          "sec": "T",
+          "n_tok": 295,
+          "ny:yn": "5:2",
+          "yq:qy": "19:18",
+          "qn:nq": "2:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f66v",
+          "sec": "H",
+          "n_tok": 113,
+          "ny:yn": "0:2",
+          "yq:qy": "5:3",
+          "qn:nq": "1:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f75r",
+          "sec": "B",
+          "n_tok": 422,
+          "ny:yn": "14:5",
+          "yq:qy": "64:47",
+          "qn:nq": "3:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f75v",
+          "sec": "B",
+          "n_tok": 321,
+          "ny:yn": "12:5",
+          "yq:qy": "58:38",
+          "qn:nq": "7:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f76r",
+          "sec": "T",
+          "n_tok": 546,
+          "ny:yn": "44:18",
+          "yq:qy": "65:46",
+          "qn:nq": "8:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f76v",
+          "sec": "B",
+          "n_tok": 400,
+          "ny:yn": "25:13",
+          "yq:qy": "49:37",
+          "qn:nq": "6:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f77r",
+          "sec": "B",
+          "n_tok": 315,
+          "ny:yn": "19:12",
+          "yq:qy": "46:38",
+          "qn:nq": "9:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f77v",
+          "sec": "B",
+          "n_tok": 325,
+          "ny:yn": "15:6",
+          "yq:qy": "55:33",
+          "qn:nq": "6:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f78r",
+          "sec": "B",
+          "n_tok": 287,
+          "ny:yn": "13:9",
+          "yq:qy": "33:26",
+          "qn:nq": "3:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f78v",
+          "sec": "B",
+          "n_tok": 292,
+          "ny:yn": "5:7",
+          "yq:qy": "36:27",
+          "qn:nq": "2:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f79r",
+          "sec": "B",
+          "n_tok": 389,
+          "ny:yn": "19:10",
+          "yq:qy": "47:37",
+          "qn:nq": "7:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f79v",
+          "sec": "B",
+          "n_tok": 354,
+          "ny:yn": "17:14",
+          "yq:qy": "49:44",
+          "qn:nq": "6:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f80r",
+          "sec": "B",
+          "n_tok": 431,
+          "ny:yn": "27:18",
+          "yq:qy": "72:51",
+          "qn:nq": "6:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f80v",
+          "sec": "B",
+          "n_tok": 378,
+          "ny:yn": "15:4",
+          "yq:qy": "62:37",
+          "qn:nq": "11:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f81r",
+          "sec": "B",
+          "n_tok": 207,
+          "ny:yn": "7:5",
+          "yq:qy": "19:16",
+          "qn:nq": "2:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f81v",
+          "sec": "B",
+          "n_tok": 256,
+          "ny:yn": "14:7",
+          "yq:qy": "25:19",
+          "qn:nq": "5:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f82r",
+          "sec": "B",
+          "n_tok": 275,
+          "ny:yn": "15:8",
+          "yq:qy": "51:42",
+          "qn:nq": "4:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f82v",
+          "sec": "B",
+          "n_tok": 298,
+          "ny:yn": "13:6",
+          "yq:qy": "52:42",
+          "qn:nq": "8:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f83r",
+          "sec": "B",
+          "n_tok": 336,
+          "ny:yn": "19:9",
+          "yq:qy": "52:30",
+          "qn:nq": "6:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f83v",
+          "sec": "B",
+          "n_tok": 258,
+          "ny:yn": "8:1",
+          "yq:qy": "39:29",
+          "qn:nq": "8:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f84r",
+          "sec": "B",
+          "n_tok": 346,
+          "ny:yn": "15:11",
+          "yq:qy": "43:33",
+          "qn:nq": "5:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f84v",
+          "sec": "B",
+          "n_tok": 337,
+          "ny:yn": "16:17",
+          "yq:qy": "34:26",
+          "qn:nq": "6:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f85r1",
+          "sec": "T",
+          "n_tok": 333,
+          "ny:yn": "17:12",
+          "yq:qy": "29:19",
+          "qn:nq": "3:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f85r2",
+          "sec": "C",
+          "n_tok": 106,
+          "ny:yn": "6:3",
+          "yq:qy": "8:8",
+          "qn:nq": "1:2",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v4",
+          "sec": "C",
+          "n_tok": 48,
+          "ny:yn": "0:1",
+          "yq:qy": "4:0",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v6",
+          "sec": "T",
+          "n_tok": 479,
+          "ny:yn": "23:10",
+          "yq:qy": "43:26",
+          "qn:nq": "13:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f86v5",
+          "sec": "T",
+          "n_tok": 381,
+          "ny:yn": "17:16",
+          "yq:qy": "19:18",
+          "qn:nq": "5:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f86v3",
+          "sec": "C",
+          "n_tok": 277,
+          "ny:yn": "18:11",
+          "yq:qy": "28:15",
+          "qn:nq": "7:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f94r",
+          "sec": "H",
+          "n_tok": 82,
+          "ny:yn": "4:4",
+          "yq:qy": "8:5",
+          "qn:nq": "0:0",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f94v",
+          "sec": "H",
+          "n_tok": 101,
+          "ny:yn": "10:5",
+          "yq:qy": "11:2",
+          "qn:nq": "3:0",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f95r1",
+          "sec": "H",
+          "n_tok": 103,
+          "ny:yn": "8:13",
+          "yq:qy": "9:11",
+          "qn:nq": "0:2",
+          "ny_fwd": false,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95r2",
+          "sec": "H",
+          "n_tok": 79,
+          "ny:yn": "5:4",
+          "yq:qy": "5:6",
+          "qn:nq": "0:0",
+          "ny_fwd": true,
+          "yq_fwd": false,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95v2",
+          "sec": "H",
+          "n_tok": 64,
+          "ny:yn": "4:3",
+          "yq:qy": "4:2",
+          "qn:nq": "0:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f95v1",
+          "sec": "H",
+          "n_tok": 117,
+          "ny:yn": "6:9",
+          "yq:qy": "7:4",
+          "qn:nq": "3:2",
+          "ny_fwd": false,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": false
+        },
+        {
+          "page": "f103r",
+          "sec": "S",
+          "n_tok": 522,
+          "ny:yn": "30:19",
+          "yq:qy": "76:59",
+          "qn:nq": "10:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f103v",
+          "sec": "S",
+          "n_tok": 449,
+          "ny:yn": "37:18",
+          "yq:qy": "49:38",
+          "qn:nq": "3:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f104r",
+          "sec": "S",
+          "n_tok": 438,
+          "ny:yn": "15:6",
+          "yq:qy": "41:24",
+          "qn:nq": "11:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f104v",
+          "sec": "S",
+          "n_tok": 458,
+          "ny:yn": "15:11",
+          "yq:qy": "53:26",
+          "qn:nq": "16:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f105r",
+          "sec": "S",
+          "n_tok": 370,
+          "ny:yn": "20:16",
+          "yq:qy": "25:14",
+          "qn:nq": "7:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f105v",
+          "sec": "S",
+          "n_tok": 390,
+          "ny:yn": "21:18",
+          "yq:qy": "16:5",
+          "qn:nq": "7:2",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f106r",
+          "sec": "S",
+          "n_tok": 421,
+          "ny:yn": "25:12",
+          "yq:qy": "36:19",
+          "qn:nq": "8:7",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f106v",
+          "sec": "S",
+          "n_tok": 449,
+          "ny:yn": "26:22",
+          "yq:qy": "41:21",
+          "qn:nq": "9:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f107r",
+          "sec": "S",
+          "n_tok": 488,
+          "ny:yn": "31:27",
+          "yq:qy": "30:14",
+          "qn:nq": "15:7",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f107v",
+          "sec": "S",
+          "n_tok": 455,
+          "ny:yn": "31:23",
+          "yq:qy": "47:30",
+          "qn:nq": "7:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f108r",
+          "sec": "S",
+          "n_tok": 491,
+          "ny:yn": "26:14",
+          "yq:qy": "54:38",
+          "qn:nq": "5:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f108v",
+          "sec": "S",
+          "n_tok": 570,
+          "ny:yn": "34:21",
+          "yq:qy": "62:42",
+          "qn:nq": "11:4",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f111r",
+          "sec": "S",
+          "n_tok": 614,
+          "ny:yn": "36:25",
+          "yq:qy": "54:40",
+          "qn:nq": "7:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f111v",
+          "sec": "S",
+          "n_tok": 561,
+          "ny:yn": "42:27",
+          "yq:qy": "52:35",
+          "qn:nq": "14:11",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f112r",
+          "sec": "S",
+          "n_tok": 394,
+          "ny:yn": "22:8",
+          "yq:qy": "35:24",
+          "qn:nq": "4:3",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f112v",
+          "sec": "S",
+          "n_tok": 415,
+          "ny:yn": "30:19",
+          "yq:qy": "43:17",
+          "qn:nq": "10:4",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f113r",
+          "sec": "S",
+          "n_tok": 518,
+          "ny:yn": "31:20",
+          "yq:qy": "37:19",
+          "qn:nq": "7:8",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": false,
+          "all3_fwd": false
+        },
+        {
+          "page": "f113v",
+          "sec": "S",
+          "n_tok": 481,
+          "ny:yn": "20:17",
+          "yq:qy": "37:15",
+          "qn:nq": "8:7",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f114r",
+          "sec": "S",
+          "n_tok": 447,
+          "ny:yn": "27:17",
+          "yq:qy": "28:17",
+          "qn:nq": "22:9",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f114v",
+          "sec": "S",
+          "n_tok": 362,
+          "ny:yn": "20:15",
+          "yq:qy": "30:25",
+          "qn:nq": "17:16",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f115r",
+          "sec": "S",
+          "n_tok": 442,
+          "ny:yn": "21:11",
+          "yq:qy": "51:26",
+          "qn:nq": "8:6",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f115v",
+          "sec": "S",
+          "n_tok": 399,
+          "ny:yn": "21:10",
+          "yq:qy": "35:21",
+          "qn:nq": "11:9",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        },
+        {
+          "page": "f116r",
+          "sec": "S",
+          "n_tok": 537,
+          "ny:yn": "59:28",
+          "yq:qy": "59:33",
+          "qn:nq": "13:1",
+          "ny_fwd": true,
+          "yq_fwd": true,
+          "qn_fwd": true,
+          "all3_fwd": true
+        }
+      ]
+    },
+    "within_line_len_comparison": {
+      "Voynich_ZL_B": {
+        "n_tok": 21443,
+        "n_l1_pairs": 18751,
+        "med_len": 5.0,
+        "obs_pct": 55.35,
+        "folio_null_pct": 51.07,
+        "folio_L1_z": 12.06,
+        "within_line_null_pct": 52.55,
+        "within_line_L1_z": 9.31,
+        "between_line_var_share": 0.212,
+        "SS_oe": 1.595,
+        "SL_oe": 0.668,
+        "LL_oe": 1.116,
+        "LS_oe": 0.799,
+        "pct_short_le3": 12.5,
+        "pct_long_ge6": 48.0,
+        "top_short_le3": [
+          [
+            "ol",
+            292
+          ],
+          [
+            "ar",
+            188
+          ],
+          [
+            "or",
+            167
+          ],
+          [
+            "dar",
+            159
+          ],
+          [
+            "al",
+            116
+          ],
+          [
+            "qol",
+            104
+          ]
+        ]
+      },
+      "Voynich_IT_B": {
+        "n_tok": 22795,
+        "n_l1_pairs": 20116,
+        "med_len": 5.0,
+        "obs_pct": 57.6,
+        "folio_null_pct": 52.27,
+        "folio_L1_z": 16.3,
+        "within_line_null_pct": 53.93,
+        "within_line_L1_z": 12.23,
+        "between_line_var_share": 0.208,
+        "SS_oe": 1.493,
+        "SL_oe": 0.61,
+        "LL_oe": 1.18,
+        "LS_oe": 0.757,
+        "pct_short_le3": 15.7,
+        "pct_long_ge6": 41.9,
+        "top_short_le3": [
+          [
+            "ol",
+            417
+          ],
+          [
+            "or",
+            244
+          ],
+          [
+            "ar",
+            243
+          ],
+          [
+            "al",
+            185
+          ],
+          [
+            "dar",
+            184
+          ],
+          [
+            "qol",
+            145
+          ]
+        ]
+      },
+      "Arabic_IbnJazla_Taqwim": {
+        "n_tok": 2722,
+        "n_l1_pairs": 2419,
+        "med_len": 5.0,
+        "obs_pct": 66.68,
+        "folio_null_pct": 50.68,
+        "folio_L1_z": 17.03,
+        "within_line_null_pct": 59.17,
+        "within_line_L1_z": 9.7,
+        "between_line_var_share": 0.278,
+        "SS_oe": 1.293,
+        "SL_oe": 0.542,
+        "LL_oe": 1.38,
+        "LS_oe": 0.643,
+        "pct_short_le3": 21.1,
+        "pct_long_ge6": 48.2,
+        "top_short_le3": [
+          [
+            "من",
+            68
+          ],
+          [
+            "أو",
+            48
+          ],
+          [
+            "فيه",
+            32
+          ],
+          [
+            "ما",
+            31
+          ],
+          [
+            "ف",
+            17
+          ],
+          [
+            "ماء",
+            16
+          ]
+        ]
+      },
+      "Arabic_IbnSina_Qanun": {
+        "n_tok": 20006,
+        "n_l1_pairs": 17107,
+        "med_len": 5.0,
+        "obs_pct": 62.06,
+        "folio_null_pct": 57.62,
+        "folio_L1_z": 14.27,
+        "within_line_null_pct": 57.36,
+        "within_line_L1_z": 16.99,
+        "between_line_var_share": 0.197,
+        "SS_oe": 1.242,
+        "SL_oe": 0.79,
+        "LL_oe": 1.259,
+        "LS_oe": 0.855,
+        "pct_short_le3": 34.2,
+        "pct_long_ge6": 31.4,
+        "top_short_le3": [
+          [
+            "في",
+            1777
+          ],
+          [
+            "فصل",
+            1355
+          ],
+          [
+            "من",
+            424
+          ],
+          [
+            "على",
+            105
+          ],
+          [
+            "عشر",
+            88
+          ],
+          [
+            "وهو",
+            80
+          ]
+        ]
+      },
+      "Yoruba_Bible_NT": {
+        "n_tok": 20012,
+        "n_l1_pairs": 18724,
+        "med_len": 4.0,
+        "obs_pct": 57.02,
+        "folio_null_pct": 51.57,
+        "folio_L1_z": 15.42,
+        "within_line_null_pct": 52.39,
+        "within_line_L1_z": 14.68,
+        "between_line_var_share": 0.086,
+        "SS_oe": 1.103,
+        "SL_oe": 0.897,
+        "LL_oe": 1.151,
+        "LS_oe": 0.782,
+        "pct_short_le3": 42.4,
+        "pct_long_ge6": 30.7,
+        "top_short_le3": [
+          [
+            "siz",
+            815
+          ],
+          [
+            "ox",
+            741
+          ],
+          [
+            "tix",
+            547
+          ],
+          [
+            "ni",
+            447
+          ],
+          [
+            "pex",
+            396
+          ],
+          [
+            "nix",
+            336
+          ]
+        ]
+      },
+      "Hebrew_Rashi_Torah": {
+        "n_tok": 20007,
+        "n_l1_pairs": 18114,
+        "med_len": 4.0,
+        "obs_pct": 59.05,
+        "folio_null_pct": 57.09,
+        "folio_L1_z": 5.94,
+        "within_line_null_pct": 58.34,
+        "within_line_L1_z": 2.58,
+        "between_line_var_share": 0.152,
+        "SS_oe": 1.031,
+        "SL_oe": 0.854,
+        "LL_oe": 1.281,
+        "LS_oe": 0.982,
+        "pct_short_le3": 41.5,
+        "pct_long_ge6": 13.2,
+        "top_short_le3": [
+          [
+            "על",
+            275
+          ],
+          [
+            "את",
+            239
+          ],
+          [
+            "שם",
+            159
+          ],
+          [
+            "כמו",
+            153
+          ],
+          [
+            "הוא",
+            153
+          ],
+          [
+            "לא",
+            152
+          ]
+        ]
+      },
+      "Hebrew_IbnEzra_Torah": {
+        "n_tok": 20000,
+        "n_l1_pairs": 18071,
+        "med_len": 4.0,
+        "obs_pct": 60.2,
+        "folio_null_pct": 58.0,
+        "folio_L1_z": 6.7,
+        "within_line_null_pct": 58.99,
+        "within_line_L1_z": 4.27,
+        "between_line_var_share": 0.154,
+        "SS_oe": 1.058,
+        "SL_oe": 0.918,
+        "LL_oe": 1.246,
+        "LS_oe": 0.954,
+        "pct_short_le3": 42.7,
+        "pct_long_ge6": 10.9,
+        "top_short_le3": [
+          [
+            "כי",
+            419
+          ],
+          [
+            "כמו",
+            291
+          ],
+          [
+            "על",
+            268
+          ],
+          [
+            "לא",
+            177
+          ],
+          [
+            "הוא",
+            150
+          ],
+          [
+            "כל",
+            140
+          ]
+        ]
+      },
+      "Hebrew_Sforno_Torah": {
+        "n_tok": 20002,
+        "n_l1_pairs": 18314,
+        "med_len": 4.0,
+        "obs_pct": 57.54,
+        "folio_null_pct": 54.9,
+        "folio_L1_z": 8.17,
+        "within_line_null_pct": 55.69,
+        "within_line_L1_z": 6.35,
+        "between_line_var_share": 0.126,
+        "SS_oe": 1.05,
+        "SL_oe": 0.865,
+        "LL_oe": 1.308,
+        "LS_oe": 0.974,
+        "pct_short_le3": 38.5,
+        "pct_long_ge6": 13.5,
+        "top_short_le3": [
+          [
+            "את",
+            331
+          ],
+          [
+            "לא",
+            277
+          ],
+          [
+            "על",
+            271
+          ],
+          [
+            "כי",
+            270
+          ],
+          [
+            "כל",
+            169
+          ],
+          [
+            "שלא",
+            160
+          ]
+        ]
+      }
+    }
+  }
+}

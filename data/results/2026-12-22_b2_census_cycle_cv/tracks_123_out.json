@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "runtime_s": 142.87,
+    "n_shuf": 200,
+    "numeric_sha256": "869c7f108c8e607ebed8df716510413ef1c80eebf769c1691558ff14cdd0e8d7"
+  },
+  "track1_cross_script_and_segmented": {
+    "Voynich_ZL_B_raw": {
+      "n_pages": 83,
+      "n_tok": 12985,
+      "G_l1_4": 8.5873,
+      "G_k": 72,
+      "F_l1_4": 1.6851,
+      "F_k": 16,
+      "F_NoEd": 1.3652,
+      "F_l8_16": 0.0387,
+      "drop_pct": 80.4,
+      "ddE1_8": 3.19,
+      "dEx8": 3.27
+    },
+    "Voynich_IT_B_raw": {
+      "n_pages": 82,
+      "n_tok": 12539,
+      "G_l1_4": 10.0295,
+      "G_k": 68,
+      "F_l1_4": 2.2104,
+      "F_k": 28,
+      "F_NoEd": 2.1428,
+      "F_l8_16": 0.4084,
+      "drop_pct": 78.0,
+      "ddE1_8": 2.96,
+      "dEx8": 2.92
+    },
+    "Voynich_ZL_A_raw": {
+      "n_pages": 114,
+      "n_tok": 5885,
+      "G_l1_4": 4.6835,
+      "G_k": 9,
+      "F_l1_4": 0.0,
+      "F_k": 0,
+      "F_NoEd": 0.0468,
+      "F_l8_16": 0.0,
+      "drop_pct": 100.0,
+      "ddE1_8": 2.92,
+      "dEx8": 2.88
+    },
+    "Voynich_IT_A_raw": {
+      "n_pages": 114,
+      "n_tok": 5694,
+      "G_l1_4": 5.4585,
+      "G_k": 16,
+      "F_l1_4": 0.0019,
+      "F_k": 1,
+      "F_NoEd": 0.1054,
+      "F_l8_16": 0.0,
+      "drop_pct": 100.0,
+      "ddE1_8": 2.44,
+      "dEx8": 2.75
+    },
+    "Arabic_IbnBaytar_Herbal": {
+      "n_pages": 80,
+      "n_tok": 7802,
+      "G_l1_4": 3.2507,
+      "G_k": 20,
+      "F_l1_4": 1.4841,
+      "F_k": 10,
+      "F_NoEd": 1.4362,
+      "F_l8_16": 0.0031,
+      "drop_pct": 54.3,
+      "ddE1_8": 1.66,
+      "dEx8": 1.47
+    },
+    "Hebrew_Maimonides_Astro": {
+      "n_pages": 80,
+      "n_tok": 7697,
+      "G_l1_4": 12.9323,
+      "G_k": 125,
+      "F_l1_4": 3.1335,
+      "F_k": 35,
+      "F_NoEd": 2.9604,
+      "F_l8_16": 0.001,
+      "drop_pct": 75.8,
+      "ddE1_8": 4.64,
+      "dEx8": 4.74
+    },
+    "Greek_Dioscorides_Herbal": {
+      "n_pages": 80,
+      "n_tok": 9851,
+      "G_l1_4": 6.0682,
+      "G_k": 25,
+      "F_l1_4": 3.016,
+      "F_k": 25,
+      "F_NoEd": 2.8663,
+      "F_l8_16": 0.0034,
+      "drop_pct": 50.3,
+      "ddE1_8": -0.79,
+      "dEx8": 0.62
+    },
+    "Armenian_Heratsi_Med": {
+      "n_pages": 80,
+      "n_tok": 11993,
+      "G_l1_4": 12.4577,
+      "G_k": 78,
+      "F_l1_4": 4.1832,
+      "F_k": 52,
+      "F_NoEd": 3.8274,
+      "F_l8_16": 0.777,
+      "drop_pct": 66.4,
+      "ddE1_8": 0.78,
+      "dEx8": 2.04
+    },
+    "Persian_Mansuri_Med": {
+      "n_pages": 80,
+      "n_tok": 12492,
+      "G_l1_4": 4.1795,
+      "G_k": 35,
+      "F_l1_4": 0.3409,
+      "F_k": 10,
+      "F_NoEd": 0.7559,
+      "F_l8_16": 0.0361,
+      "drop_pct": 91.8,
+      "ddE1_8": 0.96,
+      "dEx8": 3.89
+    },
+    "Hungarian_Muncheni": {
+      "n_pages": 80,
+      "n_tok": 9848,
+      "G_l1_4": 1.2801,
+      "G_k": 13,
+      "F_l1_4": 0.5794,
+      "F_k": 7,
+      "F_NoEd": 0.7109,
+      "F_l8_16": 0.3115,
+      "drop_pct": 54.7,
+      "ddE1_8": 1.78,
+      "dEx8": 2.56
+    },
+    "Turkish_DedeKorkut": {
+      "n_pages": 80,
+      "n_tok": 6946,
+      "G_l1_4": 5.3775,
+      "G_k": 58,
+      "F_l1_4": 1.6775,
+      "F_k": 17,
+      "F_NoEd": 2.1101,
+      "F_l8_16": 0.0312,
+      "drop_pct": 68.8,
+      "ddE1_8": 4.59,
+      "dEx8": 5.91
+    },
+    "Basque_Axular_Gero": {
+      "n_pages": 80,
+      "n_tok": 8562,
+      "G_l1_4": 17.0544,
+      "G_k": 135,
+      "F_l1_4": 8.9157,
+      "F_k": 106,
+      "F_NoEd": 9.2307,
+      "F_l8_16": 0.3878,
+      "drop_pct": 47.7,
+      "ddE1_8": 2.03,
+      "dEx8": 2.76
+    },
+    "OldCzech_Herbar": {
+      "n_pages": 65,
+      "n_tok": 9271,
+      "G_l1_4": 4.6711,
+      "G_k": 24,
+      "F_l1_4": 2.2241,
+      "F_k": 9,
+      "F_NoEd": 1.8872,
+      "F_l8_16": 0.058,
+      "drop_pct": 52.4,
+      "ddE1_8": 1.44,
+      "dEx8": 1.59
+    },
+    "Occitan_Herbal_Cont": {
+      "n_pages": 38,
+      "n_tok": 5968,
+      "G_l1_4": 6.4914,
+      "G_k": 24,
+      "F_l1_4": 3.3183,
+      "F_k": 16,
+      "F_NoEd": 2.9935,
+      "F_l8_16": 0.0772,
+      "drop_pct": 48.9,
+      "ddE1_8": 0.23,
+      "dEx8": 0.77
+    },
+    "ENHG_Hortus_Sanitatis": {
+      "n_pages": 80,
+      "n_tok": 12750,
+      "G_l1_4": 23.4104,
+      "G_k": 137,
+      "F_l1_4": 15.9592,
+      "F_k": 111,
+      "F_NoEd": 15.5809,
+      "F_l8_16": 2.4235,
+      "drop_pct": 31.8,
+      "ddE1_8": 0.12,
+      "dEx8": 1.53
+    },
+    "Latin_Alphita_Glossary": {
+      "n_pages": 61,
+      "n_tok": 6455,
+      "G_l1_4": 0.9842,
+      "G_k": 6,
+      "F_l1_4": 0.4354,
+      "F_k": 6,
+      "F_NoEd": 0.1827,
+      "F_l8_16": 0.0279,
+      "drop_pct": 55.8,
+      "ddE1_8": 4.01,
+      "dEx8": 4.5
+    },
+    "Latin_Egerton747_Cont": {
+      "n_pages": 80,
+      "n_tok": 9827,
+      "G_l1_4": 17.8348,
+      "G_k": 101,
+      "F_l1_4": 6.3473,
+      "F_k": 51,
+      "F_NoEd": 6.5312,
+      "F_l8_16": 1.6062,
+      "drop_pct": 64.4,
+      "ddE1_8": 1.21,
+      "dEx8": 3.19
+    },
+    "SEG_Egerton_80Entries": {
+      "n_pages": 80,
+      "n_tok": 9513,
+      "G_l1_4": 14.9947,
+      "G_k": 75,
+      "F_l1_4": 6.1704,
+      "F_k": 51,
+      "F_NoEd": 6.0221,
+      "F_l8_16": 1.8962,
+      "drop_pct": 58.8,
+      "ddE1_8": 1.77,
+      "dEx8": 2.8
+    },
+    "SEG_Arabic_80Entries": {
+      "n_pages": 80,
+      "n_tok": 7245,
+      "G_l1_4": 2.9704,
+      "G_k": 11,
+      "F_l1_4": 1.7323,
+      "F_k": 6,
+      "F_NoEd": 1.7306,
+      "F_l8_16": 0.1459,
+      "drop_pct": 41.7,
+      "ddE1_8": 1.73,
+      "dEx8": 1.91
+    },
+    "SEG_Greek_80Entries": {
+      "n_pages": 77,
+      "n_tok": 8913,
+      "G_l1_4": 3.1933,
+      "G_k": 11,
+      "F_l1_4": 1.8017,
+      "F_k": 12,
+      "F_NoEd": 1.8458,
+      "F_l8_16": 0.0671,
+      "drop_pct": 43.6,
+      "ddE1_8": -0.83,
+      "dEx8": 0.55
+    },
+    "SEG_Occitan_HerbEntries": {
+      "n_pages": 43,
+      "n_tok": 5916,
+      "G_l1_4": 7.2461,
+      "G_k": 24,
+      "F_l1_4": 3.979,
+      "F_k": 18,
+      "F_NoEd": 4.0787,
+      "F_l8_16": 0.3213,
+      "drop_pct": 45.1,
+      "ddE1_8": 0.05,
+      "dEx8": 0.57
+    },
+    "SEG_Egerton_Nomen200": {
+      "n_pages": 80,
+      "n_tok": 32526,
+      "G_l1_4": 145.0839,
+      "G_k": 157,
+      "F_l1_4": 138.5198,
+      "F_k": 157,
+      "F_NoEd": 137.5872,
+      "F_l8_16": 4.9991,
+      "drop_pct": 4.5,
+      "ddE1_8": 1.48,
+      "dEx8": 1.98
+    }
+  },
+  "track2_currier_a_rhythm": {
+    "ZL_A": {
+      "class_counts": {
+        "CH": 2151,
+        "OTH": 1868,
+        "*Y": 1689,
+        "QO": 1088,
+        "D*": 1082,
+        "SH": 996,
+        "*L": 955,
+        "*R": 804,
+        "DAIIN": 598
+      },
+      "top_lifts_lag1": [
+        {
+          "pair": "SH->QO",
+          "n": 154,
+          "ratio": 1.853
+        },
+        {
+          "pair": "*R->SH",
+          "n": 101,
+          "ratio": 1.645
+        },
+        {
+          "pair": "SH->SH",
+          "n": 118,
+          "ratio": 1.551
+        },
+        {
+          "pair": "*L->D*",
+          "n": 122,
+          "ratio": 1.539
+        },
+        {
+          "pair": "QO->QO",
+          "n": 135,
+          "ratio": 1.487
+        },
+        {
+          "pair": "*L->SH",
+          "n": 106,
+          "ratio": 1.453
+        },
+        {
+          "pair": "*L->CH",
+          "n": 223,
+          "ratio": 1.415
+        },
+        {
+          "pair": "QO->CH",
+          "n": 243,
+          "ratio": 1.354
+        },
+        {
+          "pair": "*R->CH",
+          "n": 179,
+          "ratio": 1.35
+        },
+        {
+          "pair": "CH->CH",
+          "n": 467,
+          "ratio": 1.316
+        }
+      ],
+      "top_lifts_lag2": [
+        {
+          "pair": "SH->SH",
+          "n": 117,
+          "ratio": 1.831
+        },
+        {
+          "pair": "*L->*L",
+          "n": 88,
+          "ratio": 1.498
+        },
+        {
+          "pair": "*R->*L",
+          "n": 70,
+          "ratio": 1.415
+        },
+        {
+          "pair": "D*->D*",
+          "n": 106,
+          "ratio": 1.406
+        },
+        {
+          "pair": "QO->QO",
+          "n": 106,
+          "ratio": 1.39
+        },
+        {
+          "pair": "QO->*L",
+          "n": 92,
+          "ratio": 1.375
+        },
+        {
+          "pair": "SH->DAIIN",
+          "n": 52,
+          "ratio": 1.356
+        },
+        {
+          "pair": "CH->DAIIN",
+          "n": 107,
+          "ratio": 1.292
+        },
+        {
+          "pair": "CH->CH",
+          "n": 381,
+          "ratio": 1.279
+        },
+        {
+          "pair": "QO->*Y",
+          "n": 149,
+          "ratio": 1.259
+        }
+      ],
+      "l_vs_r_z": {
+        "lag1": {
+          "n": 1390,
+          "same_pct": 58.35,
+          "null_pct": 52.48,
+          "delta_pp": 5.87,
+          "z": 4.24
+        },
+        "lag2": {
+          "n": 1161,
+          "same_pct": 54.35,
+          "null_pct": 52.56,
+          "delta_pp": 1.79,
+          "z": 1.2
+        },
+        "lag3": {
+          "n": 938,
+          "same_pct": 54.58,
+          "null_pct": 52.51,
+          "delta_pp": 2.07,
+          "z": 1.24
+        },
+        "lag4": {
+          "n": 688,
+          "same_pct": 53.63,
+          "null_pct": 52.42,
+          "delta_pp": 1.21,
+          "z": 0.69
+        }
+      },
+      "top12_word_bigrams": [
+        [
+          "chol daiin",
+          32
+        ],
+        [
+          "chol chol",
+          23
+        ],
+        [
+          "s aiin",
+          22
+        ],
+        [
+          "daiin cthy",
+          11
+        ],
+        [
+          "or aiin",
+          10
+        ],
+        [
+          "chor daiin",
+          9
+        ],
+        [
+          "shol daiin",
+          9
+        ],
+        [
+          "o l",
+          8
+        ],
+        [
+          "chor chol",
+          8
+        ],
+        [
+          "daiin cthor",
+          8
+        ],
+        [
+          "s chol",
+          8
+        ],
+        [
+          "daiin dain",
+          8
+        ]
+      ]
+    },
+    "IT_A": {
+      "class_counts": {
+        "CH": 2111,
+        "OTH": 1749,
+        "*Y": 1669,
+        "D*": 1094,
+        "QO": 1089,
+        "SH": 1000,
+        "*L": 961,
+        "*R": 805,
+        "DAIIN": 603
+      },
+      "top_lifts_lag1": [
+        {
+          "pair": "SH->QO",
+          "n": 152,
+          "ratio": 1.8
+        },
+        {
+          "pair": "*R->SH",
+          "n": 102,
+          "ratio": 1.634
+        },
+        {
+          "pair": "SH->SH",
+          "n": 119,
+          "ratio": 1.534
+        },
+        {
+          "pair": "*L->D*",
+          "n": 123,
+          "ratio": 1.508
+        },
+        {
+          "pair": "QO->QO",
+          "n": 137,
+          "ratio": 1.489
+        },
+        {
+          "pair": "*L->SH",
+          "n": 108,
+          "ratio": 1.449
+        },
+        {
+          "pair": "*L->CH",
+          "n": 221,
+          "ratio": 1.404
+        },
+        {
+          "pair": "*R->*R",
+          "n": 69,
+          "ratio": 1.373
+        },
+        {
+          "pair": "*R->CH",
+          "n": 181,
+          "ratio": 1.373
+        },
+        {
+          "pair": "CH->CH",
+          "n": 468,
+          "ratio": 1.354
+        }
+      ],
+      "top_lifts_lag2": [
+        {
+          "pair": "SH->SH",
+          "n": 118,
+          "ratio": 1.817
+        },
+        {
+          "pair": "*L->*L",
+          "n": 94,
+          "ratio": 1.567
+        },
+        {
+          "pair": "QO->QO",
+          "n": 109,
+          "ratio": 1.415
+        },
+        {
+          "pair": "*R->*L",
+          "n": 70,
+          "ratio": 1.393
+        },
+        {
+          "pair": "QO->*L",
+          "n": 94,
+          "ratio": 1.383
+        },
+        {
+          "pair": "D*->D*",
+          "n": 106,
+          "ratio": 1.364
+        },
+        {
+          "pair": "SH->DAIIN",
+          "n": 52,
+          "ratio": 1.328
+        },
+        {
+          "pair": "CH->CH",
+          "n": 371,
+          "ratio": 1.282
+        },
+        {
+          "pair": "*Y->DAIIN",
+          "n": 83,
+          "ratio": 1.27
+        },
+        {
+          "pair": "*L->QO",
+          "n": 86,
+          "ratio": 1.265
+        }
+      ],
+      "l_vs_r_z": {
+        "lag1": {
+          "n": 1402,
+          "same_pct": 57.49,
+          "null_pct": 52.58,
+          "delta_pp": 4.91,
+          "z": 3.62
+        },
+        "lag2": {
+          "n": 1162,
+          "same_pct": 54.82,
+          "null_pct": 52.66,
+          "delta_pp": 2.16,
+          "z": 1.43
+        },
+        "lag3": {
+          "n": 915,
+          "same_pct": 53.77,
+          "null_pct": 52.55,
+          "delta_pp": 1.22,
+          "z": 0.76
+        },
+        "lag4": {
+          "n": 689,
+          "same_pct": 53.7,
+          "null_pct": 52.37,
+          "delta_pp": 1.33,
+          "z": 0.69
+        }
+      },
+      "top12_word_bigrams": [
+        [
+          "chol daiin",
+          33
+        ],
+        [
+          "chol chol",
+          22
+        ],
+        [
+          "s aiin",
+          13
+        ],
+        [
+          "daiin daiin",
+          13
+        ],
+        [
+          "daiin cthy",
+          11
+        ],
+        [
+          "shol daiin",
+          10
+        ],
+        [
+          "or aiin",
+          10
+        ],
+        [
+          "chor daiin",
+          9
+        ],
+        [
+          "chor chol",
+          9
+        ],
+        [
+          "chol cthol",
+          8
+        ],
+        [
+          "chy daiin",
+          8
+        ],
+        [
+          "daiin cthor",
+          8
+        ]
+      ]
+    }
+  },
+  "track2_currier_b_para_line": {
+    "ZL_B": {
+      "para_top": {
+        "n": 4293,
+        "base_qo_pct": 19.7,
+        "base_chsh_pct": 21.7,
+        "dy_n": 1206,
+        "dy_to_qo_pct": 36.1,
+        "dy_to_qo_ratio": 1.83,
+        "chsh_to_qo_ratio": 1.351,
+        "qo_to_chsh_ratio": 1.023
+      },
+      "para_cont": {
+        "n": 13654,
+        "base_qo_pct": 18.7,
+        "base_chsh_pct": 25.4,
+        "dy_n": 3338,
+        "dy_to_qo_pct": 36.9,
+        "dy_to_qo_ratio": 1.967,
+        "chsh_to_qo_ratio": 1.55,
+        "qo_to_chsh_ratio": 1.2
+      },
+      "para_end": {
+        "n": 2651,
+        "base_qo_pct": 13.4,
+        "base_chsh_pct": 31.6,
+        "dy_n": 480,
+        "dy_to_qo_pct": 29.0,
+        "dy_to_qo_ratio": 2.162,
+        "chsh_to_qo_ratio": 1.403,
+        "qo_to_chsh_ratio": 1.093
+      },
+      "line_mid": {
+        "n": 15686,
+        "base_qo_pct": 19.7,
+        "base_chsh_pct": 25.2,
+        "dy_n": 3916,
+        "dy_to_qo_pct": 37.1,
+        "dy_to_qo_ratio": 1.885,
+        "chsh_to_qo_ratio": 1.453,
+        "qo_to_chsh_ratio": 1.19
+      },
+      "line_end_pair": {
+        "n": 2409,
+        "base_qo_pct": 10.9,
+        "base_chsh_pct": 15.7,
+        "dy_n": 617,
+        "dy_to_qo_pct": 23.3,
+        "dy_to_qo_ratio": 2.146,
+        "chsh_to_qo_ratio": 1.611,
+        "qo_to_chsh_ratio": 1.142
+      }
+    },
+    "IT_B": {
+      "para_top": {
+        "n": 4340,
+        "base_qo_pct": 19.5,
+        "base_chsh_pct": 21.8,
+        "dy_n": 1222,
+        "dy_to_qo_pct": 35.2,
+        "dy_to_qo_ratio": 1.801,
+        "chsh_to_qo_ratio": 1.396,
+        "qo_to_chsh_ratio": 1.014
+      },
+      "para_cont": {
+        "n": 13298,
+        "base_qo_pct": 19.1,
+        "base_chsh_pct": 25.6,
+        "dy_n": 3313,
+        "dy_to_qo_pct": 36.9,
+        "dy_to_qo_ratio": 1.929,
+        "chsh_to_qo_ratio": 1.534,
+        "qo_to_chsh_ratio": 1.199
+      },
+      "para_end": {
+        "n": 2691,
+        "base_qo_pct": 13.7,
+        "base_chsh_pct": 31.4,
+        "dy_n": 503,
+        "dy_to_qo_pct": 29.2,
+        "dy_to_qo_ratio": 2.137,
+        "chsh_to_qo_ratio": 1.444,
+        "qo_to_chsh_ratio": 1.11
+      },
+      "line_mid": {
+        "n": 15442,
+        "base_qo_pct": 20.0,
+        "base_chsh_pct": 25.3,
+        "dy_n": 3933,
+        "dy_to_qo_pct": 37.0,
+        "dy_to_qo_ratio": 1.847,
+        "chsh_to_qo_ratio": 1.45,
+        "qo_to_chsh_ratio": 1.194
+      },
+      "line_end_pair": {
+        "n": 2402,
+        "base_qo_pct": 10.4,
+        "base_chsh_pct": 15.9,
+        "dy_n": 615,
+        "dy_to_qo_pct": 22.1,
+        "dy_to_qo_ratio": 2.133,
+        "chsh_to_qo_ratio": 1.647,
+        "qo_to_chsh_ratio": 1.093
+      }
+    }
+  },
+  "track3_edge_strip_and_wrap": {
+    "ZL_B": {
+      "pos0_raw_chsh_pct": 6.0,
+      "pos0_stripped_chsh_pct": 15.3,
+      "pos1_chsh_pct": 36.0,
+      "inline": {
+        "n": 20598,
+        "base_qo_pct": 18.3,
+        "base_chsh_pct": 25.4,
+        "dy_n": 5024,
+        "dy_to_qo_pct": 35.9,
+        "dy_to_qo_ratio": 1.968,
+        "chsh_to_qo_ratio": 1.488,
+        "qo_to_chsh_ratio": 1.145
+      },
+      "wrap_last_to_w0": {
+        "n": 1984,
+        "base_qo_pct": 14.4,
+        "base_chsh_pct": 7.2,
+        "dy_n": 352,
+        "dy_to_qo_pct": 17.9,
+        "dy_to_qo_ratio": 1.242,
+        "chsh_to_qo_ratio": 0.966,
+        "qo_to_chsh_ratio": 1.186
+      },
+      "wrap_last_to_w0_stripped": {
+        "n": 1984,
+        "base_qo_pct": 14.4,
+        "base_chsh_pct": 18.6,
+        "dy_n": 352,
+        "dy_to_qo_pct": 17.9,
+        "dy_to_qo_ratio": 1.242,
+        "chsh_to_qo_ratio": 0.966,
+        "qo_to_chsh_ratio": 0.804
+      },
+      "wrap_last_to_w1_skip_pos0": {
+        "n": 1970,
+        "base_qo_pct": 16.8,
+        "base_chsh_pct": 37.1,
+        "dy_n": 348,
+        "dy_to_qo_pct": 16.1,
+        "dy_to_qo_ratio": 0.958,
+        "chsh_to_qo_ratio": 1.059,
+        "qo_to_chsh_ratio": 1.026
+      },
+      "cross_line_mi_500perms": {
+        "inline_lag1_bits": 0.09874,
+        "inline_lag2_bits": 0.05528,
+        "last_to_w0": {
+          "n": 1984,
+          "obs_bits": 0.10628,
+          "null_bits": 0.10118,
+          "excess_bits": 0.0051,
+          "z": 0.61
+        },
+        "last_to_w1_skip_pos0": {
+          "n": 1970,
+          "obs_bits": 0.16669,
+          "null_bits": 0.167,
+          "excess_bits": -0.00031,
+          "z": -0.03
+        },
+        "last_to_w0_stripped": {
+          "n": 1984,
+          "obs_bits": 0.11981,
+          "null_bits": 0.12344,
+          "excess_bits": -0.00363,
+          "z": -0.41
+        }
+      }
+    },
+    "IT_B": {
+      "pos0_raw_chsh_pct": 5.8,
+      "pos0_stripped_chsh_pct": 16.1,
+      "pos1_chsh_pct": 35.8,
+      "inline": {
+        "n": 20329,
+        "base_qo_pct": 18.5,
+        "base_chsh_pct": 25.5,
+        "dy_n": 5038,
+        "dy_to_qo_pct": 35.7,
+        "dy_to_qo_ratio": 1.931,
+        "chsh_to_qo_ratio": 1.491,
+        "qo_to_chsh_ratio": 1.146
+      },
+      "wrap_last_to_w0": {
+        "n": 1960,
+        "base_qo_pct": 14.6,
+        "base_chsh_pct": 7.0,
+        "dy_n": 344,
+        "dy_to_qo_pct": 18.6,
+        "dy_to_qo_ratio": 1.275,
+        "chsh_to_qo_ratio": 0.933,
+        "qo_to_chsh_ratio": 1.208
+      },
+      "wrap_last_to_w0_stripped": {
+        "n": 1960,
+        "base_qo_pct": 14.6,
+        "base_chsh_pct": 19.7,
+        "dy_n": 344,
+        "dy_to_qo_pct": 18.6,
+        "dy_to_qo_ratio": 1.275,
+        "chsh_to_qo_ratio": 0.933,
+        "qo_to_chsh_ratio": 0.903
+      },
+      "wrap_last_to_w1_skip_pos0": {
+        "n": 1946,
+        "base_qo_pct": 17.6,
+        "base_chsh_pct": 36.4,
+        "dy_n": 341,
+        "dy_to_qo_pct": 16.7,
+        "dy_to_qo_ratio": 0.948,
+        "chsh_to_qo_ratio": 1.043,
+        "qo_to_chsh_ratio": 0.977
+      },
+      "cross_line_mi_500perms": {
+        "inline_lag1_bits": 0.09864,
+        "inline_lag2_bits": 0.05615,
+        "last_to_w0": {
+          "n": 1960,
+          "obs_bits": 0.10792,
+          "null_bits": 0.09765,
+          "excess_bits": 0.01027,
+          "z": 1.16
+        },
+        "last_to_w1_skip_pos0": {
+          "n": 1946,
+          "obs_bits": 0.1582,
+          "null_bits": 0.16577,
+          "excess_bits": -0.00757,
+          "z": -0.88
+        },
+        "last_to_w0_stripped": {
+          "n": 1960,
+          "obs_bits": 0.12005,
+          "null_bits": 0.11452,
+          "excess_bits": 0.00553,
+          "z": 0.6
+        }
+      }
+    },
+    "ZL_A_mi": {
+      "inline_lag1_bits": 0.10892,
+      "inline_lag2_bits": 0.09314,
+      "last_to_w0": {
+        "n": 1299,
+        "obs_bits": 0.13117,
+        "null_bits": 0.11351,
+        "excess_bits": 0.01766,
+        "z": 1.6
+      },
+      "last_to_w1_skip_pos0": {
+        "n": 1292,
+        "obs_bits": 0.1856,
+        "null_bits": 0.19178,
+        "excess_bits": -0.00618,
+        "z": -0.45
+      },
+      "last_to_w0_stripped": {
+        "n": 1299,
+        "obs_bits": 0.17337,
+        "null_bits": 0.13907,
+        "excess_bits": 0.0343,
+        "z": 2.73
+      }
+    },
+    "IT_A_mi": {
+      "inline_lag1_bits": 0.10051,
+      "inline_lag2_bits": 0.09087,
+      "last_to_w0": {
+        "n": 1280,
+        "obs_bits": 0.12143,
+        "null_bits": 0.10797,
+        "excess_bits": 0.01346,
+        "z": 1.22
+      },
+      "last_to_w1_skip_pos0": {
+        "n": 1275,
+        "obs_bits": 0.18056,
+        "null_bits": 0.18589,
+        "excess_bits": -0.00533,
+        "z": -0.42
+      },
+      "last_to_w0_stripped": {
+        "n": 1280,
+        "obs_bits": 0.16747,
+        "null_bits": 0.13824,
+        "excess_bits": 0.02923,
+        "z": 2.37
+      }
+    }
+  }
+}

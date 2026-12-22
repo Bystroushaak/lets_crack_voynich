@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "runtime_s": 24.54
+  },
+  "results": {
+    "dir_asym": {
+      "ZL_B_strict": {
+        "counts": {
+          "n->y": 1214,
+          "y->n": 776,
+          "y->qo": 2218,
+          "qo->y": 1509,
+          "n->qo": 191,
+          "qo->n": 397
+        },
+        "ny_minus_yn_z": 11.38,
+        "ny_minus_yn_obs_vs_null": [
+          438,
+          110.4
+        ],
+        "yq_minus_qy_z": 21.01,
+        "yq_minus_qy_obs_vs_null": [
+          709,
+          54.3
+        ],
+        "nq_minus_qn_z": -10.21,
+        "nq_minus_qn_obs_vs_null": [
+          -206,
+          43.2
+        ]
+      },
+      "ZL_B_strict_secB": {
+        "counts": {
+          "n->y": 282,
+          "y->n": 156,
+          "y->qo": 853,
+          "qo->y": 628,
+          "n->qo": 18,
+          "qo->n": 107
+        },
+        "ny_minus_yn_z": 7.58,
+        "ny_minus_yn_obs_vs_null": [
+          126,
+          15.9
+        ],
+        "yq_minus_qy_z": 12.24,
+        "yq_minus_qy_obs_vs_null": [
+          225,
+          -2.9
+        ],
+        "nq_minus_qn_z": -6.66,
+        "nq_minus_qn_obs_vs_null": [
+          -89,
+          -0.9
+        ]
+      },
+      "ZL_B_strict_secS": {
+        "counts": {
+          "n->y": 634,
+          "y->n": 412,
+          "y->qo": 975,
+          "qo->y": 591,
+          "n->qo": 131,
+          "qo->n": 224
+        },
+        "ny_minus_yn_z": 7.31,
+        "ny_minus_yn_obs_vs_null": [
+          222,
+          67.9
+        ],
+        "yq_minus_qy_z": 14.42,
+        "yq_minus_qy_obs_vs_null": [
+          384,
+          45.9
+        ],
+        "nq_minus_qn_z": -7.19,
+        "nq_minus_qn_obs_vs_null": [
+          -93,
+          34.1
+        ]
+      },
+      "ZL_B_strict_secH": {
+        "counts": {
+          "n->y": 163,
+          "y->n": 129,
+          "y->qo": 180,
+          "qo->y": 138,
+          "n->qo": 19,
+          "qo->n": 30
+        },
+        "ny_minus_yn_z": 1.77,
+        "ny_minus_yn_obs_vs_null": [
+          34,
+          14.4
+        ],
+        "yq_minus_qy_z": 3.39,
+        "yq_minus_qy_obs_vs_null": [
+          42,
+          5.4
+        ],
+        "nq_minus_qn_z": -2.24,
+        "nq_minus_qn_obs_vs_null": [
+          -11,
+          5.3
+        ]
+      },
+      "ZL_B_strict_secT": {
+        "counts": {
+          "n->y": 108,
+          "y->n": 61,
+          "y->qo": 169,
+          "qo->y": 128,
+          "n->qo": 19,
+          "qo->n": 29
+        },
+        "ny_minus_yn_z": 3.79,
+        "ny_minus_yn_obs_vs_null": [
+          47,
+          11.3
+        ],
+        "yq_minus_qy_z": 4.39,
+        "yq_minus_qy_obs_vs_null": [
+          41,
+          -4.7
+        ],
+        "nq_minus_qn_z": -1.77,
+        "nq_minus_qn_obs_vs_null": [
+          -10,
+          3.3
+        ]
+      },
+      "IT_B_strict": {
+        "counts": {
+          "n->y": 1215,
+          "y->n": 773,
+          "y->qo": 2269,
+          "qo->y": 1539,
+          "n->qo": 191,
+          "qo->n": 407
+        },
+        "ny_minus_yn_z": 10.97,
+        "ny_minus_yn_obs_vs_null": [
+          442,
+          103.6
+        ],
+        "yq_minus_qy_z": 20.63,
+        "yq_minus_qy_obs_vs_null": [
+          730,
+          30.7
+        ],
+        "nq_minus_qn_z": -9.91,
+        "nq_minus_qn_obs_vs_null": [
+          -216,
+          28.6
+        ]
+      },
+      "IT_B_strict_secB": {
+        "counts": {
+          "n->y": 288,
+          "y->n": 167,
+          "y->qo": 886,
+          "qo->y": 652,
+          "n->qo": 18,
+          "qo->n": 110
+        },
+        "ny_minus_yn_z": 7.2,
+        "ny_minus_yn_obs_vs_null": [
+          121,
+          21.2
+        ],
+        "yq_minus_qy_z": 12.1,
+        "yq_minus_qy_obs_vs_null": [
+          234,
+          -15.9
+        ],
+        "nq_minus_qn_z": -7.48,
+        "nq_minus_qn_obs_vs_null": [
+          -92,
+          -3.5
+        ]
+      },
+      "IT_B_strict_secS": {
+        "counts": {
+          "n->y": 640,
+          "y->n": 404,
+          "y->qo": 991,
+          "qo->y": 602,
+          "n->qo": 128,
+          "qo->n": 230
+        },
+        "ny_minus_yn_z": 7.95,
+        "ny_minus_yn_obs_vs_null": [
+          236,
+          60.6
+        ],
+        "yq_minus_qy_z": 15.18,
+        "yq_minus_qy_obs_vs_null": [
+          389,
+          39.4
+        ],
+        "nq_minus_qn_z": -6.6,
+        "nq_minus_qn_obs_vs_null": [
+          -102,
+          24.5
+        ]
+      },
+      "IT_B_strict_secH": {
+        "counts": {
+          "n->y": 157,
+          "y->n": 129,
+          "y->qo": 177,
+          "qo->y": 135,
+          "n->qo": 20,
+          "qo->n": 28
+        },
+        "ny_minus_yn_z": 1.81,
+        "ny_minus_yn_obs_vs_null": [
+          28,
+          6.7
+        ],
+        "yq_minus_qy_z": 3.65,
+        "yq_minus_qy_obs_vs_null": [
+          42,
+          4.9
+        ],
+        "nq_minus_qn_z": -1.98,
+        "nq_minus_qn_obs_vs_null": [
+          -8,
+          6.2
+        ]
+      },
+      "IT_B_strict_secT": {
+        "counts": {
+          "n->y": 106,
+          "y->n": 58,
+          "y->qo": 175,
+          "qo->y": 127,
+          "n->qo": 20,
+          "qo->n": 31
+        },
+        "ny_minus_yn_z": 3.66,
+        "ny_minus_yn_obs_vs_null": [
+          48,
+          13.3
+        ],
+        "yq_minus_qy_z": 4.84,
+        "yq_minus_qy_obs_vs_null": [
+          48,
+          -1.5
+        ],
+        "nq_minus_qn_z": -2.04,
+        "nq_minus_qn_obs_vs_null": [
+          -11,
+          3.2
+        ]
+      },
+      "ZL_A_strict": {
+        "counts": {
+          "n->y": 379,
+          "y->n": 324,
+          "y->qo": 345,
+          "qo->y": 278,
+          "n->qo": 118,
+          "qo->n": 141
+        },
+        "ny_minus_yn_z": 1.45,
+        "ny_minus_yn_obs_vs_null": [
+          55,
+          23.2
+        ],
+        "yq_minus_qy_z": 5.34,
+        "yq_minus_qy_obs_vs_null": [
+          67,
+          -23.1
+        ],
+        "nq_minus_qn_z": -1.61,
+        "nq_minus_qn_obs_vs_null": [
+          -23,
+          -1.7
+        ]
+      },
+      "IT_A_strict": {
+        "counts": {
+          "n->y": 378,
+          "y->n": 327,
+          "y->qo": 350,
+          "qo->y": 279,
+          "n->qo": 117,
+          "qo->n": 143
+        },
+        "ny_minus_yn_z": 1.19,
+        "ny_minus_yn_obs_vs_null": [
+          51,
+          26.8
+        ],
+        "yq_minus_qy_z": 5.7,
+        "yq_minus_qy_obs_vs_null": [
+          71,
+          -21.7
+        ],
+        "nq_minus_qn_z": -1.28,
+        "nq_minus_qn_obs_vs_null": [
+          -26,
+          -9.0
+        ]
+      }
+    },
+    "length_matrix": {
+      "ZL_B_strict": {
+        "counts": [
+          [
+            433,
+            1018,
+            655
+          ],
+          [
+            1038,
+            3113,
+            3305
+          ],
+          [
+            946,
+            3467,
+            4776
+          ]
+        ],
+        "oe_ratio_S_M_L": [
+          [
+            1.595,
+            1.193,
+            0.668
+          ],
+          [
+            1.08,
+            1.03,
+            0.951
+          ],
+          [
+            0.799,
+            0.931,
+            1.116
+          ]
+        ],
+        "row_pct": [
+          [
+            20.6,
+            48.3,
+            31.1
+          ],
+          [
+            13.9,
+            41.8,
+            44.3
+          ],
+          [
+            10.3,
+            37.7,
+            52.0
+          ]
+        ]
+      },
+      "IT_B_strict": {
+        "counts": [
+          [
+            679,
+            1455,
+            701
+          ],
+          [
+            1492,
+            3797,
+            3290
+          ],
+          [
+            1057,
+            3482,
+            4163
+          ]
+        ],
+        "oe_ratio_S_M_L": [
+          [
+            1.493,
+            1.182,
+            0.61
+          ],
+          [
+            1.084,
+            1.019,
+            0.946
+          ],
+          [
+            0.757,
+            0.922,
+            1.18
+          ]
+        ],
+        "row_pct": [
+          [
+            24.0,
+            51.3,
+            24.7
+          ],
+          [
+            17.4,
+            44.3,
+            38.3
+          ],
+          [
+            12.1,
+            40.0,
+            47.8
+          ]
+        ]
+      },
+      "ZL_A_strict": {
+        "counts": [
+          [
+            255,
+            574,
+            367
+          ],
+          [
+            664,
+            1911,
+            1400
+          ],
+          [
+            465,
+            1428,
+            1282
+          ]
+        ],
+        "oe_ratio_S_M_L": [
+          [
+            1.286,
+            1.024,
+            0.84
+          ],
+          [
+            1.007,
+            1.025,
+            0.964
+          ],
+          [
+            0.883,
+            0.959,
+            1.105
+          ]
+        ],
+        "row_pct": [
+          [
+            21.3,
+            48.0,
+            30.7
+          ],
+          [
+            16.7,
+            48.1,
+            35.2
+          ],
+          [
+            14.6,
+            45.0,
+            40.4
+          ]
+        ]
+      },
+      "IT_A_strict": {
+        "counts": [
+          [
+            385,
+            755,
+            401
+          ],
+          [
+            905,
+            2179,
+            1323
+          ],
+          [
+            521,
+            1410,
+            1089
+          ]
+        ],
+        "oe_ratio_S_M_L": [
+          [
+            1.237,
+            1.011,
+            0.83
+          ],
+          [
+            1.017,
+            1.021,
+            0.957
+          ],
+          [
+            0.854,
+            0.964,
+            1.15
+          ]
+        ],
+        "row_pct": [
+          [
+            25.0,
+            49.0,
+            26.0
+          ],
+          [
+            20.5,
+            49.4,
+            30.0
+          ],
+          [
+            17.3,
+            46.7,
+            36.1
+          ]
+        ]
+      }
+    },
+    "synth_2reg_3slot": {
+      "sk0": -2.62,
+      "extL1": 15.58,
+      "medL1": -5.67,
+      "yn_L123": [
+        8.67,
+        0.82,
+        3.11
+      ],
+      "tent": -7.85,
+      "G_raw": 0.18,
+      "F_raw": 0.0,
+      "F_NoEd_raw": 0.0,
+      "F_l8_16_raw": 0.0,
+      "drop_pct": 100.0
+    }
+  }
+}
