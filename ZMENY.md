@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 22 Dec 2026
 
+- 20:40 · **The ending of a word acts on `q` almost only in the next word, and does not choose the gallows.** +0.39 for the next word, at most +0.03 two to four words away or backwards, on ZL and IT alike; share of `ot` 0.48 to 0.53 after any ending. A finger passing `q` on ring 1 does not write its anchor and is below the plain rule; backwards the drawn ring is worse than dealt items. → `docs/fakta/fakta.toml` (I656, I657), `data/results/2026-12-22_clean_q_memory/README.md`
+
 - 20:15 · **Three more forms of the four beaks fail; in one of them the drawn wheel is below every dealt wheel.** With `q` and `dy` as marks, across a space, or with three letters per word and one ring quarter per beak: none above dealt items; in the last the drawn wheel writes 0.177 against 0.210, below all 60 dealt wheels, cause untested (not a poverty of the quarter). → `docs/fakta/fakta.toml` (I655), `data/results/2026-12-22_clean_beak_variants/README.md`
 
 - 19:55 · **Four beaks, one set to the letter and three copying one word, write no more than dealt items; `q` after a `y` word is as common as at a line start.** After an idea of RemoteFox: 158 of 634 words vs 151.6 dealt, half the words never written. I653 corrected: the low side of `q` before `ok` / `ot` is the `a` family (32 % / 16 %), not the missing `y`. → `docs/fakta/fakta.toml` (I654, I653), `data/results/2026-12-22_clean_four_beaks/README.md`
