@@ -7205,3 +7205,43 @@ sekce = "I"
 fakt = "[External (PR #18, LLM-assisted): in Currier B adjacent words in a line show three one-way asymmetries between the classes non-qo -n, non-qo -y and qo- (-n -> -y 1214:776, -y -> qo- 2218:1509, qo- -> -n 397:191 on ZL; z +10 / +20 / +11 against tags shuffled within the page at the same word position; +3.3 / +11.8 / +6.4 without the 20 most frequent words); A has only -y -> qo-; recounted here on box.sources (1227:763, 2290:1524, 390:194; +4.5 / +11.6 / +6.5 without the top 20)](../data/results/2026-12-22_b2_census_cycle_cv/README.md)"
 cisla = "contributor ZL all words z +10.4 / +20.1 / +10.7 (README quotes +11.38 / +21.01 / +10.21 from another run, same size); recount here ZL 200 draws z +12.3 / +19.5 / +8.8, IT +10.6 / +21.0 / +9.8, without the top 20 ZL +4.5 / +11.6 / +6.5, IT +2.9 / +11.2 / +6.0; A: -y -> qo- +6.5, the other two +1.1 and 0.0; Skip-PPMI within folio: A no short-range excess (0.07 / 0.001), B subsampled to A's size 1.4 / 1.8 (20 of 20 draws); ink geometry on 180 Yale folios at 1200 px: `<->` sits on coloured gaps (rho +0.35)"
 kontrola = "A description of the seam at the level of word classes, next to I90, I145 and I605 (-y -> qo- is the known seam), not a mechanism; cycle, Markov and productive are the contributor's reading. The -n -> -y edge is the weakest (IT without the top 20 +2.7 to +2.9). Not part of this fact: the 0 of 598 texts census (its four coordinates were chosen after looking at B, and a Hebrew and a Turkish text sit next to B on Skip-PPMI, so it decides nothing about language); the image measurement does not reproduce I534 in pixels (with the digital p/f difference rho -0.05, p 0.49; hands do not differ, p 0.66) and mostly measures higher ink above the first line of a paragraph, an I255 kind of effect; its reference to I642 as support does not hold, I642 measured nothing of the kind; the comma test is null and the 22-folio manual check is anecdotal; arXiv 2612.17262 and 2612.21159 not verified"
+
+[[fakt]]
+kod = "I647"
+stav = "✖"
+sekce = "I"
+fakt = "[A model of the hand that keeps a half of ring 3 as a state and changes it only on a word repeated right away (words equal without the tall sign) writes and reads its anchor f85r1.5 but not the book: 12 of 59 lines against 12.0 with dealt k/t, and f66r.54 `qokeody qokeody` breaks it](../data/results/2026-12-22_clean_extract/docs/f85r1_5_models.md)"
+cisla = "elsewhere 12 of 59 lines vs 12.0 with dealt k/t"
+kontrola = "The rule was taken from the anchor. A carried gallows state in general does not fall with it: I394 stands. Related I103, I479. Numbers are the extract's, not rerun here"
+
+[[fakt]]
+kod = "I648"
+stav = "✖"
+sekce = "I"
+fakt = "[A model where k/t gives the place of the next occurrence of the piece on ring 3 (four variants: two directions, a two-sign or the longest piece; ring 3 only, under `tedar`) does not write its anchor f85r1.5 (best 5 of 7)](../data/results/2026-12-22_clean_extract/docs/f85r1_5_models.md)"
+cisla = "160 to 166 of 293 signs vs 148 to 152 on dealt rings; 9 to 45 of 200 dealt rings reach it; `td` is not on ring 3"
+kontrola = "A different machine from I639 / I641 (thread across discs, assembled pieces). Nearest I350 (the next piece of a word does not come from an item a few places further along the ring) and I633 (a step along the same ring for rhyming neighbours, counted under `kedar`). Numbers are the extract's, not rerun here"
+
+[[fakt]]
+kod = "I649"
+stav = "✖"
+sekce = "I"
+fakt = "[A model that after `l` / `al` also copies the next neighbour on the same ring, across a space too, writes and reads its anchor f66r.70 but breaks on `l ch`, which the wheel does not have (18 times on f85r1 and f66r; nor `l q`, `l t`)](../data/results/2026-12-22_clean_extract/docs/f66r_70_model.md)"
+cisla = "the neighbour fits 104 of 154; 327 of 2,000 dealt wheels reach the same"
+kontrola = "The anchor `l|shkeal` is one of the seven neighbourhoods behind I327. The break on `l ch` is the main pair of I347 and I374 (`l chedy` 116 : 11). Numbers are the extract's, not rerun here"
+
+[[fakt]]
+kod = "I650"
+stav = "⚠"
+sekce = "I"
+fakt = "[In Currier B the share of `k` (against `t`) after `l` is 91 % across a space the transcription marks as uncertain, as inside a word (92 %), and 69 % across a certain space against 58 % after other signs](../data/results/2026-12-22_clean_extract/docs/f66r_70_model.md)"
+cisla = "k/t after `l`: uncertain space 137/13 (others 90/50), certain space 155/69 (302/221), inside a word 983/85; words shuffled within a line give l+k 12.1 and 92.8 (0 of 200 in both); l+t at a certain space 69 vs 66.5 (67 of 200, chance); under IT, which does not mark uncertain spaces, l+k across a space 263 vs 98.2 (0 of 200)"
+kontrola = "Recounted to the unit on box.sources by the wheel agent (his reading where it exists, ZL elsewhere). Not all new: I347 (after `l` inside a word nearly the same follows as after `l` across a space) and I374 (the same pair stands glued and with a space). New is the split by kind of space and that `l` goes with `k`, not `t`. Whether the uncertain spaces are no spaces or two words written without one is open (I374 reads it the second way); the excess at the certain space is about 60 places and ZL space errors cannot be ruled out; IT mixes both kinds of space and does not confirm the certain-space result"
+
+[[fakt]]
+kod = "I651"
+stav = "✖"
+sekce = "I"
+fakt = "[The order of the items of ring 3 is not the order of words in lines of Currier B (one word per item along ring 3, free start, skips allowed)](../data/results/2026-12-22_clean_extract/docs/f66r_50_item_order.md)"
+cisla = "anchor f66r.50 (`pdaiin oteedy opchedy` ~ `daiin otey ofchey`) 8 of 2,000 dealt, but chosen from 67 lines; 2,347 unseen B lines 0.350 vs 0.349 dealt and 0.350 shuffled words"
+kontrola = "Agrees with I327, where ring 3 also shows nothing (z 1.0) and ring 1 does; ring 1 was not tried here. Related I350, I357. A side count of 55 pieces vs 52.0 has no saved script and is not part of this fact. Numbers are the extract's, not rerun here"
