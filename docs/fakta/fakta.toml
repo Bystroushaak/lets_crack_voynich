@@ -3282,7 +3282,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "[The linkage `-y` → `qo-` is the same per page within the limits of sampling](archiv/EXPERIMENTY_do_2026-10-29.md#vazba-konce-y-a-zacatku-qo-po-strankach-i234) (weak: check failed)."
 cisla = "hand ratio 1.58 / 1.68 / 1.78×; variance of pages z −2.2 / −0.46 / −0.28 (105 / 46 / 31 pages, 2,666 / 4,732 / 4,293 pairs on `-y`); plant (half of pages without linkage) z 0.98"
-kontrola = "binomial null of sampling; `scripts/analysis/q/qo_after_y_pages.py`, `data/results/2026-10-26_qo_after_y_pages/qo_after_y_pages_run.txt`"
+kontrola = "binomial null of sampling; `scripts/analysis/q/qo_after_y_pages.py`, `data/results/2026-10-26_qo_after_y_pages/qo_after_y_pages_run.txt`; the ratio stays while the level of q after both endings moves with the page (I659)"
 
 [[fakt]]
 kod = "I235"
@@ -7293,3 +7293,19 @@ sekce = "I"
 fakt = "[A finger on the last written sign that goes along ring 1 one way to the nearest start of the next word, writing `q` when it passes the only `q`, does not write its anchor f66r.54 (2 of 5) and stays below the plain rule q after y (0.45 against 0.64 to 0.68); backwards the drawn ring is worse than dealt items (0.393 against 0.472, 498 of 500 reach)](../data/results/2026-12-22_clean_q_memory/docs/f66r_54_model.md)"
 cisla = "share right, line starts at q: f85r1 + f66r forward 0.448 (dealt 0.477, 370 of 500 reach), backward 0.393 (0.472, 498 of 500); other B pages 0.447 (0.453, 102 of 200) and 0.396 (0.437, 195 of 200); plain rule q after y 0.644 and 0.679"
 kontrola = "State is only the finger position. Cause of the backward deficit, from the positions: qokar okal okal stand side by side (222 to 247 deg), so the finger reaches an ok start before passing q. The third result of the day where the order of ring 1 is worse than random for such procedures (I655 c, earlier I620, I622, I613). Related I253, I426, I266 (-y -> qokar through okeey holds on a dealt wheel too), Astra's walks along ring 1 (I585 to I604). Model not rerun here"
+
+[[fakt]]
+kod = "I658"
+stav = "✖"
+sekce = "I"
+fakt = "[A hand standing after the item whose end matches the end of the written word longest, reading on when the next item starts with `o` and otherwise jumping to `qokar` so the word gets `q`, writes f66r.51 on ring 1 7 of 7 and f66r.54 4 of 5, but on the other B pages gets 0.575 (dealt items 0.490, 140 of 1,000) and stays below the plain rule q after y (0.679)](../data/results/2026-12-22_clean_q_joint/docs/f66r_54_joint.md)"
+cisla = "f85r1 + f66r ring 1 0.571 (dealt equal-length items 0.507, 208 of 2,000), rings 1, 3, 4 0.583 (0.533, 164 of 2,000); other B pages 0.575 (0.490, 140 of 1,000) and 0.594 (0.503, 65 of 1,000); q after y 0.644 and 0.679; breaks mainly on aiin (opaiin|dal)"
+kontrola = "Wheel observation, weak: on ring 1 no item ending in y is followed by an item starting with o (0 of 10; freely dealt 4 %), rings 3 and 4 have it; agrees with the wheel agent's list of ring-1 joints (y|d 5x, y|s 2x, y|p, y|a, y|v). Tried and fell: within the same last mark and gallows a missing joint gives +0.153 q (4 of 1,000), carried only by dal/eal vs al/kal/okal and 0.049 within a page (471 of 1,000). Related I253, I266, I426, I441, I368 (ending and start across a space as one symbol), I328, I622. Model not rerun here"
+
+[[fakt]]
+kod = "I659"
+stav = "⚠"
+sekce = "I"
+fakt = "[Of one bit of the choice of `q` in Currier B words of the form (q)o + gallows, the ending of the word before and the gallows explain 0.15 bit and the page 0.05 more; the first sign of the word before (mainly `sh`, I605), the rest of the word, the place in the line and `q` of the word before add almost nothing; the share of `q` after `y` and after the `a` family changes with the page (configuration of the wheel) together, correlation 0.6 over 30 pages, and within one hand as well](../data/results/2026-12-22_clean_q_joint/docs/f66r_54_joint.md)"
+cisla = "bits per word, cross-validated: nothing 1.00; last sign of the word before + gallows 0.850; plus first sign of the word before 0.842, rest of the word 0.846, place in line 0.849, q of the word before 0.851, page 0.798; recount without cross-validation 0.999 and 0.851, hand alone 0.837; share after y 0.41 (f105v) to 0.96 (f80v), after the a family 0.06 (f105v) to 0.64 (f115r); correlation over pages 0.64 (30 pages with at least 20 words in both groups); within hand 3 after y 0.42 to 0.82 on 22 pages, correlation 0.66; hand 2 0.48 to 0.91 on 7 pages, 0.55"
+kontrola = "A description with one additive model and no planted text; the remaining 0.80 bit is no proof of a message. Recounted on box.sources by the wheel agent (6,280 words vs her 6,353), direction and size agree; page, not hand. First fact on the level of q by page; I234 found the -y -> qo- ratio stable over pages, which does not clash: the level moves after both endings together. Related page properties I218, I219, I220, I382; page turns of the wheel already negative in I298, I625, I634"

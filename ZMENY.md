@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 22 Dec 2026
 
+- 22:15 · **What decides `q` before `o` + gallows: the word before and the gallows 0.15 bit of one, the page 0.05 more; the level of `q` changes with the page, not the hand.** After `y` from 0.41 (f105v) to 0.96 (f80v), after the `a` family from 0.06 to 0.64, the two moving together (correlation 0.6 over 30 pages, also within one hand). A broken joint of the wheel sending the hand to `qokar` writes both anchors but stays below the plain rule q after y. → `docs/fakta/fakta.toml` (I658, I659), `data/results/2026-12-22_clean_q_joint/README.md`
+
 - 20:40 · **The ending of a word acts on `q` almost only in the next word, and does not choose the gallows.** +0.39 for the next word, at most +0.03 two to four words away or backwards, on ZL and IT alike; share of `ot` 0.48 to 0.53 after any ending. A finger passing `q` on ring 1 does not write its anchor and is below the plain rule; backwards the drawn ring is worse than dealt items. → `docs/fakta/fakta.toml` (I656, I657), `data/results/2026-12-22_clean_q_memory/README.md`
 
 - 20:15 · **Three more forms of the four beaks fail; in one of them the drawn wheel is below every dealt wheel.** With `q` and `dy` as marks, across a space, or with three letters per word and one ring quarter per beak: none above dealt items; in the last the drawn wheel writes 0.177 against 0.210, below all 60 dealt wheels, cause untested (not a poverty of the quarter). → `docs/fakta/fakta.toml` (I655), `data/results/2026-12-22_clean_beak_variants/README.md`
