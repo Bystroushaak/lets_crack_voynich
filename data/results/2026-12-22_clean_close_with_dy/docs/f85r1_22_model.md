@@ -25,4 +25,16 @@ The model writes and reads these three words. The rest of the line is not in `dy
 
 In the last column every item of two or more signs is replaced by a random word of the other page with as many signs. Such a wheel does better than the real one, so the items of f57v are no special source for these words. The small gain over dealt items on f85r1 is not repeated on f66r.
 
+The gain over dealt items on f85r1 comes from seven words that run on from one item into the next. All start with a single sign that stands alone on the ring:
+
+| word | items | ring |
+|---|---|---|
+| `olkeedy` (twice) | `o` + `lkeeol` | 3 |
+| `ychedy` (twice) | `y` + `chedaiin` | 3 |
+| `kchedy` | `k` + `chety` | 3 |
+| `shody` | `sh` + `ofol` | 1 |
+| `kshedy` | `k` + `sher` | 1 |
+
+f66r has no such word. A run of three to five signs across two items can hardly start anywhere but at a short item, so the shape itself is no finding. That the drawn neighbours occur is a trace, on five different words only (compare I327).
+
 **Condition:** a word in `dy` is not one beginning of an item plus `dy`. Most often missing are `qo` or `o` with a tall sign and `ch`: `qokchdy`, `otchdy`, `qotchdy`, `okchdy`. The wheel has `q` only in `qokar`, so the front of these words and the part after it need separate sources.

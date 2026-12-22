@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 22 Dec 2026
 
+- 19:20 · **`q` as the place the hand returns to after a `y` word does not hold as a rule; the tendency is the known seam.** Anchor f66r.51 written and read 6 of 6, breaks on f66r.54 and on `qot`, which the wheel lacks. On other B pages a `y` ending multiplies the odds of `q` about four times for k, t and p alike (75 / 39 %, 50 / 20 %, 49 / 21 %). Same finding as I253. → `docs/fakta/fakta.toml` (I653), `data/results/2026-12-22_clean_q_home/README.md`
+
 - 19:00 · **A `dy` word as the start of an item plus `d y` does not hold: a wheel of random words writes more.** 26 of 100 dy-words on f85r1, 25 of 87 on f66r, random-word wheels 28.9 and 29.9; the same core as I365. On f85r1 alone the drawn item order beats dealt items (26 vs 20.7), on f66r not. → `docs/fakta/fakta.toml` (I652), `data/results/2026-12-22_clean_close_with_dy/README.md`
 
 - 18:45 · **Three more models of the hand fail, ring-3 item order is not word order, and `k` after `l` across an uncertain space behaves as inside a word.** half_on_repeat (f85r1.5) and read_on (f66r.70) write and read their anchors and break elsewhere (12 of 59 lines vs 12.0; `l ch`, which the wheel lacks); next_place does not write its anchor; item order on ring 3 at chance on 2,347 unseen B lines (0.350 vs 0.349). In B the share of `k` after `l` is 91 % across an uncertain space, as inside a word (92 %), 69 % across a certain one against 58 % after other signs. From a small clean extract of the project. → `docs/fakta/fakta.toml` (I647 to I651), `data/results/2026-12-22_clean_extract/README.md`
