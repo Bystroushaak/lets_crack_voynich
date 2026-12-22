@@ -13,9 +13,9 @@ as one), so it is approximate: glyphs are not equally wide.
 
 To keep the picture readable every longer word is joined by one line to the nearest (by angle) place where the
 short word stands by itself, never to the others. The word `ar`, which lies inside the most words, has a picture
-of its own (SEPARATE); the first picture shows the other words. `dar` had one too till 2 Nov 2026, when RemoteFox read
-the `dar` of ring 4 as `d` and `as`: it no longer stands by itself, and images/teorie/f57v_kolo_slova_v_slovech_dar.jpg
-is kept as drawn on the reading before.
+of its own (SEPARATE); the first picture shows the other words. `dar` has one too, drawn with the `d` and `as` of
+ring 4 joined to `dar` as the transliteration has it: since 2 Nov 2026 RemoteFox reads them apart, and `dar` then
+stands nowhere by itself, so the other pictures and the table are without it.
 
 Angles    From data/f57v_prstence.tsv through joined() of f57v_reading.py (the reading of RemoteFox: words joined
           and split, signs read otherwise); 0 degrees at the top, clockwise. The inscriptions of the centre and
@@ -81,6 +81,9 @@ def main() -> None:
     pictures = {"": [word for word in found if word not in SEPARATE]} | {f"_{word}": [word] for word in SEPARATE}
     for name, words in pictures.items():
         overlaid(crop, items, shapes_of({word: found[word] for word in words})).save(FOLDER / f"f57v_kolo_slova_v_slovech{name}.jpg", quality=88)
+    transcribed = with_dar(items)
+    shapes = shapes_of({"dar": contained_pairs(collect_places(transcribed))["dar"]})
+    overlaid(crop, transcribed, shapes).save(FOLDER / "f57v_kolo_slova_v_slovech_dar.jpg", quality=88)
 
     print("### Slova uvnitř delších slov\n")
     print("| krátké slovo | kde stojí samostatně (prstenec, úhel) | ve kterých delších slovech (slovo, prstenec nebo střed, úhel) | počet: samostatně / v delších slovech |")
@@ -90,6 +93,15 @@ def main() -> None:
         print(f"| {code(word)} | " + "; ".join(where(place) for place in alone) + f" | {inside} | {len(alone)} / {len(holders)} |")
     pairs = sum(len(holders) for _, holders in found.values())
     print(f"\nKrátkých slov: {len(found)}, dvojic (krátké slovo, delší slovo): {pairs}; bez `ar`: {pairs - len(found['ar'][1])}.")
+
+
+def with_dar(items: dict[str, list[tuple[str, float, float]]]) -> dict[str, list[tuple[str, float, float]]]:
+    """
+    The items with the neighbours `d` and `as` of ring 4 joined to the `dar` of the transliteration.
+    """
+    ring = items["prstenec4"]
+    (at_d,) = [k for k in range(len(ring) - 1) if (ring[k][0], ring[k + 1][0]) == ("d", "as")]
+    return items | {"prstenec4": ring[:at_d] + [("dar", ring[at_d][1], ring[at_d + 1][2])] + ring[at_d + 2 :]}
 
 
 def collect_places(items: dict[str, list[tuple[str, float, float]]]) -> list[Place]:

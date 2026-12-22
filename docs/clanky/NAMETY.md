@@ -678,7 +678,7 @@ From the [section on marks](../../remotefox_analyza_kola.md#marks-and-a-word-as-
 
 - **The last mark of a group read as the end of what already stands, and the word after it has the beginning that the text most often writes after such an end:** 12 groups of 14, in hand 1 11 of 13; words dealt again among groups give 13 and more of 15 in 0.3 % of dealings.
 - **With the table of the seam from the circular texts of the book 9 groups of 9 fit,** also `o d` `okeeod`, which does not fit against the table from paragraphs. Circles and labels do not write `q` in any hand (after `-y` before a gallows `o` in 75 % and `qo` in 7 %, paragraphs `qo` in 50 %); that is the reason why the wheel does not have `qo`.
-- **A word of the wheel before which no mark stands is written as the first word of a line:** 22 of 37 begin with `d`, `y`, `s`, `t` or `p`, of the words right after a mark 4 of 18.
+- **A word of the wheel before which no mark stands is written as the first word of a line:** 22 of 37 begin with `d`, `y`, `s`, `t` or `p`, of the words right after a mark 5 of 18.
 - **Outside the wheel:** a single sign that stands as a word in the circles of the book behaves the same, 58 cases of 73.
 - **The same junction stands in the first ring four times,** above the same place of every copy of the row, twice with words and twice with marks; in the third copy instead of the word there stands `v` `r` (RemoteFox's reading: `v` is "anything").
 
