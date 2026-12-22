@@ -59,6 +59,7 @@ The line numbers are the numbers of the blocks in the picture below the table; e
 | 12 | row, twelfth place in all quadrants; fourth ring, 104° to 108° | `r` | from 2 Nov 2026 as a trial `s` with a green question mark, `s?` (RemoteFox: "maybe try that r? = s", "we should probably try the simplest explanation first"); until then `r?`: RemoteFox takes it for neither `r` nor `s`, "something like a rotated 2" ([crops](remotefox_analyza_spojeni_dokumentu.md#geometry-of-the-wheel)). The twelfth place we have led from earlier as the "two" against the "question mark" on the fourth, and the same shape is written by the transcription in the column on f49v as `@192` ([column f49v](#folio-f49v-the-column-before-the-lines-and-the-row-of-five-in-it), E22); that sign (4× in the manuscript) proves nothing according to RemoteFox, "somebody's hand slipped" |
 | 13 | third ring, 131° to 142° | `eeety` | `chety`: the first two little arcs are joined by a bar, it is a bench and after it `e` (RemoteFox, 12 Oct 2026). The word `chety` the book writes elsewhere too, among others on the folio opposite (f66r, line 81) |
 | 14 | fourth ring, 160.6° to 172.4° | `dar` | `d` and `as` (RemoteFox, 2 Nov 2026: "let's count it as dar -> d as", "that d stands quite a way before it"): on the scan the ink of `d` ends at 163.8°, `a` starts at 165.2° and is faded |
+| 15 | third ring, 207° to 220° | `kedar` | `tedar`: the gallows has the loop on the left, as the `t` of `tchor` and `chety` on the same ring; the `k` of `dkedar` has none (RemoteFox, 21 Dec 2026, on the scan) |
 
 ![Every place where we read the wheel differently from the transcription, cut out of the scan with its neighbours; under the band our reading, the changed place in red; beside e from the text of folio f66r two e, a bench and a gallows in a bench](images/teorie/f57v_cteni_jinak.jpg)
 
@@ -87,7 +88,7 @@ The skeleton is the same in all four: a stroke to the right at the top and from 
 
 ### The sign the transcription gives as `ch'` is `sh`
 
-In the third ring before the word `kedar` stands an isolated sign that the transcription writes `{ch'}`: "`ch` with an extra comma", one unusual sign. In the whole manuscript it is written like this only here. I read it as `sh` and so it is in the table and in the pictures.
+In the third ring before the word `tedar` stands an isolated sign that the transcription writes `{ch'}`: "`ch` with an extra comma", one unusual sign. In the whole manuscript it is written like this only here. I read it as `sh` and so it is in the table and in the pictures.
 
 ![From the left: the sign from the third ring, a standalone sh from the first ring, the words shes, chedaiin and sher](images/teorie/f57v_sh_srovnani.jpg)
 
@@ -95,7 +96,7 @@ From the left: that sign, the standalone `sh` from the first ring, the word `she
 
 **Nobody invents a special sign to write it once in the whole book. A hand slipped, just as with `I` in the row.** The four numbered signs are a different case: each stands four times and always in the same place of the row, those are deliberate.
 
-One agreement follows from it: in both text rings there then stands exactly one isolated `sh` as a mark. In the first between the words `rkedam` and `ofol`, in the third between `tchor` and `kedar`.
+One agreement follows from it: in both text rings there then stands exactly one isolated `sh` as a mark. In the first between the words `rkedam` and `ofol`, in the third between `tchor` and `tedar`.
 
 ## Rings 2 and 4: signs
 
@@ -277,7 +278,7 @@ The only word outside the circle. In the whole book it stands five times: here a
 |---|---|
 | 1. | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` |
 | 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `chety` |
-| 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` |
+| 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `tedar` |
 | 4. | `dal` **`172`** `daiin` `aiin` `otal` `daro` **`v`** |
 
 ### What the measurement says about it
@@ -366,7 +367,7 @@ In the first ring stand `saiin`, line, `v`. In the third `v`, line, `daiin`. So 
 
 | step | what is read |
 |---|---|
-| third ring, from the line around | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `chety` **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` `dal` **`172`** `daiin` `aiin` `otal` `daro` |
+| third ring, from the line around | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `chety` **`x`** `deeodal` **`vo`** `tchor` **`sh`** `tedar` `dal` **`172`** `daiin` `aiin` `otal` `daro` |
 | jump out | **`v`** at the end of the third ring, **`v`** at the start of the first |
 | first ring, from the line around | `saly` `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`m`** `sos` `okey` `defo` **`f`** **`o`** `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
 | return inwards | `saiin` at the end of the first ring, `daiin` at the start of the third |
@@ -452,7 +453,7 @@ A table from the text. The row is the last sign of the word, the column the prop
 | `d o l` `shkeal`, `o k` `sher` | after `-l` and `-k` before `ch` nothing | 95 and 98 % |
 | `vo` `tchor` | after `-o` before `k` nothing | 58 % |
 
-- **12 groups of 14 fit,** with hand 1, which wrote the wheel, 11 of 13 (groups for which the text has at least five pairs). It does not fit `o d` `okeeod` (the text rather gives `qo` after `-d` before `k`, 44 % against 30 %) and `sh` `kedar`.
+- **12 groups of 14 fit,** with hand 1, which wrote the wheel, 11 of 13 (groups for which the text has at least five pairs). It does not fit `o d` `okeeod` (the text rather gives `qo` after `-d` before `k`, 44 % against 30 %) and `sh` `tedar`.
 - **The rule holds after a mark, not after a word.** In the first ring the word after a mark has the right start 8 times of 8, the word after a word 8 times of 19. So the first ring is not a continuous text; a mark is the place where one says "after this ending". In the third ring the difference is smaller (after a mark 4 of 6, after a word 6 of 9).
 - **Not one step earlier and not backwards.** An ending taken from the item two back fits in the first ring 5 times of 12, from the item after the word (reading counterclockwise) once of 6.
 - **A sign before a line on f66r does not work like this:** the first word of a line has a start according to the sign before it only in 8 lines of 21.
@@ -501,7 +502,7 @@ How I read it (interpretation, not measurement): rings 1 and 3 are a list of ent
 
 ![The wheel f57v on the scan with the transcription. In green words before which no written mark stands and which start with d, y, s, t or p; in grey words without a mark that start otherwise; in orange words that stand right after a written mark](images/teorie/f57v_slova_bez_znacky.jpg)
 
-- **The second half of the table: what if nothing stands.** A word of the wheel before which no written mark stands is written as the first word of a line: 22 of 37 start with `d`, `y`, `s`, `t` or `p` (in the book 56 % of first words of lines start so and 17 % of words inside lines). Of the words right after a written mark 4 of 18 start so. After the start line and after a sign with which the book does not write (`v`, `x`, 172, `vo`) it is 6 words of 6.
+- **The second half of the table: what if nothing stands.** A word of the wheel before which no written mark stands is written as the first word of a line: 22 of 37 start with `d`, `y`, `s`, `t` or `p` (in the book 56 % of first words of lines start so and 17 % of words inside lines). Of the words right after a written mark 5 of 18 start so (4 of 18 until 21 Dec 2026, when `kedar` became `tedar`). After the start line and after a sign with which the book does not write (`v`, `x`, 172, `vo`) it is 6 words of 6.
 - **Why `qo` is missing on the wheel.** The wheel writes the seam the way the book writes it in circles and labels, and there `q` is not written in any hand: after `-y` before a gallows the circles have `o` in 75 % and `qo` in 7 %, paragraphs `qo` in 50 %. With the seam table from the circular texts 9 groups of 9 that can be judged fit, `o d` `okeeod` too.
 - **The first mark of the group** changes nothing in any of the seven roles that the agent tried (second-to-last sign of the word before the group, its start, any of its signs, the end of the word two back, the end of the word after the group, a sign in it, the first sign of the word after it). Only the last mark decides.
 - **What does not fit:** a word after a word, without a mark between them, fits the table no better than words dealt anew (15 of 30 against 14.6). Two forms without a mark the book does not write at the start of a line (`dkals`, `dkedar`; of words in `dk` it has 17 and none is first in a line). With the division of items according to the transcription dealt words give the same result in 8.6 % of cases, and when `v`, `x`, 172 and `vo` are counted as marks, it is 18 of 33 against 8 of 22 (dealing 19.7 %).
@@ -633,7 +634,7 @@ In the fourth ring there is no such word.
 | `karody` | ring 1 | 1 | f105v.29 |
 | `ofchey` | ring 3 | 3 | f8r.9, f44r.8, f107r.38 |
 | `lkeeol` | ring 3 | 2 | f107r.35, f111r.8 |
-| `kedar` | ring 3 | 3 | f43r.7, f105v.8, f108v.17 |
+| `tedar` | ring 3 | 1 | f75v.57 |
 | `teodar` | ring 4 | 2 | f87r.12, f96v.6 |
 | `otodal` | ring 4 | 2 | f70v1.12, f107r.13 |
 | `olkeedal` | centre | 1 | f77v.3 |
@@ -865,11 +866,11 @@ What the picture does not join:
 
 ![The wheel on f57v; words that stand separately and at the same time inside a longer word, tinted and joined by a line](images/teorie/f57v_kolo_slova_v_slovech.jpg)
 
-A short word is here an item of two or more signs that stands on the wheel also alone; a longer word is another item of rings 1, 3 and 4, an inscription of the centre or `dairal`, that contains it as a continuous run of signs. In a longer word only the part where the short word lies is tinted and the line leads to the nearest place where the short word stands alone. One short word has one colour: `as` pink, `aiin` green, `dal` orange, `daiin` turquoise, `daram` yellow, `kedar` black.
+A short word is here an item of two or more signs that stands on the wheel also alone; a longer word is another item of rings 1, 3 and 4, an inscription of the centre or `dairal`, that contains it as a continuous run of signs. In a longer word only the part where the short word lies is tinted and the line leads to the nearest place where the short word stands alone. One short word has one colour: `as` pink, `aiin` green, `dal` orange, `daiin` turquoise, `daram` yellow.
 
 `ar` lies inside sixteen words and `dar` inside six; each has its own picture, otherwise the lines would merge.
 
-From 2 Nov 2026 `dar` does not stand by itself, so its picture below is still on the reading until then and a new one is not drawn. The table and the points under it are also from that time; on the new reading the row `dar` drops out of the table, `ar` has 2 / 15 (without `dar` on the fourth ring) and `as` is added (ring 4, 169°) inside `dydas` (ring 1, 277°), 1 / 1. There are still seven short words, 29 pairs, of which 15 on `ar`. The first two pictures are already on the new reading.
+From 2 Nov 2026 `dar` does not stand by itself, so its picture below is drawn with the `d` and `as` of the fourth ring joined to `dar`, the rest of it is on today's reading. The table and the points under it are also from that time; on the new reading the row `dar` drops out of the table, `ar` has 2 / 15 (without `dar` on the fourth ring) and `as` is added (ring 4, 169°) inside `dydas` (ring 1, 277°), 1 / 1. There are then six short words, 28 pairs, of which 15 on `ar`. The first two pictures are on the new reading.
 
 ![The wheel on f57v; where everywhere ar stands inside a longer word](images/teorie/f57v_kolo_slova_v_slovech_ar.jpg)
 
@@ -877,16 +878,15 @@ From 2 Nov 2026 `dar` does not stand by itself, so its picture below is still on
 
 | short word | where it stands alone (ring, angle) | in which longer words (word, ring or centre, angle) | count: alone / in longer words |
 |---|---|---|---|
-| `ar` | ring 1, 340°; ring 4, 90° | `sar` (ring 1, 73°); `karody` (ring 1, 186°); `daram` (ring 1, 215°); `qokar` (ring 1, 230°); `dkedar` (ring 3, 61°); `aros` (ring 3, 80°); `kedar` (ring 3, 218°); `daro` (ring 3, 285°); `dar` (ring 4, 168°); `teodar` (ring 4, 194°); `otodaram` (centre, 60°); `oparairdly` (centre, 135°); `otardaly` (centre, 271°); `aralarar` (centre, 57°, 3×); `okear` (centre, 227°); `arkaldy` (centre, 331°) | 2 / 16 |
+| `ar` | ring 1, 340°; ring 4, 90° | `sar` (ring 1, 73°); `karody` (ring 1, 186°); `daram` (ring 1, 215°); `qokar` (ring 1, 230°); `dkedar` (ring 3, 61°); `aros` (ring 3, 80°); `tedar` (ring 3, 218°); `daro` (ring 3, 285°); `dar` (ring 4, 168°); `teodar` (ring 4, 194°); `otodaram` (centre, 60°); `oparairdly` (centre, 135°); `otardaly` (centre, 271°); `aralarar` (centre, 57°, 3×); `okear` (centre, 227°); `arkaldy` (centre, 331°) | 2 / 16 |
 | `aiin` | ring 3, 260°; ring 4, 343° | `opaiin` (ring 1, 172°); `saiin` (ring 1, 303°); `daiin` (ring 3, 311°); `chedaiin` (ring 3, 116°); `daiin` (ring 3, 249°) | 2 / 5 |
 | `dal` | ring 1, 179°; ring 3, 227° | `ddal` (ring 1, 83°); `deeodal` (ring 3, 166°); `otodal` (ring 4, 219°); `olkeedal` (centre, 220°); `otardaly` (centre, 288°) | 2 / 5 |
-| `dar` | ring 4, 166° | `daram` (ring 1, 214°); `dkedar` (ring 3, 60°); `kedar` (ring 3, 216°); `daro` (ring 3, 284°); `teodar` (ring 4, 192°); `otodaram` (centre, 59°) | 1 / 6 |
+| `dar` | ring 4, 166° | `daram` (ring 1, 214°); `dkedar` (ring 3, 60°); `tedar` (ring 3, 216°); `daro` (ring 3, 284°); `teodar` (ring 4, 192°); `otodaram` (centre, 59°) | 1 / 6 |
 | `daiin` | ring 3, 310°; ring 3, 248° | `chedaiin` (ring 3, 114°) | 2 / 1 |
 | `daram` | ring 1, 216° | `otodaram` (centre, 62°) | 1 / 1 |
-| `kedar` | ring 3, 214° | `dkedar` (ring 3, 58°) | 1 / 1 |
 
-- **There are seven short words and 35 pairs "short word, longer word",** of which 16 fall on `ar`. `dairal` is in none, neither as a short nor as a longer word.
-- **The words fit into each other in chains:** `ar` lies in `dar`, `dar` in `kedar` and in `daram`, `kedar` in `dkedar` and `daram` in `otodaram`. Likewise `aiin` in `daiin` and `daiin` in `chedaiin`.
+- **There are six short words and 34 pairs "short word, longer word",** of which 16 fall on `ar`. `dairal` is in none, neither as a short nor as a longer word.
+- **The words fit into each other in chains:** `ar` lies in `dar`, `dar` in `tedar`, in `dkedar` and in `daram`, and `daram` in `otodaram`. Likewise `aiin` in `daiin` and `daiin` in `chedaiin`.
 - **Six of the eight inscriptions of the centre contain `ar`** (`otodaram`, `oparairdly`, `otardaly`, `arkaldy`, `okear` from the inscription `ocfhor okear` and `aralarar`, that three times); `olkeedal` and `okeely` do not have it.
 - **Limits.** The position of the tinted part inside a word is an estimate proportional to the order of signs, not a measurement of the ink. The line leads only to the nearest separate occurrence; where two lines of the same colour go almost in the same direction, they overlap. `ar` in the first ring I read as a mark. Against chance none of it is measured: `ar` is in the whole manuscript a common ending and a common word.
 
@@ -1093,8 +1093,8 @@ Through each of the 68 signs of the row leads a ray from the fourth ring outward
 | 13 | `170` | 195° | · | `tchor` | `teodar` |
 | 14 | `171` | 201° | · | `sh` | · |
 | 15 | `y` | 207° | `okeey` | · | `otodal` |
-| 16 | `e` | 211° | · | `kedar` | `otodal` |
-| 17 | `172` | 217° | `daram` | `kedar` | `otodal` |
+| 16 | `e` | 211° | · | `tedar` | `otodal` |
+| 17 | `172` | 217° | `daram` | `tedar` | `otodal` |
 
 **4th quadrant**
 

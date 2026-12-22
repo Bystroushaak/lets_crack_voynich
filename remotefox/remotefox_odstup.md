@@ -607,7 +607,7 @@ The check distinguishes line from drift (line planting +0.05, drift +0.01 to +0.
 
 **What was tried:** stems before `-edy` in B against stems before `-eody` in A, `-eol`, `-eey` (cosine similarity), without null; count of endings by lines of f66r.
 
-**On words:** stems before `-edy` are as similar to stems before `-eody` (0.910) as to those before `-eol` (0.907) and `-eey` (0.894); nothing stands out. The wheel is moreover not pure A: it writes `e` before `d` (`kedar`, `dkedar`, `rkedam`, `chedaiin`), which A almost does not do. On f66r: `-eody` : `-edy` is on `f66r.50` to `.53` 0 : 9, on `.54` and `.55` 7 : 1, on the whole page 21 : 42, on his four pages 34 : 99.
+**On words:** stems before `-edy` are as similar to stems before `-eody` (0.910) as to those before `-eol` (0.907) and `-eey` (0.894); nothing stands out. The wheel is moreover not pure A: it writes `e` before `d` (`tedar`, `dkedar`, `rkedam`, `chedaiin`), which A almost does not do. On f66r: `-eody` : `-edy` is on `f66r.50` to `.53` 0 : 9, on `.54` and `.55` 7 : 1, on the whole page 21 : 42, on his four pages 34 : 99.
 
 **Verdict:** the proposal **no** (without check); **the warning holds** (a plain count): I290 stands on a line where the text writes an ending that the wheel has, and says nothing about lines with `-edy`. The procedure must not be tuned only on `f66r.54`. Handed on to S1. The direction is thus settled; whether `-edy` is a feature of language B, or of the procedure, will be decided only by a procedure that reads both languages.
 

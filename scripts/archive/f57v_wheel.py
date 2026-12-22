@@ -33,8 +33,11 @@ Control wheels (the point of the search; the same geometry, other content):
   common     the row of seventeen replaced by the seventeen commonest glyphs of the manuscript in a random
              order, the ninth place with a second glyph in the last two quarters
 
+The words of the picture are lettered in the reading of RemoteFox (READ of f57v_reading.py); the object keeps the
+transliteration.
+
 Run from data/ (prints the object and draws images/znacky/f57v_kolo.svg):
-PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_wheel.py
+PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/f57v_wheel.py
 """
 
 from __future__ import annotations
@@ -52,6 +55,7 @@ from f57v_drawing import BANDS
 from figure_parts import polar
 from figure_parts import sector
 from figure_parts import turning
+from f57v_reading import READ as READINGS
 from f57v_drawing import CIRCLES
 from f57v_drawing import FIGURES
 from dataclasses import dataclass
@@ -197,7 +201,8 @@ def drawing(wheel: Wheel) -> str:
         inner, outer = BANDS[item.ring]
         x, y = polar(cx, cy, (inner + outer) / 2 * SCALE, item.centre)
         turn = item.centre if not 90 < item.centre < 270 else item.centre + 180
-        label = re.sub(r"@(\d+);", r"‹\1›", "".join(item.glyphs))
+        written = "".join(item.glyphs)
+        label = re.sub(r"@(\d+);", r"‹\1›", written if item.single else READINGS.get((f"prstenec{item.ring}", written), written))
         if item.single or item.ring == ROW:
             fill = "#ffd98a" if item.ring != ROW else "#ffffff"
             items.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="{fill}" stroke="{RUST if item.ring == ROW else SOFT}" stroke-width="0.7"/>')

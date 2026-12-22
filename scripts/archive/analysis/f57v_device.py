@@ -23,7 +23,10 @@ f57v read as a literal drawing of discs: six questions, each with a control (Rem
 Writes images/stroje/f57v_01_kotouc_sedmnact.svg, f57v_02_dva_kotouce.svg, f57v_03_tabulka_polozek.svg and
 f57v_04_retez_postav.svg.
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_device.py > f57v_device_run.txt
+The words of f57v_03 are lettered in the reading of RemoteFox (READ of f57v_reading.py); the measures keep the
+transliteration.
+
+Run from data/: PYTHONPATH=../scripts:../scripts/figures uv run --project .. python ../scripts/archive/analysis/f57v_device.py > f57v_device_run.txt
 """
 
 from __future__ import annotations
@@ -49,6 +52,7 @@ from slot_rings import settings
 from word_parts import parts
 from collections import Counter
 from lm_gain import read_text
+from f57v_reading import READ as READINGS
 from scipy.ndimage import label
 from scipy.ndimage import gaussian_filter
 from scipy.ndimage import map_coordinates
@@ -1028,7 +1032,7 @@ def draw_two(quarters: list) -> None:
 
 def draw_table(items_read: list, groups: list, covered: list[float], usable: int) -> None:
     def cells(chosen: list) -> list[list[str]]:
-        return [["/".join("".join(i[2]) for i in items_read if i[1] == g and i[0] == ring) or "" for ring in (1, 3)] for g in chosen]
+        return [["/".join(READINGS.get((f"prstenec{ring}", "".join(i[2])), "".join(i[2])) for i in items_read if i[1] == g and i[0] == ring) or "" for ring in (1, 3)] for g in chosen]
 
     items = [text(500, 30, "Pomůcka 3: tabulka položek z prvního a třetího prstence f57v", 18, weight="bold")]
     items.append(text(40, 62, "1. Pomůcka v klidu: skupina značek vlevo, slovo vpravo; sloupec = prstenec = nastavení", 15, "start", weight="bold"))
