@@ -49,6 +49,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | `anonymous_03_handwritten.txt` | anonymous | Latin letters and invented signs, hand-written; approximate transcription | 161 |
 | `tzima_01_keyboard.txt` | [Tomáš Zíma](https://tzima.cz) | Latin letters with Czech diacritics and a few foreign signs, typed | 136 |
 | `anonymous_04_handwritten.txt` | anonymous | Latin letters, hand-written | 119 |
+| `mimrix_01_handwritten.txt` | [Mimrix (Michal M.)](https://www.reddit.com/user/Mimrix/) | Latin letters with Czech diacritics, hand-written | 56 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
