@@ -37,3 +37,6 @@ data/machines_labels_rows.jsonl
 data/sito_stateful_programs.jsonl
 data/wheel_atlas_paths.jsonl
 data/wheel_periods_rows.jsonl
+
+# image caches of external scripts (e.g. IIIF downloads in data/results/*/img_cache_1200/)
+img_cache_*/
