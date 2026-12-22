@@ -1,0 +1,985 @@
+{
+  "meta": {
+    "runtime_s": 17.37,
+    "numeric_sha256": "82777fd43d71dcd7008127e1d958704435602838f6e782047b2b4b424eafb1f6",
+    "sources_sha256_lf": {
+      "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "hebrew_maimonides_mishneh_torah_madda_astronomy.txt": "9ce0a37def2aaa359cae58bb34ab69084b0f8a43fd5611f71c161029138118f9",
+      "turkish_dede_korkut_dresden.txt": "471db45430caff33aa554c669e723b492c15bf84fc2133d07d0137cac4104364",
+      "arabic_ibn_baytar_jami.txt": "cc1e0f84b5015346cf47b991321b3166d0c24fa2307f9786931becbc880dd193",
+      "persian_ibn_ilyas_kifaya_mansuri.txt": "4bf08994315c61ea9b4990c83a2c5351b762b875371f5994fb8dc17bbd9604e9"
+    }
+  },
+  "results": {
+    "Voynich_ZL_B": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.09874,
+        "last_to_w0": {
+          "excess_bits": 0.0051,
+          "z": 0.61,
+          "pct_of_inline": 5.2
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": -0.00363,
+          "z": -0.41,
+          "pct_of_inline": -3.7
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": -0.00031,
+          "z": -0.03,
+          "pct_of_inline": -0.3
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 20598,
+          "exact_pct": 0.92,
+          "e1_pct": 3.37,
+          "n_e1": 695,
+          "share_pct": {
+            "prefix_indel": 28.6,
+            "prefix_sub": 17.0,
+            "ending_indel": 16.7,
+            "ending_sub": 14.5,
+            "interior_sub": 11.1,
+            "redup_indel": 6.2,
+            "interior_indel": 5.9
+          },
+          "delta_ex_pp": 0.28,
+          "delta_e1_pp": 0.74
+        },
+        "lag2": {
+          "tot": 18135,
+          "exact_pct": 1.2,
+          "e1_pct": 3.52,
+          "n_e1": 638,
+          "share_pct": {
+            "ending_indel": 23.2,
+            "prefix_indel": 20.5,
+            "prefix_sub": 18.2,
+            "ending_sub": 16.6,
+            "interior_sub": 10.7,
+            "interior_indel": 5.6,
+            "redup_indel": 5.2
+          },
+          "delta_ex_pp": 0.54,
+          "delta_e1_pp": 0.82
+        }
+      },
+      "autocorr_z": {
+        "init_o_vs_q": {
+          "lag1": 2.09,
+          "lag2": 5.86,
+          "lag3": 3.63,
+          "lag4": 2.15
+        },
+        "end_y_vs_n": {
+          "lag1": -0.73,
+          "lag2": 6.38,
+          "lag3": 2.38,
+          "lag4": 3.72
+        },
+        "len_short_vs_long": {
+          "lag1": 22.05,
+          "lag2": 4.13,
+          "lag3": 1.84,
+          "lag4": 1.01
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "ch",
+            "ba": "hc",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:342)",
+            "high": "o:100.0%(60:0)"
+          },
+          {
+            "ab": "sh",
+            "ba": "hs",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:54)",
+            "high": "r:100.0%(37:0)"
+          },
+          {
+            "ab": "ot",
+            "ba": "to",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:139)",
+            "high": "q:100.0%(801:0)"
+          },
+          {
+            "ab": "ar",
+            "ba": "ra",
+            "spread_pp": 100.0,
+            "low": "i:0.0%(0:26)",
+            "high": "k:100.0%(475:0)"
+          }
+        ]
+      }
+    },
+    "Voynich_IT_B": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.09864,
+        "last_to_w0": {
+          "excess_bits": 0.01027,
+          "z": 1.16,
+          "pct_of_inline": 10.4
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.00553,
+          "z": 0.6,
+          "pct_of_inline": 5.6
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": -0.00757,
+          "z": -0.88,
+          "pct_of_inline": -7.7
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 20329,
+          "exact_pct": 0.92,
+          "e1_pct": 3.21,
+          "n_e1": 652,
+          "share_pct": {
+            "prefix_indel": 29.4,
+            "ending_indel": 17.2,
+            "ending_sub": 14.9,
+            "prefix_sub": 14.6,
+            "interior_sub": 11.5,
+            "interior_indel": 6.3,
+            "redup_indel": 6.1
+          },
+          "delta_ex_pp": 0.23,
+          "delta_e1_pp": 0.72
+        },
+        "lag2": {
+          "tot": 17879,
+          "exact_pct": 1.12,
+          "e1_pct": 3.48,
+          "n_e1": 622,
+          "share_pct": {
+            "ending_indel": 23.6,
+            "prefix_indel": 20.7,
+            "ending_sub": 16.4,
+            "prefix_sub": 16.2,
+            "interior_sub": 11.6,
+            "interior_indel": 6.4,
+            "redup_indel": 5.0
+          },
+          "delta_ex_pp": 0.45,
+          "delta_e1_pp": 1.03
+        }
+      },
+      "autocorr_z": {
+        "init_o_vs_q": {
+          "lag1": 2.39,
+          "lag2": 5.25,
+          "lag3": 4.57,
+          "lag4": 1.12
+        },
+        "end_y_vs_n": {
+          "lag1": -0.87,
+          "lag2": 7.05,
+          "lag3": 2.69,
+          "lag4": 3.96
+        },
+        "len_short_vs_long": {
+          "lag1": 20.48,
+          "lag2": 3.21,
+          "lag3": 2.16,
+          "lag4": -0.13
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "ch",
+            "ba": "hc",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:350)",
+            "high": "y:100.0%(146:0)"
+          },
+          {
+            "ab": "sh",
+            "ba": "hs",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:53)",
+            "high": "r:100.0%(35:0)"
+          },
+          {
+            "ab": "ot",
+            "ba": "to",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:154)",
+            "high": "q:100.0%(806:0)"
+          },
+          {
+            "ab": "ar",
+            "ba": "ra",
+            "spread_pp": 100.0,
+            "low": "i:0.0%(0:27)",
+            "high": "h:100.0%(114:0)"
+          }
+        ]
+      }
+    },
+    "Voynich_ZL_A": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.10892,
+        "last_to_w0": {
+          "excess_bits": 0.01766,
+          "z": 1.6,
+          "pct_of_inline": 16.2
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.0343,
+          "z": 2.73,
+          "pct_of_inline": 31.5
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": -0.00618,
+          "z": -0.45,
+          "pct_of_inline": -5.7
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 9674,
+          "exact_pct": 0.98,
+          "e1_pct": 4.1,
+          "n_e1": 397,
+          "share_pct": {
+            "prefix_sub": 22.4,
+            "ending_sub": 21.2,
+            "ending_indel": 18.6,
+            "prefix_indel": 18.1,
+            "interior_indel": 14.1,
+            "interior_sub": 5.3,
+            "redup_indel": 0.3
+          },
+          "delta_ex_pp": 0.22,
+          "delta_e1_pp": 1.45
+        },
+        "lag2": {
+          "tot": 8124,
+          "exact_pct": 1.07,
+          "e1_pct": 3.37,
+          "n_e1": 274,
+          "share_pct": {
+            "ending_sub": 26.6,
+            "ending_indel": 20.4,
+            "prefix_sub": 19.3,
+            "prefix_indel": 15.3,
+            "interior_indel": 12.8,
+            "interior_sub": 4.7,
+            "redup_indel": 0.7
+          },
+          "delta_ex_pp": 0.26,
+          "delta_e1_pp": 0.6
+        }
+      },
+      "autocorr_z": {
+        "init_c_vs_o": {
+          "lag1": 1.29,
+          "lag2": 2.99,
+          "lag3": 0.69,
+          "lag4": 0.87
+        },
+        "end_y_vs_l": {
+          "lag1": 4.53,
+          "lag2": 3.44,
+          "lag3": 3.46,
+          "lag4": 1.82
+        },
+        "len_short_vs_long": {
+          "lag1": 7.08,
+          "lag2": 0.28,
+          "lag3": 1.12,
+          "lag4": 0.18
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "ch",
+            "ba": "hc",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:95)",
+            "high": "f:100.0%(40:0)"
+          },
+          {
+            "ab": "ol",
+            "ba": "lo",
+            "spread_pp": 100.0,
+            "low": "a:0.0%(0:34)",
+            "high": "s:100.0%(30:0)"
+          },
+          {
+            "ab": "od",
+            "ba": "do",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:37)",
+            "high": "q:100.0%(49:0)"
+          },
+          {
+            "ab": "ot",
+            "ba": "to",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:175)",
+            "high": "q:100.0%(293:0)"
+          }
+        ]
+      }
+    },
+    "Voynich_IT_A": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.10051,
+        "last_to_w0": {
+          "excess_bits": 0.01346,
+          "z": 1.22,
+          "pct_of_inline": 13.4
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.02923,
+          "z": 2.37,
+          "pct_of_inline": 29.1
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": -0.00533,
+          "z": -0.42,
+          "pct_of_inline": -5.3
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 9524,
+          "exact_pct": 1.07,
+          "e1_pct": 3.96,
+          "n_e1": 377,
+          "share_pct": {
+            "ending_sub": 23.9,
+            "ending_indel": 18.0,
+            "prefix_indel": 18.0,
+            "interior_indel": 16.7,
+            "prefix_sub": 16.2,
+            "interior_sub": 6.4,
+            "redup_indel": 0.8
+          },
+          "delta_ex_pp": 0.08,
+          "delta_e1_pp": 1.48
+        },
+        "lag2": {
+          "tot": 7974,
+          "exact_pct": 1.04,
+          "e1_pct": 3.45,
+          "n_e1": 275,
+          "share_pct": {
+            "ending_sub": 24.7,
+            "ending_indel": 20.0,
+            "prefix_indel": 17.1,
+            "prefix_sub": 16.4,
+            "interior_indel": 16.0,
+            "interior_sub": 4.7,
+            "redup_indel": 1.1
+          },
+          "delta_ex_pp": 0.24,
+          "delta_e1_pp": 1.21
+        }
+      },
+      "autocorr_z": {
+        "init_c_vs_o": {
+          "lag1": 1.94,
+          "lag2": 2.8,
+          "lag3": 1.4,
+          "lag4": 0.72
+        },
+        "end_y_vs_l": {
+          "lag1": 3.98,
+          "lag2": 3.02,
+          "lag3": 3.01,
+          "lag4": 2.03
+        },
+        "len_short_vs_long": {
+          "lag1": 6.21,
+          "lag2": 0.02,
+          "lag3": 0.01,
+          "lag4": -1.21
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "ch",
+            "ba": "hc",
+            "spread_pp": 100.0,
+            "low": "c:0.0%(0:95)",
+            "high": "f:100.0%(47:0)"
+          },
+          {
+            "ab": "ol",
+            "ba": "lo",
+            "spread_pp": 100.0,
+            "low": "a:0.0%(0:35)",
+            "high": "s:100.0%(32:0)"
+          },
+          {
+            "ab": "od",
+            "ba": "do",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:37)",
+            "high": "q:100.0%(51:0)"
+          },
+          {
+            "ab": "ot",
+            "ba": "to",
+            "spread_pp": 100.0,
+            "low": "o:0.0%(0:179)",
+            "high": "q:100.0%(301:0)"
+          }
+        ]
+      }
+    },
+    "Hebrew_Maimonides": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.07985,
+        "last_to_w0": {
+          "excess_bits": 0.01462,
+          "z": 1.82,
+          "pct_of_inline": 18.3
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.01686,
+          "z": 2.14,
+          "pct_of_inline": 21.1
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": 0.00031,
+          "z": 0.04,
+          "pct_of_inline": 0.4
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 17776,
+          "exact_pct": 0.14,
+          "e1_pct": 1.47,
+          "n_e1": 262,
+          "share_pct": {
+            "prefix_sub": 38.5,
+            "prefix_indel": 30.2,
+            "ending_sub": 20.2,
+            "ending_indel": 8.8,
+            "interior_sub": 1.9,
+            "interior_indel": 0.4
+          },
+          "delta_ex_pp": -0.32,
+          "delta_e1_pp": 0.47
+        },
+        "lag2": {
+          "tot": 15554,
+          "exact_pct": 0.77,
+          "e1_pct": 1.54,
+          "n_e1": 240,
+          "share_pct": {
+            "prefix_indel": 43.3,
+            "prefix_sub": 30.8,
+            "ending_sub": 14.6,
+            "ending_indel": 10.0,
+            "interior_sub": 1.2
+          },
+          "delta_ex_pp": 0.3,
+          "delta_e1_pp": 0.54
+        }
+      },
+      "autocorr_z": {
+        "init_ו_vs_ה": {
+          "lag1": -5.72,
+          "lag2": 1.43,
+          "lag3": 0.99,
+          "lag4": 2.61
+        },
+        "end_ו_vs_ם": {
+          "lag1": 2.95,
+          "lag2": 3.12,
+          "lag3": 2.94,
+          "lag4": 2.23
+        },
+        "len_short_vs_long": {
+          "lag1": 5.47,
+          "lag2": 1.6,
+          "lag3": 0.89,
+          "lag4": 1.37
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "לא",
+            "ba": "אל",
+            "spread_pp": 100.0,
+            "low": "ר:0.0%(0:51)",
+            "high": "א:100.0%(223:0)"
+          },
+          {
+            "ab": "וא",
+            "ba": "או",
+            "spread_pp": 93.4,
+            "low": "ו:0.0%(0:34)",
+            "high": "ה:93.4%(324:23)"
+          },
+          {
+            "ab": "רי",
+            "ba": "יר",
+            "spread_pp": 92.3,
+            "low": "START:7.7%(5:60)",
+            "high": "ח:100.0%(47:0)"
+          },
+          {
+            "ab": "ול",
+            "ba": "לו",
+            "spread_pp": 91.8,
+            "low": "פ:1.7%(2:113)",
+            "high": "ע:93.5%(116:8)"
+          }
+        ]
+      }
+    },
+    "Hebrew_PLANTED_pos0": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.07455,
+        "last_to_w0": {
+          "excess_bits": 0.00725,
+          "z": 0.88,
+          "pct_of_inline": 9.7
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.01065,
+          "z": 1.34,
+          "pct_of_inline": 14.3
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": 0.00073,
+          "z": 0.1,
+          "pct_of_inline": 1.0
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 17776,
+          "exact_pct": 0.14,
+          "e1_pct": 1.47,
+          "n_e1": 261,
+          "share_pct": {
+            "prefix_sub": 39.1,
+            "prefix_indel": 29.9,
+            "ending_sub": 20.3,
+            "ending_indel": 8.4,
+            "interior_sub": 1.9,
+            "interior_indel": 0.4
+          },
+          "delta_ex_pp": -0.3,
+          "delta_e1_pp": 0.49
+        },
+        "lag2": {
+          "tot": 15554,
+          "exact_pct": 0.77,
+          "e1_pct": 1.52,
+          "n_e1": 237,
+          "share_pct": {
+            "prefix_indel": 43.5,
+            "prefix_sub": 30.4,
+            "ending_sub": 14.8,
+            "ending_indel": 10.1,
+            "interior_sub": 1.3
+          },
+          "delta_ex_pp": 0.32,
+          "delta_e1_pp": 0.53
+        }
+      },
+      "autocorr_z": {
+        "init_ו_vs_ה": {
+          "lag1": -5.38,
+          "lag2": 1.15,
+          "lag3": 0.97,
+          "lag4": 3.08
+        },
+        "end_ו_vs_ם": {
+          "lag1": 2.95,
+          "lag2": 3.12,
+          "lag3": 2.94,
+          "lag4": 2.23
+        },
+        "len_short_vs_long": {
+          "lag1": 6.1,
+          "lag2": 2.61,
+          "lag3": 1.38,
+          "lag4": 1.52
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "לא",
+            "ba": "אל",
+            "spread_pp": 100.0,
+            "low": "ר:0.0%(0:51)",
+            "high": "א:100.0%(223:0)"
+          },
+          {
+            "ab": "רי",
+            "ba": "יר",
+            "spread_pp": 93.7,
+            "low": "START:6.3%(4:59)",
+            "high": "ח:100.0%(47:0)"
+          },
+          {
+            "ab": "ול",
+            "ba": "לו",
+            "spread_pp": 91.8,
+            "low": "פ:1.7%(2:113)",
+            "high": "ע:93.5%(116:8)"
+          },
+          {
+            "ab": "יו",
+            "ba": "וי",
+            "spread_pp": 89.7,
+            "low": "א:10.3%(6:52)",
+            "high": "כ:100.0%(54:0)"
+          }
+        ]
+      }
+    },
+    "Turkish_DedeKorkut": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.13504,
+        "last_to_w0": {
+          "excess_bits": 0.08707,
+          "z": 10.03,
+          "pct_of_inline": 64.5
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.07677,
+          "z": 9.8,
+          "pct_of_inline": 56.9
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": 0.04342,
+          "z": 5.18,
+          "pct_of_inline": 32.2
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 17776,
+          "exact_pct": 0.65,
+          "e1_pct": 0.25,
+          "n_e1": 44,
+          "share_pct": {
+            "ending_sub": 29.5,
+            "interior_sub": 29.5,
+            "ending_indel": 22.7,
+            "prefix_sub": 9.1,
+            "interior_indel": 6.8,
+            "prefix_indel": 2.3
+          },
+          "delta_ex_pp": 0.18,
+          "delta_e1_pp": 0.02
+        },
+        "lag2": {
+          "tot": 15554,
+          "exact_pct": 0.63,
+          "e1_pct": 0.27,
+          "n_e1": 42,
+          "share_pct": {
+            "ending_indel": 35.7,
+            "prefix_sub": 28.6,
+            "ending_sub": 26.2,
+            "interior_sub": 4.8,
+            "interior_indel": 2.4,
+            "prefix_indel": 2.4
+          },
+          "delta_ex_pp": 0.19,
+          "delta_e1_pp": 0.05
+        }
+      },
+      "autocorr_z": {
+        "init_k_vs_b": {
+          "lag1": -0.39,
+          "lag2": 1.23,
+          "lag3": 1.17,
+          "lag4": 1.58
+        },
+        "end_n_vs_r": {
+          "lag1": 1.83,
+          "lag2": 2.6,
+          "lag3": 1.72,
+          "lag4": 4.12
+        },
+        "len_short_vs_long": {
+          "lag1": -3.43,
+          "lag2": -0.41,
+          "lag3": 1.62,
+          "lag4": 1.15
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "er",
+            "ba": "re",
+            "spread_pp": 100.0,
+            "low": "i:0.0%(0:30)",
+            "high": "n:100.0%(35:0)"
+          },
+          {
+            "ab": "ar",
+            "ba": "ra",
+            "spread_pp": 100.0,
+            "low": "a:0.0%(0:413)",
+            "high": "t:100.0%(69:0)"
+          },
+          {
+            "ab": "an",
+            "ba": "na",
+            "spread_pp": 100.0,
+            "low": "ı:0.0%(0:226)",
+            "high": "b:100.0%(170:0)"
+          },
+          {
+            "ab": "ka",
+            "ba": "ak",
+            "spread_pp": 100.0,
+            "low": "s:0.0%(0:68)",
+            "high": "a:100.0%(74:0)"
+          }
+        ]
+      }
+    },
+    "Arabic_IbnBaytar": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.12207,
+        "last_to_w0": {
+          "excess_bits": 0.04003,
+          "z": 5.18,
+          "pct_of_inline": 32.8
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.04185,
+          "z": 5.47,
+          "pct_of_inline": 34.3
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": 0.03436,
+          "z": 4.13,
+          "pct_of_inline": 28.1
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 17776,
+          "exact_pct": 0.04,
+          "e1_pct": 0.31,
+          "n_e1": 55,
+          "share_pct": {
+            "prefix_sub": 36.4,
+            "ending_indel": 23.6,
+            "prefix_indel": 23.6,
+            "ending_sub": 7.3,
+            "interior_sub": 7.3,
+            "redup_indel": 1.8
+          },
+          "delta_ex_pp": -0.47,
+          "delta_e1_pp": -0.3
+        },
+        "lag2": {
+          "tot": 15554,
+          "exact_pct": 0.26,
+          "e1_pct": 1.01,
+          "n_e1": 157,
+          "share_pct": {
+            "prefix_indel": 40.1,
+            "prefix_sub": 22.3,
+            "ending_sub": 21.0,
+            "ending_indel": 13.4,
+            "interior_indel": 1.3,
+            "interior_sub": 1.3,
+            "redup_indel": 0.6
+          },
+          "delta_ex_pp": -0.27,
+          "delta_e1_pp": 0.4
+        }
+      },
+      "autocorr_z": {
+        "init_ا_vs_و": {
+          "lag1": -10.08,
+          "lag2": 1.72,
+          "lag3": 2.42,
+          "lag4": -0.69
+        },
+        "end_ا_vs_ن": {
+          "lag1": -0.05,
+          "lag2": -0.96,
+          "lag3": -0.63,
+          "lag4": 1.77
+        },
+        "len_short_vs_long": {
+          "lag1": 0.06,
+          "lag2": 1.89,
+          "lag3": 2.36,
+          "lag4": 2.03
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 99.0,
+        "top_pairs": [
+          {
+            "ab": "ين",
+            "ba": "ني",
+            "spread_pp": 99.0,
+            "low": "ا:1.0%(1:104)",
+            "high": "ت:100.0%(40:0)"
+          },
+          {
+            "ab": "ال",
+            "ba": "لا",
+            "spread_pp": 98.8,
+            "low": "ا:0.0%(0:75)",
+            "high": "START:98.8%(4064:51)"
+          },
+          {
+            "ab": "وي",
+            "ba": "يو",
+            "spread_pp": 97.3,
+            "low": "ل:2.7%(1:36)",
+            "high": "ق:100.0%(52:0)"
+          },
+          {
+            "ab": "لم",
+            "ba": "مل",
+            "spread_pp": 83.2,
+            "low": "ع:15.6%(14:76)",
+            "high": "ا:98.7%(538:7)"
+          }
+        ]
+      }
+    },
+    "Persian_Mansuri": {
+      "cross_line_mi": {
+        "inline_lag1_bits": 0.37564,
+        "last_to_w0": {
+          "excess_bits": 0.2717,
+          "z": 27.4,
+          "pct_of_inline": 72.3
+        },
+        "last_to_w0_stripped": {
+          "excess_bits": 0.26245,
+          "z": 27.46,
+          "pct_of_inline": 69.9
+        },
+        "last_to_w1_skip_pos0": {
+          "excess_bits": 0.0878,
+          "z": 9.15,
+          "pct_of_inline": 23.4
+        }
+      },
+      "edit1_taxonomy": {
+        "lag1": {
+          "tot": 17776,
+          "exact_pct": 0.09,
+          "e1_pct": 1.13,
+          "n_e1": 201,
+          "share_pct": {
+            "prefix_indel": 43.8,
+            "ending_sub": 25.9,
+            "prefix_sub": 24.4,
+            "ending_indel": 4.0,
+            "interior_sub": 1.5,
+            "interior_indel": 0.5
+          },
+          "delta_ex_pp": -2.69,
+          "delta_e1_pp": -0.11
+        },
+        "lag2": {
+          "tot": 15554,
+          "exact_pct": 1.76,
+          "e1_pct": 1.34,
+          "n_e1": 208,
+          "share_pct": {
+            "prefix_indel": 50.0,
+            "prefix_sub": 25.5,
+            "ending_sub": 20.7,
+            "ending_indel": 3.4,
+            "interior_sub": 0.5
+          },
+          "delta_ex_pp": -1.04,
+          "delta_e1_pp": 0.02
+        }
+      },
+      "autocorr_z": {
+        "init_ا_vs_و": {
+          "lag1": -14.35,
+          "lag2": 2.36,
+          "lag3": 1.0,
+          "lag4": -0.55
+        },
+        "end_و_vs_د": {
+          "lag1": -23.17,
+          "lag2": 4.17,
+          "lag3": -1.86,
+          "lag4": -1.93
+        },
+        "len_short_vs_long": {
+          "lag1": -6.04,
+          "lag2": -1.61,
+          "lag3": 1.56,
+          "lag4": 3.49
+        }
+      },
+      "reversible_asym": {
+        "max_spread_pp": 100.0,
+        "top_pairs": [
+          {
+            "ab": "ان",
+            "ba": "نا",
+            "spread_pp": 100.0,
+            "low": "چ:0.0%(0:35)",
+            "high": "ن:100.0%(47:0)"
+          },
+          {
+            "ab": "ود",
+            "ba": "دو",
+            "spread_pp": 99.5,
+            "low": "START:0.5%(1:196)",
+            "high": "س:100.0%(27:0)"
+          },
+          {
+            "ab": "بو",
+            "ba": "وب",
+            "spread_pp": 96.7,
+            "low": "ط:2.0%(1:49)",
+            "high": "START:98.7%(594:8)"
+          },
+          {
+            "ab": "ال",
+            "ba": "لا",
+            "spread_pp": 96.6,
+            "low": "ا:0.0%(0:34)",
+            "high": "ح:96.6%(56:2)"
+          }
+        ]
+      }
+    }
+  }
+}

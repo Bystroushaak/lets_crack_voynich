@@ -1,0 +1,871 @@
+{
+  "meta": {
+    "runtime_s": 31.27
+  },
+  "results": {
+    "ZL_B_strict": {
+      "qo_count": 4020,
+      "qo_top_endings": [
+        [
+          "y",
+          2092
+        ],
+        [
+          "n",
+          817
+        ],
+        [
+          "l",
+          503
+        ],
+        [
+          "r",
+          372
+        ],
+        [
+          "d",
+          65
+        ],
+        [
+          "o",
+          62
+        ]
+      ],
+      "nonqo_count": 17423,
+      "nonqo_top_endings": [
+        [
+          "y",
+          8015
+        ],
+        [
+          "n",
+          3032
+        ],
+        [
+          "r",
+          2492
+        ],
+        [
+          "l",
+          2276
+        ],
+        [
+          "m",
+          494
+        ],
+        [
+          "s",
+          409
+        ]
+      ],
+      "all_yn_masked_none": {
+        "L1": 4.76,
+        "L2": 8.27,
+        "L3": 4.23,
+        "n_l1": 8387,
+        "yy": 4616,
+        "yn": 1518,
+        "ny": 1674,
+        "nn": 579,
+        "p_y_after_y": 0.753,
+        "p_y_after_n": 0.743
+      },
+      "excl_qo_masked": {
+        "L1": -7.91,
+        "L2": 4.48,
+        "L3": 2.08,
+        "n_l1": 4765,
+        "yy": 2366,
+        "yn": 776,
+        "ny": 1214,
+        "nn": 409,
+        "p_y_after_y": 0.753,
+        "p_y_after_n": 0.748
+      },
+      "excl_qo_compact": {
+        "L1": 3.85,
+        "L2": 3.23,
+        "L3": 0.94,
+        "n_l1": 6170,
+        "yy": 3398,
+        "yn": 1036,
+        "ny": 1293,
+        "nn": 443,
+        "p_y_after_y": 0.766,
+        "p_y_after_n": 0.745
+      },
+      "excl_daiin_family_masked": {
+        "L1": 7.01,
+        "L2": 8.98,
+        "L3": 4.08,
+        "n_l1": 7668,
+        "yy": 4616,
+        "yn": 1309,
+        "ny": 1307,
+        "nn": 436,
+        "p_y_after_y": 0.779,
+        "p_y_after_n": 0.75
+      },
+      "excl_qo_and_daiin_masked": {
+        "L1": -7.04,
+        "L2": 5.03,
+        "L3": 2.27,
+        "n_l1": 4115,
+        "yy": 2366,
+        "yn": 611,
+        "ny": 860,
+        "nn": 278,
+        "p_y_after_y": 0.795,
+        "p_y_after_n": 0.756
+      },
+      "excl_qo_by_section": {
+        "B": {
+          "masked": {
+            "L1": -10.87,
+            "L2": 2.08,
+            "L3": 0.32,
+            "n_l1": 1145,
+            "yy": 655,
+            "yn": 156,
+            "ny": 282,
+            "nn": 52,
+            "p_y_after_y": 0.808,
+            "p_y_after_n": 0.844
+          },
+          "compact": {
+            "L1": -0.21,
+            "L2": -0.3,
+            "L3": -0.53,
+            "n_l1": 1669,
+            "yy": 1095,
+            "yn": 225,
+            "ny": 293,
+            "nn": 56,
+            "p_y_after_y": 0.83,
+            "p_y_after_n": 0.84
+          }
+        },
+        "S": {
+          "masked": {
+            "L1": -5.14,
+            "L2": 3.39,
+            "L3": 0.63,
+            "n_l1": 2213,
+            "yy": 921,
+            "yn": 412,
+            "ny": 634,
+            "nn": 246,
+            "p_y_after_y": 0.691,
+            "p_y_after_n": 0.72
+          },
+          "compact": {
+            "L1": 1.84,
+            "L2": 3.26,
+            "L3": 0.34,
+            "n_l1": 2847,
+            "yy": 1331,
+            "yn": 563,
+            "ny": 683,
+            "nn": 270,
+            "p_y_after_y": 0.703,
+            "p_y_after_n": 0.717
+          }
+        },
+        "H": {
+          "masked": {
+            "L1": 1.19,
+            "L2": 0.5,
+            "L3": 2.36,
+            "n_l1": 860,
+            "yy": 508,
+            "yn": 129,
+            "ny": 163,
+            "nn": 60,
+            "p_y_after_y": 0.797,
+            "p_y_after_n": 0.731
+          },
+          "compact": {
+            "L1": 3.43,
+            "L2": 1.68,
+            "L3": 1.31,
+            "n_l1": 969,
+            "yy": 591,
+            "yn": 145,
+            "ny": 171,
+            "nn": 62,
+            "p_y_after_y": 0.803,
+            "p_y_after_n": 0.734
+          }
+        },
+        "T": {
+          "masked": {
+            "L1": -1.39,
+            "L2": 1.88,
+            "L3": 1.25,
+            "n_l1": 436,
+            "yy": 230,
+            "yn": 61,
+            "ny": 108,
+            "nn": 37,
+            "p_y_after_y": 0.79,
+            "p_y_after_n": 0.745
+          },
+          "compact": {
+            "L1": 1.67,
+            "L2": 1.83,
+            "L3": 1.23,
+            "n_l1": 549,
+            "yy": 313,
+            "yn": 78,
+            "ny": 117,
+            "nn": 41,
+            "p_y_after_y": 0.801,
+            "p_y_after_n": 0.741
+          }
+        }
+      },
+      "top10_nonqo_y_to_n": [
+        [
+          "chedy daiin",
+          10
+        ],
+        [
+          "chey daiin",
+          4
+        ],
+        [
+          "chey okaiin",
+          4
+        ],
+        [
+          "cheey daiin",
+          4
+        ],
+        [
+          "cheey raiin",
+          4
+        ],
+        [
+          "ytedy daiin",
+          3
+        ],
+        [
+          "chckhy daiin",
+          3
+        ],
+        [
+          "shedy otain",
+          3
+        ],
+        [
+          "oteey otain",
+          3
+        ],
+        [
+          "dy daiin",
+          3
+        ]
+      ],
+      "top10_nonqo_n_to_y": [
+        [
+          "daiin chey",
+          10
+        ],
+        [
+          "daiin chedy",
+          9
+        ],
+        [
+          "daiin shey",
+          8
+        ],
+        [
+          "dain chey",
+          7
+        ],
+        [
+          "okaiin shedy",
+          6
+        ],
+        [
+          "okain chey",
+          6
+        ],
+        [
+          "daiin shedy",
+          5
+        ],
+        [
+          "okaiin chckhy",
+          5
+        ],
+        [
+          "daiin chckhy",
+          5
+        ],
+        [
+          "okain chedy",
+          5
+        ]
+      ],
+      "top10_nonqo_y_to_y": [
+        [
+          "shedy shedy",
+          7
+        ],
+        [
+          "shedy chedy",
+          7
+        ],
+        [
+          "chedy chedy",
+          7
+        ],
+        [
+          "lchedy chedy",
+          6
+        ],
+        [
+          "otedy okedy",
+          5
+        ],
+        [
+          "chedy lchedy",
+          5
+        ],
+        [
+          "shedy shey",
+          5
+        ],
+        [
+          "okedy okedy",
+          4
+        ],
+        [
+          "chedy okeey",
+          4
+        ],
+        [
+          "chdy chdy",
+          4
+        ]
+      ],
+      "top10_short_short_le3": [
+        [
+          "or ar",
+          8
+        ],
+        [
+          "ar al",
+          8
+        ],
+        [
+          "sar al",
+          7
+        ],
+        [
+          "dar ar",
+          6
+        ],
+        [
+          "ar ar",
+          6
+        ],
+        [
+          "r ain",
+          6
+        ],
+        [
+          "or ol",
+          5
+        ],
+        [
+          "ar ol",
+          5
+        ],
+        [
+          "dar ol",
+          4
+        ],
+        [
+          "ar ain",
+          4
+        ]
+      ],
+      "top10_long_long_ge6": [
+        [
+          "qokeedy qokeedy",
+          18
+        ],
+        [
+          "qokedy qokeedy",
+          15
+        ],
+        [
+          "qokedy qokedy",
+          15
+        ],
+        [
+          "qokeedy qokedy",
+          12
+        ],
+        [
+          "qokeey qokeey",
+          12
+        ],
+        [
+          "qokain chckhy",
+          10
+        ],
+        [
+          "qokeey qokedy",
+          9
+        ],
+        [
+          "qokeedy qokeey",
+          9
+        ],
+        [
+          "qokeey qokeedy",
+          9
+        ],
+        [
+          "sheedy qokeedy",
+          8
+        ]
+      ]
+    },
+    "IT_B_strict": {
+      "qo_count": 4069,
+      "qo_top_endings": [
+        [
+          "y",
+          2078
+        ],
+        [
+          "n",
+          808
+        ],
+        [
+          "l",
+          558
+        ],
+        [
+          "r",
+          376
+        ],
+        [
+          "o",
+          68
+        ],
+        [
+          "d",
+          67
+        ]
+      ],
+      "nonqo_count": 18726,
+      "nonqo_top_endings": [
+        [
+          "y",
+          8286
+        ],
+        [
+          "n",
+          3142
+        ],
+        [
+          "r",
+          2787
+        ],
+        [
+          "l",
+          2674
+        ],
+        [
+          "m",
+          534
+        ],
+        [
+          "s",
+          462
+        ]
+      ],
+      "all_yn_masked_none": {
+        "L1": 4.64,
+        "L2": 9.0,
+        "L3": 3.1,
+        "n_l1": 8356,
+        "yy": 4611,
+        "yn": 1515,
+        "ny": 1674,
+        "nn": 556,
+        "p_y_after_y": 0.753,
+        "p_y_after_n": 0.751
+      },
+      "excl_qo_masked": {
+        "L1": -10.04,
+        "L2": 5.58,
+        "L3": 0.99,
+        "n_l1": 4767,
+        "yy": 2386,
+        "yn": 773,
+        "ny": 1215,
+        "nn": 393,
+        "p_y_after_y": 0.755,
+        "p_y_after_n": 0.756
+      },
+      "excl_qo_compact": {
+        "L1": 3.84,
+        "L2": 3.24,
+        "L3": 0.76,
+        "n_l1": 6210,
+        "yy": 3459,
+        "yn": 1035,
+        "ny": 1287,
+        "nn": 429,
+        "p_y_after_y": 0.77,
+        "p_y_after_n": 0.75
+      },
+      "excl_daiin_family_masked": {
+        "L1": 7.82,
+        "L2": 9.5,
+        "L3": 3.22,
+        "n_l1": 7538,
+        "yy": 4611,
+        "yn": 1290,
+        "ny": 1245,
+        "nn": 392,
+        "p_y_after_y": 0.781,
+        "p_y_after_n": 0.761
+      },
+      "excl_qo_and_daiin_masked": {
+        "L1": -9.15,
+        "L2": 6.1,
+        "L3": 1.18,
+        "n_l1": 4026,
+        "yy": 2386,
+        "yn": 596,
+        "ny": 800,
+        "nn": 244,
+        "p_y_after_y": 0.8,
+        "p_y_after_n": 0.766
+      },
+      "excl_qo_by_section": {
+        "B": {
+          "masked": {
+            "L1": -11.88,
+            "L2": 3.34,
+            "L3": -0.31,
+            "n_l1": 1161,
+            "yy": 658,
+            "yn": 167,
+            "ny": 288,
+            "nn": 48,
+            "p_y_after_y": 0.798,
+            "p_y_after_n": 0.857
+          },
+          "compact": {
+            "L1": -0.77,
+            "L2": -0.26,
+            "L3": -0.67,
+            "n_l1": 1708,
+            "yy": 1118,
+            "yn": 238,
+            "ny": 300,
+            "nn": 52,
+            "p_y_after_y": 0.824,
+            "p_y_after_n": 0.852
+          }
+        },
+        "S": {
+          "masked": {
+            "L1": -5.73,
+            "L2": 4.04,
+            "L3": 0.65,
+            "n_l1": 2208,
+            "yy": 926,
+            "yn": 404,
+            "ny": 640,
+            "nn": 238,
+            "p_y_after_y": 0.696,
+            "p_y_after_n": 0.729
+          },
+          "compact": {
+            "L1": 2.74,
+            "L2": 2.72,
+            "L3": 0.57,
+            "n_l1": 2852,
+            "yy": 1355,
+            "yn": 554,
+            "ny": 681,
+            "nn": 262,
+            "p_y_after_y": 0.71,
+            "p_y_after_n": 0.722
+          }
+        },
+        "H": {
+          "masked": {
+            "L1": 1.72,
+            "L2": 0.44,
+            "L3": 1.54,
+            "n_l1": 875,
+            "yy": 530,
+            "yn": 129,
+            "ny": 157,
+            "nn": 59,
+            "p_y_after_y": 0.804,
+            "p_y_after_n": 0.727
+          },
+          "compact": {
+            "L1": 3.98,
+            "L2": 0.85,
+            "L3": 1.39,
+            "n_l1": 984,
+            "yy": 616,
+            "yn": 143,
+            "ny": 164,
+            "nn": 61,
+            "p_y_after_y": 0.812,
+            "p_y_after_n": 0.729
+          }
+        },
+        "T": {
+          "masked": {
+            "L1": -1.48,
+            "L2": 2.79,
+            "L3": -0.03,
+            "n_l1": 427,
+            "yy": 227,
+            "yn": 58,
+            "ny": 106,
+            "nn": 36,
+            "p_y_after_y": 0.796,
+            "p_y_after_n": 0.746
+          },
+          "compact": {
+            "L1": 1.79,
+            "L2": 2.71,
+            "L3": -0.2,
+            "n_l1": 544,
+            "yy": 309,
+            "yn": 78,
+            "ny": 116,
+            "nn": 41,
+            "p_y_after_y": 0.798,
+            "p_y_after_n": 0.739
+          }
+        }
+      },
+      "top10_nonqo_y_to_n": [
+        [
+          "chedy daiin",
+          9
+        ],
+        [
+          "chckhy daiin",
+          5
+        ],
+        [
+          "chey kain",
+          5
+        ],
+        [
+          "chey daiin",
+          4
+        ],
+        [
+          "chey okaiin",
+          4
+        ],
+        [
+          "cheey raiin",
+          4
+        ],
+        [
+          "cheey daiin",
+          4
+        ],
+        [
+          "ytedy daiin",
+          3
+        ],
+        [
+          "chckhy saiin",
+          3
+        ],
+        [
+          "chedy olaiin",
+          3
+        ]
+      ],
+      "top10_nonqo_n_to_y": [
+        [
+          "daiin chey",
+          11
+        ],
+        [
+          "daiin chedy",
+          10
+        ],
+        [
+          "aiin chey",
+          8
+        ],
+        [
+          "daiin shey",
+          7
+        ],
+        [
+          "okain chedy",
+          7
+        ],
+        [
+          "dain chey",
+          7
+        ],
+        [
+          "okain chey",
+          7
+        ],
+        [
+          "okaiin chckhy",
+          6
+        ],
+        [
+          "dain chedy",
+          6
+        ],
+        [
+          "okaiin shedy",
+          5
+        ]
+      ],
+      "top10_nonqo_y_to_y": [
+        [
+          "chedy chedy",
+          10
+        ],
+        [
+          "shedy shedy",
+          8
+        ],
+        [
+          "shedy chedy",
+          8
+        ],
+        [
+          "chedy lchedy",
+          8
+        ],
+        [
+          "chedy okeey",
+          5
+        ],
+        [
+          "otedy okedy",
+          5
+        ],
+        [
+          "shedy shey",
+          5
+        ],
+        [
+          "lchedy chedy",
+          5
+        ],
+        [
+          "okedy okedy",
+          4
+        ],
+        [
+          "chdy chdy",
+          4
+        ]
+      ],
+      "top10_short_short_le3": [
+        [
+          "ar al",
+          18
+        ],
+        [
+          "or ar",
+          8
+        ],
+        [
+          "ar ar",
+          8
+        ],
+        [
+          "dar ol",
+          7
+        ],
+        [
+          "ol ol",
+          7
+        ],
+        [
+          "dar ar",
+          6
+        ],
+        [
+          "or air",
+          6
+        ],
+        [
+          "ar ain",
+          6
+        ],
+        [
+          "ar or",
+          6
+        ],
+        [
+          "or al",
+          6
+        ]
+      ],
+      "top10_long_long_ge6": [
+        [
+          "qokeedy qokeedy",
+          18
+        ],
+        [
+          "qokedy qokedy",
+          13
+        ],
+        [
+          "qokedy qokeedy",
+          12
+        ],
+        [
+          "qokeey qokeey",
+          12
+        ],
+        [
+          "qokeedy qokedy",
+          11
+        ],
+        [
+          "qokain chckhy",
+          10
+        ],
+        [
+          "sheedy qokeedy",
+          9
+        ],
+        [
+          "qokeey qokedy",
+          9
+        ],
+        [
+          "qokeedy qokeey",
+          9
+        ],
+        [
+          "qokeey qokeedy",
+          9
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "runtime_s": 36.51
+  },
+  "results": {
+    "voynich_b_loo": {
+      "ZL_B_strict_ALL": {
+        "01_minus_10_z": 10.41,
+        "01:10": "1214:776",
+        "12_minus_21_z": 20.06,
+        "12:21": "2218:1509",
+        "20_minus_02_z": 10.71,
+        "20:02": "397:191",
+        "min_abs_edge_z": 10.41,
+        "coherent_cycle": true
+      },
+      "ZL_B_strict_EXCL_TOP20": {
+        "01_minus_10_z": 3.32,
+        "01:10": "669:518",
+        "12_minus_21_z": 11.82,
+        "12:21": "1016:661",
+        "20_minus_02_z": 6.44,
+        "20:02": "177:90",
+        "min_abs_edge_z": 3.32,
+        "coherent_cycle": true
+      },
+      "IT_B_strict_ALL": {
+        "01_minus_10_z": 10.43,
+        "01:10": "1215:773",
+        "12_minus_21_z": 22.07,
+        "12:21": "2269:1539",
+        "20_minus_02_z": 10.72,
+        "20:02": "407:191",
+        "min_abs_edge_z": 10.43,
+        "coherent_cycle": true
+      },
+      "IT_B_strict_EXCL_TOP20": {
+        "01_minus_10_z": 2.71,
+        "01:10": "649:522",
+        "12_minus_21_z": 10.97,
+        "12:21": "997:668",
+        "20_minus_02_z": 5.88,
+        "20:02": "189:98",
+        "min_abs_edge_z": 2.71,
+        "coherent_cycle": true
+      }
+    },
+    "voynich_b_types": {
+      "ZL_B_strict": {
+        "unique_pairs": 16314,
+        "ny:yn": "1035:715",
+        "yq:qy": "1716:1148",
+        "qn:nq": "343:178",
+        "coherent_type_cycle": true
+      },
+      "IT_B_strict": {
+        "unique_pairs": 16899,
+        "ny:yn": "990:693",
+        "yq:qy": "1671:1125",
+        "qn:nq": "348:177",
+        "coherent_type_cycle": true
+      }
+    },
+    "natural_lang_cycles": {
+      "Arabic_IbnSina_Qanun": {
+        "01_minus_10_z": 29.11,
+        "01:10": "1335:79",
+        "12_minus_21_z": 14.97,
+        "12:21": "927:271",
+        "20_minus_02_z": 5.04,
+        "20:02": "167:236",
+        "min_abs_edge_z": 5.04,
+        "coherent_cycle": true,
+        "tags": "0=-ل, 1=-ي, 2=ا-"
+      },
+      "Hebrew_IbnEzra_Torah": {
+        "01_minus_10_z": -0.17,
+        "01:10": "181:189",
+        "12_minus_21_z": -0.57,
+        "12:21": "195:312",
+        "20_minus_02_z": -1.25,
+        "20:02": "358:249",
+        "min_abs_edge_z": 0.17,
+        "coherent_cycle": true,
+        "tags": "0=-ם, 1=-ה, 2=ו-"
+      },
+      "Hebrew_Rashi_Torah": {
+        "01_minus_10_z": -1.1,
+        "01:10": "198:222",
+        "12_minus_21_z": 0.24,
+        "12:21": "206:279",
+        "20_minus_02_z": -2.27,
+        "20:02": "248:211",
+        "min_abs_edge_z": 0.24,
+        "coherent_cycle": false,
+        "tags": "0=-ה, 1=-ם, 2=ו-"
+      },
+      "MDU_Chronijcke_1531": {
+        "01_minus_10_z": 9.85,
+        "01:10": "1304:946",
+        "12_minus_21_z": -2.73,
+        "12:21": "340:553",
+        "20_minus_02_z": -4.16,
+        "20:02": "1130:1088",
+        "min_abs_edge_z": 2.73,
+        "coherent_cycle": false,
+        "tags": "0=-n, 1=-e, 2=d-"
+      },
+      "Latin_MacerFloridus": {
+        "01_minus_10_z": 0.44,
+        "01:10": "373:385",
+        "12_minus_21_z": -3.56,
+        "12:21": "174:205",
+        "20_minus_02_z": 2.74,
+        "20:02": "270:238",
+        "min_abs_edge_z": 0.44,
+        "coherent_cycle": false,
+        "tags": "0=-s, 1=-t, 2=s-"
+      },
+      "ENHG_Krauterbuch": {
+        "01_minus_10_z": 2.41,
+        "01:10": "290:240",
+        "12_minus_21_z": -2.56,
+        "12:21": "417:472",
+        "20_minus_02_z": 1.45,
+        "20:02": "441:403",
+        "min_abs_edge_z": 1.45,
+        "coherent_cycle": false,
+        "tags": "0=-t, 1=-n, 2=d-"
+      }
+    },
+    "synth_v2": {
+      "sk0": -0.08,
+      "extL1": 22.08,
+      "medL1": -6.1,
+      "yn_L123": [
+        1.85,
+        -4.04,
+        3.94
+      ],
+      "tent": -7.98,
+      "G_raw": 45.21,
+      "F_raw": 37.88,
+      "F_NoEd_raw": 36.38,
+      "F_l8_16_raw": 0.62,
+      "drop_pct": 16.2
+    }
+  }
+}
