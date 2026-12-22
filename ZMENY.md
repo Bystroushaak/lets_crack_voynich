@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 23 Dec 2026
+
+- 00:30 · **The level of `q` is shared by the two sides of a leaf.** In f75–f84 the two sides differ by 0.05 against 0.16 for random pages (0 of 5,000), in f103–f116 more weakly; facing pages are not alike; the level acts before `k` and `t` alike. Whether this is a setting held for a leaf or pages written one after another is open. → `docs/fakta/fakta.toml` (I660, I661), `data/results/2026-12-23_clean_q_pages/README.md`
+
 ## 22 Dec 2026
 
 - 22:15 · **What decides `q` before `o` + gallows: the word before and the gallows 0.15 bit of one, the page 0.05 more; the level of `q` changes with the page, not the hand.** After `y` from 0.41 (f105v) to 0.96 (f80v), after the `a` family from 0.06 to 0.64, the two moving together (correlation 0.6 over 30 pages, also within one hand). A broken joint of the wheel sending the hand to `qokar` writes both anchors but stays below the plain rule q after y. → `docs/fakta/fakta.toml` (I658, I659), `data/results/2026-12-22_clean_q_joint/README.md`
