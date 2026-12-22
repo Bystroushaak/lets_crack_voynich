@@ -32,7 +32,7 @@ Counts in language B (`counts_after_l.py`; RemoteFox's reading where he has one,
 
 Inside a word `k` follows `l` in 92 % of cases (983/85).
 
-- **Holds:** an uncertain space between `l` and `k` behaves like the inside of a word. There is most likely no space there: `ol,keeody` is `olkeeody`.
+- **Holds:** at an uncertain space between `l` and `k` the share of `k` is the same as inside a word. The counts do not say which way to read it. By I374 a word with `l` in the middle is two words written without a space, so `olkeeody` is more likely `ol keeody` than the other way round.
 - **Open:** at certain spaces a smaller excess of `l k-` remains (0 of 200 shuffles reach it). The excess is about 60 places, few enough that misread spaces in ZL could still make it. On the two pages read from the scan there are only four such places, all with `k`: `dol kaody`, `ol kcheeky`, `shol kedy`, `cheol kal`.
 - `t` after `l` stands about as often as chance gives at certain spaces. So `l` does not choose between `k` and `t`; it goes together with `k`.
 - What follows the `k` does not support reading on along the ring: after `l`, `kee` is somewhat more frequent (33 % against 27 % after `o`), `kar` is not (7 % and 7 %).
@@ -40,5 +40,6 @@ Inside a word `k` follows `l` in 92 % of cases (983/85).
 ## Hypothesis for the next model (untested)
 
 By certain and uncertain spaces together, words in `k`, `sh` and `ch` follow a word in `l` more often than chance (2.8, 1.5 and 1.4 times), words in `q` and `p` less often (0.5 and 0.3 times).
-So `l` may belong to the word on its right, as a front piece in the same slot as `qo`: `cheo|l kal` beside `qo kal`. The slot holds one piece, which is why `l q` is rare.
-The next model writes a word as a front piece from that slot and the rest, and must read a line the same way with `ol keedy` and `olkeedy`.
+So `l` might belong to the word on its right, as a front piece in the same slot as `qo`: `cheo|l kal` beside `qo kal`. The slot holds one piece, which is why `l q` is rare.
+Against it stands I374: after a cut behind `l` both halves are words of the book in 0.88 to 0.90 of cases, so `l` ends the word on its left.
+A model of this kind would write a word as a front piece from that slot and the rest, and would have to read a line the same way with `ol keedy` and `olkeedy`.

@@ -7245,3 +7245,11 @@ sekce = "I"
 fakt = "[The order of the items of ring 3 is not the order of words in lines of Currier B (one word per item along ring 3, free start, skips allowed)](../data/results/2026-12-22_clean_extract/docs/f66r_50_item_order.md)"
 cisla = "anchor f66r.50 (`pdaiin oteedy opchedy` ~ `daiin otey ofchey`) 8 of 2,000 dealt, but chosen from 67 lines; 2,347 unseen B lines 0.350 vs 0.349 dealt and 0.350 shuffled words"
 kontrola = "Agrees with I327, where ring 3 also shows nothing (z 1.0) and ring 1 does; ring 1 was not tried here. Related I350, I357. A side count of 55 pieces vs 52.0 has no saved script and is not part of this fact. Numbers are the extract's, not rerun here"
+
+[[fakt]]
+kod = "I652"
+stav = "✖"
+sekce = "I"
+fakt = "[A word ending in `dy` (longer than bare `dy`) as one start of an item of ring 1, 3 or 4, which may run into the next item, plus the marks `d y` of ring 4 writes 26 of 100 such words on f85r1 and 25 of 87 on f66r (his reading); a wheel of random words of the other page writes more (28.9 and 29.9), so the items of f57v are no special source for these words](../data/results/2026-12-22_clean_close_with_dy/docs/f85r1_22_model.md)"
+cisla = "random-word wheels 28.9 and 29.9 (1,458 and 1,828 of 2,000 reach the real count); dealt items 20.7 on f85r1 (5 of 2,000 reach 26), 26.7 on f66r (all 2,000); most often missing qo/o + gallows + ch + dy (qokchdy, otchdy, qotchdy)"
+kontrola = "Writes and reads the three anchor words of f85r1.22; tests 26 of 26; the 2,000-draw runs are the extract's, not rerun here. The same core as I365 (-edy as a prefix + d + y in the thread model, the wheel does not prefer -edy); agrees with I188 (longer pieces no better than random book words) and I353. I354 (q, ch and final dy as marks outside the wheel piece) is not refuted, only the procedure one start + dy. That the wheel gives no ch after a gallows is I317, I318. On f85r1 the drawn item order gives 26 against 20.7 with dealt items (5 of 2,000), on f66r not (25 vs 26.7): dealing changes only which item follows which, so only starts running over two items (like y|che|daiin at 96 deg) can carry it; one page of two, not repeated, the same kind of trace as I327"

@@ -44,5 +44,5 @@ Model 1 often breaks at a `k` after `l`: `cheolkeedy`, `olkeedy`, `alkey`, `lkeo
 IT gives the same picture (1016/87 and 263/78). On f85r1 and f66r `lt` occurs twice, both times as `ltsh`: `doltshdy` (f85r1.4), `ltsholy` (f66r.75).
 On ring 3 `lk` stands in `lkeeol`, and `o|lkee` runs on across two items at 26 to 41 degrees; `lt` does not occur there.
 
-The effect across the space comes largely from uncertain spaces, which are probably no spaces at all; the counts with their control are in [f66r_70_model.md](f66r_70_model.md).
+The effect across the space comes largely from uncertain spaces, where the share of `k` is the same as inside a word; the counts with their control are in [f66r_70_model.md](f66r_70_model.md).
 `olkeedy` in the anchor line is therefore no evidence for a carried half: after `l` a `k` is expected anyway.
