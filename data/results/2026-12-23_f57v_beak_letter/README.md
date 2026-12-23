@@ -1,5 +1,25 @@
 # The beak of ring 3 on a row sign: the drawing is not arranged so that a word tells the letter
 
+```toml
+datum = "2026-12-23"
+jmeno = "f57v_beak_letter"
+rodina = "fable_astrolab"
+co = "The beak of ring 3 on a sign of the row as the letter, discs 12|34, a word as a piece of ring 1 plus a piece of ring 3 or 4 under one thread, without the manuscript text."
+otazka = "Does the drawn arrangement make words readable as one letter more often than dealt wheels?"
+mira = "Words readable as one letter; the same word from other items on the same letter."
+nula = "60 dealt wheels; plant with ring 1 four times around."
+kontrola = "See the text below; checked by the wheel agent as noted in the facts."
+skript = "data/results/2026-12-23_f57v_beak_letter/beak_letter.py"
+verdikt = "no"
+vysledek = "13.6 % against 15.4 % on dealt wheels (all 60 have more); copies of a row sign 78 to 103 deg apart."
+fakta = ["I675"]
+skripty = ["data/results/2026-12-23_f57v_beak_letter/beak_letter.py", "data/results/2026-12-23_f57v_beak_letter/near_turns.py"]
+soubory = []
+data_v_gitu = true
+vyplneno = "24 Dec 2026"
+```
+
+
 23 Dec 2026, thread `fable_astrolab`. Merged 24 Dec 2026, fact I675.
 
 ## Where it starts

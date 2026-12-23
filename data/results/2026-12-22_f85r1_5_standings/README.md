@@ -1,5 +1,25 @@
 # f85r1.5: both `k`/`t` pairs written with the wheel standing still
 
+```toml
+datum = "2026-12-22"
+jmeno = "f85r1_5_standings"
+rodina = "fable_astrolab"
+co = "The end of f85r1.5 okchy kedy tedy tdam as standings of two discs 12|34, one thread, at most three pieces."
+otazka = "Does the real word order need fewer moves than a shuffled one, and does the exchanged sign come from the other ring of the same disc?"
+mira = "Moves needed per line; exchanged sign from the same disc's other ring."
+nula = "Word order shuffled in the line (100); dealt wheels."
+kontrola = "See the text below; checked by the wheel agent as noted in the facts."
+skript = "data/results/2026-12-22_f85r1_5_standings/pairs.py"
+verdikt = "no"
+vysledek = "184 against 181.49 on 35 lines of f85r1 (75 of 100); 5 against 6.68 on dealt wheels."
+fakta = ["I673"]
+skripty = ["data/results/2026-12-22_f85r1_5_standings/pairs.py", "data/results/2026-12-22_f85r1_5_standings/standings.py"]
+soubory = []
+data_v_gitu = true
+vyplneno = "24 Dec 2026"
+```
+
+
 State on 2026-12-22, thread `fable_astrolab`. Merged 24 Dec 2026, fact I673.
 
 ## Anchor

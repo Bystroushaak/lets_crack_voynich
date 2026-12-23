@@ -1,5 +1,25 @@
 # A thread laid on the drawn wheel: do neighbouring words come from one row sign?
 
+```toml
+datum = "2026-12-23"
+jmeno = "f85r1_28_page_thread"
+rodina = "fable_astrolab"
+co = "A thread that stands on a sign of the row when the text continues, judged on the inscriptions of f57v as the supply."
+otazka = "Does the drawn wheel give more standings than dealt wheels?"
+mira = "Standings of the thread over pairs of words."
+nula = "100 dealt wheels; plants with half the text."
+kontrola = "See the text below; checked by the wheel agent as noted in the facts."
+skript = "data/results/2026-12-23_f85r1_28_page_thread/page_thread.py"
+verdikt = "no"
+vysledek = "43 standings of 101 pairs against a dealt mean of 55.21 (99 of 100 reach); plants pass."
+fakta = ["I674"]
+skripty = ["data/results/2026-12-23_f85r1_28_page_thread/page_thread.py", "data/results/2026-12-23_f85r1_28_page_thread/why_below.py"]
+soubory = []
+data_v_gitu = true
+vyplneno = "24 Dec 2026"
+```
+
+
 23 Dec 2026, thread `fable_astrolab`. Merged 24 Dec 2026, fact I674.
 
 ## Anchor

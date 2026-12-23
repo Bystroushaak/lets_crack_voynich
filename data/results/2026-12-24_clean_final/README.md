@@ -1,5 +1,25 @@
 # The f57v wheel as a writing aid of the Voynich manuscript
 
+```toml
+datum = "2026-12-24"
+jmeno = "clean_final"
+rodina = "clean_extract"
+co = "Final state of the small clean extract after its thread ended on 24 Dec 2026: documents, models, counts, tests and the extract's own copy of the wheel; see TAKEOVER.md."
+otazka = "Archive of the clean extract; the results themselves are in I647 to I672."
+mira = "see the documents in docs/."
+nula = "see the documents in docs/."
+kontrola = "See the text below; checked by the wheel agent as noted in the facts."
+skript = "data/results/2026-12-24_clean_final/counts_after_l.py"
+verdikt = "archive"
+vysledek = "kept as it was when the folder was removed; results recorded in I647 to I672."
+fakta = []
+skripty = ["data/results/2026-12-24_clean_final/counts_after_l.py", "data/results/2026-12-24_clean_final/counts_after_m.py", "data/results/2026-12-24_clean_final/counts_core_as_move.py", "data/results/2026-12-24_clean_final/counts_frames.py", "data/results/2026-12-24_clean_final/counts_item_order.py", "data/results/2026-12-24_clean_final/counts_jumping_finger.py", "data/results/2026-12-24_clean_final/counts_line_below.py", "data/results/2026-12-24_clean_final/counts_line_mark.py", "data/results/2026-12-24_clean_final/counts_margin.py", "data/results/2026-12-24_clean_final/counts_over_the_line.py", "data/results/2026-12-24_clean_final/counts_page_position.py", "data/results/2026-12-24_clean_final/counts_page_settings.py", "data/results/2026-12-24_clean_final/counts_position_words.py", "data/results/2026-12-24_clean_final/counts_q_choice.py", "data/results/2026-12-24_clean_final/counts_q_home.py", "data/results/2026-12-24_clean_final/counts_q_joint.py", "data/results/2026-12-24_clean_final/counts_q_memory.py", "data/results/2026-12-24_clean_final/counts_q_pages.py", "data/results/2026-12-24_clean_final/counts_q_same_word.py", "data/results/2026-12-24_clean_final/counts_ring_position.py", "data/results/2026-12-24_clean_final/counts_rings_from_text.py", "data/results/2026-12-24_clean_final/counts_same_letters.py", "data/results/2026-12-24_clean_final/counts_three_touches.py", "data/results/2026-12-24_clean_final/counts_tied_rings.py", "data/results/2026-12-24_clean_final/counts_turning.py", "data/results/2026-12-24_clean_final/export_data.py", "data/results/2026-12-24_clean_final/wheel.py", "data/results/2026-12-24_clean_final/writing.py"]
+soubory = []
+data_v_gitu = true
+vyplneno = "24 Dec 2026"
+```
+
+
 This is a study in historical cryptology. We try to decipher the text of the Voynich manuscript (Beinecke MS 408, 15th century).
 The working hypothesis is that the text is a hand cipher and that the wheel drawn on folio f57v was the scribe's tool for writing it.
 The aim is to reconstruct the procedure of the hand on the wheel and, if the hypothesis holds, to read the plaintext.
