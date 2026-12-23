@@ -14,9 +14,11 @@ verdikt = "a description that holds; the step along the row: no"
 vysledek = "160 same first signs of 1,510 against 260 with lines dealt within the page (0 of 1,000; IT 161 of 1,490 against 258); q, o, d, y avoid each other, s does not; the step model 21.5 against 25.2 in other row orders (1,453 of 2,000)."
 fakta = ["I670"]
 skripty = ["data/results/2026-12-23_clean_line_below/counts_line_below.py", "data/results/2026-12-23_clean_line_below/models/f85r1_19_line_below.py"]
-soubory = ["docs/line_below.md", "wheel.py", "writing.py", "data/"]
+soubory = ["docs/line_below.md", "docs/margin.md", "counts_margin.py", "wheel.py", "writing.py", "data/"]
 data_v_gitu = true
 vyplneno = "23 Dec 2026"
 ```
 
 From the small clean extract of this project. `counts_line_below.py` reads the manuscript through `box.sources` and needs `PYTHONPATH=../../../scripts`. Write-up: [docs/line_below.md](docs/line_below.md).
+
+Addendum, same day: [docs/margin.md](docs/margin.md) compares the line start with the restart behind a drawing on the same pairs of lines (`counts_margin.py`).

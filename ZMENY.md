@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 23 Dec 2026
 
+- 18:00 · **The first sign of a line avoids the sign above it only at a true line start, not behind a drawing.** On the same 236 pairs of lines of language A: same sign 5 times at the line start against the usual 27 to 32, 44 times behind the drawing against 50 to 52 (ZL and IT). Added to I670. → `docs/fakta/fakta.toml` (I670), `data/results/2026-12-23_clean_line_below/docs/margin.md`
+
 - 17:10 · **The first sign of a line avoids the first sign right above it, only at the margin.** 160 same against 260 with lines dealt within the page (ZL and IT alike); `q`, `o`, `d`, `y` avoid each other, `s` does not. A step along the row of seventeen does not explain it. → `docs/fakta/fakta.toml` (I670), `data/results/2026-12-23_clean_line_below/README.md`
 
 - 17:00 · **Ten measurements from the clean extract: the run of `e` goes with the word end; turning discs, three touches, one ring position per page, inscriptions from the text and per-page tables do not hold.** Run of `e` + end 0.55 bit against 0.08 with the gallows (ZL and IT). The best ring position 250 / 330 deg recurs on 67 pages but dealt wheels reach it; the head-tail bond is one table for all of B (1.43 within a page, 1.39 across); the mark sign at a line start is open. `q` memory does not cross the line end. → `docs/fakta/fakta.toml` (I664 to I669, I656), `data/results/2026-12-23_clean_batch/README.md`
