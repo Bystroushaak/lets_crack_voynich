@@ -6,4 +6,4 @@ The file format is the same as in `../gibberish_contributed/`: `#` header lines 
 
 | File | Writer | Language | Words |
 | --- | --- | --- | ---: |
-| `anonymous_01_handwritten.txt` | anonymous | English, hand-written | 43 |
+| `anonymous_01_handwritten.txt` | anonymous | English, hand-written | 41 |
