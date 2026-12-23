@@ -38,7 +38,7 @@ All three are there. But the last column is the control that counts. In those te
 
 **Condition:** what a word tells about the next one lies in its last two signs. If a word shows the place of the wheel, the place is shown there, and the rest of the core is free of it.
 
-Nearest earlier work: I338, a word as a shift of the wheel, which fell on the same control, a text built only from the links of neighbours; also I442, I156, I306, I358 to I360, I619 (list by the controller).
+Nearest earlier work: I338, a word as a shift of the wheel, which fell on the same control, a text built only from the links of neighbours; also I442, I156, I306, I358 to I360, I619 (list from the review).
 
 Limits: seventeen places and steps by the frequency of Latin letters; cores as cut above; 40 commonest cores, the rest as one; no planted text in which the place is told by the last signs only.
 

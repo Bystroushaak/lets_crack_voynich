@@ -7413,3 +7413,27 @@ sekce = "I"
 fakt = "[The cores after each word ending as the same letters counted from another place: five of eight endings behave as the model allows, `-y` is more irregular than planted Latin (0.14 against at most 0.11), and `aiin` after `-r` and `-s` stands 4.7 and 4.8 times more often than usual, above the 2.03 ceiling for Latin, largely from split words (`s aiin`, `or aiin`, `r aiin`); a seam without a message may give the same](../data/results/2026-12-23_clean_same_letters/docs/same_letters.md)"
 cisla = "aiin after -r 87 vs 18.6 = 4.7x, after -s 79 vs 16.0 = 4.9x; lines cut at uncertain spaces 3.7x and 3.9x (contributor 3.6 and 4.1); IT 4.2x and 4.7x; -ar > aiin 2.3x, -aiin > chey 2.2x, -l > chedy 2.1x, after -y aiin 0.2x and al 0.1x; of the 79 -s aiin pairs the left word is a lone s in 31 (IT 17 of 64); of the 87 -r aiin pairs 38 are or aiin and 14 a lone r (IT 36 and 4 of 78)"
 kontrola = "Ratios recounted by the wheel agent on both transcriptions. The pairs above the ceiling are largely split words (saiin, oraiin, raiin written with a space): I45 (lone signs mostly hang on the neighbouring word) and the mirror of I374; the usual frequency without them not recounted, so it is not claimed that the rest falls under the ceiling. The table is a cut of I145 (where -s > aiin is the strongest seam, 7.53x) counted on cores; also D5, I347, I374, I45, I338, I671. The grouping of endings by their last stroke (-aiin/-ain, -l/-al, -ar/-r, -y) was seen after the count and is the grouping by the last EVA sign (n, l, r, y), that is D5; four came out because the table has eight endings. A state after a word with about four values, quarters included, has been tried in at least seven forms and none held: I438, I439, I103, I95, I166, I167, I606, I609, I640, I389"
+
+[[fakt]]
+kod = "I673"
+stav = "✖"
+sekce = "I"
+fakt = "[The end of f85r1.5 `okchy kedy tedy tdam` as standings of two discs 12|34, one thread, at most three pieces: the real word order does not need fewer moves than a shuffled one (184 against 181.49 on 35 lines of f85r1, 75 of 100), and the exchanged sign does not come from the other ring of the same disc more often than on a dealt wheel (5 against 6.68)](../data/results/2026-12-22_f85r1_5_standings/README.md)"
+cisla = "geometry around 125 deg, checked by the wheel agent: ring-3 mark k 124.2 to 128.4, ring-4 mark t 117.65 to 125.65, row e 125.1 to 127.7; common arc 1.45 deg, all three 0.55 deg; f85r1.19 not written (okchdy has no placement); a looser count 11 of 13 (1 of 100) was not planned"
+kontrola = "Machine by fable_astrolab, runs not repeated here. Related I290, I296, I304, I632 and I633 (both counted under kedar), I641 (with two to three pieces the advantage of the drawn position vanishes). Part of the drawn-worse-than-dealt pattern (machines.toml, drawn_vs_dealt_summary)"
+
+[[fakt]]
+kod = "I674"
+stav = "✖"
+sekce = "I"
+fakt = "[A thread that stands on a sign of the row when the text continues, judged on the inscriptions of f57v as the supply: the drawn wheel lies at the low end of dealt wheels, 43 standings of 101 pairs against a mean of 55.21 (99 of 100 dealt wheels reach it), 0 of 30 in the breakdown; both plants pass (0 of 60)](../data/results/2026-12-23_f85r1_28_page_thread/README.md)"
+cisla = "drawn 43 of 101, dealt mean 55.21, 99 of 100 reach; plants 0 of 60"
+kontrola = "Judges the f57v inscriptions as a supply, not the procedure (RemoteFox's thought of 23 Dec, paraphrased: f57v may be another configuration than the text). The plant is strong (half the text), a small effect is not ruled out. Machine by fable_astrolab, runs not repeated here. Part of the drawn-worse-than-dealt pattern"
+
+[[fakt]]
+kod = "I675"
+stav = "✖"
+sekce = "I"
+fakt = "[The beak of ring 3 on a sign of the row as the letter, discs 12|34, a word as a piece of ring 1 plus a piece of ring 3 or 4 under one thread, judged without the manuscript text: words readable as one letter 13.6 % against 15.4 % on dealt wheels (all 60 have more); copies of the same row sign lie 78 to 103 deg apart on the drawing, so four rigid beaks at 90 deg do not point at the same sign](../data/results/2026-12-23_f57v_beak_letter/README.md)"
+cisla = "same word from other items on the same letter 0.0550 vs 0.0568 for 60 dealt wheels (57 reach); plant (ring 1 four times around) seen weakly, 0 of 20; spacings of copies of a row sign 89.5 to 97.8, 84.6 to 91.1, 78.5 to 84.5 and 88.6 to 103.0 deg, checked by the wheel agent"
+kontrola = "Here dealt wheels judge exactly what is asked (the arrangement of the inscriptions); the text does not enter the verdict. The unequal quarters are known (starts 308.55, 46.25, 135.2, 219.85 deg; beak spacings in I654); new is the spread per sign. Holds for the drawing in degrees; by RemoteFox's sentence of 25 Nov the wheel is redrawn and counted by signs, and in row places the copies are exactly 17 apart. Related I614 (even 5.29 deg grid), I666, I654, I655. near_turns: one bin of ten above all dealt wheels is no finding. Machine by fable_astrolab, runs not repeated here. Part of the drawn-worse-than-dealt pattern"

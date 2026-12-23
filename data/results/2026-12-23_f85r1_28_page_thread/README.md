@@ -1,6 +1,6 @@
 # A thread laid on the drawn wheel: do neighbouring words come from one row sign?
 
-23 Dec 2026, thread `fable_astrolab`. Not committed, no fact number reserved.
+23 Dec 2026, thread `fable_astrolab`. Merged 24 Dec 2026, fact I674.
 
 ## Anchor
 

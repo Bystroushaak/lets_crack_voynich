@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 24 Dec 2026
+
+- 01:10 · **Four more wheel machines: standings of two discs, a thread on the row, a gallows into a bench, the beak as a letter; three fail, one cannot be judged.** On the drawn wheel all three procedures that hold one place come out below dealt wheels, now the seventh such result (summary in `machines.toml`). Copies of the same row sign lie 78 to 103 deg apart on the drawing, so four rigid beaks at 90 deg miss each other. The clean extract ended; its final state is kept in `data/results/2026-12-24_clean_final/`. → `docs/fakta/fakta.toml` (I673 to I675), `remotefox/astra/machines.toml`
+
 ## 23 Dec 2026
 
 - 21:00 · **The strongest pairs of word end and next core are mostly split words.** `aiin` after `-s` and `-r` stands about 4.8 times more often than usual, above what a letter-as-move model allows, but a large part is `s aiin` and `or aiin`, that is `saiin` and `oraiin` written with a space. The rest of the endings fit the model and the seam alike. → `docs/fakta/fakta.toml` (I672), `data/results/2026-12-23_clean_same_letters/README.md`

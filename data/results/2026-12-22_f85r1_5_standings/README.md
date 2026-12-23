@@ -1,6 +1,6 @@
 # f85r1.5: both `k`/`t` pairs written with the wheel standing still
 
-State on 2026-12-22, thread `fable_astrolab`. Not a registered fact; nothing here is committed.
+State on 2026-12-22, thread `fable_astrolab`. Merged 24 Dec 2026, fact I673.
 
 ## Anchor
 

@@ -1,6 +1,6 @@
 # The beak of ring 3 on a row sign: the drawing is not arranged so that a word tells the letter
 
-23 Dec 2026, thread `fable_astrolab`. Not committed, no fact number reserved.
+23 Dec 2026, thread `fable_astrolab`. Merged 24 Dec 2026, fact I675.
 
 ## Where it starts
 

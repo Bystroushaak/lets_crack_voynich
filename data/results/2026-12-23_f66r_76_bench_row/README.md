@@ -1,13 +1,13 @@
 # A bench as a flag for "this gallows is the row sign": not judged by a thread on the drawn wheel
 
-23 Dec 2026, thread `fable_astrolab`. Not committed, no fact number reserved.
+23 Dec 2026, thread `fable_astrolab`. Merged 24 Dec 2026; not judged, so recorded in the machine registry only (`remotefox/astra/machines.toml`, bench_row).
 
 ## Anchor
 
 f66r.76 `sheol qocthedy qokedy`: one word with `t` in a bench, the next with a bare `k`. Both pages are read from
 the scan by RemoteFox (`remotefox/cteni/`), language B.
 
-## The rule
+## The rule (the first of four alternatives RemoteFox listed with "maybe", 1 Nov 2026)
 
 RemoteFox, 1 Nov 2026 (theory `lavice_priznak`, `docs/teorie/teorie.toml`): "it normally takes from circle 4, and
 when it takes from 2, then it puts the sign into a bench". All four gallows that stand in benches (`k`, `t`, `p`,
@@ -50,7 +50,7 @@ First reading of every word of f85r1 and f66r, by what stands right before the g
 | `e` | 6 | 2 | 25 |
 | `l`, `y` | 13 | 0 | 31 |
 
-After `ch`/`sh` there is no choice: what would be `ch` + gallows + `ch` is always written with a bench, and the
+After `ch`/`sh` there is no choice: what would be `ch` + gallows + `ch` is written with a bench on f85r1 and f66r (18 : 0; in the whole book 522 of 568 cXh after ch/sh, 92 %, I576, I645), and the
 four bare cases have no `ch` after the gallows. Pairs of one word in both spellings stand on the page:
 `qocthdy` (f85r1.2) and `qotchdy` (f85r1.8), `cphedy` (f85r1.17) and `pchedy` (f85r1.7). So a bench reads as the
 gallows and the `ch` after it written together (in line with I383 and I385), and a flag can carry anything only

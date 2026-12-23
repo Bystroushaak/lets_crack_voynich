@@ -40,6 +40,6 @@ Rings that turn freely can bring `qokar`, a `ch` or `e` and an ending `dy` onto 
 2. There is no setting of the rings by page. One position for the whole book does as well.
 3. The order of the items cannot be tested by a model in which both rings turn freely. A next model has to tie the rings to something: to each other, or to the sign under the finger on the row of seventeen.
 
-With ring 4 at 330 this is the position of I290 and I298 found again (controller, I666).
+With ring 4 at 330 this is the position of I290 and I298 found again (I666).
 
 Limits: steps of 10 degrees, about two places of the row, so one ray stands for several signs; one price for a changed sign (90 degrees); mostly ZL.
