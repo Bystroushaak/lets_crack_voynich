@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 23 Dec 2026
 
+- 21:00 · **The strongest pairs of word end and next core are mostly split words.** `aiin` after `-s` and `-r` stands about 4.8 times more often than usual, above what a letter-as-move model allows, but a large part is `s aiin` and `or aiin`, that is `saiin` and `oraiin` written with a space. The rest of the endings fit the model and the seam alike. → `docs/fakta/fakta.toml` (I672), `data/results/2026-12-23_clean_same_letters/README.md`
+
 - 20:40 · **A letter as a move of the wheel leaves the traces it predicts, but so does the seam alone; undecided.** Core to next core 0.076 bit, a one-way flow of cores, the second-to-last sign carrying a little; texts with only a last-sign seam give the same. The mirror thesis fell on the same control in I338. → `docs/fakta/fakta.toml` (I671), `data/results/2026-12-23_clean_core_as_move/README.md`
 
 - 18:00 · **The first sign of a line avoids the sign above it only at a true line start, not behind a drawing.** On the same 236 pairs of lines of language A: same sign 5 times at the line start against the usual 27 to 32, 44 times behind the drawing against 50 to 52 (ZL and IT). Added to I670. → `docs/fakta/fakta.toml` (I670), `data/results/2026-12-23_clean_line_below/docs/margin.md`
