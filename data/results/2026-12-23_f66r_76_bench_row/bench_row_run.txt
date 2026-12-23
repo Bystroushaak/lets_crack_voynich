@@ -1,0 +1,32 @@
+  f85r1.2    qocthdy      row: -                                                            elsewhere: -
+  f85r1.2    chckhdy      row: -                                                            elsewhere: -
+  f85r1.13   qocthy       row: -                                                            elsewhere: -
+  f85r1.17   cphedy       row: -                                                            elsewhere: -
+  f85r1.17   shcphey      row: -                                                            elsewhere: -
+  f85r1.18   chcthchy     row: -                                                            elsewhere: -
+  f85r1.18   checphey     row: -                                                            elsewhere: -
+  f85r1.20   qocphdy      row: -                                                            elsewhere: -
+  f85r1.21   cheocthey    row: -                                                            elsewhere: -
+  f85r1.25   chcthdy      row: -                                                            elsewhere: -
+  f85r1.26   chcphdy      row: -                                                            elsewhere: -
+  f85r1.30   chcthy       row: -                                                            elsewhere: -
+  f66r.52    cthdy        row: 2 front t + 1 front karody after 'dy'  [theta 187.10..188.45] elsewhere: 3 front tchor before 't' + 1 front karody after 'dy'  [theta 187.10..190.40]
+  f66r.52    chckhy       row: -                                                            elsewhere: -
+  f66r.53    chcpheor     row: -                                                            elsewhere: -
+  f66r.55    chctho       row: -                                                            elsewhere: -
+  f66r.59    shcthy       row: -                                                            elsewhere: -
+  f66r.59    chckhey      row: -                                                            elsewhere: -
+  f66r.66    shckheody    row: -                                                            elsewhere: 1 front shkeal before 'shke' + 4 front oteeody after 'ody'  [theta 263.00..263.45]
+  f66r.67    cfhol        row: -                                                            elsewhere: 1 front ofol after 'fol'  [theta 61.80..64.20]
+  f66r.71    chcthedy     row: -                                                            elsewhere: -
+  f66r.72    sheocthy     row: -                                                            elsewhere: -
+  f66r.73    chckhedy     row: -                                                            elsewhere: -
+  f66r.75    shecthy      row: -                                                            elsewhere: -
+  f66r.76    qocthedy     row: -                                                            elsewhere: -
+  f66r.81    shckhar      row: -                                                            elsewhere: -
+drawn wheel, benched: 31 words, 3 written; gallows from the row possible 1, from elsewhere possible 3, only the row 0, only elsewhere 2
+drawn wheel, bare: 298 words, 73 written; gallows from the row possible 19, from elsewhere possible 69, only the row 4, only elsewhere 54
+drawn wheel: words the rule writes 70, the opposite rule 22
+drawn wheel: contrast +0.073; flags shuffled 2000x: mean +0.007, 1226 reach it
+dealt 30x: contrast mean +0.240, min -0.135, max +0.589; 23 of 30 reach the drawn +0.073
+planted 200x on the drawn wheel (4.0 benches per text, the pages have 3 among written words; a free gallows takes the row with chance 0.000): contrast mean +0.778; 200 of 200 stand out of their own shuffles at 0.05
