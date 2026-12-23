@@ -53,6 +53,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | `anonymous_04_handwritten.txt` | anonymous | Latin letters, hand-written | 119 |
 | `mimrix_01_handwritten.txt` | [Mimrix (Michal M.)](https://www.reddit.com/user/Mimrix/) | Latin letters with Czech diacritics, hand-written | 56 |
 | `darklordbaudish_01_handwritten.txt` | [DarkLordBaudish](https://www.reddit.com/user/DarkLordBaudish/) | Latin letters and invented signs, hand-written in a spiral; approximate transcription | 94 |
+| `anonymous_05_handwritten.txt` | anonymous | Latin capitals, hand-written | 130 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
