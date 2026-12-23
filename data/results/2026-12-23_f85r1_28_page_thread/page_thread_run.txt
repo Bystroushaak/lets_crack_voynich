@@ -1,0 +1,43 @@
+f85r1.5: 10 words, 6 no thread writes, fewest moves of the thread 2
+  tchedy     @171;/2  4 front t + 3 front chedaiin before 'ched' + 1 front otey after 'y'  [theta 117.65..119.90]   also on y/2
+  kchedy     no thread writes it
+  qodaiin    no thread writes it
+  olkeedy    no thread writes it
+  oraiin     no thread writes it
+  olshedy    no thread writes it
+  okchy      r/3      centre front okeely before 'ok' + 1 front pchchy after 'chy'  [theta 150.40..151.27]
+  kedy       e/2      3 front k + 2 front e + 1 front dshdy after 'dy'  [theta 125.10..127.70]
+  tedy       e/2      4 front t + 2 front e + 1 front dshdy after 'dy'  [theta 125.10..125.65]
+  tdam       no thread writes it
+f85r1.28: 11 words, 6 no thread writes, fewest moves of the thread 2
+  kchedar    no thread writes it
+  yteol      no thread writes it
+  okchdy     no thread writes it
+  qekedy     no thread writes it
+  otor       e/3      4 front otodal before 'ot' + 3 front tedar after 'ar'  [theta 212.25..213.25]   also on d/1 o/2 l/2 y/3 t/4 s/4 @170;/4 @171;/4 y/4
+  odor       e/3      4 front otodal before 'o' + 3 front tedar after 'dar'  [theta 210.30..210.80]   also on d/1 @169;v/1 o/2 l/2 @169;v/3 t/3 @172;/3 o/4 @171;/4
+  ar         e/3      3 front tedar after 'ar'  [theta 212.25..220.35]   also on d/1 r/1 x/1 k/1 m/1 f/1 @169;v/1 @172;/1 o/2 l/2 d/2 r/2 v/2 x/2 k/2 m/2 f/2 @169;v/2 t/2 r/3 t/3 s/3 @170;/3 @171;/3 y/3 @172;/3 o/4 l/4 d/4 r/4 v/4 x/4
+  chedy      @171;/2  3 front chedaiin before 'ched' + 1 front otey after 'y'  [theta 117.10..119.90]   also on y/2
+  otechdy    no thread writes it
+  dal        p/3      1 front dal  [theta 176.60..180.70]   also on o/1 l/1 m/2 x/3 k/3 @169;v/3 e/3 @172;/3 l/4 d/4 r/4 k/4 m/4 t/4 s/4
+  cphedy     no thread writes it
+f85r1.29: 13 words, 6 no thread writes, fewest moves of the thread 2
+  oees       no thread writes it
+  aiin       p/4      3 front aiin  [theta 256.10..264.70]   also on o/1 l/1 x/1 k/1 m/1 f/1 @170;/2 @171;/2 y/2 k/3 m/3 p/3 k/4 m/4 @169;v/4 t/4 @172;/4
+  ol         p/4      4 front oteeody before 'o' + 1 front l  [theta 254.55..256.05]   also on s/1 @171;/1 e/1 @172;/1 o/2 r/2 v/2 e/2 @172;/2 @171;/3 y/3 @171;/4
+  keeody     no thread writes it
+  or         d/1      3 front otey before 'o' + 4 front r  [theta 321.15..322.25]   also on r/1 @172;/1 o/2 r/2 r/3 t/3 s/3 @170;/3 @171;/3 y/3 e/3 v/4 x/4
+  s          d/1      1 front saly before 's'  [theta 311.60..318.65]   also on o/1 l/1 r/1 v/1 x/1 m/1 f/1 @169;v/1 t/1 s/1 @170;/1 @171;/1 x/2 k/2 f/2 @169;v/2 t/2 s/2 @170;/2 o/3 l/3 k/3 m/3 p/3 s/3 s/4 @170;/4 @171;/4 @172;/4
+  cheey      no thread writes it
+  qokchdy    no thread writes it
+  qotol      no thread writes it
+  okar       o/2      2 front o + 4 front k + centre front aralarar before 'ar'  [theta 46.80..48.10]   also on m/1 @172;/3 l/4
+  otar       o/2      centre front otodaram before 'ot' + centre front aralarar before 'ar'  [theta 46.80..50.05]   also on d/1 l/2 e/3 t/4 s/4 @170;/4 @171;/4 y/4
+  otchy      no thread writes it
+  okam       o/2      2 front o + 4 front k + 1 front rkedam after 'am'  [theta 47.65..48.10]   also on @172;/3
+drawn wheel: 253 of 632 words written, 101 neighbour pairs, 43 stay on a sign (0.426), fewest moves 130
+  word order shuffled 200x: stays mean 33.95, max 45; 8 of 200 reach the real 43
+drawn against 100 other wheels, stays: 43.000; others mean 55.210, median 56.000, max 65.000; 99 of 100 reach it
+drawn against 100 other wheels, rate: 0.426; others mean 0.494, median 0.500, max 0.624; 94 of 100 reach it
+drawn against 100 other wheels, stays above shuffled order: 9.055; others mean 11.402, median 11.805, max 18.010; 76 of 100 reach it
+drawn against 100 other wheels, words written: 253.000; others mean 262.360, median 264.000, max 284.000; 81 of 100 reach it

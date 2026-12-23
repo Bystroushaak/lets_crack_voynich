@@ -1,0 +1,7 @@
+planted on wheel 0 (0 = drawn), share 0.3
+drawn wheel: 431 of 632 words written, 296 neighbour pairs, 230 stay on a sign (0.777), fewest moves 151
+  word order shuffled 100x: stays mean 160.32, max 180; 0 of 100 reach the real 230
+drawn against 60 other wheels, stays: 230.000; others mean 188.350, median 190.000, max 213.000; 0 of 60 reach it
+drawn against 60 other wheels, rate: 0.777; others mean 0.690, median 0.693, max 0.772; 0 of 60 reach it
+drawn against 60 other wheels, stays above shuffled order: 69.680; others mean 34.013, median 33.700, max 47.220; 0 of 60 reach it
+drawn against 60 other wheels, words written: 431.000; others mean 417.233, median 418.000, max 440.000; 6 of 60 reach it
