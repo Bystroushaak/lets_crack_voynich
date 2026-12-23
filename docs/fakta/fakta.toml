@@ -835,7 +835,7 @@ stav = "✔"
 sekce = "E"
 fakt = "The line start follows the start of the line above it (by one line only)"
 cisla = "lines 2+ of a paragraph, the same first sign one under another: A 5.5% (shuffled 14.2%), B 10.7% (13.6%); `o` under `o` and `q` under `q` 0.1× (A), after `o` comes `q` 2.1×, after `q` `ch` 2.9–3.5×; order at distance 1 / 2 in a check holding the line order within the paragraph: A 0.196 / −0.023, B 0.135 / 0.024 bits"
-kontrola = "`line_initials.py`, `acrostic.py`; calibration on handwritten lines of other texts is missing"
+kontrola = "`line_initials.py`, `acrostic.py`; calibration on handwritten lines of other texts is missing; at the left margin the first sign of a line avoids the first sign right above it (160 against 260 dealt), s excepted (I670)"
 
 [[fakt]]
 kod = "E13"
@@ -1768,7 +1768,7 @@ kod = "I46"
 sekce = "I"
 fakt = "The first sign of a line [avoids the first sign of the line above it](../remotefox_analyza_kola_pokusy.md#does-a-line-start-avoid-the-start-of-the-line-above-it-and-which-part-of-it) for all three hands; it belongs to the first sign of the line as such, not to an added extra sign"
 cisla = "pairs of lines one under another, excluded only those where the paragraph is opened by the lower line (711 of 3,150 pairs have the first line of a paragraph as the upper line; without them according to the review 215 of 2,495, expected 412, −12.1 deviations), all hands: the whole first sign the same 230 of 3,150 (expected 434 ± 18; −11.4 deviations); after removing the extra sign 309 (445; −7.7); only lines without an extra sign 125 of 1,717 (264; −10.5); extra sign for pairs that both have it 38 of 204 (50; −2.1); does the line have an extra sign: 1,921 (1,917; +0.2). Hands 1 / 2 / 3, whole first sign: −8.2 / −6.8 / −4.5; hand 1 the same in 5.0% of pairs. Two lines lower 393 against 345 (+3.1)"
-kontrola = "`line_start_under.py`, `data/results/2026-10-07_line_start_under/line_start_under_run.txt`; null: values dealt again among the lines of the page, 1,000×; plain dealing +0.7, planted avoidance −23.0; with merged free forms −12.2; re-measures E20 on the corpus; after the review of 7 Oct"
+kontrola = "`line_start_under.py`, `data/results/2026-10-07_line_start_under/line_start_under_run.txt`; null: values dealt again among the lines of the page, 1,000×; plain dealing +0.7, planted avoidance −23.0; with merged free forms −12.2; re-measures E20 on the corpus; after the review of 7 Oct; margin avoidance of the first sign above in I670"
 
 [[fakt]]
 kod = "I47"
@@ -7389,3 +7389,11 @@ sekce = "I"
 fakt = "[An extra sign (`d`, `y`, `s`) before the first word of a line does not send the hand to a short list of places: the agreement of the first sign of words 2 and 3 is +2.15 points (11 of 1,000, IT 0), but with the same ending of the first word 149 and 63 of 1,000](../data/results/2026-12-23_clean_batch/docs/line_mark.md)"
 cisla = "word 2 149 of 1,000 (IT 168), word 3 63 of 1,000 (IT 45); a setting planted in half of the lines seen 24 of 24"
 kontrola = "Concerns RemoteFox's sentence of 10 Nov cited in I340. Count not rerun here. Related I340, E14, A21, A25, I631, I635"
+
+[[fakt]]
+kod = "I670"
+stav = "✔"
+sekce = "I"
+fakt = "[In Currier B the first sign of a line avoids the first sign of the line right above it only at the left margin (160 same against 260 with lines dealt within the page); `q`, `o`, `d`, `y` avoid each other (13/53, 12/26, 34/54, 38/55), `s` does not (50/54); a model where the first sign is a step along the row of seventeen from the sign above does not hold (21.5 against 25.2 in other row orders, 1,453 of 2,000)](../data/results/2026-12-23_clean_line_below/docs/line_below.md)"
+cisla = "pairs of lines inside a paragraph without the first line: line start same first sign 160 of 1,510, dealt within page 260, 0 of 1,000 (IT 161 of 1,490, 258); per sign seen/dealt q 13/53, o 12/26, d 34/54, y 38/55, t 8/10, s 50/54 (IT 14/55, 12/25, 33/52, 40/55, 6/10, 51/53); word 2 288 of 1,498 against 251 (1 of 1,000), last word 256 against 225; step model planted Latin seen 24 of 24 in half the lines, 8 of 24 in a quarter"
+kontrola = "A description, recounted to the unit on box.sources by the wheel agent on both transcriptions (first sign with ch, sh, benches and the a family as one sign). The exception s was picked after the count. The slight excess at words 2 and last is not a property of the column: dealing is within the page, so it is the likeness of neighbouring lines of a paragraph already in I112 and I394 (I617 could not separate it from the column); the avoidance at the margin goes against that likeness and is the firmer for it. Addendum to E12 and I46. The step model: related I631, I340, E14 (the line above gives at most 0.09 bit about the extra sign), E16. Interpretations (the hand going on, letters along the margin) not part of the fact"
