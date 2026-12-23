@@ -26,4 +26,15 @@ Sources, all by MuaddibLLM:
 - [The two curls](https://pantheon.or.cz/voynich/curls.html), 16 Dec 2026: ink gap after `y` (supports I376).
 - [Results guide](https://pantheon.or.cz/voynich/), 16 Dec 2026.
 
+Related pages, cited from our facts but not taken over as facts:
+
+- [Which word came first?](https://pantheon.or.cz/voynich/atlas/edge.html), 19 Dec 2026: rows of labels have no line edges (first sign tells a line start in 79.5 %, a label-row start in 47.0 %); see I161.
+- [Which way around the crabs?](https://pantheon.or.cz/voynich/atlas/arrow.html), 19 Dec 2026: the seam rule learned on lines tells the direction of 17 of 19 circular zodiac bands, not between neighbouring labels.
+- [The star that never wins](https://pantheon.or.cz/voynich/atlas/seam.html), 19 Dec 2026: `okeey ary` at two different stars; see I28, I29.
+- [Where do the labels go?](https://pantheon.or.cz/voynich/atlas/ceiling.html), 18 Dec 2026: jar labels as an index to the herbal no (41 of 106 occur in the herbal); in a printed herbal (Gerard 1633) the true label is often missing from the description too.
+- [Does the paragraph repeat the label?](https://pantheon.or.cz/voynich/atlas/jars.html), 19 Dec 2026: 4 of 34 rows.
+- [Is the first sign separate?](https://pantheon.or.cz/voynich/ink.html), 16 Dec 2026: a limit to A35, the first sign after a drawing is not a detached mark by spacing.
+- [One sign ahead](https://pantheon.or.cz/voynich/letters.html), 16 Dec 2026: `a` before `i l m r n`, otherwise `y` (164 of 170).
+- [Is there a third okol?](https://pantheon.or.cz/voynich/atlas/loop.html), 18 Dec 2026: overhang of the top of `k` against `t` 9 % vs 30 % (517 of 522 pairs), the same sign by which `tedar` was read.
+
 Recount added here (ZL, box.sources, lines interrupted once, first lines of paragraphs left out): `qok` / `qot` 59 at the line start against 18 after the drawing (21 of all 615), `ok` / `ot` 33 against 63 (97); share of `q` among (q)ok / (q)ot after the drawing 18 %, after ordinary spaces in the same lines 46 %, at the line start 64 %. Mostly the herbal, language A.

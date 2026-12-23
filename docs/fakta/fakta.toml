@@ -1631,7 +1631,7 @@ kod = "I28"
 sekce = "I"
 fakt = "The same word stands as a label at completely different things in 62% of repeated labels; even on one page"
 cisla = "121 words, 357 occurrences, inspected by eye on crops: completely different things 75 words, the same kind 28 (of that 17 only in the zodiac), similar 4, cannot be recognized 14; for words with three or more occurrences 39 of 45. The same thing only `dar` on the recto and verso of folio 99. On the same page at two different things: `oky` f99r, `okeody` f102v1, `daldy` and `dal` f75v. Pairs \"same word, different thing, different page\" 275. This does not prove a cipher with a state: a machine without a state gives more words for several kinds of things (I161)"
-kontrola = "`pozorovani/popisky_opakovane.md`, `label_crops.py`; one reader, not blind"
+kontrola = "`pozorovani/popisky_opakovane.md`, `label_crops.py`; one reader, not blind; external: okeey ary at two different stars, https://pantheon.or.cz/voynich/atlas/seam.html (MuaddibLLM, 19 Dec 2026)"
 
 [[fakt]]
 kod = "I29"
@@ -1640,7 +1640,7 @@ sekce = "I"
 fakt = "Between the labels of pages there is no conversion rule: a key by page over endings with a common list of things in the zodiac is excluded (a single swap of a word part between pages only weakly: the check is only over endings in the zodiac); a key over the whole word or over a different list of things on each page the test does not see"
 veta = "No conversion rule links labels across pages: a per-page key over endings with a shared zodiac list is excluded; whole-word keys or per-page lists are not seen."
 cisla = "zodiac, 34 pairs of pages, 923 places: ending at the same place at the best turn +0.9 sd, six further features −1.7 to +1.0. One swap of an ending: zodiac −1.6, 43 pages −2.5 (start −6.1, gallows −2.5); identical words 367 against 300. 40 plant pairs: order 0.50, with a free ending 0.51. On the same page a label repeats 35× against 17.6 ± 3.8 in a deal; shared words in the text median 14×, labels from one page 0×. Preference for the page's endings in labels r +0.11 to +0.13, words `ok-`/`ot-` from the text of the page +0.20 ± 0.03, arbitrary words +0.31 to +0.34. Simulations of machines with a state (I161): the manuscript is nearest to a machine without a state, state by page and choice by occurrence refuted"
-kontrola = "`label_key.py`, `pozorovani/popisky_klic.md`; planted key: alignment +48.9 and +60.9, at 70% of labels +8.2 and +2.1, at 50% nothing; swap +46.7 and +40.2, at 50% +9.2 and +7.2, at 25% nothing; plant pairs 10 of 40 in 98%"
+kontrola = "`label_key.py`, `pozorovani/popisky_klic.md`; planted key: alignment +48.9 and +60.9, at 70% of labels +8.2 and +2.1, at 50% nothing; swap +46.7 and +40.2, at 50% +9.2 and +7.2, at 25% nothing; plant pairs 10 of 40 in 98%; external: jar labels not an index to the herbal (41 of 106), https://pantheon.or.cz/voynich/atlas/ceiling.html (MuaddibLLM, 18 Dec 2026)"
 
 [[fakt]]
 kod = "I30"
@@ -2662,7 +2662,7 @@ sekce = "I"
 fakt = "Labels [do not need a cipher with a state](archiv/EXPERIMENTY_do_2026-10-29.md#popisky-a-sifra-se-stavem-i161): the same word at different things does not prove a state, a state by page and a choice by occurrence refuted; a state zeroed at the line start the labels cannot refute"
 veta = "Labels need no stateful cipher: the same word at different things proves no state; per-page state is refuted, a state reset at line start cannot be refuted."
 cisla = "distance of the manuscript: without a state 6.1, section 12.3, page 19.8, occurrence 34.5; words at more kinds 53 against 72.8 ± 12.9 without a state; the same kind 0.441 against 0.336 (page) and 0.335 (occurrence)"
-kontrola = "433 period texts, check 72 to 95% correct; `scripts/analysis/popisky/label_state.py`, `data/results/2026-10-22_label_state/label_state_run.txt`"
+kontrola = "433 period texts, check 72 to 95% correct; `scripts/analysis/popisky/label_state.py`, `data/results/2026-10-22_label_state/label_state_run.txt`; external agreement: rows of labels have no line edges, https://pantheon.or.cz/voynich/atlas/edge.html (MuaddibLLM, 19 Dec 2026)"
 
 [[fakt]]
 kod = "I162"
