@@ -24,6 +24,8 @@ One empty line follows the header, then the text with its original line
 breaks. Capital letters are kept as written; crossed-out letters are left out.
 Tools must skip the leading `#` lines before counting words.
 
+Texts of real words written in a random order are kept apart in [`../random_words_contributed/`](../random_words_contributed/README.md).
+
 ## How to contribute
 
 Write about a page or more, preferably by hand, inventing text that looks like writing but
