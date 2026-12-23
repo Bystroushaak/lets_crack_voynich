@@ -7284,7 +7284,7 @@ stav = "✔"
 sekce = "I"
 fakt = "[In Currier B the ending of a word (`y` against the `a` family) acts on `q` almost only in the word right after it (+0.39), at a distance of 2 to 4 words and backwards at most +0.03, and does not choose the gallows after `o` (share of `ot` 0.48 to 0.53); words of the form (q)o + gallows, only the last sign of the word before](../data/results/2026-12-22_clean_q_memory/docs/f66r_54_model.md)"
 cisla = "difference in q share, y vs a family, d = -4 .. +4: ZL +0.010, +0.028, -0.011, +0.390, +0.017, +0.014, +0.003, +0.001; IT +0.012, +0.029, -0.013, +0.398, +0.015, +0.012, +0.007, +0.003; words shuffled in a line +0.07 to +0.08 everywhere; share of ot among ok + ot without q after y 0.49 of 1,200, aiin 0.53 of 451, ain 0.50 of 210, ar 0.50 of 264, al 0.48 of 139 (IT 0.50 / 0.52 / 0.49 / 0.46 / 0.47)"
-kontrola = "A description: recounted on box.sources by the wheel agent on both transcriptions with independent code; no planted text. Strata by gallows and, except d = -1, by the ending just before, weighted over strata. The +0.07 of the shuffle is the same neighbourhood spread out by shuffling, not a null the text falls below. Almost, not exactly, one word: I609 has a small measurable remainder beyond one step and the +0.03 at -3 repeats in both transcriptions. Inside it a partial no: the wheel prediction that after the a family the hand reads on (daiin|otey, aiin|otal vs qokar|okal) does not hold. Related I609, I605 (the sh trace also one word), I612, I439, I653, I646 (pairs suffice, triples obs/exp 0.96 to 1.02)"
+kontrola = "A description: recounted on box.sources by the wheel agent on both transcriptions with independent code; no planted text. Strata by gallows and, except d = -1, by the ending just before, weighted over strata. The +0.07 of the shuffle is the same neighbourhood spread out by shuffling, not a null the text falls below. Almost, not exactly, one word: I609 has a small measurable remainder beyond one step and the +0.03 at -3 repeats in both transcriptions. Inside it a partial no: the wheel prediction that after the a family the hand reads on (daiin|otey, aiin|otal vs qokar|okal) does not hold. Related I609, I605 (the sh trace also one word), I612, I439, I653, I646 (pairs suffice, triples obs/exp 0.96 to 1.02); across the line end the q memory does not reach either: q at a line start after a line ending in y 106 of 134, otherwise 127 of 193 (+0.133; contributor +0.130, IT +0.106), q dealt within the page +0.082 (574 of 5,000), so about +0.05 above the page, within dealing; the f85r1 pattern (-am at the end, t / r below it 7 of 8) does not return elsewhere (data/results/2026-12-23_clean_batch, docs/f85r1_19_model.md); E1 for q"
 
 [[fakt]]
 kod = "I657"
@@ -7341,3 +7341,51 @@ sekce = "I"
 fakt = "[External (MuaddibLLM, pantheon.or.cz/voynich, an LLM agent, Dec 2026): a drawing in a line is not a second line start for tall signs: on lines interrupted once, bare k or t starts the line 24 times and the text after the drawing never, while yk / yt go the other way (18 against 47); recounted here on box.sources: ZL 28 against 0 on 359 lines and 0 of all 615 continuations, IT 27 against 0 and 0 of 632; A35 itself holds after matching gap width (43 % against 21 %, 101 of 740 gaps matchable)](../data/results/2026-12-23_muaddib_drawing_breaks/README.md)"
 cisla = "contributor: bare k/t 24 vs 0, yk/yt 18 vs 47; recount ZL: bare k/t 28 vs 0 (0 of 615 continuations; after ordinary spaces in the same lines 201 of 2,886, about 43 expected), yk/yt 23 vs 43 (IT 21 vs 50), ych/ysh 18 vs 4; recount adds: qok/qot 59 at the line start vs 18 after the drawing, ok/ot 33 vs 63; share of q among (q)ok/(q)ot after the drawing 18 %, after ordinary spaces 46 %, at the line start 64 %; A35 matched width 43 % vs 21 %, 95 % interval +10 to +36"
 kontrola = "Sources: https://pantheon.or.cz/voynich/breaks.html (16 Dec 2026), https://pantheon.or.cz/voynich/stem.html (15 Dec 2026), https://pantheon.or.cz/voynich/curls.html (16 Dec 2026). Description holds for the zero (two transcriptions, own code); the interpretation is open. Selected by the contributor after looking at the counts, but a zero over 615 places in two transcriptions does not come from selection. Mostly the herbal (hand 1, language A); the marks of interruption are the transcribers' decisions; the contributor found two exceptions at paragraph starts (f40r.8, f28v.7). Narrows A35: the start after a drawing resembles a line start for d y s, not for gallows and q. Also supports I376 (ink gap after y after a drawing 0.124 of the word height, as at a line start 0.129, against 0.372 where the transcription has a space; 72 of 74) and E1 (seam across a drawing 0.040 bit against 0.268 at a space, 0.013 across a line end)"
+
+[[fakt]]
+kod = "I664"
+stav = "✔"
+sekce = "I"
+fakt = "[In Currier B words of the form short front + bare gallows + run of `e` + end, the run of `e` goes with the end (0.55 bit of at most 1.4 over within-page dealing), not with the gallows (0.08); the frames o..od, l..ol, d..dar, r..dam do not hold in the text as one piece (after `l` the end `ol` 12 of 56, after `o` 199 of 819)](../data/results/2026-12-23_clean_batch/docs/f66r_80_frames.md)"
+cisla = "bits over within-page dealing, 9,648 words: e-run + end 0.55, gallows + end 0.19, front + gallows 0.09, front + end 0.09, gallows + e-run 0.08, front + e-run 0.02, each above all 200 dealings; IT within 0.01; all 12,196 gallows words: e-run + end 0.45, front + gallows 0.27"
+kontrola = "A description; recounted on box.sources by the wheel agent on ZL and IT. Below the first place the order depends on which words are taken (front + gallows rises to 0.27 on all gallows words). The frames are RemoteFox's (11 Oct), the sliding piece is the agent's. Next to I382, which says from another side that the neighbouring sign and the place in the word hardly decide the e-run length (4 to 16 % of entropy); here the condition is the whole end. Related I412, I427, I68, I90, I193"
+
+[[fakt]]
+kod = "I665"
+stav = "✖"
+sekce = "I"
+fakt = "[A disc that moves 0 to 3 tails one way after each word: the flow around the wheel is 0.83 against 0.78 for lines turned at random (684 of 2,000)](../data/results/2026-12-23_clean_batch/docs/f66r_54_physical_model.md)"
+cisla = "tail flow 0.83 vs 0.78, 684 of 2,000 (IT 219); planted in a quarter of the lines seen 20 of 20; front and e-run flows 2 and 0 of 2,000"
+kontrola = "The front and e-run flows are the direction of the seam (I646), not new; part of a word carrying 2 to 4 points into the next word is I394 and I382. Model not rerun here. RemoteFox's thought of 23 Dec, paraphrased: f57v may be another configuration of the same cipher than the written text, so a comparison with dealt wheels judges the inscriptions, not the procedure. "
+
+[[fakt]]
+kod = "I666"
+stav = "⚠"
+sekce = "I"
+fakt = "[One form of RemoteFox's idea of 23 Dec (paraphrased: the first part from ring 1, the second from ring 3, the last from ring 4) is undecided: the pre-set order 1-3-4 is the best of six (0.73 / 0.72 of B words, next 0.64 / 0.62), but a wheel of random words writes as well (97 and 281 of 300) and items swapped between rings 33 and 29 of 300; the best of 1,296 positions, ring 3 at 250 deg and ring 4 at 330 deg, is the same on both halves of f66r and on 67 other pages, but 8 of 47 dealt wheels have one as good](../data/results/2026-12-23_clean_batch/docs/f85r1_19_three_touches.md)"
+cisla = "order 1-3-4 0.718 (IT 0.713), next 0.616 (0.608); swapped items 29 of 300, random-word wheel 281 of 300; f66r 2 of 200 (best of six pages, chosen after looking, about 6 % by chance); position 76.57 found on the page vs 76.09 from other pages; beak on beak (ring 3 over ring 4 at 132 deg, said in advance): gridless 14 of 360 turns better, 84 of 1,000 dealt wheels as good, language A 687 of 1,000"
+kontrola = "Supply is I188 again. Ring 4 at 330 deg with the ray at 230 deg is the position of I290 (qok from qokar + the end of oteeody, inner disc -30 deg), found by another model on all of B; and it is I298 (the best page turn is made by a few most frequent words). Unresolved tension: in this model the drawn position is nearly the worst (0.24; 3 % of positions not better), while I639 has it best for ok- remainders (under tedar tied with 80 to 81 deg); different pieces, different counting, not compared. RemoteFox's reading of the beaks (a beak points out at the word above it) untested. Related I362, I403, I348, I353. Models not rerun here. RemoteFox's thought of 23 Dec, paraphrased: f57v may be another configuration of the same cipher than the written text, so a comparison with dealt wheels judges the inscriptions, not the procedure. "
+
+[[fakt]]
+kod = "I667"
+stav = "✖"
+sekce = "I"
+fakt = "[A word as one piece from each ring, each chosen by its own letter from one table for all of B: a list of whole words (one ring) is cheaper than two to four rings (11.74 / 11.92 / 12.08 / 12.26 bits per word), while for planted Latin with three letters per word three rings win (11.62)](../data/results/2026-12-23_clean_batch/docs/f57v_rings_from_text.md)"
+cisla = "trained on 11,603 words, tested on 10,944; planted Latin three letters per word 13.06 / 12.56 / 11.62 / 11.85; three rings of 24 pieces compose 0.83 of manuscript words, 1.00 of Latin"
+kontrola = "RemoteFox's thesis that a word carries 2 to 4 letters does not fall; what falls is an independent choice of pieces from a fixed table. Not ruled out: homophones, alternating rings, another table per page. Related I442, I398, I446, I348. Model not rerun here"
+
+[[fakt]]
+kod = "I668"
+stav = "✖"
+sekce = "I"
+fakt = "[The bond between the head and the tail of a word is one table for all of B: the same front gives the same end 1.43 times more often than chance within a page and 1.39 times across pages (a plant with its own 68 settings per page gives 2.42 against 1.01)](../data/results/2026-12-23_clean_batch/docs/page_settings.md)"
+cisla = "within page 1.43, within paragraph 1.36, across pages 1.39 (IT 1.43 / 1.38 / 1.39); difference within vs across +0.05 (pages redrawn -0.02 to +0.08); plant in a quarter of the words 1.42 vs 1.25; on all gallows words 1.48 vs 1.36 (+0.12)"
+kontrola = "Recounted on box.sources by the wheel agent on ZL and IT. Holds for her class of words; on all gallows words the difference rises to +0.12, near the quarter-plant, probably the vocabulary of a page (a repeated rare word), not measured. Related I625, I634, I423, I50, I209; the other way I219, I220, I202, I382, I660 (the page changes how often a piece is taken)"
+
+[[fakt]]
+kod = "I669"
+stav = "⚠"
+sekce = "I"
+fakt = "[An extra sign (`d`, `y`, `s`) before the first word of a line does not send the hand to a short list of places: the agreement of the first sign of words 2 and 3 is +2.15 points (11 of 1,000, IT 0), but with the same ending of the first word 149 and 63 of 1,000](../data/results/2026-12-23_clean_batch/docs/line_mark.md)"
+cisla = "word 2 149 of 1,000 (IT 168), word 3 63 of 1,000 (IT 45); a setting planted in half of the lines seen 24 of 24"
+kontrola = "Concerns RemoteFox's sentence of 10 Nov cited in I340. Count not rerun here. Related I340, E14, A21, A25, I631, I635"

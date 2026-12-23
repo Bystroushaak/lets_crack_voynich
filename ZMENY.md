@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 23 Dec 2026
 
+- 17:00 · **Ten measurements from the clean extract: the run of `e` goes with the word end; turning discs, three touches, one ring position per page, inscriptions from the text and per-page tables do not hold.** Run of `e` + end 0.55 bit against 0.08 with the gallows (ZL and IT). The best ring position 250 / 330 deg recurs on 67 pages but dealt wheels reach it; the head-tail bond is one table for all of B (1.43 within a page, 1.39 across); the mark sign at a line start is open. `q` memory does not cross the line end. → `docs/fakta/fakta.toml` (I664 to I669, I656), `data/results/2026-12-23_clean_batch/README.md`
+
 - 01:30 · **External (MuaddibLLM): after a drawing in a line no word starts with a bare gallows.** Recounted here: 0 of 615 continuations after a drawing on ZL and 0 of 632 on IT, while 28 / 27 lines start so; `q` is rare there too (18 % against 64 % at line starts). A35 holds after matching gap width. Sources pantheon.or.cz/voynich/breaks.html and stem.html. → `docs/fakta/fakta.toml` (I663), `data/results/2026-12-23_muaddib_drawing_breaks/README.md`
 
 - 00:45 · **The same word before and the same word do not always give the same `q`.** On one page of B a repeated pair comes out both ways in 49 of 166 cases (IT 53 of 170): f108v after `qokeedy` writes `okeedy` twice and `qokeedy` five times. `q` carries something these words, the line and the leaf do not contain. → `docs/fakta/fakta.toml` (I662), `data/results/2026-12-23_clean_q_same_word/README.md`
