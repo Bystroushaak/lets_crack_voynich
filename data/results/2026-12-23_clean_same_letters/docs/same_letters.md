@@ -4,7 +4,7 @@
 
 ## Question
 
-RemoteFox: the cleartext of the scribe has to enter somewhere. In the fifteenth model ([core_as_move.md](core_as_move.md)) it enters in the core of a word, and the ending of the word before shows the place it is counted from. The language of the cleartext is the same wherever the wheel stands. So after every ending the letters are equally common and only fall on other cores. This gives numbers without knowing the order of the places:
+A thought of RemoteFox, paraphrased by the agent: the cleartext of the scribe has to enter somewhere. In the fifteenth model ([core_as_move.md](core_as_move.md)) it enters in the core of a word, and the ending of the word before shows the place it is counted from. The language of the cleartext is the same wherever the wheel stands. So after every ending the letters are equally common and only fall on other cores. This gives numbers without knowing the order of the places:
 
 - **a ceiling:** no core stands after an ending more often than the commonest letter asks, 17 times its share, 2.03 times the usual for Latin;
 - **an unevenness** of the next core for every ending, about as large as in planted Latin.
