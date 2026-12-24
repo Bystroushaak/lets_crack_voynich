@@ -57,6 +57,7 @@ The transcription keeps your line breaks and is sent back to you to check.
 | `remotefox_03_symbols17.txt` | RemoteFox | invented alphabet of 17 signs, written from memory | 101 |
 | `anonymous_06_latin.txt` | anonymous | Latin letters, hand-written | 104 |
 | `anonymous_06_symbols.txt` | anonymous (same writer) | eight invented signs, hand-written | 115 |
+| `zucchini_sauce_01_keyboard.txt` | [Zucchini_Sauce](https://www.reddit.com/user/Zucchini_Sauce/) | Latin letters, typed on a phone; Italian native speaker | 133 |
 
 A writer who knows the manuscript belongs with the study's `Experimenter`
 group, not with its naive volunteers.
