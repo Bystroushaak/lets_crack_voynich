@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 24 Dec 2026
 
+- 01:20 · **The first sign of a line does not set the wheel for that line.** A machine turns the inner disc so the beak of ring 3 points at the row sign that opens the line, then cuts the words as two pieces under one thread: the line's own setting cuts 4405 words, settings of other lines of the page 4400. The anchor lines on f85r1 are not written. → `docs/fakta/fakta.toml` (I676)
 - 01:10 · **Four more wheel machines: standings of two discs, a thread on the row, a gallows into a bench, the beak as a letter; three fail, one cannot be judged.** On the drawn wheel all three procedures that hold one place come out below dealt wheels, now the seventh such result (summary in `machines.toml`). Copies of the same row sign lie 78 to 103 deg apart on the drawing, so four rigid beaks at 90 deg miss each other. The clean extract ended; its final state is kept in `data/results/2026-12-24_clean_final/`. → `docs/fakta/fakta.toml` (I673 to I675), `remotefox/astra/machines.toml`
 
 ## 23 Dec 2026
