@@ -1,0 +1,40 @@
+Machine fitted on all 8119 counted words (69 fronts, 105 rests).
+  It can write 17 of 17 letters; 200 of them written and read back.
+  Letters [10, 9, 3, 11, 10, 1, 15, 5] -> olky ykshy cheokdaiin opchedaiin qoky qokshey oteeey qokchdy
+  classes of the frequent fronts: qok 5, ok 5, ot 5, qot 5, k 5, lk 5, t 5, olk 5
+  f66r.51 read by these classes: shek|ey=15 qok|eedar=15 ok|al=8 ok|edy=13 qok|eedy=13 qok|al=8 ok|edy=13
+
+The 8 most frequent fronts: bits the front tells about the rest among their words, and how many
+classes the difference machine fitted on all counted words gives them.
+  text                 words    front-rest          classes
+  remotefox              6916   0.047               1  [5, 5, 5, 5, 5, 5, 5, 5]
+  it                     6902   0.046               1  [8, 8, 8, 8, 8, 8, 8, 8]
+  planted difference     6916   0.117 (0.090 to 0.161)   4.2 (2 to 6), 20 texts
+  planted free table     6916   0.087 (0.070 to 0.113)   4.8 (3 to 7), 20 texts
+
+Neighbouring counted words of a line: bits one piece tells about another (above the same count dealt).
+  text        fronts                       pairs   front|rest inside   rest > next front   front > next front   rest > next rest
+  remotefox   all                          4237   0.187               0.130               0.074               0.113
+  remotefox   both in top 8                2483   0.050               0.108               0.050               0.108
+  remotefox   top 8, q taken off           2483   0.035               0.051               0.038               0.108
+  remotefox   top 8, only q or not         2483   0.024               0.067               0.010               0.108
+  it          all                          4306   0.185               0.128               0.082               0.112
+  it          both in top 8                2520   0.048               0.107               0.052               0.106
+  it          top 8, q taken off           2520   0.031               0.053               0.040               0.106
+  it          top 8, only q or not         2520   0.025               0.063               0.010               0.106
+
+Language B. Bits per word by which the rest is foretold from the front on the other half of the pages,
+above the frequencies of the rests alone. `table` = the counted table of the fitted half, smoothed.
+  text                 words read   front-rest   cyclic    latin     block     table    cyclic-latin  cyclic-block
+  remotefox                7679     0.184       +0.0998   +0.1092   +0.0884   +0.0696   -0.0094       +0.0114
+  remotefox, rests dealt     7691     0.000       -0.0446   -0.0381   -0.1205   -0.0630   -0.0064       +0.0759
+  it                       7723     0.183       +0.1128   +0.1059   +0.1095   +0.0645   +0.0070       +0.0034
+  it, rests dealt          7758     0.003       -0.0444   -0.0410   -0.1106   -0.0719   -0.0034       +0.0662
+
+Control: 20 planted texts of each kind in the fronts of language B, means, lowest and highest.
+  text                 words read   front-rest   cyclic    latin     block     table    cyclic-latin  cyclic-block
+  planted difference       7418     0.115       +0.0199   +0.0211   -0.0064   +0.0356   -0.0013       +0.0263
+    cyclic-latin -0.0274 to +0.0254, cyclic-block -0.0171 to +0.0560
+  planted free table       7419     0.085       -0.0165   -0.0183   -0.0646   -0.0060   +0.0018       +0.0481
+    cyclic-latin -0.0180 to +0.0232, cyclic-block +0.0224 to +0.0791
+
