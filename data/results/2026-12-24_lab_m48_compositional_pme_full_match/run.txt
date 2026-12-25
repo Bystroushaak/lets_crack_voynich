@@ -1,0 +1,25 @@
+Astrolab M48: Fully Compositional 3-Slot (P+M+E) Reversible Wheel vs Currier B (15 Metrics)
+  [ROUND-TRIP PASS] M48CompositionalPMEWheel: 226/226 real Currier B lines (100%)
+
+=== M48_COMPOSITIONAL_PME (0 plaintext, trained ODD only) ===
+  TTR1k=0.478 | C4(top10)=13.4% | Hapax=28.3% | RealB=99.1% | len=5.00+/-1.80
+  AA=1.23%  ABA=1.42% | h2=2.02 b | rig=0.817 | I(M;E)=0.387 b
+  [COL] dF5_tok=+1.96pp  dF5_typ=+0.70pp | F5_dist_rare(M46)=+0.28pp (p=1/40)
+  dL1=+1.17pp  dL2=+1.34pp | ParaJump=+0.22pp
+  Seam E->P|f=+125.4 mbit | E->M|(f,P2!='')=+12.2(0/35) | E->E|(f,P2,M2)=+16.6(0/35)
+
+=== CURRIER B (ZL) ===
+  TTR1k=0.495 | C4(top10)=14.6% | Hapax=68.4% | RealB=100.0% | len=5.09+/-1.78
+  AA=0.91%  ABA=1.20% | h2=2.01 b | rig=0.818 | I(M;E)=0.397 b
+  [COL] dF5_tok=+3.40pp  dF5_typ=+0.70pp | F5_dist_rare(M46)=+0.23pp (p=1/40)
+  dL1=+0.44pp  dL2=+0.93pp | ParaJump=+0.84pp
+  Seam E->P|f=+142.0 mbit | E->M|(f,P2!='')=+26.5(0/35) | E->E|(f,P2,M2)=+25.6(0/35)
+
+=== CURRIER B (IT) ===
+  TTR1k=0.502 | C4(top10)=14.6% | Hapax=67.3% | RealB=96.6% | len=5.16+/-1.68
+  AA=0.92%  ABA=1.12% | h2=2.01 b | rig=0.819 | I(M;E)=0.376 b
+  [COL] dF5_tok=+2.52pp  dF5_typ=+0.31pp | F5_dist_rare(M46)=+0.09pp (p=8/40)
+  dL1=+0.39pp  dL2=+1.03pp | ParaJump=+0.76pp
+  Seam E->P|f=+148.9 mbit | E->M|(f,P2!='')=+27.6(0/35) | E->E|(f,P2,M2)=+20.3(0/35)
+
+Done in 11.98s.

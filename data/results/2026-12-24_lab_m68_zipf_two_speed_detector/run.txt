@@ -1,0 +1,23 @@
+=== M68 (F1+F2): Zipf-Realistic Two-Speed Slicing Autokey & Tier-Coupling Detector ===
+  RT 100% PASS: M68_NULL_0PT_IID     (23084/23084 words decoded identically)
+  RT 100% PASS: M68_A_ZIPF_2CH_VAR   (23084/23084 words decoded identically)
+  RT 100% PASS: M68_B_ZIPF_2CH_CONT  (23084/23084 words decoded identically)
+  RT 100% PASS: M68_C_ZIPF_1CH_4Q    (23084/23084 words decoded identically)
+
+--- TABLE 1: Surface & All 4 Old Cipher Killers at Realistic TTR1k ~ 0.50 ---
+Corpus               | TTR1k  Hap% RealB  E->P    AA/ABA | ParaF5(p/30)    | SVD|sm(p/25)      sk1 | dF5(01/34)    MaxPh
+M68_NULL_0PT_IID     | 0.431   3.7 100.0  37.3 0.27/0.34 | +0.18 ( 0/30)  |  +4.0 ( 4/25)   -1.7 |  +4.5/ +2.9  +0.20
+M68_A_ZIPF_2CH_VAR   | 0.310  17.3 100.0  54.6 0.52/0.52 | +0.06 ( 7/30)  |  -4.7 (25/25)   -0.6 |  +2.8/ +4.5  +0.82
+M68_B_ZIPF_2CH_CONT  | 0.311  14.7 100.0  52.8 0.52/0.50 | +0.09 ( 7/30)  |  +1.9 ( 6/25)   +2.4 |  +3.2/ +3.8  +0.33
+M68_C_ZIPF_1CH_4Q    | 0.165   2.4 100.0  98.2 0.98/1.18 | +0.18 ( 8/30)  |  +6.2 ( 0/25)   +2.4 |  +8.5/ +6.9  +0.18
+CURRIER_B_ZL         | 0.494  67.9 100.0  77.6 0.92/1.16 | +0.09 ( 3/30)  | +32.0 ( 0/25)  +17.3 |  +4.6/ +4.7  +0.73
+CURRIER_B_IT         | 0.502  67.1  96.6  76.3 0.92/1.08 | +0.01 (12/30)  | +18.2 ( 0/25)  +11.3 |  +5.7/ +4.4  +0.39
+
+--- TABLE 2: 3 NEW Specialized Two-Speed Detectors (Calibrated vs M68_NULL_0PT_IID) ---
+Corpus               | D1 Win12 [COL] (p/25)  | D2 r_lag1   r_lag2 | D3 TierMI|sm (p/40)  | D3 TierSkip1 (p/40)
+M68_NULL_0PT_IID     |  +0.01pp (p= 7/25)    |   -0.0055  +0.0004 |  -0.52 mbit (p=34/40) |  -0.33 mbit (p=39/40)
+M68_A_ZIPF_2CH_VAR   |  +0.00pp (p=11/25)    |   -0.0008  -0.0208 |  -0.03 mbit (p=20/40) |  +0.31 mbit (p= 4/40)
+M68_B_ZIPF_2CH_CONT  |  -0.04pp (p=23/25)    |   -0.0036  -0.0049 |  +0.18 mbit (p=13/40) |  +0.18 mbit (p= 7/40)
+M68_C_ZIPF_1CH_4Q    |  -0.01pp (p=16/25)    |   -0.0040  +0.0039 |  +0.83 mbit (p= 1/40) |  +0.21 mbit (p= 6/40)
+CURRIER_B_ZL         |  +0.29pp (p= 0/25)    |   +0.0932  +0.0758 |  +8.10 mbit (p= 0/40) |  +3.75 mbit (p= 0/40)
+CURRIER_B_IT         |  +0.27pp (p= 0/25)    |   +0.1028  +0.0838 | +12.33 mbit (p= 0/40) |  +4.73 mbit (p= 0/40)

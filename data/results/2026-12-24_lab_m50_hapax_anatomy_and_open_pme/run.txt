@@ -1,0 +1,47 @@
+Astrolab M50: Hapax Legomena Anatomy & Open-Core Compositional Reversible Wheel (15/15 Metrics)
+
+=== PART 1: HAPAX ANATOMY (ZL: 3324 hapaxes / 4861 types = 68.4%) ===
+  GLUED_2WORDS      : 1547 ( 46.5%)
+  KNOWN_PME_COMBO   : 1021 ( 30.7%)
+  NEW_CORE_M        :  752 ( 22.6%)
+  NEW_END_E         :    4 (  0.1%)
+  Examples GLUED:     dal+oky, cheda+raly, ot+a?, ok+dy, qokeal+dy, okeed+aram
+  Examples COMBO:     y|shd|al, |chcphh|dy, |pesh|ol, y|shd|ain, ||eeal, |rk|ar
+  Examples NEW_CORE:  y|techypch|y, |?lsh|ey, o|k??|, |eeok|al, |pochar|al, y|t???|
+  Hapax token rate by position:
+    FIRST_LINE  :  25.1% of tokens are hapaxes (n=4874)
+    MARGIN_W0   :  18.7% of tokens are hapaxes (n=1964)
+    MARGIN_END  :  22.2% of tokens are hapaxes (n=1964)
+    BODY_INT    :   9.0% of tokens are hapaxes (n=14343)
+
+=== PART 1: HAPAX ANATOMY (IT: 3246 hapaxes / 4824 types = 67.3%) ===
+  GLUED_2WORDS      : 1411 ( 43.5%)
+  KNOWN_PME_COMBO   : 1091 ( 33.6%)
+  NEW_CORE_M        :  736 ( 22.7%)
+  NEW_END_E         :    8 (  0.2%)
+  Examples GLUED:     yl+shey, dal+oky, chd+arol, ok+dy, qokeal+dy, dar+oal
+  Examples COMBO:     y|shd|al, |chcphh|dy, y|shd|ain, |rk|ar, l|teo|dy, l|k|eor
+  Examples NEW_CORE:  y|teechypch|y, |pesh|ol, o|k??|, o|t??|, |chy|m, |pochar|al
+  Hapax token rate by position:
+    FIRST_LINE  :  24.1% of tokens are hapaxes (n=4906)
+    MARGIN_W0   :  19.2% of tokens are hapaxes (n=1943)
+    MARGIN_END  :  19.8% of tokens are hapaxes (n=1943)
+    BODY_INT    :   9.3% of tokens are hapaxes (n=13989)
+
+  [ROUND-TRIP PASS] M50OpenCorePMEWheel: 226/226 real Currier B lines (100%)
+
+=== M50_OPEN_CORE_PME (0 plaintext, trained ODD only) ===
+  TTR1k=0.542 | C4(top10)=11.9% | Hapax=53.5% | RealB=84.7% | len=5.13+/-1.84
+  AA=1.25%  ABA=1.50% | h2=2.10 b | rig=0.811 | I(M;E)=0.255 b
+  [COL] dF5_tok=+2.38pp  dF5_typ=+1.08pp | F5_dist_rare(M46)=+0.14pp (p=3/35)
+  dL1=+1.69pp  dL2=+1.54pp | ParaJump=+0.18pp
+  Seam E->P|f=+123.8 mbit | E->M|(f,P2!='')=+21.2(0/35) | E->E|(f,P2,M2)=+29.5(0/35)
+
+=== CURRIER B (ZL) ===
+  TTR1k=0.495 | C4(top10)=14.6% | Hapax=68.4% | RealB=100.0% | len=5.09+/-1.78
+  AA=0.91%  ABA=1.20% | h2=2.01 b | rig=0.818 | I(M;E)=0.397 b
+  [COL] dF5_tok=+2.18pp  dF5_typ=-0.21pp | F5_dist_rare(M46)=+0.23pp (p=0/35)
+  dL1=+0.42pp  dL2=+0.91pp | ParaJump=+0.84pp
+  Seam E->P|f=+142.0 mbit | E->M|(f,P2!='')=+26.5(0/35) | E->E|(f,P2,M2)=+25.6(0/35)
+
+Done in 8.28s.

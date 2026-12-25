@@ -1,0 +1,96 @@
+# Čtení f66r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
+# Sken: https://voynich.rfox.eu/site/g/i/data/scans/f66r.jpg.html · https://voynich.rfox.eu/site/g/i/data/scans/f66r_full.jpg.html
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {a|o} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
+# Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
+
+f66r.1	rary	# popisek (v ZL mimo odstavec)
+f66r.2	sals	# slovo 1: ZL váhá
+f66r.3	qor	# slovo 1: ZL váhá
+f66r.4	dary
+f66r.5	ykeol
+f66r.6	saly
+f66r.7	salf
+f66r.8	fary
+f66r.9	qotesy
+f66r.10	ykaly
+f66r.11	doly
+f66r.12	saiin
+f66r.13	qokal
+f66r.14	qolsa
+f66r.15	raral
+
+f66r.16	y	# popisek (v ZL mimo odstavec)
+f66r.17	o
+f66r.18	s
+f66r.19	sh
+f66r.20	y
+f66r.21	d
+f66r.22	o	# pozn. RemoteFox: okay, wtf with that o (znak u krátkého posledního řádku odstavce)
+f66r.23	f
+f66r.24	(169)
+f66r.25	x
+f66r.26	air
+f66r.27	d
+f66r.28	sh
+f66r.29	y
+f66r.30	f
+f66r.31	f
+f66r.32	y
+f66r.33	o
+f66r.34	d
+f66r.35	s
+f66r.36	f
+f66r.37	e	# ZL: srovnej s řadou na f57v; papír: c; RemoteFox 11. 10. čte e (f66r_figure.READ)
+f66r.38	(172)	# ZL: srovnej s f57v?
+f66r.39	x
+f66r.40	t
+f66r.41	o
+f66r.42	(195)
+f66r.43	l
+f66r.44	r
+f66r.45	t
+f66r.46	o
+f66r.47	x
+f66r.48	p
+f66r.49	d
+
+f66r.50	pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals	# |p| = vysoký znak na začátku odstavce, čteno p
+f66r.51	sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+f66r.52	ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy	# pozn. RemoteFox: (cth)dy vypadá spíš jako etedy
+f66r.53	shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey k{o|a}lar	# slovo 10: ZL váhá; pozn. RemoteFox: (ch)(cph)eor vypadá spíš jako (ch)epeeor
+f66r.54	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+f66r.55	ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+f66r.56	dsheol okaiin sheodaiin
+
+f66r.57	tocpheey dol k{a|ch}ody qokeody qokshy qopaiin dair yko das okyd
+f66r.58	dsholdaii{r|n} dalky shky qoky shekair choty dar ok{ee|ch}y shdy ykol
+f66r.59	qocheky shcthy dalal shedy cheta{r|s} sheod shokaiir chckhey dard	# slovo 9: v ZL spojené tahy; slovo 10: ZL váhá
+f66r.60	shor sheodal sholdy qokchedy qo{p|f}chy qoty chedaiir chees kardy
+f66r.61	qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+f66r.62	ol cheeky daiir chky axor akar,sh,y daiin	# slovo 7: v ZL spojené tahy; slovo 7: v ZL čárka nad znakem, vynechána; RemoteFox: možná i akar {e[s|r|d]e} y jako tři slova
+
+f66r.63	pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram	# slovo 5: ZL váhá; |p| = vysoký znak na začátku odstavce, čteno p
+f66r.64	dalcheeeky sheol dairody chekchy shed ykesho l lor sheor che{a|y}l	# slovo 10: ZL váhá
+f66r.65	dorshedy okar shedy kcheody chxar daly fchdar cheor,aly ry	# slovo 11: ZL váhá
+f66r.66	shor shckheody dal,shedy qokor al shes
+
+f66r.67	psheody cfhol shofol okeody qokaldy ytarody shedy shedy dai{r|s}	# |p| = vysoký znak na začátku odstavce, čteno p
+f66r.68	sair,ol daiin daiin dal dol cheody dairaly dairal dolar,shy,do{r|s}
+f66r.69	tosheo qokaldy oky ol kcheeky qoky dary okees oly
+
+f66r.70	todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+f66r.71	{r|s}aiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+f66r.72	sshedy oteedy ykeeody sheocthy ol,ld lshedy chokeey chekey chey
+f66r.73	ysheeod qoteeod qotol,qoky chckhedy shey dcheol cheky cheo dor
+f66r.74	ydaiin shedy otchedy oteochey tolchedy lsheody qoky,daiin otam
+f66r.75	tcheo sheor oteody lpchees,ol,ar alkey otey ltsholy shecthy rol
+f66r.76	daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+f66r.77	qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+f66r.78	dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+f66r.79	sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+f66r.80	daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+f66r.81	lchey lkeedy chety shekaly shckhar
+
+f66r.82	otcheo,daiin chty ykees,chem	# popisek (v ZL mimo odstavec); nápis pod kresbou, čtení RemoteFoxe (papir_prepis_zbytek.txt, 11. 10.); papír ykees,{ee}eg: g čteno m (kanon)

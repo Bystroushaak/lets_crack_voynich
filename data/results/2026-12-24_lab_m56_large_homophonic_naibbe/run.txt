@@ -1,0 +1,11 @@
+=== M56: Seam-Guided Large Disjoint Homophonic Cipher (Naibbe / 15th-c.) vs Currier B ===
+Round-trip 100% PASS (over 100% real B vocab): HOM1_CHAR17=2449, HOM2_NAIBBE=2449, HOM3_SYL=2449, HOM4_IID=2449 lines
+
+--- TABLE 1 & 2: Surface battery + Blind Homophonic Class Detectors (50x matched shuffle, mbit) ---
+Dataset         |   TTR Hapax  E->P    rF5 |   W|sm  W|f,sm     p | Skip1!=     p |  SVD|sm SVD|f,s     p | SVD_sk1
+HOM1_CHAR17     | 0.535 39.1%  +113 -0.02p |  +28.6    +3.4  9/50 |    +6.7  2/50 |   +40.3    +5.9  2/50 |   +10.4
+HOM2_NAIBBE12   | 0.539 37.3%   +88 +0.15p |  +74.6   +11.3  0/50 |   +53.9  0/50 |   +76.9   +11.6  0/50 |   +14.8
+HOM3_SYL60      | 0.529 39.4%   +91 +0.20p |  +96.8   +26.4  0/50 |   +36.0  0/50 |  +115.9   +38.0  0/50 |   +31.9
+HOM4_IID_NULL   | 0.525 39.7%  +110 +0.06p |   -1.6    -1.2 32/50 |    -1.0 32/50 |    -3.1    -1.0 29/50 |   +10.3
+CURRIER_B_ZL    | 0.477 68.4%  +147 +0.09p |  +13.2   +11.6  0/50 |    +9.7  2/50 |    +6.4    +8.3  1/50 |    -9.6
+CURRIER_B_IT    | 0.484 67.3%  +151 +0.06p |  +10.8    +5.3  5/50 |    +9.5  5/50 |    +3.7    -2.3 35/50 |   -11.3

@@ -1,0 +1,30 @@
+Anchors, line starts down the clean pages (a new paragraph after `|`):
+  f66r: p s y sh q y d | t d q sh q o | p d d sh | p d t | t ch s y y t d q d sh d l
+  f85r1: p y t o t r | p d q d | p t r d q | p o o | q d y | p y s | sh y | k o d | p ch sh y ch
+
+zl: beaks 2: write(read(starts)) == starts on 418/418 paragraphs; 224 of 1927 line starts read as RETURN (11.6%)
+zl: beaks 3: write(read(starts)) == starts on 418/418 paragraphs; 133 of 1927 line starts read as RETURN (6.9%)
+zl: beaks 4: write(read(starts)) == starts on 418/418 paragraphs; 108 of 1927 line starts read as RETURN (5.6%)
+zl: pulls of pairs one under the other at scale 1.6: the chains avoid the line above by -5.07 points
+zl: 1927 lines in 418 paragraph bodies; same start, points of share above the deal inside the paragraph; chain: mean ± spread of 200; plants at strength 0.1.
+  lines apart   pairs   manuscript   chain over lines     z      reach       beaks 2    z       beaks 3    z       beaks 4    z 
+  1              1509    -4.98        -4.99 ± 0.59    +0.0    98/200      -6.36   -2.3      -5.22   -0.4      -5.12   -0.2
+  2              1091    +5.01        +3.39 ± 1.03    +1.6    11/200      +9.67   +6.1      +1.50   -1.8      +2.60   -0.8
+  3               805    +0.92        +0.65 ± 1.27    +0.2    82/200      -1.59   -1.8      +7.81   +5.6      -0.75   -1.1
+  4               608    +2.00        +1.55 ± 1.30    +0.3    69/200      +1.02   -0.4      -0.42   -1.5      +8.94   +5.7
+  5               473    +1.67        +0.93 ± 1.59    +0.5    60/200      -0.42   -0.8      -0.06   -0.6      -0.73   -1.0
+  6               384    +1.53        +1.16 ± 1.72    +0.2    91/200      +0.14   -0.6      +0.87   -0.2      +0.44   -0.4
+
+it: beaks 2: write(read(starts)) == starts on 413/413 paragraphs; 221 of 1903 line starts read as RETURN (11.6%)
+it: beaks 3: write(read(starts)) == starts on 413/413 paragraphs; 133 of 1903 line starts read as RETURN (7.0%)
+it: beaks 4: write(read(starts)) == starts on 413/413 paragraphs; 109 of 1903 line starts read as RETURN (5.7%)
+it: pulls of pairs one under the other at scale 1.6: the chains avoid the line above by -5.25 points
+it: 1903 lines in 413 paragraph bodies; same start, points of share above the deal inside the paragraph; chain: mean ± spread of 200; plants at strength 0.1.
+  lines apart   pairs   manuscript   chain over lines     z      reach       beaks 2    z       beaks 3    z       beaks 4    z 
+  1              1490    -5.09        -5.08 ± 0.59    -0.0   103/200      -6.45   -2.3      -5.31   -0.4      -5.20   -0.2
+  2              1077    +4.79        +3.47 ± 1.03    +1.3    23/200      +9.61   +6.0      +1.54   -1.9      +2.62   -0.8
+  3               792    +0.87        +1.00 ± 1.24    -0.1   118/200      -1.27   -1.8      +8.03   +5.7      -0.41   -1.1
+  4               595    +2.06        +1.30 ± 1.45    +0.5    70/200      +0.86   -0.3      -0.68   -1.4      +8.49   +5.0
+  5               458    +1.55        +1.36 ± 1.67    +0.1    96/200      -0.06   -0.8      +0.42   -0.6      -0.30   -1.0
+  6               369    +1.23        +0.85 ± 1.99    +0.2    95/200      -0.22   -0.5      +0.57   -0.1      +0.17   -0.3
+

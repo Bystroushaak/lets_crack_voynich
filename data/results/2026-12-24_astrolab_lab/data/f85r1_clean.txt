@@ -1,0 +1,50 @@
+# Čtení f85r1 ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
+# Sken: https://voynich.rfox.eu/site/g/i/data/scans/c_85r_part_part_of_85_86_foldout.jpg.html
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {a|o} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
+# Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
+
+f85r1.1	pdsheody shdol shey otchdy dshedy soeeedy dchefoey sair shedy sodair,shey
+f85r1.2	yoiin cheey qocthdy otedy dol ar,aiin okshd okchedy otedy chckhdy otam
+f85r1.3	tarar otedy opcheey ykdair chy qotedy qokchdy otedy cheol saiin otedam
+f85r1.4	odeedaiin qokechy daiin chekchy olshedy qokeedy doltshdy otar otchdy ols
+f85r1.5	tchedy kchedy qodaiin olkeedy oraiin olshedy okchy kedy tedy tdam
+f85r1.6	roraiin shey pchey qokeey chor ol shedy
+
+f85r1.7	pchedy oraiin shefchdy qopar sheedy qokedy qotchedy kchda{r|s} ypchdyldo
+f85r1.8	daiin chckhdy qotchdy opchsd qokchdy otchy qodal daiin dal shdar oram
+f85r1.9	tsheed,lchey qokeshy dai{r|n} shedar sheol qo,ar,chofchdy qotdety ofar	# slovo 4: ZL váhá; slovo 8: ZL váhá; slovo 10: v ZL spojené tahy
+f85r1.10	dair chotaiin cheod che{o|a}lkeedy
+
+f85r1.11	pdar ol shdair qopcheedy dal chdal chor shefshoro raiin d{o|a}lor aiin opakam
+f85r1.12	tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin d{l|x}ar a{i|_}m	# ZL: zvednuté nad řádek
+f85r1.13	rsheodar qocth{y|o|a} kar okaiin ykeeeody qotal ol,s,aiin ol daldy shody	# slovo 2: ZL váhá; ZL: možná opravené
+f85r1.14	darar sheedy keody oteody s,ar aiin cheedy otaiin dar al odaiiin
+f85r1.15	qokeeodain chey okaiin okal al dl sheokey cheokaiin ol,keeo,dal olky
+f85r1.16	shoiin qokar okar,y,cheey
+
+f85r1.17	polky shey olkedaiin shor cphedy dai{r|s} shcphey opchey shtor aiinsham	# slovo 7: v ZL spojené tahy
+f85r1.18	olkeey otchey qokedy qodaiin chcth{ch|ae}y checphey otshey qokshey schdy dam	# slovo 5: v ZL spojené tahy
+f85r1.19	okchy okchdy otchedy dam,lam	# wtf is this shit, zarováno na pravé stránce řádku
+
+f85r1.20	pcheo,y,kshedy qocphdy qofol shdaldy dairar cheeteey otchedy qokchdy dy
+f85r1.21	daiin cheody oraiin ol okaiin cheocthey olor otedy qotaiin chor chedy
+f85r1.22	ydair tar chedy oraiin ychedy okedy
+
+f85r1.23	pchdaiin shodaiin shofshedy yteody ypar ch{es|sh} aiin chol,dy qopar shetam
+f85r1.24	tedai{r|s} ykeedy dain cheedy qokar chedy okar shee{k|t}eey qokedy olchedy	# slovo 8: ZL váhá
+f85r1.25	schedaiir oteody chcthdy qokaiin ykchedy
+
+f85r1.26	pchdair,or shshdar qopchedy opchdy qofchdy dar s ain chcphdy dar,or,daiin
+f85r1.27	ychedy shetshdy qotar okedy qokal saiin ol,karar odeeem
+
+f85r1.28	kchedar yteol okchdy qekedy ot{o|a}r od{o|a}r {a|o}r chedy otechdy dal,cphedy	# slovo 4: ZL váhá
+f85r1.29	oees aiin ol,keeody or,s cheey qokchdy qotol okar otar otchy okam
+f85r1.30	dorchdy o{r|s}aiin oked{e|i}r chcthy okedy chdy chdy otal otchdy otalom	# slovo 2: ZL váhá
+
+f85r1.31	podaiin shdar ypchdar da{r|s} ypchdy qopol dar keshar dchdal cholairy
+f85r1.32	yt{o|a}r chol shdytody qotchdy otchol chees or eeodaiin or aral olkam
+f85r1.33	r{a|o}raiiin shey o{s|r}aiin otar ytar otedy or aiin otar olar olkeedy
+f85r1.34	ysheedy ksheey qokor,or chod lkchedy qotody qokar shty otarar
+f85r1.35	s,ar chedar olpchdy otol otchedy

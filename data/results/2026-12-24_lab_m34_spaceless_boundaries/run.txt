@@ -1,0 +1,33 @@
+Astrolab M34: Reversible Spaceless Boundary Codec & HARD vs SOFT Boundary Decomposition
+  Anchor f66r  (33 lines, 100% RT): HARD_RULE F1=78.3% (P=93.8% R=67.2%) | BIGRAM_RULE F1=85.4% (P=88.0% R=83.0%)
+  Anchor f85r1 (35 lines, 100% RT): HARD_RULE F1=75.5% (P=92.8% R=63.6%) | BIGRAM_RULE F1=87.0% (P=86.7% R=87.3%)
+
+=== SPACELESS SEGMENTATION (ZL, blind EVEN=1142 lines) ===
+  1-char HARD_RULE (n/m/y/q):  Prec= 96.7%  Rec= 65.5%  F1= 78.1%  (FP=214, FN=3327)
+  2-char BIGRAM_RULE (ODD->EV):Prec= 88.7%  Rec= 83.7%  F1= 86.1%  (FP=1026, FN=1572)
+    Top BIGRAM false splits (glued inside word):  [(('r', 'a'), 199), (('l', 'o'), 173), (('l', 's'), 170), (('r', 'o'), 119), (('y', 'c'), 60), (('l', 't'), 44)]
+    Top BIGRAM missed spaces (optional spaces?):  [(('l', 'c'), 306), (('l', 'k'), 144), (('y', 'k'), 129), (('l', 'd'), 113), (('s', 'a'), 98), (('y', 't'), 98)]
+
+=== BOUNDARY STRATIFICATION (ZL, 80x within-group shuffle, excess mbit) ===
+  Subset                   | N      | E->P|f       | E->M|(f,P)    | E->E|(f,P,M)  | SH->q vs NONE
+  ALL                      |  20696 | +220.3( 0/80) |  +21.4( 0/80) |  +25.8( 0/80) | 38.6% vs 12.1%
+  HARD (-y/-n/-m)          |  13148 | +150.4( 0/80) |  +16.4( 0/80) |  +19.8( 0/80) | 44.1% vs 17.4%
+  SOFT (-l/-r/-o/-s/-d)    |   7548 | +143.1( 0/80) |  +10.1( 5/80) |  +25.0( 0/80) | 25.2% vs  4.9%
+  HARD_LONG (len>=5)       |   7751 | +138.9( 0/80) |  +13.3( 1/80) |  +18.4( 0/80) | 49.7% vs 26.2%
+  SOFT_SHORT (<=3)         |   3777 | +120.2( 0/80) |   +2.6(26/80) |  +31.1( 0/80) |  9.8% vs  2.6%
+
+=== SPACELESS SEGMENTATION (IT, blind EVEN=1141 lines) ===
+  1-char HARD_RULE (n/m/y/q):  Prec= 96.8%  Rec= 66.6%  F1= 78.9%  (FP=208, FN=3169)
+  2-char BIGRAM_RULE (ODD->EV):Prec= 87.7%  Rec= 85.5%  F1= 86.6%  (FP=1136, FN=1380)
+    Top BIGRAM false splits (glued inside word):  [(('r', 'a'), 223), (('l', 'o'), 178), (('l', 's'), 163), (('r', 'o'), 119), (('l', 'd'), 107), (('y', 'c'), 73)]
+    Top BIGRAM missed spaces (optional spaces?):  [(('l', 'c'), 304), (('l', 'k'), 132), (('y', 'k'), 124), (('y', 't'), 102), (('s', 'a'), 78), (('s', 'o'), 54)]
+
+=== BOUNDARY STRATIFICATION (IT, 80x within-group shuffle, excess mbit) ===
+  Subset                   | N      | E->P|f       | E->M|(f,P)    | E->E|(f,P,M)  | SH->q vs NONE
+  ALL                      |  20344 | +217.0( 0/80) |  +23.5( 0/80) |  +21.2( 0/80) | 38.6% vs 12.4%
+  HARD (-y/-n/-m)          |  13100 | +155.8( 0/80) |  +19.3( 0/80) |  +16.1( 0/80) | 43.8% vs 17.5%
+  SOFT (-l/-r/-o/-s/-d)    |   7244 | +132.8( 0/80) |   +9.1( 2/80) |  +19.9( 0/80) | 25.7% vs  5.2%
+  HARD_LONG (len>=5)       |   7897 | +135.7( 0/80) |  +13.7( 0/80) |  +15.2( 0/80) | 49.7% vs 25.7%
+  SOFT_SHORT (<=3)         |   3308 | +114.0( 0/80) |   -2.4(47/80) |  +20.6( 0/80) |  8.6% vs  2.8%
+
+Done in 32.20s.

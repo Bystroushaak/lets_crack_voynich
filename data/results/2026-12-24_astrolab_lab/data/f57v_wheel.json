@@ -1,0 +1,4290 @@
+{
+  "note": "Corrected f57v wheel (R3:23 = tedar), exported from box.sources.wheel for astrolab-lab.",
+  "quarters_deg": [
+    308.55,
+    46.25,
+    135.2,
+    219.85
+  ],
+  "ring2_row_68": [
+    "o",
+    "l",
+    "d",
+    "r",
+    "v",
+    "x",
+    "k",
+    "m",
+    "f",
+    "@169;v",
+    "t",
+    "s",
+    "@170;",
+    "@171;",
+    "y",
+    "e",
+    "@172;",
+    "o",
+    "l",
+    "d",
+    "r",
+    "v",
+    "x",
+    "k",
+    "m",
+    "f",
+    "@169;v",
+    "t",
+    "s",
+    "@170;",
+    "@171;",
+    "y",
+    "e",
+    "@172;",
+    "o",
+    "l",
+    "d",
+    "r",
+    "v",
+    "x",
+    "k",
+    "m",
+    "p",
+    "@169;v",
+    "t",
+    "s",
+    "@170;",
+    "@171;",
+    "y",
+    "e",
+    "@172;",
+    "o",
+    "l",
+    "d",
+    "r",
+    "v",
+    "x",
+    "k",
+    "m",
+    "p",
+    "@169;v",
+    "t",
+    "s",
+    "@170;",
+    "@171;",
+    "y",
+    "e",
+    "@172;"
+  ],
+  "ring2_unique_17": [
+    "@169;v",
+    "@170;",
+    "@171;",
+    "@172;",
+    "d",
+    "e",
+    "f",
+    "k",
+    "l",
+    "m",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "v",
+    "x",
+    "y"
+  ],
+  "ring2_v_places": [
+    4,
+    21,
+    38,
+    55
+  ],
+  "red_items": [
+    {
+      "ring": 1,
+      "place": 3,
+      "text": "vs",
+      "kind": "mark",
+      "mid": 334.4
+    },
+    {
+      "ring": 1,
+      "place": 4,
+      "text": "ar",
+      "kind": "mark",
+      "mid": 339.575
+    },
+    {
+      "ring": 3,
+      "place": 11,
+      "text": "yf",
+      "kind": "mark",
+      "mid": 70.875
+    },
+    {
+      "ring": 3,
+      "place": 20,
+      "text": "vo",
+      "kind": "mark",
+      "mid": 176.325
+    }
+  ],
+  "unwritten_symbols": [
+    "@1171;",
+    "@169;v",
+    "@170;",
+    "@171;",
+    "@172;",
+    "v",
+    "vo",
+    "vs"
+  ],
+  "unwritten_ring2_symbols": [
+    "@169;v",
+    "@170;",
+    "@171;",
+    "@172;",
+    "v"
+  ],
+  "unwritten_marks_and_signs": [
+    {
+      "ring": 1,
+      "place": 0,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 309.15
+    },
+    {
+      "ring": 1,
+      "place": 3,
+      "text": "vs",
+      "kind": "mark",
+      "red": true,
+      "mid": 334.4
+    },
+    {
+      "ring": 1,
+      "place": 35,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 196.325
+    },
+    {
+      "ring": 2,
+      "place": 4,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 329.775
+    },
+    {
+      "ring": 2,
+      "place": 9,
+      "text": "@169;v",
+      "kind": "sign",
+      "red": false,
+      "mid": 356.7
+    },
+    {
+      "ring": 2,
+      "place": 12,
+      "text": "@170;",
+      "kind": "sign",
+      "red": false,
+      "mid": 16.8
+    },
+    {
+      "ring": 2,
+      "place": 13,
+      "text": "@171;",
+      "kind": "sign",
+      "red": false,
+      "mid": 23.65
+    },
+    {
+      "ring": 2,
+      "place": 16,
+      "text": "@172;",
+      "kind": "sign",
+      "red": false,
+      "mid": 41.65
+    },
+    {
+      "ring": 2,
+      "place": 21,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 65.175
+    },
+    {
+      "ring": 2,
+      "place": 26,
+      "text": "@169;v",
+      "kind": "sign",
+      "red": false,
+      "mid": 90.325
+    },
+    {
+      "ring": 2,
+      "place": 29,
+      "text": "@170;",
+      "kind": "sign",
+      "red": false,
+      "mid": 106.25
+    },
+    {
+      "ring": 2,
+      "place": 30,
+      "text": "@171;",
+      "kind": "sign",
+      "red": false,
+      "mid": 114.225
+    },
+    {
+      "ring": 2,
+      "place": 33,
+      "text": "@172;",
+      "kind": "sign",
+      "red": false,
+      "mid": 131.425
+    },
+    {
+      "ring": 2,
+      "place": 38,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 155.025
+    },
+    {
+      "ring": 2,
+      "place": 43,
+      "text": "@169;v",
+      "kind": "sign",
+      "red": false,
+      "mid": 180.725
+    },
+    {
+      "ring": 2,
+      "place": 46,
+      "text": "@170;",
+      "kind": "sign",
+      "red": false,
+      "mid": 195.375
+    },
+    {
+      "ring": 2,
+      "place": 47,
+      "text": "@171;",
+      "kind": "sign",
+      "red": false,
+      "mid": 200.95
+    },
+    {
+      "ring": 2,
+      "place": 50,
+      "text": "@172;",
+      "kind": "sign",
+      "red": false,
+      "mid": 216.8
+    },
+    {
+      "ring": 2,
+      "place": 55,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 235.5
+    },
+    {
+      "ring": 2,
+      "place": 60,
+      "text": "@169;v",
+      "kind": "sign",
+      "red": false,
+      "mid": 260.625
+    },
+    {
+      "ring": 2,
+      "place": 63,
+      "text": "@170;",
+      "kind": "sign",
+      "red": false,
+      "mid": 278.55
+    },
+    {
+      "ring": 2,
+      "place": 64,
+      "text": "@171;",
+      "kind": "sign",
+      "red": false,
+      "mid": 284.55
+    },
+    {
+      "ring": 2,
+      "place": 67,
+      "text": "@172;",
+      "kind": "sign",
+      "red": false,
+      "mid": 298.65
+    },
+    {
+      "ring": 3,
+      "place": 20,
+      "text": "vo",
+      "kind": "mark",
+      "red": true,
+      "mid": 176.325
+    },
+    {
+      "ring": 3,
+      "place": 25,
+      "text": "@172;",
+      "kind": "sign",
+      "red": false,
+      "mid": 235.15
+    },
+    {
+      "ring": 3,
+      "place": 30,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 293.975
+    },
+    {
+      "ring": 4,
+      "place": 1,
+      "text": "v",
+      "kind": "mark",
+      "red": false,
+      "mid": 307.125
+    },
+    {
+      "ring": 4,
+      "place": 7,
+      "text": "@170;",
+      "kind": "sign",
+      "red": false,
+      "mid": 182.0
+    },
+    {
+      "ring": 4,
+      "place": 17,
+      "text": "@1171;",
+      "kind": "sign",
+      "red": false,
+      "mid": 79.65
+    }
+  ],
+  "unwritten_words": [
+    {
+      "ring": 1,
+      "place": 2,
+      "text": "soeos",
+      "kind": "word",
+      "red": false,
+      "mid": 327.125
+    },
+    {
+      "ring": 1,
+      "place": 8,
+      "text": "soefchees",
+      "kind": "word",
+      "red": false,
+      "mid": 183.075
+    },
+    {
+      "ring": 1,
+      "place": 11,
+      "text": "sos",
+      "kind": "word",
+      "red": false,
+      "mid": 18.275
+    },
+    {
+      "ring": 1,
+      "place": 13,
+      "text": "defo",
+      "kind": "word",
+      "red": false,
+      "mid": 32.675
+    },
+    {
+      "ring": 1,
+      "place": 16,
+      "text": "rkedam",
+      "kind": "word",
+      "red": false,
+      "mid": 48.125
+    },
+    {
+      "ring": 1,
+      "place": 18,
+      "text": "ofol",
+      "kind": "word",
+      "red": false,
+      "mid": 64.5
+    },
+    {
+      "ring": 1,
+      "place": 20,
+      "text": "ddal",
+      "kind": "word",
+      "red": false,
+      "mid": 81.65
+    },
+    {
+      "ring": 1,
+      "place": 27,
+      "text": "dkals",
+      "kind": "word",
+      "red": false,
+      "mid": 137.625
+    },
+    {
+      "ring": 1,
+      "place": 29,
+      "text": "pchchy",
+      "kind": "word",
+      "red": false,
+      "mid": 152.3
+    },
+    {
+      "ring": 1,
+      "place": 45,
+      "text": "shkeal",
+      "kind": "word",
+      "red": false,
+      "mid": 263.4
+    },
+    {
+      "ring": 1,
+      "place": 46,
+      "text": "dydas",
+      "kind": "word",
+      "red": false,
+      "mid": 274.625
+    },
+    {
+      "ring": 3,
+      "place": 6,
+      "text": "okeeod",
+      "kind": "word",
+      "red": false,
+      "mid": 14.1
+    },
+    {
+      "ring": 3,
+      "place": 10,
+      "text": "dkedar",
+      "kind": "word",
+      "red": false,
+      "mid": 56.375
+    },
+    {
+      "ring": 3,
+      "place": 12,
+      "text": "aros",
+      "kind": "word",
+      "red": false,
+      "mid": 82.725
+    },
+    {
+      "ring": 3,
+      "place": 19,
+      "text": "deeodal",
+      "kind": "word",
+      "red": false,
+      "mid": 161.725
+    },
+    {
+      "ring": 4,
+      "place": 29,
+      "text": "teodar",
+      "kind": "word",
+      "red": false,
+      "mid": 186.475
+    }
+  ],
+  "rings": {
+    "1": [
+      {
+        "ring": 1,
+        "place": 0,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 308.25,
+        "end": 310.05,
+        "mid": 309.15,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 1,
+        "text": "saly",
+        "units": [
+          "s",
+          "al",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 311.6,
+        "end": 321.0,
+        "mid": 316.3,
+        "in_b_zl_word": 2,
+        "in_b_it_word": 3,
+        "in_b_zl_substr": 4,
+        "in_b_it_substr": 5,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 2,
+        "text": "soeos",
+        "units": [
+          "s",
+          "o",
+          "e",
+          "o",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 323.5,
+        "end": 330.75,
+        "mid": 327.125,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 3,
+        "text": "vs",
+        "units": [
+          "v",
+          "s"
+        ],
+        "kind": "mark",
+        "red": true,
+        "doubted": false,
+        "start": 332.35,
+        "end": 336.45,
+        "mid": 334.4,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 4,
+        "text": "ar",
+        "units": [
+          "ar"
+        ],
+        "kind": "mark",
+        "red": true,
+        "doubted": false,
+        "start": 338.0,
+        "end": 341.15,
+        "mid": 339.575,
+        "in_b_zl_word": 265,
+        "in_b_it_word": 243,
+        "in_b_zl_substr": 2157,
+        "in_b_it_substr": 2098,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 5,
+        "text": "okees",
+        "units": [
+          "o",
+          "k",
+          "e",
+          "e",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 343.55,
+        "end": 350.15,
+        "mid": 346.85,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 8,
+        "in_b_zl_substr": 9,
+        "in_b_it_substr": 8,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 6,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 351.25,
+        "end": 352.5,
+        "mid": 351.875,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 7,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 353.9,
+        "end": 355.45,
+        "mid": 354.675,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 8,
+        "text": "soefchees",
+        "units": [
+          "s",
+          "o",
+          "e",
+          "f",
+          "ch",
+          "e",
+          "e",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 357.75,
+        "end": 8.4,
+        "mid": 183.075,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 9,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 9.45,
+        "end": 11.1,
+        "mid": 10.275,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 10,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 11.6,
+        "end": 13.9,
+        "mid": 12.75,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 11,
+        "text": "sos",
+        "units": [
+          "s",
+          "o",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 16.05,
+        "end": 20.5,
+        "mid": 18.275,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 1,
+        "in_b_it_substr": 4,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 12,
+        "text": "okey",
+        "units": [
+          "o",
+          "k",
+          "e",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 21.75,
+        "end": 26.85,
+        "mid": 24.3,
+        "in_b_zl_word": 33,
+        "in_b_it_word": 34,
+        "in_b_zl_substr": 129,
+        "in_b_it_substr": 129,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 13,
+        "text": "defo",
+        "units": [
+          "d",
+          "e",
+          "f",
+          "o"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 30.2,
+        "end": 35.15,
+        "mid": 32.675,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 14,
+        "text": "f",
+        "units": [
+          "f"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 37.05,
+        "end": 40.1,
+        "mid": 38.575,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 273,
+        "in_b_it_substr": 276,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 15,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 40.4,
+        "end": 41.8,
+        "mid": 41.1,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 16,
+        "text": "rkedam",
+        "units": [
+          "r",
+          "k",
+          "e",
+          "d",
+          "am"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 43.8,
+        "end": 52.45,
+        "mid": 48.125,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 17,
+        "text": "sh",
+        "units": [
+          "sh"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 55.4,
+        "end": 58.45,
+        "mid": 56.925,
+        "in_b_zl_word": 7,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 2819,
+        "in_b_it_substr": 2811,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 18,
+        "text": "ofol",
+        "units": [
+          "o",
+          "f",
+          "o",
+          "l"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 61.8,
+        "end": 67.2,
+        "mid": 64.5,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 3,
+        "in_b_it_substr": 3,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 19,
+        "text": "sar",
+        "units": [
+          "s",
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 69.55,
+        "end": 74.7,
+        "mid": 72.125,
+        "in_b_zl_word": 51,
+        "in_b_it_word": 47,
+        "in_b_zl_substr": 70,
+        "in_b_it_substr": 70,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 20,
+        "text": "ddal",
+        "units": [
+          "d",
+          "d",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 78.2,
+        "end": 85.1,
+        "mid": 81.65,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 21,
+        "text": "yty",
+        "units": [
+          "y",
+          "t",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 89.55,
+        "end": 94.35,
+        "mid": 91.95,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 9,
+        "in_b_zl_substr": 17,
+        "in_b_it_substr": 16,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 22,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 96.25,
+        "end": 98.8,
+        "mid": 97.525,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 23,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 100.25,
+        "end": 101.9,
+        "mid": 101.075,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 24,
+        "text": "daiir",
+        "units": [
+          "d",
+          "aiir"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 104.55,
+        "end": 111.6,
+        "mid": 108.075,
+        "in_b_zl_word": 7,
+        "in_b_it_word": 7,
+        "in_b_zl_substr": 7,
+        "in_b_it_substr": 7,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 25,
+        "text": "otey",
+        "units": [
+          "o",
+          "t",
+          "e",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 114.1,
+        "end": 119.9,
+        "mid": 117.0,
+        "in_b_zl_word": 36,
+        "in_b_it_word": 35,
+        "in_b_zl_substr": 61,
+        "in_b_it_substr": 61,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 26,
+        "text": "dshdy",
+        "units": [
+          "d",
+          "sh",
+          "d",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 123.0,
+        "end": 130.3,
+        "mid": 126.65,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 3,
+        "in_b_it_substr": 2,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 27,
+        "text": "dkals",
+        "units": [
+          "d",
+          "k",
+          "al",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 133.35,
+        "end": 141.9,
+        "mid": 137.625,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 28,
+        "text": "oty",
+        "units": [
+          "o",
+          "t",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 143.8,
+        "end": 147.7,
+        "mid": 145.75,
+        "in_b_zl_word": 60,
+        "in_b_it_word": 59,
+        "in_b_zl_substr": 152,
+        "in_b_it_substr": 148,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 29,
+        "text": "pchchy",
+        "units": [
+          "p",
+          "ch",
+          "ch",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 148.35,
+        "end": 156.25,
+        "mid": 152.3,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 30,
+        "text": "a",
+        "units": [
+          "a"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 158.55,
+        "end": 160.35,
+        "mid": 159.45,
+        "in_b_zl_word": 5,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 8839,
+        "in_b_it_substr": 8726,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 31,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 162.65,
+        "end": 164.2,
+        "mid": 163.425,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 32,
+        "text": "opaiin",
+        "units": [
+          "o",
+          "p",
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 166.1,
+        "end": 174.7,
+        "mid": 170.4,
+        "in_b_zl_word": 5,
+        "in_b_it_word": 6,
+        "in_b_zl_substr": 5,
+        "in_b_it_substr": 6,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 33,
+        "text": "dal",
+        "units": [
+          "d",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 176.6,
+        "end": 180.7,
+        "mid": 178.65,
+        "in_b_zl_word": 128,
+        "in_b_it_word": 130,
+        "in_b_zl_substr": 421,
+        "in_b_it_substr": 417,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 34,
+        "text": "karody",
+        "units": [
+          "k",
+          "ar",
+          "o",
+          "d",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 182.7,
+        "end": 192.2,
+        "mid": 187.45,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 1,
+        "in_b_it_substr": 1,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 35,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 195.5,
+        "end": 197.15,
+        "mid": 196.325,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 36,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 198.45,
+        "end": 200.15,
+        "mid": 199.3,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 37,
+        "text": "okeey",
+        "units": [
+          "o",
+          "k",
+          "e",
+          "e",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 202.3,
+        "end": 209.3,
+        "mid": 205.8,
+        "in_b_zl_word": 123,
+        "in_b_it_word": 122,
+        "in_b_zl_substr": 123,
+        "in_b_it_substr": 122,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 38,
+        "text": "daram",
+        "units": [
+          "d",
+          "ar",
+          "am"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 211.55,
+        "end": 220.1,
+        "mid": 215.825,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 3,
+        "in_b_zl_substr": 4,
+        "in_b_it_substr": 3,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 39,
+        "text": "qokar",
+        "units": [
+          "q",
+          "o",
+          "k",
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 222.3,
+        "end": 231.45,
+        "mid": 226.875,
+        "in_b_zl_word": 141,
+        "in_b_it_word": 137,
+        "in_b_zl_substr": 141,
+        "in_b_it_substr": 137,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 40,
+        "text": "okal",
+        "units": [
+          "o",
+          "k",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 233.35,
+        "end": 239.1,
+        "mid": 236.225,
+        "in_b_zl_word": 96,
+        "in_b_it_word": 95,
+        "in_b_zl_substr": 338,
+        "in_b_it_substr": 331,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 41,
+        "text": "okal",
+        "units": [
+          "o",
+          "k",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 240.45,
+        "end": 247.1,
+        "mid": 243.775,
+        "in_b_zl_word": 96,
+        "in_b_it_word": 95,
+        "in_b_zl_substr": 338,
+        "in_b_it_substr": 331,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 42,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 248.2,
+        "end": 249.95,
+        "mid": 249.075,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 43,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 251.35,
+        "end": 253.2,
+        "mid": 252.275,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 44,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 254.55,
+        "end": 256.45,
+        "mid": 255.5,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 45,
+        "text": "shkeal",
+        "units": [
+          "sh",
+          "k",
+          "e",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 258.7,
+        "end": 268.1,
+        "mid": 263.4,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 46,
+        "text": "dydas",
+        "units": [
+          "d",
+          "y",
+          "d",
+          "a",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 269.9,
+        "end": 279.35,
+        "mid": 274.625,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 1,
+        "place": 47,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 281.6,
+        "end": 283.05,
+        "mid": 282.325,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 48,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 284.6,
+        "end": 287.4,
+        "mid": 286.0,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 49,
+        "text": "sher",
+        "units": [
+          "sh",
+          "e",
+          "r"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 289.0,
+        "end": 295.85,
+        "mid": 292.425,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 1,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 1,
+        "place": 50,
+        "text": "saiin",
+        "units": [
+          "s",
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 297.55,
+        "end": 306.1,
+        "mid": 301.825,
+        "in_b_zl_word": 85,
+        "in_b_it_word": 99,
+        "in_b_zl_substr": 85,
+        "in_b_it_substr": 99,
+        "unwritten_in_b": false
+      }
+    ],
+    "2": [
+      {
+        "ring": 2,
+        "place": 0,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 308.55,
+        "end": 310.1,
+        "mid": 309.325,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 1,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 312.95,
+        "end": 314.7,
+        "mid": 313.825,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 2,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 318.15,
+        "end": 320.2,
+        "mid": 319.175,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 3,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 323.8,
+        "end": 325.75,
+        "mid": 324.775,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 4,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 328.55,
+        "end": 331.0,
+        "mid": 329.775,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 5,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 333.95,
+        "end": 337.05,
+        "mid": 335.5,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 6,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 339.6,
+        "end": 341.6,
+        "mid": 340.6,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 7,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 342.95,
+        "end": 347.05,
+        "mid": 345.0,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 8,
+        "text": "f",
+        "units": [
+          "f"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 348.0,
+        "end": 352.15,
+        "mid": 350.075,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 273,
+        "in_b_it_substr": 276,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 9,
+        "text": "@169;v",
+        "units": [
+          "",
+          "v"
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 354.1,
+        "end": 359.3,
+        "mid": 356.7,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 10,
+        "text": "t",
+        "units": [
+          "t"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 1.7,
+        "end": 5.7,
+        "mid": 3.7,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 3781,
+        "in_b_it_substr": 3776,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 11,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": true,
+        "start": 8.85,
+        "end": 11.6,
+        "mid": 10.225,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 12,
+        "text": "@170;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 15.8,
+        "end": 17.8,
+        "mid": 16.8,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 13,
+        "text": "@171;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 20.85,
+        "end": 26.45,
+        "mid": 23.65,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 14,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 28.45,
+        "end": 30.7,
+        "mid": 29.575,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 15,
+        "text": "e",
+        "units": [
+          "e"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 33.65,
+        "end": 37.1,
+        "mid": 35.375,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 10132,
+        "in_b_it_substr": 10118,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 16,
+        "text": "@172;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 40.2,
+        "end": 43.1,
+        "mid": 41.65,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 17,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 46.25,
+        "end": 48.1,
+        "mid": 47.175,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 18,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 50.5,
+        "end": 52.5,
+        "mid": 51.5,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 19,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 55.85,
+        "end": 57.8,
+        "mid": 56.825,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 20,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 60.05,
+        "end": 62.2,
+        "mid": 61.125,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 21,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 64.0,
+        "end": 66.35,
+        "mid": 65.175,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 22,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 69.65,
+        "end": 72.3,
+        "mid": 70.975,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 23,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 74.75,
+        "end": 77.4,
+        "mid": 76.075,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 24,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 77.4,
+        "end": 81.55,
+        "mid": 79.475,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 25,
+        "text": "f",
+        "units": [
+          "f"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 82.25,
+        "end": 87.65,
+        "mid": 84.95,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 273,
+        "in_b_it_substr": 276,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 26,
+        "text": "@169;v",
+        "units": [
+          "",
+          "v"
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 88.25,
+        "end": 92.4,
+        "mid": 90.325,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 27,
+        "text": "t",
+        "units": [
+          "t"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 93.5,
+        "end": 97.05,
+        "mid": 95.275,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 3781,
+        "in_b_it_substr": 3776,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 28,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": true,
+        "start": 98.7,
+        "end": 101.55,
+        "mid": 100.125,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 29,
+        "text": "@170;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 103.65,
+        "end": 108.85,
+        "mid": 106.25,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 30,
+        "text": "@171;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 110.75,
+        "end": 117.7,
+        "mid": 114.225,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 31,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 119.9,
+        "end": 122.0,
+        "mid": 120.95,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 32,
+        "text": "e",
+        "units": [
+          "e"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 125.1,
+        "end": 127.7,
+        "mid": 126.4,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 10132,
+        "in_b_it_substr": 10118,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 33,
+        "text": "@172;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 129.85,
+        "end": 133.0,
+        "mid": 131.425,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 34,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 135.2,
+        "end": 137.35,
+        "mid": 136.275,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 35,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 139.2,
+        "end": 141.9,
+        "mid": 140.55,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 36,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 145.25,
+        "end": 147.1,
+        "mid": 146.175,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 37,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 149.65,
+        "end": 151.95,
+        "mid": 150.8,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 38,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 153.7,
+        "end": 156.35,
+        "mid": 155.025,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 39,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 158.6,
+        "end": 162.05,
+        "mid": 160.325,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 40,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 164.35,
+        "end": 167.45,
+        "mid": 165.9,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 41,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 167.5,
+        "end": 171.95,
+        "mid": 169.725,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 42,
+        "text": "p",
+        "units": [
+          "p"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 172.7,
+        "end": 177.75,
+        "mid": 175.225,
+        "in_b_zl_word": 2,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 1051,
+        "in_b_it_substr": 1051,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 43,
+        "text": "@169;v",
+        "units": [
+          "",
+          "v"
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 178.35,
+        "end": 183.1,
+        "mid": 180.725,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 44,
+        "text": "t",
+        "units": [
+          "t"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 184.25,
+        "end": 188.45,
+        "mid": 186.35,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 3781,
+        "in_b_it_substr": 3776,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 45,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": true,
+        "start": 189.5,
+        "end": 191.85,
+        "mid": 190.675,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 46,
+        "text": "@170;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 194.15,
+        "end": 196.6,
+        "mid": 195.375,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 47,
+        "text": "@171;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 197.75,
+        "end": 204.15,
+        "mid": 200.95,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 48,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 206.25,
+        "end": 208.0,
+        "mid": 207.125,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 49,
+        "text": "e",
+        "units": [
+          "e"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 209.6,
+        "end": 212.4,
+        "mid": 211.0,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 10132,
+        "in_b_it_substr": 10118,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 50,
+        "text": "@172;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 215.2,
+        "end": 218.4,
+        "mid": 216.8,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 51,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 219.85,
+        "end": 221.65,
+        "mid": 220.75,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 52,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 222.3,
+        "end": 224.15,
+        "mid": 223.225,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 53,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 225.3,
+        "end": 228.0,
+        "mid": 226.65,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 54,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 229.95,
+        "end": 232.55,
+        "mid": 231.25,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 55,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 234.35,
+        "end": 236.65,
+        "mid": 235.5,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 56,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 237.75,
+        "end": 241.05,
+        "mid": 239.4,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 57,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 242.7,
+        "end": 246.0,
+        "mid": 244.35,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 58,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 247.2,
+        "end": 249.7,
+        "mid": 248.45,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 59,
+        "text": "p",
+        "units": [
+          "p"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 251.85,
+        "end": 257.95,
+        "mid": 254.9,
+        "in_b_zl_word": 2,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 1051,
+        "in_b_it_substr": 1051,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 60,
+        "text": "@169;v",
+        "units": [
+          "",
+          "v"
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 258.2,
+        "end": 263.05,
+        "mid": 260.625,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 61,
+        "text": "t",
+        "units": [
+          "t"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 264.45,
+        "end": 269.2,
+        "mid": 266.825,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 3781,
+        "in_b_it_substr": 3776,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 62,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": true,
+        "start": 272.2,
+        "end": 274.55,
+        "mid": 273.375,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 63,
+        "text": "@170;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 277.0,
+        "end": 280.1,
+        "mid": 278.55,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 64,
+        "text": "@171;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 281.25,
+        "end": 287.85,
+        "mid": 284.55,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 2,
+        "place": 65,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 289.95,
+        "end": 291.95,
+        "mid": 290.95,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 66,
+        "text": "e",
+        "units": [
+          "e"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 293.0,
+        "end": 296.0,
+        "mid": 294.5,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 10132,
+        "in_b_it_substr": 10118,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 2,
+        "place": 67,
+        "text": "@172;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 297.3,
+        "end": 300.0,
+        "mid": 298.65,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      }
+    ],
+    "3": [
+      {
+        "ring": 3,
+        "place": 0,
+        "text": "daiin",
+        "units": [
+          "d",
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 305.65,
+        "end": 314.75,
+        "mid": 310.2,
+        "in_b_zl_word": 306,
+        "in_b_it_word": 311,
+        "in_b_zl_substr": 306,
+        "in_b_it_substr": 311,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 1,
+        "text": "otey",
+        "units": [
+          "o",
+          "t",
+          "e",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 316.6,
+        "end": 325.9,
+        "mid": 321.25,
+        "in_b_zl_word": 36,
+        "in_b_it_word": 35,
+        "in_b_zl_substr": 61,
+        "in_b_it_substr": 61,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 2,
+        "text": "ofchey",
+        "units": [
+          "o",
+          "f",
+          "ch",
+          "e",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 329.3,
+        "end": 341.9,
+        "mid": 335.6,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 1,
+        "in_b_it_substr": 2,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 3,
+        "text": "shes",
+        "units": [
+          "sh",
+          "e",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 344.15,
+        "end": 353.05,
+        "mid": 348.6,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 13,
+        "in_b_it_substr": 14,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 4,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 355.6,
+        "end": 358.1,
+        "mid": 356.85,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 5,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 1.45,
+        "end": 4.0,
+        "mid": 2.725,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 6,
+        "text": "okeeod",
+        "units": [
+          "o",
+          "k",
+          "e",
+          "e",
+          "o",
+          "d"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 8.05,
+        "end": 20.15,
+        "mid": 14.1,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 7,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 21.7,
+        "end": 25.3,
+        "mid": 23.5,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 8,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 26.45,
+        "end": 28.95,
+        "mid": 27.7,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 9,
+        "text": "lkeeol",
+        "units": [
+          "l",
+          "k",
+          "e",
+          "e",
+          "o",
+          "l"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 32.1,
+        "end": 45.85,
+        "mid": 38.975,
+        "in_b_zl_word": 2,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 2,
+        "in_b_it_substr": 4,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 10,
+        "text": "dkedar",
+        "units": [
+          "d",
+          "k",
+          "e",
+          "d",
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 48.95,
+        "end": 63.8,
+        "mid": 56.375,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 11,
+        "text": "yf",
+        "units": [
+          "y",
+          "f"
+        ],
+        "kind": "mark",
+        "red": true,
+        "doubted": false,
+        "start": 66.7,
+        "end": 75.05,
+        "mid": 70.875,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 15,
+        "in_b_it_substr": 14,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 12,
+        "text": "aros",
+        "units": [
+          "ar",
+          "o",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 77.5,
+        "end": 87.95,
+        "mid": 82.725,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 2,
+        "in_b_it_substr": 2,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 13,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 90.85,
+        "end": 94.1,
+        "mid": 92.475,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 14,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 96.35,
+        "end": 98.95,
+        "mid": 97.65,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 15,
+        "text": "chedaiin",
+        "units": [
+          "ch",
+          "e",
+          "d",
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 102.4,
+        "end": 119.95,
+        "mid": 111.175,
+        "in_b_zl_word": 32,
+        "in_b_it_word": 26,
+        "in_b_zl_substr": 32,
+        "in_b_it_substr": 26,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 16,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 124.2,
+        "end": 128.4,
+        "mid": 126.3,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 17,
+        "text": "chety",
+        "units": [
+          "ch",
+          "e",
+          "t",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 130.95,
+        "end": 141.6,
+        "mid": 136.275,
+        "in_b_zl_word": 14,
+        "in_b_it_word": 15,
+        "in_b_zl_substr": 14,
+        "in_b_it_substr": 15,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 18,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 146.75,
+        "end": 150.5,
+        "mid": 148.625,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 19,
+        "text": "deeodal",
+        "units": [
+          "d",
+          "e",
+          "e",
+          "o",
+          "d",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 154.35,
+        "end": 169.1,
+        "mid": 161.725,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 20,
+        "text": "vo",
+        "units": [
+          "v",
+          "o"
+        ],
+        "kind": "mark",
+        "red": true,
+        "doubted": false,
+        "start": 173.2,
+        "end": 179.45,
+        "mid": 176.325,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 21,
+        "text": "tchor",
+        "units": [
+          "t",
+          "ch",
+          "o",
+          "r"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 181.95,
+        "end": 196.15,
+        "mid": 189.05,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 4,
+        "in_b_it_substr": 4,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 22,
+        "text": "sh",
+        "units": [
+          "sh"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 198.9,
+        "end": 203.45,
+        "mid": 201.175,
+        "in_b_zl_word": 7,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 2819,
+        "in_b_it_substr": 2811,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 23,
+        "text": "tedar",
+        "units": [
+          "t",
+          "e",
+          "d",
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 207.2,
+        "end": 220.35,
+        "mid": 213.775,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 1,
+        "in_b_it_substr": 1,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 24,
+        "text": "dal",
+        "units": [
+          "d",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 223.3,
+        "end": 230.75,
+        "mid": 227.025,
+        "in_b_zl_word": 128,
+        "in_b_it_word": 130,
+        "in_b_zl_substr": 421,
+        "in_b_it_substr": 417,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 25,
+        "text": "@172;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 233.25,
+        "end": 237.05,
+        "mid": 235.15,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 3,
+        "place": 26,
+        "text": "daiin",
+        "units": [
+          "d",
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 242.25,
+        "end": 253.35,
+        "mid": 247.8,
+        "in_b_zl_word": 306,
+        "in_b_it_word": 311,
+        "in_b_zl_substr": 306,
+        "in_b_it_substr": 311,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 27,
+        "text": "aiin",
+        "units": [
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 256.1,
+        "end": 264.7,
+        "mid": 260.4,
+        "in_b_zl_word": 367,
+        "in_b_it_word": 346,
+        "in_b_zl_substr": 2338,
+        "in_b_it_substr": 2299,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 28,
+        "text": "otal",
+        "units": [
+          "o",
+          "t",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 267.7,
+        "end": 278.0,
+        "mid": 272.85,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 103,
+        "in_b_zl_substr": 208,
+        "in_b_it_substr": 204,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 29,
+        "text": "daro",
+        "units": [
+          "d",
+          "ar",
+          "o"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 280.25,
+        "end": 289.1,
+        "mid": 284.675,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 13,
+        "in_b_it_substr": 14,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 3,
+        "place": 30,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 292.4,
+        "end": 295.55,
+        "mid": 293.975,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      }
+    ],
+    "4": [
+      {
+        "ring": 4,
+        "place": 0,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 298.85,
+        "end": 302.35,
+        "mid": 300.6,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 1,
+        "text": "v",
+        "units": [
+          "v"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 305.2,
+        "end": 309.05,
+        "mid": 307.125,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 4,
+        "place": 2,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 313.8,
+        "end": 316.6,
+        "mid": 315.2,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 3,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 321.15,
+        "end": 325.3,
+        "mid": 323.225,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 4,
+        "text": "m",
+        "units": [
+          "m"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 326.0,
+        "end": 334.6,
+        "mid": 330.3,
+        "in_b_zl_word": 4,
+        "in_b_it_word": 4,
+        "in_b_zl_substr": 567,
+        "in_b_it_substr": 594,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 5,
+        "text": "aiin",
+        "units": [
+          "aiin"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 337.15,
+        "end": 348.35,
+        "mid": 342.75,
+        "in_b_zl_word": 367,
+        "in_b_it_word": 346,
+        "in_b_zl_substr": 2338,
+        "in_b_it_substr": 2299,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 6,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 352.9,
+        "end": 356.75,
+        "mid": 354.825,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 7,
+        "text": "@170;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 359.6,
+        "end": 4.4,
+        "mid": 182.0,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 4,
+        "place": 8,
+        "text": "e",
+        "units": [
+          "e"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 7.7,
+        "end": 12.35,
+        "mid": 10.025,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 10132,
+        "in_b_it_substr": 10118,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 9,
+        "text": "f",
+        "units": [
+          "f"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 13.5,
+        "end": 20.5,
+        "mid": 17.0,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 273,
+        "in_b_it_substr": 276,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 10,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 22.45,
+        "end": 26.0,
+        "mid": 24.225,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 11,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 30.2,
+        "end": 33.3,
+        "mid": 31.75,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 12,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 35.25,
+        "end": 41.15,
+        "mid": 38.2,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 13,
+        "text": "k",
+        "units": [
+          "k"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 44.0,
+        "end": 49.2,
+        "mid": 46.6,
+        "in_b_zl_word": 3,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 7267,
+        "in_b_it_substr": 7262,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 14,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 52.35,
+        "end": 57.35,
+        "mid": 54.85,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 15,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 60.4,
+        "end": 63.75,
+        "mid": 62.075,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 16,
+        "text": "r",
+        "units": [
+          "r"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 67.3,
+        "end": 71.8,
+        "mid": 69.55,
+        "in_b_zl_word": 83,
+        "in_b_it_word": 36,
+        "in_b_zl_substr": 4072,
+        "in_b_it_substr": 4043,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 17,
+        "text": "@1171;",
+        "units": [
+          ""
+        ],
+        "kind": "sign",
+        "red": false,
+        "doubted": false,
+        "start": 74.35,
+        "end": 84.95,
+        "mid": 79.65,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 4,
+        "place": 18,
+        "text": "ar",
+        "units": [
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 85.9,
+        "end": 93.35,
+        "mid": 89.625,
+        "in_b_zl_word": 265,
+        "in_b_it_word": 243,
+        "in_b_zl_substr": 2157,
+        "in_b_it_substr": 2098,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 19,
+        "text": "o",
+        "units": [
+          "o"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 97.6,
+        "end": 101.2,
+        "mid": 99.4,
+        "in_b_zl_word": 78,
+        "in_b_it_word": 22,
+        "in_b_zl_substr": 12471,
+        "in_b_it_substr": 12490,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 20,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": true,
+        "start": 103.95,
+        "end": 108.45,
+        "mid": 106.2,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 21,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 111.4,
+        "end": 114.55,
+        "mid": 112.975,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 22,
+        "text": "t",
+        "units": [
+          "t"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 117.65,
+        "end": 125.65,
+        "mid": 121.65,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 3781,
+        "in_b_it_substr": 3776,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 23,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 126.95,
+        "end": 129.95,
+        "mid": 128.45,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 24,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 135.3,
+        "end": 139.4,
+        "mid": 137.35,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 25,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 144.25,
+        "end": 148.25,
+        "mid": 146.25,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 26,
+        "text": "y",
+        "units": [
+          "y"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 151.9,
+        "end": 154.25,
+        "mid": 153.075,
+        "in_b_zl_word": 164,
+        "in_b_it_word": 62,
+        "in_b_zl_substr": 10958,
+        "in_b_it_substr": 10896,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 27,
+        "text": "d",
+        "units": [
+          "d"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 160.6,
+        "end": 163.9,
+        "mid": 162.25,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 2,
+        "in_b_zl_substr": 8406,
+        "in_b_it_substr": 8410,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 28,
+        "text": "as",
+        "units": [
+          "a",
+          "s"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 165.15,
+        "end": 172.4,
+        "mid": 168.775,
+        "in_b_zl_word": 9,
+        "in_b_it_word": 3,
+        "in_b_zl_substr": 46,
+        "in_b_it_substr": 48,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 29,
+        "text": "teodar",
+        "units": [
+          "t",
+          "e",
+          "o",
+          "d",
+          "ar"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 175.2,
+        "end": 197.75,
+        "mid": 186.475,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 0,
+        "in_b_it_substr": 0,
+        "unwritten_in_b": true
+      },
+      {
+        "ring": 4,
+        "place": 30,
+        "text": "otodal",
+        "units": [
+          "o",
+          "t",
+          "o",
+          "d",
+          "al"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 202.65,
+        "end": 224.05,
+        "mid": 213.35,
+        "in_b_zl_word": 1,
+        "in_b_it_word": 1,
+        "in_b_zl_substr": 1,
+        "in_b_it_substr": 1,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 31,
+        "text": "sheky",
+        "units": [
+          "sh",
+          "e",
+          "k",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 228.85,
+        "end": 243.85,
+        "mid": 236.35,
+        "in_b_zl_word": 26,
+        "in_b_it_word": 28,
+        "in_b_zl_substr": 26,
+        "in_b_it_substr": 28,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 32,
+        "text": "oteeody",
+        "units": [
+          "o",
+          "t",
+          "e",
+          "e",
+          "o",
+          "d",
+          "y"
+        ],
+        "kind": "word",
+        "red": false,
+        "doubted": false,
+        "start": 248.85,
+        "end": 269.0,
+        "mid": 258.925,
+        "in_b_zl_word": 5,
+        "in_b_it_word": 5,
+        "in_b_zl_substr": 5,
+        "in_b_it_substr": 5,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 33,
+        "text": "x",
+        "units": [
+          "x"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 272.1,
+        "end": 277.8,
+        "mid": 274.95,
+        "in_b_zl_word": 0,
+        "in_b_it_word": 0,
+        "in_b_zl_substr": 22,
+        "in_b_it_substr": 25,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 34,
+        "text": "s",
+        "units": [
+          "s"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 280.05,
+        "end": 283.85,
+        "mid": 281.95,
+        "in_b_zl_word": 102,
+        "in_b_it_word": 50,
+        "in_b_zl_substr": 3932,
+        "in_b_it_substr": 3968,
+        "unwritten_in_b": false
+      },
+      {
+        "ring": 4,
+        "place": 35,
+        "text": "l",
+        "units": [
+          "l"
+        ],
+        "kind": "mark",
+        "red": false,
+        "doubted": false,
+        "start": 283.9,
+        "end": 288.4,
+        "mid": 286.15,
+        "in_b_zl_word": 136,
+        "in_b_it_word": 31,
+        "in_b_zl_substr": 6122,
+        "in_b_it_substr": 6101,
+        "unwritten_in_b": false
+      }
+    ]
+  },
+  "centre": [
+    {
+      "place": 0,
+      "text": "otodaram",
+      "kind": "word",
+      "angle": 43.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 1,
+      "text": "oparairdly",
+      "kind": "word",
+      "angle": 124.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 2,
+      "text": "olkeedal",
+      "kind": "word",
+      "angle": 196.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 3,
+      "text": "otardaly",
+      "kind": "word",
+      "angle": 255.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 4,
+      "text": "aralarar",
+      "kind": "word",
+      "angle": 57.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 5,
+      "text": "okeely",
+      "kind": "word",
+      "angle": 135.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 6,
+      "text": "ocfhor",
+      "kind": "word",
+      "angle": 224.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    },
+    {
+      "place": 7,
+      "text": "okear",
+      "kind": "word",
+      "angle": 224.0,
+      "in_b_zl_word": 4,
+      "in_b_it_word": 3
+    },
+    {
+      "place": 8,
+      "text": "arkaldy",
+      "kind": "word",
+      "angle": 334.0,
+      "in_b_zl_word": 0,
+      "in_b_it_word": 0
+    }
+  ]
+}

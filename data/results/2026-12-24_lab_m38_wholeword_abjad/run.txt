@@ -1,0 +1,44 @@
+=== M38: Whole-word compositional, proclitic & abjad codecs vs Currier B ===
+Loaded corpora: LAT=24000w (26f), ITA=24000w (26f), HEB=24000w (26f)
+Round-trip 100% PASS: W1_LAT_MORPH=2666 lines, W2_LAT_PROC_4Q=2666 lines, W3_HEB_ABJAD_4Q=2666 lines, W4_ITA_PROC_4Q=2666 lines
+Anchor f66r (329w) [COL]: F5_typ=3.1% (d=+2.2pp), AA=2.74% (d=+1.85pp), ABA=0.92% (d=+0.12pp)
+Anchor f85r1 (318w) [COL]: F5_typ=2.3% (d=-0.5pp), AA=2.52% (d=+0.98pp), ABA=2.22% (d=+0.84pp)
+
+--- TABLE 1: Surface vocabulary, length & C5 Zipf-length ---
+Corpus                N  TTR1k  Top10  H(W)   Len   SD   C5_w   C5_m   AA%  ABA%
+CURRIER_B_ZL      23145  0.477  14.6%  9.81  5.09 1.78  -0.24  -0.38  0.96  1.36
+CURRIER_B_IT      22781  0.484  14.6%  9.86  5.16 1.68  -0.24  -0.40  0.96  1.24
+RAW_LAT_MED       23994  0.514  21.1%  9.93  5.71 2.80  -0.26  -0.31  0.04  2.34
+RAW_ITA_MED       23994  0.442  24.1%  9.23  4.38 2.67  -0.32  -0.34  0.02  0.66
+RAW_HEB_AST       23994  0.559   9.6% 10.95  3.96 1.40  -0.33  -0.35  0.04  0.92
+W1_LAT_MORPH      23994  0.635  13.6% 11.00 12.96 6.25  -0.29  -0.29  0.04  1.18
+W2_LAT_PROC_4Q    19530  0.809   4.5% 12.35 14.29 5.92  -0.28  -0.32  0.04  0.40
+W3_HEB_ABJAD_4Q   23994  0.709   4.9% 11.93  8.98 3.44  -0.28  -0.37  0.04  0.62
+W4_ITA_PROC_4Q    18578  0.766   5.5% 11.85 12.29 6.01  -0.37  -0.39  0.02  0.14
+
+--- TABLE 2: Within-word I(M;E) vs Cross-word E->M|(f,P), M->M|(f,E) & unmasking ---
+Corpus           I(M;E)  E->M|fP    p  ratio  M->M|fE   [COL]  unmask
+CURRIER_B_ZL      0.851    +52.6  0/40  0.062    +11.4   +16.8    +5.3
+CURRIER_B_IT      0.845    +47.0  0/40  0.056     +9.0   +14.9    +5.9
+RAW_LAT_MED       0.452    +55.5  0/40  0.123    +24.1   +18.7    -5.5
+RAW_ITA_MED       0.261    +33.5  0/40  0.128    +22.9   +22.4    -0.5
+RAW_HEB_AST       0.194    +13.3  0/40  0.068     +3.4    +3.5    +0.1
+W1_LAT_MORPH      0.452    +35.7  0/40  0.079    +24.1   +25.2    +1.1
+W2_LAT_PROC_4Q    0.170    +19.2  0/40  0.113     -4.1    -0.2    +3.9
+W3_HEB_ABJAD_4Q   0.133     +5.5  0/40  0.041     -6.4   +11.1   +17.5
+W4_ITA_PROC_4Q    0.115    +26.0  0/40  0.226     -9.4   -11.3    -1.9
+
+--- TABLE 3: [COL] 5000w window vs SHUF (F5_typ, F5_tok, AA, ABA) & within-line lag 1..4 excess (pp) ---
+Corpus            dF5_tok  F5_typ  dF5_typ   AA_c   dAA_c  dABA_c |     L1     L2     L3     L4
+CURRIER_B_ZL       +2.18p   17.0%   +0.16p  3.76%  +1.60p  +1.39p |  +1.24  +1.34  +0.81  +0.77
+CURRIER_B_IT       +1.99p   16.2%   -0.27p  3.66%  +1.59p  +1.30p |  +1.17  +1.38  +0.75  +0.73
+RAW_LAT_MED       +14.19p   10.2%   +6.77p  0.04%  -0.85p  +1.49p |  -0.83  +0.81  +0.22  +0.82
+RAW_ITA_MED       +13.83p   11.0%   +5.91p  0.02%  -0.83p  -0.15p |  -1.16  -0.16  +0.61  +0.31
+RAW_HEB_AST       +21.84p   12.7%   +9.72p  0.44%  +0.06p  +1.40p |  -0.03  +0.70  +1.02  +0.89
+W1_LAT_MORPH      +14.36p   10.3%   +6.87p  0.04%  -0.85p  +1.49p |  -0.83  +0.81  +0.22  +0.81
+W2_LAT_PROC_4Q    +14.10p    6.8%   +6.13p  0.14%  -0.04p  +0.82p |  -0.04  +0.65  +0.40  +0.37
+W3_HEB_ABJAD_4Q   +22.40p   14.9%  +10.40p  0.72%  +0.23p  +1.77p |  +0.07  +0.86  +1.17  +0.98
+W4_ITA_PROC_4Q    +11.49p    6.2%   +4.54p  0.12%  -0.16p  +0.19p |  -0.12  +0.33  +0.31  +0.44
+
+--- TABLE 4: Calibration check (PLANT W2_LAT_PROC_4Q vs within-folio shuffle) ---
+SHUF_W2_NULL: E->M|fP=-3.1 (38/40), M->M|fE=-1.3, [COL]=-0.4, dF5_typ=+0.10p, dAA_c=+0.13p, lags=[-0.05, -0.04, -0.04, 0.01]

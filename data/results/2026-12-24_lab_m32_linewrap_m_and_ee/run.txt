@@ -1,0 +1,84 @@
+Astrolab M32: Cross-Line `-m -> w0` (H1/H2/H3) & Conditional `E_t -> E_{t+1}`
+  [ROUND-TRIP PASS] M32LineWrapWheel(H1_NO_RESET     ): 14/14 clean f85r1+f66r paragraphs (100%)
+  [ROUND-TRIP PASS] M32LineWrapWheel(H2_SPLIT_WORD   ): 14/14 clean f85r1+f66r paragraphs (100%)
+  [ROUND-TRIP PASS] M32LineWrapWheel(H3_BOUNDARY_FLAG): 14/14 clean f85r1+f66r paragraphs (100%)
+
+=== LINE-WRAP `-m -> w0` FORENSICS (ZL, 1964 within-para line pairs) ===
+  Counts: after -m = 402, after non-m = 1562, in-line after -r/-n/-l/-m = 9748 (in-line -m = 107)
+  Prefix profile comparison (%):
+    init | w0|-m   w0|!m   diff    in-line|-rnlm
+    q    |   7.7%   16.6%   -8.9pp     7.1%
+    s    |  16.9%   14.8%   +2.1pp     1.0%
+    d    |  20.4%   18.2%   +2.2pp     4.1%
+    t    |   7.7%    6.9%   +0.9pp     1.2%
+    o    |  12.7%   12.7%   +0.0pp    28.5%
+    y    |  20.9%   16.6%   +4.3pp     3.5%
+    ch   |   3.0%    2.9%   +0.0pp    21.7%
+    sh   |   4.7%    4.2%   +0.5pp    13.4%
+    k    |   0.2%    0.3%   -0.0pp     3.5%
+    l    |   1.7%    3.3%   -1.5pp     2.8%
+    pf   |   1.0%    2.4%   -1.4pp     0.5%
+    oth  |   2.7%    0.9%   +1.8pp    12.3%
+  Distance to w0|-m:  vs w0|!m: cos=0.959, JS=0.0225 b | vs in-line|-rnlm: cos=0.485, JS=0.3067 b
+  Paired within (folio, next_pos) [300x shuffle, two-sided p]:
+    len(w0) raw                : -m= 5.272  !m= 5.292  diff= -0.019  (p=264/300)
+    len(w0) | P(w0) fixed      : -m= 5.299  !m= 5.350  diff= -0.051  (p=218/300)
+    len(ME(w0)) | P(w0) fixed  : -m= 4.782  !m= 4.671  diff= +0.111  (p=127/300)
+    gallows(w0) | P(w0)        : -m= 0.349  !m= 0.344  diff= +0.005  (p=278/300)
+    bench(w0) | P(w0)          : -m= 0.395  !m= 0.367  diff= +0.028  (p=145/300)
+    w0 ends -y | P(w0)         : -m= 0.322  !m= 0.329  diff= -0.007  (p=276/300)
+    w0 ends -aiin/ain | P(w0)  : -m= 0.253  !m= 0.264  diff= -0.011  (p=228/300)
+    w0 starts q- (raw)         : -m= 0.080  !m= 0.172  diff= -0.093  (p=  0/300)
+    w0 starts s- (raw)         : -m= 0.170  !m= 0.156  diff= +0.014  (p=235/300)
+    w0 starts d- (raw)         : -m= 0.201  !m= 0.185  diff= +0.015  (p=152/300)
+    w0 starts t- (raw)         : -m= 0.077  !m= 0.065  diff= +0.012  (p=193/300)
+    w0 starts o- (raw)         : -m= 0.129  !m= 0.114  diff= +0.015  (p=224/300)
+    len(w_last) on -m vs !m    : -m= 4.474  !m= 4.602  diff= -0.128  (p= 62/300)
+
+=== DECOMPOSITION OF `E_t -> E_{t+1}` (ZL, n=20696) ===
+  E_t -> E_{t+1} | folio                    : excess = +54.75 mbit (p=  0/100)
+  E_t -> E_{t+1} | (folio, P_{t+1})         : excess = +28.49 mbit (p=  0/100)
+  E_t -> E_{t+1} | (folio, P_{t+1}, M_{t+1}): excess = +19.57 mbit (p=  0/100)
+  E_t -> E_{t+2} | folio (lag +2)           : excess = +12.37 mbit (p=  0/100)
+  Same-ending repeat E_t == E_{t+1}: obs=10.61% vs exp=7.11% (ratio=1.49x)
+
+=== LINE-WRAP `-m -> w0` FORENSICS (IT, 1943 within-para line pairs) ===
+  Counts: after -m = 420, after non-m = 1523, in-line after -r/-n/-l/-m = 9683 (in-line -m = 111)
+  Prefix profile comparison (%):
+    init | w0|-m   w0|!m   diff    in-line|-rnlm
+    q    |   7.9%   17.1%   -9.3pp     7.1%
+    s    |  16.2%   14.6%   +1.6pp     1.0%
+    d    |  20.5%   18.1%   +2.4pp     4.3%
+    t    |   8.6%    6.6%   +2.0pp     1.2%
+    o    |  13.6%   12.3%   +1.2pp    28.6%
+    y    |  20.0%   16.9%   +3.1pp     3.3%
+    ch   |   2.9%    2.8%   +0.0pp    21.7%
+    sh   |   4.5%    4.3%   +0.3pp    13.7%
+    k    |   0.2%    0.2%   +0.0pp     3.3%
+    l    |   1.7%    3.3%   -1.6pp     2.8%
+    pf   |   1.0%    2.4%   -1.4pp     0.5%
+    oth  |   2.6%    1.2%   +1.4pp    12.2%
+  Distance to w0|-m:  vs w0|!m: cos=0.959, JS=0.0221 b | vs in-line|-rnlm: cos=0.498, JS=0.3045 b
+  Paired within (folio, next_pos) [300x shuffle, two-sided p]:
+    len(w0) raw                : -m= 5.457  !m= 5.391  diff= +0.066  (p=190/300)
+    len(w0) | P(w0) fixed      : -m= 5.487  !m= 5.452  diff= +0.035  (p=239/300)
+    len(ME(w0)) | P(w0) fixed  : -m= 4.877  !m= 4.713  diff= +0.164  (p= 90/300)
+    gallows(w0) | P(w0)        : -m= 0.342  !m= 0.355  diff= -0.013  (p=207/300)
+    bench(w0) | P(w0)          : -m= 0.420  !m= 0.378  diff= +0.042  (p=124/300)
+    w0 ends -y | P(w0)         : -m= 0.297  !m= 0.335  diff= -0.038  (p=123/300)
+    w0 ends -aiin/ain | P(w0)  : -m= 0.260  !m= 0.261  diff= -0.001  (p=300/300)
+    w0 starts q- (raw)         : -m= 0.081  !m= 0.178  diff= -0.097  (p=  0/300)
+    w0 starts s- (raw)         : -m= 0.162  !m= 0.153  diff= +0.009  (p=242/300)
+    w0 starts d- (raw)         : -m= 0.201  !m= 0.187  diff= +0.014  (p=148/300)
+    w0 starts t- (raw)         : -m= 0.086  !m= 0.062  diff= +0.024  (p=112/300)
+    w0 starts o- (raw)         : -m= 0.140  !m= 0.113  diff= +0.027  (p=119/300)
+    len(w_last) on -m vs !m    : -m= 4.361  !m= 4.559  diff= -0.198  (p= 15/300)
+
+=== DECOMPOSITION OF `E_t -> E_{t+1}` (IT, n=20344) ===
+  E_t -> E_{t+1} | folio                    : excess = +51.22 mbit (p=  0/100)
+  E_t -> E_{t+1} | (folio, P_{t+1})         : excess = +28.05 mbit (p=  0/100)
+  E_t -> E_{t+1} | (folio, P_{t+1}, M_{t+1}): excess = +19.31 mbit (p=  0/100)
+  E_t -> E_{t+2} | folio (lag +2)           : excess = +11.35 mbit (p=  3/100)
+  Same-ending repeat E_t == E_{t+1}: obs=10.75% vs exp=7.26% (ratio=1.48x)
+
+Done in 22.53s.

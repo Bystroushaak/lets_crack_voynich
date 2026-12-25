@@ -1,0 +1,34 @@
+RT CHECK: M57CurrierABWheel 100% round-trip verified on 11231 Latin tokens.
+
+=== PLANT_LATIN_ON_A (pages=114, paras=234, tokens=11231) ===
+  Shape: len=5.28 TTR1k=0.732 Hapax=69.0% h2=2.10 rig=0.558 I(M;E)=1.324
+  Seam: E->P=297.0 mbit | E->M|(f,P2!='')=1078.3 (ex=+10.2, p=0/25) | rev M->E=1837.0 | E->E=139.9 | SH->q=9.1% vs 7.8%
+  Lang/Echo: AA=0.05% ABA=0.26% | GlobF5[COL] tok=+5.08pp(p=0/80) typ=+2.24pp(p=0/80) | ParaF5_rare=+0.01pp(13/80) | lag+1/2/3=-0.10(72), -0.05(58), +0.21(1)
+  Para/First: FIRST<->BODY=0.61% DIFF_PARA=0.60% BODY<->BODY=0.59% | Hapax FIRST=30.3% vs BODY_INT=32.1%
+  Codex(M54): Glob r(1,2,4)=+0.29,+0.22,+0.19 | Res r(1,2)=+0.23,+0.19 | LEAF=+0.270 vs FAC=+0.289 (n=53/41) | BIF_FAR d=+0.006 (p=53/100, n=105/372)
+
+=== CURRIER_A_ZL (pages=114, paras=234, tokens=11231) ===
+  Shape: len=4.79 TTR1k=0.528 Hapax=68.9% h2=1.88 rig=0.770 I(M;E)=1.359
+  Seam: E->P=303.2 mbit | E->M|(f,P2!='')=1030.0 (ex=+4.1, p=6/25) | rev M->E=1681.7 | E->E=335.8 | SH->q=10.9% vs 7.9%
+  Lang/Echo: AA=0.98% ABA=1.03% | GlobF5[COL] tok=+4.30pp(p=0/80) typ=+1.31pp(p=0/80) | ParaF5_rare=+0.09pp(13/80) | lag+1/2/3=+0.19(11), +0.21(6), +0.24(6)
+  Para/First: FIRST<->BODY=1.71% DIFF_PARA=2.22% BODY<->BODY=2.37% | Hapax FIRST=30.5% vs BODY_INT=14.1%
+  Codex(M54): Glob r(1,2,4)=+0.29,+0.13,+0.15 | Res r(1,2)=+0.17,+0.02 | LEAF=+0.212 vs FAC=+0.127 (n=53/41) | BIF_FAR d=+0.197 (p=0/100, n=105/372)
+=== CURRIER_A_IT (pages=114, paras=253, tokens=11081) ===
+  Shape: len=4.88 TTR1k=0.534 Hapax=69.8% h2=1.87 rig=0.769 I(M;E)=1.383
+  Seam: E->P=314.3 mbit | E->M|(f,P2!='')=1054.0 (ex=+6.6, p=5/25) | rev M->E=1686.0 | E->E=340.8 | SH->q=11.0% vs 8.2%
+  Lang/Echo: AA=1.07% ABA=1.00% | GlobF5[COL] tok=+4.24pp(p=0/80) typ=+1.39pp(p=0/80) | ParaF5_rare=+0.18pp(5/80) | lag+1/2/3=+0.39(1), +0.28(2), +0.17(16)
+  Para/First: FIRST<->BODY=1.67% DIFF_PARA=2.11% BODY<->BODY=2.33% | Hapax FIRST=32.0% vs BODY_INT=14.5%
+  Codex(M54): Glob r(1,2,4)=+0.28,+0.12,+0.13 | Res r(1,2)=+0.16,+0.01 | LEAF=+0.200 vs FAC=+0.113 (n=53/41) | BIF_FAR d=+0.196 (p=0/100, n=105/372)
+
+=== CURRIER_B_ZL (pages=83, paras=488, tokens=23084) ===
+  Shape: len=5.09 TTR1k=0.494 Hapax=67.9% h2=1.73 rig=0.719 I(M;E)=1.548
+  Seam: E->P=200.8 mbit | E->M|(f,P2!='')=904.9 (ex=+17.0, p=0/25) | rev M->E=1762.4 | E->E=360.7 | SH->q=28.7% vs 12.1%
+  Lang/Echo: AA=0.92% ABA=1.16% | GlobF5[COL] tok=+5.24pp(p=0/80) typ=+1.78pp(p=0/80) | ParaF5_rare=+0.14pp(0/80) | lag+1/2/3=+0.54(0), +0.78(0), +0.09(23)
+  Para/First: FIRST<->BODY=2.47% DIFF_PARA=3.09% BODY<->BODY=3.78% | Hapax FIRST=24.9% vs BODY_INT=8.9%
+  Codex(M54): Glob r(1,2,4)=+0.44,+0.27,+0.17 | Res r(1,2)=+0.10,-0.02 | LEAF=+0.335 vs FAC=+0.128 (n=33/25) | BIF_FAR d=+0.212 (p=0/100, n=68/343)
+=== CURRIER_B_IT (pages=82, paras=498, tokens=22797) ===
+  Shape: len=5.16 TTR1k=0.502 Hapax=67.1% h2=1.73 rig=0.711 I(M;E)=1.582
+  Seam: E->P=200.1 mbit | E->M|(f,P2!='')=918.6 (ex=+13.1, p=0/25) | rev M->E=1754.7 | E->E=357.4 | SH->q=28.6% vs 12.5%
+  Lang/Echo: AA=0.92% ABA=1.08% | GlobF5[COL] tok=+5.27pp(p=0/80) typ=+1.69pp(p=0/80) | ParaF5_rare=+0.06pp(10/80) | lag+1/2/3=+0.53(0), +0.74(0), +0.18(7)
+  Para/First: FIRST<->BODY=2.56% DIFF_PARA=3.14% BODY<->BODY=3.76% | Hapax FIRST=24.3% vs BODY_INT=9.2%
+  Codex(M54): Glob r(1,2,4)=+0.43,+0.27,+0.17 | Res r(1,2)=+0.09,-0.01 | LEAF=+0.317 vs FAC=+0.103 (n=33/25) | BIF_FAR d=+0.229 (p=0/100, n=67/343)

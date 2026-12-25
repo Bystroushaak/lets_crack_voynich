@@ -1,0 +1,26 @@
+RT CHECK: 100% round-trip verified on all 4 F4 machines (2478/2478/2478/2478 lines).
+
+=== F4_A1_CROSS_1CH (Latin) (TTR1k=0.723) ===
+  Legacy: E->P=+1.6 vs P->E=-2.2 mbit | M40 E->M|(f,P2!='')=+58.1 (p=0/30) | ParaF5_rare=+0.05pp (4/30) | AA=0.07% ABA=0.06%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=-5.8 mbit (p=24/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+167.4 mbit (p=0/30)
+=== F4_A2_CROSS_HOM (Latin) (TTR1k=0.932) ===
+  Legacy: E->P=-2.7 vs P->E=+0.7 mbit | M40 E->M|(f,P2!='')=+11.7 (p=0/30) | ParaF5_rare=+0.04pp (2/30) | AA=0.01% ABA=0.02%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+3.4 mbit (p=10/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+9.0 mbit (p=8/30)
+=== F4_B1_DIFF_RING17 (Latin) (TTR1k=0.186) ===
+  Legacy: E->P=-0.2 vs P->E=-1.0 mbit | M40 E->M|(f,P2!='')=+9.3 (p=1/30) | ParaF5_rare=-0.18pp (26/30) | AA=1.44% ABA=1.48%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+20.1 mbit (p=0/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+8.3 mbit (p=0/30)
+=== F4_B2_DIFF_RING68 (Latin) (TTR1k=0.292) ===
+  Legacy: E->P=+7.8 vs P->E=+2.7 mbit | M40 E->M|(f,P2!='')=+25.2 (p=0/30) | ParaF5_rare=+0.26pp (1/30) | AA=0.00% ABA=0.00%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+49.0 mbit (p=0/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+22.2 mbit (p=0/30)
+=== CHAIN_WORDS_GLOBAL (1st-order B) (TTR1k=0.521) ===
+  Legacy: E->P=+61.2 vs P->E=+7.1 mbit | M40 E->M|(f,P2!='')=+22.5 (p=0/30) | ParaF5_rare=+0.38pp (0/30) | AA=0.86% ABA=0.57%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+4.5 mbit (p=2/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+16.3 mbit (p=0/30)
+=== CHAIN_WORDS_FOLIO (1st-order+weather) (TTR1k=0.506) ===
+  Legacy: E->P=+65.9 vs P->E=+17.3 mbit | M40 E->M|(f,P2!='')=+44.8 (p=0/30) | ParaF5_rare=+1.42pp (0/30) | AA=0.77% ABA=0.56%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+2.5 mbit (p=9/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+14.7 mbit (p=0/30)
+=== CURRIER_B_ZL (TTR1k=0.494) ===
+  Legacy: E->P=+68.7 vs P->E=+13.4 mbit | M40 E->M|(f,P2!='')=+16.8 (p=0/30) | ParaF5_rare=+0.15pp (2/30) | AA=0.92% ABA=1.16%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+10.6 mbit (p=0/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+13.1 mbit (p=0/30)
+=== CURRIER_B_IT (TTR1k=0.502) ===
+  Legacy: E->P=+68.0 vs P->E=+9.9 mbit | M40 E->M|(f,P2!='')=+14.5 (p=0/30) | ParaF5_rare=+0.06pp (3/30) | AA=0.92% ABA=1.08%
+  D_DIFF_W (no ABA): I(C_{t-1};C_{t+1}|w_t)=+9.4 mbit (p=0/30) | D_CROSS_EM (no ABA): I(E_{t-1};M_{t+1}|M_t,E_t)=+17.8 mbit (p=0/30)

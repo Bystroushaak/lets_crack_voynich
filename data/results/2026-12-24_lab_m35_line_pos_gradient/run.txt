@@ -1,0 +1,73 @@
+Astrolab M35: Position-Indexed Wheel & Strict Interior Line Gradient (idx_left vs dist_right)
+  [ROUND-TRIP PASS] M35PositionIndexWheel (K=8): 200/200 lines (100%)
+
+=== PLANT_POS_WHEEL (true col=0..7 drift) (strict interior w2..w_{-3} on L>=7: n=6004) ===
+  Blind ODD->EVEN gain on P (w2..w_{-3}): from idx_left= +2.89 mbit | from dist_right= +2.41 mbit
+  Blind ODD->EVEN gain on M (w2..w_{-3}): from idx_left=+31.96 mbit | from dist_right= +7.62 mbit
+  Blind ODD->EVEN gain on E (w2..w_{-3}): from idx_left=+197.76 mbit | from dist_right=+27.02 mbit
+  Line profile on L>=8 (%):
+    pos  |   n  | a-fam | t/(k+t) |   q-  | -edy/dy |  ee   | len(w)
+    w0   |  957 | 22.9% |   0.0%  | 17.9% |  41.0%  | 13.2% | 4.77
+    w1   |  957 | 39.6% |   0.0%  | 16.0% |  32.1%  |  5.6% | 4.78
+    w2   |  957 | 35.7% |  37.5%  | 21.8% |  34.6%  |  6.0% | 4.81
+    w3   |  957 | 35.0% |  36.1%  | 23.9% |  40.4%  | 11.1% | 4.80
+    w4   |  957 | 66.0% |  60.1%  | 29.3% |  21.8%  |  0.0% | 4.99
+    w5   |  957 | 69.8% |  63.3%  | 29.2% |  18.5%  |  0.0% | 5.07
+    w-2  |  957 | 56.3% |  37.1%  | 22.8% |  25.1%  |  4.9% | 4.93
+    w-1  |  957 | 45.7% |  27.9%  | 21.5% |  30.9%  |  6.8% | 4.85
+  Controlled interior slopes on w2..w_{-3} (per +1 word step, 200x within-group shuffle):
+    a-family  | total(fix L): +0.0696 (p=  0/200) | idx_left|d_R: +0.0605 (p=  0/200) | dist_right|i_L: +0.0060 (p= 42/200)
+    t/(k+t)   | total(fix L): +0.0368 (p=  0/200) | idx_left|d_R: +0.0335 (p=  0/200) | dist_right|i_L: +0.0123 (p=  7/200)
+    q-prefix  | total(fix L): +0.0123 (p=  0/200) | idx_left|d_R: +0.0044 (p= 79/200) | dist_right|i_L: -0.0042 (p= 78/200)
+    -edy/-dy  | total(fix L): -0.0319 (p=  0/200) | idx_left|d_R: -0.0297 (p=  0/200) | dist_right|i_L: -0.0052 (p= 54/200)
+    has ee    | total(fix L): -0.0078 (p=  0/200) | idx_left|d_R: -0.0052 (p=  1/200) | dist_right|i_L: -0.0017 (p= 85/200)
+    len(w)    | total(fix L): +0.0519 (p=  0/200) | idx_left|d_R: +0.0399 (p=  0/200) | dist_right|i_L: -0.0058 (p=126/200)
+  Paragraph interior lines (1..plen-2, body words n=5626): -aiin/ain slope=-0.0024/line (p=142/200) | a-fam slope=+0.0056/line (p=54/200)
+
+=== CURRIER B (ZL) (strict interior w2..w_{-3} on L>=7: n=12978) ===
+  Blind ODD->EVEN gain on P (w2..w_{-3}): from idx_left= +0.90 mbit | from dist_right= -0.70 mbit
+  Blind ODD->EVEN gain on M (w2..w_{-3}): from idx_left= +5.73 mbit | from dist_right= +0.22 mbit
+  Blind ODD->EVEN gain on E (w2..w_{-3}): from idx_left= -4.45 mbit | from dist_right= -6.50 mbit
+  Line profile on L>=8 (%):
+    pos  |   n  | a-fam | t/(k+t) |   q-  | -edy/dy |  ee   | len(w)
+    w0   | 1927 | 40.7% |  45.0%  | 12.3% |  18.3%  | 15.5% | 5.58
+    w1   | 1927 | 31.2% |  26.3%  | 16.3% |  22.9%  | 19.4% | 5.05
+    w2   | 1927 | 33.1% |  26.5%  | 24.0% |  25.8%  | 18.8% | 5.25
+    w3   | 1927 | 32.4% |  29.4%  | 22.5% |  26.3%  | 18.3% | 5.22
+    w4   | 1927 | 36.5% |  30.9%  | 22.7% |  24.8%  | 13.9% | 5.12
+    w5   | 1927 | 35.2% |  31.3%  | 19.1% |  26.7%  | 15.8% | 5.15
+    w-2  | 1927 | 44.5% |  41.0%  | 17.7% |  25.4%  | 12.5% | 5.01
+    w-1  | 1927 | 53.9% |  39.4%  | 11.3% |  17.2%  |  5.2% | 4.59
+  Controlled interior slopes on w2..w_{-3} (per +1 word step, 200x within-group shuffle):
+    a-family  | total(fix L): +0.0101 (p=  0/200) | idx_left|d_R: +0.0006 (p=171/200) | dist_right|i_L: -0.0100 (p=  1/200)
+    t/(k+t)   | total(fix L): +0.0192 (p=  0/200) | idx_left|d_R: +0.0180 (p=  0/200) | dist_right|i_L: +0.0014 (p=145/200)
+    q-prefix  | total(fix L): -0.0088 (p=  0/200) | idx_left|d_R: -0.0262 (p=  0/200) | dist_right|i_L: -0.0180 (p=  0/200)
+    -edy/-dy  | total(fix L): -0.0006 (p=145/200) | idx_left|d_R: -0.0173 (p=  0/200) | dist_right|i_L: -0.0152 (p=  0/200)
+    has ee    | total(fix L): -0.0085 (p=  0/200) | idx_left|d_R: -0.0132 (p=  0/200) | dist_right|i_L: -0.0042 (p= 14/200)
+    len(w)    | total(fix L): -0.0499 (p=  0/200) | idx_left|d_R: -0.2615 (p=  0/200) | dist_right|i_L: -0.1977 (p=  0/200)
+  Paragraph interior lines (1..plen-2, body words n=10864): -aiin/ain slope=+0.0021/line (p=10/200) | a-fam slope=+0.0035/line (p=4/200)
+
+=== CURRIER B (IT) (strict interior w2..w_{-3} on L>=7: n=12694) ===
+  Blind ODD->EVEN gain on P (w2..w_{-3}): from idx_left= -0.34 mbit | from dist_right= -3.00 mbit
+  Blind ODD->EVEN gain on M (w2..w_{-3}): from idx_left= +1.89 mbit | from dist_right= -1.72 mbit
+  Blind ODD->EVEN gain on E (w2..w_{-3}): from idx_left= -6.70 mbit | from dist_right= -6.06 mbit
+  Line profile on L>=8 (%):
+    pos  |   n  | a-fam | t/(k+t) |   q-  | -edy/dy |  ee   | len(w)
+    w0   | 1901 | 40.1% |  45.6%  | 12.4% |  18.6%  | 16.1% | 5.61
+    w1   | 1901 | 30.6% |  26.7%  | 16.4% |  23.8%  | 19.5% | 5.11
+    w2   | 1901 | 33.7% |  26.6%  | 24.8% |  25.9%  | 19.3% | 5.34
+    w3   | 1901 | 33.1% |  29.6%  | 22.9% |  26.2%  | 17.9% | 5.27
+    w4   | 1901 | 35.8% |  30.1%  | 22.1% |  25.1%  | 14.7% | 5.19
+    w5   | 1901 | 35.9% |  30.9%  | 20.3% |  27.8%  | 15.8% | 5.24
+    w-2  | 1901 | 45.1% |  42.7%  | 18.1% |  25.6%  | 12.5% | 5.08
+    w-1  | 1901 | 53.2% |  38.7%  | 11.0% |  17.3%  |  4.9% | 4.53
+  Controlled interior slopes on w2..w_{-3} (per +1 word step, 200x within-group shuffle):
+    a-family  | total(fix L): +0.0100 (p=  0/200) | idx_left|d_R: +0.0051 (p= 22/200) | dist_right|i_L: -0.0062 (p= 10/200)
+    t/(k+t)   | total(fix L): +0.0185 (p=  0/200) | idx_left|d_R: +0.0170 (p=  0/200) | dist_right|i_L: +0.0031 (p=105/200)
+    q-prefix  | total(fix L): -0.0095 (p=  0/200) | idx_left|d_R: -0.0269 (p=  0/200) | dist_right|i_L: -0.0182 (p=  0/200)
+    -edy/-dy  | total(fix L): +0.0002 (p=187/200) | idx_left|d_R: -0.0166 (p=  0/200) | dist_right|i_L: -0.0156 (p=  0/200)
+    has ee    | total(fix L): -0.0087 (p=  0/200) | idx_left|d_R: -0.0133 (p=  0/200) | dist_right|i_L: -0.0037 (p= 24/200)
+    len(w)    | total(fix L): -0.0431 (p=  0/200) | idx_left|d_R: -0.2407 (p=  0/200) | dist_right|i_L: -0.1889 (p=  0/200)
+  Paragraph interior lines (1..plen-2, body words n=10554): -aiin/ain slope=+0.0024/line (p=10/200) | a-fam slope=+0.0032/line (p=5/200)
+
+Done in 43.65s.

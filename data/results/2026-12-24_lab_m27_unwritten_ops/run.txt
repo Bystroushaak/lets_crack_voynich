@@ -1,0 +1,50 @@
+=== PART 1: f57v RING-2 17 SIGNS IN CURRIER B & `latin17` CLEARTEXT PROFILE ===
+  R2 17-place row (Q0) -> substring occurrences in Currier B (ZL / IT):
+    place  0: o        ZL= 13599  IT= 13699
+    place  1: l        ZL=  6452  IT=  6439
+    place  2: d        ZL=  8686  IT=  8675
+    place  3: r        ZL=  4227  IT=  4211
+    place  4: v        ZL=     0  IT=     0  <-- UNWRITTEN / RARE OP CANDIDATE
+    place  5: x        ZL=    22  IT=    25
+    place  6: k        ZL=  7307  IT=  7290
+    place  7: m        ZL=   572  IT=   599
+    place  8: f        ZL=   275  IT=   278
+    place  9: @169;v   ZL=     0  IT=     0  <-- UNWRITTEN / RARE OP CANDIDATE
+    place 10: t        ZL=  3795  IT=  3799
+    place 11: s        ZL=  4049  IT=  4089
+    place 12: @170;    ZL=     0  IT=     0  <-- UNWRITTEN / RARE OP CANDIDATE
+    place 13: @171;    ZL=     0  IT=     0  <-- UNWRITTEN / RARE OP CANDIDATE
+    place 14: y        ZL= 11461  IT= 11417
+    place 15: e        ZL= 14158  IT= 14121
+    place 16: @172;    ZL=     0  IT=     0  <-- UNWRITTEN / RARE OP CANDIDATE
+
+  `latin17` sample: N=3000 chars, alphabet=abcdefgilmnoprstu
+  Top 8 latin17 letters: [('i', '12.3%'), ('e', '12.0%'), ('a', '9.3%'), ('t', '9.1%'), ('s', '8.0%'), ('u', '7.4%'), ('n', '7.1%'), ('c', '6.7%')]
+  Bot 5 latin17 letters: [('d', '3.2%'), ('p', '2.6%'), ('g', '1.4%'), ('b', '1.4%'), ('f', '0.6%')]
+  Unwritten-slot fire rate (6/17 = 35.3% uniform): latin17 identity-order = 32.9%
+
+=== PART 2 & 3: REVERSIBLE OP-TABLE MACHINES (`latin17` vs `uniform` CLEARTEXT DISTORTION) ===
+  ALL 3 OP-TABLE MACHINES ROUND-TRIP: 100.0% PASS (3,000/3,000 chars each, OP_A space-free!)
+
+  SOURCE                   |       len |    h2 |   rig |   seam |  y->q !y->q |   AA%  ABA% |  cln% | TTR1k
+  ---------------------------------------------------------------------------------------------------------
+  REAL Currier B (ZL)      | 5.09±1.78 |  2.01 | 0.815 |  250.9 |  32.0   6.9 |  0.91  1.20 |  51.0 | 0.518
+  REAL Currier B (IT)      | 5.16±1.68 |  2.01 | 0.818 |  234.8 |  32.2   7.0 |  0.92  1.12 |  49.9 | 0.545
+  REAL Clean f66r+f85r1    | 5.93±2.11 |  2.19 | 0.814 |  271.5 |  24.3   5.3 |  0.75  0.43 | 100.0 | 0.714
+  ---------------------------------------------------------------------------------------------------------
+  OP_A [latin17]           | 3.89±2.02 |  1.82 | 0.753 |  135.9 |   4.0   3.1 |  2.28  2.83 |  34.0 | 0.253
+  OP_A [uniform]           | 4.12±2.11 |  1.98 | 0.755 |  176.3 |   5.2   4.5 |  2.98  2.35 |  35.4 | 0.364
+    -> cleartext shift (lat - uni): Δh2=-0.16b, Δseam=-40.4mbit, ΔAA=-0.71%, ΔABA=+0.48%, Δy->q=-1.2p
+  OP_B (f57v real) [latin17] | 4.74±1.21 |  1.65 | 0.824 |   68.4 |   3.0   4.1 |  2.59  6.26 |  50.3 | 0.034
+  OP_B (f57v real) [uniform] | 4.74±1.21 |  1.68 | 0.835 |   37.1 |   6.0   5.5 |  6.30  5.32 |  51.2 | 0.034
+    -> cleartext shift (lat - uni): Δh2=-0.03b, Δseam=+31.3mbit, ΔAA=-3.71%, ΔABA=+0.94%, Δy->q=-2.9p
+  OP_C (3-ring) [latin17]  | 4.92±1.51 |  1.14 | 0.909 |  670.8 |  75.1   3.4 |  2.70  3.13 |  78.4 | 0.032
+  OP_C (3-ring) [uniform]  | 4.93±1.49 |  1.13 | 0.908 |  675.1 |  77.8   4.3 |  3.45  3.64 |  79.3 | 0.032
+    -> cleartext shift (lat - uni): Δh2=+0.01b, Δseam=-4.3mbit, ΔAA=-0.75%, ΔABA=-0.51%, Δy->q=-2.8p
+
+  Sample output on real `latin17` (first 16 words):
+    OP_A: oteeokdy al ar eeam edy daam edy ey teokch qoar aiin daam oktesate dy okal daam
+    OP_B: oty okeey saly otey daiir ofchey qokar tchor daiir otey sheky as aiin daiin chedaiin qokar
+    OP_C: otedy qotol okedy shedy qokar olchedy qol tar daiin otedy qotaiin shedy qokeey sol ol tar
+
+Elapsed: 0.50s

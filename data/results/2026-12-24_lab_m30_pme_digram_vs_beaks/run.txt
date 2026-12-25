@@ -1,0 +1,80 @@
+Astrolab M30: 3x3 P|M|E Cross-Word Flow — Reversible Latin Digram & 3-Beak Wheels vs Currier B
+Loaded medieval Latin (folded17): 24000 chars, unique ids=17
+[ROUND-TRIP PASS] M30A_DigramME (24k->12k words), M30B_DigramRev (24k->12k words), M30C_ThreeBeak4x17 (12k->12k words): 100% exact!
+
+=== PLANT M30A: Digram (c1->M, c2->E) + Seam P [folded17 Latin] (words=11997, adj=10664) ===
+  TTR1k=0.246 | AA=0.14% | ABA=0.70%
+  3x3 blind ODD->EVEN gain (mbit/word, rows=t, cols=t+1):
+           P_{t+1}   M_{t+1}   E_{t+1}
+    P_t     +2.1      +7.3      +5.6
+    M_t    +93.6    +131.1     +16.7
+    E_t   +475.3    +385.0    +131.3
+  Within-group (folio) 100x shuffle excess MI (mbit, p):
+    E_t -> P_{t+1}:         +488.3 mbit (p=0/100)
+    E_t -> M_{t+1} (raw):   +435.4 mbit (p=0/100)
+    E_t -> M_{t+1} | P_{t+1}:+412.2 mbit (p=0/100)
+    M_t -> E_{t+1} (rev):    +53.1 mbit (p=0/100)
+    M_t -> M_{t+1}:         +165.8 mbit (p=0/100)
+    E_t -> E_{t+1}:         +171.0 mbit (p=0/100)
+
+=== PLANT M30B: Reversed Digram (c2->M, c1->E) + Seam P [folded17 Latin] (words=11997, adj=10664) ===
+  TTR1k=0.244 | AA=0.17% | ABA=0.60%
+  3x3 blind ODD->EVEN gain (mbit/word, rows=t, cols=t+1):
+           P_{t+1}   M_{t+1}   E_{t+1}
+    P_t     +2.3      -0.1      +7.2
+    M_t    +99.7    +131.3    +385.0
+    E_t   +433.4     +16.7    +131.1
+  Within-group (folio) 100x shuffle excess MI (mbit, p):
+    E_t -> P_{t+1}:         +429.2 mbit (p=0/100)
+    E_t -> M_{t+1} (raw):    +52.9 mbit (p=0/100)
+    E_t -> M_{t+1} | P_{t+1}: +50.6 mbit (p=0/100)
+    M_t -> E_{t+1} (rev):   +435.9 mbit (p=0/100)
+    M_t -> M_{t+1}:         +171.1 mbit (p=0/100)
+    E_t -> E_{t+1}:         +165.7 mbit (p=0/100)
+
+=== PLANT M30C: 3-Beak 4x17 (1 char/word, seam picks quadrant) [folded17 Latin] (words=11997, adj=10664) ===
+  TTR1k=0.041 | AA=1.25% | ABA=3.30%
+  3x3 blind ODD->EVEN gain (mbit/word, rows=t, cols=t+1):
+           P_{t+1}   M_{t+1}   E_{t+1}
+    P_t    +12.5     +23.1     +18.8
+    M_t   +481.1    +442.1    +472.7
+    E_t   +482.7    +329.0    +416.9
+  Within-group (folio) 100x shuffle excess MI (mbit, p):
+    E_t -> P_{t+1}:         +491.3 mbit (p=0/100)
+    E_t -> M_{t+1} (raw):   +360.7 mbit (p=0/100)
+    E_t -> M_{t+1} | P_{t+1}:+339.9 mbit (p=0/100)
+    M_t -> E_{t+1} (rev):   +500.2 mbit (p=0/100)
+    M_t -> M_{t+1}:         +465.0 mbit (p=0/100)
+    E_t -> E_{t+1}:         +448.8 mbit (p=0/100)
+
+=== CURRIER B (ZL, full) (words=23145, adj=20696) ===
+  TTR1k=0.495 | AA=0.91% | ABA=1.20%
+  3x3 blind ODD->EVEN gain (mbit/word, rows=t, cols=t+1):
+           P_{t+1}   M_{t+1}   E_{t+1}
+    P_t    +53.5     -15.9      -1.9
+    M_t   +104.0     -39.9      -0.4
+    E_t   +180.4      +9.2     +36.4
+  Within-group (folio) 100x shuffle excess MI (mbit, p):
+    E_t -> P_{t+1}:         +191.7 mbit (p=0/100)
+    E_t -> M_{t+1} (raw):    +84.0 mbit (p=0/100)
+    E_t -> M_{t+1} | P_{t+1}: +19.5 mbit (p=0/100)
+    M_t -> E_{t+1} (rev):    +16.2 mbit (p=0/100)
+    M_t -> M_{t+1}:          +49.8 mbit (p=0/100)
+    E_t -> E_{t+1}:          +42.7 mbit (p=0/100)
+
+=== CURRIER B (IT, full) (words=22781, adj=20344) ===
+  TTR1k=0.502 | AA=0.92% | ABA=1.12%
+  3x3 blind ODD->EVEN gain (mbit/word, rows=t, cols=t+1):
+           P_{t+1}   M_{t+1}   E_{t+1}
+    P_t    +49.2     -18.6      -2.0
+    M_t    +97.3     -46.1      -9.3
+    E_t   +173.7      +5.4     +34.7
+  Within-group (folio) 100x shuffle excess MI (mbit, p):
+    E_t -> P_{t+1}:         +183.9 mbit (p=0/100)
+    E_t -> M_{t+1} (raw):    +81.1 mbit (p=0/100)
+    E_t -> M_{t+1} | P_{t+1}: +20.8 mbit (p=0/100)
+    M_t -> E_{t+1} (rev):    +13.7 mbit (p=0/100)
+    M_t -> M_{t+1}:          +49.2 mbit (p=0/100)
+    E_t -> E_{t+1}:          +40.3 mbit (p=0/100)
+
+Done in 40.92s.

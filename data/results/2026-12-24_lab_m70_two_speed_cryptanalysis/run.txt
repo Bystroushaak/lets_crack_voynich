@@ -1,0 +1,22 @@
+=== M70: Cryptanalytic Probe Hunt for Two-Speed Zipf Autokey vs Shuffled-Digram Null & Currier B ===
+RT 100% PASS: NULL_2GRAM_SHUF (23084), M68_A (23084), M68_B (23084), M70_SLOW_PARA (23084)
+
+--- TABLE 1: K1 (LZMA Gain > Chain), K2 (IC Lags 2..16), K4 (Same-vs-Diff Folio Follow) ---
+Corpus               | K1 LZMA b/w (gain>ch)  | K2 MaxIC (lag) / Mean  | K4 Follow Same/Diff (ex)
+M68_NULL_2GRAM_SHUF  | 11.18 (-0.649 b/w)   | +0.02pp(d=10) / -0.02 | 0.77% vs 0.72% (+0.06pp)
+M68_A_2SPD_LATIN     | 11.18 (-0.635 b/w)   | +0.03pp(d= 4) / -0.02 | 0.82% vs 0.76% (+0.05pp)
+M68_B_CONT_LATIN     | 11.15 (-0.604 b/w)   | +0.08pp(d= 5) / -0.01 | 0.80% vs 0.78% (+0.02pp)
+M70_SLOW_PARA_LAT    | 11.16 (-0.613 b/w)   | +0.07pp(d=14) / +0.01 | 0.94% vs 0.76% (+0.18pp)
+CURRIER_B_ZL_CHAIN   | 12.15 (-1.037 b/w)   | +0.16pp(d= 2) / -0.00 | 2.28% vs 2.29% (-0.01pp)
+CURRIER_B_ZL         | 13.45 (-1.320 b/w)   | +0.29pp(d= 2) / +0.09 | 2.02% vs 1.14% (+0.88pp)
+CURRIER_B_IT         | 13.60 (-1.367 b/w)   | +0.26pp(d= 2) / +0.09 | 1.89% vs 1.06% (+0.83pp)
+
+--- TABLE 2: K3 (Autokey Sync-Run Continuation), K5 (Tier 3-gram Syn), K6 (Cross-Folio Rare Co-oc) ---
+Corpus               | K3 Near1%    BgFol% (n)    BgGlob% (n) | K5 Tier3g (p/30)  | K6 XFolRare (p/30)
+M68_NULL_2GRAM_SHUF  |     0.68%  0.65%( 155)  0.65%( 8297) |  -1.09 (p=30/30)  |  +8.77% (p= 0/30)
+M68_A_2SPD_LATIN     |     0.58%  3.85%( 156)  0.86%( 8928) |  +0.20 (p=11/30)  |  +8.53% (p= 0/30)
+M68_B_CONT_LATIN     |     0.61%  1.28%( 156)  0.86%( 9057) |  +0.22 (p= 8/30)  |  +9.36% (p= 0/30)
+M70_SLOW_PARA_LAT    |     0.94%  7.69%( 195)  1.22%( 9015) |  +0.02 (p=16/30)  |  +6.92% (p= 0/30)
+CURRIER_B_ZL_CHAIN   |     1.54%  8.99%( 356)  8.22%(21336) |  +0.89 (p= 1/30)  |  +5.29% (p= 0/30)
+CURRIER_B_ZL         |     2.17%  2.79%( 537)  1.43%(11611) |  +2.85 (p= 0/30)  |  +8.38% (p= 0/30)
+CURRIER_B_IT         |     2.11%  2.67%( 487)  1.32%(10296) |  +3.41 (p= 0/30)  |  +8.36% (p= 0/30)

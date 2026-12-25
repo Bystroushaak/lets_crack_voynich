@@ -1,0 +1,27 @@
+=== M46: Per-folio / per-paragraph re-keyed wheels & strict within-unit F5_distinct (A!=B) ===
+Matched exact Currier B ZL geometry: 83 folios, 485 paragraphs
+Round-trip 100% PASS: RK1_FOLIO=485p, RK2_PARA=485p, RK2_PROC=485p, RK3_SYL=485p, RK4_4Q=485p
+
+--- TABLE: Global 5k vs Within-Folio vs Within-Para F5_distinct (A!=B, 100x matched shuffle) & Cross-Para Overlap ---
+Dataset            | Glob dTok    dTyp | Folio dTok     p    dTyp     p | Para dTok     p    dTyp     p | XPara15
+CURRIER_B_ZL_SURF  |    +4.09p  +1.41p |     +2.10p   0/100  +0.94p   0/100 |    +0.72p   0/100  +0.33p   0/100 |   11.5%
+CURRIER_B_IT_SURF  |    +4.23p  +1.61p |     +1.78p   0/100  +0.79p   0/100 |    +0.63p   0/100  +0.29p   0/100 |   11.8%
+CURRIER_B_ZL_COL   |    +1.14p  -0.21p |     +3.94p   0/100  +1.62p   0/100 |    +1.93p   0/100  +0.88p   0/100 |   31.1%
+CURRIER_B_IT_COL   |    +1.21p  -0.36p |     +3.87p   0/100  +1.53p   0/100 |    +2.11p   0/100  +0.97p   0/100 |   30.7%
+SHUF_B_PARA_NULL   |    -0.33p  -0.27p |     -0.02p  53/100  +0.03p  45/100 |    +0.06p  38/100  +0.04p  30/100 |   33.2%
+RAW_LAT_MED        |   +15.17p  +6.93p |     +7.05p   0/100  +3.28p   0/100 |    +2.78p   0/100  +1.34p   0/100 |   15.6%
+LAT_PROC_CORES     |   +14.60p  +6.30p |     +6.27p   0/100  +2.81p   0/100 |    +2.68p   0/100  +1.20p   0/100 |    7.7%
+ITA_PROC_CORES     |   +12.53p  +4.95p |     +6.64p   0/100  +3.08p   0/100 |    +2.57p   0/100  +1.26p   0/100 |    8.5%
+RAW_HEB_AST        |   +20.37p  +9.11p |    +10.42p   0/100  +4.87p   0/100 |    +5.21p   0/100  +2.49p   0/100 |    8.7%
+RK1_FOLIO_LAT      |    +8.39p  +3.84p |     +7.05p   0/100  +3.28p   0/100 |    +2.78p   0/100  +1.34p   0/100 |   15.6%
+RK2_PARA_LAT       |    +5.43p  +2.52p |     +3.17p   0/100  +1.53p   0/100 |    +2.78p   0/100  +1.34p   0/100 |    0.3%
+RK2_PARA_PROC      |    +3.49p  +1.58p |     +2.82p   0/100  +1.27p   0/100 |    +2.68p   0/100  +1.20p   0/100 |    0.2%
+RK3_PARA_SYL       |   +12.88p  +6.38p |     +8.85p   0/100  +4.26p   0/100 |    +8.46p   0/100  +4.07p   0/100 |    1.3%
+RK4_PARA_4Q_LAT    |    +9.58p  +4.40p |     +4.01p   0/100  +1.91p   0/100 |    +2.78p   0/100  +1.34p   0/100 |    0.3%
+
+--- TABLE 2: Forensics of Within-Para F5_distinct (RARE > top15 vs ALL) ---
+  CURRIER_B_ZL_COL   RARE(>top15) within-para: obs= 0.29% null= 0.17% exc=+0.12pp (  6/100, N=4860) | top: PCHedy+KALy(2), CHAL+KCHdy(2), KCHey+KCHedy(2), PCHedy+Kair(2), Kair+CHKl(2)
+  CURRIER_B_IT_COL   RARE(>top15) within-para: obs= 0.25% null= 0.15% exc=+0.09pp (  8/100, N=4836) | top: PCHedy+KALy(2), CHAL+KCHdy(2), KCHey+KCHedy(2), PCHedy+Kair(2), Kair+CHKl(2)
+  LAT_PROC_CORES     RARE(>top15) within-para: obs= 2.63% null= 0.11% exc=+2.51pp (  0/100, N=15951) | top: bectonice+dragm(19), ligni+aloes(8), aque+calide(7), agnus+castus(6), dragm+aque(6)
+  ITA_PROC_CORES     RARE(>top15) within-para: obs= 1.48% null= 0.10% exc=+1.38pp (  0/100, N=15068) | top: ha+uirt(6), acqua+rosata(6), altre+erbe(5), alcuna+uolta(4), caldo+secco(4)
+  RAW_HEB_AST        RARE(>top15) within-para: obs= 4.88% null= 0.21% exc=+4.68pp (  0/100, N=15646) | top: עבודת+כוכבימ(15), וכיוצא+בהנ(8), ואחר+ככ(8), משה+רבנו(6), לשונ+הרע(6)

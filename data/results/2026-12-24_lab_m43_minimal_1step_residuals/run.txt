@@ -1,0 +1,31 @@
+Astrolab M43: Minimal Reversible 1-Step Seam + Paragraph-Topic Machine vs Currier B
+  [ROUND-TRIP PASS] M43Minimal1StepTableMachine: 226/226 real Currier B lines (100%)
+
+=== M43_MINIMAL_1STEP (ZERO plaintext, 1-step seam + para topic) ===
+  TTR1k=0.357 | AA=1.16%  ABA=1.17% | h2=2.01 b | rig=0.817
+  [COL] dF5_tok=+2.22pp  dF5_typ=+0.96pp | dL1=-0.40pp  dL2=-0.22pp
+  I(M;E)=0.401 b | Para jump (BODY-DIFF)=+0.78pp
+  Seam E->P|f=+121.1 mbit | E->M|(f,P2!='')=-1.0(21/40) | E->E|(f,P2,M2)=+9.4(1/40)
+
+=== CURRIER B (ZL) ===
+  TTR1k=0.495 | AA=0.91%  ABA=1.20% | h2=2.01 b | rig=0.818
+  [COL] dF5_tok=+3.22pp  dF5_typ=+0.39pp | dL1=+0.46pp  dL2=+0.95pp
+  I(M;E)=0.397 b | Para jump (BODY-DIFF)=+0.84pp
+  Seam E->P|f=+141.8 mbit | E->M|(f,P2!='')=+26.6(0/40) | E->E|(f,P2,M2)=+25.8(0/40)
+
+=== CURRIER B (IT) ===
+  TTR1k=0.502 | AA=0.92%  ABA=1.12% | h2=2.01 b | rig=0.819
+  [COL] dF5_tok=+2.42pp  dF5_typ=+0.27pp | dL1=+0.40pp  dL2=+1.01pp
+  I(M;E)=0.376 b | Para jump (BODY-DIFF)=+0.76pp
+  Seam E->P|f=+149.3 mbit | E->M|(f,P2!='')=+27.4(0/40) | E->E|(f,P2,M2)=+20.3(0/40)
+
+=== RESIDUAL SUMMARY (Currier B minus M43_MINIMAL_1STEP) ===
+  TTR1k:              ZL +0.138 | IT +0.146
+  AA% (whole word):   ZL -0.25pp | IT -0.25pp
+  ABA% (whole word):  ZL +0.03pp | IT -0.04pp
+  dL1 (ME_col):       ZL +0.86pp | IT +0.80pp
+  dL2 (ME_col ABA):   ZL +1.18pp | IT +1.23pp
+  E->M|(f,P2!=''):    ZL +27.7 mbit | IT +28.4 mbit
+  E->E|(f,P2,M2):     ZL +16.4 mbit | IT +10.9 mbit
+
+Done in 10.85s.

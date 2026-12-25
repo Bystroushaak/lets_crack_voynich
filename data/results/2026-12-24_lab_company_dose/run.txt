@@ -1,0 +1,14 @@
+Whole words, pairs of rare words that meet again in paragraphs on different bifolios, rewired inside pages.
+  text                               words    different   rare    meet again   rewired              ratio    z       reach
+  Latin, 1 code word a word           18237     4358       1724      36715       28522.0 ±  740.3   1.287   +11.1     0/50
+  Latin, 2 code words a word          18237     5731       2023      30853       24996.6 ±  507.0   1.234   +11.6     0/50
+  Latin, 3 code words a word          18237     6601       2138      25424       21549.7 ±  445.7   1.180    +8.7     0/50
+  Latin, 5 code words a word          18237     7808       2178      21272       17927.3 ±  382.2   1.187    +8.8     0/50
+  Latin, 10 code words a word         18237     9392       2195      12779       11409.6 ±  293.9   1.120    +4.7     0/50
+  Italian, 1 code word a word         18237     3480       1301      65052       56147.0 ±  991.3   1.159    +9.0     0/50
+  Italian, 3 code words a word        18237     5213       1753      59067       52997.4 ±  845.2   1.115    +7.2     0/50
+  M66 without input, seed 6602        18237     2366        911     223335      218763.8 ± 2898.8   1.021    +1.6     4/50
+  M66 without input, seed 6603        18237     2343        903     238609      234992.9 ± 2673.0   1.015    +1.4     7/50
+  M66 without input, seed 6604        18237     2343        907     223801      220107.4 ± 1901.1   1.017    +1.9     1/50
+  Currier B, ZL                       18237     3476       1177     126866      123077.7 ± 1768.4   1.031    +2.1     2/120
+  Currier B, IT                       17891     3515       1201     106402      102947.9 ± 1486.1   1.034    +2.3     2/120

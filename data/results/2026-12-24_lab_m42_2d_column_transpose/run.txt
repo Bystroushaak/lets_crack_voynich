@@ -1,0 +1,48 @@
+Astrolab M42: Reversible 2D Columnar/Diagonal Transposition & In-Line Stride S=2..8
+
+=== PLANT_2D_COL (folded17 Latin, 100% RT on 485 ragged paras) ===
+  1. Vertical adjacent-line alignment `(r, c) -> (r+1, c+dc)` (interior cols, 100x within-para line-order shuffle):
+    dc=  0 (n=12885) | E->M: +183.1(  0/100) | M->M:  +13.0(  0/100) | E->P: +191.0(  0/100)
+    dc=  1 (n=11611) | E->M:   -1.1( 84/100) | M->M:   -0.3( 71/100) | E->P:   +0.8( 21/100)
+    dc= -1 (n=11867) | E->M:   +0.6( 20/100) | M->M:   -0.2( 57/100) | E->P:   +0.1( 44/100)
+    dc=rel (n=15019) | E->M:  +32.7(  0/100) | M->M:   +1.4(  1/100) | E->P:  +34.7(  0/100)
+  2. In-line stride `S = 2..8` (80x within-folio shuffle, excess mbit):
+    E_t->M_{t+S}: S=2: +0.6(10/80)  S=3: +0.5(16/80)  S=4: +0.8(11/80)  S=5: -0.9(66/80)  S=6: -0.2(49/80)  S=7: +2.1( 2/80)  S=8: +0.3(35/80)
+
+=== PLANT_2D_DIAG (folded17 Latin, 100% RT on 485 ragged paras) ===
+  1. Vertical adjacent-line alignment `(r, c) -> (r+1, c+dc)` (interior cols, 100x within-para line-order shuffle):
+    dc=  0 (n=12885) | E->M:   -0.3( 59/100) | M->M:   -0.1( 52/100) | E->P:   +0.5( 31/100)
+    dc=  1 (n=11611) | E->M: +175.9(  0/100) | M->M:  +14.2(  0/100) | E->P: +191.7(  0/100)
+    dc= -1 (n=11867) | E->M:   -2.3(100/100) | M->M:   -0.1( 57/100) | E->P:   -1.2( 86/100)
+    dc=rel (n=15019) | E->M:   +2.9(  0/100) | M->M:   -0.4( 82/100) | E->P:   +2.4(  0/100)
+  2. In-line stride `S = 2..8` (80x within-folio shuffle, excess mbit):
+    E_t->M_{t+S}: S=2: +1.1( 2/80)  S=3: +0.2(32/80)  S=4: +0.8( 9/80)  S=5: +1.9( 0/80)  S=6: +0.7(21/80)  S=7: -0.1(39/80)  S=8: +2.7( 3/80)
+
+=== PLANT_2D_STRIDE_4 (folded17 Latin, 100% RT on 485 ragged paras) ===
+  1. Vertical adjacent-line alignment `(r, c) -> (r+1, c+dc)` (interior cols, 100x within-para line-order shuffle):
+    dc=  0 (n=12885) | E->M:   -1.2( 97/100) | M->M:   -0.1( 60/100) | E->P:   -1.0( 87/100)
+    dc=  1 (n=11611) | E->M:   -0.1( 54/100) | M->M:   -0.8(100/100) | E->P:   -1.9( 98/100)
+    dc= -1 (n=11867) | E->M:   -0.8( 84/100) | M->M:   -0.1( 57/100) | E->P:   -1.5( 89/100)
+    dc=rel (n=15019) | E->M:   +0.5( 18/100) | M->M:   +0.3( 24/100) | E->P:   +1.0( 14/100)
+  2. In-line stride `S = 2..8` (80x within-folio shuffle, excess mbit):
+    E_t->M_{t+S}: S=2: -1.1(78/80)  S=3: +1.9( 2/80)  S=4:+188.6( 0/80)  S=5: -0.2(46/80)  S=6: +0.5(28/80)  S=7: +2.7( 2/80)  S=8: +7.7( 0/80)
+
+=== CURRIER B (ZL) ===
+  1. Vertical adjacent-line alignment `(r, c) -> (r+1, c+dc)` (interior cols, 100x within-para line-order shuffle):
+    dc=  0 (n=12885) | E->M:   +0.9( 24/100) | M->M:   +3.6(  0/100) | E->P:   -1.2( 78/100)
+    dc=  1 (n=11611) | E->M:   -1.7( 88/100) | M->M:   +4.3(  0/100) | E->P:   -3.0( 94/100)
+    dc= -1 (n=11867) | E->M:   +0.7( 31/100) | M->M:   -0.3( 62/100) | E->P:   -1.3( 74/100)
+    dc=rel (n=15019) | E->M:   -1.2( 84/100) | M->M:   +0.7( 23/100) | E->P:   +0.0( 43/100)
+  2. In-line stride `S = 2..8` (80x within-folio shuffle, excess mbit):
+    E_t->M_{t+S}: S=2: +5.0( 0/80)  S=3: +1.5( 9/80)  S=4: +1.4(10/80)  S=5: -0.4(51/80)  S=6: +3.3( 3/80)  S=7: +3.9( 5/80)  S=8: -1.1(50/80)
+
+=== CURRIER B (IT) ===
+  1. Vertical adjacent-line alignment `(r, c) -> (r+1, c+dc)` (interior cols, 100x within-para line-order shuffle):
+    dc=  0 (n=12605) | E->M:   +0.1( 44/100) | M->M:   +1.2( 12/100) | E->P:   -2.7( 92/100)
+    dc=  1 (n=11333) | E->M:   -0.5( 60/100) | M->M:   +4.5(  0/100) | E->P:   -0.8( 66/100)
+    dc= -1 (n=11601) | E->M:   +0.4( 33/100) | M->M:   +2.2(  4/100) | E->P:   -1.1( 71/100)
+    dc=rel (n=14602) | E->M:   -1.9( 97/100) | M->M:   +0.2( 41/100) | E->P:   -3.2( 96/100)
+  2. In-line stride `S = 2..8` (80x within-folio shuffle, excess mbit):
+    E_t->M_{t+S}: S=2: +4.5( 0/80)  S=3: +0.3(30/80)  S=4: +2.5( 3/80)  S=5: -0.5(51/80)  S=6: +2.6( 4/80)  S=7: +1.0(27/80)  S=8: +2.8(14/80)
+
+Done in 86.98s.

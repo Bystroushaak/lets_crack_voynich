@@ -1,0 +1,30 @@
+ring 1, first signs of its 51 items: v s s v a o o d s l m s o d f o r sh o s d y s y d o d d o p a r o d k v r o d q o o d o l sh d o k sh s
+ring 3, first signs of its 31 items: d o o sh o d o l o l d y a s y ch k ch x d v t sh t d  d a o d v
+ring 4, first signs of its 36 items: o v l r m a d  e f s y l k x l r  a o s y t l s d y d a t o sh o x s l
+
+zl: mean step between line starts one under the other; dealt: the items of the ring in another order, 300 deals; z below zero means shorter steps than the dealt rings.
+  ring  way        pairs on the ring   step     dealt rings      z       reach     both ways
+  1     forward     1201 ( 80%)         15.85    14.62 ± 0.69    +1.8   285/300    write(read(run)) == run on 420/420 runs
+  1     backward    1201 ( 80%)         15.65    14.68 ± 0.69    +1.4   277/300    write(read(run)) == run on 420/420 runs
+  3     forward      927 ( 61%)         11.85    10.58 ± 0.53    +2.4   293/300    write(read(run)) == run on 443/443 runs
+  3     backward     927 ( 61%)         11.71    10.51 ± 0.58    +2.1   288/300    write(read(run)) == run on 443/443 runs
+  4     forward      894 ( 59%)          8.70     9.59 ± 0.85    -1.0    44/300    write(read(run)) == run on 429/429 runs
+  4     backward     894 ( 59%)          8.20     9.59 ± 0.88    -1.6     6/300    write(read(run)) == run on 429/429 runs
+zl: planted walk on ring 1, forward (steps with a mean of 3 items):
+  strength 1.0         1509                 5.71     9.78 ± 0.68    -6.0     0/300
+  strength 0.3         1299                12.65    12.76 ± 0.65    -0.2   151/300
+  strength 0.1         1228                14.90    14.20 ± 0.66    +1.1   256/300
+
+it: mean step between line starts one under the other; dealt: the items of the ring in another order, 300 deals; z below zero means shorter steps than the dealt rings.
+  ring  way        pairs on the ring   step     dealt rings      z       reach     both ways
+  1     forward     1187 ( 80%)         15.99    14.89 ± 0.74    +1.5   273/300    write(read(run)) == run on 415/415 runs
+  1     backward    1187 ( 80%)         15.75    14.83 ± 0.70    +1.3   266/300    write(read(run)) == run on 415/415 runs
+  3     forward      902 ( 61%)         11.93    10.54 ± 0.53    +2.6   297/300    write(read(run)) == run on 437/437 runs
+  3     backward     902 ( 61%)         11.79    10.56 ± 0.54    +2.3   290/300    write(read(run)) == run on 437/437 runs
+  4     forward      872 ( 59%)          8.80     9.64 ± 0.89    -0.9    52/300    write(read(run)) == run on 426/426 runs
+  4     backward     872 ( 59%)          8.26     9.60 ± 0.81    -1.7     7/300    write(read(run)) == run on 426/426 runs
+it: planted walk on ring 1, forward (steps with a mean of 3 items):
+  strength 1.0         1490                 5.77     9.53 ± 0.59    -6.4     0/300
+  strength 0.3         1258                12.45    12.75 ± 0.62    -0.5   108/300
+  strength 0.1         1222                14.92    14.18 ± 0.62    +1.2   258/300
+

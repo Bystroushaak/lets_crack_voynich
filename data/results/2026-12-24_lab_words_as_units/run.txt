@@ -1,0 +1,24 @@
+Pairs of tokens of the same whole word in one paragraph on different lines; 60 deals for each null.
+  text                      words       null     lines 1+ apart: own, dealt, ratio, z, reach          lines 2+ apart: own, dealt, ratio, z, reach
+  Latin in the shape of B   rare words  page       1335    1049.9 ±  37.0  1.272    +7.7    0/60       946     823.3 ±  32.5  1.149    +3.8    0/60
+  Latin in the shape of B   all words   page       8494    7244.6 ± 142.6  1.172    +8.8    0/60      6057    5490.3 ± 136.6  1.103    +4.1    0/60
+  M66 without input         rare words  page       1362    1120.8 ±  32.2  1.215    +7.5    0/60      1082     876.1 ±  29.8  1.235    +6.9    0/60
+  M66 without input         all words   page       4755    4145.2 ±  67.4  1.147    +9.0    0/60      3706    3270.8 ±  62.3  1.133    +7.0    0/60
+  M66 without input         all words   pieces     4755    4741.1 ±  39.4  1.003    +0.4   18/60      3706    3701.9 ±  38.0  1.001    +0.1   29/60
+  M66 without input         the `pieces` ratio of the text with words dealt inside pages: lines 1+: text 0.998, dealt 0.999 ± 0.008, z -0.1; lines 2+: text 0.995, dealt 0.999 ± 0.006, z -0.6
+  B with words copied, 0.05  rare words  page       1724    1308.3 ±  36.2  1.318   +11.5    0/60      1214    1006.4 ±  36.4  1.206    +5.7    0/60
+  B with words copied, 0.05  all words   page       6794    5818.0 ±  92.0  1.168   +10.6    0/60      5111    4632.6 ±  92.0  1.103    +5.2    0/60
+  B with words copied, 0.05  all words   pieces     6794    6422.8 ±  48.8  1.058    +7.6    0/60      5111    4887.2 ±  43.8  1.046    +5.1    0/60
+  B with words copied, 0.05  the `pieces` ratio of the text with words dealt inside pages: lines 1+: text 1.059, dealt 1.063 ± 0.005, z -0.6; lines 2+: text 1.047, dealt 1.061 ± 0.009, z -1.7
+  B with words copied, 0.02  rare words  page       1396    1210.8 ±  34.5  1.153    +5.4    0/60      1025     930.6 ±  34.0  1.101    +2.8    0/60
+  B with words copied, 0.02  all words   page       6354    5743.7 ±  93.5  1.106    +6.5    0/60      4906    4578.3 ±  91.1  1.072    +3.6    0/60
+  B with words copied, 0.02  all words   pieces     6354    6079.8 ±  45.4  1.045    +6.0    0/60      4906    4738.1 ±  41.4  1.035    +4.1    0/60
+  B with words copied, 0.02  the `pieces` ratio of the text with words dealt inside pages: lines 1+: text 1.044, dealt 1.061 ± 0.007, z -2.4; lines 2+: text 1.034, dealt 1.062 ± 0.009, z -3.0
+  Currier B, ZL             rare words  page       1232    1137.9 ±  35.7  1.083    +2.6    0/60       927     875.9 ±  34.1  1.058    +1.5    5/60
+  Currier B, ZL             all words   page       6097    5632.8 ±  92.5  1.082    +5.0    0/60      4725    4496.6 ±  89.3  1.051    +2.6    1/60
+  Currier B, ZL             all words   pieces     6097    5842.3 ±  41.6  1.044    +6.1    0/60      4725    4576.6 ±  40.7  1.032    +3.6    0/60
+  Currier B, ZL             the `pieces` ratio of the text with words dealt inside pages: lines 1+: text 1.044, dealt 1.059 ± 0.007, z -2.1; lines 2+: text 1.033, dealt 1.057 ± 0.009, z -2.8
+  Currier B, IT             rare words  page       1119    1039.1 ±  34.0  1.077    +2.4    1/60       836     803.9 ±  34.0  1.040    +0.9   10/60
+  Currier B, IT             all words   page       5862    5362.1 ± 101.3  1.093    +4.9    0/60      4530    4260.8 ±  89.8  1.063    +3.0    0/60
+  Currier B, IT             all words   pieces     5862    5622.8 ±  40.6  1.043    +5.9    0/60      4530    4386.9 ±  42.4  1.033    +3.4    0/60
+  Currier B, IT             the `pieces` ratio of the text with words dealt inside pages: lines 1+: text 1.041, dealt 1.045 ± 0.008, z -0.5; lines 2+: text 1.031, dealt 1.047 ± 0.008, z -1.8

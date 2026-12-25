@@ -1,0 +1,130 @@
+A zl: window: write(read(line)) == line on 1281/1281 lines; 845 of 9254 words read as RETURN (9.13%)
+A zl: discs: write(read(line)) == line on 1281/1281 lines; 501 of 9254 words read as RETURN (5.41%)
+A zl: skip: write(read(line)) == line on 1281/1281 lines; 416 of 9254 words read as RETURN (4.50%)
+A zl, kinds `one kind`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        5411   -0.05 ( -0.2)           +0.54 ± 0.32     n/a              +2.98   +7.7     +0.39   -0.5     +1.81   +4.0     +0.44   -0.3
+  2 apart, other kind between                          0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  2 apart, same kind between                        4215   +0.39 ( +1.2)           +0.08 ± 0.29    +1.1              +0.12   +0.2     +2.79   +9.2     +1.34   +4.3     +2.69   +8.9
+  3-5 apart, only other kinds between                  0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  3-5 apart, one of the same kind between              0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  3-5 apart, more of the same kind between          6980   +0.30 ( +1.1)           +0.11 ± 0.18    +1.0              -0.11   -1.3     +0.01   -0.6     -0.02   -0.8     +0.07   -0.2
+  over the line break, next word of its kind           0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  over the line break, one of its kind between         0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  over the line break, more of its kind between     8871   -0.32 ( -1.5)           -0.02 ± 0.26    -1.2              -0.19   -0.7     -0.17   -0.6     -0.17   -0.6     -0.11   -0.4
+  2-5 apart, next word of its kind                     0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  2-5 apart, one word of its kind between           4215   +0.39 ( +1.2)           +0.08 ± 0.29    +1.1              +0.12   +0.2     +2.79   +9.2     +1.34   +4.3     +2.69   +8.9
+
+A zl: discs: write(read(line)) == line on 1281/1281 lines; 814 of 9254 words read as RETURN (8.80%)
+A zl: skip: write(read(line)) == line on 1281/1281 lines; 508 of 9254 words read as RETURN (5.49%)
+A zl, kinds `bench or not`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        2824   +0.46 ( +0.8)           +0.94 ± 0.69     n/a              +2.92   +2.9     +0.74   -0.3     +3.12   +3.1     +0.64   -0.4
+  2 apart, other kind between                       1054   +1.28 ( +1.5)           +0.38 ± 1.02    +0.9              +2.78   +2.4     +0.42   +0.0     +2.57   +2.1     +0.27   -0.1
+  2 apart, same kind between                        1212   -0.37 ( -0.5)           -0.35 ± 1.09    -0.0              -0.37   -0.0     +1.99   +2.1     +1.87   +2.0     +1.84   +2.0
+  3-5 apart, only other kinds between                514   +1.92 ( +1.2)           +0.69 ± 1.27    +1.0              +3.08   +1.9     +0.39   -0.2     +0.24   -0.4     +0.60   -0.1
+  3-5 apart, one of the same kind between           1377   +0.58 ( +0.6)           +0.31 ± 0.71    +0.4              +0.17   -0.2     +2.76   +3.5     -0.02   -0.5     +2.76   +3.5
+  3-5 apart, more of the same kind between          1889   -0.36 ( -0.5)           -0.07 ± 0.47    -0.6              -0.20   -0.3     -0.28   -0.4     -0.31   -0.5     -0.19   -0.2
+  over the line break, next word of its kind         344   +1.08 ( +0.5)           +0.35 ± 1.53    +0.5              +0.42   +0.0     +0.52   +0.1     +0.14   -0.1     +0.04   -0.2
+  over the line break, one of its kind between      1167   -1.40 ( -1.7)           +0.13 ± 0.48    -3.2              -0.14   -0.6     -0.09   -0.5     -0.15   -0.6     +2.73   +5.4
+  over the line break, more of its kind between     3258   -0.69 ( -1.4)           -0.17 ± 0.66    -0.8              -0.60   -0.6     -0.29   -0.2     -0.51   -0.5     -0.25   -0.1
+  2-5 apart, next word of its kind                  1568   +1.49 ( +2.0)           +0.49 ± 0.70    +1.4              +2.90   +3.4     +0.41   -0.1     +1.77   +1.8     +0.39   -0.1
+  2-5 apart, one word of its kind between           2589   +0.14 ( +0.2)           +0.01 ± 0.65    +0.2              -0.07   -0.1     +2.40   +3.7     +0.89   +1.4     +2.34   +3.6
+
+A zl: discs: write(read(line)) == line on 1281/1281 lines; 816 of 9254 words read as RETURN (8.82%)
+A zl: skip: write(read(line)) == line on 1281/1281 lines; 481 of 9254 words read as RETURN (5.20%)
+A zl, kinds `gallows or not`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        3030   -0.24 ( -0.5)           +0.80 ± 0.60     n/a              +2.89   +3.5     +0.67   -0.2     +2.67   +3.1     +0.46   -0.6
+  2 apart, other kind between                        956   +2.29 ( +2.2)           +0.70 ± 0.92    +1.7              +2.83   +2.3     +0.43   -0.3     +2.82   +2.3     +0.39   -0.3
+  2 apart, same kind between                        1441   -1.12 ( -1.3)           -0.31 ± 0.69    -1.2              -0.31   -0.0     +2.13   +3.5     +1.86   +3.2     +1.95   +3.3
+  3-5 apart, only other kinds between                437   +0.07 ( +0.0)           +0.16 ± 1.58    -0.1              +2.56   +1.5     +0.05   -0.1     +0.06   -0.1     +0.34   +0.1
+  3-5 apart, one of the same kind between           1240   -0.99 ( -1.3)           +0.15 ± 0.55    -2.1              -0.03   -0.3     +2.49   +4.2     -0.05   -0.4     +2.69   +4.6
+  3-5 apart, more of the same kind between          2247   +0.99 ( +2.0)           +0.33 ± 0.45    +1.5              +0.03   -0.7     +0.18   -0.3     +0.15   -0.4     +0.18   -0.3
+  over the line break, next word of its kind         313   +2.07 ( +1.3)           +0.25 ± 2.04    +0.9              +0.18   -0.0     +0.13   -0.1     +0.03   -0.1     +0.26   +0.0
+  over the line break, one of its kind between      1027   -2.36 ( -3.1)           +0.45 ± 0.97    -2.9              +0.28   -0.2     +0.33   -0.1     +0.24   -0.2     +2.69   +2.3
+  over the line break, more of its kind between     3757   -0.78 ( -1.8)           -0.23 ± 0.55    -1.0              -0.39   -0.3     -0.40   -0.3     -0.42   -0.4     -0.36   -0.2
+  2-5 apart, next word of its kind                  1393   +1.59 ( +2.1)           +0.51 ± 0.78    +1.4              +2.73   +2.8     +0.29   -0.3     +1.88   +1.8     +0.37   -0.2
+  2-5 apart, one word of its kind between           2681   -1.06 ( -1.7)           -0.09 ± 0.51    -1.9              -0.18   -0.2     +2.30   +4.7     +1.01   +2.1     +2.30   +4.7
+
+A zl: discs: write(read(line)) == line on 1281/1281 lines; 1070 of 9254 words read as RETURN (11.56%)
+A zl: skip: write(read(line)) == line on 1281/1281 lines; 497 of 9254 words read as RETURN (5.37%)
+A zl, kinds `four classes`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        1675   -0.02 ( -0.0)           +0.65 ± 1.18     n/a              +2.16   +1.3     +0.52   -0.1     +3.47   +2.4     +0.08   -0.5
+  2 apart, other kind between                        880   +1.50 ( +1.3)           -0.49 ± 1.12    +1.8              +1.40   +1.7     -0.63   -0.1     +2.57   +2.7     -0.79   -0.3
+  2 apart, same kind between                         451   -1.23 ( -0.8)           +0.21 ± 2.01    -0.7              +0.19   -0.0     +1.98   +0.9     +3.46   +1.6     +1.98   +0.9
+  3-5 apart, only other kinds between                723   +1.30 ( +1.3)           +0.19 ± 1.33    +0.8              +1.96   +1.3     +0.12   -0.0     -0.33   -0.4     -0.35   -0.4
+  3-5 apart, one of the same kind between            928   -0.00 ( -0.0)           +0.78 ± 0.92    -0.9              +0.44   -0.4     +2.68   +2.1     +0.25   -0.6     +2.70   +2.1
+  3-5 apart, more of the same kind between           537   +1.08 ( +0.7)           +0.21 ± 1.07    +0.8              +0.43   +0.2     +0.54   +0.3     +0.26   +0.0     +0.02   -0.2
+  over the line break, next word of its kind         690   -0.73 ( -0.5)           +0.25 ± 1.72    -0.6              +0.29   +0.0     -0.05   -0.2     -0.08   -0.2     +0.04   -0.1
+  over the line break, one of its kind between      1068   -1.78 ( -1.5)           -0.33 ± 0.97    -1.5              -0.37   -0.0     -0.27   +0.1     -0.55   -0.2     +1.75   +2.1
+  over the line break, more of its kind between     1082   -1.64 ( -1.5)           -0.46 ± 1.42    -0.8              -0.73   -0.2     -0.56   -0.1     -0.75   -0.2     -0.32   +0.1
+  2-5 apart, next word of its kind                  1603   +1.41 ( +2.0)           -0.19 ± 0.81    +2.0              +1.65   +2.3     -0.29   -0.1     +1.26   +1.8     -0.60   -0.5
+  2-5 apart, one word of its kind between           1379   -0.40 ( -0.4)           +0.59 ± 1.02    -1.0              +0.35   -0.2     +2.45   +1.8     +1.40   +0.8     +2.46   +1.8
+
+A it: window: write(read(line)) == line on 1270/1270 lines; 810 of 9035 words read as RETURN (8.97%)
+A it: discs: write(read(line)) == line on 1270/1270 lines; 501 of 9035 words read as RETURN (5.55%)
+A it: skip: write(read(line)) == line on 1270/1270 lines; 381 of 9035 words read as RETURN (4.22%)
+A it, kinds `one kind`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        5225   -0.22 ( -0.6)           +0.33 ± 0.41     n/a              +2.88   +6.2     +0.27   -0.1     +1.60   +3.1     +0.18   -0.4
+  2 apart, other kind between                          0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  2 apart, same kind between                        4038   -0.04 ( -0.1)           +0.30 ± 0.30    -1.1              +0.22   -0.3     +2.92   +8.7     +1.56   +4.2     +3.02   +9.1
+  3-5 apart, only other kinds between                  0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  3-5 apart, one of the same kind between              0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  3-5 apart, more of the same kind between          6557   -0.04 ( -0.2)           -0.11 ± 0.27    +0.3              -0.17   -0.2     -0.11   -0.0     -0.21   -0.4     -0.15   -0.2
+  over the line break, next word of its kind           0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  over the line break, one of its kind between         0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  over the line break, more of its kind between     8699   -0.13 ( -0.5)           -0.03 ± 0.20    -0.5              -0.20   -0.9     -0.13   -0.5     -0.14   -0.6     -0.07   -0.2
+  2-5 apart, next word of its kind                     0   +0.00 ( +0.0)           +0.00 ± 0.00     n/a              +0.00   +0.0     +0.00   +0.0     +0.00   +0.0     +0.00   +0.0
+  2-5 apart, one word of its kind between           4038   -0.04 ( -0.1)           +0.30 ± 0.30    -1.1              +0.22   -0.3     +2.92   +8.7     +1.56   +4.2     +3.02   +9.1
+
+A it: discs: write(read(line)) == line on 1270/1270 lines; 786 of 9035 words read as RETURN (8.70%)
+A it: skip: write(read(line)) == line on 1270/1270 lines; 456 of 9035 words read as RETURN (5.05%)
+A it, kinds `bench or not`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        2747   +0.22 ( +0.4)           +0.49 ± 0.78     n/a              +2.49   +2.6     +0.34   -0.2     +2.58   +2.7     +0.26   -0.3
+  2 apart, other kind between                       1012   +0.73 ( +1.0)           +0.84 ± 0.98    -0.1              +3.03   +2.2     +0.51   -0.3     +3.13   +2.3     +0.44   -0.4
+  2 apart, same kind between                        1180   -0.92 ( -1.0)           -0.28 ± 0.90    -0.7              -0.23   +0.1     +2.35   +2.9     +1.97   +2.5     +1.88   +2.4
+  3-5 apart, only other kinds between                473   +0.74 ( +0.6)           +0.70 ± 1.71    +0.0              +2.83   +1.3     +0.67   -0.0     +0.30   -0.2     +0.64   -0.0
+  3-5 apart, one of the same kind between           1284   -0.09 ( -0.1)           -0.06 ± 0.98    -0.0              -0.10   -0.0     +2.44   +2.6     -0.38   -0.3     +2.33   +2.5
+  3-5 apart, more of the same kind between          1786   -0.61 ( -0.9)           -0.67 ± 0.59    +0.1              -0.87   -0.3     -0.88   -0.4     -0.67   +0.0     -0.63   +0.1
+  over the line break, next word of its kind         341   +1.66 ( +0.9)           +0.22 ± 1.82    +0.8              -0.11   -0.2     +0.51   +0.2     +0.23   +0.0     +0.63   +0.2
+  over the line break, one of its kind between      1140   -0.91 ( -1.1)           +0.10 ± 0.72    -1.4              +0.04   -0.1     +0.13   +0.0     -0.18   -0.4     +2.45   +3.3
+  over the line break, more of its kind between     3245   -0.29 ( -0.5)           -0.13 ± 0.52    -0.3              -0.32   -0.4     -0.22   -0.2     -0.29   -0.3     -0.20   -0.1
+  2-5 apart, next word of its kind                  1485   +0.74 ( +1.3)           +0.79 ± 0.94    -0.1              +2.96   +2.3     +0.56   -0.2     +2.18   +1.5     +0.51   -0.3
+  2-5 apart, one word of its kind between           2464   -0.48 ( -0.9)           -0.17 ± 0.60    -0.5              -0.16   +0.0     +2.40   +4.3     +0.76   +1.5     +2.12   +3.8
+
+A it: discs: write(read(line)) == line on 1270/1270 lines; 776 of 9035 words read as RETURN (8.59%)
+A it: skip: write(read(line)) == line on 1270/1270 lines; 443 of 9035 words read as RETURN (4.90%)
+A it, kinds `gallows or not`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        2932   -0.56 ( -1.1)           +0.27 ± 0.64     n/a              +2.37   +3.3     -0.08   -0.5     +2.18   +3.0     -0.00   -0.4
+  2 apart, other kind between                        907   +0.88 ( +1.0)           +1.38 ± 1.08    -0.5              +3.17   +1.7     +1.00   -0.4     +3.36   +1.8     +1.00   -0.3
+  2 apart, same kind between                        1378   -1.55 ( -1.8)           -0.21 ± 0.60    -2.2              -0.46   -0.4     +2.24   +4.1     +1.99   +3.7     +2.12   +3.9
+  3-5 apart, only other kinds between                418   -1.63 ( -1.2)           +0.52 ± 1.83    -1.2              +2.80   +1.2     +0.77   +0.1     -0.01   -0.3     +0.47   -0.0
+  3-5 apart, one of the same kind between           1170   -0.78 ( -0.9)           -0.16 ± 0.83    -0.8              -0.22   -0.1     +2.15   +2.8     -0.39   -0.3     +1.88   +2.5
+  3-5 apart, more of the same kind between          2079   +0.40 ( +0.8)           -0.22 ± 0.42    +1.5              -0.50   -0.7     -0.47   -0.6     -0.51   -0.7     -0.26   -0.1
+  over the line break, next word of its kind         305   +0.89 ( +0.5)           +0.61 ± 2.19    +0.1              -0.05   -0.3     +0.70   +0.0     +0.37   -0.1     +0.40   -0.1
+  over the line break, one of its kind between       993   -0.75 ( -0.7)           +0.21 ± 0.76    -1.3              +0.09   -0.2     +0.20   -0.0     +0.01   -0.3     +2.76   +3.3
+  over the line break, more of its kind between     3664   -0.74 ( -1.6)           -0.21 ± 0.39    -1.4              -0.31   -0.3     -0.32   -0.3     -0.31   -0.3     -0.40   -0.5
+  2-5 apart, next word of its kind                  1325   +0.09 ( +0.1)           +1.08 ± 0.96    -1.0              +3.04   +2.0     +0.91   -0.2     +2.24   +1.2     +0.81   -0.3
+  2-5 apart, one word of its kind between           2548   -1.20 ( -2.1)           -0.18 ± 0.58    -1.8              -0.35   -0.3     +2.20   +4.1     +0.94   +1.9     +2.02   +3.8
+
+A it: discs: write(read(line)) == line on 1270/1270 lines; 1009 of 9035 words read as RETURN (11.17%)
+A it: skip: write(read(line)) == line on 1270/1270 lines; 453 of 9035 words read as RETURN (5.01%)
+A it, kinds `four classes`: same core with another ending, points of share above the deal among inner places of the same kind in the paragraph; chain: mean ± spread of 16; z: to the chains.
+  between the two words                            pairs   manuscript (z of deals)   chain of words     z       planted: discs   z       skip    z       window   z       skip over lines   z
+  next to it                                        1628   -0.60 ( -0.9)           -0.25 ± 1.01     n/a              +1.34   +1.6     -0.40   -0.2     +2.85   +3.1     -0.65   -0.4
+  2 apart, other kind between                        859   -0.39 ( -0.3)           +0.01 ± 0.89    -0.4              +1.61   +1.8     -0.16   -0.2     +3.30   +3.7     -0.37   -0.4
+  2 apart, same kind between                         443   -1.21 ( -0.8)           +0.12 ± 1.49    -0.9              -0.10   -0.2     +2.38   +1.5     +2.82   +1.8     +1.35   +0.8
+  3-5 apart, only other kinds between                664   +0.28 ( +0.2)           +0.18 ± 1.34    +0.1              +1.99   +1.4     -0.11   -0.2     -0.09   -0.2     -0.02   -0.1
+  3-5 apart, one of the same kind between            874   +0.07 ( +0.1)           -0.08 ± 1.36    +0.1              -0.48   -0.3     +1.55   +1.2     -0.55   -0.3     +1.75   +1.3
+  3-5 apart, more of the same kind between           523   +1.09 ( +0.7)           -1.16 ± 1.55    +1.5              -0.97   +0.1     -0.77   +0.3     -1.29   -0.1     -1.25   -0.1
+  over the line break, next word of its kind         658   +0.68 ( +0.4)           +0.35 ± 1.69    +0.2              +0.12   -0.1     +0.34   -0.0     +0.03   -0.2     +0.18   -0.1
+  over the line break, one of its kind between      1047   -1.90 ( -1.7)           -0.00 ± 1.05    -1.8              -0.17   -0.2     +0.05   +0.1     -0.10   -0.1     +1.68   +1.6
+  over the line break, more of its kind between     1109   -1.20 ( -1.1)           -0.43 ± 0.79    -1.0              -0.54   -0.1     -0.62   -0.2     -0.66   -0.3     -0.82   -0.5
+  2-5 apart, next word of its kind                  1523   -0.10 ( -0.1)           +0.08 ± 0.63    -0.3              +1.78   +2.7     -0.13   -0.3     +1.82   +2.7     -0.21   -0.5
+  2-5 apart, one word of its kind between           1317   -0.36 ( -0.5)           -0.01 ± 1.22    -0.3              -0.35   -0.3     +1.83   +1.5     +0.67   +0.6     +1.62   +1.3
+
