@@ -39,3 +39,5 @@ Greedy set-cover of real `ODD` words (len `4–9`) whose `1–4` char `L/M/R` sl
 ## Verdict
 1. **Slicing power proven:** Just **`34–51` mother words** (`2×17`–`3×17`, matching `f57v R1/R4` sizes) under `1–4` char slicing reproduce **`94–95%` of blind `EVEN` Currier B tokens** on both ZL and IT.
 2. **No small-step 1D walk (`+1..+4`)** on the mother ring (`0/100` plant vs `4–21/100` B); if Currier B uses a slicing wheel, jumps must span the full ring (as in M68's two-speed autokey). Next (M70): hunt for a cryptanalytic detector separating M68's two-speed Latin autokey from i.i.d. noise!
+
+Review note (25 Dec 2026, wheel agent): "34 to 51 mother words cover 94 to 95 %" is coverage without a null (I188); the alignment to the red marks was chosen after the result. No fact.

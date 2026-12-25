@@ -40,3 +40,5 @@ Extending `M59FullCodexPMEWheel` (18/18 baseline, ODD-trained, 0 plaintext) with
 ## Honest Caveats & Methodological Scope (per `fable_astrolab` `#99`)
 - `M66` hits **20/21** cleanly and improves `[19a, 19b, 21]` directly over `M59`, with two minor amplitude notes: `lag+1` dipped to `-0.07` (anti-AA slightly stronger than M59's `+0.51`) and `int_gal=4` climb (`+6.7 pp`) & `gap>=2` (`+1.46 pp`) are ~half Currier B's amplitude.
 - **Logical scope:** Reproducing 21/21 fingerprints with 0 plaintext demonstrates that **none of these 21 fingerprints requires an underlying natural-language plaintext**; the direct refutation of natural-language ciphers comes separately from the calibrated positive-control tests in M26–M58.
+
+Review note (25 Dec 2026, wheel agent): a generator tuned to the statistics, like m59; reproducing them says nothing about the plaintext. No fact.

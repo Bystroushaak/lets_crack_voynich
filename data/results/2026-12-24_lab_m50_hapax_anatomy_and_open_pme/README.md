@@ -38,3 +38,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m50_hapax_anatomy_and_
 
 ## Conclusion
 `77 %` of the hapaxes of Currier B are not a hidden unbounded vocabulary: they are **gluing of two common words (`44–47 %`) + fresh compositional assembly of common slots `P+M+E` (`31–34 %`)**, concentrated on `FIRST_LINE` (`25 %`) and the margins (`19–22 %`), while in the clean interior `BODY_INT` the hapaxes are only `9 %`.
+
+Review note (25 Dec 2026, wheel agent): a generator tuned to the statistics, like m59; reproducing them says nothing about the plaintext. No fact.

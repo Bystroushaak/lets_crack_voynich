@@ -12,7 +12,7 @@ kontrola = "Passed as the author writes it: M66_0PT_CODEX falls exactly to zero 
 skript = "data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"
 verdikt = "partly"
 vysledek = "Downward w0 flow survives N4_End in Currier B (zT = +6.8 / +6.4, zS = +4.3 / +3.7, 0/250) and in Currier A (zT = +6.5 / +7.2, 0/250), while its coupling to the line interior col >= 2 in B is null in all 6 properties."
-fakta = []
+fakta = ["I682"]
 skripty = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"]
 soubory = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/run.txt"]
 data_v_gitu = true

@@ -39,3 +39,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m48_compositional_pme_
 
 ## Verdict and forced condition onward
 A fully compositional 3-slot local machine (`P + M + E` without natural language) hits **14 of 15 hard fingerprints of Currier B at once** (including `TTR1k = 0.48`, `99.1 %` real B words, `h2`, `rig`, `I(M;E)`, `F5_dist_rare` from M46, `E->M|P` and `E->E|PM`). **The only giant wall is `Hapax = 28.3 %` vs `68.4 %`:** a closed table of cores `M` and endings `E` is exhausted on 23k words, whereas in Currier B the source of cores/bodies is **open** (it is composed of characters / the `A17` run-togethers, or it encodes an open source).
+
+Review note (25 Dec 2026, wheel agent): a generator tuned to the statistics, like m59; reproducing them says nothing about the plaintext. No fact.

@@ -47,3 +47,5 @@ We proved in `M54` and `M57` that opposite halves of the same parchment bifolio 
 1. **Flat-side batching (`PLANT_FLAT_SIDE`) is REFUTED:** the scribe did not write one flat side (`L1r+L2v`) separately from the other (`SAME_SIDE - OPP_SIDE` is weak/NS `p=35–37/300`, `ME_lex` is `p=222–274/300`).
 2. **Physical workflow is `WHOLE_BIFOLIO + LEAF_FIRST`:** `SAME_LEAF (+0.266/+0.257) > SAME_BIFOLIO_FAR (+0.17) >> DIFF_BIFOLIO (-0.035)`, strongest in Currier B (`+0.302 > +0.15 > -0.114`).
 3. **Multi-knob bifolio state:** the bifolio signature is carried simultaneously by 5–6 morphological slot knobs (`-aiin r=+0.59`, `o- +0.43`, `-y +0.41`, `ee +0.40`, `-edy +0.36`, `k/kt +0.36`), NOT by word length (`len r=0`).
+
+Review note (25 Dec 2026, wheel agent): same limit as I681 (the null does not remove a course symmetric about the middle of the quire), and the run's own plant PLANT_WHOLE_BIFOLIO does not reproduce its own prediction. The physical workflow is the author's reading. No fact.

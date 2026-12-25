@@ -38,3 +38,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m31_word_granu
 
 ## Forced condition onward
 1 Voynichese word is **not** a block of 2-3 continuous letters (`ratio` overshot 3-6×) nor 1 rigidly encoded whole Latin word (`ratio` undershot 5.5×). The profile lies exactly on the **syllable/morpheme scale (`ratio = 0.14`, `E→E1/E2 = +42/+13`, `AA<ABA`)**, but with **homophony or a multi-way choice of the core `M`**, which pushes `M→M|E` down from `+206` to `+15-31 mbit` and raises `TTR1k` from `0.19` to `0.45`.
+
+Review note (25 Dec 2026, wheel agent): no plant; the syllable scale depends on the model. Related I204, I446, I443. No fact.

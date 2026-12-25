@@ -41,3 +41,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m44_lag2_aba_mechanism
 3. `70–80 %` of the excess is made of **altered forms (`mut_only`: different `P` or `B1`)** — the peak `lag +2 > lag +1` arises from the combination of the 2-word window of rare-body echoes and the suppression of the literal `AA` (`exact_w` at `lag +1` only `+0.12` vs `+0.42` at `lag +2`).
 
 Review note (25 Dec 2026, wheel agent): m47 corrects m45 (the drop across a line end was a margin artefact, zero after matching). Untested objection: I646 says the peak two words apart comes from alternation of words with and without `qo-`; nobody has taken that out of 'the same core two words apart'. No fact.
+
+Review note (25 Dec 2026): echo_chain_check answers the objection above: the same core with another end two words apart stays above a one-step chain (+1.29 vs +0.52 +- 0.21; inner words z +2.4 and +3.1), not in A; thin and not recounted. See I646.

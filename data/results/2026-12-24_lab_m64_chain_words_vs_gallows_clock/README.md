@@ -12,7 +12,7 @@ kontrola = "PLANT_CHAIN_PLUS_CLOCK (M64ChainPlusClockWheel, 100% RT on 22,921 wo
 skript = "data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"
 verdikt = "partly"
 vysledek = "end_edy, ee refill, gap=1 stickiness and ~60% of the raw ee drop are Berkson artifacts of the 1-step seam, while three signals survive at 0/30 on ZL and IT against both chains: int_gal=4 t climb +15.48/+15.32 vs +3.32/+3.11, PREF qo- ee BERK -3.94/-3.91 vs -1.02/-0.86, STICK t gap>=2 +3.06/+2.31 vs -2.66/-1.90."
-fakta = []
+fakta = ["I680"]
 skripty = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"]
 soubory = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/run.txt"]
 data_v_gitu = true
@@ -46,3 +46,5 @@ How much of M62's within-line gallows clocks (`t/(k+t)`, `has_ee`, `end_edy`), `
 ## Verdict & Next Forced Constraint
 1. **Full agreement with `fable_astrolab` `#94/#95`:** `end_edy`, `ee` refill (`bO`), `gap=1` adjacent stickiness, and ~60% of raw `ee` drop are **100% Berkson collider artifacts of the 1-step seam** (`w_t -> w_{t+1}`).
 2. **THREE genuine beyond-1-step within-line signals survive `0/30` on ZL+IT against BOTH `chain_word` & `chain_grp(I,H)` + Berkson `+next_gal` control:** (a) **`k → t` within-line drift** (`int_gal=4 +15.4 pp` vs `+3.2`, `BERK +2.58`, `PREF o- +4.40/+3.66`), (b) **residual `qo-` `ee` decay** (`PREF qo- ee BERK -3.94/-3.91` vs `-1.02/-0.86`), and (c) **across-gap `t→t / k→k` memory (`gap >= 2`)** (`+3.06/+2.31` vs `-2.66/-1.90`, `0/30`).
+
+Review note (25 Dec 2026, wheel agent, own recount): largely right against I680 as first written; the growth of `ee` with other words is the seam, the fall of `ee` about half; the growth of `t` is not. I680 corrected.

@@ -38,3 +38,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m45_rare_echo_crosslin
 Both the 2-word window of rare-body echoes and the 1-character twins (`edit_dist == 1`) are **purely within-line** (they reset at the line end just like the `E1` seam). And at `lag +1` the body splits: the ending `E` holds inertia (`+1.2 pp`), while the core `M` alternates at `lag +1` and returns at `lag +2` (`+1.2–1.3 pp`).
 
 Review note (25 Dec 2026, wheel agent): m47 finds the drop across a line end here to be a margin artefact, zero after matching. Untested objection: I646 (alternation of words with and without `qo-`) has not been taken out of the echo. No fact.
+
+Review note (25 Dec 2026): see echo_chain_check and I646 for the check against alternation of classes.

@@ -37,3 +37,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m43_minimal_1step_resi
 
 ## Verdict and compass onward
 The 1-step seam plus the paragraph vocabulary alone, without natural language, explain `h2`, the rigidity `A3`, `I(M; E)`, the paragraph jump and the low `dF5_typ ≈ 0`. **The clean residuals that a 1-step table automaton does NOT produce** are exactly four: (1) **`E->M|(f, P2!='') = +28 mbit`**, (2) **`dL2 (ABA on ME_col) = +1.20 pp`** (opposite sign), (3) **`E->E|(f, P2, M2) = +11..+16 mbit`** and (4) **simultaneously high `TTR1k = 0.50` with paragraph clustering `+0.8 pp`**.
+
+Review note (25 Dec 2026, wheel agent): a generator tuned to the statistics, like m59; reproducing them says nothing about the plaintext. No fact.
