@@ -1,0 +1,107 @@
+Astrolab M29 (Task 04): Reverse Synthesis of 1D Seam Ring & Bench Rotation vs Gate
+
+=== PLANT_RING_SEAM (true 12-slot ring + relative bench rot) (train=10500, test=10500, R=12) ===
+  [E_t -> P_{t+1} blind holdout, mbit/word above UNIGRAM (3.6292 b)]:
+    RANK1_GATE  (1D gate, no ring):  +332.63 mbit  ( 62.3% of FREE_BIGRAM)
+    RING_COSINE (1-param short step):+503.93 mbit  ( 94.4% of FREE_BIGRAM)
+    RING_1D     (R=12 shared K):    +512.18 mbit  ( 95.9% of FREE_BIGRAM)
+    RANK2_GATE  (2D table, no ring): +527.62 mbit  ( 98.8% of FREE_BIGRAM)
+    FREE_BIGRAM (upper bound):       +534.06 mbit  (100.0%)
+    RING_1D - RANK1_GATE:            +179.55 mbit | RING_1D - RANK2_GATE: -15.44 mbit
+  [Adding B_t in {NONE,CH,SH,CXH} on top of RING_1D, extra mbit/word]:
+    RING + H_ROT  (fixed +delta_B):  +317.02 mbit  shifts={'NONE': 0, 'CH': 11, 'SH': 9, 'CXH': 3}
+    RING + H_GATE (abs prefix bias): +102.81 mbit
+    FREE(E,B) - FREE(E):             +607.55 mbit
+  [Weighted PMI SVD energy top-4]:   s1=46.8%  s2=29.8%  s3=18.4%  s4=1.7%
+
+=== PLANT_GATE_SEAM (true rank-1 gate + abs bench pull) (train=10500, test=10500, R=12) ===
+  [E_t -> P_{t+1} blind holdout, mbit/word above UNIGRAM (3.5784 b)]:
+    RANK1_GATE  (1D gate, no ring):  +133.76 mbit  (106.9% of FREE_BIGRAM)
+    RING_COSINE (1-param short step):+118.33 mbit  ( 94.6% of FREE_BIGRAM)
+    RING_1D     (R=12 shared K):    +132.01 mbit  (105.5% of FREE_BIGRAM)
+    RANK2_GATE  (2D table, no ring): +133.77 mbit  (106.9% of FREE_BIGRAM)
+    FREE_BIGRAM (upper bound):       +125.12 mbit  (100.0%)
+    RING_1D - RANK1_GATE:             -1.75 mbit | RING_1D - RANK2_GATE:  -1.76 mbit
+  [Adding B_t in {NONE,CH,SH,CXH} on top of RING_1D, extra mbit/word]:
+    RING + H_ROT  (fixed +delta_B):   +0.00 mbit  shifts={'NONE': 0, 'CH': 0, 'SH': 0, 'CXH': 0}
+    RING + H_GATE (abs prefix bias): +17.91 mbit
+    FREE(E,B) - FREE(E):             -14.30 mbit
+  [Weighted PMI SVD energy top-4]:   s1=90.6%  s2=5.2%  s3=0.9%  s4=0.8%
+
+[CALIBRATION PASS] Both PLANT_RING_SEAM and PLANT_GATE_SEAM cleanly separated!
+
+=== CURRIER B (ZL, ODD->EVEN) (train=11057, test=9639, R=12) ===
+  [E_t -> P_{t+1} blind holdout, mbit/word above UNIGRAM (3.0959 b)]:
+    RANK1_GATE  (1D gate, no ring):  +143.57 mbit  ( 67.7% of FREE_BIGRAM)
+    RING_COSINE (1-param short step):+127.87 mbit  ( 60.3% of FREE_BIGRAM)
+    RING_1D     (R=12 shared K):    +183.29 mbit  ( 86.4% of FREE_BIGRAM)
+    RANK2_GATE  (2D table, no ring): +185.25 mbit  ( 87.3% of FREE_BIGRAM)
+    FREE_BIGRAM (upper bound):       +212.17 mbit  (100.0%)
+    RING_1D - RANK1_GATE:            +39.73 mbit | RING_1D - RANK2_GATE:  -1.95 mbit
+  [Adding B_t in {NONE,CH,SH,CXH} on top of RING_1D, extra mbit/word]:
+    RING + H_ROT  (fixed +delta_B):   +0.00 mbit  shifts={'NONE': 0, 'CH': 0, 'SH': 0, 'CXH': 0}
+    RING + H_GATE (abs prefix bias): +24.82 mbit
+    FREE(E,B) - FREE(E):              +9.42 mbit
+  [Weighted PMI SVD energy top-4]:   s1=61.7%  s2=18.2%  s3=7.6%  s4=6.8%
+
+=== CURRIER B (IT, ODD->EVEN) (train=10855, test=9489, R=12) ===
+  [E_t -> P_{t+1} blind holdout, mbit/word above UNIGRAM (3.0802 b)]:
+    RANK1_GATE  (1D gate, no ring):  +140.95 mbit  ( 72.0% of FREE_BIGRAM)
+    RING_COSINE (1-param short step):+134.29 mbit  ( 68.6% of FREE_BIGRAM)
+    RING_1D     (R=12 shared K):    +173.06 mbit  ( 88.4% of FREE_BIGRAM)
+    RANK2_GATE  (2D table, no ring): +169.88 mbit  ( 86.8% of FREE_BIGRAM)
+    FREE_BIGRAM (upper bound):       +195.82 mbit  (100.0%)
+    RING_1D - RANK1_GATE:            +32.11 mbit | RING_1D - RANK2_GATE:  +3.17 mbit
+  [Adding B_t in {NONE,CH,SH,CXH} on top of RING_1D, extra mbit/word]:
+    RING + H_ROT  (fixed +delta_B):   +0.00 mbit  shifts={'NONE': 0, 'CH': 0, 'SH': 0, 'CXH': 0}
+    RING + H_GATE (abs prefix bias): +25.24 mbit
+    FREE(E,B) - FREE(E):              +6.55 mbit
+  [Weighted PMI SVD energy top-4]:   s1=64.9%  s2=16.3%  s3=6.6%  s4=6.0%
+
+=== CURRIER B (ZL, ODD->EVEN, R=17) (train=11057, test=9639, R=17) ===
+  [E_t -> P_{t+1} blind holdout, mbit/word above UNIGRAM (3.0959 b)]:
+    RANK1_GATE  (1D gate, no ring):  +143.57 mbit  ( 67.7% of FREE_BIGRAM)
+    RING_COSINE (1-param short step):+134.25 mbit  ( 63.3% of FREE_BIGRAM)
+    RING_1D     (R=17 shared K):    +190.06 mbit  ( 89.6% of FREE_BIGRAM)
+    RANK2_GATE  (2D table, no ring): +185.25 mbit  ( 87.3% of FREE_BIGRAM)
+    FREE_BIGRAM (upper bound):       +212.17 mbit  (100.0%)
+    RING_1D - RANK1_GATE:            +46.49 mbit | RING_1D - RANK2_GATE:  +4.81 mbit
+  [Adding B_t in {NONE,CH,SH,CXH} on top of RING_1D, extra mbit/word]:
+    RING + H_ROT  (fixed +delta_B):   +0.00 mbit  shifts={'NONE': 0, 'CH': 0, 'SH': 0, 'CXH': 0}
+    RING + H_GATE (abs prefix bias): +23.25 mbit
+    FREE(E,B) - FREE(E):              +9.42 mbit
+  [Weighted PMI SVD energy top-4]:   s1=61.7%  s2=18.2%  s3=7.6%  s4=6.8%
+
+--- Reconstructed 12-slot ring (Currier B ZL R=12) ---
+  slot  0 | K(Delta= 0)=+0.32 | E: -                          | P: l
+  slot  1 | K(Delta= 1)=+1.13 | E: -edy, -ey                  | P: d, t, pf
+  slot  2 | K(Delta= 2)=-0.09 | E: -y                         | P: q
+  slot  3 | K(Delta= 3)=-0.11 | E: -dy                        | P: -
+  slot  4 | K(Delta= 4)=-0.29 | E: -                          | P: -
+  slot  5 | K(Delta= 5)=-0.32 | E: -                          | P: -
+  slot  6 | K(Delta= 6)=-0.46 | E: -                          | P: o, y, cXh
+  slot  7 | K(Delta= 7)=-0.38 | E: -aiin, -ain, -in, -am      | P: sh
+  slot  8 | K(Delta= 8)=-0.46 | E: -ar, -or, -r, -s           | P: ch
+  slot  9 | K(Delta= 9)=-0.16 | E: -ol, -al, -l               | P: oth
+  slot 10 | K(Delta=10)=+0.30 | E: -                          | P: k
+  slot 11 | K(Delta=11)=+0.51 | E: -oth                       | P: s
+
+=== ROUND-TRIP VERIFICATION (M29SeamRingWheel) ===
+  Synthetic (spaced):    100/100 streams (100%)
+  Synthetic (spaceless): 100/100 streams (100%)
+  Anchor f66r_clean:     33/33 lines (100%)
+  Anchor f85r1_clean:    35/35 lines (100%)
+
+  Anchor f66r.51 steps (Delta mod 12):
+    sair(d=11)  shekey(d=11)  qokeedar(d=1)  okal(d=10)  okedy(d=9)  qokeedy(d=1)  qokal(d=1)  okedy(d=9)  qokshd(d=1)
+
+=== PER-ENDING BENCH DIRECTION (ZL full) ===
+  -edy   | NONE: q=34.3% o=21.3% (n=1698) | CH: q=40.3% o=16.6% (n=1242) | SH: q=51.5% o=18.1% (n=740) | CXH: q=29.3% o=24.4% (n=82)
+  -dy    | NONE: q=24.5% o=22.2% (n=424) | CH: q=28.0% o=21.1% (n=597) | SH: q=36.0% o=18.0% (n=189) | CXH: q=26.5% o=23.5% (n=68)
+  -ey    | NONE: q=27.4% o=20.6% (n=1065) | CH: q=31.2% o=17.0% (n=849) | SH: q=44.6% o=17.2% (n=489) | CXH: q=21.8% o=32.3% (n=124)
+  -ol    | NONE: q= 5.7% o=20.6% (n=1017) | CH: q=14.3% o=19.7% (n=314) | SH: q=34.9% o=16.0% (n=175)
+  -aiin  | NONE: q= 5.8% o=36.1% (n=1907) | CH: q=10.2% o=31.6% (n=196) | SH: q=21.1% o=24.6% (n=57)
+  -ar    | NONE: q= 4.7% o=30.9% (n=1351) | CH: q= 9.1% o=32.1% (n=274) | SH: q=13.4% o=28.9% (n=97)
+  -al    | NONE: q= 5.6% o=23.6% (n=925) | CH: q=13.2% o=24.3% (n=189) | SH: q=27.9% o=16.2% (n=68)
+
+Done in 2.72s.

@@ -1,0 +1,24 @@
+=== M67 (F1+F2): 100%-RT Two-Speed Rotating Slicing Wheel (1-4 char) vs Cipher Killers ===
+Loaded medieval Latin stream: 90000 folded17 chars (Egerton747 + Trotula + De Balneis)
+  RT 100% PASS: M67_A_F57V_2SPD_1CH  (23084/23084 words decoded identically)
+  RT 100% PASS: M67_B_BSLC_ROW_1CH   (23084/23084 words decoded identically)
+  RT 100% PASS: M67_C_AUTO_FOL_1CH   (23084/23084 words decoded identically)
+  RT 100% PASS: M67_D_AUTO_FOL_2CH   (23084/23084 words decoded identically)
+
+--- TABLE 1: Surface, Seam Asymmetry & Repetition ---
+Corpus               |  len TTR1k  Hap%   h2 RealB |  E->P  P->E |  AA% ABA%
+M67_A_F57V_2SPD_1CH  | 5.64 0.753  10.7 2.52  13.6 |   6.5   5.0 | 0.00 0.00
+M67_B_BSLC_ROW_1CH   | 5.81 0.810  26.8 2.38  11.4 | 418.6   9.5 | 0.00 0.00
+M67_C_AUTO_FOL_1CH   | 5.84 0.848  28.2 2.39  11.5 | 426.0  15.8 | 0.03 0.19
+M67_D_AUTO_FOL_2CH   | 5.83 0.898  34.5 2.39  11.7 | 400.0   4.7 | 0.08 0.01
+CURRIER_B_ZL         | 5.09 0.494  67.9 2.00 100.0 |  77.6  12.7 | 0.92 1.16
+CURRIER_B_IT         | 5.16 0.502  67.1 2.00  96.6 |  76.3  12.2 | 0.92 1.08
+
+--- TABLE 2: ALL 4 CIPHER KILLERS (ParaF5_rare, ODD->EVEN PPMI-SVD, LineStart Lock, SamePhase P=2..6) ---
+Corpus               | ParaF5_rare (p/30)  | SVD|sm (p/25)     SVD_sk1 | dF5(0->1) vs (3->4)  | MaxSamePh (P)
+M67_A_F57V_2SPD_1CH  |  +0.33pp (p= 0/30)  | +1637.9 (p= 0/25)  +1476.9 | +52.89 vs +53.19    | +38.27pp (P=6)
+M67_B_BSLC_ROW_1CH   |  +0.26pp (p= 0/30)  | +1690.3 (p= 0/25)  +1221.0 | +52.32 vs +51.25    | +35.46pp (P=6)
+M67_C_AUTO_FOL_1CH   |  +0.22pp (p= 0/30)  | +755.6 (p= 0/25)   +326.8 | +58.91 vs  +7.67    |  +1.85pp (P=4)
+M67_D_AUTO_FOL_2CH   |  +0.03pp (p= 0/30)  |   +5.9 (p=10/25)    +29.6 |  +4.26 vs  +0.58    |  +0.33pp (P=5)
+CURRIER_B_ZL         |  +0.09pp (p= 3/30)  |  +32.0 (p= 0/25)    +17.3 |  +4.62 vs  +4.71    |  +0.73pp (P=4)
+CURRIER_B_IT         |  +0.01pp (p=12/30)  |  +18.2 (p= 0/25)    +11.3 |  +5.65 vs  +4.35    |  +0.39pp (P=2)

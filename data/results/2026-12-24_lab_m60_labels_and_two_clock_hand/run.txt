@@ -1,0 +1,34 @@
+=== M60: Manuscript LABELS Audit & Two-Clock Decomposition of k->t / ee ===
+
+--- PART 1: LABELS vs FIRST_LINE vs BODY_INT (ZL & IT) ---
+  [ZL]
+    LABELS_ALL (len>=2): N= 1075 len=5.60 qo= 0.9% o=56.5% bench=24.9% p/f=11.6% -y=42.8% -ey= 4.0% -aiin= 6.6% in_prose=57.5%
+    LABELS_B   (len>=2): N=  289 len=5.45 qo= 2.8% o=57.8% bench=24.9% p/f=15.2% -y=47.1% -ey= 2.1% -aiin= 8.0% in_prose=64.0%
+    FIRST_LINE_B (int) : N= 3908 len=5.44 qo=20.6% o=24.0% bench=44.5% p/f=17.9% -y=48.1% -ey= 9.7% -aiin=12.9% in_prose=100.0%
+    BODY_INT_B   (int) : N=14382 len=4.98 qo=18.9% o=23.2% bench=37.3% p/f= 1.2% -y=46.0% -ey=13.0% -aiin=16.9% in_prose=100.0%
+    LABELS M58 breakdown (N=1075): IN_KNOWN_PROSE=531(49.4%), GLUED_2=364(33.9%), KNOWN_PME=31(2.9%), EDIT1_M=72(6.7%), ALIEN=77(7.2%)
+    P18 Same-Folio Match (31 pages, 200x within-section shuf): [COL] obs=0.97% vs null=0.85% (p=3/200) | [RAW] obs=0.13% vs null=0.10% (p=0/200)
+  [IT]
+    LABELS_ALL (len>=2): N=  942 len=5.47 qo= 1.0% o=54.8% bench=23.6% p/f= 9.0% -y=41.0% -ey= 3.6% -aiin= 6.3% in_prose=58.0%
+    LABELS_B   (len>=2): N=  145 len=5.18 qo= 4.8% o=52.4% bench=20.0% p/f= 2.8% -y=44.8% -ey= 1.4% -aiin= 5.5% in_prose=66.9%
+    FIRST_LINE_B (int) : N= 3924 len=5.50 qo=20.6% o=24.3% bench=44.8% p/f=17.9% -y=48.9% -ey=10.0% -aiin=12.9% in_prose=100.0%
+    BODY_INT_B   (int) : N=14025 len=5.07 qo=19.3% o=23.6% bench=37.9% p/f= 1.2% -y=46.6% -ey=13.2% -aiin=17.3% in_prose=100.0%
+    LABELS M58 breakdown (N=942): IN_KNOWN_PROSE=471(50.0%), GLUED_2=303(32.2%), KNOWN_PME=37(3.9%), EDIT1_M=67(7.1%), ALIEN=64(6.8%)
+    P18 Same-Folio Match (29 pages, 200x within-section shuf): [COL] obs=1.03% vs null=0.93% (p=7/200) | [RAW] obs=0.15% vs null=0.12% (p=2/200)
+
+--- PART 2: Forensic Decomposition of k->t & ee Slopes (w2..w_{-3}, L>=7, within (folio, L)) ---
+  [ZL] N=6559 clean k/t interior words | 1D slopes: t/(k+t)=+1.94pp/w, ee=-1.12pp/w
+    Two-clock OLS t/(k+t): b_gal=+3.23pp (z=+8.87) | b_oth=+0.32pp (z=+0.79)
+    Two-clock OLS has_ee : b_gal=-2.00pp (z=-6.23) | b_oth=+0.02pp (z=+0.06)
+    By prefix family (N, mean t%, slope_t, slope_ee): qo-(n=2136:24.1%,dt=+1.28,dee=-1.12) | o-(n=1798:49.8%,dt=+2.39,dee=-1.23) | bare(n=665:32.3%,dt=+0.51,dee=-1.15) | cXh(n=509:36.1%,dt=+1.94,dee=+0.22) | other(n=1451:22.1%,dt=+0.81,dee=-1.06)
+    By section (N, slope_t, slope_ee): B(n=1577:dt=+1.37,dee=-0.47) | S(n=3379:dt=+2.25,dee=-1.71) | H(n=957:dt=+1.53,dee=-0.04) | T(n=573:dt=+1.93,dee=-0.31)
+    By hand    (N, slope_t, slope_ee): H2(n=2741:dt=+1.43,dee=-0.60) | H3(n=3420:dt=+2.29,dee=-1.62) | H5(n=280:dt=+1.10,dee=+0.98)
+  [IT] N=6556 clean k/t interior words | 1D slopes: t/(k+t)=+1.87pp/w, ee=-0.98pp/w
+    Two-clock OLS t/(k+t): b_gal=+3.18pp (z=+8.68) | b_oth=+0.10pp (z=+0.25)
+    Two-clock OLS has_ee : b_gal=-1.71pp (z=-5.33) | b_oth=-0.03pp (z=-0.09)
+    By prefix family (N, mean t%, slope_t, slope_ee): qo-(n=2143:24.0%,dt=+1.18,dee=-1.46) | o-(n=1802:49.7%,dt=+2.24,dee=-1.16) | bare(n=601:33.1%,dt=+0.67,dee=-0.77) | cXh(n=528:35.8%,dt=+3.41,dee=+0.29) | other(n=1482:22.1%,dt=+0.51,dee=-1.15)
+    By section (N, slope_t, slope_ee): B(n=1596:dt=+1.25,dee=-0.68) | S(n=3363:dt=+2.16,dee=-1.42) | H(n=952:dt=+1.55,dee=+0.05) | T(n=574:dt=+1.98,dee=-0.27)
+    By hand    (N, slope_t, slope_ee): H2(n=2747:dt=+1.30,dee=-0.66) | H3(n=3415:dt=+2.14,dee=-1.28) | H5(n=282:dt=+2.19,dee=+0.75)
+
+--- PART 3: Reversible M60TwoClockHandWheel Verification ---
+  Round-trip 100% PASS (2000/2000 lines) | recovered OLS t/(k+t): b_gal=+3.06pp, b_oth=+2.67pp | has_ee: b_gal=-5.03pp, b_oth=+2.25pp

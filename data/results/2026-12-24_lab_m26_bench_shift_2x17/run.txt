@@ -1,0 +1,163 @@
+
+======================================================================
+M26 RUN [ZL_B]
+======================================================================
+
+=== PART 1: END-MATCHED FORENSICS OF `SH` vs `CH` vs `CXH` vs `NONE` ON `w_{t+1}` & `w_{t+2}` [ZL_B] ===
+  Within-line pairs N=20696: SH=2472, CH=5000, CXH=875, NONE=12349
+
+  1A. Next word `w_{t+1}` features, strictly matched on `(folio, exact_E_t)` (500x):
+    -- SH vs CH --
+      P: q-       : SH  38.6% vs CH  24.3% (+14.3p, p_ge=  0, p_le=500) <--
+      P: o-       : SH  18.6% vs CH  21.0% ( -2.4p, p_ge=482, p_le= 18)
+      P: bench    : SH  18.0% vs CH  20.0% ( -2.0p, p_ge=366, p_le=134)
+      P: d-       : SH   4.3% vs CH   6.6% ( -2.3p, p_ge=500, p_le=  0) <--
+      M: k-core   : SH  31.9% vs CH  26.3% ( +5.6p, p_ge=  0, p_le=500) <--
+      M: t-core   : SH  13.3% vs CH  11.4% ( +1.8p, p_ge= 24, p_le=481)
+      M: sh       : SH  14.3% vs CH   8.4% ( +5.8p, p_ge=  0, p_le=500) <--
+      M: ch       : SH  20.5% vs CH  25.2% ( -4.8p, p_ge=476, p_le= 29)
+      E: -edy/-dy : SH  28.8% vs CH  23.7% ( +5.2p, p_ge=  0, p_le=500) <--
+      E: -aiin    : SH  15.5% vs CH  16.4% ( -0.9p, p_ge=229, p_le=293)
+      E: -ol/ar   : SH  22.6% vs CH  24.5% ( -1.9p, p_ge=472, p_le= 30)
+    -- SH vs NONE --
+      P: q-       : SH  38.6% vs NONE  12.1% (+26.5p, p_ge=  0, p_le=500) <--
+      P: o-       : SH  18.6% vs NONE  25.9% ( -7.2p, p_ge=459, p_le= 41)
+      P: bench    : SH  18.0% vs NONE  30.4% (-12.4p, p_ge=500, p_le=  0) <--
+      P: d-       : SH   4.3% vs NONE   5.2% ( -0.9p, p_ge=500, p_le=  0) <--
+      M: k-core   : SH  31.9% vs NONE  21.2% (+10.7p, p_ge=  0, p_le=500) <--
+      M: t-core   : SH  13.3% vs NONE  11.1% ( +2.2p, p_ge=105, p_le=395)
+      M: sh       : SH  14.3% vs NONE  12.6% ( +1.6p, p_ge= 12, p_le=490)
+      M: ch       : SH  20.5% vs NONE  23.6% ( -3.1p, p_ge=492, p_le= 12)
+      E: -edy/-dy : SH  28.8% vs NONE  23.8% ( +5.1p, p_ge= 14, p_le=486)
+      E: -aiin    : SH  15.5% vs NONE  15.0% ( +0.5p, p_ge=260, p_le=240)
+      E: -ol/ar   : SH  22.6% vs NONE  24.4% ( -1.8p, p_ge=225, p_le=293)
+    -- CXH vs CH --
+      P: q-       : CXH  22.7% vs CH  24.3% ( -1.5p, p_ge=470, p_le= 37)
+      P: o-       : CXH  25.9% vs CH  21.0% ( +4.9p, p_ge=  0, p_le=500) <--
+      P: bench    : CXH  19.4% vs CH  20.0% ( -0.6p, p_ge= 19, p_le=489)
+      P: d-       : CXH   9.5% vs CH   6.6% ( +2.9p, p_ge=188, p_le=338)
+      M: k-core   : CXH  27.2% vs CH  26.3% ( +0.9p, p_ge=308, p_le=217)
+      M: t-core   : CXH  12.8% vs CH  11.4% ( +1.4p, p_ge=112, p_le=388)
+      M: sh       : CXH   8.7% vs CH   8.4% ( +0.2p, p_ge=274, p_le=261)
+      M: ch       : CXH  23.5% vs CH  25.2% ( -1.7p, p_ge= 25, p_le=475)
+      E: -edy/-dy : CXH  21.1% vs CH  23.7% ( -2.5p, p_ge=486, p_le= 18)
+      E: -aiin    : CXH  14.7% vs CH  16.4% ( -1.7p, p_ge=428, p_le= 91)
+      E: -ol/ar   : CXH  28.7% vs CH  24.5% ( +4.2p, p_ge= 12, p_le=488)
+
+  1B. Next word `M_{t+1}` and `E_{t+1}` CONDITIONED ON `(folio, exact_E_t, P_{t+1})` (SH vs CH, 500x):
+    cond(E_t, P_t+1) M: k-core   : SH  31.9% vs CH  26.3% ( +5.6p, p_ge=354, p_le=169)
+    cond(E_t, P_t+1) M: t-core   : SH  13.3% vs CH  11.4% ( +1.8p, p_ge=308, p_le=218)
+    cond(E_t, P_t+1) M: sh       : SH  14.3% vs CH   8.4% ( +5.8p, p_ge=  0, p_le=500) <--
+    cond(E_t, P_t+1) M: ch       : SH  20.5% vs CH  25.2% ( -4.8p, p_ge=467, p_le= 42)
+    cond(E_t, P_t+1) M: ee       : SH  17.2% vs CH  14.2% ( +3.0p, p_ge=158, p_le=356)
+    cond(E_t, P_t+1) E: -edy/-dy : SH  28.8% vs CH  23.7% ( +5.2p, p_ge=  2, p_le=499) <--
+    cond(E_t, P_t+1) E: -aiin    : SH  15.5% vs CH  16.4% ( -0.9p, p_ge= 63, p_le=449)
+    cond(E_t, P_t+1) E: -ol/ar   : SH  22.6% vs CH  24.5% ( -1.9p, p_ge=448, p_le= 63)
+
+  1C. LAG +2 SPRING-BACK CHECK (`SH` vs `CH` at `t`, `w_{t+1}` has no `sh` -> `w_{t+2}`, matched on `(folio, E_{t+1})`):
+    lag+2 P: q-        (N_sh=1940): SH  16.8% vs CH  16.0% ( +0.8p, p_ge=156, p_le=357)
+    lag+2 M: sh        (N_sh=1940): SH  15.9% vs CH   9.0% ( +6.8p, p_ge=  0, p_le=500)
+    lag+2 E: -edy/-dy  (N_sh=1940): SH  27.9% vs CH  23.8% ( +4.1p, p_ge= 20, p_le=480)
+
+  1D. Exact ending breakdown `w_t ends X -> w_{t+1} starts q-` (SH vs CH vs CXH vs NONE):
+    -edy  : SH:51.9%(621) | CH:39.7%(1135) | CXH:28.4%(81) | NONE:28.8%(810)
+    -dy   : SH:36.0%(189) | CH:28.0%(597) | CXH:26.5%(68) | NONE:24.5%(424)
+    -ey   : SH:44.3%(332) | CH:32.9%(587) | CXH:22.6%(115) | NONE:25.3%(229)
+    -ol   : SH:34.9%(175) | CH:14.3%(314) | CXH: 0.0%(16) | NONE: 5.7%(1017)
+    -aiin : SH:21.1%(57) | CH:10.2%(196) | CXH:n=7 | NONE: 5.8%(1907)
+    -ar   : SH:13.4%(97) | CH: 9.1%(274) | CXH: 0.0%(11) | NONE: 4.7%(1351)
+
+=== PART 2: CALIBRATED REVERSIBLE `2x17` 1-WORD SHIFT WHEEL (BLIND ODD->EVEN) [ZL_B] ===
+  Clean anchor round-trip PASS: f66r 33/33 lines, f85r1 35/35 lines (100% lossless)
+  [WHOLE_WORD (2x17)] A&B overlap= 8/17 | ALL cov: shift2x17=22.20% vs s17=21.72% vs end2x17=24.87% vs s34=31.62%
+      after `sh` (N=1254): shift2x17=26.40% vs s17=22.73% vs end2x17=24.80% | CE gain over E_t: ALL= -5.13 mbit/w, on_sh=-35.57 mbit/w
+  [PREFIX P   (2x17)] A&B overlap=12/17 | ALL cov: shift2x17=100.00% vs s17=100.00% vs end2x17=99.98% vs s34=100.00%
+      after `sh` (N=1254): shift2x17=100.00% vs s17=100.00% vs end2x17=100.00% | CE gain over E_t: ALL= -2.34 mbit/w, on_sh=-14.23 mbit/w
+  [ME TAIL    (2x17)] A&B overlap=11/17 | ALL cov: shift2x17=32.52% vs s17=32.42% vs end2x17=34.14% vs s34=45.55%
+      after `sh` (N=1254): shift2x17=36.60% vs s17=35.81% vs end2x17=36.92% | CE gain over E_t: ALL=-11.09 mbit/w, on_sh=-66.42 mbit/w
+
+  CALIBRATION CONTROLS (WHOLE_WORD 2x17, blind ODD->EVEN, Zipf-skewed cleartext):
+    PLANT_2DISC_1WORD: overlap= 0/17 | shift2x17=100.00% vs s17=79.02% vs s34=100.00% | on_sh: 100.00% vs s17 61.23% | CE gain ALL=+385.70, on_sh=+546.12 mbit/w
+    PLANT_NO_SHIFT   : overlap=16/17 | shift2x17=86.08% vs s17=86.31% vs s34=100.00% | on_sh: 86.49% vs s17 86.49% | CE gain ALL= -3.74, on_sh= -2.72 mbit/w
+
+======================================================================
+M26 RUN [IT_B]
+======================================================================
+
+=== PART 1: END-MATCHED FORENSICS OF `SH` vs `CH` vs `CXH` vs `NONE` ON `w_{t+1}` & `w_{t+2}` [IT_B] ===
+  Within-line pairs N=20344: SH=2472, CH=4982, CXH=887, NONE=12003
+
+  1A. Next word `w_{t+1}` features, strictly matched on `(folio, exact_E_t)` (500x):
+    -- SH vs CH --
+      P: q-       : SH  38.6% vs CH  24.1% (+14.5p, p_ge=  0, p_le=500) <--
+      P: o-       : SH  19.2% vs CH  21.0% ( -1.8p, p_ge=482, p_le= 21)
+      P: bench    : SH  17.8% vs CH  20.4% ( -2.6p, p_ge=423, p_le= 84)
+      P: d-       : SH   4.2% vs CH   6.6% ( -2.4p, p_ge=500, p_le=  0) <--
+      M: k-core   : SH  32.2% vs CH  26.4% ( +5.9p, p_ge=  0, p_le=500) <--
+      M: t-core   : SH  13.3% vs CH  11.6% ( +1.7p, p_ge= 30, p_le=470)
+      M: sh       : SH  13.9% vs CH   8.6% ( +5.3p, p_ge=  0, p_le=500) <--
+      M: ch       : SH  20.7% vs CH  25.7% ( -5.1p, p_ge=469, p_le= 42)
+      E: -edy/-dy : SH  28.8% vs CH  24.0% ( +4.8p, p_ge=  1, p_le=499) <--
+      E: -aiin    : SH  15.9% vs CH  16.8% ( -0.9p, p_ge=305, p_le=204)
+      E: -ol/ar   : SH  23.3% vs CH  24.9% ( -1.6p, p_ge=427, p_le= 82)
+    -- SH vs NONE --
+      P: q-       : SH  38.6% vs NONE  12.4% (+26.1p, p_ge=  0, p_le=500) <--
+      P: o-       : SH  19.2% vs NONE  26.3% ( -7.1p, p_ge=468, p_le= 34)
+      P: bench    : SH  17.8% vs NONE  30.8% (-13.0p, p_ge=500, p_le=  0) <--
+      P: d-       : SH   4.2% vs NONE   5.4% ( -1.2p, p_ge=500, p_le=  0) <--
+      M: k-core   : SH  32.2% vs NONE  21.5% (+10.7p, p_ge=  0, p_le=500) <--
+      M: t-core   : SH  13.3% vs NONE  11.3% ( +2.0p, p_ge= 86, p_le=425)
+      M: sh       : SH  13.9% vs NONE  13.0% ( +0.9p, p_ge= 34, p_le=466)
+      M: ch       : SH  20.7% vs NONE  23.7% ( -3.1p, p_ge=455, p_le= 45)
+      E: -edy/-dy : SH  28.8% vs NONE  24.3% ( +4.5p, p_ge= 20, p_le=481)
+      E: -aiin    : SH  15.9% vs NONE  15.1% ( +0.8p, p_ge=272, p_le=243)
+      E: -ol/ar   : SH  23.3% vs NONE  25.1% ( -1.8p, p_ge=181, p_le=319)
+    -- CXH vs CH --
+      P: q-       : CXH  22.9% vs CH  24.1% ( -1.2p, p_ge=417, p_le= 83)
+      P: o-       : CXH  26.2% vs CH  21.0% ( +5.2p, p_ge=  0, p_le=500) <--
+      P: bench    : CXH  19.4% vs CH  20.4% ( -1.0p, p_ge= 24, p_le=476)
+      P: d-       : CXH   9.5% vs CH   6.6% ( +2.8p, p_ge=225, p_le=306)
+      M: k-core   : CXH  27.7% vs CH  26.4% ( +1.4p, p_ge=129, p_le=371)
+      M: t-core   : CXH  12.9% vs CH  11.6% ( +1.2p, p_ge=187, p_le=313)
+      M: sh       : CXH   8.1% vs CH   8.6% ( -0.5p, p_ge=286, p_le=214)
+      M: ch       : CXH  23.8% vs CH  25.7% ( -1.9p, p_ge= 51, p_le=460)
+      E: -edy/-dy : CXH  21.5% vs CH  24.0% ( -2.4p, p_ge=475, p_le= 32)
+      E: -aiin    : CXH  16.9% vs CH  16.8% ( +0.1p, p_ge=188, p_le=312)
+      E: -ol/ar   : CXH  27.7% vs CH  24.9% ( +2.8p, p_ge= 70, p_le=430)
+
+  1B. Next word `M_{t+1}` and `E_{t+1}` CONDITIONED ON `(folio, exact_E_t, P_{t+1})` (SH vs CH, 500x):
+    cond(E_t, P_t+1) M: k-core   : SH  32.2% vs CH  26.4% ( +5.9p, p_ge=394, p_le=118)
+    cond(E_t, P_t+1) M: t-core   : SH  13.3% vs CH  11.6% ( +1.7p, p_ge=316, p_le=184)
+    cond(E_t, P_t+1) M: sh       : SH  13.9% vs CH   8.6% ( +5.3p, p_ge=  0, p_le=500) <--
+    cond(E_t, P_t+1) M: ch       : SH  20.7% vs CH  25.7% ( -5.1p, p_ge=445, p_le= 63)
+    cond(E_t, P_t+1) M: ee       : SH  17.0% vs CH  14.3% ( +2.7p, p_ge=258, p_le=257)
+    cond(E_t, P_t+1) E: -edy/-dy : SH  28.8% vs CH  24.0% ( +4.8p, p_ge=  1, p_le=499) <--
+    cond(E_t, P_t+1) E: -aiin    : SH  15.9% vs CH  16.8% ( -0.9p, p_ge= 64, p_le=440)
+    cond(E_t, P_t+1) E: -ol/ar   : SH  23.3% vs CH  24.9% ( -1.6p, p_ge=422, p_le= 86)
+
+  1C. LAG +2 SPRING-BACK CHECK (`SH` vs `CH` at `t`, `w_{t+1}` has no `sh` -> `w_{t+2}`, matched on `(folio, E_{t+1})`):
+    lag+2 P: q-        (N_sh=1950): SH  16.9% vs CH  16.1% ( +0.8p, p_ge=170, p_le=350)
+    lag+2 M: sh        (N_sh=1950): SH  16.5% vs CH   9.3% ( +7.2p, p_ge=  0, p_le=500)
+    lag+2 E: -edy/-dy  (N_sh=1950): SH  28.1% vs CH  24.4% ( +3.6p, p_ge= 46, p_le=462)
+
+  1D. Exact ending breakdown `w_t ends X -> w_{t+1} starts q-` (SH vs CH vs CXH vs NONE):
+    -edy  : SH:51.5%(614) | CH:39.5%(1121) | CXH:29.9%(77) | NONE:28.9%(828)
+    -dy   : SH:34.9%(192) | CH:27.7%(606) | CXH:25.4%(71) | NONE:25.1%(411)
+    -ey   : SH:44.7%(340) | CH:32.8%(579) | CXH:24.1%(112) | NONE:25.7%(230)
+    -ol   : SH:33.9%(183) | CH:13.6%(324) | CXH: 0.0%(16) | NONE: 5.9%(1071)
+    -aiin : SH:20.4%(54) | CH:11.3%(186) | CXH:n=7 | NONE: 5.6%(1897)
+    -ar   : SH:12.0%(92) | CH: 8.9%(257) | CXH: 0.0%(11) | NONE: 4.8%(1317)
+
+=== PART 2: CALIBRATED REVERSIBLE `2x17` 1-WORD SHIFT WHEEL (BLIND ODD->EVEN) [IT_B] ===
+  [WHOLE_WORD (2x17)] A&B overlap= 9/17 | ALL cov: shift2x17=22.32% vs s17=21.78% vs end2x17=24.97% vs s34=31.95%
+      after `sh` (N=1257): shift2x17=26.81% vs s17=22.75% vs end2x17=25.22% | CE gain over E_t: ALL= -4.22 mbit/w, on_sh=-26.54 mbit/w
+  [PREFIX P   (2x17)] A&B overlap=12/17 | ALL cov: shift2x17=100.00% vs s17=100.00% vs end2x17=100.00% vs s34=100.00%
+      after `sh` (N=1257): shift2x17=100.00% vs s17=100.00% vs end2x17=100.00% | CE gain over E_t: ALL= -3.26 mbit/w, on_sh= -3.04 mbit/w
+  [ME TAIL    (2x17)] A&B overlap=10/17 | ALL cov: shift2x17=32.51% vs s17=32.48% vs end2x17=34.27% vs s34=46.33%
+      after `sh` (N=1257): shift2x17=37.07% vs s17=36.20% vs end2x17=37.47% | CE gain over E_t: ALL=-10.17 mbit/w, on_sh=-50.76 mbit/w
+
+  CALIBRATION CONTROLS (WHOLE_WORD 2x17, blind ODD->EVEN, Zipf-skewed cleartext):
+    PLANT_2DISC_1WORD: overlap= 0/17 | shift2x17=100.00% vs s17=79.37% vs s34=100.00% | on_sh: 100.00% vs s17 61.74% | CE gain ALL=+439.08, on_sh=+647.51 mbit/w
+    PLANT_NO_SHIFT   : overlap=16/17 | shift2x17=86.04% vs s17=86.08% vs s34=100.00% | on_sh: 87.15% vs s17 87.00% | CE gain ALL= -4.17, on_sh= -2.16 mbit/w
+
+Elapsed: 19.90s

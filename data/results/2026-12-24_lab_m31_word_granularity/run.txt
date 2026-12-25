@@ -1,0 +1,20 @@
+=== M31: PLAINTEXT GRANULARITY OF ONE `(P|M|E)` WORD (REVERSIBLE CONTROLS vs CURRIER B) ===
+  ALL 4 REVERSIBLE CODECS ROUND-TRIP: 100.0% PASS (G1=8000, G1h=8000, G2=8000, G3=6000 words)
+
+  Columns (all MI in mbit above matched shuffle; p = p_ge/100; ratio = (E->M|P) / (M;E)):
+  CORPUS                     |     ME |    EP |    E->M|P(p) |   M->M|E(p) |    E->E1(p)  E->E2 |  ratio |   TTR    AA%   ABA%
+  --------------------------------------------------------------------------------------------------------------------
+  REAL Currier B (ZL)        | ME= 585.0 | EP=145.1 | E->M|P= +82.2(  0) | M->M|E=+30.6(  0) | E->E1=+40.8(  0) E->E2=+13.2 | ratio=+0.140 | TTR=0.445 AA=0.91% ABA=1.20%
+  REAL Currier B (IT)        | ME= 571.5 | EP=145.7 | E->M|P= +80.4(  0) | M->M|E=+30.8(  0) | E->E1=+42.5(  0) E->E2=+12.8 | ratio=+0.141 | TTR=0.456 AA=0.92% ABA=1.12%
+  REAL Clean f66r+f85r1      | ME= 460.7 | EP= 83.6 | E->M|P= +62.9(  0) | M->M|E=+27.1( 14) | E->E1=+103.9(  0) E->E2=-12.7 | ratio=+0.137 | TTR=0.714 AA=0.75% ABA=0.43%
+  --------------------------------------------------------------------------------------------------------------------
+  G1: 2 Lat chars/word       | ME= 681.0 | EP=498.8 | E->M|P=+297.9(  0) | M->M|E=+253.0(  0) | E->E1=+175.8(  0) E->E2=+35.6 | ratio=+0.437 | TTR=0.234 AA=0.17% ABA=0.79%
+  G1h: 2 Lat chars + homo    | ME= 684.3 | EP=514.5 | E->M|P=+277.0(  0) | M->M|E=+233.0(  0) | E->E1=+175.3(  0) E->E2=+34.8 | ratio=+0.405 | TTR=0.260 AA=0.15% ABA=0.63%
+  G2: 1 Lat syllable/word    | ME=1032.1 | EP=388.4 | E->M|P=+144.1(  0) | M->M|E=+205.9(  0) | E->E1=+43.6(  0) E->E2=+11.6 | ratio=+0.140 | TTR=0.188 AA=0.76% ABA=0.92%
+  G3: 1 Lat word/word        | ME=1204.8 | EP=807.9 | E->M|P= +30.6(  0) | M->M|E=+17.7(  0) | E->E1=+40.3(  0) E->E2= +3.6 | ratio=+0.025 | TTR=0.066 AA=7.59% ABA=7.07%
+  G1-3: 3 Lat chars/word     | ME= 319.3 | EP=247.8 | E->M|P=+264.2(  0) | M->M|E=+106.8(  0) | E->E1=+48.3(  0) E->E2= +3.8 | ratio=+0.827 | TTR=0.604 AA=0.02% ABA=0.12%
+
+  Raw unencoded medieval Latin (`data/period/latin`, 6,000 words) direct stem/ending MI check:
+    Raw Latin words: I(stem; end)=391.7 mbit, I(end_t; stem_{t+1})=71.0 mbit, I(end_t; end_{t+1})=84.0 mbit
+
+Elapsed: 26.62s

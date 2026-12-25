@@ -1,0 +1,43 @@
+Astrolab M37: Alternating 2-Stream Parity (A,B,A,B) & Line/Paragraph Scope of ME_col
+  [ROUND-TRIP PASS] M37AlternatingTwoStreamWheel: 200/200 lines (100%)
+
+=== PLANT_ALT_AB (true alternating A,B,A,B) ===
+  1. Blind ODD->EVEN parity gain (idx % 2 -> ME_col on w2..w_{-3}, test n=3046): +985.93 mbit/word
+  2. Interior-word ME_col match rate by scope (w1..w_{-2}, ZERO margin words!):
+    SAME_LINE (dist>=3):        6.43%  (n=13466)
+    ADJ_LINE_SAME_PARA:         8.33%  (n=49915)
+    FAR_LINE_SAME_PARA (>=2):   8.28%  (n=99330)
+    DIFF_PARA_SAME_FOLIO:       8.34%  (n=716239)
+    Step SAME_LINE - ADJ_LINE: -1.90pp | ADJ_LINE - DIFF_PARA: -0.00pp
+  3. Middle word B in A·B·A (n=1454):
+    len(B): 4.59 vs 4.58 | q-: 22.6% vs 24.3% | -y: 47.9% vs 46.8%
+    Top 6 middle words B: [('chey', 58), ('chedy', 58), ('daiin', 52), ('dain', 51), ('shedy', 51), ('okaiin', 50)]
+    Top 6 framing ME_col A: [(('k', 'AR'), 269), (('k', 'ey'), 245), (('CH', 'AR'), 235), (('CH', 'ey'), 225), (('k', 'dy'), 75), (('k', 'AL'), 69)]
+
+=== CURRIER B (ZL) ===
+  1. Blind ODD->EVEN parity gain (idx % 2 -> ME_col on w2..w_{-3}, test n=6041): -28.42 mbit/word
+  2. Interior-word ME_col match rate by scope (w1..w_{-2}, ZERO margin words!):
+    SAME_LINE (dist>=3):        3.82%  (n=37834)
+    ADJ_LINE_SAME_PARA:         4.06%  (n=121551)
+    FAR_LINE_SAME_PARA (>=2):   4.30%  (n=391079)
+    DIFF_PARA_SAME_FOLIO:       3.25%  (n=2173185)
+    Step SAME_LINE - ADJ_LINE: -0.23pp | ADJ_LINE - DIFF_PARA: +0.81pp
+  3. Middle word B in A·B·A (n=682):
+    len(B): 5.03 vs 5.08 | q-: 23.2% vs 19.5% | -y: 51.0% vs 46.3%
+    Top 6 middle words B: [('chedy', 33), ('ol', 28), ('shedy', 20), ('qokain', 16), ('qokaiin', 12), ('chey', 12)]
+    Top 6 framing ME_col A: [(('k', 'ain'), 144), (('k', 'edy'), 117), (('CH', 'edy'), 101), (('k', 'ey'), 61), (('CH', 'ey'), 53), (('k', 'AR'), 25)]
+
+=== CURRIER B (IT) ===
+  1. Blind ODD->EVEN parity gain (idx % 2 -> ME_col on w2..w_{-3}, test n=5914): -33.84 mbit/word
+  2. Interior-word ME_col match rate by scope (w1..w_{-2}, ZERO margin words!):
+    SAME_LINE (dist>=3):        3.91%  (n=35758)
+    ADJ_LINE_SAME_PARA:         4.15%  (n=116363)
+    FAR_LINE_SAME_PARA (>=2):   4.43%  (n=365599)
+    DIFF_PARA_SAME_FOLIO:       3.38%  (n=2099757)
+    Step SAME_LINE - ADJ_LINE: -0.24pp | ADJ_LINE - DIFF_PARA: +0.77pp
+  3. Middle word B in A·B·A (n=694):
+    len(B): 5.10 vs 5.16 | q-: 24.1% vs 19.8% | -y: 52.3% vs 46.8%
+    Top 6 middle words B: [('chedy', 32), ('ol', 25), ('shedy', 21), ('qokain', 17), ('qokaiin', 13), ('chey', 13)]
+    Top 6 framing ME_col A: [(('k', 'ain'), 148), (('k', 'edy'), 116), (('CH', 'edy'), 108), (('k', 'ey'), 64), (('CH', 'ey'), 58), (('k', 'AL'), 30)]
+
+Done in 0.78s.

@@ -1,0 +1,9 @@
+=== M76: Non-Autokey Polyalphabetic Stress-Test (OTP vs Running-Key vs Trithemius P=323 vs Line-17) ===
+RT 100% PASS on all 4 non-autokey polyalphabetic wheels (23,084 decoded words each).
+
+M76_OTP_NULL (ceiling) | TTR=0.51 Hap= 0.6% | K4 S/D=0.28/0.30% (0.93x) | K3=0.00x S4=0/0  | IC17=-0.00 IC34=+0.02 | F5(01/34)= 3.5/ 1.7 | SH->q= +4.1pp | L2=0.67%
+M76_A_RUNKEY_LATIN     | TTR=0.50 Hap= 0.6% | K4 S/D=0.37/0.46% (0.80x) | K3=0.00x S4=0/0  | IC17=+0.01 IC34=-0.01 | F5(01/34)= 2.7/ 1.5 | SH->q= +4.7pp | L2=0.45%
+M76_B_TRITH_323        | TTR=0.50 Hap= 0.5% | K4 S/D=0.28/0.41% (0.69x) | K3=23.84x S4=0/1  | IC17=+0.03 IC34=+0.06 | F5(01/34)= 4.1/ 1.5 | SH->q= +4.4pp | L2=0.55%
+M76_C_TRITH_LINE17     | TTR=0.50 Hap= 1.7% | K4 S/D=0.40/0.42% (0.95x) | K3=13.21x S4=0/0  | IC17=-0.06 IC34=-0.04 | F5(01/34)= 7.9/ 3.1 | SH->q= +4.7pp | L2=0.48%
+CURRIER_B_ZL           | TTR=0.49 Hap=67.9% | K4 S/D=2.00/1.22% (1.64x) | K3=1.34x S4=0/11 | IC17=+0.17 IC34=+0.05 | F5(01/34)= 9.7/ 9.3 | SH->q=+16.5pp | L2=1.91%
+CURRIER_B_IT           | TTR=0.50 Hap=67.1% | K4 S/D=1.86/0.93% (2.02x) | K3=1.32x S4=0/9  | IC17=+0.14 IC34=+0.01 | F5(01/34)= 8.5/ 9.4 | SH->q=+16.1pp | L2=1.82%

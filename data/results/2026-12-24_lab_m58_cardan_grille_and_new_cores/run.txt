@@ -1,0 +1,38 @@
+=== M58: Cardan Grille (Rugg 2004) vs 8 Hard Fingerprints & Dissection of NEW_CORE_M ===
+Round-trip 100% PASS: RUGG_3HOLE=2449, ROT_4=2449, LOCAL_WALK=2449 lines
+
+--- PART 1: Cardan Grille (Rugg 2004) vs Currier B on 8 Hard Fingerprints ---
+Model          |   TTR  Hap% |  E->P  P->E | E->M|P M->E|P |  SH->q  CXH>o |    P=3    P=4 |   sE1   sM1   sM2
+RUGG_3HOLE     | 0.213  0.0% |  +152  +152 | +268.5 +307.1 |  +2.6p  -5.6p | +29.4p  +5.1p | +0.72 +0.90 -0.57
+GRILLE_ROT4    | 0.226  0.0% |  +145  +141 | +240.0 +272.6 |  -1.7p +15.2p |  +7.4p +39.1p | -0.47 -0.53 +0.96
+GRILLE_WALK    | 0.230  0.0% |   +74   +79 | +251.8 +194.9 |  +1.1p  -2.9p |  +0.4p  +0.7p | +15.66 -0.19 -0.55
+CURRIER_B_ZL   | 0.477 68.4% |  +134    +8 |  +24.1  +20.9 | +26.5p  +0.1p |  +0.7p  +1.2p | +1.27 +0.62 +1.27
+CURRIER_B_IT   | 0.484 67.3% |  +135    +8 |  +20.2  +19.0 | +26.1p  -0.2p |  +0.6p  +1.2p | +1.14 +0.65 +1.23
+
+--- PART 2: Microscopic Dissection of the 22.6% NEW_CORE_M Hapaxes ---
+  ZL (3324 hapaxes / 23145 tokens):
+    GLUED_2       : 2012 ( 60.5% of hapaxes, 8.69% of all tokens)
+    KNOWN_PME     :  409 ( 12.3% of hapaxes, 1.77% of all tokens)
+    NEW_CORE_M    :  887 ( 26.7% of hapaxes, 3.83% of all tokens)
+    NEW_E         :   16 (  0.5% of hapaxes, 0.07% of all tokens)
+    --- Breakdown of NEW_CORE_M ---
+      RARE_OR_UNCERTAIN_CHAR  :   79 (  8.9% of NEW_M,  2.4% of hap, 0.34% of all tok)
+      GLUED_3WORDS            :  223 ( 25.1% of NEW_M,  6.7% of hap, 0.96% of all tok)
+      PF_OF_KNOWN_M           :   98 ( 11.0% of NEW_M,  2.9% of hap, 0.42% of all tok)
+      EDIT1_OF_KNOWN_M        :  302 ( 34.0% of NEW_M,  9.1% of hap, 1.30% of all tok) (same folio: 191/302)
+      TRUE_ALIEN_CORE         :  185 ( 20.9% of NEW_M,  5.6% of hap, 0.80% of all tok)
+    TRUE_ALIEN_CORE positions: {'BODY_INT': 59, 'FIRST': 94, 'WLAST': 21, 'W0': 11}
+    Examples: adeeody(f26r:BODY_INT), chedyfchy(f26r:FIRST), tshokeody(f31r:FIRST), ychekeeor(f31v:BODY_INT), okechoked(f31v:BODY_INT), pcheoepchy(f34r:FIRST), todaly(f34r:BODY_INT), chefalchhs(f34r:FIRST), kedaiiin(f34v:BODY_INT), cphhofy(f39r:FIRST), shckhdchy(f39r:BODY_INT), shockhhy(f39r:FIRST), fdykain(f39v:FIRST), ckhcfhhy(f39v:BODY_INT), faimy(f40v:WLAST), kedaleey(f41r:FIRST), shkakeedy(f41r:FIRST), chckheody(f41r:BODY_INT)
+  IT (3246 hapaxes / 22781 tokens):
+    GLUED_2       : 1828 ( 56.3% of hapaxes, 8.02% of all tokens)
+    KNOWN_PME     :  510 ( 15.7% of hapaxes, 2.24% of all tokens)
+    NEW_CORE_M    :  891 ( 27.4% of hapaxes, 3.91% of all tokens)
+    NEW_E         :   17 (  0.5% of hapaxes, 0.07% of all tokens)
+    --- Breakdown of NEW_CORE_M ---
+      RARE_OR_UNCERTAIN_CHAR  :   23 (  2.6% of NEW_M,  0.7% of hap, 0.10% of all tok)
+      GLUED_3WORDS            :  135 ( 15.2% of NEW_M,  4.2% of hap, 0.59% of all tok)
+      PF_OF_KNOWN_M           :  144 ( 16.2% of NEW_M,  4.4% of hap, 0.63% of all tok)
+      EDIT1_OF_KNOWN_M        :  361 ( 40.5% of NEW_M, 11.1% of hap, 1.58% of all tok) (same folio: 209/361)
+      TRUE_ALIEN_CORE         :  228 ( 25.6% of NEW_M,  7.0% of hap, 1.00% of all tok)
+    TRUE_ALIEN_CORE positions: {'FIRST': 127, 'BODY_INT': 59, 'WLAST': 27, 'W0': 15}
+    Examples: ofseod(f26r:FIRST), chofochcphdy(f26r:FIRST), adeeody(f26r:BODY_INT), ykecthhy(f26r:BODY_INT), shapchedyfeey(f26r:FIRST), shodypshey(f26v:BODY_INT), qokeefcy(f31r:FIRST), chepakeo(f31r:FIRST), tshokeody(f31r:FIRST), eeecfhy(f31v:FIRST), okechoked(f31v:BODY_INT), qofockhdy(f33r:FIRST), pcheoepchy(f34r:FIRST), todaly(f34r:BODY_INT), chefalas(f34r:FIRST), kedaiiin(f34v:BODY_INT), cphhofy(f39r:FIRST), shckhdchy(f39r:BODY_INT)

@@ -1,0 +1,37 @@
+Anchor f85r1.5, gallows words as gallows|rest: tchedy[t|chedy] kchedy[k|chedy] qodaiin olkeedy[k|eedy] oraiin olshedy okchy[k|chy] kedy[k|edy] tedy[t|edy] tdam[t|dam]
+
+Machine `rotation of 2`: 8233 letters written into the gallows words of language B and read back.
+  first line, copy:letter: 1:8 1:15
+Machine `rotation of 4`: 8233 letters written into the gallows words of language B and read back.
+  first line, copy:letter: 1:8 3:15
+Machine `nearest`: 8233 letters written into the gallows words of language B and read back.
+  first line, copy:letter: 1:8 1:15
+Machine `no memory`: 8233 letters written into the gallows words of language B and read back.
+  first line, copy:letter: 0:8 2:15
+
+Control: 10 texts for each row, 200 deals each; means. Shares of pairs with the same copy above
+the deals. Seen = under 1% of the deals have the difference as far from zero on that side.
+  machine         strength   same rest   different rests   difference   z       seen low  seen high   next      second
+  rotation of 2   1.00       -0.4072     +0.0204           -0.4276      -21.3   10/10      0/10       -0.4295   +0.5309
+  rotation of 2   0.30       -0.0348     +0.0022           -0.0370       -2.2    4/10      0/10       -0.0357   -0.0071
+  rotation of 2   0.15       -0.0096     +0.0007           -0.0103       -0.6    0/10      0/10       -0.0085   -0.0568
+  rotation of 4   1.00       -0.2111     +0.0113           -0.2224      -13.6   10/10      0/10       -0.2113   -0.2025
+  rotation of 4   0.30       -0.0191     +0.0009           -0.0200       -1.2    1/10      0/10       -0.0193   -0.0179
+  rotation of 4   0.15       -0.0089     +0.0005           -0.0094       -0.6    1/10      0/10       -0.0092   +0.0079
+  nearest         1.00       +0.2163     -0.0032           +0.2195      +13.6    0/10     10/10       +0.2182   +0.1544
+  nearest         0.30       +0.0142     +0.0038           +0.0104       +0.6    0/10      0/10       +0.0164   -0.0667
+  nearest         0.15       +0.0196     +0.0010           +0.0185       +1.1    0/10      1/10       +0.0221   -0.0651
+  no memory       0.00       -0.0052     +0.0004           -0.0056       -0.3    0/10      0/10       -0.0059   +0.0173
+
+Language B, gallows words among the inner words of a line, pairs up to 6 words apart, 500 deals.
+Shares of pairs with the same gallows above the deals; low / high = deals with the difference as far down / up.
+  reading  rest taken   lines          pairs same/different   same rest   different rests   difference   z       low      high      next (pairs)      second (pairs)    neighbours (pairs)
+  zl       rest         all             1296 / 11787          +0.0258     +0.0015           +0.0243      +2.12   489/500   11/500   +0.0322 (1079)   -0.0053 ( 187)   +0.0270 ( 417)
+  zl       rest         no first        1037 / 8029           +0.0055     +0.0029           +0.0026      +0.20   282/500  218/500   +0.0084 ( 859)   -0.0086 ( 150)   +0.0134 ( 334)
+  zl       ending       all             1898 / 11185          +0.0159     +0.0018           +0.0141      +1.48   466/500   34/500   +0.0274 (1466)   -0.0305 ( 340)   +0.0265 ( 593)
+  zl       ending       no first        1512 / 7554           -0.0067     +0.0051           -0.0118      -1.09    65/500  435/500   +0.0041 (1158)   -0.0520 ( 277)   +0.0134 ( 471)
+  it       rest         all             1284 / 11934          +0.0305     -0.0000           +0.0305      +2.56   496/500    4/500   +0.0402 (1074)   -0.0201 ( 181)   +0.0430 ( 403)
+  it       rest         no first        1016 / 8101           +0.0124     +0.0020           +0.0103      +0.77   390/500  110/500   +0.0179 ( 847)   -0.0180 ( 144)   +0.0317 ( 320)
+  it       ending       all             1878 / 11340          +0.0210     -0.0001           +0.0210      +2.11   492/500    8/500   +0.0364 (1459)   -0.0395 ( 329)   +0.0406 ( 577)
+  it       ending       no first        1482 / 7635           +0.0009     +0.0036           -0.0028      -0.24   206/500  294/500   +0.0138 (1144)   -0.0526 ( 266)   +0.0300 ( 455)
+

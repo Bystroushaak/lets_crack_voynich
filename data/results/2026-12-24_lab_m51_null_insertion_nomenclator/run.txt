@@ -1,0 +1,31 @@
+=== M51: 15th-century Null-Insertion Nomenclator & Glossary vs Currier B ===
+Round-trip 100% PASS: NULL25_LAT (17426/23145 real), NULL40_LAT (13932/23145 real), NULL35_ITA (15015/23145 real)
+
+--- TABLE 1: Within-Para Skip-Gram RARE (>top15) F5_distinct (A!=B, 60x shuffle) ---
+Dataset            Hapax% |       Lag+1       Lag+2       Lag+3 |    Union<=3
+CURRIER_B_ZL_COL    63.2% |   +0.09( 9)   -0.04(32)   -0.04(34) |   +2.03( 0)
+CURRIER_B_IT_COL    62.5% |   +0.09( 8)   +0.04(12)   -0.09(49) |   +1.97( 0)
+CURRIER_B_ZL_SURF   68.4% |   +0.11( 0)   +0.01(15)   +0.10( 0) |   +0.99( 0)
+SHUF_B_PARA_NULL    63.2% |   -0.06(48)   -0.13(55)   +0.16( 3) |   +0.06(23)
+LAT_PROC_0NULL      55.5% |   +2.61( 0)   +0.82( 0)   +0.34( 0) |   +1.41( 0)
+NULL25_LAT          56.5% |   +1.41( 0)   +0.35( 0)   +0.16( 0) |   +0.69( 0)
+NULL40_LAT          58.3% |   +1.18( 0)   +0.53( 0)   +0.09( 5) |   +0.74( 0)
+NULL35_ITA          60.0% |   +1.11( 0)   +0.34( 0)   +0.05(10) |   +0.35( 0)
+LAT_ALPHITA_GLOS     0.0% |   +1.32( 0)   +0.43( 0)   +0.32( 0) |   +0.42( 0)
+
+--- TABLE 2: Calibration & 12-Class Visible-Null Deletion Unmasking (lag+1 RARE F5_distinct, 60x shuffle) ---
+Filter             | Plant40% (del%, exc, p)    | ZL [COL] (del%, exc, p)    | IT [COL] (del%, exc, p)   
+PLANT_BEFORE       | del= 0.0% exc=+1.20p ( 0/60) | —                          | —                         
+PLANT_DEL_NULL     | del=39.8% exc=+2.03p ( 0/60) | —                          | —                         
+DEL_QO             | —                          | del=17.6% exc=+0.04p (12/60) | del=17.9% exc=+0.05p (10/60)
+DEL_O_BARE         | —                          | del=22.5% exc=-0.02p (26/60) | del=22.7% exc=-0.03p (24/60)
+DEL_BENCH          | —                          | del=38.9% exc=+0.17p ( 3/60) | del=39.5% exc=-0.12p (60/60)
+DEL_GALLOWS        | —                          | del=52.6% exc=+0.08p ( 8/60) | del=53.4% exc=-0.14p (60/60)
+DEL_SHORT<=3       | —                          | del=17.5% exc=+0.03p (12/60) | del=15.7% exc=+0.09p ( 5/60)
+DEL_END_Y          | —                          | del=45.1% exc=+0.04p (10/60) | del=45.4% exc=+0.03p ( 9/60)
+DEL_END_AIIN       | —                          | del=16.8% exc=+0.21p ( 1/60) | del=17.1% exc=+0.19p ( 0/60)
+DEL_TOP15          | —                          | del=19.6% exc=+0.09p ( 9/60) | del=19.5% exc=+0.15p ( 3/60)
+DEL_NO_E           | —                          | del=56.3% exc=-0.09p (60/60) | del=55.7% exc=-0.09p (60/60)
+DEL_HAS_E          | —                          | del=43.7% exc=+0.06p ( 5/60) | del=44.3% exc=+0.05p (11/60)
+KEEP_ONLY_GAL      | —                          | del=47.4% exc=-0.05p (60/60) | del=46.6% exc=+0.06p (24/60)
+KEEP_ONLY_BNCH     | —                          | del=61.1% exc=+0.00p (25/60) | del=60.5% exc=+0.13p ( 8/60)

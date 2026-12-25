@@ -1,0 +1,41 @@
+Astrolab M44: Within-Paragraph Lag 1..6 Dissection of `dL2` (`ABA` on `ME_col`)
+  [ROUND-TRIP PASS] M44TwoStepReturnCodec on f66r (33/33 lines): {'FRESH': 276, 'COL_ABA': 3, 'EXACT_ABA': 1}
+  [ROUND-TRIP PASS] M44TwoStepReturnCodec on f85r1 (35/35 lines): {'FRESH': 312, 'COL_ABA': 5, 'EXACT_ABA': 1}
+
+=== PLANT_AA_SUPPRESS (60% lag+1 rejection, no lag+2 return) (paras=483, 100x STRICT within-paragraph shuffle) ===
+  lag | ME_col obs (shuf, excess, p)       | exact_w exc | mut_only exc | rare(>top10) exc (p)
+   +1 |  2.29% ( 4.77%, -2.48pp, p=100/100) |  -1.44pp    |  -1.04pp     |  -1.49pp (p=100/100)
+   +2 |  5.06% ( 4.78%, +0.28pp, p=  2/100) |  +0.23pp    |  +0.05pp     |  +0.22pp (p=  6/100)
+   +3 |  5.03% ( 4.74%, +0.28pp, p=  7/100) |  +0.16pp    |  +0.12pp     |  +0.12pp (p= 20/100)
+   +4 |  4.94% ( 4.73%, +0.20pp, p= 15/100) |  +0.12pp    |  +0.08pp     |  +0.10pp (p= 29/100)
+   +5 |  4.63% ( 4.72%, -0.08pp, p= 67/100) |  -0.15pp    |  +0.07pp     |  -0.03pp (p= 56/100)
+   +6 |  4.52% ( 4.67%, -0.15pp, p= 78/100) |  -0.05pp    |  -0.10pp     |  -0.11pp (p= 69/100)
+
+=== PLANT_2STEP_RETURN (+1.0% true lag+2 copy) (paras=483, 100x STRICT within-paragraph shuffle) ===
+  lag | ME_col obs (shuf, excess, p)       | exact_w exc | mut_only exc | rare(>top10) exc (p)
+   +1 |  5.14% ( 5.14%, -0.00pp, p= 51/100) |  +0.02pp    |  -0.03pp     |  -0.11pp (p= 75/100)
+   +2 |  6.12% ( 5.09%, +1.02pp, p=  0/100) |  +1.05pp    |  -0.03pp     |  +1.08pp (p=  0/100)
+   +3 |  5.08% ( 5.09%, -0.01pp, p= 58/100) |  -0.11pp    |  +0.11pp     |  -0.08pp (p= 65/100)
+   +4 |  4.98% ( 5.09%, -0.11pp, p= 74/100) |  -0.00pp    |  -0.11pp     |  +0.13pp (p= 22/100)
+   +5 |  4.95% ( 5.03%, -0.08pp, p= 67/100) |  +0.05pp    |  -0.13pp     |  +0.05pp (p= 36/100)
+   +6 |  4.94% ( 4.99%, -0.05pp, p= 63/100) |  -0.16pp    |  +0.11pp     |  -0.03pp (p= 53/100)
+
+=== CURRIER B (ZL) (paras=483, 120x STRICT within-paragraph shuffle) ===
+  lag | ME_col obs (shuf, excess, p)       | exact_w exc | mut_only exc | rare(>top10) exc (p)
+   +1 |  3.82% ( 3.08%, +0.74pp, p=  0/120) |  +0.12pp    |  +0.61pp     |  +0.45pp (p=  0/120)
+   +2 |  4.26% ( 3.07%, +1.19pp, p=  0/120) |  +0.42pp    |  +0.78pp     |  +0.46pp (p=  0/120)
+   +3 |  3.73% ( 3.08%, +0.65pp, p=  0/120) |  +0.23pp    |  +0.42pp     |  +0.07pp (p= 24/120)
+   +4 |  3.50% ( 3.08%, +0.42pp, p=  0/120) |  +0.23pp    |  +0.18pp     |  +0.11pp (p= 15/120)
+   +5 |  2.99% ( 3.03%, -0.04pp, p= 77/120) |  +0.05pp    |  -0.09pp     |  +0.22pp (p=  2/120)
+   +6 |  2.96% ( 3.00%, -0.03pp, p= 69/120) |  +0.10pp    |  -0.13pp     |  +0.02pp (p= 50/120)
+
+=== CURRIER B (IT) (paras=483, 120x STRICT within-paragraph shuffle) ===
+  lag | ME_col obs (shuf, excess, p)       | exact_w exc | mut_only exc | rare(>top10) exc (p)
+   +1 |  3.86% ( 3.18%, +0.68pp, p=  0/120) |  +0.13pp    |  +0.55pp     |  +0.44pp (p=  0/120)
+   +2 |  4.42% ( 3.16%, +1.26pp, p=  0/120) |  +0.33pp    |  +0.93pp     |  +0.37pp (p=  0/120)
+   +3 |  3.77% ( 3.14%, +0.64pp, p=  0/120) |  +0.28pp    |  +0.36pp     |  +0.06pp (p= 30/120)
+   +4 |  3.52% ( 3.17%, +0.36pp, p=  0/120) |  +0.26pp    |  +0.09pp     |  +0.16pp (p=  7/120)
+   +5 |  3.09% ( 3.11%, -0.02pp, p= 70/120) |  -0.02pp    |  -0.00pp     |  +0.06pp (p= 27/120)
+   +6 |  3.00% ( 3.08%, -0.09pp, p= 88/120) |  -0.04pp    |  -0.04pp     |  -0.01pp (p= 66/120)
+
+Done in 15.22s.

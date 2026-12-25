@@ -1,0 +1,83 @@
+Astrolab M36: Dissecting 2x Hidden ME_col Matches — Copy-and-Mutate vs Seam Artifact
+  [ROUND-TRIP PASS] M36DeltaMutateCodec on f66r (33/33 lines): {'FRESH': 274, 'SAME_ME_COL': 3, 'EXACT': 3}
+  [ROUND-TRIP PASS] M36DeltaMutateCodec on f85r1 (35/35 lines): {'FRESH': 310, 'SAME_ME_COL': 6, 'EXACT': 1, 'SAME_ME_RAW': 1}
+
+=== PLANT_SEAM_ONLY (zero copying, real E->P->ME) ===
+  Within-line ME_col match rate by lag (150x within-folio shuffle):
+    lag +1: obs= 2.08%  shuf= 2.44%  excess=-0.36pp  (p=150/150, n=20696)
+    lag +2: obs= 2.10%  shuf= 2.42%  excess=-0.32pp  (p=150/150, n=18247)
+    lag +3: obs= 2.16%  shuf= 2.37%  excess=-0.21pp  (p=146/150, n=15798)
+    lag +4: obs= 2.11%  shuf= 2.32%  excess=-0.21pp  (p=145/150, n=13385)
+    lag +5: obs= 2.04%  shuf= 2.21%  excess=-0.16pp  (p=137/150, n=11052)
+    lag +6: obs= 2.04%  shuf= 2.13%  excess=-0.09pp  (p=107/150, n=8844)
+  Controlled lag +1 tests (killing E_t -> P_{t+1} -> ME_{t+1} seam artifact!):
+    ME_col | folio                      : obs= 2.08%  shuf= 2.43%  excess=-0.35pp  (p=149/150)
+    ME_col | (folio, P_{t+1})           : obs= 2.08%  shuf= 2.48%  excess=-0.39pp  (p=150/150)
+    ME_col | (folio, E_t, P_{t+1})      : obs= 2.08%  shuf= 2.27%  excess=-0.19pp  (p=150/150)
+    ME_col (w1!=w2) | (folio, P_{t+1})  : obs= 1.65%  shuf= 2.45%  excess=-0.80pp  (p=150/150)
+    ME_raw | folio                      : obs= 0.82%  shuf= 1.15%  excess=-0.33pp  (p=150/150)
+    ME_raw | (folio, P_{t+1})           : obs= 0.82%  shuf= 1.12%  excess=-0.30pp  (p=150/150)
+    ME_raw (w1!=w2) | (folio, P_{t+1})  : obs= 0.38%  shuf= 1.10%  excess=-0.72pp  (p=150/150)
+  Breakdown of 431 ME_col lag+1 matches: P_and_B1_diff=158 (36.7%), only_B1_diff=104 (24.1%), exact_AA=90 (20.9%), only_P_diff=79 (18.3%)
+  Top only_P_diff directions (P1->P2): [(('qo', 'o'), 16), (('o', 'qo'), 15), (('_', 'o'), 6), (('qo', '_'), 6), (('o', '_'), 5), (('_', 'qo'), 4)]
+
+=== PLANT_COPY_MUTATE (+2.5% local copy + prefix/B1 mutate) ===
+  Within-line ME_col match rate by lag (150x within-folio shuffle):
+    lag +1: obs= 4.02%  shuf= 2.39%  excess=+1.63pp  (p=  0/150, n=20696)
+    lag +2: obs= 2.48%  shuf= 2.36%  excess=+0.12pp  (p= 19/150, n=18247)
+    lag +3: obs= 2.20%  shuf= 2.31%  excess=-0.11pp  (p=133/150, n=15798)
+    lag +4: obs= 2.02%  shuf= 2.23%  excess=-0.20pp  (p=143/150, n=13385)
+    lag +5: obs= 1.90%  shuf= 2.14%  excess=-0.24pp  (p=148/150, n=11052)
+    lag +6: obs= 1.58%  shuf= 2.03%  excess=-0.45pp  (p=150/150, n=8844)
+  Controlled lag +1 tests (killing E_t -> P_{t+1} -> ME_{t+1} seam artifact!):
+    ME_col | folio                      : obs= 4.02%  shuf= 2.39%  excess=+1.63pp  (p=  0/150)
+    ME_col | (folio, P_{t+1})           : obs= 4.02%  shuf= 2.45%  excess=+1.57pp  (p=  0/150)
+    ME_col | (folio, E_t, P_{t+1})      : obs= 4.02%  shuf= 3.05%  excess=+0.97pp  (p=  0/150)
+    ME_col (w1!=w2) | (folio, P_{t+1})  : obs= 2.81%  shuf= 2.37%  excess=+0.44pp  (p=  0/150)
+    ME_raw | folio                      : obs= 2.74%  shuf= 1.16%  excess=+1.58pp  (p=  0/150)
+    ME_raw | (folio, P_{t+1})           : obs= 2.74%  shuf= 1.19%  excess=+1.55pp  (p=  0/150)
+    ME_raw (w1!=w2) | (folio, P_{t+1})  : obs= 1.51%  shuf= 1.12%  excess=+0.39pp  (p=  0/150)
+  Breakdown of 832 ME_col lag+1 matches: only_P_diff=309 (37.1%), exact_AA=258 (31.0%), P_and_B1_diff=161 (19.4%), only_B1_diff=104 (12.5%)
+  Top only_P_diff directions (P1->P2): [(('o', 'qo'), 37), (('qo', '_'), 36), (('qo', 'o'), 35), (('o', '_'), 27), (('l', '_'), 22), (('_', 'o'), 18)]
+
+=== CURRIER B (ZL) ===
+  Within-line ME_col match rate by lag (150x within-folio shuffle):
+    lag +1: obs= 3.82%  shuf= 3.37%  excess=+0.45pp  (p=  0/150, n=20696)
+    lag +2: obs= 4.26%  shuf= 3.32%  excess=+0.95pp  (p=  0/150, n=18247)
+    lag +3: obs= 3.73%  shuf= 3.20%  excess=+0.53pp  (p=  0/150, n=15798)
+    lag +4: obs= 3.50%  shuf= 3.02%  excess=+0.48pp  (p=  0/150, n=13385)
+    lag +5: obs= 2.99%  shuf= 2.78%  excess=+0.21pp  (p= 13/150, n=11052)
+    lag +6: obs= 2.96%  shuf= 2.51%  excess=+0.45pp  (p=  0/150, n=8844)
+  Controlled lag +1 tests (killing E_t -> P_{t+1} -> ME_{t+1} seam artifact!):
+    ME_col | folio                      : obs= 3.82%  shuf= 3.39%  excess=+0.43pp  (p=  0/150)
+    ME_col | (folio, P_{t+1})           : obs= 3.82%  shuf= 3.23%  excess=+0.59pp  (p=  0/150)
+    ME_col | (folio, E_t, P_{t+1})      : obs= 3.82%  shuf= 3.74%  excess=+0.07pp  (p= 29/150)
+    ME_col (w1!=w2) | (folio, P_{t+1})  : obs= 2.93%  shuf= 3.06%  excess=-0.13pp  (p=136/150)
+    ME_raw | folio                      : obs= 1.81%  shuf= 1.70%  excess=+0.11pp  (p= 17/150)
+    ME_raw | (folio, P_{t+1})           : obs= 1.81%  shuf= 1.60%  excess=+0.21pp  (p=  2/150)
+    ME_raw (w1!=w2) | (folio, P_{t+1})  : obs= 0.90%  shuf= 1.50%  excess=-0.60pp  (p=150/150)
+  Across line break (w_last -> next w0): obs= 1.17%  shuf= 1.01%  excess=+0.16pp  (p= 42/150, n=1964)
+  Breakdown of 790 ME_col lag+1 matches: P_and_B1_diff=237 (30.0%), exact_AA=189 (23.9%), only_P_diff=185 (23.4%), only_B1_diff=179 (22.7%)
+  Top only_P_diff directions (P1->P2): [(('qo', 'o'), 42), (('o', 'qo'), 40), (('_', 'l'), 13), (('qo', 'l'), 9), (('l', '_'), 7), (('o', '_'), 7)]
+
+=== CURRIER B (IT) ===
+  Within-line ME_col match rate by lag (150x within-folio shuffle):
+    lag +1: obs= 3.85%  shuf= 3.45%  excess=+0.40pp  (p=  0/150, n=20344)
+    lag +2: obs= 4.42%  shuf= 3.41%  excess=+1.01pp  (p=  0/150, n=17907)
+    lag +3: obs= 3.77%  shuf= 3.30%  excess=+0.47pp  (p=  0/150, n=15470)
+    lag +4: obs= 3.52%  shuf= 3.10%  excess=+0.42pp  (p=  0/150, n=13065)
+    lag +5: obs= 3.09%  shuf= 2.83%  excess=+0.26pp  (p=  5/150, n=10742)
+    lag +6: obs= 3.00%  shuf= 2.57%  excess=+0.43pp  (p=  0/150, n=8544)
+  Controlled lag +1 tests (killing E_t -> P_{t+1} -> ME_{t+1} seam artifact!):
+    ME_col | folio                      : obs= 3.85%  shuf= 3.48%  excess=+0.37pp  (p=  0/150)
+    ME_col | (folio, P_{t+1})           : obs= 3.85%  shuf= 3.29%  excess=+0.57pp  (p=  0/150)
+    ME_col | (folio, E_t, P_{t+1})      : obs= 3.85%  shuf= 3.76%  excess=+0.10pp  (p= 22/150)
+    ME_col (w1!=w2) | (folio, P_{t+1})  : obs= 2.96%  shuf= 3.08%  excess=-0.12pp  (p=133/150)
+    ME_raw | folio                      : obs= 1.81%  shuf= 1.72%  excess=+0.10pp  (p= 24/150)
+    ME_raw | (folio, P_{t+1})           : obs= 1.81%  shuf= 1.61%  excess=+0.20pp  (p=  1/150)
+    ME_raw (w1!=w2) | (folio, P_{t+1})  : obs= 0.90%  shuf= 1.49%  excess=-0.59pp  (p=150/150)
+  Across line break (w_last -> next w0): obs= 1.13%  shuf= 0.97%  excess=+0.16pp  (p= 40/150, n=1943)
+  Breakdown of 784 ME_col lag+1 matches: P_and_B1_diff=240 (30.6%), exact_AA=187 (23.9%), only_P_diff=182 (23.2%), only_B1_diff=175 (22.3%)
+  Top only_P_diff directions (P1->P2): [(('qo', 'o'), 41), (('o', 'qo'), 37), (('_', 'l'), 15), (('qo', 'l'), 8), (('o', 'y'), 8), (('y', '_'), 7)]
+
+Done in 78.55s.

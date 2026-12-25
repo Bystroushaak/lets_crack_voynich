@@ -1,0 +1,34 @@
+=== M53: Vertical Line-Level Acrostic/Stego & FIRST_LINE Dissection ===
+Round-trip 100% PASS: PLANT_ACRO_17=2449 lines, PLANT_ACRO_8=2449 lines
+
+--- TABLE 1: Vertical Stego / Acrostic Test (150x within-folio shuffle; off-diag kills pure avoidance) ---
+Stream                 N  SameR |   G1_all      p |   G1_off      p |  G2_vert      p |  BlindG1 BlindOff
+PLANT_ACRO_17       1964   0.19 |   +109.6   0/150 |   +121.4   0/150 |    +23.6   0/150 |   +351.4   +310.1
+PLANT_ACRO_8        1964   0.67 |    +69.2   0/150 |   +163.8   0/150 |    +28.4   0/150 |    +83.3    +85.3
+PLANT_AVOID_ONLY    1964   0.22 |    +40.4   1/150 |   +108.5   0/150 |     +6.9  35/150 |    +21.2    -35.7
+ZL_W0_FIRST         1964   0.52 |    +49.4   0/150 |   +144.1   0/150 |    +10.6  25/150 |    +92.1    +90.2
+IT_W0_FIRST         1943   0.52 |    +44.3   0/150 |   +139.7   0/150 |     +5.3  44/150 |    +33.4    +38.1
+ZL_W0_FIRST_BODY    1074   0.47 |    +50.8   0/150 |   +146.9   0/150 |     -7.7 111/150 |    +57.4    +28.9
+IT_W0_FIRST_BODY    1062   0.47 |    +49.1   1/150 |   +145.1   0/150 |    -12.6 133/150 |    +19.4     -3.3
+ZL_W0_P1            1964   0.69 |    +48.6   0/150 |   +158.8   0/150 |     -6.5 110/150 |    +23.4    +15.6
+IT_W0_P1            1943   0.68 |    +50.8   1/150 |   +165.3   0/150 |     -9.1 126/150 |    -30.7    -49.8
+ZL_WLAST_CHAR       1964   0.92 |     +5.4  51/150 |   +211.6   0/150 |     -7.8 108/150 |    -47.2    -57.1
+IT_WLAST_CHAR       1943   0.91 |     +8.1  44/150 |   +226.9   0/150 |     -6.7 111/150 |    -16.6    -22.9
+ZL_WLAST_E          1964   0.90 |     -8.5 112/150 |    +64.3   0/150 |    -15.2 150/150 |   -116.7   -120.0
+IT_WLAST_E          1943   0.89 |    -13.8 122/150 |    +52.1   0/150 |    -15.8 148/150 |    -77.5    -92.0
+ZL_FIRST_GAL        1964   1.03 |     +7.9  28/150 |   +538.9   0/150 |     -3.0  84/150 |     -4.9    -13.0
+IT_FIRST_GAL        1943   1.02 |     +8.3  21/150 |   +542.7   0/150 |     -3.9 100/150 |     -3.7    -12.4
+
+--- TABLE 2: Dissection of FIRST_LINE vs BODY interior words (w1..w_{-2}) ---
+  ZL: p/f share FIRST=18.3% vs BODY=1.2% | Hapax FIRST=20.2% (no_pf=14.9%) vs BODY=9.0% (no_pf=8.6%)
+      no_pf profile: len 5.17 vs 4.96, bench 36.8% vs 36.7%, -y 45.8% vs 46.0%, -aiin 13.9% vs 17.0%
+      mode=keep  : FIRST<->BODY=3.09% | DIFF_PARA=3.68% | BODY<->BODY=4.40% (gap=-1.31pp)
+      mode=to_K  : FIRST<->BODY=3.32% | DIFF_PARA=3.70% | BODY<->BODY=4.43% (gap=-1.11pp)
+      mode=drop  : FIRST<->BODY=3.42% | DIFF_PARA=3.71% | BODY<->BODY=4.43% (gap=-1.00pp)
+      mode=no_pf : FIRST<->BODY=3.69% | DIFF_PARA=3.72% | BODY<->BODY=4.45% (gap=-0.76pp)
+  IT: p/f share FIRST=18.6% vs BODY=1.2% | Hapax FIRST=20.0% (no_pf=14.6%) vs BODY=9.2% (no_pf=8.8%)
+      no_pf profile: len 5.24 vs 5.05, bench 37.7% vs 37.4%, -y 46.5% vs 46.5%, -aiin 13.9% vs 17.5%
+      mode=keep  : FIRST<->BODY=3.24% | DIFF_PARA=3.87% | BODY<->BODY=4.54% (gap=-1.30pp)
+      mode=to_K  : FIRST<->BODY=3.48% | DIFF_PARA=3.89% | BODY<->BODY=4.58% (gap=-1.10pp)
+      mode=drop  : FIRST<->BODY=3.58% | DIFF_PARA=3.90% | BODY<->BODY=4.56% (gap=-0.98pp)
+      mode=no_pf : FIRST<->BODY=3.91% | DIFF_PARA=3.92% | BODY<->BODY=4.60% (gap=-0.69pp)

@@ -1,0 +1,28 @@
+=== M33: 4-QUADRANT HOMOPHONIC SYLLABIC WHEEL (`f57v` 4x17 + `B3` INERTIA) & `C8`/`F5` UNMASKING ===
+  ALL 3 SYLLABIC WHEELS ROUND-TRIP: 100.0% PASS (8500/8500 Latin syllables each!)
+
+  PART 1: SURFACE TEXT (BEFORE variant collapse; F5 measured on matched 5,000-word window):
+  ----------------------------------------------------------------------------------------------------------------------
+  REAL Currier B (ZL)        | ME= 585.2 | E->M|fP=+62.9 | M->M|fE= +15.6 | rat=+0.107 | TTR=0.445 | AA=0.91% ABA=1.20% | F5_rep=  9.0% (typ= 3.9%)
+  REAL Currier B (IT)        | ME= 571.7 | E->M|fP=+61.0 | M->M|fE= +16.3 | rat=+0.107 | TTR=0.456 | AA=0.92% ABA=1.12% | F5_rep=  8.6% (typ= 3.9%)
+  ----------------------------------------------------------------------------------------------------------------------
+  SYL_1_FIXED (17x17)        | ME=1267.6 | E->M|fP=+81.6 | M->M|fE= +67.1 | rat=+0.064 | TTR=0.164 | AA=0.98% ABA=1.13% | F5_rep= 57.3% (typ=30.5%)
+  SYL_2_4QUAD_M (4q M, B3)   | ME= 545.7 | E->M|fP=+32.6 | M->M|fE= +34.3 | rat=+0.060 | TTR=0.421 | AA=0.57% ABA=0.64% | F5_rep= 16.8% (typ= 8.1%)
+  SYL_3_4QUAD_ME (4q ME+H5)  | ME= 688.8 | E->M|fP=+39.4 | M->M|fE= +16.6 | rat=+0.057 | TTR=0.431 | AA=0.61% ABA=0.67% | F5_rep= 18.0% (typ= 8.7%)
+
+  PART 2: AFTER `C8` VARIANT COLLAPSE (`k/t, ch/sh, cXh, p/f, ee->e, aiin->ain, ol/al, ar/or`, strip `P`):
+  ----------------------------------------------------------------------------------------------------------------------
+  REAL Currier B (ZL) [COL]  | ME= 617.7 | E->M|fP=+81.7 | M->M|fE= +15.9 | rat=+0.132 | TTR=0.254 | AA=4.11% ABA=4.57% | F5_rep= 39.1% (typ=13.6%)
+  REAL Currier B (IT) [COL]  | ME= 603.0 | E->M|fP=+82.5 | M->M|fE= +14.3 | rat=+0.137 | TTR=0.252 | AA=4.14% ABA=4.71% | F5_rep= 39.3% (typ=13.6%)
+  ----------------------------------------------------------------------------------------------------------------------
+  SYL_1_FIXED         [COL]  | ME=1267.2 | E->M|fP=+97.7 | M->M|fE= +65.9 | rat=+0.077 | TTR=0.105 | AA=1.75% ABA=2.09% | F5_rep= 72.7% (typ=41.5%)
+  SYL_2_4QUAD_M       [COL]  | ME= 837.8 | E->M|fP=+66.7 | M->M|fE= +39.9 | rat=+0.080 | TTR=0.178 | AA=1.16% ABA=1.60% | F5_rep= 50.2% (typ=25.2%)
+  SYL_3_4QUAD_ME      [COL]  | ME= 730.3 | E->M|fP=+63.8 | M->M|fE= +24.6 | rat=+0.087 | TTR=0.223 | AA=1.11% ABA=1.21% | F5_rep= 36.3% (typ=17.7%)
+
+  UNMASKING DELTA (COLLAPSED minus SURFACE):
+    REAL ZL        : ΔM->M|fE=  +0.4 mbit, ΔF5_rep=+30.1 pp (final F5= 39.1%)
+    REAL IT        : ΔM->M|fE=  -2.0 mbit, ΔF5_rep=+30.7 pp (final F5= 39.3%)
+    SYL_2_4QUAD_M  : final M->M|fE= +39.9 mbit, final F5_rep= 50.2%
+    SYL_3_4QUAD_ME : final M->M|fE= +24.6 mbit, final F5_rep= 36.3%
+
+Elapsed: 13.80s

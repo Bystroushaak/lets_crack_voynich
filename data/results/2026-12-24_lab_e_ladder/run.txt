@@ -1,0 +1,32 @@
+Anchor f66r.54: qokeeody[2] qokeody[1] qokeody[1] qokar[0] sheky qokeeody[2] okedy[1] kodary[0]
+
+Machine `ladder`: 10279 letters written into the gallows words of language B and read back.
+  runs of the first lines (. = not a gallows word): 2..0.2...  ...2.1...  ....0.......  1.000.....
+Machine `ladder`: 10279 letters written into the gallows words of language B and read back.
+  runs of the first lines (. = not a gallows word): 2..0.2...  ...2.2...  ....2.......  0.011.....
+Machine `no memory`: 10279 letters written into the gallows words of language B and read back.
+  runs of the first lines (. = not a gallows word): 0..0.1...  ...1.0...  ....2.......  0.102.....
+
+Control: 10 texts of each machine, 200 deals each; means. Seen = under 1% of the deals reach the index.
+  machine          strength   long run per use   2>1/1>2   1>0/0>1   2>0/0>2   ladder index   z       seen
+  ladder           0.60       -0.0263            3.15      2.58      0.46      +2.868         +30.6   10/10
+  ladder           0.30       -0.0147            2.02      1.77      0.67      +1.670         +19.5   10/10
+  ladder           0.15       -0.0070            1.51      1.36      0.79      +0.949         +11.5   10/10
+  falling chance   0.00       -0.0391            1.19      1.06      1.31      -0.035          -0.4    0/10
+  no memory        0.00       -0.0010            0.99      1.00      1.00      -0.018          -0.2    0/10
+
+Language B, gallows words of a line that follow each other, 500 deals. Reach = deals with the index as high.
+  reading  lines      pairs taken      2>1   1>2   1>0   0>1   2>0   0>2    2>1/1>2   1>0/0>1   2>0/0>2   ladder index   z       reach     down   up     z of down against up
+  zl       all        all pairs        359   268   684   611   793   673    1.34      1.12      1.18      +0.241         +2.33     3/500    1836   1552  +4.88
+  zl       all        neighbours       232   161   409   315   478   318    1.44      1.30      1.50      +0.218         +1.56    31/500    1119    794  +7.43
+  zl       all        words between    127   107   275   296   315   355    1.19      0.93      0.89      +0.217         +1.26    53/500     717    758  -1.07
+  zl       no first   all pairs        297   211   499   386   617   480    1.41      1.29      1.29      +0.347         +3.14     0/500    1413   1077  +6.73
+  zl       no first   neighbours       188   128   289   181   358   206    1.47      1.60      1.74      +0.298         +1.85    20/500     835    515  +8.71
+  zl       no first   words between    109    83   210   205   259   274    1.31      1.02      0.95      +0.351         +2.03    11/500     578    562  +0.47
+  it       all        all pairs        355   263   691   621   796   673    1.35      1.11      1.18      +0.238         +2.23     6/500    1842   1557  +4.89
+  it       all        neighbours       236   156   416   321   481   327    1.51      1.30      1.47      +0.286         +2.08    10/500    1133    804  +7.48
+  it       all        words between    119   107   275   300   315   346    1.11      0.92      0.91      +0.113         +0.63   132/500     709    753  -1.15
+  it       no first   all pairs        288   203   509   399   616   474    1.42      1.28      1.30      +0.330         +3.07     0/500    1413   1076  +6.75
+  it       no first   neighbours       188   125   298   185   358   213    1.50      1.61      1.68      +0.364         +2.45     4/500     844    523  +8.68
+  it       no first   words between    100    78   211   214   258   261    1.28      0.99      0.99      +0.245         +1.40    46/500     569    553  +0.48
+

@@ -1,0 +1,58 @@
+Astrolab M39: Paragraph-Header Key (`FIRST` & `p/f` -> `BODY`) & `P31` Root Cause
+  [ROUND-TRIP PASS] M39ParaHeaderKeyWheel: 100/100 paragraphs (100%)
+
+=== PLANT_PARA_KEY (header p/t selects body table) (multi-line paras=240) ===
+  1. Blind ODD->EVEN gain (header_key(w0) -> BODY ME_col, test words=3840): +527.58 mbit/word
+  2. Within-folio shuffle: `p/f`-opened vs non-`p/f` paragraphs on BODY (`lines 1..end`, 200x):
+    body q-         : pf= 46.2%  other=  0.0%  diff=+46.24pp  (p=  0/200)
+    body has ee     : pf= 10.8%  other=  0.0%  diff=+10.82pp  (p=  0/200)
+    body -aiin/ain  : pf=  0.0%  other= 23.9%  diff=-23.94pp  (p=  0/200)
+    body -edy/-dy   : pf= 35.8%  other= 12.3%  diff=+23.52pp  (p=  0/200)
+    body t/(k+t)    : pf=  0.0%  other=100.0%  diff=-100.00pp  (p=  0/200)
+  3. FIRST line vs BODY lexical match (ME_col, interior words w1..w_{-2}):
+    FIRST <-> BODY:         8.71% (n=23040)
+    BODY <-> BODY (same):  12.56% (n=51840)
+    BODY <-> BODY (diff p): 9.70% (n=345600)
+  4. Root cause of P31 (2nd para line `q-` drop), stratified by prev_line `-m`:
+    Prev line ends -m: FIRST= 0.0% (n=240) vs MIDDLE= 4.3% (n=720)
+    w0 is q- | prev!=-m: SECOND=22.9% (n=240) vs 3rd+=24.7% (n=689)
+    w0 is q- | prev==-m: SECOND= 0.0% (n=0) vs 3rd+=29.0% (n=31)
+    Body w1..end is q-:  SECOND=26.1% vs 3rd+=25.2%
+
+=== CURRIER B (ZL) (multi-line paras=477) ===
+  1. Blind ODD->EVEN gain (header_key(w0) -> BODY ME_col, test words=8462): -253.70 mbit/word
+  2. Within-folio shuffle: `p/f`-opened vs non-`p/f` paragraphs on BODY (`lines 1..end`, 200x):
+    body q-         : pf= 16.9%  other= 17.1%  diff=-0.27pp  (p=157/200)
+    body has ee     : pf= 17.0%  other= 16.3%  diff=+0.74pp  (p=121/200)
+    body -aiin/ain  : pf= 19.0%  other= 18.0%  diff=+1.01pp  (p= 86/200)
+    body -edy/-dy   : pf= 20.0%  other= 22.2%  diff=-2.16pp  (p= 67/200)
+    body t/(k+t)    : pf= 30.6%  other= 34.4%  diff=-3.87pp  (p=  8/200)
+  3. FIRST line vs BODY lexical match (ME_col, interior words w1..w_{-2}):
+    FIRST <-> BODY:         2.80% (n=111538)
+    BODY <-> BODY (same):   4.66% (n=397224)
+    BODY <-> BODY (diff p): 3.82% (n=1146404)
+  4. Root cause of P31 (2nd para line `q-` drop), stratified by prev_line `-m`:
+    Prev line ends -m: FIRST=19.1% (n=413) vs MIDDLE=20.2% (n=1487)
+    w0 is q- | prev!=-m: SECOND= 7.2% (n=334) vs 3rd+=19.9% (n=1186)
+    w0 is q- | prev==-m: SECOND= 2.5% (n=79) vs 3rd+= 8.6% (n=301)
+    Body w1..end is q-:  SECOND=18.7% vs 3rd+=18.2%
+
+=== CURRIER B (IT) (multi-line paras=475) ===
+  1. Blind ODD->EVEN gain (header_key(w0) -> BODY ME_col, test words=8323): -255.01 mbit/word
+  2. Within-folio shuffle: `p/f`-opened vs non-`p/f` paragraphs on BODY (`lines 1..end`, 200x):
+    body q-         : pf= 17.3%  other= 17.5%  diff=-0.27pp  (p=172/200)
+    body has ee     : pf= 17.4%  other= 16.6%  diff=+0.76pp  (p=112/200)
+    body -aiin/ain  : pf= 19.1%  other= 18.8%  diff=+0.31pp  (p=149/200)
+    body -edy/-dy   : pf= 20.7%  other= 22.5%  diff=-1.75pp  (p= 80/200)
+    body t/(k+t)    : pf= 30.2%  other= 35.0%  diff=-4.81pp  (p=  6/200)
+  3. FIRST line vs BODY lexical match (ME_col, interior words w1..w_{-2}):
+    FIRST <-> BODY:         3.03% (n=107665)
+    BODY <-> BODY (same):   4.77% (n=370183)
+    BODY <-> BODY (diff p): 4.01% (n=1097914)
+  4. Root cause of P31 (2nd para line `q-` drop), stratified by prev_line `-m`:
+    Prev line ends -m: FIRST=20.0% (n=406) vs MIDDLE=21.7% (n=1468)
+    w0 is q- | prev!=-m: SECOND= 7.4% (n=325) vs 3rd+=20.5% (n=1150)
+    w0 is q- | prev==-m: SECOND= 3.7% (n=81) vs 3rd+= 9.1% (n=318)
+    Body w1..end is q-:  SECOND=19.1% vs 3rd+=18.5%
+
+Done in 1.04s.

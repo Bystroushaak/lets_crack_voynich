@@ -1,0 +1,26 @@
+zl: ring from the inner words of lines, turned round, judged on the line starts; 300 deals.
+  words from   starts from   ring along the line (forward)        sum on starts   inside            rank            rounds as good
+  all          all           d y ch l s t o sh q                  +10.14           +3.4   0/300        +3.3   0/300         326/40320
+      both ways: write(read(run)) == run on 2390/2390 runs along lines, write(read(run)) == run on 437/437 runs down
+  half 1       half 2        d sh q o s y ch t l                   +6.16           +2.3   5/300        +1.9  11/300        1303/40320
+  half 2       half 1        d y t o ch l s sh q                   +8.80           +3.2   0/300        +3.0   0/300         193/40320
+zl: the two tables over all 36 pairs of signs: r -0.42, as low in 96/20000 relabelings of the margin table; strongest pairs along the line: q>sh line -9.5 margin +2.6, q>o line +4.9 margin -2.4, d>q line -4.7 margin +3.2, s>q line -3.7 margin +0.3, t>ch line -3.3 margin -2.5, ch>l line +3.1 margin +1.2
+zl: plants on line starts dealt inside paragraphs, 20 texts each; z against their own deals inside.
+  mirror     strength 0.25: z  +6.9 (from  +5.7 to  +8.7), 20/20 above +2.5
+  other ring strength 0.25: z  +0.2 (from  -7.1 to  +4.5), 4/20 above +2.5
+  mirror     strength 0.10: z  +2.9 (from  +1.1 to  +4.3), 13/20 above +2.5
+  other ring strength 0.10: z  -0.1 (from  -2.6 to  +3.6), 1/20 above +2.5
+
+it: ring from the inner words of lines, turned round, judged on the line starts; 300 deals.
+  words from   starts from   ring along the line (forward)        sum on starts   inside            rank            rounds as good
+  all          all           d sh q s y t o ch l                   +5.58           +2.0   6/300        +1.6  17/300        4517/40320
+      both ways: write(read(run)) == run on 2323/2323 runs along lines, write(read(run)) == run on 430/430 runs down
+  half 1       half 2        d sh q o s y ch t l                   +5.57           +1.9   6/300        +1.7  18/300        2532/40320
+  half 2       half 1        d y t o ch l s sh q                   +7.54           +2.7   1/300        +2.4   3/300         387/40320
+it: the two tables over all 36 pairs of signs: r -0.47, as low in 41/20000 relabelings of the margin table; strongest pairs along the line: q>sh line -9.3 margin +2.5, d>q line -5.2 margin +3.1, q>o line +5.0 margin -2.7, s>q line -3.7 margin +0.4, t>ch line -3.2 margin -2.0, ch>l line +3.1 margin +1.2
+it: plants on line starts dealt inside paragraphs, 20 texts each; z against their own deals inside.
+  mirror     strength 0.25: z  +6.8 (from  +5.3 to  +8.5), 20/20 above +2.5
+  other ring strength 0.25: z  -0.5 (from  -6.1 to  +2.9), 2/20 above +2.5
+  mirror     strength 0.10: z  +3.4 (from  +1.9 to  +5.9), 14/20 above +2.5
+  other ring strength 0.10: z  +0.6 (from  -2.2 to  +3.1), 2/20 above +2.5
+

@@ -1,0 +1,35 @@
+=== M55: Physical f57v Wheel (R1..R4) vs 3-Slot P|M|E & f66r Margin Column ===
+
+--- PART 1: Anatomy of f57v R1..R4 vs Currier B 3-slot P|M|E ---
+  R1: 51 items (30 words, 21 marks/signs) | in B: 18/30 ZL, 19/30 IT | slot cov(ZL): P=89.3% M=43.4% E=71.2%
+      Q0(n=6:k=2,t=0,y=2,ar/l=0) | Q1(n=8:k=1,t=2,y=3,ar/l=3) | Q2(n=9:k=3,t=1,y=4,ar/l=1) | Q3(n=7:k=4,t=0,y=0,ar/l=4)
+  R2: 68 items (68 marks/signs), quarters={0: 17, 1: 17, 2: 17, 3: 17}
+  R3: 31 items (18 words, 13 marks/signs) | in B: 13/18 ZL, 13/18 IT | slot cov(ZL): P=74.3% M=25.1% E=56.8%
+      Q0(n=6:k=2,t=1,y=2,ar/l=1) | Q1(n=3:k=1,t=0,y=0,ar/l=1) | Q2(n=4:k=0,t=3,y=1,ar/l=3) | Q3(n=5:k=0,t=1,y=0,ar/l=2)
+  R4: 36 items (7 words, 29 marks/signs) | in B: 6/7 ZL, 6/7 IT | slot cov(ZL): P=62.2% M=10.8% E=39.9%
+      Q0(n=1:k=0,t=0,y=0,ar/l=0) | Q1(n=1:k=0,t=0,y=0,ar/l=1) | Q2(n=3:k=0,t=2,y=0,ar/l=2) | Q3(n=2:k=1,t=1,y=2,ar/l=0)
+  R1+R3+R4 combined (55 words) on ZL: exact word cov=8.3%, P-cov=94.9%, M-cov=47.0%, E-cov=74.9%, 3-slot P*M*E cov=31.7%
+  R1+R3+R4 combined (55 words) on IT: exact word cov=8.3%, P-cov=94.6%, M-cov=47.8%, E-cov=74.8%, 3-slot P*M*E cov=32.1%
+
+--- PART 2: Azimuthal Alignment of f57v Rings (0/90/180/270 deg) vs 500x DEALT ---
+  PLANT_AZIMUTH (R3xR4 0deg, 100% RT): w_hits=18 vs 3.0 (0/500) | w_tok=2000 vs 329.9 (0/500)
+  R1xR3 @  0deg | ZL hits=21(23.2,p=392) tok= 824( 923.1,p=284) seam=5378(5238.6,p=201) | IT tok= 839( 944.2,p=284) seam=5049(4972.6,p=213)
+  R1xR3 @ 90deg | ZL hits=26(22.9,p=106) tok= 757( 949.4,p=348) seam=5507(5250.6,p=163) | IT tok= 759( 950.4,p=342) seam=5148(4958.7,p=187)
+  R1xR3 @180deg | ZL hits=20(23.2,p=426) tok= 671( 927.8,p=366) seam=5463(5232.8,p=180) | IT tok= 667( 963.0,p=391) seam=5119(4961.0,p=179)
+  R1xR3 @270deg | ZL hits=25(23.2,p=187) tok= 720( 951.3,p=343) seam=5178(5263.7,p=289) | IT tok= 733( 935.1,p=339) seam=4997(4941.7,p=233)
+  R1xR4 @  0deg | ZL hits=22(22.5,p=293) tok=1798( 944.6,p=  6) seam=9484(8279.1,p= 33) | IT tok=1721( 888.6,p= 11) seam=8666(7711.3,p= 42)
+  R1xR4 @ 90deg | ZL hits=24(22.9,p=210) tok=1077( 936.6,p=134) seam=8937(8280.8,p= 65) | IT tok=1034( 896.3,p=130) seam=8284(7710.6,p= 68)
+  R1xR4 @180deg | ZL hits=22(22.5,p=306) tok= 649( 943.2,p=446) seam=9043(8273.4,p= 87) | IT tok= 584( 869.7,p=456) seam=8383(7687.9,p= 84)
+  R1xR4 @270deg | ZL hits=17(23.0,p=463) tok= 703( 935.1,p=361) seam=9324(8309.6,p= 87) | IT tok= 684( 890.4,p=379) seam=8604(7716.3,p= 80)
+  R3xR4 @  0deg | ZL hits=10(13.5,p=466) tok= 697( 777.8,p=232) seam=5444(5193.0,p=148) | IT tok= 675( 770.7,p=240) seam=5255(4938.7,p=110)
+  R3xR4 @ 90deg | ZL hits=18(13.6,p= 38) tok=1765( 800.4,p= 36) seam=6056(5192.6,p= 73) | IT tok=1689( 766.2,p= 34) seam=5677(4924.1,p= 64)
+  R3xR4 @180deg | ZL hits=14(13.8,p=261) tok= 779( 804.0,p=224) seam=5910(5192.1,p= 53) | IT tok= 723( 741.7,p=219) seam=5492(4937.4,p= 47)
+  R3xR4 @270deg | ZL hits=16(14.0,p=185) tok= 996( 823.1,p=150) seam=5775(5201.5,p= 35) | IT tok= 951( 752.0,p=151) seam=5408(4936.9,p= 45)
+
+--- PART 3: f66r Margin Column (f66r.16..49, 34 marks) vs 32 Text Lines (f66r.50..81) & f57v R2 ---
+  f66r margin column: 34 symbols, 30/34 directly in f57v R2; outside R2: ['sh', 'air', 'sh', '(195)']
+  Sequence f66r.16..49: y o s sh y d o f (169) x air d sh y f f y o d s f e (172) x t o (195) l r t o x p d
+  f66r column order vs f57v R2 adjacency (N=25 pairs, 1000x shuf): dist==1: obs=2 vs 1.99 (p=643/1000) | dist<=2: obs=6 vs 6.80 (p=721/1000)
+  f66r col[+0] vs 32 lines (1000x perm): w0_start=1(2.25,p= 918) | in_line=90(88.0,p= 436) | wlast_end=1(2.26,p= 935) | f57v_R2_cores=57(59.8,p= 738)
+  f66r col[+1] vs 32 lines (1000x perm): w0_start=2(2.21,p= 667) | in_line=91(83.3,p= 174) | wlast_end=1(1.81,p= 889) | f57v_R2_cores=61(59.2,p= 407)
+  f66r col[+2] vs 32 lines (1000x perm): w0_start=2(2.46,p= 726) | in_line=93(82.7,p= 106) | wlast_end=5(1.95,p=  23) | f57v_R2_cores=65(58.9,p= 132)

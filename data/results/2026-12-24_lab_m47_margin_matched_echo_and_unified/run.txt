@@ -1,0 +1,36 @@
+Astrolab M47: Margin-Matched Cross-Line Echo Audit & Unified Local Wheel vs Currier B
+
+=== PART 1: MARGIN-MATCHED CROSS-LINE AUDIT (ZL, 300x matched shuffle) ===
+    x1 (w_-1 -> w0) rare ME_col           : obs= 0.25%  shuf= 0.22%  exc=+0.03pp (p=149/300, n=1613)
+    x1 (w_-1 -> w0) edit_dist == 1        : obs= 1.73%  shuf= 1.39%  exc=+0.34pp (p= 31/300, n=1964)
+    x1 (w_-1 -> w0) same_M_col            : obs= 5.55%  shuf= 5.26%  exc=+0.29pp (p= 87/300, n=1964)
+    x2a (w_-2 -> w0) rare ME_col          : obs= 0.54%  shuf= 0.42%  exc=+0.12pp (p= 92/300, n=1105)
+    x2b (w_-1 -> w1) rare ME_col          : obs= 0.31%  shuf= 0.19%  exc=+0.12pp (p= 53/300, n=1613)
+    x3 (w_-2 -> w1, PURE INT) rare ME_col : obs= 0.81%  shuf= 0.59%  exc=+0.23pp (p= 53/300, n=1105)
+
+=== PART 1: MARGIN-MATCHED CROSS-LINE AUDIT (IT, 300x matched shuffle) ===
+    x1 (w_-1 -> w0) rare ME_col           : obs= 0.19%  shuf= 0.16%  exc=+0.03pp (p=142/300, n=1596)
+    x1 (w_-1 -> w0) edit_dist == 1        : obs= 1.65%  shuf= 1.38%  exc=+0.26pp (p= 44/300, n=1943)
+    x1 (w_-1 -> w0) same_M_col            : obs= 5.51%  shuf= 5.23%  exc=+0.28pp (p= 76/300, n=1943)
+    x2a (w_-2 -> w0) rare ME_col          : obs= 0.37%  shuf= 0.44%  exc=-0.07pp (p=202/300, n=1081)
+    x2b (w_-1 -> w1) rare ME_col          : obs= 0.44%  shuf= 0.20%  exc=+0.24pp (p= 12/300, n=1596)
+    x3 (w_-2 -> w1, PURE INT) rare ME_col : obs= 0.65%  shuf= 0.63%  exc=+0.02pp (p=152/300, n=1081)
+
+  [ROUND-TRIP PASS] M47UnifiedLocalWheel: 226/226 real Currier B lines (100%)
+
+=== M47_UNIFIED_LOCAL (ZERO plaintext, local rules only) ===
+  TTR1k=0.379 | AA=1.50%  ABA=1.72% | ParaJump=+0.57pp
+  [COL] dF5_tok=+2.38pp  dF5_typ=+0.86pp | dL1=+1.10pp  dL2=+1.23pp
+  Seam E->P|f=+114.2 mbit | E->M|(f,P2!='')=+20.5(0/40) | E->E|(f,P2,M2)=+4.5(5/40)
+
+=== CURRIER B (ZL) ===
+  TTR1k=0.495 | AA=0.91%  ABA=1.20% | ParaJump=+0.84pp
+  [COL] dF5_tok=+2.36pp  dF5_typ=-0.38pp | dL1=+0.45pp  dL2=+0.96pp
+  Seam E->P|f=+141.8 mbit | E->M|(f,P2!='')=+26.6(0/40) | E->E|(f,P2,M2)=+25.8(0/40)
+
+=== CURRIER B (IT) ===
+  TTR1k=0.502 | AA=0.92%  ABA=1.12% | ParaJump=+0.76pp
+  [COL] dF5_tok=+1.52pp  dF5_typ=-0.47pp | dL1=+0.39pp  dL2=+1.06pp
+  Seam E->P|f=+149.3 mbit | E->M|(f,P2!='')=+27.4(0/40) | E->E|(f,P2,M2)=+20.3(0/40)
+
+Done in 69.87s.

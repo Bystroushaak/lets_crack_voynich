@@ -1,0 +1,33 @@
+=== M69 (Families F3 + F5): f57v R2<->R4 X-Ray & Inverse Mother-Ring Reconstruction ===
+--- PART 1 (Family F3): f57v Dual-Alphabet R2 (4x17) <-> R4 (36) & Red Marks X-Ray ---
+  Quarters start deg: [308.55, 46.25, 135.2, 219.85]
+  R2 Q1 (17 slots):   0:o 1:l 2:d 3:r 4:v 5:x 6:k 7:m 8:f 9:@169;v 10:t 11:s 12:@170; 13:@171; 14:y 15:e 16:@172;
+  R2 Q3 slot 8 = 'p', Q4 slot 8 = 'p' (f in Q1-Q2, p in Q3-Q4)
+  R4 single glyphs in R2-17: 29/36 tokens, 15/17 types present
+    Present counts: {'o': 2, 'l': 5, 'd': 3, 'r': 2, 'v': 1, 'x': 2, 'k': 1, 'm': 1, 'f': 1, 't': 1, 's': 4, '@170;': 1, '@171;': 1, 'y': 3, 'e': 1}
+    MISSING from R4: ['@169;v', '@172;']
+    R4 multi-char words (7): [(5, 'aiin', 342.8), (18, 'ar', 89.6), (28, 'as', 168.8), (29, 'teodar', 186.5), (30, 'otodal', 213.3), (31, 'sheky', 236.3), (32, 'oteeody', 258.9)]
+  R4<->R2 angular alignment (mod 90 deg, 500x DEALT):
+    Rayleigh R = 0.232 (null 0.162, p=95/500, mean_shift=86.3 deg)
+    Mean |nearest same glyph on R2| = 18.1 deg (null 22.6 deg, p=17/500)
+  R4 order vs R2 cyclic order: |step|<=3 along R4 = 9/28 (null 9.88, p=341/500)
+    Top cyclic steps (R2 idx diff mod 17) along R4: [(3, 5), (4, 4), (10, 4), (2, 2), (12, 2), (5, 2)]
+  4 RED items & their nearest R2 / R4 neighbors (by angle):
+    R1: 3 'vs ' @  334.4 deg (Q1+25.8 deg) | near R2[ 5]='x' (d= -1.1) | near R4[ 4]='m' (d= +4.1)
+    R1: 4 'ar ' @  339.6 deg (Q1+31.0 deg) | near R2[ 6]='k' (d= -1.0) | near R4[ 5]='aiin' (d= -3.2)
+    R3:11 'yf ' @   70.9 deg (Q2+24.6 deg) | near R2[22]='x' (d= -0.1) | near R4[16]='r' (d= +1.3)
+    R3:20 'vo ' @  176.3 deg (Q3+41.1 deg) | near R2[42]='p' (d= +1.1) | near R4[ 7]='@170;' (d= -5.7)
+
+--- PART 2 (Family F5): Inverse Mother-Ring Reconstruction (ODD->EVEN Blind, ZL + IT) ---
+  Top 17 reconstructed ODD-ZL mother words: cheedy sheeol qokaiin otar okeeey alkain daim qotal keeody lcho olky tchdy chdor chckhy opchey lkchedy pchedar
+  K=17 mother words | Blind EVEN ZL: 2-piece(L+R)= 64.5%, 3-piece(L+M+R)= 83.2% | Blind EVEN IT: 2-piece= 65.3%, 3-piece= 86.7%
+  K=34 mother words | Blind EVEN ZL: 2-piece(L+R)= 76.9%, 3-piece(L+M+R)= 94.1% | Blind EVEN IT: 2-piece= 76.4%, 3-piece= 94.1%
+  K=51 mother words | Blind EVEN ZL: 2-piece(L+R)= 80.5%, 3-piece(L+M+R)= 95.1% | Blind EVEN IT: 2-piece= 80.7%, 3-piece= 95.2%
+
+--- PART 2B: Calibrated Blind Circular Phase-Step Test (ODD Ring -> EVEN, 100x Ring Shuffle) ---
+  Calibration RT 100% PASS: PLANT_MOTHER_RING (ODD 11730/11730, EVEN 11354/11354 words)
+  PLANT_MOTHER_RING (K=34) | n_pairs=10031 | cos_ring=+0.6841 (null -0.0242, z=+14.89, p=  0/100)
+  CURRIER_B_ZL      (K=34) | n_pairs= 6365 | cos_ring=+0.0720 (null -0.0120, z=+1.05, p= 16/100)
+  CURRIER_B_IT      (K=34) | n_pairs= 5539 | cos_ring=+0.0330 (null -0.0310, z=+0.81, p= 21/100)
+  CURRIER_B_ZL      (K=51) | n_pairs= 6664 | cos_ring=+0.0481 (null -0.0158, z=+0.98, p= 14/100)
+  CURRIER_B_IT      (K=51) | n_pairs= 6550 | cos_ring=+0.0921 (null -0.0170, z=+2.03, p=  4/100)

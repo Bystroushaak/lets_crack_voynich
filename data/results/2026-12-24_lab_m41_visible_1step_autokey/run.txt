@@ -1,0 +1,33 @@
+=== M41: Visible-key 1-step wheel (w_t = Enc(p_t, s_{t-1})) vs Currier B ===
+Round-trip 100% PASS: AK1_CHAR2=2555 lines, AK2_SYL_6K=2666 lines, AK3_WORD_6K=2555 lines
+
+--- TABLE 1: Does 1-step visible-key switching crush surface dF5_tok / dF5_typ? ---
+  CURRIER_B_ZL    dF5_tok= +3.10pp   dF5_typ= +0.76pp
+  CURRIER_B_IT    dF5_tok= +3.43pp   dF5_typ= +0.98pp
+  AK1_CHAR2_8K    dF5_tok=+19.86pp   dF5_typ=+10.13pp
+  AK2_SYL_6K      dF5_tok=+24.22pp   dF5_typ=+11.32pp
+  AK3_WORD_6K     dF5_tok= +6.91pp   dF5_typ= +3.27pp
+  SHUF_B_ZL       dF5_tok= +1.00pp   dF5_typ= +0.20pp
+
+--- TABLE 2: Calibration on PLANTs & NULLs (strictly within-folio, key = E_{t-1}, 40x shuffle) ---
+Dataset         Key       SYN_M     p   SYN_E     p   SYN_ME     p  MM_base   MM|key  SameKeyPair     p
+AK1_CHAR2_8K    E         +51.5  0/40   +21.8  0/40    +47.3  0/40    +28.8    +40.1     +32.25pp  0/40
+AK2_SYL_6K      E         +20.4  0/40    +5.6  1/40    +22.0  0/40    +36.0    +32.1     +14.33pp  0/40
+AK3_WORD_6K     E         +11.5  0/40   +20.5  0/40    +28.2  0/40     +0.5     -4.0     +47.82pp  0/40
+SHUF_AK2_NULL   E          -5.3 37/40    -1.1 23/40     -5.8 38/40     +3.3     -1.9      -1.66pp 33/40
+SHUF_B_ZL       E          +4.1  6/40    -0.2 20/40     +1.2 15/40     -2.9     +3.4      +0.93pp  3/40
+
+--- TABLE 3: Currier B (ZL & IT) across 6 candidate visible keys s_{t-1} ---
+Dataset         Key       SYN_M     p   SYN_E     p   SYN_ME     p  MM_base   MM|key  SameKeyPair     p
+CURRIER_B_ZL    E          +1.0 15/40    +2.9 10/40     +0.8 16/40    +24.4     +9.7      +2.29pp  0/40
+CURRIER_B_IT    E          -0.5 22/40    +0.6 18/40     +0.5 20/40    +12.1     +7.3      +2.69pp  0/40
+CURRIER_B_ZL    LAST       +3.5  7/40    -1.2 24/40     -1.5 25/40    +24.4    +15.5      +3.49pp  0/40
+CURRIER_B_IT    LAST       -0.7 23/40    -1.7 30/40     -3.6 35/40    +12.1    +12.9      +3.83pp  0/40
+CURRIER_B_ZL    BENCH      -2.0 27/40    +4.4  5/40     +0.2 20/40    +24.4    +15.0      +2.32pp  0/40
+CURRIER_B_IT    BENCH      -4.1 34/40    -3.3 33/40     -3.1 35/40    +12.1    +10.5      +2.80pp  0/40
+CURRIER_B_ZL    P          +0.1 20/40    +0.9 17/40     -2.6 31/40    +24.4    +12.6      +0.72pp  2/40
+CURRIER_B_IT    P          -7.9 40/40    -1.4 26/40     -6.1 40/40    +12.1     +6.5      +0.71pp  0/40
+CURRIER_B_ZL    E+BENCH    -4.7 37/40    +4.6  4/40     +2.9  7/40    +24.4     +2.2      +1.67pp  0/40
+CURRIER_B_IT    E+BENCH    -5.2 36/40    -2.5 28/40     -1.3 27/40    +12.1     +4.2      +2.03pp  0/40
+CURRIER_B_ZL    M          +7.9  0/40    -1.5 24/40     -0.6 20/40    +24.4    +16.5      -0.16pp 27/40
+CURRIER_B_IT    M          +5.5  2/40    +5.0  5/40     +5.6  2/40    +12.1    +16.5      -0.28pp 30/40

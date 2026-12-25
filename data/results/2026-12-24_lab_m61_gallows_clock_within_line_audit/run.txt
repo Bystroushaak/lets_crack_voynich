@@ -1,0 +1,36 @@
+=== M61: Strict Within-Line (line_id FE) Audit of Gallows-Only Clock ===
+Round-trip 100% PASS: PURE_GAL=2333, WORD_POS=2333, LINE_COMP=2333 lines
+
+--- TABLE 1: Calibration & Strict WITHIN-LINE (line_id FE) vs (folio, L) Two-Clock OLS (margin=1: w1..w_{-2}) ---
+Dataset          | M60 (f,L) t: bG / bO     | LINE_FE t: bG (z) / bO (z)     | LINE_FE ee: bG (z) / bO (z)   
+PLANT_PURE_GAL   | +4.83 / +0.12            | +4.80(+10.7) / +0.23( +0.4)    | -5.42(-12.6) / -0.01( -0.0)   
+PLANT_WORD_POS   | +1.85 / +2.35            | +1.59( +3.5) / +2.45( +3.9)    | -2.83( -6.4) / -1.75( -2.8)   
+PLANT_LINE_COMP  | +2.38 / -2.88            | -0.04( -0.1) / +0.15( +0.2)    | -0.03( -0.1) / -0.87( -1.6)   
+CURRIER_B_ZL     | +3.16 / +0.60            | +2.80( +7.2) / +0.67( +1.1)    | -2.81( -8.1) / +1.21( +2.3)   
+CURRIER_B_IT     | +3.26 / +0.53            | +2.73( +7.1) / +0.99( +1.6)    | -2.72( -8.0) / +1.35( +2.5)   
+CURRIER_A_ZL     | +2.35 / +1.44            | +1.49( +1.6) / +2.10( +2.2)    | -1.15( -1.9) / +0.86( +1.3)   
+CURRIER_A_IT     | +2.59 / +1.10            | +1.26( +1.4) / +2.52( +2.5)    | -1.12( -1.8) / +1.14( +1.6)   
+
+--- TABLE 2: Strict Within-Line Check on PURE INTERIOR (margin=2: w2..w_{-3}) + 300x Within-Line Perm ---
+  CURRIER_B_ZL t/(k+t) | w1..w-2: bG=+2.80 bO=+0.67 (pG=  0, pDiff=  4/300) | w2..w-3: bG=+2.59 bO=+0.68 (pG=  0, pDiff= 34/300)
+  CURRIER_B_ZL has_ee  | w1..w-2: bG=-2.81 bO=+1.21 (pG=  0, pDiff=  0/300) | w2..w-3: bG=-2.61 bO=+1.50 (pG=  0, pDiff=  0/300)
+  CURRIER_B_ZL is_qo   | w1..w-2: bG=-0.69 bO=-0.14 (pG= 22, pDiff=152/300) | w2..w-3: bG=-1.16 bO=-0.03 (pG=  9, pDiff=105/300)
+  CURRIER_B_ZL end_edy | w1..w-2: bG=-1.39 bO=+2.17 (pG=  0, pDiff=  0/300) | w2..w-3: bG=-2.03 bO=+2.80 (pG=  0, pDiff=  0/300)
+  CURRIER_B_IT t/(k+t) | w1..w-2: bG=+2.73 bO=+0.99 (pG=  0, pDiff= 19/300) | w2..w-3: bG=+2.42 bO=+0.75 (pG=  0, pDiff= 59/300)
+  CURRIER_B_IT has_ee  | w1..w-2: bG=-2.72 bO=+1.35 (pG=  0, pDiff=  0/300) | w2..w-3: bG=-2.60 bO=+1.82 (pG=  0, pDiff=  0/300)
+  CURRIER_B_IT is_qo   | w1..w-2: bG=-0.69 bO=-0.06 (pG=  9, pDiff=137/300) | w2..w-3: bG=-1.31 bO=+0.05 (pG=  6, pDiff= 92/300)
+  CURRIER_B_IT end_edy | w1..w-2: bG=-1.24 bO=+2.01 (pG=  1, pDiff=  0/300) | w2..w-3: bG=-1.74 bO=+2.67 (pG=  0, pDiff=  0/300)
+
+--- TABLE 3: Exact Step-by-Step Curve g = 0..4 at FIXED total_gal (100% confound-free) ---
+  CURRIER_B_ZL tot_gal=3 | t%: g0:34.8%(n=224)  g1:28.4%(n=232)  g2:28.8%(n=229)
+               tot_gal=3 | ee: g0:24.6%  g1:22.4%  g2:21.4%
+  CURRIER_B_ZL tot_gal=4 | t%: g0:28.3%(n=318)  g1:29.5%(n=332)  g2:27.9%(n=330)  g3:35.9%(n=329)
+               tot_gal=4 | ee: g0:28.3%  g1:23.2%  g2:21.5%  g3:18.8%
+  CURRIER_B_ZL tot_gal=5 | t%: g0:33.7%(n=404)  g1:29.5%(n=421)  g2:26.0%(n=416)  g3:32.4%(n=414)  g4:42.1%(n=409)
+               tot_gal=5 | ee: g0:33.2%  g1:22.6%  g2:22.1%  g3:23.2%  g4:19.3%
+  CURRIER_B_IT tot_gal=3 | t%: g0:34.4%(n=221)  g1:28.4%(n=229)  g2:28.4%(n=225)
+               tot_gal=3 | ee: g0:24.9%  g1:22.7%  g2:22.2%
+  CURRIER_B_IT tot_gal=4 | t%: g0:29.2%(n=312)  g1:29.1%(n=327)  g2:28.6%(n=322)  g3:36.5%(n=323)
+               tot_gal=4 | ee: g0:28.2%  g1:21.7%  g2:20.2%  g3:17.6%
+  CURRIER_B_IT tot_gal=5 | t%: g0:33.3%(n=408)  g1:29.2%(n=421)  g2:26.4%(n=417)  g3:32.9%(n=417)  g4:40.5%(n=412)
+               tot_gal=5 | ee: g0:33.1%  g1:22.8%  g2:22.5%  g3:23.0%  g4:18.9%

@@ -1,0 +1,45 @@
+=== M72: Turing Sync-Run Forensics, M59 0-PT Calibration & M68_B_CONT Multi-Seed Audit ===
+RT 100% PASS: NULL(23084), M68_A(23084), M70_SLOW_PARA(23084), M68_B_CONT(5x), M59_0PT(100.0%)
+
+Corpus                 | K4_all/rare | K3_all% (h/n)   | SYNC_ALL | K3_rare% (h/n)  | SYNC_RARE | NEAR<=40 vs FAR>80 | STEP4 (h/n)
+--------------------------------------------------------------------------------------------------------------------------------
+M68_NULL_2GRAM_SHUF    | 0.77/0.65% |  0.93% ( 1/ 108) |    1.20x |  1.19% ( 1/  84) |     1.82x |  0.00% vs  1.52% |   0.0% (0/1)
+M68_NULL_CONT_5x       | 0.70/0.71% |  0.00% ( 0/ 463) |    0.00x |  0.00% ( 0/ 398) |     0.00x |  0.00% vs  0.00% |   0.0% (0/0)
+M68_B_CONT_5x (Latin)  | 0.66/0.65% |  2.78% (12/ 431) |    4.19x |  2.92% (11/ 377) |     4.48x |  2.47% vs  3.23% |  22.2% (2/9)
+M68_A_2SPD (Latin)     | 0.81/0.84% |  4.35% ( 5/ 115) |    5.36x |  3.12% ( 3/  96) |     3.74x |  0.00% vs  3.85% |  50.0% (2/4)
+M70_SLOW_PARA (Latin)  | 0.95/1.02% | 10.00% (14/ 140) |   10.54x | 11.76% (14/ 119) |    11.56x | 11.11% vs  8.43% |  33.3% (3/9)
+M59_0PT_CODEX (ODD)    | 0.92/0.94% |  1.94% ( 3/ 155) |    2.10x |  1.39% ( 1/  72) |     1.48x |  5.88% vs  1.04% |  33.3% (1/3)
+
+  [FORENSICS CURRIER_B_ZL] total 3-word folio matches = 12:
+    all-in-top25 boilerplate = 4/12 (33.3%)
+    contains AA or ABA repeat = 2/12 (16.7%)
+    contains >=2 non-top25 words = 2/12
+      f75r   d= 30 [TTT] dar shedy qokain
+      f75v   d=136 [RTT] sheckhy qokedy qokedy
+      f76r   d= 96 [TTT] qokar shedy shedy
+      f77r   d= 30 [RTT] qoteedy qokaiin shedy
+      f77r   d=108 [TTR] shedy qokeedy qotedy
+      f77v   d=175 [TTT] shedy qokedy qokain
+      f80r   d=119 [TRT] qokal chcthy qokain
+      f84r   d= 81 [TTT] shedy qokedy qokeedy
+      f104r  d=103 [TTR] chedy qokaiin otaiin
+      f106v  d= 49 [RRT] qotchdy qotar shedy
+      f111v  d=418 [RRT] oteedy okedy chedy
+      f113r  d=403 [RTT] lkar ar al
+CURRIER_B_ZL           | 2.00/1.82% |  2.67% (12/ 450) |    1.34x |  3.30% ( 6/ 182) |     1.82x |  1.77% vs  3.59% |   0.0% (0/11)
+
+  [FORENSICS CURRIER_B_IT] total 3-word folio matches = 10:
+    all-in-top25 boilerplate = 3/10 (30.0%)
+    contains AA or ABA repeat = 2/10 (20.0%)
+    contains >=2 non-top25 words = 2/10
+      f75v   d=135 [RTT] sheckhy qokedy qokedy
+      f76r   d= 94 [TTT] qokar shedy shedy
+      f77r   d= 30 [RTT] qoteedy qokaiin shedy
+      f77r   d=106 [TTR] shedy qokeedy qotedy
+      f80r   d=121 [TRT] qokal chcthy qokain
+      f84r   d= 83 [TTT] shedy qokedy qokeedy
+      f84r   d= 46 [TTT] ol shedy qokedy
+      f104r  d=102 [TTR] chedy qokaiin otaiin
+      f106v  d= 53 [RRT] qotchdy qotar shedy
+      f111v  d=415 [RRT] oteedy okedy chedy
+CURRIER_B_IT           | 1.86/1.44% |  2.46% (10/ 407) |    1.32x |  3.60% ( 5/ 139) |     2.51x |  0.93% vs  3.23% |   0.0% (0/9)

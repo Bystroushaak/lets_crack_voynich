@@ -1,0 +1,49 @@
+Astrolab M52: Single-Slot Steganographic Scan (8 Projections) vs Folded17 Latin Stego
+  [ROUND-TRIP PASS] M52SingleSlotStegoWheel(slot=E): 18000/18000 Latin chars (100%)
+
+=== PLANT STEGO_E (folded17 Latin hidden in E ONLY) (blind ODD->EVEN, test lines=990) ===
+  Projection | H1 (b)  | G1 bigram   | G_skip2     | G2_extra (3-gram)
+  P          |   1.513 |     +2.1 mb |     -0.3 mb |        -0.3 mbit
+  M          |   2.560 |     -1.2 mb |     -2.2 mb |       -22.3 mbit
+  M_col      |   3.977 |    -52.1 mb |    -73.2 mb |      -188.8 mbit
+  E          |   3.585 |   +317.4 mb |   +111.4 mb |      +243.6 mbit
+  E_col      |   3.220 |   +212.8 mb |    +58.3 mb |      +138.1 mbit
+  first_ch   |   2.040 |     +0.4 mb |     +0.2 mb |        -2.6 mbit
+  last_ch    |   2.178 |    +51.0 mb |     +9.2 mb |       +34.4 mbit
+  e_run      |   0.850 |     +2.6 mb |     +1.1 mb |        +1.0 mbit
+  [ROUND-TRIP PASS] M52SingleSlotStegoWheel(slot=M): 18000/18000 Latin chars (100%)
+
+=== PLANT STEGO_M (folded17 Latin hidden in M ONLY) (blind ODD->EVEN, test lines=990) ===
+  Projection | H1 (b)  | G1 bigram   | G_skip2     | G2_extra (3-gram)
+  P          |   1.544 |     -0.7 mb |     +0.5 mb |        +0.8 mbit
+  M          |   2.381 |    +88.8 mb |    +11.9 mb |       +37.3 mbit
+  M_col      |   4.085 |    +83.5 mb |    -30.0 mb |        -2.1 mbit
+  E          |   3.855 |    -20.7 mb |    -23.3 mb |      -189.7 mbit
+  E_col      |   3.269 |     -5.5 mb |     -8.6 mb |       -69.7 mbit
+  first_ch   |   1.984 |     +8.2 mb |     +2.6 mb |        +1.6 mbit
+  last_ch    |   2.188 |     -1.0 mb |     -3.4 mb |       -11.3 mbit
+  e_run      |   1.170 |     +0.0 mb |     -1.3 mb |        -2.1 mbit
+
+=== CURRIER B (ZL) (blind ODD->EVEN, test lines=1142) ===
+  Projection | H1 (b)  | G1 bigram   | G_skip2     | G2_extra (3-gram)
+  P          |   2.199 |    +20.0 mb |    +19.0 mb |        -3.1 mbit
+  M          |   3.418 |    -35.4 mb |    -93.1 mb |      -190.9 mbit
+  M_col      |   5.138 |   -771.9 mb |   -963.5 mb |      -439.4 mbit
+  E          |   4.109 |    +26.7 mb |    -23.9 mb |      -205.5 mbit
+  E_col      |   3.488 |    +25.0 mb |     -3.8 mb |       -76.4 mbit
+  first_ch   |   3.138 |    +64.5 mb |    +23.8 mb |       -56.4 mbit
+  last_ch    |   2.373 |     +0.2 mb |     -4.3 mb |       -20.0 mbit
+  e_run      |   1.418 |    +12.9 mb |    +11.8 mb |        +8.8 mbit
+
+=== CURRIER B (IT) (blind ODD->EVEN, test lines=1141) ===
+  Projection | H1 (b)  | G1 bigram   | G_skip2     | G2_extra (3-gram)
+  P          |   2.238 |    +23.0 mb |    +17.0 mb |        -4.4 mbit
+  M          |   3.403 |    -37.1 mb |    -94.6 mb |      -196.1 mbit
+  M_col      |   5.131 |   -756.7 mb |   -947.4 mb |      -428.8 mbit
+  E          |   4.055 |    +23.9 mb |    -11.6 mb |      -195.6 mbit
+  E_col      |   3.484 |    +20.0 mb |     -7.5 mb |       -89.2 mbit
+  first_ch   |   3.112 |    +62.9 mb |    +25.4 mb |       -57.2 mbit
+  last_ch    |   2.310 |     +0.9 mb |     -1.4 mb |       -17.9 mbit
+  e_run      |   1.426 |    +14.8 mb |    +13.7 mb |       +10.3 mbit
+
+Done in 5.39s.

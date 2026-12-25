@@ -1,0 +1,51 @@
+Currier B, ZL: 480 paragraphs on 20 bifolios in 9 quires.
+Rare = outside the 30 most frequent and in two paragraphs at least; 60 rewirings inside every page.
+  text                              view    rare words   scope           pairs that meet again   rewired            z        reach
+  Latin by the code book            word      1724       other bifolio        36715                28444.1 ±  748.4    +11.1     0/60
+  Latin by the code book            word      1724       other quire          24867                19434.7 ±  527.9    +10.3     0/60
+  Latin, three code words a word    word      2138       other bifolio        25424                21564.1 ±  477.1     +8.1     0/60
+  Latin, three code words a word    word      2138       other quire          17608                14946.0 ±  332.3     +8.0     0/60
+  M66, no input                     word       911       other bifolio       223335               218797.7 ± 2934.4     +1.5     5/60
+  M66, no input                     word       911       other quire         153724               150960.6 ± 2130.8     +1.3     6/60
+  M66, no input                     body       355       other bifolio       118667               118593.4 ± 1490.7     +0.0    30/60
+  M66, no input                     body       355       other quire          89978                89907.1 ± 1103.7     +0.1    28/60
+  M66, no input                     core+bench      112       other bifolio        26628                25322.8 ±  428.0     +3.0     0/60
+  M66, no input                     core+bench      112       other quire          21078                20242.0 ±  336.5     +2.5     1/60
+  M66, no input                     core       105       other bifolio        10347                10084.2 ±  275.0     +1.0     9/60
+  M66, no input                     core       105       other quire           8464                 8215.6 ±  231.5     +1.1     8/60
+  B with planted topics, 0.30       word       964       other bifolio        78704                69043.7 ± 1009.9     +9.6     0/60
+  B with planted topics, 0.30       word       964       other quire          54409                48064.0 ±  735.5     +8.6     0/60
+  B with planted topics, 0.30       body       576       other bifolio        38275                34055.3 ±  615.9     +6.9     0/60
+  B with planted topics, 0.30       body       576       other quire          26423                23817.8 ±  484.6     +5.4     0/60
+  B with planted topics, 0.30       core+bench      432       other bifolio         9516                 7406.1 ±  211.0    +10.0     0/60
+  B with planted topics, 0.30       core+bench      432       other quire           6615                 5170.6 ±  156.8     +9.2     0/60
+  B with planted topics, 0.30       core       406       other bifolio         5014                 4098.1 ±  115.9     +7.9     0/60
+  B with planted topics, 0.30       core       406       other quire           3519                 2905.8 ±   97.9     +6.3     0/60
+  B with planted topics, 0.10       word      1100       other bifolio       107778               104360.4 ± 1521.9     +2.2     2/60
+  B with planted topics, 0.10       word      1100       other quire          72006                70272.4 ± 1132.6     +1.5     4/60
+  B with planted topics, 0.10       body       676       other bifolio        41263                39236.7 ±  728.2     +2.8     1/60
+  B with planted topics, 0.10       body       676       other quire          27695                26723.4 ±  528.5     +1.8     2/60
+  B with planted topics, 0.10       core+bench      508       other bifolio         9108                 8292.9 ±  246.4     +3.3     0/60
+  B with planted topics, 0.10       core+bench      508       other quire           5839                 5454.5 ±  180.3     +2.1     1/60
+  B with planted topics, 0.10       core       483       other bifolio         4352                 4241.5 ±  129.7     +0.9    10/60
+  B with planted topics, 0.10       core       483       other quire           2966                 2963.2 ±   94.3     +0.0    31/60
+  Currier B, ZL                     word      1177       other bifolio       126866               123218.0 ± 1720.4     +2.1     2/60
+  Currier B, ZL                     word      1177       other quire          83985                82025.1 ± 1187.6     +1.7     3/60
+  Currier B, ZL                     body       715       other bifolio        37170                34865.9 ±  708.2     +3.3     0/60
+  Currier B, ZL                     body       715       other quire          24425                23066.1 ±  558.2     +2.4     1/60
+  Currier B, ZL                     core+bench      546       other bifolio         7982                 7109.8 ±  248.7     +3.5     0/60
+  Currier B, ZL                     core+bench      546       other quire           5043                 4584.6 ±  173.8     +2.6     1/60
+  Currier B, ZL                     core       520       other bifolio         3270                 3230.2 ±  115.6     +0.3    26/60
+  Currier B, ZL                     core       520       other quire           2137                 2163.1 ±   89.0     -0.3    39/60
+  B ZL, endings dealt in paragraph  body       908       other bifolio        56221                54490.7 ± 1032.0     +1.7     4/60
+  B ZL, endings dealt in paragraph  body       908       other quire          38567                37287.8 ±  726.4     +1.8     3/60
+  Currier B, IT                     word      1201       other bifolio       106402               102982.6 ± 1491.8     +2.3     1/60
+  Currier B, IT                     word      1201       other quire          69359                66893.1 ± 1111.9     +2.2     1/60
+  Currier B, IT                     body       741       other bifolio        36932                35508.0 ±  579.9     +2.5     1/60
+  Currier B, IT                     body       741       other quire          24026                23117.7 ±  437.6     +2.1     1/60
+  Currier B, IT                     core+bench      564       other bifolio         7861                 7416.0 ±  236.5     +1.9     3/60
+  Currier B, IT                     core+bench      564       other quire           4640                 4438.9 ±  158.6     +1.3     6/60
+  Currier B, IT                     core       530       other bifolio         3402                 3394.7 ±  125.6     +0.1    22/60
+  Currier B, IT                     core       530       other quire           2132                 2190.5 ±   93.5     -0.6    42/60
+  B IT, endings dealt in paragraph  body       903       other bifolio        49862                47802.2 ±  857.4     +2.4     1/60
+  B IT, endings dealt in paragraph  body       903       other quire          33711                32433.5 ±  624.5     +2.0     2/60

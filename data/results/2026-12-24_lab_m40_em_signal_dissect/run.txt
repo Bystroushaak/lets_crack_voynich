@@ -1,0 +1,35 @@
+Astrolab M40: Dissecting `E_t -> M_{t+1} | (folio, exact P_{t+1})`
+  [ROUND-TRIP PASS] M40SeamCoreCodec on f66r: 33/33 lines (100%)
+  [ROUND-TRIP PASS] M40SeamCoreCodec on f85r1: 35/35 lines (100%)
+
+=== DISSECTION OF `E_t -> M_{t+1}` (ZL, n=20696) ===
+  FWD E_t->M_{t+1} | (f, exact P_{t+1}) [ALL]         : +73.71 mbit (p=  0/100, n=20637)
+  REV M_t->E_{t+1} | (f, exact P_{t+1}) [ALL]         : +18.93 mbit (p=  0/100, n=20637)
+  FWD E_t->M_{t+1} | (f) [BARE P2=='']                : +134.67 mbit (p=  0/100, n=8941)
+  FWD E_t->M_{t+1} | (f, P2) [PREFIXED P2!='']        : +26.23 mbit (p=  0/100, n=11696)
+  REV M_t->E_{t+1} | (f, P2) [PREFIXED P2!='']        :  +6.03 mbit (p= 15/100, n=11696)
+  FWD E_t->M_{t+1} | (f) [P2 == 'qo' ONLY]            : +18.47 mbit (p=  2/100, n=3748)
+  FWD E_t->M_{t+1} | (f) [P2 == 'o' ONLY]             : +33.66 mbit (p=  0/100, n=4865)
+  FWD E_t->M_{t+1} | (f, P2) [P2 in d/y/s/l]          : +25.15 mbit (p=  0/100, n=2995)
+  FWD E_t->M_{t+1} | (f, P2) [P2!=''; HARD -y/-n/-m]  : +18.39 mbit (p=  0/100, n=8447)
+  FWD E_t->M_{t+1} | (f, P2, E2) [PREFIXED P2!='']    : +10.77 mbit (p=  0/100, n=10016)
+  Top PMI (E_t, M_{t+1}) in BARE (P2==''):  -ey->t(41,+1.80b), -s->_(166,+1.71b), -l->k(38,+1.57b), -o->_(111,+1.41b), -ey->k(64,+1.34b), -ol->k(137,+1.17b)
+  Top PMI (E_t, M_{t+1}) in P2=='o':        -s->oth(56,+0.94b), -or->oth(82,+0.66b), -dy->ch(49,+0.58b), -ol->oth(108,+0.49b), -eedy->t(72,+0.47b), -r->ch(24,+0.44b)
+  Top PMI (E_t, M_{t+1}) in P2=='qo':       -ar->ch(20,+0.78b), -dy->ch(64,+0.63b), -ar->t(24,+0.47b), -eey->oth(45,+0.46b), -ol->ch(25,+0.45b), -aiin->ch(21,+0.35b)
+
+=== DISSECTION OF `E_t -> M_{t+1}` (IT, n=20344) ===
+  FWD E_t->M_{t+1} | (f, exact P_{t+1}) [ALL]         : +68.33 mbit (p=  0/100, n=20280)
+  REV M_t->E_{t+1} | (f, exact P_{t+1}) [ALL]         : +19.90 mbit (p=  0/100, n=20280)
+  FWD E_t->M_{t+1} | (f) [BARE P2=='']                : +125.52 mbit (p=  0/100, n=8442)
+  FWD E_t->M_{t+1} | (f, P2) [PREFIXED P2!='']        : +27.59 mbit (p=  0/100, n=11838)
+  REV M_t->E_{t+1} | (f, P2) [PREFIXED P2!='']        : +10.77 mbit (p=  1/100, n=11838)
+  FWD E_t->M_{t+1} | (f) [P2 == 'qo' ONLY]            : +20.14 mbit (p=  3/100, n=3747)
+  FWD E_t->M_{t+1} | (f) [P2 == 'o' ONLY]             : +38.00 mbit (p=  0/100, n=4890)
+  FWD E_t->M_{t+1} | (f, P2) [P2 in d/y/s/l]          : +21.71 mbit (p=  2/100, n=3122)
+  FWD E_t->M_{t+1} | (f, P2) [P2!=''; HARD -y/-n/-m]  : +19.95 mbit (p=  0/100, n=8545)
+  FWD E_t->M_{t+1} | (f, P2, E2) [PREFIXED P2!='']    : +11.83 mbit (p=  0/100, n=10196)
+  Top PMI (E_t, M_{t+1}) in BARE (P2==''):  -s->_(136,+1.93b), -ey->t(42,+1.86b), -ey->k(65,+1.46b), -d->_(34,+1.27b), -ol->k(145,+1.22b), -or->_(150,+1.11b)
+  Top PMI (E_t, M_{t+1}) in P2=='o':        -dy->ch(55,+0.70b), -s->oth(46,+0.67b), -or->oth(89,+0.67b), -ol->oth(110,+0.49b), -eedy->t(68,+0.42b), -r->ch(22,+0.35b)
+  Top PMI (E_t, M_{t+1}) in P2=='qo':       -ar->ch(20,+0.82b), -dy->ch(65,+0.63b), -d->t(20,+0.45b), -eey->oth(45,+0.43b), -aiin->ch(22,+0.42b), -ey->oth(50,+0.40b)
+
+Done in 25.21s.

@@ -1,0 +1,30 @@
+zl: 418 paragraph bodies, frequent starts: d y s q o t sh ch l
+  text                  one-way table      inside        rank      |  ring found on one half -> judged on the other half
+  zl, manuscript          78.6        +7.6   0/300    +4.5   0/300
+      half 1 -> 2: ring d q ch t s l sh o y   sum  +7.48  inside  +3.1   0/300  rank  +2.3   2/300   step 4.74 against dealt rings  -1.4  24/300
+      half 2 -> 1: ring d o q ch l sh s t y   sum  +4.58  inside  +1.8  14/300  rank  +1.8   7/300   step 4.94 against dealt rings  -1.6  12/300
+  zl, planted 0.5        506.3       +62.2   0/300   +61.7   0/300
+      half 1 -> 2: ring d q y l o sh s ch t   sum +28.70  inside +10.0   0/300  rank  +9.4   0/300   step 4.26 against dealt rings  -2.0  10/300  hidden: d sh q s y l ch t o
+      half 2 -> 1: ring d q y l t o sh s ch   sum +27.26  inside  +9.6   0/300  rank  +9.3   0/300   step 4.19 against dealt rings  -2.6   1/300  hidden: d sh q s y l ch t o
+  zl, planted 0.25       176.1       +20.0   0/300   +19.7   0/300
+      half 1 -> 2: ring d l o y t sh q s ch   sum +13.60  inside  +4.6   0/300  rank  +5.0   0/300   step 4.83 against dealt rings  -1.3  35/300  hidden: d sh q l o s ch y t
+      half 2 -> 1: ring d q o s y sh l ch t   sum +11.80  inside  +4.0   0/300  rank  +3.9   0/300   step 4.69 against dealt rings  -1.8  10/300  hidden: d sh q l o s ch y t
+  zl, planted 0.1         81.5        +7.5   0/300    +7.4   0/300
+      half 1 -> 2: ring d o l s q t ch y sh   sum  +6.54  inside  +2.2   7/300  rank  +2.4   4/300   step 5.09 against dealt rings  -0.3 110/300  hidden: d q o t l ch y sh s
+      half 2 -> 1: ring d t l y sh ch q o s   sum  +3.18  inside  +1.1  36/300  rank  +1.2  32/300   step 5.21 against dealt rings  -0.0 146/300  hidden: d q o t l ch y sh s
+
+it: 413 paragraph bodies, frequent starts: d y q s o t sh l ch
+  text                  one-way table      inside        rank      |  ring found on one half -> judged on the other half
+  it, manuscript          78.3        +7.2   0/300    +4.6   0/300
+      half 1 -> 2: ring d q y ch s l sh o t   sum  +2.70  inside  +1.0  53/300  rank  +1.0  54/300   step 4.87 against dealt rings  -0.4 111/300
+      half 2 -> 1: ring d o s q sh ch l t y   sum  +4.04  inside  +1.4  26/300  rank  +1.5  20/300   step 4.97 against dealt rings  -1.3  30/300
+  it, planted 0.5        452.2       +56.7   0/300   +60.1   0/300
+      half 1 -> 2: ring d y q t o ch l s sh   sum +22.74  inside  +8.4   0/300  rank  +8.1   0/300   step 4.25 against dealt rings  -2.1   5/300  hidden: d o y ch l q s sh t
+      half 2 -> 1: ring d o ch q s t y l sh   sum +25.48  inside  +9.4   0/300  rank  +9.3   0/300   step 4.33 against dealt rings  -2.1   6/300  hidden: d o y ch l q s sh t
+  it, planted 0.25       151.0       +16.6   0/300   +15.5   0/300
+      half 1 -> 2: ring d y ch o t q l s sh   sum +10.77  inside  +3.6   0/300  rank  +3.7   0/300   step 5.00 against dealt rings  +0.2 174/300  hidden: d q y l ch s o sh t
+      half 2 -> 1: ring d y s ch sh t q l o   sum +12.83  inside  +4.6   0/300  rank  +4.2   0/300   step 4.80 against dealt rings  -1.7  11/300  hidden: d q y l ch s o sh t
+  it, planted 0.1         44.4        +2.3   6/300    +1.7  20/300
+      half 1 -> 2: ring d q sh o y s t ch l   sum  +1.67  inside  +0.6  77/300  rank  +0.7  76/300   step 5.03 against dealt rings  -1.1  39/300  hidden: d s q y sh t l o ch
+      half 2 -> 1: ring d l q o s y t ch sh   sum  -0.36  inside  -0.1 165/300  rank  -0.1 169/300   step 5.15 against dealt rings  -0.6  87/300  hidden: d s q y sh t l o ch
+

@@ -1,0 +1,46 @@
+M54 Codex & Bifolio Drift Analysis — ZL pages=83, IT pages=82
+RT CHECK: 4/4 M54CodexDriftWheel modes 100% round-trip verified on all 83 Currier B pages.
+
+=== PLANT_SEQ_RW (pages=83) ===
+  Global I202 r(1,2,4,8,16): +0.649, +0.459, +0.198, +0.057, -0.052
+  Within-(I,H) residual r(1), r(2): +0.345 (p=0/200), +0.206
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.670,+0.396,+0.072 | Q=T(Stars)=+0.628,+0.382,-0.042
+  SAME_LEAF vs FACING (n=33/25): knobs +0.559 vs +0.606 (d=-0.048, p=136/200) | ME_lex 0.862 vs 0.898 (d=-0.036, p=190/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.097 (p=28/200), ME_lex d=+0.057 (p=38/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.196 (p=6/200), ME_lex d=+0.060 (p=56/200)
+=== PLANT_BIFOLIO (pages=83) ===
+  Global I202 r(1,2,4,8,16): +0.503, +0.153, -0.056, -0.089, -0.048
+  Within-(I,H) residual r(1), r(2): +0.226 (p=0/200), -0.085
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.432,-0.016,-0.184 | Q=T(Stars)=+0.223,-0.373,-0.113
+  SAME_LEAF vs FACING (n=33/25): knobs +0.714 vs +0.037 (d=+0.677, p=0/200) | ME_lex 0.934 vs 0.657 (d=+0.277, p=0/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.821 (p=0/200), ME_lex d=+0.450 (p=0/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.922 (p=0/200), ME_lex d=+0.439 (p=0/200)
+=== PLANT_LEAF (pages=83) ===
+  Global I202 r(1,2,4,8,16): +0.443, +0.119, -0.022, +0.062, -0.100
+  Within-(I,H) residual r(1), r(2): +0.206 (p=0/200), -0.063
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.336,-0.117,-0.075 | Q=T(Stars)=+0.358,-0.180,-0.247
+  SAME_LEAF vs FACING (n=33/25): knobs +0.719 vs -0.029 (d=+0.748, p=0/200) | ME_lex 0.929 vs 0.564 (d=+0.365, p=0/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=-0.077 (p=136/200), ME_lex d=+0.039 (p=41/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=-0.029 (p=110/200), ME_lex d=+0.041 (p=64/200)
+=== PLANT_SECTION_ONLY (pages=83) ===
+  Global I202 r(1,2,4,8,16): +0.531, +0.474, +0.457, +0.352, +0.217
+  Within-(I,H) residual r(1), r(2): -0.039 (p=94/200), -0.068
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.165,-0.065,+0.064 | Q=T(Stars)=-0.038,-0.030,-0.083
+  SAME_LEAF vs FACING (n=33/25): knobs +0.056 vs +0.075 (d=-0.019, p=99/200) | ME_lex 0.950 vs 0.963 (d=-0.013, p=186/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=-0.113 (p=178/200), ME_lex d=-0.020 (p=172/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=-0.114 (p=162/200), ME_lex d=-0.004 (p=116/200)
+
+=== CURRIER_B_ZL (pages=83) ===
+  Global I202 r(1,2,4,8,16): +0.439, +0.273, +0.171, +0.012, +0.047
+  Within-(I,H) residual r(1), r(2): +0.097 (p=0/200), -0.016
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.197,-0.059,-0.171 | Q=T(Stars)=+0.203,-0.089,-0.120
+  SAME_LEAF vs FACING (n=33/25): knobs +0.335 vs +0.128 (d=+0.207, p=6/200) | ME_lex 0.659 vs 0.643 (d=+0.016, p=67/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.212 (p=1/200), ME_lex d=-0.026 (p=14/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.254 (p=11/200), ME_lex d=+0.069 (p=8/200)
+=== CURRIER_B_IT (pages=82) ===
+  Global I202 r(1,2,4,8,16): +0.426, +0.268, +0.166, +0.010, +0.024
+  Within-(I,H) residual r(1), r(2): +0.093 (p=0/200), -0.013
+  Within-Quire r(1,2,4): Q=M(Bio)=+0.177,-0.036,-0.151 | Q=T(Stars)=+0.227,-0.075,-0.124
+  SAME_LEAF vs FACING (n=33/25): knobs +0.317 vs +0.103 (d=+0.214, p=6/200) | ME_lex 0.645 vs 0.624 (d=+0.021, p=58/200)
+  SAME_BIFOLIO_FAR vs DIFF (n=67/343): ALL knobs d=+0.229 (p=5/200), ME_lex d=-0.024 (p=15/200)
+  SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.254 (p=19/200), ME_lex d=+0.073 (p=11/200)
