@@ -40,3 +40,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m40_em_signal_dissect,
 ## Verdict and new forced condition going forward
 1. **The majority (`+126 to 135 mbit`) lies on bare words (`P2==""`)**, where `M_{t+1}` is the first character of the word (part of the seam `D11/D18`: `-ey -> t/k`, `-ol -> k`, `-s/-o -> _`).
 2. **But a real, sharply forward signal (`3 to 4x` stronger than the backward `M_t->E_{t+1}`) leaks even THROUGH the prefix `qo`/`o`/`d/y/s/l`** (`+26 to 28 mbit`, `0/100`; on `o-` alone `+34 to 38 mbit`, on `qo-` `+18 to 20 mbit`; it also survives the hard boundaries `-y/-n/-m` `+18 to 20 mbit` and fixing `E_{t+1}` `+11 to 12 mbit`, `0/100` ZL+IT), e.g. `-dy -> (q)och`, `-ar -> qoch`, `-eedy -> ot`. So the seam is not governed solely by the prefix `P_{t+1}`, but reaches forward weakly yet demonstrably to the core `M_{t+1}`.
+
+Review note (25 Dec 2026, wheel agent): no plant; the ending reaching over the prefix to the next core is I671 (0.076 bit) and I609. No fact.

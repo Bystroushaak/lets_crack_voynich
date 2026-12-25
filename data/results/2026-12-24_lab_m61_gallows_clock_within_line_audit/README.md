@@ -12,7 +12,7 @@ kontrola = "Calibration wheel M61GallowsClockWheel, 100 % RT on 2,333 lines each
 skript = "data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"
 verdikt = "holds"
 vysledek = "Under LINE_FE t/(k+t) b_G +2.80 / +2.73 (z +7.2) and has_ee b_G -2.81 / -2.72 (z -8.1) on ZL / IT, pG = 0/300, has_ee and end_edy pDiff = 0 / 0; the author calls it CONFIRMED, not a between-line total_gal confound."
-fakta = []
+fakta = ["I680"]
 skripty = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"]
 soubory = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/run.txt"]
 data_v_gitu = true

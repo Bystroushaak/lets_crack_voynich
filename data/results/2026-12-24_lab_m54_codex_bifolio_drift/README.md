@@ -12,7 +12,7 @@ kontrola = "Four planted modes with 100 % round-trip over all 83 Currier B pages
 skript = "data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"
 verdikt = "holds"
 vysledek = "Sequential state drift is refuted (within-(I,H) r(2) = -0.016 ZL / -0.013 IT); same-leaf vs facing knobs +0.335 vs +0.128 (p=6/200), far same-bifolio knob d=+0.212 ZL / +0.229 IT (p=1/200 and 5/200)."
-fakta = []
+fakta = ["I681"]
 skripty = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"]
 soubory = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/run.txt"]
 data_v_gitu = true

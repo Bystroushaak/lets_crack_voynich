@@ -39,3 +39,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m34_spaceless_boundari
 
 ## Forced condition going forward
 Neither the seam `E->P`, nor the 5× jump `SH->q`, nor the real residual transfer `E->M|(folio,P) = +13..+19 mbit` (`0-1/80` ZL+IT) **is** an artefact of optional spaces on short glued pieces (`SOFT_SHORT` has `E->M|(f,P) = 0`) - they survive at full strength on long (`≥ 5` chars), 97 % self-dividing boundaries `-y/-n/-m`.
+
+Review note (25 Dec 2026, wheel agent): no plant; reading without spaces is I372, hard and soft boundaries are I536 and I374. No fact.

@@ -36,3 +36,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m32_linewrap_m_and_ee,
 
 ## Forced condition going forward
 `-m` at the end of a line is neither a torn word nor a simple switching off of the reset: it is a **pure 1-step blocker of `q-` on `w0`** (`0/300` ZL+IT), while the body `ME(w0)` stays untouched. Together with `M26` (`SH/CH/CXH`) and `M29` it is the same kind of mechanism: **a separate gate on the front `P` independent of the body `ME`**.
+
+Review note (25 Dec 2026, wheel agent, own recount): q at the start of a line after a line ending in `-m` is 7.7 % against 16.5 % (-0.088), but with `-m` dealt inside the page it is already -0.055, and 41 of 2000 deals reach as low (IT 38): most of it is the page, as in I656, not '0 of 300'. That `-m` is not a split word agrees with I656. No fact.

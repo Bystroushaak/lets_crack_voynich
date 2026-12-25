@@ -12,7 +12,7 @@ kontrola = "Calibration plants PLANT_CUMUL, PLANT_TANK, PLANT_SEAM_ONLY, PLANT_E
 skript = "data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"
 verdikt = "holds"
 vysledek = "M59 is flat while Currier B edge-free int_gal=4 climbs t 23.4/25.2% -> 38.9/40.5% (+15.4 pp) and drops ee 25.8/26.3% -> 19.4/18.2% (-7.2 pp), with t->t/k->k stickiness +6.3 pp (0/200); the author isolates a 19th and a 20th hard fingerprint of Currier B."
-fakta = []
+fakta = ["I680"]
 skripty = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"]
 soubory = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/run.txt"]
 data_v_gitu = true

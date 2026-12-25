@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 25 Dec 2026
 
+- 05:17 · **Three facts from the first reviewed batch of lab runs.** Before a drawing in a line the word takes the line-end endings `-ry` / `-ly` but not `-m`, and the seam `-y` to `q-` vanishes across it (I679). Inside a line `t` grows against `k`, and `ee` falls, with the words with a gallows already written (I680). Pages of one sheet are alike beyond section and hand, with the old limit of the quire null (I681). Eight more of the batch stay measurements with review notes. → `docs/fakta/fakta.toml` (I679 to I681)
 - 05:12 · **69 runs from the astrolab lab are in, as measurements, not reviewed.** Three agents of a separate working repository built a reversible machine per run, with a control and a null; each run is now a folder with an English README, the machine and its output. Fact codes come only after review. → `data/results/2026-12-24_astrolab_lab/README.md`, `data/results/2026-12-24_lab_*`
 
 ## 24 Dec 2026

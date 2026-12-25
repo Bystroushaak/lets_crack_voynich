@@ -39,3 +39,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-24_m44_lag2_aba_mechanism
 1. At `lag +5..+6` inside a paragraph the excess is **exactly zero** (`−0.02` to `−0.09 pp`).
 2. On **rare bodies (`> top10`)** Currier B has a **sharp 2-word window (`lag +1 = +0.45 pp`, `lag +2 = +0.46 pp`, `0/120` ZL+IT)**, which is **cut to zero at `lag +3` (`+0.06–0.07 pp`)**.
 3. `70–80 %` of the excess is made of **altered forms (`mut_only`: different `P` or `B1`)** — the peak `lag +2 > lag +1` arises from the combination of the 2-word window of rare-body echoes and the suppression of the literal `AA` (`exact_w` at `lag +1` only `+0.12` vs `+0.42` at `lag +2`).
+
+Review note (25 Dec 2026, wheel agent): m47 corrects m45 (the drop across a line end was a margin artefact, zero after matching). Untested objection: I646 says the peak two words apart comes from alternation of words with and without `qo-`; nobody has taken that out of 'the same core two words apart'. No fact.

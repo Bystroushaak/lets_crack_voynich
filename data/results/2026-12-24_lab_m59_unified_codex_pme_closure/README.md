@@ -47,3 +47,5 @@ Trained strictly on `ODD` folios (`idx % 2 == 1`), evaluated on the exact 83-pag
 
 ## Verdict
 **18/18 constructive closure achieved with zero natural-language plaintext.** Every known statistical, morphological, cross-word, within-line, paragraph, `FIRST_LINE`, hapax, and physical-codex fingerprint of Currier B is jointly reproduced by a compact local 3-slot `P+M+E` compositional procedure operated per unfolded physical bifolio.
+
+Review note (25 Dec 2026, wheel agent): '18 of 18' has no tolerance and several rows visibly miss (leaf against facing page +0.359 vs 0.000 against real +0.335 vs +0.128; I(M;E) 1.23 vs 1.55; RealB 84.4 %), there is no control, and m62 of the same series shows two more fingerprints the machine lacks. A generator tuned to the statistics reproduces them; it says nothing about the plaintext. No fact.

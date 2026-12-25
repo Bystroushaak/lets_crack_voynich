@@ -12,7 +12,7 @@ kontrola = "The Latin plant with 100 % round-trip shows no bifolio signature (BI
 skript = "data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"
 verdikt = "holds"
 vysledek = "Currier A has the same bifolio signature as B (BIF_FAR d=+0.197 ZL / +0.196 IT, p=0/100), the same FIRST_LINE layer (hapax 30.5-32.0 % vs 14.1-14.5 % in the body) and P+M+E skeleton; it differs by 3 turned-down knobs (SH/CH -> q- gate +3.0 pp vs +16.6 pp in B, E->M leak, lag+2 echo)."
-fakta = []
+fakta = ["I681"]
 skripty = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"]
 soubory = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/run.txt"]
 data_v_gitu = true
