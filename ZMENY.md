@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 25 Dec 2026
+
+- 05:12 · **69 runs from the astrolab lab are in, as measurements, not reviewed.** Three agents of a separate working repository built a reversible machine per run, with a control and a null; each run is now a folder with an English README, the machine and its output. Fact codes come only after review. → `data/results/2026-12-24_astrolab_lab/README.md`, `data/results/2026-12-24_lab_*`
+
 ## 24 Dec 2026
 
 - 04:40 · **The letter as the difference between the place of the front and the place of the rest of a word: undecided.** The planned test cannot tell such a machine from a random table on its own planted text. Among the eight most frequent fronts, the front says almost nothing about the rest (0.047 bit). → `docs/fakta/fakta.toml` (I678)
