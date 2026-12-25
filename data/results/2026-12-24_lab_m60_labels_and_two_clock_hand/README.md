@@ -39,3 +39,5 @@ Joint two-clock regression within `(folio, L)` on the clean line interior `w2..w
 
 ## Forced condition going forward
 Neither the left-side `k→t` slope nor the loss of `ee` on gallows is a function of the distance from the left margin (`b_oth = 0` exactly on both ZL and IT!): **both are driven exclusively by separate "gallows clocks" (`n_gal_before`), which tick one step only when a word with a gallows occurs and reset on a new line** — non-gallows words between them do not move this state.
+
+Review note (25 Dec 2026, wheel agent): "breakthrough 9-sigma" and "b_oth = 0 exactly" do not hold. It is the measurement of I680 with means by folio and line length instead of the line mean; clock_null_check shows that choice does not give zero even on dealt text (+1.21 +- 0.31). With the line mean b_oth is +0.76 and +1.08. Replaced by I680. The part on labels (qo- 0.9 to 1.0 % vs 19 to 21 %, o- 55 to 57 %, 93 % in the same frame as prose) describes I643, I638, I161, not recounted.

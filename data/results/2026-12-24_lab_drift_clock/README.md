@@ -50,3 +50,5 @@ No "part that is consumed by gallows" follows from this. My planted texts did no
 
 ## Limits
 Linear slopes on shares; "use" counts also `p`/`f` and the edge words of a line; "the room in the line is running out" excludes the sign (more written words at the same number of gallows gives more long runs), but the word chain gives that sign as well.
+
+Review note (25 Dec 2026, wheel agent): corrected by clock_null_check; the content is in I680.

@@ -40,3 +40,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m53_vertical_a
 
 ## Forced condition going forward
 The vertical margins (`w0`, `P1`, `w_{-1}`) do not carry a hidden acrostic stream of language. The `FIRST_LINE` of a paragraph is not just a "body with `p/f`" — even after removing `p/f` it lies outside the paragraph topic `BODY` and has a `1.7x` higher share of hapaxes (similarly to the labels and margins in `M50`).
+
+Review note (25 Dec 2026, wheel agent): m63 reads the first line of a paragraph the other way (shares the topic, +0.34 / +0.44 points, the lower agreement made by words written once). Both numbers can hold at once, the readings not. See I396.

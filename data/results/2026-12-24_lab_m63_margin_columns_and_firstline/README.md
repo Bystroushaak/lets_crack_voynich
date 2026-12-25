@@ -43,3 +43,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m63_margin_col
 ## Verdict
 1. **All 3 vertical margin columns (`f49v`, `f66r`, `f76r`) are row-uncoupled from their adjacent prose** (`f49v` has a strong `0/2000` internal 6-glyph repeat `p o @192; y e @140;` unrelated to `f57v R2`, while `f66r` shares `f57v R2` glyphs in non-`R2` order).
 2. **`FIRST_LINE` is NOT a separate header lexicon and DOES share its own paragraph's topic (`+0.34/+0.44 pp` over `DIFF_BODY`):** its lower raw match rate (`3.01% < 3.15%`) is pure **hapax/glue dilution** (`1.7×` longer/glued forms + `p/f` ornaments) on the exact same `P+M+E` grammar.
+
+Review note (25 Dec 2026, wheel agent): m53 reads the first line of a paragraph the other way (outside the topic after taking out p/f, 3.69 / 3.91 %). Both numbers can hold at once, the readings not. See I396.
