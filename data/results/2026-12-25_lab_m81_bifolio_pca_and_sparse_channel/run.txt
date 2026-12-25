@@ -1,0 +1,18 @@
+=== PART 1: Geometry of 36 Complete 4-Page Bifolia (Discrete K=2/3 vs Continuous Gaussian) ===
+PLANT_DISC_2         (n=36) | L1-L2 r=+0.48 | PC1/2=70.2/13.6% | Kurt=-0.92 BC=0.57 | Sil2=0.439 (Gauss 0.378, p= 6/40) | Sil3=0.327 | XHalf2=91.7%
+PLANT_DISC_3         (n=36) | L1-L2 r=+0.52 | PC1/2=65.8/14.8% | Kurt=-1.23 BC=0.58 | Sil2=0.442 (Gauss 0.356, p= 1/40) | Sil3=0.352 | XHalf2=94.4%
+PLANT_CONT_GAUSS     (n=36) | L1-L2 r=+0.70 | PC1/2=51.7/19.0% | Kurt=+0.11 BC=0.39 | Sil2=0.273 (Gauss 0.298, p=29/40) | Sil3=0.231 | XHalf2=88.9%
+
+ALL_AB_ZL            (n=36) | L1-L2 r=+0.43 | PC1/2=37.5/25.9% | Kurt=+0.22 BC=0.34 | Sil2=0.223 (Gauss 0.244, p=30/40) | Sil3=0.207 | XHalf2=75.0%
+ALL_AB_IT            (n=36) | L1-L2 r=+0.42 | PC1/2=37.6/26.0% | Kurt=+0.52 BC=0.33 | Sil2=0.207 (Gauss 0.244, p=37/40) | Sil3=0.212 | XHalf2=75.0%
+CURRIER_A_ZL         (n=22) | L1-L2 r=+0.41 | PC1/2=37.2/23.6% | Kurt=-0.76 BC=0.54 | Sil2=0.237 (Gauss 0.256, p=29/40) | Sil3=0.239 | XHalf2=81.8%
+CURRIER_B_ZL         (n=14) | L1-L2 r=+0.36 | PC1/2=60.6/17.6% | Kurt=-0.71 BC=0.46 | Sil2=0.378 (Gauss 0.361, p=16/40) | Sil3=0.280 | XHalf2=85.7%
+
+=== PART 2: Targeted Sparse 10-20% Carrier Channel Hunt (Cross-Bifolio Rare Company, Rewired in Q) ===
+Subset                 | PLANT_LAT15 z  | M59_0PT z  | B_ZL z (n)     | B_IT z (n)     | A_ZL z (n)     | A_IT z (n)
+----------------------------------------------------------------------------------------------------------------
+SUB_PF (p/f words)     |  +4.26 (1067)  |  -1.07     | +0.83 ( 144)   | +0.10 ( 145)   | +0.80 (  71)   | -0.42 (  64)
+SUB_FIRST_LINE         | +18.70 (4847)  |  +0.07     | +1.68 ( 539)   | +1.49 ( 562)   | +1.63 ( 231)   | +1.11 ( 234)
+SUB_LONG_7 (len>=7)    |  +3.69 (2704)  |  +1.22     | +0.30 ( 296)   | +1.11 ( 309)   | +0.49 ( 140)   | +2.04 ( 140)
+SUB_GALL_KT (k/t)      |  +5.45 (8264)  |  +1.37     | +2.32 ( 614)   | +2.95 ( 630)   | +1.40 ( 430)   | +1.98 ( 429)
+SUB_RARE_MID (2..40)   |  +6.74 (6654)  |  +2.08     | +3.71 (1114)   | +3.69 (1138)   | +2.54 ( 765)   | +2.63 ( 758)

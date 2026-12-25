@@ -1,0 +1,18 @@
+B: 1429 pairs of body lines one under the other, 160 pairs first line -> second line
+  length of the line above (short / middle / long) tells about the start below: 107.3 mbit, dealt 104.0, z  +0.4, reach 97/300; planted seen 20/20
+  length of the line above (odd / even) tells about the start below:  74.0 mbit, dealt  66.4, z  +1.1, reach 49/300; planted seen 20/20
+  first line -> second line              160 pairs   same start   10 against   14.2 (ratio 0.70, z  -1.4)   direction of the body table   -18.9, z  +2.2, reach 4/300
+  body, upper half of the page           632 pairs   same start   67 against   92.1 (ratio 0.73, z  -3.0)   direction of the body table  +209.0, z  +5.9, reach 0/300
+  body, lower half of the page           797 pairs   same start   85 against  111.7 (ratio 0.76, z  -2.7)   direction of the body table  +198.6, z  +5.4, reach 0/300
+  body, a drawing in one of the lines    139 pairs   same start   13 against   18.9 (ratio 0.69, z  -1.5)   direction of the body table   +46.1, z  +3.3, reach 0/300
+  body, no drawing                      1290 pairs   same start  139 against  184.6 (ratio 0.75, z  -4.0)   direction of the body table  +361.4, z  +7.3, reach 0/300
+
+A: 890 pairs of body lines one under the other, 76 pairs first line -> second line
+  length of the line above (short / middle / long) tells about the start below: 130.8 mbit, dealt 121.8, z  +0.7, reach 71/300; planted seen 20/20
+  length of the line above (odd / even) tells about the start below:  73.6 mbit, dealt  73.4, z  +0.0, reach 137/300; planted seen 20/20
+  first line -> second line               76 pairs   same start    2 against    3.9 (ratio 0.51, z  -1.2)   direction of the body table   -31.6, z  -0.4, reach 205/300
+  body, upper half of the page           341 pairs   same start   17 against   46.7 (ratio 0.36, z  -5.0)   direction of the body table  +148.0, z  +4.4, reach 0/300
+  body, lower half of the page           549 pairs   same start   35 against   75.9 (ratio 0.46, z  -5.2)   direction of the body table  +225.8, z  +5.9, reach 0/300
+  body, a drawing in one of the lines    289 pairs   same start    9 against   39.8 (ratio 0.23, z  -5.8)   direction of the body table  +117.5, z  +3.7, reach 0/300
+  body, no drawing                       601 pairs   same start   43 against   83.9 (ratio 0.51, z  -4.9)   direction of the body table  +256.2, z  +6.2, reach 0/300
+

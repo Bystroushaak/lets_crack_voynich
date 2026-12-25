@@ -1,0 +1,50 @@
+================ ZL (ZL3b-n.txt) ================
+--- PART 1: Morphology & Seam Audit (Rosettes, Zodiac, Astro, f57v) ---
+ROS_RING         | n= 12 tok= 341 | len=4.49 Hap=77.0% rig=0.63 | inB=78.0% inA=59.5% | E->P ex= -5.4(37/60) | SH->q= +4.1pp | AA=1.82% ABA=1.58%
+ROS_PROSE        | n= 11 tok=  38 | len=5.08 Hap=94.4% rig=0.63 | inB=100.0% inA=65.8% | E->P ex=+33.6(21/60) | SH->q=+10.0pp | AA=3.70% ABA=0.00%
+ROS_LABEL        | n=135 tok= 155 | len=5.47 Hap=91.4% rig=0.46 | inB=55.5% inA=34.2% | E->P ex=-141.3(49/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+ZOD_RING         | n= 45 tok=1189 | len=5.09 Hap=76.7% rig=0.65 | inB=72.5% inA=65.9% | E->P ex=+17.5( 0/60) | SH->q= +0.7pp | AA=0.35% ABA=0.82%
+ZOD_LABEL        | n=295 tok= 346 | len=5.56 Hap=84.9% rig=0.54 | inB=54.3% inA=46.8% | E->P ex=+206.1( 0/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+ZOD_PROSE        | n= 14 tok= 101 | len=4.13 Hap=81.3% rig=0.77 | inB=81.2% inA=78.2% | E->P ex=-40.9(44/60) | SH->q= +9.5pp | AA=2.30% ABA=1.37%
+AST_RING         | n= 17 tok= 471 | len=4.80 Hap=82.5% rig=0.68 | inB=70.5% inA=66.5% | E->P ex=+17.9( 9/60) | SH->q= +1.2pp | AA=1.10% ABA=0.69%
+AST_PROSE        | n= 75 tok= 403 | len=4.95 Hap=84.3% rig=0.66 | inB=72.5% inA=69.0% | E->P ex=+22.1(11/60) | SH->q= +5.7pp | AA=0.30% ABA=0.78%
+AST_LABEL        | n=146 tok= 207 | len=5.14 Hap=89.7% rig=0.54 | inB=53.6% inA=53.6% | E->P ex=+25.6(24/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+AST_RADIAL       | n=123 tok= 322 | len=5.20 Hap=88.0% rig=0.61 | inB=66.8% inA=61.8% | E->P ex=+17.1(16/60) | SH->q=+13.1pp | AA=0.00% ABA=0.00%
+F57V_RING        | n=  4 tok= 171 | len=2.23 Hap=70.0% rig=0.73 | inB=74.3% inA=70.2% | E->P ex=+126.9( 0/60) | SH->q= -0.6pp | AA=0.60% ABA=0.00%
+ALL_RINGS        | n= 78 tok=2172 | len=4.71 Hap=76.5% rig=0.66 | inB=73.1% inA=65.4% | E->P ex=+18.7( 0/60) | SH->q= +1.2pp | AA=0.76% ABA=0.84%
+ALL_LABELS       | n=581 tok= 713 | len=5.44 Hap=84.6% rig=0.52 | inB=54.1% inA=45.7% | E->P ex=+56.9( 5/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+
+--- PART 2: Cyclic Ring-Closure Test (w_{L-1} -> w_0) & Within-Ring k->t Clock ---
+PLANT_CLOSED_RING    (n=74) | LLR int=+0.337 vs wrap=-0.097 (null=-0.257, ex=+0.161, p=  6/200) | w0 p/f= 0.0%(0.0%) q-=41.9%(41.9%) -m= 0.0%(0.0%) | t/(k+t) H1->H2=23.8->20.5% (-3.3pp)
+PLANT_OPEN_LINE      (n=74) | LLR int=+0.333 vs wrap=+0.032 (null=+0.011, ex=+0.020, p= 81/200) | w0 p/f=28.4%(0.0%) q-= 0.0%(43.8%) -m=33.8%(0.0%) | t/(k+t) H1->H2=18.9->26.2% (+7.4pp)
+ZL_ALL_RINGS         (n=74) | LLR int=+0.019 vs wrap=-0.059 (null=-0.003, ex=-0.056, p=175/200) | w0 p/f= 0.0%(0.4%) q-= 0.0%( 1.5%) -m= 6.8%(1.7%) | t/(k+t) H1->H2=53.0->49.0% (-4.0pp)
+ZL_ZOD_RING          (n=44) | LLR int=+0.018 vs wrap=+0.007 (null=-0.012, ex=+0.020, p= 71/200) | w0 p/f= 0.0%(0.2%) q-= 0.0%( 1.3%) -m= 9.1%(1.7%) | t/(k+t) H1->H2=58.4->55.7% (-2.8pp)
+ZL_AST_RING          (n=16) | LLR int=+0.004 vs wrap=-0.255 (null=-0.015, ex=-0.241, p=196/200) | w0 p/f= 0.0%(0.0%) q-= 0.0%( 2.3%) -m= 6.2%(0.5%) | t/(k+t) H1->H2=49.1->39.6% (-9.5pp)
+ZL_ROS_RING          (n=10) | LLR int=+0.022 vs wrap=-0.027 (null=-0.062, ex=+0.036, p= 19/200) | w0 p/f= 0.0%(0.0%) q-= 0.0%( 1.9%) -m= 0.0%(2.2%) | t/(k+t) H1->H2=40.0->37.6% (-2.4pp)
+ZL_F57V_RING         (n= 4) | LLR int=+0.063 vs wrap=-0.091 (null=+0.060, ex=-0.151, p=171/200) | w0 p/f= 0.0%(4.3%) q-= 0.0%( 0.6%) -m= 0.0%(4.3%) | t/(k+t) H1->H2=35.7->43.5% (+7.8pp)
+
+--- PART 3: Rosettes (534 tokens, 355 types) Overlap by Section ---
+  Rosettes types present in section: H:49.0%  B:34.1%  S:50.4%  P:22.8%  T:31.3%  C:24.5%
+
+================ IT (IT2a-n.txt) ================
+--- PART 1: Morphology & Seam Audit (Rosettes, Zodiac, Astro, f57v) ---
+ZOD_RING         | n= 44 tok=1181 | len=5.10 Hap=78.0% rig=0.64 | inB=70.2% inA=64.6% | E->P ex=+11.0( 7/60) | SH->q= +0.7pp | AA=0.44% ABA=0.91%
+ZOD_LABEL        | n=297 tok= 364 | len=5.38 Hap=85.4% rig=0.55 | inB=55.2% inA=48.6% | E->P ex=+203.4( 0/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+ZOD_PROSE        | n= 14 tok= 100 | len=4.28 Hap=82.7% rig=0.77 | inB=77.0% inA=75.0% | E->P ex=+47.6(15/60) | SH->q= +9.8pp | AA=2.33% ABA=0.00%
+AST_RING         | n= 17 tok= 452 | len=5.02 Hap=80.8% rig=0.67 | inB=67.9% inA=64.6% | E->P ex= -1.2(36/60) | SH->q= +1.3pp | AA=1.38% ABA=0.48%
+AST_PROSE        | n= 74 tok= 389 | len=5.14 Hap=85.8% rig=0.62 | inB=69.7% inA=66.3% | E->P ex= -9.2(40/60) | SH->q= +5.7pp | AA=0.32% ABA=0.41%
+AST_LABEL        | n=143 tok= 197 | len=5.38 Hap=92.2% rig=0.47 | inB=50.3% inA=50.3% | E->P ex=+33.0(16/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+AST_RADIAL       | n=123 tok= 321 | len=5.21 Hap=87.0% rig=0.56 | inB=60.1% inA=58.3% | E->P ex=+55.7( 1/60) | SH->q=+11.6pp | AA=0.00% ABA=0.00%
+F57V_RING        | n=  4 tok= 165 | len=2.30 Hap=74.7% rig=0.73 | inB=66.7% inA=60.6% | E->P ex=+99.9( 0/60) | SH->q= -0.7pp | AA=2.48% ABA=0.00%
+ALL_RINGS        | n= 65 tok=1798 | len=4.83 Hap=77.7% rig=0.66 | inB=69.3% inA=64.2% | E->P ex= +7.2( 5/60) | SH->q= +0.9pp | AA=0.87% ABA=0.72%
+ALL_LABELS       | n=445 tok= 566 | len=5.40 Hap=86.9% rig=0.52 | inB=53.2% inA=48.8% | E->P ex=+120.3( 0/60) | SH->q= +0.0pp | AA=0.00% ABA=0.00%
+
+--- PART 2: Cyclic Ring-Closure Test (w_{L-1} -> w_0) & Within-Ring k->t Clock ---
+IT_ALL_RINGS         (n=64) | LLR int=+0.016 vs wrap=-0.057 (null=-0.011, ex=-0.046, p=165/200) | w0 p/f= 0.0%(0.5%) q-= 0.0%( 1.6%) -m= 6.2%(1.6%) | t/(k+t) H1->H2=53.6->52.0% (-1.6pp)
+IT_ZOD_RING          (n=44) | LLR int=+0.028 vs wrap=-0.028 (null=-0.042, ex=+0.014, p= 79/200) | w0 p/f= 0.0%(0.2%) q-= 0.0%( 1.4%) -m= 6.8%(1.8%) | t/(k+t) H1->H2=56.4->57.0% (+0.6pp)
+IT_AST_RING          (n=16) | LLR int=-0.032 vs wrap=-0.198 (null=+0.013, ex=-0.210, p=194/200) | w0 p/f= 0.0%(0.0%) q-= 0.0%( 2.4%) -m= 6.2%(0.5%) | t/(k+t) H1->H2=49.6->39.7% (-9.9pp)
+IT_F57V_RING         (n= 4) | LLR int=+0.060 vs wrap=+0.180 (null=+0.092, ex=+0.088, p=110/200) | w0 p/f= 0.0%(4.5%) q-= 0.0%( 0.6%) -m= 0.0%(2.5%) | t/(k+t) H1->H2=28.6->46.2% (+17.6pp)
+
+--- PART 3: Rosettes (0 tokens, 0 types) Overlap by Section ---
+  Rosettes types present in section: H:0.0%  B:0.0%  S:0.0%  P:0.0%  T:0.0%  C:0.0%
+

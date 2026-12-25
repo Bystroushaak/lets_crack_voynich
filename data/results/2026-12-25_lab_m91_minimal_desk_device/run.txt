@@ -1,0 +1,17 @@
+======================================================================================================================
+M91 (Wave 4 — Family H4): Minimal 73-Piece Physical Desk Device (5 Rules, ZERO 2D Bigram Tables) & Free Entropy H_free
+======================================================================================================================
+
+--- 1. Device Complexity & Exact Free Choice Entropy H_free (bits/word, 100.0% RT across 23085 tokens) ---
+  Physical strips : 10 P + 45 M + 18 E = 70 pieces (+ 12 short glue pieces) | ZERO 2D word-bigram tables!
+  Model H_free    : H_P=1.68 + H_M=4.12 + H_E=2.39 + H_glue=1.06 = 9.25 bits/word
+  Blind EVEN ZL   : 73-piece coverage=58.7% | Cross-Entropy: P=2.11 + M=4.77 + E=2.26 = 9.14 bits/word
+  Blind EVEN IT   : 73-piece coverage=58.9% | Cross-Entropy: P=2.14 + M=4.72 + E=2.24 = 9.10 bits/word
+
+--- 2. Simultaneous Audit across 14 Live Fingerprints: M91 Minimal (73 pieces) vs M66 (~20 tables) vs Currier B ---
+Corpus          |  E->P/P->E  SH->q  Hap% TTR1k RealB    AA/ABA |  g4_kt      <->q      <->t | I394_r  w0_zT |    K3    S4
+--------------------------------------------------------------------------------------------------------------------------
+M91_MINIMAL_73  |  79(13.6x) +30.5p 53.2% 0.513   67% 0.32/0.79 | +22.1p   28-> 4%   51->80% | +0.074  +51.9 | 0.00x   0/0
+M66_20_TABLES   |  67( 5.7x) +12.8p 68.7% 0.461   86% 0.55/0.92 | +11.4p   n/a       n/a     | +0.003   +0.9 | 0.00x   0/0
+CURRIER_B_ZL    | 248(15.1x) +16.5p 67.5% 0.493  100% 0.92/1.02 | +16.5p   19-> 7%   27->31% | +0.093   +5.9 | 1.38x  0/15
+CURRIER_B_IT    | 234(14.5x) +16.1p 67.1% 0.502   96% 0.92/0.95 | +15.9p   19-> 8%   26->33% | +0.106   +6.3 | 1.41x  0/13

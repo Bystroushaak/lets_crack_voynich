@@ -1,0 +1,13 @@
+both ways: mark + base == word on 2248 line starts with a mark
+B: 1828 lines, 982 with a mark
+  text                   clashes  marked at a clash   dealt in the base     z      reach   | same start: text   lines dealt   marks dealt   bases dealt
+  B, manuscript              88     38.0                32.8 ±  3.3         +1.6    27/300   |              152.0    200.7         188.0         208.2
+  B, GlyphFirst 0.5         140     93.2                55.1 ±  4.2         +9.2   20/20    |               98.3    191.7         189.4         156.6
+  B, WordChosen 0.5          94     44.7                36.9 ±  3.1         +2.5   12/20    |              153.2    192.5         172.9         194.0
+
+A: 1095 lines, 600 with a mark
+  text                   clashes  marked at a clash   dealt in the base     z      reach   | same start: text   lines dealt   marks dealt   bases dealt
+  A, manuscript              80     61.0                41.5 ±  3.5         +5.5     0/300   |               52.0    121.2         115.4         102.8
+  A, GlyphFirst 0.5         116     86.0                62.0 ±  4.1         +6.0   20/20    |               62.8    119.0         116.9          98.5
+  A, WordChosen 0.5          86     55.6                45.6 ±  3.7         +2.7   16/20    |               94.5    119.3         111.1         120.9
+

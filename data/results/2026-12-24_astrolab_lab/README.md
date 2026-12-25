@@ -27,7 +27,7 @@ traced back; those codes are not facts of this repository.
 **Imported as measurements, not reviewed.** A run gets a fact code (I###) only after review, like I676 to I678. Until
 then a lab run states what its author found, in the author's strength of wording.
 
-Runs taken from the lab on 25 Dec 2026: everything recorded under `runs/` up to then, 69 runs (folders `2026-12-24_lab_*` and two dated 25 Dec). Later runs are added in later imports. Two runs are not imported again because they are
+Runs taken from the lab on 25 Dec 2026: everything recorded under `runs/` up to then, 69 runs (folders `2026-12-24_lab_*` and two dated 25 Dec). Second import, evening of 25 Dec 2026: 22 more runs (m80 to m92 and eight of fable_astrolab), all dated 25 Dec. Later runs are added in later imports. Two runs are not imported again because they are
 already here: `rigid_line` (I677) and `difference_table` (I678).
 
 ## Files

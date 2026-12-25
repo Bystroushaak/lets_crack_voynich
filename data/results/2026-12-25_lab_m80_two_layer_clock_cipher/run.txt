@@ -1,0 +1,46 @@
+==================================================================================================================
+M80 (Wave 3 — Family G2): (1) Residual Information Audit of Within-Line Clock Channels (k/t & e/ee)
+                          (2) 100%-RT Two-Layer Break-Reset Cipher (M64 + M65 Split vs K3/STEP4/Clock)
+==================================================================================================================
+
+--- 1. Round-Trip Verification: Clock Stego Plants + Two-Layer Break-Reset Cipher ---
+  [RT OK] PLANT_CLOCK_100   : 10874 bits -> 2609 Latin chars (100.0% RT)
+  [RT OK] PLANT_CLOCK_DRIFT : 10874 bits -> 2609 Latin chars (100.0% RT)
+  [RT OK] PLANT_CLOCK_KTEE  : 16074 bits -> 3851 Latin chars (100.0% RT)
+  [RT OK] M80TwoLayerBreakCipher: 23085 decoded digrams across 83 folios (100.0% RT)
+
+--- 2. PART 1A: Residual Information Audit on Pure k/t Stream (vs 40x Pos-Conditioned 1-Step Markov Null) ---
+Corpus             | N_sym | LZMA_gn    p | CMI2_ex    p | H4_gain    p |  R8_ex%    p |  XL_MI    p
+----------------------------------------------------------------------------------------------------
+PLANT_KT_LAT_100   | 10874 |  +239.3  0/40 |   +5.41  0/40 |   +21.2  0/40 |  +0.098  0/40 |  +5.34  0/40
+PLANT_KT_LAT_DRF   | 10874 |    -2.6 30/40 |   +1.87  0/40 |    +1.9 10/40 |  +0.005 10/40 |  +1.80  0/40
+M80_TWOLAYER_LAT   | 10485 |    +6.1 10/40 |   -0.09 21/40 |    +4.5 14/40 |  -0.002 23/40 |  +0.39  6/40
+M66_0PT_CODEX      | 10874 |    +0.2 20/40 |   +1.51  7/40 |    +4.7 12/40 |  +0.068 10/40 |  +2.38  7/40
+CURRIER_B_ZL       | 10797 |    +6.6 10/40 |   +3.04  0/40 |   +14.8  6/40 |  +0.173  0/40 |  +8.20  0/40
+CURRIER_B_IT       | 10895 |    +8.2  5/40 |   +2.53  0/40 |   +15.5  9/40 |  +0.213  0/40 |  +6.91  0/40
+CURRIER_A_ZL       |  4549 |    +3.2 23/40 |   +2.50  5/40 |    -9.5 25/40 |  -0.016 24/40 |  +0.60 17/40
+CURRIER_A_IT       |  4668 |   -13.4 39/40 |   -0.11 20/40 |    +2.4 18/40 |  -0.057 32/40 |  +0.32 12/40
+
+--- 3. PART 1B: Residual Audit on Pure e/ee Stream & Combined (k/t + e/ee) Stream ---
+  [PURE_EE]
+  PLANT_KTEE_LAT   | 10454 |    +2.2 24/40 |   +0.66  4/40 |    +0.2 20/40 |  +0.004 13/40 |  -0.45 36/40
+  M80_TWOLAYER_LAT |  9186 |    +4.3 16/40 |   -0.37 39/40 |    +1.0 18/40 |  -0.025 32/40 |  -0.31 27/40
+  M66_0PT_CODEX    | 10454 |   -11.2 38/40 |   -0.54 31/40 |    +3.8 16/40 |  -0.073 34/40 |  -0.25 26/40
+  CURRIER_B_ZL     | 10106 |    -2.2 26/40 |   +1.39  2/40 |    -2.7 21/40 |  +0.080 10/40 |  +1.20  3/40
+  CURRIER_B_IT     | 10114 |    +4.1 18/40 |   +1.52  2/40 |    -4.5 23/40 |  +0.027 16/40 |  +0.00 17/40
+  [COMB_KTEE_BIN]
+  PLANT_KTEE_LAT   | 16074 |  +221.0  0/40 |   +6.46  0/40 |   +19.0  0/40 |  +0.089  0/40 |  +4.74  0/40
+  M80_TWOLAYER_LAT | 15043 |    -1.1 25/40 |   +0.52  1/40 |    +1.8 19/40 |  -0.043 35/40 |  -0.37 37/40
+  M66_0PT_CODEX    | 16074 |   +11.8  3/40 |   +1.76  0/40 |    -0.8 19/40 |  +0.042  8/40 |  -1.68 36/40
+  CURRIER_B_ZL     | 15442 |    -1.7 28/40 |   +2.86  0/40 |   +11.5 12/40 |  +0.237  0/40 |  +0.91  3/40
+  CURRIER_B_IT     | 15551 |    +2.2 15/40 |   +2.29  0/40 |   +10.4 12/40 |  +0.205  3/40 |  +0.13 14/40
+
+--- 4. PART 2: Two-Layer Break-Reset Cipher vs Currier B (M64, M65, K3/STEP4 & Local Walls) ---
+  M80_TWOLAYER_LAT   | int_gal4=+20.3pp | <->: q 17.9%->8.9%, t 34.8%->44.9% | K3=0.61x S4=0/1 | K4_S/D=1.02x SH->q=+8.0pp Hap=12.6% TTR1k=0.310
+  CURRIER_B_ZL       | int_gal4=+16.5pp | <->: q 18.8%->7.5%, t 26.5%->31.4% | K3=1.38x S4=0/15 | K4_S/D=1.78x SH->q=+16.5pp Hap=67.5% TTR1k=0.493
+  CURRIER_B_IT       | int_gal4=+15.9pp | <->: q 19.0%->8.5%, t 25.8%->32.8% | K3=1.41x S4=0/13 | K4_S/D=1.79x SH->q=+16.1pp Hap=67.1% TTR1k=0.502
+
+--- 5. PART 3: Dissection of k/t Cross-Line XL_MI (Within-Para Line Shuffle: Wrap Carry vs Para Weather) ---
+  M66_0PT_CODEX    | obs XL_MI=11.35 mbit (within-para shuf=13.18, ex=-1.82, p= 65/100) | same_kt=58.22% (shuf=59.08%, ex=-0.86pp)
+  CURRIER_B_ZL     | obs XL_MI=12.72 mbit (within-para shuf= 2.57, ex=+10.15, p=  0/100) | same_kt=60.23% (shuf=56.92%, ex=+3.31pp)
+  CURRIER_B_IT     | obs XL_MI=11.22 mbit (within-para shuf= 3.01, ex=+8.22, p=  0/100) | same_kt=59.98% (shuf=57.38%, ex=+2.60pp)
