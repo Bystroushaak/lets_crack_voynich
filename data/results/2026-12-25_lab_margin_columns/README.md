@@ -46,3 +46,5 @@ The margin of the prose and the drawn columns are two different things: the pros
 
 ## Limits
 Four short columns, only ZL (and his reading of `f66r`). Tables of the prose from the bodies of paragraphs of B and A. Point 3 can be answered only after composing with the length of the line and with the drawings.
+
+Review note (25 Dec 2026, wheel agent): the columns of f66r and f49v use another alphabet than prose line starts (on f66r q 0 of 34); the order cannot be judged, the plant is seen only in 29 to 36 %. See I393, I635, I636. No fact.

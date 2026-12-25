@@ -36,3 +36,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m91_minimal_de
   - Model `H_free`: **`9.25 bit/word`** (`H_P = 1.68 + H_M = 4.12 + H_E = 2.39 + H_glue = 1.06`).
   - **Blind holdout on the `EVEN` folios of B (`58.8 %` coverage by 70 pieces):** **`Cross-Entropy = 9.14 bit/word` (ZL) / `9.10 bit/word` (IT)** (`P = 2.11 + M = 4.77 + E = 2.26`).
 - **Forced condition going on:** The whole 14-item architecture of Currier B does not need 20 tables — ~70 pieces + 5 physical rules of the hand are enough. After all 5 walls are satisfied in the scribe's hand, `~9.1 bits/word` of free decision remain (mainly `4.7` bits in the core `M` and `2.2` bits in the ending `E`), without the tests `M26–M90` finding a fingerprint of continuous language in these bits.
+
+Review note (25 Dec 2026, wheel agent): a generator tuned to the fingerprints, like m59 and m66; run.txt has 73 pieces where the author's text says 70, not reconciled. "Physical rules of the hand" is the author's reading. No fact.

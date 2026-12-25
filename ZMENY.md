@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 25 Dec 2026
 
+- 18:53 · **In A the extra first sign of a line goes with the line above: it appears where the word would start like the line above (I684).** In B the choice of word already avoids it. I682 is a refinement of the older E20. From the review of the second lab import; the rest are walls and notes. → `docs/fakta/fakta.toml` (I684, I682, E20)
 - 18:47 · **22 more lab runs are in, as measurements, not reviewed** (m80 to m92 and eight on margins, marks and the line above). → `data/results/2026-12-25_lab_*`
 - 05:36 · **A whole word does not carry a plaintext word through a code book (I683).** Rare words do not meet again in paragraphs elsewhere more than in a mechanism without input (1.03 against 1.16 to 1.29 for text with content). All 69 lab runs are now reviewed: five facts (I679 to I683, I680 narrowed), the walls and measurements listed in `machines.toml`. → `docs/fakta/fakta.toml` (I683), `remotefox/astra/machines.toml`
 - 05:25 · **Line starts change one way down a paragraph, `y` to `d` to `q` to `ch` / `sh`, in A and B, and the second line hardly starts with `q` (I682).** From the second batch of lab runs, recounted. I680 is narrowed: the growth of `ee` with other words is only the seam; the growth of `t` with earlier gallows words holds. → `docs/fakta/fakta.toml` (I680, I682)

@@ -42,3 +42,5 @@ Imported from the astrolab lab (run runs/neon2/2026-12-25_m92_pe_harmony_and_fiv
 ## Verdict
 1. **Global `P ↔ E` edge-harmony (`PLANT_PE_HARMONY`) is REFUTED:** cross-core transfer from `TOP30_M` to `RARE_M` is null in both Currier B (`+9.7/+0.3 mbit, p=8–43/80`) and Currier A (`-0.5/+3.8 mbit, p=23–37/80`) and across all 5 hands (vs `+147.1 mbit, p=0/80` in `PLANT_PE_HARMONY`).
 2. **All 5 scribal hands (`H1–H5`) exhibit strong core-specific `P ↔ E | M` coupling (`+45..+132 mbit, 0/40`),** concentrated on `TOP30_M` (and extending to `RARE_M` in `H3 Stars`, `+30.4/+31.6 mbit, 0/40`, still without global transfer). This matches **`PLANT_WHOLE_LEX`**: scribes rely on core-specific memorized whole-word habits (`P+E` bound per `M`), directly explaining `words_as_units`'s `+4..+6%` book-wide coupling.
+
+Review note (25 Dec 2026, wheel agent): the tie of the start and end of a word given its core (+90 / +71 mbit in all five hands) does not carry over from frequent cores to rare ones; see I664, I667. No fact.

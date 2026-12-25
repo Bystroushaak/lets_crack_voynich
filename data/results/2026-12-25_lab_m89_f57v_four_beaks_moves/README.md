@@ -31,3 +31,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m89_f57v_four_
 - **Where all 7 pure 1-ring moves broke (forced condition going on):**
   - All 7 have a closed vocabulary (`TTR1k = 0.014–0.101`, **`Hapax = 0.0 %`** vs B `0.50` / `68 %`) and a massive `STEP4` (`9/147` up to `334/2,492`).
   - **Conclusion:** the 4-quarter geometry of `f57v` (`4×17`) naturally explains the `15×` forward seam `E→P >> P→E`, `SH→q` and `AA < ABA` (selection of a quarter by the past ending), but to reach `TTR1k = 0.50` and `Hapax = 68 %` a word must be composed combinatorially from 3 independently selectable pieces `P + M + E` (plus the marginal glued words `GLUED_2`).
+
+Review note (25 Dec 2026, wheel agent): the move by the quarter chosen by the end of the word before is a seam built into the construction; I640 and I438 find the drawn quarters steer transitions no more than another wheel of the same items. No plant. No fact.

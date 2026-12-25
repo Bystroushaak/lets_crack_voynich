@@ -35,3 +35,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m86_selective_
 - **Forced condition going on:** The `E14` added character on `w0` is not a `SET`/reset of the wheel (`k/t` runs on smoothly through `E14`); the only weakenings of the cross-line `k/t` memory inside a paragraph lie at the hard divider after `-m` (`p=3–6/200`), body `p/f` (`p=10–12/200`) and rare `w0` (`p=1–11/200`). An occasional `SET` does heal the FSM avalanche (`6 %`), but does not solve the breaking of the 4 local walls of B.
 
 Note at import (25 Dec 2026): what this run says about RemoteFox (his query, remark or intuition) is the lab author's paraphrase, not his words; his own wording is not quoted here.
+
+Review note (25 Dec 2026, wheel agent): five candidates for the SET, three came out at p 3 to 12 of 200 with no correction for the number of candidates; the cure for the error avalanche is a property of the machine, not of the manuscript. No fact.
