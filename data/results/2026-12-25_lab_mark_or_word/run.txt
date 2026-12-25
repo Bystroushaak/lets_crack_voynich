@@ -1,0 +1,17 @@
+both ways: mark + base == word on 2248 of 4174 line starts with a mark
+B: 1828 lines in 399 paragraph bodies; marks - 846, s 240, y 196, d 170, t 104, q 67, o 65
+  kinds (mark+base): -+q 209, -+d 175, -+o 153, -+y 127, s+a 124, s+o 96, q+o 65, y+ch 63, d+sh 60, d+ch 56
+  text                 seen          mark          base          kind          | seen, marks dealt in the base   seen, bases dealt in the mark
+  B, manuscript         +4.4   0/300    +0.5  88/300    +1.4  24/300    +1.4  32/300   |  +4.0   0/300                     +5.0   0/300
+  d over q: as a mark 38:27, as the start of the word 39:17; y over d: as a mark 36:24, as the start of the word 26:20; o over q: as a mark 13:2, as the start of the word 29:24; s over q: as a mark 40:39, as the start of the word 10:9
+  B, MarkSteps 0.15     +4.3 12/12    +12.4 12/12     +0.0  1/12     +0.9  1/12    |  +4.7 11/12                      -0.1  0/12 
+  B, WordSteps 0.15     +0.7  2/12     +0.8  3/12    +10.7 12/12     +3.0  8/12    |  -0.2  1/12                      +0.6  3/12 
+
+A: 1095 lines in 205 paragraph bodies; marks - 495, y 145, d 110, o 65, q 57, t 57, s 53
+  kinds (mark+base): -+o 151, -+q 109, -+d 92, q+o 57, y+ch 55, -+y 53, d+ch 46, ch+o 41, sh+o 40, -+sh 37
+  text                 seen          mark          base          kind          | seen, marks dealt in the base   seen, bases dealt in the mark
+  A, manuscript         +5.3   0/300    +0.5  86/300    +1.1  43/300    +3.3   0/300   |  +3.6   1/300                     +5.1   0/300
+  d over q: as a mark 21:16, as the start of the word 12:3; y over d: as a mark 28:20, as the start of the word 9:4; o over q: as a mark 15:8, as the start of the word 48:26; s over q: as a mark 15:7, as the start of the word 1:3
+  A, MarkSteps 0.15     +1.9  4/12     +7.0 12/12     +0.1  1/12     +0.1  1/12    |  +2.0  5/12                      -0.1  0/12 
+  A, WordSteps 0.15     +0.3  1/12     +1.4  2/12     +8.7 12/12     +4.2 11/12    |  -0.8  0/12                      +0.3  1/12 
+

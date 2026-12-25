@@ -1,0 +1,23 @@
+======================================================================================================================
+M88 (Wave 4 — Family H5): Lossy / Consonant-Skeleton (Abbreviaturae) Cipher Inside Live Currier B Seam Frame
+======================================================================================================================
+  [FRAME] ODD Currier B frame initialized with 169 distinct M_col cores (13x13 grid)
+
+--- 1. Round-Trip Verification (100% RT Consonant-Skeleton Recovery from Surface B Words) ---
+  [RT OK] ABJ_1_STATIC_1C   : 23084 consonant units decoded from surface B words (100.0% RT)
+  [RT OK] ABJ_2_AUTO_2C     : 23084 consonant units decoded from surface B words (100.0% RT)
+  [RT OK] ABJ_3_FSM_2C      : 23084 consonant units decoded from surface B words (100.0% RT)
+  [RT OK] ABJ_4_STEM_CB     : 23084 consonant units decoded from surface B words (100.0% RT)
+  [RT OK] ABJ_NULL_0PT      : 23084 consonant units decoded from surface B words (100.0% RT)
+
+--- 2. Local Currier B Walls vs Unmasked M_col Core Cryptanalysis ---
+Corpus           | K4_SD  SH->q  Hap% TTR1k     AA/ABA |  K3_W   S4W |  K3_M    S4M |  PF5_M    p |  T10_M |  MI_M(mbit)
+------------------------------------------------------------------------------------------------------------------------
+ABJ_1_STATIC_1C  | 1.06x +13.7p 14.0% 0.375  0.18/0.53 | 0.75x   0/2 | 1.39x 49/466 | +1.32  0/30 | +4.34z | +154.1( 0)
+ABJ_2_AUTO_2C    | 1.09x  +9.3p 11.3% 0.444  0.16/0.27 | 4.93x   0/1 | 2.93x   6/19 | +0.03 10/30 | +5.70z |   +8.7( 1)
+ABJ_3_FSM_2C     | 1.19x +10.5p 10.5% 0.443  0.17/0.30 | 4.27x   0/1 | 1.69x   0/12 | +0.04 11/30 | +3.57z |   +0.9( 8)
+ABJ_4_STEM_CB    | 3.30x +12.4p 10.3% 0.449  0.20/0.40 | 3.66x  4/33 | 4.87x 206/697 | +3.48  0/30 | +0.00z | +422.7( 0)
+ABJ_NULL_0PT     | 0.97x  +8.3p 10.2% 0.451  0.14/0.26 | 0.00x   0/0 | 2.25x    0/8 | +0.05  9/30 | +5.65z |   -3.9(16)
+M66_0PT_CODEX    | 1.56x +13.4p 68.5% 0.462  0.51/0.80 | 2.07x   0/4 | 1.05x 79/1071 | +0.08 10/30 | +8.74z |  +19.2( 0)
+CURRIER_B_ZL     | 1.78x +16.5p 67.9% 0.494  0.92/1.02 | 1.38x  0/15 | 1.08x 206/1873 | +0.15  2/30 | +12.14z |   +5.6( 8)
+CURRIER_B_IT     | 1.79x +16.1p 67.1% 0.502  0.92/0.95 | 1.41x  0/13 | 1.11x 201/1850 | +0.03 16/30 | +10.79z |  +17.4( 1)

@@ -1,0 +1,50 @@
+zl: columns of first signs one under the other; 150 deals; mirror against 10000 relabelings.
+  language  column        pairs   signs                        one way: inside      rank        mirror r   as low
+  B         first word     1394   d y s q o t sh ch l           +6.4   0/150    +4.7   0/150   -0.43         40/10000
+  B         second word    1357   ch o sh q a l d k y           +2.1   6/150    +1.8  10/150   -0.10       2903/10000
+  B         third word     1322   q o ch sh l a d y k           +0.8  33/150    +0.6  41/150   -0.16       1864/10000
+  B         last word      1282   o ch a q d l r sh y           +3.8   0/150    +3.2   0/150   +0.02       5599/10000
+  A         first word     1014   o d y q s sh t ch             +8.0   0/150    +5.9   0/150   -0.13       2628/10000
+  A         second word     800   ch o sh q d k cth y           +1.1  18/150    +0.5  41/150   -0.02       4479/10000
+  A         third word      767   ch o q d sh k cth y s         +1.3  17/150    +0.9  21/150   -0.14       2073/10000
+  A         last word       805   d ch o s cth y q a sh         -0.8 112/150    -1.0 123/150   +0.09       7055/10000
+  words of B against line starts of A (d y s q o t sh ch): mirror r -0.33, as low 610/10000
+  words of A against line starts of B (d y s q o t sh ch): mirror r -0.22, as low 1317/10000
+  B: track of the words d sh q o ch l s y t; write(read(run)) == run on 2324/2324 runs along lines, write(read(run)) == run on 437/437 runs down
+  B: strongest pairs along the line and the same down the margin: q>sh -9.5 / +2.6, q>o +5.0 / -2.4, d>q -4.5 / +3.2, s>q -3.6 / +0.3, ch>l +3.3 / +1.2
+  B: planted mirror (line read upward), strength 0.50: share of relabelings as low, median 0.0130, at most 1 % in 5/10 texts
+  B: planted mirror (line read upward), strength 0.25: share of relabelings as low, median 0.1160, at most 1 % in 2/10 texts
+  B: planted mirror (line read upward), strength 0.10: share of relabelings as low, median 0.3120, at most 1 % in 1/10 texts
+  B: planted mirror (walk on the ring), strength 0.50: share of relabelings as low, median 0.0410, at most 1 % in 0/10 texts
+  A: track of the words o ch sh q y t d s; write(read(run)) == run on 1276/1276 runs along lines, write(read(run)) == run on 249/249 runs down
+  A: strongest pairs along the line and the same down the margin: q>sh -6.1 / +0.5, q>s +3.1 / -1.2, d>t -2.8 / +2.0, d>ch -2.1 / -0.8, y>q -2.0 / -3.3
+  A: planted mirror (line read upward), strength 0.50: share of relabelings as low, median 0.0140, at most 1 % in 3/10 texts
+  A: planted mirror (line read upward), strength 0.25: share of relabelings as low, median 0.0750, at most 1 % in 2/10 texts
+  A: planted mirror (line read upward), strength 0.10: share of relabelings as low, median 0.1690, at most 1 % in 0/10 texts
+  A: planted mirror (walk on the ring), strength 0.50: share of relabelings as low, median 0.0110, at most 1 % in 5/10 texts
+
+it: columns of first signs one under the other; 150 deals; mirror against 10000 relabelings.
+  language  column        pairs   signs                        one way: inside      rank        mirror r   as low
+  B         first word     1369   d y q s o t sh l ch           +7.5   0/150    +4.4   0/150   -0.49         13/10000
+  B         second word    1330   o sh q ch a l k d y           +1.4  14/150    +0.9  31/150   -0.12       2628/10000
+  B         third word     1295   q o ch sh l d a y k           +0.9  27/150    +0.6  35/150   -0.06       3744/10000
+  B         last word      1261   o ch a q l d r sh y           +5.3   0/150    +3.9   0/150   +0.00       5063/10000
+  A         first word      990   o d y q sh s t ch             +8.6   0/150    +6.8   0/150   -0.20       1478/10000
+  A         second word     793   ch o sh d q k cth y           +0.6  45/150    -0.1  75/150   -0.07       3639/10000
+  A         third word      755   ch o q sh d k cth y s         +1.8   6/150    +1.5  19/150   -0.18       1483/10000
+  A         last word       805   d o ch s cth y q sh a         -0.5 106/150    -1.0 124/150   -0.03       4322/10000
+  words of B against line starts of A (d y q s o t sh ch): mirror r -0.31, as low 629/10000
+  words of A against line starts of B (d y q s o t sh ch): mirror r -0.32, as low 466/10000
+  B: track of the words d sh q s y t o ch l; write(read(run)) == run on 2252/2252 runs along lines, write(read(run)) == run on 430/430 runs down
+  B: strongest pairs along the line and the same down the margin: q>sh -9.3 / +2.5, d>q -5.0 / +3.1, q>o +5.0 / -2.7, q>s +3.6 / -0.4, t>ch -3.1 / -2.0
+  B: planted mirror (line read upward), strength 0.50: share of relabelings as low, median 0.0010, at most 1 % in 6/10 texts
+  B: planted mirror (line read upward), strength 0.25: share of relabelings as low, median 0.0270, at most 1 % in 3/10 texts
+  B: planted mirror (line read upward), strength 0.10: share of relabelings as low, median 0.3120, at most 1 % in 0/10 texts
+  B: planted mirror (walk on the ring), strength 0.50: share of relabelings as low, median 0.1530, at most 1 % in 0/10 texts
+  A: track of the words o ch sh q t d y s; write(read(run)) == run on 1240/1240 runs along lines, write(read(run)) == run on 250/250 runs down
+  A: strongest pairs along the line and the same down the margin: q>sh -5.8 / +0.5, q>s +3.1 / -1.4, sh>ch -2.1 / +0.0, d>t -2.0 / +2.1, d>q -2.0 / +2.4
+  A: planted mirror (line read upward), strength 0.50: share of relabelings as low, median 0.0130, at most 1 % in 5/10 texts
+  A: planted mirror (line read upward), strength 0.25: share of relabelings as low, median 0.0930, at most 1 % in 2/10 texts
+  A: planted mirror (line read upward), strength 0.10: share of relabelings as low, median 0.2250, at most 1 % in 0/10 texts
+  A: planted mirror (walk on the ring), strength 0.50: share of relabelings as low, median 0.0080, at most 1 % in 8/10 texts
+

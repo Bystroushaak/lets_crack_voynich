@@ -1,0 +1,20 @@
+f66r, his reading (34 signs): y o s sh y d o f (169) x air d sh y f f y o d s f e (172) x t o (195) l r t o x p d
+    against prose B: frequent line starts 20/34 (as few in 0/10000 samples), `q` 0 (as few in 39/10000); order -7.2 over 13 pairs, z -1.9, reach 1939/2000; planted columns seen 86/300
+    against prose A: frequent line starts 19/34 (as few in 0/10000 samples), `q` 0 (as few in 42/10000); order +13.5 over 13 pairs, z +2.8, reach 6/2000; planted columns seen 105/300
+
+f66r, ZL (34 signs): y o s sh y d o f @169; x air d sh y f f y o d s f c @172; x t o @195; l r t o x p d
+    against prose B: frequent line starts 20/34 (as few in 0/10000 samples), `q` 0 (as few in 37/10000); order -7.2 over 13 pairs, z -2.0, reach 1945/2000; planted columns seen 87/300
+    against prose A: frequent line starts 19/34 (as few in 0/10000 samples), `q` 0 (as few in 40/10000); order +13.5 over 13 pairs, z +3.0, reach 3/2000; planted columns seen 109/300
+
+f49v, ZL (26 signs): f o r y e @140; k s p o @192; y e @140; @164; p o @192; y e @140; d y e k y
+    against prose B: frequent line starts 10/26 (as few in 0/10000 samples), `q` 0 (as few in 141/10000); order -2.1 over 1 pairs, z -1.1, reach 1774/2000; planted columns seen 71/300
+    against prose A: frequent line starts 10/26 (as few in 0/10000 samples), `q` 0 (as few in 144/10000); order -1.9 over 1 pairs, z -0.7, reach 1485/2000; planted columns seen 77/300
+
+f76r, ZL (9 signs): s d q s o l k r s
+    against prose B: frequent line starts 7/9 (as few in 428/10000 samples), `q` 1 (as few in 5972/10000); order +0.3 over 5 pairs, z +0.1, reach 929/2000; planted columns seen 26/300
+    against prose A: frequent line starts 6/9 (as few in 25/10000 samples), `q` 1 (as few in 5904/10000); order -1.8 over 4 pairs, z -0.7, reach 1475/2000; planted columns seen 33/300
+
+f75v, ZL (6 signs): s l l o r s
+    against prose B: frequent line starts 5/6 (as few in 2061/10000 samples), `q` 0 (as few in 3790/10000); order +0.5 over 3 pairs, z +0.3, reach 799/2000; planted columns seen 18/300
+    against prose A: frequent line starts 3/6 (as few in 7/10000 samples), `q` 0 (as few in 3738/10000); order +0.0 over 0 pairs, z -0.0, reach 1467/2000; planted columns seen 23/300
+

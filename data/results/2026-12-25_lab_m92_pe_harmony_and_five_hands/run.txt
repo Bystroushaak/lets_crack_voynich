@@ -1,0 +1,27 @@
+=== M92: Within-Word P <-> E | M Harmony vs Whole-Word Lexicon Across All 5 Hands ===
+PLANT_INDEP_PME      (n=16589) | I(P;E|M) ALL= +1.1( 7/40) | TOP30= +1.5(10/40) | RARE= -3.8(28/40) | CrossCore_TOP->RARE=  -2.1 mbit (p=55/80)
+PLANT_WHOLE_LEX      (n=16589) | I(P;E|M) ALL=+104.9( 0/40) | TOP30=+124.0( 0/40) | RARE=-15.6(40/40) | CrossCore_TOP->RARE=  +2.5 mbit (p=28/80)
+PLANT_PE_HARMONY     (n=16589) | I(P;E|M) ALL=+169.7( 0/40) | TOP30=+187.9( 0/40) | RARE=+60.4( 0/40) | CrossCore_TOP->RARE=+147.1 mbit (p= 0/80)
+RT CHECK: 3/3 calibration modes 100% verified.
+
+--- Currier B & A (ZL + IT) ---
+CURRIER_B_ZL         (n=16589) | I(P;E|M) ALL=+90.1( 0/40) | TOP30=+100.9( 0/40) | RARE=+16.3( 1/40) | CrossCore_TOP->RARE=  +9.7 mbit (p= 8/80)
+    RARE_M harmony (+): 'o'+'y'(106/94), ''+'l'(172/161), ''+'dy'(265/255), 'y'+'dy'(45/36), 'qo'+''(29/20), 'o'+'s'(22/14)
+    RARE_M harmony (-): 'q'+'dy'(6/10), 'y'+'l'(7/14), 'o'+'r'(42/49), 'o'+'dy'(141/157), ''+'y'(360/380)
+CURRIER_B_IT         (n=16198) | I(P;E|M) ALL=+71.4( 0/40) | TOP30=+79.4( 0/40) | RARE=+24.5( 0/40) | CrossCore_TOP->RARE=  +0.3 mbit (p=43/80)
+CURRIER_A_ZL         (n= 8651) | I(P;E|M) ALL=+106.7( 0/40) | TOP30=+127.8( 0/40) | RARE= +5.6( 7/40) | CrossCore_TOP->RARE=  -0.5 mbit (p=37/80)
+    RARE_M harmony (+): 'o'+'l'(37/32), 'o'+'s'(16/12), ''+'iin'(74/71), 'o'+'r'(36/33), 'd'+'y'(17/14), 'qo'+'l'(22/20)
+    RARE_M harmony (-): 'o'+'y'(115/118), 'o'+'iin'(14/17), 'y'+'l'(7/11), ''+''(52/56), ''+'l'(104/110)
+CURRIER_A_IT         (n= 8522) | I(P;E|M) ALL=+96.0( 0/40) | TOP30=+116.7( 0/40) | RARE= +3.6(11/40) | CrossCore_TOP->RARE=  +3.8 mbit (p=23/80)
+
+--- By Davis Scribal Hand (H1-H5, ZL + IT) ---
+ZL_H1                (n= 8152) | I(P;E|M) ALL=+104.4( 0/40) | TOP30=+126.2( 0/40) | RARE= +1.9(15/40) | CrossCore_TOP->RARE=  -0.2 mbit (p=41/80)
+IT_H1                (n= 8054) | I(P;E|M) ALL=+95.7( 0/40) | TOP30=+115.9( 0/40) | RARE= -2.1(24/40) | CrossCore_TOP->RARE=  +4.0 mbit (p=25/80)
+ZL_H2                (n= 8086) | I(P;E|M) ALL=+117.4( 0/40) | TOP30=+131.6( 0/40) | RARE= +7.1(12/40) | CrossCore_TOP->RARE= +16.8 mbit (p=12/80)
+IT_H2                (n= 7926) | I(P;E|M) ALL=+101.0( 0/40) | TOP30=+109.7( 0/40) | RARE=+26.3( 2/40) | CrossCore_TOP->RARE=  +7.5 mbit (p=23/80)
+ZL_H3                (n= 8096) | I(P;E|M) ALL=+66.3( 0/40) | TOP30=+73.5( 0/40) | RARE=+30.4( 0/40) | CrossCore_TOP->RARE= +10.0 mbit (p=16/80)
+IT_H3                (n= 7874) | I(P;E|M) ALL=+44.7( 0/40) | TOP30=+48.2( 0/40) | RARE=+31.6( 0/40) | CrossCore_TOP->RARE=  -2.6 mbit (p=49/80)
+ZL_H4                (n=  360) | I(P;E|M) ALL=+90.6( 0/40) | TOP30=+108.0( 0/40) | RARE= +0.0(40/40) | CrossCore_TOP->RARE=  +0.0 mbit (p=80/80)
+IT_H4                (n=  319) | I(P;E|M) ALL=+77.5( 0/40) | TOP30=+92.2( 0/40) | RARE= +0.0(40/40) | CrossCore_TOP->RARE=  +0.0 mbit (p=80/80)
+ZL_H5                (n=  601) | I(P;E|M) ALL=+52.4( 0/40) | TOP30=+54.9( 1/40) | RARE= +0.0(40/40) | CrossCore_TOP->RARE= -32.8 mbit (p=62/80)
+IT_H5                (n=  602) | I(P;E|M) ALL=+54.0( 0/40) | TOP30=+72.6( 0/40) | RARE=-56.1(40/40) | CrossCore_TOP->RARE= -86.9 mbit (p=70/80)

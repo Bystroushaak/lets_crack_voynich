@@ -1,0 +1,28 @@
+zl B: 1900 line starts, 13956 inner words, signs d y s q o t sh ch l
+  margin against inside words                        : r -0.27; as low in 528/10000 relabelings; dealt with places kept -0.03 ± 0.14, z -1.7, reach 15/300
+  margin against first signs of words along the line : r -0.43; as low in 49/10000 relabelings; dealt with places kept -0.12 ± 0.15, z -2.0, reach 7/300
+  strongest pairs inside words (before:after) and the same down the margin: dy 3384:10 / -2.2, qo 2664:6 / -2.4, ol 1714:165 / +0.3, ot 1434:109 / +1.7, dch 29:366 / -0.4, och 28:360 / +1.1, do 106:530 / +0.4
+  planted (the margin read upward is a word), strength 0.5: share of relabelings as low, median 0.000, at most 1 % in 10/10
+  planted (the margin read upward is a word), strength 0.25: share of relabelings as low, median 0.000, at most 1 % in 10/10
+
+zl A: 1279 line starts, 6656 inner words, signs o d y q sh s t ch
+  margin against inside words                        : r -0.06; as low in 3748/10000 relabelings; dealt with places kept -0.04 ± 0.19, z -0.1, reach 141/300
+  margin against first signs of words along the line : r -0.14; as low in 2352/10000 relabelings; dealt with places kept -0.19 ± 0.16, z +0.3, reach 185/300
+  strongest pairs inside words (before:after) and the same down the margin: och 27:1061 / -1.6, oq 4:657 / +3.0, dy 430:27 / -1.8, ych 11:359 / +1.2, osh 4:299 / -0.6, od 527:141 / +0.3, tch 233:17 / +0.4
+  planted (the margin read upward is a word), strength 0.5: share of relabelings as low, median 0.000, at most 1 % in 10/10
+  planted (the margin read upward is a word), strength 0.25: share of relabelings as low, median 0.000, at most 1 % in 10/10
+
+it B: 1874 line starts, 13581 inner words, signs d y q s o t sh l ch
+  margin against inside words                        : r -0.30; as low in 400/10000 relabelings; dealt with places kept -0.03 ± 0.14, z -2.0, reach 5/300
+  margin against first signs of words along the line : r -0.48; as low in 14/10000 relabelings; dealt with places kept -0.15 ± 0.14, z -2.4, reach 1/300
+  strongest pairs inside words (before:after) and the same down the margin: dy 3346:12 / -2.3, qo 2652:10 / -2.7, ol 1738:169 / +0.3, ot 1430:121 / +1.1, dch 26:377 / -0.4, och 28:364 / +1.1, do 114:536 / +0.1
+  planted (the margin read upward is a word), strength 0.5: share of relabelings as low, median 0.000, at most 1 % in 10/10
+  planted (the margin read upward is a word), strength 0.25: share of relabelings as low, median 0.000, at most 1 % in 10/10
+
+it A: 1266 line starts, 6456 inner words, signs o d y q sh s t ch
+  margin against inside words                        : r -0.08; as low in 3463/10000 relabelings; dealt with places kept -0.01 ± 0.17, z -0.4, reach 104/300
+  margin against first signs of words along the line : r -0.20; as low in 1509/10000 relabelings; dealt with places kept -0.24 ± 0.17, z +0.3, reach 198/300
+  strongest pairs inside words (before:after) and the same down the margin: och 26:1058 / -2.0, oq 3:654 / +3.0, dy 427:28 / -1.8, ych 12:359 / +1.7, osh 5:297 / -0.6, od 522:147 / +0.1, tch 239:18 / +0.0
+  planted (the margin read upward is a word), strength 0.5: share of relabelings as low, median 0.000, at most 1 % in 10/10
+  planted (the margin read upward is a word), strength 0.25: share of relabelings as low, median 0.000, at most 1 % in 10/10
+

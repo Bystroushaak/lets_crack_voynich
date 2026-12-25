@@ -1,0 +1,26 @@
+RT CHECK: 100% round-trip verified on Latin codebook plants in exact Pharma (P) and Zodiac (Z) geometry.
+
+=== CALIBRATION (100% RT Latin in Pharma & Zodiac page geometry) ===
+PLANT_LAT_PHARMA | pg=16 tok= 2306 | len=5.54 TTR500=0.80 Hap=83.0% h2=1.90 rig=0.40 | E->P= 31.8 SH->q= +0.3 | AA=0.00% ABA=0.32% | K3=0.00x (0/5) | PageComp z=+6.90 (n=216)
+PLANT_LAT_ZODIAC | pg= 0 tok=    0 | len=0.00 TTR500=0.00 Hap= 0.0% h2=0.00 rig=0.00 | E->P=  0.0 SH->q= +0.0 | AA=0.00% ABA=0.00% | K3=0.00x (0/0) | PageComp z=+0.00 (n=0)
+
+=== ALL SECTIONS — ZL ===
+ZL_A             | pg= 5 tok=  279 | len=5.04 TTR500=0.79 Hap=85.1% h2=1.72 rig=0.64 | E->P=228.3 SH->q= +2.9 | AA=0.45% ABA=0.58% | K3=0.00x (0/1) | PageComp z=-0.19 (n=8)
+ZL_Z             | pg= 0 tok=    0 | len=0.00 TTR500=0.00 Hap= 0.0% h2=0.00 rig=0.00 | E->P=  0.0 SH->q= +0.0 | AA=0.00% ABA=0.00% | K3=0.00x (0/0) | PageComp z=+0.00 (n=0)
+ZL_C             | pg= 8 tok=  694 | len=4.97 TTR500=0.63 Hap=76.7% h2=1.67 rig=0.74 | E->P=199.0 SH->q= +9.1 | AA=1.36% ABA=1.04% | K3=0.00x (0/6) | PageComp z=+2.06 (n=55)
+ZL_P             | pg=16 tok= 2306 | len=4.94 TTR500=0.60 Hap=71.8% h2=1.72 rig=0.76 | E->P= 61.1 SH->q= +9.2 | AA=0.86% ABA=1.29% | K3=0.00x (0/17) | PageComp z=+0.66 (n=232)
+ZL_H_A           | pg=95 tok= 7967 | len=4.74 TTR500=0.61 Hap=69.6% h2=1.84 rig=0.78 | E->P= 40.7 SH->q= +2.7 | AA=1.05% ABA=1.05% | K3=1.96x (1/27) | PageComp z=+2.46 (n=715)
+ZL_H_B           | pg=32 tok= 3462 | len=4.87 TTR500=0.62 Hap=71.2% h2=1.77 rig=0.73 | E->P= 63.7 SH->q= +7.7 | AA=0.75% ABA=0.78% | K3=0.00x (0/21) | PageComp z=+3.15 (n=353)
+ZL_B             | pg=19 tok= 6240 | len=5.00 TTR500=0.50 Hap=66.4% h2=1.52 rig=0.75 | E->P=119.9 SH->q=+26.1 | AA=1.18% ABA=1.81% | K3=1.61x (7/187) | PageComp z=+2.19 (n=437)
+ZL_S             | pg=25 tok=11586 | len=5.21 TTR500=0.62 Hap=69.0% h2=1.75 rig=0.69 | E->P= 77.1 SH->q=+13.6 | AA=0.81% ABA=0.89% | K3=1.25x (4/194) | PageComp z=+6.13 (n=957)
+ZL_T             | pg= 6 tok= 2284 | len=4.93 TTR500=0.60 Hap=70.6% h2=1.74 rig=0.73 | E->P=103.4 SH->q=+15.6 | AA=0.87% ABA=1.09% | K3=1.18x (1/47) | PageComp z=+4.86 (n=219)
+
+=== ALL SECTIONS — IT ===
+IT_A             | pg= 5 tok=  266 | len=5.25 TTR500=0.83 Hap=86.0% h2=1.71 rig=0.60 | E->P=239.2 SH->q= +2.7 | AA=0.47% ABA=0.62% | K3=0.00x (0/0) | PageComp z=-0.67 (n=6)
+IT_C             | pg= 7 tok=  654 | len=5.02 TTR500=0.65 Hap=76.9% h2=1.66 rig=0.75 | E->P=171.3 SH->q= +8.7 | AA=1.08% ABA=0.43% | K3=0.00x (0/3) | PageComp z=+1.49 (n=50)
+IT_P             | pg=16 tok= 2282 | len=4.99 TTR500=0.60 Hap=72.5% h2=1.72 rig=0.77 | E->P= 71.6 SH->q= +9.0 | AA=0.97% ABA=1.36% | K3=0.00x (0/17) | PageComp z=-0.70 (n=229)
+IT_H_A           | pg=95 tok= 7865 | len=4.83 TTR500=0.61 Hap=69.9% h2=1.83 rig=0.78 | E->P= 41.1 SH->q= +2.5 | AA=1.14% ABA=0.98% | K3=2.53x (1/23) | PageComp z=+2.35 (n=706)
+IT_H_B           | pg=32 tok= 3432 | len=4.92 TTR500=0.63 Hap=71.8% h2=1.77 rig=0.73 | E->P= 58.4 SH->q= +7.0 | AA=0.75% ABA=0.63% | K3=0.00x (0/18) | PageComp z=+3.70 (n=349)
+IT_B             | pg=19 tok= 6227 | len=5.02 TTR500=0.50 Hap=65.5% h2=1.51 rig=0.75 | E->P=120.9 SH->q=+25.3 | AA=1.22% ABA=1.77% | K3=1.31x (6/193) | PageComp z=+1.73 (n=450)
+IT_S             | pg=25 tok=11405 | len=5.31 TTR500=0.64 Hap=69.1% h2=1.74 rig=0.68 | E->P= 76.8 SH->q=+13.4 | AA=0.81% ABA=0.83% | K3=1.25x (3/161) | PageComp z=+8.35 (n=967)
+IT_T             | pg= 6 tok= 2236 | len=5.04 TTR500=0.61 Hap=69.8% h2=1.74 rig=0.72 | E->P= 98.2 SH->q=+15.4 | AA=0.80% ABA=0.95% | K3=2.02x (1/35) | PageComp z=+3.87 (n=226)
