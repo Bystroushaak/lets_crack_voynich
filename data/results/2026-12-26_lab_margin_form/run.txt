@@ -1,0 +1,110 @@
+f85r1: lines end in -m: otam otedam tdam oram opakam aiinsham dam shetam odeeem okam otalom olkam
+f66r: lines end in -m: ofaram otam
+both ways: MarginForm, 9 forms, 2449/2449 lines each
+
+== Currier B ZL: 18247 words inside lines, 1964 last words at the margin, 376 of all last words end in -am
+  room at the margin, share of words with the ending (per cent):
+  ending     inside   margin   end of paragraph
+  -am          0.49    17.21               7.84
+  -aiin       10.09     4.89              10.72
+  -ain         5.97     4.02               6.39
+  -air         1.27     0.20               0.41
+  -ar          8.35     4.28               3.71
+  -al          6.07     6.36               4.74
+  -y          46.47    40.38              48.45
+  -dy         25.02    17.52              22.47
+  -ol          7.12     4.89               3.71
+  -or          3.70     2.49               4.95
+  -am, -aiin, -ain, -air together: inside 17.82, margin 26.32, end of paragraph 25.36
+  stems of the last words in -am as a mixture of what each ending takes inside the lines:
+  aiin 0.249, ain 0.062, air 0.108, ar 0.125, al 0.162, y 0.032, dy 0.011, ol 0.000, or 0.077, own 0.176
+  by group, with the spread over 60 texts of the same margin words drawn again:
+    aiin, ain, air         0.419 +- 0.062
+    ar, al                 0.287 +- 0.079
+    the a family together  0.705 +- 0.039
+    or, ol                 0.077 +- 0.031
+    y, dy                  0.042 +- 0.020
+    own                    0.176 +- 0.020
+  the most frequent margin words and the same stem inside the lines (count of each form):
+    am         44 | aiin 347, ain 87, air 50, ar 248, al 163, y 93, dy 80, ol 368, or 235
+    dam        26 | daiin 189, dain 69, dair 23, dar 146, dal 101, dy 80, dol 36, dor 9
+    otam       24 | otaiin 100, otain 83, otair 19, otar 110, otal 95, oty 47, otol 25, otor 17
+    qokam      19 | qokaiin 208, qokain 241, qokair 14, qokar 134, qokal 147, qoky 87, qokdy 4, qokol 46, qokor 16
+    okam       18 | okaiin 150, okain 113, okair 15, okar 103, okal 86, oky 35, okol 19, okor 6
+    ram        10 | raiin 55, rain 16, rair 4, rar 13, ral 11, rol 12, ror 8
+    oram        8 | oraiin 15, orain 4, orair 3, orar 4, oral 4, ory 3, ordy 1, orol 6, oror 1
+    olkam       8 | olkaiin 25, olkain 29, olkair 4, olkar 17, olkal 9, olky 15, olkol 1, olkor 1
+    qotam       7 | qotaiin 59, qotain 52, qotair 3, qotar 54, qotal 48, qoty 45, qotol 21, qotor 8
+    ytam        6 | ytaiin 20, ytain 10, ytair 2, ytar 11, ytal 3, yty 6, ytol 2, ytor 1
+    chdam       6 | chdaiin 17, chdain 7, chdair 1, chdar 16, chdal 19, chdy 115, chddy 1, chdol 2, chdor 9
+    alam        5 | alaiin 3, alain 3, alair 1, alar 1, alal 2, aly 9, aldy 1, alol 5, alor 5
+  plants, 8 texts each: the margin words drawn from inside words of one ending; weight the fit gives back
+  drawn from         aiin    ain    air     ar     al      y     dy     ol     or    own
+  aiin              0.994  0.000  0.006  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  ain               0.000  1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  air               0.000  0.000  1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  ar                0.000  0.000  0.000  0.994  0.001  0.000  0.000  0.005  0.000  0.000
+  al                0.000  0.000  0.000  0.000  1.000  0.000  0.000  0.000  0.000  0.000
+  y                 0.000  0.005  0.000  0.001  0.003  0.987  0.003  0.002  0.000  0.000
+  dy                0.000  0.000  0.000  0.000  0.000  0.000  0.998  0.000  0.002  0.000
+  ol                0.000  0.000  0.000  0.000  0.000  0.000  0.000  1.000  0.000  0.000
+  or                0.000  0.001  0.000  0.000  0.000  0.000  0.000  0.000  0.999  0.000
+  aiin + ar         0.486  0.005  0.002  0.505  0.000  0.000  0.000  0.002  0.000  0.000
+  ar + al           0.000  0.000  0.005  0.479  0.512  0.000  0.000  0.004  0.000  0.000
+  aiin + y          0.471  0.015  0.001  0.005  0.000  0.500  0.001  0.004  0.001  0.000
+  family as inside  0.329  0.146  0.045  0.299  0.178  0.000  0.000  0.002  0.000  0.000
+f85r1: lines end in -m: otam otedam tdam oram opakam aiinsham dam shetam odeeem okam otalom olkam
+f66r: lines end in -m: ofaram otam
+both ways: MarginForm, 9 forms, 2437/2437 lines each
+
+== Currier B IT: 17907 words inside lines, 1943 last words at the margin, 376 of all last words end in -am
+  room at the margin, share of words with the ending (per cent):
+  ending     inside   margin   end of paragraph
+  -am          0.51    17.34               7.89
+  -aiin       10.19     4.68              10.93
+  -ain         6.22     4.12               6.88
+  -air         1.31     0.21               0.00
+  -ar          8.23     4.22               4.05
+  -al          6.15     6.33               4.86
+  -y          47.05    40.45              48.18
+  -dy         25.49    17.34              22.87
+  -ol          7.54     5.04               4.05
+  -or          3.97     2.32               4.45
+  -am, -aiin, -ain, -air together: inside 18.23, margin 26.35, end of paragraph 25.71
+  stems of the last words in -am as a mixture of what each ending takes inside the lines:
+  aiin 0.170, ain 0.126, air 0.153, ar 0.163, al 0.085, y 0.030, dy 0.006, ol 0.000, or 0.107, own 0.161
+  by group, with the spread over 60 texts of the same margin words drawn again:
+    aiin, ain, air         0.449 +- 0.071
+    ar, al                 0.248 +- 0.078
+    the a family together  0.697 +- 0.048
+    or, ol                 0.107 +- 0.037
+    y, dy                  0.036 +- 0.019
+    own                    0.161 +- 0.019
+  the most frequent margin words and the same stem inside the lines (count of each form):
+    am         45 | aiin 331, ain 71, air 44, ar 226, al 157, y 29, dy 70, ol 356, or 224
+    dam        29 | daiin 200, dain 68, dair 28, dar 146, dal 102, dy 70, dol 42, dor 12
+    otam       25 | otaiin 99, otain 83, otair 16, otar 107, otal 96, oty 48, otol 30, otor 20
+    qokam      19 | qokaiin 205, qokain 242, qokair 12, qokar 129, qokal 145, qoky 86, qokdy 4, qokol 52, qokor 19
+    okam       14 | okaiin 150, okain 118, okair 16, okar 95, okal 84, oky 35, okol 20, okor 8
+    ram        13 | raiin 59, rain 20, rair 5, rar 14, ral 10, rol 14, ror 10
+    oram        8 | oraiin 19, orain 12, orair 5, orar 4, oral 4, ory 3, ordy 1, orol 7, oror 1
+    qotam       7 | qotaiin 57, qotain 56, qotair 4, qotar 54, qotal 48, qoty 44, qotol 23, qotor 10
+    chdam       6 | chdaiin 16, chdain 7, chdair 1, chdar 16, chdal 19, chdy 117, chddy 1, chdol 2, chdor 8
+    lkam        6 | lkaiin 44, lkain 30, lkair 4, lkar 28, lkal 4, lky 13, lkol 4, lkor 4
+    ytam        6 | ytaiin 23, ytain 10, ytair 2, ytar 13, ytal 4, yty 6, ytol 1, ytor 1
+    olkam       6 | olkaiin 27, olkain 29, olkair 4, olkar 17, olkal 8, olky 15, olkol 2, olkor 2
+  plants, 8 texts each: the margin words drawn from inside words of one ending; weight the fit gives back
+  drawn from         aiin    ain    air     ar     al      y     dy     ol     or    own
+  aiin              0.990  0.000  0.010  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  ain               0.000  1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  air               0.000  0.000  1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+  ar                0.000  0.000  0.000  1.000  0.000  0.000  0.000  0.000  0.000  0.000
+  al                0.000  0.000  0.000  0.000  1.000  0.000  0.000  0.000  0.000  0.000
+  y                 0.002  0.003  0.000  0.000  0.000  0.994  0.000  0.001  0.001  0.000
+  dy                0.000  0.001  0.000  0.000  0.000  0.000  0.997  0.002  0.000  0.000
+  ol                0.000  0.000  0.000  0.000  0.000  0.000  0.000  1.000  0.000  0.000
+  or                0.000  0.002  0.000  0.000  0.000  0.000  0.000  0.000  0.998  0.000
+  aiin + ar         0.506  0.008  0.000  0.483  0.000  0.000  0.000  0.002  0.000  0.000
+  ar + al           0.000  0.000  0.005  0.449  0.546  0.000  0.000  0.000  0.000  0.000
+  aiin + y          0.477  0.001  0.003  0.000  0.001  0.508  0.001  0.003  0.005  0.000
+  family as inside  0.282  0.174  0.038  0.287  0.216  0.000  0.001  0.001  0.000  0.000

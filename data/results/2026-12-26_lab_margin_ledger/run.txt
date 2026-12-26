@@ -1,0 +1,342 @@
+f85r1: last words by ending: am 10, edy 6, other 4, ar 2, dy 2, y 1, om 1, ry 1, eedy 1
+f66r: last words by ending: other 5, dy 4, aiin 3, ry 2, ol 2, edy 2, am 2, ly 2, ar 2, y 1, ey 1, or 1
+both ways: edy -> dy      2413/2413 lines; 54 last words stand inside the lines in both forms
+both ways: eedy -> dy     2413/2413 lines; 127 last words stand inside the lines in both forms
+both ways: l -> ldy       2413/2413 lines; 43 last words stand inside the lines in both forms
+both ways: r -> rdy       2413/2413 lines; 0 last words stand inside the lines in both forms
+both ways: ey -> y        2413/2413 lines; 185 last words stand inside the lines in both forms
+both ways: eey -> y       2413/2413 lines; 318 last words stand inside the lines in both forms
+both ways: dy -> y        2413/2413 lines; 189 last words stand inside the lines in both forms
+both ways: edy -> y       2413/2413 lines; 185 last words stand inside the lines in both forms
+both ways: l -> ly        2413/2413 lines; 85 last words stand inside the lines in both forms
+both ways: r -> ry        2413/2413 lines; 23 last words stand inside the lines in both forms
+both ways: dy -> ly       2413/2413 lines; 62 last words stand inside the lines in both forms
+both ways: dy -> ry       2413/2413 lines; 12 last words stand inside the lines in both forms
+both ways: aiin -> ary    2413/2413 lines; 15 last words stand inside the lines in both forms
+both ways: edy -> aly     2413/2413 lines; 19 last words stand inside the lines in both forms
+both ways: edy -> ary     2413/2413 lines; 14 last words stand inside the lines in both forms
+both ways: eedy -> aly    2413/2413 lines; 26 last words stand inside the lines in both forms
+both ways: eey -> aly     2413/2413 lines; 28 last words stand inside the lines in both forms
+both ways: y ->           2413/2413 lines; 22 last words stand inside the lines in both forms
+both ways: y -> m         2413/2413 lines; 10 last words stand inside the lines in both forms
+both ways: aiin -> am     2413/2413 lines; 198 last words stand inside the lines in both forms
+both ways: ain -> am      2413/2413 lines; 195 last words stand inside the lines in both forms
+both ways: air -> am      2413/2413 lines; 180 last words stand inside the lines in both forms
+both ways: ar -> am       2413/2413 lines; 196 last words stand inside the lines in both forms
+both ways: al -> am       2413/2413 lines; 195 last words stand inside the lines in both forms
+both ways: ol -> am       2413/2413 lines; 190 last words stand inside the lines in both forms
+both ways: or -> am       2413/2413 lines; 193 last words stand inside the lines in both forms
+both ways: y -> am        2413/2413 lines; 139 last words stand inside the lines in both forms
+both ways: dy -> am       2413/2413 lines; 83 last words stand inside the lines in both forms
+both ways: edy -> am      2413/2413 lines; 128 last words stand inside the lines in both forms
+both ways: eedy -> am     2413/2413 lines; 166 last words stand inside the lines in both forms
+both ways: ey -> am       2413/2413 lines; 98 last words stand inside the lines in both forms
+both ways: eey -> am      2413/2413 lines; 179 last words stand inside the lines in both forms
+
+== Currier B ZL
+  places, 1966 lines inside paragraphs and 447 last lines of paragraphs; share in per cent:
+  ending            third from end             before last                    last  paragraph: before last         paragraph: last  last - before last
+  -aiin                       9.41                   12.11                    4.78                   14.09                   10.29               -7.32
+  -ain                        5.95                    6.26                    4.07                    6.04                    6.26               -2.19
+  -air                        1.07                    1.78                    0.20                    0.89                    0.45               -1.58
+  -am                         0.51                    1.48                   17.34                    0.89                    6.94              +15.87
+  -ar                        10.83                   10.02                    4.27                    7.83                    3.58               -5.75
+  -al                         6.36                    6.46                    6.26                    7.38                    4.47               -0.20
+  -om                         0.05                    0.05                    1.88                    0.00                    0.89               +1.83
+  -or                         4.27                    2.70                    2.49                    3.36                    5.15               -0.20
+  -ol                         6.51                    4.58                    4.88                    7.83                    3.58               +0.31
+  -ly                         0.41                    0.71                    5.09                    0.89                    3.58               +4.37
+  -ry                         0.15                    0.20                    3.31                    0.45                    3.36               +3.10
+  -eedy                       5.34                    6.56                    1.83                    4.47                    3.58               -4.73
+  -edy                       14.50                   14.39                    5.85                    9.84                   11.19               -8.55
+  -dy                         6.66                    6.10                    9.77                    4.47                    8.28               +3.66
+  -eey                        4.88                    4.32                    0.97                    5.15                    4.70               -3.36
+  -ey                         4.63                    4.78                    2.34                    5.37                    4.92               -2.44
+  -y                          8.85                    8.60                   11.14                   10.07                   10.51               +2.54
+  -other                      9.61                    8.90                   13.53                   10.96                    8.28               +4.63
+  length in signs: third from end 5.02, before last 5.06, last 4.57, last of a paragraph 5.48
+  by length of the word, share of last / before last words and share with an e run among them (per cent):
+    1 signs:   1.9 /   2.3 of words; with a run   0.0 /   0.0
+    2 signs:  11.9 /   6.5 of words; with a run   0.0 /   0.0
+    3 signs:  17.5 /   8.3 of words; with a run   0.0 /   0.6
+    4 signs:  19.2 /  17.1 of words; with a run   6.9 /  16.9
+    5 signs:  19.5 /  26.6 of words; with a run  18.5 /  39.8
+    6 signs:  15.3 /  20.7 of words; with a run  21.3 /  39.9
+    7 signs:   7.9 /  11.6 of words; with a run  20.0 /  46.7
+  words with an e run at the last place: 10.99 per cent of 1966; same lengths dealt from the place before the last: 23.74 +- 0.81, z -15.8
+  plant, half of the words with a run left out of the same deal: z -14.6
+  where the writing stops (box.sources); words with an e run inside the lines 31.4 per cent
+    before a drawing       200 words, 4.36 signs; with a run  12.0, same lengths dealt  22.1 +- 2.7, z  -3.8 (plant, half left out: z -3.9); -am 2.5, -dy without e 22.0, -ly -ry 9.0
+    last of a line        1807 words, 4.59 signs; with a run  10.9, same lengths dealt  25.0 +- 0.9, z -15.6 (plant, half left out: z -13.4); -am 17.0, -dy without e 9.8, -ly -ry 8.5
+    last of a paragraph    425 words, 5.51 signs; with a run  25.4, same lengths dealt  34.6 +- 2.2, z  -4.2 (plant, half left out: z -7.9); -am 6.6, -dy without e 8.2, -ly -ry 6.8
+    before a drawing, the most frequent: dy 11, chdy 6, chedy 6, oly 5, oky 4, chckhy 4, qoky 4, qol 4, ain 3, qokedy 3, chy 3, s 3
+
+  last words in -dy without e: 192 at the margin (9.77 per cent)
+                                            as it stands          e left out            dy added                 own
+  margin                                     0.478+-0.039         0.017+-0.019         0.245+-0.033         0.261+-0.032   (192)
+  place before the last                      0.721+-0.057         0.016+-0.035         0.036+-0.021         0.227+-0.048   (120)
+  end of paragraph                           0.592+-0.091         0.000+-0.040         0.042+-0.036         0.366+-0.102   (37)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    dy          32 | as it stands 71, eedy -> dy 3
+    ldy         17 | as it stands 2, l -> ldy 118
+    oldy        12 | as it stands 5, eedy -> dy 1, l -> ldy 325
+    chdy         9 | as it stands 102, edy -> dy 377, eedy -> dy 43
+    ody          7 | as it stands 17, edy -> dy 2, eedy -> dy 4
+    lchdy        5 | as it stands 10, edy -> dy 74, eedy -> dy 7
+    daldy        4 | as it stands 4, l -> ldy 81
+    arody        4 | as it stands 4
+  plant e left out at 0.25                         0.340               0.512               0.024               0.124   rewritten share 0.455
+  plant e left out at 0.50                         0.229               0.659               0.017               0.095   rewritten share 0.634
+  plant dy added at 0.25                           0.343               0.010               0.453               0.194   rewritten share 0.528
+  plant dy added at 0.50                           0.221               0.009               0.603               0.167   rewritten share 0.695
+
+  last words in -y without e, d, l, r: 219 at the margin (11.14 per cent)
+                                            as it stands     e or d left out                 own
+  margin                                     0.347+-0.056         0.299+-0.047         0.354+-0.038   (219)
+  place before the last                      0.649+-0.057         0.115+-0.055         0.235+-0.039   (169)
+  end of paragraph                           0.283+-0.093         0.183+-0.101         0.534+-0.102   (47)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    qoky        22 | as it stands 71, ey -> y 70, eey -> y 203, dy -> y 4, edy -> y 219
+    y           20 | as it stands 80, eey -> y 1, dy -> y 71
+    oky         14 | as it stands 30, ey -> y 29, eey -> y 97, edy -> y 87
+    oty         11 | as it stands 35, ey -> y 24, eey -> y 68, edy -> y 115
+    qoty        10 | as it stands 38, ey -> y 15, eey -> y 28, edy -> y 69
+    sy           7 | -
+    chckhy       6 | as it stands 100, ey -> y 19, dy -> y 9, edy -> y 9
+    chy          5 | as it stands 27, ey -> y 210, eey -> y 114, dy -> y 102, edy -> y 377
+  plant e or d left out at 0.25                    0.390               0.461               0.149   rewritten share 0.444
+  plant e or d left out at 0.50                    0.288               0.597               0.115   rewritten share 0.623
+
+  last words in -ly, -ry: 165 at the margin (8.39 per cent)
+                                                 y added           d as l, r         aiin as ary     e run as al, ar                 own
+  margin                                     0.810+-0.037         0.000+-0.000         0.052+-0.035         0.000+-0.000         0.138+-0.026   (165)
+  place before the last              only 18 words
+  end of paragraph                           0.217+-0.136         0.051+-0.056         0.090+-0.067         0.118+-0.082         0.524+-0.117   (31)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    oly         35 | l -> ly 325, dy -> ly 17
+    ary         12 | r -> ry 211, aiin -> ary 279
+    aly          8 | l -> ly 140, eedy -> aly 3, eey -> aly 1
+    daly         8 | l -> ly 81, eedy -> aly 2, eey -> aly 2
+    ly           8 | l -> ly 118, dy -> ly 71
+    ry           7 | r -> ry 69, dy -> ry 71
+    dary         7 | r -> ry 123, aiin -> ary 154
+    ory          7 | r -> ry 212, dy -> ry 17
+  plant y added                                    0.724               0.000               0.108               0.016               0.152   rewritten share 1.000
+  plant d as l, r                                  0.000               0.740               0.000               0.004               0.256   rewritten share 1.000
+  plant aiin as ary                                0.000               0.000               0.896               0.000               0.104   rewritten share 1.000
+  plant e run as al, ar                            0.000               0.000               0.004               0.921               0.075   rewritten share 1.000
+  plant y added + d as l, r                        0.347               0.359               0.045               0.021               0.228   rewritten share 1.000
+  plant y added + aiin as ary                      0.339               0.001               0.537               0.012               0.111   rewritten share 1.000
+  plant y added + e run as al, ar                  0.359               0.000               0.049               0.466               0.126   rewritten share 1.000
+
+  last words in other endings: 266 at the margin (13.53 per cent)
+                                            as it stands    final y left out       m for final y                 own
+  margin                                     0.181+-0.033         0.000+-0.000         0.000+-0.002         0.819+-0.033   (266)
+  place before the last                      0.549+-0.043         0.000+-0.012         0.000+-0.000         0.451+-0.044   (175)
+  end of paragraph                           0.048+-0.048         0.000+-0.017         0.000+-0.000         0.952+-0.048   (37)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    lo           9 | as it stands 10
+    dl           6 | as it stands 6
+    ols          5 | as it stands 7
+    s            5 | as it stands 73
+    ro           4 | as it stands 1
+    r            4 | as it stands 69
+    m            4 | y -> m 80
+    ls           4 | as it stands 4
+  plant final y left out at 0.25                   0.268               0.457               0.000               0.275   rewritten share 0.553
+  plant final y left out at 0.50                   0.181               0.612               0.000               0.207   rewritten share 0.718
+  plant m for final y at 0.25                      0.252               0.003               0.442               0.303   rewritten share 0.557
+  plant m for final y at 0.50                      0.164               0.005               0.600               0.231   rewritten share 0.716
+
+  last words in -am: 341 at the margin (17.34 per cent)
+                                                a family              ol, or            cut at y           e run cut                 own
+  margin                                     0.691+-0.042         0.084+-0.033         0.012+-0.013         0.014+-0.013         0.200+-0.024   (341)
+  place before the last                      0.909+-0.094         0.000+-0.057         0.000+-0.000         0.000+-0.000         0.091+-0.056   (29)
+  end of paragraph                           0.580+-0.137         0.120+-0.072         0.000+-0.031         0.109+-0.095         0.191+-0.094   (31)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    am          42 | aiin -> am 279, ain -> am 80, air -> am 39, ar -> am 211, al -> am 140, ol -> am 325, or -> am 212, y -> am 80, dy -> am 71, eedy -> am 3, eey -> am 1
+    dam         23 | aiin -> am 154, ain -> am 63, air -> am 19, ar -> am 123, al -> am 81, ol -> am 33, or -> am 6, eedy -> am 2, eey -> am 2
+    otam        22 | aiin -> am 81, ain -> am 68, air -> am 15, ar -> am 87, al -> am 79, ol -> am 19, or -> am 15, y -> am 35, edy -> am 115, eedy -> am 68, ey -> am 24, eey -> am 68
+    qokam       19 | aiin -> am 186, ain -> am 211, air -> am 13, ar -> am 117, al -> am 126, ol -> am 38, or -> am 14, y -> am 71, dy -> am 4, edy -> am 219, eedy -> am 232, ey -> am 70, eey -> am 203
+    okam        17 | aiin -> am 126, ain -> am 98, air -> am 13, ar -> am 92, al -> am 72, ol -> am 18, or -> am 5, y -> am 30, edy -> am 87, eedy -> am 69, ey -> am 29, eey -> am 97
+    ram         10 | aiin -> am 42, ain -> am 14, air -> am 3, ar -> am 11, al -> am 9, ol -> am 9, or -> am 8
+    oram         7 | aiin -> am 12, ain -> am 4, air -> am 1, ar -> am 4, al -> am 3, ol -> am 5, or -> am 1, dy -> am 1
+    qotam        6 | aiin -> am 52, ain -> am 41, air -> am 2, ar -> am 47, al -> am 40, ol -> am 19, or -> am 7, y -> am 38, edy -> am 69, eedy -> am 48, ey -> am 15, eey -> am 28
+  plant a family                                   0.884               0.051               0.003               0.009               0.053   rewritten share 1.000
+  plant ol, or                                     0.218               0.708               0.011               0.000               0.063   rewritten share 1.000
+  plant cut at y                                   0.022               0.055               0.604               0.123               0.196   rewritten share 1.000
+  plant e run cut                                  0.018               0.000               0.038               0.900               0.044   rewritten share 1.000
+  plant a family + ol, or                          0.583               0.355               0.006               0.003               0.053   rewritten share 1.000
+  plant a family + cut at y                        0.489               0.037               0.284               0.065               0.126   rewritten share 1.000
+  plant a family + e run cut                       0.513               0.024               0.022               0.393               0.048   rewritten share 1.000
+f85r1: last words by ending: am 10, edy 6, other 4, ar 2, dy 2, y 1, om 1, ry 1, eedy 1
+f66r: last words by ending: other 5, dy 4, aiin 3, ry 2, ol 2, edy 2, am 2, ly 2, ar 2, y 1, ey 1, or 1
+both ways: edy -> dy      2405/2405 lines; 75 last words stand inside the lines in both forms
+both ways: eedy -> dy     2405/2405 lines; 132 last words stand inside the lines in both forms
+both ways: l -> ldy       2405/2405 lines; 41 last words stand inside the lines in both forms
+both ways: r -> rdy       2405/2405 lines; 0 last words stand inside the lines in both forms
+both ways: ey -> y        2405/2405 lines; 189 last words stand inside the lines in both forms
+both ways: eey -> y       2405/2405 lines; 328 last words stand inside the lines in both forms
+both ways: dy -> y        2405/2405 lines; 185 last words stand inside the lines in both forms
+both ways: edy -> y       2405/2405 lines; 202 last words stand inside the lines in both forms
+both ways: l -> ly        2405/2405 lines; 86 last words stand inside the lines in both forms
+both ways: r -> ry        2405/2405 lines; 24 last words stand inside the lines in both forms
+both ways: dy -> ly       2405/2405 lines; 54 last words stand inside the lines in both forms
+both ways: dy -> ry       2405/2405 lines; 7 last words stand inside the lines in both forms
+both ways: aiin -> ary    2405/2405 lines; 17 last words stand inside the lines in both forms
+both ways: edy -> aly     2405/2405 lines; 21 last words stand inside the lines in both forms
+both ways: edy -> ary     2405/2405 lines; 15 last words stand inside the lines in both forms
+both ways: eedy -> aly    2405/2405 lines; 29 last words stand inside the lines in both forms
+both ways: eey -> aly     2405/2405 lines; 31 last words stand inside the lines in both forms
+both ways: y ->           2405/2405 lines; 22 last words stand inside the lines in both forms
+both ways: y -> m         2405/2405 lines; 11 last words stand inside the lines in both forms
+both ways: aiin -> am     2405/2405 lines; 206 last words stand inside the lines in both forms
+both ways: ain -> am      2405/2405 lines; 204 last words stand inside the lines in both forms
+both ways: air -> am      2405/2405 lines; 194 last words stand inside the lines in both forms
+both ways: ar -> am       2405/2405 lines; 204 last words stand inside the lines in both forms
+both ways: al -> am       2405/2405 lines; 203 last words stand inside the lines in both forms
+both ways: ol -> am       2405/2405 lines; 198 last words stand inside the lines in both forms
+both ways: or -> am       2405/2405 lines; 200 last words stand inside the lines in both forms
+both ways: y -> am        2405/2405 lines; 143 last words stand inside the lines in both forms
+both ways: dy -> am       2405/2405 lines; 84 last words stand inside the lines in both forms
+both ways: edy -> am      2405/2405 lines; 134 last words stand inside the lines in both forms
+both ways: eedy -> am     2405/2405 lines; 178 last words stand inside the lines in both forms
+both ways: ey -> am       2405/2405 lines; 101 last words stand inside the lines in both forms
+both ways: eey -> am      2405/2405 lines; 194 last words stand inside the lines in both forms
+
+== Currier B IT
+  places, 1948 lines inside paragraphs and 457 last lines of paragraphs; share in per cent:
+  ending            third from end             before last                    last  paragraph: before last         paragraph: last  last - before last
+  -aiin                       8.98                   12.22                    4.62                   15.54                   10.50               -7.60
+  -ain                        6.21                    7.08                    4.16                    5.91                    6.56               -2.93
+  -air                        1.33                    2.00                    0.21                    1.09                    0.00               -1.80
+  -am                         0.62                    1.49                   17.40                    1.09                    7.44              +15.91
+  -ar                        10.73                    9.86                    4.26                    7.66                    3.72               -5.60
+  -al                         6.67                    6.37                    6.26                    7.88                    4.81               -0.10
+  -om                         0.05                    0.00                    2.31                    0.00                    1.09               +2.31
+  -or                         4.57                    3.13                    2.31                    3.50                    4.60               -0.82
+  -ol                         6.83                    5.03                    5.03                    7.66                    3.94               +0.00
+  -ly                         0.41                    0.82                    5.29                    0.88                    3.50               +4.47
+  -ry                         0.15                    0.26                    3.64                    0.88                    3.50               +3.39
+  -eedy                       5.85                    6.72                    1.75                    4.60                    3.06               -4.98
+  -edy                       14.89                   14.22                    5.90                   10.07                   10.72               -8.32
+  -dy                         6.57                    6.16                    9.70                    4.38                    9.19               +3.54
+  -eey                        5.13                    4.00                    0.98                    5.25                    4.60               -3.03
+  -ey                         4.83                    4.36                    2.16                    6.13                    5.47               -2.21
+  -y                          8.52                    8.83                   10.99                    8.53                    9.63               +2.16
+  -other                      7.65                    7.44                   13.04                    8.97                    7.66               +5.60
+  length in signs: third from end 5.13, before last 5.11, last 4.50, last of a paragraph 5.42
+  by length of the word, share of last / before last words and share with an e run among them (per cent):
+    1 signs:   1.4 /   0.9 of words; with a run   0.0 /   0.0
+    2 signs:  12.9 /   6.2 of words; with a run   0.0 /   0.0
+    3 signs:  17.7 /   8.6 of words; with a run   0.0 /   1.2
+    4 signs:  19.9 /  17.6 of words; with a run   6.7 /  15.8
+    5 signs:  20.2 /  26.6 of words; with a run  17.6 /  38.0
+    6 signs:  14.6 /  22.1 of words; with a run  21.1 /  38.3
+    7 signs:   7.8 /  11.9 of words; with a run  21.9 /  44.6
+  words with an e run at the last place: 10.78 per cent of 1948; same lengths dealt from the place before the last: 22.29 +- 0.88, z -13.1
+  plant, half of the words with a run left out of the same deal: z -12.7
+  where the writing stops (box.sources); words with an e run inside the lines 31.9 per cent
+    before a drawing       194 words, 4.24 signs; with a run  11.9, same lengths dealt  21.9 +- 2.7, z  -3.7 (plant, half left out: z -3.5); -am 2.1, -dy without e 22.7, -ly -ry 9.8
+    last of a line        1799 words, 4.51 signs; with a run  10.7, same lengths dealt  24.1 +- 0.9, z -15.6 (plant, half left out: z -13.8); -am 17.2, -dy without e 9.7, -ly -ry 9.0
+    last of a paragraph    432 words, 5.44 signs; with a run  24.8, same lengths dealt  34.2 +- 2.3, z  -4.1 (plant, half left out: z -7.5); -am 6.7, -dy without e 8.8, -ly -ry 6.7
+    before a drawing, the most frequent: dy 12, chdy 6, chedy 5, oky 4, chckhy 4, aiin 4, qoky 4, oly 4, qokedy 3, s 3, oldy 3, or 3
+
+  last words in -dy without e: 189 at the margin (9.70 per cent)
+                                            as it stands          e left out            dy added                 own
+  margin                                     0.557+-0.038         0.012+-0.015         0.194+-0.039         0.236+-0.029   (189)
+  place before the last                      0.762+-0.046         0.000+-0.002         0.007+-0.016         0.232+-0.040   (120)
+  end of paragraph                           0.604+-0.083         0.000+-0.051         0.062+-0.044         0.334+-0.079   (42)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    dy          38 | as it stands 60, eedy -> dy 4
+    ldy         17 | as it stands 2, l -> ldy 25
+    oldy        10 | as it stands 6, eedy -> dy 2, l -> ldy 311
+    chdy         9 | as it stands 105, edy -> dy 374, eedy -> dy 44
+    ody          6 | as it stands 16, edy -> dy 2, eedy -> dy 4
+    lchdy        5 | as it stands 10, edy -> dy 78, eedy -> dy 7
+    arody        4 | as it stands 5
+    opchdy       4 | as it stands 13, edy -> dy 41, eedy -> dy 3
+  plant e left out at 0.25                         0.374               0.492               0.010               0.124   rewritten share 0.467
+  plant e left out at 0.50                         0.267               0.627               0.008               0.097   rewritten share 0.630
+  plant dy added at 0.25                           0.356               0.000               0.454               0.190   rewritten share 0.534
+  plant dy added at 0.50                           0.232               0.000               0.607               0.161   rewritten share 0.699
+
+  last words in -y without e, d, l, r: 214 at the margin (10.99 per cent)
+                                            as it stands     e or d left out                 own
+  margin                                     0.305+-0.043         0.323+-0.044         0.372+-0.035   (214)
+  place before the last                      0.618+-0.050         0.159+-0.056         0.224+-0.036   (172)
+  end of paragraph                           0.341+-0.107         0.147+-0.086         0.511+-0.109   (44)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    qoky        22 | as it stands 72, ey -> y 69, eey -> y 203, dy -> y 4, edy -> y 218
+    oky         14 | as it stands 30, ey -> y 30, eey -> y 96, edy -> y 87
+    qoty        10 | as it stands 37, ey -> y 15, eey -> y 27, edy -> y 72
+    oty         10 | as it stands 35, ey -> y 24, eey -> y 69, edy -> y 117
+    y            9 | as it stands 25, eey -> y 1, dy -> y 60
+    sy           9 | -
+    chckhy       6 | as it stands 98, ey -> y 19, dy -> y 9, edy -> y 10
+    chy          5 | as it stands 27, ey -> y 211, eey -> y 110, dy -> y 105, edy -> y 374
+  plant e or d left out at 0.25                    0.364               0.498               0.138   rewritten share 0.434
+  plant e or d left out at 0.50                    0.267               0.625               0.108   rewritten share 0.609
+
+  last words in -ly, -ry: 174 at the margin (8.93 per cent)
+                                                 y added           d as l, r         aiin as ary     e run as al, ar                 own
+  margin                                     0.785+-0.065         0.000+-0.014         0.085+-0.051         0.000+-0.003         0.130+-0.026   (174)
+  place before the last                      0.608+-0.125         0.000+-0.000         0.122+-0.083         0.000+-0.004         0.270+-0.121   (21)
+  end of paragraph                           0.344+-0.139         0.054+-0.054         0.086+-0.069         0.082+-0.065         0.435+-0.124   (32)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    oly         34 | l -> ly 311, dy -> ly 16
+    ary         14 | r -> ry 194, aiin -> ary 260
+    daly         9 | l -> ly 81, eedy -> aly 1, eey -> aly 2
+    ly           9 | l -> ly 25, dy -> ly 60
+    ry           8 | r -> ry 29, dy -> ry 60
+    aly          8 | l -> ly 136, eedy -> aly 4, eey -> aly 1
+    dary         7 | r -> ry 125, aiin -> ary 162
+    ory          6 | r -> ry 199, dy -> ry 16
+  plant y added                                    0.707               0.000               0.136               0.009               0.149   rewritten share 1.000
+  plant d as l, r                                  0.000               0.740               0.000               0.000               0.260   rewritten share 1.000
+  plant aiin as ary                                0.018               0.000               0.913               0.000               0.070   rewritten share 1.000
+  plant e run as al, ar                            0.000               0.000               0.000               0.930               0.070   rewritten share 1.000
+  plant y added + d as l, r                        0.366               0.347               0.050               0.006               0.231   rewritten share 1.000
+  plant y added + aiin as ary                      0.358               0.002               0.502               0.007               0.131   rewritten share 1.000
+  plant y added + e run as al, ar                  0.341               0.000               0.049               0.480               0.129   rewritten share 1.000
+
+  last words in other endings: 254 at the margin (13.04 per cent)
+                                            as it stands    final y left out       m for final y                 own
+  margin                                     0.200+-0.030         0.000+-0.002         0.000+-0.000         0.800+-0.029   (254)
+  place before the last                      0.381+-0.043         0.000+-0.010         0.000+-0.000         0.619+-0.043   (145)
+  end of paragraph                           0.000+-0.019         0.000+-0.015         0.000+-0.000         1.000+-0.024   (35)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    lo           9 | as it stands 5
+    dl           6 | as it stands 6
+    s            6 | as it stands 35
+    lr           5 | as it stands 7
+    ro           4 | as it stands 1
+    ols          4 | as it stands 5
+    lched        4 | as it stands 2, y ->  78
+    m            4 | y -> m 25
+  plant final y left out at 0.25                   0.179               0.516               0.000               0.305   rewritten share 0.590
+  plant final y left out at 0.50                   0.115               0.661               0.000               0.224   rewritten share 0.749
+  plant m for final y at 0.25                      0.168               0.007               0.476               0.349   rewritten share 0.601
+  plant m for final y at 0.50                      0.111               0.008               0.628               0.252   rewritten share 0.743
+
+  last words in -am: 339 at the margin (17.40 per cent)
+                                                a family              ol, or            cut at y           e run cut                 own
+  margin                                     0.686+-0.043         0.101+-0.038         0.012+-0.010         0.020+-0.014         0.181+-0.023   (339)
+  place before the last                      0.909+-0.079         0.000+-0.047         0.000+-0.000         0.000+-0.000         0.091+-0.077   (29)
+  end of paragraph                           0.666+-0.127         0.145+-0.089         0.021+-0.042         0.043+-0.071         0.125+-0.099   (34)
+  the most frequent of them, and how often each rule would write the word from the words inside the lines:
+    am          43 | aiin -> am 260, ain -> am 61, air -> am 35, ar -> am 194, al -> am 136, ol -> am 311, or -> am 199, y -> am 25, dy -> am 60, eedy -> am 4, eey -> am 1
+    dam         25 | aiin -> am 162, ain -> am 63, air -> am 23, ar -> am 125, al -> am 81, ol -> am 38, or -> am 8, eedy -> am 1, eey -> am 2
+    otam        23 | aiin -> am 78, ain -> am 67, air -> am 12, ar -> am 89, al -> am 77, ol -> am 24, or -> am 16, y -> am 35, edy -> am 117, eedy -> am 66, ey -> am 24, eey -> am 69
+    qokam       19 | aiin -> am 181, ain -> am 214, air -> am 10, ar -> am 116, al -> am 123, ol -> am 44, or -> am 17, y -> am 72, dy -> am 4, edy -> am 218, eedy -> am 231, ey -> am 69, eey -> am 203
+    okam        13 | aiin -> am 124, ain -> am 103, air -> am 13, ar -> am 86, al -> am 71, ol -> am 19, or -> am 6, y -> am 30, edy -> am 87, eedy -> am 67, ey -> am 30, eey -> am 96
+    ram         13 | aiin -> am 44, ain -> am 18, air -> am 4, ar -> am 11, al -> am 9, ol -> am 11, or -> am 9
+    oram         7 | aiin -> am 14, ain -> am 11, air -> am 2, ar -> am 4, al -> am 3, ol -> am 6, or -> am 1, dy -> am 1
+    qotam        6 | aiin -> am 49, ain -> am 43, air -> am 2, ar -> am 42, al -> am 41, ol -> am 21, or -> am 9, y -> am 37, edy -> am 72, eedy -> am 47, ey -> am 15, eey -> am 27
+  plant a family                                   0.906               0.042               0.001               0.002               0.049   rewritten share 1.000
+  plant ol, or                                     0.171               0.774               0.001               0.000               0.054   rewritten share 1.000
+  plant cut at y                                   0.021               0.038               0.661               0.101               0.179   rewritten share 1.000
+  plant e run cut                                  0.047               0.003               0.036               0.872               0.042   rewritten share 1.000
+  plant a family + ol, or                          0.558               0.380               0.005               0.000               0.057   rewritten share 1.000
+  plant a family + cut at y                        0.502               0.040               0.318               0.021               0.118   rewritten share 1.000
+  plant a family + e run cut                       0.502               0.040               0.012               0.416               0.030   rewritten share 1.000
