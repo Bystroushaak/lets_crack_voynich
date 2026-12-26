@@ -219,7 +219,7 @@ stav = "⚠"
 sekce = "A"
 fakt = "At the end of the line stand three to four times more words ending in `am`, `m`, `ry`, `ly`; that a sign is added or swapped there, the test did not show; shortening is not visible"
 cisla = "marked endings `am` 20×, `m` 18×, `ry` 12×, `im` 12×, `om` 10×, `ly` 5×. Last / second-to-last word: removal 7.6 / 1.4% (`oly` → `ol` 39, `ary` → `ar` 16), swap 8.9 / 1.4% (`m` → `r` 146, `m` → `l` 115), ending added 1.3 / 1.4%, all 15.7 / 3.5% The marked ending has 30.8% of last and 8.6% of second-to-last words; a word with it is \"repairable\" equally often anywhere (`m` 48 / 56 / 42%)"
-kontrola = "`line_unit.py end`, review `pozorovani/recenze_2026-10-05_a.md`; planted removal restored in 69% (common words 91%), swap recognized in 52% and correctly restored in 32%; after the correction of the checks on 6 Oct (`line_unit_end_run.txt`): all 17.7 / 4.7% instead of 15.7 / 3.5%, swap 10.8 / 2.5%; the rule for shortening would not see shortening"
+kontrola = "`line_unit.py end`, review `pozorovani/recenze_2026-10-05_a.md`; planted removal restored in 69% (common words 91%), swap recognized in 52% and correctly restored in 32%; after the correction of the checks on 6 Oct (`line_unit_end_run.txt`): all 17.7 / 4.7% instead of 15.7 / 3.5%, swap 10.8 / 2.5%; the rule for shortening would not see shortening Lab run margin_ledger (fable_astrolab, calibrated mixture, not recounted): -ly / -ry as -l / -r plus y at 0.81; same direction as the counts here."
 
 [[fakt]]
 kod = "A29"
@@ -234,28 +234,28 @@ stav = "⚠"
 sekce = "A"
 fakt = "At the end of the line there are more words in `-am` and fewer in `-ol`, `-or`; that `m` stands in place of `r` or `l` does not follow from the counts and is not excluded"
 cisla = "per thousand words, last / inside: family `-r`, `-l`, `-m` of common stems 270 / 275, but after endings `-am` 135 / 5, `-ar` 52 / 68, `-al` 65 / 52, `-om` 25 / 2, `-or` 31 / 62, `-ol` 45 / 105. Chi-square of the weights over 39 stems: manuscript 401, shuffled 48 ± 12, planted swap 47 ± 11, planted other words 157 ± 33. Without the threshold on common stems 382 / 327. For `y` the same (224; 50 ± 10; 83 ± 18)"
-kontrola = "`line_end_shift.py`, `line_end_m.py`, `line_end_y.py`; the original wording \"`m` stands in place of `r` or `l`\" of 5 Oct was stronger than the numbers; the check \"planted swap\" tests nothing (the measure sums `r` + `l` + `m`, a swap cannot change it) and families unrelated to `m` are equally uneven at the line end (7.3 to 8.9 per stem against 10.3): `pozorovani/recenze_2026-10-06_b.md`"
+kontrola = "`line_end_shift.py`, `line_end_m.py`, `line_end_y.py`; the original wording \"`m` stands in place of `r` or `l`\" of 5 Oct was stronger than the numbers; the check \"planted swap\" tests nothing (the measure sums `r` + `l` + `m`, a swap cannot change it) and families unrelated to `m` are equally uneven at the line end (7.3 to 8.9 per stem against 10.3): `pozorovani/recenze_2026-10-06_b.md` Recount (I685 review): in B -ol and -or have no step at the last place, they fall smoothly along the line (third from the end / last but one / last: -ol 6.5 / 4.5 / 4.9 %, -or 4.3 / 2.7 / 2.5 %); in A they have a step at the last place (-ol 16.2 / 12.9 / 4.3 %, -or 8.8 / 8.8 / 2.3 %). am stands for the a family by count of places: B last but one to last, a family with am 38.1 to 36.9 % (holds), without am 36.7 to 19.6 %, am 1.5 to 17.3 %; aiin 12.1 to 4.8, ar 10.1 to 4.3, ain 6.3 to 4.1, air 1.7 to 0.2, al unchanged (6.5 to 6.3); IT the same; the lab mixture gives 0.69 (not recounted). In A otherwise: the family with am grows 28.9 to 36.7 %, aiin not missing (13.8 to 14.2), am 1.7 to 7.6 at the cost of -ol / -or."
 
 [[fakt]]
 kod = "A31"
 sekce = "A"
 fakt = "Whether `m` at the line end stands for `r` or for `l` cannot be guessed from the text; the `ends` layer only marks the word"
 cisla = "last sign `r`/`l` hidden in 8,389 words inside lines: from stem, page and neighbour 58–60%, \"always `r`\" 56%. The layer marks 381 of 621 last words in `-m`, decides 15; on the second-to-last word it marks 55 of 72. Vocabulary B, cleaned: 3,058 → 3,055 distinct, once 64.9 → 65.0%"
-kontrola = "`corpus.py` (layer `ends`), `line_end_m.py`; the layer is not in the four measurement corpora"
+kontrola = "`corpus.py` (layer `ends`), `line_end_m.py`; the layer is not in the four measurement corpora am as the a family at the right margin, no single member (I685 review, see A30): no conflict."
 
 [[fakt]]
 kod = "A32"
 sekce = "A"
 fakt = "Words in `-ly`, `-ry` stand everywhere where the writing ends; words in `-m` mainly at the right margin"
 cisla = "per thousand words, margin / end of paragraph / before a drawing / elsewhere: `-ly`, `-ry` 71 / 63 / 52 / 8; `-m` 172 / 89 / 27 / 8.5. 274 words at line ends, 118 distinct, 69% stand elsewhere too. Line length 0.99 against 1.01; the word before them +0.1 deviations (planted linkage +11.2)"
-kontrola = "`line_end_y.py`"
+kontrola = "`line_end_y.py` Bare -dy before a drawing 20.9 % against 6.2 % inside a line (I685)."
 
 [[fakt]]
 kod = "A33"
 sekce = "A"
 fakt = "Words in `-ol`, `-or` avoid the line end in all hands, words in `-al`, `-ar`, `-am` become more frequent there"
 cisla = "ratio end / interior, hands 1 / 2 / 3: `o`-stems 0.33 / 0.74 / 0.43, `a`-stems 3.10 / 1.30 / 1.50. Hand 1 ends lines with the words `daiin` 66 (expected 39), `dy` 41 (8), `dar` 24 (8), `dam` 17 (2); missing `chol` 0 (29), `chor` 3 (20), `shol` 0 (13). Page type, drawing and line length do not do it (0.21 to 0.28)"
-kontrola = "`line_end_hand1.py`"
+kontrola = "`line_end_hand1.py` As a step at the last place this holds only in A (hand 1); in B -ol / -or fall smoothly along the line (I685 review)."
 
 [[fakt]]
 kod = "A34"
@@ -709,7 +709,7 @@ stav = "✔"
 sekce = "D"
 fakt = "The ending depends on whether anything follows the word"
 cisla = "B mid-line / line end / one-word label: `-y` 9.5 / 20.3 / 19.6%; `-ey` 6.2 / 2.8 / 0.4%; `-eey` 6.2 / 1.7 / 1.1%; `-ain` 16.5 / 11.1 / 5.1%; without ending 7.1 / 10.5 / 22.2%; `-am` 0.5 / 15.2 / 2.9%. A: `-y` 17.8 / 22.8 / 28.3%; `-ol` 14.9 / 4.0 / 7.3%; `-or` 9.0 / 2.6 / 6.0%; `-eey` 4.0 / 0.8 / 0.4%"
-kontrola = "`pausal_endings.py`; the first word of a multi-word label has endings like mid-line (n = 29)"
+kontrola = "`pausal_endings.py`; the first word of a multi-word label has endings like mid-line (n = 29) Refined by I685: same length, three places where writing stops, also in A."
 
 [[fakt]]
 kod = "D17"
@@ -2155,7 +2155,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Word classes by quadrants of the wheel (`e` without family `a` → both → family `a` without `e`) [go forward along the line, but only as a place in the line, not as a state drawn by the words before](../remotefox_analyza_kola_pokusy.md#does-a-quadrant-of-the-wheel-go-forward-along-the-line)"
 cisla = "forward from changing steps 53.4% against 50.0 ± 0.3 (z +11; hands 1/2/3 56/52.5/53%), also against a null holding the seam (z +13.5); share of A from place 1 to the second-to-last 33 → 52%; with a null holding the place in the line z −2.0 to +0.9"
-kontrola = "check (a walk with a fifth noise) 92%; `scripts/archive/analysis/quarter_walk.py`, `scripts/archive/analysis/quarter_walk_position.py`"
+kontrola = "check (a walk with a fifth noise) 92%; `scripts/archive/analysis/quarter_walk.py`, `scripts/archive/analysis/quarter_walk_position.py` Growth of the a family along the line recounted: 34.1 to 38.1 % between the third from the end and the last but one place (I685 review)."
 
 [[fakt]]
 kod = "I96"
@@ -7468,7 +7468,7 @@ stav = "✔"
 sekce = "I"
 fakt = "[Across a drawing in a line, the word before the drawing takes the line-end endings `-ry` / `-ly` but not `-m`, which stays only at the right edge of the page; the seam `-y` to `q-` vanishes across the drawing](../data/results/2026-12-24_lab_m65_inline_drawing_breaks/README.md)"
 cisla = "B: word before a drawing ends in -ry / -ly in 8.6 % (inside a line 0.6 %, last word of a line 7.9 %), in -m in 2.3 % (last word of a line 20.3 %, inside 0.9 %); A: -ry / -ly 3.6 % vs 0.6 % and 4.0 %, -m 2.5 % vs 13.1 %; IT the same. Seam -y to q-: B inside +0.224, across a drawing +0.026; A +0.062 and +0.006. Recounted by the wheel agent with own code over box.sources (his reading / ZL and IT)"
-kontrola = "Lab run m65 by neon_astrolab, imported 25 Dec 2026. The lab's further claim that the k to t drift and the echo two words apart continue across the drawing was not recounted; their number only. Wording of the run ('the scribe jumps', 'pen-pause layer') not taken over. Related I663, A35, E1, A32, I670 m87: the break at a drawing holds in all five hands (lab number). Outside repetition (issue #2 of the repository, TPFLegionaire, 25 Dec 2026, not recounted here): before an inline drawing -m 2.27 % vs 18.09 % at the line end (B ZL, OR 0.11; IT OR 0.13; A OR 0.22 / 0.18), -ry / -ly OR 1.04 (IT 1.13): before a drawing -ry / -ly behave like a line end and -m does not. Lines without a drawing ending in -m reach further right than those ending in -ry / -ly (B ZL median fill 0.936 vs 0.909, IT 0.933 vs 0.914)."
+kontrola = "Lab run m65 by neon_astrolab, imported 25 Dec 2026. The lab's further claim that the k to t drift and the echo two words apart continue across the drawing was not recounted; their number only. Wording of the run ('the scribe jumps', 'pen-pause layer') not taken over. Related I663, A35, E1, A32, I670 m87: the break at a drawing holds in all five hands (lab number). Outside repetition (issue #2 of the repository, TPFLegionaire, 25 Dec 2026, not recounted here): before an inline drawing -m 2.27 % vs 18.09 % at the line end (B ZL, OR 0.11; IT OR 0.13; A OR 0.22 / 0.18), -ry / -ly OR 1.04 (IT 1.13): before a drawing -ry / -ly behave like a line end and -m does not. Lines without a drawing ending in -m reach further right than those ending in -ry / -ly (B ZL median fill 0.936 vs 0.909, IT 0.933 vs 0.914). Before a drawing words ending in a run of e are about half as frequent and bare -dy is raised (20.9 %): I685."
 
 [[fakt]]
 kod = "I680"
@@ -7509,3 +7509,11 @@ sekce = "I"
 fakt = "[In A (hand 1) the first word of a line has an extra sign much more often when it would itself start with the sign the line above starts with; in B not, there the same start is avoided already by the choice of word](../data/results/2026-12-25_lab_mark_when_needed/README.md)"
 cisla = "recounted by the wheel agent over starts.tsv (cut of E14, ZL only; pairs of body lines of a paragraph; null: the flag 'has an extra sign' dealt among lines with the same first sign of the base, 500 deals): A: base starts like the line above in 92 of 1068 lines, 72 of them have the extra sign, expected 47.0 +- 3.9, z +6.5, 0 of 500; hand 1 alone 70 of 88 vs 45.1, z +6.3. B: 39 of 90 vs 35.4 +- 3.3, z +1.1 (89 of 500); hand 2 18 of 42 vs 15.8, hand 3 19 of 45 vs 15.4. The lab gives A 61 of 80 vs 41.5 (z +5.5), B 38 of 88 vs 32.8 (other pairing and null; direction and size agree)"
 kontrola = "Lab runs mark_when_needed and margin_by_hand (data/results/2026-12-25_lab_margin_by_hand/README.md) by fable_astrolab, imported 25 Dec 2026. Refines I46 (without the extra sign part of the matches below return: 230 to 309 of 3150) and E14 (the line above says at most 0.09 bit about WHICH sign it is; this is about WHETHER there is one). Limits: rests on the cut of E14, the table has no other reading; the second machine (choice of word) is not told apart by the count alone, the breakdown of the matches decides and was not recounted. Not in the sentence: 'filler for the eye', 'the scribe adds a sign outside the content', 'the reader puts it aside'; measured is only that the extra sign goes with the line above. For RemoteFox's guess of 10 Nov (the extra first sign as a setting) a neutral datum, not a verdict: in A the sign depends on the line above, what it carries this does not say; the state of his thesis is unchanged"
+
+[[fakt]]
+kod = "I685"
+stav = "✔"
+sekce = "I"
+fakt = "[Where the writing stops (the last word of a line, the word before a drawing in a line, the last word of a paragraph), words ending in a run of `e` (`-edy`, `-eedy`, `-ey`, `-eey`) are about half as frequent as among words of the same length inside the lines of the same page, in B at all three places and in A at the first two; they are not found in the first words of the next line; `-am` belongs to the right margin only](../data/results/2026-12-26_lab_margin_ledger/README.md)"
+cisla = "recounted by the wheel agent over box.sources (his reading / ZL and IT), against words of the same length from inside lines, 300 deals (in brackets: words of the same page only): B before a drawing 220 words, 10.9 % vs 21.7 +- 2.5, z -4.3 (-5.2), IT -4.5 (-4.4); B line end inside a paragraph 1976, 11.0 % vs 24.8 +- 0.9, z -15.5 (-16.2), IT -15.6 (-16.0); B paragraph end 473, 23.9 % vs 34.4 +- 2.1, z -5.0 (-4.7), IT -5.3 (-4.3); A line end 1316, 2.5 % vs 9.6 +- 0.8, z -8.6 (-9.5); A before a drawing 521, 3.8 % vs 8.4 +- 1.1, z -4.1 (-4.7); A paragraph end 199, 8.5 % vs 11.7 +- 2.2, z -1.4, not shown. First word of the next line has a run of e in 28.1 %, the second in 36.3 % (inside 31.3 %); IT 29.0 and 37.3. Bare -dy is raised at all three ends, most before a drawing: B 20.9 / 9.8 / 8.2 % vs 6.2 % inside; -am 2.3 / 17.2 / 7.4 vs 0.5 %; A bare -dy 13.6 / 11.2 / 12.1 vs 5.5 %, -am 1.5 / 7.4 / 5.5 vs 1.0 %. The word dy alone: B 13 of 220 before a drawing, 32 of 1976 at the line end. Lab numbers: 12.0 / 22.1, 10.9 / 25.0, 25.4 / 34.6; the lab's mixture (calibrated, not recounted) finds at most 3 of the 19 points of the loss in another form elsewhere"
+kontrola = "Lab runs margin_ledger, margin_form, closed_at_margin, form_or_filler by fable_astrolab (data/results/2026-12-26_lab_*), imported 26 Dec 2026. Refines D16 (loss at the line end: -ey 6.2 to 2.8 %, -eey 6.2 to 1.7 %); new: the same length, three places where writing stops, A, and that the words do not reappear after the break. The null takes word length as given; the shorter word at the end (4.58 vs 5.08 signs) is itself part of the effect. Shares of endings add up to a hundred: the sentence says which kinds of words are missing, not why. ZL and IT are the same places; endings by EVA signs. Walls with a plant: closed_at_margin (a last word in -m is not a word of its line cut and closed with am; plant seen from a tenth of lines), form_or_filler (three forms of an added word ruled out; an added word with a seam not ruled out). These results go with the axiom; only their vocabulary (form, filler) runs against it: am is a member of the a family on a word after which nothing follows on the line (the word in -am has a seam with the word before, +0.177 bit, 0 of 500, and is not taken from its line). Consistent with the canon of the alphabet (the a family as one sign, RemoteFox 11 Oct), not a confirmation; the state of his thesis is unchanged. Not linked to the line-fill result of issue #2 without a measurement"
