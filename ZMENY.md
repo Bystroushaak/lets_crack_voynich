@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 26 Dec 2026
+
+- 19:32 · **Four lab runs on where the writing stops (before a drawing, at the line end, at the paragraph end) are in, as measurements, not reviewed.** → `data/results/2026-12-26_lab_*`
+
 ## 25 Dec 2026
 
 - 18:53 · **In A the extra first sign of a line goes with the line above: it appears where the word would start like the line above (I684).** In B the choice of word already avoids it. I682 is a refinement of the older E20. From the review of the second lab import; the rest are walls and notes. → `docs/fakta/fakta.toml` (I684, I682, E20)
