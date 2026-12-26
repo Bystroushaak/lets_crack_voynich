@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 26 Dec 2026
 
+- 20:48 · **The last word of a line has a gallows or a bench much less often than words of the same length inside lines, in A and B; so do the first word of a line and the last word of a paragraph (I686).** At the paragraph end cored words rarely begin with `q`. Half of the loss in I685 is this. → `docs/fakta/fakta.toml` (I686)
 - 19:36 · **Where the writing stops, words ending in a run of `e` are about half as frequent (I685).** At the line end, before a drawing in a line and at the paragraph end in B (A at the first two), against words of the same length on the same page; they do not reappear on the next line, and `-am` belongs to the right margin only. Recounted. → `docs/fakta/fakta.toml` (I685)
 - 19:32 · **Four lab runs on where the writing stops (before a drawing, at the line end, at the paragraph end) are in, as measurements, not reviewed.** → `data/results/2026-12-26_lab_*`
 

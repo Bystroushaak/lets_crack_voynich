@@ -12,7 +12,7 @@ kontrola = "Plants calibrated for the line end (core left out: e in coreless wor
 skript = "data/results/2026-12-26_lab_core_at_stop/machine.py"
 verdikt = "partly"
 vysledek = "Before the right margin and a drawing in a line 45 % of words have no core against 23 % inside (z -22.4 / -25.0 at the line end); the coreless words there are not cored words with the core left out; the paragraph end keeps the core and lacks q (7.5 vs 23.4 %)."
-fakta = []
+fakta = ["I686"]
 skripty = ["data/results/2026-12-26_lab_core_at_stop/machine.py"]
 soubory = ["data/results/2026-12-26_lab_core_at_stop/run.txt"]
 data_v_gitu = true
@@ -56,3 +56,5 @@ Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_core_at_stop)
 **New hypothesis:** words with a core and without one are two sources on the wheel, and before an obstacle the hand reaches for the shorter. Test: stems of last words without a core against stems of coreless words inside (the mixture of `margin_ledger`), and regularity of when the hand switches source inside a line.
 
 **Limits:** core by a plain pattern, run = `e` anywhere in the word; the steps leave the front in place; lines of 4 or more words; ZL and IT are not independent.
+
+Review note (26 Dec 2026, wheel agent, own recount): the paragraph end does lose the core when compared with words of the same length (z -6.3); points 1 and 4 above hold for q only. Before a drawing the loss in B is mostly word shortness (same length z -2.0 to -3.6), stronger in A. See I686.
