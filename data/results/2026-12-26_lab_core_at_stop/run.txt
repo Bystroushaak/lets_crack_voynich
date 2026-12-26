@@ -1,0 +1,267 @@
+reading zl, Currier B; 16777 words inside the lines
+  round trip, the run: 7822/7822 words
+  round trip, the core: 12991/12991 words
+  round trip, the core and the run: 12991/12991 words
+  f85r1 (clean): inside the lines 78 per cent of words have a core; of 32 last words 25 have one
+    last words with a core: shedy otam otedam tdam shedy ypchdyldo ofar opakam shody olky aiinsham chedy okedy shetam olchedy ykchedy chcphdy otechdy okam otalom cholairy olkam olkeedy otarar otchedy
+    last words without:     ols oram daiin odaiiin dam dy odeeem
+  with a core by section, inside the lines -> last of a line (lines):
+    BALNEO         77.6 ->  49.6 (668)
+    HERBAL_OTHER   73.3 ->  53.0 (474)
+    STARS          78.5 ->  59.4 (785)
+    f66r           80.8 ->  61.5 (26)
+    f85r1          69.9 ->  65.4 (26)
+
+before the last of a line: 1807 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               75.93  77.42 +- 1.03   -1.4  77.38 +- 0.75   -1.9     -0.0 /  -34.5 /  -34.0
+  run, with a core          53.13  58.77 +- 1.28   -4.4  58.72 +- 1.28   -4.4    -22.1 /   +1.3 /   -1.6
+  run, no core               3.22   4.54 +- 1.04   -1.3   4.58 +- 1.03   -1.3     -2.2 /  +30.8 /   -2.0
+  q in front, no core        2.99   8.85 +- 1.43   -4.1   9.16 +- 1.47   -4.2     +0.3 /   +7.0 /   +7.0
+  bench, with a core        43.73  50.29 +- 1.34   -4.9  50.30 +- 1.33   -4.9     +0.5 /   -0.5 /   -0.2
+  t of k and t              41.18  33.45 +- 1.56   +5.0  33.77 +- 1.64   +4.5     -0.7 /   -0.6 /   -0.2
+  q in front, with a core   23.91  23.51 +- 1.14   +0.3  22.81 +- 1.10   +1.0     -0.4 /   -1.6 /   -1.4
+  signs                      5.10   5.10 +- 0.04   +0.0   5.10 +- 0.00   +0.0     -7.9 /  -15.9 /  -23.0
+  most frequent with a core: chedy 53, shedy 33, qokeedy 31, qokain 25, otar 19, qokedy 19, qokaiin 17, qokeey 17, qokal 16, qokar 15
+  most frequent without: aiin 55, ol 35, ar 29, daiin 28, dal 16, al 16, dar 14, or 14, l 12, raiin 11
+
+before a drawing: 200 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               55.50  77.61 +- 3.11   -7.1  61.78 +- 2.34   -2.7     -0.2 /  -11.6 /  -11.5
+  run, with a core          32.43  59.03 +- 3.74   -7.1  52.42 +- 4.39   -4.6     -8.0 /   +0.5 /   -0.5
+  run, no core               3.37   4.71 +- 3.19   -0.4   2.16 +- 1.58   +0.8     -0.5 /   +9.3 /   -0.9
+  q in front, no core       10.11   9.46 +- 4.27   +0.2   8.78 +- 3.26   +0.4     -0.2 /   +2.0 /   +2.2
+  bench, with a core        57.66  50.40 +- 3.86   +1.9  48.55 +- 4.54   +2.0     -0.1 /   +0.5 /   -0.0
+  t of k and t              17.46  33.58 +- 4.88   -3.3  35.77 +- 5.79   -3.2     -0.4 /   +0.0 /   -0.4
+  q in front, with a core   19.82  23.37 +- 3.38   -1.1  19.51 +- 3.09   +0.1     +0.5 /   -1.0 /   -0.5
+  signs                      4.36   5.10 +- 0.13   -5.6   4.36 +- 0.00   +0.0     -2.2 /   -5.4 /   -7.3
+  most frequent with a core: chdy 6, chedy 6, oky 4, chckhy 4, qoky 4, qokedy 3, chy 3, qokaly 3, kchdy 2, lchdy 2
+  most frequent without: dy 11, oly 5, qol 4, ain 3, s 3, oldy 3, dar 3, or 3, dal 2, aiin 2
+
+last of a line: 1807 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               54.51  77.44 +- 1.02  -22.4  67.42 +- 0.79  -16.4     -0.2 /  -34.5 /  -34.2
+  run, with a core          35.23  58.77 +- 1.36  -17.3  53.91 +- 1.36  -13.8    -20.8 /   +1.0 /   -1.8
+  run, no core               1.34   4.64 +- 1.03   -3.2   2.86 +- 0.71   -2.1     -2.4 /  +31.3 /   -2.3
+  q in front, no core        3.04   8.90 +- 1.42   -4.1   8.87 +- 1.18   -4.9     -0.1 /   +7.4 /   +6.8
+  bench, with a core        39.59  50.21 +- 1.47   -7.2  49.48 +- 1.39   -7.1     +0.7 /   -0.3 /   -0.3
+  t of k and t              41.57  33.61 +- 1.60   +5.0  35.40 +- 1.77   +3.5     +0.2 /   +0.0 /   -0.5
+  q in front, with a core   19.70  23.34 +- 1.11   -3.3  20.15 +- 1.19   -0.4     -0.3 /   -0.5 /   -1.1
+  signs                      4.59   5.10 +- 0.04  -12.3   4.59 +- 0.00   +0.0     -8.1 /  -15.4 /  -23.2
+  most frequent with a core: chedy 22, otam 20, qokam 17, okam 16, qoky 16, qokal 12, lchedy 11, oky 11, qoty 11, oty 10
+  most frequent without: am 36, ol 33, oly 31, dy 26, al 22, dal 20, daiin 20, dam 19, y 19, ldy 16
+
+last of a paragraph: 425 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               75.29  77.63 +- 2.17   -1.1  84.80 +- 1.42   -6.7     -0.1 /  -16.0 /  -16.0
+  run, with a core          53.44  58.88 +- 2.75   -2.0  60.15 +- 2.60   -2.6    -10.2 /   +0.6 /   -0.9
+  run, no core               6.67   4.72 +- 2.23   +0.9   7.26 +- 2.98   -0.2     -1.1 /  +14.2 /   -1.0
+  q in front, no core        3.81   8.86 +- 2.91   -1.7  11.50 +- 4.02   -1.9     +0.1 /   +3.4 /   +3.3
+  bench, with a core        60.00  50.34 +- 2.85   +3.4  50.35 +- 2.66   +3.6     +0.0 /   -0.3 /   -0.1
+  t of k and t              30.77  33.61 +- 3.60   -0.8  33.70 +- 2.98   -1.0     -0.2 /   +0.1 /   +0.1
+  q in front, with a core    7.50  23.50 +- 2.19   -7.3  23.27 +- 2.09   -7.6     +0.0 /   -0.8 /   -0.3
+  signs                      5.51   5.10 +- 0.09   +4.5   5.51 +- 0.00   +0.0     -3.5 /   -7.5 /  -10.5
+  most frequent with a core: shedy 9, chedy 9, chey 8, qokeey 6, cheody 5, lchedy 4, olkam 4, okedy 4, cheey 4, okeey 3
+  most frequent without: daiin 6, aiin 5, olor 5, dam 3, dal 2, arody 2, odain 2, orain 2, aror 2, s 2
+
+after a drawing: 198 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               76.77  77.63 +- 2.92   -0.3  78.38 +- 2.20   -0.7     -0.1 /  -12.2 /  -11.8
+  run, with a core          58.55  58.68 +- 4.12   -0.0  59.73 +- 3.85   -0.3     -7.1 /   +0.2 /   -0.5
+  run, no core               0.00   4.34 +- 3.28   -1.3   4.89 +- 3.13   -1.6     -0.7 /  +10.0 /   -0.7
+  q in front, no core        0.00   9.18 +- 4.68   -2.0   9.78 +- 4.58   -2.1     -0.3 /   +2.2 /   +2.0
+  bench, with a core        44.08  50.46 +- 3.91   -1.6  51.27 +- 4.09   -1.8     -0.1 /   -0.1 /   -0.4
+  t of k and t              36.27  33.16 +- 4.81   +0.6  34.16 +- 4.97   +0.4     -0.4 /   +0.4 /   +0.1
+  q in front, with a core   10.53  23.17 +- 3.34   -3.8  22.06 +- 3.17   -3.6     +0.2 /   -0.5 /   -0.5
+  signs                      5.10   5.10 +- 0.12   +0.0   5.10 +- 0.00   +0.0     -3.1 /   -5.4 /   -8.0
+  most frequent with a core: qokeedy 4, qokedy 4, shey 4, ykeedy 3, ytedy 3, okar 3, qokar 3, ykedy 3, okain 3, otal 2
+  most frequent without: daiin 8, dar 6, or 5, dain 3, saiin 3, ydain 2, ar 2, o 2, sar 2, sol 2
+
+first of a line: 1786 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               65.73  77.48 +- 1.05  -11.2  79.28 +- 0.70  -19.4     -0.1 /  -33.6 /  -33.7
+  run, with a core          68.91  58.79 +- 1.34   +7.5  60.16 +- 1.22   +7.2    -21.3 /   +1.2 /   -2.2
+  run, no core               4.08   4.52 +- 1.04   -0.4   4.95 +- 1.15   -0.8     -2.3 /  +30.6 /   -2.1
+  q in front, no core        6.05   9.00 +- 1.47   -2.0  10.92 +- 1.44   -3.4     -0.3 /   +6.4 /   +7.0
+  bench, with a core        56.30  50.16 +- 1.30   +4.7  50.24 +- 1.27   +4.8     +0.5 /   +0.2 /   +0.3
+  t of k and t              40.39  33.60 +- 1.65   +4.1  33.14 +- 1.65   +4.4     +0.2 /   -0.3 /   +0.3
+  q in front, with a core   18.99  23.45 +- 1.13   -3.9  24.44 +- 1.09   -5.0     -0.2 /   -1.2 /   -1.9
+  signs                      5.30   5.10 +- 0.04   +5.1   5.30 +- 0.00   +0.0     -8.0 /  -16.6 /  -24.2
+  most frequent with a core: qokeedy 26, dshedy 25, qokain 23, qokaiin 23, qokeey 21, qokedy 17, tchedy 14, dchedy 12, qokal 11, ycheey 11
+  most frequent without: daiin 87, y 49, saiin 43, dain 29, sain 29, sar 25, sol 24, dar 20, sor 19, dair 18
+reading it, Currier B; 16591 words inside the lines
+  round trip, the run: 7865/7865 words
+  round trip, the core: 13066/13066 words
+  round trip, the core and the run: 13066/13066 words
+  f85r1 (clean): inside the lines 78 per cent of words have a core; of 32 last words 25 have one
+    last words with a core: shedy otam otedam tdam shedy ypchdyldo ofar opakam shody olky aiinsham chedy okedy shetam olchedy ykchedy chcphdy otechdy okam otalom cholairy olkam olkeedy otarar otchedy
+    last words without:     ols oram daiin odaiiin dam dy odeeem
+  with a core by section, inside the lines -> last of a line (lines):
+    BALNEO         78.6 ->  49.4 (668)
+    HERBAL_OTHER   74.5 ->  52.4 (464)
+    STARS          80.0 ->  57.3 (778)
+    f66r           80.0 ->  65.4 (26)
+    f85r1          72.6 ->  68.0 (25)
+
+before the last of a line: 1799 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               76.93  78.73 +- 0.95   -1.9  77.93 +- 0.70   -1.4     +0.1 /  -37.0 /  -37.5
+  run, with a core          51.52  58.63 +- 1.37   -5.2  58.13 +- 1.29   -5.1    -20.6 /   +1.5 /   -1.8
+  run, no core               4.10   5.68 +- 1.09   -1.4   5.42 +- 1.18   -1.1     -2.4 /  +29.4 /   -2.6
+  q in front, no core        3.61   9.60 +- 1.43   -4.2   9.85 +- 1.43   -4.4     +0.1 /   +6.5 /   +6.7
+  bench, with a core        42.85  50.24 +- 1.36   -5.4  49.97 +- 1.31   -5.4     +0.5 /   -0.4 /   -0.3
+  t of k and t              42.51  33.81 +- 1.68   +5.2  33.86 +- 1.64   +5.3     -0.4 /   +0.2 /   -0.2
+  q in front, with a core   23.92  23.34 +- 1.07   +0.5  22.90 +- 1.01   +1.0     +0.4 /   -1.9 /   -1.2
+  signs                      5.14   5.19 +- 0.04   -1.5   5.14 +- 0.00   +0.0     -8.5 /  -16.9 /  -24.9
+  most frequent with a core: chedy 49, shedy 33, qokeedy 30, qokain 23, qokeey 19, qokal 18, okaiin 17, qokaiin 17, qokedy 17, otar 16
+  most frequent without: aiin 53, ol 38, daiin 28, ar 21, dal 16, or 16, dar 13, al 13, raiin 12, dy 8
+
+before a drawing: 194 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               55.15  78.81 +- 3.09   -7.7  61.12 +- 2.47   -2.4     +0.1 /  -11.8 /  -11.8
+  run, with a core          31.78  59.08 +- 3.86   -7.1  50.12 +- 4.20   -4.4     -7.5 /   +0.1 /   -0.6
+  run, no core               3.45   5.37 +- 3.57   -0.5   2.37 +- 1.86   +0.6     -0.7 /   +9.3 /   -0.8
+  q in front, no core        8.05   9.27 +- 4.80   -0.3   8.20 +- 2.85   -0.1     -0.1 /   +2.2 /   +2.2
+  bench, with a core        57.94  50.27 +- 3.84   +2.0  47.98 +- 5.01   +2.0     +0.0 /   -0.1 /   +0.2
+  t of k and t              14.52  33.67 +- 5.07   -3.8  35.91 +- 5.66   -3.8     -0.4 /   -0.2 /   -0.1
+  q in front, with a core   19.63  23.12 +- 3.52   -1.0  19.11 +- 3.46   +0.1     -0.0 /   -0.4 /   -0.6
+  signs                      4.24   5.19 +- 0.11   -8.5   4.24 +- 0.00   +0.0     -3.0 /   -6.4 /   -9.2
+  most frequent with a core: chdy 6, chedy 5, oky 4, chckhy 4, qoky 4, qokedy 3, kchdy 3, qokaly 3, chy 2, lchdy 2
+  most frequent without: dy 12, aiin 4, oly 4, s 3, oldy 3, or 3, ain 2, ol 2, dar 2, al 2
+
+last of a line: 1799 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               53.47  78.74 +- 1.01  -25.0  65.74 +- 0.77  -15.8     +0.2 /  -35.0 /  -35.4
+  run, with a core          34.51  58.67 +- 1.36  -17.7  53.07 +- 1.31  -14.2    -20.7 /   +1.2 /   -1.7
+  run, no core               1.79   5.68 +- 1.25   -3.1   2.93 +- 0.68   -1.7     -1.9 /  +25.7 /   -2.5
+  q in front, no core        2.87   9.69 +- 1.53   -4.5   8.84 +- 1.07   -5.6     -0.0 /   +6.3 /   +6.3
+  bench, with a core        39.71  50.32 +- 1.33   -8.0  49.50 +- 1.40   -7.0     +0.1 /   -0.6 /   -0.1
+  t of k and t              39.27  34.00 +- 1.64   +3.2  35.73 +- 1.91   +1.9     -0.3 /   -0.3 /   -0.6
+  q in front, with a core   19.85  23.38 +- 1.17   -3.0  19.65 +- 1.14   +0.2     -0.0 /   -1.3 /   -1.4
+  signs                      4.51   5.19 +- 0.04  -17.7   4.51 +- 0.00   +0.0     -8.2 /  -17.0 /  -25.0
+  most frequent with a core: chedy 22, otam 21, qokam 17, qoky 16, okam 12, lchedy 12, oky 11, qoty 10, oty 9, qokal 9
+  most frequent without: ol 36, am 36, dy 34, oly 30, al 27, dal 21, dam 21, daiin 18, ldy 16, lol 16
+
+last of a paragraph: 433 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               74.83  78.73 +- 1.93   -2.0  83.81 +- 1.61   -5.6     -0.1 /  -18.6 /  -18.2
+  run, with a core          52.78  58.51 +- 2.89   -2.0  59.33 +- 2.40   -2.7    -10.0 /   +0.1 /   -0.9
+  run, no core               5.50   5.77 +- 2.41   -0.1   7.78 +- 3.01   -0.8     -1.0 /  +12.8 /   -1.4
+  q in front, no core        2.75   9.52 +- 2.93   -2.3  11.74 +- 3.76   -2.4     +0.2 /   +3.1 /   +3.4
+  bench, with a core        61.42  50.25 +- 2.75   +4.1  50.45 +- 2.53   +4.3     +0.4 /   +0.2 /   +0.0
+  t of k and t              30.97  33.28 +- 3.27   -0.7  33.83 +- 3.36   -0.9     +0.1 /   +0.1 /   +0.0
+  q in front, with a core    6.17  23.32 +- 2.40   -7.1  23.17 +- 2.15   -7.9     -0.1 /   -0.6 /   -0.6
+  signs                      5.46   5.19 +- 0.08   +3.7   5.46 +- 0.00   +0.0     -4.7 /   -9.0 /  -12.6
+  most frequent with a core: chedy 12, shedy 8, chey 8, qokeey 6, cheody 5, chdy 4, lchedy 4, cheey 4, okeey 3, okain 3
+  most frequent without: daiin 6, olor 5, aiin 4, dam 3, dal 2, arody 2, odain 2, orain 2, aror 2, oraiin 2
+
+after a drawing: 191 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               76.96  78.54 +- 2.80   -0.6  81.06 +- 2.33   -1.8     +0.4 /  -13.0 /  -12.6
+  run, with a core          60.54  58.99 +- 3.89   +0.4  60.10 +- 4.16   +0.1     -7.6 /   +0.3 /   -0.3
+  run, no core               6.82   5.56 +- 3.69   +0.3   7.07 +- 4.13   -0.1     -1.0 /   +8.9 /   -0.9
+  q in front, no core        0.00   9.94 +- 4.73   -2.1  10.24 +- 5.09   -2.0     +0.1 /   +2.0 /   +1.9
+  bench, with a core        42.18  50.57 +- 4.36   -1.9  51.42 +- 3.92   -2.4     -0.0 /   -0.4 /   -0.2
+  t of k and t              35.29  33.85 +- 5.16   +0.3  33.74 +- 4.85   +0.3     +0.1 /   -0.3 /   -0.5
+  q in front, with a core   12.24  23.16 +- 3.63   -3.0  22.84 +- 3.31   -3.2     +0.0 /   -0.0 /   -0.3
+  signs                      5.32   5.18 +- 0.12   +1.2   5.32 +- 0.00   +0.0     -2.5 /   -6.0 /   -8.3
+  most frequent with a core: qokeedy 4, ykedy 4, qokedy 4, ykeedy 3, okain 3, shey 3, ytedy 2, otal 2, otody 2, okar 2
+  most frequent without: daiin 9, dar 5, dain 3, or 3, ydain 2, ar 2, saiin 2, sol 2, y 1, ysair 1
+
+first of a line: 1776 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               67.85  78.80 +- 0.95  -11.5  81.18 +- 0.74  -17.9     +0.0 /  -37.9 /  -37.7
+  run, with a core          70.12  58.61 +- 1.40   +8.2  60.09 +- 1.25   +8.1    -20.0 /   +1.3 /   -1.4
+  run, no core               5.25   5.67 +- 1.22   -0.3   6.47 +- 1.35   -0.9     -2.2 /  +26.6 /   -2.5
+  q in front, no core        6.13   9.72 +- 1.55   -2.3  12.83 +- 1.78   -3.8     -0.1 /   +6.2 /   +6.4
+  bench, with a core        57.34  50.24 +- 1.46   +4.9  50.43 +- 1.31   +5.3     +0.4 /   +0.1 /   -0.3
+  t of k and t              40.32  33.81 +- 1.68   +3.9  33.12 +- 1.64   +4.4     -0.1 /   -0.5 /   -0.3
+  q in front, with a core   19.09  23.43 +- 1.11   -3.9  24.52 +- 1.11   -4.9     -0.1 /   -1.4 /   -1.1
+  signs                      5.43   5.19 +- 0.04   +6.2   5.43 +- 0.00   +0.0     -8.3 /  -17.8 /  -25.7
+  most frequent with a core: dshedy 26, qokeedy 26, qokeey 22, qokain 22, qokaiin 22, qokedy 17, ycheey 15, tchedy 13, dchedy 13, qokal 11
+  most frequent without: daiin 83, saiin 43, sain 31, dain 28, sor 24, sol 24, y 21, dar 20, sar 20, dair 18
+reading zl, Currier A; 5441 words inside the lines
+  round trip, the run: 1576/1576 words
+  round trip, the core: 4034/4034 words
+  round trip, the core and the run: 4034/4034 words
+  f85r1 (clean): inside the lines 78 per cent of words have a core; of 32 last words 25 have one
+    last words with a core: shedy otam otedam tdam shedy ypchdyldo ofar opakam shody olky aiinsham chedy okedy shetam olchedy ykchedy chcphdy otechdy okam otalom cholairy olkam olkeedy otarar otchedy
+    last words without:     ols oram daiin odaiiin dam dy odeeem
+
+before the last of a line: 861 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               72.36  74.17 +- 1.47   -1.2  74.84 +- 1.28   -1.9     +0.2 /  -22.5 /  -22.4
+  run, with a core          30.98  37.29 +- 1.93   -3.3  38.25 +- 1.75   -4.2     -9.2 /   -0.0 /   -0.5
+  run, no core               2.52   4.79 +- 1.40   -1.6   5.04 +- 1.50   -1.7     -1.5 /  +13.0 /   -1.4
+  q in front, no core        2.52   5.73 +- 1.58   -2.0   5.90 +- 1.56   -2.2     +0.1 /   +3.2 /   +3.2
+  bench, with a core        71.43  69.15 +- 1.80   +1.3  69.51 +- 1.84   +1.0     -0.1 /   -1.3 /   -1.0
+  t of k and t              48.49  39.77 +- 2.56   +3.4  39.80 +- 2.69   +3.2     +0.2 /   +0.4 /   -0.7
+  q in front, with a core   10.91  13.01 +- 1.35   -1.6  13.26 +- 1.19   -2.0     -0.2 /   -0.7 /   -0.7
+  signs                      4.85   4.75 +- 0.06   +1.7   4.85 +- 0.00   +0.0     -3.2 /  -11.9 /  -15.3
+  most frequent with a core: chol 18, cthy 12, chor 11, cthol 9, char 9, shol 8, sho 6, chy 6, cheol 6, qokchy 6
+  most frequent without: daiin 57, s 19, dal 13, dar 10, aiin 9, dain 8, ar 8, dol 7, ol 7, dy 6
+
+before a drawing: 447 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               59.06  74.14 +- 1.93   -7.8  65.49 +- 1.77   -3.6     -0.2 /  -17.2 /  -17.3
+  run, with a core          20.08  37.43 +- 2.80   -6.2  34.41 +- 2.49   -5.8     -6.5 /   +0.7 /   -0.4
+  run, no core               1.64   4.85 +- 2.06   -1.6   3.34 +- 1.42   -1.2     -1.2 /   +8.7 /   -1.0
+  q in front, no core        2.19   6.17 +- 2.34   -1.7   4.90 +- 1.62   -1.7     -0.2 /   +2.1 /   +1.7
+  bench, with a core        62.50  69.57 +- 2.53   -2.8  68.00 +- 2.64   -2.1     +0.1 /   -1.5 /   -1.0
+  t of k and t              54.04  39.77 +- 3.64   +3.9  39.92 +- 4.10   +3.4     +0.2 /   -0.3 /   +0.1
+  q in front, with a core   13.64  13.28 +- 1.77   +0.2  12.81 +- 1.77   +0.5     -0.3 /   -0.4 /   -0.6
+  signs                      4.31   4.76 +- 0.08   -5.5   4.31 +- 0.00   +0.0     -2.6 /   -8.9 /  -11.4
+  most frequent with a core: chy 6, qoty 5, cthy 5, oty 5, oky 5, cthey 4, chol 4, shy 3, qotaiin 3, cthaiin 3
+  most frequent without: dy 27, s 26, daiin 21, dain 10, sy 10, ol 5, dam 5, dar 5, dal 5, y 3
+
+last of a line: 860 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               54.88  74.09 +- 1.57  -12.3  70.16 +- 1.18  -13.0     -0.1 /  -21.3 /  -21.3
+  run, with a core          19.49  37.52 +- 1.95   -9.2  36.01 +- 1.79   -9.2     -9.6 /   +1.0 /   -0.7
+  run, no core               1.80   4.84 +- 1.38   -2.2   3.89 +- 1.17   -1.8     -1.3 /  +13.0 /   -1.6
+  q in front, no core        0.77   5.97 +- 1.53   -3.4   5.39 +- 1.44   -3.2     -0.1 /   +2.9 /   +2.9
+  bench, with a core        61.44  69.14 +- 1.84   -4.2  68.66 +- 1.87   -3.9     +0.3 /   -0.8 /   -0.6
+  t of k and t              52.94  39.77 +- 2.61   +5.0  39.89 +- 2.98   +4.4     -0.2 /   -0.3 /   +0.2
+  q in front, with a core    9.53  13.18 +- 1.33   -2.7  13.15 +- 1.30   -2.8     +0.3 /   -0.9 /   -0.9
+  signs                      4.59   4.75 +- 0.06   -2.7   4.59 +- 0.00   +0.0     -3.3 /  -12.5 /  -15.4
+  most frequent with a core: cthy 12, oty 9, oky 6, chory 5, chody 5, ckhy 5, choky 5, chaiin 4, chor 4, otal 4
+  most frequent without: daiin 53, dy 34, s 22, dal 17, dar 14, dam 12, aiin 11, sy 8, dain 8, y 6
+
+last of a paragraph: 138 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               58.70  74.24 +- 3.65   -4.3  78.47 +- 3.22   -6.1     -0.2 /   -9.0 /   -9.2
+  run, with a core          35.80  37.41 +- 4.91   -0.3  40.06 +- 4.56   -0.9     -3.5 /   +0.5 /   -0.1
+  run, no core              10.53   4.52 +- 3.86   +1.6   6.40 +- 4.68   +0.9     -0.4 /   +4.8 /   -0.5
+  q in front, no core        0.00   6.30 +- 4.15   -1.5   7.62 +- 5.06   -1.5     +0.1 /   +0.8 /   +1.2
+  bench, with a core        69.14  69.49 +- 4.45   -0.1  69.08 +- 4.00   +0.0     -0.1 /   -0.3 /   -0.5
+  t of k and t              36.36  39.83 +- 6.80   -0.5  38.94 +- 6.16   -0.4     -0.2 /   -0.2 /   -0.0
+  q in front, with a core    4.94  12.90 +- 3.32   -2.4  14.62 +- 3.29   -2.9     -0.1 /   -0.5 /   -0.3
+  signs                      5.10   4.75 +- 0.14   +2.6   5.10 +- 0.00   +0.0     -1.4 /   -5.5 /   -6.5
+  most frequent with a core: cthy 3, shy 3, chcthy 2, chodaiin 2, chom 2, okain 2, otolchey 2, qoty 2, qokeey 1, keam 1
+  most frequent without: daiin 15, dy 4, sam 2, dar 2, dolody 1, am 1, dal 1, dairin 1, dom 1, oraiino 1
+
+after a drawing: 357 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               71.71  74.25 +- 2.35   -1.1  74.62 +- 1.98   -1.5     -0.3 /  -14.7 /  -14.1
+  run, with a core          25.39  37.39 +- 3.05   -3.9  35.96 +- 2.85   -3.7     -5.7 /   +0.1 /   -0.6
+  run, no core               5.94   5.19 +- 2.40   +0.3   4.98 +- 2.00   +0.5     -1.2 /   +7.1 /   -0.9
+  q in front, no core        0.00   6.10 +- 2.57   -2.4   5.92 +- 2.25   -2.6     +0.0 /   +1.8 /   +1.6
+  bench, with a core        79.69  69.37 +- 2.79   +3.7  68.97 +- 2.79   +3.8     -0.3 /   -1.0 /   -0.7
+  t of k and t              58.18  40.17 +- 4.05   +4.4  40.34 +- 4.20   +4.2     -0.0 /   -0.1 /   +0.2
+  q in front, with a core    2.73  13.10 +- 2.15   -4.8  12.62 +- 1.89   -5.2     +0.0 /   -1.1 /   -0.4
+  signs                      4.67   4.76 +- 0.09   -1.0   4.67 +- 0.00   +0.0     -2.0 /   -8.2 /   -9.5
+  most frequent with a core: chol 11, chor 11, chy 9, shol 8, sho 7, dchol 6, shor 4, shy 4, otol 4, cho 4
+  most frequent without: daiin 16, s 10, dain 8, o 5, dar 5, dair 5, saiin 4, dol 3, y 3, aiin 3
+
+first of a line: 848 words
+  measure                    seen         dealt      z  same lengths      z   plants, z: run / core / core and run
+  with a core               70.64  74.02 +- 1.51   -2.2  77.08 +- 1.18   -5.5     -0.1 /  -22.0 /  -21.5
+  run, with a core          30.22  37.40 +- 1.83   -3.9  39.91 +- 1.84   -5.3    -10.0 /   +0.2 /   -0.9
+  run, no core               8.03   4.80 +- 1.55   +2.1   5.84 +- 1.69   +1.3     -1.3 /  +12.0 /   -1.2
+  q in front, no core        6.83   5.90 +- 1.60   +0.6   7.04 +- 1.74   -0.1     +0.3 /   +3.2 /   +3.1
+  bench, with a core        66.61  69.24 +- 1.85   -1.4  68.79 +- 1.90   -1.1     -0.0 /   -1.2 /   -1.6
+  t of k and t              51.06  39.68 +- 2.79   +4.1  39.15 +- 2.73   +4.4     -0.3 /   -0.1 /   -0.2
+  q in front, with a core   18.03  13.22 +- 1.33   +3.6  14.63 +- 1.34   +2.5     -0.1 /   -0.8 /   -0.8
+  signs                      5.06   4.74 +- 0.06   +5.4   5.06 +- 0.00   +0.0     -3.3 /  -12.2 /  -15.3
+  most frequent with a core: sho 16, ychor 11, qotchy 11, tol 9, qokchy 8, qokol 7, chol 6, chor 6, dchol 6, ychol 6
+  most frequent without: daiin 37, or 13, dar 11, dain 10, y 8, sor 8, o 7, ol 7, dor 7, s 5
