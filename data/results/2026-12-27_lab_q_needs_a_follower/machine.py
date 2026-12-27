@@ -88,6 +88,7 @@ def main() -> None:
     show_short_word_before(sites)
     show_run_to_the_end(pages, args.language, pools, rng)
     show_reach(pages, args.language, pools, rng)
+    show_front_further_back(pages, args.language, sites, rng)
     show_flush_lines(pages, sites, args.language)
     show_anchor()
 
@@ -281,6 +282,42 @@ def show_short_word_before(sites: list["Site"]) -> None:
         usual = usual or both
         z = (both - usual) / math.sqrt(usual * (1 - usual) / len(cut))
         print(f"  {place:30s} {len(cut):6d} {100 * glued:6.1f} {100 * apart:6.1f} {100 * both:6.1f} {z:+26.1f}")
+
+
+def show_front_further_back(pages: list, language: str, sites: list["Site"], rng: random.Random) -> None:
+    """
+    The same lines as their own control: the front before the same body on the words further from the end. A
+    page that only had its own share of fronts would show there as well.
+    """
+    by_word, _, _ = ends_and_runs(pages, language)
+    fronts_of: dict[tuple, list[str]] = {}
+    for site in sites:
+        if site.place == INSIDE and CORE.search(site.word):
+            front, body = cut_before_the_core(site.word)
+            for key in body_keys(body):
+                fronts_of.setdefault(key, []).append(front)
+
+    kinds = ("q", "o", "ol, al, or, ar")
+    print("\nlast line of a paragraph: front before the same body by word from the end, percent, dealt and z")
+    print(f"  {'words from the end':20s} {'words':>6s}" + "".join(f" {kind:>26s}" for kind in kinds))
+    for name, backs in (("1", (1,)), ("2", (2,)), ("3", (3,)), ("4 to 6", (4, 5, 6)), ("7 to 9", (7, 8, 9))):
+        cut = [
+            cut_before_the_core(site.word) for back in backs for site in by_word.get(back, []) if CORE.search(site.word)
+        ]
+        drawn_from = [
+            next(fronts_of[key] for key in body_keys(body) if len(fronts_of.get(key, ())) >= MIN_POOL)
+            for _, body in cut
+        ]
+        seen = Counter(kind_of_front(front) for front, _ in cut)
+        dealt = [Counter(kind_of_front(rng.choice(pool)) for pool in drawn_from) for _ in range(DEALS)]
+        row = f"  {name:20s} {len(cut):6d}"
+        for kind in kinds:
+            shares = [100 * deal[kind] / len(cut) for deal in dealt]
+            mean = statistics.mean(shares)
+            z = (100 * seen[kind] / len(cut) - mean) / (statistics.stdev(shares) or 1.0)
+            row += f" {100 * seen[kind] / len(cut):7.1f} vs {mean:5.1f}  z {z:+5.1f}"
+
+        print(row)
 
 
 def show_reach(pages: list, language: str, pools: dict[tuple, list[str]], rng: random.Random) -> None:
