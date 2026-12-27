@@ -12,7 +12,7 @@ kontrola = "30 planted places of 450 words: seam alone z -0.2 / -0.3 (spread 0.9
 skript = "data/results/2026-12-27_lab_q_needs_a_follower/machine.py"
 verdikt = "partly"
 vysledek = "Last word of a paragraph begins with q in 7.0 / 6.3 % against 20.4 / 20.3 (z -8.2), the second and third from the end 12.9 and 14.4 against 18.3 and 19.0; with the same body q gives way to o and, on the last word, to ol / al / or / ar (9.7 against 3.6 %)."
-fakta = []
+fakta = ["I687"]
 skripty = ["data/results/2026-12-27_lab_q_needs_a_follower/machine.py"]
 soubory = ["data/results/2026-12-27_lab_q_needs_a_follower/run.txt"]
 data_v_gitu = true
@@ -47,3 +47,5 @@ Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_q_needs_a_fol
 **New hypothesis:** `qo` is the front of text that runs on; where the run ends or begins (end of a paragraph, after a drawing, first word of a line) `o` or a short word in `l/r` stands. Test: do triples of words with `o`/`ol` in place of `qo` come back inside paragraphs more often than in dealt text (hidden ends)?
 
 **Limits:** `m` in lines aligned right did not come out (3 of 7, chance `0.15 / 0.17`). 32 paragraphs end in `q` (`qokeey` 6 times); paragraphs according to ZL. The body of the word changes at the paragraph end too (I686); point 4 says only that the front changes even with the same body. The loss of benches at the start of a word at the margin was not looked up in the facts.
+
+Review note (27 Dec 2026, wheel agent, own recount): about half of the drop is the line end as such (the last word of an ordinary line has q in 11.8 % against 16.3); the reach to the second and third word holds with the place in the line held but is modest (z -2 to -2.6) and only in B. ol / al in front can also be read as a short extra word (I374). See I687.

@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 27 Dec 2026
+
+- 09:55 · **Towards the end of a paragraph fewer words begin with `q`: the last word 7 % against 21 % in B, 3 % against 15 % in A (I687).** About half is the line end as such; with the same body `o` and, in B, `ol` / `al` stand in front instead. → `docs/fakta/fakta.toml` (I687)
+
 ## 26 Dec 2026
 
 - 20:48 · **The last word of a line has a gallows or a bench much less often than words of the same length inside lines, in A and B; so do the first word of a line and the last word of a paragraph (I686).** At the paragraph end cored words rarely begin with `q`. Half of the loss in I685 is this. → `docs/fakta/fakta.toml` (I686)
