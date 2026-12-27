@@ -46,3 +46,5 @@ Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_q_counts_neig
 **Limits:** the uncertainty of the factors (after a drawing 13 of 65) does not enter the chances; there are 16 standalone lines.
 
 Review note (27 Dec 2026, wheel agent, own recount): ratios agree with a simpler base. The proposed reading for E13 does not hold for the second line of a paragraph: there words in o are present and the mark is missing (q on 19.6 % of them against 66.3 % on later lines); the 1.22 for line starts is carried by the third and later lines. The standalone lines are paragraph ends within five words of the end. The column of f66r (4 of 5) is his reading of the page and five words; nothing follows from it. See I687, I663, E13, D9.
+
+Note (27 Dec 2026): by the author's own check in q_outside_prose the sentence that a standalone line has no q in its middle is not shown (4 of 21 against 7.1).

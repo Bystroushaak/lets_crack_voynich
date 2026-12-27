@@ -46,3 +46,5 @@ Null "both" = the same word after the same end of the word before x the page lev
 - **Language A (description only):** labels 0/128 against 49.8; lines standing alone 1/15 against 5.8.
 - **Limits:** 16 lines; the circles stand on the map (215 of 305 words) and f85r2; which edge of prose to assign to the first word of a line is the author's choice; "word starts in a circle as in prose after `-y`" holds only on the map, not in IT.
 - **Hypothesis after the break (untested):** `q` does not belong to what is carried between words but to the kind of text: continuous exposition has it, naming (a label, a circle, a title) does not.
+
+Review note (27 Dec 2026, wheel agent, own recount): the circles agree (17 of 305 against 99.0 with another base; f85r2 0.0004, map 0.007, f86v4 no difference, 0.26). Two objects carry it, f85r2 and the map; the other pages of the list of seven are labels of the bathing pages (D9), not circles. The kind-of-text hypothesis is not used: two of the four objects are exceptions. See I69, D9.
