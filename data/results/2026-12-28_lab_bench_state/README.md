@@ -12,7 +12,7 @@ kontrola = "Writer and reader both ways on 200 lines, f85r1.8 written exactly; p
 skript = "data/results/2026-12-28_lab_bench_state/machine.py"
 verdikt = "holds"
 vysledek = "Odd to even leaves 1078 of 1235 pairs right (always side by side: 733); k / t right after a bench 407 of 419 into the bench in B prose, 15 of 15 on the clean pages; three quarters of the inscribed signs (683 of 925) stand after a bench and say nothing by themselves."
-fakta = []
+fakta = ["I690"]
 skripty = ["data/results/2026-12-28_lab_bench_state/machine.py"]
 soubory = ["data/results/2026-12-28_lab_bench_state/run.txt"]
 data_v_gitu = true
@@ -45,3 +45,5 @@ Clean pages: `k`/`t` right after a bench 15 of 15 into the bench. The form `chkc
 **What follows.** Three quarters of the inscribed signs (683 of 925) stand after a bench and say nothing by themselves: the reader returns them to sign + bench before anything is laid on the wheel. Only the remaining quarter can be the mark of a step, mainly at the start of a word (`cthdy`, `qocthdy`), where the form is free and by I330 and I384 goes with the end of the word before.
 
 **Limits.** A state across the space added nothing. `p`/`f` and a bench separated by `e`/`o` are weaker (open parts of the cell).
+
+Review note (28 Dec 2026, wheel agent, own recount): the counts agree (B 424 / 13, rule 87.2 % against 66.0 %, 73.6 % of benched gallows after a bench). The core is I576 and I645. In language A, not measured here, the rule gives almost nothing (59.8 % against 56.3 %; only 21.9 % after a bench). The reading in the title and in What follows is the author's: the data do not decide between a writing rule and a state of the wheel set by the first bench (RemoteFox's reading of 14 Nov, I252), and they do not refute his sentence of 28 Dec that benched gallows are a mark of something. See I690.

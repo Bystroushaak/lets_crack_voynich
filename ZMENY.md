@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 28 Dec 2026
+
+- 00:59 · **In Currier B a gallows is written inside a bench when a bench stands before it in the word (424 of 437 right after a bench); one state set by the bench and kept by `e` `o` `a` is right for 87 % of the pairs; not in Currier A (I690).** The first forced cell of the lab table with a place on a clean page; it refines I576 and leaves open whether the bench itself is the mark. → `docs/fakta/fakta.toml` (I690)
+
 ## 27 Dec 2026
 
 - 21:50 · **In Astra's frame of four pointers and 17 inputs the fitted mark writes the clean pages no better than the same frame over the words of ring 1 in another order, or over prose words of the same lengths (I689).** Cells forced or excluded in that frame speak about the table, not about the wheel. → `docs/fakta/fakta.toml` (I689), `remotefox/astra/machines.toml`
