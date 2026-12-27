@@ -1,0 +1,374 @@
+===== --reading zl --language B =====
+reading zl, Currier language B: 23949 words
+round trip: 23949 words written and read back; 88 words in q + another sign left alone
+anchor f85r1.19 in his reading: okchy okchdy otchedy dam lam   (page of 343 words)
+anchor f85r1.19 in zl: okchy okchdy otchedy dam lam   (page of 347 words)
+
+Lines standing alone (flush right Pr, centred Pc, title Pt), words in o / qo in capitals:
+  f31r.16     Pc  0 of 1   OTEOR aiicthy
+  f39r.16     Pc  1 of 2   OTEOL cholkal QOKAL dar ykdy
+  f40v.19     Pc  0 of 1   pchedy chetar OFAIR arody
+  f46v.8      Pt  1 of 3   OKEEDCHSY QOKEEDY chetedar OR aickyy
+  f48r.8      Pr  0 of 3   OTCHDAIN shol OTEOL OTEOLY ykeey dam dr
+  f48r.9      Pc  0 of 2   yteched ar OLKEY OKEOAM
+  f82r.19     Pr  1 of 3   OKAIN char OKAIN QOKEEDY lchy
+  f85r1.19    Pr  0 of 3   OKCHY OKCHDY OTCHEDY dam lam
+  f85r1.35    Pc  0 of 3   s ar chedar OLPCHDY OTOL OTCHEDY
+  f86v4.9     Pc  0 of 2   dar OLEEY OL yy
+  f86v5.39    Pr  1 of 2   yteody chedy QOTEEY OCTHY dy
+  f94r.9      Pc  0 of 1   OTAR chdy dytchdy
+  f105r.10    Pr  0 of 1   sairy ORE daiindy ytam
+  f105r.37    Pc  0 of 3   OTOIIR chedaiin OTAIR OTALY
+  f108v.53    Pr  0 of 3   OLCHAR OL chedy lshy OTEDY
+  f114r.34    Pr  0 of 1   ytain O l kaiin y kar chdar alkam
+  16 lines
+
+Inside prose: 3031 words in o / qo, 1390 with q (45.9%)
+  pages with a null of their own (10 or more such words): 69
+  words with a null of their own (5 or more occurrences): 81
+  the null 'both' on these words themselves: expects 1385, seen 1390
+
+Edges inside a prose paragraph (known, counted again)
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  last word of a paragraph                     172    33  |     160   30   64.2  0.000 |      70.3  0.000 |      63.2  0.000  1.000   0.52
+  last word of a line, paragraph goes on       712   219  |     689  209  297.6  0.000 |     284.9  0.000 |     262.5  0.000  1.000   0.83
+  first word of a paragraph                     31    18  |      28   18   11.9  0.997 |      14.5  0.942 |      12.0  0.994  0.016   1.50
+  first word of the second line                137    26  |     132   24   53.1  0.000 |      56.1  0.000 |      50.3  0.000  1.000   0.52
+  first word of a third or later line          360   250  |     344  239  163.0  1.000 |     181.8  1.000 |     169.7  1.000  0.000   1.47
+  first word after a drawing                    88    16  |      61   12   20.8  0.004 |      43.6  0.000 |      36.4  0.000  1.000   0.44
+  second word after a drawing                   70    31  |      48   21   16.4  0.959 |      37.8  0.050 |      33.1  0.328  0.768   0.94
+
+Units outside a prose paragraph
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  lines standing alone                          34     4  |      31    4   12.7  0.000 |      14.1  0.000 |      11.6  0.001  1.000   0.34
+    their first word                             9     0  |       8    0    3.5  0.003 |       4.0  0.003 |       3.2  0.007  1.000   0.00
+    their last word                              4     0  |       4    0    1.5  0.138 |       1.3  0.181 |       1.3  0.172  1.000   0.00
+    the words between                           21     4  |      19    4    7.7  0.047 |       8.8  0.015 |       7.1  0.088  0.972   0.56
+  labels by figures                             79     3  |      79    3   51.7  0.000 |      36.3  0.000 |      37.3  0.000  1.000   0.08
+  labels of the map                             95     1  |       0    0    0.0  1.000 |      42.3  0.000 |      34.4  0.000  1.000   0.03
+  column of f66r                                10     4  |      10    4    6.1  0.148 |       3.6  0.727 |       3.8  0.684  0.579   1.05
+  circles of text                              305    17  |       0    0    0.0  1.000 |     109.4  0.000 |      83.9  0.000  1.000   0.20
+    their words with a word on both sides      283    17  |       0    0    0.0  1.000 |     101.0  0.000 |      77.1  0.000  1.000   0.22
+  blocks standing free (Pb)                    166    62  |      16    4    9.6  0.003 |      63.7  0.419 |      64.0  0.395  0.674   0.97
+    their words far from every edge             41    18  |       0    0    0.0  1.000 |      15.4  0.872 |      16.4  0.781  0.342   1.10
+  lines not at the left margin (P1)            114    55  |     114   55   64.4  0.036 |      57.1  0.367 |      60.4  0.137  0.907   0.91
+
+Circles page by page
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  circles of f85r2                              34     2  |       0    0    0.0  1.000 |      12.1  0.000 |       9.7  0.001  1.000   0.21
+  circles of f86v4                              56     9  |       0    0    0.0  1.000 |      18.0  0.003 |      13.9  0.068  0.968   0.65
+  circles of fRos                              215     6  |       0    0    0.0  1.000 |      79.4  0.000 |      60.2  0.000  1.000   0.10
+
+Lines standing alone, if their first and last word lost what the edges of prose lose
+  ratios taken from prose: first word 0.52, last word 0.52; expected 9.5, seen 4, chance of so few 0.014
+
+Words with q in units of the kind 'circle': 17
+  f85r2.1     qopchas      after otaiin     word 14, 22 to the end
+  f85r2.1     qotedaiin    after otchedy    word 20, 16 to the end
+  fRos.2      qoeey        after orshees    word 19, 15 to the end
+  fRos.47     qotedy       after otedy      word 9, 23 to the end
+  fRos.47     qokeo        after ytar       word 19, 13 to the end
+  fRos.62     qotody       after ol         word 35, 13 to the end
+  fRos.87     qokal        after shal       word 12, 21 to the end
+  fRos.87     qotchdy      after ofchdor    word 29, 4 to the end
+  f86v4.1     qody         after odsheo     word 5, 33 to the end
+  f86v4.1     qopcher      after dchdor     word 11, 27 to the end
+  f86v4.1     qoteol       after shetchy    word 31, 7 to the end
+  f86v4.1     qoteshy      after shar       word 34, 4 to the end
+  f86v4.2     qotedaiin    after shedy      word 19, 13 to the end
+  f86v4.2     qotar        after chedy      word 24, 8 to the end
+  f86v4.3     qoty         after oteedy     word 16, 22 to the end
+  f86v4.3     qotchdy      after orchedy    word 32, 6 to the end
+  f86v4.4     qokechy      after otedos     word 26, 9 to the end
+
+Same page, different unit: q among words in o / qo; 'chance' = of so few outside when q falls evenly
+  f66r    outside   4 of 10   running text  44 of 82   chance 0.3152
+  f75v    outside   3 of 15   running text  90 of 170  chance 0.0133
+  f82r    outside   1 of 11   running text  84 of 105  chance 0.0000
+  f82v    outside   0 of 13   running text  97 of 146  chance 0.0000
+  f85r2   outside   2 of 34   running text  19 of 48   chance 0.0004
+  f86v4   outside   9 of 58   running text   6 of 22   chance 0.1870
+  fRos    outside   7 of 310  running text   4 of 21   chance 0.0030
+  pages with both: 7; outside lower on 7
+
+Seam inside a row: end of the word before -> front of the word, bits against 200 shuffles in the row
+  circles of text            as written     510 pairs  0.0709 vs 0.0385 +- 0.0096  z +3.4
+  circles of text            q taken off    510 pairs  0.0635 vs 0.0303 +- 0.0082  z +4.0
+  blocks standing free (Pb)  as written     334 pairs  0.1419 vs 0.0648 +- 0.0145  z +5.3
+  blocks standing free (Pb)  q taken off    334 pairs  0.0945 vs 0.0540 +- 0.0138  z +2.9
+  prose rows with 510 pairs      as written   z median +12.2, least +7.0; 20 of 20 at +2 or more
+  prose rows with 510 pairs      q taken off  z median +7.5, least +3.5; 20 of 20 at +2 or more
+  Front of a word (shares of q, o, bench, other; q and o together):
+    circles, after a word in -y                     138 words   q 0.05  o 0.51  bench 0.16  other 0.28   q+o 0.57
+    circles, after another end                      372 words   q 0.03  o 0.55  bench 0.13  other 0.29   q+o 0.58
+    prose, after a word in -y                      8948 words   q 0.32  o 0.20  bench 0.17  other 0.31   q+o 0.52
+    prose, after another end                      10840 words   q 0.08  o 0.27  bench 0.33  other 0.33   q+o 0.34
+    blocks standing free, after a word in -y        149 words   q 0.32  o 0.25  bench 0.15  other 0.28   q+o 0.56
+    blocks standing free, after another end         185 words   q 0.07  o 0.25  bench 0.28  other 0.41   q+o 0.32
+    labels, first word                              304 words   q 0.03  o 0.54  bench 0.02  other 0.41   q+o 0.57
+    lines standing alone, all words                  76 words   q 0.05  o 0.39  bench 0.14  other 0.41   q+o 0.45
+    prose, first word after a drawing               220 words   q 0.07  o 0.33  bench 0.16  other 0.44   q+o 0.40
+    prose, first word of the second line            458 words   q 0.06  o 0.24  bench 0.05  other 0.65   q+o 0.30
+    prose, first word of a third or later line     1404 words   q 0.18  o 0.08  bench 0.09  other 0.66   q+o 0.26
+
+Check of the test, 20 texts each; a set is flagged when 'few' is at most 0.025
+  Text where no place is special: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                        3 /  3 /  1    0 of 20   (manuscript 4)
+      their first word                          0 /  1 /  0    0 of 20   (manuscript 0)
+      their last word                           0 /  0 /  0    2 of 20   (manuscript 0)
+      the words between                         1 /  2 /  0    3 of 20   (manuscript 4)
+    labels by figures                          14 /  0 /  0    0 of 20   (manuscript 3)
+    labels of the map                           0 /  8 /  1    0 of 20   (manuscript 1)
+    column of f66r                              0 /  0 /  0   11 of 20   (manuscript 4)
+    circles of text                             0 / 17 /  4    0 of 20   (manuscript 17)
+      their words with a word on both sides     0 / 17 /  2    0 of 20   (manuscript 17)
+    blocks standing free (Pb)                   1 /  0 /  0    7 of 20   (manuscript 62)
+      their words far from every edge           0 /  0 /  0   14 of 20   (manuscript 18)
+    lines not at the left margin (P1)           0 /  0 /  0    2 of 20   (manuscript 55)
+    same page, different unit, flagged of 20: f66r 0  f75v 0  f82r 0  f82v 1  f85r2 0  f86v4 0  fRos 2
+  Text where labels, circles and lines alone keep 0.33 of q: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                       19 / 20 / 18   12 of 20   (manuscript 4)
+      their first word                          4 /  3 /  3    3 of 20   (manuscript 0)
+      their last word                           0 /  0 /  0    9 of 20   (manuscript 0)
+      the words between                        16 / 19 / 15   19 of 20   (manuscript 4)
+    labels by figures                          20 / 20 / 20    0 of 20   (manuscript 3)
+    labels of the map                           0 / 20 / 19    0 of 20   (manuscript 1)
+    column of f66r                             14 /  7 /  6   20 of 20   (manuscript 4)
+    circles of text                             0 / 20 / 20    0 of 20   (manuscript 17)
+      their words with a word on both sides     0 / 20 / 20    0 of 20   (manuscript 17)
+    blocks standing free (Pb)                   2 /  1 /  1    9 of 20   (manuscript 62)
+      their words far from every edge           0 /  0 /  0   18 of 20   (manuscript 18)
+    lines not at the left margin (P1)           2 /  0 /  0    5 of 20   (manuscript 55)
+    same page, different unit, flagged of 20: f66r 14  f75v 16  f82r 18  f82v 12  f85r2 10  f86v4 11  fRos 20
+
+===== --reading it --language B =====
+reading it, Currier language B: 23175 words
+round trip: 23175 words written and read back; 95 words in q + another sign left alone
+anchor f85r1.19 in his reading: okchy okchdy otchedy dam lam   (page of 343 words)
+anchor f85r1.19 in it: okchy okchdy otchedy dam lam   (page of 333 words)
+
+Lines standing alone (flush right Pr, centred Pc, title Pt), words in o / qo in capitals:
+  f31r.16     Pc  0 of 1   OTEOR aiicthy
+  f39r.16     Pc  1 of 2   OTEOL cholkal QOKAL dar ykdy
+  f40v.19     Pc  0 of 1   pchedy chetar OFAIR arody
+  f46v.8      Pt  1 of 3   OKEEDCHSY QOKEEDY chetedar OR aicky
+  f48r.8      Pr  0 of 3   OTCHDAIN shol OTEOL OTEOLY ykeey dam dr
+  f48r.9      Pc  0 of 1   yteched ar alkey OKEOAM
+  f82r.19     Pr  1 of 3   OKAIN char OKAIN QOKEEDY lchy
+  f85r1.19    Pr  0 of 3   OKCHY OKCHDY OTCHEDY dam lam
+  f85r1.35    Pc  0 of 3   sar chedar OLPCHDY OTOL OTCHEDY
+  f86v4.9     Pc  0 of 2   dar OLEEY OL yy
+  f86v5.39    Pr  1 of 2   yteody chedy QOTEEY OCTHY dy
+  f94r.9      Pc  0 of 1   OTAR chdy dytchdy
+  f105r.10    Pr  0 of 1   sairy ORE daiindy ytam
+  f105r.37    Pc  0 of 3   OTOIIS chedaiin OTAIR OTALY
+  f108v.53    Pr  0 of 3   OLCHAR OLCHEDY lshy OTEDY
+  f114r.34    Pr  0 of 1   ytain OLKAIIN ykar chdar alkam
+  16 lines
+
+Inside prose: 3018 words in o / qo, 1375 with q (45.6%)
+  pages with a null of their own (10 or more such words): 68
+  words with a null of their own (5 or more occurrences): 76
+  the null 'both' on these words themselves: expects 1371, seen 1375
+
+Edges inside a prose paragraph (known, counted again)
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  last word of a paragraph                     171    28  |     158   25   64.5  0.000 |      67.2  0.000 |      62.1  0.000  1.000   0.45
+  last word of a line, paragraph goes on       701   214  |     678  205  290.7  0.000 |     274.0  0.000 |     259.2  0.000  1.000   0.83
+  first word of a paragraph                     25    16  |      24   16   10.3  0.997 |      12.4  0.962 |      11.2  0.990  0.030   1.43
+  first word of the second line                138    25  |     134   24   54.7  0.000 |      56.5  0.000 |      50.6  0.000  1.000   0.49
+  first word of a third or later line          365   252  |     347  241  166.3  1.000 |     182.7  1.000 |     170.4  1.000  0.000   1.48
+  first word after a drawing                    82    17  |      56   13   18.0  0.065 |      39.6  0.000 |      34.3  0.000  1.000   0.49
+  second word after a drawing                   68    32  |      47   22   15.1  0.995 |      34.4  0.306 |      31.8  0.581  0.534   1.01
+
+Units outside a prose paragraph
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  lines standing alone                          33     4  |      30    4   12.0  0.000 |      13.6  0.000 |      11.9  0.001  1.000   0.34
+    their first word                             9     0  |       8    0    3.4  0.003 |       4.0  0.003 |       3.3  0.007  1.000   0.00
+    their last word                              4     0  |       4    0    1.5  0.147 |       1.2  0.208 |       1.4  0.167  1.000   0.00
+    the words between                           20     4  |      18    4    7.1  0.078 |       8.4  0.020 |       7.3  0.071  0.979   0.55
+  labels by figures                             80     3  |      80    3   53.4  0.000 |      36.9  0.000 |      36.9  0.000  1.000   0.08
+  labels of the map                              0
+  column of f66r                                10     4  |      10    4    6.1  0.148 |       4.2  0.595 |       3.4  0.784  0.460   1.17
+  circles of text                               90    11  |       0    0    0.0  1.000 |      30.5  0.000 |      24.8  0.000  1.000   0.44
+    their words with a word on both sides       85    11  |       0    0    0.0  1.000 |      28.5  0.000 |      23.0  0.001  1.000   0.48
+  blocks standing free (Pb)                    145    62  |      15    4    9.2  0.004 |      55.8  0.895 |      54.3  0.943  0.082   1.14
+    their words far from every edge             41    19  |       0    0    0.0  1.000 |      16.2  0.877 |      16.3  0.879  0.211   1.16
+  lines not at the left margin (P1)            112    55  |     112   55   65.9  0.019 |      55.5  0.498 |      60.0  0.150  0.897   0.92
+
+Circles page by page
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  circles of f85r2                              35     2  |       0    0    0.0  1.000 |      12.1  0.000 |       9.9  0.001  1.000   0.20
+  circles of f86v4                              55     9  |       0    0    0.0  1.000 |      18.4  0.002 |      14.9  0.036  0.985   0.60
+
+Lines standing alone, if their first and last word lost what the edges of prose lose
+  ratios taken from prose: first word 0.49, last word 0.45; expected 9.5, seen 4, chance of so few 0.012
+
+Words with q in units of the kind 'circle': 11
+  f85r2.1     qopchchs     after otaiin     word 14, 21 to the end
+  f85r2.1     qotedaiin    after otchedy    word 20, 15 to the end
+  f86v4.1     qody         after odsheo     word 6, 34 to the end
+  f86v4.1     qopcher      after dchdor     word 12, 28 to the end
+  f86v4.1     qoteol       after shetchy    word 32, 8 to the end
+  f86v4.1     qoteshy      after shar       word 35, 5 to the end
+  f86v4.2     qotedain     after shedy      word 19, 13 to the end
+  f86v4.2     qotor        after chedy      word 24, 8 to the end
+  f86v4.3     qoty         after oteedy     word 15, 21 to the end
+  f86v4.3     qotchdy      after orchedy    word 30, 6 to the end
+  f86v4.4     qokechy      after otedos     word 27, 9 to the end
+
+Same page, different unit: q among words in o / qo; 'chance' = of so few outside when q falls evenly
+  f66r    outside   4 of 10   running text  44 of 82   chance 0.3152
+  f75v    outside   3 of 15   running text  89 of 169  chance 0.0141
+  f82r    outside   1 of 11   running text  85 of 105  chance 0.0000
+  f82v    outside   0 of 14   running text  97 of 148  chance 0.0000
+  f85r2   outside   2 of 35   running text  20 of 47   chance 0.0001
+  f86v4   outside   9 of 57   running text   6 of 22   chance 0.1964
+  pages with both: 6; outside lower on 6
+
+Seam inside a row: end of the word before -> front of the word, bits against 200 shuffles in the row
+  circles of text            as written     183 pairs  0.1356 vs 0.0880 +- 0.0243  z +2.0
+  circles of text            q taken off    183 pairs  0.1211 vs 0.0791 +- 0.0259  z +1.6
+  blocks standing free (Pb)  as written     302 pairs  0.1425 vs 0.0620 +- 0.0150  z +5.4
+  blocks standing free (Pb)  q taken off    302 pairs  0.1030 vs 0.0549 +- 0.0140  z +3.4
+  prose rows with 183 pairs      as written   z median +4.5, least +2.3; 20 of 20 at +2 or more
+  prose rows with 183 pairs      q taken off  z median +2.8, least +0.5; 12 of 20 at +2 or more
+  Front of a word (shares of q, o, bench, other; q and o together):
+    circles, after a word in -y                      66 words   q 0.09  o 0.29  bench 0.27  other 0.35   q+o 0.38
+    circles, after another end                      117 words   q 0.05  o 0.48  bench 0.21  other 0.26   q+o 0.53
+    prose, after a word in -y                      8912 words   q 0.32  o 0.20  bench 0.17  other 0.31   q+o 0.52
+    prose, after another end                      10651 words   q 0.08  o 0.27  bench 0.33  other 0.32   q+o 0.35
+    blocks standing free, after a word in -y        139 words   q 0.33  o 0.23  bench 0.14  other 0.29   q+o 0.56
+    blocks standing free, after another end         163 words   q 0.08  o 0.22  bench 0.28  other 0.42   q+o 0.30
+    labels, first word                              174 words   q 0.05  o 0.45  bench 0.02  other 0.48   q+o 0.50
+    lines standing alone, all words                  71 words   q 0.06  o 0.41  bench 0.14  other 0.39   q+o 0.46
+    prose, first word after a drawing               210 words   q 0.08  o 0.31  bench 0.14  other 0.47   q+o 0.39
+    prose, first word of the second line            459 words   q 0.06  o 0.25  bench 0.05  other 0.65   q+o 0.30
+    prose, first word of a third or later line     1399 words   q 0.18  o 0.08  bench 0.08  other 0.65   q+o 0.27
+
+Check of the test, 20 texts each; a set is flagged when 'few' is at most 0.025
+  Text where no place is special: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                        1 /  3 /  1    0 of 20   (manuscript 4)
+      their first word                          0 /  0 /  0    0 of 20   (manuscript 0)
+      their last word                           0 /  0 /  0    4 of 20   (manuscript 0)
+      the words between                         0 /  1 /  0    1 of 20   (manuscript 4)
+    labels by figures                          15 /  1 /  0    0 of 20   (manuscript 3)
+    column of f66r                              2 /  0 /  0   15 of 20   (manuscript 4)
+    circles of text                             0 /  1 /  0    0 of 20   (manuscript 11)
+      their words with a word on both sides     0 /  1 /  0    0 of 20   (manuscript 11)
+    blocks standing free (Pb)                   1 /  1 /  1   20 of 20   (manuscript 62)
+      their words far from every edge           0 /  0 /  0   17 of 20   (manuscript 19)
+    lines not at the left margin (P1)           0 /  0 /  0    0 of 20   (manuscript 55)
+    same page, different unit, flagged of 20: f66r 3  f75v 0  f82r 0  f82v 0  f85r2 1  f86v4 0
+  Text where labels, circles and lines alone keep 0.33 of q: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                       20 / 20 / 19   16 of 20   (manuscript 4)
+      their first word                          7 / 10 /  7    7 of 20   (manuscript 0)
+      their last word                           0 /  0 /  0   15 of 20   (manuscript 0)
+      the words between                        18 / 19 / 19   19 of 20   (manuscript 4)
+    labels by figures                          20 / 20 / 20    0 of 20   (manuscript 3)
+    column of f66r                             13 /  8 /  7   20 of 20   (manuscript 4)
+    circles of text                             0 / 20 / 20   18 of 20   (manuscript 11)
+      their words with a word on both sides     0 / 20 / 20   18 of 20   (manuscript 11)
+    blocks standing free (Pb)                   1 /  0 /  0   18 of 20   (manuscript 62)
+      their words far from every edge           0 /  0 /  1   17 of 20   (manuscript 19)
+    lines not at the left margin (P1)           0 /  0 /  0    1 of 20   (manuscript 55)
+    same page, different unit, flagged of 20: f66r 13  f75v 19  f82r 20  f82v 19  f85r2 17  f86v4 7
+
+===== --reading zl --language A =====
+reading zl, Currier language A: 11499 words
+round trip: 11499 words written and read back; 28 words in q + another sign left alone
+anchor f85r1.19 in his reading: okchy okchdy otchedy dam lam   (page of 343 words)
+anchor f85r1.19 in zl: okchy okchdy otchedy dam lam   (page of 347 words)
+
+Lines standing alone (flush right Pr, centred Pc, title Pt), words in o / qo in capitals:
+  f1r.6       Pt  0 of 0   ydaraishy
+  f1r.10      Pt  0 of 1   dain OS teody
+  f1r.21      Pt  0 of 1   OTOL daiiin
+  f1r.28      Pt  0 of 0   dchaiin
+  f8r.8       Pt  0 of 0   dcho dain
+  f8r.13      Pt  0 of 1   OKOKCHODG
+  f8r.21      Pt  0 of 0   schol saim
+  f9r.10      Pc  0 of 1   ytchas ORAIIN chkor
+  f16r.4      Pc  0 of 0   dainod ychealod
+  f18r.14     Pc  0 of 0   ychekch y kchaiin
+  f19v.14     Pr  0 of 1   OTCHOL cheaiin cthol
+  f22v.16     Pc  0 of 0   saiinchy daldalol
+  f24r.20     Pc  0 of 0   sam chorly
+  f25r.7      Pt  0 of 2   dair OTAIIR OTOSY
+  f27r.13     Pc  0 of 1   OTCHODEEY
+  f28v.6      Pr  0 of 0   daiin chkaiin
+  f42r.6      Pc  0 of 0   dorain ihar
+  f42r.15     Pr  0 of 1   pchody OTSHEY dodaiin
+  f42r.23     Pr  0 of 1   OKCHOL shol kolschees
+  f42v.16     Pt  0 of 2   OKOR ODEEY
+  f58v.22     Pc  0 of 1   OKAR sheey shekealy
+  f90r1.9     Pr  1 of 2   ykodar QOEKCHY shokol OKAM
+  f101v.28    Pc  0 of 0   teol cheol etchey r cheol cthol cholaiin chol qkar
+  23 lines
+
+Inside prose: 833 words in o / qo, 333 with q (40.0%)
+  pages with a null of their own (10 or more such words): 29
+  words with a null of their own (5 or more occurrences): 37
+  the null 'both' on these words themselves: expects 333, seen 333
+
+Edges inside a prose paragraph (known, counted again)
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  last word of a paragraph                      51     5  |      19    1    6.8  0.002 |      19.3  0.000 |      19.8  0.000  1.000   0.25
+  last word of a line, paragraph goes on       225    57  |     103   24   43.3  0.000 |      84.3  0.000 |      89.4  0.000  1.000   0.64
+  first word of a paragraph                     21    12  |       6    4    2.3  0.991 |       8.0  0.981 |       8.2  0.974  0.068   1.46
+  first word of the second line                 66    13  |      15    5    5.6  0.477 |      20.6  0.016 |      20.4  0.022  0.990   0.64
+  first word of a third or later line          390   186  |     100   41   41.4  0.507 |     149.2  1.000 |     148.1  1.000  0.000   1.26
+  first word after a drawing                   117     7  |      32    3   12.0  0.000 |      44.0  0.000 |      43.3  0.000  1.000   0.16
+  second word after a drawing                   60    19  |      18    5    6.4  0.314 |      21.4  0.291 |      22.4  0.208  0.864   0.85
+
+Units outside a prose paragraph
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+  lines standing alone                          15     1  |       5    1    1.6  0.444 |       5.9  0.004 |       5.8  0.005  1.000   0.17
+    their first word                             7     0  |       2    0    0.5  0.465 |       3.5  0.007 |       3.1  0.014  1.000   0.00
+    their last word                              5     0  |       1    0    0.5  0.462 |       1.8  0.100 |       2.0  0.066  1.000   0.00
+    the words between                            5     1  |       2    1    0.5  1.000 |       1.3  0.588 |       1.6  0.486  0.864   0.63
+  labels by figures                            128     0  |     109    0   46.5  0.000 |      49.8  0.000 |      49.8  0.000  1.000   0.00
+  labels of the map                              0
+  column of f66r                                 0
+  circles of text                                0
+    their words with a word on both sides        0
+  blocks standing free (Pb)                      0
+    their words far from every edge              0
+  lines not at the left margin (P1)              8     1  |       0    0    0.0  1.000 |       3.5  0.066 |       3.3  0.092  0.987   0.31
+
+Circles page by page
+                                             words     q  | page: n    q    exp    few | word: exp    few | both: exp    few   many  ratio
+
+Lines standing alone, if their first and last word lost what the edges of prose lose
+  ratios taken from prose: first word 0.64, last word 0.25; expected 3.9, seen 1, chance of so few 0.064
+
+Words with q in units of the kind 'circle': 0
+
+Same page, different unit: q among words in o / qo; 'chance' = of so few outside when q falls evenly
+  f101v   outside   0 of 11   running text  19 of 60   chance 0.0236
+  f102v2  outside   0 of 13   running text  16 of 68   chance 0.0437
+  f88r    outside   0 of 13   running text  17 of 41   chance 0.0032
+  f89r2   outside   0 of 12   running text  27 of 68   chance 0.0044
+  f99r    outside   0 of 14   running text  17 of 57   chance 0.0135
+  f99v    outside   0 of 17   running text  27 of 91   chance 0.0047
+  pages with both: 6; outside lower on 6
+
+Seam inside circles: no circles in this language
+
+Check of the test, 20 texts each; a set is flagged when 'few' is at most 0.025
+  Text where no place is special: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                        0 /  0 /  0    0 of 20   (manuscript 1)
+      their first word                          0 /  1 /  1    1 of 20   (manuscript 0)
+      their last word                           0 /  0 /  0    2 of 20   (manuscript 0)
+      the words between                         0 /  0 /  0    9 of 20   (manuscript 1)
+    labels by figures                           2 /  0 /  2    0 of 20   (manuscript 0)
+    lines not at the left margin (P1)           0 /  0 /  0    3 of 20   (manuscript 1)
+    same page, different unit, flagged of 20: f101v 0  f102v2 0  f88r 0  f89r2 0  f99r 1  f99v 0
+  Text where labels, circles and lines alone keep 0.33 of q: flagged by page / word / both; as few q as the manuscript
+    lines standing alone                        1 / 12 / 12    9 of 20   (manuscript 1)
+      their first word                          0 /  4 /  5    6 of 20   (manuscript 0)
+      their last word                           0 /  2 /  0   10 of 20   (manuscript 0)
+      the words between                         0 /  0 /  0   17 of 20   (manuscript 1)
+    labels by figures                          20 / 20 / 20    0 of 20   (manuscript 0)
+    lines not at the left margin (P1)           0 /  0 /  0    3 of 20   (manuscript 1)
+    same page, different unit, flagged of 20: f101v 5  f102v2 4  f88r 6  f89r2 8  f99r 6  f99v 9
