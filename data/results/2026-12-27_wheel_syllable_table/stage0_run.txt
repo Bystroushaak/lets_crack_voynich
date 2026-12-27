@@ -1,0 +1,65 @@
+====================================================================================================
+WHEEL_SYLLABLE_TABLE — STAGE 0 GATES (f57v 4x17 ABUGIDA OVER box.wheel.two_discs & syllable_key)
+====================================================================================================
+Loaded clean Currier B (l-cut, first lines out): ZL=18997 tokens, IT=18618 tokens
+
+=== GATE 1: HAND-CHECKED REPLAY OF `f66r.54` ON DRAWN `f57v` vs DEALT WHEELS ===
+  f66r.54 (8 words): qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+
+  [DRAWN f57v, reach=0] best single standing: turn=63 (329.2 deg), shape=(head.without, tail.with, ring=0), modes=base -> covered=2/8, uniquely_decoded=2/8
+    [0] qokeeody   -> UNWRITABLE
+    [1] qokeody    -> Q3 slot  2 (c+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [2] qokeody    -> Q3 slot  2 (c+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [3] qokar      -> UNWRITABLE
+    [4] sheky      -> UNWRITABLE
+    [5] qokeeody   -> UNWRITABLE
+    [6] okedy      -> UNWRITABLE
+    [7] kodary     -> UNWRITABLE
+  [DEALT matched x20, reach=0] covered mean=1.35 (max=2), unique mean=1.30 | drawn rank: 7/20 dealt >= drawn
+
+  [DRAWN f57v, reach=1] best single standing: turn=65 (341.6 deg), shape=(head.row, tail.row, ring=0), modes=base -> covered=4/8, uniquely_decoded=4/8
+    [0] qokeeody   -> Q3 slot  3 (d+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [1] qokeody    -> Q3 slot  4 (f+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [2] qokeody    -> Q3 slot  4 (f+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [3] qokar      -> UNWRITABLE
+    [4] sheky      -> UNWRITABLE
+    [5] qokeeody   -> Q3 slot  3 (d+ou, base  ) | R1:qokar + R4:oteeody      | UNIQUE
+    [6] okedy      -> UNWRITABLE
+    [7] kodary     -> UNWRITABLE
+  [DEALT matched x20, reach=1] covered mean=2.00 (max=4), unique mean=1.70 | drawn rank: 1/20 dealt >= drawn
+
+=== GATE 2: B COVERAGE WITHOUT FILLER vs FLAT TOP-N LIST (I609/I640) & DEALT WHEELS ===
+
+  [1-turn (68 spokes), reach=0] best shape=(head.without, tail.with, r=0), turns=(53,)
+    DRAWN f57v : types=46 (unique=46) | B_ZL cov=7.67% (unique=7.67%) | B_IT unique=7.63%
+    FLAT TOP-N : top-46 B words=42.43% | top-46 B words=42.43%  (gap=-34.75 pp)
+    DEALT x20  : matched unique=6.89% (max=9.34%, p=2/20) | slip unique=6.62% (max=8.43%, p=5/20)
+
+  [2-turn (open/closed, 136 cells), reach=0] best shape=(head.with, tail.with, r=0), turns=(33, 17)
+    DRAWN f57v : types=139 (unique=136) | B_ZL cov=10.87% (unique=10.11%) | B_IT unique=10.09%
+    FLAT TOP-N : top-139 B words=61.52% | top-136 B words=61.16%  (gap=-51.05 pp)
+    DEALT x20  : matched unique=8.04% (max=10.31%, p=1/20) | slip unique=8.54% (max=10.94%, p=4/20)
+
+  [1-turn (68 spokes), reach=1] best shape=(head.with, tail.with, r=0), turns=(50,)
+    DRAWN f57v : types=478 (unique=300) | B_ZL cov=16.28% (unique=9.43%) | B_IT unique=9.40%
+    FLAT TOP-N : top-478 B words=78.60% | top-300 B words=72.74%  (gap=-63.31 pp)
+    DEALT x20  : matched unique=9.04% (max=11.96%, p=8/20) | slip unique=8.86% (max=11.59%, p=6/20)
+
+  [2-turn (open/closed, 136 cells), reach=1] best shape=(head.with, tail.with, r=0), turns=(49, 56)
+    DRAWN f57v : types=814 (unique=463) | B_ZL cov=20.02% (unique=9.43%) | B_IT unique=9.42%
+    FLAT TOP-N : top-814 B words=84.41% | top-463 B words=78.21%  (gap=-68.77 pp)
+    DEALT x20  : matched unique=8.72% (max=11.12%, p=5/20) | slip unique=8.97% (max=11.99%, p=9/20)
+
+=== GATES 3 & 4: LINE-END `-m` WALL (I685) & ADJACENT `AA` REPEATS (NO FILLER, 100% RT) ===
+  REAL CURRIER B (ZL, clean)           | line-end `-m`: 17.56% vs inside  0.51% ( 34.6x) | AA repeats:  1.03% (175/16937)
+  REAL CURRIER B (IT, clean)           | line-end `-m`: 18.68% vs inside  0.57% ( 32.6x) | AA repeats:  1.01% (167/16586)
+  PLANT 4x17 LATIN (no edge op)        | line-end `-m`:  0.00% vs inside  0.00% (  0.0x) | AA repeats:  1.20% (203/16937)
+  PLANT 4x17 LATIN (+line-end -m)      | line-end `-m`: 41.06% vs inside  0.00% (4106.4x) | AA repeats:  1.13% (192/16937)
+
+=== GATE 5: ODD -> EVEN READABILITY CRITERION (>= 50% LETTERS) ON 100%-RT LATIN PLANT ===
+  LATIN    (17x8 abugida -> syllable_key): EVEN letters_back= 39.7% (syllables= 17.3%) | G=-0.719 vs shuf=-0.877 -> FAIL (<50% -> UNDECIDABLE)
+  PLANT 4x17 ITALIAN (no edge op)      | line-end `-m`:  0.00% vs inside  0.00% (  0.0x) | AA repeats:  1.22% (207/16937)
+  PLANT 4x17 ITALIAN (+line-end -m)    | line-end `-m`: 18.39% vs inside  0.00% (1838.8x) | AA repeats:  1.22% (207/16937)
+
+=== GATE 5: ODD -> EVEN READABILITY CRITERION (>= 50% LETTERS) ON 100%-RT ITALIAN PLANT ===
+  ITALIAN  (17x8 abugida -> syllable_key): EVEN letters_back= 25.1% (syllables= 15.9%) | G=-0.669 vs shuf=-0.745 -> FAIL (<50% -> UNDECIDABLE)
