@@ -1,0 +1,535 @@
+$ python3 -B machine.py --reading zl
+reading zl, language B: 9735 words inside lines
+
+both ways: 488 paragraphs read back without the mark, all of them
+  the strict writer does not write 34 paragraphs as they stand (their last word begins with q)
+
+check of the test: 30 planted places of 450 words each, z against the same deals
+  seam alone                 z mean  -0.2, spread  0.9, beyond 2 in 1 of 30; different words in a hundred, z mean  +0.5
+  seam alone, long words     z mean  -0.2, spread  0.8, beyond 2 in 0 of 30; different words in a hundred, z mean  +0.7
+  mark dropped from a half   z mean  -5.6, spread  0.8, beyond 2 in 30 of 30; different words in a hundred, z mean  +0.8
+
+share of words with q in front, in percent; dealt words follow the same last sign and bench
+  place                           words   seen         dealt      z   same length      z
+  inside                           9735   20.7   20.7 +- 0.4   +0.0   20.7 +- 0.4   -0.0
+  before the last of a line        1363   18.7   19.6 +- 1.0   -0.9   19.5 +- 0.9   -0.9
+  last of a line                   1363   11.7   19.0 +- 1.0   -7.4   16.1 +- 0.8   -5.2
+  before a drawing                  163   15.3   23.1 +- 3.4   -2.3   18.4 +- 2.7   -1.1
+  third from the paragraph end      431   14.4   19.4 +- 1.7   -3.0   19.0 +- 1.6   -2.8
+  second from the paragraph end     459   12.6   18.3 +- 1.7   -3.3   18.2 +- 1.6   -3.6
+  last of a paragraph               472    6.8   18.4 +- 1.7   -7.1   20.1 +- 1.7   -7.9
+  after a drawing                   161    9.3   20.6 +- 3.1   -3.7   19.3 +- 2.8   -3.5
+  first of a line                  1363   16.5   20.7 +- 1.1   -3.7   23.4 +- 1.2   -5.9
+
+the same, only words that follow a word ending in y
+  place                           words   seen         dealt      z   same length      z
+  inside                           4439   35.3   35.3 +- 0.7   -0.0   35.2 +- 0.7   +0.0
+  before the last of a line         612   35.6   34.2 +- 1.7   +0.8   34.0 +- 1.8   +0.9
+  last of a line                    614   22.5   33.6 +- 1.8   -6.0   28.3 +- 1.7   -3.5
+  before a drawing                   95   21.1   34.5 +- 4.9   -2.7   27.7 +- 4.1   -1.6
+  third from the paragraph end      178   25.8   36.0 +- 3.5   -3.0   34.9 +- 3.1   -2.9
+  second from the paragraph end     182   23.6   34.3 +- 3.5   -3.1   32.2 +- 3.2   -2.7
+  last of a paragraph               185   13.0   34.8 +- 3.2   -6.7   35.5 +- 3.4   -6.7
+
+last word of a paragraph by its line
+  line                            words   seen         dealt      z   same length      z
+  ends before the margin            306    7.8   19.2 +- 2.1   -5.4   21.5 +- 1.8   -7.4
+  reaches the margin                166    4.8   17.1 +- 2.7   -4.6   18.0 +- 2.9   -4.6
+
+paragraphs whose last word begins with q: 32 of 472
+  qokeey 6, qokaiin 3, qoky 2, qokain 2, qokedy 1, qokeor 1, qeedy 1, qolchy 1, qol 1, qotalchedy 1, qoteedy 1, qoty 1, qotchdy 1, qokcheodaiin 1, qokar 1, qokchedy 1
+  f26r.6 rchedy qokedy; f31r.5 sheeody qokeor; f76v.36 okeey qeedy; f77r.24 shear qolchy; f79r.38 sheol qokeey; f79v.9 qokechey qol; f82r.9 dairchey qokaiin; f82v.10 chedy qotalchedy; f83r.30 qokeedy qoky; f84v.6 sheky qokeey; f84v.20 shedy qoteedy; f94v.7 shey qokaiin; f103r.36 otey qokeey; f103r.54 qokey qoty; f103v.29 araiin qokeey; f104r.38 kcheody qotchdy
+
+trace of the mark left off, against words of the same length after the same last sign and bench
+  place                          measure                          seen         dealt      z   planted, z
+  last of a line                 q in front                       11.7   16.2 +- 0.9   -4.9     -8.1
+  last of a line                 o and a gallows in front         11.9   13.0 +- 0.9   -1.3     +7.7
+  last of a line                 either of the two                23.6   29.1 +- 1.1   -5.0     -0.4
+  last of a line                 different words in a hundred     48.6   35.0 +- 0.8  +16.4     +1.0
+  third from the paragraph end   q in front                       14.4   19.0 +- 1.6   -2.9     -3.9
+  third from the paragraph end   o and a gallows in front         16.5   13.4 +- 1.5   +2.0     +3.8
+  third from the paragraph end   either of the two                30.9   32.2 +- 2.0   -0.7     +0.3
+  third from the paragraph end   different words in a hundred     61.0   55.2 +- 1.9   +3.1     -0.3
+  second from the paragraph end  q in front                       12.6   18.2 +- 1.8   -3.1     -5.2
+  second from the paragraph end  o and a gallows in front         15.5   13.5 +- 1.5   +1.3     +3.2
+  second from the paragraph end  either of the two                28.1   31.9 +- 2.1   -1.8     -1.7
+  second from the paragraph end  different words in a hundred     62.1   56.0 +- 1.7   +3.5     +1.3
+  last of a paragraph            q in front                        6.8   20.2 +- 1.6   -8.5     -7.0
+  last of a paragraph            o and a gallows in front         15.3   15.2 +- 1.5   +0.0     +3.2
+  last of a paragraph            either of the two                22.0   35.4 +- 2.2   -6.2     -2.6
+  last of a paragraph            different words in a hundred     73.1   58.0 +- 1.9   +8.0     +1.2
+
+front of the word, share in percent and z against words of the same length after the same sign and bench
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                             11.7 vs  16.3  z  -5.1          12.6 vs  18.3  z  -3.6           6.8 vs  20.3  z  -8.5  
+  o and a gallows               11.9 vs  13.0  z  -1.2          15.5 vs  13.6  z  +1.2          15.3 vs  15.2  z  +0.0  
+  gallows                        4.0 vs   5.7  z  -2.7           3.5 vs   4.9  z  -1.4           3.0 vs   5.1  z  -2.2  
+  bench                         12.6 vs  26.4  z -13.4          31.2 vs  31.5  z  -0.2          35.0 vs  33.3  z  +0.8  
+  o                             14.5 vs  11.8  z  +3.6          10.5 vs   9.4  z  +1.0          14.6 vs   6.8  z  +7.8  
+  y                              3.2 vs   2.8  z  +1.2           2.4 vs   2.8  z  -0.6           2.5 vs   2.8  z  -0.3  
+  d                             10.7 vs   7.4  z  +5.4           5.2 vs   4.5  z  +0.7           5.9 vs   4.2  z  +2.0  
+  s                              2.0 vs   1.8  z  +0.4           0.9 vs   1.4  z  -0.9           2.3 vs   1.2  z  +2.3  
+  l                             12.0 vs   4.7  z +13.2           7.0 vs   5.2  z  +1.8           5.1 vs   5.3  z  -0.2  
+  a                             12.4 vs   8.5  z  +6.0           9.4 vs   6.9  z  +2.6           8.1 vs   4.1  z  +5.1  
+  other                          5.0 vs   1.9  z  +8.4           2.0 vs   1.8  z  +0.3           1.5 vs   1.6  z  -0.3  
+
+front before the same body (the word from its first gallows or bench on), percent and z
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                             19.5 vs  23.8  z  -3.0          14.2 vs  20.8  z  -3.6           7.5 vs  19.1  z  -6.5  
+  o                             23.2 vs  25.2  z  -1.4          22.8 vs  15.7  z  +4.2          20.6 vs  15.1  z  +3.3  
+  ol, al, or, ar                 6.0 vs   4.4  z  +2.4           4.0 vs   3.2  z  +0.9           9.7 vs   3.6  z  +6.5  
+  l, r                           9.6 vs   5.5  z  +4.9           5.5 vs   6.1  z  -0.4           5.8 vs   6.7  z  -0.7  
+  nothing                       31.9 vs  35.3  z  -2.9          48.9 vs  50.0  z  -0.6          49.7 vs  51.2  z  -0.9  
+  y                              3.8 vs   3.6  z  +0.3           2.2 vs   2.6  z  -0.5           2.8 vs   2.4  z  +0.5  
+  d                              0.3 vs   0.3  z  +0.1           0.3 vs   0.4  z  -0.1           0.6 vs   0.3  z  +1.1  
+  s                              0.0 vs   0.1  z  -0.7           0.0 vs   0.1  z  -0.6           0.3 vs   0.2  z  +0.4  
+  other                          5.6 vs   1.9  z  +7.0           2.2 vs   1.2  z  +1.4           3.1 vs   1.5  z  +2.4  
+
+words with a gallows or a bench: ol, al, or, ar glued in front, or standing apart right before; percent
+  place                           words  glued  apart   both   z of both against inside
+  inside                           7466    3.4    4.2    7.6                       +0.0
+  before the last of a line        1029    4.2    4.6    8.7                       +1.4
+  last of a line                    711    6.0    4.2   10.3                       +2.7
+  third from the paragraph end      311    5.8    4.2   10.0                       +1.6
+  second from the paragraph end     325    4.0    4.0    8.0                       +0.3
+  last of a paragraph               360    9.7    5.0   14.7                       +5.1
+
+last line of a paragraph, by word counted from the end
+  word                            words   seen         dealt      z   same length      z
+  1 from the end                    460    7.0   18.4 +- 1.6   -7.0   20.4 +- 1.6   -8.2
+  2 from the end                    450   12.9   18.5 +- 1.8   -3.2   18.3 +- 1.7   -3.2
+  3 from the end                    423   14.4   19.7 +- 1.8   -2.9   19.0 +- 1.7   -2.8
+  4 from the end                    368   17.1   20.3 +- 2.0   -1.6   20.6 +- 1.8   -1.9
+  5 from the end                    296   18.6   18.9 +- 2.1   -0.1   19.4 +- 1.8   -0.5
+  6 from the end                    215   19.1   22.3 +- 2.8   -1.2   21.0 +- 2.4   -0.8
+  7 from the end                    156   14.1   19.6 +- 3.1   -1.8   17.5 +- 2.8   -1.2
+  8 from the end                     95   18.9   21.5 +- 3.9   -0.6   19.8 +- 3.4   -0.3
+  9 from the end                     54   11.1   19.7 +- 4.9   -1.8   16.8 +- 4.2   -1.3
+
+words inside a line (not its first, last or the one before the last), by line counted from the end
+  line                            words   seen         dealt      z   same length      z
+  line 1 from the end              1636   16.3   19.9 +- 0.9   -4.0   19.4 +- 0.8   -3.8
+  line 2 from the end              2947   19.0   19.9 +- 0.7   -1.2   19.9 +- 0.6   -1.4
+  line 3 from the end              1885   19.7   19.7 +- 0.9   +0.0   20.0 +- 0.8   -0.5
+  line 4 from the end              1221   18.7   21.1 +- 1.0   -2.4   21.0 +- 0.9   -2.5
+  line 5 from the end               748   24.1   21.1 +- 1.4   +2.2   21.4 +- 1.4   +1.9
+  line 6 from the end               527   20.9   20.2 +- 1.6   +0.4   19.4 +- 1.5   +0.9
+
+reach: planted ends where only the last word is touched (a marked last word kept in 0.36 of cases)
+  word                            planted z  spread  manuscript z
+  1 from the end                       -6.0     0.8          -7.4
+  2 from the end                       +0.0     1.2          -3.3
+  3 from the end                       -0.4     0.9          -2.7
+  4 from the end                       -0.1     0.9          -1.9
+
+lines set flush right (Pr), centred (Pc) or apart (Pt)
+  A Pt f1r.6      ydaraishy
+  A Pt f1r.10     dain os teody
+  A Pt f1r.21     otol daiiin
+  A Pt f1r.28     dchaiin
+  A Pt f8r.8      dcho dain
+  A Pt f8r.13     okokchodg
+  A Pt f8r.21     schol saim
+  A Pc f9r.10     ytchas oraiin chkor
+  A Pc f16r.4     dainod ychealod
+  A Pc f18r.14    ychekch y kchaiin
+  A Pr f19v.14    otchol cheaiin cthol
+  A Pc f22v.16    saiinchy daldalol
+  A Pc f24r.20    sam chorly
+  A Pt f25r.7     dair otaiir otosy
+  A Pc f27r.13    otchodeey
+  A Pr f28v.6     daiin chkaiin
+  B Pc f31r.16    oteor aiicthy
+  B Pc f39r.16    oteol cholkal qokal dar ykdy
+  B Pc f40v.19    pchedy chetar ofair arody
+  A Pc f42r.6     dorain ihar
+  A Pr f42r.15    pchody otshey dodaiin
+  A Pr f42r.23    okchol shol kolschees
+  A Pt f42v.16    okor odeey
+  B Pt f46v.8     okeedchsy qokeedy chetedar or aickyy
+  B Pr f48r.8     otchdain shol oteol oteoly ykeey dam dr
+  B Pc f48r.9     yteched ar olkey okeoam
+  A Pc f58v.22    okar sheey shekealy
+  B Pr f82r.19    okain char okain qokeedy lchy
+  B Pr f85r1.19   okchy okchdy otchedy dam lam
+  B Pc f85r1.35   s ar chedar olpchdy otol otchedy
+  B Pc f86v4.9    dar oleey ol yy
+  B Pr f86v5.39   yteody chedy qoteey octhy dy
+  A Pr f90r1.9    ykodar qoekchy shokol okam
+  B Pc f94r.9     otar chdy dytchdy
+  A Pc f101v.28   teol cheol etchey r cheol cthol cholaiin chol qkar
+  B Pr f105r.10   sairy ore daiindy ytam
+  B Pc f105r.37   otoiir chedaiin otair otaly
+  B Pr f108v.53   olchar ol chedy lshy otedy
+  B Pr f114r.34   ytain o l kaiin y kar chdar alkam
+  language A Pc: 9 lines, last word ends in m 0, begins with q 1; q before the last 0 of 18
+  language A Pr: 5 lines, last word ends in m 1, begins with q 0; q before the last 1 of 10
+  language A Pt: 9 lines, last word ends in m 1, begins with q 0; q before the last 0 of 8
+  language B Pc: 8 lines, last word ends in m 1, begins with q 0; q before the last 1 of 24
+  language B Pr: 7 lines, last word ends in m 3, begins with q 0; q before the last 2 of 32
+  language B Pt: 1 lines, last word ends in m 0, begins with q 0; q before the last 1 of 4
+  ordinary last word of a line ends in m in 20.0 %; inside a line 20.7 % begin with q
+  B flush right: m on 3 of 7 lines, chance of that many or more 0.1485
+  B all three kinds: q on 0 of 16 last words, chance of that few 0.025
+
+anchor pages in the clean reading
+  f66r: 44 of 289 words begin with q; last words of paragraphs: sheodaiin daiin shes oly shckhar
+  f85r1: 44 of 343 words begin with q; last words of paragraphs: shedy cheolkeedy cheey lam okedy ykchedy odeeem otalom otchedy
+
+
+$ python3 -B machine.py --reading it
+reading it, language B: 9473 words inside lines
+
+both ways: 498 paragraphs read back without the mark, all of them
+  the strict writer does not write 31 paragraphs as they stand (their last word begins with q)
+
+check of the test: 30 planted places of 450 words each, z against the same deals
+  seam alone                 z mean  -0.3, spread  1.2, beyond 2 in 2 of 30; different words in a hundred, z mean  +0.7
+  seam alone, long words     z mean  +0.2, spread  0.9, beyond 2 in 1 of 30; different words in a hundred, z mean  +0.3
+  mark dropped from a half   z mean  -5.6, spread  1.0, beyond 2 in 30 of 30; different words in a hundred, z mean  +1.0
+
+share of words with q in front, in percent; dealt words follow the same last sign and bench
+  place                           words   seen         dealt      z   same length      z
+  inside                           9473   21.2   21.2 +- 0.4   -0.1   21.1 +- 0.3   +0.1
+  before the last of a line        1354   19.3   20.0 +- 1.1   -0.6   19.7 +- 1.0   -0.5
+  last of a line                   1354   11.7   19.3 +- 1.0   -7.9   15.3 +- 0.9   -4.2
+  before a drawing                  156   14.1   24.5 +- 3.4   -3.1   18.4 +- 2.7   -1.6
+  third from the paragraph end      431   14.2   19.7 +- 1.8   -3.0   18.8 +- 1.7   -2.7
+  second from the paragraph end     459   13.3   19.5 +- 1.6   -3.8   18.5 +- 1.5   -3.4
+  last of a paragraph               471    6.2   18.6 +- 1.7   -7.4   20.3 +- 1.6   -8.9
+  after a drawing                   154   10.4   21.2 +- 3.2   -3.4   20.9 +- 3.2   -3.3
+  first of a line                  1354   17.1   21.1 +- 1.1   -3.6   24.1 +- 1.1   -6.4
+
+the same, only words that follow a word ending in y
+  place                           words   seen         dealt      z   same length      z
+  inside                           4373   35.8   35.7 +- 0.7   +0.0   35.8 +- 0.6   -0.1
+  before the last of a line         625   35.5   34.8 +- 1.8   +0.4   34.3 +- 1.8   +0.7
+  last of a line                    600   22.3   34.2 +- 1.9   -6.2   27.1 +- 1.7   -2.9
+  before a drawing                   92   19.6   35.1 +- 4.9   -3.1   28.0 +- 4.2   -2.0
+  third from the paragraph end      176   25.0   36.4 +- 3.6   -3.2   35.3 +- 3.2   -3.2
+  second from the paragraph end     192   25.0   34.7 +- 3.3   -2.9   32.7 +- 3.1   -2.5
+  last of a paragraph               186   11.3   35.5 +- 3.8   -6.4   35.6 +- 3.3   -7.3
+
+last word of a paragraph by its line
+  line                            words   seen         dealt      z   same length      z
+  ends before the margin            293    7.2   19.3 +- 2.2   -5.5   21.5 +- 2.2   -6.6
+  reaches the margin                178    4.5   17.3 +- 2.6   -5.0   17.7 +- 2.6   -5.1
+
+paragraphs whose last word begins with q: 29 of 471
+  qokeey 6, qokaiin 4, qokain 2, qokedy 1, qokeor 1, qeedy 1, qolchy 1, qol 1, qokeedy 1, qoty 1, qotchdy 1, qokcheodaiin 1, qoky 1, qokar 1, qokchedy 1, qoy 1
+  f26r.6 rchedy qokedy; f31r.5 sheoody qokeor; f76v.36 okeey qeedy; f77r.24 shear qolchy; f79r.38 sheol qokeey; f79v.9 qokechey qol; f82r.9 dairchey qokaiin; f84v.20 shedy qokeedy; f86v3.2 ytain qokaiin; f94v.7 shey qokaiin; f103r.36 otey qokeey; f103r.54 qokey qoty; f103v.29 araiin qokeey; f104r.38 kcheody qotchdy; f104v.36 okeedy qokcheodaiin; f104v.40 orchedy qoky
+
+trace of the mark left off, against words of the same length after the same last sign and bench
+  place                          measure                          seen         dealt      z   planted, z
+  last of a line                 q in front                       11.7   15.3 +- 0.9   -4.1     -8.5
+  last of a line                 o and a gallows in front         11.3   13.0 +- 0.9   -2.0     +6.4
+  last of a line                 either of the two                23.0   28.3 +- 1.1   -4.7     -1.6
+  last of a line                 different words in a hundred     47.9   34.3 +- 0.8  +16.3     +1.4
+  third from the paragraph end   q in front                       14.2   19.0 +- 1.7   -2.8     -5.7
+  third from the paragraph end   o and a gallows in front         15.8   14.1 +- 1.6   +1.1     +5.7
+  third from the paragraph end   either of the two                29.9   32.8 +- 1.9   -1.5     +0.8
+  third from the paragraph end   different words in a hundred     61.7   55.3 +- 1.8   +3.5     +0.3
+  second from the paragraph end  q in front                       13.3   18.7 +- 1.5   -3.5     -2.8
+  second from the paragraph end  o and a gallows in front         16.6   14.4 +- 1.5   +1.4     +3.7
+  second from the paragraph end  either of the two                29.8   33.2 +- 2.1   -1.6     +1.1
+  second from the paragraph end  different words in a hundred     61.7   56.2 +- 1.8   +3.0     -0.9
+  last of a paragraph            q in front                        6.2   20.2 +- 1.7   -8.2     -4.8
+  last of a paragraph            o and a gallows in front         15.5   15.7 +- 1.5   -0.1     +5.2
+  last of a paragraph            either of the two                21.7   35.5 +- 2.0   -7.0     +0.2
+  last of a paragraph            different words in a hundred     72.8   57.9 +- 1.8   +8.1     +1.2
+
+front of the word, share in percent and z against words of the same length after the same sign and bench
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                             11.7 vs  15.3  z  -4.4          13.3 vs  18.7  z  -3.4           6.2 vs  20.1  z  -8.9  
+  o and a gallows               11.3 vs  13.1  z  -1.9          16.6 vs  14.3  z  +1.3          15.5 vs  15.5  z  -0.0  
+  gallows                        3.5 vs   5.2  z  -3.1           3.5 vs   4.3  z  -0.9           3.2 vs   4.8  z  -1.8  
+  bench                         12.5 vs  25.8  z -12.5          30.7 vs  31.3  z  -0.3          35.2 vs  32.3  z  +1.5  
+  o                             14.5 vs  12.9  z  +2.2           9.8 vs   9.3  z  +0.4          15.9 vs   7.1  z  +7.6  
+  y                              2.8 vs   2.4  z  +1.0           2.4 vs   2.5  z  -0.2           2.8 vs   2.9  z  -0.2  
+  d                             11.2 vs   7.6  z  +5.5           5.0 vs   4.5  z  +0.6           5.5 vs   4.6  z  +1.0  
+  s                              2.2 vs   1.9  z  +0.8           1.7 vs   1.3  z  +0.8           1.9 vs   1.3  z  +1.2  
+  l                             12.6 vs   4.8  z +13.0           5.2 vs   5.1  z  +0.2           5.1 vs   5.3  z  -0.2  
+  a                             12.5 vs   8.6  z  +6.1          10.2 vs   6.6  z  +3.9           7.4 vs   4.1  z  +4.2  
+  other                          5.2 vs   2.2  z  +7.7           1.5 vs   1.7  z  -0.4           1.3 vs   1.9  z  -1.2  
+
+front before the same body (the word from its first gallows or bench on), percent and z
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                             19.9 vs  24.4  z  -3.2          14.3 vs  21.5  z  -3.7           7.0 vs  18.4  z  -6.7  
+  o                             22.7 vs  24.7  z  -1.4          23.7 vs  16.8  z  +3.9          21.0 vs  15.0  z  +3.7  
+  ol, al, or, ar                 6.1 vs   4.9  z  +1.6           4.0 vs   3.4  z  +0.6           9.5 vs   4.0  z  +5.4  
+  l, r                          10.4 vs   5.3  z  +6.0           4.9 vs   6.3  z  -1.1           5.9 vs   6.7  z  -0.7  
+  nothing                       31.4 vs  34.9  z  -3.1          47.7 vs  47.4  z  +0.2          50.7 vs  51.8  z  -0.6  
+  y                              3.6 vs   3.5  z  +0.2           3.3 vs   3.0  z  +0.4           2.8 vs   2.3  z  +0.6  
+  d                              0.6 vs   0.3  z  +1.5           0.3 vs   0.3  z  +0.0           0.3 vs   0.3  z  -0.2  
+  s                              0.0 vs   0.1  z  -0.8           0.0 vs   0.1  z  -0.5           0.3 vs   0.1  z  +0.7  
+  other                          5.3 vs   2.0  z  +6.2           1.8 vs   1.3  z  +0.9           2.5 vs   1.4  z  +1.8  
+
+words with a gallows or a bench: ol, al, or, ar glued in front, or standing apart right before; percent
+  place                           words  glued  apart   both   z of both against inside
+  inside                           7415    3.6    4.0    7.6                       +0.0
+  before the last of a line        1030    4.2    3.6    7.8                       +0.2
+  last of a line                    692    6.1    4.3   10.4                       +2.7
+  third from the paragraph end      319    5.0    4.1    9.1                       +1.0
+  second from the paragraph end     329    4.0    3.3    7.3                       -0.2
+  last of a paragraph               357    9.5    5.3   14.8                       +5.1
+
+last line of a paragraph, by word counted from the end
+  word                            words   seen         dealt      z   same length      z
+  1 from the end                    457    6.3   18.6 +- 1.6   -7.5   20.3 +- 1.7   -8.2
+  2 from the end                    449   13.6   19.6 +- 1.8   -3.4   18.7 +- 1.6   -3.2
+  3 from the end                    422   14.2   19.7 +- 1.8   -3.1   19.0 +- 1.6   -2.9
+  4 from the end                    370   17.8   20.3 +- 1.9   -1.3   20.7 +- 1.9   -1.5
+  5 from the end                    300   18.3   20.2 +- 2.0   -0.9   20.5 +- 2.1   -1.0
+  6 from the end                    237   21.1   21.8 +- 2.4   -0.3   21.1 +- 2.2   +0.0
+  7 from the end                    150   14.7   21.7 +- 3.0   -2.3   20.1 +- 2.8   -1.9
+  8 from the end                    100   15.0   19.5 +- 3.7   -1.2   18.7 +- 3.5   -1.1
+  9 from the end                     61   16.4   20.7 +- 4.5   -0.9   17.6 +- 4.1   -0.3
+
+words inside a line (not its first, last or the one before the last), by line counted from the end
+  line                            words   seen         dealt      z   same length      z
+  line 1 from the end              1675   16.7   20.3 +- 0.9   -4.0   19.8 +- 0.8   -4.2
+  line 2 from the end              2855   19.8   20.2 +- 0.7   -0.6   20.4 +- 0.6   -1.0
+  line 3 from the end              1841   20.5   20.3 +- 0.9   +0.2   20.6 +- 0.8   -0.1
+  line 4 from the end              1210   19.3   21.7 +- 1.1   -2.2   21.5 +- 1.1   -2.0
+  line 5 from the end               763   24.0   21.7 +- 1.4   +1.6   21.8 +- 1.4   +1.6
+  line 6 from the end               524   21.8   21.0 +- 1.7   +0.4   19.8 +- 1.5   +1.3
+
+reach: planted ends where only the last word is touched (a marked last word kept in 0.32 of cases)
+  word                            planted z  spread  manuscript z
+  1 from the end                       -6.4     0.9          -8.4
+  2 from the end                       -0.1     1.1          -3.0
+  3 from the end                       +0.1     1.2          -3.1
+  4 from the end                       -0.1     0.9          -1.6
+
+lines set flush right (Pr), centred (Pc) or apart (Pt)
+  A Pt f1r.6      ydaraishy
+  A Pt f1r.10     dain os teody
+  A Pt f1r.21     otol daiiin
+  A Pt f1r.28     dchaiin
+  A Pt f8r.8      ocho daiin
+  A Pt f8r.13     okokchodm
+  A Pt f8r.21     schol sair
+  A Pc f9r.10     ytchas oraiin chkar
+  A Pc f16r.4     dainod ychealod
+  A Pc f18r.14    ychekchy kchaiin
+  A Pr f19v.14    otcholcheaiin cthol
+  A Pc f22v.16    saiinchy daldalol
+  A Pc f24r.20    samchorly
+  A Pt f25r.7     dair otaiir otosy
+  A Pc f27r.13    okchodeey
+  A Pr f28v.6     daiin chkaiin
+  B Pc f31r.16    oteor aiicthy
+  B Pc f39r.16    oteol cholkal qokal dar ykdy
+  B Pc f40v.19    pchedy chetar ofair arody
+  A Pc f42r.6     dorain char
+  A Pr f42r.15    chody otshey dodaiin
+  A Pr f42r.23    okchol shol kolschees
+  A Pt f42v.16    okor odeey
+  B Pt f46v.8     okeedchsy qokeedy chetedar or aicky
+  B Pr f48r.8     otchdain shol oteol oteoly ykeey dam dr
+  B Pc f48r.9     yteched ar alkey okeoam
+  A Pc f58v.22    okar sheey shekealy
+  B Pr f82r.19    okain char okain qokeedy lchy
+  B Pr f85r1.19   okchy okchdy otchedy dam lam
+  B Pc f85r1.35   sar chedar olpchdy otol otchedy
+  B Pc f86v4.9    dar oleey ol yy
+  B Pr f86v5.39   yteody chedy qoteey octhy dy
+  A Pr f90r1.9    ykodar qoekchy seokol okom
+  B Pc f94r.9     otar chdy dytchdy
+  A Pc f101v.28   teol cheol ekchey cheol cholaiin chol qkos
+  B Pr f105r.10   sairy ore daiindy ytam
+  B Pc f105r.37   otoiis chedaiin otair otaly
+  B Pr f108v.53   olchar olchedy lshy otedy
+  B Pr f114r.34   ytain olkaiin ykar chdar alkam
+  language A Pc: 9 lines, last word ends in m 0, begins with q 1; q before the last 0 of 14
+  language A Pr: 5 lines, last word ends in m 1, begins with q 0; q before the last 1 of 9
+  language A Pt: 9 lines, last word ends in m 1, begins with q 0; q before the last 0 of 8
+  language B Pc: 8 lines, last word ends in m 1, begins with q 0; q before the last 1 of 23
+  language B Pr: 7 lines, last word ends in m 3, begins with q 0; q before the last 2 of 28
+  language B Pt: 1 lines, last word ends in m 0, begins with q 0; q before the last 1 of 4
+  ordinary last word of a line ends in m in 21.3 %; inside a line 21.2 % begin with q
+  B flush right: m on 3 of 7 lines, chance of that many or more 0.1719
+  B all three kinds: q on 0 of 16 last words, chance of that few 0.022
+
+anchor pages in the clean reading
+  f66r: 44 of 289 words begin with q; last words of paragraphs: sheodaiin daiin shes oly shckhar
+  f85r1: 44 of 343 words begin with q; last words of paragraphs: shedy cheolkeedy cheey lam okedy ykchedy odeeem otalom otchedy
+
+
+$ python3 -B machine.py --reading zl --language A
+reading zl, language A: 3172 words inside lines
+
+both ways: 234 paragraphs read back without the mark, all of them
+  the strict writer does not write 6 paragraphs as they stand (their last word begins with q)
+
+check of the test: 30 planted places of 450 words each, z against the same deals
+  seam alone                 z mean  -0.2, spread  0.9, beyond 2 in 1 of 30; different words in a hundred, z mean  +1.7
+  seam alone, long words     z mean  -0.0, spread  0.5, beyond 2 in 0 of 30; different words in a hundred, z mean  +2.6
+  mark dropped from a half   z mean  -3.9, spread  0.7, beyond 2 in 30 of 30; different words in a hundred, z mean  +2.3
+
+share of words with q in front, in percent; dealt words follow the same last sign and bench
+  place                           words   seen         dealt      z   same length      z
+  inside                           3172   12.6   12.6 +- 0.5   +0.0   12.6 +- 0.6   -0.0
+  before the last of a line         710    8.6   12.3 +- 1.2   -3.1   12.1 +- 1.1   -3.2
+  last of a line                    710    5.8   13.0 +- 1.3   -5.7   12.3 +- 1.1   -5.8
+  before a drawing                  365    7.9   13.3 +- 1.8   -3.0   11.5 +- 1.4   -2.5
+  third from the paragraph end      142    7.0   11.4 +- 2.5   -1.8    9.8 +- 2.4   -1.2
+  second from the paragraph end     188    6.4   11.2 +- 2.2   -2.2    9.8 +- 1.9   -1.8
+  last of a paragraph               221    2.7   12.2 +- 2.1   -4.6   13.7 +- 2.0   -5.5
+  after a drawing                   293    2.4   12.7 +- 2.0   -5.2   12.6 +- 1.8   -5.8
+  first of a line                   710   14.8   12.6 +- 1.2   +1.8   14.9 +- 1.3   -0.1
+
+the same, only words that follow a word ending in y
+  place                           words   seen         dealt      z   same length      z
+  inside                            978   21.4   21.5 +- 1.4   -0.1   21.4 +- 1.1   -0.0
+  before the last of a line         205   13.2   20.9 +- 2.9   -2.7   20.0 +- 2.6   -2.6
+  last of a line                    224    9.4   21.4 +- 2.7   -4.5   19.9 +- 2.5   -4.2
+  before a drawing                  125   12.8   20.3 +- 3.6   -2.1   18.6 +- 3.1   -1.9
+  third from the paragraph end       35    8.6   19.3 +- 6.8   -1.6   16.9 +- 6.4   -1.3
+  second from the paragraph end      56    7.1   20.1 +- 4.9   -2.6   19.2 +- 5.3   -2.3
+  last of a paragraph                60    5.0   20.7 +- 5.1   -3.1   22.7 +- 5.3   -3.4
+
+last word of a paragraph by its line
+  line                            words   seen         dealt      z   same length      z
+  ends before the margin            162    2.5   11.8 +- 2.4   -3.9   14.1 +- 2.4   -4.8
+  reaches the margin                 59    3.4   12.8 +- 4.2   -2.2   12.4 +- 3.8   -2.4
+
+paragraphs whose last word begins with q: 6 of 221
+  qoty 2, qokeey 1, qotor 1, qotchos 1, qkar 1
+  f3r.14 okeey qokeey; f10r.12 qotchy qotor; f53r.9 chod qoty; f87r.10 ctheody qoty; f96r.13 oteodsho qotchos; f101v.28 chol qkar
+
+trace of the mark left off, against words of the same length after the same last sign and bench
+  place                          measure                          seen         dealt      z   planted, z
+  last of a line                 q in front                        5.8   12.4 +- 1.1   -6.3     -5.0
+  last of a line                 o and a gallows in front         10.0    9.4 +- 1.1   +0.6     +4.1
+  last of a line                 either of the two                15.8   21.6 +- 1.5   -3.9     -1.1
+  last of a line                 different words in a hundred     59.9   47.6 +- 1.2  +10.0     +1.0
+  third from the paragraph end   q in front                        7.0   10.0 +- 2.5   -1.2     -2.1
+  third from the paragraph end   o and a gallows in front         12.0   10.7 +- 2.6   +0.5     +0.9
+  third from the paragraph end   either of the two                19.0   20.5 +- 3.1   -0.5     -0.8
+  third from the paragraph end   different words in a hundred     71.8   73.5 +- 3.2   -0.5     -0.1
+  second from the paragraph end  q in front                        6.4    9.9 +- 2.0   -1.8     -2.4
+  second from the paragraph end  o and a gallows in front          9.0    9.5 +- 2.1   -0.2     +3.6
+  second from the paragraph end  either of the two                15.4   19.4 +- 2.7   -1.5     +1.1
+  second from the paragraph end  different words in a hundred     66.5   67.8 +- 2.7   -0.5     -1.4
+  last of a paragraph            q in front                        2.7   14.0 +- 2.2   -5.2     -2.5
+  last of a paragraph            o and a gallows in front          9.5   12.1 +- 2.2   -1.2     +2.8
+  last of a paragraph            either of the two                12.2   26.0 +- 2.8   -5.0     -0.0
+  last of a paragraph            different words in a hundred     78.3   74.4 +- 2.5   +1.5     +1.3
+
+front of the word, share in percent and z against words of the same length after the same sign and bench
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                              5.8 vs  12.2  z  -5.9           6.4 vs   9.9  z  -1.7           2.7 vs  14.1  z  -5.4  
+  o and a gallows               10.0 vs   9.3  z  +0.7           9.0 vs   9.5  z  -0.2           9.5 vs  11.8  z  -1.1  
+  gallows                        6.2 vs   6.8  z  -0.7           8.0 vs   7.6  z  +0.2           5.9 vs   6.2  z  -0.2  
+  bench                         24.9 vs  37.2  z  -7.4          38.8 vs  39.9  z  -0.3          33.5 vs  42.1  z  -2.6  
+  o                              7.6 vs   8.1  z  -0.6           9.0 vs   6.5  z  +1.7           9.0 vs   5.3  z  +2.7  
+  y                              4.1 vs   4.5  z  -0.6           5.3 vs   4.5  z  +0.6           3.2 vs   4.4  z  -0.9  
+  d                             26.6 vs  12.3  z +12.6          14.9 vs  11.2  z  +1.8          27.6 vs  10.9  z  +8.5  
+  s                              6.5 vs   3.6  z  +5.4           3.7 vs   4.6  z  -0.7           2.7 vs   1.6  z  +1.3  
+  l                              0.4 vs   0.5  z  -0.4           1.1 vs   1.1  z  -0.0           0.9 vs   0.5  z  +1.1  
+  a                              5.4 vs   4.1  z  +1.9           1.1 vs   2.9  z  -1.7           2.7 vs   1.9  z  +0.9  
+  other                          2.5 vs   1.4  z  +2.8           2.7 vs   2.6  z  +0.0           2.3 vs   1.2  z  +1.6  
+
+front before the same body (the word from its first gallows or bench on), percent and z
+  front                                    last of a line    second from the paragraph end              last of a paragraph
+  q                             10.1 vs  15.6  z  -3.2           7.8 vs  13.5  z  -2.2           4.5 vs  11.8  z  -3.0  
+  o                             19.6 vs  16.1  z  +2.2          14.7 vs  13.0  z  +0.7          16.4 vs  11.3  z  +2.3  
+  ol, al, or, ar                 1.6 vs   1.0  z  +1.2           0.8 vs   1.0  z  -0.3           2.2 vs   1.3  z  +1.0  
+  l, r                           0.5 vs   0.2  z  +1.2           0.0 vs   0.4  z  -0.7           0.7 vs   0.2  z  +1.4  
+  nothing                       57.1 vs  56.2  z  +0.6          68.2 vs  63.9  z  +1.7          64.9 vs  66.0  z  -0.4  
+  y                              5.4 vs   6.8  z  -1.2           4.7 vs   4.9  z  -0.1           4.5 vs   5.5  z  -0.6  
+  d                              0.5 vs   0.6  z  -0.3           1.6 vs   0.8  z  +1.0           3.0 vs   1.2  z  +1.9  
+  s                              0.3 vs   0.1  z  +0.9           0.0 vs   0.2  z  -0.6           0.7 vs   0.2  z  +1.6  
+  other                          4.9 vs   3.5  z  +1.6           2.3 vs   2.4  z  -0.0           3.0 vs   2.6  z  +0.3  
+
+words with a gallows or a bench: ol, al, or, ar glued in front, or standing apart right before; percent
+  place                           words  glued  apart   both   z of both against inside
+  inside                           2350    0.9    2.9    3.7                       +0.0
+  before the last of a line         514    1.6    2.9    4.5                       +0.9
+  last of a line                    387    1.6    2.3    3.9                       +0.1
+  third from the paragraph end      103    1.0    1.9    2.9                       -0.4
+  second from the paragraph end     129    0.8    1.6    2.3                       -0.8
+  last of a paragraph               134    2.2    2.2    4.5                       +0.4
+
+last line of a paragraph, by word counted from the end
+  word                            words   seen         dealt      z   same length      z
+  1 from the end                    208    2.9   12.3 +- 2.2   -4.2   14.0 +- 2.1   -5.4
+  2 from the end                    180    6.7   11.0 +- 2.2   -2.0    9.2 +- 1.9   -1.4
+  3 from the end                    138    7.2   11.2 +- 2.5   -1.6   10.1 +- 2.4   -1.2
+  4 from the end                     98    7.1   11.4 +- 3.4   -1.2    8.8 +- 2.6   -0.6
+  5 from the end                     65    9.2   13.0 +- 4.0   -0.9   12.0 +- 3.5   -0.8
+  6 from the end                     43    4.7   11.7 +- 4.8   -1.5   10.2 +- 4.1   -1.3
+  7 from the end                     28   10.7   12.5 +- 5.9   -0.3   10.3 +- 5.5   +0.1
+  8 from the end                     23    8.7   15.5 +- 7.2   -0.9   13.6 +- 6.2   -0.8
+  9 from the end                     17    5.9   11.8 +- 8.1   -0.7   10.1 +- 6.3   -0.7
+
+words inside a line (not its first, last or the one before the last), by line counted from the end
+  line                            words   seen         dealt      z   same length      z
+  line 1 from the end               465    7.5   11.8 +- 1.5   -3.0   10.1 +- 1.3   -1.9
+  line 2 from the end               786   13.5   12.3 +- 1.1   +1.1   12.3 +- 1.1   +1.1
+  line 3 from the end               644   12.4   12.9 +- 1.3   -0.4   13.2 +- 1.2   -0.7
+  line 4 from the end               388   13.9   13.4 +- 1.8   +0.3   13.3 +- 1.6   +0.4
+  line 5 from the end               305   13.4   12.1 +- 2.0   +0.7   13.2 +- 1.6   +0.1
+  line 6 from the end               203   11.8   12.4 +- 2.0   -0.3   12.2 +- 2.2   -0.2
+
+reach: planted ends where only the last word is touched (a marked last word kept in 0.23 of cases)
+  word                            planted z  spread  manuscript z
+  1 from the end                       -6.0     0.8          -4.9
+  2 from the end                       +0.7     1.1          -1.4
+  3 from the end                       +0.5     1.1          -1.2
+  4 from the end                       -0.1     0.8          -0.6
+
+lines set flush right (Pr), centred (Pc) or apart (Pt)
+  A Pt f1r.6      ydaraishy
+  A Pt f1r.10     dain os teody
+  A Pt f1r.21     otol daiiin
+  A Pt f1r.28     dchaiin
+  A Pt f8r.8      dcho dain
+  A Pt f8r.13     okokchodg
+  A Pt f8r.21     schol saim
+  A Pc f9r.10     ytchas oraiin chkor
+  A Pc f16r.4     dainod ychealod
+  A Pc f18r.14    ychekch y kchaiin
+  A Pr f19v.14    otchol cheaiin cthol
+  A Pc f22v.16    saiinchy daldalol
+  A Pc f24r.20    sam chorly
+  A Pt f25r.7     dair otaiir otosy
+  A Pc f27r.13    otchodeey
+  A Pr f28v.6     daiin chkaiin
+  B Pc f31r.16    oteor aiicthy
+  B Pc f39r.16    oteol cholkal qokal dar ykdy
+  B Pc f40v.19    pchedy chetar ofair arody
+  A Pc f42r.6     dorain ihar
+  A Pr f42r.15    pchody otshey dodaiin
+  A Pr f42r.23    okchol shol kolschees
+  A Pt f42v.16    okor odeey
+  B Pt f46v.8     okeedchsy qokeedy chetedar or aickyy
+  B Pr f48r.8     otchdain shol oteol oteoly ykeey dam dr
+  B Pc f48r.9     yteched ar olkey okeoam
+  A Pc f58v.22    okar sheey shekealy
+  B Pr f82r.19    okain char okain qokeedy lchy
+  B Pr f85r1.19   okchy okchdy otchedy dam lam
+  B Pc f85r1.35   s ar chedar olpchdy otol otchedy
+  B Pc f86v4.9    dar oleey ol yy
+  B Pr f86v5.39   yteody chedy qoteey octhy dy
+  A Pr f90r1.9    ykodar qoekchy shokol okam
+  B Pc f94r.9     otar chdy dytchdy
+  A Pc f101v.28   teol cheol etchey r cheol cthol cholaiin chol qkar
+  B Pr f105r.10   sairy ore daiindy ytam
+  B Pc f105r.37   otoiir chedaiin otair otaly
+  B Pr f108v.53   olchar ol chedy lshy otedy
+  B Pr f114r.34   ytain o l kaiin y kar chdar alkam
+  language A Pc: 9 lines, last word ends in m 0, begins with q 1; q before the last 0 of 18
+  language A Pr: 5 lines, last word ends in m 1, begins with q 0; q before the last 1 of 10
+  language A Pt: 9 lines, last word ends in m 1, begins with q 0; q before the last 0 of 8
+  language B Pc: 8 lines, last word ends in m 1, begins with q 0; q before the last 1 of 24
+  language B Pr: 7 lines, last word ends in m 3, begins with q 0; q before the last 2 of 32
+  language B Pt: 1 lines, last word ends in m 0, begins with q 0; q before the last 1 of 4
+  ordinary last word of a line ends in m in 11.8 %; inside a line 12.6 % begin with q
+  A flush right: m on 1 of 5 lines, chance of that many or more 0.4672
+  A all three kinds: q on 1 of 23 last words, chance of that few 0.196
+
+anchor pages in the clean reading
+  f66r: 44 of 289 words begin with q; last words of paragraphs: sheodaiin daiin shes oly shckhar
+  f85r1: 44 of 343 words begin with q; last words of paragraphs: shedy cheolkeedy cheey lam okedy ykchedy odeeem otalom otchedy
