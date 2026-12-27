@@ -149,3 +149,12 @@ underpowered, not negative).
 - `run.txt`: full printout (extraction summary, per-fact tables, controls,
   per-run table, global BH, limits).
 - `multiplicity.json`: machine-readable results.
+## Provenance note (extracted 2026-12-27)
+
+This folder is one of 17 produced by the completed Freebuff ultra run
+"Endless Multi-Agent Voynich Assault" (`deepseek/deepseek-v4-flash`, effort `ultra`,
+run `2818da00-c3a1-4517-b9de-fecfd019f50b`, 2026-12-27 05:48:55Z to 08:38:16Z).
+The run's own commit was `2ed494ae` on base `a90339c6`; for this pull request the
+result files were rebased unchanged onto `main` at `1c058c36`, and
+`docs/ai/results.tsv` and `llms.txt` were regenerated to merge the three lab folders
+added upstream in between. No measurement, script or output in this folder was changed.
