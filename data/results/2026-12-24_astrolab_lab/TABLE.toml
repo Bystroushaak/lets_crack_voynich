@@ -1,0 +1,220 @@
+# The table of operations of the lab: what the hand must do on the wheel so that the odd places make sense.
+#
+# It is filled the way Astra filled hers: one odd place of the manuscript, the one thing it forces, one cell.
+# ONE RUN = ONE CELL. A run adds a cell, forces an open one or excludes one, and names the place that does it.
+# A count over the whole corpus is the null for a cell, never a result of its own.
+#
+# status   forced    a place leaves no other choice: the run tries the other cells of the frame that could
+#                    write the place, not only other values of the same cell
+#          excluded  a place refutes it
+#          open      proposed or fitted, nothing forces it yet
+# A forced or excluded cell names its `places` (loci of the clean pages f66r and f85r1, listed below) or an
+# `anchor` elsewhere, and the `run` or `origin` that shows it. CONSTRAINTS.md says what any machine must
+# reproduce; this table says what the hand does.
+#
+# `python3 table.py board` runs the table: every place against the current cells. Append new cells at the end
+# of their section and run `git merge main` first, the file is shared.
+
+[frame]
+name = "four pointers by seventeen inputs"
+status = "open"
+origin = "Astra, 12 to 18 Dec 2026: I583, I586, I588; main repo data/results/2026-12-18_pointer_handoff/hold_last.py"
+note = """
+The input is a place of the row of seventeen. Every input copies the piece under the current pointer and the hand \
+moves to the next pointer. The frame is a cell like any other: a run may exclude it or put another frame beside it \
+with its own section.
+
+Support (runs/fable_astrolab/2026-12-27_next_pointer_direction): the pieces are the drawn ring 1 at the mark of \
+17.5 degrees, where all four pointers read one arc of 47 signs (places 75 to 121 of 157). The choice of this mark \
+among 5,574 settings in two directions is not above chance on the clean pages. With the 51 words of the ring dealt \
+in another order onto the same places, the best setting writes as many words alone as the chosen one in 80 of 100 \
+rings on f66r (157 of 343 words) and in 34 of 100 on f85r1 (168 of 343). A page written whole by the machine is \
+reached by no dealt ring, a page half written by it by 4 of 100. A ring filled with 51 words of Currier B prose \
+of the same lengths does as well (as many words in 35 and 27 of 50). A cell forced or excluded in this frame speaks \
+about this table, one of many as good, not yet about the drawn wheel."""
+
+[pieces]
+status = "open"
+origin = "I586, I588: the drawn wheel at the mark 17.5 degrees, piece lengths fitted on the text"
+note = "I586 holds as a construction only, I587 is negative. A single piece is forced or excluded with [[piece]]."
+# pointer 1 to 4, input 1 to 17
+rows = [
+    "dar e rok vro yv rod l dal i o a ya ch t s k yd",
+    "qo m ra dar e ok rok v od ka dal ai rop ar ch y ot",
+    "qok m ar e ok vro yv od k d pa r yar pch ot al yd",
+    "e oke vro yv ody k da n p r a ch ypch l dk sh yd",
+]
+
+# ---------------------------------------------------------------------------------------------------------------
+# Operations: when -> what the hand does.
+
+[[operation]]
+id = "next-pointer"
+when = "after every input"
+do = "move to the next pointer against the clock (1, 4, 3, 2, 1)"
+step = -1
+status = "open"
+places = ["f66r.51"]
+anchor = "f108v.40 `qokeedy qokeedy qokeedy` (not a clean page); on f66r.51 `qokeedy` is a round and a half with one reading, `3:q 2:ok 1:e 4:e 3:d 2:y`, with the pieces cut to the shortest prefix, which no text fitted"
+run = "runs/fable_astrolab/2026-12-27_next_pointer_direction"
+origin = "I583, I588"
+note = "Not forced. Inside the frame the move is ahead: of the clean words no single piece writes it writes 122 of 308 on f66r and 143 of 318 on f85r1, the next pointer with the clock 56 and 61, the opposite pointer 77 and 77, the same pointer 95 and 79, and each quarter step has witnesses of its own (4 to 3 `e+d`, 3 to 2 `d+y`, 2 to 1 `ai+i`, 1 to 4 `i+n`). But a round visiting the rows as 1 3 2 4 writes 120 on f66r, and a ring with the same words dealt in another order has a setting that loses as many words by turning its direction as the drawn one (66 and 83) in 18 of 100 rings on f66r and 6 of 100 on f85r1. A page half written by the machine is told apart by this loss in 96 of 100 only, so the direction is not judged either way."
+
+[[operation]]
+id = "hold-across-space"
+when = "at a space"
+do = "the next word starts on the pointer of the last copied piece"
+status = "excluded"
+places = ["f66r.51", "f85r1.3", "f85r1.5", "f85r1.24"]
+anchor = "f40r.5 (I588); refuted on clean pages (same end P2 + input 1 forces P3 in f66r.51 okedy->qokeedy and P2 in f85r1.3 qotedy->qokchdy / f85r1.24 sheekeey->qokedy; P2 + input 14 forces P1 in f85r1.5 kedy->tedy->tdam) and below seam-matched null in B (ZL 55.18% vs 55.51%, z=-1.43; IT 55.01% vs 55.51%, z=-2.05; PLANT_HOLD z=+22.36)"
+run = "runs/neon_astrolab/2026-12-27_hold_across_space"
+origin = "I588"
+
+[[operation]]
+id = "pointer-before-inputs"
+when = "a word starts with input 10 or 13"
+do = "start it on pointer 1 whatever the pointer before the space"
+inputs = [10, 13]
+pointer = 1
+status = "excluded"
+places = ["f66r.68", "f85r1.31"]
+anchor = "f40r.5 (I588); refuted on clean pages (forbids 17 mid-line words: `ol daiin daiin` in f66r.68 has 0 ways with it vs 1 without, `shdar ypchdar` and `dar ypchdy` in f85r1.31 break input 13 too) and in Currier B (ZL 450/11701, IT 462/11319 forbidden mid-line tokens vs 0/754 in PLANT_FIX; no gain over seam-matched null)"
+run = "runs/neon_astrolab/2026-12-27_pointer_before_inputs"
+origin = "I588; narrowed for `daiin` and `dy` in I594, which the machine here does not run"
+
+[[operation]]
+id = "piece-by-next-sign"
+when = "pointer 3, input 1"
+do = "write `q` before a piece in `o`, `qo` before a piece in `k`, else `qok`"
+pointer = 3
+input = 1
+pieces = { o = "q", k = "qo" }
+otherwise = "qok"
+status = "open"
+places = ["f66r.51", "f66r.67", "f85r1.25"]
+anchor = "`qokain` beside `qokaiin` (I586); conditional on current `[pieces]`: f66r.51/f66r.67 force `o->q` (17 clean loci vs plain qok), f85r1.25/f66r.58 force `else->qok` (7 clean loci vs plain q), B forces `k->qo` (`qokain` 275x); #1 of 110 trigger pairs in ZL (3007/4176) and IT (2996/4181), dealt gain vs plain qok p=2/100 (vs plain q p=8/100; lone counterexample f85r1.28 `qekedy`)"
+run = "runs/neon_astrolab/2026-12-27_piece_by_next_sign"
+origin = "I586, I588"
+note = "Not forced (runs/fable_astrolab/2026-12-27_plain_q_cells): three plain cells on pointer 3 with `qok`, `q` and `qo` (the last two on the inputs 6 and 7, whose pieces hold the unwritten sign) write every clean word the rule writes and `qekedy` besides, 61 of 92 against 60, in B 3075 against 3007 (IT 3061 against 2996), with one reading only for 167 of 200 messages against 164. The places decide against one plain piece, not between the rule and plain cells."
+
+[[operation]]
+id = "carried-across-space"
+when = "the first pointer of a word"
+do = "is not a function of the inputs of the word: something is carried across the space, and it goes with the last sign of the word before"
+status = "open"
+anchor = "inputs 7 12 16 write `dary` from pointer 4 and `lchal` from pointer 1 (I596); the excess of pointer 4 after pointer 4 falls from +31.88 to -0.31 once the ending before is matched (I598)"
+origin = "I596, I598; read off under the fitted pieces"
+
+[[operation]]
+id = "half-turn-contacts"
+when = "at a space, on three fitted contacts"
+do = "a second disc of seventeen positions carries a phase across words and makes a half turn"
+status = "open"
+anchor = "f107r.19, the eight-word suffix after `ylar` (not a clean page)"
+origin = "I599; I603: read across spaces it finishes 124 of 930 runs against 121.40 with the words permuted"
+
+[[operation]]
+id = "q-home-after-y"
+when = "a word in `o` follows a word that ends in `y`"
+do = "the hand is back at the pointer with `q`, so `q` is written"
+status = "excluded"
+places = ["f66r.54"]
+anchor = "circles of text on f85r2 and on the map: the words follow each other there (the seam holds) and 5 % of them carry `q` after a word in `-y`, in the block on the same page 19 of 48"
+run = "runs/fable_astrolab/2026-12-27_q_outside_prose"
+origin = "I253, I653"
+
+[[operation]]
+id = "line-start-sets-front"
+when = "a line starts"
+do = "its first sign (or the front or the high sign of its first word, its last sign, the first sign of the line above) sets which front a body takes in that line"
+status = "excluded"
+places = ["f66r.51", "f85r1.24"]
+run = "runs/fable_astrolab/2026-12-26_set_at_line_start"
+origin = "I676"
+
+[[operation]]
+id = "bare-gallows-opens-unit"
+when = "a word with a bare `t` or `k` inside a line"
+do = "opens a unit of text, and the words before it close like the end of a paragraph (`q` thins out)"
+status = "excluded"
+places = ["f85r1.5"]
+run = "runs/fable_astrolab/2026-12-27_ends_inside_paragraphs"
+
+[[operation]]
+id = "pass-without-copying"
+when = "between two pieces of a word, with no sign of it in the writing"
+do = "pass one pointer without copying, which is taking the opposite pointer"
+in_a_row = [1]
+status = "excluded"
+places = ["f85r1.19"]
+anchor = "`okchy okchdy otchedy` become one round of the four pointers, but only with the pointer held across the space, the line then has 3 readings and `okchdy` alone 4; taking the same pointer again writes the line too (16 readings)"
+run = "runs/fable_astrolab/2026-12-27_pass_without_copying"
+note = "Any extra move of this size is worth the same, on the real table and on dealt ones, and one reading only is left for 24 of 200 messages (154 without it). An extra move has to show in the writing."
+
+[[operation]]
+id = "move-set-for-the-line"
+when = "at a space"
+do = "move the same number of pointers through the whole line; the number is set for the line"
+status = "excluded"
+places = ["f66r.51", "f85r1.19", "f85r1.5"]
+anchor = "f85r1.19 wants the move 2 twice and f85r1.5 the move 1 twice, but f66r.51 wants 3, 3 and then 0 in one line; over the clean pages two spaces of a line agree in 41 of 133 cases, the same words shuffled in the line give 25.9 %"
+run = "runs/fable_astrolab/2026-12-27_move_set_for_line"
+note = "Text written by the machine with one move for the line agrees in 99.7 to 100 %. With hold-across-space (neon_astrolab) this leaves no known rule at a space: of 4236 spaces of B with one move only the moves 0 to 3 take 1127, 879, 828 and 1402."
+
+# ---------------------------------------------------------------------------------------------------------------
+# Places: odd lines of the clean pages. A place is a constraint; it waits for the cell that writes it.
+
+[[place]]
+locus = "f66r.51"
+words = "sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd"
+odd = "in one line the body `kedy` keeps its front `o` twice and the body `kal` changes it (`okal`, `qokal`); every word after `-y` but the last `okedy` takes `q`"
+
+[[place]]
+locus = "f66r.54"
+words = "qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary"
+odd = "the same word twice in a row; the runs of `e` after the gallows go 2 1 1 0, a bench word, 2 1 0; `okedy` after `-y` without `q`"
+
+[[place]]
+locus = "f66r.67"
+words = "psheody cfhol shofol okeody qokaldy ytarody shedy shedy dai{r|s}"
+odd = "the same word twice in a row at the end of the first line of a paragraph"
+
+[[place]]
+locus = "f85r1.3"
+words = "tarar otedy opcheey ykdair chy qotedy qokchdy otedy cheol saiin otedam"
+odd = "`otedy`, `qotedy`, `otedy`: the same body three times in one line and the front changes once; the line ends in `otedam`"
+
+[[place]]
+locus = "f85r1.5"
+words = "tchedy kchedy qodaiin olkeedy oraiin olshedy okchy kedy tedy tdam"
+odd = "twice the same rest twice in a row with the gallows swapped (`tchedy kchedy`, `kedy tedy`); the last word keeps a gallows and drops the `e`"
+
+[[place]]
+locus = "f85r1.19"
+words = "okchy okchdy otchedy dam,lam"
+odd = "a line standing alone, set flush right: three words in `o` and no `q`, then two words without a core"
+
+[[place]]
+locus = "f85r1.24"
+words = "tedai{r|s} ykeedy dain cheedy qokar chedy okar shee{k|t}eey qokedy olchedy"
+odd = "`qokar chedy okar`: the body `kar` one word on with the front changed"
+
+[[place]]
+locus = "f85r1.30"
+words = "dorchdy o{r|s}aiin oked{e|i}r chcthy okedy chdy chdy otal otchdy otalom"
+odd = "the same word twice in a row; the line ends in three words in `ot-`, the last in `-om`"
+
+[[place]]
+locus = "f66r.68"
+words = "sair,ol daiin daiin dal dol cheody dairaly dairal dolar,shy,do{r|s}"
+odd = "`ol daiin daiin`: the same word twice in a row after `ol`, both starting on input 10 from pointer 3"
+
+[[place]]
+locus = "f85r1.31"
+words = "podaiin shdar ypchdar da{r|s} ypchdy qopol dar keshar dchdal cholairy"
+odd = "`shdar ypchdar` and `dar ypchdy`: input 13 starts mid-line on pointer 4 twice in one line"
+
+[[place]]
+locus = "f85r1.25"
+words = "schedaiir oteody chcthdy qokaiin ykchedy"
+odd = "`qokaiin` forces the `else -> qok` branch at P3:1 (unwritable under plain `q`), beside `qokeedy`/`qokal` in f66r.51 forcing `o -> q`"
