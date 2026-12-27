@@ -1,0 +1,103 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+brick W4.MACHINE.02 | minimal stop-reset wheel procedure | seed 20261227
+corpus: box.sources.pages(hands='123') default REVA; stops from page/paragraph/line structure
+
+wheel: layout 12|34, front thread, rule UNIT/BOTH, 592 pieces of rings 1-4
+pointer angles theta_p: 68 row places, p=0 'o' at 309.33 deg; drawn zero ROW_ZERO=308.55 deg; turns delta_k = k*360/68 = 5.2941 deg each
+
+tokens and stop groups (hands 1-3, REVA):
+  inside       n=24185  core= 76.3%  run-of-e= 25.6%
+  last_line    n= 3891  core= 57.3%  run-of-e= 10.0%
+  first_line   n= 3891  core= 73.0%  run-of-e= 19.0%
+  last_para    n=  690  core= 71.2%  run-of-e= 20.1%
+  before_draw  n=  712  core= 56.3%  run-of-e=  5.5%
+  after_draw   n=  712  core= 69.7%  run-of-e= 11.4%
+
+types: 6851 distinct written forms in hands 1-3
+placements: fast 1-2 piece arc pairs for 6851 types in 0.1 s; cross-check vs box.wheel.compose.placements on 45 types: 0 mismatches
+masks: 68 pointer places + 68 turns at ROW_ZERO in 0.7 s
+
+====================================================================================================
+T1 HOME SETTING H0 = thread at drawn zero ROW_ZERO, wheel drawn (k=0)
+====================================================================================================
+  last_line   : stop home 183/3891 =  4.70% | inside 1066/24185 =  4.41% | diff +0.30 pp | null +0.02 +- 0.32 | z +0.84 | p 0.2109
+  last_para   : stop home 37/690 =  5.36% | inside 1066/24185 =  4.41% | diff +0.95 pp | null +0.12 +- 0.76 | z +1.11 | p 0.1559
+  before_draw : stop home 34/712 =  4.78% | inside 1066/24185 =  4.41% | diff +0.37 pp | null -0.02 +- 0.63 | z +0.61 | p 0.3098
+  first_line  : stop home 186/3891 =  4.78% | inside 1066/24185 =  4.41% | diff +0.37 pp | null -0.56 +- 0.31 | z +3.02 | p 0.0015
+  after_draw  : stop home 46/712 =  6.46% | inside 1066/24185 =  4.41% | diff +2.05 pp | null +0.90 +- 0.68 | z +1.68 | p 0.0540
+  PLANT home (stop slots replaced by the 9 home words): diff +95.59 pp, null +10.06 +- 0.68, z +125.19, p 0.0005 -> PASS
+
+====================================================================================================
+T2 SCANS: 68 turns at ROW_ZERO and 68 row pointer places at the drawn wheel
+====================================================================================================
+shuffled-wheel null: 100 draws, piece readings shuffled among equal (disc, reading-length) slots; 1760 stop types rescored each draw
+  shuffle groups: 15, sizes 1..156
+  null done in 27.2 s
+  turn scan max: observed 6.30% | null mean 8.04 +- 1.71, 95th pct 10.82, max 11.36 | p 0.8218
+  place scan max: observed 12.18% | null mean 9.19 +- 1.36, 95th pct 11.33, max 13.31 | p 0.0297
+
+PLANT GATE (before the manuscript scan is accepted):
+  turn k*= 0: inventory    9 types; planted coverage at k* 100.0%; best k=0 (ties 4); p vs null max 0.0099; PASS
+  turn k*= 8: inventory   14 types; planted coverage at k* 100.0%; best k=8 (ties 1); p vs null max 0.0099; PASS
+  turn k*=17: inventory   22 types; planted coverage at k* 100.0%; best k=17 (ties 1); p vs null max 0.0099; PASS
+  turn k*=29: inventory    9 types; planted coverage at k* 100.0%; best k=29 (ties 1); p vs null max 0.0099; PASS
+  turn k*=34: inventory    5 types; planted coverage at k* 100.0%; best k=34 (ties 1); p vs null max 0.0099; PASS
+  turn k*=51: inventory   12 types; planted coverage at k* 100.0%; best k=51 (ties 1); p vs null max 0.0099; PASS
+  turn plant gate: 6/6 passed (needs all)
+  place p*= 0: inventory    9 types; planted coverage at p* 100.0%; best p=0 (ties 2); p vs null max 0.0099; PASS
+  place p*=17: inventory   17 types; planted coverage at p* 100.0%; best p=17 (ties 1); p vs null max 0.0099; PASS
+  place p*=34: inventory   33 types; planted coverage at p* 100.0%; best p=34 (ties 1); p vs null max 0.0099; PASS
+  place plant gate: 3/3 passed (needs all)
+
+MANUSCRIPT, primary stop group last_line (n=3891 tokens):
+  turn scan at ROW_ZERO: k=0 home 4.70% (inside 4.41%); best k=67 6.30% (inside at best 6.97%)
+  top turns: 67: 6.30% | 38: 5.55% | 0: 4.70% | 11: 4.70% | 12: 4.70%
+  pointer scan at drawn wheel: p=0 home 4.70% (inside 4.41%); best p=1 12.18% (inside at best 8.18%)
+  top places: 1: 12.18% | 57: 7.32% | 45: 6.73% | 2: 6.43% | 62: 6.37%
+  exploratory enrichment stop-minus-inside at best settings: turn k=8 +1.84 pp; place p=1 +4.00 pp
+
+====================================================================================================
+T3 PROFILE: core and run-of-e shares of the setting inventories vs observed stop words
+====================================================================================================
+  H0 inventory (turn 0)       :    9 types (token weight   1506)  core   0.0% / weighted   0.0%  run-of-e   0.0% / weighted   0.0%
+  best turn k=67 inventory    :   16 types (token weight   2238)  core   0.0% / weighted   0.0%  run-of-e   0.0% / weighted   0.0%
+  best place p=1 inventory    :   42 types (token weight   2992)  core   0.0% / weighted   0.0%  run-of-e   0.0% / weighted   0.0%
+  home inventory words (H0, turn 0): aiin d daiin daiino do o oaiin od odaiin
+  observed shares:
+    inside       n=24185  core  76.3%  run-of-e  25.6%
+    last_line    n= 3891  core  57.3%  run-of-e  10.0%
+    last_para    n=  690  core  71.2%  run-of-e  20.1%
+    before_draw  n=  712  core  56.3%  run-of-e   5.5%
+    first_line   n= 3891  core  73.0%  run-of-e  19.0%
+    after_draw   n=  712  core  69.7%  run-of-e  11.4%
+  length-matched inside reference (300 deals; same page+length if present else same length, global):
+    last_line    n= 3891: core  57.3% vs  71.8 +- 0.5 (z -27.5); run-of-e  10.0% vs  21.0 +- 0.5 (z -20.4)
+    last_para    n=  690: core  71.2% vs  83.8 +- 1.2 (z -10.2); run-of-e  20.1% vs  27.1 +- 1.6 (z -4.5)
+    before_draw  n=  712: core  56.3% vs  66.4 +- 1.1 (z -8.9); run-of-e   5.5% vs  12.6 +- 0.9 (z -7.5)
+  T3 match with last_line stop shares (core 57.3%, run-of-e 10.0%) within 5 pp: NO
+
+====================================================================================================
+T4 SEAM RESET: -y -> q- inside a line vs across an inline drawing
+====================================================================================================
+  all      inside: -y 3302/11583 =  28.5% | not -y 1240/16990 =   7.3% | excess +21.2 pp | z +48.1
+  all      across: -y 12/313 =   3.8% | not -y 10/399 =   2.5% | excess  +1.3 pp | z +1.0
+  B        inside: -y 2853/8703 =  32.8% | not -y 787/10595 =   7.4% | excess +25.4 pp | z +44.8
+  B        across: -y 8/93 =   8.6% | not -y 6/91 =   6.6% | excess  +2.0 pp | z +0.5
+  A        inside: -y 446/2862 =  15.6% | not -y 452/6380 =   7.1% | excess  +8.5 pp | z +12.8
+  A        across: -y 4/215 =   1.9% | not -y 4/307 =   1.3% | excess  +0.6 pp | z +0.5
+  baselines: after-drawing q-rate 22/712 = 3.1%; first-word-of-line q-rate 511/3891 = 13.1%
+  across-drawing q-rate after -y = 3.8% vs after-drawing baseline 3.1% vs inside continuation 28.5%
+  PLANT simulations (1000 draws): reset plant acc 1.000 (target 'reset'); continuous plant acc 0.999 (target 'continued'); no-seam null acc 1.000 (target 'no seam')
+  manuscript classification: all='reset', B='reset', A='reset'
+
+====================================================================================================
+VERDICT (pre-registered rule)
+====================================================================================================
+  controls_ok=True (turn plants 6/6, places 3/3, T1 home plant True, T4 plants True)
+  T1_signal=False (last_line home diff +0.30 pp, z +0.84)
+  T2_signal=False (turn-scan p 0.8218, pointer-scan p 0.0297)
+  T3_match=False (home inventory core 0.0% / e-run 0.0% vs observed 57.3% / 10.0%)
+  T4_reset=True (classification 'reset'; across excess +1.3 pp vs inside +21.2 pp)
+  VERDICT: PARTLY
+  (interpretation: the seam reset part holds; the fixed stop-setting procedure for the stop loss is not supported)
+  runtime 58.2 s

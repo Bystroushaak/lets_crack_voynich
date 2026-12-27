@@ -1,0 +1,69 @@
+PREREGISTRATION (frozen before this replication run): patka_r_s_foot_repl_v1
+  seed=20261228 draws=2000 plant_eps=0.1
+  channels: hand, page, before, after, next_start
+  metric: S = sum of 5 mutual informations I(foot; context) via entropy formula
+  null: foot labels permuted among eligible occurrences; margins held; one shared perm matrix
+  gate: 5 positive plants eps=0.10 (z>=3 and MI(planted)>=0.5*max MI), 3 random negatives (z<3),
+        power spot-check plant_after eps=0.40 z>=3; gate runs before manuscript score
+  verdict: control failed | yes (z>=3, hand/page/before/next_start p<0.01, after p>=0.01,
+           each |MI - recorded| <= 0.02 bits) | partly (z>=3 but finer check differs) | no
+  split-half: hands 1 vs hands 2+3 on 4 non-hand channels, fresh perms, both S4 z>=3
+
+SELF-TEST
+  MI self-test (hand table): got 0.188721875541, want 0.188721875541 -> PASS
+
+sources: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/r
+
+DATASET primary REVA hands 1-3: N=2701 (r=2371, s=330)
+  marginal hand       K=3    1:1450, 3:633, 2:618
+  marginal page       K=188  f113r:49, f86v6:46, f102v2:40, f106r:38, f104v:37, f101v:36, f113v:36, f115v:35
+  marginal before     K=30   START:552, ch:544, e:505, sh:164, k:144, d:129, t:129, l:116
+  marginal after      K=25   END:2231, o:85, aiin:83, y:77, ch:45, ain:37, al:29, ar:27
+  marginal next_start K=37   NA:630, ch:481, o:465, sh:277, aiin:137, d:115, q:108, y:99
+
+CONTROLS (run before the manuscript is scored):
+  plant_hand       S z +128.32 top page       MI(planted) 0.3788 / max 0.4262 -> PASS
+  plant_page       S z  +72.55 top page       MI(planted) 0.5622 / max 0.5622 -> PASS
+  plant_before     S z  +60.76 top before     MI(planted) 0.3983 / max 0.3983 -> PASS
+  plant_after      S z  +64.36 top after      MI(planted) 0.2687 / max 0.2687 -> PASS
+  plant_next_start S z  +84.03 top next_start MI(planted) 0.4783 / max 0.4783 -> PASS
+  power plant_after eps=0.40: S z   +3.10 MI(after) 0.0189
+  power plant_after eps=0.50: S z   +0.12 MI(after) 0.0073
+  negative random feet seed=101: S z   -0.20 -> PASS
+  negative random feet seed=102: S z   -0.91 -> PASS
+  negative random feet seed=103: S z   -1.13 -> PASS
+CONTROL GATE: PASS (power at eps=0.40: YES)
+
+MANUSCRIPT (independent implementation, same null):
+  hand        obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +13.92 | p_perm 0.0005 | G 30.61 df 2 p_G 2.26e-07 | p_chi2 3.48e-07
+              recorded: MI 0.0082, z +15.06 | delta MI -0.0000, delta z -1.14
+  page        obs 0.1285 bits | null 0.0562 +- 0.0050 | z  +14.55 | p_perm 0.0005 | G 481.10 df 187 p_G 8.36e-28 | p_chi2 2.23e-28
+              recorded: MI 0.1285, z +14.10 | delta MI -0.0000, delta z +0.45
+  before      obs 0.0428 bits | null 0.0078 +- 0.0018 | z  +19.04 | p_perm 0.0005 | G 160.44 df 29 p_G 3.84e-20 | p_chi2 2.84e-24
+              recorded: MI 0.0428, z +18.82 | delta MI +0.0000, delta z +0.22
+  after       obs 0.0088 bits | null 0.0063 +- 0.0017 | z   +1.45 | p_perm 0.0850 | G 33.06 df 24 p_G 1.03e-01 | p_chi2 7.85e-02
+              recorded: MI 0.0088, z +1.43 | delta MI +0.0000, delta z +0.02
+  next_start  obs 0.0173 bits | null 0.0097 +- 0.0021 | z   +3.56 | p_perm 0.0010 | G 64.84 df 36 p_G 2.24e-03 | p_chi2 3.26e-03
+              recorded: MI 0.0173, z +3.50 | delta MI +0.0000, delta z +0.06
+  TOTAL S     obs 0.2057 bits | null 0.0807 +- 0.0062 | z  +20.29 | p_perm 0.0005 | G 770.05 df 278 p_G 8.61e-48 | p_chi2 nan
+              recorded: MI 0.2057, z +20.42 | delta MI -0.0000, delta z -0.13
+
+SPLIT-HALF REPLICATION (4 non-hand channels, fresh permutations):
+  hand1: N=1450 (r=1273, s=177)
+      page        obs 0.1288 bits | null 0.0623 +- 0.0071 | z   +9.33 | p_perm 0.0005 | G 258.81 df 111 p_G 7.98e-14 | p_chi2 1.46e-14
+      before      obs 0.0339 bits | null 0.0129 +- 0.0033 | z   +6.39 | p_perm 0.0005 | G 68.24 df 26 p_G 1.19e-05 | p_chi2 2.31e-07
+      after       obs 0.0118 bits | null 0.0084 +- 0.0027 | z   +1.24 | p_perm 0.1209 | G 23.72 df 17 p_G 1.27e-01 | p_chi2 3.14e-02
+      next_start  obs 0.0268 bits | null 0.0154 +- 0.0036 | z   +3.13 | p_perm 0.0060 | G 53.77 df 32 p_G 9.34e-03 | p_chi2 2.40e-03
+      TOTAL S4    obs 0.2013 bits | null 0.0991 +- 0.0093 | z  +11.00 | p_perm 0.0005 | G 404.54 df 186 p_G 2.93e-18 | p_chi2 nan
+  hands2+3: N=1251 (r=1098, s=153)
+      page        obs 0.1282 bits | null 0.0487 +- 0.0071 | z  +11.22 | p_perm 0.0005 | G 222.29 df 75 p_G 1.67e-16 | p_chi2 2.78e-16
+      before      obs 0.0863 bits | null 0.0150 +- 0.0039 | z  +18.15 | p_perm 0.0005 | G 149.63 df 27 p_G 5.99e-19 | p_chi2 3.13e-22
+      after       obs 0.0167 bits | null 0.0114 +- 0.0033 | z   +1.62 | p_perm 0.0680 | G 28.97 df 20 p_G 8.83e-02 | p_chi2 3.78e-01
+      next_start  obs 0.0294 bits | null 0.0179 +- 0.0041 | z   +2.81 | p_perm 0.0080 | G 50.91 df 31 p_G 1.36e-02 | p_chi2 1.51e-02
+      TOTAL S4    obs 0.2605 bits | null 0.0930 +- 0.0099 | z  +17.00 | p_perm 0.0005 | G 451.80 df 153 p_G 2.85e-31 | p_chi2 nan
+SPLIT-HALF: PASS (both halves S4 z>=3)
+
+VERDICT (replication): yes
+  checks: gate=True total_z>=3=True channel_pattern=True close_to_recorded=True split_half=True
+
+results written to patka_rs_foot_repl_results.json

@@ -1,0 +1,212 @@
+====================================================================================================
+0. READING AND ALPHABET-PROFILE INVENTORY (paragraph text kind=P, box.sources)
+====================================================================================================
+  REVA: pages 207  words  34841  distinct written words  7032  hands {'-': 460, '1': 10471, '2': 10803, '3': 11699, '4': 540, '5': 868}
+  ZL  : pages 207  words  34863  distinct written words  7022  hands {'-': 460, '1': 10481, '2': 10806, '3': 11703, '4': 540, '5': 873}
+  IT  : pages 206  words  34411  distinct written words  7069  hands {'-': 444, '1': 10349, '2': 10704, '3': 11551, '4': 489, '5': 874}
+  ZL words containing rare/contested signs (categories overlap): {'bare_c': 109, 'g': 121, 'b': 15, 'lone_h': 194, 'j': 9, 'u': 7, 'z': 4}
+  REVA vs ZL: common  34835  differing words   162 ( 0.47%)  only REVA 6  only ZL 28  classes {'zl_rare_letter': 38, 'other': 119, 'r/s_swap': 5}
+      r/s_swap examples: f58r.24#7 otakar->otakas; f58r.28#5 ais->air; f66r.63#1 sholfosdaiin->sholfordaiin; f66r.63#4 fchedys->fchedyr; f66r.71#0 raiir->saiir
+      zl_rare_letter examples: f100r.15#6 dariin->dareu; f100v.19#7 din->du; f105v.11#6 chckhoda->chckhodu; f108v.16#10 teedin->teedu; f111r.4#9 chcthey->chctchy
+      other examples: f49v.18#2 ksheodl->ksheo; f49v.20#0 qsakshodaiin->qoksho; f49v.20#1 shckhy->daiin; f49v.20#2 dar->shckhy; f49v.26#3 kchos->kcho
+  REVA vs IT: common  33802  differing words  7464 (22.08%)  only REVA 1039  only IT 609  classes {'zl_rare_letter': 369, 'other': 6937, 'r/s_swap': 158}
+      r/s_swap examples: f101r.4#17 dairin->daisin; f102r1.16#6 doeoear->doeoeas; f102r2.20#2 cheos->cheor; f102r2.5#4 qoor->qoos; f102v1.8#0 dairn->daisn
+      zl_rare_letter examples: f100r.12#8 chcthho->chcthso; f100r.23#10 chkhhy->cckhhy; f101r.10#1 qykeeol->aithy; f101r.4#7 cykeeo->shkeeo; f101r.4#11 chol->csol
+      other examples: f100r.13#5 rorarydaiin->sorary; f100r.13#7 deeomchol->daiin; f100r.14#9 ykeeeo->ykecho; f100r.15#6 dariin->dorean; f100r.22#1 choldaiin->chol
+  ZL vs IT: common  33818  differing words  7426 (21.96%)  only ZL 1045  only IT 593  classes {'zl_rare_letter': 389, 'other': 6874, 'r/s_swap': 163}
+      r/s_swap examples: f101r.4#17 dairin->daisin; f102r1.16#6 doeoear->doeoeas; f102r2.20#2 cheos->cheor; f102r2.5#4 qoor->qoos; f102v1.8#0 dairn->daisn
+      zl_rare_letter examples: f100r.12#8 chcthho->chcthso; f100r.15#6 dareu->dorean; f100r.23#10 chkhhy->cckhhy; f100v.19#7 du->dan; f101r.10#1 qykeeol->aithy
+      other examples: f100r.13#5 rorarydaiin->sorary; f100r.13#7 deeomchol->daiin; f100r.14#9 ykeeeo->ykecho; f100r.22#1 choldaiin->chol; f100r.22#2 fchod->daiin
+  remotefox_word_readings.tsv: 26 rows, located 26, REVA differs from ZL at 26, REVA equals IT at 3, ZL equals IT at 1
+  profile rs_hook   : canonical units changed in     0/34841 words (0.00%), words with >1 reading  5148, ambiguous unit slots  5338, kinds {}
+  profile merge_pf  : canonical units changed in   348/34841 words (1.00%), words with >1 reading    57, ambiguous unit slots     0, kinds {'-f': 349, '+p': 349}
+      e.g. f1r.1#0 fachys: ['f', 'a', 'ch', 'y', 's'] -> ['p', 'a', 'ch', 'y', 's']
+      e.g. f1r.24#6 far: ['f', 'ar'] -> ['p', 'ar']
+      e.g. f2r.8#5 fodan: ['f', 'o', 'd', 'an'] -> ['p', 'o', 'd', 'an']
+  profile bench_mark: canonical units changed in  2077/34841 words (5.96%), words with >1 reading    58, ambiguous unit slots     0, kinds {'+^': 2087, '+t': 924, '+k': 893, '-cth': 887, '-ckh': 863}
+      e.g. f1r.1#6 cthres: ['cth', 'r', 'e', 's'] -> ['^', 't', 'r', 'e', 's']
+      e.g. f1r.2#1 ckhar: ['ckh', 'ar'] -> ['^', 'k', 'ar']
+      e.g. f1r.2#8 cthar: ['cth', 'ar'] -> ['^', 't', 'ar']
+
+====================================================================================================
+1. I686 CORE AT STOPS -- core share vs same-length deal from inside lines (300 deals, seed 7)
+====================================================================================================
+  -- controls first (plant must show a core loss, unmodified sample must not) --
+  control REVA B                : sample core 78.20% -> planted 39.00%  plant z -27.78 reach 0/300; unmodified sample z +0.35 reach 195/300
+  control ZL B                  : sample core 79.20% -> planted 39.60%  plant z -27.11 reach 0/300; unmodified sample z +1.65 reach 286/300
+  control IT B                  : sample core 78.80% -> planted 39.40%  plant z -28.46 reach 0/300; unmodified sample z +0.97 reach 263/300
+  -- manuscript by reading (written-word core = lab regex; B and A) --
+  REVA                         B: inside 77.45% (n=16769)
+      last of a line         n= 1807 core 54.68%  same-length 67.59+-0.73 z -17.60 reach   0/300  raw z -23.83
+      first of a line        n= 1786 core 65.85%  same-length 79.26+-0.62 z -21.56 reach   0/300  raw z -12.97
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.54 z  -6.09 reach   0/300  raw z  -1.13
+      before a drawing       n=  200 core 55.50%  same-length 61.83+-2.52 z  -2.52 reach   5/300  raw z  -7.36
+      after a drawing        n=  198 core 76.77%  same-length 78.11+-2.37 z  -0.57 reach 102/300  raw z  -0.30
+      last but one           n= 1807 core 76.04%  same-length 77.51+-0.65 z  -2.27 reach   4/300  raw z  -1.59
+  REVA                         A: inside 74.21% (n=5432)
+      last of a line         n=  859 core 55.18%  same-length 70.40+-1.16 z -13.07 reach   0/300  raw z -14.28
+      first of a line        n=  846 core 70.33%  same-length 76.76+-1.21 z  -5.33 reach   0/300  raw z  -2.73
+      last of a paragraph    n=  138 core 58.70%  same-length 78.66+-3.08 z  -6.49 reach   0/300  raw z  -4.37
+      before a drawing       n=  447 core 59.28%  same-length 65.61+-1.78 z  -3.56 reach   0/300  raw z  -7.56
+      after a drawing        n=  355 core 71.55%  same-length 74.49+-1.73 z  -1.70 reach  18/300  raw z  -1.24
+      last but one           n=  859 core 72.41%  same-length 74.82+-1.12 z  -2.15 reach   7/300  raw z  -1.30
+  ZL                           B: inside 77.43% (n=16777)
+      last of a line         n= 1807 core 54.51%  same-length 67.40+-0.75 z -17.28 reach   0/300  raw z -23.66
+      first of a line        n= 1786 core 65.73%  same-length 79.18+-0.66 z -20.28 reach   0/300  raw z -13.17
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.46 z  -6.44 reach   0/300  raw z  -1.03
+      before a drawing       n=  200 core 55.50%  same-length 62.21+-2.50 z  -2.69 reach   1/300  raw z  -7.61
+      after a drawing        n=  198 core 76.77%  same-length 78.13+-2.24 z  -0.61 reach  89/300  raw z  -0.25
+      last but one           n= 1807 core 75.93%  same-length 77.35+-0.70 z  -2.04 reach   8/300  raw z  -1.63
+  ZL                           A: inside 74.14% (n=5441)
+      last of a line         n=  861 core 54.94%  same-length 70.04+-1.15 z -13.18 reach   0/300  raw z -14.45
+      first of a line        n=  848 core 70.64%  same-length 77.01+-1.12 z  -5.68 reach   0/300  raw z  -2.52
+      last of a paragraph    n=  138 core 58.70%  same-length 78.34+-2.95 z  -6.65 reach   0/300  raw z  -4.16
+      before a drawing       n=  447 core 59.06%  same-length 65.47+-1.65 z  -3.88 reach   0/300  raw z  -7.21
+      after a drawing        n=  357 core 71.71%  same-length 74.70+-1.85 z  -1.61 reach  22/300  raw z  -1.17
+      last but one           n=  861 core 72.36%  same-length 74.78+-1.17 z  -2.08 reach   5/300  raw z  -1.27
+  IT                           B: inside 78.75% (n=16591)
+      last of a line         n= 1799 core 53.47%  same-length 65.81+-0.74 z -16.69 reach   0/300  raw z -28.28
+      first of a line        n= 1776 core 67.85%  same-length 81.20+-0.70 z -19.06 reach   0/300  raw z -11.69
+      last of a paragraph    n=  433 core 74.83%  same-length 83.74+-1.40 z  -6.38 reach   0/300  raw z  -2.00
+      before a drawing       n=  194 core 55.15%  same-length 61.18+-2.35 z  -2.56 reach   3/300  raw z  -8.00
+      after a drawing        n=  191 core 76.96%  same-length 81.25+-2.32 z  -1.84 reach  10/300  raw z  -0.61
+      last but one           n= 1799 core 76.93%  same-length 77.95+-0.77 z  -1.32 reach  29/300  raw z  -2.19
+  IT                           A: inside 76.95% (n=4912)
+      last of a line         n=  823 core 53.83%  same-length 70.10+-1.06 z -15.36 reach   0/300  raw z -18.20
+      first of a line        n=  821 core 71.74%  same-length 78.24+-1.18 z  -5.50 reach   0/300  raw z  -3.84
+      last of a paragraph    n=  146 core 58.90%  same-length 78.16+-2.73 z  -7.06 reach   0/300  raw z  -5.27
+      before a drawing       n=  481 core 58.21%  same-length 65.65+-1.53 z  -4.85 reach   0/300  raw z -10.46
+      after a drawing        n=  398 core 72.11%  same-length 76.05+-1.72 z  -2.29 reach   4/300  raw z  -2.32
+      last but one           n=  823 core 72.54%  same-length 76.37+-1.16 z  -3.32 reach   0/300  raw z  -3.38
+  -- unit-based core on REVA B across alphabet switches --
+  REVA unit-core canon         B: inside 77.45% (n=16769)
+      last of a line         n= 1807 core 54.68%  same-length 67.59+-0.73 z -17.60 reach   0/300  raw z -23.83
+      first of a line        n= 1786 core 65.85%  same-length 79.26+-0.62 z -21.56 reach   0/300  raw z -12.97
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.54 z  -6.09 reach   0/300  raw z  -1.13
+      before a drawing       n=  200 core 55.50%  same-length 61.83+-2.52 z  -2.52 reach   5/300  raw z  -7.36
+      after a drawing        n=  198 core 76.77%  same-length 78.11+-2.37 z  -0.57 reach 102/300  raw z  -0.30
+      last but one           n= 1807 core 76.04%  same-length 77.51+-0.65 z  -2.27 reach   4/300  raw z  -1.59
+  REVA unit-core rs_hook       B: inside 77.45% (n=16769)
+      last of a line         n= 1807 core 54.68%  same-length 67.59+-0.73 z -17.60 reach   0/300  raw z -23.83
+      first of a line        n= 1786 core 65.85%  same-length 79.26+-0.62 z -21.56 reach   0/300  raw z -12.97
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.54 z  -6.09 reach   0/300  raw z  -1.13
+      before a drawing       n=  200 core 55.50%  same-length 61.83+-2.52 z  -2.52 reach   5/300  raw z  -7.36
+      after a drawing        n=  198 core 76.77%  same-length 78.11+-2.37 z  -0.57 reach 102/300  raw z  -0.30
+      last but one           n= 1807 core 76.04%  same-length 77.51+-0.65 z  -2.27 reach   4/300  raw z  -1.59
+  REVA unit-core merge_pf      B: inside 77.45% (n=16769)
+      last of a line         n= 1807 core 54.68%  same-length 67.59+-0.73 z -17.60 reach   0/300  raw z -23.83
+      first of a line        n= 1786 core 65.85%  same-length 79.26+-0.62 z -21.56 reach   0/300  raw z -12.97
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.54 z  -6.09 reach   0/300  raw z  -1.13
+      before a drawing       n=  200 core 55.50%  same-length 61.83+-2.52 z  -2.52 reach   5/300  raw z  -7.36
+      after a drawing        n=  198 core 76.77%  same-length 78.11+-2.37 z  -0.57 reach 102/300  raw z  -0.30
+      last but one           n= 1807 core 76.04%  same-length 77.51+-0.65 z  -2.27 reach   4/300  raw z  -1.59
+  REVA unit-core bench_mark    B: inside 77.45% (n=16769)
+      last of a line         n= 1807 core 54.68%  same-length 67.59+-0.73 z -17.60 reach   0/300  raw z -23.83
+      first of a line        n= 1786 core 65.85%  same-length 79.26+-0.62 z -21.56 reach   0/300  raw z -12.97
+      last of a paragraph    n=  425 core 75.29%  same-length 84.69+-1.54 z  -6.09 reach   0/300  raw z  -1.13
+      before a drawing       n=  200 core 55.50%  same-length 61.83+-2.52 z  -2.52 reach   5/300  raw z  -7.36
+      after a drawing        n=  198 core 76.77%  same-length 78.11+-2.37 z  -0.57 reach 102/300  raw z  -0.30
+      last but one           n= 1807 core 76.04%  same-length 77.51+-0.65 z  -2.27 reach   4/300  raw z  -1.59
+  unit-core vs written-core mismatch counts on REVA B inside words: {'canon': 0, 'rs_hook': 0, 'merge_pf': 0, 'bench_mark': 0}
+
+====================================================================================================
+2. I682 LINE-START ONE-WAYNESS -- pairs of consecutive lines in a paragraph body (first line out)
+====================================================================================================
+  -- controls first (REVA B hidden-ring walk plants) --
+  REVA B                   B: paras  419 pairs  1391 signs d y s q o t sh ch l
+      own   77.8  inside   27.7+- 7.2 z  +6.97   0/300  rank   44.3+- 7.4 z  +4.51   0/300
+      control plant 0.25: own  158.3  inside   30.8+- 7.1  z +18.03
+      control plant 0.10: own   51.0  inside   29.0+- 7.4  z  +2.98
+  REVA                     A: paras  232 pairs  1014 signs o d y q s sh t ch
+      own   71.8  inside   21.8+- 6.1 z  +8.24   0/300  rank   30.0+- 6.7 z  +6.20   0/300
+  ZL                       B: paras  419 pairs  1392 signs d y s q o t sh ch l
+      own   77.8  inside   27.7+- 7.2 z  +6.99   0/300  rank   44.2+- 7.4 z  +4.52   0/300
+  ZL                       A: paras  232 pairs  1014 signs o d y q s sh t ch
+      own   71.8  inside   21.8+- 6.1 z  +8.24   0/300  rank   30.0+- 6.7 z  +6.20   0/300
+  IT                       B: paras  413 pairs  1369 signs d y q s o t sh l ch
+      own   81.9  inside   27.3+- 7.1 z  +7.70   0/300  rank   45.7+- 7.4 z  +4.87   0/300
+  IT                       A: paras  235 pairs   990 signs o d y q sh s t ch
+      own   75.8  inside   21.3+- 6.2 z  +8.77   0/300  rank   30.2+- 6.4 z  +7.14   0/300
+  REVA rs_hook             B: paras  419 pairs  1391 signs d y s q o t sh ch l
+      own   77.8  inside   27.7+- 7.2 z  +6.97   0/300  rank   44.3+- 7.4 z  +4.51   0/300
+  REVA merge_pf            B: paras  419 pairs  1391 signs d y s q o t sh ch l
+      own   77.8  inside   27.7+- 7.2 z  +6.97   0/300  rank   44.3+- 7.4 z  +4.51   0/300
+  REVA bench_mark          B: paras  419 pairs  1391 signs d y s q o t sh ch l
+      own   77.8  inside   27.7+- 7.2 z  +6.97   0/300  rank   44.3+- 7.4 z  +4.51   0/300
+
+====================================================================================================
+3. I680 WITHIN-LINE GALLOWS CLOCK -- LINE_FE OLS of t/(k+t) and has_ee on earlier gallows words (B)
+====================================================================================================
+  -- controls first (synthetic clock plant must give positive n_gal; constant-rate negative ~0) --
+  clock plant               : n= 8705  t: bG +13.77 (z +36.01)  bO +1.29 (z +2.19)
+  constant-rate negative    : n= 8705  t: bG  -0.17 (z  -0.45)  bO +0.10 (z +0.17)
+  -- lab m62 loader on three readings (EVA word strings, exactly the lab code) --
+  REVA : lines 2409 n  8881 | t: bG +2.75 (z +7.02) bO +0.71 (z +1.18) | ee: bG -2.76 (z -7.90) bO +1.13 (z +2.10)
+  ZL   : lines 2409 n  8882 | t: bG +2.76 (z +7.05) bO +0.67 (z +1.10) | ee: bG -2.76 (z -7.91) bO +1.14 (z +2.12)
+  IT   : lines 2402 n  8930 | t: bG +2.73 (z +7.06) bO +0.98 (z +1.58) | ee: bG -2.71 (z -7.96) bO +1.33 (z +2.44)
+  -- unit-based variant on REVA across alphabet switches --
+  canon     : n  8881 | t: bG +2.75 (z +7.02) bO +0.71 (z +1.18) | ee: bG -2.76 (z -7.90)
+  rs_hook   : n  8881 | t: bG +2.75 (z +7.02) bO +0.71 (z +1.18) | ee: bG -2.76 (z -7.90)
+  merge_pf  : n  8881 | t: bG +2.75 (z +7.02) bO +0.71 (z +1.18) | ee: bG -2.76 (z -7.90)
+  bench_mark: n  8881 | t: bG +2.75 (z +7.02) bO +0.71 (z +1.18) | ee: bG -2.76 (z -7.90)
+
+====================================================================================================
+4. I684 EXTRA SIGN AT LINE START -- ZL starts.tsv recount, alphabet profiles, IT/REVA spelling proxy
+====================================================================================================
+  A: 1095 lines in 205 paragraph bodies; 890 consecutive line pairs
+      canon     : base==above   80/890  marked   61  null  40.8+-3.6  z +5.62 reach   0/500  same-start   52
+      rs_hook   : base==above   80/890  marked   61  null  40.8+-3.6  z +5.62 reach   0/500  same-start   52
+      merge_pf  : base==above   80/890  marked   61  null  40.8+-3.6  z +5.62 reach   0/500  same-start   52
+      bench_mark: base==above   80/890  marked   61  null  40.9+-3.8  z +5.33 reach   0/500  same-start   52
+      proxy REVA: matched 1095/1095 lines  base==above   79  marked   60 (75.9%)  same-start   52
+      proxy IT  : matched 1095/1095 lines  base==above   81  marked   62 (76.5%)  same-start   52
+  B: 1828 lines in 399 paragraph bodies; 1429 consecutive line pairs
+      canon     : base==above   88/1429  marked   38  null  31.7+-3.1  z +2.01 reach  16/500  same-start  152
+      rs_hook   : base==above   89/1429  marked   39  null  32.5+-3.3  z +1.95 reach  20/500  same-start  153
+      merge_pf  : base==above   88/1429  marked   38  null  31.7+-3.1  z +2.01 reach  16/500  same-start  152
+      bench_mark: base==above   88/1429  marked   38  null  31.6+-3.0  z +2.09 reach  12/500  same-start  152
+      proxy REVA: matched 1828/1828 lines  base==above   88  marked   38 (43.2%)  same-start  152
+      proxy IT  : matched 1825/1828 lines  base==above   87  marked   37 (42.5%)  same-start  152
+
+====================================================================================================
+5. I683 RARE-WORD IDENTITY PRESERVATION AND I681 STATIC READING-LAYER NOTE
+====================================================================================================
+  REVA B: tokens 18230 types  3483 rare types (>=2 paragraphs) 1176 rare tokens 10256
+  ZL   B: tokens 18237 types  3476 rare types (>=2 paragraphs) 1177 rare tokens 10268
+  IT   B: tokens 17891 types  3515 rare types (>=2 paragraphs) 1201 rare tokens 10043
+  ZL rare tokens identical in REVA: 10234/10268 (99.67%); rare types still rare in REVA: 1175/1177 (99.83%)
+  ZL rare tokens identical in IT  :  7839/10268 (76.34%); rare types still rare in IT: 1080/1177 (91.76%)
+  REVA vs ZL: 28 pages differ (words): {'f58r': 48, 'f66r': 40, 'f49v': 29, 'f85r1': 19, 'f7v': 2, 'f35v': 2, 'f86v6': 1, 'f30r': 1}
+  I681 note: the 10 page 'knob' properties in lab m54 are computed from EVA word strings (list[str]);
+     alphabet switches (rs_hook, merge_pf, bench_mark) cannot change EVA word strings; REVA differs from ZL
+     only on the pages above; IT was already reported in the fact row (lab runs m54/m57). No full REVA
+     recomputation of m54 was run in this brick (see child brief).
+
+====================================================================================================
+6. CANDIDATE SCAN-VS-TRANSCRIPTION DISAGREEMENTS (not scan-verified here; for eva-error review)
+====================================================================================================
+  ZL vs IT differing word keys: 7430; category counts (overlap allowed): {'zl_lone_h': 100, 'other': 7014, 'zl_u': 7, 'zl_bare_c': 60, 'r/s_swap': 163, 'zl_g': 61, 'zl_z': 1, 'zl_j': 9, 'zl_b': 15}
+  r/s swap examples not in remotefox_word_readings.tsv: 30 of first 30 shown; sample: f101r.4#17 dairin->daisin; f102r1.16#6 doeoear->doeoeas; f102r2.20#2 cheos->cheor; f102r2.5#4 qoor->qoos; f102v1.8#0 dairn->daisn; f102v1.9#5 or->os; f102v2.17#2 sheor->sheos; f103r.26#6 lotor->lotos; f103v.39#6 shes->sher; f103v.46#7 osaiin->oraiin; f104r.25#10 airam->aisam; f104v.17#3 ais->air
+  ZL rare-letter words where IT reads differently (sample; REVA = rule reading, IT match flag):
+      f100r.12#8   ZL chcthho    IT chcthso    REVA chcthho    rare=lone_h reva==it=False
+      f100r.15#6   ZL dareu      IT dorean     REVA dariin     rare=u reva==it=False
+      f100r.23#10  ZL chkhhy     IT cckhhy     REVA chkhhy     rare=lone_h reva==it=False
+      f100v.19#7   ZL du         IT dan        REVA din        rare=u reva==it=False
+      f101r.4#7    ZL cykeeo     IT shkeeo     REVA cykeeo     rare=bare_c reva==it=False
+      f101v.22#8   ZL ykhey      IT ykeey      REVA ykhey      rare=lone_h reva==it=False
+      f101v.22#16  ZL qockhhey   IT qockheey   REVA qockhhey   rare=lone_h reva==it=False
+      f101v.24#3   ZL ykhol      IT qkhol      REVA ykhol      rare=lone_h reva==it=False
+      f102r1.13#6  ZL sheofolckhhy IT sheo       REVA sheofolckhhy rare=lone_h reva==it=False
+      f102r2.19#7  ZL qkhody     IT ody        REVA qkhody     rare=lone_h reva==it=False
+      f102r2.2#1   ZL azg        IT amg        REVA azg        rare=g,z reva==it=False
+      f102v1.19#6  ZL oroikhey   IT orockhey   REVA oroikhey   rare=lone_h reva==it=False
+      f102v2.17#5  ZL ckhhy      IT shkeey     REVA ckhhy      rare=lone_h reva==it=False
+      f102v2.19#3  ZL eoikhy     IT cheos      REVA eoikhy     rare=lone_h reva==it=False
+      f103r.11#11  ZL daikhyky   IT key        REVA daikhyky   rare=lone_h reva==it=False
+      f103r.35#0   ZL qokecar    IT qokeear    REVA qokecar    rare=bare_c reva==it=False
+      f103v.41#10  ZL ithy       IT lchdy      REVA ithy       rare=lone_h reva==it=False
+      f104r.5#6    ZL chedaiphy  IT chedacphy  REVA chedaiphy  rare=lone_h reva==it=False
+      f104v.11#1   ZL qocthhy    IT qocthey    REVA qocthhy    rare=lone_h reva==it=False
+      f104v.14#0   ZL ytohedy    IT ytchedy    REVA ytohedy    rare=lone_h reva==it=False
+
+wrote data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity_results.json

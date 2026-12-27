@@ -1,0 +1,54 @@
+=== W6 red-team: independent recomputation of I679 (seam across drawing) and I685 (run of e at line end) ===
+sources: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+pre-registered: PERM_DRAWS=2000 DEAL_DRAWS=400 SEED=20261227
+prediction seam: B inside > +15 pp p<0.01; B across < +8 pp p>0.05; A inside > +2 pp p<0.05; A across |pp|<5 p>0.05
+prediction run-e: B line end about half of same-length expectation, z < -5; null control |z|<3; plant z < -8
+run-of-e regex: e+(dy|y)$
+
+=== CONTROLS (before manuscript numbers) ===
+seam plant INSIDE (seam 0.33 vs 0.06): n=4000 pp=+28.0 z=+21.5 p_pos=0.0005 MI=0.0819 -> PASS (detected)
+seam null plant INSIDE (no seam, 20 draws x 500 perm): mean pp=-0.09 sd=1.30 flagged p<0.05: 1/20 -> PASS
+seam null plant ACROSS (no seam): n=4000 pp=+0.3 p_pos=0.545 -> PASS (not flagged)
+
+=== READ: remotefox (words=34500, breaks A=522 B=220) ===
+  seam B inside: n=20481 P(q|y)= 32.3% P(q|not y)=  7.5% pp= +24.9 MI=0.0748 bits null_sd=0.53 z=+45.6 p_pos=0.0005
+  seam B across: n=  220 P(q|y)=  8.5% P(q|not y)=  5.9% pp=  +2.6 MI=0.0018 bits null_sd=3.24 z= +0.5 p_pos=0.4233
+  run-e B: line ends n=1950 (excluded 16) obs=11.0% expected same-page same-length=25.1 +- 0.9 z=-16.6
+    null control (line ends drawn from same pool, 50 draws): mean z=-0.16, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=115): z=-23.5 vs real z=-16.6 -> PASS (more negative)
+  seam A inside: n= 9242 P(q|y)= 15.6% P(q|not y)=  7.1% pp=  +8.5 MI=0.0118 bits null_sd=0.64 z=+12.8 p_pos=0.0005
+  seam A across: n=  522 P(q|y)=  1.9% P(q|not y)=  1.3% pp=  +0.6 MI=0.0004 bits null_sd=1.00 z= +0.8 p_pos=0.3603
+  run-e A: line ends n=1241 (excluded 27) obs=2.4% expected same-page same-length=9.2 +- 0.8 z=-8.9
+    null control (line ends drawn from same pool, 50 draws): mean z=+0.00, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=14): z=-10.3 vs real z=-8.9 -> PASS (more negative)
+
+=== READ: zl (words=34525, breaks A=522 B=220) ===
+  seam B inside: n=20490 P(q|y)= 32.3% P(q|not y)=  7.5% pp= +24.9 MI=0.0748 bits null_sd=0.53 z=+45.1 p_pos=0.0005
+  seam B across: n=  220 P(q|y)=  8.5% P(q|not y)=  5.9% pp=  +2.6 MI=0.0018 bits null_sd=3.24 z= +0.5 p_pos=0.4233
+  run-e B: line ends n=1950 (excluded 16) obs=11.0% expected same-page same-length=25.0 +- 0.9 z=-16.4
+    null control (line ends drawn from same pool, 50 draws): mean z=-0.01, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=115): z=-23.3 vs real z=-16.4 -> PASS (more negative)
+  seam A inside: n= 9258 P(q|y)= 15.6% P(q|not y)=  7.1% pp=  +8.5 MI=0.0119 bits null_sd=0.64 z=+12.9 p_pos=0.0005
+  seam A across: n=  522 P(q|y)=  1.9% P(q|not y)=  1.3% pp=  +0.6 MI=0.0004 bits null_sd=1.00 z= +0.8 p_pos=0.3603
+  run-e A: line ends n=1243 (excluded 27) obs=2.3% expected same-page same-length=9.2 +- 0.7 z=-9.8
+    null control (line ends drawn from same pool, 50 draws): mean z=-0.04, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=13): z=-11.2 vs real z=-9.8 -> PASS (more negative)
+
+=== READ: it (words=33956, breaks A=556 B=213) ===
+  seam B inside: n=20144 P(q|y)= 32.5% P(q|not y)=  7.7% pp= +24.8 MI=0.0740 bits null_sd=0.55 z=+43.6 p_pos=0.0005
+  seam B across: n=  213 P(q|y)=  9.4% P(q|not y)=  7.3% pp=  +2.1 MI=0.0010 bits null_sd=3.32 z= +0.2 p_pos=0.5277
+  run-e B: line ends n=1938 (excluded 10) obs=10.8% expected same-page same-length=24.6 +- 0.9 z=-15.7
+    null control (line ends drawn from same pool, 50 draws): mean z=-0.20, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=113): z=-22.3 vs real z=-15.7 -> PASS (more negative)
+  seam A inside: n= 9020 P(q|y)= 15.6% P(q|not y)=  7.4% pp=  +8.3 MI=0.0111 bits null_sd=0.65 z=+12.3 p_pos=0.0005
+  seam A across: n=  556 P(q|y)=  1.8% P(q|not y)=  1.8% pp=  -0.0 MI=0.0000 bits null_sd=1.09 z= +0.1 p_pos=0.5882
+  run-e A: line ends n=1217 (excluded 31) obs=2.1% expected same-page same-length=8.4 +- 0.7 z=-9.1
+    null control (line ends drawn from same pool, 50 draws): mean z=+0.13, |z|>3: 0/50 -> PASS
+    positive plant (half run-of-e line ends replaced, changed=12): z=-10.5 vs real z=-9.1 -> PASS (more negative)
+
+rs_hook sensitivity: (written,before) sequence identical under RS_HOOK: True (n=35075); measure uses fixed EVA signs y, q, e, d, so rs_hook cannot change it.
+
+=== VERDICT AGAINST PRE-REGISTERED PREDICTIONS ===
+remotefox: seam B inside +24.9 pp (p=0.0005) across +2.6 pp (p=0.423) -> HOLDS; A inside +8.5 pp (p=0.0005) across +0.6 pp (p=0.360) -> HOLDS; run-e B obs 11.0% vs 25.1% z=-16.6 -> HOLDS
+zl       : seam B inside +24.9 pp (p=0.0005) across +2.6 pp (p=0.423) -> HOLDS; A inside +8.5 pp (p=0.0005) across +0.6 pp (p=0.360) -> HOLDS; run-e B obs 11.0% vs 25.0% z=-16.4 -> HOLDS
+it       : seam B inside +24.8 pp (p=0.0005) across +2.1 pp (p=0.528) -> HOLDS; A inside +8.3 pp (p=0.0005) across -0.0 pp (p=0.588) -> HOLDS; run-e B obs 10.8% vs 24.6% z=-15.7 -> HOLDS

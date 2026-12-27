@@ -1,0 +1,45 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+
+PREREGISTRATION (frozen in this script before the final run):
+  brick: W2.PATKA.C1.R1 (independent replication of W2.PATKA.C1 / 2026-12-27_patka_rs_stratified)
+  fresh seeds=(20261229, 20261230, 20261231) draws=2000 control_draws=500 plant_eps=0.1 plant_seed=20261241
+  random-foot negative seeds=(201, 202, 203)
+  universe: sources.words(hands='123'), first reading, unit o followed by r or s
+  methods: own count-based MI + random-key within-stratum permutation; stratified G and
+           chi-square per stratum (sum over variable strata); conditional MI; exact
+           conditional (fixed-effects) logistic for hand with skeleton strata
+  gate: positive plants (page, hand) detected by MI-WSP and G (z>=3, p<=0.01);
+        composition-only plants (before, skeleton) null (p>0.01) on cross targets;
+        random-foot negatives null (p>0.01) on the 4 primary MI-WSP and G tests.
+  verdict: YES if gate passes, observed MIs match to 4 decimals, primary z within 5%,
+           and G/chi-square, conditional MI, per-hand, leave-out and conditional
+           logistic agree in sign and significance; else partly/no.
+  source: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+
+universe: N=2701 (r=2371, s=330) pages=188 hands=['1', '2', '3'] skeletons=675 stem_e=647 before=30
+
+==============================================================================
+CONTROLS (run before any manuscript statistic is scored)
+==============================================================================
+  [PASS] plant_page     WSP(before,page) mi z +103.62 p 0.0020 | G z  +41.21 p 0.0020
+  [PASS] plant_page     WSP(skeleton,page) mi z  +68.03 p 0.0020 | G z  +20.50 p 0.0020
+  [PASS] plant_hand     WSP(before,hand) mi z +137.11 p 0.0020 | G z +158.10 p 0.0020
+  [PASS] plant_hand     WSP(skeleton,hand) mi z  +64.38 p 0.0020 | G z  +61.48 p 0.0020
+  [PASS] plant_before   WSP(skeleton,page) mi z   -0.47 p 0.6846 | G z   -0.85 p 0.8004 (expect null)
+  [PASS] plant_before   WSP(skeleton,hand) mi z   -0.68 p 0.7006 | G z   -0.86 p 0.7944 (expect null)
+  [PASS] plant_skeleton WSP(before,page) mi z   -1.68 p 0.9521 | G z   +1.17 p 0.1218 (expect null)
+  [FAIL] plant_skeleton WSP(before,hand) mi z   +1.60 p 0.0619 | G z   +3.75 p 0.0020 (expect null)
+  [PASS] random_201 WSP(before,page) mi z   +1.84 p 0.0339 | G z   +1.01 p 0.1617 (expect null)
+  [PASS] random_201 WSP(before,hand) mi z   +1.28 p 0.1078 | G z   -1.39 p 0.9202 (expect null)
+  [PASS] random_201 WSP(skeleton,page) mi z   +2.20 p 0.0240 | G z   -0.19 p 0.5788 (expect null)
+  [PASS] random_201 WSP(skeleton,hand) mi z   +1.91 p 0.0579 | G z   +0.15 p 0.4251 (expect null)
+  [PASS] random_202 WSP(before,page) mi z   -1.35 p 0.9182 | G z   -1.66 p 0.9501 (expect null)
+  [PASS] random_202 WSP(before,hand) mi z   +1.06 p 0.1297 | G z   -1.21 p 0.8902 (expect null)
+  [PASS] random_202 WSP(skeleton,page) mi z   -1.19 p 0.8802 | G z   -0.02 p 0.5090 (expect null)
+  [PASS] random_202 WSP(skeleton,hand) mi z   +1.25 p 0.1118 | G z   -1.29 p 0.9042 (expect null)
+  [FAIL] random_203 WSP(before,page) mi z   +1.63 p 0.0619 | G z   +2.66 p 0.0060 (expect null)
+  [PASS] random_203 WSP(before,hand) mi z   +2.10 p 0.0419 | G z   +0.78 p 0.2136 (expect null)
+  [PASS] random_203 WSP(skeleton,page) mi z   +1.55 p 0.0758 | G z   +2.30 p 0.0240 (expect null)
+  [PASS] random_203 WSP(skeleton,hand) mi z   +1.33 p 0.1058 | G z   -0.56 p 0.7186 (expect null)
+CONTROL GATE: FAIL (38/40 checks passed)
+VERDICT: control failed (void). No manuscript verdict.

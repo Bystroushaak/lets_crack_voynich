@@ -1,0 +1,160 @@
+W6.REDTEAM.03: independent red-team recomputation of I686 (core at stops) and I681 (bifolio likeness)
+sources: box.sources (REVA default, ZL, IT; kind P); codicology tags from ZL3b-n.txt header lines only
+seed = 20261227; deals = 400; permutations = 1000
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+================================================================================================
+I686: core (gallows or bench) at the stops, independent recomputation
+population: lines >= 4 words, not cut at drawings; 400 deals; null = same-length inside lines
+fact targets (ZL): B last 1966 54.5 z -16.0; first 1933 66.2 z -18.3; last para 447 74.9 z -6.3; before draw 220 56.4 z -2.0; after draw 76.4; last but one 75.0 z -2.6; A last 1268 54.5 z -17.2; A first 71.9 z -5.8; A last para 57.0 z -7.9; A before draw 58.5 z -4.5; A after draw 68.1 z -4.9
+CONTROL GATE I686 (B, ZL; 20 plants, 400 draws each)
+  plant half-core-left-out: mean z -25.1 (range -28.0..-21.3), mean changed share 0.33
+  unmodified same-length deal: mean z +0.2 (range -1.4..+3.1)
+  gate: PASS (require plant mean z < -8, unmodified |z| < 3)
+
+-- reading remotefox, Currier B; inside 18202 words, core 76.9 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1966  54.48  67.0+-0.8   -15.8  66.0+-0.7  -16.3          400/400    54.5/-16.0    -0.02
+  first_of_line         1933  66.17  79.2+-0.7   -19.1  79.0+-0.7  -19.8          400/400    66.2/-18.3    -0.03
+  last_of_paragraph      447  74.94  84.3+-1.4    -6.5  83.4+-1.6   -5.6          400/400     74.9/-6.3    +0.04
+  before_drawing         220  56.36  61.3+-2.3    -2.2  62.0+-2.3   -2.6          397/400     56.4/-2.0    -0.04
+  after_drawing          220  76.36  76.4+-2.1    -0.0  75.9+-2.1   +0.2          209/400          76.4    -0.04
+  last_but_one          1966  75.13  76.9+-0.7    -2.5  76.8+-0.7   -2.3          395/400     75.0/-2.6    +0.13
+  q|cored    last_of_line         n=1071 obs  20.0 vs  21.7+-1.2 z   -1.5 (reach 375/400)
+  q|cored    last_of_paragraph    n= 335 obs   7.2 vs  23.1+-2.1 z   -7.5 (reach 400/400)
+  q|cored    after_drawing        n= 168 obs   9.5 vs  21.5+-2.9 z   -4.1 (reach 400/400)
+  q|cored    first_of_line        n=1279 obs  19.4 vs  26.5+-1.2 z   -5.9 (reach 400/400)
+  e|cored    last_of_line         n=1071 obs  36.1 vs  56.8+-1.3 z  -15.8 (reach 400/400)
+  e|cored    before_drawing       n= 124 obs  32.3 vs  52.9+-4.0 z   -5.1 (reach 400/400)
+  e|cored    last_but_one         n=1477 obs  53.0 vs  58.3+-1.2 z   -4.4 (reach 399/400)
+  e|cored    first_of_line        n=1279 obs  67.9 vs  61.7+-1.3 z   +4.7 (reach 0/400)
+
+-- reading remotefox, Currier A; inside 8124 words, core 73.6 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1268  54.50  71.0+-1.0   -16.7  72.2+-0.9  -18.7          400/400    54.5/-17.2    -0.00
+  first_of_line         1197  71.93  77.0+-1.1    -4.6  78.3+-1.0   -6.8          400/400     71.9/-5.8    +0.03
+  last_of_paragraph      158  56.96  78.1+-2.9    -7.2  78.7+-2.8   -8.1          400/400     57.0/-7.9    -0.04
+  before_drawing         522  58.43  65.4+-1.6    -4.4  66.1+-1.4   -5.6          400/400     58.5/-4.5    -0.07
+  after_drawing          522  68.20  75.1+-1.6    -4.3  76.5+-1.4   -5.7          400/400     68.1/-4.9    +0.10
+  last_but_one          1268  70.43  74.1+-1.1    -3.5  74.0+-0.9   -3.9          400/400             -     +nan
+  q|cored    last_of_line         n= 691 obs   8.7 vs  13.7+-1.2 z   -4.3 (reach 400/400)
+  q|cored    last_of_paragraph    n=  90 obs   5.6 vs  13.1+-3.3 z   -2.3 (reach 400/400)
+  q|cored    after_drawing        n= 356 obs   2.2 vs  12.5+-1.7 z   -6.0 (reach 400/400)
+  q|cored    first_of_line        n= 861 obs  19.2 vs  13.8+-1.1 z   +4.8 (reach 0/400)
+  e|cored    last_of_line         n= 691 obs  20.1 vs  36.1+-1.6 z   -9.7 (reach 400/400)
+  e|cored    before_drawing       n= 305 obs  18.7 vs  32.5+-2.5 z   -5.5 (reach 400/400)
+  e|cored    last_but_one         n= 893 obs  26.9 vs  34.9+-1.6 z   -5.0 (reach 400/400)
+  e|cored    first_of_line        n= 861 obs  28.3 vs  37.4+-1.6 z   -5.5 (reach 400/400)
+
+-- reading zl, Currier B; inside 18211 words, core 76.9 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1966  54.32  66.8+-0.8   -15.7  65.8+-0.7  -16.0          400/400    54.5/-16.0    -0.18
+  first_of_line         1933  66.06  79.2+-0.7   -19.4  78.9+-0.7  -19.9          400/400    66.2/-18.3    -0.14
+  last_of_paragraph      447  74.94  84.3+-1.5    -6.2  83.4+-1.5   -6.0          400/400     74.9/-6.3    +0.04
+  before_drawing         220  56.36  61.3+-2.2    -2.2  62.0+-2.4   -2.5          394/400     56.4/-2.0    -0.04
+  after_drawing          220  76.36  76.4+-2.1    -0.0  75.9+-2.1   +0.2          197/400          76.4    -0.04
+  last_but_one          1966  75.03  76.8+-0.7    -2.5  76.7+-0.7   -2.3          400/400     75.0/-2.6    +0.03
+  q|cored    last_of_line         n=1068 obs  20.0 vs  21.7+-1.2 z   -1.4 (reach 369/400)
+  q|cored    last_of_paragraph    n= 335 obs   7.2 vs  23.1+-2.1 z   -7.5 (reach 400/400)
+  q|cored    after_drawing        n= 168 obs   9.5 vs  21.5+-2.9 z   -4.1 (reach 400/400)
+  q|cored    first_of_line        n=1277 obs  19.3 vs  26.4+-1.2 z   -6.0 (reach 400/400)
+  e|cored    last_of_line         n=1068 obs  36.2 vs  56.8+-1.3 z  -16.2 (reach 400/400)
+  e|cored    before_drawing       n= 124 obs  32.3 vs  52.8+-4.0 z   -5.1 (reach 400/400)
+  e|cored    last_but_one         n=1475 obs  52.8 vs  58.3+-1.3 z   -4.4 (reach 399/400)
+  e|cored    first_of_line        n=1277 obs  67.8 vs  61.6+-1.3 z   +4.6 (reach 0/400)
+
+-- reading zl, Currier A; inside 8142 words, core 73.5 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1270  54.33  70.6+-1.0   -16.4  71.8+-0.9  -19.6          400/400    54.5/-17.2    -0.17
+  first_of_line         1199  72.14  77.2+-1.1    -4.7  78.4+-0.9   -7.2          400/400     71.9/-5.8    +0.24
+  last_of_paragraph      158  56.96  78.0+-3.0    -6.9  78.5+-2.6   -8.6          400/400     57.0/-7.9    -0.04
+  before_drawing         522  58.24  65.2+-1.7    -4.2  66.0+-1.4   -5.4          400/400     58.5/-4.5    -0.26
+  after_drawing          522  68.20  75.0+-1.6    -4.4  76.4+-1.3   -6.3          400/400     68.1/-4.9    +0.10
+  last_but_one          1270  70.31  74.1+-1.0    -3.8  74.0+-0.9   -4.0          400/400             -     +nan
+  q|cored    last_of_line         n= 690 obs   8.7 vs  13.7+-1.2 z   -4.2 (reach 400/400)
+  q|cored    last_of_paragraph    n=  90 obs   5.6 vs  13.0+-3.3 z   -2.2 (reach 400/400)
+  q|cored    after_drawing        n= 356 obs   2.2 vs  12.5+-1.7 z   -6.0 (reach 400/400)
+  q|cored    first_of_line        n= 865 obs  19.2 vs  13.8+-1.1 z   +5.1 (reach 0/400)
+  e|cored    last_of_line         n= 690 obs  19.9 vs  36.2+-1.7 z   -9.7 (reach 400/400)
+  e|cored    before_drawing       n= 304 obs  19.1 vs  32.6+-2.5 z   -5.4 (reach 400/400)
+  e|cored    last_but_one         n= 893 obs  27.3 vs  35.0+-1.6 z   -4.9 (reach 400/400)
+  e|cored    first_of_line        n= 865 obs  28.2 vs  37.5+-1.6 z   -5.8 (reach 400/400)
+
+-- reading it, Currier B; inside 17875 words, core 78.2 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1948  53.39  65.4+-0.8   -15.0  64.8+-0.7  -16.0          400/400    54.5/-16.0    -1.11
+  first_of_line         1914  67.97  80.9+-0.7   -18.5  81.1+-0.7  -18.9          400/400    66.2/-18.3    +1.77
+  last_of_paragraph      457  74.18  83.1+-1.5    -6.0  82.1+-1.5   -5.6          400/400     74.9/-6.3    -0.72
+  before_drawing         213  55.87  60.7+-2.5    -1.9  60.9+-2.4   -2.1          391/400     56.4/-2.0    -0.53
+  after_drawing          213  76.06  79.1+-2.2    -1.4  78.1+-2.2   -1.0          379/400          76.4    -0.34
+  last_but_one          1948  76.28  77.6+-0.7    -1.8  77.7+-0.7   -2.0          388/400     75.0/-2.6    +1.28
+  q|cored    last_of_line         n=1040 obs  20.3 vs  21.1+-1.2 z   -0.7 (reach 306/400)
+  q|cored    last_of_paragraph    n= 339 obs   6.5 vs  23.2+-2.3 z   -7.2 (reach 400/400)
+  q|cored    after_drawing        n= 162 obs  11.1 vs  22.9+-3.1 z   -3.8 (reach 400/400)
+  q|cored    first_of_line        n=1301 obs  19.4 vs  26.5+-1.2 z   -6.1 (reach 400/400)
+  e|cored    last_of_line         n=1040 obs  35.2 vs  55.6+-1.4 z  -14.4 (reach 400/400)
+  e|cored    before_drawing       n= 119 obs  31.1 vs  51.4+-4.3 z   -4.7 (reach 400/400)
+  e|cored    last_but_one         n=1486 obs  51.3 vs  57.6+-1.2 z   -5.4 (reach 400/400)
+  e|cored    first_of_line        n=1301 obs  68.9 vs  61.5+-1.3 z   +5.6 (reach 0/400)
+
+-- reading it, Currier A; inside 7932 words, core 75.1 %
+  place                    n    obs   same-length       z same-page+len       z reach/400       target delta_pp
+  last_of_line          1248  53.53  69.7+-1.0   -15.9  70.8+-1.0  -16.5          400/400    54.5/-17.2    -0.97
+  first_of_line         1187  72.87  77.8+-1.1    -4.4  79.0+-0.9   -7.0          400/400     71.9/-5.8    +0.97
+  last_of_paragraph      174  58.05  77.9+-2.6    -7.5  79.0+-2.5   -8.7          400/400     57.0/-7.9    +1.05
+  before_drawing         556  58.45  64.7+-1.5    -4.1  65.3+-1.3   -5.2          400/400     58.5/-4.5    -0.05
+  after_drawing          556  68.88  75.2+-1.6    -4.1  76.1+-1.4   -5.2          400/400     68.1/-4.9    +0.78
+  last_but_one          1248  70.99  75.0+-1.0    -4.1  75.0+-1.0   -3.9          400/400             -     +nan
+  q|cored    last_of_line         n= 668 obs   8.8 vs  13.4+-1.2 z   -3.7 (reach 400/400)
+  q|cored    last_of_paragraph    n= 101 obs   5.9 vs  14.5+-3.3 z   -2.6 (reach 400/400)
+  q|cored    after_drawing        n= 383 obs   2.3 vs  12.4+-1.6 z   -6.2 (reach 400/400)
+  q|cored    first_of_line        n= 865 obs  19.4 vs  13.9+-1.2 z   +4.8 (reach 0/400)
+  e|cored    last_of_line         n= 668 obs  18.7 vs  36.0+-1.6 z  -10.6 (reach 400/400)
+  e|cored    before_drawing       n= 325 obs  23.4 vs  32.7+-2.3 z   -4.1 (reach 400/400)
+  e|cored    last_but_one         n= 886 obs  28.4 vs  35.3+-1.6 z   -4.4 (reach 400/400)
+  e|cored    first_of_line        n= 865 obs  28.9 vs  37.7+-1.6 z   -5.4 (reach 400/400)
+
+================================================================================================
+I681: leaf and bifolio likeness of 10 page knobs, independent recomputation
+fact targets: d +0.21 (B ZL) / +0.23 (B IT) / +0.20 (A); leaf +0.335 vs facing +0.128 (B ZL); 1000 permutations
+
+CONTROL GATE I681 (synthetic page vectors on the real B codicology; 3 reps, 300 perms)
+  no bifolio (section+leaf+noise)        d -0.047 [-0.095,+0.024] p_bif 0.394; leaf gap +0.373 p_leaf 0.006
+      reps: d -0.070 p 0.385 | gap +0.232 p 0.010; d -0.095 p 0.724 | gap +0.455 p 0.003; d +0.024 p 0.073 | gap +0.432 p 0.003
+      strict gate failed on rep(s): [1, 2]
+  bifolio plant (bifolio+leaf+noise)     d +0.665 [+0.629,+0.700] p_bif 0.003; leaf gap +0.591 p_leaf 0.003
+      reps: d +0.665 p 0.003 | gap +0.510 p 0.003; d +0.629 p 0.003 | gap +0.609 p 0.003; d +0.700 p 0.003 | gap +0.653 p 0.003
+  leaf plant (section+leaf+noise)        d -0.113 [-0.125,-0.103] p_bif 0.493; leaf gap +0.871 p_leaf 0.003
+      reps: d -0.110 p 0.601 | gap +0.852 p 0.003; d -0.125 p 0.445 | gap +0.959 p 0.003; d -0.103 p 0.432 | gap +0.803 p 0.003
+  gate: FAIL
+
+  corpus                 pages    leaf  facing     gap  p_leaf   d_bif   p_bif     n_bif    d_MT    p_MT
+  zl B                      83  +0.335  +0.128  +0.207  0.0260  +0.212  0.0160 68/343    +0.254  0.0509   (n leaf/fac 33/25)
+    (fresh seed)                                        0.0370          0.0180                    0.0519
+  zl A                     114  +0.212  +0.127  +0.085  0.1489  +0.197  0.0010 105/372      +nan     nan   (n leaf/fac 53/41)
+    (fresh seed)                                        0.1419          0.0010                       nan
+  it B                      82  +0.317  +0.103  +0.214  0.0140  +0.229  0.0080 67/343    +0.254  0.0390   (n leaf/fac 33/25)
+    (fresh seed)                                        0.0350          0.0060                    0.0470
+  it A                     114  +0.200  +0.113  +0.087  0.1389  +0.196  0.0010 105/372      +nan     nan   (n leaf/fac 53/41)
+    (fresh seed)                                        0.1349          0.0010                       nan
+
+================================================================================================
+SUMMARY
+  CONTROL GATE I686: PASS
+  CONTROL GATE I681: FAIL
+  I686 zl B last_of_line       obs  54.3 (fact 54.5, delta -0.18 pp) z  -15.7 (fact -16.0) share_tol OK z OK
+  I686 zl B first_of_line      obs  66.1 (fact 66.2, delta -0.14 pp) z  -19.4 (fact -18.3) share_tol OK z OK
+  I686 zl B last_of_paragraph  obs  74.9 (fact 74.9, delta +0.04 pp) z   -6.2 (fact -6.3) share_tol OK z OK
+  I686 zl A last_of_line       obs  54.3 (fact 54.5, delta -0.17 pp) z  -16.4 (fact -17.2) share_tol OK z OK
+  I686 it B last_of_line       obs  53.4 (fact 54.5, delta -1.11 pp) z  -15.0 (fact -16.0) share_tol FAIL z OK
+  I686 it B first_of_line      obs  68.0 (fact 66.2, delta +1.77 pp) z  -18.5 (fact -18.3) share_tol FAIL z OK
+  I686 it B last_of_paragraph  obs  74.2 (fact 74.9, delta -0.72 pp) z   -6.0 (fact -6.3) share_tol OK z OK
+  I686 it A last_of_line       obs  53.5 (fact 54.5, delta -0.97 pp) z  -15.9 (fact -17.2) share_tol OK z OK
+  I681:
+    zl B: d +0.212 (p 0.0160), leaf gap +0.207 (p 0.0260) -> holds
+    zl A: d +0.197 (p 0.0010), leaf gap +0.085 (p 0.1489) -> weak/changed
+    it B: d +0.229 (p 0.0080), leaf gap +0.214 (p 0.0140) -> holds
+    it A: d +0.196 (p 0.0010), leaf gap +0.087 (p 0.1389) -> weak/changed
+  I681 verdict: weak or control failed
+  I686 strict-rule checks: gate PASS, z<=-4 8/8, share tolerance 6/8
+  I686 verdict: hypothesis direction+z holds; strict share tolerance or gate failed -> partly

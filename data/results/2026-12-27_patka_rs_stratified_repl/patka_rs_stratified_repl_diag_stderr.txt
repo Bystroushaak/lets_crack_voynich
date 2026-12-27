@@ -1,0 +1,3 @@
+<frozen site>:84: RuntimeWarning: Unexpected value in sys.prefix, expected /workspace/chats/cbfa9223b8dadd6ff9f9af39/lets_crack_voynich/.venv, got /workspace/chats/cbfa9223b8dadd6ff9f9af39/lets_crack_voynich/data/../.venv
+<frozen site>:84: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /workspace/chats/cbfa9223b8dadd6ff9f9af39/lets_crack_voynich/.venv, got /workspace/chats/cbfa9223b8dadd6ff9f9af39/lets_crack_voynich/data/../.venv
+runtime 17.9 s

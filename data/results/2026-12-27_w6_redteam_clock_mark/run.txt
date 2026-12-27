@@ -1,0 +1,71 @@
+====================================================================================================
+W6.REDTEAM.02  independent replication of I680 (gallows clock) and I684 (extra sign at line start)
+Preregistration: frozen before this run (voynich-ledger/logs/W6.REDTEAM.02/prereg_v2.json)
+====================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e1 ...
+
+====================================================================================================
+I680  within-line gallows clock, Currier B, interior k/t words (lines >= 4 words, >= 2 gallows words)
+Definition: gallows = k/t/p/f; y_t = t vs k; y_ee = 'ee' in word; n_gal / n_oth = earlier words with /
+without a gallows; within-line fixed-effects OLS; beta in percentage points; z classical (df n-G-2).
+====================================================================================================
+  remotefox lines=2409 recs= 8724 G=2081 | t: bG +2.75 (z +7.0, cluster +6.2) bO +0.71 (z +1.2) | ee: bG -2.76 (z -7.9, cluster -7.5) bO +1.13 (z +2.1)
+  zl        lines=2409 recs= 8724 G=2080 | t: bG +2.76 (z +7.0, cluster +6.2) bO +0.67 (z +1.1) | ee: bG -2.76 (z -7.9, cluster -7.5) bO +1.14 (z +2.1)
+  it        lines=2402 recs= 8779 G=2086 | t: bG +2.73 (z +7.1, cluster +6.3) bO +0.98 (z +1.6) | ee: bG -2.71 (z -8.0, cluster -7.5) bO +1.33 (z +2.4)
+  manuscript seam gap (q|prev -y minus q|prev not -y), REVA B lines: +24.52 pp
+  fact row I680: ZL t +2.84 (z+7.3) / +0.76; ee -2.79 (z-8.8) / +1.08; IT +2.75 (z+7.1) / +1.08; -2.74 / +1.18
+  lab m62:       ZL t +2.80 / +0.67; ee -2.81 / +1.21; IT +2.73 / +0.98; -2.71 / +1.33
+
+-- I680 controls (run before the manuscript verdict)
+  CUMUL plant (20): t bG +5.05 (z +6.8), bO_t -0.23; ee bG -4.71 (z -7.5), bO_ee -0.15
+    -> CUMUL pass: True (need bG_t >= +1.5, z >= 3; bG_ee <= -1.5, z <= -3; bO_t <= +1.5)
+  POS plant (20): t bG +4.84, bO +5.12, bO/bG 1.06; ee bG -3.12, bO -2.66 -> pass: True
+  SHUFFLE null (100, within-line order): mean|bG_t| 0.38, mean|bG_ee| 0.28, share |z|>=3 1.00% -> pass: True (need <=1.0, <=1.0, <=20%)
+  CHAIN null (500, one-step word chain, line lengths held): bG_t mean +1.14 sd 0.48 (mean z +2.6; share z>=3 36.0%) | bG_ee mean -1.70 sd 0.42 (mean z -4.4)
+    chain seam gap mean +23.19 pp vs manuscript +24.52 pp (need within +-5 pp)
+    observed REVA bG_t +2.75: chain draws >= obs 0/500 -> p_upper 0.0020; observed bG_ee -2.76: draws <= obs 1/500 -> p_lower 0.0040
+    -> CHAIN pass: True (need mean chain bG_t <= +1.5, p_t <= 0.01, p_e <= 0.01, seam gap within +-5 pp)
+  CONTROL GATE I680: PASS
+  numeric agreement flags: ZL tG vs fact=ok, ZL tGz vs fact=ok, ZL eG vs fact=ok, ZL eGz vs fact=ok, IT tG vs fact=ok, IT eG vs fact=ok, ZL vs lab tG=ok, ZL vs lab eG=ok, IT vs lab tG=ok, IT vs lab eG=ok
+  VERDICT I680: holds (reproduced)
+
+====================================================================================================
+I684  extra sign at a line start when the base would start like the line above (starts.tsv, ZL only)
+clash = body line whose base-first token equals the visible first sign of the line above;
+null = mark flag dealt among lines with the same base-first sign (500 deals, seed 20261227).
+====================================================================================================
+  A LENIENT cut=letter: lines=1294 paras=232 pairs=1062 clashes= 92 marked= 73 exp=47.4+-4.1 z=+6.21 reach=0/500 byhand={'1': (88, 71), '3': (4, 2)}
+  A LENIENT cut=e14   : lines=1294 paras=232 pairs=1062 clashes= 92 marked= 73 exp=47.3+-4.1 z=+6.20 reach=0/500 byhand={'1': (88, 71), '3': (4, 2)}
+  A STRICT  cut=letter: lines=1095 paras=205 pairs= 890 clashes= 80 marked= 61 exp=40.9+-3.9 z=+5.22 reach=0/500 byhand={'1': (76, 59), '3': (4, 2)}
+  A STRICT  cut=e14   : lines=1095 paras=205 pairs= 890 clashes= 80 marked= 61 exp=40.8+-3.9 z=+5.21 reach=0/500 byhand={'1': (76, 59), '3': (4, 2)}
+  B LENIENT cut=letter: lines=1915 paras=413 pairs=1502 clashes= 92 marked= 40 exp=33.5+-3.8 z=+1.72 reach=28/500 byhand={'2': (46, 19), '5': (1, 1), '4': (1, 1), '3': (43, 19), '-': (1, 0)}
+  B LENIENT cut=e14   : lines=1915 paras=413 pairs=1502 clashes= 93 marked= 40 exp=33.6+-3.8 z=+1.71 reach=28/500 byhand={'2': (46, 19), '5': (1, 1), '4': (1, 1), '3': (44, 19), '-': (1, 0)}
+  B STRICT  cut=letter: lines=1828 paras=399 pairs=1429 clashes= 88 marked= 38 exp=31.6+-3.7 z=+1.74 reach=27/500 byhand={'2': (43, 17), '5': (1, 1), '4': (1, 1), '3': (42, 19), '-': (1, 0)}
+  B STRICT  cut=e14   : lines=1828 paras=399 pairs=1429 clashes= 89 marked= 38 exp=31.6+-3.7 z=+1.74 reach=28/500 byhand={'2': (43, 17), '5': (1, 1), '4': (1, 1), '3': (43, 19), '-': (1, 0)}
+  fact row I684: A 1068 lines, 92 clashes, 72 marked, 47.0+-3.9, z +6.5, 0/500; hand1 70/88 vs 45.1 z+6.3;
+                 B 39/90, 35.4+-3.3, z +1.1 (89/500); hand2 18/42, hand3 19/45
+  lab mark_when_needed: A 61/80 vs 41.5+-3.5 z+5.5 (0/300); B 38/88 vs 32.8+-3.3 z+1.6 (27/300)
+  sensitivity (include paragraph first line as body line, lenient, letter cut):
+    A: lines=1513 clashes=98 marked=79 exp=52.7 z=+6.00 reach=0/500
+    B: lines=2446 clashes=105 marked=49 exp=41.0 z=+2.02 reach=15/500
+  secondary null pool diagnostics on LENIENT letter cut (exp, z):
+    A: rank_top=(50.5, +5.77), rank_both=(49.5, +5.74), global=(47.4, +6.07)
+    B: rank_top=(36.4, +1.13), rank_both=(35.8, +1.24), global=(33.5, +1.86)
+
+-- I684 controls (run before the manuscript verdict)
+  A: COLLISION plant 20 texts: mean z +16.51, min +15.10, share z>=3 20/20 -> PASS
+  A: INDEPENDENT plant 30 texts: mean z -0.07, share z>=3 0/30 -> PASS
+  B: COLLISION plant 20 texts: mean z +21.55, min +20.30, share z>=3 20/20 -> PASS
+  B: INDEPENDENT plant 30 texts: mean z +0.22, share z>=3 1/30 -> PASS
+  CONTROL GATE I684: PASS
+  VERDICT I684: A holds; B weak/not (as claimed)
+  exact-number comparison against the fact recount (LENIENT letter cut):
+    A: lines 1294 vs 1068; clashes 92 vs 92; marked 73 vs 72; exp 47.4 vs 47.0; sd 4.1 vs 3.9; z +6.21 vs +6.5; reach 0/500 vs 0/500
+    B: clashes 92 vs 90; marked 40 vs 39; exp 33.5 vs 35.4; sd 3.8 vs 3.3; z +1.72 vs +1.1; reach 28/500 vs 89/500
+  exact-number comparison against lab mark_when_needed (STRICT letter cut):
+    A: clashes 80 vs 80; marked 61 vs 61; exp 40.9 vs 41.5; z +5.22 vs +5.5
+    B: clashes 88 vs 88; marked 38 vs 38; exp 31.6 vs 32.8; z +1.74 vs +1.6
+
+====================================================================================================
+OVERALL W6.REDTEAM.02: I680 reproduced (numeric mismatches flagged); I684 A reproduced, B weak (numeric mismatch vs recount)
+====================================================================================================

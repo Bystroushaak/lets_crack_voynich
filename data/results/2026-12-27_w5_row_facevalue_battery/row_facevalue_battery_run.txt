@@ -1,0 +1,139 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+cell: box.battery stage A only x face-value row-sign reading x 27 MEDIEVAL languages x odd/even held-out folio split
+wheel row drawing (place->text): {0: 'o', 1: 'l', 2: 'd', 3: 'r', 4: 'v', 5: 'x', 6: 'k', 7: 'm', 8: 'f', 9: '@169;v', 10: 't', 11: 's', 12: '@170;', 13: '@171;', 14: 'y', 15: 'e', 16: '@172;'}
+row-sign map (verified against drawn row): o->0, l->1, d->2, r->3, x->5, k->6, m->7, f->8, p->8, t->10, s->11, y->14, e->15
+seeds: selection 20261227, held-out 20261228, noise 20261229, mirror 20261230, chain 20261231
+pre-registered rule: select L* by max z on selection half (trigram, 40 dealt draws); confirm on held-out half iff z_held(L*) >= 3.0 and value > all 40 null draws; plant z >= 5.0 and rank 1 before any manuscript number counts.
+
+reading: 207 pages, 35050 words, read-at-face-value 7099 (20.25 %), 24749 places; the other words are slips
+split: selection half 104 pages 12732 places; held-out half 103 pages 12017 places
+
+=== CONTROLS (before any manuscript verdict) ===
+plant odd  trigram: latin z  +64.02 rank 1 of 27 (start 5 dir 1); PASS
+plant odd  bigram : latin z  +43.52 rank 5 of 27 (start 5 dir 1); FAIL
+plant even trigram: latin z  +60.02 rank 1 of 27 (start 5 dir 1); PASS
+plant even bigram : latin z  +42.05 rank 5 of 27 (start 5 dir 1); FAIL
+noise control (20 uniform-noise readings, 10 dealt draws each, 27 languages):
+    max z over 27 languages per draw: selection half median +2.12 max +4.13 (>=3 in 1/20); held-out half median +2.16 max +3.41 (>=3 in 2/20); PASS (no draw reached z >= 5.0)
+
+=== PRIMARY CELL: 27 MEDIEVAL languages, trigram, odd->even split ===
+
+[selection half (odd pages)] languages=27  max-z language=northitalian z=+37.80
+    northitalian   value    -608.69  null median   -4384.22  z  +37.80  above_all True
+    catalan        value    -437.19  null median   -4195.30  z  +37.39  above_all True
+    italianmed     value    -116.09  null median   -2751.87  z  +34.92  above_all True
+    mhg            value   +2096.99  null median   -2547.04  z  +34.81  above_all True
+    friulian       value   +5107.31  null median   +2537.22  z  +32.72  above_all True
+
+[held-out half (even pages), all 27 languages (unselected scan)] languages=27  max-z language=northitalian z=+44.57
+    northitalian   value    -753.40  null median   -4072.23  z  +44.57  above_all True
+    friulian       value   +4645.63  null median   +2305.13  z  +34.86  above_all True
+    occitan        value    -648.67  null median   -2950.75  z  +33.97  above_all True
+    catalan        value    -721.76  null median   -3992.37  z  +32.68  above_all True
+    mhg            value   +1536.53  null median   -2168.82  z  +32.35  above_all True
+
+  selected on selection half: L* = northitalian (selection z +37.80, selection value -608.69 bits)
+  held-out: value -753.40 bits, null median -4072.23, null max -3940.59, z +44.57, null draws >= value: 0/40, above all: True
+  PRE-REGISTERED VERDICT (primary cell): undecided (control failed)
+  descriptive held-out max z over 27 (unselected): +44.57 (northitalian)
+  held-out languages with z >= 3.0 against dealt: 26/27 (min -1.59, median +19.50); a single-language threshold is not a language test here
+  counterfactual (NOT the verdict): if the plant gate had required only the trigram order (which passed),
+  the pre-registered rule would have printed 'yes' for northitalian (z_held +44.57).
+  It is rejected: the same rule passes for almost every language, so the z is the rigid word interior,
+  not a language signal (see POST-HOC below and the canon warning in 2026-11-24_wordwise_units).
+
+=== POST-HOC (not pre-registered, exploratory) ===
+held-out vs inside null (20 draws): languages z>=3: 25/27, min -4.99, median +16.58, max +53.53 (northitalian), latin z +26.06, L* z +53.53
+held-out vs words  null (20 draws): languages z>=3: 5/27, min -2.38, median +1.59, max +6.59 (francoitalian), latin z -1.97, L* z +5.28
+  reading of the diagnostics: against dealt or inside nulls most languages beat the null (26/27 and 25/27; word interior order, not language); against the words null 5/27 pass uncorrected and the top language changes (francoitalian).
+  No language is put above a structure-preserving null by this cell.
+
+=== SECONDARY (not the verdict) ===
+bigram 27: selected northitalian (sel z +72.10); held-out z +68.71, value +3217.65 vs null max -1267.06; held-out max z +68.71
+trigram 75: selected tibetan (sel z +47.13); held-out z +52.45, value -671.03 vs null max -8158.99; held-out max z +52.45 (tibetan)
+mirror split (even->odd) 27: selected northitalian (sel z +45.56); held-out z +37.37, value -608.69 vs null max -4137.38; held-out max z +37.37
+chain null on held-out for L*=northitalian: value -753.40, null median -2865.45, null max -2574.68, z +24.12
+reading ZL: pages 207, read 7112/35075 (20.28 %), 24774 places; selected northitalian (sel z +47.42); held-out z +58.06, value -765.23 vs null max -3846.05; held-out max z +58.06
+reading IT: pages 206, read 6651/34491 (19.28 %), 24767 places; selected northitalian (sel z +42.97); held-out z +41.11, value -1011.92 vs null max -4427.47; held-out max z +56.45
+reading RS_HOOK_strict: pages 207, read 5207/35050 (14.86 %), 19365 places; selected northitalian (sel z +50.39); held-out z +36.44, value +446.01 vs null max -2418.09; held-out max z +36.44
+
+=== SUMMARY ===
+{
+  "cell": "stage A x face-value row-sign reading x 27 MEDIEVAL x odd/even held-out folio split",
+  "controls_ok": false,
+  "plant_ok": false,
+  "noise_ok": true,
+  "plant_rows": {
+    "odd/trigram": {
+      "latin_z": 64.02,
+      "rank": 1,
+      "ok": true
+    },
+    "odd/bigram": {
+      "latin_z": 43.52,
+      "rank": 5,
+      "ok": false
+    },
+    "even/trigram": {
+      "latin_z": 60.02,
+      "rank": 1,
+      "ok": true
+    },
+    "even/bigram": {
+      "latin_z": 42.05,
+      "rank": 5,
+      "ok": false
+    }
+  },
+  "noise_max_z": {
+    "selection_median": 2.12,
+    "selection_max": 4.13,
+    "held_median": 2.16,
+    "held_max": 3.41
+  },
+  "reading": {
+    "pages": 207,
+    "words": 35050,
+    "read_words": 7099,
+    "places": 24749,
+    "share": 0.2025
+  },
+  "selection": {
+    "language": "northitalian",
+    "z": 37.8
+  },
+  "held_out": {
+    "language": "northitalian",
+    "z": 44.57,
+    "value_bits": -753.4,
+    "null_median": -4072.23,
+    "null_max": -3940.59,
+    "null_draws_ge_value": 0,
+    "above_all": true
+  },
+  "held_out_max_z_27": 44.57,
+  "held_out_languages_z_ge_3_dealt": 26,
+  "posthoc_not_preregistered": {
+    "inside": {
+      "languages_z_ge_3": 25,
+      "min": -4.99,
+      "median": 16.58,
+      "max": 53.53,
+      "top": "northitalian",
+      "latin_z": 26.06,
+      "Lstar_z": 53.53
+    },
+    "words": {
+      "languages_z_ge_3": 5,
+      "min": -2.38,
+      "median": 1.59,
+      "max": 6.59,
+      "top": "francoitalian",
+      "latin_z": -1.97,
+      "Lstar_z": 5.28
+    }
+  },
+  "verdict": "undecided (control failed)",
+  "seconds": 71.5,
+  "script_sha256": "db3caac23f943a6ddfabbeb59655061e59397f228f387bc682e336ba0d9cabf3"
+}

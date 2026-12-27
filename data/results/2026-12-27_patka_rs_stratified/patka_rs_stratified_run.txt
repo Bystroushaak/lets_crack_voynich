@@ -1,0 +1,189 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+
+PREREGISTRATION (frozen in this script before the final run):
+  brick: W2.PATKA.C1 (challenger to 2026-12-27_patka_rs_foot)
+  seed=20261228 draws=2000 plant_eps=0.1 random_negative_seeds=(101, 102, 103)
+  universe: sources.words(hands='123'), first reading, unit o followed by r or s
+  primary test: WSP(stratum, target) = MI(foot; target) vs foot permuted within stratum
+    strata: before (unit before o, or START), skeleton (word reading with foot -> F),
+            stem_e (skeleton with e-runs collapsed to one e)
+  secondary test: conditional MI I(foot; target | stratum) vs the same permutation null
+  gate: positive plants detected (p<=0.01, z>=3); composition-only plants null;
+        random-foot primary WSP tests null (p>0.01). Gate printed before manuscript.
+  verdict rule: control failed -> void; else channel survives S if p<=0.01 & z>=3;
+                this is EXPLORATORY (not blind) - reported as exploratory, not a
+                confirmatory yes.
+  source: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+
+universe: N=2701 occurrences (r=2371, s=330); pages=188 hands=['1', '2', '3'] skeletons=675 stem_e=647 before=30
+
+==============================================================================
+CONTROLS (run before any manuscript statistic is scored)
+==============================================================================
+
+Positive plant_page (foot set by alternating sorted pages, eps=0.10):
+  WSP(before,page)                   obs 0.5622 bits | null 0.0539 +- 0.0057 | excess +0.5083 | z +88.56 | p 0.0005
+    [plant_page:WSP(before,page)] PASS (positive=True)
+  WSP(skeleton,page)                 obs 0.5622 bits | null 0.0816 +- 0.0074 | excess +0.4806 | z +64.84 | p 0.0005
+    [plant_page:WSP(skeleton,page)] PASS (positive=True)
+  cond(page|before)                  obs 0.7498 bits | null 0.3977 +- 0.0094 | excess +0.3521 | z +37.60 | p 0.0020
+    [plant_page:cond(page|before)] PASS (positive=True)
+  cond(page|skeleton)                obs 0.6666 bits | null 0.5285 +- 0.0070 | excess +0.1382 | z +19.72 | p 0.0020
+    [plant_page:cond(page|skeleton)] PASS (positive=True)
+
+Positive plant_hand (foot set by alternating sorted hands, eps=0.10):
+  WSP(before,hand)                   obs 0.3969 bits | null 0.0108 +- 0.0028 | excess +0.3861 | z +137.07 | p 0.0005
+    [plant_hand:WSP(before,hand)] PASS (positive=True)
+  WSP(skeleton,hand)                 obs 0.3969 bits | null 0.0516 +- 0.0057 | excess +0.3452 | z +60.06 | p 0.0005
+    [plant_hand:WSP(skeleton,hand)] PASS (positive=True)
+  cond(hand|before)                  obs 0.3552 bits | null 0.0132 +- 0.0025 | excess +0.3420 | z +136.32 | p 0.0020
+    [plant_hand:cond(hand|before)] PASS (positive=True)
+  cond(hand|skeleton)                obs 0.2917 bits | null 0.0640 +- 0.0043 | excess +0.2277 | z +53.18 | p 0.0020
+    [plant_hand:cond(hand|skeleton)] PASS (positive=True)
+
+Negative composition-only plant_before (foot set by `before` only, eps=0.10):
+  WSP(before,page)                   obs 0.0634 bits | null 0.0599 +- 0.0046 | excess +0.0035 | z  +0.75 | p 0.2194
+    [plant_before:WSP(before,page)] PASS (positive=False)
+  WSP(skeleton,page)                 obs 0.0634 bits | null 0.0586 +- 0.0042 | excess +0.0048 | z  +1.14 | p 0.1254
+    [plant_before:WSP(skeleton,page)] PASS (positive=False)
+  cond(page|before)                  obs 0.2402 bits | null 0.2289 +- 0.0072 | excess +0.0113 | z  +1.56 | p 0.0619
+    [plant_before:cond(page|before)] PASS (positive=False)
+  cond(page|skeleton)                obs 0.2483 bits | null 0.2420 +- 0.0055 | excess +0.0063 | z  +1.13 | p 0.1317
+    [plant_before:cond(page|skeleton)] PASS (positive=False)
+
+Negative composition-only plant_skeleton (foot set by `skeleton` only, eps=0.10):
+  WSP(skeleton,page)                 obs 0.0516 bits | null 0.0562 +- 0.0040 | excess -0.0047 | z  -1.18 | p 0.8816
+    [plant_skeleton:WSP(skeleton,page)] PASS (positive=False)
+  cond(page|skeleton)                obs 0.2466 bits | null 0.2451 +- 0.0056 | excess +0.0015 | z  +0.27 | p 0.4112
+    [plant_skeleton:cond(page|skeleton)] PASS (positive=False)
+  WSP(skeleton,hand)                 obs 0.0058 bits | null 0.0072 +- 0.0013 | excess -0.0014 | z  -1.10 | p 0.8631
+    [plant_skeleton:WSP(skeleton,hand)] PASS (positive=False)
+  cond(hand|skeleton)                obs 0.0293 bits | null 0.0311 +- 0.0031 | excess -0.0018 | z  -0.59 | p 0.7026
+    [plant_skeleton:cond(hand|skeleton)] PASS (positive=False)
+
+Random-foot negatives (Bernoulli p=0.85, seeds 101-103):
+  seed 101 WSP(before,page)          obs 0.0588 bits | null 0.0562 +- 0.0051 | excess +0.0026 | z  +0.51 | p 0.3038
+  seed 101 WSP(skeleton,page)        obs 0.0588 bits | null 0.0552 +- 0.0050 | excess +0.0036 | z  +0.72 | p 0.2354
+  seed 101 WSP(before,hand)          obs 0.0006 bits | null 0.0005 +- 0.0005 | excess +0.0001 | z  +0.16 | p 0.3178
+  seed 101 WSP(skeleton,hand)        obs 0.0006 bits | null 0.0007 +- 0.0006 | excess -0.0001 | z  -0.19 | p 0.4653
+  seed 101 cond(page|before) [secondary] obs 0.2863 bits | null 0.2855 +- 0.0082 | excess +0.0008 | z  +0.09 | p 0.4471
+  seed 101 cond(hand|before) [secondary] obs 0.0165 bits | null 0.0124 +- 0.0025 | excess +0.0041 | z  +1.67 | p 0.0699
+  seed 101 cond(page|skeleton) [secondary] obs 0.3405 bits | null 0.3371 +- 0.0060 | excess +0.0034 | z  +0.57 | p 0.2754
+  seed 101 cond(hand|skeleton) [secondary] obs 0.0628 bits | null 0.0505 +- 0.0037 | excess +0.0123 | z  +3.37 | p 0.0020
+    [neg seed 101 primary gate] PASS
+  seed 102 WSP(before,page)          obs 0.0527 bits | null 0.0563 +- 0.0053 | excess -0.0036 | z  -0.68 | p 0.7406
+  seed 102 WSP(skeleton,page)        obs 0.0527 bits | null 0.0538 +- 0.0049 | excess -0.0012 | z  -0.24 | p 0.5842
+  seed 102 WSP(before,hand)          obs 0.0000 bits | null 0.0005 +- 0.0005 | excess -0.0005 | z  -0.93 | p 0.9555
+  seed 102 WSP(skeleton,hand)        obs 0.0000 bits | null 0.0003 +- 0.0003 | excess -0.0003 | z  -0.96 | p 0.9310
+  seed 102 cond(page|before) [secondary] obs 0.2799 bits | null 0.2823 +- 0.0072 | excess -0.0024 | z  -0.34 | p 0.6088
+  seed 102 cond(hand|before) [secondary] obs 0.0072 bits | null 0.0126 +- 0.0025 | excess -0.0054 | z  -2.15 | p 0.9920
+  seed 102 cond(page|skeleton) [secondary] obs 0.3334 bits | null 0.3361 +- 0.0059 | excess -0.0026 | z  -0.45 | p 0.6786
+  seed 102 cond(hand|skeleton) [secondary] obs 0.0490 bits | null 0.0470 +- 0.0040 | excess +0.0020 | z  +0.51 | p 0.2994
+    [neg seed 102 primary gate] PASS
+  seed 103 WSP(before,page)          obs 0.0512 bits | null 0.0565 +- 0.0052 | excess -0.0053 | z  -1.03 | p 0.8496
+  seed 103 WSP(skeleton,page)        obs 0.0512 bits | null 0.0573 +- 0.0051 | excess -0.0061 | z  -1.21 | p 0.8981
+  seed 103 WSP(before,hand)          obs 0.0010 bits | null 0.0007 +- 0.0007 | excess +0.0003 | z  +0.45 | p 0.2344
+  seed 103 WSP(skeleton,hand)        obs 0.0010 bits | null 0.0013 +- 0.0008 | excess -0.0003 | z  -0.42 | p 0.6062
+  seed 103 cond(page|before) [secondary] obs 0.2897 bits | null 0.2897 +- 0.0077 | excess -0.0000 | z  -0.00 | p 0.4850
+  seed 103 cond(hand|before) [secondary] obs 0.0139 bits | null 0.0131 +- 0.0024 | excess +0.0007 | z  +0.31 | p 0.3613
+  seed 103 cond(page|skeleton) [secondary] obs 0.3324 bits | null 0.3335 +- 0.0058 | excess -0.0011 | z  -0.19 | p 0.5749
+  seed 103 cond(hand|skeleton) [secondary] obs 0.0488 bits | null 0.0480 +- 0.0038 | excess +0.0009 | z  +0.23 | p 0.4212
+    [neg seed 103 primary gate] PASS
+
+------------------------------------------------------------------------------
+CONTROL GATE: PASS (28/28 checks passed)
+------------------------------------------------------------------------------
+
+==============================================================================
+MANUSCRIPT (REVA, hands 1-3, N=2701)
+==============================================================================
+
+1) Unconditional MI, global foot-label permutation null (seed 20261227, D=2000):
+  uncond hand (K=3)                  obs 0.0082 bits | null 0.0005 +- 0.0005 | excess +0.0077 | z +15.06 | p 0.0005
+  uncond page (K=188)                obs 0.1285 bits | null 0.0565 +- 0.0051 | excess +0.0720 | z +14.10 | p 0.0005
+  uncond before (K=30)               obs 0.0428 bits | null 0.0078 +- 0.0019 | excess +0.0351 | z +18.82 | p 0.0005
+  uncond after (K=25)                obs 0.0088 bits | null 0.0063 +- 0.0017 | excess +0.0025 | z  +1.43 | p 0.0815
+  uncond skeleton (K=675)            obs 0.1846 bits | null 0.1476 +- 0.0079 | excess +0.0369 | z  +4.69 | p 0.0005
+  uncond stem_e (K=647)              obs 0.1783 bits | null 0.1413 +- 0.0078 | excess +0.0370 | z  +4.76 | p 0.0005
+
+2) PRIMARY composition-controlled test: WSP(stratum, target) = MI(foot; target)
+   vs foot permuted within strata (fresh seed 20261228, D=2000):
+  WSP(before, page)                  obs 0.1285 bits | null 0.0602 +- 0.0054 | excess +0.0682 | z +12.71 | p 0.0005
+  WSP(before, hand)                  obs 0.0082 bits | null 0.0013 +- 0.0010 | excess +0.0068 | z  +6.75 | p 0.0005
+  WSP(skeleton, page)                obs 0.1285 bits | null 0.0673 +- 0.0051 | excess +0.0612 | z +11.89 | p 0.0005
+  WSP(skeleton, hand)                obs 0.0082 bits | null 0.0025 +- 0.0012 | excess +0.0057 | z  +4.66 | p 0.0010
+  WSP(stem_e, page)                  obs 0.1285 bits | null 0.0681 +- 0.0054 | excess +0.0604 | z +11.19 | p 0.0005
+  WSP(stem_e, hand)                  obs 0.0082 bits | null 0.0026 +- 0.0013 | excess +0.0056 | z  +4.39 | p 0.0015
+
+2b) WSP(skeleton, page) within each hand (page is nested in hand):
+  hand 1 WSP(skeleton, page) n=1450 s=177 obs 0.1288 bits | null 0.0722 +- 0.0072 | excess +0.0566 | z  +7.80 | p 0.0005
+  hand 2 WSP(skeleton, page) n=618 s=44 obs 0.1226 bits | null 0.0737 +- 0.0102 | excess +0.0488 | z  +4.81 | p 0.0005
+  hand 3 WSP(skeleton, page) n=633 s=109 obs 0.0988 bits | null 0.0541 +- 0.0098 | excess +0.0447 | z  +4.58 | p 0.0005
+
+2c) Leave-out sensitivity: WSP by skeleton after dropping the biggest skeletons:
+  drop F WSP(skeleton,page) n=2327   obs 0.1474 bits | null 0.0774 +- 0.0061 | excess +0.0701 | z +11.44 | p 0.0005
+  drop F WSP(skeleton,hand) n=2327   obs 0.0076 bits | null 0.0021 +- 0.0012 | excess +0.0056 | z  +4.56 | p 0.0005
+  drop ch|F WSP(skeleton,page) n=2470 obs 0.1266 bits | null 0.0736 +- 0.0055 | excess +0.0530 | z  +9.59 | p 0.0005
+  drop ch|F WSP(skeleton,hand) n=2470 obs 0.0073 bits | null 0.0027 +- 0.0014 | excess +0.0046 | z  +3.35 | p 0.0035
+  drop F+ch|F WSP(skeleton,page) n=2096 obs 0.1477 bits | null 0.0861 +- 0.0064 | excess +0.0616 | z  +9.69 | p 0.0005
+  drop F+ch|F WSP(skeleton,hand) n=2096 obs 0.0061 bits | null 0.0023 +- 0.0014 | excess +0.0038 | z  +2.76 | p 0.0180
+
+3) SECONDARY: conditional MI I(foot; target | stratum) vs within-stratum
+   foot permutation null (fresh seed, D=2000; note high-cardinality strata bias):
+  cond(page | before)                obs 0.2786 bits | null 0.2284 +- 0.0069 | excess +0.0502 | z  +7.30 | p 0.0005
+  cond(hand | before)                obs 0.0226 bits | null 0.0125 +- 0.0024 | excess +0.0102 | z  +4.27 | p 0.0010
+  cond(page | skeleton)              obs 0.2752 bits | null 0.2668 +- 0.0050 | excess +0.0084 | z  +1.68 | p 0.0490
+  cond(hand | skeleton)              obs 0.0543 bits | null 0.0415 +- 0.0035 | excess +0.0128 | z  +3.69 | p 0.0010
+
+4) Per-skeleton table (skeletons with n>=15 and both feet, top 14 by n):
+   page MI and hand MI inside one skeleton vs 1000 within-skeleton permutations
+   (descriptive; 16+ tests, no single-skeleton result is Bonferroni-significant):
+  F                n=374 s= 22 pages=125 | page MI 0.163 z +0.50 p 0.314 | hand MI 0.024 z +4.80 p 0.006 | s by hand: h1:14/111=13%, h2:4/174=2%, h3:4/89=4%
+  ch|F             n=231 s= 33 pages=113 | page MI 0.407 z +2.83 p 0.005 | hand MI 0.048 z +5.77 p 0.002 | s by hand: h1:20/192=10%, h2:1/10=10%, h3:12/29=41%
+  ch|e|F           n=107 s= 29 pages= 63 | page MI 0.548 z +0.89 p 0.195 | hand MI 0.030 z +1.14 p 0.138 | s by hand: h1:13/61=21%, h2:5/21=24%, h3:11/25=44%
+  sh|F             n=103 s= 10 pages= 70 | page MI 0.351 z +0.19 p 0.435 | hand MI 0.017 z +0.05 p 0.498 | s by hand: h1:6/74=8%, h2:1/16=6%, h3:3/13=23%
+  sh|e|F           n= 54 s= 10 pages= 43 | page MI 0.603 z +0.79 p 0.283 | hand MI 0.039 z +0.24 p 0.309 | s by hand: h1:3/26=12%, h2:2/13=15%, h3:5/15=33%
+  s|F              n= 50 s=  3 pages= 44 | page MI 0.327 z +1.00 p 0.092 | hand MI 0.070 z +1.41 p 0.188 | s by hand: h1:3/23=13%, h2:0/21=0%, h3:0/6=0%
+  cth|F            n= 45 s=  2 pages= 35 | page MI 0.262 z +1.13 p 0.284 | hand MI 0.003 z -0.31 p 1.000 | s by hand: h1:2/43=5%, h2:0/2=0%
+  l|F              n= 37 s=  3 pages= 27 | page MI 0.298 z -0.50 p 0.607 | hand MI 0.079 z +0.88 p 0.249 | s by hand: h1:1/5=20%, h2:2/15=13%, h3:0/17=0%
+  F|aiin           n= 36 s=  5 pages= 28 | page MI 0.417 z -0.68 p 0.714 | hand MI 0.060 z +0.23 p 0.446 | s by hand: h1:0/8=0%, h2:2/14=14%, h3:3/14=21%
+  o|t|F            n= 33 s=  2 pages= 28 | page MI 0.269 z -0.68 p 0.929 | hand MI 0.029 z -0.91 p 1.000 | s by hand: h1:1/13=8%, h2:0/9=0%, h3:1/11=9%
+  o|k|F            n= 30 s=  2 pages= 26 | page MI 0.262 z -1.14 p 0.978 | hand MI 0.042 z -0.30 p 0.547 | s by hand: h1:1/20=5%, h2:0/5=0%, h3:1/5=20%
+  q|o|k|F          n= 30 s=  1 pages= 27 | page MI 0.211 z +0.45 p 0.826 | hand MI 0.038 z -0.70 p 1.000 | s by hand: h1:1/14=7%, h2:0/5=0%, h3:0/11=0%
+  o|l|F            n= 29 s=  2 pages= 20 | page MI 0.362 z +1.39 p 0.165 | hand MI 0.030 z -0.56 p 1.000 | s by hand: h1:0/3=0%, h2:1/20=5%, h3:1/6=17%
+  k|F              n= 28 s=  3 pages= 24 | page MI 0.321 z -1.93 p 0.987 | hand MI 0.047 z -0.16 p 0.698 | s by hand: h1:3/21=14%, h2:0/5=0%, h3:0/2=0%
+
+5) Pages with largest within-skeleton s-excess (observed s count minus
+   expected under within-skeleton permutation, simulated D=2000):
+  f113r    n= 49 s=19 exp=  9.3 sd=2.0 z=+4.85 s-skeletons={'ch|F': 4, 'k|e|e|F': 1, 'o|t|e|e|F|y': 1, 'k|ch|e|e|F': 1, 'F|aiin': 1, 'sh|F': 1, 'o|t|e|e|F': 1, 'p|ch|F|o|s': 1}
+  f89v2    n= 27 s=11 exp=  4.9 sd=1.5 z=+4.18 s-skeletons={'ch|F': 2, 'k|F|ar': 1, 'ch|e|F': 1, 'cth|F': 1, 'o|k|e|F': 1, 'd|F|al': 1, 'y|t|e|F': 1, 'o|l|sh|e|F': 1}
+  f106v    n= 27 s=10 exp=  4.5 sd=1.4 z=+4.03 s-skeletons={'p|sh|o|d|al|F': 1, 'F|aiin': 1, 'sh|e|F': 1, 'ch|e|F': 1, 'o|l|F': 1, 'ch|F|aiin': 1, 'p|o|l|F': 1, 'o|t|F': 1}
+  f87v     n= 15 s= 9 exp=  4.7 sd=1.2 z=+3.48 s-skeletons={'ct|F': 1, 'cth|F|y': 1, 'd|ch|e|F': 1, 'o|t|e|F': 1, 'ch|e|F': 1, 'q|F|ch|e|o|d|y': 1, 'ch|F': 1, 'ckh|e|F': 1}
+  f114r    n= 19 s= 9 exp=  4.4 sd=1.3 z=+3.45 s-skeletons={'ch|F': 3, 'p|ch|e|F': 2, 'ch|e|d|al|F': 1, 't|e|F': 1, 'l|ch|e|F': 1, 'q|o|e|e|F|ain': 1}
+  f87r     n= 22 s= 8 exp=  3.5 sd=1.3 z=+3.35 s-skeletons={'d|ch|e|e|ckh|F': 1, 'k|e|F': 1, 'q|o|ckh|F': 1, 't|F': 1, 'p|ch|e|F': 1, 'cth|F': 1, 'sh|F': 1, 'ch|e|F': 1}
+  f1r      n= 16 s= 5 exp=  1.5 sd=1.1 z=+3.18 s-skeletons={'F': 2, 'o|t|e|F': 1, 'k|F': 1, 'sh|F': 1}
+  f93r     n= 21 s= 9 exp=  5.7 sd=1.2 z=+2.87 s-skeletons={'o|t|o|l|sh|e|e|F': 1, 'y|ch|F': 1, 'ckh|F': 1, 'F|o|s': 1, 'o|s|F': 1, 't|ch|F': 1, 'l|F': 1, 'cth|F|m': 1}
+  f114v    n= 11 s= 6 exp=  2.9 sd=1.1 z=+2.74 s-skeletons={'o|e|F': 1, 'o|e|e|F': 1, 'ch|F': 1, 'q|o|p|ch|e|F': 1, 'ch|e|e|F': 1, 'ch|e|F': 1}
+  f26v     n= 10 s= 4 exp=  1.4 sd=1.0 z=+2.62 s-skeletons={'ch|e|e|F': 2, 'ch|e|F': 1, 'o|k|e|e|F': 1}
+
+6) Reading sensitivities: WSP by before and by skeleton for ZL and IT
+   (same code; no separate plant gate for these sensitivity rows):
+  ZL N=2701 WSP(before,page)         obs 0.1293 bits | null 0.0601 +- 0.0053 | excess +0.0691 | z +13.04 | p 0.0005
+  ZL N=2701 WSP(skeleton,page)       obs 0.1293 bits | null 0.0672 +- 0.0053 | excess +0.0620 | z +11.63 | p 0.0005
+  ZL N=2701 WSP(before,hand)         obs 0.0082 bits | null 0.0013 +- 0.0010 | excess +0.0069 | z  +6.73 | p 0.0005
+  ZL N=2701 WSP(skeleton,hand)       obs 0.0082 bits | null 0.0026 +- 0.0013 | excess +0.0057 | z  +4.42 | p 0.0005
+  IT N=2828 WSP(before,page)         obs 0.1265 bits | null 0.0575 +- 0.0052 | excess +0.0690 | z +13.30 | p 0.0005
+  IT N=2828 WSP(skeleton,page)       obs 0.1265 bits | null 0.0654 +- 0.0050 | excess +0.0611 | z +12.15 | p 0.0005
+  IT N=2828 WSP(before,hand)         obs 0.0105 bits | null 0.0011 +- 0.0008 | excess +0.0094 | z +11.18 | p 0.0005
+  IT N=2828 WSP(skeleton,hand)       obs 0.0105 bits | null 0.0031 +- 0.0014 | excess +0.0075 | z  +5.50 | p 0.0005
+RS_HOOK sensitivity: 2701 of 2701 occurrences have both r and s readings; under RS_HOOK the foot is unidentifiable (2701/2701 ambiguous).
+
+==============================================================================
+VERDICT RULE (pre-registered, exploratory)
+==============================================================================
+  page: survives before & skeleton: True (before p=0.0005 z=+12.71; skeleton p=0.0005 z=+11.89)
+  hand: survives before & skeleton: True (before p=0.0005 z=+6.75; skeleton p=0.0010 z=+4.66)
+  VERDICT: exploratory: both page and hand survive before- and skeleton-stratification
+  (exploratory: this challenger follows an exploratory result and was developed
+   on the same data; it is not a blind confirmatory test.)
+results written to patka_rs_stratified_results.json

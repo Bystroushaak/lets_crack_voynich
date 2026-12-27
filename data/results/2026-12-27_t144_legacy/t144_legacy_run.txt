@@ -1,0 +1,267 @@
+====================================================================================================
+VARIANT legacy: legacy wheel grouping (seam_table.ring_items/groups; raw f57v_prstence.tsv; 22 groups), REVA reading (default pages(hands='123')), canonical wheel alphabet
+====================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+text: REVA reading (default pages(hands='123')), canonical wheel alphabet
+alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel | profile {'name': 'canon', 'sha': '57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc'}
+seam table: 27383 word pairs, 33176 words, hands 1-3
+fit rule: seam_table.fit (I90) >= 0.5; frame rule: starts with first mark and ends with last two marks, order or reversed (I68)
+
+drawn wheel groups: 22 (13 on ring 1, 9 on ring 3)
+  ring 1: y  (last mark 'y', last slot 2, middle 320.1 deg)
+  ring 1: vs ar  (last mark 'ar', last slot 5, middle 339.6 deg)
+  ring 1: o d  (last mark 'd', last slot 8, middle 354.7 deg)
+  ring 1: l g  (last mark 'g', last slot 11, middle 12.8 deg)
+  ring 1: f o  (last mark 'o', last slot 16, middle 41.1 deg)
+  ring 1: sh  (last mark 'sh', last slot 18, middle 56.9 deg)
+  ring 1: s y  (last mark 'y', last slot 24, middle 101.1 deg)
+  ring 1: a r  (last mark 'r', last slot 32, middle 163.4 deg)
+  ring 1: v r  (last mark 'r', last slot 37, middle 199.3 deg)
+  ring 1: d o l  (last mark 'l', last slot 45, middle 255.5 deg)
+  ring 1: o k  (last mark 'k', last slot 50, middle 286.0 deg)
+  ring 1: s  (last mark 's', last slot 52, middle 298.6 deg)
+  ring 1: v  (last mark 'v', last slot 0, middle 309.1 deg)
+  ring 3: o d  (last mark 'd', last slot 5, middle 2.7 deg)
+  ring 3: l o  (last mark 'o', last slot 8, middle 27.7 deg)
+  ring 3: yf  (last mark 'yf', last slot 11, middle 70.9 deg)
+  ring 3: s y  (last mark 'y', last slot 14, middle 97.7 deg)
+  ring 3: k  (last mark 'k', last slot 16, middle 126.3 deg)
+  ring 3: x  (last mark 'x', last slot 18, middle 148.6 deg)
+  ring 3: vo  (last mark 'vo', last slot 20, middle 176.3 deg)
+  ring 3: @172;  (last mark '@172;', last slot 25, middle 235.2 deg)
+  ring 3: v  (last mark 'v', last slot 30, middle 294.0 deg)
+drawn same-ring check: seam fit >= 0.5 in 11/13 judged groups; frame fits 2/22 groups (the two known: o d + okeeod, l o + lkeeol)
+
+PREDICTION AND VERDICT RULE (written before this variant's manuscript turn scan)
+  If some turn of ring 3 against ring 1 unites the mark groups with the seam under this grouping/reading,
+  hits(k) at that turn should stand above the maximum over the 68 turns of a wheel with the same items
+  dealt (N_words, N_all), and a mechanically planted alignment must come back at its planted turn.
+  Rule: YES if best turn or drawn turn k=0 has p <= 0.05 vs either null; NO if the plant gate passes
+  and no turn reaches p <= 0.05; CONTROL FAILED if the plant gate fails.
+
+nulls done (2000 draws each; seeds 2026122701, 2026122711):
+  N_words: 22 groups always; max hits mean 7.69 sd 0.85, 95th pct 9, max 12, frame max mean 1.00, frame sum mean 1.98
+  N_all: groups mean 21.0 (range 14-31); max hits mean 6.48 sd 1.04, 95th pct 8, max 11; normalised hit rate mean 0.1344; frame max mean 0.19
+
+PLANT CONTROL (mechanical alignment at a planted turn k*; must pass before this variant's manuscript verdict)
+  k*= 5: planted 13 slots, gaps 6; at k*: hits 12, valid 12, mean 1.00; best turn k=5 (hits 12, turns tied 1); p vs N_words max = 0.0010; PASS
+  k*=17: planted 16 slots, gaps 2; at k*: hits 16, valid 16, mean 1.00; best turn k=17 (hits 16, turns tied 1); p vs N_words max = 0.0005; PASS
+  k*=29: planted 11 slots, gaps 8; at k*: hits 11, valid 11, mean 1.00; best turn k=29 (hits 11, turns tied 1); p vs N_words max = 0.0045; PASS
+  k*=34: planted 11 slots, gaps 9; at k*: hits 10, valid 10, mean 1.00; best turn k=34 (hits 10, turns tied 1); p vs N_words max = 0.0255; PASS
+  k*=51: planted 13 slots, gaps 5; at k*: hits 10, valid 10, mean 1.00; best turn k=51 (hits 10, turns tied 1); p vs N_words max = 0.0255; PASS
+  plant gate: 5/5 planted turns passed (needs all; hits > 95th pct 9 and p <= 0.05)
+
+MANUSCRIPT (68 turns of ring 3 against ring 1, 22 groups, 1496 aligned pairs)
+  top turns: k | hits | valid | mean fit | frame
+    18 |  7 |  9 | 0.778 | 0
+    22 |  7 | 10 | 0.700 | 0
+    49 |  6 |  8 | 0.750 | 0
+    15 |  6 |  9 | 0.667 | 0
+    16 |  5 |  7 | 0.714 | 0
+    42 |  5 |  7 | 0.714 | 0
+     4 |  5 |  8 | 0.625 | 0
+    32 |  5 |  8 | 0.625 | 0
+    40 |  5 |  8 | 0.625 | 0
+    36 |  5 |  9 | 0.556 | 0
+  drawn turn k=0: hits 4, valid 7, mean 0.571, frame 0
+  spread over turns: hits mean 3.66, valid mean 8.19, frame max 1, frame sum 2 / 1496 pairs
+  best turn k=18 pairs (ring, marks, partner word, fit, quadrant):
+    ring 1 | y -> dal | fit 1.00 | quadrant 0
+    ring 1 | o d -> aiin | fit 1.00 | quadrant 0
+    ring 1 | l g -> otal | fit 1.00 | quadrant 0
+    ring 1 | f o -> daiin | fit 1.00 | quadrant 1
+    ring 1 | v r -> chedaiin | fit 1.00 | quadrant 2
+    ring 1 | s -> ch' | fit 1.00 | quadrant 3
+    ring 3 | vo -> dy | fit 1.00 | quadrant 3
+    ring 1 | vs ar -> daiin | fit 0.00 | quadrant 0
+    ring 1 | d o l -> deeodal | fit 0.00 | quadrant 3
+  drawn k=0 pairs:
+    ring 1 | y -> otey | fit 1.00 | quadrant 0
+    ring 1 | vs ar -> ofchey | fit 1.00 | quadrant 0
+    ring 1 | f o -> lkeeol | fit 1.00 | quadrant 1
+    ring 1 | v r -> ch' | fit 1.00 | quadrant 2
+    ring 1 | l g -> okeeod | fit 0.00 | quadrant 0
+    ring 1 | a r -> deeodal | fit 0.00 | quadrant 2
+    ring 3 | k -> dshdy | fit 0.00 | quadrant 1
+
+COMPARISON WITH NULLS (p includes the maximum over 68 turns)
+  best turn hits: observed 7 at k=18 | N_words null mean 7.69 p=0.9530 | N_all null mean 6.48 p=0.4568
+  drawn k=0 hits: observed 4 | N_words null mean 3.50 p=0.4808 | N_all null mean 2.84 p=0.3173
+  max mean fit: observed 0.800 | N_words null mean 0.866 p=0.8476 | N_all null mean 0.950 p=0.9685
+  sum of hits over 68 turns: observed 249 (rate 0.1664) | N_words null mean 254.6 p=0.7236 | N_all normalised mean 0.1344 p=0.0425
+  frame max over turns: observed 1 | N_words null mean 1.00 p=1.0000 | N_all null mean 0.19 p=0.1869
+  frame sum over turns: observed 2 | N_words null mean 1.98 p=0.8256 | N_all null mean 0.35 p=0.1134
+
+SECONDARY (quadrant counts; 4 quadrants x 68 turns, exploratory)
+  quadrant 0: observed max 3 | N_words null mean 3.50 p=0.9990 | N_all null mean 2.90 p=0.6907
+  quadrant 1: observed max 2 | N_words null mean 2.67 p=1.0000 | N_all null mean 2.68 p=0.9695
+  quadrant 2: observed max 4 | N_words null mean 2.85 p=0.0790 | N_all null mean 2.55 p=0.0845
+  quadrant 3: observed max 3 | N_words null mean 3.14 p=0.9370 | N_all null mean 2.80 p=0.6587
+
+VARIANT VERDICT: NO
+  (best turn k=18; p_max_w=0.9530, p_max_a=0.4568, p_k0_w=0.4808, p_k0_a=0.3173)
+
+====================================================================================================
+VARIANT rs_hook: canonical wheel grouping (20 groups), REVA reading (default pages(hands='123')), rs_hook alphabet (bare r/s read as either)
+====================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+text: REVA reading (default pages(hands='123')), rs_hook alphabet (bare r/s read as either)
+alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel, rs_hook | profile {'name': 'rs_hook', 'sha': '848d405484c77f585450f5cb80cddf6a09c5b56c98ed8d3158cefe49a225f89f'}
+seam table: 27383 word pairs, 33176 words, hands 1-3
+fit rule: seam_table.fit (I90) >= 0.5; frame rule: starts with first mark and ends with last two marks, order or reversed (I68)
+
+drawn wheel groups: 20 (11 on ring 1, 9 on ring 3)
+  ring 1: vs ar  (last mark 'ar', last slot 4, middle 339.6 deg)
+  ring 1: o d  (last mark 'd', last slot 7, middle 354.7 deg)
+  ring 1: l m  (last mark 'm', last slot 10, middle 12.8 deg)
+  ring 1: f o  (last mark 'o', last slot 15, middle 41.1 deg)
+  ring 1: sh  (last mark 'sh', last slot 17, middle 56.9 deg)
+  ring 1: s y  (last mark 'y', last slot 23, middle 101.1 deg)
+  ring 1: a r  (last mark 'r', last slot 31, middle 163.4 deg)
+  ring 1: v r  (last mark 'r', last slot 36, middle 199.3 deg)
+  ring 1: d o l  (last mark 'l', last slot 44, middle 255.5 deg)
+  ring 1: o k  (last mark 'k', last slot 48, middle 286.0 deg)
+  ring 1: v  (last mark 'v', last slot 0, middle 309.1 deg)
+  ring 3: o d  (last mark 'd', last slot 5, middle 2.7 deg)
+  ring 3: l o  (last mark 'o', last slot 8, middle 27.7 deg)
+  ring 3: yf  (last mark 'yf', last slot 11, middle 70.9 deg)
+  ring 3: s y  (last mark 'y', last slot 14, middle 97.7 deg)
+  ring 3: k  (last mark 'k', last slot 16, middle 126.3 deg)
+  ring 3: x  (last mark 'x', last slot 18, middle 148.6 deg)
+  ring 3: vo  (last mark 'vo', last slot 20, middle 176.3 deg)
+  ring 3: sh  (last mark 'sh', last slot 22, middle 201.2 deg)
+  ring 3: v  (last mark 'v', last slot 30, middle 294.0 deg)
+drawn same-ring check: seam fit >= 0.5 in 12/13 judged groups; frame fits 2/20 groups (the two known: o d + okeeod, l o + lkeeol)
+
+PREDICTION AND VERDICT RULE (written before this variant's manuscript turn scan)
+  If some turn of ring 3 against ring 1 unites the mark groups with the seam under this grouping/reading,
+  hits(k) at that turn should stand above the maximum over the 68 turns of a wheel with the same items
+  dealt (N_words, N_all), and a mechanically planted alignment must come back at its planted turn.
+  Rule: YES if best turn or drawn turn k=0 has p <= 0.05 vs either null; NO if the plant gate passes
+  and no turn reaches p <= 0.05; CONTROL FAILED if the plant gate fails.
+
+nulls done (2000 draws each; seeds 2026122702, 2026122712):
+  N_words: 20 groups always; max hits mean 7.51 sd 0.82, 95th pct 9, max 11, frame max mean 1.00, frame sum mean 2.07
+  N_all: groups mean 20.2 (range 12-26); max hits mean 6.55 sd 1.08, 95th pct 8, max 11; normalised hit rate mean 0.1410; frame max mean 0.19
+
+PLANT CONTROL (mechanical alignment at a planted turn k*; must pass before this variant's manuscript verdict)
+  k*= 5: planted 11 slots, gaps 6; at k*: hits 10, valid 10, mean 1.00; best turn k=5 (hits 10, turns tied 1); p vs N_words max = 0.0130; PASS
+  k*=17: planted 14 slots, gaps 2; at k*: hits 14, valid 14, mean 1.00; best turn k=17 (hits 14, turns tied 1); p vs N_words max = 0.0005; PASS
+  k*=29: planted 10 slots, gaps 6; at k*: hits 10, valid 10, mean 1.00; best turn k=29 (hits 10, turns tied 1); p vs N_words max = 0.0130; PASS
+  k*=34: planted 9 slots, gaps 9; at k*: hits 9, valid 9, mean 1.00; best turn k=34 (hits 9, turns tied 1); p vs N_words max = 0.1059; FAIL
+  k*=51: planted 11 slots, gaps 5; at k*: hits 9, valid 9, mean 1.00; best turn k=51 (hits 9, turns tied 1); p vs N_words max = 0.1059; FAIL
+  plant gate: 3/5 planted turns passed (needs all; hits > 95th pct 9 and p <= 0.05)
+
+VARIANT VERDICT: CONTROL FAILED - the scan did not recover the planted turn; manuscript numbers are not a verdict.
+  power diagnostic: under this variant's N_words null, the smallest all-turns-max hit count with p <= 0.05 is 10; planted turns whose scan yields fewer hits cannot pass the gate.
+  VOID DIAGNOSTIC (not a verdict; the manuscript p is void because the plant gate failed): descriptive manuscript best turn k=50 hits 7/20, drawn k=0 hits 3; p vs N_words max = 0.9275, p vs N_all max = 0.4898.
+
+====================================================================================================
+VARIANT it: canonical wheel grouping (20 groups), IT transcription (reading='it', hands='123'), canonical wheel alphabet
+====================================================================================================
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+text: IT transcription (reading='it', hands='123'), canonical wheel alphabet
+alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel | profile {'name': 'canon', 'sha': '57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc'}
+seam table: 27851 word pairs, 32680 words, hands 1-3
+fit rule: seam_table.fit (I90) >= 0.5; frame rule: starts with first mark and ends with last two marks, order or reversed (I68)
+
+drawn wheel groups: 20 (11 on ring 1, 9 on ring 3)
+  ring 1: vs ar  (last mark 'ar', last slot 4, middle 339.6 deg)
+  ring 1: o d  (last mark 'd', last slot 7, middle 354.7 deg)
+  ring 1: l m  (last mark 'm', last slot 10, middle 12.8 deg)
+  ring 1: f o  (last mark 'o', last slot 15, middle 41.1 deg)
+  ring 1: sh  (last mark 'sh', last slot 17, middle 56.9 deg)
+  ring 1: s y  (last mark 'y', last slot 23, middle 101.1 deg)
+  ring 1: a r  (last mark 'r', last slot 31, middle 163.4 deg)
+  ring 1: v r  (last mark 'r', last slot 36, middle 199.3 deg)
+  ring 1: d o l  (last mark 'l', last slot 44, middle 255.5 deg)
+  ring 1: o k  (last mark 'k', last slot 48, middle 286.0 deg)
+  ring 1: v  (last mark 'v', last slot 0, middle 309.1 deg)
+  ring 3: o d  (last mark 'd', last slot 5, middle 2.7 deg)
+  ring 3: l o  (last mark 'o', last slot 8, middle 27.7 deg)
+  ring 3: yf  (last mark 'yf', last slot 11, middle 70.9 deg)
+  ring 3: s y  (last mark 'y', last slot 14, middle 97.7 deg)
+  ring 3: k  (last mark 'k', last slot 16, middle 126.3 deg)
+  ring 3: x  (last mark 'x', last slot 18, middle 148.6 deg)
+  ring 3: vo  (last mark 'vo', last slot 20, middle 176.3 deg)
+  ring 3: sh  (last mark 'sh', last slot 22, middle 201.2 deg)
+  ring 3: v  (last mark 'v', last slot 30, middle 294.0 deg)
+drawn same-ring check: seam fit >= 0.5 in 11/12 judged groups; frame fits 2/20 groups (the two known: o d + okeeod, l o + lkeeol)
+
+PREDICTION AND VERDICT RULE (written before this variant's manuscript turn scan)
+  If some turn of ring 3 against ring 1 unites the mark groups with the seam under this grouping/reading,
+  hits(k) at that turn should stand above the maximum over the 68 turns of a wheel with the same items
+  dealt (N_words, N_all), and a mechanically planted alignment must come back at its planted turn.
+  Rule: YES if best turn or drawn turn k=0 has p <= 0.05 vs either null; NO if the plant gate passes
+  and no turn reaches p <= 0.05; CONTROL FAILED if the plant gate fails.
+
+nulls done (2000 draws each; seeds 2026122703, 2026122713):
+  N_words: 20 groups always; max hits mean 6.95 sd 0.83, 95th pct 8, max 10, frame max mean 1.00, frame sum mean 2.04
+  N_all: groups mean 20.2 (range 11-27); max hits mean 6.14 sd 1.05, 95th pct 8, max 11; normalised hit rate mean 0.1265; frame max mean 0.21
+
+PLANT CONTROL (mechanical alignment at a planted turn k*; must pass before this variant's manuscript verdict)
+  k*= 5: planted 10 slots, gaps 6; at k*: hits 10, valid 10, mean 1.00; best turn k=5 (hits 10, turns tied 1); p vs N_words max = 0.0045; PASS
+  k*=17: planted 14 slots, gaps 2; at k*: hits 14, valid 14, mean 1.00; best turn k=17 (hits 14, turns tied 1); p vs N_words max = 0.0005; PASS
+  k*=29: planted 9 slots, gaps 6; at k*: hits 9, valid 9, mean 1.00; best turn k=29 (hits 9, turns tied 1); p vs N_words max = 0.0410; PASS
+  k*=34: planted 9 slots, gaps 9; at k*: hits 9, valid 9, mean 1.00; best turn k=34 (hits 9, turns tied 1); p vs N_words max = 0.0410; PASS
+  k*=51: planted 10 slots, gaps 5; at k*: hits 10, valid 10, mean 1.00; best turn k=51 (hits 10, turns tied 1); p vs N_words max = 0.0045; PASS
+  plant gate: 5/5 planted turns passed (needs all; hits > 95th pct 8 and p <= 0.05)
+
+MANUSCRIPT (68 turns of ring 3 against ring 1, 20 groups, 1360 aligned pairs)
+  top turns: k | hits | valid | mean fit | frame
+    22 |  8 |  9 | 0.889 | 0
+    15 |  6 |  8 | 0.750 | 0
+    50 |  6 |  8 | 0.750 | 0
+    49 |  5 |  5 | 1.000 | 0
+    18 |  5 |  7 | 0.714 | 0
+    36 |  5 |  7 | 0.714 | 0
+    35 |  5 |  8 | 0.625 | 0
+    42 |  5 |  8 | 0.625 | 0
+    51 |  5 |  8 | 0.625 | 0
+    33 |  5 |  9 | 0.556 | 0
+  drawn turn k=0: hits 3, valid 5, mean 0.600, frame 0
+  spread over turns: hits mean 3.13, valid mean 6.96, frame max 1, frame sum 2 / 1360 pairs
+  best turn k=22 pairs (ring, marks, partner word, fit, quadrant):
+    ring 1 | f o -> daro | fit 1.00 | quadrant 1
+    ring 1 | s y -> shes | fit 1.00 | quadrant 1
+    ring 1 | v r -> aros | fit 1.00 | quadrant 2
+    ring 1 | d o l -> chety | fit 1.00 | quadrant 3
+    ring 3 | o d -> otey | fit 1.00 | quadrant 1
+    ring 3 | s y -> daram | fit 1.00 | quadrant 2
+    ring 3 | k -> okal | fit 1.00 | quadrant 3
+    ring 3 | vo -> sher | fit 1.00 | quadrant 3
+    ring 3 | l o -> oty | fit 0.00 | quadrant 2
+  drawn k=0 pairs:
+    ring 1 | vs ar -> ofchey | fit 1.00 | quadrant 0
+    ring 1 | l m -> okeeod | fit 1.00 | quadrant 0
+    ring 1 | f o -> lkeeol | fit 1.00 | quadrant 1
+    ring 1 | a r -> deeodal | fit 0.00 | quadrant 2
+    ring 3 | k -> dshdy | fit 0.00 | quadrant 1
+
+COMPARISON WITH NULLS (p includes the maximum over 68 turns)
+  best turn hits: observed 8 at k=22 | N_words null mean 6.95 p=0.2174 | N_all null mean 6.14 p=0.0990
+  drawn k=0 hits: observed 3 | N_words null mean 2.50 p=0.4918 | N_all null mean 2.59 p=0.4958
+  max mean fit: observed 1.000 | N_words null mean 0.925 p=0.5457 | N_all null mean 0.966 p=0.8016
+  sum of hits over 68 turns: observed 213 (rate 0.1566) | N_words null mean 213.3 p=0.5387 | N_all normalised mean 0.1265 p=0.0490
+  frame max over turns: observed 1 | N_words null mean 1.00 p=1.0000 | N_all null mean 0.21 p=0.2059
+  frame sum over turns: observed 2 | N_words null mean 2.04 p=0.8781 | N_all null mean 0.41 p=0.1304
+
+SECONDARY (quadrant counts; 4 quadrants x 68 turns, exploratory)
+  quadrant 0: observed max 3 | N_words null mean 3.00 p=0.8646 | N_all null mean 2.72 p=0.6072
+  quadrant 1: observed max 3 | N_words null mean 2.75 p=0.6697 | N_all null mean 2.64 p=0.5617
+  quadrant 2: observed max 4 | N_words null mean 2.81 p=0.0720 | N_all null mean 2.53 p=0.0715
+  quadrant 3: observed max 3 | N_words null mean 2.76 p=0.6872 | N_all null mean 2.53 p=0.4923
+
+VARIANT VERDICT: NO
+  (best turn k=22; p_max_w=0.2174, p_max_a=0.0990, p_k0_w=0.4918, p_k0_a=0.4958)
+
+====================================================================================================
+SUMMARY ACROSS VARIANTS
+====================================================================================================
+variant | groups | plant gate | best turn | best hits | p_max N_words | p_max N_all | k0 hits | p_k0 N_words | p_k0 N_all | verdict
+legacy | 22 | 5/5 | k=18 | 7 | 0.9530 | 0.4568 | 4 | 0.4808 | 0.3173 | NO
+rs_hook | 20 | 3/5 | - | - | - | - | - | - | - | control failed
+it | 20 | 5/5 | k=22 | 8 | 0.2174 | 0.0990 | 3 | 0.4918 | 0.4958 | NO
+
+variants with failed/void controls or no nulls: rs_hook
+OVERALL: INCOMPLETE - no passing variant beats the null, but at least one variant's control failed; see the variant line above.

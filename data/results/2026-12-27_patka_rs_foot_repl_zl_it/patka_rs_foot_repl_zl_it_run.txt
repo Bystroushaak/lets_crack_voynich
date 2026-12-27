@@ -1,0 +1,127 @@
+PREREGISTRATION (frozen before this run): patka_r_s_foot_repl_zl_it_v1
+  brick W2.PATKA.R2; seed=20261229 draws=2000 plant_eps=0.1
+  channels: hand, page, before, after, next_start
+  metric: S = sum of 5 empirical MIs via entropy formula; G-test cross-check
+  null: foot labels permuted within each dataset; margins held; one shared matrix
+  datasets: REVA_primary, ZL, IT, REVA_any_reading, REVA_drop_multi,
+            REVA_drop_conflict, RS_HOOK (unambiguous only)
+  gate on ZL (and IT): 5 plants eps=0.10 (z>=3 & MI(planted)>=0.5*max),
+        power eps=0.40 z>=3, 3 random negatives z<3; before manuscript score
+  verdict: control failed | yes | partly | no (rule in prereg.json)
+  hand splits: hands 1/2/3 on 4 non-hand channels S4, seed SEED+1000*hand
+
+SELF-TEST
+  MI self-test: got 0.188721875541, want 0.188721875541, vector 0.188721875541 -> PASS
+
+banner: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readin
+
+DATASET REVA_primary (first reading): N=2701 (r=2371, s=330); words=33176, meta={'multi_words_total': 48, 'words_with_occ_any': 2667, 'extra_words_alt_only': 3, 'conflict_words': 3, 'dropped_words': 0, 'dropped_occ': 0}
+MANUSCRIPT REVA_primary (independent entropy implementation):
+  hand        obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +14.81 | p_perm 0.0005 | G 30.61 df 2 p_G 2.26e-07 | p_chi2 3.48e-07
+  page        obs 0.1285 bits | null 0.0562 +- 0.0050 | z  +14.45 | p_perm 0.0005 | G 481.10 df 187 p_G 8.36e-28 | p_chi2 2.23e-28
+  before      obs 0.0428 bits | null 0.0078 +- 0.0019 | z  +18.32 | p_perm 0.0005 | G 160.44 df 29 p_G 3.84e-20 | p_chi2 2.84e-24
+  after       obs 0.0088 bits | null 0.0063 +- 0.0017 | z   +1.51 | p_perm 0.0815 | G 33.06 df 24 p_G 1.03e-01 | p_chi2 7.85e-02
+  next_start  obs 0.0173 bits | null 0.0098 +- 0.0022 | z   +3.52 | p_perm 0.0020 | G 64.84 df 36 p_G 2.24e-03 | p_chi2 3.26e-03
+  TOTAL S     obs 0.2057 bits | null 0.0806 +- 0.0061 | z  +20.55 | p_perm 0.0005 | G 770.05 df 278 p_G 8.61e-48 | p_chi2 nan
+  REVA check: z>=3 True, channel pattern True, close to recorded True -> PASS
+
+DATASET ZL (first reading): N=2701 (r=2372, s=329); words=33196, meta={'multi_words_total': 0, 'words_with_occ_any': 2664, 'extra_words_alt_only': 0, 'conflict_words': 0, 'dropped_words': 0, 'dropped_occ': 0}
+
+CONTROLS on ZL (run before the manuscript score):
+  plant_hand       S z +131.07 top page       MI(planted) 0.4022 / max 0.4488 -> PASS
+  plant_page       S z  +76.38 top page       MI(planted) 0.5733 / max 0.5733 -> PASS
+  plant_before     S z  +59.50 top before     MI(planted) 0.4030 / max 0.4030 -> PASS
+  plant_after      S z  +69.44 top after      MI(planted) 0.2713 / max 0.2713 -> PASS
+  plant_next_start S z  +84.54 top next_start MI(planted) 0.4921 / max 0.4921 -> PASS
+  power plant_after eps=0.40: S z   +3.05 MI(after) 0.0141
+  power plant_after eps=0.50: S z   +1.54 MI(after) 0.0066
+  negative random feet seed=101: S z   +0.41 -> PASS
+  negative random feet seed=102: S z   -1.06 -> PASS
+  negative random feet seed=103: S z   -0.80 -> PASS
+CONTROL GATE ZL: PASS (power at eps=0.40: YES)
+MANUSCRIPT ZL (verdict void if gate failed):
+  hand        obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +14.63 | p_perm 0.0005 | G 30.73 df 2 p_G 2.13e-07 | p_chi2 3.19e-07 | delta MI vs REVA +0.0000 (vs recorded +0.0000)
+  page        obs 0.1293 bits | null 0.0562 +- 0.0049 | z  +14.75 | p_perm 0.0005 | G 483.97 df 187 p_G 3.44e-28 | p_chi2 9.46e-29 | delta MI vs REVA +0.0008 (vs recorded +0.0008)
+  before      obs 0.0429 bits | null 0.0078 +- 0.0019 | z  +18.56 | p_perm 0.0005 | G 160.70 df 29 p_G 3.45e-20 | p_chi2 2.10e-24 | delta MI vs REVA +0.0001 (vs recorded +0.0001)
+  after       obs 0.0087 bits | null 0.0064 +- 0.0017 | z   +1.39 | p_perm 0.0945 | G 32.71 df 24 p_G 1.10e-01 | p_chi2 8.06e-02 | delta MI vs REVA -0.0001 (vs recorded -0.0001)
+  next_start  obs 0.0176 bits | null 0.0098 +- 0.0022 | z   +3.64 | p_perm 0.0025 | G 65.87 df 36 p_G 1.73e-03 | p_chi2 2.52e-03 | delta MI vs REVA +0.0003 (vs recorded +0.0003)
+  TOTAL S     obs 0.2067 bits | null 0.0807 +- 0.0061 | z  +20.66 | p_perm 0.0005 | G 773.98 df 278 p_G 2.43e-48 | p_chi2 nan | delta S vs REVA +0.0010 (vs recorded +0.0010)
+  VERDICT ZL: yes (gate PASS, z>=3 True, pattern True)
+
+DATASET IT (first reading): N=2828 (r=2476, s=352); words=32680, meta={'multi_words_total': 0, 'words_with_occ_any': 2789, 'extra_words_alt_only': 0, 'conflict_words': 0, 'dropped_words': 0, 'dropped_occ': 0}
+
+CONTROLS on IT (run before the manuscript score):
+  plant_hand       S z +135.07 top page       MI(planted) 0.3948 / max 0.4419 -> PASS
+  plant_page       S z  +80.89 top page       MI(planted) 0.5662 / max 0.5662 -> PASS
+  plant_before     S z  +63.68 top before     MI(planted) 0.3866 / max 0.3866 -> PASS
+  plant_after      S z  +41.99 top after      MI(planted) 0.1902 / max 0.1902 -> PASS
+  plant_next_start S z +107.90 top next_start MI(planted) 0.5214 / max 0.5214 -> PASS
+  power plant_after eps=0.40: S z   +0.55 MI(after) 0.0116
+  power plant_after eps=0.50: S z   +0.60 MI(after) 0.0084
+  negative random feet seed=101: S z   +0.27 -> PASS
+  negative random feet seed=102: S z   -0.38 -> PASS
+  negative random feet seed=103: S z   -0.13 -> PASS
+CONTROL GATE IT: FAIL (power at eps=0.40: NO)
+MANUSCRIPT IT (verdict void if gate failed):
+  hand        obs 0.0105 bits | null 0.0005 +- 0.0005 | z  +19.37 | p_perm 0.0005 | G 41.35 df 2 p_G 1.05e-09 | p_chi2 1.59e-09 | delta MI vs REVA +0.0024 (vs recorded +0.0023)
+  page        obs 0.1265 bits | null 0.0538 +- 0.0048 | z  +15.19 | p_perm 0.0005 | G 495.95 df 188 p_G 1.33e-29 | p_chi2 2.11e-28 | delta MI vs REVA -0.0020 (vs recorded -0.0020)
+  before      obs 0.0379 bits | null 0.0074 +- 0.0018 | z  +17.42 | p_perm 0.0005 | G 148.68 df 28 p_G 2.13e-18 | p_chi2 8.87e-21 | delta MI vs REVA -0.0049 (vs recorded -0.0049)
+  after       obs 0.0082 bits | null 0.0061 +- 0.0016 | z   +1.25 | p_perm 0.1114 | G 32.10 df 24 p_G 1.24e-01 | p_chi2 2.93e-02 | delta MI vs REVA -0.0006 (vs recorded -0.0006)
+  next_start  obs 0.0227 bits | null 0.0091 +- 0.0020 | z   +6.78 | p_perm 0.0005 | G 88.95 df 34 p_G 8.32e-07 | p_chi2 5.38e-07 | delta MI vs REVA +0.0054 (vs recorded +0.0054)
+  TOTAL S     obs 0.2059 bits | null 0.0769 +- 0.0058 | z  +22.06 | p_perm 0.0005 | G 807.04 df 276 p_G 1.72e-53 | p_chi2 nan | delta S vs REVA +0.0002 (vs recorded +0.0002)
+  VERDICT IT: control failed (gate FAIL, z>=3 True, pattern True)
+
+DATASET REVA_any_reading (any): N=2704 (r=2374, s=330); meta={'multi_words_total': 48, 'words_with_occ_any': 2667, 'extra_words_alt_only': 3, 'conflict_words': 3, 'dropped_words': 0, 'dropped_occ': 0}
+  hand        obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +14.95 | p_perm 0.0005 | G 30.84 df 2 p_G 2.01e-07 | p_chi2 3.13e-07 | delta MI vs REVA +0.0001
+  page        obs 0.1285 bits | null 0.0560 +- 0.0049 | z  +14.74 | p_perm 0.0005 | G 481.58 df 187 p_G 7.21e-28 | p_chi2 1.74e-28 | delta MI vs REVA -0.0000
+  before      obs 0.0429 bits | null 0.0078 +- 0.0019 | z  +18.80 | p_perm 0.0005 | G 160.70 df 29 p_G 3.45e-20 | p_chi2 2.40e-24 | delta MI vs REVA +0.0000
+  after       obs 0.0090 bits | null 0.0063 +- 0.0017 | z   +1.55 | p_perm 0.0755 | G 33.58 df 24 p_G 9.24e-02 | p_chi2 7.34e-02 | delta MI vs REVA +0.0001
+  next_start  obs 0.0173 bits | null 0.0099 +- 0.0021 | z   +3.49 | p_perm 0.0020 | G 64.84 df 36 p_G 2.24e-03 | p_chi2 3.23e-03 | delta MI vs REVA -0.0000
+  TOTAL S     obs 0.2058 bits | null 0.0805 +- 0.0060 | z  +20.77 | p_perm 0.0005 | G 771.54 df 278 p_G 5.34e-48 | p_chi2 nan | delta S vs REVA +0.0002 (vs recorded +0.0001)
+  rule check (SENSITIVITY, no separate gate): z>=3 True, pattern True -> PASS
+
+DATASET REVA_drop_multi (drop_multi): N=2694 (r=2366, s=328); meta={'multi_words_total': 48, 'words_with_occ_any': 2667, 'extra_words_alt_only': 3, 'conflict_words': 3, 'dropped_words': 48, 'dropped_occ': 7}
+  hand        obs 0.0082 bits | null 0.0006 +- 0.0006 | z  +13.57 | p_perm 0.0005 | G 30.45 df 2 p_G 2.44e-07 | p_chi2 4.04e-07 | delta MI vs REVA -0.0000
+  page        obs 0.1294 bits | null 0.0564 +- 0.0051 | z  +14.40 | p_perm 0.0005 | G 483.24 df 187 p_G 4.31e-28 | p_chi2 1.51e-28 | delta MI vs REVA +0.0009
+  before      obs 0.0436 bits | null 0.0078 +- 0.0018 | z  +19.58 | p_perm 0.0005 | G 162.74 df 29 p_G 1.47e-20 | p_chi2 1.10e-24 | delta MI vs REVA +0.0007
+  after       obs 0.0086 bits | null 0.0063 +- 0.0018 | z   +1.29 | p_perm 0.1029 | G 32.16 df 24 p_G 1.23e-01 | p_chi2 9.74e-02 | delta MI vs REVA -0.0002
+  next_start  obs 0.0175 bits | null 0.0099 +- 0.0022 | z   +3.44 | p_perm 0.0025 | G 65.38 df 36 p_G 1.96e-03 | p_chi2 2.70e-03 | delta MI vs REVA +0.0002
+  TOTAL S     obs 0.2072 bits | null 0.0809 +- 0.0062 | z  +20.28 | p_perm 0.0005 | G 773.98 df 278 p_G 2.43e-48 | p_chi2 nan | delta S vs REVA +0.0016 (vs recorded +0.0015)
+  rule check (SENSITIVITY, no separate gate): z>=3 True, pattern True -> PASS
+
+DATASET REVA_drop_conflict (drop_conflict): N=2698 (r=2370, s=328); meta={'multi_words_total': 48, 'words_with_occ_any': 2667, 'extra_words_alt_only': 3, 'conflict_words': 3, 'dropped_words': 3, 'dropped_occ': 3}
+  hand        obs 0.0083 bits | null 0.0005 +- 0.0005 | z  +14.04 | p_perm 0.0005 | G 30.91 df 2 p_G 1.94e-07 | p_chi2 3.29e-07 | delta MI vs REVA +0.0001
+  page        obs 0.1295 bits | null 0.0563 +- 0.0051 | z  +14.47 | p_perm 0.0005 | G 484.28 df 187 p_G 3.13e-28 | p_chi2 1.05e-28 | delta MI vs REVA +0.0010
+  before      obs 0.0437 bits | null 0.0079 +- 0.0019 | z  +18.54 | p_perm 0.0005 | G 163.34 df 29 p_G 1.14e-20 | p_chi2 8.28e-25 | delta MI vs REVA +0.0008
+  after       obs 0.0086 bits | null 0.0062 +- 0.0017 | z   +1.41 | p_perm 0.0910 | G 32.16 df 24 p_G 1.23e-01 | p_chi2 9.65e-02 | delta MI vs REVA -0.0002
+  next_start  obs 0.0174 bits | null 0.0098 +- 0.0022 | z   +3.49 | p_perm 0.0030 | G 65.18 df 36 p_G 2.06e-03 | p_chi2 2.86e-03 | delta MI vs REVA +0.0001
+  TOTAL S     obs 0.2074 bits | null 0.0807 +- 0.0062 | z  +20.39 | p_perm 0.0005 | G 775.87 df 278 p_G 1.32e-48 | p_chi2 nan | delta S vs REVA +0.0018 (vs recorded +0.0017)
+  rule check (SENSITIVITY, no separate gate): z>=3 True, pattern True -> PASS
+
+DATASET RS_HOOK: primary occurrences 2701, ambiguous (both r and s readings) 2701, unambiguous kept 0
+  RS_HOOK: every occurrence has both r and s readings -> foot unidentifiable; verdict undecided (diagnostic only, not a failure)
+
+SPLIT BY HAND (4 non-hand channels: page, before, after, next_start):
+  REVA_primary        hand 1: N=1450 (r=1273, s=177) page MI 0.1288 z  +9.31 | before MI 0.0339 z  +6.44 | after z +1.29 | S4 0.2013 z +11.17 p 0.0005
+  REVA_primary        hand 2: N=618  (r=574, s=44) page MI 0.1226 z  +7.26 | before MI 0.0628 z  +5.32 | after z +1.71 | S4 0.2437 z  +8.21 p 0.0005
+  REVA_primary        hand 3: N=633  (r=524, s=109) page MI 0.0988 z  +6.99 | before MI 0.1055 z +10.19 | after z +0.22 | S4 0.2730 z  +9.41 p 0.0005
+  ZL                  hand 1: N=1449 (r=1273, s=176) page MI 0.1302 z  +9.34 | before MI 0.0342 z  +6.22 | after z +1.26 | S4 0.2034 z +11.38 p 0.0005
+  ZL                  hand 2: N=619  (r=575, s=44) page MI 0.1225 z  +7.28 | before MI 0.0625 z  +5.46 | after z +1.78 | S4 0.2434 z  +8.58 p 0.0005
+  ZL                  hand 3: N=633  (r=524, s=109) page MI 0.0988 z  +6.99 | before MI 0.1055 z +10.19 | after z +0.24 | S4 0.2729 z  +9.39 p 0.0005
+  IT                  hand 1: N=1495 (r=1312, s=183) page MI 0.1267 z  +9.51 | before MI 0.0347 z  +6.91 | after z +2.91 | S4 0.2152 z +13.24 p 0.0005
+  IT                  hand 2: N=657  (r=612, s=45) page MI 0.1158 z  +7.43 | before MI 0.0486 z  +3.86 | after z +1.90 | S4 0.2337 z  +8.40 p 0.0005
+  IT                  hand 3: N=676  (r=552, s=124) page MI 0.0923 z  +6.62 | before MI 0.0879 z  +8.80 | after z -0.54 | S4 0.2325 z  +8.07 p 0.0005
+  REVA_any_reading    hand 1: N=1451 (r=1274, s=177) page MI 0.1287 z  +9.25 | before MI 0.0340 z  +6.28 | after z +1.32 | S4 0.2013 z +11.28 p 0.0005
+  REVA_any_reading    hand 2: N=620  (r=576, s=44) page MI 0.1223 z  +7.40 | before MI 0.0627 z  +5.55 | after z +1.78 | S4 0.2434 z  +8.57 p 0.0005
+  REVA_any_reading    hand 3: N=633  (r=524, s=109) page MI 0.0988 z  +6.99 | before MI 0.1055 z +10.19 | after z +0.22 | S4 0.2730 z  +9.41 p 0.0005
+  REVA_drop_multi     hand 1: N=1450 (r=1273, s=177) page MI 0.1288 z  +9.31 | before MI 0.0339 z  +6.44 | after z +1.29 | S4 0.2013 z +11.17 p 0.0005
+  REVA_drop_multi     hand 2: N=612  (r=569, s=43) page MI 0.1269 z  +7.80 | before MI 0.0652 z  +5.62 | after z +1.73 | S4 0.2519 z  +8.90 p 0.0005
+  REVA_drop_multi     hand 3: N=632  (r=524, s=108) page MI 0.0985 z  +7.09 | before MI 0.1082 z +10.50 | after z +0.20 | S4 0.2762 z  +9.82 p 0.0005
+  REVA_drop_conflict  hand 1: N=1450 (r=1273, s=177) page MI 0.1288 z  +9.31 | before MI 0.0339 z  +6.44 | after z +1.29 | S4 0.2013 z +11.17 p 0.0005
+  REVA_drop_conflict  hand 2: N=616  (r=573, s=43) page MI 0.1268 z  +7.95 | before MI 0.0652 z  +5.81 | after z +1.80 | S4 0.2510 z  +8.81 p 0.0005
+  REVA_drop_conflict  hand 3: N=632  (r=524, s=108) page MI 0.0985 z  +7.09 | before MI 0.1082 z +10.50 | after z +0.20 | S4 0.2762 z  +9.82 p 0.0005
+
+OVERALL VERDICT (W2.PATKA.R2): no
+  checks: reva_ok=True zl_gate=True zl_verdict=yes it_gate=False it_verdict=control failed multi_rules_ok=True (REVA_any_reading=True, REVA_drop_multi=True, REVA_drop_conflict=True)
+
+results written to patka_rs_foot_repl_zl_it_results.json
