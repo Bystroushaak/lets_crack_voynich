@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 27 Dec 2026
 
+- 21:50 · **In Astra's frame of four pointers and 17 inputs the fitted mark writes the clean pages no better than the same frame over the words of ring 1 in another order, or over prose words of the same lengths (I689).** Cells forced or excluded in that frame speak about the table, not about the wheel. → `docs/fakta/fakta.toml` (I689), `remotefox/astra/machines.toml`
 - 20:07 · **The drawn wheel read as a 4 x 17 syllable table, one cell one word, writes only 8 to 10 % of Currier B, less than a flat list of the same size and no more than dealt wheels (I688).** The first of two wheel searches with the criterion fixed beforehand stopped at stage 0; the criterion itself did not come into play. → `data/results/2026-12-27_wheel_syllable_table/README.md`, `docs/fakta/fakta.toml` (I688)
 - 18:52 · **The circles of text on f85r2 and the map lack `q` against the prose of the same page, though their words follow each other by the seam; the circles of f86v4 do not.** From a reviewed lab run; additions to I69, D9, E13, I682, I687, no new fact. → `docs/fakta/fakta.toml`, `remotefox/astra/machines.toml`
 - 16:18 · **On the second line of a paragraph words in `o` stand but lack `q` (19.6 % against 66.3 % on later lines); `q` among words in `o` thins at the end of every line and more at the paragraph end; labels have almost none against prose.** From a reviewed lab run; additions to E13, I682, I687, I686, I663, D9, no new fact. → `docs/fakta/fakta.toml`

@@ -12,7 +12,7 @@ kontrola = "Text written by the machine with each of the four moves is named cor
 skript = "data/results/2026-12-27_lab_next_pointer_direction/machine.py"
 verdikt = "open"
 vysledek = "Inside the frame the move next pointer against the clock leads (122 / 143 words written, 37 / 36 witnesses of its own), but a zigzag order of rows writes 120 / 122 and the mark 17.5 degrees is not beaten by dealt wheels (f66r: 157 against 172 ± 18, 80 of 100 at least as many; f85r1: 168 against 166 ± 22, 34 of 100); the cell stays open, not forced."
-fakta = []
+fakta = ["I689"]
 skripty = ["data/results/2026-12-27_lab_next_pointer_direction/machine.py", "data/results/2026-12-27_lab_next_pointer_direction/selection.py"]
 soubory = ["data/results/2026-12-27_lab_next_pointer_direction/run.txt"]
 data_v_gitu = true
@@ -52,3 +52,5 @@ Every quarter step has witnesses of its own (12 to 15 different joins): 4→3 `e
 **Limits.** The words are counted written alone on two clean pages, not Astra's cost of lines across B. Dealt and foreign rings have fewer usable settings (316 to 4 550 of 5 574), which goes against the null. The foreign words are from ZL outside both clean pages. The count is guarded by agreement with the reader of `table.py` (157 and 168).
 
 Updated at import on 27 Dec 2026 with the author's second null (a ring of foreign prose words, `selection.py --foreign`).
+
+Review note (27 Dec 2026, wheel agent): the dealing of whole words is the right null. The main table compares Astra's setting on the drawn wheel with the best setting of each dealt ring; same against same, from the output: best against best 166 and 183 (at least as many in 59 and 21 of 100), setting carried over from the other page 153 and 125 (58 and 86 of 100). All three readings put the drawing in the middle of the null. The sentence that the table 4x17 is not shown as the layout of the wheel is wider than the data: precisely, the content of the table from ring 1 is not told apart from the same words in another order or from other words of the book. See I689.
