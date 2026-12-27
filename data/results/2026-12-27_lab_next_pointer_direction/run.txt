@@ -1,0 +1,231 @@
+=== machine.py --reading zl ===
+Shortest pieces of the same contacts (I586, model short):
+  1: dar e rok v yv rod l dal i o a ya ch t s k yd
+  2: q m ra dar e ok rok v od k dal ai rop ar ch y ot
+  3: q m ar e ok v yv od k d pa r ya pch ot al yd
+  4: e ok v yv od k da n p r a ch yp l dk sh yd
+Both ways: 200 random messages per move written and read back.
+
+shortest pieces: clean words no single piece writes, written alone
+  f66r: 308 such words of 343
+    next pointer against the clock (the cell)  122   witnesses 37
+    next pointer with the clock                 56   witnesses 9
+    the opposite pointer                        77   witnesses 11
+    the same pointer                            95   witnesses 6
+  f85r1: 318 such words of 343
+    next pointer against the clock (the cell)  143   witnesses 36
+    next pointer with the clock                 61   witnesses 5
+    the opposite pointer                        77   witnesses 8
+    the same pointer                            79   witnesses 6
+
+pieces of the table: clean words no single piece writes, written alone
+  f66r: 308 such words of 343
+    next pointer against the clock (the cell)  141   witnesses 39
+    next pointer with the clock                 59   witnesses 11
+    the opposite pointer                        68   witnesses 11
+    the same pointer                            69   witnesses 5
+  f85r1: 318 such words of 343
+    next pointer against the clock (the cell)  160   witnesses 41
+    next pointer with the clock                 64   witnesses 6
+    the opposite pointer                        78   witnesses 9
+    the same pointer                            73   witnesses 4
+
+Quarter steps of the witnesses of the cell, shortest pieces (words with one reading only):
+  f66r (0 witnesses with more readings left out)
+    4 to 3:  36 joins, 15 different: e+d 13, ch+d 4, l+d 4, a+d 2, sh+d 2
+    3 to 2:  56 joins, 15 different: d+y 24, d+ai 12, q+ok 5, ok+ai 2, q+ot 2
+    2 to 1:  39 joins, 14 different: ai+i 20, k+o 2, ot+ch 2, ot+e 2, e+o 2
+    1 to 4:  47 joins, 12 different: i+n 16, ch+e 8, o+l 6, i+r 4, e+e 4
+  f85r1 (0 witnesses with more readings left out)
+    4 to 3:  38 joins, 13 different: e+d 19, ch+d 5, e+od 2, p+ar 2, sh+od 2
+    3 to 2:  51 joins, 13 different: d+y 25, d+ai 7, ok+ai 4, od+ai 3, ot+ai 2
+    2 to 1:  47 joins, 15 different: ai+i 24, ot+ch 4, ch+o 3, ch+e 2, q+o 2
+    1 to 4:  59 joins, 12 different: i+n 24, ch+e 13, e+e 5, t+e 3, o+r 3
+  f66r.51 word by word:
+    sair       -                            readings 0; moves that write it: 1
+    shekey     -                            readings 0; moves that write it: 0
+    qokeedar   2:q 1:o 4:k 3:e 2:e 1:dar    readings 2; moves that write it: 4
+    okal       4:ok 3:al                    readings 3; moves that write it: 3
+    okedy      -                            readings 0; moves that write it: 0
+    qokeedy    3:q 2:ok 1:e 4:e 3:d 2:y     readings 1; moves that write it: 1
+    qokal      2:q 1:o 4:k 3:al             readings 2; moves that write it: 3
+    okedy      -                            readings 0; moves that write it: 0
+    qokshd     -                            readings 0; moves that write it: 0
+
+Null: the four pieces of every input dealt among the pointers, 100 tables, shortest pieces
+  f66r
+    next pointer against the clock (the cell)  seen 122; dealt  52.2 +- 14.3; as many in 0
+    next pointer with the clock                seen  56; dealt  49.9 +- 13.8; as many in 35
+    the opposite pointer                       seen  77; dealt  53.6 +- 20.6; as many in 13
+    the same pointer                           seen  95; dealt  45.0 +- 15.4; as many in 0
+    against minus with the clock: seen +66; dealt, the better way minus the other 14.9 +- 11.9; as large in 0
+  f85r1
+    next pointer against the clock (the cell)  seen 143; dealt  58.6 +- 17.5; as many in 0
+    next pointer with the clock                seen  61; dealt  61.1 +- 17.7; as many in 50
+    the opposite pointer                       seen  77; dealt  57.2 +- 16.1; as many in 9
+    the same pointer                           seen  79; dealt  59.7 +- 17.4; as many in 12
+    against minus with the clock: seen +82; dealt, the better way minus the other 19.8 +- 14.9; as large in 0
+
+Null: the six orders in which a round can visit the four rows (1 4 3 2 is the cell, 1 2 3 4 its mirror)
+  f66r: 1 2 3 4: 56, 1 2 4 3: 50, 1 3 2 4: 120, 1 3 4 2: 55, 1 4 2 3: 110, 1 4 3 2: 122
+  f85r1: 1 2 3 4: 61, 1 2 4 3: 59, 1 3 2 4: 122, 1 3 4 2: 74, 1 4 2 3: 88, 1 4 3 2: 143
+
+Scale only, Currier B prose in zl: 23041 words, written alone
+  shortest pieces, 21622 words no single piece writes: next pointer against the clock 9583; next pointer with the clock 4345; the opposite pointer 5596; the same pointer 6072
+  pieces of the table, 21593 words no single piece writes: next pointer against the clock 11141; next pointer with the clock 4264; the opposite pointer 5397; the same pointer 5076
+
+Plant: 400 words of two to four inputs written by the machine with one move, then all moves asked
+  written with next pointer against the clock   counts 400, 233, 257, 267; named right: True
+  written with next pointer with the clock      counts 218, 400, 227, 264; named right: True
+  written with the opposite pointer             counts 224, 248, 400, 282; named right: True
+  written with the same pointer                 counts 242, 255, 244, 400; named right: True
+
+=== machine.py --reading it (the scale only; the rest is the same) ===
+Scale only, Currier B prose in it: 22755 words, written alone
+  shortest pieces, 21764 words no single piece writes: next pointer against the clock 9539; next pointer with the clock 4310; the opposite pointer 5601; the same pointer 6020
+  pieces of the table, 21735 words no single piece writes: next pointer against the clock 11124; next pointer with the clock 4223; the opposite pointer 5398; the same pointer 5040
+
+=== selection.py --rings 25 --deal 0 ===
+5574 settings in two directions; the ring holds 157 signs in 51 words
+the chosen setting ('pair', 'follow', 2, 175) reads 38 places, all between 75 and 121: ydshdydkalsotypchchyaropaiindalkarodyvrokeeydaramqok
+check: the count agrees with the reader of table.py on both pages for the chosen setting
+
+f66r, 343 words, the drawn ring: chosen setting against the clock 157, with the clock 91; rank 2 of 11148; best five [166, 157, 156, 155, 155], median 68; the best is ('clip', 'fixed', 0, 3159) direction -1
+
+f85r1, 343 words, the drawn ring: chosen setting against the clock 168, with the clock 85; rank 3 of 11148; best five [183, 169, 168, 166, 164], median 67; the best is ('clip', 'follow', 2, 3480) direction -1
+
+Null, batch 0: 25 rings with the words dealt in another order; usable settings per ring 1059 to 3737 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 170.1 +- 10.9, from 142 to 195; at least 157 in 23, at least 166 in 18
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 150.3, 19.8 +- 12.7 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 57.7 +- 8.7, from 45 to 79; at least 66 in 5
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 155.2 +- 19.0, from 120 to 195; at least 153 in 12, at least 157 in 11
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 163.0 +- 19.5, from 132 to 212; at least 168 in 7, at least 183 in 3
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 134.8, 28.2 +- 19.7 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 67.1 +- 8.2, from 54 to 84; at least 83 in 1
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 148.9 +- 23.0, from 116 to 212; at least 125 in 24, at least 168 in 4
+
+=== selection.py --rings 25 --deal 1 ===
+Null, batch 1: 25 rings with the words dealt in another order; usable settings per ring 927 to 4244 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 168.0 +- 16.8, from 136 to 202; at least 157 in 18, at least 166 in 12
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 141.6, 26.4 +- 18.5 fewer; as large a loss in 1
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 55.8 +- 8.6, from 39 to 75; at least 66 in 4
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 153.4 +- 22.4, from 117 to 195; at least 153 in 13, at least 157 in 10
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 163.5 +- 21.7, from 133 to 220; at least 168 in 7, at least 183 in 5
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 135.1, 28.4 +- 18.8 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 68.2 +- 9.9, from 49 to 89; at least 83 in 2
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 149.4 +- 23.9, from 110 to 214; at least 125 in 21, at least 168 in 3
+
+=== selection.py --rings 25 --deal 2 ===
+Null, batch 2: 25 rings with the words dealt in another order; usable settings per ring 694 to 4181 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 169.0 +- 18.2, from 142 to 209; at least 157 in 17, at least 166 in 11
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 151.5, 17.5 +- 13.7 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 55.6 +- 9.2, from 42 to 83; at least 66 in 4
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 159.7 +- 23.2, from 124 to 208; at least 153 in 15, at least 157 in 13
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 167.0 +- 24.1, from 129 to 237; at least 168 in 6, at least 183 in 5
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 139.0, 28.0 +- 19.2 fewer; as large a loss in 1
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 64.4 +- 10.2, from 46 to 90; at least 83 in 2
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 152.9 +- 32.3, from 109 to 229; at least 125 in 19, at least 168 in 6
+
+=== selection.py --rings 25 --deal 3 ===
+Null, batch 3: 25 rings with the words dealt in another order; usable settings per ring 879 to 4550 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 179.7 +- 21.1, from 146 to 238; at least 157 in 22, at least 166 in 18
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 151.9, 27.8 +- 18.6 fewer; as large a loss in 1
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 56.4 +- 10.3, from 41 to 81; at least 66 in 5
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 169.4 +- 27.3, from 119 to 238; at least 153 in 18, at least 157 in 17
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 169.9 +- 23.7, from 130 to 216; at least 168 in 14, at least 183 in 8
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 144.8, 25.0 +- 18.6 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 66.5 +- 9.1, from 50 to 86; at least 83 in 1
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 158.5 +- 28.5, from 112 to 216; at least 125 in 22, at least 168 in 10
+
+=== selection.py --rings 25 --plant --deal 0 ===
+5574 settings in two directions; the ring holds 157 signs in 51 words
+the chosen setting ('pair', 'follow', 2, 175) reads 38 places, all between 75 and 121: ydshdydkalsotypchchyaropaiindalkarodyvrokeeydaramqok
+
+plant, every word by the machine, 343 words, the drawn ring: chosen setting against the clock 343, with the clock 197; rank 1 of 11148; best five [343, 328, 328, 308, 273], median 58; the best is ('pair', 'follow', 2, 175) direction -1
+
+plant, half of the words by the machine, 343 words, the drawn ring: chosen setting against the clock 171, with the clock 115; rank 3 of 11148; best five [174, 174, 171, 158, 149], median 50; the best is ('pair', 'follow', 2, 173) direction -1
+
+Null, batch 0: 25 rings with the words dealt in another order; usable settings per ring 1059 to 3737 of 5574
+  plant, every word by the machine: the chosen setting of the drawn ring writes 343; the best setting of the drawn ring 343
+    best setting of a dealt ring on the page itself: 150.6 +- 19.1, from 124 to 193; at least 343 in 0, at least 343 in 0
+    the same setting in the other direction: drawn ring 197, 146 fewer; best settings of dealt rings 131.9, 18.7 +- 13.4 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 146 at ('pair', 'follow', 2, 175); dealt rings 45.5 +- 6.5, from 37 to 58; at least 146 in 0
+    setting picked on plant, half of the words by the machine, counted here: drawn ring 328; dealt rings 124.7 +- 30.0, from 80 to 193; at least 328 in 0, at least 343 in 0
+  plant, half of the words by the machine: the chosen setting of the drawn ring writes 171; the best setting of the drawn ring 174
+    best setting of a dealt ring on the page itself: 134.1 +- 14.1, from 100 to 166; at least 171 in 0, at least 174 in 0
+    the same setting in the other direction: drawn ring 115, 56 fewer; best settings of dealt rings 114.3, 19.8 +- 12.6 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 56 at ('pair', 'follow', 2, 175); dealt rings 43.8 +- 7.7, from 32 to 62; at least 56 in 2
+    setting picked on plant, every word by the machine, counted here: drawn ring 171; dealt rings 114.6 +- 21.5, from 79 to 160; at least 171 in 0, at least 171 in 0
+
+=== selection.py --rings 25 --plant --deal 1 ===
+Null, batch 1: 25 rings with the words dealt in another order; usable settings per ring 927 to 4244 of 5574
+  plant, every word by the machine: the chosen setting of the drawn ring writes 343; the best setting of the drawn ring 343
+    best setting of a dealt ring on the page itself: 148.3 +- 19.3, from 117 to 182; at least 343 in 0, at least 343 in 0
+    the same setting in the other direction: drawn ring 197, 146 fewer; best settings of dealt rings 131.4, 16.9 +- 9.5 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 146 at ('pair', 'follow', 2, 175); dealt rings 41.6 +- 7.7, from 31 to 64; at least 146 in 0
+    setting picked on plant, half of the words by the machine, counted here: drawn ring 328; dealt rings 126.9 +- 29.8, from 83 to 180; at least 328 in 0, at least 343 in 0
+  plant, half of the words by the machine: the chosen setting of the drawn ring writes 171; the best setting of the drawn ring 174
+    best setting of a dealt ring on the page itself: 130.4 +- 14.3, from 108 to 159; at least 171 in 0, at least 174 in 0
+    the same setting in the other direction: drawn ring 115, 56 fewer; best settings of dealt rings 112.4, 18.0 +- 13.5 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 56 at ('pair', 'follow', 2, 175); dealt rings 41.8 +- 6.1, from 34 to 55; at least 56 in 0
+    setting picked on plant, every word by the machine, counted here: drawn ring 171; dealt rings 114.8 +- 19.4, from 84 to 155; at least 171 in 0, at least 171 in 0
+
+=== selection.py --rings 25 --plant --deal 2 ===
+Null, batch 2: 25 rings with the words dealt in another order; usable settings per ring 694 to 4181 of 5574
+  plant, every word by the machine: the chosen setting of the drawn ring writes 343; the best setting of the drawn ring 343
+    best setting of a dealt ring on the page itself: 156.0 +- 22.9, from 117 to 201; at least 343 in 0, at least 343 in 0
+    the same setting in the other direction: drawn ring 197, 146 fewer; best settings of dealt rings 139.5, 16.5 +- 11.4 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 146 at ('pair', 'follow', 2, 175); dealt rings 43.8 +- 6.4, from 29 to 54; at least 146 in 0
+    setting picked on plant, half of the words by the machine, counted here: drawn ring 328; dealt rings 142.8 +- 25.8, from 100 to 190; at least 328 in 0, at least 343 in 0
+  plant, half of the words by the machine: the chosen setting of the drawn ring writes 171; the best setting of the drawn ring 174
+    best setting of a dealt ring on the page itself: 138.3 +- 15.5, from 115 to 171; at least 171 in 1, at least 174 in 0
+    the same setting in the other direction: drawn ring 115, 56 fewer; best settings of dealt rings 123.0, 15.3 +- 11.1 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 56 at ('pair', 'follow', 2, 175); dealt rings 40.8 +- 6.4, from 32 to 59; at least 56 in 1
+    setting picked on plant, every word by the machine, counted here: drawn ring 171; dealt rings 128.4 +- 20.8, from 93 to 166; at least 171 in 0, at least 171 in 0
+
+=== selection.py --rings 25 --plant --deal 3 ===
+Null, batch 3: 25 rings with the words dealt in another order; usable settings per ring 879 to 4550 of 5574
+  plant, every word by the machine: the chosen setting of the drawn ring writes 343; the best setting of the drawn ring 343
+    best setting of a dealt ring on the page itself: 159.6 +- 24.2, from 129 to 208; at least 343 in 0, at least 343 in 0
+    the same setting in the other direction: drawn ring 197, 146 fewer; best settings of dealt rings 143.1, 16.4 +- 9.4 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 146 at ('pair', 'follow', 2, 175); dealt rings 45.7 +- 5.2, from 37 to 56; at least 146 in 0
+    setting picked on plant, half of the words by the machine, counted here: drawn ring 328; dealt rings 134.6 +- 32.2, from 76 to 195; at least 328 in 0, at least 343 in 0
+  plant, half of the words by the machine: the chosen setting of the drawn ring writes 171; the best setting of the drawn ring 174
+    best setting of a dealt ring on the page itself: 141.2 +- 20.2, from 106 to 178; at least 171 in 3, at least 174 in 2
+    the same setting in the other direction: drawn ring 115, 56 fewer; best settings of dealt rings 127.5, 13.6 +- 9.4 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 56 at ('pair', 'follow', 2, 175); dealt rings 39.9 +- 6.0, from 29 to 56; at least 56 in 1
+    setting picked on plant, every word by the machine, counted here: drawn ring 171; dealt rings 122.2 +- 24.8, from 81 to 178; at least 171 in 1, at least 171 in 1
+
+=== selection.py --rings 25 --foreign --deal 0 ===
+Null, batch 0: 25 rings with words of Currier B prose of the same lengths; usable settings per ring 316 to 2377 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 173.8 +- 26.1, from 130 to 236; at least 157 in 17, at least 166 in 14
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 150.8, 23.0 +- 16.3 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 55.9 +- 10.0, from 36 to 80; at least 66 in 5
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 163.7 +- 26.4, from 114 to 235; at least 153 in 15, at least 157 in 14
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 172.6 +- 24.2, from 140 to 234; at least 168 in 14, at least 183 in 10
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 145.2, 27.4 +- 18.3 fewer; as large a loss in 0
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 71.0 +- 15.2, from 42 to 108; at least 83 in 6
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 160.3 +- 31.0, from 109 to 234; at least 125 in 22, at least 168 in 11
+
+=== selection.py --rings 25 --foreign --deal 1 ===
+Null, batch 1: 25 rings with words of Currier B prose of the same lengths; usable settings per ring 335 to 3330 of 5574
+  f66r: the chosen setting of the drawn ring writes 157; the best setting of the drawn ring 166
+    best setting of a dealt ring on the page itself: 170.0 +- 25.1, from 127 to 216; at least 157 in 18, at least 166 in 14
+    the same setting in the other direction: drawn ring 91, 66 fewer; best settings of dealt rings 147.4, 22.7 +- 17.1 fewer; as large a loss in 1
+    largest loss by turning the direction among all settings: drawn ring 66 at ('pair', 'follow', 2, 175); dealt rings 57.3 +- 11.6, from 35 to 78; at least 66 in 6
+    setting picked on f85r1, counted here: drawn ring 153; dealt rings 155.8 +- 32.1, from 99 to 216; at least 153 in 13, at least 157 in 11
+  f85r1: the chosen setting of the drawn ring writes 168; the best setting of the drawn ring 183
+    best setting of a dealt ring on the page itself: 169.0 +- 27.1, from 108 to 214; at least 168 in 13, at least 183 in 9
+    the same setting in the other direction: drawn ring 85, 83 fewer; best settings of dealt rings 139.0, 30.1 +- 26.6 fewer; as large a loss in 1
+    largest loss by turning the direction among all settings: drawn ring 83 at ('pair', 'follow', 2, 175); dealt rings 68.2 +- 15.7, from 44 to 122; at least 83 in 2
+    setting picked on f66r, counted here: drawn ring 125; dealt rings 157.3 +- 31.3, from 87 to 214; at least 125 in 21, at least 168 in 8

@@ -37,6 +37,7 @@ already here: `rigid_line` (I677) and `difference_table` (I678).
   folio split, position-matched shuffle; a fact lookup over `docs/fakta/fakta.toml`. `attach_voynich_box()` puts
   `scripts/` on the path for `box`.
 - `build_data.py`: rebuilds `data/` from `box.sources`.
+- `table.py`, `TABLE.toml`: the lab's table of operations (what the hand must do on the wheel for the odd places to make sense), run both ways; state of 27 Dec 2026. `probes.py`: helpers the table runs import.
 - `data/`: the exported corpora the runs read.
 
 ## Running a lab run

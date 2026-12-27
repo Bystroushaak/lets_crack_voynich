@@ -1,0 +1,45 @@
+===== --reading zl =====
+Moves from spans agree with the reader on all 565 pairs of words of the clean pages
+
+The move across each space (. = the table does not write both words, ? = more than one move fits):
+  f66r.51   sair [.] shekey [.] qokeedar [?] okal [?] okedy [3] qokeedy [3] qokal [?] okedy [0] qokshd
+  f66r.54   qokeeody [?] qokeody [?] qokeody [?] qokar [.] sheky [.] qokeeody [?] okedy [.] kodary
+  f85r1.3   tarar [.] otedy [.] opcheey [.] ykdair [.] chy [.] qotedy [0] qokchdy [.] otedy [.] cheol [.] saiin [.] otedam
+  f85r1.5   tchedy [.] kchedy [.] qodaiin [.] olkeedy [.] oraiin [.] olshedy [.] okchy [.] kedy [1] tedy [1] tdam
+  f85r1.19  okchy [.] okchdy [.] otchedy [2] dam [2] lam
+  f85r1.24  tedair [.] ykeedy [.] dain [.] cheedy [?] qokar [?] chedy [?] okar [?] sheekeey [0] qokedy [.] olchedy
+
+the clean pages f66r and f85r1: 68 lines, 112 spaces with one move only  (move 0: 29, move 1: 20, move 2: 27, move 3: 36)
+  two such spaces of one line want the same move: 41 of 133 (30.8%)
+  the same words shuffled in the line: 25.9% +- 4.3%, z +1.1, reached by 25 of 200
+
+Currier B prose in zl (scale only): 2449 lines, 4236 spaces with one move only  (move 0: 1127, move 1: 879, move 2: 828, move 3: 1402)
+  two such spaces of one line want the same move: 1248 of 4713 (26.5%)
+  the same words shuffled in the line: 25.1% +- 0.6%, z +2.2, reached by 4 of 200
+
+Check of the test on 20 planted texts each (inputs of 1213 words the table writes):
+  one move for the line        agreement 99.7% to 100.0%; z +101.8 to +218.3; z at +3 or more in 20 of 20
+  a move drawn at every space  agreement 24.0% to 25.6%; z -2.5 to +1.2; z at +3 or more in 0 of 20
+
+===== --reading it =====
+Moves from spans agree with the reader on all 565 pairs of words of the clean pages
+
+The move across each space (. = the table does not write both words, ? = more than one move fits):
+  f66r.51   sair [.] shekey [.] qokeedar [?] okal [?] okedy [3] qokeedy [3] qokal [?] okedy [0] qokshd
+  f66r.54   qokeeody [?] qokeody [?] qokeody [?] qokar [.] sheky [.] qokeeody [?] okedy [.] kodary
+  f85r1.3   tarar [.] otedy [.] opcheey [.] ykdair [.] chy [.] qotedy [0] qokchdy [.] otedy [.] cheol [.] saiin [.] otedam
+  f85r1.5   tchedy [.] kchedy [.] qodaiin [.] olkeedy [.] oraiin [.] olshedy [.] okchy [.] kedy [1] tedy [1] tdam
+  f85r1.19  okchy [.] okchdy [.] otchedy [2] dam [2] lam
+  f85r1.24  tedair [.] ykeedy [.] dain [.] cheedy [?] qokar [?] chedy [?] okar [?] sheekeey [0] qokedy [.] olchedy
+
+the clean pages f66r and f85r1: 68 lines, 112 spaces with one move only  (move 0: 29, move 1: 20, move 2: 27, move 3: 36)
+  two such spaces of one line want the same move: 41 of 133 (30.8%)
+  the same words shuffled in the line: 25.9% +- 4.3%, z +1.1, reached by 25 of 200
+
+Currier B prose in it (scale only): 2437 lines, 4117 spaces with one move only  (move 0: 1138, move 1: 834, move 2: 792, move 3: 1353)
+  two such spaces of one line want the same move: 1180 of 4431 (26.6%)
+  the same words shuffled in the line: 25.2% +- 0.7%, z +2.3, reached by 1 of 200
+
+Check of the test on 20 planted texts each (inputs of 1220 words the table writes):
+  one move for the line        agreement 99.7% to 100.0%; z +106.3 to +183.4; z at +3 or more in 20 of 20
+  a move drawn at every space  agreement 23.7% to 26.1%; z -3.1 to +2.2; z at +3 or more in 0 of 20
