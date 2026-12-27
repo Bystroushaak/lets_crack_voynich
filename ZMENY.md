@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 27 Dec 2026
 
+- 10:14 · **Two walls from the lab: a bare gallows inside a line does not start a unit, and the front `qo` / `o` keeps no memory along a line.** A likeness inside a line must be measured against a null from the same page that keeps the seam; against such a null the same word next to itself carries no surplus (I448), and the same word two apart is a small +0.2 points in B only (F6). → `remotefox/astra/machines.toml`, `docs/fakta/fakta.toml` (I448, F6, I687)
 - 09:55 · **Towards the end of a paragraph fewer words begin with `q`: the last word 7 % against 21 % in B, 3 % against 15 % in A (I687).** About half is the line end as such; with the same body `o` and, in B, `ol` / `al` stand in front instead. → `docs/fakta/fakta.toml` (I687)
 
 ## 26 Dec 2026
