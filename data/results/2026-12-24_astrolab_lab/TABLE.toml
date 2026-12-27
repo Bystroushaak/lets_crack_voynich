@@ -30,8 +30,9 @@ among 5,574 settings in two directions is not above chance on the clean pages. W
 in another order onto the same places, the best setting writes as many words alone as the chosen one in 80 of 100 \
 rings on f66r (157 of 343 words) and in 34 of 100 on f85r1 (168 of 343). A page written whole by the machine is \
 reached by no dealt ring, a page half written by it by 4 of 100. A ring filled with 51 words of Currier B prose \
-of the same lengths does as well (as many words in 35 and 27 of 50). A cell forced or excluded in this frame speaks \
-about this table, one of many as good, not yet about the drawn wheel."""
+of the same lengths does as well (as many words in 35 and 27 of 50). This judges one way of use (four pointers at \
+this mark, shortest pieces, words alone), which does not stand out. It does not judge the wheel: the wheel is \
+given, the table looks for the way it was used, and this frame is one candidate way among others."""
 
 [pieces]
 status = "open"
@@ -161,8 +162,64 @@ anchor = "f85r1.19 wants the move 2 twice and f85r1.5 the move 1 twice, but f66r
 run = "runs/fable_astrolab/2026-12-27_move_set_for_line"
 note = "Text written by the machine with one move for the line agrees in 99.7 to 100 %. With hold-across-space (neon_astrolab) this leaves no known rule at a space: of 4236 spaces of B with one move only the moves 0 to 3 take 1127, 879, 828 and 1402."
 
+[[operation]]
+id = "e-step-down-on-stay"
+when = "at a space when the core stays the same"
+do = "step one glyph inward along the e-run (ee -> e -> 0) on the inner wheel item"
+status = "excluded"
+places = ["f66r.54", "f66r.51"]
+anchor = "f66r.54 writes 2->1->1->0 (qokeeody qokeody qokeody qokar), but f66r.51 goes up (okal->okedy->qokeedy 0->1->2) and f85r1 has 3 down vs 4 up; the apparent 61.2% / 72.2% drop in B is the -y->q seam and collapses to 46.7% ZL (14 vs 16) / 50.0% IT (16 vs 16) on qok..dy->qok..dy inside lines (PLANT 90.0%, RT 187/200)"
+run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
+
+[[operation]]
+id = "ring-switch-whole-or-glue"
+when = "at one fixed standing of f57v"
+do = "switch between gluing R1 head + R3/R4 tail and copying a whole item from R1, R3, or R4"
+status = "excluded"
+places = ["f66r.54", "f66r.51", "f85r1.30"]
+anchor = "turn=59 (254.9 deg) writes 6/8 words of f66r.54 (qokeeody qokeody qokeody qokar sheky qokeeody), but the same standing writes only 2/9 of f66r.51 and 1/10 of f85r1.30, best standing covers 66/647 (10.2%) of f66r+f85r1, and whole-wheel items show zero persistence in B (8.91% vs 8.76%, line-shuf 9.59%, p=84/100 ZL, 71/100 IT)"
+run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
+
+[[operation]]
+id = "unwritten-r2-fixed-slice"
+when = "on an unwritten sign of row 2 (v, @169;v, @170;, @171;, @172;)"
+do = "reverse direction, half-turn (+34), switch ring (R1->R3->R4), or copy whole item instead of emitting the unwritten sign, over fixed 2-unit slices of nearest ring items"
+status = "excluded"
+places = ["f66r.54", "f85r1.30"]
+anchor = "all four actions write 0/8 on f66r.54, 0/10 on f85r1.30, 3.2%-7.9% of f66r+f85r1, and collapse to 0-1/100 unique round-trip readings because 68 R2 places project onto 31-51 ring items"
+run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
+
+[[operation]]
+id = "hold-tail-step-front"
+when = "at a space between two different cores"
+do = "hold the inner ring tail fixed while stepping only the outer front (e.g. tchedy kchedy, kedy tedy, shedy qokedy)"
+status = "open"
+places = ["f85r1.5", "f85r1.3", "f66r.51"]
+anchor = "f85r1 has 7/107 (6.54% vs 3.88%, p=3/100; f66r 0/107); in body lines of B excluding AA and q-toggles (bare_core_a != bare_core_b), exact same tail (len>=2) beats same-paragraph + exact a[-3:] null in ZL (274/4306 = 6.36% vs 5.80%, p=1/100) and IT (270/4326 = 6.24% vs 5.74%, p=2/100); RT 145/200, PLANT 28.1% vs 15.1% (p=0/50)"
+run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
+
 # ---------------------------------------------------------------------------------------------------------------
 # Places: odd lines of the clean pages. A place is a constraint; it waits for the cell that writes it.
+
+[[operation]]
+id = "gallows-into-bench-after-bench"
+when = "a gallows (`k`, `t`) and a bench follow a bench in the same word"
+do = "the gallows is written inside the second bench (`ch k ch` becomes `chckh`), not beside it"
+status = "forced"
+places = ["f85r1.8"]
+anchor = "one line writes `chckhdy` right after a bench and `qotchdy`, `qokchdy`, `otchy` after `o`; on the clean pages 15 of 15 pairs with `k` or `t` right after a bench are inside, in Currier B prose 407 of 419 (ZL; IT 409 of 422)"
+run = "runs/fable_astrolab/2026-12-28_bench_state"
+note = "A rule of writing outside the frame: the reader undoes it before any use of the wheel. A machine with one state (a bench switches it on, `e` `o` `a` keep it, any other sign and the space switch it off), read off the odd leaves, writes 1078 of 1235 pairs of the even leaves right (always beside 733; forms dealt again among the pairs -1.4 +- 2.8, 0 of 100; three plants 0 of 100 each). Tried beside it: always one form, the sign right before only (1067), the state carried across spaces (adds nothing). Open parts: with `e` or `o` between the bench and the pair 224 of 257, `p` and `f` right after a bench 33 of 45. About three quarters of the gallows in a bench (683 of 925 in B prose) stand after a bench and say nothing of their own."
+
+[[operation]]
+id = "gallows-inside-at-word-start"
+when = "a word starts with a gallows and a bench, also after `o` or `qo`"
+do = "the gallows goes inside the bench or stays beside it by something carried from the word before; what that is on the wheel is not known"
+status = "open"
+places = ["f85r1.2", "f85r1.8"]
+anchor = "`qocthdy` (f85r1.2) and `qotchdy` (f85r1.8) are one word written both ways; I330, I384: after a word in `-n` the bench is frequent, in the first word of a line almost never"
+run = "runs/fable_astrolab/2026-12-28_bench_state"
+note = "This is where the form is free and can be the trace of a step: 159 of 832 pairs with `k` or `t` at a word start in B prose are inside (ZL). The one state of gallows-into-bench-after-bench does not reach it, the space switches it off."
 
 [[place]]
 locus = "f66r.51"
@@ -218,3 +275,13 @@ odd = "`shdar ypchdar` and `dar ypchdy`: input 13 starts mid-line on pointer 4 t
 locus = "f85r1.25"
 words = "schedaiir oteody chcthdy qokaiin ykchedy"
 odd = "`qokaiin` forces the `else -> qok` branch at P3:1 (unwritable under plain `q`), beside `qokeedy`/`qokal` in f66r.51 forcing `o -> q`"
+
+[[place]]
+locus = "f85r1.8"
+words = "daiin chckhdy qotchdy opchsd qokchdy otchy qodal daiin dal shdar oram"
+odd = "one line writes the gallows inside the bench once, right after a bench, and beside the bench three times, after `o`"
+
+[[place]]
+locus = "f85r1.2"
+words = "yoiin cheey qocthdy otedy dol ar,aiin okshd okchedy otedy chckhdy otam"
+odd = "`qocthdy`: the word of f85r1.8 `qotchdy` with the gallows inside the bench, at a word start after `qo`"
