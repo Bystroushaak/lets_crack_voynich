@@ -1,0 +1,86 @@
+======================================================================================================================
+PART 1: EXACT PHYSICAL GEOMETRY OF ALL 10 v-BEAKS + 4x @169;v + RED MARKS ON LITERAL f57v
+======================================================================================================================
+Quarter boundaries (deg): [308.55, 46.25, 135.2, 219.85]
+
+Inventory of all 10 v-beaks across R1-R4 (+ 4x @169;v on R2; total unwritten marks = 29):
+Ring  Pl   Text Red   Angle |       R1_rad   R2_rad       R3_rad     R4_rad |    dQ0
+--------------------------------------------------------------------------------------------
+  R1   0      v  no  309.15 |            v        o        daiin          v |   0.6d
+  R1   3     vs YES  334.40 |           vs        x       ofchey          m |  25.8d
+  R1  35      v  no  196.32 |            v    @170;           sh     teodar | 112.2d
+  R2   4      v  no  329.77 |        soeos        v       ofchey          m |  21.2d
+  R2  21      v  no   65.17 |         ofol        v           yf          l | 116.6d
+  R2  38      v  no  155.03 |       pchchy        v            x          y | 153.5d
+  R2  55      v  no  235.50 |         okal        v        @172;      sheky |  73.1d
+  R3  20     vo YES  176.32 |          dal        p           vo      @170; | 132.2d
+  R3  30      v  no  293.98 |         sher        e            v          o |  14.6d
+  R4   1      v  no  307.12 |            v        o        daiin          v |   1.4d
+
+Closest cross-ring unwritten-mark alignments (R1/R3/R4 vs R2, within <= 8.0 deg):
+  R1: 3     vs (RED 334.40d) <-> R2: 4      v (329.77d) | delta = 4.62 deg
+  R1:35      v (blk 196.32d) <-> R2:46  @170; (195.38d) | delta = 0.95 deg
+  R3:20     vo (RED 176.32d) <-> R2:43 @169;v (180.72d) | delta = 4.40 deg
+  R3:25  @172; (blk 235.15d) <-> R2:55      v (235.50d) | delta = 0.35 deg
+  R3:30      v (blk 293.98d) <-> R2:67  @172; (298.65d) | delta = 4.67 deg
+  R4: 7  @170; (blk 182.00d) <-> R2:43 @169;v (180.72d) | delta = 1.28 deg
+
+--- Circular-Rotation Permutation Tests (10,000x random independent rotations of R1, R3, R4) ---
+  1) Bare-v pair |R1 - R4| <=  2.02 deg : p = 226/10000 (2.26%)
+  2) Bare-v triple span(R1,R3,R4) <= 15.17 deg : p = 83/10000 (0.83%)
+  3a) Bare-v triple anchored to Q0 (308.55d, max <= 14.57d): p = 12/10000 (0.12%)
+  3b) Bare-v triple anchored to ANY R2 quarter start (4x corrected): p = 44/10000 (0.44%)
+  4) Unwritten marks R1/R3/R4 matching R2 unwritten (<=5.0d): obs = 6/9 vs null 4.64/9, p = 2716/10000 (27.16%)
+  5) Unwritten marks R1/R3/R4 matching R2 unwritten (<=2.0d): obs = 3/9 vs null 1.97/9, p = 3063/10000 (30.63%)
+  6) Vernier schedule (R1's 3 v-marks vs R2's 4 v-beaks, <=5d over 360 steps): 0 hits: 240d (66.7%), 1 hits: 120d (33.3%)
+
+======================================================================================================================
+PART 2 & 3: 100%-RT SEAM-COMPATIBLE WHEEL CIPHERS (M89 x M91) + NEW SEAM-RESIDUAL DETECTORS
+======================================================================================================================
+
+--- 2. Round-Trip Verification (All 83 Folios, 23,084 Words) ---
+  [OK] SC0_FREE_HAND     : 0-PT NULL
+  [OK] SC1_10BEAK_PHYS   : 100.0% RT (23084 syms)
+  [OK] SC2A_STATIC_17    : 100.0% RT (23084 syms)
+  [OK] SC2B_10FSM_17     : 100.0% RT (23084 syms)
+  [OK] SC3A_STATIC_2BIT  : 100.0% RT (23084 syms)
+  [OK] SC3B_10FSM_2BIT   : 100.0% RT (23084 syms)
+
+--- 3A. Classical 10-Wall Scorecard (5 Local B Walls + E->P/P->E + K3/STEP4 + ParaF5) ---
+Corpus             | K4_SD  SH->q  Hap% TTR1k      AA/ABA |  E->P/P->E |    K3     S4    PF5
+--------------------------------------------------------------------------------------------
+SC0_FREE_HAND      | 1.08x  +8.6p 22.1% 0.502   0.10/0.62 |  215/ 10 (21.0x) | 1.01x    0/1 -0.16p
+SC1_10BEAK_PHYS    | 0.98x +11.9p  0.0% 0.158   0.16/1.19 |  180/  4 (44.8x) | 0.89x    0/5 +0.00p
+SC2A_STATIC_17     | 1.02x  +8.5p 22.3% 0.495   0.08/0.71 |  206/ 10 (21.4x) | 2.63x    0/4 +0.11p
+SC2B_10FSM_17      | 1.09x  +8.3p 21.5% 0.506   0.11/0.65 |  215/ 10 (22.3x) | 2.10x    0/2 +0.14p
+SC3A_STATIC_2BIT   | 0.97x  +8.8p 22.0% 0.506   0.14/0.54 |  213/ 11 (20.2x) | 0.00x    0/0 +0.12p
+SC3B_10FSM_2BIT    | 1.06x  +8.8p 23.9% 0.497   0.07/0.66 |  221/  9 (23.5x) | 0.00x    0/0 +0.23p
+M66_0PT_CODEX      | 1.35x +14.1p 69.2% 0.463   0.39/0.75 |   70/  9 ( 8.2x) | 0.73x    0/1 +0.53p
+CURRIER_B_ZL       | 1.78x +16.5p 67.9% 0.494   0.92/1.02 |  249/ 17 (15.0x) | 1.38x   0/15 +0.45p
+CURRIER_B_IT       | 1.79x +16.1p 67.1% 0.502   0.92/0.95 |  234/ 16 (14.5x) | 1.41x   0/13 +0.28p
+
+--- 3B. NEW Seam-Residual Cryptanalytic Detectors (Strict Blind EVEN Folios, 40x within-folio seam shuffle) ---
+Corpus             |  D1_ResMI    p1 |   D2_LZMA    p2 | D3_Surp |  D4_AC1    p4
+--------------------------------------------------------------------------------
+SC0_FREE_HAND      |    -1.3mb 26/40 |   +14.7mb  1/40 |   8.60b | -0.0359 40/40
+SC1_10BEAK_PHYS    |    +8.2mb  3/40 |    +1.8mb 17/40 |   7.65b | -0.0085 33/40
+SC2A_STATIC_17     |   +22.5mb  0/40 |   +13.3mb  3/40 |   8.66b | -0.0222 40/40
+SC2B_10FSM_17      |    +3.1mb 11/40 |   +12.0mb  3/40 |   8.64b | -0.0105 34/40
+SC3A_STATIC_2BIT   |    +5.4mb  6/40 |    -3.3mb 31/40 |   8.65b | -0.0270 40/40
+SC3B_10FSM_2BIT    |    +3.2mb 10/40 |    -6.6mb 35/40 |   8.55b | -0.0230 40/40
+M66_0PT_CODEX      |    +9.0mb  1/40 |    +9.9mb  8/40 |  10.58b | +0.0184  1/40
+CURRIER_B_ZL       |   +38.6mb  0/40 |   +25.4mb  0/40 |  10.51b | +0.0609  0/40
+CURRIER_B_IT       |   +29.9mb  0/40 |   +11.1mb  4/40 |   9.59b | +0.0548  0/40
+
+--- 3C. Strict BODY-Only Confounder-Controlled Residual (within-PARA + exact_prev_E + sh/ch bench, 40x) ---
+Corpus             |   B_ResMI    p1 |    B_LZMA    p2 |   B_AC1    p4
+----------------------------------------------------------------------
+SC0_FREE_HAND      |    +2.8mb 13/40 |    +6.6mb 11/40 | -0.0282 40/40
+SC1_10BEAK_PHYS    |    -2.3mb 25/40 |    +1.0mb 23/40 | -0.0142 36/40
+SC2A_STATIC_17     |    +8.2mb  2/40 |    +6.8mb 11/40 | -0.0028 23/40
+SC2B_10FSM_17      |    -7.5mb 40/40 |    -6.0mb 34/40 | -0.0207 39/40
+SC3A_STATIC_2BIT   |    -0.5mb 21/40 |    -7.5mb 35/40 | -0.0213 39/40
+SC3B_10FSM_2BIT    |    +3.4mb 14/40 |   +14.0mb  1/40 | -0.0207 39/40
+M66_0PT_CODEX      |    +5.4mb  8/40 |    -3.1mb 29/40 | -0.0085 37/40
+CURRIER_B_ZL       |   +13.1mb  0/40 |    -3.2mb 26/40 | +0.0369  0/40
+CURRIER_B_IT       |    +5.1mb  4/40 |   +22.4mb  0/40 | +0.0266  0/40
