@@ -1,0 +1,165 @@
+================================================================================================
+PART 1: REVERSIBLE `wheel_vm` CARDS + CALIBRATED PLANT RECOVERY OF SOURCE ENDING
+================================================================================================
+  Card `line-end-ar-to-am   `: RT interior=100/100 unique, line-end=100/100 unique
+  Card `line-end-aiin-to-am `: RT interior=100/100 unique, line-end=100/100 unique
+  Card `line-end-y-to-am    `: RT interior=100/100 unique, line-end=100/100 unique
+  PLANT (`-ar` -> `-am` 70%): top recovered = -ar (0.843) vs 2nd = -aiin (0.824) | gap=+0.019
+  PLANT (`-aiin` -> `-am` 70%): top recovered = -aiin (0.936) vs 2nd = -ar (0.892) | gap=+0.044
+  PLANT (`-y` -> `-am` 70%): top recovered = -y (0.903) vs 2nd = -or (0.300) | gap=+0.603
+
+================================================================================================
+PART 2: BLIND ODD -> EVEN ANALYSIS ON CURRIER B (ZL)
+================================================================================================
+
+  [ODD (fit)] body line-end `-m`: 131/687 (19.07%) | paragraph-end `-m`: 15/216 (6.94%) | inside `-m`: 28/6321 (0.44%)
+  [ODD (fit)] Line-end `-am` stems (103 tok, 57 types) vs inside sources:
+    vs -A_FAMILY  : cosine=0.781 | stem_cov= 80.6%
+    vs -aiin      : cosine=0.736 | stem_cov= 65.0%
+    vs -ain       : cosine=0.731 | stem_cov= 59.2%
+    vs -ar        : cosine=0.761 | stem_cov= 63.1%
+    vs -al        : cosine=0.807 | stem_cov= 71.8%
+    vs -y         : cosine=0.192 | stem_cov= 77.7%
+    vs -dy        : cosine=0.035 | stem_cov= 25.2%
+    vs -ol        : cosine=0.330 | stem_cov= 62.1%
+    vs -or        : cosine=0.439 | stem_cov= 58.3%
+    vs -BARE_WORD : cosine=0.109 | stem_cov= 61.2%
+    vs -BARE_LR   : cosine=0.171 | stem_cov= 18.4%
+  [ODD (fit)] `-am` stem anatomy: A_family_only=5 (4.9%), A_and_y_shared=63 (61.2%), y_only=7 (6.8%), bare_LR+am=18 (17.5%), unseen_stem=10 (9.7%)
+  [ODD (fit)] `-om` stems (8 tok): end_in_l/r=6/8, whole_inside_word=8/8, A_family_stem=5/8 | examples=[('or', 2), ('ral', 1), ('r', 1), ('qokal', 1), ('l', 1), ('qot', 1)]
+  [ODD (fit)] Ending survival at body line-end (if 1-to-1 deterministic rewrite, source must -> ~0%):
+    -aiin : inside=10.93% -> line-end= 5.82% (delta=-5.11 pp, survival=0.53x)
+    -ain  : inside= 6.69% -> line-end= 4.08% (delta=-2.62 pp, survival=0.61x)
+    -ar   : inside= 8.07% -> line-end= 3.93% (delta=-4.14 pp, survival=0.49x)
+    -al   : inside= 6.41% -> line-end= 6.70% (delta=+0.29 pp, survival=1.05x)
+    -ol   : inside= 8.37% -> line-end= 5.09% (delta=-3.27 pp, survival=0.61x)
+    -or   : inside= 3.89% -> line-end= 2.33% (delta=-1.56 pp, survival=0.60x)
+    -eedy : inside= 6.14% -> line-end= 1.89% (delta=-4.25 pp, survival=0.31x)
+    -edy  : inside=19.03% -> line-end= 7.13% (delta=-11.90 pp, survival=0.37x)
+    -ey   : inside=12.56% -> line-end= 3.49% (delta=-9.07 pp, survival=0.28x)
+    -dy   : inside= 3.34% -> line-end= 8.59% (delta=+5.25 pp, survival=2.57x)
+    -y    : inside= 8.07% -> line-end=17.47% (delta=+9.40 pp, survival=2.16x)
+  [ODD (fit)] Paired e-drop check:
+    line-end bare `-dy` (49 tok) cosine vs inside `-dy`=0.172, vs inside `-edy`=0.082
+    line-end bare `-y`  (117 tok) cosine vs inside `-y` =0.378, vs inside `-ey` =0.302
+  [ODD (fit)] `-m` rate by prev-word last char: -r:24.4%(22/90), -l:22.2%(22/99), -n:21.1%(31/147), -y:15.1%(47/312)
+
+  [EVEN (blind test)] body line-end `-m`: 163/763 (21.36%) | paragraph-end `-m`: 21/222 (9.46%) | inside `-m`: 44/6940 (0.63%)
+  [EVEN (blind test)] Line-end `-am` stems (111 tok, 59 types) vs inside sources:
+    vs -A_FAMILY  : cosine=0.840 | stem_cov= 75.7%
+    vs -aiin      : cosine=0.829 | stem_cov= 67.6%
+    vs -ain       : cosine=0.758 | stem_cov= 66.7%
+    vs -ar        : cosine=0.825 | stem_cov= 69.4%
+    vs -al        : cosine=0.826 | stem_cov= 68.5%
+    vs -y         : cosine=0.227 | stem_cov= 73.9%
+    vs -dy        : cosine=0.087 | stem_cov= 13.5%
+    vs -ol        : cosine=0.332 | stem_cov= 61.3%
+    vs -or        : cosine=0.420 | stem_cov= 61.3%
+    vs -BARE_WORD : cosine=0.140 | stem_cov= 78.4%
+    vs -BARE_LR   : cosine=0.250 | stem_cov= 27.9%
+  [EVEN (blind test)] `-am` stem anatomy: A_family_only=2 (1.8%), A_and_y_shared=68 (61.3%), y_only=1 (0.9%), bare_LR+am=23 (20.7%), unseen_stem=17 (15.3%)
+  [EVEN (blind test)] `-om` stems (15 tok): end_in_l/r=13/15, whole_inside_word=13/15, A_family_stem=11/15 | examples=[('al', 3), ('l', 3), ('ol', 2), ('lchor', 1), ('chckh', 1), ('che', 1)]
+  [EVEN (blind test)] Ending survival at body line-end (if 1-to-1 deterministic rewrite, source must -> ~0%):
+    -aiin : inside=10.29% -> line-end= 4.72% (delta=-5.57 pp, survival=0.46x)
+    -ain  : inside= 6.95% -> line-end= 4.72% (delta=-2.23 pp, survival=0.68x)
+    -ar   : inside= 8.17% -> line-end= 3.67% (delta=-4.50 pp, survival=0.45x)
+    -al   : inside= 5.32% -> line-end= 5.64% (delta=+0.32 pp, survival=1.06x)
+    -ol   : inside= 6.76% -> line-end= 4.98% (delta=-1.78 pp, survival=0.74x)
+    -or   : inside= 3.73% -> line-end= 3.01% (delta=-0.72 pp, survival=0.81x)
+    -eedy : inside= 5.79% -> line-end= 2.36% (delta=-3.43 pp, survival=0.41x)
+    -edy  : inside=19.12% -> line-end= 8.52% (delta=-10.60 pp, survival=0.45x)
+    -ey   : inside=13.13% -> line-end= 3.01% (delta=-10.11 pp, survival=0.23x)
+    -dy   : inside= 3.13% -> line-end= 7.21% (delta=+4.08 pp, survival=2.31x)
+    -y    : inside= 9.22% -> line-end=19.92% (delta=+10.70 pp, survival=2.16x)
+  [EVEN (blind test)] Paired e-drop check:
+    line-end bare `-dy` (39 tok) cosine vs inside `-dy`=0.678, vs inside `-edy`=0.473
+    line-end bare `-y`  (141 tok) cosine vs inside `-y` =0.434, vs inside `-ey` =0.238
+  [EVEN (blind test)] `-m` rate by prev-word last char: -r:28.0%(35/125), -l:23.9%(21/88), -n:21.3%(33/155), -y:17.2%(59/343)
+
+================================================================================================
+PART 2: BLIND ODD -> EVEN ANALYSIS ON CURRIER B (IT)
+================================================================================================
+
+  [ODD (fit)] body line-end `-m`: 144/691 (20.84%) | paragraph-end `-m`: 16/210 (7.62%) | inside `-m`: 30/6233 (0.48%)
+  [ODD (fit)] Line-end `-am` stems (107 tok, 58 types) vs inside sources:
+    vs -A_FAMILY  : cosine=0.832 | stem_cov= 83.2%
+    vs -aiin      : cosine=0.810 | stem_cov= 69.2%
+    vs -ain       : cosine=0.766 | stem_cov= 61.7%
+    vs -ar        : cosine=0.807 | stem_cov= 63.6%
+    vs -al        : cosine=0.837 | stem_cov= 73.8%
+    vs -y         : cosine=0.204 | stem_cov= 79.4%
+    vs -dy        : cosine=0.054 | stem_cov= 25.2%
+    vs -ol        : cosine=0.382 | stem_cov= 62.6%
+    vs -or        : cosine=0.396 | stem_cov= 57.9%
+    vs -BARE_WORD : cosine=0.087 | stem_cov= 54.2%
+    vs -BARE_LR   : cosine=0.140 | stem_cov= 15.9%
+  [ODD (fit)] `-am` stem anatomy: A_family_only=6 (5.6%), A_and_y_shared=70 (65.4%), y_only=5 (4.7%), bare_LR+am=16 (15.0%), unseen_stem=10 (9.3%)
+  [ODD (fit)] `-om` stems (13 tok): end_in_l/r=8/13, whole_inside_word=12/13, A_family_stem=9/13 | examples=[('or', 2), ('l', 2), ('che', 1), ('fam', 1), ('y', 1), ('ral', 1)]
+  [ODD (fit)] Ending survival at body line-end (if 1-to-1 deterministic rewrite, source must -> ~0%):
+    -aiin : inside=10.89% -> line-end= 5.93% (delta=-4.96 pp, survival=0.54x)
+    -ain  : inside= 7.08% -> line-end= 4.20% (delta=-2.88 pp, survival=0.59x)
+    -ar   : inside= 8.04% -> line-end= 3.62% (delta=-4.42 pp, survival=0.45x)
+    -al   : inside= 6.63% -> line-end= 6.80% (delta=+0.18 pp, survival=1.03x)
+    -ol   : inside= 8.79% -> line-end= 5.07% (delta=-3.73 pp, survival=0.58x)
+    -or   : inside= 4.06% -> line-end= 2.17% (delta=-1.89 pp, survival=0.53x)
+    -eedy : inside= 6.08% -> line-end= 1.59% (delta=-4.49 pp, survival=0.26x)
+    -edy  : inside=19.00% -> line-end= 7.24% (delta=-11.76 pp, survival=0.38x)
+    -ey   : inside=12.58% -> line-end= 3.33% (delta=-9.25 pp, survival=0.26x)
+    -dy   : inside= 3.50% -> line-end= 8.68% (delta=+5.19 pp, survival=2.48x)
+    -y    : inside= 8.04% -> line-end=17.80% (delta=+9.76 pp, survival=2.21x)
+  [ODD (fit)] Paired e-drop check:
+    line-end bare `-dy` (49 tok) cosine vs inside `-dy`=0.197, vs inside `-edy`=0.090
+    line-end bare `-y`  (119 tok) cosine vs inside `-y` =0.403, vs inside `-ey` =0.301
+  [ODD (fit)] `-m` rate by prev-word last char: -r:28.0%(28/100), -n:23.0%(35/152), -l:21.4%(22/103), -y:17.3%(53/306)
+
+  [EVEN (blind test)] body line-end `-m`: 169/754 (22.41%) | paragraph-end `-m`: 21/225 (9.33%) | inside `-m`: 47/6691 (0.70%)
+  [EVEN (blind test)] Line-end `-am` stems (107 tok, 55 types) vs inside sources:
+    vs -A_FAMILY  : cosine=0.820 | stem_cov= 80.4%
+    vs -aiin      : cosine=0.798 | stem_cov= 69.2%
+    vs -ain       : cosine=0.735 | stem_cov= 69.2%
+    vs -ar        : cosine=0.807 | stem_cov= 72.0%
+    vs -al        : cosine=0.818 | stem_cov= 73.8%
+    vs -y         : cosine=0.208 | stem_cov= 74.8%
+    vs -dy        : cosine=0.063 | stem_cov= 15.9%
+    vs -ol        : cosine=0.313 | stem_cov= 66.4%
+    vs -or        : cosine=0.440 | stem_cov= 65.4%
+    vs -BARE_WORD : cosine=0.121 | stem_cov= 48.6%
+    vs -BARE_LR   : cosine=0.245 | stem_cov= 27.1%
+  [EVEN (blind test)] `-am` stem anatomy: A_family_only=4 (3.7%), A_and_y_shared=66 (61.7%), y_only=2 (1.9%), bare_LR+am=20 (18.7%), unseen_stem=15 (14.0%)
+  [EVEN (blind test)] `-om` stems (20 tok): end_in_l/r=16/20, whole_inside_word=16/20, A_family_stem=17/20 | examples=[('al', 5), ('l', 3), ('ok', 2), ('r', 2), ('ol', 2), ('che', 1)]
+  [EVEN (blind test)] Ending survival at body line-end (if 1-to-1 deterministic rewrite, source must -> ~0%):
+    -aiin : inside=10.46% -> line-end= 4.24% (delta=-6.22 pp, survival=0.41x)
+    -ain  : inside= 7.11% -> line-end= 4.91% (delta=-2.21 pp, survival=0.69x)
+    -ar   : inside= 7.98% -> line-end= 4.11% (delta=-3.87 pp, survival=0.52x)
+    -al   : inside= 5.40% -> line-end= 5.57% (delta=+0.17 pp, survival=1.03x)
+    -ol   : inside= 7.19% -> line-end= 5.31% (delta=-1.88 pp, survival=0.74x)
+    -or   : inside= 4.10% -> line-end= 2.79% (delta=-1.31 pp, survival=0.68x)
+    -eedy : inside= 6.11% -> line-end= 2.25% (delta=-3.86 pp, survival=0.37x)
+    -edy  : inside=19.89% -> line-end= 8.49% (delta=-11.40 pp, survival=0.43x)
+    -ey   : inside=13.33% -> line-end= 2.65% (delta=-10.68 pp, survival=0.20x)
+    -dy   : inside= 3.11% -> line-end= 7.56% (delta=+4.45 pp, survival=2.43x)
+    -y    : inside= 8.97% -> line-end=20.03% (delta=+11.06 pp, survival=2.23x)
+  [EVEN (blind test)] Paired e-drop check:
+    line-end bare `-dy` (38 tok) cosine vs inside `-dy`=0.660, vs inside `-edy`=0.481
+    line-end bare `-y`  (147 tok) cosine vs inside `-y` =0.452, vs inside `-ey` =0.253
+  [EVEN (blind test)] `-m` rate by prev-word last char: -r:29.3%(36/123), -l:26.5%(22/83), -n:22.9%(36/157), -y:18.4%(63/343)
+
+================================================================================================
+PART 3: CLEAN PAGES `f66r` & `f85r1` — EVERY `-m` WORD vs ITS OWN PAGE & B STEMS
+================================================================================================
+  f66r.63   ofaram     (stem='ofar'   + -am) | B inside matches: {'BARE': 1}
+  f66r.74   otam       (stem='ot'     + -am) | B inside matches: {'aiin': 86, 'ain': 77, 'ar': 90, 'al': 85, 'y': 39, 'BARE': 7}
+  f85r1.2   otam       (stem='ot'     + -am) | B inside matches: {'aiin': 86, 'ain': 77, 'ar': 90, 'al': 85, 'y': 39, 'BARE': 7}
+  f85r1.3   otedam     (stem='oted'   + -am) | B inside matches: {'aiin': 2, 'ain': 2, 'ar': 5, 'al': 1, 'y': 97, 'BARE': 1}
+  f85r1.5   tdam       (stem='td'     + -am) | B inside matches: {}
+  f85r1.8   oram       (stem='or'     + -am) | B inside matches: {'aiin': 13, 'ain': 4, 'ar': 2, 'al': 4, 'y': 3, 'BARE': 213}
+  f85r1.11  opakam     (stem='opak'   + -am) | B inside matches: {}
+  f85r1.12  aim        (stem='ai'     + -m) | B inside matches: {'y': 2}
+  f85r1.17  aiinsham   (stem='aiinsh' + -am) | B inside matches: {}
+  f85r1.18  dam        (stem='d'      + -am) | B inside matches: {'aiin': 245, 'ain': 96, 'ar': 127, 'al': 81, 'y': 63, 'BARE': 8}
+  f85r1.19  dam        (stem='d'      + -am) | B inside matches: {'aiin': 245, 'ain': 96, 'ar': 127, 'al': 81, 'y': 63, 'BARE': 8}
+  f85r1.23  shetam     (stem='shet'   + -am) | B inside matches: {'ar': 1, 'y': 6, 'BARE': 2}
+  f85r1.27  odeeem     (stem='odeee'  + -m) | B inside matches: {'y': 2}
+  f85r1.29  okam       (stem='ok'     + -am) | B inside matches: {'aiin': 138, 'ain': 106, 'ar': 87, 'al': 72, 'y': 32, 'BARE': 3}
+  f85r1.30  otalom     (stem='otal'   + -om) | B inside matches: {'aiin': 1, 'ain': 1, 'ar': 1, 'y': 4, 'BARE': 85}
+  f85r1.32  olkam      (stem='olk'    + -am) | B inside matches: {'aiin': 24, 'ain': 28, 'ar': 16, 'al': 9, 'y': 11, 'BARE': 1}
