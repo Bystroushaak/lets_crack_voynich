@@ -2,8 +2,6 @@
 
 A list of contradictions. Each item says what the text resembles and how it at the same time contradicts that, with a number and a link to the measurement. There are no explanations of what the manuscript is; those are in [Hypotheses](HYPOTHESES.md). Here is only what does not fit. State as of 29 Oct 2026; the numbers that depend on the reading of signs recounted 28 Dec 2026.
 
-The reading of signs today is the wheel alphabet ([signs that are not there: where the transcription and the scan disagree](remotefox/remotefox_eva_errors.md)): `ch` and `sh` are signs of the wheel and are not split (since 1 Nov), a gallows in a bench (`ckh`, `cth`, `cph`, `cfh`) is one sign that is not on the wheel (since 9 Nov), `k` and `t` are two letters, family `a` is one sign. The numbers of the recount of the measures of 5 and 6 Oct (I169 to I171) are counted in today's wheel alphabet ([recount of 28 Dec](data/results/2026-12-28_reading_recount/README.md)): a range "X to Y" is over the transcriptions ZL and IT (Takahashi), in brackets is the number from the EVA transcription with free variants merged, and comparisons with languages and with machines remain from EVA.
-
 ## In brief
 
 - **It looks like a language,** but word order carries nothing, nothing repeats and a page has no topic.
