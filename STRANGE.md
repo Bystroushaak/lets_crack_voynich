@@ -21,6 +21,9 @@ The Voynich manuscript looks like a book: about 240 pages, plants, stars, bathin
 
 ## It looks like nonsense, but
 
+- **People cannot fake it.** Try typing gibberish fast and it starts echoing itself (`aspokd apokd pokasd`), or, if you try not to repeat, it turns into a flood of one-off strings. When 36 volunteers wrote invented text for a study by Gaskell and Bowern (2022), only 16 of them stayed in the range of real texts in how often words repeat; the manuscript stays there over all its pages, and its ten most common words cover a fifth of the text, as in Italian or Latin. More in [Why it is not a random hoax](NOT_A_HOAX.md).
+- **Human gibberish has no seam.** In the volunteers' texts the end of a word says no more about the start of the next than in ordinary prose; only 3 of 35 reach the strength the manuscript has.
+- **A combination lock inside every word.** `q` stands at the start in 99.4 % of the words that have it, and 99 % of the words have at most one tall sign. Nobody making things up keeps rules like that for 39,000 words.
 - **Five scribes, one set of rules.** At least five hands wrote it, and all keep the same fine rules: `q` stands at the start of a word in 99 to 100 % of cases, `n` at the end in 98.7 to 100 %.
 - **Almost no corrections.** In some 5,000 lines there are only three certain corrections by a scribe. Whoever invents or copies a meaningless text makes mistakes; these scribes hardly did.
 - **The end of a word decides the start of the next.** The last sign of a word predicts how the next word begins, and it does so better than the whole word does. Of 83 languages only two come close, and only because their script writes syllables.
