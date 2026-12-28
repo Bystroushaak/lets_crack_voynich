@@ -1,0 +1,9 @@
+  MOVE LAT stay s key seed 3: k1 1.02  R/shuffle 1.02  runs 4+ 0 vs 4.1
+  MOVE LAT stay s key seed 4: k1 1.06  R/shuffle 0.96  runs 4+ 0 vs 3.5
+  MOVE LAT stay s key seed 5: k1 1.12  R/shuffle 1.01  runs 4+ 0 vs 3.2
+  MOVE ITA stay c key seed 3: k1 1.02  R/shuffle 1.14  runs 4+ 1 vs 4.6
+  MOVE ITA stay c key seed 4: k1 1.00  R/shuffle 1.20  runs 4+ 1 vs 3.4
+  MOVE ITA stay c key seed 5: k1 1.08  R/shuffle 1.23  runs 4+ 1 vs 3.0
+  MOVE ITA stay l key seed 3: k1 0.87  R/shuffle 2.83  runs 4+ 0 vs 5.2
+  MOVE ITA stay l key seed 4: k1 0.94  R/shuffle 2.98  runs 4+ 0 vs 4.2
+  MOVE ITA stay l key seed 5: k1 1.02  R/shuffle 2.75  runs 4+ 0 vs 3.7

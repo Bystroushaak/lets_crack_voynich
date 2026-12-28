@@ -1,0 +1,18 @@
+== R = P(AAA | AA) / P(repeat), inside lines; 90 % bootstrap over lines
+  B zl word      R/shuffle 1.26 (shuffles >= real 22/100)  AA 175  AAA 8  runs 4+ 1 vs 0.2  k1 1.03
+  B zl middle M  R/shuffle 1.10 (shuffles >= real 7/100)  AA 907  AAA 121  runs 4+ 20 vs 9.4  k1 1.09
+  B zl body M+E  R/shuffle 0.98 (shuffles >= real 56/100)  AA 334  AAA 17  runs 4+ 2 vs 0.8  k1 1.06
+  B it word      R/shuffle 1.13 (shuffles >= real 28/100)  AA 174  AAA 8  runs 4+ 1 vs 0.3  k1 1.02
+  B it middle M  R/shuffle 1.07 (shuffles >= real 16/100)  AA 859  AAA 112  runs 4+ 14 vs 8.9  k1 1.11
+  B it body M+E  R/shuffle 1.04 (shuffles >= real 42/100)  AA 320  AAA 18  runs 4+ 2 vs 0.9  k1 1.08
+  MOVE LAT stay = most frequent   (share 0.114) R/shuffle 0.17 (100/100)  runs 4+ 1 vs 5.1  k1 1.59
+  MOVE LAT stay matched to B k1   (share 0.063) R/shuffle 0.32 (100/100)  runs 4+ 0 vs 4.1  k1 0.99
+  HOMO LAT fixed key, letter part       R/shuffle 0.20 (100/100)
+  MOVE ITA stay = most frequent   (share 0.137) R/shuffle 0.40 (100/100)  runs 4+ 2 vs 7.2  k1 1.87
+  MOVE ITA stay matched to B k1   (share 0.063) R/shuffle 1.87 (0/100)  runs 4+ 0 vs 4.6  k1 0.91
+  HOMO ITA fixed key, letter part       R/shuffle 0.11 (100/100)
+  MOVE GER stay = most frequent   (share 0.167) R/shuffle 0.13 (100/100)  runs 4+ 0 vs 7.7  k1 2.02
+  MOVE GER stay matched to B k1   (share 0.061) R/shuffle 0.02 (100/100)  runs 4+ 0 vs 2.0  k1 1.04
+  HOMO GER fixed key, letter part       R/shuffle 0.25 (100/100)
+  COPY LAT c=0.02 (previous word again)    R/shuffle 0.99 (48/100)  runs 4+ 1 vs 0.0
+  COPY LAT c=0.05 (previous word again)    R/shuffle 0.64 (88/100)  runs 4+ 7 vs 0.6

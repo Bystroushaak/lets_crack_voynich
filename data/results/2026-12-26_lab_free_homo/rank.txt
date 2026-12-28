@@ -1,0 +1,17 @@
+== adjacent pairs, 17 commonest cores: squared singular values of the residual, over the noise floor
+  B zl                   excess  526.5 | shares s1..s4 0.87 0.08 0.02 0.02 | s1+s2 0.95
+  B it                   excess  549.9 | shares s1..s4 0.84 0.07 0.04 0.02 | s1+s2 0.91
+  MOVE_FIT s1            excess  601.6 | shares s1..s4 0.26 0.20 0.19 0.08 | s1+s2 0.46
+  MOVE_FIT s2            excess  609.6 | shares s1..s4 0.25 0.19 0.15 0.14 | s1+s2 0.43
+  MOVE_RAND s1           excess  759.0 | shares s1..s4 0.30 0.28 0.14 0.08 | s1+s2 0.58
+  MOVE_RAND s2           excess  676.9 | shares s1..s4 0.23 0.21 0.15 0.11 | s1+s2 0.44
+  MOVE_RAND packed s1    excess  680.0 | shares s1..s4 0.39 0.33 0.12 0.07 | s1+s2 0.72
+  MOVE_RAND packed s2    excess  498.5 | shares s1..s4 0.28 0.27 0.17 0.08 | s1+s2 0.54
+  FIXED s1               excess 1232.0 | shares s1..s4 0.58 0.15 0.10 0.06 | s1+s2 0.72
+  FIXED s2               excess 1274.0 | shares s1..s4 0.56 0.12 0.09 0.08 | s1+s2 0.68
+  B zl first mode, core: as previous (u) / as next (v); residual of a>b ~ s1 u_a v_b
+    ka -0.39/+0.48, ta -0.23/+0.13, k -0.21/+0.16, cho -0.01/-0.04, cheo +0.03/-0.15, sheo +0.07/-0.16, pche +0.11/+0.12, tche +0.12/-0.01, ch +0.13/-0.17, chee +0.16/-0.18, te +0.17/+0.16, tee +0.18/+0.12, ke +0.23/+0.30, shee +0.27/-0.18, kee +0.32/+0.44, che +0.42/-0.34, she +0.46/-0.37
+    check she>ka +4.9, ka>che +3.0, kee>kee +3.1, ta>ta -0.6
+  B it first mode, core: as previous (u) / as next (v); residual of a>b ~ s1 u_a v_b
+    ka -0.38/+0.49, ta -0.24/+0.09, k -0.18/+0.14, to -0.15/+0.04, cho -0.02/-0.02, cheo +0.04/-0.14, sheo +0.07/-0.15, ch +0.09/-0.19, pche +0.10/+0.12, chee +0.14/-0.16, te +0.16/+0.17, tee +0.17/+0.11, ke +0.21/+0.31, shee +0.28/-0.19, kee +0.31/+0.42, che +0.43/-0.38, she +0.50/-0.35
+    check she>ka +5.5, ka>che +3.2, kee>kee +2.9, ta>ta -0.5

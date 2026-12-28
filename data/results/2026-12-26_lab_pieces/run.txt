@@ -1,0 +1,12 @@
+== Bits per next stem on blind EVEN (lower is better), vocabulary top 600 stems of ODD
+  plant: front ring 24, middle ring 34, 12 turns, 692 stems, 23145 words, round trip OK
+  plant    600 stems, EVEN bigrams 9283 | seam 4 stem 8.274 | 17x4 stem 8.395 | class 17 pcs 8.886 | seam 4 pcs 9.317 | 17x4 pcs 8.571 | carrier P 8.422 | carrier M 8.431
+           true assignment (17x4 stem): EVEN 7.940
+           17x4 stem: sign purity 0.282, quarter purity 0.850
+           17x4 pcs: sign purity 0.385, quarter purity 0.699
+           carrier P: sign purity 0.441, quarter purity 0.775
+           carrier M: sign purity 0.260, quarter purity 0.775
+  B zl     600 stems, EVEN bigrams 6561 | seam 4 stem 6.735 | 17x4 stem 6.884 | class 17 pcs 7.227 | seam 4 pcs 6.926 | 17x4 pcs 7.950 | carrier M 6.885
+  null zl  600 stems, EVEN bigrams 6315 | seam 4 stem 6.972 | 17x4 stem 7.152 | class 17 pcs 7.515 | seam 4 pcs 7.110 | 17x4 pcs 8.263 | carrier M 7.126
+  B it     600 stems, EVEN bigrams 6386 | seam 4 stem 6.720 | 17x4 stem 6.921 | class 17 pcs 7.244 | seam 4 pcs 6.907 | 17x4 pcs 8.022 | carrier M 6.884
+  null it  600 stems, EVEN bigrams 6182 | seam 4 stem 7.034 | 17x4 stem 7.236 | class 17 pcs 7.579 | seam 4 pcs 7.194 | 17x4 pcs 8.390 | carrier M 7.149

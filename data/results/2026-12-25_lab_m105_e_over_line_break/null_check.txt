@@ -1,0 +1,14 @@
+zl ee: 1353 breaks
+  agreement: 80.7 | lines 78.8 z +3.0 1/400 | places 79.9 z +1.8 22/400
+zl kt: 1304 breaks
+  agreement: 60.8 | lines 58.7 z +2.0 7/400 | places 59.4 z +1.4 37/400
+  information, mbit: 8.4 | lines 2.7 z +3.0 3/400 | places 4.6 z +1.5 37/400
+  PLANT ee held at 10% of breaks, null places: seen 5/12
+  PLANT ee held at 20% of breaks, null places: seen 12/12
+it ee: 1340 breaks
+  agreement: 80.4 | lines 78.5 z +3.2 1/400 | places 79.7 z +1.7 24/400
+it kt: 1294 breaks
+  agreement: 60.6 | lines 59.1 z +1.4 33/400 | places 59.7 z +0.9 87/400
+  information, mbit: 7.0 | lines 3.0 z +1.8 26/400 | places 4.7 z +0.9 87/400
+  PLANT ee held at 10% of breaks, null places: seen 1/12
+  PLANT ee held at 20% of breaks, null places: seen 10/12

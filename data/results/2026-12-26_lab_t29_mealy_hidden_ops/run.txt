@@ -1,0 +1,14 @@
+== Writer: 23145 Latin letters on 83 pages -> 21965 words, round trip OK; marked letters [2, 9, 10, 8], 1180 marks hit, 911 mode flips inside lines
+
+== Detector (blind), plant
+  plant without marks          bigrams  20696 | one table kappa 1.000 | two tables 1.000, 0 switches (0.0 per 100)
+  plant with marks             bigrams  19516 | one table kappa 0.523 | two tables 0.888, 327 switches (1.7 per 100) | mode found 0.878
+  plant with marks, shuffled   bigrams  19516 | one table kappa 0.072 | two tables 0.175, 209 switches (1.1 per 100)
+
+== Detector (blind), Currier B prose, prefix and ending from pme_split
+  B zl                         bigrams  20696 | one table kappa 0.239 | two tables 0.249, 11 switches (0.1 per 100)
+  B zl, shuffled in line s3    bigrams  20696 | one table kappa 0.045 | two tables 0.179, 201 switches (1.0 per 100)
+  B zl, shuffled in line s4    bigrams  20696 | one table kappa 0.047 | two tables 0.122, 113 switches (0.5 per 100)
+  B it                         bigrams  20344 | one table kappa 0.236 | two tables 0.242, 1 switches (0.0 per 100)
+  B it, shuffled in line s3    bigrams  20344 | one table kappa 0.050 | two tables 0.189, 212 switches (1.0 per 100)
+  B it, shuffled in line s4    bigrams  20344 | one table kappa 0.045 | two tables 0.143, 129 switches (0.6 per 100)

@@ -1,0 +1,35 @@
+== dealing: 2977 core types, pool sizes 1..224, places holding the 17 commonest: 17 (max 1 in one)
+== B
+  B zl                     dip 1.01 | D_u/shuffle x1.17 | nbr gain +0.101 | pairs 4135
+  B it                     dip 1.03 | D_u/shuffle x1.18 | nbr gain +0.090 | pairs 4142
+== free-homophone plants (LAT unless marked)
+  MOVE_FIT s1              dip 1.01 | D_u/shuffle x1.88 | nbr gain +0.105 | pairs 3154
+  MOVE_FIT s2              dip 0.92 | D_u/shuffle x1.92 | nbr gain +0.112 | pairs 3370
+  MOVE_RAND s1             dip 1.18 | D_u/shuffle x2.11 | nbr gain +0.110 | pairs 3501
+  MOVE_RAND s2             dip 1.64 | D_u/shuffle x1.96 | nbr gain +0.102 | pairs 3441
+  FIXED s1                 dip 0.35 | D_u/shuffle x2.26 | nbr gain +0.218 | pairs 3630
+  FIXED s2                 dip 0.34 | D_u/shuffle x2.23 | nbr gain +0.221 | pairs 3839
+  MOVE_RAND ITA s1         dip 1.02 | D_u/shuffle x2.08 | nbr gain +0.125 | pairs 3414
+  FIXED ITA s1             dip 0.46 | D_u/shuffle x2.27 | nbr gain +0.254 | pairs 4273
+== packed dealing: the 17 commonest cores share places (capacity = 1/17 of all cores)
+  places holding the 17 commonest: 9 (max 5 in one)
+  MOVE_FIT packed s1       dip 0.97 | D_u/shuffle x1.83 | nbr gain +0.101 | pairs 3234
+  MOVE_FIT packed s2       dip 0.91 | D_u/shuffle x1.96 | nbr gain +0.097 | pairs 3321
+  MOVE_RAND packed s1      dip 1.20 | D_u/shuffle x1.89 | nbr gain +0.110 | pairs 3490
+  MOVE_RAND packed s2      dip 1.58 | D_u/shuffle x1.82 | nbr gain +0.096 | pairs 3221
+== neighbour gain by pair class (top-top, top-rare, rare-rare; adds up to the whole)
+  B zl                     +0.039 +0.043 -0.004
+  B it                     +0.049 +0.041 +0.002
+  MOVE_FIT s1              +0.033 +0.049 +0.018
+  MOVE_RAND packed s1      +0.052 +0.045 +0.004
+  FIXED s1                 +0.077 +0.109 +0.023
+== power: D_u/shuffle on the first part of the lines
+  B zl 0.125               dip 1.10 | D_u/shuffle x0.94 | nbr gain +nan | pairs 500
+  MOVE_FIT s1 0.125        dip 1.27 | D_u/shuffle x1.13 | nbr gain +nan | pairs 398
+  FIXED s1 0.125           dip 0.30 | D_u/shuffle x1.34 | nbr gain +nan | pairs 442
+  B zl 0.25                dip 1.02 | D_u/shuffle x1.08 | nbr gain +nan | pairs 1156
+  MOVE_FIT s1 0.25         dip 1.25 | D_u/shuffle x1.35 | nbr gain +nan | pairs 751
+  FIXED s1 0.25            dip 0.31 | D_u/shuffle x1.49 | nbr gain +nan | pairs 880
+  B zl 0.5                 dip 0.86 | D_u/shuffle x1.19 | nbr gain +nan | pairs 2221
+  MOVE_FIT s1 0.5          dip 1.09 | D_u/shuffle x1.52 | nbr gain +nan | pairs 1454
+  FIXED s1 0.5             dip 0.40 | D_u/shuffle x1.72 | nbr gain +nan | pairs 1646

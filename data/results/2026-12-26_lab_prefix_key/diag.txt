@@ -1,0 +1,6 @@
+== core repeat ratio of adjacent words (obs / in-line shuffle), by shared P; same-P excess beyond s1 without the diagonal, per 1000
+  B zl         same P 287/293 = x0.98 | diff P 275/241 = x1.14 | same-P off-diagonal beyond s1  98.8
+  B it         same P 289/287 = x1.01 | diff P 277/243 = x1.14 | same-P off-diagonal beyond s1  99.0
+  CHECK rot 0  same P 44/110 = x0.40 | diff P 53/152 = x0.35 | same-P off-diagonal beyond s1 249.6
+  KEY_P s1     same P 34/65 = x0.52 | diff P 124/121 = x1.03 | same-P off-diagonal beyond s1 146.3
+  KEY_P s2     same P 54/91 = x0.59 | diff P 127/145 = x0.88 | same-P off-diagonal beyond s1 161.0

@@ -1,0 +1,14 @@
+== Plant: state in the middle, 23145 words, round trip OK
+  prefix         state tokens   17 | kappa 0.047
+  middle         state tokens    4 | kappa 1.000
+  prefix+middle  state tokens   68 | kappa 1.000
+
+== B zl: state token of the next word predicted from the word's ending
+  prefix         state tokens    7 | kappa 0.239 | shuffled in line 0.046 (0.045-0.047) | gain +0.193
+  middle         state tokens  271 | kappa 0.230 | shuffled in line 0.080 (0.079-0.080) | gain +0.150
+  prefix+middle  state tokens  348 | kappa 0.272 | shuffled in line 0.088 (0.088-0.089) | gain +0.184
+
+== B it: state token of the next word predicted from the word's ending
+  prefix         state tokens    7 | kappa 0.236 | shuffled in line 0.044 (0.037-0.050) | gain +0.192
+  middle         state tokens  272 | kappa 0.193 | shuffled in line 0.087 (0.086-0.087) | gain +0.106
+  prefix+middle  state tokens  349 | kappa 0.242 | shuffled in line 0.104 (0.102-0.106) | gain +0.138

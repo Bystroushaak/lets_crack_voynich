@@ -1,0 +1,6 @@
+  B zl cores: bigram saves -0.3167 b/core on EVEN (5697 pairs) | slot shuffle -0.3985 [-0.4093, -0.3819]
+  B it cores: bigram saves -0.3039 b/core on EVEN (5776 pairs) | slot shuffle -0.4010 [-0.4117, -0.3868]
+  LAT ring 17 small-step move, 12 homophones, B's core slots: saves -0.3576 b (5697 pairs) | slot shuffle -0.4957
+  LAT ring 17 random-step move, 12 homophones, B's core slots: saves -0.3541 b (5697 pairs) | slot shuffle -0.5018
+  LAT ring 34 small-step move, 12 homophones, B's core slots: saves -0.2807 b (5697 pairs) | slot shuffle -0.5682
+  LAT ring 68 small-step move, 12 homophones, B's core slots: saves -0.2751 b (5697 pairs) | slot shuffle -0.5493

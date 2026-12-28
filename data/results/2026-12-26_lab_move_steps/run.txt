@@ -1,0 +1,23 @@
+== same unit k words later / in-line shuffle, k = 1..8; dist = squared distance to B ZL core
+  B zl gallows core                   1.13  1.24  1.08  1.01  0.91  0.87  0.76  0.64 | k2/k1 1.10  dist 0.000
+  B it gallows core                   1.12  1.23  1.03  1.01  0.93  0.92  0.75  0.67 | k2/k1 1.10  dist 0.008
+  LAT SMALL_FREQ (s/c = 0)            1.05  1.26  0.89  0.96  0.88  0.93  0.89  1.02 | k2/k1 1.20  dist 0.213
+  LAT RANDOM key 0                    1.07  1.24  0.78  0.85  1.04  1.00  1.02  0.89 | k2/k1 1.16  dist 0.282
+  LAT RANDOM key 1                    1.05  0.95  1.20  0.95  0.95  0.94  0.91  0.94 | k2/k1 0.90  dist 0.226
+  LAT ring 34 SMALL_FREQ              1.16  1.40  0.96  0.94  0.81  0.83  0.68  0.74 | k2/k1 1.21  dist 0.074
+  LAT ring 34 RANDOM best of 20       1.31  1.23  1.10  0.85  0.74  0.82  0.72  0.66 | k2/k1 0.94  dist 0.091
+  LAT ring 34 RANDOM median           1.36  1.46  0.67  0.88  0.78  0.80  0.74  0.64 | k2/k1 1.08  dist 0.303
+  LAT ring 68 SMALL_FREQ              1.16  1.42  0.96  0.95  0.80  0.82  0.66  0.75 | k2/k1 1.22  dist 0.086
+  LAT ring 68 RANDOM best of 20       1.31  1.22  1.13  0.85  0.73  0.81  0.73  0.65 | k2/k1 0.93  dist 0.097
+  LAT ring 68 RANDOM median           1.47  1.39  0.93  0.77  0.69  0.67  0.68  0.54 | k2/k1 0.95  dist 0.319
+  LAT RANDOM 30 keys: dist median 0.282 min 0.092; k2/k1 median 0.90 max 1.37; SMALL_FREQ beats 18/30
+  ITA SMALL_FREQ (s/c = 0)            1.11  0.69  1.15  1.10  0.80  1.04  1.27  1.01 | k2/k1 0.62  dist 0.747
+  ITA RANDOM key 0                    0.96  1.38  0.87  1.00  0.87  0.88  0.91  0.97 | k2/k1 1.44  dist 0.223
+  ITA RANDOM key 1                    1.05  1.08  0.85  1.09  0.98  0.98  0.98  0.89 | k2/k1 1.03  dist 0.217
+  ITA ring 34 SMALL_FREQ              1.25  0.78  1.28  1.13  0.77  0.83  0.94  0.83 | k2/k1 0.62  dist 0.371
+  ITA ring 34 RANDOM best of 20       1.33  1.21  1.01  0.89  0.85  0.71  0.69  0.70 | k2/k1 0.91  dist 0.097
+  ITA ring 34 RANDOM median           1.41  1.23  0.88  1.01  0.87  0.63  0.53  0.67 | k2/k1 0.87  dist 0.234
+  ITA ring 68 SMALL_FREQ              1.25  0.78  1.29  1.13  0.76  0.83  0.95  0.83 | k2/k1 0.62  dist 0.381
+  ITA ring 68 RANDOM best of 20       1.35  1.22  1.03  0.92  0.85  0.73  0.64  0.66 | k2/k1 0.90  dist 0.096
+  ITA ring 68 RANDOM median           1.43  1.25  0.92  1.00  0.88  0.60  0.52  0.62 | k2/k1 0.87  dist 0.245
+  ITA RANDOM 30 keys: dist median 0.268 min 0.097; k2/k1 median 1.03 max 1.44; SMALL_FREQ beats 0/30

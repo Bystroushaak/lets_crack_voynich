@@ -1,0 +1,10 @@
+zl: kappa 0.239
+  all bigrams  14333/20696 = 0.693 obey the seam
+  AA             129/  189 = 0.683 obey the seam
+  ABA, a->b      131/  211 = 0.621 obey the seam
+  ABA, b->a      142/  211 = 0.673 obey the seam
+it: kappa 0.236
+  all bigrams  14024/20344 = 0.689 obey the seam
+  AA             126/  187 = 0.674 obey the seam
+  ABA, a->b      123/  193 = 0.637 obey the seam
+  ABA, b->a      133/  193 = 0.689 obey the seam

@@ -1,0 +1,40 @@
+zl B: 419 paragraph bodies, 1929 lines; round trip StuckOn 419/419; marks of the text (sign above: sign stuck on) a:d ch:y d:y l:o o:q sh:d t:y y:d
+  stuck lines 88 against 74.2 +- 6.9 dealt (z +2.0, 9/300 as many); most: q+o under o 48, s+o under o 7, y+t under t 5, d+sh under sh 4, t+o under o 4, d+o under o 3
+  one way, written  : z +10.7, as high   0/300
+  one way, taken off: z  +8.0, as high   0/300
+  planted StuckOn at 1.00 of clashes: written z  +0.3 (at most 1 % in 1/12), taken off z  -0.5 (at most 1 % in 0/12)
+    the hand stuck 138 signs a text; the reader took 42 more lines a text for stuck where nothing was stuck
+  planted StuckOn at 0.50 of clashes: written z  +0.2 (at most 1 % in 1/12), taken off z  -0.1 (at most 1 % in 0/12)
+    the hand stuck 69 signs a text; the reader took 45 more lines a text for stuck where nothing was stuck
+  planted StepDown at strength 0.15  : written z +12.7 (at most 1 % in 12/12), taken off z +11.1 (at most 1 % in 12/12)
+
+zl A: 232 paragraph bodies, 1321 lines; round trip StuckOn 232/232; marks of the text (sign above: sign stuck on) ch:d d:o k:o o:q s:y sh:o t:y y:o
+  stuck lines 153 against 113.3 +- 7.5 dealt (z +5.3, 0/300 as many); most: q+o under o 78, sh+o under o 15, t+o under o 11, s+o under o 7, ch+o under o 7, o+d under d 5
+  one way, written  : z +10.5, as high   0/300
+  one way, taken off: z  +8.1, as high   0/300
+  planted StuckOn at 1.00 of clashes: written z  +5.4 (at most 1 % in 12/12), taken off z  +2.0 (at most 1 % in 3/12)
+    the hand stuck 130 signs a text; the reader took 48 more lines a text for stuck where nothing was stuck
+  planted StuckOn at 0.50 of clashes: written z  +1.1 (at most 1 % in 3/12), taken off z  +0.5 (at most 1 % in 1/12)
+    the hand stuck 63 signs a text; the reader took 51 more lines a text for stuck where nothing was stuck
+  planted StepDown at strength 0.15  : written z  +7.3 (at most 1 % in 12/12), taken off z  +4.7 (at most 1 % in 11/12)
+
+it B: 413 paragraph bodies, 1903 lines; round trip StuckOn 413/413; marks of the text (sign above: sign stuck on) a:d ch:y d:y l:o o:q sh:d t:y y:d
+  stuck lines 92 against 77.6 +- 6.8 dealt (z +2.1, 7/300 as many); most: q+o under o 50, s+o under o 7, y+t under t 5, d+sh under sh 4, y+ch under ch 4, d+o under o 3
+  one way, written  : z +12.0, as high   0/300
+  one way, taken off: z  +9.4, as high   0/300
+  planted StuckOn at 1.00 of clashes: written z  +0.3 (at most 1 % in 0/12), taken off z  -0.5 (at most 1 % in 0/12)
+    the hand stuck 134 signs a text; the reader took 41 more lines a text for stuck where nothing was stuck
+  planted StuckOn at 0.50 of clashes: written z  -0.1 (at most 1 % in 1/12), taken off z  -0.8 (at most 1 % in 1/12)
+    the hand stuck 65 signs a text; the reader took 45 more lines a text for stuck where nothing was stuck
+  planted StepDown at strength 0.15  : written z +10.0 (at most 1 % in 12/12), taken off z  +9.6 (at most 1 % in 12/12)
+
+it A: 235 paragraph bodies, 1300 lines; round trip StuckOn 235/235; marks of the text (sign above: sign stuck on) ch:d d:o e:cth k:y o:q s:y sh:o t:y y:o
+  stuck lines 155 against 114.7 +- 7.6 dealt (z +5.3, 0/300 as many); most: q+o under o 77, sh+o under o 14, t+o under o 12, s+o under o 9, ch+o under o 8, d+o under o 6
+  one way, written  : z +11.2, as high   0/300
+  one way, taken off: z  +9.2, as high   0/300
+  planted StuckOn at 1.00 of clashes: written z  +7.0 (at most 1 % in 12/12), taken off z  +1.0 (at most 1 % in 4/12)
+    the hand stuck 125 signs a text; the reader took 52 more lines a text for stuck where nothing was stuck
+  planted StuckOn at 0.50 of clashes: written z  +1.8 (at most 1 % in 2/12), taken off z  +0.8 (at most 1 % in 1/12)
+    the hand stuck 64 signs a text; the reader took 52 more lines a text for stuck where nothing was stuck
+  planted StepDown at strength 0.15  : written z  +7.2 (at most 1 % in 12/12), taken off z  +5.5 (at most 1 % in 10/12)
+

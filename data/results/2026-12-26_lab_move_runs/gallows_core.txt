@@ -1,0 +1,4 @@
+  B zl gallows core: k1/k2-4 1.02  curve 1.13 1.24 1.07 1.03 0.90 0.88 0.75 0.66  R/shuffle 1.00 (96/200)  runs 4+ 9 vs 4.4
+  B zl gallows core        words 23145  runs of 2: 457  3: 39  4+: 9  | 3/2 0.085  4+/3 0.231
+  B it gallows core: k1/k2-4 0.99  curve 1.09 1.26 1.02 1.03 0.93 0.90 0.78 0.68  R/shuffle 1.03 (82/200)  runs 4+ 8 vs 4.4
+  B it gallows core        words 22781  runs of 2: 452  3: 45  4+: 8  | 3/2 0.100  4+/3 0.178

@@ -1,0 +1,11 @@
+== 17 commonest cores, consecutive core slots: D_sorted / D_unsorted (small = shifted rows = move wheel)
+  B zl: ratio 0.434 (D_u 0.530, D_s 0.230, 4135 pairs) | slot shuffle ratio 0.466 [0.418, 0.511]
+  B it: ratio 0.411 (D_u 0.547, D_s 0.225, 4142 pairs) | slot shuffle ratio 0.478 [0.427, 0.528]
+  MOVE  dom 1.00 s1: ratio 0.176 (D_u 0.683, D_s 0.120, 14795 pairs)
+  MOVE  dom 1.00 s2: ratio 0.176 (D_u 0.683, D_s 0.120, 14795 pairs)
+  MOVE  dom 0.67 s1: ratio 0.189 (D_u 0.690, D_s 0.130, 6662 pairs)
+  MOVE  dom 0.67 s2: ratio 0.191 (D_u 0.694, D_s 0.133, 6599 pairs)
+  FIXED dom 1.00 s1: ratio 0.364 (D_u 0.892, D_s 0.324, 14795 pairs)
+  FIXED dom 1.00 s2: ratio 0.364 (D_u 0.892, D_s 0.324, 14795 pairs)
+  FIXED dom 0.67 s1: ratio 0.339 (D_u 0.893, D_s 0.303, 6662 pairs)
+  FIXED dom 0.67 s2: ratio 0.317 (D_u 0.874, D_s 0.277, 6620 pairs)

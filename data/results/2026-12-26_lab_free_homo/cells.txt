@@ -1,0 +1,14 @@
+== adjacent pairs of the 17 commonest cores: excess over the in-line shuffle by cell
+  B zl                   positive excess  1414.8 bits, top-10 cells 0.40, top-30 0.69
+    she>ka 113/65, ka>che 110/67, che>ka 104/70, kee>kee 111/79, she>kee 59/32, kee>ka 84/56, ta>ta 91/64, ka>she 95/68, che>kee 71/46, ke>ka 58/35, she>ke 47/27, kee>ke 51/33
+  B it                   positive excess  1405.9 bits, top-10 cells 0.43, top-30 0.73
+    she>ka 122/63, ka>che 112/70, che>ka 108/68, she>kee 61/31, ta>ta 99/68, kee>kee 108/77, ka>she 95/65, che>kee 72/48, she>ke 48/27, ke>ka 56/34, kee>ka 79/56, tee>ta 35/17
+  MOVE_FIT s1            positive excess  1139.4 bits, top-10 cells 0.34, top-30 0.66
+    che>ke 47/20, ka>she 56/29, shee>ta 33/13, ka>ta 62/40, che>ka 63/42, cho>che 21/7, she>kee 44/26, kee>k 26/11, ka>te 34/18, ke>tee 27/13, ta>ka 58/44, ke>she 31/19
+  MOVE_FIT s2            positive excess  1116.0 bits, top-10 cells 0.37, top-30 0.65
+  MOVE_RAND packed s1    positive excess  1203.0 bits, top-10 cells 0.37, top-30 0.65
+    che>ta 83/46, kee>she 73/41, ta>she 62/35, kee>ke 52/28, che>kee 77/51, ka>che 71/47, te>kee 35/17, ta>kee 67/46, tee>che 36/20, ch>ta 26/12, kee>che 70/53, kee>ka 54/39
+  MOVE_RAND packed s2    positive excess  1106.0 bits, top-10 cells 0.36, top-30 0.65
+  FIXED s1               positive excess  1535.4 bits, top-10 cells 0.34, top-30 0.68
+    she>tee 55/21, ka>ke 77/43, ka>te 74/42, te>kee 63/34, tee>ke 39/15, shee>chee 24/6, she>kee 83/57, ka>sheo 47/25, ka>t 45/24, she>ko 26/9, she>shee 32/14, ka>cho 41/21
+  FIXED s2               positive excess  1683.4 bits, top-10 cells 0.41, top-30 0.71

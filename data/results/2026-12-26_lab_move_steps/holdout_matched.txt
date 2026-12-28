@@ -1,0 +1,5 @@
+  B zl gallows core types: 2977; top-10 share 0.42
+  LAT ring 17 random-step, 175 variants/place (2513 types): saves -0.7030 | slot shuffle -0.7505 | over shuffle +0.0475
+  LAT ring 17 small-step, 175 variants/place (2521 types): saves -0.7144 | slot shuffle -0.7446 | over shuffle +0.0302
+  LAT ring 34 small-step, 88 variants/place (2471 types): saves -0.6437 | slot shuffle -0.7460 | over shuffle +0.1023
+  LAT ring 68 small-step, 44 variants/place (1765 types): saves -0.5852 | slot shuffle -0.7357 | over shuffle +0.1505

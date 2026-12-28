@@ -1,0 +1,146 @@
+f85r1  tedy       d: o | sh: o | t: o qo o - | y: o o
+f85r1  kedy       d: o | k: qe | o: qo | p: qo | t: - | y: o qo o
+f85r1  tar        o: o o | sh: o y o | y: - qo
+f85r1  kchdy      d: qo | k: o | o: o qo | q: qo | t: qo
+f85r1  kar        o: o | r: - | sh: qo | y: qo o qo
+f85r1  chedy      d: - | k: - | y: - y - ol
+f85r1  tchdy      ch: qo | d: qo o | o: o | p: o
+f85r1  shedy      o: ol | p: d - | r: - | t: ol
+f85r1  kchedy     s: y | t: - | y: o l
+f85r1  tchedy     ch: o | o: o | p: qo | q: o
+f85r1  chdy       d: - - | o: s | t: l
+f85r1  kaiin      d: o | q: o | r: o | s: qo
+f66r   shedy      d: - l | p: - - | q: - dal | s: l | t: - | y: -
+f66r   keody      ch: qo | p: o | q: qo qo | t: qo - - | y: o
+f66r   kedy       d: qo | q: o o | s: o o | t: -
+f66r   chedy      d: l | p: - | q: - | sh: - | y: -
+f66r   ky         d: qo | q: qo | t: o qo | y: dy
+f66r   kal        ch: - | q: qo | s: o qo
+
+both ways: SetAtStart 1964/1964 lines, 12738 fronts left to the table of the text itself
+
+== Currier B ZL: 1964 lines, 12002 counted words; same body in the line, two or more apart: 790 pairs, +5.87 per 100 pairs above the deal
+
+  start `sign`: d 366, y 343, s 299, q 291, o 249, t 138, other 135, sh 85, ch 58
+    machine, fronts read right above the body table: -253.0 against -282.8 +- 37.4 with the starts dealt, z +0.8, 48/200 as high
+    pairs on the page, same body: alike +0.11 per 100 (5336 pairs), differently -0.22 (24123); gap +0.34 against +0.03 +- 0.70 with the starts dealt, z +0.4, 64/200 as high
+    pairs in one paragraph, same body: gap -0.82 against +0.10 +- 1.34 with the starts dealt, z -0.7, 150/200 as high
+    pairs on the page, other body: gap +0.32 against +0.04 +- 0.21 with the starts dealt, z +1.4, 18/200 as high
+    same body minus other body: +0.01 against -0.01 +- 0.69 with the starts dealt, z +0.0, 92/200 as high
+    book table, body x start x front: G +1525.3 against +1496.4 +- 48.7 with the starts dealt, z +0.6, 56/200 as high
+    level, start x front: G +77.6 against +87.4 +- 16.2 with the starts dealt, z -0.6, 146/200 as high
+    section BALNEO (677 lines, 12751 pairs): gap +0.81 against -0.01 +- 0.96 with the starts dealt, z +0.8, 39/200 as high
+    section HERBAL_OTHER (487 lines, 2642 pairs): gap -2.85 against +0.10 +- 1.74 with the starts dealt, z -1.7, 190/200 as high
+    section STARS (795 lines, 14066 pairs): gap +0.36 against +0.08 +- 1.16 with the starts dealt, z +0.2, 80/200 as high
+
+  start `front`: ~ 664, - 333, y 277, qo 238, d 138, other 119, o 108, ol 47, l 40
+    machine, fronts read right above the body table: -265.0 against -265.3 +- 35.1 with the starts dealt, z +0.0, 98/200 as high
+    pairs on the page, same body: alike +0.01 per 100 (6573 pairs), differently -0.21 (22886); gap +0.22 against -0.16 +- 0.71 with the starts dealt, z +0.5, 59/200 as high
+    pairs in one paragraph, same body: gap +0.71 against +0.10 +- 1.32 with the starts dealt, z +0.5, 59/200 as high
+    pairs on the page, other body: gap +0.09 against -0.03 +- 0.17 with the starts dealt, z +0.8, 41/200 as high
+    same body minus other body: +0.13 against -0.13 +- 0.70 with the starts dealt, z +0.4, 67/200 as high
+    book table, body x start x front: G +1435.6 against +1418.4 +- 45.5 with the starts dealt, z +0.4, 74/200 as high
+    level, start x front: G +96.2 against +85.8 +- 14.8 with the starts dealt, z +0.7, 44/200 as high
+    section BALNEO (677 lines, 12751 pairs): gap +0.35 against -0.20 +- 0.95 with the starts dealt, z +0.6, 52/200 as high
+    section HERBAL_OTHER (487 lines, 2642 pairs): gap -2.79 against -0.28 +- 1.79 with the starts dealt, z -1.4, 186/200 as high
+    section STARS (795 lines, 14066 pairs): gap +0.56 against -0.13 +- 1.15 with the starts dealt, z +0.6, 50/200 as high
+
+  start `high`: ~ 664, k 396, ch 295, t 279, sh 269, p 44, ckh 9, cth 8
+    machine, fronts read right above the body table: -199.0 against -217.1 +- 32.7 with the starts dealt, z +0.6, 64/200 as high
+    pairs on the page, same body: alike +0.03 per 100 (7152 pairs), differently -0.22 (22307); gap +0.25 against -0.08 +- 0.66 with the starts dealt, z +0.5, 70/200 as high
+    pairs in one paragraph, same body: gap +0.51 against +0.29 +- 1.25 with the starts dealt, z +0.2, 73/200 as high
+    pairs on the page, other body: gap -0.20 against -0.01 +- 0.18 with the starts dealt, z -1.0, 172/200 as high
+    same body minus other body: +0.45 against -0.07 +- 0.67 with the starts dealt, z +0.8, 48/200 as high
+    book table, body x start x front: G +1115.4 against +1055.7 +- 40.8 with the starts dealt, z +1.5, 15/200 as high
+    level, start x front: G +69.7 against +61.1 +- 12.3 with the starts dealt, z +0.7, 48/200 as high
+
+  start `end`: y 818, m 343, n 254, l 228, r 158, s 51, other 41, d 39, g 32
+    machine, fronts read right above the body table: -215.0 against -226.9 +- 35.2 with the starts dealt, z +0.3, 83/200 as high
+    pairs on the page, same body: alike -0.82 per 100 (8052 pairs), differently +0.08 (21407); gap -0.90 against +0.02 +- 0.63 with the starts dealt, z -1.5, 182/200 as high
+    pairs in one paragraph, same body: gap -0.91 against -0.10 +- 1.17 with the starts dealt, z -0.7, 156/200 as high
+    pairs on the page, other body: gap -0.24 against +0.00 +- 0.20 with the starts dealt, z -1.2, 179/200 as high
+    same body minus other body: -0.66 against +0.02 +- 0.62 with the starts dealt, z -1.1, 173/200 as high
+    book table, body x start x front: G +1247.2 against +1311.1 +- 47.5 with the starts dealt, z -1.3, 183/200 as high
+    level, start x front: G +55.0 against +62.1 +- 12.4 with the starts dealt, z -0.6, 140/200 as high
+
+  start `above`: d 290, p 286, q 268, y 241, s 232, t 215, o 197, other 169, sh 66
+    machine, fronts read right above the body table: -279.0 against -297.2 +- 36.6 with the starts dealt, z +0.5, 63/200 as high
+    pairs on the page, same body: alike -0.02 per 100 (4635 pairs), differently -0.19 (24824); gap +0.17 against +0.26 +- 0.56 with the starts dealt, z -0.2, 111/200 as high
+    pairs in one paragraph, same body: gap +2.07 against +0.11 +- 1.30 with the starts dealt, z +1.5, 14/200 as high
+    pairs on the page, other body: gap -0.07 against +0.01 +- 0.18 with the starts dealt, z -0.5, 132/200 as high
+    same body minus other body: +0.25 against +0.24 +- 0.57 with the starts dealt, z +0.0, 103/200 as high
+    book table, body x start x front: G +1590.5 against +1520.8 +- 43.3 with the starts dealt, z +1.6, 12/200 as high
+    level, start x front: G +117.1 against +94.8 +- 17.3 with the starts dealt, z +1.3, 18/200 as high
+f85r1  tedy       d: o | sh: o | t: o qo o - | y: o o
+f85r1  kedy       d: o | k: qe | o: qo | p: qo | t: - | y: o qo o
+f85r1  tar        o: o o | sh: o y o | y: - qo
+f85r1  kchdy      d: qo | k: o | o: o qo | q: qo | t: qo
+f85r1  kar        o: o | r: - | sh: qo | y: qo o qo
+f85r1  chedy      d: - | k: - | y: - y - ol
+f85r1  tchdy      ch: qo | d: qo o | o: o | p: o
+f85r1  shedy      o: ol | p: d - | r: - | t: ol
+f85r1  kchedy     s: y | t: - | y: o l
+f85r1  tchedy     ch: o | o: o | p: qo | q: o
+f85r1  chdy       d: - - | o: s | t: l
+f85r1  kaiin      d: o | q: o | r: o | s: qo
+f66r   shedy      d: - l | p: - - | q: - dal | s: l | t: - | y: -
+f66r   keody      ch: qo | p: o | q: qo qo | t: qo - - | y: o
+f66r   kedy       d: qo | q: o o | s: o o | t: -
+f66r   chedy      d: l | p: - | q: - | sh: - | y: -
+f66r   ky         d: qo | q: qo | t: o qo | y: dy
+f66r   kal        ch: - | q: qo | s: o qo
+
+both ways: SetAtStart 1943/1943 lines, 12378 fronts left to the table of the text itself
+
+== Currier B IT: 1943 lines, 11898 counted words; same body in the line, two or more apart: 795 pairs, +5.80 per 100 pairs above the deal
+
+  start `sign`: d 362, y 341, q 294, s 290, o 245, t 136, other 134, sh 84, l 57
+    machine, fronts read right above the body table: -236.0 against -288.0 +- 37.4 with the starts dealt, z +1.4, 19/200 as high
+    pairs on the page, same body: alike +0.33 per 100 (5385 pairs), differently -0.27 (24132); gap +0.60 against +0.16 +- 0.74 with the starts dealt, z +0.6, 52/200 as high
+    pairs in one paragraph, same body: gap -0.62 against +0.15 +- 1.27 with the starts dealt, z -0.6, 148/200 as high
+    pairs on the page, other body: gap -0.09 against +0.00 +- 0.20 with the starts dealt, z -0.5, 137/200 as high
+    same body minus other body: +0.70 against +0.15 +- 0.73 with the starts dealt, z +0.7, 43/200 as high
+    book table, body x start x front: G +1574.6 against +1515.8 +- 46.0 with the starts dealt, z +1.3, 16/200 as high
+    level, start x front: G +74.8 against +90.4 +- 14.4 with the starts dealt, z -1.1, 174/200 as high
+    section BALNEO (676 lines, 12981 pairs): gap +1.24 against +0.21 +- 1.02 with the starts dealt, z +1.0, 29/200 as high
+    section HERBAL_OTHER (477 lines, 2503 pairs): gap -0.68 against +0.30 +- 2.01 with the starts dealt, z -0.5, 139/200 as high
+    section STARS (790 lines, 14033 pairs): gap +0.20 against +0.01 +- 1.07 with the starts dealt, z +0.2, 81/200 as high
+
+  start `front`: ~ 621, - 325, y 299, qo 240, d 138, other 125, o 105, ol 50, l 40
+    machine, fronts read right above the body table: -245.0 against -264.7 +- 36.5 with the starts dealt, z +0.5, 64/200 as high
+    pairs on the page, same body: alike +0.18 per 100 (6406 pairs), differently -0.26 (23111); gap +0.44 against +0.01 +- 0.75 with the starts dealt, z +0.6, 55/200 as high
+    pairs in one paragraph, same body: gap +0.62 against +0.26 +- 1.42 with the starts dealt, z +0.3, 73/200 as high
+    pairs on the page, other body: gap -0.21 against -0.06 +- 0.19 with the starts dealt, z -0.8, 155/200 as high
+    same body minus other body: +0.65 against +0.08 +- 0.75 with the starts dealt, z +0.8, 40/200 as high
+    book table, body x start x front: G +1512.4 against +1449.2 +- 43.4 with the starts dealt, z +1.5, 15/200 as high
+    level, start x front: G +84.7 against +84.4 +- 14.6 with the starts dealt, z +0.0, 96/200 as high
+    section BALNEO (676 lines, 12981 pairs): gap +1.12 against +0.02 +- 0.99 with the starts dealt, z +1.1, 31/200 as high
+    section HERBAL_OTHER (477 lines, 2503 pairs): gap -2.43 against -0.51 +- 1.93 with the starts dealt, z -1.0, 170/200 as high
+    section STARS (790 lines, 14033 pairs): gap +0.33 against -0.18 +- 1.13 with the starts dealt, z +0.4, 73/200 as high
+
+  start `high`: ~ 621, k 396, ch 315, t 277, sh 273, p 41, cth 9, ckh 9, other 2
+    machine, fronts read right above the body table: -151.0 against -210.0 +- 31.0 with the starts dealt, z +1.9, 6/200 as high
+    pairs on the page, same body: alike +0.18 per 100 (6991 pairs), differently -0.26 (22526); gap +0.44 against -0.16 +- 0.67 with the starts dealt, z +0.9, 41/200 as high
+    pairs in one paragraph, same body: gap +0.60 against +0.16 +- 1.19 with the starts dealt, z +0.4, 70/200 as high
+    pairs on the page, other body: gap -0.35 against -0.07 +- 0.18 with the starts dealt, z -1.6, 191/200 as high
+    same body minus other body: +0.79 against -0.09 +- 0.66 with the starts dealt, z +1.3, 19/200 as high
+    book table, body x start x front: G +1083.2 against +1083.7 +- 44.3 with the starts dealt, z -0.0, 97/200 as high
+    level, start x front: G +81.8 against +65.0 +- 12.6 with the starts dealt, z +1.3, 19/200 as high
+
+  start `end`: y 804, m 361, n 256, l 229, r 155, s 51, d 41, other 26, o 20
+    machine, fronts read right above the body table: -219.0 against -217.8 +- 35.8 with the starts dealt, z -0.0, 105/200 as high
+    pairs on the page, same body: alike -1.00 per 100 (8248 pairs), differently +0.16 (21269); gap -1.16 against +0.03 +- 0.61 with the starts dealt, z -2.0, 196/200 as high
+    pairs in one paragraph, same body: gap -1.15 against -0.03 +- 1.25 with the starts dealt, z -0.9, 165/200 as high
+    pairs on the page, other body: gap +0.06 against +0.03 +- 0.18 with the starts dealt, z +0.2, 89/200 as high
+    same body minus other body: -1.22 against +0.00 +- 0.62 with the starts dealt, z -2.0, 197/200 as high
+    book table, body x start x front: G +1224.5 against +1289.7 +- 41.3 with the starts dealt, z -1.6, 187/200 as high
+    level, start x front: G +69.2 against +65.9 +- 12.8 with the starts dealt, z +0.3, 76/200 as high
+
+  start `above`: d 286, p 285, q 271, y 238, s 220, t 215, o 196, other 165, sh 67
+    machine, fronts read right above the body table: -316.0 against -302.3 +- 36.7 with the starts dealt, z -0.4, 136/200 as high
+    pairs on the page, same body: alike +0.01 per 100 (4647 pairs), differently -0.19 (24870); gap +0.20 against +0.21 +- 0.64 with the starts dealt, z -0.0, 99/200 as high
+    pairs in one paragraph, same body: gap +0.57 against +0.09 +- 1.41 with the starts dealt, z +0.3, 73/200 as high
+    pairs on the page, other body: gap -0.13 against -0.05 +- 0.20 with the starts dealt, z -0.4, 136/200 as high
+    same body minus other body: +0.34 against +0.26 +- 0.65 with the starts dealt, z +0.1, 93/200 as high
+    book table, body x start x front: G +1643.1 against +1538.0 +- 45.7 with the starts dealt, z +2.3, 3/200 as high
+    level, start x front: G +106.0 against +94.4 +- 16.5 with the starts dealt, z +0.7, 47/200 as high

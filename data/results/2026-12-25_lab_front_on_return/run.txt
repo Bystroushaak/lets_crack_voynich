@@ -1,0 +1,71 @@
+f85r1.2    |yoiin |cheey qo|cthdy o|tedy |dol |ar,aiin o|kshd o|kchedy o|tedy |chckhdy o|tam
+f85r1.3    |tarar o|tedy o|pcheey y|kdair |chy qo|tedy qo|kchdy o|tedy |cheol |saiin o|tedam
+f85r1.24   |tedai{r|s} y|keedy |dain |cheedy qo|kar |chedy o|kar |shee{k|t}eey qo|kedy ol|chedy
+f85r1.30   dor|chdy |o{r|s}aiin o|ked{e|i}r |chcthy o|kedy |chdy |chdy o|tal o|tchdy o|talom
+f66r.51    |sair |shekey qo|keedar o|kal o|kedy qo|keedy qo|kal o|kedy qo|kshd
+f66r.54    qo|keeody qo|keody qo|keody qo|kar |sheky qo|keeody o|kedy |kodary
+f66r.67    |psheody |cfhol |shofol o|keody qo|kaldy y|tarody |shedy |shedy |dai{r|s}
+
+== Currier B ZL, cut before_high: 1964 lines, 18271 words, both ways 1964/1964 for reach 1 to 4
+  lag  same body  same front   dealt        z     low  high   chain z        as high  above chain
+    1        330         164   163.0 +-  6.7   +0.2   122    92   +0.87 +- 1.16   13/16    -0.6
+    2        293         176   155.5 +-  5.3   +3.9   200     0   +0.83 +- 1.13    0/16    +2.7
+    3        222         126   117.7 +-  4.8   +1.7   188    16   +0.42 +- 0.91    1/16    +1.4
+    4        181         110   107.4 +-  4.2   +0.6   161    62   +0.14 +- 0.79    6/16    +0.6
+  odd  pages: lag 1 83 (83.9) z -0.2, lag 2 94 (85.0) z +2.1, lag 3 63 (64.6) z -0.4, lag 4 55 (55.0) z +0.0
+  even pages: lag 1 81 (78.8) z +0.5, lag 2 82 (70.1) z +3.0, lag 3 63 (52.3) z +3.0, lag 4 55 (52.1) z +1.0
+  lag 2, fronts earlier:later, seen (dealt): -:- 106 (98.1), qo:qo 39 (33.5), o:o 23 (17.4), qo:o 19 (18.2), o:qo 12 (19.6), l:qo 6 (4.0), -:o 6 (4.5)
+  lag 2, whole words back: chedy 16, shedy 14, qokedy 11, ol 10, qokeey 9, shey 8, qokain 7, ar 6
+  plant, plain dealt text: seen 0/16 (lags 1 and 2, either side)
+  the text at lag 2 stands +20.5 pairs above its deal
+  plant, same copy 2 back, share 0.15: +15.0 pairs above its deal, seen 4/8, z +2.6
+  plant, same copy 2 back, share 0.25: +23.6 pairs above its deal, seen 7/8, z +4.1
+  plant, same copy 2 back, share 0.35: +36.4 pairs above its deal, seen 8/8, z +6.2
+  plant, same copy 2 back, share 0.50: +50.6 pairs above its deal, seen 8/8, z +8.6
+  plant, next copy 1 back, share 0.50: seen 8/8, z -5.9
+  plant, next copy 1 back, share 0.25: seen 8/8, z -3.4
+  plant, next copy 2 back, share 0.50: seen 8/8, z -6.0
+  plant, next copy 2 back, share 0.25: seen 8/8, z -3.2
+
+== Currier B ZL, cut leading_q: 1964 lines, 18271 words, both ways 1964/1964 for reach 1 to 4
+  lag  same body  same front   dealt        z     low  high   chain z        as high  above chain
+    1        228         164   169.0 +-  4.8   -1.1    37   171   +0.43 +- 1.09   15/16    -1.4
+    2        217         176   168.2 +-  4.0   +1.9   195    11   +0.58 +- 0.93    1/16    +1.4
+    3        160         126   121.6 +-  3.8   +1.2   183    27   +0.40 +- 1.04    5/16    +0.7
+    4        131         110   107.8 +-  2.6   +0.8   168    55   -0.34 +- 0.81    1/16    +1.5
+  odd  pages: lag 1 83 (84.7) z -0.5, lag 2 94 (88.7) z +1.9, lag 3 63 (63.6) z -0.3, lag 4 55 (56.8) z -1.0
+  even pages: lag 1 81 (84.4) z -1.1, lag 2 82 (79.6) z +0.8, lag 3 63 (57.2) z +2.3, lag 4 55 (51.2) z +1.7
+  lag 2, fronts earlier:later, seen (dealt): -:- 134 (130.0), q:q 42 (37.9), q:- 23 (24.3), -:q 18 (24.9)
+  lag 2, whole words back: chedy 16, shedy 14, qokedy 11, ol 10, qokeey 9, shey 8, qokain 7, ar 6
+
+== Currier B IT, cut before_high: 1943 lines, 17875 words, both ways 1943/1943 for reach 1 to 4
+  lag  same body  same front   dealt        z     low  high   chain z        as high  above chain
+    1        325         160   160.2 +-  6.3   -0.0   111   103   +1.49 +- 1.07   15/16    -1.4
+    2        278         161   139.8 +-  5.8   +3.7   200     0   +0.52 +- 0.86    0/16    +3.7
+    3        224         129   119.0 +-  5.1   +1.9   198     3   +0.03 +- 0.90    0/16    +2.1
+    4        179         110   108.3 +-  4.3   +0.4   143    72   -0.31 +- 0.84    3/16    +0.8
+  odd  pages: lag 1 81 (81.4) z -0.1, lag 2 87 (75.7) z +2.5, lag 3 61 (62.4) z -0.4, lag 4 58 (57.5) z +0.2
+  even pages: lag 1 79 (78.1) z +0.2, lag 2 74 (64.4) z +2.5, lag 3 68 (57.5) z +2.8, lag 4 52 (50.8) z +0.4
+  lag 2, fronts earlier:later, seen (dealt): -:- 91 (83.5), qo:qo 38 (34.7), o:o 24 (16.8), qo:o 19 (18.3), o:qo 14 (19.5), -:qo 7 (7.5), -:l 6 (6.7)
+  lag 2, whole words back: chedy 16, shedy 14, qokedy 10, qokain 9, ol 9, shey 7, qokeey 7, chey 7
+  plant, plain dealt text: seen 0/16 (lags 1 and 2, either side)
+  the text at lag 2 stands +21.2 pairs above its deal
+  plant, same copy 2 back, share 0.15: +12.5 pairs above its deal, seen 3/8, z +2.2
+  plant, same copy 2 back, share 0.25: +24.7 pairs above its deal, seen 8/8, z +4.5
+  plant, same copy 2 back, share 0.35: +32.1 pairs above its deal, seen 8/8, z +5.4
+  plant, same copy 2 back, share 0.50: +46.5 pairs above its deal, seen 8/8, z +8.1
+  plant, next copy 1 back, share 0.50: seen 8/8, z -5.9
+  plant, next copy 1 back, share 0.25: seen 4/8, z -2.5
+  plant, next copy 2 back, share 0.50: seen 8/8, z -6.2
+  plant, next copy 2 back, share 0.25: seen 8/8, z -3.1
+
+== Currier B IT, cut leading_q: 1943 lines, 17875 words, both ways 1943/1943 for reach 1 to 4
+  lag  same body  same front   dealt        z     low  high   chain z        as high  above chain
+    1        221         160   165.5 +-  4.2   -1.3    21   184   +0.14 +- 0.77   15/16    -1.9
+    2        206         161   154.5 +-  4.2   +1.5   189    19   +0.49 +- 0.93    2/16    +1.1
+    3        162         129   122.0 +-  3.6   +1.9   197     9   +0.23 +- 0.89    0/16    +1.9
+    4        127         110   106.0 +-  2.7   +1.4   192    20   -0.28 +- 0.74    0/16    +2.3
+  odd  pages: lag 1 81 (82.6) z -0.5, lag 2 87 (82.8) z +1.4, lag 3 61 (61.2) z -0.1, lag 4 58 (57.5) z +0.3
+  even pages: lag 1 79 (82.9) z -1.3, lag 2 74 (72.3) z +0.5, lag 3 68 (61.3) z +2.3, lag 4 52 (48.5) z +1.5
+  lag 2, fronts earlier:later, seen (dealt): -:- 121 (117.6), q:q 40 (37.2), q:- 23 (23.9), -:q 22 (27.3)
+  lag 2, whole words back: chedy 16, shedy 14, qokedy 10, qokain 9, ol 9, shey 7, qokeey 7, chey 7

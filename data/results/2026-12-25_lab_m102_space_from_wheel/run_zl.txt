@@ -1,0 +1,7 @@
+
+== zl: free ring of 36 places, learned on ODD, judged on EVEN
+  manuscript: ring F1 0.857 | table of last sign, next sign 0.872 | two last signs 0.893 | lines with every space right 154/1102
+    ring: u y x q o l d f z k t sh a ch b e cXh e o k c h e j m i d r l s al am y n an ar
+  PLANT, relearned from scratch: ring F1 0.998 | table of last sign, next sign 0.926 | two last signs 0.947 | lines with every space right 1070/1102
+    ring: c q x y o z l d f j b k t u a sh ch e cXh e o k h e i d r m l s am al y an ar n
+  same ring with places dealt: best of 200 0.671

@@ -1,0 +1,6 @@
+  B zl                   pairs  4135 | D_u 0.530 vs shuffle 0.450 (x1.18) | ratio 0.434 vs shuffle 0.479 (x0.91)
+  B it                   pairs  4142 | D_u 0.547 vs shuffle 0.451 (x1.21) | ratio 0.411 vs shuffle 0.464 (x0.89)
+  MOVE dom 0.50          pairs  3807 | D_u 0.707 vs shuffle 0.332 (x2.13) | ratio 0.215 vs shuffle 0.272 (x0.79)
+  MOVE dom 0.35          pairs  1883 | D_u 0.717 vs shuffle 0.428 (x1.68) | ratio 0.256 vs shuffle 0.291 (x0.88)
+  FIXED dom 0.50         pairs  3958 | D_u 0.915 vs shuffle 0.340 (x2.69) | ratio 0.291 vs shuffle 0.451 (x0.64)
+  FIXED dom 0.35         pairs  2236 | D_u 0.880 vs shuffle 0.414 (x2.13) | ratio 0.291 vs shuffle 0.374 (x0.78)
