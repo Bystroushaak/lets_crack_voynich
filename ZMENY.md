@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 28 Dec 2026
 
+- 02:36 · **I691 ✖: a fixed key that writes one plain letter into the core of every word is excluded** (within a line the core repeats in the next word as often as 2 to 4 words further, 1.06 in B, 1.03 in A; Latin under such a key 0.39, Italian 0.69). 90 more lab runs imported as measurements; the wheel agent reviewed ten that the lab marked as holding: additions to I448, A39 (lab m95: the short-word coupling is split words on uncertain spaces), I671, I687, I394, I112; walls and a limit in machines.toml. → `docs/fakta/fakta.toml`, `data/results/2026-12-26_lab_adjacent_repeat/README.md`
 - 02:10 · **An outside archive repeats three of our results independently: sheet likeness not explained by depth in the gathering (I681), and final `m` at line ends against a generator that matches its overall rate (I685, I656).** Kim Svedberg's Voynich Manuscript Research 2026 (research with ChatGPT and Grok, CC BY 4.0), added to the literature with its photographic measurement of spaces. → `docs/reserse/LITERATURA.md`, `docs/fakta/fakta.toml`
 - 00:59 · **In Currier B a gallows is written inside a bench when a bench stands before it in the word (424 of 437 right after a bench); one state set by the bench and kept by `e` `o` `a` is right for 87 % of the pairs; not in Currier A (I690).** The first forced cell of the lab table with a place on a clean page; it refines I576 and leaves open whether the bench itself is the mark. → `docs/fakta/fakta.toml` (I690)
 

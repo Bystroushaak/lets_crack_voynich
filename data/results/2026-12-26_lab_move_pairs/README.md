@@ -48,3 +48,5 @@ adds 1.6x on top (0.043): the line's choice of cores is weathered.
 **Next:** pools with one dominant core per place (B's 17 commonest cores as the 17 places), plus a line
 state that shifts the homophone choice; then the blind solver on the move wheel with these pools.
 Limits: 8 numbers fitted with a free key (overfit); one Latin text; cores only on core slots; ZL only.
+
+Review note (28 Dec 2026, wheel agent): the number two cores of one line the same 0.0434 against 0.0270 with cores shuffled across the text is the page-null trap (a same-line likeness needs a same-page null that keeps the seam); the main point, that three different keys imitate the core curve, stands.

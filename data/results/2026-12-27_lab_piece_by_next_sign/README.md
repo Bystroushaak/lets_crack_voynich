@@ -10,7 +10,7 @@ mira = "Number and share of q-words of Currier B prose written by the rule ON (o
 nula = "All 110 pairs (c1->q, c2->qo); dealt tables: 100x permutation of columns at a fixed P3:1=qok (ZL)."
 kontrola = "Round-trip 200/200 for all 6 variants (164/200 unambiguous under ON); PLANT_PBNS (600 words from P3:1): ON = 600/600 vs plain qok 533/600, plain q 259/600; against 110 pairs 0 better, 1 equal (its own)."
 skript = "data/results/2026-12-27_lab_piece_by_next_sign/machine.py"
-verdikt = "holds"
+verdikt = "partly"
 vysledek = "Inside the current [pieces] (P3:1=qok, P2 with ok/ka/ai/y) the shortening of qok on the overlap with the next sign is forced by the anchors f66r.51, f66r.67, f85r1.25 and beats all 109 other pairs and the dealt tables against plain qok (p = 2/100): ON writes 3007 (72.01 %) of the q-words in ZL and 2996 (71.66 %) in IT, #1 of all 110 pairs (#2 (o, r) has 2715 / 2705); the cell is forced, conditionally under [pieces]."
 fakta = []
 skripty = ["data/results/2026-12-27_lab_piece_by_next_sign/machine.py"]
@@ -40,3 +40,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_piece_by_next_
 
 ## Conclusion
 Inside the current `[pieces]` (`P3:1=qok`, `P2` with `ok/ka/ai/y`) the shortening of `qok` on the overlap with the next sign (`o->q, k->qo, else qok`) is forced by the anchors `f66r.51`, `f66r.67`, `f85r1.25` and beats all 109 other pairs and the dealt tables against `plain qok` (`p = 2/100`) -> `piece-by-next-sign` is `forced` (conditionally under `[pieces]`).
+
+Review note (28 Dec 2026, wheel agent): read holds as conditional: replaced by the run [plain_q_cells](../2026-12-27_lab_plain_q_cells/README.md) (I586), three plain cells write the same.

@@ -10,9 +10,9 @@ mira = "`B_AC1` and its components (`M3_NO_EDG_BRK`, `M4_POS_MATCH`, `C4_PureSea
 nula = "`100x` shuffle in the paragraph keeping `(exact end + ch/sh)`, against the input-free `M66_0PT_EVEN`."
 kontrola = "100 % RT positive control `PLANT_RARITY_BURST` (`11 349` bits, `M3_NO_EDG_BRK +0.1309, 0/100`)."
 skript = "data/results/2026-12-25_lab_m95_bac1_and_five_hands/machine.py"
-verdikt = "holds"
+verdikt = "partly"
 vysledek = "`B_AC1` is a sharp 1-step coupling of word lengths `C3_WordLen` (`Lag+1 = +0.0801/+0.0748, 0/100` vs `M66 +0.0040, 34/100`, null at `Lag+2`), driven by `SHORT(<=3) → SHORT(<=3) = +5.97 / +6.63 pp (0/100)`, universal across all main hands (`H1 +0.0805/+0.0656`, `H2 +0.1125/+0.0910`, `H3 +0.0889/+0.0842`); the vocabulary of `f57v` lies closest to `Hand 4` (coverage `11.28 % ZL / 10.84 % IT` vs `8.1–8.8 %`)."
-fakta = []
+fakta = ["A39"]
 skripty = ["data/results/2026-12-25_lab_m95_bac1_and_five_hands/machine.py"]
 soubory = ["data/results/2026-12-25_lab_m95_bac1_and_five_hands/run.txt"]
 data_v_gitu = true
@@ -41,3 +41,5 @@ Calibrated by the 100 % RT positive control `PLANT_RARITY_BURST` (`11 349` bits,
 - **The vocabulary of the literal wheel `f57v` (`50` written words of length `>=2`, `47` outside the top-15) against the 5 hands (`2B`):**
   - **Closest to `f57v` lies `Hand 4` (Astro/Zodiac — the section where `f57v` physically sits!):** the highest total coverage (`11.28 % ZL / 10.84 % IT` vs `8.1–8.8 %` for the others) and the highest `P+M+E` cosine match (`0.8767 / 0.8648` vs `0.70–0.80`).
   - **Split of the rings of `f57v` between A and B:** `R3` covers **Currier A (`H1: 6.47/6.54 %`) `1.5×` more than Currier B (`H2/H3: 4.28–4.42 %`)** (including the typically A `tchor`: `H1=17` vs `H2=1, H3=3`), whereas **`R1` and `R4` pull `1.5–3.5×` towards Currier B (`H2/H3/H4`)** (`R4: H3 3.41 %, H4 4.25 %` vs `H1 1.10 %`; `qokar`: `H2=90, H3=54` vs `H1=8`; `chedaiin`: `H3=23, H2=8` vs `H1=0`).
+
+Review note (28 Dec 2026, wheel agent): the main reading does not hold. The coupling of short neighbouring words disappears on spaces the transcription is sure of (ZL B z +8.2 on all spaces, z -0.5 on sure spaces; A +3.7 and -3.5): split words on uncertain spaces (I374, I45, A17, A41; lengths of neighbours A39). The second half (wheel words nearest to hand 4, 11.3 % against 8.1 to 8.8 %) is I88 and I66.

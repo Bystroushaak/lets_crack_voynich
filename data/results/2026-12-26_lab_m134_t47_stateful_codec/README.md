@@ -10,7 +10,7 @@ mira = "A survival map from 0 to 9.04 bits/word against the 11 hard walls of B: 
 nula = "REAL_B_ZL / IT as the reference row and the zero-bit grammar K0_GRAMMAR_0PT."
 kontrola = "100 % RT assert on all 10 codecs (24 s run)."
 skript = "data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"
-verdikt = "holds"
+verdikt = "partly"
 vysledek = "A ceiling of 3-4 b/w does NOT exist: a 100 %-RT stateful codec that respects P(w | seam) (ZIPF_HUFF_STATE) carries 8.99 b/w (~2.3 letters of Latin per word) and passes all 11 walls of B (b/w 8.65, inMI 941, asym 10.8x, TTR 0.52, AdjR 1.03, s1 0.47, STEP4 0/2, Ruler 10.81 vs K0 10.88); without the state ZIPF_HUFF_STAT breaks at K3 = 9.94, STEP4 = 8/33."
 fakta = []
 skripty = ["data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"]
@@ -42,3 +42,5 @@ Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m134_t47_state
 
 ## Verdict
 Up to **~9 bits/word** can be hidden 100 % reversibly in Currier B (`H(W|seam) = 8.78 b/w`) without breaking the 11 walls, provided the code is at the same time **Zipf-balanced** and **statefully mixed before mapping into frequencies** (`ZIPF_HUFF_STATE`); without both conditions together the codec falls on `TTR`, `SVD s1` or `K3/STEP4`.
+
+Review note (28 Dec 2026, wheel agent): a limit of the walls, not a wall and not a confirmation: the control is a round trip only (machines.toml lab_stateful_codec_capacity).

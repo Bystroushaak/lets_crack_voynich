@@ -10,9 +10,9 @@ mira = "k1 / k2-4 of the middle M with a 90 % bootstrap over lines (`noise.txt`)
 nula = "The in-line shuffle of the same line."
 kontrola = "Round-trip writers on B lines; the fixed-key writers give 0.40 / 0.36 / 0.65 and the key turning +1 every word 0.96 / 0.95 / 1.05, so a dip would be seen."
 skript = "data/results/2026-12-26_lab_adjacent_repeat/machine.py"
-verdikt = "holds"
+verdikt = "no"
 vysledek = "B middle M k1 / k2-4 is 1.04 [0.97, 1.11] (ZL) / 1.09 [1.01, 1.17] (IT), while a fixed key with 12 homophones leaves 0.40 [0.34, 0.47] (LAT), 0.36 (GER), 0.65 [0.55, 0.75] (ITA); the whole word has 0.84 [0.76, 0.97] (the prefix carries the seam)."
-fakta = []
+fakta = ["I691"]
 skripty = ["data/results/2026-12-26_lab_adjacent_repeat/machine.py", "data/results/2026-12-26_lab_adjacent_repeat/noise.py", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.py"]
 soubory = ["data/results/2026-12-26_lab_adjacent_repeat/noise.txt", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.txt", "data/results/2026-12-26_lab_adjacent_repeat/run.txt"]
 data_v_gitu = true
@@ -49,3 +49,5 @@ decay of M's repeats is the return probability of the walk; next machine: which 
 over 17 places gives M's curve, and does its first difference read as a language?
 Limits: a plain text with frequent immediate repeats (lists, numerals) or mostly null words would also
 fill the dip; M's local decay (line weather, in-line copy) lifts k1 and k2 alike; ZL and IT not independent.
+
+Review note (28 Dec 2026, wheel agent): recounted over box.sources (B and A, two core cuts, Latin and Italian); the ratios hold, see I691. The new hypothesis that the position is the wheel and the letter the move is I338 mirrored and is not taken over.
