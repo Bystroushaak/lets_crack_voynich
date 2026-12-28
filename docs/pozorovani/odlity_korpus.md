@@ -54,7 +54,7 @@ Hands 1 / 2 / 3, or form A / B, depending on how each measure is kept in the pro
 
 ## Table 2: machines against the cast manuscript, the first twelve
 
-The output of a machine does not change; it is cut by the same function as the manuscript (pieces of the manuscript, words of the machine) and measured against the manuscript cast carefully. "In the band" counts four measures like the old table: word linkage −0.013 to 0.053, four cores 50 to 74%, at least 1,151 different words, spelling length up to 2.0. In brackets is the same measure on the text as the machine wrote it, against the manuscript as written, on the same texts; the old place is from the [summary table of 74 machines](../hypotezy_agenti/mechanismus.md#summary-table-of-all-machines-against-the-manuscript-as-it-is-written). Medians over texts.
+The output of a machine does not change; it is cut by the same function as the manuscript (pieces of the manuscript, words of the machine) and measured against the manuscript cast carefully. "In the band" counts four measures like the old table: word linkage −0.013 to 0.053, four cores 50 to 74%, at least 1,151 different words, spelling length up to 2.0. In brackets is the same measure on the text as the machine wrote it, against the manuscript as written, on the same texts; the old place is from the [summary table of 74 machines](../archiv/hypotezy_agenti/mechanismus.md#summary-table-of-all-machines-against-the-manuscript-as-it-is-written). Medians over texts.
 
 | new place | old | machine | texts | words cut | in the band (before) | word linkage (before) | four cores (before) | different words per 20,000 (before) | of them once (before) | facts of 21 (before) | what it fails on now (before) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ The output of a machine does not change; it is cut by the same function as the m
 | 11 | 46 | M6 A syllables, disc per sheet | 10 | 29% | 3 (1) | 0.400 (0.611) | 56% (27%) | 2,080 (3,554) | 41% (40%) | 11 (9.5) | linkage (linkage) |
 | 12 | 53 | line skipping | 10 | 29% | 3 (1) | 0.154 (0.163) | 56% (27%) | 2,107 (3,580) | 41% (41%) | 11 (9) | linkage (linkage) |
 
-The whole table of 66 machines is in `docs/hypotezy_agenti/mechanismus.md`. Outside the old table:
+The whole table of 66 machines is in `docs/archiv/hypotezy_agenti/mechanismus.md`. Outside the old table:
 
 | outside the old table | texts | words cut | in the band | word linkage | four cores | different words per 20,000 | of them once | facts of 21 | ending → core | seam | own words | what it fails on |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -173,7 +173,7 @@ The ranges of the 21 facts are in `scripts/archive/facts.py` given from the halv
 
 - **The sheet with a word list (S1, S4, S5a, S8) dropped out of the band of four cores.** After the cut it has 45 to 48% against 55% (A) and 69% (B). The vocabulary, on the contrary, fits better than before: S4 2,238 and S1 1,565 against 1,894 (before 2,790 and 2,108 against 3,290). Words written once still do not fit: 33 to 42% against 63%; S8 50%, but with locality 0.08 against 0.01. The hole in words once was not closed by splitting the fused words, because with the careful cut the manuscript holds its 63%.
 - **Chains (O10, O2, M7 B) did not change themselves, the target changed.** The vocabulary of O10 (1,313) is now in the band, the vocabulary of O2 and M7 B (987 and 853) is not; O10 and O2 have four cores 45 and 46%. Words once they have 2 to 22%.
-- **The grid over syllables (G1, G4) is first in all four bands,** and that because its words get cut (29%) and the four cores thereby rise from 27 to 56%. Words once it has 32%, an own repeated word 0.16 per document and a seam of 0.06; the [period test](../hypotezy_agenti/mechanismus.md#period-test-can-a-grille-be-recognised) did not find it in the manuscript.
+- **The grid over syllables (G1, G4) is first in all four bands,** and that because its words get cut (29%) and the four cores thereby rise from 27 to 56%. Words once it has 32%, an own repeated word 0.16 per document and a seam of 0.06; the [period test](../archiv/hypotezy_agenti/mechanismus.md#period-test-can-a-grille-be-recognised) did not find it in the manuscript.
 - **Naibbe is closer after the cut than anything from the cipher family:** four cores 61% (before 48%), 2,007 words, linkage 0.051, ending → core 0.093 (manuscript 0.111). The seam rose from 0.005 to 0.121, because a cut-off piece `l` or `ol` stands before its word; the manuscript has 0.348. Words once 43%, sheet preference 0.000, it meets 12 facts. With the table copied from neighbours the linkage is 0.093, outside the band.
 - **The scribe's guide (`gen_e`)** meets 20 facts of 21 and all four bands, but is tuned against the manuscript and its tables are the manuscript itself. It fails where it failed before: own repeated word 0.18 (manuscript 0.01), ratio of tied words 1.46 (1.05), words once 52%.
 - **W8** has a variance of word length of 2.63 (manuscript 1.64) and a locality of 0.77.

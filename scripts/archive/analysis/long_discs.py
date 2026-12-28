@@ -1,7 +1,7 @@
 """
 Would longer discs, or more than one setting in a word, give the vocabulary of the manuscript? (RemoteFox, 3 Oct 2026)
 
-The two discs of seventeen pieces and the counter of e (M7 of docs/hypotezy_agenti/mechanismus.md) write 867
+The two discs of seventeen pieces and the counter of e (M7 of docs/archiv/hypotezy_agenti/mechanismus.md) write 867
 different words at most; the manuscript has thousands and two thirds of them once. Seventeen is the number of
 pieces above 1 % of the words, not the number of pieces there are. Three counts on the first SIZE paragraph words
 of hands 2 and 3 as transcribed (no merging of free variants, so the numbers are larger than the 3 290 of the

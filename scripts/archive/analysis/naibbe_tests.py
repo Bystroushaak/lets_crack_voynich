@@ -1,7 +1,7 @@
 """
 The Naibbe cipher of Greshko (2025) under the measures of the project, with and without table choices copied
 from the neighbours, and the manuscript cut by the Naibbe tables. (tests K1, K1b and K2 of
-docs/hypotezy_agenti/kralyk.md, 3 Oct 2026)
+docs/archiv/hypotezy_agenti/kralyk.md, 3 Oct 2026)
 
 The cipher (data/naibbe/naibbe.py, data/naibbe/references/naibbe_tables.csv, see data/naibbe/ZDROJ.md): the text
 without spaces is cut into pieces of one letter (17/36) and two letters; a card from a deck of 52 picks one of
@@ -14,7 +14,7 @@ the author's own function under the same seed (it needs pandas: add --with panda
 K1. The cipher writes one text of every language group written in Latin letters (machines_synthesis.
 chosen_texts), 20 000 words of each, in lines of 10 words, paragraphs of 8 lines and sheets of 300 words, and
 the author's own ciphertext of Pliny is laid out the same way. Measured like the machines of
-docs/hypotezy_agenti/mechanismus.md: the facts of scripts/facts.py, the gain of the previous word on words and
+docs/archiv/hypotezy_agenti/mechanismus.md: the facts of scripts/facts.py, the gain of the previous word on words and
 on cores, ending -> next core, the four commonest cores, the different words in 20 000 and the share standing
 once, the share of the words that stand in Voynich B, glyphs per letter of the input, the seam
 (machines_grille.seam_bits) and the binding of front and back piece (machines_synthesis.binding). And four
@@ -22,7 +22,7 @@ measures of the neighbours, each as a ratio to the same words shuffled inside bl
 front piece beside, the same front piece above, the same core within three words, a word at most one glyph
 away beside. The manuscript goes through the same functions.
 
-K1b. Rule S1 of docs/hypotezy_agenti/kralyk_naibbe_c.md: with probability p (0.5 and 0.9) the table of a
+K1b. Rule S1 of docs/archiv/hypotezy_agenti/kralyk_naibbe_c.md: with probability p (0.5 and 0.9) the table of a
 letter is the table that a random neighbour used in the same role (whole word, front piece, back piece), else
 a card. Neighbours are the three words before on the line and the word above with its two neighbours, inside
 the paragraph; a neighbourhood without the role draws a card.

@@ -1,5 +1,5 @@
 """
-Figures of the turning grille for docs/hypotezy_agenti/mechanismus.md (group f), written as svg into images/stroje/.
+Figures of the turning grille for docs/archiv/hypotezy_agenti/mechanismus.md (group f), written as svg into images/stroje/.
 
 The four machines of scripts/machines_grille.py as things one can hold: the grille with its windows and the
 marked corner, the square under it in the four positions with what is written in each, and the square copied out

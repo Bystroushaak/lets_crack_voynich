@@ -11,7 +11,7 @@ Notation: word = a Voynich word; unit = a piece of plaintext (letter, syllable, 
 A decoder from the head is a function `u = d(word, visible state)` with a description in tens of items. The stream `u` is then the plaintext itself (or its mapping) and carries its dependencies at full strength. Private randomness (dice, homophones) does not lower the true mutual information, it only hides it from an estimate that counts with whole words. After merging words into the classes of the decoder it returns. Therefore:
 
 - An encoder that preserves the order and writes a unit into a compartment carries over into the stream of that compartment a dependence ρ² · g (both neighbouring places must be carriers).
-- The project measured the stream of letters of 44 language groups: g = 0.28–0.93 bits at distance 1, 0.09–0.33 at 2, 0.03–0.13 at 3. The stream of words: [held-out gain](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) median 0.25, minimum 0.020.
+- The project measured the stream of letters of 44 language groups: g = 0.28–0.93 bits at distance 1, 0.09–0.33 at 2, 0.03–0.13 at 3. The stream of words: [held-out gain](../EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) median 0.25, minimum 0.020.
 - Voynich: all 81 cells "part → part" at distance 2–4 lie within −0.020 to 0.017; at distance 1 only the end → beginning is nonzero (0.03–0.11) and that is governed by a sign, not by the word (D5).
 
 From this: a stream of letters in any single compartment has ρ ≤ √(0.02 / 0.28) = **0.27**. A stream of words has ρ ≤ √(0.005 / 0.25) = **0.14** for a typical text and ρ ≤ 0.5 for the least linked text of 503.
@@ -29,10 +29,10 @@ A scribe from the head cannot compress. Latin has about 4.0 bits per letter with
 
 ### A3. What the seam, clusters and sheet weather say
 
-- **[The seam](../../PROPERTIES.md#seam-between-words)** (end → beginning of the next word, forward, holds also for words with a single occurrence, the same word has `qo-` after `-y` in 52% and otherwise in 17%): the prefix is not a property of a word, but of a place. The compartment of the prefix (1.41 bits) is thus either a habit, or a channel keyed by a visible state. It does not carry dictionary content.
+- **[The seam](../../../PROPERTIES.md#seam-between-words)** (end → beginning of the next word, forward, holds also for words with a single occurrence, the same word has `qo-` after `-y` in 52% and otherwise in 17%): the prefix is not a property of a word, but of a place. The compartment of the prefix (1.41 bits) is thus either a habit, or a channel keyed by a visible state. It does not carry dictionary content.
 - **The ending** alternates on the same core in one line (P3) and follows the sheet (H4, H9). The core knows 0.85 of 2.24 bits about it. About 1.4 bits remain free and of these 0.07–0.2 is taken by the sheet.
 - **Clusters of cores** (word skeletons cluster 1.5–1.7, H8): the core cannot be a letter or a syllable under a fixed table, because the frequencies of letters are stable in blocks of 200 words (a cipher with a fixed key 0.9–1.0). The core is either a unit of the size of a word (a topic), or a habit with a slow state, or a table that changes by sheets.
-- **[Repeated series of 4 words](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5.6 per 1,000** against a median of 87: a fixed mapping word to word is excluded. A key with n equally frequent values lowers the number of repetitions n-fold; from a median of 87 to below 5.6 we need n ≥ 16, from the fifth percentile (14) n ≥ 3 suffices.
+- **[Repeated series of 4 words](../EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5.6 per 1,000** against a median of 87: a fixed mapping word to word is excluded. A key with n equally frequent values lowers the number of repetitions n-fold; from a median of 87 to below 5.6 we need n ≥ 16, from the fifth percentile (14) n ≥ 3 suffices.
 - **Strings of 16 signs repeat as in texts**: chance is not at the level of signs. The whole word or the whole compartment is chosen.
 
 ### A4. Budget by channels
@@ -42,7 +42,7 @@ A scribe from the head cannot compress. Latin has about 4.0 bits per letter with
 | core | 5.26 | core → core ≈ 0 at 1–4; it clusters | 0.27 × 5.26 = **1.4**; after the pooled test 0.45 | about 5 |
 | ending | 2.24 (1.4 with a known remainder) | stream of endings 0.03 (letters ≥ 0.22); sheet weather | **0.4–0.6** | about 1.2 |
 | prefix | 1.41 | only the seam 0.03–0.11 | **0.4**; with a key from the seam up to 1.3 (family 4) | 0 (it is a property of a place) |
-| [free forms](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0.6–0.9 (**estimate**: gallows in 43–54% of words × entropy 0.91–0.98, `aiin` 0.1–0.16, the rest `ch/sh`) | no fixed-length code 3–8 (B8); inertia 62.5 against 57.5% (B3) | **≤ 0.9**, only a variable-length code | the same |
+| [free forms](../EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0.6–0.9 (**estimate**: gallows in 43–54% of words × entropy 0.91–0.98, `aiin` 0.1–0.16, the rest `ch/sh`) | no fixed-length code 3–8 (B8); inertia 62.5 against 57.5% (B3) | **≤ 0.9**, only a variable-length code | the same |
 | place: gaps | about 0.1 (**estimate**: an optional gap in 10–15% of words × 0.77 bits) | 94–96% of gaps given by the surrounding | **≤ 0.1** | the same |
 | place: start of a line | about 0.1–0.2 | an extra letter given by the following sign from 0.63–0.80 bits; the binding only by a line | **≈ 0** as a stream; possible as a key (family 3) | — |
 | sparse places | ρ × 9 | stream of rare words 0.000 (F13) | marked places: **excluded** where tried; unmarked: 0.14 × 9 = **1.3** | — |
@@ -56,14 +56,14 @@ Ordered by how easily a 15th-century scribe would do it. For each it is said how
 
 ### 1. An abbreviation over a telegraphic text, ending free
 
-**State.** The last sign of the previous word; [the favour of endings on a sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b).
+**State.** The last sign of the previous word; [the favour of endings on a sheet](../../../PROPERTIES.md#page-sheet-forms-a-and-b).
 **Input.** A text stripped of function words (`et`, `in`, `donec` drop out); entries without sentence order.
 **Tables.** A (first letter → compartment of gallows, 8 classes): `c g q → k`, `r l → t`, `p b f → p`, `a e o u → nothing`, `i → l`, `t d → lk`, `s x → lt`, `m n → f`. B (second letter → middle): `a → ch`, `e → e`, `i → ee`, `o → sh`, `u → che`, `r l → she`, another consonant `→ ched`. C (last letter → a triple of endings): `a e → y dy edy`; `i o u → ey eey eedy`; `m n → ain aiin am`; `s → ol al l`; the others `→ ar or r`.
 **Output.** A + B + one ending of the triple (the one that fits the next word and the favour of the sheet); `o-/qo-` before a gallows by the seam.
 **Example.** recipe `tedy`, radicem `qotchaiin`, ireos `lsheol`, coque `okshedy`, aqua `chedy`, pluviali `psheey`, tertia `olkedy`, pars `pchol`, consumatur `okshor`. `coque` and `consumatur` have the same core: the reader must know the recipe.
 **Speed.** One entry per word; fixed about 3 + 2.8 + 2.3 = 8 bits, that is 2 letters per word out of an average 5.5 (**estimate**).
 **Decoder.** Three tables and knowledge of the field; it is a mnemonic aid, not an unambiguous record.
-**Against the measurements.** `head_ciphers.py` gave 16 of 21, but only over a shuffled list. [Real lists and recipes have linkage](../archiv/EXPERIMENTY_do_2026-10-29.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0.13–0.56, F11). The family thus needs the order of entries to be random, and none of the 503 texts has that.
+**Against the measurements.** `head_ciphers.py` gave 16 of 21, but only over a shuffled list. [Real lists and recipes have linkage](../EXPERIMENTY_do_2026-10-29.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0.13–0.56, F11). The family thus needs the order of entries to be random, and none of the 503 texts has that.
 **Test.** The agreement of the class of the ending for rare cores. Units: pairs of occurrences of the same core with 2–6 occurrences and a length ≥ 3 signs. Statistic: the share of pairs whose endings fall into the same class under the best division of 16 endings into 5 classes (search the division on half of the data, measure on the other). Message: ≥ 0.7 (the last letter determines the word). `gen_d`: the same search gives about 0.3–0.4. The deciding one, however, is an external anchor (section C).
 
 ### 2. Carrier words marked by a free form, the rest filler
@@ -75,7 +75,7 @@ Ordered by how easily a 15th-century scribe would do it. For each it is said how
 **Example.** RECIPE: `qokeedy` **`otdy`** `chedy qokain shedy` **`oty`** `ol` **`qoteey`** `chey daiin okal` **`otaiin`** `shedy qokedy` **`otam`** `chol` **`qoty`**.
 **Speed.** The share of words with `t` is about 0.18 (**estimate**: gallows 43–54% × `t` 33–42%), that is 0.18 of a letter per word, in the manuscript about 6,800 letters.
 **Decoder.** A rule of the mark and a table of 16 items.
-**Against the measurements.** ρ = 0.18 is below the ceiling 0.27 for an unmarked stream. But the selected stream nobody measured. Against speak B1 (the surrounding of `k` and `t` similar from 0.965–0.989) and B4 (the share of `aiin` [follows the hand](../../SCRIBES.md)).
+**Against the measurements.** ρ = 0.18 is below the ceiling 0.27 for an unmarked stream. But the selected stream nobody measured. Against speak B1 (the surrounding of `k` and `t` similar from 0.965–0.989) and B4 (the share of `aiin` [follows the hand](../../../SCRIBES.md)).
 **Test.** For every two-form pair (`k/t`, `ch/sh`, `ain/aiin`, `e/ee`, `o/qo`, `p/f`) and both polarities select the subsequence of words with the given value and count the held-out gain of the ending (and of the first sign of the core) from the previous element of the subsequence. Comparison: 1,000 random subsequences of the same size from the same lines. Message: ≥ 0.2 bits. Filler: 0 ± 0.01. The same for about 50 further visible predicates (the word after a line mark, the word before `-m`, length ≥ 7…); it is a generalization of F13.
 
 ### 3. A line key written by a mark at its start
@@ -168,10 +168,10 @@ Conversely: a statistic that a generator without content has and a message canno
 
 **An anchor that decides.** Mutual information between a word and a quantity outside the text, with a check for the sheet:
 
-1. **[The same plant on two sheets](../reserse/pharma_herbal_matches.md)** (I4): 5 strong pairs give p = 0.005, four of them inspired the test. A list of about 20 new pairs written down in advance by people who did not see the labels; the statistic as in `label_test.py`, comparison with other labels of the same page and with other pages of the same herbal sheet. A generator without content gives the percentile 0.5. At the same effect size 20 pairs give p below 10⁻⁴ (**estimate**).
-2. **[Corrections by the scribe on the scans](../pozorovani/opravy.md).** Whoever writes filler has nothing to correct. Corrections that change the core (not the shape of a stroke) are evidence that a correct form existed. Count: the number of corrections per 1,000 words and which compartment is corrected; compare with the families (family 1 corrects the core and the class of ending, families 2 and 5 two-form pairs, family 4 beginnings).
+1. **[The same plant on two sheets](../../reserse/pharma_herbal_matches.md)** (I4): 5 strong pairs give p = 0.005, four of them inspired the test. A list of about 20 new pairs written down in advance by people who did not see the labels; the statistic as in `label_test.py`, comparison with other labels of the same page and with other pages of the same herbal sheet. A generator without content gives the percentile 0.5. At the same effect size 20 pairs give p below 10⁻⁴ (**estimate**).
+2. **[Corrections by the scribe on the scans](../../pozorovani/opravy.md).** Whoever writes filler has nothing to correct. Corrections that change the core (not the shape of a stroke) are evidence that a correct form existed. Count: the number of corrections per 1,000 words and which compartment is corrected; compare with the families (family 1 corrects the core and the class of ending, families 2 and 5 two-form pairs, family 4 beginnings).
 
-![f78r.29, an erased word: a scraped area between chy and ol](../../images/opravy/f78r.29.jpg)
+![f78r.29, an erased word: a scraped area between chy and ol](../../../images/opravy/f78r.29.jpg)
 3. **Copying errors** (the eye skipping between identical words, a doubled line): evidence of an original, not of content, but it distinguishes writing from the head from copying.
 
 Without such an anchor only this can be said: a message with a preserved order fits at most into 1–1.5 bits per word and after the proposed search into 0.35 bits; everything else that a word carries (about 7.5 bits) is either a bag of entries, or habit, and the text itself will not decide between them.

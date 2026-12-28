@@ -369,7 +369,7 @@ It overlaps with topic 13; it can be written as one methodological article of tw
 
 The objection is older than this machine and led to several experiments:
 
-- **"From the head."** RemoteFox's condition on every mechanism and a working assignment since 2 Oct: feasible with a quill, learnable by five people, written fluently ([considerations outside measurement](../../HYPOTHESES.md#considerations-outside-measurement)). From it come the experiments with ciphers feasible from the head ([section 11](../archiv/EXPERIMENTY_do_2026-10-29.md#11-sifry-a-prevody-z-hlavy)) and by it machines are built as an aid for the hand (disc, strip, sheet with a table; [overview of machines](../hypotezy_agenti/mechanismus.md)).
+- **"From the head."** RemoteFox's condition on every mechanism and a working assignment since 2 Oct: feasible with a quill, learnable by five people, written fluently ([considerations outside measurement](../../HYPOTHESES.md#considerations-outside-measurement)). From it come the experiments with ciphers feasible from the head ([section 11](../archiv/EXPERIMENTY_do_2026-10-29.md#11-sifry-a-prevody-z-hlavy)) and by it machines are built as an aid for the hand (disc, strip, sheet with a table; [overview of machines](../archiv/hypotezy_agenti/mechanismus.md)).
 - **Three requirements of 4 Oct:** the cipher is read word by word without deciphering onto paper; the rules fall out of the procedure on their own; an error does not destroy more than a word. The third has support in the measurement: there are almost no corrections in the text and the coupling between words ends at the end of a line.
 - **What it ruled out.** Our manual for the scribe as a literal description of what the scribe did: its rules the scribe would have to guard with his head.
 

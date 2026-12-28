@@ -17,7 +17,7 @@
 
 ## Why O2 and O10 fail
 
-The [chain with a stop](../hypotezy_agenti/mechanismus.md) is closest to this idea: the state is read from the word just written and at the start of a line it returns to rest. In the second run of the machine measurement (5 Oct) O2 has 10 / 11 / 7 / 9 measures and O10 10 / 10 / 8 / 11. I compared them with machines of the same family that have the same circles and do not have the chain (O1, O3, O6, O9); the numbers are from the stored tables, form "as written".
+The [chain with a stop](../archiv/hypotezy_agenti/mechanismus.md) is closest to this idea: the state is read from the word just written and at the start of a line it returns to rest. In the second run of the machine measurement (5 Oct) O2 has 10 / 11 / 7 / 9 measures and O10 10 / 10 / 8 / 11. I compared them with machines of the same family that have the same circles and do not have the chain (O1, O3, O6, O9); the numbers are from the stored tables, form "as written".
 
 | measure | manuscript B | O2 | O10 | without the chain (O1, O3, O6, O9) | where it comes from |
 |---|---|---|---|---|---|

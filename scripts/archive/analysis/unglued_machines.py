@@ -1,7 +1,7 @@
 """
 The machines and the ciphers measured against the manuscript with the glued words cut apart (RemoteFox, 4 Oct 2026)
 
-The 74 machines of docs/hypotezy_agenti/mechanismus.md, the family of compact ciphers, the Naibbe cipher and the
+The 74 machines of docs/archiv/hypotezy_agenti/mechanismus.md, the family of compact ciphers, the Naibbe cipher and the
 scribe's recipe (scripts/gen_e.py) were all measured against the manuscript as written, where a short piece is
 glued to the next word (docs/FACTS.md A17). The output of a machine does not change here; what it is set against
 does. scripts/unglued.py makes the cut manuscript (careful and loose form).

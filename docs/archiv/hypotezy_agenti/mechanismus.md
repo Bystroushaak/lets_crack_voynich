@@ -1,33 +1,33 @@
 # Mechanism: machines that could produce the text of the manuscript
 
-> !! **The [third review](../pozorovani/recenze_2026-10-06.md) of 5 Oct 2026 changed how to read the conclusions about the machine S1 and about the period test.** The summary below, the synthesis box and "What follows from this" for the machines S1 to S3 are corrected according to it. Left uncorrected as a record: the table "Things tested further" (the grid by sheets is not "invisible" there, the test could not see it; the labels of S1 to S3 are built into the machine, not measured), "What came out, briefly" and the verdict for S1 (the seam between the exceptions is missing: S1 has 0.105 bits against 0.24 to 0.26), point 4 in "What the text says about the aid", the verdict "closest whole" in the summary table, and everywhere the numbers of the measure "ending → next core" (the null does not hold the edges of the line; with a null that holds them the manuscript has 0.054 in A instead of 0.030 and 0.112 in B instead of 0.082, so far only from the review).
+> !! **The [third review](../../pozorovani/recenze_2026-10-06.md) of 5 Oct 2026 changed how to read the conclusions about the machine S1 and about the period test.** The summary below, the synthesis box and "What follows from this" for the machines S1 to S3 are corrected according to it. Left uncorrected as a record: the table "Things tested further" (the grid by sheets is not "invisible" there, the test could not see it; the labels of S1 to S3 are built into the machine, not measured), "What came out, briefly" and the verdict for S1 (the seam between the exceptions is missing: S1 has 0.105 bits against 0.24 to 0.26), point 4 in "What the text says about the aid", the verdict "closest whole" in the summary table, and everywhere the numbers of the measure "ending → next core" (the null does not hold the edges of the line; with a null that holds them the manuscript has 0.054 in A instead of 0.030 and 0.112 in B instead of 0.082, so far only from the review).
 
 RemoteFox's question: what aid with a state will produce a text with the measured properties and with labels where the same word stands by different things and the same thing comes out different every time? This page collects all the machines tried in one place: what the text requires of an aid, each machine with a drawing, an example, a measurement and a verdict, and at the end a summary table. The tests T1 to T7 stand by the machines and properties they test.
 
 The tables inside the machines (which letter or syllable stands on which cell, which words are in the list) are invented: ordered by frequency in the written text, the most frequent onto the most frequent piece of the manuscript. The point is to make the procedure visible and to give the measurement something to measure; they are not estimates of real tables. In all the aids the word *aqua* is written, so that they can be compared. The examples are calculated by the scripts named at each group, so the drawn aid really gives the drawn words.
 
-**What is measured against here.** The manuscript numbers on this page are from the text as it is written, i.e. with merged words not split; the exception is the [table against the cast manuscript](#summary-table-against-the-cast-manuscript) near the end. Since 4 Oct 2026 the measurement has one route with four forms of the manuscript and a table of measures for each of them: [How we measure](../distributed/system.md). All the machines went through this route (second run 5 Oct): a typical machine has in the range of the manuscript 10 to 11 measures of 36, the best ciphers over a real text 16 to 20, the scribe's guide 25 to 30; another part of the manuscript (another hand and section) has 21 to 28 on the same scale, a sample of the same text 36 ([machine results](../distributed/korpusy/vysledky_stroju.md)). Both summary tables at the end are earlier comparisons and stay as a record.
+**What is measured against here.** The manuscript numbers on this page are from the text as it is written, i.e. with merged words not split; the exception is the [table against the cast manuscript](#summary-table-against-the-cast-manuscript) near the end. Since 4 Oct 2026 the measurement has one route with four forms of the manuscript and a table of measures for each of them: [How we measure](../../distributed/system.md). All the machines went through this route (second run 5 Oct): a typical machine has in the range of the manuscript 10 to 11 measures of 36, the best ciphers over a real text 16 to 20, the scribe's guide 25 to 30; another part of the manuscript (another hand and section) has 21 to 28 on the same scale, a sample of the same text 36 ([machine results](../../distributed/korpusy/vysledky_stroju.md)). Both summary tables at the end are earlier comparisons and stay as a record.
 
 ## Summary
 
 - **A word** is a front piece, a number of `e` and a back piece. The front piece has about seventeen ordinary settings, the back about fifteen, but the parts are bound (0.56 to 0.74 bits) and the closed combinations form classes that three stops describe.
 - **The vocabulary** is a vocabulary of words, not of syllables: 3,290 distinct words per 20,000, two thirds only once. This holds for the text as it is written: after a careful splitting of the merged words there are 1,894 distinct words, the vocabulary is as large as for syllables (in the first 10,000 words 995, syllables 545 to 1,362) and it corresponds to words only by the vocabulary continuing to grow, and by the share of words written once (A19, C10; `docs/pozorovani/odlity_korpus.md`). Even that is weak after the second review: the same is given by a stream of syllables where a few percent of neighbours are merged, and what the words written once are is being checked since 5 Oct. The word length is meanwhile narrow (variance 1.56 characters); the second piece of the word is a short appendage, not another syllable.
-- **The line and the paragraph set nothing.** The [sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) changes the frequencies of the pieces, not their order. Between the words runs a [seam](../../PROPERTIES.md#seam-between-words) of one link, which breaks at the end of the line. The first word after a drawing in the middle of a line behaves like the first word of a line (`docs/FACTS.md` A35), so the unit is a continuous piece of writing, not a line of the page. A [label](../../PROPERTIES.md#labels-and-pictures) is a word without a neighbour.
+- **The line and the paragraph set nothing.** The [sheet](../../../PROPERTIES.md#page-sheet-forms-a-and-b) changes the frequencies of the pieces, not their order. Between the words runs a [seam](../../../PROPERTIES.md#seam-between-words) of one link, which breaks at the end of the line. The first word after a drawing in the middle of a line behaves like the first word of a line (`docs/FACTS.md` A35), so the unit is a continuous piece of writing, not a line of the page. A [label](../../../PROPERTIES.md#labels-and-pictures) is a word without a neighbour.
 - **The manuscript has at once zero word linkage (0.005 bits) and unequal frequencies of cores** (the four most frequent make 45 to 53% of the words). Both are measured on the text as it is written: after a careful splitting of the merged words the linkage in form B is 0.033 (between full words 0.006) and four cores make 69% of the words (A19). A cipher written in the order of speech fails on linkage; a state changed after every word hides the order, but either leaves a trace (the ending betrays the next core) or flattens the cores.
 - **In the earlier comparison of four bands the closest were the machines with a chain with an end stop** (O10, O2, M7 B): all four measures in the band of the manuscript at a spelling of 1.4 characters per input letter. They fail on the vocabulary, which they have three to four times smaller.
-- **Shuffling whole words through a grid** knocks the linkage down without a trace of state (W3, W8, G1), but the [period test](../archiv/EXPERIMENTY_do_2026-10-29.md#je-v-textu-videt-kolo-s-periodou) does not find a 3 × 3 to 6 × 6 grid in the manuscript, and it does not repair the word length. A grid of fixed size is thus excluded only weakly (the test finds it only when the number of words did not change in copying) and a grid whose size changes by sheets the test, as it ran, could not see.
-- **A [row of marks](../pozorovani/rada_znacek.md)** (the column on f49v, the circle on f57v, the columns on f66r) leads nowhere as a key: the ciphers over it (M8 to M11), three aids built literally after f57v (F1 to F3) and the test T5 all fail.
+- **Shuffling whole words through a grid** knocks the linkage down without a trace of state (W3, W8, G1), but the [period test](../EXPERIMENTY_do_2026-10-29.md#je-v-textu-videt-kolo-s-periodou) does not find a 3 × 3 to 6 × 6 grid in the manuscript, and it does not repair the word length. A grid of fixed size is thus excluded only weakly (the test finds it only when the number of words did not change in copying) and a grid whose size changes by sheets the test, as it ran, could not see.
+- **A [row of marks](../../pozorovani/rada_znacek.md)** (the column on f49v, the circle on f57v, the columns on f66r) leads nowhere as a key: the ciphers over it (M8 to M11), three aids built literally after f57v (F1 to F3) and the test T5 all fail.
 - **As a description of word structure** three parts on one axis with stops (P6) and a rest position for the label (P2) hold up. As a cipher none of the 74 machines of the overview fits (P4 is the same as M7 A and seven machines were not measured on the summary measures; the remaining 66 went through the one measurement route, two forms of the Naibbe cipher, the scribe's guide and four controls).
 - **Against the manuscript with split merged words** (`docs/pozorovani/odlity_korpus.md`, the table [at the end](#summary-table-against-the-cast-manuscript)) nothing fits either: S1 and its improvement drop out on the four cores, a grid over syllables fits into four bands by the median (after texts G1 for 8 of 13, G4 for 7 of 13; the order at the top thus cannot be determined after the cut). The points above and below are against the manuscript as it is written.
-- **A chart with a word list and an abbreviation in one cell, a grid changed by sheets and rules of copying (S1, group h)** hides the order of speech, and that is the only thing it has from the mechanism. The core frequencies, the word length, the edges of the line and the labels it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not fulfil the seam even with a seam table copied from the manuscript (0.105 bits against 0.24 to 0.26); it lacks the words standing once (34% against 65%) and the sheet preference (a third). As the "closest whole", as we wrote it on 3 Oct, it does not hold after the [third review](../pozorovani/recenze_2026-10-06.md).
+- **A chart with a word list and an abbreviation in one cell, a grid changed by sheets and rules of copying (S1, group h)** hides the order of speech, and that is the only thing it has from the mechanism. The core frequencies, the word length, the edges of the line and the labels it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not fulfil the seam even with a seam table copied from the manuscript (0.105 bits against 0.24 to 0.26); it lacks the words standing once (34% against 65%) and the sheet preference (a third). As the "closest whole", as we wrote it on 3 Oct, it does not hold after the [third review](../../pozorovani/recenze_2026-10-06.md).
 
 > !! **No machine produces the whole manuscript.** Each fails on at least one of four things: the order of speech (word linkage), the frequencies of cores, the vocabulary size, the length of the spelling or of the word. The machines that fulfil the first two have a small vocabulary (discs with seventeen pieces manage about 860 words); the machines with a vocabulary of words have a different word length. The line, the paragraph, the label and the mark in the margin set nothing in the manuscript. In the measurement by one route (36 measures against four forms of the text) a typical machine has in the range of the manuscript 10 to 11 measures and nearly all fail on the seam and on the words written once. Whether the share of words written once holds up as a reason against a finite stock of words (discs, lists) is being checked since 5 Oct.
 
 ## What the text requires of an aid
 
-The numbers are from measurements of the manuscript, [hands 1 / 2 / 3](../../SCRIBES.md) of the paragraph text, unless said otherwise; the bits are over the same text shuffled within a larger unit. Details are at the groups of machines below and in `docs/pozorovani/krouzky.md`.
+The numbers are from measurements of the manuscript, [hands 1 / 2 / 3](../../../SCRIBES.md) of the paragraph text, unless said otherwise; the bits are over the same text shuffled within a larger unit. Details are at the groups of machines below and in `docs/pozorovani/krouzky.md`.
 
-The table measures the text as it is written, with merged words not split. The splitting changes the rows on vocabulary size, word length, boundness of parts, word linkage, core frequencies and the seam; the sheet, the edges of the line and the stops hold (`docs/pozorovani/odlity_korpus.md`, table 1). Today's measurement route is in [How we measure](../distributed/system.md); of this table only a part is in it so far (the seam, the coupling of pieces, the sheet in blocks of 300 words).
+The table measures the text as it is written, with merged words not split. The splitting changes the rows on vocabulary size, word length, boundness of parts, word linkage, core frequencies and the seam; the sheet, the edges of the line and the stops hold (`docs/pozorovani/odlity_korpus.md`, table 1). Today's measurement route is in [How we measure](../../distributed/system.md); of this table only a part is in it so far (the seam, the coupling of pieces, the sheet in blocks of 300 words).
 
 | property of the text | measured | what the aid must have |
 |---|---|---|
@@ -35,20 +35,20 @@ The table measures the text as it is written, with merged words not split. The s
 | the parts are bound | front × back piece 0.56 to 0.74 bits, number of `e` with the pieces 0.12 to 0.49; a word carries 7.8 to 8.5 bits, three free parts would give 9.5 to 9.9, ten free places 12.5 to 13.1 | the parts must not be set each separately; ten rings do not produce the bond (M7b) |
 | stops | table 17 × 3 × 17: 60% of cells used, of 555 promising 274 closed; three stops cover 78% of the closed with a precision of 87%; 3.1% of words fall into the closed ones; the closed cells form classes (variance 2.9, 60% in common) | stops between the parts by classes: the counter of `e` locked at a bare front piece, after `e` only back pieces on `o`, `d`, `y`, `s`, a bare final sign only after a bare front piece (P6) |
 | word budget | information splits 1.4 + 5.3 + 2.2 bits (beginning, core, ending; FAKTA A11); the beginning is the whole state, of the ending 0.85 bits belong to the core | for the input at most five to six bits per word remain |
-| vocabulary size | 3,290 distinct words per 20,000 ([form B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)); words of languages median 3,442, syllables 1,114 | thousands of settings per word; a disc 17 × 3 × 17 (867 settings) is not enough |
+| vocabulary size | 3,290 distinct words per 20,000 ([form B](../../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)); words of languages median 3,442, syllables 1,114 | thousands of settings per word; a disc 17 × 3 × 17 (867 settings) is not enough |
 | one-off words | 65 to 68% of distinct words only once; words of languages 57%, syllables 32% | the written word corresponds to a word of the text, not to a syllable |
 | word length | variance 1.56 characters (words written by syllables 3.71); words from 1 / 2 / 3 pieces 57 / 27 / 4%, each further piece adds about one character (a syllable three and a half) | one setting per word and at most a short appendage (`o`, `y`, `l`, `d`, `s`) |
-| [sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) | sheet → back piece 0.126 / 0.131 / 0.120 bits, → front piece 0.156 / 0.143 / 0.087; by levels (hands together): quire 0.064, sheet 0.049, page 0.045, paragraph 0.042; real texts on a sheet 0.049 | a change of the preference for both ends of the word, in size like a change of topic; no special part per sheet |
+| [sheet](../../../PROPERTIES.md#page-sheet-forms-a-and-b) | sheet → back piece 0.126 / 0.131 / 0.120 bits, → front piece 0.156 / 0.143 / 0.087; by levels (hands together): quire 0.064, sheet 0.049, page 0.045, paragraph 0.042; real texts on a sheet 0.049 | a change of the preference for both ends of the word, in size like a change of topic; no special part per sheet |
 | order of shares between sheets | rank correlation of the shares of back pieces of two sheets 0.68 to 0.75; the sorted shares change by 0.105 to 0.132; a turned disc gives a correlation of 0.07, a swapped one 0.00 | nothing is turned or swapped; what changes is how often which piece is written, not what it means |
 | line | a line within a paragraph carries at most 0.027 bits; the first sign of the line → the pieces of the further words of the line −0.007 to 0.017 (a machine with a line key gives 0.09 to 0.16) | no line key, no counter, no strip by lines |
-| [letter at the start of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) | an empty beginning of the first word 18 / 18 / 14% against 50 / 39 / 45% inside; extra `y`, `s`, `d`; the same value under each other 5.5 / 9.2 / 12.4% against 13.6 / 15.9 / 15.8%; a weak direction `d` → `q` → `y`, a fixed successor explains 26 to 31% of the steps | a rule of the scribe: a letter by the word it sticks to, and a different one than one line above (O10) |
+| [letter at the start of the line](../EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) | an empty beginning of the first word 18 / 18 / 14% against 50 / 39 / 45% inside; extra `y`, `s`, `d`; the same value under each other 5.5 / 9.2 / 12.4% against 13.6 / 15.9 / 15.8%; a weak direction `d` → `q` → `y`, a fixed successor explains 26 to 31% of the steps | a rule of the scribe: a letter by the word it sticks to, and a different one than one line above (O10) |
 | end of the line | last word without `e` 90 / 79 / 78% against 75 / 60 / 57%; ends in `m` 10 / 14 / 23% against 2 / 1 / 1%; as many distinct last words as inside | a form "before a pause" (without `e`, `-m`), not a special word or filler; no machine produces it other than by filler |
 | first line of a paragraph | the first word begins with `p` 40 / 53 / 57%, `t` 22 / 20 / 24%; nothing about the paragraph (−0.015 to 0.005) | an ornamental beginning, not a paragraph key |
-| [seam](../../PROPERTIES.md#seam-between-words) | last sign → first sign of the next word 0.133 / 0.254 / 0.236 bits within a line; the word two further around zero; across a line break −0.015 to 0.004 | the state for the next word is read from the end of the word just written, one link, at the end of the line a return to rest |
-| [word linkage](../pozorovani/poradi_slov.md) | the previous word says about the next 0.005 bits, a core about a core 0.000 to 0.003, an ending about the next core 0.030 (A) to 0.082 (B) | the order of speech hidden; the state must not leave a stronger trace at the word boundary |
+| [seam](../../../PROPERTIES.md#seam-between-words) | last sign → first sign of the next word 0.133 / 0.254 / 0.236 bits within a line; the word two further around zero; across a line break −0.015 to 0.004 | the state for the next word is read from the end of the word just written, one link, at the end of the line a return to rest |
+| [word linkage](../../pozorovani/poradi_slov.md) | the previous word says about the next 0.005 bits, a core about a core 0.000 to 0.003, an ending about the next core 0.030 (A) to 0.082 (B) | the order of speech hidden; the state must not leave a stronger trace at the word boundary |
 | core frequencies | the four most frequent cores make 45% (A) and 53% (B) of the words | unequal frequencies together with zero linkage |
-| [echo](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) | neighbours with the same front piece 10.4 / 8.7 / 11.2% against 9.8 / 8.9 / 10.1% in a shuffled line | no part that holds until the input moves it |
-| [labels](../../PROPERTIES.md#labels-and-pictures) | beginning `o-` before a gallows 80 to 90%; the first letter says nothing about the kind of thing (+0.005 bits, p 0.13); the end like the last word of a line (without `e` 90 and 84%) | a label is an ordinary word of the machine in the state "nothing before it" |
+| [echo](../EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) | neighbours with the same front piece 10.4 / 8.7 / 11.2% against 9.8 / 8.9 / 10.1% in a shuffled line | no part that holds until the input moves it |
+| [labels](../../../PROPERTIES.md#labels-and-pictures) | beginning `o-` before a gallows 80 to 90%; the first letter says nothing about the kind of thing (+0.005 bits, p 0.13); the end like the last word of a line (without `e` 90 and 84%) | a label is an ordinary word of the machine in the state "nothing before it" |
 | length of the spelling | condition of the assignment: a scribe who saves parchment and ink does not write a spelling longer than about twice the input | at most about 2 characters per input letter |
 
 ## The word AQUA in all the aids
@@ -134,9 +134,9 @@ The figures are drawn by `scripts/archive/mechanism_figures.py` and every exampl
 
 ### M1. Cipher disc with three circles, turned once per sheet
 
-![cipher disc: a fixed circle of letters and cores, a rotating disc of endings with beginnings; the spelling of the word AQUA on two sheets](../../images/mechanismus/m1_kotouce.svg)
+![cipher disc: a fixed circle of letters and cores, a rotating disc of endings with beginnings; the spelling of the word AQUA on two sheets](../../../images/mechanismus/m1_kotouce.svg)
 
-**What it starts from.** A word has a beginning, a core and an ending and each part behaves differently. The core is not governed by anything in the surroundings, so a fixed circle letter → core. The ending has a preference by sheets common to all cores, so a disc letter → ending, turned once per sheet; frequent letters then fall on different endings on every sheet and the "fashion of the sheet" arises by itself. The beginning does not carry the message and is governed by the last sign of the word before it ([seam](../../PROPERTIES.md#seam-between-words)): the beginnings are printed on the same disc under the endings. The form without input (a palette that only produces words) is the "[procedure without readable content](../../HYPOTHESES.md#procedure-without-readable-content)" in `HYPOTHESES.md` and `scripts/archive/gen_e.py`; the checks in test T1 aim at it. RemoteFox's objection: whoever makes such an aid encrypts something with it; hence the disc here as a cipher.
+**What it starts from.** A word has a beginning, a core and an ending and each part behaves differently. The core is not governed by anything in the surroundings, so a fixed circle letter → core. The ending has a preference by sheets common to all cores, so a disc letter → ending, turned once per sheet; frequent letters then fall on different endings on every sheet and the "fashion of the sheet" arises by itself. The beginning does not carry the message and is governed by the last sign of the word before it ([seam](../../../PROPERTIES.md#seam-between-words)): the beginnings are printed on the same disc under the endings. The form without input (a palette that only produces words) is the "[procedure without readable content](../../../HYPOTHESES.md#procedure-without-readable-content)" in `HYPOTHESES.md` and `scripts/archive/gen_e.py`; the checks in test T1 aim at it. RemoteFox's objection: whoever makes such an aid encrypts something with it; hence the disc here as a cipher.
 
 **The aid.** A fixed circle of letters and cores and a rotating green disc of endings with beginnings; two circles of parchment on a pivot, one movable part. An alphabet of 18 letters (K and Q are written as C, V as U, Y as I, X and Z as S). The cores and endings are the eighteen most frequent in the manuscript, the layout of the letters is invented.
 
@@ -159,7 +159,7 @@ chey qoty qoto shy dy qokain okar pcho ol
 
 Back (computed by the same script): `ACUAUITAEBISINDIEH`; an odd number of letters is padded with the letter H.
 
-**What it produces.** A word structure of three parts, the seam, the preference of endings by sheets across cores, the same word by different things and the same thing different every time, a text that the [substitution of a sign for a letter](docs/archiv/HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) does not break. A word of two letters can have at most 18 × 18 = 324 distinct words.
+**What it produces.** A word structure of three parts, the seam, the preference of endings by sheets across cores, the same word by different things and the same thing different every time, a text that the [substitution of a sign for a letter](../HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) does not break. A word of two letters can have at most 18 × 18 = 324 distinct words.
 
 **What was measured.** 574 comparison texts were written with the disc (`scripts/archive/disc_cipher.py`, `data/results/2026-10-02_disc_cipher/disc_cipher_run.txt`). How much the core of a word says about the core of the next word: median 0.088 bits, at least 0.008, for 5% of texts up to 0.027, at most 0.574; the manuscript 0.000 (A) to 0.003 (B) and no text got that low. The same letters shuffled before the writing give 0.000, so the measure measures the order of letters. In the family of ciphers (section g, "pairs of letters", 63 texts): facts 13, word linkage 0.151, cores 0.055, ending → core 0.022, four cores 50%, length 1.81.
 
@@ -188,7 +188,7 @@ Result: **undecided, a pure disc was not confirmed.** Against many independent h
 
 ### M2. Headword abbreviation, where the state chooses an interchangeable form
 
-![conversion of a headword into a core and a class of ending, with examples](../../images/mechanismus/m2_zkratka.svg)
+![conversion of a headword into a core and a class of ending, with examples](../../../images/mechanismus/m2_zkratka.svg)
 
 **What it starts from.** From scribal abbreviation: a word cut off after the beginning and a mark for the class of the end (`-us`, `-um`, `-orum`), Tironian notes with a main sign and a sign of the ending, and Italian ciphers from the beginning of the 15th century with several interchangeable signs for a frequent letter (the Mantuan cipher of 1401). The historical details are from memory, unverified. The state (sheet preference, seam) chooses which of the equivalent forms is written.
 
@@ -216,7 +216,7 @@ It cannot be read back: `qokar` is *calor*, *color*, *cor*, *guttur*, *crater* a
 
 **What it produces.** The word structure, zero linkage (the common words are marks), a heavy head of the vocabulary from marks. It does not produce four cores as half of the words and clusters by sheets instead of by pictures (FAKTA H5, H6). Of the headword it carries about three to five bits from the core and two from the class of the end, i.e. one to two letters of five to six.
 
-**What was measured.** Median 17 of 21 facts over 63 language groups; but the same score is given by the abbreviation also over noise without a language, and in the cores the order of the headwords remains (`HYPOTHESES.md`, section "[Headwords in abbreviation](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce)"). A rare headword written more fully or two headwords without a space repair the share of one-off words and break other things.
+**What was measured.** Median 17 of 21 facts over 63 language groups; but the same score is given by the abbreviation also over noise without a language, and in the cores the order of the headwords remains (`HYPOTHESES.md`, section "[Headwords in abbreviation](../HYPOTEZY_2026-10-13.md#hesla-ve-zkratce)"). A rare headword written more fully or two headwords without a space repair the share of one-off words and break other things.
 
 **Test T2: words that do not follow the fashion of their ending.** M2 expects a small fixed set of marks that cluster in blocks of 200 words less than their parts predict (frequency of the core times frequency of the ending), the same in hands 2 and 3. Measured by `scripts/archive/analysis/todo_mechanism.py t2` on the 60 most frequent words of each hand; a "mark" is a word that is evenly spread and at the same time at least 2 deviations below the prediction.
 
@@ -248,7 +248,7 @@ Real texts have a median of 0.77 without merging, 0.85 with 5 classes. The numbe
 
 ### M3. A word as a number or a cell of a table
 
-![table core times ending as item numbers](../../images/mechanismus/m3_tabulka.svg)
+![table core times ending as item numbers](../../../images/mechanismus/m3_tabulka.svg)
 
 **What it starts from.** From numerical notations and tables: Cistercian numerals compose a number from one mark with four places, Greek and Hebrew numerals have their own letters for every place, the Tacuinum sanitatis has a thing in the row and the nature, degree and use in the columns (from memory). The word here is the number of an item, a value or the address of a cell; it is the only form of "the label is a coordinate or a value".
 
@@ -268,9 +268,9 @@ okaiin okal okar oar chy okaiin shdy otor okol okaiin
 
 Ten women on f80r as items 31 to 35 of a local list: the same "tens" `k`, different "units" `aly`, `ary`, `ar`, `an`, `olo`. Back, the word is found in the table and the list shows what is under the number; without the list a series of numbers remains.
 
-![f80r: ten labels above a row of women in baths, numbered](../../images/popisky/f80r.jpg)
+![f80r: ten labels above a row of women in baths, numbered](../../../images/popisky/f80r.jpg)
 
-**What it produces.** What no language has: 1.8 to 2.0 bits per sign, few endings on a stem, zero linkage, 9 bits per word (measured on [Roman numerals](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA section L, `scripts/archive/numerals.py`). The same word by different things is a matter of course for numbers, frequent small numbers give a heavy head.
+**What it produces.** What no language has: 1.8 to 2.0 bits per sign, few endings on a stem, zero linkage, 9 bits per word (measured on [Roman numerals](../EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA section L, `scripts/archive/numerals.py`). The same word by different things is a matter of course for numbers, frequent small numbers give a heavy head.
 
 **What was measured.** Against: labels repeat within one ring (`okaly` three times in the ring of f72r2) and do not count even with an unknown beginning and direction (I15, I18); neighbouring words do not count (F19); the core knows 0.85 bits about the ending, the places of a number know nothing about each other (G10); a favourite ending of a sheet across cores would mean the same units from all the tens; there is nothing for a seam in numbers. The text of the page does not refer to the rare labels: of 24 rare labels of figures none stands on its own page (I13). Test T7 (group d) expects for classes or values more agreements between the labels of one drawing than a draw from the page gives; fewer came out.
 
@@ -278,9 +278,9 @@ Ten women on f80r as items 31 to 35 of a local list: the same "tens" `k`, differ
 
 ### M4. Seam as a key
 
-![square 5 × 5, a table of beginnings by the seam and the spelling of the word RE](../../images/mechanismus/m4_sev.svg)
+![square 5 × 5, a table of beginnings by the seam and the spelling of the word RE](../../../images/mechanismus/m4_sev.svg)
 
-**What it starts from.** From the seam: the beginning of a word is governed by the last sign of the word before it, only within a line and forwards, also for words that stand once in the manuscript (FAKTA D1, D2, D5 to D7). Here that sign is the key: a row of a table in which the digit of the message is converted into a kind of beginning. The idea of a setting written directly into the text is in Alberti (1467; from memory); the basis is in `docs/hypotezy_agenti/koder.md` (family 4).
+**What it starts from.** From the seam: the beginning of a word is governed by the last sign of the word before it, only within a line and forwards, also for words that stand once in the manuscript (FAKTA D1, D2, D5 to D7). Here that sign is the key: a row of a table in which the digit of the message is converted into a kind of beginning. The idea of a setting written directly into the text is in Alberti (1467; from memory); the basis is in `docs/archiv/hypotezy_agenti/koder.md` (family 4).
 
 **The aid.** A square 5 × 5 (letter → two digits) and a table of five rows (last sign `y`, `n`, `l`, `r`, `s`, other, start of a line) and five columns (digits) with the kind of beginning in the cell (`qo-`, `o-`, a bare gallows, `ch-`, `d-`, `a-`, `l-`). One chart.
 
@@ -323,7 +323,7 @@ The test reads the planted key in 85 and 94%, with a fifth of errors in 81%. Res
 
 ### M5. A net with a rotating wreath of endings
 
-![a net of three circles and eight directions with a wreath of endings, the spelling of the word AQUA by letters](../../images/mechanismus/m5_sit.svg)
+![a net of three circles and eight directions with a wreath of endings, the spelling of the word AQUA by letters](../../../images/mechanismus/m5_sit.svg)
 
 **What it starts from.** From RemoteFox's idea: the scouts' "spider web" and a square with windows, only instead of letters cores and endings and turning by endings.
 
@@ -351,11 +351,11 @@ Back (computed by the same script): `AQUAVITAE`. A spelling of 3.8 characters pe
 
 ### M6. A syllable cipher in three forms
 
-![syllable cipher: splitting into syllables and three ways of shift](../../images/mechanismus/m6_slabiky.svg)
+![syllable cipher: splitting into syllables and three ways of shift](../../../images/mechanismus/m6_slabiky.svg)
 
 **What it starts from.** From RemoteFox's idea: when two letters per word give a small vocabulary, take a syllable as the unit.
 
-**The aid.** A table of cores (1,494 rows, that many different cores has [form B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b), ordered by frequency) and a disc of endings with 18 places. A chart and a disc; both the table and the disc move.
+**The aid.** A table of cores (1,494 rows, that many different cores has [form B](../../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b), ordered by frequency) and a disc of endings with 18 places. A chart and a disc; both the table and the disc move.
 
 **Input.** A syllable, divided into the first half (everything up to and including the vowel: `qua`, `ca`, `lo`) and the second half (what remains: `r` or nothing).
 
@@ -389,7 +389,7 @@ The tables are ordered by the syllables of a Latin herbal (`data/period/latin_he
 
 ### M7. Two discs of seventeen and a counter of e
 
-![two discs of seventeen pieces and a counter of e between them; the spelling of the word AQUA by syllables on two sheets](../../images/mechanismus/m7_dva_kotouce.svg)
+![two discs of seventeen pieces and a counter of e between them; the spelling of the word AQUA by syllables on two sheets](../../../images/mechanismus/m7_dva_kotouce.svg)
 
 **What it starts from.** From the measurement of the word shape in `docs/pozorovani/krouzky.md`: a word behaves as a front piece (everything before `e`: `qok`, `ch`, `ot`), a number of `e` and a back piece (everything after `e`: `aiin`, `dy`, `ol`). Across hands 1, 2 and 3 the front piece has 17 settings above 1% of words and the back 15. M7 divides the word where the measurement of the couplings divides it.
 
@@ -443,7 +443,7 @@ Form A is the machine P4 in group (d) (the sheet measures for it are there), for
 
 ### M7b. A prism with threaded rings
 
-![a prism with ten rings at rest, the spelling of the word AQUA in two forms step by step and the result with a longer sentence](../../images/mechanismus/m7b_hranol.svg)
+![a prism with ten rings at rest, the spelling of the word AQUA in two forms step by step and the result with a longer sentence](../../../images/mechanismus/m7b_hranol.svg)
 
 **What it starts from.** A word can be decomposed into ten places and on each stands one of a few possibilities or nothing (`scripts/archive/analysis/slot_rings.py`, `data/results/2026-10-02_slot_rings/slot_rings_run.txt`, `docs/pozorovani/krouzky.md`); 69 to 78% of words fall into the decomposition. The number of sides of a ring is the number of possibilities above 2% of words, hence only the sizes 2, 3 and 6.
 
@@ -525,7 +525,7 @@ In three places of the manuscript it looks as if the scribe wrote down a row of 
 **Common to M8 to M11.**
 
 - **An alphabet of 17 letters**, one under each mark: A B C D E F G I L M N O P R S T U (K and Q are written C, V and W as U, J and Y as I, X and Z as S, H is not written).
-- **A word of the spelling is two letters of the input.** The first gives the front piece, the second the back piece. The pieces are real: seventeen front ones (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) and seventeen back ones (`dy y ain ar al ol l r or am n o s d ary aly ody`), chosen from the most frequent pieces of [form B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) so that every composed word can be decomposed in one way. Of the 867 words that the pieces with zero to two `e` compose, 421 stand in form B.
+- **A word of the spelling is two letters of the input.** The first gives the front piece, the second the back piece. The pieces are real: seventeen front ones (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) and seventeen back ones (`dy y ain ar al ol l r or am n o s d ary aly ody`), chosen from the most frequent pieces of [form B](../../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) so that every composed word can be decomposed in one way. Of the 867 words that the pieces with zero to two `e` compose, 421 stand in form B.
 - **The counter of `e`** is written off the top of the head between the pieces and says where the word of the input ends: no `e` = it does not end here, `e` = it ends after the pair, `ee` = it ends between the two letters, `eee` = the second letter is filler.
 - **The layout is invented.** From the pages there is only the row of marks, its order and where it repeats. In the figures the layout is chosen so that AQUA gives readable words; in the measurement the most frequent letter of the text gets the most frequent piece.
 
@@ -533,7 +533,7 @@ The figures and examples are computed by `scripts/archive/mark_figures.py`, the 
 
 ### M8. A wheel with four stops, switched by the gallows
 
-![a wheel with a row of seventeen marks and a rotating disc with four stops k, t, p, f; the spelling of the word AQUA in two positions of the disc](../../images/mechanismus/m8_kolo_se_zastavkami.svg)
+![a wheel with a row of seventeen marks and a rotating disc with four stops k, t, p, f; the spelling of the word AQUA in two positions of the disc](../../../images/mechanismus/m8_kolo_se_zastavkami.svg)
 
 **What it starts from.** On f57v the row stands four times round, each repetition above one figure. Here the four repetitions are four positions of the disc, i.e. four alphabets. It is switched by the gallows: the manuscript has four (`k`, `t`, `p`, `f`) and they stand almost only in the front piece.
 
@@ -563,7 +563,7 @@ otal okchey pain qokn cheeary qofel otcheo qokam cheeey
 
 ### M9. A sliding strip, the mark before the line is its position
 
-![a fixed strip with marks and letters, below it a sliding strip with pieces of the word and six marks from the column of f49v; the spelling of the word AQUA at the start of a line](../../images/mechanismus/m9_pasek_radku.svg)
+![a fixed strip with marks and letters, below it a sliding strip with pieces of the word and six marks from the column of f49v; the spelling of the word AQUA at the start of a line](../../../images/mechanismus/m9_pasek_radku.svg)
 
 **What it starts from.** From the column before the lines of f49v (`p o r y e ɔ | k s | p o 2 y e ɔ | @164 | p o 2 y e ɔ | d y e k y`): six marks repeat three times and at the second to sixth stand the digits 1 to 5. Here those are the six positions of the aid. Elsewhere a mark is written as the first sign of the line, which hardly repeats under itself (`docs/pozorovani/znacky_nastaveni.md`).
 
@@ -593,7 +593,7 @@ yokchody olked olkor kchd qokeey ykedy yker olor qokeeeain
 
 ### M10. A wheel with a pointer: marks as digits, counting goes on
 
-![a wheel with a row of seventeen marks and with pieces of the word under a fixed pointer; the spelling of the word AQUA by letters](../../images/mechanismus/m10_kolo_s_ukazatelem.svg)
+![a wheel with a row of seventeen marks and with pieces of the word under a fixed pointer; the spelling of the word AQUA by letters](../../../images/mechanismus/m10_kolo_s_ukazatelem.svg)
 
 **What it starts from.** The row on f57v is written round; the marks are the digits 1 to 17 and a letter is the number of steps along the circle from the place where it ended last time.
 
@@ -623,11 +623,11 @@ okal kedy kain dy cheeary qokel qokeor okchain cheeey
 
 ### M11. A chart with a table 17 × 17 and a column of headwords
 
-![a sheet of parchment with a table 17 times 17 headed by the marks of the row and with a column of seventeen headwords; the spelling of the word AQUA by a headword and by spelling out](../../images/mechanismus/m11_tabulka_s_hesly.svg)
+![a sheet of parchment with a table 17 times 17 headed by the marks of the row and with a column of seventeen headwords; the spelling of the word AQUA by a headword and by spelling out](../../../images/mechanismus/m11_tabulka_s_hesly.svg)
 
 **What it starts from.** On f66r beside the column of 34 marks stands a column of 15 words built like a table (`rary dary fary`, `sals salf saly`); the word ends with the mark at which it stands, 4 times of 15. In the first and third ring of f57v the marks stand in twos or threes and after them a word. Here it is a chart: a table whose rows and columns are the marks of the row, and a column of headwords.
 
-![a column of marks and a column of words beside the text on f66r](../../images/cisla/f66r_sloupec.jpg)
+![a column of marks and a column of words beside the text on f66r](../../../images/cisla/f66r_sloupec.jpg)
 
 **The aid.** One chart: a table 17 × 17 (row = first letter, column = second, in the cell a front and back piece) and seventeen headwords, the most frequent words of the input, each with a word from the column of f66r (`sals dary salf fary qotesy doly saiin qolsa raral`) or from the rings of f57v (`soefchees rkedam ofol daiir opaiin shkeal sher okeeod`). Nothing moves.
 
@@ -678,11 +678,11 @@ Limits: the pieces and their count are from form B and the layout under the mark
 
 ### F1 to F3. Three aids built literally after f57v
 
-The page f57v looks like a sketch of a disc (circles from one puncture at the same step, a row of seventeen four times above four figures); the analysis of the page is in `docs/pozorovani/f57v_nakres_kotoucu.md` (script `scripts/archive/analysis/f57v_device.py`, printout `data/results/2026-10-03_f57v_device/f57v_device_run.txt`). The three aids take literally what the page offers. The alphabet of the input is supplemented: seventeen marks are seventeen letters of the Latin alphabet in order (`A B C D E F G I L M N O P R S T U`; H left out, Q and K as C, X and Z as S, Y and J as I, V as U); from the page there is only the order of the marks, the fourth ring and the items. The [sieve](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu) from the family of ciphers is not run on them: all three fail earlier, on the stock of signs.
+The page f57v looks like a sketch of a disc (circles from one puncture at the same step, a row of seventeen four times above four figures); the analysis of the page is in `docs/pozorovani/f57v_nakres_kotoucu.md` (script `scripts/archive/analysis/f57v_device.py`, printout `data/results/2026-10-03_f57v_device/f57v_device_run.txt`). The three aids take literally what the page offers. The alphabet of the input is supplemented: seventeen marks are seventeen letters of the Latin alphabet in order (`A B C D E F G I L M N O P R S T U`; H left out, Q and K as C, X and Z as S, Y and J as I, V as U); from the page there is only the order of the marks, the fourth ring and the items. The [sieve](../EXPERIMENTY_do_2026-10-29.md#sito-faktu) from the family of ciphers is not run on them: all three fail earlier, on the stock of signs.
 
 #### F1. A disc with seventeen marks
 
-![A disc of seventeen marks of the second ring of f57v rotating against a fixed circle of seventeen letters; the spelling of the word AQUA in four steps and another setting](../../images/stroje/f57v_01_kotouc_sedmnact.svg)
+![A disc of seventeen marks of the second ring of f57v rotating against a fixed circle of seventeen letters; the spelling of the word AQUA in four steps and another setting](../../../images/stroje/f57v_01_kotouc_sedmnact.svg)
 
 **What it starts from.** The row of seventeen marks is the only thing on the page that looks like a scale; the four repetitions above the figures are four settings.
 
@@ -724,7 +724,7 @@ f58r.1  kor cholfy shofchy otoralchy chofchol sholy otaly dal m
 
 #### F2. The second ring against the fourth, as they stand on the page
 
-![Three bands: letters, the marks of the second ring and under each mark what stands on the page in the fourth ring; the spelling of the word AQUA and the third quadrant](../../images/stroje/f57v_02_dva_kotouce.svg)
+![Three bands: letters, the marks of the second ring and under each mark what stands on the page in the fourth ring; the spelling of the word AQUA and the third quadrant](../../../images/stroje/f57v_02_dva_kotouce.svg)
 
 **What it starts from.** The second and fourth ring have the same stock of marks (24 of 28). They are read literally as two discs in the drawn position: under each mark of the row is read off what stands in the fourth ring at the same angle. The setting is the quadrant (the figure).
 
@@ -755,7 +755,7 @@ AQUA: quadrant 1 -> v r l v; quadrant 2 -> k x l k; quadrant 3 -> s d otodal s; 
 
 #### F3. A table of items
 
-![A table of groups of marks from the first and third ring with words, a column for each ring; the spelling AQUA: AQ is found, UA is missing in the table](../../images/stroje/f57v_03_tabulka_polozek.svg)
+![A table of groups of marks from the first and third ring with words, a column for each ring; the spelling AQUA: AQ is found, UA is missing in the table](../../../images/stroje/f57v_03_tabulka_polozek.svg)
 
 **What it starts from.** The items "marks + word" in the first and third ring as a codebook: a group of marks (letters) → a word, column = ring = setting.
 
@@ -785,9 +785,9 @@ AQUA: quadrant 1 -> v r l v; quadrant 2 -> k x l k; quadrant 3 -> s d otodal s; 
 
 > !! **A row of marks as a line key leads nowhere.** The mark at the margin says nothing about the words of its line, neither on f49v, nor in general at the start of lines, and all three machines that use a line key (M9, O1, O8) leave traces that the manuscript does not have. What remains open is only why the marks are there (`docs/pozorovani/rada_znacek.md`).
 
-![f49v, the upper half of the column: on the left pale digits 1 to 5, beside them a column of signs, on the right the text](../../images/cisla/f49v_sloupec_nahore.jpg)
+![f49v, the upper half of the column: on the left pale digits 1 to 5, beside them a column of signs, on the right the text](../../../images/cisla/f49v_sloupec_nahore.jpg)
 
-![f57v, circles; the second ring from the outside is a row of single signs](../../images/cisla/f57v_kruhy.jpg)
+![f57v, circles; the second ring from the outside is a row of single signs](../../../images/cisla/f57v_kruhy.jpg)
 
 **What is tested.** On f49v before each of the 26 lines stands one sign (FAKTA E18, `docs/pozorovani/cisla.md`). A mechanism with a setting by lines expects that the lines under the same sign are closer to each other (common cores, the profile of endings, the first word of the line); without a setting nothing. The same on f66r and f76r.
 
@@ -800,7 +800,7 @@ AQUA: quadrant 1 -> v r l v; quadrant 2 -> k x l k; quadrant 3 -> s d otodal s; 
 5. **Lines of the manuscript by the first letter** do not differ after the first word (group c, "Lines by the first letter").
 6. **The shapes of the marks** of the column against the circle of f57v on a scan in double resolution: neither `e` nor the small arc are in the row of seventeen (`docs/pozorovani/skeny_dluhy.md`).
 
-![marks e and ɔ from the column of f49v against places of the circle of f57v and the column of f66r](../../images/cisla/sloupec_kruh_e_obloucek.jpg)
+![marks e and ɔ from the column of f49v against places of the circle of f57v and the column of f66r](../../../images/cisla/sloupec_kruh_e_obloucek.jpg)
 
 After merging `f` = `p` and `@192;` = `r` the column is the row `p o r y e ɔ` exactly three times, with an insert `k s`, one rare sign and the remainder `d y e k y`; the cycles do not respect paragraph boundaries. The Arabic digits 1 to 5 stand at `o r y e ɔ`, `p` has no number: whoever added them read the row as the mark `p` and five numbered places.
 
@@ -812,9 +812,9 @@ After merging `f` = `p` and `@192;` = `r` the column is the row `p o r y e ɔ` e
 
 ## (c) Machines from the margins of the line and the chain (O1 to O10)
 
-> !! **The line and the paragraph set nothing.** A mark before the line, the gallows of the paragraph, the number of words or the shape of the last word say nothing measurable about the words of the line (at most 0.003 bits; a machine that keys this way gives 0.09 to 0.20). The setting happens once per [sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b), and for both ends of the word. Between the words runs a chain one link long, which breaks at the end of the line. A letter at the start of the line is a prefix chosen by the beginning of the word, not a setting. Of ten machines only two built on a chain with an end stop and a return to rest hold up (O2, O10): they are the only ones to hide the order of speech (0.007 and 0.010), but they have a small vocabulary (987 and 1,359 distinct words against 3,290).
+> !! **The line and the paragraph set nothing.** A mark before the line, the gallows of the paragraph, the number of words or the shape of the last word say nothing measurable about the words of the line (at most 0.003 bits; a machine that keys this way gives 0.09 to 0.20). The setting happens once per [sheet](../../../PROPERTIES.md#page-sheet-forms-a-and-b), and for both ends of the word. Between the words runs a chain one link long, which breaks at the end of the line. A letter at the start of the line is a prefix chosen by the beginning of the word, not a setting. Of ten machines only two built on a chain with an end stop and a return to rest hold up (O2, O10): they are the only ones to hide the order of speech (0.007 and 0.010), but they have a small vocabulary (987 and 1,359 distinct words against 3,290).
 
-Script `scripts/archive/machines_edges.py`, printout `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, intermediate results in `data/results/2026-10-03_machines_edges/`. The numbers are bits above shuffling, [hands 1 / 2 / 3](../../SCRIBES.md), paragraph text (hand 1 10,481 words in 27 sheets, hand 2 10,806 in 11, hand 3 11,703 in 8).
+Script `scripts/archive/machines_edges.py`, printout `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, intermediate results in `data/results/2026-10-03_machines_edges/`. The numbers are bits above shuffling, [hands 1 / 2 / 3](../../../SCRIBES.md), paragraph text (hand 1 10,481 words in 27 sheets, hand 2 10,806 in 11, hand 3 11,703 in 8).
 
 ### What turns how often: the ladder (measured)
 
@@ -856,7 +856,7 @@ A check (hand 2, the back piece replaced by an invented value with eight possibi
 | back piece → back piece | 0.029 / 0.024 / 0.059 | −0.012 / 0.018 / 0.009 |
 | back piece → number of `e` | 0.001 / 0.012 / 0.019 | 0.002 / 0.028 / 0.027 |
 
-The chain reaches one word (n+2 around zero) and across the line break nothing goes; the state for the next word is read from the end of the word just written. The [seam](../../PROPERTIES.md#seam-between-words) across the end of the line is broken completely even in further forms of the target and an extra letter does not replace it (`docs/pozorovani/dluzne_testy.md`, test 3). Edge pairs are about a thousand per hand, the columns at the edges fluctuate by about ±0.05; positive and stable are only the first sign and the beginning of the first word under each other for hands 1 and 2.
+The chain reaches one word (n+2 around zero) and across the line break nothing goes; the state for the next word is read from the end of the word just written. The [seam](../../../PROPERTIES.md#seam-between-words) across the end of the line is broken completely even in further forms of the target and an extra letter does not replace it (`docs/pozorovani/dluzne_testy.md`, test 3). Edge pairs are about a thousand per hand, the columns at the edges fluctuate by about ±0.05; positive and stable are only the first sign and the beginning of the first word under each other for hands 1 and 2.
 
 ### Margins of the line: the first word, the first word of the paragraph, the last word (measured)
 
@@ -1019,9 +1019,9 @@ Every machine wrote 20,000 words from nine texts written in the Latin alphabet (
 
 #### O1. A disc that is set at the start of a line by a mark
 
-![O1: a disc with line marks; the spelling AQUA](../../images/stroje/okraje_01_znacka_radku.svg)
+![O1: a disc with line marks; the spelling AQUA](../../../images/stroje/okraje_01_znacka_radku.svg)
 
-**What it starts from.** From the [extra letter at the start of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) and from the fact that the first sign does not repeat under itself. If the letter were a key, it is five positions (∅, `y`, `d`, `s`, `o`), a setting per line, and the scribe has to write it so that the reader knows it.
+**What it starts from.** From the [extra letter at the start of the line](../EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) and from the fact that the first sign does not repeat under itself. If the letter were a key, it is five positions (∅, `y`, `d`, `s`, `o`), a setting per line, and the scribe has to write it so that the reader knows it.
 
 **The aid.** A base with the beginnings of syllables, circles of remainders and front pieces, a rotating disc of back pieces with a slider for the sheet, five marks near the centre; two discs of parchment on a peg, one movable part. **Input.** Syllables. **State.** The position of the disc: sheet + line mark (0, 3, 6, 9, 12 cells).
 
@@ -1046,7 +1046,7 @@ aqua: ochdy tes            (another sheet: och tear)
 
 #### O2. A chain with an end stop
 
-![O2: three circles, both inner ones turn after every word by the word just written; the spelling AQUA](../../images/stroje/okraje_02_retez_s_dorazem.svg)
+![O2: three circles, both inner ones turn after every word by the word just written; the spelling AQUA](../../../images/stroje/okraje_02_retez_s_dorazem.svg)
 
 **What it starts from.** From the seam (back piece → front piece 0.13 to 0.26 bits), from a chain one word long and from the break at the line break. A part that after every word runs up to the end just written and at the end of the line returns to rest; the scribe records the return by a stroke `m`.
 
@@ -1074,7 +1074,7 @@ aqua: chor deaiin          (another sheet: chair qotel)
 
 #### O3. A strip moved by lines
 
-![O3: fixed strips and a sliding strip of back pieces; the spelling AQUA](../../images/stroje/okraje_03_pasek_po_radcich.svg)
+![O3: fixed strips and a sliding strip of back pieces; the spelling AQUA](../../../images/stroje/okraje_03_pasek_po_radcich.svg)
 
 **What it starts from.** The start of a line behaves like a place where the aid is set; the simplest aid without a written mark is a strip moved with every line by a cell, at a new paragraph again.
 
@@ -1096,7 +1096,7 @@ aqua: chor teaiin          (another sheet: chair tel)
 
 #### O4. A paragraph key by a gallows
 
-![O4: a table of front pieces with four rows p, t, k, f and a sliding strip; the spelling AQUA](../../images/stroje/okraje_04_klic_odstavce.svg)
+![O4: a table of front pieces with four rows p, t, k, f and a sliding strip; the spelling AQUA](../../../images/stroje/okraje_04_klic_odstavce.svg)
 
 **What it starts from.** From the first word of the paragraph (`p` 40 to 57%, `t` 20 to 24%) and from the fact that for hand 3 the paragraph carries almost as much as the page. A paragraph key with four positions, announced by a gallows.
 
@@ -1120,7 +1120,7 @@ aqua: ksor eaiin           (another sheet: ksair el)
 
 #### O5. Two passes: the column of beginnings is a second message
 
-![O5: a disc and a table 5 × 5 for the column of marks; the spelling AQUA](../../images/stroje/okraje_05_dva_pruchody.svg)
+![O5: a disc and a table 5 × 5 for the column of marks; the spelling AQUA](../../../images/stroje/okraje_05_dva_pruchody.svg)
 
 **What it starts from.** The coupling of the first signs goes vertically (0.12 to 0.15 bits for hands 1 and 2): the column of beginnings read from top to bottom could carry its own message written in a second pass. A letter is two marks under each other from a table 5 × 5 without the diagonal.
 
@@ -1142,7 +1142,7 @@ aqua: ychor teaiin         (another sheet: ychair tel)
 
 #### O6. A message only inside the line, filler at the margins
 
-![O6: a disc and two lists of fillers for the start and end of a line; the spelling AQUA](../../images/stroje/okraje_06_vypln_na_okrajich.svg)
+![O6: a disc and two lists of fillers for the start and end of a line; the spelling AQUA](../../../images/stroje/okraje_06_vypln_na_okrajich.svg)
 
 **What it starts from.** The first and last word of the line have a different shape from the words inside; the margin words would carry nothing and would pad the line.
 
@@ -1164,7 +1164,7 @@ aqua: y chor teaiin oly    (another sheet: y chair tel oly)
 
 #### O7. The seam as a check sign
 
-![O7: a disc with coloured dots and a table 3 × 3; the spelling AQUA](../../images/stroje/okraje_07_sev_kontrolni_znak.svg)
+![O7: a disc with coloured dots and a table 3 × 3; the spelling AQUA](../../../images/stroje/okraje_07_sev_kontrolni_znak.svg)
 
 **What it starts from.** From the seam and from the fact that the beginning of the word does not carry the message: a check sign computed from the previous word recognises a dropped word; the first word of the line takes the sign from the first word of the line above.
 
@@ -1186,7 +1186,7 @@ aqua: or pcheaiin          (another sheet: air opchel)
 
 #### O8. The start of a line as a line counter
 
-![O8: a disc and a tablet with five holes and a peg; the spelling AQUA](../../images/stroje/okraje_08_pocitadlo_radku.svg)
+![O8: a disc and a tablet with five holes and a peg; the spelling AQUA](../../../images/stroje/okraje_08_pocitadlo_radku.svg)
 
 **What it starts from.** From the direction of the stepping (`q` above `ch` 55:24, the circle `d` → `q` → `y`): a counter that steps in a fixed order and shifts the endings.
 
@@ -1208,7 +1208,7 @@ aqua: chor teaiin          (another sheet: chair tel)
 
 #### O9. A check word at the end of the line
 
-![O9: a disc and five pebbles with endings; the spelling AQUA](../../images/stroje/okraje_09_kontrolni_slovo.svg)
+![O9: a disc and five pebbles with endings; the spelling AQUA](../../../images/stroje/okraje_09_kontrolni_slovo.svg)
 
 **What it starts from.** The last word of the line more often begins with `d` and has no `e`; among the most frequent last words of hand 1 are `daiin`, `dy`, `dar`, `dal`, `dam`. A family `d` + ending as a check word about the number of words of the line.
 
@@ -1230,7 +1230,7 @@ aqua: chor teaiin dal      (another sheet: chair tel dal)
 
 #### O10. A chain with an end stop and margin habits
 
-![O10: three circles with an end stop and a table of letters before the line; the spelling AQUA](../../images/stroje/okraje_10_retez_a_zvyky.svg)
+![O10: three circles with an end stop and a table of letters before the line; the spelling AQUA](../../../images/stroje/okraje_10_retez_a_zvyky.svg)
 
 **What it starts from.** From all the measurements of the margins together: the key is only in the setting of the sheet and in the chain (O2); the margins are fixed rules of the writing: a letter before the first word of the line by the word it sticks to (E14), different from the one a line above, before `q` nothing; the first word of the paragraph `p` (two thirds) or `t`; the last word of the line ending in `r` ends with `m`.
 
@@ -1281,7 +1281,7 @@ The measurements and the machines are computed by `scripts/archive/machines_labe
 
 > !! **No.** The first letter of a label says nothing about the kind of thing, about the place in the drawing or about the neighbouring label, and it "sets" the page exactly as little as the page sets the first letters of words in an ordinary text. It is the default beginning of a word with nothing before it: `o-` before a gallows, just as after a word ending in a consonant.
 
-[918 labels](../../PROPERTIES.md#labels-and-pictures) of two or more signs, the first word of each; bits above the same first letters shuffled within a page (or section and hand), 300 shuffles; a planted signal means that 30% of the labels get a first letter determined by what is being tested.
+[918 labels](../../../PROPERTIES.md#labels-and-pictures) of two or more signs, the first word of each; bits above the same first letters shuffled within a page (or section and hand), 300 shuffles; a planted signal means that 30% of the labels get a first letter determined by what is being tested.
 
 | what the first letter might say | manuscript, bits above shuffling | p | planted signal |
 |---|---|---|---|
@@ -1298,7 +1298,7 @@ The measurements and the machines are computed by `scripts/archive/machines_labe
 
 - The first letter of a label: `o` 62.9%, `d` 9.4%, `y` 7.7%, `ch` 5.7%, `s` 4.5%; it carries 1.86 bits (the first letter of a word inside a line 2.25).
 - The number for the kind of thing within a section disappears when shuffling within a page: it is made by different kinds of things on different pages.
-- The [seam](../../PROPERTIES.md#seam-between-words) between neighbouring labels is weak (0.035 bits, in the text 0.135 to 0.261): the labels are not a chain of words written in a row.
+- The [seam](../../../PROPERTIES.md#seam-between-words) between neighbouring labels is weak (0.035 bits, in the text 0.135 to 0.261): the labels are not a chain of words written in a row.
 - The page says about the first letter of labels +0.081 bits, about the first letter of words of the text +0.082 (hand 1) and +0.051 (hand 2): labels carry the fashion of the page (FAKTA P15), nothing more.
 - The first letter is bound to the gallows of the same word as in the text (+0.333, in the text of hand 1 +0.348), because `o-` belongs before `k` and `t`.
 
@@ -1329,7 +1329,7 @@ How many bits about a part of the word each unit knows in addition against the u
 | the whole word | 10.16 | 0.162 | 0.087 | 0.063 | 0.031 | 0.011 | 0.354 |
 | real texts, the last two letters (median 63) | | 0.030 | 0.049 | 0.070 | 0.070 | 0.002 | |
 
-Checks: a back piece shuffled across the whole hand gives −0.003 to +0.001; a planted [sheet preference](../../PROPERTIES.md#page-sheet-forms-a-and-b) shows at the sheet (+0.099) and in the quire (+0.041), a paragraph preference at the paragraph (+0.096) and the page (+0.046).
+Checks: a back piece shuffled across the whole hand gives −0.003 to +0.001; a planted [sheet preference](../../../PROPERTIES.md#page-sheet-forms-a-and-b) shows at the sheet (+0.099) and in the quire (+0.041), a paragraph preference at the paragraph (+0.096) and the page (+0.046).
 
 - **The front piece changes with the sheet in the same way as the back** (0.055 against 0.049). The number of `e` changes mainly with the quire and its order never: on all sheets the most frequent is "no `e`", the order of shares has a correlation of 0.96 to 1.00 between sheets.
 - **No level stands out.** The sheet preference is in size such as every text with a change of topic has. Only the line differs: manuscript 0.025 to 0.031, texts median 0.002 (95% 0.079); what that does at the line is shown by [group (c)](#c-machines-from-the-margins-of-the-line-and-the-chain-o1-to-o10): it is a chain between neighbours, not a setting of the line.
@@ -1377,7 +1377,7 @@ The rules from `docs/gramatika/KATALOG.md` and `docs/gramatika/SYNTEZA.md` and w
 | `che`, `ke`, `kee` take `-ol`, `-or`; `cho`, `cheo`, `keo` nothing or `-dy` | after `e` stands `o` (stop 2) |
 | `ai` + `r` 229 of 258, `i`, `oi` + `n` | the number of `i` and the final sign turn together |
 | `ched`, `ked`, `chd` take `-ain`, `-ar`, `-al`, nothing, not endings with `e` | after `d` there is no `e` |
-| the [occupancy of the grid](../gramatika/KATALOG.md#how-full-the-grid-is) prefix × ending: `k` 66%, `ch` 61%, `chckh` 14%, `s` 10% | lists of allowed positions of different lengths for different cores |
+| the [occupancy of the grid](../../gramatika/KATALOG.md#how-full-the-grid-is) prefix × ending: `k` 66%, `ch` 61%, `chckh` 14%, `s` 10% | lists of allowed positions of different lengths for different cores |
 
 The table front piece × number of `e` × back piece (17 × 3 × 17 = 867 cells, hands 1 to 3, words that fit the pattern exactly):
 
@@ -1402,7 +1402,7 @@ The number of `e` × back piece, multiple of the promise (read by columns):
 
 The same word stands by a woman, a pipe, a star and a root and the same thing comes out different every time. A label with a core in a gallows is in 92% `ok-` (FAKTA D9), two thirds of the labels in the baths have a core in a gallows (P10), `k` and `t` are one sign (B1) and there are sixteen endings: ten labels of one drawing have six to seven words of the shape `ok` + ending even without a relation between them (the row `okaly okary okar okan okolo` on f80r). The labels carry the endings of the text of their page (f84r `-edy`, f80r `-al`/`-ar`/`-ain`; P15) and between pages they are hardly shared (I11, I18). They are not ordinal marks: labels repeat in a drawing (`okaly` three times in the ring of f72r2, `daldy` and `dal` twice each on f75v; I15) and do not count (I18). There are 1,037 labels and 801 distinct words (`docs/popisky/SLOVA.md`).
 
-![labels by the bathing women on f80r, ten labels in the upper row](../../images/popisky/f80r.jpg)
+![labels by the bathing women on f80r, ten labels in the upper row](../../../images/popisky/f80r.jpg)
 
 **What is tested.** For every drawing with at least five labels the share of pairs with the same core, the mean distance of the labels and the number of literally equal pairs, against a draw of the same number of words from four sources. The same as a draw from the same page: a label is a word in the state of the page. More similar: the labels are derived from one another (a row). Fewer agreements: the scribe distinguished things (names). More agreements: classes or values (M3). Measured by `scripts/archive/analysis/todo_mechanism.py t7`; 62 groups, 3,117 pairs, 300 draws. Format: manuscript | mean of the draws (deviations).
 
@@ -1433,7 +1433,7 @@ All write a syllable as one word: the beginning of the syllable (up to the first
 
 #### P1. A label says how the disc is turned
 
-![P1: a wheel with a green disc, the label of the drawing says where to turn the disc; the spelling of the word AQUA](../../images/stroje/popisky_01_popisek_nastavuje.svg)
+![P1: a wheel with a green disc, the label of the drawing says where to turn the disc; the spelling of the word AQUA](../../../images/stroje/popisky_01_popisek_nastavuje.svg)
 
 **What it starts from.** From RemoteFox's impression that the first letter of a label sets something, and from the fact that labels carry the fashion of the page. A disc with one position per drawing, which the label records by its first piece.
 
@@ -1462,7 +1462,7 @@ drawing with a label ok…  (label of a vessel with water: okam)
 
 #### P2. A label is a word written from the rest position
 
-![P2: a wheel without movable parts and a seam table; the spelling of the word AQUA and a label for a rose](../../images/stroje/popisky_02_klidova_poloha.svg)
+![P2: a wheel without movable parts and a seam table; the spelling of the word AQUA and a label for a rose](../../../images/stroje/popisky_02_klidova_poloha.svg)
 
 **What it starts from.** The beginning of a label corresponds to the row of the seam table "after `-n`, `-r`, `-s`", the ending to the end of a line. The aid needs a part that writes the beginning by the end of the word before it, with the rest position "nothing before it = `o-`", a special row for the start of a line and a shape before a pause.
 
@@ -1491,7 +1491,7 @@ rosa at the start of a line  tol tchdy;   after the word chedy: qotol;   label: 
 
 #### P3. A disc of back pieces swapped on every sheet
 
-![P3: a wheel with a swappable disc; beside it the disc for the next sheet; the spelling of the word AQUA](../../images/stroje/popisky_03_vymeneny_kotouc.svg)
+![P3: a wheel with a swappable disc; beside it the disc for the next sheet; the spelling of the word AQUA](../../../images/stroje/popisky_03_vymeneny_kotouc.svg)
 
 **What it starts from.** From the preference for endings by sheets (H3 to H6) in the form "a different disc on every sheet": the same back pieces in a different order.
 
@@ -1512,7 +1512,7 @@ next sheet   aqua: chody tel    aqua vite bis in die: chody tel kain qokor cthdy
 
 #### P4. Back-piece disc turned on every sheet (= M7 A)
 
-![P4: wheel with a green disc turned once per sheet; spelling of the word AQUA](../../images/stroje/popisky_04_pootoceny_kotouc.svg)
+![P4: wheel with a green disc turned once per sheet; spelling of the word AQUA](../../../images/stroje/popisky_04_pootoceny_kotouc.svg)
 
 **Where it comes from.** From the same preference in the form "the disc is turned on the sheet"; it is M7 A (the cipher "syllables, two discs" in `scripts/archive/cipher_family.py`), here with the sheet measures.
 
@@ -1533,7 +1533,7 @@ next sheet   aqua: cham teain   aqua vite bis in die: cham teain kr qokair cthai
 
 #### P5. The front disc does not return
 
-![P5: wheel with a rotating blue disc on the edge that is turned again after every word; spelling of the word AQUA](../../images/stroje/popisky_05_setrvacnost.svg)
+![P5: wheel with a rotating blue disc on the edge that is turned again after every word; spelling of the word AQUA](../../../images/stroje/popisky_05_setrvacnost.svg)
 
 **Where it comes from.** From the echo of the core within three or four words, interpreted as inertia: the front piece holds until the input moves it. The beginning of the syllable says by how much to turn the front disc; the most frequent beginning (a vowel) does not turn it.
 
@@ -1557,7 +1557,7 @@ inside a line           aqua: otdy sher  aqua vite bis in die: otdy sher ty ykai
 
 #### P6. Three small rings on a rod with stops
 
-![P6: rod with three small rings and pegs between them; table row with closed positions; spelling of the word AQUA](../../images/stroje/popisky_06_zarazky.svg)
+![P6: rod with three small rings and pegs between them; table row with closed positions; spelling of the word AQUA](../../../images/stroje/popisky_06_zarazky.svg)
 
 **Where it comes from.** From the grammar: the closed cells form classes and three stops cover 78 % of them. Three parts on one axis with stops between them.
 
@@ -1581,9 +1581,9 @@ without stops  aqua: chdy ter     aqua vite bis in die: chdy ter ky qokaiin ctha
 
 #### P7. A grille with windows laid on the table
 
-![P7: table on a folio and a grille with windows laid differently on every sheet; spelling of the word AQUA](../../images/stroje/popisky_07_mrizka.svg)
+![P7: table on a folio and a grille with windows laid differently on every sheet; spelling of the word AQUA](../../../images/stroje/popisky_07_mrizka.svg)
 
-**Where it comes from.** The table is two thirds full and the [sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) has a preference that concerns all front pieces: a grille with windows, laid on differently on every sheet, covers a third of the table, a different third on every sheet.
+**Where it comes from.** The table is two thirds full and the [sheet](../../../PROPERTIES.md#page-sheet-forms-a-and-b) has a preference that concerns all front pieces: a grille with windows, laid on differently on every sheet, covers a third of the table, a different third on every sheet.
 
 **Aid.** A table on a folio (a row for the front piece, columns of back pieces three times for none, one and two `e`) and a second folio with cut-out windows; one moving part, once per sheet. **Input.** Syllables. **State.** The shift of the grille.
 
@@ -1602,7 +1602,7 @@ next sheet   aqua: chdy teeal   aqua vite bis in die: chdy teeal kdy qokol ctho 
 
 #### P8. Number of `e` as a carry from the back disc
 
-![P8: wheel with a green disc with a mark and two pebbles; spelling of the word AQUA](../../images/stroje/popisky_08_prenos_e.svg)
+![P8: wheel with a green disc with a mark and two pebbles; spelling of the word AQUA](../../../images/stroje/popisky_08_prenos_e.svg)
 
 **Where it comes from.** From the question whether the number of `e` is a counter that adds one when the back disc overflows over its beginning. P4 with a mark on the disc: if the remainder of the syllable lies beyond the mark, one `e` is added.
 
@@ -1625,7 +1625,7 @@ next sheet   aqua: cham teeain   aqua vite bis in die: cham teeain kr qokair cth
 
 #### P9. List of the sheet and the wheel
 
-![P9: list of forty words written for the sheet and a wheel for the other words; spelling of the word AQUA](../../images/stroje/popisky_09_seznam_archu.svg)
+![P9: list of forty words written for the sheet and a wheel for the other words; spelling of the word AQUA](../../../images/stroje/popisky_09_seznam_archu.svg)
 
 **Where it comes from.** The sheet knows 0.087 bits about the whole word, more than about any part, and the vocabulary has a heavy head. A nomenclator: the most frequent words have a ready spelling in a list written anew for every sheet, the others are written by syllables.
 
@@ -1646,7 +1646,7 @@ next sheet   aqua: ctheeair   aqua vite bis in die: ctheeair ky qokaiin cthain d
 
 #### P10. Two sets of discs, one for each hand
 
-![P10: wheel of hand 1 and pieces of the wheel of hand 2; spelling of the word AQUA by both](../../images/stroje/popisky_10_dve_sady.svg)
+![P10: wheel of hand 1 and pieces of the wheel of hand 2; spelling of the word AQUA by both](../../../images/stroje/popisky_10_dve_sady.svg)
 
 **Where it comes from.** Hand 1 and hand 2 write different front and back pieces with a partly similar distribution: the same machine, each scribe with his own pieces. Nothing turns, so it is also a test of what a fixed machine gives.
 
@@ -1687,7 +1687,7 @@ Labels and the sheet need no special part of the aid: a label is a word without 
 
 > !! **It fits the vocabulary, not the word length.** The share of once-only words (manuscript 65 %, words of languages 57 %, syllables 32 %) and the number of distinct words both correspond to words, not syllables. A word composed from disc settings by syllables, however, has a median length spread of 3.7 characters, the manuscript 1.56: in the manuscript every further piece of the word adds only about one character, in a word made of syllables three and a half. None of the eight machines satisfies word length, vocabulary and zero linkage at the same time. The vocabulary and the linkage are here from the text as it is written; after splitting the merged words the vocabulary is as large as for syllables and the linkage in form B is 0.033 (A19, C10).
 
-Measured by `scripts/archive/machines_words.py`, output `data/results/2026-10-03_machines_words/machines_words_run.txt`, intermediate results in `data/results/2026-10-03_machines_words/`. A piece is one setting of the two discs from M7 (front piece, number of `e`, back piece); such a disc can produce 859 distinct words. Every word is decomposed into the smallest possible number of pieces. The manuscript is the paragraph text of [hands 2 and 3](../../SCRIBES.md#who-wrote-what), as transcribed (22,509 words); the comparison texts are groups written in Latin script with a text over 400 kB (50 texts, 20,000 words from each; Czech from the largest Old Czech text). "Spelling word by word" is machine W1.
+Measured by `scripts/archive/machines_words.py`, output `data/results/2026-10-03_machines_words/machines_words_run.txt`, intermediate results in `data/results/2026-10-03_machines_words/`. A piece is one setting of the two discs from M7 (front piece, number of `e`, back piece); such a disc can produce 859 distinct words. Every word is decomposed into the smallest possible number of pieces. The manuscript is the paragraph text of [hands 2 and 3](../../../SCRIBES.md#who-wrote-what), as transcribed (22,509 words); the comparison texts are groups written in Latin script with a text over 400 kB (50 texts, 20,000 words from each; Czech from the largest Old Czech text). "Spelling word by word" is machine W1.
 
 ### Word length (measured)
 
@@ -1724,7 +1724,7 @@ The measure "word = word of the text" neither confirms nor refutes: a ratio of 1
 
 | | slope (300 most frequent) | ten most frequent | occurring once | distinct words per 20,000 |
 |---|---|---|---|---|
-| [manuscript B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) (free variants merged) | −1.04 | 22 % | 65 % | 3,290 |
+| [manuscript B](../../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) (free variants merged) | −1.04 | 22 % | 65 % | 3,290 |
 | manuscript A (11,231 words) | −0.96 | 20 % | 67 % | 2,578 |
 | hands 2 and 3, as transcribed | −0.91 | 15 % | 68 % | 4,261 |
 | words of the texts, median 50 | −0.94 (−1.25 to −0.39) | 22 % | 57 % (19 to 89) | 3,442 |
@@ -1743,17 +1743,17 @@ The share of those occurring once is closer to the manuscript for words than for
 | text, words occurring once | 4,776 | 98 % | 2.43 | 5.83 |
 | labels that occur nowhere in the text | 447 | 100 % | 2.60 | 6.19 |
 
-Labels are more complex than an ordinary occurrence of a word only because they are rare; among equally rare words they are rather simpler (84 against 92 %, draws at most 95 %). The longest are the labels that are not in the text (2.6 pieces, 6.2 characters), which fits [names of things](docs/archiv/HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy) that do not fall in speech.
+Labels are more complex than an ordinary occurrence of a word only because they are rare; among equally rare words they are rather simpler (84 against 92 %, draws at most 95 %). The longest are the labels that are not in the text (2.6 pieces, 6.2 characters), which fits [names of things](../HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy) that do not fall in speech.
 
 ### Machines W1 to W8
 
-All have the disc from M7: a base plate with 17 syllable beginnings and tracks of remainders (51 in three tracks, for the machines with a list 34 in two), a blue ring of 17 front pieces and a green disc of 17 back pieces, turned once per sheet (300 words). Beginnings and remainders beyond the seventeenth and fifty-first place fall by wrapping around onto a foreign cell. Every machine wrote 20,000 words from four texts (a Latin herbal, Italian, Old Czech, Middle High German; more did not fit into the time on a fully loaded machine), in lines of ten words; the numbers are medians of the four texts. The [seam](../../PROPERTIES.md#seam-between-words), the line edges and the labels are not part of the discs (for W8 the seam is a layer in the copying); a label is a word written as a word of the text. The samples are on the sentence `aqua vitae bis in die`.
+All have the disc from M7: a base plate with 17 syllable beginnings and tracks of remainders (51 in three tracks, for the machines with a list 34 in two), a blue ring of 17 front pieces and a green disc of 17 back pieces, turned once per sheet (300 words). Beginnings and remainders beyond the seventeenth and fifty-first place fall by wrapping around onto a foreign cell. Every machine wrote 20,000 words from four texts (a Latin herbal, Italian, Old Czech, Middle High German; more did not fit into the time on a fully loaded machine), in lines of ten words; the numbers are medians of the four texts. The [seam](../../../PROPERTIES.md#seam-between-words), the line edges and the labels are not part of the discs (for W8 the seam is a layer in the copying); a label is a word written as a word of the text. The samples are on the sentence `aqua vitae bis in die`.
 
 **Turning per sheet splits every word of the text into up to seventeen forms.** A disc without turning gives 3,425 distinct words per 20,000 words, W1 with turning 8,012. Therefore all machines have the ten most frequent words on only 2 to 9 % of the text (manuscript 15 to 22 %), the preference of endings across sheets 290 to 700 mbit (manuscript 70 to 200) and clusters of frequent words 4.4 to 5.0 (manuscript 1.25 to 2.0).
 
 #### W1. Syllables of one word written one after another
 
-![W1: disc, spelling of the syllables a and qua and the resulting word chortear](../../images/stroje/slova_01_slabiky_za_sebou.svg)
+![W1: disc, spelling of the syllables a and qua and the resulting word chortear](../../../images/stroje/slova_01_slabiky_za_sebou.svg)
 
 **Where it comes from.** From the vocabulary: words of the text by syllables give a vocabulary of the size and shape of the manuscript. One setting per syllable, the settings of a word one after another, a space after the word.
 
@@ -1783,7 +1783,7 @@ A written word can be split unambiguously in only 3 % of words; the reader selec
 
 #### W2. Discs turned after every word
 
-![W2: spelling of AQUA and the position of the discs after the finished word](../../images/stroje/slova_02_otoceni_po_slove.svg)
+![W2: spelling of AQUA and the position of the discs after the finished word](../../../images/stroje/slova_02_otoceni_po_slove.svg)
 
 **Where it comes from.** From the zero linkage: a state changed after every word hides the order (M7 B); here both rings turn after the word.
 
@@ -1804,7 +1804,7 @@ another sheet:  chamteody lqoeeody okair ykl teedy
 
 #### W3. Words written through the windows of a rotating grille
 
-![W3: 4 × 4 grille on a folio, four positions and the copied square](../../images/stroje/slova_03_mrizka_slov.svg)
+![W3: 4 × 4 grille on a folio, four positions and the copied square](../../../images/stroje/slova_03_mrizka_slov.svg)
 
 **Where it comes from.** A grille does not change the words, only shuffles their order: the vocabulary stays, the order is lost.
 
@@ -1829,7 +1829,7 @@ chair            dteos            chl              chdyteos
 
 #### W4. Abbreviation: first and last syllable
 
-![W4: spelling of AQUA and of the word RECIPE abbreviated to re and pe](../../images/stroje/slova_04_zkratka_prvni_posledni.svg)
+![W4: spelling of AQUA and of the word RECIPE abbreviated to re and pe](../../../images/stroje/slova_04_zkratka_prvni_posledni.svg)
 
 **Where it comes from.** From the narrow band of lengths: abbreviating a word to the first and last syllable (scribal suspension) limits the word to two settings.
 
@@ -1854,7 +1854,7 @@ back:           a-qua | vi-tium | bis (and more) | in / i-rin | die (and more)
 
 #### W5. A list of frequent words and spelling out the others
 
-![W5: folio with a list, AQUA from the list, VITAE spelled out](../../images/stroje/slova_05_seznam_a_hlaskovani.svg)
+![W5: folio with a list, AQUA from the list, VITAE spelled out](../../../images/stroje/slova_05_seznam_a_hlaskovani.svg)
 
 **Where it comes from.** 57 % of the words of the manuscript have no `e` and most words are of one piece: the most frequent words get one setting without `e`, the others are spelled out with settings with `e`.
 
@@ -1877,7 +1877,7 @@ back:           aqua | vi-tae / vi-to-lus | bis | in | die
 
 #### W6. Syllables in the order in which they run along the disc
 
-![W6: syllables of the word written in the order of the front pieces on the ring](../../images/stroje/slova_06_slabiky_podle_kotouce.svg)
+![W6: syllables of the word written in the order of the front pieces on the ring](../../../images/stroje/slova_06_slabiky_podle_kotouce.svg)
 
 **Where it comes from.** From the fixed order of signs in a word (positional rigidity 0.80): pieces of the word written in the order given by the disc.
 
@@ -1898,7 +1898,7 @@ this sheet:     chortear qokeekal cthr chair eeair
 
 #### W7. Nomenclator on a folio and abbreviation of the remainder
 
-![W7: AQUA from the list, RECIPE abbreviated to re and pe](../../images/stroje/slova_07_nomenklator_a_zkratka.svg)
+![W7: AQUA from the list, RECIPE abbreviated to re and pe](../../../images/stroje/slova_07_nomenklator_a_zkratka.svg)
 
 **Where it comes from.** From the narrow band of lengths and the share of one-piece words: a frequent word is one setting (the list from W5), the others at most two (the abbreviation from W4).
 
@@ -1921,7 +1921,7 @@ back:           aqua | vi-tom | bis | in | die
 
 #### W8. Nomenclator, abbreviation, grille and seam in the copying
 
-![W8: list, abbreviation, 4 × 4 grille and the square copied with a seam](../../images/stroje/slova_08_nomenklator_mrizka_sev.svg)
+![W8: list, abbreviation, 4 × 4 grille and the square copied with a seam](../../../images/stroje/slova_08_nomenklator_mrizka_sev.svg)
 
 **Where it comes from.** From everything at once: the list and abbreviation (W7) for the narrow band of lengths, the grille (W3) for zero linkage with preserved frequencies, the seam as a layer in the copying (after `-y` `qo-`, after `-n`, `-l`, `-r` `o-`).
 
@@ -1965,7 +1965,7 @@ Word = word of the text needs a machine that writes every word with one setting 
 
 ## (f) Rotating grille (G1 to G4)
 
-> !! **A grille over words is not visible in the manuscript.** A grille over whole words scatters the order of speech and leaves the frequencies (word linkage 0.60 → 0.016, four cores unchanged). The [period test](../pozorovani/periody_kol.md), which finds a 3 × 3 to 6 × 6 grille in a text of 11,000 words with a certainty of 95 to 100 % and found nothing in shuffled texts, gives for hands 1, 2 and 3 at no alignment (hand, page, paragraph, line) more than z 6.2; the threshold of a finding is 12. This holds if a cell of the grille is a word of the transcription and the squares begin with a page, a paragraph or a line. The grille does not produce the [seam](../../PROPERTIES.md#seam-between-words) or the marks at the line edges.
+> !! **A grille over words is not visible in the manuscript.** A grille over whole words scatters the order of speech and leaves the frequencies (word linkage 0.60 → 0.016, four cores unchanged). The [period test](../../pozorovani/periody_kol.md), which finds a 3 × 3 to 6 × 6 grille in a text of 11,000 words with a certainty of 95 to 100 % and found nothing in shuffled texts, gives for hands 1, 2 and 3 at no alignment (hand, page, paragraph, line) more than z 6.2; the threshold of a finding is 12. This holds if a cell of the grille is a word of the transcription and the squares begin with a page, a paragraph or a line. The grille does not produce the [seam](../../../PROPERTIES.md#seam-between-words) or the marks at the line edges.
 
 Code: `scripts/archive/machines_grille.py` (machines, examples, measurements, output `data/results/2026-10-03_machines_grille/machines_grille_run.txt`), `scripts/archive/analysis/grille_test.py` (period test, output `data/results/2026-10-03_grille_test/grille_test_run.txt`), `scripts/archive/grille_figures.py` (figures). The tables of syllables and pieces are the same as for M6 A and M7 A; the grilles are cut randomly so that every cell comes under a window exactly once.
 
@@ -1973,7 +1973,7 @@ Code: `scripts/archive/machines_grille.py` (machines, examples, measurements, ou
 
 ### G1. Square, a whole word in every window
 
-![G1: 4 × 4 square at rest, in four positions and copied by lines](../../images/stroje/mrizka_01_ctverec_slova.svg)
+![G1: 4 × 4 square at rest, in four positions and copied by lines](../../../images/stroje/mrizka_01_ctverec_slova.svg)
 
 **Where it comes from.** From the contradiction on which a family of ciphers failed: the manuscript has no word linkage and yet unequal frequencies of cores. Rearranging words changes only the order, not how many times each word occurs: a table without a state and a grille with four positions.
 
@@ -2041,7 +2041,7 @@ Facts 7 (best 8), attested in B 51 %, distinct words per 20,000 2,731, of them o
 
 ### G2. Square of halves: front and back piece from different syllables
 
-![G2: grille over halves of words, in four positions](../../images/stroje/mrizka_02_casti_slova.svg)
+![G2: grille over halves of words, in four positions](../../../images/stroje/mrizka_02_casti_slova.svg)
 
 **Where it comes from.** A word is front piece + number of `e` + back piece and the pieces can be cut apart; a grille over cells the size of half a word shuffles the pieces. Two discs from M7 A and a 6 × 6 grille of halves, columns of halves alternating.
 
@@ -2076,7 +2076,7 @@ G2, square 4 x 4 half cells (8 words); windows cut at: (1,1) (1,3) (3,2) (4,3)
 
 ### G3. Strip across two lines, flipped and turned
 
-![G3: strip across two lines in four positions](../../images/stroje/mrizka_03_pasek.svg)
+![G3: strip across two lines in four positions](../../../images/stroje/mrizka_03_pasek.svg)
 
 **Where it comes from.** The line is a unit in the manuscript and the word is wide: a rectangle also has four positions without overlap (as it lies, turned by 180°, turned over, both). A strip of 2 × 8 cells for two lines, 4 windows.
 
@@ -2106,7 +2106,7 @@ G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
 
 ### G4. A grille of a different size on every sheet
 
-![G4: four grilles of different sizes and two sheets](../../images/stroje/mrizka_04_velikosti.svg)
+![G4: four grilles of different sizes and two sheets](../../../images/stroje/mrizka_04_velikosti.svg)
 
 **Where it comes from.** The sheet has favoured endings, so something is set on the sheet; for a grille most simply the size. Four grilles (3 × 3 to 6 × 6) in a case and a note on the margin of the sheet.
 
@@ -2122,7 +2122,7 @@ G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
 
 ### Period test: can a grille be recognised?
 
-![Folding over the period: text from a grille at the correct and wrong N, the manuscript at the best N found, and the lumpiness by N](../../images/stroje/mrizka_05_slozeni.svg)
+![Folding over the period: text from a grille at the correct and wrong N, the manuscript at the best N found, and the lumpiness by N](../../../images/stroje/mrizka_05_slozeni.svg)
 
 **How it works.** The grille puts the neighbours from the input every time on the same two places of the square. If the text is cut into pieces of N words and for every place in a piece and every shift d it is summed up how much the word at that place and the word d further belong together, then at the correct N some places light up, at a wrong one it is smeared out.
 
@@ -2145,7 +2145,7 @@ G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
 
 Folding is more sensitive than the spectrum: for larger blocks the spectrum picks out a divisor, because the sharp pattern of the grille splits the power into many lines.
 
-![Spectrum: text from a 6 × 6 grille and three hands of the manuscript](../../images/stroje/mrizka_06_spektrum.svg)
+![Spectrum: text from a 6 × 6 grille and three hands of the manuscript](../../../images/stroje/mrizka_06_spektrum.svg)
 
 **When the test goes blind** (10 texts, syllable table, folding, N in steps of four):
 
@@ -2162,7 +2162,7 @@ Folding is more sensitive than the spectrum: for larger blocks the spectrum pick
 
 The test needs the counting of places not to change (no lost, added or space-split word) and it needs to be known where the squares begin.
 
-**Manuscript.** [Hands 1, 2 and 3](../../SCRIBES.md) separately (10,481, 10,806 and 11,703 words of paragraph text), N from 8 to 200, squares across the whole hand, or from every page, paragraph or line. The highest z:
+**Manuscript.** [Hands 1, 2 and 3](../../../SCRIBES.md) separately (10,481, 10,806 and 11,703 words of paragraph text), N from 8 to 200, squares across the whole hand, or from every page, paragraph or line. The highest z:
 
 | | whole words | words without the beginning | the same pages shuffled |
 |---|---|---|---|
@@ -2172,7 +2172,7 @@ The test needs the counting of places not to change (no lost, added or space-spl
 
 At sizes 9, 16, 25, 36 the z is at most 5.5 and the best N jumps without order. Front piece against back gives in paragraphs and on lines of hands 2 and 3 a z of 8 to 19, but raised across all N at once; without the first line of the paragraph it falls to 4.5 to 6.9 and with blocks from the second word of the line to 6.0 to 9.9: it is the first line of the paragraph and the first word of the line, not a period. A grille with different beginnings, with a size changed per sheet, with cells that merge and split in copying, or a grille over signs or syllables inside a line is not excluded by this test; those are in `TODO.md`.
 
-**Against the earlier measures.** The [old measure of the gain from a word](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) 1 to 300 places back (`scripts/archive/analysis/word_distance.py`, F16) gives on texts from a grille at distances 1 / 2 / 3 / 4: without a grille 0.884 / 0.377 / 0.182 / 0.115, 3 × 3 grille 0.144 / 0.076 / 0.066 / 0.034, 6 × 6 grille 0.070 / 0.047 / 0.021 / 0.025; the manuscript at distances 2 to 4 at most 0.004. A grille over words with a strong linkage would therefore be seen by it as well. The period test moreover finds a grille filled by columns, determines the size of the square and also works with the weak tie of ordinary words.
+**Against the earlier measures.** The [old measure of the gain from a word](../EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) 1 to 300 places back (`scripts/archive/analysis/word_distance.py`, F16) gives on texts from a grille at distances 1 / 2 / 3 / 4: without a grille 0.884 / 0.377 / 0.182 / 0.115, 3 × 3 grille 0.144 / 0.076 / 0.066 / 0.034, 6 × 6 grille 0.070 / 0.047 / 0.021 / 0.025; the manuscript at distances 2 to 4 at most 0.004. A grille over words with a strong linkage would therefore be seen by it as well. The period test moreover finds a grille filled by columns, determines the size of the square and also works with the weak tie of ordinary words.
 
 ### Wheel periods: the same construction over the pieces of a word (measured)
 
@@ -2196,7 +2196,7 @@ A grille can therefore at most be the middle layer: the table gives the words an
 
 ## (g) Family of economical ciphers
 
-RemoteFox's question: could the manuscript be [produced by an economical cipher built on three parts of a word](../archiv/EXPERIMENTY_do_2026-10-29.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova), that is, one that is not longer than about twice the input? The ciphers wrote one text from every language group in `data/period` (63 texts; the ciphers with syllables and the cipher without vowels 50 texts written in Latin script), 20,000 words from each. Computed by `scripts/archive/cipher_family.py` (prism `scripts/archive/machine_prism.py`); outputs `data/results/2026-10-02_cipher_family/cipher_family_run1.txt` (batch 1), `data/results/2026-10-02_cipher_family/cipher_family_run2.txt` (batch 2), `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (batch 3), `data/results/2026-10-03_machine_prism/machine_prism_run.txt` (batch 4). Medians across texts.
+RemoteFox's question: could the manuscript be [produced by an economical cipher built on three parts of a word](../EXPERIMENTY_do_2026-10-29.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova), that is, one that is not longer than about twice the input? The ciphers wrote one text from every language group in `data/period` (63 texts; the ciphers with syllables and the cipher without vowels 50 texts written in Latin script), 20,000 words from each. Computed by `scripts/archive/cipher_family.py` (prism `scripts/archive/machine_prism.py`); outputs `data/results/2026-10-02_cipher_family/cipher_family_run1.txt` (batch 1), `data/results/2026-10-02_cipher_family/cipher_family_run2.txt` (batch 2), `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (batch 3), `data/results/2026-10-03_machine_prism/machine_prism_run.txt` (batch 4). Medians across texts.
 
 | cipher | batch | texts | facts of 21 | word linkage | core linkage | ending → core | four cores | length |
 |---|---|---|---|---|---|---|---|---|
@@ -2235,7 +2235,7 @@ None of the 21 ciphers gives both unequal frequencies of the cores from the text
 
 ## (h) Synthesis: what follows for the aid
 
-> !! **A folio with a list of words whose words are shuffled by a grille changed per sheet, with copying rules (S1), hides the order of speech; it has nothing else of the mechanism.** It satisfies the four measures of the [summary table](#summary-table-of-all-machines-against-the-manuscript-as-it-is-written) by the median across 50 texts (word linkage 0.000, four cores 41 %, 2,108 distinct words, 0.89 characters per letter); by texts it satisfies them in 14 of 50. The frequencies of the cores, the word length, the line edges and the [labels](../../PROPERTIES.md#labels-and-pictures) it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not satisfy the [seam](../../PROPERTIES.md#seam-between-words) even with a seam table copied from the manuscript: 0.105 bits against 0.24 to 0.26 for hands 2 and 3. The [period test](#period-test-can-a-grille-be-recognised), as it ran, did not find the grille, but it could not see it: it folded across the whole text with a single size. Folded from the beginning of the sheet it sees it for S1; it did not run that way on the manuscript. It fails on the share of words occurring once (34 % against 65 %), on the vocabulary (2,108 distinct words against 3,290; without the drawn beginning of the word 1,046 against 2,363) and on the sheet preference, which is three times weaker. Doubles of words (S2) do not hide the order of speech, a chain over the folio (S3) leaves a trace and flattens the cores. A wheel stepped per word over half of the words and a wheel per line over every line are not in the text; a sheet and weaker wheels the test does not decide. Corrected according to the [third review](../pozorovani/recenze_2026-10-06.md); it used to say here that S1 is closest to the manuscript and also satisfies the seam.
+> !! **A folio with a list of words whose words are shuffled by a grille changed per sheet, with copying rules (S1), hides the order of speech; it has nothing else of the mechanism.** It satisfies the four measures of the [summary table](#summary-table-of-all-machines-against-the-manuscript-as-it-is-written) by the median across 50 texts (word linkage 0.000, four cores 41 %, 2,108 distinct words, 0.89 characters per letter); by texts it satisfies them in 14 of 50. The frequencies of the cores, the word length, the line edges and the [labels](../../../PROPERTIES.md#labels-and-pictures) it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not satisfy the [seam](../../../PROPERTIES.md#seam-between-words) even with a seam table copied from the manuscript: 0.105 bits against 0.24 to 0.26 for hands 2 and 3. The [period test](#period-test-can-a-grille-be-recognised), as it ran, did not find the grille, but it could not see it: it folded across the whole text with a single size. Folded from the beginning of the sheet it sees it for S1; it did not run that way on the manuscript. It fails on the share of words occurring once (34 % against 65 %), on the vocabulary (2,108 distinct words against 3,290; without the drawn beginning of the word 1,046 against 2,363) and on the sheet preference, which is three times weaker. Doubles of words (S2) do not hide the order of speech, a chain over the folio (S3) leaves a trace and flattens the cores. A wheel stepped per word over half of the words and a wheel per line over every line are not in the text; a sheet and weaker wheels the test does not decide. Corrected according to the [third review](../../pozorovani/recenze_2026-10-06.md); it used to say here that S1 is closest to the manuscript and also satisfies the seam.
 
 It holds against the text as it is written. Against the manuscript with the merged words split, S1 drops out of the band of four cores and loses first place ([table against the cast manuscript](#summary-table-against-the-cast-manuscript)).
 
@@ -2354,7 +2354,7 @@ Sheet → back piece and sorted shares are over pieces dealt randomly to sheets,
 
 #### S1. A folio with a list of words, a grille per sheet and copying rules
 
-![S1: folio with a table and the words of the list, slip of prefixes and seam, parchment grille; spelling of AQUA in four positions of the grille and the copy](../../images/stroje/synteza_01_seznam_a_mrizka.svg)
+![S1: folio with a table and the words of the list, slip of prefixes and seam, parchment grille; spelling of AQUA in four positions of the grille and the copy](../../../images/stroje/synteza_01_seznam_a_mrizka.svg)
 
 **Where it comes from.** From all the rows of the table of requirements at once: a word is one cell of the folio (construction, tie, stops, length), frequent words have their own cell (the heavy head of the vocabulary), the order of speech is hidden only by shuffling whole words (W3, W8, G1), and so that the period test does not see it, the size of the grille changes per sheet (G4). The seam, line edges and labels are copying rules (O10, P2).
 
@@ -2387,7 +2387,7 @@ sentence aqua vitae bis in die recipe radicem et folia salviae et coque in vino 
 
 #### S2. A folio with a list where frequent words have doubles
 
-![S2: folio where the word et stands on many cells; spelling of AQUA and the result on two sheets with different fashion](../../images/stroje/synteza_02_seznam_s_dvojniky.svg)
+![S2: folio where the word et stands on many cells; spelling of AQUA and the result on two sheets with different fashion](../../../images/stroje/synteza_02_seznam_s_dvojniky.svg)
 
 **Where it comes from.** From the open question of the family of ciphers: a state that is not visible in the text and yet does not flatten the frequencies of the cores. The choice between doubles (historically the homophones of nomenclators) is such a state; the doubles lie on frequent cells, so the frequencies stay. The sheet fashion at the choice of a double is a test of whether the sheet preference can be a habit of the scribe (P10).
 
@@ -2416,7 +2416,7 @@ copy      pkar tched dolpoly l okched ypchal pchar sody kair ch / opar kom ol ch
 
 #### S3. A folio on a chain with a stop (a wheel with two rings)
 
-![S3: folio, seam slip and a wheel with two rings (cores and columns of the folio); spelling of AQUA and the turn after a word](../../images/stroje/synteza_03_seznam_na_retezu.svg)
+![S3: folio, seam slip and a wheel with two rings (cores and columns of the folio); spelling of AQUA and the turn after a word](../../../images/stroje/synteza_03_seznam_na_retezu.svg)
 
 **Where it comes from.** From O2 and O10, the only machines that hid the order by a state, transferred to a folio with words: instead of syllables, the cell of the whole word is shifted along the chain. The stops of the folio (crossed-out cells) are to keep the tie of pieces that M7 B destroys.
 
@@ -2449,7 +2449,7 @@ copy      tkar pod solchckhol seeor okeed shckhedy cthes yeor chkaly dam / daiin
 - **The order of speech is hidden without a trace only by shuffling whole words.** A state after a word (S3, M7 B, O2) leaves a trace or flattens the cores, doubles (S2) only dilute the order, and a fixed stepping per word that would drive at least half of the words is excluded by the wheel periods. For S1 the grille hides the order: without it the same machine has word linkage 0.13 to 0.14.
 - **Word length, line edges and labels can be put into a machine by copying rules and a table; the seam cannot be put in this way (0.105 against 0.24 to 0.26):** one cell per word, a short prefix and the copying rules give them for all three machines, independently of how the order is hidden. What is put in is not explained, though: the cells are words of the manuscript without the beginning and the label rule (`o` before a gallows) is written into the machine hard, so the 100 % for labels is from the construction, not from measurement. The copying rule "beginning by the last sign" produces about 40 % of the seam of the manuscript; the rest sits in the body of the word.
 - **Two things remain that none of the 74 machines satisfies:** a vocabulary with two thirds of words occurring once (an abbreviation by one cell merges rare words, spelling out by syllables gives long words) and a sheet preference without turning (a fixed folio gives a third). Both could have a common cause that the folio does not have: rare words written every time a little differently according to the sheet. That is the next question, not a result. What the words occurring once are has been under examination since 5 Oct: after a free splitting of the merged words about 1,215 of them remain in the paragraph text and a quick count says that 1,110 of them can be written as a chain of two to four ordinary words. It is not a finished result; until then the first of those two things holds only with a caveat.
-- **The circle.** Of the 15 measures that S1 has in the unified measurement path in the range against the text as it is written, the grille makes two (word linkage, repeated pairs), the text of the input two and the rest the table. The same machine over shuffled words of the input has 13 / 17 / 15 / 13 measures of 36, S1 itself 15 / 15 / 15 / 14. S1 therefore shows that a machine can be built that hides the order and does not spoil the tables of the manuscript; it is not a machine that would make from the text something that the manuscript has ([third review](../pozorovani/recenze_2026-10-06.md)).
+- **The circle.** Of the 15 measures that S1 has in the unified measurement path in the range against the text as it is written, the grille makes two (word linkage, repeated pairs), the text of the input two and the rest the table. The same machine over shuffled words of the input has 13 / 17 / 15 / 13 measures of 36, S1 itself 15 / 15 / 15 / 14. S1 therefore shows that a machine can be built that hides the order and does not spoil the tables of the manuscript; it is not a machine that would make from the text something that the manuscript has ([third review](../../pozorovani/recenze_2026-10-06.md)).
 
 ### Machines S4 to S8: a large folio, an appendage and long discs
 
@@ -2609,7 +2609,7 @@ A short piece (`l`, `ol`, `r`…) is written in the manuscript together with the
 
 ### Summary table against the cast manuscript
 
-The table measures against the manuscript cast carefully (`data/unglued/careful.txt`), with four bands chosen by hand. It is an earlier comparison from the night of 4 Oct 2026 and stays as a record. Today's measurement path is in [How we measure](../distributed/system.md): machines against the tables of four corpora with ranges from halves; the result is in the [results of the machines](../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36. The corpus "carefully split" has there in addition the noise taken off and the extra sign at the beginning of a line and paragraph, so its numbers differ slightly from the ones here (distinct words per 20,000 in B 1,708 instead of 1,894).
+The table measures against the manuscript cast carefully (`data/unglued/careful.txt`), with four bands chosen by hand. It is an earlier comparison from the night of 4 Oct 2026 and stays as a record. Today's measurement path is in [How we measure](../../distributed/system.md): machines against the tables of four corpora with ranges from halves; the result is in the [results of the machines](../../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36. The corpus "carefully split" has there in addition the noise taken off and the extra sign at the beginning of a line and paragraph, so its numbers differ slightly from the ones here (distinct words per 20,000 in B 1,708 instead of 1,894).
 
 | new rank | old | machine | texts | words cut | in band (before) | word linkage (before) | four cores (before) | distinct words per 20,000 (before) | of them once (before) | facts of 21 (before) | what it fails on now (before) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2697,7 +2697,7 @@ When the bands tie, the number of facts of the sieve with the ranges shifted for
 
 ## Summary table of all machines against the manuscript as it is written
 
-The table measures against the manuscript as it is written (merged words not split, free variants merged), with four bands chosen by hand. It is an earlier comparison and stays as a record; today's measurement path with ranges from halves is in [How we measure](../distributed/system.md) and its result in the [results of the machines](../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36.
+The table measures against the manuscript as it is written (merged words not split, free variants merged), with four bands chosen by hand. It is an earlier comparison and stays as a record; today's measurement path with ranges from halves is in [How we measure](../../distributed/system.md) and its result in the [results of the machines](../../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36.
 
 Sorted by closeness to the manuscript: the column "in band" counts how many of the four measures the machine satisfies (word linkage up to 0.025, four cores 40 to 58 %, at least 2,000 distinct words per 20,000, length up to 2.0), when tied the number of facts decides. Machines that were not measured on these measures are at the end. The facts are medians from different sets of texts (family of ciphers and M 50 to 63 texts, O 9 texts, W 4 texts, G 12 texts), so between groups they are comparable only roughly. The check with shuffled letters is not a machine and is missing from the table. Aid: disc (rings on a pivot), strip, table (folio), grille, prism.
 
@@ -2779,4 +2779,4 @@ Sorted by closeness to the manuscript: the column "in band" counts how many of t
 | F2 second against the fourth ring | rings of f57v | disc | | | | | 1.0 | | does not make sense | legibility |
 | F3 table of items | items of f57v | table | | | | | | | does not make sense | coverage |
 
-The table has 74 machines (P4 is the same as M7 A; the last seven were not measured on these measures). Two make sense as a description of a part of the text (P2 labels and seam, P6 word construction), two as a skeleton or a whole that remains undecided (O2, O10), the grille G1 as an idea and S1 as a machine that hides the order of speech, but has everything else from the tables of the manuscript and does not satisfy the seam (group h; the verdict "closest whole" in the table is from 3 Oct and after the [third review](../pozorovani/recenze_2026-10-06.md) does not hold); as a cipher that produces the whole manuscript none fits.
+The table has 74 machines (P4 is the same as M7 A; the last seven were not measured on these measures). Two make sense as a description of a part of the text (P2 labels and seam, P6 word construction), two as a skeleton or a whole that remains undecided (O2, O10), the grille G1 as an idea and S1 as a machine that hides the order of speech, but has everything else from the tables of the manuscript and does not satisfy the seam (group h; the verdict "closest whole" in the table is from 3 Oct and after the [third review](../../pozorovani/recenze_2026-10-06.md) does not hold); as a cipher that produces the whole manuscript none fits.

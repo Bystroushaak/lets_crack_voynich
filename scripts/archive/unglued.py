@@ -49,7 +49,7 @@ check       The function on texts where the boundaries are known. Truth 1: the m
 properties  The properties of the manuscript as written and cut (both forms): the 21 facts of scripts/facts.py with
             their values on the halves of B and on A, and the ranges of the sieve moved by the shift of the halves
             (shifted_facts); the rows of the table "what the text asks of the device" of
-            docs/hypotezy_agenti/mechanismus.md by hand 1 / 2 / 3 or A / B as each is kept in the project; the
+            docs/archiv/hypotezy_agenti/mechanismus.md by hand 1 / 2 / 3 or A / B as each is kept in the project; the
             gain of the next word with the cut-off pieces left out and with every word of a piece type left out.
             The null of every measure is the one of the function that takes it (named in the print).
 
@@ -441,7 +441,7 @@ def shown(value: float) -> str:
 
 def by_form(form: str) -> dict[str, str]:
     """
-    The rows of the table of docs/hypotezy_agenti/mechanismus.md, each by the function that made the number there.
+    The rows of the table of docs/archiv/hypotezy_agenti/mechanismus.md, each by the function that made the number there.
     """
     rng = random.Random(1)
     with read_as_manuscript(form):

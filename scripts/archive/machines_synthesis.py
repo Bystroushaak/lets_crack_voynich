@@ -1,5 +1,5 @@
 """
-Synthesis of the machines of docs/hypotezy_agenti/mechanismus.md (RemoteFox, 3 Oct 2026).
+Synthesis of the machines of docs/archiv/hypotezy_agenti/mechanismus.md (RemoteFox, 3 Oct 2026).
 
 All three machines share one sheet and one way of copying out:
 - the sheet: a table whose rows are the cores of the word (the front piece without its beginning) and whose

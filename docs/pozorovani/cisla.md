@@ -254,7 +254,7 @@ A dose in a recipe would stand in a fixed place (typically toward the end of an 
 
 ## The column on f49v and the circle on f57v: is it the same row?
 
-> !! **High priority.** The column on f49v and the ring on f57v are the only two places in the manuscript where a row of single marks stands in a fixed order, so they are the main candidates for a written-down setting of an aid (see `docs/hypotezy_agenti/mechanismus.md`, [link](../hypotezy_agenti/mechanismus.md)).
+> !! **High priority.** The column on f49v and the ring on f57v are the only two places in the manuscript where a row of single marks stands in a fixed order, so they are the main candidates for a written-down setting of an aid (see `docs/archiv/hypotezy_agenti/mechanismus.md`, [link](../archiv/hypotezy_agenti/mechanismus.md)).
 
 *An observation on scans, 2 Oct 2026. Scans `data/scans/f49v.jpg` (1500 × 1926) and `data/scans/f57v.jpg` (3028 × 3769), transcription `data/ZL3b-n.txt`. A script for the order: `scripts/archive/analysis/column_ring_order.py`, run from the project root `uv run python scripts/archive/analysis/column_ring_order.py`. A sign is 15 to 30 points on f49v, 40 to 80 points on f57v, so the circle is legible much better than the column.*
 

@@ -197,7 +197,7 @@ Undecided after the power test of brute force (I199): the wheel turned once per 
 
 **Machines before the wheel (3 to 6 Oct):** none of 68 produces the manuscript (`docs/distributed/korpusy/vysledky_stroju.md`); closest are Naibbe and the word lists S1 to S8, both without a seam and without words once. A cipher compared by the last sign: the seam arises only if the state changes the beginning of the word, not the whole word.
 
-Proposals from outside, Kralyk, 3 Oct (`docs/hypotezy_agenti/kralyk.md`):
+Proposals from outside, Kralyk, 3 Oct (`docs/archiv/hypotezy_agenti/kralyk.md`):
 
 - **A sparse cipher with a fixed spacing:** a chain from the beginning of a paragraph finds a planted one 14 of 14, the manuscript none of seven features; copying from the line upward 15 to 16 cells of 54 against 0 (`scripts/archive/analysis/kralyk_tests.py`). A skip by whole word remains open.
 - **Naibbe with a choice copied from neighbors:** it hits the word linkage, the cores (47 %) and the vocabulary (3,203), not the seam (0.005 against 0.245) nor words once (41 % against 65 %). The manuscript read by Greshko's tables +0.012 bits, a real cipher +0.588 (`scripts/archive/analysis/naibbe_tests.py`).

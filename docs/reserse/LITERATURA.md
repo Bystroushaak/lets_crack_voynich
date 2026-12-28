@@ -234,8 +234,8 @@ No one of the readings below was accepted by the scholarly community. For each i
 
 ## Period ciphers and scripts (context that the project cites)
 
-- **Meister 1902.** Die Anfänge der modernen diplomatischen Geheimschrift. Paderborn: Italian ciphers of the 15th century with null signs and homophones. (verified in the bibliography of voynich.nu; cited in `docs/hypotezy_agenti/historik.md`)
-- **Tranchedino (ed. 1970).** Diplomatische Geheimschriften: Codex Vindobonensis 2398. Ed. W. Höflechner, Codices Selecti XXII, Graz: a collection of Milanese cipher keys from the years about 1450–1496. (verified in the bibliography of voynich.nu; cited in `docs/hypotezy_agenti/historik.md`)
+- **Meister 1902.** Die Anfänge der modernen diplomatischen Geheimschrift. Paderborn: Italian ciphers of the 15th century with null signs and homophones. (verified in the bibliography of voynich.nu; cited in `docs/archiv/hypotezy_agenti/historik.md`)
+- **Tranchedino (ed. 1970).** Diplomatische Geheimschriften: Codex Vindobonensis 2398. Ed. W. Höflechner, Codices Selecti XXII, Graz: a collection of Milanese cipher keys from the years about 1450–1496. (verified in the bibliography of voynich.nu; cited in `docs/archiv/hypotezy_agenti/historik.md`)
 - **King 2001.** The Ciphers of the Monks: A Forgotten Number-Notation of the Middle Ages. Stuttgart: Cistercian numerals; according to Zandbergen also an astrolabe from Picardy with similar month names. (verified in the bibliography of voynich.nu; in the project's survey [V] only a citation)
 
 Works on Romance dialects (Repetti 2012, Cossu 2019, Angelini 2020 and others) are not about the manuscript; their list is in `docs/reserse/dialect_survey.md`.

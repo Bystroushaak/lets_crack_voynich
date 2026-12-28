@@ -42,7 +42,7 @@ Scripts and printouts: `scripts/archive/analysis/naibbe_tests.py`, `data/results
 
 ## What the rest of the document is about
 
-An analysis of two experiment proposals that kralyk sent on 3 Oct 2026 ([mdshare](https://www.mdshare.online/s/z6lo7LTivyDL9mWMntUmk); the verbatim text is in `docs/hypotezy_agenti/kralyk_naibbe_c.md` and `docs/hypotezy_agenti/kralyk_pevny_odstup.md`), against what the project has measured; the yardstick is `SIFRA.md`.
+An analysis of two experiment proposals that kralyk sent on 3 Oct 2026 ([mdshare](https://www.mdshare.online/s/z6lo7LTivyDL9mWMntUmk); the verbatim text is in `docs/archiv/hypotezy_agenti/kralyk_naibbe_c.md` and `docs/archiv/hypotezy_agenti/kralyk_pevny_odstup.md`), against what the project has measured; the yardstick is `SIFRA.md`.
 
 Both texts are experiment proposals with the status "experiment design, not yet implemented", not results. Kralyk's reasoning behind them (from IRC): a cipher cannot work word by word, because it would not hide the predictability of the words or syllables in sequence; it either mixes the order over a whole block, or it is heavily verbose. That gives two hypotheses: a dense verbose cipher of the Naibbe type, where the scribe copies the free choices from neighbours, and a sparse cipher, where one word in six to eleven is a signal word and the rest is filler.
 
@@ -76,7 +76,7 @@ The whole words in the tables are ordered: the letter gives the back part of the
 
 ## Hypothesis 1: Naibbe, where the scribe copies the choice of table from neighbours (Naibbe-C)
 
-Source: `docs/hypotezy_agenti/kralyk_naibbe_c.md`.
+Source: `docs/archiv/hypotezy_agenti/kralyk_naibbe_c.md`.
 
 ### What it proposes
 
@@ -243,7 +243,7 @@ The decomposition returns the letters and the tables without error (for words wi
 
 ## Hypothesis 2: a sparse cipher with a fixed offset
 
-Source: `docs/hypotezy_agenti/kralyk_pevny_odstup.md`.
+Source: `docs/archiv/hypotezy_agenti/kralyk_pevny_odstup.md`.
 
 ### What it proposes
 

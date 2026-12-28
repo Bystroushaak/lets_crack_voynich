@@ -42,7 +42,7 @@ Struck out against the text as it is written; after the splitting of merged word
 - **Key or disc per line, page, sheet for endings and cores** ✖ (H17): only the count of strokes `ain`/`aiin` changes. It does not see a key over whole words and the wheel per sheet. **Wheel per word / per line** ✖ only when it drives at least half of the words / the first word of the line (`docs/pozorovani/periody_kol.md`).
 - **Wheel with a hidden position** ✖ (F22); **signs of the row as letters with filler** ✖ (I35); **the message is carried by one piece of the word** ✖ for hands 2 and 3 (F24).
 - **Cipher in speech order (M6)** ✖: linkage 0.07 to 0.94, manuscript 0.005 (C13). **State after every word** ✖: trace 0.2 against 0.03 to 0.08, or cores 9 to 34 % against 45 to 53 %. **Discs of seventeen (M7)** ✖: they can make 867 words, the manuscript 3,290.
-- **Naibbe with Greshko's tables** ✖ for them: seam 0.005 against 0.245, words occurring once 41 % instead of 65 % (`docs/hypotezy_agenti/kralyk.md`).
+- **Naibbe with Greshko's tables** ✖ for them: seam 0.005 against 0.245, words occurring once 41 % instead of 65 % (`docs/archiv/hypotezy_agenti/kralyk.md`).
 - **Sparse message in filler** ✖ (B9, G9, F19, F13): code in bits, stream of endings (0.03 bits), word as a number, rare words.
 - **Verse, list, table** ✖ (E6, F11, F15); **copying with variation, grids** ✖ (F6, F8, D13, F21); **invented words** ✖ (C9); **without vowels** (F1, N10); **language with suffixes** (F1, N3); **multiple spellings of a word** (F12).
 - **Labels as numbers, names, names of things** ✖ (I18, I20, P15, P16, I3, I16, E9): names in 11 languages read 4 to 7 out of 380; the same words stand at different things (I28); a conversion rule between pages was not found (I29).
@@ -86,7 +86,7 @@ Struck out against the text as it is written; after the splitting of merged word
 ○ The same thing comes out differently depending on the place (55 of 85 label words at several kinds of things, I28); tables by sheets or rotating circles fit. The labels themselves do not prove a state: the manuscript is closest to a machine without a state, state per page and choice per occurrence refuted, state reset on the line they cannot refute (I161).
 ![f57v: concentric circles with signs and four figures in the middle](images/cisla/f57v_kruhy.jpg)
 
-Machines (`docs/hypotezy_agenti/mechanismus.md`; 74, none produces the whole manuscript):
+Machines (`docs/archiv/hypotezy_agenti/mechanismus.md`; 74, none produces the whole manuscript):
 
 - **Economical ciphers** (`scripts/archive/cipher_family.py`): in speech order linkage 0.07 to 0.64 bits; a state after the word leaves a trace or levels the cores. The manuscript has uneven cores and no order at the same time.
 - **Two discs of seventeen (M7)**: linkage 0.003, cores 51 %, but words occurring once 2 % against 65 %. The vocabulary would be given by a word of the text as a unit (3,425 words, 57 %); W1 to W8 fail on word length or cores (23 %).

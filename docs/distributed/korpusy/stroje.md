@@ -1,6 +1,6 @@
 # Machines: how they are tried against the tables
 
-One of the text sources in the [measurement system](../system.md). A machine is anything that can write a text similar to the manuscript: discs, grilles, a sheet with a word list, a cipher over a real text, a manual for the scribe. They are described in [`docs/hypotezy_agenti/mechanismus.md`](../../hypotezy_agenti/mechanismus.md).
+One of the text sources in the [measurement system](../system.md). A machine is anything that can write a text similar to the manuscript: discs, grilles, a sheet with a word list, a cipher over a real text, a manual for the scribe. They are described in [`docs/archiv/hypotezy_agenti/mechanismus.md`](../../archiv/hypotezy_agenti/mechanismus.md).
 
 ## Procedure
 
@@ -30,7 +30,7 @@ For each measure the table has a range for language B and for language A.
 - **Where the range comes from:** from the lowest to the highest value of the language and its two halves, widened on both sides by their spread, by at least 5 % of the value. It says how much two pieces of the same manuscript differ.
 - **What is counted:** how many of the 36 measures the machine has in the range of B and which are outside. Two measures have no range: the word count and the share of words known from B.
 - **What "fits" means on this scale:** three references, the results page gives them at the top for each corpus. (1) A homogeneous sample of the same text, every second page of B: 36 of 36 against the ranges from the table, 30 to 35 against the range from the other pages only. (2) Another part of the manuscript, a half of B against the range from the other half: 21 to 28; the halves follow one another and differ in hand and section. (3) Language A against the range of B: 17 to 24. A machine with 25 measures is thus as close as another part of the manuscript, not as a sample of the same text (the [review](../../pozorovani/recenze_2026-10-05_b.md) measured reference 2).
-- **Order of machines:** by the number of measures in range. The results are in the [machine results](vysledky_stroju.md) (822 runs: 66 machines, two forms of the Naibbe cipher, the scribe's manual and four controls; the overview of machines in `docs/hypotezy_agenti/mechanismus.md` has 74 rows, seven of them were not measured this way and one is there twice).
+- **Order of machines:** by the number of measures in range. The results are in the [machine results](vysledky_stroju.md) (822 runs: 66 machines, two forms of the Naibbe cipher, the scribe's manual and four controls; the overview of machines in `docs/archiv/hypotezy_agenti/mechanismus.md` has 74 rows, seven of them were not measured this way and one is there twice).
 
 ## What is stored for a run
 

@@ -85,7 +85,7 @@ FOLDER_TITLES = {
     "docs": "Background",
     "docs/pozorovani": "Observations",
     "docs/gramatika": "Grammar",
-    "docs/hypotezy_agenti": "Hypotheses of the agents",
+    "docs/archiv/hypotezy_agenti": "Hypotheses of the agents",
     "docs/reserse": "Research notes",
     "docs/popisky": "Labels",
     "docs/clanky": "Article ideas",
@@ -122,6 +122,13 @@ REDIRECTS = {
     "docs/POKUSY.md": "docs/EXPERIMENTS.md",
     "TODO.md": "docs/STATUS.md",
     "docs/smer.md": "docs/STATUS.md",
+    "docs/hypotezy_agenti/historik.md": "docs/archiv/hypotezy_agenti/historik.md",
+    "docs/hypotezy_agenti/koder.md": "docs/archiv/hypotezy_agenti/koder.md",
+    "docs/hypotezy_agenti/kralyk.md": "docs/archiv/hypotezy_agenti/kralyk.md",
+    "docs/hypotezy_agenti/kralyk_naibbe_c.md": "docs/archiv/hypotezy_agenti/kralyk_naibbe_c.md",
+    "docs/hypotezy_agenti/kralyk_pevny_odstup.md": "docs/archiv/hypotezy_agenti/kralyk_pevny_odstup.md",
+    "docs/hypotezy_agenti/mechanismus.md": "docs/archiv/hypotezy_agenti/mechanismus.md",
+    "docs/hypotezy_agenti/typolog.md": "docs/archiv/hypotezy_agenti/typolog.md",
 }
 PINNED_DOCUMENTS = [
     "INTRO.md",
@@ -176,10 +183,10 @@ HOME_CARDS = [
 
 FACTS_SOURCE = "docs/FACTS.md"
 FACTS_REGISTER = "docs/fakta/fakta.toml"
-MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
+MACHINES_SOURCE = "docs/archiv/hypotezy_agenti/mechanismus.md"
 UNLINKED_SOURCES = (
-    "docs/hypotezy_agenti/kralyk_naibbe_c.md",
-    "docs/hypotezy_agenti/kralyk_pevny_odstup.md",
+    "docs/archiv/hypotezy_agenti/kralyk_naibbe_c.md",
+    "docs/archiv/hypotezy_agenti/kralyk_pevny_odstup.md",
 )
 # Documents where A1, M11 or T5 are the codes of the project. Elsewhere (surveys, grammars by hand, proposals
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
@@ -204,8 +211,8 @@ CODED_SOURCES = (
     "docs/archiv/EXPERIMENTY_do_2026-10-29.md",
     "MANUSCRIPT.md",
     "docs/FACTS.md",
-    "docs/hypotezy_agenti/mechanismus.md",
-    "docs/hypotezy_agenti/kralyk.md",
+    "docs/archiv/hypotezy_agenti/mechanismus.md",
+    "docs/archiv/hypotezy_agenti/kralyk.md",
     "docs/gramatika/SYNTEZA.md",
     "docs/clanky/NAMETY.md",
     "docs/pozorovani/dluzne_testy.md",

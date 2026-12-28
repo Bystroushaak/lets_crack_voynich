@@ -148,7 +148,7 @@ Kořen jsou čtecí kapitoly pro RemoteFox (čte je přes prezentaci), `docs/` p
 | `remotefox_analyza_kola_pokusy.md` | **zápisy všech pokusů o kole f57v, sloupcích značek na f49v a f66r a testů teorie kola**, deník a podklady (do 12. 10. 2026 spis `ZNACKY.md`, ten už neexistuje; nepíšou se do `EXPERIMENTY.md`, tam je jen seznam s odkazy). Přehled „Co je změřeno“, stažená čtení a „Co by teorii kola rozhodlo“ jsou na konci `remotefox_analyza_kola.md` | každý pokus nebo stroj, který se týká f57v, f49v, f66r nebo teorie kola; nový zápis do deníku |
 | `docs/FACTS.md` | **tabulky měření s kódy řádků** (písmeno oddílu + číslo: A1, D18, H17, P43). Oddíly A–I měření, J vnější fakta, K metody, které nerozlišují (nepoužívat jako důkaz), L šifry a generátory, M síto, O co je známé z literatury, P čtení očima a pravidla, **N stažené závěry: nevracet se k nim** | čísla, kontrola, skript; žádný výklad |
 | `docs/log.md` | 437 kB, vyprávění po nocích + záznamy měření; **nečíst celý**, grepovat. Kde se liší od FAKTA, platí FAKTA | |
-| `docs/hypotezy_agenti/` | návrhy a stroje. `mechanismus.md` = přehled 74 strojů (jednou cestou měření prošlo 66 strojů, dvě podoby Naibbe, návod a čtyři kontroly) s nákresem, měřením, verdiktem, testy T1–T7 a souhrnnou tabulkou na konci; `kralyk_*.md` = kralykovy návrhy doslova; `historik.md`, `koder.md`, `typolog.md` | |
+| `docs/archiv/hypotezy_agenti/` | návrhy a stroje. `mechanismus.md` = přehled 74 strojů (jednou cestou měření prošlo 66 strojů, dvě podoby Naibbe, návod a čtyři kontroly) s nákresem, měřením, verdiktem, testy T1–T7 a souhrnnou tabulkou na konci; `kralyk_*.md` = kralykovy návrhy doslova; `historik.md`, `koder.md`, `typolog.md` | |
 | `docs/pozorovani/` | čtení očima a měření jednotlivých věcí (`rada_znacek.md`, `f57v_kotouc.md`, `krouzky.md`, `periody_kol.md`, `cast_1..7.md`, `SOUHRN.md`) | pozorování, ne závěry |
 | `docs/gramatika/` | pokus o gramatiku, `navod_pisare.md` (generátor `gen_e`), `PARALELY.md` | |
 | `docs/reserse/` | literatura; `docs/popisky/` generované stránky popisků; `docs/clanky/NAMETY.md` | |
@@ -381,7 +381,7 @@ Jak se píše v dokumentech (česky; ve skriptech anglicky: seam, core, ending, 
 - **RemoteFox**: zadává, klade námitky, čte přes prezentaci `index.html` (ne markdown).
   Otázky a nápady se v dokumentech připisují jménem („Otázka RemoteFox“).
 - **kralyk**: kolega, posílá hypotézy (strom slovníku, Naibbe, pevný odstup). Jeho návrhy
-  doslova v `docs/hypotezy_agenti/kralyk*.md`, rozbor proti měřením vedle nich.
+  doslova v `docs/archiv/hypotezy_agenti/kralyk*.md`, rozbor proti měřením vedle nich.
 - **Bherzet**: nápad jít pod přepis na obrázky znaků (`scripts/glyphs/`,
   `docs/reserse/glyph_results.md`) a „T“ jako znak slitý ze dvou písmen.
 

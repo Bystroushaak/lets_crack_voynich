@@ -4,7 +4,7 @@
 as_of = 2026-12-19
 facts = "docs/fakta/fakta.toml"
 theories = "docs/teorie/teorie.toml"
-proposals = "docs/hypotezy_agenti/mechanismus.md"
+proposals = "docs/archiv/hypotezy_agenti/mechanismus.md"
 results = "data/results/README.md"
 pool_registry = "docs/distributed/rodiny/rodiny.toml"
 pool_receipts = "remotefox/astra/pool.tsv"
