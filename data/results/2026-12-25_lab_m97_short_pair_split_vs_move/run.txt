@@ -1,0 +1,48 @@
+====================================================================================================================
+M97 (Task 24): 100%-RT DISSECTION OF UNIVERSAL `Lag+1 SHORT(<=3) -> SHORT(<=3)` (SPLIT WORD vs SHORT MOVE PAIR)
+====================================================================================================================
+  [RT OK] PLANT_SPLIT_WORD : 100.0% RT (367 split words injected)
+  [RT OK] PLANT_SHORT_PAIR : 100.0% RT (294 independent short pairs injected)
+
+--- 1. Blind EVEN Currier B (ZL + IT) vs 100%-RT Controls (`PLANT_SPLIT_WORD` vs `PLANT_SHORT_PAIR` vs `M66`) ---
+Corpus             N_SS |    Len_ex(p)    S->S_ex(p) | JoinV2%     exAB(p)    exSym(p) |  PME%     exAB(p) |  AA%
+-----------------------------------------------------------------------------------------------------------------
+M66_0PT_EVEN        173 | +0.0227( 3) +1.13pp(20) |   11.0%  -2.2p(93)  -2.2p(87) |  3.5%  -2.9p(100) |  0.6
+PLANT_SPLIT_WORD    586 | +0.0756( 0) +7.32pp( 0) |   56.0% +24.4p( 0) +38.5p( 0) | 50.0%  +9.9p( 0) |  0.3
+PLANT_SHORT_PAIR    447 | +0.0825( 0) +8.28pp( 0) |   16.3%  -0.6p(74)  -0.9p(76) |  8.5%  -0.3p(73) |  3.6
+CURRIER_B_ZL_EV     203 | +0.0791( 0) +5.73pp( 0) |   35.0% +11.6p( 0) +12.1p( 0) | 12.3%  +1.4p(12) |  6.9
+CURRIER_B_IT_EV     158 | +0.0791( 0) +6.49pp( 0) |   34.2%  +6.9p( 1)  +8.5p( 0) |  7.0%  +0.6p(34) | 10.1
+
+--- 2. Ablation: Merge ONLY Attested `a+b in ODD>=2` Short Pairs -> Does `C3_WordLen` / `S->S` Vanish? ---
+  PLANT_SPLIT_WORD  : merged=321/586 SS pairs | Len_ex: +0.0756 -> +0.0172 (p=10/100) | S->S_ex: +7.32pp -> +1.18pp (p=12/100)
+  PLANT_SHORT_PAIR  : merged= 69/447 SS pairs | Len_ex: +0.0825 -> +0.0614 (p= 0/100) | S->S_ex: +8.28pp -> +6.66pp (p= 0/100)
+  CURRIER_B_ZL_EV   : merged= 67/203 SS pairs | Len_ex: +0.0791 -> +0.0552 (p= 0/100) | S->S_ex: +5.73pp -> +1.51pp (p= 8/100)
+  CURRIER_B_IT_EV   : merged= 51/158 SS pairs | Len_ex: +0.0791 -> +0.0576 (p= 0/100) | S->S_ex: +6.49pp -> +3.23pp (p= 0/100)
+
+--- 3. Cross-Hand Check (H1 Currier A, H2 Bio/Herbal B, H3 Stars B — Blind EVEN Split, ZL + IT) ---
+Corpus             N_SS |    Len_ex(p)    S->S_ex(p) | JoinV2%     exAB(p)    exSym(p) |  PME%     exAB(p) |  AA%
+-----------------------------------------------------------------------------------------------------------------
+H1 (ZL) EVEN         97 | +0.0797( 0) +2.88pp( 5) |   29.9% +13.7p( 0) +14.7p( 0) | 36.1%  +6.7p( 0) |  1.0
+H2 (ZL) EVEN        131 | +0.1119( 0) +8.57pp( 0) |   32.8% +12.1p( 0) +14.6p( 0) | 19.1%  +1.1p(30) |  8.4
+H3 (ZL) EVEN         94 | +0.0904( 0) +8.40pp( 0) |   30.9% +10.8p( 0) +11.8p( 1) | 12.8%  +3.2p( 2) |  5.3
+H1 (IT) EVEN         59 | +0.0655( 1) +1.40pp(26) |   27.1% +11.4p( 0) +12.5p( 0) | 27.1%  +5.4p( 7) |  1.7
+H2 (IT) EVEN         96 | +0.0913( 0) +7.30pp( 0) |   21.9%  +1.1p(46)  +2.8p(25) |  7.3%  +0.6p(53) | 10.4
+H3 (IT) EVEN         64 | +0.0857( 0) +7.61pp( 0) |   23.4%  +3.9p(22)  +4.4p(16) |  4.7%  +0.8p(53) |  9.4
+
+  [CURRIER_B_ZL_EV] n_SS=203 | Attested(a+b in ODD>=2): 71 (35.0%) | Unattested: 132 (65.0%)
+    Top attested joins  : or+al->oral(3), l+s->ls(3), ar+al->aral(3), al+s->als(3), y+kar->ykar(2), s+or->sor(2), r+ar->rar(2), r+al->ral(2), r+ain->rain(2), or+or->oror(2), or+air->orair(2), ol+dar->oldar(2)
+    Top unattested pairs: qol qol(4), dar ol(4), chl l(4), al ar(4), sar al(2), or ar(2), lr al(2), dol ol(2), dar ar(2), al r(2), yky ols(1), ykl al(1)
+    Top left  tokens: al(20), or(13), ol(12), ar(11), dar(10), qol(10), ain(9), r(8), dal(8), y(7)
+    Top right tokens: ol(26), ar(21), al(17), or(13), ain(10), r(8), s(8), kar(7), qol(7), l(7)
+
+  [CURRIER_B_IT_EV] n_SS=158 | Attested(a+b in ODD>=2): 54 (34.2%) | Unattested: 104 (65.8%)
+    Top attested joins  : ar+ar->arar(5), ar+al->aral(5), or+ar->orar(3), tar+ar->tarar(2), r+ain->rain(2), ol+or->olor(2), dal+or->dalor(2), dal+ol->dalol(2), ar+y->ary(2), y+kar->ykar(1), she+ody->sheody(1), sar+ol->sarol(1)
+    Top unattested pairs: qol qol(4), dar ol(4), sar al(2), rar ain(2), dar ar(2), ar ain(2), al or(2), al al(2), y qol(1), y ol(1), tor or(1), tol tal(1)
+    Top left  tokens: ol(17), ar(17), dar(10), or(10), al(9), dal(9), qol(8), dol(6), ain(6), r(5)
+    Top right tokens: ol(22), al(19), ar(16), or(13), ain(10), r(8), qol(7), kar(5), y(4), dar(4)
+
+--- 4. Owner-Verified Scans (`f66r_clean.txt` & `f85r1_clean.txt`, ZERO transcription ambiguity) ---
+  f66r  : SHORT(<=3)= 14, SHORT->SHORT= 4 (28.6%) | AttestedJoin=0/4 ( 0.0%), PME_Valid=0/4
+    Pairs: f66r.57:yko+das(no), f66r.64:l+lor(no), f66r.68:dal+dol(no), f66r.69:oky+ol(no)
+  f85r1 : SHORT(<=3)= 21, SHORT->SHORT= 4 (19.0%) | AttestedJoin=1/4 (25.0%), PME_Valid=1/4
+    Pairs: f85r1.14:dar+al(no), f85r1.15:al+dl(no), f85r1.26:dar+s(no), f85r1.26:s+ain(OK)

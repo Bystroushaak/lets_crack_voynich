@@ -1,0 +1,74 @@
+====================================================================================================================
+M99 (Task 25): FORENSIC AUDIT OF POST-HOC `A B A` WHOLE-WORD RETURN (`front_on_return`, ZL + IT)
+====================================================================================================================
+  [RT OK] ByEarlier codec 100.0% RT across 2478 (ZL) / 2466 (IT) lines (lags 1..4)
+  [RT OK] PLANT_ABA_25: 100.0% RT (63 lag-2 copies planted over dealt seam)
+
+--- 1. Confounder Ladder on Lag 2 (`N1_Fol_Ch` -> `N2_Fol_Ch+B` -> `N3a_Par_Ch` -> `N3_Par_Ch+B`, 200x) ---
+Corpus           N  Hit |         N1_Fol_Ch |       N2_Fol_Ch+B |        N3a_Par_Ch |       N3_Par_Ch+B
+-------------------------------------------------------------------------------------------------------
+PLANT_ABA_25   294  188 | +23.3 z=+4.1( 0) | +17.7 z=+3.5( 0) | +14.6 z=+3.3( 0) | +10.5 z=+2.5( 0)
+CURRIER_B_ZL   294  176 | +20.4 z=+3.3( 0) | +18.2 z=+3.3( 0) |  +9.5 z=+2.0( 6) |  +4.8 z=+1.2(30)
+CURRIER_B_IT   278  161 | +21.8 z=+3.9( 0) | +17.8 z=+3.0( 0) |  +9.6 z=+2.3( 0) |  +6.0 z=+1.5(17)
+
+--- 2. Specificity Control: `DIFF_BODY` pairs (`body_i != body_{i+lag}`) — Does Paragraph Prefix Weather Explain It? ---
+Corpus / Null          |     Lag+1 (z, p) |     Lag+2 (z, p) |     Lag+3 (z, p) |     Lag+4 (z, p)
+--------------------------------------------------------------------------------------------------
+CURRIER_B_ZL N2_Fol    | z=+2.6 (  1/100) | z=+2.3 (  3/100) | z=+0.8 ( 29/100) | z=+2.2 (  2/100)
+CURRIER_B_ZL N3_Par    | z=+1.4 (  7/100) | z=+1.4 (  6/100) | z=-0.9 ( 85/100) | z=+1.5 (  9/100)
+CURRIER_B_IT N2_Fol    | z=+2.1 (  0/100) | z=+1.6 (  4/100) | z=+1.2 ( 13/100) | z=+2.1 (  3/100)
+CURRIER_B_IT N3_Par    | z=+0.3 ( 40/100) | z=+0.3 ( 42/100) | z=-0.7 ( 77/100) | z=+0.9 ( 21/100)
+
+--- 3. Vocabulary Concentration at Lag+2 (`N2_Fol_Ch+B` & `N3_Par_Ch+B`, 200x perm) ---
+  [ZL] Top-5 bodies: ['chedy', 'kaiin', 'kain', 'keedy', 'keey'] | Top-10: ['chedy', 'chey', 'kaiin', 'kain', 'kar', 'kedy', 'keedy', 'keey', 'ol', 'shedy']
+    ALL_BODIES       (n=294, h=176) | N2_Fol: +17.4 z=+3.4 (  0/200) | N3_Par:  +4.4 z=+1.1 ( 34/200)
+    TOP5_ONLY        (n=102, h= 53) | N2_Fol: +12.0 z=+3.1 (  0/200) | N3_Par:  +2.9 z=+1.2 ( 35/200)
+    EXCL_TOP5        (n=192, h=123) | N2_Fol:  +5.1 z=+1.3 ( 21/200) | N3_Par:  +2.5 z=+0.8 ( 51/200)
+    EXCL_TOP10       (n=112, h= 76) | N2_Fol:  +2.0 z=+0.9 ( 51/200) | N3_Par:  +1.4 z=+0.7 ( 65/200)
+    LONG_LEN>=4      (n=244, h=134) | N2_Fol: +17.6 z=+3.5 (  0/200) | N3_Par:  +5.3 z=+1.5 ( 14/200)
+    NON_EMPTY_FRONT  (n=188, h= 70) | N2_Fol:  +4.7 z=+0.9 ( 41/200) | N3_Par:  -1.6 z=-0.5 (145/200)
+  [IT] Top-5 bodies: ['chedy', 'kaiin', 'kain', 'kedy', 'keedy'] | Top-10: ['chedy', 'chey', 'kaiin', 'kain', 'kar', 'kedy', 'keedy', 'keey', 'ol', 'shedy']
+    ALL_BODIES       (n=278, h=161) | N2_Fol: +18.3 z=+3.1 (  0/200) | N3_Par:  +5.2 z=+1.3 ( 23/200)
+    TOP5_ONLY        (n=114, h= 53) | N2_Fol:  +9.3 z=+2.3 (  5/200) | N3_Par:  +3.3 z=+1.1 ( 33/200)
+    EXCL_TOP5        (n=164, h=108) | N2_Fol:  +9.5 z=+2.8 (  2/200) | N3_Par:  +2.4 z=+0.9 ( 48/200)
+    EXCL_TOP10       (n=100, h= 62) | N2_Fol:  +3.5 z=+1.4 ( 23/200) | N3_Par:  +1.7 z=+0.9 ( 46/200)
+    LONG_LEN>=4      (n=246, h=135) | N2_Fol: +18.8 z=+3.3 (  1/200) | N3_Par:  +5.4 z=+1.2 ( 29/200)
+    NON_EMPTY_FRONT  (n=187, h= 70) | N2_Fol:  +4.6 z=+0.8 ( 45/200) | N3_Par:  -0.9 z=-0.3 (126/200)
+
+--- 4. Cross-Hand Audit at Lag+2 (`H1, H2, H3, H5`, `ZL` + `IT`, `N2_Fol_Ch+B` & `N3_Par_Ch+B`, 200x) ---
+  H1 (ZL) (n= 89, h= 69) | N2_Fol:  -0.8 z=-0.7 (170/200) | N3_Par:  -1.1 z=-1.1 (189/200)
+  H2 (ZL) (n=168, h=104) | N2_Fol:  +7.5 z=+2.0 (  6/200) | N3_Par:  +3.6 z=+1.1 ( 39/200)
+  H3 (ZL) (n=117, h= 65) | N2_Fol:  +6.0 z=+1.7 ( 11/200) | N3_Par:  -0.1 z=-0.1 (116/200)
+  H5 (ZL) (n= 14, h=  6) | N2_Fol:  +0.9 z=+1.0 ( 64/200) | N3_Par:  +0.4 z=+0.5 (112/200)
+  H1 (IT) (n= 86, h= 66) | N2_Fol:  -0.3 z=-0.3 (157/200) | N3_Par:  -0.6 z=-0.7 (180/200)
+  H2 (IT) (n=156, h= 96) | N2_Fol:  +9.3 z=+2.4 (  1/200) | N3_Par:  +4.4 z=+1.3 ( 24/200)
+  H3 (IT) (n=116, h= 62) | N2_Fol:  +6.3 z=+1.6 ( 14/200) | N3_Par:  +0.2 z=+0.1 (100/200)
+  H5 (IT) (n= 10, h=  2) | N2_Fol:  -0.2 z=-0.2 (145/200) | N3_Par:  -0.1 z=-0.1 (156/200)
+
+  [CURRIER_B_ZL] Lag-2 same-body pairs on VARIABLE-FRONT bodies (n_same=119, n_diff=115):
+    Top whole-word A B A repeats: chedy(16), shedy(14), qokedy(11), qokeey(9), shey(8), qokain(7), chey(5), qokeedy(5), okaiin(4), okar(3), otedy(3), sheedy(2)
+    Sample triples (A | B | A):
+      f26r   p00.L03[2]: ytedy      | qokedy     | ytedy        (front='y', body='tedy')
+      f39v   p01.L05[4]: okar       | am         | okar         (front='o', body='kar')
+      f40r   p01.L01[5]: okaiin     | okaiin     | okaiin       (front='o', body='kaiin')
+      f41r   p00.L02[2]: qokedy     | ychdykchdy | qokedy       (front='qo', body='kedy')
+      f41r   p00.L04[4]: dchedy     | keedy      | dchedy       (front='d', body='chedy')
+      f41r   p01.L01[6]: qokedy     | chedy      | qokedy       (front='qo', body='kedy')
+      f66r   p02.L02[1]: shedy      | okar       | shedy        (front='', body='shedy')
+      f75r   p00.L03[6]: shey       | ok         | shey         (front='', body='shey')
+      f75r   p00.L12[2]: qokedy     | qokedy     | qokedy       (front='qo', body='kedy')
+      f75r   p00.L12[3]: qokedy     | qokedy     | qokedy       (front='qo', body='kedy')
+
+  [CURRIER_B_IT] Lag-2 same-body pairs on VARIABLE-FRONT bodies (n_same=119, n_diff=111):
+    Top whole-word A B A repeats: chedy(16), shedy(14), qokedy(10), qokain(9), shey(7), chey(7), qokeey(7), okaiin(5), qokeedy(4), okar(3), otedy(3), sheedy(2)
+    Sample triples (A | B | A):
+      f26r   p00.L03[2]: ytedy      | qokedy     | ytedy        (front='y', body='tedy')
+      f39v   p01.L05[4]: okar       | am         | okar         (front='o', body='kar')
+      f40r   p01.L01[5]: okaiin     | okaiin     | okaiin       (front='o', body='kaiin')
+      f41r   p00.L04[4]: dchedy     | tchdy      | dchedy       (front='d', body='chedy')
+      f41r   p01.L01[6]: qokedy     | chedy      | qokedy       (front='qo', body='kedy')
+      f75r   p00.L03[6]: shey       | or         | shey         (front='', body='shey')
+      f75r   p00.L12[2]: qokedy     | qokedy     | qokedy       (front='qo', body='kedy')
+      f75r   p00.L12[3]: qokedy     | qokedy     | qokedy       (front='qo', body='kedy')
+      f75r   p00.L13[6]: qokain     | chckhy     | qokain       (front='qo', body='kain')
+      f75r   p00.L18[2]: shey       | qoky       | shey         (front='', body='shey')
