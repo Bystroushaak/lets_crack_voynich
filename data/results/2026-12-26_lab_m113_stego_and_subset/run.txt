@@ -1,0 +1,63 @@
+==============================================================================================================================
+M113: LOW-RATE STEGO CHANNELS (`<= 2 b/w`) & SUBSET-CARRIER CIPHERS (REST = FILLER) ACROSS `LAT`/`ITA`/`GER` (`ZL`+`IT`)
+==============================================================================================================================
+
+--- PART A: Low-Rate Stego Channels Inside Free Choices (`STEGO_A4x4`, `STEGO_Y4x4`, `STEGO_KT16`, 16-letter) ---
+
+  [STEGO_A4x4] n_ODD=1783, n_EVEN=1606 | PLANT LAT: match=16/16, H_tr=3.231, H_ev=3.378 vs rnd_key=6.320 (gain=-2.942)
+    ZL LAT (best ph=0) | H_tr=5.351 H_ev=5.907 | vs rnd_key=6.382 (-0.475) | vs emp_B=4.373 (+1.534)
+    ZL ITA (best ph=0) | H_tr=5.747 H_ev=6.187 | vs rnd_key=6.880 (-0.693) | vs emp_B=4.373 (+1.814)
+    ZL GER (best ph=1) | H_tr=5.074 H_ev=5.428 | vs rnd_key=5.888 (-0.460) | vs emp_B=4.329 (+1.099)
+    IT LAT (best ph=1) | H_tr=5.435 H_ev=5.817 | vs rnd_key=6.338 (-0.521) | vs emp_B=4.428 (+1.389)
+    IT ITA (best ph=1) | H_tr=5.795 H_ev=6.240 | vs rnd_key=6.833 (-0.593) | vs emp_B=4.428 (+1.812)
+    IT GER (best ph=0) | H_tr=5.083 H_ev=5.503 | vs rnd_key=5.924 (-0.421) | vs emp_B=4.321 (+1.183)
+
+  [STEGO_Y4x4] n_ODD=2761, n_EVEN=2277 | PLANT LAT: match=16/16, H_tr=3.215, H_ev=3.223 vs rnd_key=6.475 (gain=-3.251)
+    ZL LAT (best ph=1) | H_tr=5.259 H_ev=5.438 | vs rnd_key=6.508 (-1.070) | vs emp_B=4.059 (+1.380)
+    ZL ITA (best ph=1) | H_tr=5.563 H_ev=5.721 | vs rnd_key=7.083 (-1.362) | vs emp_B=4.059 (+1.662)
+    ZL GER (best ph=1) | H_tr=4.954 H_ev=5.018 | vs rnd_key=5.961 (-0.943) | vs emp_B=4.059 (+0.959)
+    IT LAT (best ph=1) | H_tr=5.277 H_ev=5.431 | vs rnd_key=6.502 (-1.071) | vs emp_B=4.052 (+1.379)
+    IT ITA (best ph=1) | H_tr=5.537 H_ev=5.521 | vs rnd_key=7.095 (-1.574) | vs emp_B=4.052 (+1.468)
+    IT GER (best ph=0) | H_tr=4.959 H_ev=5.156 | vs rnd_key=5.976 (-0.819) | vs emp_B=4.139 (+1.017)
+
+  [STEGO_KT16] n_ODD=1169, n_EVEN=1023 | PLANT LAT: match=16/16, H_tr=3.225, H_ev=3.366 vs rnd_key=6.136 (gain=-2.770)
+    ZL LAT (best ph=2) | H_tr=4.764 H_ev=5.158 | vs rnd_key=6.290 (-1.131) | vs emp_B=4.030 (+1.129)
+    ZL ITA (best ph=3) | H_tr=4.938 H_ev=5.371 | vs rnd_key=6.680 (-1.309) | vs emp_B=4.024 (+1.347)
+    ZL GER (best ph=2) | H_tr=4.490 H_ev=4.819 | vs rnd_key=5.875 (-1.055) | vs emp_B=4.030 (+0.789)
+    IT LAT (best ph=3) | H_tr=4.762 H_ev=5.159 | vs rnd_key=6.327 (-1.168) | vs emp_B=4.074 (+1.086)
+    IT ITA (best ph=3) | H_tr=4.850 H_ev=5.396 | vs rnd_key=6.639 (-1.243) | vs emp_B=4.074 (+1.322)
+    IT GER (best ph=2) | H_tr=4.499 H_ev=4.876 | vs rnd_key=5.877 (-1.001) | vs emp_B=4.067 (+0.810)
+
+--- PART B: Subset-Carrier Ciphers (Only Selected Carrier Words Carry 17-Letter Plaintext; Rest = Filler) ---
+
+  [SUB_GALLOWS  ] n_ODD=6485, n_EVEN=5692 | PLANT LAT: match=17/17, H_tr=3.215, H_ev=3.214 vs rnd_key=6.775 (gain=-3.562)
+    ZL LAT | H_tr=5.620 H_ev=5.693 | vs rnd_key=7.315 (-1.622) | vs emp_B=4.025 (+1.668)
+    ZL ITA | H_tr=5.783 H_ev=5.868 | vs rnd_key=7.792 (-1.924) | vs emp_B=4.025 (+1.842)
+    ZL GER | H_tr=5.210 H_ev=5.273 | vs rnd_key=6.691 (-1.418) | vs emp_B=4.025 (+1.247)
+    IT LAT | H_tr=5.597 H_ev=5.669 | vs rnd_key=7.319 (-1.650) | vs emp_B=4.023 (+1.646)
+    IT ITA | H_tr=5.733 H_ev=5.828 | vs rnd_key=7.791 (-1.963) | vs emp_B=4.023 (+1.805)
+    IT GER | H_tr=5.199 H_ev=5.281 | vs rnd_key=6.694 (-1.413) | vs emp_B=4.023 (+1.258)
+
+  [SUB_NON_TOP30] n_ODD=8816, n_EVEN=7727 | PLANT LAT: match=17/17, H_tr=3.209, H_ev=3.178 vs rnd_key=6.809 (gain=-3.631)
+    ZL LAT | H_tr=5.467 H_ev=5.521 | vs rnd_key=7.273 (-1.753) | vs emp_B=3.938 (+1.583)
+    ZL ITA | H_tr=5.616 H_ev=5.709 | vs rnd_key=7.772 (-2.063) | vs emp_B=3.938 (+1.771)
+    ZL GER | H_tr=5.054 H_ev=5.145 | vs rnd_key=6.616 (-1.470) | vs emp_B=3.938 (+1.207)
+    IT LAT | H_tr=5.474 H_ev=5.529 | vs rnd_key=7.271 (-1.741) | vs emp_B=3.943 (+1.586)
+    IT ITA | H_tr=5.646 H_ev=5.706 | vs rnd_key=7.773 (-2.067) | vs emp_B=3.943 (+1.763)
+    IT GER | H_tr=5.082 H_ev=5.108 | vs rnd_key=6.610 (-1.502) | vs emp_B=3.943 (+1.165)
+
+  [SUB_Q_ONLY   ] n_ODD=2127, n_EVEN=1954 | PLANT LAT: match=17/17, H_tr=3.249, H_ev=3.310 vs rnd_key=6.521 (gain=-3.210)
+    ZL LAT | H_tr=4.831 H_ev=5.011 | vs rnd_key=7.395 (-2.384) | vs emp_B=3.532 (+1.479)
+    ZL ITA | H_tr=4.807 H_ev=5.031 | vs rnd_key=7.760 (-2.729) | vs emp_B=3.532 (+1.499)
+    ZL GER | H_tr=4.695 H_ev=4.903 | vs rnd_key=6.689 (-1.786) | vs emp_B=3.532 (+1.371)
+    IT LAT | H_tr=4.837 H_ev=5.085 | vs rnd_key=7.396 (-2.311) | vs emp_B=3.543 (+1.542)
+    IT ITA | H_tr=4.819 H_ev=5.025 | vs rnd_key=7.763 (-2.737) | vs emp_B=3.543 (+1.482)
+    IT GER | H_tr=4.679 H_ev=4.844 | vs rnd_key=6.699 (-1.855) | vs emp_B=3.543 (+1.301)
+
+  [SUB_MARGINS  ] n_ODD=2608, n_EVEN=2274 | PLANT LAT: match=17/17, H_tr=3.245, H_ev=3.236 vs rnd_key=6.553 (gain=-3.318)
+    ZL LAT | H_tr=4.955 H_ev=5.059 | vs rnd_key=6.917 (-1.859) | vs emp_B=4.122 (+0.937)
+    ZL ITA | H_tr=5.168 H_ev=5.385 | vs rnd_key=7.577 (-2.192) | vs emp_B=4.122 (+1.263)
+    ZL GER | H_tr=4.698 H_ev=4.784 | vs rnd_key=6.314 (-1.530) | vs emp_B=4.122 (+0.662)
+    IT LAT | H_tr=4.894 H_ev=5.072 | vs rnd_key=6.929 (-1.857) | vs emp_B=4.102 (+0.971)
+    IT ITA | H_tr=5.188 H_ev=5.338 | vs rnd_key=7.587 (-2.249) | vs emp_B=4.102 (+1.236)
+    IT GER | H_tr=4.718 H_ev=4.785 | vs rnd_key=6.322 (-1.537) | vs emp_B=4.102 (+0.683)

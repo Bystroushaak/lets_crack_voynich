@@ -1,0 +1,68 @@
+============================================================================================
+M114: WHEEL-AS-CODEC — HIGH-RATE ENCODING (~9–11 BITS / 3–4 LETTERS PER CURRIER B WORD)
+============================================================================================
+
+--- PART 1: MODEL-FREE CODEC INFORMATION FINGERPRINT (REAL B vs 5 100%-RT CODECS) ---
+System                       c/w    H1    H3    b/w   inMI   E->P  P->E  asym  Hpx%  TTR1k    K4d
+--------------------------------------------------------------------------------------------
+REAL_B_ZL (CHUNK17)         2.96  3.95  2.87   8.48  932.4  205.2  21.5   9.6x  68.4  0.497  +0.87
+REAL_B_IT (CHUNK17)         2.99  3.95  2.87   8.60  923.4  192.9  20.8   9.3x  67.3  0.503  +0.83
+REAL_B_ZL (3SLOT)           3.00  5.11  2.76   8.29 1557.0  249.8  25.1  10.0x  68.4  0.497  +0.87
+CODEC_FIXED3_CONT (LAT)     3.00  3.86  2.94   8.81  464.9  461.8  24.4  18.9x  19.8  0.592  +5.86
+CODEC_VAR14_CONT (LAT)      2.96  3.86  2.94   8.69  460.1  471.4  13.6  34.8x  65.5  0.695  +0.41
+CODEC_WORD1_1 (LAT)         5.76  3.87  2.95  17.02  654.6   47.1  57.7   0.8x  56.2  0.505  +2.13
+CODEC_SELFSYNC (LAT)        2.39  3.86  2.92   6.99  469.9  323.1  54.5   5.9x  57.2  0.296  +1.26
+CODEC_3RING_POS (LAT)       3.00  5.45  2.88   8.64 1468.9  461.8  24.4  18.9x  19.8  0.592  +5.86
+CODEC_WORD1_1 (ITA)         4.52  3.84  2.97  13.44  666.8   72.8  34.4   2.1x  57.4  0.424  +2.90
+CODEC_SELFSYNC (ITA)        2.40  3.83  2.86   6.85  507.0  352.0  39.4   8.9x  51.7  0.262  +1.87
+CODEC_WORD1_1 (GER)         3.16  3.77  2.98   9.43  750.9  111.2  53.9   2.1x  58.5  0.366  +4.21
+CODEC_SELFSYNC (GER)        2.55  3.77  2.97   7.57  399.3  265.6  26.7  10.0x  63.4  0.312  +2.51
+
+--- PART 2: 100%-RT CALIBRATION GATE (5 BLIND CODEC SOLVERS UNDER probes.score) ---
+Plant                  KeyAcc         Shifts       EV_Base EV_Null  EV_MDL   dNull 67_Base  67_MDL
+--------------------------------------------------------------------------------------------
+CHUNK17_STREAM         17/17          -             13.488  16.701  16.618  -0.083  14.373  19.034
+CHUNK17_WORDS          17/17          -             13.545  24.945  23.077  -1.869  13.401  22.848
+CHUNK17_WHEEL          17/17          (0, 5, 11, 14)  15.329  22.476  19.497  -2.978  16.553  22.526
+3SLOT_DIRECT           17/17/17       -             11.983  12.100  10.928  -1.172  11.870  11.242
+3SLOT_WHEEL            17/17/17       (0, 7, 4, 15)  13.996  15.342  12.408  -2.934  13.935  12.743
+
+--- PART 3: REAL CURRIER B (`ZL` + `IT` + 67 CLEAN LINES) ACROSS LAT / ITA / GER ---
+
+[ZL] Ruler: EVEN=11.241 (67-clean=12.505) | NullChunk: EVEN=15.548 (67=18.171) | Null3Slot: EVEN=13.459 (67=15.326)
+Model            Lang Shifts        EV_MDL   dNull   dBase  67_MDL   67_dN Sample decoded f66r.1 (first 4 words)
+--------------------------------------------------------------------------------------------
+CHUNK17_STREAM   LAT  -             20.758  +5.210  +9.517  25.321  +7.150 lgu erp elap afl
+CHUNK17_WORDS    LAT  -             23.590  +8.042 +12.349  28.567 +10.396 fbr cim cfam adf
+CHUNK17_WHEEL    LAT  (0, 0, 0, 0)  21.039  +5.490  +9.797  24.845  +6.674 bpl tod tbed egb
+3SLOT_DIRECT     LAT  -             17.566  +4.108  +6.325  19.584  +4.258 dor isb iit ube
+3SLOT_WHEEL      LAT  (0, 0, 0, 0)  17.551  +4.093  +6.310  20.119  +4.793 pgm etd eis ade
+CHUNK17_STREAM   ITA  -             21.418  +5.869 +10.176  26.062  +7.892 frc ent efat amf
+CHUNK17_WORDS    ITA  -             23.995  +8.446 +12.753  28.796 +10.625 bpe cun cbon odb
+CHUNK17_WHEEL    ITA  (0, 0, 0, 0)  21.292  +5.743 +10.050  25.567  +7.396 bpr ign iben efb
+3SLOT_DIRECT     ITA  -             17.675  +4.217  +6.434  20.163  +4.837 sss erd eon ifo
+3SLOT_WHEEL      ITA  (0, 0, 0, 0)  17.680  +4.221  +6.439  19.705  +4.378 pmc alt aos ege
+CHUNK17_STREAM   GER  -             19.760  +4.212  +8.519  23.754  +5.583 fdr mac mfic ibf
+CHUNK17_WORDS    GER  -             20.855  +5.307  +9.614  25.347  +7.176 for gam gfim ibf
+CHUNK17_WHEEL    GER  (0, 0, 0, 0)  19.532  +3.984  +8.291  23.510  +5.339 fcg isd ifed epf
+3SLOT_DIRECT     GER  -             16.753  +3.294  +5.511  19.143  +3.817 scg alm ain ipi
+3SLOT_WHEEL      GER  (0, 0, 0, 0)  16.678  +3.219  +5.436  18.789  +3.462 ccg ers eit tpc
+
+[IT] Ruler: EVEN=11.287 (67-clean=12.420) | NullChunk: EVEN=15.647 (67=18.032) | Null3Slot: EVEN=13.509 (67=15.194)
+Model            Lang Shifts        EV_MDL   dNull   dBase  67_MDL   67_dN Sample decoded f66r.1 (first 4 words)
+--------------------------------------------------------------------------------------------
+CHUNK17_STREAM   LAT  -             21.168  +5.521  +9.881  24.615  +6.583 ltm erp elip igl
+CHUNK17_WORDS    LAT  -             23.754  +8.106 +12.467  27.699  +9.667 fgr com cfim ibf
+CHUNK17_WHEEL    LAT  (0, 0, 0, 0)  21.055  +5.408  +9.769  25.188  +7.156 gor cus cgis ibg
+3SLOT_DIRECT     LAT  -             17.654  +4.145  +6.367  19.688  +4.494 dmc arp aet uda
+3SLOT_WHEEL      LAT  (0, 0, 0, 0)  17.613  +4.104  +6.326  19.680  +4.486 crt ind iui uco
+CHUNK17_STREAM   ITA  -             21.764  +6.117 +10.478  25.288  +7.256 bgr cus cbis ifb
+CHUNK17_WORDS    ITA  -             24.375  +8.728 +13.089  28.816 +10.785 fco sul sfal abf
+CHUNK17_WHEEL    ITA  (0, 0, 0, 0)  21.518  +5.871 +10.232  25.858  +7.827 bpr igs ibes efb
+3SLOT_DIRECT     ITA  -             17.646  +4.137  +6.359  19.912  +4.718 pps erd ein ifa
+3SLOT_WHEEL      ITA  (0, 0, 0, 0)  17.571  +4.063  +6.285  19.627  +4.433 lde alp aec efa
+CHUNK17_STREAM   GER  -             19.773  +4.126  +8.486  23.034  +5.002 fir dan dfun upf
+CHUNK17_WORDS    GER  -             21.054  +5.407  +9.768  25.212  +7.180 for gam gfim ibf
+CHUNK17_WHEEL    GER  (0, 0, 0, 0)  19.815  +4.168  +8.528  23.288  +5.256 fmg isd ifed ecf
+3SLOT_DIRECT     GER  -             16.597  +3.089  +5.311  18.531  +3.337 omg erc eun ipo
+3SLOT_WHEEL      GER  (0, 0, 0, 0)  16.669  +3.160  +5.383  18.843  +3.649 ocg erd eue tpa

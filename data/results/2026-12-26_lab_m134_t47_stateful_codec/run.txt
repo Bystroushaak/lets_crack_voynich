@@ -1,0 +1,32 @@
+============================================================================================================
+M134 (task-47): 100%-RT STATEFUL GRAMMATICAL CODECS — SOLVING THE 11-WALL PARADOX OF CURRIER B
+============================================================================================================
+Real Currier B word entropy: H(W) = 9.815 b/w, H(W | 9-state seam) = 8.784 b/w
+
+--- PART 1: COMPLETE 11-WALL BATTERY (REAL CURRIER B vs 100%-RT GRAMMATICAL CODECS) ---
+System               PT_b   b/w   inMI  E->P  asym  Hpx%   TTR  AdjR  sRow    s1   offB   MI68    K3     S4
+------------------------------------------------------------------------------------------------------------
+REAL_B_ZL             ?  8.48  932.4 205.2  9.6x  68.4 0.497  1.07  2.09  0.49  478.3  309.3  1.40   0/15
+REAL_B_IT             ?  8.60  923.4 192.9  9.3x  67.3 0.503  1.07  2.07  0.49  463.3  306.3  1.42   0/13
+K0_GRAMMAR_0PT       0.00  8.67  931.9 110.7 11.4x  40.7 0.521  1.02  1.50  0.41  274.3  228.3  0.00    0/0
+K1_SEAM_1L_STAT      3.15  8.67  936.5  93.9  8.4x  36.9 0.519  1.02  1.83  0.41  401.9  238.4  0.00    0/0
+K1_SEAM_1L_STATE     3.15  8.68  938.9 106.4 10.0x  40.4 0.520  1.03  1.62  0.43  318.3  238.5  1.51    0/1
+K2_SEAM_2L_STAT      6.30  9.77  880.0  60.8  6.9x  30.0 0.621  1.00  1.32  0.34  254.9  264.6  3.47   1/10
+K2_SEAM_2L_STATE     6.30  9.95  877.8  51.3  5.8x  30.9 0.661  1.00  1.11  0.21  205.4  200.1 13.58    0/2
+K3_FULL_VAR_STAT     6.96  7.52 1012.3 103.6  8.2x  39.5 0.344  0.97  1.67  0.26  395.9  243.1  7.83 75/191
+K3_FULL_VAR_STATE    8.16 10.75  805.3  23.6  2.3x  20.4 0.693  1.01  1.00  0.21  176.2  183.3 22.83   5/11
+ZIPF_HUFF_STAT       9.04  8.58  947.6 112.1 10.5x  36.6 0.510  0.99  1.69  0.38  362.2  256.7  9.94   8/33
+ZIPF_HUFF_STATE      8.99  8.65  941.2 120.1 10.8x  39.6 0.522  1.03  1.43  0.47  234.5  254.3  3.81    0/2
+SHELL17_STATE        6.73  7.25 1060.2  93.1  8.0x  53.1 0.338  0.97  1.25  0.27  237.2  209.0 12.33  15/31
+
+--- PART 2: `probes.score()` BASELINE RULER ON REAL B vs WALL-PASSING CODECS ---
+  REAL_B_ZL        | BaselineRuler EVEN=11.241 b/w (known=9.080, OOV=17.6%) | 67-clean=12.505
+  REAL_B_IT        | BaselineRuler EVEN=11.287 b/w (known=9.150, OOV=17.8%) | 67-clean=12.420
+  K0_GRAMMAR_0PT   | BaselineRuler EVEN=10.878 b/w (known=9.482, OOV=11.7%) | 67-clean=11.059
+  K1_SEAM_1L_STATE | BaselineRuler EVEN=10.890 b/w (known=9.547, OOV=11.4%) | 67-clean=11.166
+  K2_SEAM_2L_STATE | BaselineRuler EVEN=12.011 b/w (known=10.956, OOV=11.5%) | 67-clean=12.307
+  K3_FULL_VAR_STAT | BaselineRuler EVEN=9.201 b/w (known=8.376, OOV=6.2%) | 67-clean=9.129
+  K3_FULL_VAR_STATE | BaselineRuler EVEN=12.216 b/w (known=11.503, OOV=8.5%) | 67-clean=12.404
+  ZIPF_HUFF_STAT   | BaselineRuler EVEN=10.598 b/w (known=9.582, OOV=8.8%) | 67-clean=10.416
+  ZIPF_HUFF_STATE  | BaselineRuler EVEN=10.805 b/w (known=9.548, OOV=10.8%) | 67-clean=10.581
+  SHELL17_STATE    | BaselineRuler EVEN=9.057 b/w (known=8.306, OOV=5.0%) | 67-clean=9.278

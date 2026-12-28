@@ -1,0 +1,63 @@
+============================================================================================================================
+M109: MULTI-LANGUAGE (LAT/ITA/GER) & 2-LETTER-PER-WORD (`DIGRAM_HT`) BLIND DECIPHERING UNDER `probes.score`
+============================================================================================================================
+  [LAT] Period 17-letter 3-gram entropy ref: 3.261 b/letter (2-letter/word ~ 6.52 b/w)
+  [ITA] Period 17-letter 3-gram entropy ref: 3.097 b/letter (2-letter/word ~ 6.19 b/w)
+  [GER] Period 17-letter 3-gram entropy ref: 3.427 b/letter (2-letter/word ~ 6.85 b/w)
+
+--- 1. Blind Solver Calibration on 100%-RT Planted B-Shaped Latin Ciphers (TAIL17 & 2-Letter DIGRAM_HT) ---
+  PLANT TAIL_DIRECT   | T=17/17          | H tr=3.273 ev=3.280 | EVEN: Base=10.817 Null=11.241 Solv=10.661 (dBase=-0.156, dNull=-0.580) | 67-CLN dNull=-0.435
+  PLANT DIGRAM_DIRECT | H=17/17 T=17/17 | H tr=3.248 ev=3.211 | EVEN: Base=11.101 Null=11.230 Solv=10.329 (dBase=-0.773, dNull=-0.901) | 67-CLN dNull=-0.621
+  PLANT DIGRAM_WHEEL  | H= 4/17 T= 4/17 | H tr=6.283 ev=6.401 | EVEN: Base=11.961 Null=12.259 Solv=16.949 (dBase=+4.989, dNull=+4.690) | 67-CLN dNull=+5.017
+
+--- 2. Real Currier B (`ZL` & `IT`) Across 3 Period Languages (`LAT`, `ITA`, `GER`): 1-Letter & 2-Letter Digram ---
+
+  [ZL BASELINES] Base=11.241 (67=12.505) | Null_H=12.512 | Null_T=12.543 | Null_HT=12.993 (67=14.747)
+  ZL LAT HEAD_DIRECT    | H tr=5.030 ev=5.075 | EVEN=14.030 (dBase=+2.788, dNull=+1.518) | 67-CLN dNull=+1.737 | sh=(0, 0, 0, 0)
+  ZL LAT TAIL_DIRECT    | H tr=5.457 ev=5.616 | EVEN=14.235 (dBase=+2.994, dNull=+1.692) | 67-CLN dNull=+1.949 | sh=(0, 0, 0, 0)
+  ZL LAT TAIL_AUTOSHIFT | H tr=5.487 ev=5.621 | EVEN=14.241 (dBase=+3.000, dNull=+1.699) | 67-CLN dNull=+1.934 | sh=(0, 0, 0, 0)
+  ZL ITA HEAD_DIRECT    | H tr=5.157 ev=5.185 | EVEN=14.139 (dBase=+2.898, dNull=+1.627) | 67-CLN dNull=+1.729 | sh=(0, 0, 0, 0)
+  ZL ITA TAIL_DIRECT    | H tr=5.754 ev=5.874 | EVEN=14.493 (dBase=+3.252, dNull=+1.951) | 67-CLN dNull=+2.105 | sh=(0, 0, 0, 0)
+  ZL ITA TAIL_AUTOSHIFT | H tr=5.782 ev=5.891 | EVEN=14.511 (dBase=+3.270, dNull=+1.968) | 67-CLN dNull=+1.970 | sh=(0, 0, 0, 0)
+  ZL GER HEAD_DIRECT    | H tr=4.628 ev=4.717 | EVEN=13.671 (dBase=+2.430, dNull=+1.159) | 67-CLN dNull=+1.369 | sh=(0, 0, 0, 0)
+  ZL GER TAIL_DIRECT    | H tr=5.181 ev=5.330 | EVEN=13.949 (dBase=+2.708, dNull=+1.407) | 67-CLN dNull=+1.618 | sh=(0, 0, 0, 0)
+  ZL GER TAIL_AUTOSHIFT | H tr=5.209 ev=5.269 | EVEN=13.890 (dBase=+2.648, dNull=+1.347) | 67-CLN dNull=+1.438 | sh=(0, 0, 0, 0)
+  ZL LAT DIGRAM_DIRECT  | H tr=4.921 ev=4.995 | EVEN=15.907 (dBase=+4.666, dNull=+2.914) | 67-CLN dNull=+3.061 | sh=(0, 0, 0, 0)
+      f66r.50 (LAT 2-let/w) -> ntiddedaditodadaaa
+  ZL LAT DIGRAM_WHEEL   | H tr=4.900 ev=4.895 | EVEN=15.707 (dBase=+4.466, dNull=+2.715) | 67-CLN dNull=+2.900 | sh=(0, 0, 0, 0)
+  ZL ITA DIGRAM_DIRECT  | H tr=5.130 ev=5.203 | EVEN=16.324 (dBase=+5.083, dNull=+3.331) | 67-CLN dNull=+3.750 | sh=(0, 0, 0, 0)
+      f66r.50 (ITA 2-let/w) -> nuadmempmiuampmpep
+  ZL ITA DIGRAM_WHEEL   | H tr=5.224 ev=5.279 | EVEN=16.476 (dBase=+5.235, dNull=+3.483) | 67-CLN dNull=+4.265 | sh=(0, 0, 0, 0)
+  ZL GER DIGRAM_DIRECT  | H tr=4.698 ev=4.707 | EVEN=15.331 (dBase=+4.090, dNull=+2.339) | 67-CLN dNull=+2.717 | sh=(0, 0, 0, 0)
+      f66r.50 (GER 2-let/w) -> rnuscicgcetocgcgeg
+  ZL GER DIGRAM_WHEEL   | H tr=4.751 ev=4.810 | EVEN=15.538 (dBase=+4.296, dNull=+2.545) | 67-CLN dNull=+2.715 | sh=(0, 0, 0, 0)
+
+  [IT BASELINES] Base=11.287 (67=12.420) | Null_H=12.548 | Null_T=12.581 | Null_HT=13.036 (67=14.608)
+  IT LAT HEAD_DIRECT    | H tr=5.020 ev=5.074 | EVEN=14.057 (dBase=+2.770, dNull=+1.509) | 67-CLN dNull=+1.584 | sh=(0, 0, 0, 0)
+  IT LAT TAIL_DIRECT    | H tr=5.408 ev=5.468 | EVEN=14.131 (dBase=+2.844, dNull=+1.550) | 67-CLN dNull=+1.861 | sh=(0, 0, 0, 0)
+  IT LAT TAIL_AUTOSHIFT | H tr=5.457 ev=5.537 | EVEN=14.201 (dBase=+2.914, dNull=+1.620) | 67-CLN dNull=+1.990 | sh=(0, 0, 0, 0)
+  IT ITA HEAD_DIRECT    | H tr=5.165 ev=5.230 | EVEN=14.213 (dBase=+2.927, dNull=+1.666) | 67-CLN dNull=+1.755 | sh=(0, 0, 0, 0)
+  IT ITA TAIL_DIRECT    | H tr=5.724 ev=5.788 | EVEN=14.451 (dBase=+3.164, dNull=+1.870) | 67-CLN dNull=+2.092 | sh=(0, 0, 0, 0)
+  IT ITA TAIL_AUTOSHIFT | H tr=5.996 ev=6.158 | EVEN=14.822 (dBase=+3.535, dNull=+2.241) | 67-CLN dNull=+2.317 | sh=(0, 0, 0, 10)
+  IT GER HEAD_DIRECT    | H tr=4.631 ev=4.687 | EVEN=13.670 (dBase=+2.383, dNull=+1.122) | 67-CLN dNull=+1.299 | sh=(0, 0, 0, 0)
+  IT GER TAIL_DIRECT    | H tr=5.158 ev=5.251 | EVEN=13.913 (dBase=+2.627, dNull=+1.332) | 67-CLN dNull=+1.485 | sh=(0, 0, 0, 0)
+  IT GER TAIL_AUTOSHIFT | H tr=5.235 ev=5.359 | EVEN=14.023 (dBase=+2.736, dNull=+1.442) | 67-CLN dNull=+1.734 | sh=(0, 0, 0, 0)
+  IT LAT DIGRAM_DIRECT  | H tr=4.924 ev=4.973 | EVEN=15.900 (dBase=+4.614, dNull=+2.864) | 67-CLN dNull=+3.709 | sh=(0, 0, 0, 0)
+  IT LAT DIGRAM_WHEEL   | H tr=4.945 ev=4.992 | EVEN=15.940 (dBase=+4.654, dNull=+2.904) | 67-CLN dNull=+3.146 | sh=(0, 0, 0, 0)
+  IT ITA DIGRAM_DIRECT  | H tr=5.198 ev=5.280 | EVEN=16.514 (dBase=+5.228, dNull=+3.478) | 67-CLN dNull=+4.088 | sh=(0, 0, 0, 0)
+  IT ITA DIGRAM_WHEEL   | H tr=5.247 ev=5.365 | EVEN=16.685 (dBase=+5.399, dNull=+3.649) | 67-CLN dNull=+4.247 | sh=(0, 0, 0, 0)
+  IT GER DIGRAM_DIRECT  | H tr=4.696 ev=4.742 | EVEN=15.440 (dBase=+4.153, dNull=+2.403) | 67-CLN dNull=+2.848 | sh=(0, 0, 0, 0)
+  IT GER DIGRAM_WHEEL   | H tr=4.729 ev=4.746 | EVEN=15.448 (dBase=+4.161, dNull=+2.412) | 67-CLN dNull=+2.533 | sh=(0, 0, 0, 0)
+  File "<string>", line 20
+    print(f"  PLANT DIGRAM_WHEEL  | H={m.perm_match(r_ph,t_ph):2d}/17 T={m.perm_match(r_pt,t_pt):2d}/17 sh={r_sh} (true={t_sh}) | H tr={tr_h:.3f} ev={ev_h:.3f} | EVEN Base={r_bl[\x27even_mdl\x27]:.3f} Null={r_nu[\x27even_mdl\x27]:.3f} Solv={r_dc[\x27even_mdl\x27]:.3f} (dBase={r_dc[\x27even_mdl\x27]-r_bl[\x27even_mdl\x27]:+.3f}, dNull={r_dc[\x27even_mdl\x27]-r_nu[\x27even_mdl\x27]:+.3f}) | 67-CLN dNull={r_dc[\x27clean\x27][\x27mdl\x27]-r_nu[\x27clean\x27][\x27mdl\x27]:+.3f}")
+                                                                                                                                                                                   ^
+SyntaxError: unexpected character after line continuation character
+
+--- 3. Two-Phase DIGRAM_WHEEL Re-Test (Warm-Start i=0 + Independent i=1 Shifts) ---
+  PLANT DIGRAM_WHEEL  | H=17/17 T=17/17 sh=(0, 7, 4, 15) (true=(0, 7, 4, 15)) | H tr=3.248 ev=3.211 | EVEN Base=11.961 Null=12.259 Solv=10.568 (dBase=-1.392, dNull=-1.691) | 67-CLN dNull=-1.347
+  ZL LAT DIGRAM_WHEEL | H tr=4.933 ev=4.948 | EVEN=15.815 (dBase=+4.574, dNull=+2.822) | 67-CLN dNull=+3.072 | sh=(0, 0, 0, 0)
+  ZL ITA DIGRAM_WHEEL | H tr=5.128 ev=5.194 | EVEN=16.307 (dBase=+5.065, dNull=+3.314) | 67-CLN dNull=+3.687 | sh=(0, 0, 0, 0)
+  ZL GER DIGRAM_WHEEL | H tr=4.683 ev=4.716 | EVEN=15.351 (dBase=+4.110, dNull=+2.358) | 67-CLN dNull=+2.930 | sh=(0, 0, 0, 0)
+  IT LAT DIGRAM_WHEEL | H tr=4.894 ev=4.929 | EVEN=15.814 (dBase=+4.527, dNull=+2.778) | 67-CLN dNull=+3.123 | sh=(0, 0, 0, 0)
+  IT ITA DIGRAM_WHEEL | H tr=5.163 ev=5.200 | EVEN=16.355 (dBase=+5.069, dNull=+3.319) | 67-CLN dNull=+4.021 | sh=(0, 0, 0, 0)
+  IT GER DIGRAM_WHEEL | H tr=4.696 ev=4.704 | EVEN=15.364 (dBase=+4.078, dNull=+2.328) | 67-CLN dNull=+2.623 | sh=(0, 0, 0, 0)

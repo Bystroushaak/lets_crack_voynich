@@ -1,0 +1,24 @@
+============================================================================================================================
+M111: BLOCK-MOVE `17 x 4` SOLVER (EXACT QUARTER EM + HUNGARIAN + BLOCK 2-OPT + BLOCK SA) ON PLANTS & CURRIER B
+============================================================================================================================
+
+--- 1. Calibration on 100%-RT B-Density Plants (Solving `opus_astrolab/pieces` Search Bottleneck!) ---
+  PLANT_OPUS (E15, cP)   (V=600, E=16) | seam4=8.282 | BLOCK_17x4=8.174 (dSeam=-0.108, tr=7.814) | truth=7.944 | purity sign=0.780 q=0.906
+  PLANT_OPUS (E68, cP)   (V=600, E=69) | seam4=6.988 | BLOCK_17x4=6.850 (dSeam=-0.138, tr=6.552) | truth=6.723 | purity sign=0.822 q=0.959
+  PLANT_OPUS (E68, stem) (V=600, E=69) | seam4=6.988 | BLOCK_17x4=7.038 (dSeam=+0.050, tr=6.661) | truth=6.723 | purity sign=0.369 q=0.960
+  PLANT_BMIRROR (E15,cM) (V=600, E=16) | seam4=6.826 | BLOCK_17x4=6.572 (dSeam=-0.254, tr=6.327) | truth=6.408 | purity sign=0.857 q=1.000
+
+--- 2. Real Currier B (`ZL` & `IT`) vs Within-Line Shuffled Null Under Calibrated `BLOCK_17x4` ---
+  B ZL (pme, cM)         (V=600, E=16) | seam4=6.730 | BLOCK_17x4=6.868 (dSeam=+0.137, tr=6.579)
+
+--- 2b. Complete Real Currier B (`ZL` & `IT`) vs Within-Line Shuffled Null Under Calibrated `BLOCK_17x4` ---
+  B ZL (pme, cM)         (V=600, E=16) | seam4=6.711 | BLOCK_17x4=6.855 (dSeam=+0.144, tr=6.578)
+  NULL ZL (pme, cM)      (V=600, E=16) | seam4=6.982 | BLOCK_17x4=7.181 (dSeam=+0.199, tr=6.859)
+  B ZL (clean, cM)       (V=600, E=16) | seam4=6.056 | BLOCK_17x4=6.184 (dSeam=+0.128, tr=5.990)
+  NULL ZL (clean, cM)    (V=600, E=16) | seam4=6.340 | BLOCK_17x4=6.500 (dSeam=+0.159, tr=6.331)
+
+--- 2c. Complete Real Currier B (`IT`) vs Within-Line Shuffled Null Under Calibrated `BLOCK_17x4` ---
+  B IT (pme, cM)         (V=600, E=16) | seam4=6.740 | BLOCK_17x4=6.892 (dSeam=+0.151, tr=6.607)
+  NULL IT (pme, cM)      (V=600, E=16) | seam4=7.043 | BLOCK_17x4=7.234 (dSeam=+0.191, tr=6.915)
+  B IT (clean, cM)       (V=600, E=16) | seam4=6.047 | BLOCK_17x4=6.129 (dSeam=+0.082, tr=6.003)
+  NULL IT (clean, cM)    (V=600, E=16) | seam4=6.366 | BLOCK_17x4=6.526 (dSeam=+0.160, tr=6.362)

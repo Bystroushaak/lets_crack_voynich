@@ -1,0 +1,32 @@
+============================================================================================================================
+M108: BLIND 17-LETTER KEY SEARCH UNDER `probes.score` (CORE17: DIRECT, DIFF_RING, SEAM_SWITCH, AUTOSHIFT FSM)
+============================================================================================================================
+  Disjoint 15th-c Latin 17-letter 3-gram entropy reference: 3.295 bits/letter (uniform = 4.087)
+
+--- 1. Blind Solver Calibration on 4x 100%-RT Planted B-Shaped Latin Ciphers (Solver NEVER sees secret key!) ---
+  PLANT M_DIRECT      | key_match=17/17 | latH tr=3.273 ev=3.280 | EVEN: Base=10.928 NullC17=11.437 Solv=10.856 (dBase=-0.072, dNull=-0.580) | 67-CLN dNull=-0.435
+  PLANT M_DIFF_RING   | key_match=17/17 | latH tr=3.601 ev=3.613 | EVEN: Base=11.101 NullC17=11.694 Solv=11.225 (dBase=+0.124, dNull=-0.469) | 67-CLN dNull=-0.262
+  PLANT M_SEAM_SWITCH | key_match=17/17 | latH tr=3.273 ev=3.280 | EVEN: Base=10.714 NullC17=11.150 Solv=10.421 (dBase=-0.293, dNull=-0.730) | 67-CLN dNull=-0.526
+  PLANT M_AUTOSHIFT   | key_match=17/17 | latH tr=3.273 ev=3.280 | EVEN: Base=11.131 NullC17=11.647 Solv=10.854 (dBase=-0.277, dNull=-0.793) | 67-CLN dNull=-0.611
+
+--- 2. Real Currier B (`ZL` & `IT`) Blind Key Search (`ODD -> EVEN` & Strictly Blind 67 Clean Lines `f66r`+`f85r1`) ---
+  [ZL BASELINE]      BaselineRuler: EVEN=11.241 67-CLN=12.505 | Core17Null (0 key): EVEN=13.207 67-CLN=15.118
+  ZL M_DIRECT      | latH tr=5.355 ev=5.417 cln=5.509 | EVEN=14.762 (dBase=+3.521, dNull=+1.555) | 67-CLN=16.776 (dNull=+1.658) | sh=(0, 0, 0, 0)
+      f66r.50 decoded -> ofcccaccu  (raw: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals)
+  ZL M_DIFF_RING   | latH tr=6.097 ev=6.234 cln=6.153 | EVEN=15.579 (dBase=+4.338, dNull=+2.372) | 67-CLN=17.420 (dNull=+2.302) | sh=(0, 0, 0, 0)
+      f66r.50 decoded -> stiaabuaf  (raw: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals)
+  ZL M_SEAM_SWITCH | latH tr=5.355 ev=5.421 cln=5.490 | EVEN=14.768 (dBase=+3.527, dNull=+1.561) | 67-CLN=16.776 (dNull=+1.658) | sh=(0, 0, 0, 0)
+      f66r.50 decoded -> lpfffrffa  (raw: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals)
+  ZL M_AUTOSHIFT   | latH tr=5.345 ev=5.443 cln=5.505 | EVEN=14.789 (dBase=+3.548, dNull=+1.582) | 67-CLN=16.792 (dNull=+1.674) | sh=(0, 0, 0, 0)
+      f66r.50 decoded -> nlgggtgga  (raw: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals)
+  [IT BASELINE]      BaselineRuler: EVEN=11.287 67-CLN=12.420 | Core17Null (0 key): EVEN=13.277 67-CLN=14.977
+  IT M_DIRECT      | latH tr=5.352 ev=5.410 cln=5.281 | EVEN=14.818 (dBase=+3.532, dNull=+1.541) | 67-CLN=16.413 (dNull=+1.436) | sh=(0, 0, 0, 0)
+  IT M_DIFF_RING   | latH tr=6.082 ev=6.160 cln=6.358 | EVEN=15.569 (dBase=+4.282, dNull=+2.292) | 67-CLN=17.489 (dNull=+2.512) | sh=(0, 0, 0, 0)
+  IT M_SEAM_SWITCH | latH tr=5.378 ev=5.416 cln=5.480 | EVEN=14.825 (dBase=+3.539, dNull=+1.549) | 67-CLN=16.631 (dNull=+1.654) | sh=(0, 0, 0, 0)
+  IT M_AUTOSHIFT   | latH tr=5.390 ev=5.385 cln=5.490 | EVEN=14.795 (dBase=+3.508, dNull=+1.518) | 67-CLN=16.641 (dNull=+1.664) | sh=(0, 0, 0, 0)
+
+--- 3. Direct Small-Sample Key Transfer: Train Key ONLY on `f85r1` (35 lines) -> Blind Test on `f66r` (32 lines) ---
+  f85r1->f66r M_DIRECT      | train(f85r1)=4.611 -> blind(f66r)=6.135 vs random_key mean=6.809 (min=5.704)
+  f85r1->f66r M_DIFF_RING   | train(f85r1)=5.175 -> blind(f66r)=6.508 vs random_key mean=6.557 (min=6.211)
+  f85r1->f66r M_SEAM_SWITCH | train(f85r1)=4.686 -> blind(f66r)=6.319 vs random_key mean=6.797 (min=5.826)
+  f85r1->f66r M_AUTOSHIFT   | train(f85r1)=5.027 -> blind(f66r)=6.136 vs random_key mean=6.783 (min=6.263)

@@ -1,0 +1,105 @@
+============================================================================================
+M115: MEDIEVAL ABBREVIATED LATIN (~40% COMPRESSION), `TOGGLE` AUTOMATA & `k/t` WAVE PITVA
+============================================================================================
+
+Medieval Latin abbreviator: mean word len 5.74 -> 4.31 chars (compression = 24.9%)
+
+--- PART 1A: MODEL-FREE PROFILE OF MEDIEVAL ABBREVIATED LATIN vs CURRIER B ---
+System                      c/w    H3    b/w   inMI   E->P  P->E  asym  Hpx%  TTR1k    K4d
+--------------------------------------------------------------------------------------------
+REAL_B_ZL (CHUNK17)        2.96  2.87   8.48  932.4  205.2  21.5   9.6x  68.4  0.497  +0.87
+REAL_B_IT (CHUNK17)        2.99  2.87   8.60  923.4  192.9  20.8   9.3x  67.3  0.503  +0.83
+ABBR_WORD1_1 (LAT_ABBR)    4.32  3.18  13.74  573.3   66.3  56.1   1.2x  54.7  0.485  +1.93
+ABBR_VAR14 (LAT_ABBR)      2.96  3.19   9.42  347.4  353.7  10.3  34.3x  68.1  0.719  +0.96
+
+--- PART 1B: 100%-RT CALIBRATION & BLIND DECIPHERING FOR `LAT_ABBR` UNDER probes.score ---
+  [Calibration Plants — 100% RT Abbreviated Latin]
+  Kind             KeyAcc       EV_Base EV_Null  EV_MDL   dNull  67_MDL
+  HEAD17           17            10.982  11.210  11.096  -0.114  11.691
+  DIGRAM_HT        17/17         11.131  11.080  10.459  -0.621  10.898
+  CHUNK17_STREAM   17            13.933  18.086  18.035  -0.051  21.134
+  CHUNK17_WORDS    17            12.744  21.948  20.219  -1.729  20.291
+  3SLOT_DIRECT     17/17/17      12.743  13.499  12.363  -1.136  12.959
+
+  [Real Currier B (`ZL` + `IT` + 67 Clean Lines) vs `LAT_ABBR`]
+  Rd  Kind             EV_Base EV_Null  EV_MDL   dNull  67_MDL   67_dN
+  ZL  HEAD17            11.241  13.213  14.066  +0.854  15.948  +0.816
+  ZL  DIGRAM_HT         11.241  13.502  14.879  +1.377  16.602  +1.140
+  ZL  CHUNK17_STREAM    11.241  15.548  19.225  +3.676  22.644  +4.473
+  ZL  CHUNK17_WORDS     11.241  15.548  21.450  +5.902  24.927  +6.756
+  ZL  3SLOT_DIRECT      11.241  14.318  16.416  +2.097  18.210  +1.824
+  IT  HEAD17            11.287  13.258  14.109  +0.851  15.624  +0.648
+  IT  DIGRAM_HT         11.287  13.561  14.993  +1.432  17.017  +1.654
+  IT  CHUNK17_STREAM    11.287  15.647  19.383  +3.736  22.508  +4.476
+  IT  CHUNK17_WORDS     11.287  15.647  21.720  +6.072  24.930  +6.898
+  IT  3SLOT_DIRECT      11.287  14.382  16.482  +2.100  18.601  +2.323
+
+============================================================================================
+PART 2: 2-STATE `TOGGLE` WHEEL AUTOMATA (`TOGGLE_2PERM` & `TOGGLE_DIR`)
+============================================================================================
+  [Calibration Plants — 100% RT Latin `TOGGLE` Automata]
+  PLANT TOGGLE_2PERM_H (true=end_y) | found=end_y  acc=17/17 | EV_Base=11.141 EV_Null=11.585 EV_MDL=10.982 (dNull=-0.603) | 67_MDL=11.012
+  PLANT TOGGLE_DIR (true=has_sh,s=3)| found=has_sh s=3 acc=17/17 | EV_Base=11.418 EV_Null=12.038 EV_MDL=11.044 (dNull=-0.994) | 67_MDL=10.727
+
+  [Real Currier B (`ZL` + `IT` + 67 Clean Lines) — `TOGGLE` Automata (`LAT` & `LAT_ABBR`)]
+  Rd  Mode               Lang     BestTrig    EV_Null  EV_MDL   dNull  67_MDL   67_dN
+  ZL  TOG2P_HEAD_LINE    LAT      end_y        13.213  14.616  +1.403  16.561  +1.430
+  ZL  TOG2P_HEAD_PARA    LAT      end_y        13.213  14.604  +1.391  16.653  +1.522
+  ZL  TOG2P_CHUNK_LINE   LAT      has_ch       15.548  21.077  +5.528  25.156  +6.985
+  ZL  TOG_DIR_HEAD       LAT      none:s0      13.213  14.625  +1.412  16.653  +1.522
+  ZL  TOG2P_HEAD_LINE    LAT_ABBR end_y        13.213  14.017  +0.804  15.854  +0.723
+  ZL  TOG2P_HEAD_PARA    LAT_ABBR end_y        13.213  13.992  +0.779  15.834  +0.703
+  ZL  TOG2P_CHUNK_LINE   LAT_ABBR has_ch       15.548  19.336  +3.788  22.512  +4.341
+  ZL  TOG_DIR_HEAD       LAT_ABBR none:s0      13.213  14.086  +0.873  15.718  +0.587
+  IT  TOG2P_HEAD_LINE    LAT      has_ch       13.258  14.570  +1.312  16.444  +1.468
+  IT  TOG2P_HEAD_PARA    LAT      has_ch       13.258  14.608  +1.350  16.391  +1.416
+  IT  TOG2P_CHUNK_LINE   LAT      end_y        15.647  21.264  +5.617  25.831  +7.800
+  IT  TOG_DIR_HEAD       LAT      none:s0      13.258  14.655  +1.397  16.595  +1.619
+  IT  TOG2P_HEAD_LINE    LAT_ABBR end_y        13.258  14.034  +0.775  15.804  +0.829
+  IT  TOG2P_HEAD_PARA    LAT_ABBR end_y        13.258  14.054  +0.796  15.731  +0.755
+  IT  TOG2P_CHUNK_LINE   LAT_ABBR end_nm       15.647  19.466  +3.819  22.418  +4.386
+  IT  TOG_DIR_HEAD       LAT_ABBR none:s0      13.258  14.122  +0.863  15.670  +0.695
+
+============================================================================================
+PART 3: FORENSIC DISSECTION OF THE LIVE 1–2 LINE `k/t` WAVE (`M112`, `dealt_places_noself`)
+============================================================================================
+
+[ZL] Within-line k->t clock (5 bins L->R): [0.32, 0.275, 0.299, 0.344, 0.373]
+Slice           Paras Pairs |   RAW_r p/300 | DIFFW_r p/300 | RESID_r p/300 |  Len_r
+--------------------------------------------------------------------------------------------
+ALL_B             282  1304 | +0.2831     0 | +0.2327     0 | +0.2325     0 | +0.011
+HAND_2            141   830 | +0.3067     0 | +0.2478     2 | +0.2470     2 | -0.019
+HAND_3            122   403 | +0.2224    35 | +0.1826    11 | +0.1847    14 | +0.026
+HAND_4+5+other     19    71 | +0.2658    24 | +0.2619    22 | +0.2593    21 | +0.330
+SEC_BALNEO         81   558 | +0.2452     3 | +0.2036     1 | +0.2032     1 | -0.006
+SEC_STARS         118   385 | +0.2339    15 | +0.1912     6 | +0.1928     5 | +0.070
+SEC_HERBAL         83   361 | +0.3518    48 | +0.2987    90 | +0.2977    99 | -0.034
+  [ZL] Distribution of line t/(k+t) (n>=3 gallows, N=1273, med=0.286): 5-bin% = [33.7, 29.5, 19.4, 12.5, 4.9] | mean_run=1.969
+  [ZL] Polarity flip rate P(flip | feat=1) vs P(flip | feat=0):
+    prev_end_m     : feat=1  39.7% (n= 257) vs feat=0  40.5% (n=1047) | diff= -0.8 pp
+    prev_end_y     : feat=1  42.7% (n= 517) vs feat=0  38.8% (n= 787) | diff= +4.0 pp
+    next_w0_q      : feat=1  39.6% (n= 240) vs feat=0  40.5% (n=1064) | diff= -0.9 pp
+    next_w0_y      : feat=1  39.6% (n= 207) vs feat=0  40.5% (n=1097) | diff= -0.9 pp
+    prev_has_pf    : feat=1  43.4% (n= 143) vs feat=0  40.0% (n=1161) | diff= +3.4 pp
+    prev_has_cXh   : feat=1  41.6% (n= 471) vs feat=0  39.6% (n= 833) | diff= +2.0 pp
+    len_jump>=3    : feat=1  39.4% (n= 302) vs feat=0  40.6% (n=1002) | diff= -1.2 pp
+
+[IT] Within-line k->t clock (5 bins L->R): [0.321, 0.267, 0.291, 0.348, 0.375]
+Slice           Paras Pairs |   RAW_r p/300 | DIFFW_r p/300 | RESID_r p/300 |  Len_r
+--------------------------------------------------------------------------------------------
+ALL_B             282  1294 | +0.2859     0 | +0.2291     0 | +0.2300     0 | +0.048
+HAND_2            140   819 | +0.3036     1 | +0.2355     4 | +0.2361     4 | +0.007
+HAND_3            123   404 | +0.2353    25 | +0.1977     7 | +0.1991    10 | +0.087
+HAND_4+5+other     19    71 | +0.2922    20 | +0.2780    15 | +0.2802    16 | +0.341
+SEC_BALNEO         81   559 | +0.2297     0 | +0.1798     1 | +0.1807     1 | -0.000
+SEC_STARS         119   387 | +0.2422    14 | +0.2033     3 | +0.2049     5 | +0.114
+SEC_HERBAL         82   348 | +0.3833    24 | +0.3192    82 | +0.3201    88 | +0.039
+  [IT] Distribution of line t/(k+t) (n>=3 gallows, N=1272, med=0.286): 5-bin% = [33.6, 29.5, 19.4, 12.6, 4.9] | mean_run=1.976
+  [IT] Polarity flip rate P(flip | feat=1) vs P(flip | feat=0):
+    prev_end_m     : feat=1  40.1% (n= 274) vs feat=0  40.0% (n=1020) | diff= +0.1 pp
+    prev_end_y     : feat=1  41.6% (n= 510) vs feat=0  39.0% (n= 784) | diff= +2.5 pp
+    next_w0_q      : feat=1  39.4% (n= 246) vs feat=0  40.2% (n=1048) | diff= -0.7 pp
+    next_w0_y      : feat=1  39.5% (n= 205) vs feat=0  40.1% (n=1089) | diff= -0.6 pp
+    prev_has_pf    : feat=1  43.1% (n= 144) vs feat=0  39.7% (n=1150) | diff= +3.4 pp
+    prev_has_cXh   : feat=1  40.3% (n= 466) vs feat=0  39.9% (n= 828) | diff= +0.5 pp
+    len_jump>=3    : feat=1  39.0% (n= 254) vs feat=0  40.3% (n=1040) | diff= -1.3 pp

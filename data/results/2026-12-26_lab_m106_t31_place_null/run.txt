@@ -1,0 +1,44 @@
+======================================================================================================================
+M106 (Task 31): RE-AUDIT OF CROSS-LINE TRACES (`M84/M86/M87/M101`) UNDER `dealt_places` & `places_noself` (ZL+IT)
+======================================================================================================================
+
+--- 1. 100%-RT `PLANT_KT_BREAK` Power Check (12 seeds x 100 deals, p <= 1%) ---
+  Currier B (ZL)     (1304 breaks): 10%: ag=10/12 mi=10/12 | 20%: ag=12/12 mi=12/12 | 30%: ag=12/12 mi=12/12
+  Hand 3 Stars (ZL)  ( 403 breaks): 10%: ag=5/12 mi=5/12 | 20%: ag=12/12 mi=12/12 | 30%: ag=12/12 mi=12/12
+
+--- 2. Adjacent-Line Wave `r_mean` (`k/t` & `e/ee`, M84/M87): `lines` vs `lines_no_last` vs `places` vs `places_noself` ---
+  PLANT_WAVE(0.30)  r=+0.618 | lines ex=+0.083 z=+7.3(  0) | no_last ex=+0.084 z=+6.5(  0) | places ex=+0.016 z=+1.3( 43) | noself ex=+0.073 z=+6.5(  0)
+  ZL Currier B kt   r=+0.283 | lines ex=+0.077 z=+3.9(  1) | no_last ex=+0.051 z=+2.3(  3) | places ex=-0.032 z=-1.5(367) | noself ex=+0.059 z=+3.0(  0)
+  ZL Currier B ee   r=+0.383 | lines ex=+0.094 z=+5.1(  0) | no_last ex=+0.080 z=+3.8(  0) | places ex=-0.011 z=-0.5(272) | noself ex=+0.073 z=+3.9(  0)
+  ZL Hand 2 kt      r=+0.307 | lines ex=+0.076 z=+3.2(  1) | no_last ex=+0.051 z=+2.0( 10) | places ex=-0.018 z=-0.6(303) | noself ex=+0.065 z=+2.7(  1)
+  ZL Hand 2 ee      r=+0.369 | lines ex=+0.118 z=+4.5(  0) | no_last ex=+0.109 z=+3.9(  0) | places ex=+0.026 z=+0.8( 73) | noself ex=+0.102 z=+3.9(  0)
+  ZL Hand 3 kt      r=+0.222 | lines ex=+0.072 z=+2.1(  6) | no_last ex=+0.037 z=+1.1( 50) | places ex=-0.070 z=-1.9(392) | noself ex=+0.027 z=+1.0( 69)
+  ZL Hand 3 ee      r=+0.354 | lines ex=+0.060 z=+2.0( 14) | no_last ex=+0.054 z=+1.7( 18) | places ex=-0.065 z=-1.8(385) | noself ex=+0.035 z=+1.2( 49)
+  IT Currier B kt   r=+0.286 | lines ex=+0.079 z=+4.0(  0) | no_last ex=+0.051 z=+2.5(  0) | places ex=-0.033 z=-1.6(366) | noself ex=+0.061 z=+3.2(  0)
+  IT Currier B ee   r=+0.370 | lines ex=+0.094 z=+5.0(  0) | no_last ex=+0.074 z=+3.6(  0) | places ex=-0.006 z=-0.3(243) | noself ex=+0.078 z=+4.0(  0)
+  IT Hand 2 kt      r=+0.304 | lines ex=+0.082 z=+3.4(  0) | no_last ex=+0.057 z=+2.2(  7) | places ex=-0.021 z=-0.7(304) | noself ex=+0.062 z=+2.5(  2)
+  IT Hand 2 ee      r=+0.332 | lines ex=+0.117 z=+4.3(  0) | no_last ex=+0.108 z=+3.6(  0) | places ex=+0.019 z=+0.5(123) | noself ex=+0.105 z=+3.7(  0)
+  IT Hand 3 kt      r=+0.235 | lines ex=+0.052 z=+1.6( 21) | no_last ex=+0.037 z=+1.0( 55) | places ex=-0.078 z=-2.2(396) | noself ex=+0.030 z=+1.1( 62)
+  IT Hand 3 ee      r=+0.380 | lines ex=+0.065 z=+2.4(  5) | no_last ex=+0.044 z=+1.4( 28) | places ex=-0.043 z=-1.3(359) | noself ex=+0.048 z=+1.9( 15)
+
+--- 3. `last -> first` `k/t` Transfer (`ALL` & `DIFF_WORD`, M84/M87/M101): `lines` vs `no_last` vs `places` vs `noself` ---
+  ZL Currier B ALL   (n=1304) ag=60.8% | lines ex=+1.93 z=+1.8( 10) | no_last ex=+1.61 z=+1.4( 33) | places ex=+1.40 z=+1.4( 37) | noself ex=+1.46 z=+1.5( 26) | MI= 8.4( 37)
+  ZL Currier B DIFF_W(n=1286) ag=60.3% | lines ex=+2.09 z=+1.9(  9) | no_last ex=+1.66 z=+1.4( 33) | places ex=+1.18 z=+1.2( 50) | noself ex=+1.20 z=+1.2( 56) | MI= 7.5( 50)
+  ZL Hand 2    ALL   (n= 830) ag=60.0% | lines ex=+0.29 z=+0.2(170) | no_last ex=+0.16 z=+0.1(188) | places ex=+0.05 z=+0.0(216) | noself ex=+0.59 z=+0.5(144) | MI= 3.5(216)
+  ZL Hand 2    DIFF_W(n= 813) ag=59.2% | lines ex=+0.40 z=+0.3(164) | no_last ex=+0.14 z=+0.1(186) | places ex=-0.15 z=-0.1(237) | noself ex=+0.22 z=+0.2(195) | MI= 2.7(237)
+  ZL Hand 3    ALL   (n= 403) ag=61.5% | lines ex=+3.93 z=+1.7( 13) | no_last ex=+3.54 z=+1.6( 30) | places ex=+2.85 z=+1.5( 37) | noself ex=+1.61 z=+1.1( 73) | MI=19.6( 37)
+  ZL Hand 3    DIFF_W(n= 402) ag=61.4% | lines ex=+4.17 z=+1.7( 13) | no_last ex=+3.69 z=+1.6( 26) | places ex=+2.86 z=+1.5( 38) | noself ex=+1.62 z=+1.1( 72) | MI=19.4( 38)
+  IT Currier B ALL   (n=1294) ag=60.6% | lines ex=+1.26 z=+1.2( 50) | no_last ex=+1.35 z=+1.1( 57) | places ex=+0.93 z=+0.9( 87) | noself ex=+1.08 z=+1.1( 53) | MI= 7.0( 87)
+  IT Currier B DIFF_W(n=1277) ag=60.1% | lines ex=+1.42 z=+1.4( 39) | no_last ex=+1.42 z=+1.2( 54) | places ex=+0.88 z=+0.8( 92) | noself ex=+1.01 z=+1.1( 69) | MI= 6.3( 92)
+  IT Hand 2    ALL   (n= 819) ag=60.1% | lines ex=-0.03 z=-0.0(196) | no_last ex=+0.32 z=+0.2(165) | places ex=-0.17 z=-0.1(228) | noself ex=+0.22 z=+0.2(191) | MI= 3.1(228)
+  IT Hand 2    DIFF_W(n= 803) ag=59.3% | lines ex=+0.09 z=+0.1(179) | no_last ex=+0.33 z=+0.2(159) | places ex=-0.32 z=-0.3(255) | noself ex=+0.09 z=+0.1(196) | MI= 2.4(255)
+  IT Hand 3    ALL   (n= 404) ag=60.6% | lines ex=+2.54 z=+1.2( 45) | no_last ex=+2.55 z=+1.1( 54) | places ex=+2.06 z=+1.1( 72) | noself ex=+1.01 z=+0.7(118) | MI=15.0( 72)
+  IT Hand 3    DIFF_W(n= 403) ag=60.5% | lines ex=+2.73 z=+1.3( 42) | no_last ex=+2.68 z=+1.2( 44) | places ex=+2.05 z=+1.1( 74) | noself ex=+1.00 z=+0.7(118) | MI=14.7( 74)
+
+--- 4. M86 Cross-Line `k/t` Weakening (`PREV_M`, `PF_W0`, `RARE_W0`) under `places` & `places_noself` (p_le) ---
+  ZL PREV_M  (n1=257): d_ag=-4.02pp (pl p_le= 94, ns p_le= 40) | d_rm=+0.015 (ns null=+0.099, p_le= 18/400)
+  ZL PF_W0   (n1= 39): d_ag=-4.54pp (pl p_le=100, ns p_le=142) | d_rm=-0.197 (ns null=-0.003, p_le= 34/400)
+  ZL RARE_W0 (n1=368): d_ag=-9.01pp (pl p_le= 47, ns p_le= 94) | d_rm=-0.013 (ns null=-0.024, p_le=237/400)
+  IT PREV_M  (n1=274): d_ag=-3.71pp (pl p_le=106, ns p_le= 81) | d_rm=+0.034 (ns null=+0.103, p_le= 36/400)
+  IT PF_W0   (n1= 38): d_ag=-0.06pp (pl p_le=103, ns p_le= 81) | d_rm=-0.125 (ns null=+0.067, p_le= 24/400)
+  IT RARE_W0 (n1=377): d_ag=-9.14pp (pl p_le=  7, ns p_le= 32) | d_rm=-0.000 (ns null=-0.002, p_le=208/400)

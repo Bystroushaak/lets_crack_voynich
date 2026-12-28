@@ -1,0 +1,56 @@
+============================================================================================================================
+M110: WITHIN-LINE FAMILY CHOICE (`A/Y/O`) + REMOTEFOX REDUCED ALPHABET CHAR DECIPHERING + REDUCED-BODY 17-CLUSTERING
+============================================================================================================================
+
+--- PART 1: Within-Line Family Member Choice (`A`, `Y`, `O`, Blind `ODD -> EVEN` Bits) ---
+  [ZL] Body lines EVEN tokens=8516:
+    Fam A (share=34.4%, n_mid=2260) | ALL: H0=2.166 -> |pos=2.039 (-0.127b) || MID: H0=2.048 | |prev=2.034(-0.014) | |next_P=1.988(-0.060) | |stem=2.058(+0.010) | |stem+next=2.050(-0.008) [residual=0.705 b/word]
+      A-family MID -> next word prefix: aiin(n=1522): q=5.9% o=35.9% ch/sh=38.1% | ain(n=1093): q=6.8% o=32.5% ch/sh=40.3% | ar(n=1183): q=5.7% o=32.6% ch/sh=28.5% | al(n=892): q=8.0% o=23.4% ch/sh=32.1% | am(n=74): q=5.4% o=35.1% ch/sh=40.5%
+    Fam Y (share=43.4%, n_mid=2998) | ALL: H0=2.520 -> |pos=2.489 (-0.032b) || MID: H0=2.521 | |prev=2.491(-0.030) | |next_P=2.498(-0.023) | |stem=2.054(-0.467) | |stem+next=2.216(+0.162) [residual=0.963 b/word]
+    Fam O (share=14.4%, n_mid= 944) | ALL: H0=1.620 -> |pos=1.594 (-0.025b) || MID: H0=1.544 | |prev=1.534(-0.010) | |next_P=1.359(-0.185) | |stem=1.472(-0.072) | |stem+next=1.382(-0.089) [residual=0.199 b/word]
+  [IT] Body lines EVEN tokens=8402:
+    Fam A (share=35.0%, n_mid=2259) | ALL: H0=2.173 -> |pos=2.044 (-0.130b) || MID: H0=2.056 | |prev=2.041(-0.015) | |next_P=1.994(-0.062) | |stem=2.055(-0.000) | |stem+next=2.058(+0.003) [residual=0.720 b/word]
+    Fam Y (share=43.7%, n_mid=2972) | ALL: H0=2.521 -> |pos=2.486 (-0.035b) || MID: H0=2.520 | |prev=2.494(-0.026) | |next_P=2.498(-0.022) | |stem=2.066(-0.455) | |stem+next=2.229(+0.163) [residual=0.973 b/word]
+    Fam O (share=14.7%, n_mid= 947) | ALL: H0=1.590 -> |pos=1.551 (-0.038b) || MID: H0=1.491 | |prev=1.487(-0.003) | |next_P=1.365(-0.126) | |stem=1.444(-0.046) | |stem+next=1.379(-0.065) [residual=0.203 b/word]
+
+--- PART 2: Blind Character-Level Deciphering on RemoteFox's 16-Sign Reduced Alphabet (`LAT`/`ITA`/`GER`) ---
+  PLANT RF16_DIRECT | match=16/16 sh=(0, 0, 0, 0) (true=(0, 0, 0, 0)) | H_char tr=3.180 ev=3.102 (true LAT ~3.18)
+  PLANT RF16_WHEEL  | match=16/16 sh=(0, 5, 11, 14) (true=(0, 5, 11, 14)) | H_char tr=3.180 ev=3.102 (true LAT ~3.18)
+
+  [ZL RF16] Empirical reduced-B char 3-gram H=2.307 b/sign (n_ev_signs=40648)
+    LAT DIRECT | H_char tr=3.754 ev=3.764 (vs emp +1.457) sh=(0, 0, 0, 0) | f66r.50: ori esura eocura cgo cubca prra
+    LAT WHEEL  | H_char tr=3.767 ev=3.770 (vs emp +1.462) sh=(0, 0, 0, 0)
+    ITA DIRECT | H_char tr=3.782 ev=3.783 (vs emp +1.476) sh=(0, 0, 0, 0) | f66r.50: tco epica etrica rgt ribra scca
+    ITA WHEEL  | H_char tr=3.807 ev=3.789 (vs emp +1.482) sh=(0, 0, 0, 0)
+    GER DIRECT | H_char tr=3.683 ev=3.701 (vs emp +1.394) sh=(0, 0, 0, 0) | f66r.50: lod ensou elisou icl ispiu aoou
+    GER WHEEL  | H_char tr=3.792 ev=3.806 (vs emp +1.498) sh=(0, 0, 0, 0)
+
+  [ZL RF16_NOQ] Empirical reduced-B char 3-gram H=2.457 b/sign (n_ev_signs=36702)
+    LAT DIRECT | H_char tr=3.778 ev=3.787 (vs emp +1.330) sh=(0, 0, 0, 0)
+    LAT WHEEL  | H_char tr=3.809 ev=3.845 (vs emp +1.389) sh=(0, 0, 0, 0)
+    ITA DIRECT | H_char tr=3.835 ev=3.828 (vs emp +1.371) sh=(0, 0, 0, 0)
+    ITA WHEEL  | H_char tr=3.895 ev=3.920 (vs emp +1.463) sh=(0, 0, 0, 0)
+    GER DIRECT | H_char tr=3.714 ev=3.743 (vs emp +1.286) sh=(0, 0, 0, 0)
+    GER WHEEL  | H_char tr=3.807 ev=3.861 (vs emp +1.404) sh=(0, 0, 0, 0)
+
+  [IT RF16] Empirical reduced-B char 3-gram H=2.317 b/sign (n_ev_signs=40687)
+    LAT DIRECT | H_char tr=3.752 ev=3.742 (vs emp +1.425) sh=(0, 0, 0, 0)
+    LAT WHEEL  | H_char tr=3.755 ev=3.759 (vs emp +1.442) sh=(0, 0, 0, 0)
+    ITA DIRECT | H_char tr=3.822 ev=3.817 (vs emp +1.499) sh=(0, 0, 0, 0)
+    ITA WHEEL  | H_char tr=3.811 ev=3.820 (vs emp +1.503) sh=(0, 0, 0, 0)
+    GER DIRECT | H_char tr=3.808 ev=3.836 (vs emp +1.519) sh=(0, 0, 0, 0)
+    GER WHEEL  | H_char tr=3.808 ev=3.836 (vs emp +1.519) sh=(0, 0, 0, 0)
+
+  [IT RF16_NOQ] Empirical reduced-B char 3-gram H=2.467 b/sign (n_ev_signs=36743)
+    LAT DIRECT | H_char tr=3.902 ev=3.895 (vs emp +1.428) sh=(0, 0, 0, 0)
+    LAT WHEEL  | H_char tr=3.738 ev=3.748 (vs emp +1.281) sh=(0, 0, 0, 0)
+    ITA DIRECT | H_char tr=3.876 ev=3.885 (vs emp +1.418) sh=(0, 0, 0, 0)
+    ITA WHEEL  | H_char tr=3.876 ev=3.885 (vs emp +1.418) sh=(0, 0, 0, 0)
+    GER DIRECT | H_char tr=3.752 ev=3.770 (vs emp +1.303) sh=(0, 0, 0, 0)
+    GER WHEEL  | H_char tr=3.727 ev=3.756 (vs emp +1.289) sh=(0, 0, 0, 0)
+
+--- PART 3: Unsupervised 17-Class Exchange Clustering Over Reduced Bodies (`Reduced_noP`, `ODD -> EVEN`) ---
+  Reduced_noP vocab on ODD: 1735 types (top-200 cover 81.8% of tokens!)
+  PLANT BODY17 (200 bodies, B-density) | purity=0.81 | EVEN bits: Uni=6.286 WordBG=6.492 Class17=6.000 (dUni=-0.287, dBG=-0.492)
+  REAL Currier B (ZL) Reduced_noP    | EVEN bits: Uni=8.888 WordBG=9.483 Class17=8.763 (dUni=-0.126, dBG=-0.720)
+  REAL Currier B (IT) Reduced_noP    | EVEN bits: Uni=8.915 WordBG=9.524 Class17=8.793 (dUni=-0.122, dBG=-0.731)

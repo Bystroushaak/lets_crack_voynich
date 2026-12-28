@@ -1,0 +1,49 @@
+==============================================================================================================================
+M112: ABJAD/SEMITIC (`HEB`, `ARA`, `LAT_ABJ`) BLIND DECIPHERING + FORENSIC DISSECTION OF HAND-2 `r_mean` WAVE
+==============================================================================================================================
+
+--- PART 2: Forensic Dissection of Surviving `r_mean` Wave (`k/t` & `e/ee`, M106, Currier B & Hand 2) ---
+  ZL Currier B k/t  | slope_r=-0.048(b=-0.041) | L1:ex=+0.060(z=+3.1,p=  0) L2:ex=+0.042(z=+1.9,p=  8) L3:ex=+0.008(z=+0.3,p=115) | detrend ex=+0.060(z=+3.1,p=  0) | DIFF_W ex=+0.046(z=+2.3,p=  3)
+  ZL Currier B e/ee | slope_r=-0.061(b=-0.027) | L1:ex=+0.072(z=+3.8,p=  0) L2:ex=+0.005(z=+0.2,p=118) L3:ex=+0.035(z=+1.3,p= 25) | detrend ex=+0.069(z=+3.6,p=  0) | DIFF_W ex=+0.027(z=+1.4,p= 21)
+  ZL Hand 2    k/t  | slope_r=-0.001(b=-0.001) | L1:ex=+0.065(z=+2.7,p=  0) L2:ex=+0.057(z=+2.1,p=  6) L3:ex=+0.004(z=+0.1,p=132) | detrend ex=+0.065(z=+2.7,p=  0) | DIFF_W ex=+0.048(z=+2.0,p=  7)
+  ZL Hand 2    e/ee | slope_r=-0.077(b=-0.033) | L1:ex=+0.102(z=+3.9,p=  0) L2:ex=+0.031(z=+1.1,p= 39) L3:ex=+0.038(z=+1.2,p= 38) | detrend ex=+0.096(z=+3.7,p=  0) | DIFF_W ex=+0.036(z=+1.4,p= 26)
+  IT Currier B k/t  | slope_r=-0.062(b=-0.052) | L1:ex=+0.061(z=+3.2,p=  0) L2:ex=+0.040(z=+1.9,p= 12) L3:ex=+0.010(z=+0.4,p=113) | detrend ex=+0.061(z=+3.2,p=  0) | DIFF_W ex=+0.047(z=+2.5,p=  2)
+  IT Currier B e/ee | slope_r=-0.049(b=-0.022) | L1:ex=+0.078(z=+4.0,p=  0) L2:ex=+0.020(z=+1.0,p= 50) L3:ex=+0.053(z=+2.3,p=  4) | detrend ex=+0.075(z=+3.9,p=  0) | DIFF_W ex=+0.034(z=+1.7,p= 13)
+  IT Hand 2    k/t  | slope_r=-0.013(b=-0.011) | L1:ex=+0.062(z=+2.6,p=  2) L2:ex=+0.051(z=+1.8,p=  4) L3:ex=+0.007(z=+0.2,p=124) | detrend ex=+0.062(z=+2.6,p=  2) | DIFF_W ex=+0.044(z=+1.6,p= 19)
+  IT Hand 2    e/ee | slope_r=-0.083(b=-0.036) | L1:ex=+0.107(z=+3.7,p=  0) L2:ex=+0.032(z=+1.1,p= 39) L3:ex=+0.070(z=+2.2,p=  5) | detrend ex=+0.100(z=+3.5,p=  0) | DIFF_W ex=+0.046(z=+1.6,p= 21)
+
+--- PART 1: Abjad / Semitic (`HEB`, `ARA`) & Vowelless-Latin (`LAT_ABJ`) Blind Deciphering ---
+
+  [1A] Character-Level on RemoteFox 16-Sign Reduced Alphabet (`RF16_DIRECT` & `RF16_WHEEL`):
+    [HEB    ] Period 16-sign 3-gram entropy ref: 3.663 b/sign
+    [ARA    ] Period 16-sign 3-gram entropy ref: 3.511 b/sign
+    [LAT_ABJ] Period 16-sign 3-gram entropy ref: 3.271 b/sign
+    PLANT HEB RF16_DIRECT | match=16/16 sh=(0, 0, 0, 0) | H_char tr=3.640 ev=3.644
+    PLANT HEB RF16_WHEEL  | match=16/16 sh=(0, 3, 9, 13) | H_char tr=3.640 ev=3.644
+    ZL HEB     RF16_DIRECT | H_char tr=3.644 ev=3.635 (vs emp +1.328) sh=(0, 0, 0, 0)
+    ZL HEB     RF16_WHEEL  | H_char tr=3.633 ev=3.631 (vs emp +1.324) sh=(0, 0, 0, 0)
+    ZL ARA     RF16_DIRECT | H_char tr=3.730 ev=3.715 (vs emp +1.408) sh=(0, 0, 0, 0)
+    ZL ARA     RF16_WHEEL  | H_char tr=3.720 ev=3.714 (vs emp +1.406) sh=(0, 0, 0, 0)
+    ZL LAT_ABJ RF16_DIRECT | H_char tr=4.019 ev=4.066 (vs emp +1.759) sh=(0, 0, 0, 0)
+    ZL LAT_ABJ RF16_WHEEL  | H_char tr=4.041 ev=4.092 (vs emp +1.785) sh=(0, 0, 0, 0)
+    IT HEB     RF16_DIRECT | H_char tr=3.655 ev=3.669 (vs emp +1.352) sh=(0, 0, 0, 0)
+    IT HEB     RF16_WHEEL  | H_char tr=3.612 ev=3.617 (vs emp +1.300) sh=(0, 0, 0, 0)
+    IT ARA     RF16_DIRECT | H_char tr=3.722 ev=3.729 (vs emp +1.412) sh=(0, 0, 0, 0)
+    IT ARA     RF16_WHEEL  | H_char tr=3.722 ev=3.729 (vs emp +1.412) sh=(0, 0, 0, 0)
+    IT LAT_ABJ RF16_DIRECT | H_char tr=4.028 ev=4.093 (vs emp +1.776) sh=(0, 0, 0, 0)
+    IT LAT_ABJ RF16_WHEEL  | H_char tr=3.992 ev=4.057 (vs emp +1.739) sh=(0, 0, 0, 0)
+
+  [1B] 1-Letter (`HEAD17`, `TAIL17`) & 2-Letter (`DIGRAM_HT`) Under `probes.score` (`HEB` & `ARA`):
+    PLANT ARA DIGRAM_DIRECT | H=17/17 T=17/17 | EVEN: Base=11.092 Null=11.176 Solv=11.033 (dBase=-0.058, dNull=-0.142) | 67-CLN dNull=+0.013
+    ZL HEB HEAD_DIRECT   | H ev=4.375 | EVEN=13.330 (dBase=+2.088, dNull=+0.818) | 67-CLN dNull=+0.563
+    ZL HEB TAIL_DIRECT   | H ev=4.645 | EVEN=13.264 (dBase=+2.023, dNull=+0.722) | 67-CLN dNull=+0.759
+    ZL HEB DIGRAM_DIRECT | H ev=4.306 | EVEN=14.529 (dBase=+3.287, dNull=+1.536) | 67-CLN dNull=+1.810
+    ZL ARA HEAD_DIRECT   | H ev=4.560 | EVEN=13.515 (dBase=+2.274, dNull=+1.003) | 67-CLN dNull=+0.991
+    ZL ARA TAIL_DIRECT   | H ev=4.998 | EVEN=13.617 (dBase=+2.376, dNull=+1.074) | 67-CLN dNull=+1.375
+    ZL ARA DIGRAM_DIRECT | H ev=4.520 | EVEN=14.957 (dBase=+3.716, dNull=+1.964) | 67-CLN dNull=+1.788
+    IT HEB HEAD_DIRECT   | H ev=4.381 | EVEN=13.364 (dBase=+2.078, dNull=+0.817) | 67-CLN dNull=+0.634
+    IT HEB TAIL_DIRECT   | H ev=4.659 | EVEN=13.321 (dBase=+2.035, dNull=+0.740) | 67-CLN dNull=+0.916
+    IT HEB DIGRAM_DIRECT | H ev=4.311 | EVEN=14.576 (dBase=+3.290, dNull=+1.540) | 67-CLN dNull=+1.762
+    IT ARA HEAD_DIRECT   | H ev=4.547 | EVEN=13.530 (dBase=+2.243, dNull=+0.982) | 67-CLN dNull=+1.006
+    IT ARA TAIL_DIRECT   | H ev=4.988 | EVEN=13.650 (dBase=+2.363, dNull=+1.069) | 67-CLN dNull=+1.246
+    IT ARA DIGRAM_DIRECT | H ev=4.535 | EVEN=15.026 (dBase=+3.739, dNull=+1.990) | 67-CLN dNull=+2.232
