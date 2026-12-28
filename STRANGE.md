@@ -37,7 +37,7 @@ The Voynich manuscript looks like a book: about 240 pages, plants, stars, bathin
 
 ## Altogether
 
-No real text we measured has the hard properties of the manuscript at once, and none of the 74 machines and ciphers we built writes a text like it. Whatever made it was not an ordinary language, not a simple cipher and not careless nonsense.
+No real text we measured has the hard properties of the manuscript at once. We tried 197 families of machines and ciphers, among them more than a million programs of the wheel, and the lab added 195 more runs; none writes a text like it. Whatever made it was not an ordinary language, not a simple cipher and not careless nonsense.
 
 ## The human side
 
