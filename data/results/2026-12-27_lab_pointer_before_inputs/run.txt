@@ -1,0 +1,65 @@
+=== 1. ROUND-TRIP VERIFICATION ===
+  fix[10,13] across=1   : 200/200 round-trip OK (138 unique)
+  fix[10]    across=1   : 200/200 round-trip OK (152 unique)
+  fix[13]    across=1   : 200/200 round-trip OK (142 unique)
+  no-fix     across=1   : 200/200 round-trip OK (168 unique)
+  fix[10,13] across=0   : 200/200 round-trip OK (155 unique)
+  no-fix     across=0   : 200/200 round-trip OK (161 unique)
+
+=== 2. CLEAN PAGES (f66r + f85r1): FORBIDDEN MID-LINE WORDS UNDER [10,13]->P1 ===
+  input 10 -> P1        : col=0 4/22 (18.2%), mid-line col>=1 15/312 (4.8%) -> 15 forbidden tokens
+    f66r.55   chctho -> rotaiin
+    f66r.61   daly -> daiin
+    f66r.62   cheeky -> daiir
+    f66r.62   y -> daiin
+    f66r.68   ol -> daiin
+    f66r.68   daiin -> daiin
+    f66r.74   qoky -> daiin
+    f66r.82   otcheo -> daiin
+    f85r1.4   qokechy -> daiin
+    f85r1.8   qodal -> daiin
+    f85r1.12  oto -> daiin
+    f85r1.20  qokchdy -> dy
+  input 13 -> P1        : col=0 0/22 (0.0%), mid-line col>=1 2/312 (0.6%) -> 2 forbidden tokens
+    f85r1.31  shdar -> ypchdar
+    f85r1.31  dar -> ypchdy
+  inputs [10,13] -> P1  : col=0 4/22 (18.2%), mid-line col>=1 17/312 (5.4%) -> 17 forbidden tokens
+    f66r.55   chctho -> rotaiin
+    f66r.61   daly -> daiin
+    f66r.62   cheeky -> daiir
+    f66r.62   y -> daiin
+    f66r.68   ol -> daiin
+    f66r.68   daiin -> daiin
+    f66r.74   qoky -> daiin
+    f66r.82   otcheo -> daiin
+    f85r1.4   qokechy -> daiin
+    f85r1.8   qodal -> daiin
+    f85r1.12  oto -> daiin
+    f85r1.20  qokchdy -> dy
+  f66r.68 `ol daiin daiin`: with fix[10,13] ways=0, without fix ways=1
+
+=== 3. PLANT CALIBRATION (PLANT_FIX[10,13] from Frame.write) ===
+  PLANT_FIX forbidden [10,13]: col=0 6/88 (6.82%), mid-line col>=1 0/754 (0.00%)
+  PLANT_FIX pair_pass vs seam_matched: obs=100.00% null=76.14%±1.12% z=+21.34 p=0/200 (pairs=754)
+
+=== 4. CURRIER B (ZL & IT, PROSE P*): FORBIDDEN MID-LINE TOKENS & SEAM-MATCHED NULL ===
+  --- Currier B (ZL), 83 folios, 2449 prose lines ---
+    forbidden input 10 -> P1      : col=0 113/889 (12.71%), mid-line col>=1 440/11701 (3.76%)
+    forbidden input 13 -> P1      : col=0 0/889 (0.00%), mid-line col>=1 10/11701 (0.09%)
+    forbidden inputs [10,13] -> P1: col=0 113/889 (12.71%), mid-line col>=1 450/11701 (3.85%)
+    fix[10,13] across=1    (n=6627): seam_matched obs=46.96% null=46.57%±0.23% z=+1.67 p=11/200
+    fix[10]    across=1    (n=6627): seam_matched obs=40.59% null=40.20%±0.26% z=+1.48 p=16/200
+    fix[13]    across=1    (n=6627): seam_matched obs=43.35% null=42.89%±0.25% z=+1.87 p=7/200
+    no-fix     across=1    (n=6627): seam_matched obs=36.99% null=36.59%±0.25% z=+1.59 p=14/200
+    fix[10,13] across=0    (n=6627): seam_matched obs=55.18% null=55.50%±0.24% z=-1.29 p=185/200
+    no-fix     across=0    (n=6627): seam_matched obs=40.46% null=40.79%±0.29% z=-1.13 p=175/200
+  --- Currier B (IT), 82 folios, 2437 prose lines ---
+    forbidden input 10 -> P1      : col=0 108/826 (13.08%), mid-line col>=1 450/11319 (3.98%)
+    forbidden input 13 -> P1      : col=0 0/826 (0.00%), mid-line col>=1 12/11319 (0.11%)
+    forbidden inputs [10,13] -> P1: col=0 108/826 (13.08%), mid-line col>=1 462/11319 (4.08%)
+    fix[10,13] across=1    (n=6232): seam_matched obs=45.33% null=45.10%±0.24% z=+0.95 p=32/200
+    fix[10]    across=1    (n=6232): seam_matched obs=38.96% null=38.68%±0.26% z=+1.05 p=30/200
+    fix[13]    across=1    (n=6232): seam_matched obs=41.90% null=41.58%±0.26% z=+1.21 p=25/200
+    no-fix     across=1    (n=6232): seam_matched obs=35.53% null=35.18%±0.30% z=+1.17 p=24/200
+    fix[10,13] across=0    (n=6232): seam_matched obs=55.01% null=55.52%±0.23% z=-2.21 p=198/200
+    no-fix     across=0    (n=6232): seam_matched obs=40.18% null=40.50%±0.28% z=-1.17 p=181/200

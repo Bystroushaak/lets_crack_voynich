@@ -1,0 +1,93 @@
+====================================================================================================
+M149: ATTACKING SURVIVING 2-TAP & STATEFUL CODECS (`R17_2TAP_SEED`, `TWOTAP_1L`, `ZIPF_HUFF_STATE`)
+====================================================================================================
+
+--- ATTACK 1A: WHOLE-WORD PAIR EXCESS OVER GLOBAL 9-STATE SEAM ---
+  PLANT R17_2TAP_SEED (LAT)    (pairs= 8877):
+    OffDiag chi2 :  4849.5 vs  4603.0 (z= +4.19, p= 0/60)
+    TopSing s_max:    10.7 vs    10.6 (z= +0.16, p=25/60)
+    MaxImag |im| :     5.3 vs     4.7 (z= +1.90, p= 2/60)
+  PLANT R17_2TAP_SEED (ITA)    (pairs= 9117):
+    OffDiag chi2 :  4994.2 vs  4724.2 (z= +4.20, p= 0/60)
+    TopSing s_max:    11.4 vs    10.8 (z= +1.89, p= 5/60)
+    MaxImag |im| :     5.1 vs     4.8 (z= +1.14, p=10/60)
+  PLANT R17_2TAP_SEED (GER)    (pairs= 9006):
+    OffDiag chi2 :  4960.1 vs  4659.9 (z= +5.67, p= 0/60)
+    TopSing s_max:    10.7 vs    10.7 (z= +0.25, p=27/60)
+    MaxImag |im| :     4.9 vs     4.7 (z= +0.92, p=11/60)
+  PLANT ZIPF_HUFF_STATE (LAT)  (pairs= 7949):
+    OffDiag chi2 :  4545.5 vs  4617.8 (z= -1.37, p=55/60)
+    TopSing s_max:    11.5 vs    11.1 (z= +1.12, p= 8/60)
+    MaxImag |im| :     5.3 vs     5.1 (z= +0.42, p=21/60)
+  PLANT TWOTAP_1L (LAT)        (pairs= 7570):
+    OffDiag chi2 :  4609.6 vs  4691.6 (z= -1.57, p=56/60)
+    TopSing s_max:    11.2 vs    11.3 (z= -0.30, p=32/60)
+    MaxImag |im| :     5.2 vs     5.2 (z= -0.23, p=31/60)
+  REAL CURRIER B (ZL)          (pairs= 8345):
+    OffDiag chi2 :  5642.5 vs  4637.5 (z=+17.15, p= 0/60)
+    TopSing s_max:    22.5 vs    11.1 (z=+37.05, p= 0/60)
+    MaxImag |im| :     5.5 vs     5.2 (z= +0.73, p=14/60)
+  REAL CURRIER B (IT)          (pairs= 8005):
+    OffDiag chi2 :  5192.7 vs  4489.9 (z=+12.31, p= 0/60)
+    TopSing s_max:    18.7 vs    11.1 (z=+21.66, p= 0/60)
+    MaxImag |im| :     4.7 vs     5.1 (z= -1.51, p=56/60)
+
+--- ATTACK 1B: WHOLE-WORD PAIR EXCESS OVER WITHIN-FOLIO 9-STATE SEAM (REMOVES SECTION TOPIC!) ---
+  PLANT R17_2TAP_SEED (LAT)    (pairs= 8877):
+    OffDiag chi2 :  4580.6 vs  4329.3 (z= +4.83, p= 0/60)
+    TopSing s_max:    10.7 vs    10.4 (z= +0.89, p=11/60)
+    MaxImag |im| :     5.1 vs     4.6 (z= +2.07, p= 2/60)
+  PLANT R17_2TAP_SEED (ITA)    (pairs= 9117):
+    OffDiag chi2 :  4731.0 vs  4437.6 (z= +5.15, p= 0/60)
+    TopSing s_max:    11.4 vs    10.5 (z= +2.87, p= 0/60)
+    MaxImag |im| :     4.8 vs     4.6 (z= +0.99, p=12/60)
+  PLANT R17_2TAP_SEED (GER)    (pairs= 9006):
+    OffDiag chi2 :  4658.2 vs  4391.0 (z= +5.85, p= 0/60)
+    TopSing s_max:    10.4 vs    10.4 (z= +0.00, p=27/60)
+    MaxImag |im| :     5.0 vs     4.6 (z= +1.43, p= 5/60)
+  PLANT ZIPF_HUFF_STATE (LAT)  (pairs= 7949):
+    OffDiag chi2 :  4291.0 vs  4337.3 (z= -0.98, p=52/60)
+    TopSing s_max:    11.3 vs    10.8 (z= +1.63, p= 5/60)
+    MaxImag |im| :     5.1 vs     5.0 (z= +0.37, p=18/60)
+  REAL CURRIER B (ZL)          (pairs= 8345):
+    OffDiag chi2 :  4783.5 vs  4218.4 (z=+10.78, p= 0/60)
+    TopSing s_max:    18.9 vs    10.8 (z=+27.49, p= 0/60)
+    MaxImag |im| :     5.4 vs     5.0 (z= +1.45, p= 5/60)
+  REAL CURRIER B (IT)          (pairs= 8005):
+    OffDiag chi2 :  4410.0 vs  4088.3 (z= +5.88, p= 0/60)
+    TopSing s_max:    14.7 vs    10.7 (z= +9.80, p= 0/60)
+    MaxImag |im| :     4.4 vs     4.9 (z= -1.86, p=59/60)
+
+--- ATTACK 2: PARAMETER-FREE 3-BODY SLICE SPECTRUM (`u`-FIXED CIRCULANT FOR `TWOTAP_1L`) ---
+  PLANT TWOTAP_1L (LAT)        (triples=  930, slices=35):
+    3-body chi2  : 1210.00 vs 1224.55 (z= -1.31, p=55/60)
+    Mean s_max(Z):    2.86 vs    2.80 (z= +1.20, p= 6/60)
+    Mean |im|(Z) :    0.75 vs    0.79 (z= -0.96, p=51/60)
+  PLANT TWOTAP_1L (ITA)        (triples=  901, slices=35):
+    3-body chi2  : 1169.89 vs 1167.90 (z= +0.14, p=21/60)
+    Mean s_max(Z):    2.82 vs    2.84 (z= -0.41, p=40/60)
+    Mean |im|(Z) :    0.74 vs    0.81 (z= -1.86, p=60/60)
+  PLANT TWOTAP_1L (GER)        (triples=  830, slices=35):
+    3-body chi2  : 1010.00 vs 1022.04 (z= -1.08, p=52/60)
+    Mean s_max(Z):    2.65 vs    2.69 (z= -0.65, p=44/60)
+    Mean |im|(Z) :    0.76 vs    0.76 (z= -0.01, p=26/60)
+  PLANT R17_2TAP_SEED (LAT)    (triples=  844, slices=35):
+    3-body chi2  :  844.50 vs  796.56 (z= +2.70, p= 0/60)
+    Mean s_max(Z):    3.40 vs    3.31 (z= +0.94, p=11/60)
+    Mean |im|(Z) :    0.94 vs    0.93 (z= +0.16, p=26/60)
+  REAL CURRIER B (ZL)          (triples= 1269, slices=35):
+    3-body chi2  : 1756.75 vs 1736.96 (z= +1.03, p= 7/60)
+    Mean s_max(Z):    3.21 vs    3.18 (z= +0.66, p=17/60)
+    Mean |im|(Z) :    0.92 vs    0.86 (z= +1.43, p= 4/60)
+  REAL CURRIER B (IT)          (triples= 1208, slices=35):
+    3-body chi2  : 1543.81 vs 1538.55 (z= +0.27, p=25/60)
+    Mean s_max(Z):    3.26 vs    3.26 (z= -0.03, p=30/60)
+    Mean |im|(Z) :    0.99 vs    0.89 (z= +2.17, p= 2/60)
+
+--- ATTACK 3: 3-WORD 2-TAP SA BREAKER (`ODD -> EVEN` CROSS-VALIDATION, TOP-80 WORDS) ---
+  PLANT TWOTAP_1L (LAT)        (odd= 811, even= 874): EVEN_LL=-4.3850 vs shuf=-4.3665 (z=-0.50) | H=4.078 vs 4.073 (unif 4.087)
+  PLANT TWOTAP_1L (ITA)        (odd= 832, even= 797): EVEN_LL=-4.4223 vs shuf=-4.4021 (z=-0.46) | H=4.074 vs 4.073 (unif 4.087)
+  PLANT R17_2TAP_SEED (LAT)    (odd= 813, even= 880): EVEN_LL=-4.4193 vs shuf=-4.3652 (z=-1.60) | H=4.071 vs 4.070 (unif 4.087)
+  REAL CURRIER B (ZL, LAT)     (odd=1220, even=1158): EVEN_LL=-4.3095 vs shuf=-4.3420 (z=+1.17) | H=4.081 vs 4.075 (unif 4.087)
+  REAL CURRIER B (IT, LAT)     (odd=1148, even=1102): EVEN_LL=-4.3852 vs shuf=-4.3666 (z=-0.53) | H=4.066 vs 4.074 (unif 4.087)
+  REAL CURRIER B (ZL, ITA)     (odd=1220, even=1158): EVEN_LL=-4.3736 vs shuf=-4.4025 (z=+0.78) | H=4.073 vs 4.073 (unif 4.087)
