@@ -71,8 +71,8 @@ folder	date	verdict	question	result	facts
 2026-10-04_syllable_units	2026-10-04		Is a word of the manuscript a syllable, now that the glued words are cut apart? (RemoteFox, 4 Oct 2026)	it is not a syllable, but for a different reason than before.	
 2026-10-04_word_joints	2026-10-04	no	Is the real space in front of the core of the next word? (RemoteFox, 4 Oct 2026)	no.	
 2026-10-05_cut_classes	2026-10-05		(docs/gramatika/SYNTEZA.md said "five classes by shape, no order of classes" on the words as written): a.	not written	
-2026-10-05_cut_endings	2026-10-05		docs/FAKTA.md P12 (scripts/archive/analysis/grammar_tests2.py, T4) said on the words as written: words with the same ending keep similar company mainly on the right, which is the seam; real languages …	not written	
-2026-10-05_cut_grammar_tests	2026-10-05		the tests behind docs/gramatika/SYNTEZA.md (docs/FAKTA.md P9 to P14) and the class scripts read the words as written.	not written	
+2026-10-05_cut_endings	2026-10-05		docs/FACTS.md P12 (scripts/archive/analysis/grammar_tests2.py, T4) said on the words as written: words with the same ending keep similar company mainly on the right, which is the seam; real languages …	not written	
+2026-10-05_cut_grammar_tests	2026-10-05		the tests behind docs/gramatika/SYNTEZA.md (docs/FACTS.md P9 to P14) and the class scripts read the words as written.	not written	
 2026-10-05_cut_parallels	2026-10-05		1.	not written	
 2026-10-05_cut_texts	2026-10-05		the grammar attempts (docs/gramatika/SYNTEZA.md) read the words as written.	not written	
 2026-10-05_drawing_restart	2026-10-05		Does the scribe start again after a drawing as he does at the start of a line? (RemoteFox, 5 Oct 2026)	the first word after a drawing begins with `d`, `y`, `s` almost as often as the first word of a line (42 against 48 %, inside the same lines 16 %).	
