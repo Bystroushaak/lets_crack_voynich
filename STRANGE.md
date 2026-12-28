@@ -36,7 +36,7 @@ The Voynich manuscript looks like a book: about 240 pages, plants, stars, bathin
 - **Where writing stops, words change.** At the end of a line, before a drawing and at the end of a paragraph, words with a run of `e` (`-edy`, `-eey`) become half as frequent, and words with the tall signs become rarer.
 - **Two "languages" that are one.** The book has two dialects, A and B, with different words and spelling. Measured, they are at least as close to each other as two works in one real language.
 - **The page sets the words.** How many `e` and `i` stand in the words changes from page to page, and neighbouring pages are alike, as if something had been set for each page and moved a little for the next.
-- **A wheel of signs.** On f57v stand concentric rings of single signs, seventeen signs four times around (the picture above). The same signs are the ones the book writes at the edges of words. We take the wheel as the tool the text was written with, and look for how it was used.
+- **A wheel of signs.** On f57v stand concentric rings of single signs, seventeen signs four times around (the picture above). We take the wheel as the tool the text was written with, and look for how it was used.
 
 ## Altogether
 
@@ -53,6 +53,19 @@ RemoteFox's objections from the debate of 3 and 4 Oct. They are not measurements
 - **The pictures are open.** Whoever hides a text usually does not show what it is about. Here it is visible that it is about plants, baths and stars; hidden is only what is said about them.
 - **Nobody watched the rules, and yet they hold.** Composing words by a prescription is, without a computer, mechanical work on paper. In it one errs, nobody sees the errors and they are not easy to verify. And there was no reason to try: for hundreds of years nobody would tell the difference from a roll of dice. The rules that hold the text could thus not have been kept consciously. They must fall out of the procedure by themselves, as a side effect: of a language, of a habit of the hand, or of an aid.
 - **Chance would look different.** A text that arose without rules would have lots of errors and no structure. This one has structure everywhere and almost no errors.
+
+### The book shows its tool
+
+RemoteFox reads f57v together with f66r as the device and an example of its use ([Folio f57v as a cipher machine](remotefox/remotefox_f57v_cipher_machine.md)). What on the parchment points that way:
+
+- **Made for a hand, not a protractor.** The row of 17 signs stands four times around the wheel. Hand-drawn quarters are not equal, so turning a disc to a named sign works where an angle would not.
+- **Five signs that never write words.** Five signs of the row (`v`, `169v`, `170`, `171`, `172`) never stand in an ordinary word of the book. On a cipher wheel those are what you set, not what you write.
+- **One deliberate difference.** The four copies of the row are identical except at place 9: `f` in the first two quarters, `p` in the other two.
+- **One `q` for the whole book.** The wheel has `q` exactly once, in `qokar` on the outer ring, and 13.9 % of the words of the book start with it.
+- **The wheel speaks the book's edges.** The signs of the wheel are the ones the book writes at the edges of words and lines, 21 of 23 kinds.
+- **The manual is on the same sheet.** f66r, the other half of the same parchment sheet, has a column in its margin written with the wheel's own signs; `169` and `172` stand nowhere else in the book.
+
+![The wheel on f57v with our transcription above each ring: words in blue, single marks in red, signs found only on the wheel in violet](images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
 ## Where next
 
