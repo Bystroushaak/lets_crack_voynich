@@ -31,7 +31,7 @@ folder	date	verdict	question	result	facts
 2026-10-02_substitution_solver	2026-10-02	holds	Simple substitution, solved by brute search, against every text of the corpus.	holds only for strict 1:1 substitution with word spaces.	
 2026-10-02_todo_anchors	2026-10-02	holds	Deferred questions about anchors (plants, real texts, repeated runs, the scribe's recipe), one function each.	holds that there are more of them.	P41
 2026-10-02_todo_debts	2026-10-02		The measurement debts of TODO.md (section 9), one function per question.	not written	
-2026-10-02_todo_mechanism	2026-10-02	open; a clean disc was not confirmed / does not hold	Tests T1 to T7 of docs/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a contraction of keywords with marks for common words, M3 a word as a table cell, M4 the seam as …	the circle was not confirmed, but mere avoidance is not enough.	E21
+2026-10-02_todo_mechanism	2026-10-02	open; a clean disc was not confirmed / does not hold	Tests T1 to T7 of docs/archiv/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a contraction of keywords with marks for common words, M3 a word as a table cell, M4 the …	the circle was not confirmed, but mere avoidance is not enough.	E21
 2026-10-02_todo_scripts	2026-10-02		Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026).	not written	
 2026-10-02_turing	2026-10-02	holds	not written	holds.	
 2026-10-02_variant_script_sieve	2026-10-02	weak	Can a normal running text, written in a script with several shapes per letter, look like Voynich B?	weak.	
@@ -42,7 +42,7 @@ folder	date	verdict	question	result	facts
 2026-10-03_glued_words	2026-10-03		Are the words written together a slip of the scribe, or a way of spacing? (RemoteFox, 3 Oct 2026)	it is not a random error, it is a habit of spacing for short pieces; it makes up half of the "words written once".	A17
 2026-10-03_grille_test	2026-10-03	a grid of fixed size is not in the manuscript	Can a turning grille be seen in a text? A search for the period it leaves.	a grille of fixed size is not in the manuscript.	
 2026-10-03_group_keys	2026-10-03	holds	Are there keys or turned rotors behind the groups of the text? (RemoteFox, 3 Oct 2026)	holds (it is neither a key nor a rotor), with one exception in the count of commas.	H17
-2026-10-03_kralyk_tests	2026-10-03	holds	Tests K3 to K6 of docs/hypotezy_agenti/kralyk.md ("Co by rozhodlo"), 3 Oct 2026.	holds for copying at strength 0.30 and more, weak for weaker.	
+2026-10-03_kralyk_tests	2026-10-03	holds	Tests K3 to K6 of docs/archiv/hypotezy_agenti/kralyk.md ("Co by rozhodlo"), 3 Oct 2026.	holds for copying at strength 0.30 and more, weak for weaker.	
 2026-10-03_line_groups	2026-10-03	holds	Do lines that begin with the same letter carry different words? (RemoteFox, 3 Oct 2026)	holds (they do not).	
 2026-10-03_line_key_relations	2026-10-03	holds	Does the first glyph of a line change the relations inside the line, with the frequencies left as they are?	holds (it does not).	
 2026-10-03_line_letter	2026-10-03	holds	Does the extra letter at the start of a line set the first word, or is it only chosen by it? (RemoteFox, 3 Oct 2026)	holds (it does not).	
