@@ -1,5 +1,5 @@
 """
-Do docs/FAKTA.md and TODO.md, now an introduction, prose and the directives {fakta} and {todo}, say what the
+Do docs/FACTS.md and TODO.md, now an introduction, prose and the directives {fakta} and {todo}, say what the
 hand-written pages said? Expands every directive of the page with its renderer over the registers in the working
 tree and compares the result with the page at a git revision (the last hand-written one), line by line and as
 rendered HTML.
@@ -26,7 +26,7 @@ from tools.site.markdown import MARKDOWN
 from tools.site.directives.rows import rooted_links
 
 ROOT = Path(__file__).resolve().parents[3]
-PAGES = ("docs/FAKTA.md", "TODO.md")
+PAGES = ("docs/FACTS.md", "TODO.md")
 HTML_BLOCK = re.compile(r"<(?:tr|li|p|h\d)>.*?</(?:tr|li|p|h\d)>", re.DOTALL)
 
 

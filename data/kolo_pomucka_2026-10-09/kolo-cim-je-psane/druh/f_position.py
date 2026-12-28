@@ -3,7 +3,7 @@ Have the words of the wheel of f57v the shape of a word inside a line, of the fi
 or of the last?
 
 Question   In the paragraphs the first word of a piece of writing (a line, or the part of a line behind a
-           drawing) and the last one are written otherwise than the words between them (docs/FAKTA.md A21,
+           drawing) and the last one are written otherwise than the words between them (docs/FACTS.md A21,
            A28, A35), and RemoteFox holds that the last glyph of the word before is the key of a word. The
            words of the wheel stand between marks and alone. Which of the three shapes have they? And
            where do the labels, the circles and the rays of the book fall, which also stand apart?

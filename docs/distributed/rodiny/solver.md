@@ -36,7 +36,7 @@ On every cut the manuscript behaves like shuffled words: the solver sees only th
 
 - Scripts: `scripts/archive/reverzni_solver.py` (`--ladder`, `--bench`), `scripts/archive/lamac_solver.py`.
 - Printouts: `data/results/2026-10-16_reverzni_solver/reverzni_solver_run.txt`, `data/results/2026-10-16_reverzni_solver_ladder/reverzni_solver_ladder_run.txt`.
-- FAKTA: I125, I126 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I125, I126 in the [measurement tables](../../FACTS.md).
 - Write-ups: [reverse solver](../../archiv/EXPERIMENTY_do_2026-10-29.md#reverzni-solver-slova-rozsekana-na-polozky-kola-otoceni-sdilene-na-radku-i125-brana), [ladder of freedom](../../archiv/EXPERIMENTY_do_2026-10-29.md#reverzni-solver-zebrik-volnosti-i126); alphabet canon `../../remotefox/remotefox_abeceda.md`.
 
 Status: **done** (16 Oct).

@@ -5,7 +5,7 @@ The table "what is excluded as a cipher" of SIFRA.md was measured on the text as
 habit of spacing and the text can be cut (scripts/unglued.py, careful and loose form). Here the old scripts of
 four classes are run again as they are, on the text as written and on both cuts:
 
-order     Letters, words, columns rearranged (docs/FAKTA.md E7, E8, E15): transposition.py and grid_order.py.
+order     Letters, words, columns rearranged (docs/FACTS.md E7, E8, E15): transposition.py and grid_order.py.
           E7 has no script (first night, docs/log.md), so it is measured again here: the dependence of two
           words of a line 1 to 4 places apart (mutual information of the TOP commonest words above the same
           words shuffled inside the page, millibits), beginnings qo-, o-, q- before a tall glyph taken off,

@@ -1,6 +1,6 @@
 # Conclusions on the remeasurement (audit of 21 Oct 2026)
 
-Source: `docs/FAKTA.md`, `docs/distributed/rodiny/README.md`, `docs/distributed/rodiny/rodiny.toml`, `remotefox/remotefox_sifra_zjisteni.md`, `docs/archiv/KARTA_2026-10-29.md` (Vyloučeno), the audit of the conversion of 19 Oct, the state of the brute force on 21 Oct ~03:00. The queue was not checked; "queued" and "waiting" follow the records of 21 Oct ~03:00. Nothing was recomputed.
+Source: `docs/FACTS.md`, `docs/distributed/rodiny/README.md`, `docs/distributed/rodiny/rodiny.toml`, `remotefox/remotefox_sifra_zjisteni.md`, `docs/archiv/KARTA_2026-10-29.md` (Vyloučeno), the audit of the conversion of 19 Oct, the state of the brute force on 21 Oct ~03:00. The queue was not checked; "queued" and "waiting" follow the records of 21 Oct ~03:00. Nothing was recomputed.
 
 Defects (abbreviations in the "defect" column):
 

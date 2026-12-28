@@ -1,5 +1,5 @@
 """
-{fakta}, view `tabulka`: rows of docs/fakta/fakta.toml as the tables of FAKTA.md. Most sections have four columns
+{fakta}, view `tabulka`: rows of docs/fakta/fakta.toml as the tables of FACTS.md. Most sections have four columns
 (code and state, claim, numbers, check); O, P and N have their own (`LAYOUTS`). Rows that follow each other with
 the same columns make one table. Arguments: `kody` (list, in this order), or the filters `sekce`, `stav`, `stazeno`.
 """

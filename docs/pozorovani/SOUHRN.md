@@ -6,7 +6,7 @@ Known flaw: in part 6 (f106r–f113v) the reading file lacked the empty lines be
 
 **What the measurements said about it later (state of 5 Oct 2026).** Three observations from the table below have since been measured more precisely; the readers' write-ups are not changed.
 
-- **An extra letter before the first word of a line:** the rule finds it for 24.1 % of first words of a line and reliably only for `y`, `d`, `s`, not for `t` and `p` (`docs/FAKTA.md` A21). Just like the first word of a line, the first word after a drawing that interrupts the line also begins so ([write-up](../archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), A35).
+- **An extra letter before the first word of a line:** the rule finds it for 24.1 % of first words of a line and reliably only for `y`, `d`, `s`, not for `t` and `p` (`docs/FACTS.md` A21). Just like the first word of a line, the first word after a drawing that interrupts the line also begins so ([write-up](../archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), A35).
 - **`-m` at the end of a line:** words on `-am` stand almost only there (135 per thousand last words, 5 inside a line) and words on `-ol` and `-or` avoid the end of a line. Whether a sign changes there or different words stand there cannot be told from the counts ([end of line](konec_radku_m.md), A30 to A33).
 - **Floating `l`, `r`, `s`:** it is a habit in writing spaces, a short piece is written together with the next word depending on which one it is ([split merged words](odlity_korpus.md), A17).
 

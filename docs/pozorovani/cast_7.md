@@ -7,7 +7,7 @@ Range: f114r, f114v, f115r, f115v, f116r (all stars/recipes, language B, quire T
 
 ### Section 1: f114r.1 – f115v.11
 
-**f114r ([hand 3](../../PISARI.md)).** The page is one long block up to f114r.34, then an empty line and a second block f114r.35–45. Inside the first block, however, stands a series of short lines that look like paragraph ends, even though the empty line is missing: `ycheod` (f114r.3, a single word), `qokchedy daiin octhdy` (f114r.13), `lcheey lchedo lcheo dkair` (f114r.21), `or cheo al taiin qokedaiin oeain al s ain ches` (f114r.23), `cheeo daiin sheedy qodaiin ksam chodal olchedy` (f114r.27), f114r.7, f114r.10, f114r.18, f114r.31.
+**f114r ([hand 3](../../SCRIBES.md)).** The page is one long block up to f114r.34, then an empty line and a second block f114r.35–45. Inside the first block, however, stands a series of short lines that look like paragraph ends, even though the empty line is missing: `ycheod` (f114r.3, a single word), `qokchedy daiin octhdy` (f114r.13), `lcheey lchedo lcheo dkair` (f114r.21), `or cheo al taiin qokedaiin oeain al s ain ches` (f114r.23), `cheeo daiin sheedy qodaiin ksam chodal olchedy` (f114r.27), f114r.7, f114r.10, f114r.18, f114r.31.
 
 ![Page f114r: a long block with short lines](../../data/scans/f114r.jpg)
 

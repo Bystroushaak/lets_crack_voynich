@@ -1,6 +1,6 @@
 # Encoder: where a message can sit and how to look for it (2 Oct 2026)
 
-The view of information theory and cryptanalysis. The premise of the assignment: behind the text is an ordinary language and an encoder that a scribe can manage from his head (one or two small tables, one or two operations per unit, a state visible on the page or sustainable in the head, free choices "by dice"). The numbers are from `VLASTNOSTI.md` and `docs/FAKTA.md`; where I count myself, it is marked as an **estimate**. I ran nothing. The tables in the examples are invented for illustration, not found.
+The view of information theory and cryptanalysis. The premise of the assignment: behind the text is an ordinary language and an encoder that a scribe can manage from his head (one or two small tables, one or two operations per unit, a state visible on the page or sustainable in the head, free choices "by dice"). The numbers are from `PROPERTIES.md` and `docs/FACTS.md`; where I count myself, it is marked as an **estimate**. I ran nothing. The tables in the examples are invented for illustration, not found.
 
 Notation: word = a Voynich word; unit = a piece of plaintext (letter, syllable, word); ρ = the share of words that carry the message; g = the mutual information of neighbouring units of the plaintext.
 
@@ -29,7 +29,7 @@ A scribe from the head cannot compress. Latin has about 4.0 bits per letter with
 
 ### A3. What the seam, clusters and sheet weather say
 
-- **[The seam](../../VLASTNOSTI.md#seam-between-words)** (end → beginning of the next word, forward, holds also for words with a single occurrence, the same word has `qo-` after `-y` in 52% and otherwise in 17%): the prefix is not a property of a word, but of a place. The compartment of the prefix (1.41 bits) is thus either a habit, or a channel keyed by a visible state. It does not carry dictionary content.
+- **[The seam](../../PROPERTIES.md#seam-between-words)** (end → beginning of the next word, forward, holds also for words with a single occurrence, the same word has `qo-` after `-y` in 52% and otherwise in 17%): the prefix is not a property of a word, but of a place. The compartment of the prefix (1.41 bits) is thus either a habit, or a channel keyed by a visible state. It does not carry dictionary content.
 - **The ending** alternates on the same core in one line (P3) and follows the sheet (H4, H9). The core knows 0.85 of 2.24 bits about it. About 1.4 bits remain free and of these 0.07–0.2 is taken by the sheet.
 - **Clusters of cores** (word skeletons cluster 1.5–1.7, H8): the core cannot be a letter or a syllable under a fixed table, because the frequencies of letters are stable in blocks of 200 words (a cipher with a fixed key 0.9–1.0). The core is either a unit of the size of a word (a topic), or a habit with a slow state, or a table that changes by sheets.
 - **[Repeated series of 4 words](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5.6 per 1,000** against a median of 87: a fixed mapping word to word is excluded. A key with n equally frequent values lowers the number of repetitions n-fold; from a median of 87 to below 5.6 we need n ≥ 16, from the fifth percentile (14) n ≥ 3 suffices.
@@ -56,7 +56,7 @@ Ordered by how easily a 15th-century scribe would do it. For each it is said how
 
 ### 1. An abbreviation over a telegraphic text, ending free
 
-**State.** The last sign of the previous word; [the favour of endings on a sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b).
+**State.** The last sign of the previous word; [the favour of endings on a sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b).
 **Input.** A text stripped of function words (`et`, `in`, `donec` drop out); entries without sentence order.
 **Tables.** A (first letter → compartment of gallows, 8 classes): `c g q → k`, `r l → t`, `p b f → p`, `a e o u → nothing`, `i → l`, `t d → lk`, `s x → lt`, `m n → f`. B (second letter → middle): `a → ch`, `e → e`, `i → ee`, `o → sh`, `u → che`, `r l → she`, another consonant `→ ched`. C (last letter → a triple of endings): `a e → y dy edy`; `i o u → ey eey eedy`; `m n → ain aiin am`; `s → ol al l`; the others `→ ar or r`.
 **Output.** A + B + one ending of the triple (the one that fits the next word and the favour of the sheet); `o-/qo-` before a gallows by the seam.
@@ -75,7 +75,7 @@ Ordered by how easily a 15th-century scribe would do it. For each it is said how
 **Example.** RECIPE: `qokeedy` **`otdy`** `chedy qokain shedy` **`oty`** `ol` **`qoteey`** `chey daiin okal` **`otaiin`** `shedy qokedy` **`otam`** `chol` **`qoty`**.
 **Speed.** The share of words with `t` is about 0.18 (**estimate**: gallows 43–54% × `t` 33–42%), that is 0.18 of a letter per word, in the manuscript about 6,800 letters.
 **Decoder.** A rule of the mark and a table of 16 items.
-**Against the measurements.** ρ = 0.18 is below the ceiling 0.27 for an unmarked stream. But the selected stream nobody measured. Against speak B1 (the surrounding of `k` and `t` similar from 0.965–0.989) and B4 (the share of `aiin` [follows the hand](../../PISARI.md)).
+**Against the measurements.** ρ = 0.18 is below the ceiling 0.27 for an unmarked stream. But the selected stream nobody measured. Against speak B1 (the surrounding of `k` and `t` similar from 0.965–0.989) and B4 (the share of `aiin` [follows the hand](../../SCRIBES.md)).
 **Test.** For every two-form pair (`k/t`, `ch/sh`, `ain/aiin`, `e/ee`, `o/qo`, `p/f`) and both polarities select the subsequence of words with the given value and count the held-out gain of the ending (and of the first sign of the core) from the previous element of the subsequence. Comparison: 1,000 random subsequences of the same size from the same lines. Message: ≥ 0.2 bits. Filler: 0 ± 0.01. The same for about 50 further visible predicates (the word after a line mark, the word before `-m`, length ≥ 7…); it is a generalization of F13.
 
 ### 3. A line key written by a mark at its start

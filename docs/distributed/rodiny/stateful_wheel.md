@@ -43,7 +43,7 @@ A wheel with a state in this family (one path along the wheel of up to 5 moves, 
 
 - Scripts: `scripts/archive/analysis/f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (full run by pieces).
 - Printouts: `data/f66r_stateful_wheel_run.txt` (checks and sample), `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt` (total of the full run, `scripts/archive/f66r_rosetta_summary.py`), `data/pool/lamac_f66r_k*_c23_*_run.txt` (pieces of the full run, line `SUMMARY`).
-- FAKTA: I129 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I129 in the [measurement tables](../../FACTS.md).
 - Write-up: [Stateful Wheel on f66r](../../archiv/EXPERIMENTY_do_2026-10-29.md#stateful-wheel-na-f66r-i129); studies [a the inscription](../../studie/f66r_a_latinsky_napis.md), [b the same text twice](../../studie/f66r_b_stejny_text_dvakrat.md), [c turn per line](../../studie/f66r_c_rotace_per_radek.md).
 
 Status: **done** (Rosetta 17 Oct, full run 715 pieces, 0 hits).

@@ -1,9 +1,9 @@
-# fakta.toml: registry of the rows of the FAKTA tables, source of truth. docs/FAKTA.md carries the introduction, the prose and the {fakta} directives
+# fakta.toml: registry of the rows of the FAKTA tables, source of truth. docs/FACTS.md carries the introduction, the prose and the {fakta} directives
 # that render the tables from this file; it is written by hand only here.
 # Fields: kod, stav (✔ ⚠ ✖ and other marks; missing when the row has none), sekce (section letter), stazeno = true
 # (section N), fakt, veta (one sentence for the AI digest, only where `fakt` is long and has no linked title),
 # cisla, kontrola (check / script). Cell content verbatim in markdown, links relative
-# to docs/FAKTA.md. Sections with other columns: O (fakt = our facts, stav, kdo), P (fakt = observation, kdo,
+# to docs/FACTS.md. Sections with other columns: O (fakt = our facts, stav, kdo), P (fakt = observation, kdo,
 # pozn), N (fakt = what was claimed, proc = why it does not hold). Row order = order on the page.
 
 [[fakt]]
@@ -691,7 +691,7 @@ kontrola = "log \"Analogy in Old Tuscan\"; it is an agreement of the type of rul
 kod = "D14"
 stav = "✔"
 sekce = "D"
-fakt = "[The seam](../VLASTNOSTI.md#seam-between-words) is a tendency, not a hard rule"
+fakt = "[The seam](../PROPERTIES.md#seam-between-words) is a tendency, not a hard rule"
 cisla = "B: knowing the last sign raises the success of guessing the first sign of the next word from 25.4% to 33.6%; the form of the prefix for gallows cores from 44% to 59–60%; further circumstances (two signs, the whole ending, the core, position in the line, form of the preceding word) add nothing. A: first sign 29.8 → 29.5%, prefix 41 → 49–52%"
 kontrola = "`seam_rule.py`; 503 texts: the last letter adds a median of 1.2 points, 95% 4.9, most 14.9 (a Castilian astrological work; Sanskrit and Tamil with sandhi 10–12)"
 
@@ -1042,7 +1042,7 @@ kontrola = "`rare_stream.py`, `data/results/2026-10-01_rare_stream/rare_stream.t
 kod = "F14"
 stav = "✔"
 sekce = "F"
-fakt = "The word order has a weak direction, half of it given by the [seam](../VLASTNOSTI.md#seam-between-words)"
+fakt = "The word order has a weak direction, half of it given by the [seam](../PROPERTIES.md#seam-between-words)"
 cisla = "asymmetry of the order of pairs (without prefixes): B 0.176, A 0.138; shuffled in the line −0.01 to −0.02; `gen_a` 0.095; 503 texts at least 0.37, median 0.59. The most one-directional pairs are split pieces (`or ain` 64/3, `s ain` 41/3), pairs by the seam (`ol chedy` 46/11) and in A `X dain` (`chol dain` 49/13). Changes by one sign between neighbours have almost no direction (0.06–0.09; +`e` 112 / −`e` 91)"
 kontrola = "`order_asymmetry.py`, `data/results/2026-10-01_order_asymmetry/order_asymmetry.tsv` → the words are not an increasing series of values"
 
@@ -1309,7 +1309,7 @@ kontrola = "`burst_structure.py`"
 kod = "H5"
 stav = "✔"
 sekce = "H"
-fakt = "**The unit is the [sheet of parchment](../VLASTNOSTI.md#page-sheet-forms-a-and-b)**"
+fakt = "**The unit is the [sheet of parchment](../PROPERTIES.md#page-sheet-forms-a-and-b)**"
 cisla = "herbal A, difference of endings: the same folio 1.66, the same sheet 1.65, a neighbouring folio from another sheet 2.15; rare vocabulary 0.134 / 0.130 / 0.098; p ≤ 0.0005"
 kontrola = "`sheet_test.py`; stars and baths p 0.0005–0.04; the side of the sheet does not decide"
 
@@ -1349,7 +1349,7 @@ kontrola = "`climate_features.py`"
 kod = "H11"
 stav = "✔"
 sekce = "H"
-fakt = "Common core of the script, [the hand's personal style](../PISARI.md)"
+fakt = "Common core of the script, [the hand's personal style](../SCRIBES.md)"
 cisla = "the same for all hands: `q` at the word start 98–100%, `n` at the end 97.5–100%, two gallows in a word 0.7–2.5%, mark `y/s/d` at the line start 36–52% (inside 6–22%). Differing by hand: seam (how much the last sign adds to the guess of the start of the next word) hand 1 +0.0, hand 2 +10.9, hand 3 +7.2 to +7.5, hand 4 +2.9, hand 5 +0.0 points; `qo-` after `-y` 14 / 32 / 20–31 / 11 / 16%; `-am` at the line end 6 / 11.5 / 20–21 / 20 / 18%; share of `aiin` 84 / 61 / 64–79 / 80 / 81%; `t` between `k` and `t` 41 / 33 / 35–37 / 42 / 35%"
 kontrola = "`hands.py`; hand 3 writes both A and B and has its own seam and its own `-am` in both → the style follows the hand, not the \"language\""
 
@@ -3523,7 +3523,7 @@ pozn = "—"
 [[fakt]]
 kod = "P9"
 sekce = "P"
-fakt = "`chol daiin` in hand 1 is a [seam](../VLASTNOSTI.md#seam-between-words) of signs, not a word order"
+fakt = "`chol daiin` in hand 1 is a [seam](../PROPERTIES.md#seam-between-words) of signs, not a word order"
 kdo = "inner places of a line: a word in `-l` before / after a word in `d-` other than `daiin` 165 / 91 (0.64; baseline 0.55, because `d`-words pull towards the end of a line); `chol` before / after `daiin` 21 / 5, other words in `-ol` 60 / 34. `chol` does not demonstrably differ from other words in `-l` (26 cases)"
 pozn = "`grammar_tests.py`; fourth review 2 Oct"
 

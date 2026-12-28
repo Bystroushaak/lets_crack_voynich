@@ -3,7 +3,7 @@ The machines and the ciphers measured against the manuscript with the glued word
 
 The 74 machines of docs/hypotezy_agenti/mechanismus.md, the family of compact ciphers, the Naibbe cipher and the
 scribe's recipe (scripts/gen_e.py) were all measured against the manuscript as written, where a short piece is
-glued to the next word (docs/FAKTA.md A17). The output of a machine does not change here; what it is set against
+glued to the next word (docs/FACTS.md A17). The output of a machine does not change here; what it is set against
 does. scripts/unglued.py makes the cut manuscript (careful and loose form).
 
 How a machine is measured again. The old script of the machine is run as it was (same text, same seed); the text
@@ -17,7 +17,7 @@ measures on the cut text and on the cut manuscript:
 - the gain of the next word and of the next core, ending -> next core, the four commonest cores, the different
   words in the first 20 000 and the share of them once, the spread of the length, the share outside the pattern,
   the words found in the cut B, the seam, the binding of front and back piece, own words and words bound to a
-  paragraph (docs/FAKTA.md P43), and the bits a block of 300 words knows about the back piece.
+  paragraph (docs/FACTS.md P43), and the bits a block of 300 words knows about the back piece.
 "In the band" counts four measures as the old summary table did, with the bands set from the cut manuscript the
 same way: the gain of the next word from the lower of A and B minus 0.02 to the higher plus 0.02; the four cores
 from the lower of A and B minus five points to the higher plus five; at least 61 % of the different words of B

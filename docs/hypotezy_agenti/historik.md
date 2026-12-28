@@ -1,6 +1,6 @@
 # Historian: by what procedure the text could have come into being (2 Oct 2026)
 
-I read only `VLASTNOSTI.md`, `docs/FAKTA.md` (sections L, P, rows E12–E17, F16–F20, G9–G11) and the beginning of `gramatika/recepty_ruka3.md`. I counted nothing. The historical data and years are from memory, I did not verify them on the web; this holds for every source. The tables in the examples are invented so that the procedure can be seen, not an estimate of the real table.
+I read only `PROPERTIES.md`, `docs/FACTS.md` (sections L, P, rows E12–E17, F16–F20, G9–G11) and the beginning of `gramatika/recepty_ruka3.md`. I counted nothing. The historical data and years are from memory, I did not verify them on the web; this holds for every source. The tables in the examples are invented so that the procedure can be seen, not an estimate of the real table.
 
 The example sentence: *Recipe radicem ireos et coque in aqua pluviali donec tertia pars consumatur.*
 
@@ -33,7 +33,7 @@ Abbreviating a word to its beginning and end is older and common: the legal *not
 **Procedure.**
 1. The scribe has one table of three columns (it can be carried in the head): the first consonant of a word → a class of core; the first vowel → the e-series; the last letter → a class of ending with three forms.
 2. At the start of a line he chooses a setting, different from the line above, and writes it with one letter before the first word (`y d s o t` …). The setting shifts the column of cores by a given number of places.
-3. Every word of the original he writes with one word: the shifted core, the e-series, one of the three forms of the ending. Of the three forms he takes the one that is [favoured on this sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) and that binds well to the beginning of the next word.
+3. Every word of the original he writes with one word: the shifted core, the e-series, one of the three forms of the ending. Of the three forms he takes the one that is [favoured on this sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) and that binds well to the beginning of the next word.
 4. Words of two letters he writes only with an ending.
 5. The beginning `o-`/`qo-` he adds according to the last sign of the previous word (after `-y` preferably `qo-`).
 

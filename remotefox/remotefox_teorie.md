@@ -49,7 +49,7 @@ The procedure as RemoteFox described it on 26 Oct 2026 ("those are just my intui
 
 ## What fits from the data
 
-Facts that fit the procedure (the codes are rows of `docs/FAKTA.md`).
+Facts that fit the procedure (the codes are rows of `docs/FACTS.md`).
 
 | what | number | where |
 |---|---|---|

@@ -121,7 +121,7 @@ Bax's values (Appendix 1, EVA → sound): k=/k/, y=/n/, d=/t,d/, r=/r/, m=/r/ (f
 
 **Criticism (Pelling 2014):**
 
-- The first glyph of the herbal [pages A](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) is almost always a gallows: EVA p 53×, t 24×, k 21×, f 10×. Under a plain substitution almost every plant name would begin with one of four letters (Tiltman's argument, ~50 years old). Bax gets around this by reading all gallows as K/C → almost all his names begin with C/K.
+- The first glyph of the herbal [pages A](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) is almost always a gallows: EVA p 53×, t 24×, k 21×, f 10×. Under a plain substitution almost every plant name would begin with one of four letters (Tiltman's argument, ~50 years old). Bax gets around this by reading all gallows as K/C → almost all his names begin with C/K.
 - "kydain" contains the ubiquitous "dain"/"aiin", a common suffix pattern, not part of a name.
 - "keerodal" is most likely a scribal error for "karodal" ("eer" is extremely rare).
 - The first words are not unique to a page (a comment there: "podaiir" is the first word of f55r and at the same time the beginning of the 3rd paragraph of f49r).

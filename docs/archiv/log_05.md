@@ -178,7 +178,7 @@ Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v
 - míra „koncovka → další jádro“: nula míchá slova bloku přes všechna místa; s nulou držící první, vnitřní a poslední slovo A 0,030 → 0,054, B 0,082 → 0,112 (pět zamíchání).
 - „splní čtyři míry na 50 textech“: medián; po textech 14 z 50, čtyři jádra 41,1 % proti hraně 40 %.
 - neprověřeno: vnitřky strojů O, P, W (asi 4 100 řádků), `owed_tests.py` a T1 až T7, měření pořadí po arších.
-- → opraveno 14 vět v `KARTA.md`, `SIFRA.md`, `HYPOTEZY.md`, `mechanismus.md`; do TODO: přepočítat míru s novou nulou, pustit test periody po arších na rukopisu.
+- → opraveno 14 vět v `KARTA.md`, `SIFRA.md`, `HYPOTHESES.md`, `mechanismus.md`; do TODO: přepočítat míru s novou nulou, pustit test periody po arších na rukopisu.
 
 ### 5. 10. 14:00 · Konec řádku po kmenech: `m`, `ly`, `ry`, ruka 1, vrstva `ends` (`scripts/line_end_m.py`, `line_end_y.py`, `line_end_hand1.py`, `corpus.py`, `line_unit.py end`; výstupy `data/line_end_*_run.txt`, `data/line_unit_end_run.txt`; `docs/pozorovani/konec_radku_m.md`; FAKTA A28, A30 až A33; subagent)
 
@@ -309,7 +309,7 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 
 ### 12. 10. 02:46 · Úklid: zápisy o kole přestěhovány do `remotefox_analyza_kola_pokusy.md`
 
-- 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `remotefox_analyza_kola_pokusy.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `ZMENY.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
+- 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `remotefox_analyza_kola_pokusy.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `CHANGELOG.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
 - `EXPERIMENTY.md` 39 395 slov, `remotefox_analyza_kola_pokusy.md` 7 728.
 
 ### 12. 10. 02:46 · Úklid: `remotefox_analyza_kola_pokusy.md` přepsán podle témat (subagent)
@@ -371,7 +371,7 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - zapracováno: pátá recenze, C16 až C18, E24 a E25, I34, přeřazení strojů; 396 odkazů s kotvou v upravených souborech ověřeno, 0 chybných.
 - `KARTA.md` 2 997 → 2 970 slov; nový úvodní odstavec pod „Pět vět“.
 - FAKTA: D6 z ✔ na ⚠ (obecný test směr švu nerozhodne), poznámka u A47.
-- zůstává: nadpis „Čtyři podoby téhož textu“ v `RUKOPIS.md` (podob je pět; přejmenování by změnilo kotvu), tělo rozboru v `krajni_korpusy.md` a jeden bod v `po_rezu.md` v původním znění pod výstrahou.
+- zůstává: nadpis „Čtyři podoby téhož textu“ v `MANUSCRIPT.md` (podob je pět; přejmenování by změnilo kotvu), tělo rozboru v `krajni_korpusy.md` a jeden bod v `po_rezu.md` v původním znění pod výstrahou.
 
 ### 6. 10. 05:10 · Zadání z noci na 6. 10.: brát text jako šifru; čtení všech analýz a hledání děr ve vyloučeních (hlavní relace, od 2:00)
 
@@ -443,7 +443,7 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - 268 řádků s kódem: 92 na vrstveném korpusu nebo přeměřených po 4. 10., 145 jen jak je psán, 15 kvalitativních.
 - rizikových 16: A13 až A15, D14, D15, D18, F4, G5, G6, G8, G12, I10, P39 až P41, P43.
 - namátková kontrola hlavní relace: deset skriptů, žádný nečte `corpus`.
-- noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `remotefox_analyza_kola_pokusy.md`, `SIFRA.md` a `HYPOTEZY.md` sama.
+- noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `remotefox_analyza_kola_pokusy.md`, `SIFRA.md` a `HYPOTHESES.md` sama.
 
 ### 6. 10. 05:36 · Skryté kolo, druhý běh: zasazené kolo proti přeházeným řádkům (`scripts/hidden_wheel.py`, `data/hidden_wheel_run.txt`, první běh `data/hidden_wheel_run_first.txt`; FAKTA F22; hlavní relace)
 

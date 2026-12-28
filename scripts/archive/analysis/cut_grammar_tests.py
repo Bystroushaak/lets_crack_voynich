@@ -1,7 +1,7 @@
 """
 The grammar tests that exist, run again on the text with the glued words cut apart (RemoteFox, 5 Oct 2026)
 
-Question: the tests behind docs/gramatika/SYNTEZA.md (docs/FAKTA.md P9 to P14) and the class scripts read the
+Question: the tests behind docs/gramatika/SYNTEZA.md (docs/FACTS.md P9 to P14) and the class scripts read the
 words as written. Do their numbers hold when a fifth of the written words is cut in two?
 
 Method: nothing is measured here in a new way. The functions of scripts/grammar_tests.py, grammar_tests2.py,

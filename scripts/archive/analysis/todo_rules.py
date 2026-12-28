@@ -1,5 +1,5 @@
 """
-Rules that readers saw by eye and nobody counted: docs/FAKTA.md rows P5 and P8, docs/pozorovani/SOUHRN.md
+Rules that readers saw by eye and nobody counted: docs/FACTS.md rows P5 and P8, docs/pozorovani/SOUHRN.md
 ("seen by one reader"), section 8 of the three grammars in docs/gramatika/, and two debts from TODO.md.
 (RemoteFox, 2 Oct 2026)
 

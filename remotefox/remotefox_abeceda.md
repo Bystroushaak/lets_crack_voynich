@@ -114,7 +114,7 @@ How many times each of them stands at the end of a word, by the sign before it:
 
 After `i` and after `a` almost always a sign on a stroke stands, after `e` almost always a sign on a small arc: the foot of the final sign is determined by the sign before it. `b` is the rarest cell in that table (an upstroke of `n` on a small arc), not a reading error; the transcription distinguishes stroke and small arc at all three endings equally consistently. Merging `b` with `n` would mean deciding the same about `s` with `r` and about `g` with `m`. The only place where both commonly stand is after `o` (`r` 2,185 times, `s` 409 times); only there can the foot carry something that does not follow from the sign before it. To the same belongs the theory that `a` with strokes and an ending (`aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir`) is always one sign: [the family of the sign `a`](docs/gramatika/rodina_a.md).
 
-It is a reading of shape and of the distribution in the transcription, not a measurement with a check; the sums for `i` and `e` are from two lines of the output (one sign and a run). What to do about it in the transcription is in `TODO.md`. → `scripts/archive/analysis/sign_b.py`, `data/results/2026-10-09_sign_b/sign_b_run.txt`, `docs/FAKTA.md` P50 and P51
+It is a reading of shape and of the distribution in the transcription, not a measurement with a check; the sums for `i` and `e` are from two lines of the output (one sign and a run). What to do about it in the transcription is in `TODO.md`. → `scripts/archive/analysis/sign_b.py`, `data/results/2026-10-09_sign_b/sign_b_run.txt`, `docs/FACTS.md` P50 and P51
 
 ## `c`
 

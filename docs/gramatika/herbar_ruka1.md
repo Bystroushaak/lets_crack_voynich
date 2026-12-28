@@ -2,7 +2,7 @@
 
 [Read by eye in sections](../pozorovani/cast_1.md) about 150 lines, the whole chapter in order. No counting by machine: "always / mostly / often / sometimes / once" means "what I saw while reading". The stance: "let us assume it is a language written down as it stands". Where this stops working, it is said.
 
-Scope: pages of [hand 1](../../PISARI.md) ([language A](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)). The pages of hand 2 (f26r–f26v, f31r–f31v, f33r–f34v) have a different set of endings (`-edy`, `-chdy`, `ar aiin`) and I do not count them in the tables; I use them only as a contrast. Folio f12 is not in the file.
+Scope: pages of [hand 1](../../SCRIBES.md) ([language A](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)). The pages of hand 2 (f26r–f26v, f31r–f31v, f33r–f34v) have a different set of endings (`-edy`, `-chdy`, `ar aiin`) and I do not count them in the tables; I use them only as a contrast. Folio f12 is not in the file.
 
 The marking of classes that I use throughout the text:
 

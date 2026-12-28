@@ -1,6 +1,6 @@
 # The cipher: what we guess about it
 
-A working picture of the cipher for RemoteFox, as of 29 Oct 2026. Not a list of trials (that is in the [trial write-ups](remotefox_analyza_kola_pokusy.md) and in `docs/FAKTA.md`), but what follows from them for the machine: what we know, what we guess, what failed, where it stands. Codes like I95 are rows in `docs/FAKTA.md`, where every number is given together with its script.
+A working picture of the cipher for RemoteFox, as of 29 Oct 2026. Not a list of trials (that is in the [trial write-ups](remotefox_analyza_kola_pokusy.md) and in `docs/FACTS.md`), but what follows from them for the machine: what we know, what we guess, what failed, where it stands. Codes like I95 are rows in `docs/FACTS.md`, where every number is given together with its script.
 
 ## A glossary so the numbers are readable
 

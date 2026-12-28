@@ -51,7 +51,7 @@
 
 On the scan (band 5° to 21° and 35° to 44°) `l` and `g` and `f` and `o` stand visibly apart; under `l` runs only the lower stroke of `g`. The same holds for "a mark close to a word": `okal` `d` 7.5 is a fragment of a gap divided by dots (in the printout `f57v_ring1_gaps_run.txt` there are between `okal` and `d` three gaps: 4.7, 7.5, 7.5); by the table of angles there are 21.6 points between them.
 
-**How to fix.** Strike the sentence about exceptions from the write-up (bold result, bullet "Against I76"), from FAKTA I87 ("`l g` and `f o` are written close"), from the page (lines 16 and 201) and from `ZMENY.md` (line 13). Replacement: "no pair of marks is written on the scan as one word; three small values (`l g`, `f o`, `d o`) are made by a lower stroke, a shoulder and a dot in the mask". Add to the script a second column with the band at the height of the bodies.
+**How to fix.** Strike the sentence about exceptions from the write-up (bold result, bullet "Against I76"), from FAKTA I87 ("`l g` and `f o` are written close"), from the page (lines 16 and 201) and from `CHANGELOG.md` (line 13). Replacement: "no pair of marks is written on the scan as one word; three small values (`l g`, `f o`, `d o`) are made by a lower stroke, a shoulder and a dot in the mask". Add to the script a second column with the band at the height of the bodies.
 
 **How much it changes the conclusion.** It strengthens the main sentence of I87 (ten pairs of ten have between the bodies 19 to 48 points), but the sentence "the reading 'a group of marks is a piece of a word written with spaces' holds at most for `l g`, `f o` and maybe `d o`" falls whole. At the same time it is a direct demonstration that values under 15 points from this measure cannot be trusted for one pair, and `sa`–`l` 9.0 is exactly such a value.
 
@@ -98,7 +98,7 @@ The widest gap between two items comes out to tenths the same as the difference 
 
 ## Numbers in the documents against the printouts
 
-They fit: `remotefox_analyza_kola_pokusy.md` (bullet "Gaps measured in the ink" and also the table and lists of I87), FAKTA I85 and I87, the page (lines 16, 30, 201, 263; rounded), `ZMENY.md` line 13. The order of pairs "in the order of the write-up" corresponds to the printout. The number of words of the ring is not given in the documents; there are 29 of three or more glyphs.
+They fit: `remotefox_analyza_kola_pokusy.md` (bullet "Gaps measured in the ink" and also the table and lists of I87), FAKTA I85 and I87, the page (lines 16, 30, 201, 263; rounded), `CHANGELOG.md` line 13. The order of pairs "in the order of the write-up" corresponds to the printout. The number of words of the ring is not given in the documents; there are 29 of three or more glyphs.
 
 ## What was not confirmed
 
@@ -110,7 +110,7 @@ They fit: `remotefox_analyza_kola_pokusy.md` (bullet "Gaps measured in the ink" 
 
 ## What I went through and how deeply
 
-- Both scripts line by line, both printouts, `f57v_reading.py`, `ring_items` in `f57v_turntable.py`; sentences in `remotefox_analyza_kola_pokusy.md`, FAKTA I85 and I87, on the page and in `ZMENY.md` against the printouts.
+- Both scripts line by line, both printouts, `f57v_reading.py`, `ring_items` in `f57v_turntable.py`; sentences in `remotefox_analyza_kola_pokusy.md`, FAKTA I85 and I87, on the page and in `CHANGELOG.md` against the printouts.
 - A recount of the first ring: gaps by words, twelve settings of the mask and band, the order of `sa`–`l` and `l`–`y` in every distribution, pairs of marks between the centres of items in two bands, the Mann–Whitney test.
 - By eye: both pictures from `images/teorie/`, three sectors of the band under the scan (30°, 210°, 300°) and eight crops of the scan (`sa l y`, `l g`, `f o`, `dal`, `ddal`, `okal okal d o`, `shkeal`, `dkals`).
 - The third ring only by recount (median, widest gap per word, test); I did not look at its scan and I did not try the band at the height of the bodies for it.

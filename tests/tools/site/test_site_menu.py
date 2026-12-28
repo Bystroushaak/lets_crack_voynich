@@ -145,7 +145,7 @@ def test_placed_document_shows_in_another_folder_after_its_neighbour(
     project: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     monkeypatch.setattr(config, "MENU_PLACEMENTS", CONFIGURED_PLACEMENTS)
-    for name in ("VLASTNOSTI.md", "PISARI.md", "TODO.md", "docs/FAKTA.md", "docs/smer.md"):
+    for name in ("PROPERTIES.md", "SCRIBES.md", "TODO.md", "docs/FACTS.md", "docs/smer.md"):
         (project / name).write_text(f"# {name}\n", encoding="utf-8")
     (project / "docs" / "fakta").mkdir()
     (project / "docs" / "fakta" / "fakta.toml").write_text("fakt = []\n", encoding="utf-8")
@@ -153,16 +153,16 @@ def test_placed_document_shows_in_another_folder_after_its_neighbour(
 
     navigation = navigation_of(project, "index.html")
     labels = (
-        ">UVOD<",
-        ">VLASTNOSTI<",
-        ">FAKTA<",
-        ">PISARI<",
+        ">INTRO<",
+        ">PROPERTIES<",
+        ">FACTS<",
+        ">SCRIBES<",
         ">TODO<",
         ">smer<",
         f"<summary>{config.FOLDER_TITLES['docs']}",
     )
     order = [navigation.index(label) for label in labels]
     assert order == sorted(order)
-    assert navigation.count(">FAKTA<") == 1
+    assert navigation.count(">FACTS<") == 1
     assert navigation.count(">smer<") == 1
-    assert 'href="site/d/docs/FAKTA.html"' in navigation
+    assert 'href="site/d/docs/FACTS.html"' in navigation

@@ -1,7 +1,7 @@
 """
 Do machines built on the two layers of the vocabulary close the holes of S1? (RemoteFox, 3 Oct 2026)
 
-The vocabulary of the manuscript has two layers (docs/FAKTA.md A16, scripts/long_discs.py): 72 % of the words fit
+The vocabulary of the manuscript has two layers (docs/FACTS.md A16, scripts/long_discs.py): 72 % of the words fit
 the pattern front piece + count of e + back piece and are 1 397 different; the other 28 % carry two thirds of the
 vocabulary and 81 % of them can be cut into two words that fit, typically l or ol before a common word. S1 of
 scripts/machines_synthesis.py (a sheet of 514 open cells, the commonest words of the input on cells, the others
@@ -36,7 +36,7 @@ S8   added: the large sheet as a full glossary. All the words of the input are r
      so S7 differs from S5a only by having no list; S8 is the other end, a list of everything.
 
 Measures: those of S1 to S3 (machines_synthesis.measured), and on the same output
-- locality (docs/FAKTA.md P43, scripts/topic_locality.py): own repeated words a document and the ratio of words
+- locality (docs/FACTS.md P43, scripts/topic_locality.py): own repeated words a document and the ratio of words
   bound to a paragraph, documents of 90 words, words without their beginning,
 - the share of words outside the pattern and how many of the different ones can be cut into two words that fit
   (as scripts/long_discs.py),

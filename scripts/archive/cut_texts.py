@@ -2,7 +2,7 @@
 The texts for the grammar tests after the cut: the manuscript in four forms, real languages glued and cut again (RemoteFox, 5 Oct 2026)
 
 Question: the grammar attempts (docs/gramatika/SYNTEZA.md) read the words as written. A fifth of the written
-words may be two words (docs/FAKTA.md A17, A18). The scripts cut_grammar_tests.py, cut_classes.py, cut_endings.py
+words may be two words (docs/FACTS.md A17, A18). The scripts cut_grammar_tests.py, cut_classes.py, cut_endings.py
 and cut_parallels.py ask whether the verdicts hold on the text with the glued words cut apart. This module gives
 them the texts, the controls and the nulls, so that every script cuts and shuffles the same way.
 
@@ -27,7 +27,7 @@ Languages   A text of data/period as written (W); with its short words glued to 
             than the apart spelling allows; a language has many more different words than the manuscript, so
             the rest has to stand alone once, not twice, and the rule still gives back fewer boundaries than
             the careful cut does); glued and cut with the errors the careful cut has on its own check (GO,
-            docs/FAKTA.md A18: RIGHT of the glued boundaries given back, the others missed, BESIDE of the
+            docs/FACTS.md A18: RIGHT of the glued boundaries given back, the others missed, BESIDE of the
             whole words cut at a random place; this form knows the truth and is the same damage by
             construction); and as written cut by the loose analogue (WL: every word that is a common short
             word and a standing word): nothing was glued there, so every cut makes two words out of one and

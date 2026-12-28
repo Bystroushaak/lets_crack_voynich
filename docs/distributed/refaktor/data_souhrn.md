@@ -48,9 +48,9 @@ data/
   - `docs/distributed/rodiny/*.md`: 60 (`geometricke_hledani` 20, `README` 11, `kostra` 9, `wheel_vm` 6, `hruba_sila` 4, `sito_stroju` 3, seven files with 1 each)
   - **`remotefox/`: 27** (`remotefox_bruteforcer.md` 16, `remotefox_sifra_zjisteni.md` 11)
   - `docs/smer.md` 2; `docs/distributed/system.md`, `docs/archiv/KARTA_2026-10-29.md`, `TODO.md` 1 each
-- **Paths in `code`:** in addition 1,368 paths that `build_site` turns into links. After the move they will stay as bare text. Most of them are in `docs/archiv/EXPERIMENTY_do_2026-10-29.md` (312), `docs/FAKTA.md` (262), `ZMENY.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/archiv/log_08.md` (83), `docs/fakta/fakta.toml` (77) and `scripts/INDEX.md` (47). **In `remotefox/` there are 191**, 18 of them in `remotefox_analyza_kola.md`, which does not change without his instruction.
+- **Paths in `code`:** in addition 1,368 paths that `build_site` turns into links. After the move they will stay as bare text. Most of them are in `docs/archiv/EXPERIMENTY_do_2026-10-29.md` (312), `docs/FACTS.md` (262), `CHANGELOG.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/archiv/log_08.md` (83), `docs/fakta/fakta.toml` (77) and `scripts/INDEX.md` (47). **In `remotefox/` there are 191**, 18 of them in `remotefox_analyza_kola.md`, which does not change without his instruction.
 - **Names that are not unambiguous:** 18 moved files do not have an unambiguous name in the repo (`wheel_table_rules_*`, `line_start_run.txt` …). A bare name will therefore not find them after the move.
-- **Recommendation:** do not rewrite documents. It is enough that `build_site` gets a map of moves from the manifest (old path → new path) and redirects the old path. In `remotefox/` nothing is touched that way, it works for `ZMENY.md`, `docs/archiv/log_08.md` and `docs/archiv/` too, and it also solves the ambiguous names. A mechanical rewrite of paths in `remotefox/` only on his instruction.
+- **Recommendation:** do not rewrite documents. It is enough that `build_site` gets a map of moves from the manifest (old path → new path) and redirects the old path. In `remotefox/` nothing is touched that way, it works for `CHANGELOG.md`, `docs/archiv/log_08.md` and `docs/archiv/` too, and it also solves the ambiguous names. A mechanical rewrite of paths in `remotefox/` only on his instruction.
 
 ## Git: data out, small results in
 
@@ -127,7 +127,7 @@ Free text: what follows from it, the limits.
 
 The envelope of a family has a header `[rodina]` with the fields `id`, `datum`, `title` and `description` from `rodiny.toml`. The list of sheets is generated.
 
-`results/README.md` is a table by days (date, name, family, verdict, FAKTA, script) generated from the headers. It is the same pattern as `fakta.toml` → `FAKTA.md`.
+`results/README.md` is a table by days (date, name, family, verdict, FAKTA, script) generated from the headers. It is the same pattern as `fakta.toml` → `FACTS.md`.
 
 **Old results (filled in automatically)**, 729 sheets:
 

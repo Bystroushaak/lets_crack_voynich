@@ -19,7 +19,7 @@ data_v_gitu = true
 vyplneno = "20 Dec 2026"
 ```
 
-Pre-registered in [plan.md](plan.md) before writing [shift_and_wheel_1234.py](shift_and_wheel_1234.py); positive planted `12|34` / `R1|R3` controls (A1) and identical `1char` Voynich rows (B2) added on review. Part A tests direct coarse `box.wheel.Wheel(discs="12|34")` 2-piece composition alongside the closest prior multi-disc envelope tests ([2026-11-08_four_discs](../2026-11-08_four_discs/README.md), [2026-11-09_fewer_discs](../2026-11-09_fewer_discs/README.md)); Part B compares within-word vs cross-space seam binding (see [I90](../../../docs/FAKTA.md), [I145](../../../docs/FAKTA.md), [I605](../2026-12-19_sh_forward_qo/README.md), [I606](../2026-12-20_twotrack_quadrants/README.md), [I607](../2026-12-20_end_forward_e/README.md)).
+Pre-registered in [plan.md](plan.md) before writing [shift_and_wheel_1234.py](shift_and_wheel_1234.py); positive planted `12|34` / `R1|R3` controls (A1) and identical `1char` Voynich rows (B2) added on review. Part A tests direct coarse `box.wheel.Wheel(discs="12|34")` 2-piece composition alongside the closest prior multi-disc envelope tests ([2026-11-08_four_discs](../2026-11-08_four_discs/README.md), [2026-11-09_fewer_discs](../2026-11-09_fewer_discs/README.md)); Part B compares within-word vs cross-space seam binding (see [I90](../../../docs/FACTS.md), [I145](../../../docs/FACTS.md), [I605](../2026-12-19_sh_forward_qo/README.md), [I606](../2026-12-20_twotrack_quadrants/README.md), [I607](../2026-12-20_end_forward_e/README.md)).
 
 ## 1. Part A — Direct Physical `box.wheel.Wheel(discs="12|34")` Tests (`✖`, power verified)
 

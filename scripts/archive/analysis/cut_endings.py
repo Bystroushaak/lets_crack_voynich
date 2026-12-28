@@ -1,7 +1,7 @@
 """
 Does the ending, or the beginning, sort a word into a class after the cut? (RemoteFox, 5 Oct 2026)
 
-Question: docs/FAKTA.md P12 (scripts/grammar_tests2.py, T4) said on the words as written: words with the same
+Question: docs/FACTS.md P12 (scripts/grammar_tests2.py, T4) said on the words as written: words with the same
 ending keep similar company mainly on the right, which is the seam; real languages have it on the left; the
 ending does not sort a word into a class. A fifth of the written words may be two words, and the cut takes many
 endings off as words of their own. Does P12 hold on the cut text, and what do real languages show after the

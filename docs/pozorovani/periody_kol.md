@@ -2,7 +2,7 @@
 
 > !! **A wheel is not visible in the text.** In no hand, in no part of the word (front piece, count of `e`, back piece) and in no group (words, first words of lines, lines with the same letter, sheets) did a period from 2 to 40 come out: the highest score is 4.1 at the threshold 5 and checks without a wheel give up to 4.5. The test would find a wheel stepped per word or per line that acts on at least half of the words, with P = 4, 6, 12 and 17 every time, and two wheels at once too; a wheel stepped per sheet or only on lines with one letter the test will not see, there are too few steps in the manuscript for that.
 
-*Observation, 3 Oct 2026. RemoteFox's question: a wheel that turns by a step after each word, line or sheet leaves a period in the text; is it visible in the manuscript? Script `scripts/archive/analysis/wheel_periods.py`, output `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`. Measured on the paragraph text of [hands 1, 2 and 3](../../PISARI.md) in the transcription `data/ZL3b-n.txt`; a word split into front piece, count of `e` and back piece as in `docs/pozorovani/krouzky.md`. The test follows on from the [period test for the rotating grille](../hypotezy_agenti/mechanismus.md#period-test-can-a-grille-be-recognised) (`docs/hypotezy_agenti/mechanismus.md`, group (f)).*
+*Observation, 3 Oct 2026. RemoteFox's question: a wheel that turns by a step after each word, line or sheet leaves a period in the text; is it visible in the manuscript? Script `scripts/archive/analysis/wheel_periods.py`, output `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`. Measured on the paragraph text of [hands 1, 2 and 3](../../SCRIBES.md) in the transcription `data/ZL3b-n.txt`; a word split into front piece, count of `e` and back piece as in `docs/pozorovani/krouzky.md`. The test follows on from the [period test for the rotating grille](../hypotezy_agenti/mechanismus.md#period-test-can-a-grille-be-recognised) (`docs/hypotezy_agenti/mechanismus.md`, group (f)).*
 
 ## How it is looked for
 
@@ -113,7 +113,7 @@ Nothing passes the threshold and the best P jumps without order (32, 26, 11, 30,
 | hand 3, front piece | +0.067 | +0.000 ± 0.012 | +0.089 ± 0.022 (14 of 20) | +0.204 / +0.106 / +0.071 |
 | hand 3, back piece | +0.057 | +0.007 ± 0.007 | +0.075 ± 0.018 (17 of 20) | +0.201 / +0.077 / +0.074 |
 
-The manuscript is above shuffled text, but exactly where the random preferences of pairs of neighbouring words get it without any circle (the tie of neighbours 0.04 to 0.15 bits, the front piece carries the [seam](../../VLASTNOSTI.md#seam-between-words)). It is the same result as the test T6 for line beginnings: the circle was not confirmed, the preference of pairs is enough. A wheel that would move by a step at least a quarter of the words would give +0.19 to +0.22, above all the preferences (at most +0.13); that is excluded.
+The manuscript is above shuffled text, but exactly where the random preferences of pairs of neighbouring words get it without any circle (the tie of neighbours 0.04 to 0.15 bits, the front piece carries the [seam](../../PROPERTIES.md#seam-between-words)). It is the same result as the test T6 for line beginnings: the circle was not confirmed, the preference of pairs is enough. A wheel that would move by a step at least a quarter of the words would give +0.19 to +0.22, above all the preferences (at most +0.13); that is excluded.
 
 ## Graphs
 

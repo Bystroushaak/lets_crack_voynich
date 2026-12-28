@@ -147,14 +147,14 @@ stav = "nobody"
 
 
 def test_codes_lead_to_rows_of_the_register(registers: Path) -> None:
-    (registers / "docs" / "FAKTA.md").write_text('# Facts\n\n```{fakta}\nsekce = "A"\n```\n', encoding="utf-8")
+    (registers / "docs" / "FACTS.md").write_text('# Facts\n\n```{fakta}\nsekce = "A"\n```\n', encoding="utf-8")
     write_page(registers, "As FAKTA A2 says.")
 
     site = cli.build(jobs=1)
 
     assert site.broken == []
-    assert 'href="FAKTA.html#A2" title="A claim with a | bar."' in rendered(registers)
-    assert '<tr id="A2">' in (registers / "site" / "d" / "docs" / "FAKTA.html").read_text(encoding="utf-8")
+    assert 'href="FACTS.html#A2" title="A claim with a | bar."' in rendered(registers)
+    assert '<tr id="A2">' in (registers / "site" / "d" / "docs" / "FACTS.html").read_text(encoding="utf-8")
 
 
 @pytest.mark.parametrize(

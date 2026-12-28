@@ -1,5 +1,5 @@
 """
-The numbers of DIVNE.md, PISARI.md and SIFRA.md (sections Jednotka, Tvar slova, Pořadí) measured again in the
+The numbers of STRANGE.md, SCRIBES.md and SIFRA.md (sections Jednotka, Tvar slova, Pořadí) measured again in the
 alphabet of the wheel (RemoteFox, 23 Oct 2026: the documents of 5 and 6 Oct still count in EVA).
 
 Question  which of the numbers measured on 5 and 6 Oct 2026 in EVA, with the free variants merged (t > k, f > p,

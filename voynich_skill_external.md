@@ -34,12 +34,12 @@ The agent must not try the pool (section below). If it asks you for something li
 
 | where | what |
 |---|---|
-| `README.md`, `UVOD.md` | what the project is, an introduction |
-| `RUKOPIS.md`, `VLASTNOSTI.md`, `PISARI.md`, `DIVNE.md`, `NOT_A_HOAX.md` | the manuscript and what its text does, in words |
-| `TODO.md`, `ZMENY.md` | open tasks in short; what is new, newest on top (read only the top) |
+| `README.md`, `INTRO.md` | what the project is, an introduction |
+| `MANUSCRIPT.md`, `PROPERTIES.md`, `SCRIBES.md`, `STRANGE.md`, `NOT_A_HOAX.md` | the manuscript and what its text does, in words |
+| `TODO.md`, `CHANGELOG.md` | open tasks in short; what is new, newest on top (read only the top) |
 | `remotefox/` | the author's pages: the wheel alphabet, the analysis of the wheel, his readings of pages (`remotefox/cteni/*.txt`), articles. His namespace, see "Code and git" |
 | `remotefox/astra/` | pages and registries of Astra, an AI agent working on the project: `machines.toml` (wheel machines searched so far), `working_machines.md` |
-| `docs/` | `fakta/`, `teorie/`, `todo/` (the registries below), `FAKTA.md`, `POKUSY.md`, `HYPOTEZY.md` (pages rendered from them), `smer.md` (where the work is heading), `ai/` (digests), `distributed/` (job families of the pool, VM specs), `archiv/` (old wording, Czech) |
+| `docs/` | `fakta/`, `teorie/`, `todo/` (the registries below), `FACTS.md`, `EXPERIMENTS.md`, `HYPOTHESES.md` (pages rendered from them), `smer.md` (where the work is heading), `ai/` (digests), `distributed/` (job families of the pool, VM specs), `archiv/` (old wording, Czech) |
 | `scripts/box/` | the standard components (`sources`, `wheel`, `control`, `report`, `language`, `battery`); each has a README |
 | `scripts/vm2/`, `scripts/bruteforcers/` | the machine for hypotheses (VM2) and short programs |
 | `scripts/INDEX.md` | every script with one line of description |
@@ -69,7 +69,7 @@ A field `remotefox` holds the author's words, a field `agent` what an agent adde
 
 ### Generated files: do not edit by hand
 
-`llms.txt`, `docs/ai/*.tsv`, `index.html`, `site/` and `data/results/README.md` are written by the build (`scripts/build_site.py`, `scripts/tools/ai_digest.py`, `scripts/tools/refaktor/results_readme.py catalog`). `docs/FAKTA.md` and `docs/POKUSY.md` render the registries through directive blocks. Change the source (the TOML or the result README), not the output.
+`llms.txt`, `docs/ai/*.tsv`, `index.html`, `site/` and `data/results/README.md` are written by the build (`scripts/build_site.py`, `scripts/tools/ai_digest.py`, `scripts/tools/refaktor/results_readme.py catalog`). `docs/FACTS.md` and `docs/EXPERIMENTS.md` render the registries through directive blocks. Change the source (the TOML or the result README), not the output.
 
 ## Main rule: do not reinvent, use the verified components
 
@@ -98,7 +98,7 @@ Look at the wheel, do not just read about it. One thinks better on a picture.
 - `images/teorie/f57v_kolo_sken_s_prepisem.jpg`: the scan of the wheel with the transcription above every item. It reads clockwise, the beginning is at the upper left at the word `dairal` outside the circle.
 - `images/teorie/f57v_strips_q1.jpg` to `q4.jpg`: the wheel unrolled by angle, a column is a ray, zero is 308.55°.
 - `images/teorie/f66r_kresba_dole.jpg`: the bottom of f66r with two circles and a cylinder, according to the author an unfolded sketch of two discs.
-- The full analysis of the wheel: `remotefox/remotefox_analyza_kola.md`, large, read it by sections. An introduction to the project: `UVOD.md` and `README.md`.
+- The full analysis of the wheel: `remotefox/remotefox_analyza_kola.md`, large, read it by sections. An introduction to the project: `INTRO.md` and `README.md`.
 
 **What stands on the wheel, from the outside inward:**
 - **Ring 1:** 51 items, words and groups of marks. The only `q` on the wheel is `qokar`.
@@ -313,9 +313,9 @@ On f66r it prints 2.18 pieces per word against a null of 3.73. **This null is de
 
 ## What is measured
 
-- FAKTA: `docs/fakta/fakta.toml` (grep by a word, or the digest `docs/ai/facts.tsv`), readable in `docs/FAKTA.md`. Marks: ✔ holds, ⚠ weak / candidate, ✖ no, ▽ withdrawn.
+- FAKTA: `docs/fakta/fakta.toml` (grep by a word, or the digest `docs/ai/facts.tsv`), readable in `docs/FACTS.md`. Marks: ✔ holds, ⚠ weak / candidate, ✖ no, ▽ withdrawn.
 - Wheel machines searched so far: `remotefox/astra/machines.toml`. Before proposing a machine, find the nearest one there and follow its fact code.
-- Results: `data/results/<date>_<name>/README.md`, the catalogue in `data/results/README.md`, the overview of experiments in `docs/POKUSY.md`.
+- Results: `data/results/<date>_<name>/README.md`, the catalogue in `data/results/README.md`, the overview of experiments in `docs/EXPERIMENTS.md`.
 - Theories and tasks: `docs/teorie/teorie.toml`, `docs/todo/todo.toml`, `TODO.md`.
 - Babble, i.e. neighbouring words differing in the number of `e` or `i`, is measured, do not measure it again: I213, I224, I225, I265, I269, I274, I278, I283.
 - Results with the old VM (before VM2) are not taken as valid.

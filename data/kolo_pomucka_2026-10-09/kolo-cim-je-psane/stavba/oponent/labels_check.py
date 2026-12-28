@@ -4,8 +4,8 @@ Do the words of the wheel of f57v look like labels in the shapes the documents a
 2026: are the words of the aid enciphered the same way as the labels.)
 
 Question  The finder compares the wheel with the labels by one number, the share of words that stand nowhere
-          else. The documents know labels by their shape (VLASTNOSTI.md, "Popisky a obrazky" and "Sev mezi
-          slovy"; docs/FAKTA.md I1, I2, D16, D9): a label mostly begins with o and a tall glyph (ok-, ot-),
+          else. The documents know labels by their shape (PROPERTIES.md, "Popisky a obrazky" and "Sev mezi
+          slovy"; docs/FACTS.md I1, I2, D16, D9): a label mostly begins with o and a tall glyph (ok-, ot-),
           does not begin with q, ends in y twice as often as a word inside a line and almost never in ey or
           eey. Do the words of the wheel have those shapes, and its glyphs the share of the row of seventeen
           the labels have (build_check.py found the wheel under the labels there)?

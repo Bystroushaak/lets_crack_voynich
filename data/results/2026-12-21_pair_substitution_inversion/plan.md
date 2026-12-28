@@ -85,7 +85,7 @@ Directly using the current canonical wheel alphabet (`CANON`: `ch`/`sh` single u
 - `pair_inversion_contexts.tsv` (complete human-readable table of every `f57v` hole context `L [XY] R`, its `OE`, and its top manuscript replacements `Z` in `ZL` and `IT`).
 - `hidden_spaces_results.tsv` (Part 3 cross-space seam results + controls).
 - `pair_inversion_f57v.svg` (static 3-panel SVG diagram: `f57v` `log2(OE)` vs book types & random unit shuffles, Part 2 replacement stability vs `PLANT_PAIR_SUB_100` & ordinary wheel pairs, and Part 3 cross-space seam ratio of each wheel hole).
-- `README.md` (16-key TOML header), `docs/fakta/fakta.toml` (`I644`), `ZMENY.md`, and `remotefox/astra/machines.toml`.
+- `README.md` (16-key TOML header), `docs/fakta/fakta.toml` (`I644`), `CHANGELOG.md`, and `remotefox/astra/machines.toml`.
 
 ---
 

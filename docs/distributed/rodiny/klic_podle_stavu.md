@@ -49,7 +49,7 @@ The state of a word (class, part of the line, preceding sign, place in the word,
 
 - Scripts: `scripts/archive/state_sudoku_fast.py`, `scripts/archive/lamac.py`, `scripts/archive/lamac_slovo.py`.
 - Dumps: `data/state_sudoku_fast_ee_*_run.txt`, `data/pool/lamac_states*_run.txt`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`.
-- FAKTA: I113, I115, I117 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I113, I115, I117 in the [measurement tables](../../FACTS.md).
 - Write-ups: [sudoku by states](../../archiv/EXPERIMENTY_do_2026-10-29.md#sudoku-po-stavech-volny-klic-glyf-pismeno-pro-kazdy-stav-lavice-ctena-e-e), [key by states against a null holding the class](../../archiv/EXPERIMENTY_do_2026-10-29.md#lamac-znak-0-az-3-pismena-klic-po-stavech-proti-nule-drzici-tridu-slova), [place in the word, page, word = letter](../../archiv/EXPERIMENTY_do_2026-10-29.md#misto-ve-slove-volny-klic-po-stavech-stranka-a-slovo-pismeno-proti-spravnym-nulam), table on the [page of the cracker](../../archiv/remotefox_bruteforcer_2026-10-18.md#co-vyslo-i115).
 
 State: **done** (13 Oct).

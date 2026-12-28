@@ -15,7 +15,7 @@ fakta = ["I449", "I450", "I451", "I452", "I453", "I454", "I455", "I456", "I457",
 vyplneno = "14 Dec 2026"
 ```
 
-[Measurements I449 to I462](../../../docs/FAKTA.md) cover six experiments. The displacement folder includes [the five-line replay and controls](2026-12-13_delta/SEAM.md).
+[Measurements I449 to I462](../../../docs/FACTS.md) cover six experiments. The displacement folder includes [the five-line replay and controls](2026-12-13_delta/SEAM.md).
 
 **Verdict: no** for the adjacent-word Latin17 reader. **Undecided** for the physical interpretation of the wheel. The offset reduction is conditional on the cuts and equality constraints below. All examples and controls are exploratory.
 

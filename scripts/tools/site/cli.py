@@ -111,6 +111,7 @@ def build(jobs: int = DEFAULT_JOBS, full: bool = False) -> Site:
     site.write_gallery()
     site.write_search_index()
     site.write_assets()
+    site.write_redirects()
     site.removed = site.remove_stale_outputs()
 
     site.broken = find_broken_references(site.collect_references())

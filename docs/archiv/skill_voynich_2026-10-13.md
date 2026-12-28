@@ -19,7 +19,7 @@ Kde věc stojí (3. 10., **nečti odsud, čti z dokumentů**): text nejlíp popi
 čitelného obsahu; z „obsahu“ zbývá zúžený zápis se stavem; slova na sebe nenavazují, pod
 úrovní slova jsou tuhá pravidla, jednotkou je řádek a arch. Aktuální stav:
 
-1. `ZMENY.md`, oddíl „Právě se dělá“ a nejnovější datum pod ním,
+1. `CHANGELOG.md`, oddíl „Právě se dělá“ a nejnovější datum pod ním,
 2. `KARTA.md` (pět vět, co je vyloučeno, co zůstává),
 3. `SIFRA.md` (oddíly „Co šifra ještě být může“ a „Kde testy nevidí“),
 4. `TODO.md` („Kde to stojí“ a otevřené body).
@@ -137,16 +137,16 @@ Kořen jsou čtecí kapitoly pro RemoteFox (čte je přes prezentaci), `docs/` p
 | soubor | co to je | co do něj patří |
 |---|---|---|
 | `KARTA.md` | titulní stránka prezentace: pět vět, vyloučeno, jistě, ve hře | mění se, jen když se mění obraz |
-| `ZMENY.md` | co je nového, nejnovější nahoře; nahoře „Právě se dělá“ | odrážka za každý výsledek |
-| `RUKOPIS.md` | rukopis, písmo, přepis, podoby A a B (pro toho, kdo ho nezná) | |
-| `VLASTNOSTI.md` | co text dělá, slovy a s příklady | text jako text |
-| `HYPOTEZY.md` | co to není / co může být; „Jak se rozhoduje“, příloha se stavy ✖ ▽ ○ ▲, „Pravidla práce s hypotézami“ | výklad |
+| `CHANGELOG.md` | co je nového, nejnovější nahoře; nahoře „Právě se dělá“ | odrážka za každý výsledek |
+| `MANUSCRIPT.md` | rukopis, písmo, přepis, podoby A a B (pro toho, kdo ho nezná) | |
+| `PROPERTIES.md` | co text dělá, slovy a s příklady | text jako text |
+| `HYPOTHESES.md` | co to není / co může být; „Jak se rozhoduje“, příloha se stavy ✖ ▽ ○ ▲, „Pravidla práce s hypotézami“ | výklad |
 | `SIFRA.md` | **list vlastností šifry**: text jako výstup stroje (jednotka, tvar slova, stav, klíč, pořadí, co je vyloučené, co zbývá, kde testy nevidí) | řádek tabulky s číslem a kódem FAKTA |
-| `PISARI.md` | pět rukou | |
+| `SCRIBES.md` | pět rukou | |
 | `TODO.md` | otevřené otázky; **co se spočítá, odsud mizí** | |
 | `EXPERIMENTY.md` | všechny pokusy v 16 tematických oddílech, na konci „Jak pokusy spustit“ a „Pasti při měření“ | zápis každého pokusu |
 | `remotefox_analyza_kola_pokusy.md` | **zápisy všech pokusů o kole f57v, sloupcích značek na f49v a f66r a testů teorie kola**, deník a podklady (do 12. 10. 2026 spis `ZNACKY.md`, ten už neexistuje; nepíšou se do `EXPERIMENTY.md`, tam je jen seznam s odkazy). Přehled „Co je změřeno“, stažená čtení a „Co by teorii kola rozhodlo“ jsou na konci `remotefox_analyza_kola.md` | každý pokus nebo stroj, který se týká f57v, f49v, f66r nebo teorie kola; nový zápis do deníku |
-| `docs/FAKTA.md` | **tabulky měření s kódy řádků** (písmeno oddílu + číslo: A1, D18, H17, P43). Oddíly A–I měření, J vnější fakta, K metody, které nerozlišují (nepoužívat jako důkaz), L šifry a generátory, M síto, O co je známé z literatury, P čtení očima a pravidla, **N stažené závěry: nevracet se k nim** | čísla, kontrola, skript; žádný výklad |
+| `docs/FACTS.md` | **tabulky měření s kódy řádků** (písmeno oddílu + číslo: A1, D18, H17, P43). Oddíly A–I měření, J vnější fakta, K metody, které nerozlišují (nepoužívat jako důkaz), L šifry a generátory, M síto, O co je známé z literatury, P čtení očima a pravidla, **N stažené závěry: nevracet se k nim** | čísla, kontrola, skript; žádný výklad |
 | `docs/log.md` | 437 kB, vyprávění po nocích + záznamy měření; **nečíst celý**, grepovat. Kde se liší od FAKTA, platí FAKTA | |
 | `docs/hypotezy_agenti/` | návrhy a stroje. `mechanismus.md` = přehled 74 strojů (jednou cestou měření prošlo 66 strojů, dvě podoby Naibbe, návod a čtyři kontroly) s nákresem, měřením, verdiktem, testy T1–T7 a souhrnnou tabulkou na konci; `kralyk_*.md` = kralykovy návrhy doslova; `historik.md`, `koder.md`, `typolog.md` | |
 | `docs/pozorovani/` | čtení očima a měření jednotlivých věcí (`rada_znacek.md`, `f57v_kotouc.md`, `krouzky.md`, `periody_kol.md`, `cast_1..7.md`, `SOUHRN.md`) | pozorování, ne závěry |
@@ -177,16 +177,16 @@ celý řetěz.**
 
    **Soubory:** `scripts/x.py`, `data/x_run.txt`, FAKTA D18
    ```
-4. **`docs/FAKTA.md`**: řádek s dalším volným kódem v oddílu
+4. **`docs/FACTS.md`**: řádek s dalším volným kódem v oddílu
    (`| D18 ✔ | fakt | čísla | kontrola / skript |`; ✔ drží, ⚠ s výhradou, ✖ staženo,
    `*` = je v sítu). Stažený závěr dostane řádek v N.
-5. **`ZMENY.md`**: odrážka nahoře pod dnešním datem. **„Právě se dělá“ musí odpovídat
+5. **`CHANGELOG.md`**: odrážka nahoře pod dnešním datem. **„Právě se dělá“ musí odpovídat
    skutečnosti**: co doběhlo, tam nesmí zůstat.
    ```
-   - **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18
+   - **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FACTS.md` D18
    ```
 6. **`TODO.md`**: spočítané smazat, nově otevřené dopsat.
-7. Když se mění obraz: `SIFRA.md` (řádek tabulky, „Kde testy nevidí“), `HYPOTEZY.md`
+7. Když se mění obraz: `SIFRA.md` (řádek tabulky, „Kde testy nevidí“), `HYPOTHESES.md`
    (i příloha se stavy), `KARTA.md`.
 8. `uv run python scripts/build_site.py` z kořene (rozbité odkazy = `ValueError`), pak
    `uv run pytest tests`.
@@ -320,7 +320,7 @@ Jak se píše v dokumentech (česky; ve skriptech anglicky: seam, core, ending, 
   data „3. 10. 2026“. EVA vždy v zpětných apostrofech (`qokedy`, `-y`, `ch`).
 - Žádné „vyloučeno“ bez měření a prošlé kontroly; síla závěru slovem (platí / slabé /
   otevřené). U každého výsledku meze: co test nevidí.
-- Odkazy cestou v apostrofech (`docs/FAKTA.md` D18); `> !! ` na začátku citace = zvýrazněný
+- Odkazy cestou v apostrofech (`docs/FACTS.md` D18); `> !! ` na začátku citace = zvýrazněný
   rámeček v prezentaci.
 - Skripty: skill `python-style`. Docstring modulu = otázka, míra, nula, zasazená kontrola,
   co se slučuje, řádek „Run from data/: …“. Identifikátory a výpisy anglicky, dokumenty česky.
@@ -343,7 +343,7 @@ Jak se píše v dokumentech (česky; ve skriptech anglicky: seam, core, ending, 
   Stroj nemá `~/.gitconfig`; identitu neodvozovat z jiného repa a globální config nezakládat.
 - Po změně dokumentů prezentaci přestavět hned (`uv run python scripts/build_site.py`),
   ne až po doběhnutí agentů: RemoteFox čte přes ni a jinak změnu nevidí.
-- **„Právě se dělá“ v `ZMENY.md` píše ten, kdo práci spouští, ve chvíli, kdy ji spouští**
+- **„Právě se dělá“ v `CHANGELOG.md` píše ten, kdo práci spouští, ve chvíli, kdy ji spouští**
   (výpočet na pozadí, agent, workflow), a hned přestaví prezentaci. Nenechávat to na
   spuštěném agentovi: zapíše to pozdě a prezentaci nepřestaví. Při doběhnutí řádek smazat
   a zase přestavět. 3. a 4. 10. 2026 to RemoteFox připomínal třikrát.
@@ -355,7 +355,7 @@ Jak se píše v dokumentech (česky; ve skriptech anglicky: seam, core, ending, 
 - **Dva stroje ani dva agenti nesmí psát do stejných výstupů.** 3. 10. vzniklo 77
   konfliktních kopií u jedenácti souborů, protože se průběžně psané výpisy synchronizovaly
   za běhu.
-- Agenti, kteří píšou do stejných dokumentů (`ZMENY.md`, `EXPERIMENTY.md`, `docs/FAKTA.md`,
+- Agenti, kteří píšou do stejných dokumentů (`CHANGELOG.md`, `EXPERIMENTY.md`, `docs/FACTS.md`,
   `TODO.md`, `mechanismus.md`), se pouštějí **po sobě**. Souběžně jen ti, co mají vlastní
   skript, vlastní výpis a vlastní dokument; společné kapitoly pak zapíše jeden.
 - **Relace běžící naráz si vedou `RELACE.md`** v kořeni repozitáře (zadání RemoteFox
@@ -365,7 +365,7 @@ Jak se píše v dokumentech (česky; ve skriptech anglicky: seam, core, ending, 
     tabulky „Kdo teď co drží“: jméno relace z `ListAgents`, od kdy, do kterých souborů
     píšeš, co ti běží na pozadí.
   - **Je to log a upravuje se průběžně:** každou změnu toho, co držíš (nový soubor, který
-    píšeš; commit; uvolnění `ZMENY.md` nebo `TODO.md`; změna něčeho společného, třeba čtení
+    píšeš; commit; uvolnění `CHANGELOG.md` nebo `TODO.md`; změna něčeho společného, třeba čtení
     v `joined()`), připiš hned na konec oddílu „Log“ s časem z `date`. Při konci práce svůj
     řádek z tabulky smaž.
   - Do souboru, který drží jiná relace, nesahej a necommituj ho: `git add` jmenovitě jen
@@ -409,7 +409,7 @@ Projekt leží ve dvou Syncthing složkách naráz, takže u rychle přepisovan�
 
 ## Log
 
-`docs/log.md` je součást protokolu zápisu výsledku, stejně jako `EXPERIMENTY.md`, `docs/FAKTA.md` a `ZMENY.md`. Ke každému měření patří záznam na konci logu: nadpis `### Co se měřilo (\`skript.py\`, \`data/výpis.txt\`; kdo to spočítal)`, pod ním odrážky s čísly tak, jak vyšla (i s kontrolami a počty), a poslední odrážka `→ závěr jednou větou`. Den nebo noc začíná nadpisem `##` s datem a krátkým vyprávěním, co se dělalo a proč. Uživatel se 4. 10. 2026 ptal „jinak log updatujem?“ poté, co den práce v logu chyběl, a 8. 10. 2026 to připomněl znovu („máš upravovat log“, řečeno jedním dechem s `RELACE.md`; čtu to pro oba logy). Záznam patří i k práci, která není měření (změna čtení, hra s písmenky): co se dělalo, kde to leží, a že k tomu není řádek FAKTA.
+`docs/log.md` je součást protokolu zápisu výsledku, stejně jako `EXPERIMENTY.md`, `docs/FACTS.md` a `CHANGELOG.md`. Ke každému měření patří záznam na konci logu: nadpis `### Co se měřilo (\`skript.py\`, \`data/výpis.txt\`; kdo to spočítal)`, pod ním odrážky s čísly tak, jak vyšla (i s kontrolami a počty), a poslední odrážka `→ závěr jednou větou`. Den nebo noc začíná nadpisem `##` s datem a krátkým vyprávěním, co se dělalo a proč. Uživatel se 4. 10. 2026 ptal „jinak log updatujem?“ poté, co den práce v logu chyběl, a 8. 10. 2026 to připomněl znovu („máš upravovat log“, řečeno jedním dechem s `RELACE.md`; čtu to pro oba logy). Záznam patří i k práci, která není měření (změna čtení, hra s písmenky): co se dělalo, kde to leží, a že k tomu není řádek FAKTA.
 
 ## Pasti z noci na 5. 10. 2026
 

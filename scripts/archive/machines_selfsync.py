@@ -40,7 +40,7 @@ Compared with the stored rows of O2, O10, S1, Naibbe, the recipe and the shuffle
 (metrics/machines_<corpus>.tsv). Reading back: the written text alone is read with the table (the row from the
 last glyph of the word before); the share of the letters of the input that return, the share of units whose
 "opens a word" mark returns, and the units lost for one damaged glyph (one glyph in every ERRORS-th word replaced).
-The edge of the line (docs/FAKTA.md A25): the share of words with a beginning or a tall glyph in front, for the
+The edge of the line (docs/FACTS.md A25): the share of words with a beginning or a tall glyph in front, for the
 first word of a line, the second and the words inside, by the same function on the manuscript and on the machines.
 
 Controls: N0 (no state: no seam), P1x (no rest: seam across the break), P1s (shuffled input).

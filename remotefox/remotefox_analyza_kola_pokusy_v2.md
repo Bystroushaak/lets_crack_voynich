@@ -1,6 +1,6 @@
 # Wheel analysis: experiments v2
 
-Experiments with the wheel f57v and folio f66r from 26 Oct 2026, when RemoteFox's theory stands as one document: [RemoteFox's theory](remotefox_teorie.md). Older experiments are in [experiments up to 25 Oct](remotefox_analyza_kola_pokusy.md). Each write-up: question, result with numbers and verdict, limits, files; the codes are lines of `docs/FAKTA.md`. Words and items in the wheel alphabet.
+Experiments with the wheel f57v and folio f66r from 26 Oct 2026, when RemoteFox's theory stands as one document: [RemoteFox's theory](remotefox_teorie.md). Older experiments are in [experiments up to 25 Oct](remotefox_analyza_kola_pokusy.md). Each write-up: question, result with numbers and verdict, limits, files; the codes are lines of `docs/FACTS.md`. Words and items in the wheel alphabet.
 
 From 2 Nov 2026 the wheel is read differently in two places ([reading table](remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription), lines 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` tentatively `s?` instead of `r?`, `dar` of the fourth ring as `d` `as` (36 items instead of 35). Write-ups up to and including 1 Nov are measured on the reading valid until then and are not recomputed (e.g. the 195 items of the wheel are now 196).
 

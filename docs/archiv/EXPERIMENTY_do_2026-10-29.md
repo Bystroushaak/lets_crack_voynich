@@ -2,7 +2,7 @@
 
 Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné znění každého zápisu je pod stejným nadpisem v [archivu](docs/archiv/EXPERIMENTY_2026-10-13.md).
 
-Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FAKTA.md` (platí) a `docs/archiv/log_08.md`. Přehled v `docs/archiv/KARTA_2026-10-29.md`.
+Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FACTS.md` (platí) a `docs/archiv/log_08.md`. Přehled v `docs/archiv/KARTA_2026-10-29.md`.
 
 ## 1. Znaky a stavba slova
 
@@ -76,7 +76,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Slepená slova: je slovo nejmenší jednotka?
 **Výsledek:** **platí** (není). Slova s jediným výskytem jdou rozříznout ve 33,5 % (A) a 41,2 % (B), zamíchaná písmena 4,9 % a 4,1 %, texty medián 5,7 %.
-**Soubory:** `docs/archiv/log_08.md`, `VLASTNOSTI.md`
+**Soubory:** `docs/archiv/log_08.md`, `PROPERTIES.md`
 
 ### Písařské opravy v přepisu
 **Výsledek:** **otevřené.** Přepis značí asi 20 míst na 38 tisíc slov; bez [prohlídky skenů](docs/pozorovani/opravy.md) to nerozhoduje.
@@ -93,7 +93,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 **Soubory:** `scripts/archive/analysis/glyph_pairs.py`, FAKTA B1
 
 ### Co rozhoduje mezi `k` a `t`?
-**Výsledek:** **platí** (nic). Nic nepředpoví líp než „vždycky `k`“ (62,7 %): rám slova 7 %, sousedé 2–3 %, [písař](PISARI.md) 0 %; u českého `é/ý` 42 %.
+**Výsledek:** **platí** (nic). Nic nepředpoví líp než „vždycky `k`“ (62,7 %): rám slova 7 %, sousedé 2–3 %, [písař](SCRIBES.md) 0 %; u českého `é/ý` 42 %.
 **Soubory:** `scripts/kt_rule.py`, FAKTA B2
 
 ### Volí se `k/t` kostkou, nebo rukou?
@@ -1277,7 +1277,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Smysluplná slova, pořadí v řádku zamíchané
 **Výsledek:** **slabé.** Voynich kolem nuly ± 20 mbit; oslabeno, ne vyloučeno.
-**Soubory:** `docs/archiv/log_08.md`, `HYPOTEZY.md`
+**Soubory:** `docs/archiv/log_08.md`, `HYPOTHESES.md`
 
 ### Většina slov jsou nuly, obsah je jen v označených slovech
 **Výsledek:** **slabé.** Žádný proud nenese jazykový sled (zisk nejvýš 0,004).
@@ -1321,7 +1321,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Ozvěna: vrací se stejné jádro?
 **Výsledek:** **platí.** Jediná vazba mezi jádry je opakování téhož jádra do tří čtyř slov (`kch` po `kch` 2,3–3,2×, `pch` po `pch` 4–5×).
-**Soubory:** `scripts/archive/analysis/core_order.py`, `VLASTNOSTI.md`
+**Soubory:** `scripts/archive/analysis/core_order.py`, `PROPERTIES.md`
 
 ### Hledání skrytých tříd slov
 **Výsledek:** **slabé.** Zasazenou zprávu metoda nenajde ani při plné hustotě.
@@ -1446,7 +1446,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ## 9. A a B, písaři, arch
 
 ### Jsou A a B dva jazyky?
-**Výsledek:** **platí** (jeden slovník [ve dvou podobách](RUKOPIS.md#two-forms-of-the-text-a-and-b)). Vzdálenost A–B 2,00 je menší než kolísání uvnitř A (2,66); jádra si drží preference koncovek (korelace 0,84–0,92).
+**Výsledek:** **platí** (jeden slovník [ve dvou podobách](MANUSCRIPT.md#two-forms-of-the-text-a-and-b)). Vzdálenost A–B 2,00 je menší než kolísání uvnitř A (2,66); jádra si drží preference koncovek (korelace 0,84–0,92).
 **Soubory:** `scripts/archive/analysis/word_typology.py`, FAKTA H1, H2
 
 ### Shlukují se častá slova?
@@ -1486,7 +1486,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/analysis/stable_classes.py`, FAKTA K
 
 ### Pravidla písma po rukách
-**Výsledek:** **platí.** Společné ([písaři](PISARI.md#what-all-have-in-common)): `q` na začátku 98–100 %, `n` na konci 97,5–100 %. Osobní: šev (ruka 1 +0,0, ruka 2 +10,9, ruka 3 +7,2 až +7,5 bodu), `-am` na konci řádku 6 / 11,5 / 20–21 %.
+**Výsledek:** **platí.** Společné ([písaři](SCRIBES.md#what-all-have-in-common)): `q` na začátku 98–100 %, `n` na konci 97,5–100 %. Osobní: šev (ruka 1 +0,0, ruka 2 +10,9, ruka 3 +7,2 až +7,5 bodu), `-am` na konci řádku 6 / 11,5 / 20–21 %.
 **Soubory:** `scripts/archive/analysis/hands.py`, FAKTA H11
 
 ### Hlavní výsledky zvlášť pro každou ruku
@@ -1511,7 +1511,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/analysis/todo_debts.py spread`, FAKTA H16
 
 ### Popisky v textu proti Ponzimu a shluky slabik
-**Výsledek:** rozpor mezi [popisky](VLASTNOSTI.md#labels-and-pictures) není (výskyty proti typům). Slabiky se shlukují míň: rukopisu dosáhne 7 % textů.
+**Výsledek:** rozpor mezi [popisky](PROPERTIES.md#labels-and-pictures) není (výskyty proti typům). Slabiky se shlukují míň: rukopisu dosáhne 7 % textů.
 **Soubory:** `scripts/archive/analysis/todo_debts.py labels`, FAKTA I21, I22
 
 ### Je obliba koncovek archu poloha na kruhu? (T1)
@@ -1556,7 +1556,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/sieve_scan.py`, `data/results/2026-10-01_sieve_scan/sieve_scan.tsv`, FAKTA M
 
 ### Exotické jazyky: jednoslabičné, se sandhi, s mutacemi
-**Výsledek:** **platí.** Čínština po slabikách nemá [šev](VLASTNOSTI.md#seam-between-words), zisk slova 0,23–0,75; sanskrt má šev řízený hláskou, zisk 0,020–0,19, ale běžné znaky.
+**Výsledek:** **platí.** Čínština po slabikách nemá [šev](PROPERTIES.md#seam-between-words), zisk slova 0,23–0,75; sanskrt má šev řízený hláskou, zisk 0,020–0,19, ale běžné znaky.
 **Soubory:** `data/period/MANIFEST_exotic.md`, FAKTA M, G5
 
 ### Esperanto jako kontrola pravidelné stavby slova
@@ -1608,7 +1608,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/bruteforce.py`, `data/results/2026-09-30_bruteforce/bruteforce.tsv`, `data/results/2026-09-30_bruteforce2/bruteforce2.tsv`, FAKTA L
 
 ### Text z čísel psaných římskými číslicemi
-**Výsledek:** **platí.** 5–7 z 18; trefí 1,8–2,0 bitu na znak, 8–10 konců na 90 % slov, zisk slova 0,000; netrefí pevnost pozic (0,52–0,61) ani [šev](VLASTNOSTI.md#seam-between-words) (0,00).
+**Výsledek:** **platí.** 5–7 z 18; trefí 1,8–2,0 bitu na znak, 8–10 konců na 90 % slov, zisk slova 0,000; netrefí pevnost pozic (0,52–0,61) ani [šev](PROPERTIES.md#seam-between-words) (0,00).
 **Soubory:** `scripts/archive/numerals.py`, FAKTA L
 
 ### Dobové texty z „neznámých slov“
@@ -1673,7 +1673,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/keyword_cipher.py`, FAKTA L, F18
 
 ### Slova jako indexy do stromového slovníku
-**Výsledek:** **platí** (pravidlo neplatí). Stejné tvary se na řádku opakují víc než náhodou, ne míň; předponu řídí poslední znak předchozího slova, ne historie řádku. Stavba slova jako cesty sedí, předpona není patro slovníku ([tři písaři](PISARI.md)).
+**Výsledek:** **platí** (pravidlo neplatí). Stejné tvary se na řádku opakují víc než náhodou, ne míň; předponu řídí poslední znak předchozího slova, ne historie řádku. Stavba slova jako cesty sedí, předpona není patro slovníku ([tři písaři](SCRIBES.md)).
 **Soubory:** `scripts/archive/analysis/tree_index.py`, `docs/pozorovani/strom_slovnik.md`, FAKTA L
 
 ### Hesla ve zkratce, běžná slova psaná značkami
@@ -1701,7 +1701,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 **Soubory:** `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run2.txt`, FAKTA oddíl L
 
 ### Vyrobí rukopis dva kotouče po sedmnácti a počítadlo e? (M7, třetí dávka)
-**Výsledek:** **sedí ve čtyřech mírách, padá na slovníku.** Podoba B: návaznost slov 0,003 (rukopis 0,005), čtyři jádra 51 % (45–53 %). Umí nejvýš 867 slov, napíše 855, jen 2 % jednou; [rukopis B](RUKOPIS.md#two-forms-of-the-text-a-and-b) 3 290 a 65 %. Podoba A píše v pořadí řeči (0,277). Splní 10 a 9 z 21 faktů ([jednou za arch](#je-jednotkou-arch-pergamenu)).
+**Výsledek:** **sedí ve čtyřech mírách, padá na slovníku.** Podoba B: návaznost slov 0,003 (rukopis 0,005), čtyři jádra 51 % (45–53 %). Umí nejvýš 867 slov, napíše 855, jen 2 % jednou; [rukopis B](MANUSCRIPT.md#two-forms-of-the-text-a-and-b) 3 290 a 65 %. Podoba A píše v pořadí řeči (0,277). Splní 10 a 9 z 21 faktů ([jednou za arch](#je-jednotkou-arch-pergamenu)).
 **Soubory:** `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7), FAKTA oddíl L
 
 ### Jak by dva malé kotouče daly slovník rukopisu?
@@ -2120,7 +2120,7 @@ Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost ja
 
 **Meze:** nula drží jen četnosti jader, ne stránku ani šev; jádro vzaté podle `word_parts` (volné tvary sloučené); pět běhů bez vráceného klíče v kontrole je slabých (lamač tam klíč neumí najít ani na zasazeném textu). Tabulka doplněna 15. 10.
 
-**Soubory:** `scripts/archive/lamac_jadro.py`, `data/lamac_jadro_<unit>_<jazyk>_run.txt`, `data/checkpoints/zpracovano/jadro_*.json`, `docs/FAKTA.md` I121.
+**Soubory:** `scripts/archive/lamac_jadro.py`, `data/lamac_jadro_<unit>_<jazyk>_run.txt`, `data/checkpoints/zpracovano/jadro_*.json`, `docs/FACTS.md` I121.
 
 ### Síto programů kola: šifruj a změř (I122, běží)
 
@@ -2366,7 +2366,7 @@ Otázka: rozvine se rukopis zařízením `k2c23copy4wholernearest` (skupina 2 a�
 
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 
-**Staženo 19. 10. 2026** ([FAKTA N20](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N20](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernearest` (vstupní kruh 4, řez 2/3, opis z kruhu 3, průmět nad, nejbližší položka), skupina 2 až 4, podoba B, otočení po slově, bez prázdných písmen, lépe než na 19 zamíchaných kolech? Míra v2, max-statistika přes všechny konfigurace zařízení; shard počítaný ve 336 kusech, `kostra_p2v2_join` je spojí a ověří úplnost.
 
@@ -2382,7 +2382,7 @@ Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernea
 
 ### Patro 2 kostry s dosahem nearest nenechá stát nic (I134)
 
-**Staženo 19. 10. 2026** ([FAKTA N21](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N21](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka: kolik konfigurací zařízení se stavem s dosahem „nejbližší položka“ nechá patro 2 (míra v2, otočení po slově, bez prázdných písmen) stát pro patro 3? Spočítáno z checkpointů patra 2 po jednom (celé shardy i spojené kusy) pro každý řádek patra 3.
 
@@ -2394,7 +2394,7 @@ Otázka: kolik konfigurací zařízení se stavem s dosahem „nejbližší polo
 
 ### Dopředná brána kostry nepustí žádné zařízení (I135)
 
-**Staženo 19. 10. 2026** ([FAKTA N22](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N22](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka: napíše zařízení kostry vůbec slova rukopisu, a když ano, má jeho šifra tvar knihy? 384 zařízení × podoba A a B × sloučení `p`/`f`, `r`/`s` ano/ne = 1 536 běhů; otočení po slově, bez švu, skupina 2 až 4 písmen na slovo, `q` sejmuté. Pokrytí = podíl slov rukopisu, která se rozsekají na kusy jednoho nastavení (`one`) nebo libovolných (`any`); práh = pokrytí vlastní zasazené šifry s 5 % zašuměných glyfů minus 0,10. Tvar = stará francouzština zašifrovaná zařízením (40 stran formy, 3 kroky) v 36 měrách proti rozsahům z třetin rukopisu; nula = zamíchané kolo, 2×. Projde (IN), když je pokrytí nad prahem a tvar aspoň 18/36 a nad oběma nulami; jen to jde do pater 1 až 3.
 
@@ -2411,7 +2411,7 @@ Otázka: napíše zařízení kostry vůbec slova rukopisu, a když ano, má jeh
 
 ### Slotový stroj s obsahem nedosáhne tvaru rukopisu (I136)
 
-**Staženo 19. 10. 2026** ([FAKTA N23](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N23](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka: napíše nějaký malý stroj, který nese otevřený text (stará francouzština), text tvaru rukopisu, když slovo skládá jako předpona + jádro + koncovka ze sad, písmena volí jádro (se skupinou i koncovku nebo předponu) a šev, místo v řádku a stránka nastavují zbytek? Žíhání nad 16 parametry proti 36 měrám s rozsahy z tréninkové půlky knihy (24 měr řídí, 12 odložených), strop = liché stránky 34/36; kolo 1 se 13 parametry, kolo 2 navíc jednotka slovo, kolísání `e`/`i`, sdružené `qo`/`o` před `k`-jádrem po `-y`/`-n` ([rodina](distributed/rodiny/stroj_slotovy.md)).
 
@@ -2423,7 +2423,7 @@ Otázka: napíše nějaký malý stroj, který nese otevřený text (stará fran
 
 ### Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)
 
-**Staženo 19. 10. 2026** ([FAKTA N24](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N24](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka (brána nové jednotky „část slova ↔ položka kola“ místo „písmeno ↔ položka“, bez lámání): dá se inventář začátků, jader a koncovek rukopisu (`word_parts.split`, opatrný přepis se sloučenými volnými tvary, podoby A a B zvlášť) poskládat z textů položek kola? Tři úrovně: přesně (volné tvary sloučené na obou stranách), po kanonu abecedy (`canon_alphabet.to_wheel`), kanon nebo dvě sousední položky téhož prstence. Pokrytí slova = podíl tokenů, jejichž každá neprázdná část je v inventáři (horní mez, kolik knihy taková jednotka napíše). Nula: glyfy každého prstence slité, zamíchané a rozdané zpět do položek se zachováním délek (rodina `a` jako jeden znak), 100 losů. Kontrola: rukopis přešifrovaný strojem s touto jednotkou (typ části → položka kola).
 
@@ -2437,7 +2437,7 @@ Otázka (brána nové jednotky „část slova ↔ položka kola“ místo „p�
 
 ### Co nese stopa prstence 3 v bráně částí slov (I138)
 
-**Staženo 19. 10. 2026** ([FAKTA N25](FAKTA.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+**Staženo 19. 10. 2026** ([FAKTA N25](FACTS.md#n-withdrawn-and-corrected-conclusions-do-not-return-to-them); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky dělají přebytek prstence 3 nad nulou a kterými položkami; drží v obou půlkách stránek (střídavě), ve všech pěti podobách korpusu, pod druhou nulou; jsou to části švu? Příspěvek části = tokeny ztracené jejím vyjmutím z inventáře minus totéž průměrně v nule; vyřazení jedné položky. Nula 1 jako I137 (200 losů), nula 2 = položky prstence 3 nahrazené položkami prstenců 1, 2, 4 stejné délky (200 losů). Kontrola: prstenec 3 s jednoznakovými položkami nahrazenými nejčastějšími částmi B. Předpověď v docstringu: osm jednoznakových položek, padne pod nulou 2, drží v půlkách, se švem nesouvisí.
 
@@ -2566,7 +2566,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 **Soubory:** `docs/archiv/log_08.md`, FAKTA N12–N17
 
 ### Syntéza gramatiky: dají se odvodit slovní druhy?
-**Výsledek:** **platí** jako rozbor. Tvarosloví bez skladby; většina je pravopis polohy (začátek slova je [šev](VLASTNOSTI.md#seam-between-words) a značka místa v řádku), zbývá jádro a rodina koncovky. Jméno od slovesa odlišit nejde: všechny třídy slov berou stejné konce a stojí v libovolném pořadí.
+**Výsledek:** **platí** jako rozbor. Tvarosloví bez skladby; většina je pravopis polohy (začátek slova je [šev](PROPERTIES.md#seam-between-words) a značka místa v řádku), zbývá jádro a rodina koncovky. Jméno od slovesa odlišit nejde: všechny třídy slov berou stejné konce a stojí v libovolném pořadí.
 
 **Soubory:** `docs/gramatika/SYNTEZA.md`
 
@@ -2622,7 +2622,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Pátá recenze: hesla ve zkratce, strom, zodiak, názvy
 **Výsledek:** **neprošla** (hesla ve zkratce). Šum bez jazyka dá přes tutéž zkratku 18 z 21; na jádrech zůstává pořadí hesel (0,03–0,06 bitu, rukopis 0,003); čtvrtina až třetina napsaných slov v rukopisu existuje. Zodiak a názvy: závěry drží v užší podobě; strom: drží.
 
-**Soubory:** `HYPOTEZY.md`, `docs/FAKTA.md` oddíl L, I18, I20; `scripts/archive/analysis/core_gain.py`
+**Soubory:** `HYPOTHESES.md`, `docs/FACTS.md` oddíl L, I18, I20; `scripts/archive/analysis/core_gain.py`
 
 ### Zůstává po zkratce nad hesly pořadí hesel v jádrech?
 **Výsledek:** **platí** (zůstává, a rukopis ho nemá). Se značkami medián 0,047 bitu, nejméně 0,009; zamíchané 0,000–0,002; rukopis 0,000–0,003. S vynechanými běžnými slovy je rozdíl menší (sedm textů z 62 pod 0,010).
@@ -2639,7 +2639,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ## 15. Obrázky, rostliny, popisky
 
 ### Prohlídka kreseb lázní
-**Výsledek:** **platí** jako pozorování, bez měření (f77r, f78r: trubky, tekutiny, bazény, [popisky](VLASTNOSTI.md#labels-and-pictures) u konců trubek).
+**Výsledek:** **platí** jako pozorování, bez měření (f77r, f78r: trubky, tekutiny, bazény, [popisky](PROPERTIES.md#labels-and-pictures) u konců trubek).
 
 **Soubory:** `images/f77r.jpg`, `images/f78r.jpg`, `docs/archiv/log_08.md`
 
@@ -2813,7 +2813,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 **Soubory:** `docs/archiv/log_08.md`
 
 ### Záchytné body a priorita nálezu na hranici slov
-**Výsledek:** **platí.** Názvy měsíců jsou pozdější ruka, severní francouzština; f116v a poznámky k barvám ukazují na německy mluvícího přispěvatele. Jev na [hranici slov](VLASTNOSTI.md#seam-between-words) je publikovaný; nové je měření uvnitř téhož jádra a kalibrace.
+**Výsledek:** **platí.** Názvy měsíců jsou pozdější ruka, severní francouzština; f116v a poznámky k barvám ukazují na německy mluvícího přispěvatele. Jev na [hranici slov](PROPERTIES.md#seam-between-words) je publikovaný; nové je měření uvnitř téhož jádra a kalibrace.
 
 **Soubory:** `docs/reserse/anchors.md`, FAKTA J
 
@@ -2845,9 +2845,9 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 **Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/archiv/log_08.md`
 
 ### Úvahy z první noci bez měření
-**Výsledek:** **otevřené.** Datování ([podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii)) je vnější fakt; úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTEZY.md#procedure-without-readable-content) je jedna z možností ve hře.
+**Výsledek:** **otevřené.** Datování ([podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii)) je vnější fakt; úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTHESES.md#procedure-without-readable-content) je jedna z možností ve hře.
 
-**Soubory:** `docs/archiv/log_08.md`, `HYPOTEZY.md`
+**Soubory:** `docs/archiv/log_08.md`, `HYPOTHESES.md`
 
 ## Jak pokusy spustit
 

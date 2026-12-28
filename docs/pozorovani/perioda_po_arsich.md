@@ -1,6 +1,6 @@
 # A rotating grille changed by sheets: a period test assembled from the beginning of a sheet
 
-*5 and 6 Oct 2026. A test requested by the [third review](recenze_2026-10-06.md) (finding 1): it had not yet been run on the manuscript. Script `scripts/archive/analysis/sheet_period.py`, outputs `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (power), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (manuscript), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (a second look at what stood out), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (example). The stored lines of the runs are in `data/sheet_period/`. The shared chapters (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `docs/archiv/KARTA_2026-10-29.md`) I did not change; proposals of lines and sentences are at the end.*
+*5 and 6 Oct 2026. A test requested by the [third review](recenze_2026-10-06.md) (finding 1): it had not yet been run on the manuscript. Script `scripts/archive/analysis/sheet_period.py`, outputs `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (power), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (manuscript), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (a second look at what stood out), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (example). The stored lines of the runs are in `data/sheet_period/`. The shared chapters (`EXPERIMENTY.md`, `docs/FACTS.md`, `CHANGELOG.md`, `SIFRA.md`, `HYPOTHESES.md`, `docs/archiv/KARTA_2026-10-29.md`) I did not change; proposals of lines and sentences are at the end.*
 
 ## In brief
 
@@ -24,7 +24,7 @@ An example on the Latin sentence *aqua vitae bis in die recipe radicem et folia 
 | 3 | in aqua *recipe* | · vitae die | bis *radicem* · |
 | 4 | in aqua recipe | *et* vitae die | bis radicem *folia* |
 
-Into the book is copied: **in aqua recipe et vitae die bis radicem folia**. The words *aqua* and *vitae*, which in speech stand side by side, are now three places apart, *radicem et folia* is scattered over the eighth, fourth and ninth place. Whoever reads line after line does not see that the words link up. Exactly this is what the manuscript does: neighbouring words in it do not link up (`docs/FAKTA.md` C12 to C14, P46).
+Into the book is copied: **in aqua recipe et vitae die bis radicem folia**. The words *aqua* and *vitae*, which in speech stand side by side, are now three places apart, *radicem et folia* is scattered over the eighth, fourth and ninth place. Whoever reads line after line does not see that the words link up. Exactly this is what the manuscript does: neighbouring words in it do not link up (`docs/FACTS.md` C12 to C14, P46).
 
 But the grille leaves a trace. In each square the first word of the text lies on the second place and the second word on the fifth. Words that belong together in speech thus always stand in the written text at the same places of the square and at the same distance. The period test looks for exactly this.
 
@@ -88,7 +88,7 @@ A word is taken in two views: whole, and without the beginning (`qo`, `o`, `d`, 
 
 ## Checks
 
-**A null that holds the place in a line** (main). Words are shuffled inside a page, but only between places of the same class: which word from the beginning of a piece of writing (a line, or part of a line beside a drawing) it is, whether it is last in the piece, and whether it is the first word of a paragraph. It thus holds what makes the line margins special (`docs/FAKTA.md` A21, A26, A35, E23), and the preference of the page too. It moves 75 to 97% of words.
+**A null that holds the place in a line** (main). Words are shuffled inside a page, but only between places of the same class: which word from the beginning of a piece of writing (a line, or part of a line beside a drawing) it is, whether it is last in the piece, and whether it is the first word of a paragraph. It thus holds what makes the line margins special (`docs/FACTS.md` A21, A26, A35, E23), and the preference of the page too. It moves 75 to 97% of words.
 
 **A null that holds only the sheet.** Words are shuffled freely inside a sheet. It shows how much of the result is made by the place in a line itself.
 
@@ -323,7 +323,7 @@ This is my reading, not a measurement. The test by sheets reacts to any order of
 
 ## Proposals for the shared chapters
 
-### Lines for `docs/FAKTA.md` (codes will be assigned by the main session)
+### Lines for `docs/FACTS.md` (codes will be assigned by the main session)
 
 | status | fact | numbers | check / script |
 |---|---|---|---|
@@ -343,7 +343,7 @@ This is my reading, not a measurement. The test by sheets reacts to any order of
 - **"Where the tests do not see", the bullet "A grille changed by sheets":**
   → "**A grille changed by sheets:** the period test assembled from the beginning of a sheet ran on the manuscript and found nothing, but under the conditions of the manuscript it does not see even a planted grille if it does not know the size of the sheet; one lost word per sheet or fused words hide it completely. Missing is knowledge of which sheets belong together, and counting words with an error up to one in 300."
 
-### `HYPOTEZY.md`
+### `HYPOTHESES.md`
 
 - **The paragraph after "A rotating grille of fixed size is excluded only weakly…":** "… a grille whose size changes by sheets (the period test could not see it as it ran) …"
   → "… a grille whose size changes by sheets (the period test assembled from the beginning of a sheet found nothing on the manuscript, but it does not see a planted grille in the layout of the manuscript either) …"
@@ -356,7 +356,7 @@ This is my reading, not a measurement. The test by sheets reacts to any order of
 - **The sentence about the test of the rotating grille after the cut** ("The signal that the test of the rotating grille showed after the cut for hands 2 and 3 is the place of a word in a line, not a grille … The power of the test against such a null is small, however, so a grille of fixed size …"): add after it "A grille whose size changes by sheets the test does not decide: it found nothing on the manuscript, but does not see it even planted."
 - The picture otherwise does not change: "what stays in play" stays as it is.
 
-### `EXPERIMENTY.md`, `ZMENY.md`, `TODO.md`
+### `EXPERIMENTY.md`, `CHANGELOG.md`, `TODO.md`
 
 - An entry in the section on the rotating grille: "Is there in the manuscript a grille whose size changes by sheets?" with the result **open (the test has no power)**.
 - To `TODO.md`: (1) a test by sheets with a null that also holds the place of a word from the end of a line; (2) what causes the mild surplus of positive tests by sheets (line, paragraph); (3) a grille laid on a page across several lines (a square in two dimensions), which this test does not look for.

@@ -37,7 +37,7 @@ The rarity differs between readings seven to twenty-five times. The original tab
 
 ### 2. "About 10 %" is a multiplication and comes out too high (medium)
 
-**Where.** Everywhere "after counting the search about 10 %" stands: `remotefox_analyza_kola_pokusy.md` "In brief", the table "What is measured", the result of write-up I70; the analysis page ("about one in ten"); `docs/FAKTA.md` I70.
+**Where.** Everywhere "after counting the search about 10 %" stands: `remotefox_analyza_kola_pokusy.md` "In brief", the table "What is measured", the result of write-up I70; the analysis page ("about one in ten"); `docs/FACTS.md` I70.
 
 **What is wrong.** The comparisons are not independent (the fourth ring lies wholly inside the field "all rings in a row", steps +1 and −1 share a table, lines and their first words too) and the counts are integers, so the share of shufflings is cautious. Measured on 300 random folios: 4.3 % (2.5 to 7.3 %). With 400,000 shufflings the rarity of the comparison itself is 0.0307 % (123 cases), the multiplication would give 11.9 %.
 

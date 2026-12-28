@@ -18,7 +18,7 @@
 
 ## What a sheet's preference is and what "swapping sides" means
 
-**A sheet's preference.** A sheet is a large piece of parchment folded in half. The pages of one sheet resemble each other in how often which ending is written on them: on one sheet many words in `-al`, on another many in `-aiin`. So far the reading holds that it is a preference (frequency), not a key (a different meaning of the shape): line H17 in `docs/FAKTA.md`.
+**A sheet's preference.** A sheet is a large piece of parchment folded in half. The pages of one sheet resemble each other in how often which ending is written on them: on one sheet many words in `-al`, on another many in `-aiin`. So far the reading holds that it is a preference (frequency), not a key (a different meaning of the shape): line H17 in `docs/FACTS.md`.
 
 **How it was tested.** The pages of one hand are ordered by how much the shares of endings differ and split in half. That I call two **preference sides**. Then on each side separately it is computed with which cores each ending stands (`al` stands after `k` in `okal`, after `ch` in `chal`, or alone). If it is a key and on one side `am` is written where the other writes `al`, then `am` of one side will stand with the cores with which `al` stands on the other side. The test thus pairs the endings of one side with the endings of the other by cores. "Swapping sides" means that the `al` of one side fits the `am` of the other side better than it fits `al`.
 
@@ -180,8 +180,8 @@ At the line end words in `-am` grow and words in `-ol` and `-or` decrease; words
 - `docs/pozorovani/vylouceni_po_rezu.md`, section 4: "Probably what differs between pages is how often which piece stands alone." The direction is right (preference), the detail not: bare `al` is equally frequent on both sides (30.7 and 29.1 per thousand words), what differs is `al` in longer words (64.6 and 25.5).
 - Ibid. and in `SIFRA.md`, `TODO.md`, `EXPERIMENTY.md`: "with the free cut above chance for hands 2 and 3 (+4.7 and +7.9), on pages without drawings +10.7". That is against dealt lines. Against the planted preference hand 3 is at +0.4 to +1.2, hand 2 after the free cut at +3.2.
 - The numbers here are from the corpora of `scripts/corpus.py` (cleaned text and then the cut), the re-measurement read only the cut. Hence they differ slightly: pages without drawings +11.2 and +11.7 instead of +10.7 and +8.5; hand 3 free +4.9 instead of +7.9; hand 2 free +3.6 instead of +4.7 and moved 6 instead of 5 (`ain` was added).
-- `docs/FAKTA.md` A30 and the write-up "Is a sign added at the line end, or do other words stand there?": the reading "`m` stands in place of `r` or `l`" does not hold as written; in detail in the [document on the line end](konec_radku_m.md), here only the agreeing table above.
-- `HYPOTEZY.md`, "A key that switches": the sentence "The pairing of endings and cores between pages and sheets (H17) was not re-measured after the cut" no longer holds; and "a weak key on a small part of words the tests do not see" now has a number (see "What the data do not say").
+- `docs/FACTS.md` A30 and the write-up "Is a sign added at the line end, or do other words stand there?": the reading "`m` stands in place of `r` or `l`" does not hold as written; in detail in the [document on the line end](konec_radku_m.md), here only the agreeing table above.
+- `HYPOTHESES.md`, "A key that switches": the sentence "The pairing of endings and cores between pages and sheets (H17) was not re-measured after the cut" no longer holds; and "a weak key on a small part of words the tests do not see" now has a number (see "What the data do not say").
 
 ## How to run it
 

@@ -1,6 +1,6 @@
 # Where we are heading
 
-State of 29 Oct 2026 (the section Where we are heading of 6 Nov), compared with [your theory](../remotefox/remotefox_teorie.md) (rewritten on 26 Oct as a single document). Every further assignment starts from this page: what we know about the cipher, what is blind, where we are going and what waits for you. The codes in brackets are rows of the [measurement tables](FAKTA.md). The strength is given by a word (holds / weak / undecided), a hypothesis is marked as a hypothesis.
+State of 29 Oct 2026 (the section Where we are heading of 6 Nov), compared with [your theory](../remotefox/remotefox_teorie.md) (rewritten on 26 Oct as a single document). Every further assignment starts from this page: what we know about the cipher, what is blind, where we are going and what waits for you. The codes in brackets are rows of the [measurement tables](FACTS.md). The strength is given by a word (holds / weak / undecided), a hypothesis is marked as a hypothesis.
 
 ## Where we are
 

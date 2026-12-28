@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 
 SITE_DIR = "site"
 SITE_NAME = "Voynich"
-HOME_SOURCE = "UVOD.md"
+HOME_SOURCE = "INTRO.md"
 
 
 CACHE_FILE = f"{SITE_DIR}/.cache/site.pickle"
@@ -43,7 +43,19 @@ DATA_DIR = "data"
 GITHUB_FILE = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/"
 GITHUB_FOLDER = "https://github.com/Bystroushaak/lets_crack_voynich/tree/main/"
 # Files in git but not on the site: no page, and a link to one leads to GitHub the way a link to data does.
-GIT_ONLY_FILES = {"docs/teorie/README.md"}
+# The old names of REDIRECTS stay in git as a one-line note, so links to them on GitHub keep working.
+GIT_ONLY_FILES = {
+    "docs/teorie/README.md",
+    "DIVNE.md",
+    "RUKOPIS.md",
+    "VLASTNOSTI.md",
+    "PISARI.md",
+    "UVOD.md",
+    "ZMENY.md",
+    "docs/HYPOTEZY.md",
+    "docs/FAKTA.md",
+    "docs/POKUSY.md",
+}
 # Workspaces of the people and agents: in git yes, on the website no, pictures included; links lead to GitHub.
 GIT_ONLY_DIRS = ("workbench",)
 # Pages written from registers before every build: page -> the module whose generate(root) writes it and its pictures
@@ -59,7 +71,7 @@ GENERATED_FILES = ("tools.ai_digest",)
 # project root). Siblings follow the order of FOLDER_TITLES, folders without a title (shown by their path) after them,
 # LAST_FOLDERS last. The README.md of a folder is its page: the title of the folder links it.
 FOLDER_PAGE = "README.md"
-MENU_ROOTS = (".", "docs/distributed", "remotefox")
+MENU_ROOTS = (".", "remotefox", "docs/distributed")
 FOLDER_TITLES = {
     ".": "Reading",
     "docs/distributed": "Distributed analysis",
@@ -90,16 +102,29 @@ FOLDER_LEADS = {"remotefox/INDEX.md"}
 # A document shown in the menu of another folder, right after a document there, and no longer in its own. The file
 # stays where it is (relative links lead from there).
 MENU_PLACEMENTS = {
-    "docs/FAKTA.md": (".", "VLASTNOSTI.md"),
+    "docs/FACTS.md": (".", "PROPERTIES.md"),
     "docs/smer.md": (".", "TODO.md"),
     "remotefox/remotefox_eva_errors.md": (".", "voynich_skill_external.md"),
 }
+# Documents renamed (to English, 28 Dec 2026): old source -> new source. The build writes a page at the old address
+# that sends the reader to the new one, so outside links keep working.
+REDIRECTS = {
+    "DIVNE.md": "STRANGE.md",
+    "RUKOPIS.md": "MANUSCRIPT.md",
+    "VLASTNOSTI.md": "PROPERTIES.md",
+    "PISARI.md": "SCRIBES.md",
+    "UVOD.md": "INTRO.md",
+    "ZMENY.md": "CHANGELOG.md",
+    "docs/HYPOTEZY.md": "docs/HYPOTHESES.md",
+    "docs/FAKTA.md": "docs/FACTS.md",
+    "docs/POKUSY.md": "docs/EXPERIMENTS.md",
+}
 PINNED_DOCUMENTS = [
-    "UVOD.md",
-    "RUKOPIS.md",
+    "INTRO.md",
+    "MANUSCRIPT.md",
     "NOT_A_HOAX.md",
-    "DIVNE.md",
-    "ZMENY.md",
+    "STRANGE.md",
+    "CHANGELOG.md",
     "remotefox/INDEX.md",
     "remotefox/remotefox_f57v_cipher_machine.md",
     "remotefox/remotefox_teorie.md",
@@ -109,12 +134,12 @@ PINNED_DOCUMENTS = [
     "remotefox/remotefox_abeceda.md",
     "remotefox/remotefox_f66r_alt_prepis.md",
     "docs/distributed/system.md",
-    "VLASTNOSTI.md",
-    "docs/HYPOTEZY.md",
-    "PISARI.md",
+    "PROPERTIES.md",
+    "docs/HYPOTHESES.md",
+    "SCRIBES.md",
     "TODO.md",
-    "docs/POKUSY.md",
-    "docs/FAKTA.md",
+    "docs/EXPERIMENTS.md",
+    "docs/FACTS.md",
     "docs/pozorovani/SOUHRN.md",
     "docs/pozorovani/poradi_slov.md",
     "docs/pozorovani/hranice_slov.md",
@@ -128,23 +153,23 @@ PINNED_DOCUMENTS = [
     "scripts/INDEX.md",
 ]
 HOME_CARDS = [
-    ("RUKOPIS.md", "The Manuscript", "what it is, where it came from, the script and the transcription"),
+    ("MANUSCRIPT.md", "The Manuscript", "what it is, where it came from, the script and the transcription"),
     ("NOT_A_HOAX.md", "Why it is not a random hoax", "why nobody mashed a medieval keyboard, in plain numbers"),
     (
-        "DIVNE.md",
+        "STRANGE.md",
         "What is odd about the manuscript",
         "it looks like a language, a cipher and nonsense, and it is none of them",
     ),
-    ("VLASTNOSTI.md", "Properties", "what the text does and does not do, in human terms on one page"),
-    ("docs/FAKTA.md", "Facts", "measured results with numbers and checks"),
-    ("docs/HYPOTEZY.md", "Hypotheses", "what it is not, what it may be and why"),
+    ("PROPERTIES.md", "Properties", "what the text does and does not do, in human terms on one page"),
+    ("docs/FACTS.md", "Facts", "measured results with numbers and checks"),
+    ("docs/HYPOTHESES.md", "Hypotheses", "what it is not, what it may be and why"),
     ("remotefox/remotefox_teorie.md", "RemoteFox's theory", "what he thinks, what supports it and what does not"),
     ("remotefox/remotefox_analyza_kola.md", "Analysis of the wheel", "the wheel on f57v sign by sign"),
-    ("ZMENY.md", "What's new", "results by date, the newest on top"),
+    ("CHANGELOG.md", "What's new", "results by date, the newest on top"),
 ]
 
 
-FACTS_SOURCE = "docs/FAKTA.md"
+FACTS_SOURCE = "docs/FACTS.md"
 FACTS_REGISTER = "docs/fakta/fakta.toml"
 MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
 UNLINKED_SOURCES = (
@@ -155,7 +180,7 @@ UNLINKED_SOURCES = (
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
 CODED_SOURCES = (
     "NOT_A_HOAX.md",
-    "DIVNE.md",
+    "STRANGE.md",
     "remotefox/remotefox_f57v_cipher_machine.md",
     "remotefox/remotefox_teorie.md",
     "remotefox/remotefox_analyza_kola.md",
@@ -163,16 +188,16 @@ CODED_SOURCES = (
     "remotefox/remotefox_analyza_spojeni_dokumentu.md",
     "remotefox/remotefox_abeceda.md",
     "remotefox/remotefox_f66r_alt_prepis.md",
-    "ZMENY.md",
-    "VLASTNOSTI.md",
-    "docs/HYPOTEZY.md",
+    "CHANGELOG.md",
+    "PROPERTIES.md",
+    "docs/HYPOTHESES.md",
     "remotefox/remotefox_sifra_zjisteni.md",
-    "PISARI.md",
+    "SCRIBES.md",
     "TODO.md",
-    "docs/POKUSY.md",
+    "docs/EXPERIMENTS.md",
     "docs/archiv/EXPERIMENTY_do_2026-10-29.md",
-    "RUKOPIS.md",
-    "docs/FAKTA.md",
+    "MANUSCRIPT.md",
+    "docs/FACTS.md",
     "docs/hypotezy_agenti/mechanismus.md",
     "docs/hypotezy_agenti/kralyk.md",
     "docs/gramatika/SYNTEZA.md",

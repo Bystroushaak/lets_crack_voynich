@@ -17,7 +17,7 @@ What it would explain: at the level of words the text behaves like words, becaus
 
 ## What follows from it and can be measured
 
-Four predictions. For each there is next to the manuscript a check: the text of the manuscript in which I redealt the prefixes exactly by kralyk's rule (the first occurrence of an entry on a line gets `qo-`, the second `o-`, the third nothing). That shows what the measure would show if the rule held. Measured separately for the [three main scribes](../../PISARI.md) (about 10 to 12 thousand words each).
+Four predictions. For each there is next to the manuscript a check: the text of the manuscript in which I redealt the prefixes exactly by kralyk's rule (the first occurrence of an entry on a line gets `qo-`, the second `o-`, the third nothing). That shows what the measure would show if the rule held. Measured separately for the [three main scribes](../../SCRIBES.md) (about 10 to 12 thousand words each).
 
 ### 1. The same form should not repeat on a line
 
@@ -57,7 +57,7 @@ I tried to guess the prefix of a word (`qo-`, `o-`, nothing) on half of the page
 
 For hands 2 and 3 it is decided by **the last sign of the word right before** (after `-y` comes `qo-`, after `-n` comes `o-`). What was earlier on the line adds nothing. For hand 1, which has this link hardly at all, the history of the line helps by three points, and toward repetition (whoever wrote `qo-` goes on writing it), not toward avoiding.
 
-This is probably the most important point: a prefix is not a floor of a dictionary. It is a shape that a word gets [according to its neighbour](../../VLASTNOSTI.md#seam-between-words), as in Czech one writes "v" or "ve" according to the next word.
+This is probably the most important point: a prefix is not a floor of a dictionary. It is a shape that a word gets [according to its neighbour](../../PROPERTIES.md#seam-between-words), as in Czech one writes "v" or "ve" according to the next word.
 
 ### 4. The index preserves the order of what it indexes
 
@@ -82,13 +82,13 @@ A note on the check: dealing prefixes "by the rule" is only one of the possible 
 
 **The possibility stays that something is indexed that does not have the order of speech.** When the scribe writes only entries and omits common words, the linkage disappears by itself (we tried this with an abbreviation instead of an index: `EXPERIMENTY.md`, ["Entries in abbreviation without shuffling"](../archiv/EXPERIMENTY_do_2026-10-29.md#hesla-ve-zkratce-bez-michani-staci-vynechavat-bezna-slova)). A later review however showed that for the abbreviation the linkage does not disappear, the measure on whole words just stops seeing it; on the cores themselves it is visible and the manuscript does not have it there (0.003 bits). An index into a dictionary over entries in the order in which they go would end the same.
 
-**Labels do not support the tree.** It looked as if the [labels](../../VLASTNOSTI.md#labels-and-pictures) at one drawing are variations of one core (`okaly okary okar okan okolo` at five figures in one tub), i.e. siblings in one branch. [Counted over all drawings](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) it does not hold: labels of one group share a core as often as randomly selected labels of a section (7.0 % against 7.1 % in the baths). Only neighbours in the ring of the zodiac have the same core twice as often as by chance (`scripts/archive/analysis/todo_labels.py`).
+**Labels do not support the tree.** It looked as if the [labels](../../PROPERTIES.md#labels-and-pictures) at one drawing are variations of one core (`okaly okary okar okan okolo` at five figures in one tub), i.e. siblings in one branch. [Counted over all drawings](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) it does not hold: labels of one group share a core as often as randomly selected labels of a section (7.0 % against 7.1 % in the baths). Only neighbours in the ring of the zodiac have the same core twice as often as by chance (`scripts/archive/analysis/todo_labels.py`).
 
-**And one thing does not fit the tree.** On [one sheet of parchment](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) certain endings are favoured across all cores (on one sheet everything in `-edy`, on another in `-ol`). If the ending were the last floor of the index, it would mean that on a given sheet items with the same ordinal number are taken from all branches of the dictionary. That makes sense only if the ending is not an item but something like a second coordinate (a table instead of a tree, row × column) and the sheet has its favourite column.
+**And one thing does not fit the tree.** On [one sheet of parchment](../../PROPERTIES.md#page-sheet-forms-a-and-b) certain endings are favoured across all cores (on one sheet everything in `-edy`, on another in `-ol`). If the ending were the last floor of the index, it would mean that on a given sheet items with the same ordinal number are taken from all branches of the dictionary. That makes sense only if the ending is not an item but something like a second coordinate (a table instead of a tree, row × column) and the sheet has its favourite column.
 
 ## Where it is in the project
 
-- A similar idea ("a code from coordinates", "a codebook with tables by sheets") is discussed by `HYPOTEZY.md`, the section "Many tables that alternate by sheets".
-- Why writing in the order of speech does not work: `VLASTNOSTI.md`, the section ["Word order"](../../VLASTNOSTI.md#word-order), and `docs/pozorovani/poradi_slov.md`.
+- A similar idea ("a code from coordinates", "a codebook with tables by sheets") is discussed by `HYPOTHESES.md`, the section "Many tables that alternate by sheets".
+- Why writing in the order of speech does not work: `PROPERTIES.md`, the section ["Word order"](../../PROPERTIES.md#word-order), and `docs/pozorovani/poradi_slov.md`.
 - How the start of a word is governed by its neighbour: `docs/pozorovani/hranice_slov.md`.
-- The numbers are in `docs/FAKTA.md`, section L.
+- The numbers are in `docs/FACTS.md`, section L.

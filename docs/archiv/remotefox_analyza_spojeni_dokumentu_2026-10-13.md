@@ -992,8 +992,8 @@ Nesedí:
 
 - Počet `e` není samostatné kolečko. Před ocasy `aiin`, `ain`, `air`, `ar`, `al`, `am`, `l`, `r` `e` nestojí (92 až 100 % zbytků), před `dy` stojí v 85 %.
 - Hlava a ocas na sobě závisí (sdílejí 0,4 až 0,6 bitu). Dva kotouče točené každý zvlášť to nejsou.
-- 27 % zbytků knihy má hlavu nebo ocas mimo ty dva krátké seznamy, a čísla „patnáct“ a „sedmnáct“ stojí na hranici 1 % (`docs/FAKTA.md` A14).
-- Stavbu slova projekt znal (`docs/FAKTA.md` A14 a A16). Nové je jen, co se s ní stane, když se začátek sundá.
+- 27 % zbytků knihy má hlavu nebo ocas mimo ty dva krátké seznamy, a čísla „patnáct“ a „sedmnáct“ stojí na hranici 1 % (`docs/FACTS.md` A14).
+- Stavbu slova projekt znal (`docs/FACTS.md` A14 a A16). Nové je jen, co se s ní stane, když se začátek sundá.
 
 Další pohled: levný nevidím. Kde na kole hlava a ocas stojí, hledá běh, který přijde jako pokus 27.
 
@@ -1231,7 +1231,7 @@ Co která část dělá v kterém postupu:
 
 ![Kolo f57v na skenu s přepisem. Zeleně slova, před kterými nestojí psaná značka a která začínají na d, y, s, t nebo p; šedě slova bez značky, která začínají jinak; oranžově slova, která stojí hned za psanou značkou](images/teorie/f57v_slova_bez_znacky.jpg)
 
-Oddíl o značkách čte skupinu značek jako konec toho, co už stojí. Tohle je druhá půlka téže tabulky: co když nestojí nic. V knize nese první slovo řádku často znak navíc (`d`, `y`, `s`, `t`, u odstavce `p`), který totéž slovo uvnitř řádku nemá (`docs/FAKTA.md` A21, A23).
+Oddíl o značkách čte skupinu značek jako konec toho, co už stojí. Tohle je druhá půlka téže tabulky: co když nestojí nic. V knize nese první slovo řádku často znak navíc (`d`, `y`, `s`, `t`, u odstavce `p`), který totéž slovo uvnitř řádku nemá (`docs/FACTS.md` A21, A23).
 
 Příklad: `otey` `dshdy` v prvním prstenci. Před `dshdy` značka není. Bez `d` je to `shdy`, slovo, kterým začíná řádek f66r.53. Podle švu by slovo na `sh` po `-y` nedostalo nic (93 %), a kolo mu přesto dává `d`. Na začátku řádku dává kniha slovu na `sh` právě `d` (51 % znaků navíc před `sh`), a slov, která začínají `dsh`, stojí 98 první v řádku a 35 uvnitř.
 
@@ -1352,7 +1352,7 @@ Nesedí:
 
 Přepočet (tři agenti, každý vlastním skriptem):
 
-- Čísla sedí. Jedno upřesnění: pravidlo korpusu snímá znak u 801 prvních slov řádků z 3 319 (`docs/FAKTA.md` A21). Ze sejmutých znaků řádku a odstavce stojí v řadě 969 z 1 125; zbytek je `s`.
+- Čísla sedí. Jedno upřesnění: pravidlo korpusu snímá znak u 801 prvních slov řádků z 3 319 (`docs/FACTS.md` A21). Ze sejmutých znaků řádku a odstavce stojí v řadě 969 z 1 125; zbytek je `s`.
 - Řádek začíná `d` nebo `y` u rukou 1 až 5 ve 35, 30, 42, 43 a 41 %. Text psaný po paprsku leží mezi popiskem a řádkem (`o` 49 %, `d` nebo `y` 30 %). První slova odstavců začínají na `k`, `p`, `f` nebo `t`, tedy znaky z míst 7, 9 a 11, v 610 případech ze 712.
 - Sedí navíc: oba sloupce před řádky dohromady berou z lichých míst 34 znaků z 37, kdežto čtvrtý prstenec bere z obou (10 z lichých, 8 ze sudých). Sloupec před řádky a čtvrtý prstenec se tedy liší právě tím, čím se liší liché a sudé místo.
 - Oprava věty výš o skupinách značek: jako dvojice střídání nedrží, ale jako jednotlivé znaky jsou většinou z lichých míst, 23 z 31 (první prstenec 12 z 18, třetí 11 ze 13; ze sudých tam jsou jen `l` a `x`).
@@ -1554,7 +1554,7 @@ Další pohled: oko RemoteFox na dva znaky: vysoký znak ve slově `pchchy` (jed
 
 > ?? **Hypotéza 9: smyčka vysokého znaku je stav, který drží po úseku. `k` a `f` mají jednu smyčku, `t` a `p` dvě, a na každém pásu kola leží znaky se dvěma smyčkami v jednom oblouku.**
 
-Obrázek je u hypotézy 8. V textu řídí konec slova před tím, jestli a kde slovo vysoký znak má (`docs/FAKTA.md` D18). Který z `k` a `t` to je, konec neřídí (podíl `t` je po každém konci mezi 0,20 a 0,41). Kde je volba volná (po `o`, po `y`), je další volný znak téhož řádku stejný v 57 až 61 % (se znaky stránky rozdanými znovu 52 až 57 %) a přes konec řádku se to nenese. `p` se drží s `t`: řádky s `p` mají `t` ve 42 %, jiné řádky týchž stránek ve 35 %.
+Obrázek je u hypotézy 8. V textu řídí konec slova před tím, jestli a kde slovo vysoký znak má (`docs/FACTS.md` D18). Který z `k` a `t` to je, konec neřídí (podíl `t` je po každém konci mezi 0,20 a 0,41). Kde je volba volná (po `o`, po `y`), je další volný znak téhož řádku stejný v 57 až 61 % (se znaky stránky rozdanými znovu 52 až 57 %) a přes konec řádku se to nenese. `p` se drží s `t`: řádky s `p` mají `t` ve 42 %, jiné řádky týchž stránek ve 35 %.
 
 Sedí:
 
@@ -1616,7 +1616,7 @@ Další pohled: v přepisu listu od RemoteFox spočítat `yk` proti `yt` a `lk` 
 
 > ?? **Hypotéza 11: znak před řádkem na f66r je místo ukazatele na řadě. Jde řádek po řádku dopředu, a když stojí na konci řady nebo na jejím středu, končí řádek tvarem z konce řádku.**
 
-Že znaky sloupce jdou po řadě dopředu, je v [pokusu 24](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) (17 dvojic z 22). Nové je, co se děje s koncem řádku. Tvar z konce řádku je tu `-m`, `-g`, `y` za `l` nebo `r` a `-ls` (`docs/FAKTA.md` A28 až A33; `-ls` k nim přidal agent: slova na `-als` jsou poslední v řádku 12krát z 28).
+Že znaky sloupce jdou po řadě dopředu, je v [pokusu 24](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) (17 dvojic z 22). Nové je, co se děje s koncem řádku. Tvar z konce řádku je tu `-m`, `-g`, `y` za `l` nebo `r` a `-ls` (`docs/FACTS.md` A28 až A33; `-ls` k nim přidal agent: slova na `-als` jsou poslední v řádku 12krát z 28).
 
 ```
 list f66r                                        list f49v
@@ -1735,7 +1735,7 @@ Další pohled: RemoteFox na [otočném kole](tools/f57v_kolo.md): vnitřní kol
 
 > ?? **Hypotéza 13: počet čárek ve znacích rodiny `a` je nastavení držené po úseku, společné pro tvary s `n` i s `r`.**
 
-Že počet čárek jde se stránkou u všech kmenů naráz, je v `docs/FAKTA.md` P27. Nové je, že tvary s `n` a tvary s `r` jdou spolu, a že list f66r to nastavení možná zapisuje.
+Že počet čárek jde se stránkou u všech kmenů naráz, je v `docs/FACTS.md` P27. Nové je, že tvary s `n` a tvary s `r` jdou spolu, a že list f66r to nastavení možná zapisuje.
 
 Sedí:
 
@@ -1889,7 +1889,7 @@ Jak se kolo na f57v používá **rukou jako pomůcka k šifrování a dešifrov�
 
 Vzít pravidelnost textu, která je změřená, napsat ji jako tabulku „co za čím“, a hledat tu tabulku na kole. Způsoby, jak kolo číst, zkoušet všechny: sousedé po směru hodin, ob jedno, na jednom paprsku přes prstence, protějšek přes osu čtvrtiny, totéž místo v sousední a protější čtvrtině, po paprsku středu ven a dovnitř, pozpátku.
 
-Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
+Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FACTS.md`):
 
 - **Šev:** poslední znak slova → první znak dalšího (C16, D6). Tabulka i s kolem je [tady](#je-kolo-tabulka-svu); chybí v ní `y` → `q` a `n` → `ch`.
 - **Znak navíc na začátku řádku** (A21, A23): před `ch` stojí `y` ve 40 % a `d` ve 33 %, před `o` `s` v 58 %, před `sh` `d` v 51 %. To je hotová tabulka znak × začátek slova.

@@ -25,7 +25,7 @@ On top of this a sample of **dense text only**: lines of paragraphs that are not
 
 ## How a piece is recognised
 
-It is measured in the same way as in `scripts/archive/analysis/glued_words.py` (`docs/FAKTA.md` A17), only for every word, not for a hand-made list:
+It is measured in the same way as in `scripts/archive/analysis/glued_words.py` (`docs/FACTS.md` A17), only for every word, not for a hand-made list:
 
 - **merged:** the written word outside the pattern begins with this word and the rest is a pattern word (`lchedy` = `l` + `chedy`);
 - **separately:** the word stands before a pattern word and together they would not be a pattern word (`l chedy`).
@@ -263,7 +263,7 @@ Entropy computed from frequencies comes out lower, the more so the more distinct
 
 On RemoteFox's question what the bits say about a limited alphabet. Bits per word are the uncertainty of which word comes when we know nothing else; 8.9 bits is the same uncertainty as drawing from 480 equally frequent words, although the distinct words in the text number thousands. The difference between those two numbers is that a few forms are very frequent. In the same way every part of a word can be recomputed: how many equally frequent choices it corresponds to.
 
-Form B, first 20,000 words, free forms merged; the decomposition is a chain (beginning; core given the beginning; ending given the beginning and core). In brackets the number of equally frequent choices and the number of really distinct ones. Computed by script (`scripts/archive/analysis/word_bits.py`, `data/results/2026-10-06_word_bits/word_bits_run.txt`; `docs/FAKTA.md` A49); the quick count from the afternoon came out the same.
+Form B, first 20,000 words, free forms merged; the decomposition is a chain (beginning; core given the beginning; ending given the beginning and core). In brackets the number of equally frequent choices and the number of really distinct ones. Computed by script (`scripts/archive/analysis/word_bits.py`, `data/results/2026-10-06_word_bits/word_bits_run.txt`; `docs/FACTS.md` A49); the quick count from the afternoon came out the same.
 
 | form of the text | word | beginning | core | ending | three most frequent cores |
 |---|---|---|---|---|---|

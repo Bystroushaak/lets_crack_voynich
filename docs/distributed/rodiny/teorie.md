@@ -41,7 +41,7 @@ In this form (letter = item, turn only with the page and line) the wheel does no
 
 - Script: `scripts/archive/lamac_teorie.py`.
 - Printouts: `data/pool/lamac_teorie_*_run.txt`.
-- FAKTA: I123 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I123 in the [measurement tables](../../FACTS.md).
 - Write-ups: [machine by the theory](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), table by runs on the [cracker page](../bruteforcer.md#machine-by-the-theory-first-verdicts-with-a-passed-check).
 
 Status: **done** (14 to 16 Oct; the runs after the cracker fix of 15 Oct hold).

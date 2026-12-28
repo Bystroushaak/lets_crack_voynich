@@ -50,7 +50,7 @@ Control   for every language, unit and grouping, two texts in the skeleton of th
 Merges    the manuscript in the alphabet of the wheel (canon_alphabet.to_wheel: ch -> e e, bench gallows ->
           gallows e e, t -> k, f -> p, runs of i -> i, sh kept); q at the start of a word taken off by default (the
           wheel has no q; --q keep shows the other reading); form B (hands 2 and 3) by default, --form A (hand 1)
-          against its own seam, never the two mixed (RUKOPIS.md: the seam of A is weaker); the five cuts of the corpus
+          against its own seam, never the two mixed (MANUSCRIPT.md: the seam of A is weaker); the five cuts of the corpus
           (careful, loose, pieces, standing, bucket) over the layers noise and letters (the extra letter at the
           line start off). The language text: diacritics stripped, no other fold (a fold would merge letters,
           which narrows the maps instead of widening them).
@@ -153,7 +153,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--languages", nargs="+", default=list(LANGUAGES))
     p.add_argument("--cuts", nargs="+", default=list(CUTS))
-    p.add_argument("--form", choices=tuple(FORMS), default="B", help="the form of the text, each against its own seam (RUKOPIS.md: A and B differ in the seam)")
+    p.add_argument("--form", choices=tuple(FORMS), default="B", help="the form of the text, each against its own seam (MANUSCRIPT.md: A and B differ in the seam)")
     p.add_argument("--q", choices=("strip", "keep"), default="strip")
     p.add_argument("--rs", choices=("keep", "merge"), default="keep", help="merge: s read as r (RemoteFox: the twelfth place of the row and the hooks of ring 4 may be one letter, P51)")
     p.add_argument("--no-controls", action="store_true", help="skip the controls (they run on the first cut only)")

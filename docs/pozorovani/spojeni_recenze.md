@@ -1,6 +1,6 @@
 # Independent review of the night write-ups I67 to I76 (8 Oct 2026, morning)
 
-Task: look for what is wrong. I read the rows I67 to I76 in `docs/FAKTA.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `ZMENY.md`, the working page `remotefox_analyza_spojeni_dokumentu.md`, the chapter on f66r in `remotefox_analyza_kola.md`, the scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
+Task: look for what is wrong. I read the rows I67 to I76 in `docs/FACTS.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `CHANGELOG.md`, the working page `remotefox_analyza_spojeni_dokumentu.md`, the chapter on f66r in `remotefox_analyza_kola.md`, the scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
 
 My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/jobs/18963875/tmp/check_*.py`; they import functions of the scripts, they overwrite nothing) are marked at the findings **"own count"**. What is only from reading the code and the printout is marked **"by reading"**.
 
@@ -16,7 +16,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 1. I71: "the column of signs takes from the marks of rings 1 and 3, not from the row" does not hold (serious)
 
-**Where.** `docs/FAKTA.md:302`; `remotefox_analyza_kola_pokusy.md:1461` ("takes from the marks of rings with text, not from the row"), `remotefox_analyza_kola_pokusy.md:46`, `remotefox_analyza_kola_pokusy.md:348`; `ZMENY.md:21`; `remotefox_analyza_spojeni_dokumentu.md:11` in the section "What is given" ("`sh`, 169 and 172 are on the wheel only there"); `remotefox_analyza_kola.md:959`.
+**Where.** `docs/FACTS.md:302`; `remotefox_analyza_kola_pokusy.md:1461` ("takes from the marks of rings with text, not from the row"), `remotefox_analyza_kola_pokusy.md:46`, `remotefox_analyza_kola_pokusy.md:348`; `CHANGELOG.md:21`; `remotefox_analyza_spojeni_dokumentu.md:11` in the section "What is given" ("`sh`, 169 and 172 are on the wheel only there"); `remotefox_analyza_kola.md:959`.
 
 **What is wrong.**
 
@@ -43,7 +43,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 2. I75: "the seam is not a step along a ring" does not hold for hand 1 by the yardstick of its own check; and the trace for hand 1 stands on one convention of reading (medium to serious)
 
-**Where.** `docs/FAKTA.md:306`; `remotefox_analyza_kola_pokusy.md:2284` (the bold result) and the bullet about the fourth ring under it; `ZMENY.md:15`; `remotefox_analyza_spojeni_dokumentu.md:19` and `:52`.
+**Where.** `docs/FACTS.md:306`; `remotefox_analyza_kola_pokusy.md:2284` (the bold result) and the bullet about the fourth ring under it; `CHANGELOG.md:15`; `remotefox_analyza_spojeni_dokumentu.md:19` and `:52`.
 
 **What is wrong (by reading).** The check says that a planted step is "found" when shuffled wheels reach the real one in 1.0 % (`data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt:86`, 12.8 % of replaced words) and "at the edge" at 5.0 % (`:85`, 6.6 % of words). The seam of hand 1 has in the same part of the family 1.20 / 2.25 / 11.50 / 27.95 / 0.95 / 0.50 % and the row 1.65 % (`:266`). Hand 1 thus lies exactly where the check reports a find of a step at 7 to 13 % of words. The sentence "for a step along a ring it holds down to 7 to 13 % of words" and the bold "does not come out better … nor as a step along a ring" do not claim that rightly for hand 1; it holds for hands 2 and 3 (52 to 81 %, row 69 %) and for hand 5 (14 to 89 %, row 55 %; `:267` to `:269`). The write-up mentions the trace, but separately from the verdict, and the verdict is without a caveat.
 
@@ -69,14 +69,14 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 3. I76: "the same for all hands" stands on a test that did not see a planted rule for the wheel's pairs; "in written order" the numbers do not carry (medium)
 
-**Where.** `docs/FAKTA.md:307` (title without a caveat); `remotefox_analyza_kola_pokusy.md:2268`; `ZMENY.md:14`; `docs/pozorovani/spojeni_dvojice.md:7`, `:12`, `:268`; `remotefox_analyza_spojeni_dokumentu.md:28`.
+**Where.** `docs/FACTS.md:307` (title without a caveat); `remotefox_analyza_kola_pokusy.md:2268`; `CHANGELOG.md:14`; `docs/pozorovani/spojeni_dvojice.md:7`, `:12`, `:268`; `remotefox_analyza_spojeni_dokumentu.md:28`.
 
 **What is wrong.**
 
 - **The test "hand 1 minus hand 2" has no power for adjacency (by reading).** The rule "after a write b inside a word" planted with the wheel's pairs into a fifth of the lines of hand 1 (2,712 rewrites) moves the difference against hand 2 only to +0.10 with p 0.231 (`data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt:1868`); the summary of the check has for "difference against hand 2: wheel" in the column of adjacency "no" (`:2052`). The level of the wheel is namely already without intervention 0.79 and has nowhere to grow. The sentence "hand 1 does not differ from hands 2 and 3" is thus a negative result without a passed check, by the rules of the project "weak", not a fact. In the notes the "no" is in the table, in the conclusions not.
 - **For the test of the group the check for the wheel and adjacency is "already without intervention"** (same place): it says nothing about what the test would see. FAKTA writes "a planted rule in a fifth of lines is seen for adjacency"; that holds only for the false wheel.
 - **"In the order in which they are written on the wheel" the numbers do not carry.** The reversed order has for hand 1 the level 0.72 / 0.72 / 0.63 / 0.62 / 0.61 / 0.66 (`:121`), only with a higher p. My own count of the difference written minus reversed order against the same set remapped onto other signs: hand 1 +0.07 (p 0.51) and +0.13 (0.21), hand 2 +0.08 (0.42) and +0.15 (0.17), whole text +0.02 (0.85) and +0.11 (0.30); the first number text as written, the second separate words. Moreover `l o` and `d o`, as they stand on the wheel, lie at the middle or below it (0.35 to 0.65 and 0.38 to 0.50); high is `o l`, which is added to the set only by the triple `d o l`. Four of ten pairs of the set are two pairs in both orders (`o d` and `d o`, `l o` and `o l`), so "written" and "reversed" overlap largely.
-- **The title of FAKTA and the bold sentence in `ZMENY.md` say it as a finding, the write-up one line further says "multiplied by 1,288 families it is 1".** Both cannot hold at once: either the measure was stated in advance (the docstring names it, then 1,288 is not multiplied and p is 0.004 to 0.036), or not (then the title must not stand without a caveat).
+- **The title of FAKTA and the bold sentence in `CHANGELOG.md` say it as a finding, the write-up one line further says "multiplied by 1,288 families it is 1".** Both cannot hold at once: either the measure was stated in advance (the docstring names it, then 1,288 is not multiplied and p is 0.004 to 0.036), or not (then the title must not stand without a caveat).
 
 **What holds (own count).** Adjacency itself is firmer than the write-up says: against false wheels remapped only onto similarly frequent signs in similar places of a word (3,000 remappings) the level of the wheel is reached in 0.0 % (hand 1, as written), 0.5 % (hand 1, separate words), 0.7 % and 0.4 % (hand 2), 5.8 % and 0.5 % (whole text). So it is not by frequencies of signs. I reproduced the level of hand 1 (0.783, p 0.0109; printout 0.78 and 0.011).
 
@@ -93,9 +93,9 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 - **`remotefox_analyza_kola_pokusy.md:1453` (limits of I70):** "A planted check there is not: I do not know how often such a search finds an equally good match on another column of words. No review." Twenty lines above (`:1427` to `:1451`) are the calibration and the review.
 - **`EXPERIMENTY.md:577`:** still "a trace, the best of 388 comparisons".
 - **One number in four forms** in one write-up: "under 0.25 %" (`remotefox_analyza_kola_pokusy.md:1336`), 0.026 % (`:1351`), 0.06 % (`:1382`), 0.0307 % (`:1427`); and `r`≡`s` once 0.26 % (`:1383`), once 0.23 % (`:1447`). They are different runs of the same; the previous review pointed it out, it stayed.
-- **`docs/FAKTA.md:301`:** "column of signs against the 4th ring: 8 of 34 (0.8 %)" and "3 of 4 (4.0 %)" stand in a row without multiplying; the first is one of 388 comparisons.
+- **`docs/FACTS.md:301`:** "column of signs against the 4th ring: 8 of 34 (0.8 %)" and "3 of 4 (4.0 %)" stand in a row without multiplying; the first is one of 388 comparisons.
 
-**The verdict "at the level of chance" is stated more firmly than the calibration bears (by reading).** The calibration gives 4.3 % (2.5 to 7.3 %), that is a number that is counted elsewhere the same night among "under 5 %". 8 planted words of 15 give a median 0.020 % and the real folio has 0.03 % (`data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt:93`): the folio looks the same as a planted match of half strength and as one random folio of twenty-three. The notes of the calibration say it exactly; the title of I70, the working page (theory 3: "no") and `ZMENY.md:19` make of it "at the level of chance" and give 4.3 % as the reason. The reason is different: the reading of the hooks at 70° and 24°. That is a judgement by eye from crops (the review says so about itself), not a measurement. I looked at `images/teorie/f57v_hacky_r_s.jpg`: the hooks at 24° and 70° I cannot tell apart, so I accept the objection; but it remains a judgement from a picture.
+**The verdict "at the level of chance" is stated more firmly than the calibration bears (by reading).** The calibration gives 4.3 % (2.5 to 7.3 %), that is a number that is counted elsewhere the same night among "under 5 %". 8 planted words of 15 give a median 0.020 % and the real folio has 0.03 % (`data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt:93`): the folio looks the same as a planted match of half strength and as one random folio of twenty-three. The notes of the calibration say it exactly; the title of I70, the working page (theory 3: "no") and `CHANGELOG.md:19` make of it "at the level of chance" and give 4.3 % as the reason. The reason is different: the reading of the hooks at 70° and 24°. That is a judgement by eye from crops (the review says so about itself), not a measurement. I looked at `images/teorie/f57v_hacky_r_s.jpg`: the hooks at 24° and 70° I cannot tell apart, so I accept the objection; but it remains a judgement from a picture.
 
 **How to fix.** The state of I70: "undecided: 4 % under the reading of the transcription, nothing under one reading of the hook; it would be decided by the shape of the hooks measured in advance". Take the three composed words out of "What is given". Split theory 4: the template of seven words holds (see "What was not confirmed"), "the first place is filled by a sign from the wheel" is I70 and has the same state. Delete `remotefox_analyza_kola_pokusy.md:1453` and correct `EXPERIMENTY.md:577`. Leave in the write-up one number (0.0307 % of 400,000 shufflings).
 
@@ -103,7 +103,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 5. I74: "not even the fourth ring" is a "no" from a test that does not see there even a rule in half of the pairs; the sentence about what the band carries does not fit the printout (minor to medium)
 
-**Where.** `docs/FAKTA.md:305` (title without a caveat); `remotefox_analyza_kola_pokusy.md:2237`; `docs/pozorovani/spojeni_prechody.md:142`.
+**Where.** `docs/FACTS.md:305` (title without a caveat); `remotefox_analyza_kola_pokusy.md:2237`; `docs/pozorovani/spojeni_prechody.md:142`.
 
 **What is wrong.**
 
@@ -118,11 +118,11 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 6. I68: "not chance (0.51 %)" stands on a frame tailored to both examples; "in the book they share cores" only after a merge added after the first run (minor to medium)
 
-**Where.** `docs/FAKTA.md:299` (title: "in the book those two frames share cores"); `ZMENY.md:24` ("not chance, they are the only ones and in the book they have twins"); `remotefox_analyza_kola_pokusy.md:43`, `:2040`.
+**Where.** `docs/FACTS.md:299` (title: "in the book those two frames share cores"); `CHANGELOG.md:24` ("not chance, they are the only ones and in the book they have twins"); `remotefox_analyza_kola_pokusy.md:43`, `:2040`.
 
 **What is wrong (by reading).**
 
-- **The frame is defined "begins with the first mark and ends with both in either order",** because `okeeod` ends with the marks in order and `lkeeol` reversed (`scripts/archive/analysis/f57v_rewrite_rule.py`, function `frame`). With one order it is one frame of 15: "in order" 1 (25.17 %), "reversed" 1 (9.29 %) (`data/results/2026-10-08_f57v_rewrite_rule/f57v_rewrite_rule_run.txt:34`, `:35`); 0.51 % (`:36`) arises only by merging. The hypothesis arose from those two items, so 0.51 % says only how unusual they are under a definition that lets both through. The analysis page knows it (the note "one example fits forwards, the other backwards"), FAKTA and `ZMENY.md` do not.
+- **The frame is defined "begins with the first mark and ends with both in either order",** because `okeeod` ends with the marks in order and `lkeeol` reversed (`scripts/archive/analysis/f57v_rewrite_rule.py`, function `frame`). With one order it is one frame of 15: "in order" 1 (25.17 %), "reversed" 1 (9.29 %) (`data/results/2026-10-08_f57v_rewrite_rule/f57v_rewrite_rule_run.txt:34`, `:35`); 0.51 % (`:36`) arises only by merging. The hypothesis arose from those two items, so 0.51 % says only how unusual they are under a definition that lets both through. The analysis page knows it (the note "one example fits forwards, the other backwards"), FAKTA and `CHANGELOG.md` do not.
 - **Common cores:** in the text as written 3 of 16 and 20 and equally or more is shared by 22 % of pairs of frames (`:74`); in the forms with a cut 0 to 1 (15 to 100 %); only after merging free forms 2 % (`:75`), bucket 8 %. The merge was added after the first run; FAKTA says so in a note, the title does not. Twelve variants tried, two under 5 % and they are almost the same texts.
 - **A trifle:** FAKTA has for free signs "dealing 0.7 to 2.3"; bucket has 0 / 0.0 (`:108`).
 
@@ -132,7 +132,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 7. I67: the end of the third ring at `v` and the start of the first at `v` are counted twice; "at once 0.06 %" is a product of three shares (minor)
 
-**Where.** `docs/FAKTA.md:298`; `ZMENY.md:25`.
+**Where.** `docs/FACTS.md:298`; `CHANGELOG.md:25`.
 
 **What is wrong.**
 
@@ -147,7 +147,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 8. I72: one-sided shares next to a two-sided count; "the deficit was confirmed" (minor)
 
-**Where.** `docs/FAKTA.md:303`; `remotefox_analyza_spojeni_dokumentu.md:18` and `:45`; `ZMENY.md:18`.
+**Where.** `docs/FACTS.md:303`; `remotefox_analyza_spojeni_dokumentu.md:18` and `:45`; `CHANGELOG.md:18`.
 
 **What is wrong (by reading).** The count "under 5 % twelve of 147" is from two-sided shares (`scripts/archive/analysis/f66r_line_parts.py`, `two_sided`). The numbers printed in the row are from the nearer end: 3.7 %, 3.4 %, 1.3 %, 0.96 %, 1.7 %. Two-sided, "16 against 27.7" and "25 against 15.6" are above 5 % (7.4 and 6.8 %) and are not among those twelve (`data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run.txt:463` to `:474`). "The deficit was confirmed" is thus a one-sided number, over the forms 2.7 to 7.0 %, without the item `y` 15.5 % (`:271`), and entirely on the alignment from I70. The quick count said "11 against 23", the script 16 against 27.7: it shrank, as the prediction in the docstring expected.
 
@@ -159,9 +159,9 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 ### 9. Trifles
 
-- **The rows I72, I74, I75 and I76 in `docs/FAKTA.md` have no caveat mark,** although their write-ups begin with the word "weak" and all have in the note "no review". I67, I68 and I71 have it.
+- **The rows I72, I74, I75 and I76 in `docs/FACTS.md` have no caveat mark,** although their write-ups begin with the word "weak" and all have in the note "no review". I67, I68 and I71 have it.
 - **I73:** in "is more similar to its quadrants 3 of 8 (86 %)" two ties (`arkaldy`, `aralarar`) are counted as "no", so the chances are not equal. It changes nothing in the conclusion.
-- **`remotefox_analyza_kola_pokusy.md:2849` (diary) and `ZMENY.md:20`** carry the original wording of I70 ("the column of words follows the fourth ring"); as a record of how it went that is fine, the correction stands right above it.
+- **`remotefox_analyza_kola_pokusy.md:2849` (diary) and `CHANGELOG.md:20`** carry the original wording of I70 ("the column of words follows the fourth ring"); as a record of how it went that is fine, the correction stands right above it.
 
 ## What was not confirmed (suspicions that I checked)
 

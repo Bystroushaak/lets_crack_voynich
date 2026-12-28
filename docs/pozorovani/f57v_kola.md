@@ -160,7 +160,7 @@ According to the pilot, however, it does not pay to run the family as it is. Nin
 - **The pilot is 240 readings of 66 million.** That there is nothing among them does not say that there is nothing in the family. It says that the real wheel as a whole does not stand out, and that is a claim about the average, not about every member.
 - **The family is my choice.** Another reasonable reading (another order of letters on the row, another unit, another way of composing a word) need not be in it.
 - **The sieve is eight crude numbers** on 2,000 words. The full measurement has 36 measures and ranges from halves of the manuscript.
-- **The habit in merging** is computed crudely (from pairs where the short piece is not one of the beginnings of a word); a more exact measure is in `docs/FAKTA.md` P48 and is computed from the corpus, which is being rebuilt right now.
+- **The habit in merging** is computed crudely (from pairs where the short piece is not one of the beginnings of a word); a more exact measure is in `docs/FACTS.md` P48 and is computed from the corpus, which is being rebuilt right now.
 - **Texts without drawings.** A new start after every interruption (A35) is here only the beginning of a line; a text interrupted by a drawing is not modelled.
 - **The test of items** has twenty items and for the shuffled wheel the groups are searched for anew, so there are 20 to 23. A setting that changes a word beyond recognition cannot be recognized from twenty items.
 - **The f49v test** sees only the influence on half of the words of a line, like T5.

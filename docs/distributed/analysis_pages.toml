@@ -18,7 +18,7 @@ kotva = ""
 druh = "wiki"
 vysledky = ["line_sign_turn", "qline_moves", "beak_window_words", "jump_map", "wheel_atlas_page_turn", "wheel_atlas_rules", "wheel_coverage_bound", "wheel_ring_state", "bench_event", "bench_neighbours", "bench_shape_page", "bench_switch", "bench_three_forms", "bench_written_out", "neighbour_wheel_steps", "q_origin", "q_quarter_sign", "qo_after_y_pages", "seam_table_canon", "seam_without_state", "word_link_bound", "icount_instruction", "e_i_one_knob", "e_state_mark", "i_state_mark", "peel_page_layer", "wheel_e_inverse"]
 fakta = ["I145", "I160", "I188", "I197", "I198", "I208", "I211", "I212", "I213", "I214", "I215", "I216", "I217", "I218", "I219", "I220", "I221", "I222", "I224", "I226", "I231", "I232", "I234", "I239", "I240", "I241", "I242", "I243", "I245"]
-poznamka = "source of truth for FAKTA; docs/FAKTA.md is rendered from it"
+poznamka = "source of truth for FAKTA; docs/FACTS.md is rendered from it"
 
 [[stranka]]
 soubor = "remotefox/remotefox_sifra_zjisteni.md"
@@ -29,7 +29,7 @@ fakta = ["I145", "I90"]
 poznamka = "his page; it also carries the image images/teorie/sev_jako_tabulka_kanon.png (drawn only by seam_table_canon.py main, not by the battery)"
 
 [[stranka]]
-soubor = "VLASTNOSTI.md"
+soubor = "PROPERTIES.md"
 kotva = "seam-between-words"
 druh = "wiki"
 vysledky = ["seam_table_canon", "seam_without_state"]
@@ -53,7 +53,7 @@ fakta = ["I90"]
 poznamka = "wheel experiments: a new number as a new entry"
 
 [[stranka]]
-soubor = "ZMENY.md"
+soubor = "CHANGELOG.md"
 kotva = ""
 druh = "log"
 vysledky = []

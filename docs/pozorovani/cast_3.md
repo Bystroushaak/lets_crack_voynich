@@ -86,13 +86,13 @@ Read by eye, in sections of about 150 lines, in order. No counting; frequencies 
 
 ### Section 4 (f73r, f73v, f75r, beginning of f75v)
 
-**f73r, f73v** (still [hand 4](../../PISARI.md))
+**f73r, f73v** (still [hand 4](../../SCRIBES.md))
 - Labels continue `oke-/ote-/yke-` + `-edy/-ody`: `otedy`, `yteeody`, `okeody`, `oteedyl`, `ykeedy`, `okeedy`, `oteedyy` (f73r.3–.15); `oteody`, `oteedy`, `eeeody` (f73v.2–.4). Some begin directly `ee-`: `eeeody`, `eery`, `eeed` (f73v.4, .9, .24). Short: `ar`, `kar`, `chek`, `oky` (f73r.26–.31).
 - On f73v in circle .5 `qo-` appears: `qopchey … qoteedy … qokeody … qokeey … qokalaiin`, in .22 `qoty`, and the label `qokeoly` (.21). `shedy` three times (.5, .5, .22), `chdy`, `otedy`. This is the last page of hand 4 and it is closest to what comes next.
 - `cheteey cheteeeos … cheteey` (f73r.5): the same word twice at a short distance with a variant between.
 - Odd: `jeiii?` (f73r.5), `otecos`, `okegal` (f73v.5), `dpy` (f73v.5), `oia?` (f73v.26).
 
-**f75r** (hand 2, [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)) — a sharp break. Everything is different:
+**f75r** (hand 2, [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)) — a sharp break. Everything is different:
 - Words: `qokain`, `qokedy`, `qokeedy`, `qokar`, `qokal`, `qoky`, `shedy`, `chedy`, `shey`, `chey`, `ol`, `qol`, `dain`, `sain`. The short words `ar/al/air` from the zodiac almost vanished.
 - A new phenomenon: words with a pre-placed `l-`: `lshey`, `lshedy`, `lchedy`, `lchey`, `lkamo`, `ltain`, `lol`, `ldy`, `ltedy` (.3, .4, .8, .10, .25, .33).
 - Repetition in a row: `.13 qokedy qokedy qokedy qokedy`; `.38 qokeedy qokeedy qokedy qokedy qokeedy ldy`; `.35 dar dar`, `.36 dardardy`; `.37 qokedy dy sheety qokedy qokeedy qokechdy`.
@@ -197,7 +197,7 @@ Read by eye, in sections of about 150 lines, in order. No counting; frequencies 
 
 ## What changes and when
 
-- **f73v → f75r ([hand 4 → hand 2](../../PISARI.md), [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b))**: the biggest break in the whole part. `oteody/okeody/oteos`, the short `ar/al/air` and the `ot-` labels vanish; `qok-`, `-edy`, `l-` at the beginning of words (`lchedy`, `lshedy`), `ol`/`qol` as standalone words set in. The header changes and so does the text.
+- **f73v → f75r ([hand 4 → hand 2](../../SCRIBES.md), [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b))**: the biggest break in the whole part. `oteody/okeody/oteos`, the short `ar/al/air` and the `ot-` labels vanish; `qok-`, `-edy`, `l-` at the beginning of words (`lchedy`, `lshedy`), `ol`/`qol` as standalone words set in. The header changes and so does the text.
 - **Within hand 4 without a change of the header**: zodiac labels `otal-/okal-/otar-` (f70v2–f72r2) → `ol-/or-` (f72r3) → `oke-/ote-/oee- + -ody/-edy` (f72v3–f73v). The header is still "zodiac, hand 4", quire K. In the circles `shedy`, `-edy` increase at the same time and on f73v also `qo-` (f73v.5): the text before the break of hands already shifts toward what hand 2 writes.
 - **The header changes, the text does not**: f68v (astronomy) → f69r (cosmology) → f70v2 (zodiac): circles and rays look the same. f76r "text" among the "baths": no visible difference against f75v/f76v.
 - **Paragraph against circle for hand 4**: the continuous lines f68v2.1–.5 and f70r2.1–.14 (`sh-`, `dal`, `qokal`, endings `-am`) are different from the circles of the same page (`ot-/ok-`, `-eody`, `ar`).

@@ -11,7 +11,7 @@ What the crackers measure and what came out is on the page [Bruteforcer](brutefo
 3. **[Family in the pool](#task-families).** One idea about enciphering and a tool that goes through all of it: brute force by programs, sieve of machines, skeleton of the wheel with a state, soft solver. Jobs are pieces of up to an hour and run on the machines of the pool ([how it runs](#how-the-pool-runs)).
 4. **[Check with a planted text](#check).** The tool must find blind our text enciphered by a known machine, in the shape of the manuscript, with foreign pieces and with local scribe errors. Until the check passes, "does not read the manuscript" means only "weak".
 5. **[Judges of the read text](#judges-of-the-read-text).** Trigrams and a dictionary of period languages, word → word linkage and word diversity against the band of languages of the same shape.
-6. **Verdict and write-up.** The manuscript's gain over the null computed by the same code, a candidate as an outlier against the whole family; the result goes to [EXPERIMENTY](../archiv/EXPERIMENTY_do_2026-10-29.md), [FAKTA](../FAKTA.md), the [register of theories](../teorie/README.md) and the page of the family ([families of experiments](rodiny/README.md)).
+6. **Verdict and write-up.** The manuscript's gain over the null computed by the same code, a candidate as an outlier against the whole family; the result goes to [EXPERIMENTY](../archiv/EXPERIMENTY_do_2026-10-29.md), [FAKTA](../FACTS.md), the [register of theories](../teorie/README.md) and the page of the family ([families of experiments](rodiny/README.md)).
 
 ## Reading the manuscript
 
@@ -272,7 +272,7 @@ Shared modules on which almost everything stands:
 - `scripts/archive/facts.py`: sieve of facts.
 - `scripts/lm_gain.py`: word linkage and reading of comparison texts.
 
-Generated pages: `scripts/archive/part_catalog.py` ([catalogue of word parts](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([parallel places](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([labels](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([manual for scribes](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (overview of comparison texts); [FAKTA](../FAKTA.md) and [TODO](../../TODO.md) from `docs/fakta/fakta.toml` and `docs/todo/todo.toml` (one writes by hand only into the TOML), [Pokusy](../POKUSY.md) from the headers of the result READMEs. The presentation is built by `uv run python scripts/build_site.py` from the project root; after a change of the documents it is run again.
+Generated pages: `scripts/archive/part_catalog.py` ([catalogue of word parts](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([parallel places](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([labels](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([manual for scribes](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (overview of comparison texts); [FAKTA](../FACTS.md) and [TODO](../../TODO.md) from `docs/fakta/fakta.toml` and `docs/todo/todo.toml` (one writes by hand only into the TOML), [Pokusy](../EXPERIMENTS.md) from the headers of the result READMEs. The presentation is built by `uv run python scripts/build_site.py` from the project root; after a change of the documents it is run again.
 
 ## Pitfalls in measuring
 

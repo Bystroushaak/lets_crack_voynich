@@ -1,6 +1,6 @@
 # Log
 
-Dvě části. **Vyprávění** říká po nocích, co se dělalo a co z toho vyšlo, psané tehdy a neopravované zpětně (platný stav je v `KARTA.md`, `docs/FAKTA.md` a `EXPERIMENTY.md`). **Záznamy měření** jsou chronologický zápis čísel, jen se připisuje na konec.
+Dvě části. **Vyprávění** říká po nocích, co se dělalo a co z toho vyšlo, psané tehdy a neopravované zpětně (platný stav je v `KARTA.md`, `docs/FACTS.md` a `EXPERIMENTY.md`). **Záznamy měření** jsou chronologický zápis čísel, jen se připisuje na konec.
 
 # Vyprávění
 
@@ -405,7 +405,7 @@ Poučení pro mě z téhle noci: třikrát jsem napsala „vyloučeno“ a třik
 
 ## Dva dokumenty z prvních nocí (překonané, ponechané pro úplnost)
 
-Obojí je stav z 29. a 30. 9. 2026. Hypotéza severoitalského nářečí později padla (`docs/FAKTA.md`, N2 a N3) a otisk z dvanácti rysů se ukázal jako míra, která vidí písmo, ne jazyk (oddíl K).
+Obojí je stav z 29. a 30. 9. 2026. Hypotéza severoitalského nářečí později padla (`docs/FACTS.md`, N2 a N3) a otisk z dvanácti rysů se ukázal jako míra, která vidí písmo, ne jazyk (oddíl K).
 
 ### 3. 10. 20:48 · Voynich — generativní test hypotéz (29. 9. 2026, návrh RemoteFox)
 

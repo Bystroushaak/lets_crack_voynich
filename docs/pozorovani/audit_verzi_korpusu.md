@@ -2,7 +2,7 @@
 
 RemoteFox's assignment from the night to 6 Oct: what is measured and in the tables can be trusted, but verify that it stands on the latest versions of the corpus. Since 4 Oct measurements are made against the layered corpus (`scripts/corpus.py`, five forms of the text). Older scripts read the transcription with their own readers (`lines`, `pages`, `label_pages`, `q_marker`): the text as it is written, without removing noise and the extra sign and without a cut of the merged words.
 
-How the audit came about: three readers (agents) went through `docs/FAKTA.md` line by line and for every code traced the script and the reader by which it reads the text. The main session spot-checked ten scripts (list below). The counts of lines are from the readers and have not been recomputed.
+How the audit came about: three readers (agents) went through `docs/FACTS.md` line by line and for every code traced the script and the reader by which it reads the text. The main session spot-checked ten scripts (list below). The counts of lines are from the readers and have not been recomputed.
 
 ## What came out
 

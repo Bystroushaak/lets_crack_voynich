@@ -11,7 +11,7 @@
 #   importuji_z     target folders of those importers
 #   pool            task prefixes in lamac_queue.SCRIPTS that run the script ("(default)" = a task without a prefix)
 #   testy           files in tests/ that import or run it
-#   fakta           codes of the lines of docs/FAKTA.md that name the script (the script or its data/<name>_run*)
+#   fakta           codes of the lines of docs/FACTS.md that name the script (the script or its data/<name>_run*)
 #   hranicni        true = disputed placement, the reason is in the duvod field
 #   prepsat         true = an old measurement whose fact holds up the current picture (✔ in smer.md or remotefox_sifra_zjisteni.md);
 #                   candidate for a rewrite on top of the boxes

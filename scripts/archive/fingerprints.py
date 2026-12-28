@@ -12,7 +12,7 @@ Lines     a fingerprint is measured on paragraphs of lines; a cipher is laid int
           (metrics.shape_of_b, the line lengths of the book in turn) and its state starts anew on every line,
           so that every place in the line has as many words as in the book.
 
-The fingerprints (name: definition; the row of docs/FAKTA.md and the script it follows):
+The fingerprints (name: definition; the row of docs/FACTS.md and the script it follows):
   seam bits                 metrics.seam_bits: last glyph -> first glyph of the next word in the line, bits
                             above the words shuffled inside blocks of lines (D1)
   q after -y                share of next words starting with `q` after a word ending in `y`, minus the same

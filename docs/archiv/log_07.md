@@ -137,7 +137,7 @@
 - korpus: kus `d` opatrného řezu jen díky f57v (9 z 98 proti 4 z 93, práh 5 %); 118 řádků z 38 540 a `vor`; druhý počet 115 z 37 975, 101 kusů místo 102
 - historie: klíče kanceláří otevřeně a v úschově; Fontana BSB Cod. icon. 242 f. 1r řada 21 znaků šifry bez latinky; Trithemius, Steganographia III, klíč i ukázky šifrou; Mantova 1401 abeceda pozpátku pod sebou; milánský nomenklátor s obyčejnými slovy na straně šifry; kuriální návod se 17 písmeny a kotouč kurie jsou v pokusu 19
 - archiv `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/`: 133 souborů, 5,6 MB (skripty, výpisy, poznámky, `vysledek.json`, tři obrázky z dat projektu); nevzato: `stazene/` a texty vytažené z cizích článků, obrázky z článků a ze skenů knihoven, mezipaměti, 42 prázdných souborů, 23 kopií výpisů do bajtu stejných s původními
-- → oddíl „Čím je psané kolo samo“ na stránce analýzy kola přepsaný podle měření (teorie v rámečku, oprava prvního pohledu, co platí, co je slabé, co padlo, co testy nevidí, prameny); obrázky `images/teorie/f57v_slova_kola_a_neslova.png` a `f57v_vlastni_slova_u_znacek.jpg`; `remotefox_analyza_kola_pokusy.md` dva zápisy a deník; `docs/FAKTA.md` I88, I89 a dvě odrážky v oddílu J; `TODO.md` dva body
+- → oddíl „Čím je psané kolo samo“ na stránce analýzy kola přepsaný podle měření (teorie v rámečku, oprava prvního pohledu, co platí, co je slabé, co padlo, co testy nevidí, prameny); obrázky `images/teorie/f57v_slova_kola_a_neslova.png` a `f57v_vlastni_slova_u_znacek.jpg`; `remotefox_analyza_kola_pokusy.md` dva zápisy a deník; `docs/FACTS.md` I88, I89 a dvě odrážky v oddílu J; `TODO.md` dva body
 - obrázek hledačky `druh/kolo_druh.png` na stránku nešel: nemá třídu odstavců ruky 4, která závěr změnila
 
 ### 10. 10. 01:03 · Kresba v levém dolním rohu f66r: ležící postava, dva kruhy a válec (`scripts/f66r_corner_drawing_figure.py`; relace voynich-f0, 10. 10. 2026; RemoteFox: „pro chybějící kolo mluví ten obrázek dole naproti. je to ležící člověk, a u něj dvě kola a nějaký hrnec nebo něco“)
@@ -220,7 +220,7 @@ Otázka RemoteFox 10. 10. 2026 ráno: kolo se při šifrování točí, klíčem
 
 Pokyny RemoteFox 10. 10. 2026 dopoledne: pokusy mají mít nadpisy a odkazy; co je na stránce analýzy, na to pracovní stránka jen odkazuje; nový oddíl o značkách sloučit. Není to měření, řádek FAKTA k tomu není.
 
-- pokusy 1 až 23 na pracovní stránce spojení: nadpis `#### Pokus N: název`, seznam s odkazy na začátku „Pokusů“, zmínky „pokus N“ vedou na kotvu (32 na pracovní stránce, 4 na stránce analýzy, 6 v `ZMENY.md`)
+- pokusy 1 až 23 na pracovní stránce spojení: nadpis `#### Pokus N: název`, seznam s odkazy na začátku „Pokusů“, zmínky „pokus N“ vedou na kotvu (32 na pracovní stránce, 4 na stránce analýzy, 6 v `CHANGELOG.md`)
 - „Je kolo tabulka švu?“ přestěhováno na stránku analýzy pod „Značky a slovo jako příklad pravidla“ jako „Sousední položky kola jako šev“; na pracovní stránce zůstal nadpis s odkazem
 - pokus 20 zkrácen na tabulku vnitřního kola a zkoušené polohy; obrázek prázdných pásů v pokusu 18 a obrázek háčků v teorii 3 nahrazeny odkazem
 - → text nálezů a čísla beze změny; stěhovalo se a mazalo jen to, co stálo dvakrát

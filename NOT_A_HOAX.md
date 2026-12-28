@@ -10,7 +10,7 @@ The catch appears the moment you stop squinting at individual words and start **
 
 Unaided human gibberish and plain natural prose leave measurable statistical fingerprints. Voynichese breaks away from ordinary European prose while simultaneously obeying strict positional, cross-word, line-level, and page-level constraints across 240 parchment pages—executed fluently with very few scribal corrections.
 
-Here is what the measurements in [Facts (`FAKTA.md`)](docs/FAKTA.md) actually show, where existing hoax and cipher models stand, and why **"rule-bound nonsense" is the working signature of a 15th-century mechanical cipher**.
+Here is what the measurements in [Facts (`FACTS.md`)](docs/FACTS.md) actually show, where existing hoax and cipher models stand, and why **"rule-bound nonsense" is the working signature of a 15th-century mechanical cipher**.
 
 ---
 
@@ -24,16 +24,16 @@ aspokdap apokd apods oinasd ad nsapokdas pokaspokd aplasd posad pokasdpok aokmfa
 
 Within a single line, `aspokd`, `pokasd`, and `apokd` immediately start echoing next to one another—or, when people consciously try *not* to repeat themselves, they swing the other way and coin an avalanche of one-off strings.
 
-This has been tested directly on real people. In a study by Daniel Gaskell and Claire Bowern (2022, *"Gibberish after all?"*; [Literature](docs/reserse/LITERATURA.md)), volunteers were asked to write meaningless text, and the authors concluded that short human-produced gibberish samples can resemble Voynichese on several word-level metrics. When we re-measure the 36 public samples from their dataset alongside **481 real historical texts** (C9, `docs/FAKTA.md`), we use their data to reach a different reading once book-scale and cross-word constraints are included:
+This has been tested directly on real people. In a study by Daniel Gaskell and Claire Bowern (2022, *"Gibberish after all?"*; [Literature](docs/reserse/LITERATURA.md)), volunteers were asked to write meaningless text, and the authors concluded that short human-produced gibberish samples can resemble Voynichese on several word-level metrics. When we re-measure the 36 public samples from their dataset alongside **481 real historical texts** (C9, `docs/FACTS.md`), we use their data to reach a different reading once book-scale and cross-word constraints are included:
 
 - **Vocabulary richness in 150-word windows (C9):** Across the **36 human volunteers**, the share of distinct words scatters widely from **47% to 98%** (median **81%**). **16 of the 36** volunteers do land inside the natural-text band (**57% to 82%**, median **67%** across **481 real texts**), while the other 20 overshoot into heavy repetition or excessive novelty. The **Voynich manuscript** stays inside **57% to 72%** (C9), and its ten most common words cover **20–23%** of the corpus (C4)—right beside period Italian (**20%**), Castilian (**24%**), and Latin (**16%**).
-- **Where human gibberish falls short (`docs/FAKTA.md`):** On cross-word character boundaries, Gaskell and Bowern's volunteers behave like ordinary prose (**median `73 mbit`**), reaching the strength of Voynich B (**`207 mbit`** on that measure) in **only 3 of 35 people**. And because volunteer samples are only ~100–150 words long ([Word order](docs/pozorovani/poradi_slov.md)), they do not test holding the same structural invariants across 35,000 words, resetting at line breaks (E1), or shifting stroke counts page by page (I202, I219).
+- **Where human gibberish falls short (`docs/FACTS.md`):** On cross-word character boundaries, Gaskell and Bowern's volunteers behave like ordinary prose (**median `73 mbit`**), reaching the strength of Voynich B (**`207 mbit`** on that measure) in **only 3 of 35 people**. And because volunteer samples are only ~100–150 words long ([Word order](docs/pozorovani/poradi_slov.md)), they do not test holding the same structural invariants across 35,000 words, resetting at line breaks (E1), or shifting stroke counts page by page (I202, I219).
 
 ![Vocabulary discipline and scribal fluency: Gaskell & Bowern 2022 human gibberish data vs. 481 historical texts and Voynich scribal corrections](images/teorie/not_a_hoax_gibberish.png)
 
 Now add the physical execution on the parchment:
 
-- Paleographer Lisa Fagin Davis identified **five distinct scribes** (Hands 1 through 5; Hands 1–3 write the bulk of the text) collaborating across the codex ([The Scribes](PISARI.md)).
+- Paleographer Lisa Fagin Davis identified **five distinct scribes** (Hands 1 through 5; Hands 1–3 write the bulk of the text) collaborating across the codex ([The Scribes](SCRIBES.md)).
 - Across **5,225 manuscript loci**, a scan-by-scan audit found **only 3 certain scribal corrections and 13 possible ones**—such as a tiny sign inserted above line `f81v.13`—and **none** changes one ordinary Voynich word into another ordinary word (P35, [Scribal corrections](docs/pozorovani/opravy.md)).
 
 Whatever procedure produced the book, its scribes wrote it down cleanly at calligraphic speed without visible trial-and-error editing on the parchment.
@@ -52,7 +52,7 @@ Look at the measured numbers across the corpus:
 
 - **`q` is locked to position 1:** Out of all words containing `q`, **99.4%** place `q` at the very start (almost always as `qo-`). Middle or end of a word: **0.6%** (A1).
 - **`n` and `m` are locked to the end:** `n` stands at the end of its word **98.8%** of the time; `m` **96.2%** of the time (A1). Words ending in `-am` appear **27× more often at the end of a manuscript line** (`135` per thousand line-final words vs. `5` inside a line, A30, E4) than inside a line.
-- **At most one tall gallows per word:** Two gallows signs (`k`, `t`, `p`, `f`) occur in the same word only **1%** of the time (so **about 99%** of words carry zero or one gallows, A7; in the script, a gallows can also sit nested inside a `ch` bench as `ckh`, `cth`, `cph`, `cfh`, [The Manuscript](RUKOPIS.md), [Catalogue](docs/gramatika/KATALOG.md)).
+- **At most one tall gallows per word:** Two gallows signs (`k`, `t`, `p`, `f`) occur in the same word only **1%** of the time (so **about 99%** of words carry zero or one gallows, A7; in the script, a gallows can also sit nested inside a `ch` bench as `ckh`, `cth`, `cph`, `cfh`, [The Manuscript](MANUSCRIPT.md), [Catalogue](docs/gramatika/KATALOG.md)).
 - **Opposite neighbor laws inside the same slot:** After `k`, the letter `e` follows **39%** of the time in raw EVA; after `p`—another tall gallows in the very same slot—`e` follows **under 1%** of the time (`p` takes `ch` **54%**, `o` **17%**, `a` **12%**, A12). Plain `ch`/`sh` cores stand **99–100%** without a prefix (D3). And runs of `i`-strokes (`ain`, `aiin`, `aiiin`, `air`, `aiir`) are followed **95.4%** of the time by `n` (**85.7%**) or `r` (**9.7%**, I225).
 - **Positional rigidity (`0.80`):** Overall positional fixity is **0.80** (A3)—stiffer than ordinary European prose (**0.58–0.71**), matched by Vietnamese (**0.80**) and Sanskrit (**0.81**), and exceeded by Chinese read by syllables (**0.96**).
 
@@ -88,7 +88,7 @@ You can watch the four-station word grammar and the cross-word seam chaining tog
 
 ![X-Ray of real manuscript line f76v.8: six consecutive parchment words decomposed into slot bricks and live seam arrows](images/teorie/not_a_hoax_line_xray.png)
 
-In our working hypothesis ([RemoteFox's theory](remotefox/remotefox_teorie.md)), a stateful mechanical aid—such as concentric rotating rings—explains intuitively *why* a cross-word seam and a newline reset would coexist with near-zero word-to-word prediction: if finishing Word 1 leaves a disc or pointer at a sector that supplies the opening prefix of Word 2 while the core of Word 2 encodes the next fresh piece of input, neighboring words stay unlinked while their touching edges stay coupled, and resetting the aid at the margin cuts the seam at every newline. *(Important caveat: this remains a working hypothesis—no concrete wheel procedure tested so far writes the manuscript, and none of the 74 machines and ciphers we built reproduces such a text all at once; [What is odd](DIVNE.md), `docs/FAKTA.md`.)*
+In our working hypothesis ([RemoteFox's theory](remotefox/remotefox_teorie.md)), a stateful mechanical aid—such as concentric rotating rings—explains intuitively *why* a cross-word seam and a newline reset would coexist with near-zero word-to-word prediction: if finishing Word 1 leaves a disc or pointer at a sector that supplies the opening prefix of Word 2 while the core of Word 2 encodes the next fresh piece of input, neighboring words stay unlinked while their touching edges stay coupled, and resetting the aid at the margin cuts the seam at every newline. *(Important caveat: this remains a working hypothesis—no concrete wheel procedure tested so far writes the manuscript, and none of the 74 machines and ciphers we built reproduces such a text all at once; [What is odd](STRANGE.md), `docs/FACTS.md`.)*
 
 ---
 
@@ -119,7 +119,7 @@ When you encipher a message, the output is **ciphertext**: its whole purpose is 
 | Regime | Rigid local / positional rules? | Do whole words predict neighboring words? | What an outsider sees |
 | :--- | :--- | :--- | :--- |
 | **Plain natural language** | Moderate (normal spelling & morphology) | **Yes — strongly** (median `0.250 bits`, F1) | Readable sentences; `0 of 503` texts match two hard Voynich properties at once (C12, C14, C16, C17) |
-| **Tested generators (74 machines/ciphers & volunteer gibberish)** | Partial (can match slot tables or vocabulary windows separately) | Near-zero in copying generators (F3), but **miss the full bundle** | Volunteer seams median `73 mbit` vs. B `207 mbit`; none of the 74 machines/ciphers writes such a text ([What is odd](DIVNE.md)) |
+| **Tested generators (74 machines/ciphers & volunteer gibberish)** | Partial (can match slot tables or vocabulary windows separately) | Near-zero in copying generators (F3), but **miss the full bundle** | Volunteer seams median `73 mbit` vs. B `207 mbit`; none of the 74 machines/ciphers writes such a text ([What is odd](STRANGE.md)) |
 | **Modern cipher (AES / One-Time Pad)** | **None visible** (flat white noise) | **Zero** (`0.000 bits`) | Featureless randomness — **impossible to reverse-engineer the device from ciphertext alone** |
 | **15th-century mechanical cipher (working Voynich hypothesis)** | **High** (slot lock, last-sign seam, line reset, page-level shift) | **Near zero** (`0.003–0.005 bits`, F1; `≤ 0.0164` out to lag 24, F26) | **"Rule-bound nonsense"** — hides sentence order, but leaks mechanical structure |
 
@@ -133,9 +133,9 @@ And for anyone trying to crack it today, **that leaked structure is our reverse-
 
 ## Summary: what we know, and what remains open
 
-- **Have we read the plaintext or proved the exact wheel procedure yet?** No—zero verified words of cleartext so far, and none of the concrete wheel-reading procedures tested to date (including our latest distributed trials) passes the blind decryption controls yet ([Introduction](UVOD.md), [Where we are heading](docs/smer.md)).
+- **Have we read the plaintext or proved the exact wheel procedure yet?** No—zero verified words of cleartext so far, and none of the concrete wheel-reading procedures tested to date (including our latest distributed trials) passes the blind decryption controls yet ([Introduction](INTRO.md), [Where we are heading](docs/smer.md)).
 - **What must any serious hoax or cipher explanation account for?** It cannot just match Zipf's law or 150-word vocabulary windows in isolation. It would have to account simultaneously for vocabulary discipline (C9), the positional slot grammar (A1, A3, A7, A12), the last-character seam (D1, D5, I171) collapsing to `4–5 mbit` across line ends (E1), the line-position profile (I95, I96), the page-level `e` and `i` shifts (I202, I219, I220), and fluent execution with `3` certain (`+13` possible) corrections (P35). We have not found a non-cipher procedure that satisfies them together.
 - **Where to dig deeper next:**
   - **[Folio f57v as a Cipher Machine (Illustrated)](remotefox/remotefox_f57v_cipher_machine.md)** — scans of the four-ring wheel on `f57v`, step-by-step diagrams of the working hypothesis, and the margin signs on `f66r`.
-  - **[What Is Odd About the Manuscript](DIVNE.md)**, **[Properties on One Page](VLASTNOSTI.md)**, and **[Grammar Synthesis](docs/gramatika/SYNTEZA.md)** — the broader paradoxes and positional grammar without heavy jargon.
-  - **[Facts (`FAKTA.md`)](docs/FAKTA.md)** — every measurement cited above (C4, C9, C12, C14, C16, C17, F1, F3, F26, A1, A3, A4, A7, A12, A30, D1, D2, D3, D5, D7, D9, E1, E3, E4, G11, P35, I90, I95, I96, I171, I202, I219, I220, I225, I235) with corpus controls, caveats, and scripts.
+  - **[What Is Odd About the Manuscript](STRANGE.md)**, **[Properties on One Page](PROPERTIES.md)**, and **[Grammar Synthesis](docs/gramatika/SYNTEZA.md)** — the broader paradoxes and positional grammar without heavy jargon.
+  - **[Facts (`FACTS.md`)](docs/FACTS.md)** — every measurement cited above (C4, C9, C12, C14, C16, C17, F1, F3, F26, A1, A3, A4, A7, A12, A30, D1, D2, D3, D5, D7, D9, E1, E3, E4, G11, P35, I90, I95, I96, I171, I202, I219, I220, I225, I235) with corpus controls, caveats, and scripts.

@@ -4,7 +4,7 @@ The scripts of the project that are no longer run lie here: crackers and their f
 
 It is a frozen record of work from 1 to 29 Oct 2026, not a library. Nothing here is repaired, nothing is imported from here and nothing watches it: tests are not run and the modules the scripts stand on keep changing or moving, so a script that happens to finish today may not tomorrow. The archive does not go to the pool machines (the bundle carries only the top level `scripts/` and `box/`).
 
-Whoever wants to reproduce a result checks out the commit that the FAKTA line cites (the FAKTA column below names the codes of the lines of `docs/FAKTA.md` that cite the script) and runs the script there the way it was run then: from `data/` with `PYTHONPATH=../scripts`.
+Whoever wants to reproduce a result checks out the commit that the FAKTA line cites (the FAKTA column below names the codes of the lines of `docs/FACTS.md` that cite the script) and runs the script there the way it was run then: from `data/` with `PYTHONPATH=../scripts`.
 
 Tests of the archived scripts lie in `tests/archive/`; pytest does not collect them. Phase 1b of the refactoring (30 Oct 2026, `docs/distributed/refaktor/plan.md`) also moved here the files from which live code took names: those names were copied verbatim into `scripts/box/` and `scripts/figures/` (the file stayed here as it ran) and `metrics_machines.py` is a cut-off part of `metrics.py`. Tests of live modules that ran the archived ones are in `tests/archive/*_archived.py`.
 

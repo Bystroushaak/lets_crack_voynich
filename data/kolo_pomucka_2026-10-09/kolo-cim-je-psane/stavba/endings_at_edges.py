@@ -11,7 +11,7 @@ Measure   The last glyph of a word (as transcribed; sh is a glyph of its own) by
           text of paragraphs, pieces of two words and more, words of noise left out.
 Null      Wheel: the words dealt anew among the places of their ring, DEALS times; printed for the glyph s
           (chosen after looking, so the share is no test) and for every last glyph the wheel has.
-Known     The book: the ending m, which is known to stand at the end of lines (docs/FAKTA.md E4), must come
+Known     The book: the ending m, which is known to stand at the end of lines (docs/FACTS.md E4), must come
 answer    out many times as common in last words as inside.
 
 Prediction (poznamky.txt, before the run): the ending s is about twice as common at the end of a piece of

@@ -1,7 +1,7 @@
 """
 The manuscript with the glued words cut apart: the corpus, its check, and what the text does then (RemoteFox, 4 Oct 2026)
 
-A short piece (l, ol, r, or, al, ar...) is written together with the next word by a habit of spacing (docs/FAKTA.md
+A short piece (l, ol, r, or, al, ar...) is written together with the next word by a habit of spacing (docs/FACTS.md
 A16, A17, scripts/glued_words.py), and all machines were measured against the glued text. Here the glued words are
 cut back, the corpus is stored so that the other scripts read it the way they read the manuscript, and the
 properties of the text are taken on it next to the text as written.
