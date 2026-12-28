@@ -28,7 +28,7 @@ The working hypothesis is that the text is a cipher written by hand, by a person
 
 ## Where we are
 
-The text has not been read yet. But in a month of work a number of paths were ruled out (simple letter substitution, a codebook, a key period, many machines) and what the cipher must do has narrowed: words do not follow one another, there is a strong "seam" between words, the word structure is rigid. What is running now and where we are heading: [Where we are heading](docs/smer.md) and [What is new](CHANGELOG.md).
+The text has not been read yet. But in a month of work a number of paths were ruled out (simple letter substitution, a codebook, a key period, many machines) and what the cipher must do has narrowed: words do not follow one another, there is a strong "seam" between words, the word structure is rigid. What is running now and where we are heading: [Where we are](docs/STATUS.md) and [What is new](CHANGELOG.md).
 
 ## How to read this site
 

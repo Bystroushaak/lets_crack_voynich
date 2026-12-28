@@ -140,7 +140,7 @@ End of the line:
 
 The end of a line does not carry an article by itself: the core (`-m` at the end of a line) is published and ours is mainly a negative result. It fits as a section of topic 11.
 
-**What is missing.** The search. And a calibration on manuscript lines of other texts: we do not know whether every scribe avoids the beginnings of the lines above; the project has no transcriptions that keep the original lines. A test that at the end of a line would distinguish a substitution from other words otherwise than by counts ([TODO](../../TODO.md#now), point 5).
+**What is missing.** The search. And a calibration on manuscript lines of other texts: we do not know whether every scribe avoids the beginnings of the lines above; the project has no transcriptions that keep the original lines. A test that at the end of a line would distinguish a substitution from other words otherwise than by counts ([TODO](../archiv/TODO_2026-11-06.md#now), point 5).
 
 ## 6. The parchment sheet as a unit in the herbal as well
 
@@ -298,7 +298,7 @@ To that an error in the measurement that the same review found: the manuscript w
 
 **What is missing.**
 
-- **The ranges stand on a single difference of two halves.** Build them from more pieces so that a piece outside the sample passes nearly everything ([TODO](../../TODO.md#1-corpora-and-the-measurement-system)).
+- **The ranges stand on a single difference of two halves.** Build them from more pieces so that a piece outside the sample passes nearly everything ([TODO](../archiv/TODO_2026-11-06.md#1-corpora-and-the-measurement-system)).
 - **The measures are not independent** (the seam is in the set five times in different forms; [measures](../distributed/korpusy/miry.md)) and the variance between texts of one machine is often larger than the differences between machines (the sheet S8 has by text 8 to 20 measures; second review). More than the count, the list of measures that fail says.
 - **A machine is cut by pieces learned on the manuscript** and the scribe's manual has tables read off the manuscript.
 - **The insides of machines O, P and W** have not passed review.

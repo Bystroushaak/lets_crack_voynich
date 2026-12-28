@@ -1,6 +1,6 @@
 # Theory register
 
-[`teorie.toml`](teorie.toml) holds theories about the cipher, the wheel and the reading of the manuscript as data: who claims what, whether it was tested properly, with what verdict and where it was measured. It is a research register, not a work plan; the plan is in [TODO](../../TODO.md), the task families in the [family register](../distributed/rodiny/README.md).
+[`teorie.toml`](teorie.toml) holds theories about the cipher, the wheel and the reading of the manuscript as data: who claims what, whether it was tested properly, with what verdict and where it was measured. It is a research register, not a work plan; the plan is in [TODO](../archiv/TODO_2026-11-06.md), the task families in the [family register](../distributed/rodiny/README.md).
 
 A `[[teorie]]` row = one theory. Fields:
 

@@ -272,7 +272,7 @@ Shared modules on which almost everything stands:
 - `scripts/archive/facts.py`: sieve of facts.
 - `scripts/lm_gain.py`: word linkage and reading of comparison texts.
 
-Generated pages: `scripts/archive/part_catalog.py` ([catalogue of word parts](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([parallel places](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([labels](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([manual for scribes](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (overview of comparison texts); [FAKTA](../FACTS.md) and [TODO](../../TODO.md) from `docs/fakta/fakta.toml` and `docs/todo/todo.toml` (one writes by hand only into the TOML), [Pokusy](../EXPERIMENTS.md) from the headers of the result READMEs. The presentation is built by `uv run python scripts/build_site.py` from the project root; after a change of the documents it is run again.
+Generated pages: `scripts/archive/part_catalog.py` ([catalogue of word parts](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([parallel places](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([labels](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([manual for scribes](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (overview of comparison texts); [FAKTA](../FACTS.md) and [TODO](../archiv/TODO_2026-11-06.md) from `docs/fakta/fakta.toml` and `docs/todo/todo.toml` (one writes by hand only into the TOML), [Pokusy](../EXPERIMENTS.md) from the headers of the result READMEs. The presentation is built by `uv run python scripts/build_site.py` from the project root; after a change of the documents it is run again.
 
 ## Pitfalls in measuring
 

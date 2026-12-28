@@ -55,6 +55,8 @@ GIT_ONLY_FILES = {
     "docs/HYPOTEZY.md",
     "docs/FAKTA.md",
     "docs/POKUSY.md",
+    "TODO.md",
+    "docs/smer.md",
 }
 # Workspaces of the people and agents: in git yes, on the website no, pictures included; links lead to GitHub.
 GIT_ONLY_DIRS = ("workbench",)
@@ -103,7 +105,7 @@ FOLDER_LEADS = {"remotefox/INDEX.md"}
 # stays where it is (relative links lead from there).
 MENU_PLACEMENTS = {
     "docs/FACTS.md": (".", "PROPERTIES.md"),
-    "docs/smer.md": (".", "TODO.md"),
+    "docs/STATUS.md": (".", "CHANGELOG.md"),
     "remotefox/remotefox_eva_errors.md": (".", "voynich_skill_external.md"),
 }
 # Documents renamed (to English, 28 Dec 2026): old source -> new source. The build writes a page at the old address
@@ -118,6 +120,8 @@ REDIRECTS = {
     "docs/HYPOTEZY.md": "docs/HYPOTHESES.md",
     "docs/FAKTA.md": "docs/FACTS.md",
     "docs/POKUSY.md": "docs/EXPERIMENTS.md",
+    "TODO.md": "docs/STATUS.md",
+    "docs/smer.md": "docs/STATUS.md",
 }
 PINNED_DOCUMENTS = [
     "INTRO.md",
@@ -137,7 +141,7 @@ PINNED_DOCUMENTS = [
     "PROPERTIES.md",
     "docs/HYPOTHESES.md",
     "SCRIBES.md",
-    "TODO.md",
+    "docs/STATUS.md",
     "docs/EXPERIMENTS.md",
     "docs/FACTS.md",
     "docs/pozorovani/SOUHRN.md",
@@ -165,6 +169,7 @@ HOME_CARDS = [
     ("docs/HYPOTHESES.md", "Hypotheses", "what it is not, what it may be and why"),
     ("remotefox/remotefox_teorie.md", "RemoteFox's theory", "what he thinks, what supports it and what does not"),
     ("remotefox/remotefox_analyza_kola.md", "Analysis of the wheel", "the wheel on f57v sign by sign"),
+    ("docs/STATUS.md", "Where we are", "what we do now, what the text forces and what is open"),
     ("CHANGELOG.md", "What's new", "results by date, the newest on top"),
 ]
 
@@ -193,7 +198,8 @@ CODED_SOURCES = (
     "docs/HYPOTHESES.md",
     "remotefox/remotefox_sifra_zjisteni.md",
     "SCRIBES.md",
-    "TODO.md",
+    "docs/STATUS.md",
+    "docs/archiv/TODO_2026-11-06.md",
     "docs/EXPERIMENTS.md",
     "docs/archiv/EXPERIMENTY_do_2026-10-29.md",
     "MANUSCRIPT.md",

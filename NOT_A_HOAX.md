@@ -133,7 +133,7 @@ And for anyone trying to crack it today, **that leaked structure is our reverse-
 
 ## Summary: what we know, and what remains open
 
-- **Have we read the plaintext or proved the exact wheel procedure yet?** No—zero verified words of cleartext so far, and none of the concrete wheel-reading procedures tested to date (including our latest distributed trials) passes the blind decryption controls yet ([Introduction](INTRO.md), [Where we are heading](docs/smer.md)).
+- **Have we read the plaintext or proved the exact wheel procedure yet?** No—zero verified words of cleartext so far, and none of the concrete wheel-reading procedures tested to date (including our latest distributed trials) passes the blind decryption controls yet ([Introduction](INTRO.md), [Where we are](docs/STATUS.md)).
 - **What must any serious hoax or cipher explanation account for?** It cannot just match Zipf's law or 150-word vocabulary windows in isolation. It would have to account simultaneously for vocabulary discipline (C9), the positional slot grammar (A1, A3, A7, A12), the last-character seam (D1, D5, I171) collapsing to `4–5 mbit` across line ends (E1), the line-position profile (I95, I96), the page-level `e` and `i` shifts (I202, I219, I220), and fluent execution with `3` certain (`+13` possible) corrections (P35). We have not found a non-cipher procedure that satisfies them together.
 - **Where to dig deeper next:**
   - **[Folio f57v as a Cipher Machine (Illustrated)](remotefox/remotefox_f57v_cipher_machine.md)** — scans of the four-ring wheel on `f57v`, step-by-step diagrams of the working hypothesis, and the margin signs on `f66r`.
