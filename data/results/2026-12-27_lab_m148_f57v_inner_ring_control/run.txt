@@ -1,0 +1,160 @@
+====================================================================================================
+M148: BOTH INNER-RING CONTROL MODES ON LITERAL `f57v` (A: SIGN-UNDER-FINGER RE-AIM, B: 4-QUARTER STATE)
+====================================================================================================
+
+=== PART 0: SIDE-BY-SIDE ANATOMY OF THE 4 QUARTERS OF `f57v` ===
+  Four 17-item rows of R2 (comparing slot 0..16 across rows 1..4):
+    slot  0:  r1=o        r2=o        r3=o        r4=o          
+    slot  1:  r1=l        r2=l        r3=l        r4=l          
+    slot  2:  r1=d        r2=d        r3=d        r4=d          
+    slot  3:  r1=r        r2=r        r3=r        r4=r          
+    slot  4:  r1=v        r2=v        r3=v        r4=v          
+    slot  5:  r1=x        r2=x        r3=x        r4=x          
+    slot  6:  r1=k        r2=k        r3=k        r4=k          
+    slot  7:  r1=m        r2=m        r3=m        r4=m          
+    slot  8:  r1=f        r2=f        r3=p        r4=p        !!
+    slot  9:  r1=@169;v   r2=@169;v   r3=@169;v   r4=@169;v     
+    slot 10:  r1=t        r2=t        r3=t        r4=t          
+    slot 11:  r1=s        r2=s        r3=s        r4=s          
+    slot 12:  r1=@170;    r2=@170;    r3=@170;    r4=@170;      
+    slot 13:  r1=@171;    r2=@171;    r3=@171;    r4=@171;      
+    slot 14:  r1=y        r2=y        r3=y        r4=y          
+    slot 15:  r1=e        r2=e        r3=e        r4=e          
+    slot 16:  r1=@172;    r2=@172;    r3=@172;    r4=@172;      
+  Summary: 16/17 slots identical across all 4 R2 rows; differences at slots [8].
+
+  Content of R1, R3, R4 inside each R2-row quarter:
+  [Q0 (R2r1 309-45d, blk v)]
+    R1 (16): v saly soeos vs ar okees o d soefchees l m sos okey defo f o
+    R3 (10): daiin otey ofchey shes o d okeeod l o lkeeol
+    R4 (12): v l r m aiin d @170; e f s y l
+  [Q1 (R2r2 45-134d, red yf*)]
+    R1 (11): rkedam sh ofol sar ddal yty s y daiir otey dshdy
+    R3 ( 7): dkedar yf* aros s y chedaiin k
+    R4 (11): k x l r @1171; ar o s y t l
+  [Q2 (R2r3 134-219d, red vo*)]
+    R1 (12): dkals oty pchchy a r opaiin dal karody v r okeey daram
+    R3 ( 7): chety x deeodal vo* tchor sh tedar
+    R4 ( 7): s d y d as teodar otodal
+  [Q3 (R2r4 219-306d, qokar/@172)]
+    R1 (12): qokar okal okal d o l shkeal dydas o k sher saiin
+    R3 ( 7): dal @172; daiin aiin otal daro v
+    R4 ( 6): o sheky oteeody x s l
+
+Loaded unique f57v anchors: 46
+
+=== PART 1 (MODE A — INNER SIGN RE-AIMS WHEEL): PLANT_INNER_REAIM_A (100% RT calibration) ===
+  A1a: R4 copy-jump under anchor         (n= 530): real=71.32% vs null=58.03% (d=+13.29, z= +7.01, p=  0/80)
+  A1b: R2 copy-jump under anchor         (n=1009): real=74.43% vs null=72.22% (d=+2.21, z= +1.74, p=  3/80)
+  A2 : R4 sign aligned to beak v         (n=1009): real=48.46% vs null=51.65% (d=-3.18, z= -1.99, p= 78/80)
+  A3a: Rule-free anchor -> 12 sectors    (A=17, n= 897): chi2=  720.6 vs seam-null=  412.5 (z= +3.99, p=  0/80)
+  A3b: Rule-free anchor -> 4 quarters    (A=17, n= 897): chi2=  265.7 vs seam-null=  165.0 (z= +3.89, p=  0/80)
+
+=== PART 1 (MODE A — INNER SIGN RE-AIMS WHEEL): REAL_B_ZL (full) ===
+  A1a: R4 copy-jump under anchor         (n= 356): real=49.44% vs null=53.58% (d=-4.14, z= -1.78, p= 96/100)
+  A1b: R2 copy-jump under anchor         (n= 772): real=70.21% vs null=72.40% (d=-2.20, z= -1.58, p= 97/100)
+  A2 : R4 sign aligned to beak v         (n= 772): real=54.66% vs null=53.18% (d=+1.49, z= +0.81, p= 20/100)
+  A3a: Rule-free anchor -> 12 sectors    (A=11, n= 713): chi2=  310.8 vs seam-null=  264.4 (z= +0.82, p= 17/100)
+  A3b: Rule-free anchor -> 4 quarters    (A=11, n= 713): chi2=  137.7 vs seam-null=   92.8 (z= +2.09, p=  0/100)
+
+=== PART 1 (MODE A — INNER SIGN RE-AIMS WHEEL): REAL_B_IT (full) ===
+  A1a: R4 copy-jump under anchor         (n= 367): real=48.77% vs null=53.65% (d=-4.87, z= -2.02, p= 99/100)
+  A1b: R2 copy-jump under anchor         (n= 771): real=71.85% vs null=74.09% (d=-2.24, z= -1.62, p= 94/100)
+  A2 : R4 sign aligned to beak v         (n= 771): real=57.07% vs null=55.15% (d=+1.91, z= +1.30, p=  9/100)
+  A3a: Rule-free anchor -> 12 sectors    (A=11, n= 714): chi2=  338.5 vs seam-null=  255.0 (z= +1.50, p=  5/100)
+  A3b: Rule-free anchor -> 4 quarters    (A=11, n= 714): chi2=  152.8 vs seam-null=   84.1 (z= +3.05, p=  1/100)
+
+=== PART 1 (MODE A — INNER SIGN RE-AIMS WHEEL): REAL_A_ZL (full) ===
+  A1a: R4 copy-jump under anchor         (n= 124): real=41.13% vs null=43.15% (d=-2.02, z= -0.48, p= 71/100)
+  A1b: R2 copy-jump under anchor         (n= 249): real=67.47% vs null=65.42% (d=+2.05, z= +0.87, p= 25/100)
+  A2 : R4 sign aligned to beak v         (n= 249): real=42.17% vs null=44.69% (d=-2.52, z= -0.99, p= 86/100)
+  A3a: Rule-free anchor -> 12 sectors    (A= 9, n= 207): chi2=  150.7 vs seam-null=  199.9 (z= -0.97, p= 84/100)
+  A3b: Rule-free anchor -> 4 quarters    (A= 9, n= 207): chi2=   46.7 vs seam-null=   65.6 (z= -1.06, p= 87/100)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): PLANT_QUARTER_RUNS_B (3-6w runs, 100% RT) (lines=2449, unique-Q words=15117) ===
+  Unique-quarter word shares: Q0:23.8%, Q1:26.2%, Q2:28.4%, Q3:21.7%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    9332 | 53.19% |      33.52%  +53.53   0/80 |    27.81%  +53.85   0/80
+  lag 2    8278 | 42.11% |      33.46%  +21.94   0/80 |    26.59%  +30.10   0/80
+  lag 3    7114 | 29.62% |      33.15%   -6.65  80/80 |    26.23%   +6.89   0/80
+  lag 4    5808 | 22.73% |      32.92%  -18.82  80/80 |    25.55%   -5.13  80/80
+  Quarter-switch rate across beak-word vs normal word: beak=57.9% (n=2146) vs normal=57.9% (n=6132)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): REAL_B_ZL (full) (lines=2449, unique-Q words=9816) ===
+  Unique-quarter word shares: Q0:22.1%, Q1:21.2%, Q2:40.1%, Q3:16.6%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    3803 | 33.68% |      31.74%   +3.09   0/100 |    30.71%   +3.97   0/100
+  lag 2    3366 | 31.85% |      31.63%   +0.29  43/100 |    30.46%   +1.80   6/100
+  lag 3    2905 | 31.33% |      31.71%   -0.48  69/100 |    30.59%   +0.80  18/100
+  lag 4    2428 | 31.71% |      31.50%   +0.26  38/100 |    30.52%   +1.36  11/100
+  Quarter-switch rate across beak-word vs normal word: beak=65.0% (n=117) vs normal=68.3% (n=3249)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): REAL_B_IT (full) (lines=2437, unique-Q words=9913) ===
+  Unique-quarter word shares: Q0:22.3%, Q1:21.0%, Q2:40.2%, Q3:16.4%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    3927 | 34.07% |      31.87%   +3.49   0/100 |    30.66%   +4.49   0/100
+  lag 2    3498 | 31.48% |      31.91%   -0.69  75/100 |    30.43%   +1.29   8/100
+  lag 3    3011 | 31.88% |      31.87%   +0.02  48/100 |    30.40%   +1.81   3/100
+  lag 4    2513 | 31.64% |      31.85%   -0.25  58/100 |    30.39%   +1.42  12/100
+  Quarter-switch rate across beak-word vs normal word: beak=71.0% (n=124) vs normal=68.4% (n=3374)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): REAL_A_ZL (full) (lines=1515, unique-Q words=5282) ===
+  Unique-quarter word shares: Q0:17.2%, Q1:4.3%, Q2:67.2%, Q3:11.3%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    2258 | 55.09% |      53.56%   +1.80   2/100 |    54.27%   +0.72  22/100
+  lag 2    1867 | 53.29% |      53.16%   +0.14  48/100 |    52.88%   +0.34  37/100
+  lag 3    1469 | 51.33% |      52.18%   -0.75  75/100 |    52.12%   -0.69  77/100
+  lag 4    1186 | 52.61% |      51.57%   +0.84  18/100 |    50.56%   +1.72   7/100
+  Quarter-switch rate across beak-word vs normal word: beak=47.2% (n=106) vs normal=46.7% (n=1761)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): HAND5 (f57r+f58+f66r) (lines=94, unique-Q words=405) ===
+  Unique-quarter word shares: Q0:18.3%, Q1:21.5%, Q2:34.3%, Q3:25.9%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1     161 | 34.16% |      29.49%   +1.50   6/100 |    31.62%   +0.71  25/100
+  lag 2     149 | 26.17% |      29.69%   -1.08  88/100 |    30.23%   -1.04  86/100
+  lag 3     117 | 39.32% |      30.09%   +2.12   1/100 |    29.83%   +2.63   0/100
+  lag 4      99 | 35.35% |      29.43%   +1.74   5/100 |    31.80%   +0.76  18/100
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R2_ROWS]): HAND4 (f67-f73) (lines=85, unique-Q words=222) ===
+  Unique-quarter word shares: Q0:22.5%, Q1:10.4%, Q2:47.3%, Q3:19.8%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1      82 | 40.24% |      43.85%   -0.84  82/100 |    37.34%   +0.56  35/100
+  lag 2      68 | 51.47% |      42.24%   +1.94   3/100 |    43.03%   +1.59   3/100
+  lag 3      46 | 41.30% |      43.88%   -0.45  70/100 |    40.84%   +0.07  48/100
+  lag 4      39 | 48.72% |      45.99%   +0.42  33/100 |    40.24%   +1.05  16/100
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R3_BEAKS]): REAL_B_ZL (full) (lines=2449, unique-Q words=10723) ===
+  Unique-quarter word shares: Q0:39.8%, Q1:20.7%, Q2:25.4%, Q3:14.1%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    4523 | 33.72% |      32.16%   +2.55   1/100 |    30.93%   +3.92   0/100
+  lag 2    4015 | 32.13% |      32.00%   +0.20  40/100 |    31.06%   +1.40   8/100
+  lag 3    3497 | 31.57% |      32.03%   -0.68  76/100 |    30.87%   +0.89  21/100
+  lag 4    2905 | 31.81% |      31.74%   +0.09  58/100 |    30.99%   +0.98  16/100
+  Quarter-switch rate across beak-word vs normal word: beak=67.4% (n=138) vs normal=67.9% (n=3877)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R3_BEAKS]): REAL_B_IT (full) (lines=2437, unique-Q words=10852) ===
+  Unique-quarter word shares: Q0:40.3%, Q1:20.5%, Q2:25.5%, Q3:13.8%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    4671 | 33.78% |      32.34%   +2.46   0/100 |    31.06%   +4.20   0/100
+  lag 2    4165 | 32.10% |      32.29%   -0.30  59/100 |    31.34%   +1.01  10/100
+  lag 3    3596 | 32.06% |      32.11%   -0.07  54/100 |    31.04%   +1.56   6/100
+  lag 4    3028 | 31.84% |      31.82%   +0.02  42/100 |    31.12%   +0.81  24/100
+  Quarter-switch rate across beak-word vs normal word: beak=67.6% (n=139) vs normal=67.9% (n=4026)
+
+=== PART 2 (MODE B — PERSISTENT 4-QUARTER STATE [R3_BEAKS]): REAL_A_ZL (full) (lines=1515, unique-Q words=5086) ===
+  Unique-quarter word shares: Q0:35.8%, Q1:13.4%, Q2:40.2%, Q3:10.6%
+  Lag     Pairs |  Real% | InLineShuf%   zShuf   pShuf | SeamNull%   zSeam   pSeam
+  ------------------------------------------------------------------------------
+  lag 1    2101 | 38.74% |      37.72%   +1.25   9/100 |    38.24%   +0.52  30/100
+  lag 2    1782 | 37.32% |      37.65%   -0.30  61/100 |    37.38%   -0.06  56/100
+  lag 3    1431 | 37.60% |      37.45%   +0.13  43/100 |    36.85%   +0.67  28/100
+  lag 4    1130 | 37.70% |      37.63%   +0.06  48/100 |    35.70%   +1.49   7/100
+  Quarter-switch rate across beak-word vs normal word: beak=64.9% (n=111) vs normal=62.5% (n=1671)

@@ -193,10 +193,28 @@ run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
 id = "hold-tail-step-front"
 when = "at a space between two different cores"
 do = "hold the inner ring tail fixed while stepping only the outer front (e.g. tchedy kchedy, kedy tedy, shedy qokedy)"
-status = "open"
+status = "excluded"
 places = ["f85r1.5", "f85r1.3", "f66r.51"]
-anchor = "f85r1 has 7/107 (6.54% vs 3.88%, p=3/100; f66r 0/107); in body lines of B excluding AA and q-toggles (bare_core_a != bare_core_b), exact same tail (len>=2) beats same-paragraph + exact a[-3:] null in ZL (274/4306 = 6.36% vs 5.80%, p=1/100) and IT (270/4326 = 6.24% vs 5.74%, p=2/100); RT 145/200, PLANT 28.1% vs 15.1% (p=0/50)"
-run = "runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani"
+anchor = "f66r has only 1 hit (0 KT_SWAP); the apparent N1/N2 surplus came from pooling distinct gallows cores (ok/ot/k/t/p/f) with different tail vocabularies; under N3_folio (folio, bare_core(a), a[-3:], movable=73.6%/73.4%, PLANT p=0/50 on all ops) every sub-op collapses in ZL and IT: ALL_DIFF_BARE 7.21% vs 7.06% (p=17/100) / 7.11% vs 6.97% (p=18/100), KT_SWAP 17.65% vs 18.17% (p=77/100) / 17.12% vs 17.18% (p=67/100), CHSH_SWAP 75/100 & 34/100, BENCH_GALLOWS 9/100 & 18/100"
+run = "runs/neon_astrolab/2026-12-28_hold_tail_step_front"
+
+[[operation]]
+id = "line-end-deterministic-m-rewrite"
+when = "at the last word of a line"
+do = "deterministically rewrite one specific interior ending (-aiin, -ar, -ain, or -y) to -am so the reader can invert it 1-to-1"
+status = "excluded"
+places = ["f85r1.3", "f85r1.5", "f85r1.30"]
+anchor = "on blind EVEN folios (ZL & IT) every candidate ending still survives at 41%-69% at body line ends (-aiin 0.41-0.53x, -ar 0.49-0.52x, -ain 0.61-0.69x, -al 1.03-1.05x, bare -dy/-y 2.2-2.5x), -m drops by half on paragraph ends (6.9-9.5% vs 19.1-22.4% body), and -am splits across a-family stems and -l/-r words (23%) plus rare -y stems (otedam); paired bare -dy/-y matches interior bare -dy/-y (0.660/0.452) more than -edy/-ey (0.481/0.253)"
+run = "runs/neon_astrolab/2026-12-28_line_end_close_to_m"
+
+[[operation]]
+id = "line-end-a-family-to-am"
+when = "at the last word of a body line"
+do = "realize an a-family ending (-aiin/-ar/-ain, not -al) as -am, or attach -om specifically to whole -l/-r words (otal -> otalom)"
+status = "open"
+places = ["f85r1.3", "f85r1.30"]
+anchor = "all 16/16 -m words on clean f66r+f85r1 sit at line end; on blind EVEN B, -am stems match a-family at cosine 0.840 ZL / 0.820 IT (vs -y 0.227/0.208; -aiin -5.6pp, -ar -4.0pp, -ain -2.3pp drop while -al stays 1.03-1.05x), and -om attaches to -l/-r stems in 20/26 (76.9%, p=0/1000) ZL and 25/37 (67.6%, p=0/1000) IT vs 28.7% interior base; trigger deciding when -am fires vs surviving -aiin/-ar/-ain stays open"
+run = "runs/neon_astrolab/2026-12-28_line_end_close_to_m"
 
 # ---------------------------------------------------------------------------------------------------------------
 # Places: odd lines of the clean pages. A place is a constraint; it waits for the cell that writes it.

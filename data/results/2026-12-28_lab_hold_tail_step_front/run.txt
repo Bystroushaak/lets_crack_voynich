@@ -1,0 +1,82 @@
+================================================================================================
+HOLD-TAIL-STEP-FRONT DISSECTION (2-DISC WHEEL_VM + I444 CONTROL + SUB-OPS)
+================================================================================================
+  2-disc `hold-tail-2disc` round-trip: PASS (139/200 unique readings)
+  Replay `tchedy kchedy`: ways=36
+  Replay `kedy tedy`: ways=72
+  Replay `shedy qokedy`: ways=36
+  Replay `chedy qokedy`: ways=36
+
+--- CALIBRATED PLANT (20% KT_SWAP + 15% BENCH_GALLOWS hold-tail) (body lines=240, pairs=1920) ---
+  Null N1 (folio, para, a[-3:]) [movable=90.2%]:
+    ALL_DIFF_BARE  : real=607/1440 (42.15%) vs null=37.10% (diff=+5.05 pp, p=  0/50)
+    KT_SWAP        : real=258/ 667 (38.68%) vs null=34.57% (diff=+4.11 pp, p=  0/50)
+    CHSH_SWAP      : real= 14/ 139 (10.07%) vs null=25.03% (diff=-14.96 pp, p= 50/50)
+    BENCH_GALLOWS  : real=326/ 569 (57.29%) vs null=43.63% (diff=+13.67 pp, p=  0/50)
+  Null N2 (folio, para, class(a), a[-3:]) [I444] [movable=78.6%]:
+    ALL_DIFF_BARE  : real=607/1440 (42.15%) vs null=37.46% (diff=+4.69 pp, p=  0/50)
+    KT_SWAP        : real=258/ 667 (38.68%) vs null=34.46% (diff=+4.22 pp, p=  0/50)
+    CHSH_SWAP      : real= 14/ 139 (10.07%) vs null= 8.38% (diff=+1.70 pp, p= 10/50)
+    BENCH_GALLOWS  : real=326/ 569 (57.29%) vs null=49.50% (diff=+7.79 pp, p=  0/50)
+  Null N3_folio (folio, bare_core(a), a[-3:]) [movable=100.0%]:
+    ALL_DIFF_BARE  : real=607/1440 (42.15%) vs null=35.65% (diff=+6.51 pp, p=  0/50)
+    KT_SWAP        : real=258/ 667 (38.68%) vs null=33.11% (diff=+5.57 pp, p=  0/50)
+    CHSH_SWAP      : real= 14/ 139 (10.07%) vs null=12.30% (diff=-2.23 pp, p= 48/50)
+    BENCH_GALLOWS  : real=326/ 569 (57.29%) vs null=47.02% (diff=+10.27 pp, p=  0/50)
+  Null N3_para (folio, para, bare_core(a), a[-3:]) [movable=56.6%]:
+    ALL_DIFF_BARE  : real=607/1440 (42.15%) vs null=39.72% (diff=+2.43 pp, p=  0/50)
+    KT_SWAP        : real=258/ 667 (38.68%) vs null=37.21% (diff=+1.47 pp, p=  0/50)
+    CHSH_SWAP      : real= 14/ 139 (10.07%) vs null=11.51% (diff=-1.44 pp, p= 49/50)
+    BENCH_GALLOWS  : real=326/ 569 (57.29%) vs null=52.79% (diff=+4.50 pp, p=  0/50)
+
+  Clean f66r same-tail diff-bare-front hits:
+    BENCH_GALLOWS   ( 1): f66r.74:shedy->otchedy
+
+  Clean f85r1 same-tail diff-bare-front hits:
+    BENCH_GALLOWS   ( 1): f85r1.6:shey->pchey
+    KT_SWAP         ( 4): f85r1.5:tchedy->kchedy, f85r1.5:kedy->tedy, f85r1.18:otshey->qokshey, f85r1.29:okar->otar
+    OTHER_DIFF      ( 4): f85r1.2:okchedy->otedy, f85r1.7:qokedy->qotchedy, f85r1.14:keody->oteody, f85r1.26:opchdy->qofchdy
+
+--- CURRIER B (ZL, body lines) (body lines=1972, pairs=16375) ---
+  Null N1 (folio, para, a[-3:]) [movable=68.1%]:
+    ALL_DIFF_BARE  : real=312/4330 ( 7.21%) vs null= 6.61% (diff=+0.60 pp, p=  0/100)
+    KT_SWAP        : real= 78/ 442 (17.65%) vs null=15.92% (diff=+1.73 pp, p=  9/100)
+    CHSH_SWAP      : real= 14/ 266 ( 5.26%) vs null= 5.79% (diff=-0.52 pp, p= 70/100)
+    BENCH_GALLOWS  : real=168/3041 ( 5.52%) vs null= 4.89% (diff=+0.64 pp, p=  1/100)
+  Null N2 (folio, para, class(a), a[-3:]) [I444] [movable=55.8%]:
+    ALL_DIFF_BARE  : real=312/4330 ( 7.21%) vs null= 6.62% (diff=+0.58 pp, p=  0/100)
+    KT_SWAP        : real= 78/ 442 (17.65%) vs null=15.36% (diff=+2.29 pp, p=  3/100)
+    CHSH_SWAP      : real= 14/ 266 ( 5.26%) vs null= 5.05% (diff=+0.21 pp, p= 36/100)
+    BENCH_GALLOWS  : real=168/3041 ( 5.52%) vs null= 5.22% (diff=+0.30 pp, p=  4/100)
+  Null N3_folio (folio, bare_core(a), a[-3:]) [movable=73.6%]:
+    ALL_DIFF_BARE  : real=312/4330 ( 7.21%) vs null= 7.06% (diff=+0.15 pp, p= 17/100)
+    KT_SWAP        : real= 78/ 442 (17.65%) vs null=18.17% (diff=-0.52 pp, p= 77/100)
+    CHSH_SWAP      : real= 14/ 266 ( 5.26%) vs null= 5.48% (diff=-0.22 pp, p= 75/100)
+    BENCH_GALLOWS  : real=168/3041 ( 5.52%) vs null= 5.30% (diff=+0.23 pp, p=  9/100)
+  Null N3_para (folio, para, bare_core(a), a[-3:]) [movable=47.6%]:
+    ALL_DIFF_BARE  : real=312/4330 ( 7.21%) vs null= 7.08% (diff=+0.12 pp, p= 22/100)
+    KT_SWAP        : real= 78/ 442 (17.65%) vs null=17.45% (diff=+0.20 pp, p= 51/100)
+    CHSH_SWAP      : real= 14/ 266 ( 5.26%) vs null= 5.34% (diff=-0.08 pp, p= 71/100)
+    BENCH_GALLOWS  : real=168/3041 ( 5.52%) vs null= 5.38% (diff=+0.15 pp, p= 17/100)
+
+--- CURRIER B (IT, body lines) (body lines=1962, pairs=16049) ---
+  Null N1 (folio, para, a[-3:]) [movable=68.5%]:
+    ALL_DIFF_BARE  : real=310/4359 ( 7.11%) vs null= 6.48% (diff=+0.63 pp, p=  1/100)
+    KT_SWAP        : real= 76/ 444 (17.12%) vs null=15.37% (diff=+1.75 pp, p= 15/100)
+    CHSH_SWAP      : real= 16/ 266 ( 6.02%) vs null= 6.12% (diff=-0.10 pp, p= 55/100)
+    BENCH_GALLOWS  : real=166/3051 ( 5.44%) vs null= 4.91% (diff=+0.53 pp, p=  3/100)
+  Null N2 (folio, para, class(a), a[-3:]) [I444] [movable=56.0%]:
+    ALL_DIFF_BARE  : real=310/4359 ( 7.11%) vs null= 6.55% (diff=+0.56 pp, p=  0/100)
+    KT_SWAP        : real= 76/ 444 (17.12%) vs null=14.66% (diff=+2.45 pp, p=  3/100)
+    CHSH_SWAP      : real= 16/ 266 ( 6.02%) vs null= 5.60% (diff=+0.41 pp, p= 36/100)
+    BENCH_GALLOWS  : real=166/3051 ( 5.44%) vs null= 5.28% (diff=+0.16 pp, p= 20/100)
+  Null N3_folio (folio, bare_core(a), a[-3:]) [movable=73.4%]:
+    ALL_DIFF_BARE  : real=310/4359 ( 7.11%) vs null= 6.97% (diff=+0.14 pp, p= 18/100)
+    KT_SWAP        : real= 76/ 444 (17.12%) vs null=17.18% (diff=-0.06 pp, p= 67/100)
+    CHSH_SWAP      : real= 16/ 266 ( 6.02%) vs null= 5.65% (diff=+0.36 pp, p= 34/100)
+    BENCH_GALLOWS  : real=166/3051 ( 5.44%) vs null= 5.26% (diff=+0.18 pp, p= 18/100)
+  Null N3_para (folio, para, bare_core(a), a[-3:]) [movable=47.6%]:
+    ALL_DIFF_BARE  : real=310/4359 ( 7.11%) vs null= 7.03% (diff=+0.08 pp, p= 21/100)
+    KT_SWAP        : real= 76/ 444 (17.12%) vs null=16.53% (diff=+0.59 pp, p= 28/100)
+    CHSH_SWAP      : real= 16/ 266 ( 6.02%) vs null= 6.06% (diff=-0.05 pp, p= 67/100)
+    BENCH_GALLOWS  : real=166/3051 ( 5.44%) vs null= 5.38% (diff=+0.06 pp, p= 32/100)

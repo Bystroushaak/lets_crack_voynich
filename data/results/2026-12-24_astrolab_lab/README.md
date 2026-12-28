@@ -38,6 +38,7 @@ already here: `rigid_line` (I677) and `difference_table` (I678).
   `scripts/` on the path for `box`.
 - `build_data.py`: rebuilds `data/` from `box.sources`.
 - `table.py`, `TABLE.toml`: the lab's table of operations (what the hand must do on the wheel for the odd places to make sense), run both ways; state of 27 Dec 2026. `probes.py`: helpers the table runs import.
+- `wheel_vm.py`: universal physical simulator of the f57v wheel; it loads the real drawn wheel (rings 1..4, 68 row-2 places, 4 quarters, unwritten signs and marks) and plugs candidate operation cards into a single bidirectional writer/reader with mandatory `read(write(x)) == x` verification.
 - `data/`: the exported corpora the runs read.
 
 ## Running a lab run

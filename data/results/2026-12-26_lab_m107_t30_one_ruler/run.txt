@@ -1,0 +1,36 @@
+============================================================================================================================
+M107 (Task 30): ONE RULER (`probes.score`) IN BITS/WORD — REAL B (ZL+IT), 67 CLEAN LINES, & 100%-RT CIPHER CONTROLS
+============================================================================================================================
+
+--- 1. Strict Normalization Check (`sum_w P(w | ctx) <= 1.0`) ---
+  [NORM OK] BaselineRulerModel sum over 4861 words after None    : 0.71564 <= 1.0
+  [NORM OK] BaselineRulerModel sum over 4861 words after shedy   : 0.76977 <= 1.0
+  [NORM OK] BaselineRulerModel sum over 4861 words after daiin   : 0.77297 <= 1.0
+  [NORM OK] BaselineRulerModel sum over 4861 words after chol    : 0.77056 <= 1.0
+  [NORM OK] BaselineRulerModel sum over 4861 words after qokeedy : 0.76940 <= 1.0
+
+--- 2. Real Currier B (`ODD -> EVEN`) + Strictly Blind 67 Clean Prose Lines (`f66r` 32 + `f85r1` 35) ---
+  [ZL] EVEN: 1142 lines, 10781 tok (OOV 17.6%) | CLEAN: 67 lines, 632 tok (OOV 23.3%)
+  ZL CharTrigramModel          | EVEN all=11.054 kn= 9.222 mdl=11.054 | 67-CLEAN all=12.201 kn= 9.863 mdl=12.201 (f66r=12.41 f85r1=12.03)
+  ZL WordUnigramRuler          | EVEN all=11.816 kn= 8.947 mdl=11.816 | 67-CLEAN all=13.188 kn= 9.446 mdl=13.188 (f66r=13.60 f85r1=12.84)
+  ZL BaselineRuler (M94-bar)   | EVEN all=11.241 kn= 9.080 mdl=11.241 | 67-CLEAN all=12.505 kn= 9.695 mdl=12.505 (f66r=12.81 f85r1=12.25)
+  [IT] EVEN: 1141 lines, 10630 tok (OOV 17.8%) | CLEAN: 67 lines, 632 tok (OOV 22.8%)
+  IT CharTrigramModel          | EVEN all=11.087 kn= 9.290 mdl=11.087 | 67-CLEAN all=12.119 kn= 9.866 mdl=12.119 (f66r=12.35 f85r1=11.92)
+  IT WordUnigramRuler          | EVEN all=11.846 kn= 8.999 mdl=11.846 | 67-CLEAN all=13.082 kn= 9.457 mdl=13.082 (f66r=13.51 f85r1=12.72)
+  IT BaselineRuler (M94-bar)   | EVEN all=11.287 kn= 9.150 mdl=11.287 | 67-CLEAN all=12.420 kn= 9.714 mdl=12.420 (f66r=12.74 f85r1=12.15)
+
+--- 3. 100%-RT Planted Cipher A: `PLANT_SEAM4_68` (task-29 class: 68 words = 17 letters x 4 seam copies) ---
+  [100% RT verified] Key MDL cost = 48.34 bits (log2 17!)
+  SEAM4_68 Baseline (no key)   | EVEN all= 5.266 kn= 5.266 mdl= 5.266 | 67-CLEAN all= 5.308 kn= 5.308 mdl= 5.308 (f66r= 5.25 f85r1= 5.36)
+  SEAM4_68 RIGHT KEY (+MDL)    | EVEN all= 3.289 kn= 3.289 mdl= 3.293 | 67-CLEAN all= 3.388 kn= 3.388 mdl= 3.465 (f66r= 3.27 f85r1= 3.48)
+  SEAM4_68 WRONG KEY (+MDL)    | EVEN all= 6.128 kn= 6.128 mdl= 6.132 | 67-CLEAN all= 6.086 kn= 6.086 mdl= 6.162 (f66r= 6.20 f85r1= 5.99)
+  --> Gain RIGHT vs Baseline: EVEN -1.973 b/w | 67-CLEAN -1.843 b/w
+  --> Gain WRONG vs Baseline: EVEN +0.866 b/w | 67-CLEAN +0.855 b/w
+
+--- 4. 100%-RT Planted Cipher B: `PLANT_SEAM4_OPEN` (`SC2B`-like open B-vocab + hapaxes, 1 letter/word) ---
+  [100% RT verified] Key MDL cost = 48.34 bits (log2 17!)
+  SEAM4_OPEN Baseline (no key) | EVEN all= 9.555 kn= 8.638 mdl= 9.555 | 67-CLEAN all= 9.524 kn= 8.540 mdl= 9.524 (f66r= 9.74 f85r1= 9.34)
+  SEAM4_OPEN RIGHT KEY (+MDL)  | EVEN all= 8.259 kn= 6.560 mdl= 8.264 | 67-CLEAN all= 8.495 kn= 6.570 mdl= 8.572 (f66r= 8.80 f85r1= 8.24)
+  SEAM4_OPEN WRONG KEY (+MDL)  | EVEN all=11.186 kn= 9.469 mdl=11.191 | 67-CLEAN all=11.500 kn= 9.633 mdl=11.577 (f66r=11.72 f85r1=11.31)
+  --> Gain RIGHT vs Baseline: EVEN -1.291 b/w | 67-CLEAN -0.952 b/w
+  --> Gain WRONG vs Baseline: EVEN +1.636 b/w | 67-CLEAN +2.053 b/w
