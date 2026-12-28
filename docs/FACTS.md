@@ -1,4 +1,4 @@
-# Measurement tables (FAKTA)
+# Measurement tables
 
 The basis for the reading chapters. `PROPERTIES.md` says in words what the text does; here every claim has a row with numbers, a check and a script. The row label (A1, D14, F18) is used throughout the project as a reference. What is here was measured on the ZL3b transcription (`data/ZL3b-n.txt`) and passed the check: the test first showed the correct answer on a text where we know it, and showed nothing on a shuffled text. Interpretation does not belong here, it is in `HYPOTHESES.md`. How the numbers were arrived at is in `log.md`; the list of experiments in `EXPERIMENTY.md`.
 
