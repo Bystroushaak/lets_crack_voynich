@@ -107,6 +107,8 @@ MENU_PLACEMENTS = {
     "docs/FACTS.md": (".", "PROPERTIES.md"),
     "docs/STATUS.md": (".", "CHANGELOG.md"),
     "remotefox/remotefox_eva_errors.md": (".", "voynich_skill_external.md"),
+    "docs/HYPOTHESES.md": (".", "remotefox/remotefox_eva_errors.md"),
+    "docs/EXPERIMENTS.md": (".", "docs/HYPOTHESES.md"),
 }
 # Documents renamed (to English, 28 Dec 2026): old source -> new source. The build writes a page at the old address
 # that sends the reader to the new one, so outside links keep working.
@@ -173,7 +175,7 @@ HOME_CARDS = [
     ),
     ("PROPERTIES.md", "Properties", "what the text does and does not do, in human terms on one page"),
     ("docs/FACTS.md", "Facts", "measured results with numbers and checks"),
-    ("docs/HYPOTHESES.md", "Hypotheses", "what it is not, what it may be and why"),
+    ("docs/HYPOTHESES.md", "Theories", "every theory with its state, verdict and facts"),
     ("remotefox/remotefox_teorie.md", "RemoteFox's theory", "what he thinks, what supports it and what does not"),
     ("remotefox/remotefox_analyza_kola.md", "Analysis of the wheel", "the wheel on f57v sign by sign"),
     ("docs/STATUS.md", "Where we are", "what we do now, what the text forces and what is open"),
@@ -203,6 +205,7 @@ CODED_SOURCES = (
     "CHANGELOG.md",
     "PROPERTIES.md",
     "docs/HYPOTHESES.md",
+    "docs/archiv/HYPOTHESES_2026-10-29.md",
     "remotefox/remotefox_sifra_zjisteni.md",
     "SCRIBES.md",
     "docs/STATUS.md",

@@ -254,7 +254,7 @@ Reasons:
 - line = marked start + middle without order + marked end; paragraph = decorated first line + lines + short run-out;
 - the popularity of endings and cores is determined by the sheet.
 
-**What this says about what the text is.** This description fits both options that the project left in play (`HYPOTHESES.md`): [a procedure without readable content](../../HYPOTHESES.md#procedure-without-readable-content) and [entries without speech order](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Entries would explain why K and D stand at drawings and why syntax is missing. Against them speaks that for real names there are too few cores and they differ by one ending. From the grammar alone it is not possible to decide between them.
+**What this says about what the text is.** This description fits both options that the project left in play (`HYPOTHESES.md`): [a procedure without readable content](../archiv/HYPOTHESES_2026-10-29.md#procedure-without-readable-content) and [entries without speech order](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Entries would explain why K and D stand at drawings and why syntax is missing. Against them speaks that for real names there are too few cores and they differ by one ending. From the grammar alone it is not possible to decide between them.
 
 **What I looked for and did not find:**
 

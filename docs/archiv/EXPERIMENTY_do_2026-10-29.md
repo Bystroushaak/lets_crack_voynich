@@ -2845,7 +2845,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 **Soubory:** `docs/archiv/hypotezy_agenti/historik.md`, `docs/archiv/log_08.md`
 
 ### Úvahy z první noci bez měření
-**Výsledek:** **otevřené.** Datování ([podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii)) je vnější fakt; úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTHESES.md#procedure-without-readable-content) je jedna z možností ve hře.
+**Výsledek:** **otevřené.** Datování ([podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii)) je vnější fakt; úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTHESES_2026-10-29.md#procedure-without-readable-content) je jedna z možností ve hře.
 
 **Soubory:** `docs/archiv/log_08.md`, `HYPOTHESES.md`
 

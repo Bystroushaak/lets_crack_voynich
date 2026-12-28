@@ -2345,7 +2345,7 @@ Co z měření zůstává, je velikost. Pod nulou švu má rukopis polovinu toho
 **Soubory:** `scripts/type_neighbours.py`, `scripts/table_cipher_bench.py`, `data/type_neighbours_run.txt`, FAKTA F23
 
 ### Nese vazbu sousedních slov některý kus slova?
-Pracovní představa RemoteFox ([Hypotézy, Kdo to psal](HYPOTHESES.md#considerations-outside-measurement)): hloupá rozvláčná šifra, kde zprávu nese malý kus slova a zbytek si písař volí. Dosavadní testy četly proud jedné části slova a hledaly v něm pořadí. Tady jiná cesta. Když kus slova nese písmeno, jsou slova se stejným kusem homofony, a když se sloučí, vazba na další slovo se nezmenší, ale zvětší, protože ji přestane ředit volba zbytku. Když kus nenese nic, sloučením se vazba jen ztrácí. Nula je pořád stejná (celá slova prohozená mezi místy se stejným prvním a posledním znakem uvnitř stránky), slovo se nahrazuje kusem až po ní. Měří se vazba 150 nejčastějších hodnot kusu na kus dalšího slova a její podíl na vazbě celých slov. Tři tvary (rám slova s počtem `e`, rám, koncovka s krajními znaky) a dvanáct kusů (začátek, jádro, koncovka, jejich dvojice, jádro bez `e`, počet `e`, vysoký znak, vysoký znak s počtem `e`, délka, druhý znak). Kontroly: tabulka slepá k tvaru (písmeno na slovo, tvary rozdané náhodně) a tabulka rozdaná přes ten kus (písmeno nese kus, celé slovo se losuje mezi slovy s tím kusem), bez nul, se čtvrtinou a s polovinou nulových slov. Předpověď před měřením: u nosiče podíl nad jedna, jinde pod jedna.
+Pracovní představa RemoteFox ([Hypotézy, Kdo to psal](HYPOTHESES_2026-10-29.md#considerations-outside-measurement)): hloupá rozvláčná šifra, kde zprávu nese malý kus slova a zbytek si písař volí. Dosavadní testy četly proud jedné části slova a hledaly v něm pořadí. Tady jiná cesta. Když kus slova nese písmeno, jsou slova se stejným kusem homofony, a když se sloučí, vazba na další slovo se nezmenší, ale zvětší, protože ji přestane ředit volba zbytku. Když kus nenese nic, sloučením se vazba jen ztrácí. Nula je pořád stejná (celá slova prohozená mezi místy se stejným prvním a posledním znakem uvnitř stránky), slovo se nahrazuje kusem až po ní. Měří se vazba 150 nejčastějších hodnot kusu na kus dalšího slova a její podíl na vazbě celých slov. Tři tvary (rám slova s počtem `e`, rám, koncovka s krajními znaky) a dvanáct kusů (začátek, jádro, koncovka, jejich dvojice, jádro bez `e`, počet `e`, vysoký znak, vysoký znak s počtem `e`, délka, druhý znak). Kontroly: tabulka slepá k tvaru (písmeno na slovo, tvary rozdané náhodně) a tabulka rozdaná přes ten kus (písmeno nese kus, celé slovo se losuje mezi slovy s tím kusem), bez nul, se čtvrtinou a s polovinou nulových slov. Předpověď před měřením: u nosiče podíl nad jedna, jinde pod jedna.
 
 **Výsledek:** **slabé až po dopočtu, který si vyžádala recenze. U rukou 2 a 3 se žádný z dvanácti rozhodnutelných kusů a tvarů nechová jako nosič, který má nejvýš čtvrtinu nulových slov. S polovinou nul a v řádcích ruky 1 pokus nerozhodne; nejtěsnější je právě ten nosič, který dává největší smysl, slovo bez začátku.**
 
@@ -2691,7 +2691,7 @@ Obliba koncovek a začátků jader přelosovaná po 1100 slovech, průběžná t
 **Soubory:** `scripts/gen_d.py`, FAKTA L
 
 ### Návod pro písaře z výslovných pravidel
-[Postup bez obsahu](HYPOTHESES.md#procedure-without-readable-content) jako pravidla a tabulky o desítkách položek; i na [A](MANUSCRIPT.md#two-forms-of-the-text-a-and-b).
+[Postup bez obsahu](HYPOTHESES_2026-10-29.md#procedure-without-readable-content) jako pravidla a tabulky o desítkách položek; i na [A](MANUSCRIPT.md#two-forms-of-the-text-a-and-b).
 
 **Výsledek:** **slabé** jako důkaz. 19–21 z 21, ale z větší části kruh: tabulky jsou spočítané na měřeném textu (pytel slov B 13, tabulky bez voleb 15). Na A 13 z 21.
 
@@ -3205,7 +3205,7 @@ Rozbor agenta-historika: Lullovy kruhy, Giovanni Fontana, paměťová slova, kni
 ### Úvahy z první noci bez měření
 [Podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii) (pergamen je starší); „nesmysl nikdo nekoupí“; šifra podle tabulky by nebyla plynulá.
 
-**Výsledek:** **otevřené.** Datování je vnější fakt. Úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTHESES.md#procedure-without-readable-content) je dnes jedna z možností ve hře.
+**Výsledek:** **otevřené.** Datování je vnější fakt. Úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTHESES_2026-10-29.md#procedure-without-readable-content) je dnes jedna z možností ve hře.
 
 **Soubory:** `docs/log.md`, `HYPOTHESES.md`
 

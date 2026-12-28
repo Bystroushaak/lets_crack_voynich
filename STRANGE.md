@@ -69,7 +69,7 @@ The reading of signs today is the wheel alphabet ([signs that are not there: whe
 
 ## The human side
 
-RemoteFox's objections from the debate of 3 and 4 Oct. They are not measurements, but every explanation must satisfy them. They follow from the [considerations outside measurement](HYPOTHESES.md#considerations-outside-measurement) and from the section [Execution](docs/archiv/SIFRA_2026-10-13.md#provedeni).
+RemoteFox's objections from the debate of 3 and 4 Oct. They are not measurements, but every explanation must satisfy them. They follow from the [considerations outside measurement](docs/archiv/HYPOTHESES_2026-10-29.md#considerations-outside-measurement) and from the section [Execution](docs/archiv/SIFRA_2026-10-13.md#provedeni).
 
 - **Rules for a few pages.** A description of the word shape, the seam, the line and the sheet takes several pages. In the fifteenth century even the constitution of a state did not have that many rules. Who would invent them and why?
 - **Five people kept them.** You cannot teach five scribes an invented language so that they do not err. And a scribe who copies a table in which he sees no sense errs more, not less.

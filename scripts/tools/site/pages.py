@@ -272,15 +272,33 @@ def build_menu(documents: list[Document], created: dict[str, datetime]) -> list[
         if folder.path in config.NEWEST_FIRST_FOLDERS:
             folder.documents.sort(key=lambda document: created[document.source], reverse=True)
             folder.documents.sort(key=lambda document: document.source not in config.FOLDER_LEADS)
-    for document in placed:
-        path, previous = config.MENU_PLACEMENTS[document.source]
-        neighbours = folders[path].documents
-        neighbours.insert([neighbour.source for neighbour in neighbours].index(previous) + 1, document)
+    place_documents(folders, placed)
     roots.sort(key=folder_rank)
     for root in roots:
         collect_outs(root)
 
     return roots
+
+
+def place_documents(folders: dict[str, MenuFolder], placed: list[Document]) -> None:
+    """
+    Put every document of `MENU_PLACEMENTS` right after its neighbour, which may itself be a placed document.
+    """
+    pending = list(placed)
+    while pending:
+        waiting = []
+        for document in pending:
+            path, previous = config.MENU_PLACEMENTS[document.source]
+            neighbours = folders[path].documents
+            sources = [neighbour.source for neighbour in neighbours]
+            if previous in sources:
+                neighbours.insert(sources.index(previous) + 1, document)
+            else:
+                waiting.append(document)
+        if len(waiting) == len(pending):
+            names = ", ".join(document.source for document in waiting)
+            raise ValueError(f"menu placement after a document that is not in the folder: {names}")
+        pending = waiting
 
 
 def titled_ancestors(path: str) -> list[str]:

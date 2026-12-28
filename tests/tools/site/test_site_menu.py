@@ -166,3 +166,13 @@ def test_placed_document_shows_in_another_folder_after_its_neighbour(
     assert navigation.count(">FACTS<") == 1
     assert navigation.count(">STATUS<") == 1
     assert 'href="site/d/docs/FACTS.html"' in navigation
+
+
+def test_document_placed_after_a_placed_document(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(config, "MENU_PLACEMENTS", {"docs/z.md": (".", "docs/y.md"), "docs/y.md": (".", "INTRO.md")})
+    for name in ("docs/y.md", "docs/z.md"):
+        (project / name).write_text(f"# {name}\n", encoding="utf-8")
+    cli.build(jobs=1)
+
+    navigation = navigation_of(project, "index.html")
+    assert navigation.index(">INTRO<") < navigation.index(">y<") < navigation.index(">z<")
