@@ -48,8 +48,8 @@ A46		A	How many measures distinguish the manuscript from a text without words, b
 A47	▽	A	Word boundaries found from the text alone: the scribe's spaces are not chopping into equal pieces, but spaces in words drawn sign by sign are found just as well	2026-10-05_found_spaces
 A48	⚠	A	The difference between languages A and B is not the difference between chopped and continuous text	
 A49		A	Bucket corpus	2026-10-06_word_bits
-B1	✔	B	`k/t`, `p/f`, `ckh/cth`, `ch/sh` are interchangeable	
-B2	✔	B	The choice between them is not predicted by anything	
+B1	✔	B	`k`/`t`, `p`/`f`, `ckh`/`cth`, `ch`/`sh` stand in nearly the same surroundings	
+B2	✔	B	No single feature of the word, its neighbours, the line or the page predicts the choice between `k` and `t` by more than a few percent	
 B3	✔	B	It is not a dice roll: the hand has inertia	
 B4	✔	B	The number of strokes of `i` (`ain/aiin`) is a scribe's habit (only for hand 1; for hands 2 and 3 it goes with the sheet, see P29)	
 B5	✔	B	The count of `e` and the choice of `a/o` in the ending are NOT free	

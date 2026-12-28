@@ -57,7 +57,7 @@ abeceda_na_bunky	bezi	The plaintext alphabet is smaller than 19 letters, as many
 cesta_niti	zkouseno	A word is one path along the wheel: along the outer ring from the start of an item to the thread, a jump down, along the inner ring from the thread to the end of the item; the thread is the place …	I290, I296, I297, I349, I639, I628, I629, I630, I673, I674
 lab_pointer_direction	nezkouseno	After every input the hand moves to the next pointer against the clock (1, 4, 3, 2, 1).	I583, I588, I689
 lab_piece_by_next_sign	nezkouseno	At pointer 3, input 1 the hand writes q before a piece in o, qo before a piece in k, otherwise qok: the length of the q-piece is chosen by the next sign.	I586, I588
-lab_gallows_inside_word_start	nezkouseno	At a word start with a gallows and a bench, also after o or qo, the gallows goes inside the bench or beside it by something carried from the word before.	I690
+lab_gallows_inside_word_start	nezkouseno	At a word start with a gallows and a bench, also after o or qo, the gallows goes inside the bench or beside it by something carried from the word before.	I330, I384, I690
 lab_line_end_am	nezkouseno	At the last word of a body line an a-family ending is realized as -am, or -om is attached to a whole -l or -r word; what triggers it is open.	I685, I686
 lab_detector_limits	zkouseno_blbe	The statistical walls of the lab bound what a hidden message can be: a ceiling of 3 to 4 bits per word and a detector set that tells a two-speed autokey from noise.	
 lab_carried_state_space	nezkouseno	Something is carried across the space that goes with the last sign of the word before the space, and a second disc of seventeen positions makes a half turn at fitted contacts.	I596, I598, I599, I603
@@ -82,7 +82,7 @@ sev_filtr_programu	zkouseno	The seam as a hard condition on programs of the whee
 kostra_p2v3_zarizeni	zkouseno	The skeleton, tier 2, the device `k2c23copy4wholernearest`, groups 2 to 4.	I144
 stateful_wheel_f66r	zkouseno	A wheel that turns while writing (77 rules per letter, 145 per word) composes from Latin letters the inscription above it on f66r.	I129
 hole_c_lavice	zkouseno	The bare `c` of the transcription is not `e`, it is a begun bench around a gallows.	I111
-k_neni_t	zkouseno	`k` and `t` are two letters (the choice goes along the line), not a free form.	I96, I106, I650, I680
+k_neni_t	zkouseno	`k` and `t` are two letters (the choice goes along the line), not a free form.	I96, I106, I650, I680, B1, B2
 astra_four_pointers_17_inputs	zkouseno	The hand copies the piece under the current one of four pointers and the input is a place of the row of seventeen: a frame of four pointers x 17 inputs.	I581, I582, I583, I584, I585, I586, I588, I603, I689
 astra_state_across_space	zkouseno	A state is carried across the space between two words: the hand holds the last pointer, a second disc follows the input turns, or a half-turn is made at fitted contacts.	I588, I590, I591, I592, I593, I594, I595, I598, I599, I603
 astra_fitted_on_one_line	zkouseno	A reader fitted to one q passage (f108v.40, qokeedy three times) writes it; the test is whether the fitted table transfers to other lines.	I584, I585, I586, I594, I597, I601
@@ -126,6 +126,6 @@ stred_mapa_skoku	zkouseno	An inscription of the center of the wheel written by a
 soused_pootocene_kolo	zkouseno	Similar neighbors in a line (`okar otar`, `otedy qokedy`) are the same piece of plaintext under a wheel turned by a fixed step; the substitution `t`↔`k` = a step of 4 along the row.	I249, I304, I334, I647, I648
 rym_stridani_prstencu	nezkouseno	The rhyme of neighbors (`otar okar`, a piece `o`+`t`/`k`+X) is made by a fixed step with switching a ring: the substitution `t`↔`k` is the same angle of the wheel read from another ring.	I249, I213, I304, I632, I633
 obalka_inverze	nezkouseno	A token is the envelope of the plaintext made of pieces of the wheel; deciphering should go the other way around: first decompose the token into pieces that stand on the wheel (a bundle of …	I197, I198, I363, I364
-lavice_priznak	zkouseno	A bench with a gallows is a signal on a gallows, not a piece of the wheel: a sign taken from another circle (ring 2 in place of the usual), an unenciphered sign from the plaintext, a re-setting of …	I250, I251, I252, I323, I324, I333, I343, I541, I575, I576, I645
+lavice_priznak	zkouseno	A bench with a gallows is a signal on a gallows, not a piece of the wheel: a sign taken from another circle (ring 2 in place of the usual), an unenciphered sign from the plaintext, a re-setting of …	I250, I251, I252, I323, I324, I333, I343, I541, I575, I576, I645, I690
 odstavec_nastaveni	nezkouseno	The first sign of a paragraph is not a copy from the wheel, but a setting of the wheel for the paragraph; a supplement: a bench with a gallows is the same operation (move the beak to X) in the middle …	E5, I44, I252, I255, I631, I642
 prstence_pravidla	zkouseno	Rings 1 and 3 are rewriting rules and the text on them is a manual of how to use them; neighboring separate signs of ring 1 (`o d`, `l m`, `a r` …) are pairs X → Y; the only `q` of the wheel …	I160, I253, I254, I649, I650
