@@ -1,23 +1,23 @@
 # I519. Local input constraints survive arbitrary offsets, adjacent pairs do not exceed shuffles (exploratory, post hoc after I518)
 
 ```toml
-datum = 2026-12-15
-jmeno = "laws"
-rodina = "astra"
-co = "Four-character input constraints and their adjacency"
-otazka = "Do consecutive forced starts cluster more than expected under group shuffles?"
-mira = "Count adjacent singleton starts over 31,058 possible pairs"
-nula = "999 within-stretch group shuffles"
-kontrola = "All 136 states, matched deal, uniform and biased input panels"
-skript = "data/results/2026-12-15_laws/application.py"
-verdikt = "partly"
-vysledek = "2,627 trigger types imply only +4, +11 or +12. The manuscript has 15 adjacent pairs versus 15.85 shuffled, p = .824."
-fakta = ["I519"]
-skripty = ["data/results/2026-12-15_laws/application.py", "data/results/2026-12-15_laws/laws.py", "data/results/2026-12-15_laws/plant.py"]
+date = 2026-12-15
+name = "laws"
+family = "astra"
+what = "Four-character input constraints and their adjacency"
+question = "Do consecutive forced starts cluster more than expected under group shuffles?"
+measure = "Count adjacent singleton starts over 31,058 possible pairs"
+null = "999 within-stretch group shuffles"
+control = "All 136 states, matched deal, uniform and biased input panels"
+script = "data/results/2026-12-15_laws/application.py"
+verdict = "partly"
+result = "2,627 trigger types imply only +4, +11 or +12. The manuscript has 15 adjacent pairs versus 15.85 shuffled, p = .824."
+facts = ["I519"]
+scripts = ["data/results/2026-12-15_laws/application.py", "data/results/2026-12-15_laws/laws.py", "data/results/2026-12-15_laws/plant.py"]
 commit = "1de7db5f"
-soubory = ["application_run.txt", "hits.tsv", "laws.tsv", "laws_run.txt", "plant_run.txt", "simulations.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["application_run.txt", "hits.tsv", "laws.tsv", "laws_run.txt", "plant_run.txt", "simulations.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) fixed at a4a871b0. The examples on f31v and f87r in [I518](../2026-12-15_ligature/README.md) motivated the search. Table implications and corpus counts answer different questions.

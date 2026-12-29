@@ -1,22 +1,22 @@
 # line-end-close-to-m: `-am` belongs to the family `a`, `-om` sticks to `-l/-r`, but the rewrite is not 1:1
 
 ```toml
-datum = "2026-12-28"
-jmeno = "lab_line_end_close_to_m"
-rodina = "astrolab_lab"
-co = "Cells line-end-deterministic-m-rewrite (added and excluded) and line-end-a-family-to-am (added as open): the closing -m at the end of a line, with reversible cards line-end-{ar,aiin,y}-to-am in wheel_vm.py."
-otazka = "Is the word-final -m at the end of a line a deterministic 1:1 rewrite of one fixed ending, and which family of endings does the stem Xam belong to?"
-mira = "Survival of the source endings at the end of a body line as a multiple of their inner frequency; cosine of the stems Xam to the families of endings on blind even leaves; share of stems before -om ending in -l/-r; paired check of the e fall (-edy/-ey -> -dy/-y)."
-nula = "Inner frequencies of the same endings inside lines; p out of 1000 for the stem before -om; ZL and IT in agreement."
-kontrola = "Reversible cards line-end-{ar,aiin,y}-to-am (RT 100/100 inside and at the edge); the calibrated plant (70 % rewrite of one ending to -am) reliably identifies the true source (-ar 0.843, -aiin 0.936, -y 0.903 against 0.300 for the second place)."
-skript = "data/results/2026-12-28_lab_line_end_close_to_m/machine.py"
-verdikt = "partly"
-vysledek = "All 16 of 16 words ending in -m at the end of a line lie on the clean pages (f66r 2x, f85r1 14x, 0 inside); no 1:1 rewrite holds (all source endings survive at 41-69 % of their inner frequency, -m falls to a half at the end of a paragraph, 6.9-9.5 % against 19.1-22.4 %); the stems Xam belong to the family a (cosine 0.840 ZL / 0.820 IT against 0.227 / 0.208 for -y), and -om sticks to whole words ending in -l/-r (20/26 = 76.9 % in ZL, 25/37 = 67.6 % in IT, p=0/1000, against 28.7 % inside lines); the trigger that chooses -am is left open."
-fakta = []
-skripty = ["data/results/2026-12-28_lab_line_end_close_to_m/machine.py"]
-soubory = ["data/results/2026-12-28_lab_line_end_close_to_m/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-28"
+name = "lab_line_end_close_to_m"
+family = "astrolab_lab"
+what = "Cells line-end-deterministic-m-rewrite (added and excluded) and line-end-a-family-to-am (added as open): the closing -m at the end of a line, with reversible cards line-end-{ar,aiin,y}-to-am in wheel_vm.py."
+question = "Is the word-final -m at the end of a line a deterministic 1:1 rewrite of one fixed ending, and which family of endings does the stem Xam belong to?"
+measure = "Survival of the source endings at the end of a body line as a multiple of their inner frequency; cosine of the stems Xam to the families of endings on blind even leaves; share of stems before -om ending in -l/-r; paired check of the e fall (-edy/-ey -> -dy/-y)."
+null = "Inner frequencies of the same endings inside lines; p out of 1000 for the stem before -om; ZL and IT in agreement."
+control = "Reversible cards line-end-{ar,aiin,y}-to-am (RT 100/100 inside and at the edge); the calibrated plant (70 % rewrite of one ending to -am) reliably identifies the true source (-ar 0.843, -aiin 0.936, -y 0.903 against 0.300 for the second place)."
+script = "data/results/2026-12-28_lab_line_end_close_to_m/machine.py"
+verdict = "partly"
+result = "All 16 of 16 words ending in -m at the end of a line lie on the clean pages (f66r 2x, f85r1 14x, 0 inside); no 1:1 rewrite holds (all source endings survive at 41-69 % of their inner frequency, -m falls to a half at the end of a paragraph, 6.9-9.5 % against 19.1-22.4 %); the stems Xam belong to the family a (cosine 0.840 ZL / 0.820 IT against 0.227 / 0.208 for -y), and -om sticks to whole words ending in -l/-r (20/26 = 76.9 % in ZL, 25/37 = 67.6 % in IT, p=0/1000, against 28.7 % inside lines); the trigger that chooses -am is left open."
+facts = []
+scripts = ["data/results/2026-12-28_lab_line_end_close_to_m/machine.py"]
+files = ["data/results/2026-12-28_lab_line_end_close_to_m/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-28_line_end_close_to_m), author neon_astrolab, 28 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `wheel_vm.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-28_lab_line_end_close_to_m`.

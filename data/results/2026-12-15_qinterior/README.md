@@ -1,23 +1,23 @@
 # No extra advantage detected for interiors at fixed written boundaries (I531)
 
 ```toml
-datum = 2026-12-15
-jmeno = "qinterior"
-rodina = "astra"
-co = "Permute page words with identical length, raw edges, q offsets and segment edge flags."
-otazka = "Does the I530 before-q subset retain an advantage with every written edge pair fixed?"
-mira = "1234 losses per unrestricted hit on held-out B, low side."
-nula = "999 within-page permutations for each I529 stream."
-kontrola = "Enumerate possible decisions and compare a separate deliberately selected low-loss arrangement after scoring."
-skript = "data/results/2026-12-15_qinterior/interior.py"
-verdikt = "undecided"
-vysledek = "Held-out 8/191 (4.19%) against 4.61% shuffled, p = 0.322. Only 56 of 209 sites can switch loss status. Sensitivity to modest effects remains unresolved."
-fakta = ["I531"]
-skripty = ["data/results/2026-12-15_qinterior/interior.py", "data/results/2026-12-15_qinterior/positive.py"]
+date = 2026-12-15
+name = "qinterior"
+family = "astra"
+what = "Permute page words with identical length, raw edges, q offsets and segment edge flags."
+question = "Does the I530 before-q subset retain an advantage with every written edge pair fixed?"
+measure = "1234 losses per unrestricted hit on held-out B, low side."
+null = "999 within-page permutations for each I529 stream."
+control = "Enumerate possible decisions and compare a separate deliberately selected low-loss arrangement after scoring."
+script = "data/results/2026-12-15_qinterior/interior.py"
+verdict = "undecided"
+result = "Held-out 8/191 (4.19%) against 4.61% shuffled, p = 0.322. Only 56 of 209 sites can switch loss status. Sensitivity to modest effects remains unresolved."
+facts = ["I531"]
+scripts = ["data/results/2026-12-15_qinterior/interior.py", "data/results/2026-12-15_qinterior/positive.py"]
 commit = "a88c6fb6"
-soubory = ["draws.tsv", "interior_run.txt", "positive_run.txt", "scores.tsv", "selected.tsv", "sites.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["draws.tsv", "interior_run.txt", "positive_run.txt", "scores.tsv", "selected.tsv", "sites.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **With the written edges of words fixed, the test detects no additional advantage for the manuscript's arrangement of interiors.** On the 41 pages held out of the G9 fit, 1234 loses 8 of 191 readable windows (4.19%). The constrained shuffle mean is 4.61% (p = 0.322). Equal raw EVA edges can have different wheel units. The sensitivity to modest effects remains unresolved.

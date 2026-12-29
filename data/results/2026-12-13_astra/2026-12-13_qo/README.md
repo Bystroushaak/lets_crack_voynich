@@ -1,23 +1,23 @@
 # Does adding qo preserve the input?
 
 ```toml
-jmeno = "astra_qo"
-datum = 2026-12-13
-rodina = "astra"
-co = "Pairs with and without `qo`"
-otazka = "Can the two spellings share one input on the measured wheel?"
-mira = "Count types with a common input, start or end."
-nula = "No random null for this feasibility search."
-kontrola = "Compare both fixed tie preferences and replay the movements."
-skript = "data/results/2026-12-13_astra/2026-12-13_qo/qo.py"
-skripty = ["data/results/2026-12-13_astra/2026-12-13_qo/qo.py"]
+name = "astra_qo"
+date = 2026-12-13
+family = "astra"
+what = "Pairs with and without `qo`"
+question = "Can the two spellings share one input on the measured wheel?"
+measure = "Count types with a common input, start or end."
+null = "No random null for this feasibility search."
+control = "Compare both fixed tie preferences and replay the movements."
+script = "data/results/2026-12-13_astra/2026-12-13_qo/qo.py"
+scripts = ["data/results/2026-12-13_astra/2026-12-13_qo/qo.py"]
 commit = "4c20cf3b"
-verdikt = "description"
-vysledek = "64 of 420 pairs admit a common input with either ring allowed on ties."
-fakta = ["I450"]
-soubory = ["qo_run.txt", "precision_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "description"
+result = "64 of 420 pairs admit a common input with either ring allowed on ties."
+facts = ["I450"]
+files = ["qo_run.txt", "precision_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result**  64 of 420 pairs admit a common input with either ring allowed on ties.

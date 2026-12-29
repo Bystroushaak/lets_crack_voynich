@@ -1,25 +1,25 @@
 # 2026-10-26 minim_agreement
 
 ```toml
-jmeno = "minim_agreement"
-datum = 2026-10-26
+name = "minim_agreement"
+date = 2026-10-26
 datum_zdroj = "git: commit 863bcd56, which added the oldest file"
-rodina = ""
-co = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page?"
-otazka = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page? Word by word on f49v and f66r."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/analysis/stranka/minim_agreement.py"
-skripty = ["scripts/analysis/stranka/minim_agreement.py"]
+family = ""
+what = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page?"
+question = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page? Word by word on f49v and f66r."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/analysis/stranka/minim_agreement.py"
+scripts = ["scripts/analysis/stranka/minim_agreement.py"]
 commit = "863bcd56"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["minim_agreement_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["minim_agreement_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does ZL count the minims (the i strokes) as RemoteFox reads them from the page?

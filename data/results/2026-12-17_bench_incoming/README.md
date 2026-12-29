@@ -1,23 +1,23 @@
 # I544 follow-up: which local passes depend on the preceding group?
 
 ```toml
-datum = 2026-12-17
-jmeno = "bench_incoming"
-rodina = ""
-co = "Separate cross-group pointer dependence from the within-group mark rule in I544."
-otazka = "Does the preceding tail improve compatibility on this panel?"
-mira = "Local acceptances, uninterrupted segments and legal starts on sensitive boundaries."
-nula = "Shuffle tails within page face, position quartile and predecessor piece count."
-kontrola = "Reconstruct all I544 rows from the printed bands for both update rules."
-skript = "data/results/2026-12-17_bench_incoming/replay.py"
-verdikt = "undecided"
-vysledek = "Starting every group at home passes 98 segments instead of 84. Real tails have no consistent advantage."
-fakta = []
-skripty = ["data/results/2026-12-17_bench_incoming/replay.py"]
+date = 2026-12-17
+name = "bench_incoming"
+family = ""
+what = "Separate cross-group pointer dependence from the within-group mark rule in I544."
+question = "Does the preceding tail improve compatibility on this panel?"
+measure = "Local acceptances, uninterrupted segments and legal starts on sensitive boundaries."
+null = "Shuffle tails within page face, position quartile and predecessor piece count."
+control = "Reconstruct all I544 rows from the printed bands for both update rules."
+script = "data/results/2026-12-17_bench_incoming/replay.py"
+verdict = "undecided"
+result = "Starting every group at home passes 98 segments instead of 84. Real tails have no consistent advantage."
+facts = []
+scripts = ["data/results/2026-12-17_bench_incoming/replay.py"]
 commit = "74592823"
-soubory = ["replay.py"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+files = ["replay.py"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 In [I544](../2026-12-16_benchreader/README.md), RESET returns home **after a bench**.

@@ -1,22 +1,22 @@
 # M88 (Wave 4 — Family H7, `tasks/22`): Microscopy of Rosettes (`fRos`) & Circular Texts (`Zodiac`, `Astro`, `f57v`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m88_rosettes_and_circular_texts"
-rodina = "astrolab_lab"
-co = "Morphology, seam and a cyclic ring-closure test (w_{L-1} -> w_0, 74 ZL / 64 IT rings with len >= 5, 200 permutations) on the circular rings (Zodiac f70-73, Astro f67-69, rosettes, f57v), radials, prose blocks and labels parsed directly from ZL3b-n.txt and IT2a-n.txt."
-otazka = "Are the circular rings closed loops or open lines bent into circles, do they follow the prose P+M+E skeleton and seam, and does the within-line k->t clock run along them?"
-mira = "E->P excess ex with p out of 60, SH->q- in pp, AA / ABA%, and for the closure test the interior vs wrap-around LLR, the q- share of w_0, the -m share of w_{L-1} and the k->t clock H1->H2."
-nula = "60x permutations for the E->P seam and 200x for the ring-closure test."
-kontrola = "Passed as the author writes it: PLANT_CLOSED_RING gives ex +0.161 (p = 6/200) with 0.0% -m at w_{L-1}, and PLANT_OPEN_LINE gives w_0 q- 0.0% and w_{L-1} -m 33.8%."
-skript = "data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/machine.py"
-verdikt = "partly"
-vysledek = "ZL / IT rings give wrap-around ex = -0.056 / -0.046 (p = 175 / 165 of 200), w_0 q- 0.0% (0/74, 0/64) and w_{L-1} -m 6.8 / 6.2% against 1.7 / 1.6% in the interior, with SH->q- of only +1.2 / +0.9 pp on rings against +13.1 / +11.6 pp on radials."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m88_rosettes_and_circular_texts"
+family = "astrolab_lab"
+what = "Morphology, seam and a cyclic ring-closure test (w_{L-1} -> w_0, 74 ZL / 64 IT rings with len >= 5, 200 permutations) on the circular rings (Zodiac f70-73, Astro f67-69, rosettes, f57v), radials, prose blocks and labels parsed directly from ZL3b-n.txt and IT2a-n.txt."
+question = "Are the circular rings closed loops or open lines bent into circles, do they follow the prose P+M+E skeleton and seam, and does the within-line k->t clock run along them?"
+measure = "E->P excess ex with p out of 60, SH->q- in pp, AA / ABA%, and for the closure test the interior vs wrap-around LLR, the q- share of w_0, the -m share of w_{L-1} and the k->t clock H1->H2."
+null = "60x permutations for the E->P seam and 200x for the ring-closure test."
+control = "Passed as the author writes it: PLANT_CLOSED_RING gives ex +0.161 (p = 6/200) with 0.0% -m at w_{L-1}, and PLANT_OPEN_LINE gives w_0 q- 0.0% and w_{L-1} -m 33.8%."
+script = "data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/machine.py"
+verdict = "partly"
+result = "ZL / IT rings give wrap-around ex = -0.056 / -0.046 (p = 175 / 165 of 200), w_0 q- 0.0% (0/74, 0/64) and w_{L-1} -m 6.8 / 6.2% against 1.7 / 1.6% in the interior, with SH->q- of only +1.2 / +0.9 pp on rings against +13.1 / +11.6 pp on radials."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/machine.py"]
+files = ["data/results/2026-12-25_lab_m88_rosettes_and_circular_texts/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m88_rosettes_and_circular_texts, lab code M88), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

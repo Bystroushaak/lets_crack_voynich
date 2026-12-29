@@ -1,21 +1,21 @@
 # 2026-11-24 e_placeholder
 
 ```toml
-jmeno = "e_placeholder"
-datum = 2026-11-24
-co = "S8 (heretic K3): a run of `e` as a placeholder for signs of the row that the text does not write (`v x 169v 170 171 172`, with the reading `c` also place 16); `kee` = `k`, `x`, `v`. Limit of a run before and after each written sign of the row = number of unwritten neighbours in the row, against all rearrangements of the row with the same number of written and unwritten places"
-otazka = "Is a run of `e` at a written sign of the row at most as long as that sign has unwritten neighbours in the f57v row, and does the f57v row stand better in this than rearranged rows?"
-mira = "V = share of runs of `e` (occurrences) longer than the limit; limit of a run between X and Y = limit after X + limit before Y (axis: the larger of them); a run without a written sign of the row beside it is not counted. Orientation (axis): left (both sides take left neighbours, the heretic's reading), right, mirror, cross. Place 16 (axis): e (written), c (unwritten), e+self (e written and one `e` of the run is the sign itself, limit + 1). Reading (axis): canon, ee (`ch` = `ee`, bench `cXh` = `X ee`)."
-nula = "5,000 rearrangements of the 17 places of the row on a circle per line (the same number of written and unwritten places); p = rank of the f57v row; p corrected = best of four orientations against the best of four in each draw"
-kontrola = "registration box.control beforehand (sha c0867ff3…, 04:38:51Z), rule p <= 0.01 for the canon, 16=e, left, sum; plant: words of ZL A / B, each run cut to the limit of a SECRET random row (cutting to 0 deletes the run): p <= 0.01 in 9 of 10; negatives: unplanted text 0 of 10, runs moved to random gaps of the same word 0 of 10; passed. The first registration (377178ba) failed on the negative `garbled` (2 of 10), which shuffled only lengths and left where the runs stand; listing in the file v1"
-skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), description of the breaks e_breaks.py"
+name = "e_placeholder"
+date = 2026-11-24
+what = "S8 (heretic K3): a run of `e` as a placeholder for signs of the row that the text does not write (`v x 169v 170 171 172`, with the reading `c` also place 16); `kee` = `k`, `x`, `v`. Limit of a run before and after each written sign of the row = number of unwritten neighbours in the row, against all rearrangements of the row with the same number of written and unwritten places"
+question = "Is a run of `e` at a written sign of the row at most as long as that sign has unwritten neighbours in the f57v row, and does the f57v row stand better in this than rearranged rows?"
+measure = "V = share of runs of `e` (occurrences) longer than the limit; limit of a run between X and Y = limit after X + limit before Y (axis: the larger of them); a run without a written sign of the row beside it is not counted. Orientation (axis): left (both sides take left neighbours, the heretic's reading), right, mirror, cross. Place 16 (axis): e (written), c (unwritten), e+self (e written and one `e` of the run is the sign itself, limit + 1). Reading (axis): canon, ee (`ch` = `ee`, bench `cXh` = `X ee`)."
+null = "5,000 rearrangements of the 17 places of the row on a circle per line (the same number of written and unwritten places); p = rank of the f57v row; p corrected = best of four orientations against the best of four in each draw"
+control = "registration box.control beforehand (sha c0867ff3…, 04:38:51Z), rule p <= 0.01 for the canon, 16=e, left, sum; plant: words of ZL A / B, each run cut to the limit of a SECRET random row (cutting to 0 deletes the run): p <= 0.01 in 9 of 10; negatives: unplanted text 0 of 10, runs moved to random gaps of the same word 0 of 10; passed. The first registration (377178ba) failed on the negative `garbled` (2 of 10), which shuffled only lengths and left where the runs stand; listing in the file v1"
+script = "workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), description of the breaks e_breaks.py"
 commit = "see git log"
-verdikt = "partly: in language A it holds against the null (p 0.0016, corrected 0.004), in B and on its pages weak (p 0.10 and 0.044); the direct prediction V = 0 does not hold anywhere (A 0.10, B 0.35); in B it breaks on `ch`/`sh` + `e` + `d`"
-vysledek = "canon, 16=e, left, sum: V his pages / A / B 0.288 / 0.104 / 0.346, null 0.604 / 0.623 / 0.626, p 0.044 / 0.0016 / 0.099 (f57v row 8th of 5,000 in A), corrected p 0.107 / 0.004 / 0.248; hands 1 / 2 / 3: p 0.002 / 0.19 / 0.047; 16=c: V 0.270 / 0.072 / 0.327, p 0.068 / 0.0004 / 0.140; reading ee: V 0.531 / 0.431 / 0.498 (16=e), 0.367 / 0.197 / 0.443 (16=c)"
-fakta = ["I380"]
-soubory = ["e_placeholder_run.txt", "e_placeholder_v1_run.txt", "e_breaks_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
+verdict = "partly: in language A it holds against the null (p 0.0016, corrected 0.004), in B and on its pages weak (p 0.10 and 0.044); the direct prediction V = 0 does not hold anywhere (A 0.10, B 0.35); in B it breaks on `ch`/`sh` + `e` + `d`"
+result = "canon, 16=e, left, sum: V his pages / A / B 0.288 / 0.104 / 0.346, null 0.604 / 0.623 / 0.626, p 0.044 / 0.0016 / 0.099 (f57v row 8th of 5,000 in A), corrected p 0.107 / 0.004 / 0.248; hands 1 / 2 / 3: p 0.002 / 0.19 / 0.047; 16=c: V 0.270 / 0.072 / 0.327, p 0.068 / 0.0004 / 0.140; reading ee: V 0.531 / 0.431 / 0.498 (16=e), 0.367 / 0.197 / 0.443 (16=c)"
+facts = ["I380"]
+files = ["e_placeholder_run.txt", "e_placeholder_v1_run.txt", "e_breaks_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
 ```
 
 **Question.** The wheel agent (`odstup.md`, S8) at his instruction on 24 Nov 2026 (wheel agent's chat): "don't go in just one direction, make sure they all get tried"; his sentence on it the same day: "the signs that are there and that the book does not write are very interesting; an input alphabet that is erased from the text of the book and is never taken" and "e/c on the wheel is maybe something completely different". The hypothesis is the heretic's (the reader agent's), voiced only after looking at the text, without a null.

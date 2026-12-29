@@ -1,21 +1,21 @@
 # 2026-12-07 anchor_shift_reader
 
 ```toml
-jmeno = "anchor_shift_reader"
-datum = 2026-12-07
-co = "Anchor and shift reader: every word carries one letter, the stem N4 says the place on the row of seventeen, the edit the shift from it, letter = alphabet[(pos(stem) + delta(edit)) mod 17]; no word is discarded. The anchor is free (the place searched for each stem) or given by the row of ring 2 of the f57v wheel"
-otazka = "Can a continuous section of one hand be read as a language when a word carries a letter at the place (pos(stem) + delta(edit)) mod 17 and the order of the alphabet on the row is unknown?"
-mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own `order` and the share of unread words"
-nula = "same code, 20 draws each, every draw with its own key search and its own solver run: `line` (words within a line in a new order, the edge ones in place), `adjust` (edits dealt among words of the same stem on a page), for the anchor from the wheel in addition `r2_order` (the 17 places of the row in random order before the sum); `all` (the whole text shuffled) only alongside"
-kontrola = "strength probe and gate with planted text before the manuscript: Latin written by the same rule to the shape of the manuscript. Anchor from the wheel: the plant read on 12, 6 and 3 pages (59 of 60 cells), on f57r + f66r not. Free anchor: C above all draws in 16 of 16 cells on 12 pages, E only in some; both hands pass only on the axis `sum near`"
-skript = "workbench/b0/2026-12-07_kotva/anchor_run.py (shared anchor_common.py; demo anchor_show.py, ceiling anchor_ceiling.py, pieces for the pool anchor_pool.py); component scripts/box/battery/additive_key.py"
+name = "anchor_shift_reader"
+date = 2026-12-07
+what = "Anchor and shift reader: every word carries one letter, the stem N4 says the place on the row of seventeen, the edit the shift from it, letter = alphabet[(pos(stem) + delta(edit)) mod 17]; no word is discarded. The anchor is free (the place searched for each stem) or given by the row of ring 2 of the f57v wheel"
+question = "Can a continuous section of one hand be read as a language when a word carries a letter at the place (pos(stem) + delta(edit)) mod 17 and the order of the alphabet on the row is unknown?"
+measure = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own `order` and the share of unread words"
+null = "same code, 20 draws each, every draw with its own key search and its own solver run: `line` (words within a line in a new order, the edge ones in place), `adjust` (edits dealt among words of the same stem on a page), for the anchor from the wheel in addition `r2_order` (the 17 places of the row in random order before the sum); `all` (the whole text shuffled) only alongside"
+control = "strength probe and gate with planted text before the manuscript: Latin written by the same rule to the shape of the manuscript. Anchor from the wheel: the plant read on 12, 6 and 3 pages (59 of 60 cells), on f57r + f66r not. Free anchor: C above all draws in 16 of 16 cells on 12 pages, E only in some; both hands pass only on the axis `sum near`"
+script = "workbench/b0/2026-12-07_kotva/anchor_run.py (shared anchor_common.py; demo anchor_show.py, ceiling anchor_ceiling.py, pieces for the pool anchor_pool.py); component scripts/box/battery/additive_key.py"
 commit = "see git log"
-verdikt = "no (12, 6 and 3 pages of hand 2 and hand 3; anchor from the wheel in three rules and a free anchor on the axis `sum near`; Latin, on a narrower selection Italian, Occitan, Middle High German): none of the 31 views that the gate recognised reads. f57r + f66r undecided (the gate failed there), a side rule does not stand there"
-vysledek = "manuscript: C above all 20 draws of all nulls in 0 of 80 cells, C and E in 0 of 80; not even the weaker reading (C only) stands in any of 41 views. Plants of the anchor from the wheel have C −3.15 to −3.92 and E 0.52 to 0.82, the manuscript C −4.14 to −5.05 and E 0.21 to 0.57, in the middle of its nulls"
-fakta = ["I422"]
-soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "ceiling_run.txt", "show_hand2_sum_near_tall_run.txt", "show_f66r_sum_near_tall_run.txt", "plant_sum_doubled_e.jsonl"]
-data_v_gitu = true
-vyplneno = "builder (branch kotva_1207), 7 Dec 2026"
+verdict = "no (12, 6 and 3 pages of hand 2 and hand 3; anchor from the wheel in three rules and a free anchor on the axis `sum near`; Latin, on a narrower selection Italian, Occitan, Middle High German): none of the 31 views that the gate recognised reads. f57r + f66r undecided (the gate failed there), a side rule does not stand there"
+result = "manuscript: C above all 20 draws of all nulls in 0 of 80 cells, C and E in 0 of 80; not even the weaker reading (C only) stands in any of 41 views. Plants of the anchor from the wheel have C −3.15 to −3.92 and E 0.52 to 0.82, the manuscript C −4.14 to −5.05 and E 0.21 to 0.57, in the middle of its nulls"
+facts = ["I422"]
+files = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "ceiling_run.txt", "show_hand2_sum_near_tall_run.txt", "show_f66r_sum_near_tall_run.txt", "plant_sum_doubled_e.jsonl"]
+data_in_git = true
+filled = "builder (branch kotva_1207), 7 Dec 2026"
 ```
 
 **Where the assignment came from.** A hypothesis of the outer reader; RemoteFox gave the go-ahead to try it on 7 Dec, it is not his sentence. It follows `2026-12-05_homofon_reader` (I419): there every pair (stem, edit) had a free letter and 41 to 59% of the words were discarded. The additive key is its special case with few parameters, so it reads every word whose stem and edit occurred in training. Before the registration, at the suggestion of the outer reader, there were added a fixed anchor from the wheel, the null `r2_order`, clean components of the sum and a side rule for f57r + f66r.

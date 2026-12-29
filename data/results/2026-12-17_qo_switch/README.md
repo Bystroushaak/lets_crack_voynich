@@ -1,23 +1,23 @@
 # Should some letters ignore the qo override? (I568)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "qo_switch"
-rodina = "astra"
-co = "Allow each of 17 inner contacts to ignore the outer qo rule and solve all switch settings exactly."
-otazka = "Does suppressing the override fix the home-19 qokeedy failure on other manuscript spellings too?"
-mira = "Held sites after selecting key, home and switch settings on the remaining folios. Compare the change with the all-on rule."
-nula = "999 common permutations of input residues with the entire key, home and switch selection repeated."
-kontrola = "Full independent mask scans, unmodified I567 baseline, VM2 replay, unseen types, exclusion of six selected spellings and separate one-sided rules."
-skript = "data/results/2026-12-17_qo_switch/qo_masks.py"
-verdikt = "open"
-vysledek = "At home 19 the selected exceptions rescue qokeedy but leave 165/379 other held sites, exactly the baseline count. With all odd homes available the held score moves from 256 to 252 of 448."
-fakta = ["I568"]
+date = "2026-12-17"
+name = "qo_switch"
+family = "astra"
+what = "Allow each of 17 inner contacts to ignore the outer qo rule and solve all switch settings exactly."
+question = "Does suppressing the override fix the home-19 qokeedy failure on other manuscript spellings too?"
+measure = "Held sites after selecting key, home and switch settings on the remaining folios. Compare the change with the all-on rule."
+null = "999 common permutations of input residues with the entire key, home and switch selection repeated."
+control = "Full independent mask scans, unmodified I567 baseline, VM2 replay, unseen types, exclusion of six selected spellings and separate one-sided rules."
+script = "data/results/2026-12-17_qo_switch/qo_masks.py"
+verdict = "open"
+result = "At home 19 the selected exceptions rescue qokeedy but leave 165/379 other held sites, exactly the baseline count. With all odd homes available the held score moves from 256 to 252 of 448."
+facts = ["I568"]
 commit = "d15d0e77"
-skripty = ["data/results/2026-12-17_qo_switch/qo_masks.py", "data/results/2026-12-17_qo_switch/qo_validate.py"]
-soubory = ["masks.txt", "plan.md", "qo_masks.c", "replayed.tsv", "sides.tsv", "switch_summary.tsv", "switches.tsv", "validate.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_qo_switch/qo_masks.py", "data/results/2026-12-17_qo_switch/qo_validate.py"]
+files = ["masks.txt", "plan.md", "qo_masks.c", "replayed.tsv", "sides.tsv", "switch_summary.tsv", "switches.tsv", "validate.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 With the [inner key](../2026-12-17_inner_key/README.md), every

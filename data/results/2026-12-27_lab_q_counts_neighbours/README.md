@@ -1,22 +1,22 @@
 # q_counts_neighbours: does `q` count the words around it?
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_q_counts_neighbours"
-rodina = "astrolab_lab"
-co = "Whether q on labels and short standalone units can be predicted from the two sides (start after a break, end of a paragraph) measured only in long prose paragraphs."
-otazka = "Does a word in o get q with a chance base x start factor x end factor, so that labels and standalone lines follow from prose?"
-mira = "Share of q among words beginning with o or qo against the base, at each place; expected against observed q on labels, the map and standalone lines."
-nula = "The base: same word after the same end of the word before, rare words by rare words of the same core and last sign, times a page factor; each word in one bin only."
-kontrola = "Text marked again by each of six rules (20x), factors measured again: for labels a product-written text fits the product in 75 to 80 %, nothing in 0 %; with as few marked labels as the manuscript 0 of 20; far from both sides the base expects 2213 q, there are 2221 (IT 2190 / 2198)."
-skript = "data/results/2026-12-27_lab_q_counts_neighbours/machine.py"
-verdikt = "partly"
-vysledek = "Last word of a paragraph and first word after a drawing lose q by half; labels have q on 3 of 79 words against 9.7 expected by the product (chance 0.008), standalone lines on 4 of 34 against 9.5 to 12.4 by all six rules."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_q_counts_neighbours/machine.py"]
-soubory = ["data/results/2026-12-27_lab_q_counts_neighbours/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_q_counts_neighbours"
+family = "astrolab_lab"
+what = "Whether q on labels and short standalone units can be predicted from the two sides (start after a break, end of a paragraph) measured only in long prose paragraphs."
+question = "Does a word in o get q with a chance base x start factor x end factor, so that labels and standalone lines follow from prose?"
+measure = "Share of q among words beginning with o or qo against the base, at each place; expected against observed q on labels, the map and standalone lines."
+null = "The base: same word after the same end of the word before, rare words by rare words of the same core and last sign, times a page factor; each word in one bin only."
+control = "Text marked again by each of six rules (20x), factors measured again: for labels a product-written text fits the product in 75 to 80 %, nothing in 0 %; with as few marked labels as the manuscript 0 of 20; far from both sides the base expects 2213 q, there are 2221 (IT 2190 / 2198)."
+script = "data/results/2026-12-27_lab_q_counts_neighbours/machine.py"
+verdict = "partly"
+result = "Last word of a paragraph and first word after a drawing lose q by half; labels have q on 3 of 79 words against 9.7 expected by the product (chance 0.008), standalone lines on 4 of 34 against 9.5 to 12.4 by all six rules."
+facts = []
+scripts = ["data/results/2026-12-27_lab_q_counts_neighbours/machine.py"]
+files = ["data/results/2026-12-27_lab_q_counts_neighbours/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_q_counts_neighbours), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

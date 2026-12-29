@@ -1,25 +1,25 @@
 # 2026-09-29 forward_results
 
 ```toml
-jmeno = "forward_results"
-datum = 2026-09-29
+name = "forward_results"
+date = 2026-09-29
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Generative test: 17 medieval ciphers and scripts"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/forward.py"
-skripty = ["scripts/forward.py"]
+family = ""
+what = "Generative test: 17 medieval ciphers and scripts"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/forward.py"
+scripts = ["scripts/forward.py"]
 commit = "3c3488a4"
-verdikt = "holds"
-vysledek = "holds (none fits). Closest is notation without vowels with final forms (0.21 against plain text 0.30); a direction, not proof (fingerprint from 12 features)."
+verdict = "holds"
+result = "holds (none fits). Closest is notation without vowels with final forms (0.21 against plain text 0.30); a direction, not proof (fingerprint from 12 features)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Generativní test: 17 středověkých šifer a písem"
-fakta = []
-soubory = ["forward_results.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["forward_results.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Generative test: 17 medieval ciphers and scripts

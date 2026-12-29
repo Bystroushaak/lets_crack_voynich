@@ -1,22 +1,22 @@
 # M100 (decipherment): Do short `-l/-r` pairs work as a switch, reset or filler of the cipher?
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m100_short_lr_cipher_switch"
-rodina = "astrolab_lab"
-co = "A test of three roles of short `-l/-r` pairs (mode switch, wheel reset, filler nulls) in clean prose of Currier B, with three 100 % RT Latin calibration plants."
-otazka = "Do short `-l/-r` pairs (`dar ol`, `ar al`, `dal dol`, `qol qol`) work as a switch of the ring/mode, as a reset of the wheel in the middle of a line, or as filler nulls hiding a Latin stream behind them?"
-mira = "`JumpL1` (mode switch), `W1_dep` / `BG_dep` (wheel reset), and the change of `MI_W`, `MI_M` and `STEP4` after deleting the `-l/-r` pairs (filler), in clean prose `P*` without circles, `ZL` + `IT`."
-nula = "`200x` paired control of the one-word `-l/-r`."
-kontrola = "3x 100 % RT Latin calibration: `PLANT_LR_SWITCH` (`JumpL1 +0.785 (0/200)`), `PLANT_LR_RESET` (`W1_dep +6.80 % (0/200)`, `BG_dep +0.79 % (0/200)`), `PLANT_LR_SPACER` (after deleting `-l/-r`: `MI_W +198.9 mb`, `MI_M +43.8 mb`, `STEP4 = 2394/5715`)."
-skript = "data/results/2026-12-25_lab_m100_short_lr_cipher_switch/machine.py"
-verdikt = "no"
-vysledek = "Short `-l/-r` pairs work neither as a ring/mode switch (`JumpL1 -0.004 / +0.009`, `102/200` and `94/200`), nor as a reset of the wheel in the middle of a line (`W1_dep -0.52/-0.55 %`), nor as filler nulls (deleting `9.5 %` of `-l/-r`: `dMI_W -12.3/-13.8`, `S4 0/14, 0/12`)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m100_short_lr_cipher_switch/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m100_short_lr_cipher_switch/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m100_short_lr_cipher_switch"
+family = "astrolab_lab"
+what = "A test of three roles of short `-l/-r` pairs (mode switch, wheel reset, filler nulls) in clean prose of Currier B, with three 100 % RT Latin calibration plants."
+question = "Do short `-l/-r` pairs (`dar ol`, `ar al`, `dal dol`, `qol qol`) work as a switch of the ring/mode, as a reset of the wheel in the middle of a line, or as filler nulls hiding a Latin stream behind them?"
+measure = "`JumpL1` (mode switch), `W1_dep` / `BG_dep` (wheel reset), and the change of `MI_W`, `MI_M` and `STEP4` after deleting the `-l/-r` pairs (filler), in clean prose `P*` without circles, `ZL` + `IT`."
+null = "`200x` paired control of the one-word `-l/-r`."
+control = "3x 100 % RT Latin calibration: `PLANT_LR_SWITCH` (`JumpL1 +0.785 (0/200)`), `PLANT_LR_RESET` (`W1_dep +6.80 % (0/200)`, `BG_dep +0.79 % (0/200)`), `PLANT_LR_SPACER` (after deleting `-l/-r`: `MI_W +198.9 mb`, `MI_M +43.8 mb`, `STEP4 = 2394/5715`)."
+script = "data/results/2026-12-25_lab_m100_short_lr_cipher_switch/machine.py"
+verdict = "no"
+result = "Short `-l/-r` pairs work neither as a ring/mode switch (`JumpL1 -0.004 / +0.009`, `102/200` and `94/200`), nor as a reset of the wheel in the middle of a line (`W1_dep -0.52/-0.55 %`), nor as filler nulls (deleting `9.5 %` of `-l/-r`: `dMI_W -12.3/-13.8`, `S4 0/14, 0/12`)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m100_short_lr_cipher_switch/machine.py"]
+files = ["data/results/2026-12-25_lab_m100_short_lr_cipher_switch/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m100_short_lr_cipher_switch), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

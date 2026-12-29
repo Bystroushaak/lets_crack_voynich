@@ -1,25 +1,25 @@
 # 2026-10-13 state_sudoku_fast_ee_position_ofr
 
 ```toml
-jmeno = "state_sudoku_fast_ee_position_ofr"
-datum = 2026-10-13
+name = "state_sudoku_fast_ee_position_ofr"
+date = 2026-10-13
 datum_zdroj = "git: commit 46641ed8, which added the oldest file"
-rodina = "state_sudoku_fast"
-co = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored w…"
-otazka = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored worse than one key)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/state_sudoku_fast.py"
-skripty = ["scripts/archive/state_sudoku_fast.py"]
+family = "state_sudoku_fast"
+what = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored w…"
+question = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored worse than one key)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/state_sudoku_fast.py"
+scripts = ["scripts/archive/state_sudoku_fast.py"]
 commit = "46641ed8"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["state_sudoku_fast_ee_position_ofr_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["state_sudoku_fast_ee_position_ofr_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored w…

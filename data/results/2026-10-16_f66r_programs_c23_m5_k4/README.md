@@ -1,25 +1,25 @@
 # 2026-10-16 f66r_programs_c23_m5_k4
 
 ```toml
-jmeno = "f66r_programs_c23_m5_k4"
-datum = 2026-10-16
+name = "f66r_programs_c23_m5_k4"
+date = 2026-10-16
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_programs_c23_m5_k4.jsonl"]
-data_v_gitu = false
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_programs_c23_m5_k4.jsonl"]
+data_in_git = false
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

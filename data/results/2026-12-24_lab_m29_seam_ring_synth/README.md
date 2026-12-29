@@ -1,22 +1,22 @@
 # M29 (Task 04): Backward synthesis of a 1D ring from the seam `E_t -> P_{t+1}` and a test of `H_ROT` vs `H_GATE` for the benches
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m29_seam_ring_synth"
-rodina = "astrolab_lab"
-co = "Backward synthesis of a reversible 1D ring (R=12) from the seam `E_t -> P_{t+1}` and a test of H_ROT (benches as a fixed rotation) against H_GATE (benches as an absolute gate) on Currier B."
-otazka = "Is the seam `E_t -> P_{t+1}` a 1D cyclic ring with a short hand step, and are the benches SH / CH / CXH a fixed rotation +delta along that ring?"
-mira = "Blind ODD -> EVEN gain in mbit per word of RING_COSINE, RING_1D, RANK1_GATE and RANK2_GATE against the upper bound FREE_BIGRAM, and the extra gain of H_ROT and H_GATE on top of the ring."
-nula = "RESULT.md names FREE_BIGRAM as the upper bound and the ring-free gates RANK1_GATE and RANK2_GATE as comparators, and states no shuffle null for this run."
-kontrola = "Calibration on planted seams passed: PLANT_RING_SEAM gives RING_COSINE +503.9 mbit (94.4 % of FREE_BIGRAM) and H_ROT +317.0 mbit beating H_GATE +102.8 mbit, PLANT_GATE_SEAM gives H_ROT 0.00 mbit against H_GATE +17.91 mbit, and the machine round-trips 100 % on 100/100 synthetic streams and on 68/68 clean lines."
-skript = "data/results/2026-12-24_lab_m29_seam_ring_synth/machine.py"
-verdikt = "no"
-vysledek = "On Currier B the pure ring RING_COSINE (+127.9 ZL / +134.3 IT mbit) loses to RANK1_GATE (+143.6 / +141.0), RING_1D (+183.3 / +173.1) only matches RANK2_GATE (+185.3 / +169.9), RING + H_ROT is +0.00 mbit while RING + H_GATE is +24.82 ZL / +25.24 IT mbit per word."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m29_seam_ring_synth/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m29_seam_ring_synth/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m29_seam_ring_synth"
+family = "astrolab_lab"
+what = "Backward synthesis of a reversible 1D ring (R=12) from the seam `E_t -> P_{t+1}` and a test of H_ROT (benches as a fixed rotation) against H_GATE (benches as an absolute gate) on Currier B."
+question = "Is the seam `E_t -> P_{t+1}` a 1D cyclic ring with a short hand step, and are the benches SH / CH / CXH a fixed rotation +delta along that ring?"
+measure = "Blind ODD -> EVEN gain in mbit per word of RING_COSINE, RING_1D, RANK1_GATE and RANK2_GATE against the upper bound FREE_BIGRAM, and the extra gain of H_ROT and H_GATE on top of the ring."
+null = "RESULT.md names FREE_BIGRAM as the upper bound and the ring-free gates RANK1_GATE and RANK2_GATE as comparators, and states no shuffle null for this run."
+control = "Calibration on planted seams passed: PLANT_RING_SEAM gives RING_COSINE +503.9 mbit (94.4 % of FREE_BIGRAM) and H_ROT +317.0 mbit beating H_GATE +102.8 mbit, PLANT_GATE_SEAM gives H_ROT 0.00 mbit against H_GATE +17.91 mbit, and the machine round-trips 100 % on 100/100 synthetic streams and on 68/68 clean lines."
+script = "data/results/2026-12-24_lab_m29_seam_ring_synth/machine.py"
+verdict = "no"
+result = "On Currier B the pure ring RING_COSINE (+127.9 ZL / +134.3 IT mbit) loses to RANK1_GATE (+143.6 / +141.0), RING_1D (+183.3 / +173.1) only matches RANK2_GATE (+185.3 / +169.9), RING + H_ROT is +0.00 mbit while RING + H_GATE is +24.82 ZL / +25.24 IT mbit per word."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m29_seam_ring_synth/machine.py"]
+files = ["data/results/2026-12-24_lab_m29_seam_ring_synth/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m29_seam_ring_synth, lab code M29), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

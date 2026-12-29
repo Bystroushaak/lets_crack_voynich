@@ -1,22 +1,22 @@
 # Does `k` against `t` hold because the hand copies the last gallows, or because a setting holds under the text? The setting fell: the slow tail is the same word nearby again
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_gallows_copy_or_setting"
-rodina = "astrolab_lab"
-co = "Two reversible machines: CopyLast (the hand writes the gallows it wrote last, with some share; carries nothing beyond the page) and SlowSetting (a `k` / `t` setting held under the text, changed by a schedule, which the gallows obeys with some share)."
-otazka = "Is the run of the same gallows over lines (`f85r1.14-16`, five `k` in a row over three lines) a shift of one setting or a slowly changing vocabulary (the open point of I394)?"
-mira = "Words with a bare `k` or `t` in the body of a paragraph in reading order; for distances 1 to 12 of such words the number of pairs with the same gallows; `far` = sum over distances 2 to 12; also only over pairs of different words."
-nula = "`rank` (dealing in the body among gallows of the same rank in the line, keeps the clock I680 and the paragraph share) and `chain` (the same rewritten with CopyLast at a share that gives the text its distance 1)."
-kontrola = "write(*read(signs)) == signs, B 465/465 and 461/461 bodies, A 234/234 and 239/239; plants on the `rank` dealing, strength matched to distance 1 of the text; every plant goes through the same estimate and chain as the manuscript."
-skript = "data/results/2026-12-25_lab_gallows_copy_or_setting/machine.py"
-verdikt = "partly"
-vysledek = "Between different words the text at distances 2 to 12 has nothing above a copy of the last gallows (111 and 85 of 300 in B; 137 and 82 of 300 in A) while a planted SlowSetting is seen 8/8 and 8/8; over all pairs the text is above the chain (1 and 0 of 300), carried by the same word standing nearby again (z +3.5 right beside, +2.4 / +2.3 every other word): the setting held four lines or 48 words FELL in B, CopyLast at about 0.07 HOLDS."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_gallows_copy_or_setting/machine.py"]
-soubory = ["data/results/2026-12-25_lab_gallows_copy_or_setting/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_gallows_copy_or_setting"
+family = "astrolab_lab"
+what = "Two reversible machines: CopyLast (the hand writes the gallows it wrote last, with some share; carries nothing beyond the page) and SlowSetting (a `k` / `t` setting held under the text, changed by a schedule, which the gallows obeys with some share)."
+question = "Is the run of the same gallows over lines (`f85r1.14-16`, five `k` in a row over three lines) a shift of one setting or a slowly changing vocabulary (the open point of I394)?"
+measure = "Words with a bare `k` or `t` in the body of a paragraph in reading order; for distances 1 to 12 of such words the number of pairs with the same gallows; `far` = sum over distances 2 to 12; also only over pairs of different words."
+null = "`rank` (dealing in the body among gallows of the same rank in the line, keeps the clock I680 and the paragraph share) and `chain` (the same rewritten with CopyLast at a share that gives the text its distance 1)."
+control = "write(*read(signs)) == signs, B 465/465 and 461/461 bodies, A 234/234 and 239/239; plants on the `rank` dealing, strength matched to distance 1 of the text; every plant goes through the same estimate and chain as the manuscript."
+script = "data/results/2026-12-25_lab_gallows_copy_or_setting/machine.py"
+verdict = "partly"
+result = "Between different words the text at distances 2 to 12 has nothing above a copy of the last gallows (111 and 85 of 300 in B; 137 and 82 of 300 in A) while a planted SlowSetting is seen 8/8 and 8/8; over all pairs the text is above the chain (1 and 0 of 300), carried by the same word standing nearby again (z +3.5 right beside, +2.4 / +2.3 every other word): the setting held four lines or 48 words FELL in B, CopyLast at about 0.07 HOLDS."
+facts = []
+scripts = ["data/results/2026-12-25_lab_gallows_copy_or_setting/machine.py"]
+files = ["data/results/2026-12-25_lab_gallows_copy_or_setting/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_gallows_copy_or_setting), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

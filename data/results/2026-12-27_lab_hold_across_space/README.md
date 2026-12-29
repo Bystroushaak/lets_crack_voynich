@@ -1,22 +1,22 @@
 # `hold-across-space` - a check of the cell of `TABLE.toml`
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_hold_across_space"
-rodina = "astrolab_lab"
-co = "A check of the cell hold-across-space of TABLE.toml (the pointer is held across the space), on the clean pages f66r and f85r1 and in Currier B prose."
-otazka = "Does the hand hold the pointer across the space, with a deterministic function (last_pointer, first_input) -> next_start under the pieces of the clean pages?"
-mira = "Share of right neighbouring writable pairs on the clean pages; on Currier B prose the share of hold+fix against line_shuffle and against seam_matched, with z and p out of 200."
-nula = "line_shuffle and seam_matched (a null paired by the seam), ZL + IT."
-kontrola = "Round-trip 200/200 for all 6 variants of the transition across the space (delta in {0, -1, +1, +2}, with and without pointer-before-inputs); positive control PLANT_HOLD from write(): 100.00 % vs line_shuffle 66.40 % ± 1.47 % (z = +22.90, p = 0/200) and vs seam_matched 74.57 % ± 1.14 % (z = +22.36, p = 0/200)."
-skript = "data/results/2026-12-27_lab_hold_across_space/machine.py"
-verdikt = "no"
-vysledek = "The apparent signal of hold-across-space over line_shuffle (+7.1σ) is entirely the general seam E_t -> P_{t+1}: under the seam-paired null it is z = -1.43 (ZL, p = 186/200) and z = -2.05 (IT, p = 195/200), no other fixed constant across the space passes (z = -1.76..+1.90), and on the clean pages only 97/180 (53.9 %) of neighbouring pairs pass, with 16/31 unambiguous pairs in direct collision; the cell is excluded."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_hold_across_space/machine.py"]
-soubory = ["data/results/2026-12-27_lab_hold_across_space/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_hold_across_space"
+family = "astrolab_lab"
+what = "A check of the cell hold-across-space of TABLE.toml (the pointer is held across the space), on the clean pages f66r and f85r1 and in Currier B prose."
+question = "Does the hand hold the pointer across the space, with a deterministic function (last_pointer, first_input) -> next_start under the pieces of the clean pages?"
+measure = "Share of right neighbouring writable pairs on the clean pages; on Currier B prose the share of hold+fix against line_shuffle and against seam_matched, with z and p out of 200."
+null = "line_shuffle and seam_matched (a null paired by the seam), ZL + IT."
+control = "Round-trip 200/200 for all 6 variants of the transition across the space (delta in {0, -1, +1, +2}, with and without pointer-before-inputs); positive control PLANT_HOLD from write(): 100.00 % vs line_shuffle 66.40 % ± 1.47 % (z = +22.90, p = 0/200) and vs seam_matched 74.57 % ± 1.14 % (z = +22.36, p = 0/200)."
+script = "data/results/2026-12-27_lab_hold_across_space/machine.py"
+verdict = "no"
+result = "The apparent signal of hold-across-space over line_shuffle (+7.1σ) is entirely the general seam E_t -> P_{t+1}: under the seam-paired null it is z = -1.43 (ZL, p = 186/200) and z = -2.05 (IT, p = 195/200), no other fixed constant across the space passes (z = -1.76..+1.90), and on the clean pages only 97/180 (53.9 %) of neighbouring pairs pass, with 16/31 unambiguous pairs in direct collision; the cell is excluded."
+facts = []
+scripts = ["data/results/2026-12-27_lab_hold_across_space/machine.py"]
+files = ["data/results/2026-12-27_lab_hold_across_space/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_hold_across_space), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `table.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,22 +1,22 @@
 # M109: Multilingual (LAT/ITA/GER) and 2-letter (`DIGRAM_HT`) blind attack under `probes.score`
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m109_digram_multilang"
-rodina = "astrolab_lab"
-co = "Multilingual (LAT/ITA/GER) and 2-letter (DIGRAM_HT) blind attack under probes.score on the corrected 100 % decomposition HEAD17 + TAIL17."
-otazka = "Is open text written as 1 letter per word in HEAD17 or TAIL17, or as 2 letters per word (HEAD17, TAIL17), in Latin, Italian or German of the period?"
-mira = "MDL and entropy H on EVEN (ODD -> EVEN) and on the 67 clean lines (f66r, f85r1); DeltaBase against BaselineRulerModel and DeltaNull against the null, with key recovery on the plants."
-nula = "BaselineRulerModel and the null of the ruler (DeltaBase, DeltaNull); three period 17-letter models from data/period/: medical Latin (LAT, 3.26 b/sign), 14th/15th-century medical Italian (ITA, 3.10 b/sign), medieval German Bartholomaeus (GER, 3.43 b/sign)."
-kontrola = "Calibration of the blind breaker: 3x 100 % RT open Latin in the shape of B (for DIGRAM_WHEEL a 2-phase solver over i=0 + independent sh on i=1) broke all 3 ciphers exactly 17/17, including sh=(0,7,4,15)."
-skript = "data/results/2026-12-26_lab_m109_digram_multilang/machine.py"
-verdikt = "no"
-vysledek = "Failed across the 3 period languages (LAT, ITA, GER; ZL + IT + 67 clean lines): open text is written neither as 1 letter per word in HEAD17 or TAIL17 (directly or with a line shift) nor as 2 letters per word (HEAD17, TAIL17), statically or with a rotating line wheel; in ZL DeltaNull is +1.16 to +3.33 with sh=(0,0,0,0)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m109_digram_multilang/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m109_digram_multilang/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m109_digram_multilang"
+family = "astrolab_lab"
+what = "Multilingual (LAT/ITA/GER) and 2-letter (DIGRAM_HT) blind attack under probes.score on the corrected 100 % decomposition HEAD17 + TAIL17."
+question = "Is open text written as 1 letter per word in HEAD17 or TAIL17, or as 2 letters per word (HEAD17, TAIL17), in Latin, Italian or German of the period?"
+measure = "MDL and entropy H on EVEN (ODD -> EVEN) and on the 67 clean lines (f66r, f85r1); DeltaBase against BaselineRulerModel and DeltaNull against the null, with key recovery on the plants."
+null = "BaselineRulerModel and the null of the ruler (DeltaBase, DeltaNull); three period 17-letter models from data/period/: medical Latin (LAT, 3.26 b/sign), 14th/15th-century medical Italian (ITA, 3.10 b/sign), medieval German Bartholomaeus (GER, 3.43 b/sign)."
+control = "Calibration of the blind breaker: 3x 100 % RT open Latin in the shape of B (for DIGRAM_WHEEL a 2-phase solver over i=0 + independent sh on i=1) broke all 3 ciphers exactly 17/17, including sh=(0,7,4,15)."
+script = "data/results/2026-12-26_lab_m109_digram_multilang/machine.py"
+verdict = "no"
+result = "Failed across the 3 period languages (LAT, ITA, GER; ZL + IT + 67 clean lines): open text is written neither as 1 letter per word in HEAD17 or TAIL17 (directly or with a line shift) nor as 2 letters per word (HEAD17, TAIL17), statically or with a rotating line wheel; in ZL DeltaNull is +1.16 to +3.33 with sh=(0,0,0,0)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m109_digram_multilang/machine.py"]
+files = ["data/results/2026-12-26_lab_m109_digram_multilang/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m109_digram_multilang), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

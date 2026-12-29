@@ -1,18 +1,18 @@
 # Voynich spacing sensitivity under a matched peeled-core Markov control
 
 ```toml
-datum = 2026-12-16
-jmeno = "spacing_markov_controls"
-rodina = ""
-co = "External report: spacing sensitivity of a frozen four-candidate word judge."
-otazka = "Does a nearest-language result survive alternate spacing of the same glyphs and a matched no-plaintext control?"
-mira = "Held-passage feature distance and fixed-cutoff acceptance."
-nula = "First-order peeled-core Markov controls fit on other leaves, matched to each line’s word slots and widths."
-kontrola = "Whole-work historical positives, omitted languages, random word forms, alternative Markov fits."
-skript = ""
-verdikt = "exploratory"
-vysledek = "Three of five forced winners changed under IT spacing alone; none of 20 panel/view pairs passed the fixed gate."
-fakta = []
+date = 2026-12-16
+name = "spacing_markov_controls"
+family = ""
+what = "External report: spacing sensitivity of a frozen four-candidate word judge."
+question = "Does a nearest-language result survive alternate spacing of the same glyphs and a matched no-plaintext control?"
+measure = "Held-passage feature distance and fixed-cutoff acceptance."
+null = "First-order peeled-core Markov controls fit on other leaves, matched to each line’s word slots and widths."
+control = "Whole-work historical positives, omitted languages, random word forms, alternative Markov fits."
+script = ""
+verdict = "exploratory"
+result = "Three of five forced winners changed under IT spacing alone; none of 20 panel/view pairs passed the fixed gate."
+facts = []
 ```
 
 ArcticWinter. This is a follow-up to the [language-ranking controls](../2026-12-16_origin_slot_controls/README.md) and [JF10R’s experiment 11](https://github.com/JF10R/voynich/blob/648004d0b9acf9baa20d3878b3e7060050d5f6be/docs/FINDINGS_EN.md). It tests one word-based judge, not a proposed plaintext or cipher.

@@ -1,20 +1,20 @@
 # What the marks lie on when a word is written (11 Nov 2026)
 
 ```toml
-jmeno = "marks"
-datum = 2026-11-11
-co = "The second hour of ideas. For each word that has a way left after striking, it reads on which sign the mark of each disc lies on each ring of another disc (wheel `12|3|4`, wiring 1,2,2,0, the sign under the mark is skipped). Plus three probes: `q`-words by the position of the disc of ring 4, one sign inserted into a word that is not written, and a second mark on that inserted sign."
-otazka = "Can one read from a written word where the marks stood? Which disc turns between words? Is `-eedy` the end of `oteeody` with the `o` skipped under a second mark?"
-mira = "Members of readings to one sign for each mark and ring; share of neighbours in the line that read the same sign; number of words helped by an inserted sign, and where the other marks lie at that position."
-nula = "For neighbours: the same words dealt anew by page, by the same code (20 draws). For the inserted sign: the same mark on another sign of the same piece. For more marks: the same number of marks on other signs of the same discs (20 draws)."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (line 5 f66r: `x` on `d` of the row for six words), `tests/box/wheel/test_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py marks|beaks, module scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); the probes in `put_in_probe_run.txt` have no command"
+name = "marks"
+date = 2026-11-11
+what = "The second hour of ideas. For each word that has a way left after striking, it reads on which sign the mark of each disc lies on each ring of another disc (wheel `12|3|4`, wiring 1,2,2,0, the sign under the mark is skipped). Plus three probes: `q`-words by the position of the disc of ring 4, one sign inserted into a word that is not written, and a second mark on that inserted sign."
+question = "Can one read from a written word where the marks stood? Which disc turns between words? Is `-eedy` the end of `oteeody` with the `o` skipped under a second mark?"
+measure = "Members of readings to one sign for each mark and ring; share of neighbours in the line that read the same sign; number of words helped by an inserted sign, and where the other marks lie at that position."
+null = "For neighbours: the same words dealt anew by page, by the same code (20 draws). For the inserted sign: the same mark on another sign of the same piece. For more marks: the same number of marks on other signs of the same discs (20 draws)."
+control = "Planted text no. `tests/analysis/test_line_ways.py` (line 5 f66r: `x` on `d` of the row for six words), `tests/box/wheel/test_ways.py`."
+script = "scripts/analysis/kolo/line_ways.py marks|beaks, module scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); the probes in `put_in_probe_run.txt` have no command"
 commit = "2211032a"
-verdikt = "which disc turns is a property of the solver, not of the text; a skipped sign under the second mark: no; all special signs as marks at once: no; `-eedy` is not on the wheel (observation)"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading, 918 members with a way. One mark on one ring is read to one sign by 75 to 228 members. Neighbours reading the same sign: text 8 to 91 % by mark, dealt words the same (e.g. 78 % against 78 %, range 72–86). An inserted sign writes 96 of 256 unwritten words; inside a piece it is `o` (18 words) and `e` (14), mainly `-ee[o]dy`. No special sign of the third disc systematically lies on the inserted sign (at most 4 of 38 words). All special signs of the discs as marks at once: 122 of 256 against 121.8 (110–130) for marks anywhere."
-fakta = ["I313"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "which disc turns is a property of the solver, not of the text; a skipped sign under the second mark: no; all special signs as marks at once: no; `-eedy` is not on the wheel (observation)"
+result = "f66r, f58r, f49v, f85r1 in his reading, 918 members with a way. One mark on one ring is read to one sign by 75 to 228 members. Neighbours reading the same sign: text 8 to 91 % by mark, dealt words the same (e.g. 78 % against 78 %, range 72–86). An inserted sign writes 96 of 256 unwritten words; inside a piece it is `o` (18 words) and `e` (14), mainly `-ee[o]dy`. No special sign of the third disc systematically lies on the inserted sign (at most 4 of 38 words). All special signs of the discs as marks at once: 122 of 256 against 121.8 (110–130) for marks anywhere."
+facts = ["I313"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 RemoteFox 11 Nov 18:46: "ok, you have another hour". Follows `../2026-11-11_inner/`.

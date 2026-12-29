@@ -1,22 +1,22 @@
 # Reading sensitivity of the newest structural claims (I680, I681, I682, I683, I684, I686) under IT, rs_hook, bench='mark' and p/f merged
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w7_reading_sensitivity"
-rodina = ""
-co = "Recomputes the newest structural claims (I680, I682, I684, I686) and the reading-layer sensitivity of I681 and I683 under REVA, ZL, Takahashi's IT, rs_hook, bench='mark' and p/f merged, with a word/unit inventory and candidate ZL-vs-IT scan disagreements."
-otazka = "Do the newest structural claims change verdict when the manuscript is re-read with IT, with canon_alphabet.unit_readings(rs_hook=True), with bench='mark' or with p/f merged; and which ZL-vs-IT/REVA word disagreements are candidates for new eva-error entries?"
-mira = "For each recomputed claim the same effect and z under every reading/profile (I686 core share vs same-length deal; I682 one-wayness of consecutive line-start pairs; I680 within-line FE OLS of t/(k+t) and has_ee; I684 extra sign at a line-start clash), counts of words/units changed by each profile, and counts/loci of disagreement candidates."
-nula = "Each claim's own structure-preserving null, same code under each reading: same-length deal from inside lines (I686), starts dealt inside the paragraph / by line rank (I682), within-line fixed-effect OLS (I680), extra-sign flag dealt among lines with the same base-first sign (I684)."
-kontrola = "Before manuscript numbers: I686 core-loss plant (drop core in half of a 500-word sample) gives z -27.78/-27.11/-28.46 (REVA/ZL/IT), unmodified sample z +0.35/+1.65/+0.97; I682 hidden-ring walk plant strength 0.25 gives z +18.03, weaker plant 0.10 gives z +2.98; I680 synthetic gallows-clock plant bG +13.77 (z +36.01), constant-rate negative bG -0.17 (z -0.45); I684 ZL recount reproduces the lab mark_when_needed direction (A 61 of 80 clashes marked vs null 40.8+-3.6, z +5.62; B 38 of 88 vs 31.7+-3.1, z +2.01)."
-skript = "data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity.py"
-verdikt = "partly"
-vysledek = "I680, I682, I684 and I686 keep the same sign, strength and verdict under REVA, ZL, IT and all three alphabet switches (for example I686 B last-in-line z -17.60/-17.28/-16.69 and identical under rs_hook, merge_pf and bench_mark; I682 B z +6.97/+6.99/+7.70; I680 t-share n_gal +2.75/+2.76/+2.73, z +7.0); I683 is reading-sensitive because only 76.34% of ZL rare-word tokens are identically spelled in IT (though the lab run reports ZL and IT both at null), and I681 was not recomputed (static note only)."
-fakta = []
-skripty = ["data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity.py"]
-soubory = ["data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity_run.txt", "data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity_results.json"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w7_reading_sensitivity"
+family = ""
+what = "Recomputes the newest structural claims (I680, I682, I684, I686) and the reading-layer sensitivity of I681 and I683 under REVA, ZL, Takahashi's IT, rs_hook, bench='mark' and p/f merged, with a word/unit inventory and candidate ZL-vs-IT scan disagreements."
+question = "Do the newest structural claims change verdict when the manuscript is re-read with IT, with canon_alphabet.unit_readings(rs_hook=True), with bench='mark' or with p/f merged; and which ZL-vs-IT/REVA word disagreements are candidates for new eva-error entries?"
+measure = "For each recomputed claim the same effect and z under every reading/profile (I686 core share vs same-length deal; I682 one-wayness of consecutive line-start pairs; I680 within-line FE OLS of t/(k+t) and has_ee; I684 extra sign at a line-start clash), counts of words/units changed by each profile, and counts/loci of disagreement candidates."
+null = "Each claim's own structure-preserving null, same code under each reading: same-length deal from inside lines (I686), starts dealt inside the paragraph / by line rank (I682), within-line fixed-effect OLS (I680), extra-sign flag dealt among lines with the same base-first sign (I684)."
+control = "Before manuscript numbers: I686 core-loss plant (drop core in half of a 500-word sample) gives z -27.78/-27.11/-28.46 (REVA/ZL/IT), unmodified sample z +0.35/+1.65/+0.97; I682 hidden-ring walk plant strength 0.25 gives z +18.03, weaker plant 0.10 gives z +2.98; I680 synthetic gallows-clock plant bG +13.77 (z +36.01), constant-rate negative bG -0.17 (z -0.45); I684 ZL recount reproduces the lab mark_when_needed direction (A 61 of 80 clashes marked vs null 40.8+-3.6, z +5.62; B 38 of 88 vs 31.7+-3.1, z +2.01)."
+script = "data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity.py"
+verdict = "partly"
+result = "I680, I682, I684 and I686 keep the same sign, strength and verdict under REVA, ZL, IT and all three alphabet switches (for example I686 B last-in-line z -17.60/-17.28/-16.69 and identical under rs_hook, merge_pf and bench_mark; I682 B z +6.97/+6.99/+7.70; I680 t-share n_gal +2.75/+2.76/+2.73, z +7.0); I683 is reading-sensitive because only 76.34% of ZL rare-word tokens are identically spelled in IT (though the lab run reports ZL and IT both at null), and I681 was not recomputed (static note only)."
+facts = []
+scripts = ["data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity.py"]
+files = ["data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity_run.txt", "data/results/2026-12-27_w7_reading_sensitivity/reading_sensitivity_results.json"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Brick W7.SOURCES.01 (wall W7, source-ambiguity auditor). Pre-registration was written before the run in

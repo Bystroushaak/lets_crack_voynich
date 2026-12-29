@@ -1,25 +1,25 @@
 # 2026-10-15 lamac_system_figures
 
 ```toml
-jmeno = "lamac_system_figures"
-datum = 2026-10-15
+name = "lamac_system_figures"
+date = 2026-10-15
 datum_zdroj = "git: commit c1db9f7b, which added the oldest file"
-rodina = ""
-co = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
-otazka = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/lamac_system_figures.py"
-skripty = ["scripts/figures/lamac_system_figures.py"]
+family = ""
+what = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
+question = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/lamac_system_figures.py"
+scripts = ["scripts/figures/lamac_system_figures.py"]
 commit = "c1db9f7b"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["lamac_system_figures_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["lamac_system_figures_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Pictures for the two pages about the breaker, remotefox/remotefox_bruteforcer.md (what it measures) and remotefox/lamac_design.md (how it runs), for a reader who has never seen the system:

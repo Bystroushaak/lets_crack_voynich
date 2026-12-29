@@ -1,23 +1,23 @@
 # Earlier writing and the bench in two spelling pairs remain undecided (I545)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchchoice"
-rodina = "astra"
-co = "Rank two spellings differing only in a bench within one page using three memories of earlier writing."
-otazka = "Which site carries the mark after controlling for page, position and the spelling itself?"
-mira = "Mean paired accuracy across page and form cells on odd panel pages, gain over position."
-nula = "999 within-cell mark permutations with a maximum over three extensions."
-kontrola = "Paired strong and uniform assignments, two G9 families, project ZL and IT, mask audit."
-skript = "data/results/2026-12-16_benchchoice/run.py"
-verdikt = "undecided"
-vysledek = "Only 7 of 32 strong controls detected. Three extensions score 56.4% to 59.8% against 60.6% for position."
-fakta = ["I545"]
-skripty = ["data/results/2026-12-16_benchchoice/choice.py", "data/results/2026-12-16_benchchoice/run.py", "data/results/2026-12-16_benchchoice/census.py", "data/results/2026-12-16_benchchoice/verify.py"]
+date = 2026-12-16
+name = "benchchoice"
+family = "astra"
+what = "Rank two spellings differing only in a bench within one page using three memories of earlier writing."
+question = "Which site carries the mark after controlling for page, position and the spelling itself?"
+measure = "Mean paired accuracy across page and form cells on odd panel pages, gain over position."
+null = "999 within-cell mark permutations with a maximum over three extensions."
+control = "Paired strong and uniform assignments, two G9 families, project ZL and IT, mask audit."
+script = "data/results/2026-12-16_benchchoice/run.py"
+verdict = "undecided"
+result = "Only 7 of 32 strong controls detected. Three extensions score 56.4% to 59.8% against 60.6% for position."
+facts = ["I545"]
+scripts = ["data/results/2026-12-16_benchchoice/choice.py", "data/results/2026-12-16_benchchoice/run.py", "data/results/2026-12-16_benchchoice/census.py", "data/results/2026-12-16_benchchoice/verify.py"]
 commit = "7be2a2c2"
-soubory = ["calibration.tsv", "calibration.txt", "choices.tsv", "scores.tsv", "panel.txt", "census.txt", "verify.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "calibration.txt", "choices.tsv", "scores.tsv", "panel.txt", "census.txt", "verify.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **The test missed a strong rule even when we put it there.** We gave a

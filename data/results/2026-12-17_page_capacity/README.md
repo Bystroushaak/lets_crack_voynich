@@ -1,23 +1,23 @@
 # Does one reset per page side need 17 letters? (I572)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "page_capacity"
-rodina = "astra"
-co = "Compare the I571 page-side fit to random groups of the same sizes and measure the number of different contacts after qo."
-otazka = "Does a perfect fit at 17 inputs distinguish real pages from shuffled ones?"
-mira = "Smallest number of input slots for an exact tree fit and sum of distinct first contacts per side."
-nula = "999 deals of whole tails across the book and within scribal hand. Then exchange whole lines with equal numbers of starts within hand, quire or leaf."
-kontrola = "I571 score, direct prefix counts, slot agreement with IT, raw ZL and independent checks of recurrence on other lines."
-skript = "data/results/2026-12-17_page_capacity/page_capacity.py"
-verdikt = "open"
-vysledek = "13 choices suffice per node on the original pages. All 999 within-hand agreement deals fit at 17. First contacts cluster locally, but the recto-verso exchange gives 172/999 at least as concentrated on agreement."
-fakta = ["I572"]
+date = "2026-12-17"
+name = "page_capacity"
+family = "astra"
+what = "Compare the I571 page-side fit to random groups of the same sizes and measure the number of different contacts after qo."
+question = "Does a perfect fit at 17 inputs distinguish real pages from shuffled ones?"
+measure = "Smallest number of input slots for an exact tree fit and sum of distinct first contacts per side."
+null = "999 deals of whole tails across the book and within scribal hand. Then exchange whole lines with equal numbers of starts within hand, quire or leaf."
+control = "I571 score, direct prefix counts, slot agreement with IT, raw ZL and independent checks of recurrence on other lines."
+script = "data/results/2026-12-17_page_capacity/page_capacity.py"
+verdict = "open"
+result = "13 choices suffice per node on the original pages. All 999 within-hand agreement deals fit at 17. First contacts cluster locally, but the recto-verso exchange gives 172/999 at least as concentrated on agreement."
+facts = ["I572"]
 commit = "6fb5955c"
-skripty = ["data/results/2026-12-17_page_capacity/page_capacity.py", "data/results/2026-12-17_page_capacity/page_lines.py"]
-soubory = ["deals.tsv", "line_deals.tsv", "line_plan.md", "lines.tsv", "lines.txt", "plan.md", "scores.txt", "sides.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_page_capacity/page_capacity.py", "data/results/2026-12-17_page_capacity/page_lines.py"]
+files = ["deals.tsv", "line_deals.tsv", "line_plan.md", "lines.tsv", "lines.txt", "plan.md", "scores.txt", "sides.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [The 17-input test](../2026-12-17_contact_budget/README.md) could

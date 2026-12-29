@@ -1,20 +1,20 @@
 # Fewer turning discs: can the state of the wheel be read from the text? (9 Nov 2026)
 
 ```toml
-jmeno = "fewer_discs"
-datum = 2026-11-09
-co = "Fewer turning discs (`12|3|4`, `1|23|4`, `1|2|34`): round 1 a lazy reader over the greedy decomposition and a gate of the recovery of moves; round 2 (19:52) the f66r column as the setting of the beak under three parts (strictly and \"the thread moves\") and the continuity of the line and breaks for the lazy reader on f66r and f58r"
-otazka = "Can the state of the wheel be read from the text itself when fewer discs turn; and does the f66r column set the beak at the start of a line under three parts?"
-mira = "Round 1: recovery of a planted move. Round 2: the holding of the setting from the column (the rank of the target of the column among the targets of the level, strictly and the variant (i)/(ii)); words without a move decomposed into repetition / a shared piece / others (γ); the contrast of a line and paragraph break against a space"
-nula = "The column shuffled among the lines (1,000 / 10,000 draws); words shuffled in a line, lines shuffled on the page, kinds of gaps permuted (200 / 2,000 draws); for (i) words dealt across the page"
-kontrola = "Round 2: the plant of the column under 12|3|4 passed at 12 of 13 combinations, power 1.0 (10 seeds); continuity on P-step power 1.0, but γ without power (0.1 / 0.0); a line break against a space power 0.7 (lazy) / 1.0 (row)"
-skript = "scripts/analysis/kolo/column_three_discs.py, scripts/analysis/kolo/lazy_continuity.py, module scripts/box/wheel/moves.py (round 1 four_discs.py lazy)"
+name = "fewer_discs"
+date = 2026-11-09
+what = "Fewer turning discs (`12|3|4`, `1|23|4`, `1|2|34`): round 1 a lazy reader over the greedy decomposition and a gate of the recovery of moves; round 2 (19:52) the f66r column as the setting of the beak under three parts (strictly and \"the thread moves\") and the continuity of the line and breaks for the lazy reader on f66r and f58r"
+question = "Can the state of the wheel be read from the text itself when fewer discs turn; and does the f66r column set the beak at the start of a line under three parts?"
+measure = "Round 1: recovery of a planted move. Round 2: the holding of the setting from the column (the rank of the target of the column among the targets of the level, strictly and the variant (i)/(ii)); words without a move decomposed into repetition / a shared piece / others (γ); the contrast of a line and paragraph break against a space"
+null = "The column shuffled among the lines (1,000 / 10,000 draws); words shuffled in a line, lines shuffled on the page, kinds of gaps permuted (200 / 2,000 draws); for (i) words dealt across the page"
+control = "Round 2: the plant of the column under 12|3|4 passed at 12 of 13 combinations, power 1.0 (10 seeds); continuity on P-step power 1.0, but γ without power (0.1 / 0.0); a line break against a space power 0.7 (lazy) / 1.0 (row)"
+script = "scripts/analysis/kolo/column_three_discs.py, scripts/analysis/kolo/lazy_continuity.py, module scripts/box/wheel/moves.py (round 1 four_discs.py lazy)"
 commit = "c2121e8b"
-verdikt = "no"
-vysledek = "Under 12|3|4 the f66r column does not set the beak: for all pointers and measures no at power 1.0, the setting holds 1.4 to 1.9 words. The continuity of the line and the breaks on both f66r and f58r at the level of shuffled words (without a move 0.076 against 0.087). On a plant the state shows mainly as repetition and a shared piece (α, β), so γ does not see the state"
-fakta = []
-data_v_gitu = true
-vyplneno = "by hand (controller, 9 Nov 2026, from the report of subagent (b); round 2 added by the subagent mene_disku2; write to FAKTA only after the loop)"
+verdict = "no"
+result = "Under 12|3|4 the f66r column does not set the beak: for all pointers and measures no at power 1.0, the setting holds 1.4 to 1.9 words. The continuity of the line and the breaks on both f66r and f58r at the level of shuffled words (without a move 0.076 against 0.087). On a plant the state shows mainly as repetition and a shared piece (α, β), so γ does not see the state"
+facts = []
+data_in_git = true
+filled = "by hand (controller, 9 Nov 2026, from the report of subagent (b); round 2 added by the subagent mene_disku2; write to FAKTA only after the loop)"
 ```
 
 Task: `zadani_mene_disku_2026-11-09`, path (b) of his answer "I don't know. maybe both?" (9 Nov ~18:05, controller's chat), with the

@@ -1,22 +1,22 @@
 # M69 (Families F3 + F5): `f57v` `R2 ↔ R4` X-Ray & Inverse Mother-Ring Reconstruction (`1–4` char Slicing)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m69_r2r4_and_mother_rings"
-rodina = "astrolab_lab"
-co = "Part 1: f57v R2 (4x17) against R4 (36) and red marks. Part 2: inverse mother-ring reconstruction by greedy set-cover of real ODD words (len 4-9) whose 1-4 char L/M/R slices cover EVEN folios blindly, plus a calibrated 1D small-step circular phase test."
-otazka = "How do f57v R2 and R4 and the red marks align, and how much of blind EVEN Currier B is covered by 17, 34 or 51 mother words under 1-4 char slicing, with or without a small-step 1D walk on a single mother ring?"
-mira = "R4 cyclic order against R2 and angular offset mod 90 degrees (500x DEALT); blind EVEN coverage (2-piece and 3-piece) for K = 17, 34, 51; cos_ring of the ODD spectral ring on blind EVEN with z and p/100."
-nula = "500x DEALT for the R2/R4 alignment and 100x ring shuffle for the cos_ring phase test."
-kontrola = "PLANT_MOTHER_RING (100% RT, steps +1..+4 on K=34) gives cos_ring = +0.6841 (z = +14.89, p = 0/100); passed."
-skript = "data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/machine.py"
-verdikt = "partly"
-vysledek = "34-51 mother words reproduce 94-95% of blind EVEN Currier B tokens (3-piece, K=34 94.1/94.1%, K=51 95.1/95.2%), while cos_ring on Currier B is +0.03..+0.09 (z = +0.81..+2.03, p = 4-21/100) against +0.6841 for the plant, so no small-step +1..+4 walk."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m69_r2r4_and_mother_rings"
+family = "astrolab_lab"
+what = "Part 1: f57v R2 (4x17) against R4 (36) and red marks. Part 2: inverse mother-ring reconstruction by greedy set-cover of real ODD words (len 4-9) whose 1-4 char L/M/R slices cover EVEN folios blindly, plus a calibrated 1D small-step circular phase test."
+question = "How do f57v R2 and R4 and the red marks align, and how much of blind EVEN Currier B is covered by 17, 34 or 51 mother words under 1-4 char slicing, with or without a small-step 1D walk on a single mother ring?"
+measure = "R4 cyclic order against R2 and angular offset mod 90 degrees (500x DEALT); blind EVEN coverage (2-piece and 3-piece) for K = 17, 34, 51; cos_ring of the ODD spectral ring on blind EVEN with z and p/100."
+null = "500x DEALT for the R2/R4 alignment and 100x ring shuffle for the cos_ring phase test."
+control = "PLANT_MOTHER_RING (100% RT, steps +1..+4 on K=34) gives cos_ring = +0.6841 (z = +14.89, p = 0/100); passed."
+script = "data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/machine.py"
+verdict = "partly"
+result = "34-51 mother words reproduce 94-95% of blind EVEN Currier B tokens (3-piece, K=34 94.1/94.1%, K=51 95.1/95.2%), while cos_ring on Currier B is +0.03..+0.09 (z = +0.81..+2.03, p = 4-21/100) against +0.6841 for the plant, so no small-step +1..+4 walk."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/machine.py"]
+files = ["data/results/2026-12-24_lab_m69_r2r4_and_mother_rings/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m69_r2r4_and_mother_rings, lab code M69), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

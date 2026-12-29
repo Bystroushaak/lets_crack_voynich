@@ -1,23 +1,23 @@
 # I517. Nearby i lengths help slightly but the two-hand criterion fails (exploratory, post hoc after I514–I515)
 
 ```toml
-datum = 2026-12-15
-jmeno = "nearby"
-rodina = "astra"
-co = "Distance-weighted prediction from different stems on other lines"
-otazka = "Can a smooth local rate improve over a page rate with the same sources?"
-mira = "Leave-line-out gain per terminal n token in bits"
-nula = "Reorder whole lines and separately reassign lengths within stem and paragraph-start status"
-kontrola = "Reversal, direct counts, omit each folio, constant, step and AR plants"
-skript = "data/results/2026-12-15_nearby/nearby.py"
-verdikt = "partly"
-vysledek = "Both gains are small and positive. The stem shuffle in hand 2 falls short of the required joint result."
-fakta = ["I517"]
-skripty = ["data/results/2026-12-15_nearby/nearby.py", "data/results/2026-12-15_nearby/verify_nearby.py", "data/results/2026-12-15_nearby/fast.cpp"]
+date = 2026-12-15
+name = "nearby"
+family = "astra"
+what = "Distance-weighted prediction from different stems on other lines"
+question = "Can a smooth local rate improve over a page rate with the same sources?"
+measure = "Leave-line-out gain per terminal n token in bits"
+null = "Reorder whole lines and separately reassign lengths within stem and paragraph-start status"
+control = "Reversal, direct counts, omit each folio, constant, step and AR plants"
+script = "data/results/2026-12-15_nearby/nearby.py"
+verdict = "partly"
+result = "Both gains are small and positive. The stem shuffle in hand 2 falls short of the required joint result."
+facts = ["I517"]
+scripts = ["data/results/2026-12-15_nearby/nearby.py", "data/results/2026-12-15_nearby/verify_nearby.py", "data/results/2026-12-15_nearby/fast.cpp"]
 commit = "b9b155f2"
-soubory = ["nearby.tsv", "nearby_run.txt", "plant.25_run.txt", "plant.50_run.txt", "plant0_run.txt", "plantar_run.txt", "verify_nearby_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["nearby.tsv", "nearby_run.txt", "plant.25_run.txt", "plant.50_run.txt", "plant0_run.txt", "plantar_run.txt", "verify_nearby_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) were frozen at 04ae6490 before scoring. This is at least the sixth question on overlapping subsets of approximately 4,700 targets (I508, I512–515, I517, also I516 for a subset). Questions were selected in light of earlier answers. The test reuses [I514](../2026-12-15_localcount/README.md) pages and line positions.

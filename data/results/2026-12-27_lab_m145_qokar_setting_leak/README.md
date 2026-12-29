@@ -1,22 +1,22 @@
 # M145: Test of a leak of the `f57v` setting through the single `R1:39 qokar` (`226.9`°) (`ZL` + `IT` + `f58/f66r`)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m145_qokar_setting_leak"
-rodina = "astrolab_lab"
-co = "A test of a leak of the f57v setting through the single R1:39 qokar (226.9°): a 180-position 360-degree circular rank around the whole f57v for R1 + R3 + R4, with qokar itself always left out."
-otazka = "Does the position ~227° of the single q-word of the wheel leak into the neighbouring words of the running text of B (the body of qo- words, the word before qo-, the word after qo-, the word X inside qo X qo)?"
-mira = "Share of substrings (Sub%) of the target words inside the arc around 226.9°, the rank (Rk/180) of 226.9° among all 180 angles of the whole f57v, and z."
-nula = "100x seam-locked null (folio, end4, bench); for the 360-degree comparison 360mu."
-kontrola = "100 % RT calibration PLANT_QOKAR_LEAK (PLANT_LEAK: qo- body 80.4 %, Rk 4/180, z +32.5; before qo- 75.0 %, 11/180, +23.1; after qo- 56.6 %, 26/180, +21.0; qo X qo 79.5 %, 58/180, +11.4)."
-skript = "data/results/2026-12-27_lab_m145_qokar_setting_leak/machine.py"
-verdikt = "partly"
-vysledek = "On f57v itself the neighbourhood of qokar (226.9°) really is the #1 nest of the bodies of qo- words (exact match in R1 ±35° 15.0 %, Rank 1/180; 3-sign substring on R1+R3+R4 69.3 %, Rank 4/180, ZL and IT), but the position 227° does not leak into the neighbouring words of the running text of B: the word after qo- Rank 86/180 (z = -1.98), the word X inside qo X qo Rank 87/180 (below the 360 average), the word before qo- average Rank 29/180."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m145_qokar_setting_leak/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m145_qokar_setting_leak/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m145_qokar_setting_leak"
+family = "astrolab_lab"
+what = "A test of a leak of the f57v setting through the single R1:39 qokar (226.9°): a 180-position 360-degree circular rank around the whole f57v for R1 + R3 + R4, with qokar itself always left out."
+question = "Does the position ~227° of the single q-word of the wheel leak into the neighbouring words of the running text of B (the body of qo- words, the word before qo-, the word after qo-, the word X inside qo X qo)?"
+measure = "Share of substrings (Sub%) of the target words inside the arc around 226.9°, the rank (Rk/180) of 226.9° among all 180 angles of the whole f57v, and z."
+null = "100x seam-locked null (folio, end4, bench); for the 360-degree comparison 360mu."
+control = "100 % RT calibration PLANT_QOKAR_LEAK (PLANT_LEAK: qo- body 80.4 %, Rk 4/180, z +32.5; before qo- 75.0 %, 11/180, +23.1; after qo- 56.6 %, 26/180, +21.0; qo X qo 79.5 %, 58/180, +11.4)."
+script = "data/results/2026-12-27_lab_m145_qokar_setting_leak/machine.py"
+verdict = "partly"
+result = "On f57v itself the neighbourhood of qokar (226.9°) really is the #1 nest of the bodies of qo- words (exact match in R1 ±35° 15.0 %, Rank 1/180; 3-sign substring on R1+R3+R4 69.3 %, Rank 4/180, ZL and IT), but the position 227° does not leak into the neighbouring words of the running text of B: the word after qo- Rank 86/180 (z = -1.98), the word X inside qo X qo Rank 87/180 (below the 360 average), the word before qo- average Rank 29/180."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m145_qokar_setting_leak/machine.py"]
+files = ["data/results/2026-12-27_lab_m145_qokar_setting_leak/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m145_qokar_setting_leak), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

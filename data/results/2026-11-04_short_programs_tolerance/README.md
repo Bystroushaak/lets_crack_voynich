@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_tolerance
 
 ```toml
-jmeno = "short_programs_tolerance"
-datum = 2026-11-04
-co = "Scribe error tolerance as the second tier of the short-program cracker: key and setting from the exact reading, then a reading with tolerance only for the words that the exact reading did not read, at most one edit per word; a separate step over the finished checkpoints of any wave (retolerant.py), a practical test on plants with scribe errors and clean ones, the second tier on waves 1 and 2 over f58r."
-otazka = "Does the cracker with the second tier read a planted text with scribe errors readably on the screen without worsening the clean plants? Does the tolerance change any of the best programs of waves 1 and 2 into readable ones?"
-mira = "Practical test: the threshold of practical.py unchanged (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by the exact V; margin of the truth V(true key) - V(found), exactly and with tolerance. Waves: words read exactly and by the second tier, rescued words and their edits, from the share of rescue over the programs read of the wave (median / MAD), C (Latin bits per letter) before and after, the Latin of paragraph 1."
-nula = "Practical test none (it is a check); waves: rescue among the programs of the same wave (a false program gets rescued words too), the Latin by eye."
-kontrola = "Plants of practical.py (q1+next2+thread4+item, the same draws and seeds): favourable and valid, with scribe errors (a trial, our model: 4 % of words one local error, F 0.1) and clean; tests tests/bruteforcers/test_short_programs_tolerance.py (exact words stay, with the true key letters are added, a clean plant loses nothing)."
-skript = "scripts/bruteforcers/short_programs/retolerant.py"
+name = "short_programs_tolerance"
+date = 2026-11-04
+what = "Scribe error tolerance as the second tier of the short-program cracker: key and setting from the exact reading, then a reading with tolerance only for the words that the exact reading did not read, at most one edit per word; a separate step over the finished checkpoints of any wave (retolerant.py), a practical test on plants with scribe errors and clean ones, the second tier on waves 1 and 2 over f58r."
+question = "Does the cracker with the second tier read a planted text with scribe errors readably on the screen without worsening the clean plants? Does the tolerance change any of the best programs of waves 1 and 2 into readable ones?"
+measure = "Practical test: the threshold of practical.py unchanged (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by the exact V; margin of the truth V(true key) - V(found), exactly and with tolerance. Waves: words read exactly and by the second tier, rescued words and their edits, from the share of rescue over the programs read of the wave (median / MAD), C (Latin bits per letter) before and after, the Latin of paragraph 1."
+null = "Practical test none (it is a check); waves: rescue among the programs of the same wave (a false program gets rescued words too), the Latin by eye."
+control = "Plants of practical.py (q1+next2+thread4+item, the same draws and seeds): favourable and valid, with scribe errors (a trial, our model: 4 % of words one local error, F 0.1) and clean; tests tests/bruteforcers/test_short_programs_tolerance.py (exact words stay, with the true key letters are added, a clean plant loses nothing)."
+script = "scripts/bruteforcers/short_programs/retolerant.py"
 commit = "277b4893"
-verdikt = "holds for favourable plants with errors (a trial); on waves 1 and 2 nothing readable (weak)"
-vysledek = "With the second tier a plant with scribe errors on a favourable draw is readable on the screen in 5 of 5 (places 1, 1, 1, 1, 2; exactly 0 of 5), the program given 0.70 to 0.77 → 0.87 to 0.94 up to duplicates; a valid draw with errors 0 of 5 even under the true key (exactly 0.55 to 0.67). Clean plants unchanged (favourable 5/5, valid 2/5, the same letters). On waves 1 and 2 (262 programs) the tolerance raises the words read from a median of 0.46 to 0.75, but C gets worse in 256 of 262 and the Latin stays nonsense; no program without `any` stands out (z of the rescue at most 1.74)."
-fakta = ["I272"]
-soubory = ["practical_run.txt", "practical_rows.jsonl", "retolerant_w1w2_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, tolerance as the second tier, 4 Nov 2026)"
+verdict = "holds for favourable plants with errors (a trial); on waves 1 and 2 nothing readable (weak)"
+result = "With the second tier a plant with scribe errors on a favourable draw is readable on the screen in 5 of 5 (places 1, 1, 1, 1, 2; exactly 0 of 5), the program given 0.70 to 0.77 → 0.87 to 0.94 up to duplicates; a valid draw with errors 0 of 5 even under the true key (exactly 0.55 to 0.67). Clean plants unchanged (favourable 5/5, valid 2/5, the same letters). On waves 1 and 2 (262 programs) the tolerance raises the words read from a median of 0.46 to 0.75, but C gets worse in 256 of 262 and the Latin stays nonsense; no program without `any` stands out (z of the rescue at most 1.74)."
+facts = ["I272"]
+files = ["practical_run.txt", "practical_rows.jsonl", "retolerant_w1w2_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, tolerance as the second tier, 4 Nov 2026)"
 ```
 
 **What was done.** RemoteFox 4 Nov: "I'd do it backwards, but all of it", the third of three: scribe error tolerance as the second tier. Before (`2026-11-03_ei_wheel`, I261): tolerance in the search for the key does harm (false settings read 36 to 62 % of the words, the search fails), with the true key a plant with errors reads. Now: the key and the setting come from the exact reading, then the page is read again under them with `reading.SCRIBE_TOLERANCE` (a piece by one unit aside, an extra unit or missing, 8 bits; `e` and `i` never, their count is the cipher). Text: his reading of f58r, `sh` and `ch` signs of the wheel.

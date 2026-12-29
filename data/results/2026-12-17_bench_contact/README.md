@@ -1,23 +1,23 @@
 # A gallows just before ch on f57v (I575)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_contact"
-rodina = "astra"
-co = "Allow the immediately preceding gallows when the outer pointer lies on ch."
-otazka = "Can k, t, p, f, ch and q each bring every reader to a fixed place in a single key?"
-mira = "Number of joint destination assignments admitting all 17 inputs at all 68 starts."
-nula = "Reassign the two added contacts among ch positions and rotate them together through 68 offsets."
-kontrola = "Direct contacts, exclusion of the marked second bench, VM2, two independent matching algorithms and every start for each two-step reading."
-skript = "data/results/2026-12-17_bench_contact/contact.py"
-verdikt = "open"
-vysledek = "Two assignments work. All six placements beside ch tie. 48/68 joint rotations tie or beat. Omitting the marked second ch still allows all four gallows and q to reset."
-fakta = ["I575"]
+date = "2026-12-17"
+name = "bench_contact"
+family = "astra"
+what = "Allow the immediately preceding gallows when the outer pointer lies on ch."
+question = "Can k, t, p, f, ch and q each bring every reader to a fixed place in a single key?"
+measure = "Number of joint destination assignments admitting all 17 inputs at all 68 starts."
+null = "Reassign the two added contacts among ch positions and rotate them together through 68 offsets."
+control = "Direct contacts, exclusion of the marked second bench, VM2, two independent matching algorithms and every start for each two-step reading."
+script = "data/results/2026-12-17_bench_contact/contact.py"
+verdict = "open"
+result = "Two assignments work. All six placements beside ch tie. 48/68 joint rotations tie or beat. Omitting the marked second ch still allows all four gallows and q to reset."
+facts = ["I575"]
 commit = "7fd18f32"
-skripty = ["data/results/2026-12-17_bench_contact/contact.py"]
-soubory = ["key_1.tsv", "key_2.tsv", "layouts.tsv", "plan.md", "report.txt", "two_steps.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_contact/contact.py"]
+files = ["key_1.tsv", "key_2.tsv", "layouts.tsv", "plan.md", "report.txt", "two_steps.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 The [I574 example](../2026-12-17_sync/README.md) includes k and p.

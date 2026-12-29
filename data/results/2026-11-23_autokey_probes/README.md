@@ -1,21 +1,21 @@
 # 2026-11-23 autokey_probes
 
 ```toml
-jmeno = "autokey_probes"
-datum = 2026-11-23
-co = "Probes of the hole \"autokey onto the plaintext letter with an unknown alphabet order\": can the order and the table be found at once, can the table be found with a given order, and does a cut across the space read the manuscript"
-otazka = "The measure recognises the truth for an autokey onto the plaintext letter; the five searches from 20 Nov did not find it. Where does the search break: on the alphabet order, on the table symbol → place, or on the word cut? And does the manuscript read with a cut where the word ending and the front piece of the next word are one symbol (`across`)?"
-mira = "Planted Latin in the shape of the manuscript (eight pages, 3,815 symbols, 17 classes on the row in a secret order, hidden multiple 5): likelihood of the found one against the true table, share of letters returned back, share of symbols on the correct row. For `across`: `move_reader` with the scheme `across`, score by letter triples, margin from the null, battery (`box.battery`)."
-nula = "Words of a line in a different order, by the same code (2 to 4 starts)."
-kontrola = "All the probes are themselves a check with planted text (manuscript shape, without filler, without scribe errors). For `across` planted Latin without a step 1.00 letters back at 68 kinds of symbols and score by triples (at 113 kinds and with score by pairs not); with a step per page 16 of 16, with a step per line 10 of 16."
-skript = "probes in this folder (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; they are not components, they were run from `workbench/b0/2026-11-23_autokey/` of the thread's branch); the scheme `across` is in `scripts/analysis/slovo/move_reader.py` and `state_sweep.py`; `scripts/analysis/slovo/autokey_reader.py` arose from `given_order.py`"
+name = "autokey_probes"
+date = 2026-11-23
+what = "Probes of the hole \"autokey onto the plaintext letter with an unknown alphabet order\": can the order and the table be found at once, can the table be found with a given order, and does a cut across the space read the manuscript"
+question = "The measure recognises the truth for an autokey onto the plaintext letter; the five searches from 20 Nov did not find it. Where does the search break: on the alphabet order, on the table symbol → place, or on the word cut? And does the manuscript read with a cut where the word ending and the front piece of the next word are one symbol (`across`)?"
+measure = "Planted Latin in the shape of the manuscript (eight pages, 3,815 symbols, 17 classes on the row in a secret order, hidden multiple 5): likelihood of the found one against the true table, share of letters returned back, share of symbols on the correct row. For `across`: `move_reader` with the scheme `across`, score by letter triples, margin from the null, battery (`box.battery`)."
+null = "Words of a line in a different order, by the same code (2 to 4 starts)."
+control = "All the probes are themselves a check with planted text (manuscript shape, without filler, without scribe errors). For `across` planted Latin without a step 1.00 letters back at 68 kinds of symbols and score by triples (at 113 kinds and with score by pairs not); with a step per page 16 of 16, with a step per line 10 of 16."
+script = "probes in this folder (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; they are not components, they were run from `workbench/b0/2026-11-23_autokey/` of the thread's branch); the scheme `across` is in `scripts/analysis/slovo/move_reader.py` and `state_sweep.py`; `scripts/analysis/slovo/autokey_reader.py` arose from `given_order.py`"
 commit = "see git log"
-verdikt = "the order of the alphabet and the table at once cannot be found from a random start (six searches, 0 successes); with the order given EM finds the table (0.97 to 0.99 letters); the cut `across` does not read the manuscript, no"
-vysledek = "without an order: 0 successful starts of more than 50, found 0.35 to 0.49 bit per symbol below the truth, 0.06 to 0.10 letters; order with two places swapped 0 of 6; with a given order starts in two levels (−4.89 and −5.37), successful 9 of 28 on eight pages and 2 of 18 on four; `across` without a step manuscript +0.074 above the nulls, dictionary 0.54 against 0.72 for planted Latin"
-fakta = ["I367", "I368"]
-soubory = ["given_order_*_run.txt", "soft_em_*_run.txt", "window_climb_*_run.txt", "pair_rows_*_run.txt", "across_*_run.txt", "*.py"]
-data_v_gitu = true
-vyplneno = "wheel agent, 24 Nov 2026"
+verdict = "the order of the alphabet and the table at once cannot be found from a random start (six searches, 0 successes); with the order given EM finds the table (0.97 to 0.99 letters); the cut `across` does not read the manuscript, no"
+result = "without an order: 0 successful starts of more than 50, found 0.35 to 0.49 bit per symbol below the truth, 0.06 to 0.10 letters; order with two places swapped 0 of 6; with a given order starts in two levels (−4.89 and −5.37), successful 9 of 28 on eight pages and 2 of 18 on four; `across` without a step manuscript +0.074 above the nulls, dictionary 0.54 against 0.72 for planted Latin"
+facts = ["I367", "I368"]
+files = ["given_order_*_run.txt", "soft_em_*_run.txt", "window_climb_*_run.txt", "pair_rows_*_run.txt", "across_*_run.txt", "*.py"]
+data_in_git = true
+filled = "wheel agent, 24 Nov 2026"
 ```
 
 **Question.** RemoteFox on 10 Nov 2026: "I set the disc to the last letter of the previous word, or something like that"; on 19 Nov: "then brute force over autokeys on X different variants". The autokey onto the plaintext letter with the alphabet on the row in an unknown order had remained since 20 Nov as a named hole: the measure recognises the truth, the search does not find it. The probes say where it breaks.

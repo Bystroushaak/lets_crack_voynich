@@ -1,22 +1,22 @@
 # M66: Unified 21/21 Constructive Codex + Within-Line Gallows-State Closure (0 Plaintext, 100% RT)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m66_unified_21_closure"
-rodina = "astrolab_lab"
-co = "A single compact 100%-RT generator (M66, extending M59FullCodexPMEWheel trained strictly on ODD folios, 0 plaintext) with the three beyond-1-step within-line gallows states surviving M64 plus the M63 FIRST_LINE topic-sharing fix."
-otazka = "Does a single compact 100%-RT generator match all 21 hard fingerprints of Currier B simultaneously?"
-mira = "The 21 fingerprints [1-21] (len, TTR1k, Hapax%, h2, rig, RealB, seam, AA<ABA, FIRST<DIFF<BODY, BERK t/ee bG, int_gal=4, STICK gap>=2, FIRST_NOPF and others) for M66 against the M59 baseline, CURRIER_B_ZL and CURRIER_B_IT."
-nula = "The M59 baseline (18/18, ODD-trained, 0 plaintext) as the comparison generator without the three within-line gallows states and the FIRST_LINE fix."
-kontrola = "100.00% RT across all 23,084 generated tokens, trained strictly on ODD folios; passed."
-skript = "data/results/2026-12-24_lab_m66_unified_21_closure/machine.py"
-verdikt = "partly"
-vysledek = "M66 hits 20/21 cleanly and improves [19a, 19b, 21] over M59 (BERK t bG +3.53 vs +0.48, BERK ee bG -2.09 vs +0.44), with int_gal=4 climb +6.7 pp and gap>=2 +1.46 pp at about half of Currier B's amplitude and lag+1 dipped to -0.07."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m66_unified_21_closure/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m66_unified_21_closure/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m66_unified_21_closure"
+family = "astrolab_lab"
+what = "A single compact 100%-RT generator (M66, extending M59FullCodexPMEWheel trained strictly on ODD folios, 0 plaintext) with the three beyond-1-step within-line gallows states surviving M64 plus the M63 FIRST_LINE topic-sharing fix."
+question = "Does a single compact 100%-RT generator match all 21 hard fingerprints of Currier B simultaneously?"
+measure = "The 21 fingerprints [1-21] (len, TTR1k, Hapax%, h2, rig, RealB, seam, AA<ABA, FIRST<DIFF<BODY, BERK t/ee bG, int_gal=4, STICK gap>=2, FIRST_NOPF and others) for M66 against the M59 baseline, CURRIER_B_ZL and CURRIER_B_IT."
+null = "The M59 baseline (18/18, ODD-trained, 0 plaintext) as the comparison generator without the three within-line gallows states and the FIRST_LINE fix."
+control = "100.00% RT across all 23,084 generated tokens, trained strictly on ODD folios; passed."
+script = "data/results/2026-12-24_lab_m66_unified_21_closure/machine.py"
+verdict = "partly"
+result = "M66 hits 20/21 cleanly and improves [19a, 19b, 21] over M59 (BERK t bG +3.53 vs +0.48, BERK ee bG -2.09 vs +0.44), with int_gal=4 climb +6.7 pp and gap>=2 +1.46 pp at about half of Currier B's amplitude and lag+1 dipped to -0.07."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m66_unified_21_closure/machine.py"]
+files = ["data/results/2026-12-24_lab_m66_unified_21_closure/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m66_unified_21_closure, lab code M66), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

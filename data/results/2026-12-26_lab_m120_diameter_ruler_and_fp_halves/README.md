@@ -1,22 +1,22 @@
 # M120 (Task 35): Ruler through the centre (`theta` + `theta+180°`) on the literal `f57v` and the asymmetry of the halves `f` (Q1–Q2) vs `p` (Q3–Q4) in clean prose `P*` (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m120_diameter_ruler_and_fp_halves"
-rodina = "astrolab_lab"
-co = "Two tests: a ruler through the centre of the literal `f57v` (`DiameterWheel`) on clean pages, and a switch of the halves `f` vs `p` in Currier B."
-otazka = "Does a ruler through the centre (a piece at `theta` joined with a piece at `theta+180°`) read the clean pages, and does a half-switch `f` vs `p` separate paragraph bodies or the next words?"
-mira = "Part 1: `CovGlob%`, `CovStep%`, `H_parse` against pure rotation. Part 2: `L2_diff` of the 5-component profile (`t/(k+t), q-, ee, -edy, -aiin`) after `f` vs `p` (`FIRST_LINE`, `BODY_WIN5`), z and p/300."
-nula = "300x pure circular rotation of the rings (part 1); 300x within-folio permutation (part 2)."
-kontrola = "`DiameterWheel` 100.0 % RT on `1 000` symbols of Latin; `PLANT_DIAM_100`; `PLANT_FP_SW` (100 % RT): `z = +5.71, 0/300`."
-skript = "data/results/2026-12-26_lab_m120_diameter_ruler_and_fp_halves/machine.py"
-verdikt = "no"
-vysledek = "Both branches FAILED: the ruler through the centre on the literal `f57v` is worse than 300x pure rotation on `f58r/v` and `f66r` (`CovStep p = 288–300/300`, `H_parse 276–291/300`), and the `f` vs `p` half-switch in Currier B separates neither paragraph bodies after `FIRST_LINE` (`p = 97–161/300`) nor the next 5 words in `BODY` (`p = 146–177/300`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m120_diameter_ruler_and_fp_halves/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m120_diameter_ruler_and_fp_halves"
+family = "astrolab_lab"
+what = "Two tests: a ruler through the centre of the literal `f57v` (`DiameterWheel`) on clean pages, and a switch of the halves `f` vs `p` in Currier B."
+question = "Does a ruler through the centre (a piece at `theta` joined with a piece at `theta+180°`) read the clean pages, and does a half-switch `f` vs `p` separate paragraph bodies or the next words?"
+measure = "Part 1: `CovGlob%`, `CovStep%`, `H_parse` against pure rotation. Part 2: `L2_diff` of the 5-component profile (`t/(k+t), q-, ee, -edy, -aiin`) after `f` vs `p` (`FIRST_LINE`, `BODY_WIN5`), z and p/300."
+null = "300x pure circular rotation of the rings (part 1); 300x within-folio permutation (part 2)."
+control = "`DiameterWheel` 100.0 % RT on `1 000` symbols of Latin; `PLANT_DIAM_100`; `PLANT_FP_SW` (100 % RT): `z = +5.71, 0/300`."
+script = "data/results/2026-12-26_lab_m120_diameter_ruler_and_fp_halves/machine.py"
+verdict = "no"
+result = "Both branches FAILED: the ruler through the centre on the literal `f57v` is worse than 300x pure rotation on `f58r/v` and `f66r` (`CovStep p = 288–300/300`, `H_parse 276–291/300`), and the `f` vs `p` half-switch in Currier B separates neither paragraph bodies after `FIRST_LINE` (`p = 97–161/300`) nor the next 5 words in `BODY` (`p = 146–177/300`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m120_diameter_ruler_and_fp_halves/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m120_diameter_ruler_and_fp_halves), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

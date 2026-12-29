@@ -1,22 +1,22 @@
 # M31: Granularity of one word `(P|M|E)` without cumulative state (2 letters vs 1 syllable vs 1 Latin word)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m31_word_granularity"
-rodina = "astrolab_lab"
-co = "Five reversible machines (G1 / G1h 2 continuous Latin letters per word, G1-3 3 letters, G2 1 Latin syllable, G3 1 whole Latin word) over real medieval Latin, each producing one Voynichese word (M_t, E_t) under a context prefix P_t."
-otazka = "If no cumulative state beyond 1 word is carried in Currier B (I677, M15/16/18/28/29), what unit of medieval Latin does one Voynichese word (M_t, E_t) under the context prefix P_t carry?"
-mira = "MI in mbit above a paired null and ratio = (E->M|P) / (M;E), plus M->M|E, E->E1, E->E2, AA vs ABA and TTR1k."
-nula = "200 matched nulls (paired null) for each MI."
-kontrola = "Within-page control (folio, P_{t+1}) on Currier B: E->M|(folio,P) = +62.7 ZL / +59.1 mbit IT (0/60); the author reports no separate planted-signal calibration."
-skript = "data/results/2026-12-24_lab_m31_word_granularity/machine.py"
-verdikt = "partly"
-vysledek = "Currier B ratio = 0.140 / 0.141 / 0.137; G1 / G1h fail (ratio 0.437, 0.405 with homophony), G1-3 fails (0.827), G3 fails (0.025, AA = 7.59 %); G2 is closest (ratio 0.140, E->E1 +43.6, E->E2 +11.6, AA 0.76 % < ABA 0.92 %) but breaks on M->M|E (+205.9 vs +15-31) and TTR1k (0.188 vs 0.445)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m31_word_granularity/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m31_word_granularity/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m31_word_granularity"
+family = "astrolab_lab"
+what = "Five reversible machines (G1 / G1h 2 continuous Latin letters per word, G1-3 3 letters, G2 1 Latin syllable, G3 1 whole Latin word) over real medieval Latin, each producing one Voynichese word (M_t, E_t) under a context prefix P_t."
+question = "If no cumulative state beyond 1 word is carried in Currier B (I677, M15/16/18/28/29), what unit of medieval Latin does one Voynichese word (M_t, E_t) under the context prefix P_t carry?"
+measure = "MI in mbit above a paired null and ratio = (E->M|P) / (M;E), plus M->M|E, E->E1, E->E2, AA vs ABA and TTR1k."
+null = "200 matched nulls (paired null) for each MI."
+control = "Within-page control (folio, P_{t+1}) on Currier B: E->M|(folio,P) = +62.7 ZL / +59.1 mbit IT (0/60); the author reports no separate planted-signal calibration."
+script = "data/results/2026-12-24_lab_m31_word_granularity/machine.py"
+verdict = "partly"
+result = "Currier B ratio = 0.140 / 0.141 / 0.137; G1 / G1h fail (ratio 0.437, 0.405 with homophony), G1-3 fails (0.827), G3 fails (0.025, AA = 7.59 %); G2 is closest (ratio 0.140, E->E1 +43.6, E->E2 +11.6, AA 0.76 % < ABA 0.92 %) but breaks on M->M|E (+205.9 vs +15-31) and TTR1k (0.188 vs 0.445)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m31_word_granularity/machine.py"]
+files = ["data/results/2026-12-24_lab_m31_word_granularity/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m31_word_granularity, lab code M31), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

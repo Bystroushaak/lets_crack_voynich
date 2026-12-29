@@ -1,25 +1,25 @@
 # 2026-10-19 kostra_gate_word
 
 ```toml
-jmeno = "kostra_gate_word"
-datum = 2026-10-19
+name = "kostra_gate_word"
+date = 2026-10-19
 datum_zdroj = "git: commit 83de6129, which added the oldest file"
-rodina = ""
-co = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker."
-otazka = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker. Two questions per device, answered without a key search, in minutes:"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/kostra_gate.py"
-skripty = ["scripts/archive/kostra_gate.py"]
+family = ""
+what = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker."
+question = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker. Two questions per device, answered without a key search, in minutes:"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/kostra_gate.py"
+scripts = ["scripts/archive/kostra_gate.py"]
 commit = "83de6129"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["kostra_gate_word_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["kostra_gate_word_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker.

@@ -1,23 +1,23 @@
 # The line above an attached y (I550)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "prior"
-rodina = "astra"
-co = "Check whether the last visible unit on the line above predicts the o at word three of I549."
-otazka = "Does the preceding ending matter less after an attached y than after other A21 signs?"
-mira = "Within-page conditional odds for a preceding y ending and an o start at word three, plus a direct interaction."
-nula = "Condition on ending and outcome counts by page and sign. For the interaction also hold total overlaps fixed."
-kontrola = "Exact power by tilting, integer enumeration, a synthetic channel, IT, matched bases and plain spaces."
-skript = "data/results/2026-12-16_prior/run.py"
-verdikt = "open"
-vysledek = "After opening y, 22/76 versus 45/156. Only 23 pages inform the conditional contrast. No reliable evidence of attenuation or persistence."
-fakta = ["I550"]
-skripty = ["data/results/2026-12-16_prior/run.py", "data/results/2026-12-16_prior/lines_prior.py", "data/results/2026-12-16_prior/law.py", "data/results/2026-12-16_prior/verify.py", "data/results/2026-12-16_prior/check.py", "data/results/2026-12-16_prior/selection.py"]
+date = "2026-12-16"
+name = "prior"
+family = "astra"
+what = "Check whether the last visible unit on the line above predicts the o at word three of I549."
+question = "Does the preceding ending matter less after an attached y than after other A21 signs?"
+measure = "Within-page conditional odds for a preceding y ending and an o start at word three, plus a direct interaction."
+null = "Condition on ending and outcome counts by page and sign. For the interaction also hold total overlaps fixed."
+control = "Exact power by tilting, integer enumeration, a synthetic channel, IT, matched bases and plain spaces."
+script = "data/results/2026-12-16_prior/run.py"
+verdict = "open"
+result = "After opening y, 22/76 versus 45/156. Only 23 pages inform the conditional contrast. No reliable evidence of attenuation or persistence."
+facts = ["I550"]
+scripts = ["data/results/2026-12-16_prior/run.py", "data/results/2026-12-16_prior/lines_prior.py", "data/results/2026-12-16_prior/law.py", "data/results/2026-12-16_prior/verify.py", "data/results/2026-12-16_prior/check.py", "data/results/2026-12-16_prior/selection.py"]
 commit = "4b241881"
-soubory = ["plan.md", "selection.md", "zl.tsv", "it.tsv", "counts.tsv", "conditional.tsv", "omnibus.tsv", "selection.tsv", "run.txt", "selection.txt", "verify.txt", "check.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["plan.md", "selection.md", "zl.tsv", "it.tsv", "counts.tsv", "conditional.tsv", "omnibus.tsv", "selection.tsv", "run.txt", "selection.txt", "verify.txt", "check.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 [Line 7 on f79v](https://voynich.rfox.eu/site/g/i/data/scans/f79v.jpg.html#f79v.7.8)

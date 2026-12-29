@@ -1,22 +1,22 @@
 # One track walked two ways: forward along the line, back down the margin. The mirror holds, the ring does not
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_two_way_track"
-rodina = "astrolab_lab"
-co = "A RingWalk machine on one ring of the nine frequent starts, forward for the first signs of the words of a line and backward for the first signs of the lines, write(read(x)) == x on 2390 / 2323 runs along lines and 437 / 430 down (ZL / IT)."
-otazka = "Does a hand that walks one ring of starts forward from word to word and goes one step back for every new line write both the order of starts along a line and the order of line starts down the margin?"
-mira = "Correlation of the two 'forward minus backward' tables over all 36 pairs of signs, and the sum of the ring learned on inner words only, turned round, judged on the line starts, as z against the nulls inside and rank and as the number of the 40,320 rings at least as good."
-nula = "Relabelings of the signs of the margin table (20,000), nulls inside (dealt inside the paragraph) and rank (dealt among lines with the same place in their paragraphs), and all 40,320 directed rounds through nine signs."
-kontrola = "Plants mirror at strength 0.25 / 0.10 are seen in 14/20 and 13/20 texts (ZL, IT; mean z +6.7 / +2.6 and +6.7 / +3.0), but a plant of a foreign ring (a direction with no mirror) is above +2.5 in 5/20 texts, so the nulls inside and rank alone do not suffice and the judgment is made against rings and relabelings."
-skript = "data/results/2026-12-25_lab_two_way_track/machine.py"
-verdikt = "partly"
-vysledek = "Mirror holds without a ring search (r −0.42 as low in 96/20000 relabelings in ZL, r −0.47 in 41/20000 in IT, carried by three pairs around q), but the ring over all nine signs does not: the turned ring is among the best 0.8 % of rings in ZL (326 of 40,320) and 11 % in IT (4517)."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_two_way_track/machine.py"]
-soubory = ["data/results/2026-12-25_lab_two_way_track/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_two_way_track"
+family = "astrolab_lab"
+what = "A RingWalk machine on one ring of the nine frequent starts, forward for the first signs of the words of a line and backward for the first signs of the lines, write(read(x)) == x on 2390 / 2323 runs along lines and 437 / 430 down (ZL / IT)."
+question = "Does a hand that walks one ring of starts forward from word to word and goes one step back for every new line write both the order of starts along a line and the order of line starts down the margin?"
+measure = "Correlation of the two 'forward minus backward' tables over all 36 pairs of signs, and the sum of the ring learned on inner words only, turned round, judged on the line starts, as z against the nulls inside and rank and as the number of the 40,320 rings at least as good."
+null = "Relabelings of the signs of the margin table (20,000), nulls inside (dealt inside the paragraph) and rank (dealt among lines with the same place in their paragraphs), and all 40,320 directed rounds through nine signs."
+control = "Plants mirror at strength 0.25 / 0.10 are seen in 14/20 and 13/20 texts (ZL, IT; mean z +6.7 / +2.6 and +6.7 / +3.0), but a plant of a foreign ring (a direction with no mirror) is above +2.5 in 5/20 texts, so the nulls inside and rank alone do not suffice and the judgment is made against rings and relabelings."
+script = "data/results/2026-12-25_lab_two_way_track/machine.py"
+verdict = "partly"
+result = "Mirror holds without a ring search (r −0.42 as low in 96/20000 relabelings in ZL, r −0.47 in 41/20000 in IT, carried by three pairs around q), but the ring over all nine signs does not: the turned ring is among the best 0.8 % of rings in ZL (326 of 40,320) and 11 % in IT (4517)."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_two_way_track/machine.py"]
+files = ["data/results/2026-12-25_lab_two_way_track/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_two_way_track), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

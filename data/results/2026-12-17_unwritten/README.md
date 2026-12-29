@@ -1,23 +1,23 @@
 # What if the unwritten signs are commands? (I558)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "unwritten"
-rodina = "astra"
-co = "Use VM2 for the I555 shared turn and let rare row signs or marked output items trigger a different action."
-otazka = "Do the actual five positions give better continuous readings than displaced positions? Can a command copy the input letter?"
-mira = "Held ZL pair and triple coverage across five folio folds, then complete paths on 4946 gapless strips."
-nula = "No commands, 16 displaced flag layouts, within-strip character shuffles and 16 cyclic shifts of the demonstration Latin alphabet."
-kontrola = "Planted five-command recovery, all VM2 cells, I555 agreement on every strip at both homes, explicit paths and unit-boundary controls."
-skript = "data/results/2026-12-17_unwritten/commands.py"
-verdikt = "partly"
-vysledek = "At home 32 the five marks lead the pair and triple screen but rank 14/17 on whole strips. Requiring literal copies to be complete transcription units removes 951 of 1133 apparent gains at home 19."
-fakta = ["I558"]
+date = "2026-12-17"
+name = "unwritten"
+family = "astra"
+what = "Use VM2 for the I555 shared turn and let rare row signs or marked output items trigger a different action."
+question = "Do the actual five positions give better continuous readings than displaced positions? Can a command copy the input letter?"
+measure = "Held ZL pair and triple coverage across five folio folds, then complete paths on 4946 gapless strips."
+null = "No commands, 16 displaced flag layouts, within-strip character shuffles and 16 cyclic shifts of the demonstration Latin alphabet."
+control = "Planted five-command recovery, all VM2 cells, I555 agreement on every strip at both homes, explicit paths and unit-boundary controls."
+script = "data/results/2026-12-17_unwritten/commands.py"
+verdict = "partly"
+result = "At home 32 the five marks lead the pair and triple screen but rank 14/17 on whole strips. Requiring literal copies to be complete transcription units removes 951 of 1133 apparent gains at home 19."
+facts = ["I558"]
 commit = "94b61885"
-skripty = ["data/results/2026-12-17_unwritten/commands.py", "data/results/2026-12-17_unwritten/vm_contacts.py", "data/results/2026-12-17_unwritten/continuous.py", "data/results/2026-12-17_unwritten/literal.py", "data/results/2026-12-17_unwritten/boundaries.py", "data/results/2026-12-17_unwritten/audit.py", "data/results/2026-12-17_unwritten/verify.py"]
-soubory = ["plan.md", "details.md", "shared.vm2", "vm.txt", "plant.txt", "commands.txt", "rotations.tsv", "transfer.tsv", "uniform.tsv", "rotated.tsv", "keys.tsv", "literal.tsv", "boundaries.tsv", "audit.tsv", "individual.tsv", "paths.tsv", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_unwritten/commands.py", "data/results/2026-12-17_unwritten/vm_contacts.py", "data/results/2026-12-17_unwritten/continuous.py", "data/results/2026-12-17_unwritten/literal.py", "data/results/2026-12-17_unwritten/boundaries.py", "data/results/2026-12-17_unwritten/audit.py", "data/results/2026-12-17_unwritten/verify.py"]
+files = ["plan.md", "details.md", "shared.vm2", "vm.txt", "plant.txt", "commands.txt", "rotations.tsv", "transfer.tsv", "uniform.tsv", "rotated.tsv", "keys.tsv", "literal.tsv", "boundaries.tsv", "audit.tsv", "individual.tsv", "paths.tsv", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **A short-window winner falls to 14th of 17 on whole strips.** Another

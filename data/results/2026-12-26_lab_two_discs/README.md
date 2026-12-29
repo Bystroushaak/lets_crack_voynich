@@ -1,22 +1,22 @@
 # Two discs, prefix and core, one turned per word: a turned prefix leaves the core standing, and B's cores barely repeat
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_two_discs"
-rodina = "astrolab_lab"
-co = "Prefix disc of NP places (B's prefixes of core words dealt to them) and core disc of 17 places (free_homo's pools); Latin `s` = step 0, NP - 1 letters turn the prefix disc by 1..NP-1, the rest turn the core disc by distinct steps; B's ends kept; reader: places of prefix and core, difference to the previous word -> the move -> the letter."
-otazka = "If the hand turns either the prefix disc or the core disc per word, does a changed prefix mean a standing core, as B's core repeat (more when the prefix changes) would need?"
-mira = "Core repeat = observed / in-line shuffle of whole core words for adjacent words with a core, split by same and different prefix, and the share of prefix changes."
-nula = "In-line shuffle of whole core words (as prefix_key/diag.py)."
-kontrola = "Round trip on every line, line start = 0, 0; TWO_DISCS with NP = 3, 5, 6."
-skript = "data/results/2026-12-26_lab_two_discs/machine.py"
-verdikt = "no"
-vysledek = "B ZL / IT repeats the core x0.99 / x1.02 with the same prefix and x1.13 / x1.16 with a different one (59 % prefix changes), TWO_DISCS gives x3.14-4.79 with a different prefix (NP = 3), x3.60-3.63 (NP = 5), x4.24-4.41 (NP = 6) and changes the prefix only in 15-38 % of words: it falls."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_two_discs/machine.py"]
-soubory = ["data/results/2026-12-26_lab_two_discs/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_two_discs"
+family = "astrolab_lab"
+what = "Prefix disc of NP places (B's prefixes of core words dealt to them) and core disc of 17 places (free_homo's pools); Latin `s` = step 0, NP - 1 letters turn the prefix disc by 1..NP-1, the rest turn the core disc by distinct steps; B's ends kept; reader: places of prefix and core, difference to the previous word -> the move -> the letter."
+question = "If the hand turns either the prefix disc or the core disc per word, does a changed prefix mean a standing core, as B's core repeat (more when the prefix changes) would need?"
+measure = "Core repeat = observed / in-line shuffle of whole core words for adjacent words with a core, split by same and different prefix, and the share of prefix changes."
+null = "In-line shuffle of whole core words (as prefix_key/diag.py)."
+control = "Round trip on every line, line start = 0, 0; TWO_DISCS with NP = 3, 5, 6."
+script = "data/results/2026-12-26_lab_two_discs/machine.py"
+verdict = "no"
+result = "B ZL / IT repeats the core x0.99 / x1.02 with the same prefix and x1.13 / x1.16 with a different one (59 % prefix changes), TWO_DISCS gives x3.14-4.79 with a different prefix (NP = 3), x3.60-3.63 (NP = 5), x4.24-4.41 (NP = 6) and changes the prefix only in 15-38 % of words: it falls."
+facts = []
+scripts = ["data/results/2026-12-26_lab_two_discs/machine.py"]
+files = ["data/results/2026-12-26_lab_two_discs/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_two_discs), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It loads code of `2026-12-26_lab_prefix_key`.

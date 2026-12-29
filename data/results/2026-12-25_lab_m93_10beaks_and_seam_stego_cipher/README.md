@@ -1,22 +1,22 @@
 # M93: Geometry of all 10 `v`-beaks of `f57v` (`R1–R4`) and 100 % RT seam-compatible ciphers (`M89 × M91`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m93_10beaks_and_seam_stego_cipher"
-rodina = "astrolab_lab"
-co = "The exact physical geometry of all 10 `v`-beaks on `f57v` against independent rotation of the rings, and five 100 % RT seam-compatible ciphers under 10 classical and 4 new residual walls."
-otazka = "Do the 10 `v`-beaks of `f57v` form a real cluster or a home mark across the four rings, and can a seam-compatible cipher with a 10-beak FSM mask escape all general cryptanalytic detectors?"
-mira = "Spans, distances and coincidences of the bare `v` beaks and of the 9 unwritten marks of `R1/R3/R4` against the 20 marks of `R2`; for the ciphers `E→P/P→E`, `SH→q`, `AA/ABA`, `K3`, `Hapax`, `TTR1k`, `K4_SD`, `D1_ResMI`, `D2_LZMA`, `B_ResMI`, `B_AC1`."
-nula = "`10 000x` independent circular rotation of `R1, R3, R4` against `R2` (geometry); `100x`/`40x` within-paragraph shuffle keeping `(end of the last word + bench ch/sh)` (ciphers); the input-free `SC0_FREE_HAND`."
-kontrola = "All 5 ciphers passed 100.0 % Round-Trip (`23 084` Latin symbols of `Egerton747`, across `83` folios of B)."
-skript = "data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/machine.py"
-verdikt = "open"
-vysledek = "The three bare `v` anchored at `Q0 = 308.55°` have `max dist = 14.57°`, `12 / 10 000 (0.12 %)` (`44 / 10 000 = 0.44 %` corrected for any quarter of `R2`); a 10-beak FSM mask at `2 bits/word` (`SC3B_10FSM_2BIT`) escapes all general detectors (`K3 = 0.00×`, `D1_ResMI = +3.2 mbit, 10/40`); real Currier B has a strongly positive `B_AC1` (`ZL +0.0369, 0/40`, `IT +0.0266, 0/40`)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m93_10beaks_and_seam_stego_cipher"
+family = "astrolab_lab"
+what = "The exact physical geometry of all 10 `v`-beaks on `f57v` against independent rotation of the rings, and five 100 % RT seam-compatible ciphers under 10 classical and 4 new residual walls."
+question = "Do the 10 `v`-beaks of `f57v` form a real cluster or a home mark across the four rings, and can a seam-compatible cipher with a 10-beak FSM mask escape all general cryptanalytic detectors?"
+measure = "Spans, distances and coincidences of the bare `v` beaks and of the 9 unwritten marks of `R1/R3/R4` against the 20 marks of `R2`; for the ciphers `E→P/P→E`, `SH→q`, `AA/ABA`, `K3`, `Hapax`, `TTR1k`, `K4_SD`, `D1_ResMI`, `D2_LZMA`, `B_ResMI`, `B_AC1`."
+null = "`10 000x` independent circular rotation of `R1, R3, R4` against `R2` (geometry); `100x`/`40x` within-paragraph shuffle keeping `(end of the last word + bench ch/sh)` (ciphers); the input-free `SC0_FREE_HAND`."
+control = "All 5 ciphers passed 100.0 % Round-Trip (`23 084` Latin symbols of `Egerton747`, across `83` folios of B)."
+script = "data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/machine.py"
+verdict = "open"
+result = "The three bare `v` anchored at `Q0 = 308.55°` have `max dist = 14.57°`, `12 / 10 000 (0.12 %)` (`44 / 10 000 = 0.44 %` corrected for any quarter of `R2`); a 10-beak FSM mask at `2 bits/word` (`SC3B_10FSM_2BIT`) escapes all general detectors (`K3 = 0.00×`, `D1_ResMI = +3.2 mbit, 10/40`); real Currier B has a strongly positive `B_AC1` (`ZL +0.0369, 0/40`, `IT +0.0266, 0/40`)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/machine.py"]
+files = ["data/results/2026-12-25_lab_m93_10beaks_and_seam_stego_cipher/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m93_10beaks_and_seam_stego_cipher), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-24_lab_m68_zipf_two_speed_detector`, `2026-12-24_lab_m70_two_speed_cryptanalysis`, `2026-12-24_lab_m77_enigma_depth_3_4_rings`, `2026-12-25_lab_m85_unwritten_fsm_wheel`, `2026-12-25_lab_m89_f57v_four_beaks_moves`.

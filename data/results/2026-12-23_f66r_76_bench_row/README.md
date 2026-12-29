@@ -1,22 +1,22 @@
 # A bench as a flag for "this gallows is the row sign": not judged by a thread on the drawn wheel
 
 ```toml
-datum = "2026-12-23"
-jmeno = "f66r_76_bench_row"
-rodina = "fable_astrolab"
-co = "The first of four alternatives RemoteFox listed with maybe on 1 Nov 2026: a gallows taken from the row is written into a bench."
-otazka = "Can one thread on the drawn wheel test the rule, and where does the scribe's text have a bench / bare choice at all?"
-mira = "Bench words the thread writes; benches against bare gallows by context on f85r1 and f66r."
-nula = "none (not judged)."
-kontrola = "See the text below; checked by the wheel agent as noted in the facts."
-skript = "data/results/2026-12-23_f66r_76_bench_row/bench_row.py"
-verdikt = "not judged"
-vysledek = "the thread writes 3 of 31 bench words; a bench / bare choice exists only after o, at the word start and after e."
-fakta = []
-skripty = ["data/results/2026-12-23_f66r_76_bench_row/bench_row.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "24 Dec 2026"
+date = "2026-12-23"
+name = "f66r_76_bench_row"
+family = "fable_astrolab"
+what = "The first of four alternatives RemoteFox listed with maybe on 1 Nov 2026: a gallows taken from the row is written into a bench."
+question = "Can one thread on the drawn wheel test the rule, and where does the scribe's text have a bench / bare choice at all?"
+measure = "Bench words the thread writes; benches against bare gallows by context on f85r1 and f66r."
+null = "none (not judged)."
+control = "See the text below; checked by the wheel agent as noted in the facts."
+script = "data/results/2026-12-23_f66r_76_bench_row/bench_row.py"
+verdict = "not judged"
+result = "the thread writes 3 of 31 bench words; a bench / bare choice exists only after o, at the word start and after e."
+facts = []
+scripts = ["data/results/2026-12-23_f66r_76_bench_row/bench_row.py"]
+files = []
+data_in_git = true
+filled = "24 Dec 2026"
 ```
 
 

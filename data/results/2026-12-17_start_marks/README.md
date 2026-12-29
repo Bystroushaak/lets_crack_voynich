@@ -1,23 +1,23 @@
 # What does the reader need to know at the start? (I561)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "start_marks"
-rodina = "astra"
-co = "Recover an unknown starting position or just the message in the reversible I560 examples."
-otazka = "How many opening symbols suffice if the sender may choose any starting position?"
-mira = "Minimum number of distinct labels and minimum length of a fixed known input prefix."
-nula = "No marking, quarter, position within quarter and equal or variable contiguous sectors. Compare separated and joined outputs."
-kontrola = "Conflict witnesses, cliques and verified colourings. Independent character comparisons for writer 57. Two hidden-start round trips per test."
-skript = "data/results/2026-12-17_start_marks/labels.py"
-verdikt = "partly"
-vysledek = "Five labels are necessary and sufficient for all 48 starts of writer 57. The prefix do also recovers the start without an external label. The result is a property of a constructed cipher."
-fakta = ["I561"]
+date = "2026-12-17"
+name = "start_marks"
+family = "astra"
+what = "Recover an unknown starting position or just the message in the reversible I560 examples."
+question = "How many opening symbols suffice if the sender may choose any starting position?"
+measure = "Minimum number of distinct labels and minimum length of a fixed known input prefix."
+null = "No marking, quarter, position within quarter and equal or variable contiguous sectors. Compare separated and joined outputs."
+control = "Conflict witnesses, cliques and verified colourings. Independent character comparisons for writer 57. Two hidden-start round trips per test."
+script = "data/results/2026-12-17_start_marks/labels.py"
+verdict = "partly"
+result = "Five labels are necessary and sufficient for all 48 starts of writer 57. The prefix do also recovers the start without an external label. The result is a property of a constructed cipher."
+facts = ["I561"]
 commit = "5431be63"
-skripty = ["data/results/2026-12-17_start_marks/graph.py", "data/results/2026-12-17_start_marks/labels.py", "data/results/2026-12-17_start_marks/cues.py", "data/results/2026-12-17_start_marks/verify.py", "data/results/2026-12-17_start_marks/opening.py"]
-soubory = ["plan.md", "cue_plan.md", "labels.tsv", "labels.txt", "edges.tsv", "practical.tsv", "sizes.tsv", "cue57.tsv", "cues.tsv", "cues.txt", "openings.tsv", "opening.txt", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_start_marks/graph.py", "data/results/2026-12-17_start_marks/labels.py", "data/results/2026-12-17_start_marks/cues.py", "data/results/2026-12-17_start_marks/verify.py", "data/results/2026-12-17_start_marks/opening.py"]
+files = ["plan.md", "cue_plan.md", "labels.tsv", "labels.txt", "edges.tsv", "practical.tsv", "sizes.tsv", "cue57.tsv", "cues.tsv", "cues.txt", "openings.tsv", "opening.txt", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **One of five symbols can tell the reader enough to recover one of

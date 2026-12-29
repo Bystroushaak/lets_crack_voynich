@@ -1,18 +1,18 @@
 # Explorer word links are not native label text
 
 ```toml
-datum = 2026-12-16
-jmeno = "explorer_projection"
-rodina = ""
-co = "External report: label, circular and radial tokens dropped by the SSR Explorer v1.3.1 word projection."
-otazka = "Can words linked to the ZL3b spine in SSR Explorer stand in for the native IVTFF text?"
-mira = "Native parsed L/C/R tokens vs. linked words per edition, at keys shared with the ZL spine; label-minus-prose q-initial frequency on 36 IT page sides."
-nula = ""
-kontrola = "Ordered-subsequence check of retained words; pinned SHA-256 of ZL3b-n, IT2a-n and RF1b-er."
-skript = ""
-verdikt = "exploratory"
-vysledek = "IT2a loses 91 of 1,045 label, 239 of 2,029 circular and 27 of 353 radial tokens in the projection; use native IVTFF text for text statistics."
-fakta = []
+date = 2026-12-16
+name = "explorer_projection"
+family = ""
+what = "External report: label, circular and radial tokens dropped by the SSR Explorer v1.3.1 word projection."
+question = "Can words linked to the ZL3b spine in SSR Explorer stand in for the native IVTFF text?"
+measure = "Native parsed L/C/R tokens vs. linked words per edition, at keys shared with the ZL spine; label-minus-prose q-initial frequency on 36 IT page sides."
+null = ""
+control = "Ordered-subsequence check of retained words; pinned SHA-256 of ZL3b-n, IT2a-n and RF1b-er."
+script = ""
+verdict = "exploratory"
+result = "IT2a loses 91 of 1,045 label, 239 of 2,029 circular and 27 of 353 radial tokens in the projection; use native IVTFF text for text statistics."
+facts = []
 ```
 
 SSR Explorer v1.3.1 links words from other editions to a ZL3b word spine. A blank link can mean that the word boundaries did not align, even when the other edition contains a reading. Use the native IVTFF line for text statistics and the linked word fields for geometry. Do not treat an unlinked reading as missing text or missing ink.

@@ -1,22 +1,22 @@
 # A line written with the discs standing still: no
 
 ```toml
-datum = "2026-12-24"
-jmeno = "f66r_51_rigid_line"
-rodina = "fable_astrolab"
-co = "A line written at one turn of the inner disc: a word is the front and the rest under one thread, the fronts and rests on the discs learned from language B, not taken from f57v."
-otazka = "Do two words of one line with the same front share the rest more often than such words of neighbouring lines at the same distance?"
-mira = "Share of same rests among pairs of words with the same front, 3 to 9 words apart in a paragraph, inside one line minus in neighbouring lines, matched by distance; first and last word of a line left out."
-nula = "The same count with the line breaks of every paragraph moved by a random number of words, 1000 times."
-kontrola = "Lines written by the machine from Latin letters: seen in 20 of 20 texts when a quarter of the lines are planted, in 5 of 20 at a tenth."
-skript = "data/results/2026-12-24_f66r_51_rigid_line/rigid_line.py"
-verdikt = "no"
-vysledek = "Same rest in 11.80 % of the pairs inside a line and in 11.70 % in neighbouring lines; excess -0.0152 against -0.0049 with moved breaks (z -0.88); IT z +0.21."
-fakta = ["I677"]
-skripty = ["data/results/2026-12-24_f66r_51_rigid_line/rigid_line.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "24 Dec 2026"
+date = "2026-12-24"
+name = "f66r_51_rigid_line"
+family = "fable_astrolab"
+what = "A line written at one turn of the inner disc: a word is the front and the rest under one thread, the fronts and rests on the discs learned from language B, not taken from f57v."
+question = "Do two words of one line with the same front share the rest more often than such words of neighbouring lines at the same distance?"
+measure = "Share of same rests among pairs of words with the same front, 3 to 9 words apart in a paragraph, inside one line minus in neighbouring lines, matched by distance; first and last word of a line left out."
+null = "The same count with the line breaks of every paragraph moved by a random number of words, 1000 times."
+control = "Lines written by the machine from Latin letters: seen in 20 of 20 texts when a quarter of the lines are planted, in 5 of 20 at a tenth."
+script = "data/results/2026-12-24_f66r_51_rigid_line/rigid_line.py"
+verdict = "no"
+result = "Same rest in 11.80 % of the pairs inside a line and in 11.70 % in neighbouring lines; excess -0.0152 against -0.0049 with moved breaks (z -0.88); IT z +0.21."
+facts = ["I677"]
+scripts = ["data/results/2026-12-24_f66r_51_rigid_line/rigid_line.py"]
+files = []
+data_in_git = true
+filled = "24 Dec 2026"
 ```
 
 24 Dec 2026, thread `fable_astrolab`. The question was left open by I676. Fact I677.

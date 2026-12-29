@@ -1,21 +1,21 @@
 # 2026-11-03 short_programs_cuts
 
 ```toml
-jmeno = "short_programs_cuts"
-datum = 2026-11-03
-co = "Fixed cuts as families: an item under the thread is always cut in a program by one rule (34 rules without a choice, each a separate family); control numbers on f58r, cuts driven by state, list of programs and cost, practical test; neighbouring words of f58r differing only in the count of e/i."
-otazka = "How many words of f58r do programs with a fixed cut write, in how many ways, are oil, okain, qokain, daiin, chol, shol writable, and does the cracker read a plant with a fixed cut?"
-mira = "Writable word = some program (1 to 3 steps, P-A, gap letter) under some setting in one quadrant has pieces that compose it; share of the 373 words of f58r. In one way = some / every such program and setting composes it by a single decomposition. Practical test: threshold of practical.py (except for duplicates >= 0.85, exactly >= 0.70)."
-nula = "None: a count of what the rule can write; free cuts (thread, free) alongside as a comparison that reads anything."
-kontrola = "Whole items over all pieces of the wheel 0.614 = 61.4 % from the README of the cracker (agrees). Practical test: 12 plants of the program of the gate with a fixed cut unit, afterx, last2, favourable and valid draw, without scribe errors."
-skript = "scripts/bruteforcers/short_programs/cut_families.py"
+name = "short_programs_cuts"
+date = 2026-11-03
+what = "Fixed cuts as families: an item under the thread is always cut in a program by one rule (34 rules without a choice, each a separate family); control numbers on f58r, cuts driven by state, list of programs and cost, practical test; neighbouring words of f58r differing only in the count of e/i."
+question = "How many words of f58r do programs with a fixed cut write, in how many ways, are oil, okain, qokain, daiin, chol, shol writable, and does the cracker read a plant with a fixed cut?"
+measure = "Writable word = some program (1 to 3 steps, P-A, gap letter) under some setting in one quadrant has pieces that compose it; share of the 373 words of f58r. In one way = some / every such program and setting composes it by a single decomposition. Practical test: threshold of practical.py (except for duplicates >= 0.85, exactly >= 0.70)."
+null = "None: a count of what the rule can write; free cuts (thread, free) alongside as a comparison that reads anything."
+control = "Whole items over all pieces of the wheel 0.614 = 61.4 % from the README of the cracker (agrees). Practical test: 12 plants of the program of the gate with a fixed cut unit, afterx, last2, favourable and valid draw, without scribe errors."
+script = "scripts/bruteforcers/short_programs/cut_families.py"
 commit = "5617b356"
-verdikt = "holds as a count; partly as a reading"
-vysledek = "No fixed rule alone writes oil next to okain/qokain except the sign under the thread (sign), which composes a word sign by sign. Rules by the thread write many words: unit 95 %, wprev2 93 %, before 83 %; whole items 42 %. A cut driven by state 'first piece of the word from the beginning of the item to the thread, the rest sign under the thread' writes 97 % of words and with one setting oil, okain, qokain and qokaiin. Practical test: legible on the screen 10 of 12 plants (unit 4/4, afterx 4/4, last2 favourable 2/2, valid 0/2 with a legible true key). f58r has 2 pairs of neighbouring words differing only in e/i (ar/air, chal/cheal), 5 up to a distance of 3."
-fakta = ["I263", "I264"]
-soubory = ["coverage_run.txt", "list_run.txt", "cost_run.txt", "practical_cuts_run.txt", "practical_cuts_rows.jsonl", "ei_neighbours.tsv"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, cuts, 3 Nov 2026)"
+verdict = "holds as a count; partly as a reading"
+result = "No fixed rule alone writes oil next to okain/qokain except the sign under the thread (sign), which composes a word sign by sign. Rules by the thread write many words: unit 95 %, wprev2 93 %, before 83 %; whole items 42 %. A cut driven by state 'first piece of the word from the beginning of the item to the thread, the rest sign under the thread' writes 97 % of words and with one setting oil, okain, qokain and qokaiin. Practical test: legible on the screen 10 of 12 plants (unit 4/4, afterx 4/4, last2 favourable 2/2, valid 0/2 with a legible true key). f58r has 2 pairs of neighbouring words differing only in e/i (ar/air, chal/cheal), 5 up to a distance of 3."
+facts = ["I263", "I264"]
+files = ["coverage_run.txt", "list_run.txt", "cost_run.txt", "practical_cuts_run.txt", "practical_cuts_rows.jsonl", "ei_neighbours.tsv"]
+data_in_git = true
+filled = "by hand (agent blind_v2, cuts, 3 Nov 2026)"
 ```
 
 **What was done.** RemoteFox 3 Nov: "I agree we should use a fixed cut, I just do not know which", "I do not know how you will take things like oil in the text when you cannot make weird cuts", "in the text then around it there will be okains and so on, where it again uses almost whole words". A fixed cut is the output of a program: the item on which the thread falls is cut in the whole program by one rule (`steps.FIXED_CUTS`). All the rules that can be stated without a choice are listed; none is chosen. Text: his reading of f58r, `sh` and `ch` signs of the wheel.

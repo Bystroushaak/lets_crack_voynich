@@ -1,21 +1,21 @@
 # 2026-11-20 round_trip
 
 ```toml
-jmeno = "round_trip"
-datum = 2026-11-20
-co = "Every short program with a state (1 to 3 steps × operation × family of the beak × rule of the state × section) as a cipher: it enciphers Latin, reads it back, then reads the manuscript and what passes goes through the battery of tests (a family for the pool)"
-otazka = "Which procedures with a wheel does a reader with the same wheel read back unambiguously, how many words of the manuscript can each of them write, and does any read the manuscript as a language?"
-mira = "Sieve 1: the share of letters of Latin that after enciphering and reading by the same program come back to their place (`back`, threshold 0.95). Sieve 2: the share of words of his four pages (and of samples of language A and B, ZL) that the program reads (`parsed`, Viterbi over 68 start positions). Sieve 3 over 0.5 of his pages: the battery `untwist.judged_by_battery` (`decrypt.measure`, null `words`, the order of the alphabet is not assumed)."
-nula = "In the battery the words of a line in another order (`words`); for the planted text the same text with the words of each page shuffled."
-kontrola = "The planted member `q4+thread4+thread2+item|none|f0|aim:plain.q1|page` (an autokey on the plaintext letter): back 1.000, parses 1,000 words, the battery C z +560, E coverage 0.759 z +73.9, Latin readable; the same text with the words shuffled C z +0.8. The planted text goes the whole way in every part: it holds in 50 of 50 and 300 of 300 parts. `control_run.txt`"
-skript = "scripts/bruteforcers/short_programs/round_trip.py"
+name = "round_trip"
+date = 2026-11-20
+what = "Every short program with a state (1 to 3 steps × operation × family of the beak × rule of the state × section) as a cipher: it enciphers Latin, reads it back, then reads the manuscript and what passes goes through the battery of tests (a family for the pool)"
+question = "Which procedures with a wheel does a reader with the same wheel read back unambiguously, how many words of the manuscript can each of them write, and does any read the manuscript as a language?"
+measure = "Sieve 1: the share of letters of Latin that after enciphering and reading by the same program come back to their place (`back`, threshold 0.95). Sieve 2: the share of words of his four pages (and of samples of language A and B, ZL) that the program reads (`parsed`, Viterbi over 68 start positions). Sieve 3 over 0.5 of his pages: the battery `untwist.judged_by_battery` (`decrypt.measure`, null `words`, the order of the alphabet is not assumed)."
+null = "In the battery the words of a line in another order (`words`); for the planted text the same text with the words of each page shuffled."
+control = "The planted member `q4+thread4+thread2+item|none|f0|aim:plain.q1|page` (an autokey on the plaintext letter): back 1.000, parses 1,000 words, the battery C z +560, E coverage 0.759 z +73.9, Latin readable; the same text with the words shuffled C z +0.8. The planted text goes the whole way in every part: it holds in 50 of 50 and 300 of 300 parts. `control_run.txt`"
+script = "scripts/bruteforcers/short_programs/round_trip.py"
 commit = "see git log"
-verdikt = "no: of 1,045,580 members of the battery 3 passed and none stands (C from 0.5 to 2.7, E from −0.8 to 1.0, Latin unreadable); a ceiling around half of the words of its pages (best 0.514), words `qo-` + anything other than `k` and the bench gallows are read by almost none"
-vysledek = "Batch 1 and 2 steps: 202,032 members, 41,218 return Latin, at least 0.3 of his pages is parsed by 132, at least 0.5 by three, through the battery 3, none stands. Batch of 3 steps: 843,548 members, 248,436 return Latin, at least 0.3 is parsed by 653, at least 0.5 by nobody (the best 0.491). The best everywhere an autokey on the plaintext letter, it loses 0.30 to 0.55 of Latin."
-fakta = ["I361"]
-soubory = ["control_run.txt", "probe_run.txt", "probe.json", "summary_s12_run.txt", "summary_s3_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "no: of 1,045,580 members of the battery 3 passed and none stands (C from 0.5 to 2.7, E from −0.8 to 1.0, Latin unreadable); a ceiling around half of the words of its pages (best 0.514), words `qo-` + anything other than `k` and the bench gallows are read by almost none"
+result = "Batch 1 and 2 steps: 202,032 members, 41,218 return Latin, at least 0.3 of his pages is parsed by 132, at least 0.5 by three, through the battery 3, none stands. Batch of 3 steps: 843,548 members, 248,436 return Latin, at least 0.3 is parsed by 653, at least 0.5 by nobody (the best 0.491). The best everywhere an autokey on the plaintext letter, it loses 0.30 to 0.55 of Latin."
+facts = ["I361"]
+files = ["control_run.txt", "probe_run.txt", "probe.json", "summary_s12_run.txt", "summary_s3_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** RemoteFox 20 Nov 2026 (the wheel agent's chat, ~13:40): "hey, such an idea - what about trying to take all imaginable ways of use iteratively, encipher Latin with them, immediately try to decipher it and if it comes out, try it on Voynichese with a battery of tests?"; to the wheel agent's plan of three sieves: "ok".

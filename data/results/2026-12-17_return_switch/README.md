@@ -1,23 +1,23 @@
 # Can a bench tell the writer which disc to return? (I556)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "return_switch"
-rodina = "astra"
-co = "Undo the common turn on the outer disc instead of the inner disc at a marked stroke."
-otazka = "Can the writer continue indefinitely and does the change favour real bench locations?"
-mira = "Viable starts after 800 nonzero switches and the change in compatible homes at marked versus bare middle words."
-nula = "999 label shuffles within hand and collapsed middle spelling."
-kontrola = "32 planted panels, direct contact enumeration, independent assignment solver, Latin recovery, IT, agreement and no omission."
-skript = "data/results/2026-12-17_return_switch/switch.py"
-verdikt = "partly"
-vysledek = "With the fixed I555 order a single change always has a counterexample of at most four further inputs. Choosing copies by state permits immediate decoding from 396 of 800 starts. No advantage at real bench locations."
-fakta = ["I556"]
+date = "2026-12-17"
+name = "return_switch"
+family = "astra"
+what = "Undo the common turn on the outer disc instead of the inner disc at a marked stroke."
+question = "Can the writer continue indefinitely and does the change favour real bench locations?"
+measure = "Viable starts after 800 nonzero switches and the change in compatible homes at marked versus bare middle words."
+null = "999 label shuffles within hand and collapsed middle spelling."
+control = "32 planted panels, direct contact enumeration, independent assignment solver, Latin recovery, IT, agreement and no omission."
+script = "data/results/2026-12-17_return_switch/switch.py"
+verdict = "partly"
+result = "With the fixed I555 order a single change always has a counterexample of at most four further inputs. Choosing copies by state permits immediate decoding from 396 of 800 starts. No advantage at real bench locations."
+facts = ["I556"]
 commit = "fb2967de"
-skripty = ["data/results/2026-12-17_return_switch/switch.py", "data/results/2026-12-17_return_switch/recovery.py", "data/results/2026-12-17_return_switch/copies.py", "data/results/2026-12-17_return_switch/verify.py", "data/results/2026-12-17_return_switch/windows.py"]
-soubory = ["plan.md", "recovery_plan.md", "copies_plan.md", "switch.txt", "cells.tsv", "plants.tsv", "recovery.txt", "recovery.tsv", "strategy.tsv", "copies.txt", "copies.tsv", "verify.txt", "latin00.tsv", "latin10.tsv", "latin11.tsv", "windows.txt", "scores.tsv", "windows.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_return_switch/switch.py", "data/results/2026-12-17_return_switch/recovery.py", "data/results/2026-12-17_return_switch/copies.py", "data/results/2026-12-17_return_switch/verify.py", "data/results/2026-12-17_return_switch/windows.py"]
+files = ["plan.md", "recovery_plan.md", "copies_plan.md", "switch.txt", "cells.tsv", "plants.tsv", "recovery.txt", "recovery.tsv", "strategy.tsv", "copies.txt", "copies.tsv", "verify.txt", "latin00.tsv", "latin10.tsv", "latin11.tsv", "windows.txt", "scores.tsv", "windows.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **Copy choice matters.** The [two-arrow writer](../2026-12-16_return/README.md)

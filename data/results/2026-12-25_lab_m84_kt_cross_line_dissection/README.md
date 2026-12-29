@@ -1,22 +1,22 @@
 # M84: Surgical dissection of the cross-line transfer of `k/t` (`M80`) — true transfer across the end of a line + the within-paragraph wave of `k/t` and `e/ee`
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m84_kt_cross_line_dissection"
-rodina = "astrolab_lab"
-co = "A dissection of the cross-line `k/t` signal (XL_MI from M80) on pure `BODY -> BODY` transitions (`r >= 1`, N = 1,459 / 1,442 in B and 1,025 / 1,007 in A, ZL + IT) into a time-directed transfer `last_gal(r) -> first_gal(r+1)` and a within-paragraph wave of neighbouring lines, calibrated by two 100% RT plants."
-otazka = "On clean body-to-body transitions, is there a real time-directed carry of `k/t` across the end of a line and a within-paragraph wave of `k/t` and `e/ee` in Currier B and A?"
-mira = "FWD_MI, FWD_sm, REV_sm, ADV(F-R), dr = 2 smoothing and r_mean (lag-1 autocorrelation of neighbouring body lines after subtracting the paragraph mean), 200x within-paragraph body-line shuffle."
-nula = "The 200x within-paragraph body-line shuffle and the live 0-PT baseline M66_0PT_CODEX."
-kontrola = "Passed as the author writes it: PLANT_TRUE_WRAP gives FWD_MI = +31.43 (0/200) and ADV(F-R) = +8.05 pp (0/200), and M66_0PT_CODEX is a clean zero everywhere (FWD_MI = -1.08, 142/200; ADV = -2.79, 195/200; r_mean = +0.007, 82/200)."
-skript = "data/results/2026-12-25_lab_m84_kt_cross_line_dissection/machine.py"
-verdikt = "partly"
-vysledek = "In Currier B (ZL / IT) `k/t` has a time-directed cross-line transfer (FWD_MI = +7.22 / +6.06 mbit, 0/200 and 1/200; ADV(F-R) = +2.94 / +2.14 pp, 8-10/200; dr = 2 falls to -0.51 / -0.88 pp) and a within-paragraph wave of `k/t` and `e/ee` (r_mean = +0.101 / +0.104 and +0.082 / +0.081, 0/200), while the cross-line jump is absent on `e/ee` and Currier A is a clean null in both layers."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m84_kt_cross_line_dissection/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m84_kt_cross_line_dissection/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m84_kt_cross_line_dissection"
+family = "astrolab_lab"
+what = "A dissection of the cross-line `k/t` signal (XL_MI from M80) on pure `BODY -> BODY` transitions (`r >= 1`, N = 1,459 / 1,442 in B and 1,025 / 1,007 in A, ZL + IT) into a time-directed transfer `last_gal(r) -> first_gal(r+1)` and a within-paragraph wave of neighbouring lines, calibrated by two 100% RT plants."
+question = "On clean body-to-body transitions, is there a real time-directed carry of `k/t` across the end of a line and a within-paragraph wave of `k/t` and `e/ee` in Currier B and A?"
+measure = "FWD_MI, FWD_sm, REV_sm, ADV(F-R), dr = 2 smoothing and r_mean (lag-1 autocorrelation of neighbouring body lines after subtracting the paragraph mean), 200x within-paragraph body-line shuffle."
+null = "The 200x within-paragraph body-line shuffle and the live 0-PT baseline M66_0PT_CODEX."
+control = "Passed as the author writes it: PLANT_TRUE_WRAP gives FWD_MI = +31.43 (0/200) and ADV(F-R) = +8.05 pp (0/200), and M66_0PT_CODEX is a clean zero everywhere (FWD_MI = -1.08, 142/200; ADV = -2.79, 195/200; r_mean = +0.007, 82/200)."
+script = "data/results/2026-12-25_lab_m84_kt_cross_line_dissection/machine.py"
+verdict = "partly"
+result = "In Currier B (ZL / IT) `k/t` has a time-directed cross-line transfer (FWD_MI = +7.22 / +6.06 mbit, 0/200 and 1/200; ADV(F-R) = +2.94 / +2.14 pp, 8-10/200; dr = 2 falls to -0.51 / -0.88 pp) and a within-paragraph wave of `k/t` and `e/ee` (r_mean = +0.101 / +0.104 and +0.082 / +0.081, 0/200), while the cross-line jump is absent on `e/ee` and Currier A is a clean null in both layers."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m84_kt_cross_line_dissection/machine.py"]
+files = ["data/results/2026-12-25_lab_m84_kt_cross_line_dissection/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m84_kt_cross_line_dissection, lab code M84), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

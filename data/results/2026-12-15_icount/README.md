@@ -1,23 +1,23 @@
 # I508. Does a hidden move predict ain versus aiin? (exploratory)
 
 ```toml
-datum = 2026-12-15
-jmeno = "icount"
-rodina = "astra"
-co = "Predict a masked i count from visible flanks and compatible moves"
-otazka = "Does the move distribution improve predictions beyond hand and spelling on other folios?"
-mira = "Held-out log score improvement in bits per site, tested in both directions."
-nula = "Split numerical folios by parity. Compare moves plus spelling and hand against spelling and hand alone."
-kontrola = "Plant a ring-dependent label, check scalar path sums, regularization, one matched deal, shuffled groups and a probe outside the word."
-skript = "data/results/2026-12-15_icount/score_icount.py"
-verdikt = "no"
-vysledek = "On 3,804 sites, adding moves costs 0.013873 and 0.011968 bits per site. The planted signal gains 0.087525 and 0.090637."
-fakta = ["I508"]
-skripty = ["data/results/2026-12-15_icount/check_moves.py", "data/results/2026-12-15_icount/deal.py", "data/results/2026-12-15_icount/icontrols.py", "data/results/2026-12-15_icount/moves.py", "data/results/2026-12-15_icount/score_icount.py"]
+date = 2026-12-15
+name = "icount"
+family = "astra"
+what = "Predict a masked i count from visible flanks and compatible moves"
+question = "Does the move distribution improve predictions beyond hand and spelling on other folios?"
+measure = "Held-out log score improvement in bits per site, tested in both directions."
+null = "Split numerical folios by parity. Compare moves plus spelling and hand against spelling and hand alone."
+control = "Plant a ring-dependent label, check scalar path sums, regularization, one matched deal, shuffled groups and a probe outside the word."
+script = "data/results/2026-12-15_icount/score_icount.py"
+verdict = "no"
+result = "On 3,804 sites, adding moves costs 0.013873 and 0.011968 bits per site. The planted signal gains 0.087525 and 0.090637."
+facts = ["I508"]
+scripts = ["data/results/2026-12-15_icount/check_moves.py", "data/results/2026-12-15_icount/deal.py", "data/results/2026-12-15_icount/icontrols.py", "data/results/2026-12-15_icount/moves.py", "data/results/2026-12-15_icount/score_icount.py"]
 commit = "76c0739b"
-soubory = ["check_moves_run.txt", "icontrols_run.txt", "moves_run.txt", "predict_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["check_moves_run.txt", "icontrols_run.txt", "moves_run.txt", "predict_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The tested move probabilities do not improve the prediction.** An earlier [counterexample to a deterministic rule](../2026-12-13_astra/2026-12-13_delta/MINIM.md) left open a probabilistic preference. This test follows the [dictionary limit](../2026-12-14_intersection/README.md) and [unused outer tail](../2026-12-14_outer/README.md). The [primary criteria](criteria.md) were frozen in `4e79bd75`.

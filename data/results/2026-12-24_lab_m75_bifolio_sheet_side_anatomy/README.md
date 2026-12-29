@@ -1,22 +1,22 @@
 # M75: Physical Sheet-Side Anatomy of Unfolded Bifolia Across the Manuscript (A + B, ZL + IT)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m75_bifolio_sheet_side_anatomy"
-rodina = "astrolab_lab"
-co = "Pairwise similarity of the four pages of 36 complete homogeneous bifolia (22 in Currier A, 14 in Currier B) split by same leaf, same flat side, opposite side and different bifolio, compared with three planted writing orders."
-otazka = "How was each 4-page bifolio (L1r, L1v, L2r, L2v) physically written: one flat side at a time (PLANT_FLAT_SIDE) or the whole folded bifolio leaf by leaf (PLANT_WHOLE_BIFOLIO + PLANT_LEAF_FIRST)?"
-mira = "SAME_LEAF, SAME_SIDE, OPP_SIDE and DIFF_BIF similarity, SAME-OPP and LEAF>FAR differences, ME_lex cosine and per-knob L1<->L2 Pearson r residualized within (L,I,H)."
-nula = "300x exact sign-flip test, reported as p out of 300."
-kontrola = "Three planted corpora (PLANT_FLAT_SIDE, PLANT_WHOLE_BIFOLIO, PLANT_LEAF_FIRST, 100% RT) are run; PLANT_FLAT_SIDE gives SAME-OPP +0.713 (0/300) and PLANT_LEAF_FIRST gives LEAF>FAR +0.671 (0/300), while PLANT_WHOLE_BIFOLIO does not reproduce its own prediction (SAME-OPP -0.084)."
-skript = "data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/machine.py"
-verdikt = "partly"
-vysledek = "ALL_AB ZL / IT give SAME_LEAF +0.266 / +0.257, SAME-OPP only +0.065 / +0.054 (p 35 / 37 of 300) and DIFF_BIF -0.035 / -0.037, so flat-side batching is refuted and leaf-first is favoured, with -aiin r +0.59 the strongest bifolio knob and word length r near zero."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m75_bifolio_sheet_side_anatomy"
+family = "astrolab_lab"
+what = "Pairwise similarity of the four pages of 36 complete homogeneous bifolia (22 in Currier A, 14 in Currier B) split by same leaf, same flat side, opposite side and different bifolio, compared with three planted writing orders."
+question = "How was each 4-page bifolio (L1r, L1v, L2r, L2v) physically written: one flat side at a time (PLANT_FLAT_SIDE) or the whole folded bifolio leaf by leaf (PLANT_WHOLE_BIFOLIO + PLANT_LEAF_FIRST)?"
+measure = "SAME_LEAF, SAME_SIDE, OPP_SIDE and DIFF_BIF similarity, SAME-OPP and LEAF>FAR differences, ME_lex cosine and per-knob L1<->L2 Pearson r residualized within (L,I,H)."
+null = "300x exact sign-flip test, reported as p out of 300."
+control = "Three planted corpora (PLANT_FLAT_SIDE, PLANT_WHOLE_BIFOLIO, PLANT_LEAF_FIRST, 100% RT) are run; PLANT_FLAT_SIDE gives SAME-OPP +0.713 (0/300) and PLANT_LEAF_FIRST gives LEAF>FAR +0.671 (0/300), while PLANT_WHOLE_BIFOLIO does not reproduce its own prediction (SAME-OPP -0.084)."
+script = "data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/machine.py"
+verdict = "partly"
+result = "ALL_AB ZL / IT give SAME_LEAF +0.266 / +0.257, SAME-OPP only +0.065 / +0.054 (p 35 / 37 of 300) and DIFF_BIF -0.035 / -0.037, so flat-side batching is refuted and leaf-first is favoured, with -aiin r +0.59 the strongest bifolio knob and word length r near zero."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/machine.py"]
+files = ["data/results/2026-12-24_lab_m75_bifolio_sheet_side_anatomy/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m75_bifolio_sheet_side_anatomy, lab code M75), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

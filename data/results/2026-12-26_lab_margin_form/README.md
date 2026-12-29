@@ -1,22 +1,22 @@
 # Which ending does `am` at the right margin stand for? For no single one: for the whole family `a`, and what `am` adds is missing from its other members at the margin
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_margin_form"
-rodina = "astrolab_lab"
-co = "Machine MarginForm(ending), in which the last word of a line may be written with am instead of a given ending (one flag per line) and the reader puts the ending back, read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines for 9 endings."
-otazka = "Which ending inside the lines does am at the right margin stand for: a single one, or a family of endings?"
-mira = "The stems of the last words in -am as a mixture (EM) of the stem profiles that each candidate ending takes inside the lines, and the share of words with each ending inside the lines, at the margin and at the end of a paragraph."
-nula = "Plants: the last words in -am replaced by words from inside the lines with one ending (or two halves, or the whole family in its inside shares), the ending turned into am, in 8 texts; the mixture has to return the planted ending."
-kontrola = "The plants return the planted ending with weight 0.98-1.00 for all nine endings, halves 0.48-0.51, and the whole family 0.52 / 0.49 for aiin, ain, air and 0.48 / 0.50 for ar, al with nothing outside the family."
-skript = "data/results/2026-12-26_lab_margin_form/machine.py"
-verdikt = "partly"
-vysledek = "In Currier B (376 last words in -am, ZL / IT) no single ending carries am (none above 0.25 / 0.17), the stems are those of the family a (0.705 +- 0.039 / 0.697 +- 0.048), and the family is missing 12.0 / 12.5 points at the margin against 12.1 points that am adds there."
-fakta = ["I685"]
-skripty = ["data/results/2026-12-26_lab_margin_form/machine.py"]
-soubory = ["data/results/2026-12-26_lab_margin_form/run.txt", "data/results/2026-12-26_lab_margin_form/run_a.txt"]
-data_v_gitu = true
-vyplneno = "26 Dec 2026"
+date = "2026-12-26"
+name = "lab_margin_form"
+family = "astrolab_lab"
+what = "Machine MarginForm(ending), in which the last word of a line may be written with am instead of a given ending (one flag per line) and the reader puts the ending back, read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines for 9 endings."
+question = "Which ending inside the lines does am at the right margin stand for: a single one, or a family of endings?"
+measure = "The stems of the last words in -am as a mixture (EM) of the stem profiles that each candidate ending takes inside the lines, and the share of words with each ending inside the lines, at the margin and at the end of a paragraph."
+null = "Plants: the last words in -am replaced by words from inside the lines with one ending (or two halves, or the whole family in its inside shares), the ending turned into am, in 8 texts; the mixture has to return the planted ending."
+control = "The plants return the planted ending with weight 0.98-1.00 for all nine endings, halves 0.48-0.51, and the whole family 0.52 / 0.49 for aiin, ain, air and 0.48 / 0.50 for ar, al with nothing outside the family."
+script = "data/results/2026-12-26_lab_margin_form/machine.py"
+verdict = "partly"
+result = "In Currier B (376 last words in -am, ZL / IT) no single ending carries am (none above 0.25 / 0.17), the stems are those of the family a (0.705 +- 0.039 / 0.697 +- 0.048), and the family is missing 12.0 / 12.5 points at the margin against 12.1 points that am adds there."
+facts = ["I685"]
+scripts = ["data/results/2026-12-26_lab_margin_form/machine.py"]
+files = ["data/results/2026-12-26_lab_margin_form/run.txt", "data/results/2026-12-26_lab_margin_form/run_a.txt"]
+data_in_git = true
+filled = "26 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_margin_form), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code.

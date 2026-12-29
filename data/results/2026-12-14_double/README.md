@@ -1,23 +1,23 @@
 # Can a doubled Latin letter trigger the missing movement?
 
 ```toml
-jmeno = "double"
-datum = 2026-12-14
-rodina = "astra"
-co = "Allow the inactive pointer to move before and after a repeated folded Latin letter"
-otazka = "Can this supply the adjacent repeats and connect them on f108v.40 in a continuous excerpt of a project Latin book?"
-mira = "Missing pairs, candidate positions for the second q, continuous prefix length and forced characters after a match."
-nula = "No extra turn, within-book shuffles and a second alphabet with exactly the same repeated-letter positions."
-kontrola = "Compare 231,200 baseline counts with I493, plant two half-turn examples and a 38-character path, replay the sole alternate-order count fit."
-skript = "data/results/2026-12-14_double/report.py"
-skripty = ["data/results/2026-12-14_double/all_tails.py", "data/results/2026-12-14_double/alternate.py", "data/results/2026-12-14_double/batch.py", "data/results/2026-12-14_double/controls.py", "data/results/2026-12-14_double/double_reader.py", "data/results/2026-12-14_double/doubled.cpp", "data/results/2026-12-14_double/lagged.py", "data/results/2026-12-14_double/plants.py", "data/results/2026-12-14_double/quiactos.py", "data/results/2026-12-14_double/report.py"]
+name = "double"
+date = 2026-12-14
+family = "astra"
+what = "Allow the inactive pointer to move before and after a repeated folded Latin letter"
+question = "Can this supply the adjacent repeats and connect them on f108v.40 in a continuous excerpt of a project Latin book?"
+measure = "Missing pairs, candidate positions for the second q, continuous prefix length and forced characters after a match."
+null = "No extra turn, within-book shuffles and a second alphabet with exactly the same repeated-letter positions."
+control = "Compare 231,200 baseline counts with I493, plant two half-turn examples and a 38-character path, replay the sole alternate-order count fit."
+script = "data/results/2026-12-14_double/report.py"
+scripts = ["data/results/2026-12-14_double/all_tails.py", "data/results/2026-12-14_double/alternate.py", "data/results/2026-12-14_double/batch.py", "data/results/2026-12-14_double/controls.py", "data/results/2026-12-14_double/double_reader.py", "data/results/2026-12-14_double/doubled.cpp", "data/results/2026-12-14_double/lagged.py", "data/results/2026-12-14_double/plants.py", "data/results/2026-12-14_double/quiactos.py", "data/results/2026-12-14_double/report.py"]
 commit = "8dba1e5a"
-verdikt = "no"
-vysledek = "Optional half-turns at doubled input letters leave at least 11 pairs missing on project Latin. Even arbitrary shifts fail to reach 38 characters. The only alternate-order half-turn count fit forces a continuation absent at all 10 observable sites."
-fakta = ["I495", "I496"]
-soubory = ["all_tails_run.txt", "alternate_run.txt", "lagged_run.txt", "plants_run.txt", "quiactos_run.txt", "report_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "Optional half-turns at doubled input letters leave at least 11 pairs missing on project Latin. Even arbitrary shifts fail to reach 38 characters. The only alternate-order half-turn count fit forces a continuation absent at all 10 observable sites."
+facts = ["I495", "I496"]
+files = ["all_tails_run.txt", "alternate_run.txt", "lagged_run.txt", "plants_run.txt", "quiactos_run.txt", "report_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** No project book with the original alphabet and optional half-turns supplies both repeat counts at any fixed offset pair. A different alphabet gives one local count fit. It uses the same Latin token 22 times and fails on the text immediately after the repeated output.

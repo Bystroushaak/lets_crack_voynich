@@ -1,23 +1,23 @@
 # A bench on crossing home in a hand-built 17-place codebook reads about half the B sample (I544)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchreader"
-rodina = "astra"
-co = "Test a mandatory crossing mark and two pointer updates on three hand-built bands."
-otazka = "Can the same rule recover unknown-key Latin controls and account for B groups?"
-mira = "Exact inverse, folded letters recovered, Latin log score, legal groups and intact segments."
-nula = "Carry the pointer after a bench and compare both fits to whole-word permutations."
-kontrola = "Paired RESET and CARRY plants, exhaustive inversion, two B panels and f66r.54."
-skript = "data/results/2026-12-16_benchreader/check.py"
-verdikt = "no"
-vysledek = "Eight of eight calibration wins. RESET accepts 11701 of 22782 local groups and CARRY 11700. Both fail the 90% screen."
-fakta = ["I544"]
-skripty = ["scripts/box/wheel/bench_reader.py", "data/results/2026-12-16_benchreader/invert.py", "data/results/2026-12-16_benchreader/layout.py", "data/results/2026-12-16_benchreader/plant.py", "data/results/2026-12-16_benchreader/check.py", "data/results/2026-12-16_benchreader/conflicts.py"]
+date = 2026-12-16
+name = "benchreader"
+family = "astra"
+what = "Test a mandatory crossing mark and two pointer updates on three hand-built bands."
+question = "Can the same rule recover unknown-key Latin controls and account for B groups?"
+measure = "Exact inverse, folded letters recovered, Latin log score, legal groups and intact segments."
+null = "Carry the pointer after a bench and compare both fits to whole-word permutations."
+control = "Paired RESET and CARRY plants, exhaustive inversion, two B panels and f66r.54."
+script = "data/results/2026-12-16_benchreader/check.py"
+verdict = "no"
+result = "Eight of eight calibration wins. RESET accepts 11701 of 22782 local groups and CARRY 11700. Both fail the 90% screen."
+facts = ["I544"]
+scripts = ["scripts/box/wheel/bench_reader.py", "data/results/2026-12-16_benchreader/invert.py", "data/results/2026-12-16_benchreader/layout.py", "data/results/2026-12-16_benchreader/plant.py", "data/results/2026-12-16_benchreader/check.py", "data/results/2026-12-16_benchreader/conflicts.py"]
 commit = "4a824cdc"
-soubory = ["calibration.tsv", "check.txt", "conflicts.txt", "invert.txt", "words.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "check.txt", "conflicts.txt", "invert.txt", "words.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **I built the three bands by hand.** A marked gallows records a crossing of home.

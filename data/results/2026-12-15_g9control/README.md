@@ -1,23 +1,23 @@
 # Which wheel tests can G9 pass without plaintext? (T167 / I529)
 
 ```toml
-datum = 2026-12-15
-jmeno = "g9control"
-rodina = "astra"
-co = "Compare six wheel statistics on Currier B and sixteen G9 streams."
-otazka = "Does a grammar with no plaintext reproduce the effects attributed to f57v?"
-mira = "High-side ranks for coverage, oee, row step, boundary information, ring marks and quadrant order."
-nula = "39 within-word or within-segment permutations of each stream."
-kontrola = "Frozen settings, layout masking, held-out words, a second CPU fit and forward path verification."
-skript = "data/results/2026-12-15_g9control/report529.py"
-verdikt = "partly"
-vysledek = "Both G9 arms pass the boundary information test in 8/8 draws each. The 1234 cycle barely passes on held-out B and passes in 1/8 base and 0/8 extra-seam draws."
-fakta = ["I529"]
-skripty = ["data/results/2026-12-15_g9control/archive529.py", "data/results/2026-12-15_g9control/generate.py", "data/results/2026-12-15_g9control/order.py", "data/results/2026-12-15_g9control/prepare.py", "data/results/2026-12-15_g9control/qwindow.cpp", "data/results/2026-12-15_g9control/report529.py", "data/results/2026-12-15_g9control/verify529.py", "data/results/2026-12-15_g9control/words.py"]
+date = 2026-12-15
+name = "g9control"
+family = "astra"
+what = "Compare six wheel statistics on Currier B and sixteen G9 streams."
+question = "Does a grammar with no plaintext reproduce the effects attributed to f57v?"
+measure = "High-side ranks for coverage, oee, row step, boundary information, ring marks and quadrant order."
+null = "39 within-word or within-segment permutations of each stream."
+control = "Frozen settings, layout masking, held-out words, a second CPU fit and forward path verification."
+script = "data/results/2026-12-15_g9control/report529.py"
+verdict = "partly"
+result = "Both G9 arms pass the boundary information test in 8/8 draws each. The 1234 cycle barely passes on held-out B and passes in 1/8 base and 0/8 extra-seam draws."
+facts = ["I529"]
+scripts = ["data/results/2026-12-15_g9control/archive529.py", "data/results/2026-12-15_g9control/generate.py", "data/results/2026-12-15_g9control/order.py", "data/results/2026-12-15_g9control/prepare.py", "data/results/2026-12-15_g9control/qwindow.cpp", "data/results/2026-12-15_g9control/report529.py", "data/results/2026-12-15_g9control/verify529.py", "data/results/2026-12-15_g9control/words.py"]
 commit = "e2cdbea2"
-soubory = ["eva.tsv", "generate_run.txt", "marks.tsv", "nulls.tsv", "observed.tsv", "prepare_run.txt", "report_run.txt", "summary.tsv", "verify_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["eva.tsv", "generate_run.txt", "marks.tsv", "nulls.tsv", "observed.tsv", "prepare_run.txt", "report_run.txt", "summary.tsv", "verify_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **G9 passes the word-boundary test in all 16 draws.** Adding its optional neighbour step also recovers much of the agreement with the marks on f57v. These two observations alone cannot identify the wheel as the source of the text. The fixed 1234 cycle is the one remaining lead on the held-out pages. Its advantage over shuffled words is small and a generated draw can exceed that advantage.

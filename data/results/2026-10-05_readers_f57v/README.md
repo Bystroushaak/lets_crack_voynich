@@ -1,25 +1,25 @@
 # 2026-10-05 readers_f57v
 
 ```toml
-jmeno = "readers_f57v"
-datum = 2026-10-05
+name = "readers_f57v"
+date = 2026-10-05
 datum_zdroj = "git: commit 3a5357d8, which added the oldest file"
-rodina = ""
-co = "The centre of f57v through the eyes of five blind readers: from which side each figure is seen and who points at whom"
-otazka = "Five blind readers over the centre of f57v: from which side is each figure seen, and who points at whom? (RemoteFox, 5 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/readers_f57v.py"
-skripty = ["scripts/archive/analysis/readers_f57v.py"]
+family = ""
+what = "The centre of f57v through the eyes of five blind readers: from which side each figure is seen and who points at whom"
+question = "Five blind readers over the centre of f57v: from which side is each figure seen, and who points at whom? (RemoteFox, 5 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/readers_f57v.py"
+scripts = ["scripts/archive/analysis/readers_f57v.py"]
 commit = "3a5357d8"
-verdikt = ""
-vysledek = "\"one figure turned four times\" was not confirmed, nor was pointing in a circle. The readers agreed on three figures: top from behind (4 of 5), left from the front (5), bottom from behind (4); the right one is disputed. The hands of the bottom and the right figure are next to each other (5 of 5), the top one reaches to the left (4); mostly they end at the ends of the inscriptions. Rather two pairs come out than a circle."
+verdict = ""
+result = "\"one figure turned four times\" was not confirmed, nor was pointing in a circle. The readers agreed on three figures: top from behind (4 of 5), left from the front (5), bottom from behind (4); the right one is disputed. The hands of the bottom and the right figure are next to each other (5 of 5), the top one reaches to the left (4); mostly they end at the ends of the inscriptions. Rather two pairs come out than a circle."
 zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: The centre of f57v through the eyes of five blind readers: from which side each figure is seen and who points at whom"
-fakta = []
-soubory = ["readers_f57v_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["readers_f57v_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 The centre of f57v through the eyes of five blind readers: from which side each figure is seen and who points at whom

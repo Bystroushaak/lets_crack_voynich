@@ -1,22 +1,22 @@
 # M27 (Task 01): Astra's table of operations of unwritten signs on `f57v` + real Latin (`folded17`)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m27_unwritten_ops"
-rodina = "astrolab_lab"
-co = "Three reversible machines (OP_A direct R2 operation table, OP_B real words from f57v R1/R3/R4, OP_C 3-ring cascade) driven by medieval 17-letter Latin folded17 versus uniform random input."
-otazka = "Does Astra's operation table for the unwritten signs of the f57v wheel reproduce the Currier B fingerprints, and how much does real Latin cleartext change them against uniform input?"
-mira = "Repeated neighbours AA%, ABA%, TTR1k, h2, rigidity, seam in mbit and the -y -> q- rate against Currier B (ZL + IT)."
-nula = "Uniform random input of 3 000 characters."
-kontrola = "No separate calibration is reported; the comparison is real Latin folded17 against uniform random input (3 000 characters), all machines 100 % round-trip 3 000 / 3 000."
-skript = "data/results/2026-12-24_lab_m27_unwritten_ops/machine.py"
-verdikt = "open"
-vysledek = "On OP_B real Latin cut AA% from 6.30 % to 2.59 % and raised ABA% from 5.32 % to 6.26 %; one-letter-to-one-word machines (OP_B, OP_C) reach TTR1k 0.032-0.034 against real 0.518-0.545, while OP_A (multi-letter composition closed by unwritten signs) gives TTR1k 0.253, h2 1.82, rigidity 0.753, seam 136 mbit and ABA > AA (2.83 % > 2.28 %)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m27_unwritten_ops/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m27_unwritten_ops/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m27_unwritten_ops"
+family = "astrolab_lab"
+what = "Three reversible machines (OP_A direct R2 operation table, OP_B real words from f57v R1/R3/R4, OP_C 3-ring cascade) driven by medieval 17-letter Latin folded17 versus uniform random input."
+question = "Does Astra's operation table for the unwritten signs of the f57v wheel reproduce the Currier B fingerprints, and how much does real Latin cleartext change them against uniform input?"
+measure = "Repeated neighbours AA%, ABA%, TTR1k, h2, rigidity, seam in mbit and the -y -> q- rate against Currier B (ZL + IT)."
+null = "Uniform random input of 3 000 characters."
+control = "No separate calibration is reported; the comparison is real Latin folded17 against uniform random input (3 000 characters), all machines 100 % round-trip 3 000 / 3 000."
+script = "data/results/2026-12-24_lab_m27_unwritten_ops/machine.py"
+verdict = "open"
+result = "On OP_B real Latin cut AA% from 6.30 % to 2.59 % and raised ABA% from 5.32 % to 6.26 %; one-letter-to-one-word machines (OP_B, OP_C) reach TTR1k 0.032-0.034 against real 0.518-0.545, while OP_A (multi-letter composition closed by unwritten signs) gives TTR1k 0.253, h2 1.82, rigidity 0.753, seam 136 mbit and ABA > AA (2.83 % > 2.28 %)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m27_unwritten_ops/machine.py"]
+files = ["data/results/2026-12-24_lab_m27_unwritten_ops/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m27_unwritten_ops, lab code M27), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

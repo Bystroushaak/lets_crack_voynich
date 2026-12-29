@@ -1,25 +1,25 @@
 # 2026-10-02 todo_scripts
 
 ```toml
-jmeno = "todo_scripts"
-datum = 2026-10-02
+name = "todo_scripts"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
-otazka = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/todo_scripts.py"
-skripty = ["scripts/archive/analysis/todo_scripts.py"]
+family = ""
+what = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
+question = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/todo_scripts.py"
+scripts = ["scripts/archive/analysis/todo_scripts.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["todo_scripts.tsv"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["todo_scripts.tsv"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026).

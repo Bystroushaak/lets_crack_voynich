@@ -1,21 +1,21 @@
 # 2026-11-24 ring4_column
 
 ```toml
-jmeno = "ring4_column"
-datum = 2026-11-24
-co = "Ring 4 of the f57v wheel (36 items) against the column of signs of f66r (34) and the column of f49v (26): is ring 4 a sequence written in the same alphabet as the columns (a key, the order of settings), and is it the same sequence?"
-otazka = "Does ring 4 share with the f66r or f49v column a longer common subsequence, a longer common stretch or more agreeing positions than ring 4 with shuffled items gives? Does it behave as a key in order (the i-th item ↔ the i-th line of f66r)?"
-mira = "Longest common subsequence, longest common stretch, number of agreeing positions, always the best over every start and both directions of the circle; inventory and frequencies; post hoc the most items that a window of six items of the ring shares with a window of six signs of the column; key in order: number of lines of f66r one of whose words contains the i-th item."
-nula = "The same code with the items of ring 4 shuffled (multiset kept), 2000× (key in order 500×); best over starts and directions also in the null."
-kontrola = "none: without planted text; a comparison of sequences against shuffling"
-skript = "workbench/b0/2026-11-24_sloupec/ring4_column.py (an exploratory probe, without box.report)"
+name = "ring4_column"
+date = 2026-11-24
+what = "Ring 4 of the f57v wheel (36 items) against the column of signs of f66r (34) and the column of f49v (26): is ring 4 a sequence written in the same alphabet as the columns (a key, the order of settings), and is it the same sequence?"
+question = "Does ring 4 share with the f66r or f49v column a longer common subsequence, a longer common stretch or more agreeing positions than ring 4 with shuffled items gives? Does it behave as a key in order (the i-th item ↔ the i-th line of f66r)?"
+measure = "Longest common subsequence, longest common stretch, number of agreeing positions, always the best over every start and both directions of the circle; inventory and frequencies; post hoc the most items that a window of six items of the ring shares with a window of six signs of the column; key in order: number of lines of f66r one of whose words contains the i-th item."
+null = "The same code with the items of ring 4 shuffled (multiset kept), 2000× (key in order 500×); best over starts and directions also in the null."
+control = "none: without planted text; a comparison of sequences against shuffling"
+script = "workbench/b0/2026-11-24_sloupec/ring4_column.py (an exploratory probe, without box.report)"
 commit = "see git log"
-verdikt = "no: ring 4 is not the same sequence as the column of f66r or f49v; the key in the order says nothing (saturated by one-letter marks)"
-vysledek = "f66r: subsequence 13 against 12.3 (p 0.38), stretch 3 (p 0.19), agreeing positions 4 against 5.2; f49v: subsequence 10 (p 0.66); post hoc best window 5 of 6 (`d 170 e f s y` / signs 17–22 `y o d s f e`), a shuffled ring ≥ 5 in 15 %; key 24 of 32 lines against 22.9 (p 0.15); column f66r against f49v subsequence 13 against 11.2 (p 0.026, one of nine numbers)"
-fakta = ["I393"]
-soubory = ["ring4_column_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree sloupec_1124), 24 Nov 2026"
+verdict = "no: ring 4 is not the same sequence as the column of f66r or f49v; the key in the order says nothing (saturated by one-letter marks)"
+result = "f66r: subsequence 13 against 12.3 (p 0.38), stretch 3 (p 0.19), agreeing positions 4 against 5.2; f49v: subsequence 10 (p 0.66); post hoc best window 5 of 6 (`d 170 e f s y` / signs 17–22 `y o d s f e`), a shuffled ring ≥ 5 in 15 %; key 24 of 32 lines against 22.9 (p 0.15); column f66r against f49v subsequence 13 against 11.2 (p 0.026, one of nine numbers)"
+facts = ["I393"]
+files = ["ring4_column_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree sloupec_1124), 24 Nov 2026"
 ```
 
 **Question.** RemoteFox on 24 Nov 2026 (wheel agent's chat) on the agent's reasoning "ring 2 is the alphabet as a scale, ring 4 is a sequence written in that alphabet (key, order of settings), just like the f66r column": "very interesting thought. definitely verify it." The reasoning is the agent's, not his.

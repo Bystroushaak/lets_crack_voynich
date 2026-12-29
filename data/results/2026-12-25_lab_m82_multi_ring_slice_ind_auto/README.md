@@ -1,22 +1,22 @@
 # M82 (Wave 3 — Family G3, `tasks/14`): Closing the `IND_CLASS_AUTO` Slit & 3-Ring 51-Mother Open-Slicing Wheel
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m82_multi_ring_slice_ind_auto"
-rodina = "astrolab_lab"
-co = "A 100% RT 3-ring plaintext-autokey cipher initialized by Currier B line-start w0 classes (IND_CLASS_AUTO), in real B words (G3_A) and with 51-mother open slicing of 1-4 characters (G3_B), checked against the local walls of Currier B and the K3 / STEP4 / w0-conditioned detectors."
-otazka = "Does a 3-ring w0-keyed plaintext-autokey cipher (with or without 51-mother open slicing) survive the local walls of Currier B (K4, SH->q, L2, Hapax) and the K3 + STEP4 detectors?"
-mira = "TTR1k, Hapax%, RealB%, SH->q-, L2, K4s%, K3 SYNC and STEP4, W0_SYNC same/diff and MI12 I(w0_cls; w2 | w1) on Currier B ZL and IT."
-nula = "The paired G3_NULL_IND_AUTO corpus (5x pooled seeds) and 30x permutations for MI12 (p out of 30)."
-kontrola = "Passed as the author writes it: the planted G3_A_IND_AUTO_3R is detected at K3 = 16.60x and STEP4 4/5 (80%) against the paired null 1.87x (0/1)."
-skript = "data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/machine.py"
-verdikt = "no"
-vysledek = "G3_A breaks at K3 = 16.60x, STEP4 4/5 and G3_B at K3 = 11.12x (RealB 26.1%, SH->q -0.1, L2 0.16%), while Currier B ZL / IT has K3 = 1.34x / 1.32x, STEP4 0/11 / 0/9, W0_SYNC 1.3 vs 3.3% / 2.5 vs 2.6% and MI12 -5.4 / +9.1 mbit (p = 19 / 7 of 30)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m82_multi_ring_slice_ind_auto"
+family = "astrolab_lab"
+what = "A 100% RT 3-ring plaintext-autokey cipher initialized by Currier B line-start w0 classes (IND_CLASS_AUTO), in real B words (G3_A) and with 51-mother open slicing of 1-4 characters (G3_B), checked against the local walls of Currier B and the K3 / STEP4 / w0-conditioned detectors."
+question = "Does a 3-ring w0-keyed plaintext-autokey cipher (with or without 51-mother open slicing) survive the local walls of Currier B (K4, SH->q, L2, Hapax) and the K3 + STEP4 detectors?"
+measure = "TTR1k, Hapax%, RealB%, SH->q-, L2, K4s%, K3 SYNC and STEP4, W0_SYNC same/diff and MI12 I(w0_cls; w2 | w1) on Currier B ZL and IT."
+null = "The paired G3_NULL_IND_AUTO corpus (5x pooled seeds) and 30x permutations for MI12 (p out of 30)."
+control = "Passed as the author writes it: the planted G3_A_IND_AUTO_3R is detected at K3 = 16.60x and STEP4 4/5 (80%) against the paired null 1.87x (0/1)."
+script = "data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/machine.py"
+verdict = "no"
+result = "G3_A breaks at K3 = 16.60x, STEP4 4/5 and G3_B at K3 = 11.12x (RealB 26.1%, SH->q -0.1, L2 0.16%), while Currier B ZL / IT has K3 = 1.34x / 1.32x, STEP4 0/11 / 0/9, W0_SYNC 1.3 vs 3.3% / 2.5 vs 2.6% and MI12 -5.4 / +9.1 mbit (p = 19 / 7 of 30)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/machine.py"]
+files = ["data/results/2026-12-25_lab_m82_multi_ring_slice_ind_auto/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m82_multi_ring_slice_ind_auto, lab code M82), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

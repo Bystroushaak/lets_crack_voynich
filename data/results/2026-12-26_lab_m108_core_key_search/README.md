@@ -1,22 +1,22 @@
 # M108: Blind attack on a 17-letter key over the 17 classes of the core `CORE17` under the ruler `probes.score`
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m108_core_key_search"
-rodina = "astrolab_lab"
-co = "Blind attack on a 17-letter key over the 17 classes of the core CORE17 (fixed physical 17-class projection of the core M, 100 % coverage of B, frequencies 1.8-14.4 %) under the ruler probes.score."
-otazka = "Is 17-letter Latin (1 letter per word) carried in the natural 17 classes of the core M?"
-mira = "MDL and entropy per letter on EVEN (ODD -> EVEN) and on the 67 clean lines (f66r, f85r1), as a difference against Core17Null (DeltaNullC17) and against BaselineRulerModel."
-nula = "Core17Null and the strong BaselineRulerModel (0 key); direct transfer f85r1 (35) -> f66r (32) with random keys (6.56-6.81, min 5.70)."
-kontrola = "Blind solver SA + 2-opt that does not know the key, 4x 100 % RT planted Latin in the open vocabulary of B: it broke all 4 ciphers exactly 17/17, pulled the plaintext entropy to 3.280 b/letter (real Latin 3.295) and beat Core17Null (-0.47 to -0.79 b/w on EVEN, -0.26 to -0.61 b/w on 67 lines) and BaselineRulerModel (-0.07 to -0.29 b/w in 3/4 models)."
-skript = "data/results/2026-12-26_lab_m108_core_key_search/machine.py"
-verdikt = "no"
-vysledek = "Failed cleanly on ZL, IT and f85r1 -> f66r: 17-letter Latin is not carried in the 17 classes of the core CORE17 - not directly, not as a difference on a rotating ring, not by a 4-quarter seam switch, not by an accumulating line automaton with reset (M_AUTOSHIFT); the optimal shifts fell to (0,0,0,0), ZL gives DeltaNullC17 +1.56 to +2.37 on EVEN."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m108_core_key_search/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m108_core_key_search/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m108_core_key_search"
+family = "astrolab_lab"
+what = "Blind attack on a 17-letter key over the 17 classes of the core CORE17 (fixed physical 17-class projection of the core M, 100 % coverage of B, frequencies 1.8-14.4 %) under the ruler probes.score."
+question = "Is 17-letter Latin (1 letter per word) carried in the natural 17 classes of the core M?"
+measure = "MDL and entropy per letter on EVEN (ODD -> EVEN) and on the 67 clean lines (f66r, f85r1), as a difference against Core17Null (DeltaNullC17) and against BaselineRulerModel."
+null = "Core17Null and the strong BaselineRulerModel (0 key); direct transfer f85r1 (35) -> f66r (32) with random keys (6.56-6.81, min 5.70)."
+control = "Blind solver SA + 2-opt that does not know the key, 4x 100 % RT planted Latin in the open vocabulary of B: it broke all 4 ciphers exactly 17/17, pulled the plaintext entropy to 3.280 b/letter (real Latin 3.295) and beat Core17Null (-0.47 to -0.79 b/w on EVEN, -0.26 to -0.61 b/w on 67 lines) and BaselineRulerModel (-0.07 to -0.29 b/w in 3/4 models)."
+script = "data/results/2026-12-26_lab_m108_core_key_search/machine.py"
+verdict = "no"
+result = "Failed cleanly on ZL, IT and f85r1 -> f66r: 17-letter Latin is not carried in the 17 classes of the core CORE17 - not directly, not as a difference on a rotating ring, not by a 4-quarter seam switch, not by an accumulating line automaton with reset (M_AUTOSHIFT); the optimal shifts fell to (0,0,0,0), ZL gives DeltaNullC17 +1.56 to +2.37 on EVEN."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m108_core_key_search/machine.py"]
+files = ["data/results/2026-12-26_lab_m108_core_key_search/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m108_core_key_search), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

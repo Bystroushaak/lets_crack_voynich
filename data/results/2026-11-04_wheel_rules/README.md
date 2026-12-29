@@ -1,21 +1,21 @@
 # 2026-11-04 wheel_rules
 
 ```toml
-jmeno = "wheel_rules"
-datum = 2026-11-04
-co = "Rules of the state of the wheel as VM2 operations over the book of a short program (assignment of 4 Nov, RemoteFox with the f66r agent): the f66r column as the aiming of the beak (and the step H3), a turn by word / line, an autokey (piece, letter, disc 3 / 4), q = the prefix is not a letter + aiming under qokar, numbered signs as operations; one VM2 program reads and also writes the plant; a check and a first look at f58r and f66r by flat reading"
-otazka = "Does a short program with a rule of the state of the wheel read more of the page than the same program with the turn fixed per paragraph, and more than on a shuffled text? Does the search find the planted rule?"
-mira = "Gain = the flat value of the best reading (bits, each letter −log2 17, a skipped word −30) under the best parameters of the rule minus the same value with the rules off; parameters: turn and q fully, tables search_table (iterated local search, 300 to 1,000 tables)."
-nula = "By the same search, the same code: atoms = units dealt among the words of the paragraph (reading.dealt_words), words = whole words shuffled in the paragraph (the chain of the state interrupted, the writability of the word the same); for the column also the column dealt among the lines."
-kontrola = "A plant written by the SAME VM2 program in the mode write (core.forward), the shape of f58r (f66r for the column), Latin outside the models, scribe errors 0.04, without foreign pieces; program q1+below+bench2+item, family 12|34 beak in r3:30 (65 different tables of 68); it must win by 50 bits over atoms, words and a plant without the rule."
-skript = "scripts/bruteforcers/short_programs/wheel_rules_probe.py"
+name = "wheel_rules"
+date = 2026-11-04
+what = "Rules of the state of the wheel as VM2 operations over the book of a short program (assignment of 4 Nov, RemoteFox with the f66r agent): the f66r column as the aiming of the beak (and the step H3), a turn by word / line, an autokey (piece, letter, disc 3 / 4), q = the prefix is not a letter + aiming under qokar, numbered signs as operations; one VM2 program reads and also writes the plant; a check and a first look at f58r and f66r by flat reading"
+question = "Does a short program with a rule of the state of the wheel read more of the page than the same program with the turn fixed per paragraph, and more than on a shuffled text? Does the search find the planted rule?"
+measure = "Gain = the flat value of the best reading (bits, each letter −log2 17, a skipped word −30) under the best parameters of the rule minus the same value with the rules off; parameters: turn and q fully, tables search_table (iterated local search, 300 to 1,000 tables)."
+null = "By the same search, the same code: atoms = units dealt among the words of the paragraph (reading.dealt_words), words = whole words shuffled in the paragraph (the chain of the state interrupted, the writability of the word the same); for the column also the column dealt among the lines."
+control = "A plant written by the SAME VM2 program in the mode write (core.forward), the shape of f58r (f66r for the column), Latin outside the models, scribe errors 0.04, without foreign pieces; program q1+below+bench2+item, family 12|34 beak in r3:30 (65 different tables of 68); it must win by 50 bits over atoms, words and a plant without the rule."
+script = "scripts/bruteforcers/short_programs/wheel_rules_probe.py"
 commit = "see git log (the rules branch)"
-verdikt = "check passed (16 of 16 plants, words null 3 of 3); the manuscript f58r and f66r on two programs nothing above the null (weak)"
-vysledek = "The check recognizes all eight kinds of rules: a planted rule gain 330 to 6,600 bits, null atoms −52 to 222, a plant without the rule −5,460 to 60; turn, q, col:aim and the autokey by piece are found exactly by the search (the gain of the truth), the others 0.68 to 0.96 of the gain of the truth. On f58r the autokey by letter reads from a program that reads 50 % of the words, 66 %, gain 1,549 bits, but shuffled whole words give 1,480 and 1,478: the state across words is not to be seen. The other rules on the manuscript under the null or in it."
-fakta = ["I278"]
-soubory = ["control_rows.jsonl", "control_final.jsonl", "control_words_null.jsonl", "page_rows.jsonl", "page_nulls.jsonl", "page_words_null.jsonl", "sensitive_programs.json"]
-data_v_gitu = true
-vyplneno = "by hand (wheel rules agent, 5 Nov 2026)"
+verdict = "check passed (16 of 16 plants, words null 3 of 3); the manuscript f58r and f66r on two programs nothing above the null (weak)"
+result = "The check recognizes all eight kinds of rules: a planted rule gain 330 to 6,600 bits, null atoms −52 to 222, a plant without the rule −5,460 to 60; turn, q, col:aim and the autokey by piece are found exactly by the search (the gain of the truth), the others 0.68 to 0.96 of the gain of the truth. On f58r the autokey by letter reads from a program that reads 50 % of the words, 66 %, gain 1,549 bits, but shuffled whole words give 1,480 and 1,478: the state across words is not to be seen. The other rules on the manuscript under the null or in it."
+facts = ["I278"]
+files = ["control_rows.jsonl", "control_final.jsonl", "control_words_null.jsonl", "page_rows.jsonl", "page_nulls.jsonl", "page_words_null.jsonl", "sensitive_programs.json"]
+data_in_git = true
+filled = "by hand (wheel rules agent, 5 Nov 2026)"
 ```
 
 **What was done.** Assignment `voynich-provoz/predavky/zadani_pravidla_kola_2026-11-04.md`: the rules from the conversation of RemoteFox with the f66r agent as optional VM operations, one implementation, no second copy of the wheel model. The rules are registers and instructions of one VM2 program over the codebook of a short program (`steps.Composer.codebook`); the same program reads the page back (Viterbi) and in the mode `write` writes the plant (`core.forward`), so the plant and the reading cannot each have a different rule. `steps.py`, `reading.py`, `short_programs_tworot.py` and `score_program` do not change.

@@ -1,25 +1,25 @@
 # 2026-10-09 alberti_formula_figure
 
 ```toml
-jmeno = "alberti_formula_figure"
-datum = 2026-10-09
+name = "alberti_formula_figure"
+date = 2026-10-09
 datum_zdroj = "git: commit e1986a97, which added the oldest file"
-rodina = ""
-co = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9."
-otazka = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9 Oct 2026: \"describe there also how Alberti works and what he writes and what can be relevant\")."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/alberti_formula_figure.py"
-skripty = ["scripts/figures/alberti_formula_figure.py"]
+family = ""
+what = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9."
+question = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9 Oct 2026: \"describe there also how Alberti works and what he writes and what can be relevant\")."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/alberti_formula_figure.py"
+scripts = ["scripts/figures/alberti_formula_figure.py"]
 commit = "e1986a97"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["alberti_formula_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["alberti_formula_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9.

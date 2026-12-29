@@ -1,22 +1,22 @@
 # M90 (Wave 4 — Family H2, `tasks/17`): 100%-RT Four-Beak Slicing FSM Under ALL 10 Walls
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m90_four_beaks_local_walls_fsm"
-rodina = "astrolab_lab"
-co = "A 100% RT 4-beak slicing machine (FourBeakSliceFSM: M85's 1,156-state unwritten-trigger FSM plus P|M|E slicing from 51 odd mother words with SH->q, folio weather, open-slice Hapax and AA < ABA) in four variants, 3x pooled seeds (69,252 decoded words each)."
-otazka = "Can a 100% RT 4-beak machine survive the cryptanalytic killers (K3, STEP4, ParaF5_rare, task-10) and the local walls of Currier B (K4_SD, SH->q, Hapax, TTR1k, AA < ABA) at the same time?"
-mira = "TTR1k, Hapax%, RealB%, SH->q-, AA / ABA%, K4_SD and K4s%, K3 SYNC and STEP4, PF5 and task-10 z per variant against Currier B ZL and IT."
-nula = "FSM_NULL_SHUF (shuffled output, 3x seeds)."
-kontrola = "Passed as the author writes it: the variant without the FSM triggers (FSM_C_2DISK_WALLS) is detected at K3 = 20.41x (1/21), and the walls variants move the local statistics as expected."
-skript = "data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/machine.py"
-verdikt = "no"
-vysledek = "FSM_A passes the killers (K3 0.00x (0/97), PF5 -0.06, T10 -0.89) but fails all walls (TTR1k 0.28, Hapax 0%, SH->q 0.0 pp); FSM_B passes SH->q (+20.0 pp) but has TTR1k 0.81, K4s 0.07% (Currier B 2.00%), AA / ABA 0.00 / 0.11% and task-10 z +29.46."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m90_four_beaks_local_walls_fsm"
+family = "astrolab_lab"
+what = "A 100% RT 4-beak slicing machine (FourBeakSliceFSM: M85's 1,156-state unwritten-trigger FSM plus P|M|E slicing from 51 odd mother words with SH->q, folio weather, open-slice Hapax and AA < ABA) in four variants, 3x pooled seeds (69,252 decoded words each)."
+question = "Can a 100% RT 4-beak machine survive the cryptanalytic killers (K3, STEP4, ParaF5_rare, task-10) and the local walls of Currier B (K4_SD, SH->q, Hapax, TTR1k, AA < ABA) at the same time?"
+measure = "TTR1k, Hapax%, RealB%, SH->q-, AA / ABA%, K4_SD and K4s%, K3 SYNC and STEP4, PF5 and task-10 z per variant against Currier B ZL and IT."
+null = "FSM_NULL_SHUF (shuffled output, 3x seeds)."
+control = "Passed as the author writes it: the variant without the FSM triggers (FSM_C_2DISK_WALLS) is detected at K3 = 20.41x (1/21), and the walls variants move the local statistics as expected."
+script = "data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/machine.py"
+verdict = "no"
+result = "FSM_A passes the killers (K3 0.00x (0/97), PF5 -0.06, T10 -0.89) but fails all walls (TTR1k 0.28, Hapax 0%, SH->q 0.0 pp); FSM_B passes SH->q (+20.0 pp) but has TTR1k 0.81, K4s 0.07% (Currier B 2.00%), AA / ABA 0.00 / 0.11% and task-10 z +29.46."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/machine.py"]
+files = ["data/results/2026-12-25_lab_m90_four_beaks_local_walls_fsm/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m90_four_beaks_local_walls_fsm, lab code M90), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

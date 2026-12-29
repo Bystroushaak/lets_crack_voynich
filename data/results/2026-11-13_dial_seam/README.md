@@ -1,21 +1,21 @@
 # 2026-11-13 dial_seam
 
 ```toml
-jmeno = "dial_seam"
-datum = 2026-11-13
-co = "A seam from one setting of two rotating discs (wheel `12|3|4`, the wheel agent's hypothesis after I314 to I319): at one position of the discs one part of the wheel copies the piece with which a word ends, and another the piece with which the next one begins."
-otazka = "Does one setting of two rotating discs give the end of one word and the start of the next?"
-mira = "For each pair of the 576 parts of `dial_sieve.parts_of` (a part for the end, a part for the start; 331,776 pairs, 149,782 counted): of the neighbourhoods in a line where the first word ends with a piece of the first part and the second begins with a piece of the second, the share of those where both pieces lie under the knives at one position of the discs; text minus 20 dealings of the lines as z."
-nula = "The same pair with the positions of the start part turned against the end part by a drawn step on each disc (5 draws); all marks at drawn angles (`--marks-draw`, 3 draws); dealt lines inside the measure."
-kontrola = "tests/analysis/test_dial_seam.py; planted text no"
-skript = "scripts/analysis/kolo/dial_seam.py"
+name = "dial_seam"
+date = 2026-11-13
+what = "A seam from one setting of two rotating discs (wheel `12|3|4`, the wheel agent's hypothesis after I314 to I319): at one position of the discs one part of the wheel copies the piece with which a word ends, and another the piece with which the next one begins."
+question = "Does one setting of two rotating discs give the end of one word and the start of the next?"
+measure = "For each pair of the 576 parts of `dial_sieve.parts_of` (a part for the end, a part for the start; 331,776 pairs, 149,782 counted): of the neighbourhoods in a line where the first word ends with a piece of the first part and the second begins with a piece of the second, the share of those where both pieces lie under the knives at one position of the discs; text minus 20 dealings of the lines as z."
+null = "The same pair with the positions of the start part turned against the end part by a drawn step on each disc (5 draws); all marks at drawn angles (`--marks-draw`, 3 draws); dealt lines inside the measure."
+control = "tests/analysis/test_dial_seam.py; planted text no"
+script = "scripts/analysis/kolo/dial_seam.py"
 commit = "see git log"
-verdikt = "no: the wheel as it is does not hold the neighbourhood of the text better than marks at drawn angles; the only excess above the turned ones (both pieces under one knife) is the same also with marks anywhere"
-vysledek = "Pairs with z ≥ 5: wheel 960, turned 782 to 871, marks at drawn angles 933 to 1,085. Under one knife wheel 112 against turned 18 to 35, but with marks anywhere 111 to 117: a similarity of neighbouring words seen through the items of the wheel, not a step of the scribe."
-fakta = ["I320"]
-soubory = ["dial_seam_dials0_run.txt", "dial_seam_dials0_marks1_run.txt", "dial_seam_dials0_marks2_run.txt", "dial_seam_dials0_marks3_run.txt", "dial_seam_dials13_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 14 Nov 2026)"
+verdict = "no: the wheel as it is does not hold the neighbourhood of the text better than marks at drawn angles; the only excess above the turned ones (both pieces under one knife) is the same also with marks anywhere"
+result = "Pairs with z ≥ 5: wheel 960, turned 782 to 871, marks at drawn angles 933 to 1,085. Under one knife wheel 112 against turned 18 to 35, but with marks anywhere 111 to 117: a similarity of neighbouring words seen through the items of the wheel, not a step of the scribe."
+facts = ["I320"]
+files = ["dial_seam_dials0_run.txt", "dial_seam_dials0_marks1_run.txt", "dial_seam_dials0_marks2_run.txt", "dial_seam_dials0_marks3_run.txt", "dial_seam_dials13_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 14 Nov 2026)"
 ```
 
 **Question.** Does one setting of two rotating discs give the end of one word and the start of the next? The wheel agent's hypothesis of 13 Nov 2026 after the batches `dial_sweep` (I314 to I319): there every piece has its own letter and that is free without a key, so no procedure holds the text above its dealt lines; a seam would make a step where the word boundary lies inside what one setting gives. RemoteFox on the running test (13 Nov ~23:25): "well, that is .. what for?"; it was computed and written up, nothing is built on it further.

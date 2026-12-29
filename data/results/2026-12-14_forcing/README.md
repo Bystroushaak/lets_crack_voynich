@@ -1,23 +1,23 @@
 # How much does word order constrain the wheel?
 
 ```toml
-jmeno = "forcing"
-datum = 2026-12-14
-rodina = "astra"
-co = "Compare mandatory wheel states in real and simulated text, then follow the same character after shuffling its group"
-otazka = "Does the chosen reader often force states on its own output, and does the observed order of manuscript groups account for the difference?"
-mira = "Mandatory states and differences per thousand internal boundaries, conditional totals, site retention and survival of the two f111r.17 patterns."
-nula = "Length-matched walks with two move policies, group-order permutations conditioned on writability and a second permutation fixing both ends."
-kontrola = "Reproduce I497 counts per stretch, compare local windows in rejected stretches and validate the isolated f111r.17 block with the absolute-pointer solver."
-skript = "data/results/2026-12-14_forcing/report_forcing.py"
-skripty = ["data/results/2026-12-14_forcing/block.cpp", "data/results/2026-12-14_forcing/compare.cpp", "data/results/2026-12-14_forcing/isolated.py", "data/results/2026-12-14_forcing/measure.hpp", "data/results/2026-12-14_forcing/report_forcing.py", "data/results/2026-12-14_forcing/shuffle.cpp", "data/results/2026-12-14_forcing/sites.py", "data/results/2026-12-14_forcing/source_runs.py", "data/results/2026-12-14_forcing/transport.cpp"]
+name = "forcing"
+date = 2026-12-14
+family = "astra"
+what = "Compare mandatory wheel states in real and simulated text, then follow the same character after shuffling its group"
+question = "Does the chosen reader often force states on its own output, and does the observed order of manuscript groups account for the difference?"
+measure = "Mandatory states and differences per thousand internal boundaries, conditional totals, site retention and survival of the two f111r.17 patterns."
+null = "Length-matched walks with two move policies, group-order permutations conditioned on writability and a second permutation fixing both ends."
+control = "Reproduce I497 counts per stretch, compare local windows in rejected stretches and validate the isolated f111r.17 block with the absolute-pointer solver."
+script = "data/results/2026-12-14_forcing/report_forcing.py"
+scripts = ["data/results/2026-12-14_forcing/block.cpp", "data/results/2026-12-14_forcing/compare.cpp", "data/results/2026-12-14_forcing/isolated.py", "data/results/2026-12-14_forcing/measure.hpp", "data/results/2026-12-14_forcing/report_forcing.py", "data/results/2026-12-14_forcing/shuffle.cpp", "data/results/2026-12-14_forcing/sites.py", "data/results/2026-12-14_forcing/source_runs.py", "data/results/2026-12-14_forcing/transport.cpp"]
 commit = "a62f24ca"
-verdikt = "partly"
-vysledek = "Singleton states are 9.76 or 16.89 times as frequent as in matched simulations. Permuting groups produces similar totals but changes which states are forced. Eighteen characters suffice for both f111r.17 patterns."
-fakta = ["I500", "I501", "I502"]
-soubory = ["all_run.txt", "block_run.txt", "isolated_run.txt", "local_run.txt", "middle_run.txt", "report_forcing_run.txt", "sites_run.txt", "track_all_run.txt", "track_middle_run.txt", "uniform_run.txt", "weighted_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "Singleton states are 9.76 or 16.89 times as frequent as in matched simulations. Permuting groups produces similar totals but changes which states are forced. Eighteen characters suffice for both f111r.17 patterns."
+facts = ["I500", "I501", "I502"]
+files = ["all_run.txt", "block_run.txt", "isolated_run.txt", "local_run.txt", "middle_run.txt", "report_forcing_run.txt", "sites_run.txt", "track_all_run.txt", "track_middle_run.txt", "uniform_run.txt", "weighted_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** The reader forces more states on the writable manuscript stretches than on either simulated writer. Keeping the same groups and changing their order produces comparable totals. The locations change substantially. A group alone forces 429 of the 531 observed +11 input differences, but only 21 of the 185 unique states. Specific neighboring groups matter for the other states.

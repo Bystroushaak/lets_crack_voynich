@@ -1,23 +1,23 @@
 # Recorded r/s alternatives and local reader failures (exploratory, post hoc after I525)
 
 ```toml
-datum = 2026-12-15
-jmeno = "uncertainty"
-rodina = "astra"
-co = "Recorded alternatives, standalone hooks and blocked endings"
-otazka = "Do explicit alternatives and r/s swaps explain local failures?"
-mira = "Sites recovered under fixed rules and marked failure count in matched strata"
-nula = "Same comparison on the I510 deal and conditional permutation of r/s marks"
-kontrola = "Synthetic hook swaps, I525 totals and independent forward search"
-skript = "data/results/2026-12-15_uncertainty/compare.py"
-verdikt = "partly"
-vysledek = "Of 16 marked r/s windows nine admit both readings, seven neither. The current reader cannot produce ir or is. Only one of 1,000 planted swaps causes a failure."
-fakta = ["I526"]
-skripty = ["data/results/2026-12-15_uncertainty/audit526.py", "data/results/2026-12-15_uncertainty/compare.py", "data/results/2026-12-15_uncertainty/inventory.py", "data/results/2026-12-15_uncertainty/readability.py", "data/results/2026-12-15_uncertainty/sites526.py"]
+date = 2026-12-15
+name = "uncertainty"
+family = "astra"
+what = "Recorded alternatives, standalone hooks and blocked endings"
+question = "Do explicit alternatives and r/s swaps explain local failures?"
+measure = "Sites recovered under fixed rules and marked failure count in matched strata"
+null = "Same comparison on the I510 deal and conditional permutation of r/s marks"
+control = "Synthetic hook swaps, I525 totals and independent forward search"
+script = "data/results/2026-12-15_uncertainty/compare.py"
+verdict = "partly"
+result = "Of 16 marked r/s windows nine admit both readings, seven neither. The current reader cannot produce ir or is. Only one of 1,000 planted swaps causes a failure."
+facts = ["I526"]
+scripts = ["data/results/2026-12-15_uncertainty/audit526.py", "data/results/2026-12-15_uncertainty/compare.py", "data/results/2026-12-15_uncertainty/inventory.py", "data/results/2026-12-15_uncertainty/readability.py", "data/results/2026-12-15_uncertainty/sites526.py"]
 commit = "35edb1b1"
-soubory = ["anchors.tsv", "audit_run.txt", "changes.tsv", "compare_run.txt", "inventory.tsv", "inventory_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["anchors.tsv", "audit_run.txt", "changes.tsv", "compare_run.txt", "inventory.tsv", "inventory_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The reader treats both choices alike at all 16 recorded r/s marks.** Nine local windows admit both. Seven admit neither. The same seven contain `air`, `ais` or `aiir`. The current reader cannot write `ir` or `is` anywhere. One of 1,000 deliberately swapped hooks in synthetic text became unreadable. This test has little power to decide the transcription.

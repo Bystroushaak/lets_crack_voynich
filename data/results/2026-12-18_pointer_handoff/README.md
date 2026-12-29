@@ -1,23 +1,23 @@
 # Keep the last pointer across a space (I588)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_handoff"
-rodina = "astra"
-co = "Fit a fixed step and up to two first-input overrides at a word boundary."
-otazka = "Can the writer select the next pointer without separately transmitting a reset?"
-mira = "Unique three-word paths including the initial pointer, complete lines and longest spans."
-nula = "Exact same-line successor assignments matched on first sign and isolated readability, plus order controls on f40r.5."
-kontrola = "Odd ZL rule selection, even ZL and IT evaluation, canonical REVA check, replay of PR #16, 500 planted messages and a separate reader."
-skript = "data/results/2026-12-18_pointer_handoff/handoff.py"
-verdikt = "open"
-vysledek = "Holding the last pointer except before slots 10 and 13 gives the only rule of 8980 that reads the first ten words of f40r.5. IT and canonical REVA admit all eleven in 28 inputs. Only 435 held ZL triples have one path versus 453.4 expected."
-fakta = ["I588"]
+date = "2026-12-18"
+name = "pointer_handoff"
+family = "astra"
+what = "Fit a fixed step and up to two first-input overrides at a word boundary."
+question = "Can the writer select the next pointer without separately transmitting a reset?"
+measure = "Unique three-word paths including the initial pointer, complete lines and longest spans."
+null = "Exact same-line successor assignments matched on first sign and isolated readability, plus order controls on f40r.5."
+control = "Odd ZL rule selection, even ZL and IT evaluation, canonical REVA check, replay of PR #16, 500 planted messages and a separate reader."
+script = "data/results/2026-12-18_pointer_handoff/handoff.py"
+verdict = "open"
+result = "Holding the last pointer except before slots 10 and 13 gives the only rule of 8980 that reads the first ten words of f40r.5. IT and canonical REVA admit all eleven in 28 inputs. Only 435 held ZL triples have one path versus 453.4 expected."
+facts = ["I588"]
 commit = "ef2b9d96"
-skripty = ["data/results/2026-12-18_pointer_handoff/checks.py", "data/results/2026-12-18_pointer_handoff/handoff.py", "data/results/2026-12-18_pointer_handoff/hold_last.py", "data/results/2026-12-18_pointer_handoff/longtest.py", "data/results/2026-12-18_pointer_handoff/order.py", "data/results/2026-12-18_pointer_handoff/replay.py", "data/results/2026-12-18_pointer_handoff/trial.py"]
-soubory = ["checks.txt", "conflicts.tsv", "endings.tsv", "handoff.txt", "hidden.tsv", "hold_last.txt", "longtest.tsv", "longtest.txt", "order.txt", "orders.tsv", "pages.tsv", "passages.tsv", "plan.md", "replay.tsv", "replay.txt", "reva.tsv", "rules.tsv", "trace.tsv", "trial.tsv", "trial.txt", "triples.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_handoff/checks.py", "data/results/2026-12-18_pointer_handoff/handoff.py", "data/results/2026-12-18_pointer_handoff/hold_last.py", "data/results/2026-12-18_pointer_handoff/longtest.py", "data/results/2026-12-18_pointer_handoff/order.py", "data/results/2026-12-18_pointer_handoff/replay.py", "data/results/2026-12-18_pointer_handoff/trial.py"]
+files = ["checks.txt", "conflicts.tsv", "endings.tsv", "handoff.txt", "hidden.tsv", "hold_last.txt", "longtest.tsv", "longtest.txt", "order.txt", "orders.tsv", "pages.tsv", "passages.tsv", "plan.md", "replay.tsv", "replay.txt", "reva.tsv", "rules.tsv", "trace.tsv", "trial.tsv", "trial.txt", "triples.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 **At a space, stay on the last pointer used. If the next input

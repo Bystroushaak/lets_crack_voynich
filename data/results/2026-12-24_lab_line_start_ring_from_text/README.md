@@ -1,22 +1,22 @@
 # Ring of line starts read off the text: the direction downwards exists and is not a paragraph drift; a closed ring not proven
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_line_start_ring_from_text"
-rodina = "astrolab_lab"
-co = "Machine RingWalk on a ring with one place for each frequent line start (d y s q o t sh ch l), the ring searched in the table of what stands under what on every other folio and judged on the rest."
-otazka = "Does the order of line starts one under the other, read off the text, have a direction down the page that is not a paragraph drift, and does it close into a circle through all nine frequent starts?"
-mira = "Distance of the table from one reading the same upward and downward (sum of (n_ab - n_ba)^2 / (n_ab + n_ba)), and the sum of forward minus backward counts on the best circle found on one half of the folios and judged on the other, as z against the nulls."
-nula = "Two nulls, 300 deals each: `inside` (starts dealt inside the paragraph) and `rank` (starts dealt among lines with the same place in their paragraph, which keeps the drift 'other signs at the top than at the bottom')."
-kontrola = "Plant with strength s: a line start written by a walk on a hidden ring (steps of 1 to 3 places); seen as the one-way table at 0.5 and 0.25 and at 0.1 (z +7.5 / +2.3), but the closed ring is not seen at 0.1, the strength of the manuscript, so the control passes only for a ring walked at a quarter of lines and more."
-skript = "data/results/2026-12-24_lab_line_start_ring_from_text/machine.py"
-verdikt = "partly"
-vysledek = "One-way table z +7.6 / +7.2 against inside (0/300) and +4.5 / +4.6 against rank (0/300); the circle found on one half holds on the other only weakly (inside z +3.1 and +1.8 in ZL, +1.0 and +1.4 in IT; reach 0, 14, 53, 26 of 300)."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-24_lab_line_start_ring_from_text/machine.py"]
-soubory = ["data/results/2026-12-24_lab_line_start_ring_from_text/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_line_start_ring_from_text"
+family = "astrolab_lab"
+what = "Machine RingWalk on a ring with one place for each frequent line start (d y s q o t sh ch l), the ring searched in the table of what stands under what on every other folio and judged on the rest."
+question = "Does the order of line starts one under the other, read off the text, have a direction down the page that is not a paragraph drift, and does it close into a circle through all nine frequent starts?"
+measure = "Distance of the table from one reading the same upward and downward (sum of (n_ab - n_ba)^2 / (n_ab + n_ba)), and the sum of forward minus backward counts on the best circle found on one half of the folios and judged on the other, as z against the nulls."
+null = "Two nulls, 300 deals each: `inside` (starts dealt inside the paragraph) and `rank` (starts dealt among lines with the same place in their paragraph, which keeps the drift 'other signs at the top than at the bottom')."
+control = "Plant with strength s: a line start written by a walk on a hidden ring (steps of 1 to 3 places); seen as the one-way table at 0.5 and 0.25 and at 0.1 (z +7.5 / +2.3), but the closed ring is not seen at 0.1, the strength of the manuscript, so the control passes only for a ring walked at a quarter of lines and more."
+script = "data/results/2026-12-24_lab_line_start_ring_from_text/machine.py"
+verdict = "partly"
+result = "One-way table z +7.6 / +7.2 against inside (0/300) and +4.5 / +4.6 against rank (0/300); the circle found on one half holds on the other only weakly (inside z +3.1 and +1.8 in ZL, +1.0 and +1.4 in IT; reach 0, 14, 53, 26 of 300)."
+facts = ["I682"]
+scripts = ["data/results/2026-12-24_lab_line_start_ring_from_text/machine.py"]
+files = ["data/results/2026-12-24_lab_line_start_ring_from_text/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_line_start_ring_from_text), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

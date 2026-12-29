@@ -1,22 +1,22 @@
 # M62: Causal Dissection of Within-Line Gallows Clock & `M59` Audit
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m62_gallows_clock_mechanism"
-rodina = "astrolab_lab"
-co = "A causal dissection of the within-line gallows clock under a simultaneous 7-predictor LINE_FE (n_gal, n_oth, prev_is_gal, prev_is_bench, prev_ends_y, g==0, g==last), plus an audit of the 18/18 0-plaintext closure M59FullCodexPMEWheel (3 seeds, n=24,546) with the 100 % reversible M62MechanismWheel (22,921 words each)."
-otazka = "Does the 0-plaintext closure M59FullCodexPMEWheel (no gallows clock) miss M61's signals, making them genuine 19th/20th hard fingerprints, and what drives t/(k+t), has_ee and end_edy under the simultaneous 7-predictor LINE_FE?"
-mira = "Baseline and full LINE_FE coefficients (bG, bO, nG, nO, pG, pY, g0, gL) for t/(k+t), has_ee and end_edy, edge-free int_gal=4 curves, and within-line transition P(t|t)-P(t|k) and ee->ee against a 200x null."
-nula = "200x within-line null for the transition stickiness (p = 0/200 on Currier B, 151/200 and 192/200 on M59)."
-kontrola = "Calibration plants PLANT_CUMUL, PLANT_TANK, PLANT_SEAM_ONLY, PLANT_EDGE_ONLY recover their own mechanism under the full LINE_FE; M59_0PT_3SEEDS is flat (t +0.03 / +0.05, ee -0.16 / +0.36); passed."
-skript = "data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"
-verdikt = "holds"
-vysledek = "M59 is flat while Currier B edge-free int_gal=4 climbs t 23.4/25.2% -> 38.9/40.5% (+15.4 pp) and drops ee 25.8/26.3% -> 19.4/18.2% (-7.2 pp), with t->t/k->k stickiness +6.3 pp (0/200); the author isolates a 19th and a 20th hard fingerprint of Currier B."
-fakta = ["I680"]
-skripty = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m62_gallows_clock_mechanism"
+family = "astrolab_lab"
+what = "A causal dissection of the within-line gallows clock under a simultaneous 7-predictor LINE_FE (n_gal, n_oth, prev_is_gal, prev_is_bench, prev_ends_y, g==0, g==last), plus an audit of the 18/18 0-plaintext closure M59FullCodexPMEWheel (3 seeds, n=24,546) with the 100 % reversible M62MechanismWheel (22,921 words each)."
+question = "Does the 0-plaintext closure M59FullCodexPMEWheel (no gallows clock) miss M61's signals, making them genuine 19th/20th hard fingerprints, and what drives t/(k+t), has_ee and end_edy under the simultaneous 7-predictor LINE_FE?"
+measure = "Baseline and full LINE_FE coefficients (bG, bO, nG, nO, pG, pY, g0, gL) for t/(k+t), has_ee and end_edy, edge-free int_gal=4 curves, and within-line transition P(t|t)-P(t|k) and ee->ee against a 200x null."
+null = "200x within-line null for the transition stickiness (p = 0/200 on Currier B, 151/200 and 192/200 on M59)."
+control = "Calibration plants PLANT_CUMUL, PLANT_TANK, PLANT_SEAM_ONLY, PLANT_EDGE_ONLY recover their own mechanism under the full LINE_FE; M59_0PT_3SEEDS is flat (t +0.03 / +0.05, ee -0.16 / +0.36); passed."
+script = "data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"
+verdict = "holds"
+result = "M59 is flat while Currier B edge-free int_gal=4 climbs t 23.4/25.2% -> 38.9/40.5% (+15.4 pp) and drops ee 25.8/26.3% -> 19.4/18.2% (-7.2 pp), with t->t/k->k stickiness +6.3 pp (0/200); the author isolates a 19th and a 20th hard fingerprint of Currier B."
+facts = ["I680"]
+scripts = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py"]
+files = ["data/results/2026-12-24_lab_m62_gallows_clock_mechanism/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m62_gallows_clock_mechanism, lab code M62), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

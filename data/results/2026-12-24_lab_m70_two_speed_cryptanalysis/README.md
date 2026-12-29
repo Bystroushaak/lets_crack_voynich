@@ -1,22 +1,22 @@
 # M70 (Cryptanalysis of F2): Autokey Sync-Run Detector (`K3`) Breaks Two-Speed Zipf Autokey
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m70_two_speed_cryptanalysis"
-rodina = "astrolab_lab"
-co = "Six cryptanalytic probes (K1 LZMA gain, K2 Friedman IC, K3 autokey sync continuation after a 2-word hit on a folio, K4 same-vs-diff folio 1-word follow, K5 3-gram tier synergy, K6 cross-folio rare co-occurrence) run on 100%-RT two-speed Zipf autokey Latin (M68_A, M68_B, M70_SLOW_PARA), a digram-shuffled null and Currier B (ZL, IT)."
-otazka = "Which probe separates genuine medieval Latin under 100%-RT two-speed Zipf autokey from the digram-shuffled null with the same 2-gram and word distribution, and what does it read on Currier B?"
-mira = "K3 SYNC_RATIO = BgFol / K4_Same, where BgFol is the probability that word i+2 matches after a 2-word hit on the same folio, compared with BgGlob (global) and the K4 1-word same-folio follow rate."
-nula = "M68_NULL_2GRAM_SHUF, the digram-shuffled null with the exact same 2-gram and word distribution and 0 sentence continuity."
-kontrola = "Planted two-speed autokey texts at 100% RT on 23,084 decoded words per model: K3 detects M68_A (4.70x) and M70_SLOW_PARA (8.18x) against 0.84x on the null, M68_B only weakly (1.60x); the other 5 probes do not separate M68_A from the null."
-skript = "data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/machine.py"
-verdikt = "partly"
-vysledek = "K3 SYNC_RATIO 4.70x (M68_A) and 8.18x (M70_SLOW_PARA) against 0.84x on the null; Currier B ZL / IT 1.38x / 1.41x, no M68_A / M70_SLOW_PARA sync spike, close to continuous-fast M68_B 1.60x."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m70_two_speed_cryptanalysis"
+family = "astrolab_lab"
+what = "Six cryptanalytic probes (K1 LZMA gain, K2 Friedman IC, K3 autokey sync continuation after a 2-word hit on a folio, K4 same-vs-diff folio 1-word follow, K5 3-gram tier synergy, K6 cross-folio rare co-occurrence) run on 100%-RT two-speed Zipf autokey Latin (M68_A, M68_B, M70_SLOW_PARA), a digram-shuffled null and Currier B (ZL, IT)."
+question = "Which probe separates genuine medieval Latin under 100%-RT two-speed Zipf autokey from the digram-shuffled null with the same 2-gram and word distribution, and what does it read on Currier B?"
+measure = "K3 SYNC_RATIO = BgFol / K4_Same, where BgFol is the probability that word i+2 matches after a 2-word hit on the same folio, compared with BgGlob (global) and the K4 1-word same-folio follow rate."
+null = "M68_NULL_2GRAM_SHUF, the digram-shuffled null with the exact same 2-gram and word distribution and 0 sentence continuity."
+control = "Planted two-speed autokey texts at 100% RT on 23,084 decoded words per model: K3 detects M68_A (4.70x) and M70_SLOW_PARA (8.18x) against 0.84x on the null, M68_B only weakly (1.60x); the other 5 probes do not separate M68_A from the null."
+script = "data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/machine.py"
+verdict = "partly"
+result = "K3 SYNC_RATIO 4.70x (M68_A) and 8.18x (M70_SLOW_PARA) against 0.84x on the null; Currier B ZL / IT 1.38x / 1.41x, no M68_A / M70_SLOW_PARA sync spike, close to continuous-fast M68_B 1.60x."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/machine.py"]
+files = ["data/results/2026-12-24_lab_m70_two_speed_cryptanalysis/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m70_two_speed_cryptanalysis, lab code M70), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

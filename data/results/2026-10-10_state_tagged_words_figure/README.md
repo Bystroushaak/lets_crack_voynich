@@ -1,25 +1,25 @@
 # 2026-10-10 state_tagged_words_figure
 
 ```toml
-jmeno = "state_tagged_words_figure"
-datum = 2026-10-10
+name = "state_tagged_words_figure"
+date = 2026-10-10
 datum_zdroj = "git: commit f01cd976, which added the oldest file"
-rodina = ""
-co = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
-otazka = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/state_tagged_words_figure.py"
-skripty = ["scripts/figures/state_tagged_words_figure.py"]
+family = ""
+what = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
+question = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/state_tagged_words_figure.py"
+scripts = ["scripts/figures/state_tagged_words_figure.py"]
 commit = "f01cd976"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["state_tagged_words_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["state_tagged_words_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering.

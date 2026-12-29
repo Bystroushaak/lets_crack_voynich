@@ -1,22 +1,22 @@
 # M87 (Wave 4 — Family H6): Audit of all 5 scribal hands (Davis Hands 1–5) across all live traces (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m87_five_hands_live_traces"
-rodina = "astrolab_lab"
-co = "A per-hand audit of the live traces (local surface walls, K3/STEP4, within-line clocks M64, the `<->` break M65, the cross-line `k/t` and `e/ee` wave M84/I394 and the downward `w0` flow M79 N4_End) over the 5 hands of Lisa Fagin Davis (Hand 1: 112 fol. / 10.5k tok. A; Hand 2: 46 fol. / 10.8k B; Hand 3: 31 fol. / 11.7k B; Hand 4: 10 fol. / 541 Astro/Zod; Hand 5: 7 fol. / 873 B), on both transcriptions ZL + IT."
-otazka = "Which of the live traces are invariant across all 5 hands and which split sharply between the hands?"
-mira = "Per hand: E->P, SH->q, Hapax, TTR1k, AA/ABA, K3/STEP4, b_t, o-_t, b_ee, qo_ee and g4 clock statistics with z, the `<->` split (q_in -> brk, t_pre -> post), FWD_MI, ADV_FR, r_kt and r_ee (150x within-paragraph shuffle) and N4_End zT/zS of the w0 flow (150x)."
-nula = "The 150x shuffles and permutations of the per-hand tests (M84 and M79 N4_End procedures); the small-sample power is calibrated by the plant on 7 folios."
-kontrola = "Passed as the author writes it: the power calibration PLANT_SMALL_N_CLOCK on 7 folios (the size of Hand 5; 77 reversible edits, 100% RT) is detected with b_t = +6.67 pp (z = +4.6)."
-skript = "data/results/2026-12-25_lab_m87_five_hands_live_traces/machine.py"
-verdikt = "partly"
-vysledek = "The `<->` break holds in all 5 hands (q- after `<->` falls, e.g. H1 9.5 -> 1.5%, H3 17.7 -> 0%, while `k->t` rises across it), the within-line `k->t` shift holds in 4 of 5 hands (all except Hand 5: b_t = +0.24 / +0.81 pp, z = +0.2 / +0.7) and the downward `w0` flow holds in the 3 large hands (N4_End zT: H1 +6.7 / +7.2, H2 +3.8 / +4.7, H3 +2.1 / +1.9), while K3 + STEP4 is null in all 5 hands and SH->q, ee decrease, the `o-`/`qo-` split, AA/ABA and the I394 wave differ between hands."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m87_five_hands_live_traces/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m87_five_hands_live_traces/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m87_five_hands_live_traces"
+family = "astrolab_lab"
+what = "A per-hand audit of the live traces (local surface walls, K3/STEP4, within-line clocks M64, the `<->` break M65, the cross-line `k/t` and `e/ee` wave M84/I394 and the downward `w0` flow M79 N4_End) over the 5 hands of Lisa Fagin Davis (Hand 1: 112 fol. / 10.5k tok. A; Hand 2: 46 fol. / 10.8k B; Hand 3: 31 fol. / 11.7k B; Hand 4: 10 fol. / 541 Astro/Zod; Hand 5: 7 fol. / 873 B), on both transcriptions ZL + IT."
+question = "Which of the live traces are invariant across all 5 hands and which split sharply between the hands?"
+measure = "Per hand: E->P, SH->q, Hapax, TTR1k, AA/ABA, K3/STEP4, b_t, o-_t, b_ee, qo_ee and g4 clock statistics with z, the `<->` split (q_in -> brk, t_pre -> post), FWD_MI, ADV_FR, r_kt and r_ee (150x within-paragraph shuffle) and N4_End zT/zS of the w0 flow (150x)."
+null = "The 150x shuffles and permutations of the per-hand tests (M84 and M79 N4_End procedures); the small-sample power is calibrated by the plant on 7 folios."
+control = "Passed as the author writes it: the power calibration PLANT_SMALL_N_CLOCK on 7 folios (the size of Hand 5; 77 reversible edits, 100% RT) is detected with b_t = +6.67 pp (z = +4.6)."
+script = "data/results/2026-12-25_lab_m87_five_hands_live_traces/machine.py"
+verdict = "partly"
+result = "The `<->` break holds in all 5 hands (q- after `<->` falls, e.g. H1 9.5 -> 1.5%, H3 17.7 -> 0%, while `k->t` rises across it), the within-line `k->t` shift holds in 4 of 5 hands (all except Hand 5: b_t = +0.24 / +0.81 pp, z = +0.2 / +0.7) and the downward `w0` flow holds in the 3 large hands (N4_End zT: H1 +6.7 / +7.2, H2 +3.8 / +4.7, H3 +2.1 / +1.9), while K3 + STEP4 is null in all 5 hands and SH->q, ee decrease, the `o-`/`qo-` split, AA/ABA and the I394 wave differ between hands."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m87_five_hands_live_traces/machine.py"]
+files = ["data/results/2026-12-25_lab_m87_five_hands_live_traces/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m87_five_hands_live_traces, lab code M87), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

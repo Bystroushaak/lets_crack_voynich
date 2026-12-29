@@ -1,23 +1,23 @@
 # Can one input emit two e signs?
 
 ```toml
-jmeno = "length"
-datum = 2026-12-14
-rodina = "astra"
-co = "Double a single e on a change of ring and check the available spelling paths against manuscript context"
-otazka = "Can this explain frequent double e signs, and does the preceding text predict them where the wheel allows a direct move?"
-mira = "Lost substrings, joint lower bounds on four rates, replayed paths and an exact conditional count of double e."
-nula = "Nine alternative settings, a shuffled input, a second alphabet and fixed margins within folio and ending."
-kontrola = "Reconstruct absolute pointers for every letter. Remove a single transfer and reoptimize. Reverse the context search and vary the history length."
-skript = "data/results/2026-12-14_length/length.py"
-skripty = ["data/results/2026-12-14_length/ablate.py", "data/results/2026-12-14_length/audit.py", "data/results/2026-12-14_length/control.py", "data/results/2026-12-14_length/length.py", "data/results/2026-12-14_length/line.py", "data/results/2026-12-14_length/match.py", "data/results/2026-12-14_length/prior_e.py", "data/results/2026-12-14_length/records.py", "data/results/2026-12-14_length/route.cpp", "data/results/2026-12-14_length/route.py", "data/results/2026-12-14_length/sensitivity.py", "data/results/2026-12-14_length/windows.py"]
+name = "length"
+date = 2026-12-14
+family = "astra"
+what = "Double a single e on a change of ring and check the available spelling paths against manuscript context"
+question = "Can this explain frequent double e signs, and does the preceding text predict them where the wheel allows a direct move?"
+measure = "Lost substrings, joint lower bounds on four rates, replayed paths and an exact conditional count of double e."
+null = "Nine alternative settings, a shuffled input, a second alphabet and fixed margins within folio and ending."
+control = "Reconstruct absolute pointers for every letter. Remove a single transfer and reoptimize. Reverse the context search and vary the history length."
+script = "data/results/2026-12-14_length/length.py"
+scripts = ["data/results/2026-12-14_length/ablate.py", "data/results/2026-12-14_length/audit.py", "data/results/2026-12-14_length/control.py", "data/results/2026-12-14_length/length.py", "data/results/2026-12-14_length/line.py", "data/results/2026-12-14_length/match.py", "data/results/2026-12-14_length/prior_e.py", "data/results/2026-12-14_length/records.py", "data/results/2026-12-14_length/route.cpp", "data/results/2026-12-14_length/route.py", "data/results/2026-12-14_length/sensitivity.py", "data/results/2026-12-14_length/windows.py"]
 commit = "5bc3465e"
-verdikt = "partly"
-vysledek = "The transfer rule meets the four minimum rates, as do four of nine other settings, shuffled Latin and another alphabet. The six-character context test gives p = 0.0461 and weakens when matching the preceding sign."
-fakta = ["I488", "I489", "I490"]
-soubory = ["ablate_run.txt", "audit_run.txt", "control_run.txt", "length_run.txt", "line_run.txt", "match_run.txt", "prior_e_run.txt", "records_run.txt", "route_run.txt", "sensitivity_run.txt", "windows_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "The transfer rule meets the four minimum rates, as do four of nine other settings, shuffled Latin and another alphabet. The six-character context test gives p = 0.0461 and weakens when matching the preceding sign."
+facts = ["I488", "I489", "I490"]
+files = ["ablate_run.txt", "audit_run.txt", "control_run.txt", "length_run.txt", "line_run.txt", "match_run.txt", "prior_e_run.txt", "records_run.txt", "route_run.txt", "sensitivity_run.txt", "windows_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** A single input can supply `qokee` if a particular isolated e on ring 4 is doubled while copying it. One continuous path meets all four minimum spelling rates. Four of nine alternative settings, shuffled Latin and another alphabet pass the same two gates. The manuscript test gives a small, context-sensitive excess of doubled signs. No plaintext has been identified.

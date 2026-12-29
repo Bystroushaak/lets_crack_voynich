@@ -1,22 +1,22 @@
 # Does the end of a paragraph come back inside paragraphs too? No: `q` does not thin out before words that look like the start of a paragraph
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_ends_inside_paragraphs"
-rodina = "astrolab_lab"
-co = "Whether the thinning of q three words before the end of a paragraph (run q_needs_a_follower) comes back inside paragraphs before words that look like the start of a paragraph, i.e. words with a bare gallows in front."
-otazka = "Is a word with a bare gallows inside a line the start of a unit that closes like a paragraph, so that q thins out before it?"
-mira = "Share of words with q in front at one, two and three words before a marker inside a line (bare t/k, p/f, q, o + gallows, bench in front), against the null."
-nula = "Words from inside lines after the same end and bench of the previous word, of the same length, with the same last two signs and the same bench (what the seam passes to the next word)."
-kontrola = "10 texts with the seam alone (next word drawn from followers of the same end and bench), before a word with a bare gallows: z -0.2 / -0.4, -0.3 / -0.2, -0.5 / -0.2 (spread 0.7 to 1.5). The same text with unit ends written by the machine: -6.0 / -5.4, -2.8 / -2.8, -2.4 / -2.2. Passed."
-skript = "data/results/2026-12-27_lab_ends_inside_paragraphs/machine.py"
-verdikt = "no"
-vysledek = "The end of a paragraph does not come back before words with a bare t/k inside a line (planted -6.0 / -5.4, seen -0.2 / -0.9); a trace before p/f inside a paragraph (31 / 29 words, z -2.7 / -2.2, one of fifteen cells); the apparent stretches of q are a share of the page (corrected during front_stretches)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_ends_inside_paragraphs/machine.py"]
-soubory = ["data/results/2026-12-27_lab_ends_inside_paragraphs/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_ends_inside_paragraphs"
+family = "astrolab_lab"
+what = "Whether the thinning of q three words before the end of a paragraph (run q_needs_a_follower) comes back inside paragraphs before words that look like the start of a paragraph, i.e. words with a bare gallows in front."
+question = "Is a word with a bare gallows inside a line the start of a unit that closes like a paragraph, so that q thins out before it?"
+measure = "Share of words with q in front at one, two and three words before a marker inside a line (bare t/k, p/f, q, o + gallows, bench in front), against the null."
+null = "Words from inside lines after the same end and bench of the previous word, of the same length, with the same last two signs and the same bench (what the seam passes to the next word)."
+control = "10 texts with the seam alone (next word drawn from followers of the same end and bench), before a word with a bare gallows: z -0.2 / -0.4, -0.3 / -0.2, -0.5 / -0.2 (spread 0.7 to 1.5). The same text with unit ends written by the machine: -6.0 / -5.4, -2.8 / -2.8, -2.4 / -2.2. Passed."
+script = "data/results/2026-12-27_lab_ends_inside_paragraphs/machine.py"
+verdict = "no"
+result = "The end of a paragraph does not come back before words with a bare t/k inside a line (planted -6.0 / -5.4, seen -0.2 / -0.9); a trace before p/f inside a paragraph (31 / 29 words, z -2.7 / -2.2, one of fifteen cells); the apparent stretches of q are a share of the page (corrected during front_stretches)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_ends_inside_paragraphs/machine.py"]
+files = ["data/results/2026-12-27_lab_ends_inside_paragraphs/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_ends_inside_paragraphs), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

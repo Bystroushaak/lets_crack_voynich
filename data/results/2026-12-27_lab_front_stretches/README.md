@@ -1,22 +1,22 @@
 # Does the front `qo` against `o` hold over a few words? No: it is a share of the page, not a state in the line
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_front_stretches"
-rodina = "astrolab_lab"
-co = "Whether the front qo against o before a gallows holds over a few words inside a line (a slow state), or only follows the share of qo on the page."
-otazka = "Does the front of one word say anything about the front of words one to six places beside it, once the page and the seam are held?"
-mira = "Share of pairs in a line with the same front (qo or o), by the number of words between them, for words whose body begins with a gallows (3,970 in ZL)."
-nula = "Each word gets the front of a word from the same page after the same last sign (with the same body where the page has enough of them)."
-kontrola = "z for different bodies, 1 to 4 words apart: text with the seam alone -1.2 -0.7 -0.8 -0.8 / -1.1 -0.9 -0.6 -0.7; text where every page has its own share of q +0.6 -0.5 +0.1 +0.3 / +0.2 -0.5 -0.3 +0.2; a state that holds about five words +4.6 +2.7 +1.7 +1.1 / +4.5 +2.8 +1.5 +1.2. Passed."
-skript = "data/results/2026-12-27_lab_front_stretches/machine.py"
-verdikt = "no"
-vysledek = "With a null from the same page the front of one word says nothing about the front of words one to six places beside it (z -0.1 to +1.2, at 6 words -1.1); with a null from the whole of B it looks like stretches (z +3.7 to +4.4), which is the share of qo on the page; the end of a paragraph is not touched by this trap (last three words q z -6.5 / -3.1 / -3.6 in ZL)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_front_stretches/machine.py"]
-soubory = ["data/results/2026-12-27_lab_front_stretches/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_front_stretches"
+family = "astrolab_lab"
+what = "Whether the front qo against o before a gallows holds over a few words inside a line (a slow state), or only follows the share of qo on the page."
+question = "Does the front of one word say anything about the front of words one to six places beside it, once the page and the seam are held?"
+measure = "Share of pairs in a line with the same front (qo or o), by the number of words between them, for words whose body begins with a gallows (3,970 in ZL)."
+null = "Each word gets the front of a word from the same page after the same last sign (with the same body where the page has enough of them)."
+control = "z for different bodies, 1 to 4 words apart: text with the seam alone -1.2 -0.7 -0.8 -0.8 / -1.1 -0.9 -0.6 -0.7; text where every page has its own share of q +0.6 -0.5 +0.1 +0.3 / +0.2 -0.5 -0.3 +0.2; a state that holds about five words +4.6 +2.7 +1.7 +1.1 / +4.5 +2.8 +1.5 +1.2. Passed."
+script = "data/results/2026-12-27_lab_front_stretches/machine.py"
+verdict = "no"
+result = "With a null from the same page the front of one word says nothing about the front of words one to six places beside it (z -0.1 to +1.2, at 6 words -1.1); with a null from the whole of B it looks like stretches (z +3.7 to +4.4), which is the share of qo on the page; the end of a paragraph is not touched by this trap (last three words q z -6.5 / -3.1 / -3.6 in ZL)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_front_stretches/machine.py"]
+files = ["data/results/2026-12-27_lab_front_stretches/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_front_stretches), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

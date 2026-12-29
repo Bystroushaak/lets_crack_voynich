@@ -1,25 +1,25 @@
 # 2026-10-27 wheel_vm_power_try
 
 ```toml
-jmeno = "wheel_vm_power_try"
-datum = 2026-10-27
+name = "wheel_vm_power_try"
+date = 2026-10-27
 datum_zdroj = "git: commit d0b5c03d, which added the oldest file"
-rodina = ""
-co = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…"
-otazka = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that its \"nothing\" on the manuscript means something? Success is the winner reading the text (a twin of the true program counts), not the true program coming first. wheel_vm_known ran one draw a phase, which is noise; this runs many."
-mira = "(in wheel_vm_power_merge.py, which redraws the draw from its seed and checks its fingerprint) (a) the true program's rank by excess (1 + programs strictly above), the raw rank beside, the programs tied with it; (b) letters back (geo_readback.letters_back) of the WINNER (first by excess; a tie goes to the lower index, the true program first) at the start and B per line its search found, and chance = the same reading against the plain text moved by MOVE words; (c) twin = the winner differs from the true program in one axis (winner = true program counted apart); (d) ceiling = letters back of the true program at the drawn settings (what any search can reach under this scribe), its chance beside…"
-nula = "chance (the reading against the wrong words) per draw; the excess itself is against random words."
-kontrola = "box.control, registered before the search in every job (rule, prediction, script and measure sha256 in its checkpoint) and again by the merge before it measures; a draw is a unit (holds: it reads)."
-skript = "scripts/wheel_vm_power.py"
-skripty = ["scripts/wheel_vm_power.py"]
+family = ""
+what = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…"
+question = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that its \"nothing\" on the manuscript means something? Success is the winner reading the text (a twin of the true program counts), not the true program coming first. wheel_vm_known ran one draw a phase, which is noise; this runs many."
+measure = "(in wheel_vm_power_merge.py, which redraws the draw from its seed and checks its fingerprint) (a) the true program's rank by excess (1 + programs strictly above), the raw rank beside, the programs tied with it; (b) letters back (geo_readback.letters_back) of the WINNER (first by excess; a tie goes to the lower index, the true program first) at the start and B per line its search found, and chance = the same reading against the plain text moved by MOVE words; (c) twin = the winner differs from the true program in one axis (winner = true program counted apart); (d) ceiling = letters back of the true program at the drawn settings (what any search can reach under this scribe), its chance beside…"
+null = "chance (the reading against the wrong words) per draw; the excess itself is against random words."
+control = "box.control, registered before the search in every job (rule, prediction, script and measure sha256 in its checkpoint) and again by the merge before it measures; a draw is a unit (holds: it reads)."
+script = "scripts/wheel_vm_power.py"
+scripts = ["scripts/wheel_vm_power.py"]
 commit = "d0b5c03d"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["wheel_vm_power_try_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["wheel_vm_power_try_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…

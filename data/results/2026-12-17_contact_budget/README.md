@@ -1,23 +1,23 @@
 # How far do 17 inputs go after qo? (I571)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "contact_budget"
-rodina = "astra"
-co = "Allow at most 17 next contacts in each state and fit the most permissive possible continuations."
-otazka = "Which counts could come from the input, and could the preceding unit select the start?"
-mira = "Minimum exceptions at one, two or four starts and after conditioning the choice on an observable cue."
-nula = "999 deals of tails within page side. Repeat with matched boundary classes and refit the best binary split each time."
-kontrola = "120 subset checks, 120 exhaustive binary checks, I570 unlimited input thresholds, separate ZL and IT agreement samples."
-skript = "data/results/2026-12-17_contact_budget/capacity.py"
-verdikt = "open"
-vysledek = "With one input per e and separate i and bench contacts, a fixed reset excludes 32 of 4220 agreement tails. Two freely selected starts suffice. A fitted binary choice by previous unit misses 24, matched by 272 of 999 boundary deals."
-fakta = ["I571"]
+date = "2026-12-17"
+name = "contact_budget"
+family = "astra"
+what = "Allow at most 17 next contacts in each state and fit the most permissive possible continuations."
+question = "Which counts could come from the input, and could the preceding unit select the start?"
+measure = "Minimum exceptions at one, two or four starts and after conditioning the choice on an observable cue."
+null = "999 deals of tails within page side. Repeat with matched boundary classes and refit the best binary split each time."
+control = "120 subset checks, 120 exhaustive binary checks, I570 unlimited input thresholds, separate ZL and IT agreement samples."
+script = "data/results/2026-12-17_contact_budget/capacity.py"
+verdict = "open"
+result = "With one input per e and separate i and bench contacts, a fixed reset excludes 32 of 4220 agreement tails. Two freely selected starts suffice. A fitted binary choice by previous unit misses 24, matched by 272 of 999 boundary deals."
+facts = ["I571"]
 commit = "718c9699"
-skripty = ["data/results/2026-12-17_contact_budget/capacity.py", "data/results/2026-12-17_contact_budget/previous.py", "data/results/2026-12-17_contact_budget/selectors_test.py", "data/results/2026-12-17_contact_budget/verify.py"]
-soubory = ["binary.cpp", "capacity.tsv", "capacity.txt", "conditioned.tsv", "contacts.tsv", "cues.tsv", "cues.txt", "deals.tsv", "outliers.tsv", "plan.md", "preceding.tsv", "previous.tsv", "previous.txt", "previous_plan.md", "selector_plan.md", "sides.tsv", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_contact_budget/capacity.py", "data/results/2026-12-17_contact_budget/previous.py", "data/results/2026-12-17_contact_budget/selectors_test.py", "data/results/2026-12-17_contact_budget/verify.py"]
+files = ["binary.cpp", "capacity.tsv", "capacity.txt", "conditioned.tsv", "contacts.tsv", "cues.tsv", "cues.txt", "deals.tsv", "outliers.tsv", "plan.md", "preceding.tsv", "previous.tsv", "previous.txt", "previous_plan.md", "selector_plan.md", "sides.tsv", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 ## Where a fixed reset runs out of letters

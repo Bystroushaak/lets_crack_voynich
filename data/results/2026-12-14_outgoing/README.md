@@ -1,23 +1,23 @@
 # Can a single wheel setting write the adjacent repeats?
 
 ```toml
-jmeno = "outgoing"
-datum = 2026-12-14
-rodina = "astra"
-co = "Test the exit from the direct qokee move and enforce the input differences across adjacent q intervals"
-otazka = "Can any continuous excerpt of a project Latin book account for the long repeats with fixed offsets and a fixed shift at each repeat?"
-mira = "Conditional double e count, distinct input positions for the second q, missing pairs and the triple on f108v.40."
-nula = "Fixed margins within page, ending and preceding sign. Shuffle only the letter order at the original offsets. Relax the join and compare three readings."
-kontrola = "Replay absolute pointers, cross-check the offset scan by forward search, plant half-turns and allow a free start."
-skript = "data/results/2026-12-14_outgoing/exits.py"
-skripty = ["data/results/2026-12-14_outgoing/continuation.py", "data/results/2026-12-14_outgoing/deck.py", "data/results/2026-12-14_outgoing/excerpts.py", "data/results/2026-12-14_outgoing/exits.py", "data/results/2026-12-14_outgoing/forward.py", "data/results/2026-12-14_outgoing/join.cpp", "data/results/2026-12-14_outgoing/join.py", "data/results/2026-12-14_outgoing/pairs.hpp", "data/results/2026-12-14_outgoing/parallel.py", "data/results/2026-12-14_outgoing/shift_results.py", "data/results/2026-12-14_outgoing/shifts.hpp", "data/results/2026-12-14_outgoing/summary_pairs.py", "data/results/2026-12-14_outgoing/turns.cpp", "data/results/2026-12-14_outgoing/verify.py"]
+name = "outgoing"
+date = 2026-12-14
+family = "astra"
+what = "Test the exit from the direct qokee move and enforce the input differences across adjacent q intervals"
+question = "Can any continuous excerpt of a project Latin book account for the long repeats with fixed offsets and a fixed shift at each repeat?"
+measure = "Conditional double e count, distinct input positions for the second q, missing pairs and the triple on f108v.40."
+null = "Fixed margins within page, ending and preceding sign. Shuffle only the letter order at the original offsets. Relax the join and compare three readings."
+control = "Replay absolute pointers, cross-check the offset scan by forward search, plant half-turns and allow a free start."
+script = "data/results/2026-12-14_outgoing/exits.py"
+scripts = ["data/results/2026-12-14_outgoing/continuation.py", "data/results/2026-12-14_outgoing/deck.py", "data/results/2026-12-14_outgoing/excerpts.py", "data/results/2026-12-14_outgoing/exits.py", "data/results/2026-12-14_outgoing/forward.py", "data/results/2026-12-14_outgoing/join.cpp", "data/results/2026-12-14_outgoing/join.py", "data/results/2026-12-14_outgoing/pairs.hpp", "data/results/2026-12-14_outgoing/parallel.py", "data/results/2026-12-14_outgoing/shift_results.py", "data/results/2026-12-14_outgoing/shifts.hpp", "data/results/2026-12-14_outgoing/summary_pairs.py", "data/results/2026-12-14_outgoing/turns.cpp", "data/results/2026-12-14_outgoing/verify.py"]
 commit = "71e4fc98"
-verdikt = "partly"
-vysledek = "The exit test has too little power. All 25 books miss the repeat constraints under fixed settings, even with a fixed shift at the join and the smaller shared counts."
-fakta = ["I491", "I492", "I493", "I494"]
-soubory = ["best_dy_run.txt", "best_y_run.txt", "consensus_run.txt", "continuation_run.txt", "excerpts_run.txt", "exits_run.txt", "forward_run.txt", "grid_dy_run.txt", "grid_y_run.txt", "join_run.txt", "parallel.csv", "parallel_run.txt", "shift_results_run.txt", "summary_pairs_run.txt", "verify_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "The exit test has too little power. All 25 books miss the repeat constraints under fixed settings, even with a fixed shift at the join and the smaller shared counts."
+facts = ["I491", "I492", "I493", "I494"]
+files = ["best_dy_run.txt", "best_y_run.txt", "consensus_run.txt", "continuation_run.txt", "excerpts_run.txt", "exits_run.txt", "forward_run.txt", "grid_dy_run.txt", "grid_y_run.txt", "join_run.txt", "parallel.csv", "parallel_run.txt", "shift_results_run.txt", "summary_pairs_run.txt", "verify_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** The [single e transfer](../2026-12-14_length/README.md) can meet four individual spelling rates. Adjacent copies impose a stronger requirement. Across the 25 Latin books, even the most generous test with a fixed shift fails on the sequence of three `qokeedy` followed by `qotey` on [f108v.40](https://simoneresearch.com/research/voynich/explorer/f108v/). This rules out a continuous excerpt of these inputs under the specified rules. The exit association remains undecided.

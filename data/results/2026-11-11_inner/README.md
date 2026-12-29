@@ -1,20 +1,20 @@
 # Does the wheel move inside the word? Four ideas in an hour (11 Nov 2026)
 
 ```toml
-jmeno = "inner"
-datum = 2026-11-11
-co = "The words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position (256 of 1,082 without bench), tried with four shapes: a chain of sections with an autokey inside the word (three keys), two sections with a fixed turn of one disc, `ch` after a gallows as a spelled-out bench, and the sign under the mark as a separate piece."
-otazka = "What ties the movement of the wheel inside the word, when a free turn writes everything?"
-mira = "The number of words written by the given shape next to a null by the same code (key drawn from the same distribution; shuffled alphabet; other angles; other signs)."
-nula = "Chain: a key changed from word to word to a sign drawn as often as the keys come (20 draws), next to it a shuffled alphabet and the best single held sign. Turn: other angles of the grid; the null with spliced words is biased and is not read. Sign under the mark: other signs by the same code."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (chain against a manual breakdown), `tests/box/wheel/test_ways.py` (sign under the mark against the real wheel)."
-skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, switches --on and --on-signs; modules scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
+name = "inner"
+date = 2026-11-11
+what = "The words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position (256 of 1,082 without bench), tried with four shapes: a chain of sections with an autokey inside the word (three keys), two sections with a fixed turn of one disc, `ch` after a gallows as a spelled-out bench, and the sign under the mark as a separate piece."
+question = "What ties the movement of the wheel inside the word, when a free turn writes everything?"
+measure = "The number of words written by the given shape next to a null by the same code (key drawn from the same distribution; shuffled alphabet; other angles; other signs)."
+null = "Chain: a key changed from word to word to a sign drawn as often as the keys come (20 draws), next to it a shuffled alphabet and the best single held sign. Turn: other angles of the grid; the null with spliced words is biased and is not read. Sign under the mark: other signs by the same code."
+control = "Planted text no. `tests/analysis/test_line_ways.py` (chain against a manual breakdown), `tests/box/wheel/test_ways.py` (sign under the mark against the real wheel)."
+script = "scripts/analysis/kolo/line_ways.py chain|turns|gain, switches --on and --on-signs; modules scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
 commit = "322a50dd"
-verdikt = "autokey inside the word: no for these three keys (weak); a fixed human turn: no; the bench written out: no; the sign under a mark as a piece: a weak trace for `ch` and `sh` (reading, small counts, without plant)"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading. Chain, 256 words, by ring: key = the sign just written 109 / 67 / 97 / 77 against 113.0 / 65.3 / 99.8 / 108.9. Turn by 1–4 signs of the row, a quarter, a half does not stand out above the other angles. Sign under the mark as a piece: words with `ch` inside whole 40 → 51 %, other signs +4 to +6 points; for 11 of 18 newly written the piece is `ch`, for `sh` 4 of 4, for the seven other signs 3 of 110."
-fakta = ["I311", "I312"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "autokey inside the word: no for these three keys (weak); a fixed human turn: no; the bench written out: no; the sign under a mark as a piece: a weak trace for `ch` and `sh` (reading, small counts, without plant)"
+result = "f66r, f58r, f49v, f85r1 in his reading. Chain, 256 words, by ring: key = the sign just written 109 / 67 / 97 / 77 against 113.0 / 65.3 / 99.8 / 108.9. Turn by 1–4 signs of the row, a quarter, a half does not stand out above the other angles. Sign under the mark as a piece: words with `ch` inside whole 40 → 51 %, other signs +4 to +6 points; for 11 of 18 newly written the piece is `ch`, for `sh` 4 of 4, for the seven other signs 3 of 110."
+facts = ["I311", "I312"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 RemoteFox 11 Nov 17:54: "just try X ideas, you have a time budget of ~ an hour and then give me some summary". Starting point: the shape "all pieces of the word at one position of the wheel" has a floor at around a fifth of the words (`../2026-11-11_between/`), a free turn inside the word writes everything (`../2026-11-11_taken/`).

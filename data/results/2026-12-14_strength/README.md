@@ -1,23 +1,23 @@
 # How often would the switch sample detect a common association?
 
 ```toml
-jmeno = "strength"
-datum = 2026-12-14
-rodina = "astra"
-co = "Power of the cross-folio prediction test at 935 switch sites with fixed page margins"
-otazka = "Could the page test detect a common association as strong as the one measured across all eligible cases?"
-mira = "Fraction of simulated gains above the 95th percentile of an independent page shuffle reference."
-nula = "Random assignment of the observed number of target t signs to the observed sites of each page."
-kontrola = "Independent null trials, enumeration of small labelled tables and comparison with the original scoring code."
-skript = "data/results/2026-12-14_strength/strength.py"
-skripty = ["data/results/2026-12-14_strength/strength.py"]
+name = "strength"
+date = 2026-12-14
+family = "astra"
+what = "Power of the cross-folio prediction test at 935 switch sites with fixed page margins"
+question = "Could the page test detect a common association as strong as the one measured across all eligible cases?"
+measure = "Fraction of simulated gains above the 95th percentile of an independent page shuffle reference."
+null = "Random assignment of the observed number of target t signs to the observed sites of each page."
+control = "Independent null trials, enumeration of small labelled tables and comparison with the original scoring code."
+script = "data/results/2026-12-14_strength/strength.py"
+scripts = ["data/results/2026-12-14_strength/strength.py"]
 commit = "dc2ac281"
-verdikt = "partly"
-vysledek = "At a common odds ratio of 2.164 the page test detects 18,906 of 20,000 simulated associations. The score for the manuscript is low even among simulations with the observed number of paired t signs."
-fakta = ["I480"]
-soubory = ["strength_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "At a common odds ratio of 2.164 the page test detects 18,906 of 20,000 simulated associations. The score for the manuscript is low even among simulations with the observed number of paired t signs."
+facts = ["I480"]
+files = ["strength_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In [I479](../2026-12-14_following/README.md), the next visible `k` or `t` beyond a written group helped predict the choice after `qo` on other folios. The result weakened on the 935 sites where the reader can switch between `k` and `t` on a fixed input. A common association across pages as strong as the pooled estimate from all 2,678 cases would usually be detected even on those 935 sites. In the actual text the gain is 3.364487 bits, below the page test threshold of 11.141020.

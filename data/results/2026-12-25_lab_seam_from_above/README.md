@@ -1,22 +1,22 @@
 # Is the order of line starts a seam turned vertically? No: a line goes by the start of the word above, not by its end
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_seam_from_above"
-rodina = "astrolab_lab"
-co = "Two machines on pairs of lines, SeamFromAbove (the start of a line goes by the end of the first word above it) and GlyphAbove (the eye sees the sign the line above starts with and the hand starts otherwise, the next sign on the wheel), written both ways as (first word above, start below) and read back."
-otazka = "Is the order of line starts the seam seen from the side, that is, does the start of a line go by the end of the first word of the line above, as inside a line the start of a word depends on the end of the word before it?"
-mira = "Over pairs of lines of paragraph bodies (a = first sign of the first word above, e = its last sign, b = first sign of the line below): what e says about b when a is known, what a says about b when e is known, and the correlation of the moves (e, b) on the margin with the moves (end of a word, start of the next) along the line; z against the null."
-nula = "b dealt among pairs with the same a and the same place in the paragraph (from the top and from the bottom, in three degrees), 300 deals."
-kontrola = "Plants of strength 0.3 in 15 texts: SeamFromAbove is seen in B in 15/15 and 14/15 texts (z +3.4 / +2.9), GlyphAbove in B and A in 15/15 (z +18.2 / +17.8 in B), but in A the plant of the seam passes in only 2-4 of 15 texts, so the 'end' in A cannot be evaluated."
-skript = "data/results/2026-12-25_lab_seam_from_above/machine.py"
-verdikt = "no"
-vysledek = "In B the end of the first word above says nothing extra about the start of the line (z −1.1 / −1.2, reach 261 / 266 of 300) and the vertical table does not resemble the seam (−1.1 / −1.3), while the start of the word above says much even when the end is known (z +7.0 / +6.9 in B, +12.7 / +11.3 in A)."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_seam_from_above/machine.py"]
-soubory = ["data/results/2026-12-25_lab_seam_from_above/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_seam_from_above"
+family = "astrolab_lab"
+what = "Two machines on pairs of lines, SeamFromAbove (the start of a line goes by the end of the first word above it) and GlyphAbove (the eye sees the sign the line above starts with and the hand starts otherwise, the next sign on the wheel), written both ways as (first word above, start below) and read back."
+question = "Is the order of line starts the seam seen from the side, that is, does the start of a line go by the end of the first word of the line above, as inside a line the start of a word depends on the end of the word before it?"
+measure = "Over pairs of lines of paragraph bodies (a = first sign of the first word above, e = its last sign, b = first sign of the line below): what e says about b when a is known, what a says about b when e is known, and the correlation of the moves (e, b) on the margin with the moves (end of a word, start of the next) along the line; z against the null."
+null = "b dealt among pairs with the same a and the same place in the paragraph (from the top and from the bottom, in three degrees), 300 deals."
+control = "Plants of strength 0.3 in 15 texts: SeamFromAbove is seen in B in 15/15 and 14/15 texts (z +3.4 / +2.9), GlyphAbove in B and A in 15/15 (z +18.2 / +17.8 in B), but in A the plant of the seam passes in only 2-4 of 15 texts, so the 'end' in A cannot be evaluated."
+script = "data/results/2026-12-25_lab_seam_from_above/machine.py"
+verdict = "no"
+result = "In B the end of the first word above says nothing extra about the start of the line (z −1.1 / −1.2, reach 261 / 266 of 300) and the vertical table does not resemble the seam (−1.1 / −1.3), while the start of the word above says much even when the end is known (z +7.0 / +6.9 in B, +12.7 / +11.3 in A)."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_seam_from_above/machine.py"]
+files = ["data/results/2026-12-25_lab_seam_from_above/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_seam_from_above), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

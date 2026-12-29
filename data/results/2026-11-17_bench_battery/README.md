@@ -1,21 +1,21 @@
 # 2026-11-17 bench battery
 
 ```toml
-jmeno = "bench_battery"
-datum = 2026-11-17
-co = "The candidate of the family `bench_sieve` (the only member that writes forward a bench at the start of a word similarly to the manuscript) reads the manuscript backwards and the reading goes through the decryption battery `box.battery`; beside it the same step with `aim:random` and without a state."
-otazka = "Does the manuscript read backwards by the member `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line` look like a language, or is the match in benches only a match in one property?"
-mira = "The share of words that the member reads (the others are a slip), and the stages of the battery on the read places of the row: A (languages in 17 classes), C (Latin after a free substitution, bits per letter), d1, d2, E. A page is a section, one key per book, without a shift of the row per section."
-nula = "By the same code from the same reading: `dealt` (the places of a page dealt among its read words) and `words` (the read words of a page whole, in a new order). Beside it the same step with `aim:random` and without a state (`off`) by the same command."
-kontrola = "A text in the shape of language A written by the same member (without filler, without scribe errors): it reads 1.000 words, returns 0.511 of plaintext letters, finds the start of a page on 113 of 114 pages and nowhere reads worse than from the true one; C over `dealt` z 12.3, over `words` z 5.0. The same text with the words of pages shuffled: 0.737 words, C over `words` z −2.5. All six conditions written before the run hold. Tests `tests/bruteforcers/test_bench_sieve.py`, `tests/bruteforcers/test_wheel_rules.py`, `tests/box/battery/test_decrypt.py`."
-skript = "scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery"
+name = "bench_battery"
+date = 2026-11-17
+what = "The candidate of the family `bench_sieve` (the only member that writes forward a bench at the start of a word similarly to the manuscript) reads the manuscript backwards and the reading goes through the decryption battery `box.battery`; beside it the same step with `aim:random` and without a state."
+question = "Does the manuscript read backwards by the member `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line` look like a language, or is the match in benches only a match in one property?"
+measure = "The share of words that the member reads (the others are a slip), and the stages of the battery on the read places of the row: A (languages in 17 classes), C (Latin after a free substitution, bits per letter), d1, d2, E. A page is a section, one key per book, without a shift of the row per section."
+null = "By the same code from the same reading: `dealt` (the places of a page dealt among its read words) and `words` (the read words of a page whole, in a new order). Beside it the same step with `aim:random` and without a state (`off`) by the same command."
+control = "A text in the shape of language A written by the same member (without filler, without scribe errors): it reads 1.000 words, returns 0.511 of plaintext letters, finds the start of a page on 113 of 114 pages and nowhere reads worse than from the true one; C over `dealt` z 12.3, over `words` z 5.0. The same text with the words of pages shuffled: 0.737 words, C over `words` z −2.5. All six conditions written before the run hold. Tests `tests/bruteforcers/test_bench_sieve.py`, `tests/bruteforcers/test_wheel_rules.py`, `tests/box/battery/test_decrypt.py`."
+script = "scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery"
 commit = "see git log"
-verdikt = "no: the candidate does not read the manuscript as language; it reads a quarter of the words, less than the same step with random aiming, and does not stand above the null of whole words. The candidate was an artefact of an error in `steps.py` (I331 withdrawn), so this reading says nothing about the wheel."
-vysledek = "Language A (ZL, 11,337 words): the candidate reads 0.259 of words, `aim:random` 0.512, without a state 0.241; C over `words` z 0.2 / 0.4 / 0.8, over `dealt` z 21.5 / 14.0 / 18.6. Four pages in RemoteFox's reading (1,137 words): words 0.182 / 0.515 / 0.177; C over `words` z −0.1 / 3.0 / 0.5."
-fakta = ["I332"]
-soubory = ["battery_control_run.txt", "battery_A_place_run.txt", "battery_A_random_run.txt", "battery_A_off_run.txt", "battery_pages_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the battery agent, 17 Nov 2026)"
+verdict = "no: the candidate does not read the manuscript as language; it reads a quarter of the words, less than the same step with random aiming, and does not stand above the null of whole words. The candidate was an artefact of an error in `steps.py` (I331 withdrawn), so this reading says nothing about the wheel."
+result = "Language A (ZL, 11,337 words): the candidate reads 0.259 of words, `aim:random` 0.512, without a state 0.241; C over `words` z 0.2 / 0.4 / 0.8, over `dealt` z 21.5 / 14.0 / 18.6. Four pages in RemoteFox's reading (1,137 words): words 0.182 / 0.515 / 0.177; C over `words` z −0.1 / 3.0 / 0.5."
+facts = ["I332"]
+files = ["battery_control_run.txt", "battery_A_place_run.txt", "battery_A_random_run.txt", "battery_A_off_run.txt", "battery_pages_run.txt"]
+data_in_git = true
+filled = "by hand (the battery agent, 17 Nov 2026)"
 ```
 
 ## Bug in `steps.py` (found 17 Nov, written up 20 Nov)

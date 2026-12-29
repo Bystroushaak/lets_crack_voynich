@@ -1,22 +1,22 @@
 # Move runs: a move wheel survives only with a neutral step-0 letter, and does not write B's runs of 4
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_move_runs"
-rodina = "astrolab_lab"
-co = "Writers MOVE (17 places, step = key[letter]) and HOMO (fixed key) on B's gallows cores; R = P(x3 == x2 | x2 == x1) / P(x3 == x2) in a line divided by R under in-line shuffle; runs of 4+ real against the shuffle."
-otazka = "Under 'M = place, letter = move', is the same core twice the step-0 letter and three times that letter doubled, and does a move wheel write B's runs of 4 and no sequential stickiness?"
-mira = "k1 / k2-4, R / shuffle and runs of 4+ (real vs shuffle) for B ZL / IT gallows core, HOMO fixed key (LAT / ITA / GER), MOVE with step 0 = most frequent letter, `s`, `c` / `l`, and a scan of 51 step-0 letters."
-nula = "In-line shuffle (norm)."
-kontrola = "Round trip of the writers; a correction (#304): raw R 3.76 was line vocabulary, B shuffled in lines has 3.79."
-skript = "data/results/2026-12-26_lab_move_runs/machine.py"
-verdikt = "partly"
-vysledek = "B ZL / IT gallows core has k1/k2-4 1.02 / 0.99, R / shuffle 1.00 (96/200) / 1.03 and runs of 4+ 9 vs 4.4 / 8 vs 4.4; a fixed key gives R / shuffle 0.11-0.25 and falls again, MOVE LAT with step 0 = `s` gives k1 1.02-1.12, R / shuffle 0.96-1.02 and runs of 4+ 0 vs 3.2-4.1: the move wheel is narrowed, not fallen, and does not write B's runs of 4."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_move_runs/gallows_core.py", "data/results/2026-12-26_lab_move_runs/machine.py", "data/results/2026-12-26_lab_move_runs/r_null.py", "data/results/2026-12-26_lab_move_runs/run_lengths.py", "data/results/2026-12-26_lab_move_runs/stay_scan.py", "data/results/2026-12-26_lab_move_runs/survivors.py"]
-soubory = ["data/results/2026-12-26_lab_move_runs/gallows_core.txt", "data/results/2026-12-26_lab_move_runs/r_null.txt", "data/results/2026-12-26_lab_move_runs/run.txt", "data/results/2026-12-26_lab_move_runs/run_lengths.txt", "data/results/2026-12-26_lab_move_runs/stay_scan.txt", "data/results/2026-12-26_lab_move_runs/survivors.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_move_runs"
+family = "astrolab_lab"
+what = "Writers MOVE (17 places, step = key[letter]) and HOMO (fixed key) on B's gallows cores; R = P(x3 == x2 | x2 == x1) / P(x3 == x2) in a line divided by R under in-line shuffle; runs of 4+ real against the shuffle."
+question = "Under 'M = place, letter = move', is the same core twice the step-0 letter and three times that letter doubled, and does a move wheel write B's runs of 4 and no sequential stickiness?"
+measure = "k1 / k2-4, R / shuffle and runs of 4+ (real vs shuffle) for B ZL / IT gallows core, HOMO fixed key (LAT / ITA / GER), MOVE with step 0 = most frequent letter, `s`, `c` / `l`, and a scan of 51 step-0 letters."
+null = "In-line shuffle (norm)."
+control = "Round trip of the writers; a correction (#304): raw R 3.76 was line vocabulary, B shuffled in lines has 3.79."
+script = "data/results/2026-12-26_lab_move_runs/machine.py"
+verdict = "partly"
+result = "B ZL / IT gallows core has k1/k2-4 1.02 / 0.99, R / shuffle 1.00 (96/200) / 1.03 and runs of 4+ 9 vs 4.4 / 8 vs 4.4; a fixed key gives R / shuffle 0.11-0.25 and falls again, MOVE LAT with step 0 = `s` gives k1 1.02-1.12, R / shuffle 0.96-1.02 and runs of 4+ 0 vs 3.2-4.1: the move wheel is narrowed, not fallen, and does not write B's runs of 4."
+facts = []
+scripts = ["data/results/2026-12-26_lab_move_runs/gallows_core.py", "data/results/2026-12-26_lab_move_runs/machine.py", "data/results/2026-12-26_lab_move_runs/r_null.py", "data/results/2026-12-26_lab_move_runs/run_lengths.py", "data/results/2026-12-26_lab_move_runs/stay_scan.py", "data/results/2026-12-26_lab_move_runs/survivors.py"]
+files = ["data/results/2026-12-26_lab_move_runs/gallows_core.txt", "data/results/2026-12-26_lab_move_runs/r_null.txt", "data/results/2026-12-26_lab_move_runs/run.txt", "data/results/2026-12-26_lab_move_runs/run_lengths.txt", "data/results/2026-12-26_lab_move_runs/stay_scan.txt", "data/results/2026-12-26_lab_move_runs/survivors.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_move_runs), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_adjacent_repeat`.

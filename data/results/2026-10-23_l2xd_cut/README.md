@@ -1,25 +1,25 @@
 # 2026-10-23 l2xd_cut
 
 ```toml
-jmeno = "l2xd_cut"
-datum = 2026-10-23
+name = "l2xd_cut"
+date = 2026-10-23
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["l2xd_cut_part_00", "l2xd_cut_part_01", "l2xd_cut_part_02", "l2xd_cut_part_03"]
-data_v_gitu = false
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["l2xd_cut_part_00", "l2xd_cut_part_01", "l2xd_cut_part_02", "l2xd_cut_part_03"]
+data_in_git = false
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

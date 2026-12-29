@@ -1,22 +1,22 @@
 # Task 29, step 2: Mealy machine with hidden operations, reconstructed backwards
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_t29_mealy_hidden_ops"
-rodina = "astrolab_lab"
-co = "Writer: state = quarter q (shown by the prefix), a mode bit, ring-4 turn (+1 per line); word = prefix of the letter's place in q + ring-4 ending beside it; one unwritten mark per quarter. Blind detector: prefix -> state, ending -> target, kappa on in-line bigrams, then two tables with Viterbi mode (switch cost 3)."
-otazka = "Is there a hidden mode in B that changes where an ending sends the hand, so that a second table improves the prediction of the next state?"
-mira = "Kappa on in-line bigrams with one table and with two tables, and switches per 100 words; on the middle too (`state_in_middle.py`): gain over shuffled-in-line for prefix, middle class and prefix+middle."
-nula = "B shuffled in line (one table 0.045-0.050, two tables 0.12-0.19)."
-kontrola = "Round trip 23 145 Latin letters; the blind detector finds a mode in its own plant at 88 % (plant with marks 5 % of letters: one table 0.523, two tables 0.888, mode found 0.878); plant without marks 1.000 / 1.000."
-skript = "data/results/2026-12-26_lab_t29_mealy_hidden_ops/machine.py"
-verdikt = "no"
-vysledek = "In B ZL / IT a second table adds +0.01 kappa (0.239 / 0.236 to 0.249 / 0.242, 0.1 / 0.0 switches per 100), less than on B shuffled in line (+0.08..0.13): a hidden mode that changes where an ending sends the hand is not in B; the visible Mealy is two states, the seam `{d, q, qo, s}` vs `{-, o, y}`."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_t29_mealy_hidden_ops/aa_check.py", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/machine.py", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/state_in_middle.py"]
-soubory = ["data/results/2026-12-26_lab_t29_mealy_hidden_ops/aa_check.txt", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/run.txt", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/state_in_middle.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_t29_mealy_hidden_ops"
+family = "astrolab_lab"
+what = "Writer: state = quarter q (shown by the prefix), a mode bit, ring-4 turn (+1 per line); word = prefix of the letter's place in q + ring-4 ending beside it; one unwritten mark per quarter. Blind detector: prefix -> state, ending -> target, kappa on in-line bigrams, then two tables with Viterbi mode (switch cost 3)."
+question = "Is there a hidden mode in B that changes where an ending sends the hand, so that a second table improves the prediction of the next state?"
+measure = "Kappa on in-line bigrams with one table and with two tables, and switches per 100 words; on the middle too (`state_in_middle.py`): gain over shuffled-in-line for prefix, middle class and prefix+middle."
+null = "B shuffled in line (one table 0.045-0.050, two tables 0.12-0.19)."
+control = "Round trip 23 145 Latin letters; the blind detector finds a mode in its own plant at 88 % (plant with marks 5 % of letters: one table 0.523, two tables 0.888, mode found 0.878); plant without marks 1.000 / 1.000."
+script = "data/results/2026-12-26_lab_t29_mealy_hidden_ops/machine.py"
+verdict = "no"
+result = "In B ZL / IT a second table adds +0.01 kappa (0.239 / 0.236 to 0.249 / 0.242, 0.1 / 0.0 switches per 100), less than on B shuffled in line (+0.08..0.13): a hidden mode that changes where an ending sends the hand is not in B; the visible Mealy is two states, the seam `{d, q, qo, s}` vs `{-, o, y}`."
+facts = []
+scripts = ["data/results/2026-12-26_lab_t29_mealy_hidden_ops/aa_check.py", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/machine.py", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/state_in_middle.py"]
+files = ["data/results/2026-12-26_lab_t29_mealy_hidden_ops/aa_check.txt", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/run.txt", "data/results/2026-12-26_lab_t29_mealy_hidden_ops/state_in_middle.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_t29_mealy_hidden_ops), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

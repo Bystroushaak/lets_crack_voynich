@@ -1,21 +1,21 @@
 # 2026-11-16 bench sieve
 
 ```toml
-jmeno = "bench_sieve"
-datum = 2026-11-16
-co = "A bench at the start of a word (I330) as a sieve of scribe programs: a program writes forward a text in the shape of language A and the text goes through the sieve `box.language.bench_seam`. The first family with a state across the seam: a short program of 1 to 3 steps × the operation that writes the bench × the rule that moves the beak after a written piece × where a line begins."
-otazka = "Does some short program with a state write a bench at the start of a word like the manuscript: after `-n`, `-r`, `-s` almost always, after `-y`, `-o` rarely, the first word of a line never?"
-mira = "The profile of the written text (the share of starts with a bench after `n, r, s`, after `y, o` and first in a line), the sieve `passes` with thresholds as they stand, and the distance of the profile from language A (the sum of differences of the three shares)."
-nula = "The same code with the rule `aim:random` (the same turning, drawn once per cell of the book, blind to the written sign) and a member without a state (`off`)."
-kontrola = "A planted member (the rule I330 written by construction into the table `aim:table`: after a piece on `n`, `r`, `s` the beak to the place where gallows fall into a bench, otherwise and at the start of a line to the place where they do not) passes (1.00 / 0.00 / 0.00) and is the first of 559 members of six bases; its text with the words of pages shuffled does not pass (0 of 20); the same program without a state does not pass; the null 0 of 12. Tests `tests/bruteforcers/test_bench_sieve.py`."
-skript = "scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs"
+name = "bench_sieve"
+date = 2026-11-16
+what = "A bench at the start of a word (I330) as a sieve of scribe programs: a program writes forward a text in the shape of language A and the text goes through the sieve `box.language.bench_seam`. The first family with a state across the seam: a short program of 1 to 3 steps × the operation that writes the bench × the rule that moves the beak after a written piece × where a line begins."
+question = "Does some short program with a state write a bench at the start of a word like the manuscript: after `-n`, `-r`, `-s` almost always, after `-y`, `-o` rarely, the first word of a line never?"
+measure = "The profile of the written text (the share of starts with a bench after `n, r, s`, after `y, o` and first in a line), the sieve `passes` with thresholds as they stand, and the distance of the profile from language A (the sum of differences of the three shares)."
+null = "The same code with the rule `aim:random` (the same turning, drawn once per cell of the book, blind to the written sign) and a member without a state (`off`)."
+control = "A planted member (the rule I330 written by construction into the table `aim:table`: after a piece on `n`, `r`, `s` the beak to the place where gallows fall into a bench, otherwise and at the start of a line to the place where they do not) passes (1.00 / 0.00 / 0.00) and is the first of 559 members of six bases; its text with the words of pages shuffled does not pass (0 of 20); the same program without a state does not pass; the null 0 of 12. Tests `tests/bruteforcers/test_bench_sieve.py`."
+script = "scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs"
 commit = "see git log"
-verdikt = "withdrawn for the candidate: the member that held the rule was an artefact of an error in `steps.py` (fixed 17 Nov); the family as a whole does not stand above the null."
-vysledek = "The whole family (1,072 parts, 3,215 bases, 298,995 members): the sieve is passed by 539 of 289,350 members with a state (0.0019), 19 of 6,430 with random aiming (0.0030) and 2 of 3,215 without a state; with a loss of letters up to 0.30 it is 21 / 0 / 0. With another draw 1 of 21 holds: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`, on 20 draws after `-n`, `-r`, `-s` median 0.81, after `-y`, `-o` 0.25, first in a line 0.05, the direction in 20 of 20, by the sieve 11 of 20, shuffled 0 of 400; the same step with `aim:random` 4 of 20 and without a state 1 of 20. The local sample of 16 Nov (14 bases): 4 of 1,302 members, with another draw unstably. The sieve also lets through programs that hardly write a bench."
-fakta = ["I331"]
-soubory = ["control_run.txt", "local_part0000_run.txt", "local_part0311_run.txt", "local_part0000.json", "local_part0311.json", "local_summary_run.txt", "confirm_first_run.txt", "confirm_local_run.txt", "pool_summary_run.txt", "pool_summary_all_run.txt", "pool_confirm_run.txt", "pool_confirm_top_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the sieve agent, 16 Nov 2026)"
+verdict = "withdrawn for the candidate: the member that held the rule was an artefact of an error in `steps.py` (fixed 17 Nov); the family as a whole does not stand above the null."
+result = "The whole family (1,072 parts, 3,215 bases, 298,995 members): the sieve is passed by 539 of 289,350 members with a state (0.0019), 19 of 6,430 with random aiming (0.0030) and 2 of 3,215 without a state; with a loss of letters up to 0.30 it is 21 / 0 / 0. With another draw 1 of 21 holds: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`, on 20 draws after `-n`, `-r`, `-s` median 0.81, after `-y`, `-o` 0.25, first in a line 0.05, the direction in 20 of 20, by the sieve 11 of 20, shuffled 0 of 400; the same step with `aim:random` 4 of 20 and without a state 1 of 20. The local sample of 16 Nov (14 bases): 4 of 1,302 members, with another draw unstably. The sieve also lets through programs that hardly write a bench."
+facts = ["I331"]
+files = ["control_run.txt", "local_part0000_run.txt", "local_part0311_run.txt", "local_part0000.json", "local_part0311.json", "local_summary_run.txt", "confirm_first_run.txt", "confirm_local_run.txt", "pool_summary_run.txt", "pool_summary_all_run.txt", "pool_confirm_run.txt", "pool_confirm_top_run.txt"]
+data_in_git = true
+filled = "by hand (the sieve agent, 16 Nov 2026)"
 ```
 
 ## Bug in `steps.py` (found 17 Nov, written up 20 Nov)

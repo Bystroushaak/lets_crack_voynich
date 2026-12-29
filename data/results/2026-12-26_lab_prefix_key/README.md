@@ -1,22 +1,22 @@
 # Prefix as key: E sets nothing; P as a key-stream falls on the repeat; neighbours sharing P still depend 3-5x more
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_prefix_key"
-rodina = "astrolab_lab"
-co = "B ZL words keep their real P and E; a Latin letter l goes to place (l + rot[P]) mod 17 (KEY_P) or rot[E] (KEY_E), a core is drawn from free_homo's pools; P / E types dealt to 17 rotations of equal weight; reader l = place(core) - rot; CHECK: rot = 0."
-otazka = "If the word's place is set from inside the word (the prefix P or the end E as a key-stream), do neighbours sharing the part behave like a fixed key, with letter bigram and repeat avoidance?"
-mira = "Excess of the squared singular values of the residual against the in-line shuffle of whole words minus a shuffled text's (core > next core, beyond s1), split per 1000 pairs by same / different P and E; core repeat = obs / shuffle for same / different P."
-nula = "In-line shuffle of whole words; the CHECK with rot = 0 (fixed key with free homophones)."
-kontrola = "Round trip on every word; plants KEY_P, KEY_E (s1 / s2) and CHECK."
-skript = "data/results/2026-12-26_lab_prefix_key/machine.py"
-verdikt = "partly"
-vysledek = "Same-E neighbours of B carry 10-29 per 1000 against 140-217 in the plant (E as key falls) and same-P neighbours repeat the core x0.98 / x1.01 against x0.52-0.59 for KEY_P (P as key-stream falls); B's neighbours with the same P depend 106 / 21 and 86 / 41 per 1000 (same / different P), a trace left open."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_prefix_key/diag.py", "data/results/2026-12-26_lab_prefix_key/machine.py", "data/results/2026-12-26_lab_prefix_key/same_part.py"]
-soubory = ["data/results/2026-12-26_lab_prefix_key/diag.txt", "data/results/2026-12-26_lab_prefix_key/run.txt", "data/results/2026-12-26_lab_prefix_key/same_part.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_prefix_key"
+family = "astrolab_lab"
+what = "B ZL words keep their real P and E; a Latin letter l goes to place (l + rot[P]) mod 17 (KEY_P) or rot[E] (KEY_E), a core is drawn from free_homo's pools; P / E types dealt to 17 rotations of equal weight; reader l = place(core) - rot; CHECK: rot = 0."
+question = "If the word's place is set from inside the word (the prefix P or the end E as a key-stream), do neighbours sharing the part behave like a fixed key, with letter bigram and repeat avoidance?"
+measure = "Excess of the squared singular values of the residual against the in-line shuffle of whole words minus a shuffled text's (core > next core, beyond s1), split per 1000 pairs by same / different P and E; core repeat = obs / shuffle for same / different P."
+null = "In-line shuffle of whole words; the CHECK with rot = 0 (fixed key with free homophones)."
+control = "Round trip on every word; plants KEY_P, KEY_E (s1 / s2) and CHECK."
+script = "data/results/2026-12-26_lab_prefix_key/machine.py"
+verdict = "partly"
+result = "Same-E neighbours of B carry 10-29 per 1000 against 140-217 in the plant (E as key falls) and same-P neighbours repeat the core x0.98 / x1.01 against x0.52-0.59 for KEY_P (P as key-stream falls); B's neighbours with the same P depend 106 / 21 and 86 / 41 per 1000 (same / different P), a trace left open."
+facts = []
+scripts = ["data/results/2026-12-26_lab_prefix_key/diag.py", "data/results/2026-12-26_lab_prefix_key/machine.py", "data/results/2026-12-26_lab_prefix_key/same_part.py"]
+files = ["data/results/2026-12-26_lab_prefix_key/diag.txt", "data/results/2026-12-26_lab_prefix_key/run.txt", "data/results/2026-12-26_lab_prefix_key/same_part.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_prefix_key), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It loads code of `2026-12-26_lab_free_homo`.

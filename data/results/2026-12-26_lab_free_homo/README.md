@@ -1,22 +1,22 @@
 # Free homophones (task 42): B's neighbour dependence among common cores is one axis, the seam; a letter chain on cores spreads it over many
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_free_homo"
-rodina = "astrolab_lab"
-co = "Latin / Italian letters on B ZL core slots -> places (MOVE: move wheel, key changing on every boundary, fitted or random pairing; FIXED: place = letter) -> a core drawn with B's frequency from its place's pool; all 2977 core types dealt to 17 places of equal weight."
-otazka = "If free homophones put every core of B in one place with none dominating, does a letter chain on the cores keep B's neighbour dependence among common cores on one axis, or spread it?"
-mira = "Dip, D_u / shuffle, neighbour gain (top-top), s1 share (adjacent pairs of the 17 commonest, residual (obs - E)/sqrt(E) against 30 in-line shuffles, squared singular values minus a shuffled text's) and the excess beyond s1 in bits."
-nula = "30 in-line shuffles; MOVE random and packed dealings (`packed`: the 17 commonest share 9 places); over a word without a core."
-kontrola = "Round trip on every line; one dealing per seed."
-skript = "data/results/2026-12-26_lab_free_homo/machine.py"
-verdikt = "holds"
-vysledek = "B ZL / IT has s1 share 0.87 / 0.84 and an excess beyond s1 of 68 / 88 bits, while MOVE fitted has 0.26 / 0.25 and 445 / 457 bits and FIXED LAT / ITA 0.56-0.58 and 517-560 bits: free homophones do not save a 17-place letter chain on the core, it writes 5-8x more neighbour dependence outside the seam axis than B."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_free_homo/cells.py", "data/results/2026-12-26_lab_free_homo/gap.py", "data/results/2026-12-26_lab_free_homo/machine.py", "data/results/2026-12-26_lab_free_homo/rank.py"]
-soubory = ["data/results/2026-12-26_lab_free_homo/cells.txt", "data/results/2026-12-26_lab_free_homo/gap.txt", "data/results/2026-12-26_lab_free_homo/rank.txt", "data/results/2026-12-26_lab_free_homo/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_free_homo"
+family = "astrolab_lab"
+what = "Latin / Italian letters on B ZL core slots -> places (MOVE: move wheel, key changing on every boundary, fitted or random pairing; FIXED: place = letter) -> a core drawn with B's frequency from its place's pool; all 2977 core types dealt to 17 places of equal weight."
+question = "If free homophones put every core of B in one place with none dominating, does a letter chain on the cores keep B's neighbour dependence among common cores on one axis, or spread it?"
+measure = "Dip, D_u / shuffle, neighbour gain (top-top), s1 share (adjacent pairs of the 17 commonest, residual (obs - E)/sqrt(E) against 30 in-line shuffles, squared singular values minus a shuffled text's) and the excess beyond s1 in bits."
+null = "30 in-line shuffles; MOVE random and packed dealings (`packed`: the 17 commonest share 9 places); over a word without a core."
+control = "Round trip on every line; one dealing per seed."
+script = "data/results/2026-12-26_lab_free_homo/machine.py"
+verdict = "holds"
+result = "B ZL / IT has s1 share 0.87 / 0.84 and an excess beyond s1 of 68 / 88 bits, while MOVE fitted has 0.26 / 0.25 and 445 / 457 bits and FIXED LAT / ITA 0.56-0.58 and 517-560 bits: free homophones do not save a 17-place letter chain on the core, it writes 5-8x more neighbour dependence outside the seam axis than B."
+facts = []
+scripts = ["data/results/2026-12-26_lab_free_homo/cells.py", "data/results/2026-12-26_lab_free_homo/gap.py", "data/results/2026-12-26_lab_free_homo/machine.py", "data/results/2026-12-26_lab_free_homo/rank.py"]
+files = ["data/results/2026-12-26_lab_free_homo/cells.txt", "data/results/2026-12-26_lab_free_homo/gap.txt", "data/results/2026-12-26_lab_free_homo/rank.txt", "data/results/2026-12-26_lab_free_homo/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_free_homo), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It loads code of `2026-12-26_lab_sorted_rows` and `2026-12-26_lab_move_pairs`.

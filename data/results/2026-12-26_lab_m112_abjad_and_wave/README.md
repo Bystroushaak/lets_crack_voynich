@@ -1,22 +1,22 @@
 # M112: Abjad / Semitic languages (`HEB`, `ARA`, `LAT_ABJ`) under `probes.score` + forensic autopsy of the live wave `r_mean` (`M106`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m112_abjad_and_wave"
-rodina = "astrolab_lab"
-co = "Blind decipherment against period abjads (HEB, ARA, LAT_ABJ) under probes.score and a forensic autopsy of the live wave r_mean (k/t and e/ee) of M106."
-otazka = "Is the text written as an abjad / Semitic language, and is the wave r_mean a repetition of the same words, a slope of the paragraph, or a signal on different words?"
-mira = "Autopsy: slope_r, lag 1-3 autocorrelation, detrended, and DIFF_W without shared words, with p out of 300 deals; decipherment: bits per sign against the empirical 3-gram of reduced B and EVEN / 67-CLN dNull, dBase in b/w."
-nula = "300x places_noself for the wave; the empirical 3-gram of reduced B (2.31 b/sign), the null and the baseline of the ruler for the decipherment."
-kontrola = "PLANT HEB RF16_DIRECT (16/16), PLANT HEB RF16_WHEEL (16/16 + exact sh=(0,3,9,13)), PLANT ARA DIGRAM_DIRECT (17/17 + 17/17, EVEN dNull = -0.142, dBase = -0.058), all 100 % RT."
-skript = "data/results/2026-12-26_lab_m112_abjad_and_wave/machine.py"
-verdikt = "no"
-vysledek = "Abjad decipherment failed hard (sign by sign +1.30 to +1.79 b/sign worse than the empirical 3-gram of reduced B; 1 and 2 letters per word EVEN dNull = +0.72..+1.99 b/w, dBase = +2.02..+3.74 b/w); in the autopsy the wave e/ee is only a one-line repetition of the same words (DIFF_W 13-26/300) while the wave k/t is no vertical slope of the paragraph, reaches 1-2 lines and in the whole of B survives even on entirely different words (DIFF_W p = 3/300 ZL, 2/300 IT)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m112_abjad_and_wave/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m112_abjad_and_wave/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m112_abjad_and_wave"
+family = "astrolab_lab"
+what = "Blind decipherment against period abjads (HEB, ARA, LAT_ABJ) under probes.score and a forensic autopsy of the live wave r_mean (k/t and e/ee) of M106."
+question = "Is the text written as an abjad / Semitic language, and is the wave r_mean a repetition of the same words, a slope of the paragraph, or a signal on different words?"
+measure = "Autopsy: slope_r, lag 1-3 autocorrelation, detrended, and DIFF_W without shared words, with p out of 300 deals; decipherment: bits per sign against the empirical 3-gram of reduced B and EVEN / 67-CLN dNull, dBase in b/w."
+null = "300x places_noself for the wave; the empirical 3-gram of reduced B (2.31 b/sign), the null and the baseline of the ruler for the decipherment."
+control = "PLANT HEB RF16_DIRECT (16/16), PLANT HEB RF16_WHEEL (16/16 + exact sh=(0,3,9,13)), PLANT ARA DIGRAM_DIRECT (17/17 + 17/17, EVEN dNull = -0.142, dBase = -0.058), all 100 % RT."
+script = "data/results/2026-12-26_lab_m112_abjad_and_wave/machine.py"
+verdict = "no"
+result = "Abjad decipherment failed hard (sign by sign +1.30 to +1.79 b/sign worse than the empirical 3-gram of reduced B; 1 and 2 letters per word EVEN dNull = +0.72..+1.99 b/w, dBase = +2.02..+3.74 b/w); in the autopsy the wave e/ee is only a one-line repetition of the same words (DIFF_W 13-26/300) while the wave k/t is no vertical slope of the paragraph, reaches 1-2 lines and in the whole of B survives even on entirely different words (DIFF_W p = 3/300 ZL, 2/300 IT)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m112_abjad_and_wave/machine.py"]
+files = ["data/results/2026-12-26_lab_m112_abjad_and_wave/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m112_abjad_and_wave), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m109_digram_multilang`, `2026-12-26_lab_m110_rings_and_families`.

@@ -1,23 +1,23 @@
 # I522. No m-free substring in the panel separates the four offsets (exploratory, post hoc after I519–I521)
 
 ```toml
-datum = 2026-12-15
-jmeno = "suffixes"
-rodina = "astra"
-co = "Longest suffixes under four second offsets"
-otazka = "Can any window length within an m-free piece distinguish offsets 33, 37, 52 and 65?"
-mira = "Endpoints with different maximum suffix lengths"
-nula = "49 group shuffles and the matched I510 deal"
-kontrola = "All strings through length five, I521 comparison, direct state audit and legal panels at all four settings"
-skript = "data/results/2026-12-15_suffixes/endpoints.py"
-verdikt = "partly"
-vysledek = "All 152,921 endpoints agree across the four offsets. No calibration panel singles out its planted offset."
-fakta = ["I522"]
-skripty = ["data/results/2026-12-15_suffixes/check_suffix.py", "data/results/2026-12-15_suffixes/endpoints.py", "data/results/2026-12-15_suffixes/layers.py", "data/results/2026-12-15_suffixes/suffix.cpp", "data/results/2026-12-15_suffixes/addback.py"]
+date = 2026-12-15
+name = "suffixes"
+family = "astra"
+what = "Longest suffixes under four second offsets"
+question = "Can any window length within an m-free piece distinguish offsets 33, 37, 52 and 65?"
+measure = "Endpoints with different maximum suffix lengths"
+null = "49 group shuffles and the matched I510 deal"
+control = "All strings through length five, I521 comparison, direct state audit and legal panels at all four settings"
+script = "data/results/2026-12-15_suffixes/endpoints.py"
+verdict = "partly"
+result = "All 152,921 endpoints agree across the four offsets. No calibration panel singles out its planted offset."
+facts = ["I522"]
+scripts = ["data/results/2026-12-15_suffixes/check_suffix.py", "data/results/2026-12-15_suffixes/endpoints.py", "data/results/2026-12-15_suffixes/layers.py", "data/results/2026-12-15_suffixes/suffix.cpp", "data/results/2026-12-15_suffixes/addback.py"]
 commit = "40e155ec"
-soubory = ["check_suffix_run.txt", "endpoints_run.txt", "layers_run.txt", "losses.tsv", "addback_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["check_suffix_run.txt", "endpoints_run.txt", "layers_run.txt", "losses.tsv", "addback_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) at 1c1c1a9f. Keep the reader of [I521](../2026-12-15_nomb/README.md), with arbitrary first offset on each move and fixed second offset b. The question concerns the shortlist 33, 37, 52 and 65 only. This does not test the more restrictive model with both offsets fixed, or alternate letters at m.

@@ -1,22 +1,22 @@
 # M113: Low-rate stego channels (`<= 2 b/word`) and a cipher on a subset of carrier words (`LAT / ITA / GER`, `ZL + IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m113_stego_and_subset"
-rodina = "astrolab_lab"
-co = "Low-rate stego channels (<= 2 b/word) inside free variants and a cipher on a subset of carrier words, tested with LAT / ITA / GER on ZL + IT."
-otazka = "Does a stego channel inside free variants carry a 16-letter message, or does only a filtered subset of carrier words carry a 17-letter message while the rest is filler / wrapping?"
-mira = "H_ev in bits per sign on the channel EVEN (ODD -> EVEN, ZL / IT) against the planted Latin and against the own empirical 3-gram of B (Delta emp_B), over 7 channels and 3 languages."
-nula = "The own empirical 3-gram of B (emp_B) and the planted Latin of the exact length of the channel."
-kontrola = "100 % RT: in all 7 of 7 channels the blind breaker broke the planted 15th-century Latin of the exact channel length at 16/16 and 17/17 exactly (H_ev = 3.18-3.38 b/sign)."
-skript = "data/results/2026-12-26_lab_m113_stego_and_subset/machine.py"
-verdikt = "no"
-vysledek = "Failed in all 42 sharp runs over ZL, IT and LAT/ITA/GER: none of the 3 low-rate stego channels (A family 4x4, Y family 4x4, gallows k/t by 4 bits) and none of the 4 subsets of carrier words (k/t/p/f, without top-30, only q-, only margins w0/w_{-1}) carries a plain 16/17-letter message (H_ev = 4.78-6.24 against 3.18-3.38 of the planted Latin, +0.66..+1.84 b worse than the empirical 3-gram of B)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m113_stego_and_subset/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m113_stego_and_subset/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m113_stego_and_subset"
+family = "astrolab_lab"
+what = "Low-rate stego channels (<= 2 b/word) inside free variants and a cipher on a subset of carrier words, tested with LAT / ITA / GER on ZL + IT."
+question = "Does a stego channel inside free variants carry a 16-letter message, or does only a filtered subset of carrier words carry a 17-letter message while the rest is filler / wrapping?"
+measure = "H_ev in bits per sign on the channel EVEN (ODD -> EVEN, ZL / IT) against the planted Latin and against the own empirical 3-gram of B (Delta emp_B), over 7 channels and 3 languages."
+null = "The own empirical 3-gram of B (emp_B) and the planted Latin of the exact length of the channel."
+control = "100 % RT: in all 7 of 7 channels the blind breaker broke the planted 15th-century Latin of the exact channel length at 16/16 and 17/17 exactly (H_ev = 3.18-3.38 b/sign)."
+script = "data/results/2026-12-26_lab_m113_stego_and_subset/machine.py"
+verdict = "no"
+result = "Failed in all 42 sharp runs over ZL, IT and LAT/ITA/GER: none of the 3 low-rate stego channels (A family 4x4, Y family 4x4, gallows k/t by 4 bits) and none of the 4 subsets of carrier words (k/t/p/f, without top-30, only q-, only margins w0/w_{-1}) carries a plain 16/17-letter message (H_ev = 4.78-6.24 against 3.18-3.38 of the planted Latin, +0.66..+1.84 b worse than the empirical 3-gram of B)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m113_stego_and_subset/machine.py"]
+files = ["data/results/2026-12-26_lab_m113_stego_and_subset/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m113_stego_and_subset), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m109_digram_multilang`, `2026-12-26_lab_m110_rings_and_families`.

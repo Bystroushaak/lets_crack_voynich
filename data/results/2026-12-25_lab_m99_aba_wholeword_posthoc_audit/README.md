@@ -1,22 +1,22 @@
 # M99 (Task 25): Forensic verification of the `post hoc` trace `A B A` of the whole word (`front_on_return`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m99_aba_wholeword_posthoc_audit"
-rodina = "astrolab_lab"
-co = "A forensic check of the `post hoc` trace of a whole-word `A B A` copy (`front_on_return`) on lag +2, with a ladder of nulls and a planted 25 % copy."
-otazka = "Does the `post hoc` trace of copying the front in `A B A` from `front_on_return` survive an independent decomposition?"
-mira = "Excess (`ex`, `z`, p/200) of the whole-word lag-2 copy under the nulls `N1_Fol_Ch`, `N2_Fol_Ch+B`, `N3a_Par_Ch`, `N3_Par_Ch+B`, on subsets `ALL_BODIES`, `DIFF_BODY`, `NON_EMPTY_FRONT`, `EXCL_TOP10` and the hands `H2`/`H3`."
-nula = "`200x` permutation; a ladder of nulls from folio to paragraph."
-kontrola = "Machine `ByEarlier` 100.0 % RT on all `2 478` (ZL) / `2 466` (IT) lines (`lag 1..4`); `PLANT_ABA_25` (63 planted lag-2 copies of a whole word) holds `0/200` across the whole ladder of nulls."
-skript = "data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/machine.py"
-verdikt = "no"
-vysledek = "The `post hoc` trace of copying the front in `A B A` falls apart into two known things: the paragraph weather of fronts within the same leaf (`DIFF_BODY` `z=+2.1..+2.6`, the step into the paragraph `N3_Par` reduces the effect to `p=23–34/200`, in `H3 Stars` to an exact null `-0.1/+0.2`), and bare vs prefixed top-10 bodies (`NON_EMPTY_FRONT` and `EXCL_TOP10` are a clean null, `p=23–51/200`, and negative under `N3_Par`)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m99_aba_wholeword_posthoc_audit"
+family = "astrolab_lab"
+what = "A forensic check of the `post hoc` trace of a whole-word `A B A` copy (`front_on_return`) on lag +2, with a ladder of nulls and a planted 25 % copy."
+question = "Does the `post hoc` trace of copying the front in `A B A` from `front_on_return` survive an independent decomposition?"
+measure = "Excess (`ex`, `z`, p/200) of the whole-word lag-2 copy under the nulls `N1_Fol_Ch`, `N2_Fol_Ch+B`, `N3a_Par_Ch`, `N3_Par_Ch+B`, on subsets `ALL_BODIES`, `DIFF_BODY`, `NON_EMPTY_FRONT`, `EXCL_TOP10` and the hands `H2`/`H3`."
+null = "`200x` permutation; a ladder of nulls from folio to paragraph."
+control = "Machine `ByEarlier` 100.0 % RT on all `2 478` (ZL) / `2 466` (IT) lines (`lag 1..4`); `PLANT_ABA_25` (63 planted lag-2 copies of a whole word) holds `0/200` across the whole ladder of nulls."
+script = "data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/machine.py"
+verdict = "no"
+result = "The `post hoc` trace of copying the front in `A B A` falls apart into two known things: the paragraph weather of fronts within the same leaf (`DIFF_BODY` `z=+2.1..+2.6`, the step into the paragraph `N3_Par` reduces the effect to `p=23–34/200`, in `H3 Stars` to an exact null `-0.1/+0.2`), and bare vs prefixed top-10 bodies (`NON_EMPTY_FRONT` and `EXCL_TOP10` are a clean null, `p=23–51/200`, and negative under `N3_Par`)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/machine.py"]
+files = ["data/results/2026-12-25_lab_m99_aba_wholeword_posthoc_audit/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m99_aba_wholeword_posthoc_audit), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-25_lab_m87_five_hands_live_traces`.

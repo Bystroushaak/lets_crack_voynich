@@ -1,25 +1,25 @@
 # 2026-10-06 table_solver_backwards_bench
 
 ```toml
-jmeno = "table_solver_backwards_bench"
-datum = 2026-10-06
+name = "table_solver_backwards_bench"
+date = 2026-10-06
 datum_zdroj = "git: commit 215f23fb, which added the oldest file"
-rodina = "table_solver"
-co = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
-otazka = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
-mira = "not written"
-nula = "The solver fits whatever a text has (the seam too), so the manuscript is compared with itself with the words permuted inside the page among places with the same first and last glyph (\"edges\"), and with the same frame (\"frame\", table_cipher_bench.seam_shuffled). Whole words are permuted and the units made after. Only what the true order adds counts."
-kontrola = "not written"
-skript = "scripts/archive/table_solver.py"
-skripty = ["scripts/archive/table_solver.py"]
+family = "table_solver"
+what = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
+question = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
+measure = "not written"
+null = "The solver fits whatever a text has (the seam too), so the manuscript is compared with itself with the words permuted inside the page among places with the same first and last glyph (\"edges\"), and with the same frame (\"frame\", table_cipher_bench.seam_shuffled). Whole words are permuted and the units made after. Only what the true order adds counts."
+control = "not written"
+script = "scripts/archive/table_solver.py"
+scripts = ["scripts/archive/table_solver.py"]
 commit = "215f23fb"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["table_solver_backwards_bench.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["table_solver_backwards_bench.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Solver of a table cipher: is the manuscript "one letter per word, read from a table", written in the order of speech?

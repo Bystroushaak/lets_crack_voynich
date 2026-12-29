@@ -1,23 +1,23 @@
 # I521. All four leading offsets tie without m in four-character windows (exploratory, post hoc after I519–I520)
 
 ```toml
-datum = 2026-12-15
-jmeno = "nomb"
-rodina = "astra"
-co = "Local path coverage when the first offset is free"
-otazka = "Does 52 outrank the other 67 second offsets without any m in a window?"
-mira = "Number of failed four-character windows and margin over the nearest rival"
-nula = "199 group shuffles within stretches and an I510 matched deal"
-kontrola = "Known input panels, direct propagation and post hoc enumeration of the shortlisted settings"
-skript = "data/results/2026-12-15_nomb/compare.py"
-verdikt = "partly"
-vysledek = "33, 37, 52 and 65 tie in all three main hands. Even the true setting ties in every simulated panel."
-fakta = ["I521"]
-skripty = ["data/results/2026-12-15_nomb/all_four.py", "data/results/2026-12-15_nomb/audit.py", "data/results/2026-12-15_nomb/compare.py", "data/results/2026-12-15_nomb/matrix.py", "data/results/2026-12-15_nomb/windows.cpp"]
+date = 2026-12-15
+name = "nomb"
+family = "astra"
+what = "Local path coverage when the first offset is free"
+question = "Does 52 outrank the other 67 second offsets without any m in a window?"
+measure = "Number of failed four-character windows and margin over the nearest rival"
+null = "199 group shuffles within stretches and an I510 matched deal"
+control = "Known input panels, direct propagation and post hoc enumeration of the shortlisted settings"
+script = "data/results/2026-12-15_nomb/compare.py"
+verdict = "partly"
+result = "33, 37, 52 and 65 tie in all three main hands. Even the true setting ties in every simulated panel."
+facts = ["I521"]
+scripts = ["data/results/2026-12-15_nomb/all_four.py", "data/results/2026-12-15_nomb/audit.py", "data/results/2026-12-15_nomb/compare.py", "data/results/2026-12-15_nomb/matrix.py", "data/results/2026-12-15_nomb/windows.cpp"]
 commit = "7b40920f"
-soubory = ["all_four_run.txt", "audit_run.txt", "compare_run.txt", "counts.tsv", "exceptions.tsv", "matrix_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["all_four_run.txt", "audit_run.txt", "compare_run.txt", "counts.tsv", "exceptions.tsv", "matrix_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) fixed at 94b34dd6. The four leading settings were already seen in [I520](../2026-12-15_headfilter/README.md). [I504](../2026-12-14_intersection/README.md), I520 and this test use overlapping text. They cannot provide independent confirmations.

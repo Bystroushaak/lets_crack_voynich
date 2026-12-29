@@ -1,25 +1,25 @@
 # 2026-10-10 f57v_empty_bands_figure
 
 ```toml
-jmeno = "f57v_empty_bands_figure"
-datum = 2026-10-10
+name = "f57v_empty_bands_figure"
+date = 2026-10-10
 datum_zdroj = "git: commit f3b5499e, which added the oldest file"
-rodina = ""
-co = "Pictures to the empty bands of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18)."
-otazka = "Pictures to the empty bands of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/f57v_empty_bands_figure.py"
-skripty = ["scripts/archive/f57v_empty_bands_figure.py"]
+family = ""
+what = "Pictures to the empty bands of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18)."
+question = "Pictures to the empty bands of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/f57v_empty_bands_figure.py"
+scripts = ["scripts/archive/f57v_empty_bands_figure.py"]
 commit = "f3b5499e"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_empty_bands_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_empty_bands_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Pictures to the empty bands of the wheel of f57v (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md, trial 18).

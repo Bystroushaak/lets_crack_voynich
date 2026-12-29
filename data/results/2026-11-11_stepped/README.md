@@ -1,20 +1,20 @@
 # A fixed step of a disc at `ch` inside a word (11 Nov 2026)
 
 ```toml
-jmeno = "stepped"
-datum = 2026-11-11
-co = "A word with `ch` or `sh` inside as two sections (before the sign and after it, the sign itself is not written from the wheel), each at its own position, and between them one disc turns by a step equal for all words. For each disc the number of words written at each turn (grid in half degrees)."
-otazka = "Does one disc move by a fixed step at `ch` inside a word?"
-mira = "The most words written by one turn, for each of the three discs."
-nula = "By the same code: the second sections dealt anew among the words, 20 draws, each draw with its best turn."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py`, `tests/box/wheel/test_ways.py` (`steps` on line 5 of f66r)."
-skript = "scripts/analysis/kolo/line_ways.py stepped"
+name = "stepped"
+date = 2026-11-11
+what = "A word with `ch` or `sh` inside as two sections (before the sign and after it, the sign itself is not written from the wheel), each at its own position, and between them one disc turns by a step equal for all words. For each disc the number of words written at each turn (grid in half degrees)."
+question = "Does one disc move by a fixed step at `ch` inside a word?"
+measure = "The most words written by one turn, for each of the three discs."
+null = "By the same code: the second sections dealt anew among the words, 20 draws, each draw with its best turn."
+control = "Planted text no. `tests/analysis/test_line_ways.py`, `tests/box/wheel/test_ways.py` (`steps` on line 5 of f66r)."
+script = "scripts/analysis/kolo/line_ways.py stepped"
 commit = "4e17b3f2"
-verdikt = "undecided: this form does not see a fixed step (the curve is flat, almost every turn writes almost the same)"
-vysledek = "221 words on four pages. At most two pieces per section: the best turn writes 175 words, the best turn of the draws 167.2 (161 to 173); the six best turns 172 to 175 and lie anywhere around the circle. One piece per section: 87 to 88 words at every turn, draws 96."
-fakta = ["I309"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "undecided: this form does not see a fixed step (the curve is flat, almost every turn writes almost the same)"
+result = "221 words on four pages. At most two pieces per section: the best turn writes 175 words, the best turn of the draws 167.2 (161 to 173); the six best turns 172 to 175 and lie anywhere around the circle. One piece per section: 87 to 88 words at every turn, draws 96."
+facts = ["I309"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Only the pages in his reading: f66r, f58r, f49v, f85r1.

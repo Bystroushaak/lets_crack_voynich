@@ -1,23 +1,23 @@
 # When to use the opposite copy of 10 (I594)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_bench_entry"
-rodina = "astra"
-co = "Allow the opposite pointer for selected input sequences starting with 10 after a space."
-otazka = "Can the writer produce daiin and dy inside a line while retaining the earlier readings?"
-mira = "Pairs, uninterrupted prefixes, unique triples, all multiword spans and complete lines."
-nula = "All 136 two-slot choices, all 131072 subsets, matched same-line triples and whole-line permutations."
-kontrola = "Second transcription, direct reader, planted messages, all earlier unique traces and target removal."
-skript = "data/results/2026-12-18_pointer_bench_entry/bench_search.py"
-verdikt = "open"
-vysledek = "The fitted narrow switch admits 288/590 daiin and 113/219 dy pairs outside the four fitting folios in ZL. It adds 709 readable ZL spans with no losses. Only 13/3587 outside lines read completely."
-fakta = ["I594"]
+date = "2026-12-18"
+name = "pointer_bench_entry"
+family = "astra"
+what = "Allow the opposite pointer for selected input sequences starting with 10 after a space."
+question = "Can the writer produce daiin and dy inside a line while retaining the earlier readings?"
+measure = "Pairs, uninterrupted prefixes, unique triples, all multiword spans and complete lines."
+null = "All 136 two-slot choices, all 131072 subsets, matched same-line triples and whole-line permutations."
+control = "Second transcription, direct reader, planted messages, all earlier unique traces and target removal."
+script = "data/results/2026-12-18_pointer_bench_entry/bench_search.py"
+verdict = "open"
+result = "The fitted narrow switch admits 288/590 daiin and 113/219 dy pairs outside the four fitting folios in ZL. It adds 709 readable ZL spans with no losses. Only 13/3587 outside lines read completely."
+facts = ["I594"]
 commit = "20ba95a6"
-skripty = ["data/results/2026-12-18_pointer_bench_entry/all_spans.py", "data/results/2026-12-18_pointer_bench_entry/bench_replay.py", "data/results/2026-12-18_pointer_bench_entry/bench_search.py", "data/results/2026-12-18_pointer_bench_entry/evaluate.py", "data/results/2026-12-18_pointer_bench_entry/guarded.py", "data/results/2026-12-18_pointer_bench_entry/narrow.py", "data/results/2026-12-18_pointer_bench_entry/opposite.py", "data/results/2026-12-18_pointer_bench_entry/order.py", "data/results/2026-12-18_pointer_bench_entry/trade.py", "data/results/2026-12-18_pointer_bench_entry/verify_entry.py", "data/results/2026-12-18_pointer_bench_entry/whole.py"]
-soubory = ["changes.tsv", "evaluate.txt", "examples.tsv", "f54v.txt", "f57r.txt", "guard.tsv", "guard_changes.tsv", "guard_plan.md", "guarded.txt", "lines.tsv", "long.tsv", "losses.tsv", "narrow.tsv", "narrow.txt", "narrow_changes.tsv", "narrow_plan.md", "narrow_test.tsv", "order.txt", "orders.tsv", "pairs.tsv", "pairs_by_word.tsv", "plan.md", "reach.tsv", "replay.txt", "reproduce.sh", "seams.tsv", "search.txt", "spans.tsv", "spans.txt", "summary.tsv", "test.tsv", "third.tsv", "trace.txt", "trade.txt", "verification.txt", "whole.tsv", "whole.txt", "winners.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_bench_entry/all_spans.py", "data/results/2026-12-18_pointer_bench_entry/bench_replay.py", "data/results/2026-12-18_pointer_bench_entry/bench_search.py", "data/results/2026-12-18_pointer_bench_entry/evaluate.py", "data/results/2026-12-18_pointer_bench_entry/guarded.py", "data/results/2026-12-18_pointer_bench_entry/narrow.py", "data/results/2026-12-18_pointer_bench_entry/opposite.py", "data/results/2026-12-18_pointer_bench_entry/order.py", "data/results/2026-12-18_pointer_bench_entry/trade.py", "data/results/2026-12-18_pointer_bench_entry/verify_entry.py", "data/results/2026-12-18_pointer_bench_entry/whole.py"]
+files = ["changes.tsv", "evaluate.txt", "examples.tsv", "f54v.txt", "f57r.txt", "guard.tsv", "guard_changes.tsv", "guard_plan.md", "guarded.txt", "lines.tsv", "long.tsv", "losses.tsv", "narrow.tsv", "narrow.txt", "narrow_changes.tsv", "narrow_plan.md", "narrow_test.tsv", "order.txt", "orders.tsv", "pairs.tsv", "pairs_by_word.tsv", "plan.md", "reach.tsv", "replay.txt", "reproduce.sh", "seams.tsv", "search.txt", "spans.tsv", "spans.txt", "summary.tsv", "test.tsv", "third.tsv", "trace.txt", "trade.txt", "verification.txt", "whole.tsv", "whole.txt", "winners.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Walk through f57r.5 and f54v.4](../../../remotefox/astra/working_machines.md#use-the-opposite-copy-of-10).

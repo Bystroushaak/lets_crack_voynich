@@ -1,22 +1,22 @@
 # M59: Full 18/18 Unified Codex + Compositional PME Closure (0 Plaintext)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m59_unified_codex_pme_closure"
-rodina = "astrolab_lab"
-co = "A compact strictly reversible 0-plaintext constructive machine M59FullCodexPMEWheel, trained only on ODD Currier B folios and evaluated on the exact 83-page / 488-paragraph / $Q-$B geometry of Currier B (100.00 % round-trip over all 23,084 generated tokens)."
-otazka = "Can a single compact, strictly reversible (100 % RT), 0-plaintext constructive machine trained only on ODD Currier B folios simultaneously reproduce all 18 hard fingerprints of Currier B, including the two gaps left by M48/M50 (Hapax about 68 % and ParaJump), the FIRST_LINE layer (M39/M53) and the physical bifolio codex signature (M54)?"
-mira = "Comparison of 18 fingerprints of the machine output with Currier B ZL and IT (len, TTR1k, Hapax %, h2, rig, I(M;E), RealB, seam E->P and E->M, SH->q, AA < ABA, ParaF5_rare, lag echoes, FIRST/DIFF/BODY, Hapax FIRST vs BODY_INT, global and residual autocorrelation, LEAF vs FAC and BIF_FAR)."
-nula = "RESULT.md gives no separate null model; the machine output is compared with the two real corpora CURRIER_B_ZL and CURRIER_B_IT."
-kontrola = "RESULT.md gives only the 100.00 % round-trip over 23,084 generated tokens and no planted-signal control."
-skript = "data/results/2026-12-24_lab_m59_unified_codex_pme_closure/machine.py"
-verdikt = "holds"
-vysledek = "The authors verdict is 18/18 constructive closure with zero plaintext (machine Hapax 69.5 % vs 67.9 % ZL, FIRST vs BODY_INT hapax 23.3 % vs 7.0 %, BIF_FAR +0.353 vs +0.212 ZL, LEAF vs FAC +0.359 vs +0.000 against +0.335 vs +0.128)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m59_unified_codex_pme_closure/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m59_unified_codex_pme_closure/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m59_unified_codex_pme_closure"
+family = "astrolab_lab"
+what = "A compact strictly reversible 0-plaintext constructive machine M59FullCodexPMEWheel, trained only on ODD Currier B folios and evaluated on the exact 83-page / 488-paragraph / $Q-$B geometry of Currier B (100.00 % round-trip over all 23,084 generated tokens)."
+question = "Can a single compact, strictly reversible (100 % RT), 0-plaintext constructive machine trained only on ODD Currier B folios simultaneously reproduce all 18 hard fingerprints of Currier B, including the two gaps left by M48/M50 (Hapax about 68 % and ParaJump), the FIRST_LINE layer (M39/M53) and the physical bifolio codex signature (M54)?"
+measure = "Comparison of 18 fingerprints of the machine output with Currier B ZL and IT (len, TTR1k, Hapax %, h2, rig, I(M;E), RealB, seam E->P and E->M, SH->q, AA < ABA, ParaF5_rare, lag echoes, FIRST/DIFF/BODY, Hapax FIRST vs BODY_INT, global and residual autocorrelation, LEAF vs FAC and BIF_FAR)."
+null = "RESULT.md gives no separate null model; the machine output is compared with the two real corpora CURRIER_B_ZL and CURRIER_B_IT."
+control = "RESULT.md gives only the 100.00 % round-trip over 23,084 generated tokens and no planted-signal control."
+script = "data/results/2026-12-24_lab_m59_unified_codex_pme_closure/machine.py"
+verdict = "holds"
+result = "The authors verdict is 18/18 constructive closure with zero plaintext (machine Hapax 69.5 % vs 67.9 % ZL, FIRST vs BODY_INT hapax 23.3 % vs 7.0 %, BIF_FAR +0.353 vs +0.212 ZL, LEAF vs FAC +0.359 vs +0.000 against +0.335 vs +0.128)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m59_unified_codex_pme_closure/machine.py"]
+files = ["data/results/2026-12-24_lab_m59_unified_codex_pme_closure/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m59_unified_codex_pme_closure, lab code M59), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

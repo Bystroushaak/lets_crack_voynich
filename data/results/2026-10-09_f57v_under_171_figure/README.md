@@ -1,25 +1,25 @@
 # 2026-10-09 f57v_under_171_figure
 
 ```toml
-jmeno = "f57v_under_171_figure"
-datum = 2026-10-09
+name = "f57v_under_171_figure"
+date = 2026-10-09
 datum_zdroj = "git: commit b30185dd, which added the oldest file"
-rodina = ""
-co = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; Re…"
-otazka = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; RemoteFox, 9 Oct 2026: a line from the s of ring 4 through the centre ends on sh)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/f57v_under_171_figure.py"
-skripty = ["scripts/archive/f57v_under_171_figure.py"]
+family = ""
+what = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; Re…"
+question = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; RemoteFox, 9 Oct 2026: a line from the s of ring 4 through the centre ends on sh)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/f57v_under_171_figure.py"
+scripts = ["scripts/archive/f57v_under_171_figure.py"]
 commit = "b30185dd"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_under_171_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_under_171_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md, trial 7; Re…

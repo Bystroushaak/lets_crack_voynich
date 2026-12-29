@@ -1,23 +1,23 @@
 # A fixed diameter from the opening sign fails to predict word three (I551)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "aim"
-rodina = "astra"
-co = "Compare a physical half-turn and 34 written places, then test the fixed ray on other A21 signs."
-otazka = "Can two quarter turns from the selected y account for the third-word o in I549?"
-mira = "Measured angular spans, ring 4 unit matches at word three and compatible intermediate word starts."
-nula = "Uniform rotation of ring 4. In the text, 3999 shuffles of the other signs within page and base ending."
-kontrola = "Grid and arc checks, imposed 10% and 30% targets, IT, audit of all 34 pairs and all intermediate paths."
-skript = "data/results/2026-12-16_aim/diameter.py"
-verdikt = "no"
-vysledek = "The fixed ray fails on d, s and t. At most 13 of 45 lines admit the intermediate step. The y to o alignment was selected after looking."
-fakta = ["I551"]
-skripty = ["data/results/2026-12-16_aim/diameter.py", "data/results/2026-12-16_aim/transfer.py", "data/results/2026-12-16_aim/middle.py", "data/results/2026-12-16_aim/excess.py", "data/results/2026-12-16_aim/figure.py", "data/results/2026-12-16_aim/check.py", "data/results/2026-12-16_aim/centres.py"]
+date = "2026-12-16"
+name = "aim"
+family = "astra"
+what = "Compare a physical half-turn and 34 written places, then test the fixed ray on other A21 signs."
+question = "Can two quarter turns from the selected y account for the third-word o in I549?"
+measure = "Measured angular spans, ring 4 unit matches at word three and compatible intermediate word starts."
+null = "Uniform rotation of ring 4. In the text, 3999 shuffles of the other signs within page and base ending."
+control = "Grid and arc checks, imposed 10% and 30% targets, IT, audit of all 34 pairs and all intermediate paths."
+script = "data/results/2026-12-16_aim/diameter.py"
+verdict = "no"
+result = "The fixed ray fails on d, s and t. At most 13 of 45 lines admit the intermediate step. The y to o alignment was selected after looking."
+facts = ["I551"]
+scripts = ["data/results/2026-12-16_aim/diameter.py", "data/results/2026-12-16_aim/transfer.py", "data/results/2026-12-16_aim/middle.py", "data/results/2026-12-16_aim/excess.py", "data/results/2026-12-16_aim/figure.py", "data/results/2026-12-16_aim/check.py", "data/results/2026-12-16_aim/centres.py"]
 commit = "645abb85"
-soubory = ["plan.md", "middle_plan.md", "diameter.png", "diameters.tsv", "pairs.tsv", "rotations.tsv", "paths.tsv", "sites.tsv", "scores.tsv", "middle.tsv", "excess.tsv", "geometry.txt", "transfer.txt", "middle.txt", "check.txt", "centres.tsv", "centres.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["plan.md", "middle_plan.md", "diameter.png", "diameters.tsv", "pairs.tsv", "rotations.tsv", "paths.tsv", "sites.tsv", "scores.tsv", "middle.tsv", "excess.tsv", "geometry.txt", "transfer.txt", "middle.txt", "check.txt", "centres.tsv", "centres.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **The prediction failed.** A fixed diameter gave only one correct

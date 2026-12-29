@@ -1,25 +1,25 @@
 # 2026-10-23 page_readings
 
 ```toml
-jmeno = "page_readings"
-datum = 2026-10-23
+name = "page_readings"
+date = 2026-10-23
 datum_zdroj = "git: commit 3204b1d2, which added the oldest file"
-rodina = ""
-co = "RemoteFox's own readings of chosen pages from the scan (remotefox/cteni/<page>.txt, written by reading_templates.py and corrected by him) loaded into the units of the canon, with their alternatives."
-otazka = "none; this is the loader. The pages he has read are a gold standard and replace the ZL transcription of those pages; every other page (and every unfilled template) stays ZL. Which pages are read is an explicit list, READ_BY_REMOTEFOX (RemoteFox 23 Oct 2026: f49v read, \"I'll do the rest some other time\"); a test holds every other template equal to a fresh one from ZL, so a page he fills fails loud until it is added here."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/page_readings.py"
-skripty = ["scripts/page_readings.py"]
+family = ""
+what = "RemoteFox's own readings of chosen pages from the scan (remotefox/cteni/<page>.txt, written by reading_templates.py and corrected by him) loaded into the units of the canon, with their alternatives."
+question = "none; this is the loader. The pages he has read are a gold standard and replace the ZL transcription of those pages; every other page (and every unfilled template) stays ZL. Which pages are read is an explicit list, READ_BY_REMOTEFOX (RemoteFox 23 Oct 2026: f49v read, \"I'll do the rest some other time\"); a test holds every other template equal to a fresh one from ZL, so a page he fills fails loud until it is added here."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/page_readings.py"
+scripts = ["scripts/page_readings.py"]
 commit = "3204b1d2"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["page_readings_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["page_readings_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 RemoteFox's own readings of chosen pages from the scan (remotefox/cteni/<page>.txt, written by reading_templates.py and corrected by him) loaded into the units of the canon, with their alternatives.

@@ -1,21 +1,21 @@
 # 2026-11-02 lang_power
 
 ```toml
-jmeno = "lang_power"
-datum = 2026-11-02
-co = "Power curve of the language measure of the blind reading of f58r on plaintext alone: how many letters at what share of correctly returned letters q suffice for the true language to be first of 75 in 17 row classes and above the noise floor"
-otazka = "At how many letters N and what q is the true language first and above the floor of the search (K = 34 candidates like the cracker, K = 10⁴ like the full wave), with the models of the cracker f58r_blind? Do his pages suffice, f58r, or only the book?"
-mira = "On windows of text left out of the model (N letters, words with probability 1 − q replaced by uniform letters): gain of the true language over the shared model (search.letters_ratio), lift = gain of the window minus gain of its null (search.lift), z = lift per language normalised by the median and MAD of the lift on pairs of nulls (like z per language in f58r_blind_floor); rank of the true one of 75; noise floor = 95% quantile of the maximum over K candidates of the best value over languages on the nulls (Gumbel moments, 300 pairs of nulls per cell). Bigram (the measure of the cracker) and trigram of 17 classes from the same loop."
-nula = "Letters of the window dealt among the words, word lengths held (analogue of paragraph.null_page; the chain runs across word boundaries, so it is a permutation of the letters of the window)."
-kontrola = "The held-out text itself (q = 1). Broken would be: the true language leads also on a dealt text; the held-out text is in the model; small corpora win the floor because they are looser. All three listed below."
-skript = "scripts/analysis/lang_power.py"
+name = "lang_power"
+date = 2026-11-02
+what = "Power curve of the language measure of the blind reading of f58r on plaintext alone: how many letters at what share of correctly returned letters q suffice for the true language to be first of 75 in 17 row classes and above the noise floor"
+question = "At how many letters N and what q is the true language first and above the floor of the search (K = 34 candidates like the cracker, K = 10⁴ like the full wave), with the models of the cracker f58r_blind? Do his pages suffice, f58r, or only the book?"
+measure = "On windows of text left out of the model (N letters, words with probability 1 − q replaced by uniform letters): gain of the true language over the shared model (search.letters_ratio), lift = gain of the window minus gain of its null (search.lift), z = lift per language normalised by the median and MAD of the lift on pairs of nulls (like z per language in f58r_blind_floor); rank of the true one of 75; noise floor = 95% quantile of the maximum over K candidates of the best value over languages on the nulls (Gumbel moments, 300 pairs of nulls per cell). Bigram (the measure of the cracker) and trigram of 17 classes from the same loop."
+null = "Letters of the window dealt among the words, word lengths held (analogue of paragraph.null_page; the chain runs across word boundaries, so it is a permutation of the letters of the window)."
+control = "The held-out text itself (q = 1). Broken would be: the true language leads also on a dealt text; the held-out text is in the model; small corpora win the floor because they are looser. All three listed below."
+script = "scripts/analysis/lang_power.py"
 commit = "21e29986"
-verdikt = "holds"
-vysledek = "The measure the cracker ranks by (bare lift, search.lift) does not find the true language at any N or q: Latin is not first even on 20,000 clean letters, sharp models win (Zulu, Tibetan, Swahili). Per-language z finds it: Latin at q 1.0 / 0.8 / 0.6 / 0.4 from 500 / 2,000 / 5,000 / 20,000 letters with the bigram and from 200 / 1,000 / 1,000 / 2,000 with the trigram (K = 34 and 10⁴). At q around 0.4 to 0.6 (the true setting of the plants returned 0.38 and 0.59) neither f58r (~450 to 530 letters) nor his pages (~1,350 to 1,620) suffice with the bigram; with the trigram his pages are on the edge, with the bigram only the book (~42,000 to 50,000)."
-fakta = []
-soubory = ["lang_power_run.txt", "lang_power_cells.tsv"]
-data_v_gitu = true
-vyplneno = "by hand (agent lang_power, 2 Nov 2026)"
+verdict = "holds"
+result = "The measure the cracker ranks by (bare lift, search.lift) does not find the true language at any N or q: Latin is not first even on 20,000 clean letters, sharp models win (Zulu, Tibetan, Swahili). Per-language z finds it: Latin at q 1.0 / 0.8 / 0.6 / 0.4 from 500 / 2,000 / 5,000 / 20,000 letters with the bigram and from 200 / 1,000 / 1,000 / 2,000 with the trigram (K = 34 and 10⁴). At q around 0.4 to 0.6 (the true setting of the plants returned 0.38 and 0.59) neither f58r (~450 to 530 letters) nor his pages (~1,350 to 1,620) suffice with the bigram; with the trigram his pages are on the edge, with the bigram only the book (~42,000 to 50,000)."
+facts = []
+files = ["lang_power_run.txt", "lang_power_cells.tsv"]
+data_in_git = true
+filled = "by hand (agent lang_power, 2 Nov 2026)"
 ```
 
 **What was done.** The models of the cracker `f58r_blind` (75 languages, `languages.py`, package `scripts/f58r_blind_languages.json`) built again by the same loop; the bigram agrees with the package to 5·10⁻⁷ (rounding), the trigram is computed in the same loop. Text left out of the model: Latin Bacon (`latin17.PLANT_TEXT`), the ENHG text of the second plant, elsewhere whole texts behind the cut of 300,000 letters, then the rest of the cut text; up to 40,000 letters. 16 languages have the corpus entirely in the model (cornish, cuman, friulian, gaelic, gothic, ligurianapoc, lombardapoc, malay, manchu, mnd, mongolian, oldenglish, piedmontese, sardinian, sicilian, turkish): these are retrained without the last letters only when they are the true language; the other 74 and the shared model remain the models of the cracker. Windows: ≤ 20 disjoint per N (for N 20,000 two, for 10,000 four), N axis 200 to 20,000, q 1.0 / 0.8 / 0.6 / 0.4. The cracker does not have a distribution of slip letters (a slip does not return the letter, `core.decode` hides it behind the word lengths), hence it is replaced **uniformly**.

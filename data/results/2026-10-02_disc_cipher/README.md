@@ -1,25 +1,25 @@
 # 2026-10-02 disc_cipher
 
 ```toml
-jmeno = "disc_cipher"
-datum = 2026-10-02
+name = "disc_cipher"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Does a disc over pairs of letters leave a trace in the cores?"
-otazka = "Would a cipher disc of cores and endings, turned once a sheet, leave a trace of the order of the letters?"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/disc_cipher.py"
-skripty = ["scripts/archive/disc_cipher.py"]
+family = ""
+what = "Does a disc over pairs of letters leave a trace in the cores?"
+question = "Would a cipher disc of cores and endings, turned once a sheet, leave a trace of the order of the letters?"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/disc_cipher.py"
+scripts = ["scripts/archive/disc_cipher.py"]
 commit = "3c3488a4"
-verdikt = "fails"
-vysledek = "fails. Disc M1 on 574 texts: median 0.088 bits, minimum 0.008, none up to 0.005; manuscript 0.000 (A) and 0.003 (B); shuffled letters median 0.000."
+verdict = "fails"
+result = "fails. Disc M1 on 574 texts: median 0.088 bits, minimum 0.008, none up to 0.005; manuscript 0.000 (A) and 0.003 (B); shuffled letters median 0.000."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nechá kotouč po dvojicích písmen stopu v jádrech?"
-fakta = []
-soubory = ["disc_cipher_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["disc_cipher_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Does a disc over pairs of letters leave a trace in the cores?

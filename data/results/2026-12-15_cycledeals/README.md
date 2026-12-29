@@ -1,23 +1,23 @@
 # Quadrant cycles on 199 fresh matched wheels (exploratory, post hoc after I525 and I526)
 
 ```toml
-datum = 2026-12-15
-jmeno = "cycledeals"
-rodina = "astra"
-co = "Cycle loss and layout controls"
-otazka = "How often do fresh matched deals lose as few readable q sites as the drawn wheel?"
-mira = "Fraction of initially readable sites lost after fitting the best of six cycles"
-nula = "199 within-ring permutations of equal UNIT length under the I510 restrictions"
-kontrola = "Shared baseline, type weights, shuffled groups, planted and free panels, independent replay"
-skript = "data/results/2026-12-15_cycledeals/count527.py"
-verdikt = "partly"
-vysledek = "37 fresh deals beat the drawn conditional loss of 61/4088. Fixed 1234 gives four better and one tie as a secondary comparison."
-fakta = ["I527"]
-skripty = ["data/results/2026-12-15_cycledeals/check527.py", "data/results/2026-12-15_cycledeals/count527.py", "data/results/2026-12-15_cycledeals/draw.py", "data/results/2026-12-15_cycledeals/maps.cpp", "data/results/2026-12-15_cycledeals/panels527.py", "data/results/2026-12-15_cycledeals/verify527.py"]
+date = 2026-12-15
+name = "cycledeals"
+family = "astra"
+what = "Cycle loss and layout controls"
+question = "How often do fresh matched deals lose as few readable q sites as the drawn wheel?"
+measure = "Fraction of initially readable sites lost after fitting the best of six cycles"
+null = "199 within-ring permutations of equal UNIT length under the I510 restrictions"
+control = "Shared baseline, type weights, shuffled groups, planted and free panels, independent replay"
+script = "data/results/2026-12-15_cycledeals/count527.py"
+verdict = "partly"
+result = "37 fresh deals beat the drawn conditional loss of 61/4088. Fixed 1234 gives four better and one tie as a secondary comparison."
+facts = ["I527"]
+scripts = ["data/results/2026-12-15_cycledeals/check527.py", "data/results/2026-12-15_cycledeals/count527.py", "data/results/2026-12-15_cycledeals/draw.py", "data/results/2026-12-15_cycledeals/maps.cpp", "data/results/2026-12-15_cycledeals/panels527.py", "data/results/2026-12-15_cycledeals/verify527.py"]
 commit = "a16bf7f4"
-soubory = ["check_run.txt", "count_run.txt", "deals.tsv", "scores.tsv", "type_scores.tsv", "verify_run.txt", "words.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["check_run.txt", "count_run.txt", "deals.tsv", "scores.tsv", "type_scores.tsv", "verify_run.txt", "words.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The contrast with the first deal does not hold as a rare result in 199 fresh deals.** With the order refitted on each layout, 37 new layouts lose a smaller fraction of readable sites than the drawn wheel. The drawn result is 38th of 200 including itself. The first deal's loss is worse than 165 of the 199 fresh values or tied with them.

@@ -1,20 +1,20 @@
 # 2026-11-06 instructions
 
 ```toml
-jmeno = "instructions"
-datum = 2026-11-06
-co = "Signs and benches as instructions (items 4 and 5 of the thread plan of the wheel): a numbered sign or `v` under the thread switches the output ring (for a letter, or as a state with a new copy of the letter) or is written as a bench with a row sign; a bench is a copied row sign instead of a piece, or as a state it switches the output ring. VM operations over the position of a short program, step 0: coverage of f58r and f66r."
-otazka = "Do short programs with one of those operations write the words of f58r and f66r at all? Without filler the true program must write almost every word (plant 98–100 %)."
-mira = "The share of the words of the page that the program writes (the best setting of the paragraph; `StateCoverage` = `reading.Coverage` over a machine with two states: the segmentation of the word goes through the states, the state is carried to the next word, an unwritten word releases it; an upper bound of every reading, the order of letters aside). The gain against the same program without the operation."
-nula = "none: without filler the coverage is a necessary condition and needs no null (I283, I285); `loose_rings` and `ceiling` (every letter from any ring) are the size of the freedom, not a hypothesis"
-kontrola = "A plant written by the machine of the operation (shape of the page, Latin in 17 classes, favourable draw, without filler) is covered by the same measure 1.000 clean and 0.979–1.000 with 4 % of scribe errors at all operations on both pages; with the noise of the reader (gaps and `r`/`s` as his reading against ZL, as many wrong gaps as he has uncertain ones) the true program 0.92–0.99, at worst 0.90; all pieces of the wheel together 1.000; `StateCoverage` without a state = `reading.Coverage` bit by bit (tests)."
-skript = "scripts/bruteforcers/short_programs/instructions_coverage.py, instructions_check.py; operation scripts/bruteforcers/short_programs/instructions.py"
+name = "instructions"
+date = 2026-11-06
+what = "Signs and benches as instructions (items 4 and 5 of the thread plan of the wheel): a numbered sign or `v` under the thread switches the output ring (for a letter, or as a state with a new copy of the letter) or is written as a bench with a row sign; a bench is a copied row sign instead of a piece, or as a state it switches the output ring. VM operations over the position of a short program, step 0: coverage of f58r and f66r."
+question = "Do short programs with one of those operations write the words of f58r and f66r at all? Without filler the true program must write almost every word (plant 98–100 %)."
+measure = "The share of the words of the page that the program writes (the best setting of the paragraph; `StateCoverage` = `reading.Coverage` over a machine with two states: the segmentation of the word goes through the states, the state is carried to the next word, an unwritten word releases it; an upper bound of every reading, the order of letters aside). The gain against the same program without the operation."
+null = "none: without filler the coverage is a necessary condition and needs no null (I283, I285); `loose_rings` and `ceiling` (every letter from any ring) are the size of the freedom, not a hypothesis"
+control = "A plant written by the machine of the operation (shape of the page, Latin in 17 classes, favourable draw, without filler) is covered by the same measure 1.000 clean and 0.979–1.000 with 4 % of scribe errors at all operations on both pages; with the noise of the reader (gaps and `r`/`s` as his reading against ZL, as many wrong gaps as he has uncertain ones) the true program 0.92–0.99, at worst 0.90; all pieces of the wheel together 1.000; `StateCoverage` without a state = `reading.Coverage` bit by bit (tests)."
+script = "scripts/bruteforcers/short_programs/instructions_coverage.py, instructions_check.py; operation scripts/bruteforcers/short_programs/instructions.py"
 commit = "460ad082"
-verdikt = "no in the space: q1–q4, 1–3 steps, outputs `item`, `sign` and 34 fixed cuts, a switch to ring 1/3/4 (for a letter, or a state between its own and one other ring), bench with the sign of the row"
-vysledek = "No operation writes f58r or f66r at the level of a plant (the true program even with the noise of the reader ≥ 0.90): at best `sign_ring` (at an instruction a choice of the ring for the letter) 0.815 / 0.735, and that only with the output `sign`; the switch as a state (by a numbered sign and by a bench) ends at 0.65–0.66, at the ceiling of the bare family (0.649 / 0.652); benches add at most +0.035. Only a free union of the rings for every letter gives 0.96–1.00. The reading of `sign_ring` against the positional null cannot be judged: the check on a plant failed with both the flat dW and dV."
-fakta = ["I287"]
-soubory = ["instructions_coverage_run.txt", "measure_part0.txt", "measure_part1.txt", "instructions_calibrate_run.txt", "instructions_positional_plant_run.txt", "instructions_positional_f58r_run.txt", "instructions_positional_dV_plant_run.txt", "instructions_positional_dV_f58r_run.txt"]
-data_v_gitu = true
+verdict = "no in the space: q1–q4, 1–3 steps, outputs `item`, `sign` and 34 fixed cuts, a switch to ring 1/3/4 (for a letter, or a state between its own and one other ring), bench with the sign of the row"
+result = "No operation writes f58r or f66r at the level of a plant (the true program even with the noise of the reader ≥ 0.90): at best `sign_ring` (at an instruction a choice of the ring for the letter) 0.815 / 0.735, and that only with the output `sign`; the switch as a state (by a numbered sign and by a bench) ends at 0.65–0.66, at the ceiling of the bare family (0.649 / 0.652); benches add at most +0.035. Only a free union of the rings for every letter gives 0.96–1.00. The reading of `sign_ring` against the positional null cannot be judged: the check on a plant failed with both the flat dW and dV."
+facts = ["I287"]
+files = ["instructions_coverage_run.txt", "measure_part0.txt", "measure_part1.txt", "instructions_calibrate_run.txt", "instructions_positional_plant_run.txt", "instructions_positional_f58r_run.txt", "instructions_positional_dV_plant_run.txt", "instructions_positional_dV_f58r_run.txt"]
+data_in_git = true
 ```
 
 **Hypotheses** (RemoteFox 6 Nov: "maybe some signs mean special operations … maybe the bench tells you that, or it tells you to change the quadrant, or it tells you to change the ring"). An instruction is the sign under the thread of the program's intervention: `v`, `169v`, `170`, `171`, `171'`, `172` (the book does not write them). The turn and the quadrant as an instruction were tried by I278; here the remaining two instructions and the bench.

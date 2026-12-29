@@ -1,21 +1,21 @@
 # 2026-11-23 autokey_orders
 
 ```toml
-jmeno = "autokey_orders"
-datum = 2026-11-23
-co = "Autokey onto the plaintext place before with a GIVEN alphabet order on the row, under every human order from a list (family for the pool; the first batch, eight pages and his four pages, finished on 24 Nov)"
-otazka = "The autokey \"I set the disc to the last letter of the previous word\" with the alphabet on the row in an unknown order is not found from a random start; with a given order it is. Is the manuscript read when the order is taken from a bounded list of orders that a person with a candle remembers?"
-mira = "Model: a letter lies at a place of the row 0..16 according to the order; place of the letter = row(symbol) + k × place of the preceding letter (mod 17), restarted from each line (the first symbol of a line on the row = the place). The table symbol → row is learned by EM (exact forward and backward sums) from random starts, the language is a bigram of the order language over its classes. Found = best start at least 0.15 bit per symbol above the better of the two starts of the same search on line words in a different order; besides that the margin from the median of the starts and the number of starts at the best level. Found ones go through the battery (box.battery, decrypt.measure with the null words) and the read text is stored."
-nula = "Words of each line in a different order (the autokey chain broken at every word), by the same code, two starts."
-kontrola = "Planted text in the shape of the manuscript (line and word lengths), without filler and without scribe errors: (i) eight orders from the list (not the alphabet in sequence) found and read; (ii) Latin in a random order outside the list found by no member; (iii) shuffled words of the planted texts not found. See below. tests/analysis/test_autokey_reader.py, test_autokey_orders.py"
-skript = "scripts/analysis/slovo/autokey_orders.py nad scripts/analysis/slovo/autokey_reader.py"
+name = "autokey_orders"
+date = 2026-11-23
+what = "Autokey onto the plaintext place before with a GIVEN alphabet order on the row, under every human order from a list (family for the pool; the first batch, eight pages and his four pages, finished on 24 Nov)"
+question = "The autokey \"I set the disc to the last letter of the previous word\" with the alphabet on the row in an unknown order is not found from a random start; with a given order it is. Is the manuscript read when the order is taken from a bounded list of orders that a person with a candle remembers?"
+measure = "Model: a letter lies at a place of the row 0..16 according to the order; place of the letter = row(symbol) + k × place of the preceding letter (mod 17), restarted from each line (the first symbol of a line on the row = the place). The table symbol → row is learned by EM (exact forward and backward sums) from random starts, the language is a bigram of the order language over its classes. Found = best start at least 0.15 bit per symbol above the better of the two starts of the same search on line words in a different order; besides that the margin from the median of the starts and the number of starts at the best level. Found ones go through the battery (box.battery, decrypt.measure with the null words) and the read text is stored."
+null = "Words of each line in a different order (the autokey chain broken at every word), by the same code, two starts."
+control = "Planted text in the shape of the manuscript (line and word lengths), without filler and without scribe errors: (i) eight orders from the list (not the alphabet in sequence) found and read; (ii) Latin in a random order outside the list found by no member; (iii) shuffled words of the planted texts not found. See below. tests/analysis/test_autokey_reader.py, test_autokey_orders.py"
+script = "scripts/analysis/slovo/autokey_orders.py nad scripts/analysis/slovo/autokey_reader.py"
 commit = "see git log"
-verdikt = "no on eight pages, weak no on its four: of 12,224 members none above the threshold (at most +0.090, threshold 0.15, planted from +0.48) and none has two levels of starts; ZL A and B not assigned"
-vysledek = "191 orders, 24,448 members, 2,775 parts, ~1,094 core-hours; check: 8 of 8 planted orders from the list found (+0.48 to +0.89 above the null, 0.97 to 1.00 letters back), orders outside the list 0 of 28 members (up to +0.04), shuffled words 0 of 8 (up to +0.006); manuscript in the pool: 12,224 members, found 0, at most +0.090; planted texts of the parts found in 743 of 788 (eight pages 274 of 278, four pages 469 of 510)"
-fakta = ["I366"]
-soubory = ["autokey_orders_run.txt", "orders_run.txt", "rates_*_run.txt", "check_*_run.txt", "sample_*_run.txt", "probe_run.txt", "probe.json", "probe_zl_a_run.txt", "probe_zl_a.json"]
-data_v_gitu = true
-vyplneno = "wheel agent, 23 and 24 Nov 2026"
+verdict = "no on eight pages, weak no on its four: of 12,224 members none above the threshold (at most +0.090, threshold 0.15, planted from +0.48) and none has two levels of starts; ZL A and B not assigned"
+result = "191 orders, 24,448 members, 2,775 parts, ~1,094 core-hours; check: 8 of 8 planted orders from the list found (+0.48 to +0.89 above the null, 0.97 to 1.00 letters back), orders outside the list 0 of 28 members (up to +0.04), shuffled words 0 of 8 (up to +0.006); manuscript in the pool: 12,224 members, found 0, at most +0.090; planted texts of the parts found in 743 of 788 (eight pages 274 of 278, four pages 469 of 510)"
+facts = ["I366"]
+files = ["autokey_orders_run.txt", "orders_run.txt", "rates_*_run.txt", "check_*_run.txt", "sample_*_run.txt", "probe_run.txt", "probe.json", "probe_zl_a_run.txt", "probe_zl_a.json"]
+data_in_git = true
+filled = "wheel agent, 23 and 24 Nov 2026"
 ```
 
 **Question.** RemoteFox on 10 Nov 2026: "what if you simply set something (I will call it a beak …) to the letter you want to encrypt" and "I set the disc to the last letter of the previous word, or something like that"; on 19 Nov: "then brute force over autokeys on X different variants"; on 23 Nov ~10:00 to the wheel agent: "then do the rest". Probes of the wheel agent from 23 Nov (`workbench/b0/2026-11-23_autokey/`): from a random start none of the six searches finds the alphabet order (0 of ~50 starts); with a given order EM finds the table. So here the order is not searched for but taken from a list, and each one is read.

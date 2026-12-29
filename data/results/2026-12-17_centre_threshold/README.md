@@ -1,23 +1,23 @@
 # I532 follow-up: distinguish the miss budget from the effective threshold
 
 ```toml
-datum = 2026-12-17
-jmeno = "centre_threshold"
-rodina = ""
-co = "Check two I532 miss budgets on the same pattern-matched Latin17 panels."
-otazka = "Does omitting an impossible pattern relax the shared-key test?"
-mira = "Panels admitting a common injective dictionary mapping at 7/9, 6/8 and 7/8."
-nula = "Change two sign identities in exactly three usable rows, preserving symbol totals."
-kontrola = "Paired one-key panels; identical eight usable rows across threshold choices."
-skript = "data/results/2026-12-17_centre_threshold/replay.py"
-verdikt = "undecided"
-vysledek = "11/394 two-key controls pass 7/9, 98/394 pass 6/8, and 11/394 pass 7/8. The real panel fails all three."
-fakta = []
-skripty = ["data/results/2026-12-17_centre_threshold/replay.py"]
+date = 2026-12-17
+name = "centre_threshold"
+family = ""
+what = "Check two I532 miss budgets on the same pattern-matched Latin17 panels."
+question = "Does omitting an impossible pattern relax the shared-key test?"
+measure = "Panels admitting a common injective dictionary mapping at 7/9, 6/8 and 7/8."
+null = "Change two sign identities in exactly three usable rows, preserving symbol totals."
+control = "Paired one-key panels; identical eight usable rows across threshold choices."
+script = "data/results/2026-12-17_centre_threshold/replay.py"
+verdict = "undecided"
+result = "11/394 two-key controls pass 7/9, 98/394 pass 6/8, and 11/394 pass 7/8. The real panel fails all three."
+facts = []
+scripts = ["data/results/2026-12-17_centre_threshold/replay.py"]
 commit = "74592823"
-soubory = ["replay.py"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+files = ["replay.py"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [I532](../2026-12-15_centrekey/README.md) allows two misses in each subset.

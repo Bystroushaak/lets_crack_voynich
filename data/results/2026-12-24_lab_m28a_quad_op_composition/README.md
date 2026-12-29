@@ -1,22 +1,22 @@
 # M28 (M28a): 4-quarter multi-letter composition with unwritten operators + blind test of the cumulative quarter
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m28a_quad_op_composition"
-rodina = "astrolab_lab"
-co = "QuadOpTableWheel: 4 distinct 17-piece prefix-free quarters over f57v R2 plus 6 unwritten operators (SPACE + quarter turn, ch/sh, -aiin, -edy + reset) and a visible 1-word gate -y/sh -> qo-, driven by real Latin folded17; round-trip without spaces 100 % (6 000 / 6 000 characters -> 3 301 words)."
-otazka = "Does the generator over real Latin hit the Currier B fingerprints, and does a cumulative 4-quarter state carry across words in Currier B (blind inverse test ODD -> EVEN)?"
-mira = "Seam in mbit, AA%, ABA vs AA, ladder sh->q vs ch->q, share of generated words existing in Currier B, TTR1k; for the blind test gain_lag2+ against shuf in mbit/w."
-nula = "Shuffled control (shuf) in the calibration, 200 repeats; 100 repeats on real Currier B."
-kontrola = "Calibration PLANT_QUAD_OP on real Latin passed: gain_lag2+ = -107.2 vs shuf -167.6 mbit/w (+60.4 mbit/w above zero, 0/200)."
-skript = "data/results/2026-12-24_lab_m28a_quad_op_composition/machine.py"
-verdikt = "no"
-vysledek = "Cumulative quarter state failed on real Currier B (ZL and IT): all 4 tested rotation rules (RULE_QUAD_OP, STEP_Y, STEP_ALL, STEP_OP) are pure noise (15-66 / 100); the generator over real Latin doubled the seam (109.4 -> 229.9 mbit vs B 235-251) and cut AA% from 2.06 % to 0.75 % (B 0.91 %)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m28a_quad_op_composition/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m28a_quad_op_composition/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m28a_quad_op_composition"
+family = "astrolab_lab"
+what = "QuadOpTableWheel: 4 distinct 17-piece prefix-free quarters over f57v R2 plus 6 unwritten operators (SPACE + quarter turn, ch/sh, -aiin, -edy + reset) and a visible 1-word gate -y/sh -> qo-, driven by real Latin folded17; round-trip without spaces 100 % (6 000 / 6 000 characters -> 3 301 words)."
+question = "Does the generator over real Latin hit the Currier B fingerprints, and does a cumulative 4-quarter state carry across words in Currier B (blind inverse test ODD -> EVEN)?"
+measure = "Seam in mbit, AA%, ABA vs AA, ladder sh->q vs ch->q, share of generated words existing in Currier B, TTR1k; for the blind test gain_lag2+ against shuf in mbit/w."
+null = "Shuffled control (shuf) in the calibration, 200 repeats; 100 repeats on real Currier B."
+control = "Calibration PLANT_QUAD_OP on real Latin passed: gain_lag2+ = -107.2 vs shuf -167.6 mbit/w (+60.4 mbit/w above zero, 0/200)."
+script = "data/results/2026-12-24_lab_m28a_quad_op_composition/machine.py"
+verdict = "no"
+result = "Cumulative quarter state failed on real Currier B (ZL and IT): all 4 tested rotation rules (RULE_QUAD_OP, STEP_Y, STEP_ALL, STEP_OP) are pure noise (15-66 / 100); the generator over real Latin doubled the seam (109.4 -> 229.9 mbit vs B 235-251) and cut AA% from 2.06 % to 0.75 % (B 0.91 %)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m28a_quad_op_composition/machine.py"]
+files = ["data/results/2026-12-24_lab_m28a_quad_op_composition/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m28a_quad_op_composition, lab code M28, part M28a), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

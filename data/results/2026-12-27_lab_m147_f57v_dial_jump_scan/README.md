@@ -1,22 +1,22 @@
 # M147: 360-degree scan of the dial of `f57v` (jumps by quarters / beaks) and the missing neighbouring folios in the wheel alphabet
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m147_f57v_dial_jump_scan"
-rodina = "astrolab_lab"
-co = "A 360-degree scan of the dial of f57v around qo- (12 slices of 30°, ±25°, R1+R3+R4) and of a relative jump of 0..330° from all 25-26 anchor words, plus the radial R4 and the 15 blocks of the f66r column in the canonical alphabet of the wheel on the neighbouring folios."
-otazka = "Is there a fixed jump on the dial of f57v (by a quarter, opposite, or to a beak) after qo- or after any of the 25 anchors on the wheel, in A, B, Hand 5 or Hand 4?"
-mira = "Highest slice of the dial in sigma (zSub / zEx) after qo- and +2 after qo-, relative jump Delta-theta in sigma, share of 0° of the radial R4 start against 300x rotation, and the pairing of the 15 blocks of the f66r column with the sectors of marginal signs."
-nula = "100x seam null (folio, end4, has_bench); 300x rotation for the radial R4."
-kontrola = "100 % RT calibration PLANT_QUARTER_JUMP (+90 / +180°: after qo- slice 300-330° +21.6σ / +52.8σ) and PLANT_FIXED_JUMP_90 (exactly +90° jumped to +11.8σ (Sub) / +48.7σ (Ex)); RemoteFox's canonical alphabet from box.sources."
-skript = "data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/machine.py"
-verdikt = "no"
-vysledek = "No fixed jump on the dial of f57v (by a quarter, opposite or to a beak) after qo- or after any of the 25 anchors exists in A, B, Hand 5 or Hand 4 (B ZL/IT: +90° +0.04σ, +180° -0.6σ, fixed jump on the whole circle ZL -2.1..+1.0σ, IT -2.5..+2.0σ, Ex everywhere <= +2.0σ); the radial R4 in the canonical alphabet falls on all previously missing neighbouring folios (0° below the rotation mean everywhere: B_ZL 253/300, B_IT 258/300, A 278/300, f57r 289/300, f58 292/300, f66r 296/300, Hand 4 292/300), as does the coupling of the 15 blocks of the f66r column to the sectors of marginal signs on R2/R4 (86.5 % vs 87.4 %, p=406/500; 76.5 % vs 78.5 %, p=439/500)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m147_f57v_dial_jump_scan"
+family = "astrolab_lab"
+what = "A 360-degree scan of the dial of f57v around qo- (12 slices of 30°, ±25°, R1+R3+R4) and of a relative jump of 0..330° from all 25-26 anchor words, plus the radial R4 and the 15 blocks of the f66r column in the canonical alphabet of the wheel on the neighbouring folios."
+question = "Is there a fixed jump on the dial of f57v (by a quarter, opposite, or to a beak) after qo- or after any of the 25 anchors on the wheel, in A, B, Hand 5 or Hand 4?"
+measure = "Highest slice of the dial in sigma (zSub / zEx) after qo- and +2 after qo-, relative jump Delta-theta in sigma, share of 0° of the radial R4 start against 300x rotation, and the pairing of the 15 blocks of the f66r column with the sectors of marginal signs."
+null = "100x seam null (folio, end4, has_bench); 300x rotation for the radial R4."
+control = "100 % RT calibration PLANT_QUARTER_JUMP (+90 / +180°: after qo- slice 300-330° +21.6σ / +52.8σ) and PLANT_FIXED_JUMP_90 (exactly +90° jumped to +11.8σ (Sub) / +48.7σ (Ex)); RemoteFox's canonical alphabet from box.sources."
+script = "data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/machine.py"
+verdict = "no"
+result = "No fixed jump on the dial of f57v (by a quarter, opposite or to a beak) after qo- or after any of the 25 anchors exists in A, B, Hand 5 or Hand 4 (B ZL/IT: +90° +0.04σ, +180° -0.6σ, fixed jump on the whole circle ZL -2.1..+1.0σ, IT -2.5..+2.0σ, Ex everywhere <= +2.0σ); the radial R4 in the canonical alphabet falls on all previously missing neighbouring folios (0° below the rotation mean everywhere: B_ZL 253/300, B_IT 258/300, A 278/300, f57r 289/300, f58 292/300, f66r 296/300, Hand 4 292/300), as does the coupling of the 15 blocks of the f66r column to the sectors of marginal signs on R2/R4 (86.5 % vs 87.4 %, p=406/500; 76.5 % vs 78.5 %, p=439/500)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/machine.py"]
+files = ["data/results/2026-12-27_lab_m147_f57v_dial_jump_scan/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m147_f57v_dial_jump_scan), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

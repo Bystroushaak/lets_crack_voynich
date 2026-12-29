@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_tworot
 
 ```toml
-jmeno = "short_programs_tworot"
-datum = 2026-11-04
-co = "Two independent turns against the static ring 1 as wave 4 of the short programs: a division with two turning parts (1|2|34, 1|23|4, 12|3|4, the cheap variant q: ring 1 against the row only 0 / ±quarter), turning of both pairs by beaks according to the drawn angles, merging of the twins of the settings, programs of two angles, a turn driven by a mark in the text by quadrants; counts of settings, round trip, practical test, cost, jobs."
-otazka = "How many settings per paragraph do two turns give and how many does a program really tell apart? Does the cracker find a text written with two turns readably on the screen of programs with one and with two turns, and do the plants with one turn get worse by it? How much does the wave cost?"
-mira = "Practical test: the threshold of practical.py unchanged (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by V; margin of the truth = V of the plant under the true key and the true settings minus the best V of a program on the screen that does not read the plant. Counts: different tables of a program over all positions of both turns (twins = the same table)."
-nula = "Practical test none (it is a check); wave: scoring.py (dealt, words, atoms), the same program, the same code."
-kontrola = "Round trip: a plant written by the full book under the positions of both turns, VM2 reads the merged book under the twin and reads every word (3 layouts, a driven turn by word, line, gallows, letter); the ray steps.Composer against geometry_vm.thread over both turns ≥ 98 % of cells; today's 273 settings have the shifts equal bit by bit; reading by batches of settings = reading at once (tests/bruteforcers/test_short_programs_tworot.py, 28 tests)."
-skript = "scripts/bruteforcers/short_programs/tworot_practical.py"
+name = "short_programs_tworot"
+date = 2026-11-04
+what = "Two independent turns against the static ring 1 as wave 4 of the short programs: a division with two turning parts (1|2|34, 1|23|4, 12|3|4, the cheap variant q: ring 1 against the row only 0 / ±quarter), turning of both pairs by beaks according to the drawn angles, merging of the twins of the settings, programs of two angles, a turn driven by a mark in the text by quadrants; counts of settings, round trip, practical test, cost, jobs."
+question = "How many settings per paragraph do two turns give and how many does a program really tell apart? Does the cracker find a text written with two turns readably on the screen of programs with one and with two turns, and do the plants with one turn get worse by it? How much does the wave cost?"
+measure = "Practical test: the threshold of practical.py unchanged (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by V; margin of the truth = V of the plant under the true key and the true settings minus the best V of a program on the screen that does not read the plant. Counts: different tables of a program over all positions of both turns (twins = the same table)."
+null = "Practical test none (it is a check); wave: scoring.py (dealt, words, atoms), the same program, the same code."
+control = "Round trip: a plant written by the full book under the positions of both turns, VM2 reads the merged book under the twin and reads every word (3 layouts, a driven turn by word, line, gallows, letter); the ray steps.Composer against geometry_vm.thread over both turns ≥ 98 % of cells; today's 273 settings have the shifts equal bit by bit; reading by batches of settings = reading at once (tests/bruteforcers/test_short_programs_tworot.py, 28 tests)."
+script = "scripts/bruteforcers/short_programs/tworot_practical.py"
 commit = "f07449eb"
-verdikt = "holds (check passed partly); the wave finished on 5 Nov, on f58r nothing readable, two turns add nothing above the freedom (weak, I280, 2026-11-05_short_programs_w4rot/)"
-vysledek = "Two angles per paragraph: the text readable in 1st place of the screen of 1,587 programs (907 with one turn, 680 with two angles) in 5 of 6 plants, the sixth is not read even with the given program; variant q 1 of 2 (the second draw lost 32 % of the text). Plants with one turn: the place of the first readable unchanged in 3 of 3, the margin of one fell from 1,303 to 198 bits. A turn driven by a mark readable 2 of 3 on its own screen, on the screen of programs per paragraph 0 of 3. Wave: 531 jobs, ~491 core-hours, of which per paragraph 14 jobs ~14 h."
-fakta = ["I276"]
-soubory = ["list_run.txt", "practical_run.txt", "practical_driven_run.txt", "practical_quarter_run.txt", "practical_rows.jsonl", "cost_run.txt", "cost_quarter_run.txt", "job_para_1-2-34_0000_run.txt", "job_vis_1-23-4_0000_run.txt", "floor_probe_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, two turns, 4 Nov 2026)"
+verdict = "holds (check passed partly); the wave finished on 5 Nov, on f58r nothing readable, two turns add nothing above the freedom (weak, I280, 2026-11-05_short_programs_w4rot/)"
+result = "Two angles per paragraph: the text readable in 1st place of the screen of 1,587 programs (907 with one turn, 680 with two angles) in 5 of 6 plants, the sixth is not read even with the given program; variant q 1 of 2 (the second draw lost 32 % of the text). Plants with one turn: the place of the first readable unchanged in 3 of 3, the margin of one fell from 1,303 to 198 bits. A turn driven by a mark readable 2 of 3 on its own screen, on the screen of programs per paragraph 0 of 3. Wave: 531 jobs, ~491 core-hours, of which per paragraph 14 jobs ~14 h."
+facts = ["I276"]
+files = ["list_run.txt", "practical_run.txt", "practical_driven_run.txt", "practical_quarter_run.txt", "practical_rows.jsonl", "cost_run.txt", "cost_quarter_run.txt", "job_para_1-2-34_0000_run.txt", "job_vis_1-23-4_0000_run.txt", "floor_probe_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, two turns, 4 Nov 2026)"
 ```
 
 **What was done.** RemoteFox 4 Nov: "on that stump there is wheel 1 and then two wheels are pinned onto it. from there we take that the circles rotate against each other three. like one is static on the block, two below it rotate. so far we only tried the rotation of two." (bottom of f66r: two circles and a cylinder). Until now the cracker knew `1234`, `12|34` and `123|4`, so at most one turning part and one turn per paragraph (273 settings). Here two turning parts, each with its own turn, both chosen at the start of the paragraph.

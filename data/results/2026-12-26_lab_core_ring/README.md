@@ -1,22 +1,22 @@
 # Core ring: B's commonest cores do not fold into a ring, so the in-line fall is not a drifting place
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_core_ring"
-rodina = "astrolab_lab"
-co = "Seriation of B's top 40 cores by co-occurrence at distance 1-3 in a line over an in-line shuffle (20x), eigenvectors of the normalised affinity; a drifting ring lifts lambda2 (cos/sin pair) above the shuffle; writer = move_steps' KeyMove with B's core slots and as many core types as B (2977)."
-otazka = "If cores are homophones of places and the place drifts, do cores of near places stand near each other in a line, so that the neighbourhood graph of the commonest cores folds into a ring?"
-mira = "lambda2 of the affinity of the top 40 cores and the angles of the recovered order against the true places in plants."
-nula = "In-line shuffle (mean and max of lambda2)."
-kontrola = "Round trip per line; plants: ring 68, 34 and 17, 3 seeds each; a place drifting on one ring of 34-68 places lifts lambda2 above every shuffle in 5 of 6 plants (ring 68: 3/3)."
-skript = "data/results/2026-12-26_lab_core_ring/machine.py"
-verdikt = "partly"
-vysledek = "lambda2 of B ZL / IT is 0.368 / 0.427 against the in-line shuffle 0.421 / 0.428 (max 0.449 / 0.460), while the plant rings 68 and 34 give 0.46-0.64 against 0.41-0.46; the ring order cannot be read off the text (angles match the true places only at 0.33-0.54 even in the plant); the later correction in the text says a 17-place move wheel stays open."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_core_ring/machine.py", "data/results/2026-12-26_lab_core_ring/seeds.py"]
-soubory = ["data/results/2026-12-26_lab_core_ring/run.txt", "data/results/2026-12-26_lab_core_ring/seeds.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_core_ring"
+family = "astrolab_lab"
+what = "Seriation of B's top 40 cores by co-occurrence at distance 1-3 in a line over an in-line shuffle (20x), eigenvectors of the normalised affinity; a drifting ring lifts lambda2 (cos/sin pair) above the shuffle; writer = move_steps' KeyMove with B's core slots and as many core types as B (2977)."
+question = "If cores are homophones of places and the place drifts, do cores of near places stand near each other in a line, so that the neighbourhood graph of the commonest cores folds into a ring?"
+measure = "lambda2 of the affinity of the top 40 cores and the angles of the recovered order against the true places in plants."
+null = "In-line shuffle (mean and max of lambda2)."
+control = "Round trip per line; plants: ring 68, 34 and 17, 3 seeds each; a place drifting on one ring of 34-68 places lifts lambda2 above every shuffle in 5 of 6 plants (ring 68: 3/3)."
+script = "data/results/2026-12-26_lab_core_ring/machine.py"
+verdict = "partly"
+result = "lambda2 of B ZL / IT is 0.368 / 0.427 against the in-line shuffle 0.421 / 0.428 (max 0.449 / 0.460), while the plant rings 68 and 34 give 0.46-0.64 against 0.41-0.46; the ring order cannot be read off the text (angles match the true places only at 0.33-0.54 even in the plant); the later correction in the text says a 17-place move wheel stays open."
+facts = []
+scripts = ["data/results/2026-12-26_lab_core_ring/machine.py", "data/results/2026-12-26_lab_core_ring/seeds.py"]
+files = ["data/results/2026-12-26_lab_core_ring/run.txt", "data/results/2026-12-26_lab_core_ring/seeds.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_core_ring), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_move_steps`.

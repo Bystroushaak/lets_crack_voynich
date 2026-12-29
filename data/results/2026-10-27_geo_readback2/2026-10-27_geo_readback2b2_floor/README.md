@@ -1,25 +1,25 @@
 # 2026-10-27 geo_readback2b2_floor
 
 ```toml
-jmeno = "geo_readback2b2_floor"
-datum = 2026-10-27
+name = "geo_readback2b2_floor"
+date = 2026-10-27
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = "geo_readback2"
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "geo_readback2"
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["geo_readback2b2_floor.err"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["geo_readback2b2_floor.err"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

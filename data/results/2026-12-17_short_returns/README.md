@@ -1,23 +1,23 @@
 # When can the wheel write qo again? (I566)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "short_returns"
-rodina = "astra"
-co = "Use cumulative input displacement to count returns to outer 53 without choosing a full table."
-otazka = "How often could a single qo contact recur, and how much can changing the initial phase affect that?"
-mira = "Exact minimum pooled share of one- and two-letter returns. Total contact rates under fixed opposite pairs."
-nula = "Pool all starting residues on each source, then choose a single phase or restart it at every clean block."
-kontrola = "Small exhaustive checks, held second halves of 21 books, direct VM2 replay, all 131072 opposite-pair assignments for one letter order and matching at both homes."
-skript = "data/results/2026-12-17_short_returns/qo_short.py"
-verdikt = "open"
-vysledek = "Whole-book pooled short returns are at least 1.76 percent. A favorable manuscript convention gives 56/4535 or 1.23 percent. Individual phases can cross this threshold. The best opposite-pair lift preserves parity and can support 17 distinct outputs at each reachable position."
-fakta = ["I566"]
+date = "2026-12-17"
+name = "short_returns"
+family = "astra"
+what = "Use cumulative input displacement to count returns to outer 53 without choosing a full table."
+question = "How often could a single qo contact recur, and how much can changing the initial phase affect that?"
+measure = "Exact minimum pooled share of one- and two-letter returns. Total contact rates under fixed opposite pairs."
+null = "Pool all starting residues on each source, then choose a single phase or restart it at every clean block."
+control = "Small exhaustive checks, held second halves of 21 books, direct VM2 replay, all 131072 opposite-pair assignments for one letter order and matching at both homes."
+script = "data/results/2026-12-17_short_returns/qo_short.py"
+verdict = "open"
+result = "Whole-book pooled short returns are at least 1.76 percent. A favorable manuscript convention gives 56/4535 or 1.23 percent. Individual phases can cross this threshold. The best opposite-pair lift preserves parity and can support 17 distinct outputs at each reachable position."
+facts = ["I566"]
 commit = "a3184cbc"
-skripty = ["data/results/2026-12-17_short_returns/qo_frequency.py", "data/results/2026-12-17_short_returns/qo_opposite.py", "data/results/2026-12-17_short_returns/qo_parity.py", "data/results/2026-12-17_short_returns/qo_phase.py", "data/results/2026-12-17_short_returns/qo_short.py"]
-soubory = ["blocks.tsv", "cuts_plan.md", "even_plan.md", "frequency.tsv", "frequency.txt", "manuscript.tsv", "opposite.tsv", "opposite.txt", "opposite_plan.md", "optima.tsv", "parity.tsv", "parity.txt", "phase.txt", "phase_all.tsv", "phase_held.tsv", "phase_plan.md", "phases.tsv", "plan.md", "qo_phase.c", "rate_plan.md", "short.txt", "visible.tsv", "without_even.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_short_returns/qo_frequency.py", "data/results/2026-12-17_short_returns/qo_opposite.py", "data/results/2026-12-17_short_returns/qo_parity.py", "data/results/2026-12-17_short_returns/qo_phase.py", "data/results/2026-12-17_short_returns/qo_short.py"]
+files = ["blocks.tsv", "cuts_plan.md", "even_plan.md", "frequency.tsv", "frequency.txt", "manuscript.tsv", "opposite.tsv", "opposite.txt", "opposite_plan.md", "optima.tsv", "parity.tsv", "parity.txt", "phase.txt", "phase_all.tsv", "phase_held.tsv", "phase_plan.md", "phases.tsv", "plan.md", "qo_phase.c", "rate_plan.md", "short.txt", "visible.tsv", "without_even.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [The shared turn](../2026-12-17_qo_coverage/README.md) adds the

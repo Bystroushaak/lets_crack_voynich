@@ -1,23 +1,23 @@
 # Two separately set discs fail to improve coverage of word starts (I552)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "twosettings"
-rodina = "astra"
-co = "Set two 17-place windows by the opening sign and allow a free plaintext letter for each of the next two initials."
-otazka = "Does moving both windows with the opening sign improve held-out coverage over moving one?"
-mira = "Number of compatible lines on five held-out folio folds, averaged over tied training optima."
-nula = "Shuffle signs within page and base ending. Repeat the fit on 199 shuffled spoke layouts and all 24 sign assignments."
-kontrola = "IT and agreement subset, planted writers, direct replay of all best settings and separate line-level fold scores."
-skript = "data/results/2026-12-16_twosettings/setting.py"
-verdikt = "open"
-vysledek = "On 745 lines two moving windows cover 345.5, one covers 338.8 and fixed windows cover 364. IT reverses the small gain over one moving."
-fakta = ["I552"]
-skripty = ["data/results/2026-12-16_twosettings/inputs.py", "data/results/2026-12-16_twosettings/reader.py", "data/results/2026-12-16_twosettings/setting.py", "data/results/2026-12-16_twosettings/diagnostics.py", "data/results/2026-12-16_twosettings/check.py", "data/results/2026-12-16_twosettings/explain.py", "data/results/2026-12-16_twosettings/canon.py"]
+date = "2026-12-16"
+name = "twosettings"
+family = "astra"
+what = "Set two 17-place windows by the opening sign and allow a free plaintext letter for each of the next two initials."
+question = "Does moving both windows with the opening sign improve held-out coverage over moving one?"
+measure = "Number of compatible lines on five held-out folio folds, averaged over tied training optima."
+null = "Shuffle signs within page and base ending. Repeat the fit on 199 shuffled spoke layouts and all 24 sign assignments."
+control = "IT and agreement subset, planted writers, direct replay of all best settings and separate line-level fold scores."
+script = "data/results/2026-12-16_twosettings/setting.py"
+verdict = "open"
+result = "On 745 lines two moving windows cover 345.5, one covers 338.8 and fixed windows cover 364. IT reverses the small gain over one moving."
+facts = ["I552"]
+scripts = ["data/results/2026-12-16_twosettings/inputs.py", "data/results/2026-12-16_twosettings/reader.py", "data/results/2026-12-16_twosettings/setting.py", "data/results/2026-12-16_twosettings/diagnostics.py", "data/results/2026-12-16_twosettings/check.py", "data/results/2026-12-16_twosettings/explain.py", "data/results/2026-12-16_twosettings/canon.py"]
 commit = "40267bc4"
-soubory = ["canon/check.txt", "canon/controls.tsv", "canon/diagnostics.tsv", "canon/extended.tsv", "canon/fits.tsv", "canon/layout.tsv", "canon/lines.tsv", "canon/models.tsv", "canon/paths.tsv", "canon/places.tsv", "canon/reader.txt", "canon/setting.txt", "canon/settings.tsv", "canon/shuffles.tsv", "canon/spokes.tsv", "canon/summary.tsv", "canon/windows.tsv", "canon/writers.tsv", "check.txt", "controls.tsv", "diagnostic_plan.md", "diagnostics.tsv", "extended.tsv", "fits.tsv", "inputs.txt", "layout.tsv", "limits.tsv", "lines.tsv", "models.tsv", "outside/check.txt", "outside/controls.tsv", "outside/diagnostics.tsv", "outside/extended.tsv", "outside/fits.tsv", "outside/layout.tsv", "outside/limits.tsv", "outside/lines.tsv", "outside/models.tsv", "outside/paths.tsv", "outside/places.tsv", "outside/reader.txt", "outside/setting.txt", "outside/settings.tsv", "outside/shuffles.tsv", "outside/spokes.tsv", "outside/summary.tsv", "outside/windows.tsv", "outside/writers.tsv", "paths.tsv", "places.tsv", "plan.md", "reader.txt", "setting.txt", "setting_plan.md", "settings.tsv", "shuffles.tsv", "spokes.tsv", "summary.tsv", "windows.tsv", "writers.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["canon/check.txt", "canon/controls.tsv", "canon/diagnostics.tsv", "canon/extended.tsv", "canon/fits.tsv", "canon/layout.tsv", "canon/lines.tsv", "canon/models.tsv", "canon/paths.tsv", "canon/places.tsv", "canon/reader.txt", "canon/setting.txt", "canon/settings.tsv", "canon/shuffles.tsv", "canon/spokes.tsv", "canon/summary.tsv", "canon/windows.tsv", "canon/writers.tsv", "check.txt", "controls.tsv", "diagnostic_plan.md", "diagnostics.tsv", "extended.tsv", "fits.tsv", "inputs.txt", "layout.tsv", "limits.tsv", "lines.tsv", "models.tsv", "outside/check.txt", "outside/controls.tsv", "outside/diagnostics.tsv", "outside/extended.tsv", "outside/fits.tsv", "outside/layout.tsv", "outside/limits.tsv", "outside/lines.tsv", "outside/models.tsv", "outside/paths.tsv", "outside/places.tsv", "outside/reader.txt", "outside/setting.txt", "outside/settings.tsv", "outside/shuffles.tsv", "outside/spokes.tsv", "outside/summary.tsv", "outside/windows.tsv", "outside/writers.tsv", "paths.tsv", "places.tsv", "plan.md", "reader.txt", "setting.txt", "setting_plan.md", "settings.tsv", "shuffles.tsv", "spokes.tsv", "summary.tsv", "windows.tsv", "writers.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Two moving windows cover fewer lines than two fixed ones.** Whether

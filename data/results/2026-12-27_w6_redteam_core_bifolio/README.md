@@ -1,22 +1,22 @@
 # Independent red-team recomputation of I686 (core at stops) and I681 (bifolio/leaf likeness) (W6.REDTEAM.03)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w6_redteam_core_bifolio"
-rodina = ""
-co = "Independent clean recomputation over box.sources (REVA, ZL, IT) of fact I686 (core loss at line end, line start, paragraph end, drawings; q loss at paragraph end) and fact I681 (same-bifolio and same-leaf likeness of ten page knobs), each with planted controls and a structure-preserving null, plus a check against the quoted numbers."
-otazka = "Do I686 (core = gallows or bench lost at the stops of writing; q lost at paragraph end among cored words) and I681 (pages of one sheet more alike than section and hand explain; leaf sides more alike than facing pages) reproduce independently under planted and shuffled controls?"
-mira = "I686: share of words containing a gallows or bench (plain core pattern, as in the fact) at each stop vs same-length words dealt from inside lines (global and same page), 400 draws; conditional q|cored and e|cored shares. I681: cosine similarity of ten z-scored, within-(Section,Hand) residualised page knobs; same-leaf (r-v) minus facing-page (v-r), and same-bifolio minus different-bifolio pairs (same Q/H/I, different leaf, page-index gap >= 2; quires M,T gap >= 6); 1000 label permutations."
-nula = "I686: binomial same-length deals from inside lines (global and same page), 400 draws. I681: adjacent-pair shuffle for leaf-vs-facing and leaf-to-bifolio label shuffle inside each quire for the bifolio contrast, 1000 draws."
-kontrola = "I686: planted half-core-left-out gives mean z -25.1 (range -28.0..-21.3) and unmodified same-length draw mean z +0.2 (range -1.4..+3.1); gate PASS. I681: bifolio plant d +0.665 (p 0.003), leaf plant leaf gap +0.871 (p 0.003), no-bifolio null d -0.047 [-0.095,+0.024] with p_bif 0.394 - strict pre-registered |d|<0.05 tolerance FAILS on 2 of 3 null reps (d -0.070, -0.095; their permutation p is 0.385 and 0.724), so the I681 gate is FAIL under the written rule."
-skript = "data/results/2026-12-27_w6_redteam_core_bifolio/redteam_core_bifolio.py"
-verdikt = "partly"
-vysledek = "I686 reproduces: ZL B last-in-line 54.3 % vs 66.8 +- 0.8 (z -15.7, fact 54.5/-16.0), first 66.1 % vs 79.2 +- 0.7 (z -19.4), last-in-paragraph 74.9 % vs 84.3 +- 1.5 (z -6.2), A last 54.3 % vs 70.6 (z -16.4), all 8 headline z checks pass and 6 of 8 quoted shares match within 1.0 pp (two IT shares differ by 1.1 and 1.8 pp); I681 d matches the fact (+0.212 ZL B, +0.229 IT B, +0.197 ZL A, +0.196 IT A) and the B leaf-facing gap matches (+0.335 vs +0.128, p 0.026), but the strict I681 control gate failed on the null tolerance and the A leaf gap is not significant (p 0.149)."
-fakta = []
-skripty = ["data/results/2026-12-27_w6_redteam_core_bifolio/redteam_core_bifolio.py"]
-soubory = ["data/results/2026-12-27_w6_redteam_core_bifolio/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w6_redteam_core_bifolio"
+family = ""
+what = "Independent clean recomputation over box.sources (REVA, ZL, IT) of fact I686 (core loss at line end, line start, paragraph end, drawings; q loss at paragraph end) and fact I681 (same-bifolio and same-leaf likeness of ten page knobs), each with planted controls and a structure-preserving null, plus a check against the quoted numbers."
+question = "Do I686 (core = gallows or bench lost at the stops of writing; q lost at paragraph end among cored words) and I681 (pages of one sheet more alike than section and hand explain; leaf sides more alike than facing pages) reproduce independently under planted and shuffled controls?"
+measure = "I686: share of words containing a gallows or bench (plain core pattern, as in the fact) at each stop vs same-length words dealt from inside lines (global and same page), 400 draws; conditional q|cored and e|cored shares. I681: cosine similarity of ten z-scored, within-(Section,Hand) residualised page knobs; same-leaf (r-v) minus facing-page (v-r), and same-bifolio minus different-bifolio pairs (same Q/H/I, different leaf, page-index gap >= 2; quires M,T gap >= 6); 1000 label permutations."
+null = "I686: binomial same-length deals from inside lines (global and same page), 400 draws. I681: adjacent-pair shuffle for leaf-vs-facing and leaf-to-bifolio label shuffle inside each quire for the bifolio contrast, 1000 draws."
+control = "I686: planted half-core-left-out gives mean z -25.1 (range -28.0..-21.3) and unmodified same-length draw mean z +0.2 (range -1.4..+3.1); gate PASS. I681: bifolio plant d +0.665 (p 0.003), leaf plant leaf gap +0.871 (p 0.003), no-bifolio null d -0.047 [-0.095,+0.024] with p_bif 0.394 - strict pre-registered |d|<0.05 tolerance FAILS on 2 of 3 null reps (d -0.070, -0.095; their permutation p is 0.385 and 0.724), so the I681 gate is FAIL under the written rule."
+script = "data/results/2026-12-27_w6_redteam_core_bifolio/redteam_core_bifolio.py"
+verdict = "partly"
+result = "I686 reproduces: ZL B last-in-line 54.3 % vs 66.8 +- 0.8 (z -15.7, fact 54.5/-16.0), first 66.1 % vs 79.2 +- 0.7 (z -19.4), last-in-paragraph 74.9 % vs 84.3 +- 1.5 (z -6.2), A last 54.3 % vs 70.6 (z -16.4), all 8 headline z checks pass and 6 of 8 quoted shares match within 1.0 pp (two IT shares differ by 1.1 and 1.8 pp); I681 d matches the fact (+0.212 ZL B, +0.229 IT B, +0.197 ZL A, +0.196 IT A) and the B leaf-facing gap matches (+0.335 vs +0.128, p 0.026), but the strict I681 control gate failed on the null tolerance and the A leaf gap is not significant (p 0.149)."
+facts = []
+scripts = ["data/results/2026-12-27_w6_redteam_core_bifolio/redteam_core_bifolio.py"]
+files = ["data/results/2026-12-27_w6_redteam_core_bifolio/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Brick: `W6.REDTEAM.03` (parent `W6.CONTROL.01`), owner `subagent-w6-rt03`; commit `a90339c6`.

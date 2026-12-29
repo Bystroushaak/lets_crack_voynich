@@ -1,22 +1,22 @@
 # move_set_for_line: is the move of the pointer across the space set for the whole line?
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_move_set_for_line"
-rodina = "astrolab_lab"
-co = "The cell move-set-for-the-line of the table of operations: at a space the hand moves the same number of pointers through the whole line, the number being the setting of the line."
-otazka = "Is the move of the pointer across the space set for the whole line?"
-mira = "Among the spaces of one line that allow a single move only, how often two of them want the same move (agreement inside the line)."
-nula = "The same words shuffled inside their line (keeps what rhyming neighbours do on their own)."
-kontrola = "Plant, one move per line (20 times): agreement 99.7 to 100 %, z +102 to +218. Plant, move drawn at every space (20 times): 23.7 to 26.1 %, z -3.1 to +2.2."
-skript = "data/results/2026-12-27_lab_move_set_for_line/machine.py"
-verdikt = "no"
-vysledek = "Text written with one move per line agrees 99.7 to 100 %, the manuscript 26.5 % in B prose ZL against 25.1 ± 0.6 % shuffled (z +2.2), 30.8 % against 25.9 ± 4.3 % on the clean pages (z +1.1); the three lines that looked well were a chance of small numbers."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_move_set_for_line/machine.py"]
-soubory = ["data/results/2026-12-27_lab_move_set_for_line/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_move_set_for_line"
+family = "astrolab_lab"
+what = "The cell move-set-for-the-line of the table of operations: at a space the hand moves the same number of pointers through the whole line, the number being the setting of the line."
+question = "Is the move of the pointer across the space set for the whole line?"
+measure = "Among the spaces of one line that allow a single move only, how often two of them want the same move (agreement inside the line)."
+null = "The same words shuffled inside their line (keeps what rhyming neighbours do on their own)."
+control = "Plant, one move per line (20 times): agreement 99.7 to 100 %, z +102 to +218. Plant, move drawn at every space (20 times): 23.7 to 26.1 %, z -3.1 to +2.2."
+script = "data/results/2026-12-27_lab_move_set_for_line/machine.py"
+verdict = "no"
+result = "Text written with one move per line agrees 99.7 to 100 %, the manuscript 26.5 % in B prose ZL against 25.1 ± 0.6 % shuffled (z +2.2), 30.8 % against 25.9 ± 4.3 % on the clean pages (z +1.1); the three lines that looked well were a chance of small numbers."
+facts = []
+scripts = ["data/results/2026-12-27_lab_move_set_for_line/machine.py"]
+files = ["data/results/2026-12-27_lab_move_set_for_line/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_move_set_for_line), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

@@ -1,21 +1,21 @@
 # 2026-11-15 settings
 
 ```toml
-jmeno = "settings"
-datum = 2026-11-15
-co = "The turn of the wheel read back from each word separately, without a link to neighbours: words with at most three ways in the solver without a program (`box.wheel.ways`, wheel `12|3|4`, wiring 1,2,2,0, up to three pieces at one position, a bench read as a bare gallows), each way with the item from which the piece is cut and the signs on which the marks lie."
-otazka = "Is the same end of words with a different start (`tchedy`, `kchedy`, `pchedy`, `olchedy`) cut from one item at one setting? Are words with few ways places where we really know the position of the wheel?"
-mira = "A printout of words ordered by ends; for each way the pieces, items and the sign under the cut."
-nula = "none; a printout"
-kontrola = "none; planted text no. Test `tests/analysis/test_line_ways.py` (line 5 of f66r: `qokeeody` and `qokeody` differ by one sign of `oteeody`)."
-skript = "scripts/analysis/kolo/line_ways.py settings"
+name = "settings"
+date = 2026-11-15
+what = "The turn of the wheel read back from each word separately, without a link to neighbours: words with at most three ways in the solver without a program (`box.wheel.ways`, wheel `12|3|4`, wiring 1,2,2,0, up to three pieces at one position, a bench read as a bare gallows), each way with the item from which the piece is cut and the signs on which the marks lie."
+question = "Is the same end of words with a different start (`tchedy`, `kchedy`, `pchedy`, `olchedy`) cut from one item at one setting? Are words with few ways places where we really know the position of the wheel?"
+measure = "A printout of words ordered by ends; for each way the pieces, items and the sign under the cut."
+null = "none; a printout"
+control = "none; planted text no. Test `tests/analysis/test_line_ways.py` (line 5 of f66r: `qokeeody` and `qokeody` differ by one sign of `oteeody`)."
+script = "scripts/analysis/kolo/line_ways.py settings"
 commit = "see git log"
-verdikt = "no for both questions: the same ending is not one setting and a word with few ways mostly holds a free piece of one sign, not a position of the wheel"
-vysledek = "126 words with one to three ways (223 ways). 93 of them have a piece of a single sign in every way. The family `-chedy`: five words take `ched` from `chedaiin` (ring 3) and `y` from anywhere, two (`tchedy`, `pchedy`) `che` from `chety` and `dy` from `dydas` or `karody`."
-fakta = ["I335"]
-soubory = ["settings_four_pages_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 15 Nov 2026)"
+verdict = "no for both questions: the same ending is not one setting and a word with few ways mostly holds a free piece of one sign, not a position of the wheel"
+result = "126 words with one to three ways (223 ways). 93 of them have a piece of a single sign in every way. The family `-chedy`: five words take `ched` from `chedaiin` (ring 3) and `y` from anywhere, two (`tchedy`, `pchedy`) `che` from `chety` and `dy` from `dydas` or `karody`."
+facts = ["I335"]
+files = ["settings_four_pages_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 15 Nov 2026)"
 ```
 
 ## Why

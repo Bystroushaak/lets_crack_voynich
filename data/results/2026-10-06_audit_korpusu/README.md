@@ -1,25 +1,25 @@
 # 2026-10-06 audit_korpusu
 
 ```toml
-jmeno = "audit_korpusu"
-datum = 2026-10-06
+name = "audit_korpusu"
+date = 2026-10-06
 datum_zdroj = "git: commit bf736773, which added the oldest file"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "bf736773"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["F1_A_az_E.txt", "F2_F_az_I.txt", "F3_J_az_P_N.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["F1_A_az_E.txt", "F2_F_az_I.txt", "F3_J_az_P_N.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

@@ -1,21 +1,21 @@
 # 2026-11-13 forward_sieve
 
 ```toml
-jmeno = "forward_sieve"
-datum = 2026-11-13
-co = "A forward sieve without a key over short programs: what a program must be able to do to be a cipher of this book at all. Two batches: programs without state (a fixed table letter → piece, wave 1 and 34 fixed cuts) and a corner with state (the beak of a rotating part stays on the sign of the letter just enciphered, the piece of the next letter is what lies on the ring of that part on the line through its sign)."
-otazka = "Does the program write every letter, does a reader with the same wheel and key distinguish them, and does the table write the words of its four pages?"
-mira = "Without state (forward_sieve.py), per program and wheel setting: letters with a piece that the text bears (a space, a numbered sign and a beak are not a piece); letters that do not share a piece with another; a split of the row of signs into pieces in one way (Sardinas-Patterson); the share of the words of the pages that the table writes (reading.Coverage, section under the best setting). With state (seam_autokey.py coverage --rules plain.*): the share of the words of a page written in a row, the position carried across words, free at the start of a paragraph and after an unwritten word; next to it the same program without the step (bare) and the ceiling (any position at every piece)."
-nula = "None: they are necessary conditions (without filler, RemoteFox 6 Nov). For the state the comparison is a plant of the same program under the rule written by VM."
-kontrola = "tests/bruteforcers/test_forward_sieve.py (counts on manual tables, splits on known codes, coverage against reading.Coverage); tests/bruteforcers/test_seam_autokey.py and test_wheel_rules.py (a plant written by VM under the rule plain.* is fully covered and VM reads it fully)."
-skript = "scripts/bruteforcers/short_programs/forward_sieve.py; scripts/bruteforcers/short_programs/seam_autokey.py (rule plain.* in wheel_rules.py)"
+name = "forward_sieve"
+date = 2026-11-13
+what = "A forward sieve without a key over short programs: what a program must be able to do to be a cipher of this book at all. Two batches: programs without state (a fixed table letter → piece, wave 1 and 34 fixed cuts) and a corner with state (the beak of a rotating part stays on the sign of the letter just enciphered, the piece of the next letter is what lies on the ring of that part on the line through its sign)."
+question = "Does the program write every letter, does a reader with the same wheel and key distinguish them, and does the table write the words of its four pages?"
+measure = "Without state (forward_sieve.py), per program and wheel setting: letters with a piece that the text bears (a space, a numbered sign and a beak are not a piece); letters that do not share a piece with another; a split of the row of signs into pieces in one way (Sardinas-Patterson); the share of the words of the pages that the table writes (reading.Coverage, section under the best setting). With state (seam_autokey.py coverage --rules plain.*): the share of the words of a page written in a row, the position carried across words, free at the start of a paragraph and after an unwritten word; next to it the same program without the step (bare) and the ceiling (any position at every piece)."
+null = "None: they are necessary conditions (without filler, RemoteFox 6 Nov). For the state the comparison is a plant of the same program under the rule written by VM."
+control = "tests/bruteforcers/test_forward_sieve.py (counts on manual tables, splits on known codes, coverage against reading.Coverage); tests/bruteforcers/test_seam_autokey.py and test_wheel_rules.py (a plant written by VM under the rule plain.* is fully covered and VM reads it fully)."
+script = "scripts/bruteforcers/short_programs/forward_sieve.py; scripts/bruteforcers/short_programs/seam_autokey.py (rule plain.* in wheel_rules.py)"
 commit = "see git log"
-verdikt = "no for a fixed table; no for a corner with a state (one turning part, one output ring)"
-vysledek = "Without state, 13,490 programs: what writes the words of the pages (one sign or unit under a thread, up to 91 % of words), the reader does not distinguish; what distinguishes at least 14 letters writes at most 21 % of words; all 17 letters distinguishably are had by one program and it writes 13 % of words. Corner with state, 107,368 programs (19,221 distinct tables): the best program writes in a row 58 to 71 % of the words of a page (without the step 55 to 64 %, ceiling up to 100 %), a plant of the same program 100 %; the plant thereby loses 18 to 30 % of letters into spaces."
-fakta = ["I299", "I300"]
-soubory = ["forward_sieve_run.txt", "forward_sieve_rows_all.jsonl", "plain_corner_run.txt", "plain_corner_part0_run.txt", "plain_corner_part1_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 13 Nov 2026)"
+verdict = "no for a fixed table; no for a corner with a state (one turning part, one output ring)"
+result = "Without state, 13,490 programs: what writes the words of the pages (one sign or unit under a thread, up to 91 % of words), the reader does not distinguish; what distinguishes at least 14 letters writes at most 21 % of words; all 17 letters distinguishably are had by one program and it writes 13 % of words. Corner with state, 107,368 programs (19,221 distinct tables): the best program writes in a row 58 to 71 % of the words of a page (without the step 55 to 64 %, ceiling up to 100 %), a plant of the same program 100 %; the plant thereby loses 18 to 30 % of letters into spaces."
+facts = ["I299", "I300"]
+files = ["forward_sieve_run.txt", "forward_sieve_rows_all.jsonl", "plain_corner_run.txt", "plain_corner_part0_run.txt", "plain_corner_part1_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 13 Nov 2026)"
 ```
 
 **Why.** RemoteFox 13 Nov: the runs forward are to be repeated with today's tools ("with the old VM, so it makes sense to repeat it, and that is what we have the pool for"), the old pool results exclude nothing ("what the pool was looking for is kind of irrelevant"). The sieve is a step before the cracker: it does not look for a key, so it costs seconds per program; to that he: "in that case it would be worth stuffing all of them in there, no?". Text: his reading of f66r, f58r, f49v, f85r1.

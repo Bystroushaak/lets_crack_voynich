@@ -1,20 +1,20 @@
 # A piece from the middle of an item between two marks (11 Nov 2026)
 
 ```toml
-jmeno = "between"
-datum = 2026-11-11
-co = "The ways solver (a word of one to three pieces at one position of the wheel `12|3|4`) got a fourth kind of piece: what lies on the ring between the marks of the two other discs, i.e. a piece from the middle of an item. The sign under the mark is skipped. Alongside it stay the whole item, the start up to the mark and the end from the mark, according to the wiring."
-otazka = "Do the words that the wheel cannot write at one position (mainly those with `ch` inside) lack a piece from the middle of an item?"
-mira = "Row members without a way and breaks inside lines for each of the 16 wirings, with and without the piece between the marks; words with `ch`, `sh`, `k`, `t`, `e` inside written at one position."
-nula = "None drawn. The same solver is compared with and without the piece."
-kontrola = "Planted text no. `tests/box/wheel/test_ways.py`: at the position of a way the piece lies between both lines of the real wheel and the position is fully determined."
-skript = "scripts/analysis/kolo/line_ways.py wirings|taken --between, modules scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)"
+name = "between"
+date = 2026-11-11
+what = "The ways solver (a word of one to three pieces at one position of the wheel `12|3|4`) got a fourth kind of piece: what lies on the ring between the marks of the two other discs, i.e. a piece from the middle of an item. The sign under the mark is skipped. Alongside it stay the whole item, the start up to the mark and the end from the mark, according to the wiring."
+question = "Do the words that the wheel cannot write at one position (mainly those with `ch` inside) lack a piece from the middle of an item?"
+measure = "Row members without a way and breaks inside lines for each of the 16 wirings, with and without the piece between the marks; words with `ch`, `sh`, `k`, `t`, `e` inside written at one position."
+null = "None drawn. The same solver is compared with and without the piece."
+control = "Planted text no. `tests/box/wheel/test_ways.py`: at the position of a way the piece lies between both lines of the real wheel and the position is fully determined."
+script = "scripts/analysis/kolo/line_ways.py wirings|taken --between, modules scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)"
 commit = "06804647"
-verdikt = "no for this form (without null and plant): a piece from the middle at one position adds almost nothing"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading, 1,175 row members. Wiring 1,2,2,0: without a way 257 → 252, breaks 454 → 447. Words with `ch` inside written at one position: 65 → 67 of 164. A bare `ch` can be taken from 11 places instead of one, but a piece between two marks holds the whole wheel and the rest of the word does not fit that position."
-fakta = ["I310"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "no for this form (without null and plant): a piece from the middle at one position adds almost nothing"
+result = "f66r, f58r, f49v, f85r1 in his reading, 1,175 row members. Wiring 1,2,2,0: without a way 257 → 252, breaks 454 → 447. Words with `ch` inside written at one position: 65 → 67 of 164. A bare `ch` can be taken from 11 places instead of one, but a piece between two marks holds the whole wheel and the rest of the word does not fit that position."
+facts = ["I310"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Script `scripts/analysis/kolo/line_ways.py` with the switch `--between`. Only the pages in his reading: f66r, f58r, f49v, f85r1.

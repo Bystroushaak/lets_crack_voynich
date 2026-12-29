@@ -1,23 +1,23 @@
 # Two mandatory heads constrain the Latin alphabet on f57v
 
 ```toml
-jmeno = "forced"
-datum = 2026-12-14
-rodina = "astra"
-co = "The mandatory dk and shk heads at two fixed speeds"
-otazka = "Can any Latin17 alphabet keep both heads as rare as observed, and how much freedom would resets require?"
-mira = "Forced heads per interior pair, passing keys, minimum number of starts and cost after transfer."
-nula = "All cyclic keys, time-averaged starts, shuffled keys and fragment-specific resets."
-kontrola = "Known directed graph, absolute copy enumeration and a direct check of every subset of starts."
-skript = "data/results/2026-12-14_forced/cycle_report.py"
-skripty = ["data/results/2026-12-14_forced/cycle.cpp", "data/results/2026-12-14_forced/cycle_data.py", "data/results/2026-12-14_forced/cycle_report.py", "data/results/2026-12-14_forced/cycle_reset.py", "data/results/2026-12-14_forced/key_controls.py", "data/results/2026-12-14_forced/settings.py", "data/results/2026-12-14_forced/transfer.py", "data/results/2026-12-14_forced/verify_cycle.py"]
+name = "forced"
+date = 2026-12-14
+family = "astra"
+what = "The mandatory dk and shk heads at two fixed speeds"
+question = "Can any Latin17 alphabet keep both heads as rare as observed, and how much freedom would resets require?"
+measure = "Forced heads per interior pair, passing keys, minimum number of starts and cost after transfer."
+null = "All cyclic keys, time-averaged starts, shuffled keys and fragment-specific resets."
+control = "Known directed graph, absolute copy enumeration and a direct check of every subset of starts."
+script = "data/results/2026-12-14_forced/cycle_report.py"
+scripts = ["data/results/2026-12-14_forced/cycle.cpp", "data/results/2026-12-14_forced/cycle_data.py", "data/results/2026-12-14_forced/cycle_report.py", "data/results/2026-12-14_forced/cycle_reset.py", "data/results/2026-12-14_forced/key_controls.py", "data/results/2026-12-14_forced/settings.py", "data/results/2026-12-14_forced/transfer.py", "data/results/2026-12-14_forced/verify_cycle.py"]
 commit = "1b989e22"
-verdikt = "partly"
-vysledek = "At a fixed start none of 25 Latin references fits the rate at either speed. Three possible starts suffice with full knowledge of each fragment at one earlier key."
-fakta = ["I466", "I467"]
-soubory = ["cycle_data_run.txt", "cycle_report_run.txt", "cycle_reset_run.txt", "key_controls_run.txt", "settings_run.txt", "transfer_run.txt", "verify_cycle_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "At a fixed start none of 25 Latin references fits the rate at either speed. Three possible starts suffice with full knowledge of each fragment at one earlier key."
+facts = ["I466", "I467"]
+files = ["cycle_data_run.txt", "cycle_report_run.txt", "cycle_reset_run.txt", "key_controls_run.txt", "settings_run.txt", "transfer_run.txt", "verify_cycle_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In the [nearest-copy model](../2026-12-14_epicycle/README.md) at offset 32, the only two fixed speeds passing 53 recurrent types were 12 and 13 slots per move. Both require more `dk` and `shk` than the manuscript allows when used with any cyclic key on each of 25 Latin references at a fixed start. A choice of starts based on the entire upcoming fragment changes the answer.

@@ -1,25 +1,25 @@
 # 2026-10-09 alphabet_sheet
 
 ```toml
-jmeno = "alphabet_sheet"
-datum = 2026-10-09
+name = "alphabet_sheet"
+date = 2026-10-09
 datum_zdroj = "git: commit a4ee2522, which added the oldest file"
-rodina = ""
-co = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and sev…"
-otazka = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and several samples cut from the scans."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/alphabet_sheet.py"
-skripty = ["scripts/figures/alphabet_sheet.py"]
+family = ""
+what = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and sev…"
+question = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and several samples cut from the scans."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/alphabet_sheet.py"
+scripts = ["scripts/figures/alphabet_sheet.py"]
 commit = "a4ee2522"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["alphabet_sheet_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["alphabet_sheet_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and sev…

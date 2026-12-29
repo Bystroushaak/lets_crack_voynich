@@ -1,22 +1,22 @@
 # Copies in rotation (task 03): does the gallows change when the same rest of a word returns in a line?
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_copies_in_rotation"
-rodina = "astrolab_lab"
-co = "Machines in which every letter has four copies on the row and the writer takes them in turns (rotation of 2 or 4), takes the nearest one, or a random one; the word is the copy (gallows) plus the letter (rest), and the reader takes the letter from the rest."
-otazka = "When the same rest of a word returns in a line, is the gallows changed, as a rotation of copies would require?"
-mira = "Share of pairs of gallows words up to 6 words apart in a line (first and last word left out) with the same gallows, above the same share with the gallows dealt among the gallows words of the line, separately for pairs with the same rest and with different rests; difference = same minus different."
-nula = "The gallows of the gallows words dealt among their places in the line (500 deals)."
-kontrola = "Latin letters written by the machines, 10 texts and 200 deals per row, seen = under 1 % of the deals: strong rules are seen (rotation of 2 at strength 1.0 in 10 of 10, nearest in 10 of 10), weak ones are not (strength 0.15: 0 to 1 of 10), so only a strong rule can be judged."
-skript = "data/results/2026-12-24_lab_copies_in_rotation/machine.py"
-verdikt = "no"
-vysledek = "Difference (same minus different rest) +0.024 / +0.031 (ZL / IT, z +2.12 / +2.56) against -0.2 to -0.4 expected for a rotation; outside first lines of paragraphs +0.003 / +0.010; nearest copy +0.22 expected, +0.02 found."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_copies_in_rotation/machine.py"]
-soubory = ["data/results/2026-12-24_lab_copies_in_rotation/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_copies_in_rotation"
+family = "astrolab_lab"
+what = "Machines in which every letter has four copies on the row and the writer takes them in turns (rotation of 2 or 4), takes the nearest one, or a random one; the word is the copy (gallows) plus the letter (rest), and the reader takes the letter from the rest."
+question = "When the same rest of a word returns in a line, is the gallows changed, as a rotation of copies would require?"
+measure = "Share of pairs of gallows words up to 6 words apart in a line (first and last word left out) with the same gallows, above the same share with the gallows dealt among the gallows words of the line, separately for pairs with the same rest and with different rests; difference = same minus different."
+null = "The gallows of the gallows words dealt among their places in the line (500 deals)."
+control = "Latin letters written by the machines, 10 texts and 200 deals per row, seen = under 1 % of the deals: strong rules are seen (rotation of 2 at strength 1.0 in 10 of 10, nearest in 10 of 10), weak ones are not (strength 0.15: 0 to 1 of 10), so only a strong rule can be judged."
+script = "data/results/2026-12-24_lab_copies_in_rotation/machine.py"
+verdict = "no"
+result = "Difference (same minus different rest) +0.024 / +0.031 (ZL / IT, z +2.12 / +2.56) against -0.2 to -0.4 expected for a rotation; outside first lines of paragraphs +0.003 / +0.010; nearest copy +0.22 expected, +0.02 found."
+facts = []
+scripts = ["data/results/2026-12-24_lab_copies_in_rotation/machine.py"]
+files = ["data/results/2026-12-24_lab_copies_in_rotation/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_copies_in_rotation), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

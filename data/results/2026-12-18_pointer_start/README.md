@@ -1,23 +1,23 @@
 # What a fresh start hides (I593)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_start"
-rodina = "astra"
-co = "Test the effect of shifting the start and separating the follower from the first-pointer rule."
-otazka = "Do the earlier starts in I592 fail because the writer needs a reset?"
-mira = "Left extensions, exclusive phases, entry contacts and uniquely readable triples."
-nula = "Length-matched sets on distinct lines, selection repeated for all 4080 placements, same-line successors."
-kontrola = "Two readers, planted resets, 65536 priority maps, even ZL and IT, direct six-word trace."
-skript = "data/results/2026-12-18_pointer_start/baseline.py"
-verdikt = "open"
-vysledek = "Slot 10 forced to pointer 1 blocks 590 internal daiin and 219 dy in outside ZL. A special case at zero reads the last six words of f107r.19 from 16 but only 6 of 590 daiin pairs."
-fakta = ["I593"]
+date = "2026-12-18"
+name = "pointer_start"
+family = "astra"
+what = "Test the effect of shifting the start and separating the follower from the first-pointer rule."
+question = "Do the earlier starts in I592 fail because the writer needs a reset?"
+measure = "Left extensions, exclusive phases, entry contacts and uniquely readable triples."
+null = "Length-matched sets on distinct lines, selection repeated for all 4080 placements, same-line successors."
+control = "Two readers, planted resets, 65536 priority maps, even ZL and IT, direct six-word trace."
+script = "data/results/2026-12-18_pointer_start/baseline.py"
+verdict = "open"
+result = "Slot 10 forced to pointer 1 blocks 590 internal daiin and 219 dy in outside ZL. A special case at zero reads the last six words of f107r.19 from 16 but only 6 of 590 daiin pairs."
+facts = ["I593"]
 commit = "b8d1a7aa"
-skripty = ["data/results/2026-12-18_pointer_start/baseline.py", "data/results/2026-12-18_pointer_start/conflict.py", "data/results/2026-12-18_pointer_start/entry.py", "data/results/2026-12-18_pointer_start/phase.py", "data/results/2026-12-18_pointer_start/phase_zero.py", "data/results/2026-12-18_pointer_start/plants.py", "data/results/2026-12-18_pointer_start/priority.py", "data/results/2026-12-18_pointer_start/reselect.py", "data/results/2026-12-18_pointer_start/sensitivity.py"]
-soubory = ["baseline.txt", "breadth.tsv", "bridges.tsv", "conflict.txt", "constraints.tsv", "entry.tsv", "entry.txt", "entry_plan.md", "forms.tsv", "free_only.tsv", "home.tsv", "interventions.tsv", "phase.tsv", "phase.txt", "phase_plan.md", "phase_summary.tsv", "phase_zero.txt", "plan.md", "plants.tsv", "plants.txt", "priority.tsv", "priority.txt", "priority_examples.tsv", "priority_plan.md", "ranks.tsv", "reproduce.sh", "reselect.txt", "reselected.tsv", "reselection_plan.md", "sensitivity.tsv", "sensitivity.txt", "sets.tsv", "summary.tsv", "trace.tsv", "windows.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_start/baseline.py", "data/results/2026-12-18_pointer_start/conflict.py", "data/results/2026-12-18_pointer_start/entry.py", "data/results/2026-12-18_pointer_start/phase.py", "data/results/2026-12-18_pointer_start/phase_zero.py", "data/results/2026-12-18_pointer_start/plants.py", "data/results/2026-12-18_pointer_start/priority.py", "data/results/2026-12-18_pointer_start/reselect.py", "data/results/2026-12-18_pointer_start/sensitivity.py"]
+files = ["baseline.txt", "breadth.tsv", "bridges.tsv", "conflict.txt", "constraints.tsv", "entry.tsv", "entry.txt", "entry_plan.md", "forms.tsv", "free_only.tsv", "home.tsv", "interventions.tsv", "phase.tsv", "phase.txt", "phase_plan.md", "phase_summary.tsv", "phase_zero.txt", "plan.md", "plants.tsv", "plants.txt", "priority.tsv", "priority.txt", "priority_examples.tsv", "priority_plan.md", "ranks.tsv", "reproduce.sh", "reselect.txt", "reselected.tsv", "reselection_plan.md", "sensitivity.tsv", "sensitivity.txt", "sets.tsv", "summary.tsv", "trace.tsv", "windows.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Work through f107r.19](../../../remotefox/astra/working_machines.md#when-the-same-input-needs-two-pointers)

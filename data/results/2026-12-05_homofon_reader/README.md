@@ -1,21 +1,21 @@
 # 2026-12-05 homofon_reader
 
 ```toml
-jmeno = "homofon_reader"
-datum = 2026-12-05
-co = "A many-to-1 reader: each word carries one letter determined by the class of the word (stem N4 + edit, or word type), the K most frequent classes are folded into 17 letters; the key searched on the odd pages of a section, the reading of the even pages through the battery"
-otazka = "Can a continuous section of one hand be read as language when each word carries one letter and the K = 48 or 64 most frequent word classes stand many-to-1 for 17 letters?"
-mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin shapes of 3 or more letters) on held-out pages; on the side the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
-nula = "by the same code, 20 draws each, every draw with its own key search and its own run of the solver: `line` (words within a line in a new order, first and last in place), `deal` (classes dealt among word types with the class sizes kept); supplement `all` (the whole section shuffled), on which the verdict does not stand"
-kontrola = "probe of strength and gate with a planted text before the manuscript: Latin on the shape of the manuscript passes from 12 pages (4,481 and 5,589 words), on 3 pages and on 376 words it does not; the axis \"words outside K as one common class\" never passes"
-skript = "workbench/b0/2026-12-05_homofon/homofon_run.py (common homofon_common.py; example homofon_show.py); components scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py"
+name = "homofon_reader"
+date = 2026-12-05
+what = "A many-to-1 reader: each word carries one letter determined by the class of the word (stem N4 + edit, or word type), the K most frequent classes are folded into 17 letters; the key searched on the odd pages of a section, the reading of the even pages through the battery"
+question = "Can a continuous section of one hand be read as language when each word carries one letter and the K = 48 or 64 most frequent word classes stand many-to-1 for 17 letters?"
+measure = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin shapes of 3 or more letters) on held-out pages; on the side the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
+null = "by the same code, 20 draws each, every draw with its own key search and its own run of the solver: `line` (words within a line in a new order, first and last in place), `deal` (classes dealt among word types with the class sizes kept); supplement `all` (the whole section shuffled), on which the verdict does not stand"
+control = "probe of strength and gate with a planted text before the manuscript: Latin on the shape of the manuscript passes from 12 pages (4,481 and 5,589 words), on 3 pages and on 376 words it does not; the axis \"words outside K as one common class\" never passes"
+script = "workbench/b0/2026-12-05_homofon/homofon_run.py (common homofon_common.py; example homofon_show.py); components scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py"
 commit = "see git log"
-verdikt = "no (on 12 pages of hand 2 and hand 3, axis \"skip\", Latin; Italian, Occitan and Middle High German on K64): none of the 11 registered views reads, both hands lie in the nulls; f57r + f66r and lengths 1,000 to 1,500 words undecided (the gate failed there, not measured)"
-vysledek = "manuscript: C above all 20 draws of both nulls and at the same time E above all 20 draws in none of the 22 cells; z against `line` for C −1.4 to +2.5, for E −0.9 to +2.1 (the weakest recognized plant: C 3.9 and 5.2, E 1.4 and 1.6). Hand 2 lies at the upper edge of the nulls (C above 16 to 20 draws of `line` in 7 of 8 Latin views), hand 3 in the middle (0 to 11)"
-fakta = ["I419"]
-soubory = ["registration.json", "registration_void_1.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "show_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (branch homofon_1205), 5 Dec 2026"
+verdict = "no (on 12 pages of hand 2 and hand 3, axis \"skip\", Latin; Italian, Occitan and Middle High German on K64): none of the 11 registered views reads, both hands lie in the nulls; f57r + f66r and lengths 1,000 to 1,500 words undecided (the gate failed there, not measured)"
+result = "manuscript: C above all 20 draws of both nulls and at the same time E above all 20 draws in none of the 22 cells; z against `line` for C −1.4 to +2.5, for E −0.9 to +2.1 (the weakest recognized plant: C 3.9 and 5.2, E 1.4 and 1.6). Hand 2 lies at the upper edge of the nulls (C above 16 to 20 draws of `line` in 7 of 8 Latin views), hand 3 in the middle (0 to 11)"
+facts = ["I419"]
+files = ["registration.json", "registration_void_1.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "show_run.txt"]
+data_in_git = true
+filled = "builder (branch homofon_1205), 5 Dec 2026"
 ```
 
 **Where the brief comes from.** A brief relayed through the outer reader, wording not verified. In the background stand: F27 / F29 / F30 (a table word type → letter with a free key gives nothing above a shuffled text), I117 (7,000 types), I398 (word for word by units), I386 / I397 (what the blind null `words` is for), I412 (the edit of a word carries ~0.4 of a letter per word). New here is only a fixed small K and a many-to-1 key into 17 letters.

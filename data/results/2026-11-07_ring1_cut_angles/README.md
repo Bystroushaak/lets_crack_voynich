@@ -1,20 +1,20 @@
 # 2026-11-07 ring1_cut_angles
 
 ```toml
-jmeno = "ring1_cut_angles"
-datum = 2026-11-07
-co = "Step 1 of peeling the last step (a plan of six steps of the thread of the wheel; RemoteFox 7 Nov: \"we match the ciphertext to the places of the wheel and look for a pattern in it, the last step of the algorithm\"). Ring 1 stands against the row, so every piece of ring 1 in the envelope of a word says without a setting at which drawn angle the item was cut. Measured by Fable outside the repo (`cut_angles.py`), here converted to `box.sources.wheel` and `box.wheel.envelope` and a check without text added, which Fable ran separately. RemoteFox 7 Nov on the result (via Fable): \"honestly write that down too, that it stepped by signs. it makes more sense to me.\""
-otazka = "Do the cuts of ring 1 that the text uses lie at the centers of the signs of the row, at their edges, on a grid of degrees, or nowhere? And is it a property of the text, or of the drawing?"
-mira = "Cut boundary = the left edge of a piece that does not start an item and the right edge of a piece that does not end it; over all decompositions of all variants of a word (the envelope of f66r and f58r, wheel mode), the weight of a word 1 divided evenly among the decompositions and within a decomposition among all places of the piece (all rings); separately only the pieces with one place on the wheel. The share of mass within 0.5° and 1° of the center and of the edge of a row sign, the mean distance from the center, the deviation from the center in eighths of a click, the angle modulo 1° and modulo clicks from the zero of the row."
-nula = "the row turned against ring 1 by a random angle, 200 draws (seed 7), the same boundaries, the same code; the number of draws ≥ the actual value."
-kontrola = "the same measure without text, weight 1: all 113 boundaries between neighbouring glyphs of ring 1 (`box.sources.wheel.glyphs`) and all 106 different angles at which the envelope can cut ring 1 at all (`box.wheel.envelope.index`). The text says something only above that. Test: the 106 angles of the cuts of the envelope are a subset of the 113 glyph boundaries."
-skript = "scripts/analysis/kolo/ring1_cut_angles.py"
+name = "ring1_cut_angles"
+date = 2026-11-07
+what = "Step 1 of peeling the last step (a plan of six steps of the thread of the wheel; RemoteFox 7 Nov: \"we match the ciphertext to the places of the wheel and look for a pattern in it, the last step of the algorithm\"). Ring 1 stands against the row, so every piece of ring 1 in the envelope of a word says without a setting at which drawn angle the item was cut. Measured by Fable outside the repo (`cut_angles.py`), here converted to `box.sources.wheel` and `box.wheel.envelope` and a check without text added, which Fable ran separately. RemoteFox 7 Nov on the result (via Fable): \"honestly write that down too, that it stepped by signs. it makes more sense to me.\""
+question = "Do the cuts of ring 1 that the text uses lie at the centers of the signs of the row, at their edges, on a grid of degrees, or nowhere? And is it a property of the text, or of the drawing?"
+measure = "Cut boundary = the left edge of a piece that does not start an item and the right edge of a piece that does not end it; over all decompositions of all variants of a word (the envelope of f66r and f58r, wheel mode), the weight of a word 1 divided evenly among the decompositions and within a decomposition among all places of the piece (all rings); separately only the pieces with one place on the wheel. The share of mass within 0.5° and 1° of the center and of the edge of a row sign, the mean distance from the center, the deviation from the center in eighths of a click, the angle modulo 1° and modulo clicks from the zero of the row."
+null = "the row turned against ring 1 by a random angle, 200 draws (seed 7), the same boundaries, the same code; the number of draws ≥ the actual value."
+control = "the same measure without text, weight 1: all 113 boundaries between neighbouring glyphs of ring 1 (`box.sources.wheel.glyphs`) and all 106 different angles at which the envelope can cut ring 1 at all (`box.wheel.envelope.index`). The text says something only above that. Test: the 106 angles of the cuts of the envelope are a subset of the 113 glyph boundaries."
+script = "scripts/analysis/kolo/ring1_cut_angles.py"
 commit = "e122d4f4"
-verdikt = "holds"
-vysledek = "The cuts of ring 1 that the text uses lie within 0.5° of the edge of a row sign (f66r / f58r 0.516 / 0.488 against the turned row 0.361 / 0.362, 1 draw of 200), at the centers nothing, no grid of degrees. But the drawing without text gives the same: the glyph boundaries of ring 1 0.469 (3 of 200), the angles of the cuts of the envelope 0.481 (0 of 200). Rings 1 and 2 are drawn in register, the glyph boundaries of ring 1 lie at the edges of the row signs; it stepped by the signs of the row and their boundaries, not by degrees."
-fakta = ["I293"]
-soubory = ["ring1_cut_angles_run.txt"]
-data_v_gitu = true
+verdict = "holds"
+result = "The cuts of ring 1 that the text uses lie within 0.5° of the edge of a row sign (f66r / f58r 0.516 / 0.488 against the turned row 0.361 / 0.362, 1 draw of 200), at the centers nothing, no grid of degrees. But the drawing without text gives the same: the glyph boundaries of ring 1 0.469 (3 of 200), the angles of the cuts of the envelope 0.481 (0 of 200). Rings 1 and 2 are drawn in register, the glyph boundaries of ring 1 lie at the edges of the row signs; it stepped by the signs of the row and their boundaries, not by degrees."
+facts = ["I293"]
+files = ["ring1_cut_angles_run.txt"]
+data_in_git = true
 ```
 
 **Result.** It is a property of the drawing, not of the text. Rings 1 and 2 are drawn in register: the glyph boundaries of ring 1 lie at the edges of the row signs. The cuts that the text uses are the same boundaries, and they add nothing above the drawing. Hence it stepped by the signs of the row and their boundaries, not by degrees (RemoteFox 7 Nov: "honestly write that down too, that it stepped by signs. it makes more sense to me."):

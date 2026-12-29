@@ -1,22 +1,22 @@
 # Ladder of the run of `e` (task 03), CORRECTED: "the second of two neighbouring gallows words has a shorter run" is a selection through the seam
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_e_ladder"
-rodina = "astrolab_lab"
-co = "Machines ladder, falling chance and no memory write a run of e into the gallows words of language B with a round-trip of 10 279 / 10 279 letters of folded17, and an index separates a stepwise falling run from runs drawn anew."
-otazka = "Does the run of e step down by one from one gallows word of a line to the next, as if the thread crept one sign along the same item with every gallows word?"
-mira = "Counts of the steps of the run 2>1, 1>2, 1>0, 0>1, 2>0, 0>2 between gallows words of a line that follow each other, the ladder index log(2>1/1>2) + log(1>0/0>1) - log(2>0/0>2), and the plain count of steps down against steps up."
-nula = "The runs of the gallows words dealt among their places in the line (500 deals)."
-kontrola = "10 texts of each machine, 200 deals each: ladder of strength 0.6 / 0.3 / 0.15 gives index +2.87 / +1.67 / +0.95 and is seen 10/10, falling chance gives -0.04 (0/10), no memory -0.02; the index passed as a control."
-skript = "data/results/2026-12-24_lab_e_ladder/machine.py"
-verdikt = "no"
-vysledek = "Neighbours, all lines, ZL: 1 119 steps down against 794 up (z +7.43), ladder index +0.22 (z +1.6); the counts hold but the reading does not, the imbalance is a selection through the seam (first member of a pair has a run of 0.80 against the usual 0.67, the second 0.65)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_e_ladder/machine.py"]
-soubory = ["data/results/2026-12-24_lab_e_ladder/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_e_ladder"
+family = "astrolab_lab"
+what = "Machines ladder, falling chance and no memory write a run of e into the gallows words of language B with a round-trip of 10 279 / 10 279 letters of folded17, and an index separates a stepwise falling run from runs drawn anew."
+question = "Does the run of e step down by one from one gallows word of a line to the next, as if the thread crept one sign along the same item with every gallows word?"
+measure = "Counts of the steps of the run 2>1, 1>2, 1>0, 0>1, 2>0, 0>2 between gallows words of a line that follow each other, the ladder index log(2>1/1>2) + log(1>0/0>1) - log(2>0/0>2), and the plain count of steps down against steps up."
+null = "The runs of the gallows words dealt among their places in the line (500 deals)."
+control = "10 texts of each machine, 200 deals each: ladder of strength 0.6 / 0.3 / 0.15 gives index +2.87 / +1.67 / +0.95 and is seen 10/10, falling chance gives -0.04 (0/10), no memory -0.02; the index passed as a control."
+script = "data/results/2026-12-24_lab_e_ladder/machine.py"
+verdict = "no"
+result = "Neighbours, all lines, ZL: 1 119 steps down against 794 up (z +7.43), ladder index +0.22 (z +1.6); the counts hold but the reading does not, the imbalance is a selection through the seam (first member of a pair has a run of 0.80 against the usual 0.67, the second 0.65)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_e_ladder/machine.py"]
+files = ["data/results/2026-12-24_lab_e_ladder/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_e_ladder), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

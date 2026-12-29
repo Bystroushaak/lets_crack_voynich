@@ -1,25 +1,25 @@
 # 2026-10-09 f57v_beaks_figure
 
 ```toml
-jmeno = "f57v_beaks_figure"
-datum = 2026-10-09
+name = "f57v_beaks_figure"
+date = 2026-10-09
 datum_zdroj = "git: commit 856af14e, which added the oldest file"
-rodina = ""
-co = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9."
-otazka = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9 Oct 2026: \"the v may really be beaks that point at something, maybe that is why they stand differently in different rings\")."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f57v_beaks_figure.py"
-skripty = ["scripts/figures/f57v_beaks_figure.py"]
+family = ""
+what = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9."
+question = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9 Oct 2026: \"the v may really be beaks that point at something, maybe that is why they stand differently in different rings\")."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f57v_beaks_figure.py"
+scripts = ["scripts/figures/f57v_beaks_figure.py"]
 commit = "856af14e"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_beaks_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_beaks_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9.

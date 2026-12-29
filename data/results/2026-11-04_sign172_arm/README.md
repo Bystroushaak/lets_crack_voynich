@@ -1,21 +1,21 @@
 # 2026-11-04 sign172_arm
 
 ```toml
-jmeno = "sign172_arm"
-datum = 2026-11-04
-co = "Where the long arm of the sign 172 points in the row of seventeen (four quadrants), measured from the ink of the scan: the apex of the sign, the tip of the arm, a line extended into ring 1."
-otazka = "Is 172 an arrow (RemoteFox 4 Nov: \"172 is not a fork. my theory is that it is an arrow\"), and where does it point?"
-mira = "The ink of the sign in a polar window of the scan around its arc on ring 2; apex = the innermost point of the ink, tip = the mean of the points farthest from the apex clockwise; the line apex → tip extended to the middle of the band of ring 1; the angle, the slope against the center of the sign clockwise, the items of ring 1 there. Spread over 3 ink thresholds × 3 definitions of the tip."
-nula = "none; ring 1 covers 71.5 % of the circle, so the line always hits some item: an item is not a finding, only the slope"
-kontrola = "none (an aid for the eye, not a measurement with a plant)"
-skript = "scripts/analysis/kolo/sign172_arm.py"
+name = "sign172_arm"
+date = 2026-11-04
+what = "Where the long arm of the sign 172 points in the row of seventeen (four quadrants), measured from the ink of the scan: the apex of the sign, the tip of the arm, a line extended into ring 1."
+question = "Is 172 an arrow (RemoteFox 4 Nov: \"172 is not a fork. my theory is that it is an arrow\"), and where does it point?"
+measure = "The ink of the sign in a polar window of the scan around its arc on ring 2; apex = the innermost point of the ink, tip = the mean of the points farthest from the apex clockwise; the line apex → tip extended to the middle of the band of ring 1; the angle, the slope against the center of the sign clockwise, the items of ring 1 there. Spread over 3 ink thresholds × 3 definitions of the tip."
+null = "none; ring 1 covers 71.5 % of the circle, so the line always hits some item: an item is not a finding, only the slope"
+control = "none (an aid for the eye, not a measurement with a plant)"
+script = "scripts/analysis/kolo/sign172_arm.py"
 commit = "38b18ceb"
-verdikt = "observation: the arm tilted clockwise by 10 to 15° in quadrants 2 to 4; quadrant 1 pale"
-vysledek = "Quadrant 2 (131°): slope 9.7° (7.8 to 18.1), ring 1 at 141° (`dkals`, spread up to `oty`); quadrant 3 (217°): 14.7° (6.7 to 18.1), 232° (`qokar`); quadrant 4 (299°): 14.1° (6.4 to 22.5), 313° (`saly`), ink in only 3 of 9 settings; quadrant 1 (42°): 24.1° with a spread of 7 to 40°, unusable. An arrow would say \"further along the row\" (by two to three places, to the next copy of `d`), not \"this item\"."
-fakta = []
-soubory = ["sign172_arm_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 4 Nov 2026)"
+verdict = "observation: the arm tilted clockwise by 10 to 15° in quadrants 2 to 4; quadrant 1 pale"
+result = "Quadrant 2 (131°): slope 9.7° (7.8 to 18.1), ring 1 at 141° (`dkals`, spread up to `oty`); quadrant 3 (217°): 14.7° (6.7 to 18.1), 232° (`qokar`); quadrant 4 (299°): 14.1° (6.4 to 22.5), 313° (`saly`), ink in only 3 of 9 settings; quadrant 1 (42°): 24.1° with a spread of 7 to 40°, unusable. An arrow would say \"further along the row\" (by two to three places, to the next copy of `d`), not \"this item\"."
+facts = []
+files = ["sign172_arm_run.txt"]
+data_in_git = true
+filled = "by hand (wheel agent, 4 Nov 2026)"
 ```
 
 **What was done.** RemoteFox reads 172 as an arrow and in quadrant 2 sees a corrected stroke: the beak was to point at `oty` (ring 1, 144 to 148°) and someone turned it with a further stroke to `dkals` (133 to 142°). The arm of 172 is dark and strong in quadrants 2 and 3, weak in 1 and 4 (a cutout in the wheel analysis, the section on 171 and 172).

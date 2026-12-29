@@ -1,21 +1,21 @@
 # Independent replication of the `r`/`s` foot-after-`o` test (`patka_r_s`): fresh seed, entropy implementation, G-test cross-check, split-half
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_foot_repl"
-rodina = ""
-co = "Independent entropy-based reimplementation of the five-channel r/s foot-after-o mutual-information test with 2000 fresh permutations (seed 20261228), G-test and chi-square cross-checks, a five-plant/two-power/three-negative control gate, and split-half replication (hand 1 vs hands 2+3)."
-otazka = "Does an independent implementation with fresh seeds reproduce the patka_r_s 5-channel MI result (S=0.2057 bits, z=+20.42; hand, page and before significant, after not, next_start weak) from the same box.sources data?"
-mira = "Per-channel empirical mutual information I(foot; context) in bits and total S, z and one-sided permutation p against 2000 foot-label permutations; G statistic (df=K-1) and Pearson chi-square p as asymptotic cross-checks; split-half S4 z for hands 1 vs 2+3."
-nula = "Foot labels permuted among the 2701 eligible occurrences (REVA, hands 1-3), margins held, one shared permutation matrix per dataset, seed 20261228."
-kontrola = "Five planted-foot controls (eps=0.10; all z>=3 and MI(planted)>=0.5*max MI: z +128.32, +72.55, +60.76, +64.36, +84.03), power spot-check plant_after eps=0.40 z=+3.10 (eps=0.50 z=+0.12), three random-foot negatives z=-0.20, -0.91, -1.13; gate PASS before the manuscript score. v2-style gate (planted MI >= 0.5 max) because the parent's pre-registered v1 gate was structurally invalid; this replication is independent in code and seed, not blind to the original result."
-skript = "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"
-verdikt = "holds"
-vysledek = "Replicated: N=2701 (r=2371, s=330), observed MI matches the original to 4 decimals on every channel (hand 0.0082, page 0.1285, before 0.0428, after 0.0088, next_start 0.0173, total S 0.2057 bits); total z=+20.29 (p=0.0005) vs null 0.0807+-0.0062; G tests agree (hand p=2.3e-7, page p=8.4e-28, before p=3.8e-20, after p=0.10, next_start p=0.0022); split-half passes (hand 1 S4 z=+11.00, hands 2+3 S4 z=+17.00)."
-fakta = ["I692"]
-skripty = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"]
-soubory = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_run.txt", "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_foot_repl"
+family = ""
+what = "Independent entropy-based reimplementation of the five-channel r/s foot-after-o mutual-information test with 2000 fresh permutations (seed 20261228), G-test and chi-square cross-checks, a five-plant/two-power/three-negative control gate, and split-half replication (hand 1 vs hands 2+3)."
+question = "Does an independent implementation with fresh seeds reproduce the patka_r_s 5-channel MI result (S=0.2057 bits, z=+20.42; hand, page and before significant, after not, next_start weak) from the same box.sources data?"
+measure = "Per-channel empirical mutual information I(foot; context) in bits and total S, z and one-sided permutation p against 2000 foot-label permutations; G statistic (df=K-1) and Pearson chi-square p as asymptotic cross-checks; split-half S4 z for hands 1 vs 2+3."
+null = "Foot labels permuted among the 2701 eligible occurrences (REVA, hands 1-3), margins held, one shared permutation matrix per dataset, seed 20261228."
+control = "Five planted-foot controls (eps=0.10; all z>=3 and MI(planted)>=0.5*max MI: z +128.32, +72.55, +60.76, +64.36, +84.03), power spot-check plant_after eps=0.40 z=+3.10 (eps=0.50 z=+0.12), three random-foot negatives z=-0.20, -0.91, -1.13; gate PASS before the manuscript score. v2-style gate (planted MI >= 0.5 max) because the parent's pre-registered v1 gate was structurally invalid; this replication is independent in code and seed, not blind to the original result."
+script = "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"
+verdict = "holds"
+result = "Replicated: N=2701 (r=2371, s=330), observed MI matches the original to 4 decimals on every channel (hand 0.0082, page 0.1285, before 0.0428, after 0.0088, next_start 0.0173, total S 0.2057 bits); total z=+20.29 (p=0.0005) vs null 0.0807+-0.0062; G tests agree (hand p=2.3e-7, page p=8.4e-28, before p=3.8e-20, after p=0.10, next_start p=0.0022); split-half passes (hand 1 S4 z=+11.00, hands 2+3 S4 z=+17.00)."
+facts = ["I692"]
+scripts = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"]
+files = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_run.txt", "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_results.json"]
+data_in_git = true
 ```
 
 **Verdict: yes (replication of the exploratory v2 result; the test is not blind to the original).**

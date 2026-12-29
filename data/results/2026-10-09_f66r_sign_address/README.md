@@ -1,25 +1,25 @@
 # 2026-10-09 f66r_sign_address
 
 ```toml
-jmeno = "f66r_sign_address"
-datum = 2026-10-09
+name = "f66r_sign_address"
+date = 2026-10-09
 datum_zdroj = "git: commit 856af14e, which added the oldest file"
-rodina = ""
-co = "Is the sign before a line of f66r an address on the wheel of f57v?"
-otazka = "Is the sign before a line of f66r an address on the wheel of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f66r_sign_address.py"
-skripty = ["scripts/archive/analysis/f66r_sign_address.py"]
+family = ""
+what = "Is the sign before a line of f66r an address on the wheel of f57v?"
+question = "Is the sign before a line of f66r an address on the wheel of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f66r_sign_address.py"
+scripts = ["scripts/archive/analysis/f66r_sign_address.py"]
 commit = "856af14e"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_sign_address_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_sign_address_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Is the sign before a line of f66r an address on the wheel of f57v?

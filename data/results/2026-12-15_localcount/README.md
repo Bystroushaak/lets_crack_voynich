@@ -1,23 +1,23 @@
 # I514. Within-page changes in terminal i length, weak nearest-line evidence (exploratory, post hoc after I512–513)
 
 ```toml
-datum = 2026-12-15
-jmeno = "localcount"
-rodina = "astra"
-co = "Within-page variation in ain and aiin"
-otazka = "Does a page have similar adjacent lines or a larger division into two regions?"
-mira = "Neighbor contrast and maximum weighted difference of residual line means"
-nula = "Shuffle whole lines within page, hand and paragraph-start status and repeat every cut search"
-kontrola = "Raw rates, fixed-stem shuffle, step plants and post hoc lag, deletion and AR checks"
-skript = "data/results/2026-12-15_localcount/localcount.py"
-verdikt = "partly"
-vysledek = "The maximum cut passes in hands 2 and 3. Immediate neighbors do not. Smooth correlated probabilities can also produce a large maximum."
-fakta = ["I514"]
-skripty = ["data/results/2026-12-15_localcount/diagnostics.py", "data/results/2026-12-15_localcount/localcount.py"]
+date = 2026-12-15
+name = "localcount"
+family = "astra"
+what = "Within-page variation in ain and aiin"
+question = "Does a page have similar adjacent lines or a larger division into two regions?"
+measure = "Neighbor contrast and maximum weighted difference of residual line means"
+null = "Shuffle whole lines within page, hand and paragraph-start status and repeat every cut search"
+control = "Raw rates, fixed-stem shuffle, step plants and post hoc lag, deletion and AR checks"
+script = "data/results/2026-12-15_localcount/localcount.py"
+verdict = "partly"
+result = "The maximum cut passes in hands 2 and 3. Immediate neighbors do not. Smooth correlated probabilities can also produce a large maximum."
+facts = ["I514"]
+scripts = ["data/results/2026-12-15_localcount/diagnostics.py", "data/results/2026-12-15_localcount/localcount.py"]
 commit = "49d43ba1"
-soubory = ["diagnostics_run.txt", "lags.tsv", "line_cuts.tsv", "localcount_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["diagnostics_run.txt", "lags.tsv", "line_cuts.tsv", "localcount_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Frozen criteria](criteria.md) at a3384f9f cover the first two statistics, raw and stem comparisons, page maxima and step plants. [Later checks](diagnostics.md) at bd9a132c followed the primary results and review. All data come from ZL3b-n P loci using [I512](../2026-12-15_crossending/README.md) n targets. The two forms include prefixed words. Triple i, labels and f57v are excluded. A line step counts the next eligible numbered locus. It can span several lines of writing.

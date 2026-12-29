@@ -1,21 +1,21 @@
 # 2026-11-24 write_order
 
 ```toml
-jmeno = "write_order"
-datum = 2026-11-24
-co = "S9 (heretic K2): the row as the order of writing; the signs of a word go ascending by the row read from a chosen start, where the order returns, one went over to the next copy of the row"
-otazka = "Does a word ascend by the f57v row more than by random orders of 17 signs, when the start of the row is chosen (17 rotations)? Is the f57v row among the best orders? Do the returns fall on a space or on joints of pieces of the wheel (I347, I348)?"
-mira = "A word as its signs of the row (other units left out, a repeated sign left out); A = share of neighbouring pairs that ascend from the start; passes = 1 + returns. A of the best start."
-nula = "4,000 random orders of 17 signs × 17 starts per line; corrected: the best start of the f57v row against the best start of each order (z, p); uncorrected: start `e` against random orders from the place `e`"
-kontrola = "registration box.control beforehand (sha 7eb3211b…, 04:52:48Z), rule z >= 3 for the canon, 16=e; plant: words of ZL A / B, the signs of the row of each word dealt at random into as many passes as the word has under the f57v row, each pass ordered by a SECRET order with a random start: z 3.0 to 4.0, 10 of 10, the ascent finds the secret order in 3 of 4 (the fourth with an equal A); negatives: unplanted text 0 of 10, each word with its own order 0 of 10; passed. A power probe with a plant cut by the returns of the f57v row failed (2 of 10), see changes in the registration"
-skript = "workbench/b0/2026-11-24_znak/write_order.py (common.py); items of the wheel ring_items_order.py"
+name = "write_order"
+date = 2026-11-24
+what = "S9 (heretic K2): the row as the order of writing; the signs of a word go ascending by the row read from a chosen start, where the order returns, one went over to the next copy of the row"
+question = "Does a word ascend by the f57v row more than by random orders of 17 signs, when the start of the row is chosen (17 rotations)? Is the f57v row among the best orders? Do the returns fall on a space or on joints of pieces of the wheel (I347, I348)?"
+measure = "A word as its signs of the row (other units left out, a repeated sign left out); A = share of neighbouring pairs that ascend from the start; passes = 1 + returns. A of the best start."
+null = "4,000 random orders of 17 signs × 17 starts per line; corrected: the best start of the f57v row against the best start of each order (z, p); uncorrected: start `e` against random orders from the place `e`"
+control = "registration box.control beforehand (sha 7eb3211b…, 04:52:48Z), rule z >= 3 for the canon, 16=e; plant: words of ZL A / B, the signs of the row of each word dealt at random into as many passes as the word has under the f57v row, each pass ordered by a SECRET order with a random start: z 3.0 to 4.0, 10 of 10, the ascent finds the secret order in 3 of 4 (the fourth with an equal A); negatives: unplanted text 0 of 10, each word with its own order 0 of 10; passed. A power probe with a plant cut by the returns of the f57v row failed (2 of 10), see changes in the registration"
+script = "workbench/b0/2026-11-24_znak/write_order.py (common.py); items of the wheel ring_items_order.py"
 commit = "see git log"
-verdikt = "weak: after the correction for the selection of the start from 1.2 to 1.7 (p 0.013 to 0.12), power at half the effect 0.03 to 0.14; the row of f57v is not among the best orders (the climb finds 0.74 to 0.87 against 0.73 to 0.76); the start `e` is always the best for the row of f57v"
-vysledek = "canon, 16=e: A from `e` his pages / A / B 0.740 / 0.726 / 0.755, null of the best start 0.628 / 0.639 / 0.641, z 1.60 / 1.66 / 1.34, p corrected 0.041 / 0.013 / 0.065, uncorrected from `e` 0.017 / 0.0017 / 0.0067; passes per word 1.49 / 1.43 / 1.46; return at a joint of pieces of the wheel 0.71 / 0.69 / 0.56 against the ascent 0.25 / 0.23 / 0.27 (random orders difference 0.23 / 0.24 / 0.15, z 2.0 / 1.7 / 1.1); items of rings 1, 3, 4 alone: 0.680 against 0.588 ± 0.051 (153 of 4,000)"
-fakta = ["I381"]
-soubory = ["write_order_run.txt", "ring_items_order_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
+verdict = "weak: after the correction for the selection of the start from 1.2 to 1.7 (p 0.013 to 0.12), power at half the effect 0.03 to 0.14; the row of f57v is not among the best orders (the climb finds 0.74 to 0.87 against 0.73 to 0.76); the start `e` is always the best for the row of f57v"
+result = "canon, 16=e: A from `e` his pages / A / B 0.740 / 0.726 / 0.755, null of the best start 0.628 / 0.639 / 0.641, z 1.60 / 1.66 / 1.34, p corrected 0.041 / 0.013 / 0.065, uncorrected from `e` 0.017 / 0.0017 / 0.0067; passes per word 1.49 / 1.43 / 1.46; return at a joint of pieces of the wheel 0.71 / 0.69 / 0.56 against the ascent 0.25 / 0.23 / 0.27 (random orders difference 0.23 / 0.24 / 0.15, z 2.0 / 1.7 / 1.1); items of rings 1, 3, 4 alone: 0.680 against 0.588 ± 0.051 (153 of 4,000)"
+facts = ["I381"]
+files = ["write_order_run.txt", "ring_items_order_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
 ```
 
 **Question.** The wheel agent (`odstup.md`, S9) at his instruction on 24 Nov 2026: "don't go in just one direction, make sure they all get tried". The heretic's hypothesis after looking: ascending pairs 0.812 (14 of 3,000 random orders), passes 1.61, a start chosen from 11 rotations, after correction p ~0.05 to 0.08. The b0 probe from 20 Nov (`workbench/b0/2026-11-20_row_sweeps/` in the branch `b0`, start `o`): 6 to 10 % of random orders as good.

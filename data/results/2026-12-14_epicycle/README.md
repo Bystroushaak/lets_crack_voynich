@@ -1,23 +1,23 @@
 # A moving pointer for the four copies on f57v
 
 ```toml
-jmeno = "epicycle"
-datum = 2026-12-14
-rodina = "astra"
-co = "Nearest copy of a letter on ring 2, with a moving pointer"
-otazka = "Does a clock predict which copy to take, or where a bench gallows occurs?"
-mira = "Exact attainable intervals, supported starts, paired changes after swapping blocks and recoverable empty moves."
-nula = "Reordered speeds, independently turned inner rings, moved markers and interchanged blocks."
-kontrola = "Known clocks on Latin, empty moves on Latin, direct enumeration and a second implementation of the wheel."
-skript = "data/results/2026-12-14_epicycle/orbit_select.py"
-skripty = ["data/results/2026-12-14_epicycle/band.cpp", "data/results/2026-12-14_epicycle/band_data.py", "data/results/2026-12-14_epicycle/band_report.py", "data/results/2026-12-14_epicycle/gap.cpp", "data/results/2026-12-14_epicycle/gap_data.py", "data/results/2026-12-14_epicycle/gap_report.py", "data/results/2026-12-14_epicycle/graph.hpp", "data/results/2026-12-14_epicycle/orbit.cpp", "data/results/2026-12-14_epicycle/orbit_data.py", "data/results/2026-12-14_epicycle/orbit_grid.py", "data/results/2026-12-14_epicycle/orbit_select.py", "data/results/2026-12-14_epicycle/orbit_span.py", "data/results/2026-12-14_epicycle/rigid.cpp", "data/results/2026-12-14_epicycle/rigid_data.py", "data/results/2026-12-14_epicycle/rigid_report.py", "data/results/2026-12-14_epicycle/swap.py", "data/results/2026-12-14_epicycle/ties.py", "data/results/2026-12-14_epicycle/verify.cpp", "data/results/2026-12-14_epicycle/verify.py", "data/results/2026-12-14_epicycle/wheel.hpp"]
+name = "epicycle"
+date = 2026-12-14
+family = "astra"
+what = "Nearest copy of a letter on ring 2, with a moving pointer"
+question = "Does a clock predict which copy to take, or where a bench gallows occurs?"
+measure = "Exact attainable intervals, supported starts, paired changes after swapping blocks and recoverable empty moves."
+null = "Reordered speeds, independently turned inner rings, moved markers and interchanged blocks."
+control = "Known clocks on Latin, empty moves on Latin, direct enumeration and a second implementation of the wheel."
+script = "data/results/2026-12-14_epicycle/orbit_select.py"
+scripts = ["data/results/2026-12-14_epicycle/band.cpp", "data/results/2026-12-14_epicycle/band_data.py", "data/results/2026-12-14_epicycle/band_report.py", "data/results/2026-12-14_epicycle/gap.cpp", "data/results/2026-12-14_epicycle/gap_data.py", "data/results/2026-12-14_epicycle/gap_report.py", "data/results/2026-12-14_epicycle/graph.hpp", "data/results/2026-12-14_epicycle/orbit.cpp", "data/results/2026-12-14_epicycle/orbit_data.py", "data/results/2026-12-14_epicycle/orbit_grid.py", "data/results/2026-12-14_epicycle/orbit_select.py", "data/results/2026-12-14_epicycle/orbit_span.py", "data/results/2026-12-14_epicycle/rigid.cpp", "data/results/2026-12-14_epicycle/rigid_data.py", "data/results/2026-12-14_epicycle/rigid_report.py", "data/results/2026-12-14_epicycle/swap.py", "data/results/2026-12-14_epicycle/ties.py", "data/results/2026-12-14_epicycle/verify.cpp", "data/results/2026-12-14_epicycle/verify.py", "data/results/2026-12-14_epicycle/wheel.hpp"]
 commit = "e2a719d1"
-verdikt = "no"
-vysledek = "53 of 54 recurrent types pass a fixed speed, tied by 19 of 39 turned wheels. A marked empty move and omission each admit 125 of 254 types."
-fakta = ["I463", "I464", "I465"]
-soubory = ["band_data_run.txt", "band_report_run.txt", "gap_data_run.txt", "gap_report_run.txt", "orbit_data_run.txt", "orbit_select_run.txt", "orbit_span_run.txt", "rigid_data_run.txt", "rigid_report_run.txt", "swap_run.txt", "ties_run.txt", "verify_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "53 of 54 recurrent types pass a fixed speed, tied by 19 of 39 turned wheels. A marked empty move and omission each admit 125 of 254 types."
+facts = ["I463", "I464", "I465"]
+files = ["band_data_run.txt", "band_report_run.txt", "gap_data_run.txt", "gap_report_run.txt", "orbit_data_run.txt", "orbit_select_run.txt", "orbit_span_run.txt", "rigid_data_run.txt", "rigid_report_run.txt", "swap_run.txt", "ties_run.txt", "verify_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** Two fixed speeds at offset 32 admit the same 53 recurrent types. A model chosen on these types also reads many rare strings. The decisive comparison is whether it prefers the *order* of the original text to that of a disturbed text more strongly than other wheels do. On fresh fragments the advantage is ordinary. There is no recovered plaintext.

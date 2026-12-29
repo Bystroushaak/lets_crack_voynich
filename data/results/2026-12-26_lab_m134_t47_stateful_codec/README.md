@@ -1,22 +1,22 @@
 # M134 (`task-47`): 100 %-RT stateful grammatical codecs under the 11 walls of B (corrected by Zipf codecs)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m134_t47_stateful_codec"
-rodina = "astrolab_lab"
-co = "Constructive survival map of 100 %-RT stateful grammatical codecs (10 codecs, 100 % RT assert on all) against the 11 hard walls of Currier B, corrected by Zipf codecs."
-otazka = "How many bits per word can be hidden 100 % reversibly in Currier B without breaking the 11 walls (b/w, inMI, E->P, asymmetry, TTR, AdjR, s1, K3, STEP4, Ruler)?"
-mira = "A survival map from 0 to 9.04 bits/word against the 11 hard walls of B: b/w, inMI, E->P, asym, TTR, AdjR, s1 (SVD), K3, STEP4 and Ruler EVEN; H(W) = 9.82 b/w, H(W | 9-state seam) = 8.78 b/w."
-nula = "REAL_B_ZL / IT as the reference row and the zero-bit grammar K0_GRAMMAR_0PT."
-kontrola = "100 % RT assert on all 10 codecs (24 s run)."
-skript = "data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"
-verdikt = "partly"
-vysledek = "A ceiling of 3-4 b/w does NOT exist: a 100 %-RT stateful codec that respects P(w | seam) (ZIPF_HUFF_STATE) carries 8.99 b/w (~2.3 letters of Latin per word) and passes all 11 walls of B (b/w 8.65, inMI 941, asym 10.8x, TTR 0.52, AdjR 1.03, s1 0.47, STEP4 0/2, Ruler 10.81 vs K0 10.88); without the state ZIPF_HUFF_STAT breaks at K3 = 9.94, STEP4 = 8/33."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m134_t47_stateful_codec/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m134_t47_stateful_codec"
+family = "astrolab_lab"
+what = "Constructive survival map of 100 %-RT stateful grammatical codecs (10 codecs, 100 % RT assert on all) against the 11 hard walls of Currier B, corrected by Zipf codecs."
+question = "How many bits per word can be hidden 100 % reversibly in Currier B without breaking the 11 walls (b/w, inMI, E->P, asymmetry, TTR, AdjR, s1, K3, STEP4, Ruler)?"
+measure = "A survival map from 0 to 9.04 bits/word against the 11 hard walls of B: b/w, inMI, E->P, asym, TTR, AdjR, s1 (SVD), K3, STEP4 and Ruler EVEN; H(W) = 9.82 b/w, H(W | 9-state seam) = 8.78 b/w."
+null = "REAL_B_ZL / IT as the reference row and the zero-bit grammar K0_GRAMMAR_0PT."
+control = "100 % RT assert on all 10 codecs (24 s run)."
+script = "data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"
+verdict = "partly"
+result = "A ceiling of 3-4 b/w does NOT exist: a 100 %-RT stateful codec that respects P(w | seam) (ZIPF_HUFF_STATE) carries 8.99 b/w (~2.3 letters of Latin per word) and passes all 11 walls of B (b/w 8.65, inMI 941, asym 10.8x, TTR 0.52, AdjR 1.03, s1 0.47, STEP4 0/2, Ruler 10.81 vs K0 10.88); without the state ZIPF_HUFF_STAT breaks at K3 = 9.94, STEP4 = 8/33."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m134_t47_stateful_codec/machine.py"]
+files = ["data/results/2026-12-26_lab_m134_t47_stateful_codec/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m134_t47_stateful_codec), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,21 +1,21 @@
 # 2026-11-03 short_programs_w1
 
 ```toml
-jmeno = "short_programs_w1"
-datum = 2026-11-03
-co = "Wave 1 of the cracker of short programs on f58r (203 jobs, 11,498 programs of 1 to 3 steps: whole items and the sign under the thread in one quadrant and `any`, one quadrant per paragraph, paths +1 / −1 / +2 per letter, word, line, driven paths, fixed cuts by the thread and windows); floor with the Latin text of the best over the words of f58r and the words in `q-`."
-otazka = "Is there among the short programs of wave 1 one whose reading of f58r is legible text?"
-mira = "Floor (short_programs_floor.py): order by V (bits of the best path of the page), gain_order and gain_words as z over the median / MAD of the family; candidate = both gains > 0, gain per letter over pieces and atoms, >= 50 letters, z >= 3 in both. Legibility of the Latin text of paragraph 1 by eye."
-nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
-kontrola = "Practical test of the cracker (I260, fixed cuts I263): the planted program is first on the screen in 15 of 15 state plants, legible only where the text allows (fixed quadrant favourable 5/5, valid 2/5, paths 6/15, fixed cuts 10/12); with scribe errors 0 of 30 (I261). Floor with --gate."
-skript = "scripts/bruteforcers/short_programs/short_programs.py"
+name = "short_programs_w1"
+date = 2026-11-03
+what = "Wave 1 of the cracker of short programs on f58r (203 jobs, 11,498 programs of 1 to 3 steps: whole items and the sign under the thread in one quadrant and `any`, one quadrant per paragraph, paths +1 / −1 / +2 per letter, word, line, driven paths, fixed cuts by the thread and windows); floor with the Latin text of the best over the words of f58r and the words in `q-`."
+question = "Is there among the short programs of wave 1 one whose reading of f58r is legible text?"
+measure = "Floor (short_programs_floor.py): order by V (bits of the best path of the page), gain_order and gain_words as z over the median / MAD of the family; candidate = both gains > 0, gain per letter over pieces and atoms, >= 50 letters, z >= 3 in both. Legibility of the Latin text of paragraph 1 by eye."
+null = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+control = "Practical test of the cracker (I260, fixed cuts I263): the planted program is first on the screen in 15 of 15 state plants, legible only where the text allows (fixed quadrant favourable 5/5, valid 2/5, paths 6/15, fixed cuts 10/12); with scribe errors 0 of 30 (I261). Floor with --gate."
+script = "scripts/bruteforcers/short_programs/short_programs.py"
 commit = "ce957b66"
-verdikt = "weak"
-vysledek = "Nothing legible on f58r: of 11,498 programs the floor read 5,637, 353 below 50 letters, 5,508 dropped by the filter; three candidates by the numbers (`q4+thread4+sign`, `q1+below+bench2+sign`, `para+find4+thread1+bench2+sign`) and the best by V (`place.driven+below+opposite+bench2+sign`) read Latin nonsense (`latu ametu set`, `dena erina tin`, `ndat dical ica`, `biti odati cet`). The words in `q-` (28 on the page) are not read by the best programs (59 of 60 listed none); in the wave at least one is read by 345 programs of 5,637, mostly by a step to ring 1 (297) and all by the same place of the row (277). \"Nothing\" is weak, not no: one page, 1 to 3 steps, no e/i step, fixed cuts only by the thread and windows, setting per paragraph."
-fakta = ["I268"]
-soubory = ["floor_w1_run.txt", "floor_w1_gate_run.txt", "candidates_run.txt", "qo_checkpoints_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 3 Nov 2026)"
+verdict = "weak"
+result = "Nothing legible on f58r: of 11,498 programs the floor read 5,637, 353 below 50 letters, 5,508 dropped by the filter; three candidates by the numbers (`q4+thread4+sign`, `q1+below+bench2+sign`, `para+find4+thread1+bench2+sign`) and the best by V (`place.driven+below+opposite+bench2+sign`) read Latin nonsense (`latu ametu set`, `dena erina tin`, `ndat dical ica`, `biti odati cet`). The words in `q-` (28 on the page) are not read by the best programs (59 of 60 listed none); in the wave at least one is read by 345 programs of 5,637, mostly by a step to ring 1 (297) and all by the same place of the row (277). \"Nothing\" is weak, not no: one page, 1 to 3 steps, no e/i step, fixed cuts only by the thread and windows, setting per paragraph."
+facts = ["I268"]
+files = ["floor_w1_run.txt", "floor_w1_gate_run.txt", "candidates_run.txt", "qo_checkpoints_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 3 Nov 2026)"
 ```
 
 **What ran.** Wave 1 per `../2026-11-03_short_programs_walks/README.md`, section "Wave 1": f58r in his reading, P-A, gap `letter`, nonsense filter, wheel setting per paragraph; code `ce957b66` (registration `d38092bb…`, all 203 checkpoints have it). Floor from `data/`: `short_programs_floor.py 'checkpoints/short_programs_w1*.json' --dropped-names --families` (`floor_w1_run.txt`, 97 readings: 50 best by V, 10 by gain_words, 3 candidates and the best of each of the 34 families including `any`) and with `--gate --top 60 --read 8` (`floor_w1_gate_run.txt`, 8 best and 3 candidates, verdict of the floor: "undecided, 3 candidates"); again on 4 Nov with floor code `63d590e4`. `candidates_run.txt` = lines and readings of the three candidates.

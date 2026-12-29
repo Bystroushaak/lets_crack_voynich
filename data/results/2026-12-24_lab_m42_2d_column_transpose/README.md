@@ -1,22 +1,22 @@
 # M42: Direction (b) from M38 - 2D column/diagonal transposition and in-line stride `S = 2..8`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m42_2d_column_transpose"
-rodina = "astrolab_lab"
-co = "Reversible 2D column, diagonal and stride transposition wheel machine over all 485 ragged paragraphs of Currier B, tested for column or diagonal alignment between adjacent lines and for an in-line stride S = 2..8."
-otazka = "Is the paragraph read or written by columns or diagonals across neighbouring lines, or with an in-line stride S = 2..8, so that E_t -> M_{t+S} or the vertical E -> M and E -> P show a signal?"
-mira = "Excess mutual information in mbit of E->M, M->M and E->P between vertically adjacent words (r, c) -> (r+1, c+dc) for dc in {0, +1, -1, rel}, and of E_t -> M_{t+S} for S = 2..8."
-nula = "100x within-paragraph line-order shuffle on interior columns 1 <= c < L-1 for the vertical tests, and 80x within-folio shuffle for the stride."
-kontrola = "Calibration on folded17 Latin plants passed: PLANT_2D_COL gives E->M +183.1 mbit (0/100) at dc=0, PLANT_2D_DIAG +175.9 mbit (0/100) at dc=+1 and PLANT_2D_STRIDE_4 +188.6 mbit (0/80) at S=4."
-skript = "data/results/2026-12-24_lab_m42_2d_column_transpose/machine.py"
-verdikt = "no"
-vysledek = "On Currier B ZL and IT, E->M is -1.9 to +0.9 mbit (p = 24 to 97/100) and E->P -3.2 to 0.0 mbit (p = 43 to 96/100) for all dc, and the stride shows no peak for S = 3..8 (-1.1 to +3.9 mbit against +188.6 mbit for the S=4 plant)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m42_2d_column_transpose/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m42_2d_column_transpose/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m42_2d_column_transpose"
+family = "astrolab_lab"
+what = "Reversible 2D column, diagonal and stride transposition wheel machine over all 485 ragged paragraphs of Currier B, tested for column or diagonal alignment between adjacent lines and for an in-line stride S = 2..8."
+question = "Is the paragraph read or written by columns or diagonals across neighbouring lines, or with an in-line stride S = 2..8, so that E_t -> M_{t+S} or the vertical E -> M and E -> P show a signal?"
+measure = "Excess mutual information in mbit of E->M, M->M and E->P between vertically adjacent words (r, c) -> (r+1, c+dc) for dc in {0, +1, -1, rel}, and of E_t -> M_{t+S} for S = 2..8."
+null = "100x within-paragraph line-order shuffle on interior columns 1 <= c < L-1 for the vertical tests, and 80x within-folio shuffle for the stride."
+control = "Calibration on folded17 Latin plants passed: PLANT_2D_COL gives E->M +183.1 mbit (0/100) at dc=0, PLANT_2D_DIAG +175.9 mbit (0/100) at dc=+1 and PLANT_2D_STRIDE_4 +188.6 mbit (0/80) at S=4."
+script = "data/results/2026-12-24_lab_m42_2d_column_transpose/machine.py"
+verdict = "no"
+result = "On Currier B ZL and IT, E->M is -1.9 to +0.9 mbit (p = 24 to 97/100) and E->P -3.2 to 0.0 mbit (p = 43 to 96/100) for all dc, and the stride shows no peak for S = 3..8 (-1.1 to +3.9 mbit against +188.6 mbit for the S=4 plant)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m42_2d_column_transpose/machine.py"]
+files = ["data/results/2026-12-24_lab_m42_2d_column_transpose/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m42_2d_column_transpose, lab code M42), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

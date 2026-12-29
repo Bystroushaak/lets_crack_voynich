@@ -1,11 +1,11 @@
 # 2026-11-06 todo_uklid
 
 ```toml
-jmeno = "todo_uklid"
-datum = 2026-11-06
-co = "Cleanup of `docs/todo/todo.toml` at the instruction of RemoteFox on 6 Nov: finished ones deleted, obsolete ones and those contradicting what is fixed, a plan of the practical use of the wheel added."
-vysledek = "Of 139 items 107 deleted (19 with `remotefox = true`), 29 kept, 3 of his returned rewritten, 11 added; 43 items in five sections."
-data_v_gitu = true
+name = "todo_uklid"
+date = 2026-11-06
+what = "Cleanup of `docs/todo/todo.toml` at the instruction of RemoteFox on 6 Nov: finished ones deleted, obsolete ones and those contradicting what is fixed, a plan of the practical use of the wheel added."
+result = "Of 139 items 107 deleted (19 with `remotefox = true`), 29 kept, 3 of his returned rewritten, 11 added; 43 items in five sections."
+data_in_git = true
 ```
 
 RemoteFox 6 Nov: "various todo.toml if there is crap in there, then really make sure there won't be, a lot of things there will be weeks old, irrelevant … things that are to be done won't be there again".

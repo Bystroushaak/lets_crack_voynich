@@ -1,23 +1,23 @@
 # Which pointer choices can the words force? (I595)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_constraints"
-rodina = "astra"
-co = "Recover forced initial contacts from adjacent words before applying a rule at the gap."
-otazka = "Can identical histories require different choices for input 10? Can other words recover the two I594 triggers?"
-mira = "Forced paths, conflicting histories, minimum misses and distinct supporting word types."
-nula = "Best possible assignment per left trace, with optional continuous motion and increasing access to future inputs."
-kontrola = "Second transcription, first gaps, independent reader, third-word context and removal of target families."
-skript = "data/results/2026-12-18_pointer_constraints/constraints.py"
-verdikt = "open"
-vysledek = "Five agreed first-gap conflicts disappear with five continuous moves. After removing both target families, 13 ZL words across five types require P3 for 10 12 9. None forces the dy decision."
-fakta = ["I595"]
+date = "2026-12-18"
+name = "pointer_constraints"
+family = "astra"
+what = "Recover forced initial contacts from adjacent words before applying a rule at the gap."
+question = "Can identical histories require different choices for input 10? Can other words recover the two I594 triggers?"
+measure = "Forced paths, conflicting histories, minimum misses and distinct supporting word types."
+null = "Best possible assignment per left trace, with optional continuous motion and increasing access to future inputs."
+control = "Second transcription, first gaps, independent reader, third-word context and removal of target families."
+script = "data/results/2026-12-18_pointer_constraints/constraints.py"
+verdict = "open"
+result = "Five agreed first-gap conflicts disappear with five continuous moves. After removing both target families, 13 ZL words across five types require P3 for 10 12 9. None forces the dy decision."
+facts = ["I595"]
 commit = "43eb2fd2"
-skripty = ["data/results/2026-12-18_pointer_constraints/constraints.py", "data/results/2026-12-18_pointer_constraints/contact_gaps.py", "data/results/2026-12-18_pointer_constraints/families.py", "data/results/2026-12-18_pointer_constraints/verify_contacts.py"]
-soubory = ["chdy.tsv", "conflicts.tsv", "counts.tsv", "families.tsv", "first.tsv", "gaps.tsv", "gaps_plan.md", "plan.md", "predict.tsv", "reproduce.sh", "sites.tsv", "skips.tsv", "witnesses.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_constraints/constraints.py", "data/results/2026-12-18_pointer_constraints/contact_gaps.py", "data/results/2026-12-18_pointer_constraints/families.py", "data/results/2026-12-18_pointer_constraints/verify_contacts.py"]
+files = ["chdy.tsv", "conflicts.tsv", "counts.tsv", "families.tsv", "first.tsv", "gaps.tsv", "gaps_plan.md", "plan.md", "predict.tsv", "reproduce.sh", "sites.tsv", "skips.tsv", "witnesses.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Previous machine](../2026-12-18_pointer_bench_entry/README.md) ·

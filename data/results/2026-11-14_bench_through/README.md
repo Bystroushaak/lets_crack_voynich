@@ -1,21 +1,21 @@
 # 2026-11-14 bench_through
 
 ```toml
-jmeno = "bench_through"
-datum = 2026-11-14
-co = "A bench gallows read through: a word with a bench is one member of the row of ways, written entirely from the wheel (the bench as a bare gallows, as `e` + sign, as `e` + sign + `e`), the wheel is not set anew at it. The solver without a program of 10 Nov (`box.wheel.ways`, wheel `12|3|4`, wiring 1,2,2,0, up to three pieces at one position, at most one disc turns between neighbouring words)."
-otazka = "Does the row of ways break more on words with a bench than elsewhere (a bench as a place where the setting changes)? And does the wheel take the gallows from a bench from elsewhere than a bare gallows (a bench as a switch of source)?"
-mira = "Neighbouring pairs of words that can both be written, by kind (one has a bench; otherwise one has a bare gallows; otherwise the others): the share of pairs between which the row breaks. For words with a way that remained: the ring that gives the piece with the gallows (a word weighs one, divided among the ways), and the share where that piece is a single sign of the row."
-nula = "The words of each page dealt anew along its places (20 dealings), the same code; for the origin of the gallows the measure is words with a bare gallows."
-kontrola = "none; planted text no"
-skript = "scripts/analysis/kolo/line_ways.py through"
+name = "bench_through"
+date = 2026-11-14
+what = "A bench gallows read through: a word with a bench is one member of the row of ways, written entirely from the wheel (the bench as a bare gallows, as `e` + sign, as `e` + sign + `e`), the wheel is not set anew at it. The solver without a program of 10 Nov (`box.wheel.ways`, wheel `12|3|4`, wiring 1,2,2,0, up to three pieces at one position, at most one disc turns between neighbouring words)."
+question = "Does the row of ways break more on words with a bench than elsewhere (a bench as a place where the setting changes)? And does the wheel take the gallows from a bench from elsewhere than a bare gallows (a bench as a switch of source)?"
+measure = "Neighbouring pairs of words that can both be written, by kind (one has a bench; otherwise one has a bare gallows; otherwise the others): the share of pairs between which the row breaks. For words with a way that remained: the ring that gives the piece with the gallows (a word weighs one, divided among the ways), and the share where that piece is a single sign of the row."
+null = "The words of each page dealt anew along its places (20 dealings), the same code; for the origin of the gallows the measure is words with a bare gallows."
+control = "none; planted text no"
+script = "scripts/analysis/kolo/line_ways.py through"
 commit = "see git log"
-verdikt = "weak no for both queries in this form of the solver; without planted text, 53 benches"
-vysledek = "A bench as a bare sign: 32 words with a bench of 53 can be written; the row breaks for 9 of 46 pairs with a bench (0.196), dealt pages 0.233 (0.132 to 0.342); pairs with a bare gallows 70 of 332 (0.211), dealt 0.219; others 10 of 220 (0.045), dealt 0.094 (0.052 to 0.129). The piece with the gallows as a single sign of the row: bench 0.241 (32 words), bare sign 0.148 (333 words)."
-fakta = ["I333"]
-soubory = ["through_four_pages_run.txt", "steps_four_pages_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 14 Nov 2026)"
+verdict = "weak no for both queries in this form of the solver; without planted text, 53 benches"
+result = "A bench as a bare sign: 32 words with a bench of 53 can be written; the row breaks for 9 of 46 pairs with a bench (0.196), dealt pages 0.233 (0.132 to 0.342); pairs with a bare gallows 70 of 332 (0.211), dealt 0.219; others 10 of 220 (0.045), dealt 0.094 (0.052 to 0.129). The piece with the gallows as a single sign of the row: bench 0.241 (32 words), bare sign 0.148 (333 words)."
+facts = ["I333"]
+files = ["through_four_pages_run.txt", "steps_four_pages_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 14 Nov 2026)"
 ```
 
 ## Why

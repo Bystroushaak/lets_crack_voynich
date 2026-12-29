@@ -1,25 +1,25 @@
 # 2026-10-26 i_state_mark_k1
 
 ```toml
-jmeno = "i_state_mark_k1"
-datum = 2026-10-26
+name = "i_state_mark_k1"
+date = 2026-10-26
 datum_zdroj = "git: commit 863bcd56, which added the oldest file"
-rodina = ""
-co = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
-otazka = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
-mira = "e_state_mark.measure: plug-in I(number of i; page | word without the number of i) in bits, only keys with >= 2 values and >= 2 pages in the hand. (a) the verdict A. (b) the cross-word correlation of the page on the same tokens (I202 / I218): the verdict B. (d) e_state_mark.neighbours: Pearson r of the shifts from the key's mean between a word of the family and the NEXT word of the family in the same line (the words of the family next to each other are too few: 94 / 140 / 255 inner pairs), words first or last in the line left out; the verdict D."
-nula = "(a), (b) pages permuted among the tokens of every key in the hand; (d) the values permuted inside every cell key x page x first line of a paragraph. NULL_DRAWS draws (e_state_mark)."
-kontrola = "box.control, free flow, e_state_mark.controls on the manuscript itself: values dealt inside every key, then \"page 0.2\" / \"page 0.4\" (every page prefers a number of i, taken where the key has it and it is not its dominant one), \"skeleton 0.4\" (every word without the number of i prefers one: bound to the word, no page) and \"0 dealt\" as negatives; (d) \"line 0.8\" positive (\"line 0.4\" printed, not a check: under resolution in a calibration before the run), \"page 0.4\", \"skeleton 0.4\", \"0 dealt\" negative; 4 % scribal slips. REPLICATES per hand. What is merged nothing beyond the key: the rest of the word as written (e material, benches, sh as they stand); i runs of 4 (one in hand 2) kept as 4."
-skript = "scripts/analysis/stranka/i_state_mark.py"
-skripty = ["scripts/analysis/stranka/i_state_mark.py"]
+family = ""
+what = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
+question = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
+measure = "e_state_mark.measure: plug-in I(number of i; page | word without the number of i) in bits, only keys with >= 2 values and >= 2 pages in the hand. (a) the verdict A. (b) the cross-word correlation of the page on the same tokens (I202 / I218): the verdict B. (d) e_state_mark.neighbours: Pearson r of the shifts from the key's mean between a word of the family and the NEXT word of the family in the same line (the words of the family next to each other are too few: 94 / 140 / 255 inner pairs), words first or last in the line left out; the verdict D."
+null = "(a), (b) pages permuted among the tokens of every key in the hand; (d) the values permuted inside every cell key x page x first line of a paragraph. NULL_DRAWS draws (e_state_mark)."
+control = "box.control, free flow, e_state_mark.controls on the manuscript itself: values dealt inside every key, then \"page 0.2\" / \"page 0.4\" (every page prefers a number of i, taken where the key has it and it is not its dominant one), \"skeleton 0.4\" (every word without the number of i prefers one: bound to the word, no page) and \"0 dealt\" as negatives; (d) \"line 0.8\" positive (\"line 0.4\" printed, not a check: under resolution in a calibration before the run), \"page 0.4\", \"skeleton 0.4\", \"0 dealt\" negative; 4 % scribal slips. REPLICATES per hand. What is merged nothing beyond the key: the rest of the word as written (e material, benches, sh as they stand); i runs of 4 (one in hand 2) kept as 4."
+script = "scripts/analysis/stranka/i_state_mark.py"
+scripts = ["scripts/analysis/stranka/i_state_mark.py"]
 commit = "863bcd56"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["i_state_mark_k1_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["i_state_mark_k1_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Is the number of i in the a family (ain / aiin / aiiin) a property of the page?

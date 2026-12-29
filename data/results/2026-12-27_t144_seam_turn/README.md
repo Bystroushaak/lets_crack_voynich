@@ -1,22 +1,22 @@
 # T144 under a turn: no turn of ring 3 against ring 1 makes the marks of rings 1 and 3 explain more seam groups than a dealt wheel (plant recovered 5/5)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "t144_seam_turn"
-rodina = ""
-co = "For all 68 turns of ring 3 against ring 1, 20 mark groups of rings 1 and 3 get a partner word on the other ring by a thread through the middle of the last mark; counted how many fit the seam rule I90 and the frame rule I68."
-otazka = "Does some turn of ring 3 against ring 1 unite the mark groups of rings 1 and 3 with the seam (and frame) rule of the text better than the drawn wheel and a wheel with the same items dealt? (TODO T144, first geometry without language.)"
-mira = "hits(k) = number of the 20 groups whose cross-ring partner under turn k is a word with seam_table.fit >= 0.5 (same code as I90); max over the 68 turns (1360 aligned pairs), drawn k=0, mean fit, frame hits, quadrant counts, sum over turns."
-nula = "5,000 deals each: N_words (word texts dealt among word slots within each ring, marks stay) and N_all (all item texts dealt among all slots within each ring); each null takes the maximum over 68 turns; p = (1 + count >= observed)/(draws + 1)."
-kontrola = "Mechanical plant at 5 planted turns (5, 17, 29, 34, 51): fitting wheel words placed at the partner slots; gate requires the scan to name the planted turn as the unique best and hits above the 95th percentile of N_words null maxima. Passed 5/5 (p 0.0002 to 0.0276)."
-skript = "data/results/2026-12-27_t144_seam_turn/t144_seam_turn.py"
-verdikt = "no"
-vysledek = "Best turn k=22 has 7 of 20 groups seam-explained against a N_words null max mean 6.78 (p 0.609) and N_all mean 5.97 (p 0.270); drawn k=0 has 2 (p 0.786 / 0.752); frame fits 0 at k=0 and at most 1 at any turn, 2 of 1360 pairs in total; a turn does not unite the groups beyond a dealt wheel (plant 5/5)."
-fakta = []
-skripty = ["data/results/2026-12-27_t144_seam_turn/t144_seam_turn.py"]
-soubory = ["data/results/2026-12-27_t144_seam_turn/t144_seam_turn_run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "t144_seam_turn"
+family = ""
+what = "For all 68 turns of ring 3 against ring 1, 20 mark groups of rings 1 and 3 get a partner word on the other ring by a thread through the middle of the last mark; counted how many fit the seam rule I90 and the frame rule I68."
+question = "Does some turn of ring 3 against ring 1 unite the mark groups of rings 1 and 3 with the seam (and frame) rule of the text better than the drawn wheel and a wheel with the same items dealt? (TODO T144, first geometry without language.)"
+measure = "hits(k) = number of the 20 groups whose cross-ring partner under turn k is a word with seam_table.fit >= 0.5 (same code as I90); max over the 68 turns (1360 aligned pairs), drawn k=0, mean fit, frame hits, quadrant counts, sum over turns."
+null = "5,000 deals each: N_words (word texts dealt among word slots within each ring, marks stay) and N_all (all item texts dealt among all slots within each ring); each null takes the maximum over 68 turns; p = (1 + count >= observed)/(draws + 1)."
+control = "Mechanical plant at 5 planted turns (5, 17, 29, 34, 51): fitting wheel words placed at the partner slots; gate requires the scan to name the planted turn as the unique best and hits above the 95th percentile of N_words null maxima. Passed 5/5 (p 0.0002 to 0.0276)."
+script = "data/results/2026-12-27_t144_seam_turn/t144_seam_turn.py"
+verdict = "no"
+result = "Best turn k=22 has 7 of 20 groups seam-explained against a N_words null max mean 6.78 (p 0.609) and N_all mean 5.97 (p 0.270); drawn k=0 has 2 (p 0.786 / 0.752); frame fits 0 at k=0 and at most 1 at any turn, 2 of 1360 pairs in total; a turn does not unite the groups beyond a dealt wheel (plant 5/5)."
+facts = []
+scripts = ["data/results/2026-12-27_t144_seam_turn/t144_seam_turn.py"]
+files = ["data/results/2026-12-27_t144_seam_turn/t144_seam_turn_run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 **Where the question comes from.** TODO T144, "Wheel plan 3: frame and seam under a turn" (P0, status "not started"): a word is dressed on the wheel by two groups of marks (`o d` + `okeeod`, `l o` + `lkeeol`, I68); a group of marks reads as a seam rule in 12 of 14 groups (I90, I145); pairs of marks clockwise are seam pairs in 5 of 9 (I193). T144 asks for the first geometry without language: for every turn of ring 3 against ring 1 (68 places) count how many groups the frame and the seam explain, against a shuffled wheel and drawn turns, and with a plant. No code or result folder for T144 existed at commit `a90339c6`.

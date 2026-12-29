@@ -1,21 +1,21 @@
 # 2026-11-16 seam thread
 
 ```toml
-jmeno = "seam_thread"
-datum = 2026-11-16
-co = "One thread for the seam and for the start of a word: the thread stands on the boundary of two neighbouring items of ring 4 (`X|Y`), the previous word ends in X and the next word begins with two or three signs that ring 3 has from the same thread onward. For each turn of ring 3 against ring 4 (by 1°) it is counted how many seams of the text it writes this way."
-otazka = "At which mutual turn of rings 3 and 4 does one thread give a seam on ring 4 and the start of the next word on ring 3?"
-mira = "For each turn: the number of kinds of seam (the last sign of a word + the first two or three signs of the next) that the rule writes, and the number of places in the text with those kinds. The peak over turns and its sharpness (peak − mean over turns)."
-nula = "The items of the rings, each with a gap before it, in a new order (200 or 1,000 dealings, the same code); separately both dealt, only ring 4 dealt, only ring 3 dealt."
-kontrola = "What the drawing offers without text and what the frequencies of word endings and starts alone give (`offer_run.txt`): the decisive check, the measure did not pass it. Further the same measure for ring 4 with ring 1 (`turns_ring1_run.txt`), the mirror rule (`mirror_run.txt`) and the position searched without text (`index_run.txt`). Tests `tests/analysis/test_seam_thread.py`, `tests/box/wheel/test_blocks.py`."
-skript = "scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer"
+name = "seam_thread"
+date = 2026-11-16
+what = "One thread for the seam and for the start of a word: the thread stands on the boundary of two neighbouring items of ring 4 (`X|Y`), the previous word ends in X and the next word begins with two or three signs that ring 3 has from the same thread onward. For each turn of ring 3 against ring 4 (by 1°) it is counted how many seams of the text it writes this way."
+question = "At which mutual turn of rings 3 and 4 does one thread give a seam on ring 4 and the start of the next word on ring 3?"
+measure = "For each turn: the number of kinds of seam (the last sign of a word + the first two or three signs of the next) that the rule writes, and the number of places in the text with those kinds. The peak over turns and its sharpness (peak − mean over turns)."
+null = "The items of the rings, each with a gap before it, in a new order (200 or 1,000 dealings, the same code); separately both dealt, only ring 4 dealt, only ring 3 dealt."
+control = "What the drawing offers without text and what the frequencies of word endings and starts alone give (`offer_run.txt`): the decisive check, the measure did not pass it. Further the same measure for ring 4 with ring 1 (`turns_ring1_run.txt`), the mirror rule (`mirror_run.txt`) and the position searched without text (`index_run.txt`). Tests `tests/analysis/test_seam_thread.py`, `tests/box/wheel/test_blocks.py`."
+script = "scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer"
 commit = "see git log"
-verdikt = "no: the text does not support this position. The peak of the kinds of seam at one turn (angle on ring 3 = angle on ring 4 + 66.15°) is a property of the drawing: at it the most boundaries of ring 4 lie above the same sign of ring 3. The text from what the drawing offers writes exactly as much as the frequencies of word endings and starts alone give."
-vysledek = "All text (34,214 words), two signs: the drawing at the local turn 59 offers 12 kinds of seam (the most of all turns, mean 3.7; at least 12 is had by 16 of 500 dealings), the text writes 10 of them in 2,808 places; from the frequencies alone of the last sign of a word and the first two signs of the next comes out 2,790 (ratio 1.006; over all turns 1.009). The measure itself: 10 kinds at 59 (mean over turns 2.8), the dealt rings peak 7.0 (4 to 10), at least that high in 6 of 1,000."
-fakta = ["I329"]
-soubory = ["offer_run.txt", "turns_run.txt", "turns_ring1_run.txt", "kinds_run.txt", "nulls_run.txt", "mirror_run.txt", "lines_59_run.txt", "index_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 16 Nov 2026)"
+verdict = "no: the text does not support this position. The peak of the kinds of seam at one turn (angle on ring 3 = angle on ring 4 + 66.15°) is a property of the drawing: at it the most boundaries of ring 4 lie above the same sign of ring 3. The text from what the drawing offers writes exactly as much as the frequencies of word endings and starts alone give."
+result = "All text (34,214 words), two signs: the drawing at the local turn 59 offers 12 kinds of seam (the most of all turns, mean 3.7; at least 12 is had by 16 of 500 dealings), the text writes 10 of them in 2,808 places; from the frequencies alone of the last sign of a word and the first two signs of the next comes out 2,790 (ratio 1.006; over all turns 1.009). The measure itself: 10 kinds at 59 (mean over turns 2.8), the dealt rings peak 7.0 (4 to 10), at least that high in 6 of 1,000."
+facts = ["I329"]
+files = ["offer_run.txt", "turns_run.txt", "turns_ring1_run.txt", "kinds_run.txt", "nulls_run.txt", "mirror_run.txt", "lines_59_run.txt", "index_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 16 Nov 2026)"
 ```
 
 ## Why

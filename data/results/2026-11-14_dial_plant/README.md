@@ -1,21 +1,21 @@
 # 2026-11-14 dial_plant
 
 ```toml
-jmeno = "dial_plant"
-datum = 2026-11-14
-co = "A planted text for the family of two rotating discs (wheel `12|3|4`, a letter sets the mark of its disc on a sign of the row, the mark cuts a piece): a text written by one procedure of the family and on it the sieves of 13 and 14 Nov."
-otazka = "Do the sieves find the procedure that wrote the text, and does its own reader read it?"
-mira = "Text: the letters are signs of the row drawn with unequal weights (without a language, the sieves have no key), 2 to 4 per word, the discs alternate; the copy of a sign free (any where there is a piece), or given by the quarter in which the mark stands, and the quarter of the mark of ring 3 shifts at every twentieth word (what a bench would be); the mark anywhere on the sign, or on the middle; 1,100 words. On it: (1) `dial_sweep.scored` of the true procedure and 100 other procedures from the seeds; (2) the number of readings of a word for the reader of the true procedure, also with the quarter known; (3) `dial_quarters` on the marked words, the true procedure and 12 others; (4) `bench_letter` on the letters from places 7, 11, 9 of the row shown as in a bench."
-nula = "It is a check for I314 to I323; the nulls are inside the individual sieves."
-kontrola = "tests/analysis/test_dial_plant.py"
-skript = "scripts/analysis/kolo/dial_plant.py"
+name = "dial_plant"
+date = 2026-11-14
+what = "A planted text for the family of two rotating discs (wheel `12|3|4`, a letter sets the mark of its disc on a sign of the row, the mark cuts a piece): a text written by one procedure of the family and on it the sieves of 13 and 14 Nov."
+question = "Do the sieves find the procedure that wrote the text, and does its own reader read it?"
+measure = "Text: the letters are signs of the row drawn with unequal weights (without a language, the sieves have no key), 2 to 4 per word, the discs alternate; the copy of a sign free (any where there is a piece), or given by the quarter in which the mark stands, and the quarter of the mark of ring 3 shifts at every twentieth word (what a bench would be); the mark anywhere on the sign, or on the middle; 1,100 words. On it: (1) `dial_sweep.scored` of the true procedure and 100 other procedures from the seeds; (2) the number of readings of a word for the reader of the true procedure, also with the quarter known; (3) `dial_quarters` on the marked words, the true procedure and 12 others; (4) `bench_letter` on the letters from places 7, 11, 9 of the row shown as in a bench."
+null = "It is a check for I314 to I323; the nulls are inside the individual sieves."
+control = "tests/analysis/test_dial_plant.py"
+script = "scripts/analysis/kolo/dial_plant.py"
 commit = "see git log"
-verdikt = "the sieves work: they find the true procedure by coverage, they see the state of the quadrant and the letter in the bench; the condition \"the reader reads in one way\" cannot be met with a free copy of the sign, not even by the true procedure"
-vysledek = "Four procedures × free copy / state × mark anywhere / on the middle, 16 texts. The true procedure always writes 1,100 words of 1,100; the best of 100 others 407 to 996, only for `15.4.183.66` also 3 to 43 others write everything (twins). With a free copy the own reader reads 0 to 32 % of words in one way; with the quarter as a state, known to the reader, and the mark on the middle 27 %, 99.7 %, 82.5 % and 27 %, but 40 to 60 % of letters then have no piece. `dial_quarters`: the true procedure z +13 to +18 (`next`) and +8 to +16 (`set`); for three procedures of four all 12 other procedures see it too. `bench_letter`: a share of at most 0.01 for 48 of 64 cases, at most 0.0012 for 35."
-fakta = ["I324"]
-soubory = ["dial_plant_table_run.txt", "dial_plant_free_sign_1.4.110.35+60_run.txt", "dial_plant_free_sign_15.4.183.66_run.txt", "dial_plant_free_sign_5.3.19.86_run.txt", "dial_plant_free_sign_5.4.9.65_run.txt", "dial_plant_free_middle_1.4.110.35+60_run.txt", "dial_plant_free_middle_15.4.183.66_run.txt", "dial_plant_free_middle_5.3.19.86_run.txt", "dial_plant_free_middle_5.4.9.65_run.txt", "dial_plant_state_sign_1.4.110.35+60_run.txt", "dial_plant_state_sign_15.4.183.66_run.txt", "dial_plant_state_sign_5.3.19.86_run.txt", "dial_plant_state_sign_5.4.9.65_run.txt", "dial_plant_state_middle_1.4.110.35+60_run.txt", "dial_plant_state_middle_15.4.183.66_run.txt", "dial_plant_state_middle_5.3.19.86_run.txt", "dial_plant_state_middle_5.4.9.65_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 14 Nov 2026)"
+verdict = "the sieves work: they find the true procedure by coverage, they see the state of the quadrant and the letter in the bench; the condition \"the reader reads in one way\" cannot be met with a free copy of the sign, not even by the true procedure"
+result = "Four procedures × free copy / state × mark anywhere / on the middle, 16 texts. The true procedure always writes 1,100 words of 1,100; the best of 100 others 407 to 996, only for `15.4.183.66` also 3 to 43 others write everything (twins). With a free copy the own reader reads 0 to 32 % of words in one way; with the quarter as a state, known to the reader, and the mark on the middle 27 %, 99.7 %, 82.5 % and 27 %, but 40 to 60 % of letters then have no piece. `dial_quarters`: the true procedure z +13 to +18 (`next`) and +8 to +16 (`set`); for three procedures of four all 12 other procedures see it too. `bench_letter`: a share of at most 0.01 for 48 of 64 cases, at most 0.0012 for 35."
+facts = ["I324"]
+files = ["dial_plant_table_run.txt", "dial_plant_free_sign_1.4.110.35+60_run.txt", "dial_plant_free_sign_15.4.183.66_run.txt", "dial_plant_free_sign_5.3.19.86_run.txt", "dial_plant_free_sign_5.4.9.65_run.txt", "dial_plant_free_middle_1.4.110.35+60_run.txt", "dial_plant_free_middle_15.4.183.66_run.txt", "dial_plant_free_middle_5.3.19.86_run.txt", "dial_plant_free_middle_5.4.9.65_run.txt", "dial_plant_state_sign_1.4.110.35+60_run.txt", "dial_plant_state_sign_15.4.183.66_run.txt", "dial_plant_state_sign_5.3.19.86_run.txt", "dial_plant_state_sign_5.4.9.65_run.txt", "dial_plant_state_middle_1.4.110.35+60_run.txt", "dial_plant_state_middle_15.4.183.66_run.txt", "dial_plant_state_middle_5.3.19.86_run.txt", "dial_plant_state_middle_5.4.9.65_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 14 Nov 2026)"
 ```
 
 **Question.** RemoteFox 13 Nov 2026: "i want to have confirmed that we will be able to find it when we find it, i.e. that the tools really work and are good for something". The family of two rotating discs went to the pool on 13 Nov (4.2 million procedures and growth) and on 14 Nov through `dial_quarters` and `bench_letter` without a planted text; each of its "ne" (I314 to I323) was therefore weak. Here is a text written by one procedure of the family and on it the same sieves. The texts are clean, without scribe errors (RemoteFox 13 Nov: "no 4% scribe errors").

@@ -1,22 +1,22 @@
 # Rigid line: one turn of the inner disc per line (`I677 ✖` in the main repo)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_rigid_line"
-rodina = "astrolab_lab"
-co = "A machine with 68 places, one front (outer disc) and one rest (inner disc) on each, learned from Currier B; a line has a turn 0-67 and the letter is the place of a row of 17."
-otazka = "Does the same front take the same rest inside a line more often than in neighbouring lines, as a turn of the inner disc fixed for the whole line would make it?"
-mira = "Words cut after the first gallows, first and last word of a line out (9 059 words); pairs with the same front 3-9 words apart in a paragraph: the share with the same rest inside the line minus in neighbouring lines, paired by distances."
-nula = "The same count with the line breaks of every paragraph moved by a random number of words (1 000x)."
-kontrola = "Lines written by a machine from Latin into real lines (20 texts, 200 shifts); round-trip: all turns that write all 17 letters (62 of 68 for rings `text`, 68 of 68 for `single`) pass there and back (assert in show_machine)."
-skript = "data/results/2026-12-24_lab_rigid_line/machine.py"
-verdikt = "no"
-vysledek = "The same front takes the same rest inside a line in 11.80 % of 1 297 pairs and in neighbouring lines in 11.70 % of 1 983: weighted difference -0.0152 against -0.0049 +- 0.0118 with moved breaks, z -0.88 (810/1000 reach it); IT z +0.21."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_rigid_line/machine.py"]
-soubory = ["data/results/2026-12-24_lab_rigid_line/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-24"
+name = "lab_rigid_line"
+family = "astrolab_lab"
+what = "A machine with 68 places, one front (outer disc) and one rest (inner disc) on each, learned from Currier B; a line has a turn 0-67 and the letter is the place of a row of 17."
+question = "Does the same front take the same rest inside a line more often than in neighbouring lines, as a turn of the inner disc fixed for the whole line would make it?"
+measure = "Words cut after the first gallows, first and last word of a line out (9 059 words); pairs with the same front 3-9 words apart in a paragraph: the share with the same rest inside the line minus in neighbouring lines, paired by distances."
+null = "The same count with the line breaks of every paragraph moved by a random number of words (1 000x)."
+control = "Lines written by a machine from Latin into real lines (20 texts, 200 shifts); round-trip: all turns that write all 17 letters (62 of 68 for rings `text`, 68 of 68 for `single`) pass there and back (assert in show_machine)."
+script = "data/results/2026-12-24_lab_rigid_line/machine.py"
+verdict = "no"
+result = "The same front takes the same rest inside a line in 11.80 % of 1 297 pairs and in neighbouring lines in 11.70 % of 1 983: weighted difference -0.0152 against -0.0049 +- 0.0118 with moved breaks, z -0.88 (810/1000 reach it); IT z +0.21."
+facts = []
+scripts = ["data/results/2026-12-24_lab_rigid_line/machine.py"]
+files = ["data/results/2026-12-24_lab_rigid_line/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_rigid_line), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

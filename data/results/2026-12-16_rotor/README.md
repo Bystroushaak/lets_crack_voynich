@@ -1,23 +1,23 @@
 # A quarter turn per word fails the centre test (I554)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "rotor"
-rodina = "astra"
-co = "Test the arc and ray captions as edits, then fit eight unknown action labels to four turning sectors."
-otazka = "Can one quarter turn per word predict the next distinct action on unseen folios?"
-mira = "Fraction of different-action pairs whose later action lies in the predicted sector, averaging tied training layouts."
-nula = "Refit on 499 within-page marker shuffles. Separately permute distances for optional turns and preserve dy endings for clustering."
-kontrola = "IT, plain intervals, two-reading agreement, planted motion, direct replay of all 630 paired assignments and a bench trigger."
-skript = "data/results/2026-12-16_rotor/clockfit.py"
-verdikt = "no"
-vysledek = "231 of 727 changes fit a quarter step per word, against a shuffle mean of 28.78%. At least 150 of 250 agreed adjacent pairs require the same sector under every two-actions-per-sector assignment."
-fakta = ["I554"]
+date = "2026-12-16"
+name = "rotor"
+family = "astra"
+what = "Test the arc and ray captions as edits, then fit eight unknown action labels to four turning sectors."
+question = "Can one quarter turn per word predict the next distinct action on unseen folios?"
+measure = "Fraction of different-action pairs whose later action lies in the predicted sector, averaging tied training layouts."
+null = "Refit on 499 within-page marker shuffles. Separately permute distances for optional turns and preserve dy endings for clustering."
+control = "IT, plain intervals, two-reading agreement, planted motion, direct replay of all 630 paired assignments and a bench trigger."
+script = "data/results/2026-12-16_rotor/clockfit.py"
+verdict = "no"
+result = "231 of 727 changes fit a quarter step per word, against a shuffle mean of 28.78%. At least 150 of 250 agreed adjacent pairs require the same sector under every two-actions-per-sector assignment."
+facts = ["I554"]
 commit = "eb4c2f6b"
-skripty = ["data/results/2026-12-16_rotor/edits.py", "data/results/2026-12-16_rotor/markers.py", "data/results/2026-12-16_rotor/clockfit.py", "data/results/2026-12-16_rotor/trigger.py", "data/results/2026-12-16_rotor/optional.py", "data/results/2026-12-16_rotor/persistence.py", "data/results/2026-12-16_rotor/endings.py", "data/results/2026-12-16_rotor/agreement.py", "data/results/2026-12-16_rotor/audit.py"]
-soubory = ["adjacent.tsv", "agreed_pairs.tsv", "agreement.tsv", "agreement.txt", "agreement_plan.md", "assignments.tsv", "audit.txt", "captions.tsv", "clockfit.txt", "controls.tsv", "edits.txt", "ending_plan.md", "endings.tsv", "examples.tsv", "folds.tsv", "intervals.tsv", "long_pairs.tsv", "markers.tsv", "markers.txt", "optional.tsv", "optional_null.tsv", "optional_orders.tsv", "optional_pairs.tsv", "optional_plan.md", "orders.tsv", "pages.tsv", "pairs.tsv", "persistence.tsv", "persistence_plan.md", "plan.md", "rules.tsv", "scores.tsv", "trigger.tsv", "trigger.txt", "trigger_null.tsv", "trigger_plan.md"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+scripts = ["data/results/2026-12-16_rotor/edits.py", "data/results/2026-12-16_rotor/markers.py", "data/results/2026-12-16_rotor/clockfit.py", "data/results/2026-12-16_rotor/trigger.py", "data/results/2026-12-16_rotor/optional.py", "data/results/2026-12-16_rotor/persistence.py", "data/results/2026-12-16_rotor/endings.py", "data/results/2026-12-16_rotor/agreement.py", "data/results/2026-12-16_rotor/audit.py"]
+files = ["adjacent.tsv", "agreed_pairs.tsv", "agreement.tsv", "agreement.txt", "agreement_plan.md", "assignments.tsv", "audit.txt", "captions.tsv", "clockfit.txt", "controls.tsv", "edits.txt", "ending_plan.md", "endings.tsv", "examples.tsv", "folds.tsv", "intervals.tsv", "long_pairs.tsv", "markers.tsv", "markers.txt", "optional.tsv", "optional_null.tsv", "optional_orders.tsv", "optional_pairs.tsv", "optional_plan.md", "orders.tsv", "pages.tsv", "pairs.tsv", "persistence.tsv", "persistence_plan.md", "plan.md", "rules.tsv", "scores.tsv", "trigger.tsv", "trigger.txt", "trigger_null.tsv", "trigger_plan.md"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **A compulsory quarter turn at every word fails.** In the [planned

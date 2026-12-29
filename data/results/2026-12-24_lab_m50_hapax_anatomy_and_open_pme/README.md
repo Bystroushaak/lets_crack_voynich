@@ -1,22 +1,22 @@
 # M50: Dissection of the 68 % hapaxes of Currier B and the open compositional 3-slot machine `M50OpenCorePMEWheel`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m50_hapax_anatomy_and_open_pme"
-rodina = "astrolab_lab"
-co = "Exact anatomy of all hapaxes (count == 1) in Currier B (ZL 3,324, IT 3,246), and an open compositional reversible 3-slot machine M50OpenCorePMEWheel (0 plaintext, trained only on ODD, 226/226 round-trip)."
-otazka = "What are the 68 % hapaxes of Currier B made of: a hidden unbounded vocabulary, or glued common words and fresh composition of common slots P+M+E?"
-mira = "Share of hapaxes in the categories GLUED_2WORDS, KNOWN_PME_COMBO, NEW_CORE_M and NEW_END_E, and the hapax rate of tokens by position (FIRST_LINE, MARGIN_END, MARGIN_W0, BODY_INT)."
-nula = "RESULT.md gives no null model for the anatomy; the open machine is compared with Currier B (Hapax 53.5 % against the real 68 %)."
-kontrola = "RESULT.md gives only the round-trip check of the machine (226/226) and no planted-signal control."
-skript = "data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/machine.py"
-verdikt = "partly"
-vysledek = "Hapaxes of Currier B ZL: 46.5 % glued two words, 30.7 % known P+M+E combination, 22.6 % new core, 0.1 % new ending; 9.0 % hapax rate in BODY_INT against 25.1 % in FIRST_LINE; the open machine raises Hapax from 28.3 % to 53.5 %."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m50_hapax_anatomy_and_open_pme"
+family = "astrolab_lab"
+what = "Exact anatomy of all hapaxes (count == 1) in Currier B (ZL 3,324, IT 3,246), and an open compositional reversible 3-slot machine M50OpenCorePMEWheel (0 plaintext, trained only on ODD, 226/226 round-trip)."
+question = "What are the 68 % hapaxes of Currier B made of: a hidden unbounded vocabulary, or glued common words and fresh composition of common slots P+M+E?"
+measure = "Share of hapaxes in the categories GLUED_2WORDS, KNOWN_PME_COMBO, NEW_CORE_M and NEW_END_E, and the hapax rate of tokens by position (FIRST_LINE, MARGIN_END, MARGIN_W0, BODY_INT)."
+null = "RESULT.md gives no null model for the anatomy; the open machine is compared with Currier B (Hapax 53.5 % against the real 68 %)."
+control = "RESULT.md gives only the round-trip check of the machine (226/226) and no planted-signal control."
+script = "data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/machine.py"
+verdict = "partly"
+result = "Hapaxes of Currier B ZL: 46.5 % glued two words, 30.7 % known P+M+E combination, 22.6 % new core, 0.1 % new ending; 9.0 % hapax rate in BODY_INT against 25.1 % in FIRST_LINE; the open machine raises Hapax from 28.3 % to 53.5 %."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/machine.py"]
+files = ["data/results/2026-12-24_lab_m50_hapax_anatomy_and_open_pme/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m50_hapax_anatomy_and_open_pme, lab code M50), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,20 +1,20 @@
 # Two marks as knives, without a thread (10 Nov 2026)
 
 ```toml
-jmeno = "knife_sieve"
-datum = 2026-11-10
-co = "A program of two parts without a thread: a mark on one disc cuts an item of a ring on another disc, word = a piece of the first part + a piece of the second at one turn of the inner disc; the same two parts for every word. A wheel of two discs (`1|234`, `12|34`, `123|4`), marks = 36 special signs and beaks (`v`, `x`, 169v, 170, 171, 171', 172), the sign under the mark before it / after it / omit."
-otazka = "Does any pair of marks of the wheel write the words of the pages, word by word, and do special signs do it better than marks standing anywhere?"
-mira = "Per program the number of words (tokens) that it writes at some turn (a grid of 0.05°, the turn free for every word); then the best program line by line by exact arcs: the longest run in a line, how many neighbouring written words share the turn"
-nula = "The same code, every mark shifted to an angle drawn uniformly on its ring (20 draws per layout and rule); the best program of the real marks next to the best program of each draw"
-kontrola = "Without a plant: the sieve is against the exact arcs `box.wheel.knife.writes` (test `tests/analysis/test_knife_sieve.py`), the knife against the core of the cut (`tests/box/wheel/test_knife.py`)"
-skript = "scripts/analysis/kolo/knife_sieve.py sieve, module scripts/box/wheel/knife.py"
+name = "knife_sieve"
+date = 2026-11-10
+what = "A program of two parts without a thread: a mark on one disc cuts an item of a ring on another disc, word = a piece of the first part + a piece of the second at one turn of the inner disc; the same two parts for every word. A wheel of two discs (`1|234`, `12|34`, `123|4`), marks = 36 special signs and beaks (`v`, `x`, 169v, 170, 171, 171', 172), the sign under the mark before it / after it / omit."
+question = "Does any pair of marks of the wheel write the words of the pages, word by word, and do special signs do it better than marks standing anywhere?"
+measure = "Per program the number of words (tokens) that it writes at some turn (a grid of 0.05°, the turn free for every word); then the best program line by line by exact arcs: the longest run in a line, how many neighbouring written words share the turn"
+null = "The same code, every mark shifted to an angle drawn uniformly on its ring (20 draws per layout and rule); the best program of the real marks next to the best program of each draw"
+control = "Without a plant: the sieve is against the exact arcs `box.wheel.knife.writes` (test `tests/analysis/test_knife_sieve.py`), the knife against the core of the cut (`tests/box/wheel/test_knife.py`)"
+script = "scripts/analysis/kolo/knife_sieve.py sieve, module scripts/box/wheel/knife.py"
 commit = "dcd3a813"
-verdikt = "no"
-vysledek = "The best pair of special signs writes 90 to 114 of 1,135 words (f66r, f58r, f49v, f85r1), the best pair of marks at random angles 77 to 116 (medians 88 to 113); in none of the nine runs do the real marks exceed the random ones. With pieces of two or more signs 43 to 52 against 37 to 52. The longest run in a line 3 to 4 words, neighbouring written words share the turn in 2 of 10."
-fakta = ["I301"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 10 Nov 2026)"
+verdict = "no"
+result = "The best pair of special signs writes 90 to 114 of 1,135 words (f66r, f58r, f49v, f85r1), the best pair of marks at random angles 77 to 116 (medians 88 to 113); in none of the nine runs do the real marks exceed the random ones. With pieces of two or more signs 43 to 52 against 37 to 52. The longest run in a line 3 to 4 words, neighbouring written words share the turn in 2 of 10."
+facts = ["I301"]
+data_in_git = true
+filled = "by hand (wheel agent, 10 Nov 2026)"
 ```
 
 ## What was tried

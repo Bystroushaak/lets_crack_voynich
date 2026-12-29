@@ -1,25 +1,25 @@
 # 2026-10-19 lamac_hruba_plant_canon_m1e6_try
 
 ```toml
-jmeno = "lamac_hruba_plant_canon_m1e6_try"
-datum = 2026-10-19
+name = "lamac_hruba_plant_canon_m1e6_try"
+date = 2026-10-19
 datum_zdroj = "git: commit 63dfd8d7, which added the oldest file"
-rodina = "lamac_hruba"
-co = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the m…"
-otazka = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the manuscript with a short annealing, and the list is ranked. Runs in shards for the queue (--shard i --shards n)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/lamac_hruba.py"
-skripty = ["scripts/archive/lamac_hruba.py"]
+family = "lamac_hruba"
+what = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the m…"
+question = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the manuscript with a short annealing, and the list is ranked. Runs in shards for the queue (--shard i --shards n)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/lamac_hruba.py"
+scripts = ["scripts/archive/lamac_hruba.py"]
 commit = "63dfd8d7"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["lamac_hruba_plant_canon_m1e6_try_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["lamac_hruba_plant_canon_m1e6_try_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: "brute force fucks out the solution"): every distinct table a program gives becomes a device for the wheel breaker, scored on the m…

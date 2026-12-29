@@ -1,22 +1,22 @@
 # M48: Fully compositional reversible 3-slot (`P + M + E`) machine (0 plaintext) vs Currier B — 15-metric test
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m48_compositional_pme_full_match"
-rodina = "astrolab_lab"
-co = "A fully compositional reversible 3-slot machine M48CompositionalPMEWheel trained only on ODD folios into separate slots P, M and E, with no drawing of whole folio words and with local rules from M26-M45, compared with Currier B."
-otazka = "Does a compositional 3-slot local machine without natural language reproduce the hard fingerprints of Currier B at once?"
-mira = "Fifteen hard fingerprints of M48 against Currier B ZL and IT (TTR1k, C4(top10), RealB%, word length, h2, rigidity, I(M;E), AA vs ABA, dF5, F5_dist_rare, dL1 and dL2, E->P, E->M, E->E, Hapax%)."
-nula = "Not stated in RESULT.md as a separate null; the comparison is machine against the real Currier B ZL and IT corpora."
-kontrola = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
-skript = "data/results/2026-12-24_lab_m48_compositional_pme_full_match/machine.py"
-verdikt = "partly"
-vysledek = "The machine hits 14 of 15 fingerprints (TTR1k 0.478 vs 0.495, RealB 99.1 %, h2 2.02, rigidity 0.817) but Hapax% is 28.3 % vs 68.4 % (ZL) and 67.3 % (IT)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m48_compositional_pme_full_match/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m48_compositional_pme_full_match/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m48_compositional_pme_full_match"
+family = "astrolab_lab"
+what = "A fully compositional reversible 3-slot machine M48CompositionalPMEWheel trained only on ODD folios into separate slots P, M and E, with no drawing of whole folio words and with local rules from M26-M45, compared with Currier B."
+question = "Does a compositional 3-slot local machine without natural language reproduce the hard fingerprints of Currier B at once?"
+measure = "Fifteen hard fingerprints of M48 against Currier B ZL and IT (TTR1k, C4(top10), RealB%, word length, h2, rigidity, I(M;E), AA vs ABA, dF5, F5_dist_rare, dL1 and dL2, E->P, E->M, E->E, Hapax%)."
+null = "Not stated in RESULT.md as a separate null; the comparison is machine against the real Currier B ZL and IT corpora."
+control = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
+script = "data/results/2026-12-24_lab_m48_compositional_pme_full_match/machine.py"
+verdict = "partly"
+result = "The machine hits 14 of 15 fingerprints (TTR1k 0.478 vs 0.495, RealB 99.1 %, h2 2.02, rigidity 0.817) but Hapax% is 28.3 % vs 68.4 % (ZL) and 67.3 % (IT)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m48_compositional_pme_full_match/machine.py"]
+files = ["data/results/2026-12-24_lab_m48_compositional_pme_full_match/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m48_compositional_pme_full_match, lab code M48), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

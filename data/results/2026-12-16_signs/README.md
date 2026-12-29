@@ -1,23 +1,23 @@
 # A possible extra sign and the start of word three (I549)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "signs"
-rodina = "astra"
-co = "Test A21 opening signs against the next words and the next gallows."
-otazka = "Does a sign still predict the continuation when the rest of the opening word is identical?"
-mira = "Pooled squared deviations of five sign tables from within-cell expectations."
-nula = "3,999 sign permutations within hand, language and written base. Maximum over five targets, then two scopes."
-kontrola = "Artificial channels and null assignments, exact overlap enumeration, IT, unmarked openings and joint margins."
-skript = "data/results/2026-12-16_signs/run.py"
-verdikt = "open"
-vysledek = "Word three on ordinary A21 lines passes when the page is free. No detection when page and ending are matched. The selected y/o pair does not generalize reliably."
-fakta = ["I549"]
-skripty = ["data/results/2026-12-16_signs/signs.py", "data/results/2026-12-16_signs/run.py", "data/results/2026-12-16_signs/follow.py", "data/results/2026-12-16_signs/seam.py", "data/results/2026-12-16_signs/cycles.py", "data/results/2026-12-16_signs/audit.py", "data/results/2026-12-16_signs/examples.py"]
+date = "2026-12-16"
+name = "signs"
+family = "astra"
+what = "Test A21 opening signs against the next words and the next gallows."
+question = "Does a sign still predict the continuation when the rest of the opening word is identical?"
+measure = "Pooled squared deviations of five sign tables from within-cell expectations."
+null = "3,999 sign permutations within hand, language and written base. Maximum over five targets, then two scopes."
+control = "Artificial channels and null assignments, exact overlap enumeration, IT, unmarked openings and joint margins."
+script = "data/results/2026-12-16_signs/run.py"
+verdict = "open"
+result = "Word three on ordinary A21 lines passes when the page is free. No detection when page and ending are matched. The selected y/o pair does not generalize reliably."
+facts = ["I549"]
+scripts = ["data/results/2026-12-16_signs/signs.py", "data/results/2026-12-16_signs/run.py", "data/results/2026-12-16_signs/follow.py", "data/results/2026-12-16_signs/seam.py", "data/results/2026-12-16_signs/cycles.py", "data/results/2026-12-16_signs/audit.py", "data/results/2026-12-16_signs/examples.py"]
 commit = "9422a9aa"
-soubory = ["criteria.md", "followup.md", "cycle_plan.md", "run.txt", "power.tsv", "scores.tsv", "sites.tsv", "follow.txt", "outside.tsv", "checks.tsv", "seam.txt", "seams.tsv", "cycles.txt", "cycles.tsv", "movable.tsv", "audit.txt", "examples.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["criteria.md", "followup.md", "cycle_plan.md", "run.txt", "power.tsv", "scores.tsv", "sites.tsv", "follow.txt", "outside.tsv", "checks.tsv", "seam.txt", "seams.tsv", "cycles.txt", "cycles.tsv", "movable.tsv", "audit.txt", "examples.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Compare two lines on f79v.** Both first words leave `chedy` if we set

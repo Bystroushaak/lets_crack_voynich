@@ -1,22 +1,22 @@
 # Ten measurements from the clean extract, 23 Dec 2026 (I664 to I669)
 
 ```toml
-datum = "2026-12-23"
-jmeno = "clean_batch"
-rodina = "clean_extract"
-co = "Ten models and counts on Currier B from the small clean extract: q across the line end, the e-run and the word end, a turning disc, the laziest hand, three touches on rings 1, 3, 4 and one ring position per page, beak on beak, inscriptions computed from the text, rings reset per page, and a mark sign at the line start."
-otazka = "Which of these procedures or dependencies hold against dealt wheels, shuffles and planted text?"
-mira = "Per item: bits per word over within-page dealing, writable words, agreement of signs, cost in degrees; see each write-up."
-nula = "Within-page dealing, dealt wheels, rotated lines, random-word wheels, planted Latin; see each write-up."
-kontrola = "Items 1, 2 and 9 recounted independently on box.sources by the wheel agent on ZL and IT; the models (items 3 to 8) and the line-mark count not rerun here. Tests 74 of 74."
-skript = "data/results/2026-12-23_clean_batch/counts_frames.py"
-verdikt = "mostly no; the e-run goes with the word end (a description); the line mark open"
-vysledek = "see the table below and the facts"
-fakta = ["I664", "I665", "I666", "I667", "I668", "I669"]
-skripty = ["data/results/2026-12-23_clean_batch/counts_frames.py", "data/results/2026-12-23_clean_batch/counts_turning.py", "data/results/2026-12-23_clean_batch/counts_three_touches.py", "data/results/2026-12-23_clean_batch/counts_ring_position.py", "data/results/2026-12-23_clean_batch/counts_rings_from_text.py", "data/results/2026-12-23_clean_batch/counts_page_settings.py", "data/results/2026-12-23_clean_batch/counts_line_mark.py", "data/results/2026-12-23_clean_batch/counts_over_the_line.py"]
-soubory = ["docs/", "models/", "wheel.py", "writing.py", "data/"]
-data_v_gitu = true
-vyplneno = "23 Dec 2026"
+date = "2026-12-23"
+name = "clean_batch"
+family = "clean_extract"
+what = "Ten models and counts on Currier B from the small clean extract: q across the line end, the e-run and the word end, a turning disc, the laziest hand, three touches on rings 1, 3, 4 and one ring position per page, beak on beak, inscriptions computed from the text, rings reset per page, and a mark sign at the line start."
+question = "Which of these procedures or dependencies hold against dealt wheels, shuffles and planted text?"
+measure = "Per item: bits per word over within-page dealing, writable words, agreement of signs, cost in degrees; see each write-up."
+null = "Within-page dealing, dealt wheels, rotated lines, random-word wheels, planted Latin; see each write-up."
+control = "Items 1, 2 and 9 recounted independently on box.sources by the wheel agent on ZL and IT; the models (items 3 to 8) and the line-mark count not rerun here. Tests 74 of 74."
+script = "data/results/2026-12-23_clean_batch/counts_frames.py"
+verdict = "mostly no; the e-run goes with the word end (a description); the line mark open"
+result = "see the table below and the facts"
+facts = ["I664", "I665", "I666", "I667", "I668", "I669"]
+scripts = ["data/results/2026-12-23_clean_batch/counts_frames.py", "data/results/2026-12-23_clean_batch/counts_turning.py", "data/results/2026-12-23_clean_batch/counts_three_touches.py", "data/results/2026-12-23_clean_batch/counts_ring_position.py", "data/results/2026-12-23_clean_batch/counts_rings_from_text.py", "data/results/2026-12-23_clean_batch/counts_page_settings.py", "data/results/2026-12-23_clean_batch/counts_line_mark.py", "data/results/2026-12-23_clean_batch/counts_over_the_line.py"]
+files = ["docs/", "models/", "wheel.py", "writing.py", "data/"]
+data_in_git = true
+filled = "23 Dec 2026"
 ```
 
 From the small clean extract of this project, with its own copy of the wheel as it was when measured. Models run from this folder (`python3 models/<name>.py`); the `counts_*.py` scripts read the manuscript through `box.sources` and need `PYTHONPATH=../../../scripts`. RemoteFox's thought of 23 Dec, paraphrased: f57v may be another configuration of the same cipher than the one the text was written with; then comparisons with dealt wheels judge the inscriptions, not the procedure (items 4 to 7).

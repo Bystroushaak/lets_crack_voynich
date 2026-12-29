@@ -1,25 +1,25 @@
 # 2026-10-10 opening_thrice_figure
 
 ```toml
-jmeno = "opening_thrice_figure"
-datum = 2026-10-10
+name = "opening_thrice_figure"
+date = 2026-10-10
 datum_zdroj = "git: commit 26bccd25, which added the oldest file"
-rodina = ""
-co = "The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg)."
-otazka = "Ring 3 begins daiin otey ofchey after its start bar. Line f66r.50 opens a paragraph with pdaiin oteedy opchedy and line f86v5.7 with pdaiin qoteedy opchey. How do the three writings look next to each other?"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/opening_thrice_figure.py"
-skripty = ["scripts/archive/opening_thrice_figure.py"]
+family = ""
+what = "The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg)."
+question = "Ring 3 begins daiin otey ofchey after its start bar. Line f66r.50 opens a paragraph with pdaiin oteedy opchedy and line f86v5.7 with pdaiin qoteedy opchey. How do the three writings look next to each other?"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/opening_thrice_figure.py"
+scripts = ["scripts/archive/opening_thrice_figure.py"]
 commit = "26bccd25"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["opening_thrice_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["opening_thrice_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg).

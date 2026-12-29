@@ -1,22 +1,22 @@
 # M97 (Task 24): Dissection of `Lag+1 SHORT(<=3) → SHORT(<=3)` — split words vs `{o,a}{l,r}` pairs
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m97_short_pair_split_vs_move"
-rodina = "astrolab_lab"
-co = "A dissection of the `SHORT→SHORT` lag-1 signal, comparing split words against pairs of short `-l/-r` syllables, with two 100 % RT plants."
-otazka = "Is the `SHORT(<=3) → SHORT(<=3)` lag-1 signal in Currier B made of split words (valid joins) or of pairs `{o,a}{l,r}` of short syllables?"
-mira = "`Len_ex`, `S→S_ex` (pp), `JoinV2%`, `PME%`, `AA%` and `Len_ex` after the ablation (merging all attested joins), p/100, for `ZL` + `IT`, `BODY_INTERIOR` without edges and `<->`, hands `H1–H3`."
-nula = "`100x` permutation; the input-free `M66_0PT_EVEN`."
-kontrola = "100 % RT plants `PLANT_SPLIT_WORD` (367 split words: the ablation by merging valid joins erases both signals, `Len +0.017 p=10`, `S→S +1.18 p=12`) and `PLANT_SHORT_PAIR` (294 independent short pairs: survives the ablation, `Len +0.061`, `S→S +6.66 pp (0/100)`)."
-skript = "data/results/2026-12-25_lab_m97_short_pair_split_vs_move/machine.py"
-verdikt = "partly"
-vysledek = "Currier A (`H1`) and Currier B (`H2/H3`) split: in A short pairs carry valid `P|M|E` joins (`PME +6.7/+5.4 pp`, `AA 1.0–1.7 %` = split words); in B the signal survives merging all attested joins (`+0.055/+0.058, 0/100`) and `PME_Valid` is null (`IT p=34/100`), the bulk being unjoinable neighbouring pairs of short `-l/-r` syllables with a `7–11×` excess of exact `AA` repeats (`6.9–10.1 %` vs `0.92 %` in the book)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m97_short_pair_split_vs_move/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m97_short_pair_split_vs_move/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m97_short_pair_split_vs_move"
+family = "astrolab_lab"
+what = "A dissection of the `SHORT→SHORT` lag-1 signal, comparing split words against pairs of short `-l/-r` syllables, with two 100 % RT plants."
+question = "Is the `SHORT(<=3) → SHORT(<=3)` lag-1 signal in Currier B made of split words (valid joins) or of pairs `{o,a}{l,r}` of short syllables?"
+measure = "`Len_ex`, `S→S_ex` (pp), `JoinV2%`, `PME%`, `AA%` and `Len_ex` after the ablation (merging all attested joins), p/100, for `ZL` + `IT`, `BODY_INTERIOR` without edges and `<->`, hands `H1–H3`."
+null = "`100x` permutation; the input-free `M66_0PT_EVEN`."
+control = "100 % RT plants `PLANT_SPLIT_WORD` (367 split words: the ablation by merging valid joins erases both signals, `Len +0.017 p=10`, `S→S +1.18 p=12`) and `PLANT_SHORT_PAIR` (294 independent short pairs: survives the ablation, `Len +0.061`, `S→S +6.66 pp (0/100)`)."
+script = "data/results/2026-12-25_lab_m97_short_pair_split_vs_move/machine.py"
+verdict = "partly"
+result = "Currier A (`H1`) and Currier B (`H2/H3`) split: in A short pairs carry valid `P|M|E` joins (`PME +6.7/+5.4 pp`, `AA 1.0–1.7 %` = split words); in B the signal survives merging all attested joins (`+0.055/+0.058, 0/100`) and `PME_Valid` is null (`IT p=34/100`), the bulk being unjoinable neighbouring pairs of short `-l/-r` syllables with a `7–11×` excess of exact `AA` repeats (`6.9–10.1 %` vs `0.92 %` in the book)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m97_short_pair_split_vs_move/machine.py"]
+files = ["data/results/2026-12-25_lab_m97_short_pair_split_vs_move/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m97_short_pair_split_vs_move), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-24_lab_m65_inline_drawing_breaks`, `2026-12-24_lab_m77_enigma_depth_3_4_rings`, `2026-12-25_lab_m87_five_hands_live_traces`.

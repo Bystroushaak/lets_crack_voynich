@@ -1,21 +1,21 @@
 # 2026-11-18 disc_reader
 
 ```toml
-jmeno = "disc_reader"
-datum = 2026-11-18
-co = "Two discs set by letters alternately: a reader for such a cipher, tried on the text"
-otazka = "When letters are set alternately by two discs and a disc stays where its previous letter left it, a piece of a word depends on the difference between the letter and the letter one before last. Does the order of words in a line carry a language under such a reading?"
-mira = "A word cut into units and symbols as in move_reader (schemes `core`, `front,ending`). A hidden chain of letters in 17 classes with a Latin bigram, a table [shift][symbol] learned by EM from six random starts, shift = the difference between the letter and the letter one before last. Log2 likelihood of the text per symbol, beside it the one-disc reader and the letter reader from move_reader on the same lines."
-nula = "The words of each line in another order (three draws), learned anew by the same code. Plus two texts drawn from the chain of symbols of the manuscript itself."
-kontrola = "Latin outside the model written by two discs and by one disc, the same lines and kinds of symbols as the text. tests/analysis/test_disc_reader.py"
-skript = "scripts/analysis/slovo/disc_reader.py"
+name = "disc_reader"
+date = 2026-11-18
+what = "Two discs set by letters alternately: a reader for such a cipher, tried on the text"
+question = "When letters are set alternately by two discs and a disc stays where its previous letter left it, a piece of a word depends on the difference between the letter and the letter one before last. Does the order of words in a line carry a language under such a reading?"
+measure = "A word cut into units and symbols as in move_reader (schemes `core`, `front,ending`). A hidden chain of letters in 17 classes with a Latin bigram, a table [shift][symbol] learned by EM from six random starts, shift = the difference between the letter and the letter one before last. Log2 likelihood of the text per symbol, beside it the one-disc reader and the letter reader from move_reader on the same lines."
+null = "The words of each line in another order (three draws), learned anew by the same code. Plus two texts drawn from the chain of symbols of the manuscript itself."
+control = "Latin outside the model written by two discs and by one disc, the same lines and kinds of symbols as the text. tests/analysis/test_disc_reader.py"
+script = "scripts/analysis/slovo/disc_reader.py"
 commit = "see git log"
-verdikt = "no: the manuscript has under the two-disc reader +0.021 and +0.022 bit per symbol, a text drawn only from its own chain of symbols +0.018 to +0.034; planted Latin +0.50 and +0.54"
-vysledek = "Bits per symbol over words of a line in another order, two-disc reader: the manuscript +0.021 (`core`) and +0.022 (`front,ending`), a text from the chain of its symbols +0.018 to +0.034, planted Latin +0.501 and +0.540 (letters back 0.984 and 0.993)."
-fakta = ["I339"]
-soubory = ["disc_reader_core_run.txt", "disc_reader_front_ending_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 18 Nov 2026)"
+verdict = "no: the manuscript has under the two-disc reader +0.021 and +0.022 bit per symbol, a text drawn only from its own chain of symbols +0.018 to +0.034; planted Latin +0.50 and +0.54"
+result = "Bits per symbol over words of a line in another order, two-disc reader: the manuscript +0.021 (`core`) and +0.022 (`front,ending`), a text from the chain of its symbols +0.018 to +0.034, planted Latin +0.501 and +0.540 (letters back 0.984 and 0.993)."
+facts = ["I339"]
+files = ["disc_reader_core_run.txt", "disc_reader_front_ending_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 18 Nov 2026)"
 ```
 
 **Question.** RemoteFox 18 Nov 2026 (the wheel agent's chat): "you also have to take into account that cleartext is still somehow creeping in there, so some rotation has to be done per letter"; 10 Nov: "you set something … to the letter you want to encipher"; the drawing at the bottom of f66r has two discs on a standing part. The reader of shifts from `2026-11-18_move_reader` reads one disc (symbol = the difference between the letter and the letter before it). Here two: letters set the discs alternately, so symbol = the difference between the letter and the letter one before last. That the discs alternate strictly and that a line begins with both at zero was added by the agent.

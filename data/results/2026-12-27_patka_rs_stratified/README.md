@@ -1,21 +1,21 @@
 # Do the page and hand effects on the `r`/`s` foot after `o` survive stem/skeleton control? (brick W2.PATKA.C1, exploratory)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_stratified"
-rodina = ""
-co = "Challenger test of whether the page and hand effects on the r/s foot after o (2026-12-27_patka_rs_foot) survive holding the preceding unit, the exact word skeleton, or the e-collapsed skeleton fixed."
-otazka = "Do the page and hand effects on the r/s foot after o survive stratifying by the preceding unit (stem context) and by the exact word skeleton, or are they explained by the stem/vocabulary mix?"
-mira = "Unconditional MI I(foot; target) in bits (page, hand, before, after, skeleton, stem_e). Primary composition-controlled test WSP(stratum, target): the same unconditional MI against foot labels permuted within strata (before / skeleton / stem_e), 2000 draws, one-sided permutation p and z. Secondary: conditional MI I(foot; target | stratum) with the same within-stratum null."
-nula = "Foot labels permuted within strata of before, skeleton or stem_e (each stratum's number of s feet and the page/stratum composition held); global foot permutation for the unconditional table; random-foot negatives seeds 101-103."
-kontrola = "Gate 28/28 passed before manuscript scoring: plant_page and plant_hand (eps=0.10) detected by WSP and conditional MI (p<=0.01, z>=3); composition-only plant_before and plant_skeleton null on the relevant stratified tests (p>0.01); random-foot seeds 101-103 null on the four primary WSP tests (all p>=0.234). One isolated secondary conditional-MI flag (seed 101, hand|skeleton p=0.0020) is reported and excluded from the gate after a 30-seed calibration (0/30 flags on the primary WSP tests, 1/30 on conditional hand|skeleton)."
-skript = "data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified.py"
-verdikt = "exploratory"
-vysledek = "Both effects survive stem control (exploratory, not blind): page MI 0.1285 bits vs within-before null 0.0602+-0.0054 (z +12.71, p 0.0005) and within-skeleton null 0.0673+-0.0051 (z +11.89, p 0.0005); hand MI 0.0082 vs 0.0013+-0.0010 (z +6.75, p 0.0005) and 0.0025+-0.0012 (z +4.66, p 0.0010). The preceding-unit effect (0.0428 bits) is lexical skeleton composition; hand is nested in page."
-fakta = []
-skripty = ["data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified.py"]
-soubory = ["data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified_run.txt", "data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_stratified"
+family = ""
+what = "Challenger test of whether the page and hand effects on the r/s foot after o (2026-12-27_patka_rs_foot) survive holding the preceding unit, the exact word skeleton, or the e-collapsed skeleton fixed."
+question = "Do the page and hand effects on the r/s foot after o survive stratifying by the preceding unit (stem context) and by the exact word skeleton, or are they explained by the stem/vocabulary mix?"
+measure = "Unconditional MI I(foot; target) in bits (page, hand, before, after, skeleton, stem_e). Primary composition-controlled test WSP(stratum, target): the same unconditional MI against foot labels permuted within strata (before / skeleton / stem_e), 2000 draws, one-sided permutation p and z. Secondary: conditional MI I(foot; target | stratum) with the same within-stratum null."
+null = "Foot labels permuted within strata of before, skeleton or stem_e (each stratum's number of s feet and the page/stratum composition held); global foot permutation for the unconditional table; random-foot negatives seeds 101-103."
+control = "Gate 28/28 passed before manuscript scoring: plant_page and plant_hand (eps=0.10) detected by WSP and conditional MI (p<=0.01, z>=3); composition-only plant_before and plant_skeleton null on the relevant stratified tests (p>0.01); random-foot seeds 101-103 null on the four primary WSP tests (all p>=0.234). One isolated secondary conditional-MI flag (seed 101, hand|skeleton p=0.0020) is reported and excluded from the gate after a 30-seed calibration (0/30 flags on the primary WSP tests, 1/30 on conditional hand|skeleton)."
+script = "data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified.py"
+verdict = "exploratory"
+result = "Both effects survive stem control (exploratory, not blind): page MI 0.1285 bits vs within-before null 0.0602+-0.0054 (z +12.71, p 0.0005) and within-skeleton null 0.0673+-0.0051 (z +11.89, p 0.0005); hand MI 0.0082 vs 0.0013+-0.0010 (z +6.75, p 0.0005) and 0.0025+-0.0012 (z +4.66, p 0.0010). The preceding-unit effect (0.0428 bits) is lexical skeleton composition; hand is nested in page."
+facts = []
+scripts = ["data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified.py"]
+files = ["data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified_run.txt", "data/results/2026-12-27_patka_rs_stratified/patka_rs_stratified_results.json"]
+data_in_git = true
 ```
 
 **Result in one word: exploratory (challenger outcome: both page and hand effects survive the stem controls).**

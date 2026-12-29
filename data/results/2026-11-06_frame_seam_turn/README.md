@@ -1,20 +1,20 @@
 # 2026-11-06 frame_seam_turn
 
 ```toml
-jmeno = "frame_seam_turn"
-datum = 2026-11-06
-co = "Frame and seam across rings under the turning of the discs (item 3 of the thread plan of the wheel): the marks of one ring lying radially above the start and the end of a word of another ring at every turn, the divisions 12|34 and 1|2|34, nulls and a check with planted frames and seams."
-otazka = "Frames (I68) and seams (I90) fit only inside one ring. Does the turning of a disc unite them: do the marks of one ring dress and seam the words of another ring when the disc stands in a certain position?"
-mira = "For every pair (a word of ring 1/3/4, the marks of another ring) and turn (68 clicks of the row): the mark that the line through the center of the first (last) sign of the word crosses (within half a click of the sign). Frame = the word starts with a mark above the start and ends with a mark above the end. Strong seam = the end of the mark and the first unit of the word are a strong seam of the table I145 (lift ≥ 2, z ≥ 3, ≥ 20 occurrences, criterion I193). The seam by I90 (`seam_table.fit`) only printed. The sum over pairs across discs, the maximum over turns."
-nula = "The items of rings 1, 3, 4 dealt among the places of their ring (the lengths and the order of the gaps hold, the row stands) and each ring turned by its own random angle (the discs cease to be fixed), 200 draws each; the maximum over the same turns."
-kontrola = "On a dealt wheel 4 / 6 / 8 / 12 words planted in one position (frame: the first and the last sign = the marks above them; seam: a word of the wheel that forms a strong seam with the mark), 5 base wheels, nulls 100 and 40 draws. It passes when the planted position is the only first one and above the 95th percentile of both nulls. 12|34: frame from 6 words, strong seam from 8; 1|2|34: frame from 12, strong seam 12 only 4 of 5. The seam by I90 does not pass even with 12."
-skript = "scripts/analysis/kolo/frame_seam_turn.py"
+name = "frame_seam_turn"
+date = 2026-11-06
+what = "Frame and seam across rings under the turning of the discs (item 3 of the thread plan of the wheel): the marks of one ring lying radially above the start and the end of a word of another ring at every turn, the divisions 12|34 and 1|2|34, nulls and a check with planted frames and seams."
+question = "Frames (I68) and seams (I90) fit only inside one ring. Does the turning of a disc unite them: do the marks of one ring dress and seam the words of another ring when the disc stands in a certain position?"
+measure = "For every pair (a word of ring 1/3/4, the marks of another ring) and turn (68 clicks of the row): the mark that the line through the center of the first (last) sign of the word crosses (within half a click of the sign). Frame = the word starts with a mark above the start and ends with a mark above the end. Strong seam = the end of the mark and the first unit of the word are a strong seam of the table I145 (lift ≥ 2, z ≥ 3, ≥ 20 occurrences, criterion I193). The seam by I90 (`seam_table.fit`) only printed. The sum over pairs across discs, the maximum over turns."
+null = "The items of rings 1, 3, 4 dealt among the places of their ring (the lengths and the order of the gaps hold, the row stands) and each ring turned by its own random angle (the discs cease to be fixed), 200 draws each; the maximum over the same turns."
+control = "On a dealt wheel 4 / 6 / 8 / 12 words planted in one position (frame: the first and the last sign = the marks above them; seam: a word of the wheel that forms a strong seam with the mark), 5 base wheels, nulls 100 and 40 draws. It passes when the planted position is the only first one and above the 95th percentile of both nulls. 12|34: frame from 6 words, strong seam from 8; 1|2|34: frame from 12, strong seam 12 only 4 of 5. The seam by I90 does not pass even with 12."
+script = "scripts/analysis/kolo/frame_seam_turn.py"
 commit = "aef2ddf8"
-verdikt = "no for 12|34 (effect ≥ 6 frames / ≥ 8 strong seams); weak for 1|2|34 and for a smaller effect"
-vysledek = "No turn unites frames or seams across rings. 12|34: at best 2 frames (null mean 2.0 / 2.1, p 0.88 / 0.94) and 3 strong seams (nulls 3.9 / 3.9, p 1.0). 1|2|34: at best 5 frames (nulls 3.9 / 4.2, p 0.15 / 0.22) and 5 strong seams (p 0.99 / 1.0). In the drawn position there are across rings 0 frames and 0 strong seams across discs; inside a ring I68 (2 frames) and I90 (13 of 14) hold."
-fakta = ["I286"]
-soubory = ["frame_seam_turn_control.txt", "frame_seam_turn_run.txt"]
-data_v_gitu = true
+verdict = "no for 12|34 (effect ≥ 6 frames / ≥ 8 strong seams); weak for 1|2|34 and for a smaller effect"
+result = "No turn unites frames or seams across rings. 12|34: at best 2 frames (null mean 2.0 / 2.1, p 0.88 / 0.94) and 3 strong seams (nulls 3.9 / 3.9, p 1.0). 1|2|34: at best 5 frames (nulls 3.9 / 4.2, p 0.15 / 0.22) and 5 strong seams (p 0.99 / 1.0). In the drawn position there are across rings 0 frames and 0 strong seams across discs; inside a ring I68 (2 frames) and I90 (13 of 14) hold."
+facts = ["I286"]
+files = ["frame_seam_turn_control.txt", "frame_seam_turn_run.txt"]
+data_in_git = true
 ```
 
 **Measure.** Every word of ring X has a first and a last sign (signs as in the VM: `ch`, `sh`, `169v` one sign, `171'` its own, `r` ≠ `s`; angles measured on the scan). At turn d the line goes through the center of a sign to ring Y. The sign it falls into (or the nearest within half a click, 2.65°) is a mark when its item is a mark or a numbered sign. Frame: the word starts with a mark above the start and ends with a mark above the end. Seam by I90: the mark above the start is the end of the previous word and the word has a start that the text writes most often after that end (`seam_table.fit` ≥ 0.5; the text of hands 1–3, paragraphs, `box.sources` with his reading, canon). Strong seam: the pair (end of the mark, first unit of the word) is strong in the table I145 (17 seams, `-s` > `aiin` 8.8×, `-o` > `l` 3.3×, `-o` > `k` 3.0×, …). Division `12|34`: rings 3 and 4 turn by a and against 1 and 2, pairs across discs (1,3), (1,4), (3,1), (3,2), (4,1), (4,2). `1|2|34`: in addition ring 2 by b against 1, 68 × 68 settings.

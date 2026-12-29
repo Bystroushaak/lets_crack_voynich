@@ -1,28 +1,28 @@
 # `f66r` Column-Word Blocks on `box.wheel.thread` (`slovo_sloupce_blok`) (I636)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_f66r_column_blocks"
-rodina = "thread_wheel"
-co = "One operationalization of slovo_sloupce_blok directly on box.wheel.thread (12|34 at 1-deg resolution and all 9 physical 3-disc page+block assignments across 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 resolution; PROTOTYPE_CUTS = {whole, left, right}, CLEAN; physical Ring-2 angles from box.sources.wheel.glyphs(2)) on f66r's 15 canonical paper blocks (32 lines f66r.50-81; remotefox, zl, it) without I245's qokar/delta 60-67 artifact: Track 1 within-block turn sharing (12|34 exact +-0 deg, fine-tuned +-15 deg, leave-one-line-out, circular distance; plus 9 three-disc page+block assignments), Track 2 literal block turn + Ring-2 margin-sign fine-tuning (11 fully mapped blocks / 24 lines, FIXED_Q & ANY_Q), and Track 3 direct 12|34 arc overlap of the 8/15 strictly informative column words with their own blocks"
-otazka = "On f66r's 15 column-word blocks, do lines grouped under the same column word share a box.wheel.thread wheel turn (directly, fine-tuned by their Ring-2 margin sign, or constrained by their column word's own 12|34 arc) more than under 200x BLOCK_SHUF, 31 exact CONTIG_SHIFT cyclic shifts, and 200x SIGN/COLWORD/ARC permutations?"
-mira = "Pre-registered H_column_block: any evaluable cell/metric clears >= 196/200 against all 200x primary nulls (and >= 30/31 against exact CONTIG_SHIFT on Track 1) across all three f66r transcriptions (remotefox, zl, it)"
-nula = "Track 1: 200x BLOCK_SHUF (dealing 32 lines into the exact block-size template [2,2,3,2,2,2,2,2,2,3,2,2,2,2,2]) + all 31 exact non-zero cyclic shifts CONTIG_SHIFT (preserving 31/32 line adjacencies); Track 2: 200x SIGN_SHUF + 200x SIGN_ANGLE_SHUF; Track 3: 200x COLWORD_SHUF + 200x ARC_SHIFT"
-kontrola = "Pre-registered exact real-density matched controls (PLANT_MATCHED_100 and sparse 50%-signal PLANT_MATCHED_50 matching every f66r line's exact real n_info, n_joker, and n_zero): 13/18 cells/metrics pass the PLANT_MATCHED_100 gate — Track 1a 4/5 (pooled_tol0, pooled_tol15, lolo_tol0_diff, lolo_tol0_all: 199-200/200 SHUF & 31/31 CYC; pooled_tol0 & both lolo also pass 196-197/200 & 30/31 at 50% signal; circ_dist misses 192/200 & 29/31 -> not evaluable), Track 1b 6/9 (200/200 SHUF & 30-31/31 CYC; 3/9 miss CYC at 26-28/31 -> not evaluable), Track 2 2/2 (FIXED_Q & ANY_Q 200/200 SHUF & ANG), Track 3 1/2 (colword_max 199/200 SHUF & 200/200 ARC, also passing 198/200 & 200/200 at 50% signal; colword_mean misses 186/190 -> not evaluable)"
-skript = "data/results/2026-12-21_thread_f66r_column_blocks/thread_f66r_column_blocks.py"
-verdikt = "no"
-vysledek = "Refutes this box.wheel.thread operationalization of slovo_sloupce_blok on f66r across all 13/18 real-density-evaluable cells/metrics in Tracks 1, 2, and 3 (without I245's qokar/delta 60-67 artifact): 0/4 evaluable Track 1a 12|34 within-block metrics pass (pooled_tol0 29-68/200 SHUF & 5-17/31 CYC, pooled_tol15 5-30/200 & 3-11/31, lolo_tol0_diff 86-138/200 & 25-28/31, lolo_tol0_all 74-124/200 & 19-26/31; circ_dist not evaluable), 0/6 evaluable Track 1b three-disc page+block assignments pass (0/27 real rows clear 196/200 SHUF or 30/31 CYC; 3/9 not evaluable on CYC), 0/2 Track 2 literal block+Ring-2-sign modes pass (FIXED_Q 49-149/200 SHUF & 55-141/200 ANG; ANY_Q 93-154/200 & 83-152/200), and Track 3 evaluable colword_max on the 8/15 informative column words sits below COLWORD_SHUF (31-63/200 SHUF, 88-120/200 ARC; colword_mean not evaluable). Does not test non-thread wheel procedures, 4-disc 1|2|3|4 reading, two-position thread words, or a second column-word witness outside f66r."
-fakta = ["I636"]
-skripty = ["data/results/2026-12-21_thread_f66r_column_blocks/thread_f66r_column_blocks.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_f66r_column_blocks"
+family = "thread_wheel"
+what = "One operationalization of slovo_sloupce_blok directly on box.wheel.thread (12|34 at 1-deg resolution and all 9 physical 3-disc page+block assignments across 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 resolution; PROTOTYPE_CUTS = {whole, left, right}, CLEAN; physical Ring-2 angles from box.sources.wheel.glyphs(2)) on f66r's 15 canonical paper blocks (32 lines f66r.50-81; remotefox, zl, it) without I245's qokar/delta 60-67 artifact: Track 1 within-block turn sharing (12|34 exact +-0 deg, fine-tuned +-15 deg, leave-one-line-out, circular distance; plus 9 three-disc page+block assignments), Track 2 literal block turn + Ring-2 margin-sign fine-tuning (11 fully mapped blocks / 24 lines, FIXED_Q & ANY_Q), and Track 3 direct 12|34 arc overlap of the 8/15 strictly informative column words with their own blocks"
+question = "On f66r's 15 column-word blocks, do lines grouped under the same column word share a box.wheel.thread wheel turn (directly, fine-tuned by their Ring-2 margin sign, or constrained by their column word's own 12|34 arc) more than under 200x BLOCK_SHUF, 31 exact CONTIG_SHIFT cyclic shifts, and 200x SIGN/COLWORD/ARC permutations?"
+measure = "Pre-registered H_column_block: any evaluable cell/metric clears >= 196/200 against all 200x primary nulls (and >= 30/31 against exact CONTIG_SHIFT on Track 1) across all three f66r transcriptions (remotefox, zl, it)"
+null = "Track 1: 200x BLOCK_SHUF (dealing 32 lines into the exact block-size template [2,2,3,2,2,2,2,2,2,3,2,2,2,2,2]) + all 31 exact non-zero cyclic shifts CONTIG_SHIFT (preserving 31/32 line adjacencies); Track 2: 200x SIGN_SHUF + 200x SIGN_ANGLE_SHUF; Track 3: 200x COLWORD_SHUF + 200x ARC_SHIFT"
+control = "Pre-registered exact real-density matched controls (PLANT_MATCHED_100 and sparse 50%-signal PLANT_MATCHED_50 matching every f66r line's exact real n_info, n_joker, and n_zero): 13/18 cells/metrics pass the PLANT_MATCHED_100 gate — Track 1a 4/5 (pooled_tol0, pooled_tol15, lolo_tol0_diff, lolo_tol0_all: 199-200/200 SHUF & 31/31 CYC; pooled_tol0 & both lolo also pass 196-197/200 & 30/31 at 50% signal; circ_dist misses 192/200 & 29/31 -> not evaluable), Track 1b 6/9 (200/200 SHUF & 30-31/31 CYC; 3/9 miss CYC at 26-28/31 -> not evaluable), Track 2 2/2 (FIXED_Q & ANY_Q 200/200 SHUF & ANG), Track 3 1/2 (colword_max 199/200 SHUF & 200/200 ARC, also passing 198/200 & 200/200 at 50% signal; colword_mean misses 186/190 -> not evaluable)"
+script = "data/results/2026-12-21_thread_f66r_column_blocks/thread_f66r_column_blocks.py"
+verdict = "no"
+result = "Refutes this box.wheel.thread operationalization of slovo_sloupce_blok on f66r across all 13/18 real-density-evaluable cells/metrics in Tracks 1, 2, and 3 (without I245's qokar/delta 60-67 artifact): 0/4 evaluable Track 1a 12|34 within-block metrics pass (pooled_tol0 29-68/200 SHUF & 5-17/31 CYC, pooled_tol15 5-30/200 & 3-11/31, lolo_tol0_diff 86-138/200 & 25-28/31, lolo_tol0_all 74-124/200 & 19-26/31; circ_dist not evaluable), 0/6 evaluable Track 1b three-disc page+block assignments pass (0/27 real rows clear 196/200 SHUF or 30/31 CYC; 3/9 not evaluable on CYC), 0/2 Track 2 literal block+Ring-2-sign modes pass (FIXED_Q 49-149/200 SHUF & 55-141/200 ANG; ANY_Q 93-154/200 & 83-152/200), and Track 3 evaluable colword_max on the 8/15 informative column words sits below COLWORD_SHUF (31-63/200 SHUF, 88-120/200 ARC; colword_mean not evaluable). Does not test non-thread wheel procedures, 4-disc 1|2|3|4 reading, two-position thread words, or a second column-word witness outside f66r."
+facts = ["I636"]
+scripts = ["data/results/2026-12-21_thread_f66r_column_blocks/thread_f66r_column_blocks.py"]
+files = [
   "data/results/2026-12-21_thread_f66r_column_blocks/plan.md",
   "data/results/2026-12-21_thread_f66r_column_blocks/block_share_12_34.tsv",
   "data/results/2026-12-21_thread_f66r_column_blocks/block_share_3disc.tsv",
   "data/results/2026-12-21_thread_f66r_column_blocks/block_plus_sign.tsv",
   "data/results/2026-12-21_thread_f66r_column_blocks/block_colword_arc.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`12|34` and `TWO_TURN_GROUPINGS = ("1|2|34", "1|23|4", "12|3|4")`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`, `ALL_RINGS`, `Composition.region`, `Region.holds`), `box.wheel.envelope`, `box.wheel.arcs`, `box.sources.wheel.glyphs(2)`, `box.sources.f66r`, and `box.sources.pages`. Pre-registration: [plan.md](plan.md) (committed before code at `4a069b0f`, seed `20261221`, zero parameter deviations). `remotefox`, `zl`, and `it` are three transcriptions of the same `f66r` sites (transcription independence, not independent replication).

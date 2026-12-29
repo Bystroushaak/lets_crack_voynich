@@ -1,23 +1,23 @@
 # What follows one, two or three e after k or t? (I580)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_e"
-rodina = "astra"
-co = "Move the I578 exception to e, enumerate the state paths and compare the following unit in prose."
-otazka = "Does a third e restore the setting after the first? Can one key supply both qok and qot branches?"
-mira = "Exact paths, held-folio next-unit scores, distance to a recorded space and optimistic reference shortfalls."
-nula = "Compare a fixed e contact, an exceptional first e and an alternating e contact. Match the entire prefix through the gallows."
-kontrola = "VM2, both k locations, all homes and starts, agreement, ZL, IT, spelling deduplication, planted keys and 43 folded books."
-skript = "data/results/2026-12-17_bench_e/paths_e.py"
-verdikt = "open"
-vysledek = "Four homes alternate after k or t. Among 133 matched triples, one further unit ends the word at rates of 21%, 48% and 71% for e, ee and eee. Much of the apparent preference for the double run can come from proximity to a space."
-fakta = ["I580"]
+date = "2026-12-17"
+name = "bench_e"
+family = "astra"
+what = "Move the I578 exception to e, enumerate the state paths and compare the following unit in prose."
+question = "Does a third e restore the setting after the first? Can one key supply both qok and qot branches?"
+measure = "Exact paths, held-folio next-unit scores, distance to a recorded space and optimistic reference shortfalls."
+null = "Compare a fixed e contact, an exceptional first e and an alternating e contact. Match the entire prefix through the gallows."
+control = "VM2, both k locations, all homes and starts, agreement, ZL, IT, spelling deduplication, planted keys and 43 folded books."
+script = "data/results/2026-12-17_bench_e/paths_e.py"
+verdict = "open"
+result = "Four homes alternate after k or t. Among 133 matched triples, one further unit ends the word at rates of 21%, 48% and 71% for e, ee and eee. Much of the apparent preference for the double run can come from proximity to a space."
+facts = ["I580"]
 commit = "95060f5e"
-skripty = ["data/results/2026-12-17_bench_e/calibrate_e.py", "data/results/2026-12-17_bench_e/capacity_e.py", "data/results/2026-12-17_bench_e/endings_e.py", "data/results/2026-12-17_bench_e/joint_e.py", "data/results/2026-12-17_bench_e/parity_e.py", "data/results/2026-12-17_bench_e/paths_e.py"]
-soubory = ["calibrate.tsv", "calibrate.txt", "capacity.tsv", "capacity.txt", "endings.tsv", "endings.txt", "joint.tsv", "joint.txt", "parity.tsv", "parity.txt", "parity_plan.md", "paths.tsv", "paths.txt", "plan.md", "sites.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_e/calibrate_e.py", "data/results/2026-12-17_bench_e/capacity_e.py", "data/results/2026-12-17_bench_e/endings_e.py", "data/results/2026-12-17_bench_e/joint_e.py", "data/results/2026-12-17_bench_e/parity_e.py", "data/results/2026-12-17_bench_e/paths_e.py"]
+files = ["calibrate.tsv", "calibrate.txt", "capacity.tsv", "capacity.txt", "endings.tsv", "endings.txt", "joint.tsv", "joint.txt", "parity.tsv", "parity.txt", "parity_plan.md", "paths.tsv", "paths.txt", "plan.md", "sites.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **The more e marks follow k or t, the more often the next unit ends

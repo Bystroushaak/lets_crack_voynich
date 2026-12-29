@@ -1,22 +1,22 @@
 # M43 (Direction c from M38): Minimal reversible 1-step table automaton (no natural language) vs Currier B — residual map
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m43_minimal_1step_residuals"
-rodina = "astrolab_lab"
-co = "A fully reversible table generator driven by uniform random choices only (zero plaintext), holding just the 1-step seam (E_t, B_t) -> P_{t+1}, the blocker -m -> w0 and a paragraph vocabulary, compared on 12 metrics with Currier B."
-otazka = "Which residuals of Currier B does a minimal 1-step table automaton without natural language not produce?"
-mira = "Twelve metrics of M43 against Currier B ZL and IT (h2, rigidity A3, I(M;E), paragraph jump, dF5_tok and dF5_typ, TTR1k, AA% vs ABA%, dL1 and dL2 on ME_col, E->M and E->E information) and the residual B minus M43."
-nula = "Not stated in RESULT.md as a separate null; the comparison is machine against the real Currier B ZL and IT corpora."
-kontrola = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
-skript = "data/results/2026-12-24_lab_m43_minimal_1step_residuals/machine.py"
-verdikt = "partly"
-vysledek = "The machine hits h2 2.01 b, rigidity 0.817, I(M;E) 0.401 b and paragraph jump +0.78 pp, but misses TTR1k 0.357 vs 0.495, dL2 -0.22 vs +0.95 pp, E->M -1.0 vs +26.6 mbit and E->E +9.4 vs +25.8 mbit."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m43_minimal_1step_residuals/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m43_minimal_1step_residuals/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m43_minimal_1step_residuals"
+family = "astrolab_lab"
+what = "A fully reversible table generator driven by uniform random choices only (zero plaintext), holding just the 1-step seam (E_t, B_t) -> P_{t+1}, the blocker -m -> w0 and a paragraph vocabulary, compared on 12 metrics with Currier B."
+question = "Which residuals of Currier B does a minimal 1-step table automaton without natural language not produce?"
+measure = "Twelve metrics of M43 against Currier B ZL and IT (h2, rigidity A3, I(M;E), paragraph jump, dF5_tok and dF5_typ, TTR1k, AA% vs ABA%, dL1 and dL2 on ME_col, E->M and E->E information) and the residual B minus M43."
+null = "Not stated in RESULT.md as a separate null; the comparison is machine against the real Currier B ZL and IT corpora."
+control = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
+script = "data/results/2026-12-24_lab_m43_minimal_1step_residuals/machine.py"
+verdict = "partly"
+result = "The machine hits h2 2.01 b, rigidity 0.817, I(M;E) 0.401 b and paragraph jump +0.78 pp, but misses TTR1k 0.357 vs 0.495, dL2 -0.22 vs +0.95 pp, E->M -1.0 vs +26.6 mbit and E->E +9.4 vs +25.8 mbit."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m43_minimal_1step_residuals/machine.py"]
+files = ["data/results/2026-12-24_lab_m43_minimal_1step_residuals/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m43_minimal_1step_residuals, lab code M43), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

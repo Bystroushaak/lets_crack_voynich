@@ -1,25 +1,25 @@
 # 2026-10-09 f57v_words_among_kinds
 
 ```toml
-jmeno = "f57v_words_among_kinds"
-datum = 2026-10-09
+name = "f57v_words_among_kinds"
+date = 2026-10-09
 datum_zdroj = "git: commit c54c91a4, which added the oldest file"
-rodina = ""
-co = "A first look at the question of RemoteFox of 9."
-otazka = "A first look at the question of RemoteFox of 9 Oct 2026 (remotefox_analyza_kola.md, the chapter of semantic theories): if the whole text is enciphered, what is the cipher aid itself written in? Are the words on the wheel of f57v written like the text of paragraphs, like the labels by drawings, like the texts written in circles, or like none of them?"
-mira = "For a list of words: the share that stands nowhere else in the book, the share that stands elsewhere more than FEW times, the share that is one word of the pattern (unglued.fits on the word with the free forms merged), the share that starts with o and with q, and the glyphs a word."
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f57v_words_among_kinds.py"
-skripty = ["scripts/archive/analysis/f57v_words_among_kinds.py"]
+family = ""
+what = "A first look at the question of RemoteFox of 9."
+question = "A first look at the question of RemoteFox of 9 Oct 2026 (remotefox_analyza_kola.md, the chapter of semantic theories): if the whole text is enciphered, what is the cipher aid itself written in? Are the words on the wheel of f57v written like the text of paragraphs, like the labels by drawings, like the texts written in circles, or like none of them?"
+measure = "For a list of words: the share that stands nowhere else in the book, the share that stands elsewhere more than FEW times, the share that is one word of the pattern (unglued.fits on the word with the free forms merged), the share that starts with o and with q, and the glyphs a word."
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f57v_words_among_kinds.py"
+scripts = ["scripts/archive/analysis/f57v_words_among_kinds.py"]
 commit = "c54c91a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_words_among_kinds_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_words_among_kinds_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 A first look at the question of RemoteFox of 9.

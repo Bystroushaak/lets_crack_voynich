@@ -1,25 +1,25 @@
 # 2026-10-07 state_line_cycle_hand1
 
 ```toml
-jmeno = "state_line_cycle_hand1"
-datum = 2026-10-07
+name = "state_line_cycle_hand1"
+date = 2026-10-07
 datum_zdroj = "git: commit 5cccca38, which added the oldest file"
-rodina = ""
-co = "Is there a schedule of settings by lines in the text?"
-otazka = "Is the cycle of three lines in hand 1 a cycle, or the place on the page, or chance? (follows FAKTA I51)"
-mira = "That of state_line_cycle.py, the label of the line as the state: what it tells of the next word once the word is known, as the difference from the same lines with their inner words scrambled, in spreads of the scrambled."
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/state_line_cycle_hand1.py"
-skripty = ["scripts/archive/analysis/state_line_cycle_hand1.py"]
+family = ""
+what = "Is there a schedule of settings by lines in the text?"
+question = "Is the cycle of three lines in hand 1 a cycle, or the place on the page, or chance? (follows FAKTA I51)"
+measure = "That of state_line_cycle.py, the label of the line as the state: what it tells of the next word once the word is known, as the difference from the same lines with their inner words scrambled, in spreads of the scrambled."
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/state_line_cycle_hand1.py"
+scripts = ["scripts/archive/analysis/state_line_cycle_hand1.py"]
 commit = "5cccca38"
-verdikt = ""
-vysledek = "For hands 2 and 3 there is no schedule in which the place of a line in a cycle of 2 to 7 by itself changes the whole table: manuscript at most +2.3 deviations, planted table +13.4 (without nulls +11.3 to +13.4, with a quarter of nulls +3.0 to +7.7). A cycle with the seam at once falls weakly (+2.4 to +4.5 without nulls), a cycle of two −0.8 to +0.6. For hand 1 the test has no power; a cycle of three comes out above random numberings (+2.5 to +3.8, sixty random ones at most +2.4 to +3.1), but the position on the page cannot be excluded (a third of the page +2.2 and +1.9). A trace, not a finding. · I51: A schedule of settings by lines, in which the place in a cycle by itself changes the whole table, is not there for hands 2 and 3 (a cycle with the seam at once falls weakly, with a quarter of nulls the test does not tell it apart); for hand 1 a trace of a cycle of three, which the test does not decide (line number on the page modulo 2 to 7 as a state, hands 2 and 3, five forms: −0.8 to +2.3 deviations (length 6: +1.2 / +0.8 / −0.8 / +0.3 / +0.6; length 2: −0.8 to +0.6); 8 random numberings −1.6 to +3.0; seam inside a cycle −0.9 to +4.0, first sign of the line inside a cycle −1.8 to +0.9. Hand 1, length 3: +2.5 / +2.9 / +3.3 / +2.5 / +3.8, random numberings at most +2.1 / +1.3 / +1.6 / +2.4 / +1.4; length 6 +1.4 to +3.5, length 7 +1.1 to +3.3)"
+verdict = ""
+result = "For hands 2 and 3 there is no schedule in which the place of a line in a cycle of 2 to 7 by itself changes the whole table: manuscript at most +2.3 deviations, planted table +13.4 (without nulls +11.3 to +13.4, with a quarter of nulls +3.0 to +7.7). A cycle with the seam at once falls weakly (+2.4 to +4.5 without nulls), a cycle of two −0.8 to +0.6. For hand 1 the test has no power; a cycle of three comes out above random numberings (+2.5 to +3.8, sixty random ones at most +2.4 to +3.1), but the position on the page cannot be excluded (a third of the page +2.2 and +1.9). A trace, not a finding. · I51: A schedule of settings by lines, in which the place in a cycle by itself changes the whole table, is not there for hands 2 and 3 (a cycle with the seam at once falls weakly, with a quarter of nulls the test does not tell it apart); for hand 1 a trace of a cycle of three, which the test does not decide (line number on the page modulo 2 to 7 as a state, hands 2 and 3, five forms: −0.8 to +2.3 deviations (length 6: +1.2 / +0.8 / −0.8 / +0.3 / +0.6; length 2: −0.8 to +0.6); 8 random numberings −1.6 to +3.0; seam inside a cycle −0.9 to +4.0, first sign of the line inside a cycle −1.8 to +0.9. Hand 1, length 3: +2.5 / +2.9 / +3.3 / +2.5 / +3.8, random numberings at most +2.1 / +1.3 / +1.6 / +2.4 / +1.4; length 6 +1.4 to +3.5, length 7 +1.1 to +3.3)"
 zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is there a schedule of settings by lines in the text?; docs/fakta/fakta.toml I51"
-fakta = ["I51"]
-soubory = ["state_line_cycle_hand1_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = ["I51"]
+files = ["state_line_cycle_hand1_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Is there a schedule of settings by lines in the text?

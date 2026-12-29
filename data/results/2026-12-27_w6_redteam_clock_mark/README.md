@@ -1,22 +1,22 @@
 # Independent replication of I680 (within-line gallows clock) and I684 (extra sign at a line start): both claims reproduce, the recorded recount numbers do not trace exactly
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w6_redteam_clock_mark"
-rodina = ""
-co = "Independent red-team replication of I680 (within-line gallows clock) and I684 (extra sign at a line start when the base clashes with the line above) from box.sources, with planted, shuffled and one-step-chain controls."
-otazka = "Do I680 and I684 reproduce independently under planted and structure-preserving controls, and do the recorded numbers in the fact rows trace to a script and output?"
-mira = "I680: within-line fixed-effects OLS coefficients bG (per earlier gallows word) and bO (per earlier other word) in percentage points and z for t/(k+t) and has_ee on interior k/t words of Currier B lines (REVA, ZL, IT). I684: marked-at-clash vs a 500-deal same-base-first null over starts.tsv (ZL), two cuts (starts letter/base; E14) and two paragraph segmentations (LENIENT, STRICT)."
-nula = "I680: 500 one-step word-chain texts preserving line lengths and the word-level seam; 100 within-line word shuffles; synthetic CUMUL and POS plants. I684: same-base-first deal of the mark flag; synthetic COLLISION and INDEPENDENT mark plants."
-kontrola = "CUMUL plant t bG +5.05 (z +6.8), ee bG -4.71 (z -7.5); POS plant t bG +4.84, bO +5.12; SHUFFLE mean |bG| 0.38 / 0.28 pp and 1 % |z|>=3; CHAIN bG_t +1.14 +- 0.48 pp, seam gap +23.19 vs +24.52 pp, observed REVA t above 0/500 draws and ee below 1/500. I684 COLLISION plant mean z +16.51 (A) / +21.55 (B), 20/20 texts; INDEPENDENT mean z -0.07 / +0.22, 0/30 and 1/30 texts. All gates passed."
-skript = "data/results/2026-12-27_w6_redteam_clock_mark/redteam_clock_mark.py"
-verdikt = "partly"
-vysledek = "Both claims reproduce independently with all controls passing (I680 REVA: t bG +2.75 pp z +7.0, ee -2.76 z -7.9, chain-null p 0.002 / 0.004; I684 A: 92 clashes 73 marked vs 47.4 +- 4.1, z +6.2 lenient and 80/61 vs 40.9 +- 3.9, z +5.2 strict; B z +1.7 weak), but the fact rows' exact numbers do not trace: I680 quotes +2.84 / -2.79 (z +7.3 / -8.8) vs the lab and our +2.76 / -2.76 (z +7.0 / -7.9), and I684 quotes 1068 lines, 72 marked, 90 clashes, 39 marked, 35.4 +- 3.3, 89/500 vs our lenient 1294, 73, 92, 40, 33.5 +- 3.8, 28/500 (the lab's 61/80 and 38/88 are reproduced exactly)."
-fakta = []
-skripty = ["data/results/2026-12-27_w6_redteam_clock_mark/redteam_clock_mark.py"]
-soubory = ["data/results/2026-12-27_w6_redteam_clock_mark/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w6_redteam_clock_mark"
+family = ""
+what = "Independent red-team replication of I680 (within-line gallows clock) and I684 (extra sign at a line start when the base clashes with the line above) from box.sources, with planted, shuffled and one-step-chain controls."
+question = "Do I680 and I684 reproduce independently under planted and structure-preserving controls, and do the recorded numbers in the fact rows trace to a script and output?"
+measure = "I680: within-line fixed-effects OLS coefficients bG (per earlier gallows word) and bO (per earlier other word) in percentage points and z for t/(k+t) and has_ee on interior k/t words of Currier B lines (REVA, ZL, IT). I684: marked-at-clash vs a 500-deal same-base-first null over starts.tsv (ZL), two cuts (starts letter/base; E14) and two paragraph segmentations (LENIENT, STRICT)."
+null = "I680: 500 one-step word-chain texts preserving line lengths and the word-level seam; 100 within-line word shuffles; synthetic CUMUL and POS plants. I684: same-base-first deal of the mark flag; synthetic COLLISION and INDEPENDENT mark plants."
+control = "CUMUL plant t bG +5.05 (z +6.8), ee bG -4.71 (z -7.5); POS plant t bG +4.84, bO +5.12; SHUFFLE mean |bG| 0.38 / 0.28 pp and 1 % |z|>=3; CHAIN bG_t +1.14 +- 0.48 pp, seam gap +23.19 vs +24.52 pp, observed REVA t above 0/500 draws and ee below 1/500. I684 COLLISION plant mean z +16.51 (A) / +21.55 (B), 20/20 texts; INDEPENDENT mean z -0.07 / +0.22, 0/30 and 1/30 texts. All gates passed."
+script = "data/results/2026-12-27_w6_redteam_clock_mark/redteam_clock_mark.py"
+verdict = "partly"
+result = "Both claims reproduce independently with all controls passing (I680 REVA: t bG +2.75 pp z +7.0, ee -2.76 z -7.9, chain-null p 0.002 / 0.004; I684 A: 92 clashes 73 marked vs 47.4 +- 4.1, z +6.2 lenient and 80/61 vs 40.9 +- 3.9, z +5.2 strict; B z +1.7 weak), but the fact rows' exact numbers do not trace: I680 quotes +2.84 / -2.79 (z +7.3 / -8.8) vs the lab and our +2.76 / -2.76 (z +7.0 / -7.9), and I684 quotes 1068 lines, 72 marked, 90 clashes, 39 marked, 35.4 +- 3.3, 89/500 vs our lenient 1294, 73, 92, 40, 33.5 +- 3.8, 28/500 (the lab's 61/80 and 38/88 are reproduced exactly)."
+facts = []
+scripts = ["data/results/2026-12-27_w6_redteam_clock_mark/redteam_clock_mark.py"]
+files = ["data/results/2026-12-27_w6_redteam_clock_mark/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Brick `W6.REDTEAM.02` (parent `W6.CONTROL.01`). Pre-registration frozen before the final run:

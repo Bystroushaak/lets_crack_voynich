@@ -1,22 +1,22 @@
 # Check of the clocks and memories along a line: make-up of the lines and the word chain (corrects `drift_clock`, `e_ladder`, `discs_in_turn`, M60, M61)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_clock_null_check"
-rodina = "astrolab_lab"
-co = "A check of the claim that something changes along a line with the number of gallows words before a word (k to t, long run of e, ending -edy) and that the hand's memory has two clocks: the same fit on a text with the gallows words dealt inside their lines, and on chain texts that have the seam and no state."
-otazka = "How much of the slopes found along a line is the make-up of the lines and a one-step word-to-word link (the seam), not a clock or a memory of the hand?"
-mira = "Slopes of the share of k/t, of long runs of e and of the ending -edy, in points of share per gallows word before / per other word before, at places w2 to w-3 of lines of seven and more words (5 580 ZL / 5 549 IT words); memories of discs_in_turn counted by its own code."
-nula = "The same fit on 40 texts with the gallows words dealt inside their lines (should give zero), and on 30 chain texts per row in which every next word is drawn from the words that follow a word with the same last sign, or the same word, or from all words."
-kontrola = "The dealt text gives zero when the mean of the line is taken off (for example t +2.84 against -0.05 +- 0.79) but not with the (folio, line length) means of M60 (t +1.21 +- 0.31 / -0.67 +- 0.35); the chain texts give the -edy slope in full and the long run and the memories largely."
-skript = "data/results/2026-12-24_lab_clock_null_check/machine.py"
-verdikt = "no"
-vysledek = "-edy on a gallows -2.67 against chain by last sign -2.30 +- 0.50 (z -0.7); long run on a gallows -3.79 against chain by whole word -2.21 +- 0.65 (z -2.4, IT -1.3); t on a gallows +2.84 against chain by whole word +1.17 +- 0.80 (z +2.1)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_clock_null_check/machine.py"]
-soubory = ["data/results/2026-12-24_lab_clock_null_check/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_clock_null_check"
+family = "astrolab_lab"
+what = "A check of the claim that something changes along a line with the number of gallows words before a word (k to t, long run of e, ending -edy) and that the hand's memory has two clocks: the same fit on a text with the gallows words dealt inside their lines, and on chain texts that have the seam and no state."
+question = "How much of the slopes found along a line is the make-up of the lines and a one-step word-to-word link (the seam), not a clock or a memory of the hand?"
+measure = "Slopes of the share of k/t, of long runs of e and of the ending -edy, in points of share per gallows word before / per other word before, at places w2 to w-3 of lines of seven and more words (5 580 ZL / 5 549 IT words); memories of discs_in_turn counted by its own code."
+null = "The same fit on 40 texts with the gallows words dealt inside their lines (should give zero), and on 30 chain texts per row in which every next word is drawn from the words that follow a word with the same last sign, or the same word, or from all words."
+control = "The dealt text gives zero when the mean of the line is taken off (for example t +2.84 against -0.05 +- 0.79) but not with the (folio, line length) means of M60 (t +1.21 +- 0.31 / -0.67 +- 0.35); the chain texts give the -edy slope in full and the long run and the memories largely."
+script = "data/results/2026-12-24_lab_clock_null_check/machine.py"
+verdict = "no"
+result = "-edy on a gallows -2.67 against chain by last sign -2.30 +- 0.50 (z -0.7); long run on a gallows -3.79 against chain by whole word -2.21 +- 0.65 (z -2.4, IT -1.3); t on a gallows +2.84 against chain by whole word +1.17 +- 0.80 (z +2.1)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_clock_null_check/machine.py"]
+files = ["data/results/2026-12-24_lab_clock_null_check/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_clock_null_check), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

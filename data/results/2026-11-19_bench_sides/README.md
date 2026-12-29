@@ -1,21 +1,21 @@
 # 2026-11-19 bench_sides
 
 ```toml
-jmeno = "bench_sides"
-datum = 2026-11-19
-co = "Words around a word with a bench (`ckh`, `cth`, `cph`, `cfh`) against words around a word with the same gallows bare: is it visible in the text that a bench changes the quarter or the setting of the wheel?"
-otazka = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"are we able to see in the text whether the cth signs in a bench somehow change quadrants? … have we tried it on more pages and do we see some patterns?\""
-mira = "A word with one gallows is a pivot; a pivot with a bench against a bare pivot of the same page, the same gallows and the same last sign (`same_start` additionally the same first sign). The distance (half of the sum of differences of shares) of the start of the word after the pivot and one further, of the end of the word before the pivot and one further; the starts of all words of a line before the pivot against all after it; `p` against `f` on both sides of a bench `ckh` / `cth`; by pages."
-nula = "The label of a bench dealt anew within groups (500 dealings), z and the number of dealings as far."
-kontrola = "Without a planted text: every \"ne\" is weak."
-skript = "scripts/analysis/kolo/bench_sides.py sides | split | same_start"
+name = "bench_sides"
+date = 2026-11-19
+what = "Words around a word with a bench (`ckh`, `cth`, `cph`, `cfh`) against words around a word with the same gallows bare: is it visible in the text that a bench changes the quarter or the setting of the wheel?"
+question = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"are we able to see in the text whether the cth signs in a bench somehow change quadrants? … have we tried it on more pages and do we see some patterns?\""
+measure = "A word with one gallows is a pivot; a pivot with a bench against a bare pivot of the same page, the same gallows and the same last sign (`same_start` additionally the same first sign). The distance (half of the sum of differences of shares) of the start of the word after the pivot and one further, of the end of the word before the pivot and one further; the starts of all words of a line before the pivot against all after it; `p` against `f` on both sides of a bench `ckh` / `cth`; by pages."
+null = "The label of a bench dealt anew within groups (500 dealings), z and the number of dealings as far."
+control = "Without a planted text: every \"ne\" is weak."
+script = "scripts/analysis/kolo/bench_sides.py sides | split | same_start"
 commit = "see git log"
-verdikt = "weak no: the influence of the bench reaches only one word, the lines before and after a bench do not differ, `p`/`f` does not switch across a bench; what changes on the neighbouring word is the known seam (I330) or the spelling of the word; the only new trace (after a word with a bench inside, `ch` does not start) is only in language A and on four pages and was selected after viewing"
-vysledek = "The word one further before and after the pivot nothing (A z −0.5 and +1.2, B z −0.2 and −0.4), the line before against the line after nothing (A z 0.0, B z +1.7). `p`/`f` across a bench `ckh`/`cth` the same letter A 13 of 16, B 19 of 25 (without a bench between 0.64 and 0.67). After `-n` a bench only at the start of a word (A z +12.5, B z +5.3); for a bench inside a word after matching the first sign of the word B z +1.1. After a word with a bench inside the next word begins with `ch` in A 0.09 against 0.32 (5 of 500), on four pages 1 of 27 against 17 of 69, in B not (0.15 against 0.13)."
-fakta = ["I343"]
-soubory = ["sides_run.txt", "split_run.txt", "same_start_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 20 Nov 2026)"
+verdict = "weak no: the influence of the bench reaches only one word, the lines before and after a bench do not differ, `p`/`f` does not switch across a bench; what changes on the neighbouring word is the known seam (I330) or the spelling of the word; the only new trace (after a word with a bench inside, `ch` does not start) is only in language A and on four pages and was selected after viewing"
+result = "The word one further before and after the pivot nothing (A z −0.5 and +1.2, B z −0.2 and −0.4), the line before against the line after nothing (A z 0.0, B z +1.7). `p`/`f` across a bench `ckh`/`cth` the same letter A 13 of 16, B 19 of 25 (without a bench between 0.64 and 0.67). After `-n` a bench only at the start of a word (A z +12.5, B z +5.3); for a bench inside a word after matching the first sign of the word B z +1.1. After a word with a bench inside the next word begins with `ch` in A 0.09 against 0.32 (5 of 500), on four pages 1 of 27 against 17 of 69, in B not (0.15 against 0.13)."
+facts = ["I343"]
+files = ["sides_run.txt", "split_run.txt", "same_start_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 20 Nov 2026)"
 ```
 
 ## Why

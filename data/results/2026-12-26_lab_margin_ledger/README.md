@@ -1,22 +1,22 @@
 # margin_ledger: where the writing ends, half of the words with a run of `e` are missing and they stand there in no other form; only `am` belongs to the right margin
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_margin_ledger"
-rodina = "astrolab_lab"
-co = "Machine MarginRule(inside -> margin), in which the last word of a line may be written with another ending (edy -> dy, l -> ly, l -> ldy, aiin -> am and others), one flag per line, read both ways for 32 rules on 2413/2413 (ZL) and 2405/2405 (IT) lines."
-otazka = "Do the missing words with a run of e stand at the margin in another form, is it only the shortness of the last word, or does it belong to the line break, and which forms belong to the right margin?"
-mira = "The share of endings at the penultimate and the last place; a mixture (EM) of the last words of one form against the words that each rule would write from the words inside the lines; the count of words with a run of e against the same lengths dealt from the penultimate place; three places where the writing ends (before a drawing in a line, the last word of a line, the last word of a paragraph)."
-nula = "The last words dealt again from words of the same length of the penultimate place, and the words of the same length from the inside of the lines for the three places where the writing ends."
-kontrola = "The same code on the penultimate place as a check and plants on the words of the penultimate place (for example holes dy 0.52 of 0.46, ly and ry 0.69 and with the mixtures 0.35-0.38 of 0.50, am family 0.90, plant half left out z -14.6 / -12.7)."
-skript = "data/results/2026-12-26_lab_margin_ledger/machine.py"
-verdikt = "partly"
-vysledek = "In Currier B (ZL / IT) the words with a run of e are 11.0 / 10.8 % of the last places against 23.7 +- 0.8 / 22.3 +- 0.9 % with the same lengths dealt (z -15.8 / -13.1), of the missing 19.1 / 18.5 points at most 2.9 / 2.8 are found in a shorter form at the margin, while -ly, -ry are words in -l, -r with y added (0.81 / 0.79) and am stands for the family a (0.69)."
-fakta = ["I685"]
-skripty = ["data/results/2026-12-26_lab_margin_ledger/machine.py"]
-soubory = ["data/results/2026-12-26_lab_margin_ledger/run.txt"]
-data_v_gitu = true
-vyplneno = "26 Dec 2026"
+date = "2026-12-26"
+name = "lab_margin_ledger"
+family = "astrolab_lab"
+what = "Machine MarginRule(inside -> margin), in which the last word of a line may be written with another ending (edy -> dy, l -> ly, l -> ldy, aiin -> am and others), one flag per line, read both ways for 32 rules on 2413/2413 (ZL) and 2405/2405 (IT) lines."
+question = "Do the missing words with a run of e stand at the margin in another form, is it only the shortness of the last word, or does it belong to the line break, and which forms belong to the right margin?"
+measure = "The share of endings at the penultimate and the last place; a mixture (EM) of the last words of one form against the words that each rule would write from the words inside the lines; the count of words with a run of e against the same lengths dealt from the penultimate place; three places where the writing ends (before a drawing in a line, the last word of a line, the last word of a paragraph)."
+null = "The last words dealt again from words of the same length of the penultimate place, and the words of the same length from the inside of the lines for the three places where the writing ends."
+control = "The same code on the penultimate place as a check and plants on the words of the penultimate place (for example holes dy 0.52 of 0.46, ly and ry 0.69 and with the mixtures 0.35-0.38 of 0.50, am family 0.90, plant half left out z -14.6 / -12.7)."
+script = "data/results/2026-12-26_lab_margin_ledger/machine.py"
+verdict = "partly"
+result = "In Currier B (ZL / IT) the words with a run of e are 11.0 / 10.8 % of the last places against 23.7 +- 0.8 / 22.3 +- 0.9 % with the same lengths dealt (z -15.8 / -13.1), of the missing 19.1 / 18.5 points at most 2.9 / 2.8 are found in a shorter form at the margin, while -ly, -ry are words in -l, -r with y added (0.81 / 0.79) and am stands for the family a (0.69)."
+facts = ["I685"]
+scripts = ["data/results/2026-12-26_lab_margin_ledger/machine.py"]
+files = ["data/results/2026-12-26_lab_margin_ledger/run.txt"]
+data_in_git = true
+filled = "26 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_margin_ledger), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code.

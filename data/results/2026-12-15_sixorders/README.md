@@ -1,23 +1,23 @@
 # 1234 ranks fifth of six in the manuscript and every G9 draw (I530)
 
 ```toml
-datum = 2026-12-15
-jmeno = "sixorders"
-rodina = "astra"
-co = "Apply the six quadrant cycles to I529 with paired unrestricted counts."
-otazka = "Does the 1234 cycle win on held-out B and benefit from the written order of words?"
-mira = "Rank by raw hits and change in the loss due to the quadrant rule, per eligible q window."
-nula = "39 within-segment permutations of each stream, paired across readers."
-kontrola = "Replay I529 totals, verify rotation symmetry and check all manuscript types in both directions."
-skript = "data/results/2026-12-15_sixorders/report530.py"
-verdikt = "no"
-vysledek = "1234 ranks fifth in all 34 panels. It loses 52 held-out sites against 22 for 1243. Its paired gain is 1.253 points. An exploratory split locates 1.065 points before q."
-fakta = ["I530"]
-skripty = ["data/results/2026-12-15_sixorders/check.py", "data/results/2026-12-15_sixorders/explain.py", "data/results/2026-12-15_sixorders/fixed.py", "data/results/2026-12-15_sixorders/orders.cpp", "data/results/2026-12-15_sixorders/report530.py", "data/results/2026-12-15_sixorders/six.py"]
+date = 2026-12-15
+name = "sixorders"
+family = "astra"
+what = "Apply the six quadrant cycles to I529 with paired unrestricted counts."
+question = "Does the 1234 cycle win on held-out B and benefit from the written order of words?"
+measure = "Rank by raw hits and change in the loss due to the quadrant rule, per eligible q window."
+null = "39 within-segment permutations of each stream, paired across readers."
+control = "Replay I529 totals, verify rotation symmetry and check all manuscript types in both directions."
+script = "data/results/2026-12-15_sixorders/report530.py"
+verdict = "no"
+result = "1234 ranks fifth in all 34 panels. It loses 52 held-out sites against 22 for 1243. Its paired gain is 1.253 points. An exploratory split locates 1.065 points before q."
+facts = ["I530"]
+scripts = ["data/results/2026-12-15_sixorders/check.py", "data/results/2026-12-15_sixorders/explain.py", "data/results/2026-12-15_sixorders/fixed.py", "data/results/2026-12-15_sixorders/orders.cpp", "data/results/2026-12-15_sixorders/report530.py", "data/results/2026-12-15_sixorders/six.py"]
 commit = "0b251669"
-soubory = ["arms.tsv", "benches.tsv", "boundary.tsv", "check_run.txt", "counts.tsv", "explain_run.txt", "fixed.tsv", "fixed_run.txt", "fixed_summary.tsv", "manuscript.tsv", "positions.tsv", "report530_run.txt", "six_run.txt", "splits.tsv", "statistics.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["arms.tsv", "benches.tsv", "boundary.tsv", "check_run.txt", "counts.tsv", "explain_run.txt", "fixed.tsv", "fixed_run.txt", "fixed_summary.tsv", "manuscript.tsv", "positions.tsv", "report530_run.txt", "six_run.txt", "splits.tsv", "statistics.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **1234 ranks fifth of six by coverage in the manuscript and every G9 draw.** The same four cycles tie for first on both panels of all 17 texts. The [I529](../2026-12-15_g9control/README.md) result does not select 1234. A separate property survives the comparison. Of all six orders, 1234 benefits most from the manuscript's actual word order. The post hoc analysis below locates much of that benefit at a written boundary followed by q.

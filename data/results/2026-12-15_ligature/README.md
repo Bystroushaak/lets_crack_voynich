@@ -1,23 +1,23 @@
 # I518. Four bench expansions admit many paths, but coverage does not recover the rule (exploratory, post hoc after I506 and I510)
 
 ```toml
-datum = 2026-12-15
-jmeno = "ligature"
-rodina = "astra"
-co = "Bench gallows as written ligatures on complete paths"
-otazka = "Do fixed ligature expansions recover stretches and constrain the move that writes the gallows?"
-mira = "Complete-stretch coverage and d modulo 17 masks at each gallows"
-nula = "One within-stretch group shuffle, unrestricted concatenation and bare insertion controls"
-kontrola = "Independent probability reader, known legal paths and a post hoc all-offset scan"
-skript = "data/results/2026-12-15_ligature/report.py"
-verdikt = "partly"
-vysledek = "At (13,32) X admits 405 of 417. At (61,52) every rule admits all 417 even shuffled. Only one planted rule wins uniquely. Two local identities survive as conditional model constraints."
-fakta = ["I518"]
-skripty = ["data/results/2026-12-15_ligature/calibrate.py", "data/results/2026-12-15_ligature/grid_input.py", "data/results/2026-12-15_ligature/grid_report.py", "data/results/2026-12-15_ligature/ligature.py", "data/results/2026-12-15_ligature/report.py", "data/results/2026-12-15_ligature/verify_laws.py", "data/results/2026-12-15_ligature/verify_masks.py", "data/results/2026-12-15_ligature/all_offsets.cpp"]
+date = 2026-12-15
+name = "ligature"
+family = "astra"
+what = "Bench gallows as written ligatures on complete paths"
+question = "Do fixed ligature expansions recover stretches and constrain the move that writes the gallows?"
+measure = "Complete-stretch coverage and d modulo 17 masks at each gallows"
+null = "One within-stretch group shuffle, unrestricted concatenation and bare insertion controls"
+control = "Independent probability reader, known legal paths and a post hoc all-offset scan"
+script = "data/results/2026-12-15_ligature/report.py"
+verdict = "partly"
+result = "At (13,32) X admits 405 of 417. At (61,52) every rule admits all 417 even shuffled. Only one planted rule wins uniquely. Two local identities survive as conditional model constraints."
+facts = ["I518"]
+scripts = ["data/results/2026-12-15_ligature/calibrate.py", "data/results/2026-12-15_ligature/grid_input.py", "data/results/2026-12-15_ligature/grid_report.py", "data/results/2026-12-15_ligature/ligature.py", "data/results/2026-12-15_ligature/report.py", "data/results/2026-12-15_ligature/verify_laws.py", "data/results/2026-12-15_ligature/verify_masks.py", "data/results/2026-12-15_ligature/all_offsets.cpp"]
 commit = "e90ae047"
-soubory = ["calibrate_run.txt", "grid_report_run.txt", "masks.tsv", "offsets.tsv", "report_run.txt", "union.tsv", "verify_laws_run.txt", "verify_masks_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["calibrate_run.txt", "grid_report_run.txt", "masks.tsv", "offsets.tsv", "report_run.txt", "union.tsv", "verify_laws_run.txt", "verify_masks_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) and [supplement](supplement.md) were written before scoring. The offset scan and short identities followed the results. This test substitutes an output for each cXh, X in ktpf. [I510](../2026-12-15_benchchain/README.md) instead used silent shifts of the gap. A shift by 34 and a shift by zero coincide modulo 17. These measurements of an emitting move cannot confirm or contradict the silent shift assignments.

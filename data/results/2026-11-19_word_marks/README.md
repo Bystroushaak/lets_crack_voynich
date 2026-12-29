@@ -1,21 +1,21 @@
 # 2026-11-19 word_marks
 
 ```toml
-jmeno = "word_marks"
-datum = 2026-11-19
-co = "Marks of a word: the initial `q`, `ch` / `sh` anywhere and the final `dy` taken out of the word; is the remainder more often one piece of the wheel, do the marks say something about the ring or the quarter, what does the high slot of a word (`k t p f ch sh`) look like and can the start and the end of a word go by items of the wheel?"
-otazka = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"okay, continue, then try to somehow use it regarding the use of the wheel\"; 20 Nov 2026 before 00:26: \"ok, go on with it\""
-mira = "`out`: the share of words whose remainder after taking out three marks (a start / a sign anywhere / an ending) is one run of one item (or a whole item), the rank among all 1,716 triples that take out a similar number of signs (±0.03). `use`: the mutual information of a mark with the ring and the quarter of the item in which the remainder of the word stands, and with \"the same ring / quarter as the word before\". `high`: `k t p f ch sh` merged into one sign X in the text and on the wheel, the share of words as one run; frames of items with X and what the text puts into X. `start_end`: the start of a word (up to the high slot inclusive, `q` aside) as the start of an item and the end as the end of an item; the same item, neighbours along a ring (k = 1, 2), item under item at 68 turns; the same across a space."
-nula = "`out`: other triples of marks that take out a similar number of signs; `use`: rings and quarters dealt among items (1,000); `high`: six other signs merged in the same way (400 draws from 18 signs); `start_end`: a rotated ring with the items in a new order (120 orders for the walk, 40 for item under item)."
-kontrola = "Without a planted text: both \"ano\" and \"ne\" are weak."
-skript = "scripts/analysis/kolo/word_marks.py out | use | high | start_end"
+name = "word_marks"
+date = 2026-11-19
+what = "Marks of a word: the initial `q`, `ch` / `sh` anywhere and the final `dy` taken out of the word; is the remainder more often one piece of the wheel, do the marks say something about the ring or the quarter, what does the high slot of a word (`k t p f ch sh`) look like and can the start and the end of a word go by items of the wheel?"
+question = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"okay, continue, then try to somehow use it regarding the use of the wheel\"; 20 Nov 2026 before 00:26: \"ok, go on with it\""
+measure = "`out`: the share of words whose remainder after taking out three marks (a start / a sign anywhere / an ending) is one run of one item (or a whole item), the rank among all 1,716 triples that take out a similar number of signs (±0.03). `use`: the mutual information of a mark with the ring and the quarter of the item in which the remainder of the word stands, and with \"the same ring / quarter as the word before\". `high`: `k t p f ch sh` merged into one sign X in the text and on the wheel, the share of words as one run; frames of items with X and what the text puts into X. `start_end`: the start of a word (up to the high slot inclusive, `q` aside) as the start of an item and the end as the end of an item; the same item, neighbours along a ring (k = 1, 2), item under item at 68 turns; the same across a space."
+null = "`out`: other triples of marks that take out a similar number of signs; `use`: rings and quarters dealt among items (1,000); `high`: six other signs merged in the same way (400 draws from 18 signs); `start_end`: a rotated ring with the items in a new order (120 orders for the walk, 40 for item under item)."
+control = "Without a planted text: both \"ano\" and \"ne\" are weak."
+script = "scripts/analysis/kolo/word_marks.py out | use | high | start_end"
 commit = "see git log"
-verdikt = "weakly yes for `q`, `ch` and `dy` as marks outside a piece of the wheel (the rest of the word is one piece twice as often, among triples 3rd of 397, 90th of 791, 1st of 259); the marks do not tell the ring or the quadrant (no); the high place has four main starts `ok`, `ot`, `ch`, `sh` and the frames are items of the wheel, merging the six only slightly above random sixes; start and ending of a word by items of the wheel no, ring 4 across a space is the same thing as I327 / I328"
-vysledek = "Words as one run of one item: without marks 0.20 / 0.27 / 0.21, with `q`, `ch`, `dy` out 0.39 / 0.39 / 0.45 (four pages / A / B), with all four (`q`, `ch`, `sh`, `dy`) 0.45 / 0.46 / 0.50. A mark against the ring and the quarter: nothing above the dealt (the remainder can be placed for 0.14 to 0.16 of words). The six `k t p f ch sh` merged: 0.32 / 0.44 / 0.34 (with `q`, `dy` out 0.47 / 0.50 / 0.57) against other sixes 0.27 / 0.35 / 0.29 (equally good 5 to 49 of 400). Start + end inside a word the best 1 to 3 of 40."
-fakta = ["I354", "I355", "I356", "I357"]
-soubory = ["out_run.txt", "use_run.txt", "high_run.txt", "start_end_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 20 Nov 2026)"
+verdict = "weakly yes for `q`, `ch` and `dy` as marks outside a piece of the wheel (the rest of the word is one piece twice as often, among triples 3rd of 397, 90th of 791, 1st of 259); the marks do not tell the ring or the quadrant (no); the high place has four main starts `ok`, `ot`, `ch`, `sh` and the frames are items of the wheel, merging the six only slightly above random sixes; start and ending of a word by items of the wheel no, ring 4 across a space is the same thing as I327 / I328"
+result = "Words as one run of one item: without marks 0.20 / 0.27 / 0.21, with `q`, `ch`, `dy` out 0.39 / 0.39 / 0.45 (four pages / A / B), with all four (`q`, `ch`, `sh`, `dy`) 0.45 / 0.46 / 0.50. A mark against the ring and the quarter: nothing above the dealt (the remainder can be placed for 0.14 to 0.16 of words). The six `k t p f ch sh` merged: 0.32 / 0.44 / 0.34 (with `q`, `dy` out 0.47 / 0.50 / 0.57) against other sixes 0.27 / 0.35 / 0.29 (equally good 5 to 49 of 400). Start + end inside a word the best 1 to 3 of 40."
+facts = ["I354", "I355", "I356", "I357"]
+files = ["out_run.txt", "use_run.txt", "high_run.txt", "start_end_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 20 Nov 2026)"
 ```
 
 ## Why

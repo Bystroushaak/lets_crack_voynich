@@ -1,25 +1,25 @@
 # 2026-10-21 s3b_rank
 
 ```toml
-jmeno = "s3b_rank"
-datum = 2026-10-21
+name = "s3b_rank"
+date = 2026-10-21
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["s3b_rank_0243.txt", "s3b_rank_0342.txt", "s3b_rank_0442.txt", "s3b_rank_0527.txt", "s3b_rank_0627.txt", "s3b_rank_0728.txt", "s3b_rank_0827.txt", "s3b_rank_0927.txt", "s3b_rank_1037.txt", "s3b_rank_1137.txt", "s3b_rank_1237.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["s3b_rank_0243.txt", "s3b_rank_0342.txt", "s3b_rank_0442.txt", "s3b_rank_0527.txt", "s3b_rank_0627.txt", "s3b_rank_0728.txt", "s3b_rank_0827.txt", "s3b_rank_0927.txt", "s3b_rank_1037.txt", "s3b_rank_1137.txt", "s3b_rank_1237.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

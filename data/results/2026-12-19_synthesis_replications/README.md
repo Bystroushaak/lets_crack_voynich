@@ -1,22 +1,22 @@
 # Dual-transcription replications: I534 multiclass, I576 gradient & JF10R Skip-PPMI separation
 
 ```toml
-datum = 2026-12-21
-jmeno = "synthesis_replications"
-rodina = "audit"
-co = "Clean-room dual-transcription (ZL3b-n and IT2a-n) replication covering I534 multiclass, I576 context gradient, JF10R k_sig_99, and lag-separated/within-folio Skip-PPMI controls."
-otazka = "Do I534 and I576 isolate specific mechanisms across ZL3b-n and IT2a-n, and how much of JF10R's Skip-PPMI signal reflects page clustering versus short-range non-edit structure?"
-mira = "I534 line-position-controlled z-scores; I576 cXh/(cXh+Xch); global and within-folio Skip-PPMI k_sig_99 and excess_sv_mass across lag bands and strict edit<=1 zeroing."
-nula = "I534: 2,000 within-page L permutations. Skip-PPMI: 80 global shuffles (JF10R exact match) and 200 global or within-folio shuffles."
-kontrola = "Dual transcriptions (ZL3b-n, IT2a-n), bench-ligature removal (I534), peeled Latin/Italian controls, zero-MI and within-folio shuffles, exact JF10R exp17 match (57/101), and PYTHONHASHSEED invariance across {11, 42, 999}."
-skript = "data/results/2026-12-19_synthesis_replications/synthesis_replications.py"
-verdikt = "partly"
-vysledek = "I534 H3 shifts p/f (+6.63/+6.57), k (-3.83/-4.21), and t (-2.63/-2.20) with zero gf shift (-0.10/-0.31); H1 is flat. I576 follows a monotone left-context gradient (y 4.4% to sh 94.0% ZL; generic reversible digraph spread hits 99-100 pp in natural languages). JF10R k_sig_99 matches 57/101 (69/112 canonical); 71-75% of Voynich B's global excess_sv_mass is page clustering (19.81->5.84 ZL, 20.00->5.06 IT), while F:NoEd (4.88-5.20; l8-16 0.07-0.08) separates B from copy-mutate W50, topic cache W8, Alberti, 3-ring wheels, and Naibbe. Raw-word Semitic/agglutinative and cross-line wrap tests are held out of this PR pending normalized lineated controls and physical scan checks."
-fakta = ["I645"]
-skripty = ["data/results/2026-12-19_synthesis_replications/synthesis_replications.py", "data/results/2026-12-19_synthesis_replications/lag_separation_audit.py"]
-soubory = ["results.json", "lag_separation_results.json", "reproduce.sh"]
-data_v_gitu = true
-vyplneno = "21 Dec 2026"
+date = 2026-12-21
+name = "synthesis_replications"
+family = "audit"
+what = "Clean-room dual-transcription (ZL3b-n and IT2a-n) replication covering I534 multiclass, I576 context gradient, JF10R k_sig_99, and lag-separated/within-folio Skip-PPMI controls."
+question = "Do I534 and I576 isolate specific mechanisms across ZL3b-n and IT2a-n, and how much of JF10R's Skip-PPMI signal reflects page clustering versus short-range non-edit structure?"
+measure = "I534 line-position-controlled z-scores; I576 cXh/(cXh+Xch); global and within-folio Skip-PPMI k_sig_99 and excess_sv_mass across lag bands and strict edit<=1 zeroing."
+null = "I534: 2,000 within-page L permutations. Skip-PPMI: 80 global shuffles (JF10R exact match) and 200 global or within-folio shuffles."
+control = "Dual transcriptions (ZL3b-n, IT2a-n), bench-ligature removal (I534), peeled Latin/Italian controls, zero-MI and within-folio shuffles, exact JF10R exp17 match (57/101), and PYTHONHASHSEED invariance across {11, 42, 999}."
+script = "data/results/2026-12-19_synthesis_replications/synthesis_replications.py"
+verdict = "partly"
+result = "I534 H3 shifts p/f (+6.63/+6.57), k (-3.83/-4.21), and t (-2.63/-2.20) with zero gf shift (-0.10/-0.31); H1 is flat. I576 follows a monotone left-context gradient (y 4.4% to sh 94.0% ZL; generic reversible digraph spread hits 99-100 pp in natural languages). JF10R k_sig_99 matches 57/101 (69/112 canonical); 71-75% of Voynich B's global excess_sv_mass is page clustering (19.81->5.84 ZL, 20.00->5.06 IT), while F:NoEd (4.88-5.20; l8-16 0.07-0.08) separates B from copy-mutate W50, topic cache W8, Alberti, 3-ring wheels, and Naibbe. Raw-word Semitic/agglutinative and cross-line wrap tests are held out of this PR pending normalized lineated controls and physical scan checks."
+facts = ["I645"]
+scripts = ["data/results/2026-12-19_synthesis_replications/synthesis_replications.py", "data/results/2026-12-19_synthesis_replications/lag_separation_audit.py"]
+files = ["results.json", "lag_separation_results.json", "reproduce.sh"]
+data_in_git = true
+filled = "21 Dec 2026"
 ```
 
 > **Disclosures (read first)**

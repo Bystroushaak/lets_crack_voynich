@@ -1,22 +1,22 @@
 # Recount of STRANGE, SCRIBES and PROPERTIES in today's wheel alphabet (I169 to I171)
 
 ```toml
-datum = "2026-12-28"
-jmeno = "reading_recount"
-rodina = ""
-co = "The numbers of STRANGE.md, SCRIBES.md and PROPERTIES.md that the recount of 23 Oct counted in the reading valid then (ch = e e, sh a bench with s or d, a sign in a bench e + sign + e), counted again in today's canon with the same measure functions."
-otazka = "What do the measures of the recount of 23 Oct (scripts/archive/analysis/canon_recount.py) give when ch and sh are signs of the wheel and a gallows in a bench is one sign off the wheel, and does any conclusion of the three pages change with them?"
-mira = "The measure functions of canon_recount.py imported unchanged (book_measures, hand_measures, order_measures and through them forward, facts, machines_grille.seam_bits, seam_rule, ending_typology, seam_languages, order_beyond_seam, repeats), and drawing_restart.placed. One function pointed to its new home: seam_table_canon.split moved verbatim to box.language.seam_table.split (fc75a42d). The text from box.sources, ZL and IT separately, each word in its first (canonical) reading."
-nula = "Each measure's own, as on 23 Oct (the shuffles of the original functions). No comparison with languages or machines is counted here; those stay from EVA."
-kontrola = "The same code under the profile BENCH_BEFORE_7NOV on ZL against the stored column canon tee s of results/2026-10-23_canon_recount/canon_recount_run.txt: 295 of 295 numbers agree to their printed precision (sections 1 to 5 exactly). In section 7 (start after a drawing) the control column is the old line reader itself (drawing_restart.read_lines parses the raw transcription its own way: it keeps ZL alternatives as a:b, drops ? and the words of ligatures in braces, so 947 lines differ from box.sources); box.sources under the same reading gives at most 0.5 points less (all hands: first behind a drawing 0.5027 against 0.504, inside broken lines 0.2647 against 0.2684). The difference between the old and the new numbers is thus the reading, apart from that text gap of section 7."
-skript = "data/results/2026-12-28_reading_recount/reading_recount.py"
-verdikt = "partly"
-vysledek = "Most conclusions of the pages hold in today's reading; two change. (1) Herbal A and herbal B differ in word length again: 3.34 to 3.43 against 3.65 to 3.69 units (23 Oct 4.17 against 4.24, EVA 3.76 against 4.21), less than in EVA. (2) The start after a drawing goes back to the EVA numbers (40 to 42 / 48 / 16 to 17 %): with sh a sign of its own the threefold difference between the start and the inside of a line holds, the twofold one of 23 Oct falls with the reading of sh. A sign carries 2.24 bits in B and 2.57 in A (23 Oct 2.06 to 2.12 and 2.27 to 2.33): still below every text of 503 except classical Chinese by syllables. Word length in B 3.93 to 3.99 units, sd / mean 0.40 to 0.42 (23 Oct 0.45, EVA 0.35, natural words 0.5 to 0.6). Hand 2 has 4.3 to 5.2 repeated fours per thousand (23 Oct 4.3 to 5.1), hands 1 and 3 none. The seam stays 0.24 to 0.26 bit; the last sign predicts the next word 1.63 to 1.65 times better than the word."
-fakta = ["I169", "I170", "I171"]
-skripty = ["data/results/2026-12-28_reading_recount/reading_recount.py", "scripts/archive/analysis/canon_recount.py"]
-soubory = ["reading_recount.py", "reading_recount_run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-28"
+name = "reading_recount"
+family = ""
+what = "The numbers of STRANGE.md, SCRIBES.md and PROPERTIES.md that the recount of 23 Oct counted in the reading valid then (ch = e e, sh a bench with s or d, a sign in a bench e + sign + e), counted again in today's canon with the same measure functions."
+question = "What do the measures of the recount of 23 Oct (scripts/archive/analysis/canon_recount.py) give when ch and sh are signs of the wheel and a gallows in a bench is one sign off the wheel, and does any conclusion of the three pages change with them?"
+measure = "The measure functions of canon_recount.py imported unchanged (book_measures, hand_measures, order_measures and through them forward, facts, machines_grille.seam_bits, seam_rule, ending_typology, seam_languages, order_beyond_seam, repeats), and drawing_restart.placed. One function pointed to its new home: seam_table_canon.split moved verbatim to box.language.seam_table.split (fc75a42d). The text from box.sources, ZL and IT separately, each word in its first (canonical) reading."
+null = "Each measure's own, as on 23 Oct (the shuffles of the original functions). No comparison with languages or machines is counted here; those stay from EVA."
+control = "The same code under the profile BENCH_BEFORE_7NOV on ZL against the stored column canon tee s of results/2026-10-23_canon_recount/canon_recount_run.txt: 295 of 295 numbers agree to their printed precision (sections 1 to 5 exactly). In section 7 (start after a drawing) the control column is the old line reader itself (drawing_restart.read_lines parses the raw transcription its own way: it keeps ZL alternatives as a:b, drops ? and the words of ligatures in braces, so 947 lines differ from box.sources); box.sources under the same reading gives at most 0.5 points less (all hands: first behind a drawing 0.5027 against 0.504, inside broken lines 0.2647 against 0.2684). The difference between the old and the new numbers is thus the reading, apart from that text gap of section 7."
+script = "data/results/2026-12-28_reading_recount/reading_recount.py"
+verdict = "partly"
+result = "Most conclusions of the pages hold in today's reading; two change. (1) Herbal A and herbal B differ in word length again: 3.34 to 3.43 against 3.65 to 3.69 units (23 Oct 4.17 against 4.24, EVA 3.76 against 4.21), less than in EVA. (2) The start after a drawing goes back to the EVA numbers (40 to 42 / 48 / 16 to 17 %): with sh a sign of its own the threefold difference between the start and the inside of a line holds, the twofold one of 23 Oct falls with the reading of sh. A sign carries 2.24 bits in B and 2.57 in A (23 Oct 2.06 to 2.12 and 2.27 to 2.33): still below every text of 503 except classical Chinese by syllables. Word length in B 3.93 to 3.99 units, sd / mean 0.40 to 0.42 (23 Oct 0.45, EVA 0.35, natural words 0.5 to 0.6). Hand 2 has 4.3 to 5.2 repeated fours per thousand (23 Oct 4.3 to 5.1), hands 1 and 3 none. The seam stays 0.24 to 0.26 bit; the last sign predicts the next word 1.63 to 1.65 times better than the word."
+facts = ["I169", "I170", "I171"]
+scripts = ["data/results/2026-12-28_reading_recount/reading_recount.py", "scripts/archive/analysis/canon_recount.py"]
+files = ["reading_recount.py", "reading_recount_run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 RemoteFox asked for it on 28 Dec 2026 (chat, about the STRANGE page and its note that the numbers are in the old reading `ch` = `ee`): "tohle cely doprdele a cisla prepocitat pls"; and about PROPERTIES: "tohle taky muzeme updatovat pls? na zaklade mereni a tak". It continues the [recount of 23 Oct](../2026-10-23_canon_recount/README.md), which counted in the alphabet of the wheel valid then.

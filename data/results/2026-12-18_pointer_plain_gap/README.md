@@ -1,23 +1,23 @@
 # Can a second input survive the same end setting? (I597)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_plain_gap"
-rodina = "astra"
-co = "Test I594 recovery with visible gaps, active or continuous motion and fixed actions."
-otazka = "Can the same starting hand, spaces, input lengths and final hand give different inputs?"
-mira = "Fixed-start collisions, lost uniqueness, spacing and transfer of a directional entry."
-nula = "Frozen I594 with active spaces, nine word shuffles and shuffled input letters."
-kontrola = "Two transcriptions, firm borders, letter counts, exact endpoints, I45 measurements and moved spaces."
-skript = "data/results/2026-12-18_pointer_plain_gap/letters.py"
-verdikt = "open"
-vysledek = "At f108r.8 inputs 12 and 13 both give ch with identical endpoints. Outside the fitting folios 481 of 6013 admitted ZL spans have input collisions at one start. None preserves the full end with all gaps active."
-fakta = ["I597"]
+date = "2026-12-18"
+name = "pointer_plain_gap"
+family = "astra"
+what = "Test I594 recovery with visible gaps, active or continuous motion and fixed actions."
+question = "Can the same starting hand, spaces, input lengths and final hand give different inputs?"
+measure = "Fixed-start collisions, lost uniqueness, spacing and transfer of a directional entry."
+null = "Frozen I594 with active spaces, nine word shuffles and shuffled input letters."
+control = "Two transcriptions, firm borders, letter counts, exact endpoints, I45 measurements and moved spaces."
+script = "data/results/2026-12-18_pointer_plain_gap/letters.py"
+verdict = "open"
+result = "At f108r.8 inputs 12 and 13 both give ch with identical endpoints. Outside the fitting folios 481 of 6013 admitted ZL spans have input collisions at one start. None preserves the full end with all gaps active."
+facts = ["I597"]
 commit = "2af35708"
-skripty = ["data/results/2026-12-18_pointer_plain_gap/check.py", "data/results/2026-12-18_pointer_plain_gap/clockwise.py", "data/results/2026-12-18_pointer_plain_gap/cues.py", "data/results/2026-12-18_pointer_plain_gap/letters.py", "data/results/2026-12-18_pointer_plain_gap/motion.py", "data/results/2026-12-18_pointer_plain_gap/survey.py", "data/results/2026-12-18_pointer_plain_gap/turn_check.py", "data/results/2026-12-18_pointer_plain_gap/turn_survey.py", "data/results/2026-12-18_pointer_plain_gap/widths.py"]
-soubory = ["check.txt", "cue_plan.md", "cues.tsv", "letters.tsv", "letters.txt", "letters_plan.md", "lines.tsv", "matched.tsv", "plan.md", "replay.tsv", "same_actions.tsv", "scan.txt", "spans.tsv", "turn_examples.tsv", "turn_lines.tsv", "turn_pairs.tsv", "turn_plan.md", "turn_plant.tsv", "turn_proof.txt", "turns.tsv", "widths.tsv", "witnesses.tsv"]
-data_v_gitu = true
-vyplneno = "19 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_plain_gap/check.py", "data/results/2026-12-18_pointer_plain_gap/clockwise.py", "data/results/2026-12-18_pointer_plain_gap/cues.py", "data/results/2026-12-18_pointer_plain_gap/letters.py", "data/results/2026-12-18_pointer_plain_gap/motion.py", "data/results/2026-12-18_pointer_plain_gap/survey.py", "data/results/2026-12-18_pointer_plain_gap/turn_check.py", "data/results/2026-12-18_pointer_plain_gap/turn_survey.py", "data/results/2026-12-18_pointer_plain_gap/widths.py"]
+files = ["check.txt", "cue_plan.md", "cues.tsv", "letters.tsv", "letters.txt", "letters_plan.md", "lines.tsv", "matched.tsv", "plan.md", "replay.tsv", "same_actions.tsv", "scan.txt", "spans.tsv", "turn_examples.tsv", "turn_lines.tsv", "turn_pairs.tsv", "turn_plan.md", "turn_plant.tsv", "turn_proof.txt", "turns.tsv", "widths.tsv", "witnesses.tsv"]
+data_in_git = true
+filled = "19 Dec 2026"
 ```
 
 [I594](../2026-12-18_pointer_bench_entry/README.md) · [I595](../2026-12-18_pointer_constraints/README.md) · [Next test, I600](../2026-12-18_pointer_q_copy/README.md)

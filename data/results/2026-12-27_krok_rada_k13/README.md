@@ -1,21 +1,21 @@
 # Step k = 13 along the row between neighbouring words under a joint seam-and-line null: no
 
 ```toml
-datum = "2026-12-27"
-jmeno = "krok_rada_k13"
-rodina = ""
-co = "Tested theory krok_rada_k13 (the wheel moves 13 places along the row between words) on the first units of adjacent words against a null that holds BOTH the seam and the line, with planted-step controls."
-otazka = "Does the direct first-unit step d = 13 along the row of seventeen between neighbouring words beat a null that holds the seam (last unit -> next first unit, word first/own-last coupling) and the line (sequence of last units, piece boundaries, positions), with a planted-step control?"
-mira = "Weighted share of step d = (place(first_next) - place(first_prev)) mod 17 among adjacent word pairs inside a piece of writing (line or part of a line) whose both first units stand on the row: 31,801 pairs pooled (9,476 / 10,408 / 11,917 in hands 1 / 2 / 3); primary statistic share[13], z = (obs - null mean)/null sd, one-sided p, effect in bits log2(obs/null mean); all k = 0..16 printed."
-nula = "Primary joint null D (2000 draws): last-unit sequence, piece boundaries, page/hand and slot positions held fixed; the first-unit category of every slot is redrawn from the empirical Q_h(cat | prev_last, own_last) of the same text (hierarchical smoothing alpha = 0.5, beta = 5; 17 places + OFF). This holds the seam, the word-level first/own-last coupling and the line structure and breaks only the residual relation between consecutive first units. Comparison nulls as in I146: (a) words dealt in a piece, (b) dealt in (page, prev_last, own_last), (c) dealt in (page, position); plus 200 uniform permutations of the 17 row place labels."
-kontrola = "Planted step k = 13 on the manuscript's own pieces/words at F = 0.10 and F = 0.20 recovered before the manuscript was read: z_D(13) +4.54 and +7.25, best k = 13 both times; negatives k = 5 at F = 0.20 (z_D(13) -0.08, z_D(5) +6.30, best 5) and shuffled-step F = 0.15 (z_D(13) +0.23, best 9, z 0.90) did not flag 13. Control gate PASS. Shuffled-row control of the manuscript: observed share[13] 3.750 % against shuffled 4.585 % +- 2.728 % (z -0.31, p 0.587)."
-skript = "data/results/2026-12-27_krok_rada_k13/krok_rada_k13.py"
-verdikt = "no"
-vysledek = "Control gate passed, but the direct step 13 does not beat the joint seam-and-line null: pooled share[13] 3.750 % against null D 2.732 % +- 1.563 % (z_D 0.65, p 0.208, 0.457 bits; hands z_D 0.53 / 0.42 / 0.22, all small positive excesses), z against null (b) 2.26, against (a) 4.58 and (c) 3.31, shuffled-row z -0.31; the pre-registered verdict is no."
-fakta = []
-skripty = ["data/results/2026-12-27_krok_rada_k13/krok_rada_k13.py"]
-soubory = ["data/results/2026-12-27_krok_rada_k13/krok_rada_k13_run.txt"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "krok_rada_k13"
+family = ""
+what = "Tested theory krok_rada_k13 (the wheel moves 13 places along the row between words) on the first units of adjacent words against a null that holds BOTH the seam and the line, with planted-step controls."
+question = "Does the direct first-unit step d = 13 along the row of seventeen between neighbouring words beat a null that holds the seam (last unit -> next first unit, word first/own-last coupling) and the line (sequence of last units, piece boundaries, positions), with a planted-step control?"
+measure = "Weighted share of step d = (place(first_next) - place(first_prev)) mod 17 among adjacent word pairs inside a piece of writing (line or part of a line) whose both first units stand on the row: 31,801 pairs pooled (9,476 / 10,408 / 11,917 in hands 1 / 2 / 3); primary statistic share[13], z = (obs - null mean)/null sd, one-sided p, effect in bits log2(obs/null mean); all k = 0..16 printed."
+null = "Primary joint null D (2000 draws): last-unit sequence, piece boundaries, page/hand and slot positions held fixed; the first-unit category of every slot is redrawn from the empirical Q_h(cat | prev_last, own_last) of the same text (hierarchical smoothing alpha = 0.5, beta = 5; 17 places + OFF). This holds the seam, the word-level first/own-last coupling and the line structure and breaks only the residual relation between consecutive first units. Comparison nulls as in I146: (a) words dealt in a piece, (b) dealt in (page, prev_last, own_last), (c) dealt in (page, position); plus 200 uniform permutations of the 17 row place labels."
+control = "Planted step k = 13 on the manuscript's own pieces/words at F = 0.10 and F = 0.20 recovered before the manuscript was read: z_D(13) +4.54 and +7.25, best k = 13 both times; negatives k = 5 at F = 0.20 (z_D(13) -0.08, z_D(5) +6.30, best 5) and shuffled-step F = 0.15 (z_D(13) +0.23, best 9, z 0.90) did not flag 13. Control gate PASS. Shuffled-row control of the manuscript: observed share[13] 3.750 % against shuffled 4.585 % +- 2.728 % (z -0.31, p 0.587)."
+script = "data/results/2026-12-27_krok_rada_k13/krok_rada_k13.py"
+verdict = "no"
+result = "Control gate passed, but the direct step 13 does not beat the joint seam-and-line null: pooled share[13] 3.750 % against null D 2.732 % +- 1.563 % (z_D 0.65, p 0.208, 0.457 bits; hands z_D 0.53 / 0.42 / 0.22, all small positive excesses), z against null (b) 2.26, against (a) 4.58 and (c) 3.31, shuffled-row z -0.31; the pre-registered verdict is no."
+facts = []
+scripts = ["data/results/2026-12-27_krok_rada_k13/krok_rada_k13.py"]
+files = ["data/results/2026-12-27_krok_rada_k13/krok_rada_k13_run.txt"]
+data_in_git = true
 ```
 
 ## What was asked and why

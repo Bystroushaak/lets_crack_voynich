@@ -1,21 +1,21 @@
 # 2026-11-14 dial_quarters
 
 ```toml
-jmeno = "dial_quarters"
-datum = 2026-11-14
-co = "A bench as a flag in the family of two rotating discs of 13 Nov (wheel `12|3|4`, a letter sets the mark of its disc on a sign of the row, the mark cuts a piece): does the quarter of the row in which the mark stands change at a bench, or the disc with which the word begins?"
-otazka = "Does a procedure write more words when its state changes exactly at benches than when it changes at the same number of drawn words?"
-mira = "Per word a table of the states in which the procedure writes it. State of the quarter: the quarter of the row of the mark of disc 3 and disc 4 (4 × 4), both marks stay in it. A change read twice: `next` (one rule for all pages: which mark goes one quarter further and in which direction; the start by page; the word at the change before it or after it) and `set` (at the change the quarters are set anew, anywhere; the section between changes in the best quarters). State of the disc (`--state first`): the disc with which the word begins, quarters free; a change switches it. Written words are counted, also words with a bench (the bench read as a flag, the gallows in it as a sign of the row)."
-nula = "The same number of changes per page on drawn words (200 draws). Beside it: no change, a change at every paragraph, at every line, the ceiling (state free for every word). Selection over procedures: the median of z over procedures for each draw read as text."
-kontrola = "tests/analysis/test_dial_quarters.py; planted text no"
-skript = "scripts/analysis/kolo/dial_quarters.py"
+name = "dial_quarters"
+date = 2026-11-14
+what = "A bench as a flag in the family of two rotating discs of 13 Nov (wheel `12|3|4`, a letter sets the mark of its disc on a sign of the row, the mark cuts a piece): does the quarter of the row in which the mark stands change at a bench, or the disc with which the word begins?"
+question = "Does a procedure write more words when its state changes exactly at benches than when it changes at the same number of drawn words?"
+measure = "Per word a table of the states in which the procedure writes it. State of the quarter: the quarter of the row of the mark of disc 3 and disc 4 (4 × 4), both marks stay in it. A change read twice: `next` (one rule for all pages: which mark goes one quarter further and in which direction; the start by page; the word at the change before it or after it) and `set` (at the change the quarters are set anew, anywhere; the section between changes in the best quarters). State of the disc (`--state first`): the disc with which the word begins, quarters free; a change switches it. Written words are counted, also words with a bench (the bench read as a flag, the gallows in it as a sign of the row)."
+null = "The same number of changes per page on drawn words (200 draws). Beside it: no change, a change at every paragraph, at every line, the ceiling (state free for every word). Selection over procedures: the median of z over procedures for each draw read as text."
+control = "tests/analysis/test_dial_quarters.py; planted text no"
+script = "scripts/analysis/kolo/dial_quarters.py"
 commit = "see git log"
-verdikt = "weak no: benches as places where the quadrant or the disc changes do not write more words than the same number of changes anywhere; without planted text, it holds for the family of two discs from 13 Nov and its 1,159 procedures"
-vysledek = "A quarter one further at a bench: median z −0.38, 47 of 200 draws read as text the same or worse; z ≥ 2 is had by 2 procedures of 1,159 (draw 6). Quarters set anew at a bench: median z −1.34, only 4 of 200 draws as low; the clustering of benches explains about a third, the rest is an open anomaly. A disc switched at a bench: median z +1.41, 20 of 200 draws the same or better; it is explained by the placement of the benches (in the majority state 65.6 % of words against 61.1 % for draws). A forced step by a quarter (`next`) writes fewer words than no change, at benches and at drawn words; with setting anew (`set`) changes add freedom and write more than no change."
-fakta = ["I322"]
-soubory = ["dial_quarters_seeds_run.txt", "dial_quarters_seeds_part0_run.txt", "dial_quarters_seeds_part1_run.txt", "dial_quarters_seeds_part0.json", "dial_quarters_seeds_part1.json", "dial_quarters_seeds_placing_run.txt", "dial_quarters_first_run.txt", "dial_quarters_first.json", "dial_quarters_first_placing_run.txt", "dial_quarters_keys_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 14 Nov 2026)"
+verdict = "weak no: benches as places where the quadrant or the disc changes do not write more words than the same number of changes anywhere; without planted text, it holds for the family of two discs from 13 Nov and its 1,159 procedures"
+result = "A quarter one further at a bench: median z −0.38, 47 of 200 draws read as text the same or worse; z ≥ 2 is had by 2 procedures of 1,159 (draw 6). Quarters set anew at a bench: median z −1.34, only 4 of 200 draws as low; the clustering of benches explains about a third, the rest is an open anomaly. A disc switched at a bench: median z +1.41, 20 of 200 draws the same or better; it is explained by the placement of the benches (in the majority state 65.6 % of words against 61.1 % for draws). A forced step by a quarter (`next`) writes fewer words than no change, at benches and at drawn words; with setting anew (`set`) changes add freedom and write more than no change."
+facts = ["I322"]
+files = ["dial_quarters_seeds_run.txt", "dial_quarters_seeds_part0_run.txt", "dial_quarters_seeds_part1_run.txt", "dial_quarters_seeds_part0.json", "dial_quarters_seeds_part1.json", "dial_quarters_seeds_placing_run.txt", "dial_quarters_first_run.txt", "dial_quarters_first.json", "dial_quarters_first_placing_run.txt", "dial_quarters_keys_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 14 Nov 2026)"
 ```
 
 **Question.** RemoteFox 14 Nov 2026 (the wheel agent's chat): "you keep ignoring cth and other benches; they tell you something. setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account"; "if it could be tried forward, or brute-forced, then i am for it, but i want to get somewhere". The runs of 13 Nov (`2026-11-13_dial_sieve`) counted only over words without a bench and a bench only freed the position; a letter could stand on any of the four copies of its sign, and therefore a word had dozens of readings. Here the quarter is a state that holds from word to word and changes only where the text says so: at a bench. A reader who holds the state knows which copy is meant.

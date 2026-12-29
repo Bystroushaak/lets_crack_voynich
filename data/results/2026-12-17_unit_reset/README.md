@@ -1,23 +1,23 @@
 # When q fixes the reader's position (I563)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "unit_reset"
-rodina = "astra"
-co = "Turn both discs to one of four copies of the input letter, read one unit and return the inner disc. Test a necessary consequence of q."
-otazka = "Can a shared turn write any input one unit at a time, and can a fixed state after q account for manuscript repetitions?"
-mira = "Universal alphabets, unique EVA decoding and a lower bound on unmatched six-unit sites over all equal-length excerpts."
-nula = "Arbitrary local relabelling of a prefix tree, with every substring position available even across words and lines."
-kontrola = "Second matcher, planted round trips, small exhaustive checks, two transcriptions, coarser units, whole books and interval certificates."
-skript = "data/results/2026-12-17_unit_reset/alphabet.py"
-verdikt = "open"
-vysledek = "39 common alphabets allow raw EVA decoding. With a fixed reset after q even the agreement and coarser-unit model misses at least 406 of 3541 sites on any tested equal excerpt. The best whole book misses 13."
-fakta = ["I563"]
+date = "2026-12-17"
+name = "unit_reset"
+family = "astra"
+what = "Turn both discs to one of four copies of the input letter, read one unit and return the inner disc. Test a necessary consequence of q."
+question = "Can a shared turn write any input one unit at a time, and can a fixed state after q account for manuscript repetitions?"
+measure = "Universal alphabets, unique EVA decoding and a lower bound on unmatched six-unit sites over all equal-length excerpts."
+null = "Arbitrary local relabelling of a prefix tree, with every substring position available even across words and lines."
+control = "Second matcher, planted round trips, small exhaustive checks, two transcriptions, coarser units, whole books and interval certificates."
+script = "data/results/2026-12-17_unit_reset/alphabet.py"
+verdict = "open"
+result = "39 common alphabets allow raw EVA decoding. With a fixed reset after q even the agreement and coarser-unit model misses at least 406 of 3541 sites on any tested equal excerpt. The best whole book misses 13."
+facts = ["I563"]
 commit = "a836aca9"
-skripty = ["data/results/2026-12-17_unit_reset/alphabet.py", "data/results/2026-12-17_unit_reset/demo.py", "data/results/2026-12-17_unit_reset/nested.py", "data/results/2026-12-17_unit_reset/repeats.py", "data/results/2026-12-17_unit_reset/tree.py", "data/results/2026-12-17_unit_reset/verify.py", "data/results/2026-12-17_unit_reset/windows.py", "data/results/2026-12-17_unit_reset/writer17.py"]
-soubory = ["after_o.tsv", "alphabet.txt", "alphabets.tsv", "books.tsv", "contacts.tsv", "counts.tsv", "demo.txt", "join_plan.md", "keys.tsv", "nested.tsv", "nested.txt", "nested_plan.md", "plan.md", "prefixes.tsv", "ranges.tsv", "repeats.txt", "reset.tsv", "spellings.tsv", "trace.tsv", "tree.tsv", "tree.txt", "verify.txt", "windows.tsv", "windows_plan.md", "writer17.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_unit_reset/alphabet.py", "data/results/2026-12-17_unit_reset/demo.py", "data/results/2026-12-17_unit_reset/nested.py", "data/results/2026-12-17_unit_reset/repeats.py", "data/results/2026-12-17_unit_reset/tree.py", "data/results/2026-12-17_unit_reset/verify.py", "data/results/2026-12-17_unit_reset/windows.py", "data/results/2026-12-17_unit_reset/writer17.py"]
+files = ["after_o.tsv", "alphabet.txt", "alphabets.tsv", "books.tsv", "contacts.tsv", "counts.tsv", "demo.txt", "join_plan.md", "keys.tsv", "nested.tsv", "nested.txt", "nested_plan.md", "plan.md", "prefixes.tsv", "ranges.tsv", "repeats.txt", "reset.tsv", "spellings.tsv", "trace.tsv", "tree.tsv", "tree.txt", "verify.txt", "windows.tsv", "windows_plan.md", "writer17.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [Walk through the invented key](../../../remotefox/astra/working_machines.md)

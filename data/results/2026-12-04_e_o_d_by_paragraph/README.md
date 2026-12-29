@@ -1,21 +1,21 @@
 # 2026-12-04 e_o_d_by_paragraph
 
 ```toml
-jmeno = "e_o_d_by_paragraph"
-datum = 2026-12-04
-co = "The first paragraph of f57r (the verso of the folio with the wheel) has `o` between the run of `e` and `d` in all the words that have `e` + `d` there, the second paragraph in almost none (after looking in 2026-12-04_inserted_o_across_bodies). A view without a verdict: is it the only such paragraph of language B, where do the others lie, does it change by paragraph or by page, and what does the wheel say about those words (shape I290, one thread)."
-otazka = "Is the first paragraph of f57r the only paragraph of B where the pattern (run of `e` + (`o`) + `d`) almost always has `o`? And can a human pattern be found on the wheel for the words of both paragraphs of f57r (thread stands, step by one sign)?"
-mira = "Pattern of a word: a run of `e`, directly followed by `d` (without `o`), or exactly one `o` and `d` (with `o`), anywhere in the word and with any continuation. An `o` paragraph: at least 8 words with the pattern, at most one without `o`; `plain`: at most one with `o`. Part B: the turn of a word = two pieces from two different rings of 1, 3, 4 under one thread (the first `left` or `whole`, the second `right` or `whole`), via `box.wheel.thread`, discs 12|34; position in places of the row of seventeen."
-nula = "Only on the side, as orientation: `o` dealt among the words with the pattern within a hand and within a page (200 draws), the number of `o` paragraphs. Part B: wheel dealt as `matched` (`box.wheel.dealt_items.install_at_source`), 100 draws, median number of turns per word and the most words of a paragraph at one turn."
-kontrola = "None: nothing is registered and no number becomes a conclusion. The definition of the pattern is held by a test on the words of the brief."
-skript = "workbench/b0/2026-12-04_odstavec_o/paragraph_common.py (pattern, paragraphs, kinds of paragraphs, dealing `o`, runs of `e` outside the pattern), paragraph_show.py (parts counts, paragraphs, pages, beyond), wheel_table.py (table, null, dealt), test_paragraph_common.py; `install_at_source` was added to the component scripts/box/wheel/dealt_items.py with tests in tests/box/wheel/test_dealt_items.py"
+name = "e_o_d_by_paragraph"
+date = 2026-12-04
+what = "The first paragraph of f57r (the verso of the folio with the wheel) has `o` between the run of `e` and `d` in all the words that have `e` + `d` there, the second paragraph in almost none (after looking in 2026-12-04_inserted_o_across_bodies). A view without a verdict: is it the only such paragraph of language B, where do the others lie, does it change by paragraph or by page, and what does the wheel say about those words (shape I290, one thread)."
+question = "Is the first paragraph of f57r the only paragraph of B where the pattern (run of `e` + (`o`) + `d`) almost always has `o`? And can a human pattern be found on the wheel for the words of both paragraphs of f57r (thread stands, step by one sign)?"
+measure = "Pattern of a word: a run of `e`, directly followed by `d` (without `o`), or exactly one `o` and `d` (with `o`), anywhere in the word and with any continuation. An `o` paragraph: at least 8 words with the pattern, at most one without `o`; `plain`: at most one with `o`. Part B: the turn of a word = two pieces from two different rings of 1, 3, 4 under one thread (the first `left` or `whole`, the second `right` or `whole`), via `box.wheel.thread`, discs 12|34; position in places of the row of seventeen."
+null = "Only on the side, as orientation: `o` dealt among the words with the pattern within a hand and within a page (200 draws), the number of `o` paragraphs. Part B: wheel dealt as `matched` (`box.wheel.dealt_items.install_at_source`), 100 draws, median number of turns per word and the most words of a paragraph at one turn."
+control = "None: nothing is registered and no number becomes a conclusion. The definition of the pattern is held by a test on the words of the brief."
+script = "workbench/b0/2026-12-04_odstavec_o/paragraph_common.py (pattern, paragraphs, kinds of paragraphs, dealing `o`, runs of `e` outside the pattern), paragraph_show.py (parts counts, paragraphs, pages, beyond), wheel_table.py (table, null, dealt), test_paragraph_common.py; `install_at_source` was added to the component scripts/box/wheel/dealt_items.py with tests in tests/box/wheel/test_dealt_items.py"
 commit = "see git log"
-verdikt = "Without a verdict (view). The first paragraph of f57r is the only paragraph of language B with at least eight signs and at most one exception in the direction of `o`; a dealt `o` does not give such a paragraph. The table on the wheel does not show a human pattern for the paragraph: of 15 words one pair of items composes three."
-vysledek = "The colleague's recount fits: f57r first paragraph 15 of 15, second 2 of 17. B: 5,264 words with the pattern, 473 with `o` (hand 2 100 : 2,472, hand 3 280 : 2,044, hand 5 76 : 176). Of 488 paragraphs of B 234 have at least 8 patterns: `o` 1 (f57r.1 to .5), `plain` 168, mixed 65. Dealing `o` within a hand gives `o` paragraphs 0 in 200 draws, within a page 1 in 3 draws of 200. Hand 5 by pages: f41r 4 : 42 against f41v 8 : 9, f48r 7 : 14 against f48v 4 : 34. A (on the side): 284 : 34, there `o` is the rule. Part B: median turns per word 2 (first paragraph) and 0 (second), 15 words of 32 have none; the wheel dealt as `matched` gives the same median by construction."
-fakta = ["I417"]
-soubory = ["counts_run.txt", "paragraphs_run.txt", "pages_run.txt", "beyond_run.txt", "wheel_table_run.txt", "wheel_null_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (worktree odstavec_o_1204), 4 Dec 2026"
+verdict = "Without a verdict (view). The first paragraph of f57r is the only paragraph of language B with at least eight signs and at most one exception in the direction of `o`; a dealt `o` does not give such a paragraph. The table on the wheel does not show a human pattern for the paragraph: of 15 words one pair of items composes three."
+result = "The colleague's recount fits: f57r first paragraph 15 of 15, second 2 of 17. B: 5,264 words with the pattern, 473 with `o` (hand 2 100 : 2,472, hand 3 280 : 2,044, hand 5 76 : 176). Of 488 paragraphs of B 234 have at least 8 patterns: `o` 1 (f57r.1 to .5), `plain` 168, mixed 65. Dealing `o` within a hand gives `o` paragraphs 0 in 200 draws, within a page 1 in 3 draws of 200. Hand 5 by pages: f41r 4 : 42 against f41v 8 : 9, f48r 7 : 14 against f48v 4 : 34. A (on the side): 284 : 34, there `o` is the rule. Part B: median turns per word 2 (first paragraph) and 0 (second), 15 words of 32 have none; the wheel dealt as `matched` gives the same median by construction."
+facts = ["I417"]
+files = ["counts_run.txt", "paragraphs_run.txt", "pages_run.txt", "beyond_run.txt", "wheel_table_run.txt", "wheel_null_run.txt"]
+data_in_git = true
+filled = "builder (worktree odstavec_o_1204), 4 Dec 2026"
 ```
 
 > !! A view without a verdict. Nothing here is registered, no number is a conclusion. f57r is a page chosen by what it showed; the numbers on the side (dealt `o`, dealt wheel) are orientation.

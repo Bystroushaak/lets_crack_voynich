@@ -1,23 +1,23 @@
 # Which constraint rules out qoty?
 
 ```toml
-jmeno = "loose"
-datum = 2026-12-14
-rodina = "astra"
-co = "The four qoty pairs with a neighbour from the original ten spellings"
-otazka = "Does the conflict survive removal of the vocabulary from the neighbouring inputs?"
-mira = "Admissible physical inputs, number of extendible bases and complete eleven-spelling assignments."
-nula = "Release the prescribed inputs of the neighbouring blocks. Normalize the first target input to zero."
-kontrola = "Independent enumeration in absolute coordinates, with and without fixed neighbouring inputs."
-skript = "data/results/2026-12-14_loose/loose.py"
-skripty = ["data/results/2026-12-14_loose/loose.py", "data/results/2026-12-14_join/join_abs.cpp", "data/results/2026-12-14_join/join_hold.py", "data/results/2026-12-14_join/joined.py"]
+name = "loose"
+date = 2026-12-14
+family = "astra"
+what = "The four qoty pairs with a neighbour from the original ten spellings"
+question = "Does the conflict survive removal of the vocabulary from the neighbouring inputs?"
+measure = "Admissible physical inputs, number of extendible bases and complete eleven-spelling assignments."
+null = "Release the prescribed inputs of the neighbouring blocks. Normalize the first target input to zero."
+control = "Independent enumeration in absolute coordinates, with and without fixed neighbouring inputs."
+script = "data/results/2026-12-14_loose/loose.py"
+scripts = ["data/results/2026-12-14_loose/loose.py", "data/results/2026-12-14_join/join_abs.cpp", "data/results/2026-12-14_join/join_hold.py", "data/results/2026-12-14_join/joined.py"]
 commit = "cbff7308"
-verdikt = "partly"
-vysledek = "Extending the original ten spellings with qoty before applying a vocabulary, 28 of 28 bases pass at (13,32) and 0 of 10 at (19,32). Releasing the neighbours restores both offset pairs."
-fakta = ["I475"]
-soubory = ["loose_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "Extending the original ten spellings with qoty before applying a vocabulary, 28 of 28 bases pass at (13,32) and 0 of 10 at (19,32). Releasing the neighbours restores both offset pairs."
+facts = ["I475"]
+files = ["loose_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In [the sixteen-spelling test](../2026-12-14_join/README.md), `qoty` had no common input given the neighbouring inputs chosen by a Latin vocabulary fit at (13,32). Return to the 38 base assignments from the earlier ten-spelling test, before consulting a vocabulary or silencing any move. Now every base at (13,32) allows a fixed input for `qoty`. The ten bases at (19,32) still fail. If all neighbouring inputs are free, both offset pairs allow the same target input across the four excerpts.

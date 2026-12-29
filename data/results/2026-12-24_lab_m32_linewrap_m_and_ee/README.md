@@ -1,22 +1,22 @@
 # M32: Mechanics of the line-to-line transfer `-m -> w0` (H1/H2/H3) and decomposition of `E_t -> E_{t+1}`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m32_linewrap_m_and_ee"
-rodina = "astrolab_lab"
-co = "A wheel machine in three modes (H1_NO_RESET, H2_SPLIT_WORD, H3_BOUNDARY_FLAG) testing what a line ending in -m does to the first word w0 of the next line, and a decomposition of the transfer E_t -> E_{t+1}."
-otazka = "Is a line-final -m an unreset wrap, a word split across the line end, or a pure 1-bit block of q- on the next first word w0?"
-mira = "Profile of the first prefix of w0 after -m against after non-m, and length, gallows, bench and ending of w0 and ME(w0), paired within (folio, next_pos); for E_t -> E_{t+1} the excess mutual information in mbit under conditioning."
-nula = "300x shuffle paired within (folio, next_pos) for the line wrap and 100x within-group shuffle for the decomposition of E_t -> E_{t+1}."
-kontrola = "RESULT.md states only the 100 % round-trip of the machine in every mode (14/14 clean paragraphs of f85r1 + f66r), no planted-text control."
-skript = "data/results/2026-12-24_lab_m32_linewrap_m_and_ee/machine.py"
-verdikt = "holds"
-vysledek = "After -m the first word w0 starts with q- in 8.0 % against 17.2 % (-9.3 pp, 0/300 ZL; 8.1 % vs 17.8 %, -9.7 pp, 0/300 IT) while the body ME(w0) is unchanged; E_t -> E_{t+1} falls from +54.8 / +51.2 mbit to +19.6 / +19.3 mbit under (folio, P, M)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m32_linewrap_m_and_ee/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m32_linewrap_m_and_ee/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m32_linewrap_m_and_ee"
+family = "astrolab_lab"
+what = "A wheel machine in three modes (H1_NO_RESET, H2_SPLIT_WORD, H3_BOUNDARY_FLAG) testing what a line ending in -m does to the first word w0 of the next line, and a decomposition of the transfer E_t -> E_{t+1}."
+question = "Is a line-final -m an unreset wrap, a word split across the line end, or a pure 1-bit block of q- on the next first word w0?"
+measure = "Profile of the first prefix of w0 after -m against after non-m, and length, gallows, bench and ending of w0 and ME(w0), paired within (folio, next_pos); for E_t -> E_{t+1} the excess mutual information in mbit under conditioning."
+null = "300x shuffle paired within (folio, next_pos) for the line wrap and 100x within-group shuffle for the decomposition of E_t -> E_{t+1}."
+control = "RESULT.md states only the 100 % round-trip of the machine in every mode (14/14 clean paragraphs of f85r1 + f66r), no planted-text control."
+script = "data/results/2026-12-24_lab_m32_linewrap_m_and_ee/machine.py"
+verdict = "holds"
+result = "After -m the first word w0 starts with q- in 8.0 % against 17.2 % (-9.3 pp, 0/300 ZL; 8.1 % vs 17.8 %, -9.7 pp, 0/300 IT) while the body ME(w0) is unchanged; E_t -> E_{t+1} falls from +54.8 / +51.2 mbit to +19.6 / +19.3 mbit under (folio, P, M)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m32_linewrap_m_and_ee/machine.py"]
+files = ["data/results/2026-12-24_lab_m32_linewrap_m_and_ee/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m32_linewrap_m_and_ee, lab code M32), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

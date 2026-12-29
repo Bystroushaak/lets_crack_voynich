@@ -1,25 +1,25 @@
 # 2026-10-24 l2xd2_compl
 
 ```toml
-jmeno = "l2xd2_compl"
-datum = 2026-10-24
+name = "l2xd2_compl"
+date = 2026-10-24
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["l2xd2_compl_part_00", "l2xd2_compl_part_00.err", "l2xd2_compl_part_01", "l2xd2_compl_part_01.err", "l2xd2_compl_part_02", "l2xd2_compl_part_02.err", "l2xd2_compl_part_03", "l2xd2_compl_part_03.err", "l2xd2_compl_part_04", "l2xd2_compl_part_04.err", "l2xd2_compl_part_05", "l2xd2_compl_part_05.err", "l2xd2_compl_part_06", "l2xd2_compl_part_06.err", "l2xd2_compl_part_07", "l2xd2_compl_part_07.err", "l2xd2_compl_part_08", "l2xd2_compl_part_08.err", "l2xd2_compl_part_09", "l2xd2_compl_part_09.err", "l2xd2_compl_part_10", "l2xd2_compl_part_10.err"]
-data_v_gitu = false
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["l2xd2_compl_part_00", "l2xd2_compl_part_00.err", "l2xd2_compl_part_01", "l2xd2_compl_part_01.err", "l2xd2_compl_part_02", "l2xd2_compl_part_02.err", "l2xd2_compl_part_03", "l2xd2_compl_part_03.err", "l2xd2_compl_part_04", "l2xd2_compl_part_04.err", "l2xd2_compl_part_05", "l2xd2_compl_part_05.err", "l2xd2_compl_part_06", "l2xd2_compl_part_06.err", "l2xd2_compl_part_07", "l2xd2_compl_part_07.err", "l2xd2_compl_part_08", "l2xd2_compl_part_08.err", "l2xd2_compl_part_09", "l2xd2_compl_part_09.err", "l2xd2_compl_part_10", "l2xd2_compl_part_10.err"]
+data_in_git = false
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

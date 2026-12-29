@@ -1,23 +1,23 @@
 # Displacements on f57v and two incompatible strings
 
 ```toml
-jmeno = "astra_delta"
-datum = 2026-12-13
-rodina = "astra"
-co = "Input residues, repeated groups and settings on f57v"
-otazka = "Can the pointer rules preserve inputs, predict line settings and yield a Latin key?"
-mira = "Path intersections, held-out scores, assignment counts and bounds on repeated inputs."
-nula = "Reordered text, permuted pointer lookups, fixed offsets and alternative transcriptions."
-kontrola = "Planted Latin, exhaustive small examples and absolute replay."
-skript = "data/results/2026-12-13_astra/2026-12-13_delta/shared.py"
-skripty = ["data/results/2026-12-13_astra/2026-12-13_delta/shared.py", "data/results/2026-12-13_astra/2026-12-13_delta/initial_units.py", "data/results/2026-12-13_astra/2026-12-13_delta/minim_witness.py", "data/results/2026-12-13_astra/2026-12-13_delta/flow_report.py", "data/results/2026-12-13_astra/2026-12-13_delta/letter_report.py", "data/results/2026-12-13_astra/2026-12-13_delta/marker_assign.py", "data/results/2026-12-13_astra/2026-12-13_delta/opposite.py", "data/results/2026-12-13_astra/2026-12-13_delta/opposite_compare.py", "data/results/2026-12-13_astra/2026-12-13_delta/seam_replay.py"]
+name = "astra_delta"
+date = 2026-12-13
+family = "astra"
+what = "Input residues, repeated groups and settings on f57v"
+question = "Can the pointer rules preserve inputs, predict line settings and yield a Latin key?"
+measure = "Path intersections, held-out scores, assignment counts and bounds on repeated inputs."
+null = "Reordered text, permuted pointer lookups, fixed offsets and alternative transcriptions."
+control = "Planted Latin, exhaustive small examples and absolute replay."
+script = "data/results/2026-12-13_astra/2026-12-13_delta/shared.py"
+scripts = ["data/results/2026-12-13_astra/2026-12-13_delta/shared.py", "data/results/2026-12-13_astra/2026-12-13_delta/initial_units.py", "data/results/2026-12-13_astra/2026-12-13_delta/minim_witness.py", "data/results/2026-12-13_astra/2026-12-13_delta/flow_report.py", "data/results/2026-12-13_astra/2026-12-13_delta/letter_report.py", "data/results/2026-12-13_astra/2026-12-13_delta/marker_assign.py", "data/results/2026-12-13_astra/2026-12-13_delta/opposite.py", "data/results/2026-12-13_astra/2026-12-13_delta/opposite_compare.py", "data/results/2026-12-13_astra/2026-12-13_delta/seam_replay.py"]
 commit = "4c20cf3b"
-verdikt = "mixed results by experiment, see I454 to I462"
-vysledek = "Five selected lines admit one input per repeated group, as do 20 of 39 reordered controls. No Latin key is established."
-fakta = ["I454", "I455", "I456", "I457", "I458", "I459", "I460", "I461", "I462"]
-soubory = ["shared_run.txt", "attested_run.txt", "initial_units_run.txt", "minim_witness_run.txt", "flow_run.txt", "flow_plant_run.txt", "letter_run.txt", "letter_check_run.txt", "letter_nulls_run.txt", "marker_data_run.txt", "marker_assign_run.txt", "opposite_run.txt", "opposite_edits_run.txt", "opposite_report_run.txt", "opposite_compare_run.txt", "seam_replay_run.txt", "seam_shuffle_run.txt", "seam_adjacent_run.txt", "seam_bench_run.txt", "seam_latin_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "mixed results by experiment, see I454 to I462"
+result = "Five selected lines admit one input per repeated group, as do 20 of 39 reordered controls. No Latin key is established."
+facts = ["I454", "I455", "I456", "I457", "I458", "I459", "I460", "I461", "I462"]
+files = ["shared_run.txt", "attested_run.txt", "initial_units_run.txt", "minim_witness_run.txt", "flow_run.txt", "flow_plant_run.txt", "letter_run.txt", "letter_check_run.txt", "letter_nulls_run.txt", "marker_data_run.txt", "marker_assign_run.txt", "opposite_run.txt", "opposite_edits_run.txt", "opposite_report_run.txt", "opposite_compare_run.txt", "seam_replay_run.txt", "seam_shuffle_run.txt", "seam_adjacent_run.txt", "seam_bench_run.txt", "seam_latin_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result**  Five selected lines admit one input per repeated group, as do 20 of 39 reordered controls. No Latin key is established.

@@ -1,22 +1,22 @@
 # M57: Full Structural & Codicological Audit of Currier A vs Currier B (ZL + IT)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m57_currier_a_vs_b_audit"
-rodina = "astrolab_lab"
-co = "The same battery run on Currier A (ZL+IT), Currier B (ZL+IT) and a 100 % round-trip M57CurrierABWheel Latin plant (PLANT_LATIN_ON_A, 11,231 tokens packed into the exact Currier A pages and paragraphs), with the exact codicological tags $Q/$B from ZL3b-n.txt."
-otazka = "Does Currier A (114 pages, about 11.2k tokens) hide a different linguistic/cipher mechanism from Currier B (83 pages, about 23.1k tokens), or is it the same compositional P+M+E bifolio-batched procedure with different knob settings?"
-mira = "Battery of structural metrics (TTR1k, Hapax %, h2, rig, seam E->P and E->M, SH/CH -> q-, AA/ABA, lag echoes, FIRST_LINE layer) and the codex metrics of M54 (SAME_LEAF vs FACING, SAME_BIFOLIO_FAR d) on A, B and the Latin plant."
-nula = "The Latin plant PLANT_LATIN_ON_A packed into the Currier A page geometry."
-kontrola = "The Latin plant with 100 % round-trip shows no bifolio signature (BIF_FAR +0.006, p=53/100) while Currier A does (+0.197, p=0/100), so the plant check passed."
-skript = "data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"
-verdikt = "holds"
-vysledek = "Currier A has the same bifolio signature as B (BIF_FAR d=+0.197 ZL / +0.196 IT, p=0/100), the same FIRST_LINE layer (hapax 30.5-32.0 % vs 14.1-14.5 % in the body) and P+M+E skeleton; it differs by 3 turned-down knobs (SH/CH -> q- gate +3.0 pp vs +16.6 pp in B, E->M leak, lag+2 echo)."
-fakta = ["I681"]
-skripty = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m57_currier_a_vs_b_audit"
+family = "astrolab_lab"
+what = "The same battery run on Currier A (ZL+IT), Currier B (ZL+IT) and a 100 % round-trip M57CurrierABWheel Latin plant (PLANT_LATIN_ON_A, 11,231 tokens packed into the exact Currier A pages and paragraphs), with the exact codicological tags $Q/$B from ZL3b-n.txt."
+question = "Does Currier A (114 pages, about 11.2k tokens) hide a different linguistic/cipher mechanism from Currier B (83 pages, about 23.1k tokens), or is it the same compositional P+M+E bifolio-batched procedure with different knob settings?"
+measure = "Battery of structural metrics (TTR1k, Hapax %, h2, rig, seam E->P and E->M, SH/CH -> q-, AA/ABA, lag echoes, FIRST_LINE layer) and the codex metrics of M54 (SAME_LEAF vs FACING, SAME_BIFOLIO_FAR d) on A, B and the Latin plant."
+null = "The Latin plant PLANT_LATIN_ON_A packed into the Currier A page geometry."
+control = "The Latin plant with 100 % round-trip shows no bifolio signature (BIF_FAR +0.006, p=53/100) while Currier A does (+0.197, p=0/100), so the plant check passed."
+script = "data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"
+verdict = "holds"
+result = "Currier A has the same bifolio signature as B (BIF_FAR d=+0.197 ZL / +0.196 IT, p=0/100), the same FIRST_LINE layer (hapax 30.5-32.0 % vs 14.1-14.5 % in the body) and P+M+E skeleton; it differs by 3 turned-down knobs (SH/CH -> q- gate +3.0 pp vs +16.6 pp in B, E->M leak, lag+2 echo)."
+facts = ["I681"]
+scripts = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/machine.py"]
+files = ["data/results/2026-12-24_lab_m57_currier_a_vs_b_audit/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m57_currier_a_vs_b_audit, lab code M57), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

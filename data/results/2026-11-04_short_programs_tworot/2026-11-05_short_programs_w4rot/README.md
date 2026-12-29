@@ -1,21 +1,21 @@
 # 2026-11-05 short_programs_w4rot
 
 ```toml
-jmeno = "short_programs_w4rot"
-datum = 2026-11-05
-co = "Wave 4 of the short-program cracker on f58r: two turns against the static ring 1 (`1|2|34`, `1|23|4`, `12|3|4` and the variants `q`), the kinds two angles per paragraph, one angle from a sum, fixed cuts, `any`, turns driven by a visible and a hidden mark (531 jobs, 22,499 programs); floor with the Latin text and a tolerant second tier; a comparison of each program with its twin with one turn from wave 1."
-otazka = "Among the short programs with two turns, is there one whose reading of f58r is readable text? Do two turns add anything beyond what simply more tables give?"
-mira = "Floor (short_programs_tworot_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · kind of job · space); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both, not `any`. Twins (tworot_twins.py): the same program without `^…` and `%…` in wave 1, difference of V, words_read, gain_words, gain_order and V of all three nulls."
-nula = "scoring.py: the same pieces out of order (dealt), the atoms of the paragraph dealt among the words (atoms), whole words (words); the same program, the same code, the same freedom."
-kontrola = "Practical test of the wave I276 (two angles 5 of 6 plants in 1st place, without scribe errors), floor with --gate and --tolerant (I272)."
-skript = "scripts/bruteforcers/short_programs/short_programs_tworot.py"
+name = "short_programs_w4rot"
+date = 2026-11-05
+what = "Wave 4 of the short-program cracker on f58r: two turns against the static ring 1 (`1|2|34`, `1|23|4`, `12|3|4` and the variants `q`), the kinds two angles per paragraph, one angle from a sum, fixed cuts, `any`, turns driven by a visible and a hidden mark (531 jobs, 22,499 programs); floor with the Latin text and a tolerant second tier; a comparison of each program with its twin with one turn from wave 1."
+question = "Among the short programs with two turns, is there one whose reading of f58r is readable text? Do two turns add anything beyond what simply more tables give?"
+measure = "Floor (short_programs_tworot_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · kind of job · space); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both, not `any`. Twins (tworot_twins.py): the same program without `^…` and `%…` in wave 1, difference of V, words_read, gain_words, gain_order and V of all three nulls."
+null = "scoring.py: the same pieces out of order (dealt), the atoms of the paragraph dealt among the words (atoms), whole words (words); the same program, the same code, the same freedom."
+control = "Practical test of the wave I276 (two angles 5 of 6 plants in 1st place, without scribe errors), floor with --gate and --tolerant (I272)."
+script = "scripts/bruteforcers/short_programs/short_programs_tworot.py"
 commit = "e52272ed"
-verdikt = "weak"
-vysledek = "Nothing readable on f58r: of 22,499 programs floor straightened 9,123, 149 under 50 letters, 13,227 dropped by the filter; 15 candidates by numbers (8 hidden turn, 4 one angle, 3 visible; e.g. `q1+opposite+find4+thread1+sign^1.2.34%place.driven` `uds acesorts odes acoda mit`), the best 10 by V are `any` (`nem cesqs peqcs ememescs`, `bin tiins tintu isintitu tintin`), none of it is Latin. Two turns add nothing beyond the freedom: over 5,032 twins they raise V by a median of +841 bits and the nulls by +838 / +667 / +859, the gains do not move (gain_words −5.6, rises in 47 %), the atoms dealt among the words read the same as the text (like H2 on f66r); the candidates are the upper tail of that spread. The best V without `any` (−8,027.0) is under wave 1 (−7,996.9)."
-fakta = ["I280"]
-soubory = ["floor_w4_summary.txt", "twins_run.txt"]
-data_v_gitu = false
-vyplneno = "by hand (agent zapis_w4, write-up of wave 4, 5 Nov 2026)"
+verdict = "weak"
+result = "Nothing readable on f58r: of 22,499 programs floor straightened 9,123, 149 under 50 letters, 13,227 dropped by the filter; 15 candidates by numbers (8 hidden turn, 4 one angle, 3 visible; e.g. `q1+opposite+find4+thread1+sign^1.2.34%place.driven` `uds acesorts odes acoda mit`), the best 10 by V are `any` (`nem cesqs peqcs ememescs`, `bin tiins tintu isintitu tintin`), none of it is Latin. Two turns add nothing beyond the freedom: over 5,032 twins they raise V by a median of +841 bits and the nulls by +838 / +667 / +859, the gains do not move (gain_words −5.6, rises in 47 %), the atoms dealt among the words read the same as the text (like H2 on f66r); the candidates are the upper tail of that spread. The best V without `any` (−8,027.0) is under wave 1 (−7,996.9)."
+facts = ["I280"]
+files = ["floor_w4_summary.txt", "twins_run.txt"]
+data_in_git = false
+filled = "by hand (agent zapis_w4, write-up of wave 4, 5 Nov 2026)"
 ```
 
 **What ran.** The whole of wave 4 per `../README.md` (preparation, practical test, cost, jobs): 531 jobs `short_programs_w4rot{para,sum,any,cut,vis,hid}_*`, job code `e52272ed`; seven jobs `cut` crashed on an empty book (a program that writes nothing under its turns) and after the fix `5f2733ce` ran again. The run 5 Nov 7:06 to 22:50, all 531 checkpoints have the registration `04b1e2e0…` and the fingerprint of the reading layer `4d68a45d` (reading before `171'`) and are complete. Floor from `data/` with code `2f8f9c4e`: `short_programs_tworot_floor.py 'checkpoints/short_programs_w4rot*.json' --dropped-names --gate --families --tolerant`. The twin comparison `tworot_twins.py` reads only the JSON of the checkpoints.

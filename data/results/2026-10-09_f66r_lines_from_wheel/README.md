@@ -1,25 +1,25 @@
 # 2026-10-09 f66r_lines_from_wheel
 
 ```toml
-jmeno = "f66r_lines_from_wheel"
-datum = 2026-10-09
+name = "f66r_lines_from_wheel"
+date = 2026-10-09
 datum_zdroj = "git: commit 769bc5c8, which added the oldest file"
-rodina = ""
-co = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from?"
-otazka = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 12)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f66r_lines_from_wheel.py"
-skripty = ["scripts/archive/analysis/f66r_lines_from_wheel.py"]
+family = ""
+what = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from?"
+question = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 12)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f66r_lines_from_wheel.py"
+scripts = ["scripts/archive/analysis/f66r_lines_from_wheel.py"]
 commit = "769bc5c8"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_lines_from_wheel_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_lines_from_wheel_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from?

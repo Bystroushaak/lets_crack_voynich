@@ -1,23 +1,23 @@
 # Does the hook on sh record an exceptional entry? (I604)
 
 ```toml
-datum = "2026-12-19"
-jmeno = "pointer_marked"
-rodina = "astra"
-co = "Test a reversible choice of initial ch or sh on the I601 hand."
-otazka = "Does the departure from the ordinary row predict which bench is marked?"
-mira = "Masked prediction, exact matched permutations and common paths."
-nula = "Always ch, reverse assignment and shuffled marks within page side and word remainder."
-kontrola = "Both transcriptions, firm spaces, free phase, known inputs and all incoming hands for the f76v pairs."
-skript = "data/results/2026-12-19_pointer_marked/marked.py"
-verdikt = "negative"
-vysledek = "Move predicts 632 of 1382 ZL sites against 891 always ch. Optional marking adds 1622 excerpts. The two spellings on adjacent lines of f76v share the last eleven hand settings."
-fakta = ["I604"]
+date = "2026-12-19"
+name = "pointer_marked"
+family = "astra"
+what = "Test a reversible choice of initial ch or sh on the I601 hand."
+question = "Does the departure from the ordinary row predict which bench is marked?"
+measure = "Masked prediction, exact matched permutations and common paths."
+null = "Always ch, reverse assignment and shuffled marks within page side and word remainder."
+control = "Both transcriptions, firm spaces, free phase, known inputs and all incoming hands for the f76v pairs."
+script = "data/results/2026-12-19_pointer_marked/marked.py"
+verdict = "negative"
+result = "Move predicts 632 of 1382 ZL sites against 891 always ch. Optional marking adds 1622 excerpts. The two spellings on adjacent lines of f76v share the last eleven hand settings."
+facts = ["I604"]
 commit = "2af35708"
-skripty = ["data/results/2026-12-19_pointer_marked/coverage_marks.py", "data/results/2026-12-19_pointer_marked/folio.py", "data/results/2026-12-19_pointer_marked/guide.py", "data/results/2026-12-19_pointer_marked/marked.py", "data/results/2026-12-19_pointer_marked/mask.py", "data/results/2026-12-19_pointer_marked/meeting.py", "data/results/2026-12-19_pointer_marked/repeat.py", "data/results/2026-12-19_pointer_marked/verify_marks.py"]
-soubory = ["checks.txt", "conflicts.tsv", "contexts.tsv", "examples.tsv", "f76r.tsv", "f76r_inputs.tsv", "forced.tsv", "guide.template", "lines.tsv", "masked.tsv", "meeting.html", "meeting.tsv", "plan.md", "plant.tsv", "prefixes.tsv", "repeat.tsv", "repeat_checks.txt", "repeat_controls.tsv", "repeat_laws.tsv", "repeat_plan.md", "repeat_sites.tsv", "selection.tsv", "sites.tsv", "spans.tsv"]
-data_v_gitu = true
-vyplneno = "19 Dec 2026"
+scripts = ["data/results/2026-12-19_pointer_marked/coverage_marks.py", "data/results/2026-12-19_pointer_marked/folio.py", "data/results/2026-12-19_pointer_marked/guide.py", "data/results/2026-12-19_pointer_marked/marked.py", "data/results/2026-12-19_pointer_marked/mask.py", "data/results/2026-12-19_pointer_marked/meeting.py", "data/results/2026-12-19_pointer_marked/repeat.py", "data/results/2026-12-19_pointer_marked/verify_marks.py"]
+files = ["checks.txt", "conflicts.tsv", "contexts.tsv", "examples.tsv", "f76r.tsv", "f76r_inputs.tsv", "forced.tsv", "guide.template", "lines.tsv", "masked.tsv", "meeting.html", "meeting.tsv", "plan.md", "plant.tsv", "prefixes.tsv", "repeat.tsv", "repeat_checks.txt", "repeat_controls.tsv", "repeat_laws.tsv", "repeat_plan.md", "repeat_sites.tsv", "selection.tsv", "sites.tsv", "spans.tsv"]
+data_in_git = true
+filled = "19 Dec 2026"
 ```
 
 [Compare the eleven steps on the scan](meeting.html) · [Earlier rule](../2026-12-18_pointer_first_read/README.md) · [Plan](plan.md)

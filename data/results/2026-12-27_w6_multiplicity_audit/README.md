@@ -1,22 +1,22 @@
 # How many contrasts do the astrolab lab runs test, and do facts I679-I686 survive Benjamini-Hochberg FDR?
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w6_multiplicity_audit"
-rodina = "w6_controls"
-co = "Mechanical extraction of every permutation p-value and z-statistic printed in the 96 imported astrolab lab run outputs, with Benjamini-Hochberg FDR within each run and globally across all runs, scored for the promoted contrasts, planted controls and null controls of facts I679-I686."
-otazka = "How many contrasts does each astrolab lab run test, and which promoted facts I679-I686 survive Benjamini-Hochberg FDR within their run and across all imported runs?"
-mira = "Number of extracted test statistics per run (permutation k/N, n/N, p=..., and z-statistics), BH q-values within each run and globally (m = 3100 extracted tests), Bonferroni bounds, and survival of promoted, planted and null contrasts."
-nula = "Uniform p-values under no effect; BH at q = 0.05 (also 0.10). Primary p for permutation counts is (k+1)/(N+1); raw k/N is reported as sensitivity; z gives a two-sided normal p."
-kontrola = "The same BH table is applied to the lab's own planted positive contrasts (must survive) and to null/dealt/rewired contrasts (must not); the script is deterministic (two runs give the same sha256)."
-skript = "data/results/2026-12-27_w6_multiplicity_audit/multiplicity_audit.py"
-verdikt = "partly"
-vysledek = "Of 96 runs only 35 print labelled p-values (p=, pG=, pDiff=, p_ge=) and 29 print none in the parsed formats; 3100 test statistics were extracted (1915 permutation, 1185 z). Under within-run BH (q<=0.05, primary p) the promoted manuscript contrasts survive as follows: I679 4/8 (the four inside-drawing seams; the four across-drawing nulls do not), I680 12/12, I681 1/6, I682 4/4, I683 2/2 excess but 0/2 globally (fact is refuted), I684 1/2 (A only; B p=27/300 does not), I685 8/8, I686 7/8. The same counts hold for global BH except I683 (0/2). Focused plants survive and focused nulls fail for I679, I680, I681, I682, I685, I686; I683's null seed 6604 survives BH (q=0.047), and I679's reset plant still shows a significant +11.0 pp residual seam (p=3/500, q=0.019)."
-fakta = []
-skripty = ["data/results/2026-12-27_w6_multiplicity_audit/multiplicity_audit.py"]
-soubory = ["data/results/2026-12-27_w6_multiplicity_audit/run.txt", "data/results/2026-12-27_w6_multiplicity_audit/multiplicity.json"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w6_multiplicity_audit"
+family = "w6_controls"
+what = "Mechanical extraction of every permutation p-value and z-statistic printed in the 96 imported astrolab lab run outputs, with Benjamini-Hochberg FDR within each run and globally across all runs, scored for the promoted contrasts, planted controls and null controls of facts I679-I686."
+question = "How many contrasts does each astrolab lab run test, and which promoted facts I679-I686 survive Benjamini-Hochberg FDR within their run and across all imported runs?"
+measure = "Number of extracted test statistics per run (permutation k/N, n/N, p=..., and z-statistics), BH q-values within each run and globally (m = 3100 extracted tests), Bonferroni bounds, and survival of promoted, planted and null contrasts."
+null = "Uniform p-values under no effect; BH at q = 0.05 (also 0.10). Primary p for permutation counts is (k+1)/(N+1); raw k/N is reported as sensitivity; z gives a two-sided normal p."
+control = "The same BH table is applied to the lab's own planted positive contrasts (must survive) and to null/dealt/rewired contrasts (must not); the script is deterministic (two runs give the same sha256)."
+script = "data/results/2026-12-27_w6_multiplicity_audit/multiplicity_audit.py"
+verdict = "partly"
+result = "Of 96 runs only 35 print labelled p-values (p=, pG=, pDiff=, p_ge=) and 29 print none in the parsed formats; 3100 test statistics were extracted (1915 permutation, 1185 z). Under within-run BH (q<=0.05, primary p) the promoted manuscript contrasts survive as follows: I679 4/8 (the four inside-drawing seams; the four across-drawing nulls do not), I680 12/12, I681 1/6, I682 4/4, I683 2/2 excess but 0/2 globally (fact is refuted), I684 1/2 (A only; B p=27/300 does not), I685 8/8, I686 7/8. The same counts hold for global BH except I683 (0/2). Focused plants survive and focused nulls fail for I679, I680, I681, I682, I685, I686; I683's null seed 6604 survives BH (q=0.047), and I679's reset plant still shows a significant +11.0 pp residual seam (p=3/500, q=0.019)."
+facts = []
+scripts = ["data/results/2026-12-27_w6_multiplicity_audit/multiplicity_audit.py"]
+files = ["data/results/2026-12-27_w6_multiplicity_audit/run.txt", "data/results/2026-12-27_w6_multiplicity_audit/multiplicity.json"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 ## What was run

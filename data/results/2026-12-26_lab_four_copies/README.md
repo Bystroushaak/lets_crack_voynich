@@ -1,22 +1,22 @@
 # Four copies of one sign: reconstructing the 4 x 17 layout from the text
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_four_copies"
-rodina = "astrolab_lab"
-co = "Every stem (prefix + middle) sits in a cell (sign, quarter); the chain of signs is the letter chain and the ending of a word points to the quarter of the next one; exchange algorithm on ODD, bits per next stem on blind EVEN."
-otazka = "Can the 4 x 17 layout be reconstructed from the text, and does B lose to the seam under it?"
-mira = "Bits per next stem on blind EVEN for the models class 17, class 68, seam 4, seam 17 and 17 x 4, with sign / quarter purity in plants."
-nula = "The seam models and the class models started the same way."
-kontrola = "Plant: hidden-quarter Mealy writer, one Latin letter per word, ring 4 turns per line; round trip holds on every line; plants with 1 stem per cell (68) and 12 variants per cell (812)."
-skript = "data/results/2026-12-26_lab_four_copies/machine.py"
-verdikt = "open"
-vysledek = "Unevaluable on B: the method finds the layout in its own plant only when each cell writes one stem (17 x 4 gives 5.088 bits against the seam 5.353), while at B's density the search fails (B ZL 17 x 4 6.883 against seam 6.700; B IT 6.916 against 6.731); the later correction says the wall is the solver."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_four_copies/machine.py"]
-soubory = ["data/results/2026-12-26_lab_four_copies/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_four_copies"
+family = "astrolab_lab"
+what = "Every stem (prefix + middle) sits in a cell (sign, quarter); the chain of signs is the letter chain and the ending of a word points to the quarter of the next one; exchange algorithm on ODD, bits per next stem on blind EVEN."
+question = "Can the 4 x 17 layout be reconstructed from the text, and does B lose to the seam under it?"
+measure = "Bits per next stem on blind EVEN for the models class 17, class 68, seam 4, seam 17 and 17 x 4, with sign / quarter purity in plants."
+null = "The seam models and the class models started the same way."
+control = "Plant: hidden-quarter Mealy writer, one Latin letter per word, ring 4 turns per line; round trip holds on every line; plants with 1 stem per cell (68) and 12 variants per cell (812)."
+script = "data/results/2026-12-26_lab_four_copies/machine.py"
+verdict = "open"
+result = "Unevaluable on B: the method finds the layout in its own plant only when each cell writes one stem (17 x 4 gives 5.088 bits against the seam 5.353), while at B's density the search fails (B ZL 17 x 4 6.883 against seam 6.700; B IT 6.916 against 6.731); the later correction says the wall is the solver."
+facts = []
+scripts = ["data/results/2026-12-26_lab_four_copies/machine.py"]
+files = ["data/results/2026-12-26_lab_four_copies/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_four_copies), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

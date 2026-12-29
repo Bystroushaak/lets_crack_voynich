@@ -1,22 +1,22 @@
 # The wheel as a 4 x 17 syllable table: criterion fixed before the search
 
 ```toml
-datum = "2026-12-27"
-jmeno = "wheel_syllable_table"
-rodina = "wheel_syllable_table"
-co = "The wheel of f57v as a 4 x 17 syllable table: the 17 places of the row give the onset, the four quarters the vowel class, the second disc the close of the syllable."
-otazka = "Does the procedure with the drawn wheel read the even folios as language, where the same search on dealt wheels does not?"
-mira = "Language score of the decoded even folios against three nulls and against the same search on dealt wheels; letters returned from a planted text of the same cell."
-nula = "Words shuffled, words shuffled inside lines, a word chain; the same search on dealt wheels with the same items and the same freedom."
-kontrola = "A plant of the same cell must return at least half of the letters on the even folios, otherwise the cell is undecidable."
-skript = "scripts/wheel_syllable_table.py"
-verdikt = "no"
-vysledek = "Stage 0 stopped before search: drawn f57v over box.wheel.two_discs as a 4 x 17 (or 2 x 4 x 17) syllable table without filler writes only 7.7%-10.1% of clean Currier B uniquely (ZL and IT), loses by 35-69 pp to a flat top-N word list (I609/I640), does not beat 20 dealt wheels (p = 1/20 to 9/20), covers only 2/8 (reach=0) or 4/8 (reach=1) words of f66r.54, and the 17 x 8 abugida projection fails the 50% even-folio readability gate under box.battery.syllable_key (39.7% Latin, 25.1% Italian)."
-fakta = ["I688"]
-skripty = ["scripts/wheel_syllable_table.py"]
-soubory = ["stage0_run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "wheel_syllable_table"
+family = "wheel_syllable_table"
+what = "The wheel of f57v as a 4 x 17 syllable table: the 17 places of the row give the onset, the four quarters the vowel class, the second disc the close of the syllable."
+question = "Does the procedure with the drawn wheel read the even folios as language, where the same search on dealt wheels does not?"
+measure = "Language score of the decoded even folios against three nulls and against the same search on dealt wheels; letters returned from a planted text of the same cell."
+null = "Words shuffled, words shuffled inside lines, a word chain; the same search on dealt wheels with the same items and the same freedom."
+control = "A plant of the same cell must return at least half of the letters on the even folios, otherwise the cell is undecidable."
+script = "scripts/wheel_syllable_table.py"
+verdict = "no"
+result = "Stage 0 stopped before search: drawn f57v over box.wheel.two_discs as a 4 x 17 (or 2 x 4 x 17) syllable table without filler writes only 7.7%-10.1% of clean Currier B uniquely (ZL and IT), loses by 35-69 pp to a flat top-N word list (I609/I640), does not beat 20 dealt wheels (p = 1/20 to 9/20), covers only 2/8 (reach=0) or 4/8 (reach=1) words of f66r.54, and the 17 x 8 abugida projection fails the 50% even-folio readability gate under box.battery.syllable_key (39.7% Latin, 25.1% Italian)."
+facts = ["I688"]
+scripts = ["scripts/wheel_syllable_table.py"]
+files = ["stage0_run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Prepared in the astrolab lab by neon_astrolab. The folder is renamed by the usual convention (date of the result and name) when the results are in.

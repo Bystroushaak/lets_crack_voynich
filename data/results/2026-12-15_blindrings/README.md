@@ -1,23 +1,23 @@
 # Five of 51 words land within one place of f57v, equal to the matched median (I533)
 
 ```toml
-datum = 2026-12-15
-jmeno = "blindrings"
-rodina = "astra"
-co = "Infer the order and phases of three word tracks with angles and sequence withheld."
-otazka = "Does a static prefix and suffix model recover where the drawn inscriptions sit?"
-mira = "Unique item midpoints within one row place after joint alignment and distinct predictions on held-out pages."
-nula = "199 matched location and transfer deals per fit, false word inventories, G9 and shuffled glyphs."
-kontrola = "Eight hidden layouts driven by continuous Latin, independent ray and alignment checks."
-skript = "data/results/2026-12-15_blindrings/judge.py"
-verdikt = "undecided"
-vysledek = "Five positions and seven neighbours match the drawing, equal to the matched medians. Only four of eight planted wheels meet the recovery rule. Two of 50 test types were absent from training."
-fakta = ["I533"]
-skripty = ["data/results/2026-12-15_blindrings/check.py", "data/results/2026-12-15_blindrings/design.py", "data/results/2026-12-15_blindrings/fit.cpp", "data/results/2026-12-15_blindrings/judge.py", "data/results/2026-12-15_blindrings/plot.py"]
+date = 2026-12-15
+name = "blindrings"
+family = "astra"
+what = "Infer the order and phases of three word tracks with angles and sequence withheld."
+question = "Does a static prefix and suffix model recover where the drawn inscriptions sit?"
+measure = "Unique item midpoints within one row place after joint alignment and distinct predictions on held-out pages."
+null = "199 matched location and transfer deals per fit, false word inventories, G9 and shuffled glyphs."
+control = "Eight hidden layouts driven by continuous Latin, independent ray and alignment checks."
+script = "data/results/2026-12-15_blindrings/judge.py"
+verdict = "undecided"
+result = "Five positions and seven neighbours match the drawing, equal to the matched medians. Only four of eight planted wheels meet the recovery rule. Two of 50 test types were absent from training."
+facts = ["I533"]
+scripts = ["data/results/2026-12-15_blindrings/check.py", "data/results/2026-12-15_blindrings/design.py", "data/results/2026-12-15_blindrings/fit.cpp", "data/results/2026-12-15_blindrings/judge.py", "data/results/2026-12-15_blindrings/plot.py"]
 commit = "c94cfa67"
-soubory = ["check_run.txt", "design_plant_run.txt", "design_target_run.txt", "judge_plant_run.txt", "judge_target_run.txt", "outputs.tsv", "plant_deals.tsv", "plant_inventory.tsv", "plant_layouts.tsv", "plant_locations.tsv", "plant_manifest.tsv", "plant_scores.tsv", "positions.png", "target_deals.tsv", "target_inventory.tsv", "target_layouts.tsv", "target_locations.tsv", "target_manifest.tsv", "target_scores.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["check_run.txt", "design_plant_run.txt", "design_target_run.txt", "judge_plant_run.txt", "judge_target_run.txt", "outputs.tsv", "plant_deals.tsv", "plant_inventory.tsv", "plant_layouts.tsv", "plant_locations.tsv", "plant_manifest.tsv", "plant_scores.tsv", "positions.png", "target_deals.tsv", "target_inventory.tsv", "target_layouts.tsv", "target_locations.tsv", "target_manifest.tsv", "target_scores.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The blind fit places 5 of 51 words within one row place of f57v, equal to the matched median. It recovers 4 of 8 known wheels under the full rule.** Six were required before interpreting a miss on the manuscript. This search is inconclusive about the drawing. It produced a candidate layout that reuses common words, with no detectable advantage in where the words sit.

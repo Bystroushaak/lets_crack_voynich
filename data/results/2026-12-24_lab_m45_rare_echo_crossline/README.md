@@ -1,22 +1,22 @@
 # M45: The 2-word window of rare-body echoes (`> top10`) across the line end and the anti-phase of `same_M` vs `same_E`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m45_rare_echo_crossline"
-rodina = "astrolab_lab"
-co = "A test whether the 2-word window of rare-body echoes (> top10) in Currier B ZL and IT carries across the line end, plus a split of the echoes into same-ending and same-core matches, with the reversible codec M45RareEchoCrossLineCodec."
-otazka = "Does the 2-word echo window of rare bodies flow across the line break, and how do same_E and same_M matches differ by lag within a line?"
-mira = "Excess of rare ME_col matches within a line (lag +1 to +3) and across the line end (w_-1 -> w0, w_-2 -> w0, w_-1 -> w1) over the shuffle, split into same_E_diff_M, same_M_diff_E and edit_dist == 1, by section."
-nula = "100 strict within-paragraph shuffles."
-kontrola = "Passed: PLANT_FLOW_ECHO keeps +1.19 pp (0/80) across the line end on x1 and +0.78 pp (2/80) on x2, and PLANT_RESET_ECHO falls to -0.40 pp (60/80)."
-skript = "data/results/2026-12-24_lab_m45_rare_echo_crossline/machine.py"
-verdikt = "holds"
-vysledek = "Within a line rare-body echoes give +0.46 / +0.44 pp at lag +1 and +0.46 / +0.38 pp at lag +2 (0/100, ZL / IT) but -0.46 / -0.53 pp across the line end (p = 95-100/100); same_E_diff_M is +1.17 / +1.23 pp at lag +1 while same_M_diff_E is +0.22 / +0.11 pp at lag +1 and +1.19 / +1.28 pp at lag +2."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m45_rare_echo_crossline/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m45_rare_echo_crossline/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m45_rare_echo_crossline"
+family = "astrolab_lab"
+what = "A test whether the 2-word window of rare-body echoes (> top10) in Currier B ZL and IT carries across the line end, plus a split of the echoes into same-ending and same-core matches, with the reversible codec M45RareEchoCrossLineCodec."
+question = "Does the 2-word echo window of rare bodies flow across the line break, and how do same_E and same_M matches differ by lag within a line?"
+measure = "Excess of rare ME_col matches within a line (lag +1 to +3) and across the line end (w_-1 -> w0, w_-2 -> w0, w_-1 -> w1) over the shuffle, split into same_E_diff_M, same_M_diff_E and edit_dist == 1, by section."
+null = "100 strict within-paragraph shuffles."
+control = "Passed: PLANT_FLOW_ECHO keeps +1.19 pp (0/80) across the line end on x1 and +0.78 pp (2/80) on x2, and PLANT_RESET_ECHO falls to -0.40 pp (60/80)."
+script = "data/results/2026-12-24_lab_m45_rare_echo_crossline/machine.py"
+verdict = "holds"
+result = "Within a line rare-body echoes give +0.46 / +0.44 pp at lag +1 and +0.46 / +0.38 pp at lag +2 (0/100, ZL / IT) but -0.46 / -0.53 pp across the line end (p = 95-100/100); same_E_diff_M is +1.17 / +1.23 pp at lag +1 while same_M_diff_E is +0.22 / +0.11 pp at lag +1 and +1.19 / +1.28 pp at lag +2."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m45_rare_echo_crossline/machine.py"]
+files = ["data/results/2026-12-24_lab_m45_rare_echo_crossline/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m45_rare_echo_crossline, lab code M45), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,21 +1,21 @@
 # Independent replication of the stratified r/s-foot test (brick W2.PATKA.C1.R1): pre-registered gate failed; post-hoc diagnostic reproduces observed MIs and significance
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_stratified_repl"
-rodina = ""
-co = "Independent count-based reimplementation (own MI, random-key within-stratum permutation, stratified G/chi-square, exact conditional logistic) of the stratified r/s-foot-after-o test W2.PATKA.C1, with a pre-registered control gate and a separately labelled post-hoc gate-repair diagnostic."
-otazka = "Does an independent implementation with fresh seeds reproduce the stratified within-before and within-skeleton page and hand effects on the r/s foot after o (N=2701; page z +12.71/+11.89, hand z +6.75/+4.66)?"
-mira = "Observed MI I(foot;target) in bits; WSP z and within-stratum permutation p (unconditional MI against foot labels permuted within before/skeleton/stem_e strata); stratified G and chi-square; conditional MI; exact conditional logistic LR; per-hand and leave-out WSP; comparison with the original z (5% tolerance) and observed MI (4 decimals)."
-nula = "Within-stratum foot-label permutations (2000 draws; fresh seeds 20261229-20261231); composition-only plants (before, skeleton) expected null only on skeleton-target tests; Bernoulli(p=0.85) random feet on 24 checks; 500 draws for the control gate."
-kontrola = "Pre-registered gate FAILED 38/40 and the run is VOID (no manuscript verdict): plant_skeleton WSP(before,hand) G z +3.75 p 0.0020 (not a valid null expectation: a skeleton-only plant keeps a within-before hand link) and random_203 G(before,page) z +2.66 p 0.0060 (1 of 24 random checks, passes Bonferroni 0.05/24 = 0.00208). A post-hoc corrected gate with valid expectations PASSED 32/32; the pre-registered script and its recorded output are left byte-identical."
-skript = "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl.py"
-verdikt = "partly"
-vysledek = "Pre-registered run: control gate failed (38/40) -> void. Post-hoc diagnostic (separate script, corrected gate 32/32): observed MI matches the original to 4 decimals on every channel (0.1285 page, 0.0082 hand), all effects keep sign and significance (WSP(skeleton,page) z +11.25 vs +11.89; WSP(skeleton,hand) z +4.25 vs +4.66; per-hand +7.94/+4.69/+4.53; conditional logistic LR 13.61, p 0.0011), two of six z values fall outside the pre-registered 5% tolerance (5.3% and 8.8%, Monte Carlo sd), and the stratified G/conditional-MI statistic is underpowered for page|skeleton (z +1.62, p 0.053)."
-fakta = []
-skripty = ["data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl.py", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag.py"]
-soubory = ["data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_run.txt", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag_run.txt", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_stratified_repl"
+family = ""
+what = "Independent count-based reimplementation (own MI, random-key within-stratum permutation, stratified G/chi-square, exact conditional logistic) of the stratified r/s-foot-after-o test W2.PATKA.C1, with a pre-registered control gate and a separately labelled post-hoc gate-repair diagnostic."
+question = "Does an independent implementation with fresh seeds reproduce the stratified within-before and within-skeleton page and hand effects on the r/s foot after o (N=2701; page z +12.71/+11.89, hand z +6.75/+4.66)?"
+measure = "Observed MI I(foot;target) in bits; WSP z and within-stratum permutation p (unconditional MI against foot labels permuted within before/skeleton/stem_e strata); stratified G and chi-square; conditional MI; exact conditional logistic LR; per-hand and leave-out WSP; comparison with the original z (5% tolerance) and observed MI (4 decimals)."
+null = "Within-stratum foot-label permutations (2000 draws; fresh seeds 20261229-20261231); composition-only plants (before, skeleton) expected null only on skeleton-target tests; Bernoulli(p=0.85) random feet on 24 checks; 500 draws for the control gate."
+control = "Pre-registered gate FAILED 38/40 and the run is VOID (no manuscript verdict): plant_skeleton WSP(before,hand) G z +3.75 p 0.0020 (not a valid null expectation: a skeleton-only plant keeps a within-before hand link) and random_203 G(before,page) z +2.66 p 0.0060 (1 of 24 random checks, passes Bonferroni 0.05/24 = 0.00208). A post-hoc corrected gate with valid expectations PASSED 32/32; the pre-registered script and its recorded output are left byte-identical."
+script = "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl.py"
+verdict = "partly"
+result = "Pre-registered run: control gate failed (38/40) -> void. Post-hoc diagnostic (separate script, corrected gate 32/32): observed MI matches the original to 4 decimals on every channel (0.1285 page, 0.0082 hand), all effects keep sign and significance (WSP(skeleton,page) z +11.25 vs +11.89; WSP(skeleton,hand) z +4.25 vs +4.66; per-hand +7.94/+4.69/+4.53; conditional logistic LR 13.61, p 0.0011), two of six z values fall outside the pre-registered 5% tolerance (5.3% and 8.8%, Monte Carlo sd), and the stratified G/conditional-MI statistic is underpowered for page|skeleton (z +1.62, p 0.053)."
+facts = []
+scripts = ["data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl.py", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag.py"]
+files = ["data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_run.txt", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag_run.txt", "data/results/2026-12-27_patka_rs_stratified_repl/patka_rs_stratified_repl_diag_results.json"]
+data_in_git = true
 ```
 
 **Result in one word: partly.** The pre-registered replication run is **void**: its control gate failed

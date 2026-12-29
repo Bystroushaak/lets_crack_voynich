@@ -1,22 +1,22 @@
 # Adjacent repeats: the middle M does not avoid itself, so no fixed key writes letters into it
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_adjacent_repeat"
-rodina = "astrolab_lab"
-co = "In a line, P(x_i == x_{i+k}) over the same under an in-line shuffle for the middle M of B; dip = k1 / mean(k2..k4); round-trip writers on B lines for fixed keys and keys that turn."
-otazka = "Does the middle M avoid repeating itself next to itself, as a fixed key writing one plain unit per word would force through the dip of the plain text at k = 1?"
-mira = "k1 / k2-4 of the middle M with a 90 % bootstrap over lines (`noise.txt`), against writers with a fixed key and homophones (LAT / GER / ITA), four_copies / pieces writers and keys turning every word or with probability p."
-nula = "The in-line shuffle of the same line."
-kontrola = "Round-trip writers on B lines; the fixed-key writers give 0.40 / 0.36 / 0.65 and the key turning +1 every word 0.96 / 0.95 / 1.05, so a dip would be seen."
-skript = "data/results/2026-12-26_lab_adjacent_repeat/machine.py"
-verdikt = "no"
-vysledek = "B middle M k1 / k2-4 is 1.04 [0.97, 1.11] (ZL) / 1.09 [1.01, 1.17] (IT), while a fixed key with 12 homophones leaves 0.40 [0.34, 0.47] (LAT), 0.36 (GER), 0.65 [0.55, 0.75] (ITA); the whole word has 0.84 [0.76, 0.97] (the prefix carries the seam)."
-fakta = ["I691"]
-skripty = ["data/results/2026-12-26_lab_adjacent_repeat/machine.py", "data/results/2026-12-26_lab_adjacent_repeat/noise.py", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.py"]
-soubory = ["data/results/2026-12-26_lab_adjacent_repeat/noise.txt", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.txt", "data/results/2026-12-26_lab_adjacent_repeat/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_adjacent_repeat"
+family = "astrolab_lab"
+what = "In a line, P(x_i == x_{i+k}) over the same under an in-line shuffle for the middle M of B; dip = k1 / mean(k2..k4); round-trip writers on B lines for fixed keys and keys that turn."
+question = "Does the middle M avoid repeating itself next to itself, as a fixed key writing one plain unit per word would force through the dip of the plain text at k = 1?"
+measure = "k1 / k2-4 of the middle M with a 90 % bootstrap over lines (`noise.txt`), against writers with a fixed key and homophones (LAT / GER / ITA), four_copies / pieces writers and keys turning every word or with probability p."
+null = "The in-line shuffle of the same line."
+control = "Round-trip writers on B lines; the fixed-key writers give 0.40 / 0.36 / 0.65 and the key turning +1 every word 0.96 / 0.95 / 1.05, so a dip would be seen."
+script = "data/results/2026-12-26_lab_adjacent_repeat/machine.py"
+verdict = "no"
+result = "B middle M k1 / k2-4 is 1.04 [0.97, 1.11] (ZL) / 1.09 [1.01, 1.17] (IT), while a fixed key with 12 homophones leaves 0.40 [0.34, 0.47] (LAT), 0.36 (GER), 0.65 [0.55, 0.75] (ITA); the whole word has 0.84 [0.76, 0.97] (the prefix carries the seam)."
+facts = ["I691"]
+scripts = ["data/results/2026-12-26_lab_adjacent_repeat/machine.py", "data/results/2026-12-26_lab_adjacent_repeat/noise.py", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.py"]
+files = ["data/results/2026-12-26_lab_adjacent_repeat/noise.txt", "data/results/2026-12-26_lab_adjacent_repeat/pieces_profile.txt", "data/results/2026-12-26_lab_adjacent_repeat/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_adjacent_repeat), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

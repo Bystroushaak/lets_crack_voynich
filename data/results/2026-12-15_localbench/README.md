@@ -1,23 +1,23 @@
 # I516. Local ch share fails to improve i length predictions in M and T (exploratory, post hoc after I409 and I512–I515)
 
 ```toml
-datum = 2026-12-15
-jmeno = "localbench"
-rodina = "astra"
-co = "Local version of the I409 page association"
-otazka = "Does excess ch relative to sh on nearby disjoint lines improve prediction of a terminal double i?"
-mira = "Unit positive logit slope and gain over the other-line page rate in bits per target"
-nula = "Rotate whole source sequences by independently sampled even distances within pages"
-kontrola = "Plants at four slopes, reversal and detrending, post hoc e and between-page comparisons"
-skript = "data/results/2026-12-15_localbench/localbench.py"
-verdikt = "partly"
-vysledek = "The local predictor loses in both quires. A weak association would often be missed."
-fakta = ["I516"]
-skripty = ["data/results/2026-12-15_localbench/check_bench.py", "data/results/2026-12-15_localbench/localbench.py"]
+date = 2026-12-15
+name = "localbench"
+family = "astra"
+what = "Local version of the I409 page association"
+question = "Does excess ch relative to sh on nearby disjoint lines improve prediction of a terminal double i?"
+measure = "Unit positive logit slope and gain over the other-line page rate in bits per target"
+null = "Rotate whole source sequences by independently sampled even distances within pages"
+control = "Plants at four slopes, reversal and detrending, post hoc e and between-page comparisons"
+script = "data/results/2026-12-15_localbench/localbench.py"
+verdict = "partly"
+result = "The local predictor loses in both quires. A weak association would often be missed."
+facts = ["I516"]
+scripts = ["data/results/2026-12-15_localbench/check_bench.py", "data/results/2026-12-15_localbench/localbench.py"]
 commit = "4264a8b5"
-soubory = ["alignment.tsv", "check_bench_run.txt", "localbench_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["alignment.tsv", "check_bench_run.txt", "localbench_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [I409](../2026-12-02_bifolio_i_bench/README.md) found a positive association across pages that was largely confounded with position in the quire. [Criteria](criteria.md) at d40a435d specify a within-page question before scoring. The narrower ZL3b-n sample uses unmarked lowercase groups ending in ain or aiin, including longer words with these endings. For the source, count each group once per presence of ch and sh. A bench gallows by itself contributes neither. Keep P lines without the paragraph start mark. All retained lines count as positions, even when they have no target. Drop the last line on odd-length pages. M lost 90 starts and 10 unpaired lines with six targets on the latter, T lost 281 starts and seven unpaired lines with 15 targets on the latter. No further page failed the thresholds.

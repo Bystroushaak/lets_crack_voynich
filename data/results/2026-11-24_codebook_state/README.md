@@ -1,21 +1,21 @@
 # 2026-11-24 codebook_state
 
 ```toml
-jmeno = "codebook_state"
-datum = 2026-11-24
-co = "Word codebook with the state of one unit across the space (hypothesis b from I387): word = head + body, the body is a codeword of the plaintext (core × ending from his four pages), the head of the next word is written by a state from the end of the previous word according to a table learned from hands 1 to 3; a generator, not a reader"
-otazka = "Is there a member that gives all the features of the book at once (seam, linkage of whole words, bits per word, length, recovery of spaces by the pair rule, the bench rule I330 / I384), which the codebook without a state did not give? If so, which, and how many bits per word does it leave for the content?"
-mira = "the same code as I387 (meze_codebook_unit.py, repeated in the script): seam word_order.seam_bits (I145), margin link_bound (I208), linkage of whole words on lines without the edge words, H of type stream_bits (I119), length, types, spaces by the pair rule (I372, F1 and whole words); in addition the share of benches among `k`/`t` after the end `n r s`, after `y o` and in the first word of a line, and H(first unit | last unit of the word before). A member fits when every measure is within the range of the hands widened by 5 % of its centre and benches after `n r s` > after `y o` > in the first word"
-nula = "words of a line shuffled within the line (20 draws), the same code"
-kontrola = "hand 2 with words shuffled within the line: seam −0.003 (vanishes); generator without linkage with the head fixed per type: seam 0.016, linkage 0.140, 9.979 bits, 3,211 types = the numbers of I387 (0.015, 0.139, 9.98, 3,211); without linkage with the head drawn per occurrence: seam −0.001"
-skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (word as an edit of the previous one)"
+name = "codebook_state"
+date = 2026-11-24
+what = "Word codebook with the state of one unit across the space (hypothesis b from I387): word = head + body, the body is a codeword of the plaintext (core × ending from his four pages), the head of the next word is written by a state from the end of the previous word according to a table learned from hands 1 to 3; a generator, not a reader"
+question = "Is there a member that gives all the features of the book at once (seam, linkage of whole words, bits per word, length, recovery of spaces by the pair rule, the bench rule I330 / I384), which the codebook without a state did not give? If so, which, and how many bits per word does it leave for the content?"
+measure = "the same code as I387 (meze_codebook_unit.py, repeated in the script): seam word_order.seam_bits (I145), margin link_bound (I208), linkage of whole words on lines without the edge words, H of type stream_bits (I119), length, types, spaces by the pair rule (I372, F1 and whole words); in addition the share of benches among `k`/`t` after the end `n r s`, after `y o` and in the first word of a line, and H(first unit | last unit of the word before). A member fits when every measure is within the range of the hands widened by 5 % of its centre and benches after `n r s` > after `y o` > in the first word"
+null = "words of a line shuffled within the line (20 draws), the same code"
+control = "hand 2 with words shuffled within the line: seam −0.003 (vanishes); generator without linkage with the head fixed per type: seam 0.016, linkage 0.140, 9.979 bits, 3,211 types = the numbers of I387 (0.015, 0.139, 9.98, 3,211); without linkage with the head drawn per occurrence: seam −0.001"
+script = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (word as an edit of the previous one)"
 commit = "see git log"
-verdikt = "no in this family: none of the 54 members of the grid or of the 18 members of the content axis gives all features at once; nearest is the state from the last unit, head = first unit + bench by state, tie learned from the manuscript, reset on the line and content = Latin syllable (5 of 7: seam, linkage, length, spaces F1, bench), outside are bits per word and words found from spaces; with content = Latin word neither bits nor linkage ever fit"
-vysledek = "hands seam 0.144 / 0.261 / 0.253, linkage 0.056 / 0.127 / 0.077, H of type 9.81 / 9.22 / 10.14, length 3.53 / 3.88 / 3.94, H(head | state) 3.25 / 2.99 / 3.08; learned linkage: seam 0.15 to 0.22, with word content 12.1 bits and linkage ~0.00, with syllable content 10.7 to 10.9 bits and linkage 0.05 to 0.07; deterministic linkage seam 0.64 to 1.59 (6× the book); nearest member seam 0.181, linkage 0.060, 10.91 bits, length 3.71, words from spaces 0.769, benches 0.243 / 0.105 / 0.040; content per word estimated H of type − H(head | state) = 6.6 / 6.2 / 7.1 bits"
-fakta = ["I389", "I390"]
-soubory = ["members_run.txt", "content_run.txt", "show_run.txt", "neighbour_edit_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
+verdict = "no in this family: none of the 54 members of the grid or of the 18 members of the content axis gives all features at once; nearest is the state from the last unit, head = first unit + bench by state, tie learned from the manuscript, reset on the line and content = Latin syllable (5 of 7: seam, linkage, length, spaces F1, bench), outside are bits per word and words found from spaces; with content = Latin word neither bits nor linkage ever fit"
+result = "hands seam 0.144 / 0.261 / 0.253, linkage 0.056 / 0.127 / 0.077, H of type 9.81 / 9.22 / 10.14, length 3.53 / 3.88 / 3.94, H(head | state) 3.25 / 2.99 / 3.08; learned linkage: seam 0.15 to 0.22, with word content 12.1 bits and linkage ~0.00, with syllable content 10.7 to 10.9 bits and linkage 0.05 to 0.07; deterministic linkage seam 0.64 to 1.59 (6× the book); nearest member seam 0.181, linkage 0.060, 10.91 bits, length 3.71, words from spaces 0.769, benches 0.243 / 0.105 / 0.040; content per word estimated H of type − H(head | state) = 6.6 / 6.2 / 7.1 bits"
+facts = ["I389", "I390"]
+files = ["members_run.txt", "content_run.txt", "show_run.txt", "neighbour_edit_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
 **Question.** I387: the codebook without a state gives the bits per word, the length and the spaces of the book, but only a tenth to a fifth of its seam. The hypothesis of the subagent from I387 (not his words), which the original wheel agent also sees from I388 ("a state is fine by me"): the end of a word sets a state from which the beginning of the next one is written, and the content of the word is independent of it.

@@ -1,23 +1,23 @@
 # Which wheel states survive the whole line?
 
 ```toml
-jmeno = "anchors"
-datum = 2026-12-14
-rodina = "astra"
-co = "Prune wheel states in both directions, screen Latin starts and infer a repeated-letter pattern without choosing an alphabet order"
-otazka = "Which states and input differences are necessary under the selected reader, and which Latin windows can supply them?"
-mira = "Mandatory cuts, unique states and differences, surviving input starts and eleven-letter equality patterns."
-nula = "Six raw characters on each side, shuffled letters within each book and an alternative alphabet. Exact expected matches under shuffling."
-kontrola = "Replay with absolute pointers, retain known planted inputs and compare incremental assignment with equality patterns of complete flank paths."
-skript = "data/results/2026-12-14_anchors/atlas.py"
-skripty = ["data/results/2026-12-14_anchors/anchor_paths.py", "data/results/2026-12-14_anchors/atlas.py", "data/results/2026-12-14_anchors/branch_order.py", "data/results/2026-12-14_anchors/cuts_at.cpp", "data/results/2026-12-14_anchors/independent.py", "data/results/2026-12-14_anchors/inputs.py", "data/results/2026-12-14_anchors/order_check.py", "data/results/2026-12-14_anchors/panel_report.py", "data/results/2026-12-14_anchors/queries.py", "data/results/2026-12-14_anchors/scan_starts.cpp", "data/results/2026-12-14_anchors/screen_f111.py", "data/results/2026-12-14_anchors/trace_run.py", "data/results/2026-12-14_anchors/trim.py", "data/results/2026-12-14_anchors/wheel.hpp"]
+name = "anchors"
+date = 2026-12-14
+family = "astra"
+what = "Prune wheel states in both directions, screen Latin starts and infer a repeated-letter pattern without choosing an alphabet order"
+question = "Which states and input differences are necessary under the selected reader, and which Latin windows can supply them?"
+measure = "Mandatory cuts, unique states and differences, surviving input starts and eleven-letter equality patterns."
+null = "Six raw characters on each side, shuffled letters within each book and an alternative alphabet. Exact expected matches under shuffling."
+control = "Replay with absolute pointers, retain known planted inputs and compare incremental assignment with equality patterns of complete flank paths."
+script = "data/results/2026-12-14_anchors/atlas.py"
+scripts = ["data/results/2026-12-14_anchors/anchor_paths.py", "data/results/2026-12-14_anchors/atlas.py", "data/results/2026-12-14_anchors/branch_order.py", "data/results/2026-12-14_anchors/cuts_at.cpp", "data/results/2026-12-14_anchors/independent.py", "data/results/2026-12-14_anchors/inputs.py", "data/results/2026-12-14_anchors/order_check.py", "data/results/2026-12-14_anchors/panel_report.py", "data/results/2026-12-14_anchors/queries.py", "data/results/2026-12-14_anchors/scan_starts.cpp", "data/results/2026-12-14_anchors/screen_f111.py", "data/results/2026-12-14_anchors/trace_run.py", "data/results/2026-12-14_anchors/trim.py", "data/results/2026-12-14_anchors/wheel.hpp"]
 commit = "441c296f"
-verdikt = "partly"
-vysledek = "Among 57,024 internal positions in writable stretches, 185 require one wheel state and 932 require one input difference. On f111r.17, 157 candidate windows survive the core with a free alphabet order. None survives the flanks."
-fakta = ["I497", "I498", "I499"]
-soubory = ["atlas_run.txt", "books.tsv", "branch_order_run.txt", "branches.tsv", "forced.tsv", "hits.tsv", "independent_run.txt", "order_check_run.txt", "panel_run.txt", "scan_run.txt", "screen_run.txt", "trim_run.txt", "witness_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "Among 57,024 internal positions in writable stretches, 185 require one wheel state and 932 require one input difference. On f111r.17, 157 candidate windows survive the core with a free alphabet order. None survives the flanks."
+facts = ["I497", "I498", "I499"]
+files = ["atlas_run.txt", "books.tsv", "branch_order_run.txt", "branches.tsv", "forced.tsv", "hits.tsv", "independent_run.txt", "order_check_run.txt", "panel_run.txt", "scan_run.txt", "screen_run.txt", "trim_run.txt", "witness_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** A continuous path can determine some hidden wheel states even with unknown input. The strongest result that survives a transcription comparison is on [f111r.17](https://simoneresearch.com/research/voynich/explorer/f111r/). Two possible sequences of ten moves there give two equality patterns on eleven input letters. The 25 Latin books have 157 matching positions under arbitrary alphabet orders. Preserving one order across the surrounding moves eliminates all 157.

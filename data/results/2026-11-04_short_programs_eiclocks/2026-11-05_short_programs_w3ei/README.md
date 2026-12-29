@@ -1,21 +1,21 @@
 # 2026-11-05 short_programs_w3ei
 
 ```toml
-jmeno = "short_programs_w3ei"
-datum = 2026-11-05
-co = "Wave of e/i clocks of the short-program cracker on f58r, subset word and line clock with period 2 (the e/i step as a VM2 register, the hour of the word or line, pattern 01; variants `opposite`, `i+1`, `i-1`, `e+1`, `e-1`; fixed quadrant, fixed cuts, paths +1 / −1 / +2; 347 jobs, 41,758 programs in 110 families); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words, with a tolerant second tier."
-otazka = "Among the short programs with an e/i step by the hour of the word or line, is there one whose reading of f58r is readable text?"
-mira = "Floor (short_programs_eiclock_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · variant@clock); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye, exactly and with scribe error tolerance (I272)."
-nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
-kontrola = "Practical test of the clocks (I271): a planted program with a clock readable in 1st place in 11 of 12 plants, without the step 5 of 6 as before; without scribe errors. Floor with --gate."
-skript = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
+name = "short_programs_w3ei"
+date = 2026-11-05
+what = "Wave of e/i clocks of the short-program cracker on f58r, subset word and line clock with period 2 (the e/i step as a VM2 register, the hour of the word or line, pattern 01; variants `opposite`, `i+1`, `i-1`, `e+1`, `e-1`; fixed quadrant, fixed cuts, paths +1 / −1 / +2; 347 jobs, 41,758 programs in 110 families); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words, with a tolerant second tier."
+question = "Among the short programs with an e/i step by the hour of the word or line, is there one whose reading of f58r is readable text?"
+measure = "Floor (short_programs_eiclock_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · variant@clock); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye, exactly and with scribe error tolerance (I272)."
+null = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+control = "Practical test of the clocks (I271): a planted program with a clock readable in 1st place in 11 of 12 plants, without the step 5 of 6 as before; without scribe errors. Floor with --gate."
+script = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
 commit = "277b4893"
-verdikt = "weak"
-vysledek = "Nothing readable on f58r: of 41,758 programs floor straightened 13,847, 791 under 50 letters, 27,120 dropped by the filter; 19 candidates by numbers (13 fixed quadrant, 3 fixed cuts, 3 paths; e.g. `q1+below+bench2+sign~e-1@line:01` `mes eresinta dena erina tin`), 1st by V `opp.letter+below+sign~e-1@line:01` −8,478.5 `bem etemusco lesi atero ler` and not even the best of the 100 families are Latin; the best V is under waves 1 to 3, the tolerance adds words, not sense, no printed program reads the words on `q-`. \"Nothing\" is weak, not no: one page, only the hour of the word and line with period 2, a check without scribe errors; the rest of the wave (~6,966 of the ~7,315 core-hours of the estimate) did not run."
-fakta = ["I279"]
-soubory = ["floor_w3ei_summary.txt", "families_best.tsv"]
-data_v_gitu = false
-vyplneno = "by hand (agent zapis_ei, write-up of the e/i clock wave, 5 Nov 2026)"
+verdict = "weak"
+result = "Nothing readable on f58r: of 41,758 programs floor straightened 13,847, 791 under 50 letters, 27,120 dropped by the filter; 19 candidates by numbers (13 fixed quadrant, 3 fixed cuts, 3 paths; e.g. `q1+below+bench2+sign~e-1@line:01` `mes eresinta dena erina tin`), 1st by V `opp.letter+below+sign~e-1@line:01` −8,478.5 `bem etemusco lesi atero ler` and not even the best of the 100 families are Latin; the best V is under waves 1 to 3, the tolerance adds words, not sense, no printed program reads the words on `q-`. \"Nothing\" is weak, not no: one page, only the hour of the word and line with period 2, a check without scribe errors; the rest of the wave (~6,966 of the ~7,315 core-hours of the estimate) did not run."
+facts = ["I279"]
+files = ["floor_w3ei_summary.txt", "families_best.tsv"]
+data_in_git = false
+filled = "by hand (agent zapis_ei, write-up of the e/i clock wave, 5 Nov 2026)"
 ```
 
 **What ran.** A subset of wave 3 of the e/i clocks per `../README.md` (preparation, practical test, cost, jobs): the e/i step is a VM2 reading register next to the setting, shifted by the hour of the word or line with period 2 (pattern 01: copied, varied; free start of the paragraph), variants `opposite`, `i±1`, `e±1`; only the kinds fixed quadrant, fixed cuts and paths +1 / −1 / +2 (driven paths have only the quadrant clock, they are not here). Jobs selected from the job files of the preparation by grep `_(word|line)2_` (347: `w3eifix` 20, `w3eicut` 139, `w3eistep` 188) finished 4 Nov ~19:40 to 5 Nov ~7:00, job code `3bbc4a8c`, registration `a0e6853b…`, all 347 checkpoints have it and are complete. Floor from `data/`: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families --tolerant` (floor code `277b4893`).

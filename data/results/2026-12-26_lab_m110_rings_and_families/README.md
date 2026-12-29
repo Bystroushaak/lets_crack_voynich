@@ -1,22 +1,22 @@
 # M110: Choice inside the families (`A/Y/O`), RemoteFox's reduced alphabet sign by sign and 17-class clustering of reduced bodies
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m110_rings_and_families"
-rodina = "astrolab_lab"
-co = "Three parts: the choice of a member inside the families A/Y/O within a line, the reduced 16-sign alphabet of RemoteFox read sign by sign (LAT / ITA / GER), and unsupervised 17-class clustering of reduced bodies."
-otazka = "Does the neighbourhood decide the member inside a family, is the text written sign by sign in the reduced alphabet, and do 17 classes of reduced bodies add anything over the known seam?"
-mira = "Part 1: bits per word of position, previous word, next word (seam forward) and stem inside a family (MID, blind ODD -> EVEN, ZL / IT); part 2: bits per sign against the empirical 3-gram of reduced B; part 3: H(c_t | prev) of Class17 against Seam12."
-nula = "Part 1: residual freedom in b/word of B; part 2: empirical 3-gram of reduced B (2.31 b/sign); part 3: the unigram and the shuffle in the sheet, and the known 12-state seam Seam12(end + ch/sh)."
-kontrola = "Part 2: 100 % RT PLANT RF16_DIRECT (16/16) and the line rotating wheel PLANT RF16_WHEEL (16/16, sh=(0,5,11,14) exactly; H_char = 3.102 b/sign); part 3: 100 % RT PLANT BODY17 at the exact density of reduced B has full power, class purity 0.81, EVEN -0.287 b under the unigram (6.286 -> 6.000)."
-skript = "data/results/2026-12-26_lab_m110_rings_and_families/machine.py"
-verdikt = "partly"
-vysledek = "Inside the family A the seam to the next word explains only -0.06 b (about 3 %) and the stem nothing, a strong forward seam lives in O (-0.185 / -0.126 b) and in Y the stem leads (-0.46 b); sign by sign in the reduced alphabet everything failed (best match 3.70-3.92 b/sign against 2.31 b/sign of the empirical 3-gram), and 17 classes (3.7186 b, -0.058) are worse than the known Seam12 (3.6969 b, -0.080)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m110_rings_and_families/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m110_rings_and_families/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m110_rings_and_families"
+family = "astrolab_lab"
+what = "Three parts: the choice of a member inside the families A/Y/O within a line, the reduced 16-sign alphabet of RemoteFox read sign by sign (LAT / ITA / GER), and unsupervised 17-class clustering of reduced bodies."
+question = "Does the neighbourhood decide the member inside a family, is the text written sign by sign in the reduced alphabet, and do 17 classes of reduced bodies add anything over the known seam?"
+measure = "Part 1: bits per word of position, previous word, next word (seam forward) and stem inside a family (MID, blind ODD -> EVEN, ZL / IT); part 2: bits per sign against the empirical 3-gram of reduced B; part 3: H(c_t | prev) of Class17 against Seam12."
+null = "Part 1: residual freedom in b/word of B; part 2: empirical 3-gram of reduced B (2.31 b/sign); part 3: the unigram and the shuffle in the sheet, and the known 12-state seam Seam12(end + ch/sh)."
+control = "Part 2: 100 % RT PLANT RF16_DIRECT (16/16) and the line rotating wheel PLANT RF16_WHEEL (16/16, sh=(0,5,11,14) exactly; H_char = 3.102 b/sign); part 3: 100 % RT PLANT BODY17 at the exact density of reduced B has full power, class purity 0.81, EVEN -0.287 b under the unigram (6.286 -> 6.000)."
+script = "data/results/2026-12-26_lab_m110_rings_and_families/machine.py"
+verdict = "partly"
+result = "Inside the family A the seam to the next word explains only -0.06 b (about 3 %) and the stem nothing, a strong forward seam lives in O (-0.185 / -0.126 b) and in Y the stem leads (-0.46 b); sign by sign in the reduced alphabet everything failed (best match 3.70-3.92 b/sign against 2.31 b/sign of the empirical 3-gram), and 17 classes (3.7186 b, -0.058) are worse than the known Seam12 (3.6969 b, -0.080)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m110_rings_and_families/machine.py"]
+files = ["data/results/2026-12-26_lab_m110_rings_and_families/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m110_rings_and_families), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

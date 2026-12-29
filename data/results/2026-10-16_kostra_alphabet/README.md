@@ -1,19 +1,19 @@
 # 2026-10-16 kostra_alphabet
 
 ```toml
-[rodina]
+[family]
 id = "kostra_alphabet"
-datum = 2026-10-16
+date = 2026-10-16
 title = "series of the script scripts/archive/kostra_alphabet.py"
 description = "Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row."
 zdroj = "a series of runs of the same script (scripts/archive/kostra_alphabet.py)"
 listy = ["2026-10-18_kostra_alphabet_silent_none", "2026-10-18_kostra_alphabet_silent_vowels", "2026-10-21_kostra_p3v4"]
-soubory = ["kostra_alphabet_run.txt", "kostra_alphabet_run_nearest.txt", "kostra_alphabet_run_next_over4.txt"]
-verdikt = ""
-vysledek = "not written"
+files = ["kostra_alphabet_run.txt", "kostra_alphabet_run_nearest.txt", "kostra_alphabet_run_next_over4.txt"]
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-vyplneno = "auto"
+facts = []
+filled = "auto"
 ```
 
 Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.

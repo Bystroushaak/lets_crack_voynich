@@ -1,22 +1,22 @@
 # M34: Reversible spaceless segmenter and decomposition of the seam + `E->M|(f,P)` on hard (`-y/-n/-m`) vs gluing (`-l/-r/-o`) boundaries
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m34_spaceless_boundaries"
-rodina = "astrolab_lab"
-co = "A reversible spaceless codec with a 1-character hand rule and a 2-character ODD -> EVEN rule, used to read lines without spaces and to split the seam signals by hard (-y/-n/-m) and soft (-l/-r/-o/-s/-d) word boundaries."
-otazka = "Do the seam E->P, the SH->q jump and the residual transfer E->M|(folio,P) survive on long self-dividing boundaries, or are they an artefact of optional spaces on short glued pieces?"
-mira = "Precision, recall and F1 of blind spaceless segmentation, and 80x within-group shuffle excess in mbit of E->P|f, E->M|(f,P) and E->E|(f,P,M) plus the share of q- after SH against NONE, per boundary subset."
-nula = "80x within-group shuffle."
-kontrola = "RESULT.md states only the round-trip of the codec (100 % of f66r, f85r1 and 200/200 blind EVEN lines), no planted-text control."
-skript = "data/results/2026-12-24_lab_m34_spaceless_boundaries/machine.py"
-verdikt = "holds"
-vysledek = "On HARD boundaries E->P|f is +150 / +156 mbit, E->M|(f,P) +16.4 / +19.3 mbit (0/80) and SH->q 44 % vs 17 %, while SOFT_SHORT has E->M|(f,P) +2.6 / -2.4 mbit (26-47/80); spaceless F1 is 86.1 % ZL / 86.6 % IT."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m34_spaceless_boundaries/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m34_spaceless_boundaries/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m34_spaceless_boundaries"
+family = "astrolab_lab"
+what = "A reversible spaceless codec with a 1-character hand rule and a 2-character ODD -> EVEN rule, used to read lines without spaces and to split the seam signals by hard (-y/-n/-m) and soft (-l/-r/-o/-s/-d) word boundaries."
+question = "Do the seam E->P, the SH->q jump and the residual transfer E->M|(folio,P) survive on long self-dividing boundaries, or are they an artefact of optional spaces on short glued pieces?"
+measure = "Precision, recall and F1 of blind spaceless segmentation, and 80x within-group shuffle excess in mbit of E->P|f, E->M|(f,P) and E->E|(f,P,M) plus the share of q- after SH against NONE, per boundary subset."
+null = "80x within-group shuffle."
+control = "RESULT.md states only the round-trip of the codec (100 % of f66r, f85r1 and 200/200 blind EVEN lines), no planted-text control."
+script = "data/results/2026-12-24_lab_m34_spaceless_boundaries/machine.py"
+verdict = "holds"
+result = "On HARD boundaries E->P|f is +150 / +156 mbit, E->M|(f,P) +16.4 / +19.3 mbit (0/80) and SH->q 44 % vs 17 %, while SOFT_SHORT has E->M|(f,P) +2.6 / -2.4 mbit (26-47/80); spaceless F1 is 86.1 % ZL / 86.6 % IT."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m34_spaceless_boundaries/machine.py"]
+files = ["data/results/2026-12-24_lab_m34_spaceless_boundaries/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m34_spaceless_boundaries, lab code M34), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

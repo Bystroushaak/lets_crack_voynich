@@ -1,22 +1,22 @@
 # Line start: beaks taken in turns, or only "do not start like the line above"? The latter
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_line_start_beaks"
-rodina = "astrolab_lab"
-co = "Machine Beaks(p), both ways: a line start is a RETURN (the sign its beak showed last in the paragraph) or a NEW sign, with p = 2, 3, 4 as an axis."
-otazka = "Do line starts come from beaks taken in turns (a line starts like the line p above), or does the plain rule 'two neighbouring lines do not start alike' already write the table?"
-mira = "Share of pairs of lines of one paragraph d lines apart with the same first sign, minus the exact expectation when the starts are dealt inside the paragraph (first lines of paragraphs left out)."
-nula = "Chains over lines that keep the composition of every paragraph: starts in a new order drawn only by which pairs like to stand one under the other, strength fitted so that the chain avoids the line above as much as the text (-4.99 / -5.08 against -4.98 / -5.09)."
-kontrola = "Beaks(p) planted into the chains at 10 % of lines shows z +5 to +5.7 at its own period, so the test sees it; the chain from the table of the whole book fails as a null (avoids the line above three times less than the text), so the fitted chain was used."
-skript = "data/results/2026-12-24_lab_line_start_beaks/machine.py"
-verdikt = "no"
-vysledek = "Beaks with period 3 or 4 fell (agreement 3 and 4 lines down at chain level: z +0.2 / -0.1 and +0.3 / +0.5); period 2 undecided, more likely no: excess +5.0 / +4.8 points against chain +3.4 / +3.5, z +1.6 / +1.3."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_line_start_beaks/machine.py"]
-soubory = ["data/results/2026-12-24_lab_line_start_beaks/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_line_start_beaks"
+family = "astrolab_lab"
+what = "Machine Beaks(p), both ways: a line start is a RETURN (the sign its beak showed last in the paragraph) or a NEW sign, with p = 2, 3, 4 as an axis."
+question = "Do line starts come from beaks taken in turns (a line starts like the line p above), or does the plain rule 'two neighbouring lines do not start alike' already write the table?"
+measure = "Share of pairs of lines of one paragraph d lines apart with the same first sign, minus the exact expectation when the starts are dealt inside the paragraph (first lines of paragraphs left out)."
+null = "Chains over lines that keep the composition of every paragraph: starts in a new order drawn only by which pairs like to stand one under the other, strength fitted so that the chain avoids the line above as much as the text (-4.99 / -5.08 against -4.98 / -5.09)."
+control = "Beaks(p) planted into the chains at 10 % of lines shows z +5 to +5.7 at its own period, so the test sees it; the chain from the table of the whole book fails as a null (avoids the line above three times less than the text), so the fitted chain was used."
+script = "data/results/2026-12-24_lab_line_start_beaks/machine.py"
+verdict = "no"
+result = "Beaks with period 3 or 4 fell (agreement 3 and 4 lines down at chain level: z +0.2 / -0.1 and +0.3 / +0.5); period 2 undecided, more likely no: excess +5.0 / +4.8 points against chain +3.4 / +3.5, z +1.6 / +1.3."
+facts = []
+scripts = ["data/results/2026-12-24_lab_line_start_beaks/machine.py"]
+files = ["data/results/2026-12-24_lab_line_start_beaks/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_line_start_beaks), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,25 +1,25 @@
 # 2026-10-10 f57v_pair_shapes_figure
 
 ```toml
-jmeno = "f57v_pair_shapes_figure"
-datum = 2026-10-10
+name = "f57v_pair_shapes_figure"
+date = 2026-10-10
 datum_zdroj = "git: commit 1a9c38dc, which added the oldest file"
-rodina = ""
-co = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry…"
-otazka = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry I68 in remotefox_analyza_kola_pokusy.md."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/f57v_pair_shapes_figure.py"
-skripty = ["scripts/archive/f57v_pair_shapes_figure.py"]
+family = ""
+what = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry…"
+question = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry I68 in remotefox_analyza_kola_pokusy.md."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/f57v_pair_shapes_figure.py"
+scripts = ["scripts/archive/f57v_pair_shapes_figure.py"]
 commit = "1a9c38dc"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_pair_shapes_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_pair_shapes_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section "Two examples of a rule" of remotefox_analyza_kola.md and of the entry…

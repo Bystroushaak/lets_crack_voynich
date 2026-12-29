@@ -1,20 +1,20 @@
 # `q` as an instruction to a fixed place of the wheel (11 Nov 2026)
 
 ```toml
-jmeno = "orders"
-datum = 2026-11-11
-co = "A sign at the start of a word (`q`, `ch`) as an instruction, not a piece: it sets the mark of one ring on one sign of the wheel `12|3|4` and the rest of the word up to the first bench gallows must be written at that setting (one to three pieces, the sign under the mark is skipped). Every sign of every ring (386) is tried as the target."
-otazka = "Do the remainders of words after `q` have a place of the wheel in common that other words do not have? Is it `qokar`?"
-mira = "For each target the number of words whose remainder is written at it; the best target and the targets on `qokar`."
-nula = "By the same code: for each remainder another word of the pages with the same first sign and the same length, 20 draws, each draw with its best target."
-kontrola = "Planted text no. `tests/box/wheel/test_ways.py` (target against the real wheel), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py orders, module scripts/box/wheel/ways.py"
+name = "orders"
+date = 2026-11-11
+what = "A sign at the start of a word (`q`, `ch`) as an instruction, not a piece: it sets the mark of one ring on one sign of the wheel `12|3|4` and the rest of the word up to the first bench gallows must be written at that setting (one to three pieces, the sign under the mark is skipped). Every sign of every ring (386) is tried as the target."
+question = "Do the remainders of words after `q` have a place of the wheel in common that other words do not have? Is it `qokar`?"
+measure = "For each target the number of words whose remainder is written at it; the best target and the targets on `qokar`."
+null = "By the same code: for each remainder another word of the pages with the same first sign and the same length, 20 draws, each draw with its best target."
+control = "Planted text no. `tests/box/wheel/test_ways.py` (target against the real wheel), `tests/analysis/test_line_ways.py`."
+script = "scripts/analysis/kolo/line_ways.py orders, module scripts/box/wheel/ways.py"
 commit = "3aa0fae6"
-verdikt = "no for a fixed target (weak: without a planted check, 127 words)"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading: `q` begins 127 words, the best target writes 78 remainders, the best target of the draws 78.7 (68 to 86); without f66r 47 against 50.4 (46 to 56). `ch`: 143 against 144.3 (134 to 149). A target on `qokar` writes 18 to 51 remainders of 127 depending on the sign and the wiring."
-fakta = ["I305"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "no for a fixed target (weak: without a planted check, 127 words)"
+result = "f66r, f58r, f49v, f85r1 in his reading: `q` begins 127 words, the best target writes 78 remainders, the best target of the draws 78.7 (68 to 86); without f66r 47 against 50.4 (46 to 56). `ch`: 143 against 144.3 (134 to 149). A target on `qokar` writes 18 to 51 remainders of 127 depending on the sign and the wiring."
+facts = ["I305"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Script `scripts/analysis/kolo/line_ways.py orders`, over `box.wheel.ways` (`Wired.dials`, `set_at`). Only the pages in his reading: f66r, f58r, f49v, f85r1.

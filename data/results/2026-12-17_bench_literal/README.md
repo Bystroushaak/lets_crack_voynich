@@ -1,23 +1,23 @@
 # Does the bench contrast survive other ways of splitting the word? (I577)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_literal"
-rodina = "astra"
-co = "Count literal three-character spellings around each gallows in the current readings."
-otazka = "Does I576 depend on word segmentation, ambiguous overlaps or a specific transcription?"
-mira = "Share of cXh after ch or sh versus o and discordant pairs matched by side, X and suffix."
-nula = "Assign every ambiguous gallows the most and least favourable eligible window."
-kontrola = "Direct IVTFF, independent regex, current TSV tables, box.sources, IT agreement, strict ordinary words and manual sources without fallback."
-skript = "data/results/2026-12-17_bench_literal/literal.py"
-verdikt = "open"
-vysledek = "With six spelling options ZL bounds are 69.5 to 80.0 percent after ch or sh against 10.4 to 10.5 percent after o. Manual unambiguous cXh versus Xch is 23 to 0 and 13 to 61 respectively."
-fakta = ["I577"]
+date = "2026-12-17"
+name = "bench_literal"
+family = "astra"
+what = "Count literal three-character spellings around each gallows in the current readings."
+question = "Does I576 depend on word segmentation, ambiguous overlaps or a specific transcription?"
+measure = "Share of cXh after ch or sh versus o and discordant pairs matched by side, X and suffix."
+null = "Assign every ambiguous gallows the most and least favourable eligible window."
+control = "Direct IVTFF, independent regex, current TSV tables, box.sources, IT agreement, strict ordinary words and manual sources without fallback."
+script = "data/results/2026-12-17_bench_literal/literal.py"
+verdict = "open"
+result = "With six spelling options ZL bounds are 69.5 to 80.0 percent after ch or sh against 10.4 to 10.5 percent after o. Manual unambiguous cXh versus Xch is 23 to 0 and 13 to 61 respectively."
+facts = ["I577"]
 commit = "948f2f08"
-skripty = ["data/results/2026-12-17_bench_literal/literal.py", "data/results/2026-12-17_bench_literal/verify.py"]
-soubory = ["literal.txt", "manual_pairs.tsv", "matched.tsv", "plan.md", "rates.tsv", "verify.txt", "windows.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_literal/literal.py", "data/results/2026-12-17_bench_literal/verify.py"]
+files = ["literal.txt", "manual_pairs.tsv", "matched.tsv", "plan.md", "rates.tsv", "verify.txt", "windows.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [The first](https://voynich.rfox.eu/site/g/i/data/scans/f49v.jpg.html#f49v.6.1)

@@ -1,22 +1,22 @@
 # M88 (Wave 4 — Family H5): Lossy / consonant-skeleton abbreviation cipher (*abbreviaturae*) inside the live local `P+E` seam skeleton (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m88_lossy_abbreviated_cipher"
-rodina = "astrolab_lab"
-co = "Four 100% RT consonant-skeleton modes of M88AbbreviatedSkeletonCipher (ABJ_1_STATIC_1C, ABJ_2_AUTO_2C, ABJ_3_FSM_2C, ABJ_4_STEM_CB; a 13-consonant abjad of medieval Latin from Circa Instans / Trotula / De Balneis, 23,084 decoded consonant units, 169 = 13x13 canonical cores M_col) dressed by the live LiveBSeamFrame with authentic P/E, the SH->q seam, folio weather and AA avoidance, tested against ABJ_NULL_0PT and M66."
-otazka = "Does a lossy consonant-skeleton encoding of medieval Latin into the core M_col, with the live P+E seam around it, pass the unmasked M_col cryptanalysis and the local walls of Currier B?"
-mira = "K4_SD, SH->q, Hapax, TTR1k, AA/ABA on the surface; K3_W / S4W and K3_M / S4M, PF5_M (30x), T10_M and MI_M (mbit) on the unmasked M_col core."
-nula = "ABJ_NULL_0PT and the live 0-PT baseline M66_0PT_CODEX, with Currier B ZL + IT as the reference."
-kontrola = "No planted-signal detection check is reported in this run (only the null ABJ_NULL_0PT and M66_0PT_CODEX and the 100% RT consonant-skeleton recovery), so the verdict is left open."
-skript = "data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/machine.py"
-verdikt = "open"
-vysledek = "The live P+E seam fixes AA < ABA (0.16-0.20 < 0.27-0.53) and TTR1k (0.443-0.449), but all 4 abbreviation modes fail on the unmasked M_col and the local walls of B: ABJ_1 MI_M = +154.1 mbit (0/25) and PF5_M = +1.32 (0/30), ABJ_4 MI_M = +422.7 mbit (0/25), PF5_M = +3.48 (0/30), K3_M = 4.87x and K3_W = 3.66x, ABJ_2 K3_W = 4.93x and K3_M = 2.93x, ABJ_3 K3_W = 4.27x and K3_M = 1.69x, with K4_SD 1.06-3.30x vs B 1.78x and Hapax 10.3-14.0% vs B 68%."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m88_lossy_abbreviated_cipher"
+family = "astrolab_lab"
+what = "Four 100% RT consonant-skeleton modes of M88AbbreviatedSkeletonCipher (ABJ_1_STATIC_1C, ABJ_2_AUTO_2C, ABJ_3_FSM_2C, ABJ_4_STEM_CB; a 13-consonant abjad of medieval Latin from Circa Instans / Trotula / De Balneis, 23,084 decoded consonant units, 169 = 13x13 canonical cores M_col) dressed by the live LiveBSeamFrame with authentic P/E, the SH->q seam, folio weather and AA avoidance, tested against ABJ_NULL_0PT and M66."
+question = "Does a lossy consonant-skeleton encoding of medieval Latin into the core M_col, with the live P+E seam around it, pass the unmasked M_col cryptanalysis and the local walls of Currier B?"
+measure = "K4_SD, SH->q, Hapax, TTR1k, AA/ABA on the surface; K3_W / S4W and K3_M / S4M, PF5_M (30x), T10_M and MI_M (mbit) on the unmasked M_col core."
+null = "ABJ_NULL_0PT and the live 0-PT baseline M66_0PT_CODEX, with Currier B ZL + IT as the reference."
+control = "No planted-signal detection check is reported in this run (only the null ABJ_NULL_0PT and M66_0PT_CODEX and the 100% RT consonant-skeleton recovery), so the verdict is left open."
+script = "data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/machine.py"
+verdict = "open"
+result = "The live P+E seam fixes AA < ABA (0.16-0.20 < 0.27-0.53) and TTR1k (0.443-0.449), but all 4 abbreviation modes fail on the unmasked M_col and the local walls of B: ABJ_1 MI_M = +154.1 mbit (0/25) and PF5_M = +1.32 (0/30), ABJ_4 MI_M = +422.7 mbit (0/25), PF5_M = +3.48 (0/30), K3_M = 4.87x and K3_W = 3.66x, ABJ_2 K3_W = 4.93x and K3_M = 2.93x, ABJ_3 K3_W = 4.27x and K3_M = 1.69x, with K4_SD 1.06-3.30x vs B 1.78x and Hapax 10.3-14.0% vs B 68%."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/machine.py"]
+files = ["data/results/2026-12-25_lab_m88_lossy_abbreviated_cipher/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m88_lossy_abbreviated_cipher, lab code M88), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

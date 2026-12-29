@@ -1,25 +1,25 @@
 # 2026-10-11 abeceda_table
 
 ```toml
-jmeno = "abeceda_table"
-datum = 2026-10-11
+name = "abeceda_table"
+date = 2026-10-11
 datum_zdroj = "git: commit 252bb35a, which added the oldest file"
-rodina = ""
-co = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11."
-otazka = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11 Oct 2026): how often the book writes the sign, where it stands on the wheel of f57v and whether it stands in the column of signs on f66r."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/abeceda_table.py"
-skripty = ["scripts/figures/abeceda_table.py"]
+family = ""
+what = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11."
+question = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11 Oct 2026): how often the book writes the sign, where it stands on the wheel of f57v and whether it stands in the column of signs on f66r."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/abeceda_table.py"
+scripts = ["scripts/figures/abeceda_table.py"]
 commit = "252bb35a"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["abeceda_table_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["abeceda_table_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11.

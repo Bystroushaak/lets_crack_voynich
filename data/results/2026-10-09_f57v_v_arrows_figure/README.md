@@ -1,25 +1,25 @@
 # 2026-10-09 f57v_v_arrows_figure
 
 ```toml
-jmeno = "f57v_v_arrows_figure"
-datum = 2026-10-09
+name = "f57v_v_arrows_figure"
+date = 2026-10-09
 datum_zdroj = "git: commit 7efcd444, which added the oldest file"
-rodina = ""
-co = "The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter \"Semantic theories\" of remotefox_analyza_kola.md."
-otazka = "The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter \"Semantic theories\" of remotefox_analyza_kola.md. (RemoteFox, 9 Oct 2026: `v` is not a letter; it may be an arrow out of the wheel, or something like `?` or `*` of a regular expression: `v` `r` = \"anything, then r\".)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f57v_v_arrows_figure.py"
-skripty = ["scripts/figures/f57v_v_arrows_figure.py"]
+family = ""
+what = "The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter \"Semantic theories\" of remotefox_analyza_kola.md."
+question = "The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter \"Semantic theories\" of remotefox_analyza_kola.md. (RemoteFox, 9 Oct 2026: `v` is not a letter; it may be an arrow out of the wheel, or something like `?` or `*` of a regular expression: `v` `r` = \"anything, then r\".)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f57v_v_arrows_figure.py"
+scripts = ["scripts/figures/f57v_v_arrows_figure.py"]
 commit = "7efcd444"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_v_arrows_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_v_arrows_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter "Semantic theories" of remotefox_analyza_kola.md.

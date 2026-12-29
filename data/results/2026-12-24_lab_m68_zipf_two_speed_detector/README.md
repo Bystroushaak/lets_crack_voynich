@@ -1,22 +1,22 @@
 # M68 (Families F1 + F2): Zipf-Realistic 100%-RT Two-Speed Autokey Escapes ALL 7 Detectors
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m68_zipf_two_speed_detector"
-rodina = "astrolab_lab"
-co = "Zipf-realistic 100%-RT two-speed rotating slicing autokey over medieval Latin (100% real Currier B words, variable line-start fast disk, slow disk triggered by R2 unwritten signs {4,9,12,13,16} carrying across the folio), tested against the 4 old cipher killers and 3 new detectors (D1 Win12, D2 r_lag1/2, D3 TierMI|sm)."
-otazka = "Does a Zipf-realistic two-speed autokey cipher still escape all 4 old cipher killers (ParaF5_rare, PPMI-SVD, dF5(0->1), SamePhase), and can 3 new detectors separate it from matched i.i.d. noise (M68_NULL_0PT_IID)?"
-mira = "TTR1k, RealB, E->P, ParaF5 (p/30), SVD|sm (p/25) and sk1, dF5(01/34), MaxPh, D1 Win12, D2 r1/r2 and D3 TierMI|sm for each model against CURRIER_B_ZL and CURRIER_B_IT."
-nula = "M68_NULL_0PT_IID, matched i.i.d. noise (TTR1k .431, RealB 100%, E->P 37)."
-kontrola = "100.00% RT across all 23,084 decoded words per model; the new detectors D1 to D3 do not separate M68_A and M68_B from the i.i.d. null, so they cannot tell Latin input from noise, as the author writes it."
-skript = "data/results/2026-12-24_lab_m68_zipf_two_speed_detector/machine.py"
-verdikt = "open"
-vysledek = "M68_A_ZIPF_2CH_VAR and M68_B_ZIPF_2CH_CONT slip past all 4 old killers and all 3 new detectors (for example M68_A ParaF5 +0.06 (7), SVD|sm -4.7 (25), D1 +0.00 (11), D3 -0.03 (20)) and are indistinguishable from the i.i.d. null, while Currier B shows D1 +0.29/+0.27 (0), D2 r +.093/+.103 and D3 +8.10/+12.33 (0)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m68_zipf_two_speed_detector/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m68_zipf_two_speed_detector/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m68_zipf_two_speed_detector"
+family = "astrolab_lab"
+what = "Zipf-realistic 100%-RT two-speed rotating slicing autokey over medieval Latin (100% real Currier B words, variable line-start fast disk, slow disk triggered by R2 unwritten signs {4,9,12,13,16} carrying across the folio), tested against the 4 old cipher killers and 3 new detectors (D1 Win12, D2 r_lag1/2, D3 TierMI|sm)."
+question = "Does a Zipf-realistic two-speed autokey cipher still escape all 4 old cipher killers (ParaF5_rare, PPMI-SVD, dF5(0->1), SamePhase), and can 3 new detectors separate it from matched i.i.d. noise (M68_NULL_0PT_IID)?"
+measure = "TTR1k, RealB, E->P, ParaF5 (p/30), SVD|sm (p/25) and sk1, dF5(01/34), MaxPh, D1 Win12, D2 r1/r2 and D3 TierMI|sm for each model against CURRIER_B_ZL and CURRIER_B_IT."
+null = "M68_NULL_0PT_IID, matched i.i.d. noise (TTR1k .431, RealB 100%, E->P 37)."
+control = "100.00% RT across all 23,084 decoded words per model; the new detectors D1 to D3 do not separate M68_A and M68_B from the i.i.d. null, so they cannot tell Latin input from noise, as the author writes it."
+script = "data/results/2026-12-24_lab_m68_zipf_two_speed_detector/machine.py"
+verdict = "open"
+result = "M68_A_ZIPF_2CH_VAR and M68_B_ZIPF_2CH_CONT slip past all 4 old killers and all 3 new detectors (for example M68_A ParaF5 +0.06 (7), SVD|sm -4.7 (25), D1 +0.00 (11), D3 -0.03 (20)) and are indistinguishable from the i.i.d. null, while Currier B shows D1 +0.29/+0.27 (0), D2 r +.093/+.103 and D3 +8.10/+12.33 (0)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m68_zipf_two_speed_detector/machine.py"]
+files = ["data/results/2026-12-24_lab_m68_zipf_two_speed_detector/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m68_zipf_two_speed_detector, lab code M68), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,25 +1,25 @@
 # 2026-10-27 geo_readback2b2
 
 ```toml
-jmeno = "geo_readback2b2"
-datum = 2026-10-27
+name = "geo_readback2b2"
+date = 2026-10-27
 datum_zdroj = "git: commit 5422e256, which added the oldest file"
-rodina = "geo_readback2"
-co = "Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "geo_readback2"
+what = "Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "5422e256"
-verdikt = "no"
-vysledek = "no in 86 of 306 classes 2aq (for a nearly complete cipher), elsewhere weak; page not read. Under the canon `sh`+`y` (registration 4c5f5ad4) check 5 of 5: plants above their floor + 50 (+1,947 / +1,743 / +1,092), read back at worst 0.35, Timm left out below the floor of the other seeds (at most −266.4). f66r: true wheel 336 against the maximum of the shuffled wheels 1,043 (last of 21), column signs 307 / 298, lines 216 / 288; excess −707, above the floor −757, no candidate; the best machine (`letter beak after step cipherclass T34 out alt31`) explains 0.71 of the words. Power under the anchor (3,060 plants 2aq, each read as f66r): \"no\" 86 of 306 classes, 220 below resolution; the same 86 for both values of the axis qonly (a piece that is only `q` the scribe copies as `q`, or as a piece one glyph further; RemoteFox 28 Oct: \"either he copies q, or he copies the piece\"), the tables differ in single cells by 0.1."
+verdict = "no"
+result = "no in 86 of 306 classes 2aq (for a nearly complete cipher), elsewhere weak; page not read. Under the canon `sh`+`y` (registration 4c5f5ad4) check 5 of 5: plants above their floor + 50 (+1,947 / +1,743 / +1,092), read back at worst 0.35, Timm left out below the floor of the other seeds (at most −266.4). f66r: true wheel 336 against the maximum of the shuffled wheels 1,043 (last of 21), column signs 307 / 298, lines 216 / 288; excess −707, above the floor −757, no candidate; the best machine (`letter beak after step cipherclass T34 out alt31`) explains 0.71 of the words. Power under the anchor (3,060 plants 2aq, each read as f66r): \"no\" 86 of 306 classes, 220 below resolution; the same 86 for both values of the axis qonly (a piece that is only `q` the scribe copies as `q`, or as a piece one glyph further; RemoteFox 28 Oct: \"either he copies q, or he copies the piece\"), the tables differ in single cells by 0.1."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
-fakta = []
-soubory = ["geo_readback2b2_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["geo_readback2b2_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)

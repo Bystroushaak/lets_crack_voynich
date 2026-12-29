@@ -1,18 +1,18 @@
 # Controls for overlap, repetition distance, and bench resets
 
 ```toml
-datum = 2026-12-17
-jmeno = "wheel_continuity_controls"
-rodina = ""
-co = "External follow-up on what three continuity tests can distinguish."
-otazka = "Are overlap coverage, along-line repetition, and bench continuity loss specific to a wheel mechanism?"
-mira = "Single-path coverage, excess feature agreement by distance, and reset-gate false positives."
-nula = "G9, word Markov, paragraph-position permutations, and fixed-substitution spelling controls."
-kontrola = "Reproduce the archive and retain physical loci and admissible inputs."
-skript = "data/results/2026-12-17_wheel_continuity_controls/overlap.py"
-verdikt = "exploratory"
-vysledek = "Coverage also favors 1243 on G9; paragraph and position absorb most longer-distance agreement; stable substitution can satisfy the bench gate."
-fakta = []
+date = 2026-12-17
+name = "wheel_continuity_controls"
+family = ""
+what = "External follow-up on what three continuity tests can distinguish."
+question = "Are overlap coverage, along-line repetition, and bench continuity loss specific to a wheel mechanism?"
+measure = "Single-path coverage, excess feature agreement by distance, and reset-gate false positives."
+null = "G9, word Markov, paragraph-position permutations, and fixed-substitution spelling controls."
+control = "Reproduce the archive and retain physical loci and admissible inputs."
+script = "data/results/2026-12-17_wheel_continuity_controls/overlap.py"
+verdict = "exploratory"
+result = "Coverage also favors 1243 on G9; paragraph and position absorb most longer-distance agreement; stable substitution can satisfy the bench gate."
+facts = []
 ```
 
 ArcticWinter. These tests explain which alternatives survive the measurements. They reuse the manuscript observations and do not identify an encoding or a language.

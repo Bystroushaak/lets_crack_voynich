@@ -1,23 +1,23 @@
 # When a later word decides an earlier space (I592)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_delay"
-rodina = "astra"
-co = "Select competing word breaks before reading the suffix. Fit the smallest set of actions at follower positions on four cases."
-otazka = "Can later words distinguish two histories with the same pointer but different disc positions?"
-mira = "Delayed choices for each spacing, complete lines, minimum marked positions and sensitivity to the start."
-nula = "All 4080 placements of the same three actions and matched same-line successors."
-kontrola = "Direct reader and writer, exhaustive enumeration through three marks, ZL and IT, scans, earlier starts and omitted disputed ending."
-skript = "data/results/2026-12-18_pointer_delay/delay.py"
-verdikt = "open"
-vysledek = "Three marks fit four selected examples. On other folios seven delayed ZL decisions favour the recorded break and three favour the shift. All seven fail starting one word earlier."
-fakta = ["I592"]
+date = "2026-12-18"
+name = "pointer_delay"
+family = "astra"
+what = "Select competing word breaks before reading the suffix. Fit the smallest set of actions at follower positions on four cases."
+question = "Can later words distinguish two histories with the same pointer but different disc positions?"
+measure = "Delayed choices for each spacing, complete lines, minimum marked positions and sensitivity to the start."
+null = "All 4080 placements of the same three actions and matched same-line successors."
+control = "Direct reader and writer, exhaustive enumeration through three marks, ZL and IT, scans, earlier starts and omitted disputed ending."
+script = "data/results/2026-12-18_pointer_delay/delay.py"
+verdict = "open"
+result = "Three marks fit four selected examples. On other folios seven delayed ZL decisions favour the recorded break and three favour the shift. All seven fail starting one word earlier."
+facts = ["I592"]
 commit = "3a639639"
-skripty = ["data/results/2026-12-18_pointer_delay/brute.py", "data/results/2026-12-18_pointer_delay/checks.py", "data/results/2026-12-18_pointer_delay/delay.py", "data/results/2026-12-18_pointer_delay/last.py", "data/results/2026-12-18_pointer_delay/marks.py", "data/results/2026-12-18_pointer_delay/matched.py", "data/results/2026-12-18_pointer_delay/natural.py", "data/results/2026-12-18_pointer_delay/placements.py", "data/results/2026-12-18_pointer_delay/preceding.py", "data/results/2026-12-18_pointer_delay/seam.py", "data/results/2026-12-18_pointer_delay/stress.py", "data/results/2026-12-18_pointer_delay/three_marks.py", "data/results/2026-12-18_pointer_delay/transfer.py"]
-soubory = ["brute.tsv", "brute.txt", "checks.txt", "controls.tsv", "decisions.tsv", "delay.txt", "examples.tsv", "joins.tsv", "last.txt", "marks.tsv", "marks.txt", "marks_plan.md", "matched.tsv", "matched.txt", "natural.tsv", "natural.txt", "phases.tsv", "placements.tsv", "placements.txt", "plan.md", "preceding.tsv", "preceding.txt", "prefix_programs.tsv", "programs.tsv", "reproduce.sh", "rules.tsv", "seam.txt", "sites.tsv", "stress.tsv", "stress.txt", "summary.tsv", "three_marks.txt", "traces.tsv", "transfer.tsv", "transfer.txt", "transfer_plan.md"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_delay/brute.py", "data/results/2026-12-18_pointer_delay/checks.py", "data/results/2026-12-18_pointer_delay/delay.py", "data/results/2026-12-18_pointer_delay/last.py", "data/results/2026-12-18_pointer_delay/marks.py", "data/results/2026-12-18_pointer_delay/matched.py", "data/results/2026-12-18_pointer_delay/natural.py", "data/results/2026-12-18_pointer_delay/placements.py", "data/results/2026-12-18_pointer_delay/preceding.py", "data/results/2026-12-18_pointer_delay/seam.py", "data/results/2026-12-18_pointer_delay/stress.py", "data/results/2026-12-18_pointer_delay/three_marks.py", "data/results/2026-12-18_pointer_delay/transfer.py"]
+files = ["brute.tsv", "brute.txt", "checks.txt", "controls.tsv", "decisions.tsv", "delay.txt", "examples.tsv", "joins.tsv", "last.txt", "marks.tsv", "marks.txt", "marks_plan.md", "matched.tsv", "matched.txt", "natural.tsv", "natural.txt", "phases.tsv", "placements.tsv", "placements.txt", "plan.md", "preceding.tsv", "preceding.txt", "prefix_programs.tsv", "programs.tsv", "reproduce.sh", "rules.tsv", "seam.txt", "sites.tsv", "stress.tsv", "stress.txt", "summary.tsv", "three_marks.txt", "traces.tsv", "transfer.tsv", "transfer.txt", "transfer_plan.md"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Try the f77r.25 example](../../../remotefox/astra/working_machines.md#three-marks-on-the-second-disc)

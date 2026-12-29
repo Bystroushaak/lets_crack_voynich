@@ -1,27 +1,27 @@
 # Line-Initial & Paragraph-Initial Word/Sign as `12|34` Thread Turn Setting vs. Atypical-Target Artifact on `box.wheel.thread` (I631)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_line_initial_setting"
-rodina = "thread_two_position"
-co = "Direct separation of Reading 1 (line-initial word as atypical/positional target) vs. Reading 2 (testing one operationalization of odstavec_nastaveni: line-initial or paragraph-initial word w_0 or first EVA unit c_0 as a key to the 12|34 thread turn delta; does not test setting the beak to a Ring-2 sign or any setting outside the thread model) directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs for BASELINE_1T and DIAMETER_180"
-otazka = "Does the first word (w_0) or first EVA unit (c_0) of a Currier B line or paragraph predict a physical 12|34 turn delta on box.wheel.thread for the rest of the line or paragraph (Reading 2), or is I630's j=0 excess entirely an atypical/positional target-width artifact (Reading 1)?"
-mira = "Test 1: parity-flip S=0 separation (EVEN_TO_ODD vs ODD_TO_EVEN & INTERIOR_E2O/O2E) against 100x WLINE_SHUF; Test 2 (H_initial_word_setting): direct w_0 -> rest on lines and paragraphs (l>=1) plus matched same-word interior control (w0_minus_interior); Test 3 (H_initial_sign_setting): odd->even c_0 -> delta*(c_0) on lines and paragraphs (l>=1) plus SINGLE_DELTA_GAIN"
-nula = "100x WLINE_SHUF (Test 1), 100x LINE_W0_SHUF_PAGE / PARA_W0_SHUF / TYPE_POS_PERM / ARC_SHIFT (Test 2), 100x SIGN_SHUF_PAGE / SIGN_SHUF_SPLIT / ARC_SHIFT (Test 3), plus mechanistic Reading-1 control PLANT_ATYPICAL_J0"
-kontrola = "Calibrated PLANT_J0_SETTING passes 100/100 on Test 2 (line_w0_to_rest 43.58%/51.78%) and does NOT drop below WLINE_SHUF on ODD_TO_EVEN (94/100 & 77/100); PLANT_C0_LINE and PLANT_C0_PARA pass 100/100 on Test 3 against both nulls for both profiles (line gain +11.53..+13.09 pp, para gain +3.74..+4.89 pp); PLANT_ATYPICAL_J0 reproduces Reading 1's EVEN_TO_ODD (+) / ODD_TO_EVEN (-) sign flip (4/100)"
-skript = "data/results/2026-12-21_thread_line_initial_setting/thread_line_initial_setting.py"
-verdikt = "no"
-vysledek = "Cleanly confirms Reading 1 (atypical/positional target width) and refutes Reading 2 within this model (testing one operationalization of odstavec_nastaveni: first unit or first word as a key to the 12|34 thread turn delta; does not test setting the beak to a Ring-2 sign or any setting outside the thread model): H_initial_word_setting 0/4 refuted (line w_0->rest 25-80/100, matched same-word interior control <=92/100 on BASELINE_1T and negative on DIAMETER_180, para w_0->rest 24-78/100) and H_initial_sign_setting 0/4 refuted (line c_0 BASELINE_1T hits 100/100 ZL_B but collapses to 13/100 [-1.13 pp] in IT_B; para c_0 80-95/100 with gain -1.32..+0.21 pp). On Test 1, DIAMETER_180 flips below WLINE_SHUF on ODD_TO_EVEN (4/100 ZL_B, 0/100 IT_B), and INTERIOR_E2O/O2E tracks positional mean arc width (odd j=1,3,5,7 wider 102.1-114.5 deg, led by j=1 at 109.8 deg, vs even j=0,2,4 narrower 98.9-100.5 deg and para_first 53.6-77.6 deg)."
-fakta = ["I631"]
-skripty = ["data/results/2026-12-21_thread_line_initial_setting/thread_line_initial_setting.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_line_initial_setting"
+family = "thread_two_position"
+what = "Direct separation of Reading 1 (line-initial word as atypical/positional target) vs. Reading 2 (testing one operationalization of odstavec_nastaveni: line-initial or paragraph-initial word w_0 or first EVA unit c_0 as a key to the 12|34 thread turn delta; does not test setting the beak to a Ring-2 sign or any setting outside the thread model) directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs for BASELINE_1T and DIAMETER_180"
+question = "Does the first word (w_0) or first EVA unit (c_0) of a Currier B line or paragraph predict a physical 12|34 turn delta on box.wheel.thread for the rest of the line or paragraph (Reading 2), or is I630's j=0 excess entirely an atypical/positional target-width artifact (Reading 1)?"
+measure = "Test 1: parity-flip S=0 separation (EVEN_TO_ODD vs ODD_TO_EVEN & INTERIOR_E2O/O2E) against 100x WLINE_SHUF; Test 2 (H_initial_word_setting): direct w_0 -> rest on lines and paragraphs (l>=1) plus matched same-word interior control (w0_minus_interior); Test 3 (H_initial_sign_setting): odd->even c_0 -> delta*(c_0) on lines and paragraphs (l>=1) plus SINGLE_DELTA_GAIN"
+null = "100x WLINE_SHUF (Test 1), 100x LINE_W0_SHUF_PAGE / PARA_W0_SHUF / TYPE_POS_PERM / ARC_SHIFT (Test 2), 100x SIGN_SHUF_PAGE / SIGN_SHUF_SPLIT / ARC_SHIFT (Test 3), plus mechanistic Reading-1 control PLANT_ATYPICAL_J0"
+control = "Calibrated PLANT_J0_SETTING passes 100/100 on Test 2 (line_w0_to_rest 43.58%/51.78%) and does NOT drop below WLINE_SHUF on ODD_TO_EVEN (94/100 & 77/100); PLANT_C0_LINE and PLANT_C0_PARA pass 100/100 on Test 3 against both nulls for both profiles (line gain +11.53..+13.09 pp, para gain +3.74..+4.89 pp); PLANT_ATYPICAL_J0 reproduces Reading 1's EVEN_TO_ODD (+) / ODD_TO_EVEN (-) sign flip (4/100)"
+script = "data/results/2026-12-21_thread_line_initial_setting/thread_line_initial_setting.py"
+verdict = "no"
+result = "Cleanly confirms Reading 1 (atypical/positional target width) and refutes Reading 2 within this model (testing one operationalization of odstavec_nastaveni: first unit or first word as a key to the 12|34 thread turn delta; does not test setting the beak to a Ring-2 sign or any setting outside the thread model): H_initial_word_setting 0/4 refuted (line w_0->rest 25-80/100, matched same-word interior control <=92/100 on BASELINE_1T and negative on DIAMETER_180, para w_0->rest 24-78/100) and H_initial_sign_setting 0/4 refuted (line c_0 BASELINE_1T hits 100/100 ZL_B but collapses to 13/100 [-1.13 pp] in IT_B; para c_0 80-95/100 with gain -1.32..+0.21 pp). On Test 1, DIAMETER_180 flips below WLINE_SHUF on ODD_TO_EVEN (4/100 ZL_B, 0/100 IT_B), and INTERIOR_E2O/O2E tracks positional mean arc width (odd j=1,3,5,7 wider 102.1-114.5 deg, led by j=1 at 109.8 deg, vs even j=0,2,4 narrower 98.9-100.5 deg and para_first 53.6-77.6 deg)."
+facts = ["I631"]
+scripts = ["data/results/2026-12-21_thread_line_initial_setting/thread_line_initial_setting.py"]
+files = [
   "data/results/2026-12-21_thread_line_initial_setting/plan.md",
   "data/results/2026-12-21_thread_line_initial_setting/positional_profiles.tsv",
   "data/results/2026-12-21_thread_line_initial_setting/parity_flip_results.tsv",
   "data/results/2026-12-21_thread_line_initial_setting/initial_word_and_sign_results.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`PROTOTYPE_CUTS = {whole, left, right}`, `grouping = "12|34"`, `same = CLEAN`, `RINGS = ALL_RINGS`) and `box.wheel.arcs` (`meet`, `shifted`, `merged`). Pre-registration: [plan.md](plan.md) (committed before code at `90a39d40`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication). Builds directly on `I630`'s `j = 0` finding and prior line/paragraph-initial facts (`A21`, `E3`, `E14`, `I59`, `I159`, `I255`, `I423`, `I459`, `I549`, `I589`) plus theory `odstavec_nastaveni`.

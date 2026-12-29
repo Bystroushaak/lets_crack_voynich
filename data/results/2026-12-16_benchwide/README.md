@@ -1,23 +1,23 @@
 # None of four tests predicts the bench reliably in the wider B sample (I546)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchwide"
-rodina = "astra"
-co = "Final same-page comparison of single-gallows spellings with and without a bench."
-otazka = "Can position or one of three memories of previous writing pick the marked site?"
-mira = "Cell-weighted paired accuracy and gains on 130 test sites after training on 130."
-nula = "999 within-cell mark permutations with one maximum across all four tests."
-kontrola = "Strong ending and position writers, uniform assignments, G9, ZL, IT and a complete mask flip."
-skript = "data/results/2026-12-16_benchwide/panel.py"
-verdikt = "no"
-vysledek = "Controls pass 25/32 and 32/32 with one false hit. No manuscript hit. Best accuracy 52.1%."
-fakta = ["I546"]
-skripty = ["data/results/2026-12-16_benchwide/wide.py", "data/results/2026-12-16_benchwide/calibrate.py", "data/results/2026-12-16_benchwide/panel.py", "data/results/2026-12-16_benchwide/audit.py"]
+date = 2026-12-16
+name = "benchwide"
+family = "astra"
+what = "Final same-page comparison of single-gallows spellings with and without a bench."
+question = "Can position or one of three memories of previous writing pick the marked site?"
+measure = "Cell-weighted paired accuracy and gains on 130 test sites after training on 130."
+null = "999 within-cell mark permutations with one maximum across all four tests."
+control = "Strong ending and position writers, uniform assignments, G9, ZL, IT and a complete mask flip."
+script = "data/results/2026-12-16_benchwide/panel.py"
+verdict = "no"
+result = "Controls pass 25/32 and 32/32 with one false hit. No manuscript hit. Best accuracy 52.1%."
+facts = ["I546"]
+scripts = ["data/results/2026-12-16_benchwide/wide.py", "data/results/2026-12-16_benchwide/calibrate.py", "data/results/2026-12-16_benchwide/panel.py", "data/results/2026-12-16_benchwide/audit.py"]
 commit = "fad7bfd4"
-soubory = ["calibration.tsv", "calibration.txt", "choices.tsv", "scores.tsv", "panel.txt", "audit.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "calibration.txt", "choices.tsv", "scores.tsv", "panel.txt", "audit.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Take two spellings on the same page that differ only by a bench. Which

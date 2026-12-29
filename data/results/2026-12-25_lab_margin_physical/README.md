@@ -1,22 +1,22 @@
 # The step of a line start and the physical line (task 18, point 3): the line above is not counted, neither the page nor a drawing weakens the rule
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_margin_physical"
-rodina = "astrolab_lab"
-co = "The machine of mark_or_word (a line start = a mark + a base, cut E14, checked on every row; data starts.tsv, ZL) used to test four questions: the length of the line above, the first line of a paragraph, the half of the page and a drawing."
-otazka = "Does the start of a line continue the steps counted over the words of the line above it, and does the rule of avoiding and of direction weaken down the page, near a drawing or between the first and the second line of a paragraph?"
-mira = "Conditional information that the length of the line above (short / middle / long against the median of the page; odd / even) gives about the start below at a given start above, and the matches of the same start under each other against starts dealt with the place in the paragraph kept, with the sum 'over minus under' from the table of the paragraph bodies."
-nula = "Lengths dealt among pairs with the same start above (300 deals); starts dealt with the place in the paragraph kept."
-kontrola = "A plant of the dependence on length of strength 0.2 (the start below is the next on the wheel after an even line and the previous after an odd line) is seen in 20 of 20 texts, in B and in A."
-skript = "data/results/2026-12-25_lab_margin_physical/machine.py"
-verdikt = "partly"
-vysledek = "The length of the line above says nothing about the start below (z +0.4 / +0.7 in B / A, odd / even +1.1 / 0.0), and the avoiding and the direction do not weaken in the lower half of the page (B 0.76, z +5.4) or near a drawing (B 0.69, z +3.3; A 0.23 of the expected against 0.51 without a drawing), while the first-to-second line pair stays inconclusive on 160 and 76 pairs."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_margin_physical/machine.py"]
-soubory = ["data/results/2026-12-25_lab_margin_physical/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_margin_physical"
+family = "astrolab_lab"
+what = "The machine of mark_or_word (a line start = a mark + a base, cut E14, checked on every row; data starts.tsv, ZL) used to test four questions: the length of the line above, the first line of a paragraph, the half of the page and a drawing."
+question = "Does the start of a line continue the steps counted over the words of the line above it, and does the rule of avoiding and of direction weaken down the page, near a drawing or between the first and the second line of a paragraph?"
+measure = "Conditional information that the length of the line above (short / middle / long against the median of the page; odd / even) gives about the start below at a given start above, and the matches of the same start under each other against starts dealt with the place in the paragraph kept, with the sum 'over minus under' from the table of the paragraph bodies."
+null = "Lengths dealt among pairs with the same start above (300 deals); starts dealt with the place in the paragraph kept."
+control = "A plant of the dependence on length of strength 0.2 (the start below is the next on the wheel after an even line and the previous after an odd line) is seen in 20 of 20 texts, in B and in A."
+script = "data/results/2026-12-25_lab_margin_physical/machine.py"
+verdict = "partly"
+result = "The length of the line above says nothing about the start below (z +0.4 / +0.7 in B / A, odd / even +1.1 / 0.0), and the avoiding and the direction do not weaken in the lower half of the page (B 0.76, z +5.4) or near a drawing (B 0.69, z +3.3; A 0.23 of the expected against 0.51 without a drawing), while the first-to-second line pair stays inconclusive on 160 and 76 pairs."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_margin_physical/machine.py"]
+files = ["data/results/2026-12-25_lab_margin_physical/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_margin_physical), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

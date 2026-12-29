@@ -1,18 +1,18 @@
 # f115r.8: a crop-to-word alignment regression fixture
 
 ```toml
-datum = 2026-12-17
-jmeno = "f115r_crop_word_alignment"
-rodina = ""
-co = "Compared Ryan Allen’s f115r word masks with the SSR Explorer 1.3.1 ZL3b overlay."
-otazka = "Does a same-ordinal join attach the intended ink crop on f115r.8?"
-mira = "Matching EVA strings and native ink rectangles for the 13 Allen words and 14 Explorer display words."
-nula = "Join by numeric word position within one locus."
-kontrola = "Two other f115r lines preserve ordinal agreement; a documented certain-word grouping recovers the split on line 8."
-skript = ""
-verdikt = "no"
-vysledek = "The ordinal join gives 3 correct and 10 false matches; grouping by certain_word and checking the ink rectangle restores 13 of 13."
-fakta = []
+date = 2026-12-17
+name = "f115r_crop_word_alignment"
+family = ""
+what = "Compared Ryan Allen’s f115r word masks with the SSR Explorer 1.3.1 ZL3b overlay."
+question = "Does a same-ordinal join attach the intended ink crop on f115r.8?"
+measure = "Matching EVA strings and native ink rectangles for the 13 Allen words and 14 Explorer display words."
+null = "Join by numeric word position within one locus."
+control = "Two other f115r lines preserve ordinal agreement; a documented certain-word grouping recovers the split on line 8."
+script = ""
+verdict = "no"
+result = "The ordinal join gives 3 correct and 10 false matches; grouping by certain_word and checking the ink rectangle restores 13 of 13."
+facts = []
 ```
 
 This is a crosswalk fixture for consumers of the two exports, not a new reading or a claim that either project currently joins them by ordinal. It does not change the transcription, glyph ownership, or project code.

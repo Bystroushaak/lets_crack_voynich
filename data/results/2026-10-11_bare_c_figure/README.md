@@ -1,25 +1,25 @@
 # 2026-10-11 bare_c_figure
 
 ```toml
-jmeno = "bare_c_figure"
-datum = 2026-10-11
+name = "bare_c_figure"
+date = 2026-10-11
 datum_zdroj = "git: commit 1b18be95, which added the oldest file"
-rodina = ""
-co = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11."
-otazka = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11 Oct 2026: \"give me 10 random occurrences\"). Only loci of paragraph text (P); labels and ring texts are left out, because a c on an illustrated page beside a drawing says something else than a c inside a line of text."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/bare_c_figure.py"
-skripty = ["scripts/figures/bare_c_figure.py"]
+family = ""
+what = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11."
+question = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11 Oct 2026: \"give me 10 random occurrences\"). Only loci of paragraph text (P); labels and ring texts are left out, because a c on an illustrated page beside a drawing says something else than a c inside a line of text."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/bare_c_figure.py"
+scripts = ["scripts/figures/bare_c_figure.py"]
 commit = "1b18be95"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["bare_c_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["bare_c_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11.

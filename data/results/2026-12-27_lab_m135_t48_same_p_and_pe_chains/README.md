@@ -1,22 +1,22 @@
 # M135 (`task-48`): Autopsy of the live trace `same-P` (`99`) + a test of chains in `P`, `E` and `(P, E)`
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m135_t48_same_p_and_pe_chains"
-rodina = "astrolab_lab"
-co = "An autopsy of the live opus trace same-P (99/1000 off the diagonal) under the scalpel PE_FOL and a test of letter chains in P, E and (P, E) (opus/two_discs Next, with free homophones)."
-otazka = "Is the trace same-P a key lock, or only the filter M <-> E -> P, and is there a 17-place chain of letters in P, E and (P, E)?"
-mira = "Pair counts off the diagonal under PE_FOL (which keeps the exact pair (P, E) of every word and shuffles only the cores M inside the same (P, E) and folio) against INLINE; chain test Rep/Sh and Bey/1k per channel."
-nula = "PE_FOL shuffle inside the same (P, E) and folio; plant controls PLANT_FIX and PLANT_MOV per channel."
-kontrola = "100 % RT assert on all 10 plant controls (75 s run, ZL + IT); the positive controls PLANT_KEY_P and PLANT_SAMEP_LK pass PE_FOL in full (KEY_P PE_FOL 316.0 for P = qo, 402.6 for P = <empty>); chain plants: E 17p PLANT_FIX 0.47x (206.6), PLANT_MOV 0.28x (176.0); (P, E) 17p PLANT_FIX 0.40x (217.5), PLANT_MOV 0.93x (178.0)."
-skript = "data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/machine.py"
-verdikt = "no"
-vysledek = "The live trace same-P is closed: in qo and o the whole excess was only the filter M <-> E -> P (P = qo ZL INLINE 309.8 -> PE_FOL 10.4; P = o 91.6 -> 0.0), and the only remainder in P = <empty> is 3 pairs che->tee (z=+4.4), che->ta (+3.4), ch->ka (+3.0), the known forward seam bench -> gallows (M26/M40); together with free_homo a 17-place chain of letters, fixed or moving, is closed in M, E and (P, E) together."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m135_t48_same_p_and_pe_chains"
+family = "astrolab_lab"
+what = "An autopsy of the live opus trace same-P (99/1000 off the diagonal) under the scalpel PE_FOL and a test of letter chains in P, E and (P, E) (opus/two_discs Next, with free homophones)."
+question = "Is the trace same-P a key lock, or only the filter M <-> E -> P, and is there a 17-place chain of letters in P, E and (P, E)?"
+measure = "Pair counts off the diagonal under PE_FOL (which keeps the exact pair (P, E) of every word and shuffles only the cores M inside the same (P, E) and folio) against INLINE; chain test Rep/Sh and Bey/1k per channel."
+null = "PE_FOL shuffle inside the same (P, E) and folio; plant controls PLANT_FIX and PLANT_MOV per channel."
+control = "100 % RT assert on all 10 plant controls (75 s run, ZL + IT); the positive controls PLANT_KEY_P and PLANT_SAMEP_LK pass PE_FOL in full (KEY_P PE_FOL 316.0 for P = qo, 402.6 for P = <empty>); chain plants: E 17p PLANT_FIX 0.47x (206.6), PLANT_MOV 0.28x (176.0); (P, E) 17p PLANT_FIX 0.40x (217.5), PLANT_MOV 0.93x (178.0)."
+script = "data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/machine.py"
+verdict = "no"
+result = "The live trace same-P is closed: in qo and o the whole excess was only the filter M <-> E -> P (P = qo ZL INLINE 309.8 -> PE_FOL 10.4; P = o 91.6 -> 0.0), and the only remainder in P = <empty> is 3 pairs che->tee (z=+4.4), che->ta (+3.4), ch->ka (+3.0), the known forward seam bench -> gallows (M26/M40); together with free_homo a 17-place chain of letters, fixed or moving, is closed in M, E and (P, E) together."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/machine.py"]
+files = ["data/results/2026-12-27_lab_m135_t48_same_p_and_pe_chains/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m135_t48_same_p_and_pe_chains), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_prefix_key`.

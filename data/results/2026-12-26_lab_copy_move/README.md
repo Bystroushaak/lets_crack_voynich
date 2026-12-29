@@ -1,22 +1,22 @@
 # Copy + move: an in-line copy cannot be marked by being the same word
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_copy_move"
-rodina = "astrolab_lab"
-co = "A machine with a move wheel of 17 places for the letters (place += key[letter], Latin, s = 0), B ZL's 2977 core types dealt to the places, and with probability c a copy of a word at distance 2 + Geom(1/2); the reader skips a word equal to an earlier word at distance >= 2 and takes equal to the previous word as step 0."
-otazka = "If the in-line copy that carries no letter is marked only by being the same word, can the reader tell copies from letters, and does that write B's repeat curve?"
-mira = "Curve of core repeats k = 1..8, its distance to B ZL, R/shuffle, runs of 4+ against the shuffle, neighbour gain."
-nula = "In-line shuffle (R/shuffle); the plant with c = 0 (2 keys), 0.1, 0.2, 0.3."
-kontrola = "Round trip on every line of the machine."
-skript = "data/results/2026-12-26_lab_copy_move/machine.py"
-verdikt = "holds"
-vysledek = "B ZL core curve `1.12 1.26 1.07 1.00 0.91 0.88 0.77 0.65`, R/shuffle 1.00, runs of 4+ 9 vs 4.0, neighbour gain +0.082; the plant with c = 0 gives `4.07 0.49 0.31 0.16 0.06 0 0 0` (distance 12.2-13.1), with c = 0.1 `0.44 2.01 1.41 1.13 0.75 0.59 0.44 0.36` (1.46-1.69) and runs of 4+ 0: marking a copy by identity splits repeats by kind, which B does not show."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_copy_move/machine.py"]
-soubory = ["data/results/2026-12-26_lab_copy_move/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_copy_move"
+family = "astrolab_lab"
+what = "A machine with a move wheel of 17 places for the letters (place += key[letter], Latin, s = 0), B ZL's 2977 core types dealt to the places, and with probability c a copy of a word at distance 2 + Geom(1/2); the reader skips a word equal to an earlier word at distance >= 2 and takes equal to the previous word as step 0."
+question = "If the in-line copy that carries no letter is marked only by being the same word, can the reader tell copies from letters, and does that write B's repeat curve?"
+measure = "Curve of core repeats k = 1..8, its distance to B ZL, R/shuffle, runs of 4+ against the shuffle, neighbour gain."
+null = "In-line shuffle (R/shuffle); the plant with c = 0 (2 keys), 0.1, 0.2, 0.3."
+control = "Round trip on every line of the machine."
+script = "data/results/2026-12-26_lab_copy_move/machine.py"
+verdict = "holds"
+result = "B ZL core curve `1.12 1.26 1.07 1.00 0.91 0.88 0.77 0.65`, R/shuffle 1.00, runs of 4+ 9 vs 4.0, neighbour gain +0.082; the plant with c = 0 gives `4.07 0.49 0.31 0.16 0.06 0 0 0` (distance 12.2-13.1), with c = 0.1 `0.44 2.01 1.41 1.13 0.75 0.59 0.44 0.36` (1.46-1.69) and runs of 4+ 0: marking a copy by identity splits repeats by kind, which B does not show."
+facts = []
+scripts = ["data/results/2026-12-26_lab_copy_move/machine.py"]
+files = ["data/results/2026-12-26_lab_copy_move/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_copy_move), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_move_steps`, `2026-12-26_lab_move_runs` and `2026-12-26_lab_core_ring`.

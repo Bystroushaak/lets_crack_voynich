@@ -1,22 +1,22 @@
 # Red-team recomputation of I679 (seam across a drawing) and I685 (run of e at the line end) under REVA, ZL and IT
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w6_redteam_stops"
-rodina = ""
-co = "Independent recomputation from box.sources of two newest claims: the seam -y to q- across an inline drawing break (I679) and the loss of words ending in a run of e at the line end (I685), in REVA, ZL and IT, with planted and null controls."
-otazka = "Do I679 and I685 reproduce independently from box.sources under REVA, ZL and IT, and does the I685 loss survive a same-page same-length deal null?"
-mira = "Seam: contrast P(next starts q | prev ends y) - P(next starts q | prev not y) in percentage points and indicator mutual information in bits, inside a line versus across a drawing break (next.before == '/'); run of e (regex e+(dy|y)$): share among last words of lines inside paragraphs versus same-page same-length interior words."
-nula = "Within-page permutation of the prev-ends-y label (2000 draws) for the seam; same-page same-length interior deal (400 draws) for the run of e."
-kontrola = "Seam: a planted seam (0.33 vs 0.06) is detected (+28.0 pp, z +21.5, p=0.0005), a seam-free plant is flagged in 1 of 20 seeds at p<0.05 and in 0 of 1 across; run of e: line ends drawn from the interior pool give mean z about 0 (0/50 with |z|>3), and a plant replacing half of the run-of-e line ends gives z -22 to -23 (B) and -10 to -11 (A), more negative than the real text."
-skript = "data/results/2026-12-27_w6_redteam_stops/w6_redteam_stops.py"
-verdikt = "partly"
-vysledek = "Both claims reproduce in REVA, ZL and IT: seam B inside +24.8 to +24.9 pp (z +44 to +46, p=0.0005) against +2.1 to +2.6 pp across a drawing (z +0.2 to +0.5, p>=0.42), A inside +8.3 to +8.5 pp against -0.0 to +0.6 pp; run-of-e B line ends 10.8 to 11.0 % against 24.6 to 25.1 % same-page same-length (z -15.7 to -16.6), A 2.1 to 2.4 % against 8.4 to 9.2 % (z -8.9 to -9.8); rs_hook cannot change either measure."
-fakta = []
-skripty = ["data/results/2026-12-27_w6_redteam_stops/w6_redteam_stops.py"]
-soubory = ["data/results/2026-12-27_w6_redteam_stops/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w6_redteam_stops"
+family = ""
+what = "Independent recomputation from box.sources of two newest claims: the seam -y to q- across an inline drawing break (I679) and the loss of words ending in a run of e at the line end (I685), in REVA, ZL and IT, with planted and null controls."
+question = "Do I679 and I685 reproduce independently from box.sources under REVA, ZL and IT, and does the I685 loss survive a same-page same-length deal null?"
+measure = "Seam: contrast P(next starts q | prev ends y) - P(next starts q | prev not y) in percentage points and indicator mutual information in bits, inside a line versus across a drawing break (next.before == '/'); run of e (regex e+(dy|y)$): share among last words of lines inside paragraphs versus same-page same-length interior words."
+null = "Within-page permutation of the prev-ends-y label (2000 draws) for the seam; same-page same-length interior deal (400 draws) for the run of e."
+control = "Seam: a planted seam (0.33 vs 0.06) is detected (+28.0 pp, z +21.5, p=0.0005), a seam-free plant is flagged in 1 of 20 seeds at p<0.05 and in 0 of 1 across; run of e: line ends drawn from the interior pool give mean z about 0 (0/50 with |z|>3), and a plant replacing half of the run-of-e line ends gives z -22 to -23 (B) and -10 to -11 (A), more negative than the real text."
+script = "data/results/2026-12-27_w6_redteam_stops/w6_redteam_stops.py"
+verdict = "partly"
+result = "Both claims reproduce in REVA, ZL and IT: seam B inside +24.8 to +24.9 pp (z +44 to +46, p=0.0005) against +2.1 to +2.6 pp across a drawing (z +0.2 to +0.5, p>=0.42), A inside +8.3 to +8.5 pp against -0.0 to +0.6 pp; run-of-e B line ends 10.8 to 11.0 % against 24.6 to 25.1 % same-page same-length (z -15.7 to -16.6), A 2.1 to 2.4 % against 8.4 to 9.2 % (z -8.9 to -9.8); rs_hook cannot change either measure."
+facts = []
+scripts = ["data/results/2026-12-27_w6_redteam_stops/w6_redteam_stops.py"]
+files = ["data/results/2026-12-27_w6_redteam_stops/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Red-team brick W6.CONTROL.01. It uses only `box.sources` (no raw-file parser).

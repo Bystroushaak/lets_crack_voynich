@@ -1,23 +1,23 @@
 # Line openings: an added sign, a selected word, or both (replication)
 
 ```toml
-datum = 2026-12-18
-jmeno = "line_openings_replication"
-rodina = "astra"
-co = "Independent replication of two external line-opening studies, with the add/select mixture share estimated."
-otazka = "Is the first word of a line an ordinary word with a sign added, an ordinary word selected because it already starts with that sign, or a mixture, and in what share?"
-mira = "EM-fitted share pi of 'add' in P(w) = pi q_add(c) P(rest) + (1 - pi) q_select(c) P(w | c), vocabulary from the other half of the pages; held-out bits per opening; lobsterflo's line-above ratio R."
-nula = "The same code on the second word of the line and on a random interior word of the line."
-kontrola = "Openings replaced by planted ones at add shares 0, 0.25, 0.5, 0.75, 1 and by ordinary words; calibrated share within 0.15 in all four strata."
-skript = "scripts/analysis/slovo/line_openings.py"
-verdikt = "holds"
-vysledek = "Both at once. Ordinary line openings: about one third added (A 0.34, B 0.29), the rest selected. Paragraph openings: about two thirds added (A 0.70, B 0.66). The line-above deficit replicates (A 0.40, B 0.64) and is no weaker for selected openings."
-fakta = ["I589"]
-skripty = ["scripts/analysis/slovo/line_openings.py"]
+date = 2026-12-18
+name = "line_openings_replication"
+family = "astra"
+what = "Independent replication of two external line-opening studies, with the add/select mixture share estimated."
+question = "Is the first word of a line an ordinary word with a sign added, an ordinary word selected because it already starts with that sign, or a mixture, and in what share?"
+measure = "EM-fitted share pi of 'add' in P(w) = pi q_add(c) P(rest) + (1 - pi) q_select(c) P(w | c), vocabulary from the other half of the pages; held-out bits per opening; lobsterflo's line-above ratio R."
+null = "The same code on the second word of the line and on a random interior word of the line."
+control = "Openings replaced by planted ones at add shares 0, 0.25, 0.5, 0.75, 1 and by ordinary words; calibrated share within 0.15 in all four strata."
+script = "scripts/analysis/slovo/line_openings.py"
+verdict = "holds"
+result = "Both at once. Ordinary line openings: about one third added (A 0.34, B 0.29), the rest selected. Paragraph openings: about two thirds added (A 0.70, B 0.66). The line-above deficit replicates (A 0.40, B 0.64) and is no weaker for selected openings."
+facts = ["I589"]
+scripts = ["scripts/analysis/slovo/line_openings.py"]
 commit = "65180e68"
-soubory = ["line_openings_run.txt"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+files = ["line_openings_run.txt"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 ## Sources and what was replicated

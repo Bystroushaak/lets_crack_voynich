@@ -1,21 +1,21 @@
 # I536 follow-up: the -y to qo- association across physical gaps
 
 ```toml
-jmeno = "i536_physical_seams"
-datum = 2026-12-17
-rodina = ""
-co = "Check the I536 transition on held-out physical gaps."
-otazka = "Does the -y to qo- association survive independent gap selection?"
-mira = "Observed joint counts divided by the expected count from local marginals."
-nula = "Independent left and right features within page/panel and line-position quartile."
-kontrola = "Choose gap thresholds on separate bifolia without the target glyph features."
-skript = "data/results/2026-12-17_i536_physical_seams/physical_seams.py"
-skripty = ["data/results/2026-12-17_i536_physical_seams/physical_seams.py"]
-verdikt = "holds"
-vysledek = "Observed over local expected: 1.4619, 1.5340 and 1.5531 for hands 1–3."
-fakta = []
-soubory = ["physical_seam_counts.tsv"]
-data_v_gitu = true
+name = "i536_physical_seams"
+date = 2026-12-17
+family = ""
+what = "Check the I536 transition on held-out physical gaps."
+question = "Does the -y to qo- association survive independent gap selection?"
+measure = "Observed joint counts divided by the expected count from local marginals."
+null = "Independent left and right features within page/panel and line-position quartile."
+control = "Choose gap thresholds on separate bifolia without the target glyph features."
+script = "data/results/2026-12-17_i536_physical_seams/physical_seams.py"
+scripts = ["data/results/2026-12-17_i536_physical_seams/physical_seams.py"]
+verdict = "holds"
+result = "Observed over local expected: 1.4619, 1.5340 and 1.5531 for hands 1–3."
+facts = []
+files = ["physical_seam_counts.tsv"]
+data_in_git = true
 ```
 
 [I536](https://github.com/Bystroushaak/lets_crack_voynich/blob/b0c400f85d60f945ccb71a2ba5439a18acf0af2f/data/results/2026-12-16_transcription_check/README.md) reports that a word ending in EVA `y` is followed by a word beginning `qo` more often than expected. Its six ZL3b and IT2a per-hand raw counts reproduce exactly. This follow-up tests whether the association persists when held-out gaps are selected from published glyph-box geometry, without using the separator marks at those sites to select gaps.

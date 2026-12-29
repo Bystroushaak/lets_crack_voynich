@@ -1,23 +1,23 @@
 # I513. Which side carries the i count? (exploratory, post hoc after I512)
 
 ```toml
-datum = 2026-12-15
-jmeno = "leaf"
-rodina = "astra"
-co = "Compare an early sample from the same page, its reverse and the two sides of the facing leaf"
-otazka = "Do later n endings favor the reverse of a leaf over an equally distant facing page?"
-mira = "Log score contrasts on matched openings and stability across early samples."
-nula = "Swap early profiles between the two sides of a leaf. Shuffle whole page profiles within hand and quire."
-kontrola = "Use equal source sizes and leave both leaves out of baseline training. Simulate side and leaf settings and audit every gain."
-skript = "data/results/2026-12-15_leaf/leaf.py"
-verdikt = "partly"
-vysledek = "The first eight examples help on the same side on average. Neither main comparison replicates across both strata. Reversing the source advantage under a longer sample limits interpretation."
-fakta = ["I513"]
-skripty = ["data/results/2026-12-15_leaf/leaf.py", "data/results/2026-12-15_leaf/leaf_check.py"]
+date = 2026-12-15
+name = "leaf"
+family = "astra"
+what = "Compare an early sample from the same page, its reverse and the two sides of the facing leaf"
+question = "Do later n endings favor the reverse of a leaf over an equally distant facing page?"
+measure = "Log score contrasts on matched openings and stability across early samples."
+null = "Swap early profiles between the two sides of a leaf. Shuffle whole page profiles within hand and quire."
+control = "Use equal source sizes and leave both leaves out of baseline training. Simulate side and leaf settings and audit every gain."
+script = "data/results/2026-12-15_leaf/leaf.py"
+verdict = "partly"
+result = "The first eight examples help on the same side on average. Neither main comparison replicates across both strata. Reversing the source advantage under a longer sample limits interpretation."
+facts = ["I513"]
+scripts = ["data/results/2026-12-15_leaf/leaf.py", "data/results/2026-12-15_leaf/leaf_check.py"]
 commit = "8692a23d"
-soubory = ["leaf_check_run.txt", "leaf_run.txt", "openings.tsv", "pages.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["leaf_check_run.txt", "leaf_run.txt", "openings.tsv", "pages.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **These data do not locate a reset at a page or leaf boundary.** Early examples on the same side help on average for hands 2 and 3. The relative performance of the reverse and the facing page depends on source selection and on a few influential leaves. This follows the within-n comparison in [I512](../2026-12-15_crossending/README.md) and the position confound in [I408–410](../2026-12-02_bifolio_i_bench/README.md). The [primary criteria](criteria.md) were committed at `308a4ed7`.

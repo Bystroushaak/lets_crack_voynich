@@ -1,22 +1,22 @@
 # M41: 1-step visibly keyed wheel (`w_t = Enc(p_t, s_{t-1})`, Alberti / first-order autokey)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m41_visible_1step_autokey"
-rodina = "astrolab_lab"
-co = "Three reversible machines with a 1-step visibly keyed wheel w_t = Enc(p_t, s_{t-1}) over medieval Latin (AK1_CHAR2_8K, AK2_SYL_6K, AK3_WORD_6K), tested against Currier B ZL and IT."
-otazka = "Does the previous word w_{t-1} (its E, last character, P or bench) switch the translation table or the wheel rotation for w_t in Currier B?"
-mira = "3-gram decryption synergy SYN_M = I(s_{t-1}; M_{t+1} | f, M_t, E_t), SYN_E, SYN_ME and the enrichment of pairs with the same key SameKeyPair, strictly within folio."
-nula = "Within-folio shuffle of s_{t-1}, 40 times (null SHUF_AK2 / SHUF_B_ZL)."
-kontrola = "All 3 plants beat the null at 0/40 on SYN_M, SYN_ME and SameKeyPair (SYN_E of AK2_SYL_6K 1/40), the shuffled nulls stay near zero; control passed."
-skript = "data/results/2026-12-24_lab_m41_visible_1step_autokey/machine.py"
-verdikt = "no"
-vysledek = "Plants SYN_ME +22 to +47 mbit and SameKeyPair +14.3 to +47.8 pp (0/40); Currier B ZL / IT SYN_ME between -6.1 and +2.9 mbit for the 5 key candidates (p = 7-40/40), the 1-step visibly keyed wheel failed."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m41_visible_1step_autokey/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m41_visible_1step_autokey/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m41_visible_1step_autokey"
+family = "astrolab_lab"
+what = "Three reversible machines with a 1-step visibly keyed wheel w_t = Enc(p_t, s_{t-1}) over medieval Latin (AK1_CHAR2_8K, AK2_SYL_6K, AK3_WORD_6K), tested against Currier B ZL and IT."
+question = "Does the previous word w_{t-1} (its E, last character, P or bench) switch the translation table or the wheel rotation for w_t in Currier B?"
+measure = "3-gram decryption synergy SYN_M = I(s_{t-1}; M_{t+1} | f, M_t, E_t), SYN_E, SYN_ME and the enrichment of pairs with the same key SameKeyPair, strictly within folio."
+null = "Within-folio shuffle of s_{t-1}, 40 times (null SHUF_AK2 / SHUF_B_ZL)."
+control = "All 3 plants beat the null at 0/40 on SYN_M, SYN_ME and SameKeyPair (SYN_E of AK2_SYL_6K 1/40), the shuffled nulls stay near zero; control passed."
+script = "data/results/2026-12-24_lab_m41_visible_1step_autokey/machine.py"
+verdict = "no"
+result = "Plants SYN_ME +22 to +47 mbit and SameKeyPair +14.3 to +47.8 pp (0/40); Currier B ZL / IT SYN_ME between -6.1 and +2.9 mbit for the 5 key candidates (p = 7-40/40), the 1-step visibly keyed wheel failed."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m41_visible_1step_autokey/machine.py"]
+files = ["data/results/2026-12-24_lab_m41_visible_1step_autokey/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m41_visible_1step_autokey, lab code M41), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

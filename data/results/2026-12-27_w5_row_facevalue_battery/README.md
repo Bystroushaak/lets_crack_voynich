@@ -1,21 +1,21 @@
 # Battery test A on the face-value row-sign reading of the wheel alphabet, held-out folios (void: control failed; no language signal)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w5_row_facevalue_battery"
-rodina = ""
-co = "Box.battery test A only on the face-value row-sign reading of the canonical wheel alphabet (a word is read as places of the ring-2 row when every unit is a single row sign; every other word is a slip), across 27 MEDIEVAL languages on a pre-registered odd/even held-out folio split."
-otazka = "Does the face-value row-sign reading of the canonical wheel alphabet carry a period-language signal in box.battery test A above the battery null on held-out folios?"
-mira = "Per-language stage A log-ratio sum (bits) on each half and z = decrypt.z_against(value, nulls) against 40 dealt-place null draws; planted-Latin and uniform-noise max-z controls; scan size 27 languages x 34 ways x 2 orders = 1836 (primary trigram, 27 languages)."
-nula = "decrypt.Reading.dealt within each page (places dealt among read words, slips and lengths kept), 40 draws per half, seeds 20261227 (selection) and 20261228 (held-out); secondary chain (40 draws), inside and words nulls (20 draws each)."
-kontrola = "Planted held-out Latin in the same page/slip/word-length shape (start 5, direction +1): trigram latin z +64.02 / +60.02, rank 1 of 27, PASS on both halves; bigram latin z +43.52 / +42.05, rank 5 of 27, FAIL; noise 20 uniform readings max z over 27 languages +4.13 (selection, >=3 in 1/20) and +3.41 (held-out, >=3 in 2/20), below 5, PASS."
-skript = "data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery.py"
-verdikt = "undecided"
-vysledek = "Void (pre-registered control failed: the bigram plant ranked 5 of 27): the cell's stage-A z against dealt places is not discriminating for language (26 of 27 languages z >= 3 on held-out, median +19.50; 25 of 27 against inside), and only 5 of 27 pass against the words null with a different top language (francoitalian +6.59); no language is put above a structure-preserving null by this cell."
-fakta = []
-skripty = ["data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery.py"]
-soubory = ["data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery_run.txt"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "w5_row_facevalue_battery"
+family = ""
+what = "Box.battery test A only on the face-value row-sign reading of the canonical wheel alphabet (a word is read as places of the ring-2 row when every unit is a single row sign; every other word is a slip), across 27 MEDIEVAL languages on a pre-registered odd/even held-out folio split."
+question = "Does the face-value row-sign reading of the canonical wheel alphabet carry a period-language signal in box.battery test A above the battery null on held-out folios?"
+measure = "Per-language stage A log-ratio sum (bits) on each half and z = decrypt.z_against(value, nulls) against 40 dealt-place null draws; planted-Latin and uniform-noise max-z controls; scan size 27 languages x 34 ways x 2 orders = 1836 (primary trigram, 27 languages)."
+null = "decrypt.Reading.dealt within each page (places dealt among read words, slips and lengths kept), 40 draws per half, seeds 20261227 (selection) and 20261228 (held-out); secondary chain (40 draws), inside and words nulls (20 draws each)."
+control = "Planted held-out Latin in the same page/slip/word-length shape (start 5, direction +1): trigram latin z +64.02 / +60.02, rank 1 of 27, PASS on both halves; bigram latin z +43.52 / +42.05, rank 5 of 27, FAIL; noise 20 uniform readings max z over 27 languages +4.13 (selection, >=3 in 1/20) and +3.41 (held-out, >=3 in 2/20), below 5, PASS."
+script = "data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery.py"
+verdict = "undecided"
+result = "Void (pre-registered control failed: the bigram plant ranked 5 of 27): the cell's stage-A z against dealt places is not discriminating for language (26 of 27 languages z >= 3 on held-out, median +19.50; 25 of 27 against inside), and only 5 of 27 pass against the words null with a different top language (francoitalian +6.59); no language is put above a structure-preserving null by this cell."
+facts = []
+scripts = ["data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery.py"]
+files = ["data/results/2026-12-27_w5_row_facevalue_battery/row_facevalue_battery_run.txt"]
+data_in_git = true
 ```
 
 ## What was done

@@ -1,23 +1,23 @@
 # Does uninterrupted motion favour the manuscript order? (I603)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_runs"
-rodina = "astra"
-co = "Set the disc once and read until the first failure in recorded and shuffled passages."
-otazka = "Does I599 carry enough state to distinguish the recorded order across several gaps?"
-mira = "Words reached beyond the second, survival by length and complete passages."
-nula = "All within-passage orders keeping the first word, first two or first word and every initial. Joint totals by convolution and 19999 draws."
-kontrola = "I594, two transcriptions, firm agreement, true line starts, unknown initial phase and synthetic I599 messages."
-skript = "data/results/2026-12-18_pointer_runs/survival.py"
-verdikt = "open"
-vysledek = "124/930 ZL runs finish vs 121.40 after shuffling. Beyond the second word 589 vs 557.25, tail 0.0943. With the first two fixed 589 vs 586.41. Random-phase planted messages read from zero finish 503 vs 179.32."
-fakta = ["I603"]
+date = "2026-12-18"
+name = "pointer_runs"
+family = "astra"
+what = "Set the disc once and read until the first failure in recorded and shuffled passages."
+question = "Does I599 carry enough state to distinguish the recorded order across several gaps?"
+measure = "Words reached beyond the second, survival by length and complete passages."
+null = "All within-passage orders keeping the first word, first two or first word and every initial. Joint totals by convolution and 19999 draws."
+control = "I594, two transcriptions, firm agreement, true line starts, unknown initial phase and synthetic I599 messages."
+script = "data/results/2026-12-18_pointer_runs/survival.py"
+verdict = "open"
+result = "124/930 ZL runs finish vs 121.40 after shuffling. Beyond the second word 589 vs 557.25, tail 0.0943. With the first two fixed 589 vs 586.41. Random-phase planted messages read from zero finish 503 vs 179.32."
+facts = ["I603"]
 commit = "b6d9fc99"
-skripty = ["data/results/2026-12-18_pointer_runs/check_runs.py", "data/results/2026-12-18_pointer_runs/distribution.py", "data/results/2026-12-18_pointer_runs/fast.py", "data/results/2026-12-18_pointer_runs/initial.py", "data/results/2026-12-18_pointer_runs/repeats.py", "data/results/2026-12-18_pointer_runs/runs.py", "data/results/2026-12-18_pointer_runs/survival.py"]
-soubory = ["curves.tsv", "distribution.tsv", "initial.tsv", "initial_curves.tsv", "loop_plan.md", "orders.tsv", "phase_plan.md", "phases.tsv", "plan.md", "plants.tsv", "repeated_words.tsv", "repeats.tsv", "reproduce.sh", "summary.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_runs/check_runs.py", "data/results/2026-12-18_pointer_runs/distribution.py", "data/results/2026-12-18_pointer_runs/fast.py", "data/results/2026-12-18_pointer_runs/initial.py", "data/results/2026-12-18_pointer_runs/repeats.py", "data/results/2026-12-18_pointer_runs/runs.py", "data/results/2026-12-18_pointer_runs/survival.py"]
+files = ["curves.tsv", "distribution.tsv", "initial.tsv", "initial_curves.tsv", "loop_plan.md", "orders.tsv", "phase_plan.md", "phases.tsv", "plan.md", "plants.tsv", "repeated_words.tsv", "repeats.tsv", "reproduce.sh", "summary.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Walkthrough](../../../remotefox/astra/working_machines.md#can-the-wheel-tell-the-order-of-the-words) ·

@@ -1,22 +1,22 @@
 # M54: Physical Codex (Leaf & Bifolio) vs Sequential Page Drift (I202)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m54_codex_bifolio_drift"
-rodina = "astrolab_lab"
-co = "Reversible M54CodexDriftWheel with 4 planted modes (PLANT_SEQ_RW, PLANT_BIFOLIO, PLANT_LEAF, PLANT_SECTION_ONLY), tested with the exact quire ($Q) and bifolio ($B) tags from ZL3b-n.txt on ZL (83 pages) and IT (82 pages)."
-otazka = "Does the page-to-page autocorrelation I202 of Currier B (r(1)=+0.44 -> 0 at lag 8-16) come from a sequential cipher/wheel state drifting across folio order, or from physical codex production (section/hand blocks + per-leaf/per-bifolio batching)?"
-mira = "10 macro-knobs (ee, q-, -aiin, -edy, k/(k+t), o-, sh/(sh+ch), len, -y, ol) residualized within (Section, Hand), plus ME lexical cosine similarity, compared for page pairs at the same leaf, facing pages and far pages of the same bifolio."
-nula = "200 matched permutations."
-kontrola = "Four planted modes with 100 % round-trip over all 83 Currier B pages serve as calibration: PLANT_SEQ_RW keeps within-(I,H) residual r(2) at +0.206 while Currier B has -0.016, and PLANT_SECTION_ONLY shows no same-leaf or same-bifolio excess."
-skript = "data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"
-verdikt = "holds"
-vysledek = "Sequential state drift is refuted (within-(I,H) r(2) = -0.016 ZL / -0.013 IT); same-leaf vs facing knobs +0.335 vs +0.128 (p=6/200), far same-bifolio knob d=+0.212 ZL / +0.229 IT (p=1/200 and 5/200)."
-fakta = ["I681"]
-skripty = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m54_codex_bifolio_drift"
+family = "astrolab_lab"
+what = "Reversible M54CodexDriftWheel with 4 planted modes (PLANT_SEQ_RW, PLANT_BIFOLIO, PLANT_LEAF, PLANT_SECTION_ONLY), tested with the exact quire ($Q) and bifolio ($B) tags from ZL3b-n.txt on ZL (83 pages) and IT (82 pages)."
+question = "Does the page-to-page autocorrelation I202 of Currier B (r(1)=+0.44 -> 0 at lag 8-16) come from a sequential cipher/wheel state drifting across folio order, or from physical codex production (section/hand blocks + per-leaf/per-bifolio batching)?"
+measure = "10 macro-knobs (ee, q-, -aiin, -edy, k/(k+t), o-, sh/(sh+ch), len, -y, ol) residualized within (Section, Hand), plus ME lexical cosine similarity, compared for page pairs at the same leaf, facing pages and far pages of the same bifolio."
+null = "200 matched permutations."
+control = "Four planted modes with 100 % round-trip over all 83 Currier B pages serve as calibration: PLANT_SEQ_RW keeps within-(I,H) residual r(2) at +0.206 while Currier B has -0.016, and PLANT_SECTION_ONLY shows no same-leaf or same-bifolio excess."
+script = "data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"
+verdict = "holds"
+result = "Sequential state drift is refuted (within-(I,H) r(2) = -0.016 ZL / -0.013 IT); same-leaf vs facing knobs +0.335 vs +0.128 (p=6/200), far same-bifolio knob d=+0.212 ZL / +0.229 IT (p=1/200 and 5/200)."
+facts = ["I681"]
+scripts = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/machine.py"]
+files = ["data/results/2026-12-24_lab_m54_codex_bifolio_drift/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m54_codex_bifolio_drift, lab code M54), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

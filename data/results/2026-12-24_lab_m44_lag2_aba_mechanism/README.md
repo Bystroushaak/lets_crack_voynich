@@ -1,22 +1,22 @@
 # M44: Within-paragraph analysis of the residual `dL2` (`ABA` on `ME_col`) — a sharp 2-word window of rare-body echoes
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m44_lag2_aba_mechanism"
-rodina = "astrolab_lab"
-co = "A within-paragraph decomposition of the dL2 residual (ABA on ME_col) in Currier B ZL and IT by lag +1 to +6, against 120 strict within-paragraph shuffles, with the reversible codec M44TwoStepReturnCodec."
-otazka = "Where within a paragraph does the lag-2 ABA excess on ME_col come from, and is it carried by echoes of rare bodies?"
-mira = "Excess of ME_col matches at lag +1 to +6 over the strict within-paragraph shuffle, split into exact words, mutated forms (w1 != w2) and rare bodies (> top10), with the count of shuffles reaching the observed value."
-nula = "120 strict within-paragraph shuffles, which remove all the paragraph jump from M37."
-kontrola = "Passed: PLANT_AA_SUPPRESS gives a deep hole at lag +1 (-2.48 pp) and only a weak remainder +0.28 at lag +2..+3, and PLANT_2STEP_RETURN (+1 %) gives a sharp peak only at lag +2 (+1.02 pp, 0/100) including rare bodies (+1.08 pp)."
-skript = "data/results/2026-12-24_lab_m44_lag2_aba_mechanism/machine.py"
-verdikt = "holds"
-vysledek = "Rare bodies (> top10) show +0.45 / +0.44 pp at lag +1 and +0.46 / +0.37 pp at lag +2 (0/120, ZL / IT), cut to +0.07 / +0.06 pp at lag +3; ME_col excess is +1.19 / +1.26 pp at lag +2 and about zero (-0.04 / -0.02 pp) at lag +5."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m44_lag2_aba_mechanism/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m44_lag2_aba_mechanism/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m44_lag2_aba_mechanism"
+family = "astrolab_lab"
+what = "A within-paragraph decomposition of the dL2 residual (ABA on ME_col) in Currier B ZL and IT by lag +1 to +6, against 120 strict within-paragraph shuffles, with the reversible codec M44TwoStepReturnCodec."
+question = "Where within a paragraph does the lag-2 ABA excess on ME_col come from, and is it carried by echoes of rare bodies?"
+measure = "Excess of ME_col matches at lag +1 to +6 over the strict within-paragraph shuffle, split into exact words, mutated forms (w1 != w2) and rare bodies (> top10), with the count of shuffles reaching the observed value."
+null = "120 strict within-paragraph shuffles, which remove all the paragraph jump from M37."
+control = "Passed: PLANT_AA_SUPPRESS gives a deep hole at lag +1 (-2.48 pp) and only a weak remainder +0.28 at lag +2..+3, and PLANT_2STEP_RETURN (+1 %) gives a sharp peak only at lag +2 (+1.02 pp, 0/100) including rare bodies (+1.08 pp)."
+script = "data/results/2026-12-24_lab_m44_lag2_aba_mechanism/machine.py"
+verdict = "holds"
+result = "Rare bodies (> top10) show +0.45 / +0.44 pp at lag +1 and +0.46 / +0.37 pp at lag +2 (0/120, ZL / IT), cut to +0.07 / +0.06 pp at lag +3; ME_col excess is +1.19 / +1.26 pp at lag +2 and about zero (-0.04 / -0.02 pp) at lag +5."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m44_lag2_aba_mechanism/machine.py"]
+files = ["data/results/2026-12-24_lab_m44_lag2_aba_mechanism/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m44_lag2_aba_mechanism, lab code M44), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

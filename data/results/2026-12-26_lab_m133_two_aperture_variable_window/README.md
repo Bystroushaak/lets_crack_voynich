@@ -1,22 +1,22 @@
 # M133 (Task 43) — Two independent rotating apertures (`θ₁, θ₂`) as a variable slice of the wheel (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m133_two_aperture_variable_window"
-rodina = "astrolab_lab"
-co = "Three 100 % RT machines with two independent edges `(θ₁, θ₂)` on a 68-/17-element wheel (inspired by the geometry of `f57v`), tested against the 8 hard walls of Currier B and a calibrated blind breaker."
-otazka = "Does a 100 % reversible cipher machine with two independent edges `(θ₁, θ₂)` on a 68-/17-element wheel (inspired by the geometry of `f57v`: quarter widths `97.7°, 88.95°, 84.65°, 88.7°`) pass all 8 hard walls of Currier B and a calibrated blind breaker under `probes.score()`?"
-mira = "8 walls of B (`ZL+IT`: `E→P/P→E`, `inMI`, `Hapax`, `TTR1k`, `AA/ABA`, `AdjR`, `K3`, `STEP4`, `SortR`) and a calibrated blind differential SA breaker (`ODD→EVEN` + 67 clean lines of `f66r/f85r1`, `probes.score()`, MDL `68.7` b)."
-nula = "`probes.score()` with `alpha=0` as the null of the breaker."
-kontrola = "Three 100 % RT machines over 15th-century Latin (`assert dec == enc_pt`); `PLANT_B1_DIFF` (100 % RT) is BROKEN by the breaker (`train_gain = +0.6669 b`, `EVEN 5.660 (-0.431 b/w)`)."
-skript = "data/results/2026-12-26_lab_m133_two_aperture_variable_window/machine.py"
-verdikt = "no"
-vysledek = "The two independent rotating apertures (`A1`, `A2`, `B1`) as a variable slice of the wheel or a 2-state differential machine fail on 7/8, 8/8 and 6/8 of the local walls of B, and in the calibrated blind breaker Currier B is a clean null (`train_gain = -0.4940 / -0.5328 b`, `EVEN 11.241 / 11.287 (+0.000)`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m133_two_aperture_variable_window/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m133_two_aperture_variable_window"
+family = "astrolab_lab"
+what = "Three 100 % RT machines with two independent edges `(θ₁, θ₂)` on a 68-/17-element wheel (inspired by the geometry of `f57v`), tested against the 8 hard walls of Currier B and a calibrated blind breaker."
+question = "Does a 100 % reversible cipher machine with two independent edges `(θ₁, θ₂)` on a 68-/17-element wheel (inspired by the geometry of `f57v`: quarter widths `97.7°, 88.95°, 84.65°, 88.7°`) pass all 8 hard walls of Currier B and a calibrated blind breaker under `probes.score()`?"
+measure = "8 walls of B (`ZL+IT`: `E→P/P→E`, `inMI`, `Hapax`, `TTR1k`, `AA/ABA`, `AdjR`, `K3`, `STEP4`, `SortR`) and a calibrated blind differential SA breaker (`ODD→EVEN` + 67 clean lines of `f66r/f85r1`, `probes.score()`, MDL `68.7` b)."
+null = "`probes.score()` with `alpha=0` as the null of the breaker."
+control = "Three 100 % RT machines over 15th-century Latin (`assert dec == enc_pt`); `PLANT_B1_DIFF` (100 % RT) is BROKEN by the breaker (`train_gain = +0.6669 b`, `EVEN 5.660 (-0.431 b/w)`)."
+script = "data/results/2026-12-26_lab_m133_two_aperture_variable_window/machine.py"
+verdict = "no"
+result = "The two independent rotating apertures (`A1`, `A2`, `B1`) as a variable slice of the wheel or a 2-state differential machine fail on 7/8, 8/8 and 6/8 of the local walls of B, and in the calibrated blind breaker Currier B is a clean null (`train_gain = -0.4940 / -0.5328 b`, `EVEN 11.241 / 11.287 (+0.000)`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m133_two_aperture_variable_window/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m133_two_aperture_variable_window), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

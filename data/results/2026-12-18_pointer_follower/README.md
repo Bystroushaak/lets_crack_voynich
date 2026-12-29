@@ -1,23 +1,23 @@
 # A second disc that turns within a word (I591)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_follower"
-rodina = "astra"
-co = "Test an endpoint marker and a disc coupled only during turns inside words."
-otazka = "Can the extra disc distinguish I590 alternatives without a supplied final position?"
-mira = "Recovered input strings, rejected alternate spacings and unique held triples."
-nula = "I588 handoff, same-line matched assignments and 1000 refits after shuffling the 17 coordinates."
-kontrola = "Independent sequential reader, all two-example constraints, word prefixes and complete lines."
-skript = "data/results/2026-12-18_pointer_follower/gate.py"
-verdikt = "open"
-vysledek = "At home, return to pointer 2. This resolves both examples and only 8 of 129 other ZL pairs. Starting one word earlier on f80v.22 admits both spacings."
-fakta = ["I591"]
+date = "2026-12-18"
+name = "pointer_follower"
+family = "astra"
+what = "Test an endpoint marker and a disc coupled only during turns inside words."
+question = "Can the extra disc distinguish I590 alternatives without a supplied final position?"
+measure = "Recovered input strings, rejected alternate spacings and unique held triples."
+null = "I588 handoff, same-line matched assignments and 1000 refits after shuffling the 17 coordinates."
+control = "Independent sequential reader, all two-example constraints, word prefixes and complete lines."
+script = "data/results/2026-12-18_pointer_follower/gate.py"
+verdict = "open"
+result = "At home, return to pointer 2. This resolves both examples and only 8 of 129 other ZL pairs. Starting one word earlier on f80v.22 admits both spacings."
+facts = ["I591"]
 commit = "1e53bbd4"
-skripty = ["data/results/2026-12-18_pointer_follower/constrain.py", "data/results/2026-12-18_pointer_follower/direct_reader.py", "data/results/2026-12-18_pointer_follower/ending.py", "data/results/2026-12-18_pointer_follower/follower.py", "data/results/2026-12-18_pointer_follower/gate.py", "data/results/2026-12-18_pointer_follower/home.py", "data/results/2026-12-18_pointer_follower/missing.py", "data/results/2026-12-18_pointer_follower/pairs.py", "data/results/2026-12-18_pointer_follower/prefix.py", "data/results/2026-12-18_pointer_follower/recovery.py", "data/results/2026-12-18_pointer_follower/specificity.py"]
-soubory = ["changed.tsv", "constrain.txt", "constrain_plan.md", "constraints.tsv", "contexts.tsv", "direct_reader.txt", "ending.tsv", "ending.txt", "failures.tsv", "gate.txt", "gate_plan.md", "gates.tsv", "home.tsv", "home.txt", "lines.tsv", "missing.tsv", "missing.txt", "other_pairs.tsv", "pairs.tsv", "pairs.txt", "permutations.tsv", "plan.md", "prefix.tsv", "prefix.txt", "readings.tsv", "recovery.txt", "refits.tsv", "specificity.tsv", "specificity.txt", "summary.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_follower/constrain.py", "data/results/2026-12-18_pointer_follower/direct_reader.py", "data/results/2026-12-18_pointer_follower/ending.py", "data/results/2026-12-18_pointer_follower/follower.py", "data/results/2026-12-18_pointer_follower/gate.py", "data/results/2026-12-18_pointer_follower/home.py", "data/results/2026-12-18_pointer_follower/missing.py", "data/results/2026-12-18_pointer_follower/pairs.py", "data/results/2026-12-18_pointer_follower/prefix.py", "data/results/2026-12-18_pointer_follower/recovery.py", "data/results/2026-12-18_pointer_follower/specificity.py"]
+files = ["changed.tsv", "constrain.txt", "constrain_plan.md", "constraints.tsv", "contexts.tsv", "direct_reader.txt", "ending.tsv", "ending.txt", "failures.tsv", "gate.txt", "gate_plan.md", "gates.tsv", "home.tsv", "home.txt", "lines.tsv", "missing.tsv", "missing.txt", "other_pairs.tsv", "pairs.tsv", "pairs.txt", "permutations.tsv", "plan.md", "prefix.tsv", "prefix.txt", "readings.tsv", "recovery.txt", "refits.tsv", "specificity.tsv", "specificity.txt", "summary.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Work through both examples](../../../remotefox/astra/working_machines.md#let-a-second-disc-choose-the-next-pointer)

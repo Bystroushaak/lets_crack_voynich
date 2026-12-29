@@ -1,22 +1,22 @@
 # M77 (Family F6): Enigma 'in depth' test of 3–4 rotating rings with reset per line / paragraph
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m77_enigma_depth_3_4_rings"
-rodina = "astrolab_lab"
-co = "A 100%-RT machine (M77MultiRingDepthWheel) of 3-4 non-commuting rotating rings (17^3 = 4,913 to 17^4 = 83,521 states) over medieval Latin, with reset at the paragraph start or per folio (A1..A3), partial line reset with a slow 4th ring (B1..B3) or continuous without reset (C), tested with Turing sync K3 / STEP4 and Enigma 'in depth' probes on Currier B (ZL + IT)."
-otazka = "Can 3-4 rotating rings with a fixed paragraph reset or a partial line reset be the cipher of Currier B, as seen by Turing sync (K3 / STEP4) and by Enigma depth (paragraph depth, within-paragraph and adjacent-line depth)?"
-mira = "K3 sync ratio and STEP4 count, paragraph depth ParaW_ex / ParaBG_ex / StBG_ex / FolBG_ex / ParaCOL, first-line interior FL_int(1..5), within-paragraph depth IntW_ex / IntBG_ex / IntCOL and DiD_01BG on BODY r>=1, with 40x within-folio permutation p-values."
-nula = "Two paired 0-PT nulls (NULL_B1_PROG, NULL_C_CONT) and the live 0-PT baseline M66_0PT_CODEX."
-kontrola = "Positive control passed: C_4R_FULL_CONT (4 rings without reset) really dilutes Turing sync (K3 = 0.75x, STEP4 = 0/1, matching the null 0.88x) at the price of total avalanche error over the whole folio, while every reset variant (A1..B3) revives K3 (2.61x to 6.53x) and STEP4 (14/36 = 39%) and lights the dedicated Enigma depth probes."
-skript = "data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/machine.py"
-verdikt = "no"
-vysledek = "Currier B K3 / STEP4 = 1.38x / 1.41x and STEP4 0/15 (ZL) / 0/13 (IT) against 14/36 = 39% for the reset 3-4 rings; paragraph, within-paragraph and adjacent-line depth null on B; the only nonzero vertical excess sits on dr = 1 (W = +0.240 / +0.236 pp), the known 1-line vertical contact E12."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m77_enigma_depth_3_4_rings"
+family = "astrolab_lab"
+what = "A 100%-RT machine (M77MultiRingDepthWheel) of 3-4 non-commuting rotating rings (17^3 = 4,913 to 17^4 = 83,521 states) over medieval Latin, with reset at the paragraph start or per folio (A1..A3), partial line reset with a slow 4th ring (B1..B3) or continuous without reset (C), tested with Turing sync K3 / STEP4 and Enigma 'in depth' probes on Currier B (ZL + IT)."
+question = "Can 3-4 rotating rings with a fixed paragraph reset or a partial line reset be the cipher of Currier B, as seen by Turing sync (K3 / STEP4) and by Enigma depth (paragraph depth, within-paragraph and adjacent-line depth)?"
+measure = "K3 sync ratio and STEP4 count, paragraph depth ParaW_ex / ParaBG_ex / StBG_ex / FolBG_ex / ParaCOL, first-line interior FL_int(1..5), within-paragraph depth IntW_ex / IntBG_ex / IntCOL and DiD_01BG on BODY r>=1, with 40x within-folio permutation p-values."
+null = "Two paired 0-PT nulls (NULL_B1_PROG, NULL_C_CONT) and the live 0-PT baseline M66_0PT_CODEX."
+control = "Positive control passed: C_4R_FULL_CONT (4 rings without reset) really dilutes Turing sync (K3 = 0.75x, STEP4 = 0/1, matching the null 0.88x) at the price of total avalanche error over the whole folio, while every reset variant (A1..B3) revives K3 (2.61x to 6.53x) and STEP4 (14/36 = 39%) and lights the dedicated Enigma depth probes."
+script = "data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/machine.py"
+verdict = "no"
+result = "Currier B K3 / STEP4 = 1.38x / 1.41x and STEP4 0/15 (ZL) / 0/13 (IT) against 14/36 = 39% for the reset 3-4 rings; paragraph, within-paragraph and adjacent-line depth null on B; the only nonzero vertical excess sits on dr = 1 (W = +0.240 / +0.236 pp), the known 1-line vertical contact E12."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/machine.py"]
+files = ["data/results/2026-12-24_lab_m77_enigma_depth_3_4_rings/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m77_enigma_depth_3_4_rings, lab code M77), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,21 +1,21 @@
 # 2026-11-02 short_programs
 
 ```toml
-jmeno = "short_programs"
-datum = 2026-11-02
-co = "Gate of short programs over f58r before the pool: a primitive program encrypts Latin, returns it backwards and the cracker finds it in the space of 1,519 programs as the first; unit test of the cracker on 22 plants"
-otazka = "Do the composition, the VM2 reading and the straightener return the text and pick out its program from the space, and do they fail with the step switched off and on pieces without order?"
-mira = "Round trip: share of letters back under the true settings (exactly; except for signs that write the same piece). Blind: setting and letters back from the straightener. Space: order by gain_order (bits of the path across the page minus the same on pieces dealt among the read words)."
-nula = "Pieces of the plant dealt among the read words, the same program and code; alongside atoms of the paragraph and whole words."
-kontrola = "This is a check. Plant: Latin latin_bacon_secretum_secretorum left out of the models, shape of f58r, three settings of different turns, favourable choice; second round 4 % errors and F 0.1."
-skript = "scripts/bruteforcers/short_programs/gate.py"
+name = "short_programs"
+date = 2026-11-02
+what = "Gate of short programs over f58r before the pool: a primitive program encrypts Latin, returns it backwards and the cracker finds it in the space of 1,519 programs as the first; unit test of the cracker on 22 plants"
+question = "Do the composition, the VM2 reading and the straightener return the text and pick out its program from the space, and do they fail with the step switched off and on pieces without order?"
+measure = "Round trip: share of letters back under the true settings (exactly; except for signs that write the same piece). Blind: setting and letters back from the straightener. Space: order by gain_order (bits of the path across the page minus the same on pieces dealt among the read words)."
+null = "Pieces of the plant dealt among the read words, the same program and code; alongside atoms of the paragraph and whole words."
+control = "This is a check. Plant: Latin latin_bacon_secretum_secretorum left out of the models, shape of f58r, three settings of different turns, favourable choice; second round 4 % errors and F 0.1."
+script = "scripts/bruteforcers/short_programs/gate.py"
 commit = "a3679cce"
-verdikt = "no (gate FAILED; replaced by a practical test)"
-vysledek = "The gate did not pass: blind 0.927 letters come back and the settings fit, but the program of the gate is 4th of 14 fully computed in the space (gain_order 610 against 660 for the twin q2+thread4+sign). The order of programs by gain_order therefore does not pick the true program; it was replaced by a practical test (2026-11-03_short_programs_walks). Unit test of the cracker: 15 of 22 plants stable."
-fakta = ["I260"]
-soubory = ["gate_run_after_repair.txt", "unit_test_run.txt", "unit_test_run_before_repair.txt", "gate_run.txt", "gate_cheap_stages.json"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 2 and 3 Nov 2026)"
+verdict = "no (gate FAILED; replaced by a practical test)"
+result = "The gate did not pass: blind 0.927 letters come back and the settings fit, but the program of the gate is 4th of 14 fully computed in the space (gain_order 610 against 660 for the twin q2+thread4+sign). The order of programs by gain_order therefore does not pick the true program; it was replaced by a practical test (2026-11-03_short_programs_walks). Unit test of the cracker: 15 of 22 plants stable."
+facts = ["I260"]
+files = ["gate_run_after_repair.txt", "unit_test_run.txt", "unit_test_run_before_repair.txt", "gate_run.txt", "gate_cheap_stages.json"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 2 and 3 Nov 2026)"
 ```
 
 **What was done.** `q1+next2+thread4+item` (the sign at 2 in quadrant 1 → the same sign in the next quadrant → copy from 4; in the list as `q2+thread4+item`, the same codebook) wrote Latin under three settings of paragraphs. The whole space (1,519 programs, gap rule `letter`) went through a cascade: flat reading, quick straightener, full score with nulls only for the best. So not every program had the full score. The printout `gate_run_after_repair.txt` is over the straightener after the repair (key over pieces, ties summed, `exact`, two independent attempts; README of the cracker, "Unit test").

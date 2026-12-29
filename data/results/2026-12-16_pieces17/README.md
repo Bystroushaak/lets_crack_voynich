@@ -1,23 +1,23 @@
 # A fixed reversible alphabet of 17 wheel pieces covers at most 73.99% of B training tokens (I539)
 
 ```toml
-datum = 2026-12-16
-jmeno = "pieces17"
-rodina = "astra"
-co = "Test one fixed reversible alphabet of 17 literal pieces from rings 1, 3 and 4."
-otazka = "Can each B word encode two to four letters using one uniquely readable table?"
-mira = "Integer upper counts on training coverage, feasible dictionaries and held-out matches."
-nula = "Within-word shuffles, dealt UNITs, false inventories, G9 base and extra seam."
-kontrola = "Eight planted equal-width codes, eight irreversible keys, two order invariances, integer certificate verification."
-skript = "data/results/2026-12-16_pieces17/bounds.py"
-verdikt = "no"
-vysledek = "At most 8395 of 11346 training tokens. A reversible witness covers 5575 and retains 5679 of 11436 on test."
-fakta = ["I539"]
-skripty = ["data/results/2026-12-16_pieces17/batch.py", "data/results/2026-12-16_pieces17/bounds.py", "data/results/2026-12-16_pieces17/certificate.py", "data/results/2026-12-16_pieces17/factors.py", "data/results/2026-12-16_pieces17/report.py", "data/results/2026-12-16_pieces17/verify.py"]
+date = 2026-12-16
+name = "pieces17"
+family = "astra"
+what = "Test one fixed reversible alphabet of 17 literal pieces from rings 1, 3 and 4."
+question = "Can each B word encode two to four letters using one uniquely readable table?"
+measure = "Integer upper counts on training coverage, feasible dictionaries and held-out matches."
+null = "Within-word shuffles, dealt UNITs, false inventories, G9 base and extra seam."
+control = "Eight planted equal-width codes, eight irreversible keys, two order invariances, integer certificate verification."
+script = "data/results/2026-12-16_pieces17/bounds.py"
+verdict = "no"
+result = "At most 8395 of 11346 training tokens. A reversible witness covers 5575 and retains 5679 of 11436 on test."
+facts = ["I539"]
+scripts = ["data/results/2026-12-16_pieces17/batch.py", "data/results/2026-12-16_pieces17/bounds.py", "data/results/2026-12-16_pieces17/certificate.py", "data/results/2026-12-16_pieces17/factors.py", "data/results/2026-12-16_pieces17/report.py", "data/results/2026-12-16_pieces17/verify.py"]
 commit = "dc1bc802"
-soubory = ["dual_any.tsv", "dual_rev.tsv", "factors_run.txt", "keys.tsv", "obstructions.tsv", "plant_benches.tsv", "plant_run.txt", "plant_scores.tsv", "report_run.txt", "target_benches.tsv", "target_run.txt", "target_scores.tsv", "timeout_run.txt", "verify_run.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["dual_any.tsv", "dual_rev.tsv", "factors_run.txt", "keys.tsv", "obstructions.tsv", "plant_benches.tsv", "plant_run.txt", "plant_scores.tsv", "report_run.txt", "target_benches.tsv", "target_run.txt", "target_scores.tsv", "timeout_run.txt", "verify_run.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **At least 2,951 of 11,346 training tokens are out of reach.** This rules out an exact reading with one fixed set of 17 pieces, two to four per written word, on the stated transcription. The best upper count here is 8,395. A concrete reversible dictionary reaches 5,575 on training pages and 5,679 of 11,436 on other pages. The interval is wide. With the uniqueness constraints removed the upper count is 8,428 and a selected table reaches 6,000. The difference of 33 between upper bounds does not establish a cost of reversibility.

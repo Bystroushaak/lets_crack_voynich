@@ -1,18 +1,18 @@
 # Two limits of the frozen I586 reader
 
 ```toml
-datum = 2026-12-18
-jmeno = "i586_reader_limits"
-rodina = ""
-co = "Test the frozen I586 reader against a stricter local-order control and require coherent pointer state across words."
-otazka = "Does the fixed 17.5-degree reader beat the tighter control or sustain a single path through running text?"
-mira = "Minimum escapes and legal uninterrupted spans on the published even-folio split."
-nula = "Exact per-line reset-tagged sign trigrams and same-line word orders matched on initial sign and isolated readability."
-kontrola = "Replay the published controls and check joined spans against the upstream writer in ZL and IT."
-skript = "data/results/2026-12-18_i586_reader_limits/matched.py"
-verdikt = "exploratory"
-vysledek = "The tighter control removes 219 of the 225 excess escapes, and a no-reset path survives on only 1 of 1,900 multiword ZL lines."
-fakta = []
+date = 2026-12-18
+name = "i586_reader_limits"
+family = ""
+what = "Test the frozen I586 reader against a stricter local-order control and require coherent pointer state across words."
+question = "Does the fixed 17.5-degree reader beat the tighter control or sustain a single path through running text?"
+measure = "Minimum escapes and legal uninterrupted spans on the published even-folio split."
+null = "Exact per-line reset-tagged sign trigrams and same-line word orders matched on initial sign and isolated readability."
+control = "Replay the published controls and check joined spans against the upstream writer in ZL and IT."
+script = "data/results/2026-12-18_i586_reader_limits/matched.py"
+verdict = "exploratory"
+result = "The tighter control removes 219 of the 225 excess escapes, and a no-reset path survives on only 1 of 1,900 multiword ZL lines."
+facts = []
 ```
 
 Independent checks by ArcticWinter, with AI-assisted analysis and code. Baseline: [I586](../2026-12-17_pointer_cost/README.md) at `3daa93b75da213a254ba3644bf17deb0361218e7`. No table refit, proposed plaintext, or claim about other wheel models.

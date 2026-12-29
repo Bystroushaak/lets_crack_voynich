@@ -1,23 +1,23 @@
 # Opposite turns cannot write most lines in two pieces per word (I553)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "opposed"
-rodina = "astra"
-co = "Advance two independently set discs in opposite directions and take one piece from each hit item."
-otazka = "Can each word be written in one movement under a shared sum of spoke positions?"
-mira = "Ceilings with settings free per word or per line, then held-out coverage under a reusable setting."
-nula = "199 independent permutations of spoke entries on each inscription ring, refitting all sums and ordered ring pairs."
-kontrola = "Direct enumeration, artificial writers, full inventory, optional internal omission, IT and stricter boundaries."
-skript = "data/results/2026-12-16_opposed/opposed.py"
-verdikt = "no"
-vysledek = "With two arbitrary contiguous CANON fragments from different rings, 3,278 of 5,621 words can be formed. One ring pair and sum per line cover 2,339 words and 13 complete continuations."
-fakta = ["I553"]
-skripty = ["data/results/2026-12-16_opposed/opposed.py", "data/results/2026-12-16_opposed/parts.py", "data/results/2026-12-16_opposed/verify.py"]
+date = "2026-12-16"
+name = "opposed"
+family = "astra"
+what = "Advance two independently set discs in opposite directions and take one piece from each hit item."
+question = "Can each word be written in one movement under a shared sum of spoke positions?"
+measure = "Ceilings with settings free per word or per line, then held-out coverage under a reusable setting."
+null = "199 independent permutations of spoke entries on each inscription ring, refitting all sums and ordered ring pairs."
+control = "Direct enumeration, artificial writers, full inventory, optional internal omission, IT and stricter boundaries."
+script = "data/results/2026-12-16_opposed/opposed.py"
+verdict = "no"
+result = "With two arbitrary contiguous CANON fragments from different rings, 3,278 of 5,621 words can be formed. One ring pair and sum per line cover 2,339 words and 13 complete continuations."
+facts = ["I553"]
+scripts = ["data/results/2026-12-16_opposed/opposed.py", "data/results/2026-12-16_opposed/parts.py", "data/results/2026-12-16_opposed/verify.py"]
 commit = "de5edab4"
-soubory = ["controls.tsv", "examples.tsv", "inventory.tsv", "lines.tsv", "outside.tsv", "parts.tsv", "plan.md", "repair_plan.md", "run.txt", "scores.tsv", "sites.tsv", "unit/controls.tsv", "unit/examples.tsv", "unit/inventory.tsv", "unit/lines.tsv", "unit/outside.tsv", "unit/parts.tsv", "unit/run.txt", "unit/scores.tsv", "unit/sites.tsv", "unit/verify.txt", "unit/writers.tsv", "verify.txt", "writers.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["controls.tsv", "examples.tsv", "inventory.tsv", "lines.tsv", "outside.tsv", "parts.tsv", "plan.md", "repair_plan.md", "run.txt", "scores.tsv", "sites.tsv", "unit/controls.tsv", "unit/examples.tsv", "unit/inventory.tsv", "unit/lines.tsv", "unit/outside.tsv", "unit/parts.tsv", "unit/run.txt", "unit/scores.tsv", "unit/sites.tsv", "unit/verify.txt", "unit/writers.tsv", "verify.txt", "writers.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Only 13 of 745 line continuations fit even with a separate setting

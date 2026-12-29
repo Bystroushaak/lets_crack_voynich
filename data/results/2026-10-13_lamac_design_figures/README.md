@@ -1,25 +1,25 @@
 # 2026-10-13 lamac_design_figures
 
 ```toml
-jmeno = "lamac_design_figures"
-datum = 2026-10-13
+name = "lamac_design_figures"
+date = 2026-10-13
 datum_zdroj = "git: commit 2bf091a7, which added the oldest file"
-rodina = ""
-co = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
-otazka = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/lamac_design_figures.py"
-skripty = ["scripts/figures/lamac_design_figures.py"]
+family = ""
+what = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
+question = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/lamac_design_figures.py"
+scripts = ["scripts/figures/lamac_design_figures.py"]
 commit = "2bf091a7"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["lamac_design_figures_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["lamac_design_figures_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Schemes for remotefox/lamac_design.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn.

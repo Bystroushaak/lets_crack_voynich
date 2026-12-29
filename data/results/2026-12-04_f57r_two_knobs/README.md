@@ -1,21 +1,21 @@
 # 2026-12-04 f57r_two_knobs
 
 ```toml
-jmeno = "f57r_two_knobs"
-datum = 2026-12-04
-co = "The first paragraph of f57r has the pattern (run of `e` + (`o`) + `d`) in 15 words of 41 and all 15 with `o`. Two readings: the paragraph is written as language A, or it is B in which one of two knobs moved (density of the pattern; `o` in the pattern). A view without a verdict: the words of both paragraphs of f57r next to the counts in A and in B, and both shares side by side by quires, hands, pages and paragraphs."
-otazka = "Are the words of the first paragraph of f57r ordinary words of A, or are they almost absent from A and their twins without `o` ordinary words of B? And is the combination of density above 0.25 and `o` above 0.6 the only one in the book?"
-mira = "The pattern from `paragraph_common.sign_of` (2026-12-04_odstavec_o). Density = words with the pattern / words. Share of `o` = words with the pattern and with `o` / words with the pattern. Count of a word in A and in B: the whole word (units of the first reading), without f57r. Twin: a word from which the `o` of the last place of the pattern is taken out, or into which it is inserted."
-nula = "None."
-kontrola = "None: nothing is registered and no number becomes a conclusion."
-skript = "workbench/b0/2026-12-04_knofliky/two_knobs.py (parts show and table); pattern and paragraphs from workbench/b0/2026-12-04_odstavec_o/paragraph_common.py"
+name = "f57r_two_knobs"
+date = 2026-12-04
+what = "The first paragraph of f57r has the pattern (run of `e` + (`o`) + `d`) in 15 words of 41 and all 15 with `o`. Two readings: the paragraph is written as language A, or it is B in which one of two knobs moved (density of the pattern; `o` in the pattern). A view without a verdict: the words of both paragraphs of f57r next to the counts in A and in B, and both shares side by side by quires, hands, pages and paragraphs."
+question = "Are the words of the first paragraph of f57r ordinary words of A, or are they almost absent from A and their twins without `o` ordinary words of B? And is the combination of density above 0.25 and `o` above 0.6 the only one in the book?"
+measure = "The pattern from `paragraph_common.sign_of` (2026-12-04_odstavec_o). Density = words with the pattern / words. Share of `o` = words with the pattern and with `o` / words with the pattern. Count of a word in A and in B: the whole word (units of the first reading), without f57r. Twin: a word from which the `o` of the last place of the pattern is taken out, or into which it is inserted."
+null = "None."
+control = "None: nothing is registered and no number becomes a conclusion."
+script = "workbench/b0/2026-12-04_knofliky/two_knobs.py (parts show and table); pattern and paragraphs from workbench/b0/2026-12-04_odstavec_o/paragraph_common.py"
 commit = "see git log"
-verdikt = "Without a verdict (view). The sample supports both readings at once and so does not tell them apart: the words of the first paragraph are in A (28 of 41 are more frequent per thousand words in A than in B) and their twins without `o` are common words of B (12 of 15). The combination is not unique: the same is had by the paragraph f88v.15 to .20 in language A (hand 1) and more narrowly f105r.14 to .16 in B (hand 3)."
-vysledek = "A 11,321 words, B without f57r 23,092. First paragraph: 41 words, more frequent in A 28, in B 6, nowhere 7; of the 15 words with the pattern more frequent in A 11, in B 1, nowhere 3; twins without `o`: in B 12, nowhere 3, in A none. Second paragraph: 46 words, in A 12, in B 23, nowhere 11. Both shares up (density above 0.25 and `o` above 0.6) out of 40 quires, 107 pages and 242 paragraphs: f57r.1 to .5 (0.37 and 1.00), f88v.15 to .20 (0.30 and 0.93; A), f105r.14 to .16 (0.29 and 0.67). Close under: page f88v (0.19 and 0.88), f102v1.19 to .24 (0.24 and 1.00; A), f87r.1 to .10 (0.18 and 0.92; A), f85r1.11 to .16 (0.16 and 0.60)."
-fakta = ["I418"]
-soubory = ["show_run.txt", "table_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (worktree knofliky_1204), 4 Dec 2026"
+verdict = "Without a verdict (view). The sample supports both readings at once and so does not tell them apart: the words of the first paragraph are in A (28 of 41 are more frequent per thousand words in A than in B) and their twins without `o` are common words of B (12 of 15). The combination is not unique: the same is had by the paragraph f88v.15 to .20 in language A (hand 1) and more narrowly f105r.14 to .16 in B (hand 3)."
+result = "A 11,321 words, B without f57r 23,092. First paragraph: 41 words, more frequent in A 28, in B 6, nowhere 7; of the 15 words with the pattern more frequent in A 11, in B 1, nowhere 3; twins without `o`: in B 12, nowhere 3, in A none. Second paragraph: 46 words, in A 12, in B 23, nowhere 11. Both shares up (density above 0.25 and `o` above 0.6) out of 40 quires, 107 pages and 242 paragraphs: f57r.1 to .5 (0.37 and 1.00), f88v.15 to .20 (0.30 and 0.93; A), f105r.14 to .16 (0.29 and 0.67). Close under: page f88v (0.19 and 0.88), f102v1.19 to .24 (0.24 and 1.00; A), f87r.1 to .10 (0.18 and 0.92; A), f85r1.11 to .16 (0.16 and 0.60)."
+facts = ["I418"]
+files = ["show_run.txt", "table_run.txt"]
+data_in_git = true
+filled = "builder (worktree knofliky_1204), 4 Dec 2026"
 ```
 
 > !! A view without a verdict. Nothing here is registered, no null, no p. f57r is a page chosen by what it showed.

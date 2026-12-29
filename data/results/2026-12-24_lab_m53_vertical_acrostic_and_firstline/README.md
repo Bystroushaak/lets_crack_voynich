@@ -1,22 +1,22 @@
 # M53: Vertical line steganography / acrostic and dissection of the separate layer `FIRST_LINE`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m53_vertical_acrostic_and_firstline"
-rodina = "astrolab_lab"
-co = "Machine M53AcrosticLineWheel (PLANT_ACRO_17 and 8-character PLANT_ACRO_8 over folded17 Latin) against PLANT_AVOID_ONLY, applied to 5 margin streams of Currier B ZL and IT, plus a dissection of the first line of a paragraph against the paragraph body."
-otazka = "Do the vertical margins (w0, P1, w_{-1}) carry a hidden acrostic stream of language, and is FIRST_LINE of a paragraph just a body with p/f?"
-mira = "Vertical G2_vert and blind off-diagonal BlindOff on the margin streams; for FIRST_LINE the p/f share, hapax share, word length and the vocabulary overlap FIRST<->BODY against DIFF_PARA and BODY<->BODY."
-nula = "150x within-folio shuffle and the blind ODD -> EVEN off-diagonal BlindOff."
-kontrola = "M53AcrosticLineWheel round-trips 100 % on 2 449 lines; PLANT_ACRO_17 G2_vert +23.6 mbit (0/150), PLANT_ACRO_8 +28.4 mbit (0/150), PLANT_AVOID_ONLY +6.9 (35/150); control passed."
-skript = "data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/machine.py"
-verdikt = "no"
-vysledek = "On all 5 margin streams the vertical acrostic fell (WLAST_CHAR, WLAST_E, FIRST_GAL clean zero; W0_FIRST G2_vert +10.6/+5.3 (25-44/150) = zero; W0_FIRST_BODY G2_vert -7.7 / -12.6); FIRST_LINE stays outside the paragraph topic after removing p/f (FIRST_NO_PF<->BODY_NO_PF 3.69 / 3.91 % = DIFF_PARA 3.72 / 3.92 %) with 1.7x more hapaxes (14.9 / 14.6 % vs 8.6 / 8.8 %)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m53_vertical_acrostic_and_firstline"
+family = "astrolab_lab"
+what = "Machine M53AcrosticLineWheel (PLANT_ACRO_17 and 8-character PLANT_ACRO_8 over folded17 Latin) against PLANT_AVOID_ONLY, applied to 5 margin streams of Currier B ZL and IT, plus a dissection of the first line of a paragraph against the paragraph body."
+question = "Do the vertical margins (w0, P1, w_{-1}) carry a hidden acrostic stream of language, and is FIRST_LINE of a paragraph just a body with p/f?"
+measure = "Vertical G2_vert and blind off-diagonal BlindOff on the margin streams; for FIRST_LINE the p/f share, hapax share, word length and the vocabulary overlap FIRST<->BODY against DIFF_PARA and BODY<->BODY."
+null = "150x within-folio shuffle and the blind ODD -> EVEN off-diagonal BlindOff."
+control = "M53AcrosticLineWheel round-trips 100 % on 2 449 lines; PLANT_ACRO_17 G2_vert +23.6 mbit (0/150), PLANT_ACRO_8 +28.4 mbit (0/150), PLANT_AVOID_ONLY +6.9 (35/150); control passed."
+script = "data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/machine.py"
+verdict = "no"
+result = "On all 5 margin streams the vertical acrostic fell (WLAST_CHAR, WLAST_E, FIRST_GAL clean zero; W0_FIRST G2_vert +10.6/+5.3 (25-44/150) = zero; W0_FIRST_BODY G2_vert -7.7 / -12.6); FIRST_LINE stays outside the paragraph topic after removing p/f (FIRST_NO_PF<->BODY_NO_PF 3.69 / 3.91 % = DIFF_PARA 3.72 / 3.92 %) with 1.7x more hapaxes (14.9 / 14.6 % vs 8.6 / 8.8 %)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/machine.py"]
+files = ["data/results/2026-12-24_lab_m53_vertical_acrostic_and_firstline/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m53_vertical_acrostic_and_firstline, lab code M53), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

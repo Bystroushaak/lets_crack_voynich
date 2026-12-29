@@ -1,23 +1,23 @@
 # I515. A selected cut fails to predict held-out i lengths better than one page rate (exploratory, post hoc after I514)
 
 ```toml
-datum = 2026-12-15
-jmeno = "split"
-rodina = "astra"
-co = "Internal line validation of the I514 division"
-otazka = "Do rates on either side of a cut predict disjoint lines better than one page rate?"
-mira = "Held-out log score differences per terminal n target"
-nula = "Repeat cut selection and prediction in 9,999 stratified whole-line shuffles"
-kontrola = "Linear trend, independent direct calculation and constant, step and slope plants"
-skript = "data/results/2026-12-15_split/line_prediction.py"
-verdikt = "partly"
-vysledek = "The fitted cut loses 0.072044 and 0.039519 bits per site. Even planted steps often lose under this prediction rule."
-fakta = ["I515"]
-skripty = ["data/results/2026-12-15_split/line_prediction.py", "data/results/2026-12-15_split/verify_prediction.py"]
+date = 2026-12-15
+name = "split"
+family = "astra"
+what = "Internal line validation of the I514 division"
+question = "Do rates on either side of a cut predict disjoint lines better than one page rate?"
+measure = "Held-out log score differences per terminal n target"
+null = "Repeat cut selection and prediction in 9,999 stratified whole-line shuffles"
+control = "Linear trend, independent direct calculation and constant, step and slope plants"
+script = "data/results/2026-12-15_split/line_prediction.py"
+verdict = "partly"
+result = "The fitted cut loses 0.072044 and 0.039519 bits per site. Even planted steps often lose under this prediction rule."
+facts = ["I515"]
+scripts = ["data/results/2026-12-15_split/line_prediction.py", "data/results/2026-12-15_split/verify_prediction.py"]
 commit = "c1413a8e"
-soubory = ["folds.tsv", "split_run.txt", "verify_prediction_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["folds.tsv", "split_run.txt", "verify_prediction_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 The [criteria](criteria.md) were frozen at bd9a132c after seeing the full-page [I514](../2026-12-15_localcount/README.md) scores. These are internal predictions on the same collection. Leave out pages with fewer than fourteen eligible lines. Split by alternating positions among eligible loci, train on each half and predict the other. The cut is fitted to training residuals with the opposite-folio spelling baseline. All three forecasts then predict raw double probability. The page and segment rates use Jeffreys smoothing. The line trend fits a straight probability with endpoint pseudo-observations. Each model sees the same training tokens. All scores are in bits per held-out token, larger is better.

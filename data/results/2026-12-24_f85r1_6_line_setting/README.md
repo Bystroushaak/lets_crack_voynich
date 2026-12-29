@@ -1,22 +1,22 @@
 # The first sign of a line as the row sign a beak is turned to: no
 
 ```toml
-datum = "2026-12-24"
-jmeno = "f85r1_6_line_setting"
-rodina = "fable_astrolab"
-co = "The first sign of a line as the row sign a beak of the inner disc is turned to, discs 12|34, the words of the line as a piece of ring 1 plus a piece of ring 3 or 4 under one thread at that turn."
-otazka = "Does a line's own setting cut more of its words than the settings of other lines of the page?"
-mira = "Words of language B lines that can be cut at the setting named by the first sign of their line."
-nula = "Settings dealt among the lines of the page, and among lines of the page whose first word ends alike; 20 dealt wheels."
-kontrola = "Planted text seen in 20 of 20 texts down to a tenth of the words, in 16 of 20 at a twentieth."
-skript = "data/results/2026-12-24_f85r1_6_line_setting/line_setting.py"
-verdikt = "no"
-vysledek = "4405 words against 4399.9 with the settings dealt inside the page (z +0.21); the beak of ring 4 +46 words, inside the spread of dealt wheels."
-fakta = ["I676"]
-skripty = ["data/results/2026-12-24_f85r1_6_line_setting/line_setting.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "24 Dec 2026"
+date = "2026-12-24"
+name = "f85r1_6_line_setting"
+family = "fable_astrolab"
+what = "The first sign of a line as the row sign a beak of the inner disc is turned to, discs 12|34, the words of the line as a piece of ring 1 plus a piece of ring 3 or 4 under one thread at that turn."
+question = "Does a line's own setting cut more of its words than the settings of other lines of the page?"
+measure = "Words of language B lines that can be cut at the setting named by the first sign of their line."
+null = "Settings dealt among the lines of the page, and among lines of the page whose first word ends alike; 20 dealt wheels."
+control = "Planted text seen in 20 of 20 texts down to a tenth of the words, in 16 of 20 at a twentieth."
+script = "data/results/2026-12-24_f85r1_6_line_setting/line_setting.py"
+verdict = "no"
+result = "4405 words against 4399.9 with the settings dealt inside the page (z +0.21); the beak of ring 4 +46 words, inside the spread of dealt wheels."
+facts = ["I676"]
+scripts = ["data/results/2026-12-24_f85r1_6_line_setting/line_setting.py"]
+files = []
+data_in_git = true
+filled = "24 Dec 2026"
 ```
 
 

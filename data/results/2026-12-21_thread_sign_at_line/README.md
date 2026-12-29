@@ -1,31 +1,31 @@
 # Margin Sign-at-Line Setting on Physical `f57v` Ring 2 via `box.wheel.thread` (`f66r` & `f49v`) (`disky_radek_stranka` / `nastav_znakem`) (I635)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_sign_at_line"
-rodina = "thread_wheel"
-co = "One operationalization of the sign-at-line clause of disky_radek_stranka and nastav_znakem directly on box.wheel.thread (12|34 at 1-deg resolution and all 9 physical 3-disc assignments across 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 resolution; PROTOTYPE_CUTS = {whole, left, right}, CLEAN; physical Ring-2 angles from box.sources.wheel.glyphs(2)) on f66r (28/32 mapped lines) and f49v (22/26 remotefox, 20/26 zl & it), testing d_line(l) = d_line_0 + dir * theta_R2(s_l, q) under both FIXED_Q (one quadrant per page) and ANY_Q (any of the 4 quadrants per line), plus non-parametric SIGN_GROUP_12_34 same-sign consistency"
-otazka = "On f66r and f49v, when each line's margin sign s_l sets the rotating line disc to its exact physical Ring-2 angle (under 12|34 or any of the 9 three-disc page+line assignments, FIXED_Q or ANY_Q), does the true sign-to-line assignment explain more strictly informative tokens on box.wheel.thread than 200x SIGN_SHUF and 200x SIGN_ANGLE_SHUF?"
-mira = "Pre-registered H_sign_at_line: any evaluable (config, mode) cell among 10 configs x 2 modes simultaneously >= 196/200 against both 200x SIGN_SHUF and 200x SIGN_ANGLE_SHUF across all three transcriptions (remotefox, zl, it) on f66r or f49v; plus secondary non-parametric SIGN_GROUP_12_34 (pooled and leave-one-line-out)"
-nula = "200x SIGN_SHUF (permuting the page's mapped margin signs across its lines while keeping all lines and words fixed) and 200x SIGN_ANGLE_SHUF (holding the sign-to-line partition fixed while permuting the 17 Ring-2 places over the 68 physical Ring-2 angles), running the exact same global max optimization on every draw"
-kontrola = "40 matched calibrated 85%-wheel / 15%-OOV PLANT controls (all 40/40 pass 200/200) PLUS post-review exact real-density controls matching each line's exact real (n_info, n_joker, n_zero) on f66r and f49v (sign_at_line_density_controls.tsv): at exact real informative density (PLANT_MATCHED_100), 20/20 cells on f66r pass 200/200 on both nulls (100% vs 66.5-90.7%) and 15/20 cells on f49v pass 199-200/200 (100% vs 78.5-95.5%), while 5/20 f49v cells (1|2|34 D1 FIXED_Q & ANY_Q, 1|2|34 D0 ANY_Q, 1|23|4 D0 ANY_Q, 12|3|4 D2 ANY_Q) miss 196/200 and are marked not evaluable at real f49v density; at 50%-signal real density (PLANT_MATCHED_50), 8/20 f66r cells (8/10 FIXED_Q, 0/10 ANY_Q) and 2/20 f49v cells pass >= 196/200. For SIGN_GROUP_12_34 at exact real density (PLANT_GROUP_MATCHED_100), f66r passes 200/200 (pooled & lolo), while f49v misses (175/200 pooled, 154/200 lolo -> not evaluable at real f49v density)"
-skript = "data/results/2026-12-21_thread_sign_at_line/thread_sign_at_line.py"
-verdikt = "no"
-vysledek = "Refutes the Ring-2 sign-at-line operationalization of disky_radek_stranka and nastav_znakem on box.wheel.thread across all 35/40 cells evaluable at exact real informative density — 20/20 on f66r (PLANT_MATCHED_100 200/200; 8/10 FIXED_Q also pass at 50% signal) and 15/20 on f49v (PLANT_MATCHED_100 199-200/200, including 12|34 FIXED_Q & ANY_Q and 9/10 FIXED_Q; 5/20 f49v cells marked not evaluable at real density): 0/20 cells on f66r and 0/15 evaluable cells on f49v pass H_sign_at_line across remotefox, zl, and it (0/120 real rows clear >= 196/200 on both nulls; f66r max 179/200 SHUF & 182/200 ANG; f49v max ANG 188/200, one single-reading row clears 196/200 on SHUF alone: 1|2|34 D0 FIXED_Q zl 198/200 yet ANG 174/200, remotefox 156/138, f66r 9/12). Secondary non-parametric SIGN_GROUP_12_34 is evaluable on f66r at exact real density (PLANT_GROUP_MATCHED_100 200/200) and not evaluable on f49v (175/154); on f66r, lines sharing the same margin sign prefer more mutually distinct 12|34 turns than shuffled lines (pooled 6-32/200, lolo 19-51/200 across all 3 readings), repeating I245's observation ('four lines with the sign y want four different turns') by a second measurement. Does not test column-word block settings (slovo_sloupce_blok), 4-disc 1|2|3|4, two-position thread words, or any non-thread procedure."
-fakta = ["I635"]
-skripty = [
+date = "2026-12-21"
+name = "thread_sign_at_line"
+family = "thread_wheel"
+what = "One operationalization of the sign-at-line clause of disky_radek_stranka and nastav_znakem directly on box.wheel.thread (12|34 at 1-deg resolution and all 9 physical 3-disc assignments across 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 resolution; PROTOTYPE_CUTS = {whole, left, right}, CLEAN; physical Ring-2 angles from box.sources.wheel.glyphs(2)) on f66r (28/32 mapped lines) and f49v (22/26 remotefox, 20/26 zl & it), testing d_line(l) = d_line_0 + dir * theta_R2(s_l, q) under both FIXED_Q (one quadrant per page) and ANY_Q (any of the 4 quadrants per line), plus non-parametric SIGN_GROUP_12_34 same-sign consistency"
+question = "On f66r and f49v, when each line's margin sign s_l sets the rotating line disc to its exact physical Ring-2 angle (under 12|34 or any of the 9 three-disc page+line assignments, FIXED_Q or ANY_Q), does the true sign-to-line assignment explain more strictly informative tokens on box.wheel.thread than 200x SIGN_SHUF and 200x SIGN_ANGLE_SHUF?"
+measure = "Pre-registered H_sign_at_line: any evaluable (config, mode) cell among 10 configs x 2 modes simultaneously >= 196/200 against both 200x SIGN_SHUF and 200x SIGN_ANGLE_SHUF across all three transcriptions (remotefox, zl, it) on f66r or f49v; plus secondary non-parametric SIGN_GROUP_12_34 (pooled and leave-one-line-out)"
+null = "200x SIGN_SHUF (permuting the page's mapped margin signs across its lines while keeping all lines and words fixed) and 200x SIGN_ANGLE_SHUF (holding the sign-to-line partition fixed while permuting the 17 Ring-2 places over the 68 physical Ring-2 angles), running the exact same global max optimization on every draw"
+control = "40 matched calibrated 85%-wheel / 15%-OOV PLANT controls (all 40/40 pass 200/200) PLUS post-review exact real-density controls matching each line's exact real (n_info, n_joker, n_zero) on f66r and f49v (sign_at_line_density_controls.tsv): at exact real informative density (PLANT_MATCHED_100), 20/20 cells on f66r pass 200/200 on both nulls (100% vs 66.5-90.7%) and 15/20 cells on f49v pass 199-200/200 (100% vs 78.5-95.5%), while 5/20 f49v cells (1|2|34 D1 FIXED_Q & ANY_Q, 1|2|34 D0 ANY_Q, 1|23|4 D0 ANY_Q, 12|3|4 D2 ANY_Q) miss 196/200 and are marked not evaluable at real f49v density; at 50%-signal real density (PLANT_MATCHED_50), 8/20 f66r cells (8/10 FIXED_Q, 0/10 ANY_Q) and 2/20 f49v cells pass >= 196/200. For SIGN_GROUP_12_34 at exact real density (PLANT_GROUP_MATCHED_100), f66r passes 200/200 (pooled & lolo), while f49v misses (175/200 pooled, 154/200 lolo -> not evaluable at real f49v density)"
+script = "data/results/2026-12-21_thread_sign_at_line/thread_sign_at_line.py"
+verdict = "no"
+result = "Refutes the Ring-2 sign-at-line operationalization of disky_radek_stranka and nastav_znakem on box.wheel.thread across all 35/40 cells evaluable at exact real informative density — 20/20 on f66r (PLANT_MATCHED_100 200/200; 8/10 FIXED_Q also pass at 50% signal) and 15/20 on f49v (PLANT_MATCHED_100 199-200/200, including 12|34 FIXED_Q & ANY_Q and 9/10 FIXED_Q; 5/20 f49v cells marked not evaluable at real density): 0/20 cells on f66r and 0/15 evaluable cells on f49v pass H_sign_at_line across remotefox, zl, and it (0/120 real rows clear >= 196/200 on both nulls; f66r max 179/200 SHUF & 182/200 ANG; f49v max ANG 188/200, one single-reading row clears 196/200 on SHUF alone: 1|2|34 D0 FIXED_Q zl 198/200 yet ANG 174/200, remotefox 156/138, f66r 9/12). Secondary non-parametric SIGN_GROUP_12_34 is evaluable on f66r at exact real density (PLANT_GROUP_MATCHED_100 200/200) and not evaluable on f49v (175/154); on f66r, lines sharing the same margin sign prefer more mutually distinct 12|34 turns than shuffled lines (pooled 6-32/200, lolo 19-51/200 across all 3 readings), repeating I245's observation ('four lines with the sign y want four different turns') by a second measurement. Does not test column-word block settings (slovo_sloupce_blok), 4-disc 1|2|3|4, two-position thread words, or any non-thread procedure."
+facts = ["I635"]
+scripts = [
   "data/results/2026-12-21_thread_sign_at_line/thread_sign_at_line.py",
   "data/results/2026-12-21_thread_sign_at_line/density_matched_controls.py",
 ]
-soubory = [
+files = [
   "data/results/2026-12-21_thread_sign_at_line/plan.md",
   "data/results/2026-12-21_thread_sign_at_line/sign_at_line_profiles.tsv",
   "data/results/2026-12-21_thread_sign_at_line/sign_at_line_results.tsv",
   "data/results/2026-12-21_thread_sign_at_line/sign_at_line_density_controls.tsv",
   "data/results/2026-12-21_thread_sign_at_line/sign_group_diag.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`12|34` and `TWO_TURN_GROUPINGS = ("1|2|34", "1|23|4", "12|3|4")`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`, `ALL_RINGS`, `Composition.region`, `Region.holds`), `box.wheel.envelope`, `box.wheel.arcs`, `box.sources.wheel.glyphs(2)`, `box.sources.f66r`, and `box.sources.pages`. Pre-registration: [plan.md](plan.md) (committed before code at `7eccc6bf`, seed `20261221`, zero parameter deviations). `remotefox`, `zl`, and `it` are three transcriptions of the same manuscript sites (transcription independence, not independent replication).

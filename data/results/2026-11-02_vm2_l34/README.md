@@ -1,23 +1,23 @@
 # 2026-11-02 vm2_l34
 
 ```toml
-jmeno = "vm2_l34"
-datum = 2026-11-02
-rodina = ""
-co = "VM2, layers 3 and 4: segments, envelope as input, profile wheel, best path across a segment and sum over paths; Program 0 with switches; plants of every function; Program 0 over f66r and f58r; sample of the gate of layer 2"
-otazka = "Does VM2 return a plant encrypted by every new function, and not without it? Does layer 2 with the switches off still give 0 differences against the old VM? Does Program 0 read the manuscript under the drawing?"
-mira = "Share of plant letters returned by the reading (latin17.letters_back); score = sum of the best paths of segments per word (log2); sum over paths against the null. Gate: tables, writing, reading back identical with the old VM."
-nula = "Words shuffled within segments, the same code (plant and manuscript)."
-kontrola = "Plants: Latin of the plant (outside the language model), 160 words, 4 % local errors of the scribe (pointer one place off, copy error); every function on / off / shuffled text; layer 3 against an enumeration of all paths (tests/vm2/test_sections.py)."
-skript = "scripts/vm2/run0.py"
-skripty = ["scripts/vm2/vm2.c", "scripts/vm2/core.py", "scripts/vm2/segments.py", "scripts/vm2/lattices.py", "scripts/vm2/program0.py", "scripts/vm2/check.py", "scripts/vm2/run0.py", "scripts/vm2/gate.py"]
+name = "vm2_l34"
+date = 2026-11-02
+family = ""
+what = "VM2, layers 3 and 4: segments, envelope as input, profile wheel, best path across a segment and sum over paths; Program 0 with switches; plants of every function; Program 0 over f66r and f58r; sample of the gate of layer 2"
+question = "Does VM2 return a plant encrypted by every new function, and not without it? Does layer 2 with the switches off still give 0 differences against the old VM? Does Program 0 read the manuscript under the drawing?"
+measure = "Share of plant letters returned by the reading (latin17.letters_back); score = sum of the best paths of segments per word (log2); sum over paths against the null. Gate: tables, writing, reading back identical with the old VM."
+null = "Words shuffled within segments, the same code (plant and manuscript)."
+control = "Plants: Latin of the plant (outside the language model), 160 words, 4 % local errors of the scribe (pointer one place off, copy error); every function on / off / shuffled text; layer 3 against an enumeration of all paths (tests/vm2/test_sections.py)."
+script = "scripts/vm2/run0.py"
+scripts = ["scripts/vm2/vm2.c", "scripts/vm2/core.py", "scripts/vm2/segments.py", "scripts/vm2/lattices.py", "scripts/vm2/program0.py", "scripts/vm2/check.py", "scripts/vm2/run0.py", "scripts/vm2/gate.py"]
 commit = "b7c678f8"
-verdikt = "holds"
-vysledek = "holds for the machine: every function of layers 3 and 4 returns its plant (0.61 to 0.82 letters) and markedly worse without it (0.00 to 0.50), a shuffled text has a lower score; sample of the gate of layer 2 0 differences. Program 0 does not read the manuscript under the drawing (gain against the null -0.02 bits per word; a search of 170 settings gives at the top only a property of the view r4 page 1, not a key)."
-fakta = []
-soubory = ["program0_run.txt", "program0_trace.jsonl", "program0_search_run.txt", "gate_sample_run.txt", "gate_sample_decode_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent vm2_l34, 2 Nov 2026)"
+verdict = "holds"
+result = "holds for the machine: every function of layers 3 and 4 returns its plant (0.61 to 0.82 letters) and markedly worse without it (0.00 to 0.50), a shuffled text has a lower score; sample of the gate of layer 2 0 differences. Program 0 does not read the manuscript under the drawing (gain against the null -0.02 bits per word; a search of 170 settings gives at the top only a property of the view r4 page 1, not a key)."
+facts = []
+files = ["program0_run.txt", "program0_trace.jsonl", "program0_search_run.txt", "gate_sample_run.txt", "gate_sample_decode_run.txt"]
+data_in_git = true
+filled = "by hand (agent vm2_l34, 2 Nov 2026)"
 ```
 
 **What.** Layers 3 and 4 of VM2 (`scripts/vm2/README.md`, sections Layer 3, Layer 4, Check, Program 0 on the manuscript). Text source: his reading through `box.sources` (f66r from the paper `papir_prepis.txt`, f58r `remotefox/cteni/f58r.txt`); paragraphs of `box.sources` = his empty lines (verified on f49v, f58r, f85r1, f85r2, f66r for paragraph text).

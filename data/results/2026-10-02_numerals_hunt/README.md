@@ -1,25 +1,25 @@
 # 2026-10-02 numerals_hunt
 
 ```toml
-jmeno = "numerals_hunt"
-datum = 2026-10-02
+name = "numerals_hunt"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Hunt for numbers in the Voynich manuscript, four ways."
-otazka = "Hunt for numbers in the Voynich manuscript, four ways. (RemoteFox, 2 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/numerals_hunt.py"
-skripty = ["scripts/archive/analysis/numerals_hunt.py"]
+family = ""
+what = "Hunt for numbers in the Voynich manuscript, four ways."
+question = "Hunt for numbers in the Voynich manuscript, four ways. (RemoteFox, 2 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/numerals_hunt.py"
+scripts = ["scripts/archive/analysis/numerals_hunt.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["numerals_hunt.tsv"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["numerals_hunt.tsv"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Hunt for numbers in the Voynich manuscript, four ways.

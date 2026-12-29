@@ -1,22 +1,22 @@
 # Drawn columns on the margin against the margin of the prose (task 18, point 2): another alphabet; the order cannot be judged from them
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_margin_columns"
-rodina = "astrolab_lab"
-co = "A column written sign by sign downward and read the same way (read(write(x)) == x), applied to the drawn left-margin columns of f66r, f49v, f76r and f75v; the plant writes every next sign from the signs that stand under the sign above in the prose."
-otazka = "Are the drawn columns of single signs on the left margin the line starts of the prose pulled out, so that they use the signs the prose lines start with and keep the same order down?"
-mira = "Signs: how many signs of the column belong to the nine frequent line starts of the prose and how many are q; order: the sum 'over minus under' from the table of the prose over neighbouring signs of the column that both belong to the frequent starts."
-nula = "10,000 samples of line starts of the same length (B and A) for the signs; 2000 shuffles of the column for the order."
-kontrola = "Plant: 300 columns of the same length written directly from the table of the prose; the test recognizes it in only 29-36 % of cases (f76r, f75v 6-11 %), so a null on the order is not reported as a refutation."
-skript = "data/results/2026-12-25_lab_margin_columns/machine.py"
-verdikt = "partly"
-vysledek = "The columns of f66r (20 of 34 signs among the frequent starts, none in 10,000 samples; q 0 of 34, 39 samples with so few) and f49v (10 of 26) use another alphabet than the prose line starts, but the order has only 13 usable pairs and cannot be judged."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_margin_columns/machine.py"]
-soubory = ["data/results/2026-12-25_lab_margin_columns/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_margin_columns"
+family = "astrolab_lab"
+what = "A column written sign by sign downward and read the same way (read(write(x)) == x), applied to the drawn left-margin columns of f66r, f49v, f76r and f75v; the plant writes every next sign from the signs that stand under the sign above in the prose."
+question = "Are the drawn columns of single signs on the left margin the line starts of the prose pulled out, so that they use the signs the prose lines start with and keep the same order down?"
+measure = "Signs: how many signs of the column belong to the nine frequent line starts of the prose and how many are q; order: the sum 'over minus under' from the table of the prose over neighbouring signs of the column that both belong to the frequent starts."
+null = "10,000 samples of line starts of the same length (B and A) for the signs; 2000 shuffles of the column for the order."
+control = "Plant: 300 columns of the same length written directly from the table of the prose; the test recognizes it in only 29-36 % of cases (f76r, f75v 6-11 %), so a null on the order is not reported as a refutation."
+script = "data/results/2026-12-25_lab_margin_columns/machine.py"
+verdict = "partly"
+result = "The columns of f66r (20 of 34 signs among the frequent starts, none in 10,000 samples; q 0 of 34, 39 samples with so few) and f49v (10 of 26) use another alphabet than the prose line starts, but the order has only 13 usable pairs and cannot be judged."
+facts = []
+scripts = ["data/results/2026-12-25_lab_margin_columns/machine.py"]
+files = ["data/results/2026-12-25_lab_margin_columns/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_margin_columns), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

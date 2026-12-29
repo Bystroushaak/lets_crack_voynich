@@ -1,23 +1,23 @@
 # I507. Can an added reading of one outer item explain ir? (exploratory, post hoc after I506)
 
 ```toml
-jmeno = "outer"
-datum = 2026-12-14
-rodina = "astra"
-co = "Allow the tail or the full outer item daiir and move that option around the wheel"
-otazka = "Does the recorded position predict the ir cases better than other positions?"
-mira = "Dictionary ceiling and connected coverage on 161 stretches, ranks of the recorded position, results on the remaining panel."
-nula = "Place just the additional reading at each of 68 positions and repeat on the paired group shuffles."
-kontrola = "Recheck the drawn position with the earlier Python path solver across all 2,460 original stretches."
-skript = "data/results/2026-12-14_outer/read_tail.py"
-skripty = ["data/results/2026-12-14_outer/read_tail.py", "data/results/2026-12-14_outer/verify_outer.py"]
+name = "outer"
+date = 2026-12-14
+family = "astra"
+what = "Allow the tail or the full outer item daiir and move that option around the wheel"
+question = "Does the recorded position predict the ir cases better than other positions?"
+measure = "Dictionary ceiling and connected coverage on 161 stretches, ranks of the recorded position, results on the remaining panel."
+null = "Place just the additional reading at each of 68 positions and repeat on the paired group shuffles."
+control = "Recheck the drawn position with the earlier Python path solver across all 2,460 original stretches."
+script = "data/results/2026-12-14_outer/read_tail.py"
+scripts = ["data/results/2026-12-14_outer/read_tail.py", "data/results/2026-12-14_outer/verify_outer.py"]
 commit = "b54ff600"
-verdikt = "no"
-vysledek = "At the drawn position the literal tail restores 21 stretches at either offset pair and ranks 50th and 56th. Variable i restores 137 and 146 but the shuffled counts are 139 and 148."
-fakta = ["I507"]
-soubory = ["examples.tsv", "outer_run.txt", "positions.tsv", "verify_outer_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "At the drawn position the literal tail restores 21 stretches at either offset pair and ranks 50th and 56th. Variable i restores 137 and 146 but the shuffled counts are 139 and 148."
+facts = ["I507"]
+files = ["examples.tsv", "outer_run.txt", "positions.tsv", "verify_outer_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **The recorded position has no advantage in this test.** On the [annotated f57v image](../../f57v_ruler.png), look along the lower right outer arc between `y` and `otey`. The [project glyph table](../../../scripts/box/sources/data/f57v_glyph_angles.tsv#L82-L86) records ring 1 item 24 as `daiir`. The project UNIT cut gives `d | aiir` at spoke 29, counting from zero. The [I506 reader](../2026-12-14_intersection/README.md) takes the head `d`. I left that reading available throughout. The added option is a hypothesis about use of the item. The transcription stays unchanged.

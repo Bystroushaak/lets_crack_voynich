@@ -1,22 +1,22 @@
 # M39: Paragraph key in `w0` (`p/f`), lexical distinctness of the `FIRST` line and the cause of `P31`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m39_para_header_key"
-rodina = "astrolab_lab"
-co = "Paragraph-header key machine (w0 carries a p/t key for the paragraph body) tested on Currier B, together with the lexical separation of the first paragraph line and the root cause of P31."
-otazka = "Does the initial character of a paragraph (p/f vs the rest) act as a key switching the vocabulary of the body, is the FIRST line lexically separate from the body, and what causes P31?"
-mira = "Blind ODD -> EVEN gain of header_key -> BODY ME_col, within-folio shuffle of p/f-opened vs other paragraphs on five body features, FIRST vs BODY ME_col match rate, and q- on w0 stratified by -m at the end of the previous line."
-nula = "Within-folio shuffle of p/f-opened vs other paragraphs, 200 times."
-kontrola = "Calibration on PLANT_PARA_KEY passed: blind gain +527.6 mbit/word and within-folio shuffle 0/200 on all 5 body features, with 100 % round-trip on 100/100 paragraphs."
-skript = "data/results/2026-12-24_lab_m39_para_header_key/machine.py"
-verdikt = "partly"
-vysledek = "The p/f key is refuted (blind gain -253.7 / -255.0 mbit, body features p = 67 to 172/200), while the FIRST line is confirmed as a separate lexical layer (FIRST <-> BODY 2.80 % ZL / 3.03 % IT against 4.66 % / 4.77 % within the body)."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-24_lab_m39_para_header_key/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m39_para_header_key/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m39_para_header_key"
+family = "astrolab_lab"
+what = "Paragraph-header key machine (w0 carries a p/t key for the paragraph body) tested on Currier B, together with the lexical separation of the first paragraph line and the root cause of P31."
+question = "Does the initial character of a paragraph (p/f vs the rest) act as a key switching the vocabulary of the body, is the FIRST line lexically separate from the body, and what causes P31?"
+measure = "Blind ODD -> EVEN gain of header_key -> BODY ME_col, within-folio shuffle of p/f-opened vs other paragraphs on five body features, FIRST vs BODY ME_col match rate, and q- on w0 stratified by -m at the end of the previous line."
+null = "Within-folio shuffle of p/f-opened vs other paragraphs, 200 times."
+control = "Calibration on PLANT_PARA_KEY passed: blind gain +527.6 mbit/word and within-folio shuffle 0/200 on all 5 body features, with 100 % round-trip on 100/100 paragraphs."
+script = "data/results/2026-12-24_lab_m39_para_header_key/machine.py"
+verdict = "partly"
+result = "The p/f key is refuted (blind gain -253.7 / -255.0 mbit, body features p = 67 to 172/200), while the FIRST line is confirmed as a separate lexical layer (FIRST <-> BODY 2.80 % ZL / 3.03 % IT against 4.66 % / 4.77 % within the body)."
+facts = ["I682"]
+scripts = ["data/results/2026-12-24_lab_m39_para_header_key/machine.py"]
+files = ["data/results/2026-12-24_lab_m39_para_header_key/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m39_para_header_key, lab code M39), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

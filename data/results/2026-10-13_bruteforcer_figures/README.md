@@ -1,25 +1,25 @@
 # 2026-10-13 bruteforcer_figures
 
 ```toml
-jmeno = "bruteforcer_figures"
-datum = 2026-10-13
+name = "bruteforcer_figures"
+date = 2026-10-13
 datum_zdroj = "git: commit 33380b83, which added the oldest file"
-rodina = ""
-co = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
-otazka = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/bruteforcer_figures.py"
-skripty = ["scripts/archive/bruteforcer_figures.py"]
+family = ""
+what = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
+question = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/bruteforcer_figures.py"
+scripts = ["scripts/archive/bruteforcer_figures.py"]
 commit = "33380b83"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["bruteforcer_figures_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["bruteforcer_figures_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data.

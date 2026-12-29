@@ -1,25 +1,25 @@
 # 2026-10-02 nospace_read
 
 ```toml
-jmeno = "nospace_read"
-datum = 2026-10-02
+name = "nospace_read"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "The same without spaces, in case the spaces of the manuscript are not word spaces: letter trigram model of the language without spaces, sign stream without spaces, solver with several signs per lette…"
-otazka = "The same without spaces, in case the spaces of the manuscript are not word spaces: letter trigram model of the language without spaces, sign stream without spaces, solver with several signs per letter. For six languages: a check that the language's own text without spaces is recovered, then Voynich B and the content-free recipe solved, and three files for blind reading (2,400 letters each, cut every 80). Key: nospace_read_key.txt."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/read_samples_nospace.py"
-skripty = ["scripts/archive/read_samples_nospace.py"]
+family = ""
+what = "The same without spaces, in case the spaces of the manuscript are not word spaces: letter trigram model of the language without spaces, sign stream without spaces, solver with several signs per lette…"
+question = "The same without spaces, in case the spaces of the manuscript are not word spaces: letter trigram model of the language without spaces, sign stream without spaces, solver with several signs per letter. For six languages: a check that the language's own text without spaces is recovered, then Voynich B and the content-free recipe solved, and three files for blind reading (2,400 letters each, cut every 80). Key: nospace_read_key.txt."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/read_samples_nospace.py"
+scripts = ["scripts/archive/read_samples_nospace.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["nospace_read_key.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["nospace_read_key.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The same without spaces, in case the spaces of the manuscript are not word spaces: letter trigram model of the language without spaces, sign stream without spaces, solver with several signs per lette…

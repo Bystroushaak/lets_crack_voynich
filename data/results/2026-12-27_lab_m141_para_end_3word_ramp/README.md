@@ -1,22 +1,22 @@
 # M141: Geometric and 9-feature analysis of the 3-word end of a paragraph (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m141_para_end_3word_ramp"
-rodina = "astrolab_lab"
-co = "A geometric check and a 9-feature profile of the last words of a paragraph in Currier B, cleanly on long last lines (LAST_LN_COL2+, without w0 and without the line break)."
-otazka = "Is the end of a paragraph in B an abrupt cut of the stream, or a cadence over several words that is not an artifact of short last lines or of w0?"
-mira = "Per position -5..-1 from the end of the paragraph: q%, ol/al%, core%, ch/sh%, -m%, word length with z against the null."
-nula = "100x (folio, prev_end4, prev_bench) interior null; for the profile 100x folio+seam null."
-kontrola = "100 % RT calibration PLANT_LAST1_ONLY vs PLANT_RAMP_3W: PLANT_LAST1_ONLY gives z = -7.83 on -1 and a clean zero on -2/-3/-4 (-0.55 / -0.61 / -0.25); PLANT_RAMP_3W passes on -1/-2/-3 (-7.85 / -4.09 / -3.69, 0/100)."
-skript = "data/results/2026-12-27_lab_m141_para_end_3word_ramp/machine.py"
-verdikt = "holds"
-vysledek = "The end of a paragraph in B is a two-stage 4-word cadence (cleanly inside long last lines col >= 2, ZL = IT, across STARS and BALNEO): q falls from -4 (-4: 15.6/16.8 %, -3: 16.1/15.1 %, -2: 13.2/13.8 %, -1: 6.6/6.2 %, z -8.1/-8.1, 0/100), at -1 the ending -m jumps (+24/+25), ch/sh 45 % (+3.6/+2.9), ol/al 17-18 % (+6) and the word lengthens to 5.5 signs (+6.1/+3.6)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m141_para_end_3word_ramp/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m141_para_end_3word_ramp/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m141_para_end_3word_ramp"
+family = "astrolab_lab"
+what = "A geometric check and a 9-feature profile of the last words of a paragraph in Currier B, cleanly on long last lines (LAST_LN_COL2+, without w0 and without the line break)."
+question = "Is the end of a paragraph in B an abrupt cut of the stream, or a cadence over several words that is not an artifact of short last lines or of w0?"
+measure = "Per position -5..-1 from the end of the paragraph: q%, ol/al%, core%, ch/sh%, -m%, word length with z against the null."
+null = "100x (folio, prev_end4, prev_bench) interior null; for the profile 100x folio+seam null."
+control = "100 % RT calibration PLANT_LAST1_ONLY vs PLANT_RAMP_3W: PLANT_LAST1_ONLY gives z = -7.83 on -1 and a clean zero on -2/-3/-4 (-0.55 / -0.61 / -0.25); PLANT_RAMP_3W passes on -1/-2/-3 (-7.85 / -4.09 / -3.69, 0/100)."
+script = "data/results/2026-12-27_lab_m141_para_end_3word_ramp/machine.py"
+verdict = "holds"
+result = "The end of a paragraph in B is a two-stage 4-word cadence (cleanly inside long last lines col >= 2, ZL = IT, across STARS and BALNEO): q falls from -4 (-4: 15.6/16.8 %, -3: 16.1/15.1 %, -2: 13.2/13.8 %, -1: 6.6/6.2 %, z -8.1/-8.1, 0/100), at -1 the ending -m jumps (+24/+25), ch/sh 45 % (+3.6/+2.9), ol/al 17-18 % (+6) and the word lengthens to 5.5 signs (+6.1/+3.6)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m141_para_end_3word_ramp/machine.py"]
+files = ["data/results/2026-12-27_lab_m141_para_end_3word_ramp/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m141_para_end_3word_ramp), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

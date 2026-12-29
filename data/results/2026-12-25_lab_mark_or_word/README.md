@@ -1,22 +1,22 @@
 # What steps down the margin: an extra mark, or the word under it? Neither alone; the direction belongs only to what is visible
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_mark_or_word"
-rodina = "astrolab_lab"
-co = "Two machines, MarkSteps (the mark goes by the mark of the line above, the base is free) and WordSteps (the first sign of the base steps, the mark is added by the rule E14), writing a line start as mark + base and reading it by the same cut (mark + base == word on 2248/2248 starts with a mark)."
-otazka = "Which layer of the first sign of a line steps down the page: the mark (d, y, s, o... or none) or the first sign of the base of the word?"
-mira = "Distance of the table 'who is under whom' from the table read the same way up and down, as z against the nulls, for the visible sign, the mark, the base and the kind (both together), plus the direction of the visible sign against texts with marks dealt among lines with the same base and with bases dealt among lines with the same mark."
-nula = "Starts dealt with the order of the line kept both from the top and from the bottom of the paragraph (300 deals)."
-kontrola = "Plants of strength 0.15 in 12 texts: each machine planted in a text without order is seen in its own layer at z +7 to +12 (MarkSteps in the marks +12.4 in 12/12, WordSteps in the bases +10.7 in 12/12)."
-skript = "data/results/2026-12-25_lab_mark_or_word/machine.py"
-verdikt = "partly"
-vysledek = "Neither machine holds (marks alone z +0.5 in B and A, bases alone +1.4 / +1.1), and the direction is only in the visible first sign (B z +4.4, A +5.3) and disappears when either layer is dealt separately (B +4.0 and +5.0, A +3.6 and +5.1)."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_mark_or_word/machine.py"]
-soubory = ["data/results/2026-12-25_lab_mark_or_word/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_mark_or_word"
+family = "astrolab_lab"
+what = "Two machines, MarkSteps (the mark goes by the mark of the line above, the base is free) and WordSteps (the first sign of the base steps, the mark is added by the rule E14), writing a line start as mark + base and reading it by the same cut (mark + base == word on 2248/2248 starts with a mark)."
+question = "Which layer of the first sign of a line steps down the page: the mark (d, y, s, o... or none) or the first sign of the base of the word?"
+measure = "Distance of the table 'who is under whom' from the table read the same way up and down, as z against the nulls, for the visible sign, the mark, the base and the kind (both together), plus the direction of the visible sign against texts with marks dealt among lines with the same base and with bases dealt among lines with the same mark."
+null = "Starts dealt with the order of the line kept both from the top and from the bottom of the paragraph (300 deals)."
+control = "Plants of strength 0.15 in 12 texts: each machine planted in a text without order is seen in its own layer at z +7 to +12 (MarkSteps in the marks +12.4 in 12/12, WordSteps in the bases +10.7 in 12/12)."
+script = "data/results/2026-12-25_lab_mark_or_word/machine.py"
+verdict = "partly"
+result = "Neither machine holds (marks alone z +0.5 in B and A, bases alone +1.4 / +1.1), and the direction is only in the visible first sign (B z +4.4, A +5.3) and disappears when either layer is dealt separately (B +4.0 and +5.0, A +3.6 and +5.1)."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_mark_or_word/machine.py"]
+files = ["data/results/2026-12-25_lab_mark_or_word/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_mark_or_word), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

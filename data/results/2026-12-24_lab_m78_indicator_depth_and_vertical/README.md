@@ -1,22 +1,22 @@
 # M78 (F6b + vertical dissection E12): Rejewski's 'indicator depth' (variable line start from `w0`) and a 2×2 dissection of `dr = 1`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m78_indicator_depth_and_vertical"
-rodina = "astrolab_lab"
-co = "A 3-4 ring cipher (M78IndicatorDepthWheel, 100% RT over 20,606 decoded digrams in 100% real B words) that keeps the authentic B line starts w0 as a visible line indicator of the fast-ring start (s0, s1, s2), in five variants (IND_CLASS_GLOB, IND_CLASS_FOLIO, IND_CLASS_PARA, IND_CLASS_AUTO, IND_WORD_GLOB), plus a 2x2 dissection of the vertical dr = 1 signal into word column index i==j and physical x-position |dx|<=3."
-otazka = "Does a variable line-start key in w0 on 3-4 rings leave a Rejewski indicator-depth signal on Currier B, and is the vertical dr = 1 signal a word-column-index effect or a physical x-position (eye jump across the line) effect?"
-mira = "Part 1: K3, STEP4 and indicator-depth probes I1_GlbBG, I3_W0BG, I5_CndW2, I6_MI_W1, I6_FlBG12, I4_PrvW on col = 2..4 beyond the w0->w1 seam with a 40x within-folio permutation. Part 2: ALL_COL, BOTH, COL_ONLY, X_ONLY excess with an 80x within-paragraph shuffle."
-nula = "NULL_IND_GLOB and the live 0-PT baseline M66_0PT_CODEX (Part 1); the within-paragraph line shuffle (80x) and M66 (Part 2)."
-kontrola = "Part 1: IND_CLASS_GLOB (K3 = 6.11x, S4 = 4/9), IND_CLASS_FOLIO (K3 = 4.58x, S4 = 1/6) and IND_WORD_GLOB (K3 = 3.21x, S4 = 1/3) detected, but IND_CLASS_PARA and IND_CLASS_AUTO escaped (K3 = 0.67x / 1.47x), which the author calls an unevaluable slot. Part 2: PLANT_COL_INDEX and PLANT_PHYS_X orthogonal, M66 null everywhere."
-skript = "data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/machine.py"
-verdikt = "no"
-vysledek = "Currier B ZL / IT: K3 = 1.38x / 1.41x, STEP4 = 0/15, 0/13, I1_GlbBG = -0.0021 / -0.0010, I5_CndW2 = +0.055 / -0.083, I6_FlBG12 = -0.026 / -0.001 (null); X_ONLY (i!=j, |dx|<=3) = -0.042 / -0.049 pp (p = 50-56/80), no physical eye jump across the line."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m78_indicator_depth_and_vertical"
+family = "astrolab_lab"
+what = "A 3-4 ring cipher (M78IndicatorDepthWheel, 100% RT over 20,606 decoded digrams in 100% real B words) that keeps the authentic B line starts w0 as a visible line indicator of the fast-ring start (s0, s1, s2), in five variants (IND_CLASS_GLOB, IND_CLASS_FOLIO, IND_CLASS_PARA, IND_CLASS_AUTO, IND_WORD_GLOB), plus a 2x2 dissection of the vertical dr = 1 signal into word column index i==j and physical x-position |dx|<=3."
+question = "Does a variable line-start key in w0 on 3-4 rings leave a Rejewski indicator-depth signal on Currier B, and is the vertical dr = 1 signal a word-column-index effect or a physical x-position (eye jump across the line) effect?"
+measure = "Part 1: K3, STEP4 and indicator-depth probes I1_GlbBG, I3_W0BG, I5_CndW2, I6_MI_W1, I6_FlBG12, I4_PrvW on col = 2..4 beyond the w0->w1 seam with a 40x within-folio permutation. Part 2: ALL_COL, BOTH, COL_ONLY, X_ONLY excess with an 80x within-paragraph shuffle."
+null = "NULL_IND_GLOB and the live 0-PT baseline M66_0PT_CODEX (Part 1); the within-paragraph line shuffle (80x) and M66 (Part 2)."
+control = "Part 1: IND_CLASS_GLOB (K3 = 6.11x, S4 = 4/9), IND_CLASS_FOLIO (K3 = 4.58x, S4 = 1/6) and IND_WORD_GLOB (K3 = 3.21x, S4 = 1/3) detected, but IND_CLASS_PARA and IND_CLASS_AUTO escaped (K3 = 0.67x / 1.47x), which the author calls an unevaluable slot. Part 2: PLANT_COL_INDEX and PLANT_PHYS_X orthogonal, M66 null everywhere."
+script = "data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/machine.py"
+verdict = "no"
+result = "Currier B ZL / IT: K3 = 1.38x / 1.41x, STEP4 = 0/15, 0/13, I1_GlbBG = -0.0021 / -0.0010, I5_CndW2 = +0.055 / -0.083, I6_FlBG12 = -0.026 / -0.001 (null); X_ONLY (i!=j, |dx|<=3) = -0.042 / -0.049 pp (p = 50-56/80), no physical eye jump across the line."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/machine.py"]
+files = ["data/results/2026-12-24_lab_m78_indicator_depth_and_vertical/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m78_indicator_depth_and_vertical, lab code M78), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

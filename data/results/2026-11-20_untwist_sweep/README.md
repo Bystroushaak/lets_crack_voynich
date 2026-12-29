@@ -1,21 +1,21 @@
 # 2026-11-20 untwist_sweep
 
 ```toml
-jmeno = "untwist_sweep"
-datum = 2026-11-20
-co = "Every rule of the rotating wheel with a visible turn and every cut of a word without a rule, untwisted to places of the row without an assumption about the order of the alphabet and judged by a battery of tests (a family for the pool)"
-otazka = "The families reader_sweep, state_sweep and state_more judged a rule by the likelihood of a learned table with the alphabet on the row in order: a shuffled alphabet they did not see and they put out no text. Does Latin come out of the manuscript under some rule when the order of the alphabet is not assumed and the reading is judged by a battery?"
-mira = "Under a rule whose turn is visible in what is written (state_sweep, state_more, hidden 0) a symbol stands on one row of the table and the place of the row = the row of the symbol − the turn. The row of each symbol is searched (climbing from 20 starts, the measure a Latin bigram over the letters of the places + a channel of homophones; untwist.py). What stands at least 0.15 bit per symbol over the better of two nulls, and the first piece of each part always, goes through box.battery.decrypt.measure (tests A, C, d1, d2, E) and the read Latin text is saved."
-nula = "The words of each line in another order (the turn recomputed from the shuffled words), twice; in the battery the words of a line in another order (`words`, three nulls, six in the check of the candidates)."
-kontrola = "Every piece has its own Latin laid on the row in a secret random order and written by the same rule; only pieces where at least 0.9 of letters came back are judged. In every part the first piece goes with its planted Latin the whole way through the battery; a verification run on four machines gave the same numbers and text. tests/analysis/test_untwist.py, test_untwist_sweep.py"
-skript = "scripts/analysis/slovo/untwist_sweep.py"
+name = "untwist_sweep"
+date = 2026-11-20
+what = "Every rule of the rotating wheel with a visible turn and every cut of a word without a rule, untwisted to places of the row without an assumption about the order of the alphabet and judged by a battery of tests (a family for the pool)"
+question = "The families reader_sweep, state_sweep and state_more judged a rule by the likelihood of a learned table with the alphabet on the row in order: a shuffled alphabet they did not see and they put out no text. Does Latin come out of the manuscript under some rule when the order of the alphabet is not assumed and the reading is judged by a battery?"
+measure = "Under a rule whose turn is visible in what is written (state_sweep, state_more, hidden 0) a symbol stands on one row of the table and the place of the row = the row of the symbol − the turn. The row of each symbol is searched (climbing from 20 starts, the measure a Latin bigram over the letters of the places + a channel of homophones; untwist.py). What stands at least 0.15 bit per symbol over the better of two nulls, and the first piece of each part always, goes through box.battery.decrypt.measure (tests A, C, d1, d2, E) and the read Latin text is saved."
+null = "The words of each line in another order (the turn recomputed from the shuffled words), twice; in the battery the words of a line in another order (`words`, three nulls, six in the check of the candidates)."
+control = "Every piece has its own Latin laid on the row in a secret random order and written by the same rule; only pieces where at least 0.9 of letters came back are judged. In every part the first piece goes with its planted Latin the whole way through the battery; a verification run on four machines gave the same numbers and text. tests/analysis/test_untwist.py, test_untwist_sweep.py"
+script = "scripts/analysis/slovo/untwist_sweep.py"
 commit = "see git log"
-verdikt = "no: no rule with a visible turn gives Latin from the manuscript, not even when the order of the alphabet on the row is not assumed; for pieces that passed the battery at most 0.49 letters lie in words of the Latin dictionary (median 0.33), for planted Latin 0.56 to 0.74"
-vysledek = "33,652 pieces, planted Latin back for 21,466; 799 passed the battery, of them 313 judged: letters in words of the dictionary median 0.334, the most 0.487; the text over the better of the nulls the most +0.263 bit per symbol, median +0.003."
-fakta = ["I359"]
-soubory = ["untwist_sweep_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 20 Nov 2026)"
+verdict = "no: no rule with a visible turn gives Latin from the manuscript, not even when the order of the alphabet on the row is not assumed; for pieces that passed the battery at most 0.49 letters lie in words of the Latin dictionary (median 0.33), for planted Latin 0.56 to 0.74"
+result = "33,652 pieces, planted Latin back for 21,466; 799 passed the battery, of them 313 judged: letters in words of the dictionary median 0.334, the most 0.487; the text over the better of the nulls the most +0.263 bit per symbol, median +0.003."
+facts = ["I359"]
+files = ["untwist_sweep_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
+data_in_git = true
+filled = "by hand (write-up, 20 Nov 2026)"
 ```
 
 **Question.** RemoteFox 20 Nov 2026 (the wheel agent's chat): "well but that's what we have those gradient descent batteries of tests and other things that can shuffle the outputs back, no?"; "how the fuck do you tell that you have found something or not?"; "like what is the whole run of what the pool is solving now even for?"; "write this into the skill, like that it should be used every time we try to brute force something of yours. write to the controller to throw everything out of the pool and then coordinate with the controller and the other agent so that the things from yesterday and today go into the pool again with this".

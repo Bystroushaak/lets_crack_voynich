@@ -1,25 +1,25 @@
 # 2026-10-19 sito_lang_sh
 
 ```toml
-jmeno = "sito_lang_sh"
-datum = 2026-10-19
+name = "sito_lang_sh"
+date = 2026-10-19
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = "sito"
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "sito"
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["sito_lang_sh_jobs.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["sito_lang_sh_jobs.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

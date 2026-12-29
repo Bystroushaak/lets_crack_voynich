@@ -1,23 +1,23 @@
 # Does the motion reveal how many input words were written? (I602)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_join"
-rodina = "astra"
-co = "Hide one recoverable input space or give two final inputs the same motion."
-otazka = "Can a visible token distinguish a hidden boundary from an ending?"
-mira = "Exact input recovery, full lines, one-contact costs and agreement after each word."
-nula = "I601, reassigned halves and 199 within-line shuffles with or without fixed initials."
-kontrola = "Two transcriptions, shifted spaces, forced endings, Latin plants and independent forward replay."
-skript = "data/results/2026-12-18_pointer_join/joined.py"
-verdikt = "open"
-vysledek = "At f76r.56 identical hand settings follow six visible words from six or seven input words. The broad rule gives 40 unique ZL lines vs 38.54 expected with fixed initials. All twelve newly unique long lines contain a one-contact half."
-fakta = ["I602"]
+date = "2026-12-18"
+name = "pointer_join"
+family = "astra"
+what = "Hide one recoverable input space or give two final inputs the same motion."
+question = "Can a visible token distinguish a hidden boundary from an ending?"
+measure = "Exact input recovery, full lines, one-contact costs and agreement after each word."
+null = "I601, reassigned halves and 199 within-line shuffles with or without fixed initials."
+control = "Two transcriptions, shifted spaces, forced endings, Latin plants and independent forward replay."
+script = "data/results/2026-12-18_pointer_join/joined.py"
+verdict = "open"
+result = "At f76r.56 identical hand settings follow six visible words from six or seven input words. The broad rule gives 40 unique ZL lines vs 38.54 expected with fixed initials. All twelve newly unique long lines contain a one-contact half."
+facts = ["I602"]
 commit = "2af35708"
-skripty = ["data/results/2026-12-18_pointer_join/compare_cuts.py", "data/results/2026-12-18_pointer_join/dual.py", "data/results/2026-12-18_pointer_join/join_score.py", "data/results/2026-12-18_pointer_join/joined.py", "data/results/2026-12-18_pointer_join/stress.py", "data/results/2026-12-18_pointer_join/tail_score.py", "data/results/2026-12-18_pointer_join/tails.py", "data/results/2026-12-18_pointer_join/verify_joins.py"]
-soubory = ["counts.tsv", "dual.tsv", "dual_lines.tsv", "ending_plan.md", "examples.tsv", "lines.tsv", "matched.tsv", "plan.md", "plant.tsv", "plant_length.txt", "second.tsv", "shared_cuts.tsv", "stress.tsv", "stress_examples.tsv", "stress_lines.tsv", "stress_plan.md", "tail_controls.tsv", "tail_examples.tsv", "tail_lines.tsv", "tail_plant.tsv", "tails.tsv"]
-data_v_gitu = true
-vyplneno = "19 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_join/compare_cuts.py", "data/results/2026-12-18_pointer_join/dual.py", "data/results/2026-12-18_pointer_join/join_score.py", "data/results/2026-12-18_pointer_join/joined.py", "data/results/2026-12-18_pointer_join/stress.py", "data/results/2026-12-18_pointer_join/tail_score.py", "data/results/2026-12-18_pointer_join/tails.py", "data/results/2026-12-18_pointer_join/verify_joins.py"]
+files = ["counts.tsv", "dual.tsv", "dual_lines.tsv", "ending_plan.md", "examples.tsv", "lines.tsv", "matched.tsv", "plan.md", "plant.tsv", "plant_length.txt", "second.tsv", "shared_cuts.tsv", "stress.tsv", "stress_examples.tsv", "stress_lines.tsv", "stress_plan.md", "tail_controls.tsv", "tail_examples.tsv", "tail_lines.tsv", "tail_plant.tsv", "tails.tsv"]
+data_in_git = true
+filled = "19 Dec 2026"
 ```
 
 [I601 writer](../2026-12-18_pointer_first_read/README.md) · [Initial plan](plan.md) · [Short words](stress_plan.md) · [Ending trial](ending_plan.md)

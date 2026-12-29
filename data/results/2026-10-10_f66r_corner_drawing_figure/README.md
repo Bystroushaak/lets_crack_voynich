@@ -1,25 +1,25 @@
 # 2026-10-10 f66r_corner_drawing_figure
 
 ```toml
-jmeno = "f66r_corner_drawing_figure"
-datum = 2026-10-10
+name = "f66r_corner_drawing_figure"
+date = 2026-10-10
 datum_zdroj = "git: commit 0f7216c5, which added the oldest file"
-rodina = ""
-co = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefo…"
-otazka = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18; RemoteFox, 10 Oct 2026: the picture speaks for a missing wheel, it is a lying man with two wheels and a pot beside him)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f66r_corner_drawing_figure.py"
-skripty = ["scripts/figures/f66r_corner_drawing_figure.py"]
+family = ""
+what = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefo…"
+question = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18; RemoteFox, 10 Oct 2026: the picture speaks for a missing wheel, it is a lying man with two wheels and a pot beside him)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f66r_corner_drawing_figure.py"
+scripts = ["scripts/figures/f66r_corner_drawing_figure.py"]
 commit = "0f7216c5"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_corner_drawing_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_corner_drawing_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter "The wheel is a deciphering aid" of remotefo…
