@@ -4,6 +4,9 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FACTS.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 29 Dec 2026
+
+- 13:51 · **I692 ⚠: after `o`, `r` against `s` is not a free variant; it goes with the sign before `o` (0.040 bit, z +9 against feet dealt inside the page) and not with the sign after it.** 17 measurement folders from PR #20 (ArcticWinterSturm, a swarm of agents on deepseek-v4-flash): an independent red team of I679 to I686 (most hold; the definitions of I679, I680, I682, I683, I685 and I686 are now written out), a multiplicity audit of the lab runs, and negatives for a step of 13 along the row and a seam turn. → `docs/fakta/fakta.toml`, `data/results/2026-12-27_*`
 ## 28 Dec 2026
 
 - 11:34 · **The numbers of the reading pages that depend on the reading of signs are recounted in the reading of today.** Most conclusions hold (a sign still carries less than in any text but classical Chinese: B 2.24, A 2.57 bits); two changed: herbal A and B differ again in word length (3.34 to 3.43 against 3.65 to 3.69 units), and the start after a drawing is threefold again as in EVA, since `sh` is no longer read as `s`. The old reading reproduced 295 of 295 numbers. → `data/results/2026-12-28_reading_recount/README.md`, I169 to I171

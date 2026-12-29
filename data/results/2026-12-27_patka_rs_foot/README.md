@@ -12,7 +12,7 @@ kontrola = "Pre-registered v1 gate: four positive plants (foot set by alternatin
 skript = "data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"
 verdikt = "partly"
 vysledek = "v1 is void (control gate design flaw: a hand plant also raises MI(page) because page is nested in hand; eps=0.50 is a zero-effect level). In the exploratory v2 gate repair the foot after o is strongly predicted by the unit before o (z=+18.8), hand (z=+15.1) and page (z=+14.1), not by the unit after the foot (z=+1.4), with total S=0.206 bits vs null 0.081+-0.006 (z=+20.4, p=0.0005); the same pattern holds on ZL (z=+20.5) and IT (z=+22.1); under RS_HOOK all 2701 feet become ambiguous r/s."
-fakta = []
+fakta = ["I692"]
 skripty = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"]
 soubory = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot_run.txt", "data/results/2026-12-27_patka_rs_foot/patka_rs_foot_results.json"]
 data_v_gitu = true

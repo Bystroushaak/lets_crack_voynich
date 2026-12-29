@@ -12,7 +12,7 @@ kontrola = "Five planted-foot controls (eps=0.10; all z>=3 and MI(planted)>=0.5*
 skript = "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"
 verdikt = "holds"
 vysledek = "Replicated: N=2701 (r=2371, s=330), observed MI matches the original to 4 decimals on every channel (hand 0.0082, page 0.1285, before 0.0428, after 0.0088, next_start 0.0173, total S 0.2057 bits); total z=+20.29 (p=0.0005) vs null 0.0807+-0.0062; G tests agree (hand p=2.3e-7, page p=8.4e-28, before p=3.8e-20, after p=0.10, next_start p=0.0022); split-half passes (hand 1 S4 z=+11.00, hands 2+3 S4 z=+17.00)."
-fakta = []
+fakta = ["I692"]
 skripty = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"]
 soubory = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_run.txt", "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl_results.json"]
 data_v_gitu = true
