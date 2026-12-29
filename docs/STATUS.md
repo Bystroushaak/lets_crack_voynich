@@ -13,7 +13,7 @@ We take one odd place in the text and ask what the hand on the wheel had to do t
 ## What the text forces (December)
 
 - **The places where writing stops leave traces.** At the end of a line, before a drawing in a line and at the end of a paragraph, the text changes in three ways against words of the same length inside lines. Words with a run of `e` are about half as frequent (I685), a gallows or a bench is rarer (I686), and `q` thins out towards the end of a paragraph (I687). Across a drawing the word before it takes the line-end endings `-ry` / `-ly`, but not `-m` (I679).
-- **A line carries a state.** Inside a line of B the share of `t` against `k` grows with the number of gallows words already written (I680). The first sign of a line changes one way down a paragraph (I682). In A the extra first sign of a line goes with the line above (I684).
+- **A line carries a state.** Inside a line the share of `t` against `k` grows along the line, in B and in A (I680). The first sign of a line changes one way down a paragraph (I682). In A the extra first sign of a line goes with the line above (I684).
 - **A gallows inside or before a bench follows one state of the hand** in B (`ckh` / `cth` against `kch` / `tch`; I690). This is the first forced operation of the table with a place on a clean page.
 - **Sheets.** The pages of one sheet are more alike than section and hand explain (I681, weak).
 
