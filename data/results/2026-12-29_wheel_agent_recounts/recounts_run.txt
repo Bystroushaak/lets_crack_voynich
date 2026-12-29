@@ -1,0 +1,439 @@
+
+######## seam: I679: share of words in q- after a word in -y minus after another ending, inside lines and across a drawing.
+remotefox B
+   inside, lines that hold a drawing: +0.222 (after -y 167/624, after another ending 30/659)
+   across a drawing: +0.026 (after -y 10/118, after another ending 6/102)
+   inside, all lines: +0.248 (after -y 2990/9247, after another ending 837/11131)
+remotefox A
+   inside, lines that hold a drawing: +0.061 (after -y 97/761, after another ending 115/1733)
+   across a drawing: +0.006 (after -y 4/214, after another ending 4/306)
+   inside, all lines: +0.084 (after -y 442/2835, after another ending 451/6305)
+it B
+   inside, lines that hold a drawing: +0.210 (after -y 154/587, after another ending 33/625)
+   across a drawing: +0.021 (after -y 11/117, after another ending 7/96)
+   inside, all lines: +0.248 (after -y 2990/9203, after another ending 838/10915)
+it A
+   inside, lines that hold a drawing: +0.062 (after -y 109/828, after another ending 134/1917)
+   across a drawing: -0.001 (after -y 4/222, after another ending 6/323)
+   inside, all lines: +0.083 (after -y 440/2802, after another ending 455/6177)
+
+######## drawing_endings: I679: endings -ry / -ly and -m of the word before a drawing, of the last word of a line and inside lines.
+remotefox B, lines of 3 or more words
+   last word of a line (1976): -ry / -ly 8.4 %, -m 20.3 %
+   word before a drawing (220): -ry / -ly 8.6 %, -m 2.3 %
+   inside (17719): -ry / -ly 0.6 %, -m 0.5 %
+   last word of a paragraph (473): -ry / -ly 6.6 %, -m 8.9 %
+remotefox A, lines of 3 or more words
+   last word of a line (1316): -ry / -ly 4.5 %, -m 11.5 %
+   word before a drawing (519): -ry / -ly 3.7 %, -m 2.5 %
+   inside (7242): -ry / -ly 1.6 %, -m 1.8 %
+   last word of a paragraph (199): -ry / -ly 5.5 %, -m 11.1 %
+it B, lines of 3 or more words
+   last word of a line (1953): -ry / -ly 8.9 %, -m 21.6 %
+   word before a drawing (213): -ry / -ly 9.4 %, -m 2.8 %
+   inside (17479): -ry / -ly 0.7 %, -m 0.6 %
+   last word of a paragraph (484): -ry / -ly 6.6 %, -m 9.3 %
+it A, lines of 3 or more words
+   last word of a line (1298): -ry / -ly 4.7 %, -m 12.2 %
+   word before a drawing (544): -ry / -ly 3.7 %, -m 2.4 %
+   inside (7050): -ry / -ly 1.7 %, -m 1.9 %
+   last word of a paragraph (217): -ry / -ly 5.5 %, -m 12.4 %
+
+######## clock: I680: slope of the share of t (and of ee) per earlier word with a gallows in the line, against a word chain.
+remotefox B, 2409 lines of 4 or more words; points per earlier word with a gallows / per other earlier word
+   share of t among k and t: +2.80 / +0.79; chain by the whole word before +1.14 +- 0.51, z +3.3, 0 of 40 chains as extreme
+   the same, counting only words two or more back: +1.89 / +2.33; chain by the whole word before -0.37 +- 0.52, z +4.3, 0 of 40 chains as extreme
+   share of words with ee among words with a gallows: -2.74 / +0.99; chain by the whole word before -1.63 +- 0.41, z -2.7, 0 of 40 chains as extreme
+it B, 2402 lines of 4 or more words; points per earlier word with a gallows / per other earlier word
+   share of t among k and t: +2.74 / +1.07; chain by the whole word before +1.06 +- 0.49, z +3.5, 0 of 40 chains as extreme
+   the same, counting only words two or more back: +1.98 / +2.41; chain by the whole word before -0.22 +- 0.55, z +4.0, 0 of 40 chains as extreme
+   share of words with ee among words with a gallows: -2.73 / +1.16; chain by the whole word before -1.46 +- 0.35, z -3.6, 0 of 40 chains as extreme
+
+######## line_starts: I682: first signs of lines one under another inside a paragraph: one-way pairs, two nulls, the second line.
+remotefox B: 1233 pairs; one-way statistic 80.8
+   dealt inside the paragraph: 30.0 +- 7.2, z +7.1, 0 of 300 reach it
+   dealt between paragraphs at the same line rank: 48.5 +- 7.4, z +4.4, 0 of 300 reach it
+   over : under, forward : back  y over d 67:45, d over q 80:44, q over ch 29:12, q over sh 30:13, o over q 47:28
+   table down the margin against table along the line over 36 pairs: r -0.37, as low in 48 of 5000 relabelings
+   second line of paragraphs with 4 or more lines starts with q 27 of 286; share of q among the starts from the second line on, summed over paragraphs 36.7; as few in 93 of 3000 draws
+remotefox A: 968 pairs; one-way statistic 79.7
+   dealt inside the paragraph: 27.3 +- 7.1, z +7.3, 0 of 300 reach it
+   dealt between paragraphs at the same line rank: 36.4 +- 7.0, z +6.2, 0 of 300 reach it
+   over : under, forward : back  y over d 44:28, d over q 41:24, q over ch 28:13, q over sh 20:17, o over q 79:46
+   table down the margin against table along the line over 36 pairs: r -0.15, as low in 910 of 5000 relabelings
+   second line of paragraphs with 4 or more lines starts with q 12 of 207; share of q among the starts from the second line on, summed over paragraphs 32.5; as few in 0 of 3000 draws
+it B: 1211 pairs; one-way statistic 84.9
+   dealt inside the paragraph: 29.8 +- 7.1, z +7.8, 0 of 300 reach it
+   dealt between paragraphs at the same line rank: 49.0 +- 8.0, z +4.5, 0 of 300 reach it
+   over : under, forward : back  y over d 65:43, d over q 81:45, q over ch 26:10, q over sh 31:13, o over q 50:26
+   table down the margin against table along the line over 36 pairs: r -0.40, as low in 35 of 5000 relabelings
+   second line of paragraphs with 4 or more lines starts with q 25 of 285; share of q among the starts from the second line on, summed over paragraphs 37.5; as few in 21 of 3000 draws
+it A: 949 pairs; one-way statistic 82.6
+   dealt inside the paragraph: 27.4 +- 6.8, z +8.2, 0 of 300 reach it
+   dealt between paragraphs at the same line rank: 36.1 +- 6.7, z +7.0, 0 of 300 reach it
+   over : under, forward : back  y over d 42:28, d over q 41:22, q over ch 29:13, q over sh 20:17, o over q 79:46
+   table down the margin against table along the line over 36 pairs: r -0.16, as low in 776 of 5000 relabelings
+   second line of paragraphs with 4 or more lines starts with q 12 of 207; share of q among the starts from the second line on, summed over paragraphs 33.5; as few in 0 of 3000 draws
+
+######## company: I683: pairs of rare whole words that meet again in paragraph bodies on other leaves, against rewiring inside pages.
+remotefox B: 480 paragraph bodies, 18230 words, 3483 different, 1176 rare; meet again 133453 against 129112 +- 1800, ratio 1.034, z +2.4, 1 of 120 rewirings reach it
+remotefox A: 234 paragraph bodies, 9321 words, 2581 different, 770 rare; meet again 15844 against 15639 +- 169, ratio 1.013, z +1.2, 14 of 120 rewirings reach it
+it B: 478 paragraph bodies, 17891 words, 3515 different, 1201 rare; meet again 112514 against 108897 +- 1725, ratio 1.033, z +2.1, 2 of 120 rewirings reach it
+it A: 239 paragraph bodies, 9098 words, 2541 different, 762 rare; meet again 13975 against 13704 +- 152, ratio 1.020, z +1.8, 3 of 120 rewirings reach it
+
+######## extra_sign: I684: an extra sign before the first word of a line when the word alone would start like the line above (ZL only).
+A: 1068 lines; base starts like the line above 92, with an extra sign 72, dealt among lines with the same base start 47.0 +- 4.0, z +6.3, 0 of 500
+A hand 1: 1002 lines; base starts like the line above 88, with an extra sign 70, dealt among lines with the same base start 45.1 +- 3.7, z +6.7, 0 of 500
+B: 1507 lines; base starts like the line above 90, with an extra sign 39, dealt among lines with the same base start 35.6 +- 3.2, z +1.1, 100 of 500
+B hand 2: 893 lines; base starts like the line above 42, with an extra sign 18, dealt among lines with the same base start 15.7 +- 2.0, z +1.1, 92 of 500
+B hand 3: 530 lines; base starts like the line above 45, with an extra sign 19, dealt among lines with the same base start 15.4 +- 2.4, z +1.5, 51 of 500
+
+######## stops: I685: words ending in a run of e at the three places where writing stops, against words of the same length.
+remotefox B, lines of 3 or more words: inside 17822 words, run of e 31.3 %, bare -dy 6.2 %, -am 0.5 %
+   before a drawing (220, 4.33 signs): run of e 10.9 against 22.2 +- 2.6, z -4.3; same page 11.4 against 23.7 +- 2.5, z -5.0; bare -dy 20.9 %, -am 2.3 %
+   end of a line (1976, 4.58 signs): run of e 11.0 against 24.8 +- 0.9, z -15.7; same page 11.0 against 25.3 +- 0.8, z -17.0; bare -dy 9.8 %, -am 17.2 %
+   end of a paragraph (473, 5.52 signs): run of e 23.9 against 34.6 +- 2.1, z -5.1; same page 23.8 against 33.3 +- 2.0, z -4.8; bare -dy 8.2 %, -am 7.4 %
+   first word of the next line: run of e 28.1 %
+   second word of the next line: run of e 36.3 %
+remotefox A, lines of 3 or more words: inside 7340 words, run of e 10.5 %, bare -dy 5.5 %, -am 1.0 %
+   before a drawing (521, 4.30 signs): run of e 3.8 against 8.4 +- 1.2, z -4.0; same page 4.0 against 8.5 +- 1.0, z -4.3; bare -dy 13.6 %, -am 1.5 %
+   end of a line (1316, 4.69 signs): run of e 2.5 against 9.6 +- 0.8, z -8.8; same page 2.5 against 9.5 +- 0.7, z -10.5; bare -dy 11.2 %, -am 7.4 %
+   end of a paragraph (199, 5.28 signs): run of e 8.5 against 11.8 +- 2.2, z -1.5; same page 8.8 against 10.2 +- 1.9, z -0.8; bare -dy 12.1 %, -am 5.5 %
+   first word of the next line: run of e 8.7 %
+   second word of the next line: run of e 10.8 %
+it B, lines of 3 or more words: inside 17505 words, run of e 31.7 %, bare -dy 6.3 %, -am 0.5 %
+   before a drawing (213, 4.23 signs): run of e 10.8 against 21.7 +- 2.6, z -4.2; same page 11.2 against 22.9 +- 2.5, z -4.8; bare -dy 21.6 %, -am 1.9 %
+   end of a line (1953, 4.50 signs): run of e 10.8 against 24.1 +- 0.8, z -15.7; same page 10.8 against 24.8 +- 0.9, z -15.6; bare -dy 9.7 %, -am 17.4 %
+   end of a paragraph (484, 5.47 signs): run of e 23.3 against 34.0 +- 2.0, z -5.2; same page 23.3 against 32.5 +- 2.1, z -4.5; bare -dy 9.3 %, -am 7.6 %
+   first word of the next line: run of e 29.0 %
+   second word of the next line: run of e 37.3 %
+it A, lines of 3 or more words: inside 7080 words, run of e 10.7 %, bare -dy 5.7 %, -am 1.0 %
+   before a drawing (555, 4.29 signs): run of e 4.5 against 8.4 +- 1.2, z -3.3; same page 4.8 against 9.2 +- 1.0, z -4.5; bare -dy 12.8 %, -am 1.3 %
+   end of a line (1299, 4.63 signs): run of e 2.4 against 9.4 +- 0.8, z -9.0; same page 2.5 against 9.0 +- 0.7, z -9.4; bare -dy 11.3 %, -am 7.0 %
+   end of a paragraph (217, 5.32 signs): run of e 7.8 against 11.7 +- 2.2, z -1.8; same page 8.1 against 10.4 +- 1.9, z -1.2; bare -dy 11.1 %, -am 6.5 %
+   first word of the next line: run of e 8.3 %
+   second word of the next line: run of e 10.8 %
+
+######## core_at_stops: I686: words with a gallows or a bench by place in the line, against words of the same length; q among them.
+remotefox B, lines of 4 or more words: inside 17786 words, with a core 77.2 %
+   before a drawing (220): with a core 56.4 against 61.4 +- 2.2, z -2.3; same page 56.9 against 63.5 +- 2.3, z -2.9
+      of the words with a core, q in front 17.6 against 16.8 +- 3.1, z +0.3; begins with a bench, all words 24.2 against 21.7 +- 2.5, z +1.0
+   last in the line (1966): with a core 54.5 against 67.2 +- 0.8, z -16.5; same page 54.3 against 66.3 +- 0.7, z -16.4
+      of the words with a core, q in front 20.1 against 21.7 +- 1.2, z -1.4; begins with a bench, all words 12.3 against 24.0 +- 0.9, z -13.3
+   last in the paragraph (447): with a core 74.9 against 84.5 +- 1.5, z -6.4; same page 74.4 against 83.6 +- 1.5, z -6.2
+      of the words with a core, q in front 6.7 against 22.4 +- 2.3, z -6.7; begins with a bench, all words 33.3 against 28.6 +- 2.2, z +2.2
+   after a drawing (220): with a core 76.4 against 76.3 +- 2.1, z +0.0; same page 77.1 against 77.7 +- 2.1, z -0.2
+      of the words with a core, q in front 10.0 against 19.0 +- 2.7, z -3.3; begins with a bench, all words 17.6 against 28.5 +- 2.7, z -4.0
+   first in the line (1933): with a core 66.2 against 79.4 +- 0.7, z -19.5; same page 65.8 against 79.1 +- 0.7, z -20.0
+      of the words with a core, q in front 19.6 against 27.9 +- 1.1, z -7.7; begins with a bench, all words 7.6 against 26.8 +- 0.9, z -20.9
+remotefox A, lines of 4 or more words: inside 7252 words, with a core 74.8 %
+   before a drawing (520): with a core 58.5 against 66.2 +- 1.7, z -4.7; same page 58.3 against 69.8 +- 1.4, z -8.4
+      of the words with a core, q in front 11.5 against 10.7 +- 1.4, z +0.5; begins with a bench, all words 26.1 against 39.4 +- 1.5, z -8.8
+   last in the line (1268): with a core 54.5 against 71.6 +- 1.0, z -16.9; same page 54.7 against 73.5 +- 0.9, z -20.3
+      of the words with a core, q in front 8.5 against 13.0 +- 1.1, z -4.3; begins with a bench, all words 25.5 against 40.0 +- 1.2, z -12.3
+   last in the paragraph (158): with a core 57.0 against 78.6 +- 2.8, z -7.7; same page 56.1 against 79.7 +- 2.8, z -8.4
+      of the words with a core, q in front 5.7 against 15.2 +- 3.3, z -2.9; begins with a bench, all words 31.0 against 40.1 +- 3.3, z -2.8
+   after a drawing (520): with a core 68.1 against 75.8 +- 1.6, z -4.9; same page 68.1 against 79.7 +- 1.3, z -9.1
+      of the words with a core, q in front 2.4 against 9.2 +- 1.3, z -5.4; begins with a bench, all words 30.9 against 45.3 +- 1.8, z -7.9
+   first in the line (1197): with a core 71.9 against 77.6 +- 1.1, z -5.2; same page 71.6 against 79.2 +- 0.9, z -8.5
+      of the words with a core, q in front 18.8 against 13.5 +- 1.0, z +5.2; begins with a bench, all words 12.8 against 42.3 +- 1.2, z -24.4
+it B, lines of 4 or more words: inside 17473 words, with a core 78.5 %
+   before a drawing (213): with a core 55.9 against 60.7 +- 2.3, z -2.1; same page 57.3 against 64.7 +- 2.3, z -3.2
+      of the words with a core, q in front 17.8 against 16.8 +- 2.8, z +0.3; begins with a bench, all words 23.3 against 22.7 +- 2.6, z +0.2
+   last in the line (1948): with a core 53.4 against 65.5 +- 0.8, z -16.0; same page 53.5 against 65.2 +- 0.8, z -14.7
+      of the words with a core, q in front 20.3 against 21.3 +- 1.1, z -0.9; begins with a bench, all words 12.6 against 23.7 +- 0.9, z -12.4
+   last in the paragraph (457): with a core 74.2 against 83.2 +- 1.5, z -5.8; same page 73.7 against 82.3 +- 1.6, z -5.5
+      of the words with a core, q in front 6.4 against 22.5 +- 2.1, z -7.9; begins with a bench, all words 32.3 against 27.9 +- 1.9, z +2.3
+   after a drawing (213): with a core 76.1 against 79.0 +- 2.2, z -1.3; same page 76.4 against 80.1 +- 2.1, z -1.8
+      of the words with a core, q in front 11.6 against 19.5 +- 2.8, z -2.8; begins with a bench, all words 14.3 against 28.7 +- 2.8, z -5.1
+   first in the line (1914): with a core 68.0 against 81.0 +- 0.8, z -17.3; same page 68.0 against 81.2 +- 0.7, z -20.3
+      of the words with a core, q in front 19.4 against 27.9 +- 1.1, z -7.6; begins with a bench, all words 7.5 against 27.0 +- 1.0, z -20.1
+it A, lines of 4 or more words: inside 6988 words, with a core 76.7 %
+   before a drawing (553): with a core 58.4 against 65.1 +- 1.5, z -4.5; same page 60.8 against 71.3 +- 1.4, z -7.7
+      of the words with a core, q in front 10.4 against 11.3 +- 1.4, z -0.7; begins with a bench, all words 28.3 against 40.7 +- 1.8, z -7.0
+   last in the line (1248): with a core 53.5 against 70.4 +- 1.0, z -16.8; same page 53.9 against 71.9 +- 0.9, z -19.9
+      of the words with a core, q in front 8.6 against 12.2 +- 1.1, z -3.5; begins with a bench, all words 25.9 against 39.8 +- 1.2, z -12.1
+   last in the paragraph (174): with a core 58.0 against 78.3 +- 2.4, z -8.4; same page 57.5 against 79.6 +- 2.6, z -8.6
+      of the words with a core, q in front 6.2 against 17.1 +- 3.1, z -3.5; begins with a bench, all words 28.1 against 40.5 +- 3.0, z -4.1
+   after a drawing (553): with a core 68.7 against 75.9 +- 1.4, z -5.0; same page 69.1 against 79.3 +- 1.3, z -7.8
+      of the words with a core, q in front 2.2 against 9.5 +- 1.4, z -5.2; begins with a bench, all words 31.5 against 45.0 +- 1.8, z -7.7
+   first in the line (1187): with a core 72.9 against 78.4 +- 0.9, z -5.9; same page 72.6 against 80.1 +- 0.9, z -8.1
+      of the words with a core, q in front 19.2 against 13.7 +- 1.0, z +5.7; begins with a bench, all words 13.3 against 42.8 +- 1.2, z -24.6
+
+######## fullness: I686, control: the loss of cores on the last word of a line by how full the line is against its paragraph.
+remotefox B: 1056 body lines, thirds by the length of the line in signs against the median of its paragraph
+   emptiest third (0.45 to 0.99): last word with a core 54.5 against 69.1 +- 1.7, z -8.6
+   middle third (0.99 to 1.01): last word with a core 52.6 against 66.7 +- 1.8, z -8.1
+   fullest third (1.01 to 2.08): last word with a core 49.4 against 62.3 +- 1.7, z -7.8
+remotefox A: 604 body lines, thirds by the length of the line in signs against the median of its paragraph
+   emptiest third (0.44 to 0.98): last word with a core 58.7 against 71.2 +- 2.4, z -5.2
+   middle third (0.98 to 1.02): last word with a core 53.7 against 71.0 +- 2.4, z -7.1
+   fullest third (1.02 to 1.75): last word with a core 55.0 against 72.2 +- 2.5, z -6.9
+it B: 1056 body lines, thirds by the length of the line in signs against the median of its paragraph
+   emptiest third (0.33 to 0.98): last word with a core 52.6 against 66.4 +- 1.9, z -7.4
+   middle third (0.98 to 1.01): last word with a core 50.9 against 65.1 +- 1.9, z -7.3
+   fullest third (1.01 to 2.14): last word with a core 50.3 against 61.8 +- 1.8, z -6.4
+it A: 580 body lines, thirds by the length of the line in signs against the median of its paragraph
+   emptiest third (0.48 to 0.97): last word with a core 55.4 against 69.0 +- 2.6, z -5.2
+   middle third (0.97 to 1.02): last word with a core 53.9 against 70.0 +- 2.6, z -6.3
+   fullest third (1.02 to 1.82): last word with a core 53.6 against 71.3 +- 2.8, z -6.4
+
+######## paragraph_end: I687: q in front by the count of the word from the end of a paragraph, against inside words after the same seam.
+remotefox B: q in front; seam null = inside words after the same last sign and bench of the word before and of the same length
+   word 1 from the end of a paragraph (460): 7.0 against 20.7 +- 1.7, z -8.1; inside words of the same page 6.7 against 19.3 +- 1.8, z -7.2
+   word 2 from the end of a paragraph (450): 12.9 against 18.1 +- 1.6, z -3.2; inside words of the same page 13.2 against 19.4 +- 1.6, z -3.8
+   word 3 from the end of a paragraph (423): 14.4 against 19.2 +- 1.7, z -2.8; inside words of the same page 14.7 against 20.1 +- 1.8, z -3.0
+   word 4 from the end of a paragraph (368): 17.1 against 20.3 +- 1.8, z -1.8; inside words of the same page 17.3 against 21.1 +- 1.9, z -2.0
+   word 5 from the end of a paragraph (296): 18.6 against 19.7 +- 1.9, z -0.6; inside words of the same page 18.6 against 19.9 +- 2.1, z -0.6
+   last word of an ordinary line (1343): 11.8 against 16.3 +- 0.9, z -5.0
+   last word of a paragraph after a word in -y (181): 13.3 against 35.4 +- 3.1, z -7.2
+   word 1 from the end, front with the same body (353 words with a core): q 7.6 against 19.0 +- 1.7 (z -6.7); o 20.1 against 15.0 +- 1.6 (z +3.1); ol/al/or/ar 9.9 against 3.7 +- 1.0 (z +6.2)
+   word 2 from the end, front with the same body (318 words with a core): q 14.5 against 20.4 +- 1.8 (z -3.4); o 22.6 against 15.5 +- 1.7 (z +4.3); ol/al/or/ar 4.1 against 3.1 +- 1.0 (z +1.0)
+remotefox A: q in front; seam null = inside words after the same last sign and bench of the word before and of the same length
+   word 1 from the end of a paragraph (208): 2.9 against 15.1 +- 2.2, z -5.6; inside words of the same page 4.2 against 12.0 +- 2.9, z -2.7
+   word 2 from the end of a paragraph (180): 6.7 against 10.1 +- 2.1, z -1.6; inside words of the same page 6.5 against 11.2 +- 2.9, z -1.6
+   word 3 from the end of a paragraph (138): 7.2 against 10.2 +- 2.6, z -1.1; inside words of the same page 8.5 against 14.1 +- 3.8, z -1.5
+   word 4 from the end of a paragraph (98): 7.1 against 9.7 +- 2.8, z -0.9; inside words of the same page 6.9 against 14.1 +- 4.3, z -1.7
+   word 5 from the end of a paragraph (65): 9.2 against 12.7 +- 3.7, z -0.9; inside words of the same page 9.1 against 15.6 +- 4.9, z -1.3
+   last word of an ordinary line (611): 5.7 against 13.0 +- 1.2, z -6.0
+   last word of a paragraph after a word in -y (57): 5.3 against 24.2 +- 5.2, z -3.6
+   word 1 from the end, front with the same body (129 words with a core): q 4.7 against 12.9 +- 2.5 (z -3.3); o 16.3 against 11.3 +- 2.4 (z +2.1); ol/al/or/ar 2.3 against 1.3 +- 1.0 (z +1.0)
+   word 2 from the end, front with the same body (123 words with a core): q 8.1 against 13.2 +- 2.6 (z -2.0); o 15.4 against 13.7 +- 2.6 (z +0.7); ol/al/or/ar 0.8 against 1.0 +- 0.9 (z -0.2)
+it B: q in front; seam null = inside words after the same last sign and bench of the word before and of the same length
+   word 1 from the end of a paragraph (457): 6.3 against 20.4 +- 1.7, z -8.4; inside words of the same page 6.1 against 19.4 +- 1.8, z -7.3
+   word 2 from the end of a paragraph (449): 13.6 against 18.8 +- 1.7, z -3.1; inside words of the same page 13.9 against 20.6 +- 1.7, z -4.0
+   word 3 from the end of a paragraph (422): 14.2 against 18.8 +- 1.6, z -2.9; inside words of the same page 14.4 against 20.5 +- 1.7, z -3.6
+   word 4 from the end of a paragraph (370): 17.8 against 20.6 +- 1.8, z -1.6; inside words of the same page 18.2 against 20.7 +- 2.0, z -1.2
+   word 5 from the end of a paragraph (300): 18.3 against 20.6 +- 1.9, z -1.2; inside words of the same page 18.3 against 20.4 +- 2.2, z -0.9
+   last word of an ordinary line (1336): 11.8 against 15.5 +- 0.9, z -4.2
+   last word of a paragraph after a word in -y (180): 11.7 against 35.5 +- 3.2, z -7.4
+   word 1 from the end, front with the same body (349 words with a core): q 7.2 against 18.4 +- 1.8 (z -6.3); o 20.3 against 14.9 +- 1.7 (z +3.2); ol/al/or/ar 9.7 against 4.0 +- 1.0 (z +5.9)
+   word 2 from the end, front with the same body (321 words with a core): q 14.6 against 21.5 +- 1.9 (z -3.6); o 23.7 against 16.7 +- 1.8 (z +3.8); ol/al/or/ar 4.0 against 3.3 +- 0.9 (z +0.8)
+it A: q in front; seam null = inside words after the same last sign and bench of the word before and of the same length
+   word 1 from the end of a paragraph (205): 2.9 against 14.9 +- 2.2, z -5.4; inside words of the same page 3.7 against 12.3 +- 2.9, z -3.0
+   word 2 from the end of a paragraph (183): 9.3 against 9.9 +- 2.0, z -0.3; inside words of the same page 8.0 against 12.8 +- 3.1, z -1.6
+   word 3 from the end of a paragraph (145): 9.0 against 10.1 +- 2.4, z -0.5; inside words of the same page 8.5 against 12.4 +- 3.4, z -1.1
+   word 4 from the end of a paragraph (100): 7.0 against 9.2 +- 2.7, z -0.8; inside words of the same page 6.8 against 12.3 +- 4.3, z -1.3
+   word 5 from the end of a paragraph (63): 9.5 against 11.3 +- 3.9, z -0.4; inside words of the same page 10.0 against 13.9 +- 5.1, z -0.8
+   last word of an ordinary line (574): 5.7 against 11.5 +- 1.2, z -4.7
+   last word of a paragraph after a word in -y (63): 6.3 against 23.1 +- 4.9, z -3.5
+   word 1 from the end, front with the same body (125 words with a core): q 4.8 against 14.4 +- 2.7 (z -3.6); o 20.0 against 13.6 +- 2.7 (z +2.4); ol/al/or/ar 2.4 against 1.4 +- 1.0 (z +1.0)
+   word 2 from the end, front with the same body (138 words with a core): q 10.1 against 13.4 +- 2.3 (z -1.4); o 13.8 against 11.9 +- 2.4 (z +0.8); ol/al/or/ar 0.0 against 1.1 +- 0.8 (z -1.3)
+
+######## q_base: I687, I663, E13, D9: q among words in o / qo against the same word after the same end, times the page level.
+remotefox B: reference 5099 words in o / qo, q on 2349
+   first word of a paragraph: q on 20 of 42, expected 20.2 +- 3.0, ratio 0.99, z -0.1
+   first word of a line: q on 278 of 516, expected 237.7 +- 10.2, ratio 1.17, z +4.0
+   word 1 after a drawing: q on 15 of 70, expected 26.7 +- 3.7, ratio 0.56, z -3.2
+   word 2 after a drawing: q on 26 of 55, expected 25.6 +- 3.1, ratio 1.02, z +0.1
+   last word of a line: q on 175 of 562, expected 240.4 +- 10.0, ratio 0.73, z -6.5
+   4 to the end of the paragraph: q on 70 of 170, expected 77.4 +- 5.5, ratio 0.90, z -1.3
+   3 to the end of the paragraph: q on 69 of 199, expected 84.4 +- 6.0, ratio 0.82, z -2.6
+   2 to the end of the paragraph: q on 58 of 181, expected 76.8 +- 5.8, ratio 0.76, z -3.3
+   1 to the end of the paragraph: q on 31 of 175, expected 71.3 +- 5.8, ratio 0.43, z -7.0
+   labels by figures: q on 3 of 79, expected 42.1 +- 4.0, ratio 0.07, z -9.8
+   second line of a paragraph: 470 lines, first word in o / qo 143, of those with q 28 (19.6 %)
+   third and later lines: 1459 lines, first word in o / qo 380, of those with q 252 (66.3 %)
+remotefox A: reference 1442 words in o / qo, q on 595
+   first word of a paragraph: q on 12 of 21, expected 8.6 +- 2.2, ratio 1.40, z +1.6
+   first word of a line: q on 186 of 430, expected 165.8 +- 9.3, ratio 1.12, z +2.2
+   word 1 after a drawing: q on 6 of 80, expected 31.1 +- 4.1, ratio 0.19, z -6.1
+   word 2 after a drawing: q on 16 of 42, expected 15.3 +- 2.8, ratio 1.05, z +0.3
+   last word of a line: q on 47 of 176, expected 68.5 +- 5.9, ratio 0.69, z -3.6
+   4 to the end of the paragraph: q on 15 of 51, expected 19.6 +- 3.1, ratio 0.76, z -1.5
+   3 to the end of the paragraph: q on 14 of 62, expected 24.7 +- 3.5, ratio 0.57, z -3.1
+   2 to the end of the paragraph: q on 16 of 59, expected 22.2 +- 3.3, ratio 0.72, z -1.9
+   1 to the end of the paragraph: q on 5 of 52, expected 19.5 +- 3.3, ratio 0.26, z -4.4
+   labels by figures: q on 0 of 129, expected 49.4 +- 5.3, ratio 0.00, z -9.3
+   second line of a paragraph: 233 lines, first word in o / qo 66, of those with q 13 (19.7 %)
+   third and later lines: 962 lines, first word in o / qo 355, of those with q 173 (48.7 %)
+it B: reference 5069 words in o / qo, q on 2338
+   first word of a paragraph: q on 18 of 40, expected 19.3 +- 2.9, ratio 0.93, z -0.5
+   first word of a line: q on 278 of 515, expected 236.2 +- 10.2, ratio 1.18, z +4.1
+   word 1 after a drawing: q on 15 of 63, expected 24.6 +- 3.6, ratio 0.61, z -2.7
+   word 2 after a drawing: q on 27 of 52, expected 23.7 +- 3.0, ratio 1.14, z +1.1
+   last word of a line: q on 170 of 547, expected 227.0 +- 9.7, ratio 0.75, z -5.9
+   4 to the end of the paragraph: q on 73 of 175, expected 78.9 +- 5.6, ratio 0.93, z -1.0
+   3 to the end of the paragraph: q on 68 of 185, expected 79.1 +- 5.8, ratio 0.86, z -1.9
+   2 to the end of the paragraph: q on 61 of 185, expected 77.8 +- 5.8, ratio 0.78, z -2.9
+   1 to the end of the paragraph: q on 27 of 177, expected 72.9 +- 5.8, ratio 0.37, z -7.9
+   labels by figures: q on 3 of 80, expected 42.8 +- 4.1, ratio 0.07, z -9.7
+   second line of a paragraph: 470 lines, first word in o / qo 142, of those with q 27 (19.0 %)
+   third and later lines: 1441 lines, first word in o / qo 379, of those with q 253 (66.8 %)
+it A: reference 1394 words in o / qo, q on 581
+   first word of a paragraph: q on 9 of 20, expected 8.1 +- 2.1, ratio 1.11, z +0.4
+   first word of a line: q on 185 of 429, expected 169.9 +- 9.4, ratio 1.09, z +1.6
+   word 1 after a drawing: q on 8 of 89, expected 34.6 +- 4.3, ratio 0.23, z -6.2
+   word 2 after a drawing: q on 19 of 47, expected 18.1 +- 3.0, ratio 1.05, z +0.3
+   last word of a line: q on 45 of 167, expected 66.0 +- 5.7, ratio 0.68, z -3.7
+   4 to the end of the paragraph: q on 16 of 49, expected 17.8 +- 3.0, ratio 0.90, z -0.6
+   3 to the end of the paragraph: q on 18 of 64, expected 27.2 +- 3.6, ratio 0.66, z -2.6
+   2 to the end of the paragraph: q on 19 of 55, expected 23.0 +- 3.3, ratio 0.83, z -1.2
+   1 to the end of the paragraph: q on 6 of 59, expected 21.9 +- 3.5, ratio 0.27, z -4.6
+   labels by figures: q on 0 of 125, expected 47.6 +- 5.3, ratio 0.00, z -9.0
+   second line of a paragraph: 239 lines, first word in o / qo 68, of those with q 13 (19.1 %)
+   third and later lines: 948 lines, first word in o / qo 352, of those with q 172 (48.9 %)
+
+######## bench_state: I690: a gallows next to a bench written inside it or before it, by what stands before it in the word.
+remotefox B: 2830 pairs; one state right in 2469 (87.2 %), always before 66.0 %; gallows inside a bench 961, of them after a bench 707 (73.6 %)
+   right after a bench: k t 424 inside / 13 before; p f 36 inside / 14 before
+   a bench, then e / o / a: k t 227 inside / 43 before; p f 20 inside / 37 before
+   start of a word: k t 90 inside / 312 before; p f 41 inside / 265 before
+   start of a word after o / qo: k t 73 inside / 566 before; p f 7 inside / 303 before
+   other: k t 38 inside / 199 before; p f 5 inside / 117 before
+remotefox A: 2346 pairs; one state right in 1402 (59.8 %), always before 56.3 %; gallows inside a bench 1026, of them after a bench 225 (21.9 %)
+   right after a bench: k t 93 inside / 26 before; p f 12 inside / 3 before
+   a bench, then e / o / a: k t 107 inside / 97 before; p f 13 inside / 17 before
+   start of a word: k t 556 inside / 338 before; p f 107 inside / 89 before
+   start of a word after o / qo: k t 84 inside / 470 before; p f 10 inside / 70 before
+   other: k t 37 inside / 169 before; p f 7 inside / 41 before
+it B: 2869 pairs; one state right in 2493 (86.9 %), always before 66.2 %; gallows inside a bench 970, of them after a bench 706 (72.8 %)
+   right after a bench: k t 423 inside / 15 before; p f 35 inside / 13 before
+   a bench, then e / o / a: k t 228 inside / 47 before; p f 20 inside / 37 before
+   start of a word: k t 92 inside / 309 before; p f 42 inside / 270 before
+   start of a word after o / qo: k t 76 inside / 581 before; p f 7 inside / 301 before
+   other: k t 41 inside / 212 before; p f 6 inside / 114 before
+it A: 2410 pairs; one state right in 1424 (59.1 %), always before 55.9 %; gallows inside a bench 1064, of them after a bench 224 (21.1 %)
+   right after a bench: k t 99 inside / 26 before; p f 13 inside / 3 before
+   a bench, then e / o / a: k t 100 inside / 98 before; p f 12 inside / 19 before
+   start of a word: k t 584 inside / 320 before; p f 113 inside / 92 before
+   start of a word after o / qo: k t 82 inside / 489 before; p f 10 inside / 72 before
+   other: k t 43 inside / 186 before; p f 8 inside / 41 before
+
+######## adjacent_repeat: I691: the same core in the next word against two to four words away; one plain letter per word for comparison.
+remotefox B, 2449 lines of 3 or more words
+   middle by slot_cut (slots 1 to 5): by distance 1 to 8: 1.12 1.12 1.01 1.02 0.93 0.95 0.85 0.76; next word against 2 to 4 apart 1.07 (mixed in the line +- 0.04)
+   first cluster of gallows and benches with its e: by distance 1 to 8: 0.99 1.15 1.02 1.02 0.94 0.94 0.92 0.88; next word against 2 to 4 apart 0.93 (mixed in the line +- 0.03)
+   whole word: by distance 1 to 8: 1.00 1.28 1.10 1.11 0.90 0.96 0.66 0.67; next word against 2 to 4 apart 0.86 (mixed in the line +- 0.09)
+remotefox A, 1515 lines of 3 or more words
+   middle by slot_cut (slots 1 to 5): by distance 1 to 8: 1.09 1.01 1.10 1.05 0.92 0.94 0.71 0.75; next word against 2 to 4 apart 1.03 (mixed in the line +- 0.06)
+   first cluster of gallows and benches with its e: by distance 1 to 8: 1.07 1.02 1.01 1.01 0.90 0.97 0.87 0.74; next word against 2 to 4 apart 1.05 (mixed in the line +- 0.04)
+   whole word: by distance 1 to 8: 1.05 1.12 1.14 1.04 0.90 0.83 0.80 0.52; next word against 2 to 4 apart 0.95 (mixed in the line +- 0.12)
+it B, 2437 lines of 3 or more words
+   middle by slot_cut (slots 1 to 5): by distance 1 to 8: 1.13 1.11 0.95 1.01 0.93 0.97 0.85 0.84; next word against 2 to 4 apart 1.11 (mixed in the line +- 0.04)
+   first cluster of gallows and benches with its e: by distance 1 to 8: 1.00 1.14 1.02 1.00 0.95 0.94 0.91 0.91; next word against 2 to 4 apart 0.95 (mixed in the line +- 0.03)
+   whole word: by distance 1 to 8: 1.02 1.25 1.16 1.15 0.81 0.81 0.65 0.74; next word against 2 to 4 apart 0.86 (mixed in the line +- 0.09)
+it A, 1515 lines of 3 or more words
+   middle by slot_cut (slots 1 to 5): by distance 1 to 8: 1.13 1.05 1.06 0.96 0.84 0.84 0.79 0.80; next word against 2 to 4 apart 1.11 (mixed in the line +- 0.06)
+   first cluster of gallows and benches with its e: by distance 1 to 8: 1.06 0.99 1.03 1.00 0.97 0.94 0.88 0.73; next word against 2 to 4 apart 1.05 (mixed in the line +- 0.04)
+   whole word: by distance 1 to 8: 1.18 1.13 1.08 1.04 0.68 0.85 0.68 0.44; next word against 2 to 4 apart 1.09 (mixed in the line +- 0.11)
+latin letters folded to 17, one per word in the lines of B: by distance 1 to 8: 0.42 0.95 1.11 1.13 1.22 1.29 1.26 1.22; next word against 2 to 4 apart 0.39 (mixed in the line +- 0.03)
+italian letters folded to 17, one per word in the lines of B: by distance 1 to 8: 0.69 1.11 0.91 0.99 1.26 1.14 1.16 1.01; next word against 2 to 4 apart 0.69 (mixed in the line +- 0.03)
+
+######## kt_information: B2: share of the choice of k against t that one feature gives above choices dealt inside the page.
+remotefox B: 10885 words whose first gallows is k or t, share of t 0.344, choice 0.929 bit
+   frame of the word: 7.9 % of the choice above the null, z +27.6
+   page: 3.4 % of the choice above the null, z +43.0
+   the gallows before it in the line: 1.8 % of the choice above the null, z +24.8
+   place in the line: 1.3 % of the choice above the null, z +40.0
+   earlier words with a gallows in the line: 1.0 % of the choice above the null, z +41.7
+   last sign of the word before: 0.7 % of the choice above the null, z +13.4
+remotefox A: 4663 words whose first gallows is k or t, share of t 0.449, choice 0.992 bit
+   frame of the word: 4.6 % of the choice above the null, z +9.5
+   page: 7.5 % of the choice above the null, z +31.3
+   the gallows before it in the line: 1.7 % of the choice above the null, z +7.8
+   place in the line: 0.2 % of the choice above the null, z +1.3
+   earlier words with a gallows in the line: -0.1 % of the choice above the null, z -1.2
+   last sign of the word before: 0.4 % of the choice above the null, z +3.3
+it B: 10901 words whose first gallows is k or t, share of t 0.344, choice 0.928 bit
+   frame of the word: 8.0 % of the choice above the null, z +25.4
+   page: 3.4 % of the choice above the null, z +41.0
+   the gallows before it in the line: 1.8 % of the choice above the null, z +25.3
+   place in the line: 1.3 % of the choice above the null, z +45.8
+   earlier words with a gallows in the line: 0.9 % of the choice above the null, z +31.7
+   last sign of the word before: 0.7 % of the choice above the null, z +21.6
+it A: 4682 words whose first gallows is k or t, share of t 0.452, choice 0.993 bit
+   frame of the word: 4.6 % of the choice above the null, z +7.9
+   page: 7.4 % of the choice above the null, z +29.8
+   the gallows before it in the line: 1.6 % of the choice above the null, z +8.6
+   place in the line: 0.0 % of the choice above the null, z +0.0
+   earlier words with a gallows in the line: -0.1 % of the choice above the null, z -1.4
+   last sign of the word before: 0.3 % of the choice above the null, z +2.7
+
+######## line_unit: I394, I202: agreement of the gallows and of the run of e by distance, inside a line and across a line break.
+remotefox B, k or t, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.627 of 10878, ratio 1.074, held +0.104, z +10.7
+   across a line break, 1 to 3 words apart: 0.583 of 1769, ratio 0.993, held -0.009, z -0.3
+   same line, 4 to 10 words apart: 0.588 of 8343, ratio 1.010, held +0.014, z +1.0
+   across a line break, 4 to 10 words apart: 0.604 of 16732, ratio 1.032, held +0.044, z +4.7
+   across a paragraph boundary: 0.597 of 4410, ratio 1.040, held +0.054, z +2.6
+remotefox B, gallows of five kinds, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.513 of 11414, ratio 1.076, held +0.069, z +8.2
+   across a line break, 1 to 3 words apart: 0.463 of 1909, ratio 0.978, held -0.019, z -1.0
+   same line, 4 to 10 words apart: 0.481 of 8771, ratio 1.013, held +0.012, z +1.2
+   across a line break, 4 to 10 words apart: 0.494 of 17544, ratio 1.037, held +0.033, z +3.9
+   across a paragraph boundary: 0.490 of 4639, ratio 1.023, held +0.021, z +1.0
+remotefox B, run of e after the gallows (0, 1, 2+), first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.562 of 11414, ratio 1.104, held +0.108, z +13.8
+   across a line break, 1 to 3 words apart: 0.529 of 1909, ratio 1.033, held +0.034, z +1.6
+   same line, 4 to 10 words apart: 0.526 of 8771, ratio 1.026, held +0.027, z +2.9
+   across a line break, 4 to 10 words apart: 0.537 of 17544, ratio 1.062, held +0.064, z +7.6
+   across a paragraph boundary: 0.516 of 4639, ratio 1.016, held +0.016, z +0.9
+remotefox A, k or t, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.608 of 3964, ratio 1.069, held +0.091, z +6.0
+   across a line break, 1 to 3 words apart: 0.546 of 1327, ratio 0.998, held -0.002, z -0.1
+   same line, 4 to 10 words apart: 0.594 of 2158, ratio 1.000, held -0.000, z -0.0
+   across a line break, 4 to 10 words apart: 0.576 of 8358, ratio 1.036, held +0.046, z +4.8
+   across a paragraph boundary: 0.575 of 1230, ratio 0.992, held -0.011, z -0.4
+remotefox A, gallows of five kinds, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.452 of 4192, ratio 1.077, held +0.055, z +4.5
+   across a line break, 1 to 3 words apart: 0.398 of 1402, ratio 1.001, held +0.000, z +0.0
+   same line, 4 to 10 words apart: 0.452 of 2267, ratio 1.016, held +0.013, z +0.8
+   across a line break, 4 to 10 words apart: 0.422 of 8866, ratio 1.044, held +0.030, z +4.1
+   across a paragraph boundary: 0.415 of 1294, ratio 0.981, held -0.014, z -0.5
+remotefox A, run of e after the gallows (0, 1, 2+), first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.707 of 4192, ratio 1.032, held +0.069, z +4.3
+   across a line break, 1 to 3 words apart: 0.731 of 1402, ratio 1.023, held +0.058, z +1.6
+   same line, 4 to 10 words apart: 0.651 of 2267, ratio 1.020, held +0.036, z +1.4
+   across a line break, 4 to 10 words apart: 0.709 of 8866, ratio 1.008, held +0.020, z +1.3
+   across a paragraph boundary: 0.682 of 1294, ratio 0.987, held -0.030, z -0.7
+it B, k or t, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.630 of 10993, ratio 1.076, held +0.108, z +10.0
+   across a line break, 1 to 3 words apart: 0.582 of 1784, ratio 0.985, held -0.022, z -0.8
+   same line, 4 to 10 words apart: 0.586 of 8217, ratio 1.006, held +0.009, z +0.7
+   across a line break, 4 to 10 words apart: 0.606 of 16976, ratio 1.030, held +0.042, z +4.8
+   across a paragraph boundary: 0.591 of 4455, ratio 1.022, held +0.030, z +1.6
+it B, gallows of five kinds, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.514 of 11550, ratio 1.080, held +0.073, z +8.9
+   across a line break, 1 to 3 words apart: 0.467 of 1926, ratio 0.978, held -0.020, z -0.9
+   same line, 4 to 10 words apart: 0.478 of 8656, ratio 1.003, held +0.002, z +0.2
+   across a line break, 4 to 10 words apart: 0.494 of 17830, ratio 1.037, held +0.034, z +3.8
+   across a paragraph boundary: 0.482 of 4671, ratio 0.996, held -0.004, z -0.3
+it B, run of e after the gallows (0, 1, 2+), first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.561 of 11550, ratio 1.098, held +0.103, z +14.5
+   across a line break, 1 to 3 words apart: 0.526 of 1926, ratio 1.023, held +0.025, z +1.0
+   same line, 4 to 10 words apart: 0.530 of 8656, ratio 1.028, held +0.030, z +3.4
+   across a line break, 4 to 10 words apart: 0.535 of 17830, ratio 1.052, held +0.054, z +6.1
+   across a paragraph boundary: 0.522 of 4671, ratio 1.020, held +0.021, z +1.1
+it A, k or t, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.604 of 3977, ratio 1.064, held +0.084, z +4.4
+   across a line break, 1 to 3 words apart: 0.545 of 1358, ratio 0.998, held -0.002, z -0.1
+   same line, 4 to 10 words apart: 0.597 of 2097, ratio 1.001, held +0.001, z +0.0
+   across a line break, 4 to 10 words apart: 0.580 of 8384, ratio 1.042, held +0.053, z +3.7
+   across a paragraph boundary: 0.569 of 1316, ratio 0.984, held -0.022, z -0.7
+it A, gallows of five kinds, first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.447 of 4209, ratio 1.070, held +0.050, z +3.6
+   across a line break, 1 to 3 words apart: 0.408 of 1428, ratio 1.026, held +0.017, z +1.0
+   same line, 4 to 10 words apart: 0.454 of 2196, ratio 1.024, held +0.019, z +1.3
+   across a line break, 4 to 10 words apart: 0.422 of 8900, ratio 1.050, held +0.034, z +5.2
+   across a paragraph boundary: 0.401 of 1382, ratio 0.935, held -0.049, z -2.0
+it A, run of e after the gallows (0, 1, 2+), first lines of paragraphs left out; held = (rate - dealt in the page) / (1 - dealt)
+   same line, 1 to 3 words apart: 0.704 of 4209, ratio 1.031, held +0.067, z +3.4
+   across a line break, 1 to 3 words apart: 0.735 of 1428, ratio 1.029, held +0.073, z +1.9
+   same line, 4 to 10 words apart: 0.648 of 2196, ratio 1.031, held +0.053, z +2.7
+   across a line break, 4 to 10 words apart: 0.708 of 8900, ratio 1.005, held +0.013, z +1.0
+   across a paragraph boundary: 0.677 of 1382, ratio 0.997, held -0.006, z -0.1
+
+######## foot: I692: r against s after o, against the unit before o and the unit after the foot, feet dealt inside the page.
+remotefox, hands 1 to 3: o + r 2363, o + s 326
+   foot against the unit before o: 0.0403 bit, feet dealt inside the page 0.0127 +- 0.0027, z +10.1
+   foot against the unit after the foot: 0.0085 bit, feet dealt inside the page 0.0064 +- 0.0017, z +1.3
+   r : s by the unit before o: START 515:36, ch 480:63, e 367:130, sh 147:16, k 137:7, t 122:9, d 124:4, l 106:10
+zl, hands 1 to 3: o + r 2364, o + s 325
+   foot against the unit before o: 0.0404 bit, feet dealt inside the page 0.0126 +- 0.0029, z +9.6
+   foot against the unit after the foot: 0.0084 bit, feet dealt inside the page 0.0064 +- 0.0018, z +1.1
+   r : s by the unit before o: START 515:36, ch 480:62, e 367:130, sh 147:16, k 137:7, t 122:9, d 124:4, l 106:10
+it, hands 1 to 3: o + r 2469, o + s 350
+   foot against the unit before o: 0.0360 bit, feet dealt inside the page 0.0111 +- 0.0025, z +10.0
+   foot against the unit after the foot: 0.0081 bit, feet dealt inside the page 0.0066 +- 0.0017, z +0.9
+   r : s by the unit before o: START 527:43, ch 496:63, e 393:137, sh 148:18, k 146:9, d 138:3, t 127:12, l 112:10
