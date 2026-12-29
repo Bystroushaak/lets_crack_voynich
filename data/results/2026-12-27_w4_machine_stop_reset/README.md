@@ -1,21 +1,21 @@
 # Minimal stop-reset wheel procedure against the stop effects: the seam reset fits a state reset, the stop loss does not fit a fixed stop setting
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w4_machine_stop_reset"
-rodina = ""
-co = "Pre-registered test of a minimal wheel procedure StopSetting(p,k), in which the wheel is reset at a stop to one fixed setting (thread at a row place p, inner disc turn k) and the stop word is copied from 1-2 unit pieces under that thread, against the stop loss of run-of-e and core words (I685/I686) and the seam reset across an inline drawing (I679)."
-otazka = "Can a minimal wheel procedure reproduce the line-end/stop loss of run-of-e and core words (I685/I686) and the reset of the -y to q- seam across an inline drawing (I679), under plant and shuffled-wheel controls?"
-mira = "Stop-word coverage (fraction of stop tokens spellable by 1-2 pieces at a setting), scan over 68 inner-disc turns at the drawn zero thread and 68 row pointer places at the drawn wheel; core share and run-of-e share of the setting inventories; inside-line vs across-drawing -y -> q- seam excess in pp (two-proportion z)."
-nula = "T1 within-page x written-length permutation of the stop label; T2 shuffled-wheel null (piece readings shuffled among equal disc/length slots, 100 draws, max over the 68 settings); T4 synthetic reset/continuous/no-seam plants (1000 draws)."
-kontrola = "T1 home plant: stop slots replaced by the 9 home words gives +95.59 pp, z +125.19, p 0.0005 (PASS). T2 plant gate: all 6 planted turns and all 3 planted places recovered as top setting with 100% coverage, p 0.0099 vs shuffled-wheel null (PASS; unique best for turns 8,17,29,34,51 and places 17,34; home/pointer 0 tie 4/2 settings because their 9-word inventory is spellable there). T4 plant classification: reset 1.000, continuous 0.999, no seam 1.000 (PASS). Same-code direction check reproduces I685/I686: last-line core 57.3% vs length-matched inside 71.8 +- 0.5 (z -27.5), run-of-e 10.0% vs 21.0 +- 0.5 (z -20.4)."
-skript = "data/results/2026-12-27_w4_machine_stop_reset/stop_reset.py"
-verdikt = "partly"
-vysledek = "The seam reset across an inline drawing fits a state reset (across-drawing -y -> q- excess +1.3 pp, 3.8% vs after-drawing baseline 3.1%, against inside-line +21.2 pp; classification reset in all, B and A), but the fixed stop-setting wheel procedure does not reproduce the stop loss: no turn or pointer setting covers the last-in-line words above the shuffled-wheel null (turn max 6.30% p 0.82; pointer max 12.18% p 0.030), the home setting covers 4.70% of stop tokens vs 4.41% inside (diff +0.30 pp, z +0.84), and every setting's inventory is 0% core and 0% run-of-e against 57.3% and 10.0% observed at line ends."
-fakta = []
-skripty = ["data/results/2026-12-27_w4_machine_stop_reset/stop_reset.py"]
-soubory = ["data/results/2026-12-27_w4_machine_stop_reset/stop_reset_run.txt"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "w4_machine_stop_reset"
+family = ""
+what = "Pre-registered test of a minimal wheel procedure StopSetting(p,k), in which the wheel is reset at a stop to one fixed setting (thread at a row place p, inner disc turn k) and the stop word is copied from 1-2 unit pieces under that thread, against the stop loss of run-of-e and core words (I685/I686) and the seam reset across an inline drawing (I679)."
+question = "Can a minimal wheel procedure reproduce the line-end/stop loss of run-of-e and core words (I685/I686) and the reset of the -y to q- seam across an inline drawing (I679), under plant and shuffled-wheel controls?"
+measure = "Stop-word coverage (fraction of stop tokens spellable by 1-2 pieces at a setting), scan over 68 inner-disc turns at the drawn zero thread and 68 row pointer places at the drawn wheel; core share and run-of-e share of the setting inventories; inside-line vs across-drawing -y -> q- seam excess in pp (two-proportion z)."
+null = "T1 within-page x written-length permutation of the stop label; T2 shuffled-wheel null (piece readings shuffled among equal disc/length slots, 100 draws, max over the 68 settings); T4 synthetic reset/continuous/no-seam plants (1000 draws)."
+control = "T1 home plant: stop slots replaced by the 9 home words gives +95.59 pp, z +125.19, p 0.0005 (PASS). T2 plant gate: all 6 planted turns and all 3 planted places recovered as top setting with 100% coverage, p 0.0099 vs shuffled-wheel null (PASS; unique best for turns 8,17,29,34,51 and places 17,34; home/pointer 0 tie 4/2 settings because their 9-word inventory is spellable there). T4 plant classification: reset 1.000, continuous 0.999, no seam 1.000 (PASS). Same-code direction check reproduces I685/I686: last-line core 57.3% vs length-matched inside 71.8 +- 0.5 (z -27.5), run-of-e 10.0% vs 21.0 +- 0.5 (z -20.4)."
+script = "data/results/2026-12-27_w4_machine_stop_reset/stop_reset.py"
+verdict = "partly"
+result = "The seam reset across an inline drawing fits a state reset (across-drawing -y -> q- excess +1.3 pp, 3.8% vs after-drawing baseline 3.1%, against inside-line +21.2 pp; classification reset in all, B and A), but the fixed stop-setting wheel procedure does not reproduce the stop loss: no turn or pointer setting covers the last-in-line words above the shuffled-wheel null (turn max 6.30% p 0.82; pointer max 12.18% p 0.030), the home setting covers 4.70% of stop tokens vs 4.41% inside (diff +0.30 pp, z +0.84), and every setting's inventory is 0% core and 0% run-of-e against 57.3% and 10.0% observed at line ends."
+facts = []
+scripts = ["data/results/2026-12-27_w4_machine_stop_reset/stop_reset.py"]
+files = ["data/results/2026-12-27_w4_machine_stop_reset/stop_reset_run.txt"]
+data_in_git = true
 ```
 
 ## Question and procedure

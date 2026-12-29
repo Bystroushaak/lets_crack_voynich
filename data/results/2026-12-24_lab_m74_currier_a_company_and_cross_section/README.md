@@ -1,22 +1,22 @@
 # M74: Currier A Company of Rare Words (`task-10`), Currier A Turing Sync (`K3+STEP4`), and Cross-Section Herbal <-> Stars
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m74_currier_a_company_and_cross_section"
-rodina = "astrolab_lab"
-co = "Company of rare words and K3+STEP4 Turing sync-run on Currier A, plus co-occurrence of rare word pairs between Herbal folios (f1..f66) and the Q20 Stars paragraphs (f103..f116)."
-otazka = "Does Currier A show topic-driven rare-word co-occurrence across bifolios, any two-speed autokey synchronization, or shared rare pairs between Herbal folios and Stars paragraphs beyond within-bifolio rewiring?"
-mira = "z of observed against rewired-null co-occurrence counts (full word, [COL] body, merged-bench M), K3 with STEP4, and cross-section pair co-occurrence z."
-nula = "Rewiring within Quire (60 permutations) for Part 1 and within Stars bifolios (80 permutations) for Part 3."
-kontrola = "PLANT_LATIN_A (1:1 and 1:3 codebook, 100% RT on 11231 Latin tokens) is run as a planted control and gives full word z +9.60 and +3.01, so the probe sees a planted signal."
-skript = "data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/machine.py"
-verdikt = "no"
-vysledek = "Currier A [COL] body z is +0.27 (ZL) and -0.55 (IT) against +9.60 full word on PLANT_LATIN_A, K3_rare is 0/15 and 0/14 with STEP4 0/0, and the Herbal to Stars cross-section is null (z +0.20 to +1.25 ZL, +0.45 to +1.68 IT)."
-fakta = ["I683"]
-skripty = ["data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m74_currier_a_company_and_cross_section"
+family = "astrolab_lab"
+what = "Company of rare words and K3+STEP4 Turing sync-run on Currier A, plus co-occurrence of rare word pairs between Herbal folios (f1..f66) and the Q20 Stars paragraphs (f103..f116)."
+question = "Does Currier A show topic-driven rare-word co-occurrence across bifolios, any two-speed autokey synchronization, or shared rare pairs between Herbal folios and Stars paragraphs beyond within-bifolio rewiring?"
+measure = "z of observed against rewired-null co-occurrence counts (full word, [COL] body, merged-bench M), K3 with STEP4, and cross-section pair co-occurrence z."
+null = "Rewiring within Quire (60 permutations) for Part 1 and within Stars bifolios (80 permutations) for Part 3."
+control = "PLANT_LATIN_A (1:1 and 1:3 codebook, 100% RT on 11231 Latin tokens) is run as a planted control and gives full word z +9.60 and +3.01, so the probe sees a planted signal."
+script = "data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/machine.py"
+verdict = "no"
+result = "Currier A [COL] body z is +0.27 (ZL) and -0.55 (IT) against +9.60 full word on PLANT_LATIN_A, K3_rare is 0/15 and 0/14 with STEP4 0/0, and the Herbal to Stars cross-section is null (z +0.20 to +1.25 ZL, +0.45 to +1.68 IT)."
+facts = ["I683"]
+scripts = ["data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/machine.py"]
+files = ["data/results/2026-12-24_lab_m74_currier_a_company_and_cross_section/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m74_currier_a_company_and_cross_section, lab code M74), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,25 +1,25 @@
 # 2026-09-29 period_results
 
 ```toml
-jmeno = "period_results"
-datum = 2026-09-29
+name = "period_results"
+date = 2026-09-29
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["period_results.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["period_results.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

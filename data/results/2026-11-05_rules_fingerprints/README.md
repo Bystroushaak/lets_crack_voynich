@@ -1,21 +1,21 @@
 # 2026-11-05 rules_fingerprints
 
 ```toml
-jmeno = "rules_fingerprints"
-datum = 2026-11-05
-co = "Two sharp traces of the wheel rules (wheel_rules.py, I278) instead of the total V: (1) doubled words when turning by a quadrant per word (RemoteFox's anti-letters), (2) a smaller variety of the tails of q-words at the jump under qokar (q_aim). Forward: plants in the shape of f58r written by the same machine with the rule and without, against f58r."
-otazka = "Does the share of doubled words, or the variety of the tails of q-words, differ between a plant with the rule and without it enough that the manuscript would choose one side?"
-mira = "(1) the share of neighbouring words of a line that are the same (exactly, and with merged e/i runs); (2) the entropy of the first and second unit of the tail of q-words (after the prefix qok) divided by the entropy of the same unit of the other words."
-nula = "a plant without the rule (1: rules off; 2: only the cut-off prefix qok, a check of the jump by wheel_rules)"
-kontrola = "plants: (1) turn word by 17, 34, 51 places and turn line by 17 against off; (2) q_prefix qok with q_aim against without; 3 to 4 draws, 3 to 4 programs (with the cut unit and without), without scribe errors, loss of letters as a probe of the rules"
-skript = "scripts/analysis/kolo/rules_doublets.py, scripts/analysis/kolo/rules_qtail.py, scripts/analysis/kolo/rules_qtail_pages.py"
+name = "rules_fingerprints"
+date = 2026-11-05
+what = "Two sharp traces of the wheel rules (wheel_rules.py, I278) instead of the total V: (1) doubled words when turning by a quadrant per word (RemoteFox's anti-letters), (2) a smaller variety of the tails of q-words at the jump under qokar (q_aim). Forward: plants in the shape of f58r written by the same machine with the rule and without, against f58r."
+question = "Does the share of doubled words, or the variety of the tails of q-words, differ between a plant with the rule and without it enough that the manuscript would choose one side?"
+measure = "(1) the share of neighbouring words of a line that are the same (exactly, and with merged e/i runs); (2) the entropy of the first and second unit of the tail of q-words (after the prefix qok) divided by the entropy of the same unit of the other words."
+null = "a plant without the rule (1: rules off; 2: only the cut-off prefix qok, a check of the jump by wheel_rules)"
+control = "plants: (1) turn word by 17, 34, 51 places and turn line by 17 against off; (2) q_prefix qok with q_aim against without; 3 to 4 draws, 3 to 4 programs (with the cut unit and without), without scribe errors, loss of letters as a probe of the rules"
+script = "scripts/analysis/kolo/rules_doublets.py, scripts/analysis/kolo/rules_qtail.py, scripts/analysis/kolo/rules_qtail_pages.py"
 commit = ""
-verdikt = "indistinguishable (check failed: plants with the rule and without overlap)"
-vysledek = "(1) f58r 0.6 % doubled neighbouring words (2 of ~330); plants 0 to 5.7 % by draw with the rule and without, no distinction. (2) f58r 28 q-words, entropy ratio 0.91 / 0.83; a plant with the jump 0.75 to 0.99, only the prefix 0.79 to 1.12, overlap. Both traces are below the resolution on one page; in (2) moreover the entropy from 28 occurrences comes out shifted down, hence a ratio below 1 even without the jump."
-fakta = []
-soubory = ["rules_doublets_run.txt", "rules_qtail_run.txt", "rules_qtail_pages_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 5 Nov 2026)"
+verdict = "indistinguishable (check failed: plants with the rule and without overlap)"
+result = "(1) f58r 0.6 % doubled neighbouring words (2 of ~330); plants 0 to 5.7 % by draw with the rule and without, no distinction. (2) f58r 28 q-words, entropy ratio 0.91 / 0.83; a plant with the jump 0.75 to 0.99, only the prefix 0.79 to 1.12, overlap. Both traces are below the resolution on one page; in (2) moreover the entropy from 28 occurrences comes out shifted down, hence a ratio below 1 even without the jump."
+facts = []
+files = ["rules_doublets_run.txt", "rules_qtail_run.txt", "rules_qtail_pages_run.txt"]
+data_in_git = true
+filled = "by hand (wheel agent, 5 Nov 2026)"
 ```
 
 **What was done.** The probe of the rules (I278, `try` `708b77` and `dafadb`) gave for the turning, the jump `q` and the autokey nothing above the null with the same freedom: the total V does not see the rule, because the rule adds freedom. Here two narrow predictions, each with a plant written by the same machine (`wheel_rules.write`) with the rule and without.

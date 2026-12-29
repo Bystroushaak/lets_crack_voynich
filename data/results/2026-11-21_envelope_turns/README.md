@@ -1,21 +1,21 @@
 # 2026-11-21 envelope_turns
 
 ```toml
-jmeno = "envelope_turns"
-datum = 2026-11-21
-co = "The null of the envelope of the branch `two` (a wheel with items dealt within a ring, rings 3 and 4 together, his words with shuffled signs) and an analysis of the turns for the best envelope: by which turn each word of his pages is written and what predicts the turn"
-otazka = "(1) Is the 0.77 of the envelope `two3one` more than a wheel dealt by the same code gives? (2) For how many words is the turn forced? (3) Does the forced turn of a word predict the end of the word before, the seam, the first sign, the turn of the word before, the place in the line, the length of the word before? (4) Which word does the envelope not compose and where does it break?"
-mira = "(1) The share of words of his four pages that a base composes with the turn free at every letter, the best over `q` as sieve 0. (3) H(turn of word n | property) in bits over forced words against 40 draws with the words of each line in another order; turn = delta (the place of the sign of the letter minus T, mod 68)."
-nula = "(1) A wheel with the items of rings 1, 3, 4 dealt among places of the same ring (`box.wheel.dealt_items`; marks stand), items of rings 3 and 4 dealt among places of both, his words with shuffled signs; 10 draws each. (3) The words of each line in another order, 40 draws."
-kontrola = "Planted texts by the same code, prediction z ≥ 3: the autokey `two.one` (`aim:plain.q1`) is not seen by the analysis by prediction (at most z +2.2); a planted seam (`aim:lastrow.near`): the turn by the last sign of the word before z −0.6 (forced whole words) and +2.6 (forced first piece); a planted quarter per word (`turn:word:17`): the turn of the word before z +3.9, the step z +2.6. The check by the first sign did NOT pass."
-skript = "scripts/analysis/kolo/envelope_turns.py"
+name = "envelope_turns"
+date = 2026-11-21
+what = "The null of the envelope of the branch `two` (a wheel with items dealt within a ring, rings 3 and 4 together, his words with shuffled signs) and an analysis of the turns for the best envelope: by which turn each word of his pages is written and what predicts the turn"
+question = "(1) Is the 0.77 of the envelope `two3one` more than a wheel dealt by the same code gives? (2) For how many words is the turn forced? (3) Does the forced turn of a word predict the end of the word before, the seam, the first sign, the turn of the word before, the place in the line, the length of the word before? (4) Which word does the envelope not compose and where does it break?"
+measure = "(1) The share of words of his four pages that a base composes with the turn free at every letter, the best over `q` as sieve 0. (3) H(turn of word n | property) in bits over forced words against 40 draws with the words of each line in another order; turn = delta (the place of the sign of the letter minus T, mod 68)."
+null = "(1) A wheel with the items of rings 1, 3, 4 dealt among places of the same ring (`box.wheel.dealt_items`; marks stand), items of rings 3 and 4 dealt among places of both, his words with shuffled signs; 10 draws each. (3) The words of each line in another order, 40 draws."
+control = "Planted texts by the same code, prediction z ≥ 3: the autokey `two.one` (`aim:plain.q1`) is not seen by the analysis by prediction (at most z +2.2); a planted seam (`aim:lastrow.near`): the turn by the last sign of the word before z −0.6 (forced whole words) and +2.6 (forced first piece); a planted quarter per word (`turn:word:17`): the turn of the word before z +3.9, the step z +2.6. The check by the first sign did NOT pass."
+script = "scripts/analysis/kolo/envelope_turns.py"
 commit = "see git log"
-verdikt = "no for the envelope as a measure of the wheel: the drawn wheel 0.7696 words of its pages, dealt on average 0.761 to 0.768 (2 to 5 of 10 draws equal or higher); the envelope `two3one` measures the stock of starts of items of rings 3 and 4, not where they stand. The only base where the arrangement does anything is `pair` (0.541 against 0.468 ± 0.031, 0 of 10; half of it an artefact of the null, see `2026-11-22_pair_readable/`). A turn predicts only the seam"
-vysledek = "The drawn 0.7696, dealt mean 0.761 to 0.768, rings 3+4 together 0.675 to 0.718, shuffled signs 0.627 (0 of 10). The best envelope composes 875 of 1,137 words, a single decomposition has 34 (`aiin` 14, `s` 11); 109 words with a forced first piece: the turn by the last sign of the word before z +6.2 (seam), by the first sign of the word nothing. It does not compose 262 words: `ch`/`sh` after the first sign 155, a bench gallows 53."
-fakta = ["I363"]
-soubory = ["null_run.txt", "turns_run.txt", "turns_words.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "no for the envelope as a measure of the wheel: the drawn wheel 0.7696 words of its pages, dealt on average 0.761 to 0.768 (2 to 5 of 10 draws equal or higher); the envelope `two3one` measures the stock of starts of items of rings 3 and 4, not where they stand. The only base where the arrangement does anything is `pair` (0.541 against 0.468 ± 0.031, 0 of 10; half of it an artefact of the null, see `2026-11-22_pair_readable/`). A turn predicts only the seam"
+result = "The drawn 0.7696, dealt mean 0.761 to 0.768, rings 3+4 together 0.675 to 0.718, shuffled signs 0.627 (0 of 10). The best envelope composes 875 of 1,137 words, a single decomposition has 34 (`aiin` 14, `s` 11); 109 words with a forced first piece: the turn by the last sign of the word before z +6.2 (seam), by the first sign of the word nothing. It does not compose 262 words: `ch`/`sh` after the first sign 155, a bench gallows 53."
+facts = ["I363"]
+files = ["null_run.txt", "turns_run.txt", "turns_words.txt"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** The wheel agent's step after reading the branch `two` (21 Nov 2026): the envelope composes 0.77, the best member with a rule of the turn 0.32; the agent read it as "pieces are enough, the rule of the turn is missing" and wanted to list the turns and look for what predicts them. The envelope had no null until then.

@@ -1,25 +1,25 @@
 # 2026-10-22 sieve_pilot_axes
 
 ```toml
-jmeno = "sieve_pilot_axes"
-datum = 2026-10-22
+name = "sieve_pilot_axes"
+date = 2026-10-22
 datum_zdroj = "git: commit 7ade17ba, which added the oldest file"
-rodina = "sieve_grammar"
-co = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
-otazka = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute force only over the rest, \"from years to days\"). A sieve of NECESSARY conditions, not a proof."
-mira = "not written"
-nula = "not written"
-kontrola = "(before the pilot) planted machines from the grammar, RemoteFox's examples among them: one text of the machine is the \"manuscript\" (its own key, language, F), its values the centre, tol of sieve_targets.json around it; then DRAWS draws of a new key and language, each written at every F of F_GRID. Two readings of F: literal (one F of the grid per draw, F drawn) and axis (the draw passes when the text at ANY F passes: F is an axis the sieve scans, not a nuisance). A condition stays in floor 2 when every planted machine passes it in >= 95 % of the draws under the axis reading, else it is dropped (printed why); the literal reading is printed beside it. Then the conditions kept, jointly at one F…"
-skript = "scripts/archive/analysis/sieve_grammar.py"
-skripty = ["scripts/archive/analysis/sieve_grammar.py"]
+family = "sieve_grammar"
+what = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
+question = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute force only over the rest, \"from years to days\"). A sieve of NECESSARY conditions, not a proof."
+measure = "not written"
+null = "not written"
+control = "(before the pilot) planted machines from the grammar, RemoteFox's examples among them: one text of the machine is the \"manuscript\" (its own key, language, F), its values the centre, tol of sieve_targets.json around it; then DRAWS draws of a new key and language, each written at every F of F_GRID. Two readings of F: literal (one F of the grid per draw, F drawn) and axis (the draw passes when the text at ANY F passes: F is an axis the sieve scans, not a nuisance). A condition stays in floor 2 when every planted machine passes it in >= 95 % of the draws under the axis reading, else it is dropped (printed why); the literal reading is printed beside it. Then the conditions kept, jointly at one F…"
+script = "scripts/archive/analysis/sieve_grammar.py"
+scripts = ["scripts/archive/analysis/sieve_grammar.py"]
 commit = "7ade17ba"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["sieve_pilot_axes_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["sieve_pilot_axes_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…

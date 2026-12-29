@@ -1,22 +1,22 @@
 # form_or_filler: a word in `-am` at the margin is a word of the text in another form, not a word added to the end of a line
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_form_or_filler"
-rodina = "astrolab_lab"
-co = "Two machines, MarginForm(form) (the ending of the last word rewritten to am) and MarginFiller (one word in -am added after the last word, the reader drops it), both read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines."
-otazka = "Is a word in -am at the margin a word of the text in another form, or a word added to the end of the line?"
-mira = "Three counts on the 376 / 376 lines of Currier B that end in -am: before (the family a on the word before, z against a label dealt within the page), seam (bits from the word before about the first sign, z against words dealt among closed lines), room (points of the family that are missing from the last words of the other lines)."
-nula = "A label dealt within the page for before, words dealt among the closed lines for seam, the last words of the other lines for room."
-kontrola = "Plants in 8 texts each on a text without the last words: the plant form is seen as written (seam 8/8), and the three fillers (anywhere, the margin avoiding the family at 0.25 and 0.4, behind the family) give their own signature; before alone does not separate form from a filler anywhere (+1.8 against +1.5)."
-skript = "data/results/2026-12-26_lab_form_or_filler/machine.py"
-verdikt = "partly"
-vysledek = "In Currier B (ZL / IT) the seam into the word in -am is +0.177 / +0.178 bit (0/500 deals, z +9.1 / +8.4), which a filler anywhere (z -0.2 / -0.5) and behind the family (0.0 / +0.7) do not give, while the last place holds the family with am together at 37.8 against 39.3 of the penultimate (IT 37.6 against 40.2); an added word with a seam is not excluded (it needs three set values)."
-fakta = ["I685"]
-skripty = ["data/results/2026-12-26_lab_form_or_filler/machine.py"]
-soubory = ["data/results/2026-12-26_lab_form_or_filler/run.txt"]
-data_v_gitu = true
-vyplneno = "26 Dec 2026"
+date = "2026-12-26"
+name = "lab_form_or_filler"
+family = "astrolab_lab"
+what = "Two machines, MarginForm(form) (the ending of the last word rewritten to am) and MarginFiller (one word in -am added after the last word, the reader drops it), both read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines."
+question = "Is a word in -am at the margin a word of the text in another form, or a word added to the end of the line?"
+measure = "Three counts on the 376 / 376 lines of Currier B that end in -am: before (the family a on the word before, z against a label dealt within the page), seam (bits from the word before about the first sign, z against words dealt among closed lines), room (points of the family that are missing from the last words of the other lines)."
+null = "A label dealt within the page for before, words dealt among the closed lines for seam, the last words of the other lines for room."
+control = "Plants in 8 texts each on a text without the last words: the plant form is seen as written (seam 8/8), and the three fillers (anywhere, the margin avoiding the family at 0.25 and 0.4, behind the family) give their own signature; before alone does not separate form from a filler anywhere (+1.8 against +1.5)."
+script = "data/results/2026-12-26_lab_form_or_filler/machine.py"
+verdict = "partly"
+result = "In Currier B (ZL / IT) the seam into the word in -am is +0.177 / +0.178 bit (0/500 deals, z +9.1 / +8.4), which a filler anywhere (z -0.2 / -0.5) and behind the family (0.0 / +0.7) do not give, while the last place holds the family with am together at 37.8 against 39.3 of the penultimate (IT 37.6 against 40.2); an added word with a seam is not excluded (it needs three set values)."
+facts = ["I685"]
+scripts = ["data/results/2026-12-26_lab_form_or_filler/machine.py"]
+files = ["data/results/2026-12-26_lab_form_or_filler/run.txt"]
+data_in_git = true
+filled = "26 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_form_or_filler), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code.

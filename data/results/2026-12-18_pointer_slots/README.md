@@ -1,23 +1,23 @@
 # Can other spellings predict the first pointer? (I596)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_slots"
-rodina = "astra"
-co = "Recover initial pointer preferences for all 17 slots and test their dependence on row alignment."
-otazka = "Do unseen spellings select a pointer more reliably under the fitted alignment than under relative row rotations?"
-mira = "Expected correct pointer choices per distinct spelling, exact input collisions and minimum spelling losses."
-nula = "999 distinct random relative row shifts for prediction, all 4913 relative alignments for collisions."
-kontrola = "Two readers, held-out types, visible prefix exclusion, common rotation, direct vote counts and IT."
-skript = "data/results/2026-12-18_pointer_slots/slots.py"
-verdikt = "open"
-vysledek = "Three inputs give 626.33/767 ZL correct. 611/999 rotations match or beat this. Whole-word input 7 12 16 requires P4 for dary and P1 for lchal."
-fakta = ["I596"]
+date = "2026-12-18"
+name = "pointer_slots"
+family = "astra"
+what = "Recover initial pointer preferences for all 17 slots and test their dependence on row alignment."
+question = "Do unseen spellings select a pointer more reliably under the fitted alignment than under relative row rotations?"
+measure = "Expected correct pointer choices per distinct spelling, exact input collisions and minimum spelling losses."
+null = "999 distinct random relative row shifts for prediction, all 4913 relative alignments for collisions."
+control = "Two readers, held-out types, visible prefix exclusion, common rotation, direct vote counts and IT."
+script = "data/results/2026-12-18_pointer_slots/slots.py"
+verdict = "open"
+result = "Three inputs give 626.33/767 ZL correct. 611/999 rotations match or beat this. Whole-word input 7 12 16 requires P4 for dary and P1 for lchal."
+facts = ["I596"]
 commit = "cfcd1b1f"
-skripty = ["data/results/2026-12-18_pointer_slots/check_slots.py", "data/results/2026-12-18_pointer_slots/collisions.py", "data/results/2026-12-18_pointer_slots/slots.py"]
-soubory = ["align_it.tsv", "align_zl.tsv", "collision_plan.md", "hits_it.tsv", "hits_zl.tsv", "plan.md", "reproduce.sh", "rotations_it.tsv", "rotations_zl.tsv", "scores.tsv", "slots.tsv", "training_it.tsv", "training_zl.tsv", "types_it.tsv", "types_zl.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_slots/check_slots.py", "data/results/2026-12-18_pointer_slots/collisions.py", "data/results/2026-12-18_pointer_slots/slots.py"]
+files = ["align_it.tsv", "align_zl.tsv", "collision_plan.md", "hits_it.tsv", "hits_zl.tsv", "plan.md", "reproduce.sh", "rotations_it.tsv", "rotations_zl.tsv", "scores.tsv", "slots.tsv", "training_it.tsv", "training_zl.tsv", "types_it.tsv", "types_zl.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Previous constraints](../2026-12-18_pointer_constraints/README.md) ·

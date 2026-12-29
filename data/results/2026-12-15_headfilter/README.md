@@ -1,23 +1,23 @@
 # I520. Only 52 has zero local misses, but the deciding keem readings fall short of the support criterion (exploratory, post hoc after I519)
 
 ```toml
-datum = 2026-12-15
-jmeno = "headfilter"
-rodina = "astra"
-co = "Empty outer heads and the second offset"
-otazka = "Which second offsets are compatible with all three local constraints?"
-mira = "Counts of incompatible sites and folios per second offset"
-nula = "Group shuffles and uniform legal inputs at two settings, random placement of empty slots"
-kontrola = "Manual and alternate readings, internal triggers, same-page co-occurrence and error tolerances"
-skript = "data/results/2026-12-15_headfilter/witnesses.py"
-verdikt = "partly"
-vysledek = "52 misses none of 875 P sites, 33, 37 and 65 miss two each. Both are keem, one disputed. No third folio. A common second offset is an assumption."
-fakta = ["I520"]
-skripty = ["data/results/2026-12-15_headfilter/geometry.py", "data/results/2026-12-15_headfilter/reference.py", "data/results/2026-12-15_headfilter/transcription.py", "data/results/2026-12-15_headfilter/witnesses.py"]
+date = 2026-12-15
+name = "headfilter"
+family = "astra"
+what = "Empty outer heads and the second offset"
+question = "Which second offsets are compatible with all three local constraints?"
+measure = "Counts of incompatible sites and folios per second offset"
+null = "Group shuffles and uniform legal inputs at two settings, random placement of empty slots"
+control = "Manual and alternate readings, internal triggers, same-page co-occurrence and error tolerances"
+script = "data/results/2026-12-15_headfilter/witnesses.py"
+verdict = "partly"
+result = "52 misses none of 875 P sites, 33, 37 and 65 miss two each. Both are keem, one disputed. No third folio. A common second offset is an assumption."
+facts = ["I520"]
+scripts = ["data/results/2026-12-15_headfilter/geometry.py", "data/results/2026-12-15_headfilter/reference.py", "data/results/2026-12-15_headfilter/transcription.py", "data/results/2026-12-15_headfilter/witnesses.py"]
 commit = "699afff2"
-soubory = ["geometry_run.txt", "ranking.tsv", "reference_run.txt", "transcription_run.txt", "witnesses.tsv", "witnesses_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["geometry_run.txt", "ranking.tsv", "reference_run.txt", "transcription_run.txt", "witnesses.tsv", "witnesses_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) and [supplement](supplement.md) separate the discovery sample from the rest of the P lines. The +4 search was motivated by the empty-head calculation. It is an exploratory search for a witness. [I504](../2026-12-14_intersection/README.md) already selected six pairs with second offset 52 on overlapping material. This is not independent confirmation.

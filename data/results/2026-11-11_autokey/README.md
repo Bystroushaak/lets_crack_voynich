@@ -1,20 +1,20 @@
 # Autokey: a mark on the sign with which the previous word ends (11 Nov 2026)
 
 ```toml
-jmeno = "autokey"
-datum = 2026-11-11
-co = "The setting of the wheel changes from word to word: a mark of one ring of the wheel `12|3|4` lies on the sign with which the previous word ends (or starts), and the word must be written at that setting (one to three pieces, the sign under the mark is omitted). Tried for the rest of a word after `q`, after `ch` and for whole words without an instruction, each of the four rings separately."
-otazka = "Does the last sign of the previous word determine where the wheel stands when the next word is written?"
-mira = "For each ring the number of words that are written with the mark of that ring on the key sign (on any of its occurrences on the ring)."
-nula = "By the same code: the same keys dealt again among the same words (20 draws, for three runs 200). The words and the counts of keys stay, only who stands before whom is lost. Next to it the best single sign held for all words."
-kontrola = "No planted text. `tests/box/wheel/test_ways.py` (`dial_of` against the real wheel), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py autokey, module scripts/box/wheel/ways.py"
+name = "autokey"
+date = 2026-11-11
+what = "The setting of the wheel changes from word to word: a mark of one ring of the wheel `12|3|4` lies on the sign with which the previous word ends (or starts), and the word must be written at that setting (one to three pieces, the sign under the mark is omitted). Tried for the rest of a word after `q`, after `ch` and for whole words without an instruction, each of the four rings separately."
+question = "Does the last sign of the previous word determine where the wheel stands when the next word is written?"
+measure = "For each ring the number of words that are written with the mark of that ring on the key sign (on any of its occurrences on the ring)."
+null = "By the same code: the same keys dealt again among the same words (20 draws, for three runs 200). The words and the counts of keys stay, only who stands before whom is lost. Next to it the best single sign held for all words."
+control = "No planted text. `tests/box/wheel/test_ways.py` (`dial_of` against the real wheel), `tests/analysis/test_line_ways.py`."
+script = "scripts/analysis/kolo/line_ways.py autokey, module scripts/box/wheel/ways.py"
 commit = "e8cc66cb"
-verdikt = "no for this form (weak: without a planted check; 80 of 112 keys before `q` are `y`)"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading. `q`, key the last sign: by ring 67 / 71 / 61 / 81 words of 112, keys dealt again 64.0 / 71.5 / 63.4 / 79.4. Whole words: 489 / 473 / 437 / 565 of 988 against 488.9 / 457.4 / 424.4 / 550.6 (200 draws, all inside the range). A single sign held for all words always writes more than the key."
-fakta = ["I306"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 11 Nov 2026)"
+verdict = "no for this form (weak: without a planted check; 80 of 112 keys before `q` are `y`)"
+result = "f66r, f58r, f49v, f85r1 in his reading. `q`, key the last sign: by ring 67 / 71 / 61 / 81 words of 112, keys dealt again 64.0 / 71.5 / 63.4 / 79.4. Whole words: 489 / 473 / 437 / 565 of 988 against 488.9 / 457.4 / 424.4 / 550.6 (200 draws, all inside the range). A single sign held for all words always writes more than the key."
+facts = ["I306"]
+data_in_git = true
+filled = "by hand (wheel agent, 11 Nov 2026)"
 ```
 
 The script `scripts/analysis/kolo/line_ways.py autokey`, over `box.wheel.ways` (`Wired.dial_of`, `set_at`). Only pages in his reading: f66r, f58r, f49v, f85r1.

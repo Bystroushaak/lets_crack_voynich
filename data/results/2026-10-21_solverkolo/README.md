@@ -1,19 +1,19 @@
 # 2026-10-21 solverkolo
 
 ```toml
-[rodina]
+[family]
 id = "solverkolo"
-datum = 2026-10-21
+date = 2026-10-21
 title = "solver kolo · soft wheel HMM"
 description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/archive/solver_kolo.py)"
 zdroj = "docs/distributed/rodiny/rodiny.toml"
 listy = ["2026-10-22_solverkolo_B_summary", "2026-10-22_solverkolo_Bs_summary", "2026-10-22_solverkolo_motion", "2026-10-22_solverkolo_motion_m3"]
-soubory = ["solverkolo_jobs.txt"]
-verdikt = ""
-vysledek = "not written"
+files = ["solverkolo_jobs.txt"]
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-vyplneno = "auto"
+facts = []
+filled = "auto"
 ```
 
 Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.

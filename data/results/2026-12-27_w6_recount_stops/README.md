@@ -1,22 +1,22 @@
 # Independent recount of facts I679–I686 over `box.sources` (W6.RECOUNT.02)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "w6_recount_stops"
-rodina = ""
-co = "Independent committed recount over box.sources of the numbers quoted in facts I679-I686, with the W6 seam/run-of-e control reproduced first and a fact-vs-lab reconciliation table."
-otazka = "Can the wheel agent's recount behind facts I679-I686 be committed as a result folder (script, output, hash) and its numbers reconciled with the linked lab outputs?"
-mira = "Per fact: quoted numbers vs independent recount vs linked lab run.txt; W6 gate values (seam -y->q- pp; run-of-e share at line end vs same-page same-length deal, z)."
-nula = "Same-length words dealt from inside lines (global and same-page), within-paragraph deals of line starts, rewired rare-word graph inside pages, within-page label permutation; linked lab outputs as ground truth."
-kontrola = "Before manuscript numbers: W6 gate must reproduce B seam inside +24.9 pp, B run-of-e 11.0 % vs 25.0 +- 0.9 %, z -16.4 (ZL, 400 deals, seed 20261227), and a planted half-loss must give z < -8; the I680 synthetic plant must recover the planted +3 pp / -3 pp effects."
-skript = "data/results/2026-12-27_w6_recount_stops/recount_stops.py"
-verdikt = "partly"
-vysledek = "The committed recount passes the W6 gate (seam B +24.9 pp; run-of-e B 11.0 % vs 25.0 +- 0.9 %, z -16.4; plant z -22.7) and reproduces most quoted numbers within 0-2 points / 0.1-1.0 z, but I679's seam 0.224/0.026 bits is not reproduced by any tested definition, I685 and I686 quote two different line populations (1976 vs 1966 words in B, 1316 vs 1268 in A), I683's '3544 words' is 3476, and I681 is lab-sourced only."
-fakta = []
-skripty = ["data/results/2026-12-27_w6_recount_stops/recount_stops.py"]
-soubory = ["data/results/2026-12-27_w6_recount_stops/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "w6_recount_stops"
+family = ""
+what = "Independent committed recount over box.sources of the numbers quoted in facts I679-I686, with the W6 seam/run-of-e control reproduced first and a fact-vs-lab reconciliation table."
+question = "Can the wheel agent's recount behind facts I679-I686 be committed as a result folder (script, output, hash) and its numbers reconciled with the linked lab outputs?"
+measure = "Per fact: quoted numbers vs independent recount vs linked lab run.txt; W6 gate values (seam -y->q- pp; run-of-e share at line end vs same-page same-length deal, z)."
+null = "Same-length words dealt from inside lines (global and same-page), within-paragraph deals of line starts, rewired rare-word graph inside pages, within-page label permutation; linked lab outputs as ground truth."
+control = "Before manuscript numbers: W6 gate must reproduce B seam inside +24.9 pp, B run-of-e 11.0 % vs 25.0 +- 0.9 %, z -16.4 (ZL, 400 deals, seed 20261227), and a planted half-loss must give z < -8; the I680 synthetic plant must recover the planted +3 pp / -3 pp effects."
+script = "data/results/2026-12-27_w6_recount_stops/recount_stops.py"
+verdict = "partly"
+result = "The committed recount passes the W6 gate (seam B +24.9 pp; run-of-e B 11.0 % vs 25.0 +- 0.9 %, z -16.4; plant z -22.7) and reproduces most quoted numbers within 0-2 points / 0.1-1.0 z, but I679's seam 0.224/0.026 bits is not reproduced by any tested definition, I685 and I686 quote two different line populations (1976 vs 1966 words in B, 1316 vs 1268 in A), I683's '3544 words' is 3476, and I681 is lab-sourced only."
+facts = []
+scripts = ["data/results/2026-12-27_w6_recount_stops/recount_stops.py"]
+files = ["data/results/2026-12-27_w6_recount_stops/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Brick: `W6.RECOUNT.02` (parent `W6.CONTROL.01`). Commit at run: `a90339c6`.

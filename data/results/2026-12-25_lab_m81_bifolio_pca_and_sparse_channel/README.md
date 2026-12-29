@@ -1,22 +1,22 @@
 # M81 (Wave 3 — Family G4, `tasks/15`): Geometry of 36 Complete Bifolia & Sparse 10–20% Channel Hunt
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m81_bifolio_pca_and_sparse_channel"
-rodina = "astrolab_lab"
-co = "The 6-knob bifolio vectors [-aiin, o-, -y, ee, -edy, k/kt] of 36 complete bifolia (22 Currier A, 14 Currier B), tested for 2-3 discrete clusters against a same-covariance Gaussian null, plus a cross-bifolio rare-company z for five 10-20% carrier subsets (p/f words, first line, len >= 7, k/t, mid-rare tokens)."
-otazka = "Does the bifolio knob space form discrete clusters (2-3 wheel settings) or a continuous unimodal cloud, and can a message hide in a 10-20% carrier subset invisible to whole-text task-10?"
-mira = "Silhouette Sil2 / Sil3, kurtosis, bimodality coefficient BC, PC1/PC2 share and cross-half XHalf2 for the bifolio space; cross-bifolio rare-company z per carrier subset (ZL and IT)."
-nula = "40x same-covariance Gaussian null for Sil2 (p out of 40) and 60x within-quire rewiring for the carrier subsets."
-kontrola = "Not decided: the 100% RT plants PLANT_DISC_2 (Sil2 0.439 vs 0.378, p = 6/40) and PLANT_DISC_3 (0.442 vs 0.356, p = 1/40) are only weakly (K = 2) or moderately (K = 3) separated from the Gaussian null, so the discrete-cluster test is not shown to detect a 2-cluster plant; the sparse-channel plant PLANT_LAT15 is clearly detected (SUB_FIRST_LINE z = +18.70)."
-skript = "data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/machine.py"
-verdikt = "open"
-vysledek = "ALL_AB ZL / IT: kurtosis +0.22 / +0.52, BC 0.34 / 0.33 and Sil2 0.223 / 0.207 vs the Gaussian null 0.244 (p = 30 / 37 of 40), so no discrete states; SUB_PF z = +0.83 / +0.10 (B) and SUB_FIRST_LINE +1.49..+1.68 (B) against +4.26 and +18.70 in the plant."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m81_bifolio_pca_and_sparse_channel"
+family = "astrolab_lab"
+what = "The 6-knob bifolio vectors [-aiin, o-, -y, ee, -edy, k/kt] of 36 complete bifolia (22 Currier A, 14 Currier B), tested for 2-3 discrete clusters against a same-covariance Gaussian null, plus a cross-bifolio rare-company z for five 10-20% carrier subsets (p/f words, first line, len >= 7, k/t, mid-rare tokens)."
+question = "Does the bifolio knob space form discrete clusters (2-3 wheel settings) or a continuous unimodal cloud, and can a message hide in a 10-20% carrier subset invisible to whole-text task-10?"
+measure = "Silhouette Sil2 / Sil3, kurtosis, bimodality coefficient BC, PC1/PC2 share and cross-half XHalf2 for the bifolio space; cross-bifolio rare-company z per carrier subset (ZL and IT)."
+null = "40x same-covariance Gaussian null for Sil2 (p out of 40) and 60x within-quire rewiring for the carrier subsets."
+control = "Not decided: the 100% RT plants PLANT_DISC_2 (Sil2 0.439 vs 0.378, p = 6/40) and PLANT_DISC_3 (0.442 vs 0.356, p = 1/40) are only weakly (K = 2) or moderately (K = 3) separated from the Gaussian null, so the discrete-cluster test is not shown to detect a 2-cluster plant; the sparse-channel plant PLANT_LAT15 is clearly detected (SUB_FIRST_LINE z = +18.70)."
+script = "data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/machine.py"
+verdict = "open"
+result = "ALL_AB ZL / IT: kurtosis +0.22 / +0.52, BC 0.34 / 0.33 and Sil2 0.223 / 0.207 vs the Gaussian null 0.244 (p = 30 / 37 of 40), so no discrete states; SUB_PF z = +0.83 / +0.10 (B) and SUB_FIRST_LINE +1.49..+1.68 (B) against +4.26 and +18.70 in the plant."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/machine.py"]
+files = ["data/results/2026-12-25_lab_m81_bifolio_pca_and_sparse_channel/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m81_bifolio_pca_and_sparse_channel, lab code M81), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

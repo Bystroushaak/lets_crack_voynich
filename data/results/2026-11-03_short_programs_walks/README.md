@@ -1,21 +1,21 @@
 # 2026-11-03 short_programs_walks
 
 ```toml
-jmeno = "short_programs_walks"
-datum = 2026-11-03
-co = "Short programs with a state by quadrants (the quadrant of the row shifts during writing) and reading through cuts; practical gate: is the planted text legible in what the cracker shows?"
-otazka = "Does the cracker, without knowing the program, key and setting, find the planted text legibly on the screen, for a fixed quadrant, for paths by quadrants and for cuts, clean and with scribe errors?"
-mira = "Legibly = except for duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold in the header of the printout before the run). Screen = order by V (bits of the best path), place of the first legible program."
-nula = "None for the gate; reserve: pieces dealt among the words by the same reader (reserve_run.txt)."
-kontrola = "This is a check: 54 plants (fixed quadrant, paths by quadrants, cuts; favourable and valid draws; clean and with 4 % errors and F 0.1), Latin left out of the models, shape of f58r. Round trip for 17 shapes of paths in the tests."
-skript = "scripts/bruteforcers/short_programs/practical.py"
+name = "short_programs_walks"
+date = 2026-11-03
+what = "Short programs with a state by quadrants (the quadrant of the row shifts during writing) and reading through cuts; practical gate: is the planted text legible in what the cracker shows?"
+question = "Does the cracker, without knowing the program, key and setting, find the planted text legibly on the screen, for a fixed quadrant, for paths by quadrants and for cuts, clean and with scribe errors?"
+measure = "Legibly = except for duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold in the header of the printout before the run). Screen = order by V (bits of the best path), place of the first legible program."
+null = "None for the gate; reserve: pieces dealt among the words by the same reader (reserve_run.txt)."
+control = "This is a check: 54 plants (fixed quadrant, paths by quadrants, cuts; favourable and valid draws; clean and with 4 % errors and F 0.1), Latin left out of the models, shape of f58r. Round trip for 17 shapes of paths in the tests."
+script = "scripts/bruteforcers/short_programs/practical.py"
 commit = "15151475"
-verdikt = "partly"
-vysledek = "Clean text is read where the text allows: fixed favourable 5/5 in 1st place, valid 2/5, a fixed cut as output 3/3, paths by quadrants 6/15, while the true program is first on the screen in 15/15. With scribe errors 0/30, not even the true key reads (words with a foreign sign are not read). Free cuts across the thread 0/3: a false key has 14 to 72 bits more than the truth."
-fakta = ["I259", "I260", "I261", "I262"]
-soubory = ["practical_run.txt", "practical_rows.jsonl", "practical_final_run.txt", "practical_final_rows.jsonl", "reserve_run.txt", "false_programs_run.txt", "wave_cost_run.txt", "aims_run.txt", "list_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 3 Nov 2026)"
+verdict = "partly"
+result = "Clean text is read where the text allows: fixed favourable 5/5 in 1st place, valid 2/5, a fixed cut as output 3/3, paths by quadrants 6/15, while the true program is first on the screen in 15/15. With scribe errors 0/30, not even the true key reads (words with a foreign sign are not read). Free cuts across the thread 0/3: a false key has 14 to 72 bits more than the truth."
+facts = ["I259", "I260", "I261", "I262"]
+files = ["practical_run.txt", "practical_rows.jsonl", "practical_final_run.txt", "practical_final_rows.jsonl", "reserve_run.txt", "false_programs_run.txt", "wave_cost_run.txt", "aims_run.txt", "list_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 3 Nov 2026)"
 ```
 
 **What was done.** The cracker was given a plant and did not know the program, key or setting. It searched three spaces: 1,519 programs with a fixed quadrant, 336 bases × paths by quadrants up to period 3 (from the beginning of a word or line up to period 2) and `any` in its own table. On every plant a program given with an unknown key and the true key also run separately, to show what the text allows at all. The main run went over the code `f556af85` (before P-A and the aim axis); the check over the final code (`15151475`, 8 plants) is in `practical_final_*`.

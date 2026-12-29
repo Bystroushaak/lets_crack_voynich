@@ -1,23 +1,23 @@
 # Two spokes under one aiin (I560)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "twospokes"
-rodina = "astra"
-co = "Replace the two added arrows of I555 with an i count and a copy command at a numbered contact."
-otazka = "Can an operator decode an unspaced message, and do the same rules distinguish manuscript i counts?"
-mira = "Complete invertible tables, suffix ambiguity, manuscript paths and forced contacts under two orientations."
-nula = "Ordinary I555 and no arrows. Permute i lengths within page and masked word. Compare fixed and unconstrained spelling."
-kontrola = "Exhaust finite unmatched suffixes, replay counterexamples, check short messages and 1200 folded letters. Compare joint length masks with direct counts."
-skript = "data/results/2026-12-17_twospokes/writer_test.py"
-verdikt = "partly"
-vysledek = "24 arrow-free tables encode all 17 letters and uniquely decode joined messages from a known start. None reads a complete strip. With free fragments the best orientation passes 2008 of 4946 strips, matched mean 2003.356."
-fakta = ["I560"]
+date = "2026-12-17"
+name = "twospokes"
+family = "astra"
+what = "Replace the two added arrows of I555 with an i count and a copy command at a numbered contact."
+question = "Can an operator decode an unspaced message, and do the same rules distinguish manuscript i counts?"
+measure = "Complete invertible tables, suffix ambiguity, manuscript paths and forced contacts under two orientations."
+null = "Ordinary I555 and no arrows. Permute i lengths within page and masked word. Compare fixed and unconstrained spelling."
+control = "Exhaust finite unmatched suffixes, replay counterexamples, check short messages and 1200 folded letters. Compare joint length masks with direct counts."
+script = "data/results/2026-12-17_twospokes/writer_test.py"
+verdict = "partly"
+result = "24 arrow-free tables encode all 17 letters and uniquely decode joined messages from a known start. None reads a complete strip. With free fragments the best orientation passes 2008 of 4946 strips, matched mean 2003.356."
+facts = ["I560"]
 commit = "e712e014"
-skripty = ["data/results/2026-12-17_twospokes/writer_test.py", "data/results/2026-12-17_twospokes/context_check.py", "data/results/2026-12-17_twospokes/transfer.py", "data/results/2026-12-17_twospokes/joint.py", "data/results/2026-12-17_twospokes/demo.py"]
-soubory = ["plan.md", "transfer_plan.md", "permutation_plan.md", "writers.tsv", "duplicates.tsv", "writer.txt", "contacts.tsv", "context.txt", "lengths.tsv", "strips.tsv", "sites.tsv", "transfer.tsv", "transfer.txt", "joint.tsv", "joint.txt", "demo.tsv", "prefix.tsv", "demo.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_twospokes/writer_test.py", "data/results/2026-12-17_twospokes/context_check.py", "data/results/2026-12-17_twospokes/transfer.py", "data/results/2026-12-17_twospokes/joint.py", "data/results/2026-12-17_twospokes/demo.py"]
+files = ["plan.md", "transfer_plan.md", "permutation_plan.md", "writers.tsv", "duplicates.tsv", "writer.txt", "contacts.tsv", "context.txt", "lengths.tsv", "strips.tsv", "sites.tsv", "transfer.tsv", "transfer.txt", "joint.tsv", "joint.txt", "demo.tsv", "prefix.tsv", "demo.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **A stroke count can do useful work in a cipher built from this grid.**

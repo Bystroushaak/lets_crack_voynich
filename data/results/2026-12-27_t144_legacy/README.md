@@ -1,22 +1,22 @@
 # T144 challenger: the negative turn result holds under the legacy 22-group wheel grouping and under the IT transcription; the rs_hook variant is void (plant gate 3/5, low power)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "t144_legacy"
-rodina = ""
-co = "Reruns the T144 turn scan of mark groups between rings 1 and 3 (68 turns) under the legacy 22-group wheel grouping, under rs_hook readings and under the IT transcription, each with its own 2000-draw N_words and N_all nulls and 5 planted turns."
-otazka = "Does the T144 verdict (no turn of ring 3 against ring 1 unites the mark groups of rings 1 and 3 with the seam beyond a dealt wheel; W4.MACHINE.01) change under the legacy wheel grouping (seam_table.ring_items / seam_table.groups, 22 groups), under rs_hook readings, or under the IT transcription?"
-mira = "hits(k) = number of the groups whose cross-ring partner under turn k is a word with seam_table.fit >= 0.5 (same fit as I90); maximum over 68 turns, drawn turn k=0, max mean fit, sum and normalised rate over turns, frame hits; scan size 68 x 22 = 1496 pairs (legacy) or 68 x 20 = 1360 pairs (canonical grouping)."
-nula = "2000 draws each per variant, fresh seeds: N_words (word texts dealt among word slots within each ring, marks stay) and N_all (all item texts with their word/mark class dealt among all slots within each ring), each taking the maximum over the 68 turns; p = (1 + count of null >= observed) / (draws + 1)."
-kontrola = "Mechanical plant at k* in {5, 17, 29, 34, 51} per variant: fitting wheel words are put into the partner slots at k*; the gate needs the planted turn as the unique best turn with hits above the 95th percentile of the N_words null maxima and p <= 0.05. Legacy 5/5, IT 5/5, canonical sanity check 5/5; rs_hook 3/5 (k*=34 and k*=51 give 9 hits, p=0.1059, while the smallest hit count with p <= 0.05 under the rs_hook N_words null is 10), so the rs_hook manuscript p is void."
-skript = "data/results/2026-12-27_t144_legacy/t144_legacy.py"
-verdikt = "partly"
-vysledek = "Legacy grouping (22 groups, plant 5/5): best turn k=18 has 7/22 hits (p 0.9530 N_words / 0.4568 N_all) and drawn k=0 has 4 (p 0.4808 / 0.3173), verdict no. IT transcription (plant 5/5): best turn k=22 has 8/20 hits (p 0.2174 / 0.0990) and drawn k=0 has 3 (p 0.4918 / 0.4958), verdict no. rs_hook: control failed 3/5 (low power of the 9-hit planted turns), so that variant is inconclusive; the negative T144 verdict is unchanged in the two variants whose controls passed."
-fakta = []
-skripty = ["data/results/2026-12-27_t144_legacy/t144_legacy.py"]
-soubory = ["data/results/2026-12-27_t144_legacy/t144_legacy_run.txt", "data/results/2026-12-27_t144_legacy/t144_legacy_canon_check_run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "t144_legacy"
+family = ""
+what = "Reruns the T144 turn scan of mark groups between rings 1 and 3 (68 turns) under the legacy 22-group wheel grouping, under rs_hook readings and under the IT transcription, each with its own 2000-draw N_words and N_all nulls and 5 planted turns."
+question = "Does the T144 verdict (no turn of ring 3 against ring 1 unites the mark groups of rings 1 and 3 with the seam beyond a dealt wheel; W4.MACHINE.01) change under the legacy wheel grouping (seam_table.ring_items / seam_table.groups, 22 groups), under rs_hook readings, or under the IT transcription?"
+measure = "hits(k) = number of the groups whose cross-ring partner under turn k is a word with seam_table.fit >= 0.5 (same fit as I90); maximum over 68 turns, drawn turn k=0, max mean fit, sum and normalised rate over turns, frame hits; scan size 68 x 22 = 1496 pairs (legacy) or 68 x 20 = 1360 pairs (canonical grouping)."
+null = "2000 draws each per variant, fresh seeds: N_words (word texts dealt among word slots within each ring, marks stay) and N_all (all item texts with their word/mark class dealt among all slots within each ring), each taking the maximum over the 68 turns; p = (1 + count of null >= observed) / (draws + 1)."
+control = "Mechanical plant at k* in {5, 17, 29, 34, 51} per variant: fitting wheel words are put into the partner slots at k*; the gate needs the planted turn as the unique best turn with hits above the 95th percentile of the N_words null maxima and p <= 0.05. Legacy 5/5, IT 5/5, canonical sanity check 5/5; rs_hook 3/5 (k*=34 and k*=51 give 9 hits, p=0.1059, while the smallest hit count with p <= 0.05 under the rs_hook N_words null is 10), so the rs_hook manuscript p is void."
+script = "data/results/2026-12-27_t144_legacy/t144_legacy.py"
+verdict = "partly"
+result = "Legacy grouping (22 groups, plant 5/5): best turn k=18 has 7/22 hits (p 0.9530 N_words / 0.4568 N_all) and drawn k=0 has 4 (p 0.4808 / 0.3173), verdict no. IT transcription (plant 5/5): best turn k=22 has 8/20 hits (p 0.2174 / 0.0990) and drawn k=0 has 3 (p 0.4918 / 0.4958), verdict no. rs_hook: control failed 3/5 (low power of the 9-hit planted turns), so that variant is inconclusive; the negative T144 verdict is unchanged in the two variants whose controls passed."
+facts = []
+scripts = ["data/results/2026-12-27_t144_legacy/t144_legacy.py"]
+files = ["data/results/2026-12-27_t144_legacy/t144_legacy_run.txt", "data/results/2026-12-27_t144_legacy/t144_legacy_canon_check_run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 **Where the question comes from.** Challenger brief `W6.CHAL.W4M01.LEGACY` for brick `W4.MACHINE.01` (T144, "Wheel plan 3: frame and seam under a turn"). The parent test found no turn of ring 3 against ring 1 that unites the 20 canonical mark groups of rings 1 and 3 with the seam better than a dealt wheel (best turn k=22, 7/20 hits, p 0.609 / 0.270; drawn k=0, 2 hits, p 0.786 / 0.752; plant 5/5). This brick asks whether that verdict depends on (a) the grouping of the marks (the legacy `seam_table.ring_items` / `seam_table.groups` reading gives 22 groups from raw `f57v_prstence.tsv` texts, splitting canonical `saly`, `dydas`, `saiin` into `sal`+`y`, `dy`+`das`, `s`+`aiin`), (b) the canon rule that `r` and `s` are distinct (`rs_hook` reads bare r/s as either), or (c) the transcription (IT instead of REVA).

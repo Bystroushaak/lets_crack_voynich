@@ -1,22 +1,22 @@
 # M119 (Task 39): Stateful `Carrier + Edit` in runs of the same carrier stem (`e`-count, `i`-count, `-eody ↔ -edy`) in clean prose `P*` (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m119_stateful_carrier_edit_runs"
-rodina = "astrolab_lab"
-co = "Test of a stateful `Carrier + Edit` along runs of the same carrier stem in clean prose of Currier B, on three axes (`e`-count, `i`-count, the `o` insert `-eody ↔ -edy`)."
-otazka = "Does the edit value (`e`, `i`, `o` insert) of a carrier stem stick, drift or carry information from one occurrence of the same stem to the next in a paragraph?"
-mira = "`T1_STICK`, `T2_DRIFT` and `T3_MI_mb` (z, p/200) along runs of the same carrier stem (`same_carrier`) and across different stems (`diff_carrier`)."
-nula = "200x permutation of the edit values inside every paragraph and carrier stem (keeps the exact count of `e=1/2/3`, `i=1/2/3`, `-edy/-eody` for every stem in the paragraph)."
-kontrola = "2x 100.0 % RT plants: `PLANT_MARKOV` (memory `0.45`: `e` `T1 +4.85, z=+9.8, 0/200`, `T3 +96.05 mbit, 0/200`; `o` `T1 +0.51, z=+2.5, 1/200`) and `PLANT_DECAY` (decay `3→2→1`: `T2_DRIFT +5.32, z=+5.3, 0/200`)."
-skript = "data/results/2026-12-26_lab_m119_stateful_carrier_edit_runs/machine.py"
-verdikt = "no"
-vysledek = "A stateful `Carrier + Edit` in runs of the same carrier stem is a clean zero on all three axes in Currier B (`ZL`+`IT` and the anchors `f66r/f85r1/f57r`; `p = 9–197/200`); the only significant trend lives between different stems across the line/paragraph (`diff_carrier` `T2_DRIFT`: decrease of `ee` `+0.73, 1/200` and of `-eody → -edy` `+0.98/+1.00, 0/200` with `T3_MI` zero)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m119_stateful_carrier_edit_runs/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m119_stateful_carrier_edit_runs"
+family = "astrolab_lab"
+what = "Test of a stateful `Carrier + Edit` along runs of the same carrier stem in clean prose of Currier B, on three axes (`e`-count, `i`-count, the `o` insert `-eody ↔ -edy`)."
+question = "Does the edit value (`e`, `i`, `o` insert) of a carrier stem stick, drift or carry information from one occurrence of the same stem to the next in a paragraph?"
+measure = "`T1_STICK`, `T2_DRIFT` and `T3_MI_mb` (z, p/200) along runs of the same carrier stem (`same_carrier`) and across different stems (`diff_carrier`)."
+null = "200x permutation of the edit values inside every paragraph and carrier stem (keeps the exact count of `e=1/2/3`, `i=1/2/3`, `-edy/-eody` for every stem in the paragraph)."
+control = "2x 100.0 % RT plants: `PLANT_MARKOV` (memory `0.45`: `e` `T1 +4.85, z=+9.8, 0/200`, `T3 +96.05 mbit, 0/200`; `o` `T1 +0.51, z=+2.5, 1/200`) and `PLANT_DECAY` (decay `3→2→1`: `T2_DRIFT +5.32, z=+5.3, 0/200`)."
+script = "data/results/2026-12-26_lab_m119_stateful_carrier_edit_runs/machine.py"
+verdict = "no"
+result = "A stateful `Carrier + Edit` in runs of the same carrier stem is a clean zero on all three axes in Currier B (`ZL`+`IT` and the anchors `f66r/f85r1/f57r`; `p = 9–197/200`); the only significant trend lives between different stems across the line/paragraph (`diff_carrier` `T2_DRIFT`: decrease of `ee` `+0.73, 1/200` and of `-eody → -edy` `+0.98/+1.00, 0/200` with `T3_MI` zero)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m119_stateful_carrier_edit_runs/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m119_stateful_carrier_edit_runs), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

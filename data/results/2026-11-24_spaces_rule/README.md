@@ -1,21 +1,21 @@
 # 2026-11-24 spaces_rule
 
 ```toml
-jmeno = "spaces_rule"
-datum = 2026-11-24
-co = "The space between words as the output of a rule over a stream of signs: a line fused into a stream of canon units and the simplest space rules return it back; the same rule on the rings of the wheel read round and round as a stream"
-otazka = "Is the space in the text the output of a rule over a stream of signs (then a \"word\" is not a unit of transcription from the wheel and nothing is \"cut\"), or does it carry its own information? RemoteFox on 8 Nov 10:44 (`remotefox/loupani_obalky_teorie.toml`, L20): \"Voynichese can be fused all together, and some relatively primitive model can recover the spaces between words with almost 100% success\""
-mira = "Precision and recall of word boundaries and the share of words returned whole (both edges found, no false boundary inside). Rules: (i) pair sign before · sign after, (ii) a window of two signs from each side, (iii) three signs from each side; a space where the learning text has it in more than half of the spaces with the same surroundings, (ii) and (iii) back off to a smaller window when the given surroundings have not been seen at least twice. Learned on some pages, measured on others."
-nula = "The manuscript (ZL) with spaces in each line dealt anew: the same stream, lengths of the words of the line in a new order. On the rings: items of the same ring in a new order (200)."
-kontrola = "The same code on Latin and on Middle High German (MHG) written into the 17 classes of the row (`latin17.fold`) with their spaces, and on Latin by its letters; 35 thousand words each, learned on some blocks of 50 lines, measured on others. The check passed: languages in 17 classes have a recall of the pair rule 0.38 and 0.54, null 0.003."
-skript = "`workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (a probe, not a component)"
+name = "spaces_rule"
+date = 2026-11-24
+what = "The space between words as the output of a rule over a stream of signs: a line fused into a stream of canon units and the simplest space rules return it back; the same rule on the rings of the wheel read round and round as a stream"
+question = "Is the space in the text the output of a rule over a stream of signs (then a \"word\" is not a unit of transcription from the wheel and nothing is \"cut\"), or does it carry its own information? RemoteFox on 8 Nov 10:44 (`remotefox/loupani_obalky_teorie.toml`, L20): \"Voynichese can be fused all together, and some relatively primitive model can recover the spaces between words with almost 100% success\""
+measure = "Precision and recall of word boundaries and the share of words returned whole (both edges found, no false boundary inside). Rules: (i) pair sign before · sign after, (ii) a window of two signs from each side, (iii) three signs from each side; a space where the learning text has it in more than half of the spaces with the same surroundings, (ii) and (iii) back off to a smaller window when the given surroundings have not been seen at least twice. Learned on some pages, measured on others."
+null = "The manuscript (ZL) with spaces in each line dealt anew: the same stream, lengths of the words of the line in a new order. On the rings: items of the same ring in a new order (200)."
+control = "The same code on Latin and on Middle High German (MHG) written into the 17 classes of the row (`latin17.fold`) with their spaces, and on Latin by its letters; 35 thousand words each, learned on some blocks of 50 lines, measured on others. The check passed: languages in 17 classes have a recall of the pair rule 0.38 and 0.54, null 0.003."
+script = "`workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (a probe, not a component)"
 commit = "see git log"
-verdikt = "holds for the most part: the space is returned by the context of two signs with precision 0.90 and completeness 0.88 (languages in 17 classes completeness 0.38 to 0.78, null 0.04 and lower); the rest is open, not random (`l` inside a word, `y` before a gallows, uncertain spaces of the transcription)"
-vysledek = "ZL, pair rule 0.862 / 0.855, 68 % words whole; window 2+2 0.899 / 0.881, 74 %; f66r from paper window 0.904 / 0.922, 82 %; Latin in 17 classes 0.735 / 0.378 (window 0.808 / 0.649), MHG 0.723 / 0.544; null 0.28 / 0.003. Uncertain spaces (`,`) are returned by the rule only in 0.52. A false space after `l` inside a word 0.187 of spaces against 0.032 mean; boundaries of items of ring 1 are not the place of errors (0.095 against 0.129 for shuffled orders). Ring 1 as a stream: the rule puts spaces at the boundaries of items less than at items in a new order (0.53 against 0.62, 197 of 200)"
-fakta = ["I372"]
-soubory = ["spaces_measure_run.txt", "spaces_show_run.txt", "spaces_rings_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of thread b0 (worktree `zdi_1124`), 24 Nov 2026; FAKTA is written by the wheel agent"
+verdict = "holds for the most part: the space is returned by the context of two signs with precision 0.90 and completeness 0.88 (languages in 17 classes completeness 0.38 to 0.78, null 0.04 and lower); the rest is open, not random (`l` inside a word, `y` before a gallows, uncertain spaces of the transcription)"
+result = "ZL, pair rule 0.862 / 0.855, 68 % words whole; window 2+2 0.899 / 0.881, 74 %; f66r from paper window 0.904 / 0.922, 82 %; Latin in 17 classes 0.735 / 0.378 (window 0.808 / 0.649), MHG 0.723 / 0.544; null 0.28 / 0.003. Uncertain spaces (`,`) are returned by the rule only in 0.52. A false space after `l` inside a word 0.187 of spaces against 0.032 mean; boundaries of items of ring 1 are not the place of errors (0.095 against 0.129 for shuffled orders). Ring 1 as a stream: the rule puts spaces at the boundaries of items less than at items in a new order (0.53 against 0.62, 197 of 200)"
+facts = ["I372"]
+files = ["spaces_measure_run.txt", "spaces_show_run.txt", "spaces_rings_run.txt"]
+data_in_git = true
+filled = "subagent of thread b0 (worktree `zdi_1124`), 24 Nov 2026; FAKTA is written by the wheel agent"
 ```
 
 **Why.** Inventory of load-bearing assumptions on 24 Nov: all families stand on the space being a boundary of a unit (a word), and nobody tried to knock it down. RemoteFox on 24 Nov: "I don't know why it either cuts the words, or makes the words look like Voynichese even without cutting". The old model `scripts/archive/analysis/found_spaces.py` and `space_info.py` (EVA, old reading: 94 to 96 % of spaces from two signs from each side); here in today's canon and with a check by languages.

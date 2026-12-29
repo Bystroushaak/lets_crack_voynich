@@ -40,7 +40,7 @@ def render(args: dict, data: dict[Path, str]) -> str:
     written = defaultdict(list)
     unwritten = []
     for run in runs:
-        if run.header.get("vysledek", NOT_WRITTEN) in NOT_WRITTEN_FORMS:
+        if run.header.get("result", NOT_WRITTEN) in NOT_WRITTEN_FORMS:
             unwritten.append(run)
         else:
             written[run.day].append(run)
@@ -72,14 +72,14 @@ def read_runs(data: dict[Path, str]) -> list[Run]:
     """Every run with its header; the READMEs of family wrappers are no runs."""
     runs = []
     for path, text in data.items():
-        header = parse_header(text)
+        header = parse_header(text, path.as_posix())
         if header is None:
             raise ValueError(f"{path.as_posix()}: no ```toml header")
-        if isinstance(header.get("rodina"), dict):
+        if isinstance(header.get("family"), dict):
             continue
 
         folder = path.parent.relative_to(RESULTS).as_posix()
-        runs.append(Run(folder=folder, day=str(header["datum"]), header=header))
+        runs.append(Run(folder=folder, day=str(header["date"]), header=header))
 
     return runs
 
@@ -88,7 +88,7 @@ def select_runs(runs: list[Run], args: dict) -> list[Run]:
     first_day = str(args.get("od", ""))
     families = as_list(args["rodina"]) if "rodina" in args else None
     chosen = [
-        run for run in runs if run.day >= first_day and (families is None or run.header.get("rodina") in families)
+        run for run in runs if run.day >= first_day and (families is None or run.header.get("family") in families)
     ]
     if not chosen:
         filters = {name: value for name, value in args.items() if not name.startswith("_")}
@@ -110,7 +110,7 @@ def same_sentences(runs: list[Run]) -> list[list[Run]]:
     together = defaultdict(list)
     for run in sorted(runs, key=lambda run: run.folder):
         header = run.header
-        together[what_of(run), header.get("verdikt"), tuple(header.get("fakta", []))].append(run)
+        together[what_of(run), header.get("verdict"), tuple(header.get("facts", []))].append(run)
 
     return list(together.values())
 
@@ -118,8 +118,8 @@ def same_sentences(runs: list[Run]) -> list[list[Run]]:
 def sentence(runs: list[Run]) -> str:
     """One sentence for runs that read the same; the link of each is the name of its run when there are more."""
     header = runs[0].header
-    verdict = f"**{header['verdikt']}**" if header.get("verdikt") else "no verdict"
-    codes = header.get("fakta", [])
+    verdict = f"**{header['verdict']}**" if header.get("verdict") else "no verdict"
+    codes = header.get("facts", [])
     facts = f"; FAKTA {', '.join(codes)}" if codes else ""
     if len(runs) == 1:
         links = f"[README]({runs[0].readme})"
@@ -129,11 +129,11 @@ def sentence(runs: list[Run]) -> str:
 
 
 def name_of(run: Run) -> str:
-    return run.header.get("jmeno", posixpath.basename(run.folder))
+    return run.header.get("name", posixpath.basename(run.folder))
 
 
 def what_of(run: Run) -> str:
-    what = run.header.get("co", NOT_WRITTEN)
+    what = run.header.get("what", NOT_WRITTEN)
     if what in NOT_WRITTEN_FORMS:
         return f"`{name_of(run)}`"
 
@@ -164,7 +164,7 @@ def unwritten_lines(runs: list[Run]) -> list[str]:
     for wrapper, members in by_wrapper.items():
         if wrapper and len(members) > 1:
             last = max(run.day for run in members)
-            family = members[0].header.get("rodina") or posixpath.basename(wrapper)
+            family = members[0].header.get("family") or posixpath.basename(wrapper)
             readme = f"{RESULTS.as_posix()}/{wrapper}/README.md"
             line = f"- **{day_label(last)}** · family `{family}`: {count_of_runs(len(members))} · [README]({readme})"
             dated.append((last, wrapper, line))

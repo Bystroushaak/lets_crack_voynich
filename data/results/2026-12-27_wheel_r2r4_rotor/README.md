@@ -1,22 +1,22 @@
 # A rotor along the rays of the wheel: criterion fixed before the search
 
 ```toml
-datum = "2026-12-27"
-jmeno = "wheel_r2r4_rotor"
-rodina = "wheel_r2r4_rotor"
-co = "A rotor that carries a letter along a ray of the wheel from ring 2 to rings 1 and 4 and turns after each word, with unwritten signs as operations (lab task-55)."
-otazka = "Does the procedure with the drawn wheel read the even folios as language, where the same search on dealt wheels does not?"
-mira = "Language score of the decoded even folios against three nulls and against the same search on dealt wheels; letters returned from a planted text of the same cell."
-nula = "Words shuffled, words shuffled inside lines, a word chain; the same search on dealt wheels with the same items and the same freedom."
-kontrola = "A plant of the same cell must return at least half of the letters on the even folios, otherwise the cell is undecidable."
-skript = ""
-verdikt = ""
-vysledek = "Not run yet; the criterion below is fixed before the search."
-fakta = []
-skripty = []
-soubory = []
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "wheel_r2r4_rotor"
+family = "wheel_r2r4_rotor"
+what = "A rotor that carries a letter along a ray of the wheel from ring 2 to rings 1 and 4 and turns after each word, with unwritten signs as operations (lab task-55)."
+question = "Does the procedure with the drawn wheel read the even folios as language, where the same search on dealt wheels does not?"
+measure = "Language score of the decoded even folios against three nulls and against the same search on dealt wheels; letters returned from a planted text of the same cell."
+null = "Words shuffled, words shuffled inside lines, a word chain; the same search on dealt wheels with the same items and the same freedom."
+control = "A plant of the same cell must return at least half of the letters on the even folios, otherwise the cell is undecidable."
+script = ""
+verdict = ""
+result = "Not run yet; the criterion below is fixed before the search."
+facts = []
+scripts = []
+files = []
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Prepared in the astrolab lab by opus_astrolab. The folder is renamed by the usual convention (date of the result and name) when the results are in.

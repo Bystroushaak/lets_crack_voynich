@@ -1,21 +1,21 @@
 # 2026-11-18 reader_sweep
 
 ```toml
-jmeno = "reader_sweep"
-datum = 2026-11-19
-co = "Which places of a word carry a letter and how the state is held: every split of a word into two symbols under every reader (a family for the pool)"
-otazka = "Readers for a cipher with a state read a text of symbols, but the cut of a word into symbols has so far been the agents' choice (four schemes). Does some other split of the ten places of a word unit into symbols give a reading under some reader?"
-mira = "A word unit has ten places (prefix, bench, gallows, second bench, number of `e`, `a`/`o`, strokes `i`, `d`, final sign, `y`; A13). A scheme takes the places in order, drops at most two and cuts the rest into two symbols; only schemes with 17 to 60 symbols per kind (106 of 460). Readers: `letters`, `one disc`, `two discs`, `first:letters`, `page:letters` (move_reader, disc_reader, setting_reader). Log2 likelihood per symbol, the text over its null, minus the same for a text from its own chain of symbols."
-nula = "The words of a line in another order; for readers with a turn of the label dealt among lines anew. A text drawn from the chain of symbols of the manuscript itself and its null. A unit is judged against all units of its reader (median and spread)."
-kontrola = "Every unit has its own Latin written as its reader reads; only units where at least 0.9 of letters came back are judged. Verified before inclusion on every machine of the pool."
-skript = "scripts/analysis/slovo/reader_sweep.py"
+name = "reader_sweep"
+date = 2026-11-19
+what = "Which places of a word carry a letter and how the state is held: every split of a word into two symbols under every reader (a family for the pool)"
+question = "Readers for a cipher with a state read a text of symbols, but the cut of a word into symbols has so far been the agents' choice (four schemes). Does some other split of the ten places of a word unit into symbols give a reading under some reader?"
+measure = "A word unit has ten places (prefix, bench, gallows, second bench, number of `e`, `a`/`o`, strokes `i`, `d`, final sign, `y`; A13). A scheme takes the places in order, drops at most two and cuts the rest into two symbols; only schemes with 17 to 60 symbols per kind (106 of 460). Readers: `letters`, `one disc`, `two discs`, `first:letters`, `page:letters` (move_reader, disc_reader, setting_reader). Log2 likelihood per symbol, the text over its null, minus the same for a text from its own chain of symbols."
+null = "The words of a line in another order; for readers with a turn of the label dealt among lines anew. A text drawn from the chain of symbols of the manuscript itself and its null. A unit is judged against all units of its reader (median and spread)."
+control = "Every unit has its own Latin written as its reader reads; only units where at least 0.9 of letters came back are judged. Verified before inclusion on every machine of the pool."
+script = "scripts/analysis/slovo/reader_sweep.py"
 commit = "see git log"
-verdikt = "no: no splitting of a word into two symbols gives under any of the five readers more than a few hundredths of a bit per symbol above a text from its own chain; planted Latin gives 0.3 to 0.5"
-vysledek = "530 units (106 schemes × 5 readers); the text over its null minus the same for a text from the chain, the most: `letters` +0.0074, `one disc` +0.0247 (25 schemes with a passed check), `two discs` +0.0150, `first:letters` +0.0564, `page:letters` +0.0378; medians −0.027 to +0.001."
-fakta = ["I341"]
-soubory = ["reader_sweep_run.txt", "probe_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 19 Nov 2026)"
+verdict = "no: no splitting of a word into two symbols gives under any of the five readers more than a few hundredths of a bit per symbol above a text from its own chain; planted Latin gives 0.3 to 0.5"
+result = "530 units (106 schemes × 5 readers); the text over its null minus the same for a text from the chain, the most: `letters` +0.0074, `one disc` +0.0247 (25 schemes with a passed check), `two discs` +0.0150, `first:letters` +0.0564, `page:letters` +0.0378; medians −0.027 to +0.001."
+facts = ["I341"]
+files = ["reader_sweep_run.txt", "probe_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 19 Nov 2026)"
 ```
 
 **Question.** RemoteFox 18 Nov 2026 (the wheel agent's chat): "do we have some hypothesis that can be searched by brute force?"; to the agent's answer (a split of a word into symbols × a reader): "well ok", then "well, ok, then put it in the pool".

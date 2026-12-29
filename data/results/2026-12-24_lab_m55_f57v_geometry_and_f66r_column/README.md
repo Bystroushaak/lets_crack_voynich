@@ -1,22 +1,22 @@
 # M55: Physical anatomy of the `f57v` wheel (`R1..R4`) vs the 3-slot `P|M|E` and the margin column `f66r.16..49`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m55_f57v_geometry_and_f66r_column"
-rodina = "astrolab_lab"
-co = "Machine M55WheelAzimuthComposer composing words from azimuthally aligned (R3, R4) on f57v, used to test the rings R1..R4 of f57v as sources for the 3-slot P|M|E grammar of Currier B and the margin column f66r.16..49 against the text lines f66r.50..81 and f57v R2."
-otazka = "Do the drawn rings R1..R4 of f57v, aligned azimuthally (0, 90, 180, 270 deg), generate the words of Currier B or of the f66r lines, and does the f66r margin column follow R2 or pair with the lines?"
-mira = "Hits, tokens and seam counts of azimuthally aligned ring pairs; for the f66r column the R2 cyclic adjacency (dist==1, dist<=2) and the pairing with the 32 lines (w0_start, occurrence of the character in the line, f57v cores under R2 = sym)."
-nula = "500x DEALT for the azimuth, 1 000x permutation of the lines and 1 000x shuffle for the column order."
-kontrola = "PLANT_AZIMUTH (R3xR4 0 deg, 100 % RT) crushes 500x DEALT, w_hits = 18 vs 3.0 and w_tok = 2 000 vs 329.9, both 0/500; control passed."
-skript = "data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/machine.py"
-verdikt = "no"
-vysledek = "Azimuth alignment lies in noise (p = 34-466/500; R1xR4 at 0 deg hits 22 vs 22.5, p = 293/500); 30 / 34 margin characters of f66r lie in the 17-character R2, but the column order (dist==1: 2 vs 1.99, p = 643/1000) and the pairing with the 32 lines (p = 106-918) are a clean zero."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m55_f57v_geometry_and_f66r_column"
+family = "astrolab_lab"
+what = "Machine M55WheelAzimuthComposer composing words from azimuthally aligned (R3, R4) on f57v, used to test the rings R1..R4 of f57v as sources for the 3-slot P|M|E grammar of Currier B and the margin column f66r.16..49 against the text lines f66r.50..81 and f57v R2."
+question = "Do the drawn rings R1..R4 of f57v, aligned azimuthally (0, 90, 180, 270 deg), generate the words of Currier B or of the f66r lines, and does the f66r margin column follow R2 or pair with the lines?"
+measure = "Hits, tokens and seam counts of azimuthally aligned ring pairs; for the f66r column the R2 cyclic adjacency (dist==1, dist<=2) and the pairing with the 32 lines (w0_start, occurrence of the character in the line, f57v cores under R2 = sym)."
+null = "500x DEALT for the azimuth, 1 000x permutation of the lines and 1 000x shuffle for the column order."
+control = "PLANT_AZIMUTH (R3xR4 0 deg, 100 % RT) crushes 500x DEALT, w_hits = 18 vs 3.0 and w_tok = 2 000 vs 329.9, both 0/500; control passed."
+script = "data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/machine.py"
+verdict = "no"
+result = "Azimuth alignment lies in noise (p = 34-466/500; R1xR4 at 0 deg hits 22 vs 22.5, p = 293/500); 30 / 34 margin characters of f66r lie in the 17-character R2, but the column order (dist==1: 2 vs 1.99, p = 643/1000) and the pairing with the 32 lines (p = 106-918) are a clean zero."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/machine.py"]
+files = ["data/results/2026-12-24_lab_m55_f57v_geometry_and_f66r_column/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m55_f57v_geometry_and_f66r_column, lab code M55), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

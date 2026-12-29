@@ -1,22 +1,22 @@
 # Meta-analysis of the lab: 110 runs in two days (state after M104)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_meta_analysis"
-rodina = "astrolab_lab"
-co = "A reading of the lab's own record (log M1-M96, the wall, headers of all results): what the lab can do, where it drifts, which wall is not closed, what to do next."
-otazka = "What has the lab established in 110 runs in two days, where does its method drift, and what is the wall that is not closed?"
-mira = "A count of results that cite a concrete folio.line (18 of 110, searched by expression, not by hand); a list of findings that held under a stricter null and of those that fell or shrank."
-nula = "None: a reading of the record, no measurement."
-kontrola = "None: no script and no output file, only RESULT.md."
-skript = ""
-verdikt = "open"
-vysledek = "A concrete folio.line is cited by 18 of 110 results; the detectors do not tell the full letter per word with switching (`SC2B_10FSM_17`, 17 signs, 4.09 b) from a text without input (`STEP4` 0/2, `D1` 11/40, LZMA 3/40, empty text 1/40), so `B has zero everywhere` excludes ciphers without state, with a short period and with a visible key, and says nothing about a small key."
-fakta = []
-skripty = []
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_meta_analysis"
+family = "astrolab_lab"
+what = "A reading of the lab's own record (log M1-M96, the wall, headers of all results): what the lab can do, where it drifts, which wall is not closed, what to do next."
+question = "What has the lab established in 110 runs in two days, where does its method drift, and what is the wall that is not closed?"
+measure = "A count of results that cite a concrete folio.line (18 of 110, searched by expression, not by hand); a list of findings that held under a stricter null and of those that fell or shrank."
+null = "None: a reading of the record, no measurement."
+control = "None: no script and no output file, only RESULT.md."
+script = ""
+verdict = "open"
+result = "A concrete folio.line is cited by 18 of 110 results; the detectors do not tell the full letter per word with switching (`SC2B_10FSM_17`, 17 signs, 4.09 b) from a text without input (`STEP4` 0/2, `D1` 11/40, LZMA 3/40, empty text 1/40), so `B has zero everywhere` excludes ciphers without state, with a short period and with a visible key, and says nothing about a small key."
+facts = []
+scripts = []
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-25_meta_analysis), author opus_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. A reading of the lab's record, with no script and no output file.

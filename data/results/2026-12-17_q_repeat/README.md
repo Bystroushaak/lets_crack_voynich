@@ -1,23 +1,23 @@
 # Can the next qo settle how many steps wrote kee? (I564)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "q_repeat"
-rodina = "astra"
-co = "Test repeated returns with an unknown key. Construct two segmented writers with physical qo, ke and te and audit joined readings."
-otazka = "Can an extra e belong to the preceding gallows while both spellings take the same number of turns?"
-mira = "Unmatched sites under prefix constraints, then zero, one or several readings between adjacent qo anchors."
-nula = "Any relabelling that preserves common prefixes, with every position of the folded source available."
-kontrola = "Equal input lengths, six placements of length and reset, agreement with IT, disjoint sites, one per line, literal replay, planted cases and frozen keys on other spellings."
-skript = "data/results/2026-12-17_q_repeat/reset_wheel.py"
-verdikt = "open"
-vysledek = "At fixed lengths the qo and left-tag model beats the central tag in 20/21 books. One complete book passes the first 156-site test but fails the cross-gap check. A constructed key at home 32 uniquely reads 504/1842 other ZL sites."
-fakta = ["I564"]
+date = "2026-12-17"
+name = "q_repeat"
+family = "astra"
+what = "Test repeated returns with an unknown key. Construct two segmented writers with physical qo, ke and te and audit joined readings."
+question = "Can an extra e belong to the preceding gallows while both spellings take the same number of turns?"
+measure = "Unmatched sites under prefix constraints, then zero, one or several readings between adjacent qo anchors."
+null = "Any relabelling that preserves common prefixes, with every position of the folded source available."
+control = "Equal input lengths, six placements of length and reset, agreement with IT, disjoint sites, one per line, literal replay, planted cases and frozen keys on other spellings."
+script = "data/results/2026-12-17_q_repeat/reset_wheel.py"
+verdict = "open"
+result = "At fixed lengths the qo and left-tag model beats the central tag in 20/21 books. One complete book passes the first 156-site test but fails the cross-gap check. A constructed key at home 32 uniquely reads 504/1842 other ZL sites."
+facts = ["I564"]
 commit = "71b61e76"
-skripty = ["data/results/2026-12-17_q_repeat/disjoint.py", "data/results/2026-12-17_q_repeat/gaps.py", "data/results/2026-12-17_q_repeat/joined_reset.py", "data/results/2026-12-17_q_repeat/reset_controls.py", "data/results/2026-12-17_q_repeat/reset_links.py", "data/results/2026-12-17_q_repeat/reset_pairs.py", "data/results/2026-12-17_q_repeat/reset_transfer.py", "data/results/2026-12-17_q_repeat/reset_units.py", "data/results/2026-12-17_q_repeat/reset_wheel.py"]
-soubory = ["assignments.tsv", "classes.tsv", "completed.tsv", "control_plan.md", "control_sites.tsv", "controls.tsv", "controls.txt", "disjoint.tsv", "disjoint.txt", "disjoint_plan.md", "distances.tsv", "gap_totals.tsv", "gaps.tsv", "gaps.txt", "gaps_plan.md", "intervals.tsv", "joined.tsv", "joined.txt", "link_plan.md", "links.tsv", "links.txt", "paired_sites.tsv", "parsing_plan.md", "physical.tsv", "plan.md", "selected.tsv", "sites.tsv", "summary.tsv", "summary.txt", "transfer.tsv", "transfer.txt", "transfer_plan.md", "units_plan.md", "variants.tsv", "variants.txt", "wheel.txt", "wheel_keys.tsv", "wheel_traces.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_q_repeat/disjoint.py", "data/results/2026-12-17_q_repeat/gaps.py", "data/results/2026-12-17_q_repeat/joined_reset.py", "data/results/2026-12-17_q_repeat/reset_controls.py", "data/results/2026-12-17_q_repeat/reset_links.py", "data/results/2026-12-17_q_repeat/reset_pairs.py", "data/results/2026-12-17_q_repeat/reset_transfer.py", "data/results/2026-12-17_q_repeat/reset_units.py", "data/results/2026-12-17_q_repeat/reset_wheel.py"]
+files = ["assignments.tsv", "classes.tsv", "completed.tsv", "control_plan.md", "control_sites.tsv", "controls.tsv", "controls.txt", "disjoint.tsv", "disjoint.txt", "disjoint_plan.md", "distances.tsv", "gap_totals.tsv", "gaps.tsv", "gaps.txt", "gaps_plan.md", "intervals.tsv", "joined.tsv", "joined.txt", "link_plan.md", "links.tsv", "links.txt", "paired_sites.tsv", "parsing_plan.md", "physical.tsv", "plan.md", "selected.tsv", "sites.tsv", "summary.tsv", "summary.txt", "transfer.tsv", "transfer.txt", "transfer_plan.md", "units_plan.md", "variants.tsv", "variants.txt", "wheel.txt", "wheel_keys.tsv", "wheel_traces.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [Walk through the two paths](../../../remotefox/astra/working_machines.md).

@@ -1,20 +1,20 @@
 # `ch` inside a word: the word is written only when it is left out (11 Nov 2026)
 
 ```toml
-jmeno = "left_out"
-datum = 2026-11-11
-co = "For each sign separately, the words that have it inside (not first, not last, without bench): how many are written whole, how many with that sign left out (the rest as one word), how many as two sections at one position, how many with that sign read as something else."
-otazka = "Is `ch` (and `sh`) inside a word a piece copied from the wheel like the other signs, or something added to an ordinary word of the wheel?"
-mira = "Share of written words before the sign is left out and after it; `ch` and `sh` against the other signs by the same code."
-nula = "None drawn. The yardstick is the other signs (`k`, `t`, `e`, `o`, `d`, `l`, `a`, `r`) counted the same way: a shorter word is written more easily for every sign."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (`describe_left_out`)."
-skript = "scripts/analysis/kolo/line_ways.py left_out"
+name = "left_out"
+date = 2026-11-11
+what = "For each sign separately, the words that have it inside (not first, not last, without bench): how many are written whole, how many with that sign left out (the rest as one word), how many as two sections at one position, how many with that sign read as something else."
+question = "Is `ch` (and `sh`) inside a word a piece copied from the wheel like the other signs, or something added to an ordinary word of the wheel?"
+measure = "Share of written words before the sign is left out and after it; `ch` and `sh` against the other signs by the same code."
+null = "None drawn. The yardstick is the other signs (`k`, `t`, `e`, `o`, `d`, `l`, `a`, `r`) counted the same way: a shorter word is written more easily for every sign."
+control = "Planted text no. `tests/analysis/test_line_ways.py` (`describe_left_out`)."
+script = "scripts/analysis/kolo/line_ways.py left_out"
 commit = "4e17b3f2"
-verdikt = "`ch` and `sh` inside a word do not behave as a copied sign: without them the rest is an ordinary word of the wheel (reading with a comparison, without a drawn null and without a planted check)"
-vysledek = "Four pages, `12|3|4`, wiring 1,2,2,0: of 164 words with `ch` inside, 65 (40 %) are written whole, 123 (75 %) without `ch`. `sh`: 23 of 58 (40 %) and 39 (67 %). Other signs: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %, `l` 56 → 67 %, `a` 79 → 72 %. `ch` read as `ee` writes 29 %, as `e` 59 %. The same picture without f66r, with the wiring 2,2,2,0 and under `1|23|4`."
-fakta = ["I308"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "`ch` and `sh` inside a word do not behave as a copied sign: without them the rest is an ordinary word of the wheel (reading with a comparison, without a drawn null and without a planted check)"
+result = "Four pages, `12|3|4`, wiring 1,2,2,0: of 164 words with `ch` inside, 65 (40 %) are written whole, 123 (75 %) without `ch`. `sh`: 23 of 58 (40 %) and 39 (67 %). Other signs: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %, `l` 56 → 67 %, `a` 79 → 72 %. `ch` read as `ee` writes 29 %, as `e` 59 %. The same picture without f66r, with the wiring 2,2,2,0 and under `1|23|4`."
+facts = ["I308"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Only the pages in his reading: f66r, f58r, f49v, f85r1.

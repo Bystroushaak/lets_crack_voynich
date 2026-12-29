@@ -1,25 +1,25 @@
 # 2026-10-09 f66r_gallows_and_e
 
 ```toml
-jmeno = "f66r_gallows_and_e"
-datum = 2026-10-09
+name = "f66r_gallows_and_e"
+date = 2026-10-09
 datum_zdroj = "git: commit 769bc5c8, which added the oldest file"
-rodina = ""
-co = "The lines of f66r with only the gallows of every word and the number of e right after it (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 11: the quarters o…"
-otazka = "The lines of f66r with only the gallows of every word and the number of e right after it (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 11: the quarters of the wheel of f57v say the same thing four times, each in another form; over 171 ring 1 has okey, otey, okeey and o k)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f66r_gallows_and_e.py"
-skripty = ["scripts/archive/analysis/f66r_gallows_and_e.py"]
+family = ""
+what = "The lines of f66r with only the gallows of every word and the number of e right after it (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 11: the quarters o…"
+question = "The lines of f66r with only the gallows of every word and the number of e right after it (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 11: the quarters of the wheel of f57v say the same thing four times, each in another form; over 171 ring 1 has okey, otey, okeey and o k)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f66r_gallows_and_e.py"
+scripts = ["scripts/archive/analysis/f66r_gallows_and_e.py"]
 commit = "769bc5c8"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_gallows_and_e_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_gallows_and_e_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The lines of f66r with only the gallows of every word and the number of e right after it (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md, trial 11: the quarters o…

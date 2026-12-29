@@ -1,21 +1,21 @@
 # 2026-11-13 practical_today
 
 ```toml
-jmeno = "practical_today"
-datum = 2026-11-13
-co = "The practical test of the short-programs cracker (practical.py, script unchanged) on four plants of 3 Nov, run over today's code: the reading after 7 and 9 Nov (`sh` and `ch` signs of the wheel, a bench gallows one sign) and the cut core of 10 Nov."
-otazka = "Does the blind check of 3 Nov hold on today's code too? Does the cracker, without knowing the program, key and setting, find the planted text readably?"
-mira = "The threshold of practical.py unchanged: readably = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters; the place of the first readable program on the screen by V."
-nula = "None, it is a check of the tool."
-kontrola = "This is a check: plants `fixed fav:1`, `fixed fav+slips:41`, `cut thread fav:1`, `walk val:11`, the same draws and seeds as 3 Nov (data/results/2026-11-03_short_programs_walks), Latin left out of the models, the shape of f58r. The plants with errors also carry 10 % of foreign pieces (F 0.1), which is against the model without filler (RemoteFox 6 Nov); the second stage with tolerance (retolerant.py, I272) is not run here."
-skript = "scripts/bruteforcers/short_programs/practical.py"
+name = "practical_today"
+date = 2026-11-13
+what = "The practical test of the short-programs cracker (practical.py, script unchanged) on four plants of 3 Nov, run over today's code: the reading after 7 and 9 Nov (`sh` and `ch` signs of the wheel, a bench gallows one sign) and the cut core of 10 Nov."
+question = "Does the blind check of 3 Nov hold on today's code too? Does the cracker, without knowing the program, key and setting, find the planted text readably?"
+measure = "The threshold of practical.py unchanged: readably = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters; the place of the first readable program on the screen by V."
+null = "None, it is a check of the tool."
+control = "This is a check: plants `fixed fav:1`, `fixed fav+slips:41`, `cut thread fav:1`, `walk val:11`, the same draws and seeds as 3 Nov (data/results/2026-11-03_short_programs_walks), Latin left out of the models, the shape of f58r. The plants with errors also carry 10 % of foreign pieces (F 0.1), which is against the model without filler (RemoteFox 6 Nov); the second stage with tolerance (retolerant.py, I272) is not run here."
+script = "scripts/bruteforcers/short_programs/practical.py"
 commit = "589a0490"
-verdikt = "unchanged since 3 Nov"
-vysledek = "Fixed quadrant cleanly: readable, place 1. Path by quadrants, valid draw: readable, place 1. Cut through a thread: unreadable, the program given returns 0.224 of letters, the true key 0.791. Fixed with scribe errors by exact reading: unreadable, true key 0.753 / 0.701, read 0.76 of words. The numbers differ from 3 Nov by at most the third decimal place; the true program is now visible on the screen of the fixed space (place 1, for the cut 23, for errors 2), in the main run of 3 Nov it was not there."
-fakta = []
-soubory = ["practical_run.txt", "practical_rows.jsonl"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 13 Nov 2026)"
+verdict = "unchanged since 3 Nov"
+result = "Fixed quadrant cleanly: readable, place 1. Path by quadrants, valid draw: readable, place 1. Cut through a thread: unreadable, the program given returns 0.224 of letters, the true key 0.791. Fixed with scribe errors by exact reading: unreadable, true key 0.753 / 0.701, read 0.76 of words. The numbers differ from 3 Nov by at most the third decimal place; the true program is now visible on the screen of the fixed space (place 1, for the cut 23, for errors 2), in the main run of 3 Nov it was not there."
+facts = []
+files = ["practical_run.txt", "practical_rows.jsonl"]
+data_in_git = true
+filled = "by hand (the wheel agent, 13 Nov 2026)"
 ```
 
 **Why.** RemoteFox 13 Nov: the runs forward are to be repeated on the new VM through the pool, but first he wants "to have confirmed that we will be able to find it when we find it, i.e. that the tools really work and are good for something". This is the first step: where the blind check stands today.

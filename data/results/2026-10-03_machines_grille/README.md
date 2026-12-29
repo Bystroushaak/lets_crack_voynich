@@ -1,25 +1,25 @@
 # 2026-10-03 machines_grille
 
 ```toml
-jmeno = "machines_grille"
-datum = 2026-10-03
+name = "machines_grille"
+date = 2026-10-03
 datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
-rodina = ""
-co = "The turning grille: a square with windows cut in it, laid on the leaf, written through, turned by 90 degrees and written through again, four times, until the square under it is full; the square is th…"
-otazka = "The turning grille: a square with windows cut in it, laid on the leaf, written through, turned by 90 degrees and written through again, four times, until the square under it is full; the square is then copied out row by row. (RemoteFox, 3 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/machines_grille.py"
-skripty = ["scripts/archive/machines_grille.py"]
+family = ""
+what = "The turning grille: a square with windows cut in it, laid on the leaf, written through, turned by 90 degrees and written through again, four times, until the square under it is full; the square is th…"
+question = "The turning grille: a square with windows cut in it, laid on the leaf, written through, turned by 90 degrees and written through again, four times, until the square under it is full; the square is then copied out row by row. (RemoteFox, 3 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/machines_grille.py"
+scripts = ["scripts/archive/machines_grille.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["machines_grille_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["machines_grille_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The turning grille: a square with windows cut in it, laid on the leaf, written through, turned by 90 degrees and written through again, four times, until the square under it is full; the square is th…

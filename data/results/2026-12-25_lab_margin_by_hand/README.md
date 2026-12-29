@@ -1,22 +1,22 @@
 # The margin by hand and section (task 18, point 1): the direction is the same for all hands, the strength and the sticking of marks are not
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_margin_by_hand"
-rodina = "astrolab_lab"
-co = "The machines of mark_or_word and mark_when_needed (a line start = a mark + a base, cut E14, checked on every row of the table) counted for every hand (Davis 1-5, starts.tsv, ZL) and every kind of page."
-otazka = "Is the rule of the aid for line starts (avoiding the start above, the order of who is under whom, the mark when needed) the same for all hands, with only the habit of the scribe allowed to differ?"
-mira = "For every group: the direction of the visible sign (z against starts dealt among lines with the same place from the top and from the bottom), the carrying pairs, the avoiding (matches under each other against dealt ones) and the mark at a collision (against marks dealt inside the base)."
-nula = "Line starts dealt among lines with the same place from the top and from the bottom (200 deals); marks dealt inside the base."
-kontrola = "A plant of strength 0.15 in the geometry of each group (a line takes the start whose sign is next on the fixed wheel after the sign above) is seen in 10/10 for hand 1, 9/10 for hands 2 and 3, but in sections under 300 lines only in 2-3 of 10 (A pharmacy 2/10, B herbal 3/10)."
-skript = "data/results/2026-12-25_lab_margin_by_hand/machine.py"
-verdikt = "partly"
-vysledek = "All five carrying pairs go the same way for hands 1, 2 and 3 (15 of 15; direction z +4.8, +2.5, +1.7), but the matches under each other are 0.42, 0.66 and 0.83 of the expected, and the mark at a collision is only hand 1 (z +6.2; hands 2 and 3 +1.0, +1.7)."
-fakta = ["I684"]
-skripty = ["data/results/2026-12-25_lab_margin_by_hand/machine.py"]
-soubory = ["data/results/2026-12-25_lab_margin_by_hand/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_margin_by_hand"
+family = "astrolab_lab"
+what = "The machines of mark_or_word and mark_when_needed (a line start = a mark + a base, cut E14, checked on every row of the table) counted for every hand (Davis 1-5, starts.tsv, ZL) and every kind of page."
+question = "Is the rule of the aid for line starts (avoiding the start above, the order of who is under whom, the mark when needed) the same for all hands, with only the habit of the scribe allowed to differ?"
+measure = "For every group: the direction of the visible sign (z against starts dealt among lines with the same place from the top and from the bottom), the carrying pairs, the avoiding (matches under each other against dealt ones) and the mark at a collision (against marks dealt inside the base)."
+null = "Line starts dealt among lines with the same place from the top and from the bottom (200 deals); marks dealt inside the base."
+control = "A plant of strength 0.15 in the geometry of each group (a line takes the start whose sign is next on the fixed wheel after the sign above) is seen in 10/10 for hand 1, 9/10 for hands 2 and 3, but in sections under 300 lines only in 2-3 of 10 (A pharmacy 2/10, B herbal 3/10)."
+script = "data/results/2026-12-25_lab_margin_by_hand/machine.py"
+verdict = "partly"
+result = "All five carrying pairs go the same way for hands 1, 2 and 3 (15 of 15; direction z +4.8, +2.5, +1.7), but the matches under each other are 0.42, 0.66 and 0.83 of the expected, and the mark at a collision is only hand 1 (z +6.2; hands 2 and 3 +1.0, +1.7)."
+facts = ["I684"]
+scripts = ["data/results/2026-12-25_lab_margin_by_hand/machine.py"]
+files = ["data/results/2026-12-25_lab_margin_by_hand/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_margin_by_hand), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

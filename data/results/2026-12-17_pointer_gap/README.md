@@ -1,23 +1,23 @@
 # Six words at the start of f108v.40 (I584)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "pointer_gap"
-rodina = "astra"
-co = "Allow the pointer or a gap to set the length of the copy after aiming at a letter."
-otazka = "Can the I583 reader write qokeedy without a preceding m and keep going through its actual neighbours?"
-mira = "Reversible readings, consistent input slots, full runs and obligatory adjacent signs."
-nula = "Perturbed crosses, neighbouring signs, different home marks, whole prose runs and input equality patterns in 43 books."
-kontrola = "ZL and IT, all 3600 angular cells, two copy starts, fixed quarter or fixed offset, both directions, partial boundary pieces and planted round trips."
-skript = "data/results/2026-12-17_pointer_gap/gaps.py"
-verdikt = "open"
-vysledek = "A fitted length rule writes the first six words of f108v.40 in 22 turns. No consistent key in the tested class covers both the n immediately before the five-word core and the q immediately after it. The example fails on 279 ZL iin to q boundaries."
-fakta = ["I584"]
+date = "2026-12-17"
+name = "pointer_gap"
+family = "astra"
+what = "Allow the pointer or a gap to set the length of the copy after aiming at a letter."
+question = "Can the I583 reader write qokeedy without a preceding m and keep going through its actual neighbours?"
+measure = "Reversible readings, consistent input slots, full runs and obligatory adjacent signs."
+null = "Perturbed crosses, neighbouring signs, different home marks, whole prose runs and input equality patterns in 43 books."
+control = "ZL and IT, all 3600 angular cells, two copy starts, fixed quarter or fixed offset, both directions, partial boundary pieces and planted round trips."
+script = "data/results/2026-12-17_pointer_gap/gaps.py"
+verdict = "open"
+result = "A fitted length rule writes the first six words of f108v.40 in 22 turns. No consistent key in the tested class covers both the n immediately before the five-word core and the q immediately after it. The example fails on 279 ZL iin to q boundaries."
+facts = ["I584"]
 commit = "c141fdbc"
-skripty = ["data/results/2026-12-17_pointer_gap/controls.py", "data/results/2026-12-17_pointer_gap/double.py", "data/results/2026-12-17_pointer_gap/envelope.py", "data/results/2026-12-17_pointer_gap/extend.py", "data/results/2026-12-17_pointer_gap/fixed.py", "data/results/2026-12-17_pointer_gap/flanks.py", "data/results/2026-12-17_pointer_gap/gaps.py", "data/results/2026-12-17_pointer_gap/general.py", "data/results/2026-12-17_pointer_gap/input_pattern.py", "data/results/2026-12-17_pointer_gap/recipe.py", "data/results/2026-12-17_pointer_gap/scan.py", "data/results/2026-12-17_pointer_gap/schedule.py", "data/results/2026-12-17_pointer_gap/tails.py"]
-soubory = ["alternate.txt", "blocked.tsv", "books.tsv", "controls.tsv", "controls.txt", "delta.tsv", "dial.tsv", "double.tsv", "double.txt", "envelope.txt", "extend.txt", "extensions.tsv", "fixed.tsv", "fixed.txt", "flanks.txt", "gaps.txt", "general.tsv", "general.txt", "hits.tsv", "input_pattern.txt", "keys.tsv", "local.tsv", "neighbours.tsv", "plan.md", "possible.tsv", "recipe.txt", "relaxed.tsv", "scan.tsv", "scan.txt", "schedule.txt", "schedules.tsv", "six.txt", "sweep_plan.md", "tails.tsv", "tails.txt", "triple.tsv", "winners.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_pointer_gap/controls.py", "data/results/2026-12-17_pointer_gap/double.py", "data/results/2026-12-17_pointer_gap/envelope.py", "data/results/2026-12-17_pointer_gap/extend.py", "data/results/2026-12-17_pointer_gap/fixed.py", "data/results/2026-12-17_pointer_gap/flanks.py", "data/results/2026-12-17_pointer_gap/gaps.py", "data/results/2026-12-17_pointer_gap/general.py", "data/results/2026-12-17_pointer_gap/input_pattern.py", "data/results/2026-12-17_pointer_gap/recipe.py", "data/results/2026-12-17_pointer_gap/scan.py", "data/results/2026-12-17_pointer_gap/schedule.py", "data/results/2026-12-17_pointer_gap/tails.py"]
+files = ["alternate.txt", "blocked.tsv", "books.tsv", "controls.tsv", "controls.txt", "delta.tsv", "dial.tsv", "double.tsv", "double.txt", "envelope.txt", "extend.txt", "extensions.tsv", "fixed.tsv", "fixed.txt", "flanks.txt", "gaps.txt", "general.tsv", "general.txt", "hits.tsv", "input_pattern.txt", "keys.tsv", "local.tsv", "neighbours.tsv", "plan.md", "possible.tsv", "recipe.txt", "relaxed.tsv", "scan.tsv", "scan.txt", "schedule.txt", "schedules.tsv", "six.txt", "sweep_plan.md", "tails.tsv", "tails.txt", "triple.tsv", "winners.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **A single fixed table can write the first six words of f108v.40

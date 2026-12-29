@@ -1,23 +1,23 @@
 # One word per step covers at most 10.14% of B training tokens. Eight ring 4 cycles recovered after a correction on the same wheels (I538)
 
 ```toml
-datum = 2026-12-16
-jmeno = "inverse"
-rodina = "astra"
-co = "Invert the phase grammar of the I533 Latin controls with weighted matching and outer placement constraints."
-otazka = "Which ring 4 orders and contacts survive when observations are grouped by their possible time phase?"
-mira = "Forced ring 4 neighbours, maximum retained training token count and held-out retention."
-nula = "Training order shuffled within line roles, G9 and false word inventories."
-kontrola = "Eight Latin-driven wheels, stress intervention, independent verification of all 57 relaxed optima."
-skript = "data/results/2026-12-16_inverse/solve.cpp"
-verdikt = "partly"
-vysledek = "All eight known cycles recovered after a registration correction. The manuscript reaches at most 1150/11346 and retains 977/11436, within the shuffle range."
-fakta = ["I538"]
-skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/readback.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
+date = 2026-12-16
+name = "inverse"
+family = "astra"
+what = "Invert the phase grammar of the I533 Latin controls with weighted matching and outer placement constraints."
+question = "Which ring 4 orders and contacts survive when observations are grouped by their possible time phase?"
+measure = "Forced ring 4 neighbours, maximum retained training token count and held-out retention."
+null = "Training order shuffled within line roles, G9 and false word inventories."
+control = "Eight Latin-driven wheels, stress intervention, independent verification of all 57 relaxed optima."
+script = "data/results/2026-12-16_inverse/solve.cpp"
+verdict = "partly"
+result = "All eight known cycles recovered after a registration correction. The manuscript reaches at most 1150/11346 and retains 977/11436, within the shuffle range."
+facts = ["I538"]
+scripts = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/readback.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
 commit = "64da40c4"
-soubory = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "readback_run.txt", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "readback_run.txt", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **After correcting a failed calibration, the ordered constraints recover the seven-word ring on all eight of the same wheels. On the manuscript even the relaxed model covers at most 1,150 of 11,346 training tokens (10.14%).** It retains 977/11,436 (8.54%) on held-out pages, inside the range for shuffled order. There is no consistent layout here from which to infer a forced manuscript contact.

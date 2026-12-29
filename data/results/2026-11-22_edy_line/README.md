@@ -1,21 +1,21 @@
 # 2026-11-22 edy_line
 
 ```toml
-jmeno = "edy_line"
-datum = 2026-11-22
-co = "Where and at how many positions T the best bases `pair` and `pairgap` write the word endings of his pages in `-eedy`, `-edy`, `-dy` (and beside them `-ey`, `-ol`, `-aiin`), on the drawn wheel against the dealt one (`dealt`) and against `matched`"
-otazka = "Is `shedy` a prefix `she` + `d` (the start of an item of ring 4) + `y` (the end of an item of ring 1), both cut at one position of the wheel? Does the drawn wheel write the endings `-edy` at fewer positions or more of them than a dealt wheel?"
-mira = "A decomposition of a word along its lattice by the roles of the book of the base; the end = the last piece with its T. Coverage: the fewest T at which the end of every word of the ending is written (greedily by occurrences); how many occurrences of the ending the drawn wheel writes."
-nula = "A freely dealt wheel (`dealt`) and `matched` (an item only to a place of an item with the same number of signs), 10 draws each, by the same code."
-kontrola = "The same path on all wheels; no planted text."
-skript = "scripts/analysis/kolo/pair_readable.py"
+name = "edy_line"
+date = 2026-11-22
+what = "Where and at how many positions T the best bases `pair` and `pairgap` write the word endings of his pages in `-eedy`, `-edy`, `-dy` (and beside them `-ey`, `-ol`, `-aiin`), on the drawn wheel against the dealt one (`dealt`) and against `matched`"
+question = "Is `shedy` a prefix `she` + `d` (the start of an item of ring 4) + `y` (the end of an item of ring 1), both cut at one position of the wheel? Does the drawn wheel write the endings `-edy` at fewer positions or more of them than a dealt wheel?"
+measure = "A decomposition of a word along its lattice by the roles of the book of the base; the end = the last piece with its T. Coverage: the fewest T at which the end of every word of the ending is written (greedily by occurrences); how many occurrences of the ending the drawn wheel writes."
+null = "A freely dealt wheel (`dealt`) and `matched` (an item only to a place of an item with the same number of signs), 10 draws each, by the same code."
+control = "The same path on all wheels; no planted text."
+script = "scripts/analysis/kolo/pair_readable.py"
 commit = "see git log"
-verdikt = "weak no: the best base `pair` writes 37 of 80 occurrences of `-edy`, all as prefix + `d` + `y` (the end `saly` of ring 1) at one T, `matched` 27.8 (2 of 10 draws equal or higher); over 12 bases the drawn wheel is above all or almost all draws of `matched` in 5, inside in the others; \"at one T\" is trivial (the same piece)"
-vysledek = "The best base pair: -edy 37 of 80 at T2 (`d`+`y`), matched 27.8, dealt 17.9. Six bases pair: 37 to 44 against matched 27.8 to 36.4 (draws the same or higher 0, 2, 3, 3, 5, 8). Six bases pairgap: 52 to 68 against matched 51.8 to 60.4 (1, 1, 1, 1, 6, 6). Unwritten 43: `ch`/`sh` inside a word, a bench, a prefix `chee`/`shee` missing."
-fakta = ["I365"]
-soubory = ["edy_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "weak no: the best base `pair` writes 37 of 80 occurrences of `-edy`, all as prefix + `d` + `y` (the end `saly` of ring 1) at one T, `matched` 27.8 (2 of 10 draws equal or higher); over 12 bases the drawn wheel is above all or almost all draws of `matched` in 5, inside in the others; \"at one T\" is trivial (the same piece)"
+result = "The best base pair: -edy 37 of 80 at T2 (`d`+`y`), matched 27.8, dealt 17.9. Six bases pair: 37 to 44 against matched 27.8 to 36.4 (draws the same or higher 0, 2, 3, 3, 5, 8). Six bases pairgap: 52 to 68 against matched 51.8 to 60.4 (1, 1, 1, 1, 6, 6). Unwritten 43: `ch`/`sh` inside a word, a bench, a prefix `chee`/`shee` missing."
+facts = ["I365"]
+files = ["edy_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** A hypothesis of the wheel agent, given to the subagent on 22 Nov 2026 07:25: `shedy` = `she` + `d` (the start of an item of ring 4) + `y` (the end of an item of ring 1), one line of a mark across rings 4 and 1; to verify that all `-edy` of his pages go at the same T, against a dealt wheel.

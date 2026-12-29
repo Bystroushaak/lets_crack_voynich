@@ -1,22 +1,22 @@
 # M40: Dissection of the single surviving signal on the core `E_t -> M_{t+1} | (folio, exact P_{t+1})`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m40_em_signal_dissect"
-rodina = "astrolab_lab"
-co = "Strictly lossless decomposition of each word into prefix, core and ending (P + M + E == word), used to dissect the surviving E_t -> M_{t+1} signal on Currier B."
-otazka = "Where does the E_t -> M_{t+1} signal at fixed folio and exact prefix P_{t+1} come from, and does it reach the core M_{t+1} through a prefix?"
-mira = "Excess mutual information in mbit over a 100x within-group shuffle, for E_t -> M_{t+1} given (folio, exact P_{t+1}) and for its reverse M_t -> E_{t+1}, split by bare and prefixed words."
-nula = "Within-group shuffle repeated 100 times."
-kontrola = "RESULT.md states only that the decomposition is lossless, with 100 % round-trip on 68/68 clean lines, and reports no plant calibration."
-skript = "data/results/2026-12-24_lab_m40_em_signal_dissect/machine.py"
-verdikt = "holds"
-vysledek = "FWD E_t->M_{t+1} is +73.7 mbit ZL / +68.3 mbit IT (0/100), mostly on bare words (+134.7 / +125.5), but also +26.2 / +27.6 mbit (0/100) through prefixes, 3 to 4x stronger than the reverse M_t->E_{t+1}."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m40_em_signal_dissect/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m40_em_signal_dissect/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m40_em_signal_dissect"
+family = "astrolab_lab"
+what = "Strictly lossless decomposition of each word into prefix, core and ending (P + M + E == word), used to dissect the surviving E_t -> M_{t+1} signal on Currier B."
+question = "Where does the E_t -> M_{t+1} signal at fixed folio and exact prefix P_{t+1} come from, and does it reach the core M_{t+1} through a prefix?"
+measure = "Excess mutual information in mbit over a 100x within-group shuffle, for E_t -> M_{t+1} given (folio, exact P_{t+1}) and for its reverse M_t -> E_{t+1}, split by bare and prefixed words."
+null = "Within-group shuffle repeated 100 times."
+control = "RESULT.md states only that the decomposition is lossless, with 100 % round-trip on 68/68 clean lines, and reports no plant calibration."
+script = "data/results/2026-12-24_lab_m40_em_signal_dissect/machine.py"
+verdict = "holds"
+result = "FWD E_t->M_{t+1} is +73.7 mbit ZL / +68.3 mbit IT (0/100), mostly on bare words (+134.7 / +125.5), but also +26.2 / +27.6 mbit (0/100) through prefixes, 3 to 4x stronger than the reverse M_t->E_{t+1}."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m40_em_signal_dissect/machine.py"]
+files = ["data/results/2026-12-24_lab_m40_em_signal_dissect/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m40_em_signal_dissect, lab code M40), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

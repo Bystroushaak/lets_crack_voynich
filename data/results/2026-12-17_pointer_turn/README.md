@@ -1,23 +1,23 @@
 # Turn to each input letter before advancing the pointer (I583)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "pointer_turn"
-rodina = "astra"
-co = "Set a letter on ring 2 to an outer mark. Read ring 1 with the active pink pointer, then advance one pointer."
-otazka = "Can it transmit 17 distinguishable inputs and carry a reading through real prose?"
-mira = "Distinct codewords, complete runs and required neighbouring signs."
-nula = "Hold one pointer fixed, allow all copies or perturb pointer angles and refit the outer mark."
-kontrola = "All 3600 marks, odd and even folios, planted strings, round trips, ZL, IT, two bench expansions and a boundary-free factor test."
-skript = "data/results/2026-12-17_pointer_turn/turn.py"
-verdikt = "open"
-vysledek = "Five settings distinguish all 17 inputs with pairs but none can contain qokee. A specific third-sign repair admits qokeedy only after m, observed at 0/277 known ZL left neighbours."
-fakta = ["I583"]
+date = "2026-12-17"
+name = "pointer_turn"
+family = "astra"
+what = "Set a letter on ring 2 to an outer mark. Read ring 1 with the active pink pointer, then advance one pointer."
+question = "Can it transmit 17 distinguishable inputs and carry a reading through real prose?"
+measure = "Distinct codewords, complete runs and required neighbouring signs."
+null = "Hold one pointer fixed, allow all copies or perturb pointer angles and refit the outer mark."
+control = "All 3600 marks, odd and even folios, planted strings, round trips, ZL, IT, two bench expansions and a boundary-free factor test."
+script = "data/results/2026-12-17_pointer_turn/turn.py"
+verdict = "open"
+result = "Five settings distinguish all 17 inputs with pairs but none can contain qokee. A specific third-sign repair admits qokeedy only after m, observed at 0/277 known ZL left neighbours."
+facts = ["I583"]
 commit = "cdf2891c"
-skripty = ["data/results/2026-12-17_pointer_turn/distinguish.py", "data/results/2026-12-17_pointer_turn/evidence.py", "data/results/2026-12-17_pointer_turn/example_turn.py", "data/results/2026-12-17_pointer_turn/factors.py", "data/results/2026-12-17_pointer_turn/instant.py", "data/results/2026-12-17_pointer_turn/longer.py", "data/results/2026-12-17_pointer_turn/perturb.py", "data/results/2026-12-17_pointer_turn/preceding.py", "data/results/2026-12-17_pointer_turn/tradeoff.py", "data/results/2026-12-17_pointer_turn/turn.py"]
-soubory = ["distinguish.tsv", "distinguish.txt", "evidence.tsv", "evidence.txt", "example_turn.txt", "factors.tsv", "factors.txt", "instant.tsv", "instant.txt", "key.tsv", "key143.tsv", "longer.tsv", "longer.txt", "pairs.tsv", "perturb.tsv", "perturb.txt", "plan.md", "preceding.tsv", "preceding.txt", "repetition.tsv", "trace.tsv", "tradeoff.tsv", "tradeoff.txt", "turn.tsv", "turn.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_pointer_turn/distinguish.py", "data/results/2026-12-17_pointer_turn/evidence.py", "data/results/2026-12-17_pointer_turn/example_turn.py", "data/results/2026-12-17_pointer_turn/factors.py", "data/results/2026-12-17_pointer_turn/instant.py", "data/results/2026-12-17_pointer_turn/longer.py", "data/results/2026-12-17_pointer_turn/perturb.py", "data/results/2026-12-17_pointer_turn/preceding.py", "data/results/2026-12-17_pointer_turn/tradeoff.py", "data/results/2026-12-17_pointer_turn/turn.py"]
+files = ["distinguish.tsv", "distinguish.txt", "evidence.tsv", "evidence.txt", "example_turn.txt", "factors.tsv", "factors.txt", "instant.tsv", "instant.txt", "key.tsv", "key143.tsv", "longer.tsv", "longer.txt", "pairs.tsv", "perturb.tsv", "perturb.txt", "plan.md", "preceding.tsv", "preceding.txt", "repetition.tsv", "trace.tsv", "tradeoff.tsv", "tradeoff.txt", "turn.tsv", "turn.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **We can build a reversible 17-letter machine this way. It runs into

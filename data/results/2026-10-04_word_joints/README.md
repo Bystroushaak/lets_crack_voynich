@@ -1,25 +1,25 @@
 # 2026-10-04 word_joints
 
 ```toml
-jmeno = "word_joints"
-datum = 2026-10-04
+name = "word_joints"
+date = 2026-10-04
 datum_zdroj = "git: commit 900af4fc, which added the oldest file"
-rodina = ""
-co = "Is the real space only before the core of the next word?"
-otazka = "Is the real space in front of the core of the next word? (RemoteFox, 4 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/word_joints.py"
-skripty = ["scripts/archive/analysis/word_joints.py"]
+family = ""
+what = "Is the real space only before the core of the next word?"
+question = "Is the real space in front of the core of the next word? (RemoteFox, 4 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/word_joints.py"
+scripts = ["scripts/archive/analysis/word_joints.py"]
 commit = "900af4fc"
-verdikt = "no"
-vysledek = "no. The start belongs to its word. Start ~ own core 0.571 (B), start ~ ending of the preceding word 0.116 (B), so three to fifteen times weaker; the ending says about the core of the next word the same or more than about its start."
+verdict = "no"
+result = "no. The start belongs to its word. Start ~ own core 0.571 (B), start ~ ending of the preceding word 0.116 (B), so three to fifteen times weaker; the ending says about the core of the next word the same or more than about its start."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the real space only before the core of the next word?"
-fakta = []
-soubory = ["word_joints_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["word_joints_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Is the real space only before the core of the next word?

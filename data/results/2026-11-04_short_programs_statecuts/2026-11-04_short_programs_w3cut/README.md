@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_w3cut
 
 ```toml
-jmeno = "short_programs_w3cut"
-datum = 2026-11-04
-co = "Wave 3 of the short-program cracker on f58r: cuts driven by a state (`first:A:B` the first piece of the word A, the rest B; `turns:A:B` A and B by letter; 12 rules, only a fixed quadrant; 634 jobs, 44,538 programs in 198 families); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words, with a tolerant second tier."
-otazka = "Among the short programs with a cut driven by a state, is there one whose reading of f58r is readable text?"
-mira = "Floor (short_programs_statecut_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (kind · A · B); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye, exactly and with scribe error tolerance (I272)."
-nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
-kontrola = "Practical test of wave 3 (I270): a text with a cut driven by a state readable in 1st place among all 44,538 programs in 12 of 12 plants; without scribe errors, plants only over ring 1. Floor with --gate."
-skript = "scripts/bruteforcers/short_programs/short_programs_statecut.py"
+name = "short_programs_w3cut"
+date = 2026-11-04
+what = "Wave 3 of the short-program cracker on f58r: cuts driven by a state (`first:A:B` the first piece of the word A, the rest B; `turns:A:B` A and B by letter; 12 rules, only a fixed quadrant; 634 jobs, 44,538 programs in 198 families); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words, with a tolerant second tier."
+question = "Among the short programs with a cut driven by a state, is there one whose reading of f58r is readable text?"
+measure = "Floor (short_programs_statecut_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (kind · A · B); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye, exactly and with scribe error tolerance (I272)."
+null = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+control = "Practical test of wave 3 (I270): a text with a cut driven by a state readable in 1st place among all 44,538 programs in 12 of 12 plants; without scribe errors, plants only over ring 1. Floor with --gate."
+script = "scripts/bruteforcers/short_programs/short_programs_statecut.py"
 commit = "277b4893"
-verdikt = "weak"
-vysledek = "Nothing readable on f58r: of 44,538 programs floor straightened 24,774, 3,100 under 50 letters, 16,664 dropped by the filter; 21 candidates by numbers (9 `first`, 12 `turns`; e.g. `q3+opposite+find4+above+first:after:sign` `ematu rit en umat umin`, `q4+opposite+thread4+turns:sign:before` `seta rit rserit`), 1st by V `q2+below+bench2+turns:sign:unit` `len erensta desa ci` and not even the best of the 165 families are Latin, the tolerance adds words, not sense. \"Nothing\" is weak, not no: one page, the state only in the word and by letter, a fixed quadrant, a check without scribe errors."
-fakta = ["I274"]
-soubory = ["floor_w3_summary.txt", "families_best.tsv"]
-data_v_gitu = false
-vyplneno = "by hand (agent blind_v2, write-up of wave 3 of the cuts, 4 Nov 2026)"
+verdict = "weak"
+result = "Nothing readable on f58r: of 44,538 programs floor straightened 24,774, 3,100 under 50 letters, 16,664 dropped by the filter; 21 candidates by numbers (9 `first`, 12 `turns`; e.g. `q3+opposite+find4+above+first:after:sign` `ematu rit en umat umin`, `q4+opposite+thread4+turns:sign:before` `seta rit rserit`), 1st by V `q2+below+bench2+turns:sign:unit` `len erensta desa ci` and not even the best of the 165 families are Latin, the tolerance adds words, not sense. \"Nothing\" is weak, not no: one page, the state only in the word and by letter, a fixed quadrant, a check without scribe errors."
+facts = ["I274"]
+files = ["floor_w3_summary.txt", "families_best.tsv"]
+data_in_git = false
+filled = "by hand (agent blind_v2, write-up of wave 3 of the cuts, 4 Nov 2026)"
 ```
 
 **What ran.** Wave 3 per `../README.md` (preparation, practical test, cost, jobs): an item under the thread is cut by one of two fixed cuts A, B and the state says which (`first`: the first piece of the word A, the rest B; `turns`: A and B alternate by letter), the phase is a VM2 reading register; only a fixed quadrant, f58r in his reading, P-A, nonsense filter. The jobs `short_programs_w3cutfirst_*` (428) and `short_programs_w3cutturns_*` (206) finished 4 Nov ~20:00, job code `f343a41d`, registration `47ca1975…`, all 634 checkpoints have it and are complete. Floor from `data/`: `short_programs_statecut_floor.py 'checkpoints/short_programs_w3cut*.json' --dropped-names --gate --families --tolerant` (floor code `277b4893`).

@@ -1,23 +1,23 @@
 # Does the alignment of the two inner rings matter? (I569)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "inner_shift"
-rodina = "astra"
-co = "Keep the I567 single-unit writer. Rotate or reflect only ring 4, then rebuild all invertible keys."
-otazka = "Does the arrangement on the project grid allow unusually many keys or predict which intervals are readable?"
-mira = "Number of joined keys and held sites after selecting key and home by training coverage."
-nula = "All 34 relative offsets in both orientations. Follow-up with 999 paired column shuffles of ring 4, with and without reselecting the alignment."
-kontrola = "Second matching algorithm, equivalence of opposite offsets, VM2 motion, all original scores and explicit collisions that rejoin at 53."
-skript = "data/results/2026-12-17_inner_shift/inner_shift.py"
-verdikt = "open"
-vysledek = "Six usable keys at zero. Three other alignments admit any. At zero 17/119 feasible shuffles match 256/448 held. Searching all alignments selects shift 2 with 236/448, matched by 965/984 feasible shuffles."
-fakta = ["I569"]
+date = "2026-12-17"
+name = "inner_shift"
+family = "astra"
+what = "Keep the I567 single-unit writer. Rotate or reflect only ring 4, then rebuild all invertible keys."
+question = "Does the arrangement on the project grid allow unusually many keys or predict which intervals are readable?"
+measure = "Number of joined keys and held sites after selecting key and home by training coverage."
+null = "All 34 relative offsets in both orientations. Follow-up with 999 paired column shuffles of ring 4, with and without reselecting the alignment."
+control = "Second matching algorithm, equivalence of opposite offsets, VM2 motion, all original scores and explicit collisions that rejoin at 53."
+script = "data/results/2026-12-17_inner_shift/inner_shift.py"
+verdict = "open"
+result = "Six usable keys at zero. Three other alignments admit any. At zero 17/119 feasible shuffles match 256/448 held. Searching all alignments selects shift 2 with 236/448, matched by 965/984 feasible shuffles."
+facts = ["I569"]
 commit = "31d43c23"
-skripty = ["data/results/2026-12-17_inner_shift/diameters.py", "data/results/2026-12-17_inner_shift/inner_shift.py", "data/results/2026-12-17_inner_shift/shifted_text.py", "data/results/2026-12-17_inner_shift/verify_shift.py"]
-soubory = ["diameter_plan.md", "diameters.tsv", "diameters.txt", "grid.tsv", "grid.txt", "plan.md", "shift_keys.tsv", "shift_scores.tsv", "shifted.txt", "verify.txt", "winners.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_inner_shift/diameters.py", "data/results/2026-12-17_inner_shift/inner_shift.py", "data/results/2026-12-17_inner_shift/shifted_text.py", "data/results/2026-12-17_inner_shift/verify_shift.py"]
+files = ["diameter_plan.md", "diameters.tsv", "diameters.txt", "grid.tsv", "grid.txt", "plan.md", "shift_keys.tsv", "shift_scores.tsv", "shifted.txt", "verify.txt", "winners.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [The machine](../../../remotefox/astra/working_machines.md) has a

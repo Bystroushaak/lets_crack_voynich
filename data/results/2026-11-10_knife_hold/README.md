@@ -1,20 +1,20 @@
 # Three discs: two set per line, the third carries the words (10 Nov 2026)
 
 ```toml
-jmeno = "knife_hold"
-datum = 2026-11-10
-co = "A wheel of three discs (`1|2|34`, `1|23|4`, `12|3|4`). A program of two parts between different pairs of discs: a mark of one disc cuts a ring of another, the piece whole / before the mark / after it; the same two parts for every word. Two discs are set once per line, the third turns from word to word."
-otazka = "How many words of a line can be written with a single setting of two discs when the third carries the words, and is it more than on a wheel with the items shuffled to other places?"
-mira = "Per program and carrying disc: in every line the most words written at one setting (`knife.most_held`, exactly the arcs). held = the sum over lines that have at least two; lines = the lines with at least three; most = the best line"
-nula = "places: the same code, every item of every ring shifted to an angle drawn uniformly (the same items, so the same written words, only what lies under what changes). order: the words of the pages in a drawn order, lines of the same length. 20 draws each per layout and rule; every program next to its own null"
-kontrola = "Without a plant: the positions of the three discs against the real wheel, a step by one disc against brute force on a grid (`tests/box/wheel/test_knife.py`), the sieve against the exact computation `knife.stands` (`tests/analysis/test_knife_sieve.py`)"
-skript = "scripts/analysis/kolo/knife_sieve.py hold, module scripts/box/wheel/knife.py"
+name = "knife_hold"
+date = 2026-11-10
+what = "A wheel of three discs (`1|2|34`, `1|23|4`, `12|3|4`). A program of two parts between different pairs of discs: a mark of one disc cuts a ring of another, the piece whole / before the mark / after it; the same two parts for every word. Two discs are set once per line, the third turns from word to word."
+question = "How many words of a line can be written with a single setting of two discs when the third carries the words, and is it more than on a wheel with the items shuffled to other places?"
+measure = "Per program and carrying disc: in every line the most words written at one setting (`knife.most_held`, exactly the arcs). held = the sum over lines that have at least two; lines = the lines with at least three; most = the best line"
+null = "places: the same code, every item of every ring shifted to an angle drawn uniformly (the same items, so the same written words, only what lies under what changes). order: the words of the pages in a drawn order, lines of the same length. 20 draws each per layout and rule; every program next to its own null"
+control = "Without a plant: the positions of the three discs against the real wheel, a step by one disc against brute force on a grid (`tests/box/wheel/test_knife.py`), the sieve against the exact computation `knife.stands` (`tests/analysis/test_knife_sieve.py`)"
+script = "scripts/analysis/kolo/knife_sieve.py hold, module scripts/box/wheel/knife.py"
 commit = "34dff025"
-verdikt = "no"
-vysledek = "The best program holds at one setting of a line 236 to 241 words of 1,135 (f66r, f58r, f49v, f85r1); the same program on the wheel with the items shuffled 231 to 260 (medians 231 to 240), with the words in random order 234 to 257. In none of the nine runs does the real wheel exceed the null. The best line 6 words, on the shuffled wheel 6 to 8."
-fakta = ["I302"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 10 Nov 2026)"
+verdict = "no"
+result = "The best program holds at one setting of a line 236 to 241 words of 1,135 (f66r, f58r, f49v, f85r1); the same program on the wheel with the items shuffled 231 to 260 (medians 231 to 240), with the words in random order 234 to 257. In none of the nine runs does the real wheel exceed the null. The best line 6 words, on the shuffled wheel 6 to 8."
+facts = ["I302"]
+data_in_git = true
+filled = "by hand (wheel agent, 10 Nov 2026)"
 ```
 
 ## What was tried

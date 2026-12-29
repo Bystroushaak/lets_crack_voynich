@@ -1,22 +1,22 @@
 # M148: Test of both modes of inner control on the literal `f57v` (A: a mark under the finger rotates the wheel, B: a 4-quarter state)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m148_f57v_inner_ring_control"
-rodina = "astrolab_lab"
-co = "A test of two modes of inner control on the literal f57v: A - a mark under the finger (R4/R2) rotates the wheel, B - the inner rings hold one of the 4 quarters across several words (R2_ROWS and R3_BEAKS), with the anatomy of the 4 quarters of f57v."
-otazka = "Does a mark under the finger rotate the wheel to another copy or another quarter (A), or does the text hold runs of one of the 4 quarters of f57v (B)?"
-mira = "Mode A: shares of jumps (A1a, A1b, A2) and chi-squared of anchor -> 12 slices / 4 quarters (A3a, A3b) against the null; mode B: lag 1-4 share of the same quarter in sigma against line shuffle."
-nula = "100x seam and line null; REAL_B_ZL / IT, REAL_A_ZL, Hand 5 and Hand 4 as corpora."
-kontrola = "100 % RT calibration PLANT_INNER_REAIM_A (A1a +13.3 % (+7.0σ, 0/80); A3a 721 vs 413 (+4.0σ); A3b 266 vs 165 (+3.9σ)) and PLANT_QUARTER_RUNS_B (3-6 words in 1 quarter: lag 1 53.2 % vs 33.5 % (+53.5σ), lag 2 42.1 % (+21.9σ / +30.1σ), lag 3 +6.9σ over the seam); RemoteFox's canonical alphabet from box.sources."
-skript = "data/results/2026-12-27_lab_m148_f57v_inner_ring_control/machine.py"
-verdikt = "no"
-vysledek = "Both variants of inner control on the fixed quarters/marks of the literal f57v failed: a mark under the finger does not rotate the wheel to another copy or another quarter (A1a REAL_B_ZL -4.1 %, 96/100; REAL_B_IT -4.9 %, 99/100), and the text does not hold runs of 1 of the 4 quarters (B: from lag 2 on a clean zero against line shuffle, lag 2 z = +0.29 / -0.69, lag 3 -0.48 / +0.02, lag 4 +0.26 / -0.25)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m148_f57v_inner_ring_control/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m148_f57v_inner_ring_control/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m148_f57v_inner_ring_control"
+family = "astrolab_lab"
+what = "A test of two modes of inner control on the literal f57v: A - a mark under the finger (R4/R2) rotates the wheel, B - the inner rings hold one of the 4 quarters across several words (R2_ROWS and R3_BEAKS), with the anatomy of the 4 quarters of f57v."
+question = "Does a mark under the finger rotate the wheel to another copy or another quarter (A), or does the text hold runs of one of the 4 quarters of f57v (B)?"
+measure = "Mode A: shares of jumps (A1a, A1b, A2) and chi-squared of anchor -> 12 slices / 4 quarters (A3a, A3b) against the null; mode B: lag 1-4 share of the same quarter in sigma against line shuffle."
+null = "100x seam and line null; REAL_B_ZL / IT, REAL_A_ZL, Hand 5 and Hand 4 as corpora."
+control = "100 % RT calibration PLANT_INNER_REAIM_A (A1a +13.3 % (+7.0σ, 0/80); A3a 721 vs 413 (+4.0σ); A3b 266 vs 165 (+3.9σ)) and PLANT_QUARTER_RUNS_B (3-6 words in 1 quarter: lag 1 53.2 % vs 33.5 % (+53.5σ), lag 2 42.1 % (+21.9σ / +30.1σ), lag 3 +6.9σ over the seam); RemoteFox's canonical alphabet from box.sources."
+script = "data/results/2026-12-27_lab_m148_f57v_inner_ring_control/machine.py"
+verdict = "no"
+result = "Both variants of inner control on the fixed quarters/marks of the literal f57v failed: a mark under the finger does not rotate the wheel to another copy or another quarter (A1a REAL_B_ZL -4.1 %, 96/100; REAL_B_IT -4.9 %, 99/100), and the text does not hold runs of 1 of the 4 quarters (B: from lag 2 on a clean zero against line shuffle, lag 2 z = +0.29 / -0.69, lag 3 -0.48 / +0.02, lag 4 +0.26 / -0.25)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m148_f57v_inner_ring_control/machine.py"]
+files = ["data/results/2026-12-27_lab_m148_f57v_inner_ring_control/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m148_f57v_inner_ring_control), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

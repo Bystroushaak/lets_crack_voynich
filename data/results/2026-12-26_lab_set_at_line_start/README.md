@@ -1,22 +1,22 @@
 # Does the start of the line set which front the body takes in the line? It does not: the margin of the line says nothing about fronts
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_set_at_line_start"
-rodina = "astrolab_lab"
-co = "Machine SetAtStart: the first word of a line is written whole; for every further one the front is either written out or left to a table (start of line, body) -> front."
-otazka = "Do lines with the same start share a setting, so that the body carries the same front in them, and does the visible start of the line therefore set the fronts?"
-mira = "Five axes of the start (sign, front, high, end, above); per axis four counts against a text with starts dealt among lines of the leaf: machine (table learned on every second leaf reads the fronts of the leaves between, gain over a table that knows only the body), gap, book (G of the triple table body x start x front against fitting without the triple term), level (G start x front)."
-nula = "Starts dealt among the lines of the leaf (words, seams and the copy in the line stay); 200 dealings."
-kontrola = "write(*read(x)) == x on 1964/1964 and 1943/1943 lines; plants (start `sign`, 6 texts, seen = at most 2 of 200): book table at share 0.45 and 0.3 seen 6/6 on machine, gap and book; copy in the line 0.3 without a table 0/6 everywhere, so the null is not blind to the line effect."
-skript = "data/results/2026-12-26_lab_set_at_line_start/machine.py"
-verdikt = "no"
-vysledek = "On none of the five axes does the text show anything (`sign` machine +0.8 (48 of 200) / +1.4 (19), gap +0.4 (64) / +0.6 (52), book +0.6 (56) / +1.3 (16); at most `above` in the book, 12 and 3 of 200, below the threshold at 15 looks); the same body in lines with the same start +0.1 / +0.3 per 100 pairs, in the line itself +5.9 / +5.8."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_set_at_line_start/machine.py"]
-soubory = ["data/results/2026-12-26_lab_set_at_line_start/run.txt", "data/results/2026-12-26_lab_set_at_line_start/run_plants.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_set_at_line_start"
+family = "astrolab_lab"
+what = "Machine SetAtStart: the first word of a line is written whole; for every further one the front is either written out or left to a table (start of line, body) -> front."
+question = "Do lines with the same start share a setting, so that the body carries the same front in them, and does the visible start of the line therefore set the fronts?"
+measure = "Five axes of the start (sign, front, high, end, above); per axis four counts against a text with starts dealt among lines of the leaf: machine (table learned on every second leaf reads the fronts of the leaves between, gain over a table that knows only the body), gap, book (G of the triple table body x start x front against fitting without the triple term), level (G start x front)."
+null = "Starts dealt among the lines of the leaf (words, seams and the copy in the line stay); 200 dealings."
+control = "write(*read(x)) == x on 1964/1964 and 1943/1943 lines; plants (start `sign`, 6 texts, seen = at most 2 of 200): book table at share 0.45 and 0.3 seen 6/6 on machine, gap and book; copy in the line 0.3 without a table 0/6 everywhere, so the null is not blind to the line effect."
+script = "data/results/2026-12-26_lab_set_at_line_start/machine.py"
+verdict = "no"
+result = "On none of the five axes does the text show anything (`sign` machine +0.8 (48 of 200) / +1.4 (19), gap +0.4 (64) / +0.6 (52), book +0.6 (56) / +1.3 (16); at most `above` in the book, 12 and 3 of 200, below the threshold at 15 looks); the same body in lines with the same start +0.1 / +0.3 per 100 pairs, in the line itself +5.9 / +5.8."
+facts = []
+scripts = ["data/results/2026-12-26_lab_set_at_line_start/machine.py"]
+files = ["data/results/2026-12-26_lab_set_at_line_start/run.txt", "data/results/2026-12-26_lab_set_at_line_start/run_plants.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_set_at_line_start), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

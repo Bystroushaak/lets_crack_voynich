@@ -1,23 +1,23 @@
 # The same three f49v lines contain cth in all three readings (I547)
 
 ```toml
-datum = 2026-12-16
-jmeno = "column49"
-rodina = "astra"
-co = "Check the October K2 locations on f49v against three readings and all explicit RemoteFox variants."
-otazka = "Which bench locations and neighbouring marginal signs survive transcription changes?"
-mira = "Complete text rows and literal margin readings for 26 alternating pairs of loci."
-nula = "Descriptive audit only. No chance test or choice of a new key."
-kontrola = "Raw files checked separately from box.sources for every locus and four bench counts on each line."
-skript = "data/results/2026-12-16_column49/column.py"
-verdikt = "holds"
-vysledek = "Rows 3, 11 and 18 contain cth in all three readings. A fourth at row 23 breaks a simple preceding-row rule. IT has another on row 2."
-fakta = ["I547"]
-skripty = ["data/results/2026-12-16_column49/column.py", "data/results/2026-12-16_column49/check.py"]
+date = 2026-12-16
+name = "column49"
+family = "astra"
+what = "Check the October K2 locations on f49v against three readings and all explicit RemoteFox variants."
+question = "Which bench locations and neighbouring marginal signs survive transcription changes?"
+measure = "Complete text rows and literal margin readings for 26 alternating pairs of loci."
+null = "Descriptive audit only. No chance test or choice of a new key."
+control = "Raw files checked separately from box.sources for every locus and four bench counts on each line."
+script = "data/results/2026-12-16_column49/column.py"
+verdict = "holds"
+result = "Rows 3, 11 and 18 contain cth in all three readings. A fourth at row 23 breaks a simple preceding-row rule. IT has another on row 2."
+facts = ["I547"]
+scripts = ["data/results/2026-12-16_column49/column.py", "data/results/2026-12-16_column49/check.py"]
 commit = "fed6f675"
-soubory = ["column.txt", "rows.tsv", "check.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["column.txt", "rows.tsv", "check.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 The [October K2 review](../../kolo_pomucka_2026-10-09/kolo-alberti/list/oponent/oponentura.txt)

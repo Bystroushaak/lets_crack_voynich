@@ -1,22 +1,22 @@
 # M91 (Wave 4 — Family H4): A minimal 70-piece physical desk procedure (5 rules, 0 bigram tables) and the free entropy `H_free`
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m91_minimal_desk_device"
-rodina = "astrolab_lab"
-co = "M91MinimalDeskDevice (100.0% RT over 23,085 tokens) replaces the ~20 tables of M66 by 3 small strips (10 P + 45 M + 18 E = 70 pieces + 12 short glue pieces) and zero 2D word tables, driven by 5 simple rules R1-R5 (4-beak local seam, margin pause, a single gallows clock `clk`, an autonomous left-margin column w0, a smooth Gaussian bifolio drift), with an audit of 14 live fingerprints and an exact Shannon capacity H_free of the free choice."
-otazka = "Do about 70 pieces and 5 rules reproduce the 14 live fingerprints of Currier B without 2D bigram tables, and how many bits per word of free choice remain?"
-mira = "E->P / P->E, SH->q, Hapax, TTR1k, RealB, AA/ABA, g4_kt, the `<->` split (`q-`, `t`), I394_r (r_mean), w0_zT and K3/STEP4 for M91_MINIMAL_73 vs M66 vs Currier B ZL/IT; H_free (H_P + H_M + H_E + H_glue) and a blind-holdout cross-entropy on the EVEN folios of B."
-nula = "The live baseline M66 (~20 tables) and the blind holdout on the EVEN folios of B (1D marginal frequencies learned only on the ODD folios)."
-kontrola = "No planted-signal detection check is reported in this run (only the baseline M66_20_TABLES and the blind EVEN holdout), so the verdict is left open."
-skript = "data/results/2026-12-25_lab_m91_minimal_desk_device/machine.py"
-verdikt = "open"
-vysledek = "M91_MINIMAL_73 gives E->P / P->E = 13.6x (B 15.1x / 14.5x), SH->q = +30.5 pp (B +16.5), TTR1k = 0.513 (B 0.493-0.502), Hapax = 53.2% (B 67.5%), AA < ABA = 0.32 < 0.79 (B 0.92 < 1.02), g4_kt = +22.1 pp (B +16.5 / +15.9), I394 r_mean = +0.074 (M66 +0.003; B +0.093 / +0.106), w0_zT = +51.9 (M66 +0.9; B +5.9 / +6.3) and K3/STEP4 = 0.00x (0/0) (B 1.38-1.41x, 0/15, 0/13), with H_free = 9.25 bit/word and a blind-holdout cross-entropy of 9.14 (ZL) / 9.10 (IT) bit/word at 58.8% coverage."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m91_minimal_desk_device/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m91_minimal_desk_device/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m91_minimal_desk_device"
+family = "astrolab_lab"
+what = "M91MinimalDeskDevice (100.0% RT over 23,085 tokens) replaces the ~20 tables of M66 by 3 small strips (10 P + 45 M + 18 E = 70 pieces + 12 short glue pieces) and zero 2D word tables, driven by 5 simple rules R1-R5 (4-beak local seam, margin pause, a single gallows clock `clk`, an autonomous left-margin column w0, a smooth Gaussian bifolio drift), with an audit of 14 live fingerprints and an exact Shannon capacity H_free of the free choice."
+question = "Do about 70 pieces and 5 rules reproduce the 14 live fingerprints of Currier B without 2D bigram tables, and how many bits per word of free choice remain?"
+measure = "E->P / P->E, SH->q, Hapax, TTR1k, RealB, AA/ABA, g4_kt, the `<->` split (`q-`, `t`), I394_r (r_mean), w0_zT and K3/STEP4 for M91_MINIMAL_73 vs M66 vs Currier B ZL/IT; H_free (H_P + H_M + H_E + H_glue) and a blind-holdout cross-entropy on the EVEN folios of B."
+null = "The live baseline M66 (~20 tables) and the blind holdout on the EVEN folios of B (1D marginal frequencies learned only on the ODD folios)."
+control = "No planted-signal detection check is reported in this run (only the baseline M66_20_TABLES and the blind EVEN holdout), so the verdict is left open."
+script = "data/results/2026-12-25_lab_m91_minimal_desk_device/machine.py"
+verdict = "open"
+result = "M91_MINIMAL_73 gives E->P / P->E = 13.6x (B 15.1x / 14.5x), SH->q = +30.5 pp (B +16.5), TTR1k = 0.513 (B 0.493-0.502), Hapax = 53.2% (B 67.5%), AA < ABA = 0.32 < 0.79 (B 0.92 < 1.02), g4_kt = +22.1 pp (B +16.5 / +15.9), I394 r_mean = +0.074 (M66 +0.003; B +0.093 / +0.106), w0_zT = +51.9 (M66 +0.9; B +5.9 / +6.3) and K3/STEP4 = 0.00x (0/0) (B 1.38-1.41x, 0/15, 0/13), with H_free = 9.25 bit/word and a blind-holdout cross-entropy of 9.14 (ZL) / 9.10 (IT) bit/word at 58.8% coverage."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m91_minimal_desk_device/machine.py"]
+files = ["data/results/2026-12-25_lab_m91_minimal_desk_device/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m91_minimal_desk_device, lab code M91), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

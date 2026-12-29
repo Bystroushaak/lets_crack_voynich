@@ -1,23 +1,23 @@
 # What the second e forces on the wheel
 
 ```toml
-jmeno = "estep"
-datum = 2026-12-14
-rodina = "astra"
-co = "Invert repeated e in the literal UNIT reader and test the input constraint on continuous Latin"
-otazka = "Which input differences survive all possible cuts, copy choices and starting states?"
-mira = "Forced spoke advances, compatible local paths and aligned Latin matches."
-nula = "A counterexample after k, separate checks of both neighbouring signs and 199 shuffled letter orders."
-kontrola = "Replay every candidate with absolute pointers. Compare unmarked transcription groups with cleaned groups and all four I484 fits."
-skript = "data/results/2026-12-14_estep/estep.py"
-skripty = ["data/results/2026-12-14_estep/estep.py", "data/results/2026-12-14_estep/repair.py"]
+name = "estep"
+date = 2026-12-14
+family = "astra"
+what = "Invert repeated e in the literal UNIT reader and test the input constraint on continuous Latin"
+question = "Which input differences survive all possible cuts, copy choices and starting states?"
+measure = "Forced spoke advances, compatible local paths and aligned Latin matches."
+null = "A counterexample after k, separate checks of both neighbouring signs and 199 shuffled letter orders."
+control = "Replay every candidate with absolute pointers. Compare unmarked transcription groups with cleaned groups and all four I484 fits."
+script = "data/results/2026-12-14_estep/estep.py"
+scripts = ["data/results/2026-12-14_estep/estep.py", "data/results/2026-12-14_estep/repair.py"]
 commit = "596af4c3"
-verdikt = "partly"
-vysledek = "After t or o, every e after the first forces +11. Neither primary I484 fit can write tee. No Latin match to qoeeeety extends through both neighbours, a common result under shuffled orders."
-fakta = ["I485"]
-soubory = ["estep_run.txt", "repair_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "After t or o, every e after the first forces +11. Neither primary I484 fit can write tee. No Latin match to qoeeeety extends through both neighbours, a common result under shuffled orders."
+facts = ["I485"]
+files = ["estep_run.txt", "repair_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In this reader, `tee` and `oee` force a move 11 spokes forward from the last selected spoke. Each additional e repeats the move. This gives a necessary relation between adjacent **input** letters even when their identities are unknown. Both primary [I484](../2026-12-14_clear/README.md) fits violate it.

@@ -1,23 +1,23 @@
 # Does the association across a gap depend on the ring switch?
 
 ```toml
-jmeno = "paired"
-datum = 2026-12-14
-rodina = "astra"
-co = "Compare k/t pairings at switch and other sites on the same pages"
-otazka = "Does the association between the hidden letter and a later k or t differ where the model allows the ring switch?"
-mira = "Number of paired t signs at switch sites, conditional on both margins by group and the total paired t count per page."
-nula = "Within each page the odds ratio is common to switch and other sites. It may vary across pages."
-kontrola = "Enumerate small labelled samples, tilt the conditional distribution, restrict to one site per locus and check hand 3 in quire T."
-skript = "data/results/2026-12-14_paired/paired.py"
-skripty = ["data/results/2026-12-14_paired/paired.py"]
+name = "paired"
+date = 2026-12-14
+family = "astra"
+what = "Compare k/t pairings at switch and other sites on the same pages"
+question = "Does the association between the hidden letter and a later k or t differ where the model allows the ring switch?"
+measure = "Number of paired t signs at switch sites, conditional on both margins by group and the total paired t count per page."
+null = "Within each page the odds ratio is common to switch and other sites. It may vary across pages."
+control = "Enumerate small labelled samples, tilt the conditional distribution, restrict to one site per locus and check hand 3 in quire T."
+script = "data/results/2026-12-14_paired/paired.py"
+scripts = ["data/results/2026-12-14_paired/paired.py"]
 commit = "6cf7d386"
-verdikt = "partly"
-vysledek = "On 43 informative pages there are 90 paired t signs at switch sites against 96.645 expected. Neither the pooled count nor the hand 3 contrast passes the two-sided 0.05 threshold."
-fakta = ["I481"]
-soubory = ["paired_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "On 43 informative pages there are 90 paired t signs at switch sites against 96.645 expected. Neither the pooled count nor the hand 3 contrast passes the two-sided 0.05 threshold."
+facts = ["I481"]
+files = ["paired_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In [I479](../2026-12-14_following/README.md), a later visible `t` beyond a written gap raised the probability of `qot` at the target. [I480](../2026-12-14_strength/README.md) found that prediction transferred poorly to odd folios assigned to hand 3 at sites allowing a particular [ring switch](../2026-12-14_qoty/README.md). Here I compare those sites to other sites on the same pages. I find fewer paired `t` signs at switch sites than expected, with a two-sided probability of 0.08634 under the specified null. The comparison remains unresolved.

@@ -1,22 +1,22 @@
 # M38: Whole-word compositional, proclitic and abjad codecs (1 cleartext word = 1 word B) vs Currier B
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m38_wholeword_abjad"
-rodina = "astrolab_lab"
-co = "Four reversible whole-word machines (W1_LAT_MORPH, W2_LAT_PROC_4Q, W3_HEB_ABJAD_4Q, W4_ITA_PROC_4Q) over three genre-matched corpora of 24 000 words each (LAT_MED, ITA_MED, HEB_AST), with proclitics moved into the prefix P and 4Q B1 homophony."
-otazka = "Can the whole class '1 word of a natural language = 1 word B' reproduce Currier B, even with proclitics and 4-quarter homophony?"
-mira = "I(M;E), dF5_tok, dF5_typ, AA_c (dAA) and L1 / L2 / L3 / L4 in pp, on [COL] 5 000-word windows against SHUF."
-nula = "Random shuffle (SHUF) of the same 5 000-word window."
-kontrola = "Calibration SHUF_W2_NULL: E->M|fP = -3.1 (38/40), dF5_typ = +0.10 pp, dAA_c = +0.13 pp, lags = [-0.05..+0.01]; the null stays at zero."
-skript = "data/results/2026-12-24_lab_m38_wholeword_abjad/machine.py"
-verdikt = "no"
-vysledek = "Currier B has dF5_typ +0.16 / -0.27 pp and I(M;E) 0.85 against dF5_typ +4.5 to +10.4 pp and I(M;E) 0.12-0.45 in all whole-word models; AA_c is 3.76 % (+1.60) ZL / 3.66 % (+1.59) IT in B and 0.02-0.72 % in the models."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m38_wholeword_abjad/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m38_wholeword_abjad/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m38_wholeword_abjad"
+family = "astrolab_lab"
+what = "Four reversible whole-word machines (W1_LAT_MORPH, W2_LAT_PROC_4Q, W3_HEB_ABJAD_4Q, W4_ITA_PROC_4Q) over three genre-matched corpora of 24 000 words each (LAT_MED, ITA_MED, HEB_AST), with proclitics moved into the prefix P and 4Q B1 homophony."
+question = "Can the whole class '1 word of a natural language = 1 word B' reproduce Currier B, even with proclitics and 4-quarter homophony?"
+measure = "I(M;E), dF5_tok, dF5_typ, AA_c (dAA) and L1 / L2 / L3 / L4 in pp, on [COL] 5 000-word windows against SHUF."
+null = "Random shuffle (SHUF) of the same 5 000-word window."
+control = "Calibration SHUF_W2_NULL: E->M|fP = -3.1 (38/40), dF5_typ = +0.10 pp, dAA_c = +0.13 pp, lags = [-0.05..+0.01]; the null stays at zero."
+script = "data/results/2026-12-24_lab_m38_wholeword_abjad/machine.py"
+verdict = "no"
+result = "Currier B has dF5_typ +0.16 / -0.27 pp and I(M;E) 0.85 against dF5_typ +4.5 to +10.4 pp and I(M;E) 0.12-0.45 in all whole-word models; AA_c is 3.76 % (+1.60) ZL / 3.66 % (+1.59) IT in B and 0.02-0.72 % in the models."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m38_wholeword_abjad/machine.py"]
+files = ["data/results/2026-12-24_lab_m38_wholeword_abjad/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m38_wholeword_abjad, lab code M38), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

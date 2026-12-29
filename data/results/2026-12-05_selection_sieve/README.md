@@ -3,21 +3,21 @@
 **This is the axis against the project's standing "no filler" assumption:** it tests whether only a subset of the words is read and the rest are guiding steps. It is built as a deliberately different axis, not as a new standard.
 
 ```toml
-jmeno = "selection_sieve"
-datum = 2026-12-05
-co = "Selection sieve: the many-to-1 reader from `2026-12-05_homofon_reader` applied only to the words that pass a filter (starting with `qo-`, with a gallows, with a bench, ending in `-dy`, after `daiin` / `dal` / `ol` / `ar` / `aiin`)"
-otazka = "Is only a subset of the words read (each selected word one letter according to its class) and the rest are guiding steps?"
-mira = "as for the reader: the C and E batteries on held-out pages of the stream of selected words"
-nula = "same code, 20 draws each, every draw with its own search and solver: `order` (the selected words of a line permuted among themselves), `subset` (a random set of types with the same number of types and the same frequency profile, same regime)"
-kontrola = "gate on the filtered length: Latin written only into the selected words, the other words from the manuscript. In both hands only one view out of ten passes: gallows, K48"
-skript = "workbench/b0/2026-12-05_homofon/sieve_run.py (shared sieve_common.py, reader homofon_common.py; demo sieve_show.py); null `subset_like` in scripts/box/control/line_nulls.py"
+name = "selection_sieve"
+date = 2026-12-05
+what = "Selection sieve: the many-to-1 reader from `2026-12-05_homofon_reader` applied only to the words that pass a filter (starting with `qo-`, with a gallows, with a bench, ending in `-dy`, after `daiin` / `dal` / `ol` / `ar` / `aiin`)"
+question = "Is only a subset of the words read (each selected word one letter according to its class) and the rest are guiding steps?"
+measure = "as for the reader: the C and E batteries on held-out pages of the stream of selected words"
+null = "same code, 20 draws each, every draw with its own search and solver: `order` (the selected words of a line permuted among themselves), `subset` (a random set of types with the same number of types and the same frequency profile, same regime)"
+control = "gate on the filtered length: Latin written only into the selected words, the other words from the manuscript. In both hands only one view out of ten passes: gallows, K48"
+script = "workbench/b0/2026-12-05_homofon/sieve_run.py (shared sieve_common.py, reader homofon_common.py; demo sieve_show.py); null `subset_like` in scripts/box/control/line_nulls.py"
 commit = "see git log"
-verdikt = "no for the \"gallows\" filter (K48, 12 pages, both hands); undecided for `qo-`, the bench, `-dy` and \"after `daiin` …\" (the gate failed, not measured on the manuscript)"
-vysledek = "gallows K48: hand 2 C −4.73 (z −0.8 / −0.6, above 1 and 4 of 20 draws), E 0.34 (above 0 and 0); hand 3 C −4.61 (z +0.5 / +0.8, above 16 and 16), E 0.38 (above 4 and 5). Plant of the same view: C −3.80 and −4.00 (z 5.5 / 4.2 and 5.4 / 3.3), E 0.58 and 0.55, all above 20 of 20"
-fakta = ["I420"]
-soubory = ["registration.json", "gate.jsonl", "manuscript.jsonl", "manuscript_run.txt", "show_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (branch homofon_1205), 5 Dec 2026"
+verdict = "no for the \"gallows\" filter (K48, 12 pages, both hands); undecided for `qo-`, the bench, `-dy` and \"after `daiin` …\" (the gate failed, not measured on the manuscript)"
+result = "gallows K48: hand 2 C −4.73 (z −0.8 / −0.6, above 1 and 4 of 20 draws), E 0.34 (above 0 and 0); hand 3 C −4.61 (z +0.5 / +0.8, above 16 and 16), E 0.38 (above 4 and 5). Plant of the same view: C −3.80 and −4.00 (z 5.5 / 4.2 and 5.4 / 3.3), E 0.58 and 0.55, all above 20 of 20"
+facts = ["I420"]
+files = ["registration.json", "gate.jsonl", "manuscript.jsonl", "manuscript_run.txt", "show_run.txt"]
+data_in_git = true
+filled = "builder (branch homofon_1205), 5 Dec 2026"
 ```
 
 **Where the assignment came from.** The assignment was relayed by the outer reader; its wording is unverified.

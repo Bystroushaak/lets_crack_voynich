@@ -1,22 +1,22 @@
 # The letter as the turn between the place of the front and the place of the rest: open
 
 ```toml
-datum = "2026-12-24"
-jmeno = "f66r_51_difference_table"
-rodina = "fable_astrolab"
-co = "A word that names the turn itself: the front is a place of one disc, the rest a place of the other, the letter is the difference of the two places in the row of seventeen; the places learned from language B, not taken from f57v."
-otazka = "Does the rest of a word depend on its front the way a difference of two places makes it depend?"
-mira = "Bits the front tells about the rest among the words of the eight most frequent fronts, and the number of classes the fitted difference machine gives those eight; beside it the rest foretold on the other half of the pages by three machines of the same freedom."
-nula = "The same counts on text written by the difference machine from Latin letters and on text written from a free table of classes, 20 texts each; rests dealt among the words."
-kontrola = "The count on the frequent fronts sets the text below all 40 planted texts. The fit on half of the pages does not tell the difference machine from a random Latin square on its own planted text, so no verdict stands on it. Both planted families have flatter rests than the manuscript."
-skript = "data/results/2026-12-24_f66r_51_difference_table/difference_table.py"
-verdikt = "open"
-vysledek = "Among the eight most frequent fronts the front tells 0.047 bit about the rest (IT 0.046); 20 texts of the difference machine give 0.090 to 0.161. The fitted machine puts all eight fronts into one class."
-fakta = ["I678"]
-skripty = ["data/results/2026-12-24_f66r_51_difference_table/difference_table.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "24 Dec 2026"
+date = "2026-12-24"
+name = "f66r_51_difference_table"
+family = "fable_astrolab"
+what = "A word that names the turn itself: the front is a place of one disc, the rest a place of the other, the letter is the difference of the two places in the row of seventeen; the places learned from language B, not taken from f57v."
+question = "Does the rest of a word depend on its front the way a difference of two places makes it depend?"
+measure = "Bits the front tells about the rest among the words of the eight most frequent fronts, and the number of classes the fitted difference machine gives those eight; beside it the rest foretold on the other half of the pages by three machines of the same freedom."
+null = "The same counts on text written by the difference machine from Latin letters and on text written from a free table of classes, 20 texts each; rests dealt among the words."
+control = "The count on the frequent fronts sets the text below all 40 planted texts. The fit on half of the pages does not tell the difference machine from a random Latin square on its own planted text, so no verdict stands on it. Both planted families have flatter rests than the manuscript."
+script = "data/results/2026-12-24_f66r_51_difference_table/difference_table.py"
+verdict = "open"
+result = "Among the eight most frequent fronts the front tells 0.047 bit about the rest (IT 0.046); 20 texts of the difference machine give 0.090 to 0.161. The fitted machine puts all eight fronts into one class."
+facts = ["I678"]
+scripts = ["data/results/2026-12-24_f66r_51_difference_table/difference_table.py"]
+files = []
+data_in_git = true
+filled = "24 Dec 2026"
 ```
 
 24 Dec 2026, thread `fable_astrolab`. Follows I677. Fact I678.

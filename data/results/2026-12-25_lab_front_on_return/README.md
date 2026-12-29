@@ -1,22 +1,22 @@
 # When the body of a word returns: another copy, the same copy, or just the seam? The alternation of copies fails; every other word returns whole
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_front_on_return"
-rodina = "astrolab_lab"
-co = "Machine ByEarlier(cut, reach): reading gives every word a body and either a front or a mark 'as with the same body `reach` words earlier'; counts how many marks."
-otazka = "When the same body returns, does the hand take it 'in alternation' from the next copy on the wheel (a different front more often than the seam gives), write the same word again whole (the same front more often), or know nothing of the earlier word?"
-mira = "Pairs with the same body: how many have the same front too, in Currier B, ZL / IT, at distances of 1 to 4 words; bodies of paragraphs, both words of a pair inside a line."
-nula = "Fronts dealt among words with the same body after the same last sign of the word before, on the same leaf (keeps bodies in place, the seam and the leaf level); chain: 16 texts written word by word by the word before, judged the same way."
-kontrola = "write(read(line)) == line on 1964/1964 (ZL) and 1943/1943 (IT) lines for reach 1 to 4; plants (8 texts): a bare dealt text seen 0/16, 0/16; another copy at share 0.5 seen 8/8, the same copy at 2 words share 0.25 seen 7/8 and 8/8."
-skript = "data/results/2026-12-25_lab_front_on_return/machine.py"
-verdikt = "partly"
-vysledek = "At 2 words 293 / 278 pairs of the same body have the same front in 176 / 161 against 155.5 +- 5.3 / 139.8 +- 5.8 dealt (z +3.9 / +3.7; chains this high 0 / 0 of 16); at 1 word 164 / 160 against 163.0 / 160.2 (z +0.2 / 0.0): the alternation of copies FELL in B, the doubled word is a seam, a trace of whole-word return every other word."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_front_on_return/machine.py"]
-soubory = ["data/results/2026-12-25_lab_front_on_return/run.txt", "data/results/2026-12-25_lab_front_on_return/run_a.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_front_on_return"
+family = "astrolab_lab"
+what = "Machine ByEarlier(cut, reach): reading gives every word a body and either a front or a mark 'as with the same body `reach` words earlier'; counts how many marks."
+question = "When the same body returns, does the hand take it 'in alternation' from the next copy on the wheel (a different front more often than the seam gives), write the same word again whole (the same front more often), or know nothing of the earlier word?"
+measure = "Pairs with the same body: how many have the same front too, in Currier B, ZL / IT, at distances of 1 to 4 words; bodies of paragraphs, both words of a pair inside a line."
+null = "Fronts dealt among words with the same body after the same last sign of the word before, on the same leaf (keeps bodies in place, the seam and the leaf level); chain: 16 texts written word by word by the word before, judged the same way."
+control = "write(read(line)) == line on 1964/1964 (ZL) and 1943/1943 (IT) lines for reach 1 to 4; plants (8 texts): a bare dealt text seen 0/16, 0/16; another copy at share 0.5 seen 8/8, the same copy at 2 words share 0.25 seen 7/8 and 8/8."
+script = "data/results/2026-12-25_lab_front_on_return/machine.py"
+verdict = "partly"
+result = "At 2 words 293 / 278 pairs of the same body have the same front in 176 / 161 against 155.5 +- 5.3 / 139.8 +- 5.8 dealt (z +3.9 / +3.7; chains this high 0 / 0 of 16); at 1 word 164 / 160 against 163.0 / 160.2 (z +0.2 / 0.0): the alternation of copies FELL in B, the doubled word is a seam, a trace of whole-word return every other word."
+facts = []
+scripts = ["data/results/2026-12-25_lab_front_on_return/machine.py"]
+files = ["data/results/2026-12-25_lab_front_on_return/run.txt", "data/results/2026-12-25_lab_front_on_return/run_a.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_front_on_return), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

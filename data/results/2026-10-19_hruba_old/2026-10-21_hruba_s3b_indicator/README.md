@@ -1,25 +1,25 @@
 # 2026-10-21 hruba_s3b_indicator
 
 ```toml
-jmeno = "hruba_s3b_indicator"
-datum = 2026-10-21
+name = "hruba_s3b_indicator"
+date = 2026-10-21
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = "hruba_old"
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "hruba_old"
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["hruba_s3b_indicator_jobs.txt"]
-data_v_gitu = false
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["hruba_s3b_indicator_jobs.txt"]
+data_in_git = false
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

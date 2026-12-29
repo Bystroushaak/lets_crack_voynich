@@ -1,22 +1,22 @@
 # M52: Steganographic scan of 8 single-slot projections of Currier B vs `M52SingleSlotStegoWheel` (`folded17` Latin)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m52_single_slot_stego_scan"
-rodina = "astrolab_lab"
-co = "A 100 % reversible steganographic encoder M52SingleSlotStegoWheel (18,000/18,000 folded17 Latin characters) hiding one Latin letter in a single slot only, scanned blind ODD -> EVEN against 8 single-slot projections of Currier B."
-otazka = "Does any single-slot projection of Currier B (P, M, M_col, E, E_col, first_ch, last_ch, e_run) carry a positive blind second-order 3-gram gain like a single-slot steganographic cipher (Ave Maria / Trithemius)?"
-mira = "Blind ODD -> EVEN gain in mbit per word of an interpolated 3-gram (H1, G1 bigram, G_skip2, G2_extra = 3-gram over a one-step Markov) in the 8 projections."
-nula = "RESULT.md gives no separate null model; the Latin planted stego (STEGO_E, STEGO_M) is the comparison for the Currier B values."
-kontrola = "Calibration on planted Latin stego: STEGO_E gives G2_extra +243.6 / +138.1 mbit and STEGO_M +37.3 mbit in their own slots, so the scan sees a planted signal; Currier B shows none."
-skript = "data/results/2026-12-24_lab_m52_single_slot_stego_scan/machine.py"
-verdikt = "no"
-vysledek = "G2_extra is negative in all 7 main slots of Currier B (-3 to -439 mbit) against +37..+244 mbit on the Latin stego; only e_run has a weak +9..+10 mbit, explained as the known inertia I219."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m52_single_slot_stego_scan/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m52_single_slot_stego_scan/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m52_single_slot_stego_scan"
+family = "astrolab_lab"
+what = "A 100 % reversible steganographic encoder M52SingleSlotStegoWheel (18,000/18,000 folded17 Latin characters) hiding one Latin letter in a single slot only, scanned blind ODD -> EVEN against 8 single-slot projections of Currier B."
+question = "Does any single-slot projection of Currier B (P, M, M_col, E, E_col, first_ch, last_ch, e_run) carry a positive blind second-order 3-gram gain like a single-slot steganographic cipher (Ave Maria / Trithemius)?"
+measure = "Blind ODD -> EVEN gain in mbit per word of an interpolated 3-gram (H1, G1 bigram, G_skip2, G2_extra = 3-gram over a one-step Markov) in the 8 projections."
+null = "RESULT.md gives no separate null model; the Latin planted stego (STEGO_E, STEGO_M) is the comparison for the Currier B values."
+control = "Calibration on planted Latin stego: STEGO_E gives G2_extra +243.6 / +138.1 mbit and STEGO_M +37.3 mbit in their own slots, so the scan sees a planted signal; Currier B shows none."
+script = "data/results/2026-12-24_lab_m52_single_slot_stego_scan/machine.py"
+verdict = "no"
+result = "G2_extra is negative in all 7 main slots of Currier B (-3 to -439 mbit) against +37..+244 mbit on the Latin stego; only e_run has a weak +9..+10 mbit, explained as the known inertia I219."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m52_single_slot_stego_scan/machine.py"]
+files = ["data/results/2026-12-24_lab_m52_single_slot_stego_scan/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m52_single_slot_stego_scan, lab code M52), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

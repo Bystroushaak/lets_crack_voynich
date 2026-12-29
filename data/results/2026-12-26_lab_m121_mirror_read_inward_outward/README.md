@@ -1,22 +1,22 @@
 # M121 (Task 34): Mirror move (`from outside inward A+B` vs `from inside outward B+A`, `MirrorReadWheel`) in clean prose `P*` (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m121_mirror_read_inward_outward"
-rodina = "astrolab_lab"
-co = "Forensic test of swapped pairs and reverses in clean prose of Currier B, and a `MirrorReadWheel` that alternates the reading direction `A+B ↔ B+A`."
-otazka = "Does Currier B contain swapped pairs `(u+v, v+u)` or character reverses, and does a mirror reading `A+B ↔ B+A` reproduce its word structure and seam?"
-mira = "Part 1: swapped pieces per 10 000 pairs in neighbouring words (`ADJ_SWAP`), a whole line (`LINE_SWAP`), neighbouring lines of a paragraph (`PARA_SWAP`) and `LINE_REV`. Part 2: `PME_ok%`, seam `E→P/P→E`, `SH→q`, `Hap%`, `K3/STEP4`."
-nula = "150x within-folio permutation."
-kontrola = "100 % RT `PLANT_MIRROR_10` (`ADJ_SWAP 109.2/10k, z=+99.4, 0/150`, `LINE_SWAP 22.8/10k, z=+45.8, 0/150`); `MirrorReadWheel` 100.0 % RT over 15th-century Latin."
-skript = "data/results/2026-12-26_lab_m121_mirror_read_inward_outward/machine.py"
-verdikt = "no"
-vysledek = "Currier B in clean prose (`ZL`+`IT`) has exactly `0.0` neighbouring and line-wide swapped pairs `(u+v, v+u)` and character reverses (`p = 150/150`), and a mirror reading `A+B ↔ B+A` immediately breaks the one-way `P < M < E` word structure, the asymmetry of the seam and `STEP4`."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m121_mirror_read_inward_outward/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m121_mirror_read_inward_outward"
+family = "astrolab_lab"
+what = "Forensic test of swapped pairs and reverses in clean prose of Currier B, and a `MirrorReadWheel` that alternates the reading direction `A+B ↔ B+A`."
+question = "Does Currier B contain swapped pairs `(u+v, v+u)` or character reverses, and does a mirror reading `A+B ↔ B+A` reproduce its word structure and seam?"
+measure = "Part 1: swapped pieces per 10 000 pairs in neighbouring words (`ADJ_SWAP`), a whole line (`LINE_SWAP`), neighbouring lines of a paragraph (`PARA_SWAP`) and `LINE_REV`. Part 2: `PME_ok%`, seam `E→P/P→E`, `SH→q`, `Hap%`, `K3/STEP4`."
+null = "150x within-folio permutation."
+control = "100 % RT `PLANT_MIRROR_10` (`ADJ_SWAP 109.2/10k, z=+99.4, 0/150`, `LINE_SWAP 22.8/10k, z=+45.8, 0/150`); `MirrorReadWheel` 100.0 % RT over 15th-century Latin."
+script = "data/results/2026-12-26_lab_m121_mirror_read_inward_outward/machine.py"
+verdict = "no"
+result = "Currier B in clean prose (`ZL`+`IT`) has exactly `0.0` neighbouring and line-wide swapped pairs `(u+v, v+u)` and character reverses (`p = 150/150`), and a mirror reading `A+B ↔ B+A` immediately breaks the one-way `P < M < E` word structure, the asymmetry of the seam and `STEP4`."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m121_mirror_read_inward_outward/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m121_mirror_read_inward_outward), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

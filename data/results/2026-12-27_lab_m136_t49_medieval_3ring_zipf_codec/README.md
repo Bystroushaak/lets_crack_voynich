@@ -1,22 +1,22 @@
 # M136 (`task-49`): Medieval 3-ring `P|M|E` and base-17 Zipf codecs (`6.3-6.7 b/w`, no PRNG) + blind breakers
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m136_t49_medieval_3ring_zipf_codec"
-rodina = "astrolab_lab"
-co = "Medieval 3-ring P|M|E codecs and base-17 Zipf codecs (6.3-6.7 b/w, no binary Huffman, no PRNG), 9 medieval machines run against the 11-wall battery of B, plus blind decipherment attacks."
-otazka = "Does a medieval 3-ring P|M|E codec or a base-17 tree over P(w | seam) with SET on w0 pass all 11 walls of Currier B, and do blind breakers see them?"
-mira = "The 11-wall battery (b/w, inMI, asym, TTR, s1, MI68, K3, STEP4, known, ColNo0) for each machine; blind attacks as dIntNull in b/w and Lag/Period + ColNo0 in mbit."
-nula = "REAL_B_ZL / IT as the reference row; the interior null dIntNull without w0 / END for attack B."
-kontrola = "100 % RT assert on all 9 medieval machines (64 s run, zero binary Huffman, zero PRNG); attack B calibration: it breaks PLANT_3R_STAT (dIntNull -0.85 b/w) and PLANT_3R_PROG1 (-1.21 b/w); for PLANT_3R_AUTOKEY the SA is blind (-0.004 b/w, error propagation)."
-skript = "data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/machine.py"
-verdikt = "partly"
-vysledek = "Independent 3-ring P|M|E codecs fail on the within-word M<->E harmony (inMI 740), the seam (asym 2-3x), TTR (0.66) and under the blind breaker; the medieval base-17 tree over P(w | seam) with SET on w0 and a 2-step sum on the wheel (R17_2TAP_SEED, 6.63 b/w ~ 2.1 signs/word, no Huffman, no PRNG) passes ALL 11 walls of B (TTR 0.49, s1 0.47, MI68 307, STEP4 0/4, known 9.12), while a shared reset on w0 always blows up on STEP4 (16/41-23/65)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m136_t49_medieval_3ring_zipf_codec"
+family = "astrolab_lab"
+what = "Medieval 3-ring P|M|E codecs and base-17 Zipf codecs (6.3-6.7 b/w, no binary Huffman, no PRNG), 9 medieval machines run against the 11-wall battery of B, plus blind decipherment attacks."
+question = "Does a medieval 3-ring P|M|E codec or a base-17 tree over P(w | seam) with SET on w0 pass all 11 walls of Currier B, and do blind breakers see them?"
+measure = "The 11-wall battery (b/w, inMI, asym, TTR, s1, MI68, K3, STEP4, known, ColNo0) for each machine; blind attacks as dIntNull in b/w and Lag/Period + ColNo0 in mbit."
+null = "REAL_B_ZL / IT as the reference row; the interior null dIntNull without w0 / END for attack B."
+control = "100 % RT assert on all 9 medieval machines (64 s run, zero binary Huffman, zero PRNG); attack B calibration: it breaks PLANT_3R_STAT (dIntNull -0.85 b/w) and PLANT_3R_PROG1 (-1.21 b/w); for PLANT_3R_AUTOKEY the SA is blind (-0.004 b/w, error propagation)."
+script = "data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/machine.py"
+verdict = "partly"
+result = "Independent 3-ring P|M|E codecs fail on the within-word M<->E harmony (inMI 740), the seam (asym 2-3x), TTR (0.66) and under the blind breaker; the medieval base-17 tree over P(w | seam) with SET on w0 and a 2-step sum on the wheel (R17_2TAP_SEED, 6.63 b/w ~ 2.1 signs/word, no Huffman, no PRNG) passes ALL 11 walls of B (TTR 0.49, s1 0.47, MI68 307, STEP4 0/4, known 9.12), while a shared reset on w0 always blows up on STEP4 (16/41-23/65)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/machine.py"]
+files = ["data/results/2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m136_t49_medieval_3ring_zipf_codec), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`.

@@ -1,22 +1,22 @@
 # Does a word with `q` need a follower? Not so simply: `q` thins out three words before the end of a paragraph, and `o` and `ol` / `al` stand in its place
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_q_needs_a_follower"
-rodina = "astrolab_lab"
-co = "q in front of words towards the end of a paragraph in Currier B: how far the loss reaches, whether it is the margin, the seam, a dropped q, a closing formula, and what stands instead."
-otazka = "Does q stand only before a word that has a follower in the paragraph, and if not, what does the end of a paragraph do to the front of words?"
-mira = "Share of words with q in front at each place from the end of a paragraph; with the same body, shares of q, o and ol / al / or / ar in front."
-nula = "Words from inside lines (places 2 to -3, first lines of paragraphs left out) that follow a word with the same last sign and bench and have the same length, 300 deals (the seam working forward)."
-kontrola = "30 planted places of 450 words: seam alone z -0.2 / -0.3 (spread 0.9 / 1.2), seam with long words -0.2 / +0.2, q dropped on half -5.6 / -5.6 (30 of 30): passed."
-skript = "data/results/2026-12-27_lab_q_needs_a_follower/machine.py"
-verdikt = "partly"
-vysledek = "Last word of a paragraph begins with q in 7.0 / 6.3 % against 20.4 / 20.3 (z -8.2), the second and third from the end 12.9 and 14.4 against 18.3 and 19.0; with the same body q gives way to o and, on the last word, to ol / al / or / ar (9.7 against 3.6 %)."
-fakta = ["I687"]
-skripty = ["data/results/2026-12-27_lab_q_needs_a_follower/machine.py"]
-soubory = ["data/results/2026-12-27_lab_q_needs_a_follower/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_q_needs_a_follower"
+family = "astrolab_lab"
+what = "q in front of words towards the end of a paragraph in Currier B: how far the loss reaches, whether it is the margin, the seam, a dropped q, a closing formula, and what stands instead."
+question = "Does q stand only before a word that has a follower in the paragraph, and if not, what does the end of a paragraph do to the front of words?"
+measure = "Share of words with q in front at each place from the end of a paragraph; with the same body, shares of q, o and ol / al / or / ar in front."
+null = "Words from inside lines (places 2 to -3, first lines of paragraphs left out) that follow a word with the same last sign and bench and have the same length, 300 deals (the seam working forward)."
+control = "30 planted places of 450 words: seam alone z -0.2 / -0.3 (spread 0.9 / 1.2), seam with long words -0.2 / +0.2, q dropped on half -5.6 / -5.6 (30 of 30): passed."
+script = "data/results/2026-12-27_lab_q_needs_a_follower/machine.py"
+verdict = "partly"
+result = "Last word of a paragraph begins with q in 7.0 / 6.3 % against 20.4 / 20.3 (z -8.2), the second and third from the end 12.9 and 14.4 against 18.3 and 19.0; with the same body q gives way to o and, on the last word, to ol / al / or / ar (9.7 against 3.6 %)."
+facts = ["I687"]
+scripts = ["data/results/2026-12-27_lab_q_needs_a_follower/machine.py"]
+files = ["data/results/2026-12-27_lab_q_needs_a_follower/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_q_needs_a_follower), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

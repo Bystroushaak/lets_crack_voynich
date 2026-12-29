@@ -1,23 +1,23 @@
 # Can the I588 reader recover missing spaces? (I590)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_spaces"
-rodina = "astra"
-co = "Hide spaces under the fixed I588 rule and count which inputs survive."
-otazka = "Does the writing determine the input even when the word boundaries are lost?"
-mira = "Paths, distinct input strings, space positions, single edits and endpoint-preserving changes."
-nula = "A counterexample suffices for uniqueness. Compare the same signs with recorded spaces and with partial boundary information."
-kontrola = "Direct I588 reader on all two-space placements of 832 triples. Original writer replay of collisions. Separate odd-folio vocabulary screen."
-skript = "data/results/2026-12-18_pointer_spaces/line.py"
-verdikt = "no"
-vysledek = "With the starting pointer, word count and input length given, f40r.5 still admits 1279 input strings. A single space shift changes the input on f80v.22 and rejoins at the next piece."
-fakta = ["I590"]
+date = "2026-12-18"
+name = "pointer_spaces"
+family = "astra"
+what = "Hide spaces under the fixed I588 rule and count which inputs survive."
+question = "Does the writing determine the input even when the word boundaries are lost?"
+measure = "Paths, distinct input strings, space positions, single edits and endpoint-preserving changes."
+null = "A counterexample suffices for uniqueness. Compare the same signs with recorded spaces and with partial boundary information."
+control = "Direct I588 reader on all two-space placements of 832 triples. Original writer replay of collisions. Separate odd-folio vocabulary screen."
+script = "data/results/2026-12-18_pointer_spaces/line.py"
+verdict = "no"
+result = "With the starting pointer, word count and input length given, f40r.5 still admits 1279 input strings. A single space shift changes the input on f80v.22 and rejoins at the next piece."
+facts = ["I590"]
 commit = "da9bf29e"
-skripty = ["data/results/2026-12-18_pointer_spaces/collision.py", "data/results/2026-12-18_pointer_spaces/line.py", "data/results/2026-12-18_pointer_spaces/space.py", "data/results/2026-12-18_pointer_spaces/swaps.py", "data/results/2026-12-18_pointer_spaces/triples.py", "data/results/2026-12-18_pointer_spaces/verify.py", "data/results/2026-12-18_pointer_spaces/vocabulary.py"]
-soubory = ["anchors.tsv", "changes.tsv", "collision.txt", "collisions.tsv", "line.txt", "places.tsv", "plan.md", "summary.tsv", "swaps.tsv", "swaps.txt", "triple_summary.tsv", "triples.tsv", "triples.txt", "verify.txt", "vocabulary.tsv", "vocabulary.txt"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_spaces/collision.py", "data/results/2026-12-18_pointer_spaces/line.py", "data/results/2026-12-18_pointer_spaces/space.py", "data/results/2026-12-18_pointer_spaces/swaps.py", "data/results/2026-12-18_pointer_spaces/triples.py", "data/results/2026-12-18_pointer_spaces/verify.py", "data/results/2026-12-18_pointer_spaces/vocabulary.py"]
+files = ["anchors.tsv", "changes.tsv", "collision.txt", "collisions.tsv", "line.txt", "places.tsv", "plan.md", "summary.tsv", "swaps.tsv", "swaps.txt", "triple_summary.tsv", "triples.tsv", "triples.txt", "verify.txt", "vocabulary.tsv", "vocabulary.txt"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 The answer depends on what the reader can see. With all spaces

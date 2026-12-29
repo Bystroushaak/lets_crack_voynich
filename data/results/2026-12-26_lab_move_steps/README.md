@@ -1,22 +1,22 @@
 # Move steps: a 17-place move wheel mixes too fast for B's line; a slowly drifting place fits the shape
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_move_steps"
-rodina = "astrolab_lab"
-co = "Writers place += key[letter] on a ring of n places, 0 at line start, Latin `s` = step 0, SMALL_FREQ = the other letters by frequency -> +1, -1, ..., +8, -8, RANDOM = the same 17 steps dealt at random; curve k = 1..8 against B ZL."
-otazka = "If frequent letters are small steps (the axiom of small turns), does a move wheel reproduce B's core curve, with the peak at k = 2 and far pairs below 1?"
-mira = "dist = squared distance of the curve (k = 1..8) to B ZL; tail k5-8 mean; the bigram gain ODD -> EVEN over unigram minus the same after permuting cores among the core slots of each line, in bits per core."
-nula = "60 random keys on ring 17; the permutation of cores among the core slots of each line (`holdout*.txt`)."
-kontrola = "Round trip; plants with as many core types as B (2977): ring 17 +0.03-0.05, ring 34 +0.10, ring 68 +0.15; plug-in MI gave B a negative gain at matched pairs (estimator bias, not used)."
-skript = "data/results/2026-12-26_lab_move_steps/machine.py"
-verdikt = "open"
-vysledek = "Ring 17 SMALL_FREQ gives dist 0.213 (beats 18/30 random keys), ring 34 SMALL_FREQ 0.074 and ring 68 0.086 with tail k5-8 mean 0.77 / 0.76 (B 0.80); the neighbour gain is B ZL / IT +0.082 / +0.097; the later correction says a key pairing inverse steps on frequent bigrams makes the fall on 17 places, so the drifting place fits the shape but is not decisive."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_move_steps/holdout.py", "data/results/2026-12-26_lab_move_steps/holdout_matched.py", "data/results/2026-12-26_lab_move_steps/machine.py", "data/results/2026-12-26_lab_move_steps/mi_check.py", "data/results/2026-12-26_lab_move_steps/mi_fair.py", "data/results/2026-12-26_lab_move_steps/mi_slots.py", "data/results/2026-12-26_lab_move_steps/ring17_best.py"]
-soubory = ["data/results/2026-12-26_lab_move_steps/holdout.txt", "data/results/2026-12-26_lab_move_steps/holdout_matched.txt", "data/results/2026-12-26_lab_move_steps/mi_check.txt", "data/results/2026-12-26_lab_move_steps/mi_fair.txt", "data/results/2026-12-26_lab_move_steps/mi_slots.txt", "data/results/2026-12-26_lab_move_steps/ring17_best.txt", "data/results/2026-12-26_lab_move_steps/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_move_steps"
+family = "astrolab_lab"
+what = "Writers place += key[letter] on a ring of n places, 0 at line start, Latin `s` = step 0, SMALL_FREQ = the other letters by frequency -> +1, -1, ..., +8, -8, RANDOM = the same 17 steps dealt at random; curve k = 1..8 against B ZL."
+question = "If frequent letters are small steps (the axiom of small turns), does a move wheel reproduce B's core curve, with the peak at k = 2 and far pairs below 1?"
+measure = "dist = squared distance of the curve (k = 1..8) to B ZL; tail k5-8 mean; the bigram gain ODD -> EVEN over unigram minus the same after permuting cores among the core slots of each line, in bits per core."
+null = "60 random keys on ring 17; the permutation of cores among the core slots of each line (`holdout*.txt`)."
+control = "Round trip; plants with as many core types as B (2977): ring 17 +0.03-0.05, ring 34 +0.10, ring 68 +0.15; plug-in MI gave B a negative gain at matched pairs (estimator bias, not used)."
+script = "data/results/2026-12-26_lab_move_steps/machine.py"
+verdict = "open"
+result = "Ring 17 SMALL_FREQ gives dist 0.213 (beats 18/30 random keys), ring 34 SMALL_FREQ 0.074 and ring 68 0.086 with tail k5-8 mean 0.77 / 0.76 (B 0.80); the neighbour gain is B ZL / IT +0.082 / +0.097; the later correction says a key pairing inverse steps on frequent bigrams makes the fall on 17 places, so the drifting place fits the shape but is not decisive."
+facts = []
+scripts = ["data/results/2026-12-26_lab_move_steps/holdout.py", "data/results/2026-12-26_lab_move_steps/holdout_matched.py", "data/results/2026-12-26_lab_move_steps/machine.py", "data/results/2026-12-26_lab_move_steps/mi_check.py", "data/results/2026-12-26_lab_move_steps/mi_fair.py", "data/results/2026-12-26_lab_move_steps/mi_slots.py", "data/results/2026-12-26_lab_move_steps/ring17_best.py"]
+files = ["data/results/2026-12-26_lab_move_steps/holdout.txt", "data/results/2026-12-26_lab_move_steps/holdout_matched.txt", "data/results/2026-12-26_lab_move_steps/mi_check.txt", "data/results/2026-12-26_lab_move_steps/mi_fair.txt", "data/results/2026-12-26_lab_move_steps/mi_slots.txt", "data/results/2026-12-26_lab_move_steps/ring17_best.txt", "data/results/2026-12-26_lab_move_steps/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_move_steps), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_adjacent_repeat`.

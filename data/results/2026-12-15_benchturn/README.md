@@ -1,23 +1,23 @@
 # I509. Does a quadrant command predict a bench gallows? (exploratory)
 
 ```toml
-datum = 2026-12-15
-jmeno = "benchturn"
-rodina = "astra"
-co = "Predict the central letter in a bench and whether a gallows carries a bench"
-otazka = "Do quarter turns predict the identity or position of a bench on other folios?"
-mira = "Held-out gain in bits per site, independently for position and identity."
-nula = "Compare against hand, position, spelling, neighboring groups and section. Repeat on a matched deal and on shuffled groups."
-kontrola = "Synthetic labels from posterior commands, scalar state sums and a separate feasibility check over shifts and ring toggles."
-skript = "data/results/2026-12-15_benchturn/benchturn.py"
-verdikt = "no"
-vysledek = "Neither task gains in either direction. The two positive controls pass. Only one of 1,429 admitted benches forces a quarter-turn choice."
-fakta = ["I509"]
-skripty = ["data/results/2026-12-15_benchturn/benchturn.py", "data/results/2026-12-15_benchturn/check_bench.py", "data/results/2026-12-15_benchturn/feasibility.py"]
+date = 2026-12-15
+name = "benchturn"
+family = "astra"
+what = "Predict the central letter in a bench and whether a gallows carries a bench"
+question = "Do quarter turns predict the identity or position of a bench on other folios?"
+measure = "Held-out gain in bits per site, independently for position and identity."
+null = "Compare against hand, position, spelling, neighboring groups and section. Repeat on a matched deal and on shuffled groups."
+control = "Synthetic labels from posterior commands, scalar state sums and a separate feasibility check over shifts and ring toggles."
+script = "data/results/2026-12-15_benchturn/benchturn.py"
+verdict = "no"
+result = "Neither task gains in either direction. The two positive controls pass. Only one of 1,429 admitted benches forces a quarter-turn choice."
+facts = ["I509"]
+scripts = ["data/results/2026-12-15_benchturn/benchturn.py", "data/results/2026-12-15_benchturn/check_bench.py", "data/results/2026-12-15_benchturn/feasibility.py"]
 commit = "76c0739b"
-soubory = ["benchturn_run.txt", "check_bench_run.txt", "commands.tsv", "feasibility_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["benchturn_run.txt", "check_bench_run.txt", "commands.tsv", "feasibility_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **On other folios the predicted quarter turns improve neither task.** The [criteria](criteria.md) were frozen in `31caa963`. Earlier [bench work](../2026-11-24_bench_choice/README.md) found strong spelling constraints on position and much less information about identity. Here the candidate feature is the motion connecting two flanks.

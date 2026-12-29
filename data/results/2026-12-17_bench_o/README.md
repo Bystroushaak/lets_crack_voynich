@@ -1,23 +1,23 @@
 # What does o change before a gallows? (I578)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_o"
-rodina = "astra"
-co = "Hold the entire spelling around a gallows fixed except for o and the bench form. Test two one-exception readers."
-otazka = "Does o predict a spelling change, and can it preserve the distinction between q and ch?"
-mira = "Matched token and frame differences, complete assignments in 68 states, held spelling errors."
-nula = "Compare e and other intervening units. Flip paired differences by folio. Hold out one folio at a time."
-kontrola = "Current ZL and IT, manual sources, independent literal windows, VM2, two matching methods, 68 homes and two reset target sets."
-skript = "data/results/2026-12-17_bench_o/compare.py"
-verdikt = "open"
-vysledek = "With the prefix through ch or sh fixed, adding o coincides with cXh to Xch in 15 same-side pairs, zero reverse, 16 ties. Both fixed resets o=31 and e=49 fail in four states. One alternate o at 17 repairs them. Distinguishing qo from cho increases held errors."
-fakta = ["I578"]
+date = "2026-12-17"
+name = "bench_o"
+family = "astra"
+what = "Hold the entire spelling around a gallows fixed except for o and the bench form. Test two one-exception readers."
+question = "Does o predict a spelling change, and can it preserve the distinction between q and ch?"
+measure = "Matched token and frame differences, complete assignments in 68 states, held spelling errors."
+null = "Compare e and other intervening units. Flip paired differences by folio. Hold out one folio at a time."
+control = "Current ZL and IT, manual sources, independent literal windows, VM2, two matching methods, 68 homes and two reset target sets."
+script = "data/results/2026-12-17_bench_o/compare.py"
+verdict = "open"
+result = "With the prefix through ch or sh fixed, adding o coincides with cXh to Xch in 15 same-side pairs, zero reverse, 16 ties. Both fixed resets o=31 and e=49 fail in four states. One alternate o at 17 repairs them. Distinguishing qo from cho increases held errors."
+facts = ["I578"]
 commit = "ac0955c3"
-skripty = ["data/results/2026-12-17_bench_o/blocked.py", "data/results/2026-12-17_bench_o/compare.py", "data/results/2026-12-17_bench_o/double.py", "data/results/2026-12-17_bench_o/memory.py", "data/results/2026-12-17_bench_o/o_transfer.py", "data/results/2026-12-17_bench_o/reader.py", "data/results/2026-12-17_bench_o/repair.py", "data/results/2026-12-17_bench_o/trace.py"]
-soubory = ["blocked.tsv", "blocked.txt", "bounds.tsv", "by_shape.tsv", "classification.tsv", "configs.tsv", "destinations.tsv", "double.txt", "double_plan.md", "errors.tsv", "flips.tsv", "home31.tsv", "homes.tsv", "matched.tsv", "memory.tsv", "memory.txt", "memory_pairs.tsv", "memory_plan.md", "pairs.tsv", "plan.md", "reach.tsv", "reader.txt", "repair.txt", "repair_plan.md", "report.txt", "sites.tsv", "trace.txt", "traces.tsv", "transfer.tsv", "transfer.txt", "transfer_plan.md"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_o/blocked.py", "data/results/2026-12-17_bench_o/compare.py", "data/results/2026-12-17_bench_o/double.py", "data/results/2026-12-17_bench_o/memory.py", "data/results/2026-12-17_bench_o/o_transfer.py", "data/results/2026-12-17_bench_o/reader.py", "data/results/2026-12-17_bench_o/repair.py", "data/results/2026-12-17_bench_o/trace.py"]
+files = ["blocked.tsv", "blocked.txt", "bounds.tsv", "by_shape.tsv", "classification.tsv", "configs.tsv", "destinations.tsv", "double.txt", "double_plan.md", "errors.tsv", "flips.tsv", "home31.tsv", "homes.tsv", "matched.tsv", "memory.tsv", "memory.txt", "memory_pairs.tsv", "memory_plan.md", "pairs.tsv", "plan.md", "reach.tsv", "reader.txt", "repair.txt", "repair_plan.md", "report.txt", "sites.tsv", "trace.txt", "traces.tsv", "transfer.tsv", "transfer.txt", "transfer_plan.md"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [On f49v.6](https://voynich.rfox.eu/site/g/i/data/scans/f49v.jpg.html#f49v.6.1)

@@ -1,23 +1,23 @@
 # Can the f57v wheel predict the transition table of the manuscript?
 
 ```toml
-jmeno = "classes"
-datum = 2026-12-14
-rodina = "astra"
-co = "The published two-class partition on intact f57v items and the transition frequencies predicted by the reader"
-otazka = "Does the arrangement of the inscriptions predict the frequencies of adjacent sign classes away from f57v?"
-mira = "Crossings between two groups, conditional log loss in bits per pair, missing transitions and ranks against redealt rings."
-nula = "Shuffle signs within items, sample ordinary groups of matching length, permute the gap between moves or redeal equal-length items within rings."
-kontrola = "Synthetic response counts from each fixed transition matrix, a fresh set of redeals, alternative cuts and a second reading of the text."
-skript = "data/results/2026-12-14_classes/class_forecast.py"
-skripty = ["data/results/2026-12-14_classes/bipartition.py", "data/results/2026-12-14_classes/mechanism.py", "data/results/2026-12-14_classes/class_forecast.py", "data/results/2026-12-14_classes/repeat.py"]
+name = "classes"
+date = 2026-12-14
+family = "astra"
+what = "The published two-class partition on intact f57v items and the transition frequencies predicted by the reader"
+question = "Does the arrangement of the inscriptions predict the frequencies of adjacent sign classes away from f57v?"
+measure = "Crossings between two groups, conditional log loss in bits per pair, missing transitions and ranks against redealt rings."
+null = "Shuffle signs within items, sample ordinary groups of matching length, permute the gap between moves or redeal equal-length items within rings."
+control = "Synthetic response counts from each fixed transition matrix, a fresh set of redeals, alternative cuts and a second reading of the text."
+script = "data/results/2026-12-14_classes/class_forecast.py"
+scripts = ["data/results/2026-12-14_classes/bipartition.py", "data/results/2026-12-14_classes/mechanism.py", "data/results/2026-12-14_classes/class_forecast.py", "data/results/2026-12-14_classes/repeat.py"]
 commit = "c415e1bd"
-verdikt = "partly"
-vysledek = "The published split uniquely maximizes alternation on intact wheel items. Neither tested two-move reader clears the threshold for predicting the manuscript against redealt rings."
-fakta = ["I482", "I483"]
-soubory = ["bipartition_run.txt", "mechanism_run.txt", "class_forecast_run.txt", "repeat_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "The published split uniquely maximizes alternation on intact wheel items. Neither tested two-move reader clears the threshold for predicting the manuscript against redealt rings."
+facts = ["I482", "I483"]
+files = ["bipartition_run.txt", "mechanism_run.txt", "class_forecast_run.txt", "repeat_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** Intact f57v inscriptions recover the same two groups as the running text. The physical reader changes the pattern. With equal weight per legal two-move path, the drawn arrangement fails to predict the directed transition frequencies convincingly against rings with the same inscriptions in other places.

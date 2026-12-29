@@ -1,23 +1,23 @@
 # When does the gallows sit inside the bench? (I576)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_order"
-rodina = "astra"
-co = "Compare cXh with X ch and ch X, then match the spelling choice within a page side."
-otazka = "Which order fits the flanks, and is the visible spelling predictable?"
-mira = "Cross-fitted log score, pairs with different spellings and exact suffix agreement."
-nula = "Balance the frequency of each written pair. Exchange the direction by folio for matching left contexts."
-kontrola = "Two planted orders in Latin and Italian, ZL and IT agreement, literal strings, other signs, one word per side, equal suffixes and both I575 example keys."
-skript = "data/results/2026-12-17_bench_order/order.py"
-verdikt = "open"
-vysledek = "Among cXh and Xch, 522/568 after ch or sh are cXh against 338/1683 after o. Matched suffix pairs split 289 to 2 with 131 ties. The I575 return rule misses sh."
-fakta = ["I576"]
+date = "2026-12-17"
+name = "bench_order"
+family = "astra"
+what = "Compare cXh with X ch and ch X, then match the spelling choice within a page side."
+question = "Which order fits the flanks, and is the visible spelling predictable?"
+measure = "Cross-fitted log score, pairs with different spellings and exact suffix agreement."
+null = "Balance the frequency of each written pair. Exchange the direction by folio for matching left contexts."
+control = "Two planted orders in Latin and Italian, ZL and IT agreement, literal strings, other signs, one word per side, equal suffixes and both I575 example keys."
+script = "data/results/2026-12-17_bench_order/order.py"
+verdict = "open"
+result = "Among cXh and Xch, 522/568 after ch or sh are cXh against 338/1683 after o. Matched suffix pairs split 289 to 2 with 131 ties. The I575 return rule misses sh."
+facts = ["I576"]
 commit = "afa7fbad"
-skripty = ["data/results/2026-12-17_bench_order/balance.py", "data/results/2026-12-17_bench_order/left.py", "data/results/2026-12-17_bench_order/order.py", "data/results/2026-12-17_bench_order/plant.py", "data/results/2026-12-17_bench_order/specific.py", "data/results/2026-12-17_bench_order/suffix.py"]
-soubory = ["across.tsv", "agreement.tsv", "aliases.tsv", "balance.txt", "balanced.tsv", "collision.tsv", "contexts.tsv", "followup.md", "inside.tsv", "left.txt", "left_plan.md", "neighbours.tsv", "plan.md", "plant.txt", "plants.tsv", "rank.tsv", "rates.tsv", "report.txt", "sites.tsv", "specific.txt", "specificity.md", "spelling.tsv", "suffix.tsv", "suffix.txt", "within.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_order/balance.py", "data/results/2026-12-17_bench_order/left.py", "data/results/2026-12-17_bench_order/order.py", "data/results/2026-12-17_bench_order/plant.py", "data/results/2026-12-17_bench_order/specific.py", "data/results/2026-12-17_bench_order/suffix.py"]
+files = ["across.tsv", "agreement.tsv", "aliases.tsv", "balance.txt", "balanced.tsv", "collision.tsv", "contexts.tsv", "followup.md", "inside.tsv", "left.txt", "left_plan.md", "neighbours.tsv", "plan.md", "plant.txt", "plants.tsv", "rank.tsv", "rates.tsv", "report.txt", "sites.tsv", "specific.txt", "specificity.md", "spelling.tsv", "suffix.tsv", "suffix.txt", "within.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 Look at [word 5](https://voynich.rfox.eu/site/g/i/data/scans/f13r.jpg.html#f13r.6.5)

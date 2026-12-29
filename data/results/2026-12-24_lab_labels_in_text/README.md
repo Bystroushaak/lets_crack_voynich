@@ -1,22 +1,22 @@
 # Labels in the text (task 10): the text of a page does not name its labels more than the settings of the page give
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_labels_in_text"
-rodina = "astrolab_lab"
-co = "Count of the word of a label standing in the prose of its own page, per 1000 prose words and label, against two nulls and a control with planted naming, over the whole manuscript and languages A and B."
-otazka = "Does the word of a label stand in the prose of its own page more often than a word that only looks alike, as it would if the label named something the text beside it speaks of?"
-mira = "Occurrences of the label word in the prose of its page per 1000 prose words and label (no word order; opening q taken off, labels of 3 signs and more, pages with at least 3 labels and 50 prose words)."
-nula = "Null page: the same label in the prose of another labelled page of the same language; null features: labels of the same language with the same features (first sign, gallows, bench, run of e, ending) change places among themselves (400 deals each)."
-kontrola = "Manuscript with planted naming (one prose word of the page replaced by the label with strength s): strength 0.5 seen with certainty (z +6, 0/400), 0.2 on the edge (3/400 and 8/400), 0.1 not seen; passed down to about a fifth of the labels."
-skript = "data/results/2026-12-24_lab_labels_in_text/machine.py"
-verdikt = "no"
-vysledek = "Own page 2.048 against other page 1.631 +- 0.202 (z +2.1) in ZL, but against same features 1.895 against 1.963 +- 0.199 (z -0.3; IT -0.4): the surplus is the settings of the page, not naming."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_labels_in_text/machine.py"]
-soubory = ["data/results/2026-12-24_lab_labels_in_text/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_labels_in_text"
+family = "astrolab_lab"
+what = "Count of the word of a label standing in the prose of its own page, per 1000 prose words and label, against two nulls and a control with planted naming, over the whole manuscript and languages A and B."
+question = "Does the word of a label stand in the prose of its own page more often than a word that only looks alike, as it would if the label named something the text beside it speaks of?"
+measure = "Occurrences of the label word in the prose of its page per 1000 prose words and label (no word order; opening q taken off, labels of 3 signs and more, pages with at least 3 labels and 50 prose words)."
+null = "Null page: the same label in the prose of another labelled page of the same language; null features: labels of the same language with the same features (first sign, gallows, bench, run of e, ending) change places among themselves (400 deals each)."
+control = "Manuscript with planted naming (one prose word of the page replaced by the label with strength s): strength 0.5 seen with certainty (z +6, 0/400), 0.2 on the edge (3/400 and 8/400), 0.1 not seen; passed down to about a fifth of the labels."
+script = "data/results/2026-12-24_lab_labels_in_text/machine.py"
+verdict = "no"
+result = "Own page 2.048 against other page 1.631 +- 0.202 (z +2.1) in ZL, but against same features 1.895 against 1.963 +- 0.199 (z -0.3; IT -0.4): the surplus is the settings of the page, not naming."
+facts = []
+scripts = ["data/results/2026-12-24_lab_labels_in_text/machine.py"]
+files = ["data/results/2026-12-24_lab_labels_in_text/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_labels_in_text), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

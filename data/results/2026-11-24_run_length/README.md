@@ -1,21 +1,21 @@
 # 2026-11-24 run_length
 
 ```toml
-jmeno = "run_length"
-datum = 2026-11-24
-co = "S13 (wall P10; I219, I220): the length of a run of `e` and the number of `i` in family `a` as a carrier, or spelling determined by the surroundings; how much entropy of the length remains after the neighbouring units and the place in the word, measured on held-out pages"
-otazka = "Is the length of a run of `e` (1 / 2 / 3 / 4+) and the number of `i` in family `a` (0 to 3) determined by the sign before, the sign after and the place in the word, or is it a choice that the surroundings do not tell? What do the page, the rest of the word and the run of the previous word in the line add to it?"
-mira = "Cross entropy of the length on held-out pages (model on every second page, counts with a backoff to a shorter surrounding, both sides); free share = H(L | before, after, place) / H(L). Alongside: I(L; page | surroundings), I(L; rest of the word | surroundings), I(L; length of the run of the previous word in the line | surroundings) as the excess above the null and z."
-nula = "lengths dealt anew among runs of the same surroundings (before, after, place in the word) over the whole text, 200 draws"
-kontrola = "registration box.control beforehand (sha 02e538a1…, 05:01:34Z), rule free share >= 0.5 for runs of `e` in the canon; plants on runs of ZL A / B (runs and surroundings kept, lengths set): carrier (length = 1 + index of the Latin letter mod 3) free share 1.03 to 1.07, 4 of 4; spelling (the most frequent length of the surroundings) 0.05 to 0.16, 0 of 4; page setting (spelling + on each page a third of the surroundings with an own length) page z 30 to 140, 4 of 4; passed. The probe before (775c6c15) had the page check wrong (free share instead of page z), see changes in the registration"
-skript = "workbench/b0/2026-11-24_znak/run_length.py (common.py); first word of a line line_start_runs.py"
+name = "run_length"
+date = 2026-11-24
+what = "S13 (wall P10; I219, I220): the length of a run of `e` and the number of `i` in family `a` as a carrier, or spelling determined by the surroundings; how much entropy of the length remains after the neighbouring units and the place in the word, measured on held-out pages"
+question = "Is the length of a run of `e` (1 / 2 / 3 / 4+) and the number of `i` in family `a` (0 to 3) determined by the sign before, the sign after and the place in the word, or is it a choice that the surroundings do not tell? What do the page, the rest of the word and the run of the previous word in the line add to it?"
+measure = "Cross entropy of the length on held-out pages (model on every second page, counts with a backoff to a shorter surrounding, both sides); free share = H(L | before, after, place) / H(L). Alongside: I(L; page | surroundings), I(L; rest of the word | surroundings), I(L; length of the run of the previous word in the line | surroundings) as the excess above the null and z."
+null = "lengths dealt anew among runs of the same surroundings (before, after, place in the word) over the whole text, 200 draws"
+control = "registration box.control beforehand (sha 02e538a1…, 05:01:34Z), rule free share >= 0.5 for runs of `e` in the canon; plants on runs of ZL A / B (runs and surroundings kept, lengths set): carrier (length = 1 + index of the Latin letter mod 3) free share 1.03 to 1.07, 4 of 4; spelling (the most frequent length of the surroundings) 0.05 to 0.16, 0 of 4; page setting (spelling + on each page a third of the surroundings with an own length) page z 30 to 140, 4 of 4; passed. The probe before (775c6c15) had the page check wrong (free share instead of page z), see changes in the registration"
+script = "workbench/b0/2026-11-24_znak/run_length.py (common.py); first word of a line line_start_runs.py"
 commit = "see git log"
-verdikt = "holds (with a limit): neighbours and place in the word say little about the length of a run of `e` (free share 0.84 to 0.96 canon, 0.74 to 0.88 ee), more about the count of `i` (0.50 to 0.57); the length after a gallows is free, after `ch`/`sh` there is almost always one `e`; in B the length carries the page, the previous run in the line and the start of the line"
-vysledek = "e canon free share his pages / A / B 1.19 / 0.96 / 0.84 (H(L) 0.87 / 1.03 / 1.04 bit), hands 1 / 2 / 3 0.96 / 0.89 / 0.85; page z 1.3 / 0.6 / 8.8, rest of the word z 0.1 / 0.4 / 3.1, previous run in the line z −0.6 / 0.3 / 3.5; e ee free share 0.95 / 0.87 / 0.76, page z 2.8 / 9.9 / 14.7, previous run 7.9 (A); i free share 0.70 / 0.54 / 0.50, page z 0.4 / 0.8 / 18.0; after `ch` before `d` 1,508 / 123 runs of 1 / 2 `e` (B), after `k` before `y` 202 / 592 / 81; run 2+ after `k`/`t` in the first word of a line B 0.146 above the other words (z +5.5), A +0.10 (z +2.0), only among runs of 1+ `e`; among all words with `k`/`t` (run 0 counted) B +0.029, A −0.029"
-fakta = ["I382"]
-soubory = ["run_length_run.txt", "line_start_runs_run.txt", "first_word_defs_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
+verdict = "holds (with a limit): neighbours and place in the word say little about the length of a run of `e` (free share 0.84 to 0.96 canon, 0.74 to 0.88 ee), more about the count of `i` (0.50 to 0.57); the length after a gallows is free, after `ch`/`sh` there is almost always one `e`; in B the length carries the page, the previous run in the line and the start of the line"
+result = "e canon free share his pages / A / B 1.19 / 0.96 / 0.84 (H(L) 0.87 / 1.03 / 1.04 bit), hands 1 / 2 / 3 0.96 / 0.89 / 0.85; page z 1.3 / 0.6 / 8.8, rest of the word z 0.1 / 0.4 / 3.1, previous run in the line z −0.6 / 0.3 / 3.5; e ee free share 0.95 / 0.87 / 0.76, page z 2.8 / 9.9 / 14.7, previous run 7.9 (A); i free share 0.70 / 0.54 / 0.50, page z 0.4 / 0.8 / 18.0; after `ch` before `d` 1,508 / 123 runs of 1 / 2 `e` (B), after `k` before `y` 202 / 592 / 81; run 2+ after `k`/`t` in the first word of a line B 0.146 above the other words (z +5.5), A +0.10 (z +2.0), only among runs of 1+ `e`; among all words with `k`/`t` (run 0 counted) B +0.029, A −0.029"
+facts = ["I382"]
+files = ["run_length_run.txt", "line_start_runs_run.txt", "first_word_defs_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
 ```
 
 **Question.** The wheel agent (`odstup.md`, S13, wall P10) at his instruction on 24 Nov 2026: "don't go in just one direction, make sure they all get tried". The canon today takes a run of `e` as a repeated sign and does not handle the number of `i` outside family `a`. I219 and I220 showed that the number of `e` and `i` goes with the page. Here I ask how much the nearest surroundings say about the length.

@@ -1,22 +1,22 @@
 # Is a mark put before the first word of a line when it is needed? In Currier A yes, in B the avoiding is done rather by the word (task 18)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_mark_when_needed"
-rodina = "astrolab_lab"
-co = "Two machines, GlyphFirst (the hand wants another sign than the one above and sticks a mark before the next word if it starts like the line above) and WordChosen (marks are given only by the word, by the rule E14 blind to the line above), writing a line start as mark + base and reading it by the cut of E14 (mark + base == word on 2248/2248)."
-otazka = "Is the mark before the first word of a line given when it is needed, that is when the word would start like the line above?"
-mira = "The lines whose base starts with the sign visible on the line above and how many of them have a mark, as z against the dealt marks; the pairs under each other with the same visible sign in the text, after dealing whole starts, marks only inside the base, bases only inside the mark."
-nula = "Marks dealt among lines with the same base and the same place in the paragraph (from the top and from the bottom), the line above stays (300 deals)."
-kontrola = "Plants of strength 0.5 in 20 texts: GlyphFirst is seen in 20/20 in A and B (z +6.0, +9.2), WordChosen in 16/20 (A) and 12/20 (B) at z +2.7 and +2.5, so the count 'mark at a collision' alone does not separate the machines and the decomposition of matches decides."
-skript = "data/results/2026-12-25_lab_mark_when_needed/machine.py"
-verdikt = "partly"
-vysledek = "In Currier A GlyphFirst fits (of 80 lines whose word would start like the line above, 61 have a mark, 41.5 expected, z +5.5, 0/300), in B not alone (38 of 88 against 32.8, z +1.6, 27/300; the avoiding, 152 matches instead of 201, is carried also by which word comes first)."
-fakta = ["I684"]
-skripty = ["data/results/2026-12-25_lab_mark_when_needed/machine.py"]
-soubory = ["data/results/2026-12-25_lab_mark_when_needed/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_mark_when_needed"
+family = "astrolab_lab"
+what = "Two machines, GlyphFirst (the hand wants another sign than the one above and sticks a mark before the next word if it starts like the line above) and WordChosen (marks are given only by the word, by the rule E14 blind to the line above), writing a line start as mark + base and reading it by the cut of E14 (mark + base == word on 2248/2248)."
+question = "Is the mark before the first word of a line given when it is needed, that is when the word would start like the line above?"
+measure = "The lines whose base starts with the sign visible on the line above and how many of them have a mark, as z against the dealt marks; the pairs under each other with the same visible sign in the text, after dealing whole starts, marks only inside the base, bases only inside the mark."
+null = "Marks dealt among lines with the same base and the same place in the paragraph (from the top and from the bottom), the line above stays (300 deals)."
+control = "Plants of strength 0.5 in 20 texts: GlyphFirst is seen in 20/20 in A and B (z +6.0, +9.2), WordChosen in 16/20 (A) and 12/20 (B) at z +2.7 and +2.5, so the count 'mark at a collision' alone does not separate the machines and the decomposition of matches decides."
+script = "data/results/2026-12-25_lab_mark_when_needed/machine.py"
+verdict = "partly"
+result = "In Currier A GlyphFirst fits (of 80 lines whose word would start like the line above, 61 have a mark, 41.5 expected, z +5.5, 0/300), in B not alone (38 of 88 against 32.8, z +1.6, 27/300; the avoiding, 152 matches instead of 201, is carried also by which word comes first)."
+facts = ["I684"]
+scripts = ["data/results/2026-12-25_lab_mark_when_needed/machine.py"]
+files = ["data/results/2026-12-25_lab_mark_when_needed/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_mark_when_needed), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

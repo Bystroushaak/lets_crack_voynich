@@ -1,18 +1,18 @@
 # Displacements on the wheel and projected word positions
 
 ```toml
-[rodina]
+[family]
 id = "astra"
-datum = 2026-12-13
+date = 2026-12-13
 title = "Displacements and repeated inputs on f57v"
 description = "Tests of projected positions, moving pointers, repeated groups and Latin17 recovery."
 zdroj = "Local readings, measured slots and simulated controls"
 listy = ["positions", "2026-12-13_qo", "2026-12-13_counts", "2026-12-13_motion", "2026-12-13_phase", "2026-12-13_delta"]
-soubory = ["tests_run.txt"]
-verdikt = "weak"
-vysledek = "The same inputs can give different outputs. Reordered controls often pass the same constraints."
-fakta = ["I449", "I450", "I451", "I452", "I453", "I454", "I455", "I456", "I457", "I458", "I459", "I460", "I461", "I462"]
-vyplneno = "14 Dec 2026"
+files = ["tests_run.txt"]
+verdict = "weak"
+result = "The same inputs can give different outputs. Reordered controls often pass the same constraints."
+facts = ["I449", "I450", "I451", "I452", "I453", "I454", "I455", "I456", "I457", "I458", "I459", "I460", "I461", "I462"]
+filled = "14 Dec 2026"
 ```
 
 [Measurements I449 to I462](../../../docs/FACTS.md) cover six experiments. The displacement folder includes [the five-line replay and controls](2026-12-13_delta/SEAM.md).

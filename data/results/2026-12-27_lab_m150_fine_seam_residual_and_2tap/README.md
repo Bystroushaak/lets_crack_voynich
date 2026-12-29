@@ -1,22 +1,22 @@
 # M150: Peeling off the fine seam and near repetitions - separating a hidden pair coupling from a fine seam (`R17_2TAP_SEED`, `ZIPF_HUFF_STATE`, Currier B `ZL` + `IT`)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m150_fine_seam_residual_and_2tap"
-rodina = "astrolab_lab"
-co = "Peeling off the fine seam (18 fine endings + section + length + bench) and near repetitions sharing a >= 3-sign piece, to separate a hidden pair coupling from a fine seam for R17_2TAP_SEED and ZIPF_HUFF_STATE in Currier B."
-otazka = "Is the pair structure of B from M149 a hidden 2-tap coupling (R17_2TAP_SEED), or a finer seam plus near repetitions of words?"
-mira = "Level 2: OffDiag χ² against the null (z, p/60), TopSing s_max (z) and the diffuse residue resid3 (z, p/60)."
-nula = "An exact permutation null without repetition inside every group of endings, 60x; the null model ZIPF_HUFF_STATE calibrated at z = -0.25..+0.90."
-kontrola = "PLANT R17_2TAP_SEED in LAT / ITA / GER keeps a clear diffuse excess on Level 2 (OffDiag z = +4.21 / +7.46 / +9.15, 0/60; resid3 z = +3.63 / +6.76 / +8.17, 0/60), the null plant PLANT ZIPF_HUFF_STATE gives z = +0.90 (9/60) and resid3 z = +0.27 (22/60)."
-skript = "data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/machine.py"
-verdikt = "no"
-vysledek = "The pair coupling of B from M149 was in the overwhelming majority a finer seam plus near repetitions: after locking 18 fine endings, bench and sections and throwing out near repetitions OffDiag χ² in B falls from +17σ (M149) to +1.60 / +1.41σ and the diffuse residue resid3 to +0.92σ (12/60) in ZL and +1.67σ (4/60) in IT (only the word sar -> ain / al / aiin remains, +3.0..+3.3σ), whereas R17_2TAP_SEED keeps +4.2..+9.2σ (0/60) in all 3 languages; R17_2TAP_SEED (M136) refuted."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m150_fine_seam_residual_and_2tap"
+family = "astrolab_lab"
+what = "Peeling off the fine seam (18 fine endings + section + length + bench) and near repetitions sharing a >= 3-sign piece, to separate a hidden pair coupling from a fine seam for R17_2TAP_SEED and ZIPF_HUFF_STATE in Currier B."
+question = "Is the pair structure of B from M149 a hidden 2-tap coupling (R17_2TAP_SEED), or a finer seam plus near repetitions of words?"
+measure = "Level 2: OffDiag χ² against the null (z, p/60), TopSing s_max (z) and the diffuse residue resid3 (z, p/60)."
+null = "An exact permutation null without repetition inside every group of endings, 60x; the null model ZIPF_HUFF_STATE calibrated at z = -0.25..+0.90."
+control = "PLANT R17_2TAP_SEED in LAT / ITA / GER keeps a clear diffuse excess on Level 2 (OffDiag z = +4.21 / +7.46 / +9.15, 0/60; resid3 z = +3.63 / +6.76 / +8.17, 0/60), the null plant PLANT ZIPF_HUFF_STATE gives z = +0.90 (9/60) and resid3 z = +0.27 (22/60)."
+script = "data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/machine.py"
+verdict = "no"
+result = "The pair coupling of B from M149 was in the overwhelming majority a finer seam plus near repetitions: after locking 18 fine endings, bench and sections and throwing out near repetitions OffDiag χ² in B falls from +17σ (M149) to +1.60 / +1.41σ and the diffuse residue resid3 to +0.92σ (12/60) in ZL and +1.67σ (4/60) in IT (only the word sar -> ain / al / aiin remains, +3.0..+3.3σ), whereas R17_2TAP_SEED keeps +4.2..+9.2σ (0/60) in all 3 languages; R17_2TAP_SEED (M136) refuted."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/machine.py"]
+files = ["data/results/2026-12-27_lab_m150_fine_seam_residual_and_2tap/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m150_fine_seam_residual_and_2tap), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`, `2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec`, `2026-12-27_lab_m139_autokey_and_2tap_whole_word_breaker`.

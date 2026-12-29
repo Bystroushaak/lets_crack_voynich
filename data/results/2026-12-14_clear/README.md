@@ -1,23 +1,23 @@
 # Choosing a copy and a ring while preserving a Latin input
 
 ```toml
-jmeno = "clear"
-datum = 2026-12-14
-rodina = "astra"
-co = "Fit a deterministic priority for each of the four physical copies and two ring choices while consuming fixed Latin plaintext"
-otazka = "Can the drawn wheel and ordered Latin predict manuscript transitions better than redealt wheels and shuffled Latin?"
-mira = "Conditional log loss in bits per adjacent pair in the opposite folio parity, with a different Latin book at test time."
-nula = "Refit with shuffled letters and on 39 equal-length within-ring redeals."
-kontrola = "Generate targets with a concealed policy and verify selected paths using independent absolute pointers. Refit after masking disputed signs."
-skript = "data/results/2026-12-14_clear/plain.py"
-skripty = ["data/results/2026-12-14_clear/plain.py", "data/results/2026-12-14_clear/search.cpp", "data/results/2026-12-14_clear/replay.py"]
+name = "clear"
+date = 2026-12-14
+family = "astra"
+what = "Fit a deterministic priority for each of the four physical copies and two ring choices while consuming fixed Latin plaintext"
+question = "Can the drawn wheel and ordered Latin predict manuscript transitions better than redealt wheels and shuffled Latin?"
+measure = "Conditional log loss in bits per adjacent pair in the opposite folio parity, with a different Latin book at test time."
+null = "Refit with shuffled letters and on 39 equal-length within-ring redeals."
+control = "Generate targets with a concealed policy and verify selected paths using independent absolute pointers. Refit after masking disputed signs."
+script = "data/results/2026-12-14_clear/plain.py"
+scripts = ["data/results/2026-12-14_clear/plain.py", "data/results/2026-12-14_clear/search.cpp", "data/results/2026-12-14_clear/replay.py"]
 commit = "1b6cf8da"
-verdikt = "no"
-vysledek = "With ordered Latin, 31 and 9 of 39 redeals match or improve on the drawn wheel on even and odd test folios. The known-policy control passes both directions."
-fakta = ["I484"]
-soubory = ["fit0_run.txt", "fit1_run.txt", "literal0_run.txt", "literal1_run.txt", "replay_run.txt", "core_fit0_run.txt", "core_fit1_run.txt", "core_literal0_run.txt", "core_literal1_run.txt", "core_replay_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "With ordered Latin, 31 and 9 of 39 redeals match or improve on the drawn wheel on even and odd test folios. The known-policy control passes both directions."
+facts = ["I484"]
+files = ["fit0_run.txt", "fit1_run.txt", "literal0_run.txt", "literal1_run.txt", "replay_run.txt", "core_fit0_run.txt", "core_fit1_run.txt", "core_literal0_run.txt", "core_literal1_run.txt", "core_replay_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** The reader can learn copy and ring preferences without changing a single input letter. With the fixed project alphabet and UNIT cuts, it fails the planned comparison on the manuscript. A second fit excluding disputed signs improves the rank on both halves. Its positive control also becomes less reliable.

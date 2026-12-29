@@ -1,4 +1,5 @@
 import json
+import logging
 import importlib.util
 from pathlib import Path
 
@@ -247,18 +248,18 @@ def run_header(
     day: str, what: str, verdict: str = "", facts: str = "", result: str = "1 of 2", family: str = ""
 ) -> str:
     return (
-        f'jmeno = "{what.lower()}"\ndatum = {day}\nrodina = "{family}"\nco = "{what}"\nverdikt = "{verdict}"\n'
-        f'vysledek = "{result}"\nfakta = [{facts}]\n'
+        f'name = "{what.lower()}"\ndate = {day}\nfamily = "{family}"\nwhat = "{what}"\nverdict = "{verdict}"\n'
+        f'result = "{result}"\nfacts = [{facts}]\n'
     )
 
 
 @pytest.fixture
 def results(registers: Path) -> Path:
-    write_result(registers, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "ne", '"A1"'))
-    write_result(registers, "2026-10-29_beta", run_header("2026-10-29", "Beta", "platí"))
-    write_result(registers, "2026-10-29_beta_controls", run_header("2026-10-29", "Beta", "platí"))
+    write_result(registers, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "no", '"A1"'))
+    write_result(registers, "2026-10-29_beta", run_header("2026-10-29", "Beta", "holds"))
+    write_result(registers, "2026-10-29_beta_controls", run_header("2026-10-29", "Beta", "holds"))
     write_result(registers, "2026-10-29_gamma", run_header("2026-10-29", "Gamma", result="nezapsáno"))
-    write_result(registers, "2026-10-27_fam", '[rodina]\nid = "fam"\nvyplneno = "auto"\n')
+    write_result(registers, "2026-10-27_fam", '[family]\nid = "fam"\nfilled = "auto"\n')
     for name in ("a", "b"):
         header = run_header("2026-10-27", f"Fam {name}", result="nezapsáno", family="fam")
         write_result(registers, f"2026-10-27_fam/2026-10-27_fam_{name}", header)
@@ -274,11 +275,11 @@ def test_results_are_sentences_by_day_newest_first(results: Path) -> None:
     assert site.missing_references == []
     assert page.index('<h3 id="29-oct">') < page.index('<h3 id="28-oct">') < page.index("Without a written result")
     assert (
-        f'<li>Alpha — <strong>ne</strong>; FAKTA A1 · <a href="{GITHUB_RESULTS}/2026-10-28_alpha/README.md">'
+        f'<li>Alpha — <strong>no</strong>; FAKTA A1 · <a href="{GITHUB_RESULTS}/2026-10-28_alpha/README.md">'
         "README</a></li>" in page
     )
     assert (
-        f'<li>Beta — <strong>platí</strong> · README <a href="{GITHUB_RESULTS}/2026-10-29_beta/README.md">beta</a>, '
+        f'<li>Beta — <strong>holds</strong> · README <a href="{GITHUB_RESULTS}/2026-10-29_beta/README.md">beta</a>, '
         f'<a href="{GITHUB_RESULTS}/2026-10-29_beta_controls/README.md">beta</a></li>' in page
     )
     folded = page.split(
@@ -299,6 +300,18 @@ def test_results_filters(results: Path) -> None:
     assert "1 run whose" in page and "2 runs" in page
 
 
+def test_a_result_with_czech_header_keys_renders_and_warns(results: Path, caplog: pytest.LogCaptureFixture) -> None:
+    czech = 'jmeno = "delta"\ndatum = 2026-10-30\nco = "Delta"\nverdikt = "slabé"\nvysledek = "x"\nfakta = ["A1"]\n'
+    write_result(results, "2026-10-30_delta", czech)
+    write_page(results, "```{results}\n```")
+
+    with caplog.at_level(logging.WARNING, logger="header_keys"):
+        cli.build(jobs=1)
+
+    assert "<li>Delta — <strong>weak</strong>; FAKTA A1 ·" in rendered(results)
+    assert "Czech header key in data/results/2026-10-30_delta/README.md" in caplog.messages
+
+
 def test_results_filter_choosing_nothing_fails_the_build(results: Path) -> None:
     write_page(results, '```{results}\nrodina = "nobody"\n```')
 
@@ -311,18 +324,18 @@ def test_changed_result_renders_again_only_the_page_that_uses_it(results: Path) 
     cli.build(jobs=1)
     assert cli.build(jobs=1).documents_rendered == 0
 
-    write_result(results, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "slabé", '"A1"'))
+    write_result(results, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "weak", '"A1"'))
     site = cli.build(jobs=1)
 
     assert site.documents_rendered == 1
-    assert "Alpha — <strong>slabé</strong>" in rendered(results)
+    assert "Alpha — <strong>weak</strong>" in rendered(results)
 
 
 def test_new_result_shows_on_the_page(results: Path) -> None:
     write_page(results, "```{results}\n```")
     cli.build(jobs=1)
 
-    write_result(results, "2026-10-30_delta", run_header("2026-10-30", "Delta", "slabé"))
+    write_result(results, "2026-10-30_delta", run_header("2026-10-30", "Delta", "weak"))
     cli.build(jobs=1)
 
     assert '<h3 id="30-oct">' in rendered(results)

@@ -1,22 +1,22 @@
 # next_pointer_direction: the direction of the pointers inside a word and the choice of the mark 17.5°
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_next_pointer_direction"
-rodina = "astrolab_lab"
-co = "The cell next-pointer of the table of operations: inside a word the hand goes to the next pointer against the clock; the four moves inside a word and the choice of the mark 17.5 degrees tested on the clean pages f66r and f85r1."
-otazka = "Has each of the four quarter steps a witness of its own, and would any order of the same words on the ring give a mark and a direction that write the clean pages as well?"
-mira = "Clean words that no single piece writes, written alone, by each of the four moves; words of the clean page written alone at the drawn wheel against dealt wheels."
-nula = "The four pieces of every input dealt among the pointers; the six orders in which a round can visit the four rows; the 51 words of ring 1 dealt in another order onto the same places, the best setting taken for every dealt wheel (100 wheels)."
-kontrola = "Text written by the machine with each of the four moves is named correctly by the test. Plant of the selection null: a page written by the machine entirely 343 against 154 ± 22, 0 of 100 (direction 146 against 44 ± 7, 0 of 100); written half 171 against 136 ± 17, 4 of 100 (direction 56 against 42 ± 7, 4 of 100). The direction cannot be evaluated."
-skript = "data/results/2026-12-27_lab_next_pointer_direction/machine.py"
-verdikt = "open"
-vysledek = "Inside the frame the move next pointer against the clock leads (122 / 143 words written, 37 / 36 witnesses of its own), but a zigzag order of rows writes 120 / 122 and the mark 17.5 degrees is not beaten by dealt wheels (f66r: 157 against 172 ± 18, 80 of 100 at least as many; f85r1: 168 against 166 ± 22, 34 of 100); the cell stays open, not forced."
-fakta = ["I689"]
-skripty = ["data/results/2026-12-27_lab_next_pointer_direction/machine.py", "data/results/2026-12-27_lab_next_pointer_direction/selection.py"]
-soubory = ["data/results/2026-12-27_lab_next_pointer_direction/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_next_pointer_direction"
+family = "astrolab_lab"
+what = "The cell next-pointer of the table of operations: inside a word the hand goes to the next pointer against the clock; the four moves inside a word and the choice of the mark 17.5 degrees tested on the clean pages f66r and f85r1."
+question = "Has each of the four quarter steps a witness of its own, and would any order of the same words on the ring give a mark and a direction that write the clean pages as well?"
+measure = "Clean words that no single piece writes, written alone, by each of the four moves; words of the clean page written alone at the drawn wheel against dealt wheels."
+null = "The four pieces of every input dealt among the pointers; the six orders in which a round can visit the four rows; the 51 words of ring 1 dealt in another order onto the same places, the best setting taken for every dealt wheel (100 wheels)."
+control = "Text written by the machine with each of the four moves is named correctly by the test. Plant of the selection null: a page written by the machine entirely 343 against 154 ± 22, 0 of 100 (direction 146 against 44 ± 7, 0 of 100); written half 171 against 136 ± 17, 4 of 100 (direction 56 against 42 ± 7, 4 of 100). The direction cannot be evaluated."
+script = "data/results/2026-12-27_lab_next_pointer_direction/machine.py"
+verdict = "open"
+result = "Inside the frame the move next pointer against the clock leads (122 / 143 words written, 37 / 36 witnesses of its own), but a zigzag order of rows writes 120 / 122 and the mark 17.5 degrees is not beaten by dealt wheels (f66r: 157 against 172 ± 18, 80 of 100 at least as many; f85r1: 168 against 166 ± 22, 34 of 100); the cell stays open, not forced."
+facts = ["I689"]
+scripts = ["data/results/2026-12-27_lab_next_pointer_direction/machine.py", "data/results/2026-12-27_lab_next_pointer_direction/selection.py"]
+files = ["data/results/2026-12-27_lab_next_pointer_direction/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_next_pointer_direction), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

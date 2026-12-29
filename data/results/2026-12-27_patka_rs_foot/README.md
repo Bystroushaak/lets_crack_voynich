@@ -1,21 +1,21 @@
 # Does the `r`/`s` foot after `o` carry information? Theory `patka_r_s` (pre-registered v1 void; post-hoc gate repair v2 exploratory)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_foot"
-rodina = ""
-co = "Five-channel mutual-information test of whether the r vs s foot after unit o is predicted by hand, page, the unit before o, the unit after the foot, or the first unit of the next word, with permutation nulls and synthetic foot plants."
-otazka = "In the wheel alphabet, when a unit o is directly followed by r or s, does the choice of the foot (r vs s) carry observable information about its context (theory patka_r_s)?"
-mira = "S = sum over five channels (hand, page, before, after, next_start) of empirical mutual information I(foot; context) in bits, against a shared 2000-draw permutation null of the foot labels; per-channel MI, z and one-sided permutation p."
-nula = "Foot labels permuted among the 2701 eligible occurrences (hands 1-3, REVA default reading), margins of foot and every context held; seed 20261227."
-kontrola = "Pre-registered v1 gate: four positive plants (foot set by alternating sorted categories of after/hand/page/next_start, eps=0.10) must each give z>=3 and the planted channel must have the top MI; three random-foot negatives must give z<3; power plant eps=0.50. v1 gate FAILED (void). Post-hoc v2 gate (ledger/logs/W2.THEORY.01/prereg_patka_v2.json): planted MI >= 0.5 x max channel MI, power plant eps=0.40; v2 PASSED."
-skript = "data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"
-verdikt = "partly"
-vysledek = "v1 is void (control gate design flaw: a hand plant also raises MI(page) because page is nested in hand; eps=0.50 is a zero-effect level). In the exploratory v2 gate repair the foot after o is strongly predicted by the unit before o (z=+18.8), hand (z=+15.1) and page (z=+14.1), not by the unit after the foot (z=+1.4), with total S=0.206 bits vs null 0.081+-0.006 (z=+20.4, p=0.0005); the same pattern holds on ZL (z=+20.5) and IT (z=+22.1); under RS_HOOK all 2701 feet become ambiguous r/s."
-fakta = ["I692"]
-skripty = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"]
-soubory = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot_run.txt", "data/results/2026-12-27_patka_rs_foot/patka_rs_foot_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_foot"
+family = ""
+what = "Five-channel mutual-information test of whether the r vs s foot after unit o is predicted by hand, page, the unit before o, the unit after the foot, or the first unit of the next word, with permutation nulls and synthetic foot plants."
+question = "In the wheel alphabet, when a unit o is directly followed by r or s, does the choice of the foot (r vs s) carry observable information about its context (theory patka_r_s)?"
+measure = "S = sum over five channels (hand, page, before, after, next_start) of empirical mutual information I(foot; context) in bits, against a shared 2000-draw permutation null of the foot labels; per-channel MI, z and one-sided permutation p."
+null = "Foot labels permuted among the 2701 eligible occurrences (hands 1-3, REVA default reading), margins of foot and every context held; seed 20261227."
+control = "Pre-registered v1 gate: four positive plants (foot set by alternating sorted categories of after/hand/page/next_start, eps=0.10) must each give z>=3 and the planted channel must have the top MI; three random-foot negatives must give z<3; power plant eps=0.50. v1 gate FAILED (void). Post-hoc v2 gate (ledger/logs/W2.THEORY.01/prereg_patka_v2.json): planted MI >= 0.5 x max channel MI, power plant eps=0.40; v2 PASSED."
+script = "data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"
+verdict = "partly"
+result = "v1 is void (control gate design flaw: a hand plant also raises MI(page) because page is nested in hand; eps=0.50 is a zero-effect level). In the exploratory v2 gate repair the foot after o is strongly predicted by the unit before o (z=+18.8), hand (z=+15.1) and page (z=+14.1), not by the unit after the foot (z=+1.4), with total S=0.206 bits vs null 0.081+-0.006 (z=+20.4, p=0.0005); the same pattern holds on ZL (z=+20.5) and IT (z=+22.1); under RS_HOOK all 2701 feet become ambiguous r/s."
+facts = ["I692"]
+scripts = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot.py"]
+files = ["data/results/2026-12-27_patka_rs_foot/patka_rs_foot_run.txt", "data/results/2026-12-27_patka_rs_foot/patka_rs_foot_results.json"]
+data_in_git = true
 ```
 
 **Result in one word: partly (exploratory after a void pre-registered control gate).**

@@ -1,23 +1,23 @@
 # Where a possible extra sign precedes a familiar word (A21 and E14)
 
 ```toml
-datum = 2026-12-16
-jmeno = "attached"
-rodina = "astra"
-co = "Occurrence index for the existing A21 and E14 line-opening rules in ZL3b-n."
-otazka = "Which first words admit a split, and where does the remaining word occur independently?"
-mira = "One record per original first word, with separate records when E14 skips an unreadable opening."
-nula = "Data export only. See the original A21 and E14 controls."
-kontrola = "Exact A21 identities, independent E14 decisions, raw transcription and rendered gallery word anchors."
-skript = "data/results/2026-12-16_attached/export.py"
-verdikt = "holds"
-vysledek = "The index reproduces the 324 paragraph and 801 other line candidates of A21. E14 is recorded separately."
-fakta = ["A21", "E14"]
-skripty = ["data/results/2026-12-16_attached/export.py", "data/results/2026-12-16_attached/check.py"]
+date = 2026-12-16
+name = "attached"
+family = "astra"
+what = "Occurrence index for the existing A21 and E14 line-opening rules in ZL3b-n."
+question = "Which first words admit a split, and where does the remaining word occur independently?"
+measure = "One record per original first word, with separate records when E14 skips an unreadable opening."
+null = "Data export only. See the original A21 and E14 controls."
+control = "Exact A21 identities, independent E14 decisions, raw transcription and rendered gallery word anchors."
+script = "data/results/2026-12-16_attached/export.py"
+verdict = "holds"
+result = "The index reproduces the 324 paragraph and 801 other line candidates of A21. E14 is recorded separately."
+facts = ["A21", "E14"]
+scripts = ["data/results/2026-12-16_attached/export.py", "data/results/2026-12-16_attached/check.py"]
 commit = "f6b2681f"
-soubory = ["paragraphs.csv", "attached.csv", "starts.tsv", "run.txt", "check.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["paragraphs.csv", "attached.csv", "starts.tsv", "run.txt", "check.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 | File | Contents |

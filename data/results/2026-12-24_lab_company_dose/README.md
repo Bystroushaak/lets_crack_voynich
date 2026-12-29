@@ -1,22 +1,22 @@
 # Company of rare words, dose (task 10): a word-for-word code book does not work even with homophones the manuscript has no room for
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_company_dose"
-rodina = "astrolab_lab"
-co = "A code book written word for word over a plaintext with content, with 1 to 10 code words per word, poured into the paragraphs of Currier B, measured on whole words by the company of rare words."
-otazka = "How many code words per word may a word-for-word code book have before the content is lost, and does Currier B fit under that ceiling?"
-mira = "Pairs of rare whole words (outside the 30 most frequent, in two paragraphs at least) that meet again in paragraphs on different bifolios, in the bodies of paragraphs without the first line; ratio to the graph rewired inside pages."
-nula = "The same graph rewired inside every page, 50 rewirings (120 for the manuscript)."
-kontrola = "Latin and Italian through the code book stand far above the null (ratio 1.12 to 1.29, z +4.7 to +11.6); three texts of M66 without input stand near the null (1.015 to 1.021, z +1.4 to +1.9), so the null is not fully tight."
-skript = "data/results/2026-12-24_lab_company_dose/machine.py"
-verdikt = "no"
-vysledek = "Currier B has 3 476 different words and ratio 1.031 (ZL, z +2.1) / 1.034 (IT, z +2.3), the same as M66 without input (1.015 to 1.021); Latin with 1 code word per word gives 1.287 (z +11.1), Italian 1.159 (z +9.0)."
-fakta = ["I683"]
-skripty = ["data/results/2026-12-24_lab_company_dose/machine.py"]
-soubory = ["data/results/2026-12-24_lab_company_dose/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_company_dose"
+family = "astrolab_lab"
+what = "A code book written word for word over a plaintext with content, with 1 to 10 code words per word, poured into the paragraphs of Currier B, measured on whole words by the company of rare words."
+question = "How many code words per word may a word-for-word code book have before the content is lost, and does Currier B fit under that ceiling?"
+measure = "Pairs of rare whole words (outside the 30 most frequent, in two paragraphs at least) that meet again in paragraphs on different bifolios, in the bodies of paragraphs without the first line; ratio to the graph rewired inside pages."
+null = "The same graph rewired inside every page, 50 rewirings (120 for the manuscript)."
+control = "Latin and Italian through the code book stand far above the null (ratio 1.12 to 1.29, z +4.7 to +11.6); three texts of M66 without input stand near the null (1.015 to 1.021, z +1.4 to +1.9), so the null is not fully tight."
+script = "data/results/2026-12-24_lab_company_dose/machine.py"
+verdict = "no"
+result = "Currier B has 3 476 different words and ratio 1.031 (ZL, z +2.1) / 1.034 (IT, z +2.3), the same as M66 without input (1.015 to 1.021); Latin with 1 code word per word gives 1.287 (z +11.1), Italian 1.159 (z +9.0)."
+facts = ["I683"]
+scripts = ["data/results/2026-12-24_lab_company_dose/machine.py"]
+files = ["data/results/2026-12-24_lab_company_dose/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_company_dose), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

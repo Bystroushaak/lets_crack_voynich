@@ -1,22 +1,22 @@
 # near_or_shared: does the front return with the body because of the word before the previous one, the paragraph, or the line?
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_near_or_shared"
-rodina = "astrolab_lab"
-co = "Two hands, both codecs reversible: ByEarlier(2) (front from the same body two words back) and AsLastTime (front as the same body had it last in a stretch, by lines and by paragraphs)."
-otazka = "Does the front return with the body because of the word before the previous one, because of the paragraph, or because of the line?"
-mira = "Pairs of words with the same body (cut before the first gallows or bench) in one paragraph, without the first words of lines and the first lines of paragraphs; the same front against fronts dealt among words of the same body after the same last sign of the word before on the same leaf; pairs above dealing per 100 pairs, ZL / IT."
-nula = "Four nulls (ZL and IT), including the paragraph null of M99; chain of words 0/12."
-kontrola = "ByEarlier(2) reversible on 1964/1964 and 1943/1943 lines, 176 / 161 marks; AsLastTime by lines 755 / 713 marks, by paragraphs 477/477 and 475/475, 2824 / 2706 marks; plants (8 texts, seen = at most 2 of 200 dealings): a bare dealt text 0/8 everywhere."
-skript = "data/results/2026-12-25_lab_near_or_shared/machine.py"
-verdikt = "partly"
-vysledek = "Inside a line, from every other word onward, 1017 / 978 pairs of the same body have +4.54 / +4.72 per 100 above the dealing (z +4.4 / +4.4, dealings this high 0 / 0), across a line break up to 8 words only +1.22 / +1.41 (z +1.0 / +1.2), another line of the same paragraph +0.68 / +0.76: the paragraph weather as an explanation FELL, the return of the body with its front inside a line HOLDS."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_near_or_shared/machine.py"]
-soubory = ["data/results/2026-12-25_lab_near_or_shared/run.txt", "data/results/2026-12-25_lab_near_or_shared/run_a.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_near_or_shared"
+family = "astrolab_lab"
+what = "Two hands, both codecs reversible: ByEarlier(2) (front from the same body two words back) and AsLastTime (front as the same body had it last in a stretch, by lines and by paragraphs)."
+question = "Does the front return with the body because of the word before the previous one, because of the paragraph, or because of the line?"
+measure = "Pairs of words with the same body (cut before the first gallows or bench) in one paragraph, without the first words of lines and the first lines of paragraphs; the same front against fronts dealt among words of the same body after the same last sign of the word before on the same leaf; pairs above dealing per 100 pairs, ZL / IT."
+null = "Four nulls (ZL and IT), including the paragraph null of M99; chain of words 0/12."
+control = "ByEarlier(2) reversible on 1964/1964 and 1943/1943 lines, 176 / 161 marks; AsLastTime by lines 755 / 713 marks, by paragraphs 477/477 and 475/475, 2824 / 2706 marks; plants (8 texts, seen = at most 2 of 200 dealings): a bare dealt text 0/8 everywhere."
+script = "data/results/2026-12-25_lab_near_or_shared/machine.py"
+verdict = "partly"
+result = "Inside a line, from every other word onward, 1017 / 978 pairs of the same body have +4.54 / +4.72 per 100 above the dealing (z +4.4 / +4.4, dealings this high 0 / 0), across a line break up to 8 words only +1.22 / +1.41 (z +1.0 / +1.2), another line of the same paragraph +0.68 / +0.76: the paragraph weather as an explanation FELL, the return of the body with its front inside a line HOLDS."
+facts = []
+scripts = ["data/results/2026-12-25_lab_near_or_shared/machine.py"]
+files = ["data/results/2026-12-25_lab_near_or_shared/run.txt", "data/results/2026-12-25_lab_near_or_shared/run_a.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_near_or_shared), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

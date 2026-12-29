@@ -1,25 +1,25 @@
 # 2026-10-02 crib_read
 
 ```toml
-jmeno = "crib_read"
-datum = 2026-10-02
+name = "crib_read"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names?"
-otazka = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names? (idea by RemoteFox, 2 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/label_crib.py"
-skripty = ["scripts/archive/label_crib.py"]
+family = ""
+what = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names?"
+question = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names? (idea by RemoteFox, 2 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/label_crib.py"
+scripts = ["scripts/archive/label_crib.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["crib_read_key.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["crib_read_key.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Brute force over names: do the labels of the zodiac and astronomical pages spell known names?

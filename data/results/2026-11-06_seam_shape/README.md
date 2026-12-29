@@ -1,20 +1,20 @@
 # 2026-11-06 seam_shape
 
 ```toml
-jmeno = "seam_shape"
-datum = 2026-11-06
-co = "The shape of the seam fitted to the wheel (item 9 of the thread plan of the wheel, follows I288): the function of the step as a table, the last unit of the written piece → a place of the row (0–67) at which the beak is aimed, or \"keep the position\" (the rule `wheel_rules` `aim:table`, a gene for every unit including `a`, `i`, `n`, `ch`, `sh`, `q`, `171'`). The search for the shape of the seam (the seam table of plants written by the VM against I145) was to run only under hard conditions: coverage of the words of f58r ≥ 0.90 (without filler a necessary condition, I287) and loss of letters of the plant ≤ 0.2. First it was checked whether any table meets the coverage condition at all."
-otazka = "Can a table of the step be found in the space of the short programs of item 7 under which the program writes f58r at least 90 %? Only there does it make sense to search whether the step produces the shape of the seam of the book."
-mira = "The coverage ceiling of every book of item 7 (any position at every piece, an upper bound over any function of the step), the smaller of the pages f58r and f66r. For the 6 books with a ceiling ≥ 0.90 and the highest bare coverage of f58r: the coverage of f58r under the table found by the search `search_table` with coverage as fitness (start \"keep the position\" everywhere, 1,500 trial tables, the beak family free per paragraph, the state carried across words, an unwritten word releases it, as I288). Next to it a lower bound of the loss over all steps and keys: the smallest weight 17 − n(T) of the rarest classes of Latin over positions T, n(T) = how many letters the position writes."
-nula = "none: without filler the coverage is a necessary condition (I283, I287); the ceiling is an upper bound, a null does not lower it"
-kontrola = "a plant written by the VM under a table (Latin in 17 classes, without filler) by the same coverage measure 1.000 and the VM reads it whole (test); the table \"keep the position\" everywhere = a program without a step; the check of the search for the shape of the seam (a planted table, a null from dealt words) is written but did not run: under the coverage condition the search has no feasible point"
-skript = "scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operation scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)"
+name = "seam_shape"
+date = 2026-11-06
+what = "The shape of the seam fitted to the wheel (item 9 of the thread plan of the wheel, follows I288): the function of the step as a table, the last unit of the written piece → a place of the row (0–67) at which the beak is aimed, or \"keep the position\" (the rule `wheel_rules` `aim:table`, a gene for every unit including `a`, `i`, `n`, `ch`, `sh`, `q`, `171'`). The search for the shape of the seam (the seam table of plants written by the VM against I145) was to run only under hard conditions: coverage of the words of f58r ≥ 0.90 (without filler a necessary condition, I287) and loss of letters of the plant ≤ 0.2. First it was checked whether any table meets the coverage condition at all."
+question = "Can a table of the step be found in the space of the short programs of item 7 under which the program writes f58r at least 90 %? Only there does it make sense to search whether the step produces the shape of the seam of the book."
+measure = "The coverage ceiling of every book of item 7 (any position at every piece, an upper bound over any function of the step), the smaller of the pages f58r and f66r. For the 6 books with a ceiling ≥ 0.90 and the highest bare coverage of f58r: the coverage of f58r under the table found by the search `search_table` with coverage as fitness (start \"keep the position\" everywhere, 1,500 trial tables, the beak family free per paragraph, the state carried across words, an unwritten word releases it, as I288). Next to it a lower bound of the loss over all steps and keys: the smallest weight 17 − n(T) of the rarest classes of Latin over positions T, n(T) = how many letters the position writes."
+null = "none: without filler the coverage is a necessary condition (I283, I287); the ceiling is an upper bound, a null does not lower it"
+control = "a plant written by the VM under a table (Latin in 17 classes, without filler) by the same coverage measure 1.000 and the VM reads it whole (test); the table \"keep the position\" everywhere = a program without a step; the check of the search for the shape of the seam (a planted table, a null from dealt words) is written but did not run: under the coverage condition the search has no feasible point"
+script = "scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operation scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)"
 commit = "728a29a0"
-verdikt = "no in the space (a limit for 19,097 books, a search for 6 of 124 books from ring 1): q1–q4, 1–3 steps, outputs `item`, `sign` and fixed cuts"
-vysledek = "In the space of short programs no table of the step wrote f58r above 0.90: 19,097 of 19,221 books have a coverage ceiling below 0.90 for any step; the remaining 124 (all `…+thread1+sign` or `unit`, output from ring 1) the bounds do not exclude, for the 6 with the highest bare coverage the search found a table of at most 0.59–0.67 (without a step 0.55–0.64), 118 not searched. The search for the shape of the seam was therefore not run."
-fakta = ["I289"]
-soubory = ["bound_run.txt"]
-data_v_gitu = true
+verdict = "no in the space (a limit for 19,097 books, a search for 6 of 124 books from ring 1): q1–q4, 1–3 steps, outputs `item`, `sign` and fixed cuts"
+result = "In the space of short programs no table of the step wrote f58r above 0.90: 19,097 of 19,221 books have a coverage ceiling below 0.90 for any step; the remaining 124 (all `…+thread1+sign` or `unit`, output from ring 1) the bounds do not exclude, for the 6 with the highest bare coverage the search found a table of at most 0.59–0.67 (without a step 0.55–0.64), 118 not searched. The search for the shape of the seam was therefore not run."
+facts = ["I289"]
+files = ["bound_run.txt"]
+data_in_git = true
 ```
 
 **Operation.** After every piece the position T (the place of the row at which the beak points; 68 places, four beak families as in `wheel_rules`) is set by a table: the key is the last unit of the piece (29 units of the universe, each its own gene, also `a`, `i`, `n`, `ch`, `sh`, `q`, `171'` and the bench), the value is one of the 68 places of the row, or "keep the position". The table is one for the VM (reading, writing of a plant) and for the coverage (`aim_targets`).

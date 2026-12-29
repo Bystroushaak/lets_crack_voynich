@@ -1,25 +1,25 @@
 # 2026-10-12 language_model
 
 ```toml
-jmeno = "language_model"
-datum = 2026-10-12
+name = "language_model"
+date = 2026-10-12
 datum_zdroj = "git: commit 8a4d2c30, which added the oldest file"
-rodina = ""
-co = "Does a stream of letters look like a language?"
-otazka = "Does a stream of letters look like a language? A detector for the breakers of the wheel (RemoteFox, 12 Oct 2026: \"stuff some detectors of all languages in at the end\"), usable from any script."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/language_model.py"
-skripty = ["scripts/language_model.py"]
+family = ""
+what = "Does a stream of letters look like a language?"
+question = "Does a stream of letters look like a language? A detector for the breakers of the wheel (RemoteFox, 12 Oct 2026: \"stuff some detectors of all languages in at the end\"), usable from any script."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/language_model.py"
+scripts = ["scripts/language_model.py"]
 commit = "8a4d2c30"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["language_model_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["language_model_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does a stream of letters look like a language?

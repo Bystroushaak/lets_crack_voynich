@@ -1,21 +1,21 @@
 # 2026-11-03 ei_wave2
 
 ```toml
-jmeno = "ei_wave2"
-datum = 2026-11-03
-co = "The e/i step with a state per paragraph (`opposite`, `i+1`, `i-1`, `e+1`) wired into the cracker of short programs; practical test before and after the wiring, reserve, cost; wave 2 over f58r (`opposite`, `i+1`, `i-1`) as job files with their own registration and floor."
-otazka = "Does the cracker find a planted program with an e/i step per paragraph legibly on the screen when it knows the step, and how much does wave 2 over f58r cost?"
-mira = "Legibly = except for duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py). Reserve = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
-nula = "Reserve: pieces dealt among the words by the same reader. The wave itself: nulls of scoring.py (dealt, words, atoms), the same program, the same code."
-kontrola = "This is a check of the tool: 17 plants of practical.py --wave 2 (10 with a step, 1 without a draw, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; before the wiring (--search none) and after it. It says nothing about the manuscript."
-skript = "scripts/bruteforcers/short_programs/short_programs_ei.py"
+name = "ei_wave2"
+date = 2026-11-03
+what = "The e/i step with a state per paragraph (`opposite`, `i+1`, `i-1`, `e+1`) wired into the cracker of short programs; practical test before and after the wiring, reserve, cost; wave 2 over f58r (`opposite`, `i+1`, `i-1`) as job files with their own registration and floor."
+question = "Does the cracker find a planted program with an e/i step per paragraph legibly on the screen when it knows the step, and how much does wave 2 over f58r cost?"
+measure = "Legibly = except for duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py). Reserve = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
+null = "Reserve: pieces dealt among the words by the same reader. The wave itself: nulls of scoring.py (dealt, words, atoms), the same program, the same code."
+control = "This is a check of the tool: 17 plants of practical.py --wave 2 (10 with a step, 1 without a draw, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; before the wiring (--search none) and after it. It says nothing about the manuscript."
+script = "scripts/bruteforcers/short_programs/short_programs_ei.py"
 commit = "ab525d81"
-verdikt = "holds"
-vysledek = "With the step the planted program is legible in 1st place 10 of 10, without the wiring of the step 3 of 10; plants without a step 5 of 6 in 1st place before and after. Reserve: the found key legible when read without the step 2 of 8, with variants as a free choice 7 of 8, with a state per paragraph 8 of 8. Wave 2 (`opposite`, `i+1`, `i-1`): 140 jobs, ~141 core-hours by the measured jobs (the cost sample said ~101), prepared, not scheduled."
-fakta = ["I267"]
-soubory = ["practical_before_run.txt", "practical_before_rows.jsonl", "practical_after_run.txt", "practical_after_rows.jsonl", "practical_probe_run.txt", "practical_probe_rows.jsonl", "reserve_ei_run.txt", "reserve_ei_weak_run.txt", "wave_cost_run.txt", "trial/w2fix_ip1_0000.log", "trial/w2cut_ip1_0000.log", "trial/w2step_opp_0000.log", "trial/floor_trial_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 3 Nov 2026)"
+verdict = "holds"
+result = "With the step the planted program is legible in 1st place 10 of 10, without the wiring of the step 3 of 10; plants without a step 5 of 6 in 1st place before and after. Reserve: the found key legible when read without the step 2 of 8, with variants as a free choice 7 of 8, with a state per paragraph 8 of 8. Wave 2 (`opposite`, `i+1`, `i-1`): 140 jobs, ~141 core-hours by the measured jobs (the cost sample said ~101), prepared, not scheduled."
+facts = ["I267"]
+files = ["practical_before_run.txt", "practical_before_rows.jsonl", "practical_after_run.txt", "practical_after_rows.jsonl", "practical_probe_run.txt", "practical_probe_rows.jsonl", "reserve_ei_run.txt", "reserve_ei_weak_run.txt", "wave_cost_run.txt", "trial/w2fix_ip1_0000.log", "trial/w2cut_ip1_0000.log", "trial/w2step_opp_0000.log", "trial/floor_trial_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 3 Nov 2026)"
 ```
 
 **What was done.** The e/i step (`scripts/bruteforcers/short_programs/ei_step.py`) changes a copied piece by a state: `opposite` = the item opposite across the centre, `i+1` / `i-1` = the run of `i` after `a` one longer / shorter, `e+1` / `e-1` the same for the last run of `e`. In wave 2 there is only the clock of the paragraph: the state is chosen at the beginning of a paragraph as its setting, so a program with a step is a book with settings twice, once copied and once varied (`ei_step.ParaProgram`, name `<program>~<variant>@para`). The reader, the straightener, the cascade and the plant take it as an ordinary book; `cascade.py` and `straighten.py` were not changed. A variant that changes no cell of the book that the copy writes is not listed: that program is in wave 1.

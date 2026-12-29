@@ -1,22 +1,22 @@
 # M96: Audit of the seam residual after subtracting `M94` (`S_t = -log2 P_L7(w_t)` and `S_P(t)`) on the blind `EVEN` of Currier B (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m96_seam_residual_channel"
-rodina = "astrolab_lab"
-co = "Audit of the seam residual of the blind even leaves of Currier B after the causal subtraction of the 7-layer model `M94`, calibrated on three 100 % RT Latin plants."
-otazka = "Is there a hidden second (language) channel in the counter-seam or highly surprising choices that remain after `M94` is subtracted?"
-mira = "Condensed bigrams in `TOP-20% S_t` (`D1`, `D2`), cross-bifolio company `TOP-20% S_P`, violations of the seam `q-` after `-n/-m/<->` (`D4`), and the sequential structure of the surprise stream `Q(S_t)` (`D3_QMI`, `D3_LZMA`)."
-nula = "`M94_NULL_0PT` (the 0-plaintext machine `M94MinimalQuantWheel`), 40-50 repeats."
-kontrola = "3x 100.0 % RT Latin plants over the 0-PT `M94MinimalQuantWheel`: `PLANT_RARE_LAT15`, `PLANT_ANTI_SEAM15`, `PLANT_SEAM_VIOL`, each lights up at `0/50`."
-skript = "data/results/2026-12-25_lab_m96_seam_residual_channel/machine.py"
-verdikt = "no"
-vysledek = "After subtracting `M94` the condensed bigrams in `TOP-20% S_t` (`-0.4/-0.2`, `50/50`), the explicit seam violations `q-` after `-n/-m/<->` (`-1.4/+0.2`) and the cross-bifolio company `TOP-20% S_P` (`-4.11/-2.35`) on Currier B are a clean zero, while all 3 plants light up at `z = +5.0..+11.1 (0/50)`; `Q(S_t)` has 3.2-3.7x stronger 1-step mutual information than `M94` (`+5.10 / +4.43 mbit, 0/40`) but no global `LZMA` compressibility."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m96_seam_residual_channel/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m96_seam_residual_channel"
+family = "astrolab_lab"
+what = "Audit of the seam residual of the blind even leaves of Currier B after the causal subtraction of the 7-layer model `M94`, calibrated on three 100 % RT Latin plants."
+question = "Is there a hidden second (language) channel in the counter-seam or highly surprising choices that remain after `M94` is subtracted?"
+measure = "Condensed bigrams in `TOP-20% S_t` (`D1`, `D2`), cross-bifolio company `TOP-20% S_P`, violations of the seam `q-` after `-n/-m/<->` (`D4`), and the sequential structure of the surprise stream `Q(S_t)` (`D3_QMI`, `D3_LZMA`)."
+null = "`M94_NULL_0PT` (the 0-plaintext machine `M94MinimalQuantWheel`), 40-50 repeats."
+control = "3x 100.0 % RT Latin plants over the 0-PT `M94MinimalQuantWheel`: `PLANT_RARE_LAT15`, `PLANT_ANTI_SEAM15`, `PLANT_SEAM_VIOL`, each lights up at `0/50`."
+script = "data/results/2026-12-25_lab_m96_seam_residual_channel/machine.py"
+verdict = "no"
+result = "After subtracting `M94` the condensed bigrams in `TOP-20% S_t` (`-0.4/-0.2`, `50/50`), the explicit seam violations `q-` after `-n/-m/<->` (`-1.4/+0.2`) and the cross-bifolio company `TOP-20% S_P` (`-4.11/-2.35`) on Currier B are a clean zero, while all 3 plants light up at `z = +5.0..+11.1 (0/50)`; `Q(S_t)` has 3.2-3.7x stronger 1-step mutual information than `M94` (`+5.10 / +4.43 mbit, 0/40`) but no global `LZMA` compressibility."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m96_seam_residual_channel/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m96_seam_residual_channel), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-24_lab_m59_unified_codex_pme_closure`, `2026-12-25_lab_m80_two_layer_clock_cipher`, `2026-12-25_lab_m94_blind_odd_even_entropy_budget`.

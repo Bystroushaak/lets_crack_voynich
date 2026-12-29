@@ -1,22 +1,22 @@
 # M106 (Task 31): Recount of the traces across the line break (`M84/M86/M87/M101`) under a null that holds the places (`dealt_places` + `places_noself`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m106_t31_place_null"
-rodina = "astrolab_lab"
-co = "Recount of the traces across the line break (M84/M86/M87/M101) under a null that holds the places; transfer of dealt_places from M105 to probes.py and the new dealt_places_noself, which forbids pairing a line with itself (i, i) in whole-line averages."
-otazka = "Do the line-break traces and the slow wave of line means survive a null that holds the places and forbids a line to pair with itself?"
-mira = "Observed trace against 400 dealt texts (ZL / IT) in clean prose of Currier B (paragraphs of 4 lines or more); calibration plants 12 x 100 deals at p <= 1 %."
-nula = "dealt_places (from M105) and dealt_places_noself; also lines_no_last (the last line thrown out)."
-kontrola = "PLANT_KT_BREAK 100 % RT: in the whole of B (1 304 breaks) dealt_places sees a 10 % transfer in 10/12 and 20 % in 12/12, in Hand 3 alone (403 breaks) 10 % in 5/12 and 20 % in 12/12; PLANT_WAVE(0.30), 400 deals: raw dealt_places is blind on line means (ex=+0.016, p=43/400), with places_noself and with lines_no_last the plant passes at 0/400 (z=+6.5)."
-skript = "data/results/2026-12-26_lab_m106_t31_place_null/machine.py"
-verdikt = "partly"
-vysledek = "The k/t transfer last -> first across the line break has no support in the whole of B or in Hand 3 (38-118/400), nor has the M86 weakening after -m, p/f and rare w0 (18-142/400); the slow wave of line means r_mean (k/t and e/ee) in Currier B, mainly Hand 2, is not an artifact of the last line (0-2/400 in ZL and IT)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m106_t31_place_null/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m106_t31_place_null/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m106_t31_place_null"
+family = "astrolab_lab"
+what = "Recount of the traces across the line break (M84/M86/M87/M101) under a null that holds the places; transfer of dealt_places from M105 to probes.py and the new dealt_places_noself, which forbids pairing a line with itself (i, i) in whole-line averages."
+question = "Do the line-break traces and the slow wave of line means survive a null that holds the places and forbids a line to pair with itself?"
+measure = "Observed trace against 400 dealt texts (ZL / IT) in clean prose of Currier B (paragraphs of 4 lines or more); calibration plants 12 x 100 deals at p <= 1 %."
+null = "dealt_places (from M105) and dealt_places_noself; also lines_no_last (the last line thrown out)."
+control = "PLANT_KT_BREAK 100 % RT: in the whole of B (1 304 breaks) dealt_places sees a 10 % transfer in 10/12 and 20 % in 12/12, in Hand 3 alone (403 breaks) 10 % in 5/12 and 20 % in 12/12; PLANT_WAVE(0.30), 400 deals: raw dealt_places is blind on line means (ex=+0.016, p=43/400), with places_noself and with lines_no_last the plant passes at 0/400 (z=+6.5)."
+script = "data/results/2026-12-26_lab_m106_t31_place_null/machine.py"
+verdict = "partly"
+result = "The k/t transfer last -> first across the line break has no support in the whole of B or in Hand 3 (38-118/400), nor has the M86 weakening after -m, p/f and rare w0 (18-142/400); the slow wave of line means r_mean (k/t and e/ee) in Currier B, mainly Hand 2, is not an artifact of the last line (0-2/400 in ZL and IT)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m106_t31_place_null/machine.py"]
+files = ["data/results/2026-12-26_lab_m106_t31_place_null/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m106_t31_place_null), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,22 +1,22 @@
 # Words as units (task 10): a paragraph has favourite pieces, not favourite words
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_words_as_units"
-rodina = "astrolab_lab"
-co = "A test whether whole words are units of a paragraph: pairs of occurrences of the same whole word in one paragraph on different lines, against a null that keeps the pieces (prefix, core, ending) of the paragraph and a null that keeps the page."
-otazka = "Does a paragraph with its own words (a topic, or words copied from lines above) repeat whole words more often than a paragraph that only sets which prefixes, cores and endings it likes?"
-mira = "Pairs of occurrences of the same whole word in one paragraph on different lines (first lines of paragraphs left out), for rare words (outside the 30 most frequent) and for all, lines 1+ and 2+ apart, as a ratio to the null."
-nula = "Null page: words of a page dealt over its places; null pieces: inside the paragraph prefixes are dealt and endings are dealt among words with the same core (M59 cut), compared with the same ratio in texts with words dealt by page."
-kontrola = "Text with copied words (each word replaced with strength s by another word of its paragraph), Latin poured into the paragraphs of B, M66 with no input: all show the signal, so the control passed."
-skript = "data/results/2026-12-24_lab_words_as_units/machine.py"
-verdikt = "no"
-vysledek = "Whole words cluster in a Currier B paragraph only by 8 % over the page (5 % from every other line on; rare words z +2.6 / +2.4), but against the null pieces the ratio is 1.044 / 1.033 (ZL) against 1.059 / 1.057 for texts dealt by page (z −2.1 / −2.8), so the word is not a unit of the paragraph."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_words_as_units/machine.py"]
-soubory = ["data/results/2026-12-24_lab_words_as_units/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_words_as_units"
+family = "astrolab_lab"
+what = "A test whether whole words are units of a paragraph: pairs of occurrences of the same whole word in one paragraph on different lines, against a null that keeps the pieces (prefix, core, ending) of the paragraph and a null that keeps the page."
+question = "Does a paragraph with its own words (a topic, or words copied from lines above) repeat whole words more often than a paragraph that only sets which prefixes, cores and endings it likes?"
+measure = "Pairs of occurrences of the same whole word in one paragraph on different lines (first lines of paragraphs left out), for rare words (outside the 30 most frequent) and for all, lines 1+ and 2+ apart, as a ratio to the null."
+null = "Null page: words of a page dealt over its places; null pieces: inside the paragraph prefixes are dealt and endings are dealt among words with the same core (M59 cut), compared with the same ratio in texts with words dealt by page."
+control = "Text with copied words (each word replaced with strength s by another word of its paragraph), Latin poured into the paragraphs of B, M66 with no input: all show the signal, so the control passed."
+script = "data/results/2026-12-24_lab_words_as_units/machine.py"
+verdict = "no"
+result = "Whole words cluster in a Currier B paragraph only by 8 % over the page (5 % from every other line on; rare words z +2.6 / +2.4), but against the null pieces the ratio is 1.044 / 1.033 (ZL) against 1.059 / 1.057 for texts dealt by page (z −2.1 / −2.8), so the word is not a unit of the paragraph."
+facts = []
+scripts = ["data/results/2026-12-24_lab_words_as_units/machine.py"]
+files = ["data/results/2026-12-24_lab_words_as_units/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_words_as_units), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

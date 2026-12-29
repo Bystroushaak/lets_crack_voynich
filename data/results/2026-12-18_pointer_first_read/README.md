@@ -1,23 +1,23 @@
 # Can a writer make the next word unambiguous? (I601)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_first_read"
-rodina = "astra"
-co = "Give the ordinary row priority and require a unique exceptional entry from the current hand."
-otazka = "Can a reader recover each input word at a known start without waiting for its neighbour?"
-mira = "Exact round trips, unique clips, complete lines and order sensitivity."
-nula = "I600 plus I599, ordinary motion, simpler guards and exact within-line permutations."
-kontrola = "Exhaustive short messages, two transcriptions, shifted spaces and successor matching."
-skript = "data/results/2026-12-18_pointer_first_read/first_read.py"
-verdikt = "open"
-vysledek = "All 1000 Latin groups returned at known starts. Outside ZL fixed-start conflicts fall from 486 to zero. Only 13 of 3587 lines work against an exact permutation mean of 11.26."
-fakta = ["I601"]
+date = "2026-12-18"
+name = "pointer_first_read"
+family = "astra"
+what = "Give the ordinary row priority and require a unique exceptional entry from the current hand."
+question = "Can a reader recover each input word at a known start without waiting for its neighbour?"
+measure = "Exact round trips, unique clips, complete lines and order sensitivity."
+null = "I600 plus I599, ordinary motion, simpler guards and exact within-line permutations."
+control = "Exhaustive short messages, two transcriptions, shifted spaces and successor matching."
+script = "data/results/2026-12-18_pointer_first_read/first_read.py"
+verdict = "open"
+result = "All 1000 Latin groups returned at known starts. Outside ZL fixed-start conflicts fall from 486 to zero. Only 13 of 3587 lines work against an exact permutation mean of 11.26."
+facts = ["I601"]
 commit = "2af35708"
-skripty = ["data/results/2026-12-18_pointer_first_read/ceiling.py", "data/results/2026-12-18_pointer_first_read/examples.py", "data/results/2026-12-18_pointer_first_read/first_read.py", "data/results/2026-12-18_pointer_first_read/order_check.py", "data/results/2026-12-18_pointer_first_read/sequence_score.py", "data/results/2026-12-18_pointer_first_read/verify_first.py", "data/results/2026-12-18_pointer_first_read/walkthrough.py"]
-soubory = ["alternate.txt", "ceiling.tsv", "ceiling_check.txt", "ceiling_plan.md", "checks.txt", "controls_plan.md", "eligible.tsv", "examples.tsv", "excluded.tsv", "f54v.tsv", "f54v_orders.tsv", "interior_examples.tsv", "lines.tsv", "lookahead.tsv", "matched.tsv", "orders.tsv", "plan.md", "plant.tsv", "spans.tsv", "walkthrough.html", "walkthrough.template"]
-data_v_gitu = true
-vyplneno = "19 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_first_read/ceiling.py", "data/results/2026-12-18_pointer_first_read/examples.py", "data/results/2026-12-18_pointer_first_read/first_read.py", "data/results/2026-12-18_pointer_first_read/order_check.py", "data/results/2026-12-18_pointer_first_read/sequence_score.py", "data/results/2026-12-18_pointer_first_read/verify_first.py", "data/results/2026-12-18_pointer_first_read/walkthrough.py"]
+files = ["alternate.txt", "ceiling.tsv", "ceiling_check.txt", "ceiling_plan.md", "checks.txt", "controls_plan.md", "eligible.tsv", "examples.tsv", "excluded.tsv", "f54v.tsv", "f54v_orders.tsv", "interior_examples.tsv", "lines.tsv", "lookahead.tsv", "matched.tsv", "orders.tsv", "plan.md", "plant.tsv", "spans.tsv", "walkthrough.html", "walkthrough.template"]
+data_in_git = true
+filled = "19 Dec 2026"
 ```
 
 [Open the interactive desk](walkthrough.html) · [Rule for q](../2026-12-18_pointer_q_copy/README.md) · [Earlier collisions](../2026-12-18_pointer_plain_gap/README.md) · [Next test, I602](../2026-12-18_pointer_join/README.md)

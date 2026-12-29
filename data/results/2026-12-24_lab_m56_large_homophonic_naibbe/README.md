@@ -1,22 +1,22 @@
 # M56: Seam-driven large disjoint homophonic cipher (15th-c. Italian / Naibbe) over 100 % of the real Currier B vocabulary
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m56_large_homophonic_naibbe"
-rodina = "astrolab_lab"
-co = "Four reversible machines (HOM1_CHAR17, HOM2_NAIBBE12, HOM3_SYL60 and the 0-plaintext control HOM4_IID_NULL): a large disjoint homophonic table where each Latin letter, digram or syllable has 4 to 600 unconnected real Currier B words, and the scribe picks a word by the 1-step seam `(E_{t-1}, B_{t-1}) -> P_t`."
-otazka = "Does a seam-driven large disjoint homophonic cipher (Naibbe) over the real Currier B vocabulary fool the surface battery and the blind ODD -> EVEN PPMI-SVD homophone clustering the way Currier B behaves?"
-mira = "Surface battery (TTR, Hapax, E->P, rF5) and blind homophone-class detectors W|sm, W|f,sm, Skip1!=, SVD|sm, SVD|f,sm and SVD_sk1 in mbit, with 50x matched shuffle, blind ODD -> EVEN for W|sm and PPMI-SVD."
-nula = "50x matched shuffle."
-kontrola = "HOM4_IID_NULL, the same table and seam over i.i.d. letters: W|sm -1.6, W|f,sm -1.2 (32/50), Skip1!= -1.0, SVD|sm -3.1, SVD|f,sm -1.0 (29/50); the author calls it a perfect null. All four machines 100 % round-trip on 2 449/2 449 lines."
-skript = "data/results/2026-12-24_lab_m56_large_homophonic_naibbe/machine.py"
-verdikt = "no"
-vysledek = "The seam-driven large homophonic cipher / Naibbe fell: in all three Latin models blind PPMI-SVD strengthens the signal over the seam (+28.6 to +40.3, +74.6 to +76.9, +96.8 to +115.9 mbit, all 0/50), while on Currier B it halves it (+13.2 to +6.4 ZL, +10.8 to +3.7 IT) and SVD_sk1 has the opposite sign (-9.6 / -11.3 mbit)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m56_large_homophonic_naibbe/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m56_large_homophonic_naibbe/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m56_large_homophonic_naibbe"
+family = "astrolab_lab"
+what = "Four reversible machines (HOM1_CHAR17, HOM2_NAIBBE12, HOM3_SYL60 and the 0-plaintext control HOM4_IID_NULL): a large disjoint homophonic table where each Latin letter, digram or syllable has 4 to 600 unconnected real Currier B words, and the scribe picks a word by the 1-step seam `(E_{t-1}, B_{t-1}) -> P_t`."
+question = "Does a seam-driven large disjoint homophonic cipher (Naibbe) over the real Currier B vocabulary fool the surface battery and the blind ODD -> EVEN PPMI-SVD homophone clustering the way Currier B behaves?"
+measure = "Surface battery (TTR, Hapax, E->P, rF5) and blind homophone-class detectors W|sm, W|f,sm, Skip1!=, SVD|sm, SVD|f,sm and SVD_sk1 in mbit, with 50x matched shuffle, blind ODD -> EVEN for W|sm and PPMI-SVD."
+null = "50x matched shuffle."
+control = "HOM4_IID_NULL, the same table and seam over i.i.d. letters: W|sm -1.6, W|f,sm -1.2 (32/50), Skip1!= -1.0, SVD|sm -3.1, SVD|f,sm -1.0 (29/50); the author calls it a perfect null. All four machines 100 % round-trip on 2 449/2 449 lines."
+script = "data/results/2026-12-24_lab_m56_large_homophonic_naibbe/machine.py"
+verdict = "no"
+result = "The seam-driven large homophonic cipher / Naibbe fell: in all three Latin models blind PPMI-SVD strengthens the signal over the seam (+28.6 to +40.3, +74.6 to +76.9, +96.8 to +115.9 mbit, all 0/50), while on Currier B it halves it (+13.2 to +6.4 ZL, +10.8 to +3.7 IT) and SVD_sk1 has the opposite sign (-9.6 / -11.3 mbit)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m56_large_homophonic_naibbe/machine.py"]
+files = ["data/results/2026-12-24_lab_m56_large_homophonic_naibbe/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m56_large_homophonic_naibbe, lab code M56), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

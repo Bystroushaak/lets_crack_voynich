@@ -1,20 +1,20 @@
 # Which layouts and wirings of the wheel write line 5 and the pages (11 Nov 2026)
 
 ```toml
-jmeno = "layouts"
-datum = 2026-11-11
-co = "The same solver (a word of one to three pieces at one position of the wheel, at most one disc turns between neighbouring words) under every layout of the three-disc wheel (`1|2|34`, `1|23|4`, `12|3|4`), each of the five rules for the sign under the mark and each of the 16 wirings: 240 combinations."
-otazka = "Do the negative results so far rest on the assumption `12|3|4` and on the wiring? Does line 5 of f66r select as a fixed point a layout that then holds better elsewhere too?"
-mira = "For each combination the number of words without a way and the number of breaks of the row inside lines; on line 5 of f66r, on four pages and without f66r."
-nula = "None drawn. The combinations are compared with each other; a combination selected by one line is verified on the other lines."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (the layout printout agrees with the reading of the line)."
-skript = "scripts/analysis/kolo/line_ways.py layouts"
+name = "layouts"
+date = 2026-11-11
+what = "The same solver (a word of one to three pieces at one position of the wheel, at most one disc turns between neighbouring words) under every layout of the three-disc wheel (`1|2|34`, `1|23|4`, `12|3|4`), each of the five rules for the sign under the mark and each of the 16 wirings: 240 combinations."
+question = "Do the negative results so far rest on the assumption `12|3|4` and on the wiring? Does line 5 of f66r select as a fixed point a layout that then holds better elsewhere too?"
+measure = "For each combination the number of words without a way and the number of breaks of the row inside lines; on line 5 of f66r, on four pages and without f66r."
+null = "None drawn. The combinations are compared with each other; a combination selected by one line is verified on the other lines."
+control = "Planted text no. `tests/analysis/test_line_ways.py` (the layout printout agrees with the reading of the line)."
+script = "scripts/analysis/kolo/line_ways.py layouts"
 commit = "e8cc66cb"
-verdikt = "neither the layout nor the wiring causes the negative results; line 5 does not select the layout (reading, without null)"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading, 1,175 row members. The best combination of each layout leaves 223 (`1|2|34`), 230 (`1|23|4`) and 233 (`12|3|4`) members without a way and the row breaks in 394 to 414 places. The whole of line 5 of f66r without a break is written by 6 combinations of 240; four of them are among the worst on the pages."
-fakta = ["I307"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "neither the layout nor the wiring causes the negative results; line 5 does not select the layout (reading, without null)"
+result = "f66r, f58r, f49v, f85r1 in his reading, 1,175 row members. The best combination of each layout leaves 223 (`1|2|34`), 230 (`1|23|4`) and 233 (`12|3|4`) members without a way and the row breaks in 394 to 414 places. The whole of line 5 of f66r without a break is written by 6 combinations of 240; four of them are among the worst on the pages."
+facts = ["I307"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Script `scripts/analysis/kolo/line_ways.py layouts`. Only the pages in his reading: f66r, f58r, f49v, f85r1.

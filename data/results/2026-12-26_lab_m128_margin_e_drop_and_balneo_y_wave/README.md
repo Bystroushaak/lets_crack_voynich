@@ -1,22 +1,22 @@
 # M128: Whole-manuscript (A+B) drop of the `e` run before an obstacle and outside `-y` (`E_NON_Y`) + collapse of the `-y` wave without `k/t` on `DIFF_WORD` (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m128_margin_e_drop_and_balneo_y_wave"
-rodina = "astrolab_lab"
-co = "Two parts: a length-matched comparison of the line end and the position before a drawing against the line interior, split by `-y` and non-`-y` words; and a dissection of the `-y` wave on words without `k/t` in `BALNEO`."
-otazka = "Is the drop of `e` before an obstacle limited to words in `-y` and to the `-y→q-` seam, and is the `-y` wave without `k/t` in `BALNEO` more than a repetition of the same word?"
-mira = "Part 1: `E_ALL`, `E_IN_Y` (`-edy/-ey/-eody`) and `E_NON_Y` (`keol/teor/cheol/chedar…`) observed against expected at `END` and `BRK` (`<->`) vs `MID`, z. Part 2: the lag-1 `-y` wave on `ALL_NONKT` and `DIFF_WORD` and the transfer `ch/sh → non-bench`, p/300."
-nula = "Part 1: length-matched `MID`. Part 2: `300x dealt_places_noself`."
-kontrola = "Part 1 calibration 100 % RT: `PLANT_DROP_ALL_E` (`E_IN_Y -15.6, E_NON_Y -7.6`) vs `PLANT_DROP_Y_ONLY` (`E_IN_Y -15.6, E_NON_Y -1.8`)."
-skript = "data/results/2026-12-26_lab_m128_margin_e_drop_and_balneo_y_wave/machine.py"
-verdikt = "partly"
-vysledek = "The drop of `e` before an obstacle is whole-manuscript (A and B) and not only a `-y→q-` seam effect (in Currier A `E_NON_Y z = -6.5/-6.7` at `END`, `-3.9/-3.6` before `<->`); the `-y` wave without `k/t` in `BALNEO` is only a repetition of the same word (`DIFF_WORD` `p = 39–66/300`, transfer `ch/sh → non-bench` `132–237/300`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m128_margin_e_drop_and_balneo_y_wave/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m128_margin_e_drop_and_balneo_y_wave"
+family = "astrolab_lab"
+what = "Two parts: a length-matched comparison of the line end and the position before a drawing against the line interior, split by `-y` and non-`-y` words; and a dissection of the `-y` wave on words without `k/t` in `BALNEO`."
+question = "Is the drop of `e` before an obstacle limited to words in `-y` and to the `-y→q-` seam, and is the `-y` wave without `k/t` in `BALNEO` more than a repetition of the same word?"
+measure = "Part 1: `E_ALL`, `E_IN_Y` (`-edy/-ey/-eody`) and `E_NON_Y` (`keol/teor/cheol/chedar…`) observed against expected at `END` and `BRK` (`<->`) vs `MID`, z. Part 2: the lag-1 `-y` wave on `ALL_NONKT` and `DIFF_WORD` and the transfer `ch/sh → non-bench`, p/300."
+null = "Part 1: length-matched `MID`. Part 2: `300x dealt_places_noself`."
+control = "Part 1 calibration 100 % RT: `PLANT_DROP_ALL_E` (`E_IN_Y -15.6, E_NON_Y -7.6`) vs `PLANT_DROP_Y_ONLY` (`E_IN_Y -15.6, E_NON_Y -1.8`)."
+script = "data/results/2026-12-26_lab_m128_margin_e_drop_and_balneo_y_wave/machine.py"
+verdict = "partly"
+result = "The drop of `e` before an obstacle is whole-manuscript (A and B) and not only a `-y→q-` seam effect (in Currier A `E_NON_Y z = -6.5/-6.7` at `END`, `-3.9/-3.6` before `<->`); the `-y` wave without `k/t` in `BALNEO` is only a repetition of the same word (`DIFF_WORD` `p = 39–66/300`, transfer `ch/sh → non-bench` `132–237/300`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m128_margin_e_drop_and_balneo_y_wave/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m128_margin_e_drop_and_balneo_y_wave), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-25_lab_m80_two_layer_clock_cipher`.

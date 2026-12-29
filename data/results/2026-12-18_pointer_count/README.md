@@ -1,23 +1,23 @@
 # Hide the i count before setting the pointers (I587)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_count"
-rodina = "astra"
-co = "Hide every i count between a and n. Refit I586 on lines containing no such run."
-otazka = "Can the reader recover one, two or three i signs from the remaining writing?"
-mira = "Unique completions and correct calls versus constant and masked-word baselines at the same sites."
-nula = "Always two, other-folio frequencies, frozen and refitted readers, isolated words and complete lines."
-kontrola = "ZL and IT, individual reviewed corrections, both fold directions, every positive-width nearest-centre interval, all completions of short examples and planted counts."
-skript = "data/results/2026-12-18_pointer_count/train.py"
-verdikt = "no"
-vysledek = "The frozen demonstration gets 2022 of 2836 decisions right versus 2021 for always two, abstaining at another 2219 sites. All 527 qoka?n sites admit both short and double versions. The target-free refits perform worse than always two."
-fakta = ["I587"]
+date = "2026-12-18"
+name = "pointer_count"
+family = "astra"
+what = "Hide every i count between a and n. Refit I586 on lines containing no such run."
+question = "Can the reader recover one, two or three i signs from the remaining writing?"
+measure = "Unique completions and correct calls versus constant and masked-word baselines at the same sites."
+null = "Always two, other-folio frequencies, frozen and refitted readers, isolated words and complete lines."
+control = "ZL and IT, individual reviewed corrections, both fold directions, every positive-width nearest-centre interval, all completions of short examples and planted counts."
+script = "data/results/2026-12-18_pointer_count/train.py"
+verdict = "no"
+result = "The frozen demonstration gets 2022 of 2836 decisions right versus 2021 for always two, abstaining at another 2219 sites. All 527 qoka?n sites admit both short and double versions. The target-free refits perform worse than always two."
+facts = ["I587"]
 commit = "ef19a230"
-skripty = ["data/results/2026-12-18_pointer_count/continuous.py", "data/results/2026-12-18_pointer_count/grade.py", "data/results/2026-12-18_pointer_count/masked.py", "data/results/2026-12-18_pointer_count/revisions.py", "data/results/2026-12-18_pointer_count/ties.py", "data/results/2026-12-18_pointer_count/train.py", "data/results/2026-12-18_pointer_count/verify_masks.py"]
-soubory = ["baseline.tsv", "calls.tsv", "contexts.tsv", "continuous.tsv", "continuous.txt", "grade.txt", "grades.tsv", "limits.tsv", "local.tsv", "masked.txt", "plan.md", "revisions.tsv", "revisions.txt", "sites.tsv", "ties.tsv", "ties.txt", "train.tsv", "train.txt", "verify_masks.txt"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_count/continuous.py", "data/results/2026-12-18_pointer_count/grade.py", "data/results/2026-12-18_pointer_count/masked.py", "data/results/2026-12-18_pointer_count/revisions.py", "data/results/2026-12-18_pointer_count/ties.py", "data/results/2026-12-18_pointer_count/train.py", "data/results/2026-12-18_pointer_count/verify_masks.py"]
+files = ["baseline.tsv", "calls.tsv", "contexts.tsv", "continuous.tsv", "continuous.txt", "grade.txt", "grades.tsv", "limits.tsv", "local.tsv", "masked.txt", "plan.md", "revisions.tsv", "revisions.txt", "sites.tsv", "ties.tsv", "ties.txt", "train.tsv", "train.txt", "verify_masks.txt"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 **The [I586 example](../2026-12-17_pointer_cost/README.md) explains

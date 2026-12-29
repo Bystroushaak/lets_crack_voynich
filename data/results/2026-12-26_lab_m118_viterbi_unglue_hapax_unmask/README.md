@@ -1,22 +1,22 @@
 # M118 (Task 38): Blind `ODD ↔ EVEN` Viterbi unglueing of hapaxes and long words into 2 moves of the wheel + unmasking of the cipher (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m118_viterbi_unglue_hapax_unmask"
-rodina = "astrolab_lab"
-co = "Strictly blind 2-fold Bayesian (MAP) unglueing of hapaxes and long words into 2 elementary moves, followed by the `HEAD17` breaker, calibrated on a 100 % RT glued plant."
-otazka = "Does a blind Bayesian unglueing of hapaxes and long words into 2 elementary moves unmask a hidden cipher in Currier B?"
-mira = "Types, `Hap%`, `TTR1k`, `K3`, `STEP4`, `PF5r` and the `HEAD17` breaker distance (`H17_LAT`, `H17_ITA`, `dEmp`) of the raw and the unglued corpus."
-nula = "`emp_B` as the empirical reference of the `HEAD17` breaker; the clean and the 25 % glued plant."
-kontrola = "`PLANT_GLUED_H17` (100.0 % RT): 1-letter Latin over `HEAD17` buckets of B with 25 % glued neighbouring pairs (`4 155` glues → `Hapax 2.8 → 77.1 %`, types `254 → 3 483`); the unglueing recovers `3 069` splits (`73.9 %`) and unmasks the breaker (`H17_LAT: 3.947 (+0.276) → 3.549 (+0.030)`)."
-skript = "data/results/2026-12-26_lab_m118_viterbi_unglue_hapax_unmask/machine.py"
-verdikt = "no"
-vysledek = "Blind Bayesian unglueing of hapaxes and long words (`580/491` splits) unmasks no hidden cipher in Currier B: `STEP4` stays `0/18` (`ZL`) / `0/15` (`IT`), `ParaF5_rare` falls (`+0.37 / +0.01p`) and the `HEAD17` breaker does not move (`+0.71 / +0.70` above `emp_B`), while the 25 % glued Latin is unglued from `73.9 %` and immediately unmasked."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m118_viterbi_unglue_hapax_unmask/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m118_viterbi_unglue_hapax_unmask"
+family = "astrolab_lab"
+what = "Strictly blind 2-fold Bayesian (MAP) unglueing of hapaxes and long words into 2 elementary moves, followed by the `HEAD17` breaker, calibrated on a 100 % RT glued plant."
+question = "Does a blind Bayesian unglueing of hapaxes and long words into 2 elementary moves unmask a hidden cipher in Currier B?"
+measure = "Types, `Hap%`, `TTR1k`, `K3`, `STEP4`, `PF5r` and the `HEAD17` breaker distance (`H17_LAT`, `H17_ITA`, `dEmp`) of the raw and the unglued corpus."
+null = "`emp_B` as the empirical reference of the `HEAD17` breaker; the clean and the 25 % glued plant."
+control = "`PLANT_GLUED_H17` (100.0 % RT): 1-letter Latin over `HEAD17` buckets of B with 25 % glued neighbouring pairs (`4 155` glues → `Hapax 2.8 → 77.1 %`, types `254 → 3 483`); the unglueing recovers `3 069` splits (`73.9 %`) and unmasks the breaker (`H17_LAT: 3.947 (+0.276) → 3.549 (+0.030)`)."
+script = "data/results/2026-12-26_lab_m118_viterbi_unglue_hapax_unmask/machine.py"
+verdict = "no"
+result = "Blind Bayesian unglueing of hapaxes and long words (`580/491` splits) unmasks no hidden cipher in Currier B: `STEP4` stays `0/18` (`ZL`) / `0/15` (`IT`), `ParaF5_rare` falls (`+0.37 / +0.01p`) and the `HEAD17` breaker does not move (`+0.71 / +0.70` above `emp_B`), while the 25 % glued Latin is unglued from `73.9 %` and immediately unmasked."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m118_viterbi_unglue_hapax_unmask/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m118_viterbi_unglue_hapax_unmask), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

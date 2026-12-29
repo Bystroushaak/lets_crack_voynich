@@ -1,22 +1,22 @@
 # M132 (Task 44) — Three ends of writing (`END`, `<->`, `PARA_END`): physical width of glyphs vs. filler (A + B, `H1–H5`, `ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m132_stop_words_filler_vs_data"
-rodina = "astrolab_lab"
-co = "Whether the plain physical width of glyphs on the parchment explains the drop of cores and of the `e` run before the right margin, a drawing and the end of a paragraph, and whether coreless words at obstacles are alignment filler inserted into the cipher stream."
-otazka = "(1) Does the plain physical width of glyphs on the parchment explain the drop of cores (gallows `k/t/p/f` + benches `ch/sh`) and of the `e` run before the right margin (`END`), a drawing (`<->`) and the end of a paragraph (`PARA_END`)? (2) Are coreless words at obstacles alignment filler inserted into the cipher stream?"
-mira = "Drop of cores, `has_e%` and `q-` at `END`, `<->`, `PARA_END` against `MID`, stratified by `raw`, `eva_len`, physical width `STD_WIDTH` and the extreme model `WIDE_CORE` (`ch/sh=3.2`, gallows `2.4`); `Gap_M_MI`, `Brk_EP_MI`, `Seq_M_MI` and `K3/STEP4` for the filler test."
-nula = "`MID` stratified by width; within-folio permutation of the cross-border `Gap_M_MI`, `Brk_EP_MI`, `Seq_M_MI`."
-kontrola = "100 % RT `PLANT_FILLER_35` (Latin + 35 % coreless filler at `END`/`<->`, `assert dec == encoded_pt`): at `DROP_CORELESS_STOP` it bridges the gaps (`Gap_M_MI +441.9 mbit, z=+59.3, 0/100`, `STEP4 16/118`)."
-skript = "data/results/2026-12-26_lab_m132_stop_words_filler_vs_data/machine.py"
-verdikt = "partly"
-vysledek = "Physical glyph width explains the drop of cores before a drawing `<->` (`raw -7.5/-8.1` → `wide_core -0.2/-0.5` in B) but not at the right margin `END` (`B 54.2% z=-17.0/-16.4` even under `wide_core`) nor at the paragraph end `PARA_END`, and it explains the `e` drop nowhere; dropping coreless or all words at `END`/`<->` unmasks nothing in B or A."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m132_stop_words_filler_vs_data/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m132_stop_words_filler_vs_data"
+family = "astrolab_lab"
+what = "Whether the plain physical width of glyphs on the parchment explains the drop of cores and of the `e` run before the right margin, a drawing and the end of a paragraph, and whether coreless words at obstacles are alignment filler inserted into the cipher stream."
+question = "(1) Does the plain physical width of glyphs on the parchment explain the drop of cores (gallows `k/t/p/f` + benches `ch/sh`) and of the `e` run before the right margin (`END`), a drawing (`<->`) and the end of a paragraph (`PARA_END`)? (2) Are coreless words at obstacles alignment filler inserted into the cipher stream?"
+measure = "Drop of cores, `has_e%` and `q-` at `END`, `<->`, `PARA_END` against `MID`, stratified by `raw`, `eva_len`, physical width `STD_WIDTH` and the extreme model `WIDE_CORE` (`ch/sh=3.2`, gallows `2.4`); `Gap_M_MI`, `Brk_EP_MI`, `Seq_M_MI` and `K3/STEP4` for the filler test."
+null = "`MID` stratified by width; within-folio permutation of the cross-border `Gap_M_MI`, `Brk_EP_MI`, `Seq_M_MI`."
+control = "100 % RT `PLANT_FILLER_35` (Latin + 35 % coreless filler at `END`/`<->`, `assert dec == encoded_pt`): at `DROP_CORELESS_STOP` it bridges the gaps (`Gap_M_MI +441.9 mbit, z=+59.3, 0/100`, `STEP4 16/118`)."
+script = "data/results/2026-12-26_lab_m132_stop_words_filler_vs_data/machine.py"
+verdict = "partly"
+result = "Physical glyph width explains the drop of cores before a drawing `<->` (`raw -7.5/-8.1` → `wide_core -0.2/-0.5` in B) but not at the right margin `END` (`B 54.2% z=-17.0/-16.4` even under `wide_core`) nor at the paragraph end `PARA_END`, and it explains the `e` drop nowhere; dropping coreless or all words at `END`/`<->` unmasks nothing in B or A."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m132_stop_words_filler_vs_data/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m132_stop_words_filler_vs_data), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-25_lab_m80_two_layer_clock_cipher`.

@@ -1,25 +1,25 @@
 # 2026-10-08 f57v_seam_figure
 
 ```toml
-jmeno = "f57v_seam_figure"
-datum = 2026-10-08
+name = "f57v_seam_figure"
+date = 2026-10-08
 datum_zdroj = "git: commit fa8bad21, which added the oldest file"
-rodina = ""
-co = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8."
-otazka = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8 Oct 2026: \"then make it as an illustration, just show it graphically on that wheel on examples\")"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/f57v_seam_figure.py"
-skripty = ["scripts/archive/f57v_seam_figure.py"]
+family = ""
+what = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8."
+question = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8 Oct 2026: \"then make it as an illustration, just show it graphically on that wheel on examples\")"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/f57v_seam_figure.py"
+scripts = ["scripts/archive/f57v_seam_figure.py"]
 commit = "fa8bad21"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_seam_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_seam_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter "Playing with letters" of remotefox_analyza_spojeni_dokumentu.md, section "Is the wheel a table of the seam?"; RemoteFox, 8.

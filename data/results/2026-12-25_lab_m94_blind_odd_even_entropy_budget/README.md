@@ -1,22 +1,22 @@
 # M94: Exact blind information budget `H(B_EVEN | L_k)` across 9 physical layers (`ZL` + `IT`, 100 % coverage) + a quantitatively calibrated `M94MinimalQuantWheel`
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m94_blind_odd_even_entropy_budget"
-rodina = "astrolab_lab"
-co = "Exact blind information budget of Currier B (odd leaves train, blind even holdout) across 9 physical layers, and a quantitative correction of the machine of M91."
-otazka = "How many bits per word of the blind even leaves does each physical layer (PME slots, seam, margins and clock, bifolio cache, lag-2 echo) explain, and what is left?"
-mira = "`H(EVEN | L_k)` in bits per word over 100.0 % of tokens (`ZL`, `IT`, `M94`, plant), layer by layer `L0a..L8`; local walls of the corrected machine `M94MinimalQuantWheel`."
-nula = "Strict normalization of the budget (`sum P(w) <= 1` over `Sigma*` through the char 3-gram backoff), checked on a known theoretical entropy."
-kontrola = "`PLANT_MARKOV_B` with a known exact entropy `H_true = 4.225 b/w`, 100 % RT: the budget never falls below `H_true`; gate of 100 % RT for `M94MinimalQuantWheel`."
-skript = "data/results/2026-12-25_lab_m94_blind_odd_even_entropy_budget/machine.py"
-verdikt = "partly"
-vysledek = "Within-word structure (`L1→L3`: `-1.50 b/w`) dominates all between-word effects together (`L4 + L6 + L7 + L8 ≈ -0.25 b/w`, ~2.2 % of the total entropy); `L5_WORD_BIGRAM` is worse than the 1-step PME seam `L4` on Currier B (`+0.122 / +0.141 b/w`); a residual of `8.89 b/w` (`ZL`) / `9.00 b/w` (`IT`) on known words."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m94_blind_odd_even_entropy_budget/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m94_blind_odd_even_entropy_budget"
+family = "astrolab_lab"
+what = "Exact blind information budget of Currier B (odd leaves train, blind even holdout) across 9 physical layers, and a quantitative correction of the machine of M91."
+question = "How many bits per word of the blind even leaves does each physical layer (PME slots, seam, margins and clock, bifolio cache, lag-2 echo) explain, and what is left?"
+measure = "`H(EVEN | L_k)` in bits per word over 100.0 % of tokens (`ZL`, `IT`, `M94`, plant), layer by layer `L0a..L8`; local walls of the corrected machine `M94MinimalQuantWheel`."
+null = "Strict normalization of the budget (`sum P(w) <= 1` over `Sigma*` through the char 3-gram backoff), checked on a known theoretical entropy."
+control = "`PLANT_MARKOV_B` with a known exact entropy `H_true = 4.225 b/w`, 100 % RT: the budget never falls below `H_true`; gate of 100 % RT for `M94MinimalQuantWheel`."
+script = "data/results/2026-12-25_lab_m94_blind_odd_even_entropy_budget/machine.py"
+verdict = "partly"
+result = "Within-word structure (`L1→L3`: `-1.50 b/w`) dominates all between-word effects together (`L4 + L6 + L7 + L8 ≈ -0.25 b/w`, ~2.2 % of the total entropy); `L5_WORD_BIGRAM` is worse than the 1-step PME seam `L4` on Currier B (`+0.122 / +0.141 b/w`); a residual of `8.89 b/w` (`ZL`) / `9.00 b/w` (`IT`) on known words."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m94_blind_odd_even_entropy_budget/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m94_blind_odd_even_entropy_budget), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-24_lab_m59_unified_codex_pme_closure`, `2026-12-24_lab_m77_enigma_depth_3_4_rings`, `2026-12-25_lab_m79_w0_downward_wheel`, `2026-12-25_lab_m80_two_layer_clock_cipher`, `2026-12-25_lab_m84_kt_cross_line_dissection`, `2026-12-25_lab_m85_unwritten_fsm_wheel`, `2026-12-25_lab_m87_five_hands_live_traces`, `2026-12-25_lab_m89_f57v_four_beaks_moves`, `2026-12-25_lab_m92_pe_harmony_and_five_hands`.

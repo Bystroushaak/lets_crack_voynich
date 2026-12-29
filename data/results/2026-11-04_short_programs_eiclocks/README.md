@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_eiclocks
 
 ```toml
-jmeno = "short_programs_eiclocks"
-datum = 2026-11-04
-co = "The e/i step by the reading hour (letter of the word, word, line with period 2 to 4, quadrant of the path; variants `opposite`, `i±1`, `e±1`) plugged into the short-program cracker as a VM2 register; practical test, margin of the truth, cost; wave 3 over f58r as job files with its own registration and floor."
-otazka = "Does the cracker find a planted program with an e/i step by the hour readable on the screen among the families of the wave, without worsening the programs without a step, and how much does wave 3 over f58r cost?"
-mira = "Readable = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py, unchanged). Margin = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
-nula = "Margin: pieces dealt among the words by the same reader. The wave itself: the nulls of scoring.py (dealt, words, atoms), the same program, the same code."
-kontrola = "This is a check of the tool: 18 plants of ei_clock_practical.py (12 with a clock, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; the screen of wave 1 (before) and with the clock spaces (after) from the same run. It says nothing about the manuscript."
-skript = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
+name = "short_programs_eiclocks"
+date = 2026-11-04
+what = "The e/i step by the reading hour (letter of the word, word, line with period 2 to 4, quadrant of the path; variants `opposite`, `i±1`, `e±1`) plugged into the short-program cracker as a VM2 register; practical test, margin of the truth, cost; wave 3 over f58r as job files with its own registration and floor."
+question = "Does the cracker find a planted program with an e/i step by the hour readable on the screen among the families of the wave, without worsening the programs without a step, and how much does wave 3 over f58r cost?"
+measure = "Readable = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py, unchanged). Margin = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
+null = "Margin: pieces dealt among the words by the same reader. The wave itself: the nulls of scoring.py (dealt, words, atoms), the same program, the same code."
+control = "This is a check of the tool: 18 plants of ei_clock_practical.py (12 with a clock, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; the screen of wave 1 (before) and with the clock spaces (after) from the same run. It says nothing about the manuscript."
+script = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
 commit = "8b6f12ab"
-verdikt = "holds; the subset word and line with period 2 finished, on f58r nothing readable (weak, I279, 2026-11-05_short_programs_w3ei/)"
-vysledek = "With the clocks the planted program is readable in 1st place in 11 of 12, without them in 1 of 12; the twelfth (`opposite` by letter) is on the edge of the text: the true key reads exactly 0.702, the found one 0.696. Plants without a step before and after the same (5 of 6 in 1st place, the sixth unreadable even with the given program). Margin: with the clock the found key is readable in 5 of 6 (margin V −17.8 to +5.9), the reader without a step 0 of 6. Wave 3: 145 families, 902,894 programs, 7,315 jobs, ~7,315 core-hours in all; subsets from 349 core-hours; prepared, not enqueued."
-fakta = ["I271"]
-soubory = ["practical_run.txt", "practical_rows.jsonl", "practical_plain_run.txt", "practical_plain_rows.jsonl", "practical_summary.txt", "reserve_eiclock_run.txt", "wave_cost_run.txt", "cost_run.txt", "trial/w3eifix_word2_ip1_0000.log", "trial/w3eistep_quarter_opp_0000.log", "trial/floor_trial_job.log", "trial/floor_trial_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 4 Nov 2026)"
+verdict = "holds; the subset word and line with period 2 finished, on f58r nothing readable (weak, I279, 2026-11-05_short_programs_w3ei/)"
+result = "With the clocks the planted program is readable in 1st place in 11 of 12, without them in 1 of 12; the twelfth (`opposite` by letter) is on the edge of the text: the true key reads exactly 0.702, the found one 0.696. Plants without a step before and after the same (5 of 6 in 1st place, the sixth unreadable even with the given program). Margin: with the clock the found key is readable in 5 of 6 (margin V −17.8 to +5.9), the reader without a step 0 of 6. Wave 3: 145 families, 902,894 programs, 7,315 jobs, ~7,315 core-hours in all; subsets from 349 core-hours; prepared, not enqueued."
+facts = ["I271"]
+files = ["practical_run.txt", "practical_rows.jsonl", "practical_plain_run.txt", "practical_plain_rows.jsonl", "practical_summary.txt", "reserve_eiclock_run.txt", "wave_cost_run.txt", "cost_run.txt", "trial/w3eifix_word2_ip1_0000.log", "trial/w3eistep_quarter_opp_0000.log", "trial/floor_trial_job.log", "trial/floor_trial_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 4 Nov 2026)"
 ```
 
 **What was done.** In wave 2 the e/i step had only the hour of the paragraph: the state was chosen at the start of the paragraph as a setting, so a program with a step was a book with settings twice and the straightener lost in the doubled space of tables (877 of 4,392 programs worse than without the step, I269). Here the state is a **VM2 reading register next to the setting**, not a free choice: the setting of the paragraph stays one and the state is shifted by the hour (`ei_step.ClockProgram`, name `<program>~<variant>@<hour>:<pattern>`, pattern 1 = varied, 0 = copied).

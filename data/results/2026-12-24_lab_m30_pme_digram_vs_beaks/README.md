@@ -1,22 +1,22 @@
 # M30: 3×3 cross-space flow `P|M|E` - reversible digram and 3-beak machines on Latin (`folded17`) vs Currier B
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m30_pme_digram_vs_beaks"
-rodina = "astrolab_lab"
-co = "Three strictly reversible machines writing Latin (`folded17`) as P|M|E words, a 2-character digram forward, a 2-character digram reversed and a 3-beak 4x17 machine, compared with Currier B."
-otazka = "Can a fixed mapping of consecutive Latin characters into the (M, E) of neighbouring words reproduce the 3x3 cross-space transfer of Currier B?"
-mira = "Blind ODD -> EVEN gain and 100x within-folio shuffle excess of the 3x3 transfers between P, M and E of neighbouring words in mbit per word, plus TTR1k as the openness of the vocabulary."
-nula = "100x within-folio shuffle excess of mutual information, and the blind ODD -> EVEN gain."
-kontrola = "The three machines are checked by 100 % round-trip (`assert read(write(x)) == x`); RESULT.md states no other control."
-skript = "data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/machine.py"
-verdikt = "no"
-vysledek = "Every planted machine leaves +340 to +465 mbit of bigram transfer against +14 to +21 mbit in Currier B (blind M->M -40 / -46 mbit) and TTR1k 0.041 / 0.246 against 0.50."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m30_pme_digram_vs_beaks"
+family = "astrolab_lab"
+what = "Three strictly reversible machines writing Latin (`folded17`) as P|M|E words, a 2-character digram forward, a 2-character digram reversed and a 3-beak 4x17 machine, compared with Currier B."
+question = "Can a fixed mapping of consecutive Latin characters into the (M, E) of neighbouring words reproduce the 3x3 cross-space transfer of Currier B?"
+measure = "Blind ODD -> EVEN gain and 100x within-folio shuffle excess of the 3x3 transfers between P, M and E of neighbouring words in mbit per word, plus TTR1k as the openness of the vocabulary."
+null = "100x within-folio shuffle excess of mutual information, and the blind ODD -> EVEN gain."
+control = "The three machines are checked by 100 % round-trip (`assert read(write(x)) == x`); RESULT.md states no other control."
+script = "data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/machine.py"
+verdict = "no"
+result = "Every planted machine leaves +340 to +465 mbit of bigram transfer against +14 to +21 mbit in Currier B (blind M->M -40 / -46 mbit) and TTR1k 0.041 / 0.246 against 0.50."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/machine.py"]
+files = ["data/results/2026-12-24_lab_m30_pme_digram_vs_beaks/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m30_pme_digram_vs_beaks, lab code M30), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

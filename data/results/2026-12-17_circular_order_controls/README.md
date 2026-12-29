@@ -1,18 +1,18 @@
 # Adjacent-pair controls for f57v and f68v1
 
 ```toml
-datum = 2026-12-17
-jmeno = "circular_order_controls"
-rodina = ""
-co = "External exact control for the repeated row on f57v, with a circular recut fixture on f68v1."
-otazka = "Does the f57v long-distance repetition exceed other circular orders preserving the same adjacent signs?"
-mira = "Exact rotation-distinct order counts and circular sign matches at lag 17 and at the best lag."
-nula = "Enumerate orders that retain all directed adjacent pairs, including the closing pair, separately for each reading."
-kontrola = "Two ZL branches, the measured wheel transcription, and a nine-field recut that leaves both f68v1 rings unchanged."
-skript = "data/results/2026-12-17_circular_order_controls/check.py"
-verdikt = "exploratory"
-vysledek = "In the measured wheel reading two orders are admissible, and the alternative repeats more strongly at lag 34."
-fakta = []
+date = 2026-12-17
+name = "circular_order_controls"
+family = ""
+what = "External exact control for the repeated row on f57v, with a circular recut fixture on f68v1."
+question = "Does the f57v long-distance repetition exceed other circular orders preserving the same adjacent signs?"
+measure = "Exact rotation-distinct order counts and circular sign matches at lag 17 and at the best lag."
+null = "Enumerate orders that retain all directed adjacent pairs, including the closing pair, separately for each reading."
+control = "Two ZL branches, the measured wheel transcription, and a nine-field recut that leaves both f68v1 rings unchanged."
+script = "data/results/2026-12-17_circular_order_controls/check.py"
+verdict = "exploratory"
+result = "In the measured wheel reading two orders are admissible, and the alternative repeats more strongly at lag 34."
+facts = []
 ```
 
 ArcticWinter. Replayed against upstream `cf679ffffdd58a41d9610ca4718d95f07b479120`. This tests the **written order** in each transcription, not an enciphering mechanism. No reading, scan annotation, or geometry changes.

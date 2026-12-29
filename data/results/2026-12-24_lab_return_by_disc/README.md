@@ -1,22 +1,22 @@
 # Return of the core: another touch on the same disc, or a window of two words? Neither; and "A B A'" is written by the seam itself
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_return_by_disc"
-rodina = "astrolab_lab"
-co = "Three machines (Discs, Window, Skip) that can write the return of the core every other word, differing in what stands between the words, each run both ways with write(read(line)) == line on 1964/1964 (ZL) and 1943/1943 (IT) lines."
-otazka = "Is the return of the core every other word another touch on the same disc (one disc per kind of word) or a window of two words, or is it written by the chain of words alone?"
-mira = "Share of 'same core, different ending' (M45 cut) among pairs of inner words of the same kind, by distance and by number of words of the same kind between, on paragraph bodies, in points over the deal."
-nula = "A deal inside the paragraph among the inner places of the same kind."
-kontrola = "16 chains of words with no memory past one word (z against the chains) and plants of every machine at 4 % of words: the plants light up (z +3.2 to +5.5), so the control passed; kinds are an axis (one kind, bench, gallows, four classes)."
-skript = "data/results/2026-12-24_lab_return_by_disc/machine.py"
-verdikt = "no"
-vysledek = "The disc that holds the core for the next word of its kind is not above the chain on any axis of kinds (z +0.1 / 0.0 in the 'next word of its kind' cell); the Skip machine sits in B inside a line (z +3.2 / +3.3, about 2 % of words) but did not show on two unseen sets of pairs (across the line break, Currier A)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_return_by_disc/machine.py"]
-soubory = ["data/results/2026-12-24_lab_return_by_disc/run.txt", "data/results/2026-12-24_lab_return_by_disc/run_a.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_return_by_disc"
+family = "astrolab_lab"
+what = "Three machines (Discs, Window, Skip) that can write the return of the core every other word, differing in what stands between the words, each run both ways with write(read(line)) == line on 1964/1964 (ZL) and 1943/1943 (IT) lines."
+question = "Is the return of the core every other word another touch on the same disc (one disc per kind of word) or a window of two words, or is it written by the chain of words alone?"
+measure = "Share of 'same core, different ending' (M45 cut) among pairs of inner words of the same kind, by distance and by number of words of the same kind between, on paragraph bodies, in points over the deal."
+null = "A deal inside the paragraph among the inner places of the same kind."
+control = "16 chains of words with no memory past one word (z against the chains) and plants of every machine at 4 % of words: the plants light up (z +3.2 to +5.5), so the control passed; kinds are an axis (one kind, bench, gallows, four classes)."
+script = "data/results/2026-12-24_lab_return_by_disc/machine.py"
+verdict = "no"
+result = "The disc that holds the core for the next word of its kind is not above the chain on any axis of kinds (z +0.1 / 0.0 in the 'next word of its kind' cell); the Skip machine sits in B inside a line (z +3.2 / +3.3, about 2 % of words) but did not show on two unseen sets of pairs (across the line break, Currier A)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_return_by_disc/machine.py"]
+files = ["data/results/2026-12-24_lab_return_by_disc/run.txt", "data/results/2026-12-24_lab_return_by_disc/run_a.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_return_by_disc), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

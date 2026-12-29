@@ -1,22 +1,22 @@
 # M143: Literal `f57v` with slicing and small coupled 4-ring wheels (`R3`/`R4` memory, no book)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m143_literal_f57v_slicing_2pin"
-rodina = "astrolab_lab"
-co = "A forensic test of the literal f57v with slicing of 1-4 signs (300x rotation + 50x shuffled ring) and small coupled 4-ring wheels (41-347 items, no book, 2-step memory R3/R4, 100 % RT)."
-otazka = "Does the literal f57v with 2-piece slicing write Currier B at any fixed mutual rotation of R1/R3/R4, and can a small coupled wheel without a book produce the openness of B?"
-mira = "Angular fit (±15° and ±22.5°, 8 pairs R1/R3/R4) as z and p out of 300 against rotation; small wheels against the 11 walls of B (b/w, inMI, asym, Hpx%, TTR, s1, MI68, STEP4, EVEN with OOV)."
-nula = "300x rotation and 50x shuffled ring; REAL_B_ZL / IT as the reference row."
-kontrola = "100 % RT assert on all 6 wheels (51 s run, ZL + IT + 67 clean lines)."
-skript = "data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/machine.py"
-verdikt = "no"
-vysledek = "The literal f57v with 2-piece slicing fails in the rest position and at any fixed mutual rotation of R1/R3/R4 (8/8 failed, z = -1.33..+1.07, p = 38-279/300; the whole wheel has a single q-word, R1:39 qokar, against ~19 % of words with q- in B; union coverage 57.7 % of tokens of B); small coupled wheels (41-347 items) keep the seam and STEP4 = 0 but collapse TTR (0.09-0.31 vs 0.50), Hapax% (9-12 % vs 68 %), OOV (0.2-0.7 % vs 17.6 %) and EVEN (6.0-8.2 vs 11.24)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m143_literal_f57v_slicing_2pin"
+family = "astrolab_lab"
+what = "A forensic test of the literal f57v with slicing of 1-4 signs (300x rotation + 50x shuffled ring) and small coupled 4-ring wheels (41-347 items, no book, 2-step memory R3/R4, 100 % RT)."
+question = "Does the literal f57v with 2-piece slicing write Currier B at any fixed mutual rotation of R1/R3/R4, and can a small coupled wheel without a book produce the openness of B?"
+measure = "Angular fit (±15° and ±22.5°, 8 pairs R1/R3/R4) as z and p out of 300 against rotation; small wheels against the 11 walls of B (b/w, inMI, asym, Hpx%, TTR, s1, MI68, STEP4, EVEN with OOV)."
+null = "300x rotation and 50x shuffled ring; REAL_B_ZL / IT as the reference row."
+control = "100 % RT assert on all 6 wheels (51 s run, ZL + IT + 67 clean lines)."
+script = "data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/machine.py"
+verdict = "no"
+result = "The literal f57v with 2-piece slicing fails in the rest position and at any fixed mutual rotation of R1/R3/R4 (8/8 failed, z = -1.33..+1.07, p = 38-279/300; the whole wheel has a single q-word, R1:39 qokar, against ~19 % of words with q- in B; union coverage 57.7 % of tokens of B); small coupled wheels (41-347 items) keep the seam and STEP4 = 0 but collapse TTR (0.09-0.31 vs 0.50), Hapax% (9-12 % vs 68 %), OOV (0.2-0.7 % vs 17.6 %) and EVEN (6.0-8.2 vs 11.24)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/machine.py"]
+files = ["data/results/2026-12-27_lab_m143_literal_f57v_slicing_2pin/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m143_literal_f57v_slicing_2pin), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`.

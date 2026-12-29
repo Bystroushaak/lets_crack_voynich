@@ -1,26 +1,26 @@
 # Three-Disc Page-Turn + Line-Turn Reading on `box.wheel.thread` (`1|2|34`, `1|23|4`, `12|3|4`) (`disky_radek_stranka`) (I634)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_three_disc_page_line"
-rodina = "thread_wheel"
-co = "One operationalization of disky_radek_stranka directly on box.wheel.thread (TWO_TURN_GROUPINGS = 1|2|34, 1|23|4, 12|3|4; PROTOTYPE_CUTS = {whole, left, right}, CLEAN, 5-deg 72x72 grid = 5,184 cells): all 9 physical (page_pair, line_disc) assignments where two discs stay fixed relative to each other across an entire folio (d_page) while the third disc turns freely per line (d_line(l)), tested out-of-sample (split A even lines -> split B_diff odd lines excluding split-A word types) on Currier B (ZL_B, IT_B)"
-otazka = "Under any of the 9 physical three-disc (page_pair, line_disc) assignments on box.wheel.thread, does a folio-wide fixed relative turn d_page fitted on even lines carry out-of-sample onto odd lines (excluding repeated word types) above 100x PAGE_SHUF_SYM, 100x CORPUS_LINE_SHUF, and 100x ARC_SHIFT_2D?"
-mira = "Pre-registered H_three_disc_page_line: any evaluable configuration among the 9 assignments simultaneously >= 98/100 against all 3 nulls (PAGE_SHUF_SYM, CORPUS_LINE_SHUF, ARC_SHIFT_2D) on page_carry_diff in both ZL_B and IT_B, while retaining positive carry above PAGE_SHUF_SYM on the strict out-of-sample line_split_carry_diff diagnostic"
-nula = "100x PAGE_SHUF_SYM (permuting d_page*(q) across folios with symmetric B(p) \\ A(q) exclusion), 100x CORPUS_LINE_SHUF (permuting intact whole lines across folios preserving line lengths and per-line d_line), and 100x ARC_SHIFT_2D (independent 2D toroidal shifts per word type)"
-kontrola = "9 matched calibrated PLANT_3DISC controls (85% real ZL_B strictly 2D-informative words at random folio d_page + random line d_line / 15% OOV on the exact ZL_B folio/line/word skeleton): all 9/9 controls pass 100/100 on all 3 primary nulls (page_carry_diff 99.55-99.93% vs 67.89-91.72% nulls) and 100/100 on line_split_carry_diff (58.92-73.69% vs 39.39-53.59%)"
-skript = "data/results/2026-12-21_thread_three_disc_page_line/thread_three_disc_page_line.py"
-verdikt = "no"
-vysledek = "Refutes this operationalization of disky_radek_stranka (one-thread reading on box.wheel.thread with two discs fixed across a folio and the third turning freely per line — the line turn is free per line; a key taken from the sign at the line is not tested, nor any non-thread procedure) across all 9/9 evaluable three-disc assignments: all 9/9 matched PLANT_3DISC controls pass 100/100 on every null and diagnostic, whereas 0/9 real Currier B assignments pass H_three_disc_page_line. Zero of 9 pass CORPUS_LINE_SHUF in either transcription (max 68/100 ZL_B on 1|23|4 D0, 95/100 IT_B on 12|3|4 D1), and all 18/18 real rows sit below PAGE_SHUF_SYM on the strict out-of-sample line_split_carry_diff diagnostic (0-19/100, 21.12-27.25% vs 22.86-29.02%). Also does not test 4-disc 1|2|3|4 reading, two-position thread words, or Currier A."
-fakta = ["I634"]
-skripty = ["data/results/2026-12-21_thread_three_disc_page_line/thread_three_disc_page_line.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_three_disc_page_line"
+family = "thread_wheel"
+what = "One operationalization of disky_radek_stranka directly on box.wheel.thread (TWO_TURN_GROUPINGS = 1|2|34, 1|23|4, 12|3|4; PROTOTYPE_CUTS = {whole, left, right}, CLEAN, 5-deg 72x72 grid = 5,184 cells): all 9 physical (page_pair, line_disc) assignments where two discs stay fixed relative to each other across an entire folio (d_page) while the third disc turns freely per line (d_line(l)), tested out-of-sample (split A even lines -> split B_diff odd lines excluding split-A word types) on Currier B (ZL_B, IT_B)"
+question = "Under any of the 9 physical three-disc (page_pair, line_disc) assignments on box.wheel.thread, does a folio-wide fixed relative turn d_page fitted on even lines carry out-of-sample onto odd lines (excluding repeated word types) above 100x PAGE_SHUF_SYM, 100x CORPUS_LINE_SHUF, and 100x ARC_SHIFT_2D?"
+measure = "Pre-registered H_three_disc_page_line: any evaluable configuration among the 9 assignments simultaneously >= 98/100 against all 3 nulls (PAGE_SHUF_SYM, CORPUS_LINE_SHUF, ARC_SHIFT_2D) on page_carry_diff in both ZL_B and IT_B, while retaining positive carry above PAGE_SHUF_SYM on the strict out-of-sample line_split_carry_diff diagnostic"
+null = "100x PAGE_SHUF_SYM (permuting d_page*(q) across folios with symmetric B(p) \\ A(q) exclusion), 100x CORPUS_LINE_SHUF (permuting intact whole lines across folios preserving line lengths and per-line d_line), and 100x ARC_SHIFT_2D (independent 2D toroidal shifts per word type)"
+control = "9 matched calibrated PLANT_3DISC controls (85% real ZL_B strictly 2D-informative words at random folio d_page + random line d_line / 15% OOV on the exact ZL_B folio/line/word skeleton): all 9/9 controls pass 100/100 on all 3 primary nulls (page_carry_diff 99.55-99.93% vs 67.89-91.72% nulls) and 100/100 on line_split_carry_diff (58.92-73.69% vs 39.39-53.59%)"
+script = "data/results/2026-12-21_thread_three_disc_page_line/thread_three_disc_page_line.py"
+verdict = "no"
+result = "Refutes this operationalization of disky_radek_stranka (one-thread reading on box.wheel.thread with two discs fixed across a folio and the third turning freely per line — the line turn is free per line; a key taken from the sign at the line is not tested, nor any non-thread procedure) across all 9/9 evaluable three-disc assignments: all 9/9 matched PLANT_3DISC controls pass 100/100 on every null and diagnostic, whereas 0/9 real Currier B assignments pass H_three_disc_page_line. Zero of 9 pass CORPUS_LINE_SHUF in either transcription (max 68/100 ZL_B on 1|23|4 D0, 95/100 IT_B on 12|3|4 D1), and all 18/18 real rows sit below PAGE_SHUF_SYM on the strict out-of-sample line_split_carry_diff diagnostic (0-19/100, 21.12-27.25% vs 22.86-29.02%). Also does not test 4-disc 1|2|3|4 reading, two-position thread words, or Currier A."
+facts = ["I634"]
+scripts = ["data/results/2026-12-21_thread_three_disc_page_line/thread_three_disc_page_line.py"]
+files = [
   "data/results/2026-12-21_thread_three_disc_page_line/plan.md",
   "data/results/2026-12-21_thread_three_disc_page_line/three_disc_profiles.tsv",
   "data/results/2026-12-21_thread_three_disc_page_line/three_disc_carry.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`TWO_TURN_GROUPINGS = ("1|2|34", "1|23|4", "12|3|4")`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`, `ALL_RINGS`, `Composition.region`, `Region.holds`), `box.wheel.envelope`, and `box.wheel.arcs`. Pre-registration: [plan.md](plan.md) (committed before code at `dfc513b6`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).

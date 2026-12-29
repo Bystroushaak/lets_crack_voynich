@@ -1,21 +1,21 @@
 # 2026-12-16 transcription_check
 
 ```toml
-jmeno = "transcription_check"
-datum = 2026-12-16
-co = "The load-bearing results on a second transcription (Takahashi's IT), the pair -y then qo- against the spaces and the lines kept, and the same properties in a known cipher (Naibbe) and in a Markov chain over the manuscript's words; prompted by alxbouchard/voynich-research (studies 108 and 159, every measure on ZL and IT)"
-otazka = "Do I394, I395, I396 / I534, I412, I441 and I448 hold on IT? Is -y then qo- made by uncertain spaces, glued words or the choice of lines? Which of these properties does a cipher without a wheel (Naibbe) or a text without a message (word Markov chain) also have?"
-mira = "the original probes' own functions imported, not written again (meze_line_centre.describe_held, meze_paragraph_unit.border_difference, misto_space_above, edit_capacity.measure); pairs inside lines above the product of shares; the same word next to itself"
-nula = "those of the original probes, by their code and seeds; for the properties themselves Naibbe and the Markov chain poured into the lines of ZL"
-kontrola = "ZL gives the registered numbers again: I394 gallows z +17.5 (registered +18.7, another draw order), erun +15.1 (+15.7); I395 +0.0385 z +15.1 and +0.0004; I534 0.378 / 0.187; I412 hand 2 1.911 / 1.846 / 1.812 z -3.45, hand 3 2.001 / 1.931 / 1.886 z -1.96 (exactly); I441 1.59 / 1.68 / 1.78; I448 0.0103 / 0.0078"
-skript = "workbench/b0/2026-12-16_prepis/transcription_check.py, it_edit_capacity.py, q_seam_spaces.py, naibbe_facts.py; reading \"it\" in box.sources (corpus.py build it)"
+name = "transcription_check"
+date = 2026-12-16
+what = "The load-bearing results on a second transcription (Takahashi's IT), the pair -y then qo- against the spaces and the lines kept, and the same properties in a known cipher (Naibbe) and in a Markov chain over the manuscript's words; prompted by alxbouchard/voynich-research (studies 108 and 159, every measure on ZL and IT)"
+question = "Do I394, I395, I396 / I534, I412, I441 and I448 hold on IT? Is -y then qo- made by uncertain spaces, glued words or the choice of lines? Which of these properties does a cipher without a wheel (Naibbe) or a text without a message (word Markov chain) also have?"
+measure = "the original probes' own functions imported, not written again (meze_line_centre.describe_held, meze_paragraph_unit.border_difference, misto_space_above, edit_capacity.measure); pairs inside lines above the product of shares; the same word next to itself"
+null = "those of the original probes, by their code and seeds; for the properties themselves Naibbe and the Markov chain poured into the lines of ZL"
+control = "ZL gives the registered numbers again: I394 gallows z +17.5 (registered +18.7, another draw order), erun +15.1 (+15.7); I395 +0.0385 z +15.1 and +0.0004; I534 0.378 / 0.187; I412 hand 2 1.911 / 1.846 / 1.812 z -3.45, hand 3 2.001 / 1.931 / 1.886 z -1.96 (exactly); I441 1.59 / 1.68 / 1.78; I448 0.0103 / 0.0078"
+script = "workbench/b0/2026-12-16_prepis/transcription_check.py, it_edit_capacity.py, q_seam_spaces.py, naibbe_facts.py; reading \"it\" in box.sources (corpus.py build it)"
 commit = "see git log"
-verdikt = "all six hold on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe has none of I394, I395, I441, I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395"
-vysledek = "IT: I394 gallows z +18.8, erun +14.9; I395 +0.0395 z +15.8, without the first line +0.0078 z +1.9; I534 free 0.374 under 0.187 z +6.0, B z +6.3, words of the page 0.126 / 0.158; I412 0.41 / 0.43 letters (hand 2 1.934 / 1.867, hand 3 2.049 / 1.967); I441 1.56 / 1.67 / 1.76; I448 0.0105 / 0.0080. -y qo- after a certain space 1.56 / 1.62 / 1.69, after an uncertain space 2 to 16 pairs, lines read alike 1.64 / 1.62 / 1.73, without ? 1.62 / 1.70 / 1.77, glued yqo 0 to 7. Naibbe: I394 gallows z -1.5, erun -2.7; I395 -0.0056; -y qo- 0.95x; same neighbour 0.0015. Markov: I394 gallows z +10.6 held +0.039 (ZL +0.071), erun +11.6 held +0.058 (+0.081); I395 -0.0011; -y qo- 1.76x; same neighbour 0.0089"
-fakta = ["I535", "I536", "I537"]
-soubory = ["transcription_check_run.txt", "edit_capacity_run.txt", "q_seam_spaces_run.txt", "naibbe_facts_run.txt"]
-data_v_gitu = true
-vyplneno = "agent, 16 Dec 2026"
+verdict = "all six hold on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe has none of I394, I395, I441, I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395"
+result = "IT: I394 gallows z +18.8, erun +14.9; I395 +0.0395 z +15.8, without the first line +0.0078 z +1.9; I534 free 0.374 under 0.187 z +6.0, B z +6.3, words of the page 0.126 / 0.158; I412 0.41 / 0.43 letters (hand 2 1.934 / 1.867, hand 3 2.049 / 1.967); I441 1.56 / 1.67 / 1.76; I448 0.0105 / 0.0080. -y qo- after a certain space 1.56 / 1.62 / 1.69, after an uncertain space 2 to 16 pairs, lines read alike 1.64 / 1.62 / 1.73, without ? 1.62 / 1.70 / 1.77, glued yqo 0 to 7. Naibbe: I394 gallows z -1.5, erun -2.7; I395 -0.0056; -y qo- 0.95x; same neighbour 0.0015. Markov: I394 gallows z +10.6 held +0.039 (ZL +0.071), erun +11.6 held +0.058 (+0.081); I395 -0.0011; -y qo- 1.76x; same neighbour 0.0089"
+facts = ["I535", "I536", "I537"]
+files = ["transcription_check_run.txt", "edit_capacity_run.txt", "q_seam_spaces_run.txt", "naibbe_facts_run.txt"]
+data_in_git = true
+filled = "agent, 16 Dec 2026"
 ```
 
 **Why.** [alxbouchard/voynich-research](https://github.com/alxbouchard/voynich-research) measures every result on two transcriptions (ZL and Takahashi's IT) and finds results that hold on one only; its study 108 withdrew an effect at `q` that the choice of readable lines had made; its study 159 showed a test of direction that a generator without a message passes too. Every fact here stood on ZL alone.

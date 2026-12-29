@@ -1,22 +1,22 @@
 # M72: Breaking `M68_B_CONT`, 0-PT `M59` Calibration, and Forensics of Currier B 3-Word Folio Runs
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m72_turing_sync_cont_and_forensics"
-rodina = "astrolab_lab"
-co = "A five-seed high-power run of the continuous two-speed autokey M68_B_CONT with SYNC_RARE and STEP4, a K3 calibration on the zero-plaintext codex generator M59, and a listing of the 3-word folio matches in Currier B."
-otazka = "Does a 5-seed run with SYNC_RARE and STEP4 cleanly separate M68_B_CONT from Currier B, what does K3 read on M59, and what are the actual 3-word folio matches in Currier B?"
-mira = "SYNC_RATIO = BgFol / K4_Same on non-overlapping same-folio 3-word hits with |p2-p1|>=3, SYNC_RARE excluding top-25 x top-25 pairs, and STEP4 as the 4th-word continuation after a 3-word hit."
-nula = "M68_NULL_CONT_5x (0/463 hits) and M68_NULL_2GRAM_SHUF (1/108 hits)."
-kontrola = "RT 100% passed for all synthetic corpora and M59 is run as a zero-plaintext calibration (SYNC_ALL 2.10x); RESULT.md states no other control."
-skript = "data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/machine.py"
-verdikt = "no"
-vysledek = "M68_B_CONT_5x reaches SYNC_ALL 4.19x (12/431 vs 0/463 null), SYNC_RARE 4.48x and STEP4 22.2% (2/9), while Currier B ZL / IT sit at 1.34x / 1.32x with 0/11 and 0/9 four-word continuations."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m72_turing_sync_cont_and_forensics"
+family = "astrolab_lab"
+what = "A five-seed high-power run of the continuous two-speed autokey M68_B_CONT with SYNC_RARE and STEP4, a K3 calibration on the zero-plaintext codex generator M59, and a listing of the 3-word folio matches in Currier B."
+question = "Does a 5-seed run with SYNC_RARE and STEP4 cleanly separate M68_B_CONT from Currier B, what does K3 read on M59, and what are the actual 3-word folio matches in Currier B?"
+measure = "SYNC_RATIO = BgFol / K4_Same on non-overlapping same-folio 3-word hits with |p2-p1|>=3, SYNC_RARE excluding top-25 x top-25 pairs, and STEP4 as the 4th-word continuation after a 3-word hit."
+null = "M68_NULL_CONT_5x (0/463 hits) and M68_NULL_2GRAM_SHUF (1/108 hits)."
+control = "RT 100% passed for all synthetic corpora and M59 is run as a zero-plaintext calibration (SYNC_ALL 2.10x); RESULT.md states no other control."
+script = "data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/machine.py"
+verdict = "no"
+result = "M68_B_CONT_5x reaches SYNC_ALL 4.19x (12/431 vs 0/463 null), SYNC_RARE 4.48x and STEP4 22.2% (2/9), while Currier B ZL / IT sit at 1.34x / 1.32x with 0/11 and 0/9 four-word continuations."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/machine.py"]
+files = ["data/results/2026-12-24_lab_m72_turing_sync_cont_and_forensics/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m72_turing_sync_cont_and_forensics, lab code M72), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

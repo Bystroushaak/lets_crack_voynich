@@ -1,22 +1,22 @@
 # M131 (Task 46) — Source of the surviving 1–2 line `k/t` wave in BALNEO (`f75r–f84v`, ZL + IT)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m131_balneo_kt_wave_source"
-rodina = "astrolab_lab"
-co = "Where the surviving 1-2 line `k/t` wave in `BALNEO` comes from: a section-wide smooth state of the wheel across paragraph borders, or a local effect of a few pages / chosen stem families."
-otazka = "Is the 1–2 line `k/t` wave in `BALNEO` (`M116`: `RESID_4KNOB +0.141/+0.143, 0/300`) a section-wide smooth state of the wheel across paragraph borders, or a local effect of a few pages / chosen stem families?"
-mira = "Within-paragraph `lag-1` excess correlations `ex_r` of `k/(k+t)` in body lines (without the `1.` lines of paragraphs), by page, leave-out of top pages, stem families and paragraph borders."
-nula = "`300x probes.dealt_places_noself`; across paragraph borders `300x` shuffle of paragraphs on the same page."
-kontrola = "2x 100 % RT plant (`PLANT_SMOOTH_CONT` vs `PLANT_PARA_RESET`, `assert flip_kt_word(w2, kt) == w`)."
-skript = "data/results/2026-12-26_lab_m131_balneo_kt_wave_source/machine.py"
-verdikt = "no"
-vysledek = "The surviving `k/t` wave in `BALNEO` does not cross the paragraph border (`PAR_MEAN i→i+1` `-0.014` / `-0.058`, `LAST→FIRST` `-0.118` / `-0.160`), does not come from a `qok/qot` switch and mostly stands on 3–4 pages (`f76v, f80v, f78r, f83v`: 51.4 % of the positive covariance on 3 pages, 63.7 % with `f83v`); on the rest of the section (15/19 pages) it is null."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m131_balneo_kt_wave_source/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m131_balneo_kt_wave_source"
+family = "astrolab_lab"
+what = "Where the surviving 1-2 line `k/t` wave in `BALNEO` comes from: a section-wide smooth state of the wheel across paragraph borders, or a local effect of a few pages / chosen stem families."
+question = "Is the 1–2 line `k/t` wave in `BALNEO` (`M116`: `RESID_4KNOB +0.141/+0.143, 0/300`) a section-wide smooth state of the wheel across paragraph borders, or a local effect of a few pages / chosen stem families?"
+measure = "Within-paragraph `lag-1` excess correlations `ex_r` of `k/(k+t)` in body lines (without the `1.` lines of paragraphs), by page, leave-out of top pages, stem families and paragraph borders."
+null = "`300x probes.dealt_places_noself`; across paragraph borders `300x` shuffle of paragraphs on the same page."
+control = "2x 100 % RT plant (`PLANT_SMOOTH_CONT` vs `PLANT_PARA_RESET`, `assert flip_kt_word(w2, kt) == w`)."
+script = "data/results/2026-12-26_lab_m131_balneo_kt_wave_source/machine.py"
+verdict = "no"
+result = "The surviving `k/t` wave in `BALNEO` does not cross the paragraph border (`PAR_MEAN i→i+1` `-0.014` / `-0.058`, `LAST→FIRST` `-0.118` / `-0.160`), does not come from a `qok/qot` switch and mostly stands on 3–4 pages (`f76v, f80v, f78r, f83v`: 51.4 % of the positive covariance on 3 pages, 63.7 % with `f83v`); on the rest of the section (15/19 pages) it is null."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m131_balneo_kt_wave_source/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m131_balneo_kt_wave_source), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

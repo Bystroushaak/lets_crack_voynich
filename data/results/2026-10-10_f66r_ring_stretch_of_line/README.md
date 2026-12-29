@@ -1,25 +1,25 @@
 # 2026-10-10 f66r_ring_stretch_of_line
 
 ```toml
-jmeno = "f66r_ring_stretch_of_line"
-datum = 2026-10-10
+name = "f66r_ring_stretch_of_line"
+date = 2026-10-10
 datum_zdroj = "git: commit a9c12cf9, which added the oldest file"
-rodina = ""
-co = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes?"
-otazka = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22; RemoteFox, 10 Oct 2026: \"split it into tables and crack, count off by signs, various hypotheses of normalisation, is aiin one sign or one word\")."
-mira = "not written"
-nula = "The words of the ring dealt anew over the places of its words, DEALS times: how often a dealt ring gives the line a run at least as good. Printed for every line: the run, that share, and for runs with a share of at most SHOWN the pairs \"word of the ring > word of the line\"."
-kontrola = "not written"
-skript = "scripts/archive/analysis/f66r_ring_stretch_of_line.py"
-skripty = ["scripts/archive/analysis/f66r_ring_stretch_of_line.py"]
+family = ""
+what = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes?"
+question = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22; RemoteFox, 10 Oct 2026: \"split it into tables and crack, count off by signs, various hypotheses of normalisation, is aiin one sign or one word\")."
+measure = "not written"
+null = "The words of the ring dealt anew over the places of its words, DEALS times: how often a dealt ring gives the line a run at least as good. Printed for every line: the run, that share, and for runs with a share of at most SHOWN the pairs \"word of the ring > word of the line\"."
+control = "not written"
+script = "scripts/archive/analysis/f66r_ring_stretch_of_line.py"
+scripts = ["scripts/archive/analysis/f66r_ring_stretch_of_line.py"]
 commit = "a9c12cf9"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_ring_stretch_of_line_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_ring_stretch_of_line_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes?

@@ -1,25 +1,25 @@
 # 2026-10-08 f66r_wheel_parts
 
 ```toml
-jmeno = "f66r_wheel_parts"
-datum = 2026-10-08
+name = "f66r_wheel_parts"
+date = 2026-10-08
 datum_zdroj = "git: commit 364fce17, which added the oldest file"
-rodina = ""
-co = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_ko…"
-otazka = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_kola.md (images/teorie/f66r_casti_slov_cary_na_kolo.jpg). The same sheet as f66r_wheel_lines.py (the wheel on the left, the leaf on the right), but nothing is chosen by hand: the parts and the places follow from the rules."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f66r_wheel_parts.py"
-skripty = ["scripts/figures/f66r_wheel_parts.py"]
+family = ""
+what = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_ko…"
+question = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_kola.md (images/teorie/f66r_casti_slov_cary_na_kolo.jpg). The same sheet as f66r_wheel_lines.py (the wheel on the left, the leaf on the right), but nothing is chosen by hand: the parts and the places follow from the rules."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f66r_wheel_parts.py"
+scripts = ["scripts/figures/f66r_wheel_parts.py"]
 commit = "364fce17"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_wheel_parts_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_wheel_parts_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_ko…

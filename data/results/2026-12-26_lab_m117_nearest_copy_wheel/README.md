@@ -1,22 +1,22 @@
 # M117 (Task 33): Least-effort wheel — the nearest of 4 copies forward (`NearestCopyWheel`, 100 % RT) under local walls and `probes.score()`
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m117_nearest_copy_wheel"
-rodina = "astrolab_lab"
-co = "A wheel of least effort, in which the finger goes forward to the nearest of 4 copies of each letter, tested against the local walls of Currier B and with a blind SA breaker on a common ruler."
-otazka = "Does a least-effort forward wheel (`NearestCopyWheel`) reproduce the local walls of Currier B, and does a blind breaker find a quarter structure in B?"
-mira = "Local and cryptanalytic walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K4_SD`, `K3`, `STEP4`) and a blind SA breaker on the ruler `probes.score()` (`EVEN` + 67 clean lines of `f66r/f85r1`): `p_qMatch` and `EVEN MDL` against `BaselineRulerModel`."
-nula = "The random value of the quarter match, `0.25`; `BaselineRulerModel` as the baseline of the ruler."
-kontrola = "`NearestCopyWheel` 100.0 % RT, self-synchronizing after 1 word; `PLANT_NC_LAT` (100 % RT at the density of B): `p_qMatch = 0.709`, `EVEN MDL = 8.322` beats `BaselineRulerModel` (`8.345`, `d = -0.023 b/w`)."
-skript = "data/results/2026-12-26_lab_m117_nearest_copy_wheel/machine.py"
-verdikt = "no"
-vysledek = "Every forward least-effort wheel has structurally `AA = 0.00 %` and `ABA = 0.00 %` and a symmetric seam (`0.9–1.1×`); the blind breaker on `ZL`+`IT` finds pure chance quarter transitions (`p_qMatch = 0.251–0.257`) and loses to `BaselineRulerModel` by `+0.82..+0.94 b/w`."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m117_nearest_copy_wheel/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m117_nearest_copy_wheel"
+family = "astrolab_lab"
+what = "A wheel of least effort, in which the finger goes forward to the nearest of 4 copies of each letter, tested against the local walls of Currier B and with a blind SA breaker on a common ruler."
+question = "Does a least-effort forward wheel (`NearestCopyWheel`) reproduce the local walls of Currier B, and does a blind breaker find a quarter structure in B?"
+measure = "Local and cryptanalytic walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K4_SD`, `K3`, `STEP4`) and a blind SA breaker on the ruler `probes.score()` (`EVEN` + 67 clean lines of `f66r/f85r1`): `p_qMatch` and `EVEN MDL` against `BaselineRulerModel`."
+null = "The random value of the quarter match, `0.25`; `BaselineRulerModel` as the baseline of the ruler."
+control = "`NearestCopyWheel` 100.0 % RT, self-synchronizing after 1 word; `PLANT_NC_LAT` (100 % RT at the density of B): `p_qMatch = 0.709`, `EVEN MDL = 8.322` beats `BaselineRulerModel` (`8.345`, `d = -0.023 b/w`)."
+script = "data/results/2026-12-26_lab_m117_nearest_copy_wheel/machine.py"
+verdict = "no"
+result = "Every forward least-effort wheel has structurally `AA = 0.00 %` and `ABA = 0.00 %` and a symmetric seam (`0.9–1.1×`); the blind breaker on `ZL`+`IT` finds pure chance quarter transitions (`p_qMatch = 0.251–0.257`) and loses to `BaselineRulerModel` by `+0.82..+0.94 b/w`."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m117_nearest_copy_wheel/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m117_nearest_copy_wheel), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

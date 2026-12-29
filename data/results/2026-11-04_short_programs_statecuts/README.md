@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_statecuts
 
 ```toml
-jmeno = "short_programs_statecuts"
-datum = 2026-11-04
-co = "Cuts driven by a state as wave 3 of the short programs: an item under the thread is cut by one of two fixed cuts A, B and the state says which (`first`: the first piece of the word A, the rest of the word B; `turns`: A and B alternate by letter); reading in the VM with the phase as a register, round trip, check numbers of f58r by family, a practical test over all families of the wave, margin of the truth, cost, jobs."
-otazka = "Does the cracker read a text planted with a cut driven by a state when it searches all 198 families of the wave and knows neither the program, the key nor the setting? How much does the wave cost and what will it write on f58r?"
-mira = "Practical test: the threshold of practical.py (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by V. Margin: V and the sum over all paths under the true key minus under the found one (reserve.py). Check numbers: word writable = some program under some setting has pieces that compose it with the state inside the word; the share of the 373 words of f58r."
-nula = "Practical test none (it is a check); margin: pieces dealt among the words read, the same reader; wave: scoring.py (dealt, words, atoms)."
-kontrola = "Check numbers: first:before:sign 0.968 and first:unit:sign 0.981 of the f58r words as cut_families.py (README of the fixed cuts). The round trip (plant forwards, VM2 backwards under the true setting) reads every word at 5 shapes of both kinds (tests/bruteforcers/test_short_programs_statecuts.py)."
-skript = "scripts/bruteforcers/short_programs/statecut_practical.py"
+name = "short_programs_statecuts"
+date = 2026-11-04
+what = "Cuts driven by a state as wave 3 of the short programs: an item under the thread is cut by one of two fixed cuts A, B and the state says which (`first`: the first piece of the word A, the rest of the word B; `turns`: A and B alternate by letter); reading in the VM with the phase as a register, round trip, check numbers of f58r by family, a practical test over all families of the wave, margin of the truth, cost, jobs."
+question = "Does the cracker read a text planted with a cut driven by a state when it searches all 198 families of the wave and knows neither the program, the key nor the setting? How much does the wave cost and what will it write on f58r?"
+measure = "Practical test: the threshold of practical.py (up to duplicates >= 0.85, exactly >= 0.70 of the written letters), the place of the first readable program on the screen by V. Margin: V and the sum over all paths under the true key minus under the found one (reserve.py). Check numbers: word writable = some program under some setting has pieces that compose it with the state inside the word; the share of the 373 words of f58r."
+null = "Practical test none (it is a check); margin: pieces dealt among the words read, the same reader; wave: scoring.py (dealt, words, atoms)."
+control = "Check numbers: first:before:sign 0.968 and first:unit:sign 0.981 of the f58r words as cut_families.py (README of the fixed cuts). The round trip (plant forwards, VM2 backwards under the true setting) reads every word at 5 shapes of both kinds (tests/bruteforcers/test_short_programs_statecuts.py)."
+script = "scripts/bruteforcers/short_programs/statecut_practical.py"
 commit = "4267f3ec"
-verdikt = "holds (check passed); wave 3 finished, on f58r nothing readable (weak, I274, 2026-11-04_short_programs_w3cut/)"
-vysledek = "Practical test: a text with a cut driven by a state readable in 1st place of the screen among all 44,538 programs of 198 families in 12 of 12 plants (first:before:unit, turns:after:wprev2, first:before:sign; favourable and valid draw), the true program always 1st in coverage. Margin of the truth on its own plants 0 (without sign) and −22.8 bits with sign (the false key reads 0.961). Without sign none of the 165 families writes oil at all (with sign 21 of 33); oil together with okain with one setting is written by 13 families, all with sign. Wave: 634 jobs, ~582 core-hours."
-fakta = ["I270"]
-soubory = ["list_run.txt", "coverage_run.txt", "practical_run.txt", "practical_rows.jsonl", "reserve_run.txt", "cost_run.txt", "job_first_before-sign_0000_run.txt", "job_turns_after-wprev2_0000_run.txt", "floor_probe_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, cuts driven by a state, 4 Nov 2026)"
+verdict = "holds (check passed); wave 3 finished, on f58r nothing readable (weak, I274, 2026-11-04_short_programs_w3cut/)"
+result = "Practical test: a text with a cut driven by a state readable in 1st place of the screen among all 44,538 programs of 198 families in 12 of 12 plants (first:before:unit, turns:after:wprev2, first:before:sign; favourable and valid draw), the true program always 1st in coverage. Margin of the truth on its own plants 0 (without sign) and −22.8 bits with sign (the false key reads 0.961). Without sign none of the 165 families writes oil at all (with sign 21 of 33); oil together with okain with one setting is written by 13 families, all with sign. Wave: 634 jobs, ~582 core-hours."
+facts = ["I270"]
+files = ["list_run.txt", "coverage_run.txt", "practical_run.txt", "practical_rows.jsonl", "reserve_run.txt", "cost_run.txt", "job_first_before-sign_0000_run.txt", "job_turns_after-wprev2_0000_run.txt", "floor_probe_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, cuts driven by a state, 4 Nov 2026)"
 ```
 
 **What was done.** RemoteFox 3 Nov: "copy two or three signs under the thread, basically cut off with the thread to the right or to the left", "oil and the like are really rare in the manuscript", in the text almost whole words stand next to short pieces; 4 Nov: "I'd do it backwards, but all of it". A fixed cut ([README of the fixed cuts](../2026-11-03_short_programs_cuts/README.md)) cuts the item under the thread by one rule in the whole program; a cut driven by a state has two rules and the state chooses:

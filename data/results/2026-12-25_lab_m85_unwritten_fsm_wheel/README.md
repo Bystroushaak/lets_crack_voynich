@@ -1,22 +1,22 @@
 # M85: Finite-state machines (FSM / flip-flop wheels) driven by the unwritten characters of `f57v` (`TOGGLE`, `RING_SWAP`, `SET`, `VOCAB_SWAP`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m85_unwritten_fsm_wheel"
-rodina = "astrolab_lab"
-co = "Five 100% RT finite-state machines (M85UnwrittenFSMWheel: FSM_A_DIR_TOGGLE, FSM_B_RING_SWAP, FSM_C_SELF_SET, FSM_D_3RING_SWAP, FSM_E_VOCAB_SWAP; 23,084 decoded Latin digrams in 100% real B words) in which unwritten characters switch the direction of turning, swap the roles of rings, set flags or switch the vocabulary ring, tested against K3 + STEP4, regime-switch autocorrelation and the 5 local walls of Currier B."
-otazka = "Can primitive state machines on 2-3 rings (direction toggle +-1, ring swap, SET flags, vocabulary swap) escape K3 + STEP4 without a 4th ring, and what do they cost in avalanche fragility and in the local walls of Currier B?"
-mira = "K3 and STEP4, regime autocorrelation RegL2 and Reg46 (30x), K4_SD, SH->q, Hapax, TTR1k, AA/ABA and the share of the rest of a folio spoiled by one missed unwritten character (1-flag-miss avalanche)."
-nula = "FSM_NULL_0PT and the live 0-PT baseline M66_0PT_CODEX, with Currier B ZL + IT as the reference."
-kontrola = "No planted-signal detection check is reported in this run (only the null machines FSM_NULL_0PT and M66_0PT_CODEX and the 100% RT round-trip), so the verdict is left open."
-skript = "data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/machine.py"
-verdikt = "open"
-vysledek = "FSM_B_RING_SWAP drops K3 from 4.7-8.2x to 0.00x (STEP4 = 0/0) and FSM_C/D/E also escape K3 + STEP4 (0.00-1.53x), but a single missed unwritten character spoils 83.2-98.7% of the rest of a folio and all 5 automata break the local walls (K4_SD 0.96-1.08x vs B 1.78-1.79x, SH->q +5.2..+9.6 vs +16.1..+16.5 pp, Hapax 14.9-19.2% vs 67-68%, TTR1k 0.306-0.326 vs 0.494-0.502, AA > ABA), and FSM_E_VOCAB_SWAP gives Reg46 = +0.62 (p = 2/30) against B -0.29 / -0.21 (23-26/30)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m85_unwritten_fsm_wheel"
+family = "astrolab_lab"
+what = "Five 100% RT finite-state machines (M85UnwrittenFSMWheel: FSM_A_DIR_TOGGLE, FSM_B_RING_SWAP, FSM_C_SELF_SET, FSM_D_3RING_SWAP, FSM_E_VOCAB_SWAP; 23,084 decoded Latin digrams in 100% real B words) in which unwritten characters switch the direction of turning, swap the roles of rings, set flags or switch the vocabulary ring, tested against K3 + STEP4, regime-switch autocorrelation and the 5 local walls of Currier B."
+question = "Can primitive state machines on 2-3 rings (direction toggle +-1, ring swap, SET flags, vocabulary swap) escape K3 + STEP4 without a 4th ring, and what do they cost in avalanche fragility and in the local walls of Currier B?"
+measure = "K3 and STEP4, regime autocorrelation RegL2 and Reg46 (30x), K4_SD, SH->q, Hapax, TTR1k, AA/ABA and the share of the rest of a folio spoiled by one missed unwritten character (1-flag-miss avalanche)."
+null = "FSM_NULL_0PT and the live 0-PT baseline M66_0PT_CODEX, with Currier B ZL + IT as the reference."
+control = "No planted-signal detection check is reported in this run (only the null machines FSM_NULL_0PT and M66_0PT_CODEX and the 100% RT round-trip), so the verdict is left open."
+script = "data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/machine.py"
+verdict = "open"
+result = "FSM_B_RING_SWAP drops K3 from 4.7-8.2x to 0.00x (STEP4 = 0/0) and FSM_C/D/E also escape K3 + STEP4 (0.00-1.53x), but a single missed unwritten character spoils 83.2-98.7% of the rest of a folio and all 5 automata break the local walls (K4_SD 0.96-1.08x vs B 1.78-1.79x, SH->q +5.2..+9.6 vs +16.1..+16.5 pp, Hapax 14.9-19.2% vs 67-68%, TTR1k 0.306-0.326 vs 0.494-0.502, AA > ABA), and FSM_E_VOCAB_SWAP gives Reg46 = +0.62 (p = 2/30) against B -0.29 / -0.21 (23-26/30)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/machine.py"]
+files = ["data/results/2026-12-25_lab_m85_unwritten_fsm_wheel/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m85_unwritten_fsm_wheel, lab code M85), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

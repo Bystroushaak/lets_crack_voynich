@@ -1,18 +1,18 @@
 # Controls for language ranking and fixed-position selection
 
 ```toml
-datum = 2026-12-16
-jmeno = "origin_slot_controls"
-rodina = ""
-co = "External docs-only report (PR #4): controls for language ranking and fixed-position selection."
-otazka = "What can a nearest-language ranking or a fixed-slot selection test distinguish?"
-mira = "Nearest-class wins and acceptance under controls; adjacent-sign score of planted slot sets; three-word repeat collisions in Currier B hand 2."
-nula = "Rearranged Voynich word bags, mixed and omitted languages, no-payload and fresh-alphabet panels, within-folio shuffles."
-kontrola = "Described in the report; code and tables are not in this repository."
-skript = ""
-verdikt = "exploratory"
-vysledek = "Nearest language is no evidence of origin (MHG nearest in 400/400 plaintext-free controls); a fixed slot set is detectable (24/24) but a matched decoy ties it; three-word repeat excess in B hand 2 not robust."
-fakta = []
+date = 2026-12-16
+name = "origin_slot_controls"
+family = ""
+what = "External docs-only report (PR #4): controls for language ranking and fixed-position selection."
+question = "What can a nearest-language ranking or a fixed-slot selection test distinguish?"
+measure = "Nearest-class wins and acceptance under controls; adjacent-sign score of planted slot sets; three-word repeat collisions in Currier B hand 2."
+null = "Rearranged Voynich word bags, mixed and omitted languages, no-payload and fresh-alphabet panels, within-folio shuffles."
+control = "Described in the report; code and tables are not in this repository."
+script = ""
+verdict = "exploratory"
+result = "Nearest language is no evidence of origin (MHG nearest in 400/400 plaintext-free controls); a fixed slot set is detectable (24/24) but a matched decoy ties it; three-word repeat excess in B hand 2 not robust."
+facts = []
 ```
 
 These supplemental checks concern what a test can distinguish, not what language the manuscript encodes. The fixed-position experiment is synthetic and does not assume a physical mechanism.

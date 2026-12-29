@@ -1,23 +1,23 @@
 # Continuations match across bare gallows more often than across benches in B (I541)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchreset"
-rodina = "astra"
-co = "Pair each left window with the correct continuation by sign repetition at marked and bare gallows."
-otazka = "Does predictive repetition drop across a bench, as it might after a state reset?"
-mira = "True minus crossed six-sign agreement, bare minus bench, clustered by page."
-nula = "Page sign flips, constrained order shuffles, G9 base and extra seam."
-kontrola = "Paired Latin rotations, no reset, half reset and full reset. Independent arithmetic, rematching and Currier A transfer."
-skript = "data/results/2026-12-16_benchreset/reset.py"
-verdikt = "partly"
-vysledek = "B wins 66.3% bare and 48.5% marked. Loss p = 0.0062. Control selection matters. A is undecided. No physical command identified."
-fakta = ["I541"]
-skripty = ["data/results/2026-12-16_benchreset/edge.py", "data/results/2026-12-16_benchreset/extract.py", "data/results/2026-12-16_benchreset/reset.py", "data/results/2026-12-16_benchreset/seams.py", "data/results/2026-12-16_benchreset/sensitivity.py", "data/results/2026-12-16_benchreset/verify.py"]
+date = 2026-12-16
+name = "benchreset"
+family = "astra"
+what = "Pair each left window with the correct continuation by sign repetition at marked and bare gallows."
+question = "Does predictive repetition drop across a bench, as it might after a state reset?"
+measure = "True minus crossed six-sign agreement, bare minus bench, clustered by page."
+null = "Page sign flips, constrained order shuffles, G9 base and extra seam."
+control = "Paired Latin rotations, no reset, half reset and full reset. Independent arithmetic, rematching and Currier A transfer."
+script = "data/results/2026-12-16_benchreset/reset.py"
+verdict = "partly"
+result = "B wins 66.3% bare and 48.5% marked. Loss p = 0.0062. Control selection matters. A is undecided. No physical command identified."
+facts = ["I541"]
+scripts = ["data/results/2026-12-16_benchreset/edge.py", "data/results/2026-12-16_benchreset/extract.py", "data/results/2026-12-16_benchreset/reset.py", "data/results/2026-12-16_benchreset/seams.py", "data/results/2026-12-16_benchreset/sensitivity.py", "data/results/2026-12-16_benchreset/verify.py"]
 commit = "423b3d7d"
-soubory = ["A.tsv", "A_choices.tsv", "calibration.tsv", "calibration_run.txt", "checks.tsv", "choices.tsv", "edge_run.txt", "extract_run.txt", "panel_run.txt", "positions.tsv", "scores.tsv", "seams_run.txt", "sensitivity_run.txt", "verify_run.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["A.tsv", "A_choices.tsv", "calibration.tsv", "calibration_run.txt", "checks.tsv", "choices.tsv", "edge_run.txt", "extract_run.txt", "panel_run.txt", "positions.tsv", "scores.tsv", "seams_run.txt", "sensitivity_run.txt", "verify_run.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **On the selected Currier B pages the reader paired 66.3% of continuations correctly across a bare gallows and 48.5% across a bench.** The same pairing task with two possible answers has a chance rate of 50%. The difference in the underlying repetition score has a one-sided page sign-flip p of 0.0062. The direction holds in both B panels. This is a loss of one kind of observable continuity. It is compatible with a reset but does not identify a mechanical operation or a home position.

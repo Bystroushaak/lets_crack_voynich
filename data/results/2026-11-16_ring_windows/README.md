@@ -1,21 +1,21 @@
 # 2026-11-16 ring windows
 
 ```toml
-jmeno = "ring_windows"
-datum = 2026-11-16
-co = "A word as one or two windows along a ring: a window is a continuous run of signs between two lines that does not care about the end of an item (RemoteFox's piece between threads). Counted are word types that a ring writes only when a window crosses the boundary between two neighbouring items."
-otazka = "Is the order in which the items are drawn on a ring visible in the text?"
-mira = "The number of word types written only across the boundary of neighbouring items (not possible by one or two windows inside items), by rings 1, 3, 4."
-nula = "The same ring with the items in a new order (200 orders): runs inside items stay, runs across boundaries change."
-kontrola = "Planted: words from windows across the boundaries of a secret order added to the text (`plant_run.txt`); the measure is weak, 133 added types give z 1.6. Calibration: 40 sections of ordinary text rolled into a circle and measured the same way (`text_run.txt`). Tests `tests/box/wheel/test_windows.py`. Boundaries as pairs of signs (`seams`) against the expectation from the frequencies of single signs alone, by the same code also for the new orders."
-skript = "scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams"
+name = "ring_windows"
+date = 2026-11-16
+what = "A word as one or two windows along a ring: a window is a continuous run of signs between two lines that does not care about the end of an item (RemoteFox's piece between threads). Counted are word types that a ring writes only when a window crosses the boundary between two neighbouring items."
+question = "Is the order in which the items are drawn on a ring visible in the text?"
+measure = "The number of word types written only across the boundary of neighbouring items (not possible by one or two windows inside items), by rings 1, 3, 4."
+null = "The same ring with the items in a new order (200 orders): runs inside items stay, runs across boundaries change."
+control = "Planted: words from windows across the boundaries of a secret order added to the text (`plant_run.txt`); the measure is weak, 133 added types give z 1.6. Calibration: 40 sections of ordinary text rolled into a circle and measured the same way (`text_run.txt`). Tests `tests/box/wheel/test_windows.py`. Boundaries as pairs of signs (`seams`) against the expectation from the frequencies of single signs alone, by the same code also for the new orders."
+script = "scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams"
 commit = "see git log"
-verdikt = "weakly yes for ring 1: its order of items is visible in the text above its own shuffling and also outside the four pages; against ordinary text rolled into a circle it is at most 1 of 41, not by an order of magnitude. Rings 3 and 4 no."
-vysledek = "Ring 1, all text: 362 types against 233.1 (136 to 331), z 3.0, none of 200 orders. Four pages 45 against 24.2 (0 of 200), language A 187 against 112.5 (1 of 200), language B 232 against 148.2 (1 of 200). Ring 3 z 1.0, ring 4 z −0.3."
-fakta = ["I327", "I328"]
-soubory = ["count_run.txt", "looks_run.txt", "borders_ring1_run.txt", "plant_run.txt", "text_run.txt", "spaces_run.txt", "seams_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 16 Nov 2026)"
+verdict = "weakly yes for ring 1: its order of items is visible in the text above its own shuffling and also outside the four pages; against ordinary text rolled into a circle it is at most 1 of 41, not by an order of magnitude. Rings 3 and 4 no."
+result = "Ring 1, all text: 362 types against 233.1 (136 to 331), z 3.0, none of 200 orders. Four pages 45 against 24.2 (0 of 200), language A 187 against 112.5 (1 of 200), language B 232 against 148.2 (1 of 200). Ring 3 z 1.0, ring 4 z −0.3."
+facts = ["I327", "I328"]
+files = ["count_run.txt", "looks_run.txt", "borders_ring1_run.txt", "plant_run.txt", "text_run.txt", "spaces_run.txt", "seams_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 16 Nov 2026)"
 ```
 
 ## Why

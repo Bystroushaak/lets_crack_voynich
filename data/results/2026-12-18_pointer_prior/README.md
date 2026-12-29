@@ -1,23 +1,23 @@
 # At a gap, does it matter where the previous word ended? (I598)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_prior"
-rodina = "astra"
-co = "Condition the next pointer on inferred inputs, the preceding pointer and the final written sign."
-otazka = "Does the previous pointer help select among the conflicting spellings in I596?"
-mira = "Ordered pairs sharing both pointer choices, conditional permutations, prediction scores and unreachable transitions."
-nula = "9999 conditional permutations, fixed final signs, converse test, same line and same Currier language."
-kontrola = "Two readers, firm gaps in both sources, 170595 writer replays, odd to even selection of a half-turn mark."
-skript = "data/results/2026-12-18_pointer_prior/prior.py"
-verdikt = "open"
-vysledek = "At firm gaps the P4 to P4 excess falls from 31.88 to -0.31 after matching the final sign. 458/3282 pairs fail even with arbitrary incoming phase and optional continuation."
-fakta = ["I598"]
+date = "2026-12-18"
+name = "pointer_prior"
+family = "astra"
+what = "Condition the next pointer on inferred inputs, the preceding pointer and the final written sign."
+question = "Does the previous pointer help select among the conflicting spellings in I596?"
+measure = "Ordered pairs sharing both pointer choices, conditional permutations, prediction scores and unreachable transitions."
+null = "9999 conditional permutations, fixed final signs, converse test, same line and same Currier language."
+control = "Two readers, firm gaps in both sources, 170595 writer replays, odd to even selection of a half-turn mark."
+script = "data/results/2026-12-18_pointer_prior/prior.py"
+verdict = "open"
+result = "At firm gaps the P4 to P4 excess falls from 31.88 to -0.31 after matching the final sign. 458/3282 pairs fail even with arbitrary incoming phase and optional continuation."
+facts = ["I598"]
 commit = "b64468f4"
-skripty = ["data/results/2026-12-18_pointer_prior/contacts.py", "data/results/2026-12-18_pointer_prior/converse.py", "data/results/2026-12-18_pointer_prior/endings.py", "data/results/2026-12-18_pointer_prior/other_words.py", "data/results/2026-12-18_pointer_prior/prior.py", "data/results/2026-12-18_pointer_prior/verify_prior.py"]
-soubory = ["blocked.tsv", "bounds.tsv", "cells.tsv", "contacts.tsv", "converse.tsv", "final_signs.tsv", "followup.md", "marks.tsv", "matched.tsv", "mechanism.tsv", "other.tsv", "plan.md", "reproduce.sh", "reverse_plan.md", "selected.tsv", "sites.tsv", "tests.tsv", "transfer_plan.md"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_prior/contacts.py", "data/results/2026-12-18_pointer_prior/converse.py", "data/results/2026-12-18_pointer_prior/endings.py", "data/results/2026-12-18_pointer_prior/other_words.py", "data/results/2026-12-18_pointer_prior/prior.py", "data/results/2026-12-18_pointer_prior/verify_prior.py"]
+files = ["blocked.tsv", "bounds.tsv", "cells.tsv", "contacts.tsv", "converse.tsv", "final_signs.tsv", "followup.md", "marks.tsv", "matched.tsv", "mechanism.tsv", "other.tsv", "plan.md", "reproduce.sh", "reverse_plan.md", "selected.tsv", "sites.tsv", "tests.tsv", "transfer_plan.md"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Previous collisions](../2026-12-18_pointer_slots/README.md) ·

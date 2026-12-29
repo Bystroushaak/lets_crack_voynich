@@ -1,18 +1,18 @@
 # 2026-12-02 bifolio_i_bench
 
 ```toml
-jmeno = "bifolio_i_bench"
-datum = 2026-12-02
-co = "Mirror of the count of `i` and the share of `ch`/`sh` by double leaves in quires 13 and 20 (repetition of a claim of the second reading)"
-otazka = "Do the opposite folios of the same double leaf within a quire have more similar `i_mean` and `ch_share` than other folios of the same quire?"
-mira = "pooled intraclass correlation of the opposite folios standardized within the quire; folio = mean of its pages; main variant without the first line of a paragraph"
-nula = "folios dealt anew within the quire (recto and verso of a folio together), 10,000 draws, one-sided p"
-kontrola = "box.control; on the real pages of M and T, 20 draws each: words dealt in the quire, folios dealt, setting per page, folio and double leaf; the first registration failed on strength, the second (strength in sd of folios) passed"
-skript = "workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (added afterwards); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py"
-verdikt = "ch_share: holds in M + T together by a rule written in advance, no other quire B with at least 3 double leaves does; i_mean narrowly no; it is carried by the outer and now neighbouring double leaves, from the position in the quire it cannot be told apart; only the ZL transcription"
-fakta = ["I408", "I409", "I410"]
-soubory = ["bifolio_mirror_run.txt", "bifolio_mirror_control1_run.txt", "bifolio_leave_out_run.txt", "bifolio_page_link_run.txt", "bifolio_k_share_run.txt"]
-data_v_gitu = true
+name = "bifolio_i_bench"
+date = 2026-12-02
+what = "Mirror of the count of `i` and the share of `ch`/`sh` by double leaves in quires 13 and 20 (repetition of a claim of the second reading)"
+question = "Do the opposite folios of the same double leaf within a quire have more similar `i_mean` and `ch_share` than other folios of the same quire?"
+measure = "pooled intraclass correlation of the opposite folios standardized within the quire; folio = mean of its pages; main variant without the first line of a paragraph"
+null = "folios dealt anew within the quire (recto and verso of a folio together), 10,000 draws, one-sided p"
+control = "box.control; on the real pages of M and T, 20 draws each: words dealt in the quire, folios dealt, setting per page, folio and double leaf; the first registration failed on strength, the second (strength in sd of folios) passed"
+script = "workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (added afterwards); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py"
+verdict = "ch_share: holds in M + T together by a rule written in advance, no other quire B with at least 3 double leaves does; i_mean narrowly no; it is carried by the outer and now neighbouring double leaves, from the position in the quire it cannot be told apart; only the ZL transcription"
+facts = ["I408", "I409", "I410"]
+files = ["bifolio_mirror_run.txt", "bifolio_mirror_control1_run.txt", "bifolio_leave_out_run.txt", "bifolio_page_link_run.txt", "bifolio_k_share_run.txt"]
+data_in_git = true
 ```
 
 Do the count of `i` in family `a` and the share of `ch` against `sh` mirror by double leaves within a quire in Currier B? The claim comes from the second reading (an independent pass); here it is repeated with our code (`box.sources`, `box.control`) and our rules.

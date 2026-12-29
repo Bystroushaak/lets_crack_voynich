@@ -1,22 +1,22 @@
 # M33: Homophonic 4-quarter syllable wheel (`f57v` 4×17 + `B3`) and the unmasking test `C8`/`F5`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m33_homophonic_syllable"
-rodina = "astrolab_lab"
-co = "Three reversible Latin syllable machines (SYL_1_FIXED 17x17 fixed, SYL_2_4QUAD_M with 4 homophonic M per quarter and hand inertia p_stay=0.65, SYL_3_4QUAD_ME with 4 quarters on M + 2 variants on E + page weather H5) over 8 500 real Latin syllables."
-otazka = "Is Currier B a 0/1-step homophonic syllable coding of Latin, once all known variants are merged and the prefix P removed?"
-mira = "Excess of repeated neighbour pairs F5 over SHUF, M->M|fE, share of repeated pair types, and excess of the same (M|E) next to each other AA over SHUF, all on 5 000-word windows."
-nula = "Random shuffle (SHUF) of the same 5 000-word window."
-kontrola = "Inverse unmasking test [COL] against SHUF on both corpora; the models fail it while Currier B differs from them in sign (the author reports no separate planted-signal calibration)."
-skript = "data/results/2026-12-24_lab_m33_homophonic_syllable/machine.py"
-verdikt = "no"
-vysledek = "After [COL] the Latin syllable models keep an F5 excess of +11.6 to +13.6 pp while Currier B has +1.7 to +2.6 pp (repeated pair types 14.8 % vs 15.2 % IT, 16.1 % vs 15.5 % ZL); AA over SHUF is -0.81, -0.59, +0.06 pp for the models and +1.61 pp ZL / +1.41 pp IT for Currier B."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m33_homophonic_syllable/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m33_homophonic_syllable/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m33_homophonic_syllable"
+family = "astrolab_lab"
+what = "Three reversible Latin syllable machines (SYL_1_FIXED 17x17 fixed, SYL_2_4QUAD_M with 4 homophonic M per quarter and hand inertia p_stay=0.65, SYL_3_4QUAD_ME with 4 quarters on M + 2 variants on E + page weather H5) over 8 500 real Latin syllables."
+question = "Is Currier B a 0/1-step homophonic syllable coding of Latin, once all known variants are merged and the prefix P removed?"
+measure = "Excess of repeated neighbour pairs F5 over SHUF, M->M|fE, share of repeated pair types, and excess of the same (M|E) next to each other AA over SHUF, all on 5 000-word windows."
+null = "Random shuffle (SHUF) of the same 5 000-word window."
+control = "Inverse unmasking test [COL] against SHUF on both corpora; the models fail it while Currier B differs from them in sign (the author reports no separate planted-signal calibration)."
+script = "data/results/2026-12-24_lab_m33_homophonic_syllable/machine.py"
+verdict = "no"
+result = "After [COL] the Latin syllable models keep an F5 excess of +11.6 to +13.6 pp while Currier B has +1.7 to +2.6 pp (repeated pair types 14.8 % vs 15.2 % IT, 16.1 % vs 15.5 % ZL); AA over SHUF is -0.81, -0.59, +0.06 pp for the models and +1.61 pp ZL / +1.41 pp IT for Currier B."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m33_homophonic_syllable/machine.py"]
+files = ["data/results/2026-12-24_lab_m33_homophonic_syllable/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m33_homophonic_syllable, lab code M33), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

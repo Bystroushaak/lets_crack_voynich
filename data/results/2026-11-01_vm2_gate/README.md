@@ -1,23 +1,23 @@
 # 2026-11-01 vm2_gate
 
 ```toml
-jmeno = "vm2_gate"
-datum = 2026-11-01
-rodina = ""
-co = "VM2 gate: profile legacy (the old VM through macros of eight instructions) against the old VM, three tiers"
-otazka = "Does the VM2 core with today's opcodes as macros do exactly what the old VM (wheel_vm.c) does? Gate = 0 differences; a difference fixes the macro, not the reference."
-mira = "Tier 1: transition tables LETTER and WORD (for wave 1 also WORD0) against the tables of the old VM (the oracle exports compile_letter and word_map, wheel_vm.c compiled unchanged). Tier 2: writing Latin on f66r, the units of every word and the number of letters, or the same rejection. Tier 3: reading back, letters and the state before and after every word identical, the value of the word ending within 1e-9 relative."
-nula = "None (agreement, not a measurement)."
-kontrola = "Probe before the run: one program of the human space identical on f66r; a sample of every 499th program of the human space and of two batches of wave 1 in all three tiers identical. The copy of vm_decode in the oracle (because of the value of the word ending) is compared with the own decode of the old VM every 25th program."
-skript = "scripts/vm2/gate.py"
-skripty = ["scripts/vm2/gate.py", "scripts/vm2/oracle_vm1.c", "scripts/vm2/legacy.py", "scripts/vm2/macros.py", "scripts/vm2/vm2.c"]
+name = "vm2_gate"
+date = 2026-11-01
+family = ""
+what = "VM2 gate: profile legacy (the old VM through macros of eight instructions) against the old VM, three tiers"
+question = "Does the VM2 core with today's opcodes as macros do exactly what the old VM (wheel_vm.c) does? Gate = 0 differences; a difference fixes the macro, not the reference."
+measure = "Tier 1: transition tables LETTER and WORD (for wave 1 also WORD0) against the tables of the old VM (the oracle exports compile_letter and word_map, wheel_vm.c compiled unchanged). Tier 2: writing Latin on f66r, the units of every word and the number of letters, or the same rejection. Tier 3: reading back, letters and the state before and after every word identical, the value of the word ending within 1e-9 relative."
+null = "None (agreement, not a measurement)."
+control = "Probe before the run: one program of the human space identical on f66r; a sample of every 499th program of the human space and of two batches of wave 1 in all three tiers identical. The copy of vm_decode in the oracle (because of the value of the word ending) is compared with the own decode of the old VM every 25th program."
+script = "scripts/vm2/gate.py"
+scripts = ["scripts/vm2/gate.py", "scripts/vm2/oracle_vm1.c", "scripts/vm2/legacy.py", "scripts/vm2/macros.py", "scripts/vm2/vm2.c"]
 commit = "f16ccd65"
-verdikt = "holds"
-vysledek = "holds: 0 differences in all three tiers. Tables: 395,280 programs (10,368 machines of wave 1, 384,912 combinations of the human space), 260,393,448,288 items. Writing: 72,180 programs, 21,026,700 words. Reading back: 72,740 programs (wave 1, 61,812 live ones of the human space, 560 on the plants of wheel_vm_known), 20,876,380 words, letters, states and the value of the word ending identical."
-fakta = []
-soubory = ["vm2_gate_tables_0_run.txt", "vm2_gate_tables_1_run.txt", "vm2_gate_forward_run.txt", "vm2_gate_decode_0_run.txt", "vm2_gate_decode_1_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent vm2_core, 1 Nov 2026)"
+verdict = "holds"
+result = "holds: 0 differences in all three tiers. Tables: 395,280 programs (10,368 machines of wave 1, 384,912 combinations of the human space), 260,393,448,288 items. Writing: 72,180 programs, 21,026,700 words. Reading back: 72,740 programs (wave 1, 61,812 live ones of the human space, 560 on the plants of wheel_vm_known), 20,876,380 words, letters, states and the value of the word ending identical."
+facts = []
+files = ["vm2_gate_tables_0_run.txt", "vm2_gate_tables_1_run.txt", "vm2_gate_forward_run.txt", "vm2_gate_decode_0_run.txt", "vm2_gate_decode_1_run.txt"]
+data_in_git = true
+filled = "by hand (agent vm2_core, 1 Nov 2026)"
 ```
 
 **What is compared.** A program of the old VM (image `wheel_vm.assemble`) translated into VM2 (`scripts/vm2/legacy.py`: static registers as holes, cursor as state, today's opcodes as macros of eight instructions `scripts/vm2/macros.py`) on the world, page and scorer of the old `Machine` (one reading of a word `Page.canonical`, first reading of a piece, old views). The reference is the old VM itself: `scripts/vm2/oracle_vm1.c` `#include`s `scripts/wheel_vm.c` unchanged and exports the loops `compile_letter` and `word_map`; writing goes through the old `Machine.forward`.

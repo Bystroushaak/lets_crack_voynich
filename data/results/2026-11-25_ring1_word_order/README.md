@@ -1,21 +1,21 @@
 # 2026-11-25 ring1_word_order
 
 ```toml
-jmeno = "ring1_word_order"
-datum = 2026-11-25
-co = "Gate before building the procedure \"letter = step along ring 1\": do the beginnings of consecutive words of a line stand on neighbouring items of ring 1 of wheel f57v?"
-otazka = "Among pairs of consecutive words of a line of f66r that move on ring 1, are there more steps of 1 or 2 items than on a wheel with the same items elsewhere?"
-mira = "For each word, the set of ring 1 items with which it shares a beginning of at least 2 units (axes: at least 1, at least 3, longest common beginning; a word without an item is skipped / breaks the chain). For a pair of consecutive words of a line, the smallest circular step in items between the sets, signed. Step 0 (the same item) separately. Value = share of steps 1 or 2 among steps of at least 1."
-nula = "With the same code: N1 the wheel dealt as `matched` (`box.wheel.dealt_items`), 500 draws; N2 the items of ring 1 in random order, 500 draws; N3 words shuffled within the line, 200 draws. The verdict rests only on N1 and N2. N1 and N2 both keep the word sets, and so every step 0."
-kontrola = "`box.control`, registration before measuring the manuscript (sha256 of the rule in the output `walk_run.txt`). Planted texts of the shape of f66r, 20 of each: P1 the finger walks along ring 1 by a step of −2 to +2 items per word, word = beginning of an item (2 to 4 units) + ending of an item of ring 4; P2 the finger jumps randomly; the walk only in half, a third and a fifth of the words. PASSED: P1 found in 20 of 20, P2 in 0 of 20. Sensitivity threshold: walk in half of the words 18 of 20, in a third 6 of 20, in a fifth 3 of 20."
-skript = "workbench/b0/2026-11-25_poradi/order_common.py (measure, nulls, planted text), order_walk.py (registration, check, manuscript, axes, steps, lines), order_break.py (post hoc view of the break), test_order_common.py"
+name = "ring1_word_order"
+date = 2026-11-25
+what = "Gate before building the procedure \"letter = step along ring 1\": do the beginnings of consecutive words of a line stand on neighbouring items of ring 1 of wheel f57v?"
+question = "Among pairs of consecutive words of a line of f66r that move on ring 1, are there more steps of 1 or 2 items than on a wheel with the same items elsewhere?"
+measure = "For each word, the set of ring 1 items with which it shares a beginning of at least 2 units (axes: at least 1, at least 3, longest common beginning; a word without an item is skipped / breaks the chain). For a pair of consecutive words of a line, the smallest circular step in items between the sets, signed. Step 0 (the same item) separately. Value = share of steps 1 or 2 among steps of at least 1."
+null = "With the same code: N1 the wheel dealt as `matched` (`box.wheel.dealt_items`), 500 draws; N2 the items of ring 1 in random order, 500 draws; N3 words shuffled within the line, 200 draws. The verdict rests only on N1 and N2. N1 and N2 both keep the word sets, and so every step 0."
+control = "`box.control`, registration before measuring the manuscript (sha256 of the rule in the output `walk_run.txt`). Planted texts of the shape of f66r, 20 of each: P1 the finger walks along ring 1 by a step of −2 to +2 items per word, word = beginning of an item (2 to 4 units) + ending of an item of ring 4; P2 the finger jumps randomly; the walk only in half, a third and a fifth of the words. PASSED: P1 found in 20 of 20, P2 in 0 of 20. Sensitivity threshold: walk in half of the words 18 of 20, in a third 6 of 20, in a fifth 3 of 20."
+script = "workbench/b0/2026-11-25_poradi/order_common.py (measure, nulls, planted text), order_walk.py (registration, check, manuscript, axes, steps, lines), order_break.py (post hoc view of the break), test_order_common.py"
 commit = "see git log"
-verdikt = "No (check passed): word starts do not walk along ring 1. The \"no\" reaches walking at half the words; walking at a third of the words and a weaker measure it does not see."
-vysledek = "f66r: 0.225 (16 steps of 1 or 2 out of 71 pairs that move; 27 pairs stand on the same item), N1 0.160 ± 0.090 (p 0.279), N2 0.172 ± 0.097 (p 0.331), N3 0.222 (p 0.458). With the direction 7, against the direction 9. Planted walk P1 0.64 to 0.86. Other pages: f80r 0.119, f85r1 0.152, f85r2 0.053, f58r 0.045, f49v 0.000 (only 2 pairs), none above the mean of both nulls. Ring 3 on f66r: 0.206 (N1 0.175, p 0.257; N2 0.220, p 0.545)."
-fakta = ["I404"]
-soubory = ["walk_run.txt", "break_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (worktree poradi_1125), 25 Nov 2026"
+verdict = "No (check passed): word starts do not walk along ring 1. The \"no\" reaches walking at half the words; walking at a third of the words and a weaker measure it does not see."
+result = "f66r: 0.225 (16 steps of 1 or 2 out of 71 pairs that move; 27 pairs stand on the same item), N1 0.160 ± 0.090 (p 0.279), N2 0.172 ± 0.097 (p 0.331), N3 0.222 (p 0.458). With the direction 7, against the direction 9. Planted walk P1 0.64 to 0.86. Other pages: f80r 0.119, f85r1 0.152, f85r2 0.053, f58r 0.045, f49v 0.000 (only 2 pairs), none above the mean of both nulls. Ring 3 on f66r: 0.206 (N1 0.175, p 0.257; N2 0.220, p 0.545)."
+facts = ["I404"]
+files = ["walk_run.txt", "break_run.txt"]
+data_in_git = true
+filled = "builder (worktree poradi_1125), 25 Nov 2026"
 ```
 
 **Where this comes from.** RemoteFox, 25 Nov 2026 (chat of the wheel agent): "maybe you have some specific output words, so from qokar you copy qo or qok sometimes more times, because you don't jump randomly along circle 1." The idea that the scribe walked along neighbouring items and that a letter of the plaintext was a step is a hypothesis of the wheel agent, not his. All the axes below are choices of the agents.

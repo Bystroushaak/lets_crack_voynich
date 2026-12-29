@@ -1,20 +1,20 @@
 # Words that no layout of the wheel writes (11 Nov 2026)
 
 ```toml
-jmeno = "never"
-datum = 2026-11-11
-co = "A list of row members for which none of the 240 combinations of three-disc layout, rule for the sign under the mark and wiring has a way (a word of one to three pieces at one position). For each, what would write it: an extra piece, one skipped sign, two swapped neighbouring signs, and in how many combinations."
-otazka = "Which words can never be written and what do they have in common?"
-mira = "Number of combinations under which a member has no way; for members without a way in all 240 the kind of edit that helps in at least half of the combinations."
-nula = "None; it is a list of places to inspect. The comparison with the words that are written is in `../2026-11-11_left_out/`."
-kontrola = "Planted text no. `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py never"
+name = "never"
+date = 2026-11-11
+what = "A list of row members for which none of the 240 combinations of three-disc layout, rule for the sign under the mark and wiring has a way (a word of one to three pieces at one position). For each, what would write it: an extra piece, one skipped sign, two swapped neighbouring signs, and in how many combinations."
+question = "Which words can never be written and what do they have in common?"
+measure = "Number of combinations under which a member has no way; for members without a way in all 240 the kind of edit that helps in at least half of the combinations."
+null = "None; it is a list of places to inspect. The comparison with the words that are written is in `../2026-11-11_left_out/`."
+control = "Planted text no. `tests/analysis/test_line_ways.py`."
+script = "scripts/analysis/kolo/line_ways.py never"
 commit = "4e17b3f2"
-verdikt = "list: 161 members of 1,175 are written by no combination; they mostly share `ch` or `sh` inside the word (reading)"
-vysledek = "Of 1,175 row members: 559 are written by every combination, 310 by the majority, 145 by a minority, 161 by none (153 distinct, almost all once in the text). Of those 161, 58 % have `ch` or `sh` somewhere other than at the start (other words 14 %), 48 % have 7 or more signs (others 9 %). The most common single edit that helps: dropping `ch` inside (29 words), `ch` at the start (19), `e` inside (15), `sh` inside (14), `q` at the start (12)."
-fakta = ["I307"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "list: 161 members of 1,175 are written by no combination; they mostly share `ch` or `sh` inside the word (reading)"
+result = "Of 1,175 row members: 559 are written by every combination, 310 by the majority, 145 by a minority, 161 by none (153 distinct, almost all once in the text). Of those 161, 58 % have `ch` or `sh` somewhere other than at the start (other words 14 %), 48 % have 7 or more signs (others 9 %). The most common single edit that helps: dropping `ch` inside (29 words), `ch` at the start (19), `e` inside (15), `sh` inside (14), `q` at the start (12)."
+facts = ["I307"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Only the pages in his reading: f66r, f58r, f49v, f85r1.

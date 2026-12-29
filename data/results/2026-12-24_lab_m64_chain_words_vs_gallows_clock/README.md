@@ -1,22 +1,22 @@
 # M64: 1-Step Word Chain (`chain_words`) & Berkson-Collider (`+next_gal`) Audit of M62
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m64_chain_words_vs_gallows_clock"
-rodina = "astrolab_lab"
-co = "A stateless 1-step word chain (chain_words book-wide and chain_grp(I,H) preserving section and hand) used as a null for the within-line gallows clocks, prefix split and t->t stickiness of M62, with a Berkson collider control (+next_gal, +next_qo, +prev_gal, +prev_y)."
-otazka = "How much of M62's within-line gallows clocks (t/(k+t), has_ee, end_edy), int_gal=4 climb, prefix split (qo-/o-) and t->t stickiness is reproduced by a stateless 1-step Markov word chain, and what survives Berkson collider control?"
-mira = "Within-line gallows-clock metrics (BASE/BERK bG, int_gal=4 g3-g0 climb, PREF split, STICK gap=1 and gap>=2) on Currier B, ZL and IT, as the count of chain runs out of 30 (p/30) that reach the real value."
-nula = "30 runs of chain_word (1-step chain, book-wide) and 30 runs of chain_grp(I,H) (1-step chain preserving section and hand)."
-kontrola = "PLANT_CHAIN_PLUS_CLOCK (M64ChainPlusClockWheel, 100% RT on 22,921 words) clears 30x chain_word at 0/30 on BASE/BERK t bG, BASE/BERK ee bG and the int_gal=4 t climb; passed."
-skript = "data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"
-verdikt = "partly"
-vysledek = "end_edy, ee refill, gap=1 stickiness and ~60% of the raw ee drop are Berkson artifacts of the 1-step seam, while three signals survive at 0/30 on ZL and IT against both chains: int_gal=4 t climb +15.48/+15.32 vs +3.32/+3.11, PREF qo- ee BERK -3.94/-3.91 vs -1.02/-0.86, STICK t gap>=2 +3.06/+2.31 vs -2.66/-1.90."
-fakta = ["I680"]
-skripty = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m64_chain_words_vs_gallows_clock"
+family = "astrolab_lab"
+what = "A stateless 1-step word chain (chain_words book-wide and chain_grp(I,H) preserving section and hand) used as a null for the within-line gallows clocks, prefix split and t->t stickiness of M62, with a Berkson collider control (+next_gal, +next_qo, +prev_gal, +prev_y)."
+question = "How much of M62's within-line gallows clocks (t/(k+t), has_ee, end_edy), int_gal=4 climb, prefix split (qo-/o-) and t->t stickiness is reproduced by a stateless 1-step Markov word chain, and what survives Berkson collider control?"
+measure = "Within-line gallows-clock metrics (BASE/BERK bG, int_gal=4 g3-g0 climb, PREF split, STICK gap=1 and gap>=2) on Currier B, ZL and IT, as the count of chain runs out of 30 (p/30) that reach the real value."
+null = "30 runs of chain_word (1-step chain, book-wide) and 30 runs of chain_grp(I,H) (1-step chain preserving section and hand)."
+control = "PLANT_CHAIN_PLUS_CLOCK (M64ChainPlusClockWheel, 100% RT on 22,921 words) clears 30x chain_word at 0/30 on BASE/BERK t bG, BASE/BERK ee bG and the int_gal=4 t climb; passed."
+script = "data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"
+verdict = "partly"
+result = "end_edy, ee refill, gap=1 stickiness and ~60% of the raw ee drop are Berkson artifacts of the 1-step seam, while three signals survive at 0/30 on ZL and IT against both chains: int_gal=4 t climb +15.48/+15.32 vs +3.32/+3.11, PREF qo- ee BERK -3.94/-3.91 vs -1.02/-0.86, STICK t gap>=2 +3.06/+2.31 vs -2.66/-1.90."
+facts = ["I680"]
+scripts = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/machine.py"]
+files = ["data/results/2026-12-24_lab_m64_chain_words_vs_gallows_clock/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m64_chain_words_vs_gallows_clock, lab code M64), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

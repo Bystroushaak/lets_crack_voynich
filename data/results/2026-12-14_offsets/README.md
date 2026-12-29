@@ -1,23 +1,23 @@
 # Do the two f111r.17 patterns survive different offsets?
 
 ```toml
-jmeno = "offsets"
-datum = 2026-12-14
-rodina = "astra"
-co = "Vary the two offsets of the I489 reader and recheck the I499 equality patterns"
-otazka = "Which settings can write the observation, and which require exactly the two patterns at the fixed cuts?"
-mira = "Counts of admissible offsets, mandatory cuts and sets of one or two equality patterns in a grid of 4,624 settings."
-nula = "Swap the two interior groups chey and kal, preserving both endpoints, lengths and character inventory."
-kontrola = "Rebuild 31 offset pairs from absolute pointers and compare 124 classifications. Check that the longer reading can only restrict the shorter one."
-skript = "data/results/2026-12-14_offsets/check_offsets.py"
-skripty = ["data/results/2026-12-14_offsets/check_offsets.py", "data/results/2026-12-14_offsets/data_offsets.py", "data/results/2026-12-14_offsets/offsets.cpp"]
+name = "offsets"
+date = 2026-12-14
+family = "astra"
+what = "Vary the two offsets of the I489 reader and recheck the I499 equality patterns"
+question = "Which settings can write the observation, and which require exactly the two patterns at the fixed cuts?"
+measure = "Counts of admissible offsets, mandatory cuts and sets of one or two equality patterns in a grid of 4,624 settings."
+null = "Swap the two interior groups chey and kal, preserving both endpoints, lengths and character inventory."
+control = "Rebuild 31 offset pairs from absolute pointers and compare 124 classifications. Check that the longer reading can only restrict the shorter one."
+script = "data/results/2026-12-14_offsets/check_offsets.py"
+scripts = ["data/results/2026-12-14_offsets/check_offsets.py", "data/results/2026-12-14_offsets/data_offsets.py", "data/results/2026-12-14_offsets/offsets.cpp"]
 commit = "8410f761"
-verdikt = "partly"
-vysledek = "The complete line admits 738 settings. Only (13,32) requires exactly the pair discovered there. Fourteen settings give some pair on the line and 31 do so on the swap."
-fakta = ["I503"]
-soubory = ["check_offsets_run.txt", "scan.tsv", "swap.tsv"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "The complete line admits 738 settings. Only (13,32) requires exactly the pair discovered there. Fourteen settings give some pair on the line and 31 do so on the swap."
+facts = ["I503"]
+files = ["check_offsets_run.txt", "scan.tsv", "swap.tsv"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** The two equality patterns found in [I499](../2026-12-14_anchors/README.md) depend on the offset pair at which they were discovered. Of 4,624 settings, 738 can write the complete f111r.17 run given free input. Exactly one of these, (13,32), forces that pair and no other patterns. The patterns were selected there, so this is a sensitivity result. It cannot identify the key.

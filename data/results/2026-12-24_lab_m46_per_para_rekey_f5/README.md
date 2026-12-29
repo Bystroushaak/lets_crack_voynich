@@ -1,22 +1,22 @@
 # M46: Per-folio / per-paragraph re-keyed wheel and strict within-paragraph `F5_distinct (A != B)`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m46_per_para_rekey_f5"
-rodina = "astrolab_lab"
-co = "Five reversible re-keyed machines (per-folio and per-paragraph wheels over medieval Latin, Italian and Hebrew corpora fitted to the geometry of 83 folios and 485 paragraphs of Currier B ZL), tested against Currier B ZL and IT."
-otazka = "What if the wheel key changes with every folio or every paragraph, so that the global dF5_typ and ODD -> EVEN drop?"
-mira = "Within-folio and within-paragraph F5_distinct (A != B) dTok / dTyp, RARE (>top15) pairs within a paragraph, and the dictionary overlap of neighbouring paragraphs XPara15."
-nula = "100x matched shuffle (null SHUF_B_PARA_NULL)."
-kontrola = "5 re-keyed machines round-trip 100 % on 485/485 paragraphs; authentic medieval corpora keep RARE (>top15) within a paragraph at +1.38 to +4.68 pp (0/100), control passed."
-skript = "data/results/2026-12-24_lab_m46_per_para_rekey_f5/machine.py"
-verdikt = "no"
-vysledek = "Currier B [COL] RARE (>top15) within a paragraph 0.29% vs 0.17% (+0.12 pp, 6/100) ZL and 0.25% vs 0.15% (+0.09 pp, 8/100) IT, XPara15 31.1 % / 30.7 % against 0.2-1.3 % for the per-paragraph re-keyed machines."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m46_per_para_rekey_f5/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m46_per_para_rekey_f5/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m46_per_para_rekey_f5"
+family = "astrolab_lab"
+what = "Five reversible re-keyed machines (per-folio and per-paragraph wheels over medieval Latin, Italian and Hebrew corpora fitted to the geometry of 83 folios and 485 paragraphs of Currier B ZL), tested against Currier B ZL and IT."
+question = "What if the wheel key changes with every folio or every paragraph, so that the global dF5_typ and ODD -> EVEN drop?"
+measure = "Within-folio and within-paragraph F5_distinct (A != B) dTok / dTyp, RARE (>top15) pairs within a paragraph, and the dictionary overlap of neighbouring paragraphs XPara15."
+null = "100x matched shuffle (null SHUF_B_PARA_NULL)."
+control = "5 re-keyed machines round-trip 100 % on 485/485 paragraphs; authentic medieval corpora keep RARE (>top15) within a paragraph at +1.38 to +4.68 pp (0/100), control passed."
+script = "data/results/2026-12-24_lab_m46_per_para_rekey_f5/machine.py"
+verdict = "no"
+result = "Currier B [COL] RARE (>top15) within a paragraph 0.29% vs 0.17% (+0.12 pp, 6/100) ZL and 0.25% vs 0.15% (+0.09 pp, 8/100) IT, XPara15 31.1 % / 30.7 % against 0.2-1.3 % for the per-paragraph re-keyed machines."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m46_per_para_rekey_f5/machine.py"]
+files = ["data/results/2026-12-24_lab_m46_per_para_rekey_f5/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m46_per_para_rekey_f5, lab code M46), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,25 +1,25 @@
 # 2026-10-22 solverkolo_motion_m3
 
 ```toml
-jmeno = "solverkolo_motion_m3"
-datum = 2026-10-22
+name = "solverkolo_motion_m3"
+date = 2026-10-22
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = "solverkolo"
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "solverkolo"
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["solverkolo_motion_m3_jobs.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["solverkolo_motion_m3_jobs.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

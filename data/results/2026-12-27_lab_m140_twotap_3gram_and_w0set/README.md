@@ -1,22 +1,22 @@
 # M140: 3-word slice test (`TWOTAP_1L` / `R17_2TAP`) + `w0` as a visible `SET` key (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m140_twotap_3gram_and_w0set"
-rodina = "astrolab_lab"
-co = "A 3-word slice test (TWOTAP_1L / R17_2TAP) and a test of w0 as a visible SET key (agreement of w1, w2, (w1, w2) inside lines with the same w0)."
-otazka = "Does the visible first word w0 carry the SET setting of a 2-tap machine, and does a 3-word slice M_u[w_{t-2}, w_t] at fixed w_{t-1}=u show a 2-tap?"
-mira = "Agreement of w1, w2 and (w1, w2) per 1k in lines sharing the exact w0 (z, p out of 80), MI(h0, h2) on BODY_OFFDIAG; the 3-word slice as Chi2 z, Imag, OffD, s1^2."
-nula = "80x folio+seam null; 80x exact Markov null for the 3-word slice."
-kontrola = "100 % RT assert on all 6 plant controls (19 s run): the w0=SET plants pass on w1/1k (z = +3.1 / +3.5, 0-1/80); for TWOTAP_1L the 3-word slice has no power (PLANT_2T_1L_LAT / ITA Chi2 z = +0.16 / -0.78, Imag -0.12 / +0.43; only GER Imag +2.54)."
-skript = "data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/machine.py"
-verdikt = "no"
-vysledek = "A visible w0 as the SET key of a 2-tap (TWOTAP_1L and R17_2TAP) fails (PLANT +3.1/+3.5 vs B +0.9/+1.6 on w1/1k, w12 zero: ZL 0.2 (z -0.4, p 61/80), IT 0.0 (z -1.2, p 80/80)); an invisible 2-tap with a random key stays below the power threshold even for 3-word slices because the triples are sparse (351-379 triples over 15 slices)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m140_twotap_3gram_and_w0set"
+family = "astrolab_lab"
+what = "A 3-word slice test (TWOTAP_1L / R17_2TAP) and a test of w0 as a visible SET key (agreement of w1, w2, (w1, w2) inside lines with the same w0)."
+question = "Does the visible first word w0 carry the SET setting of a 2-tap machine, and does a 3-word slice M_u[w_{t-2}, w_t] at fixed w_{t-1}=u show a 2-tap?"
+measure = "Agreement of w1, w2 and (w1, w2) per 1k in lines sharing the exact w0 (z, p out of 80), MI(h0, h2) on BODY_OFFDIAG; the 3-word slice as Chi2 z, Imag, OffD, s1^2."
+null = "80x folio+seam null; 80x exact Markov null for the 3-word slice."
+control = "100 % RT assert on all 6 plant controls (19 s run): the w0=SET plants pass on w1/1k (z = +3.1 / +3.5, 0-1/80); for TWOTAP_1L the 3-word slice has no power (PLANT_2T_1L_LAT / ITA Chi2 z = +0.16 / -0.78, Imag -0.12 / +0.43; only GER Imag +2.54)."
+script = "data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/machine.py"
+verdict = "no"
+result = "A visible w0 as the SET key of a 2-tap (TWOTAP_1L and R17_2TAP) fails (PLANT +3.1/+3.5 vs B +0.9/+1.6 on w1/1k, w12 zero: ZL 0.2 (z -0.4, p 61/80), IT 0.0 (z -1.2, p 80/80)); an invisible 2-tap with a random key stays below the power threshold even for 3-word slices because the triples are sparse (351-379 triples over 15 slices)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/machine.py"]
+files = ["data/results/2026-12-27_lab_m140_twotap_3gram_and_w0set/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m140_twotap_3gram_and_w0set), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`, `2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec`.

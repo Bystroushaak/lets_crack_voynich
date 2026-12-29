@@ -1,20 +1,20 @@
 # 2026-11-18 move_reader
 
 ```toml
-jmeno = "move_reader"
-datum = 2026-11-18
-co = "Is a word a move of the wheel? A reader for a cipher with a state, tried on the text"
-otazka = "When a symbol of the text does not mark a letter but a move along the row (the plaintext letter is the place that was reached), or when after a word in `-y` it marks a place and otherwise a move: does the order of words in a line carry a language?"
-mira = "A word cut into units (prefix, core, number of `e`, ending; A13, A16), a unit as symbols by a scheme. A hidden chain of letters in 17 classes with a bigram of the language (`box.battery.models`), a table [move or letter][symbol] learned by EM from eight random starts. Log2 likelihood of the text per symbol for the reader `move` (symbol = move), `letter` (symbol = letter) and for schemes with a seam `seam` (after `-y`, `-d` and at the start of a line a place, otherwise a move)."
-nula = "The words of each line in another order, learned anew by the same code. Plus texts drawn from the chain of symbols of the manuscript itself (`chain`): only the link of a symbol to the previous symbol, nothing else."
-kontrola = "Latin outside the model written as the reader reads (moves with homophones; without a state with homophones; by the seam), the same lines and number of symbols as the text; the reader must return the letters. tests/analysis/test_move_reader.py"
-skript = "scripts/analysis/slovo/move_reader.py"
+name = "move_reader"
+date = 2026-11-18
+what = "Is a word a move of the wheel? A reader for a cipher with a state, tried on the text"
+question = "When a symbol of the text does not mark a letter but a move along the row (the plaintext letter is the place that was reached), or when after a word in `-y` it marks a place and otherwise a move: does the order of words in a line carry a language?"
+measure = "A word cut into units (prefix, core, number of `e`, ending; A13, A16), a unit as symbols by a scheme. A hidden chain of letters in 17 classes with a bigram of the language (`box.battery.models`), a table [move or letter][symbol] learned by EM from eight random starts. Log2 likelihood of the text per symbol for the reader `move` (symbol = move), `letter` (symbol = letter) and for schemes with a seam `seam` (after `-y`, `-d` and at the start of a line a place, otherwise a move)."
+null = "The words of each line in another order, learned anew by the same code. Plus texts drawn from the chain of symbols of the manuscript itself (`chain`): only the link of a symbol to the previous symbol, nothing else."
+control = "Latin outside the model written as the reader reads (moves with homophones; without a state with homophones; by the seam), the same lines and number of symbols as the text; the reader must return the letters. tests/analysis/test_move_reader.py"
+script = "scripts/analysis/slovo/move_reader.py"
 commit = "see git log"
-verdikt = "no: the manuscript has under the shift reader a tenth of what planted Latin has, and a text drawn only from the linkage of neighbouring symbols of the manuscript gives the same or more; the mixed reader by seam nothing"
-fakta = ["I338"]
-soubory = ["move_reader_chain_run.txt", "move_reader_core_by_seam_eight_seam_run.txt", "move_reader_core_his_run.txt", "move_reader_core_eight_both_run.txt", "move_reader_front_eight_run.txt", "move_reader_unit_eight_run.txt", "move_reader_front_by_seam_eight_seam_run.txt", "move_reader_languages_run.txt", "move_reader_core_by_seam_eight_run.txt", "move_reader_front_by_seam_eight_run.txt", "move_reader_core_eight_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 18 Nov 2026)"
+verdict = "no: the manuscript has under the shift reader a tenth of what planted Latin has, and a text drawn only from the linkage of neighbouring symbols of the manuscript gives the same or more; the mixed reader by seam nothing"
+facts = ["I338"]
+files = ["move_reader_chain_run.txt", "move_reader_core_by_seam_eight_seam_run.txt", "move_reader_core_his_run.txt", "move_reader_core_eight_both_run.txt", "move_reader_front_eight_run.txt", "move_reader_unit_eight_run.txt", "move_reader_front_by_seam_eight_seam_run.txt", "move_reader_languages_run.txt", "move_reader_core_by_seam_eight_run.txt", "move_reader_front_by_seam_eight_run.txt", "move_reader_core_eight_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 18 Nov 2026)"
 ```
 
 **Question.** RemoteFox about the wheel: "turn the wheel after every sign you write … the sign would tell me by how much". Taken literally: what is written does not say a letter, but by how many places of the row one goes from the previous letter to the next; the plaintext is a running sum along the line. Such a text has no letter frequencies and its neighbouring words do not follow on from each other, so a substitution solver does not read it. An independent review of the same night (a probe outside the repo) showed that a state after every piece is necessary: the manuscript has the same word right after itself as often as after shuffling, open texts almost never.

@@ -1,25 +1,25 @@
 # 2026-10-21 s3b_cands
 
 ```toml
-jmeno = "s3b_cands"
-datum = 2026-10-21
+name = "s3b_cands"
+date = 2026-10-21
 datum_zdroj = "mtime of the oldest file (not versioned)"
-rodina = ""
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "not written"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["s3b_cands_0728.txt", "s3b_cands_0827.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["s3b_cands_0728.txt", "s3b_cands_0827.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

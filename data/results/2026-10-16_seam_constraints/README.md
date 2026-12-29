@@ -1,25 +1,25 @@
 # 2026-10-16 seam_constraints
 
 ```toml
-jmeno = "seam_constraints"
-datum = 2026-10-16
+name = "seam_constraints"
+date = 2026-10-16
 datum_zdroj = "git: commit 223ed9de, which added the oldest file"
-rodina = ""
-co = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched?"
-otazka = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched? (RemoteFox, 16 Oct 2026: \"the opposite of bruteforce ... you look at the wheel and the manuscript ... you set it up as constraints and then you cut off whole families and branches that do not satisfy those constraints or cannot satisfy them\"; \"from the table of seams alone one can already deduce what it cannot be\".)"
-mira = "not written"
-nula = "the controls below; there is no null of the manuscript itself, the bound plays its part."
-kontrola = "for every language, unit and grouping, two texts in the skeleton of the odd pages (same pages, lines, places), the plain units of the language laid in order on the words: sound a member of the family: per group a random f and g (every letter its glyph drawn from the manuscript's shares of ends and starts); must NOT be cut, or the bound is wrong power the same, then every start redrawn from the manuscript's start given the end before it (even pages): a seam state of the manuscript's strength; must be cut, else the test is blind for this language and a manuscript \"not cut\" says nothing (\"slabé\")"
-skript = "scripts/archive/seam_constraints.py"
-skripty = ["scripts/archive/seam_constraints.py"]
+family = ""
+what = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched?"
+question = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched? (RemoteFox, 16 Oct 2026: \"the opposite of bruteforce ... you look at the wheel and the manuscript ... you set it up as constraints and then you cut off whole families and branches that do not satisfy those constraints or cannot satisfy them\"; \"from the table of seams alone one can already deduce what it cannot be\".)"
+measure = "not written"
+null = "the controls below; there is no null of the manuscript itself, the bound plays its part."
+control = "for every language, unit and grouping, two texts in the skeleton of the odd pages (same pages, lines, places), the plain units of the language laid in order on the words: sound a member of the family: per group a random f and g (every letter its glyph drawn from the manuscript's shares of ends and starts); must NOT be cut, or the bound is wrong power the same, then every start redrawn from the manuscript's start given the end before it (even pages): a seam state of the manuscript's strength; must be cut, else the test is blind for this language and a manuscript \"not cut\" says nothing (\"slabé\")"
+script = "scripts/archive/seam_constraints.py"
+scripts = ["scripts/archive/seam_constraints.py"]
 commit = "223ed9de"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["seam_constraints_jobs.txt", "seam_constraints_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["seam_constraints_jobs.txt", "seam_constraints_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched?

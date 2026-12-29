@@ -1,22 +1,22 @@
 # M98 (Task 26): The literal `f57v` (10 `v`-beaks + `308°` + slicing of `1–4` signs) against `Hand 4` (Astro/Zodiac)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m98_f57v_10beaks_vs_hand4_astro"
-rodina = "astrolab_lab"
-co = "The literal `f57v` (10 `v`-beaks, mark `308°`, slicing of 1-4 signs) tested against `Hand 4` (Astro/Zodiac), the Zodiac and Astro sections and Currier B, by radial 2-piece alignment and 10-beak alignment."
-otazka = "Does the radial 2-piece and 10-beak alignment of the literal `f57v` hold on `Hand 4`, `Zodiac` and `Astro`, and which part of the book does the vocabulary of `f57v` belong to?"
-mira = "`RAD2P_Tok`, `RAD2P_Typ`, `BEAK10` (excess in pp and p/300) on `Hand 4`, `Zodiac` rings and `Astro`; then a whole-book scan (`f1r..f116v`) by distance and `PME` match of the vocabulary of `f57v`."
-nula = "`300x` pure circular rotation of `R1, R3, R4` (the independent rotation of the rings keeps the geometry of the gaps and the size of the tables, `1 411` vs `1 327`)."
-kontrola = "100 % RT `PLANT_F57V` (`Hand 4`, `1 768` tokens): `RAD2P_Tok` sees `100 %` (`0/300`), `30 %` (`0/300`) and `10 %` (`6/300`); `RAD2P_Typ` and `BEAK10` see `100 %` (`0–2/300`) and `30 %` (`12–17/300`); `RAD_PME` and `ADJ_PR` are weak at `≤30 %` (`56–122/300`) = not assessable at a low share."
-skript = "data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/machine.py"
-verdikt = "no"
-vysledek = "The radial 2-piece and 10-beak alignment of the literal `f57v` fails at `≥30 %` strength on `Hand 4`, `Zodiac` and `Astro` as well (`ZOD_RINGS` type coverage under the rotation null, `196/300`; `AST_ALL` negative, `178–186/300`), yet the vocabulary of `f57v` codicologically belongs to Astro/Zodiac `f68–f72` and the neighbouring `f58r/v` (nearest leaf `f70v1`, `Dist 12.9/10.5 %`, `PME 0.865`)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m98_f57v_10beaks_vs_hand4_astro"
+family = "astrolab_lab"
+what = "The literal `f57v` (10 `v`-beaks, mark `308°`, slicing of 1-4 signs) tested against `Hand 4` (Astro/Zodiac), the Zodiac and Astro sections and Currier B, by radial 2-piece alignment and 10-beak alignment."
+question = "Does the radial 2-piece and 10-beak alignment of the literal `f57v` hold on `Hand 4`, `Zodiac` and `Astro`, and which part of the book does the vocabulary of `f57v` belong to?"
+measure = "`RAD2P_Tok`, `RAD2P_Typ`, `BEAK10` (excess in pp and p/300) on `Hand 4`, `Zodiac` rings and `Astro`; then a whole-book scan (`f1r..f116v`) by distance and `PME` match of the vocabulary of `f57v`."
+null = "`300x` pure circular rotation of `R1, R3, R4` (the independent rotation of the rings keeps the geometry of the gaps and the size of the tables, `1 411` vs `1 327`)."
+control = "100 % RT `PLANT_F57V` (`Hand 4`, `1 768` tokens): `RAD2P_Tok` sees `100 %` (`0/300`), `30 %` (`0/300`) and `10 %` (`6/300`); `RAD2P_Typ` and `BEAK10` see `100 %` (`0–2/300`) and `30 %` (`12–17/300`); `RAD_PME` and `ADJ_PR` are weak at `≤30 %` (`56–122/300`) = not assessable at a low share."
+script = "data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/machine.py"
+verdict = "no"
+result = "The radial 2-piece and 10-beak alignment of the literal `f57v` fails at `≥30 %` strength on `Hand 4`, `Zodiac` and `Astro` as well (`ZOD_RINGS` type coverage under the rotation null, `196/300`; `AST_ALL` negative, `178–186/300`), yet the vocabulary of `f57v` codicologically belongs to Astro/Zodiac `f68–f72` and the neighbouring `f58r/v` (nearest leaf `f70v1`, `Dist 12.9/10.5 %`, `PME 0.865`)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/machine.py"]
+files = ["data/results/2026-12-25_lab_m98_f57v_10beaks_vs_hand4_astro/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m98_f57v_10beaks_vs_hand4_astro), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,25 +1,25 @@
 # 2026-10-11 f49v_figure
 
 ```toml
-jmeno = "f49v_figure"
-datum = 2026-10-11
+name = "f49v_figure"
+date = 2026-10-11
 datum_zdroj = "git: commit 01def21f, which added the oldest file"
-rodina = ""
-co = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11."
-otazka = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11 Oct 2026: a chapter on f49v like the one on f66r; the scan itself, under it the reading over the scan)."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f49v_figure.py"
-skripty = ["scripts/figures/f49v_figure.py"]
+family = ""
+what = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11."
+question = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11 Oct 2026: a chapter on f49v like the one on f66r; the scan itself, under it the reading over the scan)."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f49v_figure.py"
+scripts = ["scripts/figures/f49v_figure.py"]
 commit = "01def21f"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f49v_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f49v_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11.

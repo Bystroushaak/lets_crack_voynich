@@ -1,22 +1,22 @@
 # `pointer-before-inputs` - a check of the cell of `TABLE.toml`
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_pointer_before_inputs"
-rodina = "astrolab_lab"
-co = "A check of the cell pointer-before-inputs of TABLE.toml (the rule inputs [10, 13] -> P1 after the space), on the clean pages f66r and f85r1 and in Currier B prose."
-otazka = "Does the rule inputs [10, 13] -> P1 after the space write the clean pages, and does it add anything over the seam-paired null in Currier B?"
-mira = "Number of mid-line words (col >= 1) forbidden by the rule on the clean pages and in Currier B prose; pair_pass and z against the seam_matched null (200x) with and without fix[10,13]."
-nula = "seam_matched null (200x), ZL + IT."
-kontrola = "Round-trip 200/200 for all 6 variants (switching off pointer-before-inputs raises unambiguity from 138/200 to 168/200); positive control PLANT_FIX from Frame.write: forbidden mid-line words (col >= 1) exactly 0/754 (0.00 %) (col = 0: 6/88 = 6.82 %); pair_pass against the seam_matched null 100.00 % vs 76.14 % ± 1.12 % (z = +21.34, p = 0/200)."
-skript = "data/results/2026-12-27_lab_pointer_before_inputs/machine.py"
-verdikt = "no"
-vysledek = "The rule inputs [10, 13] -> P1 forbids 17 mid-line words on the clean pages (15 on input 10, 2 on input 13: daiin, dy, ypchdy, ypchdar, rotaiin) and in Currier B 450 / 462 direct counterexamples (ZL 450/11701 = 3.85 %, IT 462/11319 = 4.08 %, against 0 in PLANT_FIX), and over the seam-paired null it adds nothing (across=1: ZL z = +1.67 vs no-fix +1.59, IT z = +0.95 vs +1.17); the cell is excluded."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_pointer_before_inputs/machine.py"]
-soubory = ["data/results/2026-12-27_lab_pointer_before_inputs/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_pointer_before_inputs"
+family = "astrolab_lab"
+what = "A check of the cell pointer-before-inputs of TABLE.toml (the rule inputs [10, 13] -> P1 after the space), on the clean pages f66r and f85r1 and in Currier B prose."
+question = "Does the rule inputs [10, 13] -> P1 after the space write the clean pages, and does it add anything over the seam-paired null in Currier B?"
+measure = "Number of mid-line words (col >= 1) forbidden by the rule on the clean pages and in Currier B prose; pair_pass and z against the seam_matched null (200x) with and without fix[10,13]."
+null = "seam_matched null (200x), ZL + IT."
+control = "Round-trip 200/200 for all 6 variants (switching off pointer-before-inputs raises unambiguity from 138/200 to 168/200); positive control PLANT_FIX from Frame.write: forbidden mid-line words (col >= 1) exactly 0/754 (0.00 %) (col = 0: 6/88 = 6.82 %); pair_pass against the seam_matched null 100.00 % vs 76.14 % ± 1.12 % (z = +21.34, p = 0/200)."
+script = "data/results/2026-12-27_lab_pointer_before_inputs/machine.py"
+verdict = "no"
+result = "The rule inputs [10, 13] -> P1 forbids 17 mid-line words on the clean pages (15 on input 10, 2 on input 13: daiin, dy, ypchdy, ypchdar, rotaiin) and in Currier B 450 / 462 direct counterexamples (ZL 450/11701 = 3.85 %, IT 462/11319 = 4.08 %, against 0 in PLANT_FIX), and over the seam-paired null it adds nothing (across=1: ZL z = +1.67 vs no-fix +1.59, IT z = +0.95 vs +1.17); the cell is excluded."
+facts = []
+scripts = ["data/results/2026-12-27_lab_pointer_before_inputs/machine.py"]
+files = ["data/results/2026-12-27_lab_pointer_before_inputs/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_pointer_before_inputs), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `table.py` of `data/results/2026-12-24_astrolab_lab/`.

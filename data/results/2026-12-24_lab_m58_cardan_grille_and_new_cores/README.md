@@ -1,22 +1,22 @@
 # M58: Cardan grille (Rugg 2004) vs 8 hard fingerprints of Currier B and a microscopic dissection of `NEW_CORE_M`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m58_cardan_grille_and_new_cores"
-rodina = "astrolab_lab"
-co = "Three reversible Cardan grille machines (RUGG_3HOLE, GRILLE_ROT4, GRILLE_WALK) over the authentic ODD 2D table P|M|E, plus a full decomposition of all 3 324 (ZL) / 3 246 (IT) Currier B hapaxes, including NEW_CORE_M."
-otazka = "Does any variant of the 2D Cardan grille (Rugg 2004) reproduce the 8 hard fingerprints of Currier B, and what are the hapaxes of Currier B made of?"
-mira = "8 hard fingerprints on ZL and IT (TTR / Hap%, E->P vs P->E, E->M|P, SH->q, P=3 / P=4 same-phase pair, sE1 / sM1 / sM2) and the share of each hapax class (GLUED_2, KNOWN_PME, GLUED_3WORDS, EDIT1_OF_KNOWN_M, PF_OF_KNOWN_M, RARE_OR_UNCERTAIN_CHAR, TRUE_ALIEN_CORE)."
-nula = "The author gives no separate null; the comparison is against Currier B ZL / IT itself."
-kontrola = "All three machines 100 % round-trip on 2 449/2 449 lines over the authentic ODD 2D table P|M|E; the author states no separate 0-plaintext control."
-skript = "data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/machine.py"
-verdikt = "no"
-vysledek = "The Cardan grille fell on 7 of 8 hard fingerprints (E->P vs P->E +152 vs +152, +145 vs +141, +74 vs +79 against +134 vs +8 on Currier B; SH->q +26.5 pp absent); only 185 (0.80 % of tokens) ZL / 228 (1.00 %) IT hapaxes are TRUE_ALIEN_CORE."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m58_cardan_grille_and_new_cores"
+family = "astrolab_lab"
+what = "Three reversible Cardan grille machines (RUGG_3HOLE, GRILLE_ROT4, GRILLE_WALK) over the authentic ODD 2D table P|M|E, plus a full decomposition of all 3 324 (ZL) / 3 246 (IT) Currier B hapaxes, including NEW_CORE_M."
+question = "Does any variant of the 2D Cardan grille (Rugg 2004) reproduce the 8 hard fingerprints of Currier B, and what are the hapaxes of Currier B made of?"
+measure = "8 hard fingerprints on ZL and IT (TTR / Hap%, E->P vs P->E, E->M|P, SH->q, P=3 / P=4 same-phase pair, sE1 / sM1 / sM2) and the share of each hapax class (GLUED_2, KNOWN_PME, GLUED_3WORDS, EDIT1_OF_KNOWN_M, PF_OF_KNOWN_M, RARE_OR_UNCERTAIN_CHAR, TRUE_ALIEN_CORE)."
+null = "The author gives no separate null; the comparison is against Currier B ZL / IT itself."
+control = "All three machines 100 % round-trip on 2 449/2 449 lines over the authentic ODD 2D table P|M|E; the author states no separate 0-plaintext control."
+script = "data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/machine.py"
+verdict = "no"
+result = "The Cardan grille fell on 7 of 8 hard fingerprints (E->P vs P->E +152 vs +152, +145 vs +141, +74 vs +79 against +134 vs +8 on Currier B; SH->q +26.5 pp absent); only 185 (0.80 % of tokens) ZL / 228 (1.00 %) IT hapaxes are TRUE_ALIEN_CORE."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/machine.py"]
+files = ["data/results/2026-12-24_lab_m58_cardan_grille_and_new_cores/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m58_cardan_grille_and_new_cores, lab code M58), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

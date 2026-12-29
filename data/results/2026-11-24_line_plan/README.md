@@ -1,21 +1,21 @@
 # 2026-11-24 line_plan
 
 ```toml
-jmeno = "line_plan"
-datum = 2026-11-24
-co = "A line as a planned unit (wall P5; I95, I321, A32, A33): drift of word classes along the line by absolute and relative position, an extra sign before the first word and `-m` of the last word, and the choice `o` / `y` / `qo` / nothing before a gallows (an addition by the coordinator after joint_spaces, section 6)"
-otazka = "Does the drift of classes (I95) hold the absolute position of a word, or one relative to the line length (the writer knew the length beforehand)? Which signs are \"extra\" on the first word of a line, are they signs of the row and do they agree with the f66r column? How much of the choice at the first position of a word remains after the position in the line and the end of the previous word?"
-mira = "(a) inner words of line pieces (without the first and last, as I95), score E 0 / EA 0.5 / A 1 and the share of `t` among words with `k`/`t`; slope per word inside lines of the same length, merged over short and over long lines, ratio short / long: 1 = absolute position, ~1.6 = relative. (b) word = unit + a type at least 3× more frequent and at least 5×; shares by position; extra signs against the f66r column (total variation distance). (c) choice: H(choice | gallows), gain of the surroundings after subtracting the null"
-nula = "(a) inner words of a piece shuffled (200 draws); (b) extra signs of inner words drawn in equal numbers; (c) choices dealt among words with the same basic surroundings (50 draws)"
-kontrola = "(a) planted drift by absolute and by relative position (100 draws): on ZL the bands 0.81 to 1.19 and 1.25 to 1.85 separate, on his pages not; (c) a choice given by position: 0.013 bit remains (ZL), free bit: 1.001 remains; Latin on ZL lines, ZL with words shuffled within a piece, lines wrapped elsewhere: drift 0 (z −0.6 to +0.9), `-m` 0.03 everywhere"
-skript = "workbench/b0/2026-11-24_meze/meze_line_plan.py, meze_choice_slot.py, meze_e_run.py"
+name = "line_plan"
+date = 2026-11-24
+what = "A line as a planned unit (wall P5; I95, I321, A32, A33): drift of word classes along the line by absolute and relative position, an extra sign before the first word and `-m` of the last word, and the choice `o` / `y` / `qo` / nothing before a gallows (an addition by the coordinator after joint_spaces, section 6)"
+question = "Does the drift of classes (I95) hold the absolute position of a word, or one relative to the line length (the writer knew the length beforehand)? Which signs are \"extra\" on the first word of a line, are they signs of the row and do they agree with the f66r column? How much of the choice at the first position of a word remains after the position in the line and the end of the previous word?"
+measure = "(a) inner words of line pieces (without the first and last, as I95), score E 0 / EA 0.5 / A 1 and the share of `t` among words with `k`/`t`; slope per word inside lines of the same length, merged over short and over long lines, ratio short / long: 1 = absolute position, ~1.6 = relative. (b) word = unit + a type at least 3× more frequent and at least 5×; shares by position; extra signs against the f66r column (total variation distance). (c) choice: H(choice | gallows), gain of the surroundings after subtracting the null"
+null = "(a) inner words of a piece shuffled (200 draws); (b) extra signs of inner words drawn in equal numbers; (c) choices dealt among words with the same basic surroundings (50 draws)"
+control = "(a) planted drift by absolute and by relative position (100 draws): on ZL the bands 0.81 to 1.19 and 1.25 to 1.85 separate, on his pages not; (c) a choice given by position: 0.013 bit remains (ZL), free bit: 1.001 remains; Latin on ZL lines, ZL with words shuffled within a piece, lines wrapped elsewhere: drift 0 (z −0.6 to +0.9), `-m` 0.03 everywhere"
+script = "workbench/b0/2026-11-24_meze/meze_line_plan.py, meze_choice_slot.py, meze_e_run.py"
 commit = "see git log"
-verdikt = "partly: the drift of classes E→A goes by absolute position (it counts words), the drift `k`→`t` by relative position (line length known in advance); the extra signs at the start of a line are 72 % signs of the row and closer to the column of f66r than the extra signs inside, but not identical; the choice before `k`/`t` still carries 0.99 of 1.13 bits after the position and the ending of the previous word (holds, the checks passed)"
-vysledek = "ZL: ratio of slopes short / long class 1.19 (abs band 0.81 to 1.19, rel 1.25 to 1.85), with benches 1.15, `t` 2.05 (rel 1.18 to 2.07); his pages without power (the bands overlap); extra sign + more common word first word 0.380, inside 0.180 (his pages 0.159 / 0.071); `-m` last 0.157, elsewhere 0.009 (his 0.239 / 0.014 to 0.030); the choice remains 0.988 bit (88 %), page +0.090, rest of the word +0.045, hand +0.038, first line of a paragraph +0.019; run of `e` 2+ after `k`/`t` falls along the line without the first word ZL −0.102 (z −9.7), B −0.115 (z −8.6), A −0.060 (z −4.0), the first word is not special (ZL −0.021 against the null −0.028)"
-fakta = ["I388"]
-soubory = ["line_plan_run.txt", "choice_slot_run.txt", "e_run_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
+verdict = "partly: the drift of classes E→A goes by absolute position (it counts words), the drift `k`→`t` by relative position (line length known in advance); the extra signs at the start of a line are 72 % signs of the row and closer to the column of f66r than the extra signs inside, but not identical; the choice before `k`/`t` still carries 0.99 of 1.13 bits after the position and the ending of the previous word (holds, the checks passed)"
+result = "ZL: ratio of slopes short / long class 1.19 (abs band 0.81 to 1.19, rel 1.25 to 1.85), with benches 1.15, `t` 2.05 (rel 1.18 to 2.07); his pages without power (the bands overlap); extra sign + more common word first word 0.380, inside 0.180 (his pages 0.159 / 0.071); `-m` last 0.157, elsewhere 0.009 (his 0.239 / 0.014 to 0.030); the choice remains 0.988 bit (88 %), page +0.090, rest of the word +0.045, hand +0.038, first line of a paragraph +0.019; run of `e` 2+ after `k`/`t` falls along the line without the first word ZL −0.102 (z −9.7), B −0.115 (z −8.6), A −0.060 (z −4.0), the first word is not special (ZL −0.021 against the null −0.028)"
+facts = ["I388"]
+files = ["line_plan_run.txt", "choice_slot_run.txt", "e_run_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
 **Question.** Wall P5 from the inventory of the wheel agent: "a line is just a wrapping" nobody tested. I95 (⚠): the classes of words by quadrants of the wheel go forward along the line, the share of A from the first inner word to the second last 33 → 52 %. The naive agent over ZL: 33 % of the first words are "one extra sign + a much more common word" (elsewhere ~10 %), the last word ends in `m` in 15.6 % against 0.9 %.

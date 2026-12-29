@@ -1,25 +1,25 @@
 # 2026-10-08 line_box_ends
 
 ```toml
-jmeno = "line_box_ends"
-datum = 2026-10-08
+name = "line_box_ends"
+date = 2026-10-08
 datum_zdroj = "git: commit bc60fb03, which added the oldest file"
-rodina = ""
-co = "Does the box of a line leave out writing at its ends?"
-otazka = "Does the box of a line leave out writing at its ends? (8 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/line_box_ends.py"
-skripty = ["scripts/archive/analysis/line_box_ends.py"]
+family = ""
+what = "Does the box of a line leave out writing at its ends?"
+question = "Does the box of a line leave out writing at its ends? (8 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/line_box_ends.py"
+scripts = ["scripts/archive/analysis/line_box_ends.py"]
 commit = "bc60fb03"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["line_box_ends.json", "line_box_ends_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["line_box_ends.json", "line_box_ends_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does the box of a line leave out writing at its ends?

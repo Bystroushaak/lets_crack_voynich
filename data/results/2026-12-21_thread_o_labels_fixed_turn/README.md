@@ -1,27 +1,27 @@
 # Dominant `o-` Standalone Labels at One Fixed Turn on `box.wheel.thread` (`popisek_jako_radek`) (I638)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_o_labels_fixed_turn"
-rodina = "thread_wheel"
-co = "Direct fixed-turn test of the dominant o- standalone label case left undecided by I637 (popisek_jako_radek, Form (a), 621 ZL / 519 IT o-start labels across 5 scopes: strict same-hand+length-matched H1, H2, H12 with zero cross-hand fallback, plus length-matched H4 and ALL) directly on box.wheel.thread (12|34 at 1-deg resolution for both stripped rest and whole labels; 3-disc 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 for rest on H12 and ALL; PROTOTYPE_CUTS = {whole, left, right}, CLEAN), using width-adjusted excess above the 360-deg / torus average: Part 1 tests the drawn null position delta=0 deg and canonical quadrants {0, 90, 180, 270 deg} (zero free d_0); Part 2 tests any single fixed turn delta* / (d1*, d2*) via peak excess and out-of-sample even->odd unique-type excess"
-otazka = "Do stripped remainders rest (or whole words) of standalone o- labels concentrate at one fixed turn on box.wheel.thread — specifically at delta=0 deg / {0, 90, 180, 270 deg} (Part 1) or at any single fixed delta* / (d1*, d2*) (Part 2, width-adjusted) — more strongly than across the remaining turns, 200x ARC_SHIFT, and 200x length/hand-matched running-text interior o- words (PROSE_O_MATCHED)?"
-mira = "Pre-registered H_o_label_fixed_turn: Part 1 passes iff an evaluable metric clears >= 196/200 against both PROSE_O_MATCHED and ARC_SHIFT (plus angle rank >= 352/359 for 0 deg) in both ZL and IT; Part 2 passes iff an evaluable metric (peak_excess_type or oos_type_excess) clears >= 196/200 against both nulls in both ZL and IT"
-nula = "200x PROSE_O_MATCHED (running-text interior o- tokens matched without replacement to each label's exact (hand, len) with ZERO cross-hand fallback on H1, H2, H12, and corpus-wide length-matched for H4) and 200x ARC_SHIFT (independent circular/toroidal shift per unique rest/whole type)"
-kontrola = "Pre-registered exact real-density controls (PLANT_0_100, PLANT_0_50, PLANT_FIX_100, PLANT_FIX_50) across all 10 12|34 cells and all 6 3-disc cells: 10/10 12|34 cells and 6/6 3-disc cells pass 200/200 on both PROSE_O_MATCHED and ARC_SHIFT (and 359/359 angle rank for 0 deg) at 100% signal; at 50% sparse signal, 9/10 12|34 cells pass PLANT_0_50 at 200/200 and rest H1, H4, ALL pass PLANT_FIX_50 at 199-200/200"
-skript = "data/results/2026-12-21_thread_o_labels_fixed_turn/thread_o_labels_fixed_turn.py"
-verdikt = "partly"
-vysledek = "For Hands 1 and 2 (202 of 621 ZL / 199 of 519 IT o-labels) labels read like same-hand prose o-words under box.wheel.thread (12|34 & 3-disc): no label-specific setting; for Hand 4 (417 of 621 ZL / 319 of 519 IT) the question is not decidable against prose because Hand 4 has almost none (92/87 prose o-words; against corpus-wide prose, rest H4 sits at 187/200 ZL and 197/200 IT at 0 deg). Across all 10/10 12|34 cells and 6/6 3-disc cells, pre-registered exact real-density controls pass 200/200, while 0/10 12|34 cells and 0/6 3-disc cells pass Part 1 or Part 2 in both ZL and IT (H1/H2/H12 ex0_ty 98-164/200 ZL & 144-194/200 IT; pk_ty 33-166/200; oos_ty_ex 138-171/200; 0/20 12|34 rows clear 175/200 on peak_excess_type against prose). Separate side finding (untested against a reshuffled wheel): remainders of o-words (labels in all hands, prose in Hands 1 and 2) peak at the drawn relative disc position (delta = 0 deg), angle rank 353 to 359 of 359 (H1 357/354, H2 353/357, H4 358/359, ALL 357/359; H1/H2 prose peaks at 359 deg / 0 deg). Testing that side finding requires a reshuffled-wheel null and non-o- words (not ARC_SHIFT). Does not test Form (b) o+X outside the thread model, 4-disc 1|2|3|4, two-position thread words, or non-thread procedures."
-fakta = ["I638"]
-skripty = ["data/results/2026-12-21_thread_o_labels_fixed_turn/thread_o_labels_fixed_turn.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_o_labels_fixed_turn"
+family = "thread_wheel"
+what = "Direct fixed-turn test of the dominant o- standalone label case left undecided by I637 (popisek_jako_radek, Form (a), 621 ZL / 519 IT o-start labels across 5 scopes: strict same-hand+length-matched H1, H2, H12 with zero cross-hand fallback, plus length-matched H4 and ALL) directly on box.wheel.thread (12|34 at 1-deg resolution for both stripped rest and whole labels; 3-disc 1|2|34, 1|23|4, 12|3|4 at 5-deg 72x72 for rest on H12 and ALL; PROTOTYPE_CUTS = {whole, left, right}, CLEAN), using width-adjusted excess above the 360-deg / torus average: Part 1 tests the drawn null position delta=0 deg and canonical quadrants {0, 90, 180, 270 deg} (zero free d_0); Part 2 tests any single fixed turn delta* / (d1*, d2*) via peak excess and out-of-sample even->odd unique-type excess"
+question = "Do stripped remainders rest (or whole words) of standalone o- labels concentrate at one fixed turn on box.wheel.thread — specifically at delta=0 deg / {0, 90, 180, 270 deg} (Part 1) or at any single fixed delta* / (d1*, d2*) (Part 2, width-adjusted) — more strongly than across the remaining turns, 200x ARC_SHIFT, and 200x length/hand-matched running-text interior o- words (PROSE_O_MATCHED)?"
+measure = "Pre-registered H_o_label_fixed_turn: Part 1 passes iff an evaluable metric clears >= 196/200 against both PROSE_O_MATCHED and ARC_SHIFT (plus angle rank >= 352/359 for 0 deg) in both ZL and IT; Part 2 passes iff an evaluable metric (peak_excess_type or oos_type_excess) clears >= 196/200 against both nulls in both ZL and IT"
+null = "200x PROSE_O_MATCHED (running-text interior o- tokens matched without replacement to each label's exact (hand, len) with ZERO cross-hand fallback on H1, H2, H12, and corpus-wide length-matched for H4) and 200x ARC_SHIFT (independent circular/toroidal shift per unique rest/whole type)"
+control = "Pre-registered exact real-density controls (PLANT_0_100, PLANT_0_50, PLANT_FIX_100, PLANT_FIX_50) across all 10 12|34 cells and all 6 3-disc cells: 10/10 12|34 cells and 6/6 3-disc cells pass 200/200 on both PROSE_O_MATCHED and ARC_SHIFT (and 359/359 angle rank for 0 deg) at 100% signal; at 50% sparse signal, 9/10 12|34 cells pass PLANT_0_50 at 200/200 and rest H1, H4, ALL pass PLANT_FIX_50 at 199-200/200"
+script = "data/results/2026-12-21_thread_o_labels_fixed_turn/thread_o_labels_fixed_turn.py"
+verdict = "partly"
+result = "For Hands 1 and 2 (202 of 621 ZL / 199 of 519 IT o-labels) labels read like same-hand prose o-words under box.wheel.thread (12|34 & 3-disc): no label-specific setting; for Hand 4 (417 of 621 ZL / 319 of 519 IT) the question is not decidable against prose because Hand 4 has almost none (92/87 prose o-words; against corpus-wide prose, rest H4 sits at 187/200 ZL and 197/200 IT at 0 deg). Across all 10/10 12|34 cells and 6/6 3-disc cells, pre-registered exact real-density controls pass 200/200, while 0/10 12|34 cells and 0/6 3-disc cells pass Part 1 or Part 2 in both ZL and IT (H1/H2/H12 ex0_ty 98-164/200 ZL & 144-194/200 IT; pk_ty 33-166/200; oos_ty_ex 138-171/200; 0/20 12|34 rows clear 175/200 on peak_excess_type against prose). Separate side finding (untested against a reshuffled wheel): remainders of o-words (labels in all hands, prose in Hands 1 and 2) peak at the drawn relative disc position (delta = 0 deg), angle rank 353 to 359 of 359 (H1 357/354, H2 353/357, H4 358/359, ALL 357/359; H1/H2 prose peaks at 359 deg / 0 deg). Testing that side finding requires a reshuffled-wheel null and non-o- words (not ARC_SHIFT). Does not test Form (b) o+X outside the thread model, 4-disc 1|2|3|4, two-position thread words, or non-thread procedures."
+facts = ["I638"]
+scripts = ["data/results/2026-12-21_thread_o_labels_fixed_turn/thread_o_labels_fixed_turn.py"]
+files = [
   "data/results/2026-12-21_thread_o_labels_fixed_turn/plan.md",
   "data/results/2026-12-21_thread_o_labels_fixed_turn/o_label_profiles.tsv",
   "data/results/2026-12-21_thread_o_labels_fixed_turn/o_label_12_34.tsv",
   "data/results/2026-12-21_thread_o_labels_fixed_turn/o_label_3disc.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`12|34` and `TWO_TURN_GROUPINGS = ("1|2|34", "1|23|4", "12|3|4")`, `PROTOTYPE_CUTS = {whole, left, right}`, `CLEAN`, `ALL_RINGS`, `Composition.region`, `Region.holds`), `box.wheel.envelope`, `box.wheel.arcs`, and `box.sources.pages`. Pre-registration: [plan.md](plan.md) (committed before code at `32f054fd`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).

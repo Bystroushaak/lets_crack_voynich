@@ -1,25 +1,25 @@
 # 2026-10-03 machines_labels
 
 ```toml
-jmeno = "machines_labels"
-datum = 2026-10-03
+name = "machines_labels"
+date = 2026-10-03
 datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
-rodina = ""
-co = "Machines from labels, the sheet and the grammar of the word (P1 to P10)"
-otazka = "Machines derived from the labels, the sheet and the grammar of the word (RemoteFox, 2 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/machines_labels.py"
-skripty = ["scripts/archive/machines_labels.py"]
+family = ""
+what = "Machines from labels, the sheet and the grammar of the word (P1 to P10)"
+question = "Machines derived from the labels, the sheet and the grammar of the word (RemoteFox, 2 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/machines_labels.py"
+scripts = ["scripts/archive/machines_labels.py"]
 commit = "3c3488a4"
-verdikt = "fails as a cipher; two hold up as a description"
-vysledek = "falls as a cipher; two hold up as a description. (resting position P2, stops P6). The first letter of a label says nothing about the kind of thing (+0.005 bit); the order of popularity of endings between sheets holds (0.68–0.75). Three stops explain 78 % of the missing combinations; word linkage 0.113 to 0.820."
+verdict = "fails as a cipher; two hold up as a description"
+result = "falls as a cipher; two hold up as a description. (resting position P2, stops P6). The first letter of a label says nothing about the kind of thing (+0.005 bit); the order of popularity of endings between sheets holds (0.68–0.75). Three stops explain 78 % of the missing combinations; word linkage 0.113 to 0.820."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Machines from labels, the sheet and the grammar of the word (P1 to P10)"
-fakta = []
-soubory = ["machines_labels_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["machines_labels_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Machines from labels, the sheet and the grammar of the word (P1 to P10)

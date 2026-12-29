@@ -1,22 +1,22 @@
 # M149: Attack on the last surviving stateful / 2-tap codecs (`R17_2TAP_SEED`, `ZIPF_HUFF_STATE`, `TWOTAP_1L`) on Currier B (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m149_twotap_3gram_sa_breaker"
-rodina = "astrolab_lab"
-co = "An attack on the last surviving stateful / 2-tap codecs (R17_2TAP_SEED, ZIPF_HUFF_STATE, TWOTAP_1L): a parameter-free pair test over the 9-state seam and inside a folio (Attack 1B), a 3-point slice spectrum u-fixed (Attack 2) and a 3-gram SA breaker ODD -> EVEN (Attack 3)."
-otazka = "Do the surviving 9-state codecs (R17_2TAP_SEED, ZIPF_HUFF_STATE) and the 1-letter TWOTAP_1L leave a pair or triple trace in Currier B inside a folio after subtracting the 9-state seam + bench?"
-mira = "Pair matrix of the top-200 words inside a folio after subtracting the 9-state seam + bench: OffDiag χ² against the null (z, p/60), TopSing s_max (z) and MaxImag; for Attack 2 and 3 z of the triples."
-nula = "60x null; ~900 triples for Attack 2 and ~800 triples for the top-80 words for Attack 3."
-kontrola = "100 % RT plants R17_2TAP_SEED (LAT/ITA/GER), ZIPF_HUFF_STATE (LAT) and TWOTAP_1L (LAT/ITA/GER); the pair test sees R17_2TAP_SEED at +4.83 / +5.15 / +5.85σ (0/60 three times) and ZIPF_HUFF_STATE at z = -0.98 (52/60)."
-skript = "data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/machine.py"
-verdikt = "partly"
-vysledek = "R17_2TAP_SEED leaves a measurable diffuse pair leak (+4.8..+5.9σ, 0/60 in all 3 languages, no dominant axis s_max ~ 10.8), and neither it nor ZIPF_HUFF_STATE produces the top axis TopSing s_max that real B has even inside the same folio (18.9 ZL +27.5σ / 14.7 IT +9.8σ, 0/60, vs 10.4-11.4); after removing the top-3 singular axes a similar diffuse residue remains in real B (ZL +3.5σ, IT +2.8σ), so the final separation of the fine seam from a 2-tap is left to M150; TWOTAP_1L stays below the power threshold (Attack 2 z = -1.3..+0.1, Attack 3 z = -0.50)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m149_twotap_3gram_sa_breaker"
+family = "astrolab_lab"
+what = "An attack on the last surviving stateful / 2-tap codecs (R17_2TAP_SEED, ZIPF_HUFF_STATE, TWOTAP_1L): a parameter-free pair test over the 9-state seam and inside a folio (Attack 1B), a 3-point slice spectrum u-fixed (Attack 2) and a 3-gram SA breaker ODD -> EVEN (Attack 3)."
+question = "Do the surviving 9-state codecs (R17_2TAP_SEED, ZIPF_HUFF_STATE) and the 1-letter TWOTAP_1L leave a pair or triple trace in Currier B inside a folio after subtracting the 9-state seam + bench?"
+measure = "Pair matrix of the top-200 words inside a folio after subtracting the 9-state seam + bench: OffDiag χ² against the null (z, p/60), TopSing s_max (z) and MaxImag; for Attack 2 and 3 z of the triples."
+null = "60x null; ~900 triples for Attack 2 and ~800 triples for the top-80 words for Attack 3."
+control = "100 % RT plants R17_2TAP_SEED (LAT/ITA/GER), ZIPF_HUFF_STATE (LAT) and TWOTAP_1L (LAT/ITA/GER); the pair test sees R17_2TAP_SEED at +4.83 / +5.15 / +5.85σ (0/60 three times) and ZIPF_HUFF_STATE at z = -0.98 (52/60)."
+script = "data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/machine.py"
+verdict = "partly"
+result = "R17_2TAP_SEED leaves a measurable diffuse pair leak (+4.8..+5.9σ, 0/60 in all 3 languages, no dominant axis s_max ~ 10.8), and neither it nor ZIPF_HUFF_STATE produces the top axis TopSing s_max that real B has even inside the same folio (18.9 ZL +27.5σ / 14.7 IT +9.8σ, 0/60, vs 10.4-11.4); after removing the top-3 singular axes a similar diffuse residue remains in real B (ZL +3.5σ, IT +2.8σ), so the final separation of the fine seam from a 2-tap is left to M150; TWOTAP_1L stays below the power threshold (Attack 2 z = -1.3..+0.1, Attack 3 z = -0.50)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/machine.py"]
+files = ["data/results/2026-12-27_lab_m149_twotap_3gram_sa_breaker/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m149_twotap_3gram_sa_breaker), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`, `2026-12-27_lab_m136_t49_medieval_3ring_zipf_codec`, `2026-12-27_lab_m139_autokey_and_2tap_whole_word_breaker`.

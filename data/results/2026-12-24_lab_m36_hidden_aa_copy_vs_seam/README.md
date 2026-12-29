@@ -1,22 +1,22 @@
 # M36: Dissection of the 2x hidden `ME_col` matches from M33 - `copy-and-mutate` vs the seam and within-line clustering
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m36_hidden_aa_copy_vs_seam"
-rodina = "astrolab_lab"
-co = "Dissection of the doubled hidden ME_col matches found in M33 on Currier B, testing whether one-step copy-and-mutate of the neighbouring word (Timm) or a seam artifact explains them."
-otazka = "Is the hidden ME_col match from M33 a one-step copy-and-mutate of the neighbouring word, or a seam artifact plus within-line vocabulary clustering?"
-mira = "Within-line ME_col match rate by lag against a within-folio shuffle, with lag +1 controlled by folio, E_t and P_{t+1}, with and without literal AA repeats (w1 != w2)."
-nula = "Within-group shuffle repeated 150 times, within the folio and within the group fixed by the control."
-kontrola = "Calibration on two plants (zero copying, and +2.5 % local copy and mutate) with 150 shuffles passed: copy-and-mutate gives a sharp lag +1 peak that survives the controls, the seam-only plant does not."
-skript = "data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/machine.py"
-verdikt = "no"
-vysledek = "After fixing (folio, E_t, P_{t+1}) the lag +1 excess falls to +0.07 pp (p=29/150 ZL) and +0.10 pp (p=22/150 IT), against +0.97 pp (0/150) for the copy-and-mutate plant; the real signal is a lag +2 peak (+0.95 / +1.01 pp) on flat within-line clustering."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m36_hidden_aa_copy_vs_seam"
+family = "astrolab_lab"
+what = "Dissection of the doubled hidden ME_col matches found in M33 on Currier B, testing whether one-step copy-and-mutate of the neighbouring word (Timm) or a seam artifact explains them."
+question = "Is the hidden ME_col match from M33 a one-step copy-and-mutate of the neighbouring word, or a seam artifact plus within-line vocabulary clustering?"
+measure = "Within-line ME_col match rate by lag against a within-folio shuffle, with lag +1 controlled by folio, E_t and P_{t+1}, with and without literal AA repeats (w1 != w2)."
+null = "Within-group shuffle repeated 150 times, within the folio and within the group fixed by the control."
+control = "Calibration on two plants (zero copying, and +2.5 % local copy and mutate) with 150 shuffles passed: copy-and-mutate gives a sharp lag +1 peak that survives the controls, the seam-only plant does not."
+script = "data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/machine.py"
+verdict = "no"
+result = "After fixing (folio, E_t, P_{t+1}) the lag +1 excess falls to +0.07 pp (p=29/150 ZL) and +0.10 pp (p=22/150 IT), against +0.97 pp (0/150) for the copy-and-mutate plant; the real signal is a lag +2 peak (+0.95 / +1.01 pp) on flat within-line clustering."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/machine.py"]
+files = ["data/results/2026-12-24_lab_m36_hidden_aa_copy_vs_seam/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m36_hidden_aa_copy_vs_seam, lab code M36), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

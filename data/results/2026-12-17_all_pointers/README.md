@@ -1,23 +1,23 @@
 # Copy a few signs at every v pointer on f57v (I581)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "all_pointers"
-rodina = "astra"
-co = "Rotate four pink or all seven marked directions against the outer inscription and copy short pieces at every arm."
-otazka = "Can simultaneous copies at the drawn v marks account for continuous prose?"
-mira = "Fraction of q contexts admitting a complete block and maximum disjoint coverage of signs on written lines."
-nula = "Exact quarter turns and independent perturbations of three arms around a quartered cross."
-kontrola = "Angle rings, literal and nearest contacts, ZL and IT, planted blocks, independent matchers, q removed, silent gaps and one substitution per block."
-skript = "data/results/2026-12-17_all_pointers/pointer.py"
-verdikt = "open"
-vysledek = "Four mandatory arms cover at most 40.8% with one to three signs around each contact. Silencing gaps raises this to 90.4% with two or more active arms, beaten or tied by 30 of 39 perturbations on a sample. A fitted longer window on one arm gives dy qol and dy qoky."
-fakta = ["I581"]
+date = "2026-12-17"
+name = "all_pointers"
+family = "astra"
+what = "Rotate four pink or all seven marked directions against the outer inscription and copy short pieces at every arm."
+question = "Can simultaneous copies at the drawn v marks account for continuous prose?"
+measure = "Fraction of q contexts admitting a complete block and maximum disjoint coverage of signs on written lines."
+null = "Exact quarter turns and independent perturbations of three arms around a quartered cross."
+control = "Angle rings, literal and nearest contacts, ZL and IT, planted blocks, independent matchers, q removed, silent gaps and one substitution per block."
+script = "data/results/2026-12-17_all_pointers/pointer.py"
+verdict = "open"
+result = "Four mandatory arms cover at most 40.8% with one to three signs around each contact. Silencing gaps raises this to 90.4% with two or more active arms, beaten or tied by 30 of 39 perturbations on a sample. A fitted longer window on one arm gives dy qol and dy qoky."
+facts = ["I581"]
 commit = "a35bcbc2"
-skripty = ["data/results/2026-12-17_all_pointers/check.py", "data/results/2026-12-17_all_pointers/example.py", "data/results/2026-12-17_all_pointers/packing.py", "data/results/2026-12-17_all_pointers/pointer.py", "data/results/2026-12-17_all_pointers/sensitivity.py", "data/results/2026-12-17_all_pointers/width.py"]
-soubory = ["angles.tsv", "baseline.tsv", "check.txt", "example.txt", "examples.tsv", "packing.tsv", "packing.txt", "packing_plan.md", "plan.md", "pointer.txt", "rates.tsv", "relax.tsv", "sensitivity.tsv", "sensitivity.txt", "sites.tsv", "trials.tsv", "width.tsv", "width.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_all_pointers/check.py", "data/results/2026-12-17_all_pointers/example.py", "data/results/2026-12-17_all_pointers/packing.py", "data/results/2026-12-17_all_pointers/pointer.py", "data/results/2026-12-17_all_pointers/sensitivity.py", "data/results/2026-12-17_all_pointers/width.py"]
+files = ["angles.tsv", "baseline.tsv", "check.txt", "example.txt", "examples.tsv", "packing.tsv", "packing.txt", "packing_plan.md", "plan.md", "pointer.txt", "rates.tsv", "relax.tsv", "sensitivity.tsv", "sensitivity.txt", "sites.tsv", "trials.tsv", "width.tsv", "width.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 RemoteFox asked what happens if one setting supplies a short copy

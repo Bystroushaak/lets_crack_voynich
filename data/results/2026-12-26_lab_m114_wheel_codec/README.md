@@ -1,22 +1,22 @@
 # M114: The wheel as a high-rate codec (~9-11 bits / 3-4 letters per word)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m114_wheel_codec"
-rodina = "astrolab_lab"
-co = "The wheel as a high-rate codec: instead of 1-2 letters per word the wheel packs 3-4 letters (~9-11 b/w) directly into 3 slots or variable 1-4 morpheme pieces."
-otazka = "Is Currier B written by a direct or line-rotating high-rate codec (17 morpheme pieces / 1 word = 1 word / 3 balanced slots = 3 letters per word) over LAT / ITA / GER?"
-mira = "Model-free information profile (internal MI against seam MI in mbit, hapaxes, K4d, TTR1k) of B against 5 100 % RT codecs; then blind decipherment under probes.score() as b/w over the Null and over BaselineRuler."
-nula = "NullChunk, Null3Slot and BaselineRuler of probes.score()."
-kontrola = "5 of 5 Latin 100 % RT plants broken exactly: CHUNK17_STREAM 17/17 (EV_MDL 16.618 < Null 16.701), CHUNK17_WORDS 17/17 (dNull -1.869), CHUNK17_WHEEL 17/17 + (0,5,11,14) (dNull -2.978), 3SLOT_DIRECT 17/17/17 (51/51, EV_MDL 10.928 < Base 11.983, 67-clean 11.242 < 11.870), 3SLOT_WHEEL 17/17/17 + (0,7,4,15) (12.408 < Base 13.996, dNull -2.934)."
-skript = "data/results/2026-12-26_lab_m114_wheel_codec/machine.py"
-verdikt = "no"
-vysledek = "In Currier B (ZL + IT + 67 clean lines, 30 sharp runs) everything failed hard: CHUNK17_STREAM +4.05..+6.12 b/w over NullChunk, CHUNK17_WORDS +5.31..+8.73, CHUNK17_WHEEL +3.98..+5.87 with all 6 shifts sh=(0,0,0,0), 3SLOT +3.09..+4.22 over Null3Slot; B has internal MI 4.5x stronger than the seam (932 vs 205 mbit, asymmetry 9.6x), which no plain stateless codec reproduces."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m114_wheel_codec/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m114_wheel_codec/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m114_wheel_codec"
+family = "astrolab_lab"
+what = "The wheel as a high-rate codec: instead of 1-2 letters per word the wheel packs 3-4 letters (~9-11 b/w) directly into 3 slots or variable 1-4 morpheme pieces."
+question = "Is Currier B written by a direct or line-rotating high-rate codec (17 morpheme pieces / 1 word = 1 word / 3 balanced slots = 3 letters per word) over LAT / ITA / GER?"
+measure = "Model-free information profile (internal MI against seam MI in mbit, hapaxes, K4d, TTR1k) of B against 5 100 % RT codecs; then blind decipherment under probes.score() as b/w over the Null and over BaselineRuler."
+null = "NullChunk, Null3Slot and BaselineRuler of probes.score()."
+control = "5 of 5 Latin 100 % RT plants broken exactly: CHUNK17_STREAM 17/17 (EV_MDL 16.618 < Null 16.701), CHUNK17_WORDS 17/17 (dNull -1.869), CHUNK17_WHEEL 17/17 + (0,5,11,14) (dNull -2.978), 3SLOT_DIRECT 17/17/17 (51/51, EV_MDL 10.928 < Base 11.983, 67-clean 11.242 < 11.870), 3SLOT_WHEEL 17/17/17 + (0,7,4,15) (12.408 < Base 13.996, dNull -2.934)."
+script = "data/results/2026-12-26_lab_m114_wheel_codec/machine.py"
+verdict = "no"
+result = "In Currier B (ZL + IT + 67 clean lines, 30 sharp runs) everything failed hard: CHUNK17_STREAM +4.05..+6.12 b/w over NullChunk, CHUNK17_WORDS +5.31..+8.73, CHUNK17_WHEEL +3.98..+5.87 with all 6 shifts sh=(0,0,0,0), 3SLOT +3.09..+4.22 over Null3Slot; B has internal MI 4.5x stronger than the seam (932 vs 205 mbit, asymmetry 9.6x), which no plain stateless codec reproduces."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m114_wheel_codec/machine.py"]
+files = ["data/results/2026-12-26_lab_m114_wheel_codec/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m114_wheel_codec), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

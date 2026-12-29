@@ -1,21 +1,21 @@
 # 2026-11-22 round_trip_prefix_short
 
 ```toml
-jmeno = "round_trip_prefix_short"
-datum = 2026-11-22
-co = "Checks of three forms of \"short word as one piece\" under the rest of the `pair` family of round_trip_prefix: `pairone`, `pairsecond`, `pairgap`"
-otazka = "`pair` (every other letter two pieces) does not write the short words `ol`, `or`, `al`, `chy`. Which form, where a short word stands as one piece, returns planted Latin, so it can be run on the manuscript?"
-mira = "Family check: back ≥ 0.95, resolved words of the shape of its pages ≥ 0.95, batteries C and E from ≥ 5 over 10 draws of the null, shuffled text does not stand."
-nula = "In the battery, line words in a different order (`words`, 10 draws); the same planted text with the words of each page shuffled."
-kontrola = "These are the checks themselves: `pairgap` (mark b in the gap → the letter is only piece a) passed, back 0.998, C from +21.2, E from +10.1; `pairone` (back 0.883, E from +4.8) and `pairsecond` (back 0.928) FAILED."
-skript = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
+name = "round_trip_prefix_short"
+date = 2026-11-22
+what = "Checks of three forms of \"short word as one piece\" under the rest of the `pair` family of round_trip_prefix: `pairone`, `pairsecond`, `pairgap`"
+question = "`pair` (every other letter two pieces) does not write the short words `ol`, `or`, `al`, `chy`. Which form, where a short word stands as one piece, returns planted Latin, so it can be run on the manuscript?"
+measure = "Family check: back ≥ 0.95, resolved words of the shape of its pages ≥ 0.95, batteries C and E from ≥ 5 over 10 draws of the null, shuffled text does not stand."
+null = "In the battery, line words in a different order (`words`, 10 draws); the same planted text with the words of each page shuffled."
+control = "These are the checks themselves: `pairgap` (mark b in the gap → the letter is only piece a) passed, back 0.998, C from +21.2, E from +10.1; `pairone` (back 0.883, E from +4.8) and `pairsecond` (back 0.928) FAILED."
+script = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
 commit = "see git log"
-verdikt = "check: only `pairgap` is usable; `pairone` and `pairsecond` have a hole (a one-sign piece is read as the start of a pair) and did not go on the manuscript. `pairgap` on the manuscript: `2026-11-22_envelope_turns_dealt/` (no, ceiling 0.344)"
-vysledek = "pairgap back 0.998, C from +21.2, E from +10.1 (passed); pairone back 0.883, C from +14.2, E from +4.8; pairsecond back 0.928, C from +14.8, E from +6.7 (failed)."
-fakta = ["I362"]
-soubory = ["control_pairgap_run.txt", "control_pairone_run.txt", "control_pairsecond_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "check: only `pairgap` is usable; `pairone` and `pairsecond` have a hole (a one-sign piece is read as the start of a pair) and did not go on the manuscript. `pairgap` on the manuscript: `2026-11-22_envelope_turns_dealt/` (no, ceiling 0.344)"
+result = "pairgap back 0.998, C from +21.2, E from +10.1 (passed); pairone back 0.883, C from +14.2, E from +4.8; pairsecond back 0.928, C from +14.8, E from +6.7 (failed)."
+facts = ["I362"]
+files = ["control_pairgap_run.txt", "control_pairone_run.txt", "control_pairsecond_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** Continuation of `pair` on his word from 22 Nov 2026 (wheel agent's chat, ~04:05), on the suggestion to go for the shape with two pieces per letter: "okay, go on, merge the code probably, no?". The three forms of the short word are the agent's axes.

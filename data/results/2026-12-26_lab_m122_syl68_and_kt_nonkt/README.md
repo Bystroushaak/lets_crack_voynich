@@ -1,22 +1,22 @@
 # M122: 68-cell syllabic codec (`SYL68`) and transfer of the `k/t` wave to words without `k/t`
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m122_syl68_and_kt_nonkt"
-rodina = "astrolab_lab"
-co = "The 68 cells of the wheel f57v (17 x 4) as a medieval syllabic / bigram codec (SYL68), and a transfer of the live k/t wave to words without k/t (a follow-up to M115 and neon2/M116)."
-otazka = "Is Currier B a medieval 68-cell syllabic / bigram codec on the 17 x 4 wheel, and does the k/t wave affect the rest of the vocabulary?"
-mira = "Model-free wall: transition MI68 between neighbouring cells in mbit; blind 68 x 68 QAP breaker under probes.score() as b/w over Null68 and BaselineRulerModel; wave: p out of 300 for cross transfers between k/t and words without k/t."
-nula = "Null68 and BaselineRulerModel; strictly without shared words, 300x dealt_places_noself, ZL + IT."
-kontrola = "Calibration of the blind 68 x 68 QAP breaker (param = 320.2 b): on the planted Latin PLANT_SYL68 it broke a permutation of 68! ~ 2.5 x 10^96 at 68/68 cells (100.0 % of tokens, sbombiceinti == sbombiceinti) and under probes.score() beat BaselineRulerModel (EV_MDL 10.774 < Base 11.572, 67-clean 11.066 < 11.536); 100 % RT construction SYL68 shortens the text by -35.2 % (LAT), -35.3 % (ITA), -36.2 % (GER)."
-skript = "data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/machine.py"
-verdikt = "no"
-vysledek = "A 68-cell syllabic codec is not in Currier B (SYL68 holds 1 408 / 1 489 / 1 114 mbit between neighbouring cells, B only 283-320 mbit in all 3 projections; 18 sharp runs +1.00..+1.89 b/w over Null68); in BALNEO all 6 cross transfers between k/t and words without k/t are zero (p = 27..298/300 ZL, 79..281/300 IT), while a second independent 1-line wave of the ending -y runs on words without k/t (BALNEO +0.113, p = 2/300 ZL; +0.096, p = 1/300 IT; ALL_B +0.160, 3/300 ZL; +0.142, 9/300 IT)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m122_syl68_and_kt_nonkt"
+family = "astrolab_lab"
+what = "The 68 cells of the wheel f57v (17 x 4) as a medieval syllabic / bigram codec (SYL68), and a transfer of the live k/t wave to words without k/t (a follow-up to M115 and neon2/M116)."
+question = "Is Currier B a medieval 68-cell syllabic / bigram codec on the 17 x 4 wheel, and does the k/t wave affect the rest of the vocabulary?"
+measure = "Model-free wall: transition MI68 between neighbouring cells in mbit; blind 68 x 68 QAP breaker under probes.score() as b/w over Null68 and BaselineRulerModel; wave: p out of 300 for cross transfers between k/t and words without k/t."
+null = "Null68 and BaselineRulerModel; strictly without shared words, 300x dealt_places_noself, ZL + IT."
+control = "Calibration of the blind 68 x 68 QAP breaker (param = 320.2 b): on the planted Latin PLANT_SYL68 it broke a permutation of 68! ~ 2.5 x 10^96 at 68/68 cells (100.0 % of tokens, sbombiceinti == sbombiceinti) and under probes.score() beat BaselineRulerModel (EV_MDL 10.774 < Base 11.572, 67-clean 11.066 < 11.536); 100 % RT construction SYL68 shortens the text by -35.2 % (LAT), -35.3 % (ITA), -36.2 % (GER)."
+script = "data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/machine.py"
+verdict = "no"
+result = "A 68-cell syllabic codec is not in Currier B (SYL68 holds 1 408 / 1 489 / 1 114 mbit between neighbouring cells, B only 283-320 mbit in all 3 projections; 18 sharp runs +1.00..+1.89 b/w over Null68); in BALNEO all 6 cross transfers between k/t and words without k/t are zero (p = 27..298/300 ZL, 79..281/300 IT), while a second independent 1-line wave of the ending -y runs on words without k/t (BALNEO +0.113, p = 2/300 ZL; +0.096, p = 1/300 IT; ALL_B +0.160, 3/300 ZL; +0.142, 9/300 IT)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/machine.py"]
+files = ["data/results/2026-12-26_lab_m122_syl68_and_kt_nonkt/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m122_syl68_and_kt_nonkt), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,23 +1,23 @@
 # How many inputs must the writer see at q? (I600)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_q_copy"
-rodina = "astra"
-co = "Make P3/1 locally recoverable and test the cost for adjacent words."
-otazka = "Can q, qo and qok be distinguished without losing the hand needed by the next word?"
-mira = "Forced equal-output messages, known-arm reversibility, covered words and adjacent pair conflicts."
-nula = "I586, fixed cuts, delays of one to three contacts and the entire remaining word."
-kontrola = "Two transcriptions, repeated q, Latin and shuffled letters, linked paths and I599 replay."
-skript = "data/results/2026-12-18_pointer_q_copy/q_copy.py"
-verdikt = "open"
-vysledek = "Three following contacts suffice for the tested spelling. It gives one input per starting arm, gaining 9 and losing 18 outside ZL word occurrences. The I599 move from P2/16 to P4/12 lets both qokcheody pairs use one input."
-fakta = ["I600"]
+date = "2026-12-18"
+name = "pointer_q_copy"
+family = "astra"
+what = "Make P3/1 locally recoverable and test the cost for adjacent words."
+question = "Can q, qo and qok be distinguished without losing the hand needed by the next word?"
+measure = "Forced equal-output messages, known-arm reversibility, covered words and adjacent pair conflicts."
+null = "I586, fixed cuts, delays of one to three contacts and the entire remaining word."
+control = "Two transcriptions, repeated q, Latin and shuffled letters, linked paths and I599 replay."
+script = "data/results/2026-12-18_pointer_q_copy/q_copy.py"
+verdict = "open"
+result = "Three following contacts suffice for the tested spelling. It gives one input per starting arm, gaining 9 and losing 18 outside ZL word occurrences. The I599 move from P2/16 to P4/12 lets both qokcheody pairs use one input."
+facts = ["I600"]
 commit = "2af35708"
-skripty = ["data/results/2026-12-18_pointer_q_copy/copy_score.py", "data/results/2026-12-18_pointer_q_copy/joint.py", "data/results/2026-12-18_pointer_q_copy/neighbours.py", "data/results/2026-12-18_pointer_q_copy/prove_copy.py", "data/results/2026-12-18_pointer_q_copy/q_copy.py"]
-soubory = ["changes.tsv", "conflicts.tsv", "context.txt", "delay_plan.md", "examples.tsv", "joint.tsv", "joint_examples.tsv", "joint_plan.md", "neighbours.tsv", "neighbours_plan.md", "plan.md", "proof.txt", "spans.tsv", "words.tsv"]
-data_v_gitu = true
-vyplneno = "19 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_q_copy/copy_score.py", "data/results/2026-12-18_pointer_q_copy/joint.py", "data/results/2026-12-18_pointer_q_copy/neighbours.py", "data/results/2026-12-18_pointer_q_copy/prove_copy.py", "data/results/2026-12-18_pointer_q_copy/q_copy.py"]
+files = ["changes.tsv", "conflicts.tsv", "context.txt", "delay_plan.md", "examples.tsv", "joint.tsv", "joint_examples.tsv", "joint_plan.md", "neighbours.tsv", "neighbours_plan.md", "plan.md", "proof.txt", "spans.tsv", "words.tsv"]
+data_in_git = true
+filled = "19 Dec 2026"
 ```
 
 [I597](../2026-12-18_pointer_plain_gap/README.md) · [I599](https://github.com/Bystroushaak/lets_crack_voynich/blob/7d7c5e0c45d604b34f392dad921bc1d7368f15cb/data/results/2026-12-18_pointer_distance/README.md) · [Next test, I601](../2026-12-18_pointer_first_read/README.md)

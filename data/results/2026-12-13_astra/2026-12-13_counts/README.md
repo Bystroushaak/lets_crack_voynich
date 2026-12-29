@@ -1,23 +1,23 @@
 # Fixed slots on f57v
 
 ```toml
-jmeno = "astra_counts"
-datum = 2026-12-13
-rodina = "astra"
-co = "First input and fixed outer prefixes"
-otazka = "Which pairs survive the outer lookup alone?"
-mira = "Count pairs with a possible first residue in common."
-nula = "The necessary condition follows by enumeration."
-kontrola = "Compare frozen prefixes with alternative cuts."
-skript = "data/results/2026-12-13_astra/2026-12-13_counts/outer.py"
-skripty = ["data/results/2026-12-13_astra/2026-12-13_counts/outer.py"]
+name = "astra_counts"
+date = 2026-12-13
+family = "astra"
+what = "First input and fixed outer prefixes"
+question = "Which pairs survive the outer lookup alone?"
+measure = "Count pairs with a possible first residue in common."
+null = "The necessary condition follows by enumeration."
+control = "Compare frozen prefixes with alternative cuts."
+script = "data/results/2026-12-13_astra/2026-12-13_counts/outer.py"
+scripts = ["data/results/2026-12-13_astra/2026-12-13_counts/outer.py"]
 commit = "4c20cf3b"
-verdikt = "holds"
-vysledek = "Of 420 pairs, 138 survive the frozen prefix filter and none of the 90 beginning with `t` survives."
-fakta = ["I451"]
-soubory = ["outer_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "holds"
+result = "Of 420 pairs, 138 survive the frozen prefix filter and none of the 90 beginning with `t` survives."
+facts = ["I451"]
+files = ["outer_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result**  Of 420 pairs, 138 survive the frozen prefix filter and none of the 90 beginning with `t` survives.

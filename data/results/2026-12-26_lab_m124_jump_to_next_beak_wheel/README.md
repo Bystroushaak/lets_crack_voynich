@@ -1,22 +1,22 @@
 # M124 (Task 37): Jump to the next `v`-beak / 1-hit vernier `R1×R2` / seam jump of a quarter (`JumpToBeakWheel`, 100 % RT)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m124_jump_to_next_beak_wheel"
-rodina = "astrolab_lab"
-co = "Three count-free jump machines over 15th-century Latin (vernier of `R1` and `R2`, text-driven jump to the next ending class, quarter jump after a hard boundary), tested against the local walls of Currier B and with a blind SA breaker."
-otazka = "Do count-free jumps to the next beak reproduce the local walls, `K3/STEP4` and the periodic spectrum of Currier B, and does a blind breaker find a quarter jump after `-y/-n/-m` in B?"
-mira = "Local walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K3`, `STEP4`, `PF5r`, `LagPeak`, `LAG 3..17`) and a blind SA breaker of `J3_JUMP_Q_SEAM` on `probes.score()` (`EVEN` + 67 clean lines)."
-nula = "`BaselineRulerModel` (`7.620` in the calibration) as the baseline of the ruler."
-kontrola = "3x 100.0 % RT count-free machines (`assert read(write)==x`); `PLANT_J3_Q_SEAM` (100 % RT, true shift `sh=5`): the breaker recovers exactly `sh = 5` and beats `BaselineRulerModel` (`7.620`) by `-0.854 b/w` (`EVEN MDL = 6.767 b/w`)."
-skript = "data/results/2026-12-26_lab_m124_jump_to_next_beak_wheel/machine.py"
-verdikt = "no"
-vysledek = "All 3 count-free jumps break the local walls of B (symmetric seam `1.0–1.3×`, `SH→q ≈ 0`, `Hapax 37–40 %`, `J1` has `AA=ABA=0`, `J2/J3` reverse `AA > ABA` and `J2` raises `K3=2.51×`), and the blind breaker of `J3` on B returns `sh = 0` and loses by `+0.23..+0.32 b/w` (against the calibration `sh=5, -0.854 b/w`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m124_jump_to_next_beak_wheel/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m124_jump_to_next_beak_wheel"
+family = "astrolab_lab"
+what = "Three count-free jump machines over 15th-century Latin (vernier of `R1` and `R2`, text-driven jump to the next ending class, quarter jump after a hard boundary), tested against the local walls of Currier B and with a blind SA breaker."
+question = "Do count-free jumps to the next beak reproduce the local walls, `K3/STEP4` and the periodic spectrum of Currier B, and does a blind breaker find a quarter jump after `-y/-n/-m` in B?"
+measure = "Local walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K3`, `STEP4`, `PF5r`, `LagPeak`, `LAG 3..17`) and a blind SA breaker of `J3_JUMP_Q_SEAM` on `probes.score()` (`EVEN` + 67 clean lines)."
+null = "`BaselineRulerModel` (`7.620` in the calibration) as the baseline of the ruler."
+control = "3x 100.0 % RT count-free machines (`assert read(write)==x`); `PLANT_J3_Q_SEAM` (100 % RT, true shift `sh=5`): the breaker recovers exactly `sh = 5` and beats `BaselineRulerModel` (`7.620`) by `-0.854 b/w` (`EVEN MDL = 6.767 b/w`)."
+script = "data/results/2026-12-26_lab_m124_jump_to_next_beak_wheel/machine.py"
+verdict = "no"
+result = "All 3 count-free jumps break the local walls of B (symmetric seam `1.0–1.3×`, `SH→q ≈ 0`, `Hapax 37–40 %`, `J1` has `AA=ABA=0`, `J2/J3` reverse `AA > ABA` and `J2` raises `K3=2.51×`), and the blind breaker of `J3` on B returns `sh = 0` and loses by `+0.23..+0.32 b/w` (against the calibration `sh=5, -0.854 b/w`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m124_jump_to_next_beak_wheel/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m124_jump_to_next_beak_wheel), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

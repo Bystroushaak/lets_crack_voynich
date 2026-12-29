@@ -1,23 +1,23 @@
 # The change in sign mix across benched gallows also occurs in G9. No common change in pair order detected (I540)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchshift"
-rodina = "astra"
-co = "Pair a benched gallows with a bare one on another line and compare the writing on either side."
-otazka = "Does a bench leave a common change in sign mix or signed pair order beyond the marked group?"
-mira = "Agreement of two page panels on after-minus-before contrasts, differenced against matched bare gallows."
-nula = "Page role swaps, 16 constrained within-page order shuffles, 8 G9 base and 8 extra seam streams."
-kontrola = "Two strong planted changes, no-switch controls and independent replay from stored windows."
-skript = "data/results/2026-12-16_benchshift/paired.py"
-verdikt = "partly"
-vysledek = "Sign mix p = 0.0215, also detected in 7/16 G9 streams. Signed pair order p = 0.188. No command identified."
-fakta = ["I540"]
-skripty = ["data/results/2026-12-16_benchshift/paired.py", "data/results/2026-12-16_benchshift/check.py"]
+date = 2026-12-16
+name = "benchshift"
+family = "astra"
+what = "Pair a benched gallows with a bare one on another line and compare the writing on either side."
+question = "Does a bench leave a common change in sign mix or signed pair order beyond the marked group?"
+measure = "Agreement of two page panels on after-minus-before contrasts, differenced against matched bare gallows."
+null = "Page role swaps, 16 constrained within-page order shuffles, 8 G9 base and 8 extra seam streams."
+control = "Two strong planted changes, no-switch controls and independent replay from stored windows."
+script = "data/results/2026-12-16_benchshift/paired.py"
+verdict = "partly"
+result = "Sign mix p = 0.0215, also detected in 7/16 G9 streams. Signed pair order p = 0.188. No command identified."
+facts = ["I540"]
+scripts = ["data/results/2026-12-16_benchshift/paired.py", "data/results/2026-12-16_benchshift/check.py"]
 commit = "307930b0"
-soubory = ["calibration.tsv", "calibration_run.txt", "check_run.txt", "counts.tsv", "pairs.tsv", "panel_run.txt", "scores.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "calibration_run.txt", "check_run.txt", "counts.tsv", "pairs.tsv", "panel_run.txt", "scores.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **A shift appears in the sign frequencies, but the control texts also show it.** Seven of sixteen streams generated without plaintext cross the same threshold. The signed pair test finds no common order change. Neither result identifies a command.

@@ -1,23 +1,23 @@
 # Turn both discs to a letter, return one (I555)
 
 ```toml
-datum = "2026-12-16"
-jmeno = "return"
-rodina = "astra"
-co = "Build a reversible two-disc writer and test the shared stroke on continuous manuscript runs."
-otazka = "Can the choice of plaintext letter move both discs and leave one in place for the next stroke?"
-mira = "Held-out pairs, complete paths through agreed runs, distinct outputs per state and recovery of folded Latin."
-nula = "Refit home on 499 shuffles inside eligible runs. Compare alternative spoke orders separately."
-kontrola = "IT, agreement, no omission, planted settings, independent position enumeration, gapless strings and exact replay."
-skript = "data/results/2026-12-16_return/pairs.py"
-verdikt = "partly"
-vysledek = "Two added marks suffice for a reversible code on 50 positions and 17 letters. It writes only 1 of 8,095 pairs at word boundaries. Even a flexible one-stroke reader fails on 236 of 1,529 agreed runs with a fresh setting and either disc returning."
-fakta = ["I555"]
+date = "2026-12-16"
+name = "return"
+family = "astra"
+what = "Build a reversible two-disc writer and test the shared stroke on continuous manuscript runs."
+question = "Can the choice of plaintext letter move both discs and leave one in place for the next stroke?"
+measure = "Held-out pairs, complete paths through agreed runs, distinct outputs per state and recovery of folded Latin."
+null = "Refit home on 499 shuffles inside eligible runs. Compare alternative spoke orders separately."
+control = "IT, agreement, no omission, planted settings, independent position enumeration, gapless strings and exact replay."
+script = "data/results/2026-12-16_return/pairs.py"
+verdict = "partly"
+result = "Two added marks suffice for a reversible code on 50 positions and 17 letters. It writes only 1 of 8,095 pairs at word boundaries. Even a flexible one-stroke reader fails on 236 of 1,529 agreed runs with a fresh setting and either disc returning."
+facts = ["I555"]
 commit = "cb4f9388"
-skripty = ["data/results/2026-12-16_return/arrows.py", "data/results/2026-12-16_return/chain.py", "data/results/2026-12-16_return/check.py", "data/results/2026-12-16_return/dial.py", "data/results/2026-12-16_return/geometry.py", "data/results/2026-12-16_return/order.py", "data/results/2026-12-16_return/pairs.py", "data/results/2026-12-16_return/policy.py", "data/results/2026-12-16_return/safe.py", "data/results/2026-12-16_return/simple.py", "data/results/2026-12-16_return/stream.py", "data/results/2026-12-16_return/writer.py"]
-soubory = ["arrows.txt", "arrows_key.tsv", "arrows_pairs.tsv", "arrows_trace.tsv", "availability.tsv", "chain.txt", "chain_counts.tsv", "chain_plan.md", "chains.tsv", "check.txt", "collisions.tsv", "contributions.tsv", "direction.tsv", "follow.md", "free.tsv", "free.txt", "geometry.txt", "geometry_plan.md", "groups.tsv", "holes.tsv", "homes.tsv", "key32.tsv", "key49.tsv", "layouts.tsv", "null.tsv", "order.txt", "pairs.txt", "plan.md", "planted.tsv", "policies.tsv", "policy.tsv", "policy.txt", "positions.tsv", "quarter_holes.tsv", "replay.tsv", "restricted.tsv", "roundtrip.tsv", "safe.tsv", "safe_plan.md", "scores.tsv", "silent.tsv", "silent.txt", "simple.tsv", "simple.txt", "simple_plan.md", "spans.tsv", "stream_plan.md", "strict.tsv", "strict.txt", "trace32.tsv", "trace49.tsv", "trim.tsv", "windows.tsv", "writers.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+scripts = ["data/results/2026-12-16_return/arrows.py", "data/results/2026-12-16_return/chain.py", "data/results/2026-12-16_return/check.py", "data/results/2026-12-16_return/dial.py", "data/results/2026-12-16_return/geometry.py", "data/results/2026-12-16_return/order.py", "data/results/2026-12-16_return/pairs.py", "data/results/2026-12-16_return/policy.py", "data/results/2026-12-16_return/safe.py", "data/results/2026-12-16_return/simple.py", "data/results/2026-12-16_return/stream.py", "data/results/2026-12-16_return/writer.py"]
+files = ["arrows.txt", "arrows_key.tsv", "arrows_pairs.tsv", "arrows_trace.tsv", "availability.tsv", "chain.txt", "chain_counts.tsv", "chain_plan.md", "chains.tsv", "check.txt", "collisions.tsv", "contributions.tsv", "direction.tsv", "follow.md", "free.tsv", "free.txt", "geometry.txt", "geometry_plan.md", "groups.tsv", "holes.tsv", "homes.tsv", "key32.tsv", "key49.tsv", "layouts.tsv", "null.tsv", "order.txt", "pairs.txt", "plan.md", "planted.tsv", "policies.tsv", "policy.tsv", "policy.txt", "positions.tsv", "quarter_holes.tsv", "replay.tsv", "restricted.tsv", "roundtrip.tsv", "safe.tsv", "safe_plan.md", "scores.tsv", "silent.tsv", "silent.txt", "simple.tsv", "simple.txt", "simple_plan.md", "spans.tsv", "stream_plan.md", "strict.tsv", "strict.txt", "trace32.tsv", "trace49.tsv", "trim.tsv", "windows.tsv", "writers.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **The motion works as a cipher. Its simplest working readout fits almost

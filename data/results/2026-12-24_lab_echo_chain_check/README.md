@@ -1,22 +1,22 @@
 # Check of the two-word echo window (M44, M45) with a chain of words: the return of the core every other word is real, the inertia of the ending is the seam
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_echo_chain_check"
-rodina = "astrolab_lab"
-co = "Check of the echoes of M44 and M45 (neon2) above a shuffle inside the paragraph, with the counts of M45 and its own split of a word, on the manuscript and on chain texts that have no memory beyond one word."
-otazka = "Do the echoes of M44 and M45 (rare bodies of words returning 1 and 2 words later, the same core with another ending every other word, the same ending with another core next to it) survive a control in which clocks along a line are made by the seam alone?"
-mira = "Share of pairs of words of one line, 1, 2 and 3 words apart, that match in the given way, in points above the mean of the same share after the words of every paragraph are shuffled (8 shuffles); chains: mean and spread of 10 texts."
-nula = "Chain texts: the same paragraphs and line lengths, the first word of a line drawn from the first words of lines, every next word drawn from the words that follow the same word in the book (whole word) or a word with the same last sign."
-kontrola = "The control is the chain text itself, no machine is written; the chain by whole word does not reproduce the core returning every other word (+1.29 against +0.52 +- 0.21, z +3.7) but reproduces the inertia of the ending at distances 2 and 3 completely; the author notes the distance 1 column cannot be compared with the chain."
-skript = "data/results/2026-12-24_lab_echo_chain_check/machine.py"
-verdikt = "partly"
-vysledek = "Same core with another ending 2 words apart +1.29 (IT +1.29) against +0.52 +- 0.21 (+0.55 +- 0.14) in the chain, z +3.7 (+5.3); rare body again at 2 +0.47 against +0.13 +- 0.08, z +4.4 (IT +2.0); same ending with another core at 2 and 3 is given by the chain entirely (z +0.2 and +0.1)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_echo_chain_check/machine.py"]
-soubory = ["data/results/2026-12-24_lab_echo_chain_check/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_echo_chain_check"
+family = "astrolab_lab"
+what = "Check of the echoes of M44 and M45 (neon2) above a shuffle inside the paragraph, with the counts of M45 and its own split of a word, on the manuscript and on chain texts that have no memory beyond one word."
+question = "Do the echoes of M44 and M45 (rare bodies of words returning 1 and 2 words later, the same core with another ending every other word, the same ending with another core next to it) survive a control in which clocks along a line are made by the seam alone?"
+measure = "Share of pairs of words of one line, 1, 2 and 3 words apart, that match in the given way, in points above the mean of the same share after the words of every paragraph are shuffled (8 shuffles); chains: mean and spread of 10 texts."
+null = "Chain texts: the same paragraphs and line lengths, the first word of a line drawn from the first words of lines, every next word drawn from the words that follow the same word in the book (whole word) or a word with the same last sign."
+control = "The control is the chain text itself, no machine is written; the chain by whole word does not reproduce the core returning every other word (+1.29 against +0.52 +- 0.21, z +3.7) but reproduces the inertia of the ending at distances 2 and 3 completely; the author notes the distance 1 column cannot be compared with the chain."
+script = "data/results/2026-12-24_lab_echo_chain_check/machine.py"
+verdict = "partly"
+result = "Same core with another ending 2 words apart +1.29 (IT +1.29) against +0.52 +- 0.21 (+0.55 +- 0.14) in the chain, z +3.7 (+5.3); rare body again at 2 +0.47 against +0.13 +- 0.08, z +4.4 (IT +2.0); same ending with another core at 2 and 3 is given by the chain entirely (z +0.2 and +0.1)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_echo_chain_check/machine.py"]
+files = ["data/results/2026-12-24_lab_echo_chain_check/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_echo_chain_check), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

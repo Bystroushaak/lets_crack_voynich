@@ -1,25 +1,25 @@
 # 2026-10-08 f57v_row_two_r_figure
 
 ```toml
-jmeno = "f57v_row_two_r_figure"
-datum = 2026-10-08
+name = "f57v_row_two_r_figure"
+date = 2026-10-08
 datum_zdroj = "git: commit 2892a094, which added the oldest file"
-rodina = ""
-co = "The two signs of the row of f57v that the transliteration both reads r, cut from the scan side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel…"
-otazka = "The two signs of the row of f57v that the transliteration both reads r, cut from the scan side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026: \"where does r stand twice?\")"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f57v_row_two_r_figure.py"
-skripty = ["scripts/figures/f57v_row_two_r_figure.py"]
+family = ""
+what = "The two signs of the row of f57v that the transliteration both reads r, cut from the scan side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel…"
+question = "The two signs of the row of f57v that the transliteration both reads r, cut from the scan side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026: \"where does r stand twice?\")"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f57v_row_two_r_figure.py"
+scripts = ["scripts/figures/f57v_row_two_r_figure.py"]
 commit = "2892a094"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_row_two_r_figure_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_row_two_r_figure_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The two signs of the row of f57v that the transliteration both reads r, cut from the scan side by side (the chapter "Playing with letters" of remotefox_analyza_spojeni_dokumentu.md, section "Geometry of the wheel…

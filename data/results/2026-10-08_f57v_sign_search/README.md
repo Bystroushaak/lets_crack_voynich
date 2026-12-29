@@ -1,25 +1,25 @@
 # 2026-10-08 f57v_sign_search
 
 ```toml
-jmeno = "f57v_sign_search"
-datum = 2026-10-08
+name = "f57v_sign_search"
+date = 2026-10-08
 datum_zdroj = "git: commit 32690a6e, which added the oldest file"
-rodina = ""
-co = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?"
-otazka = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026, of the sign the transliteration reads r: \"it is neither s nor r ... find it anywhere else in the text ... it is something like a bloody rotated 2\")"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f57v_sign_search.py"
-skripty = ["scripts/archive/analysis/f57v_sign_search.py"]
+family = ""
+what = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?"
+question = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026, of the sign the transliteration reads r: \"it is neither s nor r ... find it anywhere else in the text ... it is something like a bloody rotated 2\")"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f57v_sign_search.py"
+scripts = ["scripts/archive/analysis/f57v_sign_search.py"]
 commit = "32690a6e"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_sign_search_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_sign_search_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?

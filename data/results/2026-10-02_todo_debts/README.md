@@ -1,25 +1,25 @@
 # 2026-10-02 todo_debts
 
 ```toml
-jmeno = "todo_debts"
-datum = 2026-10-02
+name = "todo_debts"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "The measurement debts of TODO.md (section 9), one function per question."
-otazka = "The measurement debts of TODO.md (section 9), one function per question. (RemoteFox, 2 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/todo_debts.py"
-skripty = ["scripts/archive/analysis/todo_debts.py"]
+family = ""
+what = "The measurement debts of TODO.md (section 9), one function per question."
+question = "The measurement debts of TODO.md (section 9), one function per question. (RemoteFox, 2 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/todo_debts.py"
+scripts = ["scripts/archive/analysis/todo_debts.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["todo_debts.tsv"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["todo_debts.tsv"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The measurement debts of TODO.md (section 9), one function per question.

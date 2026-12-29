@@ -1,25 +1,25 @@
 # 2026-10-09 f66r_f_and_p
 
 ```toml
-jmeno = "f66r_f_and_p"
-datum = 2026-10-09
+name = "f66r_f_and_p"
+date = 2026-10-09
 datum_zdroj = "git: commit 856af14e, which added the oldest file"
-rodina = ""
-co = "Where f and p stand in the text of f66r (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9."
-otazka = "Where f and p stand in the text of f66r (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9 Oct 2026: \"f and p ... maybe the quarters can be told from the text by how they alternate\")."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/f66r_f_and_p.py"
-skripty = ["scripts/archive/analysis/f66r_f_and_p.py"]
+family = ""
+what = "Where f and p stand in the text of f66r (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9."
+question = "Where f and p stand in the text of f66r (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9 Oct 2026: \"f and p ... maybe the quarters can be told from the text by how they alternate\")."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/f66r_f_and_p.py"
+scripts = ["scripts/archive/analysis/f66r_f_and_p.py"]
 commit = "856af14e"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_f_and_p_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_f_and_p_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Where f and p stand in the text of f66r (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9.

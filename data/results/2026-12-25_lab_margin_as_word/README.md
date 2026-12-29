@@ -1,22 +1,22 @@
 # Where the order of line starts comes from: is the margin, read from the bottom up, written like the inside of a word? It is not
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_margin_as_word"
-rodina = "astrolab_lab"
-co = "A word written down the margin from its last sign to its first, one sign per line, and read back from the bottom up (read(write(word)) == word), tested as the source of the shared order of line starts."
-otazka = "Is the column of line starts read from the bottom up written like a word, so that the shared order down the margin is simply the order of signs in the script?"
-mira = "Correlation of the table 'before minus after' of neighbouring signs inside words (inner words of lines) with the table 'over minus under' of line starts, over all pairs of the frequent line starts (a mirror gives a negative one), and for comparison the same against the first signs of neighbouring words along the line."
-nula = "10,000 relabelings of the signs of the vertical table, and line starts dealt among lines with the same place from the top and from the bottom of the paragraph (300 deals)."
-kontrola = "Plants of strength 0.25 and 0.5 (the margin read from below is a word) are seen in 10/10 texts in B and in A, with the median share of relabelings as low equal to 0 and under 1 % in 10/10, so the null in A is real."
-skript = "data/results/2026-12-25_lab_margin_as_word/machine.py"
-verdikt = "no"
-vysledek = "In Currier A there is no coupling (r −0.06 / −0.08, as low in 3748 / 3463 of 10,000 relabelings), in B a weak one (r −0.27 / −0.30, 528 / 400 of 10,000) carried only by `dy` and `qo`."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_margin_as_word/machine.py"]
-soubory = ["data/results/2026-12-25_lab_margin_as_word/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_margin_as_word"
+family = "astrolab_lab"
+what = "A word written down the margin from its last sign to its first, one sign per line, and read back from the bottom up (read(write(word)) == word), tested as the source of the shared order of line starts."
+question = "Is the column of line starts read from the bottom up written like a word, so that the shared order down the margin is simply the order of signs in the script?"
+measure = "Correlation of the table 'before minus after' of neighbouring signs inside words (inner words of lines) with the table 'over minus under' of line starts, over all pairs of the frequent line starts (a mirror gives a negative one), and for comparison the same against the first signs of neighbouring words along the line."
+null = "10,000 relabelings of the signs of the vertical table, and line starts dealt among lines with the same place from the top and from the bottom of the paragraph (300 deals)."
+control = "Plants of strength 0.25 and 0.5 (the margin read from below is a word) are seen in 10/10 texts in B and in A, with the median share of relabelings as low equal to 0 and under 1 % in 10/10, so the null in A is real."
+script = "data/results/2026-12-25_lab_margin_as_word/machine.py"
+verdict = "no"
+result = "In Currier A there is no coupling (r −0.06 / −0.08, as low in 3748 / 3463 of 10,000 relabelings), in B a weak one (r −0.27 / −0.30, 528 / 400 of 10,000) carried only by `dy` and `qo`."
+facts = []
+scripts = ["data/results/2026-12-25_lab_margin_as_word/machine.py"]
+files = ["data/results/2026-12-25_lab_margin_as_word/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_margin_as_word), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

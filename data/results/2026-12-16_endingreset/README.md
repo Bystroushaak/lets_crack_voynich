@@ -1,23 +1,23 @@
 # Matching both endings leaves the continuity question undecided (I543)
 
 ```toml
-datum = 2026-12-16
-jmeno = "endingreset"
-rodina = "astra"
-co = "Repeat the I541 continuation task on the exact I542 match for the focal and previous ending classes."
-otazka = "Does the repetition loss at a bench survive controlling for both endings?"
-mira = "True minus crossed agreement across six signs per side, bare minus bench, weighted by sites."
-nula = "Paired no-reset Latin rotations, page sign flips, seam-preserving order shuffles and G9."
-kontrola = "Full reset on actual slots with the following qo status preserved, second transcription and direct window verification."
-skript = "data/results/2026-12-16_endingreset/fixed.py"
-verdikt = "undecided"
-vysledek = "16/32 planted resets detected, 24 required. B wins 63.6% bare versus 46.3% marked on 63 sites. Descriptive only."
-fakta = ["I543"]
-skripty = ["data/results/2026-12-16_endingreset/fixed.py", "data/results/2026-12-16_endingreset/check.py"]
+date = 2026-12-16
+name = "endingreset"
+family = "astra"
+what = "Repeat the I541 continuation task on the exact I542 match for the focal and previous ending classes."
+question = "Does the repetition loss at a bench survive controlling for both endings?"
+measure = "True minus crossed agreement across six signs per side, bare minus bench, weighted by sites."
+null = "Paired no-reset Latin rotations, page sign flips, seam-preserving order shuffles and G9."
+control = "Full reset on actual slots with the following qo status preserved, second transcription and direct window verification."
+script = "data/results/2026-12-16_endingreset/fixed.py"
+verdict = "undecided"
+result = "16/32 planted resets detected, 24 required. B wins 63.6% bare versus 46.3% marked on 63 sites. Descriptive only."
+facts = ["I543"]
+scripts = ["data/results/2026-12-16_endingreset/fixed.py", "data/results/2026-12-16_endingreset/check.py"]
 commit = "64a759d0"
-soubory = ["calibration.tsv", "check_run.txt", "choices.tsv", "panel_run.txt", "plant_run.txt", "scores.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "check_run.txt", "choices.tsv", "panel_run.txt", "plant_run.txt", "scores.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Only 16 of 32 full resets were detected.** The [criteria](criteria.md) fixed at `2cce2f0e` required 24. The smaller panel cannot settle whether the [I541](../2026-12-16_benchreset/README.md) loss of predictive repetition survives the stricter comparison. The calibration result takes precedence over the manuscript p value.

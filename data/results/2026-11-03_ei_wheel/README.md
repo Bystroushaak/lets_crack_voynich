@@ -1,21 +1,21 @@
 # 2026-11-03 ei_wheel
 
 ```toml
-jmeno = "ei_wheel"
-datum = 2026-11-03
-co = "Babble from the wheel: neighbouring words differing only in the count of e or i, where their pieces stand on the wheel (the same item, opposite, neighbour, ray) against a dealt wheel; the first letter of a quadrant as a prefix; the seam -y → q; the e/i step by state in VM2 and tolerance of scribe errors on a plant"
-otazka = "Does the wheel explain neighbouring words of the type qokeedy / qokedy (do their pieces stand opposite or beside each other more than on a dealt wheel)? Does the first letter of a quadrant of ring 1 behave as a prefix of a word? Does the cracker read a text written with an e/i step and a text with scribe errors?"
-mira = "Pairs: neighbouring words of the same paragraph, equal after removing all e and i, different; relation = some decomposition of both words into wheel pieces whose differing piece stands on the same item / opposite / beside / on a ray. Prefix: words = P + a whole item (P = s, sh, o, q). Plant: legible except for duplicates and exactly, reserve of the truth against the found key in bits (reserve.py)."
-nula = "Wheel with items dealt anew within the rings (2,000 draws, the same gauge); for the prefix shifted quadrant boundaries and random items; for the seam dealt items and a turned ring; for q words shuffled within a line."
-kontrola = "Plants ei_practical.py: program of the gate and q1+find4+thread1+item with the step e+1 per letter and opposite per word, shape of f58r, Latin outside the models; reader exact, with tolerance and with a free variant of the step; round trip of the e/i step for all clocks in the tests (tests/bruteforcers/test_short_programs_ei.py)."
-skript = "scripts/bruteforcers/short_programs/ei_wheel.py"
+name = "ei_wheel"
+date = 2026-11-03
+what = "Babble from the wheel: neighbouring words differing only in the count of e or i, where their pieces stand on the wheel (the same item, opposite, neighbour, ray) against a dealt wheel; the first letter of a quadrant as a prefix; the seam -y → q; the e/i step by state in VM2 and tolerance of scribe errors on a plant"
+question = "Does the wheel explain neighbouring words of the type qokeedy / qokedy (do their pieces stand opposite or beside each other more than on a dealt wheel)? Does the first letter of a quadrant of ring 1 behave as a prefix of a word? Does the cracker read a text written with an e/i step and a text with scribe errors?"
+measure = "Pairs: neighbouring words of the same paragraph, equal after removing all e and i, different; relation = some decomposition of both words into wheel pieces whose differing piece stands on the same item / opposite / beside / on a ray. Prefix: words = P + a whole item (P = s, sh, o, q). Plant: legible except for duplicates and exactly, reserve of the truth against the found key in bits (reserve.py)."
+null = "Wheel with items dealt anew within the rings (2,000 draws, the same gauge); for the prefix shifted quadrant boundaries and random items; for the seam dealt items and a turned ring; for q words shuffled within a line."
+control = "Plants ei_practical.py: program of the gate and q1+find4+thread1+item with the step e+1 per letter and opposite per word, shape of f58r, Latin outside the models; reader exact, with tolerance and with a free variant of the step; round trip of the e/i step for all clocks in the tests (tests/bruteforcers/test_short_programs_ei.py)."
+script = "scripts/bruteforcers/short_programs/ei_wheel.py"
 commit = "195bcfd3"
-verdikt = "partly"
-vysledek = "Whole items opposite explain only okey/okeey (r1:12 and r1:37; the only such pair of the wheel, p 0.04 against a dealt wheel) and 12 neighbouring pairs of words in the book; shorter pieces reach opposite and the neighbour as often on a dealt wheel (z +0.82 and +0.08), so opposite as a general explanation no. Only q behaves as a prefix: after a word in -y a word begins with q 1.81× more often (0.275 against 0.152). The seam -y → qokar across okeey is one place (8.5 % of dealt wheels have it too)."
-fakta = ["I265", "I266"]
-soubory = ["ei_wheel_run.txt", "ei_wheel_pairs.jsonl", "book/ei_wheel_run.txt", "book/ei_wheel_pairs.jsonl", "quarter_prefix_run.txt", "y_seam_run.txt", "ei_count_run.txt", "ei_practical_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, wave 1, 3 Nov 2026)"
+verdict = "partly"
+result = "Whole items opposite explain only okey/okeey (r1:12 and r1:37; the only such pair of the wheel, p 0.04 against a dealt wheel) and 12 neighbouring pairs of words in the book; shorter pieces reach opposite and the neighbour as often on a dealt wheel (z +0.82 and +0.08), so opposite as a general explanation no. Only q behaves as a prefix: after a word in -y a word begins with q 1.81× more often (0.275 against 0.152). The seam -y → qokar across okeey is one place (8.5 % of dealt wheels have it too)."
+facts = ["I265", "I266"]
+files = ["ei_wheel_run.txt", "ei_wheel_pairs.jsonl", "book/ei_wheel_run.txt", "book/ei_wheel_pairs.jsonl", "quarter_prefix_run.txt", "y_seam_run.txt", "ei_count_run.txt", "ei_practical_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, wave 1, 3 Nov 2026)"
 ```
 
 **What was done.** RemoteFox 3 Nov: "we have to find something that generates both qokeedy and qokedy next to each other, because in the text it is definitely there even one after the other", "that is not an error … on the contrary it shows us something about how the wheel is used". From words to the wheel: where on the wheel the pieces of pairs of neighbouring words stand that differ only in the count of `e` or `i`; whether the first letter of a quadrant of ring 1 (`s`, `sh`, `o`, `q`) serves as a prefix; whether the seam `-y` → `q` goes through `okeey` → `qokar`. From the wheel to words: the e/i step by state (`ei_step.py`: `e+1`, `e-1`, `i+1`, `i-1`, `opposite` per paragraph, letter, word, line or quadrant of the path; 165 steps per fixed quadrant, 235 per path; VM2 holds the state in the register `E` beside the setting and the path) and tolerance of scribe errors in the reading (`reading.SCRIBE_TOLERANCE`, off by default). Text: his reading of f49v, f58r, f66r, f85r1, elsewhere ZL; `sh` and `ch` signs of the wheel.

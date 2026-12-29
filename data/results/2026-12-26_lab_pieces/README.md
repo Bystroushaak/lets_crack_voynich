@@ -1,22 +1,22 @@
 # Pieces: four copies with the stem cut into front + middle (direction 1)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_pieces"
-rodina = "astrolab_lab"
-co = "Beak on sign s in quarter q (q pointed to by the previous ending, 0 at line start); front from ring F (24) at (s + 7q) mod 24, middle from ring M (34) at (2s + j) mod 34, ending e[(17q + s + r) mod 68]; 692 stems, 23145 words, B's density."
-otazka = "If the four-copy layout is read with the stem cut into front + middle, can a search recover it at B's density, and does B score better than the seam?"
-mira = "Bits per next stem on blind EVEN, top 600 stems of ODD, for the seam, the 17x4 stem, the 17x4 pieces, carrier P and carrier M models; sign / quarter purity on the plant."
-nula = "A null text for B ZL and IT (seam 4 6.972 / 7.034)."
-kontrola = "Round trip on every line; `truth_check.py`: fitted from the true assignment the pieces model stays there (0.96 / 0.96, train 8.064 vs 8.479 from the smart start); in the plant the true assignment beats the seam by 0.33 b."
-skript = "data/results/2026-12-26_lab_pieces/machine.py"
-verdikt = "open"
-vysledek = "Unevaluable on B: in the plant no search recovers the truth (17x4 pieces 8.571 against truth 7.940 and seam 8.274) although the truth beats the seam by 0.33 b; B ZL has seam 6.735, 17x4 stem 6.884, 17x4 pieces 7.950 and carrier M 6.885 against a null 7.126, so nothing is seen."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_pieces/machine.py", "data/results/2026-12-26_lab_pieces/truth_check.py"]
-soubory = ["data/results/2026-12-26_lab_pieces/run.txt", "data/results/2026-12-26_lab_pieces/truth_check.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_pieces"
+family = "astrolab_lab"
+what = "Beak on sign s in quarter q (q pointed to by the previous ending, 0 at line start); front from ring F (24) at (s + 7q) mod 24, middle from ring M (34) at (2s + j) mod 34, ending e[(17q + s + r) mod 68]; 692 stems, 23145 words, B's density."
+question = "If the four-copy layout is read with the stem cut into front + middle, can a search recover it at B's density, and does B score better than the seam?"
+measure = "Bits per next stem on blind EVEN, top 600 stems of ODD, for the seam, the 17x4 stem, the 17x4 pieces, carrier P and carrier M models; sign / quarter purity on the plant."
+null = "A null text for B ZL and IT (seam 4 6.972 / 7.034)."
+control = "Round trip on every line; `truth_check.py`: fitted from the true assignment the pieces model stays there (0.96 / 0.96, train 8.064 vs 8.479 from the smart start); in the plant the true assignment beats the seam by 0.33 b."
+script = "data/results/2026-12-26_lab_pieces/machine.py"
+verdict = "open"
+result = "Unevaluable on B: in the plant no search recovers the truth (17x4 pieces 8.571 against truth 7.940 and seam 8.274) although the truth beats the seam by 0.33 b; B ZL has seam 6.735, 17x4 stem 6.884, 17x4 pieces 7.950 and carrier M 6.885 against a null 7.126, so nothing is seen."
+facts = []
+scripts = ["data/results/2026-12-26_lab_pieces/machine.py", "data/results/2026-12-26_lab_pieces/truth_check.py"]
+files = ["data/results/2026-12-26_lab_pieces/run.txt", "data/results/2026-12-26_lab_pieces/truth_check.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-26_pieces), author opus_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_four_copies`.

@@ -1,22 +1,22 @@
 # A step from the line above, or a disc that keeps turning under the paragraph? The disc fell: the margin remembers a single line
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_step_or_turning_disc"
-rodina = "astrolab_lab"
-co = "Two machines: StepDown (the hand looks at the start of the line above, moves on along a circle of signs and writes what stands there; carries nothing that is not on the page) and TurningDisc (a disc with the same signs turns by one place every `pace` lines whatever was written; the carried pointer)."
-otazka = "Is the one-way order of line starts (d -> q -> bench in three lines one under another at f85r1.14-16) a step from the visible line above, or a disc that keeps turning under the paragraph?"
-mira = "For distances 1 to 5 lines the table 'start of line, start of the line `lag` below' and how far it is from a table read the same way up and down (`one way`); `far` = sum of `one way` over distances 2 to 5."
-nula = "`inside` (starts dealt in the paragraph), `place` (dealt among paragraphs at the same place: first six lines, last six, a third of the body), `chain` (a text written line by line from its own first-order table, that is everything the sign above can write and nothing more)."
-kontrola = "write(*read(starts)) == starts on all bodies of paragraphs (B 419/419 and 413/413, A 232/232 and 235/235) and on all planted texts; plants 12 texts per machine, strength matched to `one way` of the text at distance 1."
-skript = "data/results/2026-12-25_lab_step_or_turning_disc/machine.py"
-verdikt = "partly"
-vysledek = "At distance 1 `one way` is z +7.4 / +7.2 against `inside` (B, ZL / IT), at distances 2 to 5 nothing above the chain (`far` 148 and 147 of 300 in B; 114 and 89 of 300 in A) while a planted TurningDisc is seen 12/12 and 12/12: every pointer carried from line to line outside the page FELL, StepDown HOLDS."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_step_or_turning_disc/machine.py"]
-soubory = ["data/results/2026-12-25_lab_step_or_turning_disc/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_step_or_turning_disc"
+family = "astrolab_lab"
+what = "Two machines: StepDown (the hand looks at the start of the line above, moves on along a circle of signs and writes what stands there; carries nothing that is not on the page) and TurningDisc (a disc with the same signs turns by one place every `pace` lines whatever was written; the carried pointer)."
+question = "Is the one-way order of line starts (d -> q -> bench in three lines one under another at f85r1.14-16) a step from the visible line above, or a disc that keeps turning under the paragraph?"
+measure = "For distances 1 to 5 lines the table 'start of line, start of the line `lag` below' and how far it is from a table read the same way up and down (`one way`); `far` = sum of `one way` over distances 2 to 5."
+null = "`inside` (starts dealt in the paragraph), `place` (dealt among paragraphs at the same place: first six lines, last six, a third of the body), `chain` (a text written line by line from its own first-order table, that is everything the sign above can write and nothing more)."
+control = "write(*read(starts)) == starts on all bodies of paragraphs (B 419/419 and 413/413, A 232/232 and 235/235) and on all planted texts; plants 12 texts per machine, strength matched to `one way` of the text at distance 1."
+script = "data/results/2026-12-25_lab_step_or_turning_disc/machine.py"
+verdict = "partly"
+result = "At distance 1 `one way` is z +7.4 / +7.2 against `inside` (B, ZL / IT), at distances 2 to 5 nothing above the chain (`far` 148 and 147 of 300 in B; 114 and 89 of 300 in A) while a planted TurningDisc is seen 12/12 and 12/12: every pointer carried from line to line outside the page FELL, StepDown HOLDS."
+facts = []
+scripts = ["data/results/2026-12-25_lab_step_or_turning_disc/machine.py"]
+files = ["data/results/2026-12-25_lab_step_or_turning_disc/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_step_or_turning_disc), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

@@ -1,21 +1,21 @@
 # 2026-11-24 e_placeholder_repeat
 
 ```toml
-jmeno = "e_placeholder_repeat"
-datum = 2026-11-24
-co = "Repeat of I380 (S8: a run of `e` as a placeholder for unwritten neighbours in the f57v row) without changing the registration on halves of language A by alternating pages and by hands; and a new registration beforehand for a variant from the place where I380 breaks: `ch` is the spelling of the sign of place 16 and its unwritten right neighbour `172` allows one `e` after `ch`"
-otazka = "Does the f57v row stay among the best rearranged rows on both halves of A separately and by hands? Does the rule \"one `e` after `ch`\", tuned on the odd pages of A, repair the break in B and does it hold on the even pages of A, which it has not seen?"
-mira = "As I380: V = share of runs of `e` longer than the limit from unwritten neighbours in the row (16=e, orientation left, sum of sides), p = rank of the f57v row among rearranged rows. Variant `ch`: `ch` is the sign of place 16 (written), a bare `e` is only a run, the limit after `ch` = its right unwritten neighbours (in the f57v row `172`, so 1), the rest as I380."
-nula = "rearrangement of the 17 places of the row on a circle (the same number of written and unwritten), 5,000 draws (repeat), 2,000 (variant `ch`); place 16 moves together with its rule"
-kontrola = "repeat: the same registration (sha c0867ff3…, the same script e_placeholder.py, new header 05:15:00Z), plant 9 of 10, negatives 0 of 10 and 0 of 10; variant `ch`: new registration e_placeholder_ch (sha 01bc4831…, 05:19:40Z) with the prediction recorded after tuning on the odd pages of A and before the run, plant (each run cut to the limit of a secret row with the same rule) p <= 0.01 in 9 of 10, negatives (unplanted text, runs moved within a word) 0 of 10; both passed"
-skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (unchanged; new text sets only in common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
+name = "e_placeholder_repeat"
+date = 2026-11-24
+what = "Repeat of I380 (S8: a run of `e` as a placeholder for unwritten neighbours in the f57v row) without changing the registration on halves of language A by alternating pages and by hands; and a new registration beforehand for a variant from the place where I380 breaks: `ch` is the spelling of the sign of place 16 and its unwritten right neighbour `172` allows one `e` after `ch`"
+question = "Does the f57v row stay among the best rearranged rows on both halves of A separately and by hands? Does the rule \"one `e` after `ch`\", tuned on the odd pages of A, repair the break in B and does it hold on the even pages of A, which it has not seen?"
+measure = "As I380: V = share of runs of `e` longer than the limit from unwritten neighbours in the row (16=e, orientation left, sum of sides), p = rank of the f57v row among rearranged rows. Variant `ch`: `ch` is the sign of place 16 (written), a bare `e` is only a run, the limit after `ch` = its right unwritten neighbours (in the f57v row `172`, so 1), the rest as I380."
+null = "rearrangement of the 17 places of the row on a circle (the same number of written and unwritten), 5,000 draws (repeat), 2,000 (variant `ch`); place 16 moves together with its rule"
+control = "repeat: the same registration (sha c0867ff3…, the same script e_placeholder.py, new header 05:15:00Z), plant 9 of 10, negatives 0 of 10 and 0 of 10; variant `ch`: new registration e_placeholder_ch (sha 01bc4831…, 05:19:40Z) with the prediction recorded after tuning on the odd pages of A and before the run, plant (each run cut to the limit of a secret row with the same rule) p <= 0.01 in 9 of 10, negatives (unplanted text, runs moved within a word) 0 of 10; both passed"
+script = "workbench/b0/2026-11-24_znak/e_placeholder.py (unchanged; new text sets only in common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
 commit = "see git log"
-verdikt = "I380 holds on both halves of A and by hands (p 0.0018 and 0.0008), but not blind: the hypothesis arose on the whole of A; outside A (B) still weak. The variant `ch` holds on the even pages of A (p 0.001) and in B it improves V from 0.35 to 0.18 and p from 0.10 to 0.019, but it does not go below 0.01: weak. By hands: hand 1 holds (also with the bench read as a bare gallows), hands 2 and 3 not; inside hand 3 A pages hold and B not, so the tie goes with language as the behaviour of the bench, but the reading of the bench does not explain it: two properties of language A, whether one mechanism, open"
-vysledek = "repeat, canon 16=e left sum: odd pages of A V 0.110, p 0.0018 (9th of 5,000), corrected 0.006; even V 0.098, p 0.0008 (4th of 5,000), corrected 0.002; hand 1 p 0.0018; other hands of A (hand 3, 2 pages, 167 runs) p 0.0006; 16=c: 0.0016 / 0.0006. Variant `ch` (selected on odd pages: V 0.094, p 0.0025 against I380 0.110, 0.0020): even pages of A V 0.075, p 0.0010; B V 0.176, p 0.019 (I380 0.346, 0.099); his pages V 0.175, p 0.010 (I380 0.288, 0.044)"
-fakta = ["I380"]
-soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt", "hands_bench_run.txt", "hand3_b_run.txt", "hand_pages_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
+verdict = "I380 holds on both halves of A and by hands (p 0.0018 and 0.0008), but not blind: the hypothesis arose on the whole of A; outside A (B) still weak. The variant `ch` holds on the even pages of A (p 0.001) and in B it improves V from 0.35 to 0.18 and p from 0.10 to 0.019, but it does not go below 0.01: weak. By hands: hand 1 holds (also with the bench read as a bare gallows), hands 2 and 3 not; inside hand 3 A pages hold and B not, so the tie goes with language as the behaviour of the bench, but the reading of the bench does not explain it: two properties of language A, whether one mechanism, open"
+result = "repeat, canon 16=e left sum: odd pages of A V 0.110, p 0.0018 (9th of 5,000), corrected 0.006; even V 0.098, p 0.0008 (4th of 5,000), corrected 0.002; hand 1 p 0.0018; other hands of A (hand 3, 2 pages, 167 runs) p 0.0006; 16=c: 0.0016 / 0.0006. Variant `ch` (selected on odd pages: V 0.094, p 0.0025 against I380 0.110, 0.0020): even pages of A V 0.075, p 0.0010; B V 0.176, p 0.019 (I380 0.346, 0.099); his pages V 0.175, p 0.010 (I380 0.288, 0.044)"
+facts = ["I380"]
+files = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt", "hands_bench_run.txt", "hand3_b_run.txt", "hand_pages_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
 ```
 
 **Question.** The wheel agent after the write-up of I380 (24 Nov 2026): I380 is the first positive tie of the order of the row to the text, but the hypothesis arose on language A and the registration was corrected when the numbers of the manuscript were already visible. Before anything is built on it, the same registration is to repeat it on data that she has not seen.

@@ -1,22 +1,22 @@
 # plain_q_cells: is the cell `piece-by-next-sign` really forced?
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_plain_q_cells"
-rodina = "astrolab_lab"
-co = "The cell piece-by-next-sign of the table of operations: whether three plain cells with the pieces qok, q and qo on pointer 3 write the words in q as the rule does (q before a piece in o, qo before a piece in k, else qok)."
-otazka = "Is the cell piece-by-next-sign really forced?"
-mira = "Words in q of the clean pages and of Currier B prose written alone, and the readings they get; random messages written by the plain cells read back."
-nula = "Comparison of the rule with one plain cell qok, with plain cells qok and q, and with plain cells qok, q and qo."
-kontrola = "Messages written in each form read back 200 of 200."
-skript = "data/results/2026-12-27_lab_plain_q_cells/machine.py"
-verdikt = "no"
-vysledek = "Not forced: three plain cells write every word of the clean pages that the rule writes (61 of 92 against 60) and in addition f85r1.28 qekedy, the one counter-example of the rule; in B they write more (3,075 / 3,061 against 3,007 / 2,996) without worsening the uniqueness of the reading."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_plain_q_cells/machine.py"]
-soubory = ["data/results/2026-12-27_lab_plain_q_cells/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_plain_q_cells"
+family = "astrolab_lab"
+what = "The cell piece-by-next-sign of the table of operations: whether three plain cells with the pieces qok, q and qo on pointer 3 write the words in q as the rule does (q before a piece in o, qo before a piece in k, else qok)."
+question = "Is the cell piece-by-next-sign really forced?"
+measure = "Words in q of the clean pages and of Currier B prose written alone, and the readings they get; random messages written by the plain cells read back."
+null = "Comparison of the rule with one plain cell qok, with plain cells qok and q, and with plain cells qok, q and qo."
+control = "Messages written in each form read back 200 of 200."
+script = "data/results/2026-12-27_lab_plain_q_cells/machine.py"
+verdict = "no"
+result = "Not forced: three plain cells write every word of the clean pages that the rule writes (61 of 92 against 60) and in addition f85r1.28 qekedy, the one counter-example of the rule; in B they write more (3,075 / 3,061 against 3,007 / 2,996) without worsening the uniqueness of the reading."
+facts = []
+scripts = ["data/results/2026-12-27_lab_plain_q_cells/machine.py"]
+files = ["data/results/2026-12-27_lab_plain_q_cells/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_plain_q_cells), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

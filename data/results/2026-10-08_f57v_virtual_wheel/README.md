@@ -1,25 +1,25 @@
 # 2026-10-08 f57v_virtual_wheel
 
 ```toml
-jmeno = "f57v_virtual_wheel"
-datum = 2026-10-08
+name = "f57v_virtual_wheel"
+date = 2026-10-08
 datum_zdroj = "git: commit 87ef1ab0, which added the oldest file"
-rodina = ""
-co = "The wheel of f57v to turn by hand in code (RemoteFox, 8."
-otazka = "The wheel of f57v to turn by hand in code (RemoteFox, 8 Oct 2026: \"make yourself some virtual version of the wheel so that you can use it and think and do things on it like 'I line up y and f on ring 4'\"; the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/figures/f57v_virtual_wheel.py"
-skripty = ["scripts/figures/f57v_virtual_wheel.py"]
+family = ""
+what = "The wheel of f57v to turn by hand in code (RemoteFox, 8."
+question = "The wheel of f57v to turn by hand in code (RemoteFox, 8 Oct 2026: \"make yourself some virtual version of the wheel so that you can use it and think and do things on it like 'I line up y and f on ring 4'\"; the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/figures/f57v_virtual_wheel.py"
+scripts = ["scripts/figures/f57v_virtual_wheel.py"]
 commit = "87ef1ab0"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f57v_virtual_wheel_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f57v_virtual_wheel_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The wheel of f57v to turn by hand in code (RemoteFox, 8.

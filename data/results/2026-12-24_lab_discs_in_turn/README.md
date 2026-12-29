@@ -1,22 +1,22 @@
 # Discs in turn (task 03), CORRECTED: "two clocks" of the hand's memory did not survive against a word chain
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_discs_in_turn"
-rodina = "astrolab_lab"
-co = "A disc of 68 places (the row of 17 four times); the hand goes to the nearest of four copies of the letter from where the disc stands and writes the kind of the word, the quarter and the letter; two discs (every kind of word has its own) against one disc for all words."
-otazka = "If words with a gallows stem and words with a ch/sh stem come from two discs, does each disc stand still until it is used again, so that the agreement of near words falls with every further word of the same kind between them?"
-mira = "Pairs of words of the same kind up to 6 words apart inside a line (first and last word left out), agreement of the mark (which gallows, or kind of bench) and of the length of the run of e; two slopes: per use (with each further word of the same kind between them, at the same distance) and per word (with each word of distance more, at the same number of words of the kind between)."
-nula = "The marks and runs of the words of one kind dealt among their places in the line (500 deals)."
-kontrola = "Latin letters written by both machines, 10 texts and 200 deals, seen = under 1 %; two discs seen 10 / 10 / 8 of 10 per use and one disc 10 / 10 / 7 per word at strengths 1.0 / 0.3 / 0.15; a text with no memory, only the slope along a line from M35, gives z -0.1 to -0.4, seen 0 to 1 of 10 (passed); the null inside a line does not hold the seam, and the word chain of the correcting run 2026-12-24_clock_null_check reproduces the run-of-e slope."
-skript = "data/results/2026-12-24_lab_discs_in_turn/machine.py"
-verdikt = "no"
-vysledek = "Per word, run of e of gallows words z -4.45 / -4.27 (0/500) and per use, which gallows z -3.28 / -2.99 (0/500, 2/500) in ZL / IT, but a stateless word chain gives the run-of-e memory (-0.0140 +- 0.0039 per word, manuscript -0.0133) and the gallows memory is not proven; two discs as a condition does not hold."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_discs_in_turn/machine.py"]
-soubory = ["data/results/2026-12-24_lab_discs_in_turn/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_discs_in_turn"
+family = "astrolab_lab"
+what = "A disc of 68 places (the row of 17 four times); the hand goes to the nearest of four copies of the letter from where the disc stands and writes the kind of the word, the quarter and the letter; two discs (every kind of word has its own) against one disc for all words."
+question = "If words with a gallows stem and words with a ch/sh stem come from two discs, does each disc stand still until it is used again, so that the agreement of near words falls with every further word of the same kind between them?"
+measure = "Pairs of words of the same kind up to 6 words apart inside a line (first and last word left out), agreement of the mark (which gallows, or kind of bench) and of the length of the run of e; two slopes: per use (with each further word of the same kind between them, at the same distance) and per word (with each word of distance more, at the same number of words of the kind between)."
+null = "The marks and runs of the words of one kind dealt among their places in the line (500 deals)."
+control = "Latin letters written by both machines, 10 texts and 200 deals, seen = under 1 %; two discs seen 10 / 10 / 8 of 10 per use and one disc 10 / 10 / 7 per word at strengths 1.0 / 0.3 / 0.15; a text with no memory, only the slope along a line from M35, gives z -0.1 to -0.4, seen 0 to 1 of 10 (passed); the null inside a line does not hold the seam, and the word chain of the correcting run 2026-12-24_clock_null_check reproduces the run-of-e slope."
+script = "data/results/2026-12-24_lab_discs_in_turn/machine.py"
+verdict = "no"
+result = "Per word, run of e of gallows words z -4.45 / -4.27 (0/500) and per use, which gallows z -3.28 / -2.99 (0/500, 2/500) in ZL / IT, but a stateless word chain gives the run-of-e memory (-0.0140 +- 0.0039 per word, manuscript -0.0133) and the gallows memory is not proven; two discs as a condition does not hold."
+facts = []
+scripts = ["data/results/2026-12-24_lab_discs_in_turn/machine.py"]
+files = ["data/results/2026-12-24_lab_discs_in_turn/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_discs_in_turn), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

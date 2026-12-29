@@ -1,21 +1,21 @@
 # 2026-12-16 space_above
 
 ```toml
-jmeno = "space_above"
-datum = 2026-12-16
-co = "Does the room left by the line above explain the p / f of a paragraph's first line (I395, I396)? A check prompted by alxbouchard/voynich-research, study 146 (quire 20, hand 3, in pixels: single-stem gallows 30.9 % past the end of the previous paragraph's last line against 13.7 % under its text)"
-otazka = "Is the p / f share of the gallows of a first line higher where the line above has already ended, and does the surplus of p / f and the foreign content of the first line (I396) survive under the text of the line above alone?"
-mira = "ZL prose, width in EVA characters (a word = sum of its units' lengths, a space = 1); every gallows unit (k t p f and benches) outside the line's first word, its centre x against the length L of the line above on the same page; under x <= L - 3, free x >= L + 3; share of p / f among gallows, free minus under; for I396 the share of the first line's words with p / f that are words of the ordinary lines of their page after p>k f>t, by zone"
-nula = "the lengths L of the lines above dealt among the first lines of the same page, x of every gallows kept (2000 draws); it carries the dependence of p / f on the position in the line"
-kontrola = "on the manuscript's first lines and positions, p / f redrawn: plant with 2.25 times the under share in the free zone z >= 3 in 20 of 20 (median z +7.4); the same share in both zones z >= 3 in 0 of 20 (median z -0.5)"
-skript = "workbench/b0/2026-12-16_misto/misto_space_above.py"
+name = "space_above"
+date = 2026-12-16
+what = "Does the room left by the line above explain the p / f of a paragraph's first line (I395, I396)? A check prompted by alxbouchard/voynich-research, study 146 (quire 20, hand 3, in pixels: single-stem gallows 30.9 % past the end of the previous paragraph's last line against 13.7 % under its text)"
+question = "Is the p / f share of the gallows of a first line higher where the line above has already ended, and does the surplus of p / f and the foreign content of the first line (I396) survive under the text of the line above alone?"
+measure = "ZL prose, width in EVA characters (a word = sum of its units' lengths, a space = 1); every gallows unit (k t p f and benches) outside the line's first word, its centre x against the length L of the line above on the same page; under x <= L - 3, free x >= L + 3; share of p / f among gallows, free minus under; for I396 the share of the first line's words with p / f that are words of the ordinary lines of their page after p>k f>t, by zone"
+null = "the lengths L of the lines above dealt among the first lines of the same page, x of every gallows kept (2000 draws); it carries the dependence of p / f on the position in the line"
+control = "on the manuscript's first lines and positions, p / f redrawn: plant with 2.25 times the under share in the free zone z >= 3 in 20 of 20 (median z +7.4); the same share in both zones z >= 3 in 0 of 20 (median z -0.5)"
+script = "workbench/b0/2026-12-16_misto/misto_space_above.py"
 commit = "see git log"
-verdikt = "holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page"
-vysledek = "first lines with a paragraph above (527 with a gallows): p / f free 0.378 (1054 gallows), under 0.187 (1467), +0.190 against the null +0.111 ± 0.012, z +6.3; B +0.220 (z +6.5), A +0.009 (z -0.2), hand 1 -0.008 (z -0.8), hand 2 +0.173 (z +1.1), hand 3 +0.246 (z +6.5), quire 20 hand 3 +0.244 (z +6.3); ordinary lines p / f 0.026; page first lines 0.443; under the text the first line p / f 0.187 (A 0.333, B 0.164, hand 3 0.124); mapped words of the page under 0.120, free 0.141 (I396: 0.10)"
-fakta = ["I534"]
-soubory = ["space_above_run.txt"]
-data_v_gitu = true
-vyplneno = "agent, 16 Dec 2026"
+verdict = "holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page"
+result = "first lines with a paragraph above (527 with a gallows): p / f free 0.378 (1054 gallows), under 0.187 (1467), +0.190 against the null +0.111 ± 0.012, z +6.3; B +0.220 (z +6.5), A +0.009 (z -0.2), hand 1 -0.008 (z -0.8), hand 2 +0.173 (z +1.1), hand 3 +0.246 (z +6.5), quire 20 hand 3 +0.244 (z +6.3); ordinary lines p / f 0.026; page first lines 0.443; under the text the first line p / f 0.187 (A 0.333, B 0.164, hand 3 0.124); mapped words of the page under 0.120, free 0.141 (I396: 0.10)"
+facts = ["I534"]
+files = ["space_above_run.txt"]
+data_in_git = true
+filled = "agent, 16 Dec 2026"
 ```
 
 **Question.** [alxbouchard/voynich-research, study 146](https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-blanc-au-dessus/RAPPORT.md) measured in pixels on 21 pages of quire 20 (hand 3) that the single-stem gallows of a paragraph's first line stand more often where the previous paragraph has already ended. If this holds generally, part of I396 ("the first line writes p / f where the rest writes k / t") and of I395 (the paragraph border of the gallows lies in the first line) would be the scribe's use of space, not content.

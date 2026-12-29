@@ -1,22 +1,22 @@
 # M103 (Task 27): Direct reading of clean prose of `f58r/f58v` (neighbour of `f57v`) and of `f66r`/`f85r1` through the 4 rings of `f57v` and a table of operations of unwritten signs
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m103_f58_f57v_ops_decipher"
-rodina = "astrolab_lab"
-co = "Direct reading of clean prose of `f58r+f58v`, `f66r` and `f85r1` through the literal 4 rings of `f57v` and a table of operations of unwritten signs, against a pure circular rotation of the rings."
-otazka = "Does the literal `f57v` machine with its four rings, zero mark and table of operations of unwritten signs read the neighbouring `f58r/f58v` or the clean pages `f66r`/`f85r1`?"
-mira = "`CovGlob%`, `CovStep%`, `H_parse` and `H2_steps` of the clean prose through `F57vOpsWheelMachine` (`M3_FULL_OPS`), plus an ablation of the table of operations across the modes `M0..M3`."
-nula = "300x pure circular rotation of the rings `R1, R3, R4` (keeps the exact uneven gaps of `R4` without the `DEALT` distortion)."
-kontrola = "`assert read(write(x)) == x` on 1 000 symbols of medieval Latin (`probes.load_latin_stream`) for all 4 modes of operations (`M0_STATIC`, `M1_V_FLIP`, `M2_V_SWITCH`, `M3_FULL_OPS`), 100.0 % RT; `PLANT_F57V_100` and `PLANT_F57V_35` at 0/300."
-skript = "data/results/2026-12-25_lab_m103_f58_f57v_ops_decipher/machine.py"
-verdikt = "no"
-vysledek = "The literal 4 rings of `f57v` (zero mark `308.55°`, slicing of 1-4 signs, table of operations) read neither `f58r/f58v` (`H_parse p = 131–148/300`, `CovStep` worse than the rotated wheel, `296–299/300`) nor `f66r`/`f85r1` (`p = 136–179/300`); the plant is caught at 0/300 already at 35 % strength."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m103_f58_f57v_ops_decipher/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m103_f58_f57v_ops_decipher"
+family = "astrolab_lab"
+what = "Direct reading of clean prose of `f58r+f58v`, `f66r` and `f85r1` through the literal 4 rings of `f57v` and a table of operations of unwritten signs, against a pure circular rotation of the rings."
+question = "Does the literal `f57v` machine with its four rings, zero mark and table of operations of unwritten signs read the neighbouring `f58r/f58v` or the clean pages `f66r`/`f85r1`?"
+measure = "`CovGlob%`, `CovStep%`, `H_parse` and `H2_steps` of the clean prose through `F57vOpsWheelMachine` (`M3_FULL_OPS`), plus an ablation of the table of operations across the modes `M0..M3`."
+null = "300x pure circular rotation of the rings `R1, R3, R4` (keeps the exact uneven gaps of `R4` without the `DEALT` distortion)."
+control = "`assert read(write(x)) == x` on 1 000 symbols of medieval Latin (`probes.load_latin_stream`) for all 4 modes of operations (`M0_STATIC`, `M1_V_FLIP`, `M2_V_SWITCH`, `M3_FULL_OPS`), 100.0 % RT; `PLANT_F57V_100` and `PLANT_F57V_35` at 0/300."
+script = "data/results/2026-12-25_lab_m103_f58_f57v_ops_decipher/machine.py"
+verdict = "no"
+result = "The literal 4 rings of `f57v` (zero mark `308.55°`, slicing of 1-4 signs, table of operations) read neither `f58r/f58v` (`H_parse p = 131–148/300`, `CovStep` worse than the rotated wheel, `296–299/300`) nor `f66r`/`f85r1` (`p = 136–179/300`); the plant is caught at 0/300 already at 35 % strength."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m103_f58_f57v_ops_decipher/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m103_f58_f57v_ops_decipher), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

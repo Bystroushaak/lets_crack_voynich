@@ -1,22 +1,22 @@
 # Does a word-level four-group two-track state model permute word heads? (I606)
 
 ```toml
-datum = "2026-12-20"
-jmeno = "twotrack_quadrants"
-rodina = "neon"
-co = "Build and invert a self-synchronizing word-level four-group + two-state (sh->qo) model encoding two letters (HEAD, END) per word using hand-grouped word-opening and word-ending classes (does not call box.wheel or test f57v geometry)."
-otazka = "Does a four-group ending state q or slow sh->qo state M act as a polyalphabetic permutation scrambling HEAD -> END identity?"
-mira = "Odd/even folio held-out within-word mutual information I(unwound HEAD; END) after blind Hungarian alignment, compared against raw I(HEAD; END) and 100 within-page word shuffles, plus exploratory model-free I(END_i; state_i | HEAD_i)."
-nula = "Raw un-unwound I(HEAD; END) on held-out folios, 100 within-page word shuffles preserving line lengths and page word multisets (note: does not preserve within-line position or adjacent repetitions), and planted Latin round-trip ciphertext from the same model."
-kontrola = "100% round-trip assertion on 123,598 folded Caesar letters, blind power calibration on planted Latin, two-fold odd/even folio split across both ZL and IT in Currier B and A, and pre-registered plan.md committed before code. Scope limit: word-level model only (box.wheel is not called; physical wheel geometry is not tested). Secondary I(END_i; q_i | HEAD_i) remains open pending line-position-preserving and non-repetition nulls."
-skript = "data/results/2026-12-20_twotrack_quadrants/machine14.py"
-verdikt = "negative"
-vysledek = "Planted Latin gains +0.1451 bits (+59%, 100/100) after blind odd/even unwinding, whereas real Voynich loses MI below I_raw in all 12/12 ZL and IT rows (-0.0025 to -0.0494 bits), refuting polyalphabetic HEAD permutation in this word-level model. Model-free I(END_i; END_QUAD[i-1] | HEAD_i) is higher than within-page shuffles in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746), recorded as open because the within-page shuffle does not preserve line position or exclude adjacent repetitions."
-fakta = ["I606"]
-skripty = ["data/results/2026-12-20_twotrack_quadrants/machine14.py"]
-soubory = ["plan.md", "walkthrough.txt", "generative.tsv", "gate3.tsv"]
-data_v_gitu = true
-vyplneno = "20 Dec 2026"
+date = "2026-12-20"
+name = "twotrack_quadrants"
+family = "neon"
+what = "Build and invert a self-synchronizing word-level four-group + two-state (sh->qo) model encoding two letters (HEAD, END) per word using hand-grouped word-opening and word-ending classes (does not call box.wheel or test f57v geometry)."
+question = "Does a four-group ending state q or slow sh->qo state M act as a polyalphabetic permutation scrambling HEAD -> END identity?"
+measure = "Odd/even folio held-out within-word mutual information I(unwound HEAD; END) after blind Hungarian alignment, compared against raw I(HEAD; END) and 100 within-page word shuffles, plus exploratory model-free I(END_i; state_i | HEAD_i)."
+null = "Raw un-unwound I(HEAD; END) on held-out folios, 100 within-page word shuffles preserving line lengths and page word multisets (note: does not preserve within-line position or adjacent repetitions), and planted Latin round-trip ciphertext from the same model."
+control = "100% round-trip assertion on 123,598 folded Caesar letters, blind power calibration on planted Latin, two-fold odd/even folio split across both ZL and IT in Currier B and A, and pre-registered plan.md committed before code. Scope limit: word-level model only (box.wheel is not called; physical wheel geometry is not tested). Secondary I(END_i; q_i | HEAD_i) remains open pending line-position-preserving and non-repetition nulls."
+script = "data/results/2026-12-20_twotrack_quadrants/machine14.py"
+verdict = "negative"
+result = "Planted Latin gains +0.1451 bits (+59%, 100/100) after blind odd/even unwinding, whereas real Voynich loses MI below I_raw in all 12/12 ZL and IT rows (-0.0025 to -0.0494 bits), refuting polyalphabetic HEAD permutation in this word-level model. Model-free I(END_i; END_QUAD[i-1] | HEAD_i) is higher than within-page shuffles in Currier B (ZL 0.0947 vs 0.0744; IT 0.0988 vs 0.0746), recorded as open because the within-page shuffle does not preserve line position or exclude adjacent repetitions."
+facts = ["I606"]
+scripts = ["data/results/2026-12-20_twotrack_quadrants/machine14.py"]
+files = ["plan.md", "walkthrough.txt", "generative.tsv", "gate3.tsv"]
+data_in_git = true
+filled = "20 Dec 2026"
 ```
 
 **Verdict: `✖` (Refuted as a polyalphabetic `HEAD` permutation model on words; does not test `f57v` wheel geometry. Secondary `END[i-1] → END[i] | HEAD[i]` excess is open pending line-position and no-adjacent-repeat controls.)**

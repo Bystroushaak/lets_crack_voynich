@@ -2,15 +2,15 @@
 
 ```toml
 kod = "I643"
-datum = "2026-12-21"
-verdikt = "partly"
+date = "2026-12-21"
+verdict = "partly"
 teorie = "popisek_jako_radek"
-skript = "data/results/2026-12-21_label_start_line_form_b/label_start_line_form_b.py"
+script = "data/results/2026-12-21_label_start_line_form_b/label_start_line_form_b.py"
 plan = "data/results/2026-12-21_label_start_line_form_b/plan.md"
 vstup = "box.sources.pages (zl, it; kind='L' standalone labels & kind='P' interior prose / line starts / A23 signs, excl. f57v), box.sources.wheel.glyphs(2) (68 physical Ring-2 places)"
 vystup = "form_b_text_results.tsv, form_b_ring2_geo_results.tsv, form_b_a23_results.tsv, form_b_unit_table.tsv, label_start_line_f57v.svg"
 nuly = "200x PROSE_MATCHED (exact length+hand & same-page+length, Part 1 & Part 2); 200x RING2_PERM_ALL16 & 200x RING2_PERM_WRITTEN12 (Part 2); 200x A23 sign permutations (Part 3)"
-kontrola = "Purely synthetic real-skeleton controls (zero real-label contamination): PLANT_TEXT_100/50 (Part 1), PLANT_GEO_100/50 (Part 2, 200/200 on R16/R12/PM), PLANT_A23_100/50 (Part 3, 198/200 & 197/200); 3/3 startup sanity checks passed 100%"
+control = "Purely synthetic real-skeleton controls (zero real-label contamination): PLANT_TEXT_100/50 (Part 1), PLANT_GEO_100/50 (Part 2, 200/200 on R16/R12/PM), PLANT_A23_100/50 (Part 3, 198/200 & 197/200); 3/3 startup sanity checks passed 100%"
 metriky = "JSD_LBL_PRS, DELTA_T_KT, DELTA_NEAR5 (Part 1); MEAN_FWD_DEG_LBL, MEAN_FWD_DEG_TYPE, DELTA_FWD_DEG (Part 2); cos_a23 (Part 3)"
 prah = "PLANT_100 >= 196/200 on every primary null (evaluability gate); real >= 196/200 in both ZL and IT"
 seed = 20261221

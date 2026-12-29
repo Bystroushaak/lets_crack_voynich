@@ -1,15 +1,15 @@
 # 2026-10-22 sieve_grammar
 
 ```toml
-[rodina]
+[family]
 id = "sieve_grammar"
-datum = 2026-10-22
+date = 2026-10-22
 title = "series of the script scripts/archive/analysis/sieve_grammar.py"
 description = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
 zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_grammar.py)"
 listy = ["2026-10-22_sieve_axes_survivors", "2026-10-22_sieve_check", "2026-10-22_sieve_check3", "2026-10-22_sieve_check3_axes", "2026-10-22_sieve_check3_marker", "2026-10-22_sieve_check3_seam", "2026-10-22_sieve_pilot", "2026-10-22_sieve_pilot3", "2026-10-22_sieve_pilot3_noM20", "2026-10-22_sieve_pilot3_survivors", "2026-10-22_sieve_pilot_axes", "2026-10-22_sieve_pilot_seam", "2026-10-23_sieve_pilot_marker"]
-soubory = []
-vyplneno = "auto"
+files = []
+filled = "auto"
 ```
 
 Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.

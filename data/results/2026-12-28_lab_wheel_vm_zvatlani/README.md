@@ -1,22 +1,22 @@
 # wheel_vm_zvatlani: four babbling operations over the universal wheel `wheel_vm.py`
 
 ```toml
-datum = "2026-12-28"
-jmeno = "lab_wheel_vm_zvatlani"
-rodina = "astrolab_lab"
-co = "Four babbling operations over the new universal wheel wheel_vm.py (a bidirectional simulator of the real f57v with pluggable OperationCards and a mandatory check read(write(x)) == x): e-step-down-on-stay, ring-switch-whole-or-glue, unwritten-r2-fixed-slice and hold-tail-step-front."
-otazka = "Does any of the four babbling operations (an e step down while staying, a switch between a glued R1+R4 and a whole ring, the unwritten slots of R2 over a fixed slice, a held ending across the space) write the clean pages and hold in Currier B?"
-mira = "Words of the clean lines written by each card (f66r.54, f66r.51, f85r1.30 and others) and in Currier B the share and p out of 100 against the line null / the strictest null (folio, para_idx, a[-3:])."
-nula = "Line null and paragraph null; for hold-tail-step-front the strictest null (folio, para_idx, a[-3:])."
-kontrola = "Card 1: RT 187/200 unique, the prefix is read in 1 path, PLANT gives 90.0 % falls; card 4: RT 145/200, PLANT 28.1 % vs 15.1 %, p=0/50; wheel_vm.py checks read(write(x)) == x on every card."
-skript = "data/results/2026-12-28_lab_wheel_vm_zvatlani/machine.py"
-verdikt = "partly"
-vysledek = "Three of the four cards are excluded (e-step-down-on-stay: the apparent fall in B 61.2 %, p=0/100, is purely the seam -y -> q- and drops to 46.7 % ZL / 50.0 % IT inside a line; ring-switch-whole-or-glue writes f66r.54 6/8 at turn=59 (254.9°) but only 2/9 words of f66r.51 and 1/10 of f85r1.30, P(whole|whole) = 8.91 % vs 8.76 %, p=84/100 ZL, 71/100 IT; unwritten-r2-fixed-slice writes 0/8 on f66r.54 and 0/10 on f85r1.30), and hold-tail-step-front stays an open trace (f85r1 7/107, 6.54 % vs 3.88 %, p=3/100; in B ZL 274/4306, 6.36 % vs 5.80 %, p=1/100, IT 270/4326, 6.24 % vs 5.74 %, p=2/100)."
-fakta = []
-skripty = ["data/results/2026-12-28_lab_wheel_vm_zvatlani/machine.py"]
-soubory = ["data/results/2026-12-28_lab_wheel_vm_zvatlani/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-28"
+name = "lab_wheel_vm_zvatlani"
+family = "astrolab_lab"
+what = "Four babbling operations over the new universal wheel wheel_vm.py (a bidirectional simulator of the real f57v with pluggable OperationCards and a mandatory check read(write(x)) == x): e-step-down-on-stay, ring-switch-whole-or-glue, unwritten-r2-fixed-slice and hold-tail-step-front."
+question = "Does any of the four babbling operations (an e step down while staying, a switch between a glued R1+R4 and a whole ring, the unwritten slots of R2 over a fixed slice, a held ending across the space) write the clean pages and hold in Currier B?"
+measure = "Words of the clean lines written by each card (f66r.54, f66r.51, f85r1.30 and others) and in Currier B the share and p out of 100 against the line null / the strictest null (folio, para_idx, a[-3:])."
+null = "Line null and paragraph null; for hold-tail-step-front the strictest null (folio, para_idx, a[-3:])."
+control = "Card 1: RT 187/200 unique, the prefix is read in 1 path, PLANT gives 90.0 % falls; card 4: RT 145/200, PLANT 28.1 % vs 15.1 %, p=0/50; wheel_vm.py checks read(write(x)) == x on every card."
+script = "data/results/2026-12-28_lab_wheel_vm_zvatlani/machine.py"
+verdict = "partly"
+result = "Three of the four cards are excluded (e-step-down-on-stay: the apparent fall in B 61.2 %, p=0/100, is purely the seam -y -> q- and drops to 46.7 % ZL / 50.0 % IT inside a line; ring-switch-whole-or-glue writes f66r.54 6/8 at turn=59 (254.9°) but only 2/9 words of f66r.51 and 1/10 of f85r1.30, P(whole|whole) = 8.91 % vs 8.76 %, p=84/100 ZL, 71/100 IT; unwritten-r2-fixed-slice writes 0/8 on f66r.54 and 0/10 on f85r1.30), and hold-tail-step-front stays an open trace (f85r1 7/107, 6.54 % vs 3.88 %, p=3/100; in B ZL 274/4306, 6.36 % vs 5.80 %, p=1/100, IT 270/4326, 6.24 % vs 5.74 %, p=2/100)."
+facts = []
+scripts = ["data/results/2026-12-28_lab_wheel_vm_zvatlani/machine.py"]
+files = ["data/results/2026-12-28_lab_wheel_vm_zvatlani/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-28_wheel_vm_zvatlani), author neon_astrolab, 28 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `wheel_vm.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-28_lab_wheel_vm_zvatlani`.

@@ -1,23 +1,23 @@
 # I523. The upper bound leaves uniform edge selection undecided (exploratory, post hoc after I519/I520)
 
 ```toml
-datum = 2026-12-15
-jmeno = "inputbound"
-rodina = "astra"
-co = "Uniform edge choice under arbitrary input"
-otazka = "Can the forced +11 count exclude uniform conditional edge choice for every fixed input?"
-mira = "Hits of I519 +11 triggers per 138,490 windows and an exponential upper tail"
-nula = "Maximize a conditional moment over input policies with one move of notice"
-kontrola = "Short-horizon checks, 25 Latin sources, stem controls and nonuniform edge plants"
-skript = "data/results/2026-12-15_inputbound/compare_bound.py"
-verdikt = "partly"
-vysledek = "855 hits fall short of the conservative 1,813-hit threshold. Latin simulations are far lower but cannot establish a universal exclusion."
-fakta = ["I523"]
-skripty = ["data/results/2026-12-15_inputbound/compare_bound.py", "data/results/2026-12-15_inputbound/model.py", "data/results/2026-12-15_inputbound/sources.py", "data/results/2026-12-15_inputbound/validate.py", "data/results/2026-12-15_inputbound/envelope.cpp"]
+date = 2026-12-15
+name = "inputbound"
+family = "astra"
+what = "Uniform edge choice under arbitrary input"
+question = "Can the forced +11 count exclude uniform conditional edge choice for every fixed input?"
+measure = "Hits of I519 +11 triggers per 138,490 windows and an exponential upper tail"
+null = "Maximize a conditional moment over input policies with one move of notice"
+control = "Short-horizon checks, 25 Latin sources, stem controls and nonuniform edge plants"
+script = "data/results/2026-12-15_inputbound/compare_bound.py"
+verdict = "partly"
+result = "855 hits fall short of the conservative 1,813-hit threshold. Latin simulations are far lower but cannot establish a universal exclusion."
+facts = ["I523"]
+scripts = ["data/results/2026-12-15_inputbound/compare_bound.py", "data/results/2026-12-15_inputbound/model.py", "data/results/2026-12-15_inputbound/sources.py", "data/results/2026-12-15_inputbound/validate.py", "data/results/2026-12-15_inputbound/envelope.cpp"]
 commit = "a5dec3d9"
-soubory = ["books.tsv", "bounds.tsv", "compare_bound_run.txt", "latin_run.txt", "model_run.txt", "plants_run.txt", "shuffle_run.txt", "validate_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["books.tsv", "bounds.tsv", "compare_bound_run.txt", "latin_run.txt", "model_run.txt", "plants_run.txt", "shuffle_run.txt", "validate_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 [Criteria](criteria.md) at a39355c6. This is the third question in the immediate series on the forced +11 excess after [I519](../2026-12-15_laws/README.md) and [I520](../2026-12-15_headfilter/README.md). Their counts were known. The panel was chosen for the earlier questions. No new manuscript sample is claimed.

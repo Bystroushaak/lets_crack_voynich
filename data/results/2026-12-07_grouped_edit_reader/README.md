@@ -1,21 +1,21 @@
 # 2026-12-07 grouped_edit_reader
 
 ```toml
-jmeno = "grouped_edit_reader"
-datum = 2026-12-07
-co = "Grouped edit reader: the stem of a word is only a carrier, the edit of a word (prefix, number of `e`, ending) gives a small digit and k digits of neighbouring words (k = 2, 3, 4) give one of 17 letters by a many-to-1 key; the key searched on the odd pages of a section, the even ones read through the battery"
-otazka = "Can 12 pages of hand 2 and 12 pages of hand 3 be read as a language when one letter of the plaintext is spread over the edits of 2, 3 or 4 neighbouring words?"
-mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
-nula = "same code, 20 draws each, every draw with its own key search over all k phases and its own solver run: `stem` (edits dealt among words of the same stem N4 on a page), `line` (words within a line in a new order, the edge ones in place)"
-kontrola = "strength probe and gate with planted Latin before the manuscript, the plant in two forms (stems in place / whole words dealt anew, which keep the profile of the manuscript): the probe found the plant in 351 of 360 cells (3, 6 and 12 pages), the gate read the clean plant in 117 of 117 cells, with 5% errors in 58 of 60; `k4ending` undecided (in hand 2 the digit is given by the stem and the null `stem` is identical with the text)"
-skript = "workbench/b0/2026-12-07_skupiny/grouped_run.py (demo grouped_show.py, description grouped_repeats.py); component scripts/box/battery/edit_digits.py; further box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17"
+name = "grouped_edit_reader"
+date = 2026-12-07
+what = "Grouped edit reader: the stem of a word is only a carrier, the edit of a word (prefix, number of `e`, ending) gives a small digit and k digits of neighbouring words (k = 2, 3, 4) give one of 17 letters by a many-to-1 key; the key searched on the odd pages of a section, the even ones read through the battery"
+question = "Can 12 pages of hand 2 and 12 pages of hand 3 be read as a language when one letter of the plaintext is spread over the edits of 2, 3 or 4 neighbouring words?"
+measure = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
+null = "same code, 20 draws each, every draw with its own key search over all k phases and its own solver run: `stem` (edits dealt among words of the same stem N4 on a page), `line` (words within a line in a new order, the edge ones in place)"
+control = "strength probe and gate with planted Latin before the manuscript, the plant in two forms (stems in place / whole words dealt anew, which keep the profile of the manuscript): the probe found the plant in 351 of 360 cells (3, 6 and 12 pages), the gate read the clean plant in 117 of 117 cells, with 5% errors in 58 of 60; `k4ending` undecided (in hand 2 the digit is given by the stem and the null `stem` is identical with the text)"
+script = "workbench/b0/2026-12-07_skupiny/grouped_run.py (demo grouped_show.py, description grouped_repeats.py); component scripts/box/battery/edit_digits.py; further box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17"
 commit = "see git log"
-verdikt = "no (27 views in Latin, every word carries a digit; and 25 views of the addendum: Italian, Occitan, Middle High German and an axis with skipped words): no view reads, both hands lie in the nulls; `k4ending` and 29 views of the addendum undecided (the gate did not recognise the plant there, not measured)"
-vysledek = "manuscript: C and E above all 20 draws of both nulls in 0 of 54 cells of the base and in 0 of 50 cells of the addendum; C −4.28 to −4.90 (nulls around −4.6, plants −3.2 to −3.5), E 0.36 to 0.54 (nulls 0.42, plants 0.67 to 0.85); z against the nulls for C −2.5 to +2.3, for E −2.0 to +3.1 (weakest read plant: C 4.0, E 2.5)"
-fakta = ["I421"]
-soubory = ["registration.json", "registration_void_1.json", "registration_addition.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "verdict_addition_run.txt", "show_run.txt", "repeats_run.txt", "profile_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (branch skupiny_1207), 7 Dec 2026"
+verdict = "no (27 views in Latin, every word carries a digit; and 25 views of the addendum: Italian, Occitan, Middle High German and an axis with skipped words): no view reads, both hands lie in the nulls; `k4ending` and 29 views of the addendum undecided (the gate did not recognise the plant there, not measured)"
+result = "manuscript: C and E above all 20 draws of both nulls in 0 of 54 cells of the base and in 0 of 50 cells of the addendum; C −4.28 to −4.90 (nulls around −4.6, plants −3.2 to −3.5), E 0.36 to 0.54 (nulls 0.42, plants 0.67 to 0.85); z against the nulls for C −2.5 to +2.3, for E −2.0 to +3.1 (weakest read plant: C 4.0, E 2.5)"
+facts = ["I421"]
+files = ["registration.json", "registration_void_1.json", "registration_addition.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "verdict_addition_run.txt", "show_run.txt", "repeats_run.txt", "profile_run.txt"]
+data_in_git = true
+filled = "builder (branch skupiny_1207), 7 Dec 2026"
 ```
 
 **Where the assignment came from.** A hypothesis of the outer reader, written in `remotefox/remotefox_otoceni_a_uprava.md`, section 7; it is not RemoteFox's thesis, on 7 Dec 2026 he gave the go-ahead to try it ("well, can we try this then? and what she wrote"). It starts from his sentence "the wheel gives a carrying stem, the message sits in its edit" and develops it: an edit carries about 1.8 bits per word (I412), so a letter is spread over 2 to 4 neighbouring words; a reader one word at a time is blind to that (I413). The outer reader tried it with a probe outside the repo; her numbers are not used here, this is an independent build. It follows I419 (the same 12 + 12 pages, the same key search and gate rule).

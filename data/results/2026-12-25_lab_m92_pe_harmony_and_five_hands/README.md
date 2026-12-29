@@ -1,22 +1,22 @@
 # M92: Within-Word `P ↔ E | M` Coupling Across All 5 Scribal Hands (`H1–H5`, ZL + IT)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m92_pe_harmony_and_five_hands"
-rodina = "astrolab_lab"
-co = "Within-word coupling I(P; E | M) between prefix P and ending E for the same core M, split into the 30 most frequent cores (TOP30_M) and the rare cores (RARE_M), in Currier A and B and in the five hands H1-H5 (ZL and IT), with a cross-core LLR transfer from TOP30_M to RARE_M."
-otazka = "Is the book-wide +4..+6% coupling between P and E a global edge-harmony rule that transfers from TOP30_M to RARE_M, or core-specific whole-word templates (PLANT_WHOLE_LEX)?"
-mira = "I(P; E | M) in mbit for ALL, TOP30_M and RARE_M, and the cross-core TOP->RARE LLR transfer in mbit."
-nula = "40x within-M permutation for I(P; E | M) and 80x for the CrossCore TOP->RARE transfer."
-kontrola = "Passed as the author writes it: PLANT_PE_HARMONY gives CrossCore +147.1 mbit (0/80), PLANT_WHOLE_LEX gives I(P; E | M) +104.9 (0/40) with transfer +2.5 mbit (28/80) and PLANT_INDEP_PME gives +1.1 (7/40); the RARE_M column of PLANT_WHOLE_LEX (-15.6) is not matched by Currier B (+16.3 / +24.5)."
-skript = "data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/machine.py"
-verdikt = "partly"
-vysledek = "CrossCore TOP->RARE is null in Currier B (+9.7 / +0.3 mbit, p = 8 / 43 of 80) and A (-0.5 / +3.8 mbit), while I(P; E | M) is +90.1 / +71.4 (B) and +106.7 / +96.0 (A) mbit with p = 0/40 and +45..+132 mbit in all five hands."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m92_pe_harmony_and_five_hands"
+family = "astrolab_lab"
+what = "Within-word coupling I(P; E | M) between prefix P and ending E for the same core M, split into the 30 most frequent cores (TOP30_M) and the rare cores (RARE_M), in Currier A and B and in the five hands H1-H5 (ZL and IT), with a cross-core LLR transfer from TOP30_M to RARE_M."
+question = "Is the book-wide +4..+6% coupling between P and E a global edge-harmony rule that transfers from TOP30_M to RARE_M, or core-specific whole-word templates (PLANT_WHOLE_LEX)?"
+measure = "I(P; E | M) in mbit for ALL, TOP30_M and RARE_M, and the cross-core TOP->RARE LLR transfer in mbit."
+null = "40x within-M permutation for I(P; E | M) and 80x for the CrossCore TOP->RARE transfer."
+control = "Passed as the author writes it: PLANT_PE_HARMONY gives CrossCore +147.1 mbit (0/80), PLANT_WHOLE_LEX gives I(P; E | M) +104.9 (0/40) with transfer +2.5 mbit (28/80) and PLANT_INDEP_PME gives +1.1 (7/40); the RARE_M column of PLANT_WHOLE_LEX (-15.6) is not matched by Currier B (+16.3 / +24.5)."
+script = "data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/machine.py"
+verdict = "partly"
+result = "CrossCore TOP->RARE is null in Currier B (+9.7 / +0.3 mbit, p = 8 / 43 of 80) and A (-0.5 / +3.8 mbit), while I(P; E | M) is +90.1 / +71.4 (B) and +106.7 / +96.0 (A) mbit with p = 0/40 and +45..+132 mbit in all five hands."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/machine.py"]
+files = ["data/results/2026-12-25_lab_m92_pe_harmony_and_five_hands/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m92_pe_harmony_and_five_hands, lab code M92), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

@@ -1,26 +1,26 @@
 # Fixed-Angle Two-Position Thread Words (`180°` Diameter, `90°` Cross, and Pink-`v` Cross) on `box.wheel.thread` (`12|34`) (I629)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_fixed_angle"
-rodina = "thread_two_position"
-co = "Fixed-angle two-position thread words (theta_2 = theta_1 + phi: 180-deg straight diameter, 0/180-deg diameter, 90-deg perpendicular cross, and drawn pink-v cross) directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs, testing out-of-sample within-paragraph turn carry on Currier B"
-otazka = "When a two-position thread word binds its second thread position to the first by a fixed physical angle phi (180-deg straight diameter, 0/180-deg, 90-deg cross, or drawn pink-v cross), does it preserve sharp 12|34 delta arcs and recover a shared paragraph turn delta that carries across alternating lines on non-repeated word types?"
-mira = "Pre-registered H_fixed_angle_thread: para_carry_diff (alternating-line split A -> split B within Currier B paragraphs excluding repeated word types) >= 98/100 against ARC_SHIFT, LINE_DEAL, and symmetric PARA_SHUF_SYM in both ZL_B and IT_B; secondary adj_carry_diff, para_best_cov, and profile sharpness"
-nula = "100x ARC_SHIFT (independent circular arc shift per word type), 100x LINE_DEAL (within-page token deal preserving line/paragraph lengths), 100x PARA_SHUF_SYM (symmetric permuted paragraph turn excluding split A(q) types of the permuted training paragraph, plus legacy PARA_SHUF_STD for I628 continuity)"
-kontrola = "Calibrated PLANT_DIAMETER_PARA on exact ZL_B folio/paragraph/line skeleton (360/360 valid deltas, 85% wheel [50% DIAMETER_180 + 50% BASELINE_1T] / 15% OOV at random delta_p per paragraph): passes 100/100 on all 3 nulls for BASELINE_1T, DIAMETER_180 (61.63%), and DIAMETER_0_180 (79.64%), and 100/100 on all 3 primary para_carry_diff nulls for CROSS_90 (69.80%, adj_diff 99/96); misses gate on PINK_CROSS (D:63/100, PS_SYM:48/100 at 60-61% joker share -> marked not evaluable)"
-skript = "data/results/2026-12-21_thread_fixed_angle/thread_fixed_angle.py"
-verdikt = "no"
-vysledek = "0/3 evaluated fixed-angle profiles pass H_fixed_angle_thread (DIAMETER_180, DIAMETER_0_180, CROSS_90 cleanly refuted on both LINE_DEAL and PARA_SHUF_SYM in both ZL_B and IT_B; PINK_CROSS marked not evaluable). Symmetric PARA_SHUF_SYM eliminates the downward selection bias seen in I628 on BASELINE_1T (4/100 -> 50/100 ZL, 2/100 -> 31/100 IT)."
-fakta = ["I629"]
-skripty = ["data/results/2026-12-21_thread_fixed_angle/thread_fixed_angle.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_fixed_angle"
+family = "thread_two_position"
+what = "Fixed-angle two-position thread words (theta_2 = theta_1 + phi: 180-deg straight diameter, 0/180-deg diameter, 90-deg perpendicular cross, and drawn pink-v cross) directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs, testing out-of-sample within-paragraph turn carry on Currier B"
+question = "When a two-position thread word binds its second thread position to the first by a fixed physical angle phi (180-deg straight diameter, 0/180-deg, 90-deg cross, or drawn pink-v cross), does it preserve sharp 12|34 delta arcs and recover a shared paragraph turn delta that carries across alternating lines on non-repeated word types?"
+measure = "Pre-registered H_fixed_angle_thread: para_carry_diff (alternating-line split A -> split B within Currier B paragraphs excluding repeated word types) >= 98/100 against ARC_SHIFT, LINE_DEAL, and symmetric PARA_SHUF_SYM in both ZL_B and IT_B; secondary adj_carry_diff, para_best_cov, and profile sharpness"
+null = "100x ARC_SHIFT (independent circular arc shift per word type), 100x LINE_DEAL (within-page token deal preserving line/paragraph lengths), 100x PARA_SHUF_SYM (symmetric permuted paragraph turn excluding split A(q) types of the permuted training paragraph, plus legacy PARA_SHUF_STD for I628 continuity)"
+control = "Calibrated PLANT_DIAMETER_PARA on exact ZL_B folio/paragraph/line skeleton (360/360 valid deltas, 85% wheel [50% DIAMETER_180 + 50% BASELINE_1T] / 15% OOV at random delta_p per paragraph): passes 100/100 on all 3 nulls for BASELINE_1T, DIAMETER_180 (61.63%), and DIAMETER_0_180 (79.64%), and 100/100 on all 3 primary para_carry_diff nulls for CROSS_90 (69.80%, adj_diff 99/96); misses gate on PINK_CROSS (D:63/100, PS_SYM:48/100 at 60-61% joker share -> marked not evaluable)"
+script = "data/results/2026-12-21_thread_fixed_angle/thread_fixed_angle.py"
+verdict = "no"
+result = "0/3 evaluated fixed-angle profiles pass H_fixed_angle_thread (DIAMETER_180, DIAMETER_0_180, CROSS_90 cleanly refuted on both LINE_DEAL and PARA_SHUF_SYM in both ZL_B and IT_B; PINK_CROSS marked not evaluable). Symmetric PARA_SHUF_SYM eliminates the downward selection bias seen in I628 on BASELINE_1T (4/100 -> 50/100 ZL, 2/100 -> 31/100 IT)."
+facts = ["I629"]
+scripts = ["data/results/2026-12-21_thread_fixed_angle/thread_fixed_angle.py"]
+files = [
   "data/results/2026-12-21_thread_fixed_angle/plan.md",
   "data/results/2026-12-21_thread_fixed_angle/fixed_angle_profiles.tsv",
   "data/results/2026-12-21_thread_fixed_angle/fixed_angle_carry.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`PROTOTYPE_CUTS = {whole, left, right}`, `grouping = "12|34"`, `same = CLEAN`, `RINGS = ALL_RINGS`), `box.wheel.arcs` (`meet`, `shifted`, `merged`), and `box.wheel.angle_rings.load()` (for the four drawn pink-`v` angles). Pre-registration: [plan.md](plan.md) (committed before code at `a85b5ef9`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).

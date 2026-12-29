@@ -1,23 +1,23 @@
 # Can an opening sign bring a reader back into step? (I574)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "sync"
-rodina = "astra"
-co = "Read A21 openings from all 68 positions and skip one complete unit in a second reader."
-otazka = "Can an initial sign synchronize a reversible wheel, and do the manuscript openings do so more often than comparable words?"
-mira = "Distinct final states, exact convergence, and the fraction of previously divergent pairs that agree again."
-nula = "Match by hand, language, initial sign and length. Vary contact order with 128 seeds per alphabet and home. Compare imposed resets and permutations."
-kontrola = "VM2, independent matching, IT agreement, literal words, q-free runs, paired deletion replay, standard-library demonstration."
-skript = "data/results/2026-12-17_sync/recovery.py"
-verdikt = "open"
-vysledek = "With the I565 extra p contact, p leaves at most two states. At home 19 pdaiin merges after d in the frozen key but in only 1/128 variants. Six simultaneous resets are possible by construction. No stable A21 advantage."
-fakta = ["I574"]
+date = "2026-12-17"
+name = "sync"
+family = "astra"
+what = "Read A21 openings from all 68 positions and skip one complete unit in a second reader."
+question = "Can an initial sign synchronize a reversible wheel, and do the manuscript openings do so more often than comparable words?"
+measure = "Distinct final states, exact convergence, and the fraction of previously divergent pairs that agree again."
+null = "Match by hand, language, initial sign and length. Vary contact order with 128 seeds per alphabet and home. Compare imposed resets and permutations."
+control = "VM2, independent matching, IT agreement, literal words, q-free runs, paired deletion replay, standard-library demonstration."
+script = "data/results/2026-12-17_sync/recovery.py"
+verdict = "open"
+result = "With the I565 extra p contact, p leaves at most two states. At home 19 pdaiin merges after d in the frozen key but in only 1/128 variants. Six simultaneous resets are possible by construction. No stable A21 advantage."
+facts = ["I574"]
 commit = "5561bfe8"
-skripty = ["data/results/2026-12-17_sync/missed.py", "data/results/2026-12-17_sync/readers.py", "data/results/2026-12-17_sync/recovery.py", "data/results/2026-12-17_sync/sync_joint.py", "data/results/2026-12-17_sync/variation.py", "data/results/2026-12-17_sync/verify_sync.py"]
-soubory = ["alphabets.tsv", "controls.tsv", "example_key.tsv", "frozen.tsv", "joint.tsv", "joint.txt", "joint_plan.md", "largest.tsv", "matched.tsv", "missed.txt", "openings.tsv", "plan.md", "possible.tsv", "readers.txt", "recovery.tsv", "recovery.txt", "traces.tsv", "variation.tsv", "variation.txt", "variation_plan.md", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_sync/missed.py", "data/results/2026-12-17_sync/readers.py", "data/results/2026-12-17_sync/recovery.py", "data/results/2026-12-17_sync/sync_joint.py", "data/results/2026-12-17_sync/variation.py", "data/results/2026-12-17_sync/verify_sync.py"]
+files = ["alphabets.tsv", "controls.tsv", "example_key.tsv", "frozen.tsv", "joint.tsv", "joint.txt", "joint_plan.md", "largest.tsv", "matched.tsv", "missed.txt", "openings.tsv", "plan.md", "possible.tsv", "readers.txt", "recovery.tsv", "recovery.txt", "traces.tsv", "variation.tsv", "variation.txt", "variation_plan.md", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **A missed sign can stop damaging the reading even though the

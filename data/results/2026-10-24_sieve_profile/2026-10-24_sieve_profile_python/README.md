@@ -1,25 +1,25 @@
 # 2026-10-24 sieve_profile_python
 
 ```toml
-jmeno = "sieve_profile_python"
-datum = 2026-10-24
+name = "sieve_profile_python"
+date = 2026-10-24
 datum_zdroj = "git: commit 5a2c1635, which added the oldest file"
-rodina = "sieve_profile"
-co = "Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores."
-otazka = "which parts of a core's run cost what: floor 1, the readback, and in floors 2+3 the walk (the text of the machine with the scribe, sieve_axes.generate), every measure step of sieve_targets.Lazy (its own time without the burns), the burns (draws of steps not measured, sieve_targets.burn), the free groups."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/sieve_profile.py"
-skripty = ["scripts/archive/sieve_profile.py"]
+family = "sieve_profile"
+what = "Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores."
+question = "which parts of a core's run cost what: floor 1, the readback, and in floors 2+3 the walk (the text of the machine with the scribe, sieve_axes.generate), every measure step of sieve_targets.Lazy (its own time without the burns), the burns (draws of steps not measured, sieve_targets.burn), the free groups."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/sieve_profile.py"
+scripts = ["scripts/archive/sieve_profile.py"]
 commit = "5a2c1635"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["sieve_profile_python.json"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["sieve_profile_python.json"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores.

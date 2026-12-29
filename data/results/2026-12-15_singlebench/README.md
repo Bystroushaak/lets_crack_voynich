@@ -1,23 +1,23 @@
 # I511. One bench per stretch (exploratory, post hoc after I510)
 
 ```toml
-datum = 2026-12-15
-jmeno = "singlebench"
-rodina = "astra"
-co = "Test the two mappings from multiple benches on complete stretches with just one bench"
-otazka = "Do the two frozen candidates outperform shuffled identities on the single-bench panel?"
-mira = "Scores for 24 mappings, errors relative to the best, unique planted recovery and sensitivity to transcription."
-nula = "Permute central letters within hand and compare the better of the same two mappings. Also refit all 24."
-kontrola = "Independent character paths, matched deal, project readings where aligned, separate exclusion of labels and all non-P loci."
-skript = "data/results/2026-12-15_singlebench/single.py"
-verdikt = "partly"
-vysledek = "Both candidates pass 942 of 943 feasible stretches. Only six distinguish shifts. Neither candidate wins on this panel and planted recovery is 5 of 200 per key."
-fakta = ["I511"]
-skripty = ["data/results/2026-12-15_singlebench/locus_check.py", "data/results/2026-12-15_singlebench/single.py"]
+date = 2026-12-15
+name = "singlebench"
+family = "astra"
+what = "Test the two mappings from multiple benches on complete stretches with just one bench"
+question = "Do the two frozen candidates outperform shuffled identities on the single-bench panel?"
+measure = "Scores for 24 mappings, errors relative to the best, unique planted recovery and sensitivity to transcription."
+null = "Permute central letters within hand and compare the better of the same two mappings. Also refit all 24."
+control = "Independent character paths, matched deal, project readings where aligned, separate exclusion of labels and all non-P loci."
+script = "data/results/2026-12-15_singlebench/single.py"
+verdict = "partly"
+result = "Both candidates pass 942 of 943 feasible stretches. Only six distinguish shifts. Neither candidate wins on this panel and planted recovery is 5 of 200 per key."
+facts = ["I511"]
+scripts = ["data/results/2026-12-15_singlebench/locus_check.py", "data/results/2026-12-15_singlebench/single.py"]
 commit = "b27a179d"
-soubory = ["locus_check_run.txt", "single_keys.tsv", "single_run.txt", "single_sites.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["locus_check_run.txt", "single_keys.tsv", "single_run.txt", "single_sites.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **Only six stretches distinguish any shifts.** Of 1,169 single-bench stretches at (13,32), 226 admit no command and 937 admit all four. Among the six informative stretches, one allows two commands and five allow three. Both [I510](../2026-12-15_benchchain/README.md) candidates pass five of the six. The exception is f66v.12.1, where ckh admits every command except zero.

@@ -1,23 +1,23 @@
 # I510. Joint bench commands (exploratory, post hoc after I509)
 
 ```toml
-datum = 2026-12-15
-jmeno = "benchchain"
-rodina = "astra"
-co = "Propagate all quarter-turn command sequences over complete stretches containing at least two benches"
-otazka = "Does the joint fit restrict the mapping more than shuffling bench identities does?"
-mira = "Number of surviving mappings, maximum coverage and recovery of a planted bijection."
-nula = "Refit all 24 bijections after permuting bench identities within hand or within stretch. Compare seven settings and one equal-length deal."
-kontrola = "Test a planted mapping, verify every command sequence character by character and recheck alternate witness readings."
-skript = "data/results/2026-12-15_benchchain/chains.py"
-verdikt = "partly"
-vysledek = "Two mappings survive on the 229 possible stretches. Only seven stretches constrain the mapping. Shuffles commonly match the best coverage and planted recovery is only 27 of 200."
-fakta = ["I510"]
-skripty = ["data/results/2026-12-15_benchchain/audit_chains.py", "data/results/2026-12-15_benchchain/chains.py", "data/results/2026-12-15_benchchain/readings.py", "data/results/2026-12-15_benchchain/restrictions.py", "data/results/2026-12-15_benchchain/scan_check.py"]
+date = 2026-12-15
+name = "benchchain"
+family = "astra"
+what = "Propagate all quarter-turn command sequences over complete stretches containing at least two benches"
+question = "Does the joint fit restrict the mapping more than shuffling bench identities does?"
+measure = "Number of surviving mappings, maximum coverage and recovery of a planted bijection."
+null = "Refit all 24 bijections after permuting bench identities within hand or within stretch. Compare seven settings and one equal-length deal."
+control = "Test a planted mapping, verify every command sequence character by character and recheck alternate witness readings."
+script = "data/results/2026-12-15_benchchain/chains.py"
+verdict = "partly"
+result = "Two mappings survive on the 229 possible stretches. Only seven stretches constrain the mapping. Shuffles commonly match the best coverage and planted recovery is only 27 of 200."
+facts = ["I510"]
+scripts = ["data/results/2026-12-15_benchchain/audit_chains.py", "data/results/2026-12-15_benchchain/chains.py", "data/results/2026-12-15_benchchain/readings.py", "data/results/2026-12-15_benchchain/restrictions.py", "data/results/2026-12-15_benchchain/scan_check.py"]
 commit = "69a24bf8"
-soubory = ["audit_chains_run.txt", "chains_run.txt", "keys.tsv", "readings_run.txt", "restrictions_run.txt", "scan_check_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["audit_chains_run.txt", "chains_run.txt", "keys.tsv", "readings_run.txt", "restrictions_run.txt", "scan_check_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The conditional solution at (13,32) is a zero gap change for ckh and a half-turn for cth.** It depends on seven informative stretches, fails to distinguish the two other bench forms and gives no convincing advantage over shuffled letters. Key identification is undecided. All 24 keys fail exact coverage of the entire panel because 56 stretches admit no command sequence.

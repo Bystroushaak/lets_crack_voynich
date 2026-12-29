@@ -1,22 +1,22 @@
 # M111: Block `17 x 4` solver (EM quarters + Hungarian + block 2-opt + block SA) over `opus_astrolab/pieces` and Currier B
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m111_block_17x4"
-rodina = "astrolab_lab"
-co = "Block 17 x 4 solver (Block17x4Solver: EM of quarters, Hungarian assignment, block 2-opt, block SA) for the layout of 17 signs x 4 quarters with a carrier in the middle M, over opus_astrolab/pieces and Currier B (ZL + IT)."
-otazka = "Can a block solver break the sticking of the local swap solver of opus_astrolab/pieces on a plant in the density of B, and does the layout 17 signs x 4 quarters with carrier M beat the 4-state seam on real Currier B?"
-mira = "Bits per word on ODD -> EVEN at V = 600 stems, the block solver against seam 4 (Delta seam4) and against the truth; purity of sign / quarter on the plants."
-nula = "seam 4 (the 4-state seam alone) and the shuffled null (+0.159..+0.199 b on B)."
-kontrola = "Plants in the density of B: PLANT_OPUS (1:1 pieces, E15, cP), PLANT_OPUS (all 68 endings, cP), PLANT_BMIRROR (15 endings as in B, cM) - the block solver beat seam 4 by -0.108 to -0.254 b with purity 0.78-0.86 of signs and 0.91-1.00 of quarters; PLANT_OPUS without carrier (clean stems) is below the threshold of the solver (purity 0.369, +0.050 b)."
-skript = "data/results/2026-12-26_lab_m111_block_17x4/machine.py"
-verdikt = "no"
-vysledek = "Calibration broken on 3/3 carrier plants in the density of B (purity of signs from 0.44 to 0.78-0.86, seam 4 beaten by -0.108 to -0.254 b), but on Currier B (ZL + IT, pme_split and clean_split) the layout 17 x 4 with carrier M and a quarter driven by the end of the previous word loses to the 4-state seam alone by +0.082 to +0.151 b (shuffled null +0.159..+0.199 b)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m111_block_17x4/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m111_block_17x4/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m111_block_17x4"
+family = "astrolab_lab"
+what = "Block 17 x 4 solver (Block17x4Solver: EM of quarters, Hungarian assignment, block 2-opt, block SA) for the layout of 17 signs x 4 quarters with a carrier in the middle M, over opus_astrolab/pieces and Currier B (ZL + IT)."
+question = "Can a block solver break the sticking of the local swap solver of opus_astrolab/pieces on a plant in the density of B, and does the layout 17 signs x 4 quarters with carrier M beat the 4-state seam on real Currier B?"
+measure = "Bits per word on ODD -> EVEN at V = 600 stems, the block solver against seam 4 (Delta seam4) and against the truth; purity of sign / quarter on the plants."
+null = "seam 4 (the 4-state seam alone) and the shuffled null (+0.159..+0.199 b on B)."
+control = "Plants in the density of B: PLANT_OPUS (1:1 pieces, E15, cP), PLANT_OPUS (all 68 endings, cP), PLANT_BMIRROR (15 endings as in B, cM) - the block solver beat seam 4 by -0.108 to -0.254 b with purity 0.78-0.86 of signs and 0.91-1.00 of quarters; PLANT_OPUS without carrier (clean stems) is below the threshold of the solver (purity 0.369, +0.050 b)."
+script = "data/results/2026-12-26_lab_m111_block_17x4/machine.py"
+verdict = "no"
+result = "Calibration broken on 3/3 carrier plants in the density of B (purity of signs from 0.44 to 0.78-0.86, seam 4 beaten by -0.108 to -0.254 b), but on Currier B (ZL + IT, pme_split and clean_split) the layout 17 x 4 with carrier M and a quarter driven by the end of the previous word loses to the 4-state seam alone by +0.082 to +0.151 b (shuffled null +0.159..+0.199 b)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m111_block_17x4/machine.py"]
+files = ["data/results/2026-12-26_lab_m111_block_17x4/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m111_block_17x4), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_four_copies`, `2026-12-26_lab_pieces`.

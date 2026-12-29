@@ -1,23 +1,23 @@
 # Why a common output alphabet has trouble with m and qo (I565)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "qo_coverage"
-rodina = "astra"
-co = "Separate availability of written units from the shared turn, then require exactly the same 17 outputs in every state."
-otazka = "Which qo intervals are impossible because of the grid, even if the table can be changed?"
-mira = "Exact site and type coverage, with an explicit input and spoke path for each reachable interval."
-nula = "All joined spellings of the 22 permitted cuts before imposing movement. A common table accepts every order of its own units."
-kontrola = "Two homes, independent segmentation, full table replay, all 4624 home and start pairs, explicit deficient matching sets, IT agreement and two isolated cut changes."
-skript = "data/results/2026-12-17_qo_coverage/qo_paths.py"
-verdikt = "open"
-vysledek = "With a new table per spelling all 858 inventory-eligible types work. One universal 17-unit set uniquely reads 1613/2215 sites. The only two-unit collision is m versus qo. No choice of home or copies avoids it on all inputs."
-fakta = ["I565"]
+date = "2026-12-17"
+name = "qo_coverage"
+family = "astra"
+what = "Separate availability of written units from the shared turn, then require exactly the same 17 outputs in every state."
+question = "Which qo intervals are impossible because of the grid, even if the table can be changed?"
+measure = "Exact site and type coverage, with an explicit input and spoke path for each reachable interval."
+null = "All joined spellings of the 22 permitted cuts before imposing movement. A common table accepts every order of its own units."
+control = "Two homes, independent segmentation, full table replay, all 4624 home and start pairs, explicit deficient matching sets, IT agreement and two isolated cut changes."
+script = "data/results/2026-12-17_qo_coverage/qo_paths.py"
+verdict = "open"
+result = "With a new table per spelling all 858 inventory-eligible types work. One universal 17-unit set uniquely reads 1613/2215 sites. The only two-unit collision is m versus qo. No choice of home or copies avoids it on all inputs."
+facts = ["I565"]
 commit = "84bd817b"
-skripty = ["data/results/2026-12-17_qo_coverage/qo_check.py", "data/results/2026-12-17_qo_coverage/qo_paths.py", "data/results/2026-12-17_qo_coverage/qo_residues.py", "data/results/2026-12-17_qo_coverage/qo_sets.py"]
-soubory = ["am.tsv", "check.txt", "expansions.tsv", "failures.tsv", "inventory_plan.md", "kchyqo.tsv", "maxima.tsv", "obstructions.tsv", "pairs_blocked.tsv", "paths.tsv", "paths.txt", "plan.md", "residue_plan.md", "residues.txt", "sets.txt", "static_keys.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_qo_coverage/qo_check.py", "data/results/2026-12-17_qo_coverage/qo_paths.py", "data/results/2026-12-17_qo_coverage/qo_residues.py", "data/results/2026-12-17_qo_coverage/qo_sets.py"]
+files = ["am.tsv", "check.txt", "expansions.tsv", "failures.tsv", "inventory_plan.md", "kchyqo.tsv", "maxima.tsv", "obstructions.tsv", "pairs_blocked.tsv", "paths.tsv", "paths.txt", "plan.md", "residue_plan.md", "residues.txt", "sets.txt", "static_keys.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [The previous machines](../2026-12-17_q_repeat/README.md) use the

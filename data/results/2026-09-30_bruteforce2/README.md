@@ -1,25 +1,25 @@
 # 2026-09-30 bruteforce2
 
 ```toml
-jmeno = "bruteforce2"
-datum = 2026-09-30
+name = "bruteforce2"
+date = 2026-09-30
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Brute force over 912 mechanisms"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = ""
+what = "Brute force over 912 mechanisms"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "3c3488a4"
-verdikt = "holds"
-vysledek = "holds. \"One letter per word + 4 spellings by boundary + 50 % nulls\" passed 18 of 19 on the old sieve; it fails on clusters and on the weather of the endings (sieve)."
+verdict = "holds"
+result = "holds. \"One letter per word + 4 spellings by boundary + 50 % nulls\" passed 18 of 19 on the old sieve; it fails on clusters and on the weather of the endings (sieve)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Hrubá síla přes 912 mechanismů"
-fakta = []
-soubory = ["bruteforce2.tsv"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["bruteforce2.tsv"]
+data_in_git = true
+filled = "auto"
 ```
 
 Brute force over 912 mechanisms

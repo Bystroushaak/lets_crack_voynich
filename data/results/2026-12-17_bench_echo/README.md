@@ -1,23 +1,23 @@
 # Same input, different continuations after qo and cho (I579)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "bench_echo"
-rodina = "astra"
-co = "Trace equal inputs at I578 fixed contacts and bound required plaintext fragments under every alphabet permutation."
-otazka = "Do the matched continuations after qo and cho occur like those in encrypted references?"
-mira = "Conditional next-unit rates and an optimistic lower bound on occurrences beyond reference rates."
-nula = "Encode Latin, Italian and uniform inputs with the example tables. Compare a different home. Maximize fragment supply over all consistent letter assignments."
-kontrola = "VM2, two k targets, all starts, ZL, IT, manual sources, direct expansion, no spaces within lines, 43 folded books, planted paths and exhaustive small checks."
-skript = "data/results/2026-12-17_bench_echo/echo.py"
-verdikt = "open"
-vysledek = "At home 31 the inputs after the first stroke of qokee and chopkk agree. The qok versus chop conditional gap is 60.3 points, at most 4.44 in 48 within-word reference runs. Even the best k-only reference fit falls short by about 139 of 2211. Arbitrary plaintext remains possible."
-fakta = ["I579"]
+date = "2026-12-17"
+name = "bench_echo"
+family = "astra"
+what = "Trace equal inputs at I578 fixed contacts and bound required plaintext fragments under every alphabet permutation."
+question = "Do the matched continuations after qo and cho occur like those in encrypted references?"
+measure = "Conditional next-unit rates and an optimistic lower bound on occurrences beyond reference rates."
+null = "Encode Latin, Italian and uniform inputs with the example tables. Compare a different home. Maximize fragment supply over all consistent letter assignments."
+control = "VM2, two k targets, all starts, ZL, IT, manual sources, direct expansion, no spaces within lines, 43 folded books, planted paths and exhaustive small checks."
+script = "data/results/2026-12-17_bench_echo/echo.py"
+verdict = "open"
+result = "At home 31 the inputs after the first stroke of qokee and chopkk agree. The qok versus chop conditional gap is 60.3 points, at most 4.44 in 48 within-word reference runs. Even the best k-only reference fit falls short by about 139 of 2211. Arbitrary plaintext remains possible."
+facts = ["I579"]
 commit = "e7e06bc2"
-skripty = ["data/results/2026-12-17_bench_echo/branch.py", "data/results/2026-12-17_bench_echo/control.py", "data/results/2026-12-17_bench_echo/echo.py", "data/results/2026-12-17_bench_echo/length.py", "data/results/2026-12-17_bench_echo/nested_counts.py", "data/results/2026-12-17_bench_echo/next_letter.py", "data/results/2026-12-17_bench_echo/related.py", "data/results/2026-12-17_bench_echo/volume.py"]
-soubory = ["branch.tsv", "branch.txt", "branch_plan.md", "control.txt", "echo.txt", "length.txt", "length_plan.md", "nested.tsv", "nested.txt", "nested_plan.md", "next.tsv", "next.txt", "next_plan.md", "plan.md", "plants.tsv", "proof.tsv", "rates.tsv", "related.tsv", "related.txt", "shapes.tsv", "sides.tsv", "sites.tsv", "survivors.tsv", "volume.tsv", "volume.txt", "volume_plan.md"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_bench_echo/branch.py", "data/results/2026-12-17_bench_echo/control.py", "data/results/2026-12-17_bench_echo/echo.py", "data/results/2026-12-17_bench_echo/length.py", "data/results/2026-12-17_bench_echo/nested_counts.py", "data/results/2026-12-17_bench_echo/next_letter.py", "data/results/2026-12-17_bench_echo/related.py", "data/results/2026-12-17_bench_echo/volume.py"]
+files = ["branch.tsv", "branch.txt", "branch_plan.md", "control.txt", "echo.txt", "length.txt", "length_plan.md", "nested.tsv", "nested.txt", "nested_plan.md", "next.tsv", "next.txt", "next_plan.md", "plan.md", "plants.tsv", "proof.tsv", "rates.tsv", "related.tsv", "related.txt", "shapes.tsv", "sides.tsv", "sites.tsv", "survivors.tsv", "volume.tsv", "volume.txt", "volume_plan.md"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **I would lower the priority of the home-31 reader for ordinary

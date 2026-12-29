@@ -1,22 +1,22 @@
 # M126 (Task 41): Graph of 4 figures + 2 rotating rings (`TwoHeadGraphWheel`, 100 % RT 2-head conditional automaton) under local walls and a regime detector (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m126_two_head_graph_conditional_fsm"
-rodina = "astrolab_lab"
-co = "A 2-head conditional automaton over a graph of 4 figures and 2 rotating rings, tested against the local walls of Currier B and with a regime detector on prefix and ending classes."
-otazka = "Does a 2-head conditional automaton (the vertex of the graph and the direction switched by the content under the second head) reproduce the local walls and the regime autocorrelation of Currier B?"
-mira = "Condition of M114 (`I(P;M)`, `I(M;E)`), local walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K4_SD`, `K3`, `STEP4`) and the regime detector (`P4` prefix and `E4` ending classes at lags 1, 2, 46; p/40)."
-nula = "40x within-paragraph permutation (regime detector)."
-kontrola = "`TwoHeadGraphWheel` 100.0 % RT over 15th-century Latin, in two variants: `2HEAD_A_MORPH4` (4 vertices = 4 prefix rings `q-/o-/ch,sh-/other`) and `2HEAD_B_MIXED4` (4 disjoint Zipf rings)."
-skript = "data/results/2026-12-26_lab_m126_two_head_graph_conditional_fsm/machine.py"
-verdikt = "no"
-vysledek = "The 2-head conditional automaton brings `K3 → 0.00×` (`STEP4 = 0/0`) but (1) switching the 4 morphological rings (`2HEAD_A`) blows up on regime autocorrelation (`P4_L1 +45.6p, P4_L46 +5.3p` vs Currier B negative `-0.69/-0.82p, -0.31/-0.44p`); (2) both variants break 5 local walls of B (`E→P/P→E 1.1×`, `SH→q ≤ 0`, `Hapax 36–39 %`, `AA > ABA`, `K4_SD 0.83–1.14×`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m126_two_head_graph_conditional_fsm/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m126_two_head_graph_conditional_fsm"
+family = "astrolab_lab"
+what = "A 2-head conditional automaton over a graph of 4 figures and 2 rotating rings, tested against the local walls of Currier B and with a regime detector on prefix and ending classes."
+question = "Does a 2-head conditional automaton (the vertex of the graph and the direction switched by the content under the second head) reproduce the local walls and the regime autocorrelation of Currier B?"
+measure = "Condition of M114 (`I(P;M)`, `I(M;E)`), local walls (`E→P/P→E`, `SH→q`, `Hap%`, `TTR1k`, `AA / ABA`, `K4_SD`, `K3`, `STEP4`) and the regime detector (`P4` prefix and `E4` ending classes at lags 1, 2, 46; p/40)."
+null = "40x within-paragraph permutation (regime detector)."
+control = "`TwoHeadGraphWheel` 100.0 % RT over 15th-century Latin, in two variants: `2HEAD_A_MORPH4` (4 vertices = 4 prefix rings `q-/o-/ch,sh-/other`) and `2HEAD_B_MIXED4` (4 disjoint Zipf rings)."
+script = "data/results/2026-12-26_lab_m126_two_head_graph_conditional_fsm/machine.py"
+verdict = "no"
+result = "The 2-head conditional automaton brings `K3 → 0.00×` (`STEP4 = 0/0`) but (1) switching the 4 morphological rings (`2HEAD_A`) blows up on regime autocorrelation (`P4_L1 +45.6p, P4_L46 +5.3p` vs Currier B negative `-0.69/-0.82p, -0.31/-0.44p`); (2) both variants break 5 local walls of B (`E→P/P→E 1.1×`, `SH→q ≤ 0`, `Hapax 36–39 %`, `AA > ABA`, `K4_SD 0.83–1.14×`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m126_two_head_graph_conditional_fsm/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m126_two_head_graph_conditional_fsm), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

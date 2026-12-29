@@ -1,22 +1,22 @@
 # M101: Splitting the 2-line `k/t` setting in B and the 4-line one in A, and a 1-step cross-line carry of `e/ee` (`w_{-1}→w_0`) in clean prose `P*`
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m101_two_line_kt_setting_vs_word_copy"
-rodina = "astrolab_lab"
-co = "Test of a 2-line `k/t` setting in B and a 4-line one in A, and of a 1-step carry of `e/ee` across the line break, in clean prose, with three 100 % RT plants as calibration."
-otazka = "Does a 2-line (B) or 4-line (A) `k/t` setting live in the prose, and does a 1-step carry of `e/ee` from the last word of a line to the first word of the next one?"
-mira = "Differences of `k/t` (and `ee`) between neighbouring lines at distance `dr`: `NB_ALL`, `NB_DIFF_W`, `NB_DIFF_CORE`, and the 1-step break `w_{-1}→w_0` (`FWD_DIFF_W`, `ADV_DIFF_W`), z and p/200."
-nula = "200x shuffle of body lines inside the paragraph (keeps the within-line clock, the seam and the vocabulary of the paragraph)."
-kontrola = "Three 100 % RT plants (`assert read(write(x)) == x`): `PLANT_SET_2LINE`, `PLANT_COPY_BND`, `PLANT_A_SET4`."
-skript = "data/results/2026-12-25_lab_m101_two_line_kt_setting_vs_word_copy/machine.py"
-verdikt = "partly"
-vysledek = "`k/t` setting over 2 lines in B (`NB_DIFF_W +0.26/+0.25`, p = 50-64/200 against plant `+3.31`, 0/200) and over 4 lines in A (`dr=1 +0.20/+0.05`, `dr=2 -0.50/-0.45`) FAILED (calibrated); the 1-step carry of `ee` across the line break `w_{-1}→w_0` lives in B (`ADV +2.68/+3.40`, 0/200) and in A (`+1.08/+1.25`, 2-3/200) and survives removing all lines ending in `-m`."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m101_two_line_kt_setting_vs_word_copy/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m101_two_line_kt_setting_vs_word_copy"
+family = "astrolab_lab"
+what = "Test of a 2-line `k/t` setting in B and a 4-line one in A, and of a 1-step carry of `e/ee` across the line break, in clean prose, with three 100 % RT plants as calibration."
+question = "Does a 2-line (B) or 4-line (A) `k/t` setting live in the prose, and does a 1-step carry of `e/ee` from the last word of a line to the first word of the next one?"
+measure = "Differences of `k/t` (and `ee`) between neighbouring lines at distance `dr`: `NB_ALL`, `NB_DIFF_W`, `NB_DIFF_CORE`, and the 1-step break `w_{-1}→w_0` (`FWD_DIFF_W`, `ADV_DIFF_W`), z and p/200."
+null = "200x shuffle of body lines inside the paragraph (keeps the within-line clock, the seam and the vocabulary of the paragraph)."
+control = "Three 100 % RT plants (`assert read(write(x)) == x`): `PLANT_SET_2LINE`, `PLANT_COPY_BND`, `PLANT_A_SET4`."
+script = "data/results/2026-12-25_lab_m101_two_line_kt_setting_vs_word_copy/machine.py"
+verdict = "partly"
+result = "`k/t` setting over 2 lines in B (`NB_DIFF_W +0.26/+0.25`, p = 50-64/200 against plant `+3.31`, 0/200) and over 4 lines in A (`dr=1 +0.20/+0.05`, `dr=2 -0.50/-0.45`) FAILED (calibrated); the 1-step carry of `ee` across the line break `w_{-1}→w_0` lives in B (`ADV +2.68/+3.40`, 0/200) and in A (`+1.08/+1.25`, 2-3/200) and survives removing all lines ending in `-m`."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m101_two_line_kt_setting_vs_word_copy/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m101_two_line_kt_setting_vs_word_copy), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

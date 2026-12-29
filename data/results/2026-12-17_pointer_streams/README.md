@@ -1,23 +1,23 @@
 # Can the pointers write to separate streams? (I582)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "pointer_streams"
-rodina = "astra"
-co = "Read four pink pointers at one angle into different parts of the manuscript."
-otazka = "Can simultaneous outputs supply the inventory and the aligned columns of the prose?"
-mira = "Maximum inventory matched and exact column hits for lines, words and strips."
-nula = "Perturb the arm spacing, shift streams and permute whole words within each line."
-kontrola = "Whole turn counts, ZL, IT, two bench expansions, planted streams and an unrestricted alignment relaxation."
-skript = "data/results/2026-12-17_pointer_streams/inventory.py"
-verdikt = "open"
-vysledek = "38,411 whole turns use all but one in-alphabet sign in ZL. Four aligned lines give 6511/89128 columns versus 6503 at the median shift. No support for the tested alignments."
-fakta = ["I582"]
+date = "2026-12-17"
+name = "pointer_streams"
+family = "astra"
+what = "Read four pink pointers at one angle into different parts of the manuscript."
+question = "Can simultaneous outputs supply the inventory and the aligned columns of the prose?"
+measure = "Maximum inventory matched and exact column hits for lines, words and strips."
+null = "Perturb the arm spacing, shift streams and permute whole words within each line."
+control = "Whole turn counts, ZL, IT, two bench expansions, planted streams and an unrestricted alignment relaxation."
+script = "data/results/2026-12-17_pointer_streams/inventory.py"
+verdict = "open"
+result = "38,411 whole turns use all but one in-alphabet sign in ZL. Four aligned lines give 6511/89128 columns versus 6503 at the median shift. No support for the tested alignments."
+facts = ["I582"]
 commit = "6b6ce385"
-skripty = ["data/results/2026-12-17_pointer_streams/aligned.py", "data/results/2026-12-17_pointer_streams/inventory.py", "data/results/2026-12-17_pointer_streams/shuffled.py", "data/results/2026-12-17_pointer_streams/whole.py"]
-soubory = ["aligned.tsv", "aligned.txt", "e.tsv", "inventory.tsv", "inventory.txt", "plan.md", "proof.tsv", "shuffled.tsv", "shuffled.txt", "spacing.tsv", "targets.tsv", "whole.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_pointer_streams/aligned.py", "data/results/2026-12-17_pointer_streams/inventory.py", "data/results/2026-12-17_pointer_streams/shuffled.py", "data/results/2026-12-17_pointer_streams/whole.py"]
+files = ["aligned.tsv", "aligned.txt", "e.tsv", "inventory.tsv", "inventory.txt", "plan.md", "proof.tsv", "shuffled.tsv", "shuffled.txt", "spacing.tsv", "targets.tsv", "whole.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **The overall counts fit. The three ways of lining up the four

@@ -1,22 +1,22 @@
 # M79 (Wave 3 — Family G1): Directional flow of line starts `y → d → q → bench` in B and A, and a test of its coupling to the line interior (`col >= 2`)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m79_w0_downward_wheel"
-rodina = "astrolab_lab"
-co = "A reversible line-step wheel (M79LineStepWheel, 100% RT over 1,510 decoded steps between lines) stepping along RING9 = (y, d, q, ch, sh, t, s, o, l) in three variants (AUTONOMOUS, COUPLED_CLOCK, COUPLED_CORE), used with a confounder audit of the downward w0 flow in Currier B and A and a coupling test of w0 and step direction to the line interior col >= 2."
-otazka = "Does the directional flow of line starts y -> d -> q -> bench survive the confounder controls in Currier B and A, and is it coupled to the line interior (col >= 2)?"
-mira = "Part 1: T_asym and S_cor with z-scores zT / zS under confounder controls N1_in, N2_top, N3_T+B, N4_End and NO_M (250x stratified permutations). Part 2: z and p of k/t, ee, sh/ch, len, endM, MI_core and Fwd-Bwd on col >= 2 (80x within-folio permutation)."
-nula = "The live 0-PT baseline M66_0PT_CODEX (Part 1 and Part 2) and the stratified / within-folio permutations."
-kontrola = "Passed as the author writes it: M66_0PT_CODEX falls exactly to zero under N2_top / N3_T+B / N4_End (zT = -0.7..-0.3, zS = +0.4..+0.1); plants PLANT_CPL_CLK (k/t z = +142.7 0/80, Fwd-Bwd +15.3 pp) and PLANT_CPL_CORE (sh/ch z = +129.7 0/80, MI_core +23.13 mbit 0/80) detected, PLANT_AUTON_W0 zero on the interior."
-skript = "data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"
-verdikt = "partly"
-vysledek = "Downward w0 flow survives N4_End in Currier B (zT = +6.8 / +6.4, zS = +4.3 / +3.7, 0/250) and in Currier A (zT = +6.5 / +7.2, 0/250), while its coupling to the line interior col >= 2 in B is null in all 6 properties."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m79_w0_downward_wheel"
+family = "astrolab_lab"
+what = "A reversible line-step wheel (M79LineStepWheel, 100% RT over 1,510 decoded steps between lines) stepping along RING9 = (y, d, q, ch, sh, t, s, o, l) in three variants (AUTONOMOUS, COUPLED_CLOCK, COUPLED_CORE), used with a confounder audit of the downward w0 flow in Currier B and A and a coupling test of w0 and step direction to the line interior col >= 2."
+question = "Does the directional flow of line starts y -> d -> q -> bench survive the confounder controls in Currier B and A, and is it coupled to the line interior (col >= 2)?"
+measure = "Part 1: T_asym and S_cor with z-scores zT / zS under confounder controls N1_in, N2_top, N3_T+B, N4_End and NO_M (250x stratified permutations). Part 2: z and p of k/t, ee, sh/ch, len, endM, MI_core and Fwd-Bwd on col >= 2 (80x within-folio permutation)."
+null = "The live 0-PT baseline M66_0PT_CODEX (Part 1 and Part 2) and the stratified / within-folio permutations."
+control = "Passed as the author writes it: M66_0PT_CODEX falls exactly to zero under N2_top / N3_T+B / N4_End (zT = -0.7..-0.3, zS = +0.4..+0.1); plants PLANT_CPL_CLK (k/t z = +142.7 0/80, Fwd-Bwd +15.3 pp) and PLANT_CPL_CORE (sh/ch z = +129.7 0/80, MI_core +23.13 mbit 0/80) detected, PLANT_AUTON_W0 zero on the interior."
+script = "data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"
+verdict = "partly"
+result = "Downward w0 flow survives N4_End in Currier B (zT = +6.8 / +6.4, zS = +4.3 / +3.7, 0/250) and in Currier A (zT = +6.5 / +7.2, 0/250), while its coupling to the line interior col >= 2 in B is null in all 6 properties."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/machine.py"]
+files = ["data/results/2026-12-25_lab_m79_w0_downward_wheel/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m79_w0_downward_wheel, lab code M79), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

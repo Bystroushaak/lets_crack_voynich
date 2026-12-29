@@ -1,25 +1,25 @@
 # 2026-10-12 normalized_transliteration
 
 ```toml
-jmeno = "normalized_transliteration"
-datum = 2026-10-12
+name = "normalized_transliteration"
+date = 2026-10-12
 datum_zdroj = "git: commit cca3efe8, which added the oldest file"
-rodina = ""
-co = "The transliteration without the signs RemoteFox read off the scans as other signs (12."
-otazka = "The transliteration without the signs RemoteFox read off the scans as other signs (12 Oct 2026, page remotefox_abeceda.md): a copy of ZL3b-n.txt in the same format, with those signs written as what they are."
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/normalized_transliteration.py"
-skripty = ["scripts/archive/normalized_transliteration.py"]
+family = ""
+what = "The transliteration without the signs RemoteFox read off the scans as other signs (12."
+question = "The transliteration without the signs RemoteFox read off the scans as other signs (12 Oct 2026, page remotefox_abeceda.md): a copy of ZL3b-n.txt in the same format, with those signs written as what they are."
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/normalized_transliteration.py"
+scripts = ["scripts/archive/normalized_transliteration.py"]
 commit = "cca3efe8"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["normalized_transliteration_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["normalized_transliteration_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 The transliteration without the signs RemoteFox read off the scans as other signs (12.

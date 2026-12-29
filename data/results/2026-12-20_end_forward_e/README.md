@@ -1,22 +1,22 @@
 # Cross-space ending locality (`lag+1` vs `lag+2`) and `e >= 2` after `-ol/-or` vs `-al/-ar` in Currier B (I607)
 
 ```toml
-datum = "2026-12-20"
-jmeno = "end_forward_e"
-rodina = "neon"
-co = "Narrow the open I606 cross-space ending observation with column-position-preserving lag+1 vs lag+2 controls on true manuscript neighbors, and test whether Currier B words after -ol/-or vs -al/-ar carry e_run >= 2 more often under previous-word frame controls."
-otazka = "How much of I(END_i; END_QUAD[i-1] | HEAD_i) in Currier B is 1-word adjacency vs line/paragraph locality (lag+2) on true manuscript neighbors, and does the -ol/-or vs -al/-ar -> e_run >= 2 difference survive exact previous-word frame matching?"
-mira = "Exact-column-position within-page conditional MI I(END_i; END_QUAD[i-k] | HEAD_i) at lag k=1 and k=2 across 200 shuffles (preserving true manuscript adjacency), and Mantel-Haenszel risk difference (-ol/-or minus -al/-ar) on P(e_run >= 2 | e_run >= 1) with 500 exact permutations."
-nula = "200 exact-column-position shuffles within each page (preserving line position, line lengths, page vocabulary, and true neighbor gaps), lag+2 comparison, exact previous-word frame strata (qokol/qokal, otol/otal, dol/dal, ol/al, or/ar), backward and lag+2 checks, and reversible planted Latin control."
-kontrola = "Both transcriptions (ZL, IT), firm agreed boundaries (ZL∩IT), Currier B and A separately, hands separately, short (len<=3) vs long (len>=4) predecessors, exact prev-word frames, box.wheel ring inventory of o/e/l/r/al/ar, and 100% round-trip planted Latin (289/289 pair check). Limits: (1) Part 1 lag+2 is also positive (+0.0117/+0.0124 b), so ~40% of the column-null excess reflects line/paragraph locality while lag+1 is 2.2-2.5x larger; filtered-stream rows drop ~10% of words outside the 17x17 inventory, so true-adjacency rows (keeping out-of-inventory words as gaps) are primary. (2) Part 2 is carried primarily by Hand 2 (+14.0/+14.2 pp; Hand 3 ZL p=0.092), and adding HEAD[i] on top of exact prev_frame starves strata to n=129-137 (p=0.37/0.51), leaving pure-vowel isolation from word shape undecided."
-skript = "data/results/2026-12-20_end_forward_e/end_forward_e.py"
-verdikt = "partial"
-vysledek = "In Currier B on true manuscript neighbors without same-HEAD repeats, I(END_i; END_QUAD[i-k] | HEAD_i) exceeds 200/200 column-position shuffles at both lag+1 (+0.0294 b ZL, +0.0276 b IT) and lag+2 (+0.0117 b ZL, +0.0124 b IT), leaving at most ~0.015-0.018 b for strictly adjacent 1-word coupling on top of line/paragraph locality (lag+1 is 2.2-2.5x lag+2; Currier A interior i>=2 vanishes). Words after -ol/-or vs -al/-ar carry e_run >= 2 more often in Currier B (ZL +9.92 pp, IT +11.22 pp, ZL∩IT +9.94 pp; p=0.002; e_prev==0 +10.95/+13.12/+10.90 pp; both len<=3 and len>=4 positive; carried mainly by Hand 2), staying +8.96 pp (p=0.074) ZL / +11.13 pp (p=0.020) IT under (page, prev_frame) but underpowered under (page, HEAD, prev_frame) (n=129-137, p=0.37/0.51)."
-fakta = ["I607"]
-skripty = ["data/results/2026-12-20_end_forward_e/end_forward_e.py"]
-soubory = ["plan.md", "cmi_col_control.tsv", "oa_forward_e.tsv", "hands.tsv", "examples.tsv", "wheel_inventory.tsv", "planted.tsv"]
-data_v_gitu = true
-vyplneno = "20 Dec 2026"
+date = "2026-12-20"
+name = "end_forward_e"
+family = "neon"
+what = "Narrow the open I606 cross-space ending observation with column-position-preserving lag+1 vs lag+2 controls on true manuscript neighbors, and test whether Currier B words after -ol/-or vs -al/-ar carry e_run >= 2 more often under previous-word frame controls."
+question = "How much of I(END_i; END_QUAD[i-1] | HEAD_i) in Currier B is 1-word adjacency vs line/paragraph locality (lag+2) on true manuscript neighbors, and does the -ol/-or vs -al/-ar -> e_run >= 2 difference survive exact previous-word frame matching?"
+measure = "Exact-column-position within-page conditional MI I(END_i; END_QUAD[i-k] | HEAD_i) at lag k=1 and k=2 across 200 shuffles (preserving true manuscript adjacency), and Mantel-Haenszel risk difference (-ol/-or minus -al/-ar) on P(e_run >= 2 | e_run >= 1) with 500 exact permutations."
+null = "200 exact-column-position shuffles within each page (preserving line position, line lengths, page vocabulary, and true neighbor gaps), lag+2 comparison, exact previous-word frame strata (qokol/qokal, otol/otal, dol/dal, ol/al, or/ar), backward and lag+2 checks, and reversible planted Latin control."
+control = "Both transcriptions (ZL, IT), firm agreed boundaries (ZL∩IT), Currier B and A separately, hands separately, short (len<=3) vs long (len>=4) predecessors, exact prev-word frames, box.wheel ring inventory of o/e/l/r/al/ar, and 100% round-trip planted Latin (289/289 pair check). Limits: (1) Part 1 lag+2 is also positive (+0.0117/+0.0124 b), so ~40% of the column-null excess reflects line/paragraph locality while lag+1 is 2.2-2.5x larger; filtered-stream rows drop ~10% of words outside the 17x17 inventory, so true-adjacency rows (keeping out-of-inventory words as gaps) are primary. (2) Part 2 is carried primarily by Hand 2 (+14.0/+14.2 pp; Hand 3 ZL p=0.092), and adding HEAD[i] on top of exact prev_frame starves strata to n=129-137 (p=0.37/0.51), leaving pure-vowel isolation from word shape undecided."
+script = "data/results/2026-12-20_end_forward_e/end_forward_e.py"
+verdict = "partial"
+result = "In Currier B on true manuscript neighbors without same-HEAD repeats, I(END_i; END_QUAD[i-k] | HEAD_i) exceeds 200/200 column-position shuffles at both lag+1 (+0.0294 b ZL, +0.0276 b IT) and lag+2 (+0.0117 b ZL, +0.0124 b IT), leaving at most ~0.015-0.018 b for strictly adjacent 1-word coupling on top of line/paragraph locality (lag+1 is 2.2-2.5x lag+2; Currier A interior i>=2 vanishes). Words after -ol/-or vs -al/-ar carry e_run >= 2 more often in Currier B (ZL +9.92 pp, IT +11.22 pp, ZL∩IT +9.94 pp; p=0.002; e_prev==0 +10.95/+13.12/+10.90 pp; both len<=3 and len>=4 positive; carried mainly by Hand 2), staying +8.96 pp (p=0.074) ZL / +11.13 pp (p=0.020) IT under (page, prev_frame) but underpowered under (page, HEAD, prev_frame) (n=129-137, p=0.37/0.51)."
+facts = ["I607"]
+scripts = ["data/results/2026-12-20_end_forward_e/end_forward_e.py"]
+files = ["plan.md", "cmi_col_control.tsv", "oa_forward_e.tsv", "hands.tsv", "examples.tsv", "wheel_inventory.tsv", "planted.tsv"]
+data_in_git = true
+filled = "20 Dec 2026"
 ```
 
 Pre-registered in [plan.md](plan.md) before writing [end_forward_e.py](end_forward_e.py), with `lag+2`, true-adjacency, and previous-word frame controls added after review. Follows directly from the open control note in [I606](../2026-12-20_twotrack_quadrants/README.md) and compares with [I603](../2026-12-18_pointer_runs/README.md) and [I605](../2026-12-19_sh_forward_qo/README.md).

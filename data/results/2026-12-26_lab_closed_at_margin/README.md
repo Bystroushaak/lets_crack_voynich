@@ -1,22 +1,22 @@
 # Is the last word of a line that ends in `-m` a word of its own line, closed with `am`? As a rule no; the line holds only as much of it as it holds of other words
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_closed_at_margin"
-rodina = "astrolab_lab"
-co = "Machine ClosedAtMargin, in which the last word of a line is written out or given as the word at place i, cut after n signs and closed with am, om or m, read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines."
-otazka = "Is the last word of a line that ends in -m a word that already stands in its own line, cut and closed with am?"
-mira = "For the last words in -m, the count of lines where the word without its closing is the start (stem of at least 2 signs) of a longer earlier word of the line, and the count of lines where an earlier word starts with the same two or three signs (head 2, head 3)."
-nula = "The last words dealt among the lines of the same page that end in the same kind of word (500 deals), so that the last word keeps its place at the margin and its page and loses only its own line."
-kontrola = "Plants on a text with dealt last words: plain 0/8 seen, last word of an m line made as an earlier word of the line cut before -y and closed with am at 0.1 of the lines seen 8/8 (z +31.8 / +28.9), from -ar at 0.1 seen 4/8 and at 0.2 8/8."
-skript = "data/results/2026-12-26_lab_closed_at_margin/machine.py"
-verdikt = "no"
-vysledek = "In Currier B (ZL / IT) the last word in -m has a stem in its line in 86 of 446 lines against 69.5 +- 5.1 dealt (z +3.2, 1 of 500; IT 82 / 70.9, z +2.2, 10 of 500), which is +16.5 / +11.1 lines against +29 to +32 of a plant of a tenth, and the penultimate word in -y shares its start with the line as much (235 / 189.0, z +4.8)."
-fakta = ["I685"]
-skripty = ["data/results/2026-12-26_lab_closed_at_margin/machine.py"]
-soubory = ["data/results/2026-12-26_lab_closed_at_margin/run.txt", "data/results/2026-12-26_lab_closed_at_margin/run_body.txt"]
-data_v_gitu = true
-vyplneno = "26 Dec 2026"
+date = "2026-12-26"
+name = "lab_closed_at_margin"
+family = "astrolab_lab"
+what = "Machine ClosedAtMargin, in which the last word of a line is written out or given as the word at place i, cut after n signs and closed with am, om or m, read both ways on 2449/2449 (ZL) and 2437/2437 (IT) lines."
+question = "Is the last word of a line that ends in -m a word that already stands in its own line, cut and closed with am?"
+measure = "For the last words in -m, the count of lines where the word without its closing is the start (stem of at least 2 signs) of a longer earlier word of the line, and the count of lines where an earlier word starts with the same two or three signs (head 2, head 3)."
+null = "The last words dealt among the lines of the same page that end in the same kind of word (500 deals), so that the last word keeps its place at the margin and its page and loses only its own line."
+control = "Plants on a text with dealt last words: plain 0/8 seen, last word of an m line made as an earlier word of the line cut before -y and closed with am at 0.1 of the lines seen 8/8 (z +31.8 / +28.9), from -ar at 0.1 seen 4/8 and at 0.2 8/8."
+script = "data/results/2026-12-26_lab_closed_at_margin/machine.py"
+verdict = "no"
+result = "In Currier B (ZL / IT) the last word in -m has a stem in its line in 86 of 446 lines against 69.5 +- 5.1 dealt (z +3.2, 1 of 500; IT 82 / 70.9, z +2.2, 10 of 500), which is +16.5 / +11.1 lines against +29 to +32 of a plant of a tenth, and the penultimate word in -y shares its start with the line as much (235 / 189.0, z +4.8)."
+facts = ["I685"]
+scripts = ["data/results/2026-12-26_lab_closed_at_margin/machine.py"]
+files = ["data/results/2026-12-26_lab_closed_at_margin/run.txt", "data/results/2026-12-26_lab_closed_at_margin/run_body.txt"]
+data_in_git = true
+filled = "26 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_closed_at_margin), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code.

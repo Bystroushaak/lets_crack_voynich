@@ -1,21 +1,21 @@
 # 2026-11-24 count_cuts
 
 ```toml
-jmeno = "count_cuts"
-datum = 2026-11-24
-co = "Count cut: a letter sets the beak (the mark of a disc) onto a sign of the row, the beak chooses an item of ring 1, 3 or 4 and the COUNT of its signs is copied, not what the thread cuts off; a test of one place (f66r line 5, I290) and the lines around it, of his four pages and of the wheel dealt `matched`"
-otazka = "Does a procedure with a count cut write `qokeeody` and `qokeody` side by side with a single turn (I290), with no change the line below it and the lines with `-edy` above it, and does it write more of his pages on the drawn wheel than on a wheel with items dealt among places of equally long items? Does the count give something that the thread does not?"
-mira = "Number of words of a line written at the best turn of the held disc (one per line); for the best 20 members by line 5 + 6 the share of words of his four pages, words in `-eody` and in `-edy` separately, and words that only the count writes / only the thread (thread counterpart: the same knives with `head` / `tail`)."
-nula = "Wheel dealt `matched` (`box.wheel.dealt_items`: an item without a mark lands at the place of another item with the same number of signs), by the same code including the selection of members by the anchor: with the letter at 68 places five draws (disc 3) and two (disc 4), with a fixed quadrant 4 three and three."
-kontrola = "none: without planted text and without the battery; it is a test of one place and the lines around it, not brute force"
-skript = "scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); kinds of cut in scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); exploration in the machine `two` by the scripts workbench/b0/2026-11-24_pocet/demo_*.py (only indicative, see Limits)"
+name = "count_cuts"
+date = 2026-11-24
+what = "Count cut: a letter sets the beak (the mark of a disc) onto a sign of the row, the beak chooses an item of ring 1, 3 or 4 and the COUNT of its signs is copied, not what the thread cuts off; a test of one place (f66r line 5, I290) and the lines around it, of his four pages and of the wheel dealt `matched`"
+question = "Does a procedure with a count cut write `qokeeody` and `qokeody` side by side with a single turn (I290), with no change the line below it and the lines with `-edy` above it, and does it write more of his pages on the drawn wheel than on a wheel with items dealt among places of equally long items? Does the count give something that the thread does not?"
+measure = "Number of words of a line written at the best turn of the held disc (one per line); for the best 20 members by line 5 + 6 the share of words of his four pages, words in `-eody` and in `-edy` separately, and words that only the count writes / only the thread (thread counterpart: the same knives with `head` / `tail`)."
+null = "Wheel dealt `matched` (`box.wheel.dealt_items`: an item without a mark lands at the place of another item with the same number of signs), by the same code including the selection of members by the anchor: with the letter at 68 places five draws (disc 3) and two (disc 4), with a fixed quadrant 4 three and three."
+control = "none: without planted text and without the battery; it is a test of one place and the lines around it, not brute force"
+script = "scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); kinds of cut in scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); exploration in the machine `two` by the scripts workbench/b0/2026-11-24_pocet/demo_*.py (only indicative, see Limits)"
 commit = "see git log"
-verdikt = "weak no: in the machine form `two` (one quadrant, role one / next) it already fails at line 6; with roles by place in the word and the letter at 68 places, line 5 passes (8/8, line 6 5/8), but the dealt wheel `matched` writes the anchor equally and its pages equally or more; a constant count writes less than the thread"
-vysledek = "68 places: the anchor is written by 18,750 / 19,450 members (disc 3 / 4), dealt 15,540 to 18,760; his pages, best of 20 members: drawn 0.458 / 0.504 (disc 3 / 4), dealt 0.502 to 0.545; fixed quadrant 4: 0.302 / 0.317 against 0.264 to 0.283 (one draw of three without a member); -eody 23 to 24 of 34, -edy 28 to 38 of 99; constant count 0.35 against thread 0.43, count on the row 0.46"
-fakta = ["I370", "I371"]
-soubory = ["anchor_*_run.txt", "show_*_run.txt", "demo_*_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree pocet_1124), 24 Nov 2026"
+verdict = "weak no: in the machine form `two` (one quadrant, role one / next) it already fails at line 6; with roles by place in the word and the letter at 68 places, line 5 passes (8/8, line 6 5/8), but the dealt wheel `matched` writes the anchor equally and its pages equally or more; a constant count writes less than the thread"
+result = "68 places: the anchor is written by 18,750 / 19,450 members (disc 3 / 4), dealt 15,540 to 18,760; his pages, best of 20 members: drawn 0.458 / 0.504 (disc 3 / 4), dealt 0.502 to 0.545; fixed quadrant 4: 0.302 / 0.317 against 0.264 to 0.283 (one draw of three without a member); -eody 23 to 24 of 34, -edy 28 to 38 of 99; constant count 0.35 against thread 0.43, count on the row 0.46"
+facts = ["I370", "I371"]
+files = ["anchor_*_run.txt", "show_*_run.txt", "demo_*_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree pocet_1124), 24 Nov 2026"
 ```
 
 **Question.** RemoteFox on 24 Nov 2026 (wheel agent's chat): "that cutting kind of fucks up the fact that when you trace it, which you have to, because you won't cut up a little book … so you won't trace it exactly. so probably the threads are not cut, but by counting letters."; "I think the input is somehow turning the beak, probably on wheel 2. the discs are mixed into it. I don't know what you do in the middle"; "I like the hypotheses, then just try it right away".

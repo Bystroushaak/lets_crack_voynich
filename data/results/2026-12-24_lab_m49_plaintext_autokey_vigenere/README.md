@@ -1,22 +1,22 @@
 # M49: Plaintext autokey with line reset (`w_t = Enc(p_t, h(p_{t-1}))`) and periodic Vigenere/Alberti (`P = 2..8`)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m49_plaintext_autokey_vigenere"
-rodina = "astrolab_lab"
-co = "Six reversible machines over medieval Latin in the exact Currier B line lengths: plaintext autokey with line reset (PA1_CHAR2_6K, PA2_SYL_6K, PA3_WORD_6K) and periodic Vigenere/Alberti with P = 3, 4, 5 (VIG3_SYL, VIG4_CHAR2, VIG5_WORD), tested against Currier B ZL and IT."
-otazka = "Is the line start w0->w1 locked more strongly than the line interior, and does the line interior of Currier B show a phase-locked periodic repetition for P = 2..8?"
-mira = "Line-start lock dF5(0->1) against the interior dF5(3->4) (A != B), and the phase-locked Kasiski SamePhasePair(P = 2..8) on the pure line interior w1..w_{-2}."
-nula = "40x matched shuffle (null SHUF_B_NULL, within-folio line-position-preserving null of Currier B ZL)."
-kontrola = "All 6 machines round-trip 100 % on 2 449/2 449 lines; the plants show dF5(0->1) +14.34 to +33.99 pp and SamePhasePair up to +79.76 pp, all 0/40; control passed."
-skript = "data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/machine.py"
-verdikt = "no"
-vysledek = "Currier B line start is not stronger than the interior (SURF +3.28 / +2.71 vs +3.43 / +3.31 pp), and SamePhasePair on Currier B [COL] is +0.55 to +1.93 pp across P = 2..8, the same as the geometric null +0.30 to +1.68 pp."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m49_plaintext_autokey_vigenere"
+family = "astrolab_lab"
+what = "Six reversible machines over medieval Latin in the exact Currier B line lengths: plaintext autokey with line reset (PA1_CHAR2_6K, PA2_SYL_6K, PA3_WORD_6K) and periodic Vigenere/Alberti with P = 3, 4, 5 (VIG3_SYL, VIG4_CHAR2, VIG5_WORD), tested against Currier B ZL and IT."
+question = "Is the line start w0->w1 locked more strongly than the line interior, and does the line interior of Currier B show a phase-locked periodic repetition for P = 2..8?"
+measure = "Line-start lock dF5(0->1) against the interior dF5(3->4) (A != B), and the phase-locked Kasiski SamePhasePair(P = 2..8) on the pure line interior w1..w_{-2}."
+null = "40x matched shuffle (null SHUF_B_NULL, within-folio line-position-preserving null of Currier B ZL)."
+control = "All 6 machines round-trip 100 % on 2 449/2 449 lines; the plants show dF5(0->1) +14.34 to +33.99 pp and SamePhasePair up to +79.76 pp, all 0/40; control passed."
+script = "data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/machine.py"
+verdict = "no"
+result = "Currier B line start is not stronger than the interior (SURF +3.28 / +2.71 vs +3.43 / +3.31 pp), and SamePhasePair on Currier B [COL] is +0.55 to +1.93 pp across P = 2..8, the same as the geometric null +0.30 to +1.68 pp."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/machine.py"]
+files = ["data/results/2026-12-24_lab_m49_plaintext_autokey_vigenere/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m49_plaintext_autokey_vigenere, lab code M49), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

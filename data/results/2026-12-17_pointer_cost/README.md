@@ -1,23 +1,23 @@
 # A second operation and the length of q (I586)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "pointer_cost"
-rodina = "astra"
-co = "Minimize outside signs across the I585 settings, then fit a single variable contact on isolated words."
-otazka = "How often would a second operation need to intervene and which contact most benefits from a choice of lengths?"
-mira = "Minimum exceptions per line, word tokens covered, competing paths and successful joins."
-nula = "Rearranged lines with identical adjacent counts, a change at any other contact, removal of qokain and qokaiin, matched successors."
-kontrola = "Odd versus even folios, IT, bench readings, planted messages, independent backward search and standalone reproduction."
-skript = "data/results/2026-12-17_pointer_cost/cost.py"
-verdikt = "open"
-vysledek = "17.5 degrees wins both ZL halves with word resets. At least 7489/73722 even-folio signs need outside help under this model. A fitted qok lookahead writes 8326/16145 isolated words. Two inputs can still produce qokalar with the same start and end."
-fakta = ["I586"]
+date = "2026-12-17"
+name = "pointer_cost"
+family = "astra"
+what = "Minimize outside signs across the I585 settings, then fit a single variable contact on isolated words."
+question = "How often would a second operation need to intervene and which contact most benefits from a choice of lengths?"
+measure = "Minimum exceptions per line, word tokens covered, competing paths and successful joins."
+null = "Rearranged lines with identical adjacent counts, a change at any other contact, removal of qokain and qokaiin, matched successors."
+control = "Odd versus even folios, IT, bench readings, planted messages, independent backward search and standalone reproduction."
+script = "data/results/2026-12-17_pointer_cost/cost.py"
+verdict = "open"
+result = "17.5 degrees wins both ZL halves with word resets. At least 7489/73722 even-folio signs need outside help under this model. A fitted qok lookahead writes 8326/16145 isolated words. Two inputs can still produce qokalar with the same start and end."
+facts = ["I586"]
 commit = "27ad9969"
-skripty = ["data/results/2026-12-17_pointer_cost/bench_cost.py", "data/results/2026-12-17_pointer_cost/carry.py", "data/results/2026-12-17_pointer_cost/check.py", "data/results/2026-12-17_pointer_cost/contacts.py", "data/results/2026-12-17_pointer_cost/contrast.py", "data/results/2026-12-17_pointer_cost/cost.py", "data/results/2026-12-17_pointer_cost/demo_check.py", "data/results/2026-12-17_pointer_cost/lookahead.py", "data/results/2026-12-17_pointer_cost/nulls.py", "data/results/2026-12-17_pointer_cost/trim.py", "data/results/2026-12-17_pointer_cost/turns.py"]
-soubory = ["ambiguous.tsv", "carry.tsv", "carry.txt", "check.txt", "contacts.tsv", "contacts.txt", "contrast.tsv", "contrast.txt", "cost.txt", "demo_check.txt", "gains.tsv", "lookahead.txt", "neighbours.tsv", "nulls.tsv", "nulls.txt", "paths.tsv", "plan.md", "scores.tsv", "shifts.tsv", "signs.tsv", "summary.tsv", "test.tsv", "trim.tsv", "trim.txt", "turns.tsv", "turns.txt", "variants.tsv", "variants.txt", "words.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_pointer_cost/bench_cost.py", "data/results/2026-12-17_pointer_cost/carry.py", "data/results/2026-12-17_pointer_cost/check.py", "data/results/2026-12-17_pointer_cost/contacts.py", "data/results/2026-12-17_pointer_cost/contrast.py", "data/results/2026-12-17_pointer_cost/cost.py", "data/results/2026-12-17_pointer_cost/demo_check.py", "data/results/2026-12-17_pointer_cost/lookahead.py", "data/results/2026-12-17_pointer_cost/nulls.py", "data/results/2026-12-17_pointer_cost/trim.py", "data/results/2026-12-17_pointer_cost/turns.py"]
+files = ["ambiguous.tsv", "carry.tsv", "carry.txt", "check.txt", "contacts.tsv", "contacts.txt", "contrast.tsv", "contrast.txt", "cost.txt", "demo_check.txt", "gains.tsv", "lookahead.txt", "neighbours.tsv", "nulls.tsv", "nulls.txt", "paths.tsv", "plan.md", "scores.tsv", "shifts.tsv", "signs.tsv", "summary.tsv", "test.tsv", "trim.tsv", "trim.txt", "turns.tsv", "turns.txt", "variants.tsv", "variants.txt", "words.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **The second input can change how much the writer copies on the

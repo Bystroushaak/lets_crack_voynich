@@ -1,21 +1,21 @@
 # 2026-11-21 round_trip_prefix_two
 
 ```toml
-jmeno = "round_trip_prefix_two"
-datum = 2026-11-21
-co = "The branch `two` of the family round_trip_prefix: the rest of a word from two pieces (`one`, `next`, `pair`), a prefix from ring 1, 3 or both, sieve 0 = the envelope (the book of a base with the turn free at every letter); batches `two3one` and four cheap batches with `pair` and `next` (a family for the pool)"
-otazka = "Does the rest of a word from two pieces and a prefix `ch`/`sh` from ring 3 write the words on which `marknear2` broke (`-edy`, the start `ch`/`sh`), and does such a procedure return its Latin?"
-mira = "Sieve 0: the share of words of his four pages that a base composes with the turn free at every letter (the envelope; under 0.5 a base is not run). Then as round_trip: `back` ≥ 0.95, the share of parsed words, the battery over 0.5. The rest `one` (one piece), `next` (the second piece carries the next letter), `pair` (every further letter two pieces); cuts only by marks of the disc of the letter and the disc of the state."
-nula = "In the battery the words of a line in another order (`words`, 10 draws). The envelope has no null here (added in `2026-11-21_envelope_turns/`)."
-kontrola = "Planted `two.pair`: back 1.000, C z +16.4, E z +7.4; `two.next`: back 0.953, C z +19.6, E z +7.3; shuffled do not stand (`control_pair_run.txt`, `control_next_run.txt`). `two3one` has no planted text of its own (none of 500 random bases returned Latin, the best 0.923), the parts carry the planted text of the branch `mark`: it holds in 100 parts of 100 and in 36 of 36."
-skript = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
+name = "round_trip_prefix_two"
+date = 2026-11-21
+what = "The branch `two` of the family round_trip_prefix: the rest of a word from two pieces (`one`, `next`, `pair`), a prefix from ring 1, 3 or both, sieve 0 = the envelope (the book of a base with the turn free at every letter); batches `two3one` and four cheap batches with `pair` and `next` (a family for the pool)"
+question = "Does the rest of a word from two pieces and a prefix `ch`/`sh` from ring 3 write the words on which `marknear2` broke (`-edy`, the start `ch`/`sh`), and does such a procedure return its Latin?"
+measure = "Sieve 0: the share of words of his four pages that a base composes with the turn free at every letter (the envelope; under 0.5 a base is not run). Then as round_trip: `back` ≥ 0.95, the share of parsed words, the battery over 0.5. The rest `one` (one piece), `next` (the second piece carries the next letter), `pair` (every further letter two pieces); cuts only by marks of the disc of the letter and the disc of the state."
+null = "In the battery the words of a line in another order (`words`, 10 draws). The envelope has no null here (added in `2026-11-21_envelope_turns/`)."
+control = "Planted `two.pair`: back 1.000, C z +16.4, E z +7.4; `two.next`: back 0.953, C z +19.6, E z +7.3; shuffled do not stand (`control_pair_run.txt`, `control_next_run.txt`). `two3one` has no planted text of its own (none of 500 random bases returned Latin, the best 0.923), the parts carry the planted text of the branch `mark`: it holds in 100 parts of 100 and in 36 of 36."
+script = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
 commit = "see git log"
-verdikt = "no: of 598,044 members of `two3one` 18 return Latin, best 0.322 words of its pages, the battery none; of 34,228 members of cheap batches 1,946 return Latin, at least 0.3 none (best 0.23); the envelopes compose up to 0.77 words, but the bases that compose the manuscript cannot be read uniquely"
-vysledek = "two3one (100 parts): 1,056 of 1,728 bases pass the envelope, the best envelopes 0.770; 598,044 members, 18 return Latin, at least 0.3 two, the best 0.322. The cheap batches two1next, two1pair, two3pair, two13pair (36 parts): 106 of 147,960 bases pass the envelope; 34,228 members, 1,946 return Latin, at least 0.3 nobody. `pair` does not read the short words `ol` 38, `or` 35, `chy` 18, `al` 15."
-fakta = ["I362", "I363"]
-soubory = ["control_pair_run.txt", "control_next_run.txt", "envelope_run.txt", "list_run.txt", "part_two3one_0000_run.txt", "probe_two3one_run.txt", "probe_two3next_run.txt", "summary_probe_run.txt", "summary_two3one_run.txt", "summary_pair_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "no: of 598,044 members of `two3one` 18 return Latin, best 0.322 words of its pages, the battery none; of 34,228 members of cheap batches 1,946 return Latin, at least 0.3 none (best 0.23); the envelopes compose up to 0.77 words, but the bases that compose the manuscript cannot be read uniquely"
+result = "two3one (100 parts): 1,056 of 1,728 bases pass the envelope, the best envelopes 0.770; 598,044 members, 18 return Latin, at least 0.3 two, the best 0.322. The cheap batches two1next, two1pair, two3pair, two13pair (36 parts): 106 of 147,960 bases pass the envelope; 34,228 members, 1,946 return Latin, at least 0.3 nobody. `pair` does not read the short words `ol` 38, `or` 35, `chy` 18, `al` 15."
+facts = ["I362", "I363"]
+files = ["control_pair_run.txt", "control_next_run.txt", "envelope_run.txt", "list_run.txt", "part_two3one_0000_run.txt", "probe_two3one_run.txt", "probe_two3next_run.txt", "summary_probe_run.txt", "summary_two3one_run.txt", "summary_pair_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** RemoteFox 21 Nov 2026 (the wheel agent's chat, 17:36), to the wheel agent's proposal (the rest from two pieces + a prefix `ch`/`sh` from ring 3): "well, try it, yeah". The axes (`one` / `next` / `pair`, the source of the prefix 1 / 3 / both) were added by the agent; none is his choice.

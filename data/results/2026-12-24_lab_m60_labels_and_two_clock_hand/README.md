@@ -1,22 +1,22 @@
 # M60: Audit of the labels (`LABELS`) vs `FIRST_LINE`/`BODY` and the 9-sigma gallows clock (`k→t` and `ee` tick only on gallows!)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m60_labels_and_two_clock_hand"
-rodina = "astrolab_lab"
-co = "The whole corpus of labels (kind='L', len >= 2: 1 075 ZL / 942 IT) against prose (kind='P'), and 6 559 (ZL) / 6 556 (IT) clean interior k/t words (w2..w_{-3}, L >= 7) in a joint two-clock regression, plus the 100 % reversible M60TwoClockHandWheel (2 000/2 000 lines)."
-otazka = "Are labels seamless forms of the same closed P+M+E skeleton as prose, and do the k->t and ee slopes inside a line depend on the distance from the left margin or on the gallows words before?"
-mira = "Morphology shares of labels vs FIRST_LINE vs BODY_INT, the M58 skeleton breakdown of labels, P18 same-page match (200x within-section shuffle), and the joint two-clock OLS y ~ b_gal * n_gal_before + b_oth * n_other_before within (folio, L) for t/(k+t) and has_ee."
-nula = "200x within-section shuffle for the P18 same-page match; for the two-clock regression b_oth is the zero reference."
-kontrola = "M60TwoClockHandWheel round-trips 100 % (2 000/2 000 lines); the recovered OLS in run.txt is t/(k+t) b_gal +3.06 pp, b_oth +2.67 pp and has_ee b_gal -5.03 pp, b_oth +2.25 pp; the author gives no further control verdict."
-skript = "data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/machine.py"
-verdikt = "open"
-vysledek = "Labels lie 92.8-93.2 % in the prose skeleton (qo- 0.9-1.0 % vs 19-21 %, o- 54.8-56.5 %); two-clock t/(k+t) b_gal +3.23 / +3.18 pp (z +8.87 / +8.68) with b_oth +0.32 / +0.10 pp, has_ee b_gal -2.00 / -1.71 pp (z -6.23 / -5.33) with b_oth +0.02 / -0.03 pp (ZL / IT)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m60_labels_and_two_clock_hand"
+family = "astrolab_lab"
+what = "The whole corpus of labels (kind='L', len >= 2: 1 075 ZL / 942 IT) against prose (kind='P'), and 6 559 (ZL) / 6 556 (IT) clean interior k/t words (w2..w_{-3}, L >= 7) in a joint two-clock regression, plus the 100 % reversible M60TwoClockHandWheel (2 000/2 000 lines)."
+question = "Are labels seamless forms of the same closed P+M+E skeleton as prose, and do the k->t and ee slopes inside a line depend on the distance from the left margin or on the gallows words before?"
+measure = "Morphology shares of labels vs FIRST_LINE vs BODY_INT, the M58 skeleton breakdown of labels, P18 same-page match (200x within-section shuffle), and the joint two-clock OLS y ~ b_gal * n_gal_before + b_oth * n_other_before within (folio, L) for t/(k+t) and has_ee."
+null = "200x within-section shuffle for the P18 same-page match; for the two-clock regression b_oth is the zero reference."
+control = "M60TwoClockHandWheel round-trips 100 % (2 000/2 000 lines); the recovered OLS in run.txt is t/(k+t) b_gal +3.06 pp, b_oth +2.67 pp and has_ee b_gal -5.03 pp, b_oth +2.25 pp; the author gives no further control verdict."
+script = "data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/machine.py"
+verdict = "open"
+result = "Labels lie 92.8-93.2 % in the prose skeleton (qo- 0.9-1.0 % vs 19-21 %, o- 54.8-56.5 %); two-clock t/(k+t) b_gal +3.23 / +3.18 pp (z +8.87 / +8.68) with b_oth +0.32 / +0.10 pp, has_ee b_gal -2.00 / -1.71 pp (z -6.23 / -5.33) with b_oth +0.02 / -0.03 pp (ZL / IT)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/machine.py"]
+files = ["data/results/2026-12-24_lab_m60_labels_and_two_clock_hand/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m60_labels_and_two_clock_hand, lab code M60), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

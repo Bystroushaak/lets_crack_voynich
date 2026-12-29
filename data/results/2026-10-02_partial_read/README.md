@@ -1,25 +1,25 @@
 # 2026-10-02 partial_read
 
 ```toml
-jmeno = "partial_read"
-datum = 2026-10-02
+name = "partial_read"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Do readers recognize the language under a half-wrong key?"
-otazka = "Control for the blind reading: would a reader recognize a real text that the solver got only partly right?"
-mira = "not written"
-nula = "not written"
-kontrola = "for the blind reading: would a reader recognize a real text that the solver got only partly right?"
-skript = "scripts/archive/read_samples_partial.py"
-skripty = ["scripts/archive/read_samples_partial.py"]
+family = ""
+what = "Do readers recognize the language under a half-wrong key?"
+question = "Control for the blind reading: would a reader recognize a real text that the solver got only partly right?"
+measure = "not written"
+null = "not written"
+control = "for the blind reading: would a reader recognize a real text that the solver got only partly right?"
+script = "scripts/archive/read_samples_partial.py"
+scripts = ["scripts/archive/read_samples_partial.py"]
 commit = "3c3488a4"
-verdikt = "weak"
-vysledek = "weak. The language with 40–63 % of letters swapped was recognized and the sentences restored in 3 independent cases, Voynich was rejected."
+verdict = "weak"
+result = "weak. The language with 40–63 % of letters swapped was recognized and the sentences restored in 3 independent cases, Voynich was rejected."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Poznají čtenáři jazyk pod napůl špatným klíčem?"
-fakta = []
-soubory = ["arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt", "judeoarabic_maimonides_guide_a.txt", "judeoarabic_maimonides_guide_b.txt", "judeoarabic_maimonides_guide_c.txt", "latin_aegidius_corboliensis_medicaminum_a.txt", "latin_aegidius_corboliensis_medicaminum_b.txt", "latin_aegidius_corboliensis_medicaminum_c.txt", "partial_read_key.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt", "judeoarabic_maimonides_guide_a.txt", "judeoarabic_maimonides_guide_b.txt", "judeoarabic_maimonides_guide_c.txt", "latin_aegidius_corboliensis_medicaminum_a.txt", "latin_aegidius_corboliensis_medicaminum_b.txt", "latin_aegidius_corboliensis_medicaminum_c.txt", "partial_read_key.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Do readers recognize the language under a half-wrong key?

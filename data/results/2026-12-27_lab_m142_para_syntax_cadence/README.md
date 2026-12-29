@@ -1,22 +1,22 @@
 # M142: Entry (`+1..+5`) and exit (`-5..-1`) cadences of paragraphs of B against 5 period recipe books
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m142_para_syntax_cadence"
-rodina = "astrolab_lab"
-co = "Entry (+1..+5) and exit (-5..-1) cadences of paragraphs of Currier B compared with 5 real 15th-century medical texts (LAT_TROTULA, ITA_ALDOBR, CS_ZENSKE, GER_BARTHOL and others)."
-otazka = "Do the beginning and the end of a paragraph of B behave like natural medieval prose and recipe books, or like an unsegmented stream of letters?"
-mira = "Length, p/f, TTR100, q, top-15 function words per position from the start (+1..+5) and from the end (-5..-1) of a paragraph, as z in sigma against the null; start(+1) <-> end(-1) pairing in mbit."
-nula = "100x (folio, col) / (folio, seam) nulls; 80x interior null for the comparison with the 5 real texts."
-kontrola = "Not stated separately in the result."
-skript = "data/results/2026-12-27_lab_m142_para_syntax_cadence/machine.py"
-verdikt = "partly"
-vysledek = "The end of a paragraph (-1) in B copies natural medieval prose exactly (frequent function words fall -4.8σ, length rises +6.1σ, TTR +4.5σ, as in the 5 period books), while the start of a paragraph (+1..+5) is the opposite of recipe books (first line of B has higher TTR +5.6..+8.4σ and p/f +29..+110σ instead of repeated formulas with TTR -13..-20σ); start(+1) <-> end(-1) pairing within a folio is a clean zero (z = -0.77 ZL, -0.06 IT)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m142_para_syntax_cadence/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m142_para_syntax_cadence/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m142_para_syntax_cadence"
+family = "astrolab_lab"
+what = "Entry (+1..+5) and exit (-5..-1) cadences of paragraphs of Currier B compared with 5 real 15th-century medical texts (LAT_TROTULA, ITA_ALDOBR, CS_ZENSKE, GER_BARTHOL and others)."
+question = "Do the beginning and the end of a paragraph of B behave like natural medieval prose and recipe books, or like an unsegmented stream of letters?"
+measure = "Length, p/f, TTR100, q, top-15 function words per position from the start (+1..+5) and from the end (-5..-1) of a paragraph, as z in sigma against the null; start(+1) <-> end(-1) pairing in mbit."
+null = "100x (folio, col) / (folio, seam) nulls; 80x interior null for the comparison with the 5 real texts."
+control = "Not stated separately in the result."
+script = "data/results/2026-12-27_lab_m142_para_syntax_cadence/machine.py"
+verdict = "partly"
+result = "The end of a paragraph (-1) in B copies natural medieval prose exactly (frequent function words fall -4.8σ, length rises +6.1σ, TTR +4.5σ, as in the 5 period books), while the start of a paragraph (+1..+5) is the opposite of recipe books (first line of B has higher TTR +5.6..+8.4σ and p/f +29..+110σ instead of repeated formulas with TTR -13..-20σ); start(+1) <-> end(-1) pairing within a folio is a clean zero (z = -0.77 ZL, -0.06 IT)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m142_para_syntax_cadence/machine.py"]
+files = ["data/results/2026-12-27_lab_m142_para_syntax_cadence/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m142_para_syntax_cadence), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

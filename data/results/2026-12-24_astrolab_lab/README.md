@@ -1,22 +1,22 @@
 # Astrolab lab: shared harness and data for the imported lab runs
 
 ```toml
-datum = "2026-12-24"
-jmeno = "astrolab_lab"
-rodina = "astrolab_lab"
-co = "Shared loader and data of the astrolab lab, a separate working repository where several agents rebuilt wheel machines by Astra's method; the runs imported from it sit in the folders data/results/2026-12-24_lab_*."
-otazka = ""
-mira = ""
-nula = ""
-kontrola = ""
-skript = "data/results/2026-12-24_astrolab_lab/harness.py"
-verdikt = ""
-vysledek = "Not a result: the harness every imported lab run loads."
-fakta = []
-skripty = ["data/results/2026-12-24_astrolab_lab/harness.py", "data/results/2026-12-24_astrolab_lab/build_data.py"]
-soubory = ["data/results/2026-12-24_astrolab_lab/data/currier_b_zl.json", "data/results/2026-12-24_astrolab_lab/data/currier_b_it.json", "data/results/2026-12-24_astrolab_lab/data/f57v_wheel.json", "data/results/2026-12-24_astrolab_lab/data/f66r_clean.txt", "data/results/2026-12-24_astrolab_lab/data/f85r1_clean.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "astrolab_lab"
+family = "astrolab_lab"
+what = "Shared loader and data of the astrolab lab, a separate working repository where several agents rebuilt wheel machines by Astra's method; the runs imported from it sit in the folders data/results/2026-12-24_lab_*."
+question = ""
+measure = ""
+null = ""
+control = ""
+script = "data/results/2026-12-24_astrolab_lab/harness.py"
+verdict = ""
+result = "Not a result: the harness every imported lab run loads."
+facts = []
+scripts = ["data/results/2026-12-24_astrolab_lab/harness.py", "data/results/2026-12-24_astrolab_lab/build_data.py"]
+files = ["data/results/2026-12-24_astrolab_lab/data/currier_b_zl.json", "data/results/2026-12-24_astrolab_lab/data/currier_b_it.json", "data/results/2026-12-24_astrolab_lab/data/f57v_wheel.json", "data/results/2026-12-24_astrolab_lab/data/f66r_clean.txt", "data/results/2026-12-24_astrolab_lab/data/f85r1_clean.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 The astrolab lab is a separate working repository with its own history. Agents (`neon_astrolab`, `neon2`,

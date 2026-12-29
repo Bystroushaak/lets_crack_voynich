@@ -1,26 +1,26 @@
 # Same-Ring Angular Stepping of 1-Substitution Rhyming Neighbors on Physical `f57v` (1 Nov Variant of `rym_stridani_prstencu`) (I633)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "rhyme_same_ring_step"
-rodina = "rhyme_radial"
-co = "Partial physical f57v test of the 1 Nov same-ring variant of rym_stridani_prstencu (RemoteFox 1 Nov 2026; box.sources.wheel.glyphs + box.wheel.arcs): whether 1-substitution rhyming neighbors on the same line take differing contextual pieces (len >= 2) from the same output ring (r_1 == r_2 in {1, 3, 4}) separated by a constant directed angular step S in {1..359 deg} (Track 1 blind odd->even) or canonical quarter/half steps S in {+90, -90 [270], 180 deg} (Track 2, tol=10 & 5 deg), plus 1-substitution-only t->k vs k->t directional counts"
-otazka = "Do 1-substitution rhyming neighbors on the same line take differing contextual pieces (len >= 2) from the same output ring {1, 3, 4} separated by a constant angular step (~90 deg, -90 deg, 180 deg, or any blind S* in 1..359 deg) more often than under 200x DEALT_MATCHED and NON_ADJ_SAME_PAGE, and do t->k adjacent rhymes outnumber k->t?"
-mira = "Pre-registered H_same_ring_step: same_ring_density(S) >= 196/200 (Track 1 blind odd->even S*) or >= 198/200 (Track 2 canonical {+90, 270, 180 deg}) against both DEALT_MATCHED and NON_ADJ_SAME_PAGE in both ZL_B and IT_B (Currier A reported alongside), plus PAIR_ORDER_SWAP directional check and exact t->k vs k->t counts"
-nula = "200x DEALT_MATCHED (whole-item circular shuffle per ring preserving exact item spans and drawn gaps), 200x NON_ADJ_SAME_PAGE (same per-page count of reading-order non-adjacent 1-sub rhymes), and 200x PAIR_ORDER_SWAP (random 0.5 swap of w_1 <-> w_2)"
-kontrola = "Calibrated 50%-wheel / 50%-noise PLANT_SAME_RING_90 (+90+-10 deg same-ring pieces on {1,3,4}): passes primary pooled SAME_RING_134 200/200 on all nulls in Track 1 (blindly recovers S*=91 deg, 17.55% vs 9.84/9.43%) and Track 2 (S=+90 deg: 16.81% vs 7.81/7.15/11.31% at 10 deg, 12.22% at 5 deg; 200/200 on DEAL/NA/SWAP), and passes Track 2 on R1 alone (200/200); individual R3 and R4 (and Track 1 R1) miss the 196/200 DEAL gate due to smaller pool share -> marked not evaluable individually"
-skript = "data/results/2026-12-21_rhyme_same_ring_step/rhyme_same_ring_step.py"
-verdikt = "partly"
-vysledek = "Partial test of the 1 Nov same-ring variant of rym_stridani_prstencu: the literal 1 Nov observation (single signs k -> t along Ring 4) is not evaluated here and Ring 4 alone is not evaluable (only 9 pairs in plant pool, DEAL 162/200; individual R3 also not evaluable); the contextual-piece form (len >= 2, pooled over rings 1, 3, 4, where PLANT_SAME_RING_90 blindly recovers S*=91 deg and passes 200/200 on all nulls, plus Track 2 R1 200/200) is refuted on both tracks on Currier B and A (Track 1 SAME_RING_134 ZL_B S*=262 deg 8.52% DEAL 16/200 NA 58/200, IT_B S*=39 deg 9.20% DEAL 58/200 NA 98/200; Track 2 +90/-90/180 deg DEAL 12-141/200, SWAP 79-121/200; R1 DEAL 148-180/200). Among 1-substitution rhyming pairs only (not general words containing t and k; cf. I249, I479), t->k vs k->t counts are balanced (24 vs 26 ZL_B, 22 vs 26 IT_B, 9 vs 10 ZL_A, 10 vs 9 IT_A)."
-fakta = ["I633"]
-skripty = ["data/results/2026-12-21_rhyme_same_ring_step/rhyme_same_ring_step.py"]
-soubory = [
+date = "2026-12-21"
+name = "rhyme_same_ring_step"
+family = "rhyme_radial"
+what = "Partial physical f57v test of the 1 Nov same-ring variant of rym_stridani_prstencu (RemoteFox 1 Nov 2026; box.sources.wheel.glyphs + box.wheel.arcs): whether 1-substitution rhyming neighbors on the same line take differing contextual pieces (len >= 2) from the same output ring (r_1 == r_2 in {1, 3, 4}) separated by a constant directed angular step S in {1..359 deg} (Track 1 blind odd->even) or canonical quarter/half steps S in {+90, -90 [270], 180 deg} (Track 2, tol=10 & 5 deg), plus 1-substitution-only t->k vs k->t directional counts"
+question = "Do 1-substitution rhyming neighbors on the same line take differing contextual pieces (len >= 2) from the same output ring {1, 3, 4} separated by a constant angular step (~90 deg, -90 deg, 180 deg, or any blind S* in 1..359 deg) more often than under 200x DEALT_MATCHED and NON_ADJ_SAME_PAGE, and do t->k adjacent rhymes outnumber k->t?"
+measure = "Pre-registered H_same_ring_step: same_ring_density(S) >= 196/200 (Track 1 blind odd->even S*) or >= 198/200 (Track 2 canonical {+90, 270, 180 deg}) against both DEALT_MATCHED and NON_ADJ_SAME_PAGE in both ZL_B and IT_B (Currier A reported alongside), plus PAIR_ORDER_SWAP directional check and exact t->k vs k->t counts"
+null = "200x DEALT_MATCHED (whole-item circular shuffle per ring preserving exact item spans and drawn gaps), 200x NON_ADJ_SAME_PAGE (same per-page count of reading-order non-adjacent 1-sub rhymes), and 200x PAIR_ORDER_SWAP (random 0.5 swap of w_1 <-> w_2)"
+control = "Calibrated 50%-wheel / 50%-noise PLANT_SAME_RING_90 (+90+-10 deg same-ring pieces on {1,3,4}): passes primary pooled SAME_RING_134 200/200 on all nulls in Track 1 (blindly recovers S*=91 deg, 17.55% vs 9.84/9.43%) and Track 2 (S=+90 deg: 16.81% vs 7.81/7.15/11.31% at 10 deg, 12.22% at 5 deg; 200/200 on DEAL/NA/SWAP), and passes Track 2 on R1 alone (200/200); individual R3 and R4 (and Track 1 R1) miss the 196/200 DEAL gate due to smaller pool share -> marked not evaluable individually"
+script = "data/results/2026-12-21_rhyme_same_ring_step/rhyme_same_ring_step.py"
+verdict = "partly"
+result = "Partial test of the 1 Nov same-ring variant of rym_stridani_prstencu: the literal 1 Nov observation (single signs k -> t along Ring 4) is not evaluated here and Ring 4 alone is not evaluable (only 9 pairs in plant pool, DEAL 162/200; individual R3 also not evaluable); the contextual-piece form (len >= 2, pooled over rings 1, 3, 4, where PLANT_SAME_RING_90 blindly recovers S*=91 deg and passes 200/200 on all nulls, plus Track 2 R1 200/200) is refuted on both tracks on Currier B and A (Track 1 SAME_RING_134 ZL_B S*=262 deg 8.52% DEAL 16/200 NA 58/200, IT_B S*=39 deg 9.20% DEAL 58/200 NA 98/200; Track 2 +90/-90/180 deg DEAL 12-141/200, SWAP 79-121/200; R1 DEAL 148-180/200). Among 1-substitution rhyming pairs only (not general words containing t and k; cf. I249, I479), t->k vs k->t counts are balanced (24 vs 26 ZL_B, 22 vs 26 IT_B, 9 vs 10 ZL_A, 10 vs 9 IT_A)."
+facts = ["I633"]
+scripts = ["data/results/2026-12-21_rhyme_same_ring_step/rhyme_same_ring_step.py"]
+files = [
   "data/results/2026-12-21_rhyme_same_ring_step/plan.md",
   "data/results/2026-12-21_rhyme_same_ring_step/same_ring_track1.tsv",
   "data/results/2026-12-21_rhyme_same_ring_step/same_ring_track2.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly loads exact glyph-span angular intervals from `box.sources.wheel.glyphs(ring)` (`rings = 1, 3, 4`) and verifies interval math against `box.wheel.arcs`. Pre-registration: [plan.md](plan.md) (committed before code at `dcd2792d`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication). Partial test of the **1 Nov same-ring variant** of `rym_stridani_prstencu` (contextual pieces `len >= 2` pooled over `{1, 3, 4}` plus 1-substitution-only `t → k` vs `k → t` counts).

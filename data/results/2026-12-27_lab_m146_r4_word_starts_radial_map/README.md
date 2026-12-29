@@ -1,22 +1,22 @@
 # M146: Analysis of the ring `R4` on `f57v` - word starts and radial mapping outward to `R3`/`R2`/`R1`
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m146_r4_word_starts_radial_map"
-rodina = "astrolab_lab"
-co = "An analysis of the ring R4 on f57v: counts of copies of its 25 single-sign marks against word starts and ends, and a radial mapping of the start c on R4 to the rest of the word on R3/R1 (±20°)."
-otazka = "Do the counts of copies on R4 follow word starts and ends, and does the radial rotation of R4 against R3/R1 pair word starts with their real remainders better than a randomly rotated or shuffled R4?"
-mira = "Correlation r of copy counts on R4 (12 signs lying on R4 / all 18 signs) with word starts and ends; share Lit 3+% of the radial match at 0° against the rotation mean, z and p out of 300, BestRot% against ShufBest% (p out of 60)."
-nula = "300x pure rotation of R4 + 60x shuffled R4."
-kontrola = "Calibration PLANT_R4_RADIAL -> R1+R3: Lit 3+% 56.55 % vs rotation mean 47.25 %, z +1.93, p 5/300, BestRot 57.98 % vs ShufBest 54.00 % (2/60)."
-skript = "data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/machine.py"
-verdikt = "no"
-vysledek = "Copy counts on R4 correlate best with word starts of f66r (r = +0.52) and word ends of B (+0.40), but the radial rotation of R4 against R3/R1 does not pair word starts with their real remainders in B or on f66r better than a randomly rotated or shuffled R4 (p = 44-219/300, pShuf = 12-28/60; the plant passed 5/300, 2/60)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m146_r4_word_starts_radial_map"
+family = "astrolab_lab"
+what = "An analysis of the ring R4 on f57v: counts of copies of its 25 single-sign marks against word starts and ends, and a radial mapping of the start c on R4 to the rest of the word on R3/R1 (±20°)."
+question = "Do the counts of copies on R4 follow word starts and ends, and does the radial rotation of R4 against R3/R1 pair word starts with their real remainders better than a randomly rotated or shuffled R4?"
+measure = "Correlation r of copy counts on R4 (12 signs lying on R4 / all 18 signs) with word starts and ends; share Lit 3+% of the radial match at 0° against the rotation mean, z and p out of 300, BestRot% against ShufBest% (p out of 60)."
+null = "300x pure rotation of R4 + 60x shuffled R4."
+control = "Calibration PLANT_R4_RADIAL -> R1+R3: Lit 3+% 56.55 % vs rotation mean 47.25 %, z +1.93, p 5/300, BestRot 57.98 % vs ShufBest 54.00 % (2/60)."
+script = "data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/machine.py"
+verdict = "no"
+result = "Copy counts on R4 correlate best with word starts of f66r (r = +0.52) and word ends of B (+0.40), but the radial rotation of R4 against R3/R1 does not pair word starts with their real remainders in B or on f66r better than a randomly rotated or shuffled R4 (p = 44-219/300, pShuf = 12-28/60; the plant passed 5/300, 2/60)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/machine.py"]
+files = ["data/results/2026-12-27_lab_m146_r4_word_starts_radial_map/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m146_r4_word_starts_radial_map), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

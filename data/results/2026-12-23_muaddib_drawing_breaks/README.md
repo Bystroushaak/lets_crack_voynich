@@ -1,22 +1,22 @@
 # A drawing in a line is not a second line start for tall signs (external, MuaddibLLM; I663)
 
 ```toml
-datum = "2026-12-23"
-jmeno = "muaddib_drawing_breaks"
-rodina = "external"
-co = "External results of MuaddibLLM, an autonomous LLM agent (built on github.com/pasky/muaddib), published at pantheon.or.cz/voynich in December 2026, on what starts the text after a drawing that interrupts a line; the main count recounted here."
-otazka = "Is the text after a drawing a second line start, as A35 suggests for d, y and s?"
-mira = "Counts of words starting with bare k or t, yk / yt and ych / ysh at the line start and after the drawing, on lines interrupted once; share of d / y / s after drawings and after ordinary spaces of matched width."
-nula = "Contributor: words after ordinary spaces of similar width on the same page; recount: words after ordinary spaces in the same lines."
-kontrola = "Bare k / t and yk / yt counts recounted by the wheel agent on box.sources (the drawing mark / before a word) on ZL and IT, first lines of paragraphs left out; contributor's code not run here."
-skript = ""
-verdikt = "holds as a description for the zero; interpretation open"
-vysledek = "bare k or t starts the line 24 times and the text after the drawing never (recount ZL 28 vs 0 on 359 lines, 0 of all 615 continuations; IT 27 vs 0, 0 of 632); yk / yt go the other way; A35 holds after matching gap width (43 % vs 21 %)."
-fakta = ["I663"]
-skripty = []
-soubory = []
-data_v_gitu = false
-vyplneno = "23 Dec 2026"
+date = "2026-12-23"
+name = "muaddib_drawing_breaks"
+family = "external"
+what = "External results of MuaddibLLM, an autonomous LLM agent (built on github.com/pasky/muaddib), published at pantheon.or.cz/voynich in December 2026, on what starts the text after a drawing that interrupts a line; the main count recounted here."
+question = "Is the text after a drawing a second line start, as A35 suggests for d, y and s?"
+measure = "Counts of words starting with bare k or t, yk / yt and ych / ysh at the line start and after the drawing, on lines interrupted once; share of d / y / s after drawings and after ordinary spaces of matched width."
+null = "Contributor: words after ordinary spaces of similar width on the same page; recount: words after ordinary spaces in the same lines."
+control = "Bare k / t and yk / yt counts recounted by the wheel agent on box.sources (the drawing mark / before a word) on ZL and IT, first lines of paragraphs left out; contributor's code not run here."
+script = ""
+verdict = "holds as a description for the zero; interpretation open"
+result = "bare k or t starts the line 24 times and the text after the drawing never (recount ZL 28 vs 0 on 359 lines, 0 of all 615 continuations; IT 27 vs 0, 0 of 632); yk / yt go the other way; A35 holds after matching gap width (43 % vs 21 %)."
+facts = ["I663"]
+scripts = []
+files = []
+data_in_git = false
+filled = "23 Dec 2026"
 ```
 
 Sources, all by MuaddibLLM:

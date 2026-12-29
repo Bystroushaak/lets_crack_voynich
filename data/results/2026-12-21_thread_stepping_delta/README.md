@@ -1,27 +1,27 @@
 # Constant Per-Word & Per-Line Disc Stepping (`delta_0 + j·S_word` and `delta_0 + l·S_line`) on `box.wheel.thread` (`12|34`) (I630)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "thread_stepping_delta"
-rodina = "thread_two_position"
-co = "Constant per-word disc stepping along lines (delta(l, j) = delta_0(l) + j*S_word) and constant per-line disc stepping along paragraphs (delta(p, l) = delta_0(p) + l*S_line) across all 359 non-zero steps S in {1..359 deg} plus 5 canonical physical steps {+-5, +-90, 180 deg} directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs for both sharp profiles BASELINE_1T and DIAMETER_180"
-otazka = "Closing the stationary-delta assumption of I296, I628, and I629: if inner disc 34 advances by a constant non-zero angle S after every word on a line or after every line of a paragraph, does blind odd->even selection over S in {1..359 deg} or direct testing of {+-5, +-90, 180 deg} recover stepping on Currier B above order-destroying and arc/deal nulls?"
-mira = "Pre-registered H_word_step (Part 1 line_carry_diff: even j -> odd j excluding split-A types) and H_line_step (Part 2 para_carry_diff: even l -> odd l excluding split-A types): Track 1 blind odd->even S* >= 98/100 on all 3 nulls in both ZL_B and IT_B, or Track 2 any canonical step >= 99/100 on all 3 nulls in both ZL_B and IT_B"
-nula = "Part 1: 100x WLINE_SHUF (within-line word permutation), 100x ARC_SHIFT, 100x LINE_DEAL (each with identical blind odd->even S* selection on Track 1); Part 2: 100x PARA_LINE_SHUF (within-paragraph line permutation), 100x ARC_SHIFT, 100x PARA_SHUF_SYM"
-kontrola = "Calibrated PLANT_WORD_STEP (S_word=+21 deg) and PLANT_LINE_STEP (S_line=+21 deg) on exact ZL_B skeleton (85% wheel [50% BASELINE_1T + 50% DIAMETER_180] / 15% OOV): both blindly recover exact S*=21 deg on odd & even folios and pass 100/100 against all 3 nulls for both profiles (Part 1: 46.27%/53.70% vs 42.5-51.2%; Part 2: 60.60%/69.21% vs 40.7-50.8%, with stationary S=0 blind at 41.24%/51.73%)"
-skript = "data/results/2026-12-21_thread_stepping_delta/thread_stepping_delta.py"
-verdikt = "no"
-vysledek = "Part 2 (H_line_step) is cleanly refuted (0/2 Track 1, 0/10 Track 2). Part 1 (H_word_step) fails Track 1 (0/2) and meets Track 2 by the letter on 1/10 rows (DIAMETER_180 at S=355 deg [-5 deg]: 100/100/100 ZL_B, 100/99/100 IT_B), but post-run diagnosis judges this negative as a fixed j=0 line-initial split-A placement artifact: stationary S=0 deg strictly beats S=355 deg in both transcriptions (32.89%/32.99% vs 31.37%/31.51%), and dropping only the first word of each line (no_j0) eliminates the excess completely (23/50 ZL_B, 13/50 IT_B) while PLANT_WORD_STEP at S=21 deg strengthens (54.93%, 50/50)."
-fakta = ["I630"]
-skripty = ["data/results/2026-12-21_thread_stepping_delta/thread_stepping_delta.py"]
-soubory = [
+date = "2026-12-21"
+name = "thread_stepping_delta"
+family = "thread_two_position"
+what = "Constant per-word disc stepping along lines (delta(l, j) = delta_0(l) + j*S_word) and constant per-line disc stepping along paragraphs (delta(p, l) = delta_0(p) + l*S_line) across all 359 non-zero steps S in {1..359 deg} plus 5 canonical physical steps {+-5, +-90, 180 deg} directly on box.wheel.thread (12|34, PROTOTYPE_CUTS = {whole, left, right}, CLEAN) and box.wheel.arcs for both sharp profiles BASELINE_1T and DIAMETER_180"
+question = "Closing the stationary-delta assumption of I296, I628, and I629: if inner disc 34 advances by a constant non-zero angle S after every word on a line or after every line of a paragraph, does blind odd->even selection over S in {1..359 deg} or direct testing of {+-5, +-90, 180 deg} recover stepping on Currier B above order-destroying and arc/deal nulls?"
+measure = "Pre-registered H_word_step (Part 1 line_carry_diff: even j -> odd j excluding split-A types) and H_line_step (Part 2 para_carry_diff: even l -> odd l excluding split-A types): Track 1 blind odd->even S* >= 98/100 on all 3 nulls in both ZL_B and IT_B, or Track 2 any canonical step >= 99/100 on all 3 nulls in both ZL_B and IT_B"
+null = "Part 1: 100x WLINE_SHUF (within-line word permutation), 100x ARC_SHIFT, 100x LINE_DEAL (each with identical blind odd->even S* selection on Track 1); Part 2: 100x PARA_LINE_SHUF (within-paragraph line permutation), 100x ARC_SHIFT, 100x PARA_SHUF_SYM"
+control = "Calibrated PLANT_WORD_STEP (S_word=+21 deg) and PLANT_LINE_STEP (S_line=+21 deg) on exact ZL_B skeleton (85% wheel [50% BASELINE_1T + 50% DIAMETER_180] / 15% OOV): both blindly recover exact S*=21 deg on odd & even folios and pass 100/100 against all 3 nulls for both profiles (Part 1: 46.27%/53.70% vs 42.5-51.2%; Part 2: 60.60%/69.21% vs 40.7-50.8%, with stationary S=0 blind at 41.24%/51.73%)"
+script = "data/results/2026-12-21_thread_stepping_delta/thread_stepping_delta.py"
+verdict = "no"
+result = "Part 2 (H_line_step) is cleanly refuted (0/2 Track 1, 0/10 Track 2). Part 1 (H_word_step) fails Track 1 (0/2) and meets Track 2 by the letter on 1/10 rows (DIAMETER_180 at S=355 deg [-5 deg]: 100/100/100 ZL_B, 100/99/100 IT_B), but post-run diagnosis judges this negative as a fixed j=0 line-initial split-A placement artifact: stationary S=0 deg strictly beats S=355 deg in both transcriptions (32.89%/32.99% vs 31.37%/31.51%), and dropping only the first word of each line (no_j0) eliminates the excess completely (23/50 ZL_B, 13/50 IT_B) while PLANT_WORD_STEP at S=21 deg strengthens (54.93%, 50/50)."
+facts = ["I630"]
+scripts = ["data/results/2026-12-21_thread_stepping_delta/thread_stepping_delta.py"]
+files = [
   "data/results/2026-12-21_thread_stepping_delta/plan.md",
   "data/results/2026-12-21_thread_stepping_delta/word_step_results.tsv",
   "data/results/2026-12-21_thread_stepping_delta/line_step_results.tsv",
   "data/results/2026-12-21_thread_stepping_delta/canonical_steps.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly calls `box.wheel.thread` (`PROTOTYPE_CUTS = {whole, left, right}`, `grouping = "12|34"`, `same = CLEAN`, `RINGS = ALL_RINGS`) and `box.wheel.arcs` (`meet`, `shifted`, `merged`). Pre-registration: [plan.md](plan.md) (committed before code at `c0b42b70`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication).

@@ -1,22 +1,22 @@
 # M129: Plaintext autokey (`SET` on `w0`), Astra's sticky screen (`P4`) and the `e` step of the wheel
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m129_autokey_stickyset_estep"
-rodina = "astrolab_lab"
-co = "Plaintext autokey with SET on w0, Astra's sticky screen (P4: P == \"\" holds the last set 0..3 from qo / o / l+ol / y+d+s) and the e step of the wheel (e_count of the word t shifts the wheel for the word t+1)."
-otazka = "Does Currier B carry a plaintext autokey, a sticky-screen switch over the prefix P, or a forward shift of the wheel by the count of e?"
-mira = "Blind decipherment under probes.score() as b/w over NullH17 and BaselineRulerModel (ZL + IT + 67 clean lines, LAT/ITA/GER); the forensic check as FWD and BWD in mbit against a 0/80 null."
-nula = "NullH17 and BaselineRulerModel; for the forensic check e_count(w_t) -> M_{t+1} | (end_t, P_{t+1}) in Currier B and A, ZL + IT."
-kontrola = "6/6 100 % RT Latin plants broken at 100 % under probes.score(): AUTOKEY_ADD 17/17 (EV_MDL 11.148 < Base 11.533, dNull -0.690), AUTOKEY_SUB 17/17 (10.978 < 11.229, dNull -0.691), AUTOKEY_RUNSUM 17/17 (11.050 < 11.388, dNull -0.520), STICKY_P4_SHIFT 17/17 + (0,5,11,14) (11.227 < 11.563, dNull -0.817), STICKY_P4_4PERM 17/17/17/17 (68/68 letters, 11.003 < 11.296, dNull -0.737), ESTEP_WHEEL 17/17 + (0,3,7,13) (11.151 < 11.506, dNull -0.998); the plaintext autokey with SET on w0 alone hit the opus adjacent_repeat (1.03-1.10x vs B 1.08-1.09x)."
-skript = "data/results/2026-12-26_lab_m129_autokey_stickyset_estep/machine.py"
-verdikt = "no"
-vysledek = "In Currier B (ZL + IT + 67 clean lines, 36 runs) all failed hard: plaintext autokey +1.83..+3.04 b/w over NullH17 (+3.80..+5.01 over BaselineRulerModel), sticky screen +0.84..+1.45 b/w with all 6 SHIFT runs at (0,0,0,0), ESTEP_WHEEL +0.90..+1.38 b/w with all 6 runs at (0,0,0,0); the forensic check leaves only a weak symmetric coupling (B: FWD +8.2/+9.5 vs BWD +10.5/+7.8 mbit; A: FWD +9.8/+9.6 vs BWD +15.4/+12.3 mbit, all 0/80)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m129_autokey_stickyset_estep/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m129_autokey_stickyset_estep/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m129_autokey_stickyset_estep"
+family = "astrolab_lab"
+what = "Plaintext autokey with SET on w0, Astra's sticky screen (P4: P == \"\" holds the last set 0..3 from qo / o / l+ol / y+d+s) and the e step of the wheel (e_count of the word t shifts the wheel for the word t+1)."
+question = "Does Currier B carry a plaintext autokey, a sticky-screen switch over the prefix P, or a forward shift of the wheel by the count of e?"
+measure = "Blind decipherment under probes.score() as b/w over NullH17 and BaselineRulerModel (ZL + IT + 67 clean lines, LAT/ITA/GER); the forensic check as FWD and BWD in mbit against a 0/80 null."
+null = "NullH17 and BaselineRulerModel; for the forensic check e_count(w_t) -> M_{t+1} | (end_t, P_{t+1}) in Currier B and A, ZL + IT."
+control = "6/6 100 % RT Latin plants broken at 100 % under probes.score(): AUTOKEY_ADD 17/17 (EV_MDL 11.148 < Base 11.533, dNull -0.690), AUTOKEY_SUB 17/17 (10.978 < 11.229, dNull -0.691), AUTOKEY_RUNSUM 17/17 (11.050 < 11.388, dNull -0.520), STICKY_P4_SHIFT 17/17 + (0,5,11,14) (11.227 < 11.563, dNull -0.817), STICKY_P4_4PERM 17/17/17/17 (68/68 letters, 11.003 < 11.296, dNull -0.737), ESTEP_WHEEL 17/17 + (0,3,7,13) (11.151 < 11.506, dNull -0.998); the plaintext autokey with SET on w0 alone hit the opus adjacent_repeat (1.03-1.10x vs B 1.08-1.09x)."
+script = "data/results/2026-12-26_lab_m129_autokey_stickyset_estep/machine.py"
+verdict = "no"
+result = "In Currier B (ZL + IT + 67 clean lines, 36 runs) all failed hard: plaintext autokey +1.83..+3.04 b/w over NullH17 (+3.80..+5.01 over BaselineRulerModel), sticky screen +0.84..+1.45 b/w with all 6 SHIFT runs at (0,0,0,0), ESTEP_WHEEL +0.90..+1.38 b/w with all 6 runs at (0,0,0,0); the forensic check leaves only a weak symmetric coupling (B: FWD +8.2/+9.5 vs BWD +10.5/+7.8 mbit; A: FWD +9.8/+9.6 vs BWD +15.4/+12.3 mbit, all 0/80)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m129_autokey_stickyset_estep/machine.py"]
+files = ["data/results/2026-12-26_lab_m129_autokey_stickyset_estep/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m129_autokey_stickyset_estep), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

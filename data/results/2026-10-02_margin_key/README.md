@@ -1,25 +1,25 @@
 # 2026-10-02 margin_key
 
 ```toml
-jmeno = "margin_key"
-datum = 2026-10-02
+name = "margin_key"
+date = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
-rodina = ""
-co = "Is the column of glyphs in the margin of f49v the line-opening letter written apart?"
-otazka = "Is the column of glyphs in the margin of f49v the line-opening letter written apart? (T5 of mechanismus.md, 2 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/margin_key.py"
-skripty = ["scripts/archive/analysis/margin_key.py"]
+family = ""
+what = "Is the column of glyphs in the margin of f49v the line-opening letter written apart?"
+question = "Is the column of glyphs in the margin of f49v the line-opening letter written apart? (T5 of mechanismus.md, 2 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/margin_key.py"
+scripts = ["scripts/archive/analysis/margin_key.py"]
 commit = "3c3488a4"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["margin_key_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["margin_key_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Is the column of glyphs in the margin of f49v the line-opening letter written apart?

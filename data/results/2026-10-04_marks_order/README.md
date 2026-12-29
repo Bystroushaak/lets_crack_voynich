@@ -1,25 +1,25 @@
 # 2026-10-04 marks_order
 
 ```toml
-jmeno = "marks_order"
-datum = 2026-10-04
+name = "marks_order"
+date = 2026-10-04
 datum_zdroj = "git: commit 1257c6cf, which added the oldest file"
-rodina = ""
-co = "Do the extra signs before lines go one below another in a fixed order?"
-otazka = "Do the extra glyphs in front of lines follow a fixed order under each other? (RemoteFox, 4 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/marks_order.py"
-skripty = ["scripts/archive/analysis/marks_order.py"]
+family = ""
+what = "Do the extra signs before lines go one below another in a fixed order?"
+question = "Do the extra glyphs in front of lines follow a fixed order under each other? (RemoteFox, 4 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/marks_order.py"
+scripts = ["scripts/archive/analysis/marks_order.py"]
 commit = "1257c6cf"
-verdikt = "it is not a sequence"
-vysledek = "it is not a sequence. The extra sign does not follow the sign one line above; the same sign one below another 29 % (shuffled the same). Partly it follows the word before which it stands (0.447 bit against 0.039 shuffled), around 1.6 bit of 2.16 remains unexplained."
+verdict = "it is not a sequence"
+result = "it is not a sequence. The extra sign does not follow the sign one line above; the same sign one below another 29 % (shuffled the same). Partly it follows the word before which it stands (0.447 bit against 0.039 shuffled), around 1.6 bit of 2.16 remains unexplained."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Do the extra signs before lines go one below another in a fixed order?"
-fakta = []
-soubory = ["marks_order_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["marks_order_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Do the extra signs before lines go one below another in a fixed order?

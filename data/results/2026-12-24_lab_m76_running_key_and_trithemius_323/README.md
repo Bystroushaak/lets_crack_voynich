@@ -1,22 +1,22 @@
 # M76: Non-Autokey 15th-Century Polyalphabetic Stress-Test (Running-Key, Trithemius `P=323`, Line-17 vs OTP Ceiling)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m76_running_key_and_trithemius_323"
-rodina = "astrolab_lab"
-co = "Four non-autokey polyalphabetic models in Currier B vocabulary (running-key Latin, progressive Trithemius P=323, line-reset Trithemius, random-key OTP null) compared with Currier B on K3 and local structure."
-otazka = "What happens to running-key and Trithemius P=323 / Line-17 ciphers, with no autokey feedback, under K3 and the local structural statistics of Currier B?"
-mira = "K3 SYNC and STEP4, K4 Same/Diff ratio, TTR1k and Hapax%, F5 (0->1 / 3->4), SH/CH->q- and L2 rare (>10)."
-nula = "M76_OTP_NULL, a true random key per word, as the information-theoretic ceiling."
-kontrola = "RT 100% passed on all four wheels (23,084 decoded words each) and the OTP null serves as the ceiling; RESULT.md states no further control."
-skript = "data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/machine.py"
-verdikt = "no"
-vysledek = "Trithemius P=323 and Line-17 give K3 SYNC 23.84x and 13.21x against Currier B 1.34x / 1.32x, and running-key and OTP evade K3 (0.00x) only with K4 Same/Diff 0.80 to 0.93x vs 1.64 to 2.02x, F5(3->4) 1.5 to 1.7% vs 9.3 to 9.4% and Hapax 0.6% vs about 68%."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m76_running_key_and_trithemius_323"
+family = "astrolab_lab"
+what = "Four non-autokey polyalphabetic models in Currier B vocabulary (running-key Latin, progressive Trithemius P=323, line-reset Trithemius, random-key OTP null) compared with Currier B on K3 and local structure."
+question = "What happens to running-key and Trithemius P=323 / Line-17 ciphers, with no autokey feedback, under K3 and the local structural statistics of Currier B?"
+measure = "K3 SYNC and STEP4, K4 Same/Diff ratio, TTR1k and Hapax%, F5 (0->1 / 3->4), SH/CH->q- and L2 rare (>10)."
+null = "M76_OTP_NULL, a true random key per word, as the information-theoretic ceiling."
+control = "RT 100% passed on all four wheels (23,084 decoded words each) and the OTP null serves as the ceiling; RESULT.md states no further control."
+script = "data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/machine.py"
+verdict = "no"
+result = "Trithemius P=323 and Line-17 give K3 SYNC 23.84x and 13.21x against Currier B 1.34x / 1.32x, and running-key and OTP evade K3 (0.00x) only with K4 Same/Diff 0.80 to 0.93x vs 1.64 to 2.02x, F5(3->4) 1.5 to 1.7% vs 9.3 to 9.4% and Hapax 0.6% vs about 68%."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/machine.py"]
+files = ["data/results/2026-12-24_lab_m76_running_key_and_trithemius_323/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m76_running_key_and_trithemius_323, lab code M76), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

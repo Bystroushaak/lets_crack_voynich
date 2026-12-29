@@ -1,19 +1,19 @@
 # Stage B2 Follow-Up: Track 1 Reversal, 87-Language Census, Currier B 3-State Cycle & 180-Folio MS 408 CV
 
 ```toml
-datum = 2026-12-22
-jmeno = "b2_census_cycle_cv"
-rodina = "audit"
-co = "Follow-up to PR #17 adding Track 1 raw-word Skip-PPMI reversal, normalized real-line genre controls, Currier A vs B sparsity control, a 598-text / 87-language empty-quadrant census, Currier B 3-state Markov-1 cycle anatomy, an Arabic Ibn Sina Qanun falsification, a 22-folio Mirador checksheet, and automated ink-geometry CV across 180/183 Yale Beinecke MS 408 IIIF folios."
-otazka = "Do normalized real-line historical texts match Currier B's joint signature, what produces Currier B's Lag-2 y/n tent peak, is Currier A's F~0 drop sparsity, and do I534 headroom, <-> breaks, and ',' commas hold in physical MS 408 ink across the codex?"
-mira = "Skip-PPMI excess_sv_mass (G/F/F:NoEd/l8-16), skip_pos0 cross-line MI z, word-length clustering z (<=3 vs >=6 and <=median), Lag-2 ending tent peak z, position-preserving 3-edge directed cycle z (ALL, EXCL_TOP20, unique types), and CV ink headroom/gap/pigment metrics vs ZL3b-n."
-nula = "100-400 within-folio, within-line, or position-preserving permutations; 10-seed zero-duplication B->A matched-size resampling; Mann-Whitney U and Spearman rank tests on 180 MS 408 folios."
-kontrola = "Dual transcriptions (ZL3b-n strict merge-,/split-<-> and IT2a-n split-<->), 598 valid texts across 87 languages (all 79 skipped <2,000w), Arabic Ibn Sina Qanun EXCL_TOP20 collapse, non-pigment blank-gap negative control, 22 manual Yale Mirador spot-checks (incl. 2 unbiased median H1 folios f49r/f88r), and discarded buggy v1 sparsity script excluded."
-skript = "data/results/2026-12-22_b2_census_cycle_cv/verify_b_3state_cycle.py"
-verdikt = "partly"
-vysledek = "0/598 texts (87 languages) match 3/4 or 4/4 Currier B coordinates. Currier A's F~0 drop is real (20/20 matched-size B resamples beat A). Currier B's Lag-2 y/n tent collapses under qo- compaction; its underlying 1-way Markov-1 cycle (non-qo -n -> -edy/-ey/-dy -> qo-* -> -n) survives EXCL_TOP20 (+3.32/+11.82/+6.44z ZL; +2.71/+10.97/+5.88z IT), unique-pair deduplication, and 45/62 >=100-token ZL folios (18/19 in Q13), whereas Arabic Ibn Sina Qanun collapses under EXCL_TOP20 into 'fasl fi al-'. Across 180/183 Yale IIIF folios, <-> breaks track pigment-occupied big gaps (rho=+0.349, p=2.41e-6 vs non-pigment -0.195), all three scribes put extra gallows ink above paragraph openers (H1/H2/H3 med +0.036/+0.045/+0.045, MW H3 vs H1 p=0.661; aligns with I255/I642 while showing pixel density alone cannot separate p/f from k/t), and ',' comma rate is null at 1200px whole-line projection (p50 rho=+0.058, p=0.451)."
-fakta = ["I646"]
-skripty = [
+date = 2026-12-22
+name = "b2_census_cycle_cv"
+family = "audit"
+what = "Follow-up to PR #17 adding Track 1 raw-word Skip-PPMI reversal, normalized real-line genre controls, Currier A vs B sparsity control, a 598-text / 87-language empty-quadrant census, Currier B 3-state Markov-1 cycle anatomy, an Arabic Ibn Sina Qanun falsification, a 22-folio Mirador checksheet, and automated ink-geometry CV across 180/183 Yale Beinecke MS 408 IIIF folios."
+question = "Do normalized real-line historical texts match Currier B's joint signature, what produces Currier B's Lag-2 y/n tent peak, is Currier A's F~0 drop sparsity, and do I534 headroom, <-> breaks, and ',' commas hold in physical MS 408 ink across the codex?"
+measure = "Skip-PPMI excess_sv_mass (G/F/F:NoEd/l8-16), skip_pos0 cross-line MI z, word-length clustering z (<=3 vs >=6 and <=median), Lag-2 ending tent peak z, position-preserving 3-edge directed cycle z (ALL, EXCL_TOP20, unique types), and CV ink headroom/gap/pigment metrics vs ZL3b-n."
+null = "100-400 within-folio, within-line, or position-preserving permutations; 10-seed zero-duplication B->A matched-size resampling; Mann-Whitney U and Spearman rank tests on 180 MS 408 folios."
+control = "Dual transcriptions (ZL3b-n strict merge-,/split-<-> and IT2a-n split-<->), 598 valid texts across 87 languages (all 79 skipped <2,000w), Arabic Ibn Sina Qanun EXCL_TOP20 collapse, non-pigment blank-gap negative control, 22 manual Yale Mirador spot-checks (incl. 2 unbiased median H1 folios f49r/f88r), and discarded buggy v1 sparsity script excluded."
+script = "data/results/2026-12-22_b2_census_cycle_cv/verify_b_3state_cycle.py"
+verdict = "partly"
+result = "0/598 texts (87 languages) match 3/4 or 4/4 Currier B coordinates. Currier A's F~0 drop is real (20/20 matched-size B resamples beat A). Currier B's Lag-2 y/n tent collapses under qo- compaction; its underlying 1-way Markov-1 cycle (non-qo -n -> -edy/-ey/-dy -> qo-* -> -n) survives EXCL_TOP20 (+3.32/+11.82/+6.44z ZL; +2.71/+10.97/+5.88z IT), unique-pair deduplication, and 45/62 >=100-token ZL folios (18/19 in Q13), whereas Arabic Ibn Sina Qanun collapses under EXCL_TOP20 into 'fasl fi al-'. Across 180/183 Yale IIIF folios, <-> breaks track pigment-occupied big gaps (rho=+0.349, p=2.41e-6 vs non-pigment -0.195), all three scribes put extra gallows ink above paragraph openers (H1/H2/H3 med +0.036/+0.045/+0.045, MW H3 vs H1 p=0.661; aligns with I255/I642 while showing pixel density alone cannot separate p/f from k/t), and ',' comma rate is null at 1200px whole-line projection (p50 rho=+0.058, p=0.451)."
+facts = ["I646"]
+scripts = [
   "data/results/2026-12-22_b2_census_cycle_cv/full_period_census_88langs.py",
   "data/results/2026-12-22_b2_census_cycle_cv/test_a_vs_b_sparsity_v2.py",
   "data/results/2026-12-22_b2_census_cycle_cv/deep_dissect_b_mechanisms.py",
@@ -24,7 +24,7 @@ skripty = [
   "data/results/2026-12-22_b2_census_cycle_cv/test_arabic_qanun_vs_voynich_b.py",
   "data/results/2026-12-22_b2_census_cycle_cv/voynich_ink_geometry_cv.py",
 ]
-soubory = [
+files = [
   "tracks_123_out.json",
   "semitic_agglut_out.json",
   "path_a_local_audit_out.json",
@@ -44,8 +44,8 @@ soubory = [
   "fig2_ms408_hypotheses_3panel.png",
   "fig3_ms408_gap_width_forensics.png",
 ]
-data_v_gitu = true
-vyplneno = "22 Dec 2026"
+data_in_git = true
+filled = "22 Dec 2026"
 ```
 
 > **Follow-up to PR #17 (`2026-12-19_synthesis_replications`)** — everything held back from PR #17 pending normalized lineated controls and physical MS 408 checks is reported symmetrically here, **including null results and falsifications**. Zero words are decoded.

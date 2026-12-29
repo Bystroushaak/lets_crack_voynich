@@ -1,21 +1,21 @@
 # 2026-11-04 short_programs_w2
 
 ```toml
-jmeno = "short_programs_w2"
-datum = 2026-11-04
-co = "Wave 2 of the short-program cracker on f58r: the programs of wave 1 with an e/i step per paragraph (`opposite`, `i+1`, `i-1`; 140 jobs, 13,756 programs over a fixed quadrant, fixed cuts by the thread, paths +1 / −1 / +2 and driven ones); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words. A fix of floor: it reads the record under the settings that the job chose."
-otazka = "Among the short programs with an e/i step per paragraph, is there one whose reading of f58r is readable text?"
-mira = "Floor (short_programs_ei_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · variant); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye."
-nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
-kontrola = "Practical test of wave 2 (I267): a planted program with a step readable in 1st place 10 of 10, without plugging in the step 3 of 10; without scribe errors, the power only in a favourable draw (I260, I261). Floor with --gate."
-skript = "scripts/bruteforcers/short_programs/short_programs_ei.py"
+name = "short_programs_w2"
+date = 2026-11-04
+what = "Wave 2 of the short-program cracker on f58r: the programs of wave 1 with an e/i step per paragraph (`opposite`, `i+1`, `i-1`; 140 jobs, 13,756 programs over a fixed quadrant, fixed cuts by the thread, paths +1 / −1 / +2 and driven ones); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words. A fix of floor: it reads the record under the settings that the job chose."
+question = "Among the short programs with an e/i step per paragraph, is there one whose reading of f58r is readable text?"
+measure = "Floor (short_programs_ei_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · variant); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye."
+null = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+control = "Practical test of wave 2 (I267): a planted program with a step readable in 1st place 10 of 10, without plugging in the step 3 of 10; without scribe errors, the power only in a favourable draw (I260, I261). Floor with --gate."
+script = "scripts/bruteforcers/short_programs/short_programs_ei.py"
 commit = "63d590e4"
-verdikt = "weak"
-vysledek = "Nothing readable on f58r: of 13,756 programs floor straightened 4,268, 205 under 50 letters, 9,283 dropped by the filter; four candidates by numbers (`q2+below+opposite+unit~opposite@para` `lad amaderu ameu te`, `q1+find3+opposite+thread1+unit~i-1@para`, `q4+thread4+unit~i+1@para`, `prev.line+opposite+find4+thread1+sign~opposite@para`), the first five by V (`uisi consi des`, `lena ecera uer`, `teta musta net`) and not even the best of the 32 families are Latin. Almost nobody used the step: a varied paragraph has 260 of 4,455 readings, of the best 32 families 1. \"Nothing\" is weak, not no: one page, 1 to 3 steps, the step only per paragraph, without scribe errors."
-fakta = ["I269"]
-soubory = ["floor_w2_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, 4 Nov 2026)"
+verdict = "weak"
+result = "Nothing readable on f58r: of 13,756 programs floor straightened 4,268, 205 under 50 letters, 9,283 dropped by the filter; four candidates by numbers (`q2+below+opposite+unit~opposite@para` `lad amaderu ameu te`, `q1+find3+opposite+thread1+unit~i-1@para`, `q4+thread4+unit~i+1@para`, `prev.line+opposite+find4+thread1+sign~opposite@para`), the first five by V (`uisi consi des`, `lena ecera uer`, `teta musta net`) and not even the best of the 32 families are Latin. Almost nobody used the step: a varied paragraph has 260 of 4,455 readings, of the best 32 families 1. \"Nothing\" is weak, not no: one page, 1 to 3 steps, the step only per paragraph, without scribe errors."
+facts = ["I269"]
+files = ["floor_w2_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, 4 Nov 2026)"
 ```
 
 **What ran.** Wave 2 per `../2026-11-03_ei_wave2/README.md`, section "Wave 2": the programs of wave 1 with an e/i step per paragraph (book = the setting twice, copied and varied, the state of the paragraph is chosen at its start as a setting; `ei_step.ParaProgram`, name `<program>~<variant>@para`), f58r in his reading, P-A, gap `letter`, nonsense filter; job code `ab525d81`, registration `795b9410…`, all 140 checkpoints have it. Floor from `data/`: `short_programs_ei_floor.py 'checkpoints/short_programs_w2*.json' --dropped-names --gate --families` (`floor_w2_run.txt`: dropped by name, families, tables, 92 readings = the 50 best by V, 10 by gain_words, 4 candidates, the best of each family), floor code `63d590e4`.

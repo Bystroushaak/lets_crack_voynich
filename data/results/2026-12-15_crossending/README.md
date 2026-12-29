@@ -1,23 +1,23 @@
 # I512. Does i length transfer between endings on a page? (exploratory)
 
 ```toml
-datum = 2026-12-15
-jmeno = "crossending"
-rodina = "astra"
-co = "Predict terminal air versus aiir from n endings on other lines of an unseen page"
-otazka = "How much does the page's residual double-i rate before n add to an out-of-folio spelling baseline before r?"
-mira = "Log score gain per eligible target, sign tests by numerical folio and simulated recovery."
-nula = "Keep training folios separate. Compare against hand and spelling. Check token shuffles and whole-page shuffles within hand and quire."
-kontrola = "Check raw labels, source exclusions, a different-stem subset, a predictor based on e length and known injected slopes."
-skript = "data/results/2026-12-15_crossending/crossending.py"
-verdikt = "partly"
-vysledek = "Both directions improve slightly but neither clears the specified folio test. Across different stems in the n family itself the descriptive gains are much larger."
-fakta = ["I512"]
-skripty = ["data/results/2026-12-15_crossending/check_endings.py", "data/results/2026-12-15_crossending/crossending.py", "data/results/2026-12-15_crossending/page_control.py"]
+date = 2026-12-15
+name = "crossending"
+family = "astra"
+what = "Predict terminal air versus aiir from n endings on other lines of an unseen page"
+question = "How much does the page's residual double-i rate before n add to an out-of-folio spelling baseline before r?"
+measure = "Log score gain per eligible target, sign tests by numerical folio and simulated recovery."
+null = "Keep training folios separate. Compare against hand and spelling. Check token shuffles and whole-page shuffles within hand and quire."
+control = "Check raw labels, source exclusions, a different-stem subset, a predictor based on e length and known injected slopes."
+script = "data/results/2026-12-15_crossending/crossending.py"
+verdict = "partly"
+result = "Both directions improve slightly but neither clears the specified folio test. Across different stems in the n family itself the descriptive gains are much larger."
+facts = ["I512"]
+scripts = ["data/results/2026-12-15_crossending/check_endings.py", "data/results/2026-12-15_crossending/crossending.py", "data/results/2026-12-15_crossending/page_control.py"]
 commit = "6fb9bcac"
-soubory = ["check_endings_run.txt", "crossending_run.txt", "page_control_run.txt", "r_sites.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["check_endings_run.txt", "crossending_run.txt", "page_control_run.txt", "r_sites.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The predicted i lengths before r improve by about 0.005 bit per target.** The effect falls short of the [criterion](criteria.md) frozen at `fc7df3c5`. This is a question about a page's usefulness for prediction. Earlier I220, P29 and I239 concern variation and associations at page or sheet level.

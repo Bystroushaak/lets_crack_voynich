@@ -1,23 +1,23 @@
 # I539 follow-up: complete word parses lower the 17-piece ceiling to 7,101 tokens
 
 ```toml
-datum = 2026-12-17
-jmeno = "pieces17_full"
-rodina = ""
-co = "Bound training coverage for I539 by requiring a complete parse for each credited word."
-otazka = "How much can any one reversible 17-piece table cover under the original rules?"
-mira = "Integer upper bound on training tokens and direct enumeration of valid table outputs."
-nula = "Deterministic bound on the real inventory; no test of inventory preference."
-kontrola = "Recheck the original feasible key and all 88723 inputs for both tables."
-skript = "data/results/2026-12-17_pieces17_full/verify.py"
-verdikt = "no"
-vysledek = "At most 7101/11346 training tokens. A reversible table covers 5978 on train and 6072/11436 on the original test pages."
-fakta = []
-skripty = ["data/results/2026-12-17_pieces17_full/verify.py"]
+date = 2026-12-17
+name = "pieces17_full"
+family = ""
+what = "Bound training coverage for I539 by requiring a complete parse for each credited word."
+question = "How much can any one reversible 17-piece table cover under the original rules?"
+measure = "Integer upper bound on training tokens and direct enumeration of valid table outputs."
+null = "Deterministic bound on the real inventory; no test of inventory preference."
+control = "Recheck the original feasible key and all 88723 inputs for both tables."
+script = "data/results/2026-12-17_pieces17_full/verify.py"
+verdict = "no"
+result = "At most 7101/11346 training tokens. A reversible table covers 5978 on train and 6072/11436 on the original test pages."
+facts = []
+scripts = ["data/results/2026-12-17_pieces17_full/verify.py"]
 commit = "74592823"
-soubory = ["verify.py"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+files = ["verify.py"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **Every single table misses at least 4,245 of the 11,346 training tokens** under the [I539 rules](../2026-12-16_pieces17/criteria.md). The missed tokens can differ between tables. The optimum is between 5,978 and 7,101, inclusive. The [published upper bound](../2026-12-16_pieces17/README.md) remains valid; this narrows the interval without changing the model.

@@ -1,23 +1,23 @@
 # 2026-11-02 f58r_blind
 
 ```toml
-jmeno = "f58r_blind"
-datum = 2026-11-02
-rodina = "f58r_blind"
-co = "Blind reading of the first paragraph of f58r on VM2: every VM2 program under every setting of the paragraph, 75 period languages, check with a planted text before the pool"
-otazka = "Does any wheel program, set once per paragraph, read f58r.1–15 into a period language better than the same search on the dealt atoms of the paragraph? First: does the search find a planted text and its language?"
-mira = "Language gain over the null: log-likelihood ratio of language L against the shared model of 75 languages on the letters read by the best candidates (2 beaks × 17 starts), paragraph minus null; z per language over the family. Bare gain (score of the paragraph minus null under the shared model) alongside."
-nula = "Atoms of the paragraph (instead of the word with alternatives) dealt among the words, the same code; for a plant its units dealt among the words."
-kontrola = "Plants in the shape of the paragraph (Latin and ENHG left out of the models, random program of the first wave, 4 % local errors, F 0.1), negative by a step +3 outside the space; each on 6 programs with the same views around the true one. Prediction in the header of the printouts (box.control) before the measurement."
-skript = "scripts/bruteforcers/f58r_blind/f58r_blind.py"
-skripty = ["scripts/bruteforcers/f58r_blind/f58r_blind.py", "scripts/bruteforcers/f58r_blind/f58r_blind_floor.py", "scripts/bruteforcers/f58r_blind/f58r_blind_power.py"]
+name = "f58r_blind"
+date = 2026-11-02
+family = "f58r_blind"
+what = "Blind reading of the first paragraph of f58r on VM2: every VM2 program under every setting of the paragraph, 75 period languages, check with a planted text before the pool"
+question = "Does any wheel program, set once per paragraph, read f58r.1–15 into a period language better than the same search on the dealt atoms of the paragraph? First: does the search find a planted text and its language?"
+measure = "Language gain over the null: log-likelihood ratio of language L against the shared model of 75 languages on the letters read by the best candidates (2 beaks × 17 starts), paragraph minus null; z per language over the family. Bare gain (score of the paragraph minus null under the shared model) alongside."
+null = "Atoms of the paragraph (instead of the word with alternatives) dealt among the words, the same code; for a plant its units dealt among the words."
+control = "Plants in the shape of the paragraph (Latin and ENHG left out of the models, random program of the first wave, 4 % local errors, F 0.1), negative by a step +3 outside the space; each on 6 programs with the same views around the true one. Prediction in the header of the printouts (box.control) before the measurement."
+script = "scripts/bruteforcers/f58r_blind/f58r_blind.py"
+scripts = ["scripts/bruteforcers/f58r_blind/f58r_blind.py", "scripts/bruteforcers/f58r_blind/f58r_blind_floor.py", "scripts/bruteforcers/f58r_blind/f58r_blind_power.py"]
 commit = "0360dae3"
-verdikt = "undecided"
-vysledek = "Kontrola failed: the Latin plant has the true program 3rd of 6 by language gain (bare gain +2,766 bits, the language not), ENHG 1st of 6, but with Maori and 0.00 letters; the negative passed. The plaintext of the Latin plant alone (193 letters) gives Latin against the shared model only +3.0 bits (lower tail: on 100 windows of 193 letters the median is +31.9, the floor for 10⁴ candidates +62, I258), ENHG +61.6. The manuscript was not read; not to the pool."
-fakta = []
-soubory = ["f58r_blind_controls_run.txt", "f58r_blind_power_run.txt", "f58r_blind_cost_run.txt", "controls/", "probe/"]
-data_v_gitu = true
-vyplneno = "by hand (agent f58r_blind, 2 Nov 2026)"
+verdict = "undecided"
+result = "Kontrola failed: the Latin plant has the true program 3rd of 6 by language gain (bare gain +2,766 bits, the language not), ENHG 1st of 6, but with Maori and 0.00 letters; the negative passed. The plaintext of the Latin plant alone (193 letters) gives Latin against the shared model only +3.0 bits (lower tail: on 100 windows of 193 letters the median is +31.9, the floor for 10⁴ candidates +62, I258), ENHG +61.6. The manuscript was not read; not to the pool."
+facts = []
+files = ["f58r_blind_controls_run.txt", "f58r_blind_power_run.txt", "f58r_blind_cost_run.txt", "controls/", "probe/"]
+data_in_git = true
+filled = "by hand (agent f58r_blind, 2 Nov 2026)"
 ```
 
 **What was done.** The cracker `scripts/bruteforcers/f58r_blind/` (README there): space (live human space of 61,812 programs, wave 1 without the sign column 864, Program 0 on layer 1 144), setting per paragraph (start 17 × beak 68 [× D2 68], Program 0 start × turn), variant `reset` (cursor back along the line) and `flow`, all readings of a word as a minimal automaton, two-stage search, plants as the text of the job, verdict. Text: his reading of f58r (`box.sources`, sha `470f1744f345`), paragraph 1 = 15 lines, 135 words, 26 with more readings.

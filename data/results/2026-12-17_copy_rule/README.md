@@ -1,23 +1,23 @@
 # Choosing a copy after a change of return (I557)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "copy_rule"
-rodina = "astra"
-co = "Test visible checks for a usable y, then compress the viable state set of the I556 writer."
-otazka = "Can an operator choose the copy and the return without a table of 17 outputs for every disc position?"
-mira = "Number of the original 800 post-switch starts admitting every continuation with an immediate inverse."
-nula = "Same starts without a y check, three copy orders, three return priorities, with and without greedy collision handling."
-kontrola = "Independent one-based implementation on every cell, 751 folded Latin round trips, reachability and pair coverage."
-skript = "data/results/2026-12-17_copy_rule/choose.py"
-verdikt = "partly"
-vysledek = "A y check alone preserves writing from 755 starts but unique reading from one under the primary copy order with fallback returns. Four forbidden offsets, seven pairs and local collision repair reach the 751-start bound. The original start still matches one of 8095 pairs."
-fakta = ["I557"]
+date = "2026-12-17"
+name = "copy_rule"
+family = "astra"
+what = "Test visible checks for a usable y, then compress the viable state set of the I556 writer."
+question = "Can an operator choose the copy and the return without a table of 17 outputs for every disc position?"
+measure = "Number of the original 800 post-switch starts admitting every continuation with an immediate inverse."
+null = "Same starts without a y check, three copy orders, three return priorities, with and without greedy collision handling."
+control = "Independent one-based implementation on every cell, 751 folded Latin round trips, reachability and pair coverage."
+script = "data/results/2026-12-17_copy_rule/choose.py"
+verdict = "partly"
+result = "A y check alone preserves writing from 755 starts but unique reading from one under the primary copy order with fallback returns. Four forbidden offsets, seven pairs and local collision repair reach the 751-start bound. The original start still matches one of 8095 pairs."
+facts = ["I557"]
 commit = "a29b7917"
-skripty = ["data/results/2026-12-17_copy_rule/choose.py", "data/results/2026-12-17_copy_rule/marked.py", "data/results/2026-12-17_copy_rule/compact.py", "data/results/2026-12-17_copy_rule/persist.py", "data/results/2026-12-17_copy_rule/starts.py"]
-soubory = ["plan.md", "offset_plan.md", "persistence_plan.md", "start_plan.md", "choose.txt", "rules.tsv", "trace.tsv", "marked.txt", "marked_trace.tsv", "repairs.tsv", "persist.txt", "terminal.tsv", "pairs.tsv", "starts.txt", "start_scores.tsv", "cycle.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_copy_rule/choose.py", "data/results/2026-12-17_copy_rule/marked.py", "data/results/2026-12-17_copy_rule/compact.py", "data/results/2026-12-17_copy_rule/persist.py", "data/results/2026-12-17_copy_rule/starts.py"]
+files = ["plan.md", "offset_plan.md", "persistence_plan.md", "start_plan.md", "choose.txt", "rules.tsv", "trace.tsv", "marked.txt", "marked_trace.tsv", "repairs.tsv", "persist.txt", "terminal.tsv", "pairs.tsv", "starts.txt", "start_scores.tsv", "cycle.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **One can reproduce the optimal set of starts with a short rule.**

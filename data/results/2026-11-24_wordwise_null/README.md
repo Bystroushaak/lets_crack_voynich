@@ -1,21 +1,21 @@
 # 2026-11-24 wordwise_null
 
 ```toml
-jmeno = "wordwise_null"
-datum = 2026-11-24
-co = "The bare value E 0.60 to 0.62 that in the families untwist_sweep and untwist_tongues the members without a turn (`cut:… none`) have on the manuscript, judged by two nulls that see a cipher word for word; the nulls added to `box.battery.decrypt` (`inside`, `chain`)"
-otazka = "Is the bare E 0.60 to 0.62 for the members `none` of the manuscript a reading, or a trap (short symbols give short Latin words even out of nonsense)?"
-mira = "bare C_latin, d2, E_covered, E_bits and `long` (share of letters in Latin forms of 4 or more letters) after the path of a member: search of the rows of symbols (untwist.searched, Latin, triples, 20 starts) and the battery solver (decrypt.solve, one key, the whole text one section); z against the null (decrypt.z_against) and the rank among draws; read = both C and E z >= 5 against both nulls (recorded beforehand)"
-nula = "by the same code, 20 draws each, drawn on the symbols before the search: `inside` (symbols inside each word in a new order) and `chain` (each symbol drawn according to the symbol before it, separately inside a word and across a space; word lengths kept)"
-kontrola = "prediction in `wordwise_null_plan.txt` before the run. Positive: Latin word for word without a state read (lower z 13.9; above 20 of 20 draws of both nulls in all measures); planted Latin of a member (shape of the manuscript, across word boundaries, without filler, without scribe errors; 1.00 letters back) above 20 of 20 draws of both nulls in C, E, E_bits and `long`, z against `chain` E 6.2 and C 4.2 (below the threshold 5: by the rule recorded beforehand narrowly not read). Negative: noise not read (z −2.4), a text from a chain of pairs not read (z against `chain` −1.2). Texts of the limits on the substitution path: prose read (12.7), noise no, Hungarian no (E z 0.0), syllables by 200 no"
-skript = "workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py; nulls scripts/box/battery/decrypt.py (Reading.shuffled_inside, Reading.drawn_by_pairs), tests tests/box/battery/test_decrypt.py"
+name = "wordwise_null"
+date = 2026-11-24
+what = "The bare value E 0.60 to 0.62 that in the families untwist_sweep and untwist_tongues the members without a turn (`cut:… none`) have on the manuscript, judged by two nulls that see a cipher word for word; the nulls added to `box.battery.decrypt` (`inside`, `chain`)"
+question = "Is the bare E 0.60 to 0.62 for the members `none` of the manuscript a reading, or a trap (short symbols give short Latin words even out of nonsense)?"
+measure = "bare C_latin, d2, E_covered, E_bits and `long` (share of letters in Latin forms of 4 or more letters) after the path of a member: search of the rows of symbols (untwist.searched, Latin, triples, 20 starts) and the battery solver (decrypt.solve, one key, the whole text one section); z against the null (decrypt.z_against) and the rank among draws; read = both C and E z >= 5 against both nulls (recorded beforehand)"
+null = "by the same code, 20 draws each, drawn on the symbols before the search: `inside` (symbols inside each word in a new order) and `chain` (each symbol drawn according to the symbol before it, separately inside a word and across a space; word lengths kept)"
+control = "prediction in `wordwise_null_plan.txt` before the run. Positive: Latin word for word without a state read (lower z 13.9; above 20 of 20 draws of both nulls in all measures); planted Latin of a member (shape of the manuscript, across word boundaries, without filler, without scribe errors; 1.00 letters back) above 20 of 20 draws of both nulls in C, E, E_bits and `long`, z against `chain` E 6.2 and C 4.2 (below the threshold 5: by the rule recorded beforehand narrowly not read). Negative: noise not read (z −2.4), a text from a chain of pairs not read (z against `chain` −1.2). Texts of the limits on the substitution path: prose read (12.7), noise no, Hungarian no (E z 0.0), syllables by 200 no"
+script = "workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py; nulls scripts/box/battery/decrypt.py (Reading.shuffled_inside, Reading.drawn_by_pairs), tests tests/box/battery/test_decrypt.py"
 commit = "see git log"
-verdikt = "no: the manuscript members `none` are not above the null `chain` where planted Latin is; the bare E 0.60 is a trap, every text with the same pairs of symbols gives it"
-vysledek = "manuscript (the two highest members and one from the median): E 0.600 / 0.608 / 0.593 against the median of the null `chain` 0.587 / 0.607 / 0.596, z +0.5 / 0.0 / −0.1; C z +0.3 / +0.3 / +0.8; above 15 / 11 / 9 of 20 draws. Planted Latin of the same member: E 0.826 against 0.588 (highest draw 0.622), z +6.2, above 20 of 20. Letters in forms of 4 or more letters: manuscript 0.34 to 0.38, its null `chain` 0.36 to 0.39, planted Latin 0.70. The bare E of the same stored lines moves by the solver seed alone by up to 0.11 (values 0.52 to 0.65); the margin of the highest members from the median is 0.06"
-fakta = ["I397", "I386"]
-soubory = ["wordwise_null_plan.txt", "wordwise_null_run.txt", "wordwise_null_part0.jsonl", "wordwise_null_part1.jsonl", "wordwise_null_limits.jsonl", "wordwise_null_fitted.jsonl", "wordwise_null_spread.jsonl"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree slovo_1124), 24 Nov 2026 07:34 CET"
+verdict = "no: the manuscript members `none` are not above the null `chain` where planted Latin is; the bare E 0.60 is a trap, every text with the same pairs of symbols gives it"
+result = "manuscript (the two highest members and one from the median): E 0.600 / 0.608 / 0.593 against the median of the null `chain` 0.587 / 0.607 / 0.596, z +0.5 / 0.0 / −0.1; C z +0.3 / +0.3 / +0.8; above 15 / 11 / 9 of 20 draws. Planted Latin of the same member: E 0.826 against 0.588 (highest draw 0.622), z +6.2, above 20 of 20. Letters in forms of 4 or more letters: manuscript 0.34 to 0.38, its null `chain` 0.36 to 0.39, planted Latin 0.70. The bare E of the same stored lines moves by the solver seed alone by up to 0.11 (values 0.52 to 0.65); the margin of the highest members from the median is 0.06"
+facts = ["I397", "I386"]
+files = ["wordwise_null_plan.txt", "wordwise_null_run.txt", "wordwise_null_part0.jsonl", "wordwise_null_part1.jsonl", "wordwise_null_limits.jsonl", "wordwise_null_fitted.jsonl", "wordwise_null_spread.jsonl"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree slovo_1124), 24 Nov 2026 07:34 CET"
 ```
 
 **Question.** RemoteFox on 20 Nov 2026: "how the fuck do you tell that you found something or not?"; on 13 Nov: "I want to have confirmed that we will be able to find it when we find it". The battery with the null `words` (words of a line in a different order) does not recognise even a perfectly read Latin when the cipher keeps the plaintext word as a cipher word (`data/results/2026-11-24_battery_limits/`). Members without a turn are exactly such a cipher and in both families they hold the highest bare E of the manuscript (0.59 to 0.62; planted Latin that comes back, 0.74). The question is one: is it a reading, or a trap.

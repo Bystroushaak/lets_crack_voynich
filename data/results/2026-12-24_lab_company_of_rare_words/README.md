@@ -1,22 +1,22 @@
 # Company of rare words (task 10): the first measure that depends on the input; Currier B stands at zero on it
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_company_of_rare_words"
-rodina = "astrolab_lab"
-co = "A count of pairs of rare words that meet again in paragraphs on different bifolios, calibrated on Latin through a code book (content let through) and on M66 (mechanism without input), then measured on Currier B as whole words, bodies, cores with the kind of bench, and cores alone."
-otazka = "Is there a count that a mechanism without input cannot give and that a text with content gives through every machine that keeps the identity of a word at least in part?"
-mira = "Sum of s(s-1)/2 over pairs of paragraphs on different bifolios (and in different quires), s = number of shared rare words (outside the 30 most frequent, in two paragraphs at least), bodies of paragraphs without the first line; z against the null."
-nula = "The same graph rewired inside every page, every word keeping its number of paragraphs on the page and every paragraph its number of rare words; 60 rewirings."
-kontrola = "Passed: Latin through the code book z +11.1 / +10.3 (three code words per word +8.1 / +8.0), M66 without input at zero on the body (0.0 / +0.1) and the core (+1.0 / +1.1), but +3.0 on core with kind of bench and +1.5 / +1.3 on whole words; planted topics of strength 0.30 seen everywhere, of 0.10 not in the core (+0.9)."
-skript = "data/results/2026-12-24_lab_company_of_rare_words/machine.py"
-verdikt = "no"
-vysledek = "Currier B has no company of rare cores: z +0.3 / +0.1 (ZL / IT, 520 and 530 rare cores) with cores of merged benches, against +2.1 / +2.3 on whole words and +3.3 / +2.5 on bodies."
-fakta = ["I683"]
-skripty = ["data/results/2026-12-24_lab_company_of_rare_words/machine.py"]
-soubory = ["data/results/2026-12-24_lab_company_of_rare_words/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_company_of_rare_words"
+family = "astrolab_lab"
+what = "A count of pairs of rare words that meet again in paragraphs on different bifolios, calibrated on Latin through a code book (content let through) and on M66 (mechanism without input), then measured on Currier B as whole words, bodies, cores with the kind of bench, and cores alone."
+question = "Is there a count that a mechanism without input cannot give and that a text with content gives through every machine that keeps the identity of a word at least in part?"
+measure = "Sum of s(s-1)/2 over pairs of paragraphs on different bifolios (and in different quires), s = number of shared rare words (outside the 30 most frequent, in two paragraphs at least), bodies of paragraphs without the first line; z against the null."
+null = "The same graph rewired inside every page, every word keeping its number of paragraphs on the page and every paragraph its number of rare words; 60 rewirings."
+control = "Passed: Latin through the code book z +11.1 / +10.3 (three code words per word +8.1 / +8.0), M66 without input at zero on the body (0.0 / +0.1) and the core (+1.0 / +1.1), but +3.0 on core with kind of bench and +1.5 / +1.3 on whole words; planted topics of strength 0.30 seen everywhere, of 0.10 not in the core (+0.9)."
+script = "data/results/2026-12-24_lab_company_of_rare_words/machine.py"
+verdict = "no"
+result = "Currier B has no company of rare cores: z +0.3 / +0.1 (ZL / IT, 520 and 530 rare cores) with cores of merged benches, against +2.1 / +2.3 on whole words and +3.3 / +2.5 on bodies."
+facts = ["I683"]
+scripts = ["data/results/2026-12-24_lab_company_of_rare_words/machine.py"]
+files = ["data/results/2026-12-24_lab_company_of_rare_words/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_company_of_rare_words), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

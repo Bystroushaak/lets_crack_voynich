@@ -1,23 +1,23 @@
 # Changing qok to qot with the same input spokes
 
 ```toml
-jmeno = "qoty"
-datum = 2026-12-14
-rodina = "astra"
-co = "Relative readings of qoty and an inner ring choice that changes k into t"
-otazka = "Can identical input spokes produce different signs while restoring both pointers and the last ring?"
-mira = "Common movement plans, alternative paths and independently switchable sites on continuous fragments."
-nula = "Repaired input rotations, shuffled right contexts, substitutions, literal n runs and tied starting pointers."
-kontrola = "Absolute slot enumeration, independent forward traversal and replay of all sixteen output variants at two loci."
-skript = "data/results/2026-12-14_qoty/qoty_batch.py"
-skripty = ["data/results/2026-12-14_qoty/qoty_batch.cpp", "data/results/2026-12-14_qoty/qoty_batch.py", "data/results/2026-12-14_qoty/qoty_controls.py", "data/results/2026-12-14_qoty/qoty_core.py", "data/results/2026-12-14_qoty/qoty_five.py", "data/results/2026-12-14_qoty/qoty_offsets.cpp", "data/results/2026-12-14_qoty/qoty_spans.py", "data/results/2026-12-14_qoty/qoty_swap.py", "data/results/2026-12-14_qoty/qoty_switch.py"]
+name = "qoty"
+date = 2026-12-14
+family = "astra"
+what = "Relative readings of qoty and an inner ring choice that changes k into t"
+question = "Can identical input spokes produce different signs while restoring both pointers and the last ring?"
+measure = "Common movement plans, alternative paths and independently switchable sites on continuous fragments."
+null = "Repaired input rotations, shuffled right contexts, substitutions, literal n runs and tied starting pointers."
+control = "Absolute slot enumeration, independent forward traversal and replay of all sixteen output variants at two loci."
+script = "data/results/2026-12-14_qoty/qoty_batch.py"
+scripts = ["data/results/2026-12-14_qoty/qoty_batch.cpp", "data/results/2026-12-14_qoty/qoty_batch.py", "data/results/2026-12-14_qoty/qoty_controls.py", "data/results/2026-12-14_qoty/qoty_core.py", "data/results/2026-12-14_qoty/qoty_five.py", "data/results/2026-12-14_qoty/qoty_offsets.cpp", "data/results/2026-12-14_qoty/qoty_spans.py", "data/results/2026-12-14_qoty/qoty_swap.py", "data/results/2026-12-14_qoty/qoty_switch.py"]
 commit = "a4bc97e4"
-verdikt = "partly"
-vysledek = "At (13,32), changing the selected ring on a repeated spoke can change the next sign between k and t with no residual state difference. Four such choices coexist on f104v.4 even with literal n runs."
-fakta = ["I476", "I477", "I478"]
-soubory = ["qoty_batch_run.txt", "qoty_controls_run.txt", "qoty_five_run.txt", "qoty_offsets_run.txt", "qoty_spans_run.txt", "qoty_swap_run.txt", "qoty_switch_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "At (13,32), changing the selected ring on a repeated spoke can change the next sign between k and t with no residual state difference. Four such choices coexist on f104v.4 even with literal n runs."
+facts = ["I476", "I477", "I478"]
+files = ["qoty_batch_run.txt", "qoty_controls_run.txt", "qoty_five_run.txt", "qoty_offsets_run.txt", "qoty_spans_run.txt", "qoty_swap_run.txt", "qoty_switch_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In this model, the input spokes alone can leave a choice of `k` or `t` after `qo`. The choice is made one move earlier, while writing `o`. Both inner pointers and the last ring agree again immediately after the changed sign. On f104v.4 four such choices coexist on one exact path. The [replay log](qoty_batch_run.txt) gives the full sequence of spokes and all sixteen alternative outputs.

@@ -1,25 +1,25 @@
 # 2026-10-05 line_boxes
 
 ```toml
-jmeno = "line_boxes"
-datum = 2026-10-05
+name = "line_boxes"
+date = 2026-10-05
 datum_zdroj = "git: commit 31bc533d, which added the oldest file"
-rodina = ""
-co = "Where on the scan does every line of the transliteration stand?"
-otazka = "Where on the scan does every line of the transliteration stand? (RemoteFox, 5 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/line_boxes.py"
-skripty = ["scripts/archive/line_boxes.py"]
+family = ""
+what = "Where on the scan does every line of the transliteration stand?"
+question = "Where on the scan does every line of the transliteration stand? (RemoteFox, 5 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/line_boxes.py"
+scripts = ["scripts/archive/line_boxes.py"]
 commit = "31bc533d"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["line_boxes_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["line_boxes_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Where on the scan does every line of the transliteration stand?

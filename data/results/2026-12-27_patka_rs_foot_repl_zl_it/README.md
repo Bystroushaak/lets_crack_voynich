@@ -1,21 +1,21 @@
 # Does the r/s-foot effect after `o` hold under ZL, IT, REVA multi-reading rules and rs_hook?
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_foot_repl_zl_it"
-rodina = ""
-co = "Independent entropy-based replication (seed 20261229, 2000 permutations) of the patka_r_s 5-channel test across REVA, ZL, IT, three REVA multi-reading rules and rs_hook."
-otazka = "Does the replicated patka_r_s r/s-foot pattern after o (page/hand association; total S 0.2057 bits in REVA) hold under ZL, IT, REVA alternative-reading rules and the rs_hook alphabet?"
-mira = "Per-channel empirical mutual information I(foot; hand/page/before/after/next_start) in bits, total S, z vs foot-label permutation null, permutation p and G-test p; hand splits on the four non-hand channels."
-nula = "2000 permutations of the foot labels among eligible occurrences of each dataset, margins held (shared permutation matrix for all channels), seed 20261229."
-kontrola = "On ZL before the manuscript score: five planted-foot controls (z>=3 and planted MI>=0.5*max) pass (S z +59.5 to +131.1), power plant_after eps=0.40 z +3.05, three random-foot negatives pass. On IT: five planted controls pass (S z +42.0 to +135.1) and three negatives pass, but the pre-registered power check eps=0.40 fails (S z +0.55), so the IT gate FAILS and the IT score is formally void. On REVA: N and marginals match, MI matches recorded values within 0.0001 bits, z +20.55."
-skript = "data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it.py"
-verdikt = "partly"
-vysledek = "ZL passes its gate and reproduces the REVA channel pattern (S 0.2067 bits, z +20.66, p=0.0005); IT shows the same pattern numerically (S 0.2059 bits, z +22.06, page z +15.19, hand z +19.37, before z +17.42, next_start z +6.78, after z +1.25 n.s.) but its pre-registered power gate failed so its score is void; all three REVA multi-reading rules reproduce the effect (z +20.3 to +20.8); rs_hook leaves 0 of 2701 occurrences unambiguous (undecided). The script's strict overall verdict is 'no' because the IT gate failed; substantively the effect is stable in ZL and IT data and conditional on r/s being distinct."
-fakta = []
-skripty = ["data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it.py"]
-soubory = ["data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it_run.txt", "data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_foot_repl_zl_it"
+family = ""
+what = "Independent entropy-based replication (seed 20261229, 2000 permutations) of the patka_r_s 5-channel test across REVA, ZL, IT, three REVA multi-reading rules and rs_hook."
+question = "Does the replicated patka_r_s r/s-foot pattern after o (page/hand association; total S 0.2057 bits in REVA) hold under ZL, IT, REVA alternative-reading rules and the rs_hook alphabet?"
+measure = "Per-channel empirical mutual information I(foot; hand/page/before/after/next_start) in bits, total S, z vs foot-label permutation null, permutation p and G-test p; hand splits on the four non-hand channels."
+null = "2000 permutations of the foot labels among eligible occurrences of each dataset, margins held (shared permutation matrix for all channels), seed 20261229."
+control = "On ZL before the manuscript score: five planted-foot controls (z>=3 and planted MI>=0.5*max) pass (S z +59.5 to +131.1), power plant_after eps=0.40 z +3.05, three random-foot negatives pass. On IT: five planted controls pass (S z +42.0 to +135.1) and three negatives pass, but the pre-registered power check eps=0.40 fails (S z +0.55), so the IT gate FAILS and the IT score is formally void. On REVA: N and marginals match, MI matches recorded values within 0.0001 bits, z +20.55."
+script = "data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it.py"
+verdict = "partly"
+result = "ZL passes its gate and reproduces the REVA channel pattern (S 0.2067 bits, z +20.66, p=0.0005); IT shows the same pattern numerically (S 0.2059 bits, z +22.06, page z +15.19, hand z +19.37, before z +17.42, next_start z +6.78, after z +1.25 n.s.) but its pre-registered power gate failed so its score is void; all three REVA multi-reading rules reproduce the effect (z +20.3 to +20.8); rs_hook leaves 0 of 2701 occurrences unambiguous (undecided). The script's strict overall verdict is 'no' because the IT gate failed; substantively the effect is stable in ZL and IT data and conditional on r/s being distinct."
+facts = []
+scripts = ["data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it.py"]
+files = ["data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it_run.txt", "data/results/2026-12-27_patka_rs_foot_repl_zl_it/patka_rs_foot_repl_zl_it_results.json"]
+data_in_git = true
 ```
 
 ## What was run

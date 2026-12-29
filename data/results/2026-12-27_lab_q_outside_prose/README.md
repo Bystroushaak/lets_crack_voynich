@@ -1,22 +1,22 @@
 # q_outside_prose: check of "a unit outside a prose paragraph has no `q`"
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_q_outside_prose"
-rodina = "astrolab_lab"
-co = "Check of q_counts_neighbours with another null and on units the first run did not see: circles of text and freely standing blocks, with an exact test on the same page."
-otazka = "Do labels, circles and standalone lines lack q against the same words in prose, and is it the unit rather than the page or the margin?"
-mira = "Share of q among words in o / qo, observed against the base; on single pages a hypergeometric test of the unit against the blocks of the same page; the seam inside circles in bits against a shuffle in the line."
-nula = "Both: the same word after the same end of the word before times the page level, only from words inside prose (third and later lines, not the first two words of a stretch, not last in a line, at least 7 words to the end of the paragraph)."
-kontrola = "Text without special places is flagged by the base 0 to 1 of 20 times (circles in ZL 4 of 20, so judged by count: as few q as the manuscript 0 of 20); the page and same-word nulls failed their own control and are not used; a text where labels, circles and lines keep a third of q is seen 18 to 20 of 20, same-page test 10 to 20 of 20, empty 0 to 2 of 20."
-skript = "data/results/2026-12-27_lab_q_outside_prose/machine.py"
-verdikt = "partly"
-vysledek = "Circles of text in B have q on 17 of 305 words in o / qo against 83.9 expected (IT 11 of 90 against 24.8), labels 3 of 79 against 37.3, while freely standing blocks behave like prose (62 of 166 against 64.0); standalone lines are weakened (4 of 34 against 9.5 after the edge losses)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_q_outside_prose/machine.py"]
-soubory = ["data/results/2026-12-27_lab_q_outside_prose/run.txt"]
-data_v_gitu = true
-vyplneno = "27 Dec 2026"
+date = "2026-12-27"
+name = "lab_q_outside_prose"
+family = "astrolab_lab"
+what = "Check of q_counts_neighbours with another null and on units the first run did not see: circles of text and freely standing blocks, with an exact test on the same page."
+question = "Do labels, circles and standalone lines lack q against the same words in prose, and is it the unit rather than the page or the margin?"
+measure = "Share of q among words in o / qo, observed against the base; on single pages a hypergeometric test of the unit against the blocks of the same page; the seam inside circles in bits against a shuffle in the line."
+null = "Both: the same word after the same end of the word before times the page level, only from words inside prose (third and later lines, not the first two words of a stretch, not last in a line, at least 7 words to the end of the paragraph)."
+control = "Text without special places is flagged by the base 0 to 1 of 20 times (circles in ZL 4 of 20, so judged by count: as few q as the manuscript 0 of 20); the page and same-word nulls failed their own control and are not used; a text where labels, circles and lines keep a third of q is seen 18 to 20 of 20, same-page test 10 to 20 of 20, empty 0 to 2 of 20."
+script = "data/results/2026-12-27_lab_q_outside_prose/machine.py"
+verdict = "partly"
+result = "Circles of text in B have q on 17 of 305 words in o / qo against 83.9 expected (IT 11 of 90 against 24.8), labels 3 of 79 against 37.3, while freely standing blocks behave like prose (62 of 166 against 64.0); standalone lines are weakened (4 of 34 against 9.5 after the edge losses)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_q_outside_prose/machine.py"]
+files = ["data/results/2026-12-27_lab_q_outside_prose/run.txt"]
+data_in_git = true
+filled = "27 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-27_q_outside_prose), author fable_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It loads code of `2026-12-27_lab_q_counts_neighbours`.

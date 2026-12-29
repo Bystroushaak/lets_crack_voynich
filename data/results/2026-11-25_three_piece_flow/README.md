@@ -1,21 +1,21 @@
 # 2026-11-25 three_piece_flow
 
 ```toml
-jmeno = "three_piece_flow"
-datum = 2026-11-25
-co = "Flow E: a word of three pieces, all by counting: beginning of an item of ring 1 or 3 + one sign of the row itself + ending of an item of ring 4. The whole procedure (writer, reader) in three shapes by the number of letters per word (E1, E2, E3), with the finger of beginnings fixed or staying where the previous word ended"
-otazka = "Is the middle piece of the words of f66r (after cutting off the beginning of an item of rings 1 / 3 and the ending of an item of ring 4) one sign of the row that the text writes more often than on a wheel dealt as `matched`? Does flow E return its Latin, does its output look like f66r, and does it write the lines of f66r from one setting per line?"
-mira = "Killer: words of f66r taken apart by the reader's rule without a setting (longest ending of an item of ring 4, then longest beginning of an item of rings 1 / 3 in the remainder), the number of words where exactly one sign of `o l d r k t s y e f p` remains. Next to it: words of a line written from one setting (ring of beginnings and two fingers, both pieces within 17 signs of the finger, letters free); back = share of groups of Latin letters that the reader's rule returns; features of the enciphered Latin in the shape of f66r."
-nula = "Killer: wheel dealt as `matched` ACROSS rings 1, 3, 4 (`box.wheel.dealt_items`, pooled), 100 draws. Dealing within a ring leaves each item its ring, so all beginnings and endings, and the analysis cannot be changed by it. Lines: 20 wheels dealt within the ring and 20 across."
-kontrola = "`box.control`, registration before measuring (sha256 of the rule in the output), refuting condition written verbatim. Planted text in the shape of f66r: share 0.5 of the words written by flow E3 from a setting drawn per line, the rest words of f66r dealt across the page. PASSED: the planted text above the dealt wheels in 6 of 6 (147 words against 117 ± 10, p 0.010 to 0.030), text written on a dealt wheel in 0 of 3. A probe before the live run only on planted texts; the first probe, which would also have printed the manuscript, was stopped and its output not read."
-skript = "workbench/b0/2026-11-25_flow/flow_three.py; builds on flow_count.py (bands, windows) and flow_common.py (wheel as a value, dealing)"
+name = "three_piece_flow"
+date = 2026-11-25
+what = "Flow E: a word of three pieces, all by counting: beginning of an item of ring 1 or 3 + one sign of the row itself + ending of an item of ring 4. The whole procedure (writer, reader) in three shapes by the number of letters per word (E1, E2, E3), with the finger of beginnings fixed or staying where the previous word ended"
+question = "Is the middle piece of the words of f66r (after cutting off the beginning of an item of rings 1 / 3 and the ending of an item of ring 4) one sign of the row that the text writes more often than on a wheel dealt as `matched`? Does flow E return its Latin, does its output look like f66r, and does it write the lines of f66r from one setting per line?"
+measure = "Killer: words of f66r taken apart by the reader's rule without a setting (longest ending of an item of ring 4, then longest beginning of an item of rings 1 / 3 in the remainder), the number of words where exactly one sign of `o l d r k t s y e f p` remains. Next to it: words of a line written from one setting (ring of beginnings and two fingers, both pieces within 17 signs of the finger, letters free); back = share of groups of Latin letters that the reader's rule returns; features of the enciphered Latin in the shape of f66r."
+null = "Killer: wheel dealt as `matched` ACROSS rings 1, 3, 4 (`box.wheel.dealt_items`, pooled), 100 draws. Dealing within a ring leaves each item its ring, so all beginnings and endings, and the analysis cannot be changed by it. Lines: 20 wheels dealt within the ring and 20 across."
+control = "`box.control`, registration before measuring (sha256 of the rule in the output), refuting condition written verbatim. Planted text in the shape of f66r: share 0.5 of the words written by flow E3 from a setting drawn per line, the rest words of f66r dealt across the page. PASSED: the planted text above the dealt wheels in 6 of 6 (147 words against 117 ± 10, p 0.010 to 0.030), text written on a dealt wheel in 0 of 3. A probe before the live run only on planted texts; the first probe, which would also have printed the manuscript, was stopped and its output not read."
+script = "workbench/b0/2026-11-25_flow/flow_three.py; builds on flow_count.py (bands, windows) and flow_common.py (wheel as a value, dealing)"
 commit = "see git log"
-verdikt = "No (check passed, power 1.00): the middle piece is not a sign of the row more often than on a dealt wheel. Flow E moreover does not look like the book and as many words of f66r as it writes are also written by a dealt wheel."
-vysledek = "One written sign of the row in the middle: f66r 55 words of 289, wheel dealt across rings 58.3 ± 10.1 (p 0.69). Two pieces without a middle 107 (dealt 83.8 ± 18.0), run of one sign 4, other middle 115, without beginning 3, without ending 5. Lines of f66r from one setting: 93 / 80 / 57 of 289 (line / block / page), dealt within the ring 96.3 (p 0.76), across 86.3 (p 0.29). back: E3 median 0.737, max 0.966; E2 and E1 max 1.000. Enciphered Latin: book words 0.04 to 0.20, a sign that the text does not write in 0.39 to 0.48 of the words, length 7.7 to 8.3 against 5.39."
-fakta = ["I403"]
-soubory = ["three_run.txt"]
-data_v_gitu = true
-vyplneno = "builder (worktree flow_1125), 25 Nov 2026"
+verdict = "No (check passed, power 1.00): the middle piece is not a sign of the row more often than on a dealt wheel. Flow E moreover does not look like the book and as many words of f66r as it writes are also written by a dealt wheel."
+result = "One written sign of the row in the middle: f66r 55 words of 289, wheel dealt across rings 58.3 ± 10.1 (p 0.69). Two pieces without a middle 107 (dealt 83.8 ± 18.0), run of one sign 4, other middle 115, without beginning 3, without ending 5. Lines of f66r from one setting: 93 / 80 / 57 of 289 (line / block / page), dealt within the ring 96.3 (p 0.76), across 86.3 (p 0.29). back: E3 median 0.737, max 0.966; E2 and E1 max 1.000. Enciphered Latin: book words 0.04 to 0.20, a sign that the text does not write in 0.39 to 0.48 of the words, length 7.7 to 8.3 against 5.39."
+facts = ["I403"]
+files = ["three_run.txt"]
+data_in_git = true
+filled = "builder (worktree flow_1125), 25 Nov 2026"
 ```
 
 **Where this comes from.** Flow E is a hypothesis of the agents from the break of flows A to D ([thread_beak_flow](../2026-11-25_thread_beak_flow/README.md)), not his words. It relies on two sentences of his from 25 Nov 2026 (chat of the wheel agent): "maybe you have some specific output words, so from qokar you copy qo or qok sometimes more times, because you don't jump randomly along circle 1" and on the assumption that a word carries two to four letters (according to the brief of the wheel agent; I did not see the literal wording).

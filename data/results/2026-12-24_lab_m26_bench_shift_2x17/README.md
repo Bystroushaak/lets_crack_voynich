@@ -1,22 +1,22 @@
 # M26 (Task 02): Benches (`sh` / `ch` / `cXh`) as a 1-word Shift to the 2nd disc (`2×17`)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m26_bench_shift_2x17"
-rodina = "astrolab_lab"
-co = "A reversible 2x17 wheel (M26TwoDiscShiftWheel): disc A normal, disc B for 1 word after a word with sh, then an automatic return to disc A; 100 % round-trip."
-otazka = "Does sh switch the whole word, or the ME tail, to a second disjoint 17-slot disc in Currier B?"
-mira = "shift2x17 share against end2x17 and the same-size 1-disc s34, cross-entropy gain over E_t in mbit/w, and next-word features matched on (folio, E_t, P_{t+1}), 500 repeats."
-nula = "Matching on (folio, E_t, P_{t+1}) with 500 repeats; calibration ODD -> EVEN on Zipf cleartext with PLANT_NO_SHIFT."
-kontrola = "Calibration ODD -> EVEN: PLANT_2DISC_1WORD passed in full (overlap 0/17, shift2x17 100 % vs s17 79 %, gain over E_t +385.7 mbit/w ZL / +439.1 mbit/w IT), PLANT_NO_SHIFT -3.7 / -4.2 mbit/w."
-skript = "data/results/2026-12-24_lab_m26_bench_shift_2x17/machine.py"
-verdikt = "no"
-vysledek = "WHOLE_WORD 2x17: overlap 8-9/17, shift2x17 22.20 % ZL / 22.32 % IT, losing to end2x17 (24.9 %) and to s34 (31.6-32.0 %, -9.5 pp), CE gain over E_t -5.1 / -4.2 mbit/w; ME TAIL 2x17 -11.1 / -10.2 mbit/w."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m26_bench_shift_2x17/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m26_bench_shift_2x17/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m26_bench_shift_2x17"
+family = "astrolab_lab"
+what = "A reversible 2x17 wheel (M26TwoDiscShiftWheel): disc A normal, disc B for 1 word after a word with sh, then an automatic return to disc A; 100 % round-trip."
+question = "Does sh switch the whole word, or the ME tail, to a second disjoint 17-slot disc in Currier B?"
+measure = "shift2x17 share against end2x17 and the same-size 1-disc s34, cross-entropy gain over E_t in mbit/w, and next-word features matched on (folio, E_t, P_{t+1}), 500 repeats."
+null = "Matching on (folio, E_t, P_{t+1}) with 500 repeats; calibration ODD -> EVEN on Zipf cleartext with PLANT_NO_SHIFT."
+control = "Calibration ODD -> EVEN: PLANT_2DISC_1WORD passed in full (overlap 0/17, shift2x17 100 % vs s17 79 %, gain over E_t +385.7 mbit/w ZL / +439.1 mbit/w IT), PLANT_NO_SHIFT -3.7 / -4.2 mbit/w."
+script = "data/results/2026-12-24_lab_m26_bench_shift_2x17/machine.py"
+verdict = "no"
+result = "WHOLE_WORD 2x17: overlap 8-9/17, shift2x17 22.20 % ZL / 22.32 % IT, losing to end2x17 (24.9 %) and to s34 (31.6-32.0 %, -9.5 pp), CE gain over E_t -5.1 / -4.2 mbit/w; ME TAIL 2x17 -11.1 / -10.2 mbit/w."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m26_bench_shift_2x17/machine.py"]
+files = ["data/results/2026-12-24_lab_m26_bench_shift_2x17/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m26_bench_shift_2x17, lab code M26), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

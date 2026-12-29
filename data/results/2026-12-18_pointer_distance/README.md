@@ -1,23 +1,23 @@
 # A half-turn between words (I599)
 
 ```toml
-datum = "2026-12-18"
-jmeno = "pointer_distance"
-rodina = "astra"
-co = "Test a half-turn triggered by the distance from the last input to the next one."
-otazka = "Does the shared circular ordering help select opposite pointers across a gap?"
-mira = "Net gains of adjacent unique pairs, excerpt path counts and f107r.19 suffix orders."
-nula = "9999 jointly permuted input orders with reselection and 9999 same-initial neighbour permutations."
-kontrola = "Odd to even transfer, IT, firm gaps, frozen examples, mixed gaps and all 40320 suffix orders."
-skript = "data/results/2026-12-18_pointer_distance/distance.py"
-verdikt = "open"
-vysledek = "The selected distances gain 36 and 44 even ZL pairs. Over 87% of permuted orders match or beat each gain. One fitted contact permits the eight-word ending of f107r.19 from phase 7."
-fakta = ["I599"]
+date = "2026-12-18"
+name = "pointer_distance"
+family = "astra"
+what = "Test a half-turn triggered by the distance from the last input to the next one."
+question = "Does the shared circular ordering help select opposite pointers across a gap?"
+measure = "Net gains of adjacent unique pairs, excerpt path counts and f107r.19 suffix orders."
+null = "9999 jointly permuted input orders with reselection and 9999 same-initial neighbour permutations."
+control = "Odd to even transfer, IT, firm gaps, frozen examples, mixed gaps and all 40320 suffix orders."
+script = "data/results/2026-12-18_pointer_distance/distance.py"
+verdict = "open"
+result = "The selected distances gain 36 and 44 even ZL pairs. Over 87% of permuted orders match or beat each gain. One fitted contact permits the eight-word ending of f107r.19 from phase 7."
+facts = ["I599"]
 commit = "6d7fdb72"
-skripty = ["data/results/2026-12-18_pointer_distance/arrangements.py", "data/results/2026-12-18_pointer_distance/distance.py", "data/results/2026-12-18_pointer_distance/neighbours.py", "data/results/2026-12-18_pointer_distance/passage.py", "data/results/2026-12-18_pointer_distance/suffix.py", "data/results/2026-12-18_pointer_distance/walk.py"]
-soubory = ["changes.tsv", "contact_plan.md", "contacts.tsv", "draws.tsv", "examples.tsv", "f107r.txt", "fits.tsv", "initials.tsv", "long.tsv", "neighbours.tsv", "neighbours_plan.md", "order_plan.md", "orders.tsv", "plan.md", "reproduce.sh", "selected.tsv", "spans.tsv", "suffix.tsv", "suffix_plan.md", "summary.tsv"]
-data_v_gitu = true
-vyplneno = "18 Dec 2026"
+scripts = ["data/results/2026-12-18_pointer_distance/arrangements.py", "data/results/2026-12-18_pointer_distance/distance.py", "data/results/2026-12-18_pointer_distance/neighbours.py", "data/results/2026-12-18_pointer_distance/passage.py", "data/results/2026-12-18_pointer_distance/suffix.py", "data/results/2026-12-18_pointer_distance/walk.py"]
+files = ["changes.tsv", "contact_plan.md", "contacts.tsv", "draws.tsv", "examples.tsv", "f107r.txt", "fits.tsv", "initials.tsv", "long.tsv", "neighbours.tsv", "neighbours_plan.md", "order_plan.md", "orders.tsv", "plan.md", "reproduce.sh", "selected.tsv", "spans.tsv", "suffix.tsv", "suffix_plan.md", "summary.tsv"]
+data_in_git = true
+filled = "18 Dec 2026"
 ```
 
 [Walk through the eight words](../../../remotefox/astra/working_machines.md#eight-words-at-the-end-of-f107r19) ·

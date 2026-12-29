@@ -1,25 +1,25 @@
 # 2026-10-23 seam_ring_place_remotefox
 
 ```toml
-jmeno = "seam_ring_place_remotefox"
-datum = 2026-10-23
+name = "seam_ring_place_remotefox"
+date = 2026-10-23
 datum_zdroj = "git: commit a686b759, which added the oldest file"
-rodina = "seam_ring_place"
-co = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?"
-otazka = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet? I75 and I81 again in the canon, and the key-free side of a rule of turns whose input is a ring other than the row (RemoteFox 22 Oct 2026: s and the a family are on the wheel; \"prevword does not turn after them\" is our model, input and output on the row of seventeen, not the wheel)."
-mira = "not written"
-nula = "B the items of the ring the variant moves (ring R, or the row for the row alone) dealt anew among that ring's slots, DEALS times (the units and the text kept); p = share of dealt wheels at or above the real one. For row_hook: the s placed on every other click (or pair of clicks a step apart), the rank. Units placed: of each newly placed unit (not on the row) the rank of its own click among all 17 by the likelihood when it alone moves (17 = its click fits worst); 'alone' when no other unit stands on its clicks (an empty click, e.g. 9 = @169;v or 11 = the second r, gives a unit its own row for free: rank 1 by construction; the first run of 22 Oct 2026 read s on 11, ar on 9 as 1/17 that way)."
-kontrola = "not written"
-skript = "scripts/archive/analysis/seam_ring_place.py"
-skripty = ["scripts/archive/analysis/seam_ring_place.py"]
+family = "seam_ring_place"
+what = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?"
+question = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet? I75 and I81 again in the canon, and the key-free side of a rule of turns whose input is a ring other than the row (RemoteFox 22 Oct 2026: s and the a family are on the wheel; \"prevword does not turn after them\" is our model, input and output on the row of seventeen, not the wheel)."
+measure = "not written"
+null = "B the items of the ring the variant moves (ring R, or the row for the row alone) dealt anew among that ring's slots, DEALS times (the units and the text kept); p = share of dealt wheels at or above the real one. For row_hook: the s placed on every other click (or pair of clicks a step apart), the rank. Units placed: of each newly placed unit (not on the row) the rank of its own click among all 17 by the likelihood when it alone moves (17 = its click fits worst); 'alone' when no other unit stands on its clicks (an empty click, e.g. 9 = @169;v or 11 = the second r, gives a unit its own row for free: rank 1 by construction; the first run of 22 Oct 2026 read s on 11, ar on 9 as 1/17 that way)."
+control = "not written"
+script = "scripts/archive/analysis/seam_ring_place.py"
+scripts = ["scripts/archive/analysis/seam_ring_place.py"]
 commit = "a686b759"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["seam_ring_place_remotefox_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["seam_ring_place_remotefox_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?

@@ -1,22 +1,22 @@
 # A gallows in a bench after a bench is a writing rule, not a mark
 
 ```toml
-datum = "2026-12-28"
-jmeno = "lab_bench_state"
-rodina = "astrolab_lab"
-co = "Whether a gallows is written into a bench (ckh, cth) or beside it (kch, tch) follows from one state of the hand: a bench switches it on, e, o, a hold it, everything else and the space switch it off."
-otazka = "Is the bench form of a gallows a free choice that could carry a step of the procedure, or a rule of writing?"
-mira = "Pairs gallows + bench written into each other or side by side, predicted by the state machine fitted on odd leaves, scored on even leaves; the clean pages in his reading."
-nula = "Forms dealt among the pairs (gain -1.4 +- 2.8 against 345, 0 of 100); plant: the same effects shuffled among signs with 12.7 % errors, three tables."
-kontrola = "Writer and reader both ways on 200 lines, f85r1.8 written exactly; plant 0 of 100 in each of three tables; IT the same."
-skript = "data/results/2026-12-28_lab_bench_state/machine.py"
-verdikt = "holds"
-vysledek = "Odd to even leaves 1078 of 1235 pairs right (always side by side: 733); k / t right after a bench 407 of 419 into the bench in B prose, 15 of 15 on the clean pages; three quarters of the inscribed signs (683 of 925) stand after a bench and say nothing by themselves."
-fakta = ["I690"]
-skripty = ["data/results/2026-12-28_lab_bench_state/machine.py"]
-soubory = ["data/results/2026-12-28_lab_bench_state/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-28"
+name = "lab_bench_state"
+family = "astrolab_lab"
+what = "Whether a gallows is written into a bench (ckh, cth) or beside it (kch, tch) follows from one state of the hand: a bench switches it on, e, o, a hold it, everything else and the space switch it off."
+question = "Is the bench form of a gallows a free choice that could carry a step of the procedure, or a rule of writing?"
+measure = "Pairs gallows + bench written into each other or side by side, predicted by the state machine fitted on odd leaves, scored on even leaves; the clean pages in his reading."
+null = "Forms dealt among the pairs (gain -1.4 +- 2.8 against 345, 0 of 100); plant: the same effects shuffled among signs with 12.7 % errors, three tables."
+control = "Writer and reader both ways on 200 lines, f85r1.8 written exactly; plant 0 of 100 in each of three tables; IT the same."
+script = "data/results/2026-12-28_lab_bench_state/machine.py"
+verdict = "holds"
+result = "Odd to even leaves 1078 of 1235 pairs right (always side by side: 733); k / t right after a bench 407 of 419 into the bench in B prose, 15 of 15 on the clean pages; three quarters of the inscribed signs (683 of 925) stand after a bench and say nothing by themselves."
+facts = ["I690"]
+scripts = ["data/results/2026-12-28_lab_bench_state/machine.py"]
+files = ["data/results/2026-12-28_lab_bench_state/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-28_bench_state), author fable_astrolab, 28 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `table.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

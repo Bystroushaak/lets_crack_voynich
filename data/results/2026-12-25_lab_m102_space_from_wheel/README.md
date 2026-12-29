@@ -1,22 +1,22 @@
 # M102: does the wheel force the space? After `aiin` and `-y` it is fixed, after `l`, `r`, `s` it is the width of the stroke
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m102_space_from_wheel"
-rodina = "astrolab_lab"
-co = "Machine: the finger moves along the ring only forward to the nearest next copy of a sign; when it passes zero the pen leaves a space. Inside a line it does not return, so what decides the space is where it stands. The reader does not need spaces: read(write(x)) == x on all lines of ZL and IT."
-otazka = "Does the position of the finger on the wheel force the space (olshedy against ol shedy: the same signs, once with a space)?"
-mira = "F1 of spaces; the test of state (the sign before the same pair decides the space) in mbit against a null with zero inside the pair and the leaf; collisions: line starts with the same signs and different spaces."
-nula = "Spaces of the wheel dealt (placed wheels at most 0.671); null with zero inside the pair and the leaf; shuffled rows."
-kontrola = "Plant: the same wheel rewrites the spaces and learns from zero, F1 0.998 / 0.996 against the table 0.926 / 0.929; a plant of 20 % seen in both, 10 % only in ZL."
-skript = "data/results/2026-12-25_lab_m102_space_from_wheel/machine.py"
-verdikt = "no"
-vysledek = "A free wheel of 36 places learned on ODD and judged on EVEN has F1 of spaces 0.857 / 0.873 against the table last sign x next sign 0.872 / 0.874; the literal row of f57v, one round, zero at `o`, whole B: F1 0.413 / 0.412; 66 line starts have the same signs and different spaces, so the position of the finger does not force the space."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m102_space_from_wheel/certain_collisions.py", "data/results/2026-12-25_lab_m102_space_from_wheel/checks.py", "data/results/2026-12-25_lab_m102_space_from_wheel/harness_path.py", "data/results/2026-12-25_lab_m102_space_from_wheel/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m102_space_from_wheel/certain_collisions.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/collisions.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/joints.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/row.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_it.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_literal.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_zl.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/state.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_m102_space_from_wheel"
+family = "astrolab_lab"
+what = "Machine: the finger moves along the ring only forward to the nearest next copy of a sign; when it passes zero the pen leaves a space. Inside a line it does not return, so what decides the space is where it stands. The reader does not need spaces: read(write(x)) == x on all lines of ZL and IT."
+question = "Does the position of the finger on the wheel force the space (olshedy against ol shedy: the same signs, once with a space)?"
+measure = "F1 of spaces; the test of state (the sign before the same pair decides the space) in mbit against a null with zero inside the pair and the leaf; collisions: line starts with the same signs and different spaces."
+null = "Spaces of the wheel dealt (placed wheels at most 0.671); null with zero inside the pair and the leaf; shuffled rows."
+control = "Plant: the same wheel rewrites the spaces and learns from zero, F1 0.998 / 0.996 against the table 0.926 / 0.929; a plant of 20 % seen in both, 10 % only in ZL."
+script = "data/results/2026-12-25_lab_m102_space_from_wheel/machine.py"
+verdict = "no"
+result = "A free wheel of 36 places learned on ODD and judged on EVEN has F1 of spaces 0.857 / 0.873 against the table last sign x next sign 0.872 / 0.874; the literal row of f57v, one round, zero at `o`, whole B: F1 0.413 / 0.412; 66 line starts have the same signs and different spaces, so the position of the finger does not force the space."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m102_space_from_wheel/certain_collisions.py", "data/results/2026-12-25_lab_m102_space_from_wheel/checks.py", "data/results/2026-12-25_lab_m102_space_from_wheel/harness_path.py", "data/results/2026-12-25_lab_m102_space_from_wheel/machine.py"]
+files = ["data/results/2026-12-25_lab_m102_space_from_wheel/certain_collisions.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/collisions.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/joints.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/row.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_it.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_literal.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/run_zl.txt", "data/results/2026-12-25_lab_m102_space_from_wheel/state.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/opus_astrolab/2026-12-25_m102_space_from_wheel), author opus_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

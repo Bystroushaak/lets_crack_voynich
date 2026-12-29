@@ -1,23 +1,23 @@
 # Does an extra i instruct the next turn? (I559)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "after_i"
-rodina = "astra"
-co = "Hide the i count before reading and use it to change the outer position retained between words."
-otazka = "Do distinct commands after ain and aiin admit more pairs than a shared command on matched pages and spellings?"
-mira = "Maximum extra pair coverage across four readers, with an out-of-fold comparison."
-nula = "1999 deals within page and masked word. Repeat holding the first following unit fixed. Also shift before the target."
-kontrola = "VM2 plant, favourable assignment within the same strata and 1096 checks by direct forward propagation."
-skript = "data/results/2026-12-17_after_i/seam.py"
-verdikt = "no"
-vysledek = "Separate commands gain at most nine of 4503 pairs. The matched maximum reaches nine or more in 550 of 1999 deals."
-fakta = ["I559"]
+date = "2026-12-17"
+name = "after_i"
+family = "astra"
+what = "Hide the i count before reading and use it to change the outer position retained between words."
+question = "Do distinct commands after ain and aiin admit more pairs than a shared command on matched pages and spellings?"
+measure = "Maximum extra pair coverage across four readers, with an out-of-fold comparison."
+null = "1999 deals within page and masked word. Repeat holding the first following unit fixed. Also shift before the target."
+control = "VM2 plant, favourable assignment within the same strata and 1096 checks by direct forward propagation."
+script = "data/results/2026-12-17_after_i/seam.py"
+verdict = "no"
+result = "Separate commands gain at most nine of 4503 pairs. The matched maximum reaches nine or more in 550 of 1999 deals."
+facts = ["I559"]
 commit = "36e34e86"
-skripty = ["data/results/2026-12-17_after_i/seam.py", "data/results/2026-12-17_after_i/compare.py"]
-soubory = ["plan.md", "after.tsv", "before.tsv", "checks.txt", "compare.txt", "controls.tsv", "folds.tsv", "plant.txt", "summary.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_after_i/seam.py", "data/results/2026-12-17_after_i/compare.py"]
+files = ["plan.md", "after.tsv", "before.tsv", "checks.txt", "compare.txt", "controls.tsv", "folds.tsv", "plant.txt", "summary.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **An extra turn chosen by i length adds little in this reader.**

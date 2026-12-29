@@ -1,21 +1,21 @@
 # 2026-11-19 joints
 
 ```toml
-jmeno = "joints"
-datum = 2026-11-19
-co = "Joints and prohibitions: what the text writes inside a word and no item of the wheel has (a joint), what free assembling of signs would give often and the text does not write (a prohibition); then where on the wheel the joints might lie."
-otazka = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"when you see what follows what and what never follows, maybe even at the level of a trigram or sign … are we not able to somehow reconstruct backwards the way the wheel is used?\"; to the agent's proposal: \"yeah, ok, good idea … can you do it then?\""
-mira = "Pairs of neighbouring signs inside a word (a bench, `ch`, `sh` one sign): the share of pairs that stand inside some item of rings 1 to 4; joints with counts and words; prohibitions (free assembling gives at least 25, the text at most 4 % of that). `turns`: the turn of one ring against another by 0.5° that puts the most joints on a ray (the second sign on the ray of the first, or just after its end) and violates the fewest prohibitions. `borders`: a joint as a boundary of neighbouring items along the circumference. `slots`: the share of pairs, triples, foursomes inside an item when a gallows, `ch`/`sh`, the number of `e` and the number of `i` are free places. `after`: after `l`, `r`, `y`, `d`, `o`, `n`, `s` what follows in a joint and what across a space."
-nula = "`turns`: a rotated ring with the items in a new order (40 wheels, each with its best turn); `borders`: the items of a ring in a new order (300). `table`, `slots`, `after` are a description without a null."
-kontrola = "Without a planted text: every \"ne\" is weak."
-skript = "scripts/analysis/kolo/joints.py table | turns | borders | slots | after"
+name = "joints"
+date = 2026-11-19
+what = "Joints and prohibitions: what the text writes inside a word and no item of the wheel has (a joint), what free assembling of signs would give often and the text does not write (a prohibition); then where on the wheel the joints might lie."
+question = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"when you see what follows what and what never follows, maybe even at the level of a trigram or sign … are we not able to somehow reconstruct backwards the way the wheel is used?\"; to the agent's proposal: \"yeah, ok, good idea … can you do it then?\""
+measure = "Pairs of neighbouring signs inside a word (a bench, `ch`, `sh` one sign): the share of pairs that stand inside some item of rings 1 to 4; joints with counts and words; prohibitions (free assembling gives at least 25, the text at most 4 % of that). `turns`: the turn of one ring against another by 0.5° that puts the most joints on a ray (the second sign on the ray of the first, or just after its end) and violates the fewest prohibitions. `borders`: a joint as a boundary of neighbouring items along the circumference. `slots`: the share of pairs, triples, foursomes inside an item when a gallows, `ch`/`sh`, the number of `e` and the number of `i` are free places. `after`: after `l`, `r`, `y`, `d`, `o`, `n`, `s` what follows in a joint and what across a space."
+null = "`turns`: a rotated ring with the items in a new order (40 wheels, each with its best turn); `borders`: the items of a ring in a new order (300). `table`, `slots`, `after` are a description without a null."
+control = "Without a planted text: every \"ne\" is weak."
+script = "scripts/analysis/kolo/joints.py table | turns | borders | slots | after"
 commit = "see git log"
-verdikt = "description holds: 0.84 / 0.80 / 0.88 of pairs inside a word stand inside an item of the wheel, the links are a short list, the same on four pages, in A and in B; a turn of two rings that would lay the links on a ray no (weak); a link as the boundary of neighbouring items no (weak); free places raise triples only to 0.58 to 0.66"
-vysledek = "Pairs inside an item 0.84 / 0.80 / 0.88 (four pages / A / B), triples 0.43 / 0.43 / 0.47, words as one run of one item 0.20 / 0.24 / 0.21. Turns: of 48 combinations (12 pairs of rings, two views, A and B) the best 4 of 40 wheels with items in a new order. Boundaries along the circumference: z at most +1.3. With all free places triples 0.59 / 0.58 / 0.66. After `l` in a joint almost the same as across a space (distance 0.35 / 0.36 / 0.30), after `y` inside a word a bare gallows (`k` 0.52 to 0.53), across a space `q`/`o`."
-fakta = ["I344", "I345", "I346", "I347"]
-soubory = ["table_run.txt", "turns_A_run.txt", "turns_B_run.txt", "borders_run.txt", "slots_run.txt", "after_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 20 Nov 2026)"
+verdict = "description holds: 0.84 / 0.80 / 0.88 of pairs inside a word stand inside an item of the wheel, the links are a short list, the same on four pages, in A and in B; a turn of two rings that would lay the links on a ray no (weak); a link as the boundary of neighbouring items no (weak); free places raise triples only to 0.58 to 0.66"
+result = "Pairs inside an item 0.84 / 0.80 / 0.88 (four pages / A / B), triples 0.43 / 0.43 / 0.47, words as one run of one item 0.20 / 0.24 / 0.21. Turns: of 48 combinations (12 pairs of rings, two views, A and B) the best 4 of 40 wheels with items in a new order. Boundaries along the circumference: z at most +1.3. With all free places triples 0.59 / 0.58 / 0.66. After `l` in a joint almost the same as across a space (distance 0.35 / 0.36 / 0.30), after `y` inside a word a bare gallows (`k` 0.52 to 0.53), across a space `q`/`o`."
+facts = ["I344", "I345", "I346", "I347"]
+files = ["table_run.txt", "turns_A_run.txt", "turns_B_run.txt", "borders_run.txt", "slots_run.txt", "after_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 20 Nov 2026)"
 ```
 
 ## Why

@@ -1,23 +1,23 @@
 # Does an initial sign set the starting index?
 
 ```toml
-jmeno = "entry"
-datum = 2026-12-14
-rodina = "astra"
-co = "A possible entry instruction merged with an identical first output sign"
-otazka = "Does one of three starting indices per initial sign predict the rest of the line on other folios?"
-mira = "Additional attainable prefixes over a single shared starting index."
-nula = "Shuffle labels within fold, paragraph status and matching following glyphs. Also test independent markers and unmarked writing."
-kontrola = "Latin with known relative starts, forward enumeration and direct enumeration of triples."
-skript = "data/results/2026-12-14_entry/entry_fit.py"
-skripty = ["data/results/2026-12-14_entry/entry.cpp", "data/results/2026-12-14_entry/entry_data.py", "data/results/2026-12-14_entry/entry_fit.py", "data/results/2026-12-14_entry/entry_q.py", "data/results/2026-12-14_entry/verify_entry.py"]
+name = "entry"
+date = 2026-12-14
+family = "astra"
+what = "A possible entry instruction merged with an identical first output sign"
+question = "Does one of three starting indices per initial sign predict the rest of the line on other folios?"
+measure = "Additional attainable prefixes over a single shared starting index."
+null = "Shuffle labels within fold, paragraph status and matching following glyphs. Also test independent markers and unmarked writing."
+control = "Latin with known relative starts, forward enumeration and direct enumeration of triples."
+script = "data/results/2026-12-14_entry/entry_fit.py"
+scripts = ["data/results/2026-12-14_entry/entry.cpp", "data/results/2026-12-14_entry/entry_data.py", "data/results/2026-12-14_entry/entry_fit.py", "data/results/2026-12-14_entry/entry_q.py", "data/results/2026-12-14_entry/verify_entry.py"]
 commit = "95a7d09e"
-verdikt = "no"
-vysledek = "At speed 13, q accounts for all 39 extra hits. With the fitted starts held fixed and q read only as a marker its contribution drops to minus 22."
-fakta = ["I468"]
-soubory = ["entry_data_run.txt", "entry_fit_run.txt", "entry_q_run.txt", "verify_entry_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "At speed 13, q accounts for all 39 extra hits. With the fitted starts held fixed and q read only as a marker its contribution drops to minus 22."
+facts = ["I468"]
+files = ["entry_data_run.txt", "entry_fit_run.txt", "entry_q_run.txt", "verify_entry_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** A marker table fitted on alternate folios adds 17 and 39 readable prefixes over one shared index at the two speeds. The gain comes from initial `q` and is also attainable under conditional label shuffling. A planted marker table gives much larger gains.

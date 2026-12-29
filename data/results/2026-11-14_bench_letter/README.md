@@ -1,21 +1,21 @@
 # 2026-11-14 bench_letter
 
 ```toml
-jmeno = "bench_letter"
-datum = 2026-11-14
-co = "A bench as a setting: is the gallows in a bench the letter that the reader sees, i.e. a sign of the row on which the mark of a disc is placed, and the piece right after the bench its piece? The family of two rotating discs of 13 Nov."
-otazka = "Is the piece written in a word right after a bench the one that the procedure writes with the mark of a disc exactly on the sign from the bench, and not on another sign of the row?"
-mira = "For a `dial_sweep.py` procedure and a rotating disc: the pieces that the disc copies after its letter when its mark lies on some copy of a sign of the row (the second disc anywhere). A bench is written when the rest of its word begins with such a piece of the sign from the bench (`k` place 7, `t` place 11, `f`/`p` place 9); the second form `--whole`: the rest of the word is such a piece entirely."
-nula = "The gallows of the benches read as other signs of the row: every assignment of three different signs of 17 to the triple `k`, `t`, `f`/`p` (4,080 assignments); the share of assignments that write at least as many benches. Over the procedures: the distribution of that share against the uniform one and against the same with the gallows dealt anew among the remainders of words."
-kontrola = "tests/analysis/test_bench_letter.py; planted text no"
-skript = "scripts/analysis/kolo/bench_letter.py"
+name = "bench_letter"
+date = 2026-11-14
+what = "A bench as a setting: is the gallows in a bench the letter that the reader sees, i.e. a sign of the row on which the mark of a disc is placed, and the piece right after the bench its piece? The family of two rotating discs of 13 Nov."
+question = "Is the piece written in a word right after a bench the one that the procedure writes with the mark of a disc exactly on the sign from the bench, and not on another sign of the row?"
+measure = "For a `dial_sweep.py` procedure and a rotating disc: the pieces that the disc copies after its letter when its mark lies on some copy of a sign of the row (the second disc anywhere). A bench is written when the rest of its word begins with such a piece of the sign from the bench (`k` place 7, `t` place 11, `f`/`p` place 9); the second form `--whole`: the rest of the word is such a piece entirely."
+null = "The gallows of the benches read as other signs of the row: every assignment of three different signs of 17 to the triple `k`, `t`, `f`/`p` (4,080 assignments); the share of assignments that write at least as many benches. Over the procedures: the distribution of that share against the uniform one and against the same with the gallows dealt anew among the remainders of words."
+control = "tests/analysis/test_bench_letter.py; planted text no"
+script = "scripts/analysis/kolo/bench_letter.py"
 commit = "see git log"
-verdikt = "weak no: the signs from benches are not among the best percentage of assignments for any procedure and disc; without planted text, it holds for the family of two discs from 13 Nov"
-vysledek = "2,318 pairs procedure and disc (1,159 seeds), 53 benches. The piece as the start of the rest of a word: a share ≤ 0.01 is had by no pair (uniformly there would be 23, with dealt signs 2), ≤ 0.05 by 119 (116; 85), median 0.604 (dealt 0.712), the smallest share 0.019. The piece as the whole rest of a word: ≤ 0.01 none (dealt 1), ≤ 0.05 by 27 (dealt 69), 769 pairs write no bench, the smallest share 0.022."
-fakta = ["I323"]
-soubory = ["bench_letter_run.txt", "bench_letter_whole_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 14 Nov 2026)"
+verdict = "weak no: the signs from benches are not among the best percentage of assignments for any procedure and disc; without planted text, it holds for the family of two discs from 13 Nov"
+result = "2,318 pairs procedure and disc (1,159 seeds), 53 benches. The piece as the start of the rest of a word: a share ≤ 0.01 is had by no pair (uniformly there would be 23, with dealt signs 2), ≤ 0.05 by 119 (116; 85), median 0.604 (dealt 0.712), the smallest share 0.019. The piece as the whole rest of a word: ≤ 0.01 none (dealt 1), ≤ 0.05 by 27 (dealt 69), 769 pairs write no bench, the smallest share 0.022."
+facts = ["I323"]
+files = ["bench_letter_run.txt", "bench_letter_whole_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 14 Nov 2026)"
 ```
 
 **Question.** RemoteFox 14 Nov 2026 (the wheel agent's chat): "you keep ignoring cth and other benches; they tell you something. setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account". The quarter and the disc were tried by `dial_quarters` (`data/results/2026-11-14_dial_quarters/`); this is "the setting". In the family of 13 Nov a letter sets the mark of its disc on its sign of the row and a piece is copied; the letter itself is not written. A bench shows a gallows that is a sign of the row. If it is the letter that is exceptionally visible, then the signs after the bench in the word begin with a piece that its disc copies with the mark on that sign. I251 of 1 Nov left the reading "the plaintext is in the bench" open; over today's family it has not been tried.

@@ -1,21 +1,21 @@
 # 2026-11-16 bench seam
 
 ```toml
-jmeno = "bench_seam"
-datum = 2026-11-16
-co = "Words that in the bare reading begin with a gallows (`k`, `t`, `p`, `f`) are written either bare (`ty`, `tol`) or with the gallows in a bench (`cthy`, `cthol`). It is measured whether the choice is determined by the seam: the last sign of the previous word in the line."
-otazka = "Does a bench at the start of a word depend on how the previous word ended?"
-mira = "The share of words with a bench at the start by the last sign of the previous word (`^` = the first word of a line). Within layers (the same bare word, the same page, both): the number of words with a bench after the given sign against what the layer gives when a bench ignores the seam (Mantel-Haenszel, z)."
-nula = "The share of the layer itself. Negative checks: the same by the first sign of the FOLLOWING word; the same after shuffling the words inside each page (200 times; the seam disappears, the page stays)."
-kontrola = "The negative checks above are silent. Repetition: language A, language B and four pages in RemoteFox's reading separately. Tests `tests/analysis/test_bench_seam.py`. There is no planted text: what is measured is not a procedure but a property of the ciphertext."
-skript = "scripts/analysis/kolo/bench_seam.py shares | within | sieve"
+name = "bench_seam"
+date = 2026-11-16
+what = "Words that in the bare reading begin with a gallows (`k`, `t`, `p`, `f`) are written either bare (`ty`, `tol`) or with the gallows in a bench (`cthy`, `cthol`). It is measured whether the choice is determined by the seam: the last sign of the previous word in the line."
+question = "Does a bench at the start of a word depend on how the previous word ended?"
+measure = "The share of words with a bench at the start by the last sign of the previous word (`^` = the first word of a line). Within layers (the same bare word, the same page, both): the number of words with a bench after the given sign against what the layer gives when a bench ignores the seam (Mantel-Haenszel, z)."
+null = "The share of the layer itself. Negative checks: the same by the first sign of the FOLLOWING word; the same after shuffling the words inside each page (200 times; the seam disappears, the page stays)."
+control = "The negative checks above are silent. Repetition: language A, language B and four pages in RemoteFox's reading separately. Tests `tests/analysis/test_bench_seam.py`. There is no planted text: what is measured is not a procedure but a property of the ciphertext."
+script = "scripts/analysis/kolo/bench_seam.py shares | within | sieve"
 commit = "see git log"
-verdikt = "holds: the bench at the start of a word is governed by the ending of the previous word. After `-n`, `-r`, `-s` it is almost always there, after `-y` and `-o` rarely, the first word of a line does not have it. It holds inside the same word and inside the same page, in language A and B."
-vysledek = "Language A (1,623 words beginning with a gallows, 655 with a bench): after `-n` 0.85, after `-s` 0.87, after `-r` 0.80, after `-l` 0.56, after `-y` 0.32, after `-o` 0.22, first in a line 0.02 (5 of 294). Within the same bare word: first in a line 3 against 33.8 (z −9.5), after `-n` 132 against 97.5 (z 7.9), after `-r` z 5.9, after `-y` z −6.0. Language B (1,914, 130 with a bench): after `-n` 0.45, after `-y` 0.08, first in a line 0.01; within a page after `-n` z 10.8, first in a line z −6.3."
-fakta = ["I330"]
-soubory = ["shares_run.txt", "within_run.txt", "sieve_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 16 Nov 2026)"
+verdict = "holds: the bench at the start of a word is governed by the ending of the previous word. After `-n`, `-r`, `-s` it is almost always there, after `-y` and `-o` rarely, the first word of a line does not have it. It holds inside the same word and inside the same page, in language A and B."
+result = "Language A (1,623 words beginning with a gallows, 655 with a bench): after `-n` 0.85, after `-s` 0.87, after `-r` 0.80, after `-l` 0.56, after `-y` 0.32, after `-o` 0.22, first in a line 0.02 (5 of 294). Within the same bare word: first in a line 3 against 33.8 (z −9.5), after `-n` 132 against 97.5 (z 7.9), after `-r` z 5.9, after `-y` z −6.0. Language B (1,914, 130 with a bench): after `-n` 0.45, after `-y` 0.08, first in a line 0.01; within a page after `-n` z 10.8, first in a line z −6.3."
+facts = ["I330"]
+files = ["shares_run.txt", "within_run.txt", "sieve_run.txt"]
+data_in_git = true
+filled = "by hand (the wheel agent, 16 Nov 2026)"
 ```
 
 ## Why

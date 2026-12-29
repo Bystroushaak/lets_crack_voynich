@@ -1,23 +1,23 @@
 # Which e steps survive different cuts of f57v?
 
 ```toml
-jmeno = "cutstep"
-datum = 2026-12-14
-rodina = "astra"
-co = "Check repeated e under twelve cut conventions and bound the attainable frequency of two common spellings on fixed Latin input"
-otazka = "Do all cuts force the second e to advance 11, and can this reader supply enough qokeey and qokeedy?"
-mira = "Mandatory advances, legal offsets and maximum signed surplus above a literal spelling rate."
-nula = "A counterexample in any of twelve conventions defeats the joint step claim. Compare ordered Latin with one shuffle per book and an earlier candidate alphabet."
-kontrola = "Enumerate all local paths, construct offset witnesses and compare the dynamic program with exhaustive short readings."
-skript = "data/results/2026-12-14_cutstep/cutstep.py"
-skripty = ["data/results/2026-12-14_cutstep/cutstep.py", "data/results/2026-12-14_cutstep/capacity.py", "data/results/2026-12-14_cutstep/opt.cpp", "data/results/2026-12-14_cutstep/compare.py"]
+name = "cutstep"
+date = 2026-12-14
+family = "astra"
+what = "Check repeated e under twelve cut conventions and bound the attainable frequency of two common spellings on fixed Latin input"
+question = "Do all cuts force the second e to advance 11, and can this reader supply enough qokeey and qokeedy?"
+measure = "Mandatory advances, legal offsets and maximum signed surplus above a literal spelling rate."
+null = "A counterexample in any of twelve conventions defeats the joint step claim. Compare ordered Latin with one shuffle per book and an earlier candidate alphabet."
+control = "Enumerate all local paths, construct offset witnesses and compare the dynamic program with exhaustive short readings."
+script = "data/results/2026-12-14_cutstep/cutstep.py"
+scripts = ["data/results/2026-12-14_cutstep/cutstep.py", "data/results/2026-12-14_cutstep/capacity.py", "data/results/2026-12-14_cutstep/opt.cpp", "data/results/2026-12-14_cutstep/compare.py"]
 commit = "a43b34b6"
-verdikt = "no"
-vysledek = "The joint robustness criterion fails. All twelve cuts force +11 for oee. Six can write otee in one move. The exploratory UNIT test passes five of 25 books per raw character and zero at the marker-inclusive rate per unit."
-fakta = ["I486", "I487"]
-soubory = ["cutstep_run.txt", "plain_run.txt", "runs_run.txt", "shuffle_run.txt", "units_run.txt", "second_run.txt", "ey_run.txt", "edy_run.txt", "edge_run.txt", "edge_runs_run.txt", "compare_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "The joint robustness criterion fails. All twelve cuts force +11 for oee. Six can write otee in one move. The exploratory UNIT test passes five of 25 books per raw character and zero at the marker-inclusive rate per unit."
+facts = ["I486", "I487"]
+files = ["cutstep_run.txt", "plain_run.txt", "runs_run.txt", "shuffle_run.txt", "units_run.txt", "second_run.txt", "ey_run.txt", "edy_run.txt", "edge_run.txt", "edge_runs_run.txt", "compare_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** The joint robustness test fails. The second e of `oee` forces an advance of 11 spokes in every tested convention. For `tee` the preceding sign matters. If the reader finishes a run of repeated signs, it can emit `otee` in one move. Of the 1,009 required advances in [I485](../2026-12-14_estep/README.md), at least **412** remain necessary under all twelve cuts.

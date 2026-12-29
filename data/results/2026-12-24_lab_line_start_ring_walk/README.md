@@ -1,22 +1,22 @@
 # Line start as a walk along a drawn ring of f57v: in full form it falls, a weaker test does not see
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_line_start_ring_walk"
-rodina = "astrolab_lab"
-co = "Machine RingWalk, both ways: the hand keeps its place on a drawn ring of f57v and the next line starts with the first sign of the nearest item ahead; the message is the steps, the writing the first signs of the items."
-otazka = "Is the sequence of line starts one under the other a short walk along ring 1, 3 or 4 in the drawn order of the items?"
-mira = "Mean step (in items) between the starts of lines one under the other in paragraph bodies of B, a line whose start is not on the ring breaks the run."
-nula = "The same ring with its items dealt into another order, 300 deals; it keeps the number of copies of every sign and judges only the order."
-kontrola = "A planted walk (steps with a mean of three items) is seen at strength 1.0 (z -6.0 / -6.4, reach 0/300) but not at 0.3 or 0.1 (z -0.2 / -0.5 and +1.1 / +1.2), so only a walk writing all line starts is excluded."
-skript = "data/results/2026-12-24_lab_line_start_ring_walk/machine.py"
-verdikt = "no"
-vysledek = "Ring 1 forward step 15.85 / 15.99 against dealt 14.62 ± 0.69 / 14.89 ± 0.74 (z +1.8 / +1.5); ring 3 forward z +2.4 / +2.6; ring 4 backward z -1.6 / -1.7 (6 and 7 of 300)."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_line_start_ring_walk/machine.py"]
-soubory = ["data/results/2026-12-24_lab_line_start_ring_walk/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_line_start_ring_walk"
+family = "astrolab_lab"
+what = "Machine RingWalk, both ways: the hand keeps its place on a drawn ring of f57v and the next line starts with the first sign of the nearest item ahead; the message is the steps, the writing the first signs of the items."
+question = "Is the sequence of line starts one under the other a short walk along ring 1, 3 or 4 in the drawn order of the items?"
+measure = "Mean step (in items) between the starts of lines one under the other in paragraph bodies of B, a line whose start is not on the ring breaks the run."
+null = "The same ring with its items dealt into another order, 300 deals; it keeps the number of copies of every sign and judges only the order."
+control = "A planted walk (steps with a mean of three items) is seen at strength 1.0 (z -6.0 / -6.4, reach 0/300) but not at 0.3 or 0.1 (z -0.2 / -0.5 and +1.1 / +1.2), so only a walk writing all line starts is excluded."
+script = "data/results/2026-12-24_lab_line_start_ring_walk/machine.py"
+verdict = "no"
+result = "Ring 1 forward step 15.85 / 15.99 against dealt 14.62 ± 0.69 / 14.89 ± 0.74 (z +1.8 / +1.5); ring 3 forward z +2.4 / +2.6; ring 4 backward z -1.6 / -1.7 (6 and 7 of 300)."
+facts = []
+scripts = ["data/results/2026-12-24_lab_line_start_ring_walk/machine.py"]
+files = ["data/results/2026-12-24_lab_line_start_ring_walk/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_line_start_ring_walk), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

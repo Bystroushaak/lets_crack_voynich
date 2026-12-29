@@ -1,21 +1,21 @@
 # 2026-11-14 paragraph_start
 
 ```toml
-jmeno = "paragraph_start"
-datum = 2026-11-14
-co = "The first line of a paragraph against the wheel: is it composed of whole words of the wheel and the text crumbles only afterwards (RemoteFox 14 Nov), or not? And a printout of all benches with their surroundings."
-otazka = "Are the words at the start of a paragraph composed from the wheel from fewer, larger pieces than the words further on?"
-mira = "Per word (box.wheel.envelope, output rings 1, 3, 4): the smallest number of pieces of the wheel from which it can be composed, per sign; a word of one piece; a word as a whole item; a word that carries a whole item (3+ signs) and at most two signs extra (`f` read as `p`); a word with a section of 3+ signs that has a single place on the wheel. By the line of the paragraph and by the order of the word from its start."
-nula = "As many lines of each page as it has paragraphs, drawn as first lines (2,000 draws): the difference first lines minus other lines against the draws. The words of a line stay together."
-kontrola = "tests/analysis/test_paragraph_start.py; planted text no (counts over the text against draws of its own lines)"
-skript = "scripts/analysis/kolo/paragraph_start.py"
+name = "paragraph_start"
+date = 2026-11-14
+what = "The first line of a paragraph against the wheel: is it composed of whole words of the wheel and the text crumbles only afterwards (RemoteFox 14 Nov), or not? And a printout of all benches with their surroundings."
+question = "Are the words at the start of a paragraph composed from the wheel from fewer, larger pieces than the words further on?"
+measure = "Per word (box.wheel.envelope, output rings 1, 3, 4): the smallest number of pieces of the wheel from which it can be composed, per sign; a word of one piece; a word as a whole item; a word that carries a whole item (3+ signs) and at most two signs extra (`f` read as `p`); a word with a section of 3+ signs that has a single place on the wheel. By the line of the paragraph and by the order of the word from its start."
+null = "As many lines of each page as it has paragraphs, drawn as first lines (2,000 draws): the difference first lines minus other lines against the draws. The words of a line stay together."
+control = "tests/analysis/test_paragraph_start.py; planted text no (counts over the text against draws of its own lines)"
+script = "scripts/analysis/kolo/paragraph_start.py"
 commit = "see git log"
-verdikt = "no, reversed: the first line of a paragraph is the finest relative to the wheel; whole words of the wheel do not predominate on it, not even with an inserted sign"
-vysledek = "First lines take 0.042 pieces per sign more than other lines (draws −0.003 ± 0.012, z +3.7, 0 of 2,000 draws that far), in 17 paragraphs of 20. Words of one piece 13 % against 18 to 27 % (z −2.5), whole items 6 % against 9 to 14 % (z −2.3). Item + at most two signs extra 21 % against 24 to 27 % (z −1.6, does not differ from draws). There are 53 benches; `cph`/`cfh` stand on the first line of a paragraph 9× of 15, `ckh`/`cth` 1× of 38; what follows in the word after a bench does not depend on whether `k` or `t` is in it."
-fakta = ["I321"]
-soubory = ["paragraph_start_run.txt", "paragraph_start_benches_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 14 Nov 2026)"
+verdict = "no, reversed: the first line of a paragraph is the finest relative to the wheel; whole words of the wheel do not predominate on it, not even with an inserted sign"
+result = "First lines take 0.042 pieces per sign more than other lines (draws −0.003 ± 0.012, z +3.7, 0 of 2,000 draws that far), in 17 paragraphs of 20. Words of one piece 13 % against 18 to 27 % (z −2.5), whole items 6 % against 9 to 14 % (z −2.3). Item + at most two signs extra 21 % against 24 to 27 % (z −1.6, does not differ from draws). There are 53 benches; `cph`/`cfh` stand on the first line of a paragraph 9× of 15, `ckh`/`cth` 1× of 38; what follows in the word after a bench does not depend on whether `k` or `t` is in it."
+facts = ["I321"]
+files = ["paragraph_start_run.txt", "paragraph_start_benches_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 14 Nov 2026)"
 ```
 
 **Question.** RemoteFox 14 Nov 2026 (~01:45, the wheel agent's chat): "maybe the beaks at the start point to whole words? and only after a few steps some fragmentation arises?" It fits the drawing: in the drawn position the beak of ring 4 points (305 to 309°) at the start of `daiin` of ring 3 (305.6°), at the gap before the start of ring 1 and at the first `o` of the row, so the piece cut there is a whole item. Beside it the wheel agent's sentence of the same night that the first lines of the paragraphs of f66r "go along a section of the ring" (f66r.50 along `daiin otey ofchey`): seen in three lines, here measured over all of them.

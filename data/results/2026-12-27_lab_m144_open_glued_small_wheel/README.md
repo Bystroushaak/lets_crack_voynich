@@ -1,22 +1,22 @@
 # M144: A small 4-ring wheel (82 pieces, no book) with open composition and 2-stroke gluing
 
 ```toml
-datum = "2026-12-27"
-jmeno = "lab_m144_open_glued_small_wheel"
-rodina = "astrolab_lab"
-co = "A small 4-ring wheel of 82 pieces (12 P + 51 M + 24 E = 82 items + 16 gluing particles, no book, a null 4 800-word book) with open composition P + (M, E), R3/R4 2-step memory and 2-stroke gluing of short particles."
-otazka = "Does the paradox of wheel size from M143 have a purely physical solution without a 4 800-word book?"
-mira = "The 11 walls of B (b/w, inMI, asym, Hpx%, TTR, s1, STEP4, InB%) and probes.score() BaselineRuler: EVEN with known words and OOV."
-nula = "REAL_B_ZL / IT as the reference row; variants with 0 %, 15 %, 25 % and 35 % gluing."
-kontrola = "100 % RT assert on all 6 wheels (24 s run)."
-skript = "data/results/2026-12-27_lab_m144_open_glued_small_wheel/machine.py"
-verdikt = "partly"
-vysledek = "A small wheel of 82 pieces with open coupled composition P + (M, E) and ~25 % gluing of short particles (OPEN87_2L_G25, 5.1 b/w, 100 % RT) produces TTR = 0.497 (agreement with B to 3 decimals), Hapax = 60 %, OOV = 14.8 %, b/w = 8.66, EVEN = 10.81 (known 9.23), STEP4 = 0/0 and 77 % of really attested words of B; the only remaining difference is a weaker seam E->P (48 vs 205) and SVD s1 (0.24 vs 0.49)."
-fakta = []
-skripty = ["data/results/2026-12-27_lab_m144_open_glued_small_wheel/machine.py"]
-soubory = ["data/results/2026-12-27_lab_m144_open_glued_small_wheel/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-27"
+name = "lab_m144_open_glued_small_wheel"
+family = "astrolab_lab"
+what = "A small 4-ring wheel of 82 pieces (12 P + 51 M + 24 E = 82 items + 16 gluing particles, no book, a null 4 800-word book) with open composition P + (M, E), R3/R4 2-step memory and 2-stroke gluing of short particles."
+question = "Does the paradox of wheel size from M143 have a purely physical solution without a 4 800-word book?"
+measure = "The 11 walls of B (b/w, inMI, asym, Hpx%, TTR, s1, STEP4, InB%) and probes.score() BaselineRuler: EVEN with known words and OOV."
+null = "REAL_B_ZL / IT as the reference row; variants with 0 %, 15 %, 25 % and 35 % gluing."
+control = "100 % RT assert on all 6 wheels (24 s run)."
+script = "data/results/2026-12-27_lab_m144_open_glued_small_wheel/machine.py"
+verdict = "partly"
+result = "A small wheel of 82 pieces with open coupled composition P + (M, E) and ~25 % gluing of short particles (OPEN87_2L_G25, 5.1 b/w, 100 % RT) produces TTR = 0.497 (agreement with B to 3 decimals), Hapax = 60 %, OOV = 14.8 %, b/w = 8.66, EVEN = 10.81 (known 9.23), STEP4 = 0/0 and 77 % of really attested words of B; the only remaining difference is a weaker seam E->P (48 vs 205) and SVD s1 (0.24 vs 0.49)."
+facts = []
+scripts = ["data/results/2026-12-27_lab_m144_open_glued_small_wheel/machine.py"]
+files = ["data/results/2026-12-27_lab_m144_open_glued_small_wheel/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-27_m144_open_glued_small_wheel), author neon_astrolab, 27 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-26_lab_m134_t47_stateful_codec`.

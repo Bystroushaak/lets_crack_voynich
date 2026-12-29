@@ -1,23 +1,23 @@
 # A direct key for the f57v centre was not found in 24 dictionary checks (I532)
 
 ```toml
-datum = 2026-12-15
-jmeno = "centrekey"
-rodina = "astra"
-co = "Audit I97 and I98 and repeat the direct-key question with current centre units."
-otazka = "Can one canonical unit stand for one distinct folded letter across the centre?"
-mira = "At least six of eight or seven of nine entries under one key."
-nula = "One deal of units for each subset, with lengths fixed."
-kontrola = "Ten positive sets of matching lengths per modern combination. Audit the old coverage separately."
-skript = "data/results/2026-12-15_centrekey/centre.py"
-verdikt = "undecided"
-vysledek = "Zero of 24 centre combinations passed. The same search detected 240/240 positive sets. The I98 archive contains 74 of the cited 80 ring checks. Six new gap checks also found no key."
-fakta = ["I532"]
-skripty = ["data/results/2026-12-15_centrekey/centre.py", "data/results/2026-12-15_centrekey/shuffled.py"]
+date = 2026-12-15
+name = "centrekey"
+family = "astra"
+what = "Audit I97 and I98 and repeat the direct-key question with current centre units."
+question = "Can one canonical unit stand for one distinct folded letter across the centre?"
+measure = "At least six of eight or seven of nine entries under one key."
+null = "One deal of units for each subset, with lengths fixed."
+control = "Ten positive sets of matching lengths per modern combination. Audit the old coverage separately."
+script = "data/results/2026-12-15_centrekey/centre.py"
+verdict = "undecided"
+result = "Zero of 24 centre combinations passed. The same search detected 240/240 positive sets. The I98 archive contains 74 of the cited 80 ring checks. Six new gap checks also found no key."
+facts = ["I532"]
+scripts = ["data/results/2026-12-15_centrekey/centre.py", "data/results/2026-12-15_centrekey/shuffled.py"]
 commit = "45f3a2b0"
-soubory = ["centre_run.txt", "shuffled_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["centre_run.txt", "shuffled_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **No shared one-to-one key reached the dictionary threshold in any of 24 centre tests.** Eight of the nine current entries have a Latin repetition pattern individually. The same key has to work across entries. This exploratory audit was chosen after reading the October archive. There was no preregistration. The result says little about an encrypted legend, abbreviations, proper names, unusual segmentation or a diagram drawn as a worked example.

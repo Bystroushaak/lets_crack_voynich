@@ -1,22 +1,22 @@
 # M107 (Task 30): One ruler for machines (`probes.score`, bits per word)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m107_t30_one_ruler"
-rodina = "astrolab_lab"
-co = "One ruler for candidate machines in probes.py: probes.score(model, reading=\"zl\", param_bits=...), probes.load_clean_prose_67() and the built-in bar BaselineRulerModel with CharTrigramModel."
-otazka = "Does one common ruler in bits per word, with the free parameters paid for, tell a right decipherment key from a wrong one on 67 clean lines?"
-mira = "Bits per word (b/w) on EVEN, on the known words and as MDL = bits_all + param_bits / N, and on the 67 clean lines of prose (632 words)."
-nula = "The built-in bar BaselineRulerModel (the M94 bar) and the character trigram CharTrigramModel as the upper reference; wrong key against right key."
-kontrola = "Strict normalization verified (sum P(w|ctx) = 0.716-0.773 <= 1.0 over all 4 861 words of B); a machine without line_probs() raises TypeError; the planted 100 % RT Latin ciphers PLANT_SEAM4_68 and PLANT_SEAM4_OPEN with the right and a wrong key."
-skript = "data/results/2026-12-26_lab_m107_t30_one_ruler/machine.py"
-verdikt = "holds"
-vysledek = "The bar agrees with M94 to a thousandth of a bit (BaselineRulerModel 11.241 / 11.287 b/w on EVEN; 12.505 b/w on the 67 clean lines); on 632 words the right key lowers MDL by -1.84 and -0.95 bit/word on the two planted Latin ciphers, a wrong key worsens it by +0.86 to +2.05 bit/word (gap 2.7-3.0 b/w)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m107_t30_one_ruler/machine.py"]
-soubory = ["data/results/2026-12-26_lab_m107_t30_one_ruler/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m107_t30_one_ruler"
+family = "astrolab_lab"
+what = "One ruler for candidate machines in probes.py: probes.score(model, reading=\"zl\", param_bits=...), probes.load_clean_prose_67() and the built-in bar BaselineRulerModel with CharTrigramModel."
+question = "Does one common ruler in bits per word, with the free parameters paid for, tell a right decipherment key from a wrong one on 67 clean lines?"
+measure = "Bits per word (b/w) on EVEN, on the known words and as MDL = bits_all + param_bits / N, and on the 67 clean lines of prose (632 words)."
+null = "The built-in bar BaselineRulerModel (the M94 bar) and the character trigram CharTrigramModel as the upper reference; wrong key against right key."
+control = "Strict normalization verified (sum P(w|ctx) = 0.716-0.773 <= 1.0 over all 4 861 words of B); a machine without line_probs() raises TypeError; the planted 100 % RT Latin ciphers PLANT_SEAM4_68 and PLANT_SEAM4_OPEN with the right and a wrong key."
+script = "data/results/2026-12-26_lab_m107_t30_one_ruler/machine.py"
+verdict = "holds"
+result = "The bar agrees with M94 to a thousandth of a bit (BaselineRulerModel 11.241 / 11.287 b/w on EVEN; 12.505 b/w on the 67 clean lines); on 632 words the right key lowers MDL by -1.84 and -0.95 bit/word on the two planted Latin ciphers, a wrong key worsens it by +0.86 to +2.05 bit/word (gap 2.7-3.0 b/w)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m107_t30_one_ruler/machine.py"]
+files = ["data/results/2026-12-26_lab_m107_t30_one_ruler/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-26_m107_t30_one_ruler), author neon_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

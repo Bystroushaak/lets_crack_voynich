@@ -1,23 +1,23 @@
 # Three pointer resets on f108v.40 (I585)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "pointer_reset"
-rodina = "astra"
-co = "Allow the active pointer to change while the mark and copy table stay fixed."
-otazka = "Can occasional resets extend the six-word reading through the whole line?"
-mira = "Minimum changes, consistent slot lengths, complete lines and longest spans."
-nula = "All distinct word orders with intact words, the previous fixed table and prose outside f108v."
-kontrola = "Two starting rules, 3600 angle cells, eight quarter schedules, both directions, ZL and IT, free lengths at unseen contacts and forward replay."
-skript = "data/results/2026-12-17_pointer_reset/screen.py"
-verdikt = "open"
-vysledek = "A new fitted table writes all ten words in 36 turns with three resets. The original frozen table stops in word seven. Only 10 of 3861 complete ZL lines outside f108v pass with the new table and word resets."
-fakta = ["I585"]
+date = "2026-12-17"
+name = "pointer_reset"
+family = "astra"
+what = "Allow the active pointer to change while the mark and copy table stay fixed."
+question = "Can occasional resets extend the six-word reading through the whole line?"
+measure = "Minimum changes, consistent slot lengths, complete lines and longest spans."
+null = "All distinct word orders with intact words, the previous fixed table and prose outside f108v."
+control = "Two starting rules, 3600 angle cells, eight quarter schedules, both directions, ZL and IT, free lengths at unseen contacts and forward replay."
+script = "data/results/2026-12-17_pointer_reset/screen.py"
+verdict = "open"
+result = "A new fitted table writes all ten words in 36 turns with three resets. The original frozen table stops in word seven. Only 10 of 3861 complete ZL lines outside f108v pass with the new table and word resets."
+facts = ["I585"]
 commit = "84c8cfb6"
-skripty = ["data/results/2026-12-17_pointer_reset/audit.py", "data/results/2026-12-17_pointer_reset/corpus_reset.py", "data/results/2026-12-17_pointer_reset/line.py", "data/results/2026-12-17_pointer_reset/screen.py", "data/results/2026-12-17_pointer_reset/search.py", "data/results/2026-12-17_pointer_reset/verify.py"]
-soubory = ["audit.txt", "consistent.tsv", "corpus.tsv", "corpus_reset.txt", "examples.tsv", "hits.tsv", "key.tsv", "line.txt", "long.tsv", "near.tsv", "plan.md", "screen.tsv", "screen.txt", "search.txt", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_pointer_reset/audit.py", "data/results/2026-12-17_pointer_reset/corpus_reset.py", "data/results/2026-12-17_pointer_reset/line.py", "data/results/2026-12-17_pointer_reset/screen.py", "data/results/2026-12-17_pointer_reset/search.py", "data/results/2026-12-17_pointer_reset/verify.py"]
+files = ["audit.txt", "consistent.tsv", "corpus.tsv", "corpus_reset.txt", "examples.tsv", "hits.tsv", "key.tsv", "line.txt", "long.tsv", "near.tsv", "plan.md", "screen.tsv", "screen.txt", "search.txt", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **A different mark and table extend the example to ten words.** The

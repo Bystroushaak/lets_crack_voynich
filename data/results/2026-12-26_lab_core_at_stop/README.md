@@ -1,22 +1,22 @@
 # At the right margin a third of the cores is missing and does not return; weaker before a drawing and at the paragraph end, where `q` is missing too
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_core_at_stop"
-rodina = "astrolab_lab"
-co = "I685 broken down by parts of the word: the core (first cluster of gallows and benches), the run of e, and q in front, at the places where writing stops."
-otazka = "Is the loss of words with a run of e at the stops of writing a missing core, a missing run, or a word with a part left out?"
-mira = "Share of words with a core, share with a run of e among words with a core, share with q in front among words with a core, at each place of the line."
-nula = "The same number of words dealt from inside lines, and dealt with the same lengths; plant: dealt words with a step applied to half of the words it takes."
-kontrola = "Plants calibrated for the line end (core left out: e in coreless words z +31; core and run left out: q in front z +7); before a drawing the q trace has a plant of only +2, not judgeable."
-skript = "data/results/2026-12-26_lab_core_at_stop/machine.py"
-verdikt = "partly"
-vysledek = "Before the right margin and a drawing in a line 45 % of words have no core against 23 % inside (z -22.4 / -25.0 at the line end); the coreless words there are not cored words with the core left out; the paragraph end has the core in 75 % of words against 85 / 84 % for words of the same length (z -6.7 / -5.6) and lacks q in front (7.5 / 6.2 % against 23.5)."
-fakta = ["I686"]
-skripty = ["data/results/2026-12-26_lab_core_at_stop/machine.py"]
-soubory = ["data/results/2026-12-26_lab_core_at_stop/run.txt"]
-data_v_gitu = true
-vyplneno = "26 Dec 2026"
+date = "2026-12-26"
+name = "lab_core_at_stop"
+family = "astrolab_lab"
+what = "I685 broken down by parts of the word: the core (first cluster of gallows and benches), the run of e, and q in front, at the places where writing stops."
+question = "Is the loss of words with a run of e at the stops of writing a missing core, a missing run, or a word with a part left out?"
+measure = "Share of words with a core, share with a run of e among words with a core, share with q in front among words with a core, at each place of the line."
+null = "The same number of words dealt from inside lines, and dealt with the same lengths; plant: dealt words with a step applied to half of the words it takes."
+control = "Plants calibrated for the line end (core left out: e in coreless words z +31; core and run left out: q in front z +7); before a drawing the q trace has a plant of only +2, not judgeable."
+script = "data/results/2026-12-26_lab_core_at_stop/machine.py"
+verdict = "partly"
+result = "Before the right margin and a drawing in a line 45 % of words have no core against 23 % inside (z -22.4 / -25.0 at the line end); the coreless words there are not cored words with the core left out; the paragraph end has the core in 75 % of words against 85 / 84 % for words of the same length (z -6.7 / -5.6) and lacks q in front (7.5 / 6.2 % against 23.5)."
+facts = ["I686"]
+scripts = ["data/results/2026-12-26_lab_core_at_stop/machine.py"]
+files = ["data/results/2026-12-26_lab_core_at_stop/run.txt"]
+data_in_git = true
+filled = "26 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_core_at_stop), author fable_astrolab, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech.

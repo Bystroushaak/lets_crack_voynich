@@ -1,21 +1,21 @@
 # 2026-11-24 battery_limits
 
 ```toml
-jmeno = "battery_limits"
-datum = 2026-11-24
-co = "Limit of the battery and of the reader with a state (wall P4): texts that are not Latin prose by letters, encrypted by the simplest member (plain substitution into the 17 places of the row; the PLANTED member of the round_trip family), passed through the battery as the families use it at the end, and the `letters` reader"
-otazka = "Does the battery recognise \"read\" for a correct reading of a text that is not prose by letters: Latin with unexpanded abbreviations, a recipe with numbers and apothecary marks, a text by syllables, a nomenclator, a language outside the list of 27? And does it recognise it for the prose itself?"
-mira = "untwist.judged_by_battery (decrypt.measure, null `words`, one key): read = both C and E z >= 5 (round_trip.planted_holds); on the substitution path in addition the null `dealt` (default battery) and the `letters` reader without a turn (reader_sweep: beyond, letters returned)"
-nula = "battery null by the same code: `words` (words of a line in a different order, 3 draws) and `dealt` (places of the row dealt among its words); reader: shuffled lines and a text from its own chain of signs"
-kontrola = "positive: Latin prose (held-out text of the battery) on both paths; negative: noise (places drawn uniformly, word lengths of the prose). Prose on the round_trip path read (C z 13.4, E z 82.1), noise on both paths not"
-skript = "workbench/b0/2026-11-24_meze/meze_battery_limits.py (texts, paths, battery, reader), meze_limits_table.py (table)"
+name = "battery_limits"
+date = 2026-11-24
+what = "Limit of the battery and of the reader with a state (wall P4): texts that are not Latin prose by letters, encrypted by the simplest member (plain substitution into the 17 places of the row; the PLANTED member of the round_trip family), passed through the battery as the families use it at the end, and the `letters` reader"
+question = "Does the battery recognise \"read\" for a correct reading of a text that is not prose by letters: Latin with unexpanded abbreviations, a recipe with numbers and apothecary marks, a text by syllables, a nomenclator, a language outside the list of 27? And does it recognise it for the prose itself?"
+measure = "untwist.judged_by_battery (decrypt.measure, null `words`, one key): read = both C and E z >= 5 (round_trip.planted_holds); on the substitution path in addition the null `dealt` (default battery) and the `letters` reader without a turn (reader_sweep: beyond, letters returned)"
+null = "battery null by the same code: `words` (words of a line in a different order, 3 draws) and `dealt` (places of the row dealt among its words); reader: shuffled lines and a text from its own chain of signs"
+control = "positive: Latin prose (held-out text of the battery) on both paths; negative: noise (places drawn uniformly, word lengths of the prose). Prose on the round_trip path read (C z 13.4, E z 82.1), noise on both paths not"
+script = "workbench/b0/2026-11-24_meze/meze_battery_limits.py (texts, paths, battery, reader), meze_limits_table.py (table)"
 commit = "see git log"
-verdikt = "holds as a limit: with the null of the `words` families the battery sees no stateless cipher that keeps a plaintext word as a cipher word (not even perfectly read prose); it concerns the stateless members judged by this null (untwist_sweep and untwist_tongues with `none`, the reader `letters` without a turn, autokey_orders only with the key zeroed at the start of a word), not last_orders; it sees only language that runs across word boundaries, and there it reads even Hungarian and Old Czech as \"read\"; a syllabic code it never sees"
-vysledek = "substitution path, null words: 0 of 12 read, prose C z 0.2, E z 0.2 (the solver nevertheless reads \"in hoc libro contenta cui liber dicitur\"); null dealt: read 9 of 12 including syllables by 200, Old Czech and Cuman (the solver reads nonsense); round_trip path: read prose, abbreviations, contractions, recipe, nomenclator 50 and 200, Hungarian, Old Czech; not read syllables 60 and 200, Cuman, noise; E (share of letters in Latin forms) separates Latin 0.70 to 0.88 from the rest 0.37 to 0.50; on the round_trip path, on the untwist path planted Latin is 0.56 to 0.74; reading of the manuscript in round_trip 0.29 to 0.33"
-fakta = ["I386"]
-soubory = ["battery_limits_run.txt", "limits_table_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
+verdict = "holds as a limit: with the null of the `words` families the battery sees no stateless cipher that keeps a plaintext word as a cipher word (not even perfectly read prose); it concerns the stateless members judged by this null (untwist_sweep and untwist_tongues with `none`, the reader `letters` without a turn, autokey_orders only with the key zeroed at the start of a word), not last_orders; it sees only language that runs across word boundaries, and there it reads even Hungarian and Old Czech as \"read\"; a syllabic code it never sees"
+result = "substitution path, null words: 0 of 12 read, prose C z 0.2, E z 0.2 (the solver nevertheless reads \"in hoc libro contenta cui liber dicitur\"); null dealt: read 9 of 12 including syllables by 200, Old Czech and Cuman (the solver reads nonsense); round_trip path: read prose, abbreviations, contractions, recipe, nomenclator 50 and 200, Hungarian, Old Czech; not read syllables 60 and 200, Cuman, noise; E (share of letters in Latin forms) separates Latin 0.70 to 0.88 from the rest 0.37 to 0.50; on the round_trip path, on the untwist path planted Latin is 0.56 to 0.74; reading of the manuscript in round_trip 0.29 to 0.33"
+facts = ["I386"]
+files = ["battery_limits_run.txt", "limits_table_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
 **Question.** Inventory of the load-bearing assumptions of the wheel agent (24 Nov): all the "ne with a check" since 13 Nov verify only one thing, Latin prose by letters in 17 classes. Here it is measured what they are blind to. The choices of texts are the agent's, not his.

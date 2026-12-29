@@ -1,21 +1,21 @@
 # 2026-11-04 f66r_column_agreement
 
 ```toml
-jmeno = "f66r_column_agreement"
-datum = 2026-11-04
-co = "Test A from the write-up docs/pozorovani/kolo_pouziti_2026-11-04.md: f66r read by the short-program cracker line by line (line = VM2 section, a free setting per line, a key shared by the page) and the chosen settings against the column sign at each line; round trip, a practical test with a planted column, cost, jobs over the whole wave 1."
-otazka = "Does the place that the beak of the setting chosen for a line points at agree with the f66r column sign at that line (place = sign + k mod 17 for one k) more than when the column is dealt among the lines? The language does not decide, only the column against the settings."
-mira = "shift: the number of lines where the place sign + k (mod 17) lies among the places of the settings with the chosen table (settings with the same table are not told apart by the reading), best k; next to it the pairwise measures of the wheel agent (scripts/analysis/f66r/colops.py: rel = same sign → same beak step from the previous line, o = lines at `o` with the same setting, abs = same sign → same place, rel+o). Floor: the number of programs below p and the lowest p against the same deals over all programs at once (family null), five measures, threshold 0.05 / 5."
-nula = "Column dealt among the lines, 2,000 permutations, the same for all programs: shift among the 29 lines with a row sign, the pairwise measures of all 32 signs among the 32 lines (empty lines `o` keep their place). Nothing is read again."
-kontrola = "Practical test f66rcol_practical.py: a plant written line by line (Latin, the line shape of f66r), the line setting by the beak `v` of ring 4 at the cut 12|34 to the place sign + k (the quadrant with the least loss) against the same settings drawn without the column; the true program and 8 false programs of wave 1; criteria written before the run (printout, header)."
-skript = "scripts/bruteforcers/short_programs/short_programs_f66rcol.py"
+name = "f66r_column_agreement"
+date = 2026-11-04
+what = "Test A from the write-up docs/pozorovani/kolo_pouziti_2026-11-04.md: f66r read by the short-program cracker line by line (line = VM2 section, a free setting per line, a key shared by the page) and the chosen settings against the column sign at each line; round trip, a practical test with a planted column, cost, jobs over the whole wave 1."
+question = "Does the place that the beak of the setting chosen for a line points at agree with the f66r column sign at that line (place = sign + k mod 17 for one k) more than when the column is dealt among the lines? The language does not decide, only the column against the settings."
+measure = "shift: the number of lines where the place sign + k (mod 17) lies among the places of the settings with the chosen table (settings with the same table are not told apart by the reading), best k; next to it the pairwise measures of the wheel agent (scripts/analysis/f66r/colops.py: rel = same sign → same beak step from the previous line, o = lines at `o` with the same setting, abs = same sign → same place, rel+o). Floor: the number of programs below p and the lowest p against the same deals over all programs at once (family null), five measures, threshold 0.05 / 5."
+null = "Column dealt among the lines, 2,000 permutations, the same for all programs: shift among the 29 lines with a row sign, the pairwise measures of all 32 signs among the 32 lines (empty lines `o` keep their place). Nothing is read again."
+control = "Practical test f66rcol_practical.py: a plant written line by line (Latin, the line shape of f66r), the line setting by the beak `v` of ring 4 at the cut 12|34 to the place sign + k (the quadrant with the least loss) against the same settings drawn without the column; the true program and 8 false programs of wave 1; criteria written before the run (printout, header)."
+script = "scripts/bruteforcers/short_programs/short_programs_f66rcol.py"
 commit = "117bce0f"
-verdikt = "check partly (4 of 7 plants by criteria set in advance): the column finds 5 of 5 with the correct k, an independent plant 2 of 2 nothing; the round path by lines reads only with a loss of letters up to ~0.2; the wave over f66r prepared, not assigned"
-vysledek = "Plant with a planted column: the true program returns the planted k in 5 of 5 plants, p 0.0005 four times and 0.002 for the path (family null 0.000 to 0.004); false programs at most p 0.006 on them. Plant without a column: nothing stands out (family_p 0.70 and 0.94). Round trip: readable in 5 of 7 (up to duplicates 0.92 to 0.998), with a fixed quadrant and a column not (0.34 and 0.36 at a loss of 0.24 letters). Wave 1 over f66r: 221 jobs, ~220 core-hours."
-fakta = ["I275"]
-soubory = ["practical_run.txt", "practical_run_2.txt", "practical_run_3.txt", "practical_rows.jsonl", "cost_probe/w1step_part0of120_run.txt", "cost_probe/w1cut_unit_part0of16_run.txt", "floor_probe/probe_run.txt", "floor_probe/floor_probe_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (agent blind_v2, test A f66r, 4 Nov 2026)"
+verdict = "check partly (4 of 7 plants by criteria set in advance): the column finds 5 of 5 with the correct k, an independent plant 2 of 2 nothing; the round path by lines reads only with a loss of letters up to ~0.2; the wave over f66r prepared, not assigned"
+result = "Plant with a planted column: the true program returns the planted k in 5 of 5 plants, p 0.0005 four times and 0.002 for the path (family null 0.000 to 0.004); false programs at most p 0.006 on them. Plant without a column: nothing stands out (family_p 0.70 and 0.94). Round trip: readable in 5 of 7 (up to duplicates 0.92 to 0.998), with a fixed quadrant and a column not (0.34 and 0.36 at a loss of 0.24 letters). Wave 1 over f66r: 221 jobs, ~220 core-hours."
+facts = ["I275"]
+files = ["practical_run.txt", "practical_run_2.txt", "practical_run_3.txt", "practical_rows.jsonl", "cost_probe/w1step_part0of120_run.txt", "cost_probe/w1cut_unit_part0of16_run.txt", "floor_probe/probe_run.txt", "floor_probe/floor_probe_run.txt"]
+data_in_git = true
+filled = "by hand (agent blind_v2, test A f66r, 4 Nov 2026)"
 ```
 
 **What was done.** Write-up [kolo_pouziti_2026-11-04.md](../../../docs/pozorovani/kolo_pouziti_2026-11-04.md), proposal A: at each f66r line stands a column sign (`papir_prepis.txt`, `box.sources.f66r`); if it says how the wheel was set for the line, the cracker must find it among the settings it chooses itself. RemoteFox: 172 and 195 are one sign. Text: his reading of f66r (`remotefox/cteni/f66r.txt` via `box.sources`), 32 lines, 287 words.

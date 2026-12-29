@@ -1,23 +1,23 @@
 # 2026-11-01 bench_ligature_opener
 
 ```toml
-jmeno = "bench_ligature_opener"
-datum = 2026-11-01
-rodina = ""
-co = "Bench gallows (ckh, cth, cph, cfh): is it governed by a ligature (X next to ch / ee inside a wheel item), or by an opener (c of place 16 of the row + X)? Four pages of the envelope catalogue and the book, ring 2 as output and as input only."
-otazka = "Does the bench continue into the letters that stand on the wheel around the ligature X ee / X ch (okees okeey okeeod lkeeol oteeody tchor pchchy soefchees ofchey) more than chance (ligature), or does X continue into the letter after the bench as a run of an item (opener)?"
-mira = "J2 = share of benches where the ligature with the letter before or after the bench is one run of a wheel item; J1x = share of benches where X with the letter after the bench is a run of an item and the ligature does not explain it; E2, E1x = the same minus the exact expectation with gallows dealt among benches. Wheel alphabet (sh, ch signs of the wheel), runs of 2–4 letters with a gallows."
-nula = "X: gallows dealt among benches (context held), value J, 1,000 draws. Wheel: the units of every ring dealt over the places of its items, ligatures fixed (item lengths and stock held), value E, 1,000 draws. Seen = p ≤ 0.01 against both (p from the rank). The null of the assignment (order of items in a ring) does not move J: 50 draws, 0 changes."
-kontrola = "Planted scribes on the real wheel, one word per bench (length, place of the bench, gallows from the manuscript), ~4 % local errors: ligature, opener, canon (+ bare ligature, lone X); four pages 20 texts, book 6. Ligature: four pages passed (the planted ligature seen in 38 and 39 of 40 lines, opener and canon at most 1 of 40), book failed (planted ligature against the wheel p ≈ 0.03, 0 of 6). Opener: failed everywhere (planted opener against the wheel 0 of 20 / 0 of 6)."
-skript = "scripts/analysis/kolo/bench_ligature_opener.py"
-skripty = ["scripts/analysis/kolo/bench_ligature_opener.py", "scripts/box/wheel/envelope.py"]
+name = "bench_ligature_opener"
+date = 2026-11-01
+family = ""
+what = "Bench gallows (ckh, cth, cph, cfh): is it governed by a ligature (X next to ch / ee inside a wheel item), or by an opener (c of place 16 of the row + X)? Four pages of the envelope catalogue and the book, ring 2 as output and as input only."
+question = "Does the bench continue into the letters that stand on the wheel around the ligature X ee / X ch (okees okeey okeeod lkeeol oteeody tchor pchchy soefchees ofchey) more than chance (ligature), or does X continue into the letter after the bench as a run of an item (opener)?"
+measure = "J2 = share of benches where the ligature with the letter before or after the bench is one run of a wheel item; J1x = share of benches where X with the letter after the bench is a run of an item and the ligature does not explain it; E2, E1x = the same minus the exact expectation with gallows dealt among benches. Wheel alphabet (sh, ch signs of the wheel), runs of 2–4 letters with a gallows."
+null = "X: gallows dealt among benches (context held), value J, 1,000 draws. Wheel: the units of every ring dealt over the places of its items, ligatures fixed (item lengths and stock held), value E, 1,000 draws. Seen = p ≤ 0.01 against both (p from the rank). The null of the assignment (order of items in a ring) does not move J: 50 draws, 0 changes."
+control = "Planted scribes on the real wheel, one word per bench (length, place of the bench, gallows from the manuscript), ~4 % local errors: ligature, opener, canon (+ bare ligature, lone X); four pages 20 texts, book 6. Ligature: four pages passed (the planted ligature seen in 38 and 39 of 40 lines, opener and canon at most 1 of 40), book failed (planted ligature against the wheel p ≈ 0.03, 0 of 6). Opener: failed everywhere (planted opener against the wheel 0 of 20 / 0 of 6)."
+script = "scripts/analysis/kolo/bench_ligature_opener.py"
+scripts = ["scripts/analysis/kolo/bench_ligature_opener.py", "scripts/box/wheel/envelope.py"]
 commit = "e8e4d196"
-verdikt = "no"
-vysledek = "Ligature on four pages no (53 benches; J2 0.377 against null 0.382, p 0.64 against gallows and 0.46 against the wheel; check passed, power 0.91 to 0.97, the test would see 0.38 to 0.47 of a planted effect). In the book (2,017 benches) a small excess against gallows (E2 +0.023, z 3.8, p 0.001, a tenth of the planted), against the wheel no (p 0.28), but the check against the wheel failed. The opener cannot be recognised against a dealt wheel even when planted (check failed): undecided; in the book X after the bench goes against it (E1x −0.022, p 0.999 against gallows)."
-fakta = ["I250"]
-soubory = ["bench_ligature_opener_run.txt", "bench_ligature_opener_summary.json"]
-data_v_gitu = true
-vyplneno = "by hand (agent bench, 1 Nov 2026)"
+verdict = "no"
+result = "Ligature on four pages no (53 benches; J2 0.377 against null 0.382, p 0.64 against gallows and 0.46 against the wheel; check passed, power 0.91 to 0.97, the test would see 0.38 to 0.47 of a planted effect). In the book (2,017 benches) a small excess against gallows (E2 +0.023, z 3.8, p 0.001, a tenth of the planted), against the wheel no (p 0.28), but the check against the wheel failed. The opener cannot be recognised against a dealt wheel even when planted (check failed): undecided; in the book X after the bench goes against it (E1x −0.022, p 0.999 against gallows)."
+facts = ["I250"]
+files = ["bench_ligature_opener_run.txt", "bench_ligature_opener_summary.json"]
+data_in_git = true
+filled = "by hand (agent bench, 1 Nov 2026)"
 ```
 
 **Question.** RemoteFox 1 Nov: "we have to somehow explain why on the wheel there are no signs in a bench except sh and ch"; "on the wheel a weird c/e … it really looks like the beginning of a bench"; about the two explanations "they are good explanations and it would be good to test both"; about ring 2: "I think wheel 2 is the input, but of course I am not sure about it". (1) opener: the `c` of a bench = the sign of place 16 of the row (band q1 at 34°: an open `c` with a stroke; without ring 2 place 8 of ring 4 at 8°, the same shape), X from anywhere, the closing half of the bench is not a piece of the wheel. (2) ligature: X stands on the wheel right next to `ch` / `ee` in one item and the bench is that run written over itself. On the wheel the ligature is always X first (`kee`, `tee`, `tch`, `pch`, `fch`), no gallows stands after `ch` / `ee`.

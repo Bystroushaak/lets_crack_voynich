@@ -1,22 +1,22 @@
 # hold-tail-step-front: holding the ending across the space disappears after separating the cores
 
 ```toml
-datum = "2026-12-28"
-jmeno = "lab_hold_tail_step_front"
-rodina = "astrolab_lab"
-co = "A check of the cell hold-tail-step-front (the inner disc holds the ending across the space while the outer disc steps the front), with the two-disc card hold-tail-2disc in wheel_vm.py."
-otazka = "Does the hand between words hold a common inner ending while the front is exchanged, or is it only a local agreement of words and a mixing of different cores?"
-mira = "Share of pairs of neighbouring words with the same ending a[-3:] and a different bare core, per sub-operation (ALL_DIFF_BARE, KT_SWAP, CHSH_SWAP, BENCH_GALLOWS), against the null, p out of 100 (50 for the plant)."
-nula = "N3_folio (folio, bare_core(a), a[-3:]) (mobility 73.6 % ZL / 73.4 % IT) and N3_para; the weaker N2 (folio, para, class(a), a[-3:]) (alternation bench / gallows I444)."
-kontrola = "Round-trip read(write(x)) == x passes (139/200 unique), replays tchedy kchedy, kedy tedy, shedy qokedy; calibrated plant (20 % KT_SWAP + 15 % BENCH_GALLOWS with a held ending) passes at p = 0/50 even against the strictest folio null N3_folio (movable = 100 %): ALL_DIFF_BARE 42.15 % vs 35.65 % (+6.51 pb), KT_SWAP 38.68 % vs 33.11 %, BENCH_GALLOWS 57.29 % vs 47.02 % (and on the paragraph null N3_para 0/50)."
-skript = "data/results/2026-12-28_lab_hold_tail_step_front/machine.py"
-verdikt = "no"
-vysledek = "In real Currier B (paragraph bodies, without AA and without the q-switch ok <-> qok) the excess disappears in all sub-operations at once in ZL and IT once N3_folio keeps every bare_core(a) separate: ALL_DIFF_BARE ZL 312/4330 (7.21 % vs 7.06 %, p=17/100), IT 310/4359 (7.11 % vs 6.97 %, p=18/100); KT_SWAP ZL 17.65 % vs 18.17 % (p=77/100), IT 17.12 % vs 17.18 % (p=67/100); N3_para ZL p=22/100, IT p=21/100; the cell is excluded."
-fakta = []
-skripty = ["data/results/2026-12-28_lab_hold_tail_step_front/machine.py"]
-soubory = ["data/results/2026-12-28_lab_hold_tail_step_front/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-28"
+name = "lab_hold_tail_step_front"
+family = "astrolab_lab"
+what = "A check of the cell hold-tail-step-front (the inner disc holds the ending across the space while the outer disc steps the front), with the two-disc card hold-tail-2disc in wheel_vm.py."
+question = "Does the hand between words hold a common inner ending while the front is exchanged, or is it only a local agreement of words and a mixing of different cores?"
+measure = "Share of pairs of neighbouring words with the same ending a[-3:] and a different bare core, per sub-operation (ALL_DIFF_BARE, KT_SWAP, CHSH_SWAP, BENCH_GALLOWS), against the null, p out of 100 (50 for the plant)."
+null = "N3_folio (folio, bare_core(a), a[-3:]) (mobility 73.6 % ZL / 73.4 % IT) and N3_para; the weaker N2 (folio, para, class(a), a[-3:]) (alternation bench / gallows I444)."
+control = "Round-trip read(write(x)) == x passes (139/200 unique), replays tchedy kchedy, kedy tedy, shedy qokedy; calibrated plant (20 % KT_SWAP + 15 % BENCH_GALLOWS with a held ending) passes at p = 0/50 even against the strictest folio null N3_folio (movable = 100 %): ALL_DIFF_BARE 42.15 % vs 35.65 % (+6.51 pb), KT_SWAP 38.68 % vs 33.11 %, BENCH_GALLOWS 57.29 % vs 47.02 % (and on the paragraph null N3_para 0/50)."
+script = "data/results/2026-12-28_lab_hold_tail_step_front/machine.py"
+verdict = "no"
+result = "In real Currier B (paragraph bodies, without AA and without the q-switch ok <-> qok) the excess disappears in all sub-operations at once in ZL and IT once N3_folio keeps every bare_core(a) separate: ALL_DIFF_BARE ZL 312/4330 (7.21 % vs 7.06 %, p=17/100), IT 310/4359 (7.11 % vs 6.97 %, p=18/100); KT_SWAP ZL 17.65 % vs 18.17 % (p=77/100), IT 17.12 % vs 17.18 % (p=67/100); N3_para ZL p=22/100, IT p=21/100; the cell is excluded."
+facts = []
+scripts = ["data/results/2026-12-28_lab_hold_tail_step_front/machine.py"]
+files = ["data/results/2026-12-28_lab_hold_tail_step_front/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-28_hold_tail_step_front), author neon_astrolab, 28 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `wheel_vm.py` of `data/results/2026-12-24_astrolab_lab/`. It loads code of `2026-12-28_lab_hold_tail_step_front`.

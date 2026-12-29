@@ -1,22 +1,22 @@
 # line_setting_or_copy: does the line hold a setting, or is a word that already stands in the line copied?
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_line_setting_or_copy"
-rodina = "astrolab_lab"
-co = "Two hands, both codecs reversible: AsLastTime (front as the same body had it last in the line) and LineSetting(table) (the line names one of the settings, the setting gives every body its front)."
-otazka = "Does a line hold a setting that ties the fronts of two different bodies of the same line, or is it enough that a word already standing in the line is copied?"
-mira = "Tie without a table: for every two bodies that meet in a line at least 20 times (143 / 142 pairs of bodies, 5818 / 5689 pairs of words) a table front x front and G = 2 Sum O ln(O/E); the sum against the same sum with fronts dealt in cells (body, last sign of the word before, leaf)."
-nula = "Fronts dealt in cells (body, last sign of the word before, leaf); chain of words (12 texts)."
-kontrola = "Both codecs reversible on 1964/1964 and 1943/1943 lines; plants: copy in the line, level of the line, setting with 4 and 17 states at shares 0.4 and 0.5, 8 texts each."
-skript = "data/results/2026-12-25_lab_line_setting_or_copy/machine.py"
-verdikt = "partly"
-vysledek = "Tie G 1003 against 971 +- 40 (z +0.8 / +0.7; dealings this high 41 / 52 of 200) between the fronts of different bodies of a line: copying in the line suffices; a 4-state setting carrying the whole line effect is weakly against (planted seen 6/8 and 5/8), a 17-state setting is not evaluable (3/8 and 2/8)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_line_setting_or_copy/machine.py"]
-soubory = ["data/results/2026-12-25_lab_line_setting_or_copy/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-25"
+name = "lab_line_setting_or_copy"
+family = "astrolab_lab"
+what = "Two hands, both codecs reversible: AsLastTime (front as the same body had it last in the line) and LineSetting(table) (the line names one of the settings, the setting gives every body its front)."
+question = "Does a line hold a setting that ties the fronts of two different bodies of the same line, or is it enough that a word already standing in the line is copied?"
+measure = "Tie without a table: for every two bodies that meet in a line at least 20 times (143 / 142 pairs of bodies, 5818 / 5689 pairs of words) a table front x front and G = 2 Sum O ln(O/E); the sum against the same sum with fronts dealt in cells (body, last sign of the word before, leaf)."
+null = "Fronts dealt in cells (body, last sign of the word before, leaf); chain of words (12 texts)."
+control = "Both codecs reversible on 1964/1964 and 1943/1943 lines; plants: copy in the line, level of the line, setting with 4 and 17 states at shares 0.4 and 0.5, 8 texts each."
+script = "data/results/2026-12-25_lab_line_setting_or_copy/machine.py"
+verdict = "partly"
+result = "Tie G 1003 against 971 +- 40 (z +0.8 / +0.7; dealings this high 41 / 52 of 200) between the fronts of different bodies of a line: copying in the line suffices; a 4-state setting carrying the whole line effect is weakly against (planted seen 6/8 and 5/8), a 17-state setting is not evaluable (3/8 and 2/8)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_line_setting_or_copy/machine.py"]
+files = ["data/results/2026-12-25_lab_line_setting_or_copy/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_line_setting_or_copy), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` of `data/results/2026-12-24_astrolab_lab/`.

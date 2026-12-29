@@ -1,21 +1,21 @@
 # Nesting, small-page bias and permutation calibration of the r/s foot-after-o effect
 
 ```toml
-datum = "2026-12-27"
-jmeno = "patka_rs_page_bias"
-rodina = ""
-co = "Nesting, small-page bias and permutation-calibration challenger for the r/s foot-after-o effect in the wheel alphabet (brick W2.PATKA.C5, preregistered)."
-otazka = "Is the page and hand association of the r/s foot after o an artefact of page-in-hand nesting, small-page bias, or permutation calibration?"
-mira = "(A) page->hand determinism and chain rule I(F;P)=I(F;H)+I(F;P|H); (B) raw I(F;P) vs global foot-permutation null, fixed-margin page-label permutation, first-order 2xK plug-in bias (K-1)/(2N ln2), page-size thresholds n>=5/10/15, mixed-foot pages, cluster bootstrap over the 188 pages, leave-one-page-out jackknife; (C) I(F;H) vs null, G-test, bias, leave-one-hand-out, bootstrap CI; (D) per-hand page MI and page s-share extremes (n>=15)."
-nula = "Null 1: global foot-label permutation among the 2701 occurrences, 2000 draws (holds foot and page margins). Null 2: fixed-margin page-label column permutation (holds page sizes and foot counts). Null 3: foot permuted within hand strata for I(F;P|H), 2000 draws (holds each hand's foot count and page composition)."
-kontrola = "Gate run and printed BEFORE manuscript scoring: plant_page eps=0.15 detected by I(F;P) (z +70.56, p 0.0005), by I(F;P|H) (z +70.44, p 0.0005) and on the n>=10 subset (z +75.12, p 0.0005); plant_hand eps=0.15 detected by I(F;H) (z +541.55, p 0.0005) and null on I(F;P|H) (z -1.50, p 0.9355); three random-foot negatives (seeds 101-103) null on page, hand and page|hand. Gate PASS."
-skript = "data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias.py"
-verdikt = "partly"
-vysledek = "Both associations survive: raw page MI 0.1285 bits is materially inflated by small-page bias (first-order bias 0.0499 bits = 38.9% of raw; null mean 0.0563), yet the page-within-hand excess survives bias correction (raw I(F;P|H) 0.1203 vs Null 3 mean 0.0550, excess +0.0653 bits, z +13.41, p 0.0005) and all page-size thresholds n>=5/10/15 (excess +0.0613 to +0.0648, z +12.24 to +13.49), while hand is nested in page (188/188 pages belong to one hand) and nonzero (I(F;H) 0.0082 vs null 0.0005, z +14.73, p 0.0005)."
-fakta = []
-skripty = ["data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias.py"]
-soubory = ["data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias_run.txt", "data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias_results.json"]
-data_v_gitu = true
+date = "2026-12-27"
+name = "patka_rs_page_bias"
+family = ""
+what = "Nesting, small-page bias and permutation-calibration challenger for the r/s foot-after-o effect in the wheel alphabet (brick W2.PATKA.C5, preregistered)."
+question = "Is the page and hand association of the r/s foot after o an artefact of page-in-hand nesting, small-page bias, or permutation calibration?"
+measure = "(A) page->hand determinism and chain rule I(F;P)=I(F;H)+I(F;P|H); (B) raw I(F;P) vs global foot-permutation null, fixed-margin page-label permutation, first-order 2xK plug-in bias (K-1)/(2N ln2), page-size thresholds n>=5/10/15, mixed-foot pages, cluster bootstrap over the 188 pages, leave-one-page-out jackknife; (C) I(F;H) vs null, G-test, bias, leave-one-hand-out, bootstrap CI; (D) per-hand page MI and page s-share extremes (n>=15)."
+null = "Null 1: global foot-label permutation among the 2701 occurrences, 2000 draws (holds foot and page margins). Null 2: fixed-margin page-label column permutation (holds page sizes and foot counts). Null 3: foot permuted within hand strata for I(F;P|H), 2000 draws (holds each hand's foot count and page composition)."
+control = "Gate run and printed BEFORE manuscript scoring: plant_page eps=0.15 detected by I(F;P) (z +70.56, p 0.0005), by I(F;P|H) (z +70.44, p 0.0005) and on the n>=10 subset (z +75.12, p 0.0005); plant_hand eps=0.15 detected by I(F;H) (z +541.55, p 0.0005) and null on I(F;P|H) (z -1.50, p 0.9355); three random-foot negatives (seeds 101-103) null on page, hand and page|hand. Gate PASS."
+script = "data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias.py"
+verdict = "partly"
+result = "Both associations survive: raw page MI 0.1285 bits is materially inflated by small-page bias (first-order bias 0.0499 bits = 38.9% of raw; null mean 0.0563), yet the page-within-hand excess survives bias correction (raw I(F;P|H) 0.1203 vs Null 3 mean 0.0550, excess +0.0653 bits, z +13.41, p 0.0005) and all page-size thresholds n>=5/10/15 (excess +0.0613 to +0.0648, z +12.24 to +13.49), while hand is nested in page (188/188 pages belong to one hand) and nonzero (I(F;H) 0.0082 vs null 0.0005, z +14.73, p 0.0005)."
+facts = []
+scripts = ["data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias.py"]
+files = ["data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias_run.txt", "data/results/2026-12-27_patka_rs_page_bias/patka_rs_page_bias_results.json"]
+data_in_git = true
 ```
 
 Exploratory challenger brick **W2.PATKA.C5** (parent `W2.PATKA.R1`, preregistered in

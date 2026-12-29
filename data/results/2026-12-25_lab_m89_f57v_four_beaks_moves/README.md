@@ -1,22 +1,22 @@
 # M89 (Wave 4 — Family H8): Physical moves over the 4 beaks of the literal `f57v` and of `51`-word rings (without seam tables)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m89_f57v_four_beaks_moves"
-rodina = "astrolab_lab"
-co = "Seven purely physical 4-beak moves without a single learned seam table (MOVE1_LIT_3BEAK_SLICE, MOVE2_LIT_ROT_BEAK, MOVE3_LIT_LEAST_EFF, MOVE4_M51_3BEAK_SLICE, MOVE5_M51_BEAK_SEAM, MOVE6_M51_UNWR_FLIP, MOVE7_M51_ZERO_PT_WALK) on the exact geometry of f57v (R1=51, R2=4x17, R3=47, R4=36, 4 beaks at 90 degrees) and on the ODD 51/68-word rings (M69), judged against Currier B (ZL + IT)."
-otazka = "What physical role does the suspiciously large number of beaks (4x17 on f57v) play, and do the 4-beak moves alone reproduce the forward E->P / P->E asymmetry, SH->q, AA < ABA and the open vocabulary of Currier B?"
-mira = "RT%, E->P and P->E (mbit) and their Ratio, SH->q (pp), AA/ABA, RealB, Hapax, TTR1k and K3/STEP4 (S4 counts)."
-nula = "The blind rotation moves MOVE1/2/4/6 and the 0-PT walk MOVE7_M51_ZERO_PT_WALK, with Currier B ZL + IT as the reference."
-kontrola = "No planted-signal detection check is reported in this run (only the blind-rotation moves and MOVE7_M51_ZERO_PT_WALK as nulls), so the verdict is left open."
-skript = "data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/machine.py"
-verdikt = "open"
-vysledek = "All blind 4-beak rotations (MOVE1/2/4/6) are symmetric (E->P / P->E = 0.8x-1.0x, SH->q = -1.2..+1.0 pp), whereas choosing one of the 4 quarters of the same letter by the previous ending gives Ratio = 3.2x (54.3 vs 16.9 mbit), SH->q = +12.4 pp, AA 0 < ABA 3.0%, RealB = 67.7% on the literal f57v (MOVE3) and Ratio = 28.7x (532 vs 18.6 mbit), SH->q = +49.8 pp, AA 0 < ABA 2.25% on the 100% RT MOVE5, against Currier B 15.0x / 14.5x, but all 7 moves have a closed vocabulary (TTR1k = 0.014-0.101, Hapax = 0.0% vs B 0.50 / 68%) and a massive STEP4 (9/147 to 334/2,492)."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m89_f57v_four_beaks_moves"
+family = "astrolab_lab"
+what = "Seven purely physical 4-beak moves without a single learned seam table (MOVE1_LIT_3BEAK_SLICE, MOVE2_LIT_ROT_BEAK, MOVE3_LIT_LEAST_EFF, MOVE4_M51_3BEAK_SLICE, MOVE5_M51_BEAK_SEAM, MOVE6_M51_UNWR_FLIP, MOVE7_M51_ZERO_PT_WALK) on the exact geometry of f57v (R1=51, R2=4x17, R3=47, R4=36, 4 beaks at 90 degrees) and on the ODD 51/68-word rings (M69), judged against Currier B (ZL + IT)."
+question = "What physical role does the suspiciously large number of beaks (4x17 on f57v) play, and do the 4-beak moves alone reproduce the forward E->P / P->E asymmetry, SH->q, AA < ABA and the open vocabulary of Currier B?"
+measure = "RT%, E->P and P->E (mbit) and their Ratio, SH->q (pp), AA/ABA, RealB, Hapax, TTR1k and K3/STEP4 (S4 counts)."
+null = "The blind rotation moves MOVE1/2/4/6 and the 0-PT walk MOVE7_M51_ZERO_PT_WALK, with Currier B ZL + IT as the reference."
+control = "No planted-signal detection check is reported in this run (only the blind-rotation moves and MOVE7_M51_ZERO_PT_WALK as nulls), so the verdict is left open."
+script = "data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/machine.py"
+verdict = "open"
+result = "All blind 4-beak rotations (MOVE1/2/4/6) are symmetric (E->P / P->E = 0.8x-1.0x, SH->q = -1.2..+1.0 pp), whereas choosing one of the 4 quarters of the same letter by the previous ending gives Ratio = 3.2x (54.3 vs 16.9 mbit), SH->q = +12.4 pp, AA 0 < ABA 3.0%, RealB = 67.7% on the literal f57v (MOVE3) and Ratio = 28.7x (532 vs 18.6 mbit), SH->q = +49.8 pp, AA 0 < ABA 2.25% on the 100% RT MOVE5, against Currier B 15.0x / 14.5x, but all 7 moves have a closed vocabulary (TTR1k = 0.014-0.101, Hapax = 0.0% vs B 0.50 / 68%) and a massive STEP4 (9/147 to 334/2,492)."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/machine.py"]
+files = ["data/results/2026-12-25_lab_m89_f57v_four_beaks_moves/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-25_m89_f57v_four_beaks_moves, lab code M89), author neon_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

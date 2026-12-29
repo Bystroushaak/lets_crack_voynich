@@ -1,22 +1,22 @@
 # The mirror from `two_way_track` on a sample where it did not arise (Currier A), and one word deeper: it holds only in B and only on the margin
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_mirror_columns_and_a"
-rodina = "astrolab_lab"
-co = "A RingWalk machine on one ring, forward along the line and backward down the margin, write(read(x)) == x on all runs (B 2324 / 2252 and 437 / 430, A 1276 / 1240 and 249 / 250), used to count the mirror per column of words (first, second, third, last) and in Currier A."
-otazka = "Does the mirror of two_way_track hold also in Currier A, where it did not arise, and, if a whole line hangs on its start, does the direction down show also at the second and third word?"
-mira = "For a column (first, second, third, last word) the table of first signs under each other, how far it is from a table read the same way up and down (z against nulls inside and rank), and the mirror = correlation with the table along the line (inner words) over all pairs of frequent signs against 10,000 relabelings."
-nula = "Nulls inside and rank for the direction; 10,000 relabelings of the signs for the mirror."
-kontrola = "Plant 'the margin read from below is a line' (a start drawn as a sign that stands before the sign above along the line): at strength 0.5 median 1.3 % / 0.1 % in B (under 1 % in 5 and 6 of 10 texts) and 1.4 % / 1.3 % in A (3 and 5 of 10), at 0.25 12 % / 3 % in B and 8 % / 9 % in A; the ring walk of two_way_track spreads the direction over the pieces of the ring and this measure does not see it."
-skript = "data/results/2026-12-25_lab_mirror_columns_and_a/machine.py"
-verdikt = "partly"
-vysledek = "In B the mirror holds (r −0.43 / −0.49 on the first word, as low in 40 / 13 of 10,000 relabelings) but against a null that keeps the order from the bottom of the paragraph only z −2.0 / −2.5; in A it did not show (2628 / 1478 of 10,000, a plant of half strength passes in only 3 and 5 of 10 texts), and the second and third word have no direction down."
-fakta = ["I682"]
-skripty = ["data/results/2026-12-25_lab_mirror_columns_and_a/machine.py"]
-soubory = ["data/results/2026-12-25_lab_mirror_columns_and_a/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_mirror_columns_and_a"
+family = "astrolab_lab"
+what = "A RingWalk machine on one ring, forward along the line and backward down the margin, write(read(x)) == x on all runs (B 2324 / 2252 and 437 / 430, A 1276 / 1240 and 249 / 250), used to count the mirror per column of words (first, second, third, last) and in Currier A."
+question = "Does the mirror of two_way_track hold also in Currier A, where it did not arise, and, if a whole line hangs on its start, does the direction down show also at the second and third word?"
+measure = "For a column (first, second, third, last word) the table of first signs under each other, how far it is from a table read the same way up and down (z against nulls inside and rank), and the mirror = correlation with the table along the line (inner words) over all pairs of frequent signs against 10,000 relabelings."
+null = "Nulls inside and rank for the direction; 10,000 relabelings of the signs for the mirror."
+control = "Plant 'the margin read from below is a line' (a start drawn as a sign that stands before the sign above along the line): at strength 0.5 median 1.3 % / 0.1 % in B (under 1 % in 5 and 6 of 10 texts) and 1.4 % / 1.3 % in A (3 and 5 of 10), at 0.25 12 % / 3 % in B and 8 % / 9 % in A; the ring walk of two_way_track spreads the direction over the pieces of the ring and this measure does not see it."
+script = "data/results/2026-12-25_lab_mirror_columns_and_a/machine.py"
+verdict = "partly"
+result = "In B the mirror holds (r −0.43 / −0.49 on the first word, as low in 40 / 13 of 10,000 relabelings) but against a null that keeps the order from the bottom of the paragraph only z −2.0 / −2.5; in A it did not show (2628 / 1478 of 10,000, a plant of half strength passes in only 3 and 5 of 10 texts), and the second and third word have no direction down."
+facts = ["I682"]
+scripts = ["data/results/2026-12-25_lab_mirror_columns_and_a/machine.py"]
+files = ["data/results/2026-12-25_lab_mirror_columns_and_a/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-25_mirror_columns_and_a), author fable_astrolab, 25 Dec 2026. A measurement, not reviewed; no fact code.

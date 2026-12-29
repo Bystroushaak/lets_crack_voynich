@@ -1,22 +1,22 @@
 # M125 (Task 40): Non-prose / recipe and tabular input (`RECIPE_LAT`, `RECIPE_ITA`, `TABULAR_LIST`) on clean prose `Q20 Stars` (`ZL` + `IT`)
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m125_recipe_tabular_input_breakers"
-rodina = "astrolab_lab"
-co = "Replacement of the language model of the `HEAD17`/`TAIL17` breaker, from continuous prose to a 15th-century recipe book or a list of doses, tested on clean prose of the section `Q20 Stars`."
-otazka = "Does a recipe or tabular input (instead of continuous prose) bring the `HEAD17`/`TAIL17` breaker closer to `Q20 Stars`?"
-mira = "`K3`, `STEP4` and the `HEAD17` distance (`H17_PROSE`, `H17_RECLAT`, `H17_RECITA`, `H17_TAB`, with `d`) on `Q20 Stars` (`f103r–f116v`, `23` folios, `10 836` tokens `ZL`, `10 673` tokens `IT`), and `TAIL17`."
-nula = "Folded-17 corpora from `data/period/`: `PROSE_LAT` (`80k`), `RECIPE_LAT` (`60k`), `RECIPE_ITA` (`60k`), `TABULAR_LIST` (`60k`)."
-kontrola = "3x 100.0 % RT plants in the exact geometry of `Q20`: each plant is broken exactly on its own diagonal (`-0.03..-0.04` under its own model vs `+0.34..+0.67` under foreign ones)."
-skript = "data/results/2026-12-26_lab_m125_recipe_tabular_input_breakers/machine.py"
-verdikt = "no"
-vysledek = "Switching the language model from continuous prose to an authentic 15th-century recipe book (`RECIPE_LAT`, `RECIPE_ITA`) or a list of doses (`TABULAR_LIST`) does not bring the `HEAD17`/`TAIL17` breaker closer to `Q20 Stars` but worsens the fit (`+0.70 → +1.07`), and repeated dose templates would immediately fire `K3=3.55×, STEP4=9/74` (against `Q20 Stars 1.10–1.17×, 0/4, 0/3`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m125_recipe_tabular_input_breakers/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m125_recipe_tabular_input_breakers"
+family = "astrolab_lab"
+what = "Replacement of the language model of the `HEAD17`/`TAIL17` breaker, from continuous prose to a 15th-century recipe book or a list of doses, tested on clean prose of the section `Q20 Stars`."
+question = "Does a recipe or tabular input (instead of continuous prose) bring the `HEAD17`/`TAIL17` breaker closer to `Q20 Stars`?"
+measure = "`K3`, `STEP4` and the `HEAD17` distance (`H17_PROSE`, `H17_RECLAT`, `H17_RECITA`, `H17_TAB`, with `d`) on `Q20 Stars` (`f103r–f116v`, `23` folios, `10 836` tokens `ZL`, `10 673` tokens `IT`), and `TAIL17`."
+null = "Folded-17 corpora from `data/period/`: `PROSE_LAT` (`80k`), `RECIPE_LAT` (`60k`), `RECIPE_ITA` (`60k`), `TABULAR_LIST` (`60k`)."
+control = "3x 100.0 % RT plants in the exact geometry of `Q20`: each plant is broken exactly on its own diagonal (`-0.03..-0.04` under its own model vs `+0.34..+0.67` under foreign ones)."
+script = "data/results/2026-12-26_lab_m125_recipe_tabular_input_breakers/machine.py"
+verdict = "no"
+result = "Switching the language model from continuous prose to an authentic 15th-century recipe book (`RECIPE_LAT`, `RECIPE_ITA`) or a list of doses (`TABULAR_LIST`) does not bring the `HEAD17`/`TAIL17` breaker closer to `Q20 Stars` but worsens the fit (`+0.70 → +1.07`), and repeated dose templates would immediately fire `K3=3.55×, STEP4=9/74` (against `Q20 Stars 1.10–1.17×, 0/4, 0/3`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m125_recipe_tabular_input_breakers/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m125_recipe_tabular_input_breakers), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

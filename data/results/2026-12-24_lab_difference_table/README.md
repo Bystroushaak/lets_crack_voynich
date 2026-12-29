@@ -1,22 +1,22 @@
 # Difference table: a letter as the turn between the place of the front and the place of the rest
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_difference_table"
-rodina = "astrolab_lab"
-co = "A machine in which every front and every rest has a class 0-16 and the letter is the difference of the places in a row of seventeen; the classes are learned from the text, not from f57v."
-otazka = "If nothing longer than a word holds the discs (I677), must the turn say the word itself: front = place of one disc, rest = place of the other, letter = difference of the places?"
-mira = "Bits of the rest about the front for the eight frequent fronts (qok ok ot qot k lk t olk, 6 916 words), and the number of classes the learned machine gives them."
-nula = "Rests dealt among the words (0.000 bits); PLANT: a difference machine from Latin and a free table of classes, 20 texts each."
-kontrola = "Round-trip: a machine learned on 8 119 words (69 fronts, 105 rests) writes all 17 letters and reads back 200 letters (assert). The learning of classes on half of the leaves and reading on the other half did not pass its own control (cyclic +0.0199 against latin +0.0211 bits/word on a text the difference machine wrote)."
-skript = "data/results/2026-12-24_lab_difference_table/machine.py"
-verdikt = "partly"
-vysledek = "The eight frequent fronts carry 0.047 bits of the rest in Currier B ZL (IT 0.046) and the learned machine holds all eight in 1 class, against 0.090 to 0.161 bits and 2 to 6 classes in the plants of the difference machine and 0.070 to 0.113 bits in the free table: it FELL for a machine whose frequent fronts stand at different places; the weaker sense of a difference table is not evaluable."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_difference_table/machine.py"]
-soubory = ["data/results/2026-12-24_lab_difference_table/run.txt"]
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-24"
+name = "lab_difference_table"
+family = "astrolab_lab"
+what = "A machine in which every front and every rest has a class 0-16 and the letter is the difference of the places in a row of seventeen; the classes are learned from the text, not from f57v."
+question = "If nothing longer than a word holds the discs (I677), must the turn say the word itself: front = place of one disc, rest = place of the other, letter = difference of the places?"
+measure = "Bits of the rest about the front for the eight frequent fronts (qok ok ot qot k lk t olk, 6 916 words), and the number of classes the learned machine gives them."
+null = "Rests dealt among the words (0.000 bits); PLANT: a difference machine from Latin and a free table of classes, 20 texts each."
+control = "Round-trip: a machine learned on 8 119 words (69 fronts, 105 rests) writes all 17 letters and reads back 200 letters (assert). The learning of classes on half of the leaves and reading on the other half did not pass its own control (cyclic +0.0199 against latin +0.0211 bits/word on a text the difference machine wrote)."
+script = "data/results/2026-12-24_lab_difference_table/machine.py"
+verdict = "partly"
+result = "The eight frequent fronts carry 0.047 bits of the rest in Currier B ZL (IT 0.046) and the learned machine holds all eight in 1 class, against 0.090 to 0.161 bits and 2 to 6 classes in the plants of the difference machine and 0.070 to 0.113 bits in the free table: it FELL for a machine whose frequent fronts stand at different places; the weaker sense of a difference table is not evaluable."
+facts = []
+scripts = ["data/results/2026-12-24_lab_difference_table/machine.py"]
+files = ["data/results/2026-12-24_lab_difference_table/run.txt"]
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_difference_table), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It loads code of `2026-12-24_lab_rigid_line`.

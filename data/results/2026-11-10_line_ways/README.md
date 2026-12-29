@@ -1,20 +1,20 @@
 # A line as a series of ways: what the wheel of three discs writes and what is left after striking out (10 Nov 2026)
 
 ```toml
-jmeno = "line_ways"
-datum = 2026-11-10
-co = "Without a program: every word gets all the ways in which the wheel `12|3|4` writes it from one to three pieces of the rings at one position (a piece whole / before the mark / after it, the sign under the mark is omitted). Between neighbouring words at most one disc may turn; a way that cannot be reached from the neighbours is struck out."
-otazka = "Which words have a single way (they say where the wheel stood), what is left after striking out and where does the series break?"
-mira = "Per wiring (the disc whose mark cuts each of the rings 1 to 4; sixteen possibilities): the ways before and after, words without a way, words with a single way, breaks inside lines. One wiring read line by line with the sign under each cut."
-nula = "None: it is a reading, not a verdict."
-kontrola = "`tests/box/wheel/test_ways.py`: a way against the real wheel, the striking out against a search over all choices of ways, l. 5."
-skript = "scripts/analysis/kolo/line_ways.py, module scripts/box/wheel/ways.py"
+name = "line_ways"
+date = 2026-11-10
+what = "Without a program: every word gets all the ways in which the wheel `12|3|4` writes it from one to three pieces of the rings at one position (a piece whole / before the mark / after it, the sign under the mark is omitted). Between neighbouring words at most one disc may turn; a way that cannot be reached from the neighbours is struck out."
+question = "Which words have a single way (they say where the wheel stood), what is left after striking out and where does the series break?"
+measure = "Per wiring (the disc whose mark cuts each of the rings 1 to 4; sixteen possibilities): the ways before and after, words without a way, words with a single way, breaks inside lines. One wiring read line by line with the sign under each cut."
+null = "None: it is a reading, not a verdict."
+control = "`tests/box/wheel/test_ways.py`: a way against the real wheel, the striking out against a search over all choices of ways, l. 5."
+script = "scripts/analysis/kolo/line_ways.py, module scripts/box/wheel/ways.py"
 commit = "da67f830"
-verdikt = "undecided"
-vysledek = "f66r, 287 words: with three pieces 64 to 93 words are not written by any way, the striking out removes roughly half of the ways (wiring 1,2,2,0: 4,324 to 1,991), there are 26 words with a single way and 58 after the striking out. Inside the lines the series breaks at 128 to 167 of 255 places. On l. 5 in the series of six words without a break five are pinned to a single way (`qokar` in the middle has seven); the continuous pinned stretch there is three words, the longest on the page is five words on l. 11 (`qopchy qoty chedaiir chees kardy`)."
-fakta = ["I303", "I304"]
-data_v_gitu = true
-vyplneno = "by hand (wheel agent, 10 Nov 2026)"
+verdict = "undecided"
+result = "f66r, 287 words: with three pieces 64 to 93 words are not written by any way, the striking out removes roughly half of the ways (wiring 1,2,2,0: 4,324 to 1,991), there are 26 words with a single way and 58 after the striking out. Inside the lines the series breaks at 128 to 167 of 255 places. On l. 5 in the series of six words without a break five are pinned to a single way (`qokar` in the middle has seven); the continuous pinned stretch there is three words, the longest on the page is five words on l. 11 (`qopchy qoty chedaiir chees kardy`)."
+facts = ["I303", "I304"]
+data_in_git = true
+filled = "by hand (wheel agent, 10 Nov 2026)"
 ```
 
 ## What was tried

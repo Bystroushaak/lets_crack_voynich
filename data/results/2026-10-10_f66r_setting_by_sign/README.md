@@ -1,25 +1,25 @@
 # 2026-10-10 f66r_setting_by_sign
 
 ```toml
-jmeno = "f66r_setting_by_sign"
-datum = 2026-10-10
+name = "f66r_setting_by_sign"
+date = 2026-10-10
 datum_zdroj = "git: commit a9c12cf9, which added the oldest file"
-rodina = ""
-co = "Does the sign before a line of f66r set the two wheels of f57v?"
-otazka = "Does the sign before a line of f66r set the two wheels of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22)"
-mira = "All signs of the row that come out of all lines are pooled, and the share of pairs among them that are the same sign is taken (the index of coincidence). Beside it the same with the signs dealt anew among the lines, DEALS times: the share of deals with an index at least as high."
-nula = "not written"
-kontrola = "A planted leaf for every setting and reading: lines of the same lengths made of signs of the row drawn with uneven chances, written through the wheels at the setting of the sign of the line (one of the places of the sign in the row, the item of ring 4 under it), and read back the same way. The measure has to single the true signs out there, or it cannot see such a setting at all."
-skript = "scripts/archive/analysis/f66r_setting_by_sign.py"
-skripty = ["scripts/archive/analysis/f66r_setting_by_sign.py"]
+family = ""
+what = "Does the sign before a line of f66r set the two wheels of f57v?"
+question = "Does the sign before a line of f66r set the two wheels of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22)"
+measure = "All signs of the row that come out of all lines are pooled, and the share of pairs among them that are the same sign is taken (the index of coincidence). Beside it the same with the signs dealt anew among the lines, DEALS times: the share of deals with an index at least as high."
+null = "not written"
+control = "A planted leaf for every setting and reading: lines of the same lengths made of signs of the row drawn with uneven chances, written through the wheels at the setting of the sign of the line (one of the places of the sign in the row, the item of ring 4 under it), and read back the same way. The measure has to single the true signs out there, or it cannot see such a setting at all."
+script = "scripts/archive/analysis/f66r_setting_by_sign.py"
+scripts = ["scripts/archive/analysis/f66r_setting_by_sign.py"]
 commit = "a9c12cf9"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["f66r_setting_by_sign_run.txt"]
-data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["f66r_setting_by_sign_run.txt"]
+data_in_git = true
+filled = "auto, výsledek nezapsán"
 ```
 
 Does the sign before a line of f66r set the two wheels of f57v?

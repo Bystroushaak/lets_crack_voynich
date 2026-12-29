@@ -1,23 +1,23 @@
 # One inner contact per letter and an outer override (I567)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "inner_key"
-rodina = "astra"
-co = "Choose one permanent inner contact per letter. At outer 53 or its opposite write qo and finish at 53."
-otazka = "Can the parity construction dispense with a different table at each state and read joined EVA?"
-mira = "Exact surviving keys, adjacent qo sites, held folios and minimum source deficits under arbitrary input naming."
-nula = "999 common permutations of input residues with the same key and home selection."
-kontrola = "VM2, physical collision witnesses, raw round trips, agreement with IT, held folios, all odd homes and exhaustive shared-letter renaming on six intervals."
-skript = "data/results/2026-12-17_inner_key/inner_keys.py"
-verdikt = "open"
-vysledek = "Six simple keys and six extended keys read joined EVA. Home 19 cannot write qokeedy. At selected home 7 key 52 reads 256/448 held sites, matched by 90/999 controls. Even a free renaming misses 74/373 sites in the best complete book."
-fakta = ["I567"]
+date = "2026-12-17"
+name = "inner_key"
+family = "astra"
+what = "Choose one permanent inner contact per letter. At outer 53 or its opposite write qo and finish at 53."
+question = "Can the parity construction dispense with a different table at each state and read joined EVA?"
+measure = "Exact surviving keys, adjacent qo sites, held folios and minimum source deficits under arbitrary input naming."
+null = "999 common permutations of input residues with the same key and home selection."
+control = "VM2, physical collision witnesses, raw round trips, agreement with IT, held folios, all odd homes and exhaustive shared-letter renaming on six intervals."
+script = "data/results/2026-12-17_inner_key/inner_keys.py"
+verdict = "open"
+result = "Six simple keys and six extended keys read joined EVA. Home 19 cannot write qokeedy. At selected home 7 key 52 reads 256/448 held sites, matched by 90/999 controls. Even a free renaming misses 74/373 sites in the best complete book."
+facts = ["I567"]
 commit = "4186c7b8"
-skripty = ["data/results/2026-12-17_inner_key/inner_check.py", "data/results/2026-12-17_inner_key/inner_input.py", "data/results/2026-12-17_inner_key/inner_keys.py", "data/results/2026-12-17_inner_key/inner_scores.py", "data/results/2026-12-17_inner_key/solis.py", "data/results/2026-12-17_inner_key/verify_solis.py"]
-soubory = ["check.txt", "collision_plan.md", "collisions.tsv", "demo.txt", "draws.tsv", "home_scores.tsv", "homes_plan.md", "input.tsv", "input.txt", "input_plan.md", "keedy.tsv", "keys.tsv", "keys.txt", "panel.tsv", "plan.md", "prefix.tsv", "prefix_plan.md", "replay.tsv", "scores.tsv", "scores.txt", "verify.txt"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_inner_key/inner_check.py", "data/results/2026-12-17_inner_key/inner_input.py", "data/results/2026-12-17_inner_key/inner_keys.py", "data/results/2026-12-17_inner_key/inner_scores.py", "data/results/2026-12-17_inner_key/solis.py", "data/results/2026-12-17_inner_key/verify_solis.py"]
+files = ["check.txt", "collision_plan.md", "collisions.tsv", "demo.txt", "draws.tsv", "home_scores.tsv", "homes_plan.md", "input.tsv", "input.txt", "input_plan.md", "keedy.tsv", "keys.tsv", "keys.txt", "panel.tsv", "plan.md", "prefix.tsv", "prefix_plan.md", "replay.tsv", "scores.tsv", "scores.txt", "verify.txt"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 [See the half turn](../../../remotefox/astra/working_machines.md).

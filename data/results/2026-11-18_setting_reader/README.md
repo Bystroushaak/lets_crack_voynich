@@ -1,21 +1,21 @@
 # 2026-11-18 setting_reader
 
 ```toml
-jmeno = "setting_reader"
-datum = 2026-11-18
-co = "Is the wheel set anew for a line? A reader with a hidden turn of the wheel that is shared by lines of one label"
-otazka = "When the wheel is turned over at the start of a line or a page, one table across all pages does not read the text, even if the shape of the cipher were right. Is the text read when each label (the first sign of a line, the page) gets its own turn of the table by 0 to 16 places?"
-mira = "A hidden chain of letters and a table [place][symbol] from move_reader (scheme `core`), for each label a hidden turn summed in learning (EM, six starts). Log2 likelihood of the text per symbol against the same table without a turn."
-nula = "Labels dealt among lines anew (two draws); the words of a line in another order; and instead of 17 turns 17 dealt orders of the rows of the table (`mixed`): lines of one label that only write other words gain the same from it, a turned wheel does not."
-kontrola = "Latin outside the model written with a secret turn for each label of the text. tests/analysis/test_setting_reader.py"
-skript = "scripts/analysis/slovo/setting_reader.py"
+name = "setting_reader"
+date = 2026-11-18
+what = "Is the wheel set anew for a line? A reader with a hidden turn of the wheel that is shared by lines of one label"
+question = "When the wheel is turned over at the start of a line or a page, one table across all pages does not read the text, even if the shape of the cipher were right. Is the text read when each label (the first sign of a line, the page) gets its own turn of the table by 0 to 16 places?"
+measure = "A hidden chain of letters and a table [place][symbol] from move_reader (scheme `core`), for each label a hidden turn summed in learning (EM, six starts). Log2 likelihood of the text per symbol against the same table without a turn."
+null = "Labels dealt among lines anew (two draws); the words of a line in another order; and instead of 17 turns 17 dealt orders of the rows of the table (`mixed`): lines of one label that only write other words gain the same from it, a turned wheel does not."
+control = "Latin outside the model written with a secret turn for each label of the text. tests/analysis/test_setting_reader.py"
+script = "scripts/analysis/slovo/setting_reader.py"
 commit = "see git log"
-verdikt = "no: the marks of the lines sort (true marks above dealt +0.040 and +0.087 bit per symbol), but dealt orders of the rows of the table give the same as a turn (−0.009 and −0.005; for planted Latin the turn is higher by +0.31) and the order of words under that does not carry language"
-vysledek = "Reader of letters, first sign of a line / page: true labels over dealt +0.040 / +0.087, turn over dealt orders of the rows of the table −0.009 / −0.005, over words in another order +0.019 / −0.000; planted Latin turn over dealt orders +0.310 / +0.307, letters back 0.989 / 0.986."
-fakta = ["I340"]
-soubory = ["setting_reader_first_core_run.txt", "setting_reader_page_core_run.txt", "setting_reader_first_core_mixed_run.txt", "setting_reader_page_core_mixed_run.txt"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 19 Nov 2026)"
+verdict = "no: the marks of the lines sort (true marks above dealt +0.040 and +0.087 bit per symbol), but dealt orders of the rows of the table give the same as a turn (−0.009 and −0.005; for planted Latin the turn is higher by +0.31) and the order of words under that does not carry language"
+result = "Reader of letters, first sign of a line / page: true labels over dealt +0.040 / +0.087, turn over dealt orders of the rows of the table −0.009 / −0.005, over words in another order +0.019 / −0.000; planted Latin turn over dealt orders +0.310 / +0.307, letters back 0.989 / 0.986."
+facts = ["I340"]
+files = ["setting_reader_first_core_run.txt", "setting_reader_page_core_run.txt", "setting_reader_first_core_mixed_run.txt", "setting_reader_page_core_mixed_run.txt"]
+data_in_git = true
+filled = "by hand (write-up, 19 Nov 2026)"
 ```
 
 **Question.** RemoteFox 10 Nov 2026 about a sign glued to the start of a line: "a letter is really some setting that tells you to turn the wheels to this … it is often at the start of a paragraph and if i were doing it, i would make a setting exactly there"; 11 Nov about f66r: "probably changes the setting after every line". That the setting is a turn of the whole table by a number of places was added by the agent.

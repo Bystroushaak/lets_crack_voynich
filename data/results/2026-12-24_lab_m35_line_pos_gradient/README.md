@@ -1,22 +1,22 @@
 # M35: Position-indexed wheel (`col = 0..L-1`) and decomposition of the gradient on the clean line interior `w2..w_{-3}`
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m35_line_pos_gradient"
-rodina = "astrolab_lab"
-co = "A position-indexed wheel with K=8 columns indexed by the position of the word in the line, tested on the clean line interior w2..w_{-3} of Currier B, plus a decomposition of the within-line gradients into left-index and right-distance parts."
-otazka = "Does a position-indexed table or wheel col = 0..K-1 determine the content (P, M, E) of the words in the interior of a line?"
-mira = "Blind ODD -> EVEN gain in mbit on P, M and E from the left index idx_left and the right distance on w2..w_{-3}, and controlled per-word slopes of the line profile at fixed (folio, L) with 200x within-group shuffle."
-nula = "200x within-group shuffle at fixed (folio, L)."
-kontrola = "Calibration on PLANT_POS_WHEEL passed: blind ODD -> EVEN gain M +32.0 mbit and E +197.8 mbit, with controlled slopes at fixed L of a-fam +0.070 per word, t/(k+t) +0.037 and -edy/-dy -0.032 (0/200, all purely on idx_left)."
-skript = "data/results/2026-12-24_lab_m35_line_pos_gradient/machine.py"
-verdikt = "no"
-vysledek = "Blind ODD -> EVEN gain from idx_left on Currier B is P +0.9 / -0.3, M +5.7 / +1.9 and E -4.5 / -6.7 mbit against +197.8 mbit on the planted wheel, while t/(k+t) rises +1.92 / +1.85 pp per word (0/200) purely from the left."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m35_line_pos_gradient/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m35_line_pos_gradient/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m35_line_pos_gradient"
+family = "astrolab_lab"
+what = "A position-indexed wheel with K=8 columns indexed by the position of the word in the line, tested on the clean line interior w2..w_{-3} of Currier B, plus a decomposition of the within-line gradients into left-index and right-distance parts."
+question = "Does a position-indexed table or wheel col = 0..K-1 determine the content (P, M, E) of the words in the interior of a line?"
+measure = "Blind ODD -> EVEN gain in mbit on P, M and E from the left index idx_left and the right distance on w2..w_{-3}, and controlled per-word slopes of the line profile at fixed (folio, L) with 200x within-group shuffle."
+null = "200x within-group shuffle at fixed (folio, L)."
+control = "Calibration on PLANT_POS_WHEEL passed: blind ODD -> EVEN gain M +32.0 mbit and E +197.8 mbit, with controlled slopes at fixed L of a-fam +0.070 per word, t/(k+t) +0.037 and -edy/-dy -0.032 (0/200, all purely on idx_left)."
+script = "data/results/2026-12-24_lab_m35_line_pos_gradient/machine.py"
+verdict = "no"
+result = "Blind ODD -> EVEN gain from idx_left on Currier B is P +0.9 / -0.3, M +5.7 / +1.9 and E -4.5 / -6.7 mbit against +197.8 mbit on the planted wheel, while t/(k+t) rises +1.92 / +1.85 pp per word (0/200) purely from the left."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m35_line_pos_gradient/machine.py"]
+files = ["data/results/2026-12-24_lab_m35_line_pos_gradient/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m35_line_pos_gradient, lab code M35), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

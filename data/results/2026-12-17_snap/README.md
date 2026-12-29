@@ -1,23 +1,23 @@
 # Does a hidden instruction return the wheel to one place? (I573)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "snap"
-rodina = "astra"
-co = "Infer a post-contact destination or fixed turn from the preceding input spoke. Test the inferred sector with one or several strokes."
-otazka = "Does a common destination repair joins more than expected from the available contacts?"
-mira = "Held pair gains after training, triples sharing the middle stroke, contact capacity and minimum use of any five adjacent starts."
-nula = "999 redeals of preceding words within each page side. Repeat selection of home and parameter on each training deal."
-kontrola = "VM2, 136 known targets, direct replay, shifted marks, IT agreement, two matching methods, no skipped o and multiple strokes."
-skript = "data/results/2026-12-17_snap/snap.py"
-verdikt = "open"
-vysledek = "Training selects a return to 13 at home 19. Of 999 deals, 593 equal or beat its held gain. A five-place sector required at 773 q sites under one stroke becomes avoidable at every one under multiple strokes."
-fakta = ["I573"]
+date = "2026-12-17"
+name = "snap"
+family = "astra"
+what = "Infer a post-contact destination or fixed turn from the preceding input spoke. Test the inferred sector with one or several strokes."
+question = "Does a common destination repair joins more than expected from the available contacts?"
+measure = "Held pair gains after training, triples sharing the middle stroke, contact capacity and minimum use of any five adjacent starts."
+null = "999 redeals of preceding words within each page side. Repeat selection of home and parameter on each training deal."
+control = "VM2, 136 known targets, direct replay, shifted marks, IT agreement, two matching methods, no skipped o and multiple strokes."
+script = "data/results/2026-12-17_snap/snap.py"
+verdict = "open"
+result = "Training selects a return to 13 at home 19. Of 999 deals, 593 equal or beat its held gain. A five-place sector required at 773 q sites under one stroke becomes avoidable at every one under multiple strokes."
+facts = ["I573"]
 commit = "43bd1316"
-skripty = ["data/results/2026-12-17_snap/anywhere.py", "data/results/2026-12-17_snap/bands.py", "data/results/2026-12-17_snap/cut_check.py", "data/results/2026-12-17_snap/deals.py", "data/results/2026-12-17_snap/fixed_snap.py", "data/results/2026-12-17_snap/snap.py", "data/results/2026-12-17_snap/verify.py"]
-soubory = ["anywhere.txt", "anywhere_plan.md", "bands_other.tsv", "bands_other.txt", "bands_plan.md", "bands_q.tsv", "bands_q.txt", "capacity_plan.md", "ceilings.tsv", "cuts.tsv", "cuts.txt", "cuts_plan.md", "deals.tsv", "deals.txt", "fixed.tsv", "fixed.txt", "forced.tsv", "grid.tsv", "plan.md", "plants.tsv", "q_contacts.tsv", "q_pages.tsv", "routes.tsv", "scores.txt", "sector_words.tsv", "shared.tsv", "snap_changes.tsv", "turn_changes.tsv", "verify.txt", "winners.tsv", "witness.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_snap/anywhere.py", "data/results/2026-12-17_snap/bands.py", "data/results/2026-12-17_snap/cut_check.py", "data/results/2026-12-17_snap/deals.py", "data/results/2026-12-17_snap/fixed_snap.py", "data/results/2026-12-17_snap/snap.py", "data/results/2026-12-17_snap/verify.py"]
+files = ["anywhere.txt", "anywhere_plan.md", "bands_other.tsv", "bands_other.txt", "bands_plan.md", "bands_q.tsv", "bands_q.txt", "capacity_plan.md", "ceilings.tsv", "cuts.tsv", "cuts.txt", "cuts_plan.md", "deals.tsv", "deals.txt", "fixed.tsv", "fixed.txt", "forced.tsv", "grid.tsv", "plan.md", "plants.tsv", "q_contacts.tsv", "q_pages.tsv", "routes.tsv", "scores.txt", "sector_words.tsv", "shared.tsv", "snap_changes.tsv", "turn_changes.tsv", "verify.txt", "winners.tsv", "witness.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 ## Starting at a place and passing through it are different observations

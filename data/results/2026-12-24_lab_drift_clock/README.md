@@ -1,22 +1,22 @@
 # Drift clock in a line (task 03), CORRECTED: the loss of the long run of `e` with gallows is for the most part the seam
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_drift_clock"
-rodina = "astrolab_lab"
-co = "Machines in which a gallows word carries a letter, a mark (t with a chance growing by steps) and a run (long with a chance falling by steps), stepping by word, by use of a gallows, by use with other words giving part of the long run back, or only for the first gallows of a line; steps of the size found in the manuscript."
-otazka = "What moves the drift of k to t and of long runs of e along a line: a step with every word, or only when a word with a gallows is written?"
-mira = "Two slopes of the share of t (and of runs of two or more e, and of words beginning with q) among gallows words that are not first or last in their line, fitted together inside the line with the line mean taken off: per use (each further gallows word before it) and per word (each further word before it)."
-nula = "The marks and runs of the counted words of a line dealt among their places in the line (500 deals)."
-kontrola = "Both machines written into the lines of language B with the steps of the manuscript, 10 texts and 200 deals, seen = under 1 %: the stepping rules are seen (by use 7 of 10, by word 8 of 10, by use with others back 10 of 10), first only is not; but the planted texts had no seam, and a stateless word chain reproduces the give-back fully and the loss for 60 %, so the control did not hold for the manuscript."
-skript = "data/results/2026-12-24_lab_drift_clock/machine.py"
-verdikt = "open"
-vysledek = "Run of 2 or more e per use -0.058 / -0.060 (z -5.26 / -5.33, 0/500) in ZL / IT, per word +0.018 / +0.019; but a word chain without state gives the give-back fully and the loss for 60 % (above the chain z -2.4 / -1.3); the drift of k to t (+0.012 / +0.007 per use, z +1.02 / +0.62) and the loss of q undecided."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_drift_clock/machine.py"]
-soubory = ["data/results/2026-12-24_lab_drift_clock/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_drift_clock"
+family = "astrolab_lab"
+what = "Machines in which a gallows word carries a letter, a mark (t with a chance growing by steps) and a run (long with a chance falling by steps), stepping by word, by use of a gallows, by use with other words giving part of the long run back, or only for the first gallows of a line; steps of the size found in the manuscript."
+question = "What moves the drift of k to t and of long runs of e along a line: a step with every word, or only when a word with a gallows is written?"
+measure = "Two slopes of the share of t (and of runs of two or more e, and of words beginning with q) among gallows words that are not first or last in their line, fitted together inside the line with the line mean taken off: per use (each further gallows word before it) and per word (each further word before it)."
+null = "The marks and runs of the counted words of a line dealt among their places in the line (500 deals)."
+control = "Both machines written into the lines of language B with the steps of the manuscript, 10 texts and 200 deals, seen = under 1 %: the stepping rules are seen (by use 7 of 10, by word 8 of 10, by use with others back 10 of 10), first only is not; but the planted texts had no seam, and a stateless word chain reproduces the give-back fully and the loss for 60 %, so the control did not hold for the manuscript."
+script = "data/results/2026-12-24_lab_drift_clock/machine.py"
+verdict = "open"
+result = "Run of 2 or more e per use -0.058 / -0.060 (z -5.26 / -5.33, 0/500) in ZL / IT, per word +0.018 / +0.019; but a word chain without state gives the give-back fully and the loss for 60 % (above the chain z -2.4 / -1.3); the drift of k to t (+0.012 / +0.007 per use, z +1.02 / +0.62) and the loss of q undecided."
+facts = []
+scripts = ["data/results/2026-12-24_lab_drift_clock/machine.py"]
+files = ["data/results/2026-12-24_lab_drift_clock/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/fable_astrolab/2026-12-24_drift_clock), author fable_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

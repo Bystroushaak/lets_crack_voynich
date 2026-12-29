@@ -2,15 +2,15 @@
 
 ```toml
 kod = "I644"
-datum = "2026-12-21"
-verdikt = "partly"
+date = "2026-12-21"
+verdict = "partly"
 teorie = "inverze_substituci"
-skript = "data/results/2026-12-21_pair_substitution_inversion/pair_substitution_inversion.py"
+script = "data/results/2026-12-21_pair_substitution_inversion/pair_substitution_inversion.py"
 plan = "data/results/2026-12-21_pair_substitution_inversion/plan.md"
 vstup = "box.sources.wheel.glyphs (Rings 1, 3, 4: 118 items, 150 written 2-unit pairs), box.sources.pages (zl & it, all non-f57v loci P/L/C/R, CANON alphabet)"
 vystup = "hole_enrichment_results.tsv, pair_inversion_results.tsv, pair_inversion_contexts.tsv, hidden_spaces_results.tsv, pair_inversion_f57v.svg"
 nuly = "200x BOOK_TYPE_SAMPLE & 200x WHEEL_UNIT_SHUF (Part 1); 200x ORDINARY_WHEEL_CTRL, 200x BOOK_PAIR_CTRL, 200x PAIR_LABEL_PERM (Part 2); 200x WHEEL_UNIT_SHUF (Part 3)"
-kontrola = "Purely synthetic controls: PLANT_HOLE_100/50 (Part 1: 200/200 vs BOOK_TYPE_SAMPLE), PLANT_SPACE_100/50 (Part 3: 200/200 vs WHEEL_UNIT_SHUF), PLANT_SUB_100/50 (Part 2: fails gate -> Part 2 marked not evaluable; confirmed by post-hoc 5-disjoint-pair check); 3/3 startup sanity checks passed 100%"
+control = "Purely synthetic controls: PLANT_HOLE_100/50 (Part 1: 200/200 vs BOOK_TYPE_SAMPLE), PLANT_SPACE_100/50 (Part 3: 200/200 vs WHEEL_UNIT_SHUF), PLANT_SUB_100/50 (Part 2: fails gate -> Part 2 marked not evaluable; confirmed by post-hoc 5-disjoint-pair check); 3/3 startup sanity checks passed 100%"
 metriky = "MEAN_LOG_OE, HOLE_FRAC_025 (Part 1); MEAN_TOP1_SHARE, STABLE_70_FRAC, CROSS_ITEM_CONSIST (Part 2); MEAN_LOG_CR_RATIO, SEAM_DOM_FRAC (Part 3)"
 prah = "PLANT_100 >= 196/200 on primary nulls (evaluability gate); real >= 196/200 in both ZL and IT"
 seed = 20261221

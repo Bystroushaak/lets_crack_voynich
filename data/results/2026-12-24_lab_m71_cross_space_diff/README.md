@@ -1,22 +1,22 @@
 # M71 (task-08, Family F4): Cross-Space Unit & Differential Rotation Cipher
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m71_cross_space_diff"
-rodina = "astrolab_lab"
-co = "A reversible cipher over folded17 Latin with plaintext across spaces (Branch A) or in the differential step (Branch B): four such machines, run through legacy and second-order detectors on Currier B."
-otazka = "Can such a cipher slip past ParaF5_rare, explain the forward leak E->M|(f, P2!='') of M40, and survive dedicated second-order detectors on ZL and IT?"
-mira = "Permutation-invariant second-order mutual information in mbit: D_DIFF_W = I(C_{t-1}; C_{t+1} | w_t) and D_CROSS_EM = I(E_{t-1}; M_{t+1} | M_t, E_t), excluding literal ABA, with p as the count of nulls reaching the value out of 30."
-nula = "Matched first-order Markov nulls CHAIN_WORDS_GLOBAL and CHAIN_WORDS_FOLIO with exact line lengths, real Currier B transitions and zero second-order carry."
-kontrola = "Round-trip was verified at 100% on all four machines over all 2,478 Currier B lines; no planted-signal calibration other than the Markov nulls is stated in RESULT.md."
-skript = "data/results/2026-12-24_lab_m71_cross_space_diff/machine.py"
-verdikt = "no"
-vysledek = "Both branches slip past ParaF5_rare (-0.18 to +0.26 pp) and produce the M40 leak (+9 to +58 mbit), but F4_A1 leaves D_CROSS_EM +167.4 mbit (0/30) against Currier B +13.1 / +17.8 and the null +14.7 / +16.3, and F4_B1/B2 leave D_DIFF_W +20.1 / +49.0 mbit (0/30) with E->P and TTR1k destroyed."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m71_cross_space_diff/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m71_cross_space_diff/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m71_cross_space_diff"
+family = "astrolab_lab"
+what = "A reversible cipher over folded17 Latin with plaintext across spaces (Branch A) or in the differential step (Branch B): four such machines, run through legacy and second-order detectors on Currier B."
+question = "Can such a cipher slip past ParaF5_rare, explain the forward leak E->M|(f, P2!='') of M40, and survive dedicated second-order detectors on ZL and IT?"
+measure = "Permutation-invariant second-order mutual information in mbit: D_DIFF_W = I(C_{t-1}; C_{t+1} | w_t) and D_CROSS_EM = I(E_{t-1}; M_{t+1} | M_t, E_t), excluding literal ABA, with p as the count of nulls reaching the value out of 30."
+null = "Matched first-order Markov nulls CHAIN_WORDS_GLOBAL and CHAIN_WORDS_FOLIO with exact line lengths, real Currier B transitions and zero second-order carry."
+control = "Round-trip was verified at 100% on all four machines over all 2,478 Currier B lines; no planted-signal calibration other than the Markov nulls is stated in RESULT.md."
+script = "data/results/2026-12-24_lab_m71_cross_space_diff/machine.py"
+verdict = "no"
+result = "Both branches slip past ParaF5_rare (-0.18 to +0.26 pp) and produce the M40 leak (+9 to +58 mbit), but F4_A1 leaves D_CROSS_EM +167.4 mbit (0/30) against Currier B +13.1 / +17.8 and the null +14.7 / +16.3, and F4_B1/B2 leave D_DIFF_W +20.1 / +49.0 mbit (0/30) with E->P and TTR1k destroyed."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m71_cross_space_diff/machine.py"]
+files = ["data/results/2026-12-24_lab_m71_cross_space_diff/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m71_cross_space_diff, lab code M71), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

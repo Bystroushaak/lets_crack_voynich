@@ -1,23 +1,23 @@
 # Which long stretches can the f57v reader write?
 
 ```toml
-jmeno = "intersection"
-datum = 2026-12-14
-rodina = "astra"
-co = "Intersect possible wheel settings across long stretches and trace the common failures to individual spellings"
-otazka = "Can the same two offsets account for most of the manuscript panel, and how much could changing them at every move recover?"
-mira = "Exact coverage, rank, transfer to other folios, paired excess over shuffling and minimal forbidden substrings."
-nula = "Shuffle the groups of each stretch once, scan the same settings, select on one folio parity and score on the other."
-kontrola = "Generate a matching panel with known offsets. Check previous admission masks, explicit deletions and independent substring counts."
-skript = "data/results/2026-12-14_intersection/report_grid.py"
-skripty = ["data/results/2026-12-14_intersection/audit.py", "data/results/2026-12-14_intersection/batches.py", "data/results/2026-12-14_intersection/bounds.py", "data/results/2026-12-14_intersection/check_grid.py", "data/results/2026-12-14_intersection/grid.cpp", "data/results/2026-12-14_intersection/panel.py", "data/results/2026-12-14_intersection/report_grid.py"]
+name = "intersection"
+date = 2026-12-14
+family = "astra"
+what = "Intersect possible wheel settings across long stretches and trace the common failures to individual spellings"
+question = "Can the same two offsets account for most of the manuscript panel, and how much could changing them at every move recover?"
+measure = "Exact coverage, rank, transfer to other folios, paired excess over shuffling and minimal forbidden substrings."
+null = "Shuffle the groups of each stretch once, scan the same settings, select on one folio parity and score on the other."
+control = "Generate a matching panel with known offsets. Check previous admission masks, explicit deletions and independent substring counts."
+script = "data/results/2026-12-14_intersection/report_grid.py"
+scripts = ["data/results/2026-12-14_intersection/audit.py", "data/results/2026-12-14_intersection/batches.py", "data/results/2026-12-14_intersection/bounds.py", "data/results/2026-12-14_intersection/check_grid.py", "data/results/2026-12-14_intersection/grid.cpp", "data/results/2026-12-14_intersection/panel.py", "data/results/2026-12-14_intersection/report_grid.py"]
 commit = "7d4230fa"
-verdikt = "no"
-vysledek = "Six pairs cover the same 746 of 2,460 stretches. Even unrestricted concatenation leaves the same 1,714 failures. The most frequent obstacles involve i and bench gallows."
-fakta = ["I504", "I505", "I506"]
-soubory = ["audit_run.txt", "blockers.tsv", "bounds_run.txt", "check_grid_run.txt", "controls_run.txt", "grid.tsv", "intersection_run.txt", "panel_run.txt", "per_run.tsv"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "Six pairs cover the same 746 of 2,460 stretches. Even unrestricted concatenation leaves the same 1,714 failures. The most frequent obstacles involve i and bench gallows."
+facts = ["I504", "I505", "I506"]
+files = ["audit_run.txt", "blockers.tsv", "bounds_run.txt", "check_grid_run.txt", "controls_run.txt", "grid.tsv", "intersection_run.txt", "panel_run.txt", "per_run.tsv"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Changing offsets alone cannot repair this reader.** Six settings already write every long stretch that the move vocabulary permits. Even allowing any sequence of its 1,116 distinct emissions leaves the same 1,714 stretches out. The model has a very specific blind spot. All 52 emissions containing `i` use it inside `aiin`. The table has no way to write `ain` or `ir`, even across moves.

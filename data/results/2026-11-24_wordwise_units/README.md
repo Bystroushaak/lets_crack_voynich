@@ -1,21 +1,21 @@
 # 2026-11-24 wordwise_units
 
 ```toml
-jmeno = "wordwise_units"
-datum = 2026-11-24
-co = "The manuscript as a cipher without a state word for word, a word cut into canon units (as many symbols per word as a Latin word has letters), on the path of members without a turn (search of the rows of symbols, battery solver, tests) against the nulls `inside` and `chain`"
-otazka = "Is the manuscript read as a cipher without a state, word for word, where a manuscript word holds as many symbols as a Latin word letters?"
-mira = "bare C_latin, d2, E_covered, E_bits, share of letters in Latin forms of 4 and of 6 or more letters after the path: untwist.searched (Latin, triples, 20 starts), decrypt.solve (one key, the whole text one section); z against the null and the rank among 20 draws. Read = both C and E z >= 5 against both nulls; candidate = read, C and E above all 20 draws of both nulls and forms of 6 or more letters above all draws of `chain`"
-nula = "by the same code, 20 draws each, drawn on the symbols before the search: `inside` (symbols of a word in a new order) and `chain` (a symbol drawn according to the symbol before it, separately inside a word and across a space; word lengths kept)"
-kontrola = "prediction in `wordwise_units_plan.txt` before the run; passed entirely. Latin word for word (own word lengths on the lines of the manuscript): read, lower z 8.2, letters back 1.00. Latin chopped into the words of the manuscript (across word boundaries): read, 13.8. Latin word for word with 2 to 3 homophones by the neighbouring letter (42 kinds of symbols): read, 5.8, letters back 0.99. All three above all 20 draws of both nulls and they fulfil the rule of a candidate. Noise: ne (z 1.6 and −0.1). A text from a chain of pairs: ne against `chain` (z 0.2 and 0.9)"
-skript = "workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py (`--set units`); nulls scripts/box/battery/decrypt.py"
+name = "wordwise_units"
+date = 2026-11-24
+what = "The manuscript as a cipher without a state word for word, a word cut into canon units (as many symbols per word as a Latin word has letters), on the path of members without a turn (search of the rows of symbols, battery solver, tests) against the nulls `inside` and `chain`"
+question = "Is the manuscript read as a cipher without a state, word for word, where a manuscript word holds as many symbols as a Latin word letters?"
+measure = "bare C_latin, d2, E_covered, E_bits, share of letters in Latin forms of 4 and of 6 or more letters after the path: untwist.searched (Latin, triples, 20 starts), decrypt.solve (one key, the whole text one section); z against the null and the rank among 20 draws. Read = both C and E z >= 5 against both nulls; candidate = read, C and E above all 20 draws of both nulls and forms of 6 or more letters above all draws of `chain`"
+null = "by the same code, 20 draws each, drawn on the symbols before the search: `inside` (symbols of a word in a new order) and `chain` (a symbol drawn according to the symbol before it, separately inside a word and across a space; word lengths kept)"
+control = "prediction in `wordwise_units_plan.txt` before the run; passed entirely. Latin word for word (own word lengths on the lines of the manuscript): read, lower z 8.2, letters back 1.00. Latin chopped into the words of the manuscript (across word boundaries): read, 13.8. Latin word for word with 2 to 3 homophones by the neighbouring letter (42 kinds of symbols): read, 5.8, letters back 0.99. All three above all 20 draws of both nulls and they fulfil the rule of a candidate. Noise: ne (z 1.6 and −0.1). A text from a chain of pairs: ne against `chain` (z 0.2 and 0.9)"
+script = "workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py (`--set units`); nulls scripts/box/battery/decrypt.py"
 commit = "see git log"
-verdikt = "no: the manuscript is not read as a stateless cipher word by word by units of the canon on any of the four axes; no candidate"
-vysledek = "lower of (C and E, both nulls): canon 1.35, cut after `l` 0.45, bench spelled out 0.62, without first lines of paragraphs −1.27; Latin checks 5.8 to 13.8. Bare E of the manuscript 0.45 to 0.59 against the median of `chain` 0.50 to 0.51 (Latin 0.79 to 0.82). Letters in forms of 6 or more letters: manuscript 0.01 to 0.04, Latin 0.43 to 0.47. Canon units stand narrowly above all 20 draws of `chain` (E 0.589 against the highest 0.580), after the cut after `l`, with the bench spelled out and without first lines this vanishes. The score of the search is on all axes above all draws of `chain` (by 0.11 to 0.31 bit per symbol)"
-fakta = ["I398"]
-soubory = ["wordwise_units_plan.txt", "wordwise_units_run.txt", "wordwise_units_part0.jsonl", "wordwise_units_part1.jsonl"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree slovo_1124), 24 Nov 2026 08:49 CET"
+verdict = "no: the manuscript is not read as a stateless cipher word by word by units of the canon on any of the four axes; no candidate"
+result = "lower of (C and E, both nulls): canon 1.35, cut after `l` 0.45, bench spelled out 0.62, without first lines of paragraphs −1.27; Latin checks 5.8 to 13.8. Bare E of the manuscript 0.45 to 0.59 against the median of `chain` 0.50 to 0.51 (Latin 0.79 to 0.82). Letters in forms of 6 or more letters: manuscript 0.01 to 0.04, Latin 0.43 to 0.47. Canon units stand narrowly above all 20 draws of `chain` (E 0.589 against the highest 0.580), after the cut after `l`, with the bench spelled out and without first lines this vanishes. The score of the search is on all axes above all draws of `chain` (by 0.11 to 0.31 bit per symbol)"
+facts = ["I398"]
+files = ["wordwise_units_plan.txt", "wordwise_units_run.txt", "wordwise_units_part0.jsonl", "wordwise_units_part1.jsonl"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree slovo_1124), 24 Nov 2026 08:49 CET"
 ```
 
 **Question.** Continuation of `2026-11-24_wordwise_null`: there the cuts of members `none` made a word of two symbols, so a manuscript word could not be a Latin word. Here a word holds canon units (4 per word on average). The question and the axes were assigned by the wheel agent, not RemoteFox; his words on which it relies: on 20 Nov 2026 "how the fuck do you tell that you found something or not?", on 13 Nov "I want to have confirmed that we will be able to find it when we find it".

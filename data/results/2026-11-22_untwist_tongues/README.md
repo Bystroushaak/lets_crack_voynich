@@ -1,21 +1,21 @@
 # 2026-11-22 untwist_tongues
 
 ```toml
-jmeno = "untwist_tongues"
-datum = 2026-11-23
-co = "Rules of the rotating wheel with a visible turn and word cuts read again with a stronger search (letter triples) and in the 27 medieval languages of the battery (a family for the pool)"
-otazka = "untwist_sweep evaluated the reading by pairs of Latin letters: a third of the pieces were not judged and the deciding step was Latin only. Does the text fall out of the manuscript when the search scores by triples and the language is any of the battery's 27 languages?"
-mira = "As untwist_sweep (place in the row = row of the symbol − turn, the row of each symbol is searched), score by letter triples of the piece's language + homophone channel, half of the starts climb first by pairs. What stands at least 0.15 bit per symbol above the better of the two nulls, and the first piece of each part always, goes through the battery of tests (letters as places in the alphabet order, so that test A can determine the language) and what the search read is stored."
-nula = "Words of each line in a different order, twice; in the candidate check six times, plus words dealt only among places with the same turn."
-kontrola = "Each piece has its own text of its language on the row in a secret random order (Latin and enhg text outside the models, the other languages texts that the models saw); pieces with at least 0.9 letters back are judged. The first piece of a part goes with planted text all the way through. A verification run of Latin and Italian on all machines gave the same numbers. tests/analysis/test_untwist.py, test_untwist_tongues.py"
-skript = "scripts/analysis/slovo/untwist_tongues.py"
+name = "untwist_tongues"
+date = 2026-11-23
+what = "Rules of the rotating wheel with a visible turn and word cuts read again with a stronger search (letter triples) and in the 27 medieval languages of the battery (a family for the pool)"
+question = "untwist_sweep evaluated the reading by pairs of Latin letters: a third of the pieces were not judged and the deciding step was Latin only. Does the text fall out of the manuscript when the search scores by triples and the language is any of the battery's 27 languages?"
+measure = "As untwist_sweep (place in the row = row of the symbol − turn, the row of each symbol is searched), score by letter triples of the piece's language + homophone channel, half of the starts climb first by pairs. What stands at least 0.15 bit per symbol above the better of the two nulls, and the first piece of each part always, goes through the battery of tests (letters as places in the alphabet order, so that test A can determine the language) and what the search read is stored."
+null = "Words of each line in a different order, twice; in the candidate check six times, plus words dealt only among places with the same turn."
+control = "Each piece has its own text of its language on the row in a secret random order (Latin and enhg text outside the models, the other languages texts that the models saw); pieces with at least 0.9 letters back are judged. The first piece of a part goes with planted text all the way through. A verification run of Latin and Italian on all machines gave the same numbers. tests/analysis/test_untwist.py, test_untwist_tongues.py"
+script = "scripts/analysis/slovo/untwist_tongues.py"
 commit = "see git log"
-verdikt = "no: in none of the 27 languages does any rule or cut give text from the manuscript; pieces that came out in the pool 0.25 to 0.35 bit per symbol above their nulls do not stand above the nulls when repeated with six nulls (the score of the text itself differs between search runs by up to 0.4) and read a mixture of letters"
-vysledek = "73,276 pieces, 1,275 core-hours; planted text back for 21,760 of 33,652 Latin ones and for 433 to 1,099 of 1,524 in the other languages; above the 0.15 threshold in Latin 83 pieces, elsewhere 0 to 15, at most +0.353; check of the four highest: text inside the range of the nulls for all."
-fakta = ["I360"]
-soubory = ["untwist_tongues_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
-data_v_gitu = true
-vyplneno = "by hand (write-up, 23 Nov 2026)"
+verdict = "no: in none of the 27 languages does any rule or cut give text from the manuscript; pieces that came out in the pool 0.25 to 0.35 bit per symbol above their nulls do not stand above the nulls when repeated with six nulls (the score of the text itself differs between search runs by up to 0.4) and read a mixture of letters"
+result = "73,276 pieces, 1,275 core-hours; planted text back for 21,760 of 33,652 Latin ones and for 433 to 1,099 of 1,524 in the other languages; above the 0.15 threshold in Latin 83 pieces, elsewhere 0 to 15, at most +0.353; check of the four highest: text inside the range of the nulls for all."
+facts = ["I360"]
+files = ["untwist_tongues_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
+data_in_git = true
+filled = "by hand (write-up, 23 Nov 2026)"
 ```
 
 **Question.** RemoteFox on 22 Nov 2026 (wheel agent's chat): "ok, if you have any ideas, coordinate with the others and put it into the pool". Two ideas of the agent: letter triples instead of pairs as the measure of the search, and languages other than Latin.

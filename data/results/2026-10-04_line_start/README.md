@@ -1,25 +1,25 @@
 # 2026-10-04 line_start
 
 ```toml
-jmeno = "line_start"
-datum = 2026-10-04
+name = "line_start"
+date = 2026-10-04
 datum_zdroj = "git: commit 428281b8, which added the oldest file"
-rodina = ""
-co = "What a line begins with: a word with a start, or a bare one?"
-otazka = "How does a line begin: with a word that has its beginning, or with a bare one? (RemoteFox, 4 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/line_start.py"
-skripty = ["scripts/archive/analysis/line_start.py"]
+family = ""
+what = "What a line begins with: a word with a start, or a bare one?"
+question = "How does a line begin: with a word that has its beginning, or with a bare one? (RemoteFox, 4 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/line_start.py"
+scripts = ["scripts/archive/analysis/line_start.py"]
 commit = "428281b8"
-verdikt = "this is done in most lines"
-vysledek = "this is done in most lines. A line begins with a word with a start or a gallows in 84 % of cases, a word inside a line in 60 % (first word of a line with a start 75 %, inside 51 %); the same in all three hands (75, 74, 77 %)."
+verdict = "this is done in most lines"
+result = "this is done in most lines. A line begins with a word with a start or a gallows in 84 % of cases, a word inside a line in 60 % (first word of a line with a start 75 %, inside 51 %); the same in all three hands (75, 74, 77 %)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: What a line begins with: a word with a start, or a bare one?"
-fakta = []
-soubory = ["line_start_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["line_start_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 What a line begins with: a word with a start, or a bare one?

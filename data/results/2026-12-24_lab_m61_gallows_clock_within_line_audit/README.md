@@ -1,22 +1,22 @@
 # M61: Strict Within-Line (`line_id` FE) Audit of the Gallows-Only Clock
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m61_gallows_clock_within_line_audit"
-rodina = "astrolab_lab"
-co = "A strict within-line (line_id fixed-effects) audit of M60's gallows-only clock for t/(k+t), has_ee and end_edy on Currier B and A, with the 100 % reversible M61GallowsClockWheel (2,333 lines each) and a 300x within-line permutation."
-otazka = "Did M60's 9-sigma gallows-only clock reflect a genuine within-line ratchet ticking on prior gallows, or a between-line total_gal composition confound?"
-mira = "b_G and b_O (z) for t/(k+t), has_ee and end_edy under LINE_FE on w1..w_{-2} and on the pure interior w2..w_{-3}, ZL / IT, plus the fixed total_gal = 5 curve."
-nula = "Strict 300x within-line permutation (pG, pDiff)."
-kontrola = "Calibration wheel M61GallowsClockWheel, 100 % RT on 2,333 lines each: PLANT_PURE_GAL recovered under LINE_FE (t b_G +4.80, z +10.7), and the confound plant PLANT_LINE_COMP gives LINE_FE b_G -0.04 (z -0.1), i.e. 0.0; passed."
-skript = "data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"
-verdikt = "holds"
-vysledek = "Under LINE_FE t/(k+t) b_G +2.80 / +2.73 (z +7.2) and has_ee b_G -2.81 / -2.72 (z -8.1) on ZL / IT, pG = 0/300, has_ee and end_edy pDiff = 0 / 0; the author calls it CONFIRMED, not a between-line total_gal confound."
-fakta = ["I680"]
-skripty = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m61_gallows_clock_within_line_audit"
+family = "astrolab_lab"
+what = "A strict within-line (line_id fixed-effects) audit of M60's gallows-only clock for t/(k+t), has_ee and end_edy on Currier B and A, with the 100 % reversible M61GallowsClockWheel (2,333 lines each) and a 300x within-line permutation."
+question = "Did M60's 9-sigma gallows-only clock reflect a genuine within-line ratchet ticking on prior gallows, or a between-line total_gal composition confound?"
+measure = "b_G and b_O (z) for t/(k+t), has_ee and end_edy under LINE_FE on w1..w_{-2} and on the pure interior w2..w_{-3}, ZL / IT, plus the fixed total_gal = 5 curve."
+null = "Strict 300x within-line permutation (pG, pDiff)."
+control = "Calibration wheel M61GallowsClockWheel, 100 % RT on 2,333 lines each: PLANT_PURE_GAL recovered under LINE_FE (t b_G +4.80, z +10.7), and the confound plant PLANT_LINE_COMP gives LINE_FE b_G -0.04 (z -0.1), i.e. 0.0; passed."
+script = "data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"
+verdict = "holds"
+result = "Under LINE_FE t/(k+t) b_G +2.80 / +2.73 (z +7.2) and has_ee b_G -2.81 / -2.72 (z -8.1) on ZL / IT, pG = 0/300, has_ee and end_edy pDiff = 0 / 0; the author calls it CONFIRMED, not a between-line total_gal confound."
+facts = ["I680"]
+scripts = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py"]
+files = ["data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-24_m61_gallows_clock_within_line_audit, lab code M61), author neon_astrolab, 24 Dec 2026. A measurement, not reviewed; no fact code.

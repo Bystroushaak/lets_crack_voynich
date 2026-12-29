@@ -1,23 +1,23 @@
 # Fixed sign steps cannot exactly connect the margins on three pages (I548)
 
 ```toml
-datum = 2026-12-16
-jmeno = "pointer17"
-rodina = "astra"
-co = "Check whether the margin records a pre-line pointer on a counted copy of ring 2."
-otazka = "Can arbitrary fixed movements per written unit, word and line connect successive observed positions on three pages?"
-mira = "Rank over the field of 17 residues, exact compatibility and minimum exceptions up to three events."
-nula = "199 shuffles within runs. Post hoc independent and page-shuffled margins with and without selection of readings."
-kontrola = "Planted steps with zero, one or two errors, independent rank and support enumeration, all 6144 written choices."
-skript = "data/results/2026-12-16_pointer17/run.py"
-verdikt = "no"
-vysledek = "Each page separately allows any column. No shared exact solution across the listed readings. Five CANON choices need one exception, a common result on unrelated margins."
-fakta = ["I548"]
-skripty = ["data/results/2026-12-16_pointer17/gaps.py", "data/results/2026-12-16_pointer17/linear.py", "data/results/2026-12-16_pointer17/run.py", "data/results/2026-12-16_pointer17/audit.py", "data/results/2026-12-16_pointer17/alternatives.py", "data/results/2026-12-16_pointer17/selection.py", "data/results/2026-12-16_pointer17/supports.py", "data/results/2026-12-16_pointer17/test_linear.py"]
+date = 2026-12-16
+name = "pointer17"
+family = "astra"
+what = "Check whether the margin records a pre-line pointer on a counted copy of ring 2."
+question = "Can arbitrary fixed movements per written unit, word and line connect successive observed positions on three pages?"
+measure = "Rank over the field of 17 residues, exact compatibility and minimum exceptions up to three events."
+null = "199 shuffles within runs. Post hoc independent and page-shuffled margins with and without selection of readings."
+control = "Planted steps with zero, one or two errors, independent rank and support enumeration, all 6144 written choices."
+script = "data/results/2026-12-16_pointer17/run.py"
+verdict = "no"
+result = "Each page separately allows any column. No shared exact solution across the listed readings. Five CANON choices need one exception, a common result on unrelated margins."
+facts = ["I548"]
+scripts = ["data/results/2026-12-16_pointer17/gaps.py", "data/results/2026-12-16_pointer17/linear.py", "data/results/2026-12-16_pointer17/run.py", "data/results/2026-12-16_pointer17/audit.py", "data/results/2026-12-16_pointer17/alternatives.py", "data/results/2026-12-16_pointer17/selection.py", "data/results/2026-12-16_pointer17/supports.py", "data/results/2026-12-16_pointer17/test_linear.py"]
 commit = "cd065f9e"
-soubory = ["gaps.tsv", "full_canon.tsv", "full_eva.tsv", "fixed_canon.tsv", "fixed_eva.tsv", "summary.tsv", "run.txt", "contradictions.tsv", "witnesses.tsv", "shuffles.tsv", "supports.txt", "pages.tsv", "controls.tsv", "audit.txt", "alternatives.txt", "one_event.tsv", "selection.tsv", "selection.txt"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["gaps.tsv", "full_canon.tsv", "full_eva.tsv", "fixed_canon.tsv", "fixed_eva.tsv", "summary.tsv", "run.txt", "contradictions.tsv", "witnesses.tsv", "shuffles.tsv", "supports.txt", "pages.tsv", "controls.tsv", "audit.txt", "alternatives.txt", "one_event.tsv", "selection.tsv", "selection.txt"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **Fitting one page is free in this model.** On each of f49v, f76r and f66r

@@ -1,25 +1,25 @@
 # 2026-10-26 sieve_word_length_gate
 
 ```toml
-jmeno = "sieve_word_length_gate"
-datum = 2026-10-26
+name = "sieve_word_length_gate"
+date = 2026-10-26
 datum_zdroj = "git: commit 35aacdf5, which added the oldest file"
-rodina = ""
-co = "Sieve measure 4: axis F into the manuscript's regime (I205)"
-otazka = "over real cores of the space (l2xd, floor-1 survivors, a uniform sample by the space's permutation), for every unit C x null mode x F of sieve_grammar.F_GRID: the text's M22, and whether it lies inside the manuscript's band of its hand (sieve_axes.bands, the run's band: canon reading, hull over both bench readings). And the analytic floor: with inside nulls every letter's piece draws F/(1-F) null pieces on average, so a word of n pieces of mean length L has about n L / (1-F) coarse symbols."
-mira = "share of texts inside the band per cell (C x null x F); min M22 over the cores per cell; the core's static mean piece length (sieve_axes.static \"length\")."
-nula = "none: a descriptive scan of what the generator writes."
-kontrola = "the manuscript's band itself (printed per hand)."
-skript = "scripts/archive/sieve_word_length_gate.py"
-skripty = ["scripts/archive/sieve_word_length_gate.py"]
+family = ""
+what = "Sieve measure 4: axis F into the manuscript's regime (I205)"
+question = "over real cores of the space (l2xd, floor-1 survivors, a uniform sample by the space's permutation), for every unit C x null mode x F of sieve_grammar.F_GRID: the text's M22, and whether it lies inside the manuscript's band of its hand (sieve_axes.bands, the run's band: canon reading, hull over both bench readings). And the analytic floor: with inside nulls every letter's piece draws F/(1-F) null pieces on average, so a word of n pieces of mean length L has about n L / (1-F) coarse symbols."
+measure = "share of texts inside the band per cell (C x null x F); min M22 over the cores per cell; the core's static mean piece length (sieve_axes.static \"length\")."
+null = "none: a descriptive scan of what the generator writes."
+control = "the manuscript's band itself (printed per hand)."
+script = "scripts/archive/sieve_word_length_gate.py"
+scripts = ["scripts/archive/sieve_word_length_gate.py"]
 commit = "35aacdf5"
-verdikt = "check failed"
-vysledek = "check failed. Within the manuscript yes (the plant passes, negative machines fail in all three hands, the manuscript lies in the bands); within the plants no: a garbled machine passes 9 of 23, substitution 8 of 23, blind 3 of 23, foreign plants with the same scribe 43.5 % of pairs, with drawn scribes the plant passes only 10 of 23. The kept set (13 conditions) is selected only by the success of plants of the same scribe model, so exactly the discriminating conditions dropped out: a sieve of the scribe, not of the mechanism."
+verdict = "check failed"
+result = "check failed. Within the manuscript yes (the plant passes, negative machines fail in all three hands, the manuscript lies in the bands); within the plants no: a garbled machine passes 9 of 23, substitution 8 of 23, blind 3 of 23, foreign plants with the same scribe 43.5 % of pairs, with drawn scribes the plant passes only 10 of 23. The kept set (13 conditions) is selected only by the success of plants of the same scribe model, so exactly the discriminating conditions dropped out: a sieve of the scribe, not of the mechanism."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sieve measure 4: axis F into the manuscript's regime (I205)"
-fakta = []
-soubory = ["sieve_word_length_gate_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["sieve_word_length_gate_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Sieve measure 4: axis F into the manuscript's regime (I205)

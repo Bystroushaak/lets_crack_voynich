@@ -1,26 +1,26 @@
 # Radial Ring-Switching of 1-Substitution Rhyming Neighbors on Physical `f57v` (`rym_stridani_prstencu`) (I632)
 
 ```toml
-datum = "2026-12-21"
-jmeno = "rhyme_radial_ring_switch"
-rodina = "rhyme_radial"
-co = "Direct physical f57v test of open theory rym_stridani_prstencu (RemoteFox 31 Oct - 1 Nov 2026; box.sources.wheel.glyphs + box.wheel.arcs): whether 1-substitution rhyming neighbors on the same manuscript line draw their differing single unit (Track A) or contextual piece len >= 2 (Track B) from items standing radially above each other across different rings (r_1 != r_2) at drawn alignment (Delta=0) or at a single fixed relative rotation Delta* (Track C, odd->even)"
-otazka = "Do 1-substitution rhyming neighbors on the same line (e.g. otar/okar, qokeedy/qoteedy, chedy/shedy) take their differing unit or contextual piece (len >= 2) from items standing radially above each other across different rings of physical f57v more often than under 200x RING_ROT, DEALT_MATCHED, and NON_ADJ_SAME_PAGE?"
-mira = "Pre-registered H_rhyme_radial_switch (>=196/200 against all 3 nulls in both ZL_B and IT_B; Currier A reported alongside): Track A single-unit glyph_density, Track B contextual piece_density & piece_any5 (<=5 deg), Track C odd->even fixed Delta* piece_density & glyph_density across (R1,R3), (R1,R4), (R3,R4), and D12_34"
-nula = "200x RING_ROT (independent uniform rotation of each ring), 200x DEALT_MATCHED (whole-item circular shuffle preserving item spans), 200x NON_ADJ_SAME_PAGE (same per-page count of non-adjacent 1-sub rhymes on the same page)"
-kontrola = "Three 50%-wheel / 50%-noise controls on ZL_B per-page counts: PLANT_PIECE_0 passes Track B 200/200 on density (14.66% vs 5.23-5.50%) and 199-200/200 on any5 (79.86% vs 53.4-56.2%); PLANT_GLYPH_0 misses Track A gate (144-159/200 -> Track A marked not evaluable); PLANT_PIECE_90 blindly recovers exact Delta*=90 deg and passes DEAL 200/200 (20.85% vs 11.31%) but misses NA (10/200 vs 25.57% -> Track C against NA underpowered on R1_R4)"
-skript = "data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_ring_switch.py"
-verdikt = "partly"
-vysledek = "Partial test of rym_stridani_prstencu: the theory's own single-sign form (k<->t on different rings at one angle) is not evaluable here (Track A control PLANT_GLYPH_0 fails its gate at 144-159/200; motivating k<->t sits at 4.38% ROT 81/200, DEAL 86/200); the contextual-piece form (Track B, len >= 2, drawn alignment Delta=0, where PLANT_PIECE_0 passes 199-200/200 on all 3 nulls) is cleanly refuted on Currier B (density 5.63%/5.71% ROT 124 DEAL 125-126 NA 141-159; any5 64.82%/64.66% ROT 148-157 DEAL 154-167 NA 196-199) and Currier A (4.61%/4.38%, 50-145/200); the free-Delta form (Track C, odd->even) is refuted against dealt rings (0/4 real Currier B ring pairs pass both transcriptions; PLANT_PIECE_90 passes DEAL 200/200 at exact Delta*=90 deg) and underpowered against non-adjacent pairs on R1_R4 (PLANT_PIECE_90 NA 10/200)."
-fakta = ["I632"]
-skripty = ["data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_ring_switch.py"]
-soubory = [
+date = "2026-12-21"
+name = "rhyme_radial_ring_switch"
+family = "rhyme_radial"
+what = "Direct physical f57v test of open theory rym_stridani_prstencu (RemoteFox 31 Oct - 1 Nov 2026; box.sources.wheel.glyphs + box.wheel.arcs): whether 1-substitution rhyming neighbors on the same manuscript line draw their differing single unit (Track A) or contextual piece len >= 2 (Track B) from items standing radially above each other across different rings (r_1 != r_2) at drawn alignment (Delta=0) or at a single fixed relative rotation Delta* (Track C, odd->even)"
+question = "Do 1-substitution rhyming neighbors on the same line (e.g. otar/okar, qokeedy/qoteedy, chedy/shedy) take their differing unit or contextual piece (len >= 2) from items standing radially above each other across different rings of physical f57v more often than under 200x RING_ROT, DEALT_MATCHED, and NON_ADJ_SAME_PAGE?"
+measure = "Pre-registered H_rhyme_radial_switch (>=196/200 against all 3 nulls in both ZL_B and IT_B; Currier A reported alongside): Track A single-unit glyph_density, Track B contextual piece_density & piece_any5 (<=5 deg), Track C odd->even fixed Delta* piece_density & glyph_density across (R1,R3), (R1,R4), (R3,R4), and D12_34"
+null = "200x RING_ROT (independent uniform rotation of each ring), 200x DEALT_MATCHED (whole-item circular shuffle preserving item spans), 200x NON_ADJ_SAME_PAGE (same per-page count of non-adjacent 1-sub rhymes on the same page)"
+control = "Three 50%-wheel / 50%-noise controls on ZL_B per-page counts: PLANT_PIECE_0 passes Track B 200/200 on density (14.66% vs 5.23-5.50%) and 199-200/200 on any5 (79.86% vs 53.4-56.2%); PLANT_GLYPH_0 misses Track A gate (144-159/200 -> Track A marked not evaluable); PLANT_PIECE_90 blindly recovers exact Delta*=90 deg and passes DEAL 200/200 (20.85% vs 11.31%) but misses NA (10/200 vs 25.57% -> Track C against NA underpowered on R1_R4)"
+script = "data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_ring_switch.py"
+verdict = "partly"
+result = "Partial test of rym_stridani_prstencu: the theory's own single-sign form (k<->t on different rings at one angle) is not evaluable here (Track A control PLANT_GLYPH_0 fails its gate at 144-159/200; motivating k<->t sits at 4.38% ROT 81/200, DEAL 86/200); the contextual-piece form (Track B, len >= 2, drawn alignment Delta=0, where PLANT_PIECE_0 passes 199-200/200 on all 3 nulls) is cleanly refuted on Currier B (density 5.63%/5.71% ROT 124 DEAL 125-126 NA 141-159; any5 64.82%/64.66% ROT 148-157 DEAL 154-167 NA 196-199) and Currier A (4.61%/4.38%, 50-145/200); the free-Delta form (Track C, odd->even) is refuted against dealt rings (0/4 real Currier B ring pairs pass both transcriptions; PLANT_PIECE_90 passes DEAL 200/200 at exact Delta*=90 deg) and underpowered against non-adjacent pairs on R1_R4 (PLANT_PIECE_90 NA 10/200)."
+facts = ["I632"]
+scripts = ["data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_ring_switch.py"]
+files = [
   "data/results/2026-12-21_rhyme_radial_ring_switch/plan.md",
   "data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_tracks_ab.tsv",
   "data/results/2026-12-21_rhyme_radial_ring_switch/rhyme_radial_track_c.tsv",
 ]
-data_v_gitu = true
-vyplneno = true
+data_in_git = true
+filled = true
 ```
 
 Directly loads exact glyph-span intervals from `box.sources.wheel.glyphs(ring)` (`rings = 1, 2, 3, 4`) and uses `box.wheel.arcs`. Pre-registration: [plan.md](plan.md) (committed before code at `e111fde5`, seed `20261221`, zero parameter deviations). `ZL` and `IT` are two transcriptions of the same manuscript sites (transcription independence, not independent replication). Directly tests the open theory `rym_stridani_prstencu` in `docs/teorie/teorie.toml` (left open by `I249` and `I304`).

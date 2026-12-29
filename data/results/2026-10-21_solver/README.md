@@ -1,15 +1,15 @@
 # 2026-10-21 solver
 
 ```toml
-[rodina]
+[family]
 id = "solver"
-datum = 2026-10-21
+date = 2026-10-21
 title = "reverse solver"
 description = "not written"
 zdroj = "docs/distributed/rodiny/rodiny.toml"
 listy = ["2026-10-21_solver_kolo_check", "2026-10-21_solver_kolo_check_frame_tries", "2026-10-21_solver_kolo_check_sieve_tries", "2026-10-21_solver_kolo_check_tries", "2026-10-21_solver_kolo_narrow17", "2026-10-22_solver_kolo_motion", "2026-10-22_solver_kolo_motion_check"]
-soubory = []
-vyplneno = "auto"
+files = []
+filled = "auto"
 ```
 
 Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.

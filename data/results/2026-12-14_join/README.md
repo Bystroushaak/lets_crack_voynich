@@ -1,23 +1,23 @@
 # Joining q intervals and testing a second unvoiced move
 
 ```toml
-jmeno = "join"
-datum = 2026-12-14
-rodina = "astra"
-co = "Fixed input strings on continuous spans and extensions of a partial Latin key"
-otazka = "Can the same input assignments carry through overlapping pairs, and does leaving one movement unvoiced predict new spellings?"
-mira = "Full input tables, dictionary fits, shared key positions and conflicting sets of possible inputs."
-nula = "Free inputs, alternate omitted positions and shuffled assignments to the same fourteen slots."
-kontrola = "Direct counting, replay using absolute spokes and independent enumeration of both sides of the qoty conflict."
-skript = "data/results/2026-12-14_join/joined.py"
-skripty = ["data/results/2026-12-14_join/join_abs.cpp", "data/results/2026-12-14_join/join_check.py", "data/results/2026-12-14_join/join_conflict.py", "data/results/2026-12-14_join/join_extra.py", "data/results/2026-12-14_join/join_follow.py", "data/results/2026-12-14_join/join_hold.py", "data/results/2026-12-14_join/join_lex.py", "data/results/2026-12-14_join/join_score.py", "data/results/2026-12-14_join/join_test.py", "data/results/2026-12-14_join/joined.py"]
+name = "join"
+date = 2026-12-14
+family = "astra"
+what = "Fixed input strings on continuous spans and extensions of a partial Latin key"
+question = "Can the same input assignments carry through overlapping pairs, and does leaving one movement unvoiced predict new spellings?"
+measure = "Full input tables, dictionary fits, shared key positions and conflicting sets of possible inputs."
+null = "Free inputs, alternate omitted positions and shuffled assignments to the same fourteen slots."
+control = "Direct counting, replay using absolute spokes and independent enumeration of both sides of the qoty conflict."
+script = "data/results/2026-12-14_join/joined.py"
+scripts = ["data/results/2026-12-14_join/join_abs.cpp", "data/results/2026-12-14_join/join_check.py", "data/results/2026-12-14_join/join_conflict.py", "data/results/2026-12-14_join/join_extra.py", "data/results/2026-12-14_join/join_follow.py", "data/results/2026-12-14_join/join_hold.py", "data/results/2026-12-14_join/join_lex.py", "data/results/2026-12-14_join/join_score.py", "data/results/2026-12-14_join/join_test.py", "data/results/2026-12-14_join/joined.py"]
 commit = "cbff7308"
-verdikt = "partly"
-vysledek = "At a five-token vocabulary threshold only omission of the second input leaves a base after sixteen spellings and the additional pairs. Another bridge and incompatible readings of qoty restrict this fitted table."
-fakta = ["I472", "I473", "I474"]
-soubory = ["join_check_run.txt", "join_conflict_run.txt", "join_extra_run.txt", "join_follow_run.txt", "join_hold_run.txt", "join_lex_run.txt", "join_score_run.txt", "join_test_run.txt", "joined_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "At a five-token vocabulary threshold only omission of the second input leaves a base after sixteen spellings and the additional pairs. Another bridge and incompatible readings of qoty restrict this fitted table."
+facts = ["I472", "I473", "I474"]
+files = ["join_check_run.txt", "join_conflict_run.txt", "join_extra_run.txt", "join_follow_run.txt", "join_hold_run.txt", "join_lex_run.txt", "join_score_run.txt", "join_test_run.txt", "joined_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** In the [repeated interval study](../2026-12-14_echo/README.md), 38 choices of three inputs allowed some fixed assignment across ten spellings. All 38 can also keep their settings through the readable longer spans. Leaving the second move of each spelling out of the Latin word yields a family of sixteen-spelling fits sharing 14 of 17 letters. The fits disagree with another short piece of text. Given the fitted anchors, the sets of possible inputs for `qoty` on f58v.32 and f79r.9 are disjoint without applying a dictionary to `qoty`.

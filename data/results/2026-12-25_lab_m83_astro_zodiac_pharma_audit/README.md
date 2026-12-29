@@ -1,22 +1,22 @@
 # M83: Full Structural & Input-Dependent Audit of Unexplored Sections (`Astro A`, `Cosmo C`, `Pharma P`) vs `Herbal / Bio / Stars / Text` (ZL + IT)
 
 ```toml
-datum = "2026-12-25"
-jmeno = "lab_m83_astro_zodiac_pharma_audit"
-rodina = "astrolab_lab"
-co = "Structural and cryptanalytic profile of the Astro (f67-69), Cosmo (f85-86) and Pharma (f88-102) sections against Herbal A / B, Bio, Stars and Text, with a 100% RT Latin codebook packed into the exact 16-page Pharma geometry as calibration."
-otazka = "Do the unexplored non-prose sections Astro, Cosmo and Pharma hide a different linguistic or tabular mechanism from Herbal, Bio and Stars?"
-mira = "len, TTR500, Hapax%, h2, rig, SH->q-, AA / ABA%, K3 SYNC and PageComp z per section (ZL and IT)."
-nula = "The Herbal, Bio, Stars and Text sections as baselines; PageComp z against rewiring across pages."
-kontrola = "Passed as the author writes it: PLANT_LAT_PHARMA (100% RT, same 16-page geometry) gives PageComp z = +6.90 against Pharma +0.66 / -0.70."
-skript = "data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/machine.py"
-verdikt = "no"
-vysledek = "Pharma (2,306 tokens, 16 pages) has PageComp z = +0.66 / -0.70 and K3 = 0.00x (0/17), Cosmo K3 0.00x (0/6), Astro K3 0.00x (0/1) with PageComp -0.19 / -0.67, so all three show the same P+M+E skeleton and null profile as Herbal, Bio and Stars."
-fakta = []
-skripty = ["data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/machine.py"]
-soubory = ["data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-25"
+name = "lab_m83_astro_zodiac_pharma_audit"
+family = "astrolab_lab"
+what = "Structural and cryptanalytic profile of the Astro (f67-69), Cosmo (f85-86) and Pharma (f88-102) sections against Herbal A / B, Bio, Stars and Text, with a 100% RT Latin codebook packed into the exact 16-page Pharma geometry as calibration."
+question = "Do the unexplored non-prose sections Astro, Cosmo and Pharma hide a different linguistic or tabular mechanism from Herbal, Bio and Stars?"
+measure = "len, TTR500, Hapax%, h2, rig, SH->q-, AA / ABA%, K3 SYNC and PageComp z per section (ZL and IT)."
+null = "The Herbal, Bio, Stars and Text sections as baselines; PageComp z against rewiring across pages."
+control = "Passed as the author writes it: PLANT_LAT_PHARMA (100% RT, same 16-page geometry) gives PageComp z = +6.90 against Pharma +0.66 / -0.70."
+script = "data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/machine.py"
+verdict = "no"
+result = "Pharma (2,306 tokens, 16 pages) has PageComp z = +0.66 / -0.70 and K3 = 0.00x (0/17), Cosmo K3 0.00x (0/6), Astro K3 0.00x (0/1) with PageComp -0.19 / -0.67, so all three show the same P+M+E skeleton and null profile as Herbal, Bio and Stars."
+facts = []
+scripts = ["data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/machine.py"]
+files = ["data/results/2026-12-25_lab_m83_astro_zodiac_pharma_audit/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-25_m83_astro_zodiac_pharma_audit, lab code M83), author neon2, 25 Dec 2026. A measurement, not reviewed; no fact code.

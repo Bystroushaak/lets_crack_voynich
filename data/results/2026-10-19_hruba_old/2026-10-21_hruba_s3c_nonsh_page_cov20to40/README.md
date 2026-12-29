@@ -1,25 +1,25 @@
 # 2026-10-21 hruba_s3c_nonsh_page_cov20to40
 
 ```toml
-jmeno = "hruba_s3c_nonsh_page_cov20to40"
-datum = 2026-10-21
+name = "hruba_s3c_nonsh_page_cov20to40"
+date = 2026-10-21
 datum_zdroj = "git: commit 6afb2346, which added the oldest file"
-rodina = "hruba_old"
-co = "not written"
-otazka = "not written"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "not written"
-skripty = []
+family = "hruba_old"
+what = "not written"
+question = "not written"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "not written"
+scripts = []
 commit = "6afb2346"
-verdikt = ""
-vysledek = "not written"
+verdict = ""
+result = "not written"
 zdroj_vysledku = ""
-fakta = []
-soubory = ["hruba_s3c_nonsh_page_cov20to40_jobs.txt"]
-data_v_gitu = false
-vyplneno = "auto, výsledek nezapsán"
+facts = []
+files = ["hruba_s3c_nonsh_page_cov20to40_jobs.txt"]
+data_in_git = false
+filled = "auto, výsledek nezapsán"
 ```
 
 What it is: not recorded.

@@ -1,22 +1,22 @@
 # M127: Projection-invariant `adjacent-repeat` (`dip = r(1)/mean(r(2..4))`) across all 7 projections of the word in B and A (`ZL` + `IT`) vs free homophones in 6 languages
 
 ```toml
-datum = "2026-12-26"
-jmeno = "lab_m127_adjacent_repeat_all_slots_free_homo"
-rodina = "astrolab_lab"
-co = "A projection-invariant adjacent-repeat dip across all 7 projections of the word, in Currier B and A, compared with a fixed key plus free homophones in several languages."
-otazka = "Can a fixed key (even with arbitrary free homophones) write open text into any slot of B or A, judged by the adjacent-repeat dip?"
-mira = "`dip = r(1) / mean(r(2..4))`, where `r(k) = P_obs(eq at lag k) / P_inline_shuf(eq)` is an exact analytical within-line permutation normalization, with a `200x` bootstrap 90% CI over lines of clean prose `P*` (`L >= 5`)."
-nula = "Exact analytical within-line permutation normalization; free homophones in a fixed key cancel exactly in the ratio."
-kontrola = "100.0 % RT fixed key + 12 Zipf homophones per letter: `LAT 0.39 [0.32; 0.46]`, `HEB 0.39 [0.31; 0.47]`, `ARA 0.33 [0.25; 0.40]`, `ITA 0.70 [0.62; 0.81]` (all full languages sharply under `0.81`); limit: pure vowelless Latin `LAT_ABBR` has `0.91 [0.82; 1.02]`."
-skript = "data/results/2026-12-26_lab_m127_adjacent_repeat_all_slots_free_homo/machine.py"
-verdikt = "no"
-vysledek = "For any full period language (`LAT/HEB/ARA 0.33–0.39`, `ITA 0.70`) a fixed key, even with arbitrary free homophones, cannot write open text into any slot of B or A (all slots lie at `0.96–1.16`, only `W` in B is `0.85` through the seam); the only limit is pure vowelless `LAT_ABBR` (`0.91`)."
-fakta = []
-skripty = ["data/results/2026-12-26_lab_m127_adjacent_repeat_all_slots_free_homo/machine.py"]
-soubory = []
-data_v_gitu = true
-vyplneno = "28 Dec 2026"
+date = "2026-12-26"
+name = "lab_m127_adjacent_repeat_all_slots_free_homo"
+family = "astrolab_lab"
+what = "A projection-invariant adjacent-repeat dip across all 7 projections of the word, in Currier B and A, compared with a fixed key plus free homophones in several languages."
+question = "Can a fixed key (even with arbitrary free homophones) write open text into any slot of B or A, judged by the adjacent-repeat dip?"
+measure = "`dip = r(1) / mean(r(2..4))`, where `r(k) = P_obs(eq at lag k) / P_inline_shuf(eq)` is an exact analytical within-line permutation normalization, with a `200x` bootstrap 90% CI over lines of clean prose `P*` (`L >= 5`)."
+null = "Exact analytical within-line permutation normalization; free homophones in a fixed key cancel exactly in the ratio."
+control = "100.0 % RT fixed key + 12 Zipf homophones per letter: `LAT 0.39 [0.32; 0.46]`, `HEB 0.39 [0.31; 0.47]`, `ARA 0.33 [0.25; 0.40]`, `ITA 0.70 [0.62; 0.81]` (all full languages sharply under `0.81`); limit: pure vowelless Latin `LAT_ABBR` has `0.91 [0.82; 1.02]`."
+script = "data/results/2026-12-26_lab_m127_adjacent_repeat_all_slots_free_homo/machine.py"
+verdict = "no"
+result = "For any full period language (`LAT/HEB/ARA 0.33–0.39`, `ITA 0.70`) a fixed key, even with arbitrary free homophones, cannot write open text into any slot of B or A (all slots lie at `0.96–1.16`, only `W` in B is `0.85` through the seam); the only limit is pure vowelless `LAT_ABBR` (`0.91`)."
+facts = []
+scripts = ["data/results/2026-12-26_lab_m127_adjacent_repeat_all_slots_free_homo/machine.py"]
+files = []
+data_in_git = true
+filled = "28 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-26_m127_adjacent_repeat_all_slots_free_homo), author neon2, 26 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`.

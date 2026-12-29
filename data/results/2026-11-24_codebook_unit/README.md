@@ -1,21 +1,21 @@
 # 2026-11-24 codebook_unit
 
 ```toml
-jmeno = "codebook_unit"
-datum = 2026-11-24
-co = "Unit (wall P3): a text where a manuscript word is a codebook item without a state for a word or syllable of the plaintext (codebook frame × core × ending from the distribution of words of his four pages), measured by the same measures as the manuscript"
-otazka = "Does \"word = codebook item without a state\" produce a seam of the strength of the book and at the same time its other features (bits per word, word linkage, recovery of spaces)? remotefox/remotefox_teorie.md (What fits the data) says that the seam is carried even by a unit of a syllable or a code without a state"
-mira = "seam word_order.seam_bits (I145), margin link_bound on lines without the edge words (I208, seam_without_state), word linkage (MI of neighbouring types without the edge words minus the null), H of type stream_bits (I119, I204), length, number of types, spaces found again (P(space | unit before, after) on alternating blocks of 10 lines: F1 and the share of words found whole)"
-nula = "words of a line shuffled within the line (seam_bits 20 draws, link_bound 20 draws), the same code for all texts"
-kontrola = "hand 2 with words shuffled within the line (seam −0.004, margin −0.004, linkage −0.007); Latin by letters (each substitution of 17 letters without a state)"
-skript = "workbench/b0/2026-11-24_meze/meze_codebook_unit.py"
+name = "codebook_unit"
+date = 2026-11-24
+what = "Unit (wall P3): a text where a manuscript word is a codebook item without a state for a word or syllable of the plaintext (codebook frame × core × ending from the distribution of words of his four pages), measured by the same measures as the manuscript"
+question = "Does \"word = codebook item without a state\" produce a seam of the strength of the book and at the same time its other features (bits per word, word linkage, recovery of spaces)? remotefox/remotefox_teorie.md (What fits the data) says that the seam is carried even by a unit of a syllable or a code without a state"
+measure = "seam word_order.seam_bits (I145), margin link_bound on lines without the edge words (I208, seam_without_state), word linkage (MI of neighbouring types without the edge words minus the null), H of type stream_bits (I119, I204), length, number of types, spaces found again (P(space | unit before, after) on alternating blocks of 10 lines: F1 and the share of words found whole)"
+null = "words of a line shuffled within the line (seam_bits 20 draws, link_bound 20 draws), the same code for all texts"
+control = "hand 2 with words shuffled within the line (seam −0.004, margin −0.004, linkage −0.007); Latin by letters (each substitution of 17 letters without a state)"
+script = "workbench/b0/2026-11-24_meze/meze_codebook_unit.py"
 commit = "see git log"
-verdikt = "no: no stateless encipherer gives the seam and the other features of the book at once; a seam of the strength of hands 2 and 3 is given only by a syllabic encipherer whose frame and ending carry the marginal letters of the syllable, and that one has word linkage 7× to 20× higher and 2 bits less per word"
-vysledek = "seam hands 0.143 / 0.262 / 0.254; word codebook 0.015 to 0.051, syllable 0.045, syllable with edges 0.316; linkage hands 0.044 / 0.125 / 0.074, word codebooks 0.137 to 0.144, syllable 0.962 and 0.965; H of type hands 9.81 / 9.22 / 10.14, word codebooks 9.97 to 9.98, syllable 7.48; words found from spaces hands 0.655 / 0.678 / 0.690, word codebooks 0.567 to 0.759, Latin by letters 0.235"
-fakta = ["I387"]
-soubory = ["codebook_unit_run.txt"]
-data_v_gitu = true
-vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
+verdict = "no: no stateless encipherer gives the seam and the other features of the book at once; a seam of the strength of hands 2 and 3 is given only by a syllabic encipherer whose frame and ending carry the marginal letters of the syllable, and that one has word linkage 7× to 20× higher and 2 bits less per word"
+result = "seam hands 0.143 / 0.262 / 0.254; word codebook 0.015 to 0.051, syllable 0.045, syllable with edges 0.316; linkage hands 0.044 / 0.125 / 0.074, word codebooks 0.137 to 0.144, syllable 0.962 and 0.965; H of type hands 9.81 / 9.22 / 10.14, word codebooks 9.97 to 9.98, syllable 7.48; words found from spaces hands 0.655 / 0.678 / 0.690, word codebooks 0.567 to 0.759, Latin by letters 0.235"
+facts = ["I387"]
+files = ["codebook_unit_run.txt"]
+data_in_git = true
+filled = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
 **Question.** I204: a manuscript word carries 9 to 10 bits as a type, almost like a Latin word. `seam_without_state` showed that the seam of hands 2 and 3 is not produced by any cipher without a state by letters; the row "unit of 3 letters without a state 0.23" (`latin ends 3`) stands behind the sentence from his theory page that the seam is carried even by a unit of a syllable or a code without a state. Here it is a codebook, not `latin ends 3`.

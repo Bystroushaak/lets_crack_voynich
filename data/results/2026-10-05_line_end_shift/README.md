@@ -1,25 +1,25 @@
 # 2026-10-05 line_end_shift
 
 ```toml
-jmeno = "line_end_shift"
-datum = 2026-10-05
+name = "line_end_shift"
+date = 2026-10-05
 datum_zdroj = "git: commit e1b6dbbc, which added the oldest file"
-rodina = ""
-co = "Is a sign added at the end of a line, or do other words stand there?"
-otazka = "Is a glyph added or swapped at the end of a line, or do other words stand there? (RemoteFox, 5 Oct 2026)"
-mira = "not written"
-nula = "not written"
-kontrola = "not written"
-skript = "scripts/archive/analysis/line_end_shift.py"
-skripty = ["scripts/archive/analysis/line_end_shift.py"]
+family = ""
+what = "Is a sign added at the end of a line, or do other words stand there?"
+question = "Is a glyph added or swapped at the end of a line, or do other words stand there? (RemoteFox, 5 Oct 2026)"
+measure = "not written"
+null = "not written"
+control = "not written"
+script = "scripts/archive/analysis/line_end_shift.py"
+scripts = ["scripts/archive/analysis/line_end_shift.py"]
 commit = "e1b6dbbc"
-verdikt = ""
-vysledek = "the total of the family at the end of the line fits, but it does not prove the substitution of `m` for `r` or `l` (corrected the same day, see the next write-up). Family 270 against 275 inside; the form on `-m` 114 against 6."
+verdict = ""
+result = "the total of the family at the end of the line fits, but it does not prove the substitution of `m` for `r` or `l` (corrected the same day, see the next write-up). Family 270 against 275 inside; the form on `-m` 114 against 6."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is a sign added at the end of a line, or do other words stand there?"
-fakta = []
-soubory = ["line_end_shift_run.txt"]
-data_v_gitu = true
-vyplneno = "auto"
+facts = []
+files = ["line_end_shift_run.txt"]
+data_in_git = true
+filled = "auto"
 ```
 
 Is a sign added at the end of a line, or do other words stand there?

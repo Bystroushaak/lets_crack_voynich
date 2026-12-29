@@ -1,23 +1,23 @@
 # Astra — reading a change of position
 
 ```toml
-jmeno = "astra_positions"
-datum = 2026-12-13
-rodina = "astra"
-co = "Adjacent projected positions and Latin17"
-otazka = "Does a fixed alphabet read differences between projected word positions?"
-mira = "Held-out Latin log probability per letter in hands 1, 2 and 3."
-nula = "200 held-out permutations of each kind with a frozen key."
-kontrola = "Latin plants and independent VM replay."
-skript = "data/results/2026-12-13_astra/positions/readback.py"
-skripty = ["data/results/2026-12-13_astra/positions/readback.py"]
+name = "astra_positions"
+date = 2026-12-13
+family = "astra"
+what = "Adjacent projected positions and Latin17"
+question = "Does a fixed alphabet read differences between projected word positions?"
+measure = "Held-out Latin log probability per letter in hands 1, 2 and 3."
+null = "200 held-out permutations of each kind with a frozen key."
+control = "Latin plants and independent VM replay."
+script = "data/results/2026-12-13_astra/positions/readback.py"
+scripts = ["data/results/2026-12-13_astra/positions/readback.py"]
 commit = "4c20cf3b"
-verdikt = "no"
-vysledek = "Every hand has controls scoring above the manuscript in all three comparisons."
-fakta = ["I449"]
-soubory = ["readback_run.txt", "check_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "no"
+result = "Every hand has controls scoring above the manuscript in all three comparisons."
+facts = ["I449"]
+files = ["readback_run.txt", "check_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result**  Every hand has controls scoring above the manuscript in all three comparisons.

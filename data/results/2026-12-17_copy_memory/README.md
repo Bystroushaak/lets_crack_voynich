@@ -1,23 +1,23 @@
 # Can four copies decide how many e marks to write? (I570)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "copy_memory"
-rodina = "astra"
-co = "Count mutually incompatible readings after qo and solve the shortest repeated count sequences."
-otazka = "Could a choice of four starts after qo determine e length, i length and bench form when the underlying contacts are the same?"
-mira = "Necessary starting states and minimum number of excluded disjoint tails under arbitrary deterministic response trees."
-nula = "Exact compatibility test. Each start may choose a fresh state, with a different rule on each side or line in the sensitivity checks."
-kontrola = "Two transcriptions, direct scan checks, exhaustive state tables up to four states, 270 brute force checks and independent pairwise witnesses."
-skript = "data/results/2026-12-17_copy_memory/counts.py"
-verdikt = "open"
-vysledek = "Two rows on f75r require five starts together for exact e counts. One edit suffices there. Across agreeing slots a common rule for all three marks needs at least 14 starts. Four trees miss 105 of 4212 disjoint tails, or four with side-specific rules."
-fakta = ["I570"]
+date = "2026-12-17"
+name = "copy_memory"
+family = "astra"
+what = "Count mutually incompatible readings after qo and solve the shortest repeated count sequences."
+question = "Could a choice of four starts after qo determine e length, i length and bench form when the underlying contacts are the same?"
+measure = "Necessary starting states and minimum number of excluded disjoint tails under arbitrary deterministic response trees."
+null = "Exact compatibility test. Each start may choose a fresh state, with a different rule on each side or line in the sensitivity checks."
+control = "Two transcriptions, direct scan checks, exhaustive state tables up to four states, 270 brute force checks and independent pairwise witnesses."
+script = "data/results/2026-12-17_copy_memory/counts.py"
+verdict = "open"
+result = "Two rows on f75r require five starts together for exact e counts. One edit suffices there. Across agreeing slots a common rule for all three marks needs at least 14 starts. Four trees miss 105 of 4212 disjoint tails, or four with side-specific rules."
+facts = ["I570"]
 commit = "cff17de9"
-skripty = ["data/results/2026-12-17_copy_memory/counts.py", "data/results/2026-12-17_copy_memory/edits.py", "data/results/2026-12-17_copy_memory/forks.py", "data/results/2026-12-17_copy_memory/orbit.py"]
-soubory = ["bounds.tsv", "chains.tsv", "counts.txt", "edits.tsv", "edits.txt", "edits_plan.md", "forks.tsv", "forks.txt", "orbit.txt", "orbit_plan.md", "orbits.tsv", "plan.md", "prefixes.tsv", "witnesses.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_copy_memory/counts.py", "data/results/2026-12-17_copy_memory/edits.py", "data/results/2026-12-17_copy_memory/forks.py", "data/results/2026-12-17_copy_memory/orbit.py"]
+files = ["bounds.tsv", "chains.tsv", "counts.txt", "edits.tsv", "edits.txt", "edits_plan.md", "forks.tsv", "forks.txt", "orbit.txt", "orbit_plan.md", "orbits.tsv", "plan.md", "prefixes.tsv", "witnesses.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 ## Two lines on the same side

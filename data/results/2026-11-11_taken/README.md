@@ -1,20 +1,20 @@
 # Where `ch` inside a word comes from, when it is from the wheel (11 Nov 2026)
 
 ```toml
-jmeno = "taken"
-datum = 2026-11-11
-co = "A sign inside a word is taken from the wheel like any other. For the words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position, two sections are tried, each at its own position, with the wheel turned just before the sign or just after it. For each way it is read from which item of the wheel the piece with the sign is copied."
-otazka = "When `ch` is taken from the wheel, from which places, and does the wheel move inside the word precisely at it?"
-mira = "For each sign separately: words written at one position, with a turn only before the sign, only after it, both, neither; the items from which the piece with the sign is; the discs that make the turns themselves."
-nula = "None drawn. The yardstick is the other signs (`sh`, `k`, `t`, `e`, `o`, `d`, `l`, `a`) by the same code."
-kontrola = "Planted text no. `tests/box/wheel/test_ways.py` (`sources` against the wheel: `tch` is from `tchor`, a bare `ch` only from `chedaiin` and `chety`), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py taken, modules scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)"
+name = "taken"
+date = 2026-11-11
+what = "A sign inside a word is taken from the wheel like any other. For the words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position, two sections are tried, each at its own position, with the wheel turned just before the sign or just after it. For each way it is read from which item of the wheel the piece with the sign is copied."
+question = "When `ch` is taken from the wheel, from which places, and does the wheel move inside the word precisely at it?"
+measure = "For each sign separately: words written at one position, with a turn only before the sign, only after it, both, neither; the items from which the piece with the sign is; the discs that make the turns themselves."
+null = "None drawn. The yardstick is the other signs (`sh`, `k`, `t`, `e`, `o`, `d`, `l`, `a`) by the same code."
+control = "Planted text no. `tests/box/wheel/test_ways.py` (`sources` against the wheel: `tch` is from `tchor`, a bare `ch` only from `chedaiin` and `chety`), `tests/analysis/test_line_ways.py`."
+script = "scripts/analysis/kolo/line_ways.py taken, modules scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)"
 commit = "ce507757"
-verdikt = "does not decide (reading, without null): two sections write almost every word at every sign; the place of the bare `ch` is determined by the limit of the solver, not by the scribe"
-vysledek = "f66r, f58r, f49v, f85r1 in his reading. `ch` inside: 164 words, at one position 65 (40 %), with one turn in the word another 93, none 6. The same for the yardsticks: `k` 73 of the remaining 81, `t` 49 of 54, `e` 106 of 122. Where the word is written at one position, `ch` can be copied in 60 of 65 words also with its neighbour (`tch` from `tchor`, `pch` and `chy` from `pchchy`, `che`/`ched` from `chety` and `chedaiin`, `chey` from `ofchey`)."
-fakta = ["I308"]
-data_v_gitu = true
-vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
+verdict = "does not decide (reading, without null): two sections write almost every word at every sign; the place of the bare `ch` is determined by the limit of the solver, not by the scribe"
+result = "f66r, f58r, f49v, f85r1 in his reading. `ch` inside: 164 words, at one position 65 (40 %), with one turn in the word another 93, none 6. The same for the yardsticks: `k` 73 of the remaining 81, `t` 49 of 54, `e` 106 of 122. Where the word is written at one position, `ch` can be copied in 60 of 65 words also with its neighbour (`tch` from `tchor`, `pch` and `chy` from `pchchy`, `che`/`ched` from `chety` and `chedaiin`, `chey` from `ofchey`)."
+facts = ["I308"]
+data_in_git = true
+filled = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
 Script `scripts/analysis/kolo/line_ways.py taken`, over `box.wheel.ways` (`Wired.sources`, `Wired.item`, `steps`). Only the pages in his reading: f66r, f58r, f49v, f85r1.

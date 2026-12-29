@@ -1,18 +1,18 @@
 # Known-reading OCR fixture: Westwyk’s astronomical annotations
 
 ```toml
-datum = 2026-12-17
-jmeno = "westwyk_layout_fixture"
-rodina = ""
-co = "External OCR fixture for cross-line word breaks and an interlinear negation."
-otazka = "Can an OCR or reading-order pipeline preserve word joins and insertions in a known period cipher?"
-mira = "True joins, false joins, exact notes, and position of the negation."
-nula = "Keep all line breaks, merge every break, or append the raised sign at the end."
-kontrola = "Five notes compared to the Cambridge scans, TEI, and published alphabet."
-skript = ""
-verdikt = "exploratory"
-vysledek = "Three of thirty seams cross a word; the raised negative must be inserted at its caret."
-fakta = []
+date = 2026-12-17
+name = "westwyk_layout_fixture"
+family = ""
+what = "External OCR fixture for cross-line word breaks and an interlinear negation."
+question = "Can an OCR or reading-order pipeline preserve word joins and insertions in a known period cipher?"
+measure = "True joins, false joins, exact notes, and position of the negation."
+null = "Keep all line breaks, merge every break, or append the raised sign at the end."
+control = "Five notes compared to the Cambridge scans, TEI, and published alphabet."
+script = ""
+verdict = "exploratory"
+result = "Three of thirty seams cross a word; the raised negative must be inserted at its caret."
+facts = []
 ```
 
 ArcticWinter. This is a known-reading control for layout, not a proposed Voynich reading. [Peterhouse MS 75.I](https://medieval.lib.cam.ac.uk/catalogue/Peterhouse/MS-PETERHOUSE-00075-00001) is an English astronomical manuscript from c.1393. Compare the digitized [manuscript and metadata](https://cudl.lib.cam.ac.uk/iiif/MS-PETERHOUSE-00075-00001), [Price's alphabet (p. 225)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5FFD576D437A794B72DFDA2CA1FBE35E/S095056360000083Xa.pdf/div-class-title-the-equatorie-of-the-planetis-div.pdf#page=3) and [Falk's discussion and image of f63v](https://api.repository.cam.ac.uk/server/api/core/bitstreams/adaad308-a056-4e89-95bf-fdcdd873b826/content#page=16).

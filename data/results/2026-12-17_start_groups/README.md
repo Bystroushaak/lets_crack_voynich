@@ -1,23 +1,23 @@
 # Does an extra initial identify a group of starting positions? (I562)
 
 ```toml
-datum = "2026-12-17"
-jmeno = "start_groups"
-rodina = "astra"
-co = "Set aside a candidate A21 sign, propagate all possible starts for the next text, and learn a reset or a group label on other folios."
-otazka = "Does a proposed opening sign help identify a compatible initial position beyond the same base word, hand and language?"
-mira = "Cross-fitted state votes or reset coverage among readable openings. Maximum standardized score over eight designs."
-nula = "999 deals of signs within hand, language and base. A second test fixes page and base."
-kontrola = "Direct state enumeration, explicit sitewise predictions, two plants, held bases, additional lines, repeated witnesses and IT agreement."
-skript = "data/results/2026-12-17_start_groups/starts.py"
-verdikt = "open"
-vysledek = "Three words give p = 0.306. A selected two-word reset reaches 74.7 percent against 64.9 percent in matched deals. The advantage weakens on unseen bases and IT agreement. Four lines drive the favourable t/y comparisons."
-fakta = ["I562"]
+date = "2026-12-17"
+name = "start_groups"
+family = "astra"
+what = "Set aside a candidate A21 sign, propagate all possible starts for the next text, and learn a reset or a group label on other folios."
+question = "Does a proposed opening sign help identify a compatible initial position beyond the same base word, hand and language?"
+measure = "Cross-fitted state votes or reset coverage among readable openings. Maximum standardized score over eight designs."
+null = "999 deals of signs within hand, language and base. A second test fixes page and base."
+control = "Direct state enumeration, explicit sitewise predictions, two plants, held bases, additional lines, repeated witnesses and IT agreement."
+script = "data/results/2026-12-17_start_groups/starts.py"
+verdict = "open"
+result = "Three words give p = 0.306. A selected two-word reset reaches 74.7 percent against 64.9 percent in matched deals. The advantage weakens on unseen bases and IT agreement. Four lines drive the favourable t/y comparisons."
+facts = ["I562"]
 commit = "965ed776"
-skripty = ["data/results/2026-12-17_start_groups/starts.py", "data/results/2026-12-17_start_groups/held.py", "data/results/2026-12-17_start_groups/follow.py", "data/results/2026-12-17_start_groups/bybase.py", "data/results/2026-12-17_start_groups/sensitivity.py"]
-soubory = ["plan.md", "followup.md", "transfer_plan.md", "starts.txt", "masks.tsv", "held.txt", "summary.tsv", "readers.tsv", "follow.txt", "contributions.tsv", "settings.tsv", "extra.tsv", "bybase.txt", "bases.tsv", "matched.tsv", "sensitivity.txt", "sensitivity.tsv"]
-data_v_gitu = true
-vyplneno = "17 Dec 2026"
+scripts = ["data/results/2026-12-17_start_groups/starts.py", "data/results/2026-12-17_start_groups/held.py", "data/results/2026-12-17_start_groups/follow.py", "data/results/2026-12-17_start_groups/bybase.py", "data/results/2026-12-17_start_groups/sensitivity.py"]
+files = ["plan.md", "followup.md", "transfer_plan.md", "starts.txt", "masks.tsv", "held.txt", "summary.tsv", "readers.tsv", "follow.txt", "contributions.tsv", "settings.tsv", "extra.tsv", "bybase.txt", "bases.tsv", "matched.tsv", "sensitivity.txt", "sensitivity.tsv"]
+data_in_git = true
+filled = "17 Dec 2026"
 ```
 
 **No reliable opening setting emerged.** A pattern on two words

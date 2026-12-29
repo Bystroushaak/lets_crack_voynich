@@ -1,22 +1,22 @@
 # M47: Margin-matched audit of M45 across the line end & the constructive `M47UnifiedLocalWheel` (no natural language)
 
 ```toml
-datum = "2026-12-24"
-jmeno = "lab_m47_margin_matched_echo_and_unified"
-rodina = "astrolab_lab"
-co = "A margin-matched shuffle audit of the M45 cross-line echo in Currier B ZL and IT, and a constructive reversible M47UnifiedLocalWheel (zero plaintext) built from three local rules and compared with Currier B."
-otazka = "Is the negative cross-line echo of M45 real once line-end margins are matched, and do three local rules without natural language reproduce the Currier B battery?"
-mira = "Part 1: excess of cross-line echoes (x1, x2a, x2b, x3) over a matched shuffle; Part 2: TTR1k, AA and ABA, dF5, dL1 and dL2, paragraph jump and E->M and E->E information of the machine against Currier B."
-nula = "300 matched shuffles (w_-1 only with w_-1, w0 only with w0) for Part 1; the real Currier B ZL and IT corpora for Part 2."
-kontrola = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
-skript = "data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/machine.py"
-verdikt = "partly"
-vysledek = "Cross-line echo after margin matching is zero (x1 rare ME_col +0.03 / +0.03 pp, p = 149/300 ZL, 142/300 IT); the unified machine hits dF5_tok +2.38, dL2 +1.23, E->M +20.5 mbit and ParaJump +0.57 but misses TTR1k 0.379 vs 0.495-0.502 and E->E +4.5 vs +20-26 mbit."
-fakta = []
-skripty = ["data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/machine.py"]
-soubory = ["data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/run.txt"]
-data_v_gitu = true
-vyplneno = "25 Dec 2026"
+date = "2026-12-24"
+name = "lab_m47_margin_matched_echo_and_unified"
+family = "astrolab_lab"
+what = "A margin-matched shuffle audit of the M45 cross-line echo in Currier B ZL and IT, and a constructive reversible M47UnifiedLocalWheel (zero plaintext) built from three local rules and compared with Currier B."
+question = "Is the negative cross-line echo of M45 real once line-end margins are matched, and do three local rules without natural language reproduce the Currier B battery?"
+measure = "Part 1: excess of cross-line echoes (x1, x2a, x2b, x3) over a matched shuffle; Part 2: TTR1k, AA and ABA, dF5, dL1 and dL2, paragraph jump and E->M and E->E information of the machine against Currier B."
+null = "300 matched shuffles (w_-1 only with w_-1, w0 only with w0) for Part 1; the real Currier B ZL and IT corpora for Part 2."
+control = "RESULT.md states no control beyond the round-trip of the machine on 226/226 real Currier B lines."
+script = "data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/machine.py"
+verdict = "partly"
+result = "Cross-line echo after margin matching is zero (x1 rare ME_col +0.03 / +0.03 pp, p = 149/300 ZL, 142/300 IT); the unified machine hits dF5_tok +2.38, dL2 +1.23, E->M +20.5 mbit and ParaJump +0.57 but misses TTR1k 0.379 vs 0.495-0.502 and E->E +4.5 vs +20-26 mbit."
+facts = []
+scripts = ["data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/machine.py"]
+files = ["data/results/2026-12-24_lab_m47_margin_matched_echo_and_unified/run.txt"]
+data_in_git = true
+filled = "25 Dec 2026"
 ```
 
 Imported from the astrolab lab (run runs/neon2/2026-12-24_m47_margin_matched_echo_and_unified, lab code M47), author neon2, 24 Dec 2026. A measurement, not reviewed; no fact code.

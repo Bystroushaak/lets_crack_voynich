@@ -1,23 +1,23 @@
 # Choosing d or the tail of daiir by quadrant or ring (exploratory, post hoc after I507, I525 and I526)
 
 ```toml
-datum = 2026-12-15
-jmeno = "outerchoice"
-rodina = "astra"
-co = "A fixed selector at outer spoke 29"
-otazka = "Can an absolute quadrant or an ordered ring pair select the reading of daiir on every visit?"
-mira = "Coverage, repeated visits and gains under mandatory choices"
-nula = "Paired group shuffles, literal and variable tails, free choice ceiling"
-kontrola = "Planted repeated visits, earlier panel baselines and independent path verification"
-skript = "data/results/2026-12-15_outerchoice/report528.py"
-verdikt = "partly"
-vysledek = "Alternating air and aiir by quadrant reaches 892/2460, tying 25 other rules. It also reaches the shuffle ceiling. Ordered ring pairs reach 877."
-fakta = ["I528"]
-skripty = ["data/results/2026-12-15_outerchoice/report528.py", "data/results/2026-12-15_outerchoice/select.cpp", "data/results/2026-12-15_outerchoice/supply528.py", "data/results/2026-12-15_outerchoice/validate528.py", "data/results/2026-12-15_outerchoice/witness528.py"]
+date = 2026-12-15
+name = "outerchoice"
+family = "astra"
+what = "A fixed selector at outer spoke 29"
+question = "Can an absolute quadrant or an ordered ring pair select the reading of daiir on every visit?"
+measure = "Coverage, repeated visits and gains under mandatory choices"
+null = "Paired group shuffles, literal and variable tails, free choice ceiling"
+control = "Planted repeated visits, earlier panel baselines and independent path verification"
+script = "data/results/2026-12-15_outerchoice/report528.py"
+verdict = "partly"
+result = "Alternating air and aiir by quadrant reaches 892/2460, tying 25 other rules. It also reaches the shuffle ceiling. Ordered ring pairs reach 877."
+facts = ["I528"]
+scripts = ["data/results/2026-12-15_outerchoice/report528.py", "data/results/2026-12-15_outerchoice/select.cpp", "data/results/2026-12-15_outerchoice/supply528.py", "data/results/2026-12-15_outerchoice/validate528.py", "data/results/2026-12-15_outerchoice/witness528.py"]
 commit = "ee6c3aec"
-soubory = ["alternating.tsv", "changes.tsv", "f105r.tsv", "f66r.tsv", "paths.tsv", "report_run.txt", "rules.tsv", "supply_run.txt", "validate_run.txt", "witness_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["alternating.tsv", "changes.tsv", "f105r.tsv", "f66r.tsv", "paths.tsv", "report_run.txt", "rules.tsv", "supply_run.txt", "validate_run.txt", "witness_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **A fixed quadrant rule reaches the free-choice ceiling of 892 original stretches and 891 on shuffled groups.** The literal cut of daiir supplies only d and aiir, which together reach 767 original stretches. The larger test adds air and aiiir by hypothesis. For example, quadrants 1 and 3 can supply air and quadrants 2 and 4 can supply aiir, without having to count strokes anew at each visit. This shows feasibility and leaves the historical procedure unresolved.

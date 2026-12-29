@@ -1,23 +1,23 @@
 # Word endings account for most of the extra qo after a bench. No residual increase detected (I542)
 
 ```toml
-datum = 2026-12-16
-jmeno = "benchqo"
-rodina = "astra"
-co = "Compare next-word qo after a benched gallows and a bare one with the same focal ending."
-otazka = "Does a bench predict qo beyond the established association of final y with initial qo?"
-mira = "Paired difference in proportions, high tail under page swaps and a one-sided cluster upper limit."
-nula = "I540 order shuffles preserving initial and final signs, G9 base and extra seam."
-kontrola = "Paired binary outcomes at pooled ending rates, with and without a 15-point increase, other separators and IT."
-skript = "data/results/2026-12-16_benchqo/conditional.py"
-verdikt = "no"
-vysledek = "At pooled rates the ending mix predicts 19.82 of 31 extra qo starts. Matched counts 51 versus 47 of 211, p = 0.3219."
-fakta = ["I542"]
-skripty = ["data/results/2026-12-16_benchqo/conditional.py", "data/results/2026-12-16_benchqo/check.py"]
+date = 2026-12-16
+name = "benchqo"
+family = "astra"
+what = "Compare next-word qo after a benched gallows and a bare one with the same focal ending."
+question = "Does a bench predict qo beyond the established association of final y with initial qo?"
+measure = "Paired difference in proportions, high tail under page swaps and a one-sided cluster upper limit."
+null = "I540 order shuffles preserving initial and final signs, G9 base and extra seam."
+control = "Paired binary outcomes at pooled ending rates, with and without a 15-point increase, other separators and IT."
+script = "data/results/2026-12-16_benchqo/conditional.py"
+verdict = "no"
+result = "At pooled rates the ending mix predicts 19.82 of 31 extra qo starts. Matched counts 51 versus 47 of 211, p = 0.3219."
+facts = ["I542"]
+scripts = ["data/results/2026-12-16_benchqo/conditional.py", "data/results/2026-12-16_benchqo/check.py"]
 commit = "1da4f6fc"
-soubory = ["calibration.tsv", "check_run.txt", "composition.tsv", "groups.tsv", "initial_panel.txt", "pairs.tsv", "panel_run.txt", "plant_run.txt", "reverse.tsv", "scores.tsv"]
-data_v_gitu = true
-vyplneno = "16 Dec 2026"
+files = ["calibration.tsv", "check_run.txt", "composition.tsv", "groups.tsv", "initial_panel.txt", "pairs.tsv", "panel_run.txt", "plant_run.txt", "reverse.tsv", "scores.tsv"]
+data_in_git = true
+filled = "16 Dec 2026"
 ```
 
 **After matching the final sign class, the next word begins with qo in 51 of 211 cases after a bench and 47 of 211 after a bare gallows.** The gap is +1.90 percentage points (one-sided p = 0.3219). A direct command to select qokar is unnecessary to account for most of the original difference. A smaller effect remains possible. Conditioning on the ending may remove part of a real operation if the operation itself determines the ending.

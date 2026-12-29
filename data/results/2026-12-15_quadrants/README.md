@@ -1,23 +1,23 @@
 # Pointing at letters in four quadrants (exploratory, post hoc after I524)
 
 ```toml
-datum = 2026-12-15
-jmeno = "quadrants"
-rodina = "astra"
-co = "Selecting an absolute copy on the 68-spoke wheel"
-otazka = "Can one fixed order through the four quadrants preserve all readable seven-character windows starting at q?"
-mira = "Sites lost among 4,088 readable windows, with starting state and first destination free"
-nula = "Same graphs on shuffled groups, matched wheel and unrestricted synthetic output"
-kontrola = "Clockwise plant and direct absolute position walks"
-skript = "data/results/2026-12-15_quadrants/report.py"
-verdikt = "partly"
-vysledek = "Of 4,088 readable sites the best cycle loses 61. The best connected five-arrow graph loses one. Shuffled groups also fit well."
-fakta = ["I525"]
-skripty = ["data/results/2026-12-15_quadrants/reading.py", "data/results/2026-12-15_quadrants/report.py", "data/results/2026-12-15_quadrants/spoke_walk.py", "data/results/2026-12-15_quadrants/windows.py"]
+date = 2026-12-15
+name = "quadrants"
+family = "astra"
+what = "Selecting an absolute copy on the 68-spoke wheel"
+question = "Can one fixed order through the four quadrants preserve all readable seven-character windows starting at q?"
+measure = "Sites lost among 4,088 readable windows, with starting state and first destination free"
+null = "Same graphs on shuffled groups, matched wheel and unrestricted synthetic output"
+control = "Clockwise plant and direct absolute position walks"
+script = "data/results/2026-12-15_quadrants/report.py"
+verdict = "partly"
+result = "Of 4,088 readable sites the best cycle loses 61. The best connected five-arrow graph loses one. Shuffled groups also fit well."
+facts = ["I525"]
+scripts = ["data/results/2026-12-15_quadrants/reading.py", "data/results/2026-12-15_quadrants/report.py", "data/results/2026-12-15_quadrants/spoke_walk.py", "data/results/2026-12-15_quadrants/windows.py"]
 commit = "66977da4"
-soubory = ["reading_run.txt", "misses.tsv", "report_run.txt", "scores.tsv", "spoke_walk_run.txt"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["reading_run.txt", "misses.tsv", "report_run.txt", "scores.tsv", "spoke_walk_run.txt"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **The best four-quadrant cycle loses 61 of 4,088 readable sites at (15,52). On shuffled groups it loses 52 of 3,977.**

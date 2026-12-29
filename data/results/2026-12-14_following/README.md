@@ -1,23 +1,23 @@
 # Predicting k or t after qo across a written gap
 
 ```toml
-jmeno = "following"
-datum = 2026-12-14
-rodina = "astra"
-co = "Predict k or t after qo using the next visible k or t outside the written group"
-otazka = "Does the same context predict the choice on other folios and at sites that allow the ring switch?"
-mira = "Held-out log likelihood gain in bits over the training frequency for each hand."
-nula = "Shuffle target labels within pages or within folio parity, hand and the next three masked characters."
-kontrola = "Mask all qo targets, reverse the training split, keep one target per locus and plant a noisy copying rule."
-skript = "data/results/2026-12-14_following/following.py"
-skripty = ["data/results/2026-12-14_following/following.py"]
+name = "following"
+date = 2026-12-14
+family = "astra"
+what = "Predict k or t after qo using the next visible k or t outside the written group"
+question = "Does the same context predict the choice on other folios and at sites that allow the ring switch?"
+measure = "Held-out log likelihood gain in bits over the training frequency for each hand."
+null = "Shuffle target labels within pages or within folio parity, hand and the next three masked characters."
+control = "Mask all qo targets, reverse the training split, keep one target per locus and plant a noisy copying rule."
+script = "data/results/2026-12-14_following/following.py"
+scripts = ["data/results/2026-12-14_following/following.py"]
 commit = "7a794b78"
-verdikt = "partly"
-vysledek = "The later sign improves predictions in both directions across 2,678 cases. On the 935 sites that allow the switch the gain changes sign between folds."
-fakta = ["I479"]
-soubory = ["following_run.txt"]
-data_v_gitu = true
-vyplneno = "14 Dec 2026"
+verdict = "partly"
+result = "The later sign improves predictions in both directions across 2,678 cases. On the 935 sites that allow the switch the gain changes sign between folds."
+facts = ["I479"]
+files = ["following_run.txt"]
+data_in_git = true
+filled = "14 Dec 2026"
 ```
 
 **Result** Hide every `k` or `t` immediately after `qo`. Skip to the end of the written group containing the target, then look for the first remaining `k` or `t` in the same fragment. When this later sign is `k`, the target is `t` in 281 of 1,582 cases (17.8%). When it is `t`, the target is `t` in 386 of 1,096 cases (35.2%). A model trained on odd folios improves on the hand frequency on even folios. The reverse split also works. The [ring switch](../2026-12-14_qoty/README.md) admits a smaller set of sites where this prediction improves on only one split.

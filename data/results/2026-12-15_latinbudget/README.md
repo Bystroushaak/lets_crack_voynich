@@ -1,23 +1,23 @@
 # I524. Uniform moves at (15,52) yield few tee hits and fail the input test on all 25 Latin sources (exploratory, post hoc after I519/I520/I523)
 
 ```toml
-datum = 2026-12-15
-jmeno = "latinbudget"
-rodina = "astra"
-co = "A fixed key and the cost of the tee endings in input differences"
-otazka = "Can a single continuous interval of any of 25 Latin books supply the observed tee count under uniform compatible moves?"
-mira = "Conditional exponential bound on 5D minus L and upper bounds over all intervals and 17-letter assignments"
-nula = "Uniform independent draws among compatible edges, two moves of input notice and free starts and clips"
-kontrola = "Known exposures, independent scoring audit, exact cycles, two interval certificates and a planted cycle"
-skript = "data/results/2026-12-15_latinbudget/limits.py"
-verdikt = "partly"
-vysledek = "For 573 hits the nominal .01 test needs 5D minus L above 26,108. The largest certified upper bound is minus 208. This constrains one writer and input class only."
-fakta = ["I524"]
-skripty = ["data/results/2026-12-15_latinbudget/audit_budget.py", "data/results/2026-12-15_latinbudget/check_budget.py", "data/results/2026-12-15_latinbudget/independent.py", "data/results/2026-12-15_latinbudget/key_budget.py", "data/results/2026-12-15_latinbudget/limits.py", "data/results/2026-12-15_latinbudget/budget.cpp", "data/results/2026-12-15_latinbudget/cycle.cpp"]
+date = 2026-12-15
+name = "latinbudget"
+family = "astra"
+what = "A fixed key and the cost of the tee endings in input differences"
+question = "Can a single continuous interval of any of 25 Latin books supply the observed tee count under uniform compatible moves?"
+measure = "Conditional exponential bound on 5D minus L and upper bounds over all intervals and 17-letter assignments"
+null = "Uniform independent draws among compatible edges, two moves of input notice and free starts and clips"
+control = "Known exposures, independent scoring audit, exact cycles, two interval certificates and a planted cycle"
+script = "data/results/2026-12-15_latinbudget/limits.py"
+verdict = "partly"
+result = "For 573 hits the nominal .01 test needs 5D minus L above 26,108. The largest certified upper bound is minus 208. This constrains one writer and input class only."
+facts = ["I524"]
+scripts = ["data/results/2026-12-15_latinbudget/audit_budget.py", "data/results/2026-12-15_latinbudget/check_budget.py", "data/results/2026-12-15_latinbudget/independent.py", "data/results/2026-12-15_latinbudget/key_budget.py", "data/results/2026-12-15_latinbudget/limits.py", "data/results/2026-12-15_latinbudget/budget.cpp", "data/results/2026-12-15_latinbudget/cycle.cpp"]
 commit = "54c51a88"
-soubory = ["audit_budget_run.txt", "calibration.tsv", "capacities.tsv", "capacity_run.txt", "check_budget_run.txt", "independent.tsv", "independent_run.txt", "limits_run.txt", "moments.tsv"]
-data_v_gitu = true
-vyplneno = "15 Dec 2026"
+files = ["audit_budget_run.txt", "calibration.tsv", "capacities.tsv", "capacity_run.txt", "check_budget_run.txt", "independent.tsv", "independent_run.txt", "limits_run.txt", "moments.tsv"]
+data_in_git = true
+filled = "15 Dec 2026"
 ```
 
 **Uniform choice among compatible moves produces few of the selected endings even in simulations with abundant +11 inputs.** Even giving each book its best fixed ordering of the 17 folded letters and allowing a free contiguous starting point, the chance of at least 573 scored endings is bounded by .01 under the specified model. This is a conditional calculation about a statistic chosen after looking at the manuscript. It is not a probability that the writer used Latin or that f57v was a cipher.
