@@ -1,0 +1,353 @@
+Multiplicity audit of the astrolab lab runs (facts I679-I686)
+date: 2026-12-27   commit: a90339c6d2a9e2feac68d1de478832eca7b7f36f
+lab run folders: 96 (run .txt files: 99)
+sources: data/results/2026-12-2[456]_lab_*/{run*.txt,README.md}, docs/fakta/fakta.toml (by kod)
+primary p: permutation (k+1)/(N+1); z -> two-sided normal p. raw sensitivity: k/N.
+BH q within each run over all extracted test statistics of that run; alpha 0.05 and 0.10.
+
+== 1. Extraction summary ==
+extracted tests: 1915 permutation, 1185 z-statistics, 0 p=k with unknown N (excluded)
+kinds: {'perm': 1915, 'z': 1185, 'power': 4}
+methods: {'standalone_frac': 801, 'p_node': 228, 'p_full': 886, 'z_explicit': 84, 'z_paren_m62': 381, 'plant_power_texts': 4, 'z_core_table:z_dealt': 144, 'z_core_table:z_same_lengths': 144, 'z_core_table:z_plant_run': 144, 'z_core_table:z_plant_core': 144, 'z_core_table:z_plant_core_run': 144}
+roles: {'content_control': 27, 'null': 192, 'manuscript': 1986, 'planted': 899}
+runs with permutation p: 61; with z: 11; with both: 5; with neither: 29
+runs with neither (no test statistic in the parsed formats; may still print counts/ratios or other formats):
+  2026-12-24_lab_clock_null_check
+  2026-12-24_lab_echo_chain_check
+  2026-12-24_lab_m27_unwritten_ops
+  2026-12-24_lab_m29_seam_ring_synth
+  2026-12-24_lab_m31_word_granularity
+  2026-12-24_lab_m33_homophonic_syllable
+  2026-12-24_lab_m34_spaceless_boundaries
+  2026-12-24_lab_m37_aba_parity_and_line_scope
+  2026-12-24_lab_m38_wholeword_abjad
+  2026-12-24_lab_m41_visible_1step_autokey
+  2026-12-24_lab_m43_minimal_1step_residuals
+  2026-12-24_lab_m49_plaintext_autokey_vigenere
+  2026-12-24_lab_m52_single_slot_stego_scan
+  2026-12-24_lab_m53_vertical_acrostic_and_firstline
+  2026-12-24_lab_m58_cardan_grille_and_new_cores
+  2026-12-24_lab_m72_turing_sync_cont_and_forensics
+  2026-12-24_lab_m73_open_slice_r2r4_crucible
+  2026-12-24_lab_m76_running_key_and_trithemius_323
+  2026-12-24_lab_m77_enigma_depth_3_4_rings
+  2026-12-24_lab_m78_indicator_depth_and_vertical
+  2026-12-24_lab_return_by_disc
+  2026-12-25_lab_m79_w0_downward_wheel
+  2026-12-25_lab_m82_multi_ring_slice_ind_auto
+  2026-12-25_lab_m85_unwritten_fsm_wheel
+  2026-12-25_lab_m88_lossy_abbreviated_cipher
+  2026-12-25_lab_m89_f57v_four_beaks_moves
+  2026-12-25_lab_m90_four_beaks_local_walls_fsm
+  2026-12-25_lab_m91_minimal_desk_device
+  2026-12-26_lab_margin_form
+
+== 2. Multiplicity discipline stated in the lab READMEs ==
+runs whose README mentions FDR/Bonferroni/multiple testing/multiplicity/q-value: 0 of 96
+
+== 3. Promoted facts I679-I686: survival of the lab contrasts ==
+(idx selects the test on that output line; run family = all extracted tests of the linked run)
+
+--- I679 (holds) -> 2026-12-24_lab_m65_inline_drawing_breaks: family size 66 (66 perm, 0 z)
+  B ZL inside seam -y->q                               p=0/500     role=manuscript      p=0.002 rank=  10/66 q_run=0.00527 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0131 raw 0
+  B ZL across drawing -y->q                            p=130/500   role=manuscript      p=0.261 rank=  37/66 q_run=0.466 BH05=no  BH10=no  Bonf=no  | raw q=0.464 no | global q=0.424 raw 0.419
+  B IT inside seam -y->q                               p=0/500     role=manuscript      p=0.002 rank=  14/66 q_run=0.00527 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0131 raw 0
+  B IT across drawing -y->q                            p=216/500   role=manuscript      p=0.433 rank=  47/66 q_run=0.608 BH05=no  BH10=no  Bonf=no  | raw q=0.607 no | global q=0.615 raw 0.612
+  A ZL inside seam -y->q                               p=0/500     role=manuscript      p=0.002 rank=  18/66 q_run=0.00527 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0131 raw 0
+  A ZL across drawing -y->q                            p=210/500   role=manuscript      p=0.421 rank=  45/66 q_run=0.607 BH05=no  BH10=no  Bonf=no  | raw q=0.605 no | global q=0.604 raw 0.603
+  A IT inside seam -y->q                               p=0/500     role=manuscript      p=0.002 rank=  22/66 q_run=0.00527 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0131 raw 0
+  A IT across drawing -y->q                            p=399/500   role=manuscript      p=0.798 rank=  59/66 q_run=0.878 BH05=no  BH10=no  Bonf=no  | raw q=0.878 no | global q=0.925 raw 0.924
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant continuous across -y->q (no reset; must stay significant) p=0/500     role=planted   p=0.002 q_run=0.00527 BH05=YES | raw q=0 YES
+    plant reset across -y->q (reset plant)                     p=3/500     role=planted   p=0.00798 q_run=0.0188 BH05=YES | raw q=0.0141 YES
+    run control [planted        ]:  22 tests, survive BH05 primary   9 ( 40.9%), raw   9 ( 40.9%)
+    run control [manuscript     ]:  44 tests, survive BH05 primary  20 ( 45.5%), raw  20 ( 45.5%)
+
+--- I680 (holds) -> 2026-12-24_lab_m62_gallows_clock_mechanism: family size 389 (8 perm, 381 z)
+  Table1 B ZL t bG                                     z=+7.0      role=manuscript      p=2.56e-12 rank=  21/389 q_run=4.74e-11 BH05=YES BH10=YES Bonf=YES | raw q=3.98e-11 YES | global q=4.41e-11 raw 9.19e-12
+  Table1 B ZL ee bG                                    z=-7.9      role=manuscript      p=2.79e-15 rank=  15/389 q_run=7.23e-14 BH05=YES BH10=YES Bonf=YES | raw q=5.71e-14 YES | global q=5.76e-14 raw 1.04e-14
+  Table1 B IT t bG                                     z=+7.1      role=manuscript      p=1.25e-12 rank=  19/389 q_run=2.43e-11 BH05=YES BH10=YES Bonf=YES | raw q=2.02e-11 YES | global q=2.21e-11 raw 4.51e-12
+  Table1 B IT ee bG                                    z=-8.0      role=manuscript      p=1.24e-15 rank=  14/389 q_run=3.46e-14 BH05=YES BH10=YES Bonf=YES | raw q=2.69e-14 YES | global q=2.64e-14 raw 4.65e-15
+  Table2 B ZL t nG                                     z=+5.5      role=manuscript      p=3.8e-08 rank=  28/389 q_run=4.62e-07 BH05=YES BH10=YES Bonf=YES | raw q=4.1e-07 YES | global q=5.38e-07 raw 1.31e-07
+  Table2 B IT t nG                                     z=+5.5      role=manuscript      p=3.8e-08 rank=  29/389 q_run=4.62e-07 BH05=YES BH10=YES Bonf=YES | raw q=4.1e-07 YES | global q=5.38e-07 raw 1.31e-07
+  Table2 B ZL ee nG                                    z=-5.6      role=manuscript      p=2.14e-08 rank=  27/389 q_run=3.09e-07 BH05=YES BH10=YES Bonf=YES | raw q=2.69e-07 YES | global q=3.15e-07 raw 7.43e-08
+  Table2 B IT ee nG                                    z=-5.5      role=manuscript      p=3.8e-08 rank=  31/389 q_run=4.62e-07 BH05=YES BH10=YES Bonf=YES | raw q=4.1e-07 YES | global q=5.38e-07 raw 1.31e-07
+  Table2B B ZL t nG                                    z=+2.8      role=manuscript      p=0.00511 rank= 128/389 q_run=0.0147 BH05=YES BH10=YES Bonf=no  | raw q=0.0145 YES | global q=0.0235 raw 0.0137
+  Table2B B IT t nG                                    z=+2.6      role=manuscript      p=0.00932 rank= 149/389 q_run=0.024 BH05=YES BH10=YES Bonf=no  | raw q=0.0237 YES | global q=0.034 raw 0.0243
+  Table2B B ZL ee nG                                   z=-3.7      role=manuscript      p=0.000216 rank=  78/389 q_run=0.00104 BH05=YES BH10=YES Bonf=no  | raw q=0.000987 YES | global q=0.00192 raw 0.000648
+  Table2B B IT ee nG                                   z=-3.9      role=manuscript      p=9.62e-05 rank=  67/389 q_run=0.00055 BH05=YES BH10=YES Bonf=YES | raw q=0.00052 YES | global q=0.000926 raw 0.000297
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant cumul t bG (Table 1)                                 z=+9.0      role=planted   p=2.26e-19 q_run=9.76e-18 BH05=YES | raw q=6.75e-18 YES
+    plant cumul t nG (Table 2)                                 z=+8.2      role=planted   p=2.4e-16 q_run=7.79e-15 BH05=YES | raw q=5.84e-15 YES
+    plant cumul ee nG (Table 2)                                z=-9.4      role=planted   p=5.46e-21 q_run=2.65e-19 BH05=YES | raw q=1.77e-19 YES
+    null M59 t bG (Table 1)                                    z=+0.1      role=null      p=0.92 q_run=0.94 BH05=no  | raw q=0.94 no
+    null M59 ee bG (Table 1)                                   z=-0.7      role=null      p=0.484 q_run=0.625 BH05=no  | raw q=0.625 no
+    null M59 t nG (Table 2)                                    z=+0.9      role=null      p=0.368 q_run=0.521 BH05=no  | raw q=0.521 no
+    null M59 ee nG (Table 2)                                   z=+0.6      role=null      p=0.549 q_run=0.688 BH05=no  | raw q=0.688 no
+    run control [planted        ]: 110 tests, survive BH05 primary  46 ( 41.8%), raw  46 ( 41.8%)
+    run control [null           ]:  29 tests, survive BH05 primary  12 ( 41.4%), raw  12 ( 41.4%)
+    run control [manuscript     ]: 250 tests, survive BH05 primary 111 ( 44.4%), raw 111 ( 44.4%)
+
+--- I681 (weak) -> 2026-12-24_lab_m54_codex_bifolio_drift: family size 42 (42 perm, 0 z)
+  ZL same leaf vs facing knobs                         p=6/200     role=manuscript      p=0.0348 rank=  17/42 q_run=0.0813 BH05=no  BH10=YES Bonf=no  | raw q=0.07 no | global q=0.0845 raw 0.0686
+  ZL same bifolio far vs diff knobs                    p=1/200     role=manuscript      p=0.00995 rank=  14/42 q_run=0.0299 BH05=YES BH10=YES Bonf=no  | raw q=0.015 YES | global q=0.034 raw 0.0136
+  ZL same bifolio far Q=M,T knobs                      p=11/200    role=manuscript      p=0.0597 rank=  20/42 q_run=0.119 BH05=no  BH10=no  Bonf=no  | raw q=0.11 no | global q=0.13 raw 0.116
+  IT same leaf vs facing knobs                         p=6/200     role=manuscript      p=0.0348 rank=  18/42 q_run=0.0813 BH05=no  BH10=YES Bonf=no  | raw q=0.07 no | global q=0.0845 raw 0.0686
+  IT same bifolio far vs diff knobs                    p=5/200     role=manuscript      p=0.0299 rank=  15/42 q_run=0.0813 BH05=no  BH10=YES Bonf=no  | raw q=0.07 no | global q=0.0797 raw 0.0584
+  IT same bifolio far Q=M,T knobs                      p=19/200    role=manuscript      p=0.0995 rank=  24/42 q_run=0.174 BH05=no  BH10=no  Bonf=no  | raw q=0.166 no | global q=0.192 raw 0.183
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant bifolio same leaf                                    p=0/200     role=planted   p=0.00498 q_run=0.0161 BH05=YES | raw q=0 YES
+    plant bifolio same bifolio                                 p=0/200     role=planted   p=0.00498 q_run=0.0161 BH05=YES | raw q=0 YES
+    negative plant section-only same leaf                      p=99/200    role=planted   p=0.498 q_run=0.633 BH05=no  | raw q=0.63 no
+    negative plant section-only same bifolio                   p=178/200   role=planted   p=0.891 q_run=0.935 BH05=no  | raw q=0.935 no
+    run control [planted        ]:  28 tests, survive BH05 primary  11 ( 39.3%), raw  11 ( 39.3%)
+    run control [manuscript     ]:  14 tests, survive BH05 primary   3 ( 21.4%), raw   3 ( 21.4%)
+
+--- I682 (holds) -> 2026-12-24_lab_line_start_ring_from_text: family size 64 (64 perm, 0 z)
+  ZL manuscript one-way table (inside)                 p=0/300     role=manuscript      p=0.00332 rank=   1/64 q_run=0.00686 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.018 raw 0
+  ZL manuscript one-way table (rank)                   p=0/300     role=manuscript      p=0.00332 rank=   2/64 q_run=0.00686 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.018 raw 0
+  IT manuscript one-way table (inside)                 p=0/300     role=manuscript      p=0.00332 rank=  18/64 q_run=0.00686 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.018 raw 0
+  IT manuscript one-way table (rank)                   p=0/300     role=manuscript      p=0.00332 rank=  19/64 q_run=0.00686 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.018 raw 0
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant 0.5 one-way inside                                   p=0/300     role=planted   p=0.00332 q_run=0.00686 BH05=YES | raw q=0 YES
+    plant 0.1 one-way inside                                   p=0/300     role=planted   p=0.00332 q_run=0.00686 BH05=YES | raw q=0 YES
+    run control [planted        ]:  48 tests, survive BH05 primary  32 ( 66.7%), raw  32 ( 66.7%)
+    run control [manuscript     ]:  16 tests, survive BH05 primary   7 ( 43.8%), raw   7 ( 43.8%)
+
+--- I683 (refuted) -> 2026-12-24_lab_company_dose: family size 12 (12 perm, 0 z)
+  B ZL reach (text ratio 1.031)                        p=2/120     role=manuscript      p=0.0248 rank=   8/12 q_run=0.0331 BH05=YES BH10=YES Bonf=no  | raw q=0.0222 YES | global q=0.0693 raw 0.0407
+  B IT reach (text ratio 1.034)                        p=2/120     role=manuscript      p=0.0248 rank=   9/12 q_run=0.0331 BH05=YES BH10=YES Bonf=no  | raw q=0.0222 YES | global q=0.0693 raw 0.0407
+  content control Latin 1 code word                    p=0/50      role=content_control p=0.0196 rank=   1/12 q_run=0.0331 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0583 raw 0
+  content control Italian 1 code word                  p=0/50      role=content_control p=0.0196 rank=   6/12 q_run=0.0331 BH05=YES BH10=YES Bonf=no  | raw q=0 YES | global q=0.0583 raw 0
+  null M66 seed 6602                                   p=4/50      role=null            p=0.098 rank=  11/12 q_run=0.107 BH05=no  BH10=no  Bonf=no  | raw q=0.0873 no | global q=0.19 raw 0.158
+  null M66 seed 6603                                   p=7/50      role=null            p=0.157 rank=  12/12 q_run=0.157 BH05=no  BH10=no  Bonf=no  | raw q=0.14 no | global q=0.282 raw 0.251
+  null M66 seed 6604                                   p=1/50      role=null            p=0.0392 rank=  10/12 q_run=0.0471 BH05=YES BH10=YES Bonf=no  | raw q=0.024 YES | global q=0.0924 raw 0.048
+  control contrasts (same run family; planted positive must survive, null must not):
+    content control Latin 1 code word                          p=0/50      role=content_control p=0.0196 q_run=0.0331 BH05=YES | raw q=0 YES
+    null M66 seed 6604                                         p=1/50      role=null      p=0.0392 q_run=0.0471 BH05=YES | raw q=0.024 YES
+    run control [null           ]:   3 tests, survive BH05 primary   1 ( 33.3%), raw   1 ( 33.3%)
+    run control [content_control]:   7 tests, survive BH05 primary   7 (100.0%), raw   7 (100.0%)
+    run control [manuscript     ]:   2 tests, survive BH05 primary   2 (100.0%), raw   2 (100.0%)
+
+--- I684 (holds) -> 2026-12-25_lab_mark_when_needed: family size 2 (2 perm, 0 z)
+  B manuscript marked at clash                         p=27/300    role=manuscript      p=0.093 rank=   2/2 q_run=0.093 BH05=no  BH10=YES Bonf=no  | raw q=0.09 no | global q=0.182 raw 0.174
+  B plant GlyphFirst                                   20/20 texts role=planted         (plant power count of texts, not a p-value)
+  B plant WordChosen                                   12/20 texts role=planted         (plant power count of texts, not a p-value)
+  A manuscript marked at clash                         p=0/300     role=manuscript      p=0.00332 rank=   1/2 q_run=0.00664 BH05=YES BH10=YES Bonf=YES | raw q=0 YES | global q=0.018 raw 0
+  A plant GlyphFirst                                   20/20 texts role=planted         (plant power count of texts, not a p-value)
+  A plant WordChosen                                   16/20 texts role=planted         (plant power count of texts, not a p-value)
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant power GlyphFirst B                                   20/20 texts (plant power: texts detected of N)
+    plant power WordChosen B                                   12/20 texts (plant power: texts detected of N)
+    plant power GlyphFirst A                                   20/20 texts (plant power: texts detected of N)
+    plant power WordChosen A                                   16/20 texts (plant power: texts detected of N)
+    run control [manuscript     ]:   2 tests, survive BH05 primary   1 ( 50.0%), raw   1 ( 50.0%)
+
+--- I685 (holds) -> 2026-12-26_lab_margin_ledger: family size 16 (0 perm, 16 z)
+  B ZL main run-of-e at last place                     z=-15.8     role=manuscript      p=3.11e-56 rank=   1/16 q_run=4.98e-55 BH05=YES BH10=YES Bonf=YES | raw q=4.98e-55 YES | global q=1.69e-54 raw 1.3e-55
+  B ZL plant half left out                             z=-14.6     role=planted         p=2.81e-48 rank=   4/16 q_run=1.12e-47 BH05=YES BH10=YES Bonf=YES | raw q=1.12e-47 YES | global q=1.34e-46 raw 1.16e-47
+  B ZL before drawing                                  z=-3.8      role=manuscript      p=0.000145 rank=  14/16 q_run=0.000165 BH05=YES BH10=YES Bonf=YES | raw q=0.000165 YES | global q=0.00134 raw 0.000441
+  B ZL last of line                                    z=-15.6     role=manuscript      p=7.28e-55 rank=   2/16 q_run=3.88e-54 BH05=YES BH10=YES Bonf=YES | raw q=3.88e-54 YES | global q=3.82e-53 raw 3.04e-54
+  B ZL last of paragraph                               z=-4.2      role=manuscript      p=2.67e-05 rank=  11/16 q_run=3.88e-05 BH05=YES BH10=YES Bonf=YES | raw q=3.88e-05 YES | global q=0.00028 raw 8.46e-05
+  B IT main run-of-e at last place                     z=-13.1     role=manuscript      p=3.29e-39 rank=   7/16 q_run=7.53e-39 BH05=YES BH10=YES Bonf=YES | raw q=7.53e-39 YES | global q=1.4e-37 raw 1.35e-38
+  B IT before drawing                                  z=-3.7      role=manuscript      p=0.000216 rank=  15/16 q_run=0.00023 BH05=YES BH10=YES Bonf=YES | raw q=0.00023 YES | global q=0.00192 raw 0.000648
+  B IT last of line                                    z=-15.6     role=manuscript      p=7.28e-55 rank=   3/16 q_run=3.88e-54 BH05=YES BH10=YES Bonf=YES | raw q=3.88e-54 YES | global q=3.82e-53 raw 3.04e-54
+  B IT last of paragraph                               z=-4.1      role=manuscript      p=4.13e-05 rank=  12/16 q_run=5.51e-05 BH05=YES BH10=YES Bonf=YES | raw q=5.51e-05 YES | global q=0.000421 raw 0.00013
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant half left out B ZL main                              z=-14.6     role=planted   p=2.81e-48 q_run=1.12e-47 BH05=YES | raw q=1.12e-47 YES
+    plant half left out B ZL last of line                      z=-13.4     role=planted   p=6.05e-41 q_run=1.61e-40 BH05=YES | raw q=1.61e-40 YES
+    plant half left out B IT main                              z=-12.7     role=planted   p=5.91e-37 q_run=1.18e-36 BH05=YES | raw q=1.18e-36 YES
+    run control [planted        ]:   8 tests, survive BH05 primary   8 (100.0%), raw   8 (100.0%)
+    run control [manuscript     ]:   8 tests, survive BH05 primary   8 (100.0%), raw   8 (100.0%)
+
+--- I686 (holds) -> 2026-12-26_lab_core_at_stop: family size 720 (0 perm, 720 z)
+  B ZL last of line | with a core (same length)        z=-16.4     role=manuscript      p=1.91e-60 rank=  52/720 q_run=2.65e-59 BH05=YES BH10=YES Bonf=YES | raw q=2.65e-59 YES | global q=1.14e-58 raw 8.07e-60
+  B IT last of line | with a core (same length)        z=-15.8     role=manuscript      p=3.11e-56 rank=  56/720 q_run=4e-55 BH05=YES BH10=YES Bonf=YES | raw q=4e-55 YES | global q=1.69e-54 raw 1.3e-55
+  A ZL last of line | with a core (same length)        z=-13.0     role=manuscript      p=1.22e-38 rank=  68/720 q_run=1.28e-37 BH05=YES BH10=YES Bonf=YES | raw q=1.28e-37 YES | global q=4.93e-37 raw 4.99e-38
+  B ZL first of line | with a core (same length)       z=-19.4     role=manuscript      p=7.72e-84 rank=  39/720 q_run=1.42e-82 BH05=YES BH10=YES Bonf=YES | raw q=1.42e-82 YES | global q=6.13e-82 raw 3.31e-83
+  B ZL last of paragraph | with a core (same length)   z=-6.7      role=manuscript      p=2.08e-11 rank= 146/720 q_run=1.02e-10 BH05=YES BH10=YES Bonf=YES | raw q=1.02e-10 YES | global q=3.49e-10 raw 7.44e-11
+  B ZL last of paragraph | q in front, core (same len) z=-7.6      role=manuscript      p=2.96e-14 rank= 124/720 q_run=1.71e-13 BH05=YES BH10=YES Bonf=YES | raw q=1.71e-13 YES | global q=5.85e-13 raw 1.09e-13
+  B ZL before a drawing | with a core (same length)    z=-2.7      role=manuscript      p=0.00693 rank= 278/720 q_run=0.0178 BH05=YES BH10=YES Bonf=no  | raw q=0.0178 YES | global q=0.0299 raw 0.0183
+  B ZL after a drawing | with a core (same length)     z=-0.7      role=manuscript      p=0.484 rank= 463/720 q_run=0.737 BH05=no  BH10=no  Bonf=no  | raw q=0.737 no | global q=0.666 raw 0.665
+  control contrasts (same run family; planted positive must survive, null must not):
+    plant core last of line B ZL                               z=-34.5     role=planted   p=8.02e-261 q_run=7.22e-259 BH05=YES | raw q=7.22e-259 YES
+    plant core+run last of line B ZL                           z=-34.2     role=planted   p=2.42e-256 q_run=1.93e-254 BH05=YES | raw q=1.93e-254 YES
+    plant run last of line B ZL (calibration, near zero)       z=-0.2      role=planted   p=0.841 q_run=0.976 BH05=no  | raw q=0.976 no
+    run control [planted        ]: 432 tests, survive BH05 primary 150 ( 34.7%), raw 150 ( 34.7%)
+    run control [manuscript     ]: 288 tests, survive BH05 primary 147 ( 51.0%), raw 147 ( 51.0%)
+
+== 4. Per-run counts (96 runs) ==
+run                                                       perm     z unk   fam surv05  raw05  plant_s/t  null_s/t
+2026-12-24_lab_clock_null_check                              0     0   0     0      0      0          -         -
+2026-12-24_lab_company_dose                                 12     0   0    12     10     10          -       1/3
+2026-12-24_lab_company_of_rare_words                        48     0   0    48     16     26       9/16       1/8
+2026-12-24_lab_copies_in_rotation                           36     0   0    36      0     16          -         -
+2026-12-24_lab_discs_in_turn                                56     0   0    56      4     10          -         -
+2026-12-24_lab_drift_clock                                  32     0   0    32      0     22          -         -
+2026-12-24_lab_e_ladder                                     17     0   0    17      5      9          -         -
+2026-12-24_lab_echo_chain_check                              0     0   0     0      0      0          -         -
+2026-12-24_lab_labels_in_text                               24     0   0    24     13     13          -         -
+2026-12-24_lab_line_start_beaks                             12     0   0    12      0      0          -         -
+2026-12-24_lab_line_start_ring_from_text                    64     0   0    64     39     39      32/48         -
+2026-12-24_lab_line_start_ring_walk                         18     0   0    18      2      2          -         -
+2026-12-24_lab_m26_bench_shift_2x17                         88     0   0    88     20     20          -         -
+2026-12-24_lab_m27_unwritten_ops                             0     0   0     0      0      0          -         -
+2026-12-24_lab_m28a_quad_op_composition                      9     0   0     9      1      1          -         -
+2026-12-24_lab_m29_seam_ring_synth                           0     0   0     0      0      0          -         -
+2026-12-24_lab_m30_pme_digram_vs_beaks                      30     0   0    30     30     30      18/18         -
+2026-12-24_lab_m31_word_granularity                          0     0   0     0      0      0          -         -
+2026-12-24_lab_m32_linewrap_m_and_ee                        34     0   0    34      9      9          -         -
+2026-12-24_lab_m33_homophonic_syllable                       0     0   0     0      0      0          -         -
+2026-12-24_lab_m34_spaceless_boundaries                      0     0   0     0      0      0          -         -
+2026-12-24_lab_m35_line_pos_gradient                        60     0   0    60     40     40      11/20         -
+2026-12-24_lab_m36_hidden_aa_copy_vs_seam                   54     0   0    54     24     24       8/26         -
+2026-12-24_lab_m37_aba_parity_and_line_scope                 0     0   0     0      0      0          -         -
+2026-12-24_lab_m38_wholeword_abjad                           0     0   0     0      0      0          -         -
+2026-12-24_lab_m39_para_header_key                          15     0   0    15      5      5        5/5         -
+2026-12-24_lab_m40_em_signal_dissect                        20     0   0    20     19     19          -         -
+2026-12-24_lab_m41_visible_1step_autokey                     0     0   0     0      0      0          -         -
+2026-12-24_lab_m42_2d_column_transpose                      60     0   0    60     13     14      10/36         -
+2026-12-24_lab_m43_minimal_1step_residuals                   0     0   0     0      0      0          -         -
+2026-12-24_lab_m44_lag2_aba_mechanism                       48     0   0    48     14     14       2/24     12/24
+2026-12-24_lab_m45_rare_echo_crossline                      90     0   0    90      0     48       0/46      0/44
+2026-12-24_lab_m46_per_para_rekey_f5                        61     0   0    61     55     55          -       3/9
+2026-12-24_lab_m47_margin_matched_echo_and_unified          12     0   0    12      0      0          -      0/12
+2026-12-24_lab_m48_compositional_pme_full_match              3     0   0     3      0      2          -         -
+2026-12-24_lab_m49_plaintext_autokey_vigenere                0     0   0     0      0      0          -         -
+2026-12-24_lab_m50_hapax_anatomy_and_open_pme                2     0   0     2      0      1          -         -
+2026-12-24_lab_m51_null_insertion_nomenclator               21     0   0    21      0      3        0/2      0/19
+2026-12-24_lab_m52_single_slot_stego_scan                    0     0   0     0      0      0          -         -
+2026-12-24_lab_m53_vertical_acrostic_and_firstline           0     0   0     0      0      0          -         -
+2026-12-24_lab_m54_codex_bifolio_drift                      42     0   0    42     14     14      11/28         -
+2026-12-24_lab_m55_f57v_geometry_and_f66r_column            76     0   0    76      0      2        0/2       0/2
+2026-12-24_lab_m56_large_homophonic_naibbe                  18     0   0    18      0      8          -         -
+2026-12-24_lab_m57_currier_a_vs_b_audit                     20     0   0    20     17     17        3/4         -
+2026-12-24_lab_m58_cardan_grille_and_new_cores               0     0   0     0      0      0          -         -
+2026-12-24_lab_m59_unified_codex_pme_closure                 6     0   0     6      6      6          -         -
+2026-12-24_lab_m60_labels_and_two_clock_hand                 4     8   0    12      7      7          -       3/4
+2026-12-24_lab_m61_gallows_clock_within_line_audit          32     0   0    32     24     24          -         -
+2026-12-24_lab_m62_gallows_clock_mechanism                   8   381   0   389    169    169     46/110     12/29
+2026-12-24_lab_m63_margin_columns_and_firstline             36     0   0    36      5      5        1/8         -
+2026-12-24_lab_m64_chain_words_vs_gallows_clock            168     0   0   168      0     78          -         -
+2026-12-24_lab_m65_inline_drawing_breaks                    66     0   0    66     29     29       9/22         -
+2026-12-24_lab_m66_unified_21_closure                       12     0   0    12      0      9          -       0/3
+2026-12-24_lab_m67_two_speed_slice_wheel                    12     0   0    12      0      9          -         -
+2026-12-24_lab_m68_zipf_two_speed_detector                  18     0   0    18      0      6          -       0/3
+2026-12-24_lab_m69_r2r4_and_mother_rings                     8     0   0     8      0      1        0/1         -
+2026-12-24_lab_m70_two_speed_cryptanalysis                  14     0   0    14      0     10          -      0/14
+2026-12-24_lab_m71_cross_space_diff                         24     0   0    24     18     19          -         -
+2026-12-24_lab_m72_turing_sync_cont_and_forensics            0     0   0     0      0      0          -         -
+2026-12-24_lab_m73_open_slice_r2r4_crucible                  0     0   0     0      0      0          -         -
+2026-12-24_lab_m74_currier_a_company_and_cross_section       0     6   0     6      0      0          -         -
+2026-12-24_lab_m75_bifolio_sheet_side_anatomy               27     0   0    27      3      3        2/6         -
+2026-12-24_lab_m76_running_key_and_trithemius_323            0     0   0     0      0      0          -         -
+2026-12-24_lab_m77_enigma_depth_3_4_rings                    0     0   0     0      0      0          -         -
+2026-12-24_lab_m78_indicator_depth_and_vertical              0     0   0     0      0      0          -         -
+2026-12-24_lab_return_by_disc                                0     0   0     0      0      0          -         -
+2026-12-24_lab_words_as_units                               34    10   0    44     34     34          -       4/8
+2026-12-25_lab_m79_w0_downward_wheel                         0     0   0     0      0      0          -         -
+2026-12-25_lab_m80_two_layer_clock_cipher                    3     0   0     3      2      2          -       0/1
+2026-12-25_lab_m81_bifolio_pca_and_sparse_channel            7     0   0     7      0      0        0/3         -
+2026-12-25_lab_m82_multi_ring_slice_ind_auto                 0     0   0     0      0      0          -         -
+2026-12-25_lab_m83_astro_zodiac_pharma_audit                 0    19   0    19      9      9        1/2         -
+2026-12-25_lab_m84_kt_cross_line_dissection                 39     0   0    39     15     16        4/6       0/9
+2026-12-25_lab_m85_unwritten_fsm_wheel                       0     0   0     0      0      0          -         -
+2026-12-25_lab_m86_selective_line_set_fsm                   40     0   0    40      0      1          -         -
+2026-12-25_lab_m87_five_hands_live_traces                    1     1   0     2      1      2        1/1         -
+2026-12-25_lab_m88_lossy_abbreviated_cipher                  0     0   0     0      0      0          -         -
+2026-12-25_lab_m88_rosettes_and_circular_texts              34     0   0    34      0      7        0/2         -
+2026-12-25_lab_m89_f57v_four_beaks_moves                     0     0   0     0      0      0          -         -
+2026-12-25_lab_m90_four_beaks_local_walls_fsm                0     0   0     0      0      0          -         -
+2026-12-25_lab_m91_minimal_desk_device                       0     0   0     0      0      0          -         -
+2026-12-25_lab_m92_pe_harmony_and_five_hands                20     0   0    20      0      1        0/3         -
+2026-12-25_lab_margin_as_word                                0     8   0     8      0      0          -         -
+2026-12-25_lab_margin_by_hand                               18     0   0    18      2      2          -         -
+2026-12-25_lab_margin_columns                               20     0   0    20      2      2          -         -
+2026-12-25_lab_margin_physical                              16     4   0    20     10     10          -         -
+2026-12-25_lab_mark_or_word                                 12     0   0    12      7      7          -         -
+2026-12-25_lab_mark_when_needed                              2     0   0     2      1      1          -         -
+2026-12-25_lab_mirror_columns_and_a                         16     0   0    16      0      5       0/16         -
+2026-12-25_lab_seam_from_above                              12     0   0    12      4      4          -         -
+2026-12-25_lab_two_way_track                                20     0   0    20      6      9          -         -
+2026-12-26_lab_closed_at_margin                            104     0   0   104     13     15          -         -
+2026-12-26_lab_core_at_stop                                  0   720   0   720    297    297    150/432         -
+2026-12-26_lab_form_or_filler                                0    12   0    12      4      4          -         -
+2026-12-26_lab_margin_form                                   0     0   0     0      0      0          -         -
+2026-12-26_lab_margin_ledger                                 0    16   0    16     16     16        8/8         -
+
+== 5. Global BH across all imported runs ==
+total extracted tests in global family: 3100 (1915 perm, 1185 z)
+global BH q<=0.05 survivors: primary 1020 (32.9%), raw sensitivity 1291 (41.6%)
+global Bonferroni threshold at alpha 0.05: p <= 1.61e-05
+  global control [planted        ]:  895 tests, survive primary  336 ( 37.5%), raw  359 ( 40.1%)
+  global control [null           ]:  192 tests, survive primary   51 ( 26.6%), raw   79 ( 41.1%)
+  global control [content_control]:   27 tests, survive primary    8 ( 29.6%), raw   23 ( 85.2%)
+  global control [manuscript     ]: 1986 tests, survive primary  625 ( 31.5%), raw  830 ( 41.8%)
+  global survivors by kind: perm: 525/1915, z: 495/1185
+  top 12 tests by primary p (global):
+    2026-12-26_lab_core_at_stop              L108  planted    z=-37.5     p=1e-300 rank=1 q=1e-297
+    2026-12-26_lab_core_at_stop              L173  planted    z=-37.9     p=1e-300 rank=2 q=1e-297
+    2026-12-26_lab_core_at_stop              L173  planted    z=-37.7     p=1e-300 rank=3 q=1e-297
+    2026-12-26_lab_core_at_stop              L108  planted    z=-37.0     p=1.1e-299 rank=4 q=8.9e-297
+    2026-12-26_lab_core_at_stop              L134  planted    z=-35.4     p=1.7e-274 rank=5 q=1.1e-271
+    2026-12-26_lab_core_at_stop              L134  planted    z=-35.0     p=2.2e-268 rank=6 q=1.2e-265
+    2026-12-26_lab_core_at_stop              L17   planted    z=-34.5     p=8e-261 rank=7 q=3.1e-258
+    2026-12-26_lab_core_at_stop              L43   planted    z=-34.5     p=8e-261 rank=8 q=3.1e-258
+    2026-12-26_lab_core_at_stop              L43   planted    z=-34.2     p=2.4e-256 rank=9 q=8.3e-254
+    2026-12-26_lab_core_at_stop              L17   planted    z=-34.0     p=2.2e-253 rank=10 q=6.9e-251
+    2026-12-26_lab_core_at_stop              L82   planted    z=-33.7     p=5.8e-249 rank=11 q=1.6e-246
+    2026-12-26_lab_core_at_stop              L82   planted    z=-33.6     p=1.7e-247 rank=12 q=4.3e-245
+
+== 6. Promoted facts I679-I686: within-run and global verdict summary ==
+I679 (holds): 4/8 promoted manuscript contrasts survive within-run BH05 primary; 4/8 survive global BH05 primary; 4/8 under raw-p sensitivity
+    within-run BH05: B ZL inside seam -y->q, B IT inside seam -y->q, A ZL inside seam -y->q, A IT inside seam -y->q
+    global BH05: B ZL inside seam -y->q, B IT inside seam -y->q, A ZL inside seam -y->q, A IT inside seam -y->q
+    raw-p sensitivity: B ZL inside seam -y->q, B IT inside seam -y->q, A ZL inside seam -y->q, A IT inside seam -y->q
+I680 (holds): 12/12 promoted manuscript contrasts survive within-run BH05 primary; 12/12 survive global BH05 primary; 12/12 under raw-p sensitivity
+    within-run BH05: Table1 B ZL t bG, Table1 B ZL ee bG, Table1 B IT t bG, Table1 B IT ee bG, Table2 B ZL t nG, Table2 B IT t nG, Table2 B ZL ee nG, Table2 B IT ee nG, Table2B B ZL t nG, Table2B B IT t nG, Table2B B ZL ee nG, Table2B B IT ee nG
+    global BH05: Table1 B ZL t bG, Table1 B ZL ee bG, Table1 B IT t bG, Table1 B IT ee bG, Table2 B ZL t nG, Table2 B IT t nG, Table2 B ZL ee nG, Table2 B IT ee nG, Table2B B ZL t nG, Table2B B IT t nG, Table2B B ZL ee nG, Table2B B IT ee nG
+    raw-p sensitivity: Table1 B ZL t bG, Table1 B ZL ee bG, Table1 B IT t bG, Table1 B IT ee bG, Table2 B ZL t nG, Table2 B IT t nG, Table2 B ZL ee nG, Table2 B IT ee nG, Table2B B ZL t nG, Table2B B IT t nG, Table2B B ZL ee nG, Table2B B IT ee nG
+I681 (weak): 1/6 promoted manuscript contrasts survive within-run BH05 primary; 1/6 survive global BH05 primary; 1/6 under raw-p sensitivity
+    within-run BH05: ZL same bifolio far vs diff knobs
+    global BH05: ZL same bifolio far vs diff knobs
+    raw-p sensitivity: ZL same bifolio far vs diff knobs
+I682 (holds): 4/4 promoted manuscript contrasts survive within-run BH05 primary; 4/4 survive global BH05 primary; 4/4 under raw-p sensitivity
+    within-run BH05: ZL manuscript one-way table (inside), ZL manuscript one-way table (rank), IT manuscript one-way table (inside), IT manuscript one-way table (rank)
+    global BH05: ZL manuscript one-way table (inside), ZL manuscript one-way table (rank), IT manuscript one-way table (inside), IT manuscript one-way table (rank)
+    raw-p sensitivity: ZL manuscript one-way table (inside), ZL manuscript one-way table (rank), IT manuscript one-way table (inside), IT manuscript one-way table (rank)
+I683 (refuted): 2/2 promoted manuscript contrasts survive within-run BH05 primary; 0/2 survive global BH05 primary; 2/2 under raw-p sensitivity
+    within-run BH05: B ZL reach (text ratio 1.031), B IT reach (text ratio 1.034)
+    global BH05: none
+    raw-p sensitivity: B ZL reach (text ratio 1.031), B IT reach (text ratio 1.034)
+I684 (holds): 1/2 promoted manuscript contrasts survive within-run BH05 primary; 1/2 survive global BH05 primary; 1/2 under raw-p sensitivity
+    within-run BH05: A manuscript marked at clash
+    global BH05: A manuscript marked at clash
+    raw-p sensitivity: A manuscript marked at clash
+I685 (holds): 8/8 promoted manuscript contrasts survive within-run BH05 primary; 8/8 survive global BH05 primary; 8/8 under raw-p sensitivity
+    within-run BH05: B ZL main run-of-e at last place, B ZL before drawing, B ZL last of line, B ZL last of paragraph, B IT main run-of-e at last place, B IT before drawing, B IT last of line, B IT last of paragraph
+    global BH05: B ZL main run-of-e at last place, B ZL before drawing, B ZL last of line, B ZL last of paragraph, B IT main run-of-e at last place, B IT before drawing, B IT last of line, B IT last of paragraph
+    raw-p sensitivity: B ZL main run-of-e at last place, B ZL before drawing, B ZL last of line, B ZL last of paragraph, B IT main run-of-e at last place, B IT before drawing, B IT last of line, B IT last of paragraph
+I686 (holds): 7/8 promoted manuscript contrasts survive within-run BH05 primary; 7/8 survive global BH05 primary; 7/8 under raw-p sensitivity
+    within-run BH05: B ZL last of line | with a core (same length), B IT last of line | with a core (same length), A ZL last of line | with a core (same length), B ZL first of line | with a core (same length), B ZL last of paragraph | with a core (same length), B ZL last of paragraph | q in front, core (same len), B ZL before a drawing | with a core (same length)
+    global BH05: B ZL last of line | with a core (same length), B IT last of line | with a core (same length), A ZL last of line | with a core (same length), B ZL first of line | with a core (same length), B ZL last of paragraph | with a core (same length), B ZL last of paragraph | q in front, core (same len), B ZL before a drawing | with a core (same length)
+    raw-p sensitivity: B ZL last of line | with a core (same length), B IT last of line | with a core (same length), A ZL last of line | with a core (same length), B ZL first of line | with a core (same length), B ZL last of paragraph | with a core (same length), B ZL last of paragraph | q in front, core (same len), B ZL before a drawing | with a core (same length)
+
+== 7. Limits and failure modes ==
+- Extraction uses regexes over mixed-format printouts; p=k without denominator is
+  given N from the same line or nearest earlier /N or Nx. Unknown-N tests are excluded.
+  m62 parenthesised z's and the core_at_stop table z columns are parsed by format-
+  specific rules; m61, m87 and other tables with alternative formats are not fully
+  parsed, so their per-run counts undercount all contrasts printed in prose.
+- z-derived p is clamped at 1e-300; p_ge/p_le complementary pairs are counted once.
+- A test statistic is not always one contrast: m64 prints both z and p for the same
+  contrast (z skipped on lines with a permutation p). Deduplication is line-based.
+- BH over the whole printed family includes planted controls and null checks, so the
+  family is wider than the manuscript hypotheses alone; the promoted-only BH is
+  narrower and is not shown as primary because it hides the scan size.
+- With N=50..500 permutations and tens of tests, (k+1)/(N+1) cannot reach the BH
+  threshold at small rank; a failed plant control under primary BH means the table
+  is underpowered, not that the effect is absent (raw k/N is shown separately).
+- The wheel-agent recount behind the fact rows is not in the repo (W6 audit); this
+  audit can only score the lab outputs linked from each fact row.
+- If the promoted contrast does not survive while the fact row claims holds, the
+  fact needs a traceable recount or a pre-registered narrower family.

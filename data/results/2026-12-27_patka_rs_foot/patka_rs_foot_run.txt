@@ -1,0 +1,137 @@
+PREREGISTRATION (frozen before manuscript scoring): patka_r_s_foot_v1
+  seed=20261227 draws=2000 plant_eps=0.1
+  channels: hand (scribe hand), page (page (folio side)), before (unit before o, or START), after (unit after foot, or END), next_start (first unit of next word on same line, else NA)
+  metric: S = sum of 5 mutual informations I(foot; context) in bits
+  null: foot labels permuted among eligible occurrences; margins held
+  gate: 4 positive plants eps=0.10 each z>=3 & planted channel top;
+        3 random-foot negatives z<3; power if plant_after eps=0.50 z>=3
+  verdict: control failed | yes (z>=3 & channel p<0.01) | no (z<3 & power) | weak
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41))
+sources.banner: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.
+
+=== dataset primary_REVA_hands123: N=2701 eligible occurrences ===
+
+=== dataset primary_REVA_hands123: N=2701 eligible occurrences (r=2371, s=330) ===
+  per-channel marginals:
+    hand        K=3    1:1450, 3:633, 2:618
+    page        K=188  f113r:49, f86v6:46, f102v2:40, f106r:38, f104v:37, f101v:36, f113v:36, f115v:35
+    before      K=30   START:552, ch:544, e:505, sh:164, k:144, d:129, t:129, l:116
+    after       K=25   END:2231, o:85, aiin:83, y:77, ch:45, ain:37, al:29, ar:27
+    next_start  K=37   NA:630, ch:481, o:465, sh:277, aiin:137, d:115, q:108, y:99
+  CONTROLS (first, before the manuscript is scored):
+    plant_hand       S z +135.20  top channel page       MI(planted) 0.4062 / max 0.4634 bits  v1 FAIL | v2 PASS
+    plant_page       S z  +83.18  top channel page       MI(planted) 0.6080 / max 0.6080 bits  v1 PASS | v2 PASS
+    plant_before     S z  +62.04  top channel before     MI(planted) 0.4110 / max 0.4110 bits  v1 PASS | v2 PASS
+    plant_after      S z  +71.30  top channel after      MI(planted) 0.2942 / max 0.2942 bits  v1 PASS | v2 PASS
+    plant_next_start S z  +86.79  top channel next_start MI(planted) 0.5138 / max 0.5138 bits  v1 PASS | v2 PASS
+    power plant_after eps=0.00: S z +154.17  MI(after) 0.5860 bits
+    power plant_after eps=0.25: S z  +25.00  MI(after) 0.1104 bits
+    power plant_after eps=0.35: S z   +9.57  MI(after) 0.0469 bits
+    power plant_after eps=0.40: S z   +5.34  MI(after) 0.0266 bits
+    power plant_after eps=0.45: S z   +2.53  MI(after) 0.0131 bits
+    power plant_after eps=0.50: S z   +1.26  MI(after) 0.0062 bits
+    power plant_after eps=0.75: S z  +23.72  MI(after) 0.1021 bits
+    negative random feet seed=101: S z   -0.13  p 0.5402
+    negative random feet seed=102: S z   -0.95  p 0.8276
+    negative random feet seed=103: S z   -1.15  p 0.8721
+  CONTROL GATE v1 (pre-registered): FAIL | power at eps=0.50: NO
+  CONTROL GATE v2 (post-hoc gate repair, exploratory): PASS | power at eps=0.40: YES
+  MANUSCRIPT (same code, same null):
+  hand         obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +15.06 | p 0.0005
+  page         obs 0.1285 bits | null 0.0565 +- 0.0051 | z  +14.10 | p 0.0005
+  before       obs 0.0428 bits | null 0.0078 +- 0.0019 | z  +18.82 | p 0.0005
+  after        obs 0.0088 bits | null 0.0063 +- 0.0017 | z   +1.43 | p 0.0815
+  next_start   obs 0.0173 bits | null 0.0098 +- 0.0022 | z   +3.50 | p 0.0040
+  TOTAL S      obs 0.2057 bits | null 0.0809 +- 0.0061 | z  +20.42 | p 0.0005
+  VERDICT v1 (primary_REVA_hands123, pre-registered): control failed
+  VERDICT v2 (primary_REVA_hands123, post-hoc gate repair, exploratory): yes
+  next_start after word-final -or (n=1959 of 1959): ch 439 (22.4%), o 407 (20.8%), sh 251 (12.8%), NA 130 (6.6%), d 111 (5.7%), aiin 105 (5.4%), q 90 (4.6%), y 87 (4.4%)
+  next_start after word-final -os (n=272 of 272): o 58 (21.3%), ch 42 (15.4%), aiin 32 (11.8%), NA 30 (11.0%), sh 26 (9.6%), q 18 (6.6%), y 12 (4.4%), ckh 6 (2.2%)
+  in-word after -os (n=58): aiin 18 (31.0%), y 6 (10.3%), ch 5 (8.6%), ain 5 (8.6%), o 5 (8.6%), al 5 (8.6%), ar 3 (5.2%), e 3 (5.2%)
+  in-word after -or (n=412): o 80 (19.4%), y 71 (17.2%), aiin 65 (15.8%), ch 40 (9.7%), ain 32 (7.8%), ar 24 (5.8%), al 24 (5.8%), sh 18 (4.4%)
+  s-share by hand (top categories): 1 177/1450=12.2%; 3 109/633=17.2%; 2 44/618=7.1%
+  s-share by before (top categories): START 36/552=6.5%; ch 63/544=11.6%; e 132/505=26.1%; sh 16/164=9.8%; k 7/144=4.9%; t 7/129=5.4%; d 4/129=3.1%; l 10/116=8.6%; s 7/76=9.2%; cth 5/60=8.3%; al 7/48=14.6%; r 4/46=8.7%
+  page s-share extremes (pages with n>=15): low f112r 0/24=0.0%; f108r 0/15=0.0%; f99r 0/20=0.0% | high f87v 9/15=60.0%; f114r 9/19=47.4%; f93r 9/21=42.9%
+
+=== dataset all_hands_REVA: N=2851 eligible occurrences ===
+
+=== dataset all_hands_REVA: N=2851 eligible occurrences (r=2478, s=373) ===
+  per-channel marginals:
+    hand        K=6    1:1450, 3:633, 2:618, -:56, 4:51, 5:43
+    page        K=205  f115r:56, f113r:49, f86v6:46, f102v2:40, f106r:38, f104v:37, f101v:36, f113v:36
+    before      K=30   START:581, ch:564, e:546, sh:166, k:154, d:141, t:134, l:124
+    after       K=25   END:2351, o:90, aiin:86, y:79, ch:47, ain:38, ar:31, al:30
+    next_start  K=37   NA:669, ch:515, o:485, sh:291, aiin:145, d:117, q:111, y:107
+  MANUSCRIPT (same code, same null):
+  hand         obs 0.0156 bits | null 0.0013 +- 0.0008 | z  +17.31 | p 0.0005
+  page         obs 0.1402 bits | null 0.0577 +- 0.0049 | z  +16.96 | p 0.0005
+  before       obs 0.0471 bits | null 0.0076 +- 0.0018 | z  +22.44 | p 0.0005
+  after        obs 0.0085 bits | null 0.0061 +- 0.0016 | z   +1.47 | p 0.0810
+  next_start   obs 0.0183 bits | null 0.0094 +- 0.0020 | z   +4.49 | p 0.0005
+  TOTAL S      obs 0.2297 bits | null 0.0822 +- 0.0060 | z  +24.62 | p 0.0005
+  VERDICT (all_hands_REVA, sensitivity, no separate plant gate): yes
+  next_start after word-final -or (n=2042 of 2042): ch 465 (22.8%), o 420 (20.6%), sh 261 (12.8%), NA 139 (6.8%), d 113 (5.5%), aiin 108 (5.3%), y 93 (4.6%), q 90 (4.4%)
+  next_start after word-final -os (n=309 of 309): o 65 (21.0%), ch 50 (16.2%), aiin 37 (12.0%), NA 30 (9.7%), sh 30 (9.7%), q 21 (6.8%), y 14 (4.5%), ar 8 (2.6%)
+  in-word after -os (n=64): aiin 20 (31.2%), y 6 (9.4%), ch 5 (7.8%), ain 5 (7.8%), o 5 (7.8%), al 5 (7.8%), ar 4 (6.2%), e 4 (6.2%)
+  in-word after -or (n=436): o 85 (19.5%), y 73 (16.7%), aiin 66 (15.1%), ch 42 (9.6%), ain 33 (7.6%), ar 27 (6.2%), al 25 (5.7%), sh 20 (4.6%)
+  s-share by hand (top categories): 1 177/1450=12.2%; 3 109/633=17.2%; 2 44/618=7.1%; - 11/56=19.6%; 4 19/51=37.3%; 5 13/43=30.2%
+  s-share by before (top categories): START 40/581=6.9%; ch 70/564=12.4%; e 157/546=28.8%; sh 16/166=9.6%; k 7/154=4.5%; d 6/141=4.3%; t 8/134=6.0%; l 12/124=9.7%; s 7/81=8.6%; cth 5/60=8.3%; al 7/50=14.0%; r 4/50=8.0%
+  page s-share extremes (pages with n>=15): low f112r 0/24=0.0%; f108r 0/15=0.0%; f99r 0/20=0.0% | high f67r2 11/18=61.1%; f87v 9/15=60.0%; f114r 9/19=47.4%
+
+=== dataset zl_hands123: N=2701 eligible occurrences ===
+
+=== dataset zl_hands123: N=2701 eligible occurrences (r=2372, s=329) ===
+  per-channel marginals:
+    hand        K=3    1:1449, 3:633, 2:619
+    page        K=188  f113r:49, f86v6:46, f102v2:40, f106r:38, f104v:37, f101v:36, f113v:36, f115v:35
+    before      K=30   START:552, ch:543, e:505, sh:164, k:144, d:129, t:129, l:116
+    after       K=25   END:2233, o:85, aiin:83, y:76, ch:45, ain:37, al:29, ar:27
+    next_start  K=37   NA:628, ch:480, o:465, sh:278, aiin:137, d:116, q:108, y:100
+  MANUSCRIPT (same code, same null):
+  hand         obs 0.0082 bits | null 0.0005 +- 0.0005 | z  +14.98 | p 0.0005
+  page         obs 0.1293 bits | null 0.0564 +- 0.0051 | z  +14.15 | p 0.0005
+  before       obs 0.0429 bits | null 0.0078 +- 0.0019 | z  +18.79 | p 0.0005
+  after        obs 0.0087 bits | null 0.0063 +- 0.0017 | z   +1.38 | p 0.0965
+  next_start   obs 0.0176 bits | null 0.0098 +- 0.0021 | z   +3.62 | p 0.0010
+  TOTAL S      obs 0.2067 bits | null 0.0809 +- 0.0061 | z  +20.52 | p 0.0005
+  VERDICT (zl_hands123, sensitivity, no separate plant gate): yes
+  next_start after word-final -or (n=1962 of 1962): ch 439 (22.4%), o 407 (20.7%), sh 252 (12.8%), NA 130 (6.6%), d 112 (5.7%), aiin 105 (5.4%), q 90 (4.6%), y 88 (4.5%)
+  next_start after word-final -os (n=271 of 271): o 58 (21.4%), ch 41 (15.1%), aiin 32 (11.8%), NA 30 (11.1%), sh 26 (9.6%), q 18 (6.6%), y 12 (4.4%), ckh 6 (2.2%)
+  in-word after -os (n=58): aiin 18 (31.0%), y 6 (10.3%), ch 5 (8.6%), ain 5 (8.6%), o 5 (8.6%), al 5 (8.6%), ar 3 (5.2%), e 3 (5.2%)
+  in-word after -or (n=410): o 80 (19.5%), y 70 (17.1%), aiin 65 (15.9%), ch 40 (9.8%), ain 32 (7.8%), ar 24 (5.9%), al 24 (5.9%), sh 18 (4.4%)
+  s-share by hand (top categories): 1 176/1449=12.1%; 3 109/633=17.2%; 2 44/619=7.1%
+  s-share by before (top categories): START 36/552=6.5%; ch 62/543=11.4%; e 132/505=26.1%; sh 16/164=9.8%; k 7/144=4.9%; t 7/129=5.4%; d 4/129=3.1%; l 10/116=8.6%; s 7/76=9.2%; cth 5/60=8.3%; al 7/48=14.6%; r 4/46=8.7%
+  page s-share extremes (pages with n>=15): low f112r 0/24=0.0%; f108r 0/15=0.0%; f99r 0/20=0.0% | high f87v 9/15=60.0%; f114r 9/19=47.4%; f93r 9/21=42.9%
+
+=== dataset it_hands123: N=2828 eligible occurrences ===
+
+=== dataset it_hands123: N=2828 eligible occurrences (r=2476, s=352) ===
+  per-channel marginals:
+    hand        K=3    1:1495, 3:676, 2:657
+    page        K=189  f113r:52, f102v2:48, f86v6:46, f101v:39, f104v:39, f106r:38, f113v:38, f115v:38
+    before      K=29   START:570, ch:561, e:534, sh:166, k:155, d:142, t:137, l:122
+    after       K=25   END:2316, o:95, aiin:91, y:83, ch:49, ain:45, al:28, ar:28
+    next_start  K=35   NA:677, ch:510, o:485, sh:292, aiin:130, d:122, q:115, y:98
+  MANUSCRIPT (same code, same null):
+  hand         obs 0.0105 bits | null 0.0005 +- 0.0005 | z  +20.36 | p 0.0005
+  page         obs 0.1265 bits | null 0.0538 +- 0.0048 | z  +15.05 | p 0.0005
+  before       obs 0.0379 bits | null 0.0074 +- 0.0017 | z  +17.64 | p 0.0005
+  after        obs 0.0082 bits | null 0.0061 +- 0.0017 | z   +1.24 | p 0.1154
+  next_start   obs 0.0227 bits | null 0.0090 +- 0.0020 | z   +7.00 | p 0.0005
+  TOTAL S      obs 0.2059 bits | null 0.0769 +- 0.0058 | z  +22.06 | p 0.0005
+  VERDICT (it_hands123, sensitivity, no separate plant gate): yes
+  next_start after word-final -or (n=2039 of 2039): ch 464 (22.8%), o 431 (21.1%), sh 266 (13.0%), NA 127 (6.2%), d 121 (5.9%), aiin 103 (5.1%), q 97 (4.8%), y 85 (4.2%)
+  next_start after word-final -os (n=277 of 277): o 54 (19.5%), ch 46 (16.6%), NA 38 (13.7%), aiin 27 (9.7%), sh 26 (9.4%), q 18 (6.5%), y 13 (4.7%), ckh 6 (2.2%)
+  in-word after -os (n=75): aiin 22 (29.3%), ch 8 (10.7%), o 8 (10.7%), y 8 (10.7%), ain 5 (6.7%), ar 5 (6.7%), al 5 (6.7%), e 3 (4.0%)
+  in-word after -or (n=437): o 87 (19.9%), y 75 (17.2%), aiin 69 (15.8%), ch 41 (9.4%), ain 40 (9.2%), ar 23 (5.3%), al 23 (5.3%), sh 14 (3.2%)
+  s-share by hand (top categories): 1 183/1495=12.2%; 3 124/676=18.3%; 2 45/657=6.8%
+  s-share by before (top categories): START 43/570=7.5%; ch 63/561=11.2%; e 138/534=25.8%; sh 18/166=10.8%; k 9/155=5.8%; d 4/142=2.8%; t 10/137=7.3%; l 10/122=8.2%; s 13/90=14.4%; cth 6/59=10.2%; al 8/46=17.4%; p 3/45=6.7%
+  page s-share extremes (pages with n>=15): low f108r 0/15=0.0%; f103v 0/25=0.0%; f99r 0/22=0.0% | high f87v 9/16=56.2%; f114r 10/21=47.6%; f87r 11/24=45.8%
+
+RS_HOOK ambiguity: 2701 of 2701 occurrences have both r and s readings; 0 unambiguous kept
+
+=== dataset rs_hook_unambiguous_REVA_hands123: N=0 eligible occurrences ===
+  empty universe: every occurrence has both r and s readings under sources.RS_HOOK, so no unambiguous foot exists to score
+
+results written to patka_rs_foot_results.json
+VERDICTS: primary_REVA_hands123=control failed, all_hands_REVA=yes, zl_hands123=yes, it_hands123=yes, rs_hook_unambiguous_REVA_hands123=undecided

@@ -1,0 +1,69 @@
+PREREGISTRATION (frozen before this run): patka_rs_page_bias_v1
+  brick W2.PATKA.C5; seed=20261230 draws=2000 boot=1000 plant_eps=0.15
+  metric: (A) nesting identity, (B) page MI bias/threshold/bootstrap/jackknife,
+          (C) hand MI bias/bootstrap/jackknife, (D) per-hand page MI + s-share extremes
+  null: Null1 global foot permutation; Null2 fixed-margin page-label permutation;
+        Null3 foot permutation within hand strata for I(F;P|H)
+  gate: plant_page eps=0.15 detected by I(F;P|H), I(F;P), n>=10 subset;
+        plant_hand eps=0.15 detected by I(F;H) and null on I(F;P|H);
+        3 random-foot negatives null on page, hand, page|hand; gate before manuscript
+  verdict: control failed | partly | yes | no (rule in prereg.json)
+
+SELF-TEST
+  MI self-test (hand table): scalar 0.188721875541, batch 0.188721875541, want 0.188721875541 -> PASS
+
+banner: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sh
+
+POPULATION: N=2701 (r=2371, s=330); pages=188; hands={'1': 1450, '2': 618, '3': 633}
+  page->hand determinism: 188/188 pages belong to one hand; violations: 0
+
+CONTROLS (run and printed before the manuscript is scored):
+  plant_page eps=0.15: I(F;P) obs 0.4440 z +70.56 p 0.0005 | I(F;P|H) obs 0.4435 z +70.44 p 0.0005 | n>=10 I(F;P) z +75.12 p 0.0005 -> PASS
+  plant_hand eps=0.15: I(F;H) obs 0.2923 z +541.55 p 0.0005 | I(F;P|H) obs 0.0480 z -1.50 p 0.9355 (must be null) -> PASS
+  negative seed=101: page z +0.45 p 0.3193 | hand z +0.11 p 0.3233 | page|hand z +0.46 p 0.3313 -> PASS
+  negative seed=102: page z -0.71 p 0.7601 | hand z -0.94 p 0.9570 | page|hand z -0.58 p 0.7141 -> PASS
+  negative seed=103: page z -0.92 p 0.8176 | hand z +0.79 p 0.1719 | page|hand z -1.09 p 0.8621 -> PASS
+CONTROL GATE: PASS
+
+MANUSCRIPT (printed for diagnosis; void if gate failed):
+
+(A) NESTING
+  I(F;P) = 0.128486 bits; I(F;H) = 0.008175 bits; I(F;P|H) = 0.120311 bits
+  chain rule I(F;H)+I(F;P|H) = 0.128486; identity diff = 6.939e-17 bits
+  I(F;H|P) = 0 exactly in the sample because page->hand is deterministic (0 violations)
+    hand 1: n=1450 pages=112 I(F;P|H=h)=0.1288 bits
+    hand 2: n=618 pages=46 I(F;P|H=h)=0.1226 bits
+    hand 3: n=633 pages=30 I(F;P|H=h)=0.0988 bits
+
+(B) PAGE BIAS
+  raw I(F;P) = 0.1285 bits; first-order bias (K-1)/(2N ln2) = 0.0499 bits; bias-corrected = 0.0785 bits
+  Null 1 global foot permutation: mean 0.0563 +- 0.0051; excess +0.0722 bits; z +14.08; p 0.0005; G 481.10 df 187
+  Null 2 fixed-margin page-label permutation: mean 0.0563 +- 0.0050
+  I(F;P|H): raw 0.1203; bias term 0.0494; Null 3 (foot perm within hand) mean 0.0550 +- 0.0049; excess +0.0653; z +13.41; p 0.0005
+  Within-hand page-label permutation (200 draws, cross-check): mean 0.0554 +- 0.0051
+  Page-size thresholds (pages with n >= t):
+    n>=5 : pages=175 N=2663 | I(F;P) raw 0.1258 bias 0.0471 null 0.0537+-0.0050 excess +0.0721 z +14.55 p 0.0005 | I(F;P|H) raw 0.1173 null 0.0525 excess +0.0648 z +13.49 p 0.0005
+    n>=10: pages=122 N=2308 | I(F;P) raw 0.1179 bias 0.0378 null 0.0428+-0.0051 excess +0.0751 z +14.62 p 0.0005 | I(F;P|H) raw 0.1062 null 0.0422 excess +0.0639 z +12.87 p 0.0005
+    n>=15: pages=77  N=1775 | I(F;P) raw 0.1143 bias 0.0309 null 0.0341+-0.0055 excess +0.0802 z +14.67 p 0.0005 | I(F;P|H) raw 0.0944 null 0.0331 excess +0.0613 z +12.24 p 0.0005
+  Mixed-foot pages: 115 mixed, 72 r-only, 1 s-only (r-only pages carry 799 r occurrences, zero MI by themselves)
+  Cluster bootstrap over pages (1000 draws, page resampled with replacement): I(F;P) 95% CI [0.1066, 0.1505]
+  Leave-one-page-out jackknife: min 0.1240 (f87v, n=15), max 0.1302 (f113v, n=36), mean 0.1285, jackknife SE 0.0118
+
+(C) HAND
+  raw I(F;H) = 0.0082 bits; bias (K=3) = 0.0005; Null 1 mean 0.0005 +- 0.0005; excess +0.0077; z +14.73; p 0.0005; G 30.61 df 2
+  leave-one-hand-out I(F;H): drop 0: 0.0176, drop 1: 0.0031, drop 2: 0.0044
+  leave-one-page-out: min 0.0059, max 0.0099, mean 0.0082, jackknife SE 0.0051
+  stratified cluster bootstrap (pages within hand, 1000 draws): I(F;H) 95% CI [0.0014, 0.0223]; I(F;P|H) 95% CI [0.0979, 0.1404]
+
+(D) PER-HAND PAGE MI AND PAGE S-SHARE EXTREMES
+  hand 1: N=1450 pages=112 I(F;P) raw 0.1288 bias 0.0552 null 0.0626+-0.0072 excess +0.0662 z +9.18 p 0.0005 | pages n>=15: 40; s-share min f8v 0.000 (n=15), max f87v 0.600 (n=15)
+  hand 2: N=618 pages=46 I(F;P) raw 0.1226 bias 0.0525 null 0.0563+-0.0088 excess +0.0663 z +7.50 p 0.0005 | pages n>=15: 17; s-share min f39v 0.000 (n=18), max f85r2 0.222 (n=18)
+  hand 3: N=633 pages=30 I(F;P) raw 0.0988 bias 0.0330 null 0.0364+-0.0093 excess +0.0623 z +6.73 p 0.0005 | pages n>=15: 20; s-share min f108r 0.000 (n=15), max f114r 0.474 (n=19)
+  Page s-share extremes (n>=15, all hands):
+    lowest : f108r 0.000 (n=15), f112r 0.000 (n=24), f13r 0.000 (n=15), f15v 0.000 (n=22), f18r 0.000 (n=15)
+    highest: f113r 0.388 (n=49), f89v2 0.407 (n=27), f93r 0.429 (n=21), f114r 0.474 (n=19), f87v 0.600 (n=15)
+
+VERDICT RULE (pre-registered):
+  verdict: partly (page-within-hand excess survives bias correction and all thresholds; raw page MI is materially inflated by small-page bias (38.9% of raw); hand is nested in page and nonzero)
+
+results written to patka_rs_page_bias_results.json

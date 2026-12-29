@@ -45,3 +45,5 @@ already here: `rigid_line` (I677) and `difference_table` (I678).
 
 From the repository root: `.venv/bin/python3 data/results/2026-12-24_lab_<name>/machine.py`. Each `machine.py` puts
 this folder on `sys.path` and imports `harness`.
+
+The p-values printed by the lab runs are not corrected for the number of tests; none of the 96 runs audited in [w6_multiplicity_audit](../2026-12-27_w6_multiplicity_audit/README.md) mentions a correction (PR #20, 29 Dec 2026).

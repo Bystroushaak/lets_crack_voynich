@@ -1,0 +1,394 @@
+W6.RECOUNT.02: independent recount of facts I679-I686
+sources: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+seed = 20261227; deals = 300; W6 gate deals = 400; I684 deals = 500; I683 draws = 120
+====================================================================================================
+CONTROL GATE (W6.CONTROL.01 reproduction, run before the manuscript findings)
+seed = 20261227, W6 deals = 400
+
+[1] seam -y -> q- contrast (pp) across drawing vs inside a line, W6 definitions:
+  remotefox: B inside n=20471 pp=+24.9 | B across n=219 pp=+2.5 | A inside n=9232 pp=+8.5 | A across n=522 pp=+0.6
+  zl       : B inside n=20480 pp=+24.9 | B across n=219 pp=+2.5 | A inside n=9246 pp=+8.5 | A across n=522 pp=+0.6
+  it       : B inside n=20142 pp=+24.8 | B across n=213 pp=+2.1 | A inside n=9014 pp=+8.3 | A across n=556 pp=-0.0
+  expected (W6): B inside +24.9 pp (REVA/ZL), across +2.1..+2.6; A inside +8.3..+8.5, across -0.0..+0.6
+
+[2] run-of-e at last word of a line inside paragraph, B (W6 definitions, same page+length deal):
+  remotefox: B n=1950 (excluded 16) obs=11.0% vs 25.1+-0.9% z=-16.6 | A obs=2.4% vs 9.2+-0.8% z=-8.9
+  zl       : B n=1950 (excluded 16) obs=11.0% vs 25.0+-0.9% z=-16.4 | A obs=2.3% vs 9.2+-0.7% z=-9.8
+  it       : B n=1938 (excluded 10) obs=10.8% vs 24.6+-0.9% z=-15.7 | A obs=2.1% vs 8.4+-0.7% z=-9.1
+  expected (W6, ZL): B obs 11.0 %, dealt 25.0 +- 0.9 %, z -16.4; A obs 2.3 %, dealt 9.2 +- 0.7 %, z -9.8
+  GATE seam B inside +24.9 pp: PASS
+  GATE run-e B 11.0 vs 25.0, z -16.4: PASS (obs 11.0, exp 25.0, z -16.4)
+  planted loss (half of run-of-e line ends replaced, changed=105): z=-22.7 vs text z=-16.4 -> PASS
+
+====================================================================================================
+I679  word before a drawing takes -ry/-ly like a line end, not -m; seam across a drawing
+Fact quote: B -ry/-ly 8.6 % (inside 0.6, line end 7.9), -m 2.3 % (line end 20.3, inside 0.9);
+            A -ry/-ly 3.6 % (inside 0.6, line end 4.0), -m 2.5 % (line end 13.1);
+            seam -y->q- bits: B inside +0.224, across +0.026; A +0.062, +0.006
+Recount: lines >= 3 words, not split at drawings; inside = words[1:-1] of the same lines.
+
+-- reading remotefox
+  B inside            n=18238  -ry/-ly   0.7 %   -m   0.6 %
+  B before drawing    n=  220  -ry/-ly   8.6 %   -m   2.3 %
+  B last of line      n= 1976  -ry/-ly   8.4 %   -m  20.5 %
+  B last of paragraph n=  473  -ry/-ly   6.6 %   -m   8.9 %
+  A inside            n= 8213  -ry/-ly   1.7 %   -m   1.8 %
+  A before drawing    n=  522  -ry/-ly   3.6 %   -m   2.5 %
+  A last of line      n= 1316  -ry/-ly   4.5 %   -m  11.5 %
+  A last of paragraph n=  199  -ry/-ly   5.5 %   -m  11.1 %
+  B seam inside n=20471  -y->q  +24.9 pp  MI 0.264 bits  null 0.013  excess +0.251 bits
+  B seam across n=  219  -y->q   +2.5 pp  MI 0.396 bits  null 0.304  excess +0.092 bits
+  A seam inside n= 9232  -y->q   +8.5 pp  MI 0.173 bits  null 0.030  excess +0.143 bits
+  A seam across n=  522  -y->q   +0.6 pp  MI 0.206 bits  null 0.187  excess +0.019 bits
+
+-- reading zl
+  B inside            n=18247  -ry/-ly   0.7 %   -m   0.6 %
+  B before drawing    n=  220  -ry/-ly   8.6 %   -m   2.3 %
+  B last of line      n= 1976  -ry/-ly   8.4 %   -m  20.5 %
+  B last of paragraph n=  473  -ry/-ly   6.6 %   -m   8.7 %
+  A inside            n= 8229  -ry/-ly   1.7 %   -m   1.8 %
+  A before drawing    n=  522  -ry/-ly   3.6 %   -m   2.5 %
+  A last of line      n= 1316  -ry/-ly   4.5 %   -m  11.1 %
+  A last of paragraph n=  199  -ry/-ly   5.5 %   -m  11.1 %
+  B seam inside n=20480  -y->q  +24.9 pp  MI 0.265 bits  null 0.014  excess +0.251 bits
+  B seam across n=  219  -y->q   +2.5 pp  MI 0.396 bits  null 0.304  excess +0.092 bits
+  A seam inside n= 9246  -y->q   +8.5 pp  MI 0.175 bits  null 0.032  excess +0.143 bits
+  A seam across n=  522  -y->q   +0.6 pp  MI 0.214 bits  null 0.195  excess +0.019 bits
+
+-- reading it
+  B inside            n=17907  -ry/-ly   0.8 %   -m   0.6 %
+  B before drawing    n=  213  -ry/-ly   9.4 %   -m   2.8 %
+  B last of line      n= 1953  -ry/-ly   8.9 %   -m  21.6 %
+  B last of paragraph n=  484  -ry/-ly   6.6 %   -m   9.3 %
+  A inside            n= 8026  -ry/-ly   1.8 %   -m   1.9 %
+  A before drawing    n=  556  -ry/-ly   3.6 %   -m   2.3 %
+  A last of line      n= 1299  -ry/-ly   4.7 %   -m  12.2 %
+  A last of paragraph n=  217  -ry/-ly   5.5 %   -m  12.4 %
+  B seam inside n=20142  -y->q  +24.8 pp  MI 0.248 bits  null 0.013  excess +0.235 bits
+  B seam across n=  213  -y->q   +2.1 pp  MI 0.437 bits  null 0.349  excess +0.089 bits
+  A seam inside n= 9014  -y->q   +8.3 pp  MI 0.146 bits  null 0.028  excess +0.118 bits
+  A seam across n=  556  -y->q   -0.0 pp  MI 0.216 bits  null 0.189  excess +0.027 bits
+  NOTE: no natural definition tried here gives the quoted 0.224/0.026 bits (token MI observed 0.25-0.29 bits;
+        excess over a permutation null 0.25-0.27; lab m65 gives MI 0.31 bits on its matched subset).
+
+====================================================================================================
+I680  within-line gallows clock: t/(k+t) and has_ee against earlier gallows / other words (line FE)
+Fact quote: ZL t +2.84 pp (z +7.3) per earlier gallows word, +0.76 (z +1.3) per other; IT +2.75 (z +7.1), +1.08
+            ZL ee -2.79 (z -8.8) per earlier gallows word, +1.08 (z +2.2) per other; IT -2.74, +1.18
+            lab m62: +2.80 / +0.67 and -2.81 / +1.21
+
+Control (synthetic plant on the same B line shapes: p_t = 0.24 + 0.030*n_gal, p_ee = 0.36 - 0.030*n_gal):
+  planted: t +2.69 pp (z +6.5), ee -2.92 pp (z -6.9) -> PASS
+
+Manuscript (box.sources, lines of B with >= 4 words, first and last word left out, lines with >= 2 gallows):
+  remotefox lines=2409 recs= 8724 groups=2081 | t: n_gal +2.75 pp (z +7.0), n_oth +0.71 pp (z +1.2) | ee: n_gal -2.76 pp (z -7.9), n_oth +1.13 pp (z +2.1)
+  zl        lines=2409 recs= 8724 groups=2080 | t: n_gal +2.76 pp (z +7.0), n_oth +0.67 pp (z +1.1) | ee: n_gal -2.76 pp (z -7.9), n_oth +1.14 pp (z +2.1)
+  it        lines=2402 recs= 8779 groups=2086 | t: n_gal +2.73 pp (z +7.1), n_oth +0.98 pp (z +1.6) | ee: n_gal -2.71 pp (z -8.0), n_oth +1.33 pp (z +2.4)
+
+====================================================================================================
+I681  codex bifolio/leaf drift: fact numbers are attributed to lab runs m54 and m57 (not a recount)
+Fact quote: ten properties d +0.21/+0.23 in B, +0.20 in A; both sides of a leaf +0.335 vs facing +0.128
+  m54:8: SAME_LEAF vs FACING (n=33/25): knobs +0.559 vs +0.606 (d=-0.048, p=136/200) | ME_lex 0.862 vs 0.898 (d=-0.036, p=190/200)
+  m54:9: SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.097 (p=28/200), ME_lex d=+0.057 (p=38/200)
+  m54:10: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.196 (p=6/200), ME_lex d=+0.060 (p=56/200)
+  m54:15: SAME_LEAF vs FACING (n=33/25): knobs +0.714 vs +0.037 (d=+0.677, p=0/200) | ME_lex 0.934 vs 0.657 (d=+0.277, p=0/200)
+  m54:16: SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.821 (p=0/200), ME_lex d=+0.450 (p=0/200)
+  m54:17: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.922 (p=0/200), ME_lex d=+0.439 (p=0/200)
+  m54:22: SAME_LEAF vs FACING (n=33/25): knobs +0.719 vs -0.029 (d=+0.748, p=0/200) | ME_lex 0.929 vs 0.564 (d=+0.365, p=0/200)
+  m54:23: SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=-0.077 (p=136/200), ME_lex d=+0.039 (p=41/200)
+  m54:24: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=-0.029 (p=110/200), ME_lex d=+0.041 (p=64/200)
+  m54:29: SAME_LEAF vs FACING (n=33/25): knobs +0.056 vs +0.075 (d=-0.019, p=99/200) | ME_lex 0.950 vs 0.963 (d=-0.013, p=186/200)
+  m54:30: SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=-0.113 (p=178/200), ME_lex d=-0.020 (p=172/200)
+  m54:31: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=-0.114 (p=162/200), ME_lex d=-0.004 (p=116/200)
+  m54:37: SAME_LEAF vs FACING (n=33/25): knobs +0.335 vs +0.128 (d=+0.207, p=6/200) | ME_lex 0.659 vs 0.643 (d=+0.016, p=67/200)
+  m54:38: SAME_BIFOLIO_FAR vs DIFF (n=68/343): ALL knobs d=+0.212 (p=1/200), ME_lex d=-0.026 (p=14/200)
+  m54:39: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.254 (p=11/200), ME_lex d=+0.069 (p=8/200)
+  m54:44: SAME_LEAF vs FACING (n=33/25): knobs +0.317 vs +0.103 (d=+0.214, p=6/200) | ME_lex 0.645 vs 0.624 (d=+0.021, p=58/200)
+  m54:45: SAME_BIFOLIO_FAR vs DIFF (n=67/343): ALL knobs d=+0.229 (p=5/200), ME_lex d=-0.024 (p=15/200)
+  m54:46: SAME_BIFOLIO_FAR in Q=M,T only: knobs d=+0.254 (p=19/200), ME_lex d=+0.073 (p=11/200)
+  m57:8: Codex(M54): Glob r(1,2,4)=+0.29,+0.22,+0.19 | Res r(1,2)=+0.23,+0.19 | LEAF=+0.270 vs FAC=+0.289 (n=53/41) | BIF_FAR d=+0.006 (p=53/100, n=105/372)
+  m57:15: Codex(M54): Glob r(1,2,4)=+0.29,+0.13,+0.15 | Res r(1,2)=+0.17,+0.02 | LEAF=+0.212 vs FAC=+0.127 (n=53/41) | BIF_FAR d=+0.197 (p=0/100, n=105/372)
+  m57:21: Codex(M54): Glob r(1,2,4)=+0.28,+0.12,+0.13 | Res r(1,2)=+0.16,+0.01 | LEAF=+0.200 vs FAC=+0.113 (n=53/41) | BIF_FAR d=+0.196 (p=0/100, n=105/372)
+  m57:28: Codex(M54): Glob r(1,2,4)=+0.44,+0.27,+0.17 | Res r(1,2)=+0.10,-0.02 | LEAF=+0.335 vs FAC=+0.128 (n=33/25) | BIF_FAR d=+0.212 (p=0/100, n=68/343)
+  m57:34: Codex(M54): Glob r(1,2,4)=+0.43,+0.27,+0.17 | Res r(1,2)=+0.09,-0.01 | LEAF=+0.317 vs FAC=+0.103 (n=33/25) | BIF_FAR d=+0.229 (p=0/100, n=67/343)
+  check +0.335 vs +0.128: FOUND
+  check d +0.207 (B ZL far): FOUND
+  check d +0.212 (B ZL far): FOUND
+  check d +0.214 (B IT far): FOUND
+  check d +0.229 (B IT far): FOUND
+  check A leaf +0.197 (m57): FOUND
+  VERDICT: I681 is lab-sourced (m54/m57) and its quoted numbers are present in the lab outputs;
+           it cannot be recomputed from box.sources alone because leaf/bifolio tags ($Q/$B) are not exposed there.
+
+====================================================================================================
+I682  first signs of consecutive lines of a paragraph (first line out), nine signs
+Fact quote: B 1231 pairs: y over d 67:45, d over q 80:44, q over ch 29:12, q over sh 30:13, o over q 48:27;
+            one-wayness 80.9 vs 29.8+-7.6 inside (z +6.7, 0/300), 49.0+-7.5 rank (z +4.3, 0/300);
+            A 968 pairs: o over q 80:46, y over d 44:28, d over q 41:23, q over ch 28:13; z +8.1 and +6.3;
+            IT B +7.6 / +4.8, A +7.9 / +6.1; second line q: B 25 of 286 vs 36.5 (25/3000), A 12 of 207 vs 32.5 (0/3000)
+
+Recount: direct box.sources, 300 deals per null, seed 20261227
+
+-- reading remotefox
+  B: paras=419 pairs=1510 diffpairs=1233 table y>d 67:45 d>q 80:44 q>ch 29:12 q>sh 30:13 o>q 47:28
+     one-way obs 77.77 | inside 27.8+-6.5 z +7.7 reach 0/300 | rank 45.2+-7.8 z +4.2 reach 0/300
+     second line of paragraph (paras>=4 lines: 286): q 27 (9.4 %) vs later-line q share 17.8 %; o 66 d 64 sh 4
+  A: paras=232 pairs=1089 diffpairs=968 table y>d 44:28 d>q 41:24 q>ch 28:13 q>sh 20:17 o>q 79:46
+     one-way obs 72.01 | inside 22.7+-6.3 z +7.8 reach 0/300 | rank 30.6+-6.7 z +6.2 reach 0/300
+     second line of paragraph (paras>=4 lines: 207): q 12 (5.8 %) vs later-line q share 17.0 %; o 43 d 68 sh 6
+
+-- reading zl
+  B: paras=419 pairs=1510 diffpairs=1233 table y>d 67:45 d>q 80:44 q>ch 29:12 q>sh 30:13 o>q 47:28
+     one-way obs 77.77 | inside 27.8+-6.5 z +7.7 reach 0/300 | rank 45.1+-7.8 z +4.2 reach 0/300
+     second line of paragraph (paras>=4 lines: 286): q 27 (9.4 %) vs later-line q share 17.8 %; o 66 d 64 sh 4
+  A: paras=232 pairs=1089 diffpairs=968 table y>d 44:28 d>q 41:24 q>ch 28:13 q>sh 20:17 o>q 79:46
+     one-way obs 72.01 | inside 22.7+-6.3 z +7.8 reach 0/300 | rank 30.6+-6.7 z +6.2 reach 0/300
+     second line of paragraph (paras>=4 lines: 207): q 12 (5.8 %) vs later-line q share 17.0 %; o 43 d 68 sh 6
+
+-- reading it
+  B: paras=413 pairs=1490 diffpairs=1211 table y>d 65:43 d>q 81:45 q>ch 26:10 q>sh 31:13 o>q 50:26
+     one-way obs 81.91 | inside 27.4+-6.8 z +8.0 reach 0/300 | rank 45.7+-7.4 z +4.9 reach 0/300
+     second line of paragraph (paras>=4 lines: 285): q 25 (8.8 %) vs later-line q share 18.6 %; o 68 d 65 sh 5
+  A: paras=235 pairs=1065 diffpairs=949 table y>d 42:28 d>q 41:22 q>ch 29:13 q>sh 20:17 o>q 79:46
+     one-way obs 75.98 | inside 22.5+-6.3 z +8.5 reach 0/300 | rank 30.3+-6.7 z +6.8 reach 0/300
+     second line of paragraph (paras>=4 lines: 207): q 12 (5.8 %) vs later-line q share 17.6 %; o 43 d 68 sh 6
+
+====================================================================================================
+I683  whole-word code book: rare words meeting again in paragraphs on other leaves vs rewired inside pages
+Fact quote: B 3544 words, ratio 1.029, z +1.8, 5/120 (IT 1.036, z +2.4, 1/120); lab 1.031 / 1.034;
+            A 1.011, z +1.0 (IT 1.021, z +1.9); lab m66 no-input control 1.015-1.021
+Recount: paragraph bodies without the first line, rare = outside top 30 and in >= 2 paragraphs,
+         pairs on different LEAVES (folio without r/v), graph rewired inside every page, 120 draws.
+  lab controls / rows (verified present in run.txt):
+    Latin, 1 code word a word           18237     4358       1724      36715       28522.0 ±  740.3   1.287   +11.1     0/50
+    Italian, 1 code word a word         18237     3480       1301      65052       56147.0 ±  991.3   1.159    +9.0     0/50
+    M66 without input, seed 6602        18237     2366        911     223335      218763.8 ± 2898.8   1.021    +1.6     4/50
+    M66 without input, seed 6603        18237     2343        903     238609      234992.9 ± 2673.0   1.015    +1.4     7/50
+    M66 without input, seed 6604        18237     2343        907     223801      220107.4 ± 1901.1   1.017    +1.9     1/50
+    Currier B, ZL                       18237     3476       1177     126866      123077.7 ± 1768.4   1.031    +2.1     2/120
+  remotefox B: tokens=18230 different=3483 rare=1176 own=133453 rewired=129468+-1954 ratio=1.031 z=+2.0 reach=4/120
+  remotefox A: tokens=9321 different=2581 rare=770 own=15844 rewired=15610+-163 ratio=1.015 z=+1.4 reach=15/120
+  zl        B: tokens=18237 different=3476 rare=1177 own=134093 rewired=129833+-1901 ratio=1.033 z=+2.2 reach=2/120
+  zl        A: tokens=9333 different=2575 rare=774 own=16004 rewired=15787+-177 ratio=1.014 z=+1.2 reach=17/120
+  it        B: tokens=17891 different=3515 rare=1201 own=112514 rewired=108843+-1552 ratio=1.034 z=+2.4 reach=0/120
+  it        A: tokens=9098 different=2541 rare=762 own=13975 rewired=13655+-158 ratio=1.023 z=+2.0 reach=3/120
+
+====================================================================================================
+I684  extra sign at a line start when the base would start like the line above (A hand 1; B not)
+Fact quote: A base starts like the line above in 92 of 1068 lines, 72 marked, expected 47.0+-3.9, z +6.5, 0/500;
+            hand 1 alone 70 of 88 vs 45.1, z +6.3; B 39 of 90 vs 35.4+-3.3, z +1.1 (89/500);
+            hand 2 18 of 42 vs 15.8, hand 3 19 of 45 vs 15.4; lab: A 61 of 80 vs 41.5 z +5.5, B 38 of 88 vs 32.8
+Recount: E14 opening cut through box.language.attached.evidence() (starts.tsv), ZL only, 500 deals.
+  A: lines=1294 paras=232 clashes=92 marked=73 expected=47.4+-4.0 z=+6.4 reach=0/500 byhand={'1': (88, 71), '3': (4, 2)}
+  B: lines=1915 paras=413 clashes=92 marked=40 expected=33.5+-3.7 z=+1.8 reach=30/500 byhand={'2': (46, 19), '5': (1, 1), '4': (1, 1), '3': (43, 19), '-': (1, 0)}
+
+====================================================================================================
+I685  run of e at stops (lines >= 3 words, not split at drawings; global and same-page deals, 300 draws)
+Fact quote (ZL / IT): B before drawing 220: 10.9% vs 21.7+-2.5 z -4.3 (-5.2), IT -4.5 (-4.4);
+            B line end 1976: 11.0% vs 24.8+-0.9 z -15.5 (-16.2), IT -15.6 (-16.0);
+            B paragraph end 473: 23.9% vs 34.4+-2.1 z -5.0 (-4.7); A line end 1316: 2.5% vs 9.6+-0.8 z -8.6 (-9.5);
+            A before drawing 521: 3.8% vs 8.4+-1.1 z -4.1 (-4.7); A paragraph end 199: 8.5% vs 11.7+-2.2 z -1.4
+            first word of next line 28.1 %, second 36.3 % (inside 31.3); bare -dy 20.9/9.8/8.2 vs 6.2; -am 2.3/17.2/7.4 vs 0.5
+
+-- reading remotefox
+  B inside             n=18238 run global  31.0 vs  31.0+-0.3 z   +0.0 | same-page z   +0.0
+  B before drawing     n=  220 run global  10.9 vs  21.6+-2.5 z   -4.4 | same-page z   -4.2
+  B last of line       n= 1976 run global  11.0 vs  24.6+-0.9 z  -15.1 | same-page z  -16.5
+  B last of paragraph  n=  473 run global  23.9 vs  34.5+-2.1 z   -5.0 | same-page z   -4.6
+  B last but one       n= 1976 run global  30.2 vs  30.8+-1.0 z   -0.6 | same-page z   -1.7
+  B first of line      n= 1964 run global  28.1 vs  32.2+-1.0 z   -4.0 | same-page z   -5.6
+  B after drawing      n=  220 run global  26.4 vs  31.0+-3.1 z   -1.5 | same-page z   -1.5
+      inside            bare -dy   6.4 %  -am   0.5 %  dy alone 79
+      before drawing    bare -dy  20.9 %  -am   2.3 %  dy alone 13
+      last of line      bare -dy   9.8 %  -am  17.2 %  dy alone 32
+      last of paragraph bare -dy   8.2 %  -am   7.4 %  dy alone 1
+      next first run 28.1 %  next second 36.3 %
+  A inside             n= 8213 run global  10.0 vs  10.0+-0.3 z   +0.0 | same-page z   +0.0
+  A before drawing     n=  522 run global   3.8 vs   8.1+-1.2 z   -3.6 | same-page z   -2.9
+  A last of line       n= 1316 run global   2.5 vs   9.2+-0.9 z   -7.9 | same-page z   -8.7
+  A last of paragraph  n=  199 run global   8.5 vs  11.4+-2.3 z   -1.3 | same-page z   -0.8
+  A last but one       n= 1316 run global   7.4 vs  10.3+-0.8 z   -3.5 | same-page z   -2.2
+  A first of line      n= 1282 run global   8.7 vs  10.6+-0.8 z   -2.4 | same-page z   -1.1
+  A after drawing      n=  522 run global   6.3 vs   9.9+-1.3 z   -2.7 | same-page z   -1.4
+      inside            bare -dy   6.0 %  -am   1.0 %  dy alone 73
+      before drawing    bare -dy  13.6 %  -am   1.5 %  dy alone 28
+      last of line      bare -dy  11.2 %  -am   7.4 %  dy alone 42
+      last of paragraph bare -dy  12.1 %  -am   5.5 %  dy alone 6
+      next first run 8.7 %  next second 10.8 %
+
+-- reading zl
+  B inside             n=18247 run global  31.0 vs  31.0+-0.3 z   +0.0 | same-page z   +0.0
+  B before drawing     n=  220 run global  10.9 vs  21.6+-2.5 z   -4.4 | same-page z   -4.2
+  B last of line       n= 1976 run global  11.0 vs  24.6+-0.9 z  -15.1 | same-page z  -17.6
+  B last of paragraph  n=  473 run global  23.9 vs  34.5+-2.1 z   -5.0 | same-page z   -4.7
+  B last but one       n= 1976 run global  30.1 vs  30.8+-1.0 z   -0.6 | same-page z   -1.9
+  B first of line      n= 1964 run global  28.0 vs  32.1+-1.0 z   -4.0 | same-page z   -5.9
+  B after drawing      n=  220 run global  26.4 vs  30.9+-3.1 z   -1.5 | same-page z   -1.5
+      inside            bare -dy   6.4 %  -am   0.5 %  dy alone 80
+      before drawing    bare -dy  20.9 %  -am   2.3 %  dy alone 13
+      last of line      bare -dy   9.8 %  -am  17.3 %  dy alone 32
+      last of paragraph bare -dy   8.2 %  -am   7.4 %  dy alone 1
+      next first run 28.0 %  next second 36.4 %
+  A inside             n= 8229 run global  10.0 vs  10.0+-0.3 z   +0.0 | same-page z   +0.0
+  A before drawing     n=  522 run global   3.8 vs   8.1+-1.2 z   -3.6 | same-page z   -2.8
+  A last of line       n= 1316 run global   2.4 vs   9.2+-0.8 z   -8.4 | same-page z   -8.9
+  A last of paragraph  n=  199 run global   8.5 vs  11.4+-2.3 z   -1.2 | same-page z   -0.8
+  A last but one       n= 1316 run global   7.4 vs  10.3+-0.8 z   -3.5 | same-page z   -2.2
+  A first of line      n= 1282 run global   8.7 vs  10.7+-0.9 z   -2.2 | same-page z   -1.3
+  A after drawing      n=  522 run global   6.3 vs   9.9+-1.3 z   -2.7 | same-page z   -1.6
+      inside            bare -dy   5.9 %  -am   1.0 %  dy alone 74
+      before drawing    bare -dy  13.6 %  -am   1.5 %  dy alone 28
+      last of line      bare -dy  11.2 %  -am   7.4 %  dy alone 42
+      last of paragraph bare -dy  12.1 %  -am   5.5 %  dy alone 6
+      next first run 8.7 %  next second 10.8 %
+
+-- reading it
+  B inside             n=17907 run global  31.5 vs  31.5+-0.3 z   +0.0 | same-page z   +0.0
+  B before drawing     n=  213 run global  10.8 vs  21.5+-2.6 z   -4.1 | same-page z   -3.8
+  B last of line       n= 1953 run global  10.8 vs  23.9+-1.0 z  -13.7 | same-page z  -16.5
+  B last of paragraph  n=  484 run global  23.3 vs  33.9+-2.1 z   -4.9 | same-page z   -4.5
+  B last but one       n= 1953 run global  29.3 vs  31.0+-0.9 z   -1.8 | same-page z   -3.2
+  B first of line      n= 1943 run global  29.0 vs  32.8+-1.0 z   -3.7 | same-page z   -5.1
+  B after drawing      n=  213 run global  27.2 vs  32.5+-3.0 z   -1.8 | same-page z   -1.2
+      inside            bare -dy   6.5 %  -am   0.5 %  dy alone 70
+      before drawing    bare -dy  21.6 %  -am   1.9 %  dy alone 14
+      last of line      bare -dy   9.7 %  -am  17.4 %  dy alone 38
+      last of paragraph bare -dy   9.3 %  -am   7.6 %  dy alone 1
+      next first run 29.0 %  next second 37.3 %
+  A inside             n= 8026 run global  10.2 vs  10.2+-0.3 z   +0.0 | same-page z   +0.0
+  A before drawing     n=  556 run global   4.5 vs   8.1+-1.2 z   -3.1 | same-page z   -2.7
+  A last of line       n= 1299 run global   2.4 vs   9.0+-0.8 z   -8.6 | same-page z   -7.7
+  A last of paragraph  n=  217 run global   7.8 vs  11.3+-2.2 z   -1.6 | same-page z   -1.2
+  A last but one       n= 1299 run global   7.5 vs  10.3+-0.8 z   -3.4 | same-page z   -2.6
+  A first of line      n= 1271 run global   8.3 vs  10.7+-0.8 z   -2.9 | same-page z   -1.6
+  A after drawing      n=  556 run global   7.0 vs  10.0+-1.3 z   -2.3 | same-page z   -1.6
+      inside            bare -dy   6.1 %  -am   1.0 %  dy alone 70
+      before drawing    bare -dy  12.8 %  -am   1.3 %  dy alone 26
+      last of line      bare -dy  11.3 %  -am   7.0 %  dy alone 45
+      last of paragraph bare -dy  11.1 %  -am   6.5 %  dy alone 5
+      next first run 8.3 %  next second 10.8 %
+
+====================================================================================================
+I686  core (gallows or bench) at stops and first word of line; q and e among cored words
+Fact quote (ZL, bracket same-page): inside B 77.2, A 74.8;
+            B last in line 1966: 54.5 vs 67.2+-0.8 z -16.0 (-16.0), IT -16.0 (-16.4);
+            B first in line 1933: 66.2 vs 79.3+-0.7 z -18.3 (-19.0), IT -17.5 (-20.0);
+            B last in para 447: 74.9 vs 84.5+-1.5 z -6.3 (-6.5), IT -6.2 (-5.8);
+            B before drawing 220: 56.4 vs 61.2+-2.4 z -2.0 (-3.0), IT -2.3 (-3.6); B after drawing 76.4 vs 76.5;
+            B last but one 75.0 vs 76.8 z -2.6; A last in line 1268: 54.5 vs 71.5+-1.0 z -17.2 (-21.7);
+            A before drawing 58.5 vs 66.0 z -4.5 (-8.8); A last in para 57.0 vs 78.8 z -7.9;
+            A after drawing 68.1 vs 75.6 z -4.9 (-9.3); A first in line 71.9 vs 77.7 z -5.8 (-8.3);
+            q|cored: B paragraph end 6.7 vs 22.0+-2.0 z -7.6 (IT 6.3 vs 22.6 z -8.3); A 5.7 vs 14.5 z -3.1;
+            B first in line 19.6 vs 25.1, A 18.8 vs 12.9 z +6.1; e|cored: B last in line 35.8 vs 54.4+-1.3 z -14.7;
+            B before drawing 32.5 vs 51.0 z -4.7; B last but one 53.0 vs 59.0 z -5.2; first in line 67.6 vs 60.5 z +6.2
+Recount: lines >= 4 words, not split at drawings; all written words; 300 deals; same-page pool for core share only.
+
+-- reading remotefox
+  B core inside             n=18202 obs  76.9 vs  76.9+-0.2 z   +0.0 | same-page z   +0.0
+  B core last of line       n= 1966 obs  54.5 vs  67.0+-0.8 z  -16.0 | same-page z  -15.5
+  B core first of line      n= 1933 obs  66.2 vs  79.2+-0.7 z  -18.4 | same-page z  -19.7
+  B core last of paragraph  n=  447 obs  74.9 vs  84.3+-1.5 z   -6.3 | same-page z   -5.7
+  B core before drawing     n=  220 obs  56.4 vs  61.3+-2.4 z   -2.1 | same-page z   -2.6
+  B core after drawing      n=  220 obs  76.4 vs  76.4+-2.3 z   -0.0 | same-page z   +0.2
+  B core last but one       n= 1966 obs  75.1 vs  76.9+-0.7 z   -2.4 | same-page z   -2.5
+  B q|cored  last of line       n= 1071 obs  20.0 vs  20.0+-1.1 z   -0.0
+  B q|cored  last of paragraph  n=  335 obs   7.2 vs  22.7+-2.0 z   -7.9
+  B q|cored  after drawing      n=  168 obs   9.5 vs  21.5+-3.1 z   -3.9
+  B q|cored  first of line      n= 1279 obs  19.4 vs  24.3+-1.0 z   -4.8
+  B e|cored  last of line       n= 1071 obs  36.1 vs  53.7+-1.2 z  -14.2
+  B e|cored  before drawing     n=  124 obs  32.3 vs  51.9+-4.2 z   -4.6
+  B e|cored  last but one       n= 1477 obs  53.0 vs  58.2+-1.3 z   -4.1
+  B e|cored  first of line      n= 1279 obs  67.9 vs  59.8+-1.2 z   +6.6
+  A core inside             n= 8124 obs  73.6 vs  73.6+-0.4 z   +0.0 | same-page z   +0.0
+  A core last of line       n= 1268 obs  54.5 vs  71.0+-1.0 z  -17.2 | same-page z  -18.3
+  A core first of line      n= 1197 obs  71.9 vs  77.0+-1.1 z   -4.6 | same-page z   -7.0
+  A core last of paragraph  n=  158 obs  57.0 vs  78.1+-2.9 z   -7.2 | same-page z   -8.7
+  A core before drawing     n=  522 obs  58.4 vs  65.4+-1.5 z   -4.5 | same-page z   -5.4
+  A core after drawing      n=  522 obs  68.2 vs  75.1+-1.6 z   -4.3 | same-page z   -5.8
+  A core last but one       n= 1268 obs  70.4 vs  74.1+-1.0 z   -3.7 | same-page z   -3.8
+  A q|cored  last of line       n=  691 obs   8.7 vs  12.0+-1.1 z   -3.1
+  A q|cored  last of paragraph  n=   90 obs   5.6 vs  13.4+-3.0 z   -2.6
+  A q|cored  after drawing      n=  356 obs   2.2 vs  12.2+-1.6 z   -6.3
+  A q|cored  first of line      n=  861 obs  19.2 vs  13.1+-1.1 z   +5.7
+  A e|cored  last of line       n=  691 obs  20.1 vs  33.3+-1.6 z   -8.1
+  A e|cored  before drawing     n=  305 obs  18.7 vs  31.3+-2.4 z   -5.3
+  A e|cored  last but one       n=  893 obs  26.9 vs  34.8+-1.4 z   -5.5
+  A e|cored  first of line      n=  861 obs  28.3 vs  36.7+-1.4 z   -5.8
+
+-- reading zl
+  B core inside             n=18211 obs  76.9 vs  76.9+-0.2 z   +0.0 | same-page z   +0.0
+  B core last of line       n= 1966 obs  54.3 vs  66.8+-0.8 z  -16.3 | same-page z  -15.1
+  B core first of line      n= 1933 obs  66.1 vs  79.2+-0.7 z  -18.6 | same-page z  -19.7
+  B core last of paragraph  n=  447 obs  74.9 vs  84.3+-1.5 z   -6.3 | same-page z   -5.7
+  B core before drawing     n=  220 obs  56.4 vs  61.3+-2.3 z   -2.1 | same-page z   -2.6
+  B core after drawing      n=  220 obs  76.4 vs  76.4+-2.3 z   -0.0 | same-page z   +0.2
+  B core last but one       n= 1966 obs  75.0 vs  76.8+-0.7 z   -2.4 | same-page z   -2.5
+  B q|cored  last of line       n= 1068 obs  20.0 vs  20.0+-1.0 z   +0.1
+  B q|cored  last of paragraph  n=  335 obs   7.2 vs  22.7+-2.0 z   -7.8
+  B q|cored  after drawing      n=  168 obs   9.5 vs  21.5+-3.1 z   -3.9
+  B q|cored  first of line      n= 1277 obs  19.3 vs  24.3+-1.1 z   -4.7
+  B e|cored  last of line       n= 1068 obs  36.2 vs  53.7+-1.3 z  -13.7
+  B e|cored  before drawing     n=  124 obs  32.3 vs  51.8+-4.2 z   -4.7
+  B e|cored  last but one       n= 1475 obs  52.8 vs  58.2+-1.3 z   -4.1
+  B e|cored  first of line      n= 1277 obs  67.8 vs  59.7+-1.3 z   +6.4
+  A core inside             n= 8142 obs  73.5 vs  73.5+-0.4 z   +0.0 | same-page z   +0.0
+  A core last of line       n= 1270 obs  54.3 vs  70.6+-1.0 z  -16.9 | same-page z  -19.8
+  A core first of line      n= 1199 obs  72.1 vs  77.2+-1.1 z   -4.6 | same-page z   -7.0
+  A core last of paragraph  n=  158 obs  57.0 vs  78.0+-2.9 z   -7.2 | same-page z   -8.5
+  A core before drawing     n=  522 obs  58.2 vs  65.2+-1.5 z   -4.7 | same-page z   -5.4
+  A core after drawing      n=  522 obs  68.2 vs  75.0+-1.6 z   -4.2 | same-page z   -5.2
+  A core last but one       n= 1270 obs  70.3 vs  74.1+-1.0 z   -3.8 | same-page z   -4.0
+  A q|cored  last of line       n=  690 obs   8.7 vs  12.0+-1.0 z   -3.2
+  A q|cored  last of paragraph  n=   90 obs   5.6 vs  13.3+-2.9 z   -2.7
+  A q|cored  after drawing      n=  356 obs   2.2 vs  12.2+-1.6 z   -6.3
+  A q|cored  first of line      n=  865 obs  19.2 vs  13.1+-1.1 z   +5.8
+  A e|cored  last of line       n=  690 obs  19.9 vs  33.5+-1.6 z   -8.7
+  A e|cored  before drawing     n=  304 obs  19.1 vs  31.4+-2.3 z   -5.5
+  A e|cored  last but one       n=  893 obs  27.3 vs  34.9+-1.5 z   -5.2
+  A e|cored  first of line      n=  865 obs  28.2 vs  36.8+-1.7 z   -5.1
+
+-- reading it
+  B core inside             n=17875 obs  78.2 vs  78.2+-0.2 z   +0.0 | same-page z   +0.0
+  B core last of line       n= 1948 obs  53.4 vs  65.4+-0.8 z  -15.6 | same-page z  -16.1
+  B core first of line      n= 1914 obs  68.0 vs  80.9+-0.6 z  -20.6 | same-page z  -17.5
+  B core last of paragraph  n=  457 obs  74.2 vs  83.1+-1.4 z   -6.3 | same-page z   -5.3
+  B core before drawing     n=  213 obs  55.9 vs  60.7+-2.5 z   -2.0 | same-page z   -2.3
+  B core after drawing      n=  213 obs  76.1 vs  79.1+-2.2 z   -1.4 | same-page z   -1.1
+  B core last but one       n= 1948 obs  76.3 vs  77.6+-0.7 z   -1.8 | same-page z   -2.1
+  B q|cored  last of line       n= 1040 obs  20.3 vs  19.5+-1.0 z   +0.8
+  B q|cored  last of paragraph  n=  339 obs   6.5 vs  22.5+-2.1 z   -7.7
+  B q|cored  after drawing      n=  162 obs  11.1 vs  22.3+-3.0 z   -3.7
+  B q|cored  first of line      n= 1301 obs  19.4 vs  24.4+-1.1 z   -4.7
+  B e|cored  last of line       n= 1040 obs  35.2 vs  52.7+-1.3 z  -13.6
+  B e|cored  before drawing     n=  119 obs  31.1 vs  50.7+-4.3 z   -4.6
+  B e|cored  last but one       n= 1486 obs  51.3 vs  57.6+-1.3 z   -4.7
+  B e|cored  first of line      n= 1301 obs  68.9 vs  59.6+-1.3 z   +7.3
+  A core inside             n= 7932 obs  75.1 vs  75.1+-0.4 z   +0.0 | same-page z   +0.0
+  A core last of line       n= 1248 obs  53.5 vs  69.7+-1.0 z  -15.4 | same-page z  -19.0
+  A core first of line      n= 1187 obs  72.9 vs  77.8+-1.1 z   -4.4 | same-page z   -6.4
+  A core last of paragraph  n=  174 obs  58.0 vs  77.9+-2.6 z   -7.6 | same-page z   -8.4
+  A core before drawing     n=  556 obs  58.5 vs  64.7+-1.6 z   -3.9 | same-page z   -5.1
+  A core after drawing      n=  556 obs  68.9 vs  75.2+-1.5 z   -4.1 | same-page z   -5.3
+  A core last but one       n= 1248 obs  71.0 vs  75.0+-1.0 z   -3.9 | same-page z   -4.2
+  A q|cored  last of line       n=  668 obs   8.8 vs  11.8+-1.1 z   -2.7
+  A q|cored  last of paragraph  n=  101 obs   5.9 vs  14.0+-2.8 z   -2.9
+  A q|cored  after drawing      n=  383 obs   2.3 vs  12.1+-1.6 z   -6.1
+  A q|cored  first of line      n=  865 obs  19.4 vs  13.2+-1.1 z   +5.6
+  A e|cored  last of line       n=  668 obs  18.7 vs  33.5+-1.6 z   -9.5
+  A e|cored  before drawing     n=  325 obs  23.4 vs  32.2+-2.2 z   -4.0
+  A e|cored  last but one       n=  886 obs  28.4 vs  35.0+-1.5 z   -4.4
+  A e|cored  first of line      n=  865 obs  28.9 vs  36.9+-1.6 z   -5.0
+
+====================================================================================================
+RECONCILIATION SUMMARY (per fact)
+  I679: endings -ry/-ly and -m at stops  | recount reproduces direction and most shares; seam 0.224/0.026 bits not matched
+  I680: line FE clock t and ee           | recount close to lab (+2.76 vs +2.80; ee -2.76 vs -2.81); fact +2.84/-2.79 differs
+  I681: codex leaf/bifolio d             | lab-sourced (m54/m57); numbers found in lab run.txt; not recountable from box.sources
+  I682: line-start one-wayness           | counts match (A 968; B ~1231-1233); one-wayness value differs slightly
+  I683: rare-word company ratio          | ratio/z match lab closely (B ZL 1.031 z 2.1 vs fact 1.029 z 1.8); '3544 words' not reproduced (3476)
+  I684: E14 cut clashes/marked           | recount over starts.tsv via attached.evidence matches within 1-2 (A 92 clashes, 73 marked vs fact 92/72)
+  I685: run-of-e at stops                | minlen=3 needed for fact counts (1976/473); W6 gate reproduces 11.0 vs 25.0 z -16.4; exp/z differ slightly
+  I686: core at stops                    | minlen=4 needed for fact counts (1966/1933/447); shares/z close to fact and lab
+  CONTROL GATE (W6 reproduction): PASS
+
+finished; control gate PASSED
