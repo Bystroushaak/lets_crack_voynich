@@ -186,7 +186,7 @@ def with_common_row(wheel: Wheel, rng: random.Random, common: list[str]) -> Whee
 
 def drawing(wheel: Wheel) -> str:
     cx, cy = MIDDLE, MIDDLE + 40
-    items = [text(MIDDLE, 26, "Kolo postavené podle f57v: co je na kterém úhlu a co se otáčí", 18, weight="bold")]
+    items = [text(MIDDLE, 26, "The wheel built from f57v: what stands at which angle and what turns", 18, weight="bold")]
     for quarter in range(QUARTERS):
         start = wheel.row[quarter * PLACES].start - 0.8
         end = start + (wheel.row[(quarter + 1) * PLACES % len(wheel.row)].start - wheel.row[quarter * PLACES].start) % 360
@@ -194,7 +194,7 @@ def drawing(wheel: Wheel) -> str:
         items.append(sector(cx, cy, inner * SCALE, outer * SCALE, start, end, TINTS[quarter], SOFT, 0.5))
         middle = ((start + end) / 2) % 360
         x, y = polar(cx, cy, (CIRCLES[-1] + 45) * SCALE, middle)
-        items.append(text(x, y, f"čtvrtina {quarter + 1} (půlka {'B' if wheel.second_half[quarter] else 'A'})", 11, fill=RUST, weight="bold", turn=middle if not 90 < middle < 270 else middle + 180))
+        items.append(text(x, y, f"quarter {quarter + 1} (half {'B' if wheel.second_half[quarter] else 'A'})", 11, fill=RUST, weight="bold", turn=middle if not 90 < middle < 270 else middle + 180))
     for radius in CIRCLES:
         items.append(f'<circle cx="{cx}" cy="{cy}" r="{radius * SCALE:.1f}" fill="none" stroke="{SOFT}" stroke-width="0.8"/>')
     for item in wheel.items:
@@ -217,9 +217,9 @@ def drawing(wheel: Wheel) -> str:
     for (angle, _), view, quarter in zip(FIGURES, wheel.views_by_figure, range(QUARTERS)):
         x, y = polar(cx, cy, 330 * SCALE, angle)
         items.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="27" fill="#eef1f4" stroke="{SOFT}" stroke-width="1"/>')
-        items.append(text(x, y - 6, "postava", 8, fill=SOFT))
-        items.append(text(x, y + 5, {"back": "zezadu", "front": "zepředu", "facing left": "tváří vlevo", "facing right": "tváří vpravo"}[view], 9, weight="bold"))
-        items.append(text(x, y + 15, f"čtvrtina {wheel.quarter_at(angle) + 1}", 8, fill=RUST))
+        items.append(text(x, y - 6, "figure", 8, fill=SOFT))
+        items.append(text(x, y + 5, {"back": "from behind", "front": "from the front", "facing left": "facing left", "facing right": "facing right"}[view], 9, weight="bold"))
+        items.append(text(x, y + 15, f"quarter {wheel.quarter_at(angle) + 1}", 8, fill=RUST))
     for k in range(QUARTERS):
         a, b = FIGURES[CANDIDATE[k]][0], FIGURES[CANDIDATE[(k + 1) % QUARTERS]][0]
         if b > a:
@@ -241,18 +241,18 @@ def drawing(wheel: Wheel) -> str:
         a, b = polar(cx, cy, 380 * SCALE, hand), polar(cx, cy, CIRCLES[0] * SCALE, hand)
         items.append(f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="#c0182b" stroke-width="2.5"/>')
         x, y = polar(cx, cy, 400 * SCALE, hand + 9)
-        items.append(text(x, y, "ruka", 9, fill="#c0182b"))
+        items.append(text(x, y, "hand", 9, fill="#c0182b"))
     items.append(f'<circle cx="{cx}" cy="{cy}" r="9" fill="#ffffff" stroke="{SOFT}" stroke-width="1"/><circle cx="{cx}" cy="{cy}" r="2" fill="{SOFT}"/>')
     for ring in READ:
         inner, outer = BANDS[ring]
         items.append(turning(cx, cy, (outer + 16) * SCALE, 286, 300))
     bottom = cy + CIRCLES[-1] * SCALE + 60
     notes = (
-        "Prstenec 2 (bílá kolečka) je řada sedmnácti značek čtyřikrát dokola: stupnice kola. Číslo vně je místo v řadě; červeně místa, kde se průchody liší.",
-        "Prstence 1, 3 a 4 se čtou proti značce řady a každý se dá pootočit (rezavé šipky): žlutě jednotlivé značky, ostatní jsou slova.",
-        "Barva pásu řady = čtvrtina; půlka A má na devátém místě f, půlka B má p. Červené úsečky = dvě ruce, které sahají k vnitřní kružnici (osa zrcadlení).",
-        "Zelené šipky uvnitř = pořadí čtvrtin, jak ho dnes čteme z rukou postav (1 → 4 → 3 → 2). Je to domněnka jedné čtenářky; rodina strojů zkouší všech 24 pořadí.",
-        "Úhly jsou z měření skenu (data/f57v_prstence.tsv), nic není srovnané do pravidelné mřížky.",
+        "Ring 2 (white dots): the row of 17 marks four times around. Outside: the place in the row; in red where the passes differ.",
+        "Rings 1, 3 and 4 are read against a mark of the row and each can be turned (rust arrows): single marks in yellow, the rest are words.",
+        "The colour of the band of the row = quarter; half A has f at the ninth place, half B has p. Red segments = two hands that reach to the inner circle (the axis of the mirror).",
+        "Green arrows inside: the order of the quarters read from the hands (1 → 4 → 3 → 2); one reader's guess, the machines try all 24 orders.",
+        "The angles are from measuring the scan (data/f57v_prstence.tsv); nothing is aligned to a regular grid.",
     )
     for k, note in enumerate(notes):
         items.append(text(40, bottom + 18 * k, note, 12, anchor="start", fill=SOFT))
