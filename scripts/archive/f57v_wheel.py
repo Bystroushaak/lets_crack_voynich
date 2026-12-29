@@ -5,7 +5,8 @@ Question. RemoteFox, 5 Oct 2026: can we build real rings that are an exact copy 
 the readings on them? This module is the object; the family of devices that use it is scripts/f57v_wheels.py.
 
 What is read from where (nothing is typed in again):
-  rings      data/f57v_prstence.tsv: every item of the four rings with the angle of its first and last ink
+  rings      box.sources.wheel.rings(): every item of the four rings in RemoteFox reading (saly, dydas, saiin one
+             word each; marks and numbered signs by their kind), with the angle of its first and last ink
              (measured on the scan, 0 degrees at the top, clockwise; docs/pozorovani/f57v_kotouc.md)
   items      the groups "one to three marks + word" of rings 1 and 3 are found by one rule on any wheel (a run of
              single marks and the word after it, with the word before it) and compared with the measured list
@@ -49,18 +50,17 @@ import statistics
 from pathlib import Path
 from figure_parts import svg
 from f57v_drawing import RAYS
+from f57v_reading import CENTRE as CENTRE_READ
 from figure_parts import text
 from f57v_drawing import ALONG
 from f57v_drawing import BANDS
 from figure_parts import polar
 from figure_parts import sector
 from figure_parts import turning
-from f57v_reading import READ as READINGS
 from f57v_drawing import CIRCLES
 from f57v_drawing import FIGURES
 from dataclasses import dataclass
 
-RINGS_TABLE = Path("f57v_prstence.tsv")
 GROUPS_TABLE = Path("f57v_polozky.tsv")
 TRANSLITERATION = Path("ZL3b-n.txt")
 PICTURE = Path("../images/znacky/f57v_kolo.svg")
@@ -111,8 +111,13 @@ def describe(wheel: Wheel) -> None:
 
 
 def page_wheel() -> Wheel:
-    rows = list(csv.DictReader(RINGS_TABLE.open(encoding="utf-8"), delimiter="\t"))
-    items = [Item(int(r["prstenec"]), int(r["poradi"]), glyphs_of(r["text"]), float(r["uhel_zacatku"]), float(r["uhel_konce"])) for r in rows]
+    from box.sources import wheel as wheel_source
+
+    items = [
+        Item(ring, item.place + 1, glyphs_of(item.text), item.start, item.end, item.kind)
+        for ring, ring_items in wheel_source.rings().items()
+        for item in ring_items
+    ]
     check_centre()
     return Wheel(items, "page")
 
@@ -202,7 +207,7 @@ def drawing(wheel: Wheel) -> str:
         x, y = polar(cx, cy, (inner + outer) / 2 * SCALE, item.centre)
         turn = item.centre if not 90 < item.centre < 270 else item.centre + 180
         written = "".join(item.glyphs)
-        label = re.sub(r"@(\d+);", r"‹\1›", written if item.single else READINGS.get((f"prstenec{item.ring}", written), written))
+        label = re.sub(r"@(\d+);", r"‹\1›", written)
         if item.single or item.ring == ROW:
             fill = "#ffd98a" if item.ring != ROW else "#ffffff"
             items.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="{fill}" stroke="{RUST if item.ring == ROW else SOFT}" stroke-width="0.7"/>')
@@ -226,6 +231,7 @@ def drawing(wheel: Wheel) -> str:
             b -= 360
         items.append(turning(cx, cy, 72 * SCALE, a - 14, b + 14, stroke="#1f6f43"))
     for label, start, end, radius in ALONG:
+        label = CENTRE_READ.get(label, label)
         step = (end - start) / max(len(label) - 1, 1)
         flipped = 90 < (start + end) / 2 < 270
         for k, glyph in enumerate(label[::-1] if flipped else label):
@@ -233,6 +239,7 @@ def drawing(wheel: Wheel) -> str:
             x, y = polar(cx, cy, radius * SCALE, angle)
             items.append(text(x, y, glyph, 12, weight="bold", fill=RUST, mono=True, turn=angle if not 90 < angle < 270 else angle + 180))
     for label, angle, inner, outer in RAYS:
+        label = CENTRE_READ.get(label, label)
         step = (outer - inner) / max(len(label) - 1, 1)
         for k, glyph in enumerate(label[::-1] if angle > 180 else label):
             x, y = polar(cx, cy, (inner + k * step) * SCALE, angle)
@@ -354,6 +361,7 @@ class Item:
     glyphs: Word
     start: float
     end: float
+    kind: str = ""
 
     @property
     def width(self) -> float:
@@ -365,7 +373,7 @@ class Item:
 
     @property
     def single(self) -> bool:
-        return len(self.glyphs) == 1
+        return self.kind in ("mark", "sign") if self.kind else len(self.glyphs) == 1
 
     def distance(self, angle: float) -> float:
         """
