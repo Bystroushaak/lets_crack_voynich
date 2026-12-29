@@ -1,22 +1,22 @@
 # Recounts behind the wheel agent's numbers in the facts I679 to I692, B2 and I394
 
 ```toml
-datum = "2026-12-29"
-jmeno = "wheel_agent_recounts"
-rodina = ""
-co = "One script with a subcommand for every fact whose numbers were recounted by the wheel agent between 25 and 29 Dec 2026, so that each number has a command and a recorded output."
-otazka = "Can every number quoted in the facts as 'recounted by the wheel agent' be produced again from the repository, and where does a fixed definition give another value than the fact?"
-mira = "The measure of each fact as stated there: shares at places of the line, slopes inside a line, agreement by distance, mutual information, each against its own null."
-nula = "Per fact: words of the same length from inside lines (whole language or same page), values dealt inside the page, lines mixed inside the line, a word chain, rewiring inside pages. Seed 20261229 for every subcommand."
-kontrola = "No planted text here; the plants belong to the lab runs the facts cite. This folder only fixes the definitions and repeats the counts."
-skript = "data/results/2026-12-29_wheel_agent_recounts/recounts.py"
-verdikt = "partly"
-vysledek = "All headline numbers of I679 to I692, B2 and I394 come out again within the noise of the deals; four quoted numbers do not and are listed below (second line of I682 in B, the word count of I683, three ending shares of I679 in A, and the unit and population of the I679 seam)."
-fakta = ["I679", "I680", "I682", "I683", "I684", "I685", "I686", "I687", "I690", "I691", "I692", "B2", "I202", "I394"]
-skripty = ["data/results/2026-12-29_wheel_agent_recounts/recounts.py"]
-soubory = ["data/results/2026-12-29_wheel_agent_recounts/recounts_run.txt"]
-data_v_gitu = true
-vyplneno = "29 Dec 2026"
+date = "2026-12-29"
+name = "wheel_agent_recounts"
+family = ""
+what = "One script with a subcommand for every fact whose numbers were recounted by the wheel agent between 25 and 29 Dec 2026, so that each number has a command and a recorded output."
+question = "Can every number quoted in the facts as 'recounted by the wheel agent' be produced again from the repository, and where does a fixed definition give another value than the fact?"
+measure = "The measure of each fact as stated there: shares at places of the line, slopes inside a line, agreement by distance, mutual information, each against its own null."
+null = "Per fact: words of the same length from inside lines (whole language or same page), values dealt inside the page, lines mixed inside the line, a word chain, rewiring inside pages. Seed 20261229 for every subcommand."
+control = "No planted text here; the plants belong to the lab runs the facts cite. This folder only fixes the definitions and repeats the counts."
+script = "data/results/2026-12-29_wheel_agent_recounts/recounts.py"
+verdict = "partly"
+result = "All headline numbers of I679 to I692, B2 and I394 come out again within the noise of the deals; four quoted numbers do not and are listed below (second line of I682 in B, the word count of I683, three ending shares of I679 in A, and the unit and population of the I679 seam)."
+facts = ["I679", "I680", "I682", "I683", "I684", "I685", "I686", "I687", "I690", "I691", "I692", "B2", "I202", "I394"]
+scripts = ["data/results/2026-12-29_wheel_agent_recounts/recounts.py"]
+files = ["data/results/2026-12-29_wheel_agent_recounts/recounts_run.txt"]
+data_in_git = true
+filled = "29 Dec 2026"
 ```
 
 Written by the wheel agent after the red team of PR #20 (`2026-12-27_w6_recount_stops`) showed that several numbers
