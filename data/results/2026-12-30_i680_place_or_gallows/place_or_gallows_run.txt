@@ -1,0 +1,442 @@
+
+######## profile: Share of t among the words with k or t by the place of the word in the line.
+remotefox B, 2409 lines of 4 or more words; share of t in % (words), 9 = nine or more
+   counted from the start of the line: 0: 46.3 (894)  1: 25.7 (1009)  2: 27.1 (1273)  3: 29.7 (1263)  4: 31.5 (1190)  5: 31.8 (1105)  6: 36.1 (1038)  7: 40.1 (959)  8: 40.2 (805)  9: 40.5 (1278)
+   counted from the end of the line:   0: 39.1 (912)  1: 39.8 (1235)  2: 36.8 (1237)  3: 34.8 (1174)  4: 32.3 (1205)  5: 31.4 (1128)  6: 31.5 (995)  7: 28.8 (957)  8: 30.7 (781)  9: 36.6 (1190)
+   thirds of the line, first and last word left out: 0: 27.3 (2925)  1: 32.7 (3868)  2: 40.0 (2215)
+remotefox A, 1423 lines of 4 or more words; share of t in % (words), 9 = nine or more
+   counted from the start of the line: 0: 50.5 (646)  1: 40.2 (547)  2: 38.1 (646)  3: 43.6 (626)  4: 48.3 (540)  5: 50.3 (447)  6: 49.3 (343)  7: 47.1 (263)  8: 37.9 (169)  9: 34.1 (255)
+   counted from the end of the line:   0: 51.9 (524)  1: 50.0 (600)  2: 47.8 (625)  3: 45.7 (593)  4: 44.6 (540)  5: 40.3 (459)  6: 37.3 (389)  7: 41.5 (284)  8: 38.0 (200)  9: 32.8 (268)
+   thirds of the line, first and last word left out: 0: 36.9 (1107)  1: 44.0 (1521)  2: 46.5 (684)
+it B, 2402 lines of 4 or more words; share of t in % (words), 9 = nine or more
+   counted from the start of the line: 0: 46.6 (895)  1: 25.5 (1022)  2: 27.2 (1295)  3: 29.6 (1280)  4: 31.0 (1204)  5: 32.0 (1104)  6: 37.0 (1053)  7: 40.1 (978)  8: 39.8 (830)  9: 40.5 (1177)
+   counted from the end of the line:   0: 37.4 (885)  1: 41.0 (1263)  2: 35.6 (1254)  3: 35.0 (1198)  4: 33.0 (1213)  5: 30.4 (1140)  6: 31.2 (1028)  7: 29.0 (929)  8: 31.7 (811)  9: 37.2 (1117)
+   thirds of the line, first and last word left out: 0: 27.4 (2938)  1: 32.6 (3873)  2: 40.5 (2247)
+it A, 1422 lines of 4 or more words; share of t in % (words), 9 = nine or more
+   counted from the start of the line: 0: 50.6 (658)  1: 40.3 (576)  2: 40.3 (650)  3: 43.8 (624)  4: 48.4 (543)  5: 48.4 (473)  6: 48.9 (333)  7: 45.8 (262)  8: 42.9 (168)  9: 33.8 (213)
+   counted from the end of the line:   0: 51.6 (519)  1: 49.4 (597)  2: 50.0 (644)  3: 46.1 (597)  4: 42.8 (554)  5: 42.2 (464)  6: 34.4 (395)  7: 45.1 (295)  8: 39.6 (202)  9: 33.0 (233)
+   thirds of the line, first and last word left out: 0: 37.1 (1123)  1: 44.5 (1524)  2: 47.8 (676)
+
+######## fixed_place: At a fixed place: what one earlier word with a gallows adds in place of another word.
+
+==== remotefox B: 2409 lines of 4 or more words; points of share
+-- t, 1 left out at each end, all lines: 8781 words, share 32.8 %
+   the place alone: +2.06 per word (z +9.0)
+   two counts, as in the fact: per earlier word with a gallows +2.80 (z +6.3), per other earlier word +0.79 (z +1.2)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +2.01 (z +2.1)
+      the place as classes: +1.73 (z +1.8)
+      the place from both ends as classes: +1.28 (z +1.3)
+      outcomes dealt among the same place of the page (300x): +0.53 +- 0.82, z +1.5, 20 of 300 as extreme
+   the word just before taken apart: it has a gallows +3.97 (z +3.3); per word with a gallows two or more back +0.60 (z +0.5)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +4.05 (z +3.4), +0.84 (z +0.6), -0.67 (z -0.5), +1.86 (z +1.1), +0.74 (z +0.5)
+-- t, 1 left out at each end, without the first lines of paragraphs: 7033 words, share 31.4 %
+   the place alone: +1.68 per word (z +6.6)
+   two counts, as in the fact: per earlier word with a gallows +2.24 (z +4.4), per other earlier word +0.80 (z +1.2)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.44 (z +1.4)
+      the place as classes: +1.17 (z +1.1)
+      the place from both ends as classes: +0.82 (z +0.7)
+      outcomes dealt among the same place of the page (300x): +0.36 +- 1.04, z +0.8, 64 of 300 as extreme
+   the word just before taken apart: it has a gallows +3.24 (z +2.5); per word with a gallows two or more back +0.05 (z +0.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +3.24 (z +2.5), +0.81 (z +0.5), -1.32 (z -0.8), +1.11 (z +0.6), -0.35 (z -0.2)
+-- t, 2 left out at each end, all lines: 6423 words, share 32.8 %
+   the place alone: +1.91 per word (z +6.0)
+   two counts, as in the fact: per earlier word with a gallows +2.50 (z +4.2), per other earlier word +0.85 (z +1.0)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.65 (z +1.3)
+      the place as classes: +1.36 (z +1.0)
+      the place from both ends as classes: +0.69 (z +0.5)
+      outcomes dealt among the same place of the page (300x): +0.12 +- 1.23, z +1.0, 47 of 300 as extreme
+   the word just before taken apart: it has a gallows +4.26 (z +2.8); per word with a gallows two or more back -0.90 (z -0.6)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +4.34 (z +2.8), -0.68 (z -0.4), -2.12 (z -1.2), +0.26 (z +0.1), -0.39 (z -0.2)
+-- t, 2 left out at each end, without the first lines of paragraphs: 5122 words, share 31.2 %
+   the place alone: +1.56 per word (z +4.5)
+   two counts, as in the fact: per earlier word with a gallows +1.99 (z +3.0), per other earlier word +0.85 (z +0.9)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.14 (z +0.8)
+      the place as classes: +0.87 (z +0.6)
+      the place from both ends as classes: +0.35 (z +0.2)
+      outcomes dealt among the same place of the page (300x): -0.02 +- 1.34, z +0.7, 66 of 300 as extreme
+   the word just before taken apart: it has a gallows +3.58 (z +2.1); per word with a gallows two or more back -1.29 (z -0.8)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +3.57 (z +2.1), -0.39 (z -0.2), -2.78 (z -1.4), -0.60 (z -0.3), -1.48 (z -0.7)
+-- ee, 1 left out at each end, all lines: 9665 words, share 21.2 %
+   the place alone: -1.38 per word (z -7.4)
+   two counts, as in the fact: per earlier word with a gallows -2.74 (z -8.1), per other earlier word +0.99 (z +1.8)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -3.73 (z -4.6)
+      the place as classes: -3.78 (z -4.6)
+      the place from both ends as classes: -3.97 (z -4.7)
+      outcomes dealt among the same place of the page (300x): -0.63 +- 0.71, z -4.5, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.74 (z -5.7); per word with a gallows two or more back -2.80 (z -3.1)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -5.51 (z -5.4), -4.97 (z -4.4), -1.72 (z -1.4), -2.57 (z -1.9), -1.13 (z -1.0)
+-- ee, 1 left out at each end, without the first lines of paragraphs: 7204 words, share 22.4 %
+   the place alone: -1.37 per word (z -6.2)
+   two counts, as in the fact: per earlier word with a gallows -2.91 (z -7.0), per other earlier word +1.09 (z +1.7)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.00 (z -4.2)
+      the place as classes: -4.13 (z -4.2)
+      the place from both ends as classes: -4.47 (z -4.4)
+      outcomes dealt among the same place of the page (300x): -0.64 +- 0.89, z -3.9, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.63 (z -4.8); per word with a gallows two or more back -3.31 (z -3.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -5.31 (z -4.5), -5.53 (z -4.3), -2.52 (z -1.7), -1.83 (z -1.2), -1.73 (z -1.2)
+-- ee, 2 left out at each end, all lines: 7125 words, share 20.7 %
+   the place alone: -1.26 per word (z -4.8)
+   two counts, as in the fact: per earlier word with a gallows -2.64 (z -6.0), per other earlier word +1.24 (z +1.6)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -3.88 (z -3.6)
+      the place as classes: -3.91 (z -3.5)
+      the place from both ends as classes: -4.48 (z -3.9)
+      outcomes dealt among the same place of the page (300x): -0.57 +- 0.98, z -3.4, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.22 (z -4.1); per word with a gallows two or more back -2.93 (z -2.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -5.06 (z -3.9), -4.54 (z -3.1), -1.87 (z -1.2), -2.50 (z -1.5), -1.57 (z -1.0)
+-- ee, 2 left out at each end, without the first lines of paragraphs: 5250 words, share 21.9 %
+   the place alone: -1.17 per word (z -3.8)
+   two counts, as in the fact: per earlier word with a gallows -2.64 (z -4.8), per other earlier word +1.29 (z +1.5)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -3.93 (z -3.1)
+      the place as classes: -4.05 (z -3.0)
+      the place from both ends as classes: -4.76 (z -3.4)
+      outcomes dealt among the same place of the page (300x): -0.53 +- 1.22, z -2.9, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.17 (z -3.4); per word with a gallows two or more back -3.17 (z -2.1)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -4.82 (z -3.1), -5.12 (z -3.0), -2.48 (z -1.3), -0.69 (z -0.4), -1.69 (z -0.9)
+
+==== remotefox A: 1423 lines of 4 or more words; points of share
+-- t, 1 left out at each end, all lines: 2963 words, share 41.1 %
+   the place alone: +1.74 per word (z +4.2)
+   two counts, as in the fact: per earlier word with a gallows +1.42 (z +1.6), per other earlier word +2.10 (z +2.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -0.68 (z -0.4)
+      the place as classes: -2.79 (z -1.6)
+      the place from both ends as classes: -3.77 (z -2.1)
+      outcomes dealt among the same place of the page (300x): -1.80 +- 1.65, z -0.6, 78 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.68 (z -0.8); per word with a gallows two or more back -3.57 (z -1.8)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -1.74 (z -0.8), -1.89 (z -0.8), -7.36 (z -2.7), -1.39 (z -0.5), -4.28 (z -1.4)
+-- t, 1 left out at each end, without the first lines of paragraphs: 2607 words, share 39.3 %
+   the place alone: +1.84 per word (z +4.2)
+   two counts, as in the fact: per earlier word with a gallows +1.63 (z +1.7), per other earlier word +2.08 (z +2.0)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -0.45 (z -0.3)
+      the place as classes: -3.13 (z -1.7)
+      the place from both ends as classes: -4.03 (z -2.1)
+      outcomes dealt among the same place of the page (300x): -1.88 +- 1.61, z -0.8, 68 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.67 (z -0.7); per word with a gallows two or more back -4.17 (z -2.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -1.73 (z -0.7), -2.79 (z -1.1), -8.13 (z -2.8), -1.05 (z -0.3), -4.55 (z -1.5)
+-- t, 2 left out at each end, all lines: 1766 words, share 39.3 %
+   the place alone: +1.63 per word (z +3.0)
+   two counts, as in the fact: per earlier word with a gallows +1.96 (z +1.5), per other earlier word +1.30 (z +1.0)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +0.66 (z +0.3)
+      the place as classes: -1.92 (z -0.8)
+      the place from both ends as classes: -2.84 (z -1.1)
+      outcomes dealt among the same place of the page (300x): -1.55 +- 2.33, z -0.2, 134 of 300 as extreme
+   the word just before taken apart: it has a gallows -2.31 (z -0.8); per word with a gallows two or more back -1.58 (z -0.6)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.38 (z -0.8), +0.79 (z +0.3), -6.83 (z -2.0), +1.94 (z +0.5), -5.23 (z -1.3)
+-- t, 2 left out at each end, without the first lines of paragraphs: 1534 words, share 37.4 %
+   the place alone: +2.07 per word (z +3.6)
+   two counts, as in the fact: per earlier word with a gallows +2.78 (z +2.1), per other earlier word +1.35 (z +1.0)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.43 (z +0.6)
+      the place as classes: -2.05 (z -0.8)
+      the place from both ends as classes: -3.05 (z -1.1)
+      outcomes dealt among the same place of the page (300x): -1.54 +- 2.31, z -0.2, 132 of 300 as extreme
+   the word just before taken apart: it has a gallows -2.57 (z -0.8); per word with a gallows two or more back -1.56 (z -0.5)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.77 (z -0.9), +0.61 (z +0.2), -8.52 (z -2.2), +4.51 (z +1.1), -4.16 (z -1.1)
+-- ee, 1 left out at each end, all lines: 3389 words, share 10.4 %
+   the place alone: -0.22 per word (z -0.8)
+   two counts, as in the fact: per earlier word with a gallows -1.14 (z -1.8), per other earlier word +0.83 (z +1.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -1.97 (z -1.6)
+      the place as classes: -0.74 (z -0.6)
+      the place from both ends as classes: -1.36 (z -1.1)
+      outcomes dealt among the same place of the page (300x): +0.62 +- 1.27, z -1.1, 41 of 300 as extreme
+   the word just before taken apart: it has a gallows -3.36 (z -2.5); per word with a gallows two or more back +1.14 (z +0.8)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -3.39 (z -2.5), +0.70 (z +0.4), +0.81 (z +0.5), +3.28 (z +1.6), +0.31 (z +0.1)
+-- ee, 1 left out at each end, without the first lines of paragraphs: 2702 words, share 10.7 %
+   the place alone: -0.06 per word (z -0.2)
+   two counts, as in the fact: per earlier word with a gallows -0.69 (z -0.9), per other earlier word +0.63 (z +0.7)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -1.31 (z -0.9)
+      the place as classes: +0.73 (z +0.5)
+      the place from both ends as classes: -0.42 (z -0.3)
+      outcomes dealt among the same place of the page (300x): +0.83 +- 1.32, z -0.1, 142 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.87 (z -1.2); per word with a gallows two or more back +2.56 (z +1.5)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -1.95 (z -1.2), +2.19 (z +1.2), +2.02 (z +1.0), +5.05 (z +2.2), +1.59 (z +0.6)
+-- ee, 2 left out at each end, all lines: 2049 words, share 10.2 %
+   the place alone: +0.27 per word (z +0.7)
+   two counts, as in the fact: per earlier word with a gallows -1.36 (z -1.6), per other earlier word +2.02 (z +1.8)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -3.38 (z -1.9)
+      the place as classes: -2.01 (z -1.2)
+      the place from both ends as classes: -2.43 (z -1.4)
+      outcomes dealt among the same place of the page (300x): +0.42 +- 1.69, z -1.4, 21 of 300 as extreme
+   the word just before taken apart: it has a gallows -3.05 (z -1.7); per word with a gallows two or more back -1.10 (z -0.6)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.98 (z -1.7), -1.58 (z -0.7), -1.44 (z -0.6), +1.63 (z +0.6), -2.68 (z -1.0)
+-- ee, 2 left out at each end, without the first lines of paragraphs: 1589 words, share 10.1 %
+   the place alone: +0.53 per word (z +1.2)
+   two counts, as in the fact: per earlier word with a gallows -0.94 (z -0.9), per other earlier word +2.03 (z +1.7)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -2.97 (z -1.4)
+      the place as classes: -0.70 (z -0.3)
+      the place from both ends as classes: -1.75 (z -0.8)
+      outcomes dealt among the same place of the page (300x): +0.11 +- 1.83, z -0.4, 98 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.54 (z -0.7); per word with a gallows two or more back +0.07 (z +0.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -1.65 (z -0.8), -0.10 (z -0.0), -0.67 (z -0.2), +3.17 (z +1.1), -2.74 (z -0.9)
+
+==== it B: 2402 lines of 4 or more words; points of share
+-- t, 1 left out at each end, all lines: 8835 words, share 33.0 %
+   the place alone: +2.14 per word (z +9.2)
+   two counts, as in the fact: per earlier word with a gallows +2.74 (z +6.3), per other earlier word +1.07 (z +1.6)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.67 (z +1.7)
+      the place as classes: +1.50 (z +1.5)
+      the place from both ends as classes: +0.96 (z +0.9)
+      outcomes dealt among the same place of the page (300x): +0.45 +- 0.95, z +1.1, 41 of 300 as extreme
+   the word just before taken apart: it has a gallows +3.40 (z +2.8); per word with a gallows two or more back +0.54 (z +0.5)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +3.43 (z +2.8), +1.40 (z +1.0), -1.45 (z -1.0), +1.95 (z +1.2), +0.43 (z +0.3)
+-- t, 1 left out at each end, without the first lines of paragraphs: 7040 words, share 31.5 %
+   the place alone: +1.82 per word (z +7.1)
+   two counts, as in the fact: per earlier word with a gallows +2.15 (z +4.3), per other earlier word +1.28 (z +1.8)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +0.87 (z +0.8)
+      the place as classes: +0.74 (z +0.7)
+      the place from both ends as classes: +0.22 (z +0.2)
+      outcomes dealt among the same place of the page (300x): +0.27 +- 0.98, z +0.5, 95 of 300 as extreme
+   the word just before taken apart: it has a gallows +2.50 (z +1.9); per word with a gallows two or more back -0.21 (z -0.2)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +2.42 (z +1.8), +1.46 (z +1.0), -2.67 (z -1.7), +0.70 (z +0.4), -0.72 (z -0.4)
+-- t, 2 left out at each end, all lines: 6433 words, share 32.8 %
+   the place alone: +1.87 per word (z +5.7)
+   two counts, as in the fact: per earlier word with a gallows +2.37 (z +4.1), per other earlier word +0.93 (z +1.0)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.44 (z +1.1)
+      the place as classes: +1.17 (z +0.9)
+      the place from both ends as classes: +0.69 (z +0.5)
+      outcomes dealt among the same place of the page (300x): -0.05 +- 1.26, z +1.0, 52 of 300 as extreme
+   the word just before taken apart: it has a gallows +4.19 (z +2.7); per word with a gallows two or more back -1.13 (z -0.7)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +4.17 (z +2.7), -0.28 (z -0.2), -2.60 (z -1.4), -0.04 (z -0.0), -1.66 (z -0.9)
+-- t, 2 left out at each end, without the first lines of paragraphs: 5095 words, share 31.1 %
+   the place alone: +1.69 per word (z +4.7)
+   two counts, as in the fact: per earlier word with a gallows +1.84 (z +2.8), per other earlier word +1.43 (z +1.5)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +0.41 (z +0.3)
+      the place as classes: +0.15 (z +0.1)
+      the place from both ends as classes: -0.19 (z -0.1)
+      outcomes dealt among the same place of the page (300x): -0.32 +- 1.29, z +0.4, 105 of 300 as extreme
+   the word just before taken apart: it has a gallows +2.99 (z +1.8); per word with a gallows two or more back -2.11 (z -1.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: +2.84 (z +1.7), -0.55 (z -0.3), -4.01 (z -2.0), -2.07 (z -0.9), -2.79 (z -1.3)
+-- ee, 1 left out at each end, all lines: 9734 words, share 20.9 %
+   the place alone: -1.36 per word (z -7.3)
+   two counts, as in the fact: per earlier word with a gallows -2.73 (z -8.3), per other earlier word +1.16 (z +2.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -3.89 (z -4.8)
+      the place as classes: -3.95 (z -4.8)
+      the place from both ends as classes: -4.18 (z -5.0)
+      outcomes dealt among the same place of the page (300x): -0.46 +- 0.70, z -4.9, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.77 (z -5.8); per word with a gallows two or more back -3.04 (z -3.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -5.55 (z -5.5), -4.84 (z -4.3), -2.45 (z -2.0), -2.50 (z -1.9), -1.53 (z -1.3)
+-- ee, 1 left out at each end, without the first lines of paragraphs: 7208 words, share 22.0 %
+   the place alone: -1.33 per word (z -6.1)
+   two counts, as in the fact: per earlier word with a gallows -2.86 (z -7.0), per other earlier word +1.24 (z +1.9)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.10 (z -4.2)
+      the place as classes: -4.10 (z -4.2)
+      the place from both ends as classes: -4.35 (z -4.3)
+      outcomes dealt among the same place of the page (300x): -0.47 +- 0.88, z -4.1, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.22 (z -4.5); per word with a gallows two or more back -3.48 (z -3.1)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -4.93 (z -4.2), -5.26 (z -4.0), -3.03 (z -2.1), -2.22 (z -1.4), -2.01 (z -1.5)
+-- ee, 2 left out at each end, all lines: 7148 words, share 20.4 %
+   the place alone: -1.22 per word (z -4.7)
+   two counts, as in the fact: per earlier word with a gallows -2.71 (z -6.2), per other earlier word +1.61 (z +2.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.32 (z -4.0)
+      the place as classes: -4.55 (z -4.1)
+      the place from both ends as classes: -5.12 (z -4.5)
+      outcomes dealt among the same place of the page (300x): -0.23 +- 0.97, z -4.4, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.73 (z -4.5); per word with a gallows two or more back -3.67 (z -3.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -5.57 (z -4.3), -4.85 (z -3.4), -3.37 (z -2.2), -2.69 (z -1.6), -2.49 (z -1.6)
+-- ee, 2 left out at each end, without the first lines of paragraphs: 5224 words, share 21.4 %
+   the place alone: -1.01 per word (z -3.3)
+   two counts, as in the fact: per earlier word with a gallows -2.46 (z -4.5), per other earlier word +1.53 (z +1.8)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.00 (z -3.1)
+      the place as classes: -4.15 (z -3.2)
+      the place from both ends as classes: -4.75 (z -3.5)
+      outcomes dealt among the same place of the page (300x): -0.12 +- 1.25, z -3.2, 0 of 300 as extreme
+   the word just before taken apart: it has a gallows -5.16 (z -3.4); per word with a gallows two or more back -3.36 (z -2.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -4.84 (z -3.2), -4.80 (z -2.9), -3.28 (z -1.8), -1.08 (z -0.5), -1.85 (z -1.0)
+
+==== it A: 1422 lines of 4 or more words; points of share
+-- t, 1 left out at each end, all lines: 2987 words, share 41.8 %
+   the place alone: +1.80 per word (z +4.1)
+   two counts, as in the fact: per earlier word with a gallows +1.43 (z +1.6), per other earlier word +2.24 (z +2.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -0.81 (z -0.5)
+      the place as classes: -3.07 (z -1.7)
+      the place from both ends as classes: -3.96 (z -2.2)
+      outcomes dealt among the same place of the page (300x): -1.17 +- 1.61, z -1.2, 32 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.84 (z -0.9); per word with a gallows two or more back -4.00 (z -2.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.01 (z -0.9), -2.63 (z -1.0), -6.57 (z -2.3), -1.71 (z -0.6), -6.17 (z -2.0)
+-- t, 1 left out at each end, without the first lines of paragraphs: 2597 words, share 39.9 %
+   the place alone: +2.00 per word (z +4.2)
+   two counts, as in the fact: per earlier word with a gallows +1.64 (z +1.8), per other earlier word +2.44 (z +2.1)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -0.81 (z -0.4)
+      the place as classes: -3.73 (z -1.9)
+      the place from both ends as classes: -4.42 (z -2.3)
+      outcomes dealt among the same place of the page (300x): -1.37 +- 1.71, z -1.4, 22 of 300 as extreme
+   the word just before taken apart: it has a gallows -2.13 (z -0.9); per word with a gallows two or more back -4.99 (z -2.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.36 (z -1.0), -4.10 (z -1.5), -7.21 (z -2.4), -1.12 (z -0.3), -7.81 (z -2.6)
+-- t, 2 left out at each end, all lines: 1750 words, share 39.9 %
+   the place alone: +1.91 per word (z +3.4)
+   two counts, as in the fact: per earlier word with a gallows +2.66 (z +2.1), per other earlier word +1.06 (z +0.8)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.59 (z +0.7)
+      the place as classes: -1.29 (z -0.5)
+      the place from both ends as classes: -2.38 (z -0.9)
+      outcomes dealt among the same place of the page (300x): -0.64 +- 2.39, z -0.3, 117 of 300 as extreme
+   the word just before taken apart: it has a gallows -2.59 (z -0.9); per word with a gallows two or more back -0.14 (z -0.0)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.43 (z -0.8), +1.62 (z +0.5), -3.19 (z -0.9), +3.72 (z +0.9), -4.87 (z -1.2)
+-- t, 2 left out at each end, without the first lines of paragraphs: 1499 words, share 38.0 %
+   the place alone: +2.59 per word (z +4.1)
+   two counts, as in the fact: per earlier word with a gallows +3.21 (z +2.4), per other earlier word +1.90 (z +1.3)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: +1.31 (z +0.5)
+      the place as classes: -2.39 (z -0.9)
+      the place from both ends as classes: -2.86 (z -1.0)
+      outcomes dealt among the same place of the page (300x): -0.16 +- 2.23, z -1.0, 50 of 300 as extreme
+   the word just before taken apart: it has a gallows -3.49 (z -1.1); per word with a gallows two or more back -1.27 (z -0.4)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -3.35 (z -1.1), +0.28 (z +0.1), -5.06 (z -1.3), +5.02 (z +1.1), -5.69 (z -1.4)
+-- ee, 1 left out at each end, all lines: 3425 words, share 10.5 %
+   the place alone: -0.06 per word (z -0.2)
+   two counts, as in the fact: per earlier word with a gallows -1.24 (z -2.1), per other earlier word +1.42 (z +1.9)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -2.66 (z -2.2)
+      the place as classes: -1.74 (z -1.4)
+      the place from both ends as classes: -1.51 (z -1.2)
+      outcomes dealt among the same place of the page (300x): -0.26 +- 1.30, z -1.1, 40 of 300 as extreme
+   the word just before taken apart: it has a gallows -3.45 (z -2.6); per word with a gallows two or more back -0.43 (z -0.3)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -3.57 (z -2.7), -0.41 (z -0.2), -0.77 (z -0.4), +1.63 (z +0.8), -2.24 (z -1.1)
+-- ee, 1 left out at each end, without the first lines of paragraphs: 2693 words, share 10.9 %
+   the place alone: +0.04 per word (z +0.1)
+   two counts, as in the fact: per earlier word with a gallows -0.93 (z -1.3), per other earlier word +1.21 (z +1.4)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -2.13 (z -1.5)
+      the place as classes: -0.44 (z -0.3)
+      the place from both ends as classes: -0.47 (z -0.3)
+      outcomes dealt among the same place of the page (300x): -0.00 +- 1.34, z -0.3, 116 of 300 as extreme
+   the word just before taken apart: it has a gallows -1.95 (z -1.2); per word with a gallows two or more back +0.75 (z +0.4)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -2.12 (z -1.4), +0.63 (z +0.3), +1.24 (z +0.6), +2.34 (z +1.0), -1.52 (z -0.6)
+-- ee, 2 left out at each end, all lines: 2044 words, share 10.4 %
+   the place alone: +0.40 per word (z +0.9)
+   two counts, as in the fact: per earlier word with a gallows -1.59 (z -2.0), per other earlier word +2.75 (z +2.4)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.35 (z -2.4)
+      the place as classes: -3.53 (z -2.1)
+      the place from both ends as classes: -2.99 (z -1.7)
+      outcomes dealt among the same place of the page (300x): -0.99 +- 1.77, z -1.4, 21 of 300 as extreme
+   the word just before taken apart: it has a gallows -4.12 (z -2.3); per word with a gallows two or more back -2.98 (z -1.5)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -3.98 (z -2.2), -2.73 (z -1.2), -4.42 (z -1.9), +0.94 (z +0.4), -5.56 (z -2.1)
+-- ee, 2 left out at each end, without the first lines of paragraphs: 1557 words, share 10.4 %
+   the place alone: +0.57 per word (z +1.2)
+   two counts, as in the fact: per earlier word with a gallows -1.58 (z -1.6), per other earlier word +2.94 (z +2.2)
+   at a fixed place, one earlier word with a gallows in place of another word:
+      the place as a straight line: -4.52 (z -2.1)
+      the place as classes: -3.27 (z -1.5)
+      the place from both ends as classes: -2.74 (z -1.2)
+      outcomes dealt among the same place of the page (300x): -0.93 +- 1.95, z -1.2, 33 of 300 as extreme
+   the word just before taken apart: it has a gallows -3.56 (z -1.6); per word with a gallows two or more back -2.98 (z -1.2)
+   a word with a gallows 1, 2, 3, 4 back and each one beyond: -3.49 (z -1.6), -2.49 (z -0.9), -3.43 (z -1.2), -0.09 (z -0.0), -6.63 (z -2.1)
+
+######## shuffled: The slopes against the same lines with their inner words shuffled.
+
+==== remotefox B: 2409 lines; inner words shuffled inside the line 200x
+-- t: points of share
+   the place alone, per word: +2.06; shuffled +0.01 +- 0.20, z +10.0, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: +2.64; shuffled +0.14 +- 0.25, z +10.1, 0 of 200 as extreme
+   place and signs together, per word: -1.41; shuffled -2.03 +- 0.87, z +0.7, 42 of 200 as extreme
+   place and signs together, per 5 signs: +4.29; shuffled +2.58 +- 1.04, z +1.6, 8 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: +2.01; shuffled +0.02 +- 0.86, z +2.3, 2 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +0.30; shuffled -1.31 +- 1.01, z +1.6, 11 of 200 as extreme
+   at a fixed place, a gallows in the word just before: +3.64; shuffled -0.04 +- 1.08, z +3.4, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: +2.93; shuffled -0.46 +- 1.10, z +3.1, 0 of 200 as extreme
+-- ee: points of share
+   the place alone, per word: -1.38; shuffled -0.01 +- 0.17, z -8.2, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: -2.35; shuffled -0.56 +- 0.21, z -8.6, 0 of 200 as extreme
+   place and signs together, per word: +10.85; shuffled +9.03 +- 0.71, z +2.6, 1 of 200 as extreme
+   place and signs together, per 5 signs: -15.02; shuffled -11.34 +- 0.90, z -4.1, 0 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -3.73; shuffled -0.04 +- 0.78, z -4.7, 0 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +3.67; shuffled +5.97 +- 0.84, z -2.7, 1 of 200 as extreme
+   at a fixed place, a gallows in the word just before: -4.32; shuffled -0.00 +- 0.90, z -4.8, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: -1.50; shuffled +1.83 +- 0.89, z -3.7, 0 of 200 as extreme
+
+==== remotefox A: 1423 lines; inner words shuffled inside the line 200x
+-- t: points of share
+   the place alone, per word: +1.74; shuffled -0.02 +- 0.37, z +4.8, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: +2.44; shuffled +0.21 +- 0.50, z +4.5, 0 of 200 as extreme
+   place and signs together, per word: -0.77; shuffled -3.99 +- 1.78, z +1.8, 9 of 200 as extreme
+   place and signs together, per 5 signs: +3.45; shuffled +5.46 +- 2.37, z -0.8, 44 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -0.68; shuffled +0.06 +- 1.53, z -0.5, 61 of 200 as extreme
+   per earlier word with a gallows, place and signs held: -2.30; shuffled -1.86 +- 1.72, z -0.3, 84 of 200 as extreme
+   at a fixed place, a gallows in the word just before: +0.45; shuffled -0.11 +- 2.08, z +0.3, 77 of 200 as extreme
+   a gallows in the word just before, place and signs held: -0.08; shuffled -0.94 +- 2.12, z +0.4, 67 of 200 as extreme
+-- ee: points of share
+   the place alone, per word: -0.22; shuffled -0.02 +- 0.29, z -0.7, 50 of 200 as extreme
+   the signs written before alone, per 5 signs: -0.72; shuffled -0.32 +- 0.40, z -1.0, 36 of 200 as extreme
+   place and signs together, per word: +6.27; shuffled +4.86 +- 1.25, z +1.1, 22 of 200 as extreme
+   place and signs together, per 5 signs: -8.83; shuffled -6.66 +- 1.74, z -1.2, 21 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -1.97; shuffled -0.10 +- 1.11, z -1.7, 10 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +1.33; shuffled +2.29 +- 1.12, z -0.9, 38 of 200 as extreme
+   at a fixed place, a gallows in the word just before: -4.60; shuffled -0.12 +- 1.18, z -3.8, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: -3.38; shuffled +0.83 +- 1.17, z -3.6, 0 of 200 as extreme
+
+==== it B: 2402 lines; inner words shuffled inside the line 200x
+-- t: points of share
+   the place alone, per word: +2.14; shuffled +0.01 +- 0.20, z +10.5, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: +2.66; shuffled +0.14 +- 0.25, z +10.2, 0 of 200 as extreme
+   place and signs together, per word: -1.16; shuffled -2.28 +- 0.92, z +1.2, 23 of 200 as extreme
+   place and signs together, per 5 signs: +4.00; shuffled +2.84 +- 1.12, z +1.0, 31 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: +1.67; shuffled -0.07 +- 0.85, z +2.1, 5 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +0.14; shuffled -1.42 +- 0.99, z +1.6, 10 of 200 as extreme
+   at a fixed place, a gallows in the word just before: +3.10; shuffled -0.04 +- 1.11, z +2.8, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: +2.50; shuffled -0.47 +- 1.12, z +2.6, 0 of 200 as extreme
+-- ee: points of share
+   the place alone, per word: -1.36; shuffled +0.02 +- 0.16, z -8.5, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: -2.30; shuffled -0.51 +- 0.20, z -8.9, 0 of 200 as extreme
+   place and signs together, per word: +12.10; shuffled +9.81 +- 0.69, z +3.3, 1 of 200 as extreme
+   place and signs together, per 5 signs: -16.19; shuffled -12.02 +- 0.86, z -4.9, 0 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -3.89; shuffled -0.07 +- 0.74, z -5.1, 0 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +3.48; shuffled +5.72 +- 0.85, z -2.6, 1 of 200 as extreme
+   at a fixed place, a gallows in the word just before: -4.24; shuffled +0.10 +- 0.92, z -4.7, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: -1.53; shuffled +1.90 +- 0.92, z -3.7, 0 of 200 as extreme
+
+==== it A: 1422 lines; inner words shuffled inside the line 200x
+-- t: points of share
+   the place alone, per word: +1.80; shuffled -0.02 +- 0.37, z +4.9, 0 of 200 as extreme
+   the signs written before alone, per 5 signs: +2.40; shuffled +0.20 +- 0.48, z +4.6, 0 of 200 as extreme
+   place and signs together, per word: -0.27; shuffled -4.09 +- 1.78, z +2.1, 4 of 200 as extreme
+   place and signs together, per 5 signs: +2.74; shuffled +5.45 +- 2.34, z -1.2, 22 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -0.81; shuffled -0.15 +- 1.67, z -0.4, 78 of 200 as extreme
+   per earlier word with a gallows, place and signs held: -2.08; shuffled -2.07 +- 1.88, z -0.0, 110 of 200 as extreme
+   at a fixed place, a gallows in the word just before: +0.50; shuffled -0.15 +- 2.03, z +0.3, 68 of 200 as extreme
+   a gallows in the word just before, place and signs held: +0.15; shuffled -0.92 +- 2.07, z +0.5, 57 of 200 as extreme
+-- ee: points of share
+   the place alone, per word: -0.06; shuffled -0.03 +- 0.30, z -0.1, 95 of 200 as extreme
+   the signs written before alone, per 5 signs: -0.47; shuffled -0.31 +- 0.40, z -0.4, 68 of 200 as extreme
+   place and signs together, per word: +6.70; shuffled +4.92 +- 1.19, z +1.5, 10 of 200 as extreme
+   place and signs together, per 5 signs: -8.92; shuffled -6.59 +- 1.59, z -1.5, 13 of 200 as extreme
+   at a fixed place, per earlier word with a gallows: -2.66; shuffled +0.12 +- 1.17, z -2.4, 1 of 200 as extreme
+   per earlier word with a gallows, place and signs held: +0.26; shuffled +2.47 +- 1.22, z -1.8, 8 of 200 as extreme
+   at a fixed place, a gallows in the word just before: -3.90; shuffled -0.04 +- 1.23, z -3.1, 0 of 200 as extreme
+   a gallows in the word just before, place and signs held: -2.83; shuffled +0.84 +- 1.22, z -3.0, 0 of 200 as extreme
+
+######## plants: Power of the test: k or t drawn by three rules on the real lines of B, then measured like the text.
+remotefox B, 8781 words with k or t; per gallows word at a fixed place; a gallows just before; per gallows word two or more back
+   the text: +2.01, +4.14, +0.97
+   planted by the place only (100x): -0.02 +- 1.06 (text at z +1.9), +0.03 +- 1.33 (text at z +3.1), -0.04 +- 1.14 (text at z +0.9)
+   planted by the count of earlier gallows words only (100x): +3.09 +- 0.92 (text at z -1.2), +3.05 +- 1.23 (text at z +0.9), +3.11 +- 1.06 (text at z -2.0)
+   planted by the place and a gallows just before (100x): +1.26 +- 0.82 (text at z +0.9), +3.67 +- 1.08 (text at z +0.4), +0.08 +- 0.91 (text at z +1.0)
+it B, 8835 words with k or t; per gallows word at a fixed place; a gallows just before; per gallows word two or more back
+   the text: +1.67, +3.51, +0.79
+   planted by the place only (100x): -0.06 +- 0.96 (text at z +1.8), -0.15 +- 1.31 (text at z +2.8), -0.01 +- 1.03 (text at z +0.8)
+   planted by the count of earlier gallows words only (100x): +3.08 +- 0.90 (text at z -1.6), +3.05 +- 1.14 (text at z +0.4), +3.09 +- 0.98 (text at z -2.3)
+   planted by the place and a gallows just before (100x): +1.02 +- 0.83 (text at z +0.8), +3.04 +- 1.22 (text at z +0.4), +0.05 +- 0.92 (text at z +0.8)
