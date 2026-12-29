@@ -1,7 +1,7 @@
 """
 One picture of every sign of the transliteration, cut from the scans, to be used as a reference.
 
-The picture of the script in RUKOPIS.md (images/paralely/abeceda.png) holds the 22 common signs. The
+The picture of the script in MANUSCRIPT.md (images/paralely/abeceda.png) holds the 22 common signs. The
 transliteration writes 35 kinds of glyph and four signs by a number; the rest is added here under the old
 picture, in its manner: the bench with the tall sign f written in it (cfh), the rare letters (c, h, x, v, b,
 j, u, z), the runs of strokes (ii and iii, shown inside a word, as a stroke is told from a run only there)
@@ -11,7 +11,7 @@ Places    The places of the rare signs on the scans were read by eye from enlarg
           box in the points of the scan); the signs of the wheel are turned upright by the angles of
           f57v_prstence.tsv. The numbered signs are the pictures made by theory_page_figures.py.
 Counts    Every glyph of every word of the transliteration, all loci, the first of alternative readings;
-          a run of strokes is one glyph. Printed for all kinds, the table for RUKOPIS.md.
+          a run of strokes is one glyph. Printed for all kinds, the table for MANUSCRIPT.md.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. --with quickjs python ../scripts/figures/alphabet_figure.py > alphabet_figure_run.txt

@@ -119,8 +119,8 @@ Further: **`saiin` at the end of the first ring** is in "What holds" (three word
 
 I found no mismatch between a document and a printout. I went through one by one:
 
-- `docs/FAKTA.md` line 316 (I85) against `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` and `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: 0.122; 0.074; 0.004; 0.041; 2.9; 9th of 26 (0.017); 0.019 (29.72 %); 0.683 against 0.757 (0.2 %); 3 against 1.17 (0.5 %); 0.6 / 12.9 / 100 %; 16.7; 20.6; 4th and 6th of 53; 37.3; 49.1. All fit.
-- `docs/FAKTA.md` line 317 (I86) against `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: 64; 182; 51.1 %; 49.4 to 54.4 %; 12.0 %; 10 of 14; 54 of 118; 5 of 14; 6 of 20; 8 words and 60 occurrences; 25.0 against 13.8 % (14.51 %); 20.0 against 14.5 % (26.16 %); 18 and 143; 9.1 against 12.8 %; 17.5 against 14.2 %. All fit.
+- `docs/FACTS.md` line 316 (I85) against `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` and `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: 0.122; 0.074; 0.004; 0.041; 2.9; 9th of 26 (0.017); 0.019 (29.72 %); 0.683 against 0.757 (0.2 %); 3 against 1.17 (0.5 %); 0.6 / 12.9 / 100 %; 16.7; 20.6; 4th and 6th of 53; 37.3; 49.1. All fit.
+- `docs/FACTS.md` line 317 (I86) against `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: 64; 182; 51.1 %; 49.4 to 54.4 %; 12.0 %; 10 of 14; 54 of 118; 5 of 14; 6 of 20; 8 words and 60 occurrences; 25.0 against 13.8 % (14.51 %); 20.0 against 14.5 % (26.16 %); 18 and 143; 9.1 against 12.8 %; 17.5 against 14.2 %. All fit.
 - `remotefox_analyza_kola_pokusy.md`, both write-ups (ending at lines 2554 and 2586), tables and bullets: they fit, including ranges (4.77 to 18.43 %; 1.2 to 2.8 %; 9.6 to 11.8 %; 50.1 to 54.8 %).
 - The working page, theory 22: "6 shufflings of a thousand; `dary` 129", "17 and 21 points, 37, 49": fits.
 

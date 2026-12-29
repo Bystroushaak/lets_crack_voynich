@@ -47,7 +47,7 @@ Homophones on the starting circle, or the smallest state (choice by the previous
 
 - Script: `scripts/archive/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), program list `data/wheel_programs_list_v1_nad_nulou.jsonl`.
 - Dumps: `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`.
-- FAKTA: I124 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I124 in the [measurement tables](../../FACTS.md).
 - Write-up: [homophonic sieve](../../archiv/EXPERIMENTY_do_2026-10-29.md#homofonni-sito-i124).
 
 State: **done** (16 Oct).

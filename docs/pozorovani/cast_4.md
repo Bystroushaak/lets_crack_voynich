@@ -1,7 +1,7 @@
 # Observations while reading — part 4 (f80r – f89r1)
 
 [Read by eye](SOUHRN.md), in sections of about 150 lines, from the first line to the last. No machine counting; "often / sometimes / once" means "what I saw while reading".
-Range: baths f80r–f84v ([hand 2](../../PISARI.md#hand-2-is-special), [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), quire M), f85r1–f86v3 (text/cosmology, hand 2, fRos hand 4, language B, quire N), f87r–f89r1 (herbal/pharmacy, hand 1, language A, quire O).
+Range: baths f80r–f84v ([hand 2](../../SCRIBES.md#hand-2-is-special), [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b), quire M), f85r1–f86v3 (text/cosmology, hand 2, fRos hand 4, language B, quire N), f87r–f89r1 (herbal/pharmacy, hand 1, language A, quire O).
 
 ## Reading diary
 

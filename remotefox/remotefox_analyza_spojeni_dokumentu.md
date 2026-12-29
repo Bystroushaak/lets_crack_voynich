@@ -265,7 +265,7 @@ Fell: a quadrant mark inside a word, the seam as a step along a ring or across t
 
 **Limits:** the checkers had the assignment before RemoteFox wanted hypotheses instead of judgements; the seam table is computed on the very hands on which it is tested.
 
-**Files:** `data/results/2026-10-10_kolo_cteni_sev/`, `scripts/archive/f57v_join_four_times_figure.py`, `data/results/2026-10-10_f57v_join_four_times_figure/f57v_join_four_times_figure_run.txt`, `scripts/archive/wheel_text_on_pages_figure.py`, `data/results/2026-10-10_wheel_text_on_pages_figure/wheel_text_on_pages_figure_run.txt`, `docs/FAKTA.md` `A14` and `A16`
+**Files:** `data/results/2026-10-10_kolo_cteni_sev/`, `scripts/archive/f57v_join_four_times_figure.py`, `data/results/2026-10-10_f57v_join_four_times_figure/f57v_join_four_times_figure_run.txt`, `scripts/archive/wheel_text_on_pages_figure.py`, `data/results/2026-10-10_wheel_text_on_pages_figure/wheel_text_on_pages_figure_run.txt`, `docs/FACTS.md` `A14` and `A16`
 
 #### Experiment 27: Seven regularities of the text sought on the wheel and four procedures for how to use the aid
 
@@ -342,7 +342,7 @@ Do not start with statistics, do not look for the whole word on the wheel, do no
 
 ### The method he wants
 
-Take a measured regularity of the text (codes from `docs/FAKTA.md`: seam C16 and D6, sign at the start of a line A21 and A23, line end A28, gallows D18), write it as a table "what after what" and look for it on the wheel with all ways of reading.
+Take a measured regularity of the text (codes from `docs/FACTS.md`: seam C16 and D6, sign at the start of a line A21 and A23, line end A28, gallows D18), write it as a table "what after what" and look for it on the wheel with all ways of reading.
 
 ### Suspicions on the table
 

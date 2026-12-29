@@ -258,7 +258,7 @@ def draw_gibberish_figure(out: Path) -> Path:
     right_ax.text(
         0.46,
         0.84,
-        "Gaskell & Bowern volunteers also fail Voynich B's cross-word seam (volunteer median 73 mbit\nvs. Voynich B 207 mbit; only 3 of 35 people reach B's level, FAKTA.md).",
+        "Gaskell & Bowern volunteers also fail Voynich B's cross-word seam (volunteer median 73 mbit\nvs. Voynich B 207 mbit; only 3 of 35 people reach B's level, FACTS.md).",
         fontsize=7.35,
         color=INK,
         va="center",

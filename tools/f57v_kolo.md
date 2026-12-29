@@ -22,7 +22,7 @@ Below the wheel one can type or choose a line of the manuscript. Each of its sig
 
 ## The aid from the experiment
 
-Collapsed below that is the aid that we built and measured according to the wheel theory (`docs/FAKTA.md` I39, [write-up](../remotefox_analyza_kola_pokusy.md#an-aid-with-step-2-the-start-of-a-word-by-setting)): a Latin sentence is typed and one sees syllable by syllable what the aid makes of it and in what setting. It is not a drawn wheel read literally; from the folio it takes only the order of the row of seventeen.
+Collapsed below that is the aid that we built and measured according to the wheel theory (`docs/FACTS.md` I39, [write-up](../remotefox_analyza_kola_pokusy.md#an-aid-with-step-2-the-start-of-a-word-by-setting)): a Latin sentence is typed and one sees syllable by syllable what the aid makes of it and in what setting. It is not a drawn wheel read literally; from the folio it takes only the order of the row of seventeen.
 
 ## What changed against the transcription
 

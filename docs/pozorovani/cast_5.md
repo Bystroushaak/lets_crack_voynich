@@ -10,7 +10,7 @@ Contents of the part: pharmacy f89r2–f89v1 (hand 1, A), herbal f90r1–f93v (h
 
 ### Section 1: f89r2 – f93r.10 (pharmacy A, then herbal A)
 
-**[Labels](../../VLASTNOSTI.md#labels-and-pictures).** On f89r2 almost every label starts with `o-`: `odory`, `opchosam`, `opcheor`, `otold`, `okol shol dy`, `opchoroiin`, `oporain`, `okshdchos`, `okain`, `ofakal`, `otalsy`, `otolarol` (f89r2.1–.34). The rest starts with `d-`, `s-`, `k-`, `y-`, `ch-`: `doly`, `saloiinsheol`, `korainy`, `sodar`, `cheys`, `cheody`, `yorain`, `ytarem`. On f89v2 and f89v1 the same: `okam`, `otory`, `opcheedey`, `opaloiiry`, `otaram`, `okoraldy`, `otoikhy`, `otchar`, `opol olaiin`, `opaldaiin`.
+**[Labels](../../PROPERTIES.md#labels-and-pictures).** On f89r2 almost every label starts with `o-`: `odory`, `opchosam`, `opcheor`, `otold`, `okol shol dy`, `opchoroiin`, `oporain`, `okshdchos`, `okain`, `ofakal`, `otalsy`, `otolarol` (f89r2.1–.34). The rest starts with `d-`, `s-`, `k-`, `y-`, `ch-`: `doly`, `saloiinsheol`, `korainy`, `sodar`, `cheys`, `cheody`, `yorain`, `ytarem`. On f89v2 and f89v1 the same: `okam`, `otory`, `opcheedey`, `opaloiiry`, `otaram`, `okoraldy`, `otoikhy`, `otchar`, `opol olaiin`, `opaldaiin`.
 
 ![Labels on f89r2, numbered](../../images/popisky/f89r2.jpg)
 
@@ -63,7 +63,7 @@ Further lines conspicuously often start with a short word of the type consonant 
 
 **f93v.** The first line: `possheody qoteeo qoshocphy opchody opor opchy otchdal` – five words with `p`. Further `qotody qotchol qocthody` (f93v.2), `qokchol qokchody chol chol` (f93v.4), `ckhol` under `ckhol` (f93v.5/.6), `okchey cthey` (.8) above `okchey cthol` (.9), `oky` three times (.2, .3). Here the rule about `-g` breaks: `dchog` (f93v.5) and `dsheog` (f93v.8) stand inside a line; `cthog` (f93v.2) at the end.
 
-**The transition to hand 3 / [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) (f94r) is visible in the text from the first line.**
+**The transition to hand 3 / [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) (f94r) is visible in the text from the first line.**
 - `chdy` as a separate word, many times: f94r.8, .9, f94v.3, .11, .12; f95r1.2 `ol chdy chdy qokaiin shdy qokaiin chdy kol chdy qoty oky dan` (four times in the line); f95r2.6 `chdy chdy qokar okar qokar`.
 - endings `-edy`: `tchedy`, `dsheedy`, `olkeedy`, `cheedy`, `chedy`, `okeedy` (f94r.1, .4, .5).
 - `ol-` before `k`: `olkeedy`, `olkaiin`, `olkeody`, `olkain` (f94r.4, .5, .7).
@@ -211,7 +211,7 @@ Odd endings: a lone `g` (.6), `lchedr` (.7), `olpchesd` (.8), `qopchsd` (.18), `
 
 ## What changes and when
 
-- **Hand 1/A → [hand 3/B](../../PISARI.md#who-wrote-what) (f93v → f94r)**: the change is visible from the first line (`chdy`, `-edy`, `olk-`, `-air`; `chol/sheol/cheor` disappear). **B → A (f95v1 → f96r)**: just as sharp, in the opposite direction. **A pharmacy → B recipes (f102v1 → f103r)**: the sharpest (`shedy`, `qokeey`, `qokain`, words on `l-`, no labels).
+- **Hand 1/A → [hand 3/B](../../SCRIBES.md#who-wrote-what) (f93v → f94r)**: the change is visible from the first line (`chdy`, `-edy`, `olk-`, `-air`; `chol/sheol/cheor` disappear). **B → A (f95v1 → f96r)**: just as sharp, in the opposite direction. **A pharmacy → B recipes (f102v1 → f103r)**: the sharpest (`shedy`, `qokeey`, `qokain`, words on `l-`, no labels).
 - **A change of section without a change of hand (pharmacy → herbal, f89v1 → f90r1)**: the vocabulary is similar, but `daiin` and labels disappear, lines shorten, bare `-d` increases.
 - **A change without a change of header**: f103r → f104r → f105v is one hand, one language, one section, and yet `shedy/qokeey/qokain` (f103r.27, .36) give way to `chedy/qot-/cheo-` (f104v.7, .15) and then to `-air/otaiin/ar/al` (f105v.12, .30). f104r moreover carries A forms (`yteeody`, `cheody`, `chodaiin`, f104r.2, .13, .15).
 - **Labels**: on f89 and f99 mostly `o-`; on f100r `s-`/`ch-` (f100r.1–.11); on f100v `-chdy` and `-sy` (f100v.4–.9); on f101v `or/ar` (f101v.6–.12).

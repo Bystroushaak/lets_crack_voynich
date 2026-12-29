@@ -47,7 +47,7 @@ The 36 measures, however, measure the **shape of the text** (the language under 
 
 - Scripts: `scripts/archive/lamac_sito.py` (`--plant`, `--homophones`, `--choose`), `scripts/archive/analysis/sito_check.py`, `scripts/canon_alphabet.py`, `scripts/archive/wheel_programs.py`, `scripts/archive/analysis/sito_lavice_check.py`.
 - Printouts: `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `data/results/2026-10-16_sito/2026-10-16_sito_lavice_check/sito_lavice_check_run.txt`.
-- FAKTA: I122, I127 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I122, I127 in the [measurement tables](../../FACTS.md).
 - Write-ups: [sieve of programs](../../archiv/EXPERIMENTY_do_2026-10-29.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), [check on an unseen text](../../archiv/EXPERIMENTY_do_2026-10-29.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127), [audit of the cracker checks](../../studie/e_audit_testu_lamacu.md).
 
 Status: **done** for Old French (15 and 16 Oct; v2 only cut 2/3); **stopped** (19 Oct): the sieve reads by the conversion from before the canon, the deciphering is done by [brute force](hruba_sila.md).

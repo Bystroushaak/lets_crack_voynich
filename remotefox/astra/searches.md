@@ -1,9 +1,9 @@
 # Which wheel machines have been tried?
 
 Start with the [compact TOML map](machines.toml). Look up one operation,
-then follow its I-number in the [fact registry](../../docs/FAKTA.md)
+then follow its I-number in the [fact registry](../../docs/FACTS.md)
 or search the [results catalogue](../../data/results/README.md).
-The [older catalogue of 74 proposals](../../docs/hypotezy_agenti/mechanismus.md)
+The [older catalogue of 74 proposals](../../docs/archiv/hypotezy_agenti/mechanismus.md)
 and [pool family definitions](../../docs/distributed/rodiny/rodiny.toml)
 cover more designs. A proposal, a collected job and a successful blind
 test answer different questions.

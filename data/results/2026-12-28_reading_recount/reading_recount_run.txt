@@ -1,0 +1,413 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+The numbers of STRANGE.md, SCRIBES.md and PROPERTIES.md that depend on the reading of signs, counted again in
+today's wheel alphabet (RemoteFox, 28 Dec 2026: "tohle cely doprdele a cisla prepocitat pls"; the recount of
+23 Oct read ch = e e and sh as a bench, which no longer holds since 1 / 7 / 9 Nov).
+
+Question  what the measures of the recount of 23 Oct (scripts/archive/analysis/canon_recount.py) give in today's
+          canon: ch and sh signs of the wheel, a gallows in a bench (ckh, cth, cph, cfh) one sign off the wheel,
+          k and t two letters, family a one sign, g = m, bare h = e, b = in, u = an, j = d.
+Measure   the measure functions of canon_recount.py, imported, not rewritten (book_measures, hand_measures,
+          order_measures; through them forward / facts / machines_grille / seam_rule / ending_typology /
+          seam_languages / order_beyond_seam / repeats), and drawing_restart.placed. One function taken over:
+          canon_recount calls seam_table_canon.split, which moved verbatim to box.language.seam_table.split
+          (fc75a42d); it is pointed there. The measures name glyphs as on 23 Oct (gallows k t p f, -n an a-family
+          unit with n or a bare n, -am the unit am, word start y / s / d): in today's reading a bench (cth ...),
+          ch and sh are signs of their own, so a word on sh does not start with s and a bench is not a k or t.
+Text      only box.sources (the door of the data), ZL and IT (Takahashi) separately: the range ZL / IT is the
+          spread of the transcription, no longer of fixed readings of the bench. RemoteFox's own page readings
+          are not taken: the layers of the corpus (letters, careful) are learned on the text and box.sources
+          refuses them on his pages, and the control must be the text of 23 Oct, which was ZL. Every word read
+          in its first (canonical) reading: under today's canon each unit has one. The same selection as 23 Oct:
+          paragraph text by language or hand with the layers of metrics.LAYERS, the first 3358 words of the
+          clean herbal A / B, hands 1 to 3 respaced (order_beyond_seam.respace) over their paragraph lines of at
+          least two words without an unreadable word, the lines cut into the pieces between drawings by
+          word.part.
+Control   the same code under the profile BENCH_BEFORE_7NOV on ZL (its first reading is the column "canon tee s"
+          of 23 Oct: the bench in order tee, sh as the bench with s, ch = e e) against the stored output
+          results/2026-10-23_canon_recount/canon_recount_run.txt, every number of that column, printed side by
+          side with the deviation; a number that does not agree to its printed precision is marked !!. In section
+          7 the control column is the text of the old reader itself (drawing_restart.read_lines, which parses the
+          raw transcription its own way; used for this column only), the column "sources ZL 7nov" beside it the
+          box.sources text under the same reading: the gap between them is the text, not the reading.
+Null      each measure's own, as on 23 Oct. Comparisons with languages and machines are not counted here.
+
+
+== 1. The book, as written: languages A and B
+
+  written B
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 23084            23084            23084            22797
+    types in the first 20000                               3905             3905             4180             4244
+    once among types (9000 words)                        0.6719           0.6719           0.6805           0.6793
+    word entropy (bits)                                   9.522            9.522            9.654            9.724
+    bits per glyph                                        2.057            2.057            2.235            2.239
+    positional rigidity                                  0.8111           0.8111           0.7886            0.789
+    word length                                           4.524            4.524            3.928            3.989
+    word length spread                                    2.015            2.015            1.662            1.614
+    glyph rule x (length+1) / word entropy                1.193            1.193            1.141            1.149
+    Zipf top-20 length ratio                             0.7736           0.7736           0.8146           0.8398
+    ending agreement (last glyph)                         1.046            1.046            1.046            1.034
+    seam (bits)                                          0.2488           0.2488           0.2602           0.2418
+    coupling inside line (mbit)                           251.8            251.8            263.2            244.4
+    coupling across line (mbit)                           1.886            1.886          -0.8403            9.327
+    last glyph / word as predictor                        1.597            1.597            1.628            1.648
+    word-bigram gain (bits)                            0.002582         0.002582         0.002111         0.001078
+    frequent words in bursts                                1.4              1.4            1.417            1.463
+    four commonest cores                                 0.4899           0.4899           0.4679           0.4594
+    four commonest cores are                            - k t e          - k t e         - k t ch         - k t ch
+    two gallows in a word                               0.01092          0.01092         0.009617         0.009343
+    trigram words: once among types                      0.7335           0.7335           0.7097           0.7039
+    q o k after -y                                       0.6768           0.6768           0.6772           0.6785
+    o k after -n                                          0.661            0.661           0.6699           0.6775
+    bare k after -o                                      0.5802           0.5802           0.5405           0.3934
+    q o t after -y                                       0.4093           0.4093           0.4149           0.4157
+    o t after -n                                           0.81             0.81           0.8263           0.8314
+    bare t after -o                                      0.5714           0.5714           0.4783           0.3636
+    q o kt after -y                                      0.5854           0.5854           0.5886           0.5898
+    o kt after -n                                        0.7291           0.7291           0.7412           0.7468
+    bare kt after -o                                      0.578            0.578           0.5258           0.3855
+
+  written A
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 11231            11231            11231            11081
+    types in the first 20000                               2894             2894             3169             3213
+    once among types (9000 words)                        0.6867           0.6867           0.6938           0.7004
+    word entropy (bits)                                   9.516            9.516            9.723            9.775
+    bits per glyph                                        2.271            2.271            2.574            2.571
+    positional rigidity                                  0.7774           0.7774            0.747           0.7481
+    word length                                           4.329            4.329             3.56            3.624
+    word length spread                                    1.905            1.905            1.525            1.501
+    glyph rule x (length+1) / word entropy                1.272            1.272            1.207            1.216
+    Zipf top-20 length ratio                              0.693            0.693           0.6039           0.6346
+    ending agreement (last glyph)                         1.175            1.175            1.176            1.174
+    seam (bits)                                          0.1264           0.1264           0.1489           0.1228
+    coupling inside line (mbit)                           127.5            127.5            150.6            124.5
+    coupling across line (mbit)                           3.408            3.408            1.552            2.872
+    last glyph / word as predictor                        1.385            1.385            1.434            1.403
+    word-bigram gain (bits)                            0.002351         0.002351         0.002119                0
+    frequent words in bursts                              1.363            1.363            1.421            1.332
+    four commonest cores                                 0.4273           0.4273           0.3722            0.364
+    four commonest cores are                           - ee k t         - ee k t         - ch k t         - ch k t
+    two gallows in a word                               0.01086          0.01086         0.007924         0.009566
+    trigram words: once among types                      0.7193           0.7193           0.7056            0.719
+    q o k after -y                                        0.346            0.346           0.3531           0.3599
+    o k after -n                                         0.4427           0.4427           0.5578           0.5473
+    bare k after -o                                      0.7478           0.7478           0.7476           0.6543
+    q o t after -y                                        0.233            0.233           0.2958           0.3016
+    o t after -n                                           0.31             0.31           0.5932            0.584
+    bare t after -o                                      0.7297           0.7297           0.6415           0.5526
+    q o kt after -y                                      0.2974           0.2974           0.3313           0.3377
+    o kt after -n                                        0.3705           0.3705           0.5736           0.5641
+    bare kt after -o                                     0.7407           0.7407           0.7115           0.6218
+
+== 2. Hands as written (hands 4 and 5 have little paragraph text)
+
+  written hand 1
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 10481            10481            10481            10349
+    bits per glyph (windows of 500)                       2.127            2.127            2.365            2.363
+    endings for 90 % (windows of 500)                      32.6             32.6            44.85             44.3
+    cut endings for 90 % (windows of 500)                  9.55             9.55            10.05              9.9
+    q at word start                                      0.9922           0.9922           0.9922           0.9922
+    n at word end                                        0.9901           0.9901           0.9901           0.9878
+    words with two gallows                              0.01116          0.01116         0.008015         0.009759
+    qo- after -y                                          0.138            0.138            0.138           0.1391
+    seam: accuracy gained (points)                      -0.7108          -0.7108          -0.6664          -0.5636
+    seam (bits)                                          0.1243           0.1243            0.148           0.1193
+    line start with y/s/d                                0.4265           0.4265           0.3596            0.354
+    inner word with y/s/d                                0.3201           0.3201           0.2175           0.2209
+    -am at line end                                     0.06272          0.06272          0.06272          0.06063
+    -am inside line                                    0.008495         0.008495         0.008495         0.008511
+    once among types (9000 words)                        0.6768           0.6768           0.6868           0.6916
+    types in the first 10000                               2598             2598             2852             2906
+    word-bigram gain (bits)                            0.002268         0.002268         0.002536                0
+    frequent words in bursts                               1.35             1.35             1.41            1.365
+    seam depth: second / first glyph                     0.1345           0.1345           0.1569           0.1889
+    seam left without the 50 commonest words             0.8001           0.8001           0.8038           0.8692
+
+  written hand 2
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 10806            10806            10806            10704
+    bits per glyph (windows of 500)                       1.939            1.939            2.065            2.072
+    endings for 90 % (windows of 500)                     29.29            29.29            34.24            32.86
+    cut endings for 90 % (windows of 500)                 11.67            11.67            12.38            12.33
+    q at word start                                      0.9929           0.9929           0.9929            0.993
+    n at word end                                        0.9901           0.9901           0.9901           0.9914
+    words with two gallows                             0.008606         0.008606         0.007496         0.007194
+    qo- after -y                                         0.3235           0.3235           0.3235           0.3256
+    seam: accuracy gained (points)                        5.763            5.763            5.742            5.846
+    seam (bits)                                          0.2523           0.2523           0.2683           0.2493
+    line start with y/s/d                                0.4336           0.4336           0.4037            0.399
+    inner word with y/s/d                                0.2468           0.2468           0.1294           0.1272
+    -am at line end                                      0.1146           0.1146           0.1146           0.1164
+    -am inside line                                    0.004782         0.004782         0.004782          0.00472
+    once among types (9000 words)                        0.6654           0.6654           0.6706           0.6673
+    types in the first 10000                               2113             2113             2240             2302
+    word-bigram gain (bits)                           0.0008796        0.0008796         0.001031        0.0003898
+    frequent words in bursts                              1.517            1.517            1.549            1.556
+    seam depth: second / first glyph                   0.002751         0.002751         0.004729         0.008895
+    seam left without the 50 commonest words             0.6555           0.6555           0.6466           0.6683
+
+  written hand 3
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 11703            11703            11703            11551
+    bits per glyph (windows of 500)                       2.086            2.086            2.243            2.244
+    endings for 90 % (windows of 500)                     40.35            40.35            48.09            46.52
+    cut endings for 90 % (windows of 500)                 11.74            11.74             12.7            12.43
+    q at word start                                      0.9948           0.9948           0.9948           0.9949
+    n at word end                                        0.9869           0.9869           0.9869           0.9926
+    words with two gallows                              0.01213          0.01213          0.01094          0.01065
+    qo- after -y                                         0.3064           0.3064           0.3064           0.3072
+    seam: accuracy gained (points)                        4.507            4.507            4.469            4.052
+    seam (bits)                                          0.2514           0.2514           0.2586           0.2395
+    line start with y/s/d                                0.4763           0.4763           0.4374           0.4361
+    inner word with y/s/d                                0.1473           0.1473          0.06237          0.06284
+    -am at line end                                      0.1954           0.1954           0.1954           0.1981
+    -am inside line                                    0.006108         0.006108         0.006108         0.006535
+    once among types (9000 words)                        0.6708           0.6708            0.683           0.6808
+    types in the first 10000                               2737             2737             2924             2982
+    word-bigram gain (bits)                            0.002182         0.002182         0.002345        0.0008626
+    frequent words in bursts                              1.408            1.408            1.419             1.28
+    seam depth: second / first glyph                   -0.01819         -0.01819          -0.0198         -0.04089
+    seam left without the 50 commonest words             0.6292           0.6292           0.6694           0.7036
+
+  written hand 4
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                   540              540              540              489
+    bits per glyph (windows of 500)                       2.328            2.328            2.595                 
+    endings for 90 % (windows of 500)                        55               55               62                 
+    cut endings for 90 % (windows of 500)                    11               11               11                 
+    q at word start                                           1                1                1                 
+    n at word end                                             1                1                1                 
+    words with two gallows                             0.009259         0.009259         0.007407                 
+    qo- after -y                                         0.1173           0.1173           0.1173                 
+    seam: accuracy gained (points)                            0                0           -2.273                 
+    seam (bits)                                          0.1572           0.1572           0.1641                 
+    line start with y/s/d                                0.5059           0.5059           0.4588                 
+    inner word with y/s/d                                 0.342            0.342           0.2058                 
+    -am at line end                                      0.1765           0.1765           0.1765                 
+    -am inside line                                     0.01449          0.01449          0.01449                 
+    once among types (9000 words)                        0.8048           0.8048            0.822                 
+    types in the first 10000                                374              374              382                 
+    word-bigram gain (bits)                                   0                0                0                 
+    frequent words in bursts                              2.465            2.465            2.653                 
+    seam depth: second / first glyph                    -0.4335          -0.4335          -0.4922                 
+    seam left without the 50 commonest words                nan              nan              nan                 
+
+  written hand 5
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                   873              873              873              874
+    bits per glyph (windows of 500)                        2.08             2.08            2.272            2.285
+    endings for 90 % (windows of 500)                        33               33               40               38
+    cut endings for 90 % (windows of 500)                    11               11               12               12
+    q at word start                                           1                1                1                1
+    n at word end                                             1                1                1                1
+    words with two gallows                               0.0252           0.0252          0.01833          0.01831
+    qo- after -y                                         0.1601           0.1601           0.1601           0.1538
+    seam: accuracy gained (points)                        2.828            2.828           -2.057          -0.7692
+    seam (bits)                                          0.1523           0.1523           0.1476           0.1475
+    line start with y/s/d                                0.4894           0.4894           0.3936            0.383
+    inner word with y/s/d                                0.3168           0.3168           0.1985           0.1983
+    -am at line end                                      0.1809           0.1809           0.1809           0.1809
+    -am inside line                                    0.008759         0.008759         0.008759         0.008746
+    once among types (9000 words)                        0.7588           0.7588           0.7753           0.7627
+    types in the first 10000                                514              514              534              531
+    word-bigram gain (bits)                                   0                0                0                0
+    frequent words in bursts                              1.862            1.862            2.065            1.637
+    seam depth: second / first glyph                    -0.6262          -0.6262          -0.7897          -0.8606
+    seam left without the 50 commonest words             0.8396           0.8396            1.141           0.5085
+
+== 3. Cut carefully (the split words)
+
+  careful B
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    words                                                 27485            27485            27485            27261
+    types in the first 20000                               2026             2026             2217             2266
+    once among types (9000 words)                           0.6              0.6           0.6128           0.6185
+    word entropy (bits)                                   8.065            8.065            8.176            8.217
+    bits per glyph                                        1.981            1.981            2.138            2.141
+    positional rigidity                                  0.8091           0.8091           0.8091           0.8076
+    word length                                            3.73             3.73            3.237            3.271
+    word length spread                                    2.048            2.048            1.693            1.682
+    glyph rule x (length+1) / word entropy                1.162            1.162            1.108            1.113
+    Zipf top-20 length ratio                             0.8445           0.8445           0.8804           0.8713
+    ending agreement (last glyph)                         1.012            1.012            1.012            1.004
+    seam (bits)                                          0.3659           0.3659           0.3836           0.3766
+    coupling inside line (mbit)                           368.5            368.5            386.3            379.6
+    coupling across line (mbit)                           1.953            1.953            3.826            17.55
+    last glyph / word as predictor                        1.185            1.185            1.236            1.255
+    word-bigram gain (bits)                             0.02042          0.02042          0.01819          0.01663
+    frequent words in bursts                              1.272            1.272            1.276            1.377
+    four commonest cores                                 0.6627           0.6627           0.6366           0.6348
+    four commonest cores are                            - k t e          - k t e         - k ch t         - k ch t
+    two gallows in a word                              0.006403         0.006403         0.005639         0.005686
+    trigram words: once among types                      0.6703           0.6703           0.6346           0.6521
+    q o k after -y                                       0.6677           0.6677           0.6684           0.6691
+    o k after -n                                         0.6533           0.6533           0.6627           0.6731
+    bare k after -o                                      0.7424           0.7424           0.7213           0.6696
+    q o t after -y                                       0.4024           0.4024            0.408           0.4108
+    o t after -n                                         0.8145           0.8145            0.831           0.8322
+    bare t after -o                                      0.7895           0.7895           0.6923           0.6316
+    q o kt after -y                                      0.5772           0.5772           0.5805           0.5821
+    o kt after -n                                         0.727            0.727           0.7393            0.745
+    bare kt after -o                                     0.7566           0.7566           0.7143           0.6601
+
+  careful hand 1
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    seam (bits)                                          0.1844           0.1844           0.2083           0.1915
+
+  careful hand 2
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    seam (bits)                                          0.3515           0.3515           0.3751           0.3667
+
+  careful hand 3
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    seam (bits)                                          0.3825           0.3825           0.3958           0.3917
+
+== 4. Herbal A against herbal B, clean text, the first 3358 words
+
+  clean herbal A
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    seam (bits)                                          0.1115           0.1115           0.1475           0.1237
+    word length                                           4.174            4.174            3.343            3.426
+
+  clean herbal B
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    seam (bits)                                          0.1997           0.1997           0.2148           0.1901
+    word length                                           4.236            4.236            3.646            3.689
+
+== 5. Order above the seam and repeated runs, hands 1 to 3, spaces made regular
+
+  hand 1
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                  0.0149           0.0149          0.01593          0.01147
+    gain, seam kept (bits)                             0.004117         0.004117         0.006522         0.002347
+    gain above the seam (bits)                          0.01078          0.01078         0.009404         0.009118
+    runs of 3 per 1000, written                           21.48            21.48            18.79            17.34
+    runs of 3 per 1000, seam kept                         15.36            15.36             14.4            12.71
+    runs of 4 per 1000, written                          0.7955           0.7955                0                0
+    runs of 4 per 1000, seam kept                        0.5304           0.5304           0.1326           0.1329
+    runs of 5 per 1000, written                               0                0                0                0
+    runs of 5 per 1000, seam kept                             0                0                0                0
+    runs of 6 per 1000, written                               0                0                0                0
+    runs of 6 per 1000, seam kept                             0                0                0                0
+
+  hand 1, first and last word of the line dropped
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                 0.01972          0.01972          0.02057         0.004624
+    gain, seam kept (bits)                             0.007144         0.007144         0.008882        -0.002805
+    gain above the seam (bits)                          0.01258          0.01258          0.01168         0.007429
+    runs of 3 per 1000, written                           26.48            26.48            23.68            19.83
+    runs of 3 per 1000, seam kept                         17.58            17.58            18.82            14.02
+    runs of 4 per 1000, written                           1.121            1.121                0                0
+    runs of 4 per 1000, seam kept                        0.3736           0.3736           0.3736           0.1876
+    runs of 5 per 1000, written                               0                0                0                0
+    runs of 5 per 1000, seam kept                             0                0                0                0
+    runs of 6 per 1000, written                               0                0                0                0
+    runs of 6 per 1000, seam kept                             0                0                0                0
+
+  hand 2
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                 0.04152          0.04152          0.04087          0.03505
+    gain, seam kept (bits)                              0.02641          0.02641          0.02223          0.01952
+    gain above the seam (bits)                          0.01511          0.01511          0.01864          0.01554
+    runs of 3 per 1000, written                           67.61            67.61            66.03            61.74
+    runs of 3 per 1000, seam kept                          46.9             46.9            47.66            38.93
+    runs of 4 per 1000, written                           4.349            4.349            4.349            5.154
+    runs of 4 per 1000, seam kept                         2.438            2.438            1.796            1.487
+    runs of 5 per 1000, written                           1.186            1.186            1.186            1.189
+    runs of 5 per 1000, seam kept                             0                0                0                0
+    runs of 6 per 1000, written                           1.186            1.186            1.186            1.189
+    runs of 6 per 1000, seam kept                             0                0                0                0
+
+  hand 2, first and last word of the line dropped
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                 0.04798          0.04798          0.04697          0.04048
+    gain, seam kept (bits)                              0.02806          0.02806          0.02851          0.02315
+    gain above the seam (bits)                          0.01992          0.01992          0.01846          0.01733
+    runs of 3 per 1000, written                           77.14            77.14            74.38            75.37
+    runs of 3 per 1000, seam kept                         54.67            54.67            51.79            49.53
+    runs of 4 per 1000, written                           5.768            5.768            5.768            5.789
+    runs of 4 per 1000, seam kept                         2.804            2.804            1.762            2.352
+    runs of 5 per 1000, written                               0                0                0                0
+    runs of 5 per 1000, seam kept                        0.2403           0.2403                0                0
+    runs of 6 per 1000, written                               0                0                0                0
+    runs of 6 per 1000, seam kept                        0.2403           0.2403                0                0
+
+  hand 3
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                 0.01683          0.01683          0.01528          0.01591
+    gain, seam kept (bits)                             0.006609         0.006609         0.006281         0.005606
+    gain above the seam (bits)                          0.01023          0.01023         0.008996           0.0103
+    runs of 3 per 1000, written                           13.55            13.55            12.96            12.21
+    runs of 3 per 1000, seam kept                         6.513            6.513             6.71              6.3
+    runs of 4 per 1000, written                               0                0                0                0
+    runs of 4 per 1000, seam kept                             0                0                0                0
+    runs of 5 per 1000, written                               0                0                0                0
+    runs of 5 per 1000, seam kept                             0                0                0                0
+    runs of 6 per 1000, written                               0                0                0                0
+    runs of 6 per 1000, seam kept                             0                0                0                0
+
+  hand 3, first and last word of the line dropped
+                                                         23 Oct  control ZL 7nov         today ZL         today IT
+    gain written (bits)                                 0.01723          0.01723          0.01578          0.01737
+    gain, seam kept (bits)                              0.00635          0.00635         0.007616         0.005897
+    gain above the seam (bits)                          0.01088          0.01088         0.008165          0.01147
+    runs of 3 per 1000, written                           17.92            17.92            17.26             17.3
+    runs of 3 per 1000, seam kept                         9.434            9.434            9.123             10.8
+    runs of 4 per 1000, written                               0                0                0                0
+    runs of 4 per 1000, seam kept                        0.1466           0.1466                0                0
+    runs of 5 per 1000, written                               0                0                0                0
+    runs of 5 per 1000, seam kept                             0                0                0                0
+    runs of 6 per 1000, written                               0                0                0                0
+    runs of 6 per 1000, seam kept                             0                0                0                0
+
+== 7. Words beginning with d, y or s by place in the line, behind a drawing too
+
+  all hands
+                                                         23 Oct  control ZL 7nov  sources ZL 7nov         today ZL         today IT
+    words first of a line                                                   3250             3244             3244             3235
+    words first behind a drawing                                             750              752              752              775
+    words inside broken lines                                               2697             2705             2705             2941
+    words inside                                                           25127            25138            25138            24569
+    first of a line                                       0.536            0.536           0.5355           0.4784           0.4757
+    first behind a drawing                                0.504            0.504           0.5027           0.4162           0.4026
+    inside broken lines                                  0.2684           0.2684           0.2647           0.1564           0.1704
+    inside                                               0.2237           0.2237           0.2228             0.12           0.1196
+
+  hand 1
+                                                         23 Oct  control ZL 7nov  sources ZL 7nov         today ZL         today IT
+    words first of a line                                                   1228             1228             1228             1223
+    words first behind a drawing                                             520              522              522              555
+    words inside broken lines                                               1745             1752             1752             2049
+    words inside                                                            6727             6737             6737             6492
+    first of a line                                      0.4967           0.4967           0.4943           0.4186            0.417
+    first behind a drawing                               0.5192           0.5192           0.5172           0.4272           0.4054
+    inside broken lines                                  0.2894           0.2894           0.2842           0.1701           0.1879
+    inside                                               0.3006           0.3006           0.2985            0.193           0.1956
+
+  hand 2
+                                                         23 Oct  control ZL 7nov  sources ZL 7nov         today ZL         today IT
+    words first of a line                                                    993              987              987              985
+    words first behind a drawing                                             167              167              167              157
+    words inside broken lines                                                663              664              664              597
+    words inside                                                            7817             7819             7819             7718
+    first of a line                                      0.4945           0.4945           0.4954            0.461           0.4558
+    first behind a drawing                               0.4611           0.4611           0.4611           0.3713           0.3758
+    inside broken lines                                  0.2247           0.2247           0.2244           0.1235           0.1223
+    inside                                               0.2429           0.2429           0.2426           0.1223           0.1198
+
+  hand 3
+                                                         23 Oct  control ZL 7nov  sources ZL 7nov         today ZL         today IT
+    words first of a line                                                    886              886              886              884
+    words first behind a drawing                                              23               23               23               23
+    words inside broken lines                                                 94               94               94              101
+    words inside                                                            9332             9330             9330             9135
+    first of a line                                      0.6185           0.6185           0.6185           0.5666           0.5656
+    first behind a drawing                               0.4783           0.4783           0.4783           0.3913           0.3478
+    inside broken lines                                  0.2021           0.2021           0.2021          0.08511          0.07921
+    inside                                                0.147            0.147           0.1465          0.06141          0.06141
+
+== Control: 295 numbers of the column control ZL 7nov, 0 outside the printed precision of 23 Oct

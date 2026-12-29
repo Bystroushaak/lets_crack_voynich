@@ -26,7 +26,7 @@ The text has three blocks: f84r.13–26 under the upper pool, f84r.27–35 under
 - The page is a "page in `-edy`": `shedy` about 18×, `qokedy` and `qokeedy` on most lines, `qotedy` 8×, `otedy` 6×, `okedy` 6×, plus `tedy`, `dytedy`, `shedytedy`, `teedy`.
 - Three labels of the page return in the text: `otedy` (figure 8), `okedy` (figure 4), `dshedy` (figure 12). Plus `or` from label 2 (`or shekar`), which stands in the text 11×.
 - `otedy` stands right in the first two lines under the upper pool (f84r.13, f84r.14), then f84r.25 (2×), f84r.37, f84r.38. `okedy` stands in f84r.18, f84r.25, f84r.36 and three times in the last two lines (f84r.45, f84r.46), that is farthest from the drawing where it is a label.
-- `dshedy` in the text is always the first word of a line: f84r.39, and on my other pages f80r.30, f82r.7, f82r.17, f82v.24. According to `VLASTNOSTI.md` [the first word of a line gets an extra letter](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) (`d`, `y`, `s`, `o`). `dshedy` is thus most likely `shedy` in the line-initial position. Label 12 would then be the most common word of the page, not the name of one woman.
+- `dshedy` in the text is always the first word of a line: f84r.39, and on my other pages f80r.30, f82r.7, f82r.17, f82v.24. According to `PROPERTIES.md` [the first word of a line gets an extra letter](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) (`d`, `y`, `s`, `o`). `dshedy` is thus most likely `shedy` in the line-initial position. Label 12 would then be the most common word of the page, not the name of one woman.
 - `dar` is here 12× in 387 words. On f80r 3×, on f82v 2×, on f82r 1×.
 
 ### Marked words
@@ -199,7 +199,7 @@ The same words around different marked words I found only these:
 - `lol chey` at the start of a line: f80r.24, f80r.50. `lol` stands on f80r four times and always first in the line.
 - Before `shedy` there stands almost always a word in `-n`, `-r`, `-l`: `otain shedy` (f80r.20, f80r.39, f82r.18), `okain shedy` (f80r.45, f84r.28), `dar shedy` (f84r.15), `tar shedy` (f84r.24), `arar shedy` (f84r.31), `ol shedy` (f84r.22, f84r.34, f80r.41).
 
-All frames are composed of the most common words and fit the known [seam](../../VLASTNOSTI.md#seam-between-words) (after `-y` comes `qo-`, after `-n` and `-r` come `ch-`, `sh-`). A frame of the type "X stands in Y" with a variable X I did not find at all.
+All frames are composed of the most common words and fit the known [seam](../../PROPERTIES.md#seam-between-words) (after `-y` comes `qo-`, after `-n` and `-r` come `ch-`, `sh-`). A frame of the type "X stands in Y" with a variable X I did not find at all.
 
 ## Hypotheses about the meaning of words
 

@@ -150,4 +150,4 @@ Every decryption claim in the project must pass a **planted-text check gate** fi
 - **[Canon of the alphabet](remotefox_abeceda.md)** — How manuscript glyphs map onto the wheel's sign inventory (benches `ch/sh`, gallows in a bench `cth/ckh`, the `a`-family, `r/s`, and numbered signs).
 - **[Peeling the envelope](loupani_obalky.md)** — Concrete word-by-word wheel diagrams (`12|34` and four-disc `1|2|3|4` thread decompositions) and open hypotheses on the outermost copying layer.
 - **[Turn of the disc, edit of the stem, and the `-eody` / `-edy` switch](remotefox_otoceni_a_uprava.md)** — Detailed geography of the inserted-`o` switch (`f57r.1–5`, `f88v.15–20`, `f66r`) and the carrier-plus-edit information budget.
-- **[RemoteFox's theory](remotefox_teorie.md)** & **[Facts register](docs/FAKTA.md)** — Every registered measurement (`I1`–`I480`) with its check gate, null model, and reproducible script.
+- **[RemoteFox's theory](remotefox_teorie.md)** & **[Facts register](docs/FACTS.md)** — Every registered measurement (`I1`–`I480`) with its check gate, null model, and reproducible script.

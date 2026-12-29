@@ -1,0 +1,9 @@
+== core repeat of adjacent core words (obs / in-line shuffle), by shared prefix type
+  B zl               same P x0.99 (5040) | diff P x1.13 (7195)
+  B it               same P x1.02 (5080) | diff P x1.16 (7299)
+  TWO_DISCS NP=3 s1 same P x0.89 (7853) | diff P x3.14 (4382)
+  TWO_DISCS NP=3 s2 same P x1.23 (10362) | diff P x4.79 (1873)
+  TWO_DISCS NP=5 s1 same P x1.35 (7542) | diff P x3.63 (4693)
+  TWO_DISCS NP=5 s2 same P x1.16 (7858) | diff P x3.60 (4377)
+  TWO_DISCS NP=6 s1 same P x0.99 (9536) | diff P x4.24 (2699)
+  TWO_DISCS NP=6 s2 same P x1.05 (9449) | diff P x4.41 (2786)

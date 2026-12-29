@@ -16,7 +16,7 @@ piece, the count of e and the back piece of the word (scripts/slot_rings.py), ha
 3. spectrum: every common value as a series of 0 and 1, the mean periodogram over the values and over pieces of
    sheets, against the same series shuffled; the score of P is the power at 1/P and its harmonics;
 4. the circle: the eight commonest values put in the circular order in which neighbours in the text go most
-   often one or two places on (all 5040 orders, as test T6 of docs/hypotezy_agenti/mechanismus.md), found on
+   often one or two places on (all 5040 orders, as test T6 of docs/archiv/hypotezy_agenti/mechanismus.md), found on
    every other sheet and measured on the rest.
 Controls: the series shuffled inside the sheet; a wheel planted into the hands themselves and into texts written
 with the cipher "syllables, two discs" of scripts/cipher_family.py, moved on by one place after every word, line,

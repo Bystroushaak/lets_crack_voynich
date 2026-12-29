@@ -65,7 +65,7 @@ RemoteFox 29 Oct on synced blocks and data in markdown: "ideal would be somethin
 - Renderer = a module with `depends(args) -> [paths]` and `render(args, data) -> html`; next to the README of a result there may be a `view.py` (its own view).
 - Cache: page key = sha of the markdown + sha of the dependencies + sha of the renderer code; with the source unchanged nothing is computed.
 - Fail loud: unknown directive, missing anchor, nonexistent code = build error.
-- `FAKTA.md` and `TODO.md` = introduction + directive; only the TOML is written by hand. Agents: the state is written once at the canonical place, elsewhere `include`.
+- `FACTS.md` and `TODO.md` = introduction + directive; only the TOML is written by hand. Agents: the state is written once at the canonical place, elsewhere `include`.
 - `build_site.py` (2,756 lines in one file) → a package (cache, documents, directives and renderers, links, galleries and scans, previews, CLI) with a README and tests by parts. After phase 1a (which changes the link rule in `build_site.py`).
 
 ## Data (manifest [data_souhrn.md](data_souhrn.md))

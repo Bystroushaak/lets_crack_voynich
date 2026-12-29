@@ -111,6 +111,16 @@ def test_todo_and_theories(registers: Path) -> None:
     assert "<td><code>wheel</code></td>" in page
 
 
+def test_theories_as_a_list(registers: Path) -> None:
+    write_page(registers, '```{teorie}\nview = "seznam"\nstav = "bezi"\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert "<strong><code>wheel</code></strong> (RemoteFox and the agents) The wheel ciphers." in page
+    assert "<em>Verdict:</em> open" in page
+
+
 def test_section_with_other_columns_gets_its_own_table(registers: Path) -> None:
     write_page(registers, '```{fakta}\nkody = ["A1", "N1"]\n```')
 
@@ -147,14 +157,14 @@ stav = "nobody"
 
 
 def test_codes_lead_to_rows_of_the_register(registers: Path) -> None:
-    (registers / "docs" / "FAKTA.md").write_text('# Facts\n\n```{fakta}\nsekce = "A"\n```\n', encoding="utf-8")
+    (registers / "docs" / "FACTS.md").write_text('# Facts\n\n```{fakta}\nsekce = "A"\n```\n', encoding="utf-8")
     write_page(registers, "As FAKTA A2 says.")
 
     site = cli.build(jobs=1)
 
     assert site.broken == []
-    assert 'href="FAKTA.html#A2" title="A claim with a | bar."' in rendered(registers)
-    assert '<tr id="A2">' in (registers / "site" / "d" / "docs" / "FAKTA.html").read_text(encoding="utf-8")
+    assert 'href="FACTS.html#A2" title="A claim with a | bar."' in rendered(registers)
+    assert '<tr id="A2">' in (registers / "site" / "d" / "docs" / "FACTS.html").read_text(encoding="utf-8")
 
 
 @pytest.mark.parametrize(
@@ -271,7 +281,9 @@ def test_results_are_sentences_by_day_newest_first(results: Path) -> None:
         f'<li>Beta — <strong>platí</strong> · README <a href="{GITHUB_RESULTS}/2026-10-29_beta/README.md">beta</a>, '
         f'<a href="{GITHUB_RESULTS}/2026-10-29_beta_controls/README.md">beta</a></li>' in page
     )
-    folded = page.split('<details class="fold"><summary>3 runs whose README has neither a result nor a verdict</summary>')[1]
+    folded = page.split(
+        '<details class="fold"><summary>3 runs whose README has neither a result nor a verdict</summary>'
+    )[1]
     assert folded.index("Gamma") < folded.index("family <code>fam</code>: 2 runs")
     assert f'<a href="{GITHUB_RESULTS}/2026-10-27_fam/README.md">README</a>' in folded
 

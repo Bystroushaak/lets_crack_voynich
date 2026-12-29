@@ -2,7 +2,7 @@
 Does a machine that hides the order of speech by shuffling whole words also hide what the text is about?
 
 The gain of the next word from the word before it is zero for any shuffled text, so a grille over whole words
-(S1 of docs/hypotezy_agenti/mechanismus.md) passes it by construction. Two measures that do not look at the
+(S1 of docs/archiv/hypotezy_agenti/mechanismus.md) passes it by construction. Two measures that do not look at the
 order of words inside a document are taken here instead:
 - own words (P39, scripts/todo_anchors.py): forms that stand in one document only and at least twice there,
   per document,

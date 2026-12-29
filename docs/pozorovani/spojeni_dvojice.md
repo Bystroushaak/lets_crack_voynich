@@ -1,6 +1,6 @@
 # Pairs of marks from the wheel and groups of signs from f66r in ordinary text
 
-Working notes on hypothesis 9 of RemoteFox from the page `remotefox_analyza_kola.md` ("try to crush, for the same scribe, the statistics of those letter pairs from the potential rewrite rules, do we see over the text that something is going on with those pairs?"). Night branch of 8 Oct 2026, measured by an agent. It is not written into the file `remotefox_analyza_kola_pokusy.md` nor into `docs/FAKTA.md`; the numbers are copied from `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt`.
+Working notes on hypothesis 9 of RemoteFox from the page `remotefox_analyza_kola.md` ("try to crush, for the same scribe, the statistics of those letter pairs from the potential rewrite rules, do we see over the text that something is going on with those pairs?"). Night branch of 8 Oct 2026, measured by an agent. It is not written into the file `remotefox_analyza_kola_pokusy.md` nor into `docs/FACTS.md`; the numbers are copied from `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt`.
 
 ## Result
 

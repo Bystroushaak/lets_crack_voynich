@@ -1,0 +1,33 @@
+===== --reading zl =====
+pointer 3: input 1 holds `qok`; cells with the unwritten sign: [(6, 'vro'), (7, 'yv')]
+
+Both ways, 200 random messages of three words:
+  the cell with the rule (q / qo / qok by the next sign)   all read back; one reading only 164
+  one plain cell qok                                       all read back; one reading only 170
+  plain cells qok and q (q on input 6)                     all read back; one reading only 168
+  plain cells qok, q and qo (inputs 6 and 7)               all read back; one reading only 167
+
+Words in q: clean pages 92; Currier B prose in zl 4155 (585 types)
+  the cell with the rule (q / qo / qok by the next sign)   clean 60 of 92, 40 readings of 30 types; B 3007
+  one plain cell qok                                       clean 42 of 92, 23 readings of 21 types; B 1829
+  plain cells qok and q (q on input 6)                     clean 61 of 92, 40 readings of 31 types; B 2747
+  plain cells qok, q and qo (inputs 6 and 7)               clean 61 of 92, 43 readings of 31 types; B 3075
+
+Clean words only the rule writes: none; only the three plain cells: ['qekedy']
+
+===== --reading it =====
+pointer 3: input 1 holds `qok`; cells with the unwritten sign: [(6, 'vro'), (7, 'yv')]
+
+Both ways, 200 random messages of three words:
+  the cell with the rule (q / qo / qok by the next sign)   all read back; one reading only 164
+  one plain cell qok                                       all read back; one reading only 170
+  plain cells qok and q (q on input 6)                     all read back; one reading only 168
+  plain cells qok, q and qo (inputs 6 and 7)               all read back; one reading only 167
+
+Words in q: clean pages 92; Currier B prose in it 4160 (592 types)
+  the cell with the rule (q / qo / qok by the next sign)   clean 60 of 92, 40 readings of 30 types; B 2996
+  one plain cell qok                                       clean 42 of 92, 23 readings of 21 types; B 1825
+  plain cells qok and q (q on input 6)                     clean 61 of 92, 40 readings of 31 types; B 2732
+  plain cells qok, q and qo (inputs 6 and 7)               clean 61 of 92, 43 readings of 31 types; B 3061
+
+Clean words only the rule writes: none; only the three plain cells: ['qekedy']

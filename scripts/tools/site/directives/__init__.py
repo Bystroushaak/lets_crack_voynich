@@ -22,6 +22,7 @@ from tools.site.paths import sha256_of
 from tools.site.directives import fakta
 from tools.site.directives import obalka
 from tools.site.directives import teorie
+from tools.site.directives import teorie_list
 from tools.site.markdown import MARKDOWN
 from tools.site.directives import include
 from tools.site.directives import results
@@ -33,6 +34,7 @@ RENDERERS: dict[tuple[str, str], ModuleType] = {
     ("fakta", "seznam"): fakta_list,
     ("todo", "seznam"): todo,
     ("teorie", "tabulka"): teorie,
+    ("teorie", "seznam"): teorie_list,
     ("results", "vety"): results,
     ("obalka", "tabulky"): obalka,
 }

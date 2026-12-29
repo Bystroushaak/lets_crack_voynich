@@ -19,7 +19,7 @@ data_v_gitu = true
 vyplneno = "20 Dec 2026"
 ```
 
-Pre-registered in [plan.md](plan.md) before placing [stem_mod_and_multislot.py](stem_mod_and_multislot.py) in this directory; A1/A2 scope, below-null anomaly framing, and the `f66r.5` acceptance trace refined after review. Builds on [I219/I220](../../../docs/FAKTA.md), [I290](../../../docs/FAKTA.md), [I608](../2026-12-20_shift_and_wheel_1234/README.md), and [I609](../2026-12-20_state_layer_and_decryption/README.md).
+Pre-registered in [plan.md](plan.md) before placing [stem_mod_and_multislot.py](stem_mod_and_multislot.py) in this directory; A1/A2 scope, below-null anomaly framing, and the `f66r.5` acceptance trace refined after review. Builds on [I219/I220](../../../docs/FACTS.md), [I290](../../../docs/FACTS.md), [I608](../2026-12-20_shift_and_wheel_1234/README.md), and [I609](../2026-12-20_state_layer_and_decryption/README.md).
 
 ## 1. Part A1 — Adjacent Coupling of 5-Axis Word Modifications (`mod_channel.tsv`)
 

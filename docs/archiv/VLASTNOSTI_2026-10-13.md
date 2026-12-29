@@ -1,15 +1,15 @@
 # Co text dělá
 
-Vlastnosti Voynichova textu, které musí vyrobit každé vysvětlení. Tahle kapitola je popisuje jednu po druhé, s příklady. Co z nich plyne pro to, čím rukopis je a není, je v `HYPOTEZY.md`. Přesná čísla, kontroly a skripty ke každému tvrzení jsou v `docs/FAKTA.md` (písmeno a číslo v závorce, třeba D1, je řádek tamtéž).
+Vlastnosti Voynichova textu, které musí vyrobit každé vysvětlení. Tahle kapitola je popisuje jednu po druhé, s příklady. Co z nich plyne pro to, čím rukopis je a není, je v `HYPOTHESES.md`. Přesná čísla, kontroly a skripty ke každému tvrzení jsou v `docs/FACTS.md` (písmeno a číslo v závorce, třeba D1, je řádek tamtéž).
 
 ## Z čeho se měří
 
-Rukopis má asi 240 stran pergamenu z let 1404–1438 a asi 35 tisíc slov. Nepracujeme s obrázky písma, ale s [přepisem](RUKOPIS.md#transcription): každý znak rukopisu je zapsaný písmenem latinky podle domluvené konvence (EVA, přepis ZL3b). Slovo `qokeedy` tedy není výslovnost, jen jméno pro sedm tahů perem. Kdo chce vidět písmo samo: každý sken má v galerii stránku, pod obrázkem je přepis listu a na 68 listech se přepis ukáže po najetí myší na řádek písma ([jak si rukopis prohlédnout](RUKOPIS.md#how-to-view-the-manuscript); příklad [f76r](data/scans/f76r.jpg)).
+Rukopis má asi 240 stran pergamenu z let 1404–1438 a asi 35 tisíc slov. Nepracujeme s obrázky písma, ale s [přepisem](MANUSCRIPT.md#transcription): každý znak rukopisu je zapsaný písmenem latinky podle domluvené konvence (EVA, přepis ZL3b). Slovo `qokeedy` tedy není výslovnost, jen jméno pro sedm tahů perem. Kdo chce vidět písmo samo: každý sken má v galerii stránku, pod obrázkem je přepis listu a na 68 listech se přepis ukáže po najetí myší na řádek písma ([jak si rukopis prohlédnout](MANUSCRIPT.md#how-to-view-the-manuscript); příklad [f76r](data/scans/f76r.jpg)).
 
 Tři věci o rukopisu je dobré vědět předem:
 
-- **Dvě podoby textu, A a B.** Liší se oblíbenými slovy a koncovkami (v A hodně `chol`, `daiin`, v B hodně `chedy`, `qokeedy`). Většina čísel níže je pro B, kterého je víc. Podrobně s příklady v `RUKOPIS.md`.
-- **Pět písařů.** Většinu napsali tři: ruka 1 (herbář a farmacie, podoba A), ruka 2 (lázně, podoba B), ruka 3 (recepty). Podrobně v `PISARI.md`.
+- **Dvě podoby textu, A a B.** Liší se oblíbenými slovy a koncovkami (v A hodně `chol`, `daiin`, v B hodně `chedy`, `qokeedy`). Většina čísel níže je pro B, kterého je víc. Podrobně s příklady v `MANUSCRIPT.md`.
+- **Pět písařů.** Většinu napsali tři: ruka 1 (herbář a farmacie, podoba A), ruka 2 (lázně, podoba B), ruka 3 (recepty). Podrobně v `SCRIBES.md`.
 - **Oddíly podle kreseb:** herbář (rostlina a text na stránce), [lázně](docs/pozorovani/obrazky_lazne.md) (postavy v kádích a trubky), farmacie (nádoby a kusy rostlin s popisky), zodiak a kosmologie (kruhy), recepty (jen text v krátkých odstavcích).
 
 Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde odpověď známe: 675 dobových textů v 87 jazykových skupinách (`data/JAZYKY.md`), od latinských herbářů po čínštinu a sanskrt. A pak na stejném textu se zamíchanými slovy, kde nesmí ukázat nic.
@@ -161,7 +161,7 @@ Slovník tedy spadne na polovinu až třetinu, ale podíl slov psaných jednou s
 
 **A a B jsou si aspoň tak blízko jako běžná dvojice děl v jedné řeči; jednu řeč od dvou příbuzných to ale nerozliší.** Z 36 měr má A v rozsahu B 24 a B v rozsahu A 25; dvě díla v téže řeči 14 až 31 (dvanáct dvojic), příbuzné řeči 13 až 25, vzdálené a nepříbuzné 8 až 20 (nepříbuzné v jiném písmu 8 až 16); ruce 1 a 2 proti sobě 18 a 21. Hebrejština proti arabštině má 23 a 25, stejně jako A proti B. Pravítko tedy měří spíš druh zápisu a žánr než řeč a k rozhodnutí „jedna řeč, nebo dvě“ se použít nedá. Část měr je šitá na znaky rukopisu; totéž by dal jeden postup psaný dvěma lidmi o dvou věcech. (C15 po [páté recenzi](docs/pozorovani/recenze_2026-10-05_e.md), [pravítko](docs/distributed/korpusy/srovnani.md#a-ruler-between-languages))
 
-**Společné písmo, osobní styl.** [Pevná místa znaků a značky řádků mají všechny ruce stejné](EXPERIMENTY_do_2026-10-29.md#pravidla-pisma-po-rukach). Liší se v síle švu a v drobných zvycích; viz `PISARI.md`. (H11)
+**Společné písmo, osobní styl.** [Pevná místa znaků a značky řádků mají všechny ruce stejné](EXPERIMENTY_do_2026-10-29.md#pravidla-pisma-po-rukach). Liší se v síle švu a v drobných zvycích; viz `SCRIBES.md`. (H11)
 
 ## Popisky a obrázky
 
@@ -195,8 +195,8 @@ Po přeměření jednou cestou (5. 10., 83 textů) a po rozboru šesti jazyků s
 
 Rozdělení slitých slov ten rozpor posune, ale nezruší. Slovník už není velký jako u slov jazyka, je velký jako u slabik; zůstává ale otevřený, s 53 až 63 % slov psaných jednou (kolik z toho dělá psaní mezer, není rozhodnuté; viz [Slovník](#slovnik)). Návaznost v podobě B po řezu vzroste, ale dělají ji jen odříznuté krátké kusy a z části řez sám; celá slova na sebe nenavazují dál. A pravidla pod úrovní slova jsou po rozdělení ještě tužší: čtyři jádra dělají 70 % slov, šev je silnější. Žádný ze strojů a šifer, které jsme zkoušeli, [nesedí ani na rozdělený rukopis](EXPERIMENTY_do_2026-10-29.md#sedi-nektery-stroj-nebo-sifra-na-rukopis-s-rozdelenymi-slitymi-slovy).
 
-Co z toho plyne, rozebírá `HYPOTEZY.md`.
+Co z toho plyne, rozebírá `HYPOTHESES.md`.
 
 ## Co z toho je známé z literatury
 
-Arch jako jednotka, přechod A→B, podobnost slov se slabikami, předvídatelnost mezer, vazba přes mezeru a vlastnosti popisků jsou publikované (Currier, Stolfi, Zandbergen, Layfield a Davis 2026, Rozanova a Temerev 2026, Ponzi). Naše je šíře srovnání na stovkách textů a několik testů. Přehled je ve `docs/FAKTA.md`, oddíl O, a v `docs/reserse/literatura_2026-10-01.md`.
+Arch jako jednotka, přechod A→B, podobnost slov se slabikami, předvídatelnost mezer, vazba přes mezeru a vlastnosti popisků jsou publikované (Currier, Stolfi, Zandbergen, Layfield a Davis 2026, Rozanova a Temerev 2026, Ponzi). Naše je šíře srovnání na stovkách textů a několik testů. Přehled je ve `docs/FACTS.md`, oddíl O, a v `docs/reserse/literatura_2026-10-01.md`.

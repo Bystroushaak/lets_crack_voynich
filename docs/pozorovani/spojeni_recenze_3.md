@@ -1,6 +1,6 @@
 # Third independent review: write-ups I82 to I84 (8 Oct 2026, 8:12 to 8:35)
 
-Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs/FAKTA.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the bullets in `ZMENY.md` and `EXPERIMENTY.md`, on the page `remotefox_analyza_spojeni_dokumentu.md` the summary "Where it stands (8 Oct, morning)", row 22 of the table of theories and the section "Theory 22", three scripts and their printouts, and the printout `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` (the form of 8:23). I touched no scripts, printouts or documents; this file is the only one that I wrote.
+Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs/FACTS.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the bullets in `CHANGELOG.md` and `EXPERIMENTY.md`, on the page `remotefox_analyza_spojeni_dokumentu.md` the summary "Where it stands (8 Oct, morning)", row 22 of the table of theories and the section "Theory 22", three scripts and their printouts, and the printout `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` (the form of 8:23). I touched no scripts, printouts or documents; this file is the only one that I wrote.
 
 **The line numbers hold for commit `8f48e93`.** My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check3_*.py`; they import functions of the scripts, the source `f66r_counting.py` they modify only in memory) are marked **"own count"**. What is only from reading the code and the printout is marked **"by reading"**.
 
@@ -18,7 +18,7 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 
 ### 1. I84 is theory 18 measured by a softer measure; "a dictionary of the same kind" the numbers do not carry (serious)
 
-**What is wrong.** The write-up, the summary and `ZMENY.md` read the result as "the column is a dictionary of the same kind as the wheel" (`remotefox_analyza_kola_pokusy.md:2512`, `ZMENY.md:13`, page `:9`, `:72`, `:254`). But the average 0.757 stands on seven words of two families and on `saiin`; the other eight words are not closer to the wheel.
+**What is wrong.** The write-up, the summary and `CHANGELOG.md` read the result as "the column is a dictionary of the same kind as the wheel" (`remotefox_analyza_kola_pokusy.md:2512`, `CHANGELOG.md:13`, page `:9`, `:72`, `:254`). But the average 0.757 stands on seven words of two families and on `saiin`; the other eight words are not closer to the wheel.
 
 **Evidence (own count,** `check3_b.py`, `check3_d.py`; null of the script, 20,000 drawn columns**).**
 
@@ -41,7 +41,7 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 
 ### 2. `dar` `y` "backwards" is a third way of reading, not a reading against the writing direction (serious)
 
-**What is wrong.** `forms_of` (`scripts/archive/analysis/f66r_words_from_wheel.py:186` to `:190`) takes the items of a run in reversed order and composes each from glyphs along the direction. For standalone marks that is the same as reading backwards; for `y` `dar` not. The fourth ring has `… s d y dar teodar …`: along the direction `ydar`, against the direction `rady`. `dary` is on the wheel in neither direction of reading. The documents write "`dar` `y` backwards" and "read backwards" (`remotefox_analyza_kola_pokusy.md:2485`, page `:242`, `ZMENY.md:13`). On `dary` hang also `rary` and `fary` (0.75 only through this form).
+**What is wrong.** `forms_of` (`scripts/archive/analysis/f66r_words_from_wheel.py:186` to `:190`) takes the items of a run in reversed order and composes each from glyphs along the direction. For standalone marks that is the same as reading backwards; for `y` `dar` not. The fourth ring has `… s d y dar teodar …`: along the direction `ydar`, against the direction `rady`. `dary` is on the wheel in neither direction of reading. The documents write "`dar` `y` backwards" and "read backwards" (`remotefox_analyza_kola_pokusy.md:2485`, page `:242`, `CHANGELOG.md:13`). On `dary` hang also `rary` and `fary` (0.75 only through this form).
 
 **Evidence (own count,** `check3_b.py`, `check3_j.py`**).**
 
@@ -55,7 +55,7 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 | along the direction and without such runs | 319 | 0.624 | 0.611 | 35.5 % | 61.2 % | 25.2 % |
 | runs of at most two items | 271 | 0.723 | 0.623 | 0.11 % | 0.85 % | 6.05 % |
 
-- **There are 704 different forms,** not "around a thousand" (`remotefox_analyza_kola_pokusy.md:2514`, `docs/FAKTA.md:315`).
+- **There are 704 different forms,** not "around a thousand" (`remotefox_analyza_kola_pokusy.md:2514`, `docs/FACTS.md:315`).
 - **With whole items only nothing remains;** the new part of the printout of the main relation has it the same (`data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt`: f57v 9th of 26, and a wheel only of words with runs 0.019 above, 29.72 %).
 - **The result thus stands on runs of standalone marks** (`sa` `l` `y`, `d` `o` `l`, `o` `r`) **and on one run with swapped items.** That is RemoteFox's observation literally, no more.
 
@@ -126,9 +126,9 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 | page `:9` | "But one thing came out…: the words of the column are a dictionary that stands on the wheel." | three words of fifteen are written whole on the wheel; findings 1 and 2 |
 | page `:13` | "mainly in the first ring: `saiin`, `sa l y` and `dar y` are there whole" | `dar` `y` is in the fourth ring and only with swapped items |
 | page `:13`, `:72`, `:252` | "none of 3,000", "Families do not explain it" | 0.07 to 0.33 %; by units 0.6 %; finding 3 |
-| page `:254`, `remotefox_analyza_kola_pokusy.md:2512`, `ZMENY.md:13` | "the column is a dictionary of the same kind as the wheel" | the kind carries a third; eight words outside the families nothing; finding 1 |
+| page `:254`, `remotefox_analyza_kola_pokusy.md:2512`, `CHANGELOG.md:13` | "the column is a dictionary of the same kind as the wheel" | the kind carries a third; eight words outside the families nothing; finding 1 |
 | page `:72` | "yes for a dictionary, no as a rule" | "no as a rule" fits; "yes for a dictionary" not |
-| `remotefox_analyza_kola_pokusy.md:2479`, `docs/FAKTA.md:315`, `EXPERIMENTY.md:591` | "holds even with families", "2nd of 55" | the numbers fit the printout; missing is that both stand on runs of marks and on `dar` `y` |
+| `remotefox_analyza_kola_pokusy.md:2479`, `docs/FACTS.md:315`, `EXPERIMENTY.md:591` | "holds even with families", "2nd of 55" | the numbers fit the printout; missing is that both stand on runs of marks and on `dar` `y` |
 | `remotefox_analyza_kola_pokusy.md:2514` | Limits: "runs read against the writing direction are a choice (`dary`)" | honest, but imprecise: it is not a reading against the direction; and it did not get into the summary |
 | `remotefox_analyza_kola_pokusy.md:2479` | "It is carried by the first ring" | fits (only along the direction: 0.07 %; one word from a family 1.15 %; eight words outside the families 7.0 %) |
 
@@ -148,7 +148,7 @@ The distinction "dictionary" against "rule" is led correctly in that no rule is 
 | counts among 11 different signs | 0.1 % | 3.1 % | 2.13 % | 0.6 % |
 | random order of the whole row of seventeen | 0.3 % | 8.3 % | 2.04 % | 4.2 % |
 
-"A trace on the edge" fits under all three; "at a dealing of counts it comes out in 1 %" (`ZMENY.md:15`) is at both other nulls 2 %.
+"A trace on the edge" fits under all three; "at a dealing of counts it comes out in 1 %" (`CHANGELOG.md:15`) is at both other nulls 2 %.
 
 **The second thing (own count,** `check3_i.py`, 5,000 dealings, null of the script**).** The count is from the end of the first ring and exactly there lie both items that the reading joins (`s,aiin` → `saiin`, `dy,das` → `dydas`; `scripts/f57v_reading.py:28`).
 

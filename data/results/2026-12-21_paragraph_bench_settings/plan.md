@@ -136,7 +136,7 @@ Before running nulls, the script must assert 100% pass on:
 - `para_bench_align_results.tsv` (Part 3 alignment + controls).
 - `bench_lag_profiles.tsv` (detailed `lag -4..+4` and `prev/next line` profiles for `ckh, cth, cph, cfh` vs `BARE` on `ODD` & `EVEN` Currier B and `FULL` Currier A, in `ZL` & `IT`).
 - `paragraph_bench_profiles.svg` (static human-readable diagram showing the `ODD` vs `EVEN` `cXh` profiles, paragraph body profiles, and physical `{p, f, t, k}` placement on `f57v` Ring 2).
-- `README.md` (with canonical 16-key TOML header), `docs/fakta/fakta.toml` (`I642`), `ZMENY.md`, and `remotefox/astra/machines.toml`.
+- `README.md` (with canonical 16-key TOML header), `docs/fakta/fakta.toml` (`I642`), `CHANGELOG.md`, and `remotefox/astra/machines.toml`.
 
 ---
 

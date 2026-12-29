@@ -60,7 +60,7 @@ merged    The free variants merged as lines.voynich_paragraphs does (t->k, f->p,
 
 Every row also says whether its line is broken by a drawing (broken: <-> between two words of the locus) and
 where the word stands in its piece of writing, which is the line or the part of a line on one side of a drawing
-(part, part_place, part_length; docs/FAKTA.md A35: the scribe starts again behind a drawing).
+(part, part_place, part_length; docs/FACTS.md A35: the scribe starts again behind a drawing).
 
 Modes:
 build   Write the table and print the rules: the glyphs of the line and of the paragraph, how often the rule
@@ -567,7 +567,7 @@ def told_buckets(rows: list[Token], pieces: frozenset[Word]) -> None:
         print(f"    {''.join(word):<8}{together:>6}{apart:>6}{together / (together + apart):>6.0%}   {' '.join(word_parts.parts(word)):<12}{'piece' if word in pieces else 'stays a word'}")
     second = glued_ahead(stems_of(writing([row for row in text if row.hand in CHECK_HANDS])))
     named = [glyphs_of(name, True) for name in ("l", "r", "ol", "al", "or", "ar", "dy", "daiin")]
-    print(f"  the pieces of docs/FAKTA.md A17, text of paragraphs / hands {' and '.join(CHECK_HANDS)}: " + ", ".join(f"{''.join(word)} {shared(met, word):.0%} / {shared(second, word):.0%}" for word in named))
+    print(f"  the pieces of docs/FACTS.md A17, text of paragraphs / hands {' and '.join(CHECK_HANDS)}: " + ", ".join(f"{''.join(word)} {shared(met, word):.0%} / {shared(second, word):.0%}" for word in named))
 
     standing = [[row.standing_stem.split() for row in part] for part in parts]
     units = sum(len(word) for part in standing for word in part)

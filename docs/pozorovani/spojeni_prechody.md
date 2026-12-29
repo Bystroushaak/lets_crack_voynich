@@ -17,7 +17,7 @@ The script `scripts/figures/scribe_transitions.py`, the printout `data/results/2
 
 ![Bits that two parts of a word or two neighbouring words say about each other, four hands, two forms of the text](../../images/spojeni/souhrn_vazeb.png)
 
-The strongest links are inside a word: for hands 1 to 3 neighbouring glyphs 1.42 to 1.74 bits and core with ending 0.84 to 0.90. The seam between words is an order of magnitude weaker and for hand 1 the weakest (0.15 bits against 0.27 and 0.25 for hands 2 and 3); across the end of a line there is nothing (up to 0.02). After cutting fused words everything strengthens a little. None of this is new (`docs/FAKTA.md` D1, D19, E1, H11, A19); the numbers fit the earlier measurements, which is a check that I count the tables correctly.
+The strongest links are inside a word: for hands 1 to 3 neighbouring glyphs 1.42 to 1.74 bits and core with ending 0.84 to 0.90. The seam between words is an order of magnitude weaker and for hand 1 the weakest (0.15 bits against 0.27 and 0.25 for hands 2 and 3); across the end of a line there is nothing (up to 0.02). After cutting fused words everything strengthens a little. None of this is new (`docs/FACTS.md` D1, D19, E1, H11, A19); the numbers fit the earlier measurements, which is a check that I count the tables correctly.
 
 ## What words are composed of
 

@@ -1,0 +1,6 @@
+  B zl middle M            words 23145  runs of 2: 787  3: 77  4+: 20  | 3/2 0.098  4+/3 0.260
+  B it middle M            words 22781  runs of 2: 749  3: 81  4+: 14  | 3/2 0.108  4+/3 0.173
+  MOVE ITA stay l          words 23145  runs of 2: 806  3: 200  4+: 0  | 3/2 0.248  4+/3 0.000
+  MOVE ITA stay l +homoph  words 23145  runs of 2: 179  3: 5  4+: 0  | 3/2 0.028  4+/3 0.000
+  MOVE ITA stay t          words 23145  runs of 2: 979  3: 141  4+: 0  | 3/2 0.144  4+/3 0.000
+  MOVE ITA stay t +homoph  words 23145  runs of 2: 184  3: 5  4+: 0  | 3/2 0.027  4+/3 0.000

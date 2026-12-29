@@ -38,7 +38,7 @@ The row of seventeen is not an alphabet in order that the wheel would shift befo
 
 - Script: `scripts/archive/wheel_brute.py`.
 - Dumps: `data/results/2026-10-12_wheel_brute/wheel_brute_run.txt`, `data/results/2026-10-12_wheel_brute_ruka1/wheel_brute_ruka1_run.txt`.
-- FAKTA: I109 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I109 in the [measurement tables](../../FACTS.md).
 - Write-up: [row as an alphabet with turning](../../../remotefox/remotefox_analyza_kola_pokusy.md#does-the-row-as-an-alphabet-in-order-with-some-turning-read-folio-f66r).
 
 State: **done** (12 Oct).

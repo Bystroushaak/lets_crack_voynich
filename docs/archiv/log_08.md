@@ -1,6 +1,6 @@
 # Log
 
-Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je doslova v archivu, rozdělený na kusy v původním pořadí. Nečíst celé, hledat grepem. Kde se liší od `docs/FAKTA.md`, platí FAKTA. Nové záznamy se píšou do `ZMENY.md` (časovaná odrážka) a sem pod nadpis „Záznamy“ ve tvaru `### 13. 10. 14:05 · název`.
+Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je doslova v archivu, rozdělený na kusy v původním pořadí. Nečíst celé, hledat grepem. Kde se liší od `docs/FACTS.md`, platí FAKTA. Nové záznamy se píšou do `CHANGELOG.md` (časovaná odrážka) a sem pod nadpis „Záznamy“ ve tvaru `### 13. 10. 14:05 · název`.
 
 | kus | velikost | od | do |
 |---|---|---|---|

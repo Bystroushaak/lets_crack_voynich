@@ -1,0 +1,11 @@
+== P x core and E x core within the word (P / E types with >= 50 core words, top 10, x 17 commonest cores, in-line shuffle of the part)
+== core > next core as in free_homo/rank.py
+  B zl         P(5) x core: excess 5526.6, s1..s4 0.89 0.07 0.03 0.01, beyond s2 219.6 | E(10) x core: excess 9048.9, s1..s4 0.61 0.25 0.08 0.05, beyond s2 1194.1 | core > next core: s1 0.87, beyond s1  67.4
+  B it         P(5) x core: excess 5537.8, s1..s4 0.89 0.06 0.03 0.01, beyond s2 234.9 | E(10) x core: excess 9110.4, s1..s4 0.60 0.25 0.09 0.05, beyond s2 1397.5 | core > next core: s1 0.87, beyond s1  69.7
+machine.py:121: RuntimeWarning: invalid value encountered in scalar divide
+  return (f"{'PE'[part // 2]}({len(tops[0])}) x core: excess {tot:6.1f}, s1..s4 " + " ".join(f"{x / tot:.2f}" for x in ex[:4])
+  CHECK rot 0  P(5) x core: excess    0.0, s1..s4 nan nan nan nan, beyond s2   0.0 | E(10) x core: excess   31.0, s1..s4 0.17 0.32 0.18 0.06, beyond s2  15.8 | core > next core: s1 0.58, beyond s1 510.9
+  KEY_P s1     P(5) x core: excess  882.4, s1..s4 0.68 0.21 0.08 0.02, beyond s2  94.7 | E(10) x core: excess  170.1, s1..s4 0.95 0.00 0.02 0.02, beyond s2   8.1 | core > next core: s1 0.56, beyond s1  66.9
+  KEY_E s1     P(5) x core: excess  112.0, s1..s4 0.86 0.09 0.03 0.02, beyond s2   6.2 | E(10) x core: excess 1182.7, s1..s4 0.31 0.25 0.18 0.11, beyond s2 521.0 | core > next core: s1 0.46, beyond s1  30.6
+  KEY_P s2     P(5) x core: excess 1003.9, s1..s4 0.59 0.31 0.08 0.01, beyond s2  99.2 | E(10) x core: excess  155.6, s1..s4 0.95 0.00 0.01 0.00, beyond s2   7.7 | core > next core: s1 0.62, beyond s1  84.5
+  KEY_E s2     P(5) x core: excess  150.7, s1..s4 0.96 0.02 0.02 0.00, beyond s2   2.8 | E(10) x core: excess 1318.4, s1..s4 0.34 0.23 0.16 0.13, beyond s2 574.4 | core > next core: s1 0.00, beyond s1  11.1

@@ -10,14 +10,14 @@
 
 - **The idea:** the table row for the next word is determined by the last sign of the word that already stands on the page. No hidden state. At the start of a line of writing it begins from a fixed position.
 - **What falls out of it by itself:** the seam inside a line; the null across the end of a line (when the text itself does not continue across the end); that the last sign predicts the start of the next word better than the whole word; more different words; an error damages 1.06 units.
-- **What came out differently from what I expected:** a disc that turns whole words (D1) gives no seam at all (0.012 bits). The seam arises only when the start of the word itself changes by line. That fits the measurement that the start goes mainly with its core and with the previous ending only weakly (`docs/FAKTA.md` D19).
+- **What came out differently from what I expected:** a disc that turns whole words (D1) gives no seam at all (0.012 bits). The seam arises only when the start of the word itself changes by line. That fits the measurement that the start goes mainly with its core and with the previous ending only weakly (`docs/FACTS.md` D19).
 - **Why O2 and O10 fail:** not on the seam and not on the frequencies of cores, but on two things. The circles of seventeen can do 867 words (dictionary, words once, length of a word) and the chain turns both circles by a whole position, which flattens all frequencies (the ten most frequent words 5.7 % of the text against 23 %) and erases the preference of the sheet.
 - **The main brake:** a unit smaller than a word written in the order of speech. The same machine over shuffled units (P1s) has 17 / 17 / 20 / 22 measures, over the text 15 / 14 / 18 / 21.
 - **The count of measures is a coarse number.** The stock of forms of the manuscript alone without any procedure (N0) gives 12 / 14 / 14 / 16. The procedure adds 5 to 7 measures, not 20.
 
 ## Why O2 and O10 fail
 
-The [chain with a stop](../hypotezy_agenti/mechanismus.md) is closest to this idea: the state is read from the word just written and at the start of a line it returns to rest. In the second run of the machine measurement (5 Oct) O2 has 10 / 11 / 7 / 9 measures and O10 10 / 10 / 8 / 11. I compared them with machines of the same family that have the same circles and do not have the chain (O1, O3, O6, O9); the numbers are from the stored tables, form "as written".
+The [chain with a stop](../archiv/hypotezy_agenti/mechanismus.md) is closest to this idea: the state is read from the word just written and at the start of a line it returns to rest. In the second run of the machine measurement (5 Oct) O2 has 10 / 11 / 7 / 9 measures and O10 10 / 10 / 8 / 11. I compared them with machines of the same family that have the same circles and do not have the chain (O1, O3, O6, O9); the numbers are from the stored tables, form "as written".
 
 | measure | manuscript B | O2 | O10 | without the chain (O1, O3, O6, O9) | where it comes from |
 |---|---|---|---|---|---|

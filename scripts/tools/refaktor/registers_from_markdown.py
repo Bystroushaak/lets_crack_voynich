@@ -1,5 +1,5 @@
 """
-One-shot: fill docs/fakta/fakta.toml and docs/todo/todo.toml from docs/FAKTA.md and TODO.md word for word, so that
+One-shot: fill docs/fakta/fakta.toml and docs/todo/todo.toml from docs/FACTS.md and TODO.md word for word, so that
 the {fakta} and {todo} directives can render the pages back. The markdown is the source here: every cell of a fact
 row and the whole text of a task go to the register as they stand (links, formatting), nothing is reworded.
 
@@ -27,7 +27,7 @@ from pathlib import Path
 from collections import Counter
 
 ROOT = Path(__file__).resolve().parents[3]
-FACTS_PAGE = ROOT / "docs" / "FAKTA.md"
+FACTS_PAGE = ROOT / "docs" / "FACTS.md"
 FACTS = ROOT / "docs" / "fakta" / "fakta.toml"
 TASKS_PAGE = ROOT / "TODO.md"
 TASKS = ROOT / "docs" / "todo" / "todo.toml"
@@ -53,11 +53,11 @@ UNESCAPED_BARS = {"I119": (2, 4), "I223": (1, 4)}
 O_EXTRA_CODE = "O/L (zkratka)"
 FACT_FIELDS = ("kod", "stav", "sekce", "stazeno", "fakt", "cisla", "kontrola", "kdo", "pozn", "proc")
 FACTS_HEADER = """\
-# fakta.toml: rejstřík řádků tabulek FAKTA, zdroj pravdy. docs/FAKTA.md nese úvod, prózu a direktivy {fakta},
+# fakta.toml: rejstřík řádků tabulek FAKTA, zdroj pravdy. docs/FACTS.md nese úvod, prózu a direktivy {fakta},
 # které z tohohle souboru vykreslí tabulky; ručně se píše jen sem.
 # Pole: kod, stav (✔ ⚠ ✖ a další značky; chybí, když řádek žádný nemá), sekce (písmeno oddílu), stazeno = true
 # (oddíl N), fakt, cisla, kontrola (kontrola / skript). Obsah buněk doslova v markdownu, odkazy relativně
-# k docs/FAKTA.md. Oddíly s jinými sloupci: O (fakt = naše fakta, stav, kdo), P (fakt = pozorování, kdo,
+# k docs/FACTS.md. Oddíly s jinými sloupci: O (fakt = naše fakta, stav, kdo), P (fakt = pozorování, kdo,
 # pozn), N (fakt = co se tvrdilo, proc = proč neplatí). Pořadí řádků = pořadí na stránce.
 """
 
@@ -150,7 +150,7 @@ def fill_facts() -> None:
 
     codes = [code for code, _, _ in written]
     only_toml = [code for code in by_code if code not in codes]
-    print("== docs/FAKTA.md -> docs/fakta/fakta.toml")
+    print("== docs/FACTS.md -> docs/fakta/fakta.toml")
     print(f"rows on the page: {len(written)}, in the register before: {len(register)}")
     print(f"codes repeated on the page: {sorted(code for code, count in Counter(codes).items() if count > 1)}")
     print(f"codes only on the page (added): {[code for code in codes if code not in by_code]}")
@@ -190,7 +190,7 @@ def read_fact_rows(by_code: dict[str, dict]) -> list[tuple[str, dict, str]]:
         if header is None:
             header = cells
             if header != HEADERS[layout]:
-                raise ValueError(f"FAKTA.md:{number}: section {section} has the columns {header}")
+                raise ValueError(f"FACTS.md:{number}: section {section} has the columns {header}")
             continue
 
         if set(line) <= set("|-: "):
@@ -218,7 +218,7 @@ def read_fact_row(number: int, section: str, layout: str, line: str, by_code: di
         raw = re.split(r"(?<!\\)\|", line.strip())[1:-1]
         cells = cells[:start] + ["|".join(raw[start : end + 1]).strip()] + cells[end + 1 :]
     if len(cells) > len(columns):
-        raise ValueError(f"FAKTA.md:{number}: {len(cells)} cells, the table has {len(columns)}")
+        raise ValueError(f"FACTS.md:{number}: {len(cells)} cells, the table has {len(columns)}")
 
     fields: dict = {"sekce": section}
     if section == "N":
@@ -232,7 +232,7 @@ def read_fact_row(number: int, section: str, layout: str, line: str, by_code: di
         return fields["kod"], fields
 
     if first is None:
-        raise ValueError(f"FAKTA.md:{number}: no code in {cells[0]!r}")
+        raise ValueError(f"FACTS.md:{number}: no code in {cells[0]!r}")
 
     fields["kod"] = first.group(1)
     if first.group(2):
@@ -249,7 +249,7 @@ def o_code(cell: str, by_code: dict[str, dict]) -> str:
 
     matching = [code for code in by_code if code.startswith("O/") and cell.startswith(code_list(code))]
     if not matching:
-        raise ValueError(f"FAKTA.md section O: no code in the register for {cell!r}")
+        raise ValueError(f"FACTS.md section O: no code in the register for {cell!r}")
 
     return max(matching, key=lambda code: len(code_list(code)))
 

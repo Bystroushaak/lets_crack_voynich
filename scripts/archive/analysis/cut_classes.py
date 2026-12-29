@@ -7,7 +7,7 @@ a. Classes. When classes are found from the company a word keeps, do the same wo
    into words (ol, ar, l, r...) a class like the function words of a language: frequent, short, standing
    between other words, saying what kind of word comes next?
 b. Order. Does the class of a word say something about the class of the next word beyond the seam (the last
-   glyph of a word steers the first glyph of the next)? Is the tie that appears after the cut (docs/FAKTA.md A19:
+   glyph of a word steers the first glyph of the next)? Is the tie that appears after the cut (docs/FACTS.md A19:
    gain of the next word 0.005 -> 0.033 in B) the seam in another guise, something made by the cut, or
    something a language has?
 

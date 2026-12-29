@@ -106,7 +106,7 @@ This is the best line I have. Two words from the upper drawing side by side, two
 
 → `sor` [zodiac figure] [label f69r] `qokeedy` [pipe f78r] [under the pipe, this page] `chedy` [column above a woman f75v] `chedy qokey lshedy` [column above a woman f75v]
 
-Six of twelve words are marked. It comes out as "pipe, pipe, woman, woman" interleaved with the word `chedy`. It does not make a sentence: there is nothing that would say what happens with the pipe and the woman. The words between them (`chedy`, `qokeedy`, `qokey`) are the three most common words of the whole [form B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) and stand equally between anything.
+Six of twelve words are marked. It comes out as "pipe, pipe, woman, woman" interleaved with the word `chedy`. It does not make a sentence: there is nothing that would say what happens with the pipe and the woman. The words between them (`chedy`, `qokeedy`, `qokey`) are the three most common words of the whole [form B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) and stand equally between anything.
 
 **f77v.33** (next to the woman in the green tub at the bottom)
 
@@ -174,7 +174,7 @@ What remains of the idea: two places where a word close to a label really accumu
 
 ## What would be worth counting
 
-1. **Merge the forms and try again.** Take `otedy`, `qotedy`, `ytedy`, `dotedy` as one word (start removed) and ask whether the label word is more frequent on its own page than on the other pages of the same sheet. [Sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) as a check is necessary, because the vocabulary follows the sheet.
+1. **Merge the forms and try again.** Take `otedy`, `qotedy`, `ytedy`, `dotedy` as one word (start removed) and ask whether the label word is more frequent on its own page than on the other pages of the same sheet. [Sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) as a check is necessary, because the vocabulary follows the sheet.
 2. **Common against rare.** Split the labels by how frequent the word is in the book. If only the frequent ones return on their own page, the whole excess "label on its own page" is just clustering of frequent words.
 3. **Position in the line.** For every label word the share of occurrences at the start and at the end of a line. Words like `lol`, `dshedy`, `sal`, `daiin` to be removed in advance from the reading "through the things".
 4. **Count of figures against count of the word.** On twenty bath pages count women and pipes by hand and compare with the counts of `qokal`, `okal`, `dal`, `dar`, `shedy`. On my four pages it does not fit; twenty pages will say whether it is a rule.

@@ -60,7 +60,7 @@ mean, capped at 10); hits = measures within 3 spreads.
 The gluing habit, the one table read off the manuscript (odd pages of B): a piece of one or two glyphs is
 written together with the next word with the share by the first glyph of that word. Measured here on pairs
 where the short piece is not one of the beginnings o q d y s qo, so that ordinary words are not counted
-(docs/FAKTA.md P48 measures the same on the cut corpus, which is being rebuilt).
+(docs/FACTS.md P48 measures the same on the cut corpus, which is being rebuilt).
 
 Controls, the point: the same members on control wheels (shuffled, replaced, common row; several of each).
 Two checks before any measuring, on the page itself:

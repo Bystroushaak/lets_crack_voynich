@@ -169,7 +169,7 @@ RemoteFox: „kdybych to chtěla jako člověk použít, tak asi nějak takhle, 
 
 ### Co je ověřené z dat
 
-- **Ze složky H zbyl jen vnější obal.** Podle hlaviček přepisu ZL má složka H dnes listy f57, f58, f65, f66; čísla f59 až f64 chybí. Foliátor číslo psal souvisle 57 až 66, takže složka měla deset listů (pět vnořených dvojlistů). Zbyl vnější dvojlist f57/f66 (kolo a f66r) a f58/f65; **tři vnitřní dvojlisty, dvanáct stran mezi kolem a f66r, chybí** a ztratily se až po foliaci. Předpoklad: foliátor čísla nepřeskakoval. Další díry ve foliaci: f12, f74, f91, f92, f97, f98, f109, f110 (`RUKOPIS.md`).
+- **Ze složky H zbyl jen vnější obal.** Podle hlaviček přepisu ZL má složka H dnes listy f57, f58, f65, f66; čísla f59 až f64 chybí. Foliátor číslo psal souvisle 57 až 66, takže složka měla deset listů (pět vnořených dvojlistů). Zbyl vnější dvojlist f57/f66 (kolo a f66r) a f58/f65; **tři vnitřní dvojlisty, dvanáct stran mezi kolem a f66r, chybí** a ztratily se až po foliaci. Předpoklad: foliátor čísla nepřeskakoval. Další díry ve foliaci: f12, f74, f91, f92, f97, f98, f109, f110 (`MANUSCRIPT.md`).
 - **Číslice 1 až 5 u sloupce f49v** mají tvar jako čísla folií (RemoteFox, okem): pravděpodobně pozdější ruka foliátora, nerozhodnuto. Inkoust je stejně sytý jako znaky sloupce (`docs/pozorovani/cisla.md`). Číslice k sobě vzal druhý až šestý znak, ne první: ten, kdo je psal, četl sloupec jako uspořádanou řadu. Na kole f57v ani na f66r arabské číslice nejsou.
 
 ### Co doplnila Claude (z literatury, z paměti, v projektu neověřeno)

@@ -644,7 +644,7 @@ It starts with `d-`, in the first line there is neither `p` nor `f`. The word `c
 - **An echo of a line by a line** (f113v.42–43, f111v.24/27, f108r.48–50): the second line is the first with small shifts. In a recipe it would be a dittography; here it is common.
 - **A complete table.** Every ending with every beginning (section 2.2), without gaps and without irregularities. Real morphology has holes, exceptions and irregular most frequent words. Here the most frequent words are the most regular.
 - **An unstable word boundary.** `cheol kain` / `cheo lkain` / `cheo l kain`; `r aiin` / `raiin`; `ches aiin` / `chosaiin` / `s aiin`; `otar am` / `otaram`; `otedar` / `otedyar`. Endings, particles and prefixes are three spellings of the same thing depending on where the gap fell. The grammar of the classes A, K and L stands and falls with this.
-- **Vocabulary by page, not by entry nor by hand.** The header is the same ([hand 3](../../PISARI.md#who-wrote-what), [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)), and yet f108r, f113r, f113v, f114v, f116r each have their own "accent". f115r has another hand in the header and f115v, again hand 3, continues in the manner of f115r.
+- **Vocabulary by page, not by entry nor by hand.** The header is the same ([hand 3](../../SCRIBES.md#who-wrote-what), [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)), and yet f108r, f113r, f113v, f114v, f116r each have their own "accent". f115r has another hand in the header and f115v, again hand 3, continues in the manner of f115r.
 
 ### 7.3 How far the linguistic hypothesis honestly got
 

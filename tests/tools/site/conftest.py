@@ -22,13 +22,14 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     monkeypatch.setattr(config, "GENERATED_PAGES", {})
     monkeypatch.setattr(config, "GENERATED_FILES", ())
     monkeypatch.setattr(config, "MENU_PLACEMENTS", {})
+    monkeypatch.setattr(config, "REDIRECTS", {})
     monkeypatch.setattr(config, "GIT_ONLY_FILES", set())
     monkeypatch.setattr(config, "GIT_ONLY_DIRS", ())
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "ZL3b-n.txt").write_text(TRANSLITERATION, encoding="latin-1")
     (tmp_path / "images").mkdir()
     Image.new("RGB", (40, 30), "white").save(tmp_path / "images" / "picture.png")
-    (tmp_path / "UVOD.md").write_text("# Home\n\nSee [the other page](docs/b.md).\n", encoding="utf-8")
+    (tmp_path / "INTRO.md").write_text("# Home\n\nSee [the other page](docs/b.md).\n", encoding="utf-8")
     (tmp_path / "docs").mkdir()
     (tmp_path / "docs" / "a.md").write_text(
         "# Page A\n\nLink to [a section](b.md#section).\n\n![a picture](../images/picture.png)\n",

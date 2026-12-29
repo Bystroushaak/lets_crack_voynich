@@ -140,7 +140,7 @@ A whole small plant: tiny green leaves laid over one another like scales or cres
 | f13r.1 | first line | big round leaves green and brown, red bulbous root with an eye | none |
 | f49r.1 | first line | two green "clouds" of leaves with a notched edge, small red flowers, root like a snake | none to weak |
 
-Both places are the first line of a page and the word has `p` inside. Words with `p` stand in first lines in general (`VLASTNOSTI.md`), so `opchor` almost certainly stands here because of the place, not because of the plant. On f13r.1 there is next to it also `opchy` (label f102v2.13), `qopchy`, `dypchy`.
+Both places are the first line of a page and the word has `p` inside. Words with `p` stand in first lines in general (`PROPERTIES.md`), so `opchor` almost certainly stands here because of the place, not because of the plant. On f13r.1 there is next to it also `opchy` (label f102v2.13), `qopchy`, `dypchy`.
 
 Reverse side of the folio: **f13v** has leaves laid over one another like scales in two columns and a brown root with fingers. That clearly resembles the piece f100v.3. The pair f100v #133 ↔ f13v is in the survey (row 32 and C2), where it is already noted that the word is on the recto and the picture on the verso.
 
@@ -251,7 +251,7 @@ So on the pages where the picture points, the word is not there even as a varian
 
 ## Overall verdict
 
-In the form "a word from a label stands on the page of a plant that has such a piece" the idea on these 13 words **does not fit**: 22 of 25 pairs without any likeness, none clear. That agrees with `docs/FAKTA.md` I17 and with the quick test in the survey (0 hits).
+In the form "a word from a label stands on the page of a plant that has such a piece" the idea on these 13 words **does not fit**: 22 of 25 pairs without any likeness, none clear. That agrees with `docs/FACTS.md` I17 and with the quick test in the survey (0 hits).
 
 What speaks against a label being a plant name:
 - the same word at three differently looking pieces (`otoldy`);

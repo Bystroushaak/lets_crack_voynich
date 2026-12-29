@@ -18,7 +18,7 @@
 
 **f41r (hand 5, B, new quire F).** A visible change again: almost no `ar`, `or`, `aiin`; everything ends in `-edy`. `qokedy` returns all the time: `qokedy ychdykchdy qokedy qokedy` (f41r.3), `qokedy chedy qokedy` (f41r.7), `qokeedy qokedy qokeg` (f41r.10). `chekedy` (f41r.6, f41r.8, f41r.9), `chekeedy cheked` (f41r.11). `dchedy keedy dchedy` (f41r.5). Many words in `y-`: `ytcheeky ypchedy ... ytedy` (f41r.4), `yteedy` (f41r.5, f41r.7). Final `-py`: `chpy` (f41r.2), `ypchedpy shepy` (f41r.6).
 
-**f41v.** The [label](../../VLASTNOSTI.md#labels-and-pictures) `keeredal` (f41v.1): I have not seen it anywhere in the ordinary text. Text: a chain in `-eody/-eol`: `qokeody okey qokeody oleeol lkedy lkeeody qokeedy okeey qokol` (f41v.4), `oteedy qoteol oteodar` (f41v.5), `oteol ... oteody` (f41v.6).
+**f41v.** The [label](../../PROPERTIES.md#labels-and-pictures) `keeredal` (f41v.1): I have not seen it anywhere in the ordinary text. Text: a chain in `-eody/-eol`: `qokeody okey qokeody oleeol lkedy lkeeody qokeedy okeey qokol` (f41v.4), `oteedy qoteol oteodar` (f41v.5), `oteol ... oteody` (f41v.6).
 
 **f42r (hand 1, A).** Back to `shol/chol/cthol/chor`. The lines are almost entirely made of them: `shol chol shoky okol sho chol shol chal` (f42r.20), `shol chol chol shol ctoiin cos odan` (f42r.21), `qopor shol shot shol shol daiin dain` (f42r.13), `cthor otol cthol chol shol dain` (f42r.10). No `-edy`. The family `chot-`: `chotar` (f42r.3), `chotais` (f42r.4), `chotor` (f42r.5), `choty` (f42r.10, f42r.14), `otchoty` (f42r.19). Three `-aiin` in a line: `kchaiin chos ckhaiin choro r chaiin` (f42r.22). Odd: `ihar` (f42r.6), `dcky` (f42r.12), `cty s os` (f42r.19).
 
@@ -186,7 +186,7 @@
 
 **H3: `-m` and `-g` are [final words of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#am-a-g-na-konci-radku).** Held: most pages of B and A. Broke on the pages of hand 3: `dchair am otar` (f58r.5), `tal ar am shar` (f58r.10), `cheom chor ar aldam chal` (f58r.29): `am` in the middle. Also `chom` in the middle (f45v.2, f54r.4, f54r.6), `dam ched` (f46v.7), `shom shol` (f53v.2). `-g` in the middle only rarely: `aig` (f40r.8), `org` (f58v.6).
 
-**H4: [The hand determines the vocabulary](../../PISARI.md).** After f38v–f42r it looked that way (hand 1 `chol/daiin`, hand 2 `chdy/ar`, hand 5 `-edy`). Broke: f48v (hand 5 writes `otar/or`), f51r–f54v (hand 1 writes `ckheody`, `qodaiin`), f58 × f65v (hand 3). What holds is the page (or the two-page spread) as a unit.
+**H4: [The hand determines the vocabulary](../../SCRIBES.md).** After f38v–f42r it looked that way (hand 1 `chol/daiin`, hand 2 `chdy/ar`, hand 5 `-edy`). Broke: f48v (hand 5 writes `otar/or`), f51r–f54v (hand 1 writes `ckheody`, `qodaiin`), f58 × f65v (hand 3). What holds is the page (or the two-page spread) as a unit.
 
 **H5: A page chooses `k` or `t`.** Held on f40r, f43r, f48v, f50, f55, f58v. Most pages are however mixed (f39r, f46r, f66r), so it is a phenomenon of some pages, not a rule.
 

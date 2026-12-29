@@ -10,7 +10,7 @@ The phenomenon itself (the preference for `y|qo` at a word boundary) has been kn
 
 ## 1. The table within the same core
 
-Take the cores (the word without the prefix `qo-/o-`) that occur in the text in several forms, and watch how the word starts depending on the last sign of the previous word (only pairs within a line). Cores on `k`, [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), words split only at certain spaces:
+Take the cores (the word without the prefix `qo-/o-`) that occur in the text in several forms, and watch how the word starts depending on the last sign of the previous word (only pairs within a line). Cores on `k`, [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b), words split only at certain spaces:
 
 | previous word ends | `k…` | `ok…` | `qok…` | n |
 |---|---|---|---|---|

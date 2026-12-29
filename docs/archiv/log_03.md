@@ -3,7 +3,7 @@
 - 0 z 450 textů v rozsahu Voynichu: bity na znak, pevnost pozic, zisk slova; 7 textů: poslední znak / slovo jako prediktor; 8: Zipfův poměr top 20
 - zisk slova v téhle verzi (23 000 slov, třída podle Voynichova pravidla): texty 5 % 0,082, medián 0,234
 - nové skupiny: ge'ez 7, albánština 7, arménština 7 (lékařský Heratsi), berberština 6, koptština 6, syrština 5, turečtina 4, maďarština 4, chorvatština 4, staroslověnština 4, sicilština 4, baskičtina 3, gruzínština 2
-- výhrady v `FAKTA.md` oddíl M
+- výhrady v `FACTS.md` oddíl M
 - RemoteFox: „přijde mi pořád nejpravděpodobnější, že je to nějaký jazyk, co je pro nás hodně exotický“ → agent stahuje jednoslabičné tónové jazyky (čínština v pinyinu, vietnamština), sanskrt se sandhi, keltské jazyky s mutacemi (velština, irština, kornština), mandžuštinu, mongolštinu, nahuatl, esperanto, romštinu, havajštinu a další → `MANIFEST_exotic.md`; pak všechny skeny znovu
 - RemoteFox: naivní člověk by vyrobil text „buď moc, nebo málo náhodný“ → do hypotéz jako podmínka pro (a): generátor musí být naučitelný postup, ne jen něco, co projde sítem (Gaskell & Bowern: hranici jako Voynich B mají 3 z 35 lidí, každý jiným trikem)
 - `lm_scan.py` přes rozšířený korpus hotov (`data/lm_scan.tsv`): 450 textů, 48 skupin, zisk slova minimum 0.031 (Philobiblon), 5 % 0.083, medián 0.239; Voynich 0,003–0,005. Nové skupiny (rozsah): albanian 0.228–0.517; armenian 0.104–0.295; basque 0.256–0.622; berber 0.358–0.467; coptic 0.490–0.490; croatian 0.042–0.120; geez 0.106–0.129; georgian 0.456–0.456; greek 0.162–0.222; greekvern 0.342–0.397; hungarian 0.109–0.562; maltese 0.107–0.217; ocs 0.125–0.375; sicilian 0.231–0.231; syriac 0.554–0.554; turkish 0.777–1.080
@@ -44,7 +44,7 @@ RemoteFox: „vymysli různé podobné šifry … něco co děláš v hlavě ryc
 - → pracovní obraz uvnitř rámce „šifrovaný jazyk“: **heslovitý podklad + zkratka slova do dvou slotů (začátek → jádro, konec → třída koncovky) + volná koncovka volená podle návaznosti**. Čtení je ztrátové (z koncovky zbyde třída), čte ho ten, kdo ví, o čem text je.
 
 ## Čemu odpovídají vlastnosti textu? Čísla (`scripts/numerals.py`)
-- RemoteFox: „pokud tohle víme, co tomu odpovídá?“ → `VLASTNOSTI.md` v kořeni (20 vlastností)
+- RemoteFox: „pokud tohle víme, co tomu odpovídá?“ → `PROPERTIES.md` v kořeni (20 vlastností)
 - text z čísel psaných římskými číslicemi (23 000 čísel, 9 na řádek): libovolná čísla do 3000 / čísla s rozsahem měněným po 300 slovech / dny a stupně: 7 / 7 / 5 z 18
 - trefí: bity na znak 2,01 / 2,01 / 1,79 (Voynich 1,89; žádný ze 450 textů), konců na 90 % slov 9 / 10 / 8 (14), konců na kmen 2,18 / 1,96 / 1,61 (2,23), zisk slova 0,000, bitů na slovo 8,67 / 9,26 / 7,10
 - netrefí: pevnost pozic 0,52–0,61 (znaky i, x, c stojí kdekoli), šev 0,00, jednorázová slova 0,00–0,48, rozptyl délky slova 1,8–2,4
@@ -94,7 +94,7 @@ RemoteFox: „vymysli různé podobné šifry … něco co děláš v hlavě ryc
 ### 3. 10. 20:48 · Volnost koncovky (G8) a čísla
 - podíl nejistoty posledního znaku, který zbyde po známém zbytku slova: Voynich 23–33 %; 503 textů 4 % / 8,5 % / 16 % (5 % / medián / 95 %), maximum mimo čínštinu 22 % (janovské rýmy); čínština 40–50 %, vietnamština 12–20 %, tibetština 10–18 %; římské číslice 49 %
 ### 3. 10. 20:48 · Koncovka podle toho, co následuje (`pausal_endings.py`) — RemoteFox: „stejná slova vyjdou různě“
-- tabulka v `FAKTA.md` D16; popisky a konce řádků mají společné: víc `-y`, bez koncovky a `-dy`, skoro žádné `-ey/-eey`, míň `-ain`; `-am` jen na konci řádku
+- tabulka v `FACTS.md` D16; popisky a konce řádků mají společné: víc `-y`, bez koncovky a `-dy`, skoro žádné `-ey/-eey`, míň `-ain`; `-am` jen na konci řádku
 - přepisy na úrovni téhož jádra: popisky `ey → ∅` +0,152 bitu (B), `eey → ∅` +0,120 (A); konce řádků B nic (≤ +0,009), A `l → am` +0,054, `eey → am` +0,051; kalibrace 503 textů nejvýš +0,009
 - → změna na konci řádku není prostá záměna jedné koncovky za druhou u téhož jádra; u popisků částečně ano (`-ey/-eey` odpadá)
 ### 3. 10. 20:48 · Jak přísný je šev (`seam_rule.py`) — RemoteFox: „je to vždycky? statisticky významné? jak časté?“
@@ -106,7 +106,7 @@ RemoteFox: „vymysli různé podobné šifry … něco co děláš v hlavě ryc
 ### 3. 10. 20:48 · Rešerše literatury (agent, `docs/reserse/literatura_2026-10-01.md`)
 - známé: arch jako jednotka (Layfield & Davis 2026; Zandbergen; Stolfi 1999), přechod A→B (Zandbergen; Parisel 2026b má skokový přepínač `cho/che`), slova jako slabiky (Stolfi 2002; proti Rozanova & Temerev), mezery z okolí (Rozanova & Temerev), popisky (Zandbergen 2026, Ponzi 2016)
 - nové: test gallows jako oddělovače; test zkratky „začátek + třída konce“ na úrovni slov; kalibrace na 503 textech
-- zapsáno do `FAKTA.md` oddíl O; `scripts/rare_stream.py` (obsah jen ve vzácných slovech?) ještě běží
+- zapsáno do `FACTS.md` oddíl O; `scripts/rare_stream.py` (obsah jen ve vzácných slovech?) ještě běží
 
 ### 3. 10. 20:48 · Obsah jen ve vzácných slovech? (`rare_stream.py`) — ne
 - bez 50 nejčastějších typů (zbyde 52–56 % slov): zisk slova B 0,000, A 0,000; opakované dvojice 1,84× / 1,94× nad zamíchané po 300 slovech; sousedé do jedné editace 1,7× / 1,9×
@@ -319,7 +319,7 @@ RemoteFox: „vymysli různé podobné šifry … něco co děláš v hlavě ryc
 - s restartem na stránce (stejný počet skupin u všech zarovnání) proti téže stránce zamíchané uvnitř: `k/t`, `ain/aiin`, `o/qo`, `e/ee` v rozsahu zamíchaných; `ch/sh` pod nimi u všech délek 3–7 naráz (A −0,08 až −0,29 proti −0,03 až −0,10) → začátek stránky volí `ch/sh` jinak než zbytek, ne kód
 - → zpráva kódovaná pevným počtem voleb na písmeno v žádné volné variantě není
 
-## Návrhy „nezávislých hlav“ (`docs/hypotezy_agenti/historik.md`, `typolog.md`, `koder.md`) a jejich testy (`scripts/line_key.py`)
+## Návrhy „nezávislých hlav“ (`docs/archiv/hypotezy_agenti/historik.md`, `typolog.md`, `koder.md`) a jejich testy (`scripts/line_key.py`)
 - zadání třem agentům (historik šifer, typolog, kodér): mechanismy „normální jazyk → tento text“ proveditelné z hlavy, s příkladem a rozhodujícím testem
 - shoda všech tří: žádná jazyková stavba ani pořadí zachovávající pevný zápis nedá nulovou návaznost; zbývá (1) klíč neperiodický po slovech, (2) řídká zpráva ve výplni, (3) zdroj bez pořadí (seznam hesel), (4) mezera neodděluje jednotky. Kodér: zpráva zachovávající pořadí se vejde nejvýš do ~1–1,5 bitu na slovo (~10–13 tisíc písmen v celém rukopise); plná rychlost jen pro neuspořádaný pytel hesel; statistika nerozliší pytel hesel od generátoru, rozhodne jen vnější kotva (páry téže rostliny, písařské opravy)
 - **klíč po řádcích zapsaný prvním znakem řádku** (kotouč, Lull/Fontana): první znak řádku → slovo uvnitř řádku: A 1 102,8 mbit (první znaky zamíchané mezi řádky stránky 1 098,4, nejvýš 1 114,1), B 808,0 (811,9); kontrola (latina, 6 klíčů po řádcích) 2 584 proti 1 330. Zisk slova uvnitř jedné třídy řádků 0,002–0,009 (náhodné řádky −0,001–0,008); společné trojice ve třídě 3 a 19 (náhodné třídy 2,2 a 14,2) → padá
@@ -590,13 +590,13 @@ Očekávání předem: u 24 slabých párů z literatury vyšlo 0,52 (žádný v
 
 ## Přestavba dokumentů na „knížku“ (2. 10. odpoledne, zadání RemoteFox)
 - projekt přesunut do `syncthing/public/tmp/voynich`, na starém místě symlink; prezentace `index.html` + `site/` (`scripts/build_site.py`)
-- kořen = čtecí kapitoly: `KARTA.md`, `VLASTNOSTI.md` (přepsáno do souvislého textu), `HYPOTEZY.md` (přepsáno, z `docs/`), nové `PISARI.md`, `TODO.md`, `EXPERIMENTY.md` (221 položek, sestavil agent z FAKTA, logu a archivu)
+- kořen = čtecí kapitoly: `KARTA.md`, `PROPERTIES.md` (přepsáno do souvislého textu), `HYPOTHESES.md` (přepsáno, z `docs/`), nové `SCRIBES.md`, `TODO.md`, `EXPERIMENTY.md` (221 položek, sestavil agent z FAKTA, logu a archivu)
 - `docs/vystupy/` zrušeno: deník dvou nocí, ráno 30. 9. a ranní update 2. 10. jsou nahoře v tomto souboru jako Vyprávění; shrnutí pro kamaráda zahozeno; `writeup_*` → `docs/pozorovani/hranice_slov.md`, `poradi_slov.md`; `KATALOG.md`, `PARALELY.md`, `navod_pisare.md` → `docs/gramatika/`; `JAZYKY.md` → `data/`
-- `docs/archiv/constraints.md` rozpuštěn: měřené položky jsou v `EXPERIMENTY.md` se současnou platností, zbylé údaje doplněny do FAKTA (D15, E4, I7, J), `HYPOTEZY.md` a `TODO.md`
+- `docs/archiv/constraints.md` rozpuštěn: měřené položky jsou v `EXPERIMENTY.md` se současnou platností, zbylé údaje doplněny do FAKTA (D15, E4, I7, J), `HYPOTHESES.md` a `TODO.md`
 - `parallels.py` píše k paralelním místům vysvětlení, tabulku proti zamíchaným stránkám (≥ 28: 14 proti 1; ≥ 20: 213 proti 133), odkazy na skeny a výřezy řádků z `images/paralely/`
 - archiv zrušen: `hypotheses.md` a `hypothesis_card.md` jsou ve Vyprávění, `forward_results.txt` a `period_results.txt` v `data/`, starý README a předávka zahozeny (obsah je v tomto logu, `EXPERIMENTY.md` a `README.md`)
 - `README.md` rozpuštěn: mapa je v `KARTA.md`, spouštění, sdílené moduly a pasti na konci `EXPERIMENTY.md`
-- přibylo: `RUKOPIS.md` (historie, znaky, přepis, podoby A a B), `docs/popisky/` (49 stránek, kroužky u lázní), `docs/clanky/NAMETY.md`, `docs/reserse/LITERATURA.md` (200 položek, 170 ověřených na webu), popsané znaky v `images/paralely/`, všech 210 skenů z Yale v `data/scans/`
+- přibylo: `MANUSCRIPT.md` (historie, znaky, přepis, podoby A a B), `docs/popisky/` (49 stránek, kroužky u lázní), `docs/clanky/NAMETY.md`, `docs/reserse/LITERATURA.md` (200 položek, 170 ověřených na webu), popsané znaky v `images/paralely/`, všech 210 skenů z Yale v `data/scans/`
 
 ## Syntéza gramatiky a tři testy z ní (2. 10. odpoledne)
 - agent přečetl všechny dokumenty, tři pokusy o gramatiku, pozorování a popisky → `docs/gramatika/SYNTEZA.md`. Verdikt: tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy; jméno od slovesa odlišit nejde. Po odečtení polohy zbývá ve slově jádro a rodina koncovky. Jediný kandidát na pořadí slov: `chol daiin` u ruky 1.

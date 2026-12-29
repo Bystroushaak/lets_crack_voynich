@@ -1,6 +1,6 @@
 # Pharma ↔ herbal: the same plant drawn twice
 
-Survey 2026-09-30. Pharma = f88r–f89v2 (Q15) and f99r–f102v2 (Q19). Note: f87, f90, f93–f96 are **[herbal B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)** pages, even though they lie in the pharma quires (f90v1, f95r2 and f96v are thus "herbal").
+Survey 2026-09-30. Pharma = f88r–f89v2 (Q15) and f99r–f102v2 (Q19). Note: f87, f90, f93–f96 are **[herbal B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)** pages, even though they lie in the pharma quires (f90v1, f95r2 and f96v are thus "herbal").
 
 ## Main sources
 
@@ -9,7 +9,7 @@ Survey 2026-09-30. Pharma = f88r–f89v2 (Q15) and f99r–f102v2 (Q19). Note: f8
    - Mark Knowles: ~108 pairs of images. These were rated by 4–6 people (Koen G, merrimacga, ReneZ, bi3mw, …) on a scale of 0–3 in a shared Google Sheet ("Plant Match Ratings", on Koen's Drive). Neither the sheet nor the images are available to guests (the links are hidden), so **I do not have Mark's list 1–108 with loci**.
    - ReneZ (5 Oct 2023) added 31 pairs from Th. Petersen (code ThP) and his own 30 pairs.
    - Jorge Stolfi (18 Nov 2025) published a **strict list** "the same drawing, not just the same plant" (the same pose and perspective, the pharma drawing is a subset of the herbal drawing). Kind 1 = a good match, 3 = "proposed but unconvincing".
-   - Bernd (14 Nov 2025): 8 "almost unambiguous" matches (score > 2.5) all lie on f102 or f89v2. In the top 32 matches (score ≥ 2) 75 % are [Hand 1](../../PISARI.md).
+   - Bernd (14 Nov 2025): 8 "almost unambiguous" matches (score > 2.5) all lie on f102 or f89v2. In the top 32 matches (score ≥ 2) 75 % are [Hand 1](../../SCRIBES.md).
 3. **voynich.nu, descriptions of quires Q15/Q17/Q19** (Zandbergen) – https://www.voynich.nu/q19/index.html , https://www.voynich.nu/q15/index.html . The fragments have **Petersen's numbers** (1–241) with a row/position grid. Rene distinguishes "appears to be the same plant" (a consensus from the forum) from "shows some similarity". Petersen's numbers are in ZL as `<!NN>` tags, so a fragment can be paired with a label locus by them.
    - Note, voynich.nu returns 406 (mod_security) when it has no browser User-Agent.
 4. Stolfi's old notes (~1999–2002): https://www.ic.unicamp.br/~stolfi/voynich/Notes/040/data/f102r1 (and other pages). "Fair copies": f102r1[3,1]=f37v, [3,2]=f1v.
@@ -119,4 +119,4 @@ Scans of the pharmaceutical folios at a size of up to 15 Mpx (`data/scans/hires/
 
 Image candidates from `plant_matches.md` (26): I went through the montages; apart from the known pair f102r1 → f37v no match that I would consider certain. I am not adding new pairs from images.
 
-[Test with verified labels](../archiv/EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, results in `docs/FAKTA.md` (I4) and in `docs/archiv/log_08.md`.
+[Test with verified labels](../archiv/EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, results in `docs/FACTS.md` (I4) and in `docs/archiv/log_08.md`.

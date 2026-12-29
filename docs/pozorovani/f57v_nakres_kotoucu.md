@@ -194,7 +194,7 @@ The control: labels and rays of other pages with circles (sections C, A, Z; word
 
 ## 6. An attempt at use
 
-Three aids built literally from what the page offers (a disc with seventeen marks, the second ring against the fourth, a table of items) and a variant with the marks as numbers of positions of two discs are described and measured as [F1 to F3](../hypotezy_agenti/mechanismus.md#f1-to-f3-three-aids-built-literally-after-f57v) in `docs/hypotezy_agenti/mechanismus.md`, group (b). All three make no sense: F1 reads back 55% of the signs from the text of the manuscript and seven of its marks hardly stand in the text, F2 cannot be read back (17 marks give 6 to 11 outputs), F3 writes 5.8% of the letter pairs of a Latin text.
+Three aids built literally from what the page offers (a disc with seventeen marks, the second ring against the fourth, a table of items) and a variant with the marks as numbers of positions of two discs are described and measured as [F1 to F3](../archiv/hypotezy_agenti/mechanismus.md#f1-to-f3-three-aids-built-literally-after-f57v) in `docs/archiv/hypotezy_agenti/mechanismus.md`, group (b). All three make no sense: F1 reads back 55% of the signs from the text of the manuscript and seven of its marks hardly stand in the text, F2 cannot be read back (17 marks give 6 to 11 outputs), F3 writes 5.8% of the letter pairs of a Latin text.
 
 ## 7. A chain: a figure passes a word to the next figure
 

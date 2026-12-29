@@ -18,7 +18,7 @@ from tools.site.paths import relative_href
 
 SCAN_DIRECTORY = "data/scans"
 TRANSLITERATION = "data/ZL3b-n.txt"
-TRANSLITERATION_GUIDE = "RUKOPIS.md"
+TRANSLITERATION_GUIDE = "MANUSCRIPT.md"
 TRANSLITERATION_LOCUS = re.compile(r"<((f\w+)\.\d+),[^>]*>\s*(.*)")
 WORD_BREAK = re.compile(r"(<[^>]*>|[.,\s]+)")
 SCAN_HEIGHT = "130vh"

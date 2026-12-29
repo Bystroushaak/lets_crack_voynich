@@ -1,0 +1,34 @@
+======================================================================================================================
+M104 (DECIPHERING x M102): DOES RE-SEGMENTING ACROSS SOFT `l/r/s` SPACES UNMASK HIDDEN PLAINTEXT? (ZL + IT)
+======================================================================================================================
+  [RT OK] PLANT_CUT_UNMASK : 100.0% RT under S1_CUT_LRS (23084 Latin words, 55% l/r/s glued)
+  [RT OK] PLANT_GLUE_UNMASK: 100.0% RT under S3_GLUE_LRS (23084 Latin words, 65% internal l/r/s split)
+
+--- 1. Calibration: 100%-RT Latin Plants (Obscured S0 -> Unmasked S1_CUT / S3_GLUE) ---
+Corpus / Mode              Tok  Typ |  XBif_Comp (z,p) |    PF5 |    K3   STEP4 |   MI_40 |  Hap% TTR1k  SH->q
+--------------------------------------------------------------------------------------------------------------
+PLANT_CUT  S0_RAW_EVA    17418 5619 | 1.07x z= +1.8( 4) | +2.41p | 3.36x  47/246 | 182.8mb | 64.0% 0.607  +0.2p
+PLANT_CUT  S1_CUT_LRS    23084 2331 | 1.04x z= +1.8( 2) | +3.51p | 5.63x 344/935 | 282.2mb |  5.3% 0.433  +0.3p
+PLANT_GLUE S0_RAW_EVA    32648 3313 | 1.00x z= +0.1(27) | +2.90p | 0.56x 468/1543 | 609.1mb | 28.6% 0.368  +4.5p
+PLANT_GLUE S3_GLUE_LRS   23084 2923 | 1.03x z= +1.3( 5) | +3.54p | 6.17x 241/728 | 275.8mb | 20.9% 0.449  +0.4p
+
+--- 2. Real Currier B Prose (ZL + IT): S0_RAW_EVA vs S1_CUT_LRS vs S2_CUT_NYLRSM vs S3_GLUE_LRS ---
+Corpus / Mode              Tok  Typ |  XBif_Comp (z,p) |    PF5 |    K3   STEP4 |   MI_40 |  Hap% TTR1k  SH->q
+--------------------------------------------------------------------------------------------------------------
+B_ZL S0_RAW_EVA          23084 4785 | 1.03x z= +1.2( 6) | +0.45p | 1.38x    0/15 | 142.1mb | 67.9% 0.494 +16.5p
+B_ZL S1_CUT_LRS          25421 3704 | 1.05x z= +2.1( 2) | +0.34p | 1.02x    1/40 | 164.1mb | 62.6% 0.419 +17.6p
+B_ZL S2_CUT_NYLRSM       25639 3520 | 1.05x z= +1.8( 2) | +0.58p | 1.02x    1/41 | 163.6mb | 60.6% 0.413 +17.6p
+B_ZL S3_GLUE_LRS         17049 6654 | 1.06x z= +1.7( 4) | +0.38p | 1.26x     0/4 | 117.4mb | 81.5% 0.621 +14.5p
+--------------------------------------------------------------------------------------------------------------
+B_IT S0_RAW_EVA          22797 4813 | 1.04x z= +1.5( 4) | +0.28p | 1.41x    0/13 | 133.7mb | 67.1% 0.502 +16.1p
+B_IT S1_CUT_LRS          25173 3759 | 1.06x z= +2.4( 0) | -0.06p | 1.13x    1/41 | 163.3mb | 62.5% 0.427 +17.3p
+B_IT S2_CUT_NYLRSM       25358 3612 | 1.08x z= +2.9( 0) | +0.05p | 1.15x    1/42 | 162.5mb | 61.0% 0.421 +17.3p
+B_IT S3_GLUE_LRS         16887 6703 | 1.08x z= +2.6( 0) | +0.04p | 1.47x     0/4 | 116.4mb | 81.6% 0.627 +14.2p
+
+--- 3. Concrete Anchor Check (`f85r1.4-.6`: `olshedy` vs `ol shedy`) ---
+  f85r1.4 RAW    : odeedaiin qokechy daiin chekchy olshedy qokeedy doltshdy otar
+  f85r1.4 CUT_LRS: odeedaiin qokechy daiin chekchy ol shedy qokeedy dol tshdy otar
+  f85r1.5 RAW    : tchedy kchedy qodaiin olkeedy oraiin olshedy okchy kedy
+  f85r1.5 CUT_LRS: tchedy kchedy qodaiin ol keedy or aiin ol shedy okchy
+  f85r1.6 RAW    : roraiin shey pchey qokeey chor ol shedy
+  f85r1.6 CUT_LRS: ror aiin shey pchey qokeey chor ol shedy

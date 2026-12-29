@@ -44,7 +44,7 @@ Signs    Where the signs of the row and of ring 4 stand in the words of the hand
           last), and the words of the wheel cut into start, core and ending with how often hand 1 writes each.
 Merged    Nothing; k and t, ch and sh stay apart. In the tables in the order of the wheel f and p are one
           sign (the ninth place of the row has f twice and p twice).
-Known     The seam (docs/FAKTA.md D1, D15), the three shapes of the cores in k (D2), the bare cores in ch
+Known     The seam (docs/FACTS.md D1, D15), the three shapes of the cores in k (D2), the bare cores in ch
           (D3), the weak seam of hand 1 (H11), the seam broken at the end of the line (E1), and the bits the
           parts share (D19) are known; the tables are not findings.
 Pictures  ../images/spojeni/: casti_*, uvnitr_*, glyfy_*, mezi_*, radek_*, kolo_*, dvojice_*, role_*,
@@ -263,7 +263,7 @@ def show_sizes(samples: list[Sample]) -> None:
 
 def show_shared_bits(samples: list[Sample]) -> None:
     print("## Jak silná je která vazba\n")
-    print(f"Bity, které o sobě řádek a sloupec tabulky říkají, nad touž tabulkou se sloupci rozdanými znovu ({SHUFFLES} rozdání). Jak je psán / samostatná slova. Známé: `docs/FAKTA.md` D19 (začátek a jádro 0,58, jádro a koncovka 0,90 až 1,01, koncovka a začátek dalšího slova 0,04 až 0,12), D1 (šev), E1 (přes konec řádku nic).\n")
+    print(f"Bity, které o sobě řádek a sloupec tabulky říkají, nad touž tabulkou se sloupci rozdanými znovu ({SHUFFLES} rozdání). Jak je psán / samostatná slova. Známé: `docs/FACTS.md` D19 (začátek a jádro 0,58, jádro a koncovka 0,90 až 1,01, koncovka a začátek dalšího slova 0,04 až 0,12), D1 (šev), E1 (přes konec řádku nic).\n")
     print("| tabulka | " + " | ".join(f"ruka {hand}" for hand in HANDS) + " |")
     print("|---|" + "---|" * len(HANDS))
     for key, names in TABLES.items():

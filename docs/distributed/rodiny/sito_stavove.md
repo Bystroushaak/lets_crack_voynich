@@ -62,7 +62,7 @@ The drift along the line that the manuscript has can be produced by a wheel that
 
 - Scripts: `scripts/archive/sito_stateful.py` (`--measure fingerprints`, `--fixed-start`), `scripts/archive/fingerprints.py`, `scripts/archive/fingerprints_report.py` (the total of the whole run).
 - Printouts: `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt` (36 measures), `data/results/2026-10-16_sito_stateful/2026-10-16_fingerprints/fingerprints_run.txt` (fingerprints of the manuscript, check, trial piece), `data/results/2026-10-16_fingerprints_report/fingerprints_report_run.txt` (the whole run with a fixed start).
-- FAKTA: I128 in the [measurement tables](../../FAKTA.md); the fingerprints stand on lines D1, D2, D18, E1, I95, I96, I101, I112.
+- FAKTA: I128 in the [measurement tables](../../FACTS.md); the fingerprints stand on lines D1, D2, D18, E1, I95, I96, I101, I112.
 - Write-up: [sieve with a state](../../archiv/EXPERIMENTY_do_2026-10-29.md#sito-se-stavem-i128).
 
 Status: **done** for the 36 measures and for fingerprints with a fixed start (16 Oct); the measure from fingerprints as a judge without a fixed start is being built.

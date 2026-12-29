@@ -1,4 +1,4 @@
-# Before an obstacle (right margin, drawing) a third of the cores is missing and does not return; the paragraph end keeps the core and lacks `q`
+# At the right margin a third of the cores is missing and does not return; weaker before a drawing and at the paragraph end, where `q` is missing too
 
 ```toml
 datum = "2026-12-26"
@@ -11,7 +11,7 @@ nula = "The same number of words dealt from inside lines, and dealt with the sam
 kontrola = "Plants calibrated for the line end (core left out: e in coreless words z +31; core and run left out: q in front z +7); before a drawing the q trace has a plant of only +2, not judgeable."
 skript = "data/results/2026-12-26_lab_core_at_stop/machine.py"
 verdikt = "partly"
-vysledek = "Before the right margin and a drawing in a line 45 % of words have no core against 23 % inside (z -22.4 / -25.0 at the line end); the coreless words there are not cored words with the core left out; the paragraph end keeps the core and lacks q (7.5 vs 23.4 %)."
+vysledek = "Before the right margin and a drawing in a line 45 % of words have no core against 23 % inside (z -22.4 / -25.0 at the line end); the coreless words there are not cored words with the core left out; the paragraph end has the core in 75 % of words against 85 / 84 % for words of the same length (z -6.7 / -5.6) and lacks q in front (7.5 / 6.2 % against 23.5)."
 fakta = ["I686"]
 skripty = ["data/results/2026-12-26_lab_core_at_stop/machine.py"]
 soubory = ["data/results/2026-12-26_lab_core_at_stop/run.txt"]
@@ -45,16 +45,16 @@ Imported from the astrolab lab (run runs/fable_astrolab/2026-12-26_core_at_stop)
 
 ## Verdict
 
-1. **HOLDS (description, B and A, three sections):** before an obstacle, that is at the right margin and before a drawing in a line, 45 % of words have no core against 23 % inside. It is not a fall along the line (last-but-one word `76 %`), it is one word. Behind the obstacle the cores do not return: after a drawing `77 %`, first word of the next line `66 %`.
-2. **`I685` has two halves:** the loss of words with `e` (`46 -> 20 %`) is half the missing core and half the missing run in words that keep the core (`59 -> 35 %`).
+1. **HOLDS (description, B and A, three sections):** the last word of a line has no core in 45 % against 23 % inside, even against words of the same length (`z -16`). It is not a fall along the line (last-but-one `76 %`), it is one word. Before a drawing in B it is mostly the shortness of the word (same lengths `z -2.7 / -2.4`). The cores do not return: after a drawing `77 %`, first word of a line `66 %`.
+2. **`I685` has two halves:** the loss of words with `e` (`46 -> 20 %`) is half the missing core and half the missing run in words that have a core (`59 -> 35 %`).
 3. **FALLS (calibrated, line end):** words without a core at the margin are not cored words from which the hand left out the core and kept the front. Neither a run of `e` nor `qo` is left of them. They are the same coreless words as inside (`ol`, `al`, `dal`, `daiin`) in their margin form, and bare ends (`am`, `dy`, `y`). Before a drawing not judgeable.
-4. **The paragraph end is another event:** the core stays (`75 %`) and the run almost too, but `q` in front is a third (`7.5 / 6.2 %` against `23.5`). In A the cores are missing there (`59 %`).
+4. **CORRECTION (assessment by the wheel agent; it stood in the table and I overlooked it):** the paragraph end does not keep the core. Its words are long (5.5 signs) and against words of the same length they have a core in `75 %` against `85 / 84` (`z -6.7 / -5.6`). Special there is only `q` in front: `7.5 / 6.2 %` against `23.5`.
 5. **TRACE (about 60 words):** before a drawing `t` among `k` and `t` is `17 / 15 %` against `34` (`z -3.3 / -3.8`).
 
-**Forced condition:** whether a word gets a core is not decided by the plaintext, because the plaintext knows nothing of the margin and the drawing. A machine with the letter in the core reads, before an obstacle, another distribution of letters than elsewhere. Either a word with a core and one without are interchangeable for the reader, or the last word before an obstacle carries no message. The first word of a line shows the same from the other side (`66 %`).
+**Forced condition:** whether a word gets a core is not decided by the open text, because that knows nothing of the margin and the drawing. A machine with the letter in the core reads, before an obstacle, another distribution of letters than elsewhere. Either a word with a core and one without are interchangeable for the reader, or the last word before an obstacle carries no message. The first word of a line shows the same from the other side (`66 %`).
 
-**New hypothesis:** words with a core and without one are two sources on the wheel, and before an obstacle the hand reaches for the shorter. Test: stems of last words without a core against stems of coreless words inside (the mixture of `margin_ledger`), and regularity of when the hand switches source inside a line.
+**New hypothesis:** words with a core and without one are two sources on the wheel, and before an obstacle the hand reaches for the shorter. Test: stems of last words without a core against stems of coreless words inside (the mixture from `margin_ledger`), and the regularity of when the hand switches source inside a line.
 
-**Limits:** core by a plain pattern, run = `e` anywhere in the word; the steps leave the front in place; lines of 4 or more words; ZL and IT are not independent.
+**Limits:** core by a plain pattern, run = `e` anywhere in the word; the steps leave the front in place; the condition assumes that the word is given before the place (plain line wrapping does not explain it: first words of lines have fewer cores, not more); lines of 4 or more words; ZL and IT are not independent.
 
 Review note (26 Dec 2026, wheel agent, own recount): the paragraph end does lose the core when compared with words of the same length (z -6.3); points 1 and 4 above hold for q only. Before a drawing the loss in B is mostly word shortness (same length z -2.0 to -3.6), stronger in A. See I686.

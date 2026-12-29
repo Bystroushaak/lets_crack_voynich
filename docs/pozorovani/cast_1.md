@@ -56,7 +56,7 @@
 
 **f8v.** `chol chol` (f8v.5), `chol chol chol` (f8v.8). `chaiin shaiin` (f8v.3), the same pair as f4v.3. A one-word line `sorain` (f8v.11) and right after it a line beginning `pchar` (f8v.12): it looks like a paragraph boundary without an empty line. `ry` at the end of a line: f8v.7, f8v.15.
 
-**f9r.** In the header the quire changes ([A → B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)). In the text I saw no sharp change; the same words (`chol`, `cthy`, `daiin`, `otaiin`).
+**f9r.** In the header the quire changes ([A → B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b)). In the text I saw no sharp change; the same words (`chol`, `cthy`, `daiin`, `otaiin`).
 
 **f9v.** The first line packed with `p`/`f`: `fochor oporody opy ... qopchypcho qofol ... cfhol` (f9v.1); a second such line inside the page: `pchor ypcheey qotor ypchy olcfholy` (f9v.5). `toldy` (f9v.4), `ytoldy` (f9v.9; already f2r.6).
 
@@ -126,7 +126,7 @@
 
 **f25v.** `daiin` twice to three times in a line, anywhere: f25v.2 (three times), f25v.3, f25v.4, `daiin daiin` (f25v.5).
 
-**f26r / f26v — [hand 2](../../PISARI.md#who-wrote-what), language B.** The change is visible from the first line. Almost every second word ends in `-edy`: `ykecthey chedy ytedy dy checthedy` (f26r.2), `qokedy cheos ytedy qokedy ytedy chekedy` (f26r.4), `shedy eedy eedy` (f26r.5), `qokeedy qokedy` (f26r.5, f26r.8), `qotedy qotedy opchedy` (f26v.5). The words `chol`, `chor`, `cthy`, `sho`, which were on every previous page, vanished; instead of `cho-`/`sho-` there is `che-`/`she-`. `s aiin` (f26r.3, f26r.7, f26v.8) and `dar` (f26v.3, f26v.6 twice, f26v.7) were added. On f26v almost every line begins with `p`/`t`: `pchedar` (.1), `pchdar` (.3), `toeedy` (.6), `pchedy` (.7), `tchedy` (.8). Unique form `aihe` (f26v.2).
+**f26r / f26v — [hand 2](../../SCRIBES.md#who-wrote-what), language B.** The change is visible from the first line. Almost every second word ends in `-edy`: `ykecthey chedy ytedy dy checthedy` (f26r.2), `qokedy cheos ytedy qokedy ytedy chekedy` (f26r.4), `shedy eedy eedy` (f26r.5), `qokeedy qokedy` (f26r.5, f26r.8), `qotedy qotedy opchedy` (f26v.5). The words `chol`, `chor`, `cthy`, `sho`, which were on every previous page, vanished; instead of `cho-`/`sho-` there is `che-`/`she-`. `s aiin` (f26r.3, f26r.7, f26v.8) and `dar` (f26v.3, f26v.6 twice, f26v.7) were added. On f26v almost every line begins with `p`/`t`: `pchedar` (.1), `pchdar` (.3), `toeedy` (.6), `pchedy` (.7), `tchedy` (.8). Unique form `aihe` (f26v.2).
 
 **f27r — back to hand 1, language A.** There is no `-edy` even once; back are `chol`, `chy`, `chey`, `dain`, `dam`: `chol shy keol chol chy shol chy daiin chey dam` (f27r.3). A lone `t`: `chy t chols` (f27r.6), `chy t chol dy t chey` (f27r.8). A one-word last line `otchodeey` (f27r.13).
 
@@ -187,7 +187,7 @@
 
 ## What changes and when
 
-1. **[Language A → B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) ([hand 1 → 2](../../PISARI.md#who-wrote-what)) is visible at once.** f25v → f26r, f30v → f31r, f32v → f33r: `-edy` arrives (`chedy`, `qokedy`, `shedy`, `otedy`), `che-`/`she-` instead of `cho-`/`sho-`, `s aiin`, `ar`, and `chol`, `chor`, `cthy`, `sho` vanish. The return B → A (f26v → f27r, f31v → f32r, f34v → f35r) is just as sharp. `daiin` survives in both.
+1. **[Language A → B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) ([hand 1 → 2](../../SCRIBES.md#who-wrote-what)) is visible at once.** f25v → f26r, f30v → f31r, f32v → f33r: `-edy` arrives (`chedy`, `qokedy`, `shedy`, `otedy`), `che-`/`she-` instead of `cho-`/`sho-`, `s aiin`, `ar`, and `chol`, `chor`, `cthy`, `sho` vanish. The return B → A (f26v → f27r, f31v → f32r, f34v → f35r) is just as sharp. `daiin` survives in both.
 2. **B is not one.** f26r–f26v and f31r–f31v (quire D): `-edy`/`-eedy`, `qokeey`, long `e`, `ok-`. f33r–f34v (quire E): `-dy` right after a consonant (`chdy`, `kchdy`, `shdy`), `-ar`/`-al`, `ar aiin`, line endings in `-am`, words beginning with `l`. The header is the same (hand 2, B), only the quire changes.
 3. **Within A every page has its "colour" of endings**, without the header changing: `-m`/`-g` on f3r, f3v, f17r, f24r, f24v (on f4r it vanishes); `-chy` on f13r; `dy`/`ty` on f14v; `-aiin` on f15r and f35r; `-or` on f15v; `-eol`/`-eor`/`ok-` on f17v; `qok-` on f18v; `-ey` on f20r and f30r; `g` + `dal`/`dam`/`ol` on f23r–f23v; `-ain` on f25r; `-oiin` on f28v and f37v; clusters of consonants on f27v. Recto and verso of the same folio tend to be similar (f3r/f3v, f23r/f23v, f24r/f24v), but not always (f17r/f17v).
 4. **A change of quire without a visible change of the text:** A → B on f9r, C → D on f25r (here only the cluster `-ain`, otherwise the same words). A change of text without a change of the header: f17v, f27v, f30r.

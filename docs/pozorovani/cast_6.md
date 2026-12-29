@@ -2,7 +2,7 @@
 
 Read by eye, in blocks of about 150 lines, from the first line to the last. No counting by machine; the words "always / usually / several times / once" mean "what I saw while reading".
 
-Range: f106r, f106v, f107r, f107v, f108r, f108v, f111r, f111v, f112r, f112v, f113r, f113v. Folios f109 and f110 are not in the file (after f108v.53 comes f111r.1 right away). The header is the same on all twelve pages: stars/recipes, [hand 3](../../PISARI.md), [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), quire T. In the whole part there is not a single `[popisek]`, `[kruh]` or `[paprsek]`, and inside the pages there is no empty line; paragraphs are therefore not marked in the file, and the paragraph boundaries below are my guess (a short line + the following line starting with `p`/`t`/`k`/`f`).
+Range: f106r, f106v, f107r, f107v, f108r, f108v, f111r, f111v, f112r, f112v, f113r, f113v. Folios f109 and f110 are not in the file (after f108v.53 comes f111r.1 right away). The header is the same on all twelve pages: stars/recipes, [hand 3](../../SCRIBES.md), [language B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b), quire T. In the whole part there is not a single `[popisek]`, `[kruh]` or `[paprsek]`, and inside the pages there is no empty line; paragraphs are therefore not marked in the file, and the paragraph boundaries below are my guess (a short line + the following line starting with `p`/`t`/`k`/`f`).
 
 ## Reading diary
 
@@ -154,4 +154,4 @@ Range: f106r, f106v, f107r, f107v, f108r, f108v, f111r, f111v, f112r, f112v, f11
 - The line f111v.33 is entirely off: `y sheeil ?oair ain okan sheain y qokan chan aman cheal char`. Three `-an` words and `aman`, which are not found elsewhere.
 - f107r.49 `o alain aikhy chkain okair chtl lkaiin okair chtl raithty`: a repeated pair with the vowelless `chtl` and two words with `i` before gallows in one line.
 - f113v.22: five times `okaiin` in one line.
-- No [labels](../../VLASTNOSTI.md#labels-and-pictures), circles or rays in the whole part; so there was nothing to compare with the ordinary text.
+- No [labels](../../PROPERTIES.md#labels-and-pictures), circles or rays in the whole part; so there was nothing to compare with the ordinary text.

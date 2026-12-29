@@ -1,5 +1,5 @@
 """
-Three tests proposed by the "typologist" and "coder" agents (docs/hypotezy_agenti/), 2 Oct 2026.
+Three tests proposed by the "typologist" and "coder" agents (docs/archiv/hypotezy_agenti/), 2 Oct 2026.
 
 1. Order broken at a long distance: held-out bits the word `gap` places back adds to a word, for gaps up to
    300 inside one page, minus the page shuffled. A text written out of order by a fixed rule has a spike at

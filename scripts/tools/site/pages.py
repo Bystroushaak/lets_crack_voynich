@@ -25,12 +25,19 @@ from tools.site.markdown import Document
 from tools.site.paths import natural_key
 from tools.site.config import FOLDER_PAGE
 from tools.site.paths import relative_href
+from tools.site.paths import document_out_path
 from tools.site.config import TOC_MAX_LEVEL
 from tools.site.markdown import SearchSection
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 STYLE = (ASSETS / "style.css").read_text(encoding="utf-8")
 SCRIPT = (ASSETS / "site.js").read_text(encoding="utf-8")
+REDIRECT_TEMPLATE = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved · {site}</title>
+<link rel="canonical" href="{href}"><meta http-equiv="refresh" content="0; url={href}">
+<script>location.replace("{href}" + location.hash);</script></head>
+<body><nav></nav><p>This page has moved to <a href="{href}">{title}</a>.</p></body></html>
+"""
 
 
 class Pages:
@@ -63,6 +70,25 @@ class Pages:
     def write_assets(self) -> None:
         self.write_text(f"{SITE_DIR}/a/style.css", STYLE)
         self.write_text(f"{SITE_DIR}/a/site.js", SCRIPT)
+
+    def write_redirects(self) -> None:
+        """
+        A page at the address of each document renamed in `config.REDIRECTS` that sends the reader to its new name,
+        fragment kept. The old file may stay as a note for GitHub when it is in
+        `config.GIT_ONLY_FILES`. Fails when the old document is still on the site or the new one is not a document of the site.
+        """
+        titles = {document.source: document.title for document in self.documents}
+        for old, new in config.REDIRECTS.items():
+            if (config.ROOT / old).exists() and old not in config.GIT_ONLY_FILES:
+                raise ValueError(f"redirect from {old}, which still exists on the site")
+            if new not in titles:
+                raise ValueError(f"redirect from {old} to {new}, which is not a document of the site")
+
+            out = document_out_path(old)
+            href = relative_href(out, document_out_path(new))
+            page = REDIRECT_TEMPLATE.format(site=SITE_NAME, href=href, title=html.escape(titles[new]))
+            self.navigation_texts.setdefault("<nav></nav>", sha256_of(b"<nav></nav>"))
+            self.pages[out] = (self.write_text(out, page), self.navigation_texts["<nav></nav>"])
 
     def write_page(self, out: str, title: str, body: str, toc: str = "", wide: bool = False) -> None:
         root_prefix = relative_href(out, ".") + "/" if "/" in out else ""
@@ -246,15 +272,33 @@ def build_menu(documents: list[Document], created: dict[str, datetime]) -> list[
         if folder.path in config.NEWEST_FIRST_FOLDERS:
             folder.documents.sort(key=lambda document: created[document.source], reverse=True)
             folder.documents.sort(key=lambda document: document.source not in config.FOLDER_LEADS)
-    for document in placed:
-        path, previous = config.MENU_PLACEMENTS[document.source]
-        neighbours = folders[path].documents
-        neighbours.insert([neighbour.source for neighbour in neighbours].index(previous) + 1, document)
+    place_documents(folders, placed)
     roots.sort(key=folder_rank)
     for root in roots:
         collect_outs(root)
 
     return roots
+
+
+def place_documents(folders: dict[str, MenuFolder], placed: list[Document]) -> None:
+    """
+    Put every document of `MENU_PLACEMENTS` right after its neighbour, which may itself be a placed document.
+    """
+    pending = list(placed)
+    while pending:
+        waiting = []
+        for document in pending:
+            path, previous = config.MENU_PLACEMENTS[document.source]
+            neighbours = folders[path].documents
+            sources = [neighbour.source for neighbour in neighbours]
+            if previous in sources:
+                neighbours.insert(sources.index(previous) + 1, document)
+            else:
+                waiting.append(document)
+        if len(waiting) == len(pending):
+            names = ", ".join(document.source for document in waiting)
+            raise ValueError(f"menu placement after a document that is not in the folder: {names}")
+        pending = waiting
 
 
 def titled_ancestors(path: str) -> list[str]:

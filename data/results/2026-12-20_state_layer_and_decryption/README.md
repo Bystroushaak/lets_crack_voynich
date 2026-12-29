@@ -19,7 +19,7 @@ data_v_gitu = true
 vyplneno = "20 Dec 2026"
 ```
 
-Pre-registered in [plan.md](plan.md) before placing [state_layer_and_decryption.py](state_layer_and_decryption.py) in this directory; wording, dropped-character rates in 2A, top-425 word null and book-likeness metrics in Part 3 refined after review. Builds on seam facts [I90](../../../docs/FAKTA.md) / [I145](../../../docs/FAKTA.md), [I605](../2026-12-19_sh_forward_qo/README.md), [I606](../2026-12-20_twotrack_quadrants/README.md), [I607](../2026-12-20_end_forward_e/README.md), and [I608](../2026-12-20_shift_and_wheel_1234/README.md).
+Pre-registered in [plan.md](plan.md) before placing [state_layer_and_decryption.py](state_layer_and_decryption.py) in this directory; wording, dropped-character rates in 2A, top-425 word null and book-likeness metrics in Part 3 refined after review. Builds on seam facts [I90](../../../docs/FACTS.md) / [I145](../../../docs/FACTS.md), [I605](../2026-12-19_sh_forward_qo/README.md), [I606](../2026-12-20_twotrack_quadrants/README.md), [I607](../2026-12-20_end_forward_e/README.md), and [I608](../2026-12-20_shift_and_wheel_1234/README.md).
 
 ## 1. Part 1 — Gallows Prefix Tendency (`{qo-, o-, BARE}` + `sh` Override)
 

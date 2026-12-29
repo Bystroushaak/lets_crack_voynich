@@ -181,5 +181,5 @@ What follows:
 What does not follow:
 
 - It does not follow that the text has content. No correction changes an ordinary word into another ordinary word. Corrections of one sign are equally well explained by the scribe correcting a shape that went wrong for him, or by his watching the rules of word composition.
-- Nor does the opposite follow. Few corrections fit [text without content](../../HYPOTEZY.md#procedure-without-readable-content), but also a fair copy carefully copied from a draft, where errors were dealt with elsewhere. The erased word f78r.29 and the written-in sign f81v.13 show that the scribe had some idea of what is correct at the place; whether that idea came from an exemplar or from the rules of word formation cannot be told from the scan.
+- Nor does the opposite follow. Few corrections fit [text without content](../archiv/HYPOTHESES_2026-10-29.md#procedure-without-readable-content), but also a fair copy carefully copied from a draft, where errors were dealt with elsewhere. The erased word f78r.29 and the written-in sign f81v.13 show that the scribe had some idea of what is correct at the place; whether that idea came from an exemplar or from the rules of word formation cannot be told from the scan.
 - The reading of the original signs under the corrections is not reliable. For that multispectral images would be needed, not these scans.

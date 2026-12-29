@@ -2,7 +2,7 @@
 
 > !! **Candidate.** A word of the manuscript can be cut into ten small places, but those places are not free. It behaves like three larger parts: a front piece, a count of `e` and a back piece. The front piece has about seventeen ordinary settings, the back about fifteen, the count of `e` three. But even these three parts are not independent: the front piece shares 0.56 to 0.74 bits with the back. Two discs of seventeen positions and a small counter are therefore a description of the shape of a word, not evidence of an aid.
 
-*Observation, 2 Oct 2026. RemoteFox's assignment: [is a word a row of small rings, each with a couple of positions](../archiv/EXPERIMENTY_do_2026-10-29.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Measured on the paragraph text of [hands 1, 2 and 3](../../PISARI.md) in the transcription `data/ZL3b-n.txt`. Script `scripts/archive/analysis/slot_rings.py`, outputs `data/results/2026-10-02_slot_rings/slot_rings_run.txt` (ten places, neighbouring words, line margins, f49v) and `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt` (front and back piece). The cipher built on the result is in `docs/hypotezy_agenti/mechanismus.md`, section M7.*
+*Observation, 2 Oct 2026. RemoteFox's assignment: [is a word a row of small rings, each with a couple of positions](../archiv/EXPERIMENTY_do_2026-10-29.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Measured on the paragraph text of [hands 1, 2 and 3](../../SCRIBES.md) in the transcription `data/ZL3b-n.txt`. Script `scripts/archive/analysis/slot_rings.py`, outputs `data/results/2026-10-02_slot_rings/slot_rings_run.txt` (ten places, neighbouring words, line margins, f49v) and `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt` (front and back piece). The cipher built on the result is in `docs/archiv/hypotezy_agenti/mechanismus.md`, section M7.*
 
 Run from the directory `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/slot_rings.py` (everything) or with the argument `pieces` (only the front and back piece).
 
@@ -186,7 +186,7 @@ How many bits a place of a word says about the place of the next word of the sam
 | final sign → gallows of the next | 0.029 | 0.077 | 0.060 |
 | y → gallows of the next | 0.021 | 0.072 | 0.064 |
 
-The tie goes from the back places of a word to the beginning of the next word. For hands 2 and 3 it is 0.12 to 0.14 bits, for hand 1 only 0.02. It is the [seam](../../VLASTNOSTI.md#seam-between-words) known from elsewhere (`docs/pozorovani/hranice_slov.md`), here spelled out by places.
+The tie goes from the back places of a word to the beginning of the next word. For hands 2 and 3 it is 0.12 to 0.14 bits, for hand 1 only 0.02. It is the [seam](../../PROPERTIES.md#seam-between-words) known from elsewhere (`docs/pozorovani/hranice_slov.md`), here spelled out by places.
 
 The same place in neighbouring words is almost not held:
 
@@ -267,7 +267,7 @@ What this description holds and what it does not:
 
 What remains of it as an honest claim: the order of magnitude fits (a disc with 15 to 25 positions is what would fit on a page of the size of f57v and what the shape of a word asks for), the exact number 17 proves nothing.
 
-**A test by cipher.** A cipher built exactly on this (a syllable per word, the beginning of the syllable chosen by the front piece, the rest of the syllable by the count of `e` and the back piece) is measured in `docs/hypotezy_agenti/mechanismus.md`, section "[M7. Two discs of seventeen and the e counter](../hypotezy_agenti/mechanismus.md#m7-two-discs-of-seventeen-and-a-counter-of-e)". The result on 50 texts (`data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, medians):
+**A test by cipher.** A cipher built exactly on this (a syllable per word, the beginning of the syllable chosen by the front piece, the rest of the syllable by the count of `e` and the back piece) is measured in `docs/archiv/hypotezy_agenti/mechanismus.md`, section "[M7. Two discs of seventeen and the e counter](../archiv/hypotezy_agenti/mechanismus.md#m7-two-discs-of-seventeen-and-a-counter-of-e)". The result on 50 texts (`data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, medians):
 
 | | disc turned once per sheet | both discs turn after every word | manuscript |
 |---|---|---|---|

@@ -92,7 +92,7 @@ In addition T115 (Turn after every letter) is his theory without the field `remo
 | T072 | 1. Corpora and the measurement system | Into the set of measures | the set of measures of machines, obsolete |
 | T073 | 1. Corpora and the measurement system | The measure of linkage | the measure of linkage; axiom "words do not link" |
 | T074 | 2. The line and its start | A letter at the start of a line | the statistic of a letter at the start of a line, outside the plan |
-| T075 | 3. Machines and ciphers | [Seam](VLASTNOSTI.md#seam-between-words) after the first sign | the seam after the first sign (D18), a statistic outside the plan; the seam as a fingerprint of the wheel is T147 |
+| T075 | 3. Machines and ciphers | [Seam](PROPERTIES.md#seam-between-words) after the first sign | the seam after the first sign (D18), a statistic outside the plan; the seam as a fingerprint of the wheel is T147 |
 | T076 | 3. Machines and ciphers | A letter per word with homophones | the homophone cracker; homophones are built into the wheel (canon point 5), obsolete |
 | T077 | 3. Machines and ciphers | A grid outside the period test | the grid, obsolete |
 | T079 | 4. Outside anchor points | The herbal in full resolution | the herbal and pairs from people, nobody since 13 Oct, outside the plan |

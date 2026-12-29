@@ -1,0 +1,76 @@
+============================================================================================================
+M146: RING 4 (`R4`) WORD-START INVENTORY & RADIAL OUTWARD MAPPING (`R4 -> R3 / R2 / R1`) ON LITERAL `f57v`
+============================================================================================================
+
+--- PART 1: `R4` SINGLE-SIGN COPY COUNTS vs MANUSCRIPT WORD-START / WORD-END FREQUENCIES ---
+Sign   R4# |  B_st% B-q_st% B_end% B_all% |  A_st% f66_st%  H4_st%
+--------------------------------------------------------------------------
+l        5 |   5.7%    5.7%  14.1%   5.5% |   0.0%    4.2%    0.0%
+s        4 |  11.4%   11.4%   2.4%   3.4% |   0.0%   17.9%    0.0%
+d        3 |   6.6%    6.6%   1.6%   7.4% |   0.0%   15.4%    0.0%
+y        3 |   4.2%    4.2%  45.1%   9.7% |   0.0%    4.9%    0.0%
+o        2 |  22.5%   40.1%   2.3%  11.5% |   0.0%   13.5%    0.0%
+r        2 |   1.7%    1.7%  14.0%   3.6% |   0.0%    1.2%    0.0%
+x        2 |   0.0%    0.0%   0.0%   0.0% |   0.0%    0.0%    0.0%
+k        1 |   3.1%    3.1%   0.2%   6.2% |   0.0%    5.6%    0.0%
+t        1 |   2.6%    2.6%   0.1%   3.2% |   0.0%    2.0%    0.0%
+f        1 |   0.3%    0.3%   0.1%   0.2% |   0.0%    0.7%    0.0%
+e        1 |   0.2%    0.4%   0.2%  12.0% |   0.0%    0.0%    0.0%
+m        1 |   0.0%    0.0%   2.4%   0.5% |   0.0%    0.0%    0.0%
+q        0 |  18.0%    0.0%   0.0%   3.6% |   0.0%   13.0%    0.0%
+c        0 |  15.3%   15.4%   0.0%   6.1% |   0.0%   17.4%    0.0%
+a        0 |   6.4%    6.4%   0.1%   7.8% |   0.0%    2.7%    0.0%
+p        0 |   1.8%    1.8%   0.1%   0.9% |   0.0%    1.2%    0.0%
+i        0 |   0.0%    0.0%   0.0%   6.2% |   0.0%    0.2%    0.0%
+n        0 |   0.0%    0.0%  17.0%   3.4% |   0.0%    0.0%    0.0%
+
+  Pearson r (`R4` copy count vs frequencies — all 18 signs / 12 signs on R4):
+    B word-START               : r_all18 = +0.097  |  r_onR4(12) = +0.364
+    B word-START (q-stripped)  : r_all18 = +0.214  |  r_onR4(12) = +0.193
+    B word-END                 : r_all18 = +0.385  |  r_onR4(12) = +0.400
+    B all chars                : r_all18 = +0.139  |  r_onR4(12) = +0.124
+    f66r word-START            : r_all18 = +0.276  |  r_onR4(12) = +0.518
+
+--- PART 2: RADIAL OUTWARD MAP FROM EACH `R4` WORD-START COPY (`+-15 deg` ON `R3`, `R2`, `R1`) ---
+R4[pl]    Deg Sign   | R3 (+-15d)                   | R2 (nearest) | R1 (+-15d)                      
+--------------------------------------------------------------------------------------------------------
+R4:8     10.0 e      | o d okeeod l                 | s            | soefchees l m sos okey          
+R4:9     17.0 f      | d okeeod l o                 | @170;        | soefchees l m sos okey          
+R4:10    24.2 s      | okeeod l o lkeeol            | @171;        | l m sos okey defo f             
+R4:11    31.8 y      | l o lkeeol                   | y            | sos okey defo f o               
+R4:12    38.2 l      | l o lkeeol                   | e            | okey defo f o rkedam            
+R4:13    46.6 k      | lkeeol dkedar                | o            | defo f o rkedam sh              
+R4:14    54.9 x      | dkedar                       | d            | o rkedam sh ofol                
+R4:15    62.1 l      | dkedar yf                    | r            | rkedam sh ofol sar              
+R4:16    69.5 r      | dkedar yf aros               | x            | sh ofol sar ddal                
+R4:19    99.4 o      | s y chedaiin                 | s            | yty s y daiir                   
+R4:20   106.2 s      | s y chedaiin                 | @170;        | yty s y daiir otey              
+R4:21   113.0 y      | chedaiin k                   | @171;        | y daiir otey dshdy              
+R4:22   121.7 t      | chedaiin k chety             | y            | daiir otey dshdy                
+R4:23   128.4 l      | k chety                      | e            | otey dshdy dkals                
+R4:24   137.3 s      | k chety x                    | o            | dshdy dkals oty pchchy          
+R4:25   146.2 d      | chety x                      | d            | dkals oty pchchy a              
+R4:26   153.1 y      | x deeodal                    | v            | oty pchchy a r                  
+R4:27   162.2 d      | x deeodal vo                 | x            | pchchy a r opaiin               
+R4:33   274.9 x      | aiin otal daro               | s            | shkeal dydas o k                
+R4:34   281.9 s      | otal daro v                  | @171;        | dydas o k sher                  
+R4:35   286.1 l      | otal daro v                  | @171;        | dydas o k sher                  
+R4:0    300.6 o      | daiin v                      | @172;        | v k sher saiin                  
+R4:2    315.2 l      | daiin otey                   | l            | v saly soeos saiin              
+R4:3    323.2 r      | daiin otey ofchey            | r            | v saly soeos vs                 
+R4:4    330.3 m      | otey ofchey                  | v            | saly soeos vs ar                
+R4:6    354.8 d      | shes o d                     | @169;v       | okees o d soefchees             
+
+--- PART 3: `R4` START -> `R3`/`R1` CONTINUATION ALIGNMENT (`0 deg` vs `300x` ROTATION & `60x` SHUFFLED) ---
+Corpus / Target             Win | Lit3+% RotMu%  z(Rot)  p/300 |  Best% ShufB%  pShuf | Lit2+%
+----------------------------------------------------------------------------------------------------------
+PLANT_R4_RADIAL -> R1+R3     20 | 56.55% 47.25%   +1.93   5/300 | 57.98% 54.00%  2/60 | 91.42%
+REAL_B_ZL -> R3              20 | 31.39% 27.26%   +0.98  64/300 | 36.48% 34.92% 18/60 | 69.70%
+REAL_B_ZL -> R1              20 | 22.21% 24.38%   -0.59 219/300 | 33.60% 31.78% 12/60 | 75.83%
+REAL_B_ZL -> R1+R3           20 | 40.97% 38.91%   +0.50  92/300 | 46.97% 45.76% 20/60 | 88.40%
+REAL_B_ZL(-q) -> R1+R3       20 | 36.22% 37.91%   -0.36 194/300 | 47.04% 45.98% 28/60 | 88.07%
+REAL_B_IT -> R1+R3           20 | 41.05% 38.88%   +0.53  89/300 | 46.70% 45.89% 23/60 | 88.36%
+REAL_B_IT(-q) -> R1+R3       20 | 36.23% 37.82%   -0.35 192/300 | 46.75% 45.88% 22/60 | 87.93%
+f66r -> R1+R3                20 | 43.15% 38.81%   +1.13  44/300 | 47.98% 45.98% 13/60 | 87.10%
+f58r/v -> R1+R3              20 |  0.00%  0.00%   +0.00 300/300 |  0.00%  0.00% 60/60 |  0.00%
+Hand 4 -> R1+R3              20 |  0.00%  0.00%   +0.00 300/300 |  0.00%  0.00% 60/60 |  0.00%

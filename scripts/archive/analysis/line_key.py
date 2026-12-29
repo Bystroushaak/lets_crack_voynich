@@ -1,5 +1,5 @@
 """
-Three tests proposed by the "historian" agent (docs/hypotezy_agenti/historik.md), 2 Oct 2026.
+Three tests proposed by the "historian" agent (docs/archiv/hypotezy_agenti/historik.md), 2 Oct 2026.
 
 1. A wheel or table whose setting changes with every line and is noted by the first glyph of the line.
    Then lines that start with the same glyph share a key: the words INSIDE the line (first word left out)

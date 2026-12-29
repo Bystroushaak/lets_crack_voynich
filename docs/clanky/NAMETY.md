@@ -4,7 +4,7 @@ What we observed and did not find in the literature, so it might be worth writin
 
 Beware of the word "new". It means "we did not find it in the literature search", not "nobody has done it". The search (`docs/reserse/literatura_2026-10-01.md`, `docs/reserse/anchors.md`, `docs/reserse/word_order_literature.md`) went through articles and the public part of the voynich.ninja forum; the blogs of Emma May Smith and Marco Ponzi and the part of the forum behind a login it did not cover. The core of most of our findings is published; ours is usually a calibration on hundreds of texts and one extra test.
 
-**State as of 5 Oct 2026.** This page is aligned with the results of 3 to 5 Oct 2026 (`ZMENY.md`) and with four independent reviews of 5 Oct ([first](../pozorovani/recenze_2026-10-05_a.md), [second](../pozorovani/recenze_2026-10-05_b.md), [third](../pozorovani/recenze_2026-10-06.md), [fourth](../pozorovani/recenze_2026-10-06_b.md)). What changed on the page:
+**State as of 5 Oct 2026.** This page is aligned with the results of 3 to 5 Oct 2026 (`CHANGELOG.md`) and with four independent reviews of 5 Oct ([first](../pozorovani/recenze_2026-10-05_a.md), [second](../pozorovani/recenze_2026-10-05_b.md), [third](../pozorovani/recenze_2026-10-06.md), [fourth](../pozorovani/recenze_2026-10-06_b.md)). What changed on the page:
 
 - **Topics 1 to 9** have the same headings and order as before: by how strong and finished a topic is. Where a later result supplemented or weakened a topic, a paragraph "State as of 5 Oct 2026" stands at it. None of the nine fell entirely. Weakened are 2, 3, 4, 5 and 7; topic 1 holds with one debt in the measurement; of topics 8 and 9 a part moved into the new topics 12 and 10 and they are themselves now more sections than articles; topic 6 holds.
 - **Topics 10 to 15** are new, from the last three days. None has passed the literature search and only a part has passed review, so they are all weaker than the first four. The order is roughly by how firmly they stand.
@@ -19,7 +19,7 @@ Beware of the word "new". It means "we did not find it in the literature search"
 
 ## 1. Does the end of a word change the beginning of the next, or does it only choose the word?
 
-**What we saw.** The same core has different beginnings after different endings (`qok…` after `-y`, `ok…` after `-n`, bare `k…` after `-o`). We computed a [table "end of the previous × beginning" inside the same core](../pozorovani/hranice_slov.md#1-the-table-within-the-same-core), with what chance would give. The same word has `qo-` after `-y` in 52 %, otherwise in 17 %. [Across the end of a line the table is flat](../pozorovani/hranice_slov.md#3-only-within-a-line). And [a word that nothing follows](../archiv/EXPERIMENTY_do_2026-10-29.md#zavisi-koncovka-na-tom-jestli-za-slovem-neco-nasleduje) (a label, the end of a line) has different endings than the same word in the middle of a line. (`docs/FAKTA.md` D2, D4, D6, D7, D14, D16; in connection `docs/pozorovani/hranice_slov.md`.)
+**What we saw.** The same core has different beginnings after different endings (`qok…` after `-y`, `ok…` after `-n`, bare `k…` after `-o`). We computed a [table "end of the previous × beginning" inside the same core](../pozorovani/hranice_slov.md#1-the-table-within-the-same-core), with what chance would give. The same word has `qo-` after `-y` in 52 %, otherwise in 17 %. [Across the end of a line the table is flat](../pozorovani/hranice_slov.md#3-only-within-a-line). And [a word that nothing follows](../archiv/EXPERIMENTY_do_2026-10-29.md#zavisi-koncovka-na-tom-jestli-za-slovem-neco-nasleduje) (a label, the end of a line) has different endings than the same word in the middle of a line. (`docs/FACTS.md` D2, D4, D6, D7, D14, D16; in connection `docs/pozorovani/hranice_slov.md`.)
 
 **What is known.** That `qo-` goes after `-y` (Currier 1976). The dependence of the last sign on the first inside a line and the difference between A and B (Smith and Ponzi 2019). That the coupling across the end of a line disappears and that no generator produces it (Rozanova and Temerev 2026). The forward direction (Parisel 2026).
 
@@ -44,7 +44,7 @@ On the question "changes, or chooses" there is also one indirect piece of eviden
 
 ## 2. Voynich against five hundred texts: what no language has at once
 
-**What we saw.** 21 measured properties of the Voynich manuscript as an automatic test, [run on 503 texts](../archiv/EXPERIMENTY_do_2026-10-29.md#chova-se-nektery-skutecny-text-jako-voynich-sito-na-kazdem-textu) in 84 language groups (Latin and the national languages 1300–1500, but also Chinese, Vietnamese, Tibetan, Sanskrit, Celtic, Turkic, Bantu languages). The best text passes 9 of 18 general properties. None has two of the hard properties at once: Chinese by syllables has the signs and the word construction, but a strong word linkage; Sanskrit has the [seam](../../VLASTNOSTI.md#seam-between-words), but ordinary signs; the Celtic languages have a seam triggered by a word, not by a sign. (`docs/FAKTA.md` section M, G5, G6, E11.)
+**What we saw.** 21 measured properties of the Voynich manuscript as an automatic test, [run on 503 texts](../archiv/EXPERIMENTY_do_2026-10-29.md#chova-se-nektery-skutecny-text-jako-voynich-sito-na-kazdem-textu) in 84 language groups (Latin and the national languages 1300–1500, but also Chinese, Vietnamese, Tibetan, Sanskrit, Celtic, Turkic, Bantu languages). The best text passes 9 of 18 general properties. None has two of the hard properties at once: Chinese by syllables has the signs and the word construction, but a strong word linkage; Sanskrit has the [seam](../../PROPERTIES.md#seam-between-words), but ordinary signs; the Celtic languages have a seam triggered by a word, not by a sign. (`docs/FACTS.md` section M, G5, G6, E11.)
 
 **What is known.** Individual comparisons: words as syllables and the similarity to Chinese (Stolfi 1997–2002, Zattera 2022), few endings on each stem (Tiltman 1967, qualitatively), predictable spaces (Rozanova and Temerev 2026).
 
@@ -76,13 +76,13 @@ On the question "changes, or chooses" there is also one indirect piece of eviden
 - writing without vowels: consonant skeletons have 0.13–0.32;
 - [a script with several shapes per letter](../archiv/EXPERIMENTY_do_2026-10-29.md#skutecne-texty-prepsane-pismem-s-vice-tvary-na-pismeno) (free shapes, positional shapes, merging of letters): in none of eighteen did null linkage and the Voynich vocabulary come out together. Beware: for free shapes the measure of linkage loses power, so this point is weaker than the others.
 
-(`docs/FAKTA.md` F1, F11, F12, F13, F16, F17, section L; `docs/pozorovani/poradi_slov.md`.)
+(`docs/FACTS.md` F1, F11, F12, F13, F16, F17, section L; `docs/pozorovani/poradi_slov.md`.)
 
 **What is known.** The null linkage itself (Reddy and Knight 2011; Rozanova and Temerev 2026 with the same checks). Our measurement is largely an independent repetition by another method.
 
 **A caveat from 4 Oct 2026.** The null linkage holds for the text as written: after the careful splitting of fused words form B has 0.033 bit instead of 0.005 (between full words 0.006) and a vocabulary of 1,894 distinct words instead of 3,290, so the topic must say on which form of the text it stands (A19; [the manuscript with split fused words](../pozorovani/odlity_korpus.md)).
 
-**State as of 5 Oct 2026.** The caveat is sharper than it stood here. The number 0.033 already lies above the lowest of the real texts (0.020 among 503 texts; in the measurement by one route on 83 texts 0.012; [Properties, word order](../../VLASTNOSTI.md#word-order)), so the sentence "no text has it" holds only for the text as written and between full words (0.006). The comparison texts were not cut, so 0.033 against 0.020 is not a comparison with the same edit; that comparison has been done since the evening of 5 Oct, see the paragraph below. Form A rises only to 0.007. What holds after 5 Oct and what not:
+**State as of 5 Oct 2026.** The caveat is sharper than it stood here. The number 0.033 already lies above the lowest of the real texts (0.020 among 503 texts; in the measurement by one route on 83 texts 0.012; [Properties, word order](../../PROPERTIES.md#word-order)), so the sentence "no text has it" holds only for the text as written and between full words (0.006). The comparison texts were not cut, so 0.033 against 0.020 is not a comparison with the same edit; that comparison has been done since the evening of 5 Oct, see the paragraph below. Form A rises only to 0.007. What holds after 5 Oct and what not:
 
 - **The exclusions remeasured on the split text hold:** reshuffling of words and columns and filler cleanly, entries in abbreviation weakly and only between full words, because the cut itself produces a coupling between neighbouring cores ([exclusions after the cut](../pozorovani/vylouceni_po_rezu.md)).
 - **"The rest of the word adds nothing" is too strong.** The seam reaches the gallows of the next word (D18) and the measure "ending → next core" is, after the fix of the null, higher than we wrote (B about 0.112 instead of 0.082; [third review](../pozorovani/recenze_2026-10-06.md#4-the-measure-ending-next-core-has-a-null-that-does-not-hold-the-line-edges), the recomputation is a debt).
@@ -96,7 +96,7 @@ On the question "changes, or chooses" there is also one indirect piece of eviden
 
 ## 4. The abbreviation "beginning of a word + class of ending" as a test, not as a conjecture
 
-**What we saw.** [An abbreviated notation](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (the first two letters → core, the last letter → class of ending) over continuous text does not pass: the word linkage stays. Over a list in random order it passes 16 of 21 properties. (`docs/FAKTA.md` section L, `scripts/archive/head_ciphers.py`.)
+**What we saw.** [An abbreviated notation](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (the first two letters → core, the last letter → class of ending) over continuous text does not pass: the word linkage stays. Over a list in random order it passes 16 of 21 properties. (`docs/FACTS.md` section L, `scripts/archive/head_ciphers.py`.)
 
 **What is known.** The hypothesis of abbreviations is old (Feely 1943, Gibbs 2017, Davis 2022). Published tests measure only the sign entropy of real scribal abbreviations.
 
@@ -112,7 +112,7 @@ On the question "changes, or chooses" there is also one indirect piece of eviden
 
 ## 5. The line of writing drives the shape of the word
 
-**What we saw.** [The extra letter before the first word of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#podle-ceho-se-vybira-pismeno-navic) is chosen by the sign it attaches to (`y` before `t` in 93 %, `o` before `l` in 84 %). [A line avoids the beginning of the line above it](../archiv/EXPERIMENTY_do_2026-10-29.md#opisoval-pisar-z-radku-nad-sebou), by only one line. `p` and `f` [pile up in the first line of a paragraph](../archiv/EXPERIMENTY_do_2026-10-29.md#znaci-zdobne-p-f-zacatek-odstavce), also inside words, and never before `e`. (`docs/FAKTA.md` E12–E14, A12.)
+**What we saw.** [The extra letter before the first word of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#podle-ceho-se-vybira-pismeno-navic) is chosen by the sign it attaches to (`y` before `t` in 93 %, `o` before `l` in 84 %). [A line avoids the beginning of the line above it](../archiv/EXPERIMENTY_do_2026-10-29.md#opisoval-pisar-z-radku-nad-sebou), by only one line. `p` and `f` [pile up in the first line of a paragraph](../archiv/EXPERIMENTY_do_2026-10-29.md#znaci-zdobne-p-f-zacatek-odstavce), also inside words, and never before `e`. (`docs/FACTS.md` E12–E14, A12.)
 
 **What is known.** That the line is a unit (Currier, Vogt 2012), `-m` at the end of a line and `s-` at the beginning as spelling variants (Bowern and Lindemann 2021), `p/f` in the first lines of paragraphs.
 
@@ -140,11 +140,11 @@ End of the line:
 
 The end of a line does not carry an article by itself: the core (`-m` at the end of a line) is published and ours is mainly a negative result. It fits as a section of topic 11.
 
-**What is missing.** The search. And a calibration on manuscript lines of other texts: we do not know whether every scribe avoids the beginnings of the lines above; the project has no transcriptions that keep the original lines. A test that at the end of a line would distinguish a substitution from other words otherwise than by counts ([TODO](../../TODO.md#now), point 5).
+**What is missing.** The search. And a calibration on manuscript lines of other texts: we do not know whether every scribe avoids the beginnings of the lines above; the project has no transcriptions that keep the original lines. A test that at the end of a line would distinguish a substitution from other words otherwise than by counts ([TODO](../archiv/TODO_2026-11-06.md#now), point 5).
 
 ## 6. The parchment sheet as a unit in the herbal as well
 
-**What we saw.** In [herbal A](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) [pages of the same sheet](../archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) are closer by endings and rare words than a neighbouring folio from another sheet, in all seven quires. With the sheet what changes most are small spelling choices (the number of `e` before `y`, `a/o` before `l/r`), not word length. [The vocabulary has no slow drift](../archiv/EXPERIMENTY_do_2026-10-29.md#slovnik-stranek-pomaly-drift-nebo-obsah) in the reading order. (`docs/FAKTA.md` H5, H9, H10, section O.)
+**What we saw.** In [herbal A](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) [pages of the same sheet](../archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) are closer by endings and rare words than a neighbouring folio from another sheet, in all seven quires. With the sheet what changes most are small spelling choices (the number of `e` before `y`, `a/o` before `l/r`), not word length. [The vocabulary has no slow drift](../archiv/EXPERIMENTY_do_2026-10-29.md#slovnik-stranek-pomaly-drift-nebo-obsah) in the reading order. (`docs/FACTS.md` H5, H9, H10, section O.)
 
 **What is known.** Similarity inside a sheet (Stolfi 1999, Zandbergen, Layfield and Davis 2026). Layfield and Davis put the herbal aside and for the second quire have the result reversed.
 
@@ -162,7 +162,7 @@ One new caveat: herbal pages have a third of their lines interrupted by a drawin
 
 ## 7. Style follows the hand, not the "language"
 
-**What we saw.** [The basis of the writing is the same for all hands](../archiv/EXPERIMENTY_do_2026-10-29.md#pravidla-pisma-po-rukach); [the strength of the seam](../archiv/EXPERIMENTY_do_2026-10-29.md#je-sev-stejny-u-vsech-pisaru), `-am` at the end of a line and the preference for `aiin` differ by hand. Hand 3 writes [both forms of the text](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) and in both has its seam and its `-am`. Hands 2 and 3 form one group, hands 1, 4 and 5 another. (`PISARI.md`, `docs/FAKTA.md` H11, H12.)
+**What we saw.** [The basis of the writing is the same for all hands](../archiv/EXPERIMENTY_do_2026-10-29.md#pravidla-pisma-po-rukach); [the strength of the seam](../archiv/EXPERIMENTY_do_2026-10-29.md#je-sev-stejny-u-vsech-pisaru), `-am` at the end of a line and the preference for `aiin` differ by hand. Hand 3 writes [both forms of the text](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) and in both has its seam and its `-am`. Hands 2 and 3 form one group, hands 1, 4 and 5 another. (`SCRIBES.md`, `docs/FACTS.md` H11, H12.)
 
 **What is known.** Five scribes (Davis 2020), differences between A and B (Currier).
 
@@ -181,7 +181,7 @@ What is common to all hands, on the contrary, was added: words in `-ol`, `-or` a
 
 ## 8. Labels in the baths: figures yes, water no
 
-**What we saw.** A word from the label of a figure is on its own page by half more frequent than on the other pages of the same sheet; for the labels of pipes and water not. The shape of the word does not betray the kind of thing, and the same words stand at both. (`docs/FAKTA.md` I12, I13; pages `docs/popisky/PREHLED.md`.)
+**What we saw.** A word from the label of a figure is on its own page by half more frequent than on the other pages of the same sheet; for the labels of pipes and water not. The shape of the word does not betray the kind of thing, and the same words stand at both. (`docs/FACTS.md` I12, I13; pages `docs/popisky/PREHLED.md`.)
 
 **What is known.** That labels are rare words in `ok-/ot-` (Zandbergen 2026, Ponzi 2016).
 
@@ -193,7 +193,7 @@ What is common to all hands, on the contrary, was added: words in `-ol`, `-or` a
 
 ## 9. A word belongs to a word less than in a language
 
-**What we saw.** [The same stem on another sheet has the same ending](../archiv/EXPERIMENTY_do_2026-10-29.md#drzi-si-kmen-svou-koncovku-a-zacatek-na-jinem-archu) only in 28–35 % of what is possible above chance (texts typically 70 %). [Four of five ordinary longer words can be cut into two separately ordinary words](../archiv/EXPERIMENTY_do_2026-10-29.md#slepena-slova-je-slovo-nejmensi-jednotka) (texts one of eight). (`docs/FAKTA.md` G12, G11.)
+**What we saw.** [The same stem on another sheet has the same ending](../archiv/EXPERIMENTY_do_2026-10-29.md#drzi-si-kmen-svou-koncovku-a-zacatek-na-jinem-archu) only in 28–35 % of what is possible above chance (texts typically 70 %). [Four of five ordinary longer words can be cut into two separately ordinary words](../archiv/EXPERIMENTY_do_2026-10-29.md#slepena-slova-je-slovo-nejmensi-jednotka) (texts one of eight). (`docs/FACTS.md` G12, G11.)
 
 **What is known.** Slots in a word (Stolfi, Zattera 2022), unstable spaces (Rozanova and Temerev 2026).
 
@@ -298,7 +298,7 @@ To that an error in the measurement that the same review found: the manuscript w
 
 **What is missing.**
 
-- **The ranges stand on a single difference of two halves.** Build them from more pieces so that a piece outside the sample passes nearly everything ([TODO](../../TODO.md#1-corpora-and-the-measurement-system)).
+- **The ranges stand on a single difference of two halves.** Build them from more pieces so that a piece outside the sample passes nearly everything ([TODO](../archiv/TODO_2026-11-06.md#1-corpora-and-the-measurement-system)).
 - **The measures are not independent** (the seam is in the set five times in different forms; [measures](../distributed/korpusy/miry.md)) and the variance between texts of one machine is often larger than the differences between machines (the sheet S8 has by text 8 to 20 measures; second review). More than the count, the list of measures that fail says.
 - **A machine is cut by pieces learned on the manuscript** and the scribe's manual has tables read off the manuscript.
 - **The insides of machines O, P and W** have not passed review.
@@ -365,11 +365,11 @@ It overlaps with topic 13; it can be written as one methodological article of tw
 
 ## 15. Rules that must fall out of the procedure on their own: a cipher that aligns itself by the last sign
 
-**What we saw.** The starting point is not a measurement but an objection of RemoteFox from the practice of manual enciphering ([Properties of the cipher, execution](../archiv/SIFRA_2026-10-13.md#provedeni); [What is strange, the human side](../../DIVNE.md#the-human-side)): a scribe cannot keep several pages of rules in his head; the errors in mechanical work are seen neither by him nor by anyone else in the fifteenth century, statistics sees them today; and there was no reason to try. The regularities that the text keeps in all hands were thus guarded by nobody consciously. They must be a side effect of the procedure. From that the assignment: build a procedure in which they arise on their own, and measure it.
+**What we saw.** The starting point is not a measurement but an objection of RemoteFox from the practice of manual enciphering ([Properties of the cipher, execution](../archiv/SIFRA_2026-10-13.md#provedeni); [What is strange, the human side](../../STRANGE.md#the-human-side)): a scribe cannot keep several pages of rules in his head; the errors in mechanical work are seen neither by him nor by anyone else in the fifteenth century, statistics sees them today; and there was no reason to try. The regularities that the text keeps in all hands were thus guarded by nobody consciously. They must be a side effect of the procedure. From that the assignment: build a procedure in which they arise on their own, and measure it.
 
 The objection is older than this machine and led to several experiments:
 
-- **"From the head."** RemoteFox's condition on every mechanism and a working assignment since 2 Oct: feasible with a quill, learnable by five people, written fluently ([considerations outside measurement](../../HYPOTEZY.md#considerations-outside-measurement)). From it come the experiments with ciphers feasible from the head ([section 11](../archiv/EXPERIMENTY_do_2026-10-29.md#11-sifry-a-prevody-z-hlavy)) and by it machines are built as an aid for the hand (disc, strip, sheet with a table; [overview of machines](../hypotezy_agenti/mechanismus.md)).
+- **"From the head."** RemoteFox's condition on every mechanism and a working assignment since 2 Oct: feasible with a quill, learnable by five people, written fluently ([considerations outside measurement](../archiv/HYPOTHESES_2026-10-29.md#considerations-outside-measurement)). From it come the experiments with ciphers feasible from the head ([section 11](../archiv/EXPERIMENTY_do_2026-10-29.md#11-sifry-a-prevody-z-hlavy)) and by it machines are built as an aid for the hand (disc, strip, sheet with a table; [overview of machines](../archiv/hypotezy_agenti/mechanismus.md)).
 - **Three requirements of 4 Oct:** the cipher is read word by word without deciphering onto paper; the rules fall out of the procedure on their own; an error does not destroy more than a word. The third has support in the measurement: there are almost no corrections in the text and the coupling between words ends at the end of a line.
 - **What it ruled out.** Our manual for the scribe as a literal description of what the scribe did: its rules the scribe would have to guard with his head.
 
@@ -570,7 +570,7 @@ RemoteFox's topic from 9 Oct 2026: "the transcriptions need to be redone because
 **What we saw.**
 
 - **The wheel f57v.** In ten rows of the [table](../../remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription) there are sixteen items that we read differently from the transcription: words divided into two items (`saly`, `dydas`, `saiin`), marks read as words (`vs`, `ar`, `yf`, `vo`), `sh` instead of `ch'`, `c` instead of `I`, `y` instead of `a`, `aralarar` instead of `ara?arar` and five signs read `r` that are not `r`. Most were found by RemoteFox by eye on the scan.
-- **Word endings on a dash and on a small arc.** The sign `b` has fifteen occurrences, all at the end of a word after a run of `e`; on f4v its final stroke is the same as `n` two lines below. It is, however, not an isolated error: `s` with `r` and `g` with `m` are confused the same way. Three final strokes fit either on a dash (`n`, `r`, `m`) or on a small arc (`b`, `s`, `g`), and which form the ending has is determined by the sign before it; commonly both stand only after `o` ([RUKOPIS.md](../../remotefox_abeceda.md#the-sign-b-is-probably-n-after-a-run-of-e), `docs/FAKTA.md` P50 and P51). The transcription does not read it wrongly here, it only makes six letters of six shapes, whether there are really six or three.
+- **Word endings on a dash and on a small arc.** The sign `b` has fifteen occurrences, all at the end of a word after a run of `e`; on f4v its final stroke is the same as `n` two lines below. It is, however, not an isolated error: `s` with `r` and `g` with `m` are confused the same way. Three final strokes fit either on a dash (`n`, `r`, `m`) or on a small arc (`b`, `s`, `g`), and which form the ending has is determined by the sign before it; commonly both stand only after `o` ([MANUSCRIPT.md](../../remotefox_abeceda.md#the-sign-b-is-probably-n-after-a-run-of-e), `docs/FACTS.md` P50 and P51). The transcription does not read it wrongly here, it only makes six letters of six shapes, whether there are really six or three.
 - **The same shape, two readings.** The sign at the twelfth place of the row of the wheel (the "two") the transcription reads as `r`; the same shape in the column on f49v it writes as `@192` (E22). In the whole transcription `@192` stands four times: twice on f49v, once on f1r and once on f72r3. That it is the same shape is verified on the scan on f49v and on the wheel; f1r and f72r3 are not inspected.
 - **Transcriptions differ among themselves.** At the centre of the wheel Takahashi reads `oralaror`, three other transcriptions `aralarar` and ZL has a question mark at that place ([literature search](../reserse/f57v_stred_literatura.md)).
 
@@ -793,7 +793,7 @@ Claims that were in the project's overviews and on which some of the topics migh
 - **Pairs of plants:** an earlier finding was not confirmed on [pairs chosen in advance](../archiv/EXPERIMENTY_do_2026-10-29.md#predregistrovany-test-paru-rostlin). Not even as support for a key by page did they add anything (40 pairs, average rank 0.50; I29).
 - **Indic scripts against the signs of the manuscript:** a [comparison by eye](../pozorovani/sanskrt_pismo.md) of fifteen scripts and thirteen folios did not find a model. It is a reading by eye, not a measurement, and the result is negative; it suffices for a sentence in topic 2 beside the measured Sanskrit (C11).
 - **Six readers from 1450 over the baths:** [a small experiment](../pozorovani/lazne_ctenari_1450.md) (I30), RemoteFox's topic. Six readers with a craft and without anything from the project were given twenty shuffled folios. It is not an article for three reasons: only the form on a single section was tried; six readers are six runs of the same model and nobody compared their counts with the scan; and no new hypotheses about the text came out of it. What it gave and why is in the note on method below.
-- **Tools: a transcription over the scan and a gallery with the origin of images.** On the scan page, hovering over a line shows its transcription (`ZMENY.md`, 5 Oct; `scripts/archive/line_boxes.py`) and every image has its own page that says by which script and from which scan it was made and where it is used (`scripts/build_site.py`). These are tools, not findings about the manuscript, and we did not look for what similar already exists; it is not an article. Two things belong in the description of the procedure:
+- **Tools: a transcription over the scan and a gallery with the origin of images.** On the scan page, hovering over a line shows its transcription (`CHANGELOG.md`, 5 Oct; `scripts/archive/line_boxes.py`) and every image has its own page that says by which script and from which scan it was made and where it is used (`scripts/build_site.py`). These are tools, not findings about the manuscript, and we did not look for what similar already exists; it is not an article. Two things belong in the description of the procedure:
   - **A layer that can refuse itself.** The positions of lines on the scan are sought without the transcription and only then compared with it. A folio gets the layer only when both the number of lines and their lengths fit: 68 folios have it (1,550 lines), for 99 it did not come out, 53 were not tried and the page says so for them. A check with a planted error catches 91 % of lines paired one aside, so a tenth of such errors it does not see; 11 folios of the 68 have been inspected by eye.
   - **The origin at every image.** A cut-out links to its scan and the scan to the images made from it (1,658 images assigned). For eight quires the origin is not recorded and the page says so.
 - **The end of a line by itself:** the core (`-m` at the end of a line) is published, our claim about a substitution is withdrawn and what remains is mainly a negative result and the distinction of three places where writing ends. That is a section of topic 11, not an article; what is certain and what is withdrawn is under topic 5.

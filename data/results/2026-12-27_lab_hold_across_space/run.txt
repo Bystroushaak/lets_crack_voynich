@@ -1,0 +1,101 @@
+=== 1. ROUND-TRIP VERIFICATION ===
+  hold+fix (TABLE.toml)   : 200/200 round-trip OK (147 unique)
+  hold-only (delta=0)     : 200/200 round-trip OK (166 unique)
+  step-1+fix              : 200/200 round-trip OK (134 unique)
+  step-1-only (continue)  : 200/200 round-trip OK (168 unique)
+  step+1-only             : 200/200 round-trip OK (171 unique)
+  step+2-only             : 200/200 round-trip OK (165 unique)
+
+=== 2. CLEAN PAGES (f66r + f85r1) ANCHOR COLLISIONS ===
+  hold+fix (TABLE.toml)   : 97/180 (53.9%) adjacent writable pairs
+  hold-only (delta=0)     : 73/180 (40.6%) adjacent writable pairs
+  step-1+fix              : 79/180 (43.9%) adjacent writable pairs
+  step-1-only (continue)  : 69/180 (38.3%) adjacent writable pairs
+  step+1-only             : 88/180 (48.9%) adjacent writable pairs
+  step+2-only             : 73/180 (40.6%) adjacent writable pairs
+  Unambiguous (end_ptr, next_first_input) -> multiple forced start_ptr collisions: 16/31 keys
+    (end P2, input 1): P2: f66r.51 okedy->qokshd, f66r.53 shdy->qotedy, f85r1.3 qotedy->qokchdy | P3: f66r.51 okedy->qokeedy, f66r.51 qokeedy->qokal, f66r.58 shky->qoky
+    (end P2, input 14): P1: f85r1.5 kedy->tedy, f85r1.5 tedy->tdam | P4: f66r.61 chedy->lkarol, f66r.77 qoky->ldy
+    (end P2, input 10): P1: f66r.69 oky->ol, f66r.69 dary->okees, f85r1.11 pdar->ol | P3: f66r.62 cheeky->daiir, f66r.62 y->daiin, f66r.74 qoky->daiin
+    (end P4, input 1): P2: f85r1.32 shdytody->qotchdy | P3: f66r.73 qotol->qoky, f66r.77 olkeol->qokal, f66r.80 lkeol->qokol
+
+=== 3. PLANT CALIBRATION (small sample of 120 lines from ZL structure) ===
+  PLANT_HOLD vs line_shuffle : obs=100.00% null=66.40%±1.47% z=+22.90 p=0/200 (pairs=754)
+  PLANT_HOLD vs seam_matched : obs=100.00% null=74.57%±1.14% z=+22.36 p=0/200 (pairs=754)
+  PLANT_STEP-1 vs seam_match : obs=100.00% null=71.49%±1.37% z=+20.85 p=0/200 (pairs=754)
+
+=== 4. CURRIER B (ZL & IT, PROSE P*) AGAINST LINE-SHUFFLE & SEAM-MATCHED NULLS ===
+  --- Currier B (ZL), 83 folios, 2449 prose lines ---
+    hold+fix (TABLE.toml)    (n=6627):
+      line_shuffle : obs=55.18% null=51.57%±0.51% z=+7.09 p=0/200
+      seam_matched : obs=55.18% null=55.51%±0.23% z=-1.43 p=186/200
+    hold-only (delta=0)      (n=6627):
+      line_shuffle : obs=40.46% null=38.26%±0.53% z=+4.11 p=0/200
+      seam_matched : obs=40.46% null=40.79%±0.27% z=-1.22 p=176/200
+    step-1+fix               (n=6627):
+      line_shuffle : obs=46.96% null=47.16%±0.50% z=-0.40 p=135/200
+      seam_matched : obs=46.96% null=46.57%±0.24% z=+1.67 p=12/200
+    step-1-only (continue)   (n=6627):
+      line_shuffle : obs=36.99% null=40.38%±0.48% z=-7.02 p=200/200
+      seam_matched : obs=36.99% null=36.51%±0.26% z=+1.85 p=4/200
+    step+1-only              (n=6627):
+      line_shuffle : obs=44.94% null=40.62%±0.50% z=+8.66 p=0/200
+      seam_matched : obs=44.94% null=45.30%±0.26% z=-1.41 p=183/200
+    step+2-only              (n=6627):
+      line_shuffle : obs=36.25% null=36.72%±0.50% z=-0.95 p=170/200
+      seam_matched : obs=36.25% null=35.98%±0.28% z=+0.96 p=35/200
+  --- Currier B (IT), 82 folios, 2437 prose lines ---
+    hold+fix (TABLE.toml)    (n=6232):
+      line_shuffle : obs=55.01% null=51.07%±0.54% z=+7.30 p=0/200
+      seam_matched : obs=55.01% null=55.51%±0.25% z=-2.05 p=195/200
+    hold-only (delta=0)      (n=6232):
+      line_shuffle : obs=40.18% null=37.41%±0.58% z=+4.81 p=0/200
+      seam_matched : obs=40.18% null=40.51%±0.27% z=-1.23 p=178/200
+    step-1+fix               (n=6232):
+      line_shuffle : obs=45.33% null=46.13%±0.57% z=-1.41 p=182/200
+      seam_matched : obs=45.33% null=45.12%±0.27% z=+0.78 p=41/200
+    step-1-only (continue)   (n=6232):
+      line_shuffle : obs=35.53% null=39.64%±0.60% z=-6.85 p=200/200
+      seam_matched : obs=35.53% null=35.22%±0.28% z=+1.09 p=27/200
+    step+1-only              (n=6232):
+      line_shuffle : obs=44.35% null=39.95%±0.53% z=+8.33 p=0/200
+      seam_matched : obs=44.35% null=44.84%±0.28% z=-1.76 p=197/200
+    step+2-only              (n=6232):
+      line_shuffle : obs=35.51% null=36.00%±0.53% z=-0.92 p=163/200
+      seam_matched : obs=35.51% null=34.99%±0.27% z=+1.90 p=5/200
+
+=== 5. FIXED-ENDING PURE POINTER CHECK (ZL & IT) ===
+  --- Fixed last_char unique (end_ptr -> start_ptr) on B (ZL) ---
+    last_char='y' (n=2115):
+      end P2 (n=2089) -> P1..P4: ['19.6%', '30.4%', '36.4%', '13.5%']
+      end P4 (n=  26) -> P1..P4: ['19.2%', '30.8%', '38.5%', '11.5%']
+    last_char='r' (n=382):
+      end P2 (n=  60) -> P1..P4: ['38.3%', '26.7%', '11.7%', '23.3%']
+      end P3 (n=  98) -> P1..P4: ['32.7%', '41.8%', '10.2%', '15.3%']
+      end P4 (n= 216) -> P1..P4: ['27.8%', '42.6%', '13.9%', '15.7%']
+    last_char='l' (n=603):
+      end P1 (n=  95) -> P1..P4: ['40.0%', '22.1%', '18.9%', '18.9%']
+      end P2 (n=  17) -> P1..P4: ['35.3%', '29.4%', '11.8%', '23.5%']
+      end P3 (n=  47) -> P1..P4: ['29.8%', '19.1%', '25.5%', '25.5%']
+      end P4 (n= 444) -> P1..P4: ['37.4%', '18.7%', '24.1%', '19.8%']
+    last_char='d' (n=70):
+      end P3 (n=  62) -> P1..P4: ['30.6%', '46.8%', '16.1%', ' 6.5%']
+    last_char='n' (n=832):
+      end P4 (n= 832) -> P1..P4: ['31.5%', '25.4%', '18.4%', '24.8%']
+  --- Fixed last_char unique (end_ptr -> start_ptr) on B (IT) ---
+    last_char='y' (n=2080):
+      end P2 (n=2058) -> P1..P4: ['18.3%', '31.5%', '37.1%', '13.2%']
+      end P4 (n=  22) -> P1..P4: ['18.2%', '27.3%', '40.9%', '13.6%']
+    last_char='r' (n=377):
+      end P2 (n=  57) -> P1..P4: ['35.1%', '29.8%', '14.0%', '21.1%']
+      end P3 (n= 101) -> P1..P4: ['30.7%', '38.6%', '12.9%', '17.8%']
+      end P4 (n= 211) -> P1..P4: ['26.1%', '40.8%', '13.7%', '19.4%']
+    last_char='l' (n=614):
+      end P1 (n= 100) -> P1..P4: ['42.0%', '20.0%', '18.0%', '20.0%']
+      end P2 (n=  18) -> P1..P4: ['33.3%', '27.8%', '16.7%', '22.2%']
+      end P3 (n=  47) -> P1..P4: ['31.9%', '21.3%', '23.4%', '23.4%']
+      end P4 (n= 449) -> P1..P4: ['35.9%', '18.3%', '24.5%', '21.4%']
+    last_char='d' (n=65):
+      end P3 (n=  57) -> P1..P4: ['31.6%', '45.6%', '14.0%', ' 8.8%']
+    last_char='n' (n=807):
+      end P4 (n= 807) -> P1..P4: ['30.0%', '25.7%', '19.2%', '25.2%']

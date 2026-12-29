@@ -1,0 +1,8 @@
+  B zl cores: MI gain -0.1245 b at 11544 pairs (real pairs 12235, shuffled 11608)
+  B it cores: MI gain -0.0771 b at 11691 pairs (real pairs 12379, shuffled 11737)
+  LAT ring 17 small-step + 12 homophones, core share 1.00: MI gain +0.1455 b at 20696 pairs
+  LAT ring 17 small-step + 12 homophones, core share 0.53: MI gain +0.0962 b at 5791 pairs
+  LAT ring 34 small-step + 12 homophones, core share 1.00: MI gain +0.3056 b at 20696 pairs
+  LAT ring 34 small-step + 12 homophones, core share 0.53: MI gain +0.1634 b at 5803 pairs
+  LAT ring 68 small-step + 12 homophones, core share 1.00: MI gain +0.2799 b at 20696 pairs
+  LAT ring 68 small-step + 12 homophones, core share 0.53: MI gain +0.1388 b at 5821 pairs

@@ -1,0 +1,69 @@
+============================================================================================
+M129: PLAINTEXT-AUTOKEY (`SET` AT `w0`), ASTRA STICKY-APERTURE (`P4`) & `e`-STEP WHEEL
+============================================================================================
+
+--- CALIBRATION GATE: 6x 100%-RT LATIN PLANTS (`probes.score` + `adj_repeat`) ---
+  Reference Currier B `adjacent_repeat` ratio: ZL=1.084x, IT=1.090x
+  Plant             AdjRep KeyAcc        Shifts         EV_Base EV_Null  EV_MDL   dNull  67_MDL
+--------------------------------------------------------------------------------------------
+  AUTOKEY_ADD        1.10x 17            -               11.533  11.838  11.148  -0.690  10.953
+  AUTOKEY_SUB        1.03x 17            -               11.229  11.669  10.978  -0.691  10.639
+  AUTOKEY_RUNSUM     1.36x 17            -               11.388  11.571  11.050  -0.520  11.348
+  STICKY_P4_SHIFT    0.62x 17            (0, 5, 11, 14)  11.563  12.044  11.227  -0.817  10.521
+  STICKY_P4_4PERM    0.54x 17/17/17/17   -               11.296  11.740  11.003  -0.737  11.381
+  ESTEP_WHEEL        0.69x 17            (0, 3, 7, 13)   11.506  12.149  11.151  -0.998  11.149
+
+--- REAL CURRIER B (`ZL` + `IT` + 67 CLEAN LINES) ACROSS LAT / ITA / GER ---
+
+[ZL] Ruler: EVEN=11.241 (67=12.505) | NullH17: EVEN=13.213 (67=15.131)
+  Model             Lang Shifts          EV_MDL   dNull   dBase  67_MDL   67_dN
+--------------------------------------------------------------------------------------------
+  AUTOKEY_ADD       LAT  -               15.894  +2.682  +4.653  17.532  +2.401
+  AUTOKEY_SUB       LAT  -               15.873  +2.660  +4.632  17.511  +2.380
+  AUTOKEY_RUNSUM    LAT  -               15.325  +2.112  +4.084  17.326  +2.194
+  STICKY_P4_SHIFT   LAT  (0, 0, 0, 0)    14.553  +1.341  +3.312  16.405  +1.273
+  STICKY_P4_4PERM   LAT  -               14.549  +1.336  +3.307  16.462  +1.330
+  ESTEP_WHEEL       LAT  (0, 0, 0, 0)    14.554  +1.341  +3.312  16.411  +1.280
+  AUTOKEY_ADD       ITA  -               16.251  +3.038  +5.010  18.101  +2.969
+  AUTOKEY_SUB       ITA  -               16.179  +2.966  +4.938  17.788  +2.656
+  AUTOKEY_RUNSUM    ITA  -               15.471  +2.259  +4.230  17.499  +2.368
+  STICKY_P4_SHIFT   ITA  (0, 0, 0, 0)    14.665  +1.452  +3.423  16.508  +1.376
+  STICKY_P4_4PERM   ITA  -               14.539  +1.326  +3.297  16.565  +1.434
+  ESTEP_WHEEL       ITA  (0, 0, 0, 0)    14.589  +1.376  +3.348  16.400  +1.268
+  AUTOKEY_ADD       GER  -               15.284  +2.071  +4.043  16.744  +1.613
+  AUTOKEY_SUB       GER  -               15.272  +2.059  +4.031  16.866  +1.734
+  AUTOKEY_RUNSUM    GER  -               15.040  +1.828  +3.799  16.802  +1.671
+  STICKY_P4_SHIFT   GER  (0, 0, 0, 0)    14.134  +0.921  +2.892  16.126  +0.995
+  STICKY_P4_4PERM   GER  -               14.051  +0.838  +2.809  16.248  +1.116
+  ESTEP_WHEEL       GER  (0, 0, 0, 0)    14.114  +0.902  +2.873  16.110  +0.979
+
+[IT] Ruler: EVEN=11.287 (67=12.420) | NullH17: EVEN=13.258 (67=14.976)
+  Model             Lang Shifts          EV_MDL   dNull   dBase  67_MDL   67_dN
+--------------------------------------------------------------------------------------------
+  AUTOKEY_ADD       LAT  -               15.956  +2.698  +4.670  17.659  +2.683
+  AUTOKEY_SUB       LAT  -               15.941  +2.683  +4.655  17.576  +2.601
+  AUTOKEY_RUNSUM    LAT  -               15.465  +2.206  +4.178  17.343  +2.367
+  STICKY_P4_SHIFT   LAT  (0, 0, 0, 0)    14.630  +1.372  +3.343  16.403  +1.427
+  STICKY_P4_4PERM   LAT  -               14.584  +1.326  +3.298  16.595  +1.619
+  ESTEP_WHEEL       LAT  (0, 0, 0, 0)    14.624  +1.366  +3.337  16.510  +1.534
+  AUTOKEY_ADD       ITA  -               16.233  +2.975  +4.946  17.925  +2.949
+  AUTOKEY_SUB       ITA  -               16.268  +3.010  +4.981  17.889  +2.913
+  AUTOKEY_RUNSUM    ITA  -               15.530  +2.272  +4.244  17.244  +2.268
+  STICKY_P4_SHIFT   ITA  (0, 0, 0, 0)    14.636  +1.378  +3.349  16.237  +1.261
+  STICKY_P4_4PERM   ITA  -               14.638  +1.380  +3.351  16.459  +1.483
+  ESTEP_WHEEL       ITA  (0, 0, 0, 0)    14.631  +1.372  +3.344  16.259  +1.284
+  AUTOKEY_ADD       GER  -               15.263  +2.005  +3.977  16.843  +1.868
+  AUTOKEY_SUB       GER  -               15.295  +2.037  +4.009  16.743  +1.767
+  AUTOKEY_RUNSUM    GER  -               15.107  +1.849  +3.820  16.834  +1.858
+  STICKY_P4_SHIFT   GER  (0, 0, 0, 0)    14.196  +0.938  +2.909  15.991  +1.015
+  STICKY_P4_4PERM   GER  -               14.172  +0.914  +2.885  16.157  +1.182
+  ESTEP_WHEEL       GER  (0, 0, 0, 0)    14.201  +0.943  +2.915  15.959  +0.983
+
+============================================================================================
+PART 3A: FORENSIC TEST OF `e_count(w_t) -> M_{t+1} | (end_t, P_{t+1})` (CURRIER B & A)
+         (Tests if `e`-run acts as a forward step/signal to the next word, 100x perm)
+============================================================================================
+  Currier B (ZL, 20512 pairs) | FWD e_t->M_{t+1}|end,P: obs= 28.9m null= 20.7m excess= +8.2m (p= 0/80) | BWD e_{t+1}->M_t: obs= 41.6m null= 31.1m excess=+10.5m (p= 0/80)
+  Currier B (IT, 20248 pairs) | FWD e_t->M_{t+1}|end,P: obs= 30.6m null= 21.1m excess= +9.5m (p= 0/80) | BWD e_{t+1}->M_t: obs= 39.1m null= 31.3m excess= +7.8m (p= 0/80)
+  Currier A (ZL,  9459 pairs) | FWD e_t->M_{t+1}|end,P: obs= 46.5m null= 36.7m excess= +9.8m (p= 0/80) | BWD e_{t+1}->M_t: obs= 71.3m null= 55.9m excess=+15.4m (p= 0/80)
+  Currier A (IT,  9303 pairs) | FWD e_t->M_{t+1}|end,P: obs= 49.0m null= 39.4m excess= +9.6m (p= 0/80) | BWD e_{t+1}->M_t: obs= 68.9m null= 56.6m excess=+12.3m (p= 0/80)

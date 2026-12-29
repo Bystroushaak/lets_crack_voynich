@@ -1,0 +1,41 @@
+====================================================================================================================
+M100 (DECIPHERING): DO SHORT `-l/-r` PAIRS ACT AS CIPHER SWITCHES, RESETS, OR NULL SPACERS? (ZL + IT)
+====================================================================================================================
+  [RT OK] PLANT_LR_SWITCH : 100.0% RT (21408 Latin chars)
+  [RT OK] PLANT_LR_RESET  : 100.0% RT (mid-line home reset verified, 21552 Latin chars)
+  [RT OK] PLANT_LR_SPACER : 100.0% RT (17217 Latin chars after stripping LR_SHORT nulls)
+
+--- ROLES 1 & 2: Mode-Switch Jump & Post-Pair Wheel-Reset Depth vs 200x Matched Single `-l/-r` ---
+Corpus           N_pr |      JumpL1 (ex, p) |     q%_aft (ex, p) |    kt_d (ex) |     W1_dep (ex, p) |     BG_dep (ex, p)
+-------------------------------------------------------------------------------------------------------------------------
+PLANT_LR_SWITCH   662 | 2.042 (+0.785   0) | 27.0% (-5.9 200) | +2.1 (+2.6) | 3.59% (+0.17  18) | 0.38% (+0.02  32)
+PLANT_LR_RESET    588 | 1.355 (+0.021  50) | 25.0% (+8.1   0) | -2.2 (-1.8) | 7.16% (+6.80   0) | 0.80% (+0.79   0)
+PLANT_LR_SPACER   451 | 1.328 (-0.051 198) | 28.2% (-7.3 200) | -0.2 (-2.8) | 5.35% (-2.24 200) | 0.38% (-0.17 200)
+CURRIER_B_ZL      111 | 1.270 (-0.004 102) |  5.4% (+1.4  56) | -3.4 (-3.8) | 0.95% (-0.52 182) | 0.02% (+0.00 112)
+CURRIER_B_IT      115 | 1.291 (+0.009  94) |  5.2% (+1.6  41) | +4.9 (+5.8) | 1.04% (-0.55 184) | 0.00% (-0.02 200)
+
+--- ROLE 3: Stripping ALL Short `-l/-r` Tokens (Unmasking Putative Cipher Null Spacers) ---
+Corpus            Str% |      MI_W -> dMI_W |      MI_M -> dMI_M |      K3->dK3 (S4 | rndK3) |     PF5 -> dPF5
+--------------------------------------------------------------------------------------------------------------
+PLANT_LR_SPACER  25.4% | 275.5 (+198.9mb) |  32.6 ( +43.8mb) | 1.66(+0.23 2394/5715|1.32x) | +0.00 (+0.00p)
+PLANT_LR_SWITCH   7.3% | 1369.8 (-166.6mb) | 560.8 ( -71.8mb) | 1.80(-0.02 1397/3623|1.69x) | +0.00 (+0.00p)
+CURRIER_B_ZL      9.4% | 142.1 ( -12.3mb) | 111.3 (  -5.4mb) | 1.38(+0.54 0/14|1.15x) | +0.45 (+0.02p)
+CURRIER_B_IT      9.5% | 133.7 ( -13.8mb) | 112.7 (  -7.5mb) | 1.41(+0.57 0/12|1.89x) | +0.28 (-0.16p)
+
+--- Concrete Interior `LR_PAIR` Windows (CURRIER_B_ZL, sample 12) ---
+  f31v   p01.L04[2]:          dar choar | [al kar] | oeeeos cheos
+  f33r   p00.L03[2]:       taiin chekey | [or al] | aiiin saiin
+  f33r   p00.L04[4]:        aiin otaiin | [ol kor] | aiin okal
+  f34r   p01.L02[3]:          aiin okor | [ar tol] | qokar chckhy
+  f34r   p01.L04[3]:               ar y | [kar ol] | al oky
+  f34r   p01.L04[4]:              y kar | [ol al] | oky chody
+  f34v   p00.L02[5]:        olchdy char | [or ol] | kedaiiin chcthy
+  f39r   p00.L02[6]:     qokeedar eeedy | [dar ar] | cheey dyckhy
+  f39r   p01.L01[6]:       chdy chckhdy | [dar ar] | al ydy
+  f39r   p01.L01[7]:        chckhdy dar | [ar al] | ydy eee
+  f39r   p02.L05[4]:        cheol daiin | [dar ol] | dld ar
+  f39v   p00.L04[9]:       okaiin ckhol | [ol kor] | oto r
+
+--- Owner Scans (`f66r_clean.txt` & `f85r1_clean.txt`) `LR_PAIR` Windows ---
+  f66r.68   :      daiin daiin | [dal dol] | cheody dairaly
+  f85r1.14  :    cheedy otaiin | [dar al] | odaiiin

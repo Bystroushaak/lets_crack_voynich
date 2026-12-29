@@ -1,6 +1,6 @@
 # Synthesis: can a grammar be derived from this?
 
-An answer to RemoteFox's question of 2 Oct 2026: can a grammar be derived from what we know, and what could mark nouns and what verbs. Sources: [three attempts at a grammar](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), the catalogue of word parts (`docs/gramatika/KATALOG.md`), parallel places (`docs/gramatika/PARALELY.md`), [seven readers](../archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` to `cast_7.md`), the measurement tables (`docs/FAKTA.md`), the labels (`docs/popisky/PREHLED.md`) and the text itself (`data/cteni/`). Nothing here was counted by machine; where I give a count, it is a plain lookup of the word in the reading files, and I say so.
+An answer to RemoteFox's question of 2 Oct 2026: can a grammar be derived from what we know, and what could mark nouns and what verbs. Sources: [three attempts at a grammar](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), the catalogue of word parts (`docs/gramatika/KATALOG.md`), parallel places (`docs/gramatika/PARALELY.md`), [seven readers](../archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` to `cast_7.md`), the measurement tables (`docs/FACTS.md`), the labels (`docs/popisky/PREHLED.md`) and the text itself (`data/cteni/`). Nothing here was counted by machine; where I give a count, it is a plain lookup of the word in the reading files, and I say so.
 
 ## Summary
 
@@ -9,7 +9,7 @@ An answer to RemoteFox's question of 2 Oct 2026: can a grammar be derived from w
 3. Words fall into five classes by behaviour. They are divided by the first sign of the core and by place in the line, not by relation to other words. No class has endings of its own, so there is nothing to tell a verb from a noun by.
 4. Labels do not give a "form of a noun". They give the form of a word with nothing after it; the last word of a line has the same form. The only trace of a part of speech: words in `ch-`/`sh-` and the word `daiin` are rare among labels, words with a gallows and words of the type `dar`, `dal` are common.
 5. Almost everything the three attempts called syntax (`qokain` + `chedy`, `ol` + `chedy`, a word in `-s` + `aiin`) is a seam between words or a differently placed gap.
-6. The only candidate for a real word order is [in the herbal of hand 1](../../PISARI.md): `chol daiin` (twenty times) against `daiin chol` (three times).
+6. The only candidate for a real word order is [in the herbal of hand 1](../../SCRIBES.md): `chol daiin` (twenty times) against `daiin chol` (three times).
 7. Verdict: morphology without syntax, and most of that morphology is the orthography of position.
 
 ## How to read certainty
@@ -18,10 +18,10 @@ Each claim carries one of four marks:
 
 - **I see:** checked on lines in `data/cteni/`, addresses given with it;
 - **attempt:** one of the attempts at a grammar or a reader claims it, I did not check it myself;
-- **measured:** it is in `docs/FAKTA.md`, row in brackets;
+- **measured:** it is in `docs/FACTS.md`, row in brackets;
 - **conjecture:** my interpretation, with no support in a measurement.
 
-Words are in EVA transcription. The word `qokeedy` is not a pronunciation, it is a name for a shape (`RUKOPIS.md`).
+Words are in EVA transcription. The word `qokeedy` is not a pronunciation, it is a name for a shape (`MANUSCRIPT.md`).
 
 ## 1. What the parts of a word do
 
@@ -31,7 +31,7 @@ A word has three compartments: beginning, core, ending (measured: A4, G11). Here
 
 | part | what governs it | source | is it grammar? |
 |---|---|---|---|
-| `qo-` versus `o-` versus nothing before `k`/`t` | the last sign of the word before it: after `-y` most often `qok…`, after `-n` and `-r` `ok…`, after `-o` bare `k…` | measured: D2, D5, D6 | no, [seam between words](../../VLASTNOSTI.md#seam-between-words) |
+| `qo-` versus `o-` versus nothing before `k`/`t` | the last sign of the word before it: after `-y` most often `qok…`, after `-n` and `-r` `ok…`, after `-o` bare `k…` | measured: D2, D5, D6 | no, [seam between words](../../PROPERTIES.md#seam-between-words) |
 | `o-` on a word standing alone | default form; labels with a core in `k` have `ok-` in 92% | measured: D9 | no, a form without a neighbour |
 | `y-`, `d-`, `s-` before `ch`/`sh`, `o-` before `l` | first word of a line; which letter, that is decided by the sign it sticks to | measured: E3, E14 | no, a line mark |
 | `p`, `f` instead of `t`, `k` (before `ch`) | first line of a paragraph, across the whole line | measured: E5, A12 | no, decoration of the line |
@@ -68,7 +68,7 @@ CORE  +  [e / ee / o / eo]  +  [d]  +  END from {y, ain, al, ar, ol, or, nothing
 
 - **The core** carries most of the information of a word (5.3 bits out of 8.9; measured: A11). But there are few cores: `k`, empty, `ch` and `kch` make up half of all words (measured: G11).
 - **The ending** carries a quarter (2.2 bits; G3). Every common core takes almost all of them (for `k` 74 of 112 cells are filled; `KATALOG.md`).
-- **What governs the choice of ending:** [page and sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) (measured: H4, H5, G12), somewhat the core (B5, G10), not the neighbouring word (G1, G2). The line f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` has six different endings on one core (I see).
+- **What governs the choice of ending:** [page and sheet](../../PROPERTIES.md#page-sheet-forms-a-and-b) (measured: H4, H5, G12), somewhat the core (B5, G10), not the neighbouring word (G1, G2). The line f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` has six different endings on one core (I see).
 
 The inserted `d` is the most interesting remainder. Three attempts and reader 4 independently arrived at the point that `chedy` is `che` + `d` + `y` and that any ending can follow `d`: `chedy`, `chedar`, `chedal`, `chedain`, `chedol`, `ched` (f114v.2 `dshedal qoteody choddy otol chedal otain chedol chedain shedy`; I see). In the herbal of hand 1 it is the same with `o`: `chody`, `chodaiin`, `chodar`, and written separately `cho daiin`, `sho dy` (attempt: herbal 2.4). The words `daiin`, `dar`, `dal`, `dy` are thus the same thing with an empty core. In a language such a thing would be called a clitic (a short word that sticks behind the previous one). What it means I do not know, and the surroundings will not say: `shedal qokar shedal` (f83v.11) stands against `shedy qokar shedy` (f76r.29).
 
@@ -219,7 +219,7 @@ Grammatically, "the ending changes, the stem holds" would mean the same sentence
 
 | question | herbal (hand 1) | baths (hand 2) | recipes (hand 3) | what survives |
 |---|---|---|---|---|
-| what is the root | `ch`/`sh`, the rest derived by adding in front | either `k`/`t`/`ch`/`sh`, or an ending (`ar`, `ol`…) and prefixes before it | `k`/`t` and `ch`/`sh` as two stems | the difference follows [language A and B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b): in A the C-words are the majority, in B the K-words. It is not a dispute about grammar |
+| what is the root | `ch`/`sh`, the rest derived by adding in front | either `k`/`t`/`ch`/`sh`, or an ending (`ar`, `ol`…) and prefixes before it | `k`/`t` and `ch`/`sh` as two stems | the difference follows [language A and B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b): in A the C-words are the majority, in B the K-words. It is not a dispute about grammar |
 | what is `qo-` | a preposition or conjunction sucked onto a word | a "textual" form against the "naming" `o-` | a conjunction, a verb, or a measure | seam (D2). The reading of the baths is the nearest: `o-` is a form without a neighbour |
 | what is C | a name (carries the most endings) | a predicate, an attribute, or a copula | a second stem, a name or a verb | nothing; each decided according to what prevails in his part |
 | what is X | a closer of a group and of a line, possibly a verb at the end | a kind of C, stands after `qokain` | an uninflected attribute behind a name | a class with poor forms; the place after `-ain` is a seam |
@@ -254,7 +254,7 @@ Reasons:
 - line = marked start + middle without order + marked end; paragraph = decorated first line + lines + short run-out;
 - the popularity of endings and cores is determined by the sheet.
 
-**What this says about what the text is.** This description fits both options that the project left in play (`HYPOTEZY.md`): [a procedure without readable content](../../HYPOTEZY.md#procedure-without-readable-content) and [entries without speech order](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Entries would explain why K and D stand at drawings and why syntax is missing. Against them speaks that for real names there are too few cores and they differ by one ending. From the grammar alone it is not possible to decide between them.
+**What this says about what the text is.** This description fits both options that the project left in play (`HYPOTHESES.md`): [a procedure without readable content](../archiv/HYPOTHESES_2026-10-29.md#procedure-without-readable-content) and [entries without speech order](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Entries would explain why K and D stand at drawings and why syntax is missing. Against them speaks that for real names there are too few cores and they differ by one ending. From the grammar alone it is not possible to decide between them.
 
 **What I looked for and did not find:**
 
@@ -295,7 +295,7 @@ Result: more such words than in a shuffled text would be the first trace of cont
 
 ## Appendix: what came out when the tests were counted
 
-Three of the proposed tests are counted (`scripts/archive/analysis/grammar_tests.py`; numbers in `docs/FAKTA.md`, rows P9–P11).
+Three of the proposed tests are counted (`scripts/archive/analysis/grammar_tests.py`; numbers in `docs/FACTS.md`, rows P9–P11).
 
 - **T2, `chol daiin`.** It is not word order. A word in `-l` stands before a word in `d-` more often than after it (165 against 91) and position in the line explains this only partly. It is a seam of the signs `-l` → `d-`, which hand 1 also has; `chol` does not differ demonstrably from other words in `-l`.
 - **T1, label and end of line.** The ending of a label is the ending of a word with nothing after it; the beginning is the beginning of a word with nothing before it (like the first word of a line). The difference in cores that came out the first time disappears when words of the same length are compared: labels are simply longer. So the sentence "labels do not give a form of a name" from the summary holds entirely.

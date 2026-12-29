@@ -110,4 +110,4 @@ Two other hypotheses of today failed the check against the frequencies of signs:
 
 - Windows and item boundaries: [data/results/2026-11-16_ring_windows](../../data/results/2026-11-16_ring_windows/README.md), script `scripts/analysis/kolo/ring_windows.py`, component `scripts/box/wheel/windows.py`.
 - Position of rings 3 and 4: [data/results/2026-11-16_seam_thread](../../data/results/2026-11-16_seam_thread/README.md), script `scripts/analysis/kolo/seam_thread.py`, component `scripts/box/wheel/blocks.py`.
-- Facts I327, I328 and I329 in [FAKTA](../FAKTA.md).
+- Facts I327, I328 and I329 in [FAKTA](../FACTS.md).

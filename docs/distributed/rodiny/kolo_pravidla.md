@@ -35,7 +35,7 @@ The pairs on the wheel are not literal rewriting rules, neither as a swap of a g
 
 - Scripts: `scripts/archive/analysis/wheel_pair_rules.py`, `scripts/archive/analysis/wheel_table_rules.py`.
 - Dumps: `data/results/2026-10-13_wheel_pair_rules/wheel_pair_rules_run.txt`, `data/wheel_table_rules_*_run.txt`.
-- FAKTA: I114, I116 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I114, I116 in the [measurement tables](../../FACTS.md).
 - Write-ups: [pairs of marks](../../../remotefox/remotefox_analyza_kola_pokusy.md#are-the-pairs-of-marks-of-the-wheel-primitive-rewrite-rules), [table by angle](../../archiv/EXPERIMENTY_do_2026-10-29.md#kolo-jako-tabulka-pravidel-po-uhlu-osm-hypotez).
 
 State: **done** (13 Oct).

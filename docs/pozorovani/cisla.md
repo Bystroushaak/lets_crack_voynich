@@ -232,7 +232,7 @@ Three things speak against numbers:
 
 - **A three almost is not there.** Three strokes have 2% of the words on `-a(i)n` in all parts, three `e` 1–4%. In real texts Roman digits written by strokes are in the ratio `ii` 3266 : `iii` 2705 : `iiii` 1880, so a three has 83% of a two. In the Voynich manuscript it has 2–9%.
 - **There are too many.** Words on `-a(i)n` make up 12–18% of all words; `daiin` alone 4.8% of herbal A. Number words 2–12 together have in real herbals 0.3%.
-- **In the recipes the distribution is not "more numeric" than elsewhere.** It differs [by hand](../../PISARI.md) (hand 1: 15 : 84 : 2 in both the herbal and the pharmacy), which the project already knows (B4).
+- **In the recipes the distribution is not "more numeric" than elsewhere.** It differs [by hand](../../SCRIBES.md) (hand 1: 15 : 84 : 2 in both the herbal and the pharmacy), which the project already knows (B4).
 
 One thing, however, does not quite fit "[it is just the scribe's habit](../archiv/EXPERIMENTY_do_2026-10-29.md#je-pocet-carek-i-ain-aiin-zvyk-pisare)": **the same hand 2 writes in the baths one stroke in 53%, in the herbal in 19%.** It holds also for one stem: `dain`/`daiin` 40/81 in the baths against 6/55 in the herbal. So the number of strokes depends also on the section or on what is being written. It does not say that these are numbers (in the baths almost everything differs from the herbal), but B4 would be worth remeasuring by sections.
 
@@ -254,7 +254,7 @@ A dose in a recipe would stand in a fixed place (typically toward the end of an 
 
 ## The column on f49v and the circle on f57v: is it the same row?
 
-> !! **High priority.** The column on f49v and the ring on f57v are the only two places in the manuscript where a row of single marks stands in a fixed order, so they are the main candidates for a written-down setting of an aid (see `docs/hypotezy_agenti/mechanismus.md`, [link](../hypotezy_agenti/mechanismus.md)).
+> !! **High priority.** The column on f49v and the ring on f57v are the only two places in the manuscript where a row of single marks stands in a fixed order, so they are the main candidates for a written-down setting of an aid (see `docs/archiv/hypotezy_agenti/mechanismus.md`, [link](../archiv/hypotezy_agenti/mechanismus.md)).
 
 *An observation on scans, 2 Oct 2026. Scans `data/scans/f49v.jpg` (1500 × 1926) and `data/scans/f57v.jpg` (3028 × 3769), transcription `data/ZL3b-n.txt`. A script for the order: `scripts/archive/analysis/column_ring_order.py`, run from the project root `uv run python scripts/archive/analysis/column_ring_order.py`. A sign is 15 to 30 points on f49v, 40 to 80 points on f57v, so the circle is legible much better than the column.*
 
@@ -453,6 +453,6 @@ The number of strokes (`ain`/`aiin`/`aiiin`) is the most tempting, but it did no
 
 ![Digits from the margin of f49v against the numbers of folios (foliation) and quire marks](../../images/znacky/f49v_cislice_proti_foliaci.jpg)
 - **Number words.** The search has a power of around ten percent. "I did not find" here means "I cannot see it". The lists of number words are moreover crude (Italian `sei` is also a verb, `nove` also an adjective, Old Czech spelling fluctuates), so take even the numbers in the calibration loosely to tenths of a percent.
-- **Hand 2 and the number of strokes.** The difference between the baths and the herbal (53% against 19% of one stroke) stands on the assignment of pages to hands from the transcription and on 61 words `dain`/`daiin` in the herbal of hand 2. I did not verify it against `PISARI.md`.
+- **Hand 2 and the number of strokes.** The difference between the baths and the herbal (53% against 19% of one stroke) stands on the assignment of pages to hands from the transcription and on 61 words `dain`/`daiin` in the herbal of hand 2. I did not verify it against `SCRIBES.md`.
 - **Shapes of rare signs.** On the scan I saw only f57v, f49v, f66r, f76r, f19r and f20r. For the other codes `@NNN;` I rely on the transcription.
 - **f66r.** The count of signs (34) and lines (32) I did not compare line by line on the scan; "a sign per line" is approximate.

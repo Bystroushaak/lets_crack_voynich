@@ -42,7 +42,7 @@ In both cases the vocabulary is conspicuously poor. This is the first place wher
 **How I recognize them:** they start with `qo` + `k`/`t`. They stand anywhere in a line except labels. They are the most frequent class of all; on some lines there is nothing else (f75r.38).
 **What stands around:** after Q-a usually follows C (`qokain chckhy` f75r.8, .10, .14; `qokal chedy` f77v.10, .11, .13; `qokar shedy` f76r.29). After Q-e more often another Q-e stands (`qokedy qokedy qokedy qokedy` f75r.13; `qokedy qokeedy qoteey qoteedy` f75r.42).
 **What it is:** two competing readings.
-- *A name with a proclitic.* The same words without `q` (`okal`, `okar`, `okain`, `okedy`, `otedy`, `otal`) are [labels at the drawings](../../VLASTNOSTI.md#labels-and-pictures) (f80r.3–10, f82r.34–45, f82v.39–48, f84r.4, .8). A label is almost certainly a name. Then `qo-` is something that a name receives only in a sentence: a preposition, a case prefix, the conjunction "and". That is the reading I believe more.
+- *A name with a proclitic.* The same words without `q` (`okal`, `okar`, `okain`, `okedy`, `otedy`, `otal`) are [labels at the drawings](../../PROPERTIES.md#labels-and-pictures) (f80r.3–10, f82r.34–45, f82v.39–48, f84r.4, .8). A label is almost certainly a name. Then `qo-` is something that a name receives only in a sentence: a preposition, a case prefix, the conjunction "and". That is the reading I believe more.
 - *A verb.* Q is the most frequent, repeats, alternates with C as a predicate with a subject. Against: a verb would not occur without `q` as a label of a thing.
 **Certainty:** that `qo-` is a detachable prefix — high. That it is a name — medium. What `qo-` means — low.
 **Counterexamples to "Q is not in labels":** `qokal` (f75v.25), `qoted` (f75v.33), `qotedy` (f75v.56).
@@ -94,7 +94,7 @@ The `s-` series is `s` + the same: a standalone `s` stands only before a word st
 **Members:** `lchedy`, `lshedy`, `lchey`, `lshey`, `lkeedy`, `lkedy`, `lkaiin`, `lkain`, `lkar`, `ltedy`; `rchedy`, `rshedy`, `rchey`, `rsheedy`.
 **How I recognize them:** `l`/`r` right before the core. Unlike OT they stand mainly in the middle and at the end of a line (`chedy lchedy` f77r.23; `qokeeedy lchedy lar` f82r.23; `lchedy qokeedy lchedy rchedy` f82r.29).
 **What it is:** `l-` is `ol-` without `o` — side by side `olchedy`/`lchedy` (f83r.6 : f83r.3), `olkeedy`/`lkeedy` (f82v.18 : f82r.15), and chopped up `l shedy` (f75r.33, f83v.21), `l chedy` (f83r.42), `l keedy` (f78r.39). `r-` is its twin (`lchedy rchedy` f82r.29, `lsheedy`/`rsheedy` f83r.7). So the same preposition/article as `ol`, only in a different phonetic form. Certainty medium.
-**The distribution is uneven:** dense on f82r–f83r, sparse elsewhere. A grammatical prefix should not have a [favourite sheet of folios](../../VLASTNOSTI.md#page-sheet-forms-a-and-b).
+**The distribution is uneven:** dense on f82r–f83r, sparse elsewhere. A grammatical prefix should not have a [favourite sheet of folios](../../PROPERTIES.md#page-sheet-forms-a-and-b).
 
 ### 1.8 What is missing among the classes
 

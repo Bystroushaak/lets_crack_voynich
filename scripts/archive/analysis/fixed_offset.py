@@ -1,7 +1,7 @@
 """
 Fixed-offset test for a sparse cipher with chained signal words (design by kralyk, 3 Oct 2026).
 
-The design is in docs/hypotezy_agenti/kralyk_pevny_odstup.md. Hypothesis: a signal word stands for one word of
+The design is in docs/archiv/hypotezy_agenti/kralyk_pevny_odstup.md. Hypothesis: a signal word stands for one word of
 the message and is followed by 5 to 10 filler words, the number being a fixed function of the signal word; the
 paragraph is the unit. Then the word after signal word A always stands at one offset d*(A), and pairs of words
 of the message that come back show as pairs (A, B) at that one offset.

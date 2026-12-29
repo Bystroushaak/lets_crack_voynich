@@ -6,7 +6,7 @@ datum = 2026-10-02
 datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
 co = "Do line beginnings follow one another down along a circle? (T6)"
-otazka = "Tests T1 to T7 of docs/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a contraction of keywords with marks for common words, M3 a word as a table cell, M4 the seam as a key) fits. One function per test; every test is run on the manuscript by hand, on a text made by the mechanism (planted control), on the content-free generators and on a shuffle that removes exactly what is measured. Words are read with the free variants merged (t = k, f = p, sh = ch, aiin = ain), as the generators write them."
+otazka = "Tests T1 to T7 of docs/archiv/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a contraction of keywords with marks for common words, M3 a word as a table cell, M4 the seam as a key) fits. One function per test; every test is run on the manuscript by hand, on a text made by the mechanism (planted control), on the content-free generators and on a shuffle that removes exactly what is measured. Words are read with the free variants merged (t = k, f = p, sh = ch, aiin = ain), as the generators write them."
 mira = "not written"
 nula = "not written"
 kontrola = "not written"

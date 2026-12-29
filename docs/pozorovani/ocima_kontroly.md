@@ -316,7 +316,7 @@ A different kind of page: f46v is a herbal with a large plant, f76r is a page of
 
 The most literal of the ten: `qokeol daiin` … `okeeor cheey`, four words the same letter by letter, only on f82r there is an extra `shckhy` between them. **In both places the series is divided into two and two at the same point:** on f82r by a pipe that passes through the line, on f102v2 by the end of a line (`… qokeol daiin` | `okeeor cheey …`).
 
-Against: these are two different sections and two different [hands](../../PISARI.md) (baths, hand 2; pharmacy, hand 1). f82r.1 is the very first line of the page under the drawing of women, f102v2.35 is the sixth line of the lower paragraph under the plant pieces. The drawings have nothing in common. `daiin` and `cheey` are ordinary words; rare are `qokeol` and `okeeor`. If one place copies the other, then across the boundary of sections and scribes, and that would be the only such case.
+Against: these are two different sections and two different [hands](../../SCRIBES.md) (baths, hand 2; pharmacy, hand 1). f82r.1 is the very first line of the page under the drawing of women, f102v2.35 is the sixth line of the lower paragraph under the plant pieces. The drawings have nothing in common. `daiin` and `cheey` are ordinary words; rare are `qokeol` and `okeeor`. If one place copies the other, then across the boundary of sections and scribes, and that would be the only such case.
 
 ### 8. f108v.4 ↔ f111r.40: nothing
 
@@ -345,7 +345,7 @@ Different sections and hands (baths, hand 2; recipes, hand 3). On f75r the serie
 
 ### What follows
 
-The computation in `docs/gramatika/PARALELY.md` says that copied series number in the book at most about ten. The inspection lowers that ceiling: **none of the ten looks like a line copied together with its layout.** Three deserve attention (4, 7, 9) and in all three it is the same thing: a short series of four to five words that stands the same way relative to the end or beginning of a line. This can be read in two ways. Either it is a short copy, or a habit of which words stand at the edge of a line. The second reading fits with [what is known about lines from elsewhere](../../VLASTNOSTI.md#line-and-paragraph) (a line behaves as a unit and its edges have words of their own).
+The computation in `docs/gramatika/PARALELY.md` says that copied series number in the book at most about ten. The inspection lowers that ceiling: **none of the ten looks like a line copied together with its layout.** Three deserve attention (4, 7, 9) and in all three it is the same thing: a short series of four to five words that stands the same way relative to the end or beginning of a line. This can be read in two ways. Either it is a short copy, or a habit of which words stand at the edge of a line. The second reading fits with [what is known about lines from elsewhere](../../PROPERTIES.md#line-and-paragraph) (a line behaves as a unit and its edges have words of their own).
 
 A similar drawing around both places is for no pair beyond the fact that pages of the same section look alike.
 

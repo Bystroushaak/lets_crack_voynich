@@ -1,6 +1,6 @@
 # Independent review of the write-ups I77 to I81 and the morning summary (8 Oct 2026, 7:35 to 7:50)
 
-Task: look for what is wrong. I read the rows I77 to I81 in `docs/FAKTA.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `ZMENY.md`, the list of links in `EXPERIMENTY.md`, the summary "Where it stands (8 Oct, morning)" and the rest of the page `remotefox_analyza_spojeni_dokumentu.md`, scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
+Task: look for what is wrong. I read the rows I77 to I81 in `docs/FACTS.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `CHANGELOG.md`, the list of links in `EXPERIMENTY.md`, the summary "Where it stands (8 Oct, morning)" and the rest of the page `remotefox_analyza_spojeni_dokumentu.md`, scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
 
 **The line numbers hold for commit `cc014b0`** (7:44). It came during the review: it recounted theories 9 and 10 with a script (I82), added theories 20 and 21 (I83) and in the summary founded the group "Traces on the edge". Two things that I had until then as findings (numbered signs as second signs of paragraphs without sign 195; the trace of hand 1 listed under "What the tests do not see") were thereby corrected and are not in the findings. I did not review I82 and I83.
 
@@ -22,7 +22,7 @@ My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_
 
 | bullet of the summary | line | basis | what is extra or missing |
 |---|---|---|---|
-| What holds: peculiar signs 169, 172, `sh` | `:13` | I71 | a trifle: 169 in the third ring is a reading of the same night, not a datum of the transcription (`docs/FAKTA.md:302`); the summary does not say it |
+| What holds: peculiar signs 169, 172, `sh` | `:13` | I71 | a trifle: 169 in the third ring is a reading of the same night, not a datum of the transcription (`docs/FACTS.md:302`); the summary does not say it |
 | What holds: seven words are one template, "each stands at exactly two signs and five of them have their last consonant between them" | `:14` | I77 | missing "chosen after looking" and "weak", which FAKTA has; the second half is largely I25; finding 5 |
 | What holds: three lines at `sair` are second lines of paragraphs | `:15` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:36`, `:40`) | fits the printout; a pattern chosen after looking on three lines, which the summary does not say |
 | What holds: pairs of marks are common neighbouring pairs of writing, "for every hand" | `:16` | I76 | holds; for hand 3 p up to 0.068 and hand 5 has no p (`remotefox_analyza_kola_pokusy.md:2324`, `:2325`) |
@@ -45,7 +45,7 @@ My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_
 
 ### 2. I79: readers carry "one shape"; "and that is `r`" the check does not carry (serious to medium)
 
-**Where.** `docs/FAKTA.md:310` (title "are one shape, and that is `r`"); `remotefox_analyza_kola_pokusy.md:2254` (the bold result, "check passed"); `ZMENY.md:17`; `EXPERIMENTY.md:586` ("yes, `r`; … the check on known signs passed", without a caveat); page `:17`, `:52`, `:118`, `:119`.
+**Where.** `docs/FACTS.md:310` (title "are one shape, and that is `r`"); `remotefox_analyza_kola_pokusy.md:2254` (the bold result, "check passed"); `CHANGELOG.md:17`; `EXPERIMENTY.md:586` ("yes, `r`; … the check on known signs passed", without a caveat); page `:17`, `:52`, `:118`, `:119`.
 
 **The sheet by eye (my own look at `images/teorie/f57v_hacky_naslepo.jpg`).** I agree with the coding for all 24 tiles; M (106°) is a faded slanted line with a blot and I would give it "cannot tell" (the readers gave themselves certainty 2, 2, 2, 1 at it; `data/f57v_hook_shapes_raters.tsv:14`, `:38`, `:62`, `:86`). The hooks E, R, S, U (282°, 70°, 24°, 137°) are indistinguishably similar to each other: a smooth arc down to the left ended with a blot. That it is one shape I accept.
 
@@ -75,7 +75,7 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 ### 3. I77, theory 18: "as many as frequency gives" is from a wrong null (medium; changes the result of the try)
 
-**Where.** `scripts/archive/analysis/f66r_column_alone.py:350` to `:357`; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:119` to `:122`; `docs/FAKTA.md:308` ("expected 2.5 (47.8 %)"); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` ("frequency gives that much"); `EXPERIMENTY.md:584` (does not mention theory 18); page `:67` and `:229`.
+**Where.** `scripts/archive/analysis/f66r_column_alone.py:350` to `:357`; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:119` to `:122`; `docs/FACTS.md:308` ("expected 2.5 (47.8 %)"); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `CHANGELOG.md:20` ("frequency gives that much"); `EXPERIMENTY.md:584` (does not mention theory 18); page `:67` and `:229`.
 
 **What is wrong (by reading).** The expected count is `15 × the share of words of running text written with items of the wheel` (12.6 % by one item, 4.3 % by two to four). That share is carried by common words (`ol` 554 times, `or` 390 times, `dy`, `dol`, `saiin`, `ar`). The words of the column are not common: five of fifteen are not in the book at all (`salf`, `fary`, `qotesy`, `qolsa`, `raral`), six others stand at most six times. The printout itself states one line above that of different words of the book 0.6 % and 0.5 % are written with items of the wheel (`:119`), i.e. ten to twenty times fewer, and the write-up takes the larger number.
 
@@ -95,9 +95,9 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 ### 4. I81: the trace stands on one item of the ring, not on a rule of reading; "corresponds to a twelfth of seams" is a coarse shift (medium)
 
-**Where.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; page `:28` and `:89`.
+**Where.** `docs/FACTS.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `CHANGELOG.md:15`; `EXPERIMENTY.md:588`; page `:28` and `:89`.
 
-**The code (by reading and recount).** I found no error. The correction of the null is right: `orders` are drawn once per reading and go through all six forms (`scripts/archive/analysis/wheel_ring4_step.py:81`, `:85`, `:88`); the same for hands 2 and 3 (`:106`, `:108`). Steps −17 to +17 are all 34 shifts on a ring of 35 places, so the choice of the step is paid in full. The numbers in FAKTA, `remotefox_analyza_kola_pokusy.md` and `ZMENY.md` fit the printout (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:12` to `:15`, `:25` to `:27`, `:33` to `:40`, `:46`).
+**The code (by reading and recount).** I found no error. The correction of the null is right: `orders` are drawn once per reading and go through all six forms (`scripts/archive/analysis/wheel_ring4_step.py:81`, `:85`, `:88`); the same for hands 2 and 3 (`:106`, `:108`). Steps −17 to +17 are all 34 shifts on a ring of 35 places, so the choice of the step is paid in full. The numbers in FAKTA, `remotefox_analyza_kola_pokusy.md` and `CHANGELOG.md` fit the printout (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:12` to `:15`, `:25` to `:27`, `:33` to `:40`, `:46`).
 
 **Own count** (functions of the script, 2,000 dealings, a different seed, the average of six forms, the step always +2):
 
@@ -114,7 +114,7 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 - **A trace under 5 % stands on a single item of the ring.** The word `teodar` stands two places after `y` and gives `y`→`t` (126 against 61.3). The other words of the ring (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) read by the first glyph can stay there and the number is still 6.7 %, with hooks as `r` 12.2 %. The write-up says "stands on one rule of reading"; more exactly it stands on one word.
 - **Two of the four carrying pairs are one known thing.** `y`→`k` and `y`→`t` is a gallows after `-y` (D18), and `k` with `t` are free forms. The ring has `y` twice, once two places before `k`, once two places before `teodar`. The null counts this (it redeals the same items), so the percentage is fine; but the sentence "the step says the seam of hand 1" means "the ring has `y` twice two places before a gallows and `l` two places before `d`".
 - **"With hooks as `r` it is weaker" the numbers do not carry.** 0.75 and 2.25 % in the printout, 1.05 and 1.40 % for me: with 2,000 dealings the uncertainty of each number is about ±0.4 to 0.6 points and the two readings do not differ. With all six hooks as `s`, which the sheet of I79 does not exclude (finding 2), it is 0.10 %. The reading of the hooks thus moves the number between 0.1 and 2 %; that is another choice that nobody stated in advance.
-- **"Corresponds to a rule that would drive roughly a twelfth of seams" (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, page `:89`).** The real surplus is 1,046 − 682.2 = 364 seams of 9,004, i.e. 4.0 % (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:46`; the count of seams own count). The check at 4.2 % of shifted seams gives a median 40.7 % and sees 1 wheel of 10 (`:25`). Hand 1 thus has the number that a planted rule gives only at double the shift, because its surplus sits in a few heavy cells of the seam, not evenly. `planted` moreover counts the shift coarsely, including what already stood at the target (`scripts/archive/analysis/wheel_ring4_step.py:168` to `:171`). The check says from when the test sees; it does not say how many seams the rule would drive for hand 1.
+- **"Corresponds to a rule that would drive roughly a twelfth of seams" (`remotefox_analyza_kola_pokusy.md:2361`, `CHANGELOG.md:15`, page `:89`).** The real surplus is 1,046 − 682.2 = 364 seams of 9,004, i.e. 4.0 % (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:46`; the count of seams own count). The check at 4.2 % of shifted seams gives a median 40.7 % and sees 1 wheel of 10 (`:25`). Hand 1 thus has the number that a planted rule gives only at double the shift, because its surplus sits in a few heavy cells of the seam, not evenly. `planted` moreover counts the shift coarsely, including what already stood at the target (`scripts/archive/analysis/wheel_ring4_step.py:168` to `:171`). The check says from when the test sees; it does not say how many seams the rule would drive for hand 1.
 - **"They are the strongest pairs of the seam of hand 1 at all" (`remotefox_analyza_kola_pokusy.md:2359`) fits roughly** (own count): by surplus `l`→`d`, `y`→`k`, `y`→`t` are second, third and fifth; first is `y`→`q` (405 against 256.1), which cannot be on the wheel.
 
 **How to fix.** "The trace stands on the word `teodar` two places after `y` (without it 7 to 12 %) and on the ring having `l` two places before `d`; `y`→`k` and `y`→`t` are D18. The reading of the hooks moves the number between 0.1 and 2 %." Replace the sentence about a twelfth of seams with "the test sees a planted step from 8 % of shifted seams; the surplus for hand 1 is 4 % of seams".
@@ -123,13 +123,13 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 ### 5. I77, theories 16 and 17: two things that "hold" are one table seen in advance; one of them is largely I25; "the count of signs = the count of lines" does not fit the printouts (minor to medium)
 
-**Where.** `docs/FAKTA.md:308`; `remotefox_analyza_kola_pokusy.md:2302`, `:2306`, `:2307`, `:2310`; `ZMENY.md:20`; `EXPERIMENTY.md:584`; page `:14` (summary), `:65`, `:66`, `:226`, `:227`.
+**Where.** `docs/FACTS.md:308`; `remotefox_analyza_kola_pokusy.md:2302`, `:2306`, `:2307`, `:2310`; `CHANGELOG.md:20`; `EXPERIMENTY.md:584`; page `:14` (summary), `:65`, `:66`, `:226`, `:227`.
 
 **What is wrong (by reading).**
 
 - **"The last consonant between the signs at 5 of 7 (0.4 %)" is largely I25.** Four of those five words (`rary`, `sals`, `salf`, `fary`) end with a sign at which they stand; that is I25 (4 of 15), known before the night. New is one word (`saly`, `y` under it). 0.4 % arises by restricting I25 to a subset chosen after looking (the template) and it is one of ten numbers of that table (five measures × all words and words with the template; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:95` to `:99`); over all 15 words it is 5.2 % (`:95`). FAKTA has "weak, seen in advance" and "follows I25"; the summary (`:14`) gives it as a second independent thing that holds.
 - **"All seven have exactly two signs (0.56 %)":** the statistic "exactly two" is chosen by the table; as a difference of averages it is 19.0 % (`:84`). The write-up says so, the summary does not.
-- **"The count of signs at a word is also the count of lines that the word occupies" (`docs/FAKTA.md:308`, `remotefox_analyza_kola_pokusy.md:2310`, `ZMENY.md:20`) does not hold for two words, and both have the template.** There are 34 signs, 32 lines. Lines by word of the column: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_lines_alike/f66r_lines_alike_run.txt:34`); signs: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:5` to `:19`). Without a line are `o` at `fary` and `t` at `doly` (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:11`). In lines the seven words with the template have 2, 2, 2, 2, 2, 1, 1. "Exactly two signs" is thus a property of the column of signs, not of the count of lines, and the caveat "it may be the layout of the folio" is given by a sentence that does not hold.
+- **"The count of signs at a word is also the count of lines that the word occupies" (`docs/FACTS.md:308`, `remotefox_analyza_kola_pokusy.md:2310`, `CHANGELOG.md:20`) does not hold for two words, and both have the template.** There are 34 signs, 32 lines. Lines by word of the column: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_lines_alike/f66r_lines_alike_run.txt:34`); signs: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:5` to `:19`). Without a line are `o` at `fary` and `t` at `doly` (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:11`). In lines the seven words with the template have 2, 2, 2, 2, 2, 1, 1. "Exactly two signs" is thus a property of the column of signs, not of the count of lines, and the caveat "it may be the layout of the folio" is given by a sentence that does not hold.
 
 **Theory 15 (running text): power (own count).** The write-up has no check. The same seam score on fifteen words of the book in a row (two neighbouring lines; 163 samples) comes out under 5 % in 51 % of cases, on eight words of one line in 33 %. Real running text would thus be recognized by the test in about half of cases; "the column is not running text" (71.8 %) is "failed weakly", as the write-up has it, not "nothing" without a caveat, as the summary has it (`:24`).
 
@@ -141,7 +141,7 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 ### 6. I80: the power is given including the rules on which the measure was selected; every row of the check is one planted text (minor)
 
-**Where.** `docs/FAKTA.md:311`; `remotefox_analyza_kola_pokusy.md:2376`, `:2390`; `ZMENY.md:16`; page `:88`.
+**Where.** `docs/FACTS.md:311`; `remotefox_analyza_kola_pokusy.md:2376`, `:2390`; `CHANGELOG.md:16`; page `:88`.
 
 **What is wrong (by reading the printout and docstring; the code only partly).**
 
@@ -159,8 +159,8 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 ### 7. Trifles
 
 - **`EXPERIMENTY.md:586`** is the strongest wording of I79 in the repository ("yes, `r`; … the check on known signs passed") and has none of the limits of the write-up.
-- **`remotefox_analyza_kola_pokusy.md:2396` and `docs/FAKTA.md:311`** take "the hooks are `r`" as given ("which according to I79 are `r`").
-- **The rows I77, I78, I79 and I80 in `docs/FAKTA.md` have no caveat mark,** although I77 and I78 have "weak" in the title and all "no review". I81 has it.
+- **`remotefox_analyza_kola_pokusy.md:2396` and `docs/FACTS.md:311`** take "the hooks are `r`" as given ("which according to I79 are `r`").
+- **The rows I77, I78, I79 and I80 in `docs/FACTS.md` have no caveat mark,** although I77 and I78 have "weak" in the title and all "no review". I81 has it.
 - **I78, number of words:** the last line at a new filling takes all the remaining words (`scripts/archive/analysis/f66r_lines_alike.py`, `filled`), which may raise the spread of the filling and push the ratio below 1 (a prediction that did not come out, 0.73 to 0.77). Between pages it is measured the same, so the rank of f66r (20th to 56th of 90) is not affected. Not recounted.
 
 ## What was not confirmed (suspicions that I checked)

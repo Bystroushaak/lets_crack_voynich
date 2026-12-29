@@ -19,7 +19,7 @@ Run from `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/f
 |---|---|
 | `abeceda_table.py` | Makes a table of the signs of the EVA alphabet: frequency of the sign in the book, its place on the f57v wheel, occurrence in the column of signs of f66r and samples of the sign cut from the scans (for the page remotefox_abeceda.md). |
 | `alberti_formula_figure.py` | Draws Alberti's cipher disc after De componendis cifris in one setting, with the printed alphabets and an enciphered example (into the chapter on the wheel as a cipher aid). |
-| `alphabet_figure.py` | Composes a picture of all signs of the transcription cut from the scans, including rare letters, runs of commas and numbered signs of the wheel, and prints a table of frequencies for RUKOPIS.md. |
+| `alphabet_figure.py` | Composes a picture of all signs of the transcription cut from the scans, including rare letters, runs of commas and numbered signs of the wheel, and prints a table of frequencies for MANUSCRIPT.md. |
 | `alphabet_sheet.py` | Makes the alphabet of the manuscript for printing on one A4: for each sign a letter, a black drawing and samples cut from the scans by the boxes of lines. |
 | `article_figures.py` | Illustrations for the pages of `remotefox/` that had none: items and straight lines drawn into the scan of the wheel, items straightened from the scan, single lines cut from the leaves with their reading, a word cut into stem and edit, two charts of numbers quoted from FAKTA. Output `images/clanky/`. |
 | `astra_two_discs_anim.py` | Animates the first stroke of [I555](../../data/results/2026-12-16_return/README.md) using the saved trace and the f57v spoke inventory. The two discs write `karodyshes` for `i` and leave the outer disc at 46. |

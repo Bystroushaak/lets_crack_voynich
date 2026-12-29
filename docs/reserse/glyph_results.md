@@ -10,7 +10,7 @@ Context and plan: `glyph_alphabet.md`. The pipeline was built by an agent (Sonne
 
 ## Data
 
-4026 glyph crops with an EVA label, 15 labels (`a c d e h i k l n o q r s t y`; `ch` = `c` + `h` separately). **Almost all from [scribe 3](../../PISARI.md)** (3584; scribe 1: 142, 2: 269, 5: 31, 4: 0), because the recipe pages have the cleanest text.
+4026 glyph crops with an EVA label, 15 labels (`a c d e h i k l n o q r s t y`; `ch` = `c` + `h` separately). **Almost all from [scribe 3](../../SCRIBES.md)** (3584; scribe 1: 142, 2: 269, 5: 31, 4: 0), because the recipe pages have the cleanest text.
 
 ## How to read the numbers
 
@@ -162,7 +162,7 @@ The "between/within" ratio says how many times the distance between the centers 
 | 3 | 0.43 | 0.64 | – | 0.65 |
 | 5 | 0.47 | 0.62 | 0.71 | – |
 
-Scribes 2, 3, 5 transfer to each other (0.59–0.71, compare 0.56–0.80 within a scribe, chance ~0.07), hand 1 does not take part (0.38–0.51). In the image `hands_strict_k.png` scribes 2, 3, 5 have the same gallows `k` (two verticals with a crossbar), whereas the `k` of scribe 1 is a different shape, which agrees with Davis ([scribes are recognized](../../PISARI.md) mainly by gallows). `hands_strict_a.png`: `a` looks the same for 2, 3, 5, for scribe 1 `a` and `o` get mixed (AUC a/o = 0.51 for scribe 1, 0.89 / 0.95 / 0.78 for 2, 3, 5).
+Scribes 2, 3, 5 transfer to each other (0.59–0.71, compare 0.56–0.80 within a scribe, chance ~0.07), hand 1 does not take part (0.38–0.51). In the image `hands_strict_k.png` scribes 2, 3, 5 have the same gallows `k` (two verticals with a crossbar), whereas the `k` of scribe 1 is a different shape, which agrees with Davis ([scribes are recognized](../../SCRIBES.md) mainly by gallows). `hands_strict_a.png`: `a` looks the same for 2, 3, 5, for scribe 1 `a` and `o` get mixed (AUC a/o = 0.51 for scribe 1, 0.89 / 0.95 / 0.78 for 2, 3, 5).
 
 **Pairs by which hands they can be separated in** (strict; only pairs measurable in ≥ 3 scribes, threshold 0.75 = separable, 0.65 = not):
 - **separable in all measured hands: 76 pairs** (almost everything, e.g. a/d, a/k, c/d, d/e, e/k, e/l, i/k, k/o, q/t, s/t; these are "real letters" in this sense).

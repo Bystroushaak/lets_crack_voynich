@@ -309,7 +309,7 @@ def resolve(doc: str, ref: str, paths_by_name: dict, all_paths: set) -> tuple[st
 def fakta_codes() -> list[tuple[str, str]]:
     """(code, text) for every FAKTA row and every fakta.toml entry."""
     rows = []
-    for line in (REPO / "docs" / "FAKTA.md").read_text(encoding="utf-8").splitlines():
+    for line in (REPO / "docs" / "FACTS.md").read_text(encoding="utf-8").splitlines():
         cells = line.split("|")
         if len(cells) > 3 and re.match(r"^\s*[A-Z]{1,2}\d+[a-z]?\b", cells[1]):
             rows.append((re.match(r"\s*([A-Z]{1,2}\d+[a-z]?)", cells[1]).group(1), line))
@@ -703,7 +703,7 @@ HEADER = '''
 #   datum           git: datum commitu, který soubor přidal; neverzované: mtime (datum_zdroj); datum listu = nejstarší soubor
 #   commit          commit, který soubor přidal (prázdné = neverzovaný)
 #   skript          výrobce: zápis v kódu / docstring "> jmeno" (skript_zdroj = kod) nebo nejdelší scripts/<prefix>.py (jmeno)
-#   fakta           kódy z docs/FAKTA.md a docs/fakta/fakta.toml, jejichž řádek soubor jmenuje
+#   fakta           kódy z docs/FACTS.md a docs/fakta/fakta.toml, jejichž řádek soubor jmenuje
 #   odkazy          markdown odkazy na soubor v .md/.toml mimo site/ a docs/archiv/;
 #                   odkazy_rozbije = kolik z nich jde přes cestu se složkou (holé jméno build_site najde i po přesunu)
 #   ctenari         skripty a testy, které soubor ČTOU (jméno v kódu mimo docstring bez zápisu, literální glob, hodnota volby

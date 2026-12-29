@@ -1,0 +1,10 @@
+== zl: both words have `e`, skeletons differ; pairs with the same length (1 or 2+)
+  neighbours in the line      2002/3446 | dealt by folio: 1954.7 z +1.6 15/300 | dealt by skeleton: 1948.6 z +2.5 2/300
+  last > first below          94/162 | dealt by folio: 93.9 z +0.0 166/300 | dealt by skeleton: 91.9 z +0.6 96/300
+  last > second below         103/175 | dealt by folio: 101.3 z +0.3 133/300 | dealt by skeleton: 106.7 z -0.9 258/300
+  last but one > first below  168/289 | dealt by folio: 167.4 z +0.1 147/300 | dealt by skeleton: 161.4 z +1.2 36/300
+  first > first below         208/371 | dealt by folio: 214.2 z -0.6 227/300 | dealt by skeleton: 203.1 z +1.0 55/300
+  last > last below           50/81 | dealt by folio: 45.6 z +1.0 55/300 | dealt by skeleton: 44.9 z +1.7 25/300
+  PLANT held over the break 0%: seen 0/12
+  PLANT held over the break 15%: seen 1/12
+  PLANT held over the break 30%: seen 7/12

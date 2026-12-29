@@ -835,7 +835,7 @@ def labels() -> None:
 
 def report_earlier_numbers() -> None:
     """
-    The two numbers of docs/FAKTA.md computed by their own definitions.
+    The two numbers of docs/FACTS.md computed by their own definitions.
     """
     plain = loci(False, False, keep_unreadable=True)
     text = {form for page in plain.values() for kind, words in page if kind == "P" for _, form in words}

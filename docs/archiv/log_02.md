@@ -767,7 +767,7 @@ Slovo = předpona + jádro + koncovka, každá neprázdná část je jeden znak 
 - → Voynichovy koncovky a předpony se chovají jako konce a začátky slov skutečných textů, ne jako součty tvarů písmen
 
 ## Úklid dokumentů (RemoteFox: „menší set dokumentů“)
-- kořen: `README.md` (mapa), `KARTA.md` (krátký výstup pro člověka); `docs/FAKTA.md` (všechna měření), `docs/HYPOTEZY.md`, `docs/JAZYKY.md` (generuje `scripts/corpus_table.py`), `docs/log.md`; rešerše v `docs/reserse/`, starší lidské texty v `docs/vystupy/`, překonané v `docs/archiv/`
+- kořen: `README.md` (mapa), `KARTA.md` (krátký výstup pro člověka); `docs/FACTS.md` (všechna měření), `docs/HYPOTHESES.md`, `docs/JAZYKY.md` (generuje `scripts/corpus_table.py`), `docs/log.md`; rešerše v `docs/reserse/`, starší lidské texty v `docs/vystupy/`, překonané v `docs/archiv/`
 - nové jazykové skupiny (agent, `data/period/MANIFEST_mediterranean.md`): 53 textů, 17 skupin — kumánština, stará turečtina, arménština, lidová řečtina, Dioskoridés, chorvatština, staroslověnština, albánština, stará maďarština, maltština a berberština (moderní náhrady), koptština, syrština, ge'ez, gruzínština, baskičtina, sicilština; celkem 51 skupin, 618 textů, 34,7 mil. slov
 - `scripts/sieve_scan.py`: celé síto 21 faktů na každý text (RemoteFox: „chová se nějaký jazyk takhle?“) — výsledky níž
 

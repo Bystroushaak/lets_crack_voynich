@@ -1,5 +1,5 @@
 """
-Worked figures of the mechanisms in docs/hypotezy_agenti/mechanismus.md, written as svg into images/mechanismus/.
+Worked figures of the mechanisms in docs/archiv/hypotezy_agenti/mechanismus.md, written as svg into images/mechanismus/.
 The samples of input and output quoted in that document are printed to the output.
 
 Every figure shows the device, the numbered steps of writing one word and a real input next to its output; all of
@@ -847,7 +847,7 @@ def samples() -> str:
     seam = seam_encode(MESSAGE)
     net = web_encode(MESSAGE)
     out = ["# Mechanismy: ukázky zápisu", ""]
-    out.append("Ke každé pomůcce z `docs/hypotezy_agenti/mechanismus.md` skutečný vstup a to, co by z něj stálo na stránce. Všechno na téhle stránce počítá `scripts/mechanism_figures.py`; tabulky u M2 až M5 jsou vymyšlené, jde o to vidět postup a jak vypadá výstup.")
+    out.append("Ke každé pomůcce z `docs/archiv/hypotezy_agenti/mechanismus.md` skutečný vstup a to, co by z něj stálo na stránce. Všechno na téhle stránce počítá `scripts/mechanism_figures.py`; tabulky u M2 až M5 jsou vymyšlené, jde o to vidět postup a jak vypadá výstup.")
     out += ["", f"## Slovo {MESSAGE} ve všech pomůckách", ""]
     size = len(plain(PHRASE))
     grow = {
@@ -904,7 +904,7 @@ def samples() -> str:
     for mode, title in enumerate(MODES):
         out.append(f"{'ABC'[mode]}  " + " ".join(step[10] for step in syllable_encode(phrase, mode)))
     out += ["```", ""]
-    out.append("Tabulky jsou seřazené podle četnosti slabik v latinském herbáři (`data/period/" + SOURCE + ".txt`), stejně jako v měření `scripts/cipher_family.py`. Co o každé podobě říká měření, je v `docs/hypotezy_agenti/mechanismus.md`, oddíl „Rodina úsporných šifer“.")
+    out.append("Tabulky jsou seřazené podle četnosti slabik v latinském herbáři (`data/period/" + SOURCE + ".txt`), stejně jako v měření `scripts/cipher_family.py`. Co o každé podobě říká měření, je v `docs/archiv/hypotezy_agenti/mechanismus.md`, oddíl „Rodina úsporných šifer“.")
     out += ["", "## M7. Dva kotouče po sedmnácti a počítadlo e", "", "![dva kotouče po sedmnácti kusech a počítadlo e mezi nimi; zápis slova AQUA po slabikách na dvou arších](../../images/mechanismus/m7_dva_kotouce.svg)", ""]
     out.append(f"Vstup: `{DISC_PHRASE}`. Totéž na dvou arších, tedy se dvěma polohami zadního kotouče:")
     out += ["", "```"]

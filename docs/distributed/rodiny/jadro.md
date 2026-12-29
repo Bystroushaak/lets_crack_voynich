@@ -34,7 +34,7 @@ The core by itself is neither a letter nor a syllable with a fixed key. The cont
 
 - Script: `scripts/archive/lamac_jadro.py`.
 - Dumps: `data/lamac_jadro_<jednotka>_<jazyk>_run.txt`.
-- FAKTA: I121 in the [measurement tables](../../FAKTA.md).
+- FAKTA: I121 in the [measurement tables](../../FACTS.md).
 - Write-up with a table of all 20 runs: [word core](../../archiv/EXPERIMENTY_do_2026-10-29.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
 
 State: **done** (14 and 15 Oct).

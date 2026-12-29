@@ -1,6 +1,6 @@
 """
 Figures of the ciphers built on the row of seventeen marks of f57v (M8 to M11 of
-docs/hypotezy_agenti/mechanismus.md), written as svg into images/mechanismus/.
+docs/archiv/hypotezy_agenti/mechanismus.md), written as svg into images/mechanismus/.
 
 Every figure has three parts: the device at rest with its parts named, the word AQUA written step by step with
 the device drawn in the position in which it is read, and the result with what another setting changes. The

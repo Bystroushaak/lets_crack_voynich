@@ -1,0 +1,18 @@
+== Latin, 17 letters, line lengths of Currier B
+  per_letter round trip 2449/2449 | same word at lag 1: 0.00 % | same word at lag 2: 0.00 % | same word at lag 4: 0.00 %
+  stay       round trip 2449/2449 | same word at lag 1: 2.57 % | same word at lag 2: 0.01 % | same word at lag 4: 0.00 %
+  seam       round trip 2449/2449 | same word at lag 1: 0.85 % | same word at lag 2: 2.08 % | same word at lag 4: 1.86 %
+
+== Currier B prose, all lines
+  zl: same word at lag 1: 0.91 % | same word at lag 2: 1.20 % | same word at lag 4: 1.02 %
+  it: same word at lag 1: 0.92 % | same word at lag 2: 1.12 % | same word at lag 4: 1.05 %
+
+== his clean pages
+  f66r: same word at lag 1: 1.21 % | same word at lag 2: 0.47 % | same word at lag 4: 0.67 %
+    lag 1: f66r.54 qokeody qokeody
+    lag 1: f66r.67 shedy shedy
+    lag 1: f66r.68 daiin daiin
+    lag 2: f66r.70 keody chdy keody
+  f85r1: same word at lag 1: 0.35 % | same word at lag 2: 0.40 % | same word at lag 4: 0.00 %
+    lag 1: f85r1.30 chdy chdy
+    lag 2: f85r1.32 or eeodaiin or

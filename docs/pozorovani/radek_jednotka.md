@@ -132,7 +132,7 @@ The share of words written once (free variants merged, counted over the whole pa
 - **Even last words without a marked ending** are written once twice as often (14.6 % against 6.4 % inside).
 - **The first word of a line** after removing the extra sign still has 14.7 % (as written 17.2 %).
 
-The numbers are different from `docs/FAKTA.md` A20 (12.3 % and 5.7 %): there it was counted in the whole manuscript after the careful cut without merging variants, here only in the paragraph text and with merging.
+The numbers are different from `docs/FACTS.md` A20 (12.3 % and 5.7 %): there it was counted in the whole manuscript after the careful cut without merging variants, here only in the paragraph text and with merging.
 
 What those remaining words are: in the cleaned corpus among the last words written once and without a marked ending, 61 % are fused (inside the line 40 %) and 88 % of them do not fit the word pattern (inside 81 %): `ctholdar`, `lchiody`, `ckholsy`, `daiildy`, `dolody`. They look like conglomerates of three pieces that the cut does not divide fully.
 

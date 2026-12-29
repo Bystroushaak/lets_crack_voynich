@@ -1,5 +1,5 @@
 """
-Tests T1 to T7 of docs/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a
+Tests T1 to T7 of docs/archiv/hypotezy_agenti/mechanismus.md: which mechanism (M1 a palette with a window, M2 a
 contraction of keywords with marks for common words, M3 a word as a table cell, M4 the seam as a key) fits.
 One function per test; every test is run on the manuscript by hand, on a text made by the mechanism (planted
 control), on the content-free generators and on a shuffle that removes exactly what is measured.

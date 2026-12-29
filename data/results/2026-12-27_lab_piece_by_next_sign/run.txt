@@ -1,0 +1,49 @@
+=== 1. ROUND-TRIP VERIFICATION ===
+  ON (o->q, k->qo, qok): 200/200 round-trip OK (164 unique)
+  o->q only (else qok) : 200/200 round-trip OK (157 unique)
+  k->qo only (else qok): 200/200 round-trip OK (167 unique)
+  plain qok            : 200/200 round-trip OK (170 unique)
+  plain qo             : 200/200 round-trip OK (177 unique)
+  plain q              : 200/200 round-trip OK (168 unique)
+
+=== 2. CLEAN PAGES (f66r + f85r1) ANCHOR BREAKDOWN ===
+  ON (o->q, k->qo, qok): all=334/637 (175 types), q-words=59/88 (30/57 types)
+  o->q only (else qok) : all=334/637 (175 types), q-words=59/88 (30/57 types)
+  k->qo only (else qok): all=320/637 (167 types), q-words=45/88 (22/57 types)
+  plain qok            : all=317/637 (166 types), q-words=42/88 (21/57 types)
+  plain qo             : all=311/637 (163 types), q-words=36/88 (18/57 types)
+  plain q              : all=328/637 (173 types), q-words=53/88 (28/57 types)
+  Need o->q (vs plain qok): 17 loci, e.g. [('f66r.51', 'qokal'), ('f66r.51', 'qokeedy'), ('f66r.60', 'qokchedy'), ('f66r.66', 'qokor'), ('f66r.67', 'qokaldy'), ('f66r.69', 'qokaldy'), ('f66r.73', 'qotol'), ('f66r.76', 'qotal')]
+  Need k->qo (vs o->q only): 0 loci: []
+  Need qok else (vs plain q): 7 loci, e.g. [('f66r.58', 'qoky'), ('f66r.61', 'qokaiir'), ('f66r.69', 'qoky'), ('f66r.73', 'qoky'), ('f66r.74', 'qoky'), ('f66r.77', 'qoky'), ('f85r1.25', 'qokaiin')]
+  Plain q writes but ON forbids: [('f85r1.28', 'qekedy')]
+
+=== 3. PLANT CALIBRATION (600 words from P3:1 under piece-by-next-sign) ===
+  PLANT_PBNS: ON=600/600, plain_qok=533/600, plain_q=259/600
+  PLANT_PBNS vs 110 (c1->q, c2->qo) pairs: better=0, equal=1 (incl. self)
+
+=== 4. CURRIER B (ZL & IT, PROSE P*): VARIANTS & ALL 110 (c1->q, c2->qo) PAIRS ===
+  --- Currier B (ZL), q-tokens=4176, q-types=605 ---
+    ON (o->q, k->qo, qok): q-tokens=3007/4176 (72.01%), q-types=170/605
+    o->q only (else qok) : q-tokens=2712/4176 (64.94%), q-types=165/605
+    k->qo only (else qok): q-tokens=2294/4176 (54.93%), q-types=121/605
+    plain qok            : q-tokens=1829/4176 (43.80%), q-types=114/605
+    plain qo             : q-tokens=1901/4176 (45.52%), q-types=116/605
+    plain q              : q-tokens=2332/4176 (55.84%), q-types=171/605
+    Words needing k->qo over o->q only: 5 types (295 tokens): [('qokain', 275), ('qokair', 14), ('qokas', 3), ('qokalchdy', 2), ('qokalchey', 1)]
+    All 110 pairs vs (o,k) tok=3007: strictly better=0, equal=1
+    Top 5 pairs by q-tokens: [('o', 'k', 3007, 170), ('o', 'r', 2715, 166), ('o', 'q', 2713, 166), ('o', 'v', 2712, 165), ('o', 'm', 2712, 165)]
+  --- Currier B (IT), q-tokens=4181, q-types=611 ---
+    ON (o->q, k->qo, qok): q-tokens=2996/4181 (71.66%), q-types=172/611
+    o->q only (else qok) : q-tokens=2702/4181 (64.63%), q-types=166/611
+    k->qo only (else qok): q-tokens=2286/4181 (54.68%), q-types=127/611
+    plain qok            : q-tokens=1825/4181 (43.65%), q-types=119/611
+    plain qo             : q-tokens=1900/4181 (45.44%), q-types=120/611
+    plain q              : q-tokens=2319/4181 (55.47%), q-types=165/611
+    Words needing k->qo over o->q only: 6 types (294 tokens): [('qokain', 275), ('qokair', 12), ('qokas', 3), ('qokalchdy', 2), ('qokalchey', 1), ('qokalsh', 1)]
+    All 110 pairs vs (o,k) tok=2996: strictly better=0, equal=1
+    Top 5 pairs by q-tokens: [('o', 'k', 2996, 172), ('o', 'r', 2705, 167), ('o', 'q', 2703, 167), ('o', 'v', 2702, 166), ('o', 'm', 2702, 166)]
+
+=== 5. DEALT TABLE NULL (100 permutations of columns, P3:1=qok fixed) on ZL ===
+  Gain ON - plain_qok: real=+1178, dealt=+299.8±282.6, ge=2/100
+  Gain ON - plain_q  : real=+675, dealt=+289.8±252.5, ge=8/100

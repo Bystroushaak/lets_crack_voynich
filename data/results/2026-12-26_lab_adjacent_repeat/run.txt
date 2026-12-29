@@ -1,0 +1,45 @@
+== same word k words later, inside a line, / in-line shuffle (k = 1..8) | dip at k = 1
+  B zl                          0.97  1.29  1.12  1.12  0.90  0.95  0.65  0.71 | k1/k2-4  0.83
+  B it                          1.01  1.24  1.15  1.15  0.82  0.84  0.65  0.75 | k1/k2-4  0.86
+-- plain units themselves
+  LAT letters                   0.42  1.11  1.13  1.11  1.15  1.19  1.14  1.22 | k1/k2-4  0.38
+  ITA letters                   0.71  0.99  0.99  1.01  1.23  1.13  1.13  1.19 | k1/k2-4  0.71
+  GER letters                   0.40  0.84  1.25  1.15  1.28  1.30  1.07  1.25 | k1/k2-4  0.37
+  LAT letter pairs              0.40  0.78  0.94  1.08  1.23  1.77  1.31  1.19 | k1/k2-4  0.43
+  LAT words                     0.14  1.33  1.03  1.34  1.12  1.28  1.22  1.23 | k1/k2-4  0.11
+-- HOMO writer
+  HOMO LAT letters              0.45  1.20  1.12  1.01  1.16  1.06  1.20  1.32 | k1/k2-4  0.40
+  HOMO ITA letters              0.69  1.01  1.09  1.02  1.10  1.22  1.01  1.28 | k1/k2-4  0.67
+  HOMO GER letters              0.37  0.83  1.23  1.10  1.39  1.37  1.20  1.24 | k1/k2-4  0.36
+  HOMO LAT letter pairs         0.12  0.96  0.79  1.30  1.06  1.84  1.37  1.22 | k1/k2-4  0.11
+  HOMO LAT words                0.09  1.25  0.93  1.31  1.52  0.90  1.32  1.30 | k1/k2-4  0.08
+-- TURN writer
+  TURN LAT letters              0.97  1.02  0.94  1.06  1.00  1.07  1.05  0.94 | k1/k2-4  0.96
+  TURN ITA letters              0.96  0.94  1.14  0.95  0.77  0.95  1.26  1.17 | k1/k2-4  0.95
+  TURN GER letters              1.04  0.75  1.08  1.12  1.07  1.15  1.11  0.72 | k1/k2-4  1.05
+  TURN LAT letter pairs         0.91  0.89  0.74  1.36  2.05  0.70  0.47  0.59 | k1/k2-4  0.91
+  TURN LAT words                0.77  2.42  1.21  0.82  1.40  0.00  0.00  0.00 | k1/k2-4  0.52
+-- wheel writers from four_copies and pieces (Latin letters, round trip asserted inside)
+  FOUR LAT letters              0.55  0.99  1.00  1.15  1.19  1.12  1.11  1.63 | k1/k2-4  0.53
+  PIECES LAT letters            0.55  0.95  1.01  1.24  1.15  1.17  1.03  1.63 | k1/k2-4  0.52
+-- B parts (prefix P follows the previous ending; M is the candidate carrier)
+  B zl body M+E                 1.06  1.18  1.10  1.05  0.91  0.99  0.72  0.59 | k1/k2-4  0.95
+  B zl middle M                 1.09  1.12  1.04  0.99  0.97  0.90  0.86  0.80 | k1/k2-4  1.04
+  B it body M+E                 1.10  1.17  1.07  1.06  0.87  0.94  0.74  0.74 | k1/k2-4  1.00
+  B it middle M                 1.12  1.09  0.98  0.98  0.95  0.96  0.86  0.87 | k1/k2-4  1.10
+-- STEPPING writer: key turns after a word with probability p, step written in the ending; cell part only
+  STEP p=0.00 LAT letters       0.47  1.12  1.14  1.16  1.16  1.20  1.03  1.07 | k1/k2-4  0.41
+  STEP p=0.25 LAT letters       0.55  1.20  1.20  1.04  1.17  1.14  0.89  0.94 | k1/k2-4  0.48
+  STEP p=0.50 LAT letters       0.67  1.10  1.34  1.02  0.97  1.05  0.98  0.94 | k1/k2-4  0.59
+  STEP p=0.75 LAT letters       0.82  1.03  1.10  0.94  1.11  0.95  1.11  1.19 | k1/k2-4  0.80
+  STEP p=1.00 LAT letters       1.09  0.98  1.05  1.01  0.96  0.95  0.88  1.14 | k1/k2-4  1.08
+  STEP p=0.00 ITA letters       0.76  0.98  1.06  0.97  1.20  0.96  1.17  1.20 | k1/k2-4  0.76
+  STEP p=0.25 ITA letters       0.84  1.09  1.13  0.89  0.90  1.15  1.18  1.01 | k1/k2-4  0.81
+  STEP p=0.50 ITA letters       0.97  1.10  0.93  0.95  1.00  1.01  1.02  1.26 | k1/k2-4  0.97
+  STEP p=0.75 ITA letters       1.01  1.04  1.01  1.10  0.82  0.85  0.93  1.10 | k1/k2-4  0.96
+  STEP p=1.00 ITA letters       1.00  1.07  0.98  1.11  1.06  0.80  0.91  1.13 | k1/k2-4  0.95
+  STEP p=0.00 GER letters       0.42  0.83  1.33  1.08  1.30  1.36  0.94  1.50 | k1/k2-4  0.39
+  STEP p=0.25 GER letters       0.65  1.03  1.17  1.12  1.06  1.03  1.13  1.30 | k1/k2-4  0.59
+  STEP p=0.50 GER letters       0.80  0.99  1.06  1.13  1.15  1.08  1.17  0.75 | k1/k2-4  0.76
+  STEP p=0.75 GER letters       0.84  1.11  1.09  0.99  0.89  0.93  1.00  1.05 | k1/k2-4  0.79
+  STEP p=1.00 GER letters       1.12  0.99  1.11  1.13  0.92  0.87  0.93  0.65 | k1/k2-4  1.04

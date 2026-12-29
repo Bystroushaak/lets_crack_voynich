@@ -98,7 +98,7 @@ To avoid any real-text anchor contamination, all planted label sets are generate
 - `form_b_a23_results.tsv` (Part 3 `u0 -> u1` label vs `A23` transition comparison).
 - `form_b_unit_table.tsv` (full per-unit table showing drawn Ring-2 place, mean forward angle from `308°`, and `o-` label vs matched `o-` prose shares in `ZL` and `IT`).
 - `label_start_line_f57v.svg` (static 3-panel SVG diagram: physical Ring 2 from `308°` with label vs prose profiles, `t/(k+t)` across `ODD`/`EVEN`/`SAME_PAGE`, and Ring-2 forward angle vs observed excess).
-- `README.md` (16-key TOML header), `docs/fakta/fakta.toml` (`I643`), `ZMENY.md`, and `remotefox/astra/machines.toml`.
+- `README.md` (16-key TOML header), `docs/fakta/fakta.toml` (`I643`), `CHANGELOG.md`, and `remotefox/astra/machines.toml`.
 
 ---
 

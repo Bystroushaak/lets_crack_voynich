@@ -1,5 +1,5 @@
 """
-Tests K3 to K6 of docs/hypotezy_agenti/kralyk.md ("Co by rozhodlo"), 3 Oct 2026.
+Tests K3 to K6 of docs/archiv/hypotezy_agenti/kralyk.md ("Co by rozhodlo"), 3 Oct 2026.
 
 Two hypotheses by kralyk: a dense Naibbe-like cipher where the free choices are copied from the neighbours
 (also from the line above), and a sparse cipher where one word in six to eleven is a word of the message, the

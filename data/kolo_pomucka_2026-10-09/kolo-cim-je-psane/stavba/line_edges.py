@@ -3,7 +3,7 @@ Does a run of words between two groups of marks on the wheel of f57v end the way
 
 Found on the way, not predicted: places.py showed that the word right before a group of marks is one of the
 wheel's own words 12 times of 21, the word right behind one 9 times. In the book the last word of a line is
-the odd one (written once two to three times as often as a word inside, docs/FAKTA.md A26, A27) and a glyph
+the odd one (written once two to three times as often as a word inside, docs/FACTS.md A26, A27) and a glyph
 is added before the first word of a line. If the marks of the wheel are that glyph written apart, a run of
 words between two groups of marks is a line.
 

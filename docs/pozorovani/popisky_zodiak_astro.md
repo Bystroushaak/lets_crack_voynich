@@ -104,7 +104,7 @@ Words of the top row: `otaly`, `chockhy`, `otedy`, `yteeody`. Outer ring: `otaly
 
 What I saw:
 
-- **Different endings than on the previous three pages.** Instead of `-al`, `-ar`, `-am` there is `-edy`, `-eedy`, `-eody`, `-eey`: `otedy`, `okeody`, `oteedyl`, `ykeedy`, `okeey`, `okeedy`, `oteedyy`, `okeeody`, `oyteedy`. That is exactly the difference between [form A and B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) of the ordinary text. The text of the circles has the same shift: f73r.5 has `chepchey`, `cheteey`, `chedar`, f73r.22 `chopchedy`. The labels thus go with the ending fashion of their page.
+- **Different endings than on the previous three pages.** Instead of `-al`, `-ar`, `-am` there is `-edy`, `-eedy`, `-eody`, `-eey`: `otedy`, `okeody`, `oteedyl`, `ykeedy`, `okeey`, `okeedy`, `oteedyy`, `okeeody`, `oyteedy`. That is exactly the difference between [form A and B](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b) of the ordinary text. The text of the circles has the same shift: f73r.5 has `chepchey`, `cheteey`, `chedar`, f73r.22 `chopchedy`. The labels thus go with the ending fashion of their page.
 - **The same words as the most common words of the baths and recipes.** `otedy` (130 lines), `okeedy` (100), `okeey` (144), `chdy` (127), `oky` (86), `otal` (120), `kar` (55), `ar`. Ten of thirty labels belong to the most frequent words of the book.
 - **Two neighbouring figures with the same word.** `otaly` is on the first figure of the top row (f73r.1, position 11:15) and on the first figure of the outer ring directly under it (f73r.6, position 11:00).
 - **Short words in a tight place.** On the left in the inner ring, where the figures are small and crowded, stand `chek`, `ar`, `kar` (f73r.29 to f73r.31).
@@ -152,7 +152,7 @@ What I saw:
 - **A word of a sector in the text of another sector.** `ofar` (the word of the seventh sector, f67r2.34) stands in the text of the fourth sector (f67r2.24: `sodar ofar ar`).
 - **Two stars from f68r1 in the text of the sectors.** `chocfhy` is star f68r1.12 and otherwise stands in the whole book only once, in the third sector (f67r2.20: `chocfhy saral`). `ockhy` is star f68r1.21 and stands in the tenth sector (f67r2.42: `sosho chos ockhy`). Both pages are on the same folio. This is the closest thing to "a name that the text speaks about" that I found.
 
-Where the words lead in the text: `ykchy` (21 lines, 19 in the herbal), `kchy` (33, of which 31 in the herbal), `kchey` (21), `okchy` (24, 16 in the herbal), `chky` (14). The red words outside are common words of the herbal of [form A](../../RUKOPIS.md#two-forms-of-the-text-a-and-b). As names of twelve of anything they would have no business in the herbal.
+Where the words lead in the text: `ykchy` (21 lines, 19 in the herbal), `kchy` (33, of which 31 in the herbal), `kchey` (21), `okchy` (24, 16 in the herbal), `chky` (14). The red words outside are common words of the herbal of [form A](../../MANUSCRIPT.md#two-forms-of-the-text-a-and-b). As names of twelve of anything they would have no business in the herbal.
 
 ### f68r1, stars with names
 
@@ -277,7 +277,7 @@ Against: there are too many values. On f71r there are fifteen labels and fifteen
 
 For: the small number of pieces that are composed (`otar`/`otal` + `ar`/`al` + `am`) recalls the composition of numerals.
 
-Against: the series does not progress. `okal`, `okaly`, `okal` in a row; `otaly` twice side by side. [The project has this measured](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny) (`docs/FAKTA.md` I18) and the reading confirms it.
+Against: the series does not progress. `okal`, `okaly`, `okal` in a row; `otaly` twice side by side. [The project has this measured](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny) (`docs/FACTS.md` I18) and the reading confirms it.
 
 ### A reference into the text of the circle (a label is a word from the text that runs around)
 

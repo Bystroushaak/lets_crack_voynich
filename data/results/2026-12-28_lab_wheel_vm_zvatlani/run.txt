@@ -1,0 +1,62 @@
+============================================================================================
+WHEEL_VM EXPERIMENT #1 — FOUR CANDIDATE BABBLING OPERATIONS ON DRAWN f57v
+============================================================================================
+
+============================================================================================
+CARD 1: `e-step-down-on-stay` (finger steps down e-run on repeated core: 2->1->1->0)
+============================================================================================
+  Round-trip `read(write(x)) == x`: PASS (187/200 unique readings)
+  Anchor f66r.54 prefix `qokeeody qokeody qokeody qokar`: ways=1, inputs=((0,), (0,), (16,), (0,))
+  Clean f66r: same-core pairs e_dec=15, e_eq=11, e_inc=9
+    counterexamples (e goes UP): [('f66r.50', 'chap->chefchy (0->1)'), ('f66r.51', 'okal->okedy (0->1)'), ('f66r.51', 'okedy->qokeedy (1->2)'), ('f66r.51', 'qokal->okedy (0->1)'), ('f66r.53', 'chdy->chedy (0->1)')]
+  Clean f85r1: same-core pairs e_dec=3, e_eq=16, e_inc=4
+    counterexamples (e goes UP): [('f85r1.1', 'shdol->shey (0->1)'), ('f85r1.10', 'chotaiin->cheod (0->1)'), ('f85r1.18', 'chcthchy->checphey (0->1)'), ('f85r1.21', 'chor->chedy (0->1)')]
+  PLANT_E_STEP_DOWN (100%-RT): dec=565, eq=232, inc=63 -> dec/(dec+inc) = 90.0%
+  B_ZL (body lines): dec=437, eq=809, inc=277 -> dec/(dec+inc)=61.20% (reversed=38.80%, line-shuf mean=49.85%, p=0/100)
+  B_ZL STRICT qok..dy -> qok..dy (no line-end): dec=14, eq=34, inc=16 -> dec/(dec+inc)=46.7%
+  B_IT (body lines): dec=424, eq=806, inc=286 -> dec/(dec+inc)=59.72% (reversed=40.28%, line-shuf mean=50.01%, p=0/100)
+  B_IT STRICT qok..dy -> qok..dy (no line-end): dec=16, eq=33, inc=16 -> dec/(dec+inc)=50.0%
+
+============================================================================================
+CARD 2: `ring-switch-whole-or-glue` (R1+inner glue + R1/R3/R4 whole items at ONE standing)
+============================================================================================
+  Round-trip on unique subset (56 words, turn=59): PASS (200/200 unique)
+  Best standing for f66r.54: turn=59 (254.9 deg) -> writes 6/8 words (4/8 unique):
+    [0] qokeeody   -> R1+R4[2:]      at R2 place 52 (l) | UNIQUE
+    [1] qokeody    -> R1+R4[3:]      at R2 place 52 (l) | UNIQUE
+    [2] qokeody    -> R1+R4[3:]      at R2 place 52 (l) | UNIQUE
+    [3] qokar      -> R1_whole       at R2 place 52 (l) | AMBIG(3)
+    [4] sheky      -> R4_whole       at R2 place 44 (t) | AMBIG(5)
+    [5] qokeeody   -> R1+R4[2:]      at R2 place 52 (l) | UNIQUE
+    [6] okedy      -> UNWRITABLE
+    [7] kodary     -> UNWRITABLE
+  Same standing (turn=59) on f66r.51: writes 2/9 (okal qokal) | missing: sair shekey qokeedar okedy qokeedy okedy qokshd
+  Same standing (turn=59) on f85r1.30: writes 1/10 (otal) | missing: dorchdy oraiin okeder chcthy okedy chdy chdy otchdy otalom
+  Best single standing across ALL clean f66r+f85r1 (647 tokens): turn=62 writes 66/647 (10.2%), vocab=101 total types
+  B_ZL whole-wheel-item persistence (34 items): P(whole|whole)=8.91% vs P(whole|other)=8.76% | line-shuf=9.59% (p=84/100)
+  B_IT whole-wheel-item persistence (34 items): P(whole|whole)=8.93% vs P(whole|other)=8.72% | line-shuf=9.31% (p=71/100)
+
+============================================================================================
+CARD 3: `unwritten-r2-ops` (2-piece multi-step words over R1/R3/R4 + unwritten R2 actions)
+============================================================================================
+  action=none         | RT unique=  0/100 | f66r.54=0/8 | f85r1.30=0/10 | all clean=21/647 (3.2%)
+  action=flip_dir     | RT unique=  1/100 | f66r.54=0/8 | f85r1.30=0/10 | all clean=23/647 (3.6%)
+  action=half_turn    | RT unique=  1/100 | f66r.54=0/8 | f85r1.30=0/10 | all clean=21/647 (3.2%)
+  action=switch_ring  | RT unique=  0/100 | f66r.54=0/8 | f85r1.30=0/10 | all clean=51/647 (7.9%)
+  action=copy_whole   | RT unique=  0/100 | f66r.54=0/8 | f85r1.30=0/10 | all clean=27/647 (4.2%)
+
+============================================================================================
+CARD 4: `hold-tail-step-front` (same tail + swapped front: f85r1.5, f66r.51, f85r1.3, f85r1.30)
+============================================================================================
+  Round-trip `read(write(x)) == x`: PASS (145/200 unique)
+  Replay `tchedy kchedy`: ways=24
+  Replay `kedy tedy`: ways=24
+  Replay `okal qokal`: ways=24
+  Replay `otedy qotedy otedy`: ways=24
+  PLANT_HOLD_TAIL: 473/1685 (28.07%) vs line-shuf 15.10% (p=0/50)
+  Clean f66r : same-tail diff-front = 0/107 (0.00%) vs line-shuf 1.65% (p=100/100)
+  Clean f85r1: same-tail diff-front = 7/107 (6.54%) vs line-shuf 3.88% (p=3/100)
+  B_ZL (body): same-tail diff-front = 337/5597 (6.02%) | line-shuf=5.24% (p=0/100) | seam-matched=5.08% (p=0/100)
+  B_ZL STRICT (bare_core_a!=b, same-para + a[-3:]): 274/4306 (6.36%) | null=5.80% (p=1/100)
+  B_IT (body): same-tail diff-front = 330/5616 (5.88%) | line-shuf=5.13% (p=0/100) | seam-matched=5.01% (p=0/100)
+  B_IT STRICT (bare_core_a!=b, same-para + a[-3:]): 270/4326 (6.24%) | null=5.74% (p=2/100)
