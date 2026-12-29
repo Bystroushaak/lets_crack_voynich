@@ -32,11 +32,11 @@ CORNER = (40, 3170, 790, 3590)
 ENLARGED = 2.4
 DARK = 0.8
 THINGS = (
-    ("the smaller circle", "menší kruh", (210, 3374, 270, 3442), (250, 3452)),
-    ("the larger circle", "větší kruh", (271, 3334, 352, 3410), (330, 3418)),
-    ("the cylinder", "válcová nádoba", (112, 3438, 200, 3528), (60, 3540)),
+    ("the smaller circle", "smaller circle", (210, 3374, 270, 3442), (250, 3452)),
+    ("the larger circle", "larger circle", (271, 3334, 352, 3410), (330, 3418)),
+    ("the cylinder", "cylindrical vessel", (112, 3438, 200, 3528), (60, 3540)),
 )
-NAMED = (("ležící postava", (520, 3545)), ("čtyři slova písmem knihy", (300, 3176)), ("slova jiným písmem", (44, 3222)))
+NAMED = (("lying figure", (520, 3545)), ("four words in the script of the book", (300, 3176)), ("words in another script", (44, 3222)))
 NAME_INK = "#c2185b"
 
 
