@@ -43,7 +43,22 @@ ROOT = Path(__file__).resolve().parents[3]
 RESULTS = ROOT / "data/results"
 NOT_WRITTEN = "not written"
 NOT_WRITTEN_FORMS = frozenset({NOT_WRITTEN, "nezapsáno"})
-VERDICTS = ("holds", "no", "weak", "partly", "undecided", "withdrawn", "platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo")
+VERDICTS = (
+    "holds",
+    "no",
+    "weak",
+    "partly",
+    "open",
+    "undecided",
+    "exploratory",
+    "withdrawn",
+    "platí",
+    "ne",
+    "slabé",
+    "zčásti",
+    "nerozhodnuto",
+    "staženo",
+)
 FACT_VERDICT = {"✔": "holds", "✖": "no", "⚠": "with reservations"}
 FILES_LABELS = ("**Files:**", "**Soubory:**")
 RESULT_LABELS = ("**Výsledek:**", "**Result:**")
@@ -351,7 +366,10 @@ def family_header(
         script = next((s for s in scripts if Path(s).stem == family), scripts[0] if scripts else "")
         docstring = read_docstring(script)
         title = f"series of the script {script}" if script else f"series {family}"
-        description, source = docstring.get("co", NOT_WRITTEN), f"a series of runs of the same script ({script or NOT_WRITTEN})"
+        description, source = (
+            docstring.get("co", NOT_WRITTEN),
+            f"a series of runs of the same script ({script or NOT_WRITTEN})",
+        )
 
     header = {
         "id": family,
@@ -487,7 +505,7 @@ def write_catalog() -> None:
             "`YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`."
         ),
         "",
-        f"{len(rows)} runs, {families} family envelopes; result written for {written}, \"not written\" for {len(rows) - written}.",
+        f'{len(rows)} runs, {families} family envelopes; result written for {written}, "not written" for {len(rows) - written}.',
     ]
     for day in sorted(by_day, reverse=True):
         lines += ["", f"## {day}", "", "| run | family | verdict | FAKTA | script |", "|---|---|---|---|---|"]

@@ -10,7 +10,7 @@ mira = "Per-channel empirical mutual information I(foot; context) in bits and to
 nula = "Foot labels permuted among the 2701 eligible occurrences (REVA, hands 1-3), margins held, one shared permutation matrix per dataset, seed 20261228."
 kontrola = "Five planted-foot controls (eps=0.10; all z>=3 and MI(planted)>=0.5*max MI: z +128.32, +72.55, +60.76, +64.36, +84.03), power spot-check plant_after eps=0.40 z=+3.10 (eps=0.50 z=+0.12), three random-foot negatives z=-0.20, -0.91, -1.13; gate PASS before the manuscript score. v2-style gate (planted MI >= 0.5 max) because the parent's pre-registered v1 gate was structurally invalid; this replication is independent in code and seed, not blind to the original result."
 skript = "data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"
-verdikt = "yes"
+verdikt = "holds"
 vysledek = "Replicated: N=2701 (r=2371, s=330), observed MI matches the original to 4 decimals on every channel (hand 0.0082, page 0.1285, before 0.0428, after 0.0088, next_start 0.0173, total S 0.2057 bits); total z=+20.29 (p=0.0005) vs null 0.0807+-0.0062; G tests agree (hand p=2.3e-7, page p=8.4e-28, before p=3.8e-20, after p=0.10, next_start p=0.0022); split-half passes (hand 1 S4 z=+11.00, hands 2+3 S4 z=+17.00)."
 fakta = []
 skripty = ["data/results/2026-12-27_patka_rs_foot_repl/patka_rs_foot_repl.py"]
