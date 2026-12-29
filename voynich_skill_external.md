@@ -333,21 +333,21 @@ On f66r it prints 2.18 pieces per word against a null of 3.73. **This null is de
    **No number that is not in a printout.** The README starts with a header in a ```` ```toml ```` block; the site build fails without it. Copy it from a recent result, for example:
 
    ```toml
-   datum = 2026-12-18
-   jmeno = "my_check"
-   rodina = ""
-   co = "What the run does, in one sentence."
-   otazka = "The question."
-   mira = "The measure."
-   nula = "The null."
-   kontrola = "The check with planted text."
-   skript = "scripts/<path>.py"
-   verdikt = "weak"
-   vysledek = "The result in one sentence, with the numbers."
-   fakta = []
+   date = 2026-12-18
+   name = "my_check"
+   family = ""
+   what = "What the run does, in one sentence."
+   question = "The question."
+   measure = "The measure."
+   null = "The null."
+   control = "The check with planted text."
+   script = "scripts/<path>.py"
+   verdict = "weak"
+   result = "The result in one sentence, with the numbers."
+   facts = []
    ```
 
-   `jmeno` is the folder name without the date, `fakta` the fact codes (left empty; the authors fill it in).
+   `name` is the folder name without the date, `facts` the fact codes (left empty; the authors fill it in).
 4. When you want to send it to the authors, send a fork or a pull request with the result. Do not write into FAKTA and `remotefox/`, the authors write those.
 
 ## Code and git

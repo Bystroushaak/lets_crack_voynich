@@ -21,19 +21,19 @@ def test_docstring_labels_in_columns_split_into_fields(tmp_path: Path, monkeypat
 
     found = results_readme.read_docstring("x.py")
 
-    assert found["co"] == "Is `a` one sign?"
-    assert found["otazka"] == "Is `a` one sign? (RemoteFox, 9 Oct.)"
-    assert found["mira"] == "For every `a`, what stands after it."
-    assert found["nula"] == "shuffled words."
-    assert "kontrola" not in found
+    assert found["what"] == "Is `a` one sign?"
+    assert found["question"] == "Is `a` one sign? (RemoteFox, 9 Oct.)"
+    assert found["measure"] == "For every `a`, what stands after it."
+    assert found["null"] == "shuffled words."
+    assert "control" not in found
 
 
 def test_verdict_is_the_written_word_never_a_guess() -> None:
     assert (
         results_readme.writeup_verdict("**slabé, stránka nepřečtena; jen 11 z 252 tříd a mnohem víc textu.** x")
-        == "slabé"
+        == "weak"
     )
-    assert results_readme.writeup_verdict("**platí** (není).") == "platí"
+    assert results_readme.writeup_verdict("**platí** (není).") == "holds"
     assert results_readme.writeup_verdict("Bez tučného verdiktu.") == ""
 
 

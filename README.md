@@ -36,18 +36,18 @@ About a thousand Python scripts with C cores where speed matters, built so that 
 2. The README starts with the title and a `toml` header; the site build needs it:
 
    ```toml
-   datum = 2026-12-17
-   jmeno = "my_check"
-   rodina = ""
-   co = "What was done, in one sentence."
-   otazka = "The question."
-   mira = "What is measured."
-   nula = "What it is compared against."
-   kontrola = "Which check had to pass first (planted text, negative control)."
-   skript = "data/results/2026-12-17_my_check/my_check.py"
-   verdikt = "exploratory"   # or yes / no / partly / undecided
-   vysledek = "The result in one sentence."
-   fakta = []                # fact codes are assigned on our side
+   date = 2026-12-17
+   name = "my_check"
+   family = ""
+   what = "What was done, in one sentence."
+   question = "The question."
+   measure = "What is measured."
+   null = "What it is compared against."
+   control = "Which check had to pass first (planted text, negative control)."
+   script = "data/results/2026-12-17_my_check/my_check.py"
+   verdict = "exploratory"   # or yes / no / partly / undecided
+   result = "The result in one sentence."
+   facts = []                # fact codes are assigned on our side
    ```
 
 3. Say what you ran and what came out, and what would show that it was done wrong. Reproducible from the repository is best; if a runner or data cannot be published, say so in the README.

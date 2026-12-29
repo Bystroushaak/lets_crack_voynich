@@ -6,7 +6,7 @@ fill:    a README.md for every leaf folder and every family folder the data move
          script's docstring, its old data paths rewritten by the move map; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` / `**Result:**` of
          docs/archiv/EXPERIMENTY_do_2026-10-29.md / remotefox/remotefox_analyza_kola_pokusy.md sections that name the folder's files;
          date and commit from git, as the data manifest has them); what cannot be found is "not written" ("nezapsáno" in older READMEs is read the same). A README
-         whose header says anything but vyplneno = "auto…" is left alone.
+         whose header says anything but filled = "auto…" is left alone.
 catalog: data/results/README.md, a table by day built only from the headers of the READMEs, so it serves results
          written later by the protocol too.
 
@@ -34,8 +34,10 @@ from dataclasses import dataclass
 
 from tools.refaktor.data_move import MANIFEST
 from tools.refaktor.data_move import read_plan
-from tools.refaktor.data_move import leaves_of_new_paths
+from tools.refaktor.header_keys import english_header
 from tools.refaktor.rewrite_paths import PathRewriter
+from tools.refaktor.header_keys import LEGACY_VERDICTS
+from tools.refaktor.data_move import leaves_of_new_paths
 
 log = logging.getLogger("results_readme")
 
@@ -52,12 +54,6 @@ VERDICTS = (
     "undecided",
     "exploratory",
     "withdrawn",
-    "platí",
-    "ne",
-    "slabé",
-    "zčásti",
-    "nerozhodnuto",
-    "staženo",
 )
 FACT_VERDICT = {"✔": "holds", "✖": "no", "⚠": "with reservations"}
 FILES_LABELS = ("**Files:**", "**Soubory:**")
@@ -65,10 +61,10 @@ RESULT_LABELS = ("**Výsledek:**", "**Result:**")
 RESULT_BOLD_LABELS = ("**Výsledek: ", "**Result: ")
 WRITEUPS = ("docs/archiv/EXPERIMENTY_do_2026-10-29.md", "remotefox/remotefox_analyza_kola_pokusy.md")
 LABELS = {
-    "otazka": r"Questions?",
-    "mira": r"Measures?|Measured|Counted|Rule",
-    "nula": r"Nulls?",
-    "kontrola": r"Controls?|Checks?",
+    "question": r"Questions?",
+    "measure": r"Measures?|Measured|Counted|Rule",
+    "null": r"Nulls?",
+    "control": r"Controls?|Checks?",
 }
 LABEL = re.compile(rf"^({'|'.join(LABELS.values())})\b:?\s+")
 CODE_SPAN = re.compile(r"`([^`]+)`")
@@ -111,7 +107,7 @@ def fill_readmes() -> None:
         header = leaf_header(leaf, facts, writeups)
         if write_readme(path, header, leaf_prose(leaf, header)):
             written += 1
-            with_result += header["vysledek"] not in NOT_WRITTEN_FORMS
+            with_result += header["result"] not in NOT_WRITTEN_FORMS
         else:
             skipped += 1
     for path in sorted(families):
@@ -160,25 +156,25 @@ def leaf_header(leaf: Leaf, facts: dict[str, dict], writeups: list[Writeup]) -> 
     family = posixpath.basename(posixpath.dirname(leaf.path)) if leaf.path.count("/") == 3 else ""
 
     return {
-        "jmeno": name,
-        "datum": datetime.date.fromisoformat(day),
+        "name": name,
+        "date": datetime.date.fromisoformat(day),
         "datum_zdroj": describe_date_source(oldest),
-        "rodina": DAY.match(family).group(2) if family else "",
-        "co": sections[0].heading if sections else docstring.get("co", NOT_WRITTEN),
-        "otazka": docstring.get("otazka", NOT_WRITTEN),
-        "mira": docstring.get("mira", NOT_WRITTEN),
-        "nula": docstring.get("nula", NOT_WRITTEN),
-        "kontrola": docstring.get("kontrola", NOT_WRITTEN),
-        "skript": script or NOT_WRITTEN,
-        "skripty": scripts,
+        "family": DAY.match(family).group(2) if family else "",
+        "what": sections[0].heading if sections else docstring.get("what", NOT_WRITTEN),
+        "question": docstring.get("question", NOT_WRITTEN),
+        "measure": docstring.get("measure", NOT_WRITTEN),
+        "null": docstring.get("null", NOT_WRITTEN),
+        "control": docstring.get("control", NOT_WRITTEN),
+        "script": script or NOT_WRITTEN,
+        "scripts": scripts,
         "commit": oldest["commit"] or NOT_WRITTEN,
-        "verdikt": verdict,
-        "vysledek": result,
+        "verdict": verdict,
+        "result": result,
         "zdroj_vysledku": source,
-        "fakta": codes,
-        "soubory": sorted(path[len(leaf.path) + 1 :] for path in leaf.files)[:200],
-        "data_v_gitu": all(record["git"] == "ano" for record in leaf.records),
-        "vyplneno": "auto" if result not in NOT_WRITTEN_FORMS else "auto, výsledek nezapsán",
+        "facts": codes,
+        "files": sorted(path[len(leaf.path) + 1 :] for path in leaf.files)[:200],
+        "data_in_git": all(record["git"] == "ano" for record in leaf.records),
+        "filled": "auto" if result not in NOT_WRITTEN_FORMS else "auto, výsledek nezapsán",
     }
 
 
@@ -201,7 +197,7 @@ def describe_date_source(record: dict) -> str:
 
 
 def read_docstring(script: str) -> dict[str, str]:
-    """co, otazka, mira, nula, kontrola from the module docstring's paragraphs (labelled or the first one)."""
+    """what, question, measure, null, control from the module docstring's paragraphs (labelled or the first one)."""
     path = ROOT / script
     if not script or not path.is_file():
         return {}
@@ -223,8 +219,8 @@ def read_docstring(script: str) -> dict[str, str]:
             if re.fullmatch(pattern, label.group(1)) and key not in found:
                 found[key] = shorten(paragraph[label.end() :])
     if paragraphs:
-        found.setdefault("otazka", shorten(paragraphs[0]))
-        found["co"] = shorten(re.split(r"(?<=[.?!])\s", paragraphs[0])[0], 200)
+        found.setdefault("question", shorten(paragraphs[0]))
+        found["what"] = shorten(re.split(r"(?<=[.?!])\s", paragraphs[0])[0], 200)
 
     return found
 
@@ -337,6 +333,8 @@ def writeup_verdict(result: str) -> str:
     first = re.split(r"[\s,.;:(]", phrase)[0]
     if first in VERDICTS:
         return first
+    if first in LEGACY_VERDICTS:
+        return LEGACY_VERDICTS[first]
     return phrase if len(phrase) <= 40 else ""
 
 
@@ -367,36 +365,36 @@ def family_header(
         docstring = read_docstring(script)
         title = f"series of the script {script}" if script else f"series {family}"
         description, source = (
-            docstring.get("co", NOT_WRITTEN),
+            docstring.get("what", NOT_WRITTEN),
             f"a series of runs of the same script ({script or NOT_WRITTEN})",
         )
 
     header = {
         "id": family,
-        "datum": datetime.date.fromisoformat(day),
+        "date": datetime.date.fromisoformat(day),
         "title": title,
         "description": shorten(" ".join(description.split()), 1000),
         "zdroj": source,
         "listy": children,
-        "soubory": own_files,
+        "files": own_files,
     }
     if path in leaves:
         own = leaves[path]
         codes = sorted({code for record in own.records for code in record["fakta"]}, key=code_order)
         result, verdict, result_source = describe_result(codes, facts, matching_writeups(own, writeups))
-        header |= {"verdikt": verdict, "vysledek": result, "zdroj_vysledku": result_source, "fakta": codes}
-    return {"rodina": header | {"vyplneno": "auto"}}
+        header |= {"verdict": verdict, "result": result, "zdroj_vysledku": result_source, "facts": codes}
+    return {"family": header | {"filled": "auto"}}
 
 
 def leaf_prose(leaf: Leaf, header: dict) -> str:
     lines = [
-        f"{header['co']}" if header["co"] not in NOT_WRITTEN_FORMS else "What it is: not written.",
+        f"{header['what']}" if header["what"] not in NOT_WRITTEN_FORMS else "What it is: not written.",
         "",
         "Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check "
         "from the docstring of the script, result and verdict from the FAKTA rows and the write-ups of experiments that name the files, date and commit from git. "
         + (
             "There is no result in FAKTA nor in a write-up of an experiment that would name the files."
-            if header["vysledek"] in NOT_WRITTEN_FORMS
+            if header["result"] in NOT_WRITTEN_FORMS
             else ""
         ),
         "",
@@ -426,8 +424,8 @@ def family_prose(path: str, leaves: dict[str, Leaf]) -> str:
         header = read_header(ROOT / leaf / "README.md") or {}
         day, name = DAY.match(posixpath.basename(leaf)).groups()
         lines.append(
-            f"| {day} | [{name}]({posixpath.basename(leaf)}/README.md) | {header.get('verdikt') or '—'} "
-            f"| {', '.join(header.get('fakta', [])) or '—'} |"
+            f"| {day} | [{name}]({posixpath.basename(leaf)}/README.md) | {header.get('verdict') or '—'} "
+            f"| {', '.join(header.get('facts', [])) or '—'} |"
         )
     if path in leaves:
         lines += ["", files_line(path, leaves[path].files)]
@@ -438,7 +436,7 @@ def write_readme(folder: str, header: dict, prose: str) -> bool:
     readme = ROOT / folder / "README.md"
     if readme.exists():
         existing = read_header(readme) or {}
-        filled = existing.get("vyplneno") or existing.get("rodina", {}).get("vyplneno", "")
+        filled = existing.get("filled") or existing.get("family", {}).get("filled", "")
         if not filled.startswith("auto"):
             return False
 
@@ -450,13 +448,16 @@ def write_readme(folder: str, header: dict, prose: str) -> bool:
 
 
 def read_header(readme: Path) -> dict | None:
-    return parse_header(readme.read_text(encoding="utf-8"))
+    return parse_header(readme.read_text(encoding="utf-8"), str(readme))
 
 
-def parse_header(text: str) -> dict | None:
-    """The header of a README of a result: its first ```toml block; None when it has none."""
+def parse_header(text: str, source: str) -> dict | None:
+    """
+    The header of a README of a result: its first ```toml block, Czech keys read as English (header_keys); None when
+    it has none.
+    """
     match = re.search(r"```toml\n(.*?)```", text, re.DOTALL)
-    return tomllib.loads(match.group(1)) if match else None
+    return english_header(tomllib.loads(match.group(1)), source) if match else None
 
 
 def to_toml(header: dict) -> str:
@@ -486,16 +487,16 @@ def write_catalog() -> None:
         header = read_header(readme)
         if header is None:
             raise ValueError(f"{readme.relative_to(ROOT)}: no ```toml header")
-        if "rodina" in header and isinstance(header["rodina"], dict):
+        if isinstance(header.get("family"), dict):
             families += 1
             continue
 
-        rows.append((str(header["datum"]), readme.parent.relative_to(RESULTS).as_posix(), header))
+        rows.append((str(header["date"]), readme.parent.relative_to(RESULTS).as_posix(), header))
 
     by_day = defaultdict(list)
     for day, folder, header in rows:
         by_day[day].append((folder, header))
-    written = sum(1 for _, _, header in rows if header.get("vysledek", NOT_WRITTEN) not in NOT_WRITTEN_FORMS)
+    written = sum(1 for _, _, header in rows if header.get("result", NOT_WRITTEN) not in NOT_WRITTEN_FORMS)
     lines = [
         "# Results",
         "",
@@ -510,11 +511,11 @@ def write_catalog() -> None:
     for day in sorted(by_day, reverse=True):
         lines += ["", f"## {day}", "", "| run | family | verdict | FAKTA | script |", "|---|---|---|---|---|"]
         for folder, header in sorted(by_day[day], key=lambda item: item[0]):
-            name = header.get("jmeno", folder)
-            script = header.get("skript", NOT_WRITTEN)
+            name = header.get("name", folder)
+            script = header.get("script", NOT_WRITTEN)
             lines.append(
-                f"| [{name}]({folder}/README.md) | {header.get('rodina') or '—'} | {header.get('verdikt') or '—'} "
-                f"| {', '.join(header.get('fakta', [])) or '—'} | {f'`{script}`' if script not in NOT_WRITTEN_FORMS else script} |"
+                f"| [{name}]({folder}/README.md) | {header.get('family') or '—'} | {header.get('verdict') or '—'} "
+                f"| {', '.join(header.get('facts', [])) or '—'} | {f'`{script}`' if script not in NOT_WRITTEN_FORMS else script} |"
             )
     (RESULTS / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     log.info("catalog: %d runs, %d families, with a result %d", len(rows), families, written)

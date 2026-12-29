@@ -92,20 +92,20 @@ def theories_digest(root: Path) -> str:
 def results_digest(root: Path) -> str:
     rows = [("folder", "date", "verdict", "question", "result", "facts")]
     for readme in sorted((root / RESULTS).glob("*/README.md")):
-        header = parse_header(readme.read_text(encoding="utf-8"))
+        header = parse_header(readme.read_text(encoding="utf-8"), str(readme.relative_to(root)))
         if header is None:
             raise ValueError(f"{readme.relative_to(root)}: no ```toml header")
-        if isinstance(header.get("rodina"), dict):
+        if isinstance(header.get("family"), dict):
             continue
 
-        facts = header.get("fakta", [])
+        facts = header.get("facts", [])
         rows.append(
             (
                 readme.parent.name,
-                str(header.get("datum", "")),
-                str(header.get("verdikt", "")),
-                first_sentence(str(header.get("otazka", ""))),
-                first_sentence(str(header.get("vysledek", ""))),
+                str(header.get("date", "")),
+                str(header.get("verdict", "")),
+                first_sentence(str(header.get("question", ""))),
+                first_sentence(str(header.get("result", ""))),
                 ", ".join(facts) if isinstance(facts, list) else str(facts),
             )
         )

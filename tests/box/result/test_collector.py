@@ -53,7 +53,7 @@ def test_write_reads_back_and_the_catalog_header_parses(tmp_path):
     assert run["previous"] == ""
     readme = (folder / collector.README).read_text(encoding="utf-8")
     header = tomllib.loads(readme.split("```toml\n", 1)[1].split("```", 1)[0])
-    assert header["fakta"] == ["I145"] and header["datum"] == datetime.date(2026, 10, 30)
+    assert header["facts"] == ["I145"] and header["date"] == datetime.date(2026, 10, 30)
 
 
 def test_markdown_says_each_analysis_once_and_flags_a_failed_control(tmp_path):
