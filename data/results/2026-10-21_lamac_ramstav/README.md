@@ -6,12 +6,12 @@ id = "lamac_ramstav"
 date = 2026-10-21
 title = "series of the script scripts/archive/lamac_ramstav.py"
 description = "The frame is the state, the core the content (21 Oct 2026)."
-zdroj = "series of runs of the same script (scripts/archive/lamac_ramstav.py)"
-listy = ["2026-10-21_lamac_ramstav_cap1_castilian", "2026-10-21_lamac_ramstav_cap1_latin", "2026-10-21_lamac_ramstav_check", "2026-10-21_lamac_ramstav_tries", "2026-10-25_lamac_ramstav_shift_control", "2026-10-26_lamac_ramstav_fixed_control", "2026-10-26_lamac_ramstav_shift"]
+source = "series of runs of the same script (scripts/archive/lamac_ramstav.py)"
+runs = ["2026-10-21_lamac_ramstav_cap1_castilian", "2026-10-21_lamac_ramstav_cap1_latin", "2026-10-21_lamac_ramstav_check", "2026-10-21_lamac_ramstav_tries", "2026-10-25_lamac_ramstav_shift_control", "2026-10-26_lamac_ramstav_fixed_control", "2026-10-26_lamac_ramstav_shift"]
 files = ["lamac_ramstav_jobs.txt"]
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 filled = "auto"
 ```

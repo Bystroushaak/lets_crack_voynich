@@ -1,131 +1,131 @@
 id	state	sentence	facts
-postup_kolo_2026_10_26	nezkouseno	The enciphering procedure according to RemoteFox of 26 Oct (`remotefox/remotefox_teorie.md`, section "The procedure of writing"): the wheel f57v cut into rotating discs; the Latin letter lies on the …	I210, I223, I227, I238, I244, I245, I246, I247, I299, I675, I676, I677, I688
-e_znacka_stavu	zkouseno_blbe	The count of `e` (`e`, `ee` = `ch`, bench) carries the setting of the wheel for the page: `e` comes from the wheel (row place 16, ring 4) via an algorithm, not from the pieces of items.	I202, I215, I218, I219, I664
-i_pocet_stav	zkouseno	The count of `i` in the `a` family (`ain`, `aiin`, `aiiin`) marks a state: a jump or a setting; `ain` is a torn-off half of `aiin`.	I220, I222, I224, I239, I240, I244, I247, I358, I359, I360, I508, I559, I587
-lavice_prechod	zkouseno	A gallows in a bench marks a transition in copying: from a piece (an item) to single signs of the row; the first letter copied separately is put into a bench.	I215, I216, I241
-lavice_udalost	zkouseno	A bench marks an event on the wheel: "at this moment i turned the wheel", a transition to the next quadrant or a jump across the center.	I217, I303, I322, I324, I333, I343, I358, I359, I360, I465, I509, I543, I544, I546
-lavice_poloha	zkouseno_blbe	A bench records a position or a setting: `e` around a gallows is a datum of a scale, a sign from the inner disc, or a gallows taken when the row `e` is under the pointer.	I216, I510, I511
-lavice_jedno_zarizeni	zkouseno	A bench with a gallows and `sh` are one device: the inserted sign (k/t/p/f, or s/r/d) is a sign of the row under the pointer, not a letter.	I215
-lavice_pravopis	zkouseno_blbe	A bench is spelling: a ligature of a gallows between `e`, without a mechanical meaning.	I215, I218, I576, I578, I645, I690
-postup_disky	zkouseno	The wheel is cut into discs that turn against each other; a bet of two discs, rings 1+2 and 3+4; the picture at the bottom of f66r (a block and two circles) may mean three: a disc on a block and two …	I129, I164, I223, I238, I244, I276, I280, I301, I302, I307, I314, I315, I319, I324, I325, I326, I336, I337, I339, I345, I621, I625, I634, I675, I677
-postup_protiznak	nezkouseno	For a letter on the row a counter-sign is found on the second alphabet (the same sign, opposite, on the same ray) and what the wheel offers in that direction is copied.	I123, I229, I236, I626, I627
-postup_vystupni_prstenec	nezkouseno	From which ring it is copied is chosen by a rule, most likely the graph of the four figures in the middle ("before i was in the graph on 2, now i go to 4, i copy from 4"); the choice is never random, …	I166, I238, I244, I666, I667
-postup_kus	nezkouseno	From the output ring a whole item of ring 1 or 3 is copied, a half of an item (cut by a thread or a ruler), or one sign; pieces are taken from places that are neighbors on the wheel, and the seam …	I90, I145, I182, I188, I197, I198, I206, I167, I189, I310, I312, I315, I317, I318, I319, I325, I326, I348, I349, I350, I351, I352, I353
-postup_tvar_cteni	nezkouseno	A half of an item is cut off by a line across the wheel: a thread from the center outward (one side), a ruler across the center (both sides), or without a line; what lies on the line is copied.	I223, I238, I242, I244, I301, I641, I623, I624
-postup_krok	zkouseno	Once in a while the wheel turns by a sign or by a quadrant; when (after a letter, a word, a line, a page) he did not say; during a line at most by a quarter circle, otherwise it could not be read …	I143, I146, I147, I148, I156, I189, I198, I199, I208, I244, I247, I342, I358, I359, I360, I630, I665
-postup_napisy_stredu	nezkouseno	The eight inscriptions in the center of the wheel are either conditions of when one goes along an arrow of the graph of figures ("even, odd, hard"), or names of moves ("opposite, toward, fourth").	I166
-kolo_navod	bezi	The wheel is a manual, not a generator of pieces of text: an alphabet of settings (signs that are set), a small set of rules of rewriting (pairs of marks, the eight inscriptions of the center as …	I44, I90, I182, I188, I192, I193, I197, I198, I201, I202, I204, I206, I207
-indikator_krok	zkouseno_blbe	The first unit of a line sets the wheel (a place in the row of ring 2), after every word the wheel moves by a fixed k.	I140, I141, I159, I174, I199
-ridka_sifra	zkouseno_blbe	The true program writes only 20 to 40 % of the pieces (coverage under 0.4), the rest are foreign pieces.	I140, I188, I199, I205
-homofony	zkouseno_blbe	A letter has several items of the wheel and the scribe alternates them (`cap2`).	I143
-first1_last1	nezkouseno	The scribe takes from an item only the first or the last sign (programs `first1`, `last1`).	
-stroj_podle_teorie	zkouseno_blbe	A Latin letter on the row of seventeen → an item of ring 4 → ring 3 or 1, the wheel turned per page or line.	I123
-klic_podle_stavu	zkouseno_blbe	Every state (a class of word, a part of a line, the sign before, a place in a word, a page) has its own substitution.	I36, I113, I115, I117
-pary_znacek_prepis	zkouseno_blbe	Pairs of marks and angles of the wheel are rewriting rules (`o d` = `o` → `d`; an item ↔ the row above it).	I114, I116, I193
-inverze_substituci	nezkouseno	What the rule of the wheel replaced is not in the text; pairs, never one sign.	I194, I195, I644
-rada_abeceda_zobacek	zkouseno	Latin letters lie on the row of seventeen (ring 2, four times around, a word may go into the next quadrant), or on ring 4 with the same signs; signs of the row are input, not output (`v`, 169 to 172 …	I93, I109, E19, I238, I244, I246, I247, I558, I583
-nastav_znakem	zkouseno_blbe	The inner disc is turned so that the beak points at a sign of the row; the setting is read from what is written on the page: on f66r the signs before the lines (one at each line, blocks of two to …	I100, I210, A23, I72, I99, I159, I245, I549, I635, I636, I669, I676
-slovo_sloupce_blok	nezkouseno	The word of the f66r column sets the wheel for its block (two to three lines under it); the sign at a line fine-tunes the line within the block.	I245, I636
-disky_radek_stranka	nezkouseno	The wheel has several rotating discs: one carries the key of the line (the sign at the line), the other the key of the page; on one page the page part is constant.	I245, I302, I634, I635, I676
-popisek_jako_radek	nezkouseno	A label stands on its own and its start (almost always `ok-`) says how it is copied from the wheel.	D9, I3, D16, D17, I34, A23, I210, I227, I637, I638, I643
-jadro_slabika	zkouseno_blbe	The core of a word is a syllable or two letters, the frame is a state (`cap2`, `unit`, `frame`).	I204
-pocet_e_krok	zkouseno	The movement of the wheel gives the text: the count of `e` in a word is a step or a position.	I201, I202, I244, I358, I359, I360, I664, I680
-kostra_druha_vlna	nezkouseno	The skeleton of the wheel with a state on the whole grid: form A, groups 1 to 4, steps 5 to 16, seams 0.8 and 0.6, the merge of p/f and r/s, 19 nulls; tier 5 with an annealed key.	I144
-kostra_word	zkouseno_blbe	The skeleton of the wheel, group `word` (a unit of the plaintext = a word).	
-rosetta_dva_rezy	nezkouseno	Rosetta f66r at the cuts 23+12 and 23+34; a turn per line of f66r.	I129
-napis_bez_samohlasek	nezkouseno	The inscription of f66r without vowels (`n m clf`) and silent sets of letters.	I132
-krok_rada_k13	nezkouseno	Between words the wheel moves by 13 places along the row (a hidden position takes it in all hands).	I146
-polohy_vnitrniho_kola	zkouseno_blbe	The inner wheel has a couple of fixed positions (64°, 107.8°, 157°; `daiin otey` under `daiir otey`).	I584, I585, I586, I689
-ustaleny_zacatek	nezkouseno	The settled start `daiin otey ofchey` (wheel, f66r.50, f86v5.7) is a known setting of the wheel (a crib).	
-sev_pootoceni_prstencu	zkouseno_blbe	The seam is a turn of the rings: the place of the last unit on a ring determines the first unit of the next word; for hand 1 a step by two on ring 4.	I75, I80, I81, I154
-kolo_jako_schema	nezkouseno	f57v gives only the construction (17 positions, 4 quadrants); the content of the rings is a demonstration, the real content is learned from the text.	
-ctvrtina_prepinac_kt	nezkouseno	The middle of a quadrant is a switch `k`/`t` and `p`/`f`.	I96
-znacka_jako_stav	nezkouseno	A unit is a pair (mark, bucket); the mark carries a state.	
-v_hvezdicka	nezkouseno	`v` on the wheel is an asterisk, an insertion or a separator (`v r` = anything ending in `-r`).	I195
-slevani_stepeni	zkouseno_blbe	A sign merges or splits into 0 to 3 letters.	I115
-page_key	zkouseno_blbe	Every page has its own key (a language judge).	
-konec_radku_am	nezkouseno	At the end of a line a sign is substituted (`-am`).	A30, I679, I685, I686
-popisky_klic_slova	nezkouseno	Labels have a key that changes a whole word; titles and the zodiac by brute force with a looser spelling.	I29, I161
-pismeno_na_slovo	zkouseno_blbe	A letter per word: a symbol from three features, selection by the word before; a table by sheets, nulls over 50 %.	F24, F27, I683, I691
-mimo_kolo_ostatni	nezkouseno	A grid outside the period test, a sparse cipher with a skip by word (kralyk), passwords in an abbreviation.	
-sito_stroju	bezi	A sieve of necessary conditions over the grammar of machines (input, movement, edit, output, turn) narrows the brute-force space.	I152, I158, I168, I173, I175, I176, I177, I178, I179, I180, I181, I183, I184, I185, I186, I187, I205
-prevring	zkouseno_blbe	The wheel turns by the last unit of the previous word looked up on ring 1, 3, 4 (or with the hook `r`/`s`), every place as an alternative.	I153, I306
-periodicky_skip	zkouseno_blbe	The scribe omits the turning of the wheel by a rule (every N letters or every k-th word boundary, a shift ±1 or ±step, phase free per line); it is an axis of the algorithm, not a scribal error.	I164, I172
-inverzni_sito	zkouseno_blbe	Instead of enciphering forward, read the manuscript backwards with every machine without a key and judge the reading by word linkage, so that the space is gone through in hours instead of months of …	I178
-vystup_od_vstupu	bezi	The scribe enters the wheel with a unit that he finds (say `aiin`) and copies from it onward, not a whole item from the start.	I187
-abeceda_na_bunky	bezi	The plaintext alphabet is smaller than 19 letters, as many as the input has cells (Alberti 20 letters); the scribe merges or omits letters.	I185, I187
-cesta_niti	zkouseno	A word is one path along the wheel: along the outer ring from the start of an item to the thread, a jump down, along the inner ring from the thread to the end of the item; the thread is the place …	I290, I296, I297, I349, I639, I628, I629, I630, I673, I674
-lab_pointer_direction	nezkouseno	After every input the hand moves to the next pointer against the clock (1, 4, 3, 2, 1).	I583, I588, I689
-lab_piece_by_next_sign	nezkouseno	At pointer 3, input 1 the hand writes q before a piece in o, qo before a piece in k, otherwise qok: the length of the q-piece is chosen by the next sign.	I586, I588
-lab_gallows_inside_word_start	nezkouseno	At a word start with a gallows and a bench, also after o or qo, the gallows goes inside the bench or beside it by something carried from the word before.	I330, I384, I690
-lab_line_end_am	nezkouseno	At the last word of a body line an a-family ending is realized as -am, or -om is attached to a whole -l or -r word; what triggers it is open.	I685, I686
-lab_detector_limits	zkouseno_blbe	The statistical walls of the lab bound what a hidden message can be: a ceiling of 3 to 4 bits per word and a detector set that tells a two-speed autokey from noise.	
-lab_carried_state_space	nezkouseno	Something is carried across the space that goes with the last sign of the word before the space, and a second disc of seventeen positions makes a half turn at fitted contacts.	I596, I598, I599, I603
-nit_prvni_hypoteza	zkouseno	The first hypothesis about the last layer (Fable 8 Nov, not his): the thread crosses ring 1 and the inner ring 3 or 4 at once, from the outer ring the left cut is copied, from the inner the right; …	I296, I297
-stavebni_kameny	zkouseno	The ciphertext is composed of pieces that on f57v stand as continuous sections of a ring, whole items or a walk along the row.	I182, I188, I190, I196, I344, I348, I539, I652, I655
-napis_f66r_substituce	zkouseno	The inscription in Latin letters on f66r (`u en mue clef`) is composed by the wheel when at the output a sign may be replaced by a partner from the pairs of marks of rings 1 and 3.	I150, I155, I164
-fyzicky_sev	zkouseno	The seam is a physical property of using the wheel: the position of the wheel after the last piece of a word determines where the next word starts; the seam does not depend on the key and the first …	I75, I81, I154, I167, I319, I320, I347, I357, I598, I605, I665
-znacka_nastaveni	zkouseno	A unit at a fixed place of a line or a word (the first sign of a line, the first or last sign of a word) is not from the wheel, but a mark of the setting: the scribe copies it from the state of the …	I99, I160, I165, I174, I340, I354, I355, I459, I669, I670, I682, I684
-automat_ctvrtin	zkouseno	The center of the wheel is an automaton over the four quadrants of the row: the state is the quadrant from which the scribe writes; `f`/`p` at place 9 is a visible half of the state, the inscriptions …	I166, I174, I352, I355, I525, I554, I640
-vazba_slovo_slovo	zkouseno	The linkage word → word (whole words, interiors) against the null on the same text and the variety of words against the band of contemporary languages are a further measure of a read text next to the …	I162, I163, I646, I656
-otoceni_po_pismenu	zkouseno	The wheel moves after every written letter, not after a word.	I128, I129, I156, I157, I188, I189, I288, I300, I311, I314, I316, I319, I338, I341, I358, I359, I360, I361, I362, I555, I556, I559
-pohyb_se_uci	zkouseno	The movement of the wheel between words and signs is learned from the text (a table of shifts) instead of someone prescribing it.	I156
-odkud_q	zkouseno	Where the scribe takes `q` at the start of a word and the other 21 rules of the text that are not on the wheel.	I152, I160, I305, I361, I362, I653, I656, I662, I687
-popisky_stav	zkouseno	Labels need a cipher with a state: the same word stands at different things, so the same ciphertext word means different things on different pages.	I28, I29, I161
-otoceni_na_stranku	zkouseno_blbe	The wheel turns once per page.	I143, I148, I198, I199, I201, I202, I340
-prevword	zkouseno_blbe	The wheel turns by the last sign of the previous word (the seam is made by the cipher).	I148, I199, I306, I358, I359, I360, I598, I665
-krok_k_po_slove	zkouseno	Under every word stands a position on the wheel shifted by a fixed k per word, with a reset at a line; the frames of words show what stands there on the wheel.	I147, I342, I358, I359, I360, I464, I469
-ram_stav_cap1	zkouseno	The frame of a word is a state of the wheel, the core is one letter of the plaintext by a fixed key (`cap1`).	I149, I191, I668, I691
-krok_plus1_rada	zkouseno	The front units of neighboring words stand by a step +1 along the row.	I146
-sev_tabulka_prechodu	zkouseno	The seam table is a table of transitions of the wheel; the groups of marks of rings 1 and 3 are cells of the seam.	I90, I145, I192, I193
-sev_filtr_programu	zkouseno	The seam as a hard condition on programs of the wheel without a key rules out programs that do not write it.	I151
-kostra_p2v3_zarizeni	zkouseno	The skeleton, tier 2, the device `k2c23copy4wholernearest`, groups 2 to 4.	I144
-stateful_wheel_f66r	zkouseno	A wheel that turns while writing (77 rules per letter, 145 per word) composes from Latin letters the inscription above it on f66r.	I129
-hole_c_lavice	zkouseno	The bare `c` of the transcription is not `e`, it is a begun bench around a gallows.	I111
-k_neni_t	zkouseno	`k` and `t` are two letters (the choice goes along the line), not a free form.	I96, I106, I650, I680, B1, B2
-astra_four_pointers_17_inputs	zkouseno	The hand copies the piece under the current one of four pointers and the input is a place of the row of seventeen: a frame of four pointers x 17 inputs.	I581, I582, I583, I584, I585, I586, I588, I603, I689
-astra_state_across_space	zkouseno	A state is carried across the space between two words: the hand holds the last pointer, a second disc follows the input turns, or a half-turn is made at fitted contacts.	I588, I590, I591, I592, I593, I594, I595, I598, I599, I603
-astra_fitted_on_one_line	zkouseno	A reader fitted to one q passage (f108v.40, qokeedy three times) writes it; the test is whether the fitted table transfers to other lines.	I584, I585, I586, I594, I597, I601
-astra_shared_turn_return	zkouseno	Both discs turn to the letter and one of them returns: a letter is written by a shared turn plus two added arrows.	I553, I555, I556, I557, I559, I560, I563, I564, I565, I566
-astra_inner_contact_per_letter	zkouseno	One fixed inner contact per letter, with a half turn at outer 19 and qo forced at outer 53, writes the letters of a word.	I567, I568, I569, I570, I571, I572, I573, I574
-astra_alternating_dials	zkouseno	Two rotating discs are set by letters taking turns (rings 1+2 fixed, rings 3 and 4 aim at letters) and a symbol is the difference of two letters.	I314, I315, I316, I317, I318, I319, I324, I325, I326, I339, I341
-astra_two_speed_nearest_copy	zkouseno	Two fixed speeds (offsets such as 13 and 32) move a nearest-copy reader over two rings so that a Latin input writes the text.	I460, I464, I466, I469, I470, I484, I492, I493, I495, I496, I499, I503, I504, I505
-astra_quadrant_carry	zkouseno	The centre is an automaton over four quadrants: a quadrant is carried from word to word (two steps per word, a cycle 1234, a quarter turn per word).	I525, I529, I530, I554, I606, I607, I640
-astra_bench_literal_window	zkouseno	A bench with a gallows is a literal window written by the hand (cXh, Xch, chX) and the order inside the window follows the unit before it.	I575, I576, I577, I578, I579, I580
-astra_pink_pointer_physical	zkouseno	On the physical f57v the drawn rings 1, 3, 4 and the discs 12|34 work as a reversible copy machine that turns and reads the next pink pointer.	I614, I620, I621, I622, I623, I624, I625
-astra_radial_ray_reading	zkouseno	The plaintext letter is read directly along the rays of ring 2 (radial quadrant reading, two-disc ray composition) without pointers.	I626, I627
-astra_thread_stepping	zkouseno	The inner disc steps by a constant amount per word or per line, or is set by the first unit of a line or paragraph, or by a page turn plus a free line turn.	I630, I631, I634
-astra_word_table_prototypes	zkouseno	A hand-built table of 17 x 17 words or of 2 to 3 word slots with a gallows-prefix seam writes the book.	I609, I610, I611
-astra_carrier_stem_edit	zkouseno	The wheel gives the carrier stem of a word and the message sits in its edit.	I610, I611, I619
-astra_text_state_trace	zkouseno	A state of the device leaves a trace across the space in the text itself (initial sh before qo-, the end of the word two back).	I605, I607, I612, I615, I619
-astra_centre_rotor	zkouseno	The centre of the wheel is a rotor or a direct key: an inscription of the centre read through dictionaries, a rotor from ring 2 to ring 4.	I532, I533, I554
-lab_syllable_table_4x17	zkouseno	The drawn wheel is a 4 x 17 syllable table: one cell is one word glued from a piece of ring 1 and a piece of ring 3 or 4.	I539, I688
-lab_pointer_hold_space	zkouseno	The next word starts on the pointer of the last copied piece, and inputs 10 and 13 start a word on pointer 1.	I588, I594
-lab_bench_inside_state	zkouseno	A gallows next to a bench is written inside the bench or before it by one carried state: a bench sets it, e o a keep it, anything else and the space end it.	I576, I577, I578, I690
-lab_q_home_after_y	zkouseno	After a word ending in y the hand is back at the pointer with q, so a following word in o gets q.	I253, I653
-lab_line_start_sets_front	zkouseno	The first sign of a line, or the front or the high sign of its first word, sets which front a body takes in that line.	I669, I676
-lab_bare_gallows_opens_unit	zkouseno	A word with a bare t or k inside a line opens a unit of text, and the words before it close like the end of a paragraph.	I687
-lab_move_per_space	zkouseno	A fixed move is made at every space: the same number of pointers for the whole line, a pass without copying, a step down the run of e when the core stays, the tail held while the front steps.	I588, I598
-lab_copy_walk_ops	zkouseno	A word is written by a walk along the rings: switching rings while copying a whole item or a glued head and tail, a continuous arc dragged along ring 1, 3 or 4, a ring cycle R1 R3 R4 per piece, a …	
-lab_fixed_key_one_letter	zkouseno	A fixed key writes one plain letter into the core of every word.	I691
-lab_letter_chain_free_homo	zkouseno	A 17-place letter chain on the core of a word, with a fixed or moving key and free homophones, writes the text.	I671, I672
-lab_autokey_sync	zkouseno	An autokey (a two-speed autokey, a one-step autokey, two alternating streams) drives the writing.	I288, I429
-lab_bit_channel	zkouseno	The bits k / t, e / ee or a bench carry the plain letter directly, as a shift onto a second disc 2 x 17.	I252, I324, I325, I642
-cteni_lavice_srd	zkouseno_blbe	A bench with `s`/`r`/`d` is read by one of 2 to 5 readings (`see`, `dee`, `ese`, `ede`, `ere`), not by all nine.	I106, I107
-lavice_ee_e	zkouseno_blbe	A bare bench (ZL `ch`) is two `e` (`ee`), or one `e`, or a unit of its own.	I173, I308
-ain_aiin	zkouseno_blbe	`ain` and `aiin` are two signs, not a habit of the scribe; does a run of `e` with the ending `s`, `g`, `b`? belong to the `a` family too	B4, P29, I508, I587
-pf_slouceni	nezkouseno	`p` and `f` are one letter (they alternate at place 9 of the row).	
-patka_r_s	nezkouseno	The foot after `o` (`r` against `s`) carries information.	
-program_jiny_prstenec	nezkouseno	A program of the wheel must go between the input sign and the output through at least one step across a ring other than where it started; the output may lie back in the row.	I229
-bez_find	zkouseno	The move "find the same sign on ring N" (`find`) is not a machine: no ring has all 17 signs of the row, so a program with `find` at no turn writes 2–5 letters of the 17.	I230, I236, I278, I287
-q_jen_z_qokar	nezkouseno	Every `q` in the book is copied from the single item of the wheel that has `q`: `qokar` (ring 1, 222°, right after the second beak `v` at 195.5°).	A1, A10, D4, D5, I231, I232, I234, I235, I238, I242, I243, I244, I303, I305, I313, I361, I362, I653, I657, I661
-zacatky_z_prstence_1	zkouseno	The start of a word (the first half) always goes from ring 1, the rest from elsewhere; it would explain `qo` (the only `q` is `qokar`), the density of `ok` and three `qo-` in a row (f76r.3), when the …	I233, I362, I652, I661
-zobacky_sekce_teleport	zkouseno_blbe	The three beaks `v` of ring 1 (308.25°, 332.35°, 195.5°) divide the wheel into output sections (a section of the book takes pieces from one section; hence so much `qo` in the baths) and are …	I231, I233, I238
-tahy_napric_kus_skok	zkouseno	The words of the q-lines of f66r are composed by a small grammar of moves along the wheel from `qokar`: across (a line from the center), a piece of an item, a jump over a neighbor; every `q` returns …	I235, I238, I242
-stred_mapa_skoku	zkouseno	An inscription of the center of the wheel written by a ray is a named jump, the ray points at the target (`ocfhor okear` → `qokar`, `aralarar` → `sh` of ring 1, `arkaldy` → `soeos`, `okeely` → …	I235, I243
-soused_pootocene_kolo	zkouseno	Similar neighbors in a line (`okar otar`, `otedy qokedy`) are the same piece of plaintext under a wheel turned by a fixed step; the substitution `t`↔`k` = a step of 4 along the row.	I249, I304, I334, I647, I648
-rym_stridani_prstencu	nezkouseno	The rhyme of neighbors (`otar okar`, a piece `o`+`t`/`k`+X) is made by a fixed step with switching a ring: the substitution `t`↔`k` is the same angle of the wheel read from another ring.	I249, I213, I304, I632, I633
-obalka_inverze	nezkouseno	A token is the envelope of the plaintext made of pieces of the wheel; deciphering should go the other way around: first decompose the token into pieces that stand on the wheel (a bundle of …	I197, I198, I363, I364
-lavice_priznak	zkouseno	A bench with a gallows is a signal on a gallows, not a piece of the wheel: a sign taken from another circle (ring 2 in place of the usual), an unenciphered sign from the plaintext, a re-setting of …	I250, I251, I252, I323, I324, I333, I343, I541, I575, I576, I645, I690
-odstavec_nastaveni	nezkouseno	The first sign of a paragraph is not a copy from the wheel, but a setting of the wheel for the paragraph; a supplement: a bench with a gallows is the same operation (move the beak to X) in the middle …	E5, I44, I252, I255, I631, I642
-prstence_pravidla	zkouseno	Rings 1 and 3 are rewriting rules and the text on them is a manual of how to use them; neighboring separate signs of ring 1 (`o d`, `l m`, `a r` …) are pairs X → Y; the only `q` of the wheel …	I160, I253, I254, I649, I650
+postup_kolo_2026_10_26	untested	The enciphering procedure according to RemoteFox of 26 Oct (`remotefox/remotefox_teorie.md`, section "The procedure of writing"): the wheel f57v cut into rotating discs; the Latin letter lies on the …	I210, I223, I227, I238, I244, I245, I246, I247, I299, I675, I676, I677, I688
+e_znacka_stavu	tested_badly	The count of `e` (`e`, `ee` = `ch`, bench) carries the setting of the wheel for the page: `e` comes from the wheel (row place 16, ring 4) via an algorithm, not from the pieces of items.	I202, I215, I218, I219, I664
+i_pocet_stav	tested	The count of `i` in the `a` family (`ain`, `aiin`, `aiiin`) marks a state: a jump or a setting; `ain` is a torn-off half of `aiin`.	I220, I222, I224, I239, I240, I244, I247, I358, I359, I360, I508, I559, I587
+lavice_prechod	tested	A gallows in a bench marks a transition in copying: from a piece (an item) to single signs of the row; the first letter copied separately is put into a bench.	I215, I216, I241
+lavice_udalost	tested	A bench marks an event on the wheel: "at this moment i turned the wheel", a transition to the next quadrant or a jump across the center.	I217, I303, I322, I324, I333, I343, I358, I359, I360, I465, I509, I543, I544, I546
+lavice_poloha	tested_badly	A bench records a position or a setting: `e` around a gallows is a datum of a scale, a sign from the inner disc, or a gallows taken when the row `e` is under the pointer.	I216, I510, I511
+lavice_jedno_zarizeni	tested	A bench with a gallows and `sh` are one device: the inserted sign (k/t/p/f, or s/r/d) is a sign of the row under the pointer, not a letter.	I215
+lavice_pravopis	tested_badly	A bench is spelling: a ligature of a gallows between `e`, without a mechanical meaning.	I215, I218, I576, I578, I645, I690
+postup_disky	tested	The wheel is cut into discs that turn against each other; a bet of two discs, rings 1+2 and 3+4; the picture at the bottom of f66r (a block and two circles) may mean three: a disc on a block and two …	I129, I164, I223, I238, I244, I276, I280, I301, I302, I307, I314, I315, I319, I324, I325, I326, I336, I337, I339, I345, I621, I625, I634, I675, I677
+postup_protiznak	untested	For a letter on the row a counter-sign is found on the second alphabet (the same sign, opposite, on the same ray) and what the wheel offers in that direction is copied.	I123, I229, I236, I626, I627
+postup_vystupni_prstenec	untested	From which ring it is copied is chosen by a rule, most likely the graph of the four figures in the middle ("before i was in the graph on 2, now i go to 4, i copy from 4"); the choice is never random, …	I166, I238, I244, I666, I667
+postup_kus	untested	From the output ring a whole item of ring 1 or 3 is copied, a half of an item (cut by a thread or a ruler), or one sign; pieces are taken from places that are neighbors on the wheel, and the seam …	I90, I145, I182, I188, I197, I198, I206, I167, I189, I310, I312, I315, I317, I318, I319, I325, I326, I348, I349, I350, I351, I352, I353
+postup_tvar_cteni	untested	A half of an item is cut off by a line across the wheel: a thread from the center outward (one side), a ruler across the center (both sides), or without a line; what lies on the line is copied.	I223, I238, I242, I244, I301, I641, I623, I624
+postup_krok	tested	Once in a while the wheel turns by a sign or by a quadrant; when (after a letter, a word, a line, a page) he did not say; during a line at most by a quarter circle, otherwise it could not be read …	I143, I146, I147, I148, I156, I189, I198, I199, I208, I244, I247, I342, I358, I359, I360, I630, I665
+postup_napisy_stredu	untested	The eight inscriptions in the center of the wheel are either conditions of when one goes along an arrow of the graph of figures ("even, odd, hard"), or names of moves ("opposite, toward, fourth").	I166
+kolo_navod	running	The wheel is a manual, not a generator of pieces of text: an alphabet of settings (signs that are set), a small set of rules of rewriting (pairs of marks, the eight inscriptions of the center as …	I44, I90, I182, I188, I192, I193, I197, I198, I201, I202, I204, I206, I207
+indikator_krok	tested_badly	The first unit of a line sets the wheel (a place in the row of ring 2), after every word the wheel moves by a fixed k.	I140, I141, I159, I174, I199
+ridka_sifra	tested_badly	The true program writes only 20 to 40 % of the pieces (coverage under 0.4), the rest are foreign pieces.	I140, I188, I199, I205
+homofony	tested_badly	A letter has several items of the wheel and the scribe alternates them (`cap2`).	I143
+first1_last1	untested	The scribe takes from an item only the first or the last sign (programs `first1`, `last1`).	
+stroj_podle_teorie	tested_badly	A Latin letter on the row of seventeen → an item of ring 4 → ring 3 or 1, the wheel turned per page or line.	I123
+klic_podle_stavu	tested_badly	Every state (a class of word, a part of a line, the sign before, a place in a word, a page) has its own substitution.	I36, I113, I115, I117
+pary_znacek_prepis	tested_badly	Pairs of marks and angles of the wheel are rewriting rules (`o d` = `o` → `d`; an item ↔ the row above it).	I114, I116, I193
+inverze_substituci	untested	What the rule of the wheel replaced is not in the text; pairs, never one sign.	I194, I195, I644
+rada_abeceda_zobacek	tested	Latin letters lie on the row of seventeen (ring 2, four times around, a word may go into the next quadrant), or on ring 4 with the same signs; signs of the row are input, not output (`v`, 169 to 172 …	I93, I109, E19, I238, I244, I246, I247, I558, I583
+nastav_znakem	tested_badly	The inner disc is turned so that the beak points at a sign of the row; the setting is read from what is written on the page: on f66r the signs before the lines (one at each line, blocks of two to …	I100, I210, A23, I72, I99, I159, I245, I549, I635, I636, I669, I676
+slovo_sloupce_blok	untested	The word of the f66r column sets the wheel for its block (two to three lines under it); the sign at a line fine-tunes the line within the block.	I245, I636
+disky_radek_stranka	untested	The wheel has several rotating discs: one carries the key of the line (the sign at the line), the other the key of the page; on one page the page part is constant.	I245, I302, I634, I635, I676
+popisek_jako_radek	untested	A label stands on its own and its start (almost always `ok-`) says how it is copied from the wheel.	D9, I3, D16, D17, I34, A23, I210, I227, I637, I638, I643
+jadro_slabika	tested_badly	The core of a word is a syllable or two letters, the frame is a state (`cap2`, `unit`, `frame`).	I204
+pocet_e_krok	tested	The movement of the wheel gives the text: the count of `e` in a word is a step or a position.	I201, I202, I244, I358, I359, I360, I664, I680
+kostra_druha_vlna	untested	The skeleton of the wheel with a state on the whole grid: form A, groups 1 to 4, steps 5 to 16, seams 0.8 and 0.6, the merge of p/f and r/s, 19 nulls; tier 5 with an annealed key.	I144
+kostra_word	tested_badly	The skeleton of the wheel, group `word` (a unit of the plaintext = a word).	
+rosetta_dva_rezy	untested	Rosetta f66r at the cuts 23+12 and 23+34; a turn per line of f66r.	I129
+napis_bez_samohlasek	untested	The inscription of f66r without vowels (`n m clf`) and silent sets of letters.	I132
+krok_rada_k13	untested	Between words the wheel moves by 13 places along the row (a hidden position takes it in all hands).	I146
+polohy_vnitrniho_kola	tested_badly	The inner wheel has a couple of fixed positions (64°, 107.8°, 157°; `daiin otey` under `daiir otey`).	I584, I585, I586, I689
+ustaleny_zacatek	untested	The settled start `daiin otey ofchey` (wheel, f66r.50, f86v5.7) is a known setting of the wheel (a crib).	
+sev_pootoceni_prstencu	tested_badly	The seam is a turn of the rings: the place of the last unit on a ring determines the first unit of the next word; for hand 1 a step by two on ring 4.	I75, I80, I81, I154
+kolo_jako_schema	untested	f57v gives only the construction (17 positions, 4 quadrants); the content of the rings is a demonstration, the real content is learned from the text.	
+ctvrtina_prepinac_kt	untested	The middle of a quadrant is a switch `k`/`t` and `p`/`f`.	I96
+znacka_jako_stav	untested	A unit is a pair (mark, bucket); the mark carries a state.	
+v_hvezdicka	untested	`v` on the wheel is an asterisk, an insertion or a separator (`v r` = anything ending in `-r`).	I195
+slevani_stepeni	tested_badly	A sign merges or splits into 0 to 3 letters.	I115
+page_key	tested_badly	Every page has its own key (a language judge).	
+konec_radku_am	untested	At the end of a line a sign is substituted (`-am`).	A30, I679, I685, I686
+popisky_klic_slova	untested	Labels have a key that changes a whole word; titles and the zodiac by brute force with a looser spelling.	I29, I161
+pismeno_na_slovo	tested_badly	A letter per word: a symbol from three features, selection by the word before; a table by sheets, nulls over 50 %.	F24, F27, I683, I691
+mimo_kolo_ostatni	untested	A grid outside the period test, a sparse cipher with a skip by word (kralyk), passwords in an abbreviation.	
+sito_stroju	running	A sieve of necessary conditions over the grammar of machines (input, movement, edit, output, turn) narrows the brute-force space.	I152, I158, I168, I173, I175, I176, I177, I178, I179, I180, I181, I183, I184, I185, I186, I187, I205
+prevring	tested_badly	The wheel turns by the last unit of the previous word looked up on ring 1, 3, 4 (or with the hook `r`/`s`), every place as an alternative.	I153, I306
+periodicky_skip	tested_badly	The scribe omits the turning of the wheel by a rule (every N letters or every k-th word boundary, a shift ±1 or ±step, phase free per line); it is an axis of the algorithm, not a scribal error.	I164, I172
+inverzni_sito	tested_badly	Instead of enciphering forward, read the manuscript backwards with every machine without a key and judge the reading by word linkage, so that the space is gone through in hours instead of months of …	I178
+vystup_od_vstupu	running	The scribe enters the wheel with a unit that he finds (say `aiin`) and copies from it onward, not a whole item from the start.	I187
+abeceda_na_bunky	running	The plaintext alphabet is smaller than 19 letters, as many as the input has cells (Alberti 20 letters); the scribe merges or omits letters.	I185, I187
+cesta_niti	tested	A word is one path along the wheel: along the outer ring from the start of an item to the thread, a jump down, along the inner ring from the thread to the end of the item; the thread is the place …	I290, I296, I297, I349, I639, I628, I629, I630, I673, I674
+lab_pointer_direction	untested	After every input the hand moves to the next pointer against the clock (1, 4, 3, 2, 1).	I583, I588, I689
+lab_piece_by_next_sign	untested	At pointer 3, input 1 the hand writes q before a piece in o, qo before a piece in k, otherwise qok: the length of the q-piece is chosen by the next sign.	I586, I588
+lab_gallows_inside_word_start	untested	At a word start with a gallows and a bench, also after o or qo, the gallows goes inside the bench or beside it by something carried from the word before.	I330, I384, I690
+lab_line_end_am	untested	At the last word of a body line an a-family ending is realized as -am, or -om is attached to a whole -l or -r word; what triggers it is open.	I685, I686
+lab_detector_limits	tested_badly	The statistical walls of the lab bound what a hidden message can be: a ceiling of 3 to 4 bits per word and a detector set that tells a two-speed autokey from noise.	
+lab_carried_state_space	untested	Something is carried across the space that goes with the last sign of the word before the space, and a second disc of seventeen positions makes a half turn at fitted contacts.	I596, I598, I599, I603
+nit_prvni_hypoteza	tested	The first hypothesis about the last layer (Fable 8 Nov, not his): the thread crosses ring 1 and the inner ring 3 or 4 at once, from the outer ring the left cut is copied, from the inner the right; …	I296, I297
+stavebni_kameny	tested	The ciphertext is composed of pieces that on f57v stand as continuous sections of a ring, whole items or a walk along the row.	I182, I188, I190, I196, I344, I348, I539, I652, I655
+napis_f66r_substituce	tested	The inscription in Latin letters on f66r (`u en mue clef`) is composed by the wheel when at the output a sign may be replaced by a partner from the pairs of marks of rings 1 and 3.	I150, I155, I164
+fyzicky_sev	tested	The seam is a physical property of using the wheel: the position of the wheel after the last piece of a word determines where the next word starts; the seam does not depend on the key and the first …	I75, I81, I154, I167, I319, I320, I347, I357, I598, I605, I665
+znacka_nastaveni	tested	A unit at a fixed place of a line or a word (the first sign of a line, the first or last sign of a word) is not from the wheel, but a mark of the setting: the scribe copies it from the state of the …	I99, I160, I165, I174, I340, I354, I355, I459, I669, I670, I682, I684
+automat_ctvrtin	tested	The center of the wheel is an automaton over the four quadrants of the row: the state is the quadrant from which the scribe writes; `f`/`p` at place 9 is a visible half of the state, the inscriptions …	I166, I174, I352, I355, I525, I554, I640
+vazba_slovo_slovo	tested	The linkage word → word (whole words, interiors) against the null on the same text and the variety of words against the band of contemporary languages are a further measure of a read text next to the …	I162, I163, I646, I656
+otoceni_po_pismenu	tested	The wheel moves after every written letter, not after a word.	I128, I129, I156, I157, I188, I189, I288, I300, I311, I314, I316, I319, I338, I341, I358, I359, I360, I361, I362, I555, I556, I559
+pohyb_se_uci	tested	The movement of the wheel between words and signs is learned from the text (a table of shifts) instead of someone prescribing it.	I156
+odkud_q	tested	Where the scribe takes `q` at the start of a word and the other 21 rules of the text that are not on the wheel.	I152, I160, I305, I361, I362, I653, I656, I662, I687
+popisky_stav	tested	Labels need a cipher with a state: the same word stands at different things, so the same ciphertext word means different things on different pages.	I28, I29, I161
+otoceni_na_stranku	tested_badly	The wheel turns once per page.	I143, I148, I198, I199, I201, I202, I340
+prevword	tested_badly	The wheel turns by the last sign of the previous word (the seam is made by the cipher).	I148, I199, I306, I358, I359, I360, I598, I665
+krok_k_po_slove	tested	Under every word stands a position on the wheel shifted by a fixed k per word, with a reset at a line; the frames of words show what stands there on the wheel.	I147, I342, I358, I359, I360, I464, I469
+ram_stav_cap1	tested	The frame of a word is a state of the wheel, the core is one letter of the plaintext by a fixed key (`cap1`).	I149, I191, I668, I691
+krok_plus1_rada	tested	The front units of neighboring words stand by a step +1 along the row.	I146
+sev_tabulka_prechodu	tested	The seam table is a table of transitions of the wheel; the groups of marks of rings 1 and 3 are cells of the seam.	I90, I145, I192, I193
+sev_filtr_programu	tested	The seam as a hard condition on programs of the wheel without a key rules out programs that do not write it.	I151
+kostra_p2v3_zarizeni	tested	The skeleton, tier 2, the device `k2c23copy4wholernearest`, groups 2 to 4.	I144
+stateful_wheel_f66r	tested	A wheel that turns while writing (77 rules per letter, 145 per word) composes from Latin letters the inscription above it on f66r.	I129
+hole_c_lavice	tested	The bare `c` of the transcription is not `e`, it is a begun bench around a gallows.	I111
+k_neni_t	tested	`k` and `t` are two letters (the choice goes along the line), not a free form.	I96, I106, I650, I680, B1, B2
+astra_four_pointers_17_inputs	tested	The hand copies the piece under the current one of four pointers and the input is a place of the row of seventeen: a frame of four pointers x 17 inputs.	I581, I582, I583, I584, I585, I586, I588, I603, I689
+astra_state_across_space	tested	A state is carried across the space between two words: the hand holds the last pointer, a second disc follows the input turns, or a half-turn is made at fitted contacts.	I588, I590, I591, I592, I593, I594, I595, I598, I599, I603
+astra_fitted_on_one_line	tested	A reader fitted to one q passage (f108v.40, qokeedy three times) writes it; the test is whether the fitted table transfers to other lines.	I584, I585, I586, I594, I597, I601
+astra_shared_turn_return	tested	Both discs turn to the letter and one of them returns: a letter is written by a shared turn plus two added arrows.	I553, I555, I556, I557, I559, I560, I563, I564, I565, I566
+astra_inner_contact_per_letter	tested	One fixed inner contact per letter, with a half turn at outer 19 and qo forced at outer 53, writes the letters of a word.	I567, I568, I569, I570, I571, I572, I573, I574
+astra_alternating_dials	tested	Two rotating discs are set by letters taking turns (rings 1+2 fixed, rings 3 and 4 aim at letters) and a symbol is the difference of two letters.	I314, I315, I316, I317, I318, I319, I324, I325, I326, I339, I341
+astra_two_speed_nearest_copy	tested	Two fixed speeds (offsets such as 13 and 32) move a nearest-copy reader over two rings so that a Latin input writes the text.	I460, I464, I466, I469, I470, I484, I492, I493, I495, I496, I499, I503, I504, I505
+astra_quadrant_carry	tested	The centre is an automaton over four quadrants: a quadrant is carried from word to word (two steps per word, a cycle 1234, a quarter turn per word).	I525, I529, I530, I554, I606, I607, I640
+astra_bench_literal_window	tested	A bench with a gallows is a literal window written by the hand (cXh, Xch, chX) and the order inside the window follows the unit before it.	I575, I576, I577, I578, I579, I580
+astra_pink_pointer_physical	tested	On the physical f57v the drawn rings 1, 3, 4 and the discs 12|34 work as a reversible copy machine that turns and reads the next pink pointer.	I614, I620, I621, I622, I623, I624, I625
+astra_radial_ray_reading	tested	The plaintext letter is read directly along the rays of ring 2 (radial quadrant reading, two-disc ray composition) without pointers.	I626, I627
+astra_thread_stepping	tested	The inner disc steps by a constant amount per word or per line, or is set by the first unit of a line or paragraph, or by a page turn plus a free line turn.	I630, I631, I634
+astra_word_table_prototypes	tested	A hand-built table of 17 x 17 words or of 2 to 3 word slots with a gallows-prefix seam writes the book.	I609, I610, I611
+astra_carrier_stem_edit	tested	The wheel gives the carrier stem of a word and the message sits in its edit.	I610, I611, I619
+astra_text_state_trace	tested	A state of the device leaves a trace across the space in the text itself (initial sh before qo-, the end of the word two back).	I605, I607, I612, I615, I619
+astra_centre_rotor	tested	The centre of the wheel is a rotor or a direct key: an inscription of the centre read through dictionaries, a rotor from ring 2 to ring 4.	I532, I533, I554
+lab_syllable_table_4x17	tested	The drawn wheel is a 4 x 17 syllable table: one cell is one word glued from a piece of ring 1 and a piece of ring 3 or 4.	I539, I688
+lab_pointer_hold_space	tested	The next word starts on the pointer of the last copied piece, and inputs 10 and 13 start a word on pointer 1.	I588, I594
+lab_bench_inside_state	tested	A gallows next to a bench is written inside the bench or before it by one carried state: a bench sets it, e o a keep it, anything else and the space end it.	I576, I577, I578, I690
+lab_q_home_after_y	tested	After a word ending in y the hand is back at the pointer with q, so a following word in o gets q.	I253, I653
+lab_line_start_sets_front	tested	The first sign of a line, or the front or the high sign of its first word, sets which front a body takes in that line.	I669, I676
+lab_bare_gallows_opens_unit	tested	A word with a bare t or k inside a line opens a unit of text, and the words before it close like the end of a paragraph.	I687
+lab_move_per_space	tested	A fixed move is made at every space: the same number of pointers for the whole line, a pass without copying, a step down the run of e when the core stays, the tail held while the front steps.	I588, I598
+lab_copy_walk_ops	tested	A word is written by a walk along the rings: switching rings while copying a whole item or a glued head and tail, a continuous arc dragged along ring 1, 3 or 4, a ring cycle R1 R3 R4 per piece, a …	
+lab_fixed_key_one_letter	tested	A fixed key writes one plain letter into the core of every word.	I691
+lab_letter_chain_free_homo	tested	A 17-place letter chain on the core of a word, with a fixed or moving key and free homophones, writes the text.	I671, I672
+lab_autokey_sync	tested	An autokey (a two-speed autokey, a one-step autokey, two alternating streams) drives the writing.	I288, I429
+lab_bit_channel	tested	The bits k / t, e / ee or a bench carry the plain letter directly, as a shift onto a second disc 2 x 17.	I252, I324, I325, I642
+cteni_lavice_srd	tested_badly	A bench with `s`/`r`/`d` is read by one of 2 to 5 readings (`see`, `dee`, `ese`, `ede`, `ere`), not by all nine.	I106, I107
+lavice_ee_e	tested_badly	A bare bench (ZL `ch`) is two `e` (`ee`), or one `e`, or a unit of its own.	I173, I308
+ain_aiin	tested_badly	`ain` and `aiin` are two signs, not a habit of the scribe; does a run of `e` with the ending `s`, `g`, `b`? belong to the `a` family too	B4, P29, I508, I587
+pf_slouceni	untested	`p` and `f` are one letter (they alternate at place 9 of the row).	
+patka_r_s	untested	The foot after `o` (`r` against `s`) carries information.	
+program_jiny_prstenec	untested	A program of the wheel must go between the input sign and the output through at least one step across a ring other than where it started; the output may lie back in the row.	I229
+bez_find	tested	The move "find the same sign on ring N" (`find`) is not a machine: no ring has all 17 signs of the row, so a program with `find` at no turn writes 2–5 letters of the 17.	I230, I236, I278, I287
+q_jen_z_qokar	untested	Every `q` in the book is copied from the single item of the wheel that has `q`: `qokar` (ring 1, 222°, right after the second beak `v` at 195.5°).	A1, A10, D4, D5, I231, I232, I234, I235, I238, I242, I243, I244, I303, I305, I313, I361, I362, I653, I657, I661
+zacatky_z_prstence_1	tested	The start of a word (the first half) always goes from ring 1, the rest from elsewhere; it would explain `qo` (the only `q` is `qokar`), the density of `ok` and three `qo-` in a row (f76r.3), when the …	I233, I362, I652, I661
+zobacky_sekce_teleport	tested_badly	The three beaks `v` of ring 1 (308.25°, 332.35°, 195.5°) divide the wheel into output sections (a section of the book takes pieces from one section; hence so much `qo` in the baths) and are …	I231, I233, I238
+tahy_napric_kus_skok	tested	The words of the q-lines of f66r are composed by a small grammar of moves along the wheel from `qokar`: across (a line from the center), a piece of an item, a jump over a neighbor; every `q` returns …	I235, I238, I242
+stred_mapa_skoku	tested	An inscription of the center of the wheel written by a ray is a named jump, the ray points at the target (`ocfhor okear` → `qokar`, `aralarar` → `sh` of ring 1, `arkaldy` → `soeos`, `okeely` → …	I235, I243
+soused_pootocene_kolo	tested	Similar neighbors in a line (`okar otar`, `otedy qokedy`) are the same piece of plaintext under a wheel turned by a fixed step; the substitution `t`↔`k` = a step of 4 along the row.	I249, I304, I334, I647, I648
+rym_stridani_prstencu	untested	The rhyme of neighbors (`otar okar`, a piece `o`+`t`/`k`+X) is made by a fixed step with switching a ring: the substitution `t`↔`k` is the same angle of the wheel read from another ring.	I249, I213, I304, I632, I633
+obalka_inverze	untested	A token is the envelope of the plaintext made of pieces of the wheel; deciphering should go the other way around: first decompose the token into pieces that stand on the wheel (a bundle of …	I197, I198, I363, I364
+lavice_priznak	tested	A bench with a gallows is a signal on a gallows, not a piece of the wheel: a sign taken from another circle (ring 2 in place of the usual), an unenciphered sign from the plaintext, a re-setting of …	I250, I251, I252, I323, I324, I333, I343, I541, I575, I576, I645, I690
+odstavec_nastaveni	untested	The first sign of a paragraph is not a copy from the wheel, but a setting of the wheel for the paragraph; a supplement: a bench with a gallows is the same operation (move the beak to X) in the middle …	E5, I44, I252, I255, I631, I642
+prstence_pravidla	tested	Rings 1 and 3 are rewriting rules and the text on them is a manual of how to use them; neighboring separate signs of ring 1 (`o d`, `l m`, `a r` …) are pairs X → Y; the only `q` of the wheel …	I160, I253, I254, I649, I650

@@ -3,7 +3,7 @@
 ```toml
 name = "bare_c_figure"
 date = 2026-10-11
-datum_zdroj = "git: commit 1b18be95, which added the oldest file"
+date_source = "git: commit 1b18be95, which added the oldest file"
 family = ""
 what = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11."
 question = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11 Oct 2026: \"give me 10 random occurrences\"). Only loci of paragraph text (P); labels and ring texts are left out, because a c on an illustrated page beside a drawing says something else than a c inside a line of text."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/bare_c_figure.py"]
 commit = "1b18be95"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["bare_c_figure_run.txt"]
 data_in_git = true

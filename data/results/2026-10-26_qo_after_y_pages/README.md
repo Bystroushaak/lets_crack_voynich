@@ -3,7 +3,7 @@
 ```toml
 name = "qo_after_y_pages"
 date = 2026-10-26
-datum_zdroj = "git: commit ac376d20, which added the oldest file"
+date_source = "git: commit ac376d20, which added the oldest file"
 family = ""
 what = "Linkage of the end `y` and the start `qo` across pages (I234)"
 question = "qo- follows a word ending in -y 1.6 to 1.8 times as often as it follows any word (D4, q_quarter_sign (c), the same in all three hands). RemoteFox (26 Oct 2026): \"that tells you something about the configuration\", and the only q of the wheel is `qokar` (ring 1, 222 to 231 degrees), with `sheky` of ring 4 right under it on the same ray, so in the wheel's drawn position -y -> qo is a step from ring 4 to ring 1 on one ray (f76r.3: shky -> qotedy). If the bond is a trace of the turn of ring 4 against ring 1, it changes with the page (the wheel is set per page): does the bond's strength vary over the pages of a hand more than sampling alone would make it?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/q/qo_after_y_pages.py"]
 commit = "ac376d20"
 verdict = "weak / with reservations"
 result = "weak; the linkage is the same across pages within sampling, but the check failed. Ratio of the hand 1.58 / 1.68 / 1.78×; page spread z −2.2 / −0.46 / −0.28 (105 / 46 / 31 pages, 2,666 / 4,732 / 4,293 pairs on `-y`); after dealing the words within pages the ratio 1.06 / 1.00 / 1.01. Plant z 0.98 (threshold 3): the test does not see even a linkage switched off on half of the pages. · I234: The linkage `-y` → `qo-` is the same across pages within sampling (weak: the check failed). (ratio of the hand 1.58 / 1.68 / 1.78×; page spread z −2.2 / −0.46 / −0.28 (105 / 46 / 31 pages, 2,666 / 4,732 / 4,293 pairs on `-y`); plant (half of the pages without linkage) z 0.98)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Linkage of the end `y` and the start `qo` across pages (I234); docs/fakta/fakta.toml I234"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Linkage of the end `y` and the start `qo` across pages (I234); docs/fakta/fakta.toml I234"
 facts = ["I234"]
 files = ["qo_after_y_pages_run.txt"]
 data_in_git = true

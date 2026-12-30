@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_survivor_read2_jobs"
 date = 2026-10-24
-datum_zdroj = "git: commit 4e09608f, which added the oldest file"
+date_source = "git: commit 4e09608f, which added the oldest file"
 family = "sieve_survivor_read"
 what = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand?"
 question = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand? Every survivor is broken as hand2_survivor_read.py breaks one (FAKTA I179; its trigram, anneal and plant, imported unchanged), with a planted check of its own machine."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_survivor_read.py"]
 commit = "4e09608f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_survivor_read2_jobs_run.txt"]
 data_in_git = true

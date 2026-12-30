@@ -3,7 +3,7 @@
 ```toml
 name = "geo_readback_beside"
 date = 2026-10-26
-datum_zdroj = "git: commit 4e357e00, which added the oldest file"
+date_source = "git: commit 4e357e00, which added the oldest file"
 family = "geo_readback"
 what = "Geometric search with reading back, wave 1 on f66r (RemoteFox's theory, remotefox/remotefox_teorie.md, \"How to try it out\", 26 Oct 2026; where the controller's or Fable's messages differ, the pa…"
 question = "Geometric search with reading back, wave 1 on f66r (RemoteFox's theory, remotefox/remotefox_teorie.md, \"How to try it out\", 26 Oct 2026; where the controller's or Fable's messages differ, the page holds): does a machine of the wheel f57v, worked by hand, read f66r back into Latin, its key read off the signs his reading of f66r writes before its lines?"
@@ -15,7 +15,7 @@ scripts = ["scripts/bruteforcers/geo_readback/geo_readback.py"]
 commit = "4e357e00"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["geo_readback_beside_run.txt"]
 data_in_git = true

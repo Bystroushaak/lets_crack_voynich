@@ -3,7 +3,7 @@
 ```toml
 name = "mark_pairs_inverse"
 date = 2026-10-12
-datum_zdroj = "git: commit e3166345, which added the oldest file"
+date_source = "git: commit e3166345, which added the oldest file"
 family = ""
 what = "Are the pairs of marks a substitution that can be seen in the lexicon?"
 question = "The pairs of marks on the wheel read as rewrite rules, through the lexicon (RemoteFox, 12 Oct 2026: \"honestly I think those are the rewrite rules\"; and 11 Oct: a rule is a pair, and the replaced side is not in the text)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/mark_pairs_inverse.py"]
 commit = "e3166345"
 verdict = ""
 result = "The pairs from the wheel are of two kinds and the strongest complementary pairs are not from the wheel. At the front `o d` (3rd of 153, z −7.0) and `o k` (8th, −4.8) do not meet on the remainders, `l o` (+5.5) and `y f` (+5.8) alternate; at the back `l m` (+15.9) and `o d` (+15.0) alternate most strongly (`dal`/`dam` 84×). The most complementary in the book: `o`/`q` at the front (−17.7) and `y` against `n`, `r`, `l`, `m` at the back (−32 to −15)."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Are the pairs of marks a substitution that can be seen in the lexicon?"
+result_source = "remotefox/remotefox_analyza_kola_pokusy.md: Are the pairs of marks a substitution that can be seen in the lexicon?"
 facts = []
 files = ["mark_pairs_inverse_run.txt"]
 data_in_git = true

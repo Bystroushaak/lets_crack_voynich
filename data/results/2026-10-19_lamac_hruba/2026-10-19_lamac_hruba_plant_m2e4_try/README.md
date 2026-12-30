@@ -3,7 +3,7 @@
 ```toml
 name = "lamac_hruba_plant_m2e4_try"
 date = 2026-10-19
-datum_zdroj = "git: commit 63dfd8d7, which added the oldest file"
+date_source = "git: commit 63dfd8d7, which added the oldest file"
 family = "lamac_hruba"
 what = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the m…"
 question = "Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: \"brute force fucks out the solution\"): every distinct table a program gives becomes a device for the wheel breaker, scored on the manuscript with a short annealing, and the list is ranked. Runs in shards for the queue (--shard i --shards n)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/lamac_hruba.py"]
 commit = "63dfd8d7"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["lamac_hruba_plant_m2e4_try_run.txt"]
 data_in_git = true

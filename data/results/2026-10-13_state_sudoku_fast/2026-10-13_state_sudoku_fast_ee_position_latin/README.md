@@ -3,7 +3,7 @@
 ```toml
 name = "state_sudoku_fast_ee_position_latin"
 date = 2026-10-13
-datum_zdroj = "git: commit 46641ed8, which added the oldest file"
+date_source = "git: commit 46641ed8, which added the oldest file"
 family = "state_sudoku_fast"
 what = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored w…"
 question = "Sudoku by states, with incremental scoring (scripts/state_sudoku.py with 40000 moves did not converge: the planted state-dependent key of the control was not recovered, and the keys by state scored worse than one key)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/state_sudoku_fast.py"]
 commit = "46641ed8"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["state_sudoku_fast_ee_position_latin_run.txt"]
 data_in_git = true

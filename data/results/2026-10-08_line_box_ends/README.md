@@ -3,7 +3,7 @@
 ```toml
 name = "line_box_ends"
 date = 2026-10-08
-datum_zdroj = "git: commit bc60fb03, which added the oldest file"
+date_source = "git: commit bc60fb03, which added the oldest file"
 family = ""
 what = "Does the box of a line leave out writing at its ends?"
 question = "Does the box of a line leave out writing at its ends? (8 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/line_box_ends.py"]
 commit = "bc60fb03"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["line_box_ends.json", "line_box_ends_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_e_inverse"
 date = 2026-10-26
-datum_zdroj = "git: commit 73036b9b, which added the oldest file"
+date_source = "git: commit 73036b9b, which added the oldest file"
 family = ""
 what = "Which use of the wheel produces the per-page count of `e` and `i` (I224)"
 question = "Which setting of the wheel writes how many e (and i) per word on a page, and does that fit the manuscript?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/wheel_e_inverse.py"]
 commit = "73036b9b"
 verdict = "holds"
 result = "no wave 1 machine repeats it (0 of 544 for `e` and `i`); copying pieces of the wheel cannot change the count of `i`. The wheel knows the family `a` with `n` only as `aiin` (`opaiin`, `saiin`, `aiin`, `chedaiin`, `daiin`), so the copying never gives `ain` or `aiiin`: σ_i = 0 for all machines from the build of the wheel. The count of `e` relative to the skeleton is not changed by copying a whole item either (σ_e = 0 exactly); nonzero only with a truncated half, a single sign or `e` from ring 4 (36 machines in the manuscript's band, mainly the step \"none\"). The inversion to per-page settings is below resolution (check failed: one number per page does not determine the setting). · I224: Copying pieces of the wheel cannot produce the per-page count of `i`, and the count of `e` only by truncating an item: the wheel knows the family `a` with `n` only as `aiin`, so σ_i = 0 for all wave 1 machines; copying a whole item has σ_e relative to the skeleton 0. None of the 544 machines repeats the per-page fluctuation of `e` and `i` of the manuscript. (σ_i = 0 for 544 / 544; σ_e: 507 below the band, 36 in the band, 0 above (manuscript σ_e 0.143 / 0.164, σ_i 0.155 / 0.149); `e`+`i` in the band 0 / 544)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Which use of the wheel produces the per-page count of `e` and `i` (I224); docs/fakta/fakta.toml I224"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Which use of the wheel produces the per-page count of `e` and `i` (I224); docs/fakta/fakta.toml I224"
 facts = ["I224"]
 files = ["wheel_e_inverse_run.txt"]
 data_in_git = true

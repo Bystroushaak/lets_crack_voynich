@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_lines_from_wheel"
 date = 2026-10-09
-datum_zdroj = "git: commit 769bc5c8, which added the oldest file"
+date_source = "git: commit 769bc5c8, which added the oldest file"
 family = ""
 what = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from?"
 question = "Does the sign before a line of f66r say where on the wheel of f57v the words of the line are taken from? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 12)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_lines_from_wheel.py"]
 commit = "769bc5c8"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_lines_from_wheel_run.txt"]
 data_in_git = true

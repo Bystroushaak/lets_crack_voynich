@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p2v4"
 date = 2026-10-21
-datum_zdroj = "git: commit 642696ed, which added the oldest file"
+date_source = "git: commit 642696ed, which added the oldest file"
 family = ""
 what = "Floor 2 of the skeleton as a sieve, measure v4 (RemoteFox 21 Oct 2026: floor 2 only picks the configurations floor 3 reads)."
 question = "Floor 2 of the skeleton as a sieve, measure v4 (RemoteFox 21 Oct 2026: floor 2 only picks the configurations floor 3 reads). Under which configurations (device x step x seam, turn vword, group 2-4, form B or A) does the manuscript unwind into fewer bits on the true wheel of f57v than on every shuffled wheel?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_sieve.py"]
 commit = "642696ed"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_p2v4_jobs.txt"]
 data_in_git = true

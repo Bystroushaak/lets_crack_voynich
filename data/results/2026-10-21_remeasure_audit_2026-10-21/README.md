@@ -3,7 +3,7 @@
 ```toml
 name = "remeasure_audit_2026-10-21"
 date = 2026-10-21
-datum_zdroj = "git: commit 21a20454, which added the oldest file"
+date_source = "git: commit 21a20454, which added the oldest file"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "21a20454"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["remeasure_audit_2026-10-21.md"]
 data_in_git = true

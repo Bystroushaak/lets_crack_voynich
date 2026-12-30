@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_ring3_parts_old_reading"
 date = 2026-10-19
-datum_zdroj = "git: commit e3111cad, which added the oldest file"
+date_source = "git: commit e3111cad, which added the oldest file"
 family = ""
 what = "What the trace of ring 3 in the word-part gate carries (I138)"
 question = "1. Which parts (starts, cores, endings; word_parts.split) make the excess, written by which items of ring 3 (index on the ring, text), and is it a few items or spread over the ring? 2. Does it hold under a second null, in both halves of the pages, in all five forms of the corpus? 3. Are the parts ring 3 covers the parts of the seam (ending of a word -> start of the next, I90)? Prediction (written before the first run) The excess is three to five one-glyph items, the I90 marks `k`, `sh` (= `ch`), `y`, `l`, `o`, `d`, plus the item `aiin`: they give the cores `k`, `ch` and the endings `y`, `l`, `ain` that dominate the tokens. The I137 null loses them because it deals the glyphs of ring 3's lon…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/wheel_ring3_parts.py"]
 commit = "e3111cad"
 verdict = "partly"
 result = "partly. The trace holds, but it is trivial: it is made by eight one-sign items, seven marks of I90 (`l` 7, `d` 5, `y` 14, `o` 4 and 8, `s` 13, `k` 16, `sh` 22) and the item `aiin` 27; contributions (careful transcription, canon, A / B) `ain` +0.062 / +0.059, `y` +0.044 / +0.020, `l` +0.023 / +0.064, `o` +0.028 / +0.042, `d` +0.040 / +0.011, `s`, `ch`, `k` +0.009 to +0.020, by the pair `ol` (items 8 + 7) +0.065 / +0.015; 90% of the excess in 6 to 8 parts, removing `aiin` brings z down to 0.1 / −0.1, long words of the ring (19 items) carry nothing (each ≤ 0.002). Null 1: A z 1.8 to 2.6, B 1.2 to 1.4 in all five forms and in both halves (the halves differ by ≤ 0.1); null 2: A z 4.5 to 7.2, B 2.5 to 4.2 (the prediction \"it will fall\" did not come out, ring 1 z 0.7 to 1.7, ring 4 z 1.2 to 2.2), but the raw coverage is higher for ring 4 (0.290 / 0.348 against 0.277 / 0.264). Check: the planted ring in A only z 2.2 to 2.9 above null 1 (null 1 is wide), in B 4.0 to 6.5. Seam: no, the cells (ending → start) that ring 3 covers carry A 0.263 of seam information at 0.477 of pairs (z −1.3), B 0.549 at 0.411 (z 0.6); it does not cover the strongest seam cells (`edy`, `eedy`, `ey`, `y` → `qo`), `qo` is not on the ring."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: What the trace of ring 3 in the word-part gate carries (I138)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: What the trace of ring 3 in the word-part gate carries (I138)"
 facts = []
 files = ["wheel_ring3_parts_old_reading_run.txt"]
 data_in_git = true

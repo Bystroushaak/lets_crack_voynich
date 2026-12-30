@@ -3,7 +3,7 @@
 ```toml
 name = "machines_selfsync"
 date = 2026-10-05
-datum_zdroj = "git: commit 586858b2, which added the oldest file"
+date_source = "git: commit 586858b2, which added the oldest file"
 family = ""
 what = "Do the regularities of the manuscript fall out by themselves from a cipher that aligns itself by the last sign?"
 question = "A cipher that sets itself by the last glyph on the page: do the regularities of the manuscript fall out of the procedure by themselves? (RemoteFox, 5 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/machines_selfsync.py"]
 commit = "586858b2"
 verdict = ""
 result = "the seam falls out of the procedure by itself, the speech order does not; no variant fits. The seam inside a line grows from 0.02 to 0.35 bit (manuscript B 0.245) and arises only when the state is changed by the start of a word itself (a disc of whole words 0.012). What does not fall out is the speech order (word linkage 1.19 bit, after the skip 0.036 against 0.005), the share of words once (at most 52 % against 65 %) nor the popularity of endings by sheets (36 millibits against 169). · the popularity of the sheet falls out of the procedure, but does not go together with word frequencies; the edges of the line and words written once do not fall out. A list per sheet gives the popularity exactly (176 millibits against 169), but the four most frequent cores drop from 40 to 25 to 30 % (manuscript 54 %) and the number of measures from 19 to 10 to 14. Words once at most 56.9 % against 65.8 %."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Do the regularities of the manuscript fall out by themselves from a cipher that aligns itself by the last sign?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does a machine with self-alignment give the start of a line, the popularity of the sheet and words written once as a side effect? (second round)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Do the regularities of the manuscript fall out by themselves from a cipher that aligns itself by the last sign?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does a machine with self-alignment give the start of a line, the popularity of the sheet and words written once as a side effect? (second round)"
 facts = []
 files = ["machines_selfsync_run.txt", "machines_selfsync_run2.txt"]
 data_in_git = true

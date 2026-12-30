@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_atlas_page_turn"
 date = 2026-10-26
-datum_zdroj = "git: commit 8f3a8622, which added the oldest file"
+date_source = "git: commit 8f3a8622, which added the oldest file"
 family = ""
 what = "One row shift per page over the atlas (I198)"
 question = "The atlas (wheel_atlas.py) and the shared rules over it (wheel_atlas_rules.py) found no relation between the pieces of a word that holds across the words of f66r or of the book more than on a shuffled wheel. A turn set per page is weaker: every page may have its own offset k between the disks. For every word the row deltas k (places of the row of seventeen between the places of consecutive pieces, k in -8..8 but 0) some decomposition can satisfy for all its pairs; for every page the share of its tokens whose word admits one common k, the best k of the page."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/wheel_atlas_page_turn.py"]
 commit = "8f3a8622"
 verdict = "no"
 result = "no. The share of a page's tokens that share one shift is 0.81 with letters / 0.63 without, against 0.80 ± 0.03 / 0.58 ± 0.02 when the shifts are permuted among the words and the page's vocabulary stays (z 0.6 / 2.3). A null that deals the tokens out among pages gives z 9.6 / 8.7, but it measures the page's vocabulary, not the wheel; a planted shift at half of the words passes both nulls (z 3.8 / 12.7). · I198: One row shift per page over the wheel atlas (outer wheel set per page as a row shift): no (share of a page's tokens sharing one shift 0.81 with letters / 0.63 without against 0.80 ± 0.03 / 0.58 ± 0.02 with shifts permuted among words (z 0.6 / 2.3); the null dealing tokens out among pages, z 9.6 / 8.7, measures the page's vocabulary, not the wheel; plant 0.5 passes both nulls (z 3.8 / 12.7))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: One row shift per page over the atlas (I198); docs/fakta/fakta.toml I198"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: One row shift per page over the atlas (I198); docs/fakta/fakta.toml I198"
 facts = ["I198"]
 files = ["wheel_atlas_page_turn_run.txt"]
 data_in_git = true

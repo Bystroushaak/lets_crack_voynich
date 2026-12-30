@@ -3,7 +3,7 @@
 ```toml
 name = "bench_three_forms"
 date = 2026-10-26
-datum_zdroj = "git: commit e0186e29, which added the oldest file"
+date_source = "git: commit e0186e29, which added the oldest file"
 family = ""
 what = "Three graphic forms: `ckhy`, `kchy`, `keey` (I221)"
 question = "Three pen forms of one word, or different words? ckhy (a bench), kchy (the sign and a joined ch, in the canon kee) and keey (the sign and a written-out ee)."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/lavice/bench_three_forms.py"]
 commit = "e0186e29"
 verdict = "partly / with reservations"
 result = "partly. By the registered rule \"they are not one word\", factually weaker. The distribution of forms across pages differs above the null (page correlation z 25.5 / 18.2 / 25.6, the check passed), but it is carried mainly by the joined `ch` against the written-out `ee` (z 24.5 / 17.8 / 25.3), bench against `ee` only 5.0 / 2.3 / 4.8. Truly different words by the canon go across pages equally strongly (count of `e`: 17.0 / 14.8 / 28.0), so the page cannot tell \"another word\" from \"the same word in another form of the pen or setting\". Neighbours do not differ in hands 2 and 3 (power 1.0), in hand 1 they do (z 3.4); but the neighbour gauge does not tell apart even known different words. `sh` undecided (checks failed, 36 / 22 / 14 words). · I221: The forms `ckhy` / `kchy` / `keey` of the same core are distributed differently across pages, but it is carried mainly by the joined `ch` against the written-out `ee`; the difference across pages (configuration of the wheel) does not tell another word from another form of the same word, and the neighbours do not tell apart even known different words. Formally RemoteFox's prediction (\"they are not one word\") fits, factually only in part. (page correlation z 25.5 / 18.2 / 25.6; `ch`|`ee` 24.5 / 17.8 / 25.3; bench|`ee` 5.0 / 2.3 / 4.8; reference count of `e` 17.0 / 14.8 / 28.0; neighbours (the same neighbour) z 3.4 / 0.85 / 0.55 (power 1.0))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Three graphic forms: `ckhy`, `kchy`, `keey` (I221); docs/fakta/fakta.toml I221"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Three graphic forms: `ckhy`, `kchy`, `keey` (I221); docs/fakta/fakta.toml I221"
 facts = ["I221"]
 files = ["bench_three_forms_run.txt"]
 data_in_git = true

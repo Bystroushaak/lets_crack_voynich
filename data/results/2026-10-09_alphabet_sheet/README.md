@@ -3,7 +3,7 @@
 ```toml
 name = "alphabet_sheet"
 date = 2026-10-09
-datum_zdroj = "git: commit a4ee2522, which added the oldest file"
+date_source = "git: commit a4ee2522, which added the oldest file"
 family = ""
 what = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and sev…"
 question = "The script of the manuscript as a table to print on one A4 (RemoteFox, 9 Oct 2026): every sign of the transliteration with its letter, one drawing of it in black for a printer without colour, and several samples cut from the scans."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/alphabet_sheet.py"]
 commit = "a4ee2522"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["alphabet_sheet_run.txt"]
 data_in_git = true

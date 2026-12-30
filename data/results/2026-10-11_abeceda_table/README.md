@@ -3,7 +3,7 @@
 ```toml
 name = "abeceda_table"
 date = 2026-10-11
-datum_zdroj = "git: commit 252bb35a, which added the oldest file"
+date_source = "git: commit 252bb35a, which added the oldest file"
 family = ""
 what = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11."
 question = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11 Oct 2026): how often the book writes the sign, where it stands on the wheel of f57v and whether it stands in the column of signs on f66r."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/abeceda_table.py"]
 commit = "252bb35a"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["abeceda_table_run.txt"]
 data_in_git = true

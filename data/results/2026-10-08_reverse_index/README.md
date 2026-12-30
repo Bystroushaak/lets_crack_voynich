@@ -3,7 +3,7 @@
 ```toml
 name = "reverse_index"
 date = 2026-10-08
-datum_zdroj = "git: commit 7d42c851, which added the oldest file"
+date_source = "git: commit 7d42c851, which added the oldest file"
 family = ""
 what = "Reverse index of the words of the manuscript as written (the transliteration data/ZL3b-n.txt, nothing cut): for every word and every kind of occurrence, one number per page."
 question = "Reverse index of the words of the manuscript as written (the transliteration data/ZL3b-n.txt, nothing cut): for every word and every kind of occurrence, one number per page."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/reverse_index.py"]
 commit = "7d42c851"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["reverse_index.json"]
 data_in_git = false

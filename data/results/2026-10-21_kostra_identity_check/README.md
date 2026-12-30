@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_identity_check"
 date = 2026-10-21
-datum_zdroj = "git: commit 7208487c, which added the oldest file"
+date_source = "git: commit 7208487c, which added the oldest file"
 family = ""
 what = "Why does floor 2, measure v3, single out k 0 (the wheel does not turn) of k4c23signs2signrnearest and k4c34..."
 question = "Why does floor 2, measure v3, single out k 0 (the wheel does not turn) of k4c23signs2signrnearest and k4c34... (d -0.33 to -0.39 against null wheels -0.05 to 0.00)? Hypothesis to test: at k 0 the device is nearly the identity (a sign of ring 4 writes the same sign of the row under it), so the unwound text is nearly the manuscript itself and carries its own seam (I90), which the shuffled words break."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_identity_check.py"]
 commit = "7208487c"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_identity_check_run.txt"]
 data_in_git = true

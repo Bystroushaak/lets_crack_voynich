@@ -3,7 +3,7 @@
 ```toml
 name = "column_char_line_info"
 date = 2026-10-26
-datum_zdroj = "git: commit b6144143, which added the oldest file"
+date_source = "git: commit b6144143, which added the oldest file"
 family = ""
 what = "Sign before the line as a setting, and labels from the start line (I210)"
 question = "FAKTA A23: the extra glyph in front of a line (508 in 174 paragraphs, hands 1 2 3) goes with the first glyph of the word behind it, 0.447 bit against 0.039 shuffled. An ordinary seam explains that. If the glyph is the setting of the wheel for the line, it must tell something about the words of the whole line; if it is a word of the text (or the seam), the information ends with the first word (words do not follow each other, F1)."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/f66r/column_char_line_info.py"]
 commit = "b6144143"
 verdict = "with reservations"
 result = "the sign before the line is indistinguishable behind the seam, with a hint at the first unit of the 2nd word (+3.2 sd); it does not support labels from the start line, weak. Frames of the 2nd word and from the 3rd word on nothing. Under null (4) page × last unit of the first word (holds the seam and the page): S +0.055 bit, +3.5 sd, p 0.002; S3 +1.4 sd, p 0.089; the excess is carried only by the first unit of the 2nd word (+0.042 bit, +3.2 sd), the front frame of the 2nd word dropped from +3.5 sd (page null) to +1.2, the rest of the profile ≤ +1.6. The check against null (4) passed (power 0.10 front frame S +4.5, S3 +3.0; core S +3.4, S3 +3.5; power 0.05 S3 +2.8 / +1.9). Under weaker nulls: S +5.1 sd (page), +3.9 sd (hand × class of the first word). Open: the hint is explained most cheaply by the path sign → beginning of the 1st word (A23, 0.45 bit) → beginning of the 2nd word (babble, 17 to 21 % of near neighbouring pairs), which the null page × last unit does not hold; the null page × first × last unit would close it, but with 508 lines it would move almost nothing; the flat rest (+1 to +1.6) is not to be read. A wave 1 machine with the setting from the sign must not give more: if it colours the whole line, the sign is not its setting, or the text drives the step. f66r (32 lines, plant 0.20 not found) and f49v (26 lines) are themselves below the resolution. Labels: does not support, weak; share of `l d r k t` after `o` for labels 0.765, words in `o` in mid-line 0.767, null 0.838 ± 0.014 (lies above both). · I210: Extra sign before the line (A23): indistinguishable behind the seam, with a hint at the first unit of the 2nd word (+3.2 sd); f66r and f49v themselves below the resolution. Open: the hint is explained most cheaply expl…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sign before the line as a setting, and labels from the start line (I210); docs/fakta/fakta.toml I210"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sign before the line as a setting, and labels from the start line (I210); docs/fakta/fakta.toml I210"
 facts = ["I210"]
 files = ["column_char_line_info_run.txt"]
 data_in_git = true

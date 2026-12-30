@@ -3,7 +3,7 @@
 ```toml
 name = "lamac_ramstav_cap1_castilian"
 date = 2026-10-21
-datum_zdroj = "git: commit 9f5c08bd, which added the oldest file"
+date_source = "git: commit 9f5c08bd, which added the oldest file"
 family = "lamac_ramstav"
 what = "The frame is the state, the core the content, cap1 (I149)"
 question = "Is the sequence of the cores of the words (word order, lines whole) a language under a fixed key?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/lamac_ramstav.py"]
 commit = "9f5c08bd"
 verdict = "no / holds"
 result = "no. The check finds a planted key at 30% filler in 8 of 8 languages, at 50% in 5 of 8, a shuffled text nothing. The manuscript: gain −0.019 to +0.011 at a null range of 0.003 to 0.011, all 9 languages within the null range. · I149: The frame is the state, the core the content (cracker core → letter in the wheel alphabet, variant `cap1`): no in 9 languages (check: a planted key at 30% filler 8 of 8 languages, at 50% 5 of 8, a shuffled text 0; the manuscript gain −0.019 to +0.011 at a null range of 0.003 to 0.011, in all 9 languages within the null range)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The frame is the state, the core the content, cap1 (I149); docs/fakta/fakta.toml I149"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The frame is the state, the core the content, cap1 (I149); docs/fakta/fakta.toml I149"
 facts = ["I149"]
 files = ["lamac_ramstav_cap1_castilian_run.txt"]
 data_in_git = true

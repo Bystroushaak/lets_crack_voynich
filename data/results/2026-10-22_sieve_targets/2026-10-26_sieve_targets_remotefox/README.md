@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_targets_remotefox"
 date = 2026-10-26
-datum_zdroj = "git: commit 35aacdf5, which added the oldest file"
+date_source = "git: commit 35aacdf5, which added the oldest file"
 family = "sieve_targets"
 what = "The targets of the sieve of machines (catalog of conditions, 22 Oct 2026, M1 to M27): every fixed finding that can be measured on a generated text, measured on the manuscript in ONE alphabet that a m…"
 question = "what value does the manuscript give for each condition in the wheel's alphabet (the canon), and how far does it move between hands, stacks and halves, so that a sieve can cut machines whose text lies outside?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/sieve_targets.py"]
 commit = "35aacdf5"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_targets_remotefox_run.txt"]
 data_in_git = true

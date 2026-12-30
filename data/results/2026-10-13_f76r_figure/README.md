@@ -3,7 +3,7 @@
 ```toml
 name = "f76r_figure"
 date = 2026-10-13
-datum_zdroj = "git: commit a9beb5bc, which added the oldest file"
+date_source = "git: commit a9beb5bc, which added the oldest file"
 family = ""
 what = "The leaf f76r with its transliteration written over the scan, for remotefox_analyza_kola.md (images/teorie/f76r_sken_s_prepisem.jpg): over every word of the text its reading in Latin letters and besi…"
 question = "The leaf f76r with its transliteration written over the scan, for remotefox_analyza_kola.md (images/teorie/f76r_sken_s_prepisem.jpg): over every word of the text its reading in Latin letters and beside every one of the nine signs of the left margin its reading, as on the picture of f66r (f66r_figure.py). images/teorie/f76r_sken.jpg is the bare leaf at the width of the f49v scan picture."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f76r_figure.py"]
 commit = "a9beb5bc"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f76r_figure_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_words_among_kinds"
 date = 2026-10-09
-datum_zdroj = "git: commit c54c91a4, which added the oldest file"
+date_source = "git: commit c54c91a4, which added the oldest file"
 family = ""
 what = "A first look at the question of RemoteFox of 9."
 question = "A first look at the question of RemoteFox of 9 Oct 2026 (remotefox_analyza_kola.md, the chapter of semantic theories): if the whole text is enciphered, what is the cipher aid itself written in? Are the words on the wheel of f57v written like the text of paragraphs, like the labels by drawings, like the texts written in circles, or like none of them?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f57v_words_among_kinds.py"]
 commit = "c54c91a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_words_among_kinds_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_inscription_subst"
 date = 2026-10-17
-datum_zdroj = "git: commit 12026f3a, which added the oldest file"
+date_source = "git: commit 12026f3a, which added the oldest file"
 family = ""
 what = "Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1,920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…"
 question = "does a configuration of the skeleton (device x turn x step x start x seam variant x empty x pf x rs) write the inscription of f66r `otcheodaiin | chty | ykeeschem` (or `... ykeischem`) from one of the dictated Latin readings, with at most ERRORS slips of the scribe, more often with the manuscript's table than with relabelled tables?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_inscription_subst.py"]
 commit = "12026f3a"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_inscription_subst_run.txt"]
 data_in_git = true

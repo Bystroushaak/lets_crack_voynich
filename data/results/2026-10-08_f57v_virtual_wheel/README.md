@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_virtual_wheel"
 date = 2026-10-08
-datum_zdroj = "git: commit 87ef1ab0, which added the oldest file"
+date_source = "git: commit 87ef1ab0, which added the oldest file"
 family = ""
 what = "The wheel of f57v to turn by hand in code (RemoteFox, 8."
 question = "The wheel of f57v to turn by hand in code (RemoteFox, 8 Oct 2026: \"make yourself some virtual version of the wheel so that you can use it and think and do things on it like 'I line up y and f on ring 4'\"; the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md)"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f57v_virtual_wheel.py"]
 commit = "87ef1ab0"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_virtual_wheel_run.txt"]
 data_in_git = true

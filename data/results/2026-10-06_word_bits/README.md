@@ -3,7 +3,7 @@
 ```toml
 name = "word_bits"
 date = 2026-10-06
-datum_zdroj = "git: commit 4b290a30, which added the oldest file"
+date_source = "git: commit 4b290a30, which added the oldest file"
 family = ""
 what = "Bucket corpus: how much of the decrease of the core after the cut is made by the cut?"
 question = "How many bits does one unit of the text carry, form by form, and how much of the small core is made by the cut? (RemoteFox, 6 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/word_bits.py"]
 commit = "4b290a30"
 verdict = "six tenths"
 result = "six tenths. After the cut into separate words the core has 13 equally frequent choices instead of 25, in the bucket corpus 19. By hands 37 / 59 / 55 % of the drop of the core disappears. · A49: Bucket corpus (sixth form: a word from two buckets split, pieces without a core glued to the next word): the unit carries 8.57 bits and the core behaves as 19 equally frequent choices; of the drop of the core after the cut (25 → 13 choices) six tenths is made by pieces without a core (B, first 20,000 units, unit / start / core / ending in bits, choices of the core, units without a core: written 8.91 / 2.05 / 4.64 / 2.22, 25, 16.3 %; cleaned 8.72 / 2.01 / 4.48 / 2.23, 22, 16.8 %; careful 7.50 / 1.92 / 3.41 / 2.16, 11, 31.2 %; free 7.38 / 2.00 / 3.15 / 2.24, 9, 29.8 %; into separate words 7.94 / 1.97 / 3.68 / 2.29, 13, 23.0 %; bucket 8.57 / 2.06 / 4.26 / 2.25, 19, 14.8 %. Hands 1 / 2 / 3, choices of the core: written 35 / 17 / 34, into separate words 17 / 10 / 17, bucket 22 / 14 / 25. Text of paragraphs: 34,730 units (written 34,390, into separate words 38,717); 12 pieces (`d o l qo r s ol sol sal al y sor`). Dense text (lines without a drawing): 27 / 13 / 20 choices. Syllables of 40 texts 7.38 to 8.69 bits, words 7.83 to 10.51)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bucket corpus: how much of the decrease of the core after the cut is made by the cut?; docs/fakta/fakta.toml A49"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bucket corpus: how much of the decrease of the core after the cut is made by the cut?; docs/fakta/fakta.toml A49"
 facts = ["A49"]
 files = ["word_bits_run.txt"]
 data_in_git = true

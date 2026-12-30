@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_periods_curves"
 date = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
+date_source = "git: commit 3c3488a4, which added the oldest file"
 family = ""
 what = "Is a turning wheel seen in the text?"
 question = "Is a turning wheel seen in the text? A search for the period of a wheel. (RemoteFox, 3 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/wheel_periods.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_periods_curves.json"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "bruteforce2"
 date = 2026-09-30
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Brute force over 912 mechanisms"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "3c3488a4"
 verdict = "holds"
 result = "holds. \"One letter per word + 4 spellings by boundary + 50 % nulls\" passed 18 of 19 on the old sieve; it fails on clusters and on the weather of the endings (sieve)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Hrubá síla přes 912 mechanismů"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Hrubá síla přes 912 mechanismů"
 facts = []
 files = ["bruteforce2.tsv"]
 data_in_git = true

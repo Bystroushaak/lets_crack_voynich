@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p3v4"
 date = 2026-10-21
-datum_zdroj = "git: commit 642696ed, which added the oldest file"
+date_source = "git: commit 642696ed, which added the oldest file"
 family = "kostra_alphabet"
 what = "Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row."
 question = "Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row. The key is not searched: the Latin letters stand on the row of seventeen of ring 2 in alphabetical order (remotefox_teorie.md, \"Latin on the row\": `a b c d e f g i l m n o p r s t v`, place k = the k-th letter), so a configuration that floors 1 and 2 left standing either decodes the manuscript into a language or it does not. Exhaustive: every alphabet variant, both orientations, every offset of the page settings."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_alphabet.py"]
 commit = "642696ed"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_p3v4_jobs.txt"]
 data_in_git = true

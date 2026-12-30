@@ -3,7 +3,7 @@
 ```toml
 name = "page_autocorrelation"
 date = 2026-10-26
-datum_zdroj = "git: commit 8df8e394, which added the oldest file"
+date_source = "git: commit 8df8e394, which added the oldest file"
 family = ""
 what = "Count of `e` at a gallows as a setting, experiment 28 (I202)"
 question = "Does the page's number of e at the gallows follow the order of the pages (a drift or sections) or is it free per page?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/page_autocorrelation.py"]
 commit = "8df8e394"
 verdict = ""
 result = "the count of `e` is a property of the page, not of the line; setting or vocabulary, not distinguished. It holds also for the same word without `e`, shifts different words of the page together and has memory only for the neighbouring page; the choice of `k`/`t` goes with it, so the page sets the core as a whole. The turn of a folio is neither a jump nor a continuity above the resolution."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Count of `e` at a gallows as a setting, experiment 28 (I202)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Count of `e` at a gallows as a setting, experiment 28 (I202)"
 facts = []
 files = ["page_autocorrelation_run.txt"]
 data_in_git = true

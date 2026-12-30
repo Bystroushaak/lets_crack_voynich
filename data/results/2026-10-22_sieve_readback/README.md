@@ -6,8 +6,8 @@ id = "sieve_readback"
 date = 2026-10-22
 title = "series of the script scripts/archive/analysis/sieve_readback.py"
 description = "Readback: can the owner of the book read a machine's text back, unambiguously, with the wheel in his hand?"
-zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_readback.py)"
-listy = ["2026-10-22_sieve_readback_check", "2026-10-22_sieve_readback_pilot", "2026-10-22_sieve_readback_survivors"]
+source = "series of runs of the same script (scripts/archive/analysis/sieve_readback.py)"
+runs = ["2026-10-22_sieve_readback_check", "2026-10-22_sieve_readback_pilot", "2026-10-22_sieve_readback_survivors"]
 files = []
 filled = "auto"
 ```

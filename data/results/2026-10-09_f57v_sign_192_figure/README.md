@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_sign_192_figure"
 date = 2026-10-09
-datum_zdroj = "git: commit f6adf8d9, which added the oldest file"
+date_source = "git: commit f6adf8d9, which added the oldest file"
 family = ""
 what = "The sign of the twelfth place of the row of f57v beside the places where the transliteration writes the sign 192 (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geom…"
 question = "The sign of the twelfth place of the row of f57v beside the places where the transliteration writes the sign 192 (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026: \"find it anywhere else in the text ... it is something like a 2 turned round\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f57v_sign_192_figure.py"]
 commit = "f6adf8d9"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_sign_192_figure_run.txt"]
 data_in_git = true

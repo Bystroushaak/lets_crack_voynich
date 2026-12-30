@@ -3,7 +3,7 @@
 ```toml
 name = "fingerprint"
 date = 2026-10-16
-datum_zdroj = "git: commit b1a1ac72, which added the oldest file"
+date_source = "git: commit b1a1ac72, which added the oldest file"
 family = "sito_stateful"
 what = "The sieve with state (RemoteFox, 16 Oct 2026): can a wheel that TURNS while the scribe writes make Old French into a text of the manuscript's shape, where the stateless sieve could not (data/results/…"
 question = "For the 200 programs of the sito_check sample, every turning rule of the Stateful Wheel (f66r_stateful_wheel.rules_for(\"words\"): static, +k clicks after every letter, +k after every unit, the input walking a quarter of its ring after every letter or unit, +/- item, row place of the glyph written, length of the piece, alphabet index of the letter), three plaintext units and five rewrites of the word ends: how many of the 36 measures fall in the manuscript's ranges, and how far over the null?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sito_stateful.py"]
 commit = "b1a1ac72"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["fingerprint_jobs.txt"]
 data_in_git = true

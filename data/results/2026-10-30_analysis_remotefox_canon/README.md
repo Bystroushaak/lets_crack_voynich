@@ -3,7 +3,7 @@
 ```toml
 name = "analysis_remotefox_canon"
 date = 2026-10-30
-datum_zdroj = "battery run"
+date_source = "battery run"
 family = ""
 what = "Battery of analyses (20), text remotefox, alphabet canon"
 question = "The current view of the manuscript through analyses: each analysis in one sentence with a check, changes against the previous run."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/run_all.py", "scripts/analysis/kolo/beak_window_wor
 commit = "8d43d18e"
 verdict = "description"
 result = "20 analyses, overview in analysis.md"
-zdroj_vysledku = "analysis.md"
+result_source = "analysis.md"
 facts = ["I231", "I198", "I197", "I188", "I217", "I215", "I216", "I160", "I232", "I234", "I145", "I90", "I214", "I222", "I220"]
 files = ["analysis_results.toml", "analysis.md", "beak_window_words_run.txt", "f76r_ruler_line_run.txt", "wheel_atlas_run.txt", "wheel_atlas_page_turn_run.txt", "wheel_atlas_rules_run.txt", "wheel_coverage_bound_run.txt", "word_start_ring_run.txt", "bench_event_run.txt", "bench_neighbours_run.txt", "bench_shape_page_run.txt", "rosette_roman_read_run.txt", "q_origin_run.txt", "q_quarter_sign_run.txt", "qo_after_y_pages_run.txt", "seam_table_canon_run.txt", "seam_without_state_run.txt", "e_i_one_knob_run.txt", "f66r_column_e_run.txt", "i_state_mark_run.txt", "minim_agreement_run.txt"]
 data_in_git = true

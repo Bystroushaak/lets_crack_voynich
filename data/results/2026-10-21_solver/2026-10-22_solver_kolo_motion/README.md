@@ -3,7 +3,7 @@
 ```toml
 name = "solver_kolo_motion"
 date = 2026-10-22
-datum_zdroj = "git: commit 2c6c2730, which added the oldest file"
+date_source = "git: commit 2c6c2730, which added the oldest file"
 family = "solver"
 what = "Solver with a learned motion of the wheel (I156)"
 question = "How does the position on the wheel move from one word to the next? (M1) one learned distribution of the shift, the same after every word; (M2) a learned distribution of the shift for every last unit of the word before (RemoteFox: the turn by the last letter of the word before). Which shifts dominate, and does the last unit choose them?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/solver_kolo_motion.py"]
 commit = "2c6c2730"
 verdict = "weak / with reservations"
 result = "weak. A motion between words by one table of shifts (M1) above shuffled wheels and the nulls of the seam and the place in 3 of 18 (hand 1 0 of 6, hand 2 1, hand 3 2; gain 0.037 to 0.040 bits per word, the nearest null lower by 0.0002 to 0.0024). The table by the last unit of the previous word (M2) has all rows the same as the merged table (hand 2 written: every row on top shift 7, merged 7 at 0.70), so the end of the previous word does not drive the motion; above shuffled wheels hand 2 in 5 of 6, but above the seam null only in 1, hand 3 in 4 of 6 above all nulls. A step per sign (M3a): hand 3 above the nulls in 3 of 6 forms with a gap of 0.007 to 0.020 bits at a gain of ~0.8, hands 1 and 2 nothing; on top shift 6 (0.42 to 0.46 in hand 3), that is the pair `o`→`k` (I157). · I156: Solver with a learned motion of the wheel (M1 table of shifts between words, M2 by the last unit of the word before, M3a step per sign): weak; the end of the previous word does not drive the motion (M1 above wheels, seam and place 3 of 18 (hand 1 0, hand 2 1, hand 3 2; gain 0.037 to 0.040, null lower by 0.0002 to 0.0024); M2 rows = the merged table, above the seam null hand 2 1 of 6, hand 3 4 of 6; M3a hand 3 3 of 6, gap 0.007 to 0.020 at a gain of ~0.8, on top shift 6 = `o`→`k`)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Solver with a learned motion of the wheel (I156); docs/fakta/fakta.toml I156"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Solver with a learned motion of the wheel (I156); docs/fakta/fakta.toml I156"
 facts = ["I156"]
 files = ["solver_kolo_motion_run.txt"]
 data_in_git = true

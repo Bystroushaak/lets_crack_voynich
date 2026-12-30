@@ -3,7 +3,7 @@
 ```toml
 name = "inverse_sieve_check_records"
 date = 2026-10-24
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "inverse_sieve"
 what = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 202…"
 question = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 2026: \"computers do billions of instructions a second, we cannot test one hypothesis for tens of minutes\"; \"just pour the voynich into it and see what comes out\"). The forward sieve (sieve_pool.py) enciphers period texts and compares statistics, ~4 min a machine; this is one pass over the text a machine."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/inverse_sieve.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["inverse_sieve_check_records.jsonl"]
 data_in_git = false

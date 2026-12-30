@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_pool_check_3lang"
 date = 2026-10-23
-datum_zdroj = "git: commit d332fa25, which added the oldest file"
+date_source = "git: commit d332fa25, which added the oldest file"
 family = "sieve_pool"
 what = "The sieve of machines with every axis as a pool family (RemoteFox, 22 Oct 2026: \"build something that tests all of them, as several families if need be, put it into the pool and learn something\"; eve…"
 question = "which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_pool.py"]
 commit = "d332fa25"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_pool_check_3lang_run.txt"]
 data_in_git = true

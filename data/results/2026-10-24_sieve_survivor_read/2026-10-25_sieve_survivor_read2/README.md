@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_survivor_read2"
 date = 2026-10-25
-datum_zdroj = "git: commit 39ea3b14, which added the oldest file"
+date_source = "git: commit 39ea3b14, which added the oldest file"
 family = "sieve_survivor_read"
 what = "Verifying the sieve survivors by cracking, version 2 (I184)"
 question = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand? Every survivor is broken as hand2_survivor_read.py breaks one (FAKTA I179; its trigram, anneal and plant, imported unchanged), with a planted check of its own machine."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_survivor_read.py"]
 commit = "39ea3b14"
 verdict = "no / with reservations"
 result = "no; no core reads its hand. Machines are compared by the description length of the text per unit (bits of reading + skipped units) against the text's own unit trigram (surface) and 12 distant machines, the gain of the hand against the gains of plants. 320 of 320 jobs, 597 groups, 1,163 cores: does not read 154 / 512 / 5, unverifiable 109 / 379 / 4; against version 1 it decides 248 cores more, all as \"does not read\" (table v1 → v2 at the end of the output). None of the 597 groups has dl below the surface (dl − surface at least +0.283, median +0.732); below the best machine of the pool it is 86. · I184: Nerozhodnuto (26 Oct, I199, I205: the sieve had a share of foreign pieces only up to 0.5, the manuscript has 82 to 89 % of them (I140); \"does not read\" holds only for this regime, not about the wheel): Verifying the sieve survivors of measure 2 by cracking, version 2 (description length of the text per unit): no core reads its hand (320 of 320 jobs, 597 groups, 1,163 cores: does not read 154 / 512 / 5, unverifiable 109 / 379 / 4 (version 2 decides 248 cores more, all \"does not read\"); 0 of 597 groups has dl below the surface (the text's own unit trigram; dl − surface at least +0.283, median +0.732), below the best machine of the pool 86)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Verifying the sieve survivors by cracking, version 2 (I184); docs/fakta/fakta.toml I184"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Verifying the sieve survivors by cracking, version 2 (I184); docs/fakta/fakta.toml I184"
 facts = ["I184"]
 files = ["sieve_survivor_read2_run.txt"]
 data_in_git = true

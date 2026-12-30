@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_ring3_second_place"
 date = 2026-10-09
-datum_zdroj = "git: commit 81bd5970, which added the oldest file"
+date_source = "git: commit 81bd5970, which added the oldest file"
 family = ""
 what = "The two places of ring 3 of the wheel of f57v against the row: as drawn, and turned clockwise until its 172 stands under the last 172 of the row (the chapter \"The wheel is a deciphering aid\" of remotefo…"
 question = "The two places of ring 3 of the wheel of f57v against the row: as drawn, and turned clockwise until its 172 stands under the last 172 of the row (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 15; the second place was found in trial 5 by the odd signs and again by an opponent of the night by the marks of the ring)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f57v_ring3_second_place.py"]
 commit = "81bd5970"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_ring3_second_place_run.txt"]
 data_in_git = true

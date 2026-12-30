@@ -3,7 +3,7 @@
 ```toml
 name = "word_joints"
 date = 2026-10-04
-datum_zdroj = "git: commit 900af4fc, which added the oldest file"
+date_source = "git: commit 900af4fc, which added the oldest file"
 family = ""
 what = "Is the real space only before the core of the next word?"
 question = "Is the real space in front of the core of the next word? (RemoteFox, 4 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/word_joints.py"]
 commit = "900af4fc"
 verdict = "no"
 result = "no. The start belongs to its word. Start ~ own core 0.571 (B), start ~ ending of the preceding word 0.116 (B), so three to fifteen times weaker; the ending says about the core of the next word the same or more than about its start."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the real space only before the core of the next word?"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the real space only before the core of the next word?"
 facts = []
 files = ["word_joints_run.txt"]
 data_in_git = true

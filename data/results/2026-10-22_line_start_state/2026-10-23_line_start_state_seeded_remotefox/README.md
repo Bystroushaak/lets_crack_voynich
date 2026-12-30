@@ -3,7 +3,7 @@
 ```toml
 name = "line_start_state_seeded_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, which added the oldest file"
+date_source = "git: commit 1cf09888, which added the oldest file"
 family = "line_start_state"
 what = "The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?"
 question = "does the first unit of a line (or the extra glyph in front of its first word, I99, the letters layer of corpus.py) carry information about the REST of the line beyond what the seam and the place in the line give? A line written from one setting fixed by its start ties its first unit to the pieces of all its words."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/line_start_state.py"]
 commit = "1cf09888"
 verdict = "with reservations"
 result = "I159: The first sign of a line carries state for the rest of the line: weakly in hands 1 and 2, not in hand 3 (units of words 3 onward above the seam null: hand 1 +0.0045 to +0.0056 bit (z 3.4 to 4.5), hand 2 +0.0071 to +0.0079 (z 5.3 to 6.6), hand 3 +0.0005 to +0.0017 (z 0.4 to 1.5); with RemoteFox's readings hand 1 +0.0044 to +0.0056, otherwise the same; above the null of the page and both at once it holds; strength a fifth to two fifths of the planted indicator (+0.0207))"
-zdroj_vysledku = "docs/fakta/fakta.toml I159"
+result_source = "docs/fakta/fakta.toml I159"
 facts = ["I159"]
 files = ["line_start_state_seeded_remotefox_run.txt"]
 data_in_git = true

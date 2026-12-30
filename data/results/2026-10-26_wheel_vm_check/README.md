@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_vm_check"
 date = 2026-10-26
-datum_zdroj = "git: commit 8b63433d, which added the oldest file"
+date_source = "git: commit 8b63433d, which added the oldest file"
 family = ""
 what = "Build the wheel machine's interpreter (wheel_vm.c) and write wheel_vm_lib.py, the module that carries the shared objects (base64, sha256) and the sha256 of the source (the scheme of build_inverse_nat…"
 question = "Build the wheel machine's interpreter (wheel_vm.c) and write wheel_vm_lib.py, the module that carries the shared objects (base64, sha256) and the sha256 of the source (the scheme of build_inverse_native.py, so they deploy with the scripts); then check it against geo_readback (wave 1) bit for bit."
@@ -15,7 +15,7 @@ scripts = ["scripts/build_wheel_vm.py"]
 commit = "8b63433d"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_vm_check_run.txt"]
 data_in_git = true

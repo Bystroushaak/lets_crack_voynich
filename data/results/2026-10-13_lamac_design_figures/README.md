@@ -3,7 +3,7 @@
 ```toml
 name = "lamac_design_figures"
 date = 2026-10-13
-datum_zdroj = "git: commit 2bf091a7, which added the oldest file"
+date_source = "git: commit 2bf091a7, which added the oldest file"
 family = ""
 what = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
 question = "Schemes for docs/distributed/system.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/lamac_design_figures.py"]
 commit = "2bf091a7"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["lamac_design_figures_run.txt"]
 data_in_git = true

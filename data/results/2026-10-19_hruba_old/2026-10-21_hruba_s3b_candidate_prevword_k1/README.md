@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_s3b_candidate_prevword_k1"
 date = 2026-10-21
-datum_zdroj = "git: commit 064aa358, which added the oldest file"
+date_source = "git: commit 064aa358, which added the oldest file"
 family = "hruba_old"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "064aa358"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_s3b_candidate_prevword_k1_castilian_26_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_30_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_33_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_62_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_64_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_65_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_69_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_98_run.txt", "hruba_s3b_candidate_prevword_k1_frm_12_run.txt", "hruba_s3b_candidate_prevword_k1_frm_16_run.txt", "hruba_s3b_candidate_prevword_k1_frm_18_run.txt", "hruba_s3b_candidate_prevword_k1_frm_1_run.txt", "hruba_s3b_candidate_prevword_k1_frm_26_run.txt", "hruba_s3b_candidate_prevword_k1_frm_30_run.txt", "hruba_s3b_candidate_prevword_k1_frm_33_run.txt", "hruba_s3b_candidate_prevword_k1_frm_35_run.txt", "hruba_s3b_candidate_prevword_k1_frm_39_run.txt", "hruba_s3b_candidate_prevword_k1_frm_44_run.txt", "hruba_s3b_candidate_prevword_k1_frm_50_run.txt", "hruba_s3b_candidate_prevword_k1_frm_69_run.txt", "hruba_s3b_candidate_prevword_k1_frm_78_run.txt", "hruba_s3b_candidate_prevword_k1_frm_7_run.txt", "hruba_s3b_candidate_prevword_k1_frm_83_run.txt", "hruba_s3b_candidate_prevword_k1_frm_8_run.txt", "hruba_s3b_candidate_prevword_k1_frm_93_run.txt", "hruba_s3b_candidate_prevword_k1_frm_94_run.txt", "hruba_s3b_candidate_prevword_k1_frm_95_run.txt", "hruba_s3b_candidate_prevword_k1_frm_98_run.txt", "hruba_s3b_candidate_prevword_k1_frm_99_run.txt", "hruba_s3b_candidate_prevword_k1_latin_66_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_66_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_80_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_83_run.txt"]
 data_in_git = true

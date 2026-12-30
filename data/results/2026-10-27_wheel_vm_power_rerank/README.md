@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_vm_power_rerank"
 date = 2026-10-27
-datum_zdroj = "git: commit 1399cf24, which added the oldest file"
+date_source = "git: commit 1399cf24, which added the oldest file"
 family = ""
 what = "Floor 1 of wheel_vm reranked by the reading: does a trigram of Latin over the decoded text put the program that READS first, where the excess put a twin that does not (data/results/2026-10-27_wheel_v…"
 question = "The excess (wheel_vm.ReadBack: the page's log2 likelihood ratio minus the same search on random words) sees the structural half of a program (it explains the cipher's pieces); its reading half rests on a unigram and bigram over the 17 classes, which a reflected alphabet, a moved origin or a freer view (ruler = the ray or the other side) pass almost unchanged. Stage 2: the TOP programs by excess, decoded at the start and B per line their search found, the decoded text scored by a trigram of Latin over the 17 classes (geo_readback.LatinModel.log2_trigram, the same held-out text as the search), against the same program decoding pages of random words."
@@ -15,7 +15,7 @@ scripts = ["scripts/wheel_vm_power_rerank.py"]
 commit = "1399cf24"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_vm_power_rerank_run.txt"]
 data_in_git = true

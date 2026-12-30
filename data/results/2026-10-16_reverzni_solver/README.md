@@ -3,7 +3,7 @@
 ```toml
 name = "reverzni_solver"
 date = 2026-10-16
-datum_zdroj = "git: commit f0887db7, which added the oldest file"
+date_source = "git: commit f0887db7, which added the oldest file"
 family = ""
 what = "The gate of the reverse solver of the wheel cipher (RemoteFox, 16 Oct 2026, 03:40: \"first that test\")."
 question = "Does the manuscript's line structure carry the sharing of a turn: do the lines of the book survive the intersection more (or less) often than lines whose words were never written together?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/reverzni_solver.py"]
 commit = "f0887db7"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["reverzni_solver_run.txt"]
 data_in_git = true

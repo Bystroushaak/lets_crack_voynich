@@ -6,8 +6,8 @@ id = "sito"
 date = 2026-10-16
 title = "sieve"
 description = "not written"
-zdroj = "docs/distributed/rodiny/rodiny.toml"
-listy = ["2026-10-16_sito_check", "2026-10-16_sito_lavice_check", "2026-10-19_sito_lang", "2026-10-19_sito_lang_sh", "2026-10-19_sito_sh_mini"]
+source = "docs/distributed/rodiny/rodiny.toml"
+runs = ["2026-10-16_sito_check", "2026-10-16_sito_lavice_check", "2026-10-19_sito_lang", "2026-10-19_sito_lang_sh", "2026-10-19_sito_sh_mini"]
 files = []
 filled = "auto"
 ```

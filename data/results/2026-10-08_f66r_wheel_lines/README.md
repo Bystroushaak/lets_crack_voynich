@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_wheel_lines"
 date = 2026-10-08
-datum_zdroj = "git: commit e61882e1, which added the oldest file"
+date_source = "git: commit e61882e1, which added the oldest file"
 family = ""
 what = "The words of the column of words of f66r joined by lines to the places of the wheel of f57v that stand nearest to them, for remotefox_analyza_kola.md (images/teorie/f66r_slova_cary_na_kolo.jpg)."
 question = "The words of the column of words of f66r joined by lines to the places of the wheel of f57v that stand nearest to them, for remotefox_analyza_kola.md (images/teorie/f66r_slova_cary_na_kolo.jpg). The wheel with its reading stands on the left and the leaf with its reading on the right, as the two halves of the sheet lie, so the column of words faces the wheel."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f66r_wheel_lines.py"]
 commit = "e61882e1"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_wheel_lines_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "label_readback_h1_plant"
 date = 2026-10-26
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "label_readback"
 what = "The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: \"my theory is that the first letter of a label dictates the setting of the wheel ..."
 question = "The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: \"my theory is that the first letter of a label dictates the setting of the wheel ... it stands alone, so you set it by its first letter as if it were a line of its own; this can make the deciphering simpler\"): the machines of geo_readback read the labels of a hand back into Latin with the key read off every label's own first glyph by the same rule sign -> setting as on f66r."
@@ -15,7 +15,7 @@ scripts = ["scripts/bruteforcers/label_readback/label_readback.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["label_readback_h1_plant_run.txt"]
 data_in_git = true

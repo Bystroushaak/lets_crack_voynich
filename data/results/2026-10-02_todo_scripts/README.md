@@ -3,7 +3,7 @@
 ```toml
 name = "todo_scripts"
 date = 2026-10-02
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
 question = "Five questions about scripts, the head cipher and the fact sieve left open by the fourth review (2 Oct 2026)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/todo_scripts.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["todo_scripts.tsv"]
 data_in_git = true

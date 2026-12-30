@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p2v2_join_k4c23signs2signrnearest_g4_B"
 date = 2026-10-19
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "kostra_p2v2"
 what = "Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the sha…"
 question = "Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the shard joined, unwind into fewer bits per letter on the real wheel than on the null wheels?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_p2v2_join.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_p2v2_join_k4c23signs2signrnearest_g4_B_run.txt"]
 data_in_git = true

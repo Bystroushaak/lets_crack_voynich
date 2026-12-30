@@ -3,7 +3,7 @@
 ```toml
 name = "seam_row_step"
 date = 2026-10-21
-datum_zdroj = "git: commit a0198e31, which added the oldest file"
+date_source = "git: commit a0198e31, which added the oldest file"
 family = ""
 what = "Step +1 along the row of seventeen between the starts of neighbouring words (I146)"
 question = "Does the first unit of a word stand k places along the row after the first unit of the word before it on the line more often than the seam, the place in the line and the page give? Which k, and from where does a line start?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/sev/seam_row_step.py"]
 commit = "a0198e31"
 verdict = "no / with reservations"
 result = "no. The check finds a planted step directly from 2% of words (z above (b) 1.8 to 7.3, hand 1 at most 3.4; from 5% 6.6 to 13.6), by hidden position from 5% (z +37.3). The manuscript does not have d = 1 above (b) and (c) in any hand or form, with or without the hook (e.g. hand 3, standing: 5.4%, z 3.8 / 3.3 / 1.5 above (a) / (b) / (c)). Line start: from the extra sign to the first unit d = 1 in hand 3 24% against 19% (z +5.1), in hand 2 14% against 10%, it is carried mainly by the extra sign `y` before the bench gallows. The hidden position takes k = 13 in all hands and forms (standing hand 2: +0.0158 bits per word, z 14.7 / 17.9 above (b) / (c)), undecided. · I146: Step +1 along the row of seventeen between the first units of neighbouring words (front frames of ring 3 `o` → `l` → `d` → `r`): the manuscript does not have it (the check finds a planted step directly from 2% of words (z above the null with the seam 1.8 to 7.3, hand 1 at most 3.4; from 5% 6.6 to 13.6), by hidden position from 5% (z +37.3); the manuscript: d = 1 above the null with the seam and the null with the place in the line in no hand or form, with the hook `r`/`s` and without (hand 3, standing: 5.4%, z against shuffling / seam / place in the line 3.8 / 3.3 / 1.5); the hidden position takes k = 13 in all hands (standing hand 2: +0.0158 bits per word, z 14.7 / 17.9))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Step +1 along the row of seventeen between the starts of neighbouring words (I146); docs/fakta/fakta.toml I146"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Step +1 along the row of seventeen between the starts of neighbouring words (I146); docs/fakta/fakta.toml I146"
 facts = ["I146"]
 files = ["seam_row_step_run.txt"]
 data_in_git = true

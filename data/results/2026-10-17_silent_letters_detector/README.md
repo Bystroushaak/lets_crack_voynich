@@ -3,7 +3,7 @@
 ```toml
 name = "silent_letters_detector"
 date = 2026-10-17
-datum_zdroj = "git: commit 09353142, which added the oldest file"
+date_source = "git: commit 09353142, which added the oldest file"
 family = ""
 what = "Fixed silent letters (RemoteFox, 17 Oct 2026): the scribe drops a fixed small set of letters (say the vowels) before enciphering the rest with the wheel."
 question = "Fixed silent letters (RemoteFox, 17 Oct 2026): the scribe drops a fixed small set of letters (say the vowels) before enciphering the rest with the wheel. Does our language detector still see such a text as a language?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/silent_letters_detector.py"]
 commit = "09353142"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["silent_letters_detector_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_seam_figure"
 date = 2026-10-08
-datum_zdroj = "git: commit fa8bad21, which added the oldest file"
+date_source = "git: commit fa8bad21, which added the oldest file"
 family = ""
 what = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8."
 question = "A picture of the seams of the text that stand on the wheel of f57v side by side (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Is the wheel a table of the seam?\"; RemoteFox, 8 Oct 2026: \"then make it as an illustration, just show it graphically on that wheel on examples\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/f57v_seam_figure.py"]
 commit = "fa8bad21"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_seam_figure_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "geo_readback2_floor"
 date = 2026-10-27
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "geo_readback2"
 what = "The verdict of wave 2 (geo_readback2): a registration of its own over the checkpoints of geo_readback2's jobs, which it reads under their registration and does not change (as geo_readback_floor over…"
 question = "The verdict of wave 2 (geo_readback2): a registration of its own over the checkpoints of geo_readback2's jobs, which it reads under their registration and does not change (as geo_readback_floor over wave 1), so that a fix of this report does not invalidate the pool's checkpoints."
@@ -15,7 +15,7 @@ scripts = ["scripts/bruteforcers/geo_readback/geo_readback2_floor.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["geo_readback2_floor.err"]
 data_in_git = false

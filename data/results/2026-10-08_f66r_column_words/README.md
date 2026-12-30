@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_column_words"
 date = 2026-10-08
-datum_zdroj = "git: commit a238aaec, which added the oldest file"
+date_source = "git: commit a238aaec, which added the oldest file"
 family = ""
 what = "What are the fifteen words of the column of f66r made of, once each lies on its item of ring 4 of the wheel?"
 question = "What are the fifteen words of the column of f66r made of, once each lies on its item of ring 4 of the wheel? (theories 4 and 5 of remotefox_analyza_spojeni_dokumentu.md)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_column_words.py"]
 commit = "a238aaec"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_column_words_run.txt"]
 data_in_git = true

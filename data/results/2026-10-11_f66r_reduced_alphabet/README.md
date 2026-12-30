@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_reduced_alphabet"
 date = 2026-10-11
-datum_zdroj = "git: commit 60ded7f5, which added the oldest file"
+date_source = "git: commit 60ded7f5, which added the oldest file"
 family = ""
 what = "Does the leaf f66r read through the two wheels of f57v once the alphabet is reduced?"
 question = "Does the leaf f66r read through the two wheels of f57v once the alphabet is reduced? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 28)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_reduced_alphabet.py"]
 commit = "60ded7f5"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_reduced_alphabet_run.txt"]
 data_in_git = true

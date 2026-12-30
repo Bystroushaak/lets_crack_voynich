@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_atlas_rules"
 date = 2026-10-26
-datum_zdroj = "git: commit 9e03e3d1, which added the oldest file"
+date_source = "git: commit 9e03e3d1, which added the oldest file"
 family = ""
 what = "Shared composition rule over the wheel atlas (I197)"
 question = "The atlas (wheel_atlas.py) says where on the wheel the pieces of every word can be taken. Every sign stands on the wheel five times and more, so that a word CAN be composed says nothing (I188); the information is in a rule shared by many words: the pieces of a word lie to each other in the same way (neighbours on a ring, the same ray, a fixed number of places of the row apart, a frame from a pair of marks around a core). This script counts, for every such rule, the words whose pieces can be taken that way, and asks whether the real wheel gives more of them than a shuffled one."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/wheel_atlas_rules.py"]
 commit = "9e03e3d1"
 verdict = "no"
 result = "no. Best z 3.1 in one null out of 184 tests, no rule above z 3 in both nulls (items dealt within the ring; and the row in random order as well; 20 draws); a frame from a pair of marks 4 to 7 words against 2 to 3 at random; greedy cover within the range of the nulls. · I197: Shared rule for composing words from pieces of f57v over the wheel atlas (23 relations: same item, neighbouring, same ray, same row place in another quadrant, shift along the row ±1 to ±8, one ring, whole items only, frame from a pair of marks): no (words of f66r in RemoteFox's reading and the 200 most frequent words of the book: no rule above z 3 in both nulls (items dealt anew within the ring; and the row in random order as well; 20 draws), best z 3.1 in one null out of 184 tests; frame from a pair of marks 4 to 7 words against 2 to 3 at random; greedy cover within the range of the nulls; prediction beforehand: nothing)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Shared composition rule over the wheel atlas (I197); docs/fakta/fakta.toml I197"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Shared composition rule over the wheel atlas (I197); docs/fakta/fakta.toml I197"
 facts = ["I197"]
 files = ["wheel_atlas_rules_run.txt"]
 data_in_git = true

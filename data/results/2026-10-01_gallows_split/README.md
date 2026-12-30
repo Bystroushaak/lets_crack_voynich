@@ -3,7 +3,7 @@
 ```toml
 name = "gallows_split"
 date = 2026-10-01
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Is the gallows the real word separator?"
 question = "Is the gallows (the tall \"H\"-like glyph) the real separator and the space something else? (RemoteFox, 1 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/gallows_split.py"]
 commit = "3c3488a4"
 verdict = "holds"
 result = "holds (it is not). Gain of piece B 0.000, A 0.001; a cut before `ch` or `d` comes out the same. · I9: The gallows is not a word separator (spaces dropped, cut before the gallows: gain of piece B 0.000, A 0.001; a cut before `ch` or `d` the same; 450 texts with deleted spaces and a cut before an equally frequent letter: median 0.094, 5 % 0.018 (for the null only a few verse texts))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je vysoký znak skutečný oddělovač slov?; docs/fakta/fakta.toml I9"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je vysoký znak skutečný oddělovač slov?; docs/fakta/fakta.toml I9"
 facts = ["I9"]
 files = ["gallows_split.tsv"]
 data_in_git = true

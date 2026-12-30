@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p5"
 date = 2026-10-16
-datum_zdroj = "git: commit 5b336548, which added the oldest file"
+date_source = "git: commit 5b336548, which added the oldest file"
 family = ""
 what = "WORK IN PROGRESS, NOT QUEUED (17 Oct 2026): floor 5 on the aligned settings with the key annealed on the even pages and scored on the odd pages and per hand."
 question = "WORK IN PROGRESS, NOT QUEUED (17 Oct 2026): floor 5 on the aligned settings with the key annealed on the even pages and scored on the odd pages and per hand. Its control FAILED (k2c23copy4whole reach nearest, vword): a symbol is the set of candidate items, which gives hundreds of symbols; with CAP 4 no key is found (even 3.83 vs nulls 3.82 / 3.97), with CAP 60 every side overfits (even 3.28 for all, odd 3.94 vs nulls 3.87 / 3.62). Next: a key over the items (68 / 59) and the decoding through the candidates. Runs from scripts/dev only with scripts/ on the path and kostra_alphabet (the live floor 3) imported first."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/dev/kostra_anneal_heldout.py"]
 commit = "5b336548"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_p5_jobs.txt"]
 data_in_git = false

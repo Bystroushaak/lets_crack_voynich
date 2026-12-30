@@ -6,12 +6,12 @@ id = "sieve_targets"
 date = 2026-10-22
 title = "series of the script scripts/archive/analysis/sieve_targets.py"
 description = "The targets of the sieve of machines (catalog of conditions, 22 Oct 2026, M1 to M27): every fixed finding that can be measured on a generated text, measured on the manuscript in ONE alphabet that a m…"
-zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_targets.py)"
-listy = ["2026-10-23_sieve_targets_bench_e", "2026-10-23_sieve_targets_m28", "2026-10-26_sieve_targets_remotefox"]
+source = "series of runs of the same script (scripts/archive/analysis/sieve_targets.py)"
+runs = ["2026-10-23_sieve_targets_bench_e", "2026-10-23_sieve_targets_m28", "2026-10-26_sieve_targets_remotefox"]
 files = ["sieve_targets_run.txt"]
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 filled = "auto"
 ```

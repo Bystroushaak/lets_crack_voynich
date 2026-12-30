@@ -3,7 +3,7 @@
 ```toml
 name = "alphabet_figure"
 date = 2026-10-07
-datum_zdroj = "git: commit f24286d5, which added the oldest file"
+date_source = "git: commit f24286d5, which added the oldest file"
 family = ""
 what = "One picture of every sign of the transliteration, cut from the scans, to be used as a reference."
 question = "One picture of every sign of the transliteration, cut from the scans, to be used as a reference."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/alphabet_figure.py"]
 commit = "f24286d5"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["alphabet_figure_run.txt"]
 data_in_git = true

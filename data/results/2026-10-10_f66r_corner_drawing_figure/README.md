@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_corner_drawing_figure"
 date = 2026-10-10
-datum_zdroj = "git: commit 0f7216c5, which added the oldest file"
+date_source = "git: commit 0f7216c5, which added the oldest file"
 family = ""
 what = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefo…"
 question = "The drawing in the bottom left corner of f66r, the leaf that shares its sheet with the wheel of f57v: a lying figure, two circles and a cylinder (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18; RemoteFox, 10 Oct 2026: the picture speaks for a missing wheel, it is a lying man with two wheels and a pot beside him)."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f66r_corner_drawing_figure.py"]
 commit = "0f7216c5"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_corner_drawing_figure_run.txt"]
 data_in_git = true

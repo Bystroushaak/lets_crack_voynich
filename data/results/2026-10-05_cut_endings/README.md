@@ -3,7 +3,7 @@
 ```toml
 name = "cut_endings"
 date = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
+date_source = "git: commit 4571bc5f, which added the oldest file"
 family = ""
 what = "Does the ending, or the beginning, sort a word into a class after the cut?"
 question = "docs/FACTS.md P12 (scripts/archive/analysis/grammar_tests2.py, T4) said on the words as written: words with the same ending keep similar company mainly on the right, which is the seam; real languages have it on the left; the ending does not sort a word into a class. A fifth of the written words may be two words, and the cut takes many endings off as words of their own. Does P12 hold on the cut text, and what do real languages show after the same damage?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/cut_endings.py"]
 commit = "4571bc5f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["cut_endings_run.txt"]
 data_in_git = true

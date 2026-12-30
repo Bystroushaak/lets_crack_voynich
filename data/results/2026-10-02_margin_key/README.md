@@ -3,7 +3,7 @@
 ```toml
 name = "margin_key"
 date = 2026-10-02
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Is the column of glyphs in the margin of f49v the line-opening letter written apart?"
 question = "Is the column of glyphs in the margin of f49v the line-opening letter written apart? (T5 of mechanismus.md, 2 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/margin_key.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["margin_key_run.txt"]
 data_in_git = true

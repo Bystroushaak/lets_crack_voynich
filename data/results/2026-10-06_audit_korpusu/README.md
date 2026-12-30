@@ -3,7 +3,7 @@
 ```toml
 name = "audit_korpusu"
 date = 2026-10-06
-datum_zdroj = "git: commit bf736773, which added the oldest file"
+date_source = "git: commit bf736773, which added the oldest file"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "bf736773"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["F1_A_az_E.txt", "F2_F_az_I.txt", "F3_J_az_P_N.txt"]
 data_in_git = true

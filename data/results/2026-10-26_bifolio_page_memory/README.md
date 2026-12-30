@@ -3,7 +3,7 @@
 ```toml
 name = "bifolio_page_memory"
 date = 2026-10-26
-datum_zdroj = "git: commit d2637175, which added the oldest file"
+date_source = "git: commit d2637175, which added the oldest file"
 family = ""
 what = "Page memory across double leaves (I209)"
 question = "I202 by bifolia: is the page's number of e at the gallows (and bare / k-t) set per bifolium, per page, or does it follow the order of reading? (RemoteFox 26 Oct 2026: the pages were rebound, Layfield & Davis 2026b see the bifolium as the unit; I202 measured its memory on the neighbouring page in today's foliation.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/bifolio_page_memory.py"]
 commit = "d2637175"
 verdict = "no"
 result = "no for hands 1 and 2, hand 3 undecided. z +0.5 / +1.3 / +0.1, power 1.00 (check: plant across the double leaf 19 and 18 of 20, page and drift 0 of 20); hand 3 failed the check (12 of 20, 16 pairs). The unit of the setting is the page or the order of writing, not the folio; support for drift in the order of writing (RemoteFox 6 Oct: \"they turned the page wheel by a small number\"). The prediction voynich-24 (the sides of a double leaf similar like neighbouring pages) not met. · I209: Page memory does not go across double leaves: non-adjacent sides of the same double leaf are not more similar in the count of `e` at a gallows than pairs of other double leaves at the same distance (hands 1 and 2); the unit is the page or the order of writing. Hand 3 undecided. (z Bn of the hands +0.5 / +1.3 / +0.1, power 1.00; mean D the same folio 0.152 / 0.092 / 0.129, the same double leaf non-adjacent 0.185 / 0.087 / 0.158, adjacent pages of other double leaves 0.171 / 0.135 / 0.060)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Page memory across double leaves (I209); docs/fakta/fakta.toml I209"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Page memory across double leaves (I209); docs/fakta/fakta.toml I209"
 facts = ["I209"]
 files = ["bifolio_page_memory_run.txt"]
 data_in_git = true

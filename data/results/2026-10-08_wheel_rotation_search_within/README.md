@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_rotation_search_within"
 date = 2026-10-08
-datum_zdroj = "git: commit 98d6702c, which added the oldest file"
+date_source = "git: commit 98d6702c, which added the oldest file"
 family = ""
 what = "Is the seam a turn of the rings of the real wheel?"
 question = "Is the seam a turn of the rings of the wheel of f57v against one another? (RemoteFox, 8 Oct 2026: \"find the letters on the wheel and watch what happens when you rotate it so that different things line up, say the current sign and the last one of the word before, because we know from the statistics that they are tied\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/wheel_rotation_search.py"]
 commit = "98d6702c"
 verdict = ""
 result = "The seam on the real wheel does not come out better than on a wheel with its signs dealt anew: rare cells 61 of 1,050, the shuffled wheels 51.4 on average. The only trace for hand 1: the fourth ring every second place, 908 hits against 582.8 expected on 7,396 seams (shuffled wheels 1.7 to 2.4 %), but it rests on the rule \"the word of the ring gives its first glyph\" (from single signs 17.7 to 35.7 %)."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is the seam a turn of the rings of the real wheel?"
+result_source = "remotefox/remotefox_analyza_kola_pokusy.md: Is the seam a turn of the rings of the real wheel?"
 facts = []
 files = ["wheel_rotation_search_within_run.txt"]
 data_in_git = true

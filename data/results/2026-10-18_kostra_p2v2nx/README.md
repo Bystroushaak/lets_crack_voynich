@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p2v2nx"
 date = 2026-10-18
-datum_zdroj = "git: commit f0e2509a, which added the oldest file"
+date_source = "git: commit f0e2509a, which added the oldest file"
 family = ""
 what = "Floor 2 of the stateful breaker with the skeleton of the wheel (kostra.py): the manuscript unwound onto the places of the wheel, without a key."
 question = "Floor 2 of the stateful breaker with the skeleton of the wheel (kostra.py): the manuscript unwound onto the places of the wheel, without a key. Under a configuration that floor 1 left standing, does the manuscript unwind (every word split into the pieces the device writes at the setting the schedule gives it) better than on a shuffled wheel, and do the unwound words run on into each other as the letters of one running text do?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_unwind.py"]
 commit = "f0e2509a"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["parts_20261018T1758.txt", "write_jobs_run.txt"]
 data_in_git = true

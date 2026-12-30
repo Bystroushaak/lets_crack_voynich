@@ -1,22 +1,22 @@
 # I642: Paragraph Openers (`lines 2..N`) and Mid-Text Benched Gallows (`cXh`) as State Settings (`odstavec_nastaveni`)
 
 ```toml
-kod = "I642"
+code = "I642"
 date = "2026-12-21"
 verdict = "partly"
-teorie = "odstavec_nastaveni"
+theory = "odstavec_nastaveni"
 script = "data/results/2026-12-21_paragraph_bench_settings/paragraph_bench_settings.py"
 plan = "data/results/2026-12-21_paragraph_bench_settings/plan.md"
-vstup = "box.sources.pages (zl, it; Currier B FULL/ODD/EVEN & Currier A FULL; kind='P'); purely text-level (box.sources.wheel.glyphs(2) is used only to draw Panel C of the SVG and does not enter any measurement)"
-vystup = "para_body_results.tsv, bench_switch_results.tsv, para_bench_align_results.tsv, bench_lag_profiles.tsv, paragraph_bench_profiles.svg"
-nuly = "200x WITHIN_PAGE_PARA_SHUF (Part 1); 200x LABEL_SHUF, 200x BARE_MATCHED, 200x TIME_REV (Part 2); 200x para/bench shuffles (Part 3)"
+input = "box.sources.pages (zl, it; Currier B FULL/ODD/EVEN & Currier A FULL; kind='P'); purely text-level (box.sources.wheel.glyphs(2) is used only to draw Panel C of the SVG and does not enter any measurement)"
+output = "para_body_results.tsv, bench_switch_results.tsv, para_bench_align_results.tsv, bench_lag_profiles.tsv, paragraph_bench_profiles.svg"
+nulls = "200x WITHIN_PAGE_PARA_SHUF (Part 1); 200x LABEL_SHUF, 200x BARE_MATCHED, 200x TIME_REV (Part 2); 200x para/bench shuffles (Part 3)"
 control = "Exact real-skeleton PLANT_100 & PLANT_50 across all 3 parts (Part 2 plant retains real bare-gallows anchors, so nominal -15 pp realizes -0.102 on B FULL and -0.056 on EVEN); 3/3 startup sanity checks passed 100% (I255 anchor 13.59x, exact null invariance, max_diff=0)"
-metriky = "S_PARA_6CH, delta_cos_vocab, delta_pf_body; delta_kt_cth, delta_kt_diff, delta_sh_cth, S_4G across W_3W/W_LAG2/W_LINE; cos_align"
-prah = "PLANT_100 >= 196/200 on every primary null (evaluability gate); real >= 196/200 in both ZL and IT"
+metrics = "S_PARA_6CH, delta_cos_vocab, delta_pf_body; delta_kt_cth, delta_kt_diff, delta_sh_cth, S_4G across W_3W/W_LAG2/W_LINE; cos_align"
+threshold = "PLANT_100 >= 196/200 on every primary null (evaluability gate); real >= 196/200 in both ZL and IT"
 seed = 20261221
-prepis = "ZL & IT (two transcriptions of the same sites: transcription independence, not independent replication)"
-meze = "Purely text-level test (wheel geometry does not enter any measure): tests only one surface consequence (a shift >= 5 pp in 6 word-feature proportions on paragraph bodies lines 2..N and realized >= 0.10 post-cth shift on W_3W B FULL), not the wheel-level 'move the beak to X' mechanism itself; Part 2 confirmatory EVEN-only, W_LAG2 (LS), W_LINE, S_4G, Currier A, and Part 3 W_3W are underpowered (not evaluable) under PLANT_100; Part 2 B FULL gate is not independent of real text (anchors retain real bare gallows and include the odd half)"
-poznamka = "Nothing passes (0/10 evaluable primary cells); verdict 'partly' (⚠) reflects lack of control power on pre-registered confirmatory EVEN cells, NOT that part of the theory holds"
+transcription = "ZL & IT (two transcriptions of the same sites: transcription independence, not independent replication)"
+limits = "Purely text-level test (wheel geometry does not enter any measure): tests only one surface consequence (a shift >= 5 pp in 6 word-feature proportions on paragraph bodies lines 2..N and realized >= 0.10 post-cth shift on W_3W B FULL), not the wheel-level 'move the beak to X' mechanism itself; Part 2 confirmatory EVEN-only, W_LAG2 (LS), W_LINE, S_4G, Currier A, and Part 3 W_3W are underpowered (not evaluable) under PLANT_100; Part 2 B FULL gate is not independent of real text (anchors retain real bare gallows and include the odd half)"
+note = "Nothing passes (0/10 evaluable primary cells); verdict 'partly' (⚠) reflects lack of control power on pre-registered confirmatory EVEN cells, NOT that part of the theory holds"
 ```
 
 ## 1. Question & Pre-registration

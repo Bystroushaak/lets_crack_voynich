@@ -3,7 +3,7 @@
 ```toml
 name = "line_boxes"
 date = 2026-10-05
-datum_zdroj = "git: commit 31bc533d, which added the oldest file"
+date_source = "git: commit 31bc533d, which added the oldest file"
 family = ""
 what = "Where on the scan does every line of the transliteration stand?"
 question = "Where on the scan does every line of the transliteration stand? (RemoteFox, 5 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/line_boxes.py"]
 commit = "31bc533d"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["line_boxes_run.txt"]
 data_in_git = true

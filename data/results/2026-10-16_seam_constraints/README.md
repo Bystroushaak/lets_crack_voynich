@@ -3,7 +3,7 @@
 ```toml
 name = "seam_constraints"
 date = 2026-10-16
-datum_zdroj = "git: commit 223ed9de, which added the oldest file"
+date_source = "git: commit 223ed9de, which added the oldest file"
 family = ""
 what = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched?"
 question = "Which whole families of wheel machines can the seam table of the manuscript rule out, before any key is searched? (RemoteFox, 16 Oct 2026: \"the opposite of bruteforce ... you look at the wheel and the manuscript ... you set it up as constraints and then you cut off whole families and branches that do not satisfy those constraints or cannot satisfy them\"; \"from the table of seams alone one can already deduce what it cannot be\".)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/seam_constraints.py"]
 commit = "223ed9de"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["seam_constraints_jobs.txt", "seam_constraints_run.txt"]
 data_in_git = true

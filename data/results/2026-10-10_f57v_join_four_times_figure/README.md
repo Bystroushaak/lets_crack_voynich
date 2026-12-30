@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_join_four_times_figure"
 date = 2026-10-10
-datum_zdroj = "git: commit 84ad5af7, which added the oldest file"
+date_source = "git: commit 84ad5af7, which added the oldest file"
 family = ""
 what = "The join that ring 1 of the wheel of f57v shows over the signs 170 and 171 of every copy of the row (images/teorie/f57v_spoj_ctyrikrat.jpg) and the count behind it."
 question = "Over 171 ring 1 has okey, otey, okeey and the marks o k (trials 11 and 14 of the working page). What stands right before them, and is the pair the end of a word followed by the start the text gives after such an end?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/f57v_join_four_times_figure.py"]
 commit = "84ad5af7"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_join_four_times_figure_run.txt"]
 data_in_git = true

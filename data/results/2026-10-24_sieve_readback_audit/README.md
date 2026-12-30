@@ -6,8 +6,8 @@ id = "sieve_readback_audit"
 date = 2026-10-24
 title = "series of the script scripts/archive/analysis/sieve_readback_audit.py"
 description = "Is the readback cut of the sieve (sieve_axes.judge_readback, measure 2) a property of the machines or of the way the measure is built?"
-zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_readback_audit.py)"
-listy = ["2026-10-24_sieve_readback_audit_control", "2026-10-24_sieve_readback_audit_control_designed", "2026-10-24_sieve_readback_audit_examples", "2026-10-24_sieve_readback_audit_measure", "2026-10-24_sieve_readback_audit_measure_designed", "2026-10-24_sieve_readback_audit_sample"]
+source = "series of runs of the same script (scripts/archive/analysis/sieve_readback_audit.py)"
+runs = ["2026-10-24_sieve_readback_audit_control", "2026-10-24_sieve_readback_audit_control_designed", "2026-10-24_sieve_readback_audit_examples", "2026-10-24_sieve_readback_audit_measure", "2026-10-24_sieve_readback_audit_measure_designed", "2026-10-24_sieve_readback_audit_sample"]
 files = []
 filled = "auto"
 ```

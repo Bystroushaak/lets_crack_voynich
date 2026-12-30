@@ -3,7 +3,7 @@
 ```toml
 name = "minim_agreement"
 date = 2026-10-26
-datum_zdroj = "git: commit 863bcd56, which added the oldest file"
+date_source = "git: commit 863bcd56, which added the oldest file"
 family = ""
 what = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page?"
 question = "Does ZL count the minims (the i strokes) as RemoteFox reads them from the page? Word by word on f49v and f66r."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/minim_agreement.py"]
 commit = "863bcd56"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["minim_agreement_run.txt"]
 data_in_git = true

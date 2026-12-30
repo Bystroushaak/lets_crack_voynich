@@ -3,7 +3,7 @@
 ```toml
 name = "machines_appended"
 date = 2026-10-03
-datum_zdroj = "git: commit b5113a7f, which added the oldest file"
+date_source = "git: commit b5113a7f, which added the oldest file"
 family = ""
 what = "Does a large leaf, an appendage or a longer disc close the holes of machine S1?"
 question = "Do machines built on the two layers of the vocabulary close the holes of S1? (RemoteFox, 3 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/machines_appended.py"]
 commit = "b5113a7f"
 verdict = ""
 result = "the hole is closed by none of the machines S4 to S8 (weak for the popularity of the sheet from the scribe's choice, one strength tried). The best is S5a: 3,064 different words, 42 % once (S1 2,108 and 34 %, manuscript 65 to 68 %). Words once are repaired only by the glossary S8 (64 %), but it falls on locality (own repeated word 0.28 per document against 0.01 to 0.07)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does a large leaf, an appendage or a longer disc close the holes of machine S1?"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does a large leaf, an appendage or a longer disc close the holes of machine S1?"
 facts = []
 files = ["examples.json", "machines.err", "machines.log", "reference.json", "runs.jsonl", "summary_run.txt", "tables_run.txt"]
 data_in_git = false

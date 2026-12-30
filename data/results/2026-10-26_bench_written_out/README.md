@@ -3,7 +3,7 @@
 ```toml
 name = "bench_written_out"
 date = 2026-10-26
-datum_zdroj = "git: commit 4bda916b, which added the oldest file"
+date_source = "git: commit 4bda916b, which added the oldest file"
 family = ""
 what = "Bench or written-out `e` in the same word (I218)"
 question = "Bench or written-out e: why are the same e drawn once as a bench (ckhy) and elsewhere written out (keey, kedy)?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/lavice/bench_written_out.py"]
 commit = "4bda916b"
 verdict = "with reservations"
 result = "across pages it holds weakly, the continuation does not choose the form. Interword page correlation (the form of the same word shifts on a page together with other words): z +4.86 / +2.46 / +3.86, the check passed (plant 0.2 z 4.2; 0.4 z 15.2), power at half of plant 0.2 only 0.19. Mutual information of the form with the page given the word z +2.5 / +2.3 / +2.7, the check failed. Continuation (no page in the key): z −0.01 / +2.37 / +1.61, the check passed, no / weak / no. · I218: The choice of bench against written-out `e` in the same word goes weakly across pages, the continuation (`y` / `dy`) does not choose it. The form is chosen most strongly by the prefix: it is carried by the place of the bench stroke (`ee`/`sh`) in the prefix, graded (stroke at the end of the prefix > stroke earlier > none); the reading \"prefix = state of the cipher\" was not confirmed (in the group without a stroke `qo`/`o`/`y`/`l` the prefix in hands 1, 2 chooses nothing). A bench at the beginning of the word is not explained by the joining of the stroke. (page correlation z +4.86 / +2.46 / +3.86 (the check passed, power 0.19 at half of plant 0.2); MI given the word z +2.5 / +2.3 / +2.7 (the check failed); continuation z −0.01 / +2.37 / +1.61; prefix z +3.5 / +20.4 / +24.5 (K1 0.6 and 0.8 passed, K2 clean); bench stroke anywhere in the prefix z +3.7 / +32.9 / +35.3; share of benches: stroke at the end 0.88 / 0.96 / 0.95, stroke earlier (`cho`, `sho`) 0.81 / 0.50 / 0.49, no stroke 0.32 / 0.08 / 0.05, word beginning 0.91 / 0.50 / 0.28)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench or written-out `e` in the same word (I218); docs/fakta/fakta.toml I218"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench or written-out `e` in the same word (I218); docs/fakta/fakta.toml I218"
 facts = ["I218"]
 files = ["bench_written_out_run.txt"]
 data_in_git = true

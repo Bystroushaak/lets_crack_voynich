@@ -3,7 +3,7 @@
 ```toml
 name = "seam_ring_place_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit a686b759, which added the oldest file"
+date_source = "git: commit a686b759, which added the oldest file"
 family = "seam_ring_place"
 what = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?"
 question = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet? I75 and I81 again in the canon, and the key-free side of a rule of turns whose input is a ring other than the row (RemoteFox 22 Oct 2026: s and the a family are on the wheel; \"prevword does not turn after them\" is our model, input and output on the row of seventeen, not the wheel)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/seam_ring_place.py"]
 commit = "a686b759"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["seam_ring_place_remotefox_run.txt"]
 data_in_git = true

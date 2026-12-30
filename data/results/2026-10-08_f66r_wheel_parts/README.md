@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_wheel_parts"
 date = 2026-10-08
-datum_zdroj = "git: commit 364fce17, which added the oldest file"
+date_source = "git: commit 364fce17, which added the oldest file"
 family = ""
 what = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_ko…"
 question = "The words of the column of words of f66r cut into their parts by the rules of the project, and every part joined by a line to the places of the wheel of f57v where it stands, for remotefox_analyza_kola.md (images/teorie/f66r_casti_slov_cary_na_kolo.jpg). The same sheet as f66r_wheel_lines.py (the wheel on the left, the leaf on the right), but nothing is chosen by hand: the parts and the places follow from the rules."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f66r_wheel_parts.py"]
 commit = "364fce17"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_wheel_parts_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "a_family"
 date = 2026-10-09
-datum_zdroj = "git: commit c337d8fa, which added the oldest file"
+date_source = "git: commit c337d8fa, which added the oldest file"
 family = ""
 what = "Is `a` with its strokes and its closing sign one sign?"
 question = "Is `a` with its strokes and its closing sign one sign? (RemoteFox, 9 Oct 2026: \"aiin and ain are most likely signs of their own, and so are air and aiir\"; on ring 4 of the wheel of f57v `ar` and `aiin` stand among the single signs.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/a_family.py"]
 commit = "c337d8fa"
 verdict = ""
 result = "P52: `a` with strokes and an end as one family of signs (theory of RemoteFox): after `a` stand none to three strokes `i` and one of the ends `n`, `r`, `l`, `m`; that table holds almost all the `a` of the book"
-zdroj_vysledku = "docs/fakta/fakta.toml P52"
+result_source = "docs/fakta/fakta.toml P52"
 facts = ["P52"]
 files = ["a_family_run.txt"]
 data_in_git = true

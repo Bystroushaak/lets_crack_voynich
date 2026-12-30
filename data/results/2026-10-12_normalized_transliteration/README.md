@@ -3,7 +3,7 @@
 ```toml
 name = "normalized_transliteration"
 date = 2026-10-12
-datum_zdroj = "git: commit cca3efe8, which added the oldest file"
+date_source = "git: commit cca3efe8, which added the oldest file"
 family = ""
 what = "The transliteration without the signs RemoteFox read off the scans as other signs (12."
 question = "The transliteration without the signs RemoteFox read off the scans as other signs (12 Oct 2026, page remotefox_abeceda.md): a copy of ZL3b-n.txt in the same format, with those signs written as what they are."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/normalized_transliteration.py"]
 commit = "cca3efe8"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["normalized_transliteration_run.txt"]
 data_in_git = true

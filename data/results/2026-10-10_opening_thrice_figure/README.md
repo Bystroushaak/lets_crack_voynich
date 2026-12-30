@@ -3,7 +3,7 @@
 ```toml
 name = "opening_thrice_figure"
 date = 2026-10-10
-datum_zdroj = "git: commit 26bccd25, which added the oldest file"
+date_source = "git: commit 26bccd25, which added the oldest file"
 family = ""
 what = "The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg)."
 question = "Ring 3 begins daiin otey ofchey after its start bar. Line f66r.50 opens a paragraph with pdaiin oteedy opchedy and line f86v5.7 with pdaiin qoteedy opchey. How do the three writings look next to each other?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/opening_thrice_figure.py"]
 commit = "26bccd25"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["opening_thrice_figure_run.txt"]
 data_in_git = true

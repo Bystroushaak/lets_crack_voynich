@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_part_gate"
 date = 2026-10-19
-datum_zdroj = "git: commit 8ea0e3d9, which added the oldest file"
+date_source = "git: commit 8ea0e3d9, which added the oldest file"
 family = ""
 what = "Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
 question = "every word of the manuscript is cut by word_parts.split into start (prefix), core and ending. For every bin (starts, cores, endings), for every ring and the whole wheel: what share of the types and of the tokens of the bin is the text of some item, at three levels: exact the part equals the text of an item, the free variants merged on both sides (corpus `merged`: t = k, f = p, sh = ch, cth = ckh, cfh = cph, i runs = i, so ain = aiin) canon the same after the canon of the alphabet (canon_alphabet.to_wheel: ch = e e, bench gallows = k e e, g = m, bare c, h, I = e, j = d, b = i n, u = a n), as kostra / fingerprints use it pair canon, or the concatenation of two neighbouring items of one ring (…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/wheel_part_gate.py"]
 commit = "8ea0e3d9"
 verdict = "no"
 result = "no. The whole wheel covers words A 0.334 / 0.336 / 0.485 (exact / canon / pairs) at null 0.359 / 0.365 / 0.523 (±0.05 to 0.08), B 0.363 / 0.363 / 0.433 at null 0.402 / 0.406 / 0.477, that is under the null; check 1.000, with 5% noised glyphs 0.857 to 0.910. By bins (wheel, canon): starts 4 of 6 types (`q`, `qo` missing), tokens 0.812 A / 0.673 B; cores types 0.032 / 0.026, tokens 0.431 / 0.601 only thanks to the one-sign `k`, `ch`=`sh` (null 0.448 / 0.615); endings types 0.333, tokens 0.512 / 0.527 (pairs 0.880 / 0.689); the wheel does not carry `kee` (`ckh`, `kch`; 1,206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, endings `edy`, `eey`, `ey`. The only ring above the null is 3 (A 0.277 against 0.151, z 2.2; pairs 0.345, z 2.8; B z 1.6), weak."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
 facts = []
 files = ["wheel_part_gate_run.txt"]
 data_in_git = true

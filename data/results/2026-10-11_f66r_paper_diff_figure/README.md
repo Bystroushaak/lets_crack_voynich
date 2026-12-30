@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_paper_diff_figure"
 date = 2026-10-11
-datum_zdroj = "git: commit b3c284e4, which added the oldest file"
+date_source = "git: commit b3c284e4, which added the oldest file"
 family = ""
 what = "The places of the leaf f66r where the transliteration RemoteFox made himself from paper (papir_prepis.txt, the page remotefox_f66r_alt_prepis.md) parts from the ZL transliteration, cut from the scan…"
 question = "The places of the leaf f66r where the transliteration RemoteFox made himself from paper (papir_prepis.txt, the page remotefox_f66r_alt_prepis.md) parts from the ZL transliteration, cut from the scan and enlarged, one picture for each group of differences on the page; under every cut both readings."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f66r_paper_diff_figure.py"]
 commit = "b3c284e4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_paper_diff_figure_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_s3c_nonsh_indicator"
 date = 2026-10-21
-datum_zdroj = "git: commit 6afb2346, which added the oldest file"
+date_source = "git: commit 6afb2346, which added the oldest file"
 family = "hruba_old"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "6afb2346"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_s3c_nonsh_indicator_jobs.txt"]
 data_in_git = false

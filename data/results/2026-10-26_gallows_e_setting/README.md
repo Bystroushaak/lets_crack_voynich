@@ -3,7 +3,7 @@
 ```toml
 name = "gallows_e_setting"
 date = 2026-10-26
-datum_zdroj = "git: commit 8ef06b16, which added the oldest file"
+date_source = "git: commit 8ef06b16, which added the oldest file"
 family = ""
 what = "Count of `e` at a gallows as a setting, experiment 28 (I202)"
 question = "Is the number of e at the gallows a setting (held between words for a line or a page, the same word another core) or part of the page's vocabulary? A setting changes per line or per page and holds between words; content does not."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/gallows_e_setting.py"]
 commit = "8ef06b16"
 verdict = ""
 result = "the count of `e` is a property of the page, not of the line; setting or vocabulary, not distinguished. It holds also for the same word without `e`, shifts different words of the page together and has memory only for the neighbouring page; the choice of `k`/`t` goes with it, so the page sets the core as a whole. The turn of a folio is neither a jump nor a continuity above the resolution."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Count of `e` at a gallows as a setting, experiment 28 (I202)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Count of `e` at a gallows as a setting, experiment 28 (I202)"
 facts = []
 files = ["gallows_e_setting_run.txt"]
 data_in_git = true

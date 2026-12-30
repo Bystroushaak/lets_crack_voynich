@@ -3,7 +3,7 @@
 ```toml
 name = "grammar_tables"
 date = 2026-10-09
-datum_zdroj = "git: commit 788f2621, which added the oldest file"
+date_source = "git: commit 788f2621, which added the oldest file"
 family = ""
 what = "Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9."
 question = "Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9 Oct 2026: \"give me grammar tables ... I want to see what the prefixes are, what the roots, what the endings; at those seams what can follow what. First give me an ascii version\"; and: \"can it be done from the hand that wrote the wheel and the leaf opposite?\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/grammar_tables.py"]
 commit = "788f2621"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["grammar_tables_run.txt"]
 data_in_git = true

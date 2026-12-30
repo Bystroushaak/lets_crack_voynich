@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_units_s2_cap1"
 date = 2026-10-20
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "hruba_old"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_units_s2_cap1_jobs.txt"]
 data_in_git = true

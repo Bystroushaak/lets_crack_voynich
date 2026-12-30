@@ -3,7 +3,7 @@
 ```toml
 name = "q_origin_seeded"
 date = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, which added the oldest file"
+date_source = "git: commit 1cf09888, which added the oldest file"
 family = "q_origin"
 what = "Where does the scribe get q at the start of a word?"
 question = "Where does the scribe get q at the start of a word? On the wheel q stands only in the item qokar (ring 1); in the manuscript q stands first in its word (q o ... in nearly all), and the sieve of machines needs a mechanism that writes it (sieve_grammar.py, scribe axis q: none / prefix_o / y_to_qo; theory odkud_q). Five hypotheses side by side, none chosen (RemoteFox 22 Oct 2026: test them all):"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/q/q_origin.py"]
 commit = "1cf09888"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["q_origin_seeded_run.txt"]
 data_in_git = true

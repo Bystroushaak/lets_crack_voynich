@@ -6,8 +6,8 @@ id = "solver"
 date = 2026-10-21
 title = "reverse solver"
 description = "not written"
-zdroj = "docs/distributed/rodiny/rodiny.toml"
-listy = ["2026-10-21_solver_kolo_check", "2026-10-21_solver_kolo_check_frame_tries", "2026-10-21_solver_kolo_check_sieve_tries", "2026-10-21_solver_kolo_check_tries", "2026-10-21_solver_kolo_narrow17", "2026-10-22_solver_kolo_motion", "2026-10-22_solver_kolo_motion_check"]
+source = "docs/distributed/rodiny/rodiny.toml"
+runs = ["2026-10-21_solver_kolo_check", "2026-10-21_solver_kolo_check_frame_tries", "2026-10-21_solver_kolo_check_sieve_tries", "2026-10-21_solver_kolo_check_tries", "2026-10-21_solver_kolo_narrow17", "2026-10-22_solver_kolo_motion", "2026-10-22_solver_kolo_motion_check"]
 files = []
 filled = "auto"
 ```

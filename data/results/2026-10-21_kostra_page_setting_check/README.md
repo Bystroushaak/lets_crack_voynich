@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_page_setting_check"
 date = 2026-10-21
-datum_zdroj = "git: commit f9cbc9b7, which added the oldest file"
+date_source = "git: commit f9cbc9b7, which added the oldest file"
 family = ""
 what = "Floor 2, measure v3, k 0, seamnone, form B: the true wheel k4c23signs2signrnearest gives d -0.392, its null wheels about -0.05, with the same 59 settings each."
 question = "Floor 2, measure v3, k 0, seamnone, form B: the true wheel k4c23signs2signrnearest gives d -0.392, its null wheels about -0.05, with the same 59 settings each. Which of two explanations holds? (a) freedom: the 59 substitution tables of the true wheel differ more among themselves than those of the null wheels, so the free setting per page has more real choice and fits noise; (b) pages: the tables of the true wheel really fit single pages (a page has its own turn)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_page_setting_check.py"]
 commit = "f9cbc9b7"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_page_setting_check_run.txt"]
 data_in_git = true

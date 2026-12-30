@@ -3,7 +3,7 @@
 ```toml
 name = "line_end_shift"
 date = 2026-10-05
-datum_zdroj = "git: commit e1b6dbbc, which added the oldest file"
+date_source = "git: commit e1b6dbbc, which added the oldest file"
 family = ""
 what = "Is a sign added at the end of a line, or do other words stand there?"
 question = "Is a glyph added or swapped at the end of a line, or do other words stand there? (RemoteFox, 5 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/line_end_shift.py"]
 commit = "e1b6dbbc"
 verdict = ""
 result = "the total of the family at the end of the line fits, but it does not prove the substitution of `m` for `r` or `l` (corrected the same day, see the next write-up). Family 270 against 275 inside; the form on `-m` 114 against 6."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is a sign added at the end of a line, or do other words stand there?"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is a sign added at the end of a line, or do other words stand there?"
 facts = []
 files = ["line_end_shift_run.txt"]
 data_in_git = true
