@@ -1,0 +1,16 @@
+reading	set	n	false_positive_rate	detected_plus_small	detected_plus_big
+default	a_all_loci	1029	0.04	0.97	1.00
+default	b_pictures	731	0.02	0.83	1.00
+default	c_type_Lz_pictures	299	0.03	0.48	0.99
+default	c_type_Lf_pictures	194	0.01	0.32	0.96
+default	d_one_word_pictures	651	0.03	0.88	1.00
+zl	a_all_loci	1029	0.06	0.94	1.00
+zl	b_pictures	731	0.03	0.85	1.00
+zl	c_type_Lz_pictures	299	0.02	0.52	0.99
+zl	c_type_Lf_pictures	194	0.02	0.28	0.96
+zl	d_one_word_pictures	651	0.05	0.88	1.00
+it	a_all_loci	883	0.07	0.95	1.00
+it	b_pictures	724	0.04	0.84	1.00
+it	c_type_Lz_pictures	299	0.05	0.49	1.00
+it	c_type_Lf_pictures	195	0.06	0.23	0.98
+it	d_one_word_pictures	625	0.03	0.82	1.00

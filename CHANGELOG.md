@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 30 Dec 2026
 
+- 16:00 · **I693: about two thirds of the labels beside drawings start with `o`** (65.7 % of 731, three times words of the same length on the same page; zodiac 76.6 %); only the first word of a label, later words are like the text. The 69 % in the article and 53.5 % in an outside triage were other sets. → `data/results/2026-12-30_labels_start_with_o/README.md`
 - 00:36 · **I680 narrowed after an outside review (issue #21): inside a line `t` grows along the line in B and in A, about 2 points a word; that the count of earlier gallows words drives it does not hold, in B only the word just before adds to it.** The fall of `ee` with earlier gallows words holds (−3.73 at a fixed place, z −4.7). Corrected along with it: B2, I96, I388, Properties, Where we are. → `data/results/2026-12-30_i680_place_or_gallows/README.md`
 ## 29 Dec 2026
 
