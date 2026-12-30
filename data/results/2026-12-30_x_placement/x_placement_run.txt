@@ -1,0 +1,224 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL); single words read by RemoteFox from data/remotefox_word_readings.tsv (sha256 28d27d7a8b41)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+207 pages, 4130 lines, 35050 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none
+
+words with x in the text of paragraphs (f57v out): 22 on 15 pages: f46r, f55r, f66r, f94r, f104r, f105r, f105v, f106v, f107r, f108r, f108v, f111r, f113v, f114v, f115v
+same pages, all words: f46r 163, f55r 124, f66r 289, f94r 79, f104r 448, f105r 379, f105v 399, f106v 444, f107r 487, f108r 494, f108v 581, f111r 624, f113v 502, f114v 376, f115v 410
+
+== 1. Every x word in the text of paragraphs ==
+page   hand section  para line/L  word/n  word           before         after          line starts    paragraph starts
+f46r   2    herbal      1  1/5     5/13  chepchx        dy             yfcheky        pcheocphy      pcheocphy
+f46r   2    herbal      1  2/5    11/13  xor            shedy          aiin           sodaiin        pcheocphy
+f46r   2    herbal      2  2/3     1/14  xol            -              shol           xol            tedy
+f55r   2    herbal      2  2/7     4/8   xar            chek           odas           dchykey        tchedar
+f55r   2    herbal      2  2/7     6/8   xaloeees       odas           cpheody        dchykey        tchedar
+f66r   5    text        2  6/6     5/9   axor           chky           akar           ol             tocpheey
+f66r   5    text        3  3/4     5/10  chxar          kcheody        daly           dorshedy       pchof
+f94r   3    herbal      1  7/9     8/10  xockhhy        o              olkain         pchedar        tchedy
+f104r  3    stars      10  1/2    11/11  cholxy         taiin          -              pchol          pchol
+f105r  3    stars       9  1/4     3/13  shx            lchl           ar             kodeey         kodeey
+f105v  3    stars       5  2/2    10/11  rokaix         kchey          am             ycheey         pchor
+f105v  3    stars       8  3/4     2/11  arxor          sheoe          eesy           sheoe          kchdaldy
+f106v  3    stars      10  3/4     4/9   oeesysarx      qody           okeey          otaiin         psheody
+f107r  3    stars       9  3/4     1/10  salxar         -              shy            salxar         pair
+f108r  3    stars       1  1/4     5/11  todaihx        okchdpchy      opar           teodeeor       teodeeor
+f108v  3    stars       2  2/2    10/10  kedarxy        okeedy         -              oeeedain       polaiin
+f111r  3    stars       2 16/30    6/19  ox             oteey          o              daiin          dain
+f111r  3    stars       2 20/30   11/14  oxar           oikhy          aiin           so             dain
+f113v  3    stars       9  1/5     5/12  oihox          kaiin          arash          paiir          paiir
+f114v  3    stars       6  1/2     9/9   ?shxam         qoto           -              dorkcheky      dorkcheky
+f115v  3    stars       6  2/3     3/10  lxor           qokeedy        xoiin          yshedy         pchodain
+f115v  3    stars       6  2/3     4/10  xoiin          lxor           choto          yshedy         pchodain
+
+the lines whole:
+f46r.1    (para 1, line 1 of 5): pcheocphy qotedy chety dy [chepchx] yfcheky osaiin shee qoteol daiin shee dy daly
+f46r.2    (para 1, line 2 of 5): sodaiin sheeoly qoor sheo teoly chckhy daiin shck sheet shedy [xor] aiin sheckhy
+f46r.7    (para 2, line 2 of 3): [xol] shol qokaiin ytchdy qokchdy s ar chdy cthy otedy chedy qokar chcthy m
+f55r.8    (para 2, line 2 of 7): dchykey char chek [xar] odas xaloeees cpheody qokeeody
+f55r.8    (para 2, line 2 of 7): dchykey char chek xar odas [xaloeees] cpheody qokeeody
+f66r.62   (para 2, line 6 of 6): ol cheeky daiir chky [axor] akar sh y daiin
+f66r.65   (para 3, line 3 of 4): dorshedy okar shedy kcheody [chxar] daly fchdar cheor aly ry
+f94r.7    (para 1, line 7 of 9): pchedar oraiin cheor kas or als o [xockhhy] olkain am
+f104r.34  (para 10, line 1 of 2): pchol ksheody qokeshedy qokal chedy qokaiin otaiin cheody qokal taiin [cholxy]
+f105r.31  (para 9, line 1 of 4): kodeey lchl [shx] ar aiijy cpheesy okal lkedy lkar chedy qokaiin or fchoky
+f105v.19  (para 5, line 2 of 2): ycheey aiin otleey lkaiir cheeo taiin okeed ail kchey [rokaix] am
+f105v.27  (para 8, line 3 of 4): sheoe [arxor] eesy qopcheo ain orkchdy daiin oteedy ko lkair otaiilody
+f106v.30  (para 10, line 3 of 4): otaiin okochey qody [oeesysarx] okeey oteedy ksheody qokeedy qotokody
+f107r.32  (para 9, line 3 of 4): [salxar] shy qokaiin okal qockhedy okr aiin otar qocthy rolky
+f108r.1   (para 1, line 1 of 4): teodeeor qopchety okeeoly okchdpchy [todaihx] opar yo lpair ody otedy kedydy
+f108v.6   (para 2, line 2 of 2): oeeedain chey lokeey lchedy loety qokeedy qokeey qokar okeedy [kedarxy]
+f111r.21  (para 2, line 16 of 30): daiin okar ain teey oteey [ox] o r shey chey ky deedy cheo dain sheet ar al l cheotydy
+f111r.25  (para 2, line 20 of 30): so sheor okeedy oteeey qokeey qokeeo s chedar alal oikhy [oxar] aiin odaiin chody
+f113v.28  (para 9, line 1 of 5): paiir oteey l kaiin [oihox] arash opheey cphedy opcheody okalchdy qotol oky
+f114v.18  (para 6, line 1 of 2): dorkcheky cheo aiin qotaiin otody qokalsheody choypshedy qoto [?shxam]
+f115v.19  (para 6, line 2 of 3): yshedy qokeedy [lxor] xoiin choto keeody qoteody dain qokchedy ralom
+f115v.19  (para 6, line 2 of 3): yshedy qokeedy lxor [xoiin] choto keeody qoteody dain qokchedy ralom
+
+== labels and circular texts with x (described, not measured) ==
+f66r.25    label  L0  hand 5 x (f66r column)
+f66r.39    label  L0  hand 5 x (f66r column)
+f66r.47    label  L0  hand 5 x (f66r column)
+fRos.14    label  L0  hand 4 ddsschx
+fRos.29    label  L0  hand 4 dxar
+fRos.71    label  L0  hand 4 soshxor
+fRos.105   label  L0  hand 4 xoltedy
+fRos.36    circle Cc  hand 4 opalxy
+fRos.62    circle Cc  hand 4 x
+fRos.94    circle Cc  hand 4 xasashe
+fRos.94    circle Cc  hand 4 xar
+fRos.122   circle Cc  hand 4 xdar
+
+== 2./3. x against words from the same pages (10000 draws) ==
+measure              x       null mean  null 5-95 %      z      one-sided p (predicted direction)
+line in paragraph      0.454      0.467   0.376-0.559    -0.24   0.5934 (higher)
+paragraph length       6.591      6.654   5.000-8.136    -0.07   0.5502 (higher)
+word in line           0.496      0.501   0.398-0.601    -0.07   0.5308 (higher)
+first line share       0.273      0.252   0.091-0.409    +0.23   0.6990 (lower)
+also: on the last line of its paragraph 3 of 22, last word of the line 3, first word 2, single-line paragraphs 0
+the same over all words of these pages: last line 0.167, last word 0.100, first word 0.100, single-line 0.000
+weighted by the x pages: last line 0.168, last word 0.101, first word 0.101, single-line 0.000
+
+== control: planted marks (1000 sets of 22, same pages, null as above) ==
+plant                           line in paragraph    paragraph length        word in line    first line share   (power = share beyond the null's 95th percentile; mean of the set)
+last line      strength 1.0        1.000 ( 0.890)      0.011 ( 6.005)      0.049 ( 0.504)      1.000 ( 0.000)
+last line      strength 0.5        0.972 ( 0.680)      0.026 ( 6.343)      0.050 ( 0.501)      0.518 ( 0.122)
+long paragraph strength 1.0        0.055 ( 0.469)      1.000 ( 9.545)      0.052 ( 0.496)      0.301 ( 0.160)
+long paragraph strength 0.5        0.043 ( 0.463)      0.497 ( 8.039)      0.063 ( 0.498)      0.130 ( 0.211)
+line end       strength 1.0        0.191 ( 0.503)      0.048 ( 6.530)      1.000 ( 0.945)      0.091 ( 0.233)
+line end       strength 0.5        0.101 ( 0.485)      0.038 ( 6.583)      0.970 ( 0.724)      0.057 ( 0.246)
+
+== negative control: rare word types (15-30 words on 10-20 pages) and words with g ==
+127 types, e.g. aiir, aly, aral, ary, chain, cham, chdaiin, chdal, chdar, cheal, checthy, ched
+measure              types with p <= 0.05 (predicted direction)   z of types: 5 / 50 / 95 %   x's z   types with z beyond x's
+line in paragraph     13 of 127 (0.102)                  -2.36 / +0.13 / +1.92      -0.24   76 (0.598)
+paragraph length       9 of 127 (0.071)                  -1.60 / +0.30 / +1.70      -0.07   84 (0.661)
+word in line          28 of 127 (0.220)                  -3.67 / +0.21 / +4.03      -0.07   71 (0.559)
+first line share      15 of 127 (0.118)                  -2.04 / -0.44 / +2.28      +0.23   87 (0.685)
+words with g: 116 on 73 pages: line in paragraph 0.458 (null 0.467, z -0.39, p 0.6458); paragraph length 7.974 (null 7.903, z +0.25, p 0.4093); word in line 0.836 (null 0.500, z +12.66, p 0.0000); first line share 0.172 (null 0.193, z -0.58, p 0.3278)
+
+== exploratory (not registered): do x words come together? (10000 draws of words from the same pages) ==
+pairs on one line                        x 2   null mean 0.356, 95 % 1, p(null >= x) 0.0389
+pairs within 2 lines of one paragraph    x 3   null mean 1.320, 95 % 3, p(null >= x) 0.1207
+pairs of neighbouring words              x 1   null mean 0.065, 95 % 1, p(null >= x) 0.0631
+
+== 4. the lines with x against other lines of the same pages (10000 draws; the x word / one random word left out) ==
+per word              x lines   null mean   null 5-95 %       two-sided p
+units                   4.099      3.944    3.692-4.195       0.3146
+q                       0.172      0.140    0.094-0.188       0.2622
+benches                 0.049      0.038    0.016-0.065       0.4482
+e-runs (ee+)            0.179      0.148    0.103-0.196       0.2648
+x words themselves: units 4.36, q 0, benches 1, e-runs 2
+
+
+######## NEIGHBOURHOOD (second wave, 30 Dec 2026; descriptive, many comparisons, not registered) ########
+
+== N0. between pages: x against random words of the whole of language B and of hand 3 (10000 draws) ==
+language B 22 x words  paragraph length (lines)           x   6.59  null   8.11  share of draws >= x 0.864
+language B 22 x words  words before it in its paragraph   x  36.36  null  39.45  share of draws >= x 0.579
+hand 3     15 x words  paragraph length (lines)           x   7.20  null   6.78  share of draws >= x 0.380
+hand 3     15 x words  words before it in its paragraph   x  44.20  null  35.19  share of draws >= x 0.223
+words: A 11321, B 23179; x words A 0, B 22; at the rate of B, A would have 10.7; chance that all 22 fall in B by the share of words: 0.00016
+hand -: 461 words of B (0.020), x words 0, P(>= 0) 1.0000
+hand 2: 10843 words of B (0.468), x words 5, P(>= 5) 0.9947
+hand 3: 10967 words of B (0.473), x words 15, P(>= 15) 0.0398
+hand 4: 39 words of B (0.002), x words 0, P(>= 0) 1.0000
+hand 5: 869 words of B (0.037), x words 2, P(>= 2) 0.1989
+
+== N1. the place of x in its word and N2. the glyph before and after it (10000 draws of a glyph of the same page) ==
+22 x glyphs; null = a random glyph of the same page; right: the same shares for signs of the row on the x pages, weighted like x
+share                       x      null   5-95 %        p(two-sided)       l      d      r      k      t      p      f
+first in word               0.273   0.209  0.091-0.364   0.6086         0.193  0.191  0.065  0.147  0.184  0.409  0.329
+inside the word             0.409   0.576  0.409-0.727   0.1722         0.297  0.755  0.163  0.839  0.798  0.554  0.588
+last in word                0.318   0.209  0.091-0.364   0.3164         0.486  0.053  0.748  0.013  0.018  0.035  0.078
+alone                       0.000   0.006  0.000-0.045   1.0000         0.024  0.000  0.024  0.000  0.000  0.002  0.005
+after it o or a             0.591   0.156  0.045-0.273   0.0002         0.098  0.326  0.157  0.415  0.371  0.283  0.268
+before it l or r            0.273   0.039  0.000-0.136   0.0002         0.004  0.029  0.007  0.165  0.016  0.043  0.111
+before it the word start    0.273   0.215  0.091-0.364   0.6594         0.217  0.192  0.089  0.147  0.184  0.410  0.334
+after it the word end       0.318   0.215  0.091-0.364   0.3562         0.510  0.053  0.771  0.013  0.018  0.037  0.083
+glyph before x: start 6, l 3, r 3, o 3, ch 2, sh 2, a 1, i 1, h 1
+glyph after x:  end 7, o 7, a 6, y 2
+expected before a random glyph of these pages: start 4.7, e 2.7, o 2.6, a 2.1, d 1.8, i 1.7, k 1.4, ch 1.3, t 0.7, q 0.7
+expected after a random glyph of these pages: end 4.7, e 2.7, y 1.9, a 1.7, i 1.7, o 1.7, d 1.5, k 1.2, l 1.0, r 0.9
+
+== N3. counts around x against the same context of a random word of the same page (10000 draws) ==
+-- the x word (22 words around the 22 x words)
+   k/word 0.091 (0.300, p 0.042); t/word 0.045 (0.145, p 0.292); p/word 0.045 (0.052, p 1.000); f/word 0.000 (0.016, p 1.000)
+   q/word 0.000 (0.140, p 0.074); bench/word 0.045 (0.041, p 1.000); e-run/word 0.091 (0.149, p 0.679); ch/word 0.182 (0.286, p 0.415)
+   sh/word 0.091 (0.120, p 0.994); aiin/word 0.045 (0.203, p 0.077); units/word 4.364 (3.899, p 0.217); k share of k+t 0.667 (0.674, p 1.000)
+-- word before (20 words around the 22 x words)
+   k/word 0.450 (0.307, p 0.199); t/word 0.150 (0.148, p 1.000); p/word 0.050 (0.053, p 1.000); f/word 0.000 (0.015, p 1.000)
+   q/word 0.150 (0.147, p 0.992); bench/word 0.000 (0.040, p 0.887); e-run/word 0.150 (0.161, p 1.000); ch/word 0.350 (0.293, p 0.612)
+   sh/word 0.100 (0.127, p 0.845); aiin/word 0.100 (0.207, p 0.255); units/word 4.000 (3.930, p 0.895); k share of k+t 0.750 (0.675, p 0.727)
+-- word after (19 words around the 22 x words)
+   k/word 0.211 (0.313, p 0.377); t/word 0.053 (0.143, p 0.336); p/word 0.053 (0.043, p 0.694); f/word 0.053 (0.017, p 0.259)
+   q/word 0.000 (0.151, p 0.078); bench/word 0.053 (0.044, p 0.712); e-run/word 0.105 (0.149, p 0.734); ch/word 0.105 (0.286, p 0.087)
+   sh/word 0.158 (0.113, p 0.508); aiin/word 0.211 (0.192, p 0.822); units/word 3.053 (3.875, p 0.027); k share of k+t 0.800 (0.686, p 0.531)
+-- rest of the line (223 words around the 22 x words)
+   k/word 0.314 (0.295, p 0.574); t/word 0.157 (0.146, p 0.659); p/word 0.054 (0.052, p 0.870); f/word 0.013 (0.017, p 0.803)
+   q/word 0.161 (0.138, p 0.377); bench/word 0.049 (0.041, p 0.550); e-run/word 0.179 (0.153, p 0.299); ch/word 0.238 (0.278, p 0.240)
+   sh/word 0.112 (0.118, p 0.829); aiin/word 0.166 (0.201, p 0.189); units/word 3.996 (3.859, p 0.346); k share of k+t 0.667 (0.669, p 0.972)
+-- line above (201 words around the 22 x words)
+   k/word 0.303 (0.294, p 0.770); t/word 0.139 (0.143, p 0.909); p/word 0.070 (0.057, p 0.580); f/word 0.010 (0.018, p 0.672)
+   q/word 0.129 (0.140, p 0.698); bench/word 0.025 (0.041, p 0.224); e-run/word 0.124 (0.157, p 0.208); ch/word 0.448 (0.289, p 0.000)
+   sh/word 0.080 (0.122, p 0.061); aiin/word 0.214 (0.201, p 0.618); units/word 4.085 (3.928, p 0.297); k share of k+t 0.685 (0.672, p 0.821)
+-- line below (217 words around the 22 x words)
+   k/word 0.258 (0.308, p 0.159); t/word 0.124 (0.141, p 0.568); p/word 0.032 (0.034, p 0.970); f/word 0.023 (0.012, p 0.304)
+   q/word 0.129 (0.137, p 0.805); bench/word 0.055 (0.044, p 0.427); e-run/word 0.111 (0.155, p 0.089); ch/word 0.253 (0.279, p 0.453)
+   sh/word 0.129 (0.120, p 0.659); aiin/word 0.217 (0.202, p 0.566); units/word 3.645 (3.854, p 0.145); k share of k+t 0.675 (0.686, p 0.836)
+-- the line contexts again with one x per line (20 lines; f55r.8 and f115v.19 carry two), only the comparisons with p < 0.01:
+   line above: ch/word 0.416 (0.283, p 0.0000)
+
+== N4. the words before and after x ==
+locus      before           x               after            (units before / after)
+f46r.1     dy               chepchx         yfcheky          (2 / 6)
+f46r.2     shedy            xor             aiin             (4 / 1)
+f46r.7     -                xol             shol             (- / 3)
+f55r.8     chek             xar             odas             (3 / 4)
+f55r.8     odas             xaloeees        cpheody          (4 / 5)
+f66r.62    chky             axor            akar             (3 / 3)
+f66r.65    kcheody          chxar           daly             (6 / 3)
+f94r.7     o                xockhhy         olkain           (1 / 4)
+f104r.34   taiin            cholxy          -                (2 / -)
+f105r.31   lchl             shx             ar               (3 / 1)
+f105v.19   kchey            rokaix          am               (4 / 1)
+f105v.27   sheoe            arxor           eesy             (4 / 4)
+f106v.30   qody             oeesysarx       okeey            (4 / 5)
+f107r.32   -                salxar          shy              (- / 2)
+f108r.1    okchdpchy        todaihx         opar             (7 / 3)
+f108v.6    okeedy           kedarxy         -                (6 / -)
+f111r.21   oteey            ox              o                (5 / 1)
+f111r.25   oikhy            oxar            aiin             (5 / 1)
+f113v.28   kaiin            oihox           arash            (2 / 3)
+f114v.18   qoto             ?shxam          -                (4 / -)
+f115v.19   qokeedy          lxor            xoiin            (7 / 4)
+f115v.19   lxor             xoiin           choto            (4 / 4)
+word before x starts with (20 words; null mean in brackets, two-sided p): qo 3 (2.9, p 1.000), ch 2 (3.2, p 0.742), sh 2 (1.9, p 1.000), o 6 (4.2, p 0.442), d 1 (1.5, p 1.000), l 2 (1.2, p 0.660), k 3 (0.8, p 0.100), t 1 (0.5, p 0.819), a 0 (1.3, p 0.492)
+word after x starts with (19 words; null mean in brackets, two-sided p): qo 0 (2.9, p 0.085), ch 1 (3.4, p 0.251), sh 2 (1.9, p 1.000), o 5 (4.3, p 0.878), d 1 (1.3, p 1.000), y 1 (0.6, p 0.956), l 0 (1.3, p 0.515), a 6 (1.6, p 0.005), other 3 (0.7, p 0.065)
+the x words themselves start with: ch 3, sh 1, o 4, s 1, l 1, k 1, t 1, a 2, other 8 (x itself: 'other')
+
+== N5. x words together: the same line or neighbouring lines of a page ==
+f46r.1 chepchx + f46r.2 xor (neighbouring lines)
+    pcheocphy qotedy chety dy [chepchx] yfcheky osaiin shee qoteol daiin shee dy daly
+    sodaiin sheeoly qoor sheo teoly chckhy daiin shck sheet shedy [xor] aiin sheckhy
+f55r.8 xar + f55r.8 xaloeees (same line)
+    dchykey char chek [xar] odas [xaloeees] cpheody qokeeody
+f115v.19 lxor + f115v.19 xoiin (same line)
+    yshedy qokeedy [lxor] [xoiin] choto keeody qoteody dain qokchedy ralom
+
+== labels and circular texts with x: whole locus (described, not measured) ==
+f66r.25    L0  [x]
+f66r.39    L0  [x]
+f66r.47    L0  [x]
+fRos.14    L0  [ddsschx]
+fRos.29    L0  [dxar]
+fRos.71    L0  [soshxor] arar
+fRos.105   L0  [xoltedy]
+fRos.36    Cc  o?ochs octhey osar aram arkeeody ochdor ol oekairy ytodaro opalshy or arodar ykodar ykodar ykary [opalxy]
+fRos.62    Cc  otor os om araiin okeody okar odsheedy odaiin okchdy okar shor okaiin daiin ofair oly olkair odal olkalor olor s y o d esha [x] k r olar oteedaiin otes ar yqos aiiin ol qotody ol oir or oroa oteeedy okal okodar otshe okody otedy chdar o
+fRos.94    Cc  otchdaiin otodar otedar otar odaiin olkaiin otl [xasashe] ol ar aikhe chedaiin ockhedy sheda otody okedal d or aiin otody toor chepar ol chckhy opchdar o r a r al [xar] opor olchedy okalm or afalairidy
+fRos.122   Cc  okedar okody okair chedy opar ol keeedy s ar olkchedy otedaiin olky or aiin ody osain [xdar] odaiin okedal ol ar oekaiin al o saldan oteedy otchdaiin otedy otar aiin yky odaiin okal okalar
+
+== summary: 110 comparisons, p < 0.01 in 4 (about 1.1 expected by chance alone) ==
+N1/N2 after it o or a                                   x 0.591  null 0.156  p 0.0002
+N1/N2 before it l or r                                  x 0.273  null 0.039  p 0.0002
+N3 line above: ch/word                                  x 0.448  null 0.289  p 0.0002
+N4 word after starts a                                  x 6.000  null 1.597  p 0.0054
