@@ -40,7 +40,7 @@ def test_verdict_is_the_written_word_never_a_guess() -> None:
 def test_nothing_found_is_written_as_not_written() -> None:
     assert results_readme.describe_result([], {}, []) == ("not written", "", "")
 
-    fact = {"kod": "I1", "stav": "✖", "fakt": "**Ne**", "cisla": "z 0,1"}
+    fact = {"code": "I1", "state": "✖", "fact": "**Ne**", "numbers": "z 0,1"}
     result, verdict, source = results_readme.describe_result(["I1"], {"I1": fact}, [])
     assert (result, verdict, source) == ("I1: Ne (z 0,1)", "no", "docs/fakta/fakta.toml I1")
 

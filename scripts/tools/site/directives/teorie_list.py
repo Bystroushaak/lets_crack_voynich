@@ -8,29 +8,29 @@ from __future__ import annotations
 from pathlib import Path
 
 from tools.site.directives.rows import cell
-from tools.site.directives.rows import load
 from tools.site.directives.rows import THEORIES
-from tools.site.directives.rows import select_rows
-from tools.site.directives.rows import check_arguments
-from tools.site.directives.teorie import FILTERS
 from tools.site.directives.teorie import ARGUMENTS
+from tools.site.directives.rows import check_arguments
+from tools.site.directives.rows import english_arguments
+from tools.site.directives.teorie import chosen_theories
+from tools.site.directives.teorie import LEGACY_ARGUMENTS
 
-WHOSE = {"oba": "RemoteFox and the agents", "agent": "an agent", "remotefox": "RemoteFox"}
+WHOSE = {"both": "RemoteFox and the agents", "agent": "an agent", "RemoteFox": "RemoteFox"}
 
 
 def depends(args: dict) -> list[Path]:
-    check_arguments(args, ARGUMENTS)
+    check_arguments(english_arguments(args, LEGACY_ARGUMENTS), ARGUMENTS)
     return [THEORIES]
 
 
 def render(args: dict, data: dict[Path, str]) -> str:
     lines = []
-    for theory in select_rows(load(data, THEORIES, "teorie"), "id", args, "id", FILTERS, THEORIES):
-        whose = WHOSE.get(theory["kdo"].lower(), theory["kdo"])
+    for theory in chosen_theories(args, data):
+        whose = WHOSE.get(theory["who"], theory["who"])
         parts = [f"- **`{theory['id']}`** ({whose}) {cell(theory['text'])}"]
-        if theory.get("verdikt"):
-            parts.append(f"*Verdict:* {cell(theory['verdikt'])}")
-        facts = theory.get("fakta")
+        if theory.get("verdict"):
+            parts.append(f"*Verdict:* {cell(theory['verdict'])}")
+        facts = theory.get("facts")
         if facts:
             parts.append("*Facts:* " + (", ".join(facts) if isinstance(facts, list) else cell(facts)))
         lines.append(" ".join(parts))

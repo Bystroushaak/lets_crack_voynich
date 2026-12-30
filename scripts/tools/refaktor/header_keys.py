@@ -1,7 +1,7 @@
 """
 English keys of the toml header of a README of data/results/ and the Czech keys and verdict words they replaced.
 
-The headers were rewritten to English on 29 Dec 2026 (tools.refaktor.english_headers). Until every writer and every
+The headers were rewritten to English on 29 Dec 2026 and their side keys on 30 Dec (tools.refaktor.english_headers). Until every writer and every
 branch carries the English keys, a header read with a Czech key is renamed on load and logged, never refused.
 """
 
@@ -28,6 +28,20 @@ ENGLISH_KEYS = {
     "soubory": "files",
     "data_v_gitu": "data_in_git",
     "vyplneno": "filled",
+    "datum_zdroj": "date_source",
+    "zdroj_vysledku": "result_source",
+    "zdroj": "source",
+    "listy": "runs",
+    "kod": "code",
+    "teorie": "theory",
+    "vstup": "input",
+    "vystup": "output",
+    "nuly": "nulls",
+    "metriky": "metrics",
+    "prah": "threshold",
+    "prepis": "transcription",
+    "meze": "limits",
+    "poznamka": "note",
 }
 LEGACY_VERDICTS = {
     "platí": "holds",

@@ -4,8 +4,8 @@ the {fakta} and {todo} directives can render the pages back. The markdown is the
 row and the whole text of a task go to the register as they stand (links, formatting), nothing is reworded.
 
 FAKTA: every row of the tables of sections A-I (code and state, claim, numbers, check), O (our facts, state, who),
-P (code, observation, who, note) and N (code, what was claimed, why it does not hold) overwrites the `[[fakt]]` of
-the same code, in the order of the page; `odkaz` goes (the link stands in the cell). TODO: every item overwrites the
+P (code, observation, who, note) and N (code, what was claimed, why it does not hold) overwrites the `[[fact]]` of
+the same code, in the order of the page; `link` goes (the link stands in the cell). TODO: every item overwrites the
 `[[ukol]]` of the same name; `co` is the text after the bold name up to the last " · <date>: ", which gives `pohled`
 and `stav`; an item without it gets neither (the "Pohled" line of its section says it). A numbered item keeps its
 number (`cislo`), a paragraph that stands inside a section before an item goes to that item (`uvod`).
@@ -26,6 +26,9 @@ import argparse
 from pathlib import Path
 from collections import Counter
 
+from tools.refaktor.register_keys import FACT_TABLE
+from tools.refaktor.register_keys import load_facts
+
 ROOT = Path(__file__).resolve().parents[3]
 FACTS_PAGE = ROOT / "docs" / "FACTS.md"
 FACTS = ROOT / "docs" / "fakta" / "fakta.toml"
@@ -37,10 +40,10 @@ CODE_AND_STATE = re.compile(r"^([A-P]\d{1,3})(?: (.+))?$")
 LEADING_CODES = re.compile(r"^((?:[A-P]\d{1,3}(?:–[A-P]\d{1,3})?(?:, )?)+)")
 LINK_TARGET = re.compile(r"\]\(([^)\s]+)\)")
 COLUMNS = {
-    "standard": ("kod", "fakt", "cisla", "kontrola"),
-    "O": ("fakt", "stav", "kdo"),
-    "P": ("kod", "fakt", "kdo", "pozn"),
-    "N": ("kod", "fakt", "proc"),
+    "standard": ("code", "fact", "numbers", "check"),
+    "O": ("fact", "state", "who"),
+    "P": ("code", "fact", "who", "note"),
+    "N": ("code", "fact", "why"),
 }
 HEADERS = {
     "standard": ["#", "fakt", "čísla", "kontrola / skript"],
@@ -51,14 +54,14 @@ HEADERS = {
 # Cells holding a bare `|` that markdown takes for a border: (code, first cell, last cell) to join back.
 UNESCAPED_BARS = {"I119": (2, 4), "I223": (1, 4)}
 O_EXTRA_CODE = "O/L (zkratka)"
-FACT_FIELDS = ("kod", "stav", "sekce", "stazeno", "fakt", "cisla", "kontrola", "kdo", "pozn", "proc")
+FACT_FIELDS = ("code", "state", "section", "withdrawn", "fact", "numbers", "check", "who", "note", "why")
 FACTS_HEADER = """\
-# fakta.toml: rejstřík řádků tabulek FAKTA, zdroj pravdy. docs/FACTS.md nese úvod, prózu a direktivy {fakta},
-# které z tohohle souboru vykreslí tabulky; ručně se píše jen sem.
-# Pole: kod, stav (✔ ⚠ ✖ a další značky; chybí, když řádek žádný nemá), sekce (písmeno oddílu), stazeno = true
-# (oddíl N), fakt, cisla, kontrola (kontrola / skript). Obsah buněk doslova v markdownu, odkazy relativně
-# k docs/FACTS.md. Oddíly s jinými sloupci: O (fakt = naše fakta, stav, kdo), P (fakt = pozorování, kdo,
-# pozn), N (fakt = co se tvrdilo, proc = proč neplatí). Pořadí řádků = pořadí na stránce.
+# fakta.toml: registry of the rows of the FAKTA tables, source of truth. docs/FACTS.md carries the introduction, the prose and the {fakta} directives
+# that render the tables from this file; it is written by hand only here.
+# Fields: code, state (✔ ⚠ ✖ and other marks; missing when the row has none), section (section letter), withdrawn = true
+# (section N), fact, numbers, check (check / script). Cell content verbatim in markdown, links relative
+# to docs/FACTS.md. Sections with other columns: O (fact = our facts, state, who), P (fact = observation, who,
+# note), N (fact = what was claimed, why = why it does not hold). Row order = order on the page.
 """
 
 PRIORITY = re.compile(r"^(P[0-2]) · ")
@@ -130,8 +133,8 @@ def switch_tasks() -> None:
 
 
 def fill_facts() -> None:
-    register = tomllib.loads(FACTS.read_text(encoding="utf-8"))["fakt"]
-    by_code = {row["kod"]: row for row in register}
+    register = load_facts(FACTS)
+    by_code = {row["code"]: row for row in register}
     written = read_fact_rows(by_code)
 
     changed: Counter = Counter()
@@ -139,13 +142,13 @@ def fill_facts() -> None:
     rows = []
     for code, fields, row_text in written:
         old = by_code.get(code, {})
-        new = {key: value for key, value in old.items() if key not in ("odkaz", "cisla", "kontrola", "stav")}
+        new = {key: value for key, value in old.items() if key not in ("link", "numbers", "check", "state")}
         new.update(fields)
         for key in FACT_FIELDS:
             if old.get(key) != new.get(key):
                 changed[key] += 1
-        if old.get("odkaz") and f"]({old['odkaz']}" not in row_text:
-            dropped_links.append(f"{code}: {old['odkaz']}")
+        if old.get("link") and f"]({old['link']}" not in row_text:
+            dropped_links.append(f"{code}: {old['link']}")
         rows.append({key: new[key] for key in FACT_FIELDS if key in new})
 
     codes = [code for code, _, _ in written]
@@ -156,11 +159,11 @@ def fill_facts() -> None:
     print(f"codes only on the page (added): {[code for code in codes if code not in by_code]}")
     print(f"codes only in the register (kept at the end): {only_toml}")
     print("fields changed: " + ", ".join(f"{key} {changed[key]}" for key in FACT_FIELDS if changed[key]))
-    print(f"`odkaz` removed from {sum(1 for row in register if 'odkaz' in row)} rows; its target not on the page row:")
+    print(f"`link` removed from {sum(1 for row in register if 'link' in row)} rows; its target not on the page row:")
     print("\n".join(f"   {line}" for line in dropped_links) or "   none")
 
     rows += [{key: by_code[code][key] for key in FACT_FIELDS if key in by_code[code]} for code in only_toml]
-    FACTS.write_text(FACTS_HEADER + "".join(as_toml("fakt", row) for row in rows), encoding="utf-8")
+    FACTS.write_text(FACTS_HEADER + "".join(as_toml(FACT_TABLE, row) for row in rows), encoding="utf-8")
 
 
 def read_fact_rows(by_code: dict[str, dict]) -> list[tuple[str, dict, str]]:
@@ -220,23 +223,23 @@ def read_fact_row(number: int, section: str, layout: str, line: str, by_code: di
     if len(cells) > len(columns):
         raise ValueError(f"FACTS.md:{number}: {len(cells)} cells, the table has {len(columns)}")
 
-    fields: dict = {"sekce": section}
+    fields: dict = {"section": section}
     if section == "N":
-        fields["stazeno"] = True
+        fields["withdrawn"] = True
     for column, text in zip(columns, cells):
         if text:
             fields[column] = text
 
     if layout == "O":
-        fields["kod"] = o_code(cells[0], by_code)
-        return fields["kod"], fields
+        fields["code"] = o_code(cells[0], by_code)
+        return fields["code"], fields
 
     if first is None:
         raise ValueError(f"FACTS.md:{number}: no code in {cells[0]!r}")
 
-    fields["kod"] = first.group(1)
+    fields["code"] = first.group(1)
     if first.group(2):
-        fields["stav"] = first.group(2)
+        fields["state"] = first.group(2)
 
     return first.group(1), fields
 

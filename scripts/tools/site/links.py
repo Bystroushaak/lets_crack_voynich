@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import re
 import html
-import tomllib
 import posixpath
 from urllib.parse import quote
 from urllib.parse import unquote
@@ -34,6 +33,7 @@ from tools.site.config import CODED_SOURCES
 from tools.site.config import FACTS_REGISTER
 from tools.site.config import MACHINES_SOURCE
 from tools.site.config import UNLINKED_SOURCES
+from tools.refaktor.register_keys import load_facts
 
 CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,3})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
@@ -60,11 +60,10 @@ class Links:
         self.facts: dict[str, tuple[str, str, str]] = {}
         self.machines: dict[str, tuple[str, str, str]] = {}
         if FACTS_SOURCE in outs:
-            with open(config.ROOT / FACTS_REGISTER, "rb") as register:
-                for row in tomllib.load(register)["fakt"]:
-                    if FACT_CODE.match(row["kod"]):
-                        claim = re.sub(r"[*`]", "", row["fakt"]).strip()
-                        self.facts[row["kod"]] = (outs[FACTS_SOURCE], row["kod"], claim)
+            for row in load_facts(config.ROOT / FACTS_REGISTER):
+                if FACT_CODE.match(row["code"]):
+                    claim = re.sub(r"[*`]", "", row["fact"]).strip()
+                    self.facts[row["code"]] = (outs[FACTS_SOURCE], row["code"], claim)
 
         if MACHINES_SOURCE not in outs:
             return

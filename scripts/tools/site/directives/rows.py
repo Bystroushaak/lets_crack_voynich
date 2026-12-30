@@ -6,13 +6,19 @@ cells of markdown tables. Not a renderer itself, so it belongs to the version of
 from __future__ import annotations
 
 import re
+import logging
 import tomllib
 import posixpath
 from pathlib import Path
 from urllib.parse import unquote
+from collections.abc import Callable
 
 from tools.site import config
 from tools.site.paths import URL_SCHEME
+from tools.refaktor.register_keys import english_facts
+from tools.refaktor.register_keys import english_theories
+
+log = logging.getLogger("rows")
 
 FACTS = Path(config.FACTS_REGISTER)
 FACTS_PAGE = config.FACTS_SOURCE
@@ -30,6 +36,31 @@ def check_arguments(args: dict, allowed: set[str]) -> None:
         raise ValueError(
             f"unknown arguments of a directive: {', '.join(unknown)} (known: {', '.join(sorted(allowed))})"
         )
+
+
+def english_arguments(
+    args: dict, legacy: dict[str, str], translate: Callable[[str, object], object] | None = None
+) -> dict:
+    """
+    The arguments with their old Czech names renamed, logged and accepted until every page carries the new ones;
+    `translate(name, value)` turns an old value of a renamed or new argument into the new one.
+
+    Raises:
+        ValueError: An argument is given under both its old and its new name.
+    """
+    renamed = {}
+    given = {}
+    for name, value in args.items():
+        english = legacy.get(name, name)
+        if english in renamed:
+            raise ValueError(f"a directive has both {given[english]!r} and {name!r}")
+
+        if english != name:
+            log.warning("Czech directive argument %r, use %r", name, english)
+        renamed[english] = translate(english, value) if translate else value
+        given[english] = name
+
+    return renamed
 
 
 def select_rows(
@@ -77,6 +108,14 @@ def as_list(value: object) -> list:
 
 def load(data: dict[Path, str], register: Path, table: str) -> list[dict]:
     return tomllib.loads(data[register])[table]
+
+
+def load_facts(data: dict[Path, str]) -> list[dict]:
+    return english_facts(tomllib.loads(data[FACTS]), FACTS.as_posix())
+
+
+def load_theories(data: dict[Path, str]) -> list[dict]:
+    return english_theories(tomllib.loads(data[THEORIES]), THEORIES.as_posix())
 
 
 def cell(text: object) -> str:

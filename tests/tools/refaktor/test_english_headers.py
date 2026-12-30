@@ -95,3 +95,19 @@ def test_a_czech_key_next_to_its_english_one_fails() -> None:
 )
 def test_verdict_words(verdict: str, english: str | None) -> None:
     assert header_keys.english_verdict(verdict) == english
+
+
+def test_side_keys_of_a_header_and_of_a_family_envelope_are_renamed() -> None:
+    envelope = (
+        '# fam\n\n```toml\n[family]\nid = "fam"\nzdroj = "series"\nlisty = ["a", "b"]\nzdroj_vysledku = ""\n```\n'
+    )
+    tally = english_headers.Tally()
+
+    text = english_headers.rewrite_readme(envelope, "fam/README.md", tally)
+
+    assert '[family]\nid = "fam"\nsource = "series"\nruns = ["a", "b"]\nresult_source = ""\n' in text
+    assert header_keys.english_header({"datum_zdroj": "git", "kod": "x.py", "nuly": "3"}, "x") == {
+        "date_source": "git",
+        "code": "x.py",
+        "nulls": "3",
+    }

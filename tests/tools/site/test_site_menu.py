@@ -148,7 +148,7 @@ def test_placed_document_shows_in_another_folder_after_its_neighbour(
     for name in ("PROPERTIES.md", "SCRIBES.md", "CHANGELOG.md", "docs/FACTS.md", "docs/STATUS.md"):
         (project / name).write_text(f"# {name}\n", encoding="utf-8")
     (project / "docs" / "fakta").mkdir()
-    (project / "docs" / "fakta" / "fakta.toml").write_text("fakt = []\n", encoding="utf-8")
+    (project / "docs" / "fakta" / "fakta.toml").write_text("fact = []\n", encoding="utf-8")
     cli.build(jobs=1)
 
     navigation = navigation_of(project, "index.html")
