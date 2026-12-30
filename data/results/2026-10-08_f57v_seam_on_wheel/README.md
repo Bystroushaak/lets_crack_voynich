@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_seam_on_wheel"
 date = 2026-10-08
-datum_zdroj = "git: commit fa8bad21, which added the oldest file"
+date_source = "git: commit fa8bad21, which added the oldest file"
 family = ""
 what = "Is the wheel of f57v the table of the seam?"
 question = "Is the wheel of f57v the table of the seam? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 8 Oct 2026, after the seam was shown to him on three words: \"now look at the circle and see those rules there\", \"what you describe is that somewhere there is a table that is not quite deterministic, and I say that the wheel is that table\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f57v_seam_on_wheel.py"]
 commit = "fa8bad21"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_seam_on_wheel_run.txt"]
 data_in_git = true

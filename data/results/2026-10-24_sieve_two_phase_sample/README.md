@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_two_phase_sample"
 date = 2026-10-24
-datum_zdroj = "git: commit 3f42348c, which added the oldest file"
+date_source = "git: commit 3f42348c, which added the oldest file"
 family = ""
 what = "Can a small sample of texts cut a core before the full scan of floors 2+3 (sieve_pool.floors23_m1: 4 scribes x 9 languages x 5 F = 180 texts a hand), without cutting a core the full scan passes?"
 question = "Can a small sample of texts cut a core before the full scan of floors 2+3 (sieve_pool.floors23_m1: 4 scribes x 9 languages x 5 F = 180 texts a hand), without cutting a core the full scan passes?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_two_phase.py"]
 commit = "3f42348c"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_two_phase_sample.jsonl"]
 data_in_git = false

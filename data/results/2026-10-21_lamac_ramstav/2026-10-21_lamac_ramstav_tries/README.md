@@ -3,7 +3,7 @@
 ```toml
 name = "lamac_ramstav_tries"
 date = 2026-10-21
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "lamac_ramstav"
 what = "The frame is the state, the core the content (21 Oct 2026)."
 question = "Is the sequence of the cores of the words (word order, lines whole) a language under a fixed key?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/lamac_ramstav.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["lamac_ramstav_tries.txt"]
 data_in_git = true

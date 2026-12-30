@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_s3b_candidate_prevword_k0"
 date = 2026-10-21
-datum_zdroj = "git: commit b1a8430e, which added the oldest file"
+date_source = "git: commit b1a8430e, which added the oldest file"
 family = "hruba_old"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "b1a8430e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_s3b_candidate_prevword_k0_castilian_12_run.txt", "hruba_s3b_candidate_prevword_k0_castilian_68_run.txt", "hruba_s3b_candidate_prevword_k0_castilian_70_run.txt", "hruba_s3b_candidate_prevword_k0_castilian_84_run.txt", "hruba_s3b_candidate_prevword_k0_castilian_92_run.txt", "hruba_s3b_candidate_prevword_k0_castilian_99_run.txt", "hruba_s3b_candidate_prevword_k0_frm_11_run.txt", "hruba_s3b_candidate_prevword_k0_frm_17_run.txt", "hruba_s3b_candidate_prevword_k0_frm_26_run.txt", "hruba_s3b_candidate_prevword_k0_frm_33_run.txt", "hruba_s3b_candidate_prevword_k0_frm_39_run.txt", "hruba_s3b_candidate_prevword_k0_frm_46_run.txt", "hruba_s3b_candidate_prevword_k0_frm_47_run.txt", "hruba_s3b_candidate_prevword_k0_frm_4_run.txt", "hruba_s3b_candidate_prevword_k0_frm_4b_run.txt", "hruba_s3b_candidate_prevword_k0_frm_60_run.txt", "hruba_s3b_candidate_prevword_k0_frm_65_run.txt", "hruba_s3b_candidate_prevword_k0_frm_69_run.txt", "hruba_s3b_candidate_prevword_k0_frm_70_run.txt", "hruba_s3b_candidate_prevword_k0_frm_76_run.txt", "hruba_s3b_candidate_prevword_k0_frm_78_run.txt", "hruba_s3b_candidate_prevword_k0_frm_90_run.txt", "hruba_s3b_candidate_prevword_k0_frm_92_run.txt", "hruba_s3b_candidate_prevword_k0_frm_99_run.txt", "hruba_s3b_candidate_prevword_k0_latin_24_run.txt", "hruba_s3b_candidate_prevword_k0_latin_54_run.txt", "hruba_s3b_candidate_prevword_k0_mhg_16_run.txt", "hruba_s3b_candidate_prevword_k0_mhg_24_run.txt"]
 data_in_git = true

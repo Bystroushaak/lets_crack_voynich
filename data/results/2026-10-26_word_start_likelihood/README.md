@@ -3,7 +3,7 @@
 ```toml
 name = "word_start_likelihood"
 date = 2026-10-26
-datum_zdroj = "git: commit fcaf80f7, which added the oldest file"
+date_source = "git: commit fcaf80f7, which added the oldest file"
 family = ""
 what = "Word starts from ring 1 and beaks as teleports (I233)"
 question = "RemoteFox (26 Oct 2026): the start of every word comes from ring 1 (`ok` begins 5 of ring 1's items of 3 or more glyphs, 1 of ring 3's, none of ring 4's). word_start_ring took whether a ring offers a start at all and so could not see density; this takes density: a pointer lands on an item of the ring uniformly, and the word's start is what the item begins with."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/word_start_likelihood.py"]
 commit = "fcaf80f7"
 verdict = "weak"
 result = "weak, rather against. (1) ring 1 against 3+4 −0.06 / −0.05 / −0.10 (z −1.8 / −1.3 / −2.0, `q` as a mark). (2) ring 3 is as good as 1: hand 1 −7.67 against −7.74 bits per word, hand 2 −7.41 / −7.28, hand 3 −7.46 / −7.43. (3) windows after the beaks z −0.24 to +1.51 against random windows. The check failed: plant (30 % of words with the start of an item of ring 1) z 1.21 and 1.37, threshold 3."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word starts from ring 1 and beaks as teleports (I233)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word starts from ring 1 and beaks as teleports (I233)"
 facts = []
 files = ["word_start_likelihood_run.txt"]
 data_in_git = true

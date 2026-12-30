@@ -3,7 +3,7 @@
 ```toml
 name = "cut_classes"
 date = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
+date_source = "git: commit 4571bc5f, which added the oldest file"
 family = ""
 what = "Word classes and the order of classes after the cut: do the short pieces behave like function words?"
 question = "(docs/gramatika/SYNTEZA.md said \"five classes by shape, no order of classes\" on the words as written): a. Classes. When classes are found from the company a word keeps, do the same words fall together before and after the cut, and do they follow the classes by shape (K C X D P)? Are the short pieces that the cut makes into words (ol, ar, l, r...) a class like the function words of a language: frequent, short, standing between other words, saying what kind of word comes next? b. Order. Does the class of a word say something about the class of the next word beyond the seam (the last glyph of a word steers the first glyph of the next)? Is the tie that appears after the cut (docs/FACTS.md A19:…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/cut_classes.py"]
 commit = "4571bc5f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["cut_classes_run.txt"]
 data_in_git = true

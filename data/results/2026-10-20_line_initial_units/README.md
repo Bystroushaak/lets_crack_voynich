@@ -3,7 +3,7 @@
 ```toml
 name = "line_initial_units"
 date = 2026-10-20
-datum_zdroj = "git: commit 21084aff, which added the oldest file"
+date_source = "git: commit 21084aff, which added the oldest file"
 family = ""
 what = "The first unit of a line in the units alphabet (canon_alphabet.unit_readings, the canonical reading) as the indicator of RemoteFox's line cipher (20 Oct 2026: the scribe writes a letter at the start…"
 question = "is the line's first unit a row sign, and does the rest of the line depend on it?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/line_initial_units.py"]
 commit = "21084aff"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["line_initial_units_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_readings_figure"
 date = 2026-10-11
-datum_zdroj = "git: commit a3508032, which added the oldest file"
+date_source = "git: commit a3508032, which added the oldest file"
 family = ""
 what = "Every place where the project reads the wheel of f57v otherwise than the transliteration, cut from the scan (remotefox_analyza_kola.md, \"Where we read the wheel differently from the transcription\"; RemoteFox, 11."
 question = "Every place where the project reads the wheel of f57v otherwise than the transliteration, cut from the scan (remotefox_analyza_kola.md, \"Where we read the wheel differently from the transcription\"; RemoteFox, 11 Oct 2026: the table with examples, with cut-outs, e against c above all)."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f57v_readings_figure.py"]
 commit = "a3508032"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_readings_figure_run.txt"]
 data_in_git = true

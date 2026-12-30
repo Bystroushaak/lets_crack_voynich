@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p4"
 date = 2026-10-16
-datum_zdroj = "git: commit 5b336548, which added the oldest file"
+date_source = "git: commit 5b336548, which added the oldest file"
 family = ""
 what = "Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here)."
 question = "Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here). Under which configurations of the skeleton does a reading of the Latin words under the arrow encipher to the Voynich inscription above it, and do as many configurations do so on shuffled wheels and for random targets?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_inscription.py"]
 commit = "5b336548"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_p4_jobs.txt"]
 data_in_git = true

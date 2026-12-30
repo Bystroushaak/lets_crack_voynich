@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_family_verdict_gain"
 date = 2026-10-21
-datum_zdroj = "git: commit c61e1d9e, which added the oldest file"
+date_source = "git: commit c61e1d9e, which added the oldest file"
 family = "hruba_old"
 what = "The s3b verdict for page and prevword: reads nothing (I148)"
 question = "rerank: per family x language, which programs enter the top 20 by gain that were not in the top 20 by the old rank min(gain, gain_diff) (gain_diff = gain - gain_shuffled), and does every plant of hruba_s3 (lamac_hruba --plant) stay rank 1 by gain? verdict: does any of those new programs read (page: test A) or read better at the true places of the row (prevword: test B)?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/hruba_family_verdict_gain.py"]
 commit = "c61e1d9e"
 verdict = "no / with reservations"
 result = "no. Reading against shuffled words (A): of the top 20 by rank in 27 cells family × language 13 of 540 are above the threshold and read runs of single letters; of the programs new in the top 20 by gain 0 of 93. The π-null of places (B, 20 permutations): plants 36 of 36, manuscript 22 of 180 and 27 of 244 (11 to 12%, as the selection of programs on the true wheel gives), gains 0.0005 to 0.014 against 0.004 to 0.07 for plants. · I148: Undecided (26 Oct, I199: the check in the manuscript regime would not have passed from F 0.4; \"reads nothing\" is no information about the wheel): Brute force s3b, a turn per page (page) and from the previous word (prevword k0, k1, km1): no program reads, neither by rank nor by gain (A (reading against shuffled words): top 20 by rank 13 of 540 programs above the threshold, they read runs of single letters; new in the top 20 by gain 0 of 93; B (π-null, 20 permutations of places): plants 36 of 36, manuscript 22 of 180 (morning selection) and 27 of 244 (new by gain), 11 to 12%, as the selection on the true wheel gives, gains 0.0005 to 0.014 against 0.004 to 0.07 for plants)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The s3b verdict for page and prevword: reads nothing (I148); docs/fakta/fakta.toml I148"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The s3b verdict for page and prevword: reads nothing (I148); docs/fakta/fakta.toml I148"
 facts = ["I148"]
 files = ["hruba_family_verdict_gain_jobs.txt", "hruba_family_verdict_gain_run.txt"]
 data_in_git = true

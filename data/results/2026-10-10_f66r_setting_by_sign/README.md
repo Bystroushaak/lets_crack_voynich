@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_setting_by_sign"
 date = 2026-10-10
-datum_zdroj = "git: commit a9c12cf9, which added the oldest file"
+date_source = "git: commit a9c12cf9, which added the oldest file"
 family = ""
 what = "Does the sign before a line of f66r set the two wheels of f57v?"
 question = "Does the sign before a line of f66r set the two wheels of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_setting_by_sign.py"]
 commit = "a9c12cf9"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_setting_by_sign_run.txt"]
 data_in_git = true

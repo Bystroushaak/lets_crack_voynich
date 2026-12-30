@@ -3,7 +3,7 @@
 ```toml
 name = "sheet_period_power"
 date = 2026-10-06
-datum_zdroj = "git: commit cdd94227, which added the oldest file"
+date_source = "git: commit cdd94227, which added the oldest file"
 family = "sheet_period"
 what = "Is there a turning grille whose size changes by sheet?"
 question = "Is there a turning grille whose size changes by sheet? The period test folded from the start of every unit. (RemoteFox, 5 Oct 2026; the test the review docs/pozorovani/recenze_2026-10-06.md, finding 1, asked for)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/sheet_period.py"]
 commit = "cdd94227"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sheet_period_power_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_check3_seam"
 date = 2026-10-22
-datum_zdroj = "git: commit 18f8ac59, which added the oldest file"
+date_source = "git: commit 18f8ac59, which added the oldest file"
 family = "sieve_grammar"
 what = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
 question = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute force only over the rest, \"from years to days\"). A sieve of NECESSARY conditions, not a proof."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/sieve_grammar.py"]
 commit = "18f8ac59"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_check3_seam_run.txt"]
 data_in_git = true

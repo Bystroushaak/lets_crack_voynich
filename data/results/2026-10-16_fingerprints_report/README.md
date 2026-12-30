@@ -3,7 +3,7 @@
 ```toml
 name = "fingerprints_report"
 date = 2026-10-16
-datum_zdroj = "git: commit b6d6fee4, which added the oldest file"
+date_source = "git: commit b6d6fee4, which added the oldest file"
 family = ""
 what = "Report of the full fingerprint run of the sieve with state (sito_stateful.py --measure fingerprints --fixed-start, shards sitostav_fp1_fs_<K>of8_ofr plus the control sitostav_fp1_fs_control_ofr): whi…"
 question = "(1) why the rewrite seam_next has a null twice as far as the other rewrites, and does a softer seam_next fix it; (2) is the free rewrite held out; (3) what distance a piece of the manuscript has from the rest of it, and the planted cipher from itself (the scale for a distance of 2 to 3); (4) the closest configurations without the two artefacts, against their null and against the same program without state, and the share closer than the null and than static against the share static itself has."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/fingerprints_report.py"]
 commit = "b6d6fee4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["fingerprints_report_run.txt"]
 data_in_git = true

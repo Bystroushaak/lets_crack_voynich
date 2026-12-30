@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_programs_c23_m5_k4"
 date = 2026-10-16
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_programs_c23_m5_k4.jsonl"]
 data_in_git = false

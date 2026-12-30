@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_ring_stretch_of_line"
 date = 2026-10-10
-datum_zdroj = "git: commit a9c12cf9, which added the oldest file"
+date_source = "git: commit a9c12cf9, which added the oldest file"
 family = ""
 what = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes?"
 question = "Is a line of f66r a stretch of a ring of the wheel of f57v written again with changes? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 22; RemoteFox, 10 Oct 2026: \"split it into tables and crack, count off by signs, various hypotheses of normalisation, is aiin one sign or one word\")."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_ring_stretch_of_line.py"]
 commit = "a9c12cf9"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_ring_stretch_of_line_run.txt"]
 data_in_git = true

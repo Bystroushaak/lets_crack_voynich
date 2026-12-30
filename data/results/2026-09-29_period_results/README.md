@@ -3,7 +3,7 @@
 ```toml
 name = "period_results"
 date = 2026-09-29
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["period_results.txt"]
 data_in_git = true

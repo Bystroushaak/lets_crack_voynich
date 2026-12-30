@@ -3,7 +3,7 @@
 ```toml
 name = "solverkolo_motion"
 date = 2026-10-22
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "solverkolo"
 what = "The motion of the wheel between words, learned, not prescribed (RemoteFox 21-22 Oct 2026: describe what is in the text as constraints and let the setting fall out; the seam is the imprint of the mech…"
 question = "How does the position on the wheel move from one word to the next? (M1) one learned distribution of the shift, the same after every word; (M2) a learned distribution of the shift for every last unit of the word before (RemoteFox: the turn by the last letter of the word before). Which shifts dominate, and does the last unit choose them?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/solver_kolo_motion.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["solverkolo_motion_jobs.txt"]
 data_in_git = true

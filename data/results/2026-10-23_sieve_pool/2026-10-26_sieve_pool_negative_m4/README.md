@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_pool_negative_m4"
 date = 2026-10-26
-datum_zdroj = "git: commit 35aacdf5, which added the oldest file"
+date_source = "git: commit 35aacdf5, which added the oldest file"
 family = "sieve_pool"
 what = "Sieve measure 4: axis F into the manuscript mode (I205)"
 question = "which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_pool.py"]
 commit = "35aacdf5"
 verdict = "check failed / no"
 result = "check failed. Within the manuscript yes (the plant passes, the negative machines fail at all three hands, the manuscript lies in the bands); within the plants no: a scrambled machine passes 9 of 23, substitution 8 of 23, blind 3 of 23, foreign plants with the same scribe 43.5 % of pairs, with drawn scribes a plant passes in only 10 of 23. The kept set (13 conditions) is selected only by the success of plants of the same scribe model, so exactly the discriminating conditions dropped out: a sieve of the scribe, not of the mechanism. · I205: Sieve measure 4 (axis F into the manuscript mode, grid 0.14 / 0.32 / 0.5 / 0.7 / 0.82 / 0.89; bands from RemoteFox's readings; plants in the shape of the manuscript): check failed; the kept set is a sieve of the scribe, not of the mechanism (the manuscript frame passed (the plant passes, scrambled / blind / substitution machine and noise fail at all 3 hands, the manuscript in the bands); the plant frame did not: scrambled 9 of 23, substitution 8 of 23, blind 3 of 23 pass; foreign plants with the same scribe 43.5 % of pairs; with drawn scribes a plant passes in only 10 of 23)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sieve measure 4: axis F into the manuscript mode (I205); docs/fakta/fakta.toml I205"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sieve measure 4: axis F into the manuscript mode (I205); docs/fakta/fakta.toml I205"
 facts = ["I205"]
 files = ["sieve_pool_negative_m4_run.txt"]
 data_in_git = true

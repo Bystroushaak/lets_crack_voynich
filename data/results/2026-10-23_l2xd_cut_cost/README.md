@@ -3,7 +3,7 @@
 ```toml
 name = "l2xd_cut_cost"
 date = 2026-10-23
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["l2xd_cut_cost.txt"]
 data_in_git = true

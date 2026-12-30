@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_sign_pairs"
 date = 2026-10-09
-datum_zdroj = "git: commit d0c2e78e, which added the oldest file"
+date_source = "git: commit d0c2e78e, which added the oldest file"
 family = ""
 what = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9."
 question = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9 Oct 2026, over a colour print of the leaf: \"they are pairs of settings of the cipher machine, and for that you need pairs\")."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_sign_pairs.py"]
 commit = "d0c2e78e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_sign_pairs_run.txt"]
 data_in_git = true

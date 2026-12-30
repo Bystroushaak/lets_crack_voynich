@@ -1,22 +1,22 @@
 # I644: Pair-Level Substitution Inversion on Physical `f57v` (`inverze_substituci`)
 
 ```toml
-kod = "I644"
+code = "I644"
 date = "2026-12-21"
 verdict = "partly"
-teorie = "inverze_substituci"
+theory = "inverze_substituci"
 script = "data/results/2026-12-21_pair_substitution_inversion/pair_substitution_inversion.py"
 plan = "data/results/2026-12-21_pair_substitution_inversion/plan.md"
-vstup = "box.sources.wheel.glyphs (Rings 1, 3, 4: 118 items, 150 written 2-unit pairs), box.sources.pages (zl & it, all non-f57v loci P/L/C/R, CANON alphabet)"
-vystup = "hole_enrichment_results.tsv, pair_inversion_results.tsv, pair_inversion_contexts.tsv, hidden_spaces_results.tsv, pair_inversion_f57v.svg"
-nuly = "200x BOOK_TYPE_SAMPLE & 200x WHEEL_UNIT_SHUF (Part 1); 200x ORDINARY_WHEEL_CTRL, 200x BOOK_PAIR_CTRL, 200x PAIR_LABEL_PERM (Part 2); 200x WHEEL_UNIT_SHUF (Part 3)"
+input = "box.sources.wheel.glyphs (Rings 1, 3, 4: 118 items, 150 written 2-unit pairs), box.sources.pages (zl & it, all non-f57v loci P/L/C/R, CANON alphabet)"
+output = "hole_enrichment_results.tsv, pair_inversion_results.tsv, pair_inversion_contexts.tsv, hidden_spaces_results.tsv, pair_inversion_f57v.svg"
+nulls = "200x BOOK_TYPE_SAMPLE & 200x WHEEL_UNIT_SHUF (Part 1); 200x ORDINARY_WHEEL_CTRL, 200x BOOK_PAIR_CTRL, 200x PAIR_LABEL_PERM (Part 2); 200x WHEEL_UNIT_SHUF (Part 3)"
 control = "Purely synthetic controls: PLANT_HOLE_100/50 (Part 1: 200/200 vs BOOK_TYPE_SAMPLE), PLANT_SPACE_100/50 (Part 3: 200/200 vs WHEEL_UNIT_SHUF), PLANT_SUB_100/50 (Part 2: fails gate -> Part 2 marked not evaluable; confirmed by post-hoc 5-disjoint-pair check); 3/3 startup sanity checks passed 100%"
-metriky = "MEAN_LOG_OE, HOLE_FRAC_025 (Part 1); MEAN_TOP1_SHARE, STABLE_70_FRAC, CROSS_ITEM_CONSIST (Part 2); MEAN_LOG_CR_RATIO, SEAM_DOM_FRAC (Part 3)"
-prah = "PLANT_100 >= 196/200 on primary nulls (evaluability gate); real >= 196/200 in both ZL and IT"
+metrics = "MEAN_LOG_OE, HOLE_FRAC_025 (Part 1); MEAN_TOP1_SHARE, STABLE_70_FRAC, CROSS_ITEM_CONSIST (Part 2); MEAN_LOG_CR_RATIO, SEAM_DOM_FRAC (Part 3)"
+threshold = "PLANT_100 >= 196/200 on primary nulls (evaluability gate); real >= 196/200 in both ZL and IT"
 seed = 20261221
-prepis = "ZL & IT (two transcriptions of the same sites: transcription independence, not independent replication)"
-meze = "Tests one reading of inverze_substituci: adjacent written 2-unit canonical pairs inside physical f57v R1/R3/R4 items (excl. unwritten v, x, @169..@172 from I195). Does NOT test the reading in remotefox/remotefox_analyza_kola.md where standalone mark pairs (o d, s y, l m, f o, a r, v r, o k, l o) are the rules and adjacent missing wheel words are pre-substitution forms (standalone marks do not enter any measure here). Part 2 (L+XY+R -> L+Z+R frame inversion) is structurally not evaluable because rare/OOV wheel items' frames L_R are swamped by frequent ordinary book words even under a 100% deterministic pair rewrite; does not test non-contiguous rules, len>=3 rewrites, or state-switched multi-output rules"
-poznamka = "Nothing passes (0 primary hypotheses pass); stav ⚠ (partly) is because Part 2's L_R frame-inversion control lacks power (not evaluable), NOT because any part of inverze_substituci holds. Part 1 (our derived test) finds suppressed 2-unit pairs are not enriched on f57v (10.0% vs 13.0-13.1%); Part 3 (our alternative cross-space reading, cf. I192, I328) fails (log_cr -0.30/-0.79 vs WU +1.12/+0.91, 0/200)"
+transcription = "ZL & IT (two transcriptions of the same sites: transcription independence, not independent replication)"
+limits = "Tests one reading of inverze_substituci: adjacent written 2-unit canonical pairs inside physical f57v R1/R3/R4 items (excl. unwritten v, x, @169..@172 from I195). Does NOT test the reading in remotefox/remotefox_analyza_kola.md where standalone mark pairs (o d, s y, l m, f o, a r, v r, o k, l o) are the rules and adjacent missing wheel words are pre-substitution forms (standalone marks do not enter any measure here). Part 2 (L+XY+R -> L+Z+R frame inversion) is structurally not evaluable because rare/OOV wheel items' frames L_R are swamped by frequent ordinary book words even under a 100% deterministic pair rewrite; does not test non-contiguous rules, len>=3 rewrites, or state-switched multi-output rules"
+note = "Nothing passes (0 primary hypotheses pass); stav ⚠ (partly) is because Part 2's L_R frame-inversion control lacks power (not evaluable), NOT because any part of inverze_substituci holds. Part 1 (our derived test) finds suppressed 2-unit pairs are not enriched on f57v (10.0% vs 13.0-13.1%); Part 3 (our alternative cross-space reading, cf. I192, I328) fails (log_cr -0.30/-0.79 vs WU +1.12/+0.91, 0/200)"
 ```
 
 ## 1. Question, Attribution & Pre-registration

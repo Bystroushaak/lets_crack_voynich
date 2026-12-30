@@ -25,6 +25,8 @@ import subprocess
 from pathlib import Path
 from collections import defaultdict
 
+from tools.refaktor.register_keys import load_facts
+
 REPO = OUT = DATA = Path()
 
 LANG_TEXTS = re.compile(r"^(arabic|basque|catalan|czech|finnish|german|hebrew|hungarian|italian|latin|occitan|spanish)(_[a-z]+)?(\.html)?\.txt$")
@@ -313,9 +315,8 @@ def fakta_codes() -> list[tuple[str, str]]:
         cells = line.split("|")
         if len(cells) > 3 and re.match(r"^\s*[A-Z]{1,2}\d+[a-z]?\b", cells[1]):
             rows.append((re.match(r"\s*([A-Z]{1,2}\d+[a-z]?)", cells[1]).group(1), line))
-    with open(REPO / "docs" / "fakta" / "fakta.toml", "rb") as handle:
-        for fact in tomllib.load(handle).get("fakt", []):
-            rows.append((fact["kod"], " ".join(str(v) for v in fact.values())))
+    for fact in load_facts(REPO / "docs" / "fakta" / "fakta.toml"):
+        rows.append((fact["code"], " ".join(str(v) for v in fact.values())))
     return rows
 
 

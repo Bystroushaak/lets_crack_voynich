@@ -3,7 +3,7 @@
 ```toml
 name = "bruteforcer_figures"
 date = 2026-10-13
-datum_zdroj = "git: commit 33380b83, which added the oldest file"
+date_source = "git: commit 33380b83, which added the oldest file"
 family = ""
 what = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
 question = "Pictures for the page remotefox_bruteforcer.md: what the sudoku by states (scripts/state_sudoku.py, scripts/state_sudoku_fast.py) does, drawn on real data."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/bruteforcer_figures.py"]
 commit = "33380b83"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["bruteforcer_figures_run.txt"]
 data_in_git = true

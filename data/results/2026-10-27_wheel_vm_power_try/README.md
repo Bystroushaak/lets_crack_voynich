@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_vm_power_try"
 date = 2026-10-27
-datum_zdroj = "git: commit d0b5c03d, which added the oldest file"
+date_source = "git: commit d0b5c03d, which added the oldest file"
 family = ""
 what = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…"
 question = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that its \"nothing\" on the manuscript means something? Success is the winner reading the text (a twin of the true program counts), not the true program coming first. wheel_vm_known ran one draw a phase, which is noise; this runs many."
@@ -15,7 +15,7 @@ scripts = ["scripts/wheel_vm_power.py"]
 commit = "d0b5c03d"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_vm_power_try_run.txt"]
 data_in_git = true

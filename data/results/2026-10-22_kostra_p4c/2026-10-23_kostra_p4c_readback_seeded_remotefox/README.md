@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p4c_readback_seeded_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, which added the oldest file"
+date_source = "git: commit 1cf09888, which added the oldest file"
 family = "kostra_p4c"
 what = "Read other text with the configurations that compose the inscription of f66r (kostra_p4c, device k2c34copy4proj_above reach next, mode merged, turn char, empty no): RemoteFox's idea (23 Oct 2026) \"na…"
 question = "does a configuration of kostra_p4c that composes the inscription with the manuscript's table of pairs (rings 1 and 3) read the other lines of f66r and the pages f58r, f49v, f85r1, f85r2 better than the configurations that compose it with a relabelled (null) table, and better than random keys?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/kostra_p4c_readback.py"]
 commit = "1cf09888"
 verdict = "no"
 result = "I164: Rosetta f66r in the canon with one error of the scribe (`kostra_p4c`), complete: the inscription without a slipped state composes on no device; not even the 104 hits without empty items have a key with zero errors (all need a slipped turn) and on readback they read mush (4,005 of 4,005 parts, 5,900,544 configurations; composes 9,252, all `k2c34`/`k4c34copy4proj_above*` (7,410 merged, 1,738 by words); 104 without empty items = 8 configurations × 13 variants of the seam, keys at 0 errors 0; decryption of f66r, f58r, f49v, f85r1, f85r2: read 0.646 against null tables 0.606 and random keys 0.611 (RemoteFox's readings 0.646 / 0.607 / 0.611; planted Latin with the full key from −0.37 / −0.40); checks 73,293 found, 1 missed, 30,836 without a plant)"
-zdroj_vysledku = "docs/fakta/fakta.toml I164"
+result_source = "docs/fakta/fakta.toml I164"
 facts = ["I164"]
 files = ["kostra_p4c_readback_seeded_remotefox_run.txt"]
 data_in_git = true

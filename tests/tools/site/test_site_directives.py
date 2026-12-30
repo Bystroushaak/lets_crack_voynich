@@ -11,6 +11,30 @@ from tools.site.directives import obalka
 from tools.site.directives import rows
 
 FACTS = """
+[[fact]]
+code = "A1"
+state = "✔"
+section = "A"
+fact = "Signs have fixed places in the word."
+numbers = "`q` first 99,4 %"
+check = "`q_marker.py`"
+link = "gramatika/KATALOG.md"
+
+[[fact]]
+code = "A2"
+section = "A"
+fact = "A claim with a | bar."
+numbers = "1"
+check = "x"
+
+[[fact]]
+code = "N1"
+section = "N"
+withdrawn = true
+fact = "Withdrawn: words are words."
+why = "F1: a word is no word of a language"
+"""
+CZECH_FACTS = """
 [[fakt]]
 kod = "A1"
 stav = "✔"
@@ -18,14 +42,6 @@ sekce = "A"
 fakt = "Signs have fixed places in the word."
 cisla = "`q` first 99,4 %"
 kontrola = "`q_marker.py`"
-odkaz = "gramatika/KATALOG.md"
-
-[[fakt]]
-kod = "A2"
-sekce = "A"
-fakt = "A claim with a | bar."
-cisla = "1"
-kontrola = "x"
 
 [[fakt]]
 kod = "N1"
@@ -47,6 +63,15 @@ co = "Read the page."
 fakta = ["A1"]
 """
 THEORIES = """
+[[theory]]
+id = "wheel"
+text = "The wheel ciphers."
+who = "both"
+state = "running"
+verdict = "open"
+facts = "A1"
+"""
+CZECH_THEORIES = """
 [[teorie]]
 id = "wheel"
 text = "The wheel ciphers."
@@ -82,18 +107,18 @@ def rendered(project: Path) -> str:
 
 
 def test_facts_by_code_become_a_table(registers: Path) -> None:
-    write_page(registers, '```{fakta}\nkody = ["A2", "A1"]\n```')
+    write_page(registers, '```{fakta}\ncodes = ["A2", "A1"]\n```')
 
     site = cli.build(jobs=1)
 
     page = rendered(registers)
     assert site.missing_references == []
     assert page.index("A claim with a | bar.") < page.index("Signs have fixed places")
-    assert '<a href="gramatika/KATALOG.html">odkaz</a>' in page
+    assert '<a href="gramatika/KATALOG.html">link</a>' in page
 
 
 def test_filter_and_view_choose_rows_and_renderer(registers: Path) -> None:
-    write_page(registers, '```{fakta}\nstazeno = true\nview = "seznam"\n```')
+    write_page(registers, '```{fakta}\nwithdrawn = true\nview = "seznam"\n```')
 
     cli.build(jobs=1)
 
@@ -103,7 +128,7 @@ def test_filter_and_view_choose_rows_and_renderer(registers: Path) -> None:
 
 
 def test_todo_and_theories(registers: Path) -> None:
-    write_page(registers, '```{todo}\nremotefox = true\n```\n\n```{teorie}\nstav = "bezi"\n```')
+    write_page(registers, '```{todo}\nremotefox = true\n```\n\n```{teorie}\nstate = "running"\n```')
 
     cli.build(jobs=1)
 
@@ -113,7 +138,7 @@ def test_todo_and_theories(registers: Path) -> None:
 
 
 def test_theories_as_a_list(registers: Path) -> None:
-    write_page(registers, '```{teorie}\nview = "seznam"\nstav = "bezi"\n```')
+    write_page(registers, '```{teorie}\nview = "seznam"\nstate = "running"\n```')
 
     cli.build(jobs=1)
 
@@ -122,8 +147,37 @@ def test_theories_as_a_list(registers: Path) -> None:
     assert "<em>Verdict:</em> open" in page
 
 
+def test_czech_registers_and_arguments_still_render_with_a_warning(
+    registers: Path, caplog: pytest.LogCaptureFixture
+) -> None:
+    (registers / "docs/fakta/fakta.toml").write_text(CZECH_FACTS, encoding="utf-8")
+    (registers / "docs/teorie/teorie.toml").write_text(CZECH_THEORIES, encoding="utf-8")
+    write_page(
+        registers,
+        '```{fakta}\nkody = ["A1", "N1"]\n```\n\n```{fakta}\nstazeno = true\nview = "seznam"\n```\n\n'
+        '```{teorie}\nview = "seznam"\nstav = "bezi"\nkdo = "oba"\n```',
+    )
+
+    with caplog.at_level(logging.WARNING):
+        cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert "<td>A1 ✔</td>" in page
+    assert "<td>F1: a word is no word of a language</td>" in page
+    assert "<li><strong>FAKTA N1</strong> Withdrawn: words are words.</li>" in page
+    assert "<strong><code>wheel</code></strong> (RemoteFox and the agents) The wheel ciphers." in page
+    assert "Czech register key in docs/fakta/fakta.toml" in caplog.text
+    assert "Czech register key in docs/teorie/teorie.toml" in caplog.text
+    assert "Czech directive argument 'kody'" in caplog.text
+
+
+def test_an_argument_under_both_names_fails(registers: Path) -> None:
+    with pytest.raises(ValueError, match="both 'stav' and 'state'"):
+        rows.english_arguments({"stav": "bezi", "state": "running"}, {"stav": "state"})
+
+
 def test_section_with_other_columns_gets_its_own_table(registers: Path) -> None:
-    write_page(registers, '```{fakta}\nkody = ["A1", "N1"]\n```')
+    write_page(registers, '```{fakta}\ncodes = ["A1", "N1"]\n```')
 
     cli.build(jobs=1)
 
@@ -173,11 +227,11 @@ def test_codes_lead_to_rows_of_the_register(registers: Path) -> None:
     [
         ("```{factz}\n```", "unknown directive"),
         ('```{fakta}\nview = "graf"\n```', "has no view 'graf'"),
-        ('```{fakta}\nkody = ["Z9"]\n```', "no kod Z9"),
-        ('```{fakta}\nsekce = "Q"\n```', "chooses no row"),
+        ('```{fakta}\ncodes = ["Z9"]\n```', "no code Z9"),
+        ('```{fakta}\nsection = "Q"\n```', "chooses no row"),
         ('```{fakta}\nradek = "A1"\n```', "unknown arguments of a directive: radek"),
         ('```{include}\nstranka = "docs/b.md"\nkotva = "nowhere"\n```', "has no heading with the anchor 'nowhere'"),
-        ('- item\n\n  ```{fakta}\n  kody = ["A1"]\n  ```', "top level"),
+        ('- item\n\n  ```{fakta}\n  codes = ["A1"]\n  ```', "top level"),
     ],
 )
 def test_wrong_directive_fails_the_build(registers: Path, block: str, error: str) -> None:
@@ -208,7 +262,7 @@ def test_include_shows_a_section_of_another_page(registers: Path) -> None:
 
 
 def test_changed_register_renders_again_only_pages_that_use_it(registers: Path) -> None:
-    write_page(registers, '```{fakta}\nkody = ["A1"]\n```')
+    write_page(registers, '```{fakta}\ncodes = ["A1"]\n```')
     cli.build(jobs=1)
     assert cli.build(jobs=1).documents_rendered == 0
 

@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_s3b_gain_rerank"
 date = 2026-10-21
-datum_zdroj = "git: commit c61e1d9e, which added the oldest file"
+date_source = "git: commit c61e1d9e, which added the oldest file"
 family = "hruba_old"
 what = "The s3b families of the brute force ranked by the gain alone, without the null of the words shuffled across the lines (nsh), and the verdict of scripts/archive/analysis/hruba_family_verdict.py on the programs that on…"
 question = "rerank: per family x language, which programs enter the top 20 by gain that were not in the top 20 by the old rank min(gain, gain_diff) (gain_diff = gain - gain_shuffled), and does every plant of hruba_s3 (lamac_hruba --plant) stay rank 1 by gain? verdict: does any of those new programs read (page: test A) or read better at the true places of the row (prevword: test B)?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/hruba_family_verdict_gain.py"]
 commit = "c61e1d9e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_s3b_gain_rerank_run.txt"]
 data_in_git = true

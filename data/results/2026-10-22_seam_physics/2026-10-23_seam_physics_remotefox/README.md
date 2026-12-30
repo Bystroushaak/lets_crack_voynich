@@ -3,7 +3,7 @@
 ```toml
 name = "seam_physics_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit a686b759, which added the oldest file"
+date_source = "git: commit a686b759, which added the oldest file"
 family = "seam_physics"
 what = "The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts…"
 question = "The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts with? (RemoteFox, 22 Oct 2026: \"the seam will surely be some physical property of how it is used\"; then the first unit of a word is, at least in part, an imprint of the wheel's position, a state marker at word_first, and the seam table is predictable from the wheel.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/seam_physics.py"]
 commit = "a686b759"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["seam_physics_remotefox_run.txt"]
 data_in_git = true

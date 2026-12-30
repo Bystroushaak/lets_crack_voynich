@@ -3,7 +3,7 @@
 ```toml
 name = "crib_read"
 date = 2026-10-02
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names?"
 question = "Brute force over names: do the labels of the zodiac and astronomical pages spell known names? (idea by RemoteFox, 2 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/label_crib.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["crib_read_key.txt"]
 data_in_git = true

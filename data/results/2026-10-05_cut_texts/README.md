@@ -3,7 +3,7 @@
 ```toml
 name = "cut_texts"
 date = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
+date_source = "git: commit 4571bc5f, which added the oldest file"
 family = ""
 what = "The texts for the grammar tests after the cut: the manuscript in four forms, real languages glued and cut again (RemoteFox, 5 Oct 2026)"
 question = "the grammar attempts (docs/gramatika/SYNTEZA.md) read the words as written. A fifth of the written words may be two words (docs/FACTS.md A17, A18). The scripts cut_grammar_tests.py, cut_classes.py, cut_endings.py and cut_parallels.py ask whether the verdicts hold on the text with the glued words cut apart. This module gives them the texts, the controls and the nulls, so that every script cuts and shuffles the same way."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/cut_texts.py"]
 commit = "4571bc5f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["cut_texts_run.txt"]
 data_in_git = true

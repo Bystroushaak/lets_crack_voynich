@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_under_171_figure"
 date = 2026-10-09
-datum_zdroj = "git: commit b30185dd, which added the oldest file"
+date_source = "git: commit b30185dd, which added the oldest file"
 family = ""
 what = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; Re…"
 question = "The signs of the wheel of f57v that stand under 171 of the row, drawn into the scan with our readings (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; RemoteFox, 9 Oct 2026: a line from the s of ring 4 through the centre ends on sh)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/f57v_under_171_figure.py"]
 commit = "b30185dd"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_under_171_figure_run.txt"]
 data_in_git = true

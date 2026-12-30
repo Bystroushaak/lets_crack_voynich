@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_atlas_top200"
 date = 2026-10-26
-datum_zdroj = "git: commit 55e35e40, which added the oldest file"
+date_source = "git: commit 55e35e40, which added the oldest file"
 family = "wheel_atlas"
 what = "Atlas of the wheel of f57v: for every word, where on the wheel to take which pieces to write it, fewest pieces first (RemoteFox 26 Oct 2026, 04:25: \"take different words of the manuscript, things fro…"
 question = "For each word: which decompositions into pieces of the wheel's items have the fewest pieces, where does every piece stand (ring, item, angle, part of the item), and how do the pieces of one decomposition lie to each other on the wheel (same item, neighbours, same ray, degrees and places of the row apart)."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/wheel_atlas.py"]
 commit = "55e35e40"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_atlas_top200.md"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "q_quarter_sign"
 date = 2026-10-26
-datum_zdroj = "git: commit 1fc59f45, which added the oldest file"
+date_source = "git: commit 1fc59f45, which added the oldest file"
 family = ""
 what = "`q` as a move to the next quadrant of the row (I232)"
 question = "The only `q` on the wheel (`qokar`, ring 1) stands at the start of the row's fourth quarter, right after the row's `172` (the controller's hypothesis, 26 Oct 2026): is `q` written when the beak crosses from one quarter of the row into the next? Three readouts on the manuscript, by hand, nothing built on the wheel."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/q/q_quarter_sign.py"]
 commit = "1fc59f45"
 verdict = "unsupported / with reservations"
 result = "unsupported. (a) after `qo` the units go forward less than after `o`: z −1.6 / −6.5 / −7.7 (power 1.00, \"no\"). (b) in letters there is no period of 17: z 1.4 / 0.6 / 0.5 (hands 2 and 3 \"no\" at power 0.98 and 0.99); plant R 0.64, z 32.4. (c) `qo-` after `-y` 1.59 / 1.68 / 1.78× (z 11.6 / 28.8 / 24.8), after `-e` 0.72 / 0.50 / 0.46× on 32 / 21 / 25 pairs: the linkage is the sound `y` (D4), not the end of a quadrant. · I232: `q` as a mark of the move to the next quadrant of the row is unsupported: after `qo` the units do not go forward along the row more than after `o` (less), the distances between `q`-words in letters have no period of 17; `qo-` after `-y` is the sound `y`, `-e` (place 16) adds nothing. ((a) z −1.6 / −6.5 / −7.7 (power 1.00); (b) R in letters z 1.4 / 0.6 / 0.5, in units 1.5 / 4.7 / 4.2 (unexplained); (c) `qo-` after `-y` 1.59 / 1.68 / 1.78× (z 11.6 / 28.8 / 24.8), after `-e` 0.72 / 0.50 / 0.46× (32 / 21 / 25 pairs))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: `q` as a move to the next quadrant of the row (I232); docs/fakta/fakta.toml I232"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: `q` as a move to the next quadrant of the row (I232); docs/fakta/fakta.toml I232"
 facts = ["I232"]
 files = ["q_quarter_sign_run.txt"]
 data_in_git = true

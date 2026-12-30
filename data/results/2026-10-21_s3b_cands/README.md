@@ -3,7 +3,7 @@
 ```toml
 name = "s3b_cands"
 date = 2026-10-21
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = ""
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["s3b_cands_0728.txt", "s3b_cands_0827.txt"]
 data_in_git = true

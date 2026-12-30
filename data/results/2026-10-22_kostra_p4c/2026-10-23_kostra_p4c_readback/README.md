@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p4c_readback"
 date = 2026-10-23
-datum_zdroj = "git: commit 803235df, which added the oldest file"
+date_source = "git: commit 803235df, which added the oldest file"
 family = "kostra_p4c"
 what = "Rosetta of f66r in the canon with one scribe's error, whole (I164)"
 question = "does a configuration of kostra_p4c that composes the inscription with the manuscript's table of pairs (rings 1 and 3) read the other lines of f66r and the pages f58r, f49v, f85r1, f85r2 better than the configurations that compose it with a relabelled (null) table, and better than random keys?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/kostra_p4c_readback.py"]
 commit = "803235df"
 verdict = "weak"
 result = "weak no / blind. Done 4,005 of 4,005 parts, 5,900,544 configurations. The inscription is composed by 9,252, all on the device `copy4proj_above` on cut 34 (`k2c34` 878 + 2,174 + 2,252, `k4c34` 3 × 1,316; 7,410 merged, 1,738 by words); with a local scribe error none, every hit needs a slipped turn, which the scribe must not make. Not even the 104 hits without empty items (8 configurations × 13 seam variants) have a key with zero errors. Deciphering five pages with the keys of those eight configurations gives mush: read 0.646 against null tables 0.606 and random keys 0.609; a language model of +6.9 against nulls +3.1 is the trace of a fitted key. The read-back check failed: the planted Latin enciphered by the first configuration is not read with the key from the inscription (z −1.33) and even the full key does not read it better than a random one (z +0.61), so the family `copy4proj_above` c34 is blind to the read-back in principle."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta of f66r in the canon with one scribe's error, whole (I164)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta of f66r in the canon with one scribe's error, whole (I164)"
 facts = []
 files = ["kostra_p4c_readback_run.txt"]
 data_in_git = true

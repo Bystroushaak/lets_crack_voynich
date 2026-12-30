@@ -3,7 +3,7 @@
 ```toml
 name = "baterie_b"
 date = 2026-10-30
-datum_zdroj = "battery run"
+date_source = "battery run"
 family = "baterie_b"
 what = "Part B of the battery of analyses: 13 analyses on box.sources and the Result contract, parity old number → ZL → his reading"
 question = "Do the analyses that read through the MDL reader cipher_units_slots (and seam_row_step, column_char_line_info, label_state) give the same numbers as before after the rewrite onto box.sources, and what moves under his reading?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/run_all.py", "scripts/cipher_units_slots.py", "scri
 commit = "f68562fa"
 verdict = "description"
 result = "Under ZL the reader is exactly the old one (under his reading too the old corpus remotefox). The numbers of the hands hold to the 2nd to 3rd decimal place; what moves comes from the canon (sh also with y, 12 readings instead of 9) and from the per-unit draws, not from the reader. Under his reading only hand 1 (f49v) and label_state (+9 labels from his f66r and f49v) move against ZL. The check failed for page_turn_jump (before too), page_colour_slots (before too), page_colour_core_echo (by a hair, K2r) and word_order_operations (C1 by a hair)."
-zdroj_vysledku = "README.md"
+result_source = "README.md"
 facts = ["I146", "I161", "I200", "I201", "I203", "I204", "I206", "I207", "I210"]
 files = ["2026-10-30_analysis_zl_canon/analysis.md", "2026-10-30_analysis_remotefox_canon/analysis.md"]
 data_in_git = true

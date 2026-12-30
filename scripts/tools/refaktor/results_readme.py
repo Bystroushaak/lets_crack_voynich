@@ -32,6 +32,7 @@ from collections import defaultdict
 from dataclasses import field
 from dataclasses import dataclass
 
+from tools.refaktor import register_keys
 from tools.refaktor.data_move import MANIFEST
 from tools.refaktor.data_move import read_plan
 from tools.refaktor.header_keys import english_header
@@ -158,7 +159,7 @@ def leaf_header(leaf: Leaf, facts: dict[str, dict], writeups: list[Writeup]) -> 
     return {
         "name": name,
         "date": datetime.date.fromisoformat(day),
-        "datum_zdroj": describe_date_source(oldest),
+        "date_source": describe_date_source(oldest),
         "family": DAY.match(family).group(2) if family else "",
         "what": sections[0].heading if sections else docstring.get("what", NOT_WRITTEN),
         "question": docstring.get("question", NOT_WRITTEN),
@@ -170,7 +171,7 @@ def leaf_header(leaf: Leaf, facts: dict[str, dict], writeups: list[Writeup]) -> 
         "commit": oldest["commit"] or NOT_WRITTEN,
         "verdict": verdict,
         "result": result,
-        "zdroj_vysledku": source,
+        "result_source": source,
         "facts": codes,
         "files": sorted(path[len(leaf.path) + 1 :] for path in leaf.files)[:200],
         "data_in_git": all(record["git"] == "ano" for record in leaf.records),
@@ -235,8 +236,7 @@ def code_order(code: str) -> tuple:
 
 
 def load_facts() -> dict[str, dict]:
-    with open(ROOT / "docs/fakta/fakta.toml", "rb") as handle:
-        return {fact["kod"]: fact for fact in tomllib.load(handle)["fakt"]}
+    return {fact["code"]: fact for fact in register_keys.load_facts(ROOT / "docs/fakta/fakta.toml")}
 
 
 @dataclass
@@ -313,9 +313,9 @@ def describe_result(codes: list[str], facts: dict[str, dict], sections: list[Wri
         if fact is None:
             continue
 
-        numbers = f" ({plain(fact['cisla'])})" if fact.get("cisla") else ""
-        texts.append(f"{code}: {plain(fact['fakt'])}{numbers}")
-        verdicts.append("withdrawn" if fact.get("stazeno") else FACT_VERDICT.get(fact.get("stav", "")[:1], ""))
+        numbers = f" ({plain(fact['numbers'])})" if fact.get("numbers") else ""
+        texts.append(f"{code}: {plain(fact['fact'])}{numbers}")
+        verdicts.append("withdrawn" if fact.get("withdrawn") else FACT_VERDICT.get(fact.get("state", "")[:1], ""))
         sources.append(f"docs/fakta/fakta.toml {code}")
     if not texts:
         return NOT_WRITTEN, "", ""
@@ -374,15 +374,15 @@ def family_header(
         "date": datetime.date.fromisoformat(day),
         "title": title,
         "description": shorten(" ".join(description.split()), 1000),
-        "zdroj": source,
-        "listy": children,
+        "source": source,
+        "runs": children,
         "files": own_files,
     }
     if path in leaves:
         own = leaves[path]
         codes = sorted({code for record in own.records for code in record["fakta"]}, key=code_order)
         result, verdict, result_source = describe_result(codes, facts, matching_writeups(own, writeups))
-        header |= {"verdict": verdict, "result": result, "zdroj_vysledku": result_source, "facts": codes}
+        header |= {"verdict": verdict, "result": result, "result_source": result_source, "facts": codes}
     return {"family": header | {"filled": "auto"}}
 
 

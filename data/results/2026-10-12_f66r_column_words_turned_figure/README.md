@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_column_words_turned_figure"
 date = 2026-10-12
-datum_zdroj = "git: commit 6615bf70, which added the oldest file"
+date_source = "git: commit 6615bf70, which added the oldest file"
 family = ""
 what = "The fifteen words of the left column of f66r, each cut from the scan and shown four ways."
 question = "The fifteen words of the left column of f66r, each cut from the scan and shown four ways. (RemoteFox, 12 Oct 2026: the words as a row from the top down, then mirrored, then turned upside down, then that mirrored too.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f66r_column_words_turned_figure.py"]
 commit = "6615bf70"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_column_words_turned_figure_run.txt"]
 data_in_git = true

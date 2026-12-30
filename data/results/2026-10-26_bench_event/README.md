@@ -3,7 +3,7 @@
 ```toml
 name = "bench_event"
 date = 2026-10-26
-datum_zdroj = "git: commit eea28e93, which added the oldest file"
+date_source = "git: commit eea28e93, which added the oldest file"
 family = ""
 what = "Bench as an event on the wheel (I217)"
 question = "Around every word with a high sign (the middle) the pair (word before, word after) in the same line. A middle with a bench (bench_neighbours.occurrences: some high sign benched) against a middle with the same core and no bench on the same page (core as bench_shape_page.parse registers it: the first high sign with the e, ch and sh touching it replaced by the bare sign, qockhy qokchy qokeey -> qoky). Strata = (page, core) holding both kinds; only those enter."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/lavice/bench_event.py"]
 commit = "eea28e93"
 verdict = "weak / with reservations"
 result = "weak, no event. A jump by 90° (window 75–105°) would show (plant z 6.2), manuscript +0.24; by 180° (plant 7.3) manuscript −0.21; any turn at all (plant −5.5) manuscript +1.56. Power 0.38 to 0.54, hence \"weak\", not \"no\": a full jump after every bench the book does not have, a jump at only some of the benches the test does not see. A turn by 5°, a change of ring and the similarity of neighbours are below the resolution (plant not found). Outside the rule: the neighbours around a bench are more similar to each other (nearly identical pairs 0.242 against 0.184, z +2.66, mainly hand 2), the opposite of the prediction of interpretations 3 and 4; the gauge failed the check, it is not a finding. · I217: Around a bench no jump of the wheel by a quadrant or across the centre is visible (weak: a full jump after every bench would be seen by the test); a turn by 5°, a change of ring and the similarity of neighbours are below the resolution. (hands 1–3 combined, 376 / 484 triples; window 90° manuscript z +0.24 (plant 6.2), 180° −0.21 (plant 7.3), any turn +1.56 (plant −5.5); power 0.38 to 0.54; outside the rule neighbours around a bench more similar 0.242 against 0.184 (z +2.66, the gauge failed))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench as an event on the wheel (I217); docs/fakta/fakta.toml I217"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench as an event on the wheel (I217); docs/fakta/fakta.toml I217"
 facts = ["I217"]
 files = ["bench_event_run.txt"]
 data_in_git = true

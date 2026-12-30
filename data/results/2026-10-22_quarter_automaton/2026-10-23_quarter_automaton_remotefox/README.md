@@ -3,7 +3,7 @@
 ```toml
 name = "quarter_automaton_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit a686b759, which added the oldest file"
+date_source = "git: commit a686b759, which added the oldest file"
 family = "quarter_automaton"
 what = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
 question = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open). The row is the same in every quarter except place 9: quarters 1 and 2 hold `f`, 3 and 4 hold `p`, so `f` / `p` in the text may be the visible half of the state (1-2 vs 3-4). Scope (RemoteFox, 22 Oct): only the pages f66r, f49v, f58r, f85r1, f85r2, each alone and the five together; the rest of the manuscript is not measured. A page is one hand."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/quarter_automaton.py"]
 commit = "a686b759"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["quarter_automaton_remotefox_run.txt"]
 data_in_git = true

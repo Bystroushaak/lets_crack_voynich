@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_pool_check_m3u"
 date = 2026-10-24
-datum_zdroj = "git: commit 7651e564, which added the oldest file"
+date_source = "git: commit 7651e564, which added the oldest file"
 family = "sieve_pool"
 what = "Check of the sieve, measure 3 (I187)"
 question = "which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_pool.py"]
 commit = "7651e564"
 verdict = "check passed / holds"
 result = "check passed. Readback by a reader with the language (lmcer ≤ 0.10, the value in the record, the threshold goes down without a recount), key random or designed and the alphabet fold / merge / drop as axes. 88 variants of 29 plants: readback in 100 % of the draws, the same texts with a wrong key fail in 100 %, the scrambled and the blind machine fail; 15 conditions hold (without M2, which together with the others did not reach 95 %); fold with a random key gives the text of measure 2 bit by bit. The axis of output related to the unit by which it was entered (RemoteFox: \"write from `aiin` on\"; space `l2u`): 40 variants of 16 plants, readback 100 %, a reader without the axis (whole item) fails in 100 %, floors 2+3 ≥ 95 %. · I187: Check of the sieve, measure 3 (readback by a reader with the language, lmcer ≤ 0.10; key random / designed, alphabet fold / merge / drop) and axes of output from the input unit (`l2u`): both passed (88 variants of 29 plants: readback 100 %, with a wrong key fails 100 %, 15 conditions (M1 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28; M2 dropped out, together below 95 %); fold with a random key = text of measure 2 bit by bit; axis `l2u`: 40 variants of 16 plants, readback 100 %, a reader without the axis (whole item) fails 100 %, floors 2+3 ≥ 95 %)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Check of the sieve, measure 3 (I187); docs/fakta/fakta.toml I187"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Check of the sieve, measure 3 (I187); docs/fakta/fakta.toml I187"
 facts = ["I187"]
 files = ["sieve_pool_check_m3u_run.txt"]
 data_in_git = true

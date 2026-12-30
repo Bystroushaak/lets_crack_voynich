@@ -3,7 +3,7 @@
 ```toml
 name = "type_neighbours"
 date = 2026-10-06
-datum_zdroj = "git: commit bf736773, which added the oldest file"
+date_source = "git: commit bf736773, which added the oldest file"
 family = ""
 what = "Do frequent word forms have their own neighbours beyond the seam, and is it a matter of the word or of its form?"
 question = "Do common word types have neighbours of their own above the seam, and is it the word or its shape that has them?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/type_neighbours.py"]
 commit = "bf736773"
 verdict = "weak / with reservations"
 result = "weak. The measure shows linkage beyond the seam in all forms of the text and in all hands: frequent forms say about the next word 21 to 47 thousandths of a bit per occurrence (3.5 to 18.7 deviations), between full words 13 to 28. A large part of it, however, is made by words from the edges of the line; among inner words 18.1 remains for hand 1, 29.8 for hand 2 and 7.6 thousandths of a bit per pair for hand 3. The original claim of three quarters from the form does not hold. · F23: Frequent word forms have neighbours beyond the seam, but to a large part it is made by words from the edges of the line, not by order (150 most frequent forms, linkage to the word 1 / 2 / 3 places further above the null that holds the seam inside the paragraph, thousandths of a bit per occurrence, five forms × hands 1, 2, 3 and 2 with 3: 21 to 47 / −4 to 26 / 1 to 15 (for the neighbour 3.5 to 18.7 deviations); between full words 13 to 28. Under the null inside the page 67.1 (hands 2 and 3); a table blind to the form in six deals without nulls 124 to 145, with a quarter of nulls 62 to 80, with half 26 to 45. Under the fine null (frame and the count of `e`; it shuffles 11 % of places) manuscript 6.6, tables 21 to 29 / 4 to 12 / 1 to 7)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Do frequent word forms have their own neighbours beyond the seam, and is it a matter of the word or of its form?; docs/fakta/fakta.toml F23"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Do frequent word forms have their own neighbours beyond the seam, and is it a matter of the word or of its form?; docs/fakta/fakta.toml F23"
 facts = ["F23"]
 files = ["type_neighbours_run.txt"]
 data_in_git = true

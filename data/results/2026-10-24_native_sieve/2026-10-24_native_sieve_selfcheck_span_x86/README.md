@@ -3,7 +3,7 @@
 ```toml
 name = "native_sieve_selfcheck_span_x86"
 date = 2026-10-24
-datum_zdroj = "git: commit 4f037250, which added the oldest file"
+date_source = "git: commit 4f037250, which added the oldest file"
 family = "native_sieve"
 what = "The sieve's hot loops in native code (native_sieve.c through ctypes), optional and bit for bit the Python ones: sieve_axes.generate (the walk of a text with the scribe), sieve_axes.readback without a…"
 question = "The sieve's hot loops in native code (native_sieve.c through ctypes), optional and bit for bit the Python ones: sieve_axes.generate (the walk of a text with the scribe), sieve_axes.readback without a twin (the reader's walk and Reader.ambiguous; measure 3 also the reader with the language, sieve_lmreader.lmcer_errors, sn_lmcer: the trigram's logp table comes from Python, the C side only adds in Python's order), sieve_targets.burn, the steps M1, M2, M3a, M3y, M9e, M9a, M14 of sieve_targets.Lazy, and M11, M27 on word ids. The random generator is CPython's own MT19937: the Python random.Random's state goes in (getstate), the C side draws exactly what random.py would draw (getrandbits, _randbel…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/native_sieve.py"]
 commit = "4f037250"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["native_sieve_selfcheck_span_x86_run.txt"]
 data_in_git = true

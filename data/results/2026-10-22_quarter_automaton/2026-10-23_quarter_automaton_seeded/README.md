@@ -3,7 +3,7 @@
 ```toml
 name = "quarter_automaton_seeded"
 date = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, which added the oldest file"
+date_source = "git: commit 1cf09888, which added the oldest file"
 family = "quarter_automaton"
 what = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
 question = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open). The row is the same in every quarter except place 9: quarters 1 and 2 hold `f`, 3 and 4 hold `p`, so `f` / `p` in the text may be the visible half of the state (1-2 vs 3-4). Scope (RemoteFox, 22 Oct): only the pages f66r, f49v, f58r, f85r1, f85r2, each alone and the five together; the rest of the manuscript is not measured. A page is one hand."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/quarter_automaton.py"]
 commit = "1cf09888"
 verdict = "with reservations"
 result = "I166: The center of the wheel as an automaton over four quadrants (f/p as half of the state, HMM of 4 quadrants, inscriptions as conditions of Mealy, inflow into quadrant 1): on five pages no or indistinguishable; the automaton stays an axis of the sieve (f/p (81 occurrences) indistinguishable on all pages; HMM: true wheel 7th, 8th and 11th of 20 (unit, word, line); Mealy p 0.092 (5 pages; RemoteFox's readings 0.089); gallows K/FP/T in the cell above the seam null from +12.5 (+13.0), order by line no; inflow into 1 (normalized by occupancy) manuscript 20th, 18th and 11th of 20)"
-zdroj_vysledku = "docs/fakta/fakta.toml I166"
+result_source = "docs/fakta/fakta.toml I166"
 facts = ["I166"]
 files = ["quarter_automaton_seeded_run.txt"]
 data_in_git = true

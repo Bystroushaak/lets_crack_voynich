@@ -3,7 +3,7 @@
 ```toml
 name = "state_tagged_words_figure"
 date = 2026-10-10
-datum_zdroj = "git: commit f01cd976, which added the oldest file"
+date_source = "git: commit f01cd976, which added the oldest file"
 family = ""
 what = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
 question = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/state_tagged_words_figure.py"]
 commit = "f01cd976"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["state_tagged_words_figure_run.txt"]
 data_in_git = true

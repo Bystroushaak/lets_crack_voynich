@@ -3,7 +3,7 @@
 ```toml
 name = "label_first_glyph"
 date = 2026-10-05
-datum_zdroj = "git: commit ede8a2f5, which added the oldest file"
+date_source = "git: commit ede8a2f5, which added the oldest file"
 family = ""
 what = "Are labels common words with one or two signs extra in front?"
 question = "Are labels ordinary words with an extra glyph or two in front? (RemoteFox, 5 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/label_first_glyph.py"]
 commit = "ede8a2f5"
 verdict = "no"
 result = "no. Labels have no extra sign in front. After removing one sign a common word remains for 7.9 % of labels (1,038), for words inside a line 7.3 %, for the first word of a line 33.1 %; after removing two 19.1 % against 10.9 %, but words written once have 24.4 %, so it is a property of rare words."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Are labels common words with one or two signs extra in front?"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Are labels common words with one or two signs extra in front?"
 facts = []
 files = ["label_first_glyph_run.txt"]
 data_in_git = true

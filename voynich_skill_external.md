@@ -54,12 +54,12 @@ The agent must not try the pool (section below). If it asks you for something li
 
 ### TOML registries
 
-Field names are Czech; the meaning is in the table. Load a registry with `tomllib` and filter, or `grep -n -A8 '^kod = "I549"'`. The recipes are in `llms.txt`.
+Field names of the fact and theory registries are English, of the task registry Czech; the meaning is in the table. Load a registry with `tomllib` and filter, or `grep -n -A8 '^code = "I549"'`. The recipes are in `llms.txt`.
 
 | file | records | key | main fields | digest |
 |---|---|---|---|---|
-| `docs/fakta/fakta.toml` (>1 MB, never load whole) | `[[fakt]]`, every measured result | `kod` (`I549`; the letter is the section) | `stav` (✔ holds, ⚠ weak / partial / undecided, ✖ refuted, ▽ withdrawn), `fakt` (one sentence with a link to the result README), `cisla` (numbers), `kontrola` (the check), `sekce`, `kdo` (who), `pozn` (note) | `docs/ai/facts.tsv` |
-| `docs/teorie/teorie.toml` | `[[teorie]]`, hypotheses | `id` (`T167`) | `text`, `stav` (`nezkouseno` not tested, `zkouseno` tested, `zkouseno_blbe` tested in a way that does not count, `bezi` running), `verdikt`, `fakta` (codes), `remotefox` (what the author said) vs `agent` (what an agent added), `osa` (axis) | `docs/ai/theories.tsv` |
+| `docs/fakta/fakta.toml` (>1 MB, never load whole) | `[[fact]]`, every measured result | `code` (`I549`; the letter is the section) | `state` (✔ holds, ⚠ weak / partial / undecided, ✖ refuted, ▽ withdrawn), `fact` (one sentence with a link to the result README), `numbers`, `check`, `section`, `who`, `note`, `sentence` (short form for the digest) | `docs/ai/facts.tsv` |
+| `docs/teorie/teorie.toml` | `[[theory]]`, hypotheses | `id` (`T167`) | `text`, `who` (`RemoteFox`, `agent`, `both`), `state` (`untested`, `tested`, `tested_badly` tested in a way that does not count, `running`), `verdict`, `facts` (codes), `remotefox` (what the author said) vs `agent` (what an agent added), `axis`, `note` | `docs/ai/theories.tsv` |
 | `docs/todo/todo.toml` | `[[ukol]]`, open tasks | `id` | `nazev`, `co`, `stav`, `priorita` (P0 leads to reading, P1 narrows the search, P2 code), `fakta`, `remotefox` | (small, load whole) |
 | `docs/distributed/rodiny/rodiny.toml` | `[[family]]`, families of brute-force jobs | `id` | `title`, `status`, `pattern`, `numbers`, `writeup`, `remotefox`, `agent` | `docs/ai/families.tsv` |
 | `remotefox/astra/machines.toml` | tables by kind of machine (`letter_input`, `bench`, `simultaneous`, `other_searches`), one line of text per machine | the machine name (`bench.e_run`) | the fact code first, then what the machine kept fixed and what it found; `limits` says what the map does not cover | (small, load whole before proposing a machine) |

@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_along_rings"
 date = 2026-10-09
-datum_zdroj = "git: commit 856af14e, which added the oldest file"
+date_source = "git: commit 856af14e, which added the oldest file"
 family = ""
 what = "Does the text of f66r run along the text of the rings of f57v?"
 question = "Does the text of f66r run along the text of the rings of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 1)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_along_rings.py"]
 commit = "856af14e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_along_rings_run.txt"]
 data_in_git = true

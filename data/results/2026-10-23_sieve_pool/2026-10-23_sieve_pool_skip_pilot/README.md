@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_pool_skip_pilot"
 date = 2026-10-23
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "sieve_pool"
 what = "Periodic skip: Rosetta f66r and a sieve pilot (I172)"
 question = "which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/sieve_pool.py"]
 commit = "not written"
 verdict = "undecided / with reservations"
 result = "undecided (not refuted, only indistinguishable). A turn skipped by a rule (period N of 2 to 12 letters or every k-th word boundary, shift ±1 or ±step, phase free per line) is an axis of the algorithm, not an error of the scribe. The inscription of f66r with 0 errors of the scribe composes 64 skip schedules (period 56, Latin 8), all exactly with the keys of the slipped solution from I164; null tables compose 269 (period 202, Latin 41, cipher 26), none with such a key. The check (planted Latin with a periodic and with a word skip) failed: the full key with the right schedule LM from +0.68 / −0.41 against random keys up to +2.66 (under fixed chance per page +1.22 / +0.35 in ZL, +1.13 / +0.43 with RemoteFox's readings, random up to +2.37). Decryption of five pages with a skip does not raise the true keys above the run without a skip (without skip mean LM from +7.35, with skip +5.82, max +12.66; nulls and random keys with a skip mean +1.22, max +5.57). Sieve pilot (240 pairs `l2`: a machine with a skip against a twin without it): the readback differs in 0.5 % of pairs, the same as a twin with a different seed; the set of surviving hands in floors 2+3 is 11.8 % more than noise, but from only 17 pairs and the noise itself is 17.6 %; a reader without a skip does not read the text with a skip in 92.2 % of pairs. · I172: Periodic skip (a turn skipped by a rule, an axis of the algorithm): not refuted, only indistinguishable; the inscription of f66r composes with the keys of the slipped solution, but null tables compose too (Rosetta with 0 errors: 64 schedules (all with a slip key) against null tables 269 (none); check: full key LM from +0.68 / −0.41 against n…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Periodic skip: Rosetta f66r and a sieve pilot (I172); docs/fakta/fakta.toml I172"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Periodic skip: Rosetta f66r and a sieve pilot (I172); docs/fakta/fakta.toml I172"
 facts = ["I172"]
 files = ["sieve_pool_skip_pilot_run.txt"]
 data_in_git = true

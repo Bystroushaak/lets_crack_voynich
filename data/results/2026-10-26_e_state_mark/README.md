@@ -3,7 +3,7 @@
 ```toml
 name = "e_state_mark"
 date = 2026-10-26
-datum_zdroj = "git: commit 4f17fa87, which added the oldest file"
+date_source = "git: commit 4f17fa87, which added the oldest file"
 family = ""
 what = "Is the number of e in a word a property of the page EVERYWHERE in the word, or only at the high sign?"
 question = "Is the number of e in a word a property of the page EVERYWHERE in the word, or only at the high sign?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/e_state_mark.py"]
 commit = "4f17fa87"
 verdict = "holds"
 result = "I219: The count of `e` in a word changes with the page everywhere, not only at a gallows, independently of the skeleton of the word and without linkage to the neighbours above the page. This fits a wheel set differently for every page; where the `e` comes from (from the row / ring 4 via the algorithm and a word of the plaintext, or written outside the pieces), the data do not distinguish. (I(count of `e`; page | skeleton) z 9.9 / 11.0 / 10.3; page correlation z 23.8 / 31.6 / 32.1; without a gallows 8.0 / 12.3 / 6.3; word beginning 9.7 / 9.2 / 7.3; at a gallows 3.5 / 5.8 / 6.2; neighbours −1.3 / −0.4 / −0.3 (power 0.85–0.98))"
-zdroj_vysledku = "docs/fakta/fakta.toml I219"
+result_source = "docs/fakta/fakta.toml I219"
 facts = ["I219"]
 files = ["e_state_mark_run.txt"]
 data_in_git = true

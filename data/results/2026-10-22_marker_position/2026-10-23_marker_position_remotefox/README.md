@@ -3,7 +3,7 @@
 ```toml
 name = "marker_position_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit a686b759, which added the oldest file"
+date_source = "git: commit a686b759, which added the oldest file"
 family = "marker_position"
 what = "Setting markers in the manuscript: is a unit at a fixed place of the line or word written by the scribe as a mark of the wheel's setting rather than by the wheel?"
 question = "for each position P (line_first: the first unit of a line; word_first: the first unit of a word that has a word before it in the line; word_last: the last unit of a word of two or more units) two things: (a) independence of the PREVIOUS context: I(X; previous), X the unit at P; (b) the marker determines what FOLLOWS: I(X; following). A pseudorandom marker: (a) about zero AND (b) above zero. A state marker: (a) above zero (the state it copies came from what was written before) and (b) above zero. Text without a marker: both as the language and the machine give, i.e. (a) and (b) above zero in a text with word structure. So the test separates \"pseudorandom\" from \"state or no marker\"; state and…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/marker_position.py"]
 commit = "a686b759"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["marker_position_remotefox_run.txt"]
 data_in_git = true

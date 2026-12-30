@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_plant_truth"
 date = 2026-10-20
-datum_zdroj = "git: commit a9e4f08b, which added the oldest file"
+date_source = "git: commit a9e4f08b, which added the oldest file"
 family = "hruba_old"
 what = "Why the brute force's anneal beats the truth on its own control (no annealing here, a greedy walk at most): the plant of lamac_hruba (`k3 prev whole + next next proj_above`, latin) built exactly as l…"
 question = "Why the brute force's anneal beats the truth on its own control (no annealing here, a greedy walk at most): the plant of lamac_hruba (`k3 prev whole + next next proj_above`, latin) built exactly as lamac_hruba builds it, then"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/hruba_plant_truth.py"]
 commit = "a9e4f08b"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_plant_truth_run.txt"]
 data_in_git = true

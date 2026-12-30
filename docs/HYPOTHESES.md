@@ -8,26 +8,26 @@ A theory is decided by a test that first finds the thing in a text where it was 
 
 ```{teorie}
 view = "seznam"
-stav = "bezi"
+state = "running"
 ```
 
 ## Untested
 
 ```{teorie}
 view = "seznam"
-stav = "nezkouseno"
+state = "untested"
 ```
 
 ## Tested badly
 
 ```{teorie}
 view = "seznam"
-stav = "zkouseno_blbe"
+state = "tested_badly"
 ```
 
 ## Tested
 
 ```{teorie}
 view = "seznam"
-stav = "zkouseno"
+state = "tested"
 ```

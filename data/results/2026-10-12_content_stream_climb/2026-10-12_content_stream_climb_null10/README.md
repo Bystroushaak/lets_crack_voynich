@@ -3,7 +3,7 @@
 ```toml
 name = "content_stream_climb_null10"
 date = 2026-10-12
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "content_stream_climb"
 what = "Does the part of the word that the state does not bind carry a language, one letter per word?"
 question = "Does the part of the word that the state does not bind carry a language, one letter per word? (RemoteFox, 12 Oct 2026: the key of a word is its start and gallows, bound to the seam and the place in the line (I103); the last glyph, the ending and the count of `e` are the least bound, so if the text is a cipher with one letter per word, the plaintext is there.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/content_stream_climb.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["content_stream_climb_null10_run.txt"]
 data_in_git = false

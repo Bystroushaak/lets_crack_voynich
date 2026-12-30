@@ -3,7 +3,7 @@
 ```toml
 name = "solverkolo_motion_m3"
 date = 2026-10-22
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "solverkolo"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["solverkolo_motion_m3_jobs.txt"]
 data_in_git = true

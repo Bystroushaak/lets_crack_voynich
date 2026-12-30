@@ -3,7 +3,7 @@
 ```toml
 name = "numerals_hunt"
 date = 2026-10-02
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Hunt for numbers in the Voynich manuscript, four ways."
 question = "Hunt for numbers in the Voynich manuscript, four ways. (RemoteFox, 2 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/numerals_hunt.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["numerals_hunt.tsv"]
 data_in_git = true

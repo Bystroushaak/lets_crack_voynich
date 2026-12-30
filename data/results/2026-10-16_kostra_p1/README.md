@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_p1"
 date = 2026-10-16
-datum_zdroj = "git: commit e807ec09, which added the oldest file"
+date_source = "git: commit e807ec09, which added the oldest file"
 family = ""
 what = "Checks of the skeleton tiers in the alphabet of units (I139)"
 question = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search. Which configurations of the skeleton write a text whose fingerprints lie as close to the manuscript as the manuscript lies to itself?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_fingerprints.py"]
 commit = "e807ec09"
 verdict = "holds"
 result = "holds. Tier 1 (fingerprints) passed in all 13 branches for a turn per word and per letter (power 11 to 12 %, the same as in the old reading). Tier 2 (unrolling onto places of the wheel, measure v2 without a penalty) passed in 13 of 13: the planted text 3.23 to 3.93 bits per letter against nulls of 4.02 to 4.54, power 100 % (one branch 75 %). Tier 3 (Latin alphabet on the row, Viterbi) passed in 10 of 13: the planted text reads 44 to 57 % of letters correctly and the bits lie below all nulls; three branches did not pass (7 %, 33 %, and 44 % above one null). In the old reading tier 3 passed in 7 to 8 of 13 (I132). Tier 1 cuts off only 11 to 12 % of bad steps (that is its power), so it is left out as a sieve; into the queue go, after the brute force, tier 2 over all configurations (`--all`, 3,072 jobs, suffix `_sb`) and after it tier 3 (1,776 jobs, without the three seam branches whose check did not pass)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Checks of the skeleton tiers in the alphabet of units (I139)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Checks of the skeleton tiers in the alphabet of units (I139)"
 facts = []
 files = ["kostra_p1_jobs.txt"]
 data_in_git = true

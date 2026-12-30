@@ -3,7 +3,7 @@
 ```toml
 name = "cut_grammar_tests"
 date = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
+date_source = "git: commit 4571bc5f, which added the oldest file"
 family = ""
 what = "The grammar tests that exist, run again on the text with the glued words cut apart (RemoteFox, 5 Oct 2026)"
 question = "the tests behind docs/gramatika/SYNTEZA.md (docs/FACTS.md P9 to P14) and the class scripts read the words as written. Do their numbers hold when a fifth of the written words is cut in two?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/cut_grammar_tests.py"]
 commit = "4571bc5f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["cut_grammar_tests_run.txt"]
 data_in_git = true

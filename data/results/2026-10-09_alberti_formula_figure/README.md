@@ -3,7 +3,7 @@
 ```toml
 name = "alberti_formula_figure"
 date = 2026-10-09
-datum_zdroj = "git: commit e1986a97, which added the oldest file"
+date_source = "git: commit e1986a97, which added the oldest file"
 family = ""
 what = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9."
 question = "A picture of Alberti's cipher disk (the formula of De componendis cifris) at one setting, for the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md (RemoteFox, 9 Oct 2026: \"describe there also how Alberti works and what he writes and what can be relevant\")."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/alberti_formula_figure.py"]
 commit = "e1986a97"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["alberti_formula_figure_run.txt"]
 data_in_git = true

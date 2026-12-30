@@ -3,7 +3,7 @@
 ```toml
 name = "lamac_system_figures"
 date = 2026-10-15
-datum_zdroj = "git: commit c1db9f7b, which added the oldest file"
+date_source = "git: commit c1db9f7b, which added the oldest file"
 family = ""
 what = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
 question = "Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and docs/distributed/system.md (how it runs), for a reader who has never seen the system:"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/lamac_system_figures.py"]
 commit = "c1db9f7b"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["lamac_system_figures_run.txt"]
 data_in_git = true

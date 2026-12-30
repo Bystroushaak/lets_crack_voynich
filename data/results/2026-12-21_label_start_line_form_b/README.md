@@ -1,22 +1,22 @@
 # I643: Standalone `o-` Labels as Start-Line Copying from `f57v` Ring 2 (`popisek_jako_radek`, Form b)
 
 ```toml
-kod = "I643"
+code = "I643"
 date = "2026-12-21"
 verdict = "partly"
-teorie = "popisek_jako_radek"
+theory = "popisek_jako_radek"
 script = "data/results/2026-12-21_label_start_line_form_b/label_start_line_form_b.py"
 plan = "data/results/2026-12-21_label_start_line_form_b/plan.md"
-vstup = "box.sources.pages (zl, it; kind='L' standalone labels & kind='P' interior prose / line starts / A23 signs, excl. f57v), box.sources.wheel.glyphs(2) (68 physical Ring-2 places)"
-vystup = "form_b_text_results.tsv, form_b_ring2_geo_results.tsv, form_b_a23_results.tsv, form_b_unit_table.tsv, label_start_line_f57v.svg"
-nuly = "200x PROSE_MATCHED (exact length+hand & same-page+length, Part 1 & Part 2); 200x RING2_PERM_ALL16 & 200x RING2_PERM_WRITTEN12 (Part 2); 200x A23 sign permutations (Part 3)"
+input = "box.sources.pages (zl, it; kind='L' standalone labels & kind='P' interior prose / line starts / A23 signs, excl. f57v), box.sources.wheel.glyphs(2) (68 physical Ring-2 places)"
+output = "form_b_text_results.tsv, form_b_ring2_geo_results.tsv, form_b_a23_results.tsv, form_b_unit_table.tsv, label_start_line_f57v.svg"
+nulls = "200x PROSE_MATCHED (exact length+hand & same-page+length, Part 1 & Part 2); 200x RING2_PERM_ALL16 & 200x RING2_PERM_WRITTEN12 (Part 2); 200x A23 sign permutations (Part 3)"
 control = "Purely synthetic real-skeleton controls (zero real-label contamination): PLANT_TEXT_100/50 (Part 1), PLANT_GEO_100/50 (Part 2, 200/200 on R16/R12/PM), PLANT_A23_100/50 (Part 3, 198/200 & 197/200); 3/3 startup sanity checks passed 100%"
-metriky = "JSD_LBL_PRS, DELTA_T_KT, DELTA_NEAR5 (Part 1); MEAN_FWD_DEG_LBL, MEAN_FWD_DEG_TYPE, DELTA_FWD_DEG (Part 2); cos_a23 (Part 3)"
-prah = "PLANT_100 >= 196/200 on every primary null (evaluability gate); real >= 196/200 in both ZL and IT"
+metrics = "JSD_LBL_PRS, DELTA_T_KT, DELTA_NEAR5 (Part 1); MEAN_FWD_DEG_LBL, MEAN_FWD_DEG_TYPE, DELTA_FWD_DEG (Part 2); cos_a23 (Part 3)"
+threshold = "PLANT_100 >= 196/200 on every primary null (evaluability gate); real >= 196/200 in both ZL and IT"
 seed = 20261221
-prepis = "ZL & IT (two transcriptions of the same sites, differing in label counts 511 vs 417 / SAME_PAGE 306 vs 222 and k/t/p readings; transcription independence, not independent replication)"
-meze = "Tests the registry elaboration of Form (b) ('jump to a nearby place of Ring 2 from o @ 308 deg: places 1, 2, 3, 6, 10'); other ways the start line could produce o- or ok- (RemoteFox's 26 Oct question) are untested and remain open. Does not re-test Form (a) (I637, I638) or multi-word labels. Place 8 of Ring 2 carries f in quarters 1-2 and p in quarters 3-4, so op- labels (43/511 ZL, 19/417 IT; 37/306 & 14/222 SAME_PAGE) are excluded from WRITTEN12 in Part 2 (p sits at ~37.9 deg, so unlikely to reverse the result, not re-run). ZL and IT disagree in sign on SAME_PAGE t/(k+t), so k/t/p label shares cannot be interpreted; agreement holds only on the deficit of l (ol-). Hand-4 interior prose o-word pool is small (92/87 words, I638)"
-poznamka = "Nothing of Form (b) holds: both of its own predictions (Ring-2 angular proximity to 308 deg AND {l,d,r,k,t} excess on SAME_PAGE) fail with full control power, and label-vs-A23 fails (IT 0/200 unexplained, ZL 45/200). Verdict 'partly' (⚠) is assigned solely because the pre-registered plan counted any two-sided JSD difference as passing Part 1, and that difference (one underlying shift — fewer ol- — seen by four measures) runs AGAINST proximity to 308 deg, not for it"
+transcription = "ZL & IT (two transcriptions of the same sites, differing in label counts 511 vs 417 / SAME_PAGE 306 vs 222 and k/t/p readings; transcription independence, not independent replication)"
+limits = "Tests the registry elaboration of Form (b) ('jump to a nearby place of Ring 2 from o @ 308 deg: places 1, 2, 3, 6, 10'); other ways the start line could produce o- or ok- (RemoteFox's 26 Oct question) are untested and remain open. Does not re-test Form (a) (I637, I638) or multi-word labels. Place 8 of Ring 2 carries f in quarters 1-2 and p in quarters 3-4, so op- labels (43/511 ZL, 19/417 IT; 37/306 & 14/222 SAME_PAGE) are excluded from WRITTEN12 in Part 2 (p sits at ~37.9 deg, so unlikely to reverse the result, not re-run). ZL and IT disagree in sign on SAME_PAGE t/(k+t), so k/t/p label shares cannot be interpreted; agreement holds only on the deficit of l (ol-). Hand-4 interior prose o-word pool is small (92/87 words, I638)"
+note = "Nothing of Form (b) holds: both of its own predictions (Ring-2 angular proximity to 308 deg AND {l,d,r,k,t} excess on SAME_PAGE) fail with full control power, and label-vs-A23 fails (IT 0/200 unexplained, ZL 45/200). Verdict 'partly' (⚠) is assigned solely because the pre-registered plan counted any two-sided JSD difference as passing Part 1, and that difference (one underlying shift — fewer ol- — seen by four measures) runs AGAINST proximity to 308 deg, not for it"
 ```
 
 ## 1. Question, Attribution & Pre-registration

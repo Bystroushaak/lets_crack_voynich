@@ -3,7 +3,7 @@
 ```toml
 name = "bench_shape_page"
 date = 2026-10-26
-datum_zdroj = "git: commit 6b88f33f, which added the oldest file"
+date_source = "git: commit 6b88f33f, which added the oldest file"
 family = ""
 what = "Is the shape of a high sign (bare, written into a bench, beside a ch, beside an sh) a property of the page, and does it tell the page beyond the number of e around the sign?"
 question = "Is the shape of a high sign (bare, written into a bench, beside a ch, beside an sh) a property of the page, and does it tell the page beyond the number of e around the sign?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/lavice/bench_shape_page.py"]
 commit = "6b88f33f"
 verdict = "with reservations"
 result = "I216: The shape of a gallows is bound across pages beyond the count of `e` (bare / bench / `ee` joined or written out / `sh`), it is carried mainly by the joined `ch` against the written-out `ee` (drawing below the canon). Transition against position (T1b) is indistinguishable by this gauge. (shape beyond the count of `e` z 5.8 / 8.7 / 6.3; `ch` at the sign z 5.3 / 7.1 / 4.1; bench yes/no z 4.3 / 2.4 / 2.1; T1b I(bench; page | core, count of `e`, class of continuation) z 1.0 / 1.5 / 2.6, with the first sign behind 1.3 / 1.3 / 2.9)"
-zdroj_vysledku = "docs/fakta/fakta.toml I216"
+result_source = "docs/fakta/fakta.toml I216"
 facts = ["I216"]
 files = ["bench_shape_page_run.txt"]
 data_in_git = true

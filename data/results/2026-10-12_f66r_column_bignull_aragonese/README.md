@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_column_bignull_aragonese"
 date = 2026-10-12
-datum_zdroj = "git: commit 7d917981, which added the oldest file"
+date_source = "git: commit 7d917981, which added the oldest file"
 family = ""
 what = "Is the column of words on f66r Latin transcribed sign for letter?"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "7d917981"
 verdict = "no"
 result = "no. In seventeen languages no substitution gives 13 or more words of 15; in Castilian and Aragonese (the largest dictionaries, 51 and 33 thousand words) the column gives 13 of 15 (`dado tant ved fado orien tano gado vesito feno talc veran venta dadan`), by two substitutions that agree in almost nothing. Null: 0 of 19 in all languages, for Castilian 1 of 150 and for Aragonese 0 of 150. Check: 15 of 15."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is the column of words on f66r Latin transcribed sign for letter?"
+result_source = "remotefox/remotefox_analyza_kola_pokusy.md: Is the column of words on f66r Latin transcribed sign for letter?"
 facts = []
 files = ["f66r_column_bignull_aragonese_run.txt"]
 data_in_git = true

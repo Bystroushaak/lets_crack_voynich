@@ -3,7 +3,7 @@
 ```toml
 name = "geo_readback2d_floor"
 date = 2026-10-28
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "geo_readback2"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["geo_readback2d_floor.err"]
 data_in_git = true

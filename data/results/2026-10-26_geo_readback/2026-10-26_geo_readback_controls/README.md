@@ -3,7 +3,7 @@
 ```toml
 name = "geo_readback_controls"
 date = 2026-10-26
-datum_zdroj = "git: commit 39979678, which added the oldest file"
+date_source = "git: commit 39979678, which added the oldest file"
 family = "geo_readback"
 what = "Geometric search with reading back, wave 1 on f66r (I223)"
 question = "Geometric search with reading back, wave 1 on f66r (RemoteFox's theory, remotefox/remotefox_teorie.md, \"How to try it out\", 26 Oct 2026; where the controller's or Fable's messages differ, the page holds): does a machine of the wheel f57v, worked by hand, read f66r back into Latin, its key read off the signs his reading of f66r writes before its lines?"
@@ -15,7 +15,7 @@ scripts = ["scripts/bruteforcers/geo_readback/geo_readback.py"]
 commit = "39979678"
 verdict = "weak"
 result = "weak, page not read. Wave 1 (`geo_readback`, 10,368 machines: unit letter / letter → word, thread / ruler / no line, piece whole / half before / half after (piece sign dropped from the verdict: unreadable), step 9 values, setting per line / block, rule sign → setting 3, discs 12|34 and 1|2|34, direction 2) on f66r in his reading with the key from the column: the true wheel does not read the page better than shuffled wheels (G 830 against the nulls' maximum 925), shuffled signs (170 / 215) or shuffled lines (138 / 201); excess −94, below Timm's floor (−147). Plant of the same shape +1,855 and +1,395, true machine first, reads back 0.43 / 0.36; Timm +2.9. Power not declared, hence \"weak\", not \"no\". His bet (12|34, input row, whole item or half, step by a place) was inside the space and did not read the page."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with reading back, wave 1 on f66r (I223)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with reading back, wave 1 on f66r (I223)"
 facts = []
 files = ["geo_readback_controls_run.txt"]
 data_in_git = true

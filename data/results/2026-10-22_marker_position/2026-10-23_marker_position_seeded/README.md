@@ -3,7 +3,7 @@
 ```toml
 name = "marker_position_seeded"
 date = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, which added the oldest file"
+date_source = "git: commit 1cf09888, which added the oldest file"
 family = "marker_position"
 what = "Setting markers in the manuscript: is a unit at a fixed place of the line or word written by the scribe as a mark of the wheel's setting rather than by the wheel?"
 question = "for each position P (line_first: the first unit of a line; word_first: the first unit of a word that has a word before it in the line; word_last: the last unit of a word of two or more units) two things: (a) independence of the PREVIOUS context: I(X; previous), X the unit at P; (b) the marker determines what FOLLOWS: I(X; following). A pseudorandom marker: (a) about zero AND (b) above zero. A state marker: (a) above zero (the state it copies came from what was written before) and (b) above zero. Text without a marker: both as the language and the machine give, i.e. (a) and (b) above zero in a text with word structure. So the test separates \"pseudorandom\" from \"state or no marker\"; state and…"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/marker_position.py"]
 commit = "1cf09888"
 verdict = "with reservations"
 result = "I165: Setting mark (a sign that the wheel does not write, it only sets): no place is a pseudorandom mark; the first and last sign of a word are \"driven\" on five pages (state, or no mark, indistinguishable), the first sign of a line is distinguishable only with 30 plants and is carried only by the rest of the first word (most likely the construction of the word, undecided) (5 pages together: word_first and word_last distinguishable, `driven` 12 of 12 readings; line_first with 30 plants distinguishable (strength 90 / 91 %), the manuscript pseudorandom in 8 of 12 readings (ZL) / 7 of 12 (RemoteFox's readings), carried only by `rest_w1` (before with 20 plants indistinguishable, check 78 %); sieve (200 machines, floors 1 to 3): 15 pass without a mark, 31 with some mark (18 new), most line_first pseudorandom 23 and state 17, word_last state 0)"
-zdroj_vysledku = "docs/fakta/fakta.toml I165"
+result_source = "docs/fakta/fakta.toml I165"
 facts = ["I165"]
 files = ["marker_position_seeded_run.txt"]
 data_in_git = true

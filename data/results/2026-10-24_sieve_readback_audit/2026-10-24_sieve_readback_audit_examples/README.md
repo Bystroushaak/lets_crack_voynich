@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_readback_audit_examples"
 date = 2026-10-24
-datum_zdroj = "git: commit 9f1e2b8c, which added the oldest file"
+date_source = "git: commit 9f1e2b8c, which added the oldest file"
 family = "sieve_readback_audit"
 what = "Is the readback cut of the sieve (sieve_axes.judge_readback, measure 2) a property of the machines or of the way the measure is built?"
 question = "where does the ambiguity amb2 come from, letter by letter, on real cut cores; and does a reader who also knows the language (as the owner of the book did) read the cut cores back? Decompose at the true cut of every letter, the candidates (cell, end) that survive the look ahead (exactly sieve_axes.Reader.ambiguous) fall in one class: clear (one candidate, one letter); key (one cell, one end, but the key put several letters of the text on that cell); seg (one cell, several ends: the letter is known, only where its piece ends is not); cell (several cells: pieces of different cells look alike within the look ahead). amb2 counts key + seg + cell."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/sieve_readback_audit.py"]
 commit = "9f1e2b8c"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_readback_audit_examples_run.txt"]
 data_in_git = true

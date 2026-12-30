@@ -3,7 +3,7 @@
 ```toml
 name = "sieve_readback_survivors"
 date = 2026-10-22
-datum_zdroj = "git: commit 1fe1a020, which added the oldest file"
+date_source = "git: commit 1fe1a020, which added the oldest file"
 family = "sieve_readback"
 what = "Readback: can the owner of the book read a machine's text back, unambiguously, with the wheel in his hand?"
 question = "a reader who knows the wheel, the program, the key and the setting (the turn at the start of a line, the page's turn, the indicator) gets a text of the machine; does he cut every word into the pieces of the wheel and get the plain letters (the cells of the key) back in one way, deciding each piece with a short look ahead?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/sieve_readback.py"]
 commit = "1fe1a020"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["sieve_readback_survivors.txt"]
 data_in_git = true

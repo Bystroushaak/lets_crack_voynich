@@ -3,7 +3,7 @@
 ```toml
 name = "order_asymmetry"
 date = 2026-10-01
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Does word order have a direction?"
 question = "Does the order of neighbouring words have a direction?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/order_asymmetry.py"]
 commit = "3c3488a4"
 verdict = "holds"
 result = "holds. Asymmetry B 0.176, A 0.138; 503 texts at least 0.37, median 0.59. · F14: Word order has a weak direction, half of it given by the seam (asymmetry of the order of pairs (without prefixes): B 0.176, A 0.138; shuffled within the line −0.01 to −0.02; `gen_a` 0.095; 503 texts at least 0.37, median 0.59. The most one-directional pairs are split pieces (`or ain` 64/3, `s ain` 41/3), pairs by the seam (`ol chedy` 46/11) and in A `X dain` (`chol dain` 49/13). Changes by one sign between neighbours hardly have a direction (0.06–0.09; +`e` 112 / −`e` 91))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Má pořadí slov směr?; docs/fakta/fakta.toml F14"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Má pořadí slov směr?; docs/fakta/fakta.toml F14"
 facts = ["F14"]
 files = ["order_asymmetry.tsv"]
 data_in_git = true

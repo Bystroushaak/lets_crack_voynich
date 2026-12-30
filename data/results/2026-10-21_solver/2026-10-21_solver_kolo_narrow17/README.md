@@ -3,7 +3,7 @@
 ```toml
 name = "solver_kolo_narrow17"
 date = 2026-10-21
-datum_zdroj = "git: commit 54f26b19, which added the oldest file"
+date_source = "git: commit 54f26b19, which added the oldest file"
 family = "solver"
 what = "A soft constraint solver over the wheel of f57v (RemoteFox, 21 Oct 2026: describe what is in the text as constraints, run it over the wheel and let the setting fall out)."
 question = "Is there a position on the wheel under every word of a line, moving k places a word, starting again on every line, such that the frames of the words show what stands on the wheel there? Which k, which start, which turn of the inner wheel?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/solver_kolo.py"]
 commit = "54f26b19"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["solver_kolo_narrow17_run.txt"]
 data_in_git = true

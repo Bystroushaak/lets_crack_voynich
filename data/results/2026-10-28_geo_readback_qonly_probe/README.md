@@ -3,7 +3,7 @@
 ```toml
 name = "geo_readback_qonly_probe"
 date = 2026-10-28
-datum_zdroj = "git: commit eef89e1f, which added the oldest file"
+date_source = "git: commit eef89e1f, which added the oldest file"
 family = ""
 what = "The axis qonly of geo_readback2 / geo_readback3, checked before its power runs."
 question = "Where does the wheel give a piece that is q alone, what replaces it, which way does the line run over ring 1 when the disc turns on; do the power plants of both waves keep any empty word under either value; where does the reading of f66r and of Timm change; does a power plant still clear its floor + T + 50 under its own machine, and stay below it under a foreign one?"
@@ -15,7 +15,7 @@ scripts = ["scripts/bruteforcers/geo_readback/geo_readback_qonly_probe.py"]
 commit = "eef89e1f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["geo_readback_qonly_probe_run.txt"]
 data_in_git = true

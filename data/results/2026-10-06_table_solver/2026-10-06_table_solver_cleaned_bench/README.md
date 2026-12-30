@@ -3,7 +3,7 @@
 ```toml
 name = "table_solver_cleaned_bench"
 date = 2026-10-06
-datum_zdroj = "git: commit 5fe61afd, which added the oldest file"
+date_source = "git: commit 5fe61afd, which added the oldest file"
 family = "table_solver"
 what = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
 question = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/table_solver.py"]
 commit = "5fe61afd"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["table_solver_cleaned_bench.txt"]
 data_in_git = true

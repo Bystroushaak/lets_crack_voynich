@@ -3,7 +3,7 @@
 ```toml
 name = "seam_languages"
 date = 2026-10-05
-datum_zdroj = "git: commit d0cedfea, which added the oldest file"
+date_source = "git: commit d0cedfea, which added the oldest file"
 family = ""
 what = "Six languages with a seam like the manuscript: is it the same phenomenon?"
 question = "The six languages with a seam in the range of the manuscript: is it the same thing? (RemoteFox, 5 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/seam_languages.py"]
 commit = "d0cedfea"
 verdict = ""
 result = "the number is the same, the thing is not; none of the six agrees with the manuscript in all four properties of the seam. The seam of the manuscript is shallow (the second sign carries only 11 %) and spread out (without the 50 most frequent words 69 % remains); in the languages a whole next word follows the preceding word and the seam is carried by a few words (Welsh 87 %). The six have 5 to 12 measures of 36, the closest text without a seam 13."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Six languages with a seam like the manuscript: is it the same phenomenon?"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Six languages with a seam like the manuscript: is it the same phenomenon?"
 facts = []
 files = ["seam_languages_run.txt"]
 data_in_git = true

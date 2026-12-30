@@ -237,7 +237,7 @@ def readme(folder: Path, run: dict, results: list[Result]) -> str:
     header = {
         "name": folder.name.split("_", 1)[1],
         "date": run["date"],
-        "datum_zdroj": "battery run",
+        "date_source": "battery run",
         "family": "",
         "what": f"Battery of analyses ({len(results)}), text {run['transcription']}, alphabet {run['alphabet']}",
         "question": "The current view of the manuscript through the analyses: every analysis in one sentence with its check, the changes against the last run.",
@@ -249,7 +249,7 @@ def readme(folder: Path, run: dict, results: list[Result]) -> str:
         "commit": run["commit"],
         "verdict": DESCRIPTION,
         "result": f"{len(results)} analyses, overview in {MARKDOWN}",
-        "zdroj_vysledku": MARKDOWN,
+        "result_source": MARKDOWN,
         "facts": facts,
         "files": [TOML, MARKDOWN, *(result.log for result in results if result.log)],
         "data_in_git": True,

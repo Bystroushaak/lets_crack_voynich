@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_table_rules_alt_quarter"
 date = 2026-10-13
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "wheel_table_rules"
 what = "The wheel as a table of rules read by angle (RemoteFox, 13 Oct 2026, looking at the first quarter: \"ol = daiin, dr = otey, vx = ofchey, km = shes, f169v = od ..."
 question = "The wheel as a table of rules read by angle (RemoteFox, 13 Oct 2026, looking at the first quarter: \"ol = daiin, dr = otey, vx = ofchey, km = shes, f169v = od ... tohle testujeme?\"): every item of ring 3 (and of ring 1) with the places of the row of seventeen that stand over it, taken as a rewrite rule in both directions."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/wheel_table_rules.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_table_rules_alt_quarter.err", "wheel_table_rules_alt_quarter_run.txt"]
 data_in_git = false

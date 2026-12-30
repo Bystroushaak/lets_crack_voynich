@@ -9,55 +9,55 @@ State: ✔ holds · ⚠ holds with a caveat · ✖ no (result "no"). The withdra
 ## A. Signs and word structure
 
 ```{fakta}
-sekce = "A"
+section = "A"
 ```
 
 ## B. Free variants (two forms, one letter)
 
 ```{fakta}
-sekce = "B"
+section = "B"
 ```
 
 ## C. Vocabulary
 
 ```{fakta}
-sekce = "C"
+section = "C"
 ```
 
 ## D. Word boundaries
 
 ```{fakta}
-sekce = "D"
+section = "D"
 ```
 
 ## E. Line, paragraph, page, space
 
 ```{fakta}
-sekce = "E"
+section = "E"
 ```
 
 ## F. Word order
 
 ```{fakta}
-sekce = "F"
+section = "F"
 ```
 
 ## G. Endings
 
 ```{fakta}
-sekce = "G"
+section = "G"
 ```
 
 ## H. A and B, scribes, sheet
 
 ```{fakta}
-sekce = "H"
+section = "H"
 ```
 
 ## I. Labels, zodiac, pictures
 
 ```{fakta}
-sekce = "I"
+section = "I"
 ```
 
 ## J. External facts (literature research, not our measurement)
@@ -191,7 +191,7 @@ bits per glyph · firmness of positions · variance of word length · share of h
 ## O. What of this is known from the literature (research of 1 Oct 2026, `reserse/literatura_2026-10-01.md`)
 
 ```{fakta}
-sekce = "O"
+section = "O"
 ```
 
 Verified on the night of 1 Oct: **H5 by quires of herbal A** — pages of the same sheet are closer to each other in endings in all 7 quires (A 1.77 vs 2.39, p 0.037; B 0.94 vs 1.37, p 0.018; C 1.65 vs 2.66, p 0.012; D, E, F, G in the same direction, p 0.07–0.67) and in rare vocabulary (7 of 7; conclusively A and C); Layfield & Davis have quire 2 the other way round. **The switch `cho/che`** (share of `che` among `ch` + `o/e` by pages): two humps (0.2–0.3 and 0.8–1.0), but 58 of 205 pages lie between 0.3 and 0.7 (pharmacy A, late herbal A, herbal B); A median 0.27 (5–95 %: 0.06–0.73), B 0.86 (0.62–0.98) → by our measurement continuous with two humps, not a jump; Parisel measures a different feature. Remaining: compare I11 with Ponzi (a different set of labels).
@@ -201,11 +201,11 @@ Verified on the night of 1 Oct: **H5 by quires of herbal A** — pages of the sa
 [Seven readers](archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`pozorovani/cast_1.md`–`cast_7.md`, summary `pozorovani/SOUHRN.md`) and [three linguists](archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`gramatika/herbar_ruka1.md`, `lazne_ruka2.md`, `recepty_ruka3.md`); reading only, without counting. The frequencies are impressions; 30 cited lines verified against the transcription.
 
 ```{fakta}
-sekce = "P"
+section = "P"
 ```
 
 ## N. Withdrawn and corrected conclusions (do not return to them)
 
 ```{fakta}
-stazeno = true
+withdrawn = true
 ```

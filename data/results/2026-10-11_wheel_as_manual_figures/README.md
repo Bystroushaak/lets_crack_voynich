@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_as_manual_figures"
 date = 2026-10-11
-datum_zdroj = "git: commit 47604c6f, which added the oldest file"
+date_source = "git: commit 47604c6f, which added the oldest file"
 family = ""
 what = "Eight pictures for trial 27 of the working page: what the wheel of f57v shows of seven regularities of the text, and the count of every one of them on the items of the wheel."
 question = "Seven agents each looked on the wheel for one measured regularity of the text (the extra sign at the start of a line, the first line of a paragraph, the end of a line, the tall signs, the counts of e, the build of a word, what the seam leaves out). What of it stands on the wheel, item by item?"
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/wheel_as_manual_figures.py"]
 commit = "47604c6f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_as_manual_figures_run.txt"]
 data_in_git = true

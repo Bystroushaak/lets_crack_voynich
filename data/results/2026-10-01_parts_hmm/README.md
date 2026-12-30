@@ -3,7 +3,7 @@
 ```toml
 name = "parts_hmm"
 date = 2026-10-01
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "Attack on \"part of a word = letter\""
 question = "Attack on a verbose homophonic cipher: every part of a Voynich word writes one plaintext letter."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/parts_hmm.py"]
 commit = "3c3488a4"
 verdict = "holds"
 result = "holds. Voynich +0.13 to +0.19, content-free generator +0.14 to +0.17, simulated cipher +0.035 to +0.044. The couplings of the parts are word construction, no trace of letters."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok na „část slova = písmeno“"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok na „část slova = písmeno“"
 facts = []
 files = ["parts_hmm.tsv"]
 data_in_git = true

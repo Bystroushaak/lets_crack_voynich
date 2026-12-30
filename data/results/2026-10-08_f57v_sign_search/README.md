@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_sign_search"
 date = 2026-10-08
-datum_zdroj = "git: commit 32690a6e, which added the oldest file"
+date_source = "git: commit 32690a6e, which added the oldest file"
 family = ""
 what = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?"
 question = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026, of the sign the transliteration reads r: \"it is neither s nor r ... find it anywhere else in the text ... it is something like a bloody rotated 2\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f57v_sign_search.py"]
 commit = "32690a6e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_sign_search_run.txt"]
 data_in_git = true

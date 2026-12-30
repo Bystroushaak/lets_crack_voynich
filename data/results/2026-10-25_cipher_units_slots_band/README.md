@@ -3,7 +3,7 @@
 ```toml
 name = "cipher_units_slots_band"
 date = 2026-10-25
-datum_zdroj = "git: commit c37da991, which added the oldest file"
+date_source = "git: commit c37da991, which added the oldest file"
 family = ""
 what = "Frame or content: step 4 of the building blocks (I190)"
 question = "Is the frame of a word (the blocks qok-, -dy, -aiin, daiin, o...od, l...ol that repeat bound to a place in the word) made by a rule of the mechanism, with the wheel writing only the core (branch A), or is it content, one setting of the wheel per word and a fixed alphabet inside the word (branch B)?"
@@ -15,7 +15,7 @@ scripts = ["scripts/cipher_units_slots.py"]
 commit = "c37da991"
 verdict = "partly / with reservations"
 result = "partly, four limits. (1) The beginning carries the seam in 25 to 50 % of words, or as a partial transfer: the seam explains 7 to 12 % of the beginning, more than any Latin text, but within the whole band; word index 2 to 5 %, line index nothing. (2) The beginning is not independent of the rest of the word. (3) The ending is partly from the core. (4) A full remapping word by word is excluded: the inner linkage of the slots is 60 to 80 % Latin. No check hits all three axes at once (seam, beginning–ending 0.02 to 0.07 against 0.18 to 0.23, beginning–core), so the rule against transfer stays undecided (a mixture). · I190: Frame or content (step 4 of the building-block theory; word slots beginning / core / ending): partly, four limits; rule against transfer undecided (a mixture) ((1) the beginning carries the seam in 25 to 50 % of words, or as a partial transfer (the seam explains 7 to 12 % of the beginning, more than any Latin text, within the whole band of 659 texts); (2) the beginning is not independent of the rest of the word; (3) the ending partly from the core; (4) full remapping word by word excluded, inner linkage of the slots 60 to 80 % Latin; word index 2 to 5 %, line index nothing; no check hits the seam, beginning–ending (0.02 to 0.07 against 0.18 to 0.23) and beginning–core at once)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Frame or content: step 4 of the building blocks (I190); docs/fakta/fakta.toml I190"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Frame or content: step 4 of the building blocks (I190); docs/fakta/fakta.toml I190"
 facts = ["I190"]
 files = ["cipher_units_slots_band_run.txt"]
 data_in_git = true

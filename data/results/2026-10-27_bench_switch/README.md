@@ -3,7 +3,7 @@
 ```toml
 name = "bench_switch"
 date = 2026-10-27
-datum_zdroj = "git: commit 7a1bf207, which added the oldest file"
+date_source = "git: commit 7a1bf207, which added the oldest file"
 family = ""
 what = "Bench as a mark of the transition between rings (I241)"
 question = "Does the bench mark the place where the scribe switches the ring he copies from?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/lavice/bench_switch.py"]
 commit = "7a1bf207"
 verdict = "no / holds"
 result = "no. Exact variant (mark 24) z 0.57 / 1.05 / 0.16, power 1.00 everywhere; general (mark any) z 0.23 / 1.26 / −1.36, power 0.98 / 0.96 / 0.87; checks passed (plant median z 7.5 and 5.2). The raw share of benches at a switch is high (0.65 / 0.56 / 0.56), but the null is the same (0.65 / 0.55 / 0.57): benches stand in places (word start, after a prefix, I218) where the ring changes anyway. Canonical reading: any z 0.66 / 1.07 / −1.64, power 0.44 / 0.78 / 0.19 → weak (before the canon `sh`+`y` undecided); canon 24 check failed (the wave 2 writer does not produce that variant, plant 0 places). For brute force: the bench is not a state anchor (unlike `q`, I235). · I241: Benches do not stand at a ring switch more often than the null (no), not even in RemoteFox's exact variant (first letter from ring 2/4 in a bench). The raw share of benches at a switch is high, but the null is the same: benches stand in places (word start, after a prefix, I218) where the ring changes anyway. Canonical reading `e X e` weak. The bench is not a state anchor (unlike `q`, I235). (mark 24 z 0.57 / 1.05 / 0.16, power 1.00 everywhere; mark any z 0.23 / 1.26 / −1.36, power 0.98 / 0.96 / 0.87; share at a switch 0.65 / 0.56 / 0.56, null 0.65 / 0.55 / 0.57; canon any z 0.66 / 1.07 / −1.64, power 0.44 / 0.78 / 0.19 (weak everywhere); f66r z −0.52 (39 benches, aside))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench as a mark of the transition between rings (I241); docs/fakta/fakta.toml I241"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench as a mark of the transition between rings (I241); docs/fakta/fakta.toml I241"
 facts = ["I241"]
 files = ["bench_switch_run.txt"]
 data_in_git = true

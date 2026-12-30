@@ -3,7 +3,7 @@
 ```toml
 name = "page_readings"
 date = 2026-10-23
-datum_zdroj = "git: commit 3204b1d2, which added the oldest file"
+date_source = "git: commit 3204b1d2, which added the oldest file"
 family = ""
 what = "RemoteFox's own readings of chosen pages from the scan (remotefox/cteni/<page>.txt, written by reading_templates.py and corrected by him) loaded into the units of the canon, with their alternatives."
 question = "none; this is the loader. The pages he has read are a gold standard and replace the ZL transcription of those pages; every other page (and every unfilled template) stays ZL. Which pages are read is an explicit list, READ_BY_REMOTEFOX (RemoteFox 23 Oct 2026: f49v read, \"I'll do the rest some other time\"); a test holds every other template equal to a fresh one from ZL, so a page he fills fails loud until it is added here."
@@ -15,7 +15,7 @@ scripts = ["scripts/page_readings.py"]
 commit = "3204b1d2"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["page_readings_run.txt"]
 data_in_git = true

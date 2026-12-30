@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_letter_turn_letter_1of2"
 date = 2026-10-25
-datum_zdroj = "mtime of the oldest file (not versioned)"
+date_source = "mtime of the oldest file (not versioned)"
 family = "wheel_letter_turn"
 what = "The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory covers 98 to 99 % of the manuscript's units while the programs of I140 that turn o…"
 question = "The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory covers 98 to 99 % of the manuscript's units while the programs of I140 that turn once a page or word write only 0.11 to 0.18, so if the wheel writes the text it writes it by units, one unit a letter, the wheel turned between letters). Two machines, generators only (no breaking): does a text written by them hold the manuscript's blocks at all?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/wheel_letter_turn.py"]
 commit = "not written"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_letter_turn_letter_1of2.jsonl"]
 data_in_git = false

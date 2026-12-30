@@ -3,7 +3,7 @@
 ```toml
 name = "kostra_fingerprints"
 date = 2026-10-16
-datum_zdroj = "git: commit e807ec09, which added the oldest file"
+date_source = "git: commit e807ec09, which added the oldest file"
 family = ""
 what = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search."
 question = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search. Which configurations of the skeleton write a text whose fingerprints lie as close to the manuscript as the manuscript lies to itself?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/kostra_fingerprints.py"]
 commit = "e807ec09"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["kostra_fingerprints_run.txt"]
 data_in_git = true

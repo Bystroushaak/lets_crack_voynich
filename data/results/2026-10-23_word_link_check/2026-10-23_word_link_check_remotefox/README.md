@@ -3,7 +3,7 @@
 ```toml
 name = "word_link_check_remotefox"
 date = 2026-10-23
-datum_zdroj = "git: commit a686b759, which added the oldest file"
+date_source = "git: commit a686b759, which added the oldest file"
 family = "word_link_check"
 what = "The check of word_link.py (the link word -> next word inside a line against the in-line permutation, with the guard of diversity and the band of period languages), its value on the manuscript, and th…"
 question = "(check) does the link fall with the decipherment going wrong, and is it ~0 at 0 %? Does the guard call periodic goulash degenerate and real languages language? (manuscript) is the link of the manuscript's words ~0, on the five pages and the whole book? (retro) do the readings of the finished brute force runs have a link, and of what class?"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/word_link_check.py"]
 commit = "a686b759"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["word_link_check_remotefox_run.txt"]
 data_in_git = true

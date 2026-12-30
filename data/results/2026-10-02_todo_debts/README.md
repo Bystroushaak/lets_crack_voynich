@@ -3,7 +3,7 @@
 ```toml
 name = "todo_debts"
 date = 2026-10-02
-datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
+date_source = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 family = ""
 what = "The measurement debts of TODO.md (section 9), one function per question."
 question = "The measurement debts of TODO.md (section 9), one function per question. (RemoteFox, 2 Oct 2026)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/todo_debts.py"]
 commit = "3c3488a4"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["todo_debts.tsv"]
 data_in_git = true

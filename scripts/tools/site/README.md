@@ -49,16 +49,16 @@ A fenced block with an info string in curly braces, the body = arguments in TOML
 
 ````
 ```{fakta}
-sekce = "A"
+section = "A"
 ```
 ````
 
 | directive | arguments | what it inserts |
 |---|---|---|
 | `include` | `stranka` (path from the root), `kotva` (anchor of a heading on the website), `uroven` (level of the inserted heading; by default one below the heading under which the directive stands) | a section of another page (synced block): from the heading to the next heading of the same or higher level, headings shifted, relative links rewritten from the root, a "source" link at the top; the canonical place stays where it is |
-| `fakta` | `kody`, or a filter `sekce`, `stav`, `stazeno`; `view = "tabulka"` (default) / `"seznam"` | the rows of `docs/fakta/fakta.toml` in the form of the tables of `FACTS.md`: four columns, sections O, P and N their own (`fakta.LAYOUTS`); consecutive rows with the same columns = one table |
+| `fakta` | `codes`, or a filter `section`, `state`, `withdrawn` (the old names `kody`, `sekce`, `stav`, `stazeno` still accepted with a warning); `view = "tabulka"` (default) / `"seznam"` | the rows of `docs/fakta/fakta.toml` in the form of the tables of `FACTS.md`: four columns, sections O, P and N their own (`fakta.LAYOUTS`); consecutive rows with the same columns = one table |
 | `todo` | `id`, or a filter `priorita`, `oddil`, `remotefox`; `view = "seznam"` | the items of `docs/todo/todo.toml` in the form of `TODO.md`: `- **P0 · name** what · view: state`, `cislo` = a numbered item, `uvod` = the paragraph before it |
-| `teorie` | `id`, or a filter `stav`, `kdo`; `view = "tabulka"` | the rows of `docs/teorie/teorie.toml` |
+| `teorie` | `id`, or a filter `state`, `who` (the old names `stav`, `kdo` and old values such as `bezi` still accepted with a warning); `view = "tabulka"` | the rows of `docs/teorie/teorie.toml` |
 | `results` | a filter `od` (the first day, `"2026-10-20"`), `rodina` (an id, or a list); `view = "vety"` | the runs of `data/results/` from the headers of their READMEs (parser `tools.refaktor.results_readme`) by day from the newest: a sentence `what — verdict; FAKTA codes · README` (a link to GitHub), runs of one day with the same sentence in one; runs without a result in a collapsible section at the bottom, runs of one family envelope there in one line |
 | `obalka` | `tabulka` (one or a list of `stranky`, `kusy`, `nerozlozena`, `q`, `rodina_a`, `znaky_a`, `nejvic`; without it all), `souhrn` (another summary, a path from the root); `view = "tabulky"` | the numbers of the envelope catalogue from `data/results/2026-11-01_envelope_catalog/envelope_summary.json` (written by `scripts/analysis/kolo/envelope_catalog.py`) as tables: pages, the fewest pieces per word, undecomposed words and variants, `q`, words of family `a` (ZL, whole item, cheapest decomposition, without the `a` cut), signs of family `a` on the wheel, words with the most decompositions |
 

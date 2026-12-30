@@ -3,7 +3,7 @@
 ```toml
 name = "language_model"
 date = 2026-10-12
-datum_zdroj = "git: commit 8a4d2c30, which added the oldest file"
+date_source = "git: commit 8a4d2c30, which added the oldest file"
 family = ""
 what = "Does a stream of letters look like a language?"
 question = "Does a stream of letters look like a language? A detector for the breakers of the wheel (RemoteFox, 12 Oct 2026: \"stuff some detectors of all languages in at the end\"), usable from any script."
@@ -15,7 +15,7 @@ scripts = ["scripts/language_model.py"]
 commit = "8a4d2c30"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["language_model_run.txt"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "inverse_sieve_check"
 date = 2026-10-24
-datum_zdroj = "git: commit d86192ae, which added the oldest file"
+date_source = "git: commit d86192ae, which added the oldest file"
 family = "inverse_sieve"
 what = "Inverse sieve without a key (I178)"
 question = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 2026: \"computers do billions of instructions a second, we cannot test one hypothesis for tens of minutes\"; \"just pour the voynich into it and see what comes out\"). The forward sieve (sieve_pool.py) enciphers period texts and compares statistics, ~4 min a machine; this is one pass over the text a machine."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/inverse_sieve.py"]
 commit = "d86192ae"
 verdict = "check failed / no"
 result = "check failed. The text is read back by a machine without a key (cell = sign, hidden turn of the line or page by the best reading, Viterbi cut, fillers skipped); score = word link of the reading and coverage above the null with units shuffled within words. On 16 planted texts (8 machines, Latin and Old Czech, shape of hand 2) the word link puts the true machine first in 0 of 16 (first or tied in 10); coverage puts it first among the random ones in 10 of 16, `cover_x` first in 6 of 16 (for machines with multi-sign pieces +0.37 to +0.47). On the manuscript (914 survivors of the sieve measure 1 and 300 random cores, hands 1 to 3) the survivors do not stand out above the random ones: `cover_x` of the survivors at most +0.063 / +0.087 / +0.071, of random +0.058 / +0.079 / +0.074. · I178: Inverse sieve without a key (text backwards by a machine without a key, score word link of the reading): check failed (16 planted texts: the word link puts the true machine first in 0 of 16 (tied in 10); coverage first among the random ones 10 of 16, `cover_x` 6 of 16; manuscript: the survivors of the sieve do not stand out above random cores (`cover_x` max +0.063–0.087 against +0.058–0.079))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Inverse sieve without a key (I178); docs/fakta/fakta.toml I178"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Inverse sieve without a key (I178); docs/fakta/fakta.toml I178"
 facts = ["I178"]
 files = ["inverse_sieve_check_run.txt"]
 data_in_git = true

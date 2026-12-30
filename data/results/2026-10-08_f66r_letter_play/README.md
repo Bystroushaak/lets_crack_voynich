@@ -3,7 +3,7 @@
 ```toml
 name = "f66r_letter_play"
 date = 2026-10-08
-datum_zdroj = "git: commit 903f8ee0, which added the oldest file"
+date_source = "git: commit 903f8ee0, which added the oldest file"
 family = ""
 what = "A crib for playing with the letters of f66r on the wheel of f57v (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 8."
 question = "A crib for playing with the letters of f66r on the wheel of f57v (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 8 Oct 2026: \"just try to take the words, the letters, and encode and decode it ... when I take this here, do I find this letter or something akin to it on this wheel? is there a word with rules by it? are the same two signs around? ... only look whether something fits somewhere\")"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f66r_letter_play.py"]
 commit = "903f8ee0"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f66r_letter_play_run.txt"]
 data_in_git = true

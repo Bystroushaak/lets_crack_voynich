@@ -3,7 +3,7 @@
 ```toml
 name = "wheel_vm_power_rerank_probe"
 date = 2026-10-27
-datum_zdroj = "git: commit c9329830, which added the oldest file"
+date_source = "git: commit c9329830, which added the oldest file"
 family = ""
 what = "Power probe for wheel_vm_power_rerank, before any rerank of the 160 jobs: which score of the decoded text tells a reading from mush when the decoder itself carries a language?"
 question = "Does a score the bigram decoder cannot manufacture see the ceiling, put the true program above its twin and stay quiet on a page of random words that the search itself set up?"
@@ -15,7 +15,7 @@ scripts = ["scripts/wheel_vm_power_rerank_probe.py"]
 commit = "c9329830"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["wheel_vm_power_rerank_probe_run.txt"]
 data_in_git = true

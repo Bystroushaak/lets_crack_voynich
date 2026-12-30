@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_pair_shapes_figure"
 date = 2026-10-10
-datum_zdroj = "git: commit 1a9c38dc, which added the oldest file"
+date_source = "git: commit 1a9c38dc, which added the oldest file"
 family = ""
 what = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry…"
 question = "The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the picture of the section \"Two examples of a rule\" of remotefox_analyza_kola.md and of the entry I68 in remotefox_analyza_kola_pokusy.md."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/f57v_pair_shapes_figure.py"]
 commit = "1a9c38dc"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_pair_shapes_figure_run.txt"]
 data_in_git = true

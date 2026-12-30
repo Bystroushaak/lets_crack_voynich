@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_glyph_angles_centre"
 date = 2026-10-26
-datum_zdroj = "git: commit b9408487, which added the oldest file"
+date_source = "git: commit b9408487, which added the oldest file"
 family = "f57v_glyph_angles"
 what = "The angle of every glyph inside every item of the wheel of f57v, measured on the scan (RemoteFox 26 Oct 2026: \"you need exact records of the angles of those words ..."
 question = "Where, in degrees, does every glyph of an item start and end?"
@@ -15,7 +15,7 @@ scripts = ["scripts/f57v_glyph_angles.py"]
 commit = "b9408487"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_glyph_angles_centre.png"]
 data_in_git = true

@@ -3,7 +3,7 @@
 ```toml
 name = "i_state_mark"
 date = 2026-10-26
-datum_zdroj = "git: commit 4f17fa87, which added the oldest file"
+date_source = "git: commit 4f17fa87, which added the oldest file"
 family = ""
 what = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
 question = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/i_state_mark.py"]
 commit = "4f17fa87"
 verdict = "holds"
 result = "I220: The count of `i` in the family `a` goes across pages in hands 2 and 3, relatively more strongly than `e`; it is not bound to the neighbours. Holds for hands 2 and 3 (the test sees a setting from power 0.4), hand 1 undecided. ZL counts the ticks of `i` reliably (against his reading of f49v and f66r 2 differences out of 415 pieces, in the family `a` 0 of 41). (page correlation z 3.1 / 31.8 / 49.1 (the check passed); I(count of `i`; page | word) z 1.8 / 11.8 / 12.8 (K1 moved to 0.4 after viewing, passed; 0.2 remains as the limit of power); normalised effect 0.137 / 0.119 (hands 2, 3) against `e` 0.036 / 0.051)"
-zdroj_vysledku = "docs/fakta/fakta.toml I220"
+result_source = "docs/fakta/fakta.toml I220"
 facts = ["I220"]
 files = ["i_state_mark_run.txt"]
 data_in_git = true

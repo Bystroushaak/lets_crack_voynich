@@ -3,7 +3,7 @@
 ```toml
 name = "i_state_mark_k1"
 date = 2026-10-26
-datum_zdroj = "git: commit 863bcd56, which added the oldest file"
+date_source = "git: commit 863bcd56, which added the oldest file"
 family = ""
 what = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
 question = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/stranka/i_state_mark.py"]
 commit = "863bcd56"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["i_state_mark_k1_run.txt"]
 data_in_git = true

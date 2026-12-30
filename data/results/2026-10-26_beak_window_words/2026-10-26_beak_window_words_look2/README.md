@@ -3,7 +3,7 @@
 ```toml
 name = "beak_window_words_look2"
 date = 2026-10-26
-datum_zdroj = "git: commit 65f114eb, which added the oldest file"
+date_source = "git: commit 65f114eb, which added the oldest file"
 family = "beak_window_words"
 what = "Beaks of ring 1 as the output sections of the book (I231)"
 question = "Ring 1 carries three `v`: at 308.2 degrees (the start, `v saly soeos`), at 332.4 (`vs ar okees ... karody`) and at 195.5 (`v r okeey daram qokar okal okal d o l shkeal dydas o k sher saiin`); `qokar` after the third is the only `q` on the whole wheel and stands at the start of the row's fourth quarter. RemoteFox (26 Oct 2026): \"maybe the beaks separate output sections ... that is why so unusually much qo comes out there\". Does every section of the book (herbal A, herbal B, astro, baths, pharma, recipes) read as pieces of one stretch of the wheel between two beaks more than of the others?"
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/kolo/beak_window_words.py"]
 commit = "65f114eb"
 verdict = "undecided"
 result = "undecided, check failed (in any form). Pieces: plant z 1.95 (rank 2), baths U3 z 1.41, recipes U3 z 1.51. Whole items: plant z 2.63, first of 73 shifts (threshold z 3); recipes U3 z 2.24 (rank 1), baths U3 z 0.94. Beside: words `qo-` of the baths (without `q`) from whole items U3 0.21 against 0.12 ± 0.04 of shifts, first of 73 (z +2.06); other words of the baths z +0.85. It fits RemoteFox's \"`qo` from U3\", but under a failed check that weighs nothing."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Beaks of ring 1 as the output sections of the book (I231)"
+result_source = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Beaks of ring 1 as the output sections of the book (I231)"
 facts = []
 files = ["beak_window_words_look2_run.txt"]
 data_in_git = true

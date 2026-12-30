@@ -3,7 +3,7 @@
 ```toml
 name = "f_and_p_paragraphs"
 date = 2026-10-09
-datum_zdroj = "git: commit b30185dd, which added the oldest file"
+date_source = "git: commit b30185dd, which added the oldest file"
 family = ""
 what = "Do f and p keep to one of the two inside a paragraph?"
 question = "Do f and p keep to one of the two inside a paragraph? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 9; RemoteFox, 9 Oct 2026: \"maybe the quarters can be told from the text by how they alternate\". On f66r the first two paragraphs are written with p and the next two with f, and the row of the wheel of f57v has f in one half and p in the other.)"
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f_and_p_paragraphs.py"]
 commit = "b30185dd"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f_and_p_paragraphs_run.txt"]
 data_in_git = true

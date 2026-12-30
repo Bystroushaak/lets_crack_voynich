@@ -3,7 +3,7 @@
 ```toml
 name = "hruba_s3b_candidate_prevword_km1"
 date = 2026-10-21
-datum_zdroj = "git: commit 064aa358, which added the oldest file"
+date_source = "git: commit 064aa358, which added the oldest file"
 family = "hruba_old"
 what = "not written"
 question = "not written"
@@ -15,7 +15,7 @@ scripts = []
 commit = "064aa358"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["hruba_s3b_candidate_prevword_km1_latin_54_run.txt", "hruba_s3b_candidate_prevword_km1_latin_80_run.txt"]
 data_in_git = true

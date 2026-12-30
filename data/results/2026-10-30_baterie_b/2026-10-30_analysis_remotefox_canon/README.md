@@ -3,7 +3,7 @@
 ```toml
 name = "analysis_remotefox_canon"
 date = 2026-10-30
-datum_zdroj = "battery run"
+date_source = "battery run"
 family = ""
 what = "Battery of analyses (13), text remotefox, alphabet canon"
 question = "Current view of the manuscript through the analyses: each analysis in one sentence with its check, changes against the previous run."
@@ -15,7 +15,7 @@ scripts = ["scripts/analysis/run_all.py", "scripts/analysis/f66r/column_char_lin
 commit = "f68562fa"
 verdict = "popis"
 result = "13 analyses, overview in analysis.md"
-zdroj_vysledku = "analysis.md"
+result_source = "analysis.md"
 facts = ["I207", "I201", "I200", "I206", "I203", "I204", "I210", "A23", "I146", "I161"]
 files = ["analysis_results.toml", "analysis.md", "gallows_e_setting_run.txt", "page_autocorrelation_run.txt", "page_turn_jump_run.txt", "abbreviation_law_run.txt", "page_colour_core_echo_run.txt", "page_colour_slots_run.txt", "word_order_operations_run.txt", "codeword_grammar_run.txt", "low_entropy_substitution_run.txt", "page_e_given_skeleton_run.txt", "column_char_line_info_run.txt", "seam_row_step_run.txt", "label_state_run.txt"]
 data_in_git = true

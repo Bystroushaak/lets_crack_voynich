@@ -3,7 +3,7 @@
 ```toml
 name = "f57v_empty_bands"
 date = 2026-10-10
-datum_zdroj = "git: commit f3b5499e, which added the oldest file"
+date_source = "git: commit f3b5499e, which added the oldest file"
 family = ""
 what = "The empty bands between the written rings of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18; RemoteFox, 10."
 question = "The empty bands between the written rings of the wheel of f57v (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 18; RemoteFox, 10 Oct 2026: is one wheel of the aid missing, and why are there gaps between the rings with signs)."
@@ -15,7 +15,7 @@ scripts = ["scripts/archive/analysis/f57v_empty_bands.py"]
 commit = "f3b5499e"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f57v_empty_bands_run.txt"]
 data_in_git = true

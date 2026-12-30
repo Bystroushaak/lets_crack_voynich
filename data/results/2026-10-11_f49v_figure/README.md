@@ -3,7 +3,7 @@
 ```toml
 name = "f49v_figure"
 date = 2026-10-11
-datum_zdroj = "git: commit 01def21f, which added the oldest file"
+date_source = "git: commit 01def21f, which added the oldest file"
 family = ""
 what = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11."
 question = "The leaf f49v with its transliteration written over the scan, for remotefox_analyza_kola.md (RemoteFox, 11 Oct 2026: a chapter on f49v like the one on f66r; the scan itself, under it the reading over the scan)."
@@ -15,7 +15,7 @@ scripts = ["scripts/figures/f49v_figure.py"]
 commit = "01def21f"
 verdict = ""
 result = "not written"
-zdroj_vysledku = ""
+result_source = ""
 facts = []
 files = ["f49v_figure_run.txt"]
 data_in_git = true
