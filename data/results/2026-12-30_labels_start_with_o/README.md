@@ -11,7 +11,7 @@ null = "Per label one word of the same character length drawn from the paragraph
 control = "Planted excess of `o` in pseudo-labels drawn from the same pools (6% / 15% of the non-o ones forced to `o`, about +5 / +12 pp), 100 trials per set and reading, 300 draws each: detection at p<=0.05 and false-positive rate of unplanted pseudo-labels."
 script = "data/results/2026-12-30_labels_start_with_o/labels_start_with_o.py"
 verdict = "exploratory"
-result = "Image labels (731 loci: no L0, no map, no wheel/column pages) start with `o` in 65.7% (ZL, default) / 65.5% (IT); all 1029 label loci 58.6% (ZL) / 57.5% of 883 (IT); `q` 0.8% / 1.2%. Running text: 21.5% of all words, 19.9% of first words of lines; the length-matched null for the labels is 20.7 +- 1.4% (p = 0.002, the floor of 1000 draws), so the excess is +45 pp for the image labels (+30 to +61 pp by type with n >= 40; L0 +14 pp); by type Lz 76.6, Lt 74.5, Ls 64.5, Ln 57.1, Lf 52.6, Lc 52.5, L0 41.1 (ZL). One-word labels 65.3% (651). The control passes: false-positive rate 0.01 to 0.07, planted +12 pp detected 0.96 to 1.00, planted +5 pp 0.82 to 0.97 on sets of 650 and more (0.23 to 0.52 on Lz, Lf). The number depends on the set: none of these sets gives 69% (the nearest are Lz 76.6% and image labels 65.7%), and 53.5% matches none of them. This measures a share, it does not test that `o` is a key."
+result = "Image labels (731 loci: no L0, no map, no wheel/column pages) start with `o` in 65.7% (ZL, default) / 65.5% (IT); all 1029 label loci 58.6% (ZL) / 57.5% of 883 (IT); `q` 0.8% / 1.2%. Running text: 21.5% of all words, 19.9% of first words of lines; the length-matched null for the labels is 20.7 +- 1.4% (p = 0.002, the floor of 1000 draws), so the excess is +45 pp for the image labels (+30 to +61 pp by type with n >= 40; L0 +14 pp); by type Lz 76.6, Lt 74.5, Ls 64.5, Ln 57.1, Lf 52.6, Lc 52.5, L0 41.1 (ZL). One-word labels 65.3% (651). The control passes: false-positive rate 0.01 to 0.07, planted +12 pp detected 0.96 to 1.00, planted +5 pp 0.82 to 0.97 on sets of 650 and more (0.23 to 0.52 on Lz, Lf). The number depends on the set: none of these sets gives 69.3%, which is I637 (621 of 896 labels whose first character stands on ring 2, without f57v, f66r, f49v, f76r and without labels starting `ch`, `sh` or a bench; IT 519 of 771 = 67.3%). 53.5% is all words in labels (641 of 1199 ZL, IT 537 of 1046 = 51.3%), not the first words. This measures a share, it does not test that `o` is a key."
 facts = []
 scripts = ["data/results/2026-12-30_labels_start_with_o/labels_start_with_o.py"]
 files = [
@@ -20,7 +20,7 @@ files = [
   "data/results/2026-12-30_labels_start_with_o/labels_start_with_o_control.tsv",
 ]
 data_in_git = true
-filled = true
+filled = "30 Dec 2026"
 ```
 
 ## Sets of loci
@@ -49,6 +49,7 @@ A label = one locus of kind `L` in ZL (`<fNN.k,@Lx>`), so a multi-word label cou
 | Lf | 194 | 52.6 | 22.2 | 0.5 |
 | Lc | 40 | 52.5 | 22.0 | 0.0 |
 | L0 | 297 | 41.1 | 26.8 | 2.0 |
+| all words in labels (not first words) | 1199 | 53.5 | | |
 | (d) one word, all | 894 | 58.8 | 22.0 | 1.3 |
 | (d) one word, image | 651 | 65.3 | 20.6 | 0.9 |
 | multi-word, image | 80 | 68.8 | 22.2 | 0.0 |
@@ -56,6 +57,13 @@ A label = one locus of kind `L` in ZL (`<fNN.k,@Lx>`), so a multi-word label cou
 IT: (a) 57.5 of 883, (b) 65.5 of 724, Lz 76.9, Lt 72.3, Ls 63.2, Ln 58.7, Lf 52.8, Lc 48.6, L0 20.9 (158). Full table incl. expectation and fallback share: `labels_start_with_o.tsv`; all printed numbers: `labels_start_with_o_run.txt`.
 
 Comparison with running text (paragraph words, layers `noise` + `letters` so the sign letters of line and paragraph starts are not counted): `o` 21.5% of all 34390 words, 19.9% of 3805 line-first words (paragraph starts excluded); `q` 15.3% / 14.1%. Labels hold `q` at 0.8%, the opposite direction.
+
+## Added after review (ZL; default identical, IT in brackets)
+
+- All words in labels starting with `o`: 641 of 1199 = 53.5% (IT 537 of 1046 = 51.3%); in image labels 497 of 826 = 60.2% (IT 58.8%).
+- Multi-word image labels (80; IT 99): first word `o` 55 of 80 = 68.8% (IT 68.7%), later words 17 of 95 = 17.9% (IT 19 of 115 = 16.5%). The `o` is a property of the first word.
+- Image labels starting `ok` or `ot`: 325 of 731 = 44.5% (`ok` 21.6, `ot` 22.8; IT 318 of 724 = 43.9%), against 11.3% of text words (3899 of 34390). Second character after `o`: labels t 34.9 / k 33.0 / l 6.5 / p 5.4 / r 4.6 (n = 479), text k 28.2 / t 25.5 / l 22.6 / r 8.2 / p 4.2 (n = 7259): `l` is under-represented in labels (6.5 against 22.6%).
+- Spread by page: 36 pages with 8 or more image labels, share of `o` from 15.4 to 100%; below 40%: 4 pages (f100v, f67r2, f75v, f89r1); IT 6 (adds f102v1, f89v2). The share is not uniform over pages.
 
 ## Limits
 

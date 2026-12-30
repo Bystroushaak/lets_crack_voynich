@@ -55,7 +55,7 @@ def labels_of(reading):
     out = []
     for locus, ws in loci.items():
         out.append({"locus": locus, "page": ws[0].page, "type": ws[0].locus_type, "first": ws[0].written,
-                    "n_words": len(ws), "picture": pics.get(ws[0].page, "")})
+                    "n_words": len(ws), "words": [w.written for w in ws], "picture": pics.get(ws[0].page, "")})
     return out
 
 
@@ -151,6 +151,54 @@ def control(recs, pools, rng):
     return out
 
 
+def second_char_shares(words):
+    """Returns the shares (%) of the second character among the words starting with `o` that have one."""
+    c = collections.Counter(w[1] for w in words if len(w) > 1 and w[0] == "o")
+    n = sum(c.values())
+    return {k: 100 * v / n for k, v in c.items()}, n
+
+
+def extras(recs, pic, reading, emit, rows, rname):
+    """Counts added after review: all words in labels, later words of multi-word labels, `ok`/`ot`, spread by page."""
+    allw = [w for r in recs for w in r["words"] if w]
+    for tag, rs in (("all_words_in_labels_all_loci", recs), ("all_words_in_labels_pictures", pic)):
+        ws = [w for r in rs for w in r["words"] if w]
+        k = sum(w[0] == "o" for w in ws)
+        emit(f"{tag}: {k} of {len(ws)} = {fmt(k / len(ws))}% start with o")
+        rows.append((rname, tag, "o", len(ws), k / len(ws), "", "", "", "", ""))
+    multi = [r for r in pic if r["n_words"] > 1]
+    first = [r["words"][0] for r in multi]
+    later = [w for r in multi for w in r["words"][1:]]
+    ko, kl = sum(w[0] == "o" for w in first), sum(w[0] == "o" for w in later)
+    emit(f"multi-word image labels: {len(multi)}; first word o {ko} of {len(first)} = {fmt(ko / len(first))}%; later words o {kl} of {len(later)} = {fmt(kl / len(later))}%")
+    rows.append((rname, "multi_word_pictures_first_word", "o", len(first), ko / len(first), "", "", "", "", ""))
+    rows.append((rname, "multi_word_pictures_later_words", "o", len(later), kl / len(later), "", "", "", "", ""))
+    text = load(reading or "zl", "P", CLEAN)
+    tw = [w.written for w in text.words() if w.written]
+    firsts = [r["first"] for r in pic]
+    for pref in ("ok", "ot"):
+        kk = sum(w.startswith(pref) for w in firsts)
+        emit(f"image labels starting {pref}: {kk} of {len(firsts)} = {fmt(kk / len(firsts))}%")
+    kk = sum(w.startswith(("ok", "ot")) for w in firsts)
+    kt = sum(w.startswith(("ok", "ot")) for w in tw)
+    emit(f"image labels starting ok or ot: {kk} of {len(firsts)} = {fmt(kk / len(firsts))}%; text words ok or ot: {kt} of {len(tw)} = {fmt(kt / len(tw))}%")
+    rows.append((rname, "pictures_first_word_ok_or_ot", "ok|ot", len(firsts), kk / len(firsts), "", "", "", "", ""))
+    rows.append((rname, "text_words_ok_or_ot", "ok|ot", len(tw), kt / len(tw), "", "", "", "", ""))
+    sl, nl = second_char_shares(firsts)
+    st, nt = second_char_shares(tw)
+    top = lambda d: " ".join(f"{k} {v:.1f}" for k, v in sorted(d.items(), key=lambda x: -x[1])[:6])
+    emit(f"second character after o (%), image labels (n={nl}): {top(sl)}")
+    emit(f"second character after o (%), text words (n={nt}): {top(st)}")
+    bypage = collections.defaultdict(list)
+    for r in pic:
+        bypage[r["page"]].append(r["first"][0] == "o")
+    big = {p: v for p, v in bypage.items() if len(v) >= 8}
+    shares = {p: sum(v) / len(v) for p, v in big.items()}
+    low = sorted(p for p, x in shares.items() if x < 0.4)
+    emit(f"pages with 8+ image labels: {len(big)}; share of o from {fmt(min(shares.values()))} to {fmt(max(shares.values()))}%; below 40%: {len(low)} ({' '.join(low)})")
+    rows.append((rname, "pages_8plus_below_40pct", "o", len(big), len(low), "", "", "", "", ""))
+
+
 def fmt(x):
     return f"{100 * x:.1f}"
 
@@ -200,6 +248,7 @@ def main():
                  f"{mo['p']:6.3f} {fmt(mq['obs']):>5s} {fmt(mq['null_mean']):>6s} {fmt(mo['fallback']):>9s}")
             rows.append((rname, sname, "o", mo["n"], mo["obs"], mo["null_mean"], mo["null_sd"], mo["expect"], mo["p"], mo["fallback"]))
             rows.append((rname, sname, "q", mq["n"], mq["obs"], mq["null_mean"], mq["null_sd"], mq["expect"], mq["p"], mq["fallback"]))
+        extras(recs, pic, reading, emit, rows, rname)
         emit("control (detection rate at p<=0.05; none = false-positive rate; plus_small = 6% of the non-o pseudo-labels forced to o, about +5 pp; plus_big = 15%, about +12 pp):")
         for sname in ("a_all_loci", "b_pictures", "c_type_Lz_pictures", "c_type_Lf_pictures", "d_one_word_pictures"):
             sub = sets.get(sname)

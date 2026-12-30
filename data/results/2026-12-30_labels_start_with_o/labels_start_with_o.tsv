@@ -51,6 +51,13 @@ default	d_one_word_pictures	o	651	0.6528	0.2058	0.0154	0.2055	0.0020	0.4854
 default	d_one_word_pictures	q	651	0.0092	0.2106	0.0144	0.2117	0.0020	0.4854
 default	d_multi_word_pictures	o	80	0.6875	0.2199	0.0418	0.2199	0.0020	0.6750
 default	d_multi_word_pictures	q	80	0.0000	0.1266	0.0346	0.1258	0.0020	0.6750
+default	all_words_in_labels_all_loci	o	1199	0.5354					
+default	all_words_in_labels_pictures	o	826	0.6017					
+default	multi_word_pictures_first_word	o	80	0.6875					
+default	multi_word_pictures_later_words	o	95	0.1789					
+default	pictures_first_word_ok_or_ot	ok|ot	731	0.4446					
+default	text_words_ok_or_ot	ok|ot	34390	0.1134					
+default	pages_8plus_below_40pct	o	36	4					
 zl	text_all_words	o	34390	0.2154					
 zl	text_all_words	q	34390	0.1534					
 zl	text_line_first	o	3805	0.1995					
@@ -103,6 +110,13 @@ zl	d_one_word_pictures	o	651	0.6528	0.2061	0.0151	0.2055	0.0020	0.4854
 zl	d_one_word_pictures	q	651	0.0092	0.2116	0.0143	0.2117	0.0020	0.4854
 zl	d_multi_word_pictures	o	80	0.6875	0.2219	0.0432	0.2199	0.0020	0.6750
 zl	d_multi_word_pictures	q	80	0.0000	0.1260	0.0350	0.1258	0.0020	0.6750
+zl	all_words_in_labels_all_loci	o	1199	0.5346					
+zl	all_words_in_labels_pictures	o	826	0.6017					
+zl	multi_word_pictures_first_word	o	80	0.6875					
+zl	multi_word_pictures_later_words	o	95	0.1789					
+zl	pictures_first_word_ok_or_ot	ok|ot	731	0.4446					
+zl	text_words_ok_or_ot	ok|ot	34390	0.1134					
+zl	pages_8plus_below_40pct	o	36	4					
 it	text_all_words	o	34033	0.2176					
 it	text_all_words	q	34033	0.1553					
 it	text_line_first	o	3774	0.2043					
@@ -153,3 +167,10 @@ it	d_one_word_pictures	o	625	0.6496	0.2094	0.0153	0.2096	0.0020	0.4816
 it	d_one_word_pictures	q	625	0.0096	0.2061	0.0146	0.2053	0.0020	0.4816
 it	d_multi_word_pictures	o	99	0.6869	0.2212	0.0401	0.2193	0.0020	0.6465
 it	d_multi_word_pictures	q	99	0.0000	0.1198	0.0312	0.1193	0.0020	0.6465
+it	all_words_in_labels_all_loci	o	1046	0.5134					
+it	all_words_in_labels_pictures	o	839	0.5876					
+it	multi_word_pictures_first_word	o	99	0.6869					
+it	multi_word_pictures_later_words	o	115	0.1652					
+it	pictures_first_word_ok_or_ot	ok|ot	724	0.4392					
+it	text_words_ok_or_ot	ok|ot	34033	0.1154					
+it	pages_8plus_below_40pct	o	36	6					
