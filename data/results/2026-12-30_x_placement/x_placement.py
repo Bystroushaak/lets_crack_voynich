@@ -27,7 +27,8 @@ Neighbourhood  Second wave, descriptive, many comparisons (listed at the end wit
           the signs of the row there; N3 counts of k t p f q, benches, e-runs, ch, sh, aiin family, units and
           the k share in the x word, the words around it, the rest of its line and the lines above and below,
           against the same context of a random word of the same page; N4 the words before and after x and
-          their starts; N5 x words on one line or neighbouring lines.
+          their starts; N5 x words on one line or neighbouring lines; N6 which sign in the place of x gives
+          a word of the book, against the same for words with one k, t, p, f, d, l, r or m.
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 results/2026-12-30_x_placement/x_placement.py > results/2026-12-30_x_placement/x_placement_run.txt
@@ -279,6 +280,7 @@ def main() -> None:
     print(f"x words themselves: units {np.mean([len(s.word.units) for s in chosen]):.2f}, q {sum(s.word.written.count('q') for s in chosen)}, benches {sum(len(BENCH.findall(s.word.written)) for s in chosen)}, e-runs {sum(len(E_RUN.findall(s.word.written)) for s in chosen)}")
 
     neighbourhood(every, chosen)
+    replaced(every, len(chosen))
 
 
 GLYPH = re.compile(r"c[ktpf]h|ch|sh|.")
@@ -549,6 +551,70 @@ def neighbourhood(every: list[Spot], chosen: list[Spot]) -> None:
     print(f"\n== summary: {len(tests)} comparisons, p < {SHARP} in {len(sharp)} (about {len(tests) * SHARP:.1f} expected by chance alone) ==")
     for name, x_value, null_mean, p in sorted(sharp, key=lambda test: test[3]):
         print(f"{name:55} x {x_value:.3f}  null {null_mean:.3f}  p {p:.4f}")
+
+
+REPLACEMENTS = ("k", "t", "p", "f", "d", "l", "r", "s", "n", "m", "y", "o", "a", "e", "ch", "sh", "q", "")
+CONTROL_SIGNS = ("k", "t", "p", "f", "d", "l", "r", "m")
+CONTROL_DRAWS = 500
+
+
+def fitting(words: list[str], sign: str, target: str, book: Counter) -> list[str]:
+    """
+    Words of the book that arise when `sign` is replaced by `target`; an empty target takes the sign out.
+    """
+    made = [word.replace(sign, target) for word in words]
+    return [word for word in made if word and book[word] > 0 and sign not in word]
+
+
+def replaced(every: list[Spot], sample: int) -> None:
+    """
+    N6: which sign in the place of x gives a word of the book, and the same for words with another sign.
+
+    The book is the paragraph text counted by written word, tokens of plain letters only. The control draws
+    `sample` words with exactly one bare k (or t, p, f, d, l, r, m) and no x, and asks which replacement fits
+    most of them: a sign with a twin shows it (k and t, l and r), a sign standing in front of a word is best
+    taken out.
+    """
+    book = Counter(spot.word.written for spot in every if spot.word.written.isalpha())
+    words = [word for word in book.elements() if SIGN in word]
+    print(
+        f"\n== N6. {SIGN} replaced by another sign: is the result a word of the book? "
+        f"({len(words)} words with {SIGN} of plain letters; outside the comparisons counted above) =="
+    )
+    print("in the place of x   words of the book   their occurrences   the words")
+    table = []
+    for target in REPLACEMENTS:
+        hits = fitting(words, SIGN, target, book)
+        table.append((len(hits), sum(book[word] for word in set(hits)), target, hits))
+
+    for count, occurrences, target, hits in sorted(table, key=lambda row: (-row[0], -row[1])):
+        print(f"{target or '(nothing)':19} {count:2} of {len(words):<12} {occurrences:<19} {' '.join(sorted(set(hits)))}")
+
+    rng = random.Random(SEED)
+    print(
+        f"\ncontrol: {sample} random words with exactly one such sign outside a bench and no {SIGN}, "
+        f"{CONTROL_DRAWS} draws; which replacement fits most words"
+    )
+    for sign in CONTROL_SIGNS:
+        pool = [
+            word
+            for word in book.elements()
+            if word.count(sign) == 1 and SIGN not in word and f"c{sign}h" not in word
+        ]
+        winners: Counter = Counter()
+        best = []
+        for _ in range(CONTROL_DRAWS):
+            drawn = rng.sample(pool, sample)
+            scores = {target: len(fitting(drawn, sign, target, book)) for target in REPLACEMENTS if target != sign}
+            winner = max(scores, key=scores.get)
+            winners[winner] += 1
+            best.append(scores[winner])
+
+        shown = ", ".join(f"{target or '(nothing)'} {count}" for target, count in winners.most_common(3))
+        print(
+            f"words with one {sign}: best replacement in {CONTROL_DRAWS} draws: {shown}; "
+            f"it fits {statistics.mean(best):.1f} of {sample} words on average"
+        )
 
 
 if __name__ == "__main__":

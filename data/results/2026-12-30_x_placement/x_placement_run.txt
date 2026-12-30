@@ -222,3 +222,34 @@ N1/N2 after it o or a                                   x 0.591  null 0.156  p 0
 N1/N2 before it l or r                                  x 0.273  null 0.039  p 0.0002
 N3 line above: ch/word                                  x 0.448  null 0.289  p 0.0002
 N4 word after starts a                                  x 6.000  null 1.597  p 0.0054
+
+== N6. x replaced by another sign: is the result a word of the book? (21 words with x of plain letters; outside the comparisons counted above) ==
+in the place of x   words of the book   their occurrences   the words
+(nothing)           13 of 21           1564                ar aror char choly lor o oar ockhhy oiin ol or salar sh
+l                   10 of 21           642                 alor chlar lar llor loiin lol lor ol olar shl
+d                   10 of 21           529                 ador chdar choldy dar doiin dol dor od odar shd
+r                    9 of 21           437                 aror lror or orar rar roiin rol ror shr
+k                    9 of 21           271                 chkar cholky kar koiin kol kor lkor ok okar
+sh                   8 of 21           315                 lshor osh oshar shar shockhhy shoiin shol shor
+t                    8 of 21           250                 chtar ot otar saltar tar toiin tol tor
+y                    7 of 21           112                 chepchy oy shy yar yoiin yol yor
+s                    6 of 21           229                 os sar shs soiin sol sor
+p                    6 of 21           44                  op opar par poiin pol por
+ch                   5 of 21           675                 char choiin chol chor lchor
+q                    5 of 21           169                 qar qockhhy qoiin qol qor
+e                    5 of 21           74                  chear ear eoiin oear she
+f                    5 of 21           14                  cholfy far fol for ofar
+o                    4 of 21           133                 choar oar oor sho
+m                    2 of 21           21                  mol om
+a                    1 of 21           3                   sha
+n                    0 of 21           0                   
+
+control: 22 random words with exactly one such sign outside a bench and no x, 500 draws; which replacement fits most words
+words with one k: best replacement in 500 draws: t 444, (nothing) 56; it fits 17.9 of 22 words on average
+words with one t: best replacement in 500 draws: k 467, (nothing) 31, d 2; it fits 18.4 of 22 words on average
+words with one p: best replacement in 500 draws: (nothing) 282, k 111, t 103; it fits 15.4 of 22 words on average
+words with one f: best replacement in 500 draws: (nothing) 295, k 132, t 63; it fits 14.4 of 22 words on average
+words with one d: best replacement in 500 draws: (nothing) 499, e 1; it fits 18.3 of 22 words on average
+words with one l: best replacement in 500 draws: (nothing) 319, r 173, s 5; it fits 16.9 of 22 words on average
+words with one r: best replacement in 500 draws: l 489, (nothing) 6, s 4; it fits 17.7 of 22 words on average
+words with one m: best replacement in 500 draws: l 284, r 216; it fits 17.9 of 22 words on average
