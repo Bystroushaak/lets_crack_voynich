@@ -12,7 +12,7 @@ control = "Planted excess of `o` in pseudo-labels drawn from the same pools (6% 
 script = "data/results/2026-12-30_labels_start_with_o/labels_start_with_o.py"
 verdict = "exploratory"
 result = "Image labels (731 loci: no L0, no map, no wheel/column pages) start with `o` in 65.7% (ZL, default) / 65.5% (IT); all 1029 label loci 58.6% (ZL) / 57.5% of 883 (IT); `q` 0.8% / 1.2%. Running text: 21.5% of all words, 19.9% of first words of lines; the length-matched null for the labels is 20.7 +- 1.4% (p = 0.002, the floor of 1000 draws), so the excess is +45 pp for the image labels (+30 to +61 pp by type with n >= 40; L0 +14 pp); by type Lz 76.6, Lt 74.5, Ls 64.5, Ln 57.1, Lf 52.6, Lc 52.5, L0 41.1 (ZL). One-word labels 65.3% (651). The control passes: false-positive rate 0.01 to 0.07, planted +12 pp detected 0.96 to 1.00, planted +5 pp 0.82 to 0.97 on sets of 650 and more (0.23 to 0.52 on Lz, Lf). The number depends on the set: none of these sets gives 69.3%, which is I637 (621 of 896 labels whose first character stands on ring 2, without f57v, f66r, f49v, f76r and without labels starting `ch`, `sh` or a bench; IT 519 of 771 = 67.3%). 53.5% is all words in labels (641 of 1199 ZL, IT 537 of 1046 = 51.3%), not the first words. This measures a share, it does not test that `o` is a key."
-facts = []
+facts = ["I693"]
 scripts = ["data/results/2026-12-30_labels_start_with_o/labels_start_with_o.py"]
 files = [
   "data/results/2026-12-30_labels_start_with_o/labels_start_with_o_run.txt",
