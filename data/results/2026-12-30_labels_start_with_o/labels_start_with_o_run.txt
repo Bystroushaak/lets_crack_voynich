@@ -1,0 +1,106 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+seed 20261230; draws 1000; control trials 100 x 300 draws; first word as written (EVA), nothing merged
+
+=== reading default ===
+text baseline (paragraph words, clean layers): all words n=34390 o 21.5% q 15.3%; first word of a line (not paragraph start) n=3805 o 19.9% q 14.1%
+label loci 1029; excluded for (b): {'': 731, 'L0': 297, 'wheel_page': 1}
+set                                    n     o%  null%   sd      p    q% qnull% fallback%
+a_all_loci                          1029   58.7   22.5  1.2  0.002   1.2   17.1      45.0
+b_pictures                           731   65.7   20.8  1.5  0.002   0.8   20.2      50.6
+c_type_L0_all_pages                  297   41.4   27.0  2.1  0.002   2.0    9.4      31.3
+c_type_La_all_pages                    7   71.4   27.0 17.0  0.040   0.0   17.2      85.7
+c_type_La_pictures                     7   71.4   27.2 16.1  0.032   0.0   18.1      85.7
+c_type_Lc_all_pages                   40   52.5   22.0  6.0  0.002   0.0   21.0      25.0
+c_type_Lc_pictures                    40   52.5   21.9  6.0  0.002   0.0   20.8      25.0
+c_type_Lf_all_pages                  194   52.6   22.3  3.0  0.002   0.5   14.9       9.3
+c_type_Lf_pictures                   194   52.6   22.1  2.8  0.002   0.5   14.9       9.3
+c_type_Ln_all_pages                   63   57.1   18.6  4.7  0.002   3.2   30.1       0.0
+c_type_Ln_pictures                    63   57.1   18.4  4.8  0.002   3.2   30.6       0.0
+c_type_Lp_all_pages                    3   33.3   13.6 19.8  0.709   0.0    6.4      66.7
+c_type_Lp_pictures                     3   33.3   14.3 20.0  0.753   0.0    5.9      66.7
+c_type_Ls_all_pages                   76   64.5   23.3  4.9  0.002   1.3   14.9      40.8
+c_type_Ls_pictures                    76   64.5   23.3  5.0  0.002   1.3   15.2      40.8
+c_type_Lt_all_pages                   47   74.5   13.3  5.1  0.002   2.1   33.4       4.3
+c_type_Lt_pictures                    47   74.5   13.0  4.9  0.002   2.1   33.7       4.3
+c_type_Lx_all_pages                    3  100.0   17.1 21.8  0.012   0.0   15.4      66.7
+c_type_Lx_pictures                     2  100.0   17.2 25.8  0.042   0.0   16.6     100.0
+c_type_Lz_all_pages                  299   76.6   20.6  2.2  0.002   0.3   21.0     100.0
+c_type_Lz_pictures                   299   76.6   20.6  2.3  0.002   0.3   21.0     100.0
+d_one_word_all_loci                  894   58.9   22.0  1.3  0.002   1.3   18.2      44.4
+d_one_word_pictures                  651   65.3   20.6  1.5  0.002   0.9   21.1      48.5
+d_multi_word_pictures                 80   68.8   22.0  4.2  0.002   0.0   12.7      67.5
+control (detection rate at p<=0.05; none = false-positive rate; plus_small = 6% of the non-o pseudo-labels forced to o, about +5 pp; plus_big = 15%, about +12 pp):
+  a_all_loci                     n=1029 none 0.04  plus_small 0.97  plus_big 1.00
+  b_pictures                     n= 731 none 0.02  plus_small 0.83  plus_big 1.00
+  c_type_Lz_pictures             n= 299 none 0.03  plus_small 0.48  plus_big 0.99
+  c_type_Lf_pictures             n= 194 none 0.01  plus_small 0.32  plus_big 0.96
+  d_one_word_pictures            n= 651 none 0.03  plus_small 0.88  plus_big 1.00
+
+=== reading zl ===
+text baseline (paragraph words, clean layers): all words n=34390 o 21.5% q 15.3%; first word of a line (not paragraph start) n=3805 o 19.9% q 14.1%
+label loci 1029; excluded for (b): {'': 731, 'L0': 297, 'wheel_page': 1}
+set                                    n     o%  null%   sd      p    q% qnull% fallback%
+a_all_loci                          1029   58.6   22.5  1.2  0.002   1.2   17.0      45.3
+b_pictures                           731   65.7   20.7  1.4  0.002   0.8   20.3      50.6
+c_type_L0_all_pages                  297   41.1   26.8  2.2  0.002   2.0    9.3      32.3
+c_type_La_all_pages                    7   71.4   27.9 17.0  0.048   0.0   16.9      85.7
+c_type_La_pictures                     7   71.4   27.0 16.1  0.028   0.0   17.2      85.7
+c_type_Lc_all_pages                   40   52.5   21.7  6.1  0.002   0.0   20.8      25.0
+c_type_Lc_pictures                    40   52.5   22.0  6.3  0.002   0.0   20.8      25.0
+c_type_Lf_all_pages                  194   52.6   22.4  2.9  0.002   0.5   14.8       9.3
+c_type_Lf_pictures                   194   52.6   22.2  2.8  0.002   0.5   15.0       9.3
+c_type_Ln_all_pages                   63   57.1   18.7  4.5  0.002   3.2   30.0       0.0
+c_type_Ln_pictures                    63   57.1   18.7  4.7  0.002   3.2   29.9       0.0
+c_type_Lp_all_pages                    3   33.3   14.3 20.2  0.737   0.0    6.0      66.7
+c_type_Lp_pictures                     3   33.3   13.9 20.6  0.707   0.0    6.6      66.7
+c_type_Ls_all_pages                   76   64.5   23.7  4.8  0.002   1.3   15.1      40.8
+c_type_Ls_pictures                    76   64.5   23.2  4.7  0.002   1.3   14.8      40.8
+c_type_Lt_all_pages                   47   74.5   13.2  4.8  0.002   2.1   33.3       4.3
+c_type_Lt_pictures                    47   74.5   13.3  4.9  0.002   2.1   33.0       4.3
+c_type_Lx_all_pages                    3  100.0   18.1 22.0  0.010   0.0   16.3      66.7
+c_type_Lx_pictures                     2  100.0   18.1 27.4  0.072   0.0   16.4     100.0
+c_type_Lz_all_pages                  299   76.6   20.4  2.3  0.002   0.3   21.1     100.0
+c_type_Lz_pictures                   299   76.6   20.4  2.3  0.002   0.3   21.0     100.0
+d_one_word_all_loci                  894   58.8   22.0  1.3  0.002   1.3   18.2      44.7
+d_one_word_pictures                  651   65.3   20.6  1.5  0.002   0.9   21.2      48.5
+d_multi_word_pictures                 80   68.8   22.2  4.3  0.002   0.0   12.6      67.5
+control (detection rate at p<=0.05; none = false-positive rate; plus_small = 6% of the non-o pseudo-labels forced to o, about +5 pp; plus_big = 15%, about +12 pp):
+  a_all_loci                     n=1029 none 0.06  plus_small 0.94  plus_big 1.00
+  b_pictures                     n= 731 none 0.03  plus_small 0.85  plus_big 1.00
+  c_type_Lz_pictures             n= 299 none 0.02  plus_small 0.52  plus_big 0.99
+  c_type_Lf_pictures             n= 194 none 0.02  plus_small 0.28  plus_big 0.96
+  d_one_word_pictures            n= 651 none 0.05  plus_small 0.88  plus_big 1.00
+
+=== reading it ===
+text baseline (paragraph words, clean layers): all words n=34033 o 21.8% q 15.5%; first word of a line (not paragraph start) n=3774 o 20.4% q 14.3%
+label loci 883; excluded for (b): {'': 724, 'L0': 158, 'wheel_page': 1}
+set                                    n     o%  null%   sd      p    q% qnull% fallback%
+a_all_loci                           883   57.5   19.6  1.2  0.002   1.2   16.9      50.2
+b_pictures                           724   65.5   21.1  1.5  0.002   0.8   19.4      50.4
+c_type_L0_all_pages                  158   20.9   12.7  2.4  0.006   3.2    5.6      49.4
+c_type_La_all_pages                    5   60.0   20.1 17.3  0.102   0.0   18.4      80.0
+c_type_La_pictures                     5   60.0   20.5 16.9  0.088   0.0   18.4      80.0
+c_type_Lc_all_pages                   37   48.6   20.7  6.0  0.002   0.0   22.3      24.3
+c_type_Lc_pictures                    37   48.6   21.0  6.2  0.002   0.0   22.6      24.3
+c_type_Lf_all_pages                  195   52.8   22.8  2.9  0.002   0.5   14.8       9.7
+c_type_Lf_pictures                   195   52.8   22.7  2.8  0.002   0.5   14.8       9.7
+c_type_Ln_all_pages                   63   58.7   19.9  4.6  0.002   3.2   29.1       0.0
+c_type_Ln_pictures                    63   58.7   20.1  4.9  0.002   3.2   28.6       0.0
+c_type_Lp_all_pages                    2   50.0   13.8 23.9  0.521   0.0    9.3     100.0
+c_type_Lp_pictures                     2   50.0   15.2 25.9  0.553   0.0    9.4     100.0
+c_type_Ls_all_pages                   76   63.2   23.2  4.8  0.002   1.3   12.3      36.8
+c_type_Ls_pictures                    76   63.2   22.9  4.8  0.002   1.3   12.3      36.8
+c_type_Lt_all_pages                   47   72.3   13.5  4.6  0.002   2.1   32.9       8.5
+c_type_Lt_pictures                    47   72.3   13.5  4.8  0.002   2.1   32.7       8.5
+c_type_Lx_all_pages                    1  100.0   19.5 39.6  0.392   0.0   13.1       0.0
+c_type_Lz_all_pages                  299   76.9   21.2  2.3  0.002   0.3   19.6     100.0
+c_type_Lz_pictures                   299   76.9   21.0  2.3  0.002   0.3   19.7     100.0
+d_one_word_all_loci                  753   57.4   19.2  1.3  0.002   1.5   18.1      49.3
+d_one_word_pictures                  625   65.0   20.9  1.5  0.002   1.0   20.6      48.2
+d_multi_word_pictures                 99   68.7   22.1  4.0  0.002   0.0   12.0      64.6
+control (detection rate at p<=0.05; none = false-positive rate; plus_small = 6% of the non-o pseudo-labels forced to o, about +5 pp; plus_big = 15%, about +12 pp):
+  a_all_loci                     n= 883 none 0.07  plus_small 0.95  plus_big 1.00
+  b_pictures                     n= 724 none 0.04  plus_small 0.84  plus_big 1.00
+  c_type_Lz_pictures             n= 299 none 0.05  plus_small 0.49  plus_big 1.00
+  c_type_Lf_pictures             n= 195 none 0.06  plus_small 0.23  plus_big 0.98
+  d_one_word_pictures            n= 625 none 0.03  plus_small 0.82  plus_big 1.00
