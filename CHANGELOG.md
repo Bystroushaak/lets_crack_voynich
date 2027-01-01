@@ -4,6 +4,9 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FACTS.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 1 Jan 2027
+
+- 19:51 · **71 astrolab lab runs of 29 Dec to 1 Jan imported (68 no, 3 open; none holds).** Machines on the wheel f57v tried and excluded: rotating and held discs, two and three rings under a thread, knives between discs, a pointer table, word-by-word encoders (homophones, nomenclator, abbreviated Latin, transposition, polygraphs). Open: the rule "last sign across the space" writes all of the prose but nothing forces it (reach_of_17), a wheel from two pages writes 78 % of unseen words of B (single_reading), and the rings of f57v carry all 11 most common two-sign endings of B. Not reviewed, no fact codes. → `data/results/*_lab_*`, `data/results/2026-12-24_astrolab_lab/TABLE_DIGEST.md`
 ## 30 Dec 2026
 
 - 18:40 · **I694 to I696: the rare `x` stands where any word of its page stands (not late in the paragraph, not in long paragraphs, not late in the line); it is only in language B, none in the 11,321 words of A, mostly hand 3; around it `k` against `t` does not change and it does not behave as a bare gallows.** A test of RemoteFox's idea that `x` is rare because the wheel steps that far only in long paragraphs; 22 words, prediction registered first. → `data/results/2026-12-30_x_placement/README.md`
