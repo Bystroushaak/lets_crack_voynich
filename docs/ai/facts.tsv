@@ -955,3 +955,4 @@ I693	✔	I	About two thirds of the labels beside drawings start with `o`, three 
 I694	✖	I	Words with `x` stand where any word of their pages stands: not late in the paragraph, not in long paragraphs, not late in the line.	2026-12-30_x_placement
 I695	✔	I	`x` never occurs in language A; in paragraph text it is all in B, mostly in the hand of the starred recipes.	2026-12-30_x_placement
 I696	✖	I	Around `x` nothing changes in `k` against `t`; `x` behaves like a sign added to an ordinary word, not like a gallows.	2026-12-30_x_placement
+I697	⚠	I	Going down a paragraph, A writes more endings in a run of `e` and B writes fewer words with `e`; both slopes are small.	2027-01-01_e_down_the_paragraph
