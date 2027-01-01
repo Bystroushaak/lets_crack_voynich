@@ -1,0 +1,168 @@
+
+######## profile: The shares by the line of the body, counted from the second line of the paragraph.
+remotefox A: 152 bodies of 4 or more lines; share in % (words), line 6 = sixth and later
+   ending in e..y or e..dy, among words ending in y: 1: 26.1 (406)  2: 25.1 (398)  3: 24.6 (374)  4: 33.0 (342)  5: 25.7 (214)  6: 29.5 (535)
+   words with e, among all words: 1: 23.5 (1223)  2: 23.3 (1186)  3: 21.9 (1181)  4: 24.2 (1050)  5: 22.3 (741)  6: 22.5 (1949)
+   words with ee, among all words: 1: 6.9 (1223)  2: 7.0 (1186)  3: 6.9 (1181)  4: 8.0 (1050)  5: 5.7 (741)  6: 6.6 (1949)
+   qo, among words starting o or qo: 1: 38.9 (303)  2: 41.5 (318)  3: 39.5 (306)  4: 35.7 (249)  5: 31.6 (177)  6: 34.4 (503)
+remotefox B: 194 bodies of 4 or more lines; share in % (words), line 6 = sixth and later
+   ending in e..y or e..dy, among words ending in y: 1: 61.6 (966)  2: 63.7 (887)  3: 62.7 (892)  4: 63.3 (779)  5: 66.3 (490)  6: 70.6 (1995)
+   words with e, among all words: 1: 42.6 (2008)  2: 41.6 (1972)  3: 42.7 (1931)  4: 41.8 (1695)  5: 42.9 (1136)  6: 47.2 (4106)
+   words with ee, among all words: 1: 14.7 (2008)  2: 14.9 (1972)  3: 14.5 (1931)  4: 14.5 (1695)  5: 15.6 (1136)  6: 14.6 (4106)
+   qo, among words starting o or qo: 1: 40.7 (854)  2: 45.0 (832)  3: 44.9 (808)  4: 41.1 (676)  5: 42.0 (438)  6: 51.4 (1618)
+it A: 150 bodies of 4 or more lines; share in % (words), line 6 = sixth and later
+   ending in e..y or e..dy, among words ending in y: 1: 24.9 (398)  2: 25.4 (393)  3: 24.4 (361)  4: 32.2 (335)  5: 26.3 (213)  6: 28.6 (496)
+   words with e, among all words: 1: 24.3 (1187)  2: 24.2 (1151)  3: 22.8 (1142)  4: 25.2 (1032)  5: 22.5 (730)  6: 22.0 (1815)
+   words with ee, among all words: 1: 7.0 (1187)  2: 7.2 (1151)  3: 7.1 (1142)  4: 8.7 (1032)  5: 5.8 (730)  6: 6.4 (1815)
+   qo, among words starting o or qo: 1: 38.6 (295)  2: 41.7 (307)  3: 39.8 (294)  4: 35.4 (246)  5: 32.6 (175)  6: 36.0 (470)
+it B: 194 bodies of 4 or more lines; share in % (words), line 6 = sixth and later
+   ending in e..y or e..dy, among words ending in y: 1: 60.4 (965)  2: 63.5 (880)  3: 63.7 (881)  4: 63.1 (767)  5: 65.0 (500)  6: 71.7 (1931)
+   words with e, among all words: 1: 42.6 (1989)  2: 42.1 (1949)  3: 43.2 (1903)  4: 42.2 (1702)  5: 42.4 (1152)  6: 48.4 (3929)
+   words with ee, among all words: 1: 14.5 (1989)  2: 14.6 (1949)  3: 14.0 (1903)  4: 14.0 (1702)  5: 14.9 (1152)  6: 15.5 (3929)
+   qo, among words starting o or qo: 1: 40.7 (841)  2: 46.1 (826)  3: 45.8 (792)  4: 41.5 (698)  5: 40.2 (458)  6: 51.4 (1574)
+
+######## slopes: The slope per line down, against the lines of the body shuffled inside the paragraph.
+
+remotefox A, 152 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 27.5 % of 2269 words; per line down +1.34; shuffled +0.01 +- 0.33, z +4.1, 0 of 300 as far
+   words with e, among all words: 22.9 % of 7330 words; per line down +0.37; shuffled -0.01 +- 0.19, z +2.0, 19 of 300 as far
+   words with ee, among all words: 6.9 % of 7330 words; per line down +0.13; shuffled +0.01 +- 0.11, z +1.2, 73 of 300 as far
+   qo, among words starting o or qo: 37.1 % of 1856 words; per line down -0.87; shuffled -0.04 +- 0.33, z -2.5, 3 of 300 as far
+
+remotefox A, 123 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 29.9 % of 1340 words; per line down +1.76; shuffled -0.01 +- 0.49, z +3.6, 0 of 300 as far
+   words with e, among all words: 24.7 % of 4261 words; per line down +0.52; shuffled +0.01 +- 0.27, z +1.9, 16 of 300 as far
+   words with ee, among all words: 7.4 % of 4261 words; per line down +0.24; shuffled -0.01 +- 0.13, z +2.0, 17 of 300 as far
+   qo, among words starting o or qo: 38.6 % of 1019 words; per line down -0.18; shuffled -0.02 +- 0.45, z -0.3, 229 of 300 as far
+
+remotefox A hand 1, 145 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 27.5 % of 2062 words; per line down +1.20; shuffled -0.01 +- 0.38, z +3.2, 2 of 300 as far
+   words with e, among all words: 22.9 % of 6647 words; per line down +0.28; shuffled +0.00 +- 0.20, z +1.4, 59 of 300 as far
+   words with ee, among all words: 7.0 % of 6647 words; per line down +0.06; shuffled -0.01 +- 0.12, z +0.6, 178 of 300 as far
+   qo, among words starting o or qo: 37.1 % of 1599 words; per line down -1.03; shuffled -0.03 +- 0.45, z -2.2, 9 of 300 as far
+
+remotefox A hand 1, 117 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 30.4 % of 1192 words; per line down +1.88; shuffled +0.02 +- 0.58, z +3.2, 0 of 300 as far
+   words with e, among all words: 24.9 % of 3775 words; per line down +0.40; shuffled +0.00 +- 0.27, z +1.5, 44 of 300 as far
+   words with ee, among all words: 7.7 % of 3775 words; per line down +0.23; shuffled +0.00 +- 0.16, z +1.4, 45 of 300 as far
+   qo, among words starting o or qo: 38.2 % of 835 words; per line down -0.09; shuffled +0.07 +- 0.55, z -0.3, 233 of 300 as far
+
+remotefox B, 194 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 65.7 % of 6009 words; per line down -0.32; shuffled +0.01 +- 0.15, z -2.2, 7 of 300 as far
+   words with e, among all words: 43.9 % of 12848 words; per line down -0.43; shuffled +0.01 +- 0.13, z -3.3, 0 of 300 as far
+   words with ee, among all words: 14.7 % of 12848 words; per line down -0.27; shuffled -0.00 +- 0.09, z -3.1, 3 of 300 as far
+   qo, among words starting o or qo: 45.5 % of 5226 words; per line down -0.09; shuffled -0.01 +- 0.19, z -0.4, 206 of 300 as far
+
+remotefox B, 133 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 69.6 % of 3784 words; per line down -0.27; shuffled -0.01 +- 0.16, z -1.6, 28 of 300 as far
+   words with e, among all words: 47.2 % of 7686 words; per line down -0.51; shuffled +0.01 +- 0.16, z -3.1, 1 of 300 as far
+   words with ee, among all words: 15.6 % of 7686 words; per line down -0.21; shuffled -0.01 +- 0.11, z -1.7, 23 of 300 as far
+   qo, among words starting o or qo: 47.7 % of 3281 words; per line down +0.24; shuffled -0.01 +- 0.23, z +1.1, 91 of 300 as far
+
+remotefox B hand 2, 125 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 64.9 % of 4176 words; per line down -0.21; shuffled +0.00 +- 0.20, z -1.1, 89 of 300 as far
+   words with e, among all words: 42.0 % of 8617 words; per line down -0.27; shuffled -0.01 +- 0.15, z -1.7, 19 of 300 as far
+   words with ee, among all words: 12.3 % of 8617 words; per line down -0.35; shuffled +0.00 +- 0.11, z -3.3, 0 of 300 as far
+   qo, among words starting o or qo: 47.3 % of 3599 words; per line down -0.48; shuffled +0.02 +- 0.25, z -2.0, 14 of 300 as far
+
+remotefox B hand 2, 100 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 68.1 % of 2767 words; per line down -0.15; shuffled -0.01 +- 0.21, z -0.7, 156 of 300 as far
+   words with e, among all words: 44.6 % of 5524 words; per line down -0.33; shuffled +0.01 +- 0.20, z -1.7, 25 of 300 as far
+   words with ee, among all words: 13.1 % of 5524 words; per line down -0.29; shuffled +0.00 +- 0.13, z -2.3, 7 of 300 as far
+   qo, among words starting o or qo: 49.1 % of 2413 words; per line down -0.09; shuffled +0.01 +- 0.29, z -0.4, 218 of 300 as far
+
+remotefox B hand 3, 54 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 71.8 % of 1438 words; per line down -0.53; shuffled -0.00 +- 0.22, z -2.4, 3 of 300 as far
+   words with e, among all words: 47.1 % of 3475 words; per line down -0.72; shuffled +0.00 +- 0.23, z -3.1, 2 of 300 as far
+   words with ee, among all words: 20.8 % of 3475 words; per line down -0.18; shuffled +0.00 +- 0.19, z -1.0, 98 of 300 as far
+   qo, among words starting o or qo: 41.1 % of 1387 words; per line down +0.72; shuffled -0.03 +- 0.40, z +1.9, 12 of 300 as far
+
+remotefox B hand 3, 23 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 78.0 % of 791 words; per line down -0.50; shuffled +0.01 +- 0.20, z -2.5, 3 of 300 as far
+   words with e, among all words: 52.9 % of 1755 words; per line down -0.79; shuffled +0.01 +- 0.27, z -3.0, 0 of 300 as far
+   words with ee, among all words: 23.6 % of 1755 words; per line down -0.09; shuffled -0.00 +- 0.20, z -0.4, 186 of 300 as far
+   qo, among words starting o or qo: 42.4 % of 721 words; per line down +0.77; shuffled -0.00 +- 0.43, z +1.8, 24 of 300 as far
+
+it A, 150 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 27.0 % of 2196 words; per line down +1.25; shuffled -0.02 +- 0.33, z +3.9, 0 of 300 as far
+   words with e, among all words: 23.4 % of 7057 words; per line down +0.25; shuffled +0.01 +- 0.18, z +1.3, 57 of 300 as far
+   words with ee, among all words: 7.0 % of 7057 words; per line down +0.12; shuffled -0.01 +- 0.11, z +1.2, 75 of 300 as far
+   qo, among words starting o or qo: 37.6 % of 1787 words; per line down -0.73; shuffled -0.04 +- 0.38, z -1.8, 23 of 300 as far
+
+it A, 121 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 29.2 % of 1289 words; per line down +1.62; shuffled +0.01 +- 0.51, z +3.2, 0 of 300 as far
+   words with e, among all words: 25.3 % of 4050 words; per line down +0.46; shuffled +0.00 +- 0.26, z +1.8, 25 of 300 as far
+   words with ee, among all words: 7.6 % of 4050 words; per line down +0.21; shuffled +0.00 +- 0.14, z +1.5, 35 of 300 as far
+   qo, among words starting o or qo: 39.2 % of 974 words; per line down +0.00; shuffled +0.03 +- 0.48, z -0.1, 290 of 300 as far
+
+it A hand 1, 144 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 27.3 % of 1999 words; per line down +1.19; shuffled -0.00 +- 0.39, z +3.1, 1 of 300 as far
+   words with e, among all words: 23.5 % of 6422 words; per line down +0.21; shuffled -0.00 +- 0.21, z +1.0, 88 of 300 as far
+   words with ee, among all words: 7.1 % of 6422 words; per line down +0.09; shuffled +0.01 +- 0.14, z +0.5, 176 of 300 as far
+   qo, among words starting o or qo: 37.9 % of 1545 words; per line down -0.85; shuffled -0.02 +- 0.44, z -1.9, 16 of 300 as far
+
+it A hand 1, 115 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 29.6 % of 1140 words; per line down +1.77; shuffled +0.04 +- 0.58, z +3.0, 0 of 300 as far
+   words with e, among all words: 25.6 % of 3581 words; per line down +0.40; shuffled +0.00 +- 0.29, z +1.4, 54 of 300 as far
+   words with ee, among all words: 7.8 % of 3581 words; per line down +0.21; shuffled +0.00 +- 0.18, z +1.2, 69 of 300 as far
+   qo, among words starting o or qo: 38.8 % of 796 words; per line down -0.09; shuffled +0.00 +- 0.56, z -0.2, 257 of 300 as far
+
+it B, 194 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 65.8 % of 5924 words; per line down -0.24; shuffled -0.01 +- 0.15, z -1.6, 36 of 300 as far
+   words with e, among all words: 44.3 % of 12624 words; per line down -0.40; shuffled -0.00 +- 0.14, z -2.9, 0 of 300 as far
+   words with ee, among all words: 14.7 % of 12624 words; per line down -0.30; shuffled -0.00 +- 0.10, z -3.1, 1 of 300 as far
+   qo, among words starting o or qo: 45.7 % of 5189 words; per line down +0.06; shuffled -0.01 +- 0.19, z +0.4, 224 of 300 as far
+
+it B, 135 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 69.8 % of 3725 words; per line down -0.18; shuffled -0.00 +- 0.16, z -1.1, 84 of 300 as far
+   words with e, among all words: 47.6 % of 7511 words; per line down -0.47; shuffled -0.00 +- 0.17, z -2.8, 2 of 300 as far
+   words with ee, among all words: 15.7 % of 7511 words; per line down -0.25; shuffled -0.01 +- 0.12, z -2.1, 15 of 300 as far
+   qo, among words starting o or qo: 47.4 % of 3281 words; per line down +0.32; shuffled +0.01 +- 0.25, z +1.3, 60 of 300 as far
+
+it B hand 2, 124 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 65.2 % of 4108 words; per line down -0.16; shuffled +0.01 +- 0.19, z -0.9, 110 of 300 as far
+   words with e, among all words: 42.5 % of 8398 words; per line down -0.28; shuffled +0.01 +- 0.16, z -1.9, 16 of 300 as far
+   words with ee, among all words: 12.3 % of 8398 words; per line down -0.42; shuffled -0.00 +- 0.11, z -3.8, 0 of 300 as far
+   qo, among words starting o or qo: 47.7 % of 3555 words; per line down -0.30; shuffled +0.01 +- 0.23, z -1.3, 51 of 300 as far
+
+it B hand 2, 101 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 68.9 % of 2736 words; per line down -0.03; shuffled -0.02 +- 0.23, z -0.1, 286 of 300 as far
+   words with e, among all words: 45.5 % of 5383 words; per line down -0.34; shuffled +0.00 +- 0.18, z -1.9, 16 of 300 as far
+   words with ee, among all words: 13.4 % of 5383 words; per line down -0.38; shuffled +0.01 +- 0.14, z -2.7, 3 of 300 as far
+   qo, among words starting o or qo: 49.4 % of 2412 words; per line down +0.09; shuffled -0.05 +- 0.29, z +0.5, 183 of 300 as far
+
+it B hand 3, 55 bodies, whole body
+   ending in e..y or e..dy, among words ending in y: 71.7 % of 1426 words; per line down -0.43; shuffled -0.02 +- 0.25, z -1.7, 23 of 300 as far
+   words with e, among all words: 47.4 % of 3468 words; per line down -0.67; shuffled +0.02 +- 0.27, z -2.5, 1 of 300 as far
+   words with ee, among all words: 20.8 % of 3468 words; per line down -0.13; shuffled -0.01 +- 0.17, z -0.7, 145 of 300 as far
+   qo, among words starting o or qo: 40.8 % of 1396 words; per line down +0.88; shuffled +0.02 +- 0.38, z +2.2, 6 of 300 as far
+
+it B hand 3, 24 bodies, last line of the paragraph and edge words of lines left out
+   ending in e..y or e..dy, among words ending in y: 77.3 % of 765 words; per line down -0.49; shuffled +0.02 +- 0.23, z -2.2, 12 of 300 as far
+   words with e, among all words: 52.5 % of 1713 words; per line down -0.71; shuffled -0.02 +- 0.31, z -2.3, 9 of 300 as far
+   words with ee, among all words: 23.3 % of 1713 words; per line down -0.05; shuffled -0.01 +- 0.21, z -0.2, 264 of 300 as far
+   qo, among words starting o or qo: 39.8 % of 721 words; per line down +0.74; shuffled +0.05 +- 0.41, z +1.7, 33 of 300 as far
+
+######## pairs: The same word in one body with and without the piece: which of the two stands higher.
+remotefox A: 152 bodies; pairs 3 or more lines apart
+   stem + e..(d)y above, stem + y below: 11 against 37 the other way; difference -26, shuffled -0.2 +- 8.3, z -3.1, 0 of 300 as far
+   oX above, qoX below: 44 against 40 the other way; difference +4, shuffled +0.3 +- 12.2, z +0.3, 228 of 300 as far
+remotefox B: 194 bodies; pairs 3 or more lines apart
+   stem + e..(d)y above, stem + y below: 355 against 248 the other way; difference +107, shuffled +2.1 +- 62.1, z +1.7, 25 of 300 as far
+   oX above, qoX below: 530 against 561 the other way; difference -31, shuffled +2.8 +- 69.9, z -0.5, 194 of 300 as far
+it A: 150 bodies; pairs 3 or more lines apart
+   stem + e..(d)y above, stem + y below: 12 against 36 the other way; difference -24, shuffled -0.1 +- 9.0, z -2.7, 1 of 300 as far
+   oX above, qoX below: 43 against 44 the other way; difference -1, shuffled -0.7 +- 12.0, z -0.0, 300 of 300 as far
+it B: 194 bodies; pairs 3 or more lines apart
+   stem + e..(d)y above, stem + y below: 336 against 253 the other way; difference +83, shuffled +4.6 +- 68.4, z +1.1, 85 of 300 as far
+   oX above, qoX below: 560 against 498 the other way; difference +62, shuffled +7.5 +- 75.3, z +0.7, 148 of 300 as far
+
+######## plants: Power of the test: a planted slope of the size found, half of it and none, on the real bodies.
+remotefox A, outcome ending, 2269 words; 100 planted texts, 100 shuffles each
+   planted +0.00 per line: measured -0.02 +- 0.30; found (under 5 % of shuffles as far) in 3 of 100
+   planted +0.67 per line: measured +0.60 +- 0.34; found (under 5 % of shuffles as far) in 49 of 100
+   planted +1.34 per line: measured +1.31 +- 0.36; found (under 5 % of shuffles as far) in 98 of 100
+remotefox B, outcome any_e, 12848 words; 100 planted texts, 100 shuffles each
+   planted +0.00 per line: measured -0.01 +- 0.10; found (under 5 % of shuffles as far) in 2 of 100
+   planted -0.21 per line: measured -0.21 +- 0.12; found (under 5 % of shuffles as far) in 43 of 100
+   planted -0.43 per line: measured -0.43 +- 0.11; found (under 5 % of shuffles as far) in 96 of 100
