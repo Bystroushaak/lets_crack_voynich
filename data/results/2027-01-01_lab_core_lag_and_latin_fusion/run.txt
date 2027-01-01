@@ -1,0 +1,307 @@
+=== ASTROLAB LAB: PART 1 (CORE LAG/SEC/HAND ANATOMY) & PART 2 (LATIN P+M+E FUSION) ===
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words (Egerton 747 + Trotula + De Balneis)
+
+================================================================================================
+=== PART 1: DISTANCE (LAG), SECTION, HAND & ROOT ANATOMY OF `core-demasking-raises-paraburst` ===
+
+--- PART 1.1: LINE-LAG & 4-WAY SLOT ANATOMY (CURRIER_B_ZL, 60x matched within-folio shuffles) ---
+
+  [CURRIER_B_ZL ALL]
+    ALL       | V0=1.154x(1732/1500.8,z= +6.3) | V4=1.278x( 616/482.1,z= +5.2,d=+0.124x,p= 1/60) | V5=1.314x(347/264.1,z= +5.6,d=+0.160x,p= 0/60)
+      V4 4-way: EXACT=1.23x(151/122.7) | DIFF_P=1.40x( 85/60.8) | DIFF_E=1.29x(208/161.6) | DIFF_PE=1.26x(172/137.0)
+    L0_ADJ12  | V0=2.166x( 131/ 60.5,z=+10.2) | V4=2.637x(  56/ 21.2,z= +7.1,d=+0.471x,p= 1/60) | V5=2.872x( 38/ 13.2,z= +6.7,d=+0.705x,p= 1/60)
+      V4 4-way: EXACT=2.75x( 13/ 4.7) | DIFF_P=2.89x(  9/ 3.1) | DIFF_E=2.52x( 18/ 7.1) | DIFF_PE=2.56x( 16/ 6.2)
+    L0_FAR3P  | V0=1.202x( 126/104.8,z= +2.1) | V4=1.481x(  55/ 37.1,z= +2.8,d=+0.279x,p= 4/60) | V5=1.579x( 36/ 22.8,z= +2.5,d=+0.377x,p= 4/60)
+      V4 4-way: EXACT=1.72x( 14/ 8.1) | DIFF_P=1.94x( 10/ 5.2) | DIFF_E=1.19x( 15/12.6) | DIFF_PE=1.42x( 16/11.3)
+    LAG1      | V0=1.306x( 395/302.4,z= +5.8) | V4=1.151x( 121/105.1,z= +1.6,d=-0.155x,p=58/60) | V5=1.107x( 71/ 64.1,z= +1.0,d=-0.199x,p=58/60)
+      V4 4-way: EXACT=1.05x( 26/24.7) | DIFF_P=1.36x( 20/14.7) | DIFF_E=1.40x( 48/34.2) | DIFF_PE=0.86x( 27/31.4)
+    LAG_GE2   | V0=1.045x(1080/1033.2,z= +1.5) | V4=1.205x( 384/318.6,z= +3.1,d=+0.160x,p= 3/60) | V5=1.232x(202/163.9,z= +3.3,d=+0.187x,p= 1/60)
+      V4 4-way: EXACT=1.15x( 98/85.1) | DIFF_P=1.22x( 46/37.8) | DIFF_E=1.18x(127/107.7) | DIFF_PE=1.28x(113/88.1)
+    LAG_GE3   | V0=1.006x( 818/813.5,z= +0.1) | V4=1.228x( 302/245.8,z= +2.8,d=+0.223x,p= 1/60) | V5=1.243x(149/119.9,z= +2.7,d=+0.237x,p= 1/60)
+      V4 4-way: EXACT=1.07x( 73/68.2) | DIFF_P=1.26x( 36/28.5) | DIFF_E=1.22x(101/82.5) | DIFF_PE=1.38x( 92/66.7)
+
+  [CURRIER_B_ZL BODY_ONLY pl[1:]]
+    ALL       | V0=1.108x(1447/1305.8,z= +3.7) | V4=1.271x( 469/369.1,z= +5.3,d=+0.163x,p= 0/60) | V5=1.297x(261/201.2,z= +5.6,d=+0.189x,p= 0/60)
+      V4 4-way: EXACT=1.16x(125/107.5) | DIFF_P=1.27x( 60/47.4) | DIFF_E=1.29x(157/121.7) | DIFF_PE=1.37x(127/92.5)
+    L0_ADJ12  | V0=1.884x( 107/ 56.8,z= +6.7) | V4=2.267x(  36/ 15.9,z= +4.8,d=+0.382x,p= 6/60) | V5=2.315x( 23/  9.9,z= +4.3,d=+0.431x,p= 5/60)
+      V4 4-way: EXACT=2.37x(  9/ 3.8) | DIFF_P=2.26x(  5/ 2.2) | DIFF_E=2.33x( 14/ 6.0) | DIFF_PE=2.08x(  8/ 3.9)
+    L0_FAR3P  | V0=1.175x( 111/ 94.4,z= +1.7) | V4=1.167x(  33/ 28.3,z= +0.9,d=-0.009x,p=34/60) | V5=1.254x( 22/ 17.6,z= +1.2,d=+0.078x,p=24/60)
+      V4 4-way: EXACT=1.68x( 12/ 7.1) | DIFF_P=0.71x(  3/ 4.2) | DIFF_E=0.91x(  9/ 9.9) | DIFF_PE=1.28x(  9/ 7.0)
+    LAG1      | V0=1.190x( 306/257.2,z= +3.0) | V4=1.159x(  86/ 74.2,z= +1.6,d=-0.030x,p=37/60) | V5=1.148x( 52/ 45.3,z= +1.3,d=-0.041x,p=40/60)
+      V4 4-way: EXACT=1.02x( 21/20.5) | DIFF_P=1.37x( 14/10.2) | DIFF_E=1.34x( 34/25.4) | DIFF_PE=0.94x( 17/18.0)
+    LAG_GE2   | V0=1.028x( 923/897.4,z= +0.7) | V4=1.252x( 314/250.8,z= +3.6,d=+0.224x,p= 0/60) | V5=1.277x(164/128.4,z= +3.2,d=+0.248x,p= 0/60)
+      V4 4-way: EXACT=1.09x( 83/76.0) | DIFF_P=1.23x( 38/30.8) | DIFF_E=1.24x(100/80.3) | DIFF_PE=1.46x( 93/63.6)
+    LAG_GE3   | V0=1.004x( 719/716.4,z= +0.1) | V4=1.292x( 259/200.5,z= +3.6,d=+0.288x,p= 0/60) | V5=1.316x(129/ 98.0,z= +3.2,d=+0.313x,p= 0/60)
+      V4 4-way: EXACT=1.04x( 64/61.8) | DIFF_P=1.30x( 32/24.7) | DIFF_E=1.36x( 85/62.6) | DIFF_PE=1.52x( 78/51.4)
+
+--- PART 1.2: SECTION / HAND / ODD-EVEN STRATIFICATION (CURRIER_B_ZL, ALL vs STRICT LAG>=2, 60x) ---
+  SEC=HERBAL_B       (27f) | ALL: V0=1.11x V4=1.07x(d=-0.04,p=38/60) V5=1.09x(d=-0.02,p=32/60) || LAG>=2: V0=1.07x( 82/  77) V4=1.07x( 25/  23,z=+0.4,d=-0.00,p=30/60) V5=1.10x( 16/  14,d=+0.04,p=28/60)
+  SEC=BALNEO         (20f) | ALL: V0=1.14x V4=1.24x(d=+0.10,p= 4/60) V5=1.41x(d=+0.27,p= 0/60) || LAG>=2: V0=1.03x(573/ 556) V4=1.14x(150/ 132,z=+1.4,d=+0.10,p= 8/60) V5=1.27x( 98/  77,d=+0.24,p= 1/60)
+  SEC=PHARMA_COSMO   (12f) | ALL: V0=1.22x V4=1.11x(d=-0.11,p=46/60) V5=1.11x(d=-0.11,p=40/60) || LAG>=2: V0=1.09x( 83/  76) V4=1.08x( 24/  22,z=+0.4,d=-0.01,p=29/60) V5=1.22x( 18/  15,d=+0.12,p=17/60)
+  SEC=STARS          (23f) | ALL: V0=1.17x V4=1.38x(d=+0.22,p= 0/60) V5=1.28x(d=+0.11,p= 3/60) || LAG>=2: V0=1.04x(341/ 329) V4=1.32x(185/ 140,z=+3.1,d=+0.29,p= 0/60) V5=1.19x( 70/  59,d=+0.16,p= 5/60)
+  HAND=H2            (46f) | ALL: V0=1.12x V4=1.20x(d=+0.08,p= 5/60) V5=1.36x(d=+0.24,p= 0/60) || LAG>=2: V0=1.01x(711/ 701) V4=1.09x(188/ 172,z=+1.5,d=+0.08,p= 8/60) V5=1.22x(122/ 100,d=+0.21,p= 1/60)
+  HAND=H3            (28f) | ALL: V0=1.18x V4=1.37x(d=+0.19,p= 1/60) V5=1.29x(d=+0.11,p= 8/60) || LAG>=2: V0=1.06x(345/ 326) V4=1.33x(187/ 141,z=+2.9,d=+0.27,p= 3/60) V5=1.27x( 73/  58,d=+0.21,p= 3/60)
+  HAND=H5            ( 7f) | ALL: V0=1.24x V4=0.93x(d=-0.31,p=54/60) V5=0.87x(d=-0.38,p=54/60) || LAG>=2: V0=1.11x( 20/  18) V4=1.04x(  7/   7,z=+0.1,d=-0.07,p=36/60) V5=1.02x(  6/   6,d=-0.09,p=35/60)
+  HAND=H4            ( 1f) | ALL: V0=4.29x V4=0.00x(d=-4.29,p=60/60) V5=0.00x(d=-4.29,p=60/60) || LAG>=2: V0=15.00x(  1/   0) V4=0.00x(  0/   0,z=-0.3,d=-15.00,p=60/60) V5=0.00x(  0/   0,d=-15.00,p=60/60)
+  HAND=H-            ( 1f) | ALL: V0=1.27x V4=1.92x(d=+0.65,p= 7/60) V5=1.45x(d=+0.19,p=20/60) || LAG>=2: V0=0.57x(  3/   5) V4=1.90x(  2/   1,z=+1.1,d=+1.34,p= 8/60) V5=1.76x(  1/   1,d=+1.20,p= 9/60)
+  SPLIT=ODD          (42f) | ALL: V0=1.10x V4=1.27x(d=+0.17,p= 0/60) V5=1.27x(d=+0.17,p= 0/60) || LAG>=2: V0=0.99x(605/ 614) V4=1.19x(252/ 211,z=+2.3,d=+0.21,p= 0/60) V5=1.22x(130/ 106,d=+0.24,p= 0/60)
+  SPLIT=EVEN         (41f) | ALL: V0=1.22x V4=1.30x(d=+0.09,p= 9/60) V5=1.32x(d=+0.11,p= 6/60) || LAG>=2: V0=1.12x(475/ 426) V4=1.23x(132/ 108,z=+2.2,d=+0.11,p= 9/60) V5=1.19x( 72/  60,d=+0.08,p=15/60)
+
+--- PART 1.3: RARE-CORE & ROOT-DERIVATIVE ANATOMY AT LAG>=2 + XFolComp (CURRIER_B_ZL) ---
+
+  [LAG>=2 CORE ANATOMY: CURRIER_B_ZL ALL] total_pairs=384 (diff_surface=286, 74.5%), distinct_cores=75, top10_share=49.2%, collapsed_subroots=34
+    Top-12 lag>=2 cores (core: pairs [diff%] | n_fols | sample surface forms):
+      ted     :  31 pairs (  97% diff) |  5 fols | otedar(13), qoted(8), oteedaiin(7), oteed(7)
+      keo     :  25 pairs (  92% diff) |  3 fols | qokeeo(13), okeeo(13), keo(7), ykeeeos(6)
+      ol      :  23 pairs (  65% diff) |  8 fols | oly(24), ols(5), lolor(4), dolor(3)
+      hkch    :  21 pairs (  24% diff) |  9 fols | shckhy(34), shckhey(6), shckhedy(2)
+      kech    :  20 pairs ( 100% diff) |  5 fols | qokechy(10), qokeechy(8), okechedy(6), qokechedy(2)
+      chtch   :  15 pairs (  40% diff) |  7 fols | chcthy(21), chcthar(2), chcthey(2), chctham(2)
+      hek     :  14 pairs (  79% diff) |  9 fols | sheky(7), shek(6), shekain(4), sheeky(3)
+      hed     :  14 pairs (  71% diff) |  5 fols | shedain(10), shed(9), shedal(4), shedam(3)
+      ksh     :  14 pairs (  93% diff) |  7 fols | qokshedy(6), okshedy(4), okshey(4), qokshey(4)
+      lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+      p       :   9 pairs ( 100% diff) |  4 fols | pol(4), par(4), qopaiin(3), qopar(3)
+      checth  :   9 pairs (  56% diff) |  3 fols | checthy(12), checthey(4), checthdy(2)
+    Top-8 collapsed sub-roots (k/t->G, ch/sh->C, no e/o/a): GC:46(5c), Gd:41(3c), G:30(3c), hGC:29(2c), l:25(2c), hG:19(2c), lC:19(5c), hd:16(3c)
+
+  [LAG>=2 CORE ANATOMY: CURRIER_B_ZL BODY_ONLY pl[1:]] total_pairs=314 (diff_surface=231, 73.6%), distinct_cores=66, top10_share=51.6%, collapsed_subroots=31
+    Top-12 lag>=2 cores (core: pairs [diff%] | n_fols | sample surface forms):
+      ted     :  28 pairs (  96% diff) |  3 fols | otedar(12), oteedaiin(7), oteed(7), qoted(7)
+      keo     :  24 pairs (  92% diff) |  2 fols | okeeo(13), qokeeo(12), keo(7), ykeeeos(6)
+      kech    :  18 pairs ( 100% diff) |  3 fols | qokechy(9), qokeechy(8), okechedy(6), qokechedy(2)
+      hkch    :  18 pairs (  28% diff) |  7 fols | shckhy(28), shckhey(6), shckhedy(2)
+      ol      :  15 pairs (  60% diff) |  7 fols | oly(18), lolor(3), dolor(2), soly(2)
+      chtch   :  14 pairs (  36% diff) |  6 fols | chcthy(20), chcthar(2), chcthey(2), chctham(2)
+      lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+      hed     :  11 pairs (  64% diff) |  5 fols | shedain(8), shed(6), shedal(4), shedam(2)
+      hek     :  11 pairs (  91% diff) |  7 fols | sheky(5), shekain(4), sheeky(3), sheek(3)
+      ksh     :  11 pairs (  91% diff) |  5 fols | qokshedy(5), qokshey(4), qokshdy(3), okshedy(3)
+      checth  :   9 pairs (  56% diff) |  3 fols | checthy(12), checthey(4), checthdy(2)
+      keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodar(4), qokeod(4), keeodal(3)
+    Top-8 collapsed sub-roots (k/t->G, ch/sh->C, no e/o/a): Gd:38(3c), GC:37(5c), G:29(3c), hGC:26(2c), lC:19(5c), l:17(2c), hG:16(2c), C:14(4c)
+  [XFolComp 20x 2-opt: CURRIER_B_ZL]
+    V0_EXACT          | types=1171 | obs= 137477 vs null=135183.1 | XFol_z= +1.28
+    V2_STRIP_P        | types= 850 | obs= 104903 vs null= 99573.9 | XFol_z= +4.40
+    V4_CORE_ONLY      | types= 387 | obs=  13452 vs null= 12511.1 | XFol_z= +2.73
+    V5_STRIP_PE_RARE  | types= 372 | obs=   5605 vs null=  4930.9 | XFol_z= +3.35
+
+--- PART 1.1: LINE-LAG & 4-WAY SLOT ANATOMY (CURRIER_B_IT, 60x matched within-folio shuffles) ---
+
+  [CURRIER_B_IT ALL]
+    ALL       | V0=1.155x(1584/1371.0,z= +6.2) | V4=1.276x( 600/470.1,z= +4.9,d=+0.121x,p= 4/60) | V5=1.304x(340/260.6,z= +4.9,d=+0.149x,p= 0/60)
+      V4 4-way: EXACT=1.20x(139/116.0) | DIFF_P=1.36x( 80/58.7) | DIFF_E=1.30x(208/160.6) | DIFF_PE=1.28x(173/134.8)
+    L0_ADJ12  | V0=2.120x( 123/ 58.0,z= +9.2) | V4=2.637x(  57/ 21.6,z= +7.2,d=+0.517x,p= 1/60) | V5=2.843x( 38/ 13.4,z= +6.3,d=+0.723x,p= 0/60)
+      V4 4-way: EXACT=2.07x( 11/ 5.3) | DIFF_P=3.91x( 12/ 3.1) | DIFF_E=2.66x( 19/ 7.2) | DIFF_PE=2.47x( 15/ 6.1)
+    L0_FAR3P  | V0=1.220x( 115/ 94.3,z= +2.6) | V4=1.367x(  49/ 35.9,z= +2.4,d=+0.147x,p=10/60) | V5=1.303x( 30/ 23.0,z= +1.6,d=+0.083x,p=21/60)
+      V4 4-way: EXACT=1.62x( 13/ 8.0) | DIFF_P=1.32x(  7/ 5.3) | DIFF_E=0.99x( 12/12.1) | DIFF_PE=1.63x( 17/10.4)
+    LAG1      | V0=1.309x( 358/273.4,z= +4.5) | V4=1.226x( 126/102.8,z= +2.5,d=-0.083x,p=46/60) | V5=1.211x( 76/ 62.8,z= +1.8,d=-0.099x,p=44/60)
+      V4 4-way: EXACT=0.98x( 23/23.4) | DIFF_P=1.49x( 21/14.1) | DIFF_E=1.31x( 46/35.0) | DIFF_PE=1.19x( 36/30.3)
+    LAG_GE2   | V0=1.045x( 988/945.3,z= +1.4) | V4=1.188x( 368/309.8,z= +2.3,d=+0.143x,p= 4/60) | V5=1.214x(196/161.5,z= +2.4,d=+0.169x,p= 2/60)
+      V4 4-way: EXACT=1.16x( 92/79.3) | DIFF_P=1.10x( 40/36.3) | DIFF_E=1.23x(131/106.3) | DIFF_PE=1.19x(105/88.0)
+    LAG_GE3   | V0=0.993x( 737/742.2,z= -0.2) | V4=1.219x( 291/238.6,z= +2.3,d=+0.226x,p= 2/60) | V5=1.229x(147/119.6,z= +2.1,d=+0.236x,p= 1/60)
+      V4 4-way: EXACT=1.14x( 70/61.5) | DIFF_P=1.12x( 31/27.8) | DIFF_E=1.27x(104/81.9) | DIFF_PE=1.27x( 86/67.5)
+
+  [CURRIER_B_IT BODY_ONLY pl[1:]]
+    ALL       | V0=1.101x(1298/1178.9,z= +3.5) | V4=1.317x( 453/343.9,z= +4.9,d=+0.216x,p= 0/60) | V5=1.343x(243/180.9,z= +5.1,d=+0.242x,p= 0/60)
+      V4 4-way: EXACT=1.17x(112/95.6) | DIFF_P=1.41x( 57/40.5) | DIFF_E=1.32x(151/114.3) | DIFF_PE=1.42x(133/93.4)
+    L0_ADJ12  | V0=1.801x(  94/ 52.2,z= +6.4) | V4=2.458x(  41/ 16.7,z= +5.9,d=+0.657x,p= 0/60) | V5=2.437x( 24/  9.8,z= +4.7,d=+0.636x,p= 2/60)
+      V4 4-way: EXACT=1.82x(  8/ 4.4) | DIFF_P=4.06x(  9/ 2.2) | DIFF_E=2.96x( 16/ 5.4) | DIFF_PE=1.71x(  8/ 4.7)
+    L0_FAR3P  | V0=1.147x(  98/ 85.4,z= +1.7) | V4=1.100x(  30/ 27.3,z= +0.4,d=-0.048x,p=33/60) | V5=1.142x( 18/ 15.8,z= +0.5,d=-0.006x,p=28/60)
+      V4 4-way: EXACT=1.73x( 12/ 6.9) | DIFF_P=0.27x(  1/ 3.8) | DIFF_E=0.75x(  7/ 9.3) | DIFF_PE=1.37x( 10/ 7.3)
+    LAG1      | V0=1.203x( 278/231.1,z= +2.8) | V4=1.233x(  88/ 71.3,z= +2.2,d=+0.030x,p=24/60) | V5=1.265x( 52/ 41.1,z= +1.9,d=+0.062x,p=20/60)
+      V4 4-way: EXACT=0.91x( 18/19.8) | DIFF_P=1.66x( 14/ 8.4) | DIFF_E=1.27x( 31/24.4) | DIFF_PE=1.34x( 25/18.7)
+    LAG_GE2   | V0=1.022x( 828/810.2,z= +0.6) | V4=1.286x( 294/228.5,z= +3.2,d=+0.264x,p= 0/60) | V5=1.305x(149/114.2,z= +3.5,d=+0.283x,p= 0/60)
+      V4 4-way: EXACT=1.15x( 74/64.5) | DIFF_P=1.26x( 33/26.1) | DIFF_E=1.29x( 97/75.2) | DIFF_PE=1.44x( 90/62.7)
+    LAG_GE3   | V0=0.975x( 632/648.2,z= -0.6) | V4=1.368x( 247/180.6,z= +3.3,d=+0.393x,p= 0/60) | V5=1.386x(120/ 86.6,z= +3.4,d=+0.411x,p= 0/60)
+      V4 4-way: EXACT=1.14x( 58/50.8) | DIFF_P=1.36x( 27/19.8) | DIFF_E=1.46x( 86/58.9) | DIFF_PE=1.49x( 76/51.0)
+
+--- PART 1.2: SECTION / HAND / ODD-EVEN STRATIFICATION (CURRIER_B_IT, ALL vs STRICT LAG>=2, 60x) ---
+  SEC=HERBAL_B       (27f) | ALL: V0=1.17x V4=1.03x(d=-0.14,p=53/60) V5=1.16x(d=-0.01,p=30/60) || LAG>=2: V0=1.18x( 79/  67) V4=0.96x( 24/  25,z=-0.3,d=-0.23,p=53/60) V5=1.01x( 13/  13,d=-0.17,p=38/60)
+  SEC=BALNEO         (20f) | ALL: V0=1.12x V4=1.26x(d=+0.14,p= 2/60) V5=1.41x(d=+0.29,p= 0/60) || LAG>=2: V0=1.01x(517/ 510) V4=1.20x(144/ 120,z=+2.4,d=+0.18,p= 1/60) V5=1.30x( 90/  69,d=+0.29,p= 1/60)
+  SEC=PHARMA_COSMO   (12f) | ALL: V0=1.18x V4=0.97x(d=-0.21,p=55/60) V5=0.99x(d=-0.19,p=49/60) || LAG>=2: V0=1.09x( 76/  70) V4=0.98x( 19/  19,z=-0.1,d=-0.11,p=41/60) V5=0.81x( 12/  15,d=-0.28,p=53/60)
+  SEC=STARS          (23f) | ALL: V0=1.19x V4=1.44x(d=+0.25,p= 0/60) V5=1.37x(d=+0.18,p= 3/60) || LAG>=2: V0=1.06x(316/ 299) V4=1.31x(181/ 138,z=+3.0,d=+0.25,p= 1/60) V5=1.29x( 81/  63,d=+0.23,p= 4/60)
+  HAND=H2            (46f) | ALL: V0=1.13x V4=1.21x(d=+0.08,p= 4/60) V5=1.33x(d=+0.20,p= 0/60) || LAG>=2: V0=1.02x(634/ 622) V4=1.14x(169/ 149,z=+2.0,d=+0.12,p= 3/60) V5=1.18x(103/  88,d=+0.16,p= 3/60)
+  HAND=H3            (28f) | ALL: V0=1.18x V4=1.36x(d=+0.17,p= 2/60) V5=1.32x(d=+0.14,p= 4/60) || LAG>=2: V0=1.08x(322/ 298) V4=1.26x(186/ 147,z=+2.4,d=+0.18,p= 6/60) V5=1.26x( 84/  67,d=+0.18,p= 7/60)
+  HAND=H5            ( 7f) | ALL: V0=1.28x V4=1.12x(d=-0.15,p=47/60) V5=1.08x(d=-0.20,p=52/60) || LAG>=2: V0=1.48x( 29/  20) V4=1.23x( 11/   9,z=+0.7,d=-0.25,p=45/60) V5=1.30x(  8/   6,d=-0.18,p=40/60)
+  HAND=H-            ( 1f) | ALL: V0=1.46x V4=1.72x(d=+0.26,p=20/60) V5=0.92x(d=-0.54,p=47/60) || LAG>=2: V0=0.83x(  3/   4) V4=1.48x(  2/   1,z=+0.5,d=+0.65,p=15/60) V5=1.13x(  1/   1,d=+0.30,p=27/60)
+  SPLIT=ODD          (41f) | ALL: V0=1.10x V4=1.27x(d=+0.17,p= 0/60) V5=1.26x(d=+0.16,p= 1/60) || LAG>=2: V0=1.00x(529/ 531) V4=1.18x(241/ 205,z=+1.8,d=+0.18,p= 4/60) V5=1.19x(121/ 102,d=+0.19,p= 3/60)
+  SPLIT=EVEN         (41f) | ALL: V0=1.22x V4=1.34x(d=+0.12,p= 5/60) V5=1.40x(d=+0.18,p= 3/60) || LAG>=2: V0=1.11x(459/ 412) V4=1.29x(127/  99,z=+2.7,d=+0.18,p= 4/60) V5=1.28x( 75/  59,d=+0.17,p= 9/60)
+
+--- PART 1.3: RARE-CORE & ROOT-DERIVATIVE ANATOMY AT LAG>=2 + XFolComp (CURRIER_B_IT) ---
+
+  [LAG>=2 CORE ANATOMY: CURRIER_B_IT ALL] total_pairs=368 (diff_surface=276, 75.0%), distinct_cores=80, top10_share=48.4%, collapsed_subroots=41
+    Top-12 lag>=2 cores (core: pairs [diff%] | n_fols | sample surface forms):
+      ted     :  39 pairs (  97% diff) |  5 fols | otedar(16), oteedain(8), oteed(8), qotedl(8)
+      ol      :  22 pairs (  73% diff) |  8 fols | oly(21), ols(5), loly(4), lolor(4)
+      kech    :  19 pairs ( 100% diff) |  4 fols | qokechy(9), qokeechy(8), okechedy(6), qokechedy(2)
+      hkch    :  17 pairs (  18% diff) |  9 fols | shckhy(30), shckhey(2), shckhedy(2)
+      keo     :  17 pairs (  94% diff) |  2 fols | okeeo(10), ykeeeos(5), qokeeos(5), qokeeo(5)
+      hed     :  14 pairs (  79% diff) |  5 fols | shed(8), shedain(7), shedaiin(4), shedal(4)
+      ksh     :  14 pairs (  93% diff) |  8 fols | qokshedy(6), qokshey(6), okshey(4), qokshdy(2)
+      hek     :  12 pairs (  67% diff) |  9 fols | sheky(9), shek(6), shekain(3), shekal(2)
+      lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+      chtch   :  12 pairs (  42% diff) |  7 fols | chcthy(16), chcthar(2), chcthey(2), chctham(2)
+      checth  :   9 pairs (  56% diff) |  3 fols | checthy(12), checthey(4), checthdy(2)
+      keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodor(4), qokeod(4), keeodal(3)
+    Top-8 collapsed sub-roots (k/t->G, ch/sh->C, no e/o/a): Gd:48(2c), GC:43(5c), hGC:26(3c), G:24(4c), l:23(2c), hG:18(3c), lC:17(4c), hd:16(3c)
+
+  [LAG>=2 CORE ANATOMY: CURRIER_B_IT BODY_ONLY pl[1:]] total_pairs=294 (diff_surface=220, 74.8%), distinct_cores=68, top10_share=50.7%, collapsed_subroots=35
+    Top-12 lag>=2 cores (core: pairs [diff%] | n_fols | sample surface forms):
+      ted     :  34 pairs (  97% diff) |  3 fols | otedar(13), oteedain(8), oteed(8), qotedl(8)
+      kech    :  18 pairs ( 100% diff) |  3 fols | qokechy(9), qokeechy(8), okechedy(6), qokechedy(2)
+      keo     :  17 pairs (  94% diff) |  2 fols | okeeo(10), ykeeeos(5), qokeeos(5), qokeeo(5)
+      hkch    :  14 pairs (  21% diff) |  7 fols | shckhy(24), shckhey(2), shckhedy(2)
+      ol      :  14 pairs (  71% diff) |  7 fols | oly(15), loly(3), lolor(3), dolor(2)
+      lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+      chtch   :  11 pairs (  36% diff) |  6 fols | chcthy(15), chcthar(2), chcthey(2), chctham(2)
+      ksh     :  11 pairs (  91% diff) |  6 fols | qokshey(6), qokshedy(5), qokshdy(2), kshey(2)
+      hed     :   9 pairs (  67% diff) |  5 fols | shed(4), shedain(4), shedal(4), shedam(2)
+      checth  :   9 pairs (  56% diff) |  3 fols | checthy(12), checthey(4), checthdy(2)
+      keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodor(4), qokeod(4), keeodal(3)
+      she     :   8 pairs ( 100% diff) |  6 fols | lsheey(3), dsheol(2), dsheey(2), olsheol(2)
+    Top-8 collapsed sub-roots (k/t->G, ch/sh->C, no e/o/a): Gd:43(2c), GC:35(5c), G:23(4c), hGC:21(2c), lC:17(4c), l:15(2c), CcGh:14(3c), hG:14(3c)
+  [XFolComp 20x 2-opt: CURRIER_B_IT]
+    V0_EXACT          | types=1198 | obs= 115164 vs null=113333.6 | XFol_z= +1.05
+    V2_STRIP_P        | types= 862 | obs=  88495 vs null= 85707.8 | XFol_z= +1.97
+    V4_CORE_ONLY      | types= 376 | obs=  14104 vs null= 13582.9 | XFol_z= +1.41
+    V5_STRIP_PE_RARE  | types= 361 | obs=   5510 vs null=  5146.3 | XFol_z= +2.58
+
+================================================================================================
+=== PART 2: 15th-c LATIN P(func)+M(stem)+E(infl) FUSION & MEDIEVAL CONTRACTION WHEEL ===
+
+=== PART 2.1: ROUND-TRIP VERIFICATION (200 AUTHENTIC 15th-c LATIN MESSAGES EACH) ===
+  FUSE_PREP_STEM_END  : 200/200 EXACT RT | sample=['karshefor', 'todcheedy', 'karshepedy', 'karshokaiin', 'ofadtor']
+  FUSE_SEAM_GATED     : 200/200 EXACT RT | sample=['karshefor', 'todcheedy', 'qokarshepedy', 'qokarshokaiin', 'dfadtor']
+  FUSE_ABBREV_REV     : 200/200 EXACT RT | sample=['cthdafiin', 'podsheedy', 'cthlatchiin', 'kalchechaiin', 'otdopain']
+  FUSE_ABBREV_REV     : 7721 stems -> 3241 cores (mean 2.38 stems/core, strictly disambiguated in E)
+  LOSSY_ABBREV_BOUND  : [LOSSY_UPPER_BOUND, non-RT] init+2cons: 6823 stems -> 1547 cores (mean 4.41 stems/core) + reversible P(func15) & E(infl9)
+  LOSSY_ABBREV_TIGHT  : [LOSSY_UPPER_BOUND, non-RT] tight2:     6823 stems -> 322 cores (mean 21.19 stems/core) + reversible P(func15) & E(infl9)
+
+=== PART 2.2: 9-WALL ENVELOPE + E->P SEAM ASYMMETRY (REAL B vs 4+1 FUSION/CONTRACTION MODELS) ===
+  REAL_CURRIER_B_ZL    | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3371 | R3=+6.60pp | XFol= +4.7 | PB_ex=1.16x( +6.1) PB_bd=1.20x( +8.2) | IB=1.11x( +4.7) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT    | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3381 | R3=+6.59pp | XFol= +2.7 | PB_ex=1.16x( +6.1) PB_bd=1.20x( +7.1) | IB=1.08x( +3.4) | EP= 234/ 16(14.5x)
+  FUSE_PREP_STEM_END   | h2=2.29b | TTR=0.693 Hap=63.5% H=11.62 inMI=3299 | R3=+18.17pp | XFol=+15.4 | PB_ex=1.67x(+22.3) PB_bd=1.70x(+24.0) | IB=1.37x( +9.7) | EP=   9/  7(1.3x)
+    -> FUSE_PREP_STEM_END: Latin-words / Voynich-tokens = 1.271x
+  FUSE_SEAM_GATED      | h2=2.24b | TTR=0.763 Hap=66.2% H=12.13 inMI=3299 | R3=+15.79pp | XFol=+16.6 | PB_ex=1.60x(+17.4) PB_bd=1.69x(+37.4) | IB=1.34x(+11.5) | EP= 612/  5(113.4x)
+    -> FUSE_SEAM_GATED: Latin-words / Voynich-tokens = 1.271x
+  FUSE_ABBREV_REV      | h2=2.19b | TTR=0.644 Hap=61.2% H=11.26 inMI=3253 | R3=+19.87pp | XFol=+13.2 | PB_ex=1.61x(+26.7) PB_bd=1.64x(+28.3) | IB=1.26x( +8.6) | EP=   6/ 10(0.6x)
+    -> FUSE_ABBREV_REV: Latin-words / Voynich-tokens = 1.204x
+  LOSSY_ABBREV_BOUND   | h2=2.16b | TTR=0.653 Hap=53.1% H=11.17 inMI=3291 | R3=+18.76pp | XFol= +9.5 | PB_ex=1.63x(+20.5) PB_bd=1.64x(+30.0) | IB=1.30x(+16.4) | EP=  10/  6(1.6x)
+    -> LOSSY_ABBREV_BOUND: Latin-words / Voynich-tokens = 1.271x
+  LOSSY_ABBREV_TIGHT   | h2=1.91b | TTR=0.558 Hap=43.9% H=10.30 inMI=3228 | R3=+19.42pp | XFol= +6.0 | PB_ex=1.46x(+15.5) PB_bd=1.47x(+20.1) | IB=1.12x(+11.4) | EP=  10/  7(1.4x)
+    -> LOSSY_ABBREV_TIGHT: Latin-words / Voynich-tokens = 1.271x
+
+=== PART 2.3: V0..V5 DE-MASKING + LAG=0/1/>=2/>=3 & 4-WAY PROFILE OF FUSION ENCODERS ===
+
+  [V0..V5 DE-MASKING: FUSE_PREP_STEM_END]
+    V0_EXACT          | types=2855 | PB=1.630x (z=+21.05, obs= 1512/mu= 927.7) | dPB=+0.000x (p_hi=30/30) | XFol= +9.1
+    V1_COLLAPSE_OQOY  | types=2841 | PB=1.613x (z=+20.31, obs= 1586/mu= 983.0) | dPB=-0.016x (p_hi=29/30) |           
+    V2_STRIP_P        | types=2639 | PB=1.674x (z=+22.76, obs= 1924/mu=1149.6) | dPB=+0.044x (p_hi= 0/30) |           
+    V3_STRIP_E        | types=2569 | PB=1.575x (z=+18.49, obs= 1963/mu=1246.2) | dPB=-0.055x (p_hi=30/30) |           
+    V4_CORE_ONLY      | types=2100 | PB=1.602x (z=+21.92, obs= 2771/mu=1729.2) | dPB=-0.027x (p_hi=27/30) | XFol= +8.7
+    V5_STRIP_PE_RARE  | types=2089 | PB=1.628x (z=+21.58, obs= 2587/mu=1589.3) | dPB=-0.002x (p_hi=15/30) | XFol=+10.1
+
+  [FUSE_PREP_STEM_END LAG & 4-WAY PROFILE]
+    ALL       | V0=1.639x(1512/922.6,z=+24.5) | V4=1.608x(2771/1723.6,z=+24.1,d=-0.031x,p=28/30) | V5=1.635x(2587/1582.1,z=+23.7,d=-0.004x,p=15/30)
+      V4 4-way: EXACT=1.64x(1476/900.6) | DIFF_P=1.82x(395/217.6) | DIFF_E=1.40x(445/318.1) | DIFF_PE=1.58x(455/287.3)
+    L0_ADJ12  | V0=0.908x(  38/ 41.8,z= -0.8) | V4=2.494x( 196/ 78.6,z=+13.8,d=+1.585x,p= 0/30) | V5=2.638x(189/ 71.6,z=+14.8,d=+1.730x,p= 0/30)
+      V4 4-way: EXACT=0.88x( 36/41.1) | DIFF_P=8.11x( 83/10.2) | DIFF_E=1.19x( 17/14.3) | DIFF_PE=4.64x( 60/12.9)
+    L0_FAR3P  | V0=2.110x( 154/ 73.0,z= +9.6) | V4=2.170x( 295/136.0,z=+13.7,d=+0.060x,p=10/30) | V5=2.251x(281/124.8,z=+13.6,d=+0.141x,p= 2/30)
+      V4 4-way: EXACT=2.18x(157/72.0) | DIFF_P=2.91x( 50/17.2) | DIFF_E=1.80x( 45/25.0) | DIFF_PE=1.98x( 43/21.8)
+    LAG1      | V0=2.615x( 535/204.6,z=+25.6) | V4=2.394x( 933/389.8,z=+26.5,d=-0.222x,p=30/30) | V5=2.438x(873/358.1,z=+27.0,d=-0.177x,p=30/30)
+      V4 4-way: EXACT=2.62x(528/201.9) | DIFF_P=2.25x(115/51.1) | DIFF_E=1.99x(147/73.9) | DIFF_PE=2.27x(143/62.9)
+    LAG_GE2   | V0=1.301x( 785/603.2,z= +7.3) | V4=1.203x(1347/1119.3,z= +6.1,d=-0.098x,p=30/30) | V5=1.211x(1244/1027.5,z= +6.1,d=-0.091x,p=30/30)
+      V4 4-way: EXACT=1.29x(755/585.6) | DIFF_P=1.06x(147/139.0) | DIFF_E=1.15x(236/204.9) | DIFF_PE=1.10x(209/189.7)
+    LAG_GE3   | V0=1.086x( 500/460.2,z= +2.1) | V4=1.035x( 878/848.4,z= +0.9,d=-0.052x,p=27/30) | V5=1.030x(805/781.5,z= +0.8,d=-0.056x,p=27/30)
+      V4 4-way: EXACT=1.08x(478/443.8) | DIFF_P=1.02x(105/103.1) | DIFF_E=1.02x(158/154.9) | DIFF_PE=0.93x(137/146.6)
+
+  [V0..V5 DE-MASKING: FUSE_SEAM_GATED]
+    V0_EXACT          | types=3133 | PB=1.582x (z=+17.44, obs= 1061/mu= 670.7) | dPB=+0.000x (p_hi=30/30) | XFol= +9.8
+    V1_COLLAPSE_OQOY  | types=3026 | PB=1.586x (z=+20.38, obs= 1236/mu= 779.3) | dPB=+0.004x (p_hi=11/30) |           
+    V2_STRIP_P        | types=2639 | PB=1.674x (z=+22.76, obs= 1924/mu=1149.6) | dPB=+0.092x (p_hi= 0/30) |           
+    V3_STRIP_E        | types=2956 | PB=1.561x (z=+16.79, obs= 1351/mu= 865.2) | dPB=-0.020x (p_hi=25/30) |           
+    V4_CORE_ONLY      | types=2100 | PB=1.602x (z=+21.92, obs= 2771/mu=1729.2) | dPB=+0.021x (p_hi= 8/30) | XFol=+14.6
+    V5_STRIP_PE_RARE  | types=2089 | PB=1.628x (z=+21.58, obs= 2587/mu=1589.3) | dPB=+0.046x (p_hi= 2/30) | XFol=+13.4
+
+  [FUSE_SEAM_GATED LAG & 4-WAY PROFILE]
+    ALL       | V0=1.581x(1061/671.1,z=+20.4) | V4=1.608x(2771/1723.6,z=+24.1,d=+0.027x,p= 6/30) | V5=1.635x(2587/1582.1,z=+23.7,d=+0.054x,p= 2/30)
+      V4 4-way: EXACT=1.63x(954/584.2) | DIFF_P=1.72x(917/534.0) | DIFF_E=1.56x(238/152.9) | DIFF_PE=1.46x(662/452.5)
+    L0_ADJ12  | V0=1.016x(  30/ 29.5,z= +0.1) | V4=2.494x( 196/ 78.6,z=+13.8,d=+1.478x,p= 0/30) | V5=2.638x(189/ 71.6,z=+14.8,d=+1.623x,p= 0/30)
+      V4 4-way: EXACT=1.08x( 28/25.9) | DIFF_P=3.58x( 91/25.4) | DIFF_E=1.45x( 11/ 7.6) | DIFF_PE=3.36x( 66/19.7)
+    L0_FAR3P  | V0=1.752x(  94/ 53.7,z= +5.0) | V4=2.170x( 295/136.0,z=+13.7,d=+0.418x,p= 0/30) | V5=2.251x(281/124.8,z=+13.6,d=+0.499x,p= 0/30)
+      V4 4-way: EXACT=1.93x( 91/47.1) | DIFF_P=2.76x(116/42.1) | DIFF_E=1.85x( 25/13.5) | DIFF_PE=1.90x( 63/33.2)
+    LAG1      | V0=2.430x( 362/149.0,z=+17.9) | V4=2.394x( 933/389.8,z=+26.5,d=-0.037x,p=21/30) | V5=2.438x(873/358.1,z=+27.0,d=+0.008x,p=10/30)
+      V4 4-way: EXACT=2.55x(332/130.2) | DIFF_P=2.53x(311/122.8) | DIFF_E=2.47x( 90/36.5) | DIFF_PE=1.99x(200/100.3)
+    LAG_GE2   | V0=1.310x( 575/439.0,z= +6.5) | V4=1.203x(1347/1119.3,z= +6.1,d=-0.106x,p=30/30) | V5=1.211x(1244/1027.5,z= +6.1,d=-0.099x,p=29/30)
+      V4 4-way: EXACT=1.32x(503/381.0) | DIFF_P=1.16x(399/343.7) | DIFF_E=1.17x(112/95.3) | DIFF_PE=1.11x(333/299.3)
+    LAG_GE3   | V0=1.100x( 369/335.3,z= +2.0) | V4=1.035x( 878/848.4,z= +0.9,d=-0.066x,p=27/30) | V5=1.030x(805/781.5,z= +0.8,d=-0.070x,p=27/30)
+      V4 4-way: EXACT=1.09x(316/291.1) | DIFF_P=1.04x(267/255.8) | DIFF_E=0.94x( 66/70.1) | DIFF_PE=0.99x(229/231.5)
+
+  [V0..V5 DE-MASKING: FUSE_ABBREV_REV]
+    V0_EXACT          | types=2697 | PB=1.608x (z=+18.92, obs= 1558/mu= 968.8) | dPB=+0.000x (p_hi=30/30) | XFol=+11.9
+    V1_COLLAPSE_OQOY  | types=2671 | PB=1.593x (z=+18.05, obs= 1575/mu= 988.9) | dPB=-0.015x (p_hi=30/30) |           
+    V2_STRIP_P        | types=2438 | PB=1.651x (z=+21.97, obs= 2031/mu=1230.4) | dPB=+0.042x (p_hi= 0/30) |           
+    V3_STRIP_E        | types=2310 | PB=1.496x (z=+18.71, obs= 2177/mu=1455.0) | dPB=-0.112x (p_hi=30/30) |           
+    V4_CORE_ONLY      | types=1758 | PB=1.529x (z=+20.40, obs= 2986/mu=1953.5) | dPB=-0.080x (p_hi=30/30) | XFol= +6.3
+    V5_STRIP_PE_RARE  | types=1742 | PB=1.596x (z=+20.83, obs= 2601/mu=1630.0) | dPB=-0.013x (p_hi=19/30) | XFol=+10.2
+
+  [FUSE_ABBREV_REV LAG & 4-WAY PROFILE]
+    ALL       | V0=1.601x(1558/973.0,z=+19.6) | V4=1.529x(2986/1953.2,z=+26.4,d=-0.072x,p=30/30) | V5=1.592x(2601/1634.3,z=+23.2,d=-0.010x,p=20/30)
+      V4 4-way: EXACT=1.61x(1452/904.5) | DIFF_P=1.86x(407/218.9) | DIFF_E=1.31x(690/528.5) | DIFF_PE=1.45x(437/301.3)
+    L0_ADJ12  | V0=0.719x(  31/ 43.1,z= -2.3) | V4=2.058x( 184/ 89.4,z= +9.3,d=+1.339x,p= 0/30) | V5=2.325x(177/ 76.1,z=+11.7,d=+1.606x,p= 0/30)
+      V4 4-way: EXACT=0.72x( 30/41.6) | DIFF_P=6.34x( 67/10.6) | DIFF_E=1.33x( 32/24.0) | DIFF_PE=4.16x( 55/13.2)
+    L0_FAR3P  | V0=2.319x( 175/ 75.5,z=+13.5) | V4=2.130x( 332/155.9,z=+15.7,d=-0.189x,p=30/30) | V5=2.238x(296/132.3,z=+14.8,d=-0.081x,p=24/30)
+      V4 4-way: EXACT=2.31x(167/72.4) | DIFF_P=2.89x( 49/17.0) | DIFF_E=1.84x( 79/43.0) | DIFF_PE=1.57x( 37/23.5)
+    LAG1      | V0=2.477x( 534/215.6,z=+21.1) | V4=2.225x( 972/436.8,z=+26.7,d=-0.252x,p=30/30) | V5=2.290x(851/371.6,z=+24.9,d=-0.187x,p=30/30)
+      V4 4-way: EXACT=2.48x(514/207.1) | DIFF_P=2.51x(125/49.9) | DIFF_E=1.69x(198/117.5) | DIFF_PE=2.17x(135/62.3)
+    LAG_GE2   | V0=1.281x( 818/638.8,z= +8.0) | V4=1.178x(1498/1271.2,z= +6.8,d=-0.102x,p=30/30) | V5=1.211x(1277/1054.3,z= +6.8,d=-0.069x,p=30/30)
+      V4 4-way: EXACT=1.27x(741/583.4) | DIFF_P=1.17x(166/141.5) | DIFF_E=1.11x(381/344.0) | DIFF_PE=1.04x(210/202.3)
+    LAG_GE3   | V0=1.083x( 520/480.3,z= +2.1) | V4=1.017x( 977/960.4,z= +0.5,d=-0.065x,p=29/30) | V5=1.028x(813/790.8,z= +0.6,d=-0.054x,p=28/30)
+      V4 4-way: EXACT=1.09x(469/431.2) | DIFF_P=1.06x(113/107.0) | DIFF_E=0.94x(247/263.6) | DIFF_PE=0.93x(148/158.5)
+
+  [V0..V5 DE-MASKING: LOSSY_ABBREV_BOUND]
+    V0_EXACT          | types=2788 | PB=1.613x (z=+20.21, obs= 1716/mu=1063.6) | dPB=+0.000x (p_hi=30/30) | XFol=+11.6
+    V1_COLLAPSE_OQOY  | types=2623 | PB=1.600x (z=+21.64, obs= 1915/mu=1196.8) | dPB=-0.013x (p_hi=25/30) |           
+    V2_STRIP_P        | types=2366 | PB=1.635x (z=+20.75, obs= 2185/mu=1336.1) | dPB=+0.022x (p_hi= 0/30) |           
+    V3_STRIP_E        | types=1779 | PB=1.538x (z=+24.80, obs= 2844/mu=1849.7) | dPB=-0.076x (p_hi=30/30) |           
+    V4_CORE_ONLY      | types= 958 | PB=1.508x (z=+21.11, obs= 4019/mu=2665.8) | dPB=-0.106x (p_hi=30/30) | XFol= +5.8
+    V5_STRIP_PE_RARE  | types= 930 | PB=1.561x (z=+20.53, obs= 3251/mu=2083.1) | dPB=-0.053x (p_hi=30/30) | XFol= +3.8
+
+  [LOSSY_ABBREV_BOUND LAG & 4-WAY PROFILE]
+    ALL       | V0=1.617x(1716/1061.3,z=+23.8) | V4=1.512x(4019/2658.5,z=+24.9,d=-0.105x,p=30/30) | V5=1.571x(3251/2068.8,z=+22.6,d=-0.045x,p=29/30)
+      V4 4-way: EXACT=1.62x(1595/981.7) | DIFF_P=1.64x(441/269.2) | DIFF_E=1.40x(1106/789.9) | DIFF_PE=1.42x(877/617.7)
+    L0_ADJ12  | V0=0.993x(  48/ 48.3,z= -0.1) | V4=2.105x( 247/117.4,z=+12.2,d=+1.111x,p= 0/30) | V5=2.437x(223/ 91.5,z=+14.1,d=+1.444x,p= 0/30)
+      V4 4-way: EXACT=0.89x( 40/45.0) | DIFF_P=6.65x( 78/11.7) | DIFF_E=1.26x( 42/33.3) | DIFF_PE=3.19x( 87/27.3)
+    L0_FAR3P  | V0=2.151x( 179/ 83.2,z=+12.5) | V4=2.124x( 440/207.2,z=+15.8,d=-0.028x,p=20/30) | V5=2.258x(360/159.5,z=+16.4,d=+0.106x,p= 4/30)
+      V4 4-way: EXACT=2.21x(171/77.4) | DIFF_P=2.64x( 55/20.8) | DIFF_E=2.07x(127/61.4) | DIFF_PE=1.83x( 87/47.5)
+    LAG1      | V0=2.565x( 600/233.9,z=+26.8) | V4=2.170x(1268/584.2,z=+38.1,d=-0.395x,p=30/30) | V5=2.284x(1034/452.8,z=+36.6,d=-0.281x,p=30/30)
+      V4 4-way: EXACT=2.56x(555/217.1) | DIFF_P=2.18x(132/60.4) | DIFF_E=1.82x(317/173.8) | DIFF_PE=1.99x(264/132.9)
+    LAG_GE2   | V0=1.277x( 889/695.9,z= +7.5) | V4=1.180x(2064/1749.7,z= +7.3,d=-0.098x,p=30/30) | V5=1.197x(1634/1365.1,z= +5.8,d=-0.081x,p=29/30)
+      V4 4-way: EXACT=1.29x(829/642.2) | DIFF_P=1.00x(176/176.2) | DIFF_E=1.19x(620/521.3) | DIFF_PE=1.07x(439/410.0)
+    LAG_GE3   | V0=1.070x( 568/531.0,z= +1.9) | V4=1.047x(1403/1340.4,z= +1.6,d=-0.023x,p=21/30) | V5=1.050x(1098/1045.7,z= +1.3,d=-0.020x,p=18/30)
+      V4 4-way: EXACT=1.11x(542/489.8) | DIFF_P=0.92x(123/133.7) | DIFF_E=1.10x(439/398.0) | DIFF_PE=0.94x(299/318.9)
+
+  [V0..V5 DE-MASKING: LOSSY_ABBREV_TIGHT]
+    V0_EXACT          | types=2058 | PB=1.465x (z=+19.65, obs= 2163/mu=1476.3) | dPB=+0.000x (p_hi=30/30) | XFol= +6.2
+    V1_COLLAPSE_OQOY  | types=1775 | PB=1.466x (z=+20.98, obs= 2427/mu=1655.4) | dPB=+0.001x (p_hi=16/30) |           
+    V2_STRIP_P        | types=1410 | PB=1.463x (z=+20.11, obs= 2846/mu=1945.9) | dPB=-0.003x (p_hi=20/30) |           
+    V3_STRIP_E        | types= 879 | PB=1.362x (z=+24.19, obs= 3297/mu=2420.9) | dPB=-0.103x (p_hi=30/30) |           
+    V4_CORE_ONLY      | types= 246 | PB=1.336x (z=+15.62, obs= 4551/mu=3407.5) | dPB=-0.130x (p_hi=30/30) | XFol= +5.9
+    V5_STRIP_PE_RARE  | types= 196 | PB=1.438x (z=+11.48, obs= 1174/mu= 816.6) | dPB=-0.028x (p_hi=25/30) | XFol= +3.7
+
+  [LOSSY_ABBREV_TIGHT LAG & 4-WAY PROFILE]
+    ALL       | V0=1.467x(2163/1474.5,z=+15.4) | V4=1.340x(4551/3395.4,z=+20.7,d=-0.127x,p=30/30) | V5=1.458x(1174/805.3,z=+13.2,d=-0.009x,p=19/30)
+      V4 4-way: EXACT=1.46x(1626/1116.6) | DIFF_P=1.46x(494/339.4) | DIFF_E=1.27x(1387/1088.7) | DIFF_PE=1.23x(1044/850.6)
+    L0_ADJ12  | V0=1.248x(  81/ 64.9,z= +2.2) | V4=1.742x( 271/155.6,z=+11.3,d=+0.494x,p= 0/30) | V5=1.855x( 71/ 38.3,z= +5.3,d=+0.607x,p= 0/30)
+      V4 4-way: EXACT=0.92x( 49/53.0) | DIFF_P=4.07x( 61/15.0) | DIFF_E=1.57x( 78/49.6) | DIFF_PE=2.18x( 83/38.0)
+    L0_FAR3P  | V0=2.002x( 227/113.4,z=+13.1) | V4=1.680x( 438/260.7,z=+10.8,d=-0.322x,p=30/30) | V5=2.001x(125/ 62.5,z= +7.6,d=-0.001x,p=17/30)
+      V4 4-way: EXACT=1.86x(164/88.2) | DIFF_P=2.00x( 49/24.5) | DIFF_E=1.67x(140/84.1) | DIFF_PE=1.33x( 85/63.9)
+    LAG1      | V0=2.152x( 695/322.9,z=+21.8) | V4=1.805x(1340/742.2,z=+28.2,d=-0.347x,p=30/30) | V5=2.225x(393/176.6,z=+20.0,d=+0.073x,p= 4/30)
+      V4 4-way: EXACT=2.12x(538/253.8) | DIFF_P=1.90x(140/73.6) | DIFF_E=1.58x(375/237.0) | DIFF_PE=1.61x(287/177.9)
+    LAG_GE2   | V0=1.192x(1160/973.3,z= +4.5) | V4=1.119x(2502/2236.8,z= +5.6,d=-0.073x,p=29/30) | V5=1.108x(585/527.9,z= +2.9,d=-0.084x,p=29/30)
+      V4 4-way: EXACT=1.21x(875/721.6) | DIFF_P=1.08x(244/226.3) | DIFF_E=1.11x(794/718.1) | DIFF_PE=1.03x(589/570.8)
+    LAG_GE3   | V0=1.040x( 774/744.0,z= +0.9) | V4=1.045x(1787/1710.7,z= +1.8,d=+0.004x,p=13/30) | V5=0.964x(389/403.5,z= -0.8,d=-0.076x,p=27/30)
+      V4 4-way: EXACT=1.08x(591/547.2) | DIFF_P=1.05x(183/174.8) | DIFF_E=1.07x(582/545.2) | DIFF_PE=0.97x(431/443.5)
+
+Done in 62.6s.

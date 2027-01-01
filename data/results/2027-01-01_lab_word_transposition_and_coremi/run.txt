@@ -1,0 +1,331 @@
+=== ASTROLAB LAB W8: coreMI1 vs ODD->EVEN DECOMPOSITION, 2D/MULTI-LAG SCAN & TRANSPOSITION/CATALOG ENCODERS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words
+
+=== PART 0: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN PARAGRAPHS EACH) ===
+  WORD_COL_GRID_SEAM            : 200/200 EXACT RT | 0% CANON_A leak | sample=['keecthcheey', 'qocfhdarody', 'qofckhtar', 'chokchar', 'paiiny']
+  WORD_STRIDE_INTERLEAVE_SEAM   : 200/200 EXACT RT | 0% CANON_A leak | sample=['okeecthcheey', 'chedy', 'qofolar', 'kolky', 'oshteotiin']
+  WORD_BOUSTRO_BLOCK_SEAM       : 200/200 EXACT RT | 0% CANON_A leak | sample=['shteotiin', 'ofolar', 'ykeecthcheey', 'cfhdarody', 'otedy']
+  LATIN_CATALOG_LIST_SEAM       : 200/200 EXACT RT | 0% CANON_A leak | sample=['porarchedy', 'ochokchar', 'oshteotiin', 'tcheochaiin', 'paiiny']
+  LATIN_PROSE_SEAM (calib)      : 200/200 EXACT RT | 0% CANON_A leak | sample=['okeecthcheey', 'qofolar', 'oshteotiin', 'keecthshy', 'otedy']
+  HALF_STRIDE_CALIB (calib)     : 200/200 EXACT RT | 0% CANON_A leak | sample=['keecthcheey', 'shteotiin', 'otedy', 'qofor', 'chchpecheedy']
+  Generated WORD_COL_GRID_SEAM            : {'tokens': 23041, 'vocab_types': 7765, 'M_types': 3717}
+  Generated WORD_STRIDE_INTERLEAVE_SEAM   : {'tokens': 23041, 'vocab_types': 7787, 'M_types': 3717}
+  Generated WORD_BOUSTRO_BLOCK_SEAM       : {'tokens': 23041, 'vocab_types': 7757, 'M_types': 3717}
+  Generated LATIN_CATALOG_LIST_SEAM       : {'tokens': 23041, 'vocab_types': 9972, 'M_types': 4574}
+  Generated LATIN_CATALOG_ALPHA_CHECK     : {'tokens': 23041, 'vocab_types': 9866, 'M_types': 4574}
+  Generated LATIN_PROSE_SEAM              : {'tokens': 23041, 'vocab_types': 7727, 'M_types': 3717}
+  Generated HALF_STRIDE_CALIB             : {'tokens': 23041, 'vocab_types': 7738, 'M_types': 3717}
+
+=== PART 1.1A: FORENSIC DECOMPOSITION OF PLUG-IN coreMI1 (SHUF_LINE vs SHUF_FOL vs CHAIN_WORDS vs cMI|E) ===
+  REAL_CURRIER_B_ZL          [TOP60] | raw= 233.6 | shufLn= 141.3(net= +92.3) shufFol= 123.3(net=+110.3) MM= 126.1 | chain=151.8(net +34.6) raw-ch=+81.8 net-ch=+57.7 | cMI|E_net=+21.6
+  REAL_CURRIER_B_ZL          [FULL ] | raw=1369.4 | shufLn=1362.2(net=  +7.2) shufFol=1314.0(net= +55.4) MM=63733.0 | chain=1185.1(net  -9.1) raw-ch=+184.3 net-ch=+16.3 | cMI|E_net=-108.6
+  REAL_CURRIER_B_IT          [TOP60] | raw= 228.7 | shufLn= 140.7(net= +88.0) shufFol= 129.0(net= +99.7) MM= 127.8 | chain=148.3(net +29.2) raw-ch=+80.5 net-ch=+58.8 | cMI|E_net=+17.6
+  REAL_CURRIER_B_IT          [FULL ] | raw=1389.0 | shufLn=1380.8(net=  +8.1) shufFol=1338.0(net= +51.0) MM=64943.1 | chain=1182.0(net -15.0) raw-ch=+206.9 net-ch=+23.1 | cMI|E_net=-100.6
+  AUTH_LATIN_RAW_WORDS       [TOP60] | raw= 294.2 | shufLn= 125.7(net=+168.6) shufFol=  99.5(net=+194.7) MM= 126.1 | chain=n/a | cMI|E_net=+168.6
+  AUTH_LATIN_RAW_WORDS       [FULL ] | raw=6832.6 | shufLn=6426.9(net=+405.8) shufFol=6378.6(net=+454.0) MM=926211.4 | chain=n/a | cMI|E_net=+405.8
+  AUTH_LATIN_RAW_STEMS       [TOP60] | raw= 357.6 | shufLn= 147.3(net=+210.3) shufFol= 113.2(net=+244.4) MM= 126.1 | chain=n/a | cMI|E_net=+210.3
+  AUTH_LATIN_RAW_STEMS       [FULL ] | raw=5750.7 | shufLn=5304.6(net=+446.2) shufFol=5247.9(net=+502.8) MM=432193.5 | chain=n/a | cMI|E_net=+446.2
+  LATIN_PROSE_SEAM           [TOP60] | raw= 363.7 | shufLn= 149.5(net=+214.2) shufFol= 117.1(net=+246.6) MM= 126.1 | chain=125.9(net +13.8) raw-ch=+237.8 net-ch=+200.4 | cMI|E_net=+187.9
+  LATIN_PROSE_SEAM           [FULL ] | raw=5501.2 | shufLn=5069.9(net=+431.3) shufFol=5013.2(net=+488.0) MM=360732.3 | chain=4797.3(net  +4.6) raw-ch=+703.9 net-ch=+426.7 | cMI|E_net=+263.8
+  WORD_COL_GRID_SEAM         [TOP60] | raw= 144.2 | shufLn= 128.0(net= +16.2) shufFol= 117.7(net= +26.5) MM= 126.1 | chain=114.4(net  +1.5) raw-ch=+29.8 net-ch=+14.7 | cMI|E_net=+15.5
+  WORD_COL_GRID_SEAM         [FULL ] | raw=5069.8 | shufLn=5022.5(net= +47.3) shufFol=5007.9(net= +61.9) MM=361510.4 | chain=4759.4(net -12.1) raw-ch=+310.4 net-ch=+59.4 | cMI|E_net=+33.5
+  WORD_STRIDE_INTERLEAVE_SEAM [TOP60] | raw= 122.4 | shufLn= 137.5(net= -15.1) shufFol= 117.2(net=  +5.2) MM= 126.1 | chain=115.8(net  +4.2) raw-ch= +6.6 net-ch=-19.2 | cMI|E_net=-12.7
+  WORD_STRIDE_INTERLEAVE_SEAM [FULL ] | raw=5007.2 | shufLn=5031.6(net= -24.5) shufFol=5015.6(net=  -8.5) MM=359160.0 | chain=4790.4(net  +3.8) raw-ch=+216.8 net-ch=-28.2 | cMI|E_net=-15.4
+  WORD_BOUSTRO_BLOCK_SEAM    [TOP60] | raw= 210.1 | shufLn= 147.9(net= +62.2) shufFol= 119.1(net= +91.0) MM= 126.1 | chain=119.8(net  +6.8) raw-ch=+90.3 net-ch=+55.3 | cMI|E_net=+56.1
+  WORD_BOUSTRO_BLOCK_SEAM    [FULL ] | raw=5148.6 | shufLn=5056.7(net= +91.9) shufFol=5016.6(net=+132.0) MM=361406.6 | chain=4753.0(net  +3.6) raw-ch=+395.6 net-ch=+88.3 | cMI|E_net=+59.9
+  LATIN_CATALOG_LIST_SEAM    [TOP60] | raw= 112.3 | shufLn= 110.2(net=  +2.2) shufFol= 102.0(net= +10.3) MM= 126.1 | chain= 97.8(net  -1.4) raw-ch=+14.5 net-ch= +3.6 | cMI|E_net= -0.2
+  LATIN_CATALOG_LIST_SEAM    [FULL ] | raw=6772.3 | shufLn=6780.8(net=  -8.5) shufFol=6766.3(net=  +6.0) MM=527634.6 | chain=6484.3(net -16.7) raw-ch=+288.0 net-ch= +8.2 | cMI|E_net=-10.6
+  LATIN_CATALOG_ALPHA_CHECK  [TOP60] | raw= 490.9 | shufLn= 206.3(net=+284.6) shufFol= 101.3(net=+389.6) MM= 126.1 | chain=102.9(net  +4.6) raw-ch=+388.0 net-ch=+280.0 | cMI|E_net=+238.2
+  LATIN_CATALOG_ALPHA_CHECK  [FULL ] | raw=7558.0 | shufLn=6962.2(net=+595.7) shufFol=6763.3(net=+794.7) MM=523274.6 | chain=6485.0(net -12.8) raw-ch=+1073.0 net-ch=+608.5 | cMI|E_net=+357.8
+
+=== PART 1.1B: BLIND ODD -> EVEN CORE CROSS-ENTROPY AUDIT (W7 D=0.75 vs OPTIMAL KN / DIRICHLET & ABOVE-SEAM) ===
+  REAL_CURRIER_B_ZL          [FULL ] | W7_dH=-102.2mb | KN_opt= +61.5mb(d=0.85,l=0.50) | Dir_opt= +38.5mb(b=1200) | dH(M|E)=+77.2mb dH(M|M,E-E)= +4.9mb
+  REAL_CURRIER_B_ZL          [TOP60] | W7_dH= -26.1mb | KN_opt= +56.4mb(d=0.65,l=0.50) | Dir_opt= +56.6mb(b=150) | dH(M|E)=+124.0mb dH(M|M,E-E)=+12.7mb
+  REAL_CURRIER_B_IT          [FULL ] | W7_dH=-107.5mb | KN_opt= +57.1mb(d=0.85,l=0.50) | Dir_opt= +33.8mb(b=1200) | dH(M|E)=+69.0mb dH(M|M,E-E)= +3.2mb
+  REAL_CURRIER_B_IT          [TOP60] | W7_dH= -34.3mb | KN_opt= +50.1mb(d=0.65,l=0.50) | Dir_opt= +51.9mb(b=400) | dH(M|E)=+113.9mb dH(M|M,E-E)= +8.5mb
+  CHAIN_WORDS_ZL             [FULL ] | W7_dH=-195.4mb | KN_opt= +16.4mb(d=0.85,l=0.75) | Dir_opt=  -1.6mb(b=1200) | dH(M|E)=+197.7mb dH(M|M,E-E)= +0.5mb
+  CHAIN_WORDS_ZL             [TOP60] | W7_dH= -98.8mb | KN_opt=  +9.1mb(d=0.85,l=0.75) | Dir_opt=  +8.8mb(b=1200) | dH(M|E)=+158.9mb dH(M|M,E-E)= -0.2mb
+  AUTH_LATIN_RAW_WORDS       [FULL ] | W7_dH=+861.8mb | KN_opt=+867.4mb(d=0.65,l=0.50) | Dir_opt=+644.3mb(b=60) 
+  AUTH_LATIN_RAW_WORDS       [TOP60] | W7_dH=+159.3mb | KN_opt=+172.7mb(d=0.65,l=0.25) | Dir_opt=+178.9mb(b=25) 
+  AUTH_LATIN_RAW_STEMS       [FULL ] | W7_dH=+752.8mb | KN_opt=+772.2mb(d=0.65,l=0.50) | Dir_opt=+605.0mb(b=60) 
+  AUTH_LATIN_RAW_STEMS       [TOP60] | W7_dH=+207.7mb | KN_opt=+218.3mb(d=0.65,l=0.25) | Dir_opt=+220.3mb(b=25) 
+  LATIN_PROSE_SEAM           [FULL ] | W7_dH=+697.9mb | KN_opt=+724.0mb(d=0.65,l=0.50) | Dir_opt=+560.7mb(b=60) | dH(M|E)=+62.2mb dH(M|M,E-E)=+465.5mb
+  LATIN_PROSE_SEAM           [TOP60] | W7_dH=+201.6mb | KN_opt=+215.0mb(d=0.65,l=0.25) | Dir_opt=+215.6mb(b=25) | dH(M|E)=+27.2mb dH(M|M,E-E)=+154.0mb
+  WORD_COL_GRID_SEAM         [FULL ] | W7_dH=-188.1mb | KN_opt= +20.2mb(d=0.85,l=0.90) | Dir_opt=  +7.7mb(b=5000) | dH(M|E)= +0.0mb dH(M|M,E-E)= +6.9mb
+  WORD_COL_GRID_SEAM         [TOP60] | W7_dH= -63.8mb | KN_opt=  +8.7mb(d=0.35,l=0.90) | Dir_opt= +14.5mb(b=400) | dH(M|E)= +2.6mb dH(M|M,E-E)= +1.6mb
+  WORD_STRIDE_INTERLEAVE_SEAM [FULL ] | W7_dH=-269.5mb | KN_opt=  +0.0mb(d=0.35,l=1.00) | Dir_opt=  +0.2mb(b=5000) | dH(M|E)= +0.0mb dH(M|M,E-E)= +0.5mb
+  WORD_STRIDE_INTERLEAVE_SEAM [TOP60] | W7_dH=-103.4mb | KN_opt=  +0.7mb(d=0.65,l=0.90) | Dir_opt=  +2.5mb(b=1200) | dH(M|E)= +1.0mb dH(M|M,E-E)= -0.7mb
+  WORD_BOUSTRO_BLOCK_SEAM    [FULL ] | W7_dH= +56.0mb | KN_opt=+185.3mb(d=0.85,l=0.50) | Dir_opt= +85.2mb(b=400) | dH(M|E)= +0.0mb dH(M|M,E-E)=+82.9mb
+  WORD_BOUSTRO_BLOCK_SEAM    [TOP60] | W7_dH= +15.3mb | KN_opt= +62.5mb(d=0.65,l=0.50) | Dir_opt= +59.7mb(b=150) | dH(M|E)= +9.1mb dH(M|M,E-E)=+25.9mb
+  LATIN_CATALOG_LIST_SEAM    [FULL ] | W7_dH=-292.7mb | KN_opt=  +0.0mb(d=0.35,l=1.00) | Dir_opt=  -0.9mb(b=1200) | dH(M|E)= +0.0mb dH(M|M,E-E)= +0.4mb
+  LATIN_CATALOG_LIST_SEAM    [TOP60] | W7_dH= -60.5mb | KN_opt=  +1.3mb(d=0.65,l=0.75) | Dir_opt=  +7.2mb(b=400) | dH(M|E)= +1.2mb dH(M|M,E-E)= -1.0mb
+  LATIN_CATALOG_ALPHA_CHECK  [FULL ] | W7_dH=+1077.3mb | KN_opt=+1101.3mb(d=0.85,l=0.00) | Dir_opt=+1077.4mb(b=25) | dH(M|E)=+30.9mb dH(M|M,E-E)=+810.6mb
+  LATIN_CATALOG_ALPHA_CHECK  [TOP60] | W7_dH=+414.0mb | KN_opt=+411.1mb(d=0.35,l=0.25) | Dir_opt=+421.3mb(b=10) | dH(M|E)=+38.9mb dH(M|M,E-E)=+288.5mb
+
+=== PART 1.2A: REAL CURRIER B (ZL & IT) 2D COLUMNAR & MULTI-LAG SCAN (BODY_ONLY & ALL) ===
+
+  [2D + MULTI-LAG SCAN: REAL_CURRIER_B_ZL (BODY)]
+    LAG_1         | n=17788 | coreMI_net= +84.3mb (raw 222.2, z=+42.7, p= 0/10) | ODD->EVEN Dir_opt= +25.2mb (b=1200) KN_opt= +39.9mb
+    LAG_2         | n=17303 | coreMI_net=  +7.0mb (raw 147.9, z= +2.2, p= 0/10) | ODD->EVEN Dir_opt=  +3.1mb (b=5000) KN_opt=  +9.1mb
+    LAG_3         | n=16818 | coreMI_net=  +5.9mb (raw 150.4, z= +1.3, p= 1/10) | ODD->EVEN Dir_opt=  +2.0mb (b=5000) KN_opt=  +6.5mb
+    LAG_4         | n=16337 | coreMI_net=  -5.6mb (raw 141.4, z= -1.5, p=10/10) | ODD->EVEN Dir_opt=  +0.2mb (b=5000) KN_opt=  +2.3mb
+    LAG_5         | n=15862 | coreMI_net=  -1.7mb (raw 147.8, z= -0.6, p= 7/10) | ODD->EVEN Dir_opt=  +0.3mb (b=5000) KN_opt=  +5.0mb
+    LAG_6         | n=15392 | coreMI_net=  -2.9mb (raw 149.7, z= -1.0, p= 8/10) | ODD->EVEN Dir_opt=  +0.1mb (b=5000) KN_opt=  +2.1mb
+    LAG_7         | n=14928 | coreMI_net=  -3.4mb (raw 152.6, z= -1.1, p= 9/10) | ODD->EVEN Dir_opt=  +1.2mb (b=5000) KN_opt=  +3.1mb
+    LAG_8         | n=14471 | coreMI_net=  +5.9mb (raw 166.8, z= +1.8, p= 0/10) | ODD->EVEN Dir_opt=  +2.1mb (b=5000) KN_opt=  +4.9mb
+    LAG_10        | n=13597 | coreMI_net= +10.5mb (raw 177.1, z= +3.3, p= 0/10) | ODD->EVEN Dir_opt=  +2.2mb (b=5000) KN_opt=  +6.1mb
+    LAG_12        | n=12759 | coreMI_net=  +1.2mb (raw 177.7, z= +0.4, p= 3/10) | ODD->EVEN Dir_opt=  +0.0mb (b=5000) KN_opt=  +0.2mb
+    VERT_LEFT     | n=12598 | coreMI_net= +15.4mb (raw 192.8, z= +5.8, p= 0/10) | ODD->EVEN Dir_opt=  -2.9mb (b=1200) KN_opt=  +8.0mb
+    VERT_RIGHT    | n=12598 | coreMI_net=  +4.8mb (raw 182.1, z= +1.2, p= 1/10) | ODD->EVEN Dir_opt=  +5.3mb (b=5000) KN_opt=  +6.1mb
+    VERT_FRAC     | n=14999 | coreMI_net= +11.3mb (raw 166.9, z= +4.2, p= 0/10) | ODD->EVEN Dir_opt=  +3.1mb (b=5000) KN_opt=  +6.5mb
+    HALF_STRIDE   | n= 9005 | coreMI_net=  -3.1mb (raw 221.0, z= -0.9, p= 8/10) | ODD->EVEN Dir_opt=  +0.1mb (b=5000) KN_opt=  +3.8mb
+    BOUSTRO_LAG1  | n=17788 | coreMI_net= +57.9mb (raw 196.1, z=+17.8, p= 0/10) | ODD->EVEN Dir_opt= +17.5mb (b=1200) KN_opt= +29.0mb
+    BOUSTRO_BLK3  | n=17788 | coreMI_net= +26.0mb (raw 164.0, z= +7.9, p= 0/10) | ODD->EVEN Dir_opt=  +5.7mb (b=5000) KN_opt= +15.0mb
+
+  [2D + MULTI-LAG SCAN: REAL_CURRIER_B_ZL (ALL )]
+    LAG_1         | n=22556 | coreMI_net= +92.8mb (raw 211.7, z=+53.6, p= 0/10) | ODD->EVEN Dir_opt= +32.4mb (b=1200) KN_opt= +51.4mb
+    LAG_2         | n=22071 | coreMI_net= +16.1mb (raw 135.8, z= +8.9, p= 0/10) | ODD->EVEN Dir_opt=  +5.2mb (b=5000) KN_opt= +13.4mb
+    LAG_3         | n=21586 | coreMI_net=  +9.8mb (raw 132.6, z= +2.9, p= 0/10) | ODD->EVEN Dir_opt=  +3.0mb (b=5000) KN_opt=  +7.9mb
+    LAG_4         | n=21102 | coreMI_net=  -0.6mb (raw 122.9, z= -0.3, p= 5/10) | ODD->EVEN Dir_opt=  +0.6mb (b=5000) KN_opt=  +2.9mb
+    LAG_5         | n=20619 | coreMI_net=  +0.2mb (raw 126.4, z= +0.1, p= 5/10) | ODD->EVEN Dir_opt=  +1.3mb (b=5000) KN_opt=  +5.4mb
+    LAG_6         | n=20136 | coreMI_net=  -0.9mb (raw 127.7, z= -0.3, p= 7/10) | ODD->EVEN Dir_opt=  +0.8mb (b=5000) KN_opt=  +2.4mb
+    LAG_7         | n=19654 | coreMI_net=  -1.2mb (raw 131.0, z= -0.5, p= 7/10) | ODD->EVEN Dir_opt=  +1.6mb (b=5000) KN_opt=  +4.0mb
+    LAG_8         | n=19172 | coreMI_net=  +6.2mb (raw 139.0, z= +2.9, p= 0/10) | ODD->EVEN Dir_opt=  +2.4mb (b=5000) KN_opt=  +5.1mb
+    LAG_10        | n=18210 | coreMI_net=  +7.9mb (raw 146.1, z= +4.8, p= 0/10) | ODD->EVEN Dir_opt=  +2.2mb (b=5000) KN_opt=  +5.5mb
+    LAG_12        | n=17257 | coreMI_net=  +2.2mb (raw 144.3, z= +0.5, p= 1/10) | ODD->EVEN Dir_opt=  +0.9mb (b=5000) KN_opt=  +3.4mb
+    VERT_LEFT     | n=17086 | coreMI_net= +10.2mb (raw 155.5, z= +4.4, p= 0/10) | ODD->EVEN Dir_opt=  -5.0mb (b=1200) KN_opt=  +7.5mb
+    VERT_RIGHT    | n=17086 | coreMI_net=  +3.9mb (raw 147.7, z= +1.0, p= 1/10) | ODD->EVEN Dir_opt=  +4.3mb (b=5000) KN_opt=  +3.8mb
+    VERT_FRAC     | n=19767 | coreMI_net=  +7.7mb (raw 137.1, z= +2.8, p= 0/10) | ODD->EVEN Dir_opt=  +3.7mb (b=5000) KN_opt=  +4.7mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  -3.0mb (raw 192.9, z= -1.0, p= 8/10) | ODD->EVEN Dir_opt=  +1.0mb (b=5000) KN_opt=  +3.7mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net= +65.6mb (raw 183.6, z=+40.1, p= 0/10) | ODD->EVEN Dir_opt= +22.3mb (b=1200) KN_opt= +33.3mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net= +32.6mb (raw 151.2, z=+11.3, p= 0/10) | ODD->EVEN Dir_opt=  +9.7mb (b=5000) KN_opt= +22.5mb
+
+  [2D + MULTI-LAG SCAN: REAL_CURRIER_B_IT (BODY)]
+    LAG_1         | n=17497 | coreMI_net= +82.2mb (raw 222.3, z=+56.9, p= 0/10) | ODD->EVEN Dir_opt= +24.0mb (b=1200) KN_opt= +41.1mb
+    LAG_2         | n=17003 | coreMI_net=  +8.2mb (raw 149.4, z= +3.8, p= 0/10) | ODD->EVEN Dir_opt=  +3.4mb (b=5000) KN_opt=  +8.1mb
+    LAG_3         | n=16509 | coreMI_net=  +7.7mb (raw 153.4, z= +2.5, p= 0/10) | ODD->EVEN Dir_opt=  +1.5mb (b=5000) KN_opt=  +5.7mb
+    LAG_4         | n=16021 | coreMI_net=  -3.8mb (raw 145.1, z= -1.6, p=10/10) | ODD->EVEN Dir_opt=  +0.5mb (b=5000) KN_opt=  +1.0mb
+    LAG_5         | n=15541 | coreMI_net=  +2.4mb (raw 152.8, z= +0.9, p= 1/10) | ODD->EVEN Dir_opt=  +1.0mb (b=5000) KN_opt=  +4.9mb
+    LAG_6         | n=15072 | coreMI_net=  -3.9mb (raw 149.9, z= -1.4, p= 9/10) | ODD->EVEN Dir_opt=  +0.8mb (b=5000) KN_opt=  +1.2mb
+    LAG_7         | n=14607 | coreMI_net=  -1.1mb (raw 157.3, z= -0.3, p= 4/10) | ODD->EVEN Dir_opt=  +1.7mb (b=5000) KN_opt=  +0.3mb
+    LAG_8         | n=14154 | coreMI_net=  +4.7mb (raw 166.9, z= +2.0, p= 0/10) | ODD->EVEN Dir_opt=  +2.8mb (b=5000) KN_opt=  +5.8mb
+    LAG_10        | n=13282 | coreMI_net=  +1.0mb (raw 172.0, z= +0.5, p= 3/10) | ODD->EVEN Dir_opt=  +2.8mb (b=5000) KN_opt=  +4.1mb
+    LAG_12        | n=12446 | coreMI_net=  -1.7mb (raw 177.3, z= -0.4, p= 6/10) | ODD->EVEN Dir_opt=  +1.7mb (b=5000) KN_opt=  +3.3mb
+    VERT_LEFT     | n=12395 | coreMI_net= +10.2mb (raw 189.5, z= +2.8, p= 0/10) | ODD->EVEN Dir_opt=  -3.8mb (b=1200) KN_opt=  +6.8mb
+    VERT_RIGHT    | n=12395 | coreMI_net=  +9.0mb (raw 186.9, z= +1.6, p= 0/10) | ODD->EVEN Dir_opt=  +0.9mb (b=1200) KN_opt=  +5.8mb
+    VERT_FRAC     | n=14621 | coreMI_net= +14.2mb (raw 171.6, z= +2.8, p= 0/10) | ODD->EVEN Dir_opt=  +3.9mb (b=5000) KN_opt=  +7.7mb
+    HALF_STRIDE   | n= 8867 | coreMI_net= +11.2mb (raw 239.0, z= +1.9, p= 0/10) | ODD->EVEN Dir_opt=  +2.3mb (b=5000) KN_opt=  +7.4mb
+    BOUSTRO_LAG1  | n=17497 | coreMI_net= +56.5mb (raw 196.7, z=+29.6, p= 0/10) | ODD->EVEN Dir_opt= +15.7mb (b=1200) KN_opt= +28.5mb
+    BOUSTRO_BLK3  | n=17497 | coreMI_net= +24.4mb (raw 164.5, z= +9.2, p= 0/10) | ODD->EVEN Dir_opt=  -0.7mb (b=1200) KN_opt= +12.8mb
+
+  [2D + MULTI-LAG SCAN: REAL_CURRIER_B_IT (ALL )]
+    LAG_1         | n=22261 | coreMI_net= +87.2mb (raw 208.5, z=+50.3, p= 0/10) | ODD->EVEN Dir_opt= +28.2mb (b=1200) KN_opt= +48.4mb
+    LAG_2         | n=21767 | coreMI_net= +15.2mb (raw 137.4, z= +8.3, p= 0/10) | ODD->EVEN Dir_opt=  +5.8mb (b=5000) KN_opt= +12.9mb
+    LAG_3         | n=21273 | coreMI_net= +11.3mb (raw 134.3, z= +4.0, p= 0/10) | ODD->EVEN Dir_opt=  +2.7mb (b=5000) KN_opt=  +9.0mb
+    LAG_4         | n=20780 | coreMI_net=  -0.6mb (raw 126.1, z= -0.3, p= 5/10) | ODD->EVEN Dir_opt=  +1.4mb (b=5000) KN_opt=  +3.3mb
+    LAG_5         | n=20292 | coreMI_net=  +2.9mb (raw 131.1, z= +1.0, p= 2/10) | ODD->EVEN Dir_opt=  +1.9mb (b=5000) KN_opt=  +6.4mb
+    LAG_6         | n=19809 | coreMI_net=  -3.7mb (raw 127.1, z= -1.7, p=10/10) | ODD->EVEN Dir_opt=  +1.9mb (b=5000) KN_opt=  +2.1mb
+    LAG_7         | n=19326 | coreMI_net=  +0.4mb (raw 134.3, z= +0.3, p= 4/10) | ODD->EVEN Dir_opt=  +2.7mb (b=5000) KN_opt=  +4.2mb
+    LAG_8         | n=18844 | coreMI_net=  +6.8mb (raw 140.1, z= +2.6, p= 0/10) | ODD->EVEN Dir_opt=  +2.8mb (b=5000) KN_opt=  +4.3mb
+    LAG_10        | n=17884 | coreMI_net=  +4.6mb (raw 145.3, z= +1.9, p= 0/10) | ODD->EVEN Dir_opt=  +2.8mb (b=5000) KN_opt=  +4.5mb
+    LAG_12        | n=16930 | coreMI_net=  -1.0mb (raw 145.6, z= -0.5, p= 8/10) | ODD->EVEN Dir_opt=  +1.9mb (b=5000) KN_opt=  +3.6mb
+    VERT_LEFT     | n=16860 | coreMI_net=  +6.7mb (raw 154.8, z= +2.5, p= 0/10) | ODD->EVEN Dir_opt=  -4.2mb (b=1200) KN_opt=  +5.3mb
+    VERT_RIGHT    | n=16860 | coreMI_net=  +3.2mb (raw 150.7, z= +1.2, p= 1/10) | ODD->EVEN Dir_opt=  +3.6mb (b=5000) KN_opt=  +2.4mb
+    VERT_FRAC     | n=19385 | coreMI_net=  +9.1mb (raw 140.6, z= +4.9, p= 0/10) | ODD->EVEN Dir_opt=  +3.5mb (b=5000) KN_opt=  +7.8mb
+    HALF_STRIDE   | n=11249 | coreMI_net=  -1.9mb (raw 196.6, z= -0.4, p= 8/10) | ODD->EVEN Dir_opt=  +1.5mb (b=5000) KN_opt=  +0.2mb
+    BOUSTRO_LAG1  | n=22261 | coreMI_net= +62.3mb (raw 183.0, z=+42.5, p= 0/10) | ODD->EVEN Dir_opt= +23.2mb (b=1200) KN_opt= +35.3mb
+    BOUSTRO_BLK3  | n=22261 | coreMI_net= +36.0mb (raw 155.9, z=+15.8, p= 0/10) | ODD->EVEN Dir_opt=  +9.6mb (b=5000) KN_opt= +23.2mb
+
+=== PART 1.2B: CALIBRATION ON 200/200 RT PLANTED WORD-TRANSPOSITION & CATALOG LATIN (ALL) ===
+
+  [2D + MULTI-LAG SCAN: LATIN_PROSE_SEAM (ALL )]
+    LAG_1         | n=22556 | coreMI_net=+240.4mb (raw 361.3, z=+99.6, p= 0/10) | ODD->EVEN Dir_opt=+609.9mb (b=  60) KN_opt=+773.6mb
+    LAG_2         | n=22071 | coreMI_net=+102.7mb (raw 225.8, z=+71.7, p= 0/10) | ODD->EVEN Dir_opt=+214.8mb (b= 400) KN_opt=+350.2mb
+    LAG_3         | n=21586 | coreMI_net= +56.7mb (raw 181.4, z=+20.6, p= 0/10) | ODD->EVEN Dir_opt=+129.0mb (b= 400) KN_opt=+211.1mb
+    LAG_5         | n=20619 | coreMI_net= +22.7mb (raw 150.8, z= +6.9, p= 0/10) | ODD->EVEN Dir_opt= +46.2mb (b=1200) KN_opt= +96.5mb
+    VERT_LEFT     | n=17086 | coreMI_net=  +5.1mb (raw 146.4, z= +2.1, p= 0/10) | ODD->EVEN Dir_opt=  -0.8mb (b=1200) KN_opt= +13.6mb
+    VERT_RIGHT    | n=17086 | coreMI_net= +10.1mb (raw 151.8, z= +4.6, p= 0/10) | ODD->EVEN Dir_opt=  +4.6mb (b=5000) KN_opt= +14.5mb
+    VERT_FRAC     | n=19767 | coreMI_net=  +5.4mb (raw 135.5, z= +2.6, p= 0/10) | ODD->EVEN Dir_opt=  +4.6mb (b=5000) KN_opt= +14.7mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  -2.6mb (raw 181.9, z= -0.7, p= 7/10) | ODD->EVEN Dir_opt=  -0.2mb (b=5000) KN_opt=  +0.0mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net=+132.5mb (raw 253.8, z=+51.4, p= 0/10) | ODD->EVEN Dir_opt=+198.8mb (b= 150) KN_opt=+341.7mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net= +65.5mb (raw 186.8, z=+23.1, p= 0/10) | ODD->EVEN Dir_opt= +59.7mb (b=1200) KN_opt=+155.3mb
+
+  [2D + MULTI-LAG SCAN: WORD_COL_GRID_SEAM (ALL )]
+    LAG_1         | n=22556 | coreMI_net= +12.1mb (raw 133.2, z= +6.5, p= 0/10) | ODD->EVEN Dir_opt=  +7.0mb (b=5000) KN_opt= +17.0mb
+    LAG_2         | n=22071 | coreMI_net=  +8.1mb (raw 130.6, z= +3.3, p= 0/10) | ODD->EVEN Dir_opt=  +0.0mb (b=1000000000) KN_opt=  +0.0mb
+    LAG_3         | n=21586 | coreMI_net=  +0.4mb (raw 123.6, z= +0.1, p= 3/10) | ODD->EVEN Dir_opt=  +0.0mb (b=1000000000) KN_opt=  +0.0mb
+    LAG_5         | n=20619 | coreMI_net=  -5.5mb (raw 123.3, z= -2.0, p=10/10) | ODD->EVEN Dir_opt=  +0.0mb (b=5000) KN_opt=  -1.0mb
+    VERT_LEFT     | n=17086 | coreMI_net=+224.4mb (raw 367.1, z=+105.9, p= 0/10) | ODD->EVEN Dir_opt=+493.8mb (b=  60) KN_opt=+657.0mb
+    VERT_RIGHT    | n=17086 | coreMI_net= +12.3mb (raw 153.9, z= +4.7, p= 0/10) | ODD->EVEN Dir_opt=  +7.3mb (b=5000) KN_opt= +26.0mb
+    VERT_FRAC     | n=19767 | coreMI_net= +53.8mb (raw 184.6, z=+21.6, p= 0/10) | ODD->EVEN Dir_opt= +66.2mb (b= 400) KN_opt=+132.7mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  +5.3mb (raw 187.4, z= +1.1, p= 1/10) | ODD->EVEN Dir_opt=  +1.3mb (b=5000) KN_opt=  +2.3mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net= +13.3mb (raw 134.4, z= +7.1, p= 0/10) | ODD->EVEN Dir_opt=  +3.8mb (b=5000) KN_opt= +14.9mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net=  +4.6mb (raw 125.5, z= +1.8, p= 0/10) | ODD->EVEN Dir_opt=  +3.0mb (b=5000) KN_opt= +10.3mb
+
+  [2D + MULTI-LAG SCAN: WORD_STRIDE_INTERLEAVE_SEAM (ALL )]
+    LAG_1         | n=22556 | coreMI_net=  -6.2mb (raw 114.7, z= -2.0, p=10/10) | ODD->EVEN Dir_opt=  +0.4mb (b=5000) KN_opt=  +0.0mb
+    LAG_2         | n=22071 | coreMI_net=+238.9mb (raw 362.0, z=+98.2, p= 0/10) | ODD->EVEN Dir_opt=+601.7mb (b=  60) KN_opt=+765.0mb
+    LAG_3         | n=21586 | coreMI_net=  -3.2mb (raw 120.4, z= -1.4, p= 9/10) | ODD->EVEN Dir_opt=  -0.9mb (b=5000) KN_opt=  +0.7mb
+    LAG_5         | n=20619 | coreMI_net=  -1.5mb (raw 125.5, z= -0.5, p= 7/10) | ODD->EVEN Dir_opt=  +0.0mb (b=1000000000) KN_opt=  +2.5mb
+    VERT_LEFT     | n=17086 | coreMI_net=  +3.6mb (raw 146.7, z= +1.1, p= 2/10) | ODD->EVEN Dir_opt=  +1.7mb (b=5000) KN_opt=  +7.8mb
+    VERT_RIGHT    | n=17086 | coreMI_net=  +5.3mb (raw 147.5, z= +3.0, p= 0/10) | ODD->EVEN Dir_opt=  +4.0mb (b=5000) KN_opt= +10.9mb
+    VERT_FRAC     | n=19767 | coreMI_net=  +9.2mb (raw 139.9, z= +4.0, p= 0/10) | ODD->EVEN Dir_opt=  +3.0mb (b=5000) KN_opt= +12.8mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  +4.2mb (raw 188.1, z= +1.6, p= 1/10) | ODD->EVEN Dir_opt=  +0.9mb (b=5000) KN_opt=  +0.0mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net=  -4.0mb (raw 116.2, z= -1.3, p= 9/10) | ODD->EVEN Dir_opt=  +0.0mb (b=1000000000) KN_opt=  +0.0mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net=  -0.5mb (raw 119.7, z= -0.2, p= 6/10) | ODD->EVEN Dir_opt=  +0.9mb (b=5000) KN_opt=  +2.6mb
+
+  [2D + MULTI-LAG SCAN: HALF_STRIDE_CALIB (ALL )]
+    LAG_1         | n=22556 | coreMI_net= +98.5mb (raw 220.1, z=+32.9, p= 0/10) | ODD->EVEN Dir_opt=+209.9mb (b= 400) KN_opt=+339.9mb
+    LAG_2         | n=22071 | coreMI_net= +41.4mb (raw 163.7, z=+20.8, p= 0/10) | ODD->EVEN Dir_opt= +61.8mb (b=1200) KN_opt=+126.2mb
+    LAG_3         | n=21586 | coreMI_net= +26.5mb (raw 151.2, z=+10.3, p= 0/10) | ODD->EVEN Dir_opt= +34.5mb (b=1200) KN_opt= +82.5mb
+    LAG_5         | n=20619 | coreMI_net=  +6.9mb (raw 133.7, z= +4.7, p= 0/10) | ODD->EVEN Dir_opt=  +8.2mb (b=5000) KN_opt= +23.3mb
+    VERT_LEFT     | n=17086 | coreMI_net=  -3.5mb (raw 138.3, z= -1.1, p= 9/10) | ODD->EVEN Dir_opt=  +1.9mb (b=5000) KN_opt=  +3.2mb
+    VERT_RIGHT    | n=17086 | coreMI_net=  +2.2mb (raw 142.9, z= +0.8, p= 3/10) | ODD->EVEN Dir_opt=  +1.6mb (b=5000) KN_opt=  +6.5mb
+    VERT_FRAC     | n=19767 | coreMI_net=  -3.7mb (raw 127.2, z= -1.4, p=10/10) | ODD->EVEN Dir_opt=  +0.2mb (b=5000) KN_opt=  +2.1mb
+    HALF_STRIDE   | n=11399 | coreMI_net=+215.5mb (raw 398.5, z=+63.7, p= 0/10) | ODD->EVEN Dir_opt=+356.4mb (b= 150) KN_opt=+497.5mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net= +63.7mb (raw 185.1, z=+23.9, p= 0/10) | ODD->EVEN Dir_opt= +67.5mb (b=1200) KN_opt=+135.1mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net= +36.5mb (raw 157.6, z=+13.2, p= 0/10) | ODD->EVEN Dir_opt= +28.9mb (b=1200) KN_opt= +65.8mb
+
+  [2D + MULTI-LAG SCAN: WORD_BOUSTRO_BLOCK_SEAM (ALL )]
+    LAG_1         | n=22556 | coreMI_net= +68.9mb (raw 190.9, z=+25.1, p= 0/10) | ODD->EVEN Dir_opt= +67.0mb (b= 400) KN_opt=+157.4mb
+    LAG_2         | n=22071 | coreMI_net= +29.2mb (raw 152.9, z= +9.6, p= 0/10) | ODD->EVEN Dir_opt= +23.7mb (b=1200) KN_opt= +44.6mb
+    LAG_3         | n=21586 | coreMI_net= +23.2mb (raw 148.3, z=+12.3, p= 0/10) | ODD->EVEN Dir_opt= +22.7mb (b=1200) KN_opt= +58.6mb
+    LAG_5         | n=20619 | coreMI_net=  +8.3mb (raw 136.5, z= +3.8, p= 0/10) | ODD->EVEN Dir_opt=  +7.2mb (b=5000) KN_opt= +22.2mb
+    VERT_LEFT     | n=17086 | coreMI_net=  +8.0mb (raw 151.3, z= +2.5, p= 0/10) | ODD->EVEN Dir_opt=  +3.5mb (b=5000) KN_opt= +12.9mb
+    VERT_RIGHT    | n=17086 | coreMI_net=  +2.5mb (raw 144.1, z= +1.1, p= 1/10) | ODD->EVEN Dir_opt=  +5.5mb (b=5000) KN_opt= +12.5mb
+    VERT_FRAC     | n=19767 | coreMI_net=  +5.6mb (raw 136.0, z= +2.3, p= 0/10) | ODD->EVEN Dir_opt=  +4.7mb (b=5000) KN_opt= +14.4mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  -3.9mb (raw 179.0, z= -0.8, p= 8/10) | ODD->EVEN Dir_opt=  -0.2mb (b=5000) KN_opt=  +0.2mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net=+120.4mb (raw 241.6, z=+55.2, p= 0/10) | ODD->EVEN Dir_opt=+178.0mb (b= 400) KN_opt=+356.6mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net=+240.5mb (raw 361.3, z=+98.5, p= 0/10) | ODD->EVEN Dir_opt=+609.9mb (b=  60) KN_opt=+773.6mb
+
+  [2D + MULTI-LAG SCAN: LATIN_CATALOG_LIST_SEAM (ALL )]
+    LAG_1         | n=22556 | coreMI_net=  +1.6mb (raw 105.6, z= +1.2, p= 0/10) | ODD->EVEN Dir_opt=  -1.6mb (b=1200) KN_opt=  +0.0mb
+    LAG_2         | n=22071 | coreMI_net=  -0.7mb (raw 105.4, z= -0.3, p= 4/10) | ODD->EVEN Dir_opt=  +2.5mb (b=5000) KN_opt=  +1.0mb
+    LAG_3         | n=21586 | coreMI_net=  -1.3mb (raw 105.8, z= -0.9, p= 9/10) | ODD->EVEN Dir_opt=  +0.1mb (b=1200) KN_opt=  +0.0mb
+    LAG_5         | n=20619 | coreMI_net=  +1.7mb (raw 110.8, z= +0.9, p= 1/10) | ODD->EVEN Dir_opt=  +2.2mb (b=5000) KN_opt=  +0.0mb
+    VERT_LEFT     | n=17086 | coreMI_net=  +0.5mb (raw 118.6, z= +0.4, p= 3/10) | ODD->EVEN Dir_opt=  +1.7mb (b=1200) KN_opt=  +1.5mb
+    VERT_RIGHT    | n=17086 | coreMI_net=  -4.9mb (raw 114.6, z= -2.1, p=10/10) | ODD->EVEN Dir_opt=  +1.8mb (b=5000) KN_opt=  +0.0mb
+    VERT_FRAC     | n=19767 | coreMI_net=  -0.4mb (raw 109.9, z= -0.2, p= 6/10) | ODD->EVEN Dir_opt=  +1.7mb (b=1200) KN_opt=  +0.0mb
+    HALF_STRIDE   | n=11399 | coreMI_net=  +3.3mb (raw 150.3, z= +0.9, p= 1/10) | ODD->EVEN Dir_opt=  +1.1mb (b=5000) KN_opt=  +0.0mb
+    BOUSTRO_LAG1  | n=22556 | coreMI_net=  +0.8mb (raw 104.5, z= +0.5, p= 3/10) | ODD->EVEN Dir_opt=  +0.5mb (b=1200) KN_opt=  -0.8mb
+    BOUSTRO_BLK3  | n=22556 | coreMI_net=  -1.4mb (raw 103.0, z= -0.9, p= 8/10) | ODD->EVEN Dir_opt=  +2.1mb (b=1200) KN_opt=  -0.3mb
+
+=== PART 2.1: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY ===
+  REAL_CURRIER_B_ZL            | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT            | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  WORD_COL_GRID_SEAM           | H(E)=4.05b | I(M;E)=3435.8mb | I(P;M)=869.3mb | I(P;E|M)=122.1mb
+  WORD_STRIDE_INTERLEAVE_SEAM  | H(E)=4.05b | I(M;E)=3435.8mb | I(P;M)=872.1mb | I(P;E|M)=114.4mb
+  WORD_BOUSTRO_BLOCK_SEAM      | H(E)=4.05b | I(M;E)=3435.8mb | I(P;M)=878.2mb | I(P;E|M)=117.5mb
+  LATIN_CATALOG_LIST_SEAM      | H(E)=4.25b | I(M;E)=3369.5mb | I(P;M)=876.2mb | I(P;E|M)=165.3mb
+
+=== PART 2.2: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 W8 MODELS) ===
+  REAL_CURRIER_B_ZL            | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.45pp | XFol= +2.7 | PB_ex=1.16x( +6.5) PB_bd=1.16x( +6.6) | IB=1.07x( +3.1) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT            | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.31pp | XFol= +2.7 | PB_ex=1.16x( +8.7) PB_bd=1.16x( +7.4) | IB=1.08x( +5.5) | EP= 234/ 16(14.5x)
+  WORD_COL_GRID_SEAM           | h2=2.40b | TTR=0.629 Hap=65.5% H=11.09 inMI=4045 | R3=+2.09pp | XFol=+15.8 | PB_ex=1.54x(+18.0) PB_bd=1.49x(+16.1) | IB=1.27x( +5.9) | EP=  64/  3(23.1x)
+  WORD_STRIDE_INTERLEAVE_SEAM  | h2=2.40b | TTR=0.630 Hap=65.5% H=11.11 inMI=4045 | R3=+0.60pp | XFol=+23.6 | PB_ex=1.54x(+21.0) PB_bd=1.49x(+22.4) | IB=1.28x(+14.6) | EP=  71/  3(23.3x)
+  WORD_BOUSTRO_BLOCK_SEAM      | h2=2.40b | TTR=0.627 Hap=65.5% H=11.09 inMI=4044 | R3=+4.60pp | XFol=+53.8 | PB_ex=1.55x(+17.5) PB_bd=1.47x(+17.8) | IB=1.27x( +7.8) | EP=  71/  3(22.2x)
+  LATIN_CATALOG_LIST_SEAM      | h2=2.54b | TTR=0.766 Hap=66.1% H=12.36 inMI=4235 | R3=+0.34pp | XFol=+22.0 | PB_ex=1.66x(+30.3) PB_bd=1.64x(+31.3) | IB=1.26x( +6.9) | EP=  69/  3(24.9x)
+
+=== PART 2.3: CRYPTANALYTIC DISTINGUISHABILITY (coreMI1/2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL            | coreMI1_fol=+108.8mb (netLn=+91.4, raw=233.6) | coreMI2=+26.0mb | K3=1.39 | STEP4=0/15
+  REAL_CURRIER_B_IT            | coreMI1_fol=+101.5mb (netLn=+83.3, raw=228.7) | coreMI2=+25.1mb | K3=1.42 | STEP4=0/13
+  WORD_COL_GRID_SEAM           | coreMI1_fol=+26.1mb (netLn=+15.8, raw=144.2) | coreMI2=+23.7mb | K3=9.07 | STEP4=21/56
+  WORD_STRIDE_INTERLEAVE_SEAM  | coreMI1_fol= +4.8mb (netLn=-16.1, raw=122.4) | coreMI2=+245.7mb | K3=1.94 | STEP4=0/4
+  WORD_BOUSTRO_BLOCK_SEAM      | coreMI1_fol=+93.6mb (netLn=+62.0, raw=210.1) | coreMI2=+46.6mb | K3=1.05 | STEP4=0/2
+  LATIN_CATALOG_LIST_SEAM      | coreMI1_fol= +9.0mb (netLn= +2.9, raw=112.3) | coreMI2= +5.7mb | K3=5.14 | STEP4=0/1
+
+=== PART 2.4: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL            ALL     | V0=1.103x | V4=1.234x( 506/410.0, z=+4.1, d=+0.131x, p= 0/25) | EX=1.24 DP=1.30 DE=1.27 DPE=1.16
+  REAL_CURRIER_B_ZL            LAG_GE3 | V0=0.990x | V4=1.216x( 273/224.5, z=+2.7, d=+0.226x, p= 0/25) | EX=1.13 DP=1.09 DE=1.30 DPE=1.29
+  REAL_CURRIER_B_IT            ALL     | V0=1.111x | V4=1.232x( 437/354.8, z=+4.0, d=+0.121x, p= 1/25) | EX=1.21 DP=1.37 DE=1.25 DPE=1.18
+  REAL_CURRIER_B_IT            LAG_GE3 | V0=0.987x | V4=1.216x( 222/182.6, z=+2.4, d=+0.229x, p= 0/25) | EX=1.13 DP=1.02 DE=1.30 DPE=1.30
+  WORD_COL_GRID_SEAM           ALL     | V0=1.427x | V4=1.372x(1616/1177.9, z=+11.7, d=-0.055x, p=25/25) | EX=1.48 DP=1.28 DE=1.41 DPE=1.25
+  WORD_COL_GRID_SEAM           LAG_GE3 | V0=1.345x | V4=1.305x( 787/602.9, z=+6.2, d=-0.039x, p=19/25) | EX=1.45 DP=1.19 DE=1.32 DPE=1.21
+  WORD_STRIDE_INTERLEAVE_SEAM  ALL     | V0=1.446x | V4=1.390x(1618/1163.8, z=+14.7, d=-0.056x, p=23/25) | EX=1.51 DP=1.31 DE=1.32 DPE=1.35
+  WORD_STRIDE_INTERLEAVE_SEAM  LAG_GE3 | V0=1.252x | V4=1.294x( 763/589.8, z=+7.5, d=+0.042x, p= 5/25) | EX=1.27 DP=1.29 DE=1.36 DPE=1.28
+  WORD_BOUSTRO_BLOCK_SEAM      ALL     | V0=1.495x | V4=1.433x(1635/1140.9, z=+16.5, d=-0.062x, p=23/25) | EX=1.55 DP=1.33 DE=1.46 DPE=1.34
+  WORD_BOUSTRO_BLOCK_SEAM      LAG_GE3 | V0=1.282x | V4=1.214x( 702/578.3, z=+5.9, d=-0.068x, p=24/25) | EX=1.33 DP=1.04 DE=1.37 DPE=1.14
+  LATIN_CATALOG_LIST_SEAM      ALL     | V0=1.557x | V4=1.478x(2166/1465.2, z=+24.1, d=-0.079x, p=25/25) | EX=1.56 DP=1.52 DE=1.30 DPE=1.43
+  LATIN_CATALOG_LIST_SEAM      LAG_GE3 | V0=1.432x | V4=1.305x( 953/730.5, z=+9.0, d=-0.127x, p=25/25) | EX=1.42 DP=1.34 DE=1.09 DPE=1.24
+
+=== PART 2.5: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: WORD_COL_GRID_SEAM CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.927x V4=2.789x | EX=3.16x DP=2.89x DE=2.60x DPE=2.13x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.766x V4=1.901x | EX=1.94x DP=2.02x DE=1.74x DPE=1.81x
+    S3_SAME_LEAF_RV           | V0=1.340x V4=1.250x | EX=1.25x DP=1.37x DE=1.18x DPE=1.13x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.006x V4=0.985x | EX=1.01x DP=0.90x DE=1.04x DPE=1.02x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.531x V4=0.551x | EX=0.52x DP=0.42x DE=0.66x DPE=0.71x
+
+  [SPATIAL SCALE LADDER: WORD_STRIDE_INTERLEAVE_SEAM CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.703x V4=2.738x | EX=2.85x DP=2.90x DE=2.65x DPE=2.35x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.867x V4=1.884x | EX=2.04x DP=1.91x DE=1.87x DPE=1.56x
+    S3_SAME_LEAF_RV           | V0=1.321x V4=1.259x | EX=1.30x DP=1.39x DE=1.18x DPE=1.05x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.053x V4=1.005x | EX=1.01x DP=0.95x DE=1.05x DPE=1.02x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.508x V4=0.543x | EX=0.52x DP=0.40x DE=0.68x DPE=0.67x
+
+  [SPATIAL SCALE LADDER: WORD_BOUSTRO_BLOCK_SEAM CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.745x V4=2.581x | EX=2.93x DP=2.41x DE=2.59x DPE=2.19x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.836x V4=1.880x | EX=2.03x DP=1.97x DE=1.71x DPE=1.65x
+    S3_SAME_LEAF_RV           | V0=1.355x V4=1.297x | EX=1.33x DP=1.40x DE=1.23x DPE=1.15x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.020x V4=1.030x | EX=1.04x DP=0.93x DE=1.05x DPE=1.14x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.533x V4=0.558x | EX=0.52x DP=0.43x DE=0.69x DPE=0.69x
+
+  [SPATIAL SCALE LADDER: LATIN_CATALOG_LIST_SEAM CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=3.884x V4=3.192x | EX=3.65x DP=3.78x DE=2.51x DPE=2.36x
+    S2_SAME_FOL_DIFF_PARA     | V0=2.090x V4=2.117x | EX=2.17x DP=2.15x DE=2.22x DPE=1.88x
+    S3_SAME_LEAF_RV           | V0=1.509x V4=1.482x | EX=1.48x DP=1.62x DE=1.45x DPE=1.34x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.740x V4=0.831x | EX=0.79x DP=0.71x DE=0.96x DPE=0.94x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.455x V4=0.589x | EX=0.50x DP=0.49x DE=0.71x DPE=0.74x
+
+=== PART 2.6: SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16 vs 5x CHAIN_WORDS) ===
+  REAL_CURRIER_B_ZL            [BOTH ] | top1=0.745(ch 0.742, d=+0.003) diffM=0.732(d=-0.004) diffPE=0.671(d=-0.005)
+  REAL_CURRIER_B_ZL            [LEFT ] | top1=0.751(ch 0.739, d=+0.012) diffM=0.741(d=+0.010) diffPE=0.674(d=-0.015)
+  REAL_CURRIER_B_ZL            [RIGHT] | top1=0.748(ch 0.755, d=-0.007) diffM=0.738(d=-0.012) diffPE=0.695(d=-0.010)
+  REAL_CURRIER_B_IT            [BOTH ] | top1=0.741(ch 0.738, d=+0.004) diffM=0.729(d=+0.000) diffPE=0.666(d=-0.007)
+  REAL_CURRIER_B_IT            [LEFT ] | top1=0.755(ch 0.733, d=+0.021) diffM=0.737(d=+0.011) diffPE=0.680(d=-0.001)
+  REAL_CURRIER_B_IT            [RIGHT] | top1=0.750(ch 0.753, d=-0.003) diffM=0.736(d=-0.011) diffPE=0.699(d=-0.001)
+  WORD_COL_GRID_SEAM           [BOTH ] | top1=0.749(ch 0.729, d=+0.020) diffM=0.746(d=+0.017) diffPE=0.706(d=+0.024)
+  WORD_COL_GRID_SEAM           [LEFT ] | top1=0.755(ch 0.747, d=+0.008) diffM=0.754(d=+0.007) diffPE=0.700(d=-0.002)
+  WORD_COL_GRID_SEAM           [RIGHT] | top1=0.743(ch 0.753, d=-0.009) diffM=0.743(d=-0.009) diffPE=0.697(d=-0.002)
+  WORD_STRIDE_INTERLEAVE_SEAM  [BOTH ] | top1=0.735(ch 0.731, d=+0.004) diffM=0.734(d=+0.004) diffPE=0.693(d=+0.012)
+  WORD_STRIDE_INTERLEAVE_SEAM  [LEFT ] | top1=0.750(ch 0.746, d=+0.004) diffM=0.750(d=+0.004) diffPE=0.702(d=+0.006)
+  WORD_STRIDE_INTERLEAVE_SEAM  [RIGHT] | top1=0.759(ch 0.747, d=+0.012) diffM=0.757(d=+0.011) diffPE=0.710(d=+0.019)
+  WORD_BOUSTRO_BLOCK_SEAM      [BOTH ] | top1=0.775(ch 0.743, d=+0.031) diffM=0.756(d=+0.013) diffPE=0.713(d=+0.024)
+  WORD_BOUSTRO_BLOCK_SEAM      [LEFT ] | top1=0.764(ch 0.751, d=+0.013) diffM=0.758(d=+0.007) diffPE=0.710(d=+0.008)
+  WORD_BOUSTRO_BLOCK_SEAM      [RIGHT] | top1=0.774(ch 0.751, d=+0.023) diffM=0.762(d=+0.014) diffPE=0.723(d=+0.028)
+  LATIN_CATALOG_LIST_SEAM      [BOTH ] | top1=0.748(ch 0.736, d=+0.012) diffM=0.748(d=+0.013) diffPE=0.697(d=+0.013)
+  LATIN_CATALOG_LIST_SEAM      [LEFT ] | top1=0.782(ch 0.762, d=+0.021) diffM=0.781(d=+0.020) diffPE=0.727(d=+0.025)
+  LATIN_CATALOG_LIST_SEAM      [RIGHT] | top1=0.778(ch 0.765, d=+0.013) diffM=0.777(d=+0.012) diffPE=0.730(d=+0.031)
+
+=== PART 2.7: BLIND ODD -> EVEN SUMMARY (W7 D=0.75 + OPTIMAL BACKOFF + ABOVE-SEAM) ===
+  REAL_CURRIER_B_ZL            | OOV=18.2% | dH_w7(bg= -59.3, sm=+83.7, core= -64.4) | core_opt(Dir=+38.5, KN=+61.5, M|E=+77.2, M|M,E-E= +4.9)
+  REAL_CURRIER_B_IT            | OOV=18.7% | dH_w7(bg= -73.5, sm=+63.4, core= -65.2) | core_opt(Dir=+33.8, KN=+57.1, M|E=+69.0, M|M,E-E= +3.2)
+  WORD_COL_GRID_SEAM           | OOV=32.1% | dH_w7(bg=-185.9, sm=-194.3, core=-199.5) | core_opt(Dir= +7.7, KN=+20.2, M|E= +0.0, M|M,E-E= +6.9)
+  WORD_STRIDE_INTERLEAVE_SEAM  | OOV=31.7% | dH_w7(bg=-213.9, sm=-198.0, core=-271.7) | core_opt(Dir= +0.2, KN= +0.0, M|E= +0.0, M|M,E-E= +0.5)
+  WORD_BOUSTRO_BLOCK_SEAM      | OOV=32.1% | dH_w7(bg= -53.6, sm=-169.3, core= +21.7) | core_opt(Dir=+85.2, KN=+185.3, M|E= +0.0, M|M,E-E=+82.9)
+  LATIN_CATALOG_LIST_SEAM      | OOV=41.6% | dH_w7(bg=-227.3, sm=-269.6, core=-290.7) | core_opt(Dir= -0.9, KN= +0.0, M|E= +0.0, M|M,E-E= +0.4)
+  LATIN_CATALOG_ALPHA_CHECK    | OOV=41.2% | dH_w7(bg=+223.6, sm=-163.2, core=+943.9) | core_opt(Dir=+1077.4, KN=+1101.3, M|E=+30.9, M|M,E-E=+810.6)
+
+Done in 79.7s.

@@ -1,0 +1,70 @@
+=== PART 1A: ROUND-TRIP VERIFICATION OF 4 POSITIONAL/PAIR LATIN PLANTS (200 MESSAGES EACH) ===
+  PLANT_PARITY_EVEN_NULL  : 200/200 exact cleartext RT (authentic 15th-c Latin!)
+  PLANT_PARITY_ODD_NULL   : 200/200 exact cleartext RT (authentic 15th-c Latin!)
+  PLANT_2WORD_PAIR        : 200/200 exact cleartext RT (authentic 15th-c Latin!)
+  PLANT_K3_POS0_NULL      : 200/200 exact cleartext RT (authentic 15th-c Latin!)
+
+=== PART 1B: INTERIOR PARITY / POSITIONAL-NULL & 2-WORD PAIR DETECTORS (ZL & IT vs 4 PLANTS & SEAM) ===
+  REAL_CURRIER_B_ZL      | Lag2 EV= -2.5(-0.6) OD= +7.4(+1.6) | d1 IN=+12.4(+4.0) AC=+17.5(+6.2) | PB EV=1.26x OD=1.19x | K3_br0= -2.3(-0.4) oth= +6.6
+  REAL_CURRIER_B_IT      | Lag2 EV= +0.9(+0.2) OD= +3.9(+1.2) | d1 IN=+12.9(+4.0) AC=+11.0(+3.7) | PB EV=1.35x OD=1.11x | K3_br0= -1.0(-0.2) oth= +1.7
+  SEAM_ONLY              | Lag2 EV= +7.3(+1.8) OD= +2.7(+0.8) | d1 IN= +0.5(+0.1) AC= -2.6(-1.0) | PB EV=0.84x OD=0.90x | K3_br0= +2.4(+0.5) oth= +2.0
+  PLANT_PARITY_EVEN_NULL | Lag2 EV=-30.1(-7.5) OD=+37.2(+8.8) | d1 IN=-24.6(-7.0) AC= -9.2(-2.7) | PB EV=1.00x OD=2.77x | K3_br0= +3.3(+0.6) oth=+19.8
+  PLANT_PARITY_ODD_NULL  | Lag2 EV=+24.9(+4.7) OD=-19.8(-6.0) | d1 IN= -8.5(-2.5) AC=-17.6(-7.3) | PB EV=3.33x OD=1.12x | K3_br0=+28.5(+4.2) oth=+15.2
+  PLANT_2WORD_PAIR       | Lag2 EV=+19.0(+4.7) OD=+10.6(+2.7) | d1 IN=+56.0(+13.2) AC=+11.4(+3.2) | PB EV=1.08x OD=0.98x | K3_br0= +8.2(+1.6) oth= +6.5
+  PLANT_K3_POS0_NULL     | Lag2 EV=+10.5(+2.2) OD= +4.7(+1.6) | d1 IN=+11.8(+3.0) AC= +7.2(+2.6) | PB EV=1.14x OD=1.20x | K3_br0=+36.6(+5.4) oth= +9.7
+
+=== PART 2: FORENSIC DISSECTION OF LAST SURVIVING QUADRANT `Q2 (-y -> non-y)` ===
+
+  --- Q2 (-y -> non-y) Ablation Ladder (ZL) ---
+  ZL Q2 FULL                          (n=4710) | d1|fe= +12.9 mbit (z= +4.1) | R3=+2.87pp
+  ZL Q2 interior (drop w0 & w_last)   (n=3665) | d1|fe= +15.8 mbit (z= +4.4) | R3=+6.75pp
+  ZL Q2 drop len<=3                   (n=3434) | d1|fe= +10.0 mbit (z= +3.7) | R3=+4.85pp
+  ZL Q2 drop top-10 non-y             (n=3781) | d1|fe= +11.7 mbit (z= +3.3) | R3=+3.20pp
+  ZL Q2 drop top-20 bigrams           (n=4519) | d1|fe=  +5.7 mbit (z= +2.2) | R3=+0.64pp
+  ZL Q2 BOTH len>=5                   (n=2448) | d1|fe= +10.7 mbit (z= +2.6) | R3=+6.20pp
+  ZL Q2 drop w2 ends in -m (right margin) (n=4502) | d1|fe= +14.2 mbit (z= +5.0) | R3=+3.22pp
+  ZL Q2 ONLY w1 ends in -dy/-edy/-eedy (n=2362) | d1|fe= +19.1 mbit (z= +4.8) | R3=+1.77pp
+  ZL Q2 ONLY w1 ends in -ey/bare -y   (n=2348) | d1|fe=  +8.7 mbit (z= +2.2) | R3=+4.73pp
+  Top-15 PMI*count drivers of Q2 (-y -> non-y) in ZL:
+    shey         qokain       | count= 17 | PMI=+1.87 b | contrib=  31.7
+    shedy        qokaiin      | count= 17 | PMI=+1.56 b | contrib=  26.5
+    chedy        qol          | count= 13 | PMI=+1.35 b | contrib=  17.6
+    olky         dar          | count=  4 | PMI=+4.25 b | contrib=  17.0
+    qoky         daiin        | count=  7 | PMI=+2.36 b | contrib=  16.5
+    chey         kain         | count=  5 | PMI=+3.30 b | contrib=  16.5
+    okeey        l            | count=  5 | PMI=+3.10 b | contrib=  15.5
+    chedy        qokain       | count= 18 | PMI=+0.84 b | contrib=  15.0
+    qokedy       dal          | count=  7 | PMI=+2.05 b | contrib=  14.4
+    chey         tal          | count=  4 | PMI=+3.48 b | contrib=  13.9
+    y            cheol        | count=  4 | PMI=+2.92 b | contrib=  11.7
+    chedy        qokar        | count= 10 | PMI=+1.12 b | contrib=  11.2
+    qokeedy      lol          | count=  4 | PMI=+2.80 b | contrib=  11.2
+    cheey        raiin        | count=  4 | PMI=+2.56 b | contrib=  10.2
+    shedy        qol          | count=  8 | PMI=+1.16 b | contrib=   9.3
+
+  --- Q2 (-y -> non-y) Ablation Ladder (IT) ---
+  IT Q2 FULL                          (n=4651) | d1|fe= +15.9 mbit (z= +6.0) | R3=+3.79pp
+  IT Q2 interior (drop w0 & w_last)   (n=3645) | d1|fe= +18.0 mbit (z= +3.7) | R3=+7.15pp
+  IT Q2 drop len<=3                   (n=3528) | d1|fe= +12.4 mbit (z= +4.6) | R3=+5.71pp
+  IT Q2 drop top-10 non-y             (n=3812) | d1|fe= +10.0 mbit (z= +2.5) | R3=+4.60pp
+  IT Q2 drop top-20 bigrams           (n=4451) | d1|fe=  +6.1 mbit (z= +2.7) | R3=+1.33pp
+  IT Q2 BOTH len>=5                   (n=2511) | d1|fe= +10.1 mbit (z= +2.5) | R3=+6.49pp
+  IT Q2 drop w2 ends in -m (right margin) (n=4430) | d1|fe= +15.7 mbit (z= +5.4) | R3=+3.94pp
+  IT Q2 ONLY w1 ends in -dy/-edy/-eedy (n=2359) | d1|fe= +19.2 mbit (z= +5.0) | R3=+2.73pp
+  IT Q2 ONLY w1 ends in -ey/bare -y   (n=2292) | d1|fe= +11.6 mbit (z= +3.4) | R3=+4.71pp
+  Top-15 PMI*count drivers of Q2 (-y -> non-y) in IT:
+    shey         qokain       | count= 18 | PMI=+1.94 b | contrib=  34.9
+    shedy        qokaiin      | count= 18 | PMI=+1.62 b | contrib=  29.2
+    chedy        qol          | count= 14 | PMI=+1.31 b | contrib=  18.3
+    chey         kain         | count=  5 | PMI=+3.00 b | contrib=  15.0
+    chedy        qokain       | count= 18 | PMI=+0.81 b | contrib=  14.6
+    qoky         daiin        | count=  6 | PMI=+2.16 b | contrib=  12.9
+    shedy        qokal        | count= 10 | PMI=+1.14 b | contrib=  11.4
+    qokedy       dal          | count=  6 | PMI=+1.87 b | contrib=  11.2
+    qokeedy      qokar        | count=  7 | PMI=+1.55 b | contrib=  10.8
+    chedy        qokar        | count= 10 | PMI=+1.08 b | contrib=  10.8
+    qokeedy      lol          | count=  4 | PMI=+2.68 b | contrib=  10.7
+    sheey        qokain       | count=  7 | PMI=+1.51 b | contrib=  10.6
+    chey         qol          | count=  8 | PMI=+1.29 b | contrib=  10.3
+    shedy        qol          | count=  9 | PMI=+1.15 b | contrib=  10.3
+    sheey        or           | count=  4 | PMI=+2.47 b | contrib=   9.9

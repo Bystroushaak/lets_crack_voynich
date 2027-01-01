@@ -1,0 +1,257 @@
+=== ASTROLAB LAB W11: 1G-SEAM/LOOKAHEAD FORENSIC AUDIT & 3 REVERSIBLE COMPACT-LEMMA LATIN ENCODERS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words
+
+=== PART 1A: 1-GLYPH SEAM + ANTI-AA SURROGATE ATTRIBUTION ON REAL CURRIER B (ZERO M->M TABLE) ===
+  [AA/ABA] REAL_CURRIER_B_ZL       : AA=0.92% | ABA=1.02% (ratio AA/ABA=0.90x)
+  [AA/ABA] REAL_CURRIER_B_IT       : AA=0.92% | ABA=0.95% (ratio AA/ABA=0.97x)
+  [AA/ABA] 1G_SEAM_ALLOW_AA_FOL    : AA=0.69% | ABA=0.62% (ratio AA/ABA=1.12x)
+  [AA/ABA] 1G_SEAM_NO_AA_FOL       : AA=0.01% | ABA=0.71% (ratio AA/ABA=0.01x)
+  [AA/ABA] 1G_SEAM_NO_AA_PARA      : AA=0.01% | ABA=1.05% (ratio AA/ABA=0.01x)
+
+  [Part 1A Diagnostic: R3, EP, coreMI1_netLn, K3, STEP4 for Allow-AA vs No-AA Fol vs No-AA Para]
+  1G_SEAM_ALLOW_AA_FOL       | h2=2.00b | TTR=0.494 Hap=67.9% H= 9.79 inMI=3510 | R3=+2.32pp | XFol= +2.0 | PB_ex=1.06x( +2.5) PB_bd=1.04x( +1.5) | IB=0.98x( -1.9) | EP= 224/ 10(23.3x)
+  1G_SEAM_ALLOW_AA_FOL       | coreMI1_fol=+24.8mb (netLn=+24.4, raw=150.3) | coreMI2= +2.1mb | K3=0.55 | STEP4=0/2
+  1G_SEAM_NO_AA_PARA         | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+2.66pp | XFol= +3.1 | PB_ex=1.15x( +6.0) PB_bd=1.16x( +6.0) | IB=1.08x( +2.7) | EP= 192/ 11(16.7x)
+  1G_SEAM_NO_AA_PARA         | coreMI1_fol=+22.6mb (netLn=+19.9, raw=146.9) | coreMI2= +6.0mb | K3=1.27 | STEP4=0/4
+
+Compact lemma inventory: 802 total 100%-real-B cores across 105k Latin words (13,130 unique forms)
+
+=== ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN PASSAGES EACH) ===
+  COMPACT_LEMMA_FULL1G_NOAA     : 200/200 EXACT RT | 0% CANON_A leak | sample=['todaihxiin', 'cheefy', 'okeeolkchar', 'airorlchm', 'otedy', 'ykeshl']
+  COMPACT_LEMMA_LOOKAHEAD_E     : 200/200 EXACT RT | 0% CANON_A leak | sample=['todaihxair', 'cheefy', 'okeeolkchr', 'airorlchin', 'qotedy', 'qokeshiin']
+  COMPACT_LEMMA_SEAM_AND_POS_E  : 200/200 EXACT RT | 0% CANON_A leak | sample=['todaihxiin', 'cheefedy', 'okeeolkchain', 'oairorlchiin', 'otedy', 'qokesheedy']
+  Generated COMPACT_LEMMA_FULL1G_NOAA     : {'tokens': 23041, 'vocab_types': 7485, 'M_cores': 717, 'bare_P_pct': 48.7, 'AA_pct': 0.0, 'ABA_pct': 0.51}
+  Generated COMPACT_LEMMA_LOOKAHEAD_E     : {'tokens': 23041, 'vocab_types': 7443, 'M_cores': 717, 'bare_P_pct': 63.3, 'AA_pct': 0.0, 'ABA_pct': 0.27}
+  Generated COMPACT_LEMMA_SEAM_AND_POS_E  : {'tokens': 23041, 'vocab_types': 8100, 'M_cores': 717, 'bare_P_pct': 50.0, 'AA_pct': 0.0, 'ABA_pct': 0.03}
+
+=== PART 1B: RIGHT-NEIGHBOR LOOKAHEAD & LEFT-NEIGHBOR AUDIT ON LAG>=3 DE > EX (BODY_ONLY, 200x NULL) ===
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: REAL_CURRIER_B_ZL] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=42/186): P(E=E|sameRFG)=47.6% vs diff=48.4% (d= -0.8pp, net= -3.0pp, z=-0.31, p=122/200) | S8 d= +2.8pp (z=+0.05, p= 96/200)
+              | P=P only(30/130): same=53.3% vs diff=57.7% (d= -4.4pp) | FOL-EXCESS SAME_RFG: EX=1.47x DE=1.68x | DIFF_RFG: EX=1.26x DE=1.22x
+              | LEFT (n=76/175): P(P=P|sameL8)=69.7% vs diff=70.9% (d= -1.1pp, net= -2.0pp, z=-0.24, p=120/200) | fineE d= -1.5pp
+    ALL_CORES | RIGHT(n=4631/19849): P(E=E|sameRFG)=28.8% vs diff=22.1% (d= +6.7pp, net= +6.3pp, z=+8.05, p=  0/200) | S8 d= +8.2pp (z=+7.58, p=  0/200)
+              | LEFT (n=6160/18357): P(P=P|sameL8)=62.7% vs diff=51.2% (d=+11.5pp, net=+10.3pp, z=+9.65, p=  0/200) | fineE d=+12.5pp
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: REAL_CURRIER_B_IT] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=31/162): P(E=E|sameRFG)=38.7% vs diff=48.1% (d= -9.4pp, net=-10.0pp, z=-0.96, p=164/200) | S8 d=-10.4pp (z=-1.18, p=176/200)
+              | P=P only(20/121): same=45.0% vs diff=56.2% (d=-11.2pp) | FOL-EXCESS SAME_RFG: EX=1.17x DE=1.61x | DIFF_RFG: EX=1.35x DE=1.37x
+              | LEFT (n=58/133): P(P=P|sameL8)=79.3% vs diff=74.4% (d= +4.9pp, net= +5.4pp, z=+0.61, p= 55/200) | fineE d=+12.1pp
+    ALL_CORES | RIGHT(n=4491/18850): P(E=E|sameRFG)=29.2% vs diff=22.2% (d= +7.0pp, net= +6.7pp, z=+8.06, p=  0/200) | S8 d= +8.4pp (z=+8.44, p=  0/200)
+              | LEFT (n=5805/17218): P(P=P|sameL8)=62.9% vs diff=51.6% (d=+11.3pp, net=+10.1pp, z=+9.48, p=  0/200) | fineE d=+11.3pp
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: 1G_SEAM_NO_AA] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=25/147): P(E=E|sameRFG)=48.0% vs diff=49.7% (d= -1.7pp, net= -3.3pp, z=-0.29, p=118/200) | S8 d= +6.9pp (z=+0.42, p= 66/200)
+              | P=P only(22/109): same=50.0% vs diff=58.7% (d= -8.7pp) | FOL-EXCESS SAME_RFG: EX=1.53x DE=1.37x | DIFF_RFG: EX=1.26x DE=0.96x
+              | LEFT (n=50/140): P(P=P|sameL8)=82.0% vs diff=74.3% (d= +7.7pp, net= +7.1pp, z=+0.85, p= 43/200) | fineE d= +9.0pp
+    ALL_CORES | RIGHT(n=3504/17714): P(E=E|sameRFG)=24.5% vs diff=20.3% (d= +4.2pp, net= +4.3pp, z=+4.89, p=  0/200) | S8 d= +7.1pp (z=+7.03, p=  0/200)
+              | LEFT (n=4787/17372): P(P=P|sameL8)=62.2% vs diff=50.8% (d=+11.4pp, net=+10.0pp, z=+9.28, p=  0/200) | fineE d=+11.4pp
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: COMPACT_LEMMA_FULL1G_NOAA] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=147/854): P(E=E|sameRFG)=45.6% vs diff=41.9% (d= +3.7pp, net= +5.4pp, z=+1.05, p= 29/200) | S8 d= +5.7pp (z=+1.42, p= 15/200)
+              | P=P only(90/529): same=41.1% vs diff=41.6% (d= -0.5pp) | FOL-EXCESS SAME_RFG: EX=1.55x DE=1.47x | DIFF_RFG: EX=1.40x DE=1.28x
+              | LEFT (n=182/786): P(P=P|sameL8)=78.6% vs diff=65.3% (d=+13.3pp, net=+14.5pp, z=+3.32, p=  0/200) | fineE d=+10.2pp
+    ALL_CORES | RIGHT(n=937/3643): P(E=E|sameRFG)=84.5% vs diff=72.9% (d=+11.6pp, net=+11.1pp, z=+5.33, p=  0/200) | S8 d=+10.8pp (z=+5.20, p=  0/200)
+              | LEFT (n=856/3717): P(P=P|sameL8)=77.9% vs diff=45.8% (d=+32.2pp, net=+32.2pp, z=+15.71, p=  0/200) | fineE d=+31.1pp
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: COMPACT_LEMMA_LOOKAHEAD_E] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=94/907): P(E=E|sameRFG)=43.6% vs diff=20.0% (d=+23.7pp, net=+24.1pp, z=+5.55, p=  0/200) | S8 d=+24.1pp (z=+5.43, p=  0/200)
+              | P=P only(80/725): same=41.2% vs diff=21.2% (d=+20.0pp) | FOL-EXCESS SAME_RFG: EX=2.14x DE=0.77x | DIFF_RFG: EX=1.50x DE=1.39x
+              | LEFT (n=217/751): P(P=P|sameL8)=87.6% vs diff=76.7% (d=+10.9pp, net=+11.9pp, z=+3.36, p=  0/200) | fineE d=+10.3pp
+    ALL_CORES | RIGHT(n=549/4031): P(E=E|sameRFG)=81.2% vs diff=26.0% (d=+55.2pp, net=+52.6pp, z=+22.50, p=  0/200) | S8 d=+55.4pp (z=+22.85, p=  0/200)
+              | LEFT (n=961/3612): P(P=P|sameL8)=68.1% vs diff=55.9% (d=+12.2pp, net=+12.6pp, z=+6.05, p=  0/200) | fineE d= +9.2pp
+
+  [PART 1B LAG>=3 LOOKAHEAD AUDIT: COMPACT_LEMMA_SEAM_AND_POS_E] (BODY_ONLY, n_perm=200)
+    V4_KEEP   | RIGHT(n=137/864): P(E=E|sameRFG)=24.1% vs diff=17.1% (d= +7.0pp, net= +7.1pp, z=+1.81, p=  5/200) | S8 d=+12.1pp (z=+2.58, p=  1/200)
+              | P=P only(94/519): same=25.5% vs diff=18.5% (d= +7.0pp) | FOL-EXCESS SAME_RFG: EX=2.12x DE=1.45x | DIFF_RFG: EX=1.25x DE=1.26x
+              | LEFT (n=164/804): P(P=P|sameL8)=80.5% vs diff=65.8% (d=+14.7pp, net=+15.4pp, z=+3.53, p=  0/200) | fineE d=+10.1pp
+    ALL_CORES | RIGHT(n=709/3871): P(E=E|sameRFG)=26.7% vs diff=20.1% (d= +6.5pp, net= +6.5pp, z=+3.38, p=  0/200) | S8 d=+11.9pp (z=+5.57, p=  0/200)
+              | LEFT (n=781/3792): P(P=P|sameL8)=81.3% vs diff=47.9% (d=+33.4pp, net=+33.1pp, z=+16.34, p=  0/200) | fineE d=+28.2pp
+  [Part 1 finished at 39.0s]
+
+=== PART 2.1: em-seam-strict-first-glyph-wall & FWD/BWD ANATOMY ===
+
+  [SEAM ANATOMY: REAL_CURRIER_B_ZL] (n_all=20592, bare P=='' 11023 (53.5%), pref P!='' 9569 (46.5%))
+    ALL       : dH(M|E8)= +77.2mb (fineE22= +69.9mb) | dH(M|M,E-E)= +4.9mb | dH(M|P,E-P)=+55.2mb (dH(M|P)=+509.0mb)
+    P == ''   : dH(M|E8)=+141.6mb (fineE22=+145.7mb) | dH(M|M,E-E)= +2.8mb
+    P != ''   : uncond dH(M|E8)= +14.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.4mb, dH(M|P)=+261.7mb) | dH(M|P,M,E-P,E)= +1.2mb
+    HEAD vs IN: ALL  head|P,E-P=+118.9mb | M|P,hd,E-P,hd= -0.2mb
+                P='' head|E    =+230.0mb | M|hd,E-hd    = -2.6mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11023):+141.6 | qo(3531):+10.6 | o(4067): +5.4 | y(499):-21.5 | d(287): +0.0 | l(934):+23.8 | r(116):+26.6 | s(79): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+77.2  dH(P_t|E_t-1)=+108.0  dH(P_t|M_t-1)=+57.7  dH(P_t|M,E-E)= +9.4
+                BWD dH(M_t-1|P_t)=+35.5  dH(E_t-1|P_t)=+108.1  dH(E_t-1|M_t)=+126.4  dH(M_t-1|M_t,P_t-P_t)=+17.4  dH(M_t-1|M_t,E_t-1-E_t-1)=+10.0
+
+  [SEAM ANATOMY: REAL_CURRIER_B_IT] (n_all=20318, bare P=='' 10606 (52.2%), pref P!='' 9712 (47.8%))
+    ALL       : dH(M|E8)= +69.0mb (fineE22= +63.0mb) | dH(M|M,E-E)= +3.2mb | dH(M|P,E-P)=+46.8mb (dH(M|P)=+507.0mb)
+    P == ''   : dH(M|E8)=+120.0mb (fineE22=+126.3mb) | dH(M|M,E-E)= -0.6mb
+    P != ''   : uncond dH(M|E8)= +13.6mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.5mb, dH(M|P)=+257.8mb) | dH(M|P,M,E-P,E)= +1.4mb
+    HEAD vs IN: ALL  head|P,E-P=+105.9mb | M|P,hd,E-P,hd= -0.3mb
+                P='' head|E    =+207.4mb | M|hd,E-hd    = -0.2mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(10606):+120.0 | qo(3527): +7.9 | o(4130): +4.5 | y(537): -6.1 | d(272): +0.0 | l(978):+41.1 | r(122): +0.0 | s(84): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+69.0  dH(P_t|E_t-1)=+108.5  dH(P_t|M_t-1)=+56.2  dH(P_t|M,E-E)= +9.9
+                BWD dH(M_t-1|P_t)=+33.1  dH(E_t-1|P_t)=+109.2  dH(E_t-1|M_t)=+115.4  dH(M_t-1|M_t,P_t-P_t)=+15.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +7.8
+
+  [SEAM ANATOMY: 1G_SEAM_NO_AA] (n_all=20592, bare P=='' 10962 (53.2%), pref P!='' 9630 (46.8%))
+    ALL       : dH(M|E8)= +51.9mb (fineE22= +43.5mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)=+41.1mb (dH(M|P)=+504.5mb)
+    P == ''   : dH(M|E8)=+115.7mb (fineE22= +96.8mb) | dH(M|M,E-E)= +0.0mb
+    P != ''   : uncond dH(M|E8)=  +9.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+275.4mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+113.0mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    =+240.8mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P= -0.7mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(10962):+115.7 | qo(3517): -1.8 | o(4045): +2.6 | y(534): +2.2 | d(352): +0.0 | l(926): +7.0 | r(119): +0.0 | s(78): -0.3
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+51.9  dH(P_t|E_t-1)=+94.4  dH(P_t|M_t-1)=+16.0  dH(P_t|M,E-E)= +0.0
+                BWD dH(M_t-1|P_t)= +9.3  dH(E_t-1|P_t)=+94.0  dH(E_t-1|M_t)=+94.3  dH(M_t-1|M_t,P_t-P_t)= +1.4  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.0
+
+  [SEAM ANATOMY: COMPACT_LEMMA_FULL1G_NOAA] (n_all=20592, bare P=='' 10365 (50.3%), pref P!='' 10227 (49.7%))
+    ALL       : dH(M|E8)=  +6.5mb (fineE22=  +3.3mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)=+42.7mb (dH(M|P)=+803.0mb)
+    P == ''   : dH(M|E8)=+130.2mb (fineE22= +75.8mb) | dH(M|M,E-E)= +1.0mb
+    P != ''   : uncond dH(M|E8)=+104.1mb | COND ON P dH(M|P,E8-P)= +7.5mb (fineE22= -0.8mb, dH(M|P)=+790.7mb) | dH(M|P,M,E-P,E)= -0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+115.4mb | M|P,hd,E-P,hd= +1.5mb
+                P='' head|E    =+196.7mb | M|hd,E-hd    = +2.1mb
+                P!='' head|P,E-P=+38.8mb | M|P,hd,E-P,hd= +2.0mb
+    PER-P dH(M|E8): BARE(10365):+130.2 | qo(3608):+22.1 | o(4363):+82.6 | y(243):+24.1 | d(953):+67.2 | l(754):+26.8 | r(191):+20.2 | s(115):-294.3
+    FWD vs BWD: FWD dH(M_t|E_t-1)= +6.5  dH(P_t|E_t-1)=+266.8  dH(P_t|M_t-1)=+63.3  dH(P_t|M,E-E)= -1.5
+                BWD dH(M_t-1|P_t)=+48.7  dH(E_t-1|P_t)=+266.4  dH(E_t-1|M_t)= +0.0  dH(M_t-1|M_t,P_t-P_t)= +0.4  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.5
+
+  [SEAM ANATOMY: COMPACT_LEMMA_LOOKAHEAD_E] (n_all=20592, bare P=='' 13018 (63.2%), pref P!='' 7574 (36.8%))
+    ALL       : dH(M|E8)=+132.6mb (fineE22=+102.6mb) | dH(M|M,E-E)=+17.9mb | dH(M|P,E-P)=+103.6mb (dH(M|P)=+799.3mb)
+    P == ''   : dH(M|E8)=+220.8mb (fineE22=+173.9mb) | dH(M|M,E-E)=+36.6mb
+    P != ''   : uncond dH(M|E8)= +49.8mb | COND ON P dH(M|P,E8-P)= +0.7mb (fineE22= +0.7mb, dH(M|P)=+889.5mb) | dH(M|P,M,E-P,E)= +5.8mb
+    HEAD vs IN: ALL  head|P,E-P=+202.2mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    =+337.1mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P= -0.5mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(13018):+220.8 | qo(2491): -1.7 | o(3318):+23.9 | y(468):+14.3 | d(561): +3.3 | l(495):+31.4 | r(135):+144.6 | s(106): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+132.6  dH(P_t|E_t-1)=+92.0  dH(P_t|M_t-1)= -1.4  dH(P_t|M,E-E)=+49.2
+                BWD dH(M_t-1|P_t)=+14.7  dH(E_t-1|P_t)=+92.0  dH(E_t-1|M_t)=+121.5  dH(M_t-1|M_t,P_t-P_t)= -0.2  dH(M_t-1|M_t,E_t-1-E_t-1)= +7.1
+
+  [SEAM ANATOMY: COMPACT_LEMMA_SEAM_AND_POS_E] (n_all=20592, bare P=='' 10663 (51.8%), pref P!='' 9929 (48.2%))
+    ALL       : dH(M|E8)=  +3.3mb (fineE22=  +1.7mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)=+43.0mb (dH(M|P)=+794.9mb)
+    P == ''   : dH(M|E8)=+125.6mb (fineE22= +68.6mb) | dH(M|M,E-E)= +0.0mb
+    P != ''   : uncond dH(M|E8)= +94.9mb | COND ON P dH(M|P,E8-P)= +9.3mb (fineE22= +3.9mb, dH(M|P)=+766.9mb) | dH(M|P,M,E-P,E)= -0.2mb
+    HEAD vs IN: ALL  head|P,E-P=+114.8mb | M|P,hd,E-P,hd= +1.3mb
+                P='' head|E    =+202.1mb | M|hd,E-hd    = +1.4mb
+                P!='' head|P,E-P=+31.0mb | M|P,hd,E-P,hd= +3.2mb
+    PER-P dH(M|E8): BARE(10663):+125.6 | qo(3209):+19.6 | o(4729):+68.4 | y(233): +4.9 | d(842):+60.2 | l(628):+25.6 | r(202):+42.1 | s(86):-295.5
+    FWD vs BWD: FWD dH(M_t|E_t-1)= +3.3  dH(P_t|E_t-1)=+279.5  dH(P_t|M_t-1)=+15.3  dH(P_t|M,E-E)= +0.0
+                BWD dH(M_t-1|P_t)=+28.8  dH(E_t-1|P_t)=+279.3  dH(E_t-1|M_t)= +0.0  dH(M_t-1|M_t,P_t-P_t)= +0.9  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.3
+
+=== PART 2.2: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY ===
+  REAL_CURRIER_B_ZL          | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT          | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  1G_SEAM_NO_AA              | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  COMPACT_LEMMA_FULL1G_NOAA  | H(E)=3.66b | I(M;E)=1615.9mb | I(P;M)=975.0mb | I(P;E|M)=264.0mb
+  COMPACT_LEMMA_LOOKAHEAD_E  | H(E)=4.01b | I(M;E)=1280.7mb | I(P;M)=943.6mb | I(P;E|M)=153.3mb
+  COMPACT_LEMMA_SEAM_AND_POS_E | H(E)=4.01b | I(M;E)=1241.0mb | I(P;M)=944.9mb | I(P;E|M)=285.8mb
+
+=== PART 2.3: 9-WALL ENVELOPE + E->P SEAM ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.68pp | XFol= +2.3 | PB_ex=1.15x( +5.1) PB_bd=1.16x( +5.0) | IB=1.07x( +3.4) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.64pp | XFol= +2.2 | PB_ex=1.15x( +6.0) PB_bd=1.16x( +7.6) | IB=1.07x( +3.7) | EP= 234/ 16(14.5x)
+  1G_SEAM_NO_AA              | h2=2.00b | TTR=0.494 Hap=67.9% H= 9.79 inMI=3510 | R3=+2.29pp | XFol= +2.7 | PB_ex=1.00x( +0.1) PB_bd=1.00x( -0.2) | IB=1.00x( -0.2) | EP= 222/  9(23.8x)
+  COMPACT_LEMMA_FULL1G_NOAA  | h2=2.22b | TTR=0.635 Hap=64.6% H=11.09 inMI=3580 | R3=+2.88pp | XFol=+21.1 | PB_ex=1.60x(+22.5) PB_bd=1.61x(+32.1) | IB=1.25x(+13.6) | EP= 336/  3(122.3x)
+  COMPACT_LEMMA_LOOKAHEAD_E  | h2=2.25b | TTR=0.711 Hap=58.4% H=11.46 inMI=3889 | R3=+2.75pp | XFol= +5.3 | PB_ex=1.48x(+14.4) PB_bd=1.51x(+15.0) | IB=1.28x(+14.6) | EP= 246/  3(70.5x)
+  COMPACT_LEMMA_SEAM_AND_POS_E | h2=2.26b | TTR=0.752 Hap=61.1% H=11.77 inMI=3797 | R3=+3.29pp | XFol= +4.2 | PB_ex=1.29x( +8.3) PB_bd=1.34x(+12.5) | IB=1.30x(+12.7) | EP= 347/  3(121.5x)
+
+=== PART 2.4: CRYPTANALYTIC DISTINGUISHABILITY (coreMI1/2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL          | coreMI1_fol=+108.7mb (netLn=+92.8, raw=233.6) | coreMI2=+25.7mb | K3=1.39 | STEP4=0/15
+  REAL_CURRIER_B_IT          | coreMI1_fol=+103.4mb (netLn=+84.6, raw=228.7) | coreMI2=+24.2mb | K3=1.42 | STEP4=0/13
+  1G_SEAM_NO_AA              | coreMI1_fol=+27.8mb (netLn=+25.6, raw=150.4) | coreMI2= +4.0mb | K3=1.00 | STEP4=0/4
+  COMPACT_LEMMA_FULL1G_NOAA  | coreMI1_fol=+10.2mb (netLn= +0.1, raw=149.2) | coreMI2=+16.3mb | K3=2.46 | STEP4=0/6
+  COMPACT_LEMMA_LOOKAHEAD_E  | coreMI1_fol= +9.3mb (netLn= -2.5, raw=149.2) | coreMI2=+13.8mb | K3=1.80 | STEP4=0/1
+  COMPACT_LEMMA_SEAM_AND_POS_E | coreMI1_fol=+10.8mb (netLn= -1.3, raw=149.2) | coreMI2=+13.8mb | K3=0.00 | STEP4=0/0
+
+=== PART 2.5: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL          ALL     | V0=1.104x | V4=1.246x(  506/ 406.1, z=+3.5, d=+0.143x, p= 0/25) | EX=1.22 DP=1.34 DE=1.30 DPE=1.18
+  REAL_CURRIER_B_ZL          LAG_GE3 | V0=0.983x | V4=1.214x(  273/ 225.0, z=+2.2, d=+0.230x, p= 0/25) | EX=1.12 DP=1.08 DE=1.33 DPE=1.27
+  REAL_CURRIER_B_IT          ALL     | V0=1.104x | V4=1.224x(  437/ 357.1, z=+4.0, d=+0.120x, p= 0/25) | EX=1.17 DP=1.42 DE=1.27 DPE=1.17
+  REAL_CURRIER_B_IT          LAG_GE3 | V0=0.974x | V4=1.194x(  222/ 186.0, z=+2.1, d=+0.219x, p= 0/25) | EX=1.08 DP=1.12 DE=1.32 DPE=1.23
+  1G_SEAM_NO_AA              ALL     | V0=1.004x | V4=0.905x(  341/ 377.0, z=-1.7, d=-0.100x, p=25/25) | EX=0.97 DP=0.69 DE=0.91 DPE=0.89
+  1G_SEAM_NO_AA              LAG_GE3 | V0=1.036x | V4=1.013x(  205/ 202.3, z=+0.1, d=-0.023x, p=13/25) | EX=1.22 DP=0.78 DE=0.93 DPE=0.93
+  COMPACT_LEMMA_FULL1G_NOAA  ALL     | V0=1.509x | V4=1.362x( 2374/1743.4, z=+16.7, d=-0.147x, p=25/25) | EX=1.42 DP=1.58 DE=1.35 DPE=1.17
+  COMPACT_LEMMA_FULL1G_NOAA  LAG_GE3 | V0=1.441x | V4=1.248x( 1140/ 913.2, z=+6.2, d=-0.193x, p=25/25) | EX=1.35 DP=1.32 DE=1.23 DPE=1.13
+  COMPACT_LEMMA_LOOKAHEAD_E  ALL     | V0=1.417x | V4=1.362x( 2374/1743.4, z=+16.7, d=-0.056x, p=23/25) | EX=1.52 DP=1.53 DE=1.33 DPE=1.30
+  COMPACT_LEMMA_LOOKAHEAD_E  LAG_GE3 | V0=1.417x | V4=1.248x( 1140/ 913.2, z=+6.2, d=-0.169x, p=25/25) | EX=1.50 DP=1.00 DE=1.25 DPE=1.09
+  COMPACT_LEMMA_SEAM_AND_POS_E ALL     | V0=1.228x | V4=1.362x( 2374/1743.4, z=+16.7, d=+0.134x, p= 0/25) | EX=1.34 DP=1.52 DE=1.36 DPE=1.34
+  COMPACT_LEMMA_SEAM_AND_POS_E LAG_GE3 | V0=1.210x | V4=1.248x( 1140/ 913.2, z=+6.2, d=+0.039x, p= 5/25) | EX=1.32 DP=1.49 DE=1.22 DPE=1.23
+
+=== PART 2.6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: 1G_SEAM_NO_AA CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.888x V4=1.557x | EX=2.50x DP=1.17x DE=1.28x DPE=1.21x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.653x V4=1.673x | EX=1.93x DP=1.77x DE=1.55x DPE=1.58x
+    S3_SAME_LEAF_RV           | V0=1.271x V4=1.231x | EX=1.25x DP=1.27x DE=1.22x DPE=1.21x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.159x V4=1.187x | EX=1.16x DP=1.29x DE=1.15x DPE=1.22x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.805x V4=0.755x | EX=0.67x DP=0.63x DE=0.80x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: COMPACT_LEMMA_FULL1G_NOAA CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=3.041x V4=2.177x | EX=2.99x DP=2.77x DE=1.96x DPE=1.68x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.657x V4=1.481x | EX=1.76x DP=1.78x DE=1.31x DPE=1.40x
+    S3_SAME_LEAF_RV           | V0=1.318x V4=1.304x | EX=1.47x DP=1.45x DE=1.18x DPE=1.30x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.165x V4=1.113x | EX=1.18x DP=1.18x DE=1.07x DPE=1.09x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.572x V4=0.822x | EX=0.63x DP=0.63x DE=0.91x DPE=0.91x
+
+  [SPATIAL SCALE LADDER: COMPACT_LEMMA_LOOKAHEAD_E CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.458x V4=2.177x | EX=3.03x DP=1.73x DE=2.15x DPE=1.82x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.460x V4=1.481x | EX=1.65x DP=1.44x DE=1.47x DPE=1.41x
+    S3_SAME_LEAF_RV           | V0=1.279x V4=1.304x | EX=1.45x DP=1.34x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.140x V4=1.113x | EX=1.17x DP=1.06x DE=1.10x DPE=1.12x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.721x V4=0.822x | EX=0.67x DP=0.62x DE=0.85x DPE=0.89x
+
+  [SPATIAL SCALE LADDER: COMPACT_LEMMA_SEAM_AND_POS_E CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.158x V4=2.177x | EX=3.03x DP=2.35x DE=2.11x DPE=2.04x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.521x V4=1.481x | EX=1.80x DP=1.50x DE=1.47x DPE=1.41x
+    S3_SAME_LEAF_RV           | V0=1.191x V4=1.304x | EX=1.37x DP=1.36x DE=1.29x DPE=1.29x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.130x V4=1.113x | EX=1.19x DP=1.23x DE=1.09x DPE=1.10x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.743x V4=0.822x | EX=0.76x DP=0.72x DE=0.84x DPE=0.83x
+
+=== PART 2.7: SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16 vs 5x CHAIN_WORDS) ===
+  REAL_CURRIER_B_ZL          [BOTH ] | top1=0.745(ch 0.744, d=+0.001) diffM=0.732(d=-0.005) diffPE=0.671(d=-0.006)
+  REAL_CURRIER_B_ZL          [LEFT ] | top1=0.751(ch 0.738, d=+0.013) diffM=0.741(d=+0.010) diffPE=0.674(d=-0.013)
+  REAL_CURRIER_B_ZL          [RIGHT] | top1=0.748(ch 0.761, d=-0.013) diffM=0.738(d=-0.019) diffPE=0.695(d=-0.016)
+  REAL_CURRIER_B_IT          [BOTH ] | top1=0.741(ch 0.737, d=+0.004) diffM=0.729(d=-0.002) diffPE=0.666(d=-0.013)
+  REAL_CURRIER_B_IT          [LEFT ] | top1=0.755(ch 0.735, d=+0.019) diffM=0.737(d=+0.009) diffPE=0.680(d=-0.004)
+  REAL_CURRIER_B_IT          [RIGHT] | top1=0.750(ch 0.753, d=-0.003) diffM=0.736(d=-0.013) diffPE=0.699(d=-0.006)
+  1G_SEAM_NO_AA              [BOTH ] | top1=0.721(ch 0.731, d=-0.009) diffM=0.711(d=-0.013) diffPE=0.681(d=+0.001)
+  1G_SEAM_NO_AA              [LEFT ] | top1=0.733(ch 0.733, d=-0.000) diffM=0.724(d=-0.003) diffPE=0.687(d=-0.005)
+  1G_SEAM_NO_AA              [RIGHT] | top1=0.729(ch 0.744, d=-0.015) diffM=0.722(d=-0.019) diffPE=0.691(d=-0.006)
+  COMPACT_LEMMA_FULL1G_NOAA  [BOTH ] | top1=0.742(ch 0.734, d=+0.008) diffM=0.740(d=+0.007) diffPE=0.678(d=+0.013)
+  COMPACT_LEMMA_FULL1G_NOAA  [LEFT ] | top1=0.766(ch 0.755, d=+0.011) diffM=0.766(d=+0.011) diffPE=0.710(d=+0.011)
+  COMPACT_LEMMA_FULL1G_NOAA  [RIGHT] | top1=0.751(ch 0.756, d=-0.005) diffM=0.749(d=-0.006) diffPE=0.672(d=-0.006)
+  COMPACT_LEMMA_LOOKAHEAD_E  [BOTH ] | top1=0.774(ch 0.732, d=+0.042) diffM=0.772(d=+0.041) diffPE=0.643(d=-0.001)
+  COMPACT_LEMMA_LOOKAHEAD_E  [LEFT ] | top1=0.812(ch 0.752, d=+0.060) diffM=0.803(d=+0.053) diffPE=0.628(d=-0.030)
+  COMPACT_LEMMA_LOOKAHEAD_E  [RIGHT] | top1=0.789(ch 0.750, d=+0.039) diffM=0.788(d=+0.040) diffPE=0.691(d=+0.040)
+  COMPACT_LEMMA_SEAM_AND_POS_E [BOTH ] | top1=0.803(ch 0.734, d=+0.069) diffM=0.802(d=+0.072) diffPE=0.732(d=+0.066)
+  COMPACT_LEMMA_SEAM_AND_POS_E [LEFT ] | top1=0.805(ch 0.751, d=+0.055) diffM=0.804(d=+0.057) diffPE=0.736(d=+0.054)
+  COMPACT_LEMMA_SEAM_AND_POS_E [RIGHT] | top1=0.812(ch 0.761, d=+0.050) diffM=0.808(d=+0.048) diffPE=0.741(d=+0.042)
+
+=== PART 2.8: BLIND ODD -> EVEN OOV & W7/DIRICHLET SUMMARY ===
+  REAL_CURRIER_B_ZL          | OOV=18.2% | dH_w7(bg= -59.3, sm=+83.7, core= -64.4) | core_Dir_opt= +38.5mb (b=1200)
+  REAL_CURRIER_B_IT          | OOV=18.7% | dH_w7(bg= -73.5, sm=+63.4, core= -65.2) | core_Dir_opt= +33.8mb (b=1200)
+  1G_SEAM_NO_AA              | OOV=18.2% | dH_w7(bg=-136.7, sm=+14.1, core=-164.5) | core_Dir_opt=  +3.6mb (b=5000)
+  COMPACT_LEMMA_FULL1G_NOAA  | OOV=30.7% | dH_w7(bg= -96.8, sm=+89.7, core=-282.2) | core_Dir_opt=  +1.3mb (b=5000)
+  COMPACT_LEMMA_LOOKAHEAD_E  | OOV=29.4% | dH_w7(bg=-192.1, sm=-79.0, core=-282.2) | core_Dir_opt=  +1.3mb (b=5000)
+  COMPACT_LEMMA_SEAM_AND_POS_E | OOV=32.0% | dH_w7(bg=-132.8, sm=+56.8, core=-282.2) | core_Dir_opt=  +1.3mb (b=5000)
+
+Done in 77.4s.
