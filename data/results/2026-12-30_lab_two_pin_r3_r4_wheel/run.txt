@@ -1,0 +1,41 @@
+=== PART 1: LITERAL f57v BEAK-TEMPLATE (`^` SUBSTITUTION) & 2-PIN MACHINE ===
+  Literal 68-spoke + R4-sub table: 275 types, unique decode rate=70.3% (collides heavily: 68 spokes -> only 30/25 ring words)
+  Clean prose coverage (564 words): literal spoke table=15/564 (2.7%) | full `^`/frame+R1*R4*R3 envelope (15365 types)=176/564 (31.2%)
+    Anchor f66r.51: spoke_hits=1/9, env_hits=3/9 | env_miss=['shekey', 'qokeedar', 'okedy', 'qokeedy', 'okedy']
+    Anchor f66r.54: spoke_hits=1/8, env_hits=1/8 | env_miss=['qokeeody', 'qokeody', 'qokeody', 'sheky', 'qokeeody']
+    Anchor f85r1.3: spoke_hits=1/11, env_hits=1/11 | env_miss=['tarar', 'otedy', 'opcheey', 'ykdair', 'chy']
+    Anchor f85r1.5: spoke_hits=0/10, env_hits=2/10 | env_miss=['tchedy', 'kchedy', 'olkeedy', 'olshedy', 'okchy']
+
+=== PART 2: GENERAL 17-PLACE TWO-PIN WHEEL (`R3`+`R4` PINS) ON REAL LATIN vs CURRIER B ===
+  Loaded Currier B prose: ZL=2449 lines (23041 w), IT=2437 lines (22755 w)
+
+--- PROJECTION: W17_BALANCED (150x strict within-stratum perms, diff-body only, values in mbit) ---
+  Round-trip verification (200 random Latin lines each): {'CT_ADD': 200, 'CT_SUB': 200, 'PT_ADD': 200}
+  PLANT_CT_ADD           | H_end=2.36b(ynlr=89.5%) | d1|fe: 174.8 vs 173.9 (z= +0.3 p= 31) | 3w(sl,fe): 1628.9 vs 1537.1 (z=+22.0 p=  0) | bridge(w): 1867.6 vs 1811.0 (z=+13.5 p=  0)
+  PLANT_CT_SUB           | H_end=2.35b(ynlr=89.7%) | d1|fe: 179.8 vs 174.8 (z= +1.7 p=  4) | 3w(sl,fe): 1643.6 vs 1551.6 (z=+20.3 p=  0) | bridge(w): 1868.7 vs 1814.6 (z=+11.5 p=  0)
+  PLANT_PT_ADD           | H_end=2.38b(ynlr=89.1%) | d1|fe: 193.4 vs 174.6 (z= +6.0 p=  0) | 3w(sl,fe): 1581.6 vs 1510.1 (z=+15.1 p=  0) | bridge(w): 1817.3 vs 1768.1 (z=+10.6 p=  0)
+  PLANT_SEAM_ONLY        | H_end=2.35b(ynlr=89.8%) | d1|fe: 173.2 vs 172.6 (z= +0.2 p= 34) | 3w(sl,fe): 1481.5 vs 1473.3 (z= +1.6 p=  4) | bridge(w): 1710.2 vs 1707.7 (z= +0.6 p= 25)
+  REAL_CURRIER_B_ZL      | H_end=2.34b(ynlr=90.2%) | d1|fe: 191.5 vs 171.0 (z= +6.1 p=  0) | 3w(sl,fe): 1440.1 vs 1432.4 (z= +1.4 p=  8) | bridge(w): 1664.7 vs 1654.3 (z= +2.2 p=  1)
+  REAL_CURRIER_B_IT      | H_end=2.30b(ynlr=90.9%) | d1|fe: 202.8 vs 177.2 (z= +8.8 p=  0) | 3w(sl,fe): 1431.4 vs 1429.1 (z= +0.5 p= 26) | bridge(w): 1663.3 vs 1669.4 (z= -1.2 p= 68)
+
+--- PROJECTION: M17_CORE_E (150x strict within-stratum perms, diff-body only, values in mbit) ---
+  Round-trip verification (200 random Latin lines each): {'CT_ADD': 200, 'CT_SUB': 200, 'PT_ADD': 200}
+  PLANT_CT_ADD           | H_end=1.96b(ynlr=98.9%) | d1|fe:  38.3 vs  24.7 (z=+10.1 p=  0) | 3w(sl,fe): 679.8 vs 479.1 (z=+41.5 p=  0) | bridge(w): 960.6 vs 793.7 (z=+33.7 p=  0)
+  PLANT_CT_SUB           | H_end=1.97b(ynlr=98.9%) | d1|fe:  36.8 vs  25.7 (z= +7.7 p=  0) | 3w(sl,fe): 696.9 vs 481.8 (z=+44.5 p=  0) | bridge(w): 974.3 vs 800.1 (z=+36.3 p=  0)
+  PLANT_PT_ADD           | H_end=1.99b(ynlr=98.7%) | d1|fe:  44.9 vs  24.5 (z=+18.6 p=  0) | 3w(sl,fe): 610.5 vs 483.4 (z=+24.7 p=  0) | bridge(w): 904.1 vs 796.5 (z=+18.2 p=  0)
+  PLANT_SEAM_ONLY        | H_end=2.35b(ynlr=89.8%) | d1|fe:  23.9 vs  21.7 (z= +1.7 p=  6) | 3w(sl,fe): 277.6 vs 281.2 (z= -1.1 p= 71) | bridge(w): 539.7 vs 555.6 (z= -2.9 p= 80)
+  REAL_CURRIER_B_ZL      | H_end=2.34b(ynlr=90.2%) | d1|fe:  39.8 vs  21.8 (z=+14.2 p=  0) | 3w(sl,fe): 302.9 vs 291.2 (z= +3.7 p=  0) | bridge(w): 571.8 vs 557.3 (z= +2.9 p=  0)
+  REAL_CURRIER_B_IT      | H_end=2.30b(ynlr=90.9%) | d1|fe:  37.8 vs  22.7 (z=+10.8 p=  0) | 3w(sl,fe): 294.7 vs 284.6 (z= +2.9 p=  0) | bridge(w): 552.9 vs 543.7 (z= +1.7 p=  5)
+
+--- PROJECTION: PE17_FRONT_END (150x strict within-stratum perms, diff-body only, values in mbit) ---
+  Round-trip verification (200 random Latin lines each): {'CT_ADD': 200, 'CT_SUB': 200, 'PT_ADD': 200}
+  PLANT_CT_ADD           | H_end=2.21b(ynlr=94.2%) | d1|fe:  36.8 vs  33.1 (z= +2.8 p=  0) | 3w(sl,fe): 817.2 vs 627.6 (z=+38.4 p=  0) | bridge(w): 1468.9 vs 1367.3 (z=+20.7 p=  0)
+  PLANT_CT_SUB           | H_end=2.21b(ynlr=94.1%) | d1|fe:  37.5 vs  33.4 (z= +2.5 p=  0) | 3w(sl,fe): 801.1 vs 624.4 (z=+32.4 p=  0) | bridge(w): 1438.2 vs 1344.5 (z=+20.4 p=  0)
+--- PROJECTION: PE17_FRONT_END (60x perms, diff-body only, mbit) ---
+  PLANT_PT_ADD           | H_end=2.26b(ynlr=93.6%) | d1|fe:  51.1 vs  33.4 (z=+12.7 p=  0) | 3w(sl,fe): 741.5 vs 617.4 (z=+23.5 p=  0) | bridge(w): 1396.5 vs 1314.9 (z=+16.5 p=  0)
+  PLANT_SEAM_ONLY        | H_end=2.35b(ynlr=89.8%) | d1|fe:  32.7 vs  30.1 (z= +1.7 p=  4) | 3w(sl,fe): 404.0 vs 410.8 (z= -1.4 p= 55) | bridge(w): 1107.4 vs 1111.5 (z= -1.0 p= 50)
+  REAL_CURRIER_B_ZL      | H_end=2.34b(ynlr=90.2%) | d1|fe:  42.7 vs  31.1 (z= +8.5 p=  0) | 3w(sl,fe): 425.2 vs 412.5 (z= +3.9 p=  0) | bridge(w): 1127.3 vs 1124.5 (z= +0.5 p= 18)
+  REAL_CURRIER_B_IT      | H_end=2.30b(ynlr=90.9%) | d1|fe:  42.8 vs  31.7 (z= +7.9 p=  0) | 3w(sl,fe): 428.4 vs 418.0 (z= +2.6 p=  0) | bridge(w): 1152.0 vs 1152.4 (z= -0.1 p= 30)
+--- WITHIN-FOLIO 3-WORD CMI ON M17_CORE_E (60x perms, diff-body only) ---
+  REAL_B_ZL within-(folio,slot,fe): obs=710.3 vs null=714.0 (z= -0.6 p=42/60, N=15167)
+  REAL_B_IT within-(folio,slot,fe): obs=675.4 vs null=678.4 (z= -0.6 p=39/60, N=15006)

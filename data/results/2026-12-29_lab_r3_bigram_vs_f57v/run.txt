@@ -1,0 +1,153 @@
+=== 1. REVERSIBLE wheel_vm CARD CHECK ===
+  card=r3-bigram-vs-f57v: 200/200 unique RT
+  f57v items loaded: R1=48, R3=28, R4=33
+
+=== 2. CALIBRATED F57V GEOMETRY PLANT ===
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: PLANT_F57V_CIRC_AND_RADIAL ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=50/50, >=1=50/50, joined(a+b)=2/50
+    [SURPLUS_WT R1 pairs=282 w= 479.0]: mean_ang= 26.5 deg (p_lo=   0/1000) | adj<=25d=0.795 (p_hi=   0) | cw=0.791 (p_hi=   0)
+    [SURPLUS_WT R3 pairs=126 w= 173.0]: mean_ang= 63.1 deg (p_lo=  19/1000) | adj<=25d=0.422 (p_hi=   0) | cw=0.442 (p_hi= 873)
+    [SURPLUS_WT R4 pairs= 88 w= 144.0]: mean_ang= 28.1 deg (p_lo=  50/1000) | adj<=25d=0.597 (p_hi= 244) | cw=0.469 (p_hi= 738)
+    [SURPLUS_WT R1<->R3 pairs=360]: rad_d= 47.4 (rot=  5/360 perm=   0/1000) | hit0=0.529 (rot=  2 perm=   0) | hit180=0.083 (rot=296)
+    [SURPLUS_WT R1<->R4 pairs=253]: rad_d= 44.5 (rot=232/360 perm= 336/1000) | hit0=0.312 (rot=226 perm= 465) | hit180=0.327 (rot=186)
+    [SURPLUS_WT R3<->R4 pairs=181]: rad_d= 39.3 (rot= 11/360 perm=  70/1000) | hit0=0.361 (rot= 90 perm= 269) | hit180=0.270 (rot=238)
+    [RAW_WT     R1 pairs=282 w= 620.0]: mean_ang= 31.2 deg (p_lo=   0/1000) | adj<=25d=0.731 (p_hi=   0) | cw=0.758 (p_hi=   0)
+    [RAW_WT     R3 pairs=126 w= 236.0]: mean_ang= 68.9 deg (p_lo=  43/1000) | adj<=25d=0.356 (p_hi=   0) | cw=0.445 (p_hi= 900)
+    [RAW_WT     R4 pairs= 88 w= 188.0]: mean_ang= 29.8 deg (p_lo=  47/1000) | adj<=25d=0.580 (p_hi= 229) | cw=0.479 (p_hi= 709)
+    [RAW_WT     R1<->R3 pairs=360]: rad_d= 50.8 (rot=  2/360 perm=   0/1000) | hit0=0.480 (rot=  2 perm=   0) | hit180=0.086 (rot=315)
+    [RAW_WT     R1<->R4 pairs=253]: rad_d= 45.0 (rot=212/360 perm= 273/1000) | hit0=0.301 (rot=226 perm= 451) | hit180=0.305 (rot=210)
+    [RAW_WT     R3<->R4 pairs=181]: rad_d= 42.8 (rot= 42/360 perm=  88/1000) | hit0=0.334 (rot= 91 perm= 273) | hit180=0.258 (rot=235)
+
+=== 3. REAL CURRIER B (ZL & IT) & CURRIER A ===
+
+  === R3 DECOMPOSITION: Currier B ALL ZL (bigrams=20606) ===
+    ALL        : obs=0.2456 null=0.2112 surplus=+0.0344 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0363 null=0.0221 surplus=+0.0142 ( 41.2% of total surplus)
+    FULL_WORDS : obs=0.1337 null=0.1192 surplus=+0.0145 ( 42.2% of total surplus)
+    EXACT_SAME : obs=0.0068 null=0.0035 surplus=+0.0034 (  9.8% of total surplus)
+    OTHER_MIX  : obs=0.0687 null=0.0664 surplus=+0.0023 (  6.8% of total surplus)
+    [SPLIT vs JOINED SEAM CHECK (`prev=-y` & `next=qo`)]:
+      `s  aiin` (n= 35) vs `saiin ` (n= 85): prev=-y 0.40 vs 0.26 | next=qo 0.00 vs 0.01
+      `or aiin` (n= 44) vs `oraiin` (n= 23): prev=-y 0.30 vs 0.35 | next=qo 0.02 vs 0.00
+      `ar aiin` (n= 24) vs `araiin` (n=  9): prev=-y 0.29 vs 0.22 | next=qo 0.04 vs 0.33
+      `o  l   ` (n= 13) vs `ol    ` (n=423): prev=-y 0.08 vs 0.23 | next=qo 0.00 vs 0.03
+
+  === R3 DECOMPOSITION: Currier B ALL IT (bigrams=20331) ===
+    ALL        : obs=0.2348 null=0.2009 surplus=+0.0339 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0243 null=0.0159 surplus=+0.0084 ( 24.9% of total surplus)
+    FULL_WORDS : obs=0.1393 null=0.1222 surplus=+0.0171 ( 50.5% of total surplus)
+    EXACT_SAME : obs=0.0071 null=0.0034 surplus=+0.0037 ( 10.9% of total surplus)
+    OTHER_MIX  : obs=0.0641 null=0.0594 surplus=+0.0046 ( 13.7% of total surplus)
+    [SPLIT vs JOINED SEAM CHECK (`prev=-y` & `next=qo`)]:
+      `s  aiin` (n= 18) vs `saiin ` (n= 99): prev=-y 0.28 vs 0.33 | next=qo 0.00 vs 0.02
+      `or aiin` (n= 41) vs `oraiin` (n= 27): prev=-y 0.22 vs 0.33 | next=qo 0.02 vs 0.00
+      `ar aiin` (n= 23) vs `araiin` (n= 10): prev=-y 0.35 vs 0.20 | next=qo 0.04 vs 0.30
+
+  === R3 DECOMPOSITION: Currier B BLIND EVEN ZL (bigrams=10466) ===
+    ALL        : obs=0.1843 null=0.1541 surplus=+0.0302 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0281 null=0.0149 surplus=+0.0131 ( 43.5% of total surplus)
+    FULL_WORDS : obs=0.0990 null=0.0870 surplus=+0.0120 ( 39.8% of total surplus)
+    EXACT_SAME : obs=0.0070 null=0.0030 surplus=+0.0039 ( 13.1% of total surplus)
+    OTHER_MIX  : obs=0.0503 null=0.0491 surplus=+0.0011 (  3.7% of total surplus)
+
+  === R3 DECOMPOSITION: Currier B BLIND EVEN IT (bigrams=10600) ===
+    ALL        : obs=0.1762 null=0.1435 surplus=+0.0327 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0173 null=0.0110 surplus=+0.0063 ( 19.3% of total surplus)
+    FULL_WORDS : obs=0.1065 null=0.0886 surplus=+0.0179 ( 54.8% of total surplus)
+    EXACT_SAME : obs=0.0060 null=0.0030 surplus=+0.0031 (  9.4% of total surplus)
+    OTHER_MIX  : obs=0.0464 null=0.0410 surplus=+0.0054 ( 16.5% of total surplus)
+
+  === R3 DECOMPOSITION: Currier B HAND 2 ZL (bigrams=9578) ===
+    ALL        : obs=0.2400 null=0.2095 surplus=+0.0305 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0323 null=0.0210 surplus=+0.0113 ( 37.0% of total surplus)
+    FULL_WORDS : obs=0.1224 null=0.1071 surplus=+0.0153 ( 50.0% of total surplus)
+    EXACT_SAME : obs=0.0078 null=0.0048 surplus=+0.0030 (  9.9% of total surplus)
+    OTHER_MIX  : obs=0.0776 null=0.0767 surplus=+0.0009 (  3.0% of total surplus)
+
+  === R3 DECOMPOSITION: Currier B HAND 3 ZL (bigrams=9808) ===
+    ALL        : obs=0.1540 null=0.1219 surplus=+0.0320 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0265 null=0.0134 surplus=+0.0131 ( 40.9% of total surplus)
+    FULL_WORDS : obs=0.0884 null=0.0745 surplus=+0.0139 ( 43.5% of total surplus)
+    EXACT_SAME : obs=0.0047 null=0.0024 surplus=+0.0023 (  7.3% of total surplus)
+    OTHER_MIX  : obs=0.0344 null=0.0317 surplus=+0.0027 (  8.3% of total surplus)
+
+  === R3 DECOMPOSITION: Currier A ALL ZL (bigrams=9674) ===
+    ALL        : obs=0.1609 null=0.1306 surplus=+0.0303 (100.0% of total surplus)
+    SPLIT_CAND : obs=0.0254 null=0.0138 surplus=+0.0117 ( 38.5% of total surplus)
+    FULL_WORDS : obs=0.0657 null=0.0567 surplus=+0.0091 ( 29.9% of total surplus)
+    EXACT_SAME : obs=0.0065 null=0.0049 surplus=+0.0016 (  5.3% of total surplus)
+    OTHER_MIX  : obs=0.0633 null=0.0553 surplus=+0.0080 ( 26.3% of total surplus)
+    [SPLIT vs JOINED SEAM CHECK (`prev=-y` & `next=qo`)]:
+      `s  aiin` (n= 22) vs `saiin ` (n= 36): prev=-y 0.32 vs 0.39 | next=qo 0.09 vs 0.06
+      `or aiin` (n= 10) vs `oraiin` (n=  8): prev=-y 0.20 vs 0.12 | next=qo 0.00 vs 0.25
+      `o  l   ` (n=  8) vs `ol    ` (n=106): prev=-y 0.38 vs 0.09 | next=qo 0.00 vs 0.03
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: Currier B ALL ZL ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=7/50, >=1=27/50, joined(a+b)=2/50
+    [SURPLUS_WT R1 pairs= 18 w=  46.9]: mean_ang= 65.0 deg (p_lo=1240/2000) | adj<=25d=0.267 (p_hi=1225) | cw=0.711 (p_hi= 214)
+    [SURPLUS_WT R3 pairs= 14 w=  63.0]: mean_ang=111.3 deg (p_lo=1673/2000) | adj<=25d=0.233 (p_hi= 328) | cw=0.626 (p_hi= 750)
+    [SURPLUS_WT R4 pairs= 14 w=  86.4]: mean_ang= 35.9 deg (p_lo= 587/2000) | adj<=25d=0.494 (p_hi= 889) | cw=0.296 (p_hi=1689)
+    [SURPLUS_WT R1<->R3 pairs= 31]: rad_d=100.4 (rot=324/360 perm= 981/1000) | hit0=0.100 (rot=268 perm= 773) | hit180=0.091 (rot=276)
+    [SURPLUS_WT R1<->R4 pairs= 29]: rad_d= 72.4 (rot=258/360 perm= 723/1000) | hit0=0.329 (rot= 83 perm= 142) | hit180=0.360 (rot= 51)
+    [SURPLUS_WT R3<->R4 pairs= 20]: rad_d= 48.0 (rot=279/360 perm= 451/1000) | hit0=0.272 (rot=173 perm= 438) | hit180=0.328 (rot=153)
+    [RAW_WT     R1 pairs= 20 w=  74.0]: mean_ang= 70.9 deg (p_lo=1441/2000) | adj<=25d=0.257 (p_hi=1264) | cw=0.689 (p_hi= 203)
+    [RAW_WT     R3 pairs= 15 w=  97.0]: mean_ang=109.1 deg (p_lo=1819/2000) | adj<=25d=0.216 (p_hi= 464) | cw=0.588 (p_hi= 785)
+    [RAW_WT     R4 pairs= 17 w= 140.0]: mean_ang= 42.4 deg (p_lo= 607/2000) | adj<=25d=0.450 (p_hi= 818) | cw=0.329 (p_hi=1679)
+    [RAW_WT     R1<->R3 pairs= 35]: rad_d= 96.1 (rot=333/360 perm= 997/1000) | hit0=0.103 (rot=274 perm= 766) | hit180=0.078 (rot=300)
+    [RAW_WT     R1<->R4 pairs= 33]: rad_d= 69.0 (rot=247/360 perm= 633/1000) | hit0=0.363 (rot= 35 perm=  62) | hit180=0.306 (rot= 83)
+    [RAW_WT     R3<->R4 pairs= 24]: rad_d= 62.5 (rot=298/360 perm= 770/1000) | hit0=0.250 (rot=174 perm= 476) | hit180=0.331 (rot=146)
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: Currier B ALL IT ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=4/50, >=1=18/50, joined(a+b)=1/50
+    [SURPLUS_WT R1 pairs=  8 w=  13.4]: mean_ang= 93.3 deg (p_lo=1321/2000) | adj<=25d=0.063 (p_hi=1395) | cw=0.547 (p_hi= 851)
+    [SURPLUS_WT R3 pairs= 11 w=  29.3]: mean_ang=122.0 deg (p_lo=1766/2000) | adj<=25d=0.204 (p_hi= 453) | cw=0.694 (p_hi= 643)
+    [SURPLUS_WT R4 pairs=  9 w=  41.5]: mean_ang= 51.0 deg (p_lo= 861/2000) | adj<=25d=0.276 (p_hi=1044) | cw=0.296 (p_hi=1654)
+    [SURPLUS_WT R1<->R3 pairs= 21]: rad_d=104.7 (rot=291/360 perm= 963/1000) | hit0=0.039 (rot=283 perm= 688) | hit180=0.083 (rot=196)
+    [SURPLUS_WT R1<->R4 pairs= 18]: rad_d= 80.1 (rot=237/360 perm= 615/1000) | hit0=0.327 (rot= 15 perm=  55) | hit180=0.167 (rot=122)
+    [SURPLUS_WT R3<->R4 pairs= 14]: rad_d= 66.7 (rot=286/360 perm= 620/1000) | hit0=0.175 (rot=168 perm= 379) | hit180=0.324 (rot=144)
+    [RAW_WT     R1 pairs=  9 w=  25.0]: mean_ang= 93.7 deg (p_lo=1278/2000) | adj<=25d=0.080 (p_hi=1523) | cw=0.640 (p_hi= 482)
+    [RAW_WT     R3 pairs= 11 w=  48.0]: mean_ang=106.4 deg (p_lo=1723/2000) | adj<=25d=0.229 (p_hi= 495) | cw=0.625 (p_hi= 710)
+    [RAW_WT     R4 pairs= 10 w=  70.0]: mean_ang= 61.1 deg (p_lo= 946/2000) | adj<=25d=0.229 (p_hi=1102) | cw=0.314 (p_hi=1629)
+    [RAW_WT     R1<->R3 pairs= 23]: rad_d= 95.1 (rot=311/360 perm= 962/1000) | hit0=0.052 (rot=296 perm= 709) | hit180=0.069 (rot=255)
+    [RAW_WT     R1<->R4 pairs= 20]: rad_d= 75.5 (rot=108/360 perm= 257/1000) | hit0=0.387 (rot=  9 perm=   0) | hit180=0.123 (rot=182)
+    [RAW_WT     R3<->R4 pairs= 16]: rad_d= 87.0 (rot=307/360 perm= 863/1000) | hit0=0.155 (rot=168 perm= 417) | hit180=0.393 (rot= 42)
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: Currier B BLIND EVEN ZL ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=6/50, >=1=26/50, joined(a+b)=2/50
+    [SURPLUS_WT R1 pairs= 11 w=  28.0]: mean_ang= 63.2 deg (p_lo= 988/2000) | adj<=25d=0.262 (p_hi=1137) | cw=0.652 (p_hi= 422)
+    [SURPLUS_WT R3 pairs=  9 w=  32.5]: mean_ang=115.2 deg (p_lo=1843/2000) | adj<=25d=0.236 (p_hi= 426) | cw=0.598 (p_hi= 843)
+    [SURPLUS_WT R4 pairs= 11 w=  44.2]: mean_ang= 39.0 deg (p_lo= 712/2000) | adj<=25d=0.491 (p_hi= 870) | cw=0.205 (p_hi=1855)
+    [SURPLUS_WT R1<->R3 pairs= 20]: rad_d=109.2 (rot=343/360 perm= 999/1000) | hit0=0.096 (rot=273 perm= 781) | hit180=0.144 (rot=153)
+    [SURPLUS_WT R1<->R4 pairs= 20]: rad_d= 62.8 (rot=237/360 perm= 590/1000) | hit0=0.386 (rot= 40 perm=  80) | hit180=0.336 (rot=110)
+    [SURPLUS_WT R3<->R4 pairs= 14]: rad_d= 52.6 (rot=301/360 perm= 636/1000) | hit0=0.297 (rot=159 perm= 437) | hit180=0.274 (rot=175)
+    [RAW_WT     R1 pairs= 12 w=  38.0]: mean_ang= 70.4 deg (p_lo=1221/2000) | adj<=25d=0.237 (p_hi=1336) | cw=0.684 (p_hi= 333)
+    [RAW_WT     R3 pairs= 10 w=  47.0]: mean_ang=116.3 deg (p_lo=1933/2000) | adj<=25d=0.213 (p_hi= 637) | cw=0.553 (p_hi= 916)
+    [RAW_WT     R4 pairs= 13 w=  70.0]: mean_ang= 45.5 deg (p_lo= 729/2000) | adj<=25d=0.429 (p_hi= 871) | cw=0.286 (p_hi=1761)
+    [RAW_WT     R1<->R3 pairs= 22]: rad_d=101.7 (rot=351/360 perm= 999/1000) | hit0=0.111 (rot=262 perm= 752) | hit180=0.111 (rot=262)
+    [RAW_WT     R1<->R4 pairs= 23]: rad_d= 60.4 (rot=154/360 perm= 384/1000) | hit0=0.427 (rot=  6 perm=  19) | hit180=0.281 (rot=173)
+    [RAW_WT     R3<->R4 pairs= 16]: rad_d= 64.8 (rot=324/360 perm= 822/1000) | hit0=0.287 (rot=164 perm= 453) | hit180=0.312 (rot=138)
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: Currier B BLIND EVEN IT ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=3/50, >=1=14/50, joined(a+b)=1/50
+    [SURPLUS_WT R1<->R3 pairs= 11]: rad_d=104.5 (rot=322/360 perm= 936/1000) | hit0=0.000 (rot=360 perm=1000) | hit180=0.084 (rot=166)
+    [SURPLUS_WT R1<->R4 pairs= 10]: rad_d= 73.0 (rot= 85/360 perm= 159/1000) | hit0=0.382 (rot= 18 perm=   2) | hit180=0.042 (rot=273)
+    [SURPLUS_WT R3<->R4 pairs=  6]: rad_d= 87.6 (rot=304/360 perm= 780/1000) | hit0=0.063 (rot=174 perm= 446) | hit180=0.443 (rot= 59)
+    [RAW_WT     R1<->R3 pairs= 12]: rad_d= 97.0 (rot=337/360 perm= 898/1000) | hit0=0.000 (rot=360 perm=1000) | hit180=0.082 (rot=182)
+    [RAW_WT     R1<->R4 pairs= 10]: rad_d= 69.0 (rot=  4/360 perm=  12/1000) | hit0=0.419 (rot= 13 perm=   0) | hit180=0.047 (rot=291)
+    [RAW_WT     R3<->R4 pairs=  7]: rad_d=101.1 (rot=350/360 perm= 850/1000) | hit0=0.061 (rot=281 perm= 685) | hit180=0.485 (rot= 28)
+
+  === F57V PHYSICAL GEOMETRY vs BIGRAMS: Currier A ALL ZL ===
+    Top-50 surplus bigrams on f57v(R1+R3+R4): both=5/50, >=1=27/50, joined(a+b)=3/50
+    [SURPLUS_WT R1 pairs= 16 w=  32.4]: mean_ang= 53.5 deg (p_lo= 719/2000) | adj<=25d=0.424 (p_hi= 738) | cw=0.534 (p_hi= 843)
+    [SURPLUS_WT R3 pairs= 17 w=  48.4]: mean_ang= 92.9 deg (p_lo=1332/2000) | adj<=25d=0.302 (p_hi= 244) | cw=0.600 (p_hi= 784)
+    [SURPLUS_WT R4 pairs= 15 w=  51.1]: mean_ang= 24.0 deg (p_lo= 381/2000) | adj<=25d=0.622 (p_hi= 730) | cw=0.268 (p_hi=1775)
+    [SURPLUS_WT R1<->R3 pairs= 26]: rad_d= 78.5 (rot=277/360 perm= 928/1000) | hit0=0.402 (rot=  9 perm= 113) | hit180=0.037 (rot=321)
+    [SURPLUS_WT R1<->R4 pairs= 18]: rad_d= 51.5 (rot=239/360 perm= 698/1000) | hit0=0.508 (rot= 43 perm= 103) | hit180=0.326 (rot=250)
+    [SURPLUS_WT R3<->R4 pairs= 19]: rad_d= 19.1 (rot= 33/360 perm=  45/1000) | hit0=0.391 (rot=168 perm= 435) | hit180=0.151 (rot=330)
+    [RAW_WT     R1 pairs= 16 w=  48.0]: mean_ang= 54.5 deg (p_lo= 665/2000) | adj<=25d=0.375 (p_hi= 846) | cw=0.500 (p_hi=1082)
+    [RAW_WT     R3 pairs= 21 w=  90.0]: mean_ang= 93.1 deg (p_lo=1685/2000) | adj<=25d=0.267 (p_hi= 372) | cw=0.600 (p_hi= 615)
+    [RAW_WT     R4 pairs= 15 w=  73.0]: mean_ang= 23.6 deg (p_lo= 301/2000) | adj<=25d=0.630 (p_hi= 653) | cw=0.329 (p_hi=1634)
+    [RAW_WT     R1<->R3 pairs= 30]: rad_d= 80.6 (rot=290/360 perm= 985/1000) | hit0=0.339 (rot= 32 perm= 186) | hit180=0.061 (rot=329)
+    [RAW_WT     R1<->R4 pairs= 18]: rad_d= 49.2 (rot=236/360 perm= 665/1000) | hit0=0.512 (rot= 54 perm=  89) | hit180=0.350 (rot=235)
+    [RAW_WT     R3<->R4 pairs= 23]: rad_d= 23.6 (rot= 86/360 perm=  95/1000) | hit0=0.385 (rot=203 perm= 519) | hit180=0.219 (rot=356)

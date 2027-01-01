@@ -1,0 +1,333 @@
+=== ASTROLAB LAB W4: CANONICAL sh-INTACT RE-VERIFICATION (#679) & ZIPF-HUFFMAN STREAM CODEBOOKS ===
+  [UNIT TESTS PASSED] 11/11 canonical assertions green for CANON_A & CANON_B (zero s|h or c|h splits).
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words (600694 chars cont / 706046 spaced)
+
+=========================================================================================================
+=== PART 1: CANONICAL sh-INTACT RE-VERIFICATION (`OLD_BUGGY` vs `CANON_A` vs `CANON_B`, 60x NULLS) ===
+
+--- CURRIER_B_ZL ---
+
+  >>> CURRIER_B_ZL / OLD_BUGGY (h-headed core tokens across corpus = 1927)
+
+  [CURRIER_B_ZL OLD_BUGGY] (types: V0=1500, V4=535, V5=520)
+    UNIF_WFOL ALL     | V0=1.105x(1447/1309.7,z=+3.9) | V4=1.297x( 469/361.7,z=+5.4,d=+0.192x,p= 0/60) | V5=1.325x(261/197.0,z=+5.0,d=+0.220x,p= 0/60) | 4w: EX=1.20 DP=1.30 DE=1.30 DPE=1.39
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 923/904.8,z=+0.6) | V4=1.292x( 314/243.1,z=+4.5,d=+0.271x,p= 0/60) | V5=1.333x(164/123.0,z=+4.1,d=+0.313x,p= 0/60) | 4w: EX=1.13 DP=1.28 DE=1.27 DPE=1.52
+    UNIF_WFOL LAG_GE3 | V0=0.989x( 719/727.2,z=-0.3) | V4=1.336x( 259/193.9,z=+4.4,d=+0.347x,p= 0/60) | V5=1.370x(129/ 94.2,z=+3.6,d=+0.381x,p= 0/60) | 4w: EX=1.07 DP=1.36 DE=1.36 DPE=1.61
+    VERT_3BIN ALL     | V0=1.105x(1447/1309.5,z=+3.6) | V4=1.299x( 469/361.1,z=+5.4,d=+0.194x,p= 0/60) | V5=1.335x(261/195.5,z=+4.8,d=+0.230x,p= 0/60) | 4w: EX=1.20 DP=1.28 DE=1.32 DPE=1.38
+    VERT_3BIN LAG_GE2 | V0=1.031x( 923/895.1,z=+0.9) | V4=1.269x( 314/247.5,z=+4.0,d=+0.237x,p= 0/60) | V5=1.286x(164/127.5,z=+3.4,d=+0.255x,p= 0/60) | 4w: EX=1.14 DP=1.22 DE=1.22 DPE=1.50
+    VERT_3BIN LAG_GE3 | V0=1.011x( 719/711.3,z=+0.2) | V4=1.320x( 259/196.2,z=+4.5,d=+0.309x,p= 0/60) | V5=1.327x(129/ 97.2,z=+3.4,d=+0.316x,p= 0/60) | 4w: EX=1.12 DP=1.28 DE=1.33 DPE=1.57
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_ZL OLD_BUGGY] total_pairs=259, distinct_cores=58, h-headed_cores=9 (59 pairs)
+    ted     :  25 pairs (  96% diff) |  2 fols | otedar(11), oteedaiin(7), teedar(7), tedam(6)
+    keo     :  21 pairs (  90% diff) |  2 fols | okeeo(13), qokeeo(11), ykeeeos(6), keo(6)
+    hkch    :  18 pairs (  28% diff) |  7 fols | shckhy(28), shckhey(6), shckhedy(2)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    ol      :  13 pairs (  69% diff) |  7 fols | oly(14), lolor(3), dolor(2), soly(2)
+    lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+    chtch   :  12 pairs (  33% diff) |  6 fols | chcthy(17), chcthar(2), chcthey(2), chctham(2)
+    hed     :  10 pairs (  70% diff) |  5 fols | shedain(8), shed(4), shedal(4), shedam(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodar(4), qokeod(4), keeodal(3)
+    ksh     :   9 pairs (  89% diff) |  4 fols | qokshedy(5), qokshey(4), qokshdy(3), okshedy(3)
+    hek     :   8 pairs ( 100% diff) |  4 fols | shekain(4), sheek(3), shek(3), sheeky(2)
+    htch    :   8 pairs (  38% diff) |  6 fols | shcthy(13), shcthey(3)
+    qo      :   8 pairs (  50% diff) |  1 fols | qo(12), qool(4)
+    she     :   7 pairs ( 100% diff) |  5 fols | lsheey(3), dsheol(2), dsheey(2), she(1)
+    checth  :   6 pairs (  83% diff) |  2 fols | checthy(6), checthey(4), checthdy(2)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_ZL OLD_BUGGY] o->qo=18:4 (p=0.004344) | ey/edy->y=28:6 (p=0.0001951) | y->nony=10:14 | ee->e=23:37
+    P skew chi2=39.8 (z=+3.77, p=1/500) top: o->qo(18:4), qo->ol(6:0), 0->l(5:0), o->0(10:7), l->qo(4:2), 0->qo(7:7)
+    E skew chi2=61.6 (z=+1.78, p=20/500) top: ey->y(15:3), edy->y(13:3), aiin->ar(6:1), s->0(6:2), dy->edy(4:0), ol->0(4:0)
+
+  >>> CURRIER_B_ZL / CANON_A (h-headed core tokens across corpus = 2)
+
+  [CURRIER_B_ZL CANON_A] (types: V0=1500, V4=490, V5=472)
+    UNIF_WFOL ALL     | V0=1.105x(1447/1309.7,z=+3.9) | V4=1.273x( 506/397.5,z=+5.3,d=+0.168x,p= 0/60) | V5=1.281x(275/214.8,z=+4.0,d=+0.176x,p= 1/60) | 4w: EX=1.25 DP=1.36 DE=1.29 DPE=1.24
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 923/904.8,z=+0.6) | V4=1.265x( 341/269.6,z=+4.6,d=+0.245x,p= 0/60) | V5=1.197x(167/139.5,z=+2.1,d=+0.177x,p= 2/60) | 4w: EX=1.21 DP=1.19 DE=1.26 DPE=1.39
+    UNIF_WFOL LAG_GE3 | V0=0.989x( 719/727.2,z=-0.3) | V4=1.266x( 273/215.7,z=+3.9,d=+0.277x,p= 0/60) | V5=1.133x(123/108.6,z=+1.1,d=+0.144x,p= 9/60) | 4w: EX=1.16 DP=1.15 DE=1.34 DPE=1.39
+    VERT_3BIN ALL     | V0=1.105x(1447/1309.5,z=+3.6) | V4=1.269x( 506/398.7,z=+4.4,d=+0.164x,p= 1/60) | V5=1.292x(275/212.8,z=+3.9,d=+0.187x,p= 0/60) | 4w: EX=1.25 DP=1.33 DE=1.31 DPE=1.22
+    VERT_3BIN LAG_GE2 | V0=1.031x( 923/895.1,z=+0.9) | V4=1.253x( 341/272.1,z=+3.2,d=+0.222x,p= 0/60) | V5=1.204x(167/138.7,z=+2.1,d=+0.173x,p= 3/60) | 4w: EX=1.23 DP=1.21 DE=1.21 DPE=1.36
+    VERT_3BIN LAG_GE3 | V0=1.011x( 719/711.3,z=+0.2) | V4=1.268x( 273/215.4,z=+3.1,d=+0.257x,p= 0/60) | V5=1.164x(123/105.7,z=+1.5,d=+0.153x,p= 6/60) | 4w: EX=1.20 DP=1.23 DE=1.29 DPE=1.34
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_ZL CANON_A] total_pairs=273, distinct_cores=55, h-headed_cores=0 (0 pairs)
+    ain     :  35 pairs (   0% diff) |  7 fols | ain(70)
+    ted     :  25 pairs (  96% diff) |  2 fols | otedar(11), oteedaiin(7), teedar(7), tedam(6)
+    shkch   :  20 pairs (  35% diff) |  7 fols | shckhy(29), shckhey(6), shckhedy(3), lshckhy(1)
+    keo     :  16 pairs (  88% diff) |  2 fols | okeeo(11), qokeeo(10), ykeeeos(5), keo(5)
+    shed    :  15 pairs (  80% diff) |  6 fols | shedain(10), shed(6), lsheedain(4), shedal(4)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    lsh     :  14 pairs (  71% diff) |  4 fols | olshedy(13), olshdy(6), olsheedy(3), olshey(3)
+    chtch   :  12 pairs (  33% diff) |  6 fols | chcthy(17), chcthar(2), chcthey(2), chctham(2)
+    shek    :  10 pairs ( 100% diff) |  4 fols | shekain(5), sheek(3), shek(3), shekal(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodar(4), qokeod(4), keeodal(3)
+    shtch   :   9 pairs (  44% diff) |  6 fols | shcthy(14), shcthey(3), lshcthy(1)
+    ksh     :   9 pairs (  89% diff) |  4 fols | qokshedy(5), qokshey(4), qokshdy(3), okshedy(3)
+    checth  :   6 pairs (  83% diff) |  2 fols | checthy(6), checthey(4), checthdy(2)
+    shecth  :   6 pairs (  17% diff) |  2 fols | shecthy(11), shecthey(1)
+    sheckh  :   6 pairs (  50% diff) |  5 fols | sheckhy(6), sheckhey(2), dsheckhy(1), ssheckhy(1)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_ZL CANON_A] o->qo=20:3 (p=0.0004883) | ey/edy->y=24:7 (p=0.003327) | y->nony=8:15 | ee->e=26:40
+    P skew chi2=27.4 (z=+3.26, p=0/500) top: o->qo(20:3), o->0(11:5), l->qo(4:1), 0->l(5:3), 0->qo(7:7)
+    E skew chi2=47.0 (z=+0.23, p=192/500) top: ey->y(13:3), edy->y(11:4), aiin->ar(6:1), 0->ain(6:2), dy->edy(6:2), s->0(5:2)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_ZL CANON_A ALL_B BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x V5=1.599x | 4w: EX=2.41x DP=1.84x DE=1.72x DPE=2.23x [DPE/EX=0.93, DE/EX=0.71]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x V5=1.545x | 4w: EX=1.71x DP=1.44x DE=1.37x DPE=1.44x [DPE/EX=0.84, DE/EX=0.80]
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x V5=1.383x | 4w: EX=1.28x DP=1.25x DE=1.28x DPE=1.23x [DPE/EX=0.97, DE/EX=1.00]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x V5=1.212x | 4w: EX=1.33x DP=1.36x DE=1.21x DPE=1.19x [DPE/EX=0.89, DE/EX=0.91]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x V5=0.703x | 4w: EX=0.72x DP=0.60x DE=0.79x DPE=0.81x [DPE/EX=1.11, DE/EX=1.09]
+  [SPATIAL NULLS (60x): CURRIER_B_ZL CANON_A]
+    S2_SAME_FOL_DIFF_PARA | V0: 1.573x vs 1.015x (z=+16.1, p= 0/60) | V4: 1.489x vs 0.985x (z= +8.7, p= 0/60)
+    S3_SAME_LEAF_RV       | V4: 1.266x vs 0.978x (z= +5.0, p= 0/60) | S4_SAME_BIF_DIFF_LEAF V4: 1.255x vs 0.990x (z= +5.3, p= 0/60)
+
+  >>> CURRIER_B_ZL / CANON_B (h-headed core tokens across corpus = 3)
+
+  [CURRIER_B_ZL CANON_B] (types: V0=1500, V4=452, V5=433)
+    UNIF_WFOL ALL     | V0=1.105x(1447/1309.7,z=+3.9) | V4=1.266x( 365/288.4,z=+4.0,d=+0.161x,p= 2/60) | V5=1.200x(200/166.7,z=+2.7,d=+0.095x,p= 8/60) | 4w: EX=1.30 DP=1.15 DE=1.28 DPE=1.30
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 923/904.8,z=+0.6) | V4=1.276x( 240/188.1,z=+3.1,d=+0.256x,p= 1/60) | V5=1.166x(126/108.1,z=+1.5,d=+0.146x,p= 4/60) | 4w: EX=1.16 DP=1.02 DE=1.37 DPE=1.41
+    UNIF_WFOL LAG_GE3 | V0=0.989x( 719/727.2,z=-0.3) | V4=1.243x( 182/146.4,z=+2.4,d=+0.254x,p= 1/60) | V5=1.101x( 91/ 82.6,z=+0.9,d=+0.112x,p=10/60) | 4w: EX=0.96 DP=0.98 DE=1.40 DPE=1.42
+    VERT_3BIN ALL     | V0=1.105x(1447/1309.5,z=+3.6) | V4=1.268x( 365/287.8,z=+4.6,d=+0.163x,p= 0/60) | V5=1.218x(200/164.2,z=+2.9,d=+0.113x,p= 5/60) | 4w: EX=1.29 DP=1.12 DE=1.32 DPE=1.30
+    VERT_3BIN LAG_GE2 | V0=1.031x( 923/895.1,z=+0.9) | V4=1.269x( 240/189.2,z=+3.2,d=+0.238x,p= 0/60) | V5=1.177x(126/107.1,z=+1.6,d=+0.145x,p= 5/60) | 4w: EX=1.14 DP=1.06 DE=1.34 DPE=1.38
+    VERT_3BIN LAG_GE3 | V0=1.011x( 719/711.3,z=+0.2) | V4=1.245x( 182/146.2,z=+2.6,d=+0.234x,p= 2/60) | V5=1.118x( 91/ 81.4,z=+1.0,d=+0.107x,p= 9/60) | 4w: EX=0.98 DP=1.04 DE=1.37 DPE=1.38
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_ZL CANON_B] total_pairs=182, distinct_cores=43, h-headed_cores=0 (0 pairs)
+    ecth    :  25 pairs (  76% diff) |  4 fols | shecthy(22), checthy(16), checthey(6), shecthey(3)
+    ted     :  25 pairs (  96% diff) |  2 fols | otedar(11), oteedaiin(7), teedar(7), tedam(6)
+    keo     :  16 pairs (  88% diff) |  2 fols | okeeo(11), qokeeo(10), ykeeeos(5), keo(5)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    lsh     :  14 pairs (  71% diff) |  4 fols | olshedy(13), olshdy(6), olsheedy(3), olshey(3)
+    et      :  11 pairs ( 100% diff) |  8 fols | chety(4), chetar(2), chetain(2), chetey(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodar(4), qokeod(4), keeodal(3)
+    ksh     :   9 pairs (  89% diff) |  4 fols | qokshedy(5), qokshey(4), qokshdy(3), okshedy(3)
+    ok      :   5 pairs ( 100% diff) |  3 fols | sokol(2), lokedy(2), sokeedy(2), shoky(2)
+    alsh    :   4 pairs (  75% diff) |  2 fols | dalshedy(4), alshy(2), dalshal(1), dalshdy(1)
+    sheo    :   3 pairs ( 100% diff) |  2 fols | ssheo(2), sheeo(1), sheo(1), dsheeo(1)
+    am      :   3 pairs (   0% diff) |  2 fols | am(6)
+    cth     :   3 pairs ( 100% diff) |  3 fols | cthdy(2), qocthedy(1), octhal(1), octhey(1)
+    od      :   2 pairs ( 100% diff) |  2 fols | chodaiin(2), chodar(1), shod(1)
+    eod     :   2 pairs ( 100% diff) |  1 fols | sheod(2), cheodaiin(1), sheeodar(1)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_ZL CANON_B] o->qo=19:3 (p=0.0008554) | ey/edy->y=21:4 (p=0.0009105) | y->nony=5:12 | ee->e=20:34
+    P skew chi2=27.7 (z=+2.20, p=15/500) top: o->qo(19:3), o->0(11:5), l->qo(4:1), ch->sh(9:9), 0->qo(7:7)
+    E skew chi2=56.2 (z=+2.83, p=0/500) top: ey->y(10:1), edy->y(11:3), aiin->ar(6:1), edy->ey(5:1), s->0(5:2), dy->edy(5:2)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_ZL CANON_B ALL_B BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=1.798x V5=1.620x | 4w: EX=1.65x DP=2.01x DE=1.65x DPE=1.89x [DPE/EX=1.14, DE/EX=1.00]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.508x V5=1.678x | 4w: EX=1.76x DP=1.84x DE=1.52x DPE=1.29x [DPE/EX=0.73, DE/EX=0.86]
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.374x V5=1.522x | 4w: EX=1.98x DP=1.40x DE=1.28x DPE=1.22x [DPE/EX=0.62, DE/EX=0.65]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.225x V5=1.243x | 4w: EX=1.31x DP=1.35x DE=1.20x DPE=1.17x [DPE/EX=0.90, DE/EX=0.92]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.768x V4=0.725x V5=0.738x | 4w: EX=0.68x DP=0.66x DE=0.65x DPE=0.82x [DPE/EX=1.20, DE/EX=0.94]
+  [SPATIAL NULLS (60x): CURRIER_B_ZL CANON_B]
+    S2_SAME_FOL_DIFF_PARA | V0: 1.573x vs 1.015x (z=+16.1, p= 0/60) | V4: 1.508x vs 0.995x (z= +8.0, p= 0/60)
+    S3_SAME_LEAF_RV       | V4: 1.374x vs 0.996x (z= +5.1, p= 0/60) | S4_SAME_BIF_DIFF_LEAF V4: 1.225x vs 0.993x (z= +3.5, p= 0/60)
+
+--- CURRIER_B_IT ---
+
+  >>> CURRIER_B_IT / OLD_BUGGY (h-headed core tokens across corpus = 1933)
+
+  [CURRIER_B_IT OLD_BUGGY] (types: V0=1547, V4=525, V5=509)
+    UNIF_WFOL ALL     | V0=1.103x(1298/1177.0,z=+2.9) | V4=1.287x( 453/351.9,z=+4.5,d=+0.184x,p= 0/60) | V5=1.323x(243/183.7,z=+3.9,d=+0.220x,p= 1/60) | 4w: EX=1.18 DP=1.34 DE=1.30 DPE=1.35
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 828/811.8,z=+0.5) | V4=1.257x( 294/233.9,z=+3.1,d=+0.237x,p= 0/60) | V5=1.304x(149/114.3,z=+3.2,d=+0.284x,p= 0/60) | 4w: EX=1.17 DP=1.21 DE=1.27 DPE=1.35
+    UNIF_WFOL LAG_GE3 | V0=0.971x( 632/651.1,z=-0.6) | V4=1.348x( 247/183.2,z=+3.5,d=+0.377x,p= 0/60) | V5=1.396x(120/ 86.0,z=+3.3,d=+0.425x,p= 0/60) | 4w: EX=1.17 DP=1.30 DE=1.45 DPE=1.42
+    VERT_3BIN ALL     | V0=1.096x(1298/1184.7,z=+3.2) | V4=1.304x( 453/347.3,z=+5.2,d=+0.209x,p= 0/60) | V5=1.344x(243/180.8,z=+4.9,d=+0.248x,p= 0/60) | 4w: EX=1.19 DP=1.32 DE=1.32 DPE=1.39
+    VERT_3BIN LAG_GE2 | V0=1.028x( 828/805.5,z=+0.8) | V4=1.267x( 294/232.0,z=+3.5,d=+0.239x,p= 1/60) | V5=1.304x(149/114.2,z=+3.0,d=+0.276x,p= 1/60) | 4w: EX=1.18 DP=1.20 DE=1.26 DPE=1.39
+    VERT_3BIN LAG_GE3 | V0=0.989x( 632/638.8,z=-0.3) | V4=1.343x( 247/183.9,z=+3.8,d=+0.353x,p= 0/60) | V5=1.371x(120/ 87.5,z=+3.3,d=+0.382x,p= 0/60) | 4w: EX=1.21 DP=1.24 DE=1.38 DPE=1.47
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_IT OLD_BUGGY] total_pairs=247, distinct_cores=61, h-headed_cores=10 (47 pairs)
+    ted     :  31 pairs (  97% diff) |  2 fols | otedar(12), oteedain(8), teed(8), tedam(7)
+    keo     :  15 pairs (  93% diff) |  2 fols | okeeo(10), ykeeeos(5), qokeeos(5), qokeeo(4)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    hkch    :  14 pairs (  21% diff) |  7 fols | shckhy(24), shckhey(2), shckhedy(2)
+    lch     :  12 pairs (  83% diff) |  5 fols | qolchedy(10), qolchey(5), ollchy(4), qolcheedy(2)
+    ol      :  12 pairs (  83% diff) |  6 fols | oly(11), loly(3), lolor(3), dolor(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodor(4), qokeod(4), keeodal(3)
+    chtch   :   9 pairs (  33% diff) |  5 fols | chcthy(12), chcthar(2), chcthey(2), chctham(2)
+    ksh     :   9 pairs (  89% diff) |  5 fols | qokshey(6), qokshedy(5), qokshdy(2), kshey(2)
+    hed     :   8 pairs (  75% diff) |  4 fols | shedain(4), shedal(4), shedam(2), shed(2)
+    qo      :   8 pairs (  38% diff) |  1 fols | qo(13), qool(3)
+    she     :   7 pairs ( 100% diff) |  5 fols | lsheey(3), dsheol(2), dsheey(2), she(1)
+    htch    :   7 pairs (  43% diff) |  5 fols | shcthy(11), shcthey(3)
+    y       :   6 pairs (  33% diff) |  5 fols | y(9), yey(1), yl(1), yar(1)
+    checth  :   6 pairs (  83% diff) |  2 fols | checthy(6), checthey(4), checthdy(2)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_IT OLD_BUGGY] o->qo=17:2 (p=0.0007286) | ey/edy->y=26:4 (p=5.948e-05) | y->nony=10:16 | ee->e=18:36
+    P skew chi2=33.4 (z=+3.13, p=5/500) top: o->qo(17:2), o->0(12:6), qo->ol(5:0), qo->0(10:7), l->qo(4:2), 0->l(3:3)
+    E skew chi2=66.8 (z=+1.50, p=42/500) top: ey->y(14:3), edy->y(12:1), s->0(6:2), ain->0(5:2), am->ain(3:1), aiin->0(3:1)
+
+  >>> CURRIER_B_IT / CANON_A (h-headed core tokens across corpus = 2)
+
+  [CURRIER_B_IT CANON_A] (types: V0=1547, V4=489, V5=469)
+    UNIF_WFOL ALL     | V0=1.103x(1298/1177.0,z=+2.9) | V4=1.217x( 437/359.2,z=+3.5,d=+0.114x,p= 4/60) | V5=1.261x(260/206.2,z=+3.2,d=+0.158x,p= 4/60) | 4w: EX=1.18 DP=1.31 DE=1.28 DPE=1.14
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 828/811.8,z=+0.5) | V4=1.155x( 274/237.2,z=+1.7,d=+0.135x,p= 5/60) | V5=1.146x(151/131.8,z=+1.4,d=+0.126x,p= 8/60) | 4w: EX=1.14 DP=0.99 DE=1.19 DPE=1.19
+    UNIF_WFOL LAG_GE3 | V0=0.971x( 632/651.1,z=-0.6) | V4=1.197x( 222/185.4,z=+1.9,d=+0.227x,p= 3/60) | V5=1.122x(113/100.7,z=+0.9,d=+0.151x,p= 7/60) | 4w: EX=1.10 DP=0.99 DE=1.34 DPE=1.23
+    VERT_3BIN ALL     | V0=1.096x(1298/1184.7,z=+3.2) | V4=1.226x( 437/356.4,z=+4.2,d=+0.130x,p= 1/60) | V5=1.289x(260/201.7,z=+4.1,d=+0.193x,p= 1/60) | 4w: EX=1.18 DP=1.33 DE=1.29 DPE=1.17
+    VERT_3BIN LAG_GE2 | V0=1.028x( 828/805.5,z=+0.8) | V4=1.182x( 274/231.8,z=+2.4,d=+0.154x,p= 1/60) | V5=1.204x(151/125.4,z=+1.9,d=+0.176x,p= 5/60) | 4w: EX=1.17 DP=1.11 DE=1.18 DPE=1.22
+    VERT_3BIN LAG_GE3 | V0=0.989x( 632/638.8,z=-0.3) | V4=1.234x( 222/179.9,z=+2.7,d=+0.244x,p= 0/60) | V5=1.197x(113/ 94.4,z=+1.6,d=+0.208x,p= 4/60) | 4w: EX=1.16 DP=1.15 DE=1.29 DPE=1.30
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_IT CANON_A] total_pairs=222, distinct_cores=58, h-headed_cores=0 (0 pairs)
+    ain     :  27 pairs (   0% diff) |  5 fols | ain(54)
+    shkch   :  16 pairs (  31% diff) |  7 fols | shckhy(25), shckhedy(3), shckhey(2), lshckhy(1)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    keo     :  11 pairs (  91% diff) |  2 fols | okeeo(8), ykeeeos(4), qokeeos(4), qokeeo(4)
+    lsh     :  11 pairs (  73% diff) |  4 fols | olshedy(9), olshdy(6), olshey(3), qolsheey(2)
+    shed    :   9 pairs (  78% diff) |  5 fols | shedain(5), shedal(4), shedam(2), shed(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodor(4), qokeod(4), keeodal(3)
+    chtch   :   9 pairs (  33% diff) |  5 fols | chcthy(12), chcthar(2), chcthey(2), chctham(2)
+    ksh     :   9 pairs (  89% diff) |  5 fols | qokshey(6), qokshedy(5), qokshdy(2), kshey(2)
+    y       :   8 pairs (  50% diff) |  7 fols | y(10), yey(1), yl(1), yar(1)
+    shek    :   8 pairs (  88% diff) |  5 fols | shekain(4), sheky(3), shekal(2), shekeey(2)
+    shtch   :   8 pairs (  50% diff) |  5 fols | shcthy(12), shcthey(3), lshcthy(1)
+    checth  :   6 pairs (  83% diff) |  2 fols | checthy(6), checthey(4), checthdy(2)
+    cth     :   6 pairs ( 100% diff) |  5 fols | cthdy(3), octhy(2), cthol(1), cthor(1)
+    sheckh  :   5 pairs (  60% diff) |  4 fols | sheckhy(4), sheckhey(2), dsheckhy(1), ssheckhy(1)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_IT CANON_A] o->qo=12:2 (p=0.01294) | ey/edy->y=22:5 (p=0.001514) | y->nony=9:19 | ee->e=14:26
+    P skew chi2=17.3 (z=+1.21, p=62/500) top: o->qo(12:2), l->qo(4:1), o->0(4:2), qo->0(8:7)
+    E skew chi2=57.0 (z=+0.71, p=113/500) top: ey->y(12:3), edy->y(10:2), edy->ey(4:3), s->0(4:3), dy->edy(4:3), ey->dy(3:2)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_IT CANON_A ALL_B BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x V5=1.496x | 4w: EX=2.14x DP=1.35x DE=1.64x DPE=1.74x [DPE/EX=0.81, DE/EX=0.76]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x V5=1.512x | 4w: EX=1.69x DP=1.26x DE=1.38x DPE=1.39x [DPE/EX=0.82, DE/EX=0.81]
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x V5=1.366x | 4w: EX=1.31x DP=1.18x DE=1.28x DPE=1.27x [DPE/EX=0.96, DE/EX=0.98]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x V5=1.159x | 4w: EX=1.34x DP=1.26x DE=1.19x DPE=1.07x [DPE/EX=0.80, DE/EX=0.89]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x V5=0.696x | 4w: EX=0.76x DP=0.60x DE=0.82x DPE=0.80x [DPE/EX=1.05, DE/EX=1.07]
+  [SPATIAL NULLS (60x): CURRIER_B_IT CANON_A]
+    S2_SAME_FOL_DIFF_PARA | V0: 1.594x vs 1.013x (z=+17.8, p= 0/60) | V4: 1.460x vs 0.979x (z= +8.5, p= 0/60)
+    S3_SAME_LEAF_RV       | V4: 1.276x vs 0.992x (z= +4.6, p= 0/60) | S4_SAME_BIF_DIFF_LEAF V4: 1.210x vs 1.000x (z= +4.2, p= 0/60)
+
+  >>> CURRIER_B_IT / CANON_B (h-headed core tokens across corpus = 2)
+
+  [CURRIER_B_IT CANON_B] (types: V0=1547, V4=451, V5=431)
+    UNIF_WFOL ALL     | V0=1.103x(1298/1177.0,z=+2.9) | V4=1.198x( 352/293.8,z=+2.9,d=+0.095x,p= 6/60) | V5=1.197x(216/180.4,z=+2.3,d=+0.095x,p=12/60) | 4w: EX=1.14 DP=1.14 DE=1.28 DPE=1.20
+    UNIF_WFOL LAG_GE2 | V0=1.020x( 828/811.8,z=+0.5) | V4=1.145x( 220/192.2,z=+1.4,d=+0.125x,p= 6/60) | V5=1.095x(129/117.8,z=+0.8,d=+0.075x,p=18/60) | 4w: EX=1.08 DP=0.94 DE=1.25 DPE=1.22
+    UNIF_WFOL LAG_GE3 | V0=0.971x( 632/651.1,z=-0.6) | V4=1.150x( 173/150.5,z=+1.3,d=+0.179x,p= 4/60) | V5=1.034x( 95/ 91.9,z=+0.2,d=+0.063x,p=19/60) | 4w: EX=0.99 DP=0.89 DE=1.36 DPE=1.28
+    VERT_3BIN ALL     | V0=1.096x(1298/1184.7,z=+3.2) | V4=1.217x( 352/289.2,z=+3.2,d=+0.121x,p= 4/60) | V5=1.227x(216/176.1,z=+2.6,d=+0.131x,p= 6/60) | 4w: EX=1.14 DP=1.14 DE=1.32 DPE=1.23
+    VERT_3BIN LAG_GE2 | V0=1.028x( 828/805.5,z=+0.8) | V4=1.175x( 220/187.2,z=+1.8,d=+0.147x,p= 4/60) | V5=1.137x(129/113.4,z=+1.1,d=+0.109x,p=13/60) | 4w: EX=1.11 DP=1.00 DE=1.30 DPE=1.23
+    VERT_3BIN LAG_GE3 | V0=0.989x( 632/638.8,z=-0.3) | V4=1.201x( 173/144.0,z=+2.0,d=+0.212x,p= 3/60) | V5=1.093x( 95/ 86.9,z=+0.7,d=+0.104x,p=15/60) | 4w: EX=1.04 DP=0.98 DE=1.41 DPE=1.31
+
+  [TOP-15 LAG>=3 CORES: CURRIER_B_IT CANON_B] total_pairs=173, distinct_cores=45, h-headed_cores=0 (0 pairs)
+    ain     :  27 pairs (   0% diff) |  5 fols | ain(54)
+    ecth    :  17 pairs (  88% diff) |  4 fols | checthy(12), shecthy(10), checthey(6), shecthey(3)
+    kech    :  14 pairs ( 100% diff) |  2 fols | qokeechy(7), okechedy(5), qokechy(5), qokechedy(2)
+    keo     :  11 pairs (  91% diff) |  2 fols | okeeo(8), ykeeeos(4), qokeeos(4), qokeeo(4)
+    lsh     :  11 pairs (  73% diff) |  4 fols | olshedy(9), olshdy(6), olshey(3), qolsheey(2)
+    et      :  10 pairs ( 100% diff) |  8 fols | chety(3), chetar(2), chetain(2), chetey(2)
+    keod    :   9 pairs ( 100% diff) |  1 fols | okeodain(4), qokeeodor(4), qokeod(4), keeodal(3)
+    ksh     :   9 pairs (  89% diff) |  5 fols | qokshey(6), qokshedy(5), qokshdy(2), kshey(2)
+    ched    :   6 pairs ( 100% diff) |  3 fols | lched(3), ychedl(3), dchedar(2), dched(2)
+    cth     :   6 pairs ( 100% diff) |  5 fols | cthdy(3), octhy(2), cthol(1), cthor(1)
+    ok      :   5 pairs ( 100% diff) |  3 fols | sokol(2), lokeedy(2), sokeedy(2), shoky(2)
+    sheo    :   4 pairs (  75% diff) |  3 fols | sheo(3), ssheo(2), sheeo(1), dsheeo(1)
+    am      :   3 pairs (   0% diff) |  2 fols | am(6)
+    olch    :   3 pairs (  67% diff) |  3 fols | solchedy(3), dolchl(1), rolchy(1), rolchey(1)
+    od      :   2 pairs ( 100% diff) |  2 fols | chodaiin(2), chodar(1), shod(1)
+  [DIRECTIONALITY LAG>=3: CURRIER_B_IT CANON_B] o->qo=11:2 (p=0.02246) | ey/edy->y=20:3 (p=0.0004883) | y->nony=5:14 | ee->e=10:22
+    P skew chi2=21.9 (z=+0.90, p=90/500) top: o->qo(11:2), l->qo(5:1), ch->sh(8:5), qo->0(8:6), o->0(4:2)
+    E skew chi2=64.0 (z=+3.92, p=0/500) top: edy->y(10:1), ey->y(10:2), edy->ey(4:1), s->0(4:2), dy->y(3:1), ey->dy(3:2)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_IT CANON_B ALL_B BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.699x V5=1.684x | 4w: EX=2.26x DP=1.47x DE=1.58x DPE=1.58x [DPE/EX=0.70, DE/EX=0.70]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.503x V5=1.696x | 4w: EX=1.79x DP=1.67x DE=1.55x DPE=1.27x [DPE/EX=0.71, DE/EX=0.87]
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.344x V5=1.581x | 4w: EX=1.66x DP=1.36x DE=1.28x DPE=1.23x [DPE/EX=0.74, DE/EX=0.77]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.176x V5=1.230x | 4w: EX=1.28x DP=1.29x DE=1.18x DPE=1.08x [DPE/EX=0.84, DE/EX=0.93]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.765x V4=0.716x V5=0.671x | 4w: EX=0.68x DP=0.65x DE=0.66x DPE=0.80x [DPE/EX=1.17, DE/EX=0.96]
+  [SPATIAL NULLS (60x): CURRIER_B_IT CANON_B]
+    S2_SAME_FOL_DIFF_PARA | V0: 1.594x vs 1.013x (z=+17.8, p= 0/60) | V4: 1.503x vs 0.977x (z= +8.2, p= 0/60)
+    S3_SAME_LEAF_RV       | V4: 1.344x vs 1.002x (z= +4.9, p= 0/60) | S4_SAME_BIF_DIFF_LEAF V4: 1.176x vs 0.992x (z= +3.1, p= 0/60)
+
+=========================================================================================================
+=== PART 2: 4 REVERSIBLE (200/200 RT) CONTINUOUS-STREAM 15th-c LATIN CODEBOOKS ===
+
+=== PART 2.1: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN SAMPLES EACH) ===
+  HUFF_STATIC_BPE           : 200/200 EXACT RT | sample=['m', 'teedy', 'sol', 'pair', 'okechy', 'airal']
+  ZIPF_HUFF_SEAM_STATE      : 200/200 EXACT RT | sample=['tshol', 'chees', 'sheos', 'dain', 'otol', 'qotol']
+  ZIPF_HUFF_PME_FACTORED    : 200/200 EXACT RT | sample=['keeyteedy', 'chkchey', 'kchy', 'ky', 'teedy', 'kchedy']
+  ZIPF_HUFF_CROSS_BOUNDARY  : 200/200 EXACT RT | sample=['dsheey', 'aral', 'pchdy', 'o', 'qokeol', 'aky']
+  Generated HUFF_STATIC_BPE           : {'chars_per_tok': 4.150123692548067, 'space_cross_pct': 0.0}
+  Generated ZIPF_HUFF_SEAM_STATE      : {'bits_per_tok': 8.770279067748795, 'chars_per_tok': 2.1670170245230316}
+  Generated ZIPF_HUFF_PME_FACTORED    : {'bits_per_tok': 9.42398333405668, 'chars_per_tok': 2.328538483891615}
+  Generated ZIPF_HUFF_CROSS_BOUNDARY  : {'chars_per_tok': 4.84011110628879, 'space_any_pct': 64.80187491862333, 'space_mid_pct': 10.676619938370731}
+
+=== PART 2.2: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 CONTINUOUS-STREAM LATIN ENCODERS) ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.78pp | XFol= +2.5 | PB_ex=1.15x( +5.2) PB_bd=1.15x( +5.8) | IB=1.07x( +3.2) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.84pp | XFol= +3.3 | PB_ex=1.16x( +4.0) PB_bd=1.16x( +4.9) | IB=1.06x( +2.4) | EP= 234/ 16(14.5x)
+  HUFF_STATIC_BPE            | h2=2.18b | TTR=0.648 Hap=13.2% H=10.77 inMI=3700 | R3=+25.74pp | XFol= +3.6 | PB_ex=1.42x(+15.5) PB_bd=1.28x( +9.8) | IB=0.98x( -1.2) | EP=  12/ 12(1.0x)
+  ZIPF_HUFF_SEAM_STATE       | h2=2.00b | TTR=0.518 Hap=34.3% H= 9.58 inMI=3536 | R3=+12.76pp | XFol= +4.9 | PB_ex=0.98x( -0.6) PB_bd=0.98x( -0.6) | IB=0.97x( -1.7) | EP= 213/ 11(19.1x)
+  ZIPF_HUFF_PME_FACTORED     | h2=1.77b | TTR=0.435 Hap=44.7% H= 8.99 inMI=3074 | R3=+17.68pp | XFol= +4.3 | PB_ex=1.05x( +1.9) PB_bd=1.09x( +2.9) | IB=0.99x( -0.7) | EP=  62/  3(22.3x)
+  ZIPF_HUFF_CROSS_BOUNDARY   | h2=2.12b | TTR=0.579 Hap=10.5% H=10.41 inMI=3635 | R3=+30.79pp | XFol= +7.6 | PB_ex=1.52x(+21.1) PB_bd=1.41x(+16.2) | IB=0.98x( -1.2) | EP=  14/ 13(1.1x)
+
+=== PART 2.3: DIRECT CRYPTANALYTIC DISTINGUISHABILITY (coreMI_lag1/lag2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL          | coreMI_lag1=+110.7mb (raw 233.6) | coreMI_lag2=+24.6mb (raw 162.9) | K3=1.39 (bg=2.8%/k4=2.0%) | STEP4=0/15
+  REAL_CURRIER_B_IT          | coreMI_lag1=+103.8mb (raw 228.7) | coreMI_lag2=+25.6mb (raw 163.6) | K3=1.42 (bg=2.7%/k4=1.9%) | STEP4=0/13
+  HUFF_STATIC_BPE            | coreMI_lag1=+56.9mb (raw 187.6) | coreMI_lag2=+14.2mb (raw 159.3) | K3=2.19 (bg=26.6%/k4=12.1%) | STEP4=86/253
+  ZIPF_HUFF_SEAM_STATE       | coreMI_lag1=+38.3mb (raw 151.8) | coreMI_lag2= -6.6mb (raw 120.8) | K3=11.26 (bg=16.8%/k4=1.5%) | STEP4=15/39
+  ZIPF_HUFF_PME_FACTORED     | coreMI_lag1=+43.7mb (raw 140.7) | coreMI_lag2= +9.1mb (raw 114.5) | K3=9.64 (bg=25.8%/k4=2.7%) | STEP4=67/172
+  ZIPF_HUFF_CROSS_BOUNDARY   | coreMI_lag1=+84.4mb (raw 213.8) | coreMI_lag2=+23.7mb (raw 168.5) | K3=2.43 (bg=30.2%/k4=12.4%) | STEP4=184/496
+
+=== PART 2.4: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0/V4/V5 & 4-WAY PROFILE ===
+
+  [HUFF_STATIC_BPE CANON_A] (types: V0=2606, V4=805, V5=778)
+    UNIF_WFOL ALL     | V0=1.367x(1345/983.8,z=+14.4) | V4=1.227x( 862/702.6,z=+5.8,d=-0.140x,p=30/30) | V5=1.312x(512/390.3,z=+6.8,d=-0.055x,p=26/30) | 4w: EX=1.48 DP=0.85 DE=1.07 DPE=1.05
+    UNIF_WFOL LAG_GE2 | V0=1.220x( 824/675.4,z=+7.0) | V4=1.105x( 521/471.5,z=+2.5,d=-0.115x,p=30/30) | V5=1.129x(303/268.3,z=+2.6,d=-0.091x,p=28/30) | 4w: EX=1.20 DP=0.77 DE=1.05 DPE=1.09
+    UNIF_WFOL LAG_GE3 | V0=1.163x( 628/540.1,z=+4.6) | V4=1.097x( 411/374.8,z=+1.9,d=-0.066x,p=26/30) | V5=1.107x(238/214.9,z=+2.0,d=-0.055x,p=25/30) | 4w: EX=1.15 DP=0.87 DE=1.08 DPE=1.08
+    VERT_3BIN ALL     | V0=1.365x(1345/985.5,z=+12.7) | V4=1.229x( 862/701.7,z=+6.0,d=-0.136x,p=30/30) | V5=1.303x(512/393.1,z=+8.5,d=-0.062x,p=29/30) | 4w: EX=1.47 DP=0.85 DE=1.05 DPE=1.09
+    VERT_3BIN LAG_GE2 | V0=1.232x( 824/668.6,z=+6.4) | V4=1.120x( 521/465.0,z=+2.4,d=-0.112x,p=30/30) | V5=1.168x(303/259.4,z=+3.6,d=-0.064x,p=27/30) | 4w: EX=1.24 DP=0.77 DE=1.03 DPE=1.14
+    VERT_3BIN LAG_GE3 | V0=1.189x( 628/528.0,z=+4.1) | V4=1.127x( 411/364.7,z=+2.4,d=-0.062x,p=22/30) | V5=1.168x(238/203.7,z=+3.0,d=-0.021x,p=17/30) | 4w: EX=1.20 DP=0.92 DE=1.06 DPE=1.14
+
+  [ZIPF_HUFF_SEAM_STATE CANON_A] (types: V0=2033, V4=691, V5=673)
+    UNIF_WFOL ALL     | V0=0.956x( 576/602.7,z=-1.2) | V4=1.021x( 206/201.7,z=+0.4,d=+0.066x,p= 3/30) | V5=1.081x(134/123.9,z=+1.0,d=+0.125x,p= 0/30) | 4w: EX=1.09 DP=0.43 DE=1.07 DPE=1.03
+    UNIF_WFOL LAG_GE2 | V0=0.963x( 402/417.3,z=-0.8) | V4=0.939x( 131/139.5,z=-0.7,d=-0.024x,p=19/30) | V5=1.027x( 89/ 86.7,z=+0.3,d=+0.063x,p=10/30) | 4w: EX=1.05 DP=0.41 DE=0.91 DPE=1.00
+    UNIF_WFOL LAG_GE3 | V0=0.982x( 330/336.2,z=-0.3) | V4=0.925x( 103/111.3,z=-0.8,d=-0.057x,p=21/30) | V5=0.966x( 68/ 70.4,z=-0.3,d=-0.015x,p=16/30) | 4w: EX=1.00 DP=0.50 DE=0.85 DPE=1.05
+    VERT_3BIN ALL     | V0=0.971x( 576/593.4,z=-0.7) | V4=1.015x( 206/202.9,z=+0.2,d=+0.045x,p= 7/30) | V5=1.071x(134/125.1,z=+0.9,d=+0.100x,p= 2/30) | 4w: EX=1.10 DP=0.41 DE=1.07 DPE=1.01
+    VERT_3BIN LAG_GE2 | V0=0.982x( 402/409.2,z=-0.3) | V4=0.962x( 131/136.1,z=-0.5,d=-0.020x,p=19/30) | V5=1.049x( 89/ 84.8,z=+0.6,d=+0.067x,p= 5/30) | 4w: EX=1.11 DP=0.41 DE=0.91 DPE=1.03
+    VERT_3BIN LAG_GE3 | V0=1.007x( 330/327.7,z=+0.1) | V4=0.957x( 103/107.6,z=-0.5,d=-0.050x,p=22/30) | V5=0.983x( 68/ 69.2,z=-0.2,d=-0.024x,p=18/30) | 4w: EX=1.09 DP=0.50 DE=0.82 DPE=1.12
+
+  [ZIPF_HUFF_PME_FACTORED CANON_A] (types: V0=1436, V4=204, V5=193)
+    UNIF_WFOL ALL     | V0=1.020x( 813/797.3,z=+0.5) | V4=1.055x( 113/107.1,z=+0.6,d=+0.035x,p= 9/30) | V5=1.073x( 69/ 64.3,z=+0.5,d=+0.053x,p= 9/30) | 4w: EX=1.15 DP=1.03 DE=1.03 DPE=1.04
+    UNIF_WFOL LAG_GE2 | V0=1.022x( 567/555.0,z=+0.5) | V4=0.991x(  73/ 73.7,z=-0.1,d=-0.031x,p=18/30) | V5=1.053x( 47/ 44.6,z=+0.3,d=+0.031x,p=12/30) | 4w: EX=0.78 DP=0.85 DE=1.01 DPE=1.14
+    UNIF_WFOL LAG_GE3 | V0=1.066x( 476/446.6,z=+1.2) | V4=0.969x(  58/ 59.8,z=-0.2,d=-0.097x,p=22/30) | V5=0.975x( 36/ 36.9,z=-0.1,d=-0.091x,p=21/30) | 4w: EX=0.80 DP=0.69 DE=1.20 DPE=1.08
+    VERT_3BIN ALL     | V0=1.020x( 813/797.4,z=+0.7) | V4=1.073x( 113/105.3,z=+0.8,d=+0.054x,p= 6/30) | V5=1.109x( 69/ 62.2,z=+1.0,d=+0.089x,p= 4/30) | 4w: EX=1.17 DP=1.02 DE=1.08 DPE=1.06
+    VERT_3BIN LAG_GE2 | V0=1.007x( 567/562.8,z=+0.2) | V4=1.015x(  73/ 71.9,z=+0.1,d=+0.007x,p=14/30) | V5=1.088x( 47/ 43.2,z=+0.6,d=+0.081x,p= 9/30) | 4w: EX=0.87 DP=0.84 DE=1.04 DPE=1.15
+    VERT_3BIN LAG_GE3 | V0=1.044x( 476/455.9,z=+1.0) | V4=1.020x(  58/ 56.9,z=+0.1,d=-0.024x,p=19/30) | V5=1.041x( 36/ 34.6,z=+0.2,d=-0.003x,p=16/30) | 4w: EX=0.91 DP=0.76 DE=1.23 DPE=1.09
+
+  [ZIPF_HUFF_CROSS_BOUNDARY CANON_A] (types: V0=2418, V4=730, V5=708)
+    UNIF_WFOL ALL     | V0=1.458x(1639/1124.4,z=+15.2) | V4=1.254x( 916/730.4,z=+6.6,d=-0.204x,p=30/30) | V5=1.364x(541/396.5,z=+9.1,d=-0.093x,p=30/30) | 4w: EX=1.53 DP=1.06 DE=0.91 DPE=0.99
+    UNIF_WFOL LAG_GE2 | V0=1.336x(1014/758.7,z=+8.6) | V4=1.131x( 560/495.3,z=+2.0,d=-0.206x,p=30/30) | V5=1.206x(321/266.1,z=+2.9,d=-0.130x,p=29/30) | 4w: EX=1.32 DP=1.06 DE=0.87 DPE=0.99
+    UNIF_WFOL LAG_GE3 | V0=1.195x( 719/601.8,z=+4.6) | V4=1.052x( 414/393.6,z=+0.7,d=-0.143x,p=29/30) | V5=1.111x(232/208.9,z=+1.3,d=-0.084x,p=27/30) | 4w: EX=1.13 DP=1.22 DE=0.87 DPE=1.06
+    VERT_3BIN ALL     | V0=1.467x(1639/1117.1,z=+16.9) | V4=1.265x( 916/724.0,z=+6.0,d=-0.202x,p=30/30) | V5=1.379x(541/392.3,z=+7.1,d=-0.088x,p=30/30) | 4w: EX=1.55 DP=1.08 DE=0.91 DPE=1.01
+    VERT_3BIN LAG_GE2 | V0=1.399x(1014/724.9,z=+10.2) | V4=1.193x( 560/469.3,z=+3.3,d=-0.205x,p=30/30) | V5=1.309x(321/245.2,z=+4.6,d=-0.089x,p=30/30) | 4w: EX=1.43 DP=1.21 DE=0.88 DPE=1.00
+    VERT_3BIN LAG_GE3 | V0=1.293x( 719/555.9,z=+6.6) | V4=1.137x( 414/364.3,z=+2.0,d=-0.157x,p=30/30) | V5=1.248x(232/185.9,z=+3.2,d=-0.045x,p=22/30) | 4w: EX=1.28 DP=1.38 DE=0.88 DPE=1.09
+
+=== PART 2.5: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: HUFF_STATIC_BPE CANON_A BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.813x V4=1.424x V5=1.934x | 4w: EX=3.12x DP=0.69x DE=1.07x DPE=0.96x [DPE/EX=0.31, DE/EX=0.34]
+    S2_SAME_FOL_DIFF_PARA     | V0=2.008x V4=1.297x V5=1.509x | 4w: EX=2.41x DP=1.03x DE=1.04x DPE=0.96x [DPE/EX=0.40, DE/EX=0.43]
+    S3_SAME_LEAF_RV           | V0=1.441x V4=1.133x V5=1.231x | 4w: EX=1.59x DP=1.10x DE=1.00x DPE=1.02x [DPE/EX=0.64, DE/EX=0.63]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.977x V4=1.006x V5=0.973x | 4w: EX=1.08x DP=0.98x DE=0.97x DPE=1.01x [DPE/EX=0.93, DE/EX=0.90]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.919x V4=0.955x V5=0.957x | 4w: EX=0.91x DP=0.93x DE=0.99x DPE=0.94x [DPE/EX=1.04, DE/EX=1.09]
+
+  [SPATIAL SCALE LADDER: ZIPF_HUFF_SEAM_STATE CANON_A BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.054x V4=1.068x V5=1.121x | 4w: EX=1.25x DP=0.53x DE=0.97x DPE=1.21x [DPE/EX=0.97, DE/EX=0.78]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.042x V4=1.089x V5=1.030x | 4w: EX=1.12x DP=0.98x DE=1.12x DPE=1.05x [DPE/EX=0.94, DE/EX=1.01]
+    S3_SAME_LEAF_RV           | V0=1.061x V4=0.958x V5=0.954x | 4w: EX=1.05x DP=0.75x DE=0.92x DPE=0.99x [DPE/EX=0.95, DE/EX=0.88]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.012x V4=1.006x V5=1.037x | 4w: EX=1.01x DP=0.95x DE=1.01x DPE=1.01x [DPE/EX=1.00, DE/EX=0.99]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=1.017x V4=0.982x V5=0.987x | 4w: EX=0.96x DP=1.00x DE=0.96x DPE=1.02x [DPE/EX=1.07, DE/EX=1.01]
+
+  [SPATIAL SCALE LADDER: ZIPF_HUFF_PME_FACTORED CANON_A BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.247x V4=1.157x V5=1.199x | 4w: EX=1.48x DP=0.94x DE=1.16x DPE=1.16x [DPE/EX=0.78, DE/EX=0.79]
+    S2_SAME_FOL_DIFF_PARA     | V0=1.094x V4=1.171x V5=1.148x | 4w: EX=1.97x DP=1.42x DE=0.98x DPE=0.97x [DPE/EX=0.49, DE/EX=0.50]
+    S3_SAME_LEAF_RV           | V0=1.042x V4=1.086x V5=1.033x | 4w: EX=1.21x DP=1.04x DE=1.03x DPE=1.10x [DPE/EX=0.91, DE/EX=0.85]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.980x V4=0.996x V5=0.922x | 4w: EX=0.81x DP=0.84x DE=1.04x DPE=1.08x [DPE/EX=1.34, DE/EX=1.29]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.998x V4=1.034x V5=0.972x | 4w: EX=0.98x DP=1.02x DE=0.98x DPE=1.08x [DPE/EX=1.10, DE/EX=1.00]
+
+  [SPATIAL SCALE LADDER: ZIPF_HUFF_CROSS_BOUNDARY CANON_A BODY_ONLY] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=3.291x V4=1.629x V5=1.964x | 4w: EX=4.44x DP=1.01x DE=0.88x DPE=0.94x [DPE/EX=0.21, DE/EX=0.20]
+    S2_SAME_FOL_DIFF_PARA     | V0=2.281x V4=1.390x V5=1.553x | 4w: EX=2.92x DP=0.93x DE=1.01x DPE=1.01x [DPE/EX=0.35, DE/EX=0.34]
+    S3_SAME_LEAF_RV           | V0=1.542x V4=1.077x V5=1.155x | 4w: EX=1.63x DP=0.93x DE=0.95x DPE=0.93x [DPE/EX=0.57, DE/EX=0.58]
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.958x V4=1.054x V5=1.074x | 4w: EX=1.04x DP=1.12x DE=1.05x DPE=1.05x [DPE/EX=1.02, DE/EX=1.01]
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x V5=1.000x | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00, DE/EX=1.00]
+    S6_DIFF_SECTION           | V0=0.903x V4=0.971x V5=0.983x | 4w: EX=0.86x DP=1.02x DE=0.98x DPE=1.02x [DPE/EX=1.18, DE/EX=1.14]
+
+Done in 46.9s.

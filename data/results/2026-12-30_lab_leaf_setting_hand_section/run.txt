@@ -1,0 +1,193 @@
+=== 0. REVERSIBILITY CHECK (LeafSettingMachine) ===
+  RT with spaces: 200/200 | RT without spaces (concatenated stream): 200/200
+
+=== 1. CALIBRATED PLANTS (HAND_ONLY vs TRUE_LEAF vs LINE_DISTINCT) ===
+
+--- PLANT_HAND_ONLY (null expected under hand_section) | null=hand_section (200x) ---
+  kt x ain  : obs= 46158/82282  (56.10%) | null=45966.7±247.8 (55.86%) | z= +0.77 | p_hi= 41 p_lo=159/200
+  ain x ain : obs= 73846/136579 (54.07%) | null=74187.0±282.1 (54.32%) | z= -1.21 | p_hi=180 p_lo= 21/200
+  kt x kt   : obs= 10036/16294  (61.59%) | null=10008.7± 99.0 (61.43%) | z= +0.28 | p_hi= 81 p_lo=121/200
+  kt x air  : obs=  3955/11209  (35.28%) | null= 3957.9± 89.2 (35.31%) | z= -0.03 | p_hi=101 p_lo=101/200
+  ain x air : obs= 14175/33436  (42.39%) | null=13996.5±202.5 (41.86%) | z= +0.88 | p_hi= 35 p_lo=165/200
+  air x air : obs=  2594/3667   (70.74%) | null= 2598.8± 64.3 (70.87%) | z= -0.07 | p_hi= 97 p_lo=105/200
+
+--- PLANT_TRUE_LEAF (50% slip; signal expected) | null=hand_section (200x) ---
+  kt x ain  : obs= 52507/82282  (63.81%) | null=42555.2±144.3 (51.72%) | z=+68.94 | p_hi=  0 p_lo=200/200
+  ain x ain : obs= 85415/136579 (62.54%) | null=69038.8±166.8 (50.55%) | z=+98.19 | p_hi=  0 p_lo=200/200
+  kt x kt   : obs= 10669/16294  (65.48%) | null= 8926.5± 69.4 (54.78%) | z=+25.12 | p_hi=  0 p_lo=200/200
+  kt x air  : obs=  3685/11209  (32.88%) | null= 5151.1± 66.4 (45.96%) | z=-22.09 | p_hi=200 p_lo=  0/200
+  ain x air : obs= 12215/33436  (36.53%) | null=16192.8±126.9 (48.43%) | z=-31.36 | p_hi=200 p_lo=  0/200
+  air x air : obs=  2411/3667   (65.75%) | null= 2006.7± 41.5 (54.72%) | z= +9.73 | p_hi=  0 p_lo=200/200
+
+--- PLANT_LINE_DISTINCT (50% slip): WITHIN-LINE FREE k/t+bench AGREEMENT (400x perms) ---
+  mode=all        perm=folio     : obs=322/458 (70.31%) | null=249.0±10.2 | z=+7.12 | p_hi=  0/200
+  mode=diff_word  perm=folio     : obs=311/442 (70.36%) | null=239.0± 9.7 | z=+7.46 | p_hi=  0/200
+  mode=diff_rest  perm=folio     : obs=266/379 (70.18%) | null=206.2± 9.5 | z=+6.33 | p_hi=  0/200
+  mode=diff_word  perm=folio_rest: obs=311/442 (70.36%) | null=250.3± 9.0 | z=+6.73 | p_hi=  0/200
+
+=== 2. REAL CURRIER B (ZL & IT): GLOBAL vs HAND vs HAND+SECTION ===
+
+--- CURRIER B ZL: STRATUM BREAKDOWN (hand, section) ---
+  H=- STARS        ( 1 fols): cXh=  7/57  (12.3%) | ain= 21/61  (34.4%) | air=  6/8   (75.0%)
+  H=2 BALNEO       (20 fols): cXh=149/281 (53.0%) | ain=495/913 (54.2%) | air= 29/31  (93.5%)
+  H=2 HERBAL_OTHER (25 fols): cXh= 79/247 (32.0%) | ain=107/589 (18.2%) | air= 62/78  (79.5%)
+  H=3 HERBAL_OTHER ( 6 fols): cXh=  3/38  ( 7.9%) | ain= 39/122 (32.0%) | air=  4/6   (66.7%)
+  H=3 STARS        (22 fols): cXh=159/607 (26.2%) | ain=732/2012(36.4%) | air=252/306 (82.4%)
+  H=4 OTHER        ( 1 fols): cXh=  0/2   ( 0.0%) | ain=  0/4   ( 0.0%) | air=0/0
+  H=5 HERBAL_OTHER ( 6 fols): cXh= 22/53  (41.5%) | ain= 12/45  (26.7%) | air=  6/7   (85.7%)
+  Within-(hand,section) folio residual Pearson r (min_n=5, 1000x within-stratum folio perm):
+    cXh vs ain  : r=+0.206 (n=70 fols, p_hi=  55/1000, p_lo= 945/1000)
+    cXh vs air  : r=+0.267 (n=23 fols, p_hi= 120/1000, p_lo= 880/1000)
+    ain vs air  : r=+0.616 (n=23 fols, p_hi=   0/1000, p_lo=1000/1000)
+  Simpson check on `ain x air`: mean p(ain) by N_ain=37.5% vs weighted by N_ain*N_air=26.6% (drop drives negative agreement!)
+  Concrete folios in H=2 BALNEO (sorted by ain%, showing lowest 4 & highest 4):
+    f76v : cXh=  57%(13/23) | ain=  18%( 8/ 44) | air= 100%( 3/ 3)
+    f82r : cXh=  79%(11/14) | ain=  21%( 8/ 39) | air= 100%( 1/ 1)
+    f77r : cXh=  75%( 3/ 4) | ain=  27%(17/ 62) | air=  -       
+    f77v : cXh=  23%( 3/13) | ain=  31%(12/ 39) | air= 100%( 1/ 1)
+    f80r : cXh=  76%(22/29) | ain=  71%(59/ 83) | air= 100%( 4/ 4)
+    f79v : cXh=  55%( 6/11) | ain=  75%(44/ 59) | air= 100%( 1/ 1)
+    f75v : cXh=  62%( 8/13) | ain=  77%(30/ 39) | air=  -       
+    f75r : cXh=  67%( 8/12) | ain=  92%(44/ 48) | air= 100%( 2/ 2)
+  Concrete folios in H=3 STARS (sorted by ain%, showing lowest 4 & highest 4):
+    f105r: cXh=  19%( 3/16) | ain=   2%( 1/ 49) | air=  62%(18/29)
+    f105v: cXh=  29%( 6/21) | ain=   4%( 4/ 89) | air=  81%(34/42)
+    f113v: cXh=  33%(12/36) | ain=  19%(20/104) | air=  86%(12/14)
+    f114r: cXh=   6%( 2/34) | ain=  20%(23/114) | air=  87%(39/45)
+    f111r: cXh=  57%(13/23) | ain=  53%(50/ 94) | air=  88%( 7/ 8)
+    f103r: cXh=  38%( 5/13) | ain=  55%(41/ 74) | air= 100%( 1/ 1)
+    f111v: cXh=  62%( 8/13) | ain=  73%(113/154) | air= 100%(10/10)
+    f116r: cXh=  64%( 9/14) | ain=  78%(90/115) | air= 100%( 3/ 3)
+  Physical leaf recto<->verso residual Pearson r (within same (hand,section), min_n=4):
+    cXh(r) vs cXh(v)      : r=+0.182 (n=31 pairs)
+    ain(r) vs ain(v)      : r=+0.557 (n=32 pairs)
+    air(r) vs air(v)      : r=+0.589 (n=9 pairs)
+    cXh(r/v) vs ain(v/r)  : r=+0.066 (n=64 pairs)
+
+--- CURRIER B ZL [unstratified global] | null=global (400x) ---
+  kt x ain  : obs= 49725/82282  (60.43%) | null=44719.6±241.6 (54.35%) | z=+20.72 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84124/136579 (61.59%) | null=72488.4±312.6 (53.07%) | z=+37.22 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11070/16294  (67.94%) | null= 9129.2±113.9 (56.03%) | z=+17.04 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3694/11209  (32.96%) | null= 4333.2±110.5 (38.66%) | z= -5.78 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 11989/33436  (35.86%) | null=14018.7±230.3 (41.93%) | z= -8.81 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2541/3667   (69.29%) | null= 2595.6± 79.0 (70.78%) | z= -0.69 | p_hi=306 p_lo= 96/400
+
+--- CURRIER B ZL [within HAND] | null=hand (400x) ---
+  kt x ain  : obs= 49725/82282  (60.43%) | null=45745.3±218.1 (55.60%) | z=+18.24 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84124/136579 (61.59%) | null=72863.2±272.6 (53.35%) | z=+41.30 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11070/16294  (67.94%) | null= 9918.9±109.3 (60.87%) | z=+10.53 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3694/11209  (32.96%) | null= 3993.6±100.1 (35.63%) | z= -2.99 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 11989/33436  (35.86%) | null=13841.8±197.3 (41.40%) | z= -9.39 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2541/3667   (69.29%) | null= 2583.9± 62.8 (70.46%) | z= -0.68 | p_hi=296 p_lo=108/400
+
+--- CURRIER B ZL [within HAND+SECTION] | null=hand_section (400x) ---
+  kt x ain  : obs= 49725/82282  (60.43%) | null=46244.6±231.8 (56.20%) | z=+15.02 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84124/136579 (61.59%) | null=74590.9±267.2 (54.61%) | z=+35.68 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11070/16294  (67.94%) | null= 9920.7± 96.6 (60.89%) | z=+11.90 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3694/11209  (32.96%) | null= 4021.8± 98.9 (35.88%) | z= -3.31 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 11989/33436  (35.86%) | null=13706.4±192.3 (40.99%) | z= -8.93 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2541/3667   (69.29%) | null= 2591.1± 64.7 (70.66%) | z= -0.77 | p_hi=300 p_lo=102/400
+
+--- CURRIER B ZL [ONLY H=2 BALNEO] | null=hand_section (400x) ---
+  kt x ain  : obs=  7163/13835  (51.77%) | null= 6956.6± 57.7 (50.28%) | z= +3.58 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 13636/23546  (57.91%) | null=11842.0± 78.7 (50.29%) | z=+22.79 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs=  1258/2314   (54.36%) | null= 1156.2± 23.2 (49.97%) | z= +4.39 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=   314/566    (55.48%) | null=  297.6± 11.5 (52.58%) | z= +1.43 | p_hi= 37 p_lo=366/400
+  ain x air : obs=   838/1566   (53.51%) | null=  839.1± 20.7 (53.58%) | z= -0.05 | p_hi=214 p_lo=189/400
+  air x air : obs=    21/25     (84.00%) | null=   21.8±  1.5 (87.06%) | z= -0.52 | p_hi=309 p_lo=181/400
+
+--- CURRIER B ZL [ONLY H=3 STARS] | null=hand_section (400x) ---
+  kt x ain  : obs= 34255/55470  (61.75%) | null=31343.5±194.1 (56.51%) | z=+15.00 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 59940/97630  (61.40%) | null=52419.8±201.9 (53.69%) | z=+37.24 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs=  7158/10325  (69.33%) | null= 6322.9± 89.2 (61.24%) | z= +9.36 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  2826/9036   (31.27%) | null= 3122.6± 90.3 (34.56%) | z= -3.28 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 10189/28631  (35.59%) | null=11809.9±182.0 (41.25%) | z= -8.91 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2403/3463   (69.39%) | null= 2457.3± 65.7 (70.96%) | z= -0.83 | p_hi=311 p_lo= 93/400
+
+--- CURRIER B ZL: WITHIN-LINE FREE k/t+bench AGREEMENT (400x perms) ---
+  mode=all        perm=folio     : obs=333/458 (72.71%) | null=308.9± 9.2 | z=+2.61 | p_hi=  3/400
+  mode=diff_word  perm=folio     : obs=317/442 (71.72%) | null=299.2± 9.3 | z=+1.91 | p_hi=  9/400
+  mode=diff_rest  perm=folio     : obs=271/379 (71.50%) | null=257.4± 8.6 | z=+1.58 | p_hi= 27/400
+  mode=diff_word  perm=folio_rest: obs=317/442 (71.72%) | null=312.6± 7.7 | z=+0.58 | p_hi=119/400
+
+--- CURRIER B IT: STRATUM BREAKDOWN (hand, section) ---
+  H=- STARS        ( 1 fols): cXh=  7/58  (12.1%) | ain= 25/60  (41.7%) | air=  6/8   (75.0%)
+  H=2 BALNEO       (20 fols): cXh=152/291 (52.2%) | ain=489/917 (53.3%) | air= 30/33  (90.9%)
+  H=2 HERBAL_OTHER (25 fols): cXh= 84/257 (32.7%) | ain=107/594 (18.0%) | air= 62/78  (79.5%)
+  H=3 HERBAL_OTHER ( 6 fols): cXh=  3/38  ( 7.9%) | ain= 41/122 (33.6%) | air=  4/4   (100.0%)
+  H=3 STARS        (22 fols): cXh=160/605 (26.4%) | ain=757/2012(37.6%) | air=248/292 (84.9%)
+  H=5 HERBAL_OTHER ( 6 fols): cXh= 23/61  (37.7%) | ain= 13/45  (28.9%) | air=  6/7   (85.7%)
+  Within-(hand,section) folio residual Pearson r (min_n=5, 1000x within-stratum folio perm):
+    cXh vs ain  : r=+0.205 (n=71 fols, p_hi=  58/1000, p_lo= 942/1000)
+    cXh vs air  : r=-0.060 (n=25 fols, p_hi= 577/1000, p_lo= 423/1000)
+    ain vs air  : r=+0.383 (n=25 fols, p_hi=   2/1000, p_lo= 998/1000)
+  Simpson check on `ain x air`: mean p(ain) by N_ain=38.2% vs weighted by N_ain*N_air=27.2% (drop drives negative agreement!)
+  Concrete folios in H=2 BALNEO (sorted by ain%, showing lowest 4 & highest 4):
+    f76v : cXh=  65%(13/20) | ain=  18%( 8/ 44) | air= 100%( 3/ 3)
+    f82r : cXh=  73%(11/15) | ain=  23%( 9/ 39) | air= 100%( 2/ 2)
+    f77r : cXh=  75%( 3/ 4) | ain=  27%(17/ 63) | air=  50%( 1/ 2)
+    f77v : cXh=  29%( 4/14) | ain=  30%(12/ 40) | air= 100%( 1/ 1)
+    f80r : cXh=  77%(23/30) | ain=  71%(60/ 84) | air= 100%( 4/ 4)
+    f79v : cXh=  46%( 6/13) | ain=  73%(43/ 59) | air= 100%( 1/ 1)
+    f75v : cXh=  57%( 8/14) | ain=  77%(30/ 39) | air=  -       
+    f75r : cXh=  53%( 8/15) | ain=  88%(42/ 48) | air= 100%( 1/ 1)
+  Concrete folios in H=3 STARS (sorted by ain%, showing lowest 4 & highest 4):
+    f105r: cXh=  25%( 4/16) | ain=   4%( 2/ 49) | air=  69%(18/26)
+    f105v: cXh=  30%( 6/20) | ain=   4%( 4/ 90) | air=  87%(33/38)
+    f113v: cXh=  34%(12/35) | ain=  19%(20/104) | air=  85%(11/13)
+    f113r: cXh=  16%(11/67) | ain=  20%(20/100) | air=  85%(11/13)
+    f115v: cXh=   6%( 3/52) | ain=  57%(38/ 67) | air=  86%( 6/ 7)
+    f103r: cXh=  36%( 5/14) | ain=  62%(46/ 74) | air= 100%( 1/ 1)
+    f111v: cXh=  62%( 8/13) | ain=  74%(114/155) | air= 100%( 9/ 9)
+    f116r: cXh=  64%( 9/14) | ain=  82%(94/115) | air= 100%( 3/ 3)
+  Physical leaf recto<->verso residual Pearson r (within same (hand,section), min_n=4):
+    cXh(r) vs cXh(v)      : r=+0.336 (n=31 pairs)
+    ain(r) vs ain(v)      : r=+0.557 (n=32 pairs)
+    air(r) vs air(v)      : r=+0.343 (n=9 pairs)
+    cXh(r/v) vs ain(v/r)  : r=+0.127 (n=64 pairs)
+
+--- CURRIER B IT [unstratified global] | null=global (400x) ---
+  kt x ain  : obs= 49637/83356  (59.55%) | null=45069.8±238.0 (54.07%) | z=+19.19 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84407/137395 (61.43%) | null=72508.4±308.5 (52.77%) | z=+38.57 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11367/16688  (68.11%) | null= 9340.4±120.5 (55.97%) | z=+16.82 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3547/10966  (32.35%) | null= 4188.2±122.7 (38.19%) | z= -5.23 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 11231/32304  (34.77%) | null=13520.1±215.1 (41.85%) | z=-10.64 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2421/3271   (74.01%) | null= 2402.6± 70.4 (73.45%) | z= +0.26 | p_hi=164 p_lo=239/400
+
+--- CURRIER B IT [within HAND] | null=hand (400x) ---
+  kt x ain  : obs= 49637/83356  (59.55%) | null=45747.0±231.6 (54.88%) | z=+16.80 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84407/137395 (61.43%) | null=72634.9±259.5 (52.87%) | z=+45.37 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11367/16688  (68.11%) | null=10117.3± 98.6 (60.63%) | z=+12.68 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3547/10966  (32.35%) | null= 3802.0± 95.6 (34.67%) | z= -2.67 | p_hi=398 p_lo=  2/400
+  ain x air : obs= 11231/32304  (34.77%) | null=13392.8±189.7 (41.46%) | z=-11.40 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2421/3271   (74.01%) | null= 2429.2± 57.8 (74.26%) | z= -0.14 | p_hi=216 p_lo=187/400
+
+--- CURRIER B IT [within HAND+SECTION] | null=hand_section (400x) ---
+  kt x ain  : obs= 49637/83356  (59.55%) | null=46244.4±243.4 (55.48%) | z=+13.94 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 84407/137395 (61.43%) | null=74364.1±275.8 (54.12%) | z=+36.42 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs= 11367/16688  (68.11%) | null=10117.9±101.9 (60.63%) | z=+12.26 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  3547/10966  (32.35%) | null= 3839.3± 86.8 (35.01%) | z= -3.37 | p_hi=400 p_lo=  0/400
+  ain x air : obs= 11231/32304  (34.77%) | null=13279.4±194.5 (41.11%) | z=-10.53 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2421/3271   (74.01%) | null= 2420.9± 56.2 (74.01%) | z= +0.00 | p_hi=202 p_lo=200/400
+
+--- CURRIER B IT [ONLY H=2 BALNEO] | null=hand_section (400x) ---
+  kt x ain  : obs=  7394/14445  (51.19%) | null= 7245.2± 56.2 (50.16%) | z= +2.65 | p_hi=  1 p_lo=399/400
+  ain x ain : obs= 13674/23777  (57.51%) | null=11922.6± 72.2 (50.14%) | z=+24.24 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs=  1303/2421   (53.82%) | null= 1209.4± 24.1 (49.95%) | z= +3.89 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=   333/598    (55.69%) | null=  309.5± 12.6 (51.75%) | z= +1.87 | p_hi= 14 p_lo=392/400
+  ain x air : obs=   819/1643   (49.85%) | null=  867.1± 20.1 (52.77%) | z= -2.39 | p_hi=397 p_lo=  3/400
+  air x air : obs=    24/28     (85.71%) | null=   23.2±  2.2 (83.04%) | z= +0.35 | p_hi=181 p_lo=276/400
+
+--- CURRIER B IT [ONLY H=3 STARS] | null=hand_section (400x) ---
+  kt x ain  : obs= 33784/55280  (61.11%) | null=30867.9±170.3 (55.84%) | z=+17.12 | p_hi=  0 p_lo=400/400
+  ain x ain : obs= 60203/97854  (61.52%) | null=51887.4±196.8 (53.03%) | z=+42.25 | p_hi=  0 p_lo=400/400
+  kt x kt   : obs=  7188/10301  (69.78%) | null= 6292.1± 97.7 (61.08%) | z= +9.17 | p_hi=  0 p_lo=400/400
+  kt x air  : obs=  2638/8725   (30.23%) | null= 2932.8± 88.0 (33.61%) | z= -3.35 | p_hi=400 p_lo=  0/400
+  ain x air : obs=  9445/27350  (34.53%) | null=11305.5±176.7 (41.34%) | z=-10.53 | p_hi=400 p_lo=  0/400
+  air x air : obs=  2273/3065   (74.16%) | null= 2275.3± 59.0 (74.23%) | z= -0.04 | p_hi=190 p_lo=212/400
+
+--- CURRIER B IT: WITHIN-LINE FREE k/t+bench AGREEMENT (400x perms) ---
+  mode=all        perm=folio     : obs=346/478 (72.38%) | null=322.1±10.3 | z=+2.33 | p_hi=  5/400
+  mode=diff_word  perm=folio     : obs=329/461 (71.37%) | null=310.4± 9.5 | z=+1.96 | p_hi= 13/400
+  mode=diff_rest  perm=folio     : obs=281/393 (71.50%) | null=266.4± 8.7 | z=+1.68 | p_hi= 16/400
+  mode=diff_word  perm=folio_rest: obs=329/461 (71.37%) | null=326.2± 8.5 | z=+0.34 | p_hi=151/400

@@ -1,0 +1,62 @@
+=== PART 1: IN-WORD ROTOR WITH RESET AT SPACES — FORWARD WALLS & CROSS-SPACE SYNERGY ===
+
+--- DECOMPOSITION: ME_17 (80x strict within-stratum perms, diff-body only, mbit) ---
+  Reversible RT (with_spaces, no_spaces) / 200: {'INWORD_2L_ADD': (200, 200), 'INWORD_2L_SUB': (200, 200)}
+  PLANT_INWORD_2L_ADD | inMI=  507 | cross(s2,fe): 732.3v143.3 (z=+203.9 p= 0) | wfol: 1682.4v1498.7 (z=+52.0 p= 0) | 3w_reset: 1128.7v810.2 (z=+66.5 p= 0)
+  PLANT_INWORD_2L_SUB | inMI=  498 | cross(s2,fe): 748.9v143.3 (z=+220.8 p= 0) | wfol: 1688.4v1502.3 (z=+53.3 p= 0) | 3w_reset: 1140.8v811.1 (z=+66.4 p= 0)
+  PLANT_INWORD_3L_ADD | inMI=  108 | cross(s2,fe): 520.4v155.7 (z=+120.8 p= 0) | wfol: 1919.1v1817.3 (z=+31.0 p= 0) | 3w_reset: 1649.2v1194.1 (z=+88.4 p= 0)
+  PLANT_SEAM_ONLY    | inMI= 1172 | cross(s2,fe):  24.2v 23.5 (z= +0.5 p=23) | wfol: 337.3v340.2 (z= -1.0 p=68) | 3w_reset: 233.8v232.4 (z= +0.5 p=25)
+  REAL_B_ZL          | inMI= 1177 | cross(s2,fe):  36.9v 23.0 (z=+12.5 p= 0) | wfol: 306.3v297.4 (z= +3.8 p= 0) | 3w_reset: 246.8v236.6 (z= +3.5 p= 0)
+  REAL_B_IT          | inMI= 1156 | cross(s2,fe):  36.7v 23.6 (z=+10.1 p= 0) | wfol: 302.5v289.4 (z= +4.5 p= 0) | 3w_reset: 240.0v231.5 (z= +2.7 p= 1)
+
+--- DECOMPOSITION: PME_17 (80x strict within-stratum perms, diff-body only, mbit) ---
+  Reversible RT (with_spaces, no_spaces) / 200: {'INWORD_2L_ADD': (200, 200), 'INWORD_2L_SUB': (200, 200)}
+  PLANT_INWORD_2L_ADD | inMI=  380 | cross(s2,fe): 688.7v160.1 (z=+160.9 p= 0) | wfol: 1661.3v1522.8 (z=+45.7 p= 0) | 3w_reset: 1278.1v989.9 (z=+56.0 p= 0)
+  PLANT_INWORD_2L_SUB | inMI=  387 | cross(s2,fe): 719.4v161.0 (z=+175.3 p= 0) | wfol: 1707.5v1552.2 (z=+42.7 p= 0) | 3w_reset: 1262.7v981.0 (z=+56.8 p= 0)
+  PLANT_INWORD_3L_ADD | inMI=   80 | cross(s2,fe): 457.7v172.8 (z=+93.2 p= 0) | wfol: 1872.4v1801.9 (z=+25.9 p= 0) | 3w_reset: 1767.8v1366.0 (z=+87.9 p= 0)
+  PLANT_SEAM_ONLY    | inMI=  714 | cross(s2,fe):  55.7v 52.4 (z= +1.8 p= 1) | wfol: 419.1v421.1 (z= -0.6 p=61) | 3w_reset: 258.6v262.6 (z= -1.3 p=73)
+  REAL_B_ZL          | inMI=  718 | cross(s2,fe):  70.3v 53.2 (z= +8.8 p= 0) | wfol: 360.3v352.1 (z= +2.6 p= 1) | 3w_reset: 265.8v254.5 (z= +3.7 p= 0)
+  REAL_B_IT          | inMI=  698 | cross(s2,fe):  71.6v 54.0 (z=+11.0 p= 0) | wfol: 352.4v344.5 (z= +2.4 p= 1) | 3w_reset: 260.1v249.1 (z= +3.1 p= 0)
+
+--- DECOMPOSITION: HALF_17 (80x strict within-stratum perms, diff-body only, mbit) ---
+  Reversible RT (with_spaces, no_spaces) / 200: {'INWORD_2L_ADD': (200, 200), 'INWORD_2L_SUB': (200, 200)}
+  PLANT_INWORD_2L_ADD | inMI=  412 | cross(s2,fe): 714.0v178.9 (z=+164.5 p= 0) | wfol: 1586.0v1427.1 (z=+38.1 p= 0) | 3w_reset: 1253.9v956.3 (z=+56.3 p= 0)
+  PLANT_INWORD_2L_SUB | inMI=  414 | cross(s2,fe): 700.3v176.3 (z=+184.0 p= 0) | wfol: 1550.9v1399.9 (z=+39.6 p= 0) | 3w_reset: 1238.8v960.0 (z=+65.2 p= 0)
+  PLANT_INWORD_3L_ADD | inMI=   93 | cross(s2,fe): 491.8v194.4 (z=+86.6 p= 0) | wfol: 1774.3v1697.9 (z=+28.8 p= 0) | 3w_reset: 1720.4v1322.6 (z=+94.5 p= 0)
+  PLANT_SEAM_ONLY    | inMI=  832 | cross(s2,fe): 111.6v108.6 (z= +1.2 p= 5) | wfol: 803.4v808.3 (z= -1.3 p=57) | 3w_reset: 447.2v447.7 (z= -0.1 p=33)
+  REAL_B_ZL          | inMI=  823 | cross(s2,fe): 131.6v108.7 (z=+10.2 p= 0) | wfol: 700.1v688.6 (z= +3.3 p= 0) | 3w_reset: 424.8v417.9 (z= +1.7 p= 4)
+  REAL_B_IT          | inMI=  790 | cross(s2,fe): 131.8v111.2 (z= +8.7 p= 0) | wfol: 706.5v694.3 (z= +3.5 p= 0) | 3w_reset: 417.3v411.7 (z= +1.4 p= 4)
+
+=== PART 2: BLIND SA DECRYPTION CRACKER (`ODD -> EVEN` CROSS-SPACE BIGRAM, LATIN 17) ===
+
+--- CRACKER ON ME_17 ---
+  PLANT_INWORD_ADD       (sign=+1): blind EVEN H=3.4688 b | SHUF_LINE=4.5326..4.6146 (mean=4.5713) | gain=+1.1025 b/bg
+  PLANT_INWORD_SUB       (sign=-1): blind EVEN H=3.4688 b | SHUF_LINE=4.5181..4.5479 (mean=4.5392) | gain=+1.0704 b/bg
+  REAL_B_ZL (ADD)        (sign=+1): blind EVEN H=3.7695 b | SHUF_LINE=3.7263..3.7645 (mean=3.7394) | gain=-0.0301 b/bg
+  REAL_B_IT (ADD)        (sign=+1): blind EVEN H=3.7545 b | SHUF_LINE=3.6964..3.7492 (mean=3.7227) | gain=-0.0317 b/bg
+  REAL_B_ZL (SUB)        (sign=-1): blind EVEN H=3.8355 b | SHUF_LINE=3.9016..3.9648 (mean=3.9330) | gain=+0.0975 b/bg
+  REAL_B_IT (SUB)        (sign=-1): blind EVEN H=3.8506 b | SHUF_LINE=3.8776..3.9536 (mean=3.9170) | gain=+0.0663 b/bg
+
+--- CRACKER ON PME_17 ---
+  PLANT_INWORD_ADD       (sign=+1): blind EVEN H=3.4688 b | SHUF_LINE=4.7164..4.7417 (mean=4.7275) | gain=+1.2587 b/bg
+  PLANT_INWORD_SUB       (sign=-1): blind EVEN H=3.4688 b | SHUF_LINE=4.7077..4.7454 (mean=4.7298) | gain=+1.2609 b/bg
+  REAL_B_ZL (ADD)        (sign=+1): blind EVEN H=3.5967 b | SHUF_LINE=3.6616..3.6829 (mean=3.6703) | gain=+0.0736 b/bg
+  REAL_B_IT (ADD)        (sign=+1): blind EVEN H=3.5778 b | SHUF_LINE=3.6331..3.6643 (mean=3.6497) | gain=+0.0719 b/bg
+  REAL_B_ZL (SUB)        (sign=-1): blind EVEN H=3.7718 b | SHUF_LINE=3.7887..3.8152 (mean=3.8004) | gain=+0.0285 b/bg
+  REAL_B_IT (SUB)        (sign=-1): blind EVEN H=3.7810 b | SHUF_LINE=3.8034..3.8601 (mean=3.8315) | gain=+0.0504 b/bg
+
+--- CRACKER ON HALF_17 ---
+  PLANT_INWORD_ADD       (sign=+1): blind EVEN H=3.4688 b | SHUF_LINE=4.6056..4.6539 (mean=4.6295) | gain=+1.1607 b/bg
+  PLANT_INWORD_SUB       (sign=-1): blind EVEN H=3.4688 b | SHUF_LINE=4.6153..4.6655 (mean=4.6376) | gain=+1.1688 b/bg
+  REAL_B_ZL (ADD)        (sign=+1): blind EVEN H=4.0488 b | SHUF_LINE=4.1515..4.1891 (mean=4.1714) | gain=+0.1227 b/bg
+  REAL_B_IT (ADD)        (sign=+1): blind EVEN H=4.0770 b | SHUF_LINE=4.1404..4.1741 (mean=4.1586) | gain=+0.0816 b/bg
+  REAL_B_ZL (SUB)        (sign=-1): blind EVEN H=4.1376 b | SHUF_LINE=4.1872..4.2058 (mean=4.1998) | gain=+0.0622 b/bg
+  REAL_B_IT (SUB)        (sign=-1): blind EVEN H=4.1211 b | SHUF_LINE=4.1503..4.2545 (mean=4.1947) | gain=+0.0736 b/bg
+
+=== PART 2b: SEAM_ONLY CONTROL ON SA CRACKER ===
+  SEAM_ONLY_ME_17        (sign=+1): blind EVEN H=3.8083 b | SHUF_LINE=3.7974..3.8156 (mean=3.8097) | gain=+0.0014 b/bg
+  SEAM_ONLY_ME_17        (sign=-1): blind EVEN H=3.8514 b | SHUF_LINE=3.9033..3.9803 (mean=3.9380) | gain=+0.0866 b/bg
+  SEAM_ONLY_PME_17       (sign=+1): blind EVEN H=3.6512 b | SHUF_LINE=3.6670..3.6955 (mean=3.6781) | gain=+0.0270 b/bg
+  SEAM_ONLY_PME_17       (sign=-1): blind EVEN H=3.8091 b | SHUF_LINE=3.7933..3.8749 (mean=3.8213) | gain=+0.0122 b/bg
+  SEAM_ONLY_HALF_17      (sign=+1): blind EVEN H=4.2133 b | SHUF_LINE=4.2136..4.2336 (mean=4.2227) | gain=+0.0095 b/bg
+  SEAM_ONLY_HALF_17      (sign=-1): blind EVEN H=4.1736 b | SHUF_LINE=4.1947..4.2662 (mean=4.2291) | gain=+0.0555 b/bg

@@ -1,0 +1,70 @@
+=== 1. REVERSIBLE wheel_vm CARD CHECK ===
+  card=f57v-tape-cuts-rotation: 200/200 unique RT
+
+=== 2. PER-CHARACTER PIECE-PACKING DENSITY (EXACT SAME CHAR BUDGET) ===
+  f57v written char budgets: R1=160, R3=103, R4=58 | R1+R3=263 | R1+R3+R4=321 | WORDS_ONLY=263
+
+  [PLANT_PACKED_TAPE | chars=320 items=67]:
+    OBS: uniq_ch=18 | uniq_bg= 86 (cov=0.975) | uniq_tg=186 (cov=0.915) | p2_cov=0.805 | s2_cov=0.753
+    vs CONTIG B PROSE (200x) : uniq_bg=54.1(p=0) | cov_bg=0.881(p=0) | uniq_tg=81.8(p=0) | cov_tg=0.667(p=0) | cov_p2=0.737(p=24) | cov_s2=0.872(p=200)
+    vs UNIQ B WORDS   (200x) : uniq_bg=77.9(p=9) | cov_bg=0.936(p=0) | uniq_tg=129.4(p=0) | cov_tg=0.728(p=0) | cov_p2=0.758(p=31) | cov_s2=0.897(p=200)
+    vs CONTIG A PROSE (200x) : uniq_bg=57.6(p=0) | cov_bg=0.803(p=0) | uniq_tg=84.2(p=0) | cov_tg=0.471(p=0) | cov_p2=0.703(p=2) | cov_s2=0.866(p=190)
+    vs UNIQ A WORDS   (200x) : uniq_bg=78.3(p=13) | cov_bg=0.885(p=0) | uniq_tg=128.0(p=0) | cov_tg=0.582(p=0) | cov_p2=0.723(p=2) | cov_s2=0.902(p=200)
+
+  [f57v R1+R3+R4 (all written) | chars=321 items=109]:
+    OBS: uniq_ch=19 | uniq_bg= 65 (cov=0.909) | uniq_tg= 92 (cov=0.558) | p2_cov=0.745 | s2_cov=0.932
+    vs CONTIG B PROSE (200x) : uniq_bg=55.0(p=14) | cov_bg=0.884(p=24) | uniq_tg=82.8(p=44) | cov_tg=0.668(p=199) | cov_p2=0.751(p=118) | cov_s2=0.876(p=5)
+    vs UNIQ B WORDS   (200x) : uniq_bg=77.8(p=200) | cov_bg=0.936(p=193) | uniq_tg=129.1(p=200) | cov_tg=0.729(p=200) | cov_p2=0.764(p=138) | cov_s2=0.898(p=22)
+    vs CONTIG A PROSE (200x) : uniq_bg=58.5(p=34) | cov_bg=0.814(p=1) | uniq_tg=86.4(p=59) | cov_tg=0.494(p=24) | cov_p2=0.712(p=62) | cov_s2=0.873(p=6)
+    vs UNIQ A WORDS   (200x) : uniq_bg=78.3(p=200) | cov_bg=0.886(p=52) | uniq_tg=128.4(p=200) | cov_tg=0.586(p=139) | cov_p2=0.724(p=76) | cov_s2=0.898(p=24)
+
+  [f57v R1+R3 (outer+mid) | chars=263 items=76]:
+    OBS: uniq_ch=19 | uniq_bg= 62 (cov=0.898) | uniq_tg= 86 (cov=0.542) | p2_cov=0.745 | s2_cov=0.912
+    vs CONTIG B PROSE (200x) : uniq_bg=50.5(p=3) | cov_bg=0.866(p=20) | uniq_tg=73.0(p=13) | cov_tg=0.637(p=197) | cov_p2=0.721(p=84) | cov_s2=0.850(p=4)
+    vs UNIQ B WORDS   (200x) : uniq_bg=70.7(p=195) | cov_bg=0.919(p=177) | uniq_tg=112.5(p=200) | cov_tg=0.688(p=200) | cov_p2=0.732(p=94) | cov_s2=0.878(p=37)
+    vs CONTIG A PROSE (200x) : uniq_bg=53.6(p=25) | cov_bg=0.781(p=1) | uniq_tg=75.5(p=30) | cov_tg=0.444(p=14) | cov_p2=0.686(p=33) | cov_s2=0.832(p=16)
+    vs UNIQ A WORDS   (200x) : uniq_bg=71.9(p=198) | cov_bg=0.868(p=33) | uniq_tg=111.5(p=200) | cov_tg=0.546(p=104) | cov_p2=0.693(p=33) | cov_s2=0.878(p=43)
+
+  [f57v WORDS_ONLY (55 words) | chars=263 items=55]:
+    OBS: uniq_ch=18 | uniq_bg= 64 (cov=0.909) | uniq_tg= 92 (cov=0.558) | p2_cov=0.745 | s2_cov=0.931
+    vs CONTIG B PROSE (200x) : uniq_bg=50.9(p=1) | cov_bg=0.867(p=8) | uniq_tg=73.2(p=3) | cov_tg=0.634(p=192) | cov_p2=0.724(p=78) | cov_s2=0.858(p=0)
+    vs UNIQ B WORDS   (200x) : uniq_bg=70.7(p=193) | cov_bg=0.918(p=149) | uniq_tg=111.9(p=199) | cov_tg=0.685(p=200) | cov_p2=0.721(p=75) | cov_s2=0.872(p=4)
+    vs CONTIG A PROSE (200x) : uniq_bg=53.9(p=12) | cov_bg=0.786(p=1) | uniq_tg=76.3(p=13) | cov_tg=0.450(p=10) | cov_p2=0.686(p=38) | cov_s2=0.849(p=4)
+    vs UNIQ A WORDS   (200x) : uniq_bg=72.3(p=197) | cov_bg=0.870(p=28) | uniq_tg=112.3(p=200) | cov_tg=0.545(p=75) | cov_p2=0.697(p=31) | cov_s2=0.879(p=10)
+
+=== 3. FORBIDDEN-SEAM ('FRANKENSTEIN') ANATOMY OF f57v vs CURRIER B & A ===
+  Rare/forbidden within-word bigrams (<=10x in all 94388 B bigrams):
+    f57v (R1+R3+R4):  2/212 (0.94%) | Currier B EVEN (vs ODD<=5): 199/47959 (0.41%) | Currier A: 293/42576 (0.69%)
+  f57v 55 words attested in: B=37/55 (67.3%), A=31/55 (56.4%), B_or_A=39/55 (70.9%)
+
+  [EVERY B-RARE/FORBIDDEN SEAM (<=20x in B ZL) INSIDE f57v ITEMS & ITS CUT SLICES]:
+    R1 rkedam     @ 45.2d : cut `r|kedam` (bg=`rk` B_ZL= 8 B_IT= 8 A= 1) -> L_in_B=  83 R_in_B=   0 (R_suf_B=    6) | L_A= 54 R_A=  0
+    R1 ddal       @ 79.9d : cut `d|dal` (bg=`dd` B_ZL=12 B_IT=12 A= 7) -> L_in_B=   9 R_in_B= 128 (R_suf_B=  291) | L_A= 37 R_A= 80
+    R1 sher       @294.1d : cut `she|r` (bg=`er` B_ZL= 8 B_IT=11 A= 4) -> L_in_B=   9 R_in_B=  83 (R_suf_B= 3231) | L_A= 14 R_A= 54
+    R3 yf         @ 70.9d : cut `y|f` (bg=`yf` B_ZL=14 B_IT=14 A= 6) -> L_in_B= 164 R_in_B=   1 (R_suf_B=   12) | L_A= 89 R_A=  0
+
+  [ALIGNMENT OF 2 B-FORBIDDEN CUTS ON R1+R3 vs R2 UNWRITTEN BEAKS / RED MARKS / QUARTERS]:
+    R2 ALL UNWRITTEN (20) : mean_dist= 4.05 deg | 360-rot p_lo=137/360 | 2000x cut-perm p_lo= 636/2000
+    R2 `v` BEAKS ONLY (4) : mean_dist=27.79 deg | 360-rot p_lo=223/360 | 2000x cut-perm p_lo=1436/2000
+    RED MARKS (4)         : mean_dist=32.95 deg | 360-rot p_lo=204/360 | 2000x cut-perm p_lo=1154/2000
+    QUARTER BOUNDS (4)    : mean_dist= 7.71 deg | 360-rot p_lo= 16/360 | 2000x cut-perm p_lo= 133/2000
+
+=== 4. WHAT SITS RADIALLY UNDER THE 4 RED MARKS & R4 SINGLE-LETTER INVENTORY ===
+  RED R1 `vs` @334.4d -> R1:vs(0.0d) | R2:x(1.1d) | R3:ofchey(1.2d) | R4:m(4.1d)
+  RED R1 `ar` @339.6d -> R1:ar(0.0d) | R2:k(1.0d) | R3:ofchey(4.0d) | R4:aiin(3.2d)
+  RED R3 `yf` @ 70.9d -> R1:sar(1.2d) | R2:x(0.1d) | R3:yf(0.0d) | R4:r(1.3d)
+  RED R3 `vo` @176.3d -> R1:dal(2.3d) | R2:p(1.1d) | R3:vo(0.0d) | R4:@170;(5.7d)
+
+  Single-char marks on f57v:
+    R4 (26): {'l': 5, 's': 4, 'd': 3, 'y': 3, 'o': 2, 'r': 2, 'x': 2, 'm': 1, 'e': 1, 'f': 1, 'k': 1, 't': 1}
+    R1 (16): {'o': 4, 'd': 2, 'l': 2, 'r': 2, 'm': 1, 'f': 1, 's': 1, 'y': 1, 'a': 1, 'k': 1}
+    R3 (8): {'o': 2, 'd': 1, 'l': 1, 's': 1, 'y': 1, 'k': 1, 'x': 1}
+  R4 single-letter set (12 unique: defklmorstxy) covers:
+    B_ZL word-FINAL chars: 82.5% | B_ZL word-INITIAL chars: 58.5% | B_ZL ALL chars: 63.4%
+    Top B FINAL chars MISSING from R4: [('n', 3913), ('g', 44), ('a', 30)]
+    Top B INITIAL chars MISSING from R4: [('q', 4157), ('c', 3524), ('a', 1473), ('p', 407)]
+
+=== 5. FREE-ROTATION RADIAL 3-RING COMPOSITION (R1, R3, R4 ROTATING FREELY) ===
+  Free-rotation R1(pref1-3) + R3(sub1-3) + R4(suf1-3) [sizes: 81 x 85 x 29]:
+    f66r+f85r1 (n=640): cov=0.728 (uniq_type=0.220) vs char-shuf_f57v=0.244 (p_hi= 0/60)
+    BLIND EVEN (n=11730): cov=0.742 (uniq_type=0.193) vs char-shuf_f57v=0.249 (p_hi= 0/60)

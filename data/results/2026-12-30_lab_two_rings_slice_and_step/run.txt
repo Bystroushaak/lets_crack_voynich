@@ -1,0 +1,99 @@
+Prose: 68 lines, 637 words, 410 unique; candidates O=260 I=228
+Floor (72 whole solo words): 283/637
+Ceiling FREE_SLICE (0..1 seam slice + whole solo): 552/637 (pairs=516, solo=36, OPTIMAL)
+[PLANT | program=held | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=637 (solver=637, OPTIMAL)
+  => PLANT held: 637/637 (pairs=637, solo=0, item_overlap=36+36/72) in 3.8s
+[PLANT | program=step1 | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=637 (solver=637, OPTIMAL)
+  => PLANT step1: 637/637 (pairs=637, solo=0, item_overlap=36+36/72) in 3.1s
+[PLANT | program=seam_turn | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=637 (solver=637, OPTIMAL)
+  => PLANT seam_turn: 637/637 (pairs=637, solo=0, item_overlap=36+36/72) in 3.1s
+[PLANT_DEALT(d=1) | program=held | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=133 (solver=130, FEASIBLE)
+    step 3 (joint wide 76+74): reader=133 (solver=108, FEASIBLE)
+  => PLANT_DEALT(d=1) held: 133/637 (pairs=129, solo=4, item_overlap=36+36/72) in 18.9s
+[PLANT_DEALT(d=1) | program=step1 | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=129 (solver=127, FEASIBLE)
+    step 3 (joint wide 75+76): reader=130 (solver=105, FEASIBLE)
+  => PLANT_DEALT(d=1) step1: 130/637 (pairs=129, solo=1, item_overlap=36+35/72) in 19.1s
+[PLANT_DEALT(d=1) | program=seam_turn | true_wheel=637/637]
+    step 1 (free items): 637 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=126 (solver=124, FEASIBLE)
+    step 3 (joint wide 78+75): reader=127 (solver=107, FEASIBLE)
+  => PLANT_DEALT(d=1) seam_turn: 127/637 (pairs=124, solo=3, item_overlap=35+36/72) in 19.0s
+[REAL | program=held]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=232 (solver=228, FEASIBLE)
+    step 3 (joint wide 72+75): reader=249 (solver=225, FEASIBLE)
+  => REAL held: 249/637 (pairs=132, solo=117) | RT=200/200 (uniq=188) in 25.6s
+  LOCUS f66r.54 (4/8 @t0=22, p=4 s=0): qokeeody=qokee|chody@13  qokeody=qokee|chody@13  qokeody=qokee|chody@13  qokar=MISS  sheky=MISS  qokeeody=qokee|chody@13  okedy=MISS  kodary=MISS
+  LOCUS f85r1.3 (4/11 @t0=10, p=3 s=1): tarar=tch|arar@23  otedy=MISS  opcheey=I@18  ykdaiir=MISS  chy=chk|ty@21  qotedy=MISS  qokchdy=qokal|fchdy@34  otedy=MISS  cheol=MISS  saiin=MISS  otedam=MISS
+  LOCUS f85r1.5 (4/10 @t0=14, p=4 s=0): tchedy=tch|shedy@23  kchedy=ke|chedy@22  qodaiin=MISS  olkeedy=MISS  oraiin=MISS  olshedy=MISS  okchy=MISS  kedy=ke|chedy@22  tedy=tch|shedy@23  tdam=MISS
+[REAL | program=step1]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=232 (solver=231, FEASIBLE)
+    step 3 (joint wide 70+76): reader=242 (solver=217, FEASIBLE)
+  => REAL step1: 242/637 (pairs=131, solo=111) | RT=200/200 (uniq=177) in 25.3s
+  LOCUS f66r.54 (2/8 @t0=30, p=2 s=0): qokeeody=qokee|chody@28  qokeody=MISS  qokeody=MISS  qokar=MISS  sheky=sheo|eky@21  qokeeody=MISS  okedy=MISS  kodary=MISS
+  LOCUS f85r1.3 (2/11 @t0= 2, p=1 s=1): tarar=MISS  otedy=MISS  opcheey=I@24  ykdaiir=MISS  chy=MISS  qotedy=MISS  qokchdy=MISS  otedy=MISS  cheol=MISS  saiin=sch|daiin@25  otedam=MISS
+  LOCUS f85r1.5 (2/10 @t0= 3, p=2 s=0): tchedy=tch|shedy@10  kchedy=kche|ady@14  qodaiin=MISS  olkeedy=MISS  oraiin=MISS  olshedy=MISS  okchy=MISS  kedy=MISS  tedy=MISS  tdam=MISS
+[REAL | program=seam_turn]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=228 (solver=225, FEASIBLE)
+    step 3 (joint wide 72+75): reader=252 (solver=220, FEASIBLE)
+  => REAL seam_turn: 252/637 (pairs=138, solo=114) | RT=200/200 (uniq=185) in 26.3s
+  LOCUS f66r.54 (3/8 @t0=11, p=3 s=0): qokeeody=qokee|chody@6  qokeody=qokee|chody@6  qokeody=qokee|chody@6  qokar=MISS  sheky=MISS  qokeeody=MISS  okedy=MISS  kodary=MISS
+  LOCUS f85r1.3 (3/11 @t0= 0, p=2 s=1): tarar=MISS  otedy=MISS  opcheey=I@35  ykdaiir=MISS  chy=chk|ty@10  qotedy=qote|shedy@19  qokchdy=MISS  otedy=MISS  cheol=MISS  saiin=MISS  otedam=MISS
+  LOCUS f85r1.5 (2/10 @t0=31, p=2 s=0): tchedy=MISS  kchedy=kche|ady@20  qodaiin=MISS  olkeedy=olk|sheedy@23  oraiin=MISS  olshedy=MISS  okchy=MISS  kedy=MISS  tedy=MISS  tdam=MISS
+[DEALT(d=1) | program=held]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=235 (solver=227, FEASIBLE)
+    step 3 (joint wide 72+75): reader=244 (solver=205, FEASIBLE)
+  => DEALT(d=1) held: 244/637 (pairs=136, solo=108) | RT=200/200 (uniq=193) in 16.8s
+[DEALT(d=2) | program=held]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=231 (solver=222, FEASIBLE)
+    step 3 (joint wide 72+75): reader=237 (solver=201, FEASIBLE)
+  => DEALT(d=2) held: 237/637 (pairs=127, solo=110) | RT=200/200 (uniq=184) in 17.5s
+[DEALT(d=1) | program=step1]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=225 (solver=216, FEASIBLE)
+    step 3 (joint wide 72+75): reader=211 (solver=177, FEASIBLE)
+  => DEALT(d=1) step1: 225/637 (pairs=123, solo=102) | RT=200/200 (uniq=184) in 17.4s
+[DEALT(d=2) | program=step1]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=237 (solver=229, FEASIBLE)
+    step 3 (joint wide 70+74): reader=250 (solver=214, FEASIBLE)
+  => DEALT(d=2) step1: 250/637 (pairs=135, solo=115) | RT=200/200 (uniq=177) in 17.3s
+[DEALT(d=1) | program=seam_turn]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=228 (solver=221, FEASIBLE)
+    step 3 (joint wide 70+74): reader=229 (solver=192, FEASIBLE)
+  => DEALT(d=1) seam_turn: 229/637 (pairs=130, solo=99) | RT=200/200 (uniq=184) in 17.5s
+[DEALT(d=2) | program=seam_turn]
+    step 1 (free items): 552 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=235 (solver=229, FEASIBLE)
+    step 3 (joint wide 70+74): reader=252 (solver=214, FEASIBLE)
+  => DEALT(d=2) seam_turn: 252/637 (pairs=136, solo=116) | RT=200/200 (uniq=182) in 17.5s
+[HOLDOUT 34->34 | program=held]
+    step 1 (free items): 286 (OPTIMAL)
+    step 2 (place 36+36 under held): reader=133 (solver=132, FEASIBLE)
+    step 3 (joint wide 70+71): reader=143 (solver=125, FEASIBLE)
+  => HOLDOUT held: seen=143/312 | unseen=127/325 (39.1%, p=64 s=63) | unseen_dealt_20=122..131 | unseen_any_turn=237/325 in 20.2s
+[HOLDOUT 34->34 | program=step1]
+    step 1 (free items): 287 (OPTIMAL)
+    step 2 (place 36+36 under step1): reader=128 (solver=126, FEASIBLE)
+    step 3 (joint wide 70+70): reader=130 (solver=110, FEASIBLE)
+  => HOLDOUT step1: seen=130/312 | unseen=116/325 (35.7%, p=68 s=48) | unseen_dealt_20=113..123 | unseen_any_turn=229/325 in 20.3s
+[HOLDOUT 34->34 | program=seam_turn]
+    step 1 (free items): 287 (OPTIMAL)
+    step 2 (place 36+36 under seam_turn): reader=131 (solver=129, FEASIBLE)
+    step 3 (joint wide 71+70): reader=142 (solver=134, FEASIBLE)
+  => HOLDOUT seam_turn: seen=142/312 | unseen=125/325 (38.5%, p=77 s=48) | unseen_dealt_20=120..134 | unseen_any_turn=194/325 in 20.1s

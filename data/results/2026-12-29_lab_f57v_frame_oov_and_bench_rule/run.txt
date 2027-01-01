@@ -1,0 +1,37 @@
+=== 1. REVERSIBLE wheel_vm CARD & BENCH-UNDO ROUND-TRIP CHECK ===
+  card=f57v-oov-bench-undo: 200/200 unique RT
+
+=== 2. EFFECT OF FORCED `gallows-into-bench` UNDO ON ALL 13 TABLE.TOML PLACES ===
+  13 TABLE places (122 words): RAW=62/122 (50.8%) | UNDO_KT=65/122 (53.3%) | UNDO_KTPF=65/122 (53.3%)
+    f85r1.30: chcthy     -> chtchy     | raw_ok=False undo_ok=False
+    f85r1.25: chcthdy    -> chtchdy    | raw_ok=False undo_ok=True 
+    f85r1.8 : chckhdy    -> chkchdy    | raw_ok=False undo_ok=True 
+    f85r1.2 : chckhdy    -> chkchdy    | raw_ok=False undo_ok=True 
+
+=== 3. 4x17 F57V FRAME COVERAGE: RAW vs BENCH-UNDO, IN_ODD vs TRUE_OOV ===
+  f66r ALL (ZL)    : ALL 153/294 (52.0% -> undo 52.7%) | IN_ODD 61.1% | OOV(73) 24.7% -> undo 27.4% | BENCH_MOD(12) 0 -> 2 (0.0%->16.7%)
+  f85r1 ALL (ZL)   : ALL 191/346 (55.2% -> undo 56.1%) | IN_ODD 65.6% | OOV(73) 16.4% -> undo 16.4% | BENCH_MOD(5) 0 -> 3 (0.0%->60.0%)
+  BLIND EVEN B ZL  : ALL 6364/11730 (54.3% -> undo 54.7%) | IN_ODD 60.9% | OOV(2033) 22.4% -> undo 23.0% | BENCH_MOD(358) 0 -> 51 (0.0%->14.2%)
+  BLIND EVEN B IT  : ALL 6332/11872 (53.3% -> undo 53.7%) | IN_ODD 59.9% | OOV(2198) 24.2% -> undo 24.7% | BENCH_MOD(351) 0 -> 44 (0.0%->12.5%)
+
+=== 4. REAL 4x17 F57V FRAME vs 60x DEALT 4x17 FRAMES (ON f66r+f85r1 ALL & OOV) ===
+  CLEAN ALL (640): RAW=344 (dealt mean=153.2, beat=0/60) | UNDO=349 (beat=0/60)
+  CLEAN OOV (146): RAW=30 (dealt mean=15.0, beat=0/60) | UNDO=32 (beat=0/60)
+  BENCH_MOD GAIN (undo - raw on 17 words): REAL=+5 (beat=3/60 dealt)
+
+=== 5. F57V RINGS (R1+R3+R4) SUB-WORD COMPOSITION ON TRUE_OOV vs 200x LENGTH-MATCHED B PROSE RINGS ===
+  f57v word items (R1+R3+R4, no unwritten marks): 55 words | unique 2..4-char pieces: 235
+  [TOKEN-SAMPLED B CTRL (mean unique 2..4-char pieces=203.2 vs f57v=235)]:
+    PLANT_F57V_OOV (300)         (n=300): f57v=1.000 vs ctrl_mean=0.220 (min=0.143 max=0.327) | p_hi=  0/200
+    CLEAN f66r+f85r1 OOV types   (n=144): f57v=0.514 vs ctrl_mean=0.368 (min=0.201 max=0.535) | p_hi=  1/200
+    BLIND EVEN B ZL OOV types    (n=600): f57v=0.425 vs ctrl_mean=0.400 (min=0.295 max=0.510) | p_hi= 54/200
+    BLIND EVEN B IT OOV types    (n=600): f57v=0.450 vs ctrl_mean=0.396 (min=0.305 max=0.510) | p_hi= 20/200
+  [UNIQUE-TYPE B CTRL (mean unique 2..4-char pieces=275.6 vs f57v=235)]:
+    PLANT_F57V_OOV (300)         (n=300): f57v=1.000 vs ctrl_mean=0.291 (min=0.193 max=0.400) | p_hi=  0/200
+    CLEAN f66r+f85r1 OOV types   (n=144): f57v=0.514 vs ctrl_mean=0.464 (min=0.319 max=0.583) | p_hi= 39/200
+    BLIND EVEN B ZL OOV types    (n=600): f57v=0.425 vs ctrl_mean=0.487 (min=0.372 max=0.598) | p_hi=189/200
+    BLIND EVEN B IT OOV types    (n=600): f57v=0.450 vs ctrl_mean=0.492 (min=0.383 max=0.583) | p_hi=170/200
+
+=== 6. SLOT-COMBINATORIAL ANATOMY OF TRUE_OOV WORDS ===
+  f66r+f85r1 OOV     (n= 144): ODD (front+core+tail)=41.7% | 1-step front/e-run=17.4% | bench-undo->ODD=1
+  BLIND EVEN ZL OOV  (n=1749): ODD (front+core+tail)=41.4% | 1-step front/e-run=15.3% | bench-undo->ODD=5

@@ -1,0 +1,38 @@
+=== LITERAL DRAWN f57v EXTENDED GEOMETRY SUITE (R1:8=3.075 deg, R4:7=2.000 deg) ===
+=== Clean: 67 lines / 640 words | Rest B: ZL=22401, IT=22127 | Latin17=90000 ===
+
+=== PART 1: TWO-RAY / TWO-LETTER LATIN INPUT `phi(L1) + phi(L2)` ON LITERAL DRAWN f57v ===
+  Active distinct drawn slots: R1=16/17, R3+R4=13/17 -> 169/169 unique pairs | PLANT_2RAY_LATIN RT = 200/200
+  PLANT_2RAY_LATIN   | cov=100.0% | MI@drawn=215.32 mbit | vs WIDTH: 215.32 vs 145.04+-34.74 (z=+2.0, p= 0/50) | vs KIND: 215.32 vs 150.58+-37.87 (z=+1.7, p= 3/50) | max_scan=231.35@(0, 330)
+  REAL_CURRIER_B_ZL  | cov= 40.7% | MI@drawn=149.80 mbit | vs WIDTH: 149.80 vs 170.65+-41.05 (z=-0.5, p=34/50) | vs KIND: 149.80 vs 177.89+-41.02 (z=-0.7, p=38/50) | max_scan=191.53@(330, 60)
+  REAL_CURRIER_B_IT  | cov= 41.2% | MI@drawn=150.40 mbit | vs WIDTH: 150.40 vs 171.61+-41.45 (z=-0.5, p=33/50) | vs KIND: 150.40 vs 178.52+-41.18 (z=-0.7, p=38/50) | max_scan=190.94@(330, 300)
+  CLEAN_f66r_f85r1   | cov= 40.3% | MI@drawn=270.00 mbit | vs WIDTH: 270.00 vs 266.18+-48.12 (z=+0.1, p=21/50) | vs KIND: 270.00 vs 273.47+-47.48 (z=-0.1, p=25/50) | max_scan=350.89@(0, 300)
+
+=== PART 2: DIAMETER RULER (`phi` + `phi + 180 deg`) WITH `SLICE` ON LITERAL DRAWN f57v ===
+  [PLANT_DIAM_R1_OPP authentic 15th-c Latin RT = 200/200]
+  DIAM_R1_OPP_R1       | FIX=640/640 (100.0%) vs WIDTH: 640.00 vs 272.20+-74.50 (z=+4.9, p= 0/30) | vs KIND: 640.00 vs 277.50+-80.60 (z=+4.5, p= 0/30) | LINE=640 vs KIND 277.5
+  DIAM_R1_OPP_R1       | FIX=144/640 (22.5%) vs WIDTH: 144.00 vs 147.85+-11.34 (z=-0.3, p=28/40) | vs KIND: 144.00 vs 144.47+-12.40 (z=-0.0, p=18/40) | LINE=144 vs KIND 144.5
+  DIAM_R3_OPP_R3       | FIX=134/640 (20.9%) vs WIDTH: 134.00 vs 142.60+-9.94 (z=-0.9, p=35/40) | vs KIND: 134.00 vs 136.82+-8.23 (z=-0.3, p=27/40) | LINE=134 vs KIND 136.8
+  DIAM_12|34_BOTH      | FIX=208/640 (32.5%) vs WIDTH: 208.00 vs 220.50+-9.35 (z=-1.3, p=28/30) | vs KIND: 208.00 vs 211.93+-7.53 (z=-0.5, p=20/30) | LINE=269 vs KIND 270.8
+
+=== PART 3: CROSS-ITEM CONTINUOUS CIRCULAR TAPE ARC (`TAPE_ARC`, 1-4 CHARS WRAPPING ACROSS ITEMS) ===
+  Ring 1 continuous ribbon (len=160): contains 'edy'=False, 'eedy'=False, 'dy'=3, 'ch'=4
+  Ring 3 continuous ribbon (len=102): contains 'edy'=False, 'eedy'=False, 'dy'=0, 'ch'=4
+  Ring 4 continuous ribbon (len=56): contains 'edy'=False, 'eedy'=False, 'dy'=2, 'ch'=0
+  [PLANT_TAPE_12|34_112deg authentic 15th-c Latin RT = 200/200]
+  [12|34 | TAPE_ARC] d=  4 | FIX=640/640 (100.0%) W:640.00 vs 526.40+-24.45 (z=+4.6, p= 0/20) K:640.00 vs 515.50+-44.80 (z=+2.8, p= 0/20) | LINE=640 (K:543.2) FREE=640 (K:582.9)
+    Recovered Delta = 4 deg (true = 112 deg, exact=False)
+
+=== PART 3 (REAL CUTS): CROSS-ITEM CONTINUOUS TAPE ARC (`TAPE_ARC`, step=6 deg, 20x WIDTH & KIND NULLS) ===
+  [12|34 | TAPE_ARC] d=252 | FIX=293/640 (45.8%) W:293.00 vs 329.95+-13.64 (z=-2.7, p=19/20) K:293.00 vs 306.80+-18.54 (z=-0.7, p=14/20) | LINE=389 (W:411.1, K:389.6) FREE=460 (K:457.4)
+  [1|234 | TAPE_ARC] d= 30 | FIX=291/640 (45.5%) W:291.00 vs 334.55+-23.82 (z=-1.8, p=18/20) K:291.00 vs 311.40+-19.06 (z=-1.1, p=18/20) | LINE=377 (W:413.0, K:390.6) FREE=446 (K:458.4)
+  [123|4 | TAPE_ARC] d=246 | FIX=340/640 (53.1%) W:340.00 vs 333.30+-14.18 (z=+0.5, p= 5/20) K:340.00 vs 312.00+-10.44 (z=+2.7, p= 0/20) | LINE=396 (W:399.3, K:380.8) FREE=443 (K:429.9)
+  [13|24 | TAPE_ARC] d=240 | FIX=327/640 (51.1%) W:327.00 vs 337.25+-13.12 (z=-0.8, p=16/20) K:327.00 vs 305.80+-10.81 (z=+2.0, p= 0/20) | LINE=395 (W:415.3, K:387.1) FREE=457 (K:459.1)
+
+=== PART 4: ALL 3 PHYSICAL THREE-DISC CUTS (`12|3|4`, `1|2|34`, `1|23|4`) OVER `(Delta1, Delta2)` (SLICE) ===
+  [PLANT_3DISC_12|3|4_(72,216) authentic 15th-c Latin RT = 200/200]
+  [12|3|4 | 3-DISC] best=( 72,216) | 640/640 (100.0%) | W:640.00 vs 565.13+-31.13 (z=+2.4, p= 0/15) | K:640.00 vs 535.33+-41.15 (z=+2.5, p= 0/15)
+    Recovered (Delta1, Delta2) = (72, 216) vs true (72, 216)
+  [12|3|4 | 3-DISC] best=(260,336) | 295/640 (46.1%) | W:295.00 vs 301.60+-9.98 (z=-0.7, p=15/20) | K:295.00 vs 275.70+-10.72 (z=+1.8, p= 1/20) | UNSEEN ZL=10325/22401 (46.1%) IT=9884/22127 (44.7%) vs KIND 9881
+  [1|2|34 | 3-DISC] best=( 92,260) | 249/640 (38.9%) | W:249.00 vs 277.90+-15.12 (z=-1.9, p=19/20) | K:249.00 vs 264.15+-19.93 (z=-0.8, p=13/20) | UNSEEN ZL=8758/22401 (39.1%) IT=8331/22127 (37.7%) vs KIND 9090
+  [1|23|4 | 3-DISC] best=(260,336) | 292/640 (45.6%) | W:292.00 vs 305.55+-12.31 (z=-1.1, p=18/20) | K:292.00 vs 271.95+-10.35 (z=+1.9, p= 0/20) | UNSEEN ZL=9692/22401 (43.3%) IT=9252/22127 (41.8%) vs KIND 9334

@@ -1,0 +1,40 @@
+=== f57v R2 (17 places): ['o', 'l', 'd', 'r', 'v', 'x', 'k', 'm', 'f', '@169;v', 't', 's', '@170;', '@171;', 'y', 'e', '@172;'] ===
+=== Unwritten R2 marks (5/17 = 29.4%): [4, 9, 12, 13, 16] -> ['v', '@169;v', '@170;', '@171;', '@172;'] ===
+=== Authentic 15th-c Latin cleartext: 84454 words (10694 types), 484364 folded-17 chars ===
+
+=== ROUND-TRIP VERIFICATION (200 MESSAGES EACH) ===
+  A1_ABBREV3_GLUE_SHORT    un-glue/abbrev RT = 200/200
+  A2_ABBREV3_GLUE_LRS      un-glue/abbrev RT = 200/200
+  A3_ABBREV_SYL_GLUE       un-glue/abbrev RT = 200/200
+  B1_SWAP_DISJOINT_LINE    exact cleartext RT = 200/200 (with spaces) | 0/200 (without spaces)
+  B2_SWAP_SHARED_1WORD     exact cleartext RT = 200/200 (with spaces) | 0/200 (without spaces)
+  B3_SWAP_SHARED_LINE      exact cleartext RT = 200/200 (with spaces) | 0/200 (without spaces)
+  B4_SWAP_WORD_CXH         exact cleartext RT = 200/200 (with spaces) | 200/200 (without spaces)
+
+=== 8-WALL EVALUATION (REAL CURRIER B ZL & IT vs SEAM_ONLY vs BRANCH A & BRANCH B) ===
+  REAL_CURRIER_B_ZL      | TTR=0.493 Hap=67.9% H=9.79 inMI=3359 | R3=+6.93pp | XFol= +2.2 | PB=1.19x( +7.3) IB=1.10x( +4.2) | d1=+14.0(+11.3) 3w=-14.9(-3.2) | HMM2=  +0.6 | cXh=+4.9(n=548)
+  REAL_CURRIER_B_IT      | TTR=0.502 Hap=67.1% H=9.85 inMI=3367 | R3=+6.22pp | XFol= +1.8 | PB=1.20x( +8.1) IB=1.08x( +2.4) | d1=+11.9( +9.5) 3w=-13.9(-3.3) | HMM2=  +1.0 | cXh=+5.3(n=552)
+  SEAM_ONLY              | TTR=0.518 Hap=39.9% H=9.60 inMI=3370 | R3=+7.35pp | XFol= +0.9 | PB=1.07x( +2.1) IB=1.03x( +1.3) | d1= +1.4( +0.8) 3w=-21.7(-6.6) | HMM2=  +0.1 | cXh=+0.4(n=551)
+  A1_ABBREV3_GLUE_SHORT  | TTR=0.571 Hap=46.6% H=10.14 inMI=3115 | R3=+8.90pp | XFol= +3.1 | PB=1.34x(+15.3) IB=1.03x( +2.5) | d1=+21.0(+24.0) 3w= -3.4(-0.9) | HMM2=  +0.4 | cXh=-0.3(n=669)
+  A2_ABBREV3_GLUE_LRS    | TTR=0.658 Hap=64.7% H=10.88 inMI=3162 | R3=+4.61pp | XFol= +2.7 | PB=1.51x(+14.3) IB=1.00x( +0.1) | d1=+23.3(+16.9) 3w= -8.4(-2.6) | HMM2=  +0.1 | cXh=+0.8(n=670)
+  A3_ABBREV_SYL_GLUE     | TTR=0.629 Hap=54.2% H=10.82 inMI=3426 | R3=+18.63pp | XFol= +8.1 | PB=1.33x(+11.2) IB=1.02x( +0.9) | d1=+15.1(+16.6) 3w=-21.0(-6.7) | HMM2=  -0.0 | cXh=+3.5(n=578)
+  B1_SWAP_DISJOINT_LINE  | TTR=0.471 Hap=50.4% H=9.50 inMI=3447 | R3=+31.78pp | XFol= +2.8 | PB=1.07x( +2.3) IB=1.01x( +0.3) | d1=+28.3(+17.6) 3w= -7.8(-2.2) | HMM2=  -0.0 | cXh=+0.7(n=529)
+  B2_SWAP_SHARED_1WORD   | TTR=0.573 Hap=30.2% H=10.16 inMI=3546 | R3=+13.63pp | XFol= +5.2 | PB=1.00x( +0.1) IB=1.00x( -0.2) | d1=+19.2(+15.4) 3w=-11.1(-2.7) | HMM2=  +0.1 | cXh=-1.0(n=564)
+  B3_SWAP_SHARED_LINE    | TTR=0.567 Hap=31.8% H=10.10 inMI=3552 | R3=+13.98pp | XFol= +6.5 | PB=1.00x( -0.2) IB=1.00x( +0.1) | d1=+13.9(+13.1) 3w=-10.0(-2.7) | HMM2=  +0.0 | cXh=+0.6(n=603)
+  B4_SWAP_WORD_CXH       | TTR=0.603 Hap=61.0% H=10.70 inMI=3057 | R3=+20.74pp | XFol= +8.3 | PB=1.54x(+21.4) IB=1.00x( +0.1) | d1=+64.6(+53.0) 3w= -4.2(-0.9) | HMM2=  +0.3 | cXh=+5.2(n=346)
+=== 1. DECONFOUNDED INTERIOR `cXh` BOUNDARY CHECK (POSITION-MATCHED NON-cXh NULL) ===
+  REAL_CURRIER_B_ZL        (n=393 interior) | obs_L1=0.0680 | vs line-shuf: 0.0458 (z= +2.7) | vs (L,h)-matched non-cXh: 0.0579 (z= +0.9, p=38/200)
+  REAL_CURRIER_B_IT        (n=404 interior) | obs_L1=0.0684 | vs line-shuf: 0.0422 (z= +2.8) | vs (L,h)-matched non-cXh: 0.0600 (z= +0.7, p=47/200)
+  SEAM_ONLY                (n=373 interior) | obs_L1=0.0445 | vs line-shuf: 0.0425 (z= +0.2) | vs (L,h)-matched non-cXh: 0.0488 (z= -0.4, p=130/200)
+  PLANT_B4_SWAP_CXH        (n=224 interior) | obs_L1=0.0894 | vs line-shuf: 0.0530 (z= +2.8) | vs (L,h)-matched non-cXh: 0.0624 (z= +2.0, p=5/200)
+
+=== 2. CALIBRATED `HMM2` ON REAL RING-BIAS `R2<->R4` SWAPS (f57v UNWRITTEN R2 TRIGGERS) ===
+  REAL_CURRIER_B_ZL          | HMM2 obs=  +2.4 vs wfol_shuf=  +0.5+- 0.1 | excess=  +1.9 mbit (z= +14.6)
+  REAL_CURRIER_B_IT          | HMM2 obs=  +1.7 vs wfol_shuf=  +0.4+- 0.1 | excess=  +1.3 mbit (z= +15.5)
+  SEAM_ONLY                  | HMM2 obs=  +0.2 vs wfol_shuf=  +0.0+- 0.0 | excess=  +0.1 mbit (z= +11.0)
+  [PLANT_R2R4_DISJOINT_100 RT = 200/200]
+  PLANT_R2R4_DISJOINT_100    | HMM2 obs= +14.2 vs wfol_shuf=  -0.1+- 0.0 | excess= +14.3 mbit (z=+901.9)
+  [PLANT_R2R4_SOFT_80_20 RT = 200/200]
+  PLANT_R2R4_SOFT_80_20      | HMM2 obs= +16.3 vs wfol_shuf=  +0.0+- 0.0 | excess= +16.3 mbit (z=+649.0)
+  [PLANT_R2R4_SOFT_70_30 RT = 200/200]
+  PLANT_R2R4_SOFT_70_30      | HMM2 obs= +18.5 vs wfol_shuf=  -0.0+- 0.0 | excess= +18.5 mbit (z=+1001.3)
