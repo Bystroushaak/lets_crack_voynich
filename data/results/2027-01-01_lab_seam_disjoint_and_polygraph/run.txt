@@ -1,0 +1,131 @@
+=== ASTROLAB LAB W7: E_{t-1}-GATED SEAM-DISJOINT K=4 & POLYGRAPHIC COORDINATE WHEELS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words
+
+=== PART 1: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN PASSAGES EACH) ===
+  SEAM_DISJOINT_SYL_K4        : 200/200 EXACT RT | cores= 296 | sample=['chpaiin', 'ainaiin', 'oshechl', 'alain', 'amar', 'oshetal']
+  SEAM_DISJOINT_MORPHEME_K4   : 200/200 EXACT RT | cores=1352 | sample=['eeky', 'ochekar', 'shky', 'okey', 'shecthedchain', 'chfchedy']
+  POLYGRAPH_2L_SEAM_SHIFT     : 200/200 EXACT RT | cores= 306 | sample=['kedalair', 'shory', 'drain', 'ochedytal', 'lagol', 'torshy']
+  POLYGRAPH_3COORD_LLULL      : 200/200 EXACT RT | cores= 171 | sample=['ocheokor', 'sheokm', 'shedy', 'chokaiin', 'pors', 'ochkchhy']
+  Generated SEAM_DISJOINT_SYL_K4        : {'lat_words_per_tok': 0.343, 'toks_per_lat_word': 2.91, 'lat_chars_per_tok': 2.0, 'vocab_types': 3070, 'M_types': 231}
+  Generated SEAM_DISJOINT_MORPHEME_K4   : {'lat_words_per_tok': 0.439, 'toks_per_lat_word': 2.28, 'lat_chars_per_tok': 2.57, 'vocab_types': 4413, 'M_types': 1041}
+  Generated POLYGRAPH_2L_SEAM_SHIFT     : {'lat_words_per_tok': 0.343, 'toks_per_lat_word': 2.92, 'lat_chars_per_tok': 2.0, 'vocab_types': 5564, 'M_types': 289}
+  Generated POLYGRAPH_3COORD_LLULL      : {'lat_words_per_tok': 0.438, 'toks_per_lat_word': 2.28, 'lat_chars_per_tok': 2.56, 'vocab_types': 7379, 'M_types': 162}
+
+=== PART 2: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY CHECK ===
+  REAL_CURRIER_B_ZL            | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT            | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  SEAM_DISJOINT_SYL_K4         | H(E)=3.99b | I(M;E)=1229.5mb | I(P;M)=760.4mb | I(P;E|M)=179.5mb
+  SEAM_DISJOINT_MORPHEME_K4    | H(E)=3.99b | I(M;E)=1792.8mb | I(P;M)=835.4mb | I(P;E|M)=159.9mb
+  POLYGRAPH_2L_SEAM_SHIFT      | H(E)=4.01b | I(M;E)=1444.1mb | I(P;M)=643.3mb | I(P;E|M)=266.9mb
+  POLYGRAPH_3COORD_LLULL       | H(E)=4.29b | I(M;E)= 432.9mb | I(P;M)=290.6mb | I(P;E|M)=584.3mb
+
+=== PART 3: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 W7 MODELS) ===
+  REAL_CURRIER_B_ZL            | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+7.07pp | XFol= +4.7 | PB_ex=1.15x( +7.4) PB_bd=1.15x( +6.8) | IB=1.07x( +3.8) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT            | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.34pp | XFol= +2.1 | PB_ex=1.16x( +5.8) PB_bd=1.17x( +6.1) | IB=1.08x( +3.6) | EP= 234/ 16(14.5x)
+  SEAM_DISJOINT_SYL_K4         | h2=2.20b | TTR=0.555 Hap=39.8% H=10.09 inMI=3816 | R3=+38.93pp | XFol= +6.9 | PB_ex=1.20x( +7.9) PB_bd=1.19x( +9.4) | IB=1.02x( +1.3) | EP= 295/  8(35.2x)
+  SEAM_DISJOINT_MORPHEME_K4    | h2=2.34b | TTR=0.596 Hap=48.4% H=10.58 inMI=3827 | R3=+34.64pp | XFol= +7.6 | PB_ex=1.14x( +5.8) PB_bd=1.13x( +5.1) | IB=1.01x( +0.5) | EP= 242/  5(44.4x)
+  POLYGRAPH_2L_SEAM_SHIFT      | h2=2.42b | TTR=0.775 Hap=44.5% H=11.49 inMI=3957 | R3=+4.64pp | XFol= +3.1 | PB_ex=1.00x( +0.0) PB_bd=1.01x( +0.3) | IB=1.02x( +1.1) | EP=  69/  3(20.2x)
+  POLYGRAPH_3COORD_LLULL       | h2=2.37b | TTR=0.872 Hap=40.7% H=12.27 inMI=4202 | R3=+11.02pp | XFol= +2.5 | PB_ex=0.99x( -0.2) PB_bd=1.02x( +0.5) | IB=0.99x( -1.4) | EP=  73/  5(15.3x)
+
+=== PART 4: CRYPTANALYTIC DISTINGUISHABILITY (coreMI_lag1/lag2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL            | coreMI_lag1=+109.1mb (raw 233.6) | coreMI_lag2=+24.8mb (raw 162.9) | K3=1.39 (bg=2.8%/k4=2.0%) | STEP4=0/15
+  REAL_CURRIER_B_IT            | coreMI_lag1=+101.9mb (raw 228.7) | coreMI_lag2=+25.0mb (raw 163.6) | K3=1.42 (bg=2.7%/k4=1.9%) | STEP4=0/13
+  SEAM_DISJOINT_SYL_K4         | coreMI_lag1=+700.3mb (raw 841.2) | coreMI_lag2=+176.3mb (raw 336.6) | K3=2.16 (bg=28.1%/k4=13.0%) | STEP4=128/382
+  SEAM_DISJOINT_MORPHEME_K4    | coreMI_lag1=+738.2mb (raw 875.1) | coreMI_lag2=+199.2mb (raw 352.4) | K3=2.39 (bg=36.0%/k4=15.1%) | STEP4=213/547
+  POLYGRAPH_2L_SEAM_SHIFT      | coreMI_lag1=+29.9mb (raw 164.6) | coreMI_lag2= +2.3mb (raw 150.5) | K3=11.55 (bg=14.3%/k4=1.2%) | STEP4=0/5
+  POLYGRAPH_3COORD_LLULL       | coreMI_lag1=+83.9mb (raw 229.5) | coreMI_lag2= +2.1mb (raw 165.9) | K3=3.29 (bg=25.0%/k4=7.6%) | STEP4=7/29
+
+=== PART 5: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL            ALL     | V0=1.105x | V4=1.243x( 506/407.2, z=+4.8, d=+0.138x, p= 0/30) | EX=1.23 DP=1.30 DE=1.28 DPE=1.18
+  REAL_CURRIER_B_ZL            LAG_GE3 | V0=0.986x | V4=1.187x( 273/230.1, z=+2.1, d=+0.201x, p= 0/30) | EX=1.12 DP=1.06 DE=1.26 DPE=1.25
+  REAL_CURRIER_B_IT            ALL     | V0=1.112x | V4=1.238x( 437/353.1, z=+3.8, d=+0.126x, p= 0/30) | EX=1.18 DP=1.39 DE=1.30 DPE=1.18
+  REAL_CURRIER_B_IT            LAG_GE3 | V0=0.979x | V4=1.207x( 222/184.0, z=+2.0, d=+0.228x, p= 0/30) | EX=1.08 DP=1.05 DE=1.36 DPE=1.26
+  SEAM_DISJOINT_SYL_K4         ALL     | V0=1.234x | V4=1.051x(1611/1532.4, z=+2.2, d=-0.183x, p=30/30) | EX=1.23 DP=1.26 DE=0.97 DPE=0.98
+  SEAM_DISJOINT_SYL_K4         LAG_GE3 | V0=1.152x | V4=1.041x( 871/836.9, z=+1.3, d=-0.111x, p=30/30) | EX=1.20 DP=1.12 DE=1.00 DPE=0.97
+  SEAM_DISJOINT_MORPHEME_K4    ALL     | V0=1.206x | V4=1.135x(1083/954.5, z=+5.3, d=-0.072x, p=29/30) | EX=1.24 DP=1.14 DE=0.99 DPE=1.15
+  SEAM_DISJOINT_MORPHEME_K4    LAG_GE3 | V0=1.102x | V4=1.078x( 530/491.8, z=+1.8, d=-0.024x, p=19/30) | EX=1.16 DP=0.90 DE=1.02 DPE=1.20
+  POLYGRAPH_2L_SEAM_SHIFT      ALL     | V0=1.016x | V4=1.030x(1959/1901.8, z=+1.7, d=+0.014x, p=11/30) | EX=1.04 DP=1.01 DE=1.03 DPE=1.03
+  POLYGRAPH_2L_SEAM_SHIFT      LAG_GE3 | V0=1.037x | V4=1.055x(1100/1042.9, z=+2.1, d=+0.018x, p=10/30) | EX=1.02 DP=1.10 DE=1.10 DPE=1.00
+  POLYGRAPH_3COORD_LLULL       ALL     | V0=1.008x | V4=0.968x(2766/2857.9, z=-1.6, d=-0.040x, p=23/30) | EX=1.03 DP=1.01 DE=0.96 DPE=0.97
+  POLYGRAPH_3COORD_LLULL       LAG_GE3 | V0=0.920x | V4=0.978x(1530/1564.6, z=-1.0, d=+0.058x, p= 7/30) | EX=0.97 DP=1.07 DE=0.95 DPE=0.99
+
+=== PART 6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: SEAM_DISJOINT_SYL_K4 CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.602x V4=1.181x | EX=1.66x DP=1.76x DE=1.03x DPE=1.05x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.258x V4=1.095x | EX=1.27x DP=1.36x DE=1.06x DPE=1.00x
+    S3_SAME_LEAF_RV           | V0=1.161x V4=1.046x | EX=1.17x DP=1.19x DE=0.99x DPE=1.03x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.088x V4=1.019x | EX=1.07x DP=1.11x DE=0.98x DPE=1.04x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.804x V4=0.928x | EX=0.76x DP=0.82x DE=0.93x DPE=1.05x
+
+  [SPATIAL SCALE LADDER: SEAM_DISJOINT_MORPHEME_K4 CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.576x V4=1.272x | EX=1.59x DP=1.18x DE=1.08x DPE=1.18x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.362x V4=1.210x | EX=1.47x DP=1.30x DE=1.10x DPE=0.92x
+    S3_SAME_LEAF_RV           | V0=1.073x V4=1.020x | EX=1.02x DP=1.00x DE=1.01x DPE=1.06x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.964x V4=0.958x | EX=0.91x DP=0.85x DE=1.03x DPE=1.00x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.783x V4=0.835x | EX=0.62x DP=0.76x DE=0.98x DPE=0.98x
+
+  [SPATIAL SCALE LADDER: POLYGRAPH_2L_SEAM_SHIFT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.228x V4=1.065x | EX=1.18x DP=1.18x DE=1.06x DPE=0.98x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.154x V4=1.028x | EX=1.13x DP=1.09x DE=0.98x DPE=1.02x
+    S3_SAME_LEAF_RV           | V0=1.163x V4=0.998x | EX=1.11x DP=1.03x DE=0.99x DPE=0.94x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.077x V4=0.998x | EX=1.05x DP=1.06x DE=0.99x DPE=0.97x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.902x V4=0.986x | EX=0.91x DP=0.89x DE=0.99x DPE=1.04x
+
+  [SPATIAL SCALE LADDER: POLYGRAPH_3COORD_LLULL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.094x V4=0.979x | EX=1.10x DP=1.04x DE=0.98x DPE=0.96x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.255x V4=1.027x | EX=1.18x DP=1.03x DE=1.05x DPE=1.00x
+    S3_SAME_LEAF_RV           | V0=1.068x V4=0.985x | EX=1.01x DP=0.96x DE=0.99x DPE=0.98x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.031x V4=0.988x | EX=0.97x DP=1.03x DE=1.00x DPE=0.98x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.850x V4=0.995x | EX=0.83x DP=0.96x DE=0.99x DPE=1.01x
+
+=== PART 7: UPGRADED STRESS TEST A — SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16) ===
+  REAL_CURRIER_B_ZL            [BOTH ] | top1=0.745(ch 0.742, d=+0.003) diffM=0.732(d=+0.001) diffPE=0.671(d=-0.006)
+  REAL_CURRIER_B_ZL            [LEFT ] | top1=0.751(ch 0.741, d=+0.010) diffM=0.741(d=+0.008) diffPE=0.674(d=-0.012)
+  REAL_CURRIER_B_ZL            [RIGHT] | top1=0.748(ch 0.759, d=-0.011) diffM=0.738(d=-0.018) diffPE=0.695(d=-0.011)
+  REAL_CURRIER_B_IT            [BOTH ] | top1=0.741(ch 0.738, d=+0.003) diffM=0.729(d=-0.002) diffPE=0.666(d=-0.009)
+  REAL_CURRIER_B_IT            [LEFT ] | top1=0.755(ch 0.737, d=+0.017) diffM=0.737(d=+0.006) diffPE=0.680(d=-0.007)
+  REAL_CURRIER_B_IT            [RIGHT] | top1=0.750(ch 0.755, d=-0.005) diffM=0.736(d=-0.015) diffPE=0.699(d=-0.009)
+  SEAM_DISJOINT_SYL_K4         [BOTH ] | top1=0.904(ch 0.877, d=+0.026) diffM=0.867(d=-0.007) diffPE=0.789(d=+0.037) | diffM_hom@1= 1.9%/@3= 9.4%(ch=1.1%,n=160)
+  SEAM_DISJOINT_SYL_K4         [LEFT ] | top1=0.933(ch 0.916, d=+0.017) diffM=0.912(d=-0.001) diffPE=0.844(d=+0.011) | diffM_hom@1= 0.0%/@3= 0.0%(ch=1.1%,n=160)
+  SEAM_DISJOINT_SYL_K4         [RIGHT] | top1=0.953(ch 0.923, d=+0.029) diffM=0.944(d=+0.021) diffPE=0.889(d=+0.046) | diffM_hom@1=28.7%/@3=40.6%(ch=1.1%,n=160)
+  SEAM_DISJOINT_MORPHEME_K4    [BOTH ] | top1=0.928(ch 0.862, d=+0.065) diffM=0.860(d=+0.003) diffPE=0.799(d=+0.036) | diffM_hom@1= 0.0%/@3= 5.0%(ch=1.2%,n=160)
+  SEAM_DISJOINT_MORPHEME_K4    [LEFT ] | top1=0.960(ch 0.903, d=+0.058) diffM=0.926(d=+0.026) diffPE=0.892(d=+0.037) | diffM_hom@1= 0.0%/@3= 0.0%(ch=1.2%,n=160)
+  SEAM_DISJOINT_MORPHEME_K4    [RIGHT] | top1=0.958(ch 0.891, d=+0.067) diffM=0.957(d=+0.066) diffPE=0.874(d=+0.024) | diffM_hom@1=23.1%/@3=38.8%(ch=1.2%,n=160)
+  POLYGRAPH_2L_SEAM_SHIFT      [BOTH ] | top1=0.739(ch 0.723, d=+0.016) diffM=0.738(d=+0.016) diffPE=0.567(d=-0.024)
+  POLYGRAPH_2L_SEAM_SHIFT      [LEFT ] | top1=0.767(ch 0.739, d=+0.028) diffM=0.766(d=+0.027) diffPE=0.599(d=-0.022)
+  POLYGRAPH_2L_SEAM_SHIFT      [RIGHT] | top1=0.783(ch 0.750, d=+0.033) diffM=0.783(d=+0.034) diffPE=0.588(d=-0.008)
+  POLYGRAPH_3COORD_LLULL       [BOTH ] | top1=0.894(ch 0.793, d=+0.101) diffM=0.890(d=+0.098) diffPE=0.756(d=+0.065)
+  POLYGRAPH_3COORD_LLULL       [LEFT ] | top1=0.894(ch 0.875, d=+0.019) diffM=0.892(d=+0.018) diffPE=0.811(d=+0.032)
+  POLYGRAPH_3COORD_LLULL       [RIGHT] | top1=0.938(ch 0.875, d=+0.063) diffM=0.938(d=+0.062) diffPE=0.778(d=+0.032)
+
+=== PART 8: STRESS TEST B — HELD-OUT ODD -> EVEN BIGRAM CROSS-ENTROPY ===
+  REAL_CURRIER_B_ZL            | OOV=18.2% | H_uni= 9.98 H_seam= 9.89 H_bg=10.04 | dH(bg-uni)= -59.3mb dH(seam)=+83.7mb dH(bg-seam)=-143.0mb | core_dH= -64.4mb (coreOOV= 5.8%)
+  REAL_CURRIER_B_IT            | OOV=18.7% | H_uni=10.04 H_seam= 9.98 H_bg=10.11 | dH(bg-uni)= -73.5mb dH(seam)=+63.4mb dH(bg-seam)=-137.0mb | core_dH= -65.2mb (coreOOV= 5.9%)
+  SEAM_DISJOINT_SYL_K4         | OOV= 9.4% | H_uni=10.33 H_seam= 9.28 H_bg= 9.21 | dH(bg-uni)=+1118.8mb dH(seam)=+1056.4mb dH(bg-seam)= +62.4mb | core_dH=+736.1mb (coreOOV= 0.3%)
+  SEAM_DISJOINT_MORPHEME_K4    | OOV=15.3% | H_uni=10.80 H_seam= 9.87 H_bg= 9.89 | dH(bg-uni)=+912.6mb dH(seam)=+929.6mb dH(bg-seam)= -17.0mb | core_dH=+875.9mb (coreOOV= 2.6%)
+  POLYGRAPH_2L_SEAM_SHIFT      | OOV=19.5% | H_uni=11.77 H_seam=11.65 H_bg=11.95 | dH(bg-uni)=-175.8mb dH(seam)=+120.9mb dH(bg-seam)=-296.8mb | core_dH=-106.1mb (coreOOV= 0.0%)
+  POLYGRAPH_3COORD_LLULL       | OOV=25.7% | H_uni=12.60 H_seam=12.26 H_bg=12.39 | dH(bg-uni)=+204.0mb dH(seam)=+333.7mb dH(bg-seam)=-129.7mb | core_dH= -22.0mb (coreOOV= 0.0%)
+
+Done in 33.3s.

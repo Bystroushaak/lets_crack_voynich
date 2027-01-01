@@ -1,0 +1,449 @@
+=== ASTROLAB LAB W17: HARD SEAM IN REGLUE_LRS, MULTILINGUAL BENCHMARK & INDEPENDENT-CLITIC WHEELS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=23041->REGLUE_LRS 20898 (-9.3%), B_IT=22755->REGLUE_LRS 20884 (-8.2%)
+
+=== PART 1A.1: 2x2 LENGTH-MATRIX HARD-SEAM DISSECTION INSIDE REGLUE_LRS(CURRIER B ZL) ===
+  Cell                   |     n (   %) | BWD E|M | P==""hd|E8 | dH(P|E8) | M|P,E8-P
+  ------------------------------------------------------------------------------
+  ALL_PAIRS              | 18449 (100.0) |   +57.6 |     +125.9 |   +101.1 |     +8.6
+  SS (<=3, <=3)          |   210 ( 1.1) |   +63.5 |       +2.0 |     +0.0 |    +20.8
+  SL (<=3, >=4)          |  1316 ( 7.1) |   +17.8 |      +30.6 |    +65.0 |     +2.8
+  LS (>=4, <=3)          |  1576 ( 8.5) |  +124.7 |     +190.9 |    +19.2 |   +116.8
+  LL (>=4, >=4)          | 15347 (83.2) |   +51.7 |      +99.1 |   +115.8 |     +1.0
+  LL_NO_FAM (w_t excl)   | 14684 (79.6) |   +49.0 |      +92.0 |   +119.2 |     -0.6
+  LL_NO_FAM (both excl)  | 14074 (76.3) |   +46.5 |      +85.4 |   +115.1 |     -1.0
+
+  --- Top-10 (E_{t-1}, w_t) MI/PMI drivers by length cell (REGLUE_LRS(CURRIER B ZL)) ---
+    [ALL_PAIRS]: (edy,qokeedy:154/+99/pmi=1.48), (edy,qokedy:137/+87/pmi=1.44), (l,chedy:120/+62/pmi=1.06), (l,shedy:106/+58/pmi=1.13), (n,chey:95/+53/pmi=1.19)
+      cont: (edy,qokeey:88/+41/pmi=0.90), (y,qokain:97/+41/pmi=0.78), (y,qokeey:93/+39/pmi=0.78), (y,daiin:81/+34/pmi=0.78), (edy,qokain:82/+33/pmi=0.74)
+    [SS (<=3, <=3)]: (oth,y:7/+5/pmi=1.63), (r,y:5/+2/pmi=0.95), (dy,dy:4/+2/pmi=1.00), (l,dar:5/+2/pmi=0.64), (l,qol:5/+2/pmi=0.64)
+      cont: (y,kar:4/+2/pmi=0.78), (l,rol:4/+2/pmi=0.68), (y,dy:5/+0/pmi=0.10)
+    [SL (<=3, >=4)]: (l,shedy:36/+16/pmi=0.85), (l,chedy:31/+12/pmi=0.70), (l,sheedy:14/+8/pmi=1.28), (oth,qokain:4/+4/pmi=3.20), (y,qokaiin:4/+3/pmi=1.77)
+      cont: (l,cheedy:6/+3/pmi=1.14), (dy,daiin:4/+3/pmi=1.63), (l,keedy:7/+3/pmi=0.91), (r,shey:11/+3/pmi=0.50), (r,cheo:4/+2/pmi=1.32)
+    [LS (>=4, <=3)]: (n,y:43/+25/pmi=1.26), (edy,qol:45/+25/pmi=1.15), (r,y:22/+14/pmi=1.44), (n,ol:21/+13/pmi=1.40), (y,qol:43/+15/pmi=0.63)
+      cont: (n,chl:11/+8/pmi=1.66), (y,ral:12/+8/pmi=1.51), (edy,ldy:11/+7/pmi=1.38), (oth,lor:6/+5/pmi=2.52), (l,kar:10/+6/pmi=1.42)
+    [LL (>=4, >=4)]: (edy,qokeedy:154/+94/pmi=1.36), (edy,qokedy:137/+83/pmi=1.34), (n,chey:95/+56/pmi=1.28), (l,chedy:89/+47/pmi=1.08), (y,qokain:97/+42/pmi=0.83)
+      cont: (y,qokeey:93/+40/pmi=0.82), (l,shedy:70/+36/pmi=1.04), (edy,qokeey:88/+37/pmi=0.78), (n,shey:61/+32/pmi=1.05), (y,daiin:74/+32/pmi=0.82)
+    [LL_NO_FAM (w_t excl)]: (edy,qokeedy:154/+93/pmi=1.34), (edy,qokedy:137/+82/pmi=1.31), (n,chey:95/+56/pmi=1.28), (l,chedy:89/+47/pmi=1.10), (y,qokain:97/+42/pmi=0.83)
+      cont: (y,qokeey:93/+40/pmi=0.82), (l,shedy:70/+36/pmi=1.06), (edy,qokeey:88/+36/pmi=0.75), (n,shey:61/+32/pmi=1.06), (n,chckhy:50/+28/pmi=1.19)
+    [LL_NO_FAM (both excl)]: (edy,qokeedy:154/+91/pmi=1.28), (edy,qokedy:137/+80/pmi=1.27), (n,chey:80/+48/pmi=1.31), (l,chedy:83/+46/pmi=1.18), (y,qokain:97/+41/pmi=0.80)
+      cont: (y,qokeey:93/+40/pmi=0.81), (l,shedy:66/+36/pmi=1.14), (edy,qokeey:88/+35/pmi=0.72), (n,shey:51/+26/pmi=1.04), (n,chckhy:42/+24/pmi=1.19)
+
+=== PART 1A.1: 2x2 LENGTH-MATRIX HARD-SEAM DISSECTION INSIDE REGLUE_LRS(CURRIER B IT) ===
+  Cell                   |     n (   %) | BWD E|M | P==""hd|E8 | dH(P|E8) | M|P,E8-P
+  ------------------------------------------------------------------------------
+  ALL_PAIRS              | 18447 (100.0) |   +56.0 |     +121.2 |    +99.0 |     +8.6
+  SS (<=3, <=3)          |   183 ( 1.0) |   +51.8 |       +0.0 |     +0.0 |    +13.2
+  SL (<=3, >=4)          |  1215 ( 6.6) |   +26.9 |      +32.9 |    +47.6 |     +1.2
+  LS (>=4, <=3)          |  1507 ( 8.2) |  +115.1 |     +181.6 |    +17.9 |   +113.8
+  LL (>=4, >=4)          | 15542 (84.3) |   +51.2 |     +100.5 |   +112.3 |     +2.3
+  LL_NO_FAM (w_t excl)   | 14863 (80.6) |   +48.5 |      +93.3 |   +116.4 |     +0.2
+  LL_NO_FAM (both excl)  | 14236 (77.2) |   +46.3 |      +84.5 |   +111.7 |     -0.1
+
+  --- Top-10 (E_{t-1}, w_t) MI/PMI drivers by length cell (REGLUE_LRS(CURRIER B IT)) ---
+    [ALL_PAIRS]: (edy,qokeedy:152/+97/pmi=1.46), (edy,qokedy:132/+82/pmi=1.41), (l,chedy:127/+67/pmi=1.09), (l,shedy:113/+63/pmi=1.18), (n,chey:97/+54/pmi=1.16)
+      cont: (edy,qokeey:91/+43/pmi=0.94), (y,qokain:99/+43/pmi=0.82), (y,qokeey:94/+40/pmi=0.80), (n,chckhy:50/+28/pmi=1.21), (edy,qokain:82/+32/pmi=0.72)
+    [SS (<=3, <=3)]: (l,qol:5/+2/pmi=0.65), (y,dy:5/+1/pmi=0.38), (l,dar:5/+1/pmi=0.33)
+    [SL (<=3, >=4)]: (l,shedy:39/+17/pmi=0.84), (l,chedy:36/+15/pmi=0.81), (oth,qokain:4/+4/pmi=3.52), (l,sheedy:13/+7/pmi=1.00), (r,oiin:6/+4/pmi=1.77)
+      cont: (oth,daiin:5/+3/pmi=1.59), (y,qokaiin:4/+3/pmi=1.80), (l,keedy:7/+4/pmi=1.03), (y,shey:10/+4/pmi=0.71), (dy,daiin:4/+3/pmi=1.71)
+    [LS (>=4, <=3)]: (edy,qol:51/+27/pmi=1.08), (n,y:19/+13/pmi=1.64), (y,qol:48/+17/pmi=0.61), (n,ol:19/+12/pmi=1.52), (oth,lor:7/+6/pmi=3.01)
+      cont: (y,ral:13/+9/pmi=1.60), (r,y:10/+7/pmi=1.85), (n,chl:9/+6/pmi=1.70), (edy,ldy:11/+6/pmi=1.28), (l,kar:10/+6/pmi=1.33)
+    [LL (>=4, >=4)]: (edy,qokeedy:152/+93/pmi=1.37), (edy,qokedy:132/+79/pmi=1.33), (n,chey:97/+56/pmi=1.24), (l,chedy:91/+47/pmi=1.06), (y,qokain:99/+44/pmi=0.84)
+      cont: (l,shedy:74/+39/pmi=1.08), (edy,qokeey:91/+40/pmi=0.84), (y,qokeey:93/+40/pmi=0.81), (n,shey:62/+31/pmi=0.98), (n,chckhy:50/+28/pmi=1.19)
+    [LL_NO_FAM (w_t excl)]: (edy,qokeedy:152/+92/pmi=1.34), (edy,qokedy:132/+78/pmi=1.30), (n,chey:97/+56/pmi=1.24), (l,chedy:91/+48/pmi=1.08), (y,qokain:99/+44/pmi=0.85)
+      cont: (l,shedy:74/+39/pmi=1.09), (y,qokeey:93/+40/pmi=0.82), (edy,qokeey:91/+39/pmi=0.81), (n,shey:62/+31/pmi=0.98), (n,chckhy:50/+28/pmi=1.20)
+    [LL_NO_FAM (both excl)]: (edy,qokeedy:152/+90/pmi=1.29), (edy,qokedy:132/+77/pmi=1.26), (n,chey:80/+46/pmi=1.25), (l,chedy:84/+46/pmi=1.14), (l,shedy:70/+39/pmi=1.16)
+      cont: (y,qokain:99/+43/pmi=0.82), (y,qokeey:93/+40/pmi=0.81), (edy,qokeey:91/+38/pmi=0.78), (n,shey:53/+26/pmi=0.98), (n,chckhy:42/+24/pmi=1.20)
+
+=== PART 1A.2: IN-VOCAB & P-M-E MORPHOLOGICAL VALIDITY OF REGLUE_LRS (CURRIER B ZL) ===
+  REGLUE_A      : n=1388 (types=1021) | in_B_tok= 29.4% in_B_typ= 13.5% | CANON_A_clean=100.0% M_in_B= 60.7% PME_full= 60.7% prev_end_ynmdy=21.0%
+    top in_B : [('oraiin', 44, 23), ('saiin', 35, 85), ('raiin', 18, 59), ('orain', 11, 13), ('olaiin', 11, 33), ('rain', 11, 21)]
+    top OOV  : [('darar', 8), ('otainar', 7), ('chesaiin', 7), ('daiinal', 5), ('qokainar', 5), ('eeesaiin', 4)]
+  REGLUE_LRS_HD : n= 755 (types= 485) | in_B_tok= 49.9% in_B_typ= 33.0% | CANON_A_clean=100.0% M_in_B= 71.9% PME_full= 68.9% prev_end_ynmdy= 1.1%
+    top in_B : [('olshedy', 23, 22), ('olchedy', 19, 35), ('ol', 12, 423), ('olkaiin', 10, 28), ('olcheey', 9, 8), ('lchedy', 9, 115)]
+    top OOV  : [('orcheey', 6), ('olokaiin', 6), ('olsaiin', 5), ('ororaiin', 4), ('olraiin', 4), ('ololaiin', 4)]
+  TOTAL_REGLUE  : n=2143 (types=1492) | in_B_tok= 36.6% in_B_typ= 19.6% | CANON_A_clean=100.0% M_in_B= 64.7% PME_full= 63.6% prev_end_ynmdy=14.0%
+    top in_B : [('oraiin', 45, 23), ('saiin', 36, 85), ('olshedy', 23, 22), ('olchedy', 19, 35), ('raiin', 18, 59), ('olaiin', 12, 33)]
+    top OOV  : [('olsaiin', 8), ('darar', 8), ('otainar', 7), ('chesaiin', 7), ('orcheey', 6), ('olokaiin', 6)]
+  [100x Null RAND_ADJ_SAME_LINE] TOTAL obs=36.6% vs null=7.84%±0.60% (z=+48.0, p_hi=0/100)
+  [100x Null LINE_SHUF_REGLUE  ] TOTAL obs=36.6% vs null=17.75%±0.70% (z=+27.0, p_hi=0/100)
+    -> Step1 REGLUE_A          : obs=29.4% vs null=12.30%±0.81% (z=+21.1, p_hi=0/100)
+    -> Step2 REGLUE_LRS_HD     : obs=49.9% vs null=25.20%±1.33% (z=+18.6, p_hi=0/100)
+
+=== PART 1A.2: IN-VOCAB & P-M-E MORPHOLOGICAL VALIDITY OF REGLUE_LRS (CURRIER B IT) ===
+  REGLUE_A      : n=1303 (types=1001) | in_B_tok= 24.9% in_B_typ= 12.0% | CANON_A_clean=100.0% M_in_B= 55.8% PME_full= 55.6% prev_end_ynmdy=22.1%
+    top in_B : [('oraiin', 41, 27), ('saiin', 18, 99), ('olaiin', 12, 33), ('oraiiin', 8, 4), ('otarar', 8, 4), ('orar', 8, 6)]
+    top OOV  : [('okarar', 8), ('otainar', 6), ('chesaiin', 6), ('daiinal', 5), ('qokainar', 5), ('qokarar', 4)]
+  REGLUE_LRS_HD : n= 568 (types= 372) | in_B_tok= 40.7% in_B_typ= 24.5% | CANON_A_clean=100.0% M_in_B= 66.7% PME_full= 64.8% prev_end_ynmdy= 1.6%
+    top in_B : [('olshedy', 20, 23), ('olchedy', 19, 36), ('olcheey', 9, 9), ('olsheey', 8, 6), ('olshey', 8, 11), ('olchey', 6, 24)]
+    top OOV  : [('orshedy', 9), ('orcheey', 6), ('olokaiin', 6), ('olsaiin', 5), ('ololaiin', 4), ('orokain', 4)]
+  TOTAL_REGLUE  : n=1871 (types=1365) | in_B_tok= 29.7% in_B_typ= 15.2% | CANON_A_clean=100.0% M_in_B= 59.1% PME_full= 58.4% prev_end_ynmdy=15.9%
+    top in_B : [('oraiin', 41, 27), ('olshedy', 20, 23), ('olchedy', 19, 36), ('saiin', 18, 99), ('olaiin', 12, 33), ('olcheey', 9, 9)]
+    top OOV  : [('orshedy', 9), ('okarar', 8), ('olsaiin', 7), ('otainar', 6), ('chesaiin', 6), ('orcheey', 6)]
+  [100x Null RAND_ADJ_SAME_LINE] TOTAL obs=29.7% vs null=5.75%±0.54% (z=+44.5, p_hi=0/100)
+  [100x Null LINE_SHUF_REGLUE  ] TOTAL obs=29.7% vs null=14.76%±0.71% (z=+21.0, p_hi=0/100)
+    -> Step1 REGLUE_A          : obs=24.9% vs null=10.28%±0.90% (z=+16.2, p_hi=0/100)
+    -> Step2 REGLUE_LRS_HD     : obs=40.7% vs null=22.19%±1.42% (z=+13.0, p_hi=0/100)
+
+=== PART 1A.3: CLEAN ANCHORS AUDIT (f66r & f85r1) FOR REGLUE_LRS ===
+  Anchor f66r : prose_lines=33, toks=294 (hard=280, uncertain_commas=14) | REGLUE_A=6, REGLUE_LRS_HD=5, total=11 (3.7%) | in_B_ZL=4/11 (36.4%), in_B_IT=4/11 (36.4%) | hits_on_comma=2
+    REGLUE_A examples   : f66r.62:chky+axor->chkyaxor[SPACE](inZL=0,inIT=0,PME=|chkyax|or); f66r.65:cheor+aly->cheoraly[COMMA](inZL=0,inIT=0,PME=|cheoral|y); f66r.66:qokor+al->qokoral[SPACE](inZL=0,inIT=0,PME=qo|kor|al); f66r.75:ol+ar->olar[COMMA](inZL=1,inIT=1,PME=o|l|ar); f66r.77:qokey+ar->qokeyar[SPACE](inZL=0,inIT=0,PME=qo|key|ar); f66r.78:dor+aiin->doraiin[SPACE](inZL=1,inIT=1,PME=d|or|aiin)
+    REGLUE_LRS examples : f66r.62:ol+cheeky->olcheeky(inZL=0,inIT=0,PME=o|lcheek|y); f66r.64:l+lor->llor(inZL=1,inIT=1,PME=l|l|or); f66r.68:ol+daiin->oldaiin(inZL=1,inIT=1,PME=o|ld|aiin); f66r.69:ol+kcheeky->olkcheeky(inZL=0,inIT=0,PME=o|lkcheek|y); f66r.72:ol+ld->olld(inZL=0,inIT=0,PME=o|lld|)
+  Anchor f85r1: prose_lines=35, toks=343 (hard=318, uncertain_commas=25) | REGLUE_A=17, REGLUE_LRS_HD=13, total=30 (8.7%) | in_B_ZL=13/30 (43.3%), in_B_IT=16/30 (53.3%) | hits_on_comma=5
+    REGLUE_A examples   : f85r1.2:dol+ar->dolar[SPACE](inZL=0,inIT=1,PME=d|ol|ar); f85r1.2:dolar+aiin->dolaraiin[COMMA](inZL=0,inIT=0,PME=d|olar|aiin); f85r1.9:qo+ar->qoar[COMMA](inZL=1,inIT=1,PME=|qo|ar); f85r1.11:d{o|a}lor+aiin->d{o|a}loraiin[SPACE](inZL=0,inIT=0,PME=d|{o|a}lor|aiin); f85r1.12:d{l|x}ar+a{i|_}m->d{l|x}ara{i|_}m[SPACE](inZL=0,inIT=0,PME=d|{l|x}ara{i|_}|m); f85r1.13:s+aiin->saiin[COMMA](inZL=1,inIT=1,PME=|s|aiin)
+    REGLUE_LRS examples : f85r1.6:ol+shedy->olshedy(inZL=1,inIT=1,PME=o|lsh|edy); f85r1.11:ol+shdair->olshdair(inZL=0,inIT=0,PME=o|lshd|air); f85r1.13:ol+saiin->olsaiin(inZL=0,inIT=0,PME=o|ls|aiin); f85r1.13:ol+daldy->oldaldy(inZL=0,inIT=0,PME=o|ldal|dy); f85r1.15:ol+keeo->olkeeo(inZL=1,inIT=1,PME=o|lkeeo|); f85r1.21:ol+okaiin->olokaiin(inZL=0,inIT=0,PME=o|lok|aiin)
+  [Part 1A finished at 6.5s]
+
+=== PART 1B: MULTILINGUAL HISTORICAL CLEARTEXT BENCHMARK VS CURRIER B & REGLUE_LRS(B) ===
+  Local period inventory: 88 languages, 677 texts in data/period/
+  Corpus                 | Para           | N_tok Types |   TTR  Hap%  OOV%  H(W) | PB_ex PB_bd    IB  XFol |   R3pp  KN_w7  Dir_o
+  ----------------------------------------------------------------------------------------------------------------------------
+  CURRIER_B_ZL (CANON)   | B_REAL         | 23041  4771 | 0.493  67.9  18.2  9.79 |  1.15  1.16  1.07  +3.4 |  +7.07  -59.3  +37.0
+  CURRIER_B_IT (CANON)   | B_REAL         | 22755  4799 | 0.502  67.1  18.7  9.85 |  1.15  1.19  1.07  +4.3 |  +6.41  -73.5  +30.7
+  CURRIER_B_ZL (SUF2)    | B_REAL         | 23041  4771 | 0.493  67.9  18.2  9.79 |  1.17  1.14  1.10  +4.2 |  +7.16  -59.3  +37.0
+  REGLUE_LRS_ZL (CANON)  | B_REAL         | 20898  5404 | 0.545  71.1  23.4 10.20 |  1.17  1.17  1.10  +2.7 |  +5.70 -117.1  +14.5
+  REGLUE_LRS_IT (CANON)  | B_REAL         | 20884  5421 | 0.548  70.8  23.4 10.22 |  1.17  1.16  1.08  +4.6 |  +5.55 -112.0  +15.5
+  REGLUE_LRS_ZL (SUF2)   | B_REAL         | 20898  5404 | 0.545  71.1  23.4 10.20 |  1.16  1.15  1.13  +2.3 |  +4.93 -117.1  +14.5
+  LAT_EGERTON747         | NAT_PARA       | 23244  4956 | 0.510  56.1  18.4  9.92 |  1.73  1.65  1.49 +11.4 | +22.65 +809.5 +699.0
+  LAT_TROTULA            | NAT_PARA       | 15990  4297 | 0.539  59.4  25.9  9.99 |  1.78  1.68  1.39 +17.0 | +16.15 +398.5 +372.4
+  LAT_BALNEIS (<8k)      | FIXED_PARA_LEN |  4814  1311 | 0.558  44.2  22.4  8.95 |  1.77  1.68  1.56 +158.4 | +41.24 +1235.0 +1228.3
+  LAT_3TR_COMB           | FIXED_PARA_LEN | 23041  5374 | 0.531  55.5  22.1 10.18 |  1.55  1.49  1.41 +13.6 | +22.93 +663.7 +587.6
+  LAT_ALPHITA            | FIXED_PARA_LEN | 13168  4697 | 0.560  70.7  37.2  9.90 |  2.86  2.76  2.60  +6.8 | +11.04 +462.0 +350.3
+  LAT_GORDON_CRISI       | FIXED_PARA_LEN | 23041  4629 | 0.451  53.6  18.7  9.67 |  1.62  1.55  1.24  +5.8 | +18.10 +456.5 +389.1
+  ITAMED_CRESCENZI       | NAT_PARA       | 23496  3918 | 0.434  59.2  18.5  9.13 |  1.49  1.44  1.27  +5.5 | +22.39 +574.5 +593.0
+  ITAMED_ALDOBRAND       | NAT_PARA       | 12062  1963 | 0.396  51.5  15.0  8.58 |  1.42  1.38  1.23  +9.3 | +29.65 +955.6 +926.8
+  ITA_BOCCACCIO          | NAT_PARA       | 23400  4731 | 0.490  60.5  17.5  9.68 |  1.42  1.44  1.28 +11.3 | +14.06 +308.8 +380.6
+  FRM_MENAGIER           | FIXED_PARA_LEN | 23041  3428 | 0.375  55.8  13.4  8.94 |  1.37  1.33  1.16  +6.7 | +18.58 +584.6 +558.6
+  CAT_TIRANT             | FIXED_PARA_LEN | 23041  3383 | 0.421  54.6  12.8  8.92 |  1.25  1.22  1.20  +4.1 | +18.85 +578.3 +583.8
+  CAST_VILLENA           | FIXED_PARA_LEN | 23041  4212 | 0.456  59.3  16.4  9.54 |  1.17  1.15  1.13  +2.6 | +15.65 +413.8 +469.7
+  OCC_FLAMENCA           | FIXED_PARA_LEN | 23041  4657 | 0.491  63.3  17.4  9.64 |  1.25  1.24  1.24  +3.9 | +10.96 +237.2 +302.7
+  ENHG_WUNDARZNEI        | FIXED_PARA_LEN | 20370  3939 | 0.421  61.2  18.0  9.30 |  1.36  1.32  1.14  +5.5 | +14.49 +339.5 +340.8
+  MHG_BARTHOLOM          | FIXED_PARA_LEN | 11410  2583 | 0.426  62.4  20.3  8.95 |  1.34  1.36  1.31  +4.6 | +16.59 +419.9 +399.4
+  ME_ARDERNE             | FIXED_PARA_LEN | 23041  3564 | 0.378  57.8  14.8  8.79 |  1.30  1.26  1.20  +6.9 | +16.24 +579.9 +540.4
+  OLDCZ_HERBAR           | FIXED_PARA_LEN | 16231  3407 | 0.485  58.5  20.0  9.19 |  1.45  1.50  1.51 +12.1 | +20.18 +786.2 +708.2
+  OLDCZ_JADRO1518        | FIXED_PARA_LEN | 23041  4262 | 0.465  57.1  16.4  9.50 |  1.36  1.34  1.20  +5.8 | +21.32 +729.2 +705.2
+  POLISH_ZOFII           | FIXED_PARA_LEN | 23041  6753 | 0.548  69.6  27.8 10.40 |  1.41  1.36  1.24  +6.2 | +14.71 +266.1 +246.2
+  GREEK_DIOSCORID        | NAT_PARA       | 22365  6091 | 0.527  65.9  25.9  9.85 |  1.46  1.52  1.43 +47.6 | +14.53 +358.5 +288.5
+  IRISH_MAT_MED          | NAT_PARA       | 23196  3855 | 0.439  59.9  15.1  9.15 |  1.55  1.48  1.29  +5.6 | +27.21 +1253.9 +1301.4
+  WELSH_MEDDYG           | FIXED_PARA_LEN | 10261  2120 | 0.378  59.4  19.2  8.35 |  1.55  1.56  1.26  +4.1 | +18.40 +578.9 +511.4
+  ARABIC_BAYTAR          | FIXED_PARA_LEN | 23041  7021 | 0.550  66.0  30.5 10.80 |  1.66  1.60  1.38 +22.9 | +21.14 +667.5 +645.0
+  ARABIC_TIBB            | FIXED_PARA_LEN | 23041  7034 | 0.602  65.3  29.7 10.83 |  1.92  1.70  1.37 +14.9 | +20.52 +777.4 +774.9
+  HEBREW_ALBO            | FIXED_PARA_LEN | 23041  5215 | 0.522  56.3  22.2 10.58 |  1.46  1.45  1.18  +3.5 | +28.70 +852.2 +859.4
+  PERSIAN_KIFAYA         | FIXED_PARA_LEN | 23041  3833 | 0.363  55.9  15.3  8.79 |  1.50  1.44  1.12 +23.7 | +15.73 +433.6 +283.0
+  HUNG_JOKAI             | FIXED_PARA_LEN | 23041  7247 | 0.555  72.6  29.7 10.30 |  1.30  1.30  1.22 +13.5 |  +9.96 +229.0 +216.5
+  HUNG_BECSI             | FIXED_PARA_LEN | 23041  7717 | 0.560  72.5  31.9 10.44 |  1.32  1.26  1.30  +3.6 |  +7.80 +153.6 +138.8
+  FINNISH_NT             | FIXED_PARA_LEN | 23041  5119 | 0.512  55.9  21.4  9.88 |  1.83  1.76  1.26 +25.6 | +26.26 +806.8 +753.7
+  ESTONIAN_NT            | FIXED_PARA_LEN | 23041  4092 | 0.457  53.2  16.1  9.43 |  1.69  1.66  1.35  +7.3 | +23.61 +686.3 +648.8
+  BASQUE_AXULAR          | FIXED_PARA_LEN | 23041  6319 | 0.575  61.9  25.6 10.60 |  1.70  1.68  1.52 +12.0 | +15.14 +316.0 +286.7
+  TURKISH_DEDE           | FIXED_PARA_LEN | 23041  6508 | 0.598  60.1  28.1 11.08 |  1.71  1.68  1.33  +6.8 | +29.62 +930.9 +944.7
+  SANSKRIT_CARAKA        | NAT_PARA       | 23263 13495 | 0.749  82.6  62.9 12.52 |  1.52  1.47  1.23 +13.8 |  +5.21   -8.0  +42.3
+  NAHUATL_NT             | FIXED_PARA_LEN | 23041  3818 | 0.364  60.2  17.4  8.78 |  1.50  1.51  1.54  +4.5 | +18.55 +649.4 +619.7
+  QUECHUA_NT             | FIXED_PARA_LEN | 23041  5069 | 0.538  54.5  20.2 10.36 |  1.87  1.78  1.31  +6.5 | +24.22 +662.7 +675.4
+  SWAHILI_NT             | FIXED_PARA_LEN | 23041  4579 | 0.500  56.6  18.7  9.96 |  1.76  1.67  1.13 +12.1 | +28.80 +836.1 +784.1
+  ZULU_NT                | FIXED_PARA_LEN | 23041  7342 | 0.653  59.6  31.8 11.27 |  1.99  1.97  1.62 +14.5 | +30.13 +872.7 +821.9
+  TIBETAN_MED            | FIXED_PARA_LEN | 23041  2193 | 0.299  45.7   7.4  8.17 |  1.40  1.38  1.25  +5.8 | +19.33 +896.5 +789.2
+
+  Window check (Hapax>=65% AND PB_ex<=1.25x AND 0.50<=TTR<=0.56): 0 hits -> []
+  Top-5 closest non-Latin historical corpora (>=15k tokens) for Part 2.3:
+    HUNG_JOKAI        : score=+69.0 | TTR=0.555 Hap=72.6% OOV=29.7% PB_ex=1.30x PB_bd=1.30x IB=1.22x R3=+9.96pp Dir=+216.5mb
+    HUNG_BECSI        : score=+68.5 | TTR=0.560 Hap=72.5% OOV=31.9% PB_ex=1.32x PB_bd=1.26x IB=1.30x R3=+7.80pp Dir=+138.8mb
+    SANSKRIT_CARAKA   : score=+67.5 | TTR=0.749 Hap=82.6% OOV=62.9% PB_ex=1.52x PB_bd=1.47x IB=1.23x R3=+5.21pp Dir=+42.3mb
+    POLISH_ZOFII      : score=+63.4 | TTR=0.548 Hap=69.6% OOV=27.8% PB_ex=1.41x PB_bd=1.36x IB=1.24x R3=+14.71pp Dir=+246.2mb
+    OCC_FLAMENCA      : score=+61.0 | TTR=0.491 Hap=63.3% OOV=17.4% PB_ex=1.25x PB_bd=1.24x IB=1.24x R3=+10.96pp Dir=+302.7mb
+  [Part 1B finished at 34.0s | Selected Part 2.3 non-Latin: HUNG_JOKAI]
+
+Part 2 Independent-Clitic Banks (0 homophones, 0 overlap with ['aiin', 'ain', 'air', 'al', 'am', 'ar', 'l', 'ol', 'or', 'r', 's']):
+  Clean cores: Bench=96, Gallows=568, Other=288 | Enc1 stems=2329 | Enc2 raw Latin words=13130 | Enc3 raw HUNG_JOKAI words=7275
+
+=== PART 2 ROUND-TRIP VERIFICATION (200/200 SAMPLES EACH, ZERO HOMOPHONES, 0% CANON_A LEAK) ===
+  INDEP_CLITIC_ABBREV_RT        : 200/200 EXACT RT | 0% CANON_A leak | [LOSSY_ABBREV_BOUND on raw; RT on ~1,750 stems + 1-bit E + E-clitic] | sample=['ychorchy', 'tecram', 'al', 'shr', 'shiin', 'otody', 'shecthedchom']
+  INDEP_CLITIC_COMPOUND_LATIN_RT: 200/200 EXACT RT | 0% CANON_A leak | [100% LOSSLESS raw 15th-c Latin P+M+E + E-clitic] | sample=['dshal', 'otaiilol', 'choredy', 'okchecfey', 'kairolkody', 'shal', 'r']
+  INDEP_CLITIC_BEST_NONLATIN_RT : 200/200 EXACT RT | 0% CANON_A leak | [100% LOSSLESS raw HUNG_JOKAI (FIXED_PARA_LEN) P+M+E + E-clitic] | sample=['ychdoley', 'qochctody', 'checkeey', 'checfhedy', 's', 'ykolairs', 'opochey']
+  Generated INDEP_CLITIC_ABBREV_RT        : {'tokens': 23077, 'vocab_types': 5137, 'M_cores': 777, 'bare_P_pct': 58.0, 'clitic_pct': 10.3, 'B/G/O': '20.3/49.9/29.8', 'AA_pct': 0.29, 'ABA_pct': 0.55}
+  Generated INDEP_CLITIC_COMPOUND_LATIN_RT: {'tokens': 22997, 'vocab_types': 7050, 'M_cores': 807, 'bare_P_pct': 60.5, 'clitic_pct': 10.0, 'B/G/O': '21.2/49.5/29.2', 'AA_pct': 0.65, 'ABA_pct': 0.85}
+  Generated INDEP_CLITIC_BEST_NONLATIN_RT : {'tokens': 22924, 'vocab_types': 8285, 'M_cores': 912, 'bare_P_pct': 57.2, 'clitic_pct': 9.7, 'B/G/O': '24.3/37.7/38.0', 'AA_pct': 0.34, 'ABA_pct': 0.69}
+
+=== SCORECARD 1: 13 SCALAR WALLS, CRYPTANALYTIC & RAW/CENTERED BG_r(L1..L6) ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.42pp | XFol= +2.4 | PB_ex=1.14x( +7.6) PB_bd=1.14x( +5.3) | IB=1.08x( +7.7) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_ZL          | coreMI1_fol=+109.6mb (netLn=+92.8, raw=233.6) | coreMI2=+27.5mb | K3=1.39 | STEP4=0/15
+  REAL_CURRIER_B_ZL          | OOV=18.2% | dH_w7(bg= -59.3, sm=+83.7, core= -64.4) | core_Dir_opt= +38.5mb (b=1200)
+    -> REAL_CURRIER_B_ZL              [STRICT] BG_raw(1..6)=-0.153,+0.131,+0.038,+0.075,+0.053,+0.057 | BG_netCen(1..6)=-0.158,+0.136,+0.019,+0.073,+0.016,+0.017
+    -> REAL_CURRIER_B_ZL              [BROAD ] BG_raw(1..6)=-0.071,+0.082,+0.025,+0.067,+0.049,+0.056 | BG_netCen(1..6)=-0.080,+0.066,-0.008,+0.046,+0.025,+0.009
+    -> REAL_CURRIER_B_ZL              | dH(P|M-1)=+57.7mb | AA=0.92% ABA=1.02% | P(B|BG) L->R=34.7%/28.0%/28.2%/26.7%/23.1%
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+7.03pp | XFol= +3.2 | PB_ex=1.12x(+12.9) PB_bd=1.15x(+18.4) | IB=1.08x( +3.1) | EP= 234/ 16(14.5x)
+  REAL_CURRIER_B_IT          | coreMI1_fol=+103.0mb (netLn=+85.3, raw=228.7) | coreMI2=+23.6mb | K3=1.42 | STEP4=0/13
+  REAL_CURRIER_B_IT          | OOV=18.7% | dH_w7(bg= -73.5, sm=+63.4, core= -65.2) | core_Dir_opt= +33.8mb (b=1200)
+    -> REAL_CURRIER_B_IT              [STRICT] BG_raw(1..6)=-0.154,+0.138,+0.048,+0.068,+0.077,+0.055 | BG_netCen(1..6)=-0.155,+0.138,+0.018,+0.053,+0.039,+0.003
+    -> REAL_CURRIER_B_IT              [BROAD ] BG_raw(1..6)=-0.068,+0.088,+0.026,+0.061,+0.060,+0.044 | BG_netCen(1..6)=-0.078,+0.069,-0.014,+0.031,+0.033,+0.008
+    -> REAL_CURRIER_B_IT              | dH(P|M-1)=+56.2mb | AA=0.92% ABA=0.95% | P(B|BG) L->R=34.6%/28.2%/27.6%/26.7%/23.5%
+  REGLUE_LRS_ZL              | h2=2.00b | TTR=0.545 Hap=71.1% H=10.20 inMI=3520 | R3=+5.88pp | XFol= +2.6 | PB_ex=1.17x( +3.8) PB_bd=1.13x( +5.7) | IB=1.08x(+24.3) | EP= 176/ 16(11.2x)
+  REGLUE_LRS_ZL              | coreMI1_fol=+72.4mb (netLn=+57.4, raw=204.5) | coreMI2=+22.9mb | K3=2.10 | STEP4=0/13
+  REGLUE_LRS_ZL              | OOV=23.4% | dH_w7(bg=-117.1, sm= -2.6, core= -96.6) | core_Dir_opt= +22.1mb (b=1200)
+    -> REGLUE_LRS_ZL                  [STRICT] BG_raw(1..6)=-0.154,+0.118,+0.050,+0.052,+0.052,+0.041 | BG_netCen(1..6)=-0.158,+0.133,+0.027,+0.062,+0.024,-0.003
+    -> REGLUE_LRS_ZL                  [BROAD ] BG_raw(1..6)=-0.062,+0.080,+0.030,+0.052,+0.057,+0.021 | BG_netCen(1..6)=-0.070,+0.057,+0.003,+0.034,+0.027,-0.016
+    -> REGLUE_LRS_ZL                  | dH(P|M-1)=+43.0mb | AA=0.87% ABA=0.93% | P(B|BG) L->R=33.3%/26.9%/27.2%/26.5%/22.1%
+  INDEP_CLITIC_ABBREV_RT     | h2=2.32b | TTR=0.594 Hap=50.2% H=10.48 inMI=4034 | R3=+5.21pp | XFol= +7.2 | PB_ex=1.51x(+21.0) PB_bd=1.51x(+39.5) | IB=1.07x( +2.8) | EP= 210/  5(38.8x)
+  INDEP_CLITIC_ABBREV_RT     | coreMI1_fol=+85.9mb (netLn=+80.5, raw=200.6) | coreMI2= +4.8mb | K3=0.24 | STEP4=0/1
+  INDEP_CLITIC_ABBREV_RT     | OOV=19.6% | dH_w7(bg= -43.2, sm=+171.2, core=-180.7) | core_Dir_opt= +17.0mb (b=1200)
+    -> INDEP_CLITIC_ABBREV_RT         [STRICT] BG_raw(1..6)=-0.346,+0.178,+0.070,-0.015,-0.007,-0.025 | BG_netCen(1..6)=-0.162,+0.167,+0.096,-0.044,-0.023,+0.044
+    -> INDEP_CLITIC_ABBREV_RT         [BROAD ] BG_raw(1..6)=-0.210,+0.131,+0.022,+0.028,+0.000,+0.021 | BG_netCen(1..6)=-0.223,+0.171,+0.039,+0.047,+0.016,+0.047
+    -> INDEP_CLITIC_ABBREV_RT         | dH(P|M-1)=+46.4mb | AA=0.29% ABA=0.55% | P(B|BG) L->R=29.8%/29.6%/28.8%/27.2%/26.5%
+  INDEP_CLITIC_COMPOUND_LATIN_RT | h2=2.35b | TTR=0.578 Hap=67.5% H=10.54 inMI=4052 | R3=+3.88pp | XFol=+17.7 | PB_ex=1.62x(+22.8) PB_bd=1.53x(+540.0) | IB=1.07x( +4.8) | EP= 224/  6(40.1x)
+  INDEP_CLITIC_COMPOUND_LATIN_RT | coreMI1_fol=+129.2mb (netLn=+117.8, raw=259.3) | coreMI2=+12.0mb | K3=1.90 | STEP4=9/36
+  INDEP_CLITIC_COMPOUND_LATIN_RT | OOV=29.1% | dH_w7(bg=  -0.8, sm=+132.6, core=-144.0) | core_Dir_opt= +35.3mb (b=1200)
+    -> INDEP_CLITIC_COMPOUND_LATIN_RT [STRICT] BG_raw(1..6)=-0.290,+0.049,-0.055,+0.237,-0.053,-0.040 | BG_netCen(1..6)=-0.125,+0.053,-0.021,+0.230,+0.009,-0.012
+    -> INDEP_CLITIC_COMPOUND_LATIN_RT [BROAD ] BG_raw(1..6)=-0.216,+0.122,-0.007,+0.056,+0.041,+0.029 | BG_netCen(1..6)=-0.218,+0.172,-0.001,+0.074,+0.042,+0.040
+    -> INDEP_CLITIC_COMPOUND_LATIN_RT | dH(P|M-1)=+42.9mb | AA=0.65% ABA=0.85% | P(B|BG) L->R=32.5%/30.8%/29.9%/27.2%/26.3%
+  INDEP_CLITIC_BEST_NONLATIN_RT | h2=2.38b | TTR=0.608 Hap=77.0% H=10.71 inMI=3929 | R3=+3.82pp | XFol= +3.8 | PB_ex=1.26x( +4.7) PB_bd=1.32x(+10.4) | IB=1.07x( +6.4) | EP= 199/  7(28.9x)
+  INDEP_CLITIC_BEST_NONLATIN_RT | coreMI1_fol=+115.7mb (netLn=+109.7, raw=236.2) | coreMI2= +0.5mb | K3=0.31 | STEP4=0/2
+  INDEP_CLITIC_BEST_NONLATIN_RT | OOV=34.4% | dH_w7(bg=  +4.9, sm=+134.2, core=-172.9) | core_Dir_opt= +23.5mb (b=1200)
+    -> INDEP_CLITIC_BEST_NONLATIN_RT  [STRICT] BG_raw(1..6)=-0.214,+0.161,-0.037,+0.269,-0.050,-0.054 | BG_netCen(1..6)=-0.169,+0.142,-0.083,+0.130,+0.115,-0.002
+    -> INDEP_CLITIC_BEST_NONLATIN_RT  [BROAD ] BG_raw(1..6)=-0.309,+0.107,-0.013,+0.007,+0.014,+0.012 | BG_netCen(1..6)=-0.261,+0.188,+0.036,+0.057,+0.058,+0.033
+    -> INDEP_CLITIC_BEST_NONLATIN_RT  | dH(P|M-1)=+71.2mb | AA=0.34% ABA=0.69% | P(B|BG) L->R=39.1%/38.9%/37.6%/37.2%/37.8%
+  [Scorecard 1 finished at 56.8s]
+
+=== SCORECARD 2: em-seam-strict-first-glyph-wall & FWD/BWD ANATOMY ===
+
+  [SEAM ANATOMY: REAL_CURRIER_B_ZL] (n_all=20592, bare P=='' 11023 (53.5%), pref P!='' 9569 (46.5%))
+    ALL       : dH(M|E8)= +77.2mb (fineE22= +69.9mb) | dH(M|M,E-E)= +4.9mb | dH(M|P,E-P)=+55.2mb (dH(M|P)=+509.0mb)
+    P == ''   : dH(M|E8)=+141.6mb (fineE22=+145.7mb) | dH(M|M,E-E)= +2.8mb
+    P != ''   : uncond dH(M|E8)= +14.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.4mb, dH(M|P)=+261.7mb) | dH(M|P,M,E-P,E)= +1.2mb
+    HEAD vs IN: ALL  head|P,E-P=+118.9mb | M|P,hd,E-P,hd= -0.2mb
+                P='' head|E    =+230.0mb | M|hd,E-hd    = -2.6mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11023):+141.6 | qo(3531):+10.6 | o(4067): +5.4 | y(499):-21.5 | d(287): +0.0 | l(934):+23.8 | r(116):+26.6 | s(79): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+77.2  dH(P_t|E_t-1)=+108.0  dH(P_t|M_t-1)=+57.7  dH(P_t|M,E-E)= +9.4
+                BWD dH(M_t-1|P_t)=+35.5  dH(E_t-1|P_t)=+108.1  dH(E_t-1|M_t)=+126.4  dH(M_t-1|M_t,P_t-P_t)=+17.4  dH(M_t-1|M_t,E_t-1-E_t-1)=+10.0
+
+  [SEAM ANATOMY: REAL_CURRIER_B_IT] (n_all=20318, bare P=='' 10606 (52.2%), pref P!='' 9712 (47.8%))
+    ALL       : dH(M|E8)= +69.0mb (fineE22= +63.0mb) | dH(M|M,E-E)= +3.2mb | dH(M|P,E-P)=+46.8mb (dH(M|P)=+507.0mb)
+    P == ''   : dH(M|E8)=+120.0mb (fineE22=+126.3mb) | dH(M|M,E-E)= -0.6mb
+    P != ''   : uncond dH(M|E8)= +13.6mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.5mb, dH(M|P)=+257.8mb) | dH(M|P,M,E-P,E)= +1.4mb
+    HEAD vs IN: ALL  head|P,E-P=+105.9mb | M|P,hd,E-P,hd= -0.3mb
+                P='' head|E    =+207.4mb | M|hd,E-hd    = -0.2mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(10606):+120.0 | qo(3527): +7.9 | o(4130): +4.5 | y(537): -6.1 | d(272): +0.0 | l(978):+41.1 | r(122): +0.0 | s(84): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+69.0  dH(P_t|E_t-1)=+108.5  dH(P_t|M_t-1)=+56.2  dH(P_t|M,E-E)= +9.9
+                BWD dH(M_t-1|P_t)=+33.1  dH(E_t-1|P_t)=+109.2  dH(E_t-1|M_t)=+115.4  dH(M_t-1|M_t,P_t-P_t)=+15.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +7.8
+
+  [SEAM ANATOMY: REGLUE_LRS_ZL] (n_all=18449, bare P=='' 8103 (43.9%), pref P!='' 10346 (56.1%))
+    ALL       : dH(M|E8)= +31.3mb (fineE22= +22.1mb) | dH(M|M,E-E)= +9.7mb | dH(M|P,E-P)= +8.6mb (dH(M|P)=+507.8mb)
+    P == ''   : dH(M|E8)= +78.0mb (fineE22= +69.5mb) | dH(M|M,E-E)= +7.9mb
+    P != ''   : uncond dH(M|E8)= +16.5mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+237.7mb) | dH(M|P,M,E-P,E)= +5.7mb
+    HEAD vs IN: ALL  head|P,E-P=+51.6mb | M|P,hd,E-P,hd= -0.4mb
+                P='' head|E    =+125.9mb | M|hd,E-hd    = -0.6mb
+                P!='' head|P,E-P= +0.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(8103):+78.0 | qo(3525): +5.7 | o(4609): -0.9 | y(487): -5.0 | d(334): +0.0 | l(1045): +7.2 | r(160): +5.0 | s(128): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+31.3  dH(P_t|E_t-1)=+101.1  dH(P_t|M_t-1)=+43.0  dH(P_t|M,E-E)= +8.3
+                BWD dH(M_t-1|P_t)=+22.0  dH(E_t-1|P_t)=+100.9  dH(E_t-1|M_t)=+57.6  dH(M_t-1|M_t,P_t-P_t)=+13.5  dH(M_t-1|M_t,E_t-1-E_t-1)= +4.9
+
+  [SEAM ANATOMY: INDEP_CLITIC_ABBREV_RT] (n_all=20628, bare P=='' 12206 (59.2%), pref P!='' 8422 (40.8%))
+    ALL       : dH(M|E8)=+133.7mb (fineE22=+147.7mb) | dH(M|M,E-E)= +0.6mb | dH(M|P,E-P)=+150.2mb (dH(M|P)=+642.0mb)
+    P == ''   : dH(M|E8)=+305.2mb (fineE22=+334.1mb) | dH(M|M,E-E)= +3.4mb
+    P != ''   : uncond dH(M|E8)= +54.7mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +1.6mb, dH(M|P)=+674.0mb) | dH(M|P,M,E-P,E)= +1.7mb
+    HEAD vs IN: ALL  head|P,E-P=+292.0mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    =+482.8mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P=+29.3mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(12206):+305.2 | qo(1550): +5.5 | o(4793):+29.0 | y(346): -6.9 | d(378):+45.7 | l(1105):+37.7 | r(125): +8.4 | s(125):+18.4
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+133.7  dH(P_t|E_t-1)=+102.3  dH(P_t|M_t-1)=+46.4  dH(P_t|M,E-E)=+19.1
+                BWD dH(M_t-1|P_t)=+45.1  dH(E_t-1|P_t)=+102.1  dH(E_t-1|M_t)=+214.0  dH(M_t-1|M_t,P_t-P_t)=+30.3  dH(M_t-1|M_t,E_t-1-E_t-1)= +4.6
+
+  [SEAM ANATOMY: INDEP_CLITIC_COMPOUND_LATIN_RT] (n_all=20548, bare P=='' 12703 (61.8%), pref P!='' 7845 (38.2%))
+    ALL       : dH(M|E8)=+141.1mb (fineE22=+154.6mb) | dH(M|M,E-E)= +2.8mb | dH(M|P,E-P)=+147.8mb (dH(M|P)=+646.7mb)
+    P == ''   : dH(M|E8)=+315.0mb (fineE22=+354.3mb) | dH(M|M,E-E)=+11.6mb
+    P != ''   : uncond dH(M|E8)= +56.5mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+653.1mb) | dH(M|P,M,E-P,E)= +0.2mb
+    HEAD vs IN: ALL  head|P,E-P=+286.5mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    =+460.5mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P=+22.4mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(12703):+315.0 | qo(1292): +4.4 | o(5004):+30.3 | y(353): +5.1 | d(411): +8.4 | l(617):+14.8 | r(106): +0.0 | s(62):-34.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+141.1  dH(P_t|E_t-1)=+94.4  dH(P_t|M_t-1)=+42.9  dH(P_t|M,E-E)=+13.1
+                BWD dH(M_t-1|P_t)=+42.3  dH(E_t-1|P_t)=+94.1  dH(E_t-1|M_t)=+215.1  dH(M_t-1|M_t,P_t-P_t)=+56.2  dH(M_t-1|M_t,E_t-1-E_t-1)= +8.3
+
+  [SEAM ANATOMY: INDEP_CLITIC_BEST_NONLATIN_RT] (n_all=20475, bare P=='' 12093 (59.1%), pref P!='' 8382 (40.9%))
+    ALL       : dH(M|E8)=+112.1mb (fineE22=+131.7mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)=+119.0mb (dH(M|P)=+643.8mb)
+    P == ''   : dH(M|E8)=+261.9mb (fineE22=+279.2mb) | dH(M|M,E-E)= +6.0mb
+    P != ''   : uncond dH(M|E8)= +28.6mb | COND ON P dH(M|P,E8-P)= +2.3mb (fineE22= +4.9mb, dH(M|P)=+617.9mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+257.4mb | M|P,hd,E-P,hd= -0.0mb
+                P='' head|E    =+428.0mb | M|hd,E-hd    = -0.0mb
+                P!='' head|P,E-P=+30.6mb | M|P,hd,E-P,hd= -0.1mb
+    PER-P dH(M|E8): BARE(12093):+261.9 | qo(1590):+15.1 | o(4593):+30.3 | y(358):+11.3 | d(523):-24.6 | l(1100):+11.6 | r(134): +0.0 | s(84): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+112.1  dH(P_t|E_t-1)=+115.2  dH(P_t|M_t-1)=+71.2  dH(P_t|M,E-E)=+18.4
+                BWD dH(M_t-1|P_t)=+69.3  dH(E_t-1|P_t)=+115.0  dH(E_t-1|M_t)=+195.4  dH(M_t-1|M_t,P_t-P_t)=+34.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +1.0
+  [Scorecard 2 finished at 67.2s]
+
+=== SCORECARD 3: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY ===
+  REAL_CURRIER_B_ZL          | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT          | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  REGLUE_LRS_ZL              | H(E)=4.00b | I(M;E)=1451.3mb | I(P;M)=973.5mb | I(P;E|M)=161.1mb
+  INDEP_CLITIC_ABBREV_RT     | H(E)=4.20b | I(M;E)=2664.9mb | I(P;M)=848.6mb | I(P;E|M)=167.7mb
+  INDEP_CLITIC_COMPOUND_LATIN_RT | H(E)=4.21b | I(M;E)=2672.6mb | I(P;M)=852.1mb | I(P;E|M)=258.3mb
+  INDEP_CLITIC_BEST_NONLATIN_RT | H(E)=4.03b | I(M;E)=2593.1mb | I(P;M)=878.6mb | I(P;E|M)=323.1mb
+
+=== SCORECARD 4: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL          ALL     | V0=1.100x | V4=1.246x(  506/ 406.1, z=+3.2, d=+0.146x, p= 0/20) | EX=1.21 DP=1.35 DE=1.31 DPE=1.18
+  REAL_CURRIER_B_ZL          LAG_GE3 | V0=0.982x | V4=1.203x(  273/ 227.0, z=+1.9, d=+0.221x, p= 0/20) | EX=1.11 DP=1.08 DE=1.31 DPE=1.26
+  REAL_CURRIER_B_IT          ALL     | V0=1.107x | V4=1.224x(  437/ 357.1, z=+3.7, d=+0.117x, p= 0/20) | EX=1.17 DP=1.40 DE=1.26 DPE=1.18
+  REAL_CURRIER_B_IT          LAG_GE3 | V0=0.978x | V4=1.208x(  222/ 183.8, z=+2.1, d=+0.230x, p= 0/20) | EX=1.08 DP=1.11 DE=1.34 DPE=1.28
+  REGLUE_LRS_ZL              ALL     | V0=1.133x | V4=1.237x(  376/ 303.9, z=+3.2, d=+0.104x, p= 3/20) | EX=1.28 DP=1.27 DE=1.27 DPE=1.16
+  REGLUE_LRS_ZL              LAG_GE3 | V0=1.000x | V4=1.202x(  201/ 167.2, z=+1.8, d=+0.202x, p= 2/20) | EX=1.24 DP=1.06 DE=1.21 DPE=1.23
+  INDEP_CLITIC_ABBREV_RT     ALL     | V0=1.441x | V4=1.457x( 2017/1384.5, z=+15.7, d=+0.016x, p= 5/20) | EX=1.52 DP=1.52 DE=1.40 DPE=1.40
+  INDEP_CLITIC_ABBREV_RT     LAG_GE3 | V0=1.389x | V4=1.351x( 1022/ 756.4, z=+8.4, d=-0.038x, p=16/20) | EX=1.47 DP=1.36 DE=1.28 DPE=1.31
+  INDEP_CLITIC_COMPOUND_LATIN_RT ALL     | V0=1.549x | V4=1.330x( 1559/1171.8, z=+14.7, d=-0.219x, p=20/20) | EX=1.55 DP=1.42 DE=1.14 DPE=1.14
+  INDEP_CLITIC_COMPOUND_LATIN_RT LAG_GE3 | V0=1.388x | V4=1.212x(  745/ 614.8, z=+4.5, d=-0.176x, p=20/20) | EX=1.35 DP=1.35 DE=1.06 DPE=1.05
+  INDEP_CLITIC_BEST_NONLATIN_RT ALL     | V0=1.288x | V4=1.303x( 1012/ 776.9, z=+11.8, d=+0.015x, p= 5/20) | EX=1.38 DP=1.43 DE=1.18 DPE=1.11
+  INDEP_CLITIC_BEST_NONLATIN_RT LAG_GE3 | V0=1.193x | V4=1.235x(  537/ 434.8, z=+6.2, d=+0.042x, p= 4/20) | EX=1.25 DP=1.36 DE=1.13 DPE=1.15
+  [Scorecard 4 finished at 70.2s]
+
+=== SCORECARD 5: PART 1B P(E_a==E_b) vs DIFF_PARA_SAME_FOL (CROSS-PARA NULL) ===
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REAL_CURRIER_B_ZL] (n_pairs=279, P=P subset=189, n_perm=150)
+    Observed P(E_a==E_b): ALL= 44.8% | P=P= 53.4% | Core E|M theory: fol= 61.3%, corp= 44.1%
+    DIFF_PARA_SAME_FOL    (sameFol=47.3%): ALL null= 45.6% (d= -0.8pp, z=-0.49, p_lo= 50/150) | P=P null= 51.3% (d= +2.2pp, z=+1.11, p_lo=131/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=12.9%): ALL null= 47.8% (d= -3.0pp, z=-1.16, p_lo= 22/150) | P=P null= 52.6% (d= +0.8pp, z=+0.27, p_lo= 94/150)
+    DIFF_PARA_MATCHED_ZON (sameFol=10.4%): ALL null= 47.4% (d= -2.6pp, z=-1.17, p_lo= 19/150) | P=P null= 54.8% (d= -1.4pp, z=-0.52, p_lo= 51/150)
+    DIFF_PARA_P_MATCHED   (sameFol=40.7%): P=P obs= 53.4% vs null= 52.0% (d= +1.4pp, z=+0.84, p_lo=126/150)
+    Lag curve P(E=E): lag=0(sameLn):51.3%(78,P=P:52.7%) | lag=1:43.6%(94,P=P:42.0%) | lag=2:48.6%(70,P=P:58.7%) | lag=3..4:49.4%(83,P=P:57.6%) | lag=5..7:50.0%(72,P=P:56.9%) | lag>=8:38.7%(124,P=P:48.1%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.55 vs (E!=E)=8.31 | same_P=53.4% (n=189) vs diff_P=26.7% (n=90)
+                         same_zone=50.7% (n=71) vs diff_zone=42.8% (n=208) | interior_sameZ=50.8% (n=59) vs interior_diffZ=50.7% (n=144)
+                         Section: BALNEO=56.1% (n=114) | STARS=38.3% (n=141) | HERBAL_B=20.0% (n=10) | PHARMA_COSMO=35.7% (n=14)
+                         Hand:    H2=51.9% (n=131) | H3=38.5% (n=143) | H5=40.0% (n=5)
+    Top-10 V4_KEEP cores (obs%/exp%): ain(35):100%/96%, ted(25):16%/17%, shkch(20):70%/52%, keo(18):56%/57%, shed(15):33%/21%, kech(14):7%/28%, lsh(14):29%/29%, chtch(12):75%/52%, shek(10):10%/26%, keod(9):11%/22%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REAL_CURRIER_B_IT] (n_pairs=226, P=P subset=163, n_perm=150)
+    Observed P(E_a==E_b): ALL= 43.8% | P=P= 50.9% | Core E|M theory: fol= 63.2%, corp= 46.1%
+    DIFF_PARA_SAME_FOL    (sameFol=45.1%): ALL null= 45.0% (d= -1.2pp, z=-0.68, p_lo= 44/150) | P=P null= 50.4% (d= +0.5pp, z=+0.26, p_lo= 96/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=10.2%): ALL null= 48.2% (d= -4.3pp, z=-1.80, p_lo=  4/150) | P=P null= 54.1% (d= -3.1pp, z=-1.13, p_lo= 27/150)
+    DIFF_PARA_MATCHED_ZON (sameFol=11.1%): ALL null= 51.0% (d= -7.2pp, z=-3.21, p_lo=  0/150) | P=P null= 56.7% (d= -5.8pp, z=-2.28, p_lo=  2/150)
+    DIFF_PARA_P_MATCHED   (sameFol=44.8%): P=P obs= 50.9% vs null= 49.8% (d= +1.1pp, z=+0.54, p_lo=115/150)
+    Lag curve P(E=E): lag=0(sameLn):50.7%(75,P=P:50.9%) | lag=1:41.5%(94,P=P:40.6%) | lag=2:53.8%(52,P=P:63.9%) | lag=3..4:51.4%(74,P=P:55.2%) | lag=5..7:45.8%(59,P=P:52.4%) | lag>=8:36.6%(93,P=P:46.0%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.17 vs (E!=E)=8.12 | same_P=50.9% (n=163) vs diff_P=25.4% (n=63)
+                         same_zone=48.5% (n=66) vs diff_zone=41.9% (n=160) | interior_sameZ=45.3% (n=53) vs interior_diffZ=50.5% (n=109)
+                         Section: BALNEO=51.6% (n=93) | STARS=38.7% (n=106) | HERBAL_B=46.2% (n=13) | PHARMA_COSMO=28.6% (n=14)
+                         Hand:    H2=47.3% (n=112) | H3=39.3% (n=107) | H5=57.1% (n=7)
+    Top-10 V4_KEEP cores (obs%/exp%): ain(27):100%/100%, shkch(16):75%/52%, kech(14):7%/26%, keo(12):42%/53%, lsh(11):27%/28%, chtch(9):67%/51%, keod(9):11%/21%, ksh(9):11%/26%, shed(9):33%/22%, shek(8):12%/26%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REGLUE_LRS_ZL] (n_pairs=208, P=P subset=124, n_perm=100)
+    Observed P(E_a==E_b): ALL= 37.5% | P=P= 42.7% | Core E|M theory: fol= 57.8%, corp= 35.3%
+    DIFF_PARA_SAME_FOL    (sameFol=47.1%): ALL null= 38.4% (d= -0.9pp, z=-0.44, p_lo= 32/100) | P=P null= 41.0% (d= +1.8pp, z=+0.73, p_lo= 84/100)
+    DIFF_PARA_MATCHED_ROW (sameFol=13.9%): ALL null= 40.5% (d= -3.0pp, z=-1.03, p_lo= 17/100) | P=P null= 45.2% (d= -2.5pp, z=-0.60, p_lo= 33/100)
+    DIFF_PARA_MATCHED_ZON (sameFol= 7.7%): ALL null= 41.1% (d= -3.6pp, z=-1.36, p_lo= 11/100) | P=P null= 47.3% (d= -4.5pp, z=-1.33, p_lo= 10/100)
+    DIFF_PARA_P_MATCHED   (sameFol=41.1%): P=P obs= 42.7% vs null= 39.2% (d= +3.5pp, z=+1.54, p_lo= 97/100)
+    Lag curve P(E=E): lag=0(sameLn):46.8%(62,P=P:40.0%) | lag=1:32.9%(70,P=P:28.9%) | lag=2:37.7%(53,P=P:46.9%) | lag=3..4:41.2%(68,P=P:47.6%) | lag=5..7:44.8%(58,P=P:48.7%) | lag>=8:29.3%(82,P=P:32.6%)
+    Predictors (LAG>=3): mean_lag(E=E)=6.87 vs (E!=E)=8.04 | same_P=42.7% (n=124) vs diff_P=29.8% (n=84)
+                         same_zone=33.3% (n=48) vs diff_zone=38.8% (n=160) | interior_sameZ=30.8% (n=39) vs interior_diffZ=50.0% (n=100)
+                         Section: BALNEO=45.3% (n=75) | STARS=36.1% (n=108) | HERBAL_B=33.3% (n=12) | PHARMA_COSMO= 7.7% (n=13)
+                         Hand:    H2=39.6% (n=96) | H3=35.8% (n=109) | H5=33.3% (n=3)
+    Top-10 V4_KEEP cores (obs%/exp%): shkch(20):70%/52%, ted(19):11%/16%, shed(15):40%/20%, kech(14):7%/27%, keo(13):77%/54%, chtch(12):75%/53%, keod(9):11%/20%, shtch(9):67%/63%, ksh(8):12%/27%, checth(6):17%/59%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: INDEP_CLITIC_ABBREV_RT] (n_pairs=1055, P=P subset=598, n_perm=150)
+    Observed P(E_a==E_b): ALL= 48.4% | P=P= 49.5% | Core E|M theory: fol= 62.2%, corp= 42.4%
+    DIFF_PARA_SAME_FOL    (sameFol=37.3%): ALL null= 42.9% (d= +5.5pp, z=+4.65, p_lo=150/150) | P=P null= 42.8% (d= +6.7pp, z=+4.30, p_lo=150/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=12.6%): ALL null= 44.8% (d= +3.6pp, z=+2.79, p_lo=150/150) | P=P null= 45.0% (d= +4.5pp, z=+2.57, p_lo=150/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 9.2%): ALL null= 47.1% (d= +1.4pp, z=+1.05, p_lo=133/150) | P=P null= 47.1% (d= +2.4pp, z=+1.37, p_lo=138/150)
+    DIFF_PARA_P_MATCHED   (sameFol=32.1%): P=P obs= 49.5% vs null= 44.3% (d= +5.2pp, z=+3.47, p_lo=150/150)
+    Lag curve P(E=E): lag=0(sameLn):45.1%(268,P=P:44.4%) | lag=1:50.3%(473,P=P:50.2%) | lag=2:50.6%(310,P=P:51.2%) | lag=3..4:47.6%(389,P=P:46.8%) | lag=5..7:50.7%(278,P=P:51.0%) | lag>=8:47.7%(388,P=P:51.1%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.62 vs (E!=E)=7.36 | same_P=49.5% (n=598) vs diff_P=47.0% (n=457)
+                         same_zone=49.1% (n=265) vs diff_zone=48.2% (n=790) | interior_sameZ=49.4% (n=237) vs interior_diffZ=48.7% (n=413)
+                         Section: BALNEO=46.6% (n=464) | STARS=52.2% (n=435) | HERBAL_B=46.9% (n=96) | PHARMA_COSMO=38.3% (n=60)
+                         Hand:    H2=46.2% (n=587) | H3=51.7% (n=439) | H5=40.7% (n=27)
+    Top-10 V4_KEEP cores (obs%/exp%): chpch(96):57%/50%, tcholk(54):46%/41%, tchepch(34):35%/32%, cheot(24):50%/54%, cth(22):55%/42%, chdykch(21):48%/46%, chepch(17):47%/54%, kal(15):13%/42%, chockh(14):36%/39%, shkch(14):43%/49%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: INDEP_CLITIC_COMPOUND_LATIN_RT] (n_pairs=784, P=P subset=448, n_perm=150)
+    Observed P(E_a==E_b): ALL= 59.2% | P=P= 59.4% | Core E|M theory: fol= 70.3%, corp= 39.2%
+    DIFF_PARA_SAME_FOL    (sameFol=38.8%): ALL null= 42.8% (d=+16.4pp, z=+15.36, p_lo=150/150) | P=P null= 43.9% (d=+15.5pp, z=+10.44, p_lo=150/150)
+    DIFF_PARA_MATCHED_ROW (sameFol= 6.2%): ALL null= 44.5% (d=+14.7pp, z=+11.40, p_lo=150/150) | P=P null= 43.7% (d=+15.7pp, z=+8.65, p_lo=150/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 5.4%): ALL null= 47.4% (d=+11.8pp, z=+9.91, p_lo=150/150) | P=P null= 48.2% (d=+11.2pp, z=+6.92, p_lo=150/150)
+    DIFF_PARA_P_MATCHED   (sameFol=33.9%): P=P obs= 59.4% vs null= 44.4% (d=+15.0pp, z=+10.78, p_lo=150/150)
+    Lag curve P(E=E): lag=0(sameLn):58.2%(244,P=P:59.4%) | lag=1:62.0%(366,P=P:64.3%) | lag=2:63.6%(239,P=P:66.9%) | lag=3..4:61.2%(278,P=P:63.5%) | lag=5..7:63.0%(211,P=P:63.3%) | lag>=8:54.6%(295,P=P:52.7%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.20 vs (E!=E)=7.90 | same_P=59.4% (n=448) vs diff_P=58.9% (n=336)
+                         same_zone=65.4% (n=179) vs diff_zone=57.4% (n=605) | interior_sameZ=64.6% (n=164) vs interior_diffZ=57.7% (n=324)
+                         Section: BALNEO=55.5% (n=353) | STARS=61.9% (n=294) | HERBAL_B=61.2% (n=80) | PHARMA_COSMO=64.9% (n=57)
+                         Hand:    H2=56.6% (n=470) | H3=61.6% (n=294) | H5=84.2% (n=19)
+    Top-10 V4_KEEP cores (obs%/exp%): tch(29):38%/41%, kan(18):39%/18%, tedy(17):47%/18%, ain(14):100%/100%, pal(14):100%/100%, alal(13):100%/100%, chk(13):62%/26%, sheotch(13):100%/47%, sheol(12):75%/30%, shockh(12):42%/23%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: INDEP_CLITIC_BEST_NONLATIN_RT] (n_pairs=550, P=P subset=318, n_perm=150)
+    Observed P(E_a==E_b): ALL= 64.7% | P=P= 62.9% | Core E|M theory: fol= 77.5%, corp= 48.9%
+    DIFF_PARA_SAME_FOL    (sameFol=35.5%): ALL null= 54.5% (d=+10.3pp, z=+7.90, p_lo=150/150) | P=P null= 51.8% (d=+11.1pp, z=+6.68, p_lo=150/150)
+    DIFF_PARA_MATCHED_ROW (sameFol= 6.9%): ALL null= 51.2% (d=+13.5pp, z=+9.78, p_lo=150/150) | P=P null= 50.2% (d=+12.7pp, z=+6.80, p_lo=150/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 6.2%): ALL null= 55.6% (d= +9.2pp, z=+6.28, p_lo=150/150) | P=P null= 55.3% (d= +7.6pp, z=+4.30, p_lo=150/150)
+    DIFF_PARA_P_MATCHED   (sameFol=27.7%): P=P obs= 62.9% vs null= 51.2% (d=+11.7pp, z=+6.84, p_lo=150/150)
+    Lag curve P(E=E): lag=0(sameLn):66.7%(123,P=P:62.9%) | lag=1:63.0%(211,P=P:61.0%) | lag=2:68.1%(166,P=P:66.3%) | lag=3..4:65.9%(185,P=P:63.6%) | lag=5..7:61.1%(144,P=P:62.8%) | lag>=8:66.1%(221,P=P:62.3%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.72 vs (E!=E)=7.37 | same_P=62.9% (n=318) vs diff_P=67.2% (n=232)
+                         same_zone=66.4% (n=116) vs diff_zone=64.3% (n=434) | interior_sameZ=67.0% (n=106) vs interior_diffZ=59.2% (n=223)
+                         Section: BALNEO=62.5% (n=251) | STARS=66.2% (n=237) | HERBAL_B=69.6% (n=23) | PHARMA_COSMO=66.7% (n=39)
+                         Hand:    H2=64.3% (n=305) | H3=66.0% (n=241) | H5=25.0% (n=4)
+    Top-10 V4_KEEP cores (obs%/exp%): char(27):56%/39%, chkch(21):57%/74%, pol(18):100%/45%, chtch(16):100%/76%, kch(15):93%/68%, chek(13):62%/53%, fch(12):67%/66%, checkh(10):20%/37%, pchdar(9):89%/91%, shkch(9):56%/58%
+  [Scorecard 5 finished at 71.8s]
+
+=== SCORECARD 6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: REGLUE_LRS_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.689x V4=1.854x | EX=2.31x DP=1.94x DE=1.55x DPE=1.95x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.558x V4=1.370x | EX=1.66x DP=1.46x DE=1.23x DPE=1.35x
+    S3_SAME_LEAF_RV           | V0=1.300x V4=1.223x | EX=1.22x DP=1.14x DE=1.29x DPE=1.16x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.207x V4=1.204x | EX=1.38x DP=1.26x DE=1.19x DPE=1.09x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.748x V4=0.784x | EX=0.72x DP=0.62x DE=0.80x DPE=0.86x
+
+  [SPATIAL SCALE LADDER: INDEP_CLITIC_ABBREV_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.332x V4=2.653x | EX=2.97x DP=3.17x DE=2.30x DPE=2.45x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.476x V4=1.529x | EX=1.65x DP=1.62x DE=1.45x DPE=1.46x
+    S3_SAME_LEAF_RV           | V0=1.259x V4=1.280x | EX=1.35x DP=1.36x DE=1.24x DPE=1.20x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.081x V4=1.135x | EX=1.08x DP=1.30x DE=1.11x DPE=1.12x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.667x V4=0.698x | EX=0.65x DP=0.61x DE=0.74x DPE=0.75x
+
+  [SPATIAL SCALE LADDER: INDEP_CLITIC_COMPOUND_LATIN_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.958x V4=1.974x | EX=2.54x DP=3.23x DE=1.32x DPE=1.48x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.639x V4=1.426x | EX=1.58x DP=1.86x DE=1.22x DPE=1.27x
+    S3_SAME_LEAF_RV           | V0=1.383x V4=1.246x | EX=1.48x DP=1.39x DE=1.07x DPE=1.15x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.211x V4=1.100x | EX=1.21x DP=1.14x DE=1.04x DPE=1.04x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.524x V4=0.809x | EX=0.66x DP=0.55x DE=0.93x DPE=0.95x
+
+  [SPATIAL SCALE LADDER: INDEP_CLITIC_BEST_NONLATIN_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.088x V4=1.911x | EX=2.74x DP=2.64x DE=1.32x DPE=1.15x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.443x V4=1.337x | EX=1.73x DP=1.61x DE=1.05x DPE=1.05x
+    S3_SAME_LEAF_RV           | V0=1.366x V4=1.279x | EX=1.58x DP=1.48x DE=1.06x DPE=1.07x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.017x V4=1.019x | EX=1.04x DP=1.04x DE=0.99x DPE=1.02x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.914x V4=0.949x | EX=0.90x DP=0.89x DE=0.99x DPE=1.01x
+  [Scorecard 6 finished at 72.7s]
+
+=== SCORECARD 7: SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16 vs CHAIN_WORDS) ===
+  REAL_CURRIER_B_ZL          [BOTH ] | top1=0.745(ch 0.735, d=+0.010) diffM=0.732(d=+0.005) diffPE=0.671(d=-0.002)
+  REAL_CURRIER_B_ZL          [LEFT ] | top1=0.751(ch 0.735, d=+0.016) diffM=0.741(d=+0.012) diffPE=0.674(d=-0.012)
+  REAL_CURRIER_B_ZL          [RIGHT] | top1=0.748(ch 0.755, d=-0.007) diffM=0.738(d=-0.013) diffPE=0.695(d=-0.001)
+  REAL_CURRIER_B_IT          [BOTH ] | top1=0.741(ch 0.735, d=+0.007) diffM=0.729(d=+0.000) diffPE=0.666(d=-0.012)
+  REAL_CURRIER_B_IT          [LEFT ] | top1=0.755(ch 0.733, d=+0.021) diffM=0.737(d=+0.014) diffPE=0.680(d=-0.004)
+  REAL_CURRIER_B_IT          [RIGHT] | top1=0.750(ch 0.754, d=-0.004) diffM=0.736(d=-0.013) diffPE=0.699(d=-0.005)
+  REGLUE_LRS_ZL              [BOTH ] | top1=0.733(ch 0.728, d=+0.005) diffM=0.725(d=+0.004) diffPE=0.678(d=+0.002)
+  REGLUE_LRS_ZL              [LEFT ] | top1=0.733(ch 0.725, d=+0.008) diffM=0.722(d=+0.003) diffPE=0.675(d=-0.012)
+  REGLUE_LRS_ZL              [RIGHT] | top1=0.733(ch 0.739, d=-0.005) diffM=0.722(d=-0.012) diffPE=0.683(d=-0.010)
+  INDEP_CLITIC_ABBREV_RT     [BOTH ] | top1=0.720(ch 0.731, d=-0.012) diffM=0.718(d=-0.010) diffPE=0.658(d=-0.008)
+  INDEP_CLITIC_ABBREV_RT     [LEFT ] | top1=0.738(ch 0.743, d=-0.005) diffM=0.736(d=-0.006) diffPE=0.684(d=-0.001)
+  INDEP_CLITIC_ABBREV_RT     [RIGHT] | top1=0.746(ch 0.741, d=+0.004) diffM=0.741(d=+0.004) diffPE=0.658(d=-0.016)
+  INDEP_CLITIC_COMPOUND_LATIN_RT [BOTH ] | top1=0.742(ch 0.750, d=-0.007) diffM=0.742(d=-0.006) diffPE=0.683(d=+0.002)
+  INDEP_CLITIC_COMPOUND_LATIN_RT [LEFT ] | top1=0.756(ch 0.762, d=-0.006) diffM=0.754(d=-0.008) diffPE=0.697(d=+0.006)
+  INDEP_CLITIC_COMPOUND_LATIN_RT [RIGHT] | top1=0.760(ch 0.781, d=-0.021) diffM=0.759(d=-0.019) diffPE=0.674(d=-0.028)
+  INDEP_CLITIC_BEST_NONLATIN_RT [BOTH ] | top1=0.760(ch 0.763, d=-0.003) diffM=0.757(d=-0.006) diffPE=0.705(d=-0.002)
+  INDEP_CLITIC_BEST_NONLATIN_RT [LEFT ] | top1=0.776(ch 0.767, d=+0.008) diffM=0.775(d=+0.008) diffPE=0.730(d=+0.012)
+  INDEP_CLITIC_BEST_NONLATIN_RT [RIGHT] | top1=0.777(ch 0.776, d=+0.001) diffM=0.775(d=+0.001) diffPE=0.693(d=-0.027)
+
+Done in 74.9s.

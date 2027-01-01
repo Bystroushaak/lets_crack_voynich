@@ -1,0 +1,91 @@
+=== PART 1A: 3 CALIBRATED 15th-c LATIN NOMENCLATOR PLANTS (200/200 RT, 35% TRUE SKIPPABLE NULLS) ===
+  PLANT_NULL_TOP80   (RT=200/200, skip=35.0%) | ADJ=+30.3 (z=+12.1, R3=+8.85pp) | BRIDGED=+21.3 (z= +4.3, p= 0/35, R3=+5.44pp)
+  PLANT_NULL_ENDY    (RT=200/200, skip=34.8%) | ADJ=+19.6 (z=+11.0, R3=+8.63pp) | BRIDGED=+16.6 (z= +4.8, p= 0/35, R3=+4.41pp)
+  PLANT_NULL_F57V    (RT=200/200, skip=35.5%) | ADJ=+32.8 (z=+11.4, R3=+7.46pp) | BRIDGED=+16.9 (z= +2.8, p= 0/35, R3=+5.02pp)
+
+=== PART 1B: ALL 12 NATURAL CANDIDATE NULL CLASSES ON REAL CURRIER B (ZL & IT) vs SEAM_ONLY ===
+  Skip class           | ZL BRIDGED (skip%, d1, z, p, R3)     | IT BRIDGED (skip%, d1, z, p, R3)     | SEAM BRIDGED      
+  ----------------------------------------------------------------------------------------------------------------------
+  top-40 words         | 33.5%  +7.3 (z=+1.7 p= 1/30) R3=+0.57 | 32.4%  +6.0 (z=+1.7 p= 2/30) R3=+0.71 |  -0.7 (z=-0.1)
+  top-80 words         | 45.3%  +1.7 (z=+0.4 p=10/30) R3=+0.08 | 43.9%  +2.0 (z=+0.6 p=10/30) R3=+0.41 |  -2.5 (z=-0.6)
+  top-150 words        | 55.7%  -3.4 (z=-0.7 p=24/30) R3=+0.04 | 54.4%  -4.4 (z=-0.9 p=26/30) R3=+0.13 |  -0.8 (z=-0.1)
+  short len<=3         | 17.5% -10.5 (z=-1.1 p=26/30) R3=+3.02 | 15.7%  +3.3 (z=+0.3 p= 9/30) R3=+3.23 | -12.0 (z=-1.5)
+  end -y               | 45.1%  +8.4 (z=+1.4 p= 1/30) R3=+4.00 | 45.4%  +1.4 (z=+0.2 p=13/30) R3=+3.64 |  -7.4 (z=-1.4)
+  end -n/-m            | 19.4%  +0.9 (z=+0.1 p=14/30) R3=+4.95 | 19.9%  +6.2 (z=+0.7 p= 6/30) R3=+4.33 |  -1.0 (z=-0.1)
+  end -l/-r            | 28.1%  +7.0 (z=+1.0 p= 6/25) R3=+5.20 | 28.1%  +3.1 (z=+0.6 p= 8/25) R3=+4.62 |  -8.7 (z=-0.9 R3=+3.52)
+  front qo-            | 17.7% -12.6 (z=-1.4 p=23/25) R3=+6.51 | 17.9% -22.3 (z=-2.9 p=25/25) R3=+6.78 | -16.3 (z=-1.5 R3=+4.15)
+  front ch-/sh-        | 23.4%  -0.5 (z=-0.1 p=15/25) R3=+6.59 | 23.4%  -0.5 (z=-0.1 p=13/25) R3=+6.23 | +11.1 (z=+1.7 R3=+2.77)
+  front o- (non-qo)    | 22.5%  +1.3 (z=+0.2 p=10/25) R3=+0.80 | 22.7%  +4.1 (z=+0.5 p= 8/25) R3=+1.51 |  +2.7 (z=+0.5 R3=+0.81)
+  literal f57v words   | 11.0% -24.3 (z=-2.6 p=25/25) R3=+2.32 |  9.2%  -3.3 (z=-0.2 p=11/25) R3=+2.40 | -19.3 (z=-1.9 R3=-0.45)
+  literal f57v bodies  | 14.3%  -2.8 (z=-0.3 p=15/25) R3=+2.43 | 14.2% -10.1 (z=-1.3 p=22/25) R3=+2.25 | -18.1 (z=-2.2 R3=+1.48)
+
+=== PART 2: FORENSIC 2x2 ANATOMY OF DIRECTLY-ADJACENT (`gap=0`) `d1|fe` IN CURRIER B ===
+  Top-10 non-y words in ZL: ['aiin', 'al', 'ar', 'daiin', 'dar', 'ol', 'or', 'qokaiin', 'qokain', 'qokal']
+
+  --- Currier B (ZL) ---
+  ZL ALL adjacent pairs                (n=20229) | d1|fe= +14.5 mbit (z=+10.0) | R3=+6.88pp
+  ZL Q1: (-y -> -y)                    (n= 4448) | d1|fe=  +8.6 mbit (z= +2.9) | R3=+4.59pp
+  ZL Q2: (-y -> non-y)                 (n= 4710) | d1|fe= +13.1 mbit (z= +4.8) | R3=+2.82pp
+  ZL Q3: (non-y -> -y)                 (n= 4816) | d1|fe=  +4.8 mbit (z= +2.2) | R3=+9.50pp
+  ZL Q4: (non-y -> non-y) FULL         (n= 6255) | d1|fe= +21.6 mbit (z= +7.4) | R3=+9.07pp
+  ZL Q4 drop len<=3                    (n= 3269) | d1|fe=  +1.6 mbit (z= +0.6) | R3=+3.39pp
+  ZL Q4 drop top-10 non-y              (n= 3716) | d1|fe= +15.3 mbit (z= +4.1) | R3=+5.13pp
+  ZL Q4 drop top-20 bigrams            (n= 5976) | d1|fe=  +9.4 mbit (z= +3.7) | R3=+6.24pp
+  ZL Q4 BOTH len>=5                    (n= 1679) | d1|fe=  -3.2 mbit (z= -0.7) | R3=+0.80pp
+  ZL Q4 Hand 2 only                    (n=    0) | d1|fe=  +0.0 mbit (z= +0.0) | R3=+0.00pp
+  ZL Q4 Hand 3 only                    (n=    0) | d1|fe=  +0.0 mbit (z= +0.0) | R3=+0.00pp
+
+  --- Currier B (IT) ---
+
+  --- Currier B (ZL) extra: ALL drop len<=3 & Hand 2/3 ---
+  ZL ALL drop len<=3                   (n=14097) | d1|fe=  +6.1 mbit (z= +3.1) | R3=+5.68pp
+  ZL ALL BOTH len>=5                   (n= 9494) | d1|fe=  +5.2 mbit (z= +1.8) | R3=+6.09pp
+  ZL Q4 Hand=-1                        (n= 6255) | d1|fe= +21.9 mbit (z= +7.9) | R3=+9.16pp
+  ZL Q4 Hand=-1 drop<=3                (n= 3269) | d1|fe=  +3.6 mbit (z= +1.2) | R3=+3.47pp
+
+  --- Currier B (IT) ---
+  IT ALL adjacent pairs                (n=19958) | d1|fe= +11.3 mbit (z= +7.2) | R3=+6.67pp
+  IT ALL drop len<=3                   (n=14528) | d1|fe=  +5.4 mbit (z= +4.3) | R3=+5.80pp
+  IT ALL BOTH len>=5                   (n= 9781) | d1|fe=  +4.1 mbit (z= +2.1) | R3=+6.02pp
+  IT Q1: (-y -> -y)                    (n= 4465) | d1|fe=  +6.5 mbit (z= +1.9) | R3=+4.72pp
+  IT Q2: (-y -> non-y)                 (n= 4651) | d1|fe= +15.4 mbit (z= +6.3) | R3=+3.89pp
+  IT Q3: (non-y -> -y)                 (n= 4775) | d1|fe=  +3.9 mbit (z= +1.4) | R3=+9.94pp
+  IT Q4: (non-y -> non-y) FULL         (n= 6067) | d1|fe= +15.5 mbit (z= +5.7) | R3=+7.69pp
+  IT Q4 drop len<=3                    (n= 3409) | d1|fe=  -1.8 mbit (z= -0.6) | R3=+2.63pp
+  IT Q4 drop top-10 non-y              (n= 3598) | d1|fe= +11.2 mbit (z= +2.9) | R3=+3.21pp
+  IT Q4 drop top-20 bigrams            (n= 5839) | d1|fe=  +5.0 mbit (z= +1.5) | R3=+5.59pp
+  IT Q4 BOTH len>=5                    (n= 1772) | d1|fe=  -5.6 mbit (z= -1.1) | R3=-0.24pp
+
+  Top-15 PMI*count drivers of `(non-y -> non-y)` in CURRIER_B_ZL (diff-body, count>=4):
+    s            aiin         | count= 35 | PMI=+3.02 b | contrib= 105.7
+    or           aiin         | count= 44 | PMI=+2.23 b | contrib=  98.3
+    o            l            | count= 13 | PMI=+4.27 b | contrib=  55.5
+    r            aiin         | count= 18 | PMI=+2.44 b | contrib=  43.9
+    r            ain          | count= 11 | PMI=+3.72 b | contrib=  40.9
+    ar           aiin         | count= 24 | PMI=+1.41 b | contrib=  33.9
+    okeeo        l            | count=  6 | PMI=+5.18 b | contrib=  31.1
+    or           aiiin        | count=  9 | PMI=+3.09 b | contrib=  27.8
+    ol           kaiin        | count=  9 | PMI=+2.77 b | contrib=  25.0
+    l            s            | count=  7 | PMI=+3.50 b | contrib=  24.5
+    or           ain          | count= 11 | PMI=+2.23 b | contrib=  24.5
+    ar           al           | count= 14 | PMI=+1.63 b | contrib=  22.8
+    aiin         okal         | count=  9 | PMI=+2.45 b | contrib=  22.0
+    qokal        dar          | count=  7 | PMI=+3.14 b | contrib=  22.0
+    chl          l            | count=  5 | PMI=+4.34 b | contrib=  21.7
+
+  Top-15 PMI*count drivers of `(non-y -> non-y)` in CURRIER_B_IT (diff-body, count>=4):
+    or           aiin         | count= 41 | PMI=+2.29 b | contrib=  93.9
+    s            aiin         | count= 18 | PMI=+3.09 b | contrib=  55.7
+    ar           al           | count= 18 | PMI=+2.06 b | contrib=  37.0
+    ar           aiin         | count= 23 | PMI=+1.49 b | contrib=  34.4
+    or           aiiin        | count=  8 | PMI=+3.12 b | contrib=  25.0
+    sar          ain          | count=  5 | PMI=+3.90 b | contrib=  19.5
+    r            ain          | count=  5 | PMI=+3.90 b | contrib=  19.5
+    otaiin       otal         | count=  6 | PMI=+3.06 b | contrib=  18.4
+    aiin         okal         | count=  8 | PMI=+2.27 b | contrib=  18.2
+    sain         ol           | count=  7 | PMI=+2.54 b | contrib=  17.7
+    qokal        dar          | count=  6 | PMI=+2.94 b | contrib=  17.6
+    sar          al           | count=  6 | PMI=+2.85 b | contrib=  17.1
+    okar         ar           | count=  8 | PMI=+2.13 b | contrib=  17.1
+    ar           aiiin        | count=  6 | PMI=+2.74 b | contrib=  16.5
+    eees         aiin         | count=  4 | PMI=+3.89 b | contrib=  15.5

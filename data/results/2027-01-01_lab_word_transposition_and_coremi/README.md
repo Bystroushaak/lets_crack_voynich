@@ -1,0 +1,43 @@
+# Decomposition of `coreMI1` vs `ODD→EVEN`, a 2D/multi-lag transposition scan and 4 reversible transposition / catalogue Latin encoders
+
+```toml
+date = "2027-01-01"
+name = "lab_word_transposition_and_coremi"
+family = "astrolab_lab"
+what = "A forensic decomposition of coreMI1 vs ODD->EVEN and a 2D/multi-lag transposition scan on real Currier B, plus four strictly reversible transposition and catalogue Latin encoders (cell latin-word-transposition-and-catalog-list-seam-wheel): WORD_COL_GRID_SEAM, WORD_STRIDE_INTERLEAVE_SEAM, WORD_BOUSTRO_BLOCK_SEAM, LATIN_CATALOG_LIST_SEAM."
+question = "Does Currier B hide a 2D/multi-lag word-transposition signal, and can a transposition or catalogue Latin encoder reproduce the ODD->EVEN predictability of the core without breaking the rest of the card?"
+measure = "Plug-in coreMI1 (raw, net_line, shufFol/shufLn) and cMI(M_{t-1};M_t|E_{t-1})_net; blind ODD->EVEN with CV-tuned backoff (KN_opt, Dir_opt, dH(M|E), dH(M|M,E-E)); coreMI_net and Dir_opt on 16 geometries (LAG_1..12, VERT_LEFT/RIGHT/FRAC, HALF_STRIDE, BOUSTRO); for the encoders TTR, H, h2, I(M;E), OOV, R3, EP, XFol, PB, IB, K3, STEP4, LAG>=3 V0/V4, S4."
+null = "Finite-sample shuffles shufFol / shufLn; authentic Latin (AUTH_LATIN_RAW_STEMS, LATIN_PROSE_SEAM); CHAIN_WORDS; 200/200 RT Latin plants per detector (p out of 10); ALPHA_CHECK for the catalogue encoder; Currier B (ZL / IT, CANON_A sh-intact)."
+control = "Each detector hits the exact geometry on Latin plants at p=0/10 (z=+63.7..+105.9): WORD_COL_GRID_SEAM -> VERT_LEFT (+224.4mb), WORD_STRIDE_INTERLEAVE_SEAM -> LAG_2 (+238.9mb), HALF_STRIDE_CALIB -> HALF_STRIDE (+215.5mb), WORD_BOUSTRO_BLOCK_SEAM -> BOUSTRO_BLK3 (+240.5mb); encoders 200/200 RT, 0 SAT; ALPHA_CHECK explodes at Dir +1077mb, M|M,E-E +811mb."
+script = "data/results/2027-01-01_lab_word_transposition_and_coremi/machine.py"
+verdict = "no"
+result = "Real Currier B has 0 hidden transposition peaks across all 15 non-LAG_1 geometries (LAG_2..12 BODY coreMI_net=-5.6..+10.5mb), and its ODD->EVEN core predictability (+38..+62mb) is carried almost entirely by the surface seam E_{t-1} -> M_t (dH(M|E)=+77.2/+69.0mb), while M_{t-1} adds only dH(M|M,E-E)=+4.9/+3.2mb above the seam (95-145x less than Latin prose). WORD_COL_GRID_SEAM is caught in VERT_LEFT (+657mb, p=0/10), WORD_STRIDE_INTERLEAVE_SEAM in LAG_2 (+765mb, p=0/10), WORD_BOUSTRO_BLOCK_SEAM in BOUSTRO_BLK3 (+774mb, p=0/10); LATIN_CATALOG_LIST_SEAM is flat on all 16 transpositions but gives dH(M|E)=0.0mb, TTR=0.766, OOV=41.6%, S4=0.831x. All four fail on TTR/H/PB/XFol/I(M;E), flattened S4 and the missing E_{t-1} -> M_t coupling; no open signature cell."
+facts = []
+scripts = ["data/results/2027-01-01_lab_word_transposition_and_coremi/machine.py"]
+files = ["data/results/2027-01-01_lab_word_transposition_and_coremi/run.txt"]
+data_in_git = true
+filled = "1 Jan 2027"
+```
+
+Imported from the astrolab lab (run runs/neon_astrolab/2027-01-01_word_transposition_and_coremi), author neon_astrolab, 1 Jan 2027. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `wheel_vm.py` of `data/results/2026-12-24_astrolab_lab/`.
+
+**Cell:** `latin-word-transposition-and-catalog-list-seam-wheel` — proposed for exclusion (`proposed_exclude`, `f66r.51, f66r.54, f85r1.3, f85r1.24`)
+
+## Part 1: Forensic decomposition of `coreMI1` vs `ODD→EVEN` & 2D/multi-lag scan (`ZL` & `IT`, `CANON_A` `sh`-intact)
+- **Dissolving the paradox `coreMI1 (+109/+102 mb)` vs `W7 ODD→EVEN core_dH (−64/−65 mb)`:**
+  - **Plug-in `coreMI1` (`ZL / IT`):** on the **full** core vocabulary (`FULL`) `raw=1369.4/1389.0mb` is almost entirely finite-sample bias (`shufLn=1362.2/1380.8mb`, **`net_line=+7.2/+8.1mb`** vs true Latin `AUTH_LATIN_RAW_STEMS +446.2mb` / `LATIN_PROSE_SEAM +431.3mb`!). On `TOP60+_R` (`raw=233.6/228.7mb`, `shufFol=+110.3/+99.7mb`, `shufLn=+92.3/+88.0mb`) the surface seam `CHAIN_WORDS` takes away `net=+34.6/+29.2mb` and the direct conditional **`cMI(M_{t-1};M_t|E_{t-1})_net`** drops to **`+21.6/+17.6mb`** (vs `LATIN_PROSE_SEAM +187.9mb`, **~9–11× less**).
+  - **Blind `ODD→EVEN` with CV-tuned backoff (`ZL / IT`):** the negative W7 number (`−102.2/−107.5mb` without `<BOS>`, `−64.4/−65.2mb` with `<BOS>`) was purely the untuned discount `D=0.75`. With the optimal backoff tuned strictly on `ODD` CV, B gives **`KN_opt=+61.5/+57.1mb`, `Dir_opt=+38.5/+33.8mb`** (`TOP60: +56.6/+51.9mb`) — and **almost 100 % of it is carried by the 8-state seam `E_{t-1}→M_t` itself (`dH(M|E)=+77.2/+69.0mb`, `TOP60 +124.0/+113.9mb`)!** Above the seam `M_{t-1}` adds blindly only **`dH(M|M,E−E)=+4.9/+3.2mb`** (`TOP60 +12.7/+8.5mb`) vs **`+465.5mb`** (`TOP60 +154.0mb`) in authentic Latin prose (**95–145× less**; `CHAIN_WORDS_ZL +0.5mb`)!
+- **2D column & multi-lag (`k=1..12`, `HALF_STRIDE`, `BOUSTRO`) scan:**
+  - **Calibration on `200/200` RT Latin plants (`ALL`):** every detector hits the exact geometry at **`p=0/10` (`z=+63.7..+105.9`)**: `WORD_COL_GRID_SEAM → VERT_LEFT (+224.4mb, Dir +493.8, KN +657.0mb)`, `WORD_STRIDE_INTERLEAVE_SEAM → LAG_2 (+238.9mb, Dir +601.7, KN +765.0mb)`, `HALF_STRIDE_CALIB → HALF_STRIDE (+215.5mb, Dir +356.4, KN +497.5mb)`, `WORD_BOUSTRO_BLOCK_SEAM → BOUSTRO_BLK3 (+240.5mb, Dir +609.9, KN +773.6mb)`.
+  - **Real Currier B (`ZL / IT`, `BODY` and `ALL`):** **0 hidden transposition peaks** across all 15 non-`LAG_1` geometries (`LAG_2..12 BODY coreMI_net=−5.6..+10.5mb, Dir_opt=0.0..+3.4mb`; `VERT_LEFT/RIGHT/FRAC BODY coreMI_net=+4.8..+15.4mb, Dir_opt=−3.8..+5.3mb`; `HALF_STRIDE ALL −3.0/−1.9mb, Dir +1.0/+1.5mb`; `BOUSTRO_LAG1` always below `LAG_1` `+57.9/+56.5` vs `+84.3/+82.2mb`).
+
+## Part 2: 4 strictly reversible (`200/200` RT, 0 SAT) transposition & catalogue encoders vs the full clamp
+- **Scope:** stable `CANON_A` `M` cores (without `K=4` homophones and without rotation of `M`), 22 canonical endings according to the empirical `P↔E|M` templates + a fine AR(1) bifolio drift on `P` + a reversible surface seam `E_{t-1}→P_t` over authentic 15th-century Latin (`Egerton 747 + Trotula + De Balneis`). The conclusion holds strictly for these 4 models (not as a general statement about the literal `f57v`).
+1. **`WORD_COL_GRID_SEAM`** (`3 717` cores, `7 765` types): passes `ODD→EVEN` on `LAG_1` (`Dir +7.7mb, M|M,E−E +6.9mb`) and `RIGHT PPMI-SVD (−0.009)`, but is **caught in `VERT_LEFT` (`+657mb, p=0/10`)** and breaks **`TTR=0.629, H=11.09b, h2=2.40b, I(M;E)=3436, OOV=32.1%, R3=+2.09pp, EP=64/3, XFol=+15.8, PB=1.54/1.49x, IB=1.27x, K3=9.07, STEP4=21/56, LAG>=3 V4<V0 (−0.039x), S4=0.985x, dH(M|E)=0.0mb`**.
+2. **`WORD_STRIDE_INTERLEAVE_SEAM`** (`7 787` types): zeroes `LAG_1` (`Dir +0.2mb, M|M,E−E +0.5mb`) and `PPMI-SVD (d_diffM=+0.004..+0.011)`, but is **caught in `LAG_2` (`+765mb, p=0/10`) & `coreMI2=+245.7mb`** and breaks **`TTR=0.630, H=11.11b, h2=2.40b, I(M;E)=3436, OOV=31.7%, R3=+0.60pp, EP=71/3, XFol=+23.6, PB=1.54/1.49x, IB=1.28x, S4=1.005x, dH(M|E)=0.0mb`**.
+3. **`WORD_BOUSTRO_BLOCK_SEAM`** (`7 757` types): **caught in `BOUSTRO_BLK3` (`+774mb, p=0/10`)** and still leaks in **`LAG_1` (`KN_opt +185.3mb, M|M,E−E +82.9mb`)**, **`PPMI-SVD` (`BOTH d_top1=+0.031`)**, **`TTR=0.627, H=11.09b, XFol=+53.8, PB=1.55/1.47x, IB=1.27x, EP=71/3, LAG>=3 V4<V0 (−0.068x), S4=1.030x, dH(M|E)=0.0mb`**.
+4. **`LATIN_CATALOG_LIST_SEAM`** (`4 574` cores, `9 972` types, a non-sequential catalogue of content words; the alphabetic control `ALPHA_CHECK` explodes `Dir +1077mb, M|M,E−E +811mb`): the only one flat on all 16 transpositions (`−4.9..+3.3mb`) and in `ODD→EVEN` (`Dir −0.9mb, M|M,E−E +0.4mb`), but breaks **`TTR=0.766, H=12.36b, h2=2.54b, OOV=41.6%, R3=+0.34pp, EP=69/3, XFol=+22.0, PB=1.66/1.64x, IB=1.26x, K3=5.14, LAG>=3 V4<V0 (−0.127x, p=25/25), S4=0.831x, dH(M|E)=0.0mb`**.
+
+## Conclusion and the condition forced forward
+- **Paradox `coreMI1` resolved & transpositions excluded:** Currier B has no hidden 2D/multi-lag transposition signal (`p=0` calibration on 4 plants) and its `ODD→EVEN` predictability of the core (`+38..+62mb`) is carried almost without remainder by the surface seam **`E_{t-1} → M_t` (`+77.2/+69.0mb`)**, while `M_{t-1}` adds above the seam only `+4.9/+3.2mb` (95–145× less than Latin prose).
+- **New hard condition for the next direction:** a pure surface seam `E_{t-1}→P_t` over fixed Latin stems gives `dH(M|E)=0.0mb` (vs B `+77/+69mb`), overshoots `TTR/H/PB/XFol/I(M;E)` and flattens `S4` (`0.83–1.03x` vs `1.21–1.26x`). The next class must explain the **direct coupling `E_{t-1} → M_t` (`+77mb`) + a compact repertoire of cores (`~1 300`, not `3 700+`) + a smooth bifolio ladder `S4=1.21–1.26x` without `K=4` homophones and without rotation of `M`**.

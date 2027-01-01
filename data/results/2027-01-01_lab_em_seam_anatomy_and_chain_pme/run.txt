@@ -1,0 +1,307 @@
+=== ASTROLAB LAB W9: E_{t-1}->M_t SEAM ANATOMY & 4 MARKOV-SCREENED CONTINUOUS-STREAM (P|M|E) ENCODERS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words
+
+=== PART 1: FORENSIC DISSECTION OF REAL CURRIER B dH(M_t | E_{t-1}) (ZL & IT, CANON_A) ===
+
+  [SEAM ANATOMY: REAL_CURRIER_B_ZL] (n_all=20592, bare P=='' 11023 (53.5%), pref P!='' 9569 (46.5%))
+    ALL       : dH(M|E8)= +77.2mb (fineE22= +69.9mb) | dH(M|M,E-E)= +4.9mb | dH(M|P,E-P)=+55.2mb (dH(M|P)=+509.0mb)
+    P == ''   : dH(M|E8)=+141.6mb (fineE22=+145.7mb) | dH(M|M,E-E)= +2.8mb
+    P != ''   : uncond dH(M|E8)= +14.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.4mb, dH(M|P)=+261.7mb) | dH(M|P,M,E-P,E)= +1.2mb
+    HEAD vs IN: ALL  head|P,E-P=+118.9mb | M|P,hd,E-P,hd= -0.2mb
+                P='' head|E    =+230.0mb | M|hd,E-hd    = -2.6mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11023):+141.6 | qo(3531):+10.6 | o(4067): +5.4 | y(499):-21.5 | d(287): +0.0 | l(934):+23.8 | r(116):+26.6 | s(79): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+77.2  dH(P_t|E_t-1)=+108.0  dH(P_t|M_t-1)=+57.7  dH(P_t|M,E-E)= +9.4
+                BWD dH(M_t-1|P_t)=+35.5  dH(E_t-1|P_t)=+108.1  dH(E_t-1|M_t)=+126.4  dH(M_t-1|M_t,P_t-P_t)=+17.4  dH(M_t-1|M_t,E_t-1-E_t-1)=+10.0
+    TOP-20 (E_{t-1}, M_t) DRIVERS [REAL_CURRIER_B_ZL | P_t == '' (BARE)]:
+       1. E=ms  -> M=aiin     | obs= 103 exp= 14.4 (7.15x) | PMI=+2.84b | MI_contrib=+26.51mb (+)
+       2. E=r   -> M=aiin     | obs= 190 exp= 68.9 (2.76x) | PMI=+1.46b | MI_contrib=+25.23mb (+)
+       3. E=l   -> M=k        | obs= 176 exp= 65.8 (2.68x) | PMI=+1.42b | MI_contrib=+22.68mb (+)
+       4. E=y   -> M=d        | obs= 258 exp=144.1 (1.79x) | PMI=+0.84b | MI_contrib=+19.68mb (+)
+       5. E=n   -> M=ch       | obs= 381 exp=270.7 (1.41x) | PMI=+0.49b | MI_contrib=+17.04mb (+)
+       6. E=r   -> M=ar       | obs= 145 exp= 61.8 (2.34x) | PMI=+1.23b | MI_contrib=+16.17mb (+)
+       7. E=oth -> M=l        | obs=  76 exp= 16.6 (4.57x) | PMI=+2.19b | MI_contrib=+15.10mb (+)
+       8. E=l   -> M=sh       | obs= 271 exp=181.1 (1.50x) | PMI=+0.58b | MI_contrib=+14.30mb (+)
+       9. E=r   -> M=al       | obs= 116 exp= 45.7 (2.54x) | PMI=+1.34b | MI_contrib=+14.13mb (+)
+      10. E=y   -> M=r        | obs= 104 exp= 43.0 (2.42x) | PMI=+1.27b | MI_contrib=+12.02mb (+)
+      11. E=l   -> M=ch       | obs= 327 exp=249.6 (1.31x) | PMI=+0.39b | MI_contrib=+11.57mb (+)
+      12. E=edy -> M=qo       | obs=  80 exp= 27.0 (2.97x) | PMI=+1.57b | MI_contrib=+11.38mb (+)
+      13. E=r   -> M=ain      | obs=  60 exp= 17.6 (3.41x) | PMI=+1.77b | MI_contrib= +9.64mb (+)
+      14. E=edy -> M=d        | obs= 153 exp= 97.4 (1.57x) | PMI=+0.65b | MI_contrib= +9.05mb (+)
+      15. E=n   -> M=chkch    | obs=  80 exp= 36.6 (2.19x) | PMI=+1.13b | MI_contrib= +8.20mb (+)
+      16. E=y   -> M=t        | obs=  70 exp= 30.1 (2.33x) | PMI=+1.22b | MI_contrib= +7.75mb (+)
+      17. E=y   -> M=qo       | obs=  82 exp= 39.9 (2.06x) | PMI=+1.04b | MI_contrib= +7.73mb (+)
+      18. E=y   -> M=ch       | obs= 170 exp=236.6 (0.72x) | PMI=-0.48b | MI_contrib= -7.36mb (-)
+      19. E=n   -> M=o        | obs= 210 exp=161.8 (1.30x) | PMI=+0.38b | MI_contrib= +7.16mb (+)
+      20. E=n   -> M=d        | obs=  94 exp=164.8 (0.57x) | PMI=-0.81b | MI_contrib= -6.91mb (-)
+    TOP-20 (E_{t-1}, M_t) DRIVERS [REAL_CURRIER_B_ZL | P_t != '' (THROUGH-PREFIX, P-cond)]:
+       1. E=y   -> M=k        (topP=qo:588) | obs= 912 exp|P=858.0 (1.06x) | PMI|P=+0.09b | cMI_contrib= +8.43mb
+       2. E=edy -> M=k        (topP=qo:764) | obs=1005 exp|P=955.9 (1.05x) | PMI|P=+0.07b | cMI_contrib= +8.08mb
+       3. E=dy  -> M=k        (topP=qo:137) | obs= 205 exp|P=257.1 (0.80x) | PMI|P=-0.33b | cMI_contrib= -6.52mb
+       4. E=n   -> M=t        (topP=o :266) | obs= 336 exp|P=300.3 (1.12x) | PMI|P=+0.16b | cMI_contrib= +5.76mb
+       5. E=edy -> M=t        (topP=qo:218) | obs= 413 exp|P=388.3 (1.06x) | PMI|P=+0.09b | cMI_contrib= +3.91mb
+       6. E=y   -> M=t        (topP=o :165) | obs= 344 exp|P=368.0 (0.93x) | PMI|P=-0.10b | cMI_contrib= -3.25mb
+       7. E=r   -> M=k        (topP=o :157) | obs= 249 exp|P=272.1 (0.92x) | PMI|P=-0.13b | cMI_contrib= -2.97mb
+       8. E=edy -> M=ked      (topP=qo: 30) | obs=  47 exp|P= 31.8 (1.48x) | PMI|P=+0.56b | cMI_contrib= +2.82mb
+       9. E=y   -> M=ke       (topP=qo: 34) | obs=  83 exp|P= 68.1 (1.22x) | PMI|P=+0.29b | cMI_contrib= +2.70mb
+      10. E=edy -> M=ch       (topP=l : 64) | obs=  83 exp|P= 70.0 (1.19x) | PMI|P=+0.25b | cMI_contrib= +2.62mb
+      11. E=r   -> M=pch      (topP=o : 20) | obs=  35 exp|P= 24.9 (1.40x) | PMI|P=+0.49b | cMI_contrib= +2.61mb
+      12. E=r   -> M=t        (topP=o :132) | obs= 184 exp|P=203.9 (0.90x) | PMI|P=-0.15b | cMI_contrib= -2.53mb
+      13. E=edy -> M=ted      (topP=o : 14) | obs=  26 exp|P= 14.9 (1.75x) | PMI|P=+0.81b | cMI_contrib= +2.34mb
+      14. E=l   -> M=lch      (topP=o : 19) | obs=  23 exp|P= 11.8 (1.94x) | PMI|P=+0.96b | cMI_contrib= +2.32mb
+      15. E=r   -> M=lk       (topP=o : 53) | obs=  54 exp|P= 41.0 (1.32x) | PMI|P=+0.40b | cMI_contrib= +2.25mb
+      16. E=n   -> M=k        (topP=o :253) | obs= 412 exp|P=403.2 (1.02x) | PMI|P=+0.03b | cMI_contrib= +2.24mb
+      17. E=y   -> M=ch       (topP=l : 89) | obs= 121 exp|P=109.6 (1.10x) | PMI|P=+0.14b | cMI_contrib= +2.22mb
+      18. E=dy  -> M=tch      (topP=qo: 13) | obs=  23 exp|P= 12.3 (1.87x) | PMI|P=+0.90b | cMI_contrib= +2.18mb
+      19. E=n   -> M=d        (topP=o : 23) | obs=  34 exp|P= 23.0 (1.48x) | PMI|P=+0.56b | cMI_contrib= +2.14mb
+      20. E=oth -> M=kch      (topP=qo:  7) | obs=  19 exp|P= 11.2 (1.69x) | PMI|P=+0.76b | cMI_contrib= +2.08mb
+
+  [SEAM ANATOMY: REAL_CURRIER_B_IT] (n_all=20318, bare P=='' 10606 (52.2%), pref P!='' 9712 (47.8%))
+    ALL       : dH(M|E8)= +69.0mb (fineE22= +63.0mb) | dH(M|M,E-E)= +3.2mb | dH(M|P,E-P)=+46.8mb (dH(M|P)=+507.0mb)
+    P == ''   : dH(M|E8)=+120.0mb (fineE22=+126.3mb) | dH(M|M,E-E)= -0.6mb
+    P != ''   : uncond dH(M|E8)= +13.6mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.5mb, dH(M|P)=+257.8mb) | dH(M|P,M,E-P,E)= +1.4mb
+    HEAD vs IN: ALL  head|P,E-P=+105.9mb | M|P,hd,E-P,hd= -0.3mb
+                P='' head|E    =+207.4mb | M|hd,E-hd    = -0.2mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(10606):+120.0 | qo(3527): +7.9 | o(4130): +4.5 | y(537): -6.1 | d(272): +0.0 | l(978):+41.1 | r(122): +0.0 | s(84): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+69.0  dH(P_t|E_t-1)=+108.5  dH(P_t|M_t-1)=+56.2  dH(P_t|M,E-E)= +9.9
+                BWD dH(M_t-1|P_t)=+33.1  dH(E_t-1|P_t)=+109.2  dH(E_t-1|M_t)=+115.4  dH(M_t-1|M_t,P_t-P_t)=+15.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +7.8
+    TOP-20 (E_{t-1}, M_t) DRIVERS [REAL_CURRIER_B_IT | P_t == '' (BARE)]:
+       1. E=r   -> M=aiin     | obs= 183 exp= 65.3 (2.80x) | PMI=+1.49b | MI_contrib=+25.64mb (+)
+       2. E=ms  -> M=aiin     | obs=  80 exp= 12.4 (6.45x) | PMI=+2.69b | MI_contrib=+20.28mb (+)
+       3. E=l   -> M=k        | obs= 156 exp= 61.4 (2.54x) | PMI=+1.34b | MI_contrib=+19.78mb (+)
+       4. E=y   -> M=d        | obs= 253 exp=146.0 (1.73x) | PMI=+0.79b | MI_contrib=+18.91mb (+)
+       5. E=n   -> M=ch       | obs= 378 exp=277.1 (1.36x) | PMI=+0.45b | MI_contrib=+15.97mb (+)
+       6. E=l   -> M=sh       | obs= 281 exp=185.9 (1.51x) | PMI=+0.60b | MI_contrib=+15.78mb (+)
+       7. E=r   -> M=ar       | obs= 138 exp= 60.5 (2.28x) | PMI=+1.19b | MI_contrib=+15.49mb (+)
+       8. E=r   -> M=al       | obs= 116 exp= 46.2 (2.51x) | PMI=+1.33b | MI_contrib=+14.52mb (+)
+       9. E=y   -> M=r        | obs= 101 exp= 38.1 (2.65x) | PMI=+1.41b | MI_contrib=+13.41mb (+)
+      10. E=edy -> M=qo       | obs=  83 exp= 28.5 (2.92x) | PMI=+1.54b | MI_contrib=+12.08mb (+)
+      11. E=l   -> M=ch       | obs= 329 exp=252.8 (1.30x) | PMI=+0.38b | MI_contrib=+11.80mb (+)
+      12. E=edy -> M=d        | obs= 156 exp=103.2 (1.51x) | PMI=+0.60b | MI_contrib= +8.76mb (+)
+      13. E=y   -> M=qo       | obs=  85 exp= 40.3 (2.11x) | PMI=+1.08b | MI_contrib= +8.63mb (+)
+      14. E=y   -> M=s        | obs=  82 exp= 38.1 (2.15x) | PMI=+1.11b | MI_contrib= +8.56mb (+)
+      15. E=n   -> M=chkch    | obs=  80 exp= 37.5 (2.13x) | PMI=+1.09b | MI_contrib= +8.23mb (+)
+      16. E=r   -> M=ain      | obs=  49 exp= 14.8 (3.31x) | PMI=+1.73b | MI_contrib= +7.99mb (+)
+      17. E=y   -> M=ch       | obs= 163 exp=232.8 (0.70x) | PMI=-0.51b | MI_contrib= -7.90mb (-)
+      18. E=r   -> M=d        | obs=  42 exp=159.5 (0.26x) | PMI=-1.92b | MI_contrib= -7.62mb (-)
+      19. E=n   -> M=d        | obs= 100 exp=173.8 (0.58x) | PMI=-0.80b | MI_contrib= -7.52mb (-)
+      20. E=y   -> M=sh       | obs= 101 exp=171.2 (0.59x) | PMI=-0.76b | MI_contrib= -7.25mb (-)
+    TOP-20 (E_{t-1}, M_t) DRIVERS [REAL_CURRIER_B_IT | P_t != '' (THROUGH-PREFIX, P-cond)]:
+       1. E=edy -> M=k        (topP=qo:763) | obs=1006 exp|P=949.8 (1.06x) | PMI|P=+0.08b | cMI_contrib= +9.13mb
+       2. E=dy  -> M=k        (topP=qo:139) | obs= 201 exp|P=259.0 (0.78x) | PMI|P=-0.37b | cMI_contrib= -7.21mb
+       3. E=y   -> M=k        (topP=qo:581) | obs= 908 exp|P=863.1 (1.05x) | PMI|P=+0.07b | cMI_contrib= +7.00mb
+       4. E=n   -> M=t        (topP=o :268) | obs= 343 exp|P=307.2 (1.12x) | PMI|P=+0.16b | cMI_contrib= +5.68mb
+       5. E=y   -> M=ke       (topP=o : 34) | obs=  91 exp|P= 69.9 (1.30x) | PMI|P=+0.38b | cMI_contrib= +3.85mb
+       6. E=edy -> M=ch       (topP=l : 70) | obs=  89 exp|P= 70.7 (1.26x) | PMI|P=+0.33b | cMI_contrib= +3.74mb
+       7. E=edy -> M=t        (topP=qo:216) | obs= 409 exp|P=386.5 (1.06x) | PMI|P=+0.08b | cMI_contrib= +3.56mb
+       8. E=y   -> M=t        (topP=o :165) | obs= 344 exp|P=369.0 (0.93x) | PMI|P=-0.10b | cMI_contrib= -3.34mb
+       9. E=l   -> M=lch      (topP=o : 20) | obs=  25 exp|P= 11.4 (2.19x) | PMI|P=+1.13b | cMI_contrib= +2.93mb
+      10. E=r   -> M=pch      (topP=o : 21) | obs=  36 exp|P= 24.4 (1.47x) | PMI|P=+0.56b | cMI_contrib= +2.87mb
+      11. E=edy -> M=ked      (topP=qo: 28) | obs=  46 exp|P= 30.8 (1.50x) | PMI|P=+0.58b | cMI_contrib= +2.84mb
+      12. E=dy  -> M=tch      (topP=qo: 14) | obs=  27 exp|P= 13.9 (1.94x) | PMI|P=+0.96b | cMI_contrib= +2.81mb
+      13. E=r   -> M=k        (topP=o :156) | obs= 249 exp|P=268.4 (0.93x) | PMI|P=-0.11b | cMI_contrib= -2.40mb
+      14. E=edy -> M=ted      (topP=o : 14) | obs=  26 exp|P= 14.5 (1.79x) | PMI|P=+0.84b | cMI_contrib= +2.37mb
+      15. E=n   -> M=lk       (topP=o : 69) | obs=  74 exp|P= 60.8 (1.22x) | PMI|P=+0.28b | cMI_contrib= +2.34mb
+      16. E=r   -> M=t        (topP=o :128) | obs= 180 exp|P=199.4 (0.90x) | PMI|P=-0.15b | cMI_contrib= -2.33mb
+      17. E=r   -> M=lk       (topP=o : 52) | obs=  53 exp|P= 40.3 (1.31x) | PMI|P=+0.39b | cMI_contrib= +2.16mb
+      18. E=oth -> M=kch      (topP=qo:  8) | obs=  19 exp|P= 11.8 (1.61x) | PMI|P=+0.69b | cMI_contrib= +2.09mb
+      19. E=dy  -> M=pch      (topP=qo: 12) | obs=  26 exp|P= 15.6 (1.67x) | PMI|P=+0.74b | cMI_contrib= +2.02mb
+      20. E=y   -> M=sh       (topP=l : 40) | obs=  48 exp|P= 38.0 (1.26x) | PMI|P=+0.34b | cMI_contrib= +1.99mb
+
+  [SEAM ANATOMY: CHAIN_WORDS_ZL (ctrl)] (n_all=20592, bare P=='' 11095 (53.9%), pref P!='' 9497 (46.1%))
+    ALL       : dH(M|E8)=+179.6mb (fineE22=+116.9mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)=+177.3mb (dH(M|P)=+604.3mb)
+    P == ''   : dH(M|E8)=+300.6mb (fineE22=+192.9mb) | dH(M|M,E-E)= +0.2mb
+    P != ''   : uncond dH(M|E8)= +99.1mb | COND ON P dH(M|P,E8-P)=+57.1mb (fineE22=+26.5mb, dH(M|P)=+361.8mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+142.5mb | M|P,hd,E-P,hd=+38.9mb
+                P='' head|E    =+262.2mb | M|hd,E-hd    =+40.3mb
+                P!='' head|P,E-P=+13.2mb | M|P,hd,E-P,hd=+31.7mb
+    PER-P dH(M|E8): BARE(11095):+300.6 | qo(3380):+90.6 | o(4167):+99.9 | y(535):+130.8 | d(274):+203.3 | l(907):+144.4 | r(103):+479.8 | s(71):-829.1
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+179.6  dH(P_t|E_t-1)=+107.3  dH(P_t|M_t-1)=+22.0  dH(P_t|M,E-E)= +0.0
+                BWD dH(M_t-1|P_t)=+11.9  dH(E_t-1|P_t)=+107.2  dH(E_t-1|M_t)=+185.6  dH(M_t-1|M_t,P_t-P_t)= +2.8  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.5
+
+  [SEAM ANATOMY: E_TO_P_ONLY_NULL_ZL (ctrl)] (n_all=20592, bare P=='' 11089 (53.9%), pref P!='' 9503 (46.1%))
+    ALL       : dH(M|E8)= +15.2mb (fineE22=  +8.8mb) | dH(M|M,E-E)= +0.0mb | dH(M|P,E-P)= +0.0mb (dH(M|P)=+557.9mb)
+    P == ''   : dH(M|E8)=  +0.0mb (fineE22=  +0.0mb) | dH(M|M,E-E)= +0.1mb
+    P != ''   : uncond dH(M|E8)=  +8.6mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+338.5mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P= +0.0mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    = +0.6mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P= -0.7mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11089): +0.0 | qo(3418): -0.8 | o(4066): -5.6 | y(530): +0.0 | d(292): +0.0 | l(944): +4.6 | r(119): +0.0 | s(86): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+15.2  dH(P_t|E_t-1)=+111.2  dH(P_t|M_t-1)=+21.7  dH(P_t|M,E-E)= +0.0
+                BWD dH(M_t-1|P_t)=+18.6  dH(E_t-1|P_t)=+112.8  dH(E_t-1|M_t)=+26.0  dH(M_t-1|M_t,P_t-P_t)= -1.0  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.0
+
+=== PART 2.0: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN SAMPLES EACH) ===
+  CHAIN_3CHAR_PME           : 200/200 EXACT RT | 0% CANON_A leak | 3.83 chars/tok | sample=['shoror', 'cpholrorar', 'rsy', 'tchechedy', 'qocheekain', 'schdalain']
+  CHAIN_VAR_BOUNDARY_PME    : 200/200 EXACT RT | 0% CANON_A leak | 2.93 chars/tok | sample=['cthey', 'aiiney', 'chekl', 'oty', 'keeshal', 'dpareey']
+  CHAIN_2PART_STEM_BRIDGE   : 200/200 EXACT RT | 0% CANON_A leak | 5.69 chars/tok | sample=['pcholm', 'kkeeteedy', 'tly', 'pfeshom', 'shtechchedy', 'kkeepiin']
+  CHAIN_VAR_BIFDRIFT_E      : 200/200 EXACT RT | 0% CANON_A leak | 2.49 chars/tok | sample=['kshl', 'aiinl', 'chekeey', 'ty', 'oshar', 'chols']
+  Generated CHAIN_3CHAR_PME           : {'tokens': 23041, 'vocab_types': 5010, 'M_types': 822, 'bare_P_pct': 35.4}
+  Generated CHAIN_VAR_BOUNDARY_PME    : {'tokens': 23041, 'vocab_types': 1800, 'M_types': 179, 'bare_P_pct': 52.6}
+  Generated CHAIN_2PART_STEM_BRIDGE   : {'tokens': 23041, 'vocab_types': 7210, 'M_types': 3656, 'bare_P_pct': 87.0}
+  Generated CHAIN_VAR_BIFDRIFT_E      : {'tokens': 23041, 'vocab_types': 2145, 'M_types': 186, 'bare_P_pct': 59.5}
+
+=== PART 2.1: MARKOV-SCREENING & FORWARD/BACKWARD ANATOMY OF THE 4 CHAIN-(P|M|E) ENCODERS ===
+
+  [SEAM ANATOMY: CHAIN_3CHAR_PME] (n_all=20592, bare P=='' 7243 (35.2%), pref P!='' 13349 (64.8%))
+    ALL       : dH(M|E8)=+427.4mb (fineE22=+789.1mb) | dH(M|M,E-E)=+698.4mb | dH(M|P,E-P)=+447.6mb (dH(M|P)=+1258.2mb)
+    P == ''   : dH(M|E8)=+793.8mb (fineE22=+1173.7mb) | dH(M|M,E-E)=+858.0mb
+    P != ''   : uncond dH(M|E8)=+248.5mb | COND ON P dH(M|P,E8-P)=+365.9mb (fineE22=+592.5mb, dH(M|P)=+851.0mb) | dH(M|P,M,E-P,E)=+367.2mb
+    HEAD vs IN: ALL  head|P,E-P=+117.6mb | M|P,hd,E-P,hd=+330.2mb
+                P='' head|E    =+99.7mb | M|hd,E-hd    =+570.6mb
+                P!='' head|P,E-P=+129.6mb | M|P,hd,E-P,hd=+215.1mb
+    PER-P dH(M|E8): BARE(7243):+793.8 | qo(2254):+465.3 | o(2909):+29.3 | y(1585):+721.0 | d(1751):+359.9 | l(2131):+713.4 | r(1192):+614.4 | s(1527):+593.9
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+427.4  dH(P_t|E_t-1)=+138.3  dH(P_t|M_t-1)=+306.0  dH(P_t|M,E-E)=+528.6
+                BWD dH(M_t-1|P_t)=+330.1  dH(E_t-1|P_t)=+138.3  dH(E_t-1|M_t)=+398.1  dH(M_t-1|M_t,P_t-P_t)=+597.9  dH(M_t-1|M_t,E_t-1-E_t-1)=+702.3
+
+  [SEAM ANATOMY: CHAIN_VAR_BOUNDARY_PME] (n_all=20592, bare P=='' 10867 (52.8%), pref P!='' 9725 (47.2%))
+    ALL       : dH(M|E8)=+276.7mb (fineE22=+454.6mb) | dH(M|M,E-E)=+462.1mb | dH(M|P,E-P)=+193.1mb (dH(M|P)=+600.8mb)
+    P == ''   : dH(M|E8)=+251.4mb (fineE22=+471.1mb) | dH(M|M,E-E)=+807.5mb
+    P != ''   : uncond dH(M|E8)=+291.3mb | COND ON P dH(M|P,E8-P)=+150.5mb (fineE22=+204.2mb, dH(M|P)=+727.9mb) | dH(M|P,M,E-P,E)=+124.6mb
+    HEAD vs IN: ALL  head|P,E-P=+115.0mb | M|P,hd,E-P,hd=+82.8mb
+                P='' head|E    =+129.7mb | M|hd,E-hd    =+104.5mb
+                P!='' head|P,E-P=+104.9mb | M|P,hd,E-P,hd=+56.8mb
+    PER-P dH(M|E8): BARE(10867):+251.4 | qo(964):+384.5 | o(4849):+28.0 | y(901):+461.6 | d(796):+555.8 | l(999):-13.4 | r(493):+641.1 | s(723):+722.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+276.7  dH(P_t|E_t-1)=+460.3  dH(P_t|M_t-1)=+217.5  dH(P_t|M,E-E)=+278.3
+                BWD dH(M_t-1|P_t)=+227.5  dH(E_t-1|P_t)=+460.2  dH(E_t-1|M_t)=+265.0  dH(M_t-1|M_t,P_t-P_t)=+351.9  dH(M_t-1|M_t,E_t-1-E_t-1)=+469.4
+
+  [SEAM ANATOMY: CHAIN_2PART_STEM_BRIDGE] (n_all=20592, bare P=='' 17905 (87.0%), pref P!='' 2687 (13.0%))
+    ALL       : dH(M|E8)=+278.0mb (fineE22=+513.9mb) | dH(M|M,E-E)=+1016.5mb | dH(M|P,E-P)=+214.0mb (dH(M|P)= +48.1mb)
+    P == ''   : dH(M|E8)=+327.7mb (fineE22=+596.9mb) | dH(M|M,E-E)=+1172.9mb
+    P != ''   : uncond dH(M|E8)= +24.0mb | COND ON P dH(M|P,E8-P)=+17.3mb (fineE22=+60.9mb, dH(M|P)=+243.8mb) | dH(M|P,M,E-P,E)=+318.9mb
+    HEAD vs IN: ALL  head|P,E-P=+24.0mb | M|P,hd,E-P,hd=+147.3mb
+                P='' head|E    =+31.5mb | M|hd,E-hd    =+165.1mb
+                P!='' head|P,E-P= -0.8mb | M|P,hd,E-P,hd=+12.9mb
+    PER-P dH(M|E8): BARE(17905):+327.7 | qo(449): +6.4 | o(1398):+43.8 | y(170):-27.6 | d(230): -0.7 | l(283): -1.4 | r(75):-26.9 | s(82): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+278.0  dH(P_t|E_t-1)=+27.7  dH(P_t|M_t-1)=+46.3  dH(P_t|M,E-E)=+47.6
+                BWD dH(M_t-1|P_t)=+39.5  dH(E_t-1|P_t)=+27.2  dH(E_t-1|M_t)=+250.2  dH(M_t-1|M_t,P_t-P_t)=+1157.4  dH(M_t-1|M_t,E_t-1-E_t-1)=+1081.9
+
+  [SEAM ANATOMY: CHAIN_VAR_BIFDRIFT_E] (n_all=20592, bare P=='' 12244 (59.5%), pref P!='' 8348 (40.5%))
+    ALL       : dH(M|E8)=+154.8mb (fineE22=+348.6mb) | dH(M|M,E-E)=+407.5mb | dH(M|P,E-P)=+116.0mb (dH(M|P)=+511.6mb)
+    P == ''   : dH(M|E8)=+167.1mb (fineE22=+271.2mb) | dH(M|M,E-E)=+752.6mb
+    P != ''   : uncond dH(M|E8)=+206.1mb | COND ON P dH(M|P,E8-P)=+87.8mb (fineE22=+83.3mb, dH(M|P)=+715.6mb) | dH(M|P,M,E-P,E)=+19.3mb
+    HEAD vs IN: ALL  head|P,E-P=+84.5mb | M|P,hd,E-P,hd=+43.1mb
+                P='' head|E    =+104.8mb | M|hd,E-hd    =+56.4mb
+                P!='' head|P,E-P=+65.1mb | M|P,hd,E-P,hd=+16.1mb
+    PER-P dH(M|E8): BARE(12244):+167.1 | qo(921):+17.4 | o(4621):+19.7 | y(634):+485.1 | d(501):+277.6 | l(808):+262.3 | r(432):+368.7 | s(431):+372.6
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+154.8  dH(P_t|E_t-1)=+366.6  dH(P_t|M_t-1)=+274.4  dH(P_t|M,E-E)=+234.6
+                BWD dH(M_t-1|P_t)=+278.4  dH(E_t-1|P_t)=+366.4  dH(E_t-1|M_t)=+150.7  dH(M_t-1|M_t,P_t-P_t)=+357.9  dH(M_t-1|M_t,E_t-1-E_t-1)=+434.2
+
+=== PART 2.2: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY ===
+  REAL_CURRIER_B_ZL          | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT          | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  CHAIN_3CHAR_PME            | H(E)=3.96b | I(M;E)=1633.2mb | I(P;M)=1438.9mb | I(P;E|M)=450.0mb
+  CHAIN_VAR_BOUNDARY_PME     | H(E)=3.48b | I(M;E)= 697.7mb | I(P;M)=668.0mb | I(P;E|M)=397.1mb
+  CHAIN_2PART_STEM_BRIDGE    | H(E)=3.87b | I(M;E)=3002.8mb | I(P;M)=403.4mb | I(P;E|M)=104.4mb
+  CHAIN_VAR_BIFDRIFT_E       | H(E)=3.76b | I(M;E)= 584.1mb | I(P;M)=579.6mb | I(P;E|M)=336.6mb
+
+=== PART 2.3: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 W9 MODELS) ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.80pp | XFol= +2.4 | PB_ex=1.15x( +5.1) PB_bd=1.15x( +5.1) | IB=1.08x( +3.9) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.72pp | XFol= +1.9 | PB_ex=1.16x( +4.8) PB_bd=1.17x( +5.4) | IB=1.07x( +3.0) | EP= 234/ 16(14.5x)
+  CHAIN_3CHAR_PME            | h2=2.42b | TTR=0.724 Hap=36.7% H=11.35 inMI=3906 | R3=+33.25pp | XFol= +4.6 | PB_ex=1.30x( +9.5) PB_bd=1.29x( +9.7) | IB=1.04x( +1.7) | EP= 120/  4(31.3x)
+  CHAIN_VAR_BOUNDARY_PME     | h2=2.08b | TTR=0.396 Hap=30.3% H= 8.98 inMI=3268 | R3=+47.32pp | XFol= +6.1 | PB_ex=1.27x(+12.4) PB_bd=1.23x(+11.4) | IB=0.97x( -1.6) | EP= 119/ 14(8.7x)
+  CHAIN_2PART_STEM_BRIDGE    | h2=2.40b | TTR=0.684 Hap=52.7% H=11.61 inMI=3856 | R3=+29.97pp | XFol=+40.2 | PB_ex=1.56x(+14.6) PB_bd=1.61x(+17.7) | IB=1.20x( +6.1) | EP=  51/  9(5.7x)
+  CHAIN_VAR_BIFDRIFT_E       | h2=2.08b | TTR=0.419 Hap=34.2% H= 9.12 inMI=3494 | R3=+37.00pp | XFol= +6.2 | PB_ex=1.17x(+10.4) PB_bd=1.15x( +7.2) | IB=1.02x( +1.4) | EP= 325/ 18(18.5x)
+
+=== PART 2.4: CRYPTANALYTIC DISTINGUISHABILITY (coreMI1/2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL          | coreMI1_fol=+110.8mb (netLn=+92.4, raw=233.6) | coreMI2=+24.9mb | K3=1.39 | STEP4=0/15
+  REAL_CURRIER_B_IT          | coreMI1_fol=+102.7mb (netLn=+86.5, raw=228.7) | coreMI2=+25.6mb | K3=1.42 | STEP4=0/13
+  CHAIN_3CHAR_PME            | coreMI1_fol=+182.8mb (netLn=+174.4, raw=324.6) | coreMI2=+42.6mb | K3=2.56 | STEP4=95/237
+  CHAIN_VAR_BOUNDARY_PME     | coreMI1_fol=+343.5mb (netLn=+329.1, raw=462.3) | coreMI2=+99.4mb | K3=2.34 | STEP4=493/1139
+  CHAIN_2PART_STEM_BRIDGE    | coreMI1_fol=+125.1mb (netLn=+104.3, raw=227.2) | coreMI2=+44.0mb | K3=2.05 | STEP4=93/300
+  CHAIN_VAR_BIFDRIFT_E       | coreMI1_fol=+387.5mb (netLn=+368.0, raw=502.3) | coreMI2=+111.0mb | K3=2.65 | STEP4=99/349
+
+=== PART 2.5: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL          ALL     | V0=1.104x | V4=1.246x(  506/ 406.1, z=+3.5, d=+0.143x, p= 0/25) | EX=1.22 DP=1.34 DE=1.30 DPE=1.18
+  REAL_CURRIER_B_ZL          LAG_GE3 | V0=0.983x | V4=1.214x(  273/ 225.0, z=+2.2, d=+0.230x, p= 0/25) | EX=1.12 DP=1.08 DE=1.33 DPE=1.27
+  REAL_CURRIER_B_IT          ALL     | V0=1.104x | V4=1.224x(  437/ 357.1, z=+4.0, d=+0.120x, p= 0/25) | EX=1.17 DP=1.42 DE=1.27 DPE=1.17
+  REAL_CURRIER_B_IT          LAG_GE3 | V0=0.974x | V4=1.194x(  222/ 186.0, z=+2.1, d=+0.219x, p= 0/25) | EX=1.08 DP=1.12 DE=1.32 DPE=1.23
+  CHAIN_3CHAR_PME            ALL     | V0=1.286x | V4=1.132x( 1833/1619.4, z=+5.2, d=-0.154x, p=25/25) | EX=1.26 DP=1.19 DE=1.08 DPE=1.05
+  CHAIN_3CHAR_PME            LAG_GE3 | V0=1.024x | V4=1.060x(  954/ 899.8, z=+1.5, d=+0.037x, p= 7/25) | EX=0.98 DP=1.15 DE=1.05 DPE=1.10
+  CHAIN_VAR_BOUNDARY_PME     ALL     | V0=1.236x | V4=1.303x(  478/ 366.9, z=+5.7, d=+0.067x, p= 2/25) | EX=1.51 DP=0.93 DE=1.32 DPE=0.92
+  CHAIN_VAR_BOUNDARY_PME     LAG_GE3 | V0=1.088x | V4=1.122x(  232/ 206.8, z=+1.6, d=+0.034x, p= 7/25) | EX=1.22 DP=0.58 DE=1.22 DPE=0.92
+  CHAIN_2PART_STEM_BRIDGE    ALL     | V0=1.561x | V4=1.473x( 1729/1174.0, z=+17.5, d=-0.089x, p=25/25) | EX=1.49 DP=1.78 DE=1.32 DPE=1.44
+  CHAIN_2PART_STEM_BRIDGE    LAG_GE3 | V0=1.134x | V4=1.173x(  744/ 634.5, z=+4.2, d=+0.038x, p= 6/25) | EX=1.17 DP=1.02 DE=1.21 DPE=1.25
+  CHAIN_VAR_BIFDRIFT_E       ALL     | V0=1.093x | V4=1.197x(  346/ 289.0, z=+3.4, d=+0.105x, p= 1/25) | EX=1.18 DP=1.13 DE=1.23 DPE=1.15
+  CHAIN_VAR_BIFDRIFT_E       LAG_GE3 | V0=0.993x | V4=1.168x(  192/ 164.4, z=+1.8, d=+0.175x, p= 1/25) | EX=0.93 DP=0.78 DE=1.26 DPE=1.37
+
+=== PART 2.6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: CHAIN_3CHAR_PME CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.742x V4=1.262x | EX=1.60x DP=1.47x DE=1.19x DPE=1.10x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.427x V4=1.096x | EX=1.38x DP=1.09x DE=1.11x DPE=0.96x
+    S3_SAME_LEAF_RV           | V0=1.085x V4=1.047x | EX=1.09x DP=1.10x DE=1.03x DPE=1.03x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.939x V4=0.976x | EX=0.94x DP=0.97x DE=1.01x DPE=0.97x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.702x V4=0.893x | EX=0.65x DP=0.85x DE=0.97x DPE=0.97x
+
+  [SPATIAL SCALE LADDER: CHAIN_VAR_BOUNDARY_PME CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.403x V4=1.521x | EX=2.04x DP=0.71x DE=1.59x DPE=0.92x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.228x V4=1.071x | EX=1.08x DP=1.15x DE=1.13x DPE=0.97x
+    S3_SAME_LEAF_RV           | V0=1.114x V4=1.052x | EX=1.02x DP=1.30x DE=1.04x DPE=1.05x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.969x V4=0.923x | EX=0.93x DP=0.95x DE=0.92x DPE=0.91x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.775x V4=0.752x | EX=0.41x DP=0.87x DE=0.90x DPE=1.06x
+
+  [SPATIAL SCALE LADDER: CHAIN_2PART_STEM_BRIDGE CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.676x V4=2.466x | EX=2.77x DP=1.90x DE=2.40x DPE=1.79x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.934x V4=1.701x | EX=1.83x DP=1.62x DE=1.65x DPE=1.31x
+    S3_SAME_LEAF_RV           | V0=1.198x V4=1.211x | EX=1.22x DP=1.22x DE=1.27x DPE=1.00x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.062x V4=1.049x | EX=1.04x DP=1.07x DE=1.08x DPE=0.96x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.450x V4=0.560x | EX=0.39x DP=0.59x DE=0.79x DPE=0.70x
+
+  [SPATIAL SCALE LADDER: CHAIN_VAR_BIFDRIFT_E CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.328x V4=1.645x | EX=1.90x DP=1.06x DE=1.76x DPE=1.33x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.446x V4=1.209x | EX=1.58x DP=1.44x DE=1.17x DPE=0.96x
+    S3_SAME_LEAF_RV           | V0=1.131x V4=0.996x | EX=1.02x DP=1.17x DE=0.98x DPE=0.98x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.056x V4=1.049x | EX=1.07x DP=0.86x DE=1.04x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.758x V4=0.738x | EX=0.45x DP=0.87x DE=0.75x DPE=0.92x
+
+=== PART 2.7: SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16 vs 5x CHAIN_WORDS) ===
+  REAL_CURRIER_B_ZL          [BOTH ] | top1=0.745(ch 0.742, d=+0.003) diffM=0.732(d=+0.001) diffPE=0.671(d=-0.006)
+  REAL_CURRIER_B_ZL          [LEFT ] | top1=0.751(ch 0.741, d=+0.010) diffM=0.741(d=+0.008) diffPE=0.674(d=-0.012)
+  REAL_CURRIER_B_ZL          [RIGHT] | top1=0.748(ch 0.759, d=-0.011) diffM=0.738(d=-0.018) diffPE=0.695(d=-0.011)
+  REAL_CURRIER_B_IT          [BOTH ] | top1=0.741(ch 0.740, d=+0.002) diffM=0.729(d=-0.002) diffPE=0.666(d=-0.012)
+  REAL_CURRIER_B_IT          [LEFT ] | top1=0.755(ch 0.739, d=+0.015) diffM=0.737(d=+0.004) diffPE=0.680(d=-0.006)
+  REAL_CURRIER_B_IT          [RIGHT] | top1=0.750(ch 0.753, d=-0.003) diffM=0.736(d=-0.014) diffPE=0.699(d=-0.007)
+  CHAIN_3CHAR_PME            [BOTH ] | top1=0.879(ch 0.788, d=+0.091) diffM=0.876(d=+0.089) diffPE=0.719(d=-0.014)
+  CHAIN_3CHAR_PME            [LEFT ] | top1=0.913(ch 0.808, d=+0.105) diffM=0.906(d=+0.100) diffPE=0.815(d=+0.031)
+  CHAIN_3CHAR_PME            [RIGHT] | top1=0.894(ch 0.829, d=+0.065) diffM=0.894(d=+0.065) diffPE=0.796(d=+0.016)
+  CHAIN_VAR_BOUNDARY_PME     [BOTH ] | top1=0.832(ch 0.836, d=-0.004) diffM=0.824(d=-0.010) diffPE=0.634(d=-0.001)
+  CHAIN_VAR_BOUNDARY_PME     [LEFT ] | top1=0.869(ch 0.802, d=+0.067) diffM=0.837(d=+0.040) diffPE=0.641(d=-0.035)
+  CHAIN_VAR_BOUNDARY_PME     [RIGHT] | top1=0.871(ch 0.842, d=+0.028) diffM=0.850(d=+0.010) diffPE=0.768(d=+0.033)
+  CHAIN_2PART_STEM_BRIDGE    [BOTH ] | top1=0.767(ch 0.732, d=+0.035) diffM=0.764(d=+0.032) diffPE=0.536(d=+0.033)
+  CHAIN_2PART_STEM_BRIDGE    [LEFT ] | top1=0.780(ch 0.758, d=+0.022) diffM=0.780(d=+0.022) diffPE=0.526(d=+0.002)
+  CHAIN_2PART_STEM_BRIDGE    [RIGHT] | top1=0.762(ch 0.762, d=+0.000) diffM=0.760(d=-0.002) diffPE=0.504(d=+0.016)
+  CHAIN_VAR_BIFDRIFT_E       [BOTH ] | top1=0.917(ch 0.790, d=+0.127) diffM=0.788(d=+0.007) diffPE=0.612(d=-0.027)
+  CHAIN_VAR_BIFDRIFT_E       [LEFT ] | top1=0.923(ch 0.778, d=+0.145) diffM=0.806(d=+0.035) diffPE=0.650(d=+0.000)
+  CHAIN_VAR_BIFDRIFT_E       [RIGHT] | top1=0.901(ch 0.802, d=+0.099) diffM=0.822(d=+0.022) diffPE=0.757(d=+0.032)
+
+=== PART 2.8: BLIND ODD -> EVEN OOV & W7/DIRICHLET SUMMARY ===
+  REAL_CURRIER_B_ZL          | OOV=18.2% | dH_w7(bg= -59.3, sm=+83.7, core= -64.4) | core_Dir_opt= +38.5mb (b=1200)
+  REAL_CURRIER_B_IT          | OOV=18.7% | dH_w7(bg= -73.5, sm=+63.4, core= -65.2) | core_Dir_opt= +33.8mb (b=1200)
+  CHAIN_3CHAR_PME            | OOV=16.9% | dH_w7(bg=+1171.5, sm=+519.7, core=+535.0) | core_Dir_opt=+601.4mb (b=60)
+  CHAIN_VAR_BOUNDARY_PME     | OOV= 5.7% | dH_w7(bg=+1828.1, sm=+602.2, core=+277.7) | core_Dir_opt=+324.8mb (b=60)
+  CHAIN_2PART_STEM_BRIDGE    | OOV=27.9% | dH_w7(bg=+1320.5, sm=+129.3, core=+1249.0) | core_Dir_opt=+1249.8mb (b=25)
+  CHAIN_VAR_BIFDRIFT_E       | OOV= 6.9% | dH_w7(bg=+1012.2, sm=+347.1, core=+294.9) | core_Dir_opt=+335.2mb (b=60)
+
+Done in 48.7s.

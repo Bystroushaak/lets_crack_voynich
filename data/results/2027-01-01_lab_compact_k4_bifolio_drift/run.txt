@@ -1,0 +1,119 @@
+=== ASTROLAB LAB W6: COMPACT K=4 BIFOLIO-DRIFT LATIN WHEELS WITH P<->E|M COUPLING ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words
+
+=== PART 1: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN PASSAGES EACH) ===
+  COMPACT_SYL_K4_BIFDRIFT       : 200/200 EXACT RT | cores=  296 | sample=['ochealar', 'ochtcheedy', 'qoshechl', 'raiin', 'tshaiin', 'keechal']
+  COMPACT_2CONS_K4_BIFDRIFT     : 200/200 EXACT RT | cores= 2556 | sample=['okeshdy', 'qocheeocheey', 'alshor', 'chskar', 'chkchdy', 'ochecthor']
+  COMPACT_MORPHEME_K4_BIFDRIFT  : 200/200 EXACT RT | cores= 1352 | sample=['qokeory', 'shkchol', 'shky', 'otol', 'qocheebar', 'ochfchedy']
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM : 200/200 EXACT RT | cores= 9802 | sample=['yfteshks', 'arasheey', 'ptchky', 'fteshtiin', 'oary', 'qochtoeepain']
+  Generated COMPACT_SYL_K4_BIFDRIFT       : {'lat_words_per_tok': 0.343, 'toks_per_lat_word': 2.91, 'lat_chars_per_tok': 2.0, 'vocab_types': 3333, 'M_types': 236}
+  Generated COMPACT_2CONS_K4_BIFDRIFT     : {'lat_words_per_tok': 0.509, 'toks_per_lat_word': 1.96, 'lat_chars_per_tok': 2.99, 'vocab_types': 10026, 'M_types': 1398}
+  Generated COMPACT_MORPHEME_K4_BIFDRIFT  : {'lat_words_per_tok': 0.439, 'toks_per_lat_word': 2.28, 'lat_chars_per_tok': 2.57, 'vocab_types': 4748, 'M_types': 1106}
+  Generated FREQ_WEIGHTED_K4_BIFDRIFT_PEM : {'lat_words_per_tok': 1.0, 'toks_per_lat_word': 1.0, 'lat_chars_per_tok': 5.81, 'vocab_types': 9357, 'M_types': 5009}
+
+=== PART 2: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY CHECK ===
+  REAL_CURRIER_B_ZL              | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT              | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  COMPACT_SYL_K4_BIFDRIFT        | H(E)=4.04b | I(M;E)=1222.0mb | I(P;M)=569.3mb | I(P;E|M)=196.1mb
+  COMPACT_2CONS_K4_BIFDRIFT      | H(E)=4.16b | I(M;E)=1360.2mb | I(P;M)=663.1mb | I(P;E|M)=396.0mb
+  COMPACT_MORPHEME_K4_BIFDRIFT   | H(E)=4.03b | I(M;E)=1789.5mb | I(P;M)=661.4mb | I(P;E|M)=168.5mb
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  | H(E)=3.57b | I(M;E)=3071.6mb | I(P;M)=1009.6mb | I(P;E|M)=119.9mb
+
+=== PART 3: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 W6 MODELS) ===
+  REAL_CURRIER_B_ZL              | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.72pp | XFol= +3.7 | PB_ex=1.15x( +4.7) PB_bd=1.16x( +4.9) | IB=1.07x( +3.6) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT              | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+7.14pp | XFol= +3.1 | PB_ex=1.16x( +6.5) PB_bd=1.17x( +7.1) | IB=1.07x( +3.4) | EP= 234/ 16(14.5x)
+  COMPACT_SYL_K4_BIFDRIFT        | h2=2.17b | TTR=0.530 Hap=42.0% H=10.18 inMI=3829 | R3=+20.45pp | XFol= +2.3 | PB_ex=1.12x( +5.1) PB_bd=1.15x( +8.6) | IB=1.01x( +1.0) | EP=  58/  8(7.1x)
+  COMPACT_2CONS_K4_BIFDRIFT      | h2=2.46b | TTR=0.806 Hap=64.5% H=12.44 inMI=4095 | R3=+8.75pp | XFol= +4.6 | PB_ex=1.12x( +3.9) PB_bd=1.15x( +6.5) | IB=0.99x( -0.8) | EP=  60/  4(16.1x)
+  COMPACT_MORPHEME_K4_BIFDRIFT   | h2=2.32b | TTR=0.579 Hap=50.2% H=10.67 inMI=3852 | R3=+17.20pp | XFol= +3.6 | PB_ex=1.12x( +7.6) PB_bd=1.16x( +8.7) | IB=1.01x( +0.4) | EP=  54/  5(10.8x)
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  | h2=2.43b | TTR=0.708 Hap=65.9% H=11.89 inMI=3563 | R3=+6.17pp | XFol=+17.6 | PB_ex=1.47x(+17.3) PB_bd=1.41x(+18.3) | IB=1.37x(+10.3) | EP=  56/  3(21.7x)
+
+=== PART 4: CRYPTANALYTIC DISTINGUISHABILITY (coreMI_lag1/lag2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL              | coreMI_lag1=+109.3mb (raw 233.6) | coreMI_lag2=+26.0mb (raw 162.9) | K3=1.39 (bg=2.8%/k4=2.0%) | STEP4=0/15
+  REAL_CURRIER_B_IT              | coreMI_lag1=+102.4mb (raw 228.7) | coreMI_lag2=+23.3mb (raw 163.6) | K3=1.42 (bg=2.7%/k4=1.9%) | STEP4=0/13
+  COMPACT_SYL_K4_BIFDRIFT        | coreMI_lag1=+256.3mb (raw 437.4) | coreMI_lag2=+81.5mb (raw 279.8) | K3=2.16 (bg=13.6%/k4=6.3%) | STEP4=19/125
+  COMPACT_2CONS_K4_BIFDRIFT      | coreMI_lag1=+79.2mb (raw 216.0) | coreMI_lag2=+18.9mb (raw 168.7) | K3=2.06 (bg=10.8%/k4=5.3%) | STEP4=3/23
+  COMPACT_MORPHEME_K4_BIFDRIFT   | coreMI_lag1=+446.1mb (raw 611.5) | coreMI_lag2=+130.8mb (raw 312.8) | K3=3.02 (bg=17.4%/k4=5.8%) | STEP4=30/139
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  | coreMI_lag1=+73.4mb (raw 173.0) | coreMI_lag2=+28.1mb (raw 134.8) | K3=5.84 (bg=9.1%/k4=1.6%) | STEP4=0/20
+
+=== PART 5: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL              ALL     | V0=1.109x | V4=1.234x( 506/410.2, z=+4.0, d=+0.124x, p= 1/30) | EX=1.21 DP=1.29 DE=1.27 DPE=1.19
+  REAL_CURRIER_B_ZL              LAG_GE3 | V0=1.003x | V4=1.200x( 273/227.5, z=+2.2, d=+0.197x, p= 0/30) | EX=1.10 DP=1.09 DE=1.28 DPE=1.30
+  REAL_CURRIER_B_IT              ALL     | V0=1.115x | V4=1.249x( 437/350.0, z=+4.3, d=+0.133x, p= 1/30) | EX=1.22 DP=1.33 DE=1.30 DPE=1.18
+  REAL_CURRIER_B_IT              LAG_GE3 | V0=0.991x | V4=1.238x( 222/179.3, z=+2.4, d=+0.247x, p= 0/30) | EX=1.17 DP=0.95 DE=1.37 DPE=1.27
+  COMPACT_SYL_K4_BIFDRIFT        ALL     | V0=1.113x | V4=1.047x(2606/2489.9, z=+1.9, d=-0.066x, p=29/30) | EX=1.19 DP=1.20 DE=1.04 DPE=0.94
+  COMPACT_SYL_K4_BIFDRIFT        LAG_GE3 | V0=1.080x | V4=1.031x(1369/1328.3, z=+0.9, d=-0.049x, p=26/30) | EX=1.16 DP=1.13 DE=1.04 DPE=0.92
+  COMPACT_2CONS_K4_BIFDRIFT      ALL     | V0=1.078x | V4=1.045x(1806/1727.5, z=+1.8, d=-0.032x, p=22/30) | EX=1.12 DP=1.22 DE=1.02 DPE=1.00
+  COMPACT_2CONS_K4_BIFDRIFT      LAG_GE3 | V0=0.902x | V4=0.999x( 943/944.3, z=-0.0, d=+0.097x, p= 1/30) | EX=0.95 DP=0.83 DE=1.06 DPE=0.99
+  COMPACT_MORPHEME_K4_BIFDRIFT   ALL     | V0=1.159x | V4=1.146x(1503/1312.0, z=+5.4, d=-0.013x, p=19/30) | EX=1.24 DP=1.16 DE=1.04 DPE=1.14
+  COMPACT_MORPHEME_K4_BIFDRIFT   LAG_GE3 | V0=1.029x | V4=1.103x( 734/665.5, z=+2.0, d=+0.074x, p= 4/30) | EX=1.10 DP=1.06 DE=1.05 DPE=1.23
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  ALL     | V0=1.476x | V4=1.395x(1454/1042.4, z=+15.2, d=-0.081x, p=30/30) | EX=1.47 DP=1.31 DE=1.56 DPE=1.12
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  LAG_GE3 | V0=1.175x | V4=1.158x( 633/546.4, z=+3.6, d=-0.016x, p=15/30) | EX=1.21 DP=1.12 DE=1.33 DPE=0.88
+
+=== PART 6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: COMPACT_SYL_K4_BIFDRIFT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.879x V4=1.578x | EX=2.31x DP=1.85x DE=1.64x DPE=1.17x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.624x V4=1.548x | EX=1.73x DP=1.62x DE=1.48x DPE=1.55x
+    S3_SAME_LEAF_RV           | V0=1.461x V4=1.525x | EX=1.81x DP=1.52x DE=1.57x DPE=1.37x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.281x V4=1.330x | EX=1.37x DP=1.31x DE=1.35x DPE=1.29x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.596x V4=0.630x | EX=0.58x DP=0.47x DE=0.71x DPE=0.59x
+
+  [SPATIAL SCALE LADDER: COMPACT_2CONS_K4_BIFDRIFT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.576x V4=1.508x | EX=1.71x DP=1.62x DE=1.57x DPE=1.35x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.813x V4=1.509x | EX=1.88x DP=1.88x DE=1.42x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.409x V4=1.390x | EX=1.50x DP=1.54x DE=1.36x DPE=1.37x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.299x V4=1.223x | EX=1.28x DP=1.21x DE=1.20x DPE=1.23x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.543x V4=0.694x | EX=0.55x DP=0.54x DE=0.74x DPE=0.71x
+
+  [SPATIAL SCALE LADDER: COMPACT_MORPHEME_K4_BIFDRIFT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.874x V4=1.575x | EX=1.80x DP=1.74x DE=1.49x DPE=1.36x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.745x V4=1.601x | EX=1.68x DP=1.94x DE=1.56x DPE=1.35x
+    S3_SAME_LEAF_RV           | V0=1.489x V4=1.388x | EX=1.39x DP=1.47x DE=1.35x DPE=1.37x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.229x V4=1.180x | EX=1.15x DP=1.15x DE=1.24x DPE=1.16x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.666x V4=0.602x | EX=0.58x DP=0.51x DE=0.71x DPE=0.56x
+
+  [SPATIAL SCALE LADDER: FREQ_WEIGHTED_K4_BIFDRIFT_PEM CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.524x V4=2.761x | EX=2.94x DP=2.53x DE=3.40x DPE=2.01x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.905x V4=2.093x | EX=2.04x DP=2.19x DE=1.97x DPE=2.18x
+    S3_SAME_LEAF_RV           | V0=1.445x V4=1.550x | EX=1.56x DP=1.56x DE=1.64x DPE=1.39x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.088x V4=1.136x | EX=1.17x DP=1.13x DE=1.09x DPE=1.12x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.409x V4=0.441x | EX=0.41x DP=0.34x DE=0.59x DPE=0.59x
+
+=== PART 7: EXTRA STRESS TEST A — PPMI-SVD (RANK 16) HOMOPHONE CONTEXT CLUSTERING ===
+  REAL_CURRIER_B_ZL              | top1=0.745(ch 0.741, d=+0.003) top3=0.700(d=+0.004) p90=0.833(d=+0.005) | diffM=0.732(d=-0.001) diffPE=0.671(d=-0.006)
+  REAL_CURRIER_B_IT              | top1=0.741(ch 0.738, d=+0.003) top3=0.698(d=+0.005) p90=0.815(d=-0.011) | diffM=0.729(d=-0.004) diffPE=0.666(d=-0.011)
+  COMPACT_SYL_K4_BIFDRIFT        | top1=0.879(ch 0.720, d=+0.159) top3=0.829(d=+0.155) p90=0.975(d=+0.181) | diffM=0.864(d=+0.147) diffPE=0.757(d=+0.122) | PT_rec@1=89.8%/@3=95.9%(n=147) | diffM_hom@1=84.8%/@3=93.1%(ch=1.3%,n=145)
+  COMPACT_2CONS_K4_BIFDRIFT      | top1=0.860(ch 0.732, d=+0.128) top3=0.813(d=+0.130) p90=0.959(d=+0.134) | diffM=0.853(d=+0.121) diffPE=0.736(d=+0.122) | PT_rec@1=55.5%/@3=70.6%(n=119) | diffM_hom@1=50.4%/@3=67.5%(ch=1.2%,n=117)
+  COMPACT_MORPHEME_K4_BIFDRIFT   | top1=0.860(ch 0.710, d=+0.150) top3=0.807(d=+0.141) p90=0.965(d=+0.184) | diffM=0.850(d=+0.141) diffPE=0.754(d=+0.118) | PT_rec@1=68.7%/@3=80.7%(n=150) | diffM_hom@1=64.9%/@3=77.7%(ch=1.3%,n=148)
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  | top1=0.821(ch 0.736, d=+0.085) top3=0.766(d=+0.074) p90=0.935(d=+0.117) | diffM=0.812(d=+0.077) diffPE=0.732(d=+0.052) | PT_rec@1=61.5%/@3=68.9%(n=135) | diffM_hom@1=54.8%/@3=65.1%(ch=1.9%,n=126)
+
+=== PART 8: EXTRA STRESS TEST B — HELD-OUT ODD -> EVEN BIGRAM CROSS-ENTROPY ===
+  REAL_CURRIER_B_ZL              | OOV=18.2% | H_uni= 9.98 H_seam= 9.89 H_bg=10.04 | dH(bg-uni)= -59.3mb dH(seam)=+83.7mb dH(bg-seam)=-143.0mb | core_dH= -64.4mb (coreOOV= 5.8%)
+  REAL_CURRIER_B_IT              | OOV=18.7% | H_uni=10.04 H_seam= 9.98 H_bg=10.11 | dH(bg-uni)= -73.5mb dH(seam)=+63.4mb dH(bg-seam)=-137.0mb | core_dH= -65.2mb (coreOOV= 5.9%)
+  COMPACT_SYL_K4_BIFDRIFT        | OOV=11.3% | H_uni=10.41 H_seam=10.50 H_bg=10.13 | dH(bg-uni)=+282.7mb dH(seam)=-88.9mb dH(bg-seam)=+371.6mb | core_dH=+176.0mb (coreOOV= 0.3%)
+  COMPACT_2CONS_K4_BIFDRIFT      | OOV=40.0% | H_uni=12.70 H_seam=12.87 H_bg=12.59 | dH(bg-uni)=+110.4mb dH(seam)=-173.2mb dH(bg-seam)=+283.6mb | core_dH= +32.8mb (coreOOV= 2.5%)
+  COMPACT_MORPHEME_K4_BIFDRIFT   | OOV=17.0% | H_uni=10.88 H_seam=10.99 H_bg=10.74 | dH(bg-uni)=+144.1mb dH(seam)=-107.5mb dH(bg-seam)=+251.6mb | core_dH=+311.2mb (coreOOV= 2.7%)
+  FREQ_WEIGHTED_K4_BIFDRIFT_PEM  | OOV=38.8% | H_uni=12.15 H_seam=12.33 H_bg=12.14 | dH(bg-uni)=  +7.5mb dH(seam)=-188.5mb dH(bg-seam)=+196.0mb | core_dH=+183.0mb (coreOOV=16.2%)
+
+Done in 31.7s.

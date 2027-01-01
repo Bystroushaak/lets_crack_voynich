@@ -1,0 +1,176 @@
+=== ASTROLAB LAB W3: VERTICAL DIRECTIONALITY, SPATIAL SCALE LADDER & RE-KEYED LATIN WHEELS ===
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words (Egerton 747 + Trotula + De Balneis)
+
+====================================================================================================
+=== PART 1: VERTICAL DIRECTIONALITY, VERTICAL-BIN NULL & SPATIAL SCALE LADDER (`ZL` & `IT`) ===
+
+--- PART 1.1: TOP-TO-BOTTOM VERTICAL DRIFT & VERTICAL-BIN NULL (CURRIER_B_ZL) ---
+
+  [VERTICAL DIRECTIONALITY LAG>=3 BODY_ONLY: CURRIER_B_ZL] counts: EXACT=64 DIFF_P=32 DIFF_E=85 DIFF_PE=78
+    E broad (y-fam -> nony-rise):  10 down vs  14 up ( 41.7% down, binom p=0.5413)
+    E narrow (-y/-dy -> -aiin/ain/al/ar/ol):   5 down vs   7 up ( 41.7% down, binom p=0.7744) | DIFF_PE-only broad:   4 vs   3 (p=1)
+    E general skew (n=155): chi2=61.6 (z=+1.84, p=22/500) | top: ey->y(15:3), edy->y(13:3), aiin->ar(6:1), s->0(6:2), dy->edy(4:0), ol->0(4:0)
+    P qo -> non-qo:  20 down vs  31 up ( 39.2% down, p=0.1608) | qo -> o/bare:  11 vs  25 (p=0.02882)
+    P general skew (n=102): chi2=39.8 (z=+3.98, p=0/500) | top: o->qo(18:4), qo->ol(6:0), 0->l(5:0), o->0(10:7), l->qo(4:2), 0->qo(7:7)
+    ee -> e decay (same V4 core):  23 down vs  37 up ( 38.3% down, binom p=0.09246)
+
+  [VERTICAL-BIN NULL CHECK (60x, BODY_ONLY pl[1:]): CURRIER_B_ZL] obs end_y TOP=44.8% BOT=43.1% (drop=+1.6pp) | UNIF null drop=-0.87pp | VERT_3BIN null drop=+1.6pp
+    UNIF_WFOL     LAG_GE2 | V0=1.027x(z=+0.6) | V4=1.233x(z=+3.0,d=+0.206x,p= 0/60) | V5=1.282x(z=+3.0,d=+0.256x,p= 0/60) | 4w: EX=1.09 DP=1.16 DE=1.24 DPE=1.43
+    UNIF_WFOL     LAG_GE3 | V0=0.997x(z=-0.1) | V4=1.263x(z=+2.8,d=+0.266x,p= 1/60) | V5=1.307x(z=+2.9,d=+0.309x,p= 0/60) | 4w: EX=1.03 DP=1.24 DE=1.34 DPE=1.45
+    VERT_3BIN_WFL LAG_GE2 | V0=1.026x(z=+0.7) | V4=1.239x(z=+3.0,d=+0.213x,p= 1/60) | V5=1.287x(z=+3.3,d=+0.261x,p= 0/60) | 4w: EX=1.13 DP=1.18 DE=1.22 DPE=1.42
+    VERT_3BIN_WFL LAG_GE3 | V0=1.007x(z=+0.2) | V4=1.286x(z=+3.3,d=+0.279x,p= 0/60) | V5=1.316x(z=+3.2,d=+0.310x,p= 0/60) | 4w: EX=1.13 DP=1.23 DE=1.30 DPE=1.46
+
+--- PART 1.2: 6-LEVEL SPATIAL SCALE LADDER (CURRIER_B_ZL, BODY_ONLY pl[1:]) ---
+
+  [SPATIAL SCALE LADDER: CURRIER_B_ZL ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  384548) | V0=1.715x(  739) V4=2.091x(  268) V5=1.778x(  135) [V4/V0=1.219] | 4w: EX=2.13x DP=2.02x DE=1.91x DPE=2.32x [DPE/EX=1.09]
+    S2_SAME_FOL_DIFF_PARA     (N= 1986265) | V0=1.573x( 3502) V4=1.462x(  968) V5=1.556x(  610) [V4/V0=0.929] | 4w: EX=1.70x DP=1.63x DE=1.37x DPE=1.30x [DPE/EX=0.76]
+    S3_SAME_LEAF_RV           (N= 2712385) | V0=1.264x( 3842) V4=1.247x( 1127) V5=1.320x(  707) [V4/V0=0.986] | 4w: EX=1.36x DP=1.35x DE=1.22x DPE=1.13x [DPE/EX=0.83]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 5012349) | V0=1.150x( 6459) V4=1.285x( 2146) V5=1.238x( 1225) [V4/V0=1.117] | 4w: EX=1.38x DP=1.32x DE=1.27x DPE=1.20x [DPE/EX=0.87]
+    S5_DIFF_BIF_SAME_SEC      (N=42663466) | V0=1.000x(47816) V4=1.000x(14220) V5=1.000x( 8423) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=112498122) | V0=0.768x(96876) V4=0.760x(28479) V5=0.761x(16901) [V4/V0=0.989] | 4w: EX=0.68x DP=0.63x DE=0.82x DPE=0.82x [DPE/EX=1.20]
+  [SPATIAL LADDER WITHIN-SECTION PERMUTATION NULLS (60x): CURRIER_B_ZL]
+    S2_SAME_FOL_DIFF_PARA (para-shuf) | V0: 1.573x vs 1.017x (z=+15.5, p= 0/60) | V4: 1.462x vs 1.004x (z= +8.2, p= 0/60) | V5: 1.556x vs 1.005x (z= +7.5, p= 0/60)
+    S3_SAME_LEAF_RV       (fol-shuf)  | V0: 1.264x vs 1.028x (z= +4.3, p= 0/60) | V4: 1.247x vs 0.985x (z= +3.4, p= 0/60) | V5: 1.320x vs 1.018x (z= +3.0, p= 0/60)
+    S4_SAME_BIF_DIFF_LEAF (fol-shuf)  | V0: 1.150x vs 1.014x (z= +3.8, p= 0/60) | V4: 1.285x vs 0.989x (z= +6.2, p= 0/60) | V5: 1.238x vs 1.008x (z= +3.5, p= 0/60)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_ZL BALNEO ONLY (single-hand)] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  200114) | V0=1.592x(  413) V4=1.480x(  103) V5=1.849x(   70) [V4/V0=0.929] | 4w: EX=1.36x DP=1.75x DE=1.34x DPE=1.79x [DPE/EX=1.31]
+    S2_SAME_FOL_DIFF_PARA     (N=  609134) | V0=1.517x( 1198) V4=1.293x(  274) V5=1.327x(  153) [V4/V0=0.852] | 4w: EX=1.78x DP=1.41x DE=1.02x DPE=0.89x [DPE/EX=0.50]
+    S3_SAME_LEAF_RV           (N=  891172) | V0=1.146x( 1324) V4=1.084x(  336) V5=1.121x(  189) [V4/V0=0.946] | 4w: EX=1.12x DP=1.18x DE=1.05x DPE=1.04x [DPE/EX=0.93]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 1748279) | V0=1.085x( 2459) V4=1.176x(  715) V5=1.146x(  379) [V4/V0=1.084] | 4w: EX=1.18x DP=1.13x DE=1.28x DPE=1.03x [DPE/EX=0.87]
+    S5_DIFF_BIF_SAME_SEC      (N=13999025) | V0=1.000x(18150) V4=1.000x( 4870) V5=1.000x( 2649) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+
+  [SPATIAL SCALE LADDER: CURRIER_B_ZL STARS ONLY (single-hand)] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  133859) | V0=1.631x(  219) V4=3.260x(  137) V5=1.708x(   43) [V4/V0=1.999] | 4w: EX=3.36x DP=3.14x DE=2.92x DPE=3.67x [DPE/EX=1.09]
+    S2_SAME_FOL_DIFF_PARA     (N= 1130637) | V0=1.636x( 1855) V4=1.648x(  585) V5=1.759x(  374) [V4/V0=1.008] | 4w: EX=1.73x DP=1.84x DE=1.62x DPE=1.53x [DPE/EX=0.88]
+    S3_SAME_LEAF_RV           (N= 1265570) | V0=1.273x( 1616) V4=1.497x(  595) V5=1.504x(  358) [V4/V0=1.176] | 4w: EX=1.57x DP=1.65x DE=1.50x DPE=1.37x [DPE/EX=0.87]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 2610465) | V0=1.238x( 3242) V4=1.397x( 1145) V5=1.269x(  623) [V4/V0=1.128] | 4w: EX=1.53x DP=1.39x DE=1.34x DPE=1.38x [DPE/EX=0.90]
+    S5_DIFF_BIF_SAME_SEC      (N=25099319) | V0=1.000x(25178) V4=1.000x( 7880) V5=1.000x( 4721) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+
+--- PART 1.1: TOP-TO-BOTTOM VERTICAL DRIFT & VERTICAL-BIN NULL (CURRIER_B_IT) ---
+
+  [VERTICAL DIRECTIONALITY LAG>=3 BODY_ONLY: CURRIER_B_IT] counts: EXACT=58 DIFF_P=27 DIFF_E=86 DIFF_PE=76
+    E broad (y-fam -> nony-rise):  10 down vs  16 up ( 38.5% down, binom p=0.3269)
+    E narrow (-y/-dy -> -aiin/ain/al/ar/ol):   5 down vs   8 up ( 38.5% down, binom p=0.5811) | DIFF_PE-only broad:   4 vs   4 (p=1)
+    E general skew (n=156): chi2=66.8 (z=+1.63, p=29/500) | top: ey->y(14:3), edy->y(12:1), s->0(6:2), ain->0(5:2), am->ain(3:1), aiin->0(3:1)
+    P qo -> non-qo:  20 down vs  30 up ( 40.0% down, p=0.2026) | qo -> o/bare:  12 vs  24 (p=0.06525)
+    P general skew (n=97): chi2=33.4 (z=+3.24, p=1/500) | top: o->qo(17:2), o->0(12:6), qo->ol(5:0), qo->0(10:7), l->qo(4:2), 0->l(3:3)
+    ee -> e decay (same V4 core):  18 down vs  36 up ( 33.3% down, binom p=0.01983)
+
+  [VERTICAL-BIN NULL CHECK (60x, BODY_ONLY pl[1:]): CURRIER_B_IT] obs end_y TOP=45.4% BOT=44.1% (drop=+1.4pp) | UNIF null drop=-0.78pp | VERT_3BIN null drop=+1.4pp
+    UNIF_WFOL     LAG_GE2 | V0=1.018x(z=+0.5) | V4=1.257x(z=+3.6,d=+0.239x,p= 0/60) | V5=1.298x(z=+3.0,d=+0.279x,p= 0/60) | 4w: EX=1.15 DP=1.16 DE=1.28 DPE=1.38
+    UNIF_WFOL     LAG_GE3 | V0=0.974x(z=-0.5) | V4=1.331x(z=+4.2,d=+0.357x,p= 0/60) | V5=1.362x(z=+3.4,d=+0.388x,p= 0/60) | 4w: EX=1.13 DP=1.21 DE=1.45 DPE=1.44
+    VERT_3BIN_WFL LAG_GE2 | V0=1.040x(z=+0.9) | V4=1.289x(z=+3.6,d=+0.249x,p= 0/60) | V5=1.295x(z=+3.7,d=+0.254x,p= 0/60) | 4w: EX=1.21 DP=1.28 DE=1.23 DPE=1.44
+    VERT_3BIN_WFL LAG_GE3 | V0=1.005x(z=+0.1) | V4=1.378x(z=+4.5,d=+0.374x,p= 0/60) | V5=1.368x(z=+3.6,d=+0.363x,p= 0/60) | 4w: EX=1.26 DP=1.30 DE=1.37 DPE=1.53
+
+--- PART 1.2: 6-LEVEL SPATIAL SCALE LADDER (CURRIER_B_IT, BODY_ONLY pl[1:]) ---
+
+  [SPATIAL SCALE LADDER: CURRIER_B_IT ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  359794) | V0=1.753x(  651) V4=1.993x(  254) V5=1.696x(  125) [V4/V0=1.137] | 4w: EX=1.93x DP=1.73x DE=1.94x DPE=2.23x [DPE/EX=1.15]
+    S2_SAME_FOL_DIFF_PARA     (N= 1930182) | V0=1.594x( 3176) V4=1.404x(  960) V5=1.462x(  578) [V4/V0=0.881] | 4w: EX=1.64x DP=1.45x DE=1.32x DPE=1.28x [DPE/EX=0.78]
+    S3_SAME_LEAF_RV           (N= 2607476) | V0=1.273x( 3427) V4=1.223x( 1130) V5=1.301x(  695) [V4/V0=0.961] | 4w: EX=1.30x DP=1.28x DE=1.23x DPE=1.13x [DPE/EX=0.87]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 4803463) | V0=1.152x( 5712) V4=1.263x( 2149) V5=1.247x( 1227) [V4/V0=1.096] | 4w: EX=1.39x DP=1.26x DE=1.25x DPE=1.18x [DPE/EX=0.85]
+    S5_DIFF_BIF_SAME_SEC      (N=41280542) | V0=1.000x(42616) V4=1.000x(14626) V5=1.000x( 8457) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=108103648) | V0=0.765x(85404) V4=0.769x(29458) V5=0.750x(16609) [V4/V0=1.005] | 4w: EX=0.74x DP=0.62x DE=0.82x DPE=0.80x [DPE/EX=1.09]
+  [SPATIAL LADDER WITHIN-SECTION PERMUTATION NULLS (60x): CURRIER_B_IT]
+    S2_SAME_FOL_DIFF_PARA (para-shuf) | V0: 1.594x vs 1.020x (z=+18.4, p= 0/60) | V4: 1.404x vs 0.997x (z=+10.6, p= 0/60) | V5: 1.462x vs 0.997x (z= +9.4, p= 0/60)
+    S3_SAME_LEAF_RV       (fol-shuf)  | V0: 1.273x vs 1.032x (z= +4.5, p= 0/60) | V4: 1.223x vs 0.987x (z= +3.4, p= 0/60) | V5: 1.301x vs 1.004x (z= +3.3, p= 0/60)
+    S4_SAME_BIF_DIFF_LEAF (fol-shuf)  | V0: 1.152x vs 1.016x (z= +4.2, p= 0/60) | V4: 1.263x vs 0.991x (z= +6.3, p= 0/60) | V5: 1.247x vs 1.001x (z= +3.8, p= 0/60)
+
+  [SPATIAL SCALE LADDER: CURRIER_B_IT BALNEO ONLY (single-hand)] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  191263) | V0=1.627x(  362) V4=1.369x(   92) V5=1.656x(   59) [V4/V0=0.841] | 4w: EX=1.22x DP=1.56x DE=1.46x DPE=1.35x [DPE/EX=1.11]
+    S2_SAME_FOL_DIFF_PARA     (N=  606068) | V0=1.516x( 1069) V4=1.333x(  284) V5=1.373x(  155) [V4/V0=0.879] | 4w: EX=1.98x DP=1.48x DE=0.96x DPE=0.90x [DPE/EX=0.45]
+    S3_SAME_LEAF_RV           (N=  879105) | V0=1.166x( 1192) V4=1.136x(  351) V5=1.197x(  196) [V4/V0=0.975] | 4w: EX=1.22x DP=1.14x DE=1.11x DPE=1.05x [DPE/EX=0.86]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 1726415) | V0=1.074x( 2157) V4=1.192x(  723) V5=1.228x(  395) [V4/V0=1.109] | 4w: EX=1.20x DP=1.04x DE=1.31x DPE=1.08x [DPE/EX=0.90]
+    S5_DIFF_BIF_SAME_SEC      (N=13804474) | V0=1.000x(16057) V4=1.000x( 4851) V5=1.000x( 2572) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+
+  [SPATIAL SCALE LADDER: CURRIER_B_IT STARS ONLY (single-hand)] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  122540) | V0=1.728x(  196) V4=3.220x(  135) V5=1.957x(   49) [V4/V0=1.864] | 4w: EX=3.17x DP=2.36x DE=2.98x DPE=3.96x [DPE/EX=1.25]
+    S2_SAME_FOL_DIFF_PARA     (N= 1088164) | V0=1.686x( 1699) V4=1.558x(  580) V5=1.619x(  360) [V4/V0=0.924] | 4w: EX=1.66x DP=1.51x DE=1.57x DPE=1.51x [DPE/EX=0.91]
+    S3_SAME_LEAF_RV           (N= 1214183) | V0=1.274x( 1432) V4=1.447x(  601) V5=1.487x(  369) [V4/V0=1.136] | 4w: EX=1.47x DP=1.54x DE=1.49x DPE=1.33x [DPE/EX=0.91]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 2488298) | V0=1.250x( 2879) V4=1.339x( 1140) V5=1.245x(  633) [V4/V0=1.071] | 4w: EX=1.53x DP=1.37x DE=1.23x DPE=1.33x [DPE/EX=0.87]
+    S5_DIFF_BIF_SAME_SEC      (N=24051536) | V0=1.000x(22267) V4=1.000x( 8229) V5=1.000x( 4914) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+
+====================================================================================================
+=== PART 2: 4 REVERSIBLE (200/200 RT) 15th-c LATIN PER-PARA & PER-FOLIO RE-KEYED WHEELS ===
+
+=== PART 2.1: ROUND-TRIP VERIFICATION (200 AUTHENTIC 15th-c LATIN MESSAGES EACH) ===
+  PARA_REKEY_CORE_SEAM    : 200/200 EXACT RT | sample=['ofchl', 'korlekor', 'choefeedy', 'qokorletedy', 'qokorlechaiin']
+  PARA_REKEY_CYCLE_PE     : 200/200 EXACT RT | sample=['ochkl', 'korlechor', 'kocheedy', 'qokorleshedy', 'qokorlefaiin']
+  PARA_REKEY_SUBWORD_PME  : 200/200 EXACT RT | sample=['okecham', 'koachy', 'teodchedy', 'toedchar', 'chpody']
+  FOLIO_REKEY_CORE_SEAM   : 200/200 EXACT RT (multi-para folios) | sample=['otchy', 'qokorlechor', 'teolteedy', 'qokorleshedy', 'qokorlefaiin']
+
+=== PART 2.2: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 RE-KEYED LATIN MODELS) ===
+  REAL_CURRIER_B_ZL        | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3371 | R3=+6.62pp | XFol= +3.3 | PB_ex=1.14x( +5.1) PB_bd=1.18x( +8.1) | IB=1.10x( +2.7) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT        | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3381 | R3=+6.61pp | XFol= +1.9 | PB_ex=1.15x( +5.2) PB_bd=1.20x( +7.5) | IB=1.06x( +2.5) | EP= 234/ 16(14.5x)
+  PARA_REKEY_CORE_SEAM     | h2=2.24b | TTR=0.886 Hap=75.4% H=13.31 inMI=3340 | R3=+2.33pp | XFol= +4.7 | PB_ex=2.99x(+60.0) PB_bd=3.01x(+58.9) | IB=1.05x( +1.7) | EP= 606/  6(102.6x)
+    -> PARA_REKEY_CORE_SEAM: Latin-words / Voynich-tokens = 1.245x
+  PARA_REKEY_CYCLE_PE      | h2=2.34b | TTR=0.945 Hap=79.1% H=13.55 inMI=3635 | R3=+0.87pp | XFol= +6.3 | PB_ex=0.06x(-11.4) PB_bd=0.52x( -6.9) | IB=2.03x(+65.7) | EP= 483/  5(94.9x)
+    -> PARA_REKEY_CYCLE_PE: Latin-words / Voynich-tokens = 1.245x
+  FOLIO_REKEY_CORE_SEAM    | h2=2.23b | TTR=0.831 Hap=75.0% H=13.21 inMI=3307 | R3=+4.51pp | XFol= +2.8 | PB_ex=1.61x(+22.3) PB_bd=1.65x(+28.7) | IB=1.41x(+12.3) | EP= 609/  6(95.2x)
+    -> FOLIO_REKEY_CORE_SEAM: Latin-words / Voynich-tokens = 1.267x
+  PARA_REKEY_SUBWORD_PME   | h2=2.06b | TTR=0.763 Hap=54.6% H=11.99 inMI=2854 | R3=+7.07pp | XFol= -0.3 | PB_ex=2.80x(+54.9) PB_bd=2.58x(+48.6) | IB=1.08x( +3.4) | EP= 501/  5(99.0x)
+    -> PARA_REKEY_SUBWORD_PME: Latin-words / Voynich-tokens = 0.516x
+
+=== PART 2.3: BODY_ONLY LAG>=3 V0/V4/V5 & 4-WAY PROFILE OF RE-KEYED LATIN MODELS ===
+
+  [BODY_ONLY LAG PROFILE: PARA_REKEY_CORE_SEAM] (types: V0=3507, V4=2384, V5=2370)
+    ALL     | V0=2.688x(1233/458.6) | V4=1.936x(1958/1011.6,d=-0.753x,p=30/30) | V5=2.002x(1816/907.0) | 4w: EX=2.51 DP=2.57 DE=1.13 DPE=1.36
+    LAG1    | V0=4.311x( 368/ 85.4) | V4=2.737x( 553/202.0,d=-1.574x,p=30/30) | V5=2.854x( 521/182.6) | 4w: EX=3.76 DP=3.60 DE=1.22 DPE=2.03
+    LAG>=2  | V0=1.992x( 646/324.2) | V4=1.476x(1017/688.9,d=-0.516x,p=30/30) | V5=1.507x( 927/615.3) | 4w: EX=2.04 DP=1.80 DE=1.05 DPE=0.95
+    LAG>=3  | V0=1.525x( 395/259.1) | V4=1.169x( 635/543.3,d=-0.356x,p=30/30) | V5=1.218x( 589/483.8) | 4w: EX=1.59 DP=1.37 DE=0.89 DPE=0.78
+
+  [BODY_ONLY LAG PROFILE: PARA_REKEY_CYCLE_PE] (types: V0=3290, V4=2384, V5=2370)
+    ALL     | V0=0.080x(   3/ 37.6) | V4=1.936x(1958/1011.6,d=+1.856x,p= 0/30) | V5=2.002x(1816/907.0) | 4w: EX=0.32 DP=0.90 DE=0.75 DPE=2.20
+    LAG1    | V0=0.113x(   1/  8.8) | V4=2.737x( 553/202.0,d=+2.624x,p= 0/30) | V5=2.854x( 521/182.6) | 4w: EX=0.50 DP=1.08 DE=0.91 DPE=3.20
+    LAG>=2  | V0=0.083x(   2/ 24.1) | V4=1.476x(1017/688.9,d=+1.393x,p= 0/30) | V5=1.507x( 927/615.3) | 4w: EX=0.23 DP=0.91 DE=0.60 DPE=1.65
+    LAG>=3  | V0=0.109x(   2/ 18.4) | V4=1.169x( 635/543.3,d=+1.060x,p= 0/30) | V5=1.218x( 589/483.8) | 4w: EX=0.18 DP=0.83 DE=0.54 DPE=1.29
+
+  [BODY_ONLY LAG PROFILE: FOLIO_REKEY_CORE_SEAM] (types: V0=3436, V4=2214, V5=2200)
+    ALL     | V0=1.586x(1131/713.0) | V4=1.590x(2146/1350.1,d=+0.003x,p=15/30) | V5=1.642x(1957/1191.5) | 4w: EX=1.59 DP=1.63 DE=1.51 DPE=1.56
+    LAG1    | V0=2.393x( 348/145.4) | V4=2.250x( 630/280.0,d=-0.143x,p=30/30) | V5=2.331x( 585/250.9) | 4w: EX=2.37 DP=2.26 DE=2.07 DPE=2.14
+    LAG>=2  | V0=1.261x( 599/475.0) | V4=1.240x(1110/894.9,d=-0.021x,p=23/30) | V5=1.266x( 992/783.9) | 4w: EX=1.33 DP=1.16 DE=1.24 DPE=1.22
+    LAG>=3  | V0=1.075x( 398/370.2) | V4=1.119x( 784/700.5,d=+0.044x,p= 5/30) | V5=1.137x( 693/609.5) | 4w: EX=1.16 DP=1.04 DE=1.09 DPE=1.18
+
+  [BODY_ONLY LAG PROFILE: PARA_REKEY_SUBWORD_PME] (types: V0=3676, V4=497, V5=455)
+    ALL     | V0=2.499x(2168/867.6) | V4=1.769x(3689/2085.0,d=-0.730x,p=30/30) | V5=1.800x(2589/1438.0) | 4w: EX=2.53 DP=2.01 DE=1.25 DPE=0.98
+    LAG1    | V0=3.749x( 610/162.7) | V4=2.370x( 933/393.6,d=-1.379x,p=30/30) | V5=2.450x( 661/269.8) | 4w: EX=3.97 DP=2.51 DE=1.52 DPE=1.04
+    LAG>=2  | V0=2.148x(1314/611.6) | V4=1.575x(2302/1462.0,d=-0.574x,p=30/30) | V5=1.594x(1614/1012.4) | 4w: EX=2.14 DP=1.79 DE=1.20 DPE=0.92
+    LAG>=3  | V0=1.949x( 963/494.0) | V4=1.442x(1707/1183.8,d=-0.507x,p=30/30) | V5=1.451x(1193/822.3) | 4w: EX=1.92 DP=1.60 DE=1.14 DPE=0.89
+
+=== PART 2.4: SPATIAL SCALE LADDER COMPARISON (4 RE-KEYED LATIN MODELS, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: PARA_REKEY_CORE_SEAM ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  384548) | V0=13.835x(  416) V4=2.705x(  668) V5=2.937x(  620) [V4/V0=0.196] | 4w: EX=13.22x DP=6.86x DE=1.20x DPE=1.03x [DPE/EX=0.08]
+    S2_SAME_FOL_DIFF_PARA     (N= 1986265) | V0=1.507x(  234) V4=1.418x( 1808) V5=1.450x( 1581) [V4/V0=0.941] | 4w: EX=1.80x DP=1.62x DE=1.42x DPE=1.32x [DPE/EX=0.73]
+    S3_SAME_LEAF_RV           (N= 2712385) | V0=1.169x(  248) V4=1.147x( 1997) V5=1.173x( 1746) [V4/V0=0.981] | 4w: EX=1.14x DP=1.26x DE=1.15x DPE=1.12x [DPE/EX=0.99]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 5012349) | V0=0.982x(  385) V4=1.021x( 3287) V5=1.030x( 2835) [V4/V0=1.040] | 4w: EX=0.99x DP=1.04x DE=1.07x DPE=1.00x [DPE/EX=1.00]
+    S5_DIFF_BIF_SAME_SEC      (N=42663466) | V0=1.000x( 3336) V4=1.000x(27394) V5=1.000x(23418) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=112498122) | V0=0.933x( 8204) V4=0.980x(70760) V5=0.973x(60088) [V4/V0=1.050] | 4w: EX=0.92x DP=0.96x DE=1.00x DPE=0.98x [DPE/EX=1.07]
+
+  [SPATIAL SCALE LADDER: PARA_REKEY_CYCLE_PE ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  384548) | V0=0.096x(    2) V4=2.705x(  668) V5=2.937x(  620) [V4/V0=28.213] | 4w: EX=0.20x DP=0.89x DE=0.59x DPE=3.78x [DPE/EX=19.03]
+    S2_SAME_FOL_DIFF_PARA     (N= 1986265) | V0=1.559x(  168) V4=1.418x( 1808) V5=1.450x( 1581) [V4/V0=0.909] | 4w: EX=1.89x DP=1.56x DE=1.45x DPE=1.35x [DPE/EX=0.71]
+    S3_SAME_LEAF_RV           (N= 2712385) | V0=1.176x(  173) V4=1.147x( 1997) V5=1.173x( 1746) [V4/V0=0.975] | 4w: EX=1.20x DP=1.27x DE=1.16x DPE=1.12x [DPE/EX=0.93]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 5012349) | V0=1.026x(  279) V4=1.021x( 3287) V5=1.030x( 2835) [V4/V0=0.995] | 4w: EX=1.04x DP=1.01x DE=1.07x DPE=1.01x [DPE/EX=0.96]
+    S5_DIFF_BIF_SAME_SEC      (N=42663466) | V0=1.000x( 2314) V4=1.000x(27394) V5=1.000x(23418) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=112498122) | V0=0.910x( 5554) V4=0.980x(70760) V5=0.973x(60088) [V4/V0=1.076] | 4w: EX=0.93x DP=0.95x DE=1.01x DPE=0.98x [DPE/EX=1.06]
+
+  [SPATIAL SCALE LADDER: FOLIO_REKEY_CORE_SEAM ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  384548) | V0=14.143x(  412) V4=3.215x(  812) V5=3.489x(  720) [V4/V0=0.227] | 4w: EX=14.48x DP=8.37x DE=1.15x DPE=1.51x [DPE/EX=0.10]
+    S2_SAME_FOL_DIFF_PARA     (N= 1986265) | V0=11.005x( 1656) V4=2.453x( 3200) V5=2.647x( 2821) [V4/V0=0.223] | 4w: EX=10.78x DP=6.54x DE=1.00x DPE=1.11x [DPE/EX=0.10]
+    S3_SAME_LEAF_RV           (N= 2712385) | V0=1.236x(  254) V4=1.122x( 1999) V5=1.115x( 1623) [V4/V0=0.908] | 4w: EX=1.47x DP=1.24x DE=1.02x DPE=1.09x [DPE/EX=0.74]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 5012349) | V0=0.774x(  294) V4=1.046x( 3444) V5=1.013x( 2724) [V4/V0=1.351] | 4w: EX=1.02x DP=1.08x DE=1.07x DPE=1.03x [DPE/EX=1.01]
+    S5_DIFF_BIF_SAME_SEC      (N=42663466) | V0=1.000x( 3232) V4=1.000x(28019) V5=1.000x(22892) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=112498122) | V0=0.965x( 8224) V4=0.985x(72797) V5=0.978x(59040) [V4/V0=1.021] | 4w: EX=0.99x DP=0.95x DE=1.00x DPE=0.98x [DPE/EX=1.00]
+
+  [SPATIAL SCALE LADDER: PARA_REKEY_SUBWORD_PME ALL_B BODY_ONLY] (rates x1e4; ratios normalized to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         (N=  384548) | V0=7.197x( 1002) V4=2.497x( 1774) V5=2.760x( 1239) [V4/V0=0.347] | 4w: EX=8.19x DP=3.30x DE=1.49x DPE=0.92x [DPE/EX=0.11]
+    S2_SAME_FOL_DIFF_PARA     (N= 1986265) | V0=1.062x(  764) V4=1.032x( 3788) V5=1.055x( 2447) [V4/V0=0.972] | 4w: EX=1.05x DP=1.04x DE=1.07x DPE=1.00x [DPE/EX=0.96]
+    S3_SAME_LEAF_RV           (N= 2712385) | V0=1.064x( 1045) V4=1.036x( 5194) V5=1.040x( 3293) [V4/V0=0.974] | 4w: EX=1.02x DP=1.06x DE=1.10x DPE=1.00x [DPE/EX=0.98]
+    S4_SAME_BIFOLIO_DIFF_LEAF (N= 5012349) | V0=1.051x( 1907) V4=0.983x( 9101) V5=0.990x( 5791) [V4/V0=0.935] | 4w: EX=0.97x DP=1.00x DE=1.00x DPE=0.97x [DPE/EX=0.99]
+    S5_DIFF_BIF_SAME_SEC      (N=42663466) | V0=1.000x(15447) V4=1.000x(78828) V5=1.000x(49813) [V4/V0=1.000] | 4w: EX=1.00x DP=1.00x DE=1.00x DPE=1.00x [DPE/EX=1.00]
+    S6_DIFF_SECTION           (N=112498122) | V0=0.993x(40442) V4=0.982x(204056) V5=0.998x(131140) [V4/V0=0.989] | 4w: EX=0.96x DP=0.99x DE=1.00x DPE=0.97x [DPE/EX=1.01]
+
+Done in 59.9s.

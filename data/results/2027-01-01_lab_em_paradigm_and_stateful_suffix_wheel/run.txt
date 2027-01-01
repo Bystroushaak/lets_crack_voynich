@@ -1,0 +1,547 @@
+=== ASTROLAB LAB W18: E|M PARADIGM ANATOMY, S1..S6 P(E=E|M), f57v SECTORS & STATEFUL SUFFIX WHEELS ===
+  [UNIT TESTS PASSED] 11/11 CANON_A sh-intact assertions green.
+
+=== PART 1.1: HIERARCHICAL I(M;E) DECOMPOSITION & PER-STEM E|M ANATOMY (ZL & IT) ===
+  CURRIER_B_ZL       | N=23041 H(E)=4.039b H(E|M)=2.542b I(M;E)=1497.1mb (Mc:1469.2mb)
+    -> BGO cls  : I(cls;E)=299.0mb (20.0%) + I(M;E|cls)=1198.1mb
+    -> head(M)  : I(hd;E) =488.4mb (32.6%) + I(M;E|hd) =1008.6mb
+    -> tail(M)  : I(tl;E) =1011.3mb (67.6%) + I(M;E|tl) = 485.8mb
+    -> (hd,tl)  : I(ht;E) =1260.0mb (84.2%) + I(M;E|ht) = 237.0mb
+  CURRIER_B_IT       | N=22755 H(E)=4.069b H(E|M)=2.569b I(M;E)=1500.0mb (Mc:1470.0mb)
+    -> BGO cls  : I(cls;E)=274.1mb (18.3%) + I(M;E|cls)=1225.9mb
+    -> head(M)  : I(hd;E) =478.5mb (31.9%) + I(M;E|hd) =1021.5mb
+    -> tail(M)  : I(tl;E) =999.8mb (66.7%) + I(M;E|tl) = 500.2mb
+    -> (hd,tl)  : I(ht;E) =1255.4mb (83.7%) + I(M;E|ht) = 244.6mb
+  REGLUE_LRS_ZL      | N=20898 H(E)=3.996b H(E|M)=2.545b I(M;E)=1451.3mb (Mc:1419.9mb)
+    -> BGO cls  : I(cls;E)=186.8mb (12.9%) + I(M;E|cls)=1264.4mb
+    -> head(M)  : I(hd;E) =264.3mb (18.2%) + I(M;E|hd) =1187.0mb
+    -> tail(M)  : I(tl;E) =897.7mb (61.9%) + I(M;E|tl) = 553.6mb
+    -> (hd,tl)  : I(ht;E) =1127.0mb (77.7%) + I(M;E|ht) = 324.3mb
+  REGLUE_LRS_IT      | N=20884 H(E)=4.006b H(E|M)=2.566b I(M;E)=1439.4mb (Mc:1406.9mb)
+    -> BGO cls  : I(cls;E)=183.2mb (12.7%) + I(M;E|cls)=1256.2mb
+    -> head(M)  : I(hd;E) =249.9mb (17.4%) + I(M;E|hd) =1189.4mb
+    -> tail(M)  : I(tl;E) =881.7mb (61.3%) + I(M;E|tl) = 557.7mb
+    -> (hd,tl)  : I(ht;E) =1111.0mb (77.2%) + I(M;E|ht) = 328.4mb
+
+  --- Per-stem E|M distributions (freq >= 10 / 20 / 50): Currier B vs 15th-c Latin & HUNG_JOKAI ---
+  CURRIER_B_ZL     freq>=10 | stems=160 (88.8% tok) | N_eff=3.87 [2.42..5.17] | supp= 7.0 [5.0..11.0] | H=2.29b [1.77..2.75] | top1=41.2% top2=63.3% [51..78] top3=77.1%
+  CURRIER_B_ZL     freq>=20 | stems= 97 (85.0% tok) | N_eff=4.28 [2.62..5.76] | supp=10.0 [7.0..12.0] | H=2.55b [1.96..2.88] | top1=38.4% top2=59.4% [48..74] top3=71.9%
+  CURRIER_B_ZL     freq>=50 | stems= 54 (79.4% tok) | N_eff=4.19 [2.62..5.80] | supp=12.0 [9.2..14.0] | H=2.60b [2.00..2.93] | top1=40.1% top2=60.5% [48..75] top3=71.7%
+  CURRIER_B_IT     freq>=10 | stems=161 (88.7% tok) | N_eff=4.17 [2.66..5.26] | supp= 7.0 [5.0..11.0] | H=2.34b [1.87..2.77] | top1=38.1% top2=60.0% [50..74] top3=75.0%
+  CURRIER_B_IT     freq>=20 | stems=100 (85.0% tok) | N_eff=4.34 [2.68..5.96] | supp=10.0 [7.0..13.0] | H=2.58b [2.11..2.89] | top1=37.6% top2=58.1% [47..73] top3=71.2%
+  CURRIER_B_IT     freq>=50 | stems= 53 (78.9% tok) | N_eff=4.30 [2.59..5.92] | supp=12.0 [10.0..14.0] | H=2.64b [2.12..2.94] | top1=37.7% top2=58.7% [47..74] top3=71.0%
+  REGLUE_LRS_ZL    freq>=10 | stems=166 (84.6% tok) | N_eff=3.94 [2.67..5.35] | supp= 7.0 [5.0..10.0] | H=2.32b [1.79..2.77] | top1=40.0% top2=63.6% [50..75] top3=76.7%
+  REGLUE_LRS_ZL    freq>=20 | stems= 96 (80.1% tok) | N_eff=4.51 [3.46..6.04] | supp=10.0 [8.0..12.0] | H=2.62b [2.22..2.92] | top1=36.5% top2=57.3% [46..66] top3=70.5%
+  REGLUE_LRS_ZL    freq>=50 | stems= 48 (73.3% tok) | N_eff=4.78 [4.04..6.27] | supp=12.0 [10.0..14.2] | H=2.77b [2.46..2.97] | top1=36.1% top2=55.5% [45..64] top3=66.8%
+  REGLUE_LRS_IT    freq>=10 | stems=164 (84.5% tok) | N_eff=4.15 [2.91..5.43] | supp= 7.0 [5.0..11.0] | H=2.38b [1.83..2.82] | top1=37.5% top2=60.3% [50..73] top3=74.7%
+  REGLUE_LRS_IT    freq>=20 | stems= 95 (80.0% tok) | N_eff=4.78 [3.49..6.23] | supp=10.0 [8.0..13.0] | H=2.70b [2.22..2.92] | top1=35.7% top2=55.6% [46..66] top3=69.6%
+  REGLUE_LRS_IT    freq>=50 | stems= 48 (73.2% tok) | N_eff=4.98 [3.98..6.29] | supp=12.0 [10.8..14.0] | H=2.78b [2.47..2.97] | top1=33.7% top2=55.8% [46..64] top3=67.8%
+  LAT_3TR_COMB       | N=23041 H(E)=4.022b H(E|M)=0.629b I(M;E)=3392.6mb
+  LAT_3TR_COMB     freq>=10 | stems=401 (68.2% tok) | N_eff=1.66 [1.00..2.64] | supp= 3.0 [1.0..4.0] | H=0.92b [0.00..1.62] | top1=75.0% top2=95.7% [80..100] top3=100.0%
+  LAT_3TR_COMB     freq>=20 | stems=180 (55.0% tok) | N_eff=1.48 [1.00..2.64] | supp= 3.0 [1.0..5.0] | H=0.79b [-0.00..1.65] | top1=79.9% top2=97.1% [80..100] top3=100.0%
+  LAT_3TR_COMB     freq>=50 | stems= 58 (39.6% tok) | N_eff=1.33 [1.00..2.40] | supp= 2.5 [1.2..6.0] | H=0.68b [0.00..1.54] | top1=86.3% top2=99.6% [84..100] top3=100.0%
+  HUNG_JOKAI         | N=23041 H(E)=3.457b H(E|M)=0.427b I(M;E)=3029.9mb
+  HUNG_JOKAI       freq>=10 | stems=303 (60.8% tok) | N_eff=1.46 [1.00..2.28] | supp= 2.0 [1.0..4.0] | H=0.78b [-0.00..1.40] | top1=81.8% top2=100.0% [84..100] top3=100.0%
+  HUNG_JOKAI       freq>=20 | stems=134 (51.1% tok) | N_eff=1.18 [1.00..1.94] | supp= 2.0 [1.0..4.8] | H=0.45b [0.00..1.26] | top1=91.8% top2=100.0% [88..100] top3=100.0%
+  HUNG_JOKAI       freq>=50 | stems= 49 (40.1% tok) | N_eff=1.03 [1.00..1.53] | supp= 2.0 [1.0..4.0] | H=0.12b [0.00..0.86] | top1=98.4% top2=100.0% [96..100] top3=100.0%
+
+  --- Paradigm sharing (CURRIER_B_ZL, freq>=20, n_stems=97) ---
+    Pairwise cos(p(E|M1), p(E|M2)): ALL med=0.237 mean=0.323 | SAME_BGO mean=0.396 vs DIFF_BGO mean=0.265
+    By BGO pair: B-B:0.309(n=190), B-G:0.265(n=1180), B-O:0.219(n=360), G-G:0.418(n=1711), G-O:0.281(n=1062), O-O:0.251(n=153)
+    SVD P(E|M) energy cumsum (top 1..5): r1=43.3%, r2=58.7%, r3=71.6%, r4=78.5%, r5=83.5%
+    K=2 spherical k-means: intra_cos=0.449 vs inter_cos=0.198 (gap=+0.251)
+    K=3 spherical k-means: intra_cos=0.548 vs inter_cos=0.201 (gap=+0.348)
+      C0 (stems=38, tok=11533, BGO={'G': 21, 'O': 11, 'B': 6}): [aiin:16% ar:11% ain:10% al:8%] | ex M=['k', 't', 'd', 'o', 'l', 's']
+      C1 (stems=39, tok= 6323, BGO={'B': 5, 'O': 3, 'G': 31}): [edy:32% ey:16% y:16% dy:10%] | ex M=['ch', 'sh', 'aiin', 'kch', 'al', 'pch']
+      C2 (stems=20, tok= 1721, BGO={'B': 9, 'G': 7, 'O': 4}): [ol:26% ody:19% s:14% or:9%] | ex M=['che', 'ke', 'she', 'te', 'kee', 'ain']
+    K=4 spherical k-means: intra_cos=0.633 vs inter_cos=0.218 (gap=+0.415)
+      C0 (stems=32, tok=10533, BGO={'G': 18, 'O': 8, 'B': 6}): [aiin:16% ar:11% ain:11% eedy:9%] | ex M=['k', 't', 'd', 'o', 's', 'r']
+      C1 (stems=21, tok= 4697, BGO={'B': 5, 'G': 15, 'O': 1}): [edy:38% ey:18% dy:11% eey:8%] | ex M=['ch', 'sh', 'kch', 'pch', 'tch', 'lch']
+      C2 (stems=25, tok= 2706, BGO={'O': 6, 'G': 19}): [y:45% dy:7% aiin:6% or:6%] | ex M=['l', 'ar', 'aiin', 'al', 'chkch', 'chek']
+      C3 (stems=19, tok= 1641, BGO={'B': 9, 'G': 7, 'O': 3}): [ol:26% ody:19% s:14% or:9%] | ex M=['che', 'ke', 'she', 'te', 'kee', 'ain']
+
+  --- Paradigm sharing (CURRIER_B_IT, freq>=20, n_stems=100) ---
+    Pairwise cos(p(E|M1), p(E|M2)): ALL med=0.213 mean=0.308 | SAME_BGO mean=0.370 vs DIFF_BGO mean=0.258
+    By BGO pair: B-B:0.310(n=190), B-G:0.261(n=1220), B-O:0.214(n=380), G-G:0.388(n=1830), G-O:0.270(n=1159), O-O:0.242(n=171)
+    SVD P(E|M) energy cumsum (top 1..5): r1=43.5%, r2=58.6%, r3=70.8%, r4=77.9%, r5=82.8%
+    K=2 spherical k-means: intra_cos=0.422 vs inter_cos=0.188 (gap=+0.235)
+    K=3 spherical k-means: intra_cos=0.555 vs inter_cos=0.181 (gap=+0.374)
+      C0 (stems=38, tok=10271, BGO={'G': 22, 'O': 10, 'B': 6}): [aiin:17% ain:12% ar:12% al:9%] | ex M=['k', 't', 'd', 'l', 's', 'ar']
+      C1 (stems=38, tok= 6310, BGO={'B': 5, 'O': 3, 'G': 30}): [edy:31% ey:16% y:16% dy:10%] | ex M=['ch', 'sh', 'aiin', 'kch', 'al', 'pch']
+      C2 (stems=24, tok= 2759, BGO={'O': 6, 'B': 9, 'G': 9}): [l:24% ol:15% r:12% ody:10%] | ex M=['o', 'che', 'qo', 'ke', 'she', 'te']
+    K=4 spherical k-means: intra_cos=0.622 vs inter_cos=0.202 (gap=+0.420)
+      C0 (stems=32, tok= 9321, BGO={'G': 20, 'O': 6, 'B': 6}): [aiin:18% ain:12% ar:12% al:9%] | ex M=['k', 't', 'd', 's', 'r', 'lk']
+      C1 (stems=18, tok= 4672, BGO={'B': 5, 'G': 12, 'O': 1}): [edy:38% ey:19% dy:11% eey:8%] | ex M=['ch', 'sh', 'kch', 'pch', 'tch', 'lch']
+      C2 (stems=24, tok= 2759, BGO={'O': 6, 'B': 9, 'G': 9}): [l:24% ol:15% r:12% ody:10%] | ex M=['o', 'che', 'qo', 'ke', 'she', 'te']
+      C3 (stems=26, tok= 2588, BGO={'O': 6, 'G': 20}): [y:44% dy:7% aiin:6% or:6%] | ex M=['l', 'ar', 'aiin', 'al', 'chkch', 'chek']
+
+  --- Paradigm sharing (REGLUE_LRS_ZL, freq>=20, n_stems=96) ---
+    Pairwise cos(p(E|M1), p(E|M2)): ALL med=0.275 mean=0.348 | SAME_BGO mean=0.403 vs DIFF_BGO mean=0.304
+    By BGO pair: B-B:0.316(n=231), B-G:0.286(n=1298), B-O:0.304(n=330), G-G:0.412(n=1711), G-O:0.330(n=885), O-O:0.453(n=105)
+    SVD P(E|M) energy cumsum (top 1..5): r1=44.1%, r2=61.8%, r3=77.2%, r4=84.7%, r5=87.8%
+    K=2 spherical k-means: intra_cos=0.492 vs inter_cos=0.204 (gap=+0.288)
+    K=3 spherical k-means: intra_cos=0.562 vs inter_cos=0.229 (gap=+0.333)
+      C0 (stems=27, tok=10698, BGO={'G': 19, 'B': 6, 'O': 2}): [edy:24% ey:10% eey:10% eedy:10%] | ex M=['k', 't', 'ch', 'sh', 'kch', 'lk']
+      C1 (stems=46, tok= 4906, BGO={'O': 11, 'B': 15, 'G': 20}): [aiin:21% ar:12% ol:12% al:11%] | ex M=['d', 'l', 'r', 's', 'che', 'ke']
+      C2 (stems=23, tok= 1134, BGO={'G': 20, 'O': 2, 'B': 1}): [y:57% ey:8% dy:6% edy:5%] | ex M=['chkch', 'chek', 'chtch', 'shkch', 'checkh', 'al']
+    K=4 spherical k-means: intra_cos=0.659 vs inter_cos=0.229 (gap=+0.430)
+      C0 (stems=39, tok= 9845, BGO={'G': 19, 'O': 13, 'B': 7}): [aiin:18% ain:11% ar:10% al:10%] | ex M=['k', 't', 'd', 'l', 'r', 's']
+      C1 (stems=20, tok= 4519, BGO={'B': 6, 'G': 14}): [edy:38% ey:19% dy:11% eey:8%] | ex M=['ch', 'sh', 'kch', 'pch', 'tch', 'lch']
+      C2 (stems=15, tok= 1278, BGO={'B': 9, 'G': 6}): [ol:30% ody:22% s:11% or:9%] | ex M=['che', 'ke', 'she', 'te', 'kee', 'cheo']
+      C3 (stems=22, tok= 1096, BGO={'G': 20, 'O': 2}): [y:58% ey:8% dy:6% edy:5%] | ex M=['chkch', 'chek', 'chtch', 'shkch', 'checkh', 'al']
+
+  --- Clean Anchors Paradigm Audit (f66r & f85r1) ---
+    f66r (n=294, K3_mix={-1: 30, 0: 75, 1: 114, 2: 75}):
+      M='k'(28x, 11E, C1:13/28): -edy:6/-y:6/-al:4/-ar:3 [f66r.51,f66r.54,f66r.55]
+      M='d'(23x, 7E, C0:18/23): -aiin:10/-ar:3/-al:3/-ol:2 [f66r.53,f66r.57,f66r.58]
+      M='sh'(21x, 8E, C1:15/21): -edy:10/-dy:2/-or:2/-ol:2 [f66r.53,f66r.58,f66r.59]
+      M='ch'(14x, 5E, C1:11/14): -edy:5/-dy:3/-ey:3/-ody:2 [f66r.52,f66r.53,f66r.61]
+      M='t'(11x, 9E, C0:6/11): -eedy:2/-ey:2/-edy:1/-y:1 [f66r.50,f66r.53,f66r.60]
+      M='she'(11x, 4E, C2:11/11): -ol:5/-ody:3/-or:2/-s:1 [f66r.56,f66r.64,f66r.66]
+    f85r1 (n=343, K3_mix={-1: 39, 0: 150, 1: 111, 2: 43}):
+      M='d'(27x, 9E, C0:24/27): -aiin:8/-al:5/-ar:5/-air:2 [f85r1.10,f85r1.11,f85r1.12]
+      M='k'(26x, 8E, C0:17/26): -edy:7/-ar:7/-aiin:4/-eedy:2 [f85r1.12,f85r1.13,f85r1.15]
+      M='ch'(23x, 8E, C1:13/23): -edy:6/-dy:4/-eey:3/-or:3 [f85r1.11,f85r1.12,f85r1.14]
+      M='t'(23x, 7E, C0:12/23): -edy:8/-ar:7/-al:2/-aiin:2 [f85r1.13,f85r1.14,f85r1.2]
+      M='o'(15x, 2E, C0:15/15): -l:8/-r:7 [f85r1.11,f85r1.13,f85r1.15]
+      M='tch'(14x, 5E, C1:13/14): -dy:5/-edy:5/-y:2/-ey:1 [f85r1.1,f85r1.18,f85r1.19]
+  [Part 1.1 finished at 3.7s]
+
+=== PART 1.2: SPATIAL SCALE LADDER S1..S6 FOR P(E1==E2 | SAME M) (ZL & IT, 100x PAIRED NULLS) ===
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL ALL_M, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    48712 | 22.52% | 15.26% (z=+34.6,p=  0) | 17.64% (z=+18.3,p=  0) | 21.62% (z= +4.2,p=  0)
+    S2_SameFol_DiffPara  |   129545 | 20.24% | 15.19% (z=+37.6,p=  0) | 17.11% (z=+24.2,p=  0) | 20.66% (z= -5.2,p=100)
+    S3_SameLeaf_rv       |   174363 | 18.96% | 15.27% (z=+32.2,p=  0) | 17.32% (z=+12.4,p=  0) | 18.96% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   323910 | 17.98% | 15.13% (z=+30.3,p=  0) | 17.16% (z=+10.3,p=  0) | 17.98% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  2582474 | 16.44% | 15.00% (z=+25.9,p=  0) | 16.91% (z=-28.2,p=100) | 16.44% (z= +0.0,p=100)
+    S6_DiffSec           |  6460546 | 13.89% | 14.87% (z=-38.7,p=100) | 13.89% (z= +0.0,p=100) | 13.89% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT ALL_M, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    46779 | 22.67% | 15.26% (z=+28.5,p=  0) | 17.74% (z=+20.2,p=  0) | 21.71% (z= +4.3,p=  0)
+    S2_SameFol_DiffPara  |   128127 | 20.26% | 15.01% (z=+42.5,p=  0) | 16.96% (z=+27.6,p=  0) | 20.68% (z= -5.0,p=100)
+    S3_SameLeaf_rv       |   170538 | 18.75% | 15.13% (z=+29.4,p=  0) | 17.19% (z=+13.8,p=  0) | 18.75% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   316103 | 17.97% | 15.02% (z=+29.0,p=  0) | 17.15% (z= +8.7,p=  0) | 17.97% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  2538177 | 16.38% | 14.87% (z=+24.2,p=  0) | 16.85% (z=-27.5,p=100) | 16.38% (z= +0.0,p=100)
+    S6_DiffSec           |  6287188 | 13.69% | 14.72% (z=-35.0,p=100) | 13.69% (z= +0.0,p=100) | 13.69% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL V4_KEEP, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |      403 | 46.90% | 42.30% (z= +2.1,p=  3) | 43.06% (z= +2.0,p=  4) | 47.41% (z= -0.5,p= 76)
+    S2_SameFol_DiffPara  |      911 | 45.12% | 42.96% (z= +1.4,p=  7) | 43.74% (z= +0.9,p= 22) | 45.05% (z= +0.1,p= 52)
+    S3_SameLeaf_rv       |     1042 | 42.51% | 41.63% (z= +0.6,p= 29) | 42.73% (z= -0.2,p= 58) | 42.51% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |     1927 | 43.85% | 40.59% (z= +3.0,p=  0) | 42.21% (z= +1.5,p=  8) | 43.85% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |    13018 | 41.24% | 40.59% (z= +1.2,p= 13) | 41.70% (z= -2.1,p= 98) | 41.24% (z= +0.0,p=100)
+    S6_DiffSec           |    26425 | 38.01% | 38.76% (z= -2.5,p= 99) | 38.01% (z= +0.0,p=100) | 38.01% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT V4_KEEP, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |      354 | 45.20% | 42.53% (z= +1.2,p= 15) | 43.36% (z= +0.8,p= 21) | 46.12% (z= -0.9,p= 84)
+    S2_SameFol_DiffPara  |      886 | 43.91% | 41.80% (z= +1.4,p=  8) | 43.30% (z= +0.4,p= 33) | 43.63% (z= +0.6,p= 32)
+    S3_SameLeaf_rv       |     1041 | 41.40% | 39.28% (z= +1.4,p=  7) | 41.40% (z= +0.0,p= 49) | 41.40% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |     1821 | 43.77% | 39.89% (z= +3.2,p=  0) | 41.32% (z= +2.1,p=  2) | 43.77% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |    12911 | 40.23% | 39.46% (z= +1.4,p=  9) | 40.70% (z= -2.2,p= 96) | 40.23% (z= +0.0,p=100)
+    S6_DiffSec           |    26880 | 37.41% | 38.25% (z= -2.8,p=100) | 37.41% (z= +0.0,p=100) | 37.41% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL BALNEO, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    25028 | 22.83% | 19.11% (z= +9.8,p=  0) | 19.10% (z= +9.2,p=  0) | 21.87% (z= +3.7,p=  0)
+    S2_SameFol_DiffPara  |    48021 | 20.71% | 18.58% (z=+10.5,p=  0) | 18.60% (z=+10.3,p=  0) | 21.33% (z= -4.4,p=100)
+    S3_SameLeaf_rv       |    67848 | 19.96% | 18.83% (z= +6.2,p=  0) | 18.80% (z= +6.1,p=  0) | 19.96% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   136164 | 19.15% | 18.62% (z= +4.3,p=  0) | 18.62% (z= +3.9,p=  0) | 19.15% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1067122 | 17.99% | 18.32% (z=-13.1,p=100) | 18.32% (z=-13.1,p=100) | 17.99% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL STARS, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    16096 | 22.95% | 15.59% (z=+13.5,p=  0) | 15.52% (z=+15.2,p=  0) | 22.11% (z= +1.6,p=  6)
+    S2_SameFol_DiffPara  |    67543 | 20.10% | 16.03% (z=+22.9,p=  0) | 16.02% (z=+23.5,p=  0) | 20.35% (z= -2.0,p= 98)
+    S3_SameLeaf_rv       |    75067 | 18.18% | 15.90% (z=+13.0,p=  0) | 15.84% (z=+13.3,p=  0) | 18.18% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   155191 | 17.07% | 15.85% (z= +9.3,p=  0) | 15.82% (z= +9.2,p=  0) | 17.07% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1337387 | 15.27% | 15.84% (z=-22.3,p=100) | 15.85% (z=-20.9,p=100) | 15.27% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL HAND_H2, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    31318 | 22.50% | 16.72% (z=+19.9,p=  0) | 18.97% (z=+11.0,p=  0) | 21.54% (z= +4.2,p=  0)
+    S2_SameFol_DiffPara  |    60327 | 20.46% | 16.33% (z=+22.2,p=  0) | 18.51% (z=+10.1,p=  0) | 21.07% (z= -5.1,p=100)
+    S3_SameLeaf_rv       |    95786 | 19.71% | 16.68% (z=+19.9,p=  0) | 18.73% (z= +6.1,p=  0) | 19.71% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   163093 | 18.99% | 16.52% (z=+15.9,p=  0) | 18.62% (z= +2.8,p=  2) | 18.99% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1145502 | 17.91% | 16.05% (z=+13.3,p=  0) | 18.25% (z=-13.9,p=100) | 17.91% (z= +0.0,p=100)
+    S6_DiffSec           |  1301945 | 13.72% | 16.23% (z=-18.2,p=100) | 13.72% (z= +0.0,p=100) | 13.72% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_ZL HAND_H3, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    16373 | 22.77% | 15.19% (z=+17.9,p=  0) | 15.68% (z=+17.5,p=  0) | 21.94% (z= +1.4,p=  8)
+    S2_SameFol_DiffPara  |    66213 | 20.14% | 15.61% (z=+24.3,p=  0) | 16.02% (z=+24.8,p=  0) | 20.40% (z= -1.9,p= 96)
+    S3_SameLeaf_rv       |    73618 | 18.18% | 15.44% (z=+16.3,p=  0) | 15.80% (z=+13.8,p=  0) | 18.18% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   150033 | 17.06% | 15.38% (z=+13.0,p=  0) | 15.77% (z= +8.5,p=  0) | 17.06% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1250673 | 15.22% | 15.46% (z= -3.8,p=100) | 15.83% (z=-21.9,p=100) | 15.22% (z= +0.0,p=100)
+    S6_DiffSec           |   181236 | 11.52% | 14.76% (z= -6.9,p=100) | 11.52% (z= -0.0,p=100) | 11.52% (z= -0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT BALNEO, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    24995 | 23.31% | 19.45% (z=+11.2,p=  0) | 19.46% (z= +9.6,p=  0) | 22.22% (z= +3.6,p=  0)
+    S2_SameFol_DiffPara  |    48694 | 21.10% | 18.81% (z= +9.9,p=  0) | 18.79% (z=+10.1,p=  0) | 21.75% (z= -4.2,p=100)
+    S3_SameLeaf_rv       |    68612 | 20.23% | 19.10% (z= +6.3,p=  0) | 19.10% (z= +7.1,p=  0) | 20.23% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   137608 | 19.41% | 18.90% (z= +4.0,p=  0) | 18.89% (z= +4.1,p=  0) | 19.41% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1074937 | 18.16% | 18.50% (z=-14.0,p=100) | 18.50% (z=-13.7,p=100) | 18.16% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT STARS, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    14751 | 23.12% | 15.50% (z=+16.1,p=  0) | 15.47% (z=+16.0,p=  0) | 22.21% (z= +1.5,p=  6)
+    S2_SameFol_DiffPara  |    66114 | 20.00% | 15.71% (z=+25.2,p=  0) | 15.70% (z=+25.8,p=  0) | 20.24% (z= -1.9,p= 97)
+    S3_SameLeaf_rv       |    72664 | 17.75% | 15.62% (z=+12.5,p=  0) | 15.60% (z=+13.4,p=  0) | 17.75% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   149510 | 16.89% | 15.61% (z=+10.1,p=  0) | 15.62% (z= +8.6,p=  0) | 16.89% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1289782 | 14.99% | 15.57% (z=-21.9,p=100) | 15.57% (z=-20.9,p=100) | 14.99% (z= +0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT HAND_H2, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    30634 | 22.68% | 16.80% (z=+19.4,p=  0) | 19.04% (z=+12.3,p=  0) | 21.64% (z= +4.3,p=  0)
+    S2_SameFol_DiffPara  |    60288 | 20.62% | 16.29% (z=+27.9,p=  0) | 18.52% (z=+11.5,p=  0) | 21.24% (z= -5.0,p=100)
+    S3_SameLeaf_rv       |    94004 | 19.64% | 16.63% (z=+17.6,p=  0) | 18.67% (z= +6.3,p=  0) | 19.64% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   161877 | 19.03% | 16.45% (z=+16.8,p=  0) | 18.65% (z= +3.1,p=  0) | 19.03% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1148817 | 18.05% | 16.08% (z=+14.6,p=  0) | 18.40% (z=-14.7,p=100) | 18.05% (z= +0.0,p=100)
+    S6_DiffSec           |  1248248 | 13.33% | 16.06% (z=-19.2,p=100) | 13.33% (z= -0.0,p=100) | 13.33% (z= -0.0,p=100)
+
+  --- Spatial Ladder S1..S6 for P(E1==E2 | same M) [B_IT HAND_H3, 100x nulls] ---
+    Level                |  N_pairs |   Obs% |       Null_GLOB (z, p) |       Null_WSEC (z, p) |       Null_WFOL (z, p)
+    ------------------------------------------------------------------------------------------------------------
+    S1_SamePara_LAG3     |    15125 | 22.84% | 15.10% (z=+18.5,p=  0) | 15.41% (z=+15.3,p=  0) | 22.03% (z= +1.6,p=  3)
+    S2_SameFol_DiffPara  |    64958 | 20.06% | 15.26% (z=+30.6,p=  0) | 15.71% (z=+23.7,p=  0) | 20.30% (z= -2.1,p= 98)
+    S3_SameLeaf_rv       |    71714 | 17.75% | 15.12% (z=+15.8,p=  0) | 15.54% (z=+10.2,p=  0) | 17.75% (z= +0.0,p=100)
+    S4_SameBif_DiffLeaf  |   145155 | 16.88% | 15.12% (z=+12.3,p=  0) | 15.55% (z= +9.0,p=  0) | 16.88% (z= +0.0,p=100)
+    S5_DiffBif_SameSec   |  1205729 | 14.94% | 15.15% (z= -3.0,p=100) | 15.57% (z=-19.4,p=100) | 14.94% (z= +0.0,p=100)
+    S6_DiffSec           |   192332 | 11.46% | 14.75% (z= -6.8,p=100) | 11.46% (z= +0.0,p=100) | 11.46% (z= +0.0,p=100)
+  [Part 1.2 finished at 15.8s]
+
+=== PART 1.3: DIRECT f57v SECTOR / ANGULAR TEST FOR E|M PARADIGMS (200x WIDTH & KIND DEALT) ===
+    Ring 1 valid items (19): saly@316d(-y/C1), okees@347d(-s/C2), okey@24d(-ey/C1), sar@72d(-ar/C0), yty@92d(-y/C1), daiir@108d(-r/C0), otey@117d(-ey/C1), dshdy@127d(-dy/C1), oty@146d(-y/C1), opaiin@170d(-aiin/C0), dal@179d(-al/C0), karody@187d(-ody/C2) ...
+    Ring 3 valid items (12): daiin@310d(-aiin/C0), otey@321d(-ey/C1), ofchey@336d(-ey/C1), shes@349d(-s/C2), lkeeol@39d(-ol/C2), chedaiin@111d(-aiin/C0), chety@136d(-y/C1), tchor@189d(-or/C2), tedar@214d(-ar/C0), dal@227d(-al/C0), daiin@248d(-aiin/C0), otal@273d(-al/C0)
+    Ring 4 valid items (4): as@169d(-s/C2), otodal@213d(-al/C0), sheky@236d(-y/C1), oteeody@259d(-ody/C2)
+  [R1                    ] n_valid=19 | F1_coEndDist= 84.4deg (lower=closer) | F2_Rayleigh=0.464 Q_MI=527.8mb | F3_cos45=0.628
+    vs WIDTH_PRESERVED_DEALT: F1(null=92.243 z=+1.7 p= 11/200) | R(null=0.312 z=+1.7 p=  8/200) | QMI(null=295.710 z=+1.8 p=  7/200) | cos45(null=0.570 z=+1.6 p= 17/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=92.163 z=+1.7 p= 14/200) | R(null=0.309 z=+1.7 p= 11/200) | QMI(null=299.776 z=+1.8 p= 12/200) | cos45(null=0.567 z=+1.7 p=  9/200)
+  [R3                    ] n_valid=12 | F1_coEndDist= 91.2deg (lower=closer) | F2_Rayleigh=0.439 Q_MI=469.6mb | F3_cos45=0.459
+    vs WIDTH_PRESERVED_DEALT: F1(null=95.033 z=+0.6 p= 44/200) | R(null=0.411 z=+0.2 p= 75/200) | QMI(null=493.517 z=-0.1 p= 99/200) | cos45(null=0.445 z=+0.2 p= 77/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=93.050 z=+0.3 p= 69/200) | R(null=0.418 z=+0.2 p= 86/200) | QMI(null=470.609 z=-0.0 p= 92/200) | cos45(null=0.444 z=+0.2 p= 74/200)
+  [R4                    ] n_valid= 4 | F1_coEndDist= 43.1deg (lower=closer) | F2_Rayleigh=0.706 Q_MI=  0.0mb | F3_cos45=0.062
+    vs WIDTH_PRESERVED_DEALT: F1(null=100.062 z=+2.6 p=  0/200) | R(null=0.624 z=+0.3 p= 95/200) | QMI(null=0.000 z=+0.0 p=200/200) | cos45(null=0.008 z=+2.5 p= 27/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=86.613 z=+1.7 p= 11/200) | R(null=0.676 z=+0.1 p=105/200) | QMI(null=0.000 z=+0.0 p=200/200) | cos45(null=0.015 z=+1.8 p= 49/200)
+  [R1+R3                 ] n_valid=31 | F1_coEndDist= 87.2deg (lower=closer) | F2_Rayleigh=0.391 Q_MI=444.8mb | F3_cos45=0.530
+    vs WIDTH_PRESERVED_DEALT: F1(null=91.470 z=+1.9 p=  7/200) | R(null=0.248 z=+2.0 p=  6/200) | QMI(null=172.636 z=+3.1 p=  1/200) | cos45(null=0.526 z=+0.2 p= 83/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=91.524 z=+1.7 p=  9/200) | R(null=0.236 z=+2.1 p=  5/200) | QMI(null=167.284 z=+3.5 p=  0/200) | cos45(null=0.527 z=+0.1 p= 85/200)
+  [R1+R3+R4              ] n_valid=35 | F1_coEndDist= 85.0deg (lower=closer) | F2_Rayleigh=0.354 Q_MI=266.9mb | F3_cos45=0.496
+    vs WIDTH_PRESERVED_DEALT: F1(null=91.360 z=+3.2 p=  1/200) | R(null=0.226 z=+2.0 p=  7/200) | QMI(null=137.427 z=+1.7 p=  9/200) | cos45(null=0.498 z=-0.1 p=108/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=91.708 z=+3.3 p=  0/200) | R(null=0.224 z=+1.7 p= 11/200) | QMI(null=142.715 z=+1.5 p= 19/200) | cos45(null=0.496 z=+0.0 p= 98/200)
+  [PLANT_SECTOR(R1+R3+R4)] n_valid=35 | F1_coEndDist= 53.1deg (lower=closer) | F2_Rayleigh=0.842 Q_MI=519.4mb | F3_cos45=0.533
+    vs WIDTH_PRESERVED_DEALT: F1(null=91.676 z=+16.3 p=  0/200) | R(null=0.235 z=+8.3 p=  0/200) | QMI(null=155.202 z=+4.2 p=  0/200) | cos45(null=0.496 z=+1.7 p=  9/200)
+    vs KIND_STRATIFIED_DEALT: F1(null=88.897 z=+12.6 p=  0/200) | R(null=0.285 z=+8.3 p=  0/200) | QMI(null=141.737 z=+5.3 p=  0/200) | cos45(null=0.491 z=+2.0 p=  7/200)
+  [Part 1.3 finished at 17.8s]
+
+Part 2 Shared-Paradigm Stateful/Rotated-E Banks (0 homophones, 0 CLITIC overlap):
+  Enc1 1:1 abbr stems->M = 2329 | Enc2 1:1 prod stems->M = 7771 (13130 lossless words) | Enc3 compact M = 845 (13130 lossless words)
+
+=== PART 2 ROUND-TRIP VERIFICATION (200/200 SAMPLES EACH, ZERO HOMOPHONES, 0% CANON_A LEAK) ===
+  STATEFUL_E_SPLIT_ABBREV_RT    : 200/200 EXACT RT | 0% CANON_A leak | [LOSSY_ABBREV_BOUND on raw; 1:1 M + shared K=4 paradigm rot + 2-bit Latin infl] | sample=['yshedy', 'fcheokeey', 'sheshal', 'shkchr', 'cheedaley', 'eeokeey', 'rchy']
+  CROSS_WORD_ROT_E_LOSSLESS_RT  : 200/200 EXACT RT | 0% CANON_A leak | [100% LOSSLESS raw 15th-c Latin; 1:1 M per stem + W_rot=4 suffix disc] | sample=['yshedy', 's', 'shdy', 'shepedy', 'oadcaiin', 'shol', 'or']
+  PAYLOAD_2CH_PME_LOSSLESS_RT   : 200/200 EXACT RT | 0% CANON_A leak | [100% LOSSLESS raw 15th-c Latin; compact 845 M + L1-seam P + rot-E] | sample=['qochots', 'yar', 'sheckhy', 'lchanal', 'shotchdy', 'cheolar', 'aiin']
+  Generated STATEFUL_E_SPLIT_ABBREV_RT    : {'tokens': 23031, 'vocab_types': 7101, 'M_cores': 1637, 'bare_P_pct': 58.0, 'clitic_pct': 10.1, 'B/G/O': '16.5/40.8/42.6', 'AA_pct': 0.0, 'ABA_pct': 0.44}
+  Generated CROSS_WORD_ROT_E_LOSSLESS_RT  : {'tokens': 23016, 'vocab_types': 9114, 'M_cores': 3247, 'bare_P_pct': 53.7, 'clitic_pct': 10.0, 'B/G/O': '17.4/41.6/41.1', 'AA_pct': 0.02, 'ABA_pct': 0.57}
+  Generated PAYLOAD_2CH_PME_LOSSLESS_RT   : {'tokens': 23113, 'vocab_types': 5946, 'M_cores': 740, 'bare_P_pct': 77.9, 'clitic_pct': 10.4, 'B/G/O': '17.1/40.3/42.6', 'AA_pct': 0.05, 'ABA_pct': 0.62}
+
+=== SCORECARD 1: 13 SCALAR WALLS, CRYPTANALYTIC & RAW/CENTERED BG_r(L1..L6) ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+6.70pp | XFol= +3.9 | PB_ex=1.17x( +5.4) PB_bd=1.15x(+25.1) | IB=1.08x( +3.8) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_ZL          | coreMI1_fol=+108.2mb (netLn=+91.3, raw=233.6) | coreMI2=+26.4mb | K3=1.39 | STEP4=0/15
+  REAL_CURRIER_B_ZL          | OOV=18.2% | dH_w7(bg= -59.3, sm=+83.7, core= -64.4) | core_Dir_opt= +38.5mb (b=1200)
+    -> REAL_CURRIER_B_ZL              [STRICT] BG_raw(1..6)=-0.153,+0.131,+0.038,+0.075,+0.053,+0.057 | BG_netCen(1..6)=-0.157,+0.137,+0.022,+0.071,+0.015,+0.003
+    -> REAL_CURRIER_B_ZL              [BROAD ] BG_raw(1..6)=-0.071,+0.082,+0.025,+0.067,+0.049,+0.056 | BG_netCen(1..6)=-0.076,+0.067,-0.012,+0.039,+0.020,+0.017
+    -> REAL_CURRIER_B_ZL              | dH(P|M-1)=+57.7mb | AA=0.92% ABA=1.02% | P(B|BG) L->R=34.7%/28.0%/28.2%/26.7%/23.1%
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.81pp | XFol= +2.5 | PB_ex=1.16x( +2.4) PB_bd=1.17x(+130.5) | IB=1.06x( +3.5) | EP= 234/ 16(14.5x)
+  REAL_CURRIER_B_IT          | coreMI1_fol=+102.7mb (netLn=+86.1, raw=228.7) | coreMI2=+25.0mb | K3=1.42 | STEP4=0/13
+  REAL_CURRIER_B_IT          | OOV=18.7% | dH_w7(bg= -73.5, sm=+63.4, core= -65.2) | core_Dir_opt= +33.8mb (b=1200)
+    -> REAL_CURRIER_B_IT              [STRICT] BG_raw(1..6)=-0.154,+0.138,+0.048,+0.068,+0.077,+0.055 | BG_netCen(1..6)=-0.156,+0.137,+0.027,+0.050,+0.034,+0.002
+    -> REAL_CURRIER_B_IT              [BROAD ] BG_raw(1..6)=-0.068,+0.088,+0.026,+0.061,+0.060,+0.044 | BG_netCen(1..6)=-0.076,+0.071,-0.011,+0.027,+0.030,+0.004
+    -> REAL_CURRIER_B_IT              | dH(P|M-1)=+56.2mb | AA=0.92% ABA=0.95% | P(B|BG) L->R=34.6%/28.2%/27.6%/26.7%/23.5%
+  REGLUE_LRS_ZL              | h2=2.00b | TTR=0.545 Hap=71.1% H=10.20 inMI=3520 | R3=+5.44pp | XFol= +2.8 | PB_ex=1.14x( +7.4) PB_bd=1.17x( +8.9) | IB=1.08x(+10.5) | EP= 176/ 16(11.2x)
+  REGLUE_LRS_ZL              | coreMI1_fol=+72.8mb (netLn=+57.7, raw=204.5) | coreMI2=+22.8mb | K3=2.10 | STEP4=0/13
+  REGLUE_LRS_ZL              | OOV=23.4% | dH_w7(bg=-117.1, sm= -2.6, core= -96.6) | core_Dir_opt= +22.1mb (b=1200)
+    -> REGLUE_LRS_ZL                  [STRICT] BG_raw(1..6)=-0.154,+0.118,+0.050,+0.052,+0.052,+0.041 | BG_netCen(1..6)=-0.151,+0.125,+0.027,+0.059,+0.028,-0.010
+    -> REGLUE_LRS_ZL                  [BROAD ] BG_raw(1..6)=-0.062,+0.080,+0.030,+0.052,+0.057,+0.021 | BG_netCen(1..6)=-0.071,+0.063,+0.003,+0.026,+0.030,-0.021
+    -> REGLUE_LRS_ZL                  | dH(P|M-1)=+43.0mb | AA=0.87% ABA=0.93% | P(B|BG) L->R=33.3%/26.9%/27.2%/26.5%/22.1%
+  STATEFUL_E_SPLIT_ABBREV_RT | h2=2.51b | TTR=0.682 Hap=58.7% H=11.14 inMI=4149 | R3=+5.84pp | XFol= +3.4 | PB_ex=1.42x( +5.6) PB_bd=1.42x( +6.8) | IB=1.42x(+17.2) | EP= 255/  6(43.2x)
+  STATEFUL_E_SPLIT_ABBREV_RT | coreMI1_fol=+76.6mb (netLn=+66.4, raw=202.5) | coreMI2= +9.8mb | K3=1.89 | STEP4=0/4
+  STATEFUL_E_SPLIT_ABBREV_RT | OOV=27.7% | dH_w7(bg=  +7.4, sm=+222.0, core=-194.8) | core_Dir_opt=  +5.3mb (b=1200)
+    -> STATEFUL_E_SPLIT_ABBREV_RT     [STRICT] BG_raw(1..6)=-0.315,+0.268,-0.020,+0.102,+0.039,+0.079 | BG_netCen(1..6)=-0.179,+0.308,-0.026,-0.039,-0.036,+0.121
+    -> STATEFUL_E_SPLIT_ABBREV_RT     [BROAD ] BG_raw(1..6)=-0.190,+0.131,+0.018,+0.037,+0.023,+0.001 | BG_netCen(1..6)=-0.189,+0.149,+0.022,+0.050,+0.018,-0.005
+    -> STATEFUL_E_SPLIT_ABBREV_RT     | dH(P|M-1)=+70.7mb | AA=0.00% ABA=0.44% | P(B|BG) L->R=31.1%/29.5%/29.3%/26.2%/26.4%
+  CROSS_WORD_ROT_E_LOSSLESS_RT | h2=2.55b | TTR=0.697 Hap=71.0% H=11.43 inMI=4114 | R3=+5.62pp | XFol= +3.8 | PB_ex=1.46x(+10.1) PB_bd=1.49x(+34.1) | IB=1.39x(+39.6) | EP= 296/  8(35.8x)
+  CROSS_WORD_ROT_E_LOSSLESS_RT | coreMI1_fol=+72.3mb (netLn=+63.8, raw=196.4) | coreMI2=+13.3mb | K3=1.32 | STEP4=0/2
+  CROSS_WORD_ROT_E_LOSSLESS_RT | OOV=37.7% | dH_w7(bg= +22.8, sm=+242.2, core=-189.7) | core_Dir_opt=  +6.5mb (b=5000)
+    -> CROSS_WORD_ROT_E_LOSSLESS_RT   [STRICT] BG_raw(1..6)=-0.277,+0.126,-0.064,+0.098,+0.065,+0.068 | BG_netCen(1..6)=-0.183,+0.172,+0.018,+0.109,+0.087,+0.114
+    -> CROSS_WORD_ROT_E_LOSSLESS_RT   [BROAD ] BG_raw(1..6)=-0.226,+0.112,+0.032,+0.010,+0.038,+0.021 | BG_netCen(1..6)=-0.206,+0.147,+0.045,+0.035,+0.035,+0.043
+    -> CROSS_WORD_ROT_E_LOSSLESS_RT   | dH(P|M-1)=+78.8mb | AA=0.02% ABA=0.57% | P(B|BG) L->R=30.8%/31.3%/29.4%/28.2%/24.0%
+  PAYLOAD_2CH_PME_LOSSLESS_RT | h2=2.40b | TTR=0.617 Hap=54.3% H=10.66 inMI=4095 | R3=+5.02pp | XFol= +1.8 | PB_ex=1.45x(+12.8) PB_bd=1.43x(+11.4) | IB=1.37x(+33.4) | EP=  89/  9(10.4x)
+  PAYLOAD_2CH_PME_LOSSLESS_RT | coreMI1_fol=+83.7mb (netLn=+74.4, raw=221.1) | coreMI2=+11.9mb | K3=1.08 | STEP4=0/7
+  PAYLOAD_2CH_PME_LOSSLESS_RT | OOV=23.0% | dH_w7(bg= -13.0, sm=+106.1, core=-194.3) | core_Dir_opt= +15.3mb (b=1200)
+    -> PAYLOAD_2CH_PME_LOSSLESS_RT    [STRICT] BG_raw(1..6)=-0.182,+0.060,-0.099,+0.061,+0.130,+0.282 | BG_netCen(1..6)=-0.062,+0.079,-0.110,+0.055,+0.077,+0.116
+    -> PAYLOAD_2CH_PME_LOSSLESS_RT    [BROAD ] BG_raw(1..6)=-0.189,+0.102,-0.020,+0.046,+0.032,+0.012 | BG_netCen(1..6)=-0.170,+0.136,-0.010,+0.060,+0.039,+0.016
+    -> PAYLOAD_2CH_PME_LOSSLESS_RT    | dH(P|M-1)=+15.7mb | AA=0.05% ABA=0.62% | P(B|BG) L->R=31.5%/31.8%/26.9%/26.5%/27.1%
+  [Scorecard 1 finished at 59.4s]
+
+=== SCORECARD 2: em-seam-strict-first-glyph-wall & FWD/BWD ANATOMY ===
+
+  [SEAM ANATOMY: REAL_CURRIER_B_ZL] (n_all=20592, bare P=='' 11023 (53.5%), pref P!='' 9569 (46.5%))
+    ALL       : dH(M|E8)= +77.2mb (fineE22= +69.9mb) | dH(M|M,E-E)= +4.9mb | dH(M|P,E-P)=+55.2mb (dH(M|P)=+509.0mb)
+    P == ''   : dH(M|E8)=+141.6mb (fineE22=+145.7mb) | dH(M|M,E-E)= +2.8mb
+    P != ''   : uncond dH(M|E8)= +14.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.4mb, dH(M|P)=+261.7mb) | dH(M|P,M,E-P,E)= +1.2mb
+    HEAD vs IN: ALL  head|P,E-P=+118.9mb | M|P,hd,E-P,hd= -0.2mb
+                P='' head|E    =+230.0mb | M|hd,E-hd    = -2.6mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11023):+141.6 | qo(3531):+10.6 | o(4067): +5.4 | y(499):-21.5 | d(287): +0.0 | l(934):+23.8 | r(116):+26.6 | s(79): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+77.2  dH(P_t|E_t-1)=+108.0  dH(P_t|M_t-1)=+57.7  dH(P_t|M,E-E)= +9.4
+                BWD dH(M_t-1|P_t)=+35.5  dH(E_t-1|P_t)=+108.1  dH(E_t-1|M_t)=+126.4  dH(M_t-1|M_t,P_t-P_t)=+17.4  dH(M_t-1|M_t,E_t-1-E_t-1)=+10.0
+
+  [SEAM ANATOMY: REAL_CURRIER_B_IT] (n_all=20318, bare P=='' 10606 (52.2%), pref P!='' 9712 (47.8%))
+    ALL       : dH(M|E8)= +69.0mb (fineE22= +63.0mb) | dH(M|M,E-E)= +3.2mb | dH(M|P,E-P)=+46.8mb (dH(M|P)=+507.0mb)
+    P == ''   : dH(M|E8)=+120.0mb (fineE22=+126.3mb) | dH(M|M,E-E)= -0.6mb
+    P != ''   : uncond dH(M|E8)= +13.6mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.5mb, dH(M|P)=+257.8mb) | dH(M|P,M,E-P,E)= +1.4mb
+    HEAD vs IN: ALL  head|P,E-P=+105.9mb | M|P,hd,E-P,hd= -0.3mb
+                P='' head|E    =+207.4mb | M|hd,E-hd    = -0.2mb
+                P!='' head|P,E-P= +1.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(10606):+120.0 | qo(3527): +7.9 | o(4130): +4.5 | y(537): -6.1 | d(272): +0.0 | l(978):+41.1 | r(122): +0.0 | s(84): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+69.0  dH(P_t|E_t-1)=+108.5  dH(P_t|M_t-1)=+56.2  dH(P_t|M,E-E)= +9.9
+                BWD dH(M_t-1|P_t)=+33.1  dH(E_t-1|P_t)=+109.2  dH(E_t-1|M_t)=+115.4  dH(M_t-1|M_t,P_t-P_t)=+15.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +7.8
+
+  [SEAM ANATOMY: REGLUE_LRS_ZL] (n_all=18449, bare P=='' 8103 (43.9%), pref P!='' 10346 (56.1%))
+    ALL       : dH(M|E8)= +31.3mb (fineE22= +22.1mb) | dH(M|M,E-E)= +9.7mb | dH(M|P,E-P)= +8.6mb (dH(M|P)=+507.8mb)
+    P == ''   : dH(M|E8)= +78.0mb (fineE22= +69.5mb) | dH(M|M,E-E)= +7.9mb
+    P != ''   : uncond dH(M|E8)= +16.5mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+237.7mb) | dH(M|P,M,E-P,E)= +5.7mb
+    HEAD vs IN: ALL  head|P,E-P=+51.6mb | M|P,hd,E-P,hd= -0.4mb
+                P='' head|E    =+125.9mb | M|hd,E-hd    = -0.6mb
+                P!='' head|P,E-P= +0.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(8103):+78.0 | qo(3525): +5.7 | o(4609): -0.9 | y(487): -5.0 | d(334): +0.0 | l(1045): +7.2 | r(160): +5.0 | s(128): +0.0
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+31.3  dH(P_t|E_t-1)=+101.1  dH(P_t|M_t-1)=+43.0  dH(P_t|M,E-E)= +8.3
+                BWD dH(M_t-1|P_t)=+22.0  dH(E_t-1|P_t)=+100.9  dH(E_t-1|M_t)=+57.6  dH(M_t-1|M_t,P_t-P_t)=+13.5  dH(M_t-1|M_t,E_t-1-E_t-1)= +4.9
+
+  [SEAM ANATOMY: STATEFUL_E_SPLIT_ABBREV_RT] (n_all=20582, bare P=='' 12477 (60.6%), pref P!='' 8105 (39.4%))
+    ALL       : dH(M|E8)=+111.7mb (fineE22=+135.1mb) | dH(M|M,E-E)= +2.1mb | dH(M|P,E-P)=+161.8mb (dH(M|P)=+495.0mb)
+    P == ''   : dH(M|E8)=+308.1mb (fineE22=+346.8mb) | dH(M|M,E-E)= +5.0mb
+    P != ''   : uncond dH(M|E8)= +31.2mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+437.4mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+281.0mb | M|P,hd,E-P,hd= +0.9mb
+                P='' head|E    =+470.0mb | M|hd,E-hd    = +3.8mb
+                P!='' head|P,E-P=+16.6mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(12477):+308.1 | qo(1793): +0.0 | o(4267): +0.0 | y(278): -0.5 | d(757):+15.7 | l(660): +0.0 | r(170):+98.8 | s(180):+14.5
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+111.7  dH(P_t|E_t-1)=+141.1  dH(P_t|M_t-1)=+70.7  dH(P_t|M,E-E)=+16.6
+                BWD dH(M_t-1|P_t)=+51.4  dH(E_t-1|P_t)=+141.5  dH(E_t-1|M_t)=+225.2  dH(M_t-1|M_t,P_t-P_t)=+16.9  dH(M_t-1|M_t,E_t-1-E_t-1)= +3.9
+
+  [SEAM ANATOMY: CROSS_WORD_ROT_E_LOSSLESS_RT] (n_all=20567, bare P=='' 11606 (56.4%), pref P!='' 8961 (43.6%))
+    ALL       : dH(M|E8)=+100.2mb (fineE22=+109.8mb) | dH(M|M,E-E)= +1.7mb | dH(M|P,E-P)=+103.6mb (dH(M|P)=+387.6mb)
+    P == ''   : dH(M|E8)=+291.8mb (fineE22=+340.6mb) | dH(M|M,E-E)= +5.4mb
+    P != ''   : uncond dH(M|E8)=  +0.0mb | COND ON P dH(M|P,E8-P)= +0.0mb (fineE22= +0.0mb, dH(M|P)=+216.4mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+279.6mb | M|P,hd,E-P,hd= +0.0mb
+                P='' head|E    =+496.3mb | M|hd,E-hd    = +0.0mb
+                P!='' head|P,E-P=+13.2mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(11606):+291.8 | qo(2329): +0.0 | o(4486): +0.0 | y(297): +0.0 | d(855):+48.7 | l(658): +0.0 | r(182):+53.3 | s(154):-19.6
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+100.2  dH(P_t|E_t-1)=+176.3  dH(P_t|M_t-1)=+78.8  dH(P_t|M,E-E)= +9.9
+                BWD dH(M_t-1|P_t)=+24.8  dH(E_t-1|P_t)=+175.9  dH(E_t-1|M_t)=+220.1  dH(M_t-1|M_t,P_t-P_t)= +5.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +0.0
+
+  [SEAM ANATOMY: PAYLOAD_2CH_PME_LOSSLESS_RT] (n_all=20664, bare P=='' 16089 (77.9%), pref P!='' 4575 (22.1%))
+    ALL       : dH(M|E8)=+143.4mb (fineE22=+149.4mb) | dH(M|M,E-E)= +0.6mb | dH(M|P,E-P)=+113.8mb (dH(M|P)=+140.9mb)
+    P == ''   : dH(M|E8)=+188.9mb (fineE22=+172.0mb) | dH(M|M,E-E)= -0.1mb
+    P != ''   : uncond dH(M|E8)= +14.5mb | COND ON P dH(M|P,E8-P)= +1.4mb (fineE22= +1.3mb, dH(M|P)= +40.7mb) | dH(M|P,M,E-P,E)= +0.0mb
+    HEAD vs IN: ALL  head|P,E-P=+204.1mb | M|P,hd,E-P,hd= +0.9mb
+                P='' head|E    =+276.7mb | M|hd,E-hd    = +1.0mb
+                P!='' head|P,E-P= +0.0mb | M|P,hd,E-P,hd= +0.0mb
+    PER-P dH(M|E8): BARE(16089):+188.9 | qo(1586):+11.2 | o(1568): +5.3 | y(419): +0.0 | d(244): +0.0 | l(486): +0.0 | r(116): +0.0 | s(156):-15.4
+    FWD vs BWD: FWD dH(M_t|E_t-1)=+143.4  dH(P_t|E_t-1)=+29.5  dH(P_t|M_t-1)=+15.7  dH(P_t|M,E-E)= +4.3
+                BWD dH(M_t-1|P_t)=+42.9  dH(E_t-1|P_t)=+30.7  dH(E_t-1|M_t)=+214.9  dH(M_t-1|M_t,P_t-P_t)=+19.1  dH(M_t-1|M_t,E_t-1-E_t-1)= +3.9
+  [Scorecard 2 finished at 71.1s]
+
+=== SCORECARD 3: PER-CORE P <-> E | M COUPLING & ENDING ENTROPY ===
+  REAL_CURRIER_B_ZL          | H(E)=4.04b | I(M;E)=1497.1mb | I(P;M)=838.0mb | I(P;E|M)=155.1mb
+  REAL_CURRIER_B_IT          | H(E)=4.07b | I(M;E)=1500.0mb | I(P;M)=844.5mb | I(P;E|M)=158.0mb
+  REGLUE_LRS_ZL              | H(E)=4.00b | I(M;E)=1451.3mb | I(P;M)=973.5mb | I(P;E|M)=161.1mb
+  STATEFUL_E_SPLIT_ABBREV_RT | H(E)=4.34b | I(M;E)=2703.7mb | I(P;M)=969.7mb | I(P;E|M)=236.0mb
+  CROSS_WORD_ROT_E_LOSSLESS_RT | H(E)=4.30b | I(M;E)=2792.7mb | I(P;M)=1145.1mb | I(P;E|M)=262.6mb
+  PAYLOAD_2CH_PME_LOSSLESS_RT | H(E)=4.32b | I(M;E)=2490.2mb | I(P;M)=369.4mb | I(P;E|M)=210.3mb
+
+=== SCORECARD 4: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL          ALL     | V0=1.100x | V4=1.246x(  506/ 406.1, z=+3.2, d=+0.146x, p= 0/20) | EX=1.21 DP=1.35 DE=1.31 DPE=1.18
+  REAL_CURRIER_B_ZL          LAG_GE3 | V0=0.982x | V4=1.203x(  273/ 227.0, z=+1.9, d=+0.221x, p= 0/20) | EX=1.11 DP=1.08 DE=1.31 DPE=1.26
+  REAL_CURRIER_B_IT          ALL     | V0=1.107x | V4=1.224x(  437/ 357.1, z=+3.7, d=+0.117x, p= 0/20) | EX=1.17 DP=1.40 DE=1.26 DPE=1.18
+  REAL_CURRIER_B_IT          LAG_GE3 | V0=0.978x | V4=1.208x(  222/ 183.8, z=+2.1, d=+0.230x, p= 0/20) | EX=1.08 DP=1.11 DE=1.34 DPE=1.28
+  REGLUE_LRS_ZL              ALL     | V0=1.133x | V4=1.237x(  376/ 303.9, z=+3.2, d=+0.104x, p= 3/20) | EX=1.28 DP=1.27 DE=1.27 DPE=1.16
+  REGLUE_LRS_ZL              LAG_GE3 | V0=1.000x | V4=1.202x(  201/ 167.2, z=+1.8, d=+0.202x, p= 2/20) | EX=1.24 DP=1.06 DE=1.21 DPE=1.23
+  STATEFUL_E_SPLIT_ABBREV_RT ALL     | V0=1.447x | V4=1.520x( 2175/1431.3, z=+20.7, d=+0.073x, p= 0/20) | EX=1.56 DP=1.51 DE=1.48 DPE=1.55
+  STATEFUL_E_SPLIT_ABBREV_RT LAG_GE3 | V0=1.364x | V4=1.378x( 1071/ 777.0, z=+9.1, d=+0.015x, p= 8/20) | EX=1.52 DP=1.33 DE=1.28 DPE=1.45
+  CROSS_WORD_ROT_E_LOSSLESS_RT ALL     | V0=1.426x | V4=1.464x( 1522/1039.6, z=+14.7, d=+0.038x, p= 4/20) | EX=1.55 DP=1.27 DE=1.47 DPE=1.48
+  CROSS_WORD_ROT_E_LOSSLESS_RT LAG_GE3 | V0=1.328x | V4=1.357x(  735/ 541.6, z=+8.3, d=+0.029x, p= 6/20) | EX=1.52 DP=1.24 DE=1.36 DPE=1.33
+  PAYLOAD_2CH_PME_LOSSLESS_RT ALL     | V0=1.382x | V4=1.361x( 2353/1729.0, z=+14.7, d=-0.022x, p=14/20) | EX=1.31 DP=1.32 DE=1.44 DPE=1.29
+  PAYLOAD_2CH_PME_LOSSLESS_RT LAG_GE3 | V0=1.288x | V4=1.240x( 1162/ 937.5, z=+6.3, d=-0.049x, p=17/20) | EX=1.20 DP=1.35 DE=1.26 DPE=1.19
+  [Scorecard 4 finished at 74.8s]
+
+=== SCORECARD 5: PART 1B P(E_a==E_b) vs DIFF_PARA_SAME_FOL (CROSS-PARA NULL) ===
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REAL_CURRIER_B_ZL] (n_pairs=279, P=P subset=189, n_perm=150)
+    Observed P(E_a==E_b): ALL= 44.8% | P=P= 53.4% | Core E|M theory: fol= 61.3%, corp= 44.1%
+    DIFF_PARA_SAME_FOL    (sameFol=47.3%): ALL null= 45.2% (d= -0.4pp, z=-0.26, p_lo= 73/150) | P=P null= 50.9% (d= +2.5pp, z=+1.26, p_lo=139/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=12.9%): ALL null= 47.8% (d= -3.0pp, z=-1.34, p_lo= 18/150) | P=P null= 52.6% (d= +0.9pp, z=+0.29, p_lo= 99/150)
+    DIFF_PARA_MATCHED_ZON (sameFol=10.4%): ALL null= 47.0% (d= -2.2pp, z=-1.05, p_lo= 28/150) | P=P null= 54.5% (d= -1.1pp, z=-0.39, p_lo= 58/150)
+    DIFF_PARA_P_MATCHED   (sameFol=40.7%): P=P obs= 53.4% vs null= 51.8% (d= +1.6pp, z=+0.93, p_lo=130/150)
+    Lag curve P(E=E): lag=0(sameLn):51.3%(78,P=P:52.7%) | lag=1:43.6%(94,P=P:42.0%) | lag=2:48.6%(70,P=P:58.7%) | lag=3..4:49.4%(83,P=P:57.6%) | lag=5..7:50.0%(72,P=P:56.9%) | lag>=8:38.7%(124,P=P:48.1%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.55 vs (E!=E)=8.31 | same_P=53.4% (n=189) vs diff_P=26.7% (n=90)
+                         same_zone=50.7% (n=71) vs diff_zone=42.8% (n=208) | interior_sameZ=50.8% (n=59) vs interior_diffZ=50.7% (n=144)
+                         Section: BALNEO=56.1% (n=114) | STARS=38.3% (n=141) | HERBAL_B=20.0% (n=10) | PHARMA_COSMO=35.7% (n=14)
+                         Hand:    H2=51.9% (n=131) | H3=38.5% (n=143) | H5=40.0% (n=5)
+    Top-10 V4_KEEP cores (obs%/exp%): ain(35):100%/96%, ted(25):16%/17%, shkch(20):70%/52%, keo(18):56%/57%, shed(15):33%/21%, kech(14):7%/28%, lsh(14):29%/29%, chtch(12):75%/52%, shek(10):10%/26%, keod(9):11%/22%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REAL_CURRIER_B_IT] (n_pairs=226, P=P subset=163, n_perm=150)
+    Observed P(E_a==E_b): ALL= 43.8% | P=P= 50.9% | Core E|M theory: fol= 63.2%, corp= 46.1%
+    DIFF_PARA_SAME_FOL    (sameFol=45.1%): ALL null= 44.9% (d= -1.1pp, z=-0.65, p_lo= 47/150) | P=P null= 50.4% (d= +0.5pp, z=+0.25, p_lo=105/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=10.2%): ALL null= 47.8% (d= -3.9pp, z=-1.52, p_lo=  9/150) | P=P null= 53.5% (d= -2.6pp, z=-0.80, p_lo= 35/150)
+    DIFF_PARA_MATCHED_ZON (sameFol=11.1%): ALL null= 51.2% (d= -7.4pp, z=-3.34, p_lo=  0/150) | P=P null= 56.9% (d= -5.9pp, z=-2.41, p_lo=  0/150)
+    DIFF_PARA_P_MATCHED   (sameFol=44.8%): P=P obs= 50.9% vs null= 49.8% (d= +1.1pp, z=+0.54, p_lo=113/150)
+    Lag curve P(E=E): lag=0(sameLn):50.7%(75,P=P:50.9%) | lag=1:41.5%(94,P=P:40.6%) | lag=2:53.8%(52,P=P:63.9%) | lag=3..4:51.4%(74,P=P:55.2%) | lag=5..7:45.8%(59,P=P:52.4%) | lag>=8:36.6%(93,P=P:46.0%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.17 vs (E!=E)=8.12 | same_P=50.9% (n=163) vs diff_P=25.4% (n=63)
+                         same_zone=48.5% (n=66) vs diff_zone=41.9% (n=160) | interior_sameZ=45.3% (n=53) vs interior_diffZ=50.5% (n=109)
+                         Section: BALNEO=51.6% (n=93) | STARS=38.7% (n=106) | HERBAL_B=46.2% (n=13) | PHARMA_COSMO=28.6% (n=14)
+                         Hand:    H2=47.3% (n=112) | H3=39.3% (n=107) | H5=57.1% (n=7)
+    Top-10 V4_KEEP cores (obs%/exp%): ain(27):100%/100%, shkch(16):75%/52%, kech(14):7%/26%, keo(12):42%/53%, lsh(11):27%/28%, chtch(9):67%/51%, keod(9):11%/21%, ksh(9):11%/26%, shed(9):33%/22%, shek(8):12%/26%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: REGLUE_LRS_ZL] (n_pairs=208, P=P subset=124, n_perm=100)
+    Observed P(E_a==E_b): ALL= 37.5% | P=P= 42.7% | Core E|M theory: fol= 57.8%, corp= 35.3%
+    DIFF_PARA_SAME_FOL    (sameFol=47.1%): ALL null= 38.5% (d= -1.0pp, z=-0.54, p_lo= 32/100) | P=P null= 40.9% (d= +1.8pp, z=+0.76, p_lo= 85/100)
+    DIFF_PARA_MATCHED_ROW (sameFol=13.9%): ALL null= 40.6% (d= -3.1pp, z=-1.35, p_lo= 12/100) | P=P null= 45.0% (d= -2.3pp, z=-0.73, p_lo= 29/100)
+    DIFF_PARA_MATCHED_ZON (sameFol= 7.7%): ALL null= 41.6% (d= -4.1pp, z=-1.48, p_lo=  9/100) | P=P null= 47.7% (d= -4.9pp, z=-1.34, p_lo= 12/100)
+    DIFF_PARA_P_MATCHED   (sameFol=41.1%): P=P obs= 42.7% vs null= 39.8% (d= +3.0pp, z=+1.28, p_lo= 92/100)
+    Lag curve P(E=E): lag=0(sameLn):46.8%(62,P=P:40.0%) | lag=1:32.9%(70,P=P:28.9%) | lag=2:37.7%(53,P=P:46.9%) | lag=3..4:41.2%(68,P=P:47.6%) | lag=5..7:44.8%(58,P=P:48.7%) | lag>=8:29.3%(82,P=P:32.6%)
+    Predictors (LAG>=3): mean_lag(E=E)=6.87 vs (E!=E)=8.04 | same_P=42.7% (n=124) vs diff_P=29.8% (n=84)
+                         same_zone=33.3% (n=48) vs diff_zone=38.8% (n=160) | interior_sameZ=30.8% (n=39) vs interior_diffZ=50.0% (n=100)
+                         Section: BALNEO=45.3% (n=75) | STARS=36.1% (n=108) | HERBAL_B=33.3% (n=12) | PHARMA_COSMO= 7.7% (n=13)
+                         Hand:    H2=39.6% (n=96) | H3=35.8% (n=109) | H5=33.3% (n=3)
+    Top-10 V4_KEEP cores (obs%/exp%): shkch(20):70%/52%, ted(19):11%/16%, shed(15):40%/20%, kech(14):7%/27%, keo(13):77%/54%, chtch(12):75%/53%, keod(9):11%/20%, shtch(9):67%/63%, ksh(8):12%/27%, checth(6):17%/59%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: STATEFUL_E_SPLIT_ABBREV_RT] (n_pairs=1113, P=P subset=596, n_perm=150)
+    Observed P(E_a==E_b): ALL= 27.9% | P=P= 30.0% | Core E|M theory: fol= 46.0%, corp= 28.7%
+    DIFF_PARA_SAME_FOL    (sameFol=37.0%): ALL null= 24.8% (d= +3.1pp, z=+2.96, p_lo=149/150) | P=P null= 24.6% (d= +5.5pp, z=+3.78, p_lo=150/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=11.0%): ALL null= 28.4% (d= -0.4pp, z=-0.37, p_lo= 61/150) | P=P null= 29.1% (d= +1.0pp, z=+0.60, p_lo=113/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 9.3%): ALL null= 32.6% (d= -4.7pp, z=-4.22, p_lo=  0/150) | P=P null= 33.4% (d= -3.3pp, z=-2.23, p_lo=  3/150)
+    DIFF_PARA_P_MATCHED   (sameFol=29.4%): P=P obs= 30.0% vs null= 26.1% (d= +4.0pp, z=+2.93, p_lo=149/150)
+    Lag curve P(E=E): lag=0(sameLn):24.6%(301,P=P:25.9%) | lag=1:26.1%(513,P=P:25.9%) | lag=2:25.4%(334,P=P:26.7%) | lag=3..4:27.5%(415,P=P:28.6%) | lag=5..7:30.9%(282,P=P:34.9%) | lag>=8:26.4%(416,P=P:28.2%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.03 vs (E!=E)=7.45 | same_P=30.0% (n=596) vs diff_P=25.5% (n=517)
+                         same_zone=32.8% (n=259) vs diff_zone=26.5% (n=854) | interior_sameZ=29.3% (n=232) vs interior_diffZ=27.8% (n=457)
+                         Section: BALNEO=29.1% (n=422) | STARS=27.2% (n=533) | HERBAL_B=28.9% (n=90) | PHARMA_COSMO=25.0% (n=68)
+                         Hand:    H2=28.9% (n=554) | H3=27.1% (n=532) | H5=18.2% (n=22)
+    Top-10 V4_KEEP cores (obs%/exp%): aiir(117):26%/25%, pcheal(60):23%/32%, ail(24):46%/26%, tor(24):17%/27%, kal(20):20%/28%, cheot(19):11%/26%, p(19):32%/27%, chtch(18):17%/25%, keolkch(18):39%/27%, tch(18):22%/26%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: CROSS_WORD_ROT_E_LOSSLESS_RT] (n_pairs=769, P=P subset=442, n_perm=150)
+    Observed P(E_a==E_b): ALL= 23.7% | P=P= 24.9% | Core E|M theory: fol= 47.5%, corp= 30.2%
+    DIFF_PARA_SAME_FOL    (sameFol=36.0%): ALL null= 27.1% (d= -3.4pp, z=-2.99, p_lo=  0/150) | P=P null= 28.2% (d= -3.3pp, z=-2.17, p_lo=  2/150)
+    DIFF_PARA_MATCHED_ROW (sameFol= 8.5%): ALL null= 29.0% (d= -5.4pp, z=-4.11, p_lo=  0/150) | P=P null= 28.7% (d= -3.8pp, z=-2.10, p_lo=  1/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 7.2%): ALL null= 31.7% (d= -8.1pp, z=-6.79, p_lo=  0/150) | P=P null= 30.8% (d= -5.9pp, z=-3.47, p_lo=  0/150)
+    DIFF_PARA_P_MATCHED   (sameFol=29.2%): P=P obs= 24.9% vs null= 28.4% (d= -3.5pp, z=-2.51, p_lo=  2/150)
+    Lag curve P(E=E): lag=0(sameLn):21.8%(225,P=P:22.2%) | lag=1:22.2%(365,P=P:25.5%) | lag=2:25.3%(233,P=P:29.3%) | lag=3..4:25.5%(274,P=P:29.9%) | lag=5..7:23.6%(229,P=P:20.2%) | lag>=8:21.8%(266,P=P:23.7%)
+    Predictors (LAG>=3): mean_lag(E=E)=6.88 vs (E!=E)=7.25 | same_P=24.9% (n=442) vs diff_P=22.0% (n=327)
+                         same_zone=28.2% (n=181) vs diff_zone=22.3% (n=588) | interior_sameZ=25.0% (n=164) vs interior_diffZ=21.3% (n=333)
+                         Section: BALNEO=24.0% (n=312) | STARS=22.0% (n=322) | HERBAL_B=25.0% (n=68) | PHARMA_COSMO=28.4% (n=67)
+                         Hand:    H2=25.2% (n=421) | H3=21.6% (n=324) | H5=18.2% (n=22)
+    Top-10 V4_KEEP cores (obs%/exp%): chtch(28):18%/25%, shkch(19):37%/26%, cheockh(17):29%/26%, cheop(17):18%/30%, p(16):19%/26%, pch(16):75%/29%, arsh(15):27%/36%, chk(14):43%/27%, ckh(14):14%/26%, chet(13):23%/18%
+
+  [PART 1B FORENSIC DISSECTION OF V4_KEEP LAG>=3: PAYLOAD_2CH_PME_LOSSLESS_RT] (n_pairs=1211, P=P subset=745, n_perm=150)
+    Observed P(E_a==E_b): ALL= 26.5% | P=P= 26.0% | Core E|M theory: fol= 45.1%, corp= 27.2%
+    DIFF_PARA_SAME_FOL    (sameFol=45.7%): ALL null= 24.9% (d= +1.6pp, z=+1.70, p_lo=144/150) | P=P null= 27.2% (d= -1.1pp, z=-0.93, p_lo= 29/150)
+    DIFF_PARA_MATCHED_ROW (sameFol=14.9%): ALL null= 29.2% (d= -2.7pp, z=-2.50, p_lo=  1/150) | P=P null= 29.1% (d= -3.1pp, z=-2.23, p_lo=  2/150)
+    DIFF_PARA_MATCHED_ZON (sameFol= 9.2%): ALL null= 32.4% (d= -5.9pp, z=-5.48, p_lo=  0/150) | P=P null= 33.3% (d= -7.2pp, z=-5.46, p_lo=  0/150)
+    DIFF_PARA_P_MATCHED   (sameFol=38.3%): P=P obs= 26.0% vs null= 29.4% (d= -3.4pp, z=-3.15, p_lo=  0/150)
+    Lag curve P(E=E): lag=0(sameLn):22.2%(338,P=P:21.3%) | lag=1:21.4%(547,P=P:22.9%) | lag=2:25.3%(356,P=P:26.8%) | lag=3..4:26.5%(404,P=P:26.1%) | lag=5..7:27.8%(363,P=P:27.9%) | lag>=8:25.5%(444,P=P:24.5%)
+    Predictors (LAG>=3): mean_lag(E=E)=7.47 vs (E!=E)=7.53 | same_P=26.0% (n=745) vs diff_P=27.3% (n=466)
+                         same_zone=31.1% (n=270) vs diff_zone=25.2% (n=941) | interior_sameZ=29.7% (n=246) vs interior_diffZ=26.0% (n=523)
+                         Section: BALNEO=25.8% (n=582) | STARS=28.1% (n=438) | HERBAL_B=22.9% (n=109) | PHARMA_COSMO=28.0% (n=82)
+                         Hand:    H2=25.6% (n=739) | H3=28.3% (n=442) | H5=22.2% (n=27)
+    Top-10 V4_KEEP cores (obs%/exp%): chockh(100):27%/27%, kesh(65):35%/14%, poch(52):23%/32%, chtch(30):17%/26%, tolsh(30):30%/27%, chkch(29):24%/24%, shch(27):15%/27%, par(26):19%/24%, al(20):100%/100%, es(20):15%/14%
+  [Scorecard 5 finished at 76.9s]
+
+=== SCORECARD 6: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: REGLUE_LRS_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.689x V4=1.854x | EX=2.31x DP=1.94x DE=1.55x DPE=1.95x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.558x V4=1.370x | EX=1.66x DP=1.46x DE=1.23x DPE=1.35x
+    S3_SAME_LEAF_RV           | V0=1.300x V4=1.223x | EX=1.22x DP=1.14x DE=1.29x DPE=1.16x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.207x V4=1.204x | EX=1.38x DP=1.26x DE=1.19x DPE=1.09x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.748x V4=0.784x | EX=0.72x DP=0.62x DE=0.80x DPE=0.86x
+
+  [SPATIAL SCALE LADDER: STATEFUL_E_SPLIT_ABBREV_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.384x V4=2.744x | EX=3.22x DP=3.04x DE=2.53x DPE=2.72x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.386x V4=1.554x | EX=1.54x DP=1.58x DE=1.51x DPE=1.61x
+    S3_SAME_LEAF_RV           | V0=1.209x V4=1.311x | EX=1.35x DP=1.31x DE=1.34x DPE=1.26x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.077x V4=1.129x | EX=1.08x DP=1.10x DE=1.14x DPE=1.15x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.697x V4=0.649x | EX=0.66x DP=0.60x DE=0.68x DPE=0.62x
+
+  [SPATIAL SCALE LADDER: CROSS_WORD_ROT_E_LOSSLESS_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.256x V4=2.706x | EX=2.83x DP=2.43x DE=2.81x DPE=2.62x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.407x V4=1.696x | EX=1.61x DP=1.92x DE=1.71x DPE=1.64x
+    S3_SAME_LEAF_RV           | V0=1.226x V4=1.431x | EX=1.40x DP=1.20x DE=1.56x DPE=1.36x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.169x V4=1.211x | EX=1.25x DP=1.19x DE=1.25x DPE=1.15x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.689x V4=0.654x | EX=0.65x DP=0.58x DE=0.70x DPE=0.62x
+
+  [SPATIAL SCALE LADDER: PAYLOAD_2CH_PME_LOSSLESS_RT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.016x V4=2.160x | EX=2.07x DP=2.72x DE=2.18x DPE=2.02x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.407x V4=1.388x | EX=1.46x DP=1.48x DE=1.37x DPE=1.35x
+    S3_SAME_LEAF_RV           | V0=1.180x V4=1.274x | EX=1.29x DP=1.23x DE=1.30x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.129x V4=1.130x | EX=1.13x DP=1.17x DE=1.10x DPE=1.16x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.702x V4=0.753x | EX=0.69x DP=0.80x DE=0.70x DPE=0.85x
+  [Scorecard 6 finished at 78.0s]
+
+=== SCORECARD 7: SPLIT PPMI-SVD (BOTH / LEFT / RIGHT, RANK 16 vs CHAIN_WORDS) ===
+  REAL_CURRIER_B_ZL          [BOTH ] | top1=0.745(ch 0.742, d=+0.003) diffM=0.732(d=-0.003) diffPE=0.671(d=-0.008)
+  REAL_CURRIER_B_ZL          [LEFT ] | top1=0.751(ch 0.735, d=+0.016) diffM=0.741(d=+0.011) diffPE=0.674(d=-0.003)
+  REAL_CURRIER_B_ZL          [RIGHT] | top1=0.748(ch 0.755, d=-0.007) diffM=0.738(d=-0.011) diffPE=0.695(d=-0.004)
+  REAL_CURRIER_B_IT          [BOTH ] | top1=0.741(ch 0.736, d=+0.005) diffM=0.729(d=+0.000) diffPE=0.666(d=-0.010)
+  REAL_CURRIER_B_IT          [LEFT ] | top1=0.755(ch 0.743, d=+0.011) diffM=0.737(d=+0.004) diffPE=0.680(d=-0.010)
+  REAL_CURRIER_B_IT          [RIGHT] | top1=0.750(ch 0.757, d=-0.007) diffM=0.736(d=-0.018) diffPE=0.699(d=-0.008)
+  REGLUE_LRS_ZL              [BOTH ] | top1=0.733(ch 0.724, d=+0.009) diffM=0.725(d=+0.007) diffPE=0.678(d=-0.001)
+  REGLUE_LRS_ZL              [LEFT ] | top1=0.733(ch 0.732, d=+0.002) diffM=0.722(d=-0.004) diffPE=0.675(d=-0.016)
+  REGLUE_LRS_ZL              [RIGHT] | top1=0.733(ch 0.736, d=-0.003) diffM=0.722(d=-0.008) diffPE=0.683(d=-0.010)
+  STATEFUL_E_SPLIT_ABBREV_RT [BOTH ] | top1=0.799(ch 0.753, d=+0.046) diffM=0.798(d=+0.045) diffPE=0.731(d=+0.041)
+  STATEFUL_E_SPLIT_ABBREV_RT [LEFT ] | top1=0.817(ch 0.774, d=+0.043) diffM=0.816(d=+0.043) diffPE=0.756(d=+0.043)
+  STATEFUL_E_SPLIT_ABBREV_RT [RIGHT] | top1=0.809(ch 0.775, d=+0.034) diffM=0.807(d=+0.035) diffPE=0.715(d=+0.010)
+  CROSS_WORD_ROT_E_LOSSLESS_RT [BOTH ] | top1=0.825(ch 0.764, d=+0.061) diffM=0.823(d=+0.061) diffPE=0.744(d=+0.050)
+  CROSS_WORD_ROT_E_LOSSLESS_RT [LEFT ] | top1=0.841(ch 0.787, d=+0.054) diffM=0.840(d=+0.054) diffPE=0.777(d=+0.045)
+  CROSS_WORD_ROT_E_LOSSLESS_RT [RIGHT] | top1=0.852(ch 0.807, d=+0.045) diffM=0.847(d=+0.043) diffPE=0.763(d=+0.026)
+  PAYLOAD_2CH_PME_LOSSLESS_RT [BOTH ] | top1=0.771(ch 0.737, d=+0.034) diffM=0.770(d=+0.034) diffPE=0.000(d=-0.041)
+  PAYLOAD_2CH_PME_LOSSLESS_RT [LEFT ] | top1=0.779(ch 0.747, d=+0.032) diffM=0.779(d=+0.032) diffPE=0.000(d=-0.034)
+  PAYLOAD_2CH_PME_LOSSLESS_RT [RIGHT] | top1=0.776(ch 0.754, d=+0.022) diffM=0.775(d=+0.021) diffPE=0.000(d=-0.057)
+
+Done in 80.2s.
