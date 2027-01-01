@@ -1,0 +1,323 @@
+$ machine.py fit --rings 3
+3 free rings of 36 places, single reading
+  solver: 550 (cannot exceed 617)
+  text: written 550 of 637, with a single reading 550; whole lines 23 of 68
+  random messages of 8 words read back as written: 139 of 200
+  strings the wheel can write in more than one way: 156
+  ring 1: 36 items, of one sign 11, of two 13, longer 12
+  ring 2: 36 items, of one sign 8, of two 9, longer 19
+  ring 3: 36 items, of one sign 2, of two 13, longer 21
+  place: ring 1 | ring 2 | ...
+     0: aiin      | al        | ady      
+     1: chk       | aly       | aiiin    
+     2: chp       | am        | chdar    
+     3: chtch     | ar        | chey     
+     4: d         | arar      | chol     
+     5: dl        | ch        | daiin    
+     6: dsh       | chdal     | daiir    
+     7: k         | che       | dary     
+     8: ksh       | chee      | dy       
+     9: l         | chekchy   | edar     
+    10: lk        | cheo      | eey      
+    11: od        | cho       | ekeey    
+    12: ofar      | chy       | em       
+    13: ok        | d         | eol      
+    14: olk       | e         | es       
+    15: op        | ee        | fchdy    
+    16: otar      | eeo       | kaiir    
+    17: ote       | f         | keody    
+    18: p         | o         | key      
+    19: pd        | ofol      | ky       
+    20: q         | oiin      | lshedy   
+    21: qok       | okshd     | od       
+    22: qop       | ol        | odal     
+    23: qote      | olar      | okaiin   
+    24: r         | olchedy   | otaiin   
+    25: s         | olor      | otal     
+    26: saiir     | oly       | r        
+    27: sh        | ot        | raiin    
+    28: shek      | otch      | saiin    
+    29: t         | otchedy   | shdar    
+    30: y         | otey      | shey     
+    31: yk        | oto       | shy      
+    32: yp        | otol      | tam      
+    33: yshe      | qotar     | tchy     
+    34: ytar      | sheo      | tshdy    
+    35: yte       | to        | ty       
+  f66r.54:
+    qokeeody     qok (ring 1) + eeo (ring 2) + dy (ring 3)
+    qokeody      q (ring 1) + o (ring 2) + keody (ring 3)
+    qokeody      q (ring 1) + o (ring 2) + keody (ring 3)
+    qokar        qok (ring 1) + ar (ring 2)
+    sheky        sh (ring 1) + e (ring 2) + ky (ring 3)
+    qokeeody     qok (ring 1) + eeo (ring 2) + dy (ring 3)
+    okedy        ok (ring 1) + e (ring 2) + dy (ring 3)
+    kodary       k (ring 1) + o (ring 2) + dary (ring 3)
+  f66r.68:
+    saiir        saiir (ring 1)
+    ol           ol (ring 2)
+    daiin        daiin (ring 3)
+    daiin        daiin (ring 3)
+    dal          d (ring 1) + al (ring 2)
+    dol          d (ring 1) + ol (ring 2)
+    cheody       cheo (ring 2) + dy (ring 3)
+    daiiraly     not written
+    daiiral      not written
+    dolar        d (ring 1) + olar (ring 2)
+    shy          shy (ring 3)
+    dor          d (ring 1) + o (ring 2) + r (ring 3)
+
+$ machine.py fit --rings 3 --many
+3 free rings of 36 places, several readings allowed
+  solver: 619 (cannot exceed 630)
+  text: written 619 of 637, with a single reading 202; whole lines 53 of 68
+  random messages of 8 words read back as written: 0 of 200
+  strings the wheel can write in more than one way: 2560
+  ring 1: 36 items, of one sign 11, of two 17, longer 8
+  ring 2: 36 items, of one sign 14, of two 13, longer 9
+  ring 3: 36 items, of one sign 12, of two 7, longer 17
+  place: ring 1 | ring 2 | ...
+     0: a         | a         | aiiin    
+     1: ch        | al        | aiin     
+     2: cha       | ar        | aiir     
+     3: che       | chd       | al       
+     4: cho       | che       | am       
+     5: d         | d         | ar       
+     6: daiir     | dsheo     | chdy     
+     7: fch       | e         | chedy    
+     8: k         | ed        | chey     
+     9: kod       | edy       | chody    
+    10: l         | ee        | chy      
+    11: lk        | eo        | d        
+    12: o         | f         | dar      
+    13: ode       | k         | dy       
+    14: ofar      | kch       | edy      
+    15: ok        | kesh      | eeky     
+    16: oked      | l         | eody     
+    17: olk       | lpchd     | kaly     
+    18: ot        | of        | keedy    
+    19: otalo     | ok        | keey     
+    20: p         | ol        | key      
+    21: pch       | or        | ky       
+    22: qo        | ot        | m        
+    23: qok       | p         | o        
+    24: qote      | pche      | od       
+    25: r         | pchee     | odaiin   
+    26: sch       | s         | ody      
+    27: so        | sh        | oiin     
+    28: sh        | she       | ol       
+    29: shd       | shee      | or       
+    30: she       | sheod     | r        
+    31: t         | t         | s        
+    32: to        | tch       | shedy    
+    33: y         | x         | teey     
+    34: yk        | y         | tshdy    
+    35: yt        | ypch      | y        
+  f66r.54:
+    qokeeody     qok (ring 1) + e (ring 2) + eody (ring 3)   or   qok (ring 1) + ee (ring 2) + ody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)   or   qo (ring 1) + k (ring 2) + eody (ring 3)   or   qok (ring 1) + e (ring 2) + ody (ring 3)   or   qok (ring 1) + eo (ring 2) + dy (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)   or   qo (ring 1) + k (ring 2) + eody (ring 3)   or   qok (ring 1) + e (ring 2) + ody (ring 3)   or   qok (ring 1) + eo (ring 2) + dy (ring 3)
+    qokar        qok (ring 1) + ar (ring 2)   or   qok (ring 1) + ar (ring 3)   or   qo (ring 1) + k (ring 2) + ar (ring 3)
+    sheky        she (ring 1) + ky (ring 3)   or   she (ring 2) + ky (ring 3)   or   sh (ring 1) + e (ring 2) + ky (ring 3)   or   she (ring 1) + k (ring 2) + y (ring 3)
+    qokeeody     qok (ring 1) + e (ring 2) + eody (ring 3)   or   qok (ring 1) + ee (ring 2) + ody (ring 3)
+    okedy        ok (ring 1) + edy (ring 2)   or   ok (ring 1) + edy (ring 3)   or   ok (ring 2) + edy (ring 3)   or   oked (ring 1) + y (ring 2)   or   oked (ring 1) + y (ring 3)   or   o (ring 1) + k (ring 2) + edy (ring 3)   or   ok (ring 1) + e (ring 2) + dy (ring 3)   or   ok (ring 1) + ed (ring 2) + y (ring 3)
+    kodary       kod (ring 1) + ar (ring 2) + y (ring 3)
+  f66r.68:
+    saiir        s (ring 2) + aiir (ring 3)
+    ol           ol (ring 2)   or   ol (ring 3)   or   o (ring 1) + l (ring 2)
+    daiin        d (ring 1) + aiin (ring 3)   or   d (ring 2) + aiin (ring 3)
+    daiin        d (ring 1) + aiin (ring 3)   or   d (ring 2) + aiin (ring 3)
+    dal          d (ring 1) + al (ring 2)   or   d (ring 1) + al (ring 3)   or   d (ring 2) + al (ring 3)
+    dol          d (ring 1) + ol (ring 2)   or   d (ring 1) + ol (ring 3)   or   d (ring 2) + ol (ring 3)
+    cheody       ch (ring 1) + eody (ring 3)   or   che (ring 1) + ody (ring 3)   or   che (ring 2) + ody (ring 3)   or   ch (ring 1) + e (ring 2) + ody (ring 3)   or   ch (ring 1) + eo (ring 2) + dy (ring 3)
+    daiiraly     daiir (ring 1) + al (ring 2) + y (ring 3)
+    daiiral      daiir (ring 1) + al (ring 2)   or   daiir (ring 1) + al (ring 3)
+    dolar        d (ring 1) + ol (ring 2) + ar (ring 3)
+    shy          sh (ring 1) + y (ring 2)   or   sh (ring 1) + y (ring 3)   or   sh (ring 2) + y (ring 3)
+    dor          d (ring 1) + or (ring 2)   or   d (ring 1) + or (ring 3)   or   d (ring 2) + or (ring 3)
+
+$ machine.py fit --rings 2
+2 free rings of 36 places, single reading
+  solver: 454 (the best, proved)
+  text: written 454 of 637, with a single reading 454; whole lines 4 of 68
+  random messages of 8 words read back as written: 179 of 200
+  strings the wheel can write in more than one way: 1
+  ring 1: 36 items, of one sign 6, of two 15, longer 15
+  ring 2: 36 items, of one sign 9, of two 9, longer 18
+  place: ring 1 | ring 2 | ...
+     0: chee      | aiin     
+     1: chek      | aiir     
+     2: cheo      | al       
+     3: chk       | aldy     
+     4: cho       | aly      
+     5: chtch     | am       
+     6: daiir     | ar       
+     7: dal       | arar     
+     8: dar       | chdy     
+     9: dol       | chedy    
+    10: dor       | chees    
+    11: k         | chey     
+    12: l         | chol     
+    13: lk        | chy      
+    14: lshe      | d        
+    15: ok        | daiin    
+    16: olk       | dam      
+    17: opch      | dy       
+    18: ot        | edy      
+    19: p         | eedy     
+    20: qo        | eeody    
+    21: qok       | ees      
+    22: qoksh     | eey      
+    23: qop       | eody     
+    24: qot       | eol      
+    25: r         | ey       
+    26: s         | fchdy    
+    27: shd       | fol      
+    28: she       | o        
+    29: shek      | odaiin   
+    30: sho       | ody      
+    31: shol      | ol       
+    32: sht       | or       
+    33: t         | oraiin   
+    34: yk        | r        
+    35: yt        | y        
+  f66r.54:
+    qokeeody     qok (ring 1) + eeody (ring 2)
+    qokeody      qok (ring 1) + eody (ring 2)
+    qokeody      qok (ring 1) + eody (ring 2)
+    qokar        qok (ring 1) + ar (ring 2)
+    sheky        shek (ring 1) + y (ring 2)
+    qokeeody     qok (ring 1) + eeody (ring 2)
+    okedy        ok (ring 1) + edy (ring 2)
+    kodary       not written
+  f66r.68:
+    saiir        s (ring 1) + aiir (ring 2)
+    ol           ol (ring 2)
+    daiin        daiin (ring 2)
+    daiin        daiin (ring 2)
+    dal          dal (ring 1)
+    dol          dol (ring 1)
+    cheody       cheo (ring 1) + dy (ring 2)
+    daiiraly     daiir (ring 1) + aly (ring 2)
+    daiiral      daiir (ring 1) + al (ring 2)
+    dolar        dol (ring 1) + ar (ring 2)
+    shy          not written
+    dor          dor (ring 1)
+
+$ machine.py fit --rings 2 --many
+2 free rings of 36 places, several readings allowed
+  solver: 479 (the best, proved)
+  text: written 479 of 637, with a single reading 348; whole lines 7 of 68
+  random messages of 8 words read back as written: 38 of 200
+  strings the wheel can write in more than one way: 47
+  ring 1: 36 items, of one sign 10, of two 13, longer 13
+  ring 2: 36 items, of one sign 9, of two 12, longer 15
+  place: ring 1 | ring 2 | ...
+     0: ch        | aiin     
+     1: che       | aiir     
+     2: chee      | al       
+     3: chek      | aldy     
+     4: chk       | aly      
+     5: chtch     | am       
+     6: d         | ar       
+     7: daiir     | arar     
+     8: dal       | chdy     
+     9: k         | chedy    
+    10: l         | cheo     
+    11: lk        | chey     
+    12: ok        | chy      
+    13: ol        | d        
+    14: olke      | daiin    
+    15: opch      | daiir    
+    16: ot        | dar      
+    17: p         | dy       
+    18: qod       | edy      
+    19: qok       | eedy     
+    20: qokee     | eey      
+    21: qoksh     | eody     
+    22: qop       | eol      
+    23: qot       | ey       
+    24: r         | ky       
+    25: s         | o        
+    26: sh        | od       
+    27: shd       | odaiin   
+    28: she       | ody      
+    29: shek      | ol       
+    30: sht       | or       
+    31: t         | oraiin   
+    32: y         | pchdy    
+    33: yk        | s        
+    34: ykee      | shedy    
+    35: yt        | y        
+  f66r.54:
+    qokeeody     qokee (ring 1) + ody (ring 2)
+    qokeody      qok (ring 1) + eody (ring 2)
+    qokeody      qok (ring 1) + eody (ring 2)
+    qokar        qok (ring 1) + ar (ring 2)
+    sheky        she (ring 1) + ky (ring 2)   or   shek (ring 1) + y (ring 2)
+    qokeeody     qokee (ring 1) + ody (ring 2)
+    okedy        ok (ring 1) + edy (ring 2)
+    kodary       not written
+  f66r.68:
+    saiir        s (ring 1) + aiir (ring 2)
+    ol           ol (ring 1)   or   ol (ring 2)
+    daiin        daiin (ring 2)   or   d (ring 1) + aiin (ring 2)
+    daiin        daiin (ring 2)   or   d (ring 1) + aiin (ring 2)
+    dal          dal (ring 1)   or   d (ring 1) + al (ring 2)
+    dol          d (ring 1) + ol (ring 2)
+    cheody       ch (ring 1) + eody (ring 2)   or   che (ring 1) + ody (ring 2)
+    daiiraly     daiir (ring 1) + aly (ring 2)
+    daiiral      daiir (ring 1) + al (ring 2)
+    dolar        not written
+    shy          sh (ring 1) + y (ring 2)
+    dor          d (ring 1) + or (ring 2)
+
+$ machine.py plant --rings 3 --seconds 30
+3 free rings of 36 places, single reading
+  solver: 543 (cannot exceed 617)
+  planted text, hidden wheel: written 637 of 637, with a single reading 637; whole lines 68 of 68
+  solver: 637 (the best, proved)
+  planted text, wheel found: written 637 of 637, with a single reading 637; whole lines 68 of 68
+  check: passes
+
+$ machine.py unseen --rings 3
+3 free rings of 36 places, single reading
+  solver: 289 (cannot exceed 291)
+  seen, 34 lines: written 289 of 312, with a single reading 289; whole lines 16 of 34
+  unseen, 34 lines: written 223 of 325, with a single reading 210; whole lines 1 of 34
+
+$ machine.py unseen --rings 3 --many
+3 free rings of 36 places, several readings allowed
+  solver: 307 (the best, proved)
+  seen, 34 lines: written 307 of 312, with a single reading 100; whole lines 30 of 34
+  unseen, 34 lines: written 257 of 325, with a single reading 73; whole lines 6 of 34
+
+$ machine.py others --rings 3 --reading zl
+3 free rings of 36 places, single reading
+  solver: 555 (cannot exceed 618)
+  clean prose: written 555 of 637, with a single reading 555; whole lines 19 of 68
+  rest of the B prose (zl), 81 leaves: written 17447 of 22504, with a single reading 17133; whole lines 316 of 2382
+
+$ machine.py others --rings 3 --reading it
+3 free rings of 36 places, single reading
+  solver: 568 (cannot exceed 617)
+  clean prose: written 568 of 637, with a single reading 568; whole lines 27 of 68
+  rest of the B prose (it), 80 leaves: written 17597 of 22151, with a single reading 17478; whole lines 366 of 2370
+
+$ machine.py others --rings 3 --many --reading zl
+3 free rings of 36 places, several readings allowed
+  solver: 618 (cannot exceed 630)
+  clean prose: written 618 of 637, with a single reading 208; whole lines 54 of 68
+  rest of the B prose (zl), 81 leaves: written 19634 of 22504, with a single reading 5727; whole lines 756 of 2382
+
+$ machine.py latin --rings 3
+3 free rings of 36 places, single reading
+  solver: 441 (cannot exceed 456)
+  Latin, the first words in lines of the same lengths: written 441 of 637, with a single reading 441; whole lines 4 of 68
+  Latin, the words after them: written 7949 of 22504, with a single reading 7766; whole lines 0 of 1
+
+$ machine.py latin --rings 3 --many
+3 free rings of 36 places, several readings allowed
+  solver: 441 (cannot exceed 521)
+  Latin, the first words in lines of the same lengths: written 441 of 637, with a single reading 298; whole lines 3 of 68
+  Latin, the words after them: written 8344 of 22504, with a single reading 4176; whole lines 0 of 1

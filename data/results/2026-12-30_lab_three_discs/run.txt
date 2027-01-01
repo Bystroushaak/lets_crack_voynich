@@ -1,0 +1,490 @@
+$ machine.py floor
+prose: 68 lines, 637 words, 410 different
+  the 108 commonest whole words write 335
+
+$ machine.py fit --layout 1|2|3
+text: 3 rings of 36 places, held together for a line: 1|2|3
+  step 1, items picked, places not yet decided: 615
+  words written: 615 of 637 (best not proved)
+  place: ring 1 | ring 2 | ...
+     0: a         | a         | aiiin    
+     1: ch        | al        | aiin     
+     2: che       | ar        | aiir     
+     3: cheo      | ch        | al       
+     4: cho       | che       | aldy     
+     5: d         | d         | am       
+     6: daiir     | dsheo     | ar       
+     7: k         | e         | chdy     
+     8: kche      | eeod      | chedy    
+     9: ke        | ekee      | chy      
+    10: kod       | f         | d        
+    11: l         | fch       | daiin    
+    12: lk        | k         | daiir    
+    13: o         | kch       | dal      
+    14: ok        | kee       | dam      
+    15: oked      | kesh      | dar      
+    16: olke      | l         | dy       
+    17: ot        | odee      | eedy     
+    18: p         | ofar      | em       
+    19: qo        | oiin      | eod      
+    20: qok       | ol        | eody     
+    21: qote      | olk       | es       
+    22: r         | olpchd    | ey       
+    23: ro        | or        | kaly     
+    24: s         | p         | ky       
+    25: so        | pch       | o        
+    26: sh        | pche      | odaiin   
+    27: shdy      | sh        | ody      
+    28: she       | she       | ol       
+    29: sheo      | shee      | or       
+    30: sho       | sheo      | s        
+    31: t         | shold     | saiin    
+    32: to        | t         | shedy    
+    33: y         | tch       | teey     
+    34: yk        | x         | tshdy    
+    35: yt        | y         | y        
+  f66r.54: turns of the held rings {}
+    qokeeody     qo (ring 1) + kee (ring 2) + ody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokar        qok (ring 1) + ar (ring 2)
+    sheky        she (ring 1) + ky (ring 3)
+    qokeeody     qo (ring 1) + kee (ring 2) + ody (ring 3)
+    okedy        oked (ring 1) + y (ring 2)
+    kodary       kod (ring 1) + ar (ring 2) + y (ring 3)
+  f85r1.11: turns of the held rings {}
+    pdar         p (ring 1) + dar (ring 3)
+    ol           ol (ring 2)
+    shdaiir      sh (ring 1) + daiir (ring 3)
+    qopcheedy    qo (ring 1) + pch (ring 2) + eedy (ring 3)
+    dal          dal (ring 3)
+    chdal        ch (ring 1) + dal (ring 3)
+    chor         ch (ring 1) + or (ring 2)
+    shefshoro    not written
+    raiin        r (ring 1) + aiin (ring 3)
+    dolor        d (ring 1) + ol (ring 2) + or (ring 3)
+    aiin         aiin (ring 3)
+    opakam       not written
+
+$ machine.py plant --layout 12|3
+planted text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 637
+  step 2, the same items placed under the layout: 637
+  step 3, with the 60 commonest items of each ring on offer: 279
+  words written: 637 of 637 (best not proved)
+  check: passes (the hidden wheel writes 637)
+
+$ machine.py plant --layout 12|3 --dealt 1
+planted text dealt, draw 1: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 601
+  step 2, the same items placed under the layout: 338
+  step 3, with the 60 commonest items of each ring on offer: 246
+  words written: 353 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 563
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 564 of 637 (best not proved)
+  place: ring 1 | ring 2 | ...
+     0: ch        | shold     | y        
+     1: lk        | she       | tshdy    
+     2: s         | e         | teey     
+     3: ok        | al        | sheody   
+     4: qok       | t         | shedy    
+     5: ofar      | sheod     | or       
+     6: qo        | o         | ol       
+     7: p         | teol      | ody      
+     8: yshee     | ak        | o        
+     9: yt        | ol        | lkeedy   
+    10: ot        | ee        | ky       
+    11: cho       | d         | key      
+    12: o         | otch      | keey     
+    13: l         | pch       | ey       
+    14: ol        | oiin      | es       
+    15: y         | s         | eody     
+    16: t         | sh        | em       
+    17: she       | kesh      | eeky     
+    18: dal       | ke        | edy      
+    19: qokee     | a         | ed       
+    20: shdy      | l         | dy       
+    21: k         | or        | dar      
+    22: che       | f         | daiir    
+    23: cha       | p         | daiin    
+    24: sh        | y         | d        
+    25: fch       | sht       | chy      
+    26: shek      | ed        | chody    
+    27: daiir     | tch       | chedy    
+    28: shd       | pche      | chdy     
+    29: r         | eeod      | chdal    
+    30: to        | qop       | ar       
+    31: qot       | che       | am       
+    32: op        | ar        | al       
+    33: d         | odee      | aiir     
+    34: yk        | k         | aiin     
+    35: sho       | kch       | aiiin    
+  f66r.54: turns of the held rings {1: 0}
+    qokeeody     qokee (ring 1) + ody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokar        qok (ring 1) + ar (ring 3)
+    sheky        she (ring 1) + ky (ring 3)
+    qokeeody     qokee (ring 1) + ody (ring 3)
+    okedy        ok (ring 1) + edy (ring 3)
+    kodary       not written
+  f85r1.11: turns of the held rings {1: 24}
+    pdar         p (ring 1) + dar (ring 3)
+    ol           ol (ring 1)
+    shdaiir      sh (ring 1) + daiir (ring 3)
+    qopcheedy    not written
+    dal          dal (ring 1)
+    chdal        chdal (ring 3)
+    chor         ch (ring 1) + or (ring 3)
+    shefshoro    not written
+    raiin        r (ring 1) + aiin (ring 3)
+    dolor        d (ring 1) + ol (ring 2) + or (ring 3)
+    aiin         aiin (ring 3)
+    opakam       op (ring 1) + ak (ring 2) + am (ring 3)
+
+$ machine.py fit --layout 12|3 --dealt 1
+dealt text, draw 1: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 530
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 536 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3 --dealt 2
+dealt text, draw 2: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 542
+  step 3, with the 60 commonest items of each ring on offer: 446
+  words written: 547 of 637 (best not proved)
+
+$ machine.py plant --layout 1|23
+planted text: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 637
+  step 2, the same items placed under the layout: 357
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 383 of 637 (best not proved)
+  check: FAILS (the hidden wheel writes 637)
+
+$ machine.py plant --layout 1|23 --dealt 1
+planted text dealt, draw 1: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 318
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 352 of 637 (best not proved)
+
+$ machine.py fit --layout 1|23
+text: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 543
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 553 of 637 (best not proved)
+  place: ring 1 | ring 2 | ...
+     0: a         | dald      | dary     
+     1: yke       | t         | or       
+     2: yk        | oraiin    | dy       
+     3: y         | s         | oiin     
+     4: to        | pch       | ey       
+     5: t         | pche      | ody      
+     6: sho       | a         | key      
+     7: shet      | p         | chedy    
+     8: sheo      | kar       | eody     
+     9: shek      | kch       | al       
+    10: sh        | tch       | eedy     
+    11: s         | she       | d        
+    12: r         | or        | ety      
+    13: qote      | k         | keey     
+    14: qot       | x         | eeky     
+    15: qop       | shee      | aiin     
+    16: qoke      | chof      | o        
+    17: qok       | eeo       | dal      
+    18: qo        | e         | shedy    
+    19: p         | odee      | ky       
+    20: ote       | o         | ar       
+    21: ot        | tar       | lkeedy   
+    22: ol        | ke        | eol      
+    23: ok        | dsheo     | tshdy    
+    24: ofar      | ol        | em       
+    25: o         | efch      | aiiin    
+    26: l         | aiir      | daiir    
+    27: ke        | ar        | es       
+    28: k         | ch        | ol       
+    29: fch       | y         | dar      
+    30: dal       | l         | y        
+    31: d         | sh        | am       
+    32: cho       | d         | chdy     
+    33: cheo      | al        | chey     
+    34: che       | f         | chy      
+    35: ch        | che       | daiin    
+  f66r.54: turns of the held rings {2: 20}
+    qokeeody     qoke (ring 1) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokar        qo (ring 1) + kar (ring 2)
+    sheky        shek (ring 1) + y (ring 2)
+    qokeeody     qoke (ring 1) + eody (ring 3)
+    okedy        o (ring 1) + ke (ring 2) + dy (ring 3)
+    kodary       k (ring 1) + o (ring 2) + dary (ring 3)
+  f85r1.11: turns of the held rings {2: 18}
+    pdar         p (ring 1) + dar (ring 3)
+    ol           ol (ring 1)
+    shdaiir      sh (ring 1) + daiir (ring 3)
+    qopcheedy    qop (ring 1) + ch (ring 2) + eedy (ring 3)
+    dal          dal (ring 1)
+    chdal        ch (ring 1) + dal (ring 3)
+    chor         ch (ring 1) + or (ring 2)
+    shefshoro    not written
+    raiin        r (ring 1) + aiin (ring 3)
+    dolor        not written
+    aiin         aiin (ring 3)
+    opakam       not written
+
+$ machine.py fit --layout 1|23 --dealt 1
+dealt text, draw 1: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 508
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 512 of 637 (best not proved)
+
+$ machine.py fit --layout 1|23 --dealt 2
+dealt text, draw 2: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 506
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 520 of 637 (best not proved)
+
+$ machine.py plant --layout 13|2
+planted text: 3 rings of 36 places, held together for a line: 13|2
+  step 1, items picked, places not yet decided: 637
+  step 2, the same items placed under the layout: 359
+  step 3, with the 60 commonest items of each ring on offer: 232
+  words written: 385 of 637 (best not proved)
+  check: FAILS (the hidden wheel writes 637)
+
+$ machine.py plant --layout 13|2 --dealt 1
+planted text dealt, draw 1: 3 rings of 36 places, held together for a line: 13|2
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 337
+  step 3, with the 60 commonest items of each ring on offer: 239
+  words written: 358 of 637 (best not proved)
+
+$ machine.py fit --layout 13|2
+text: 3 rings of 36 places, held together for a line: 13|2
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 489
+  step 3, with the 60 commonest items of each ring on offer: 381
+  words written: 497 of 637 (best not proved)
+  place: ring 1 | ring 2 | ...
+     0: ch        | y         | eody     
+     1: s         | x         | tshdy    
+     2: yke       | tch       | aiiin    
+     3: pd        | t         | daiin    
+     4: cho       | shol      | teey     
+     5: ofar      | shof      | edy      
+     6: p         | sheod     | ky       
+     7: k         | she       | kar      
+     8: che       | sh        | am       
+     9: qoksh     | pchey     | aiin     
+    10: cheo      | pchee     | daiir    
+    11: qoke      | pch       | chy      
+    12: qot       | p         | ol       
+    13: cha       | ot        | fol      
+    14: o         | or        | fchdy    
+    15: qo        | ol        | oiin     
+    16: ke        | ok        | ey       
+    17: shek      | odee      | d        
+    18: qok       | o         | y        
+    19: l         | lke       | chdy     
+    20: yp        | l         | s        
+    21: t         | kch       | dy       
+    22: she       | k         | or       
+    23: ok        | fch       | dal      
+    24: q         | eeo       | ety      
+    25: ol        | ee        | al       
+    26: d         | e         | oly      
+    27: to        | dal       | em       
+    28: daiiral   | d         | o        
+    29: ot        | chof      | ody      
+    30: yt        | che       | ar       
+    31: r         | ch        | chedy    
+    32: y         | ar        | keey     
+    33: sh        | al        | dar      
+    34: chol      | aiir      | dary     
+    35: oted      | a         | shedy    
+  f66r.54: turns of the held rings {2: 18}
+    qokeeody     qok (ring 1) + e (ring 2) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokeody      qok (ring 1) + eody (ring 3)
+    qokar        qok (ring 1) + ar (ring 2)
+    sheky        she (ring 2) + ky (ring 3)
+    qokeeody     qok (ring 1) + e (ring 2) + eody (ring 3)
+    okedy        ok (ring 1) + edy (ring 3)
+    kodary       not written
+  f85r1.11: turns of the held rings {2: 4}
+    pdar         p (ring 2) + dar (ring 3)
+    ol           ol (ring 1)
+    shdaiir      sh (ring 2) + daiir (ring 3)
+    qopcheedy    not written
+    dal          dal (ring 2)
+    chdal        ch (ring 1) + dal (ring 2)
+    chor         ch (ring 1) + or (ring 2)
+    shefshoro    not written
+    raiin        not written
+    dolor        d (ring 1) + ol (ring 2) + or (ring 3)
+    aiin         aiin (ring 3)
+    opakam       not written
+
+$ machine.py fit --layout 13|2 --dealt 1
+dealt text, draw 1: 3 rings of 36 places, held together for a line: 13|2
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 487
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 498 of 637 (best not proved)
+
+$ machine.py fit --layout 13|2 --dealt 2
+dealt text, draw 2: 3 rings of 36 places, held together for a line: 13|2
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 494
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 508 of 637 (best not proved)
+
+$ machine.py plant --layout 123
+planted text: 3 rings of 36 places, held together for a line: 123
+  step 1, items picked, places not yet decided: 637
+  step 2, the same items placed under the layout: 28
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 184 of 637 (best not proved)
+  check: FAILS (the hidden wheel writes 637)
+
+$ machine.py plant --layout 123 --dealt 1
+planted text dealt, draw 1: 3 rings of 36 places, held together for a line: 123
+  step 1, items picked, places not yet decided: 573
+  step 2, the same items placed under the layout: 30
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 173 of 637 (best not proved)
+
+$ machine.py fit --layout 123
+text: 3 rings of 36 places, held together for a line: 123
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 145
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 303 of 637 (best not proved)
+  place: ring 1 | ring 2 | ...
+     0: ch        | raiin     | y        
+     1: o         | oiin      | tshdy    
+     2: ol        | ch        | tar      
+     3: che       | tch       | shedy    
+     4: sh        | t         | or       
+     5: l         | ot        | ol       
+     6: qo        | p         | ody      
+     7: q         | olpchd    | o        
+     8: qok       | ed        | ky       
+     9: k         | e         | key      
+    10: y         | ar        | ey       
+    11: ypch      | sht       | es       
+    12: shd       | k         | eol      
+    13: cha       | ok        | eody     
+    14: opch      | she       | eod      
+    15: pd        | sh        | em       
+    16: d         | olke      | eey      
+    17: shof      | l         | eeky     
+    18: daiir     | ol        | eedy     
+    19: ofar      | y         | edy      
+    20: ot        | che       | dy       
+    21: ok        | s         | dar      
+    22: dal       | eeo       | dal      
+    23: to        | fch       | daiir    
+    24: qote      | or        | daiin    
+    25: chkch     | pche      | d        
+    26: t         | ek        | chy      
+    27: yke       | odee      | chey     
+    28: s         | kar       | chedy    
+    29: p         | chof      | chdy     
+    30: ke        | shkch     | ar       
+    31: qop       | al        | am       
+    32: qoke      | sheo      | al       
+    33: r         | ka        | aiir     
+    34: she       | od        | aiiin    
+    35: yt        | of        | aiin     
+  f66r.54: turns of the held rings {1: 23, 2: 26}
+    qokeeody     qoke (ring 1) + e (ring 2) + ody (ring 3)
+    qokeody      qoke (ring 1) + ody (ring 3)
+    qokeody      qoke (ring 1) + ody (ring 3)
+    qokar        not written
+    sheky        she (ring 1) + ky (ring 3)
+    qokeeody     qoke (ring 1) + e (ring 2) + ody (ring 3)
+    okedy        not written
+    kodary       not written
+  f85r1.11: turns of the held rings {1: 1, 2: 17}
+    pdar         not written
+    ol           ol (ring 1)
+    shdaiir      sh (ring 1) + daiir (ring 3)
+    qopcheedy    not written
+    dal          dal (ring 1)
+    chdal        ch (ring 2) + dal (ring 3)
+    chor         not written
+    shefshoro    not written
+    raiin        raiin (ring 2)
+    dolor        not written
+    aiin         aiin (ring 3)
+    opakam       not written
+
+$ machine.py fit --layout 123 --dealt 1
+dealt text, draw 1: 3 rings of 36 places, held together for a line: 123
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 139
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 298 of 637 (best not proved)
+[exit 124]
+
+$ machine.py fit --layout 123 --dealt 2
+dealt text, draw 2: 3 rings of 36 places, held together for a line: 123
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 140
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 302 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3 --dealt 1 --kept
+dealt text, repeats kept, draw 1: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 531
+  step 3, with the 60 commonest items of each ring on offer: 434
+  words written: 541 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3 --dealt 2 --kept
+dealt text, repeats kept, draw 2: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 533
+  step 3, with the 60 commonest items of each ring on offer: 441
+  words written: 536 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3 --dealt 3 --kept
+dealt text, repeats kept, draw 3: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 530
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 533 of 637 (best not proved)
+
+$ machine.py fit --layout 12|3 --dealt 4 --kept
+dealt text, repeats kept, draw 4: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 528
+  step 3, with the 60 commonest items of each ring on offer: 429
+  words written: 531 of 637 (best not proved)
+
+$ machine.py fit --layout 1|23 --dealt 1 --kept
+dealt text, repeats kept, draw 1: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 517
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 523 of 637 (best not proved)
+
+$ machine.py fit --layout 1|23 --dealt 2 --kept
+dealt text, repeats kept, draw 2: 3 rings of 36 places, held together for a line: 1|23
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 500
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 513 of 637 (best not proved)

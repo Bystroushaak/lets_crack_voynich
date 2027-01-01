@@ -1,0 +1,470 @@
+$ machine.py line
+f66r.54, shape outer:
+  qokeeody   1 letters
+      r1 qok|ar + r4 ot|eeody  turn   -29.8  dial of disc 4 on @170;
+  qokeody    1 letters
+      r1 qok|ar + r4 ote|eody  turn   -31.0  dial of disc 4 on @170;
+  qokeody    1 letters
+      r1 qok|ar + r4 ote|eody  turn   -31.0  dial of disc 4 on @170;
+  qokar      4 letters
+      r1 qok|ar + r3 dked|ar  turn  +169.9  dial of disc 3 on @170;
+      r1 qok|ar + r3 ted|ar  turn   +11.7  dial of disc 3 on o
+      r1 qok|ar + r4 |ar  turn  +140.4  dial of disc 4 on f
+      r1 qok|ar + r4 teod|ar  turn   +36.2  dial of disc 4 on m
+  sheky      3 letters
+      r1 sh| + r4 sh|eky  turn  -176.4  dial of disc 4 on @172;
+      r1 sh|keal + r4 sh|eky  turn   +26.9  dial of disc 4 on x
+      r1 sh|er + r4 sh|eky  turn   +57.1  dial of disc 4 on t
+      r1 she|r + r4 she|ky  turn   +55.9  dial of disc 4 on t
+  qokeeody   1 letters
+      r1 qok|ar + r4 ot|eeody  turn   -29.8  dial of disc 4 on @170;
+  okedy      3 letters
+      r1 oke|es + r4 oteeo|dy  turn   +83.9  dial of disc 4 on y
+      r1 oke|y + r4 oteeo|dy  turn  +122.1  dial of disc 4 on x
+      r1 oke|ey + r4 oteeo|dy  turn   -56.7  dial of disc 4 on m
+  kodary     0 letters: not written
+
+$ machine.py text --deals 200
+shape outer, pieces of at least 1, clean prose: 637 words
+  written in the shape                         drawn    229; dealt mean    229.0, 229 to 229; dealt >= drawn on 200 of 200
+  read as one letter                           drawn     41; dealt mean     41.2, 38 to 50; dealt >= drawn on 121 of 200
+  one letter if the disc is known              drawn     52; dealt mean     51.9, 47 to 61; dealt >= drawn on 98 of 200
+   14 daiin        22  d3:o d3:d d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:
+   13 ol           30  d3:l d3:d d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:
+    9 dar          27  d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@171; d3:y d3:e d3:@172; d4:l d4:r d4:v d4:k d4:m d4
+    9 shedy         1  d4:x
+    7 okedy         3  d4:x d4:m d4:y
+    7 dal          23  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:e d3:@172; d4:d d4:k d4:m d4:f d4:
+    7 shey         12  d3:v d3:m d3:f d3:@169;v d3:t d3:@170; d3:y d3:@172; d4:x d4:@169;v d4:e d4:@172;
+    7 or           25  d3:o d3:d d3:x d3:k d3:m d3:@169;v d3:t d3:s d3:@171; d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:x d4:k d4:f d4
+    6 otedy         1  d4:x
+    5 qoky         10  d3:v d3:@169;v d3:@170; d3:@171; d4:l d4:r d4:t d4:@171; d4:y d4:e
+    5 sheol         3  d3:l d3:v d3:t
+    4 qokeody       1  d4:@170;
+    4 qokar         4  d3:o d3:@170; d4:m d4:f
+    4 okaiin       16  d3:l d3:r d3:x d3:k d3:m d3:f d3:s d3:@170; d3:@171; d3:y d3:e d4:l d4:f d4:@169;v d4:y d4:e
+    4 okar         16  d3:l d3:r d3:v d3:f d3:@169;v d3:@170; d3:@171; d3:y d4:l d4:d d4:v d4:k d4:f d4:t d4:@170; d4:y
+    4 otar          8  d3:d d3:@169;v d3:@170; d3:@171; d4:v d4:k d4:t d4:s
+    3 qokal         4  d3:m d3:@169;v d3:e d4:l
+    3 okeody        5  d4:x d4:k d4:f d4:@171; d4:e
+    3 dol           8  d3:l d3:x d3:k d3:m d3:@169;v d3:@170; d3:@171; d3:y
+    3 shor          3  d3:x d3:t d3:e
+    3 daly          9  d3:o d3:r d3:x d3:@170; d4:o d4:x d4:m d4:t d4:@170;
+    3 dor           9  d3:o d3:l d3:d d3:x d3:@169;v d3:t d3:s d3:@170; d3:e
+    3 keody         2  d4:v d4:x
+    3 oteody        2  d4:k d4:@170;
+    3 lchey         2  d3:v d3:@172;
+
+$ machine.py text --deals 200 --least 2
+shape outer, pieces of at least 2, clean prose: 637 words
+  written in the shape                         drawn     85; dealt mean     85.0, 85 to 85; dealt >= drawn on 200 of 200
+  read as one letter                           drawn     56; dealt mean     56.2, 56 to 63; dealt >= drawn on 200 of 200
+  one letter if the disc is known              drawn     59; dealt mean     59.2, 59 to 66; dealt >= drawn on 200 of 200
+    9 shedy         1  d4:x
+    7 okedy         3  d4:x d4:m d4:y
+    6 otedy         1  d4:x
+    5 qoky          1  d4:e
+    5 sheol         1  d3:t
+    4 qokeody       1  d4:@170;
+    3 okeody        5  d4:x d4:k d4:f d4:@171; d4:e
+    3 oteody        2  d4:k d4:@170;
+
+$ machine.py text --deals 200 --shape inner
+shape inner, pieces of at least 1, clean prose: 637 words
+  written in the shape                         drawn    230; dealt mean    230.0, 230 to 230; dealt >= drawn on 200 of 200
+  read as one letter                           drawn     11; dealt mean     12.7, 11 to 26; dealt >= drawn on 200 of 200
+  one letter if the disc is known              drawn     28; dealt mean     31.0, 28 to 59; dealt >= drawn on 200 of 200
+   14 daiin        16  d3:o d3:l d3:r d3:v d3:k d3:f d3:@169;v d3:s d3:@171; d3:@172; d4:l d4:v d4:m d4:f d4:s d4:y
+   13 ol           23  d3:o d3:r d3:v d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:y d3:e d3:@172; d4:o d4:v d4:x d4:k d4:@169;v d4
+    9 dar          20  d3:o d3:l d3:d d3:r d3:v d3:x d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d4:o d4:r d4:f d4:s d4:@171; d4:y d4:
+    9 shedy         4  d3:x d3:@172; d4:@169;v d4:@170;
+    8 chedy         9  d3:o d3:l d3:d d3:v d3:k d3:m d3:@170; d3:@171; d3:e
+    7 okedy         2  d3:o d3:@170;
+    7 dal          26  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:d d4:v d4:
+    7 shey         19  d3:o d3:r d3:v d3:x d3:@169;v d3:s d3:@171; d3:y d3:e d3:@172; d4:l d4:k d4:m d4:@169;v d4:t d4:s d4:@170; d4:
+    7 or           22  d3:o d3:l d3:d d3:r d3:v d3:x d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:l d4:k d4:f d4:t d4:s d4:
+    6 otedy         4  d3:x d3:t d4:x d4:f
+    5 chdy          4  d3:l d3:f d3:@170; d3:y
+    5 sheol         2  d3:s d4:o
+    4 okaiin        2  d3:o d3:@169;v
+    4 okar         11  d3:d d3:x d3:m d3:f d3:@169;v d3:t d3:@171; d3:@172; d4:r d4:x d4:@170;
+    4 otar         11  d3:o d3:m d3:@169;v d3:t d3:@170; d3:@172; d4:r d4:k d4:m d4:@170; d4:y
+    3 okeody        1  d3:@170;
+    3 dol           9  d3:o d3:l d3:k d3:@169;v d3:@171; d3:@172; d4:l d4:@170; d4:y
+    3 daly         13  d3:r d3:v d3:k d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:e d3:@172; d4:t d4:@171;
+    3 oteody        2  d3:v d4:v
+    3 cheey         6  d3:o d3:@169;v d3:t d3:s d3:y d3:e
+
+$ machine.py text --deals 200 --shape inner --least 2
+shape inner, pieces of at least 2, clean prose: 637 words
+  written in the shape                         drawn     79; dealt mean     79.0, 79 to 79; dealt >= drawn on 200 of 200
+  read as one letter                           drawn     10; dealt mean     11.0, 10 to 22; dealt >= drawn on 200 of 200
+  one letter if the disc is known              drawn     22; dealt mean     23.9, 22 to 46; dealt >= drawn on 200 of 200
+    9 shedy         4  d3:x d3:@172; d4:@169;v d4:@170;
+    8 chedy         4  d3:l d3:m d3:@170; d3:@171;
+    7 okedy         2  d3:o d3:@170;
+    6 otedy         4  d3:x d3:t d4:x d4:f
+    5 sheol         2  d3:s d4:o
+    3 okeody        1  d3:@170;
+    3 oteody        2  d3:v d4:v
+    3 cheey         5  d3:o d3:@169;v d3:t d3:s d3:e
+
+$ machine.py text --deals 50 --rest zl
+shape outer, pieces of at least 1, zl: 22504 words
+  written in the shape                         drawn   7501; dealt mean   7501.0, 7501 to 7501; dealt >= drawn on 50 of 50
+  read as one letter                           drawn   1164; dealt mean   1182.6, 1103 to 1316; dealt >= drawn on 33 of 50
+  one letter if the disc is known              drawn   1783; dealt mean   1848.5, 1731 to 2099; dealt >= drawn on 41 of 50
+  410 shedy         1  d4:x
+  408 ol           30  d3:l d3:d d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:
+  294 daiin        22  d3:o d3:d d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:
+  252 or           25  d3:o d3:d d3:x d3:k d3:m d3:@169;v d3:t d3:s d3:@171; d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:x d4:k d4:f d4
+  242 qokaiin       5  d3:l d3:t d3:s d3:e d4:@170;
+  194 shey         12  d3:v d3:m d3:f d3:@169;v d3:t d3:@170; d3:y d3:@172; d4:x d4:@169;v d4:e d4:@172;
+  175 dar          27  d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@171; d3:y d3:e d3:@172; d4:l d4:r d4:v d4:k d4:m d4
+  166 qokal         4  d3:m d3:@169;v d3:e d4:l
+  164 okaiin       16  d3:l d3:r d3:x d3:k d3:m d3:f d3:s d3:@170; d3:@171; d3:y d3:e d4:l d4:f d4:@169;v d4:y d4:e
+  137 qokar         4  d3:o d3:@170; d4:m d4:f
+  136 qol           6  d3:o d3:@171; d4:o d4:m d4:@171; d4:@172;
+  134 otedy         1  d4:x
+  122 okeey        15  d3:o d3:l d3:d d3:x d3:k d3:@169;v d3:t d3:@172; d4:d d4:m d4:t d4:s d4:y d4:e d4:@172;
+  120 dal          23  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:e d3:@172; d4:d d4:k d4:m d4:f d4:
+  111 otar          8  d3:d d3:@169;v d3:@170; d3:@171; d4:v d4:k d4:t d4:s
+  110 dy           32  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:y d3:e d3:@172; d4:o d4:l d4:d d4
+  108 otaiin        7  d3:v d3:k d3:t d3:@170; d3:@172; d4:f d4:@171;
+  107 qoky         10  d3:v d3:@169;v d3:@170; d3:@171; d4:l d4:r d4:t d4:@171; d4:y d4:e
+  104 okar         16  d3:l d3:r d3:v d3:f d3:@169;v d3:@170; d3:@171; d3:y d4:l d4:d d4:v d4:k d4:f d4:t d4:@170; d4:y
+  102 okedy         3  d4:x d4:m d4:y
+  102 okeedy        2  d4:m d4:y
+  101 otal         13  d3:o d3:l d3:d d3:v d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@172; d4:v d4:y
+   98 sheey         2  d3:m d3:t
+   94 okal         17  d3:o d3:l d3:d d3:v d3:x d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:@172; d4:r d4:x d4:k d4:@171; d4:e
+   93 oteey         2  d3:k d3:@169;v
+   88 qokey         2  d3:@169;v d3:@170;
+   83 saiin        21  d3:o d3:l d3:d d3:r d3:v d3:x d3:m d3:f d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:v d4:x d4:f d4:t d4:@171;
+   60 oty          20  d3:o d3:l d3:r d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@171; d3:e d3:@172; d4:l d4:v d4:k d4:@169;v d4:t d4:s d4
+   59 kaiin         8  d3:l d3:r d3:x d3:m d3:s d3:@171; d4:v d4:f
+   59 sheol         3  d3:l d3:v d3:t
+   57 raiin        10  d3:r d3:x d3:m d3:f d3:t d3:@171; d3:e d4:o d4:m d4:@170;
+   56 qoty          1  d3:@171;
+   55 shol          3  d3:l d3:v d3:t
+   51 qotal         1  d3:m
+   51 sar          21  d3:o d3:r d3:v d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:e d4:o d4:d d4:x d4:f d4:t d4:s d4:@171
+   49 kar           7  d3:r d3:k d3:@169;v d3:t d4:o d4:r d4:@172;
+   48 oky          31  d3:o d3:l d3:d d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4
+   48 qokol         1  d3:y
+   45 sol          20  d3:o d3:r d3:x d3:m d3:f d3:t d3:s d3:y d3:@172; d4:d d4:x d4:m d4:f d4:@169;v d4:t d4:s d4:@171; d4:y d4:e d4
+   44 lchey         2  d3:v d3:@172;
+   40 dol           8  d3:l d3:x d3:k d3:m d3:@169;v d3:@170; d3:@171; d3:y
+   37 shdy          3  d4:o d4:x d4:s
+   35 otey         15  d3:l d3:d d3:v d3:x d3:@169;v d3:s d3:@170; d3:y d3:e d3:@172; d4:l d4:x d4:t d4:s d4:e
+   35 lol           2  d3:r d3:t
+   33 okey         21  d3:l d3:d d3:x d3:k d3:f d3:@169;v d3:t d3:s d3:@171; d3:y d3:@172; d4:o d4:l d4:v d4:m d4:@169;v d4:t d4:s d4
+   33 lor           2  d3:@169;v d3:@171;
+   30 shy          19  d3:d d3:r d3:m d3:f d3:@169;v d3:s d3:y d3:e d3:@172; d4:d d4:v d4:x d4:f d4:@169;v d4:t d4:s d4:y d4:e d4:@17
+   29 odaiin       17  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172;
+   29 qokchey       1  d3:t
+   28 sor          14  d3:d d3:x d3:f d3:s d3:@170; d3:@171; d3:y d3:@172; d4:l d4:x d4:m d4:@169;v d4:t d4:y
+   28 ody          11  d4:r d4:v d4:x d4:m d4:f d4:s d4:@170; d4:@171; d4:y d4:e d4:@172;
+   28 qo            6  d3:r d3:x d3:k d3:@172; d4:r d4:k
+   27 qodaiin       3  d3:l d3:@170; d3:e
+   27 ytaiin        5  d3:l d3:m d3:@170; d3:@172; d4:v
+   26 sal          21  d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@171; d3:y d3:e d3:@172; d4:d d4:x d4:@169;v d4:t d4:@170
+   26 shody         3  d4:o d4:k d4:@170;
+   26 sheody        3  d4:l d4:k d4:@170;
+   25 otol          2  d3:s d3:@172;
+   25 sheky         3  d4:x d4:t d4:@172;
+   23 okchey        5  d3:o d3:k d3:m d3:@170; d3:@171;
+   23 shor          3  d3:x d3:t d3:e
+   22 opchey        1  d3:e
+   22 sheo          6  d3:l d3:r d3:@171; d3:@172; d4:l d4:@172;
+   21 sheor         1  d3:e
+   21 kal           8  d3:o d3:l d3:d d3:f d3:@169;v d3:y d4:s d4:@170;
+   21 okol          5  d3:o d3:x d3:s d3:@170; d3:@172;
+   21 ldy           2  d4:d d4:@172;
+   20 otchey        2  d3:k d3:@170;
+   19 lo            8  d3:o d3:k d3:@169;v d3:@170; d3:e d4:o d4:t d4:@170;
+   19 okeol         5  d3:o d3:x d3:s d3:@170; d3:@172;
+   19 shar         11  d3:o d3:l d3:k d3:m d3:s d3:e d4:o d4:v d4:f d4:@170; d4:y
+   19 qotey         1  d3:@171;
+   19 lky           2  d4:r d4:m
+   18 oteol         2  d3:s d3:@172;
+   18 otor          2  d3:o d3:m
+   18 rol           3  d3:d d3:t d3:@172;
+   17 shed          4  d3:d d3:e d4:m d4:t
+   17 dor           9  d3:o d3:l d3:d d3:x d3:@169;v d3:t d3:s d3:@170; d3:e
+   17 shear         4  d3:m d3:s d4:l d4:v
+   16 okeeey        4  d3:o d3:d d3:k d3:@169;v
+   16 pol           1  d3:@172;
+   16 ral          10  d3:o d3:r d3:v d3:f d3:t d3:@171; d3:e d4:o d4:f d4:y
+   15 sheeky        1  d4:t
+   15 qokeol        1  d3:y
+   15 rar          11  d3:k d3:@170; d3:@171; d3:e d3:@172; d4:d d4:r d4:k d4:t d4:@170; d4:@171;
+   15 qokor         1  d3:v
+   15 ytar          4  d3:v d3:f d4:l d4:e
+   14 sho          15  d3:l d3:r d3:v d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:@172; d4:l d4:v d4:t d4:@171; d4:@172;
+   14 okeeo        11  d3:d d3:r d3:f d3:@169;v d3:@170; d3:@171; d3:@172; d4:d d4:@169;v d4:@170; d4:@172;
+   14 odar         25  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:@172; d4:o d4:d d4:r d4:
+   14 ary           7  d3:o d3:@169;v d3:e d4:o d4:f d4:@169;v d4:@171;
+   13 shal         11  d3:l d3:r d3:v d3:m d3:@169;v d3:s d3:@171; d3:e d4:d d4:f d4:@171;
+   13 ror           3  d3:r d3:t d3:@172;
+   13 dl           29  d3:o d3:l d3:v d3:x d3:k d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:x d4:
+   13 laiin         9  d3:o d3:r d3:k d3:m d3:@169;v d3:@170; d3:e d4:d d4:k
+   13 qor           3  d3:v d4:@170; d4:e
+   12 sheal         4  d3:l d3:v d3:t d4:@171;
+   12 okeody        5  d4:x d4:k d4:f d4:@171; d4:e
+   12 qoaiin        5  d3:l d3:@169;v d3:s d3:e d4:@170;
+   12 oteody        2  d4:k d4:@170;
+   12 daly          9  d3:o d3:r d3:x d3:@170; d4:o d4:x d4:m d4:t d4:@170;
+   12 shedal        3  d3:v d3:t d4:y
+   11 okaly        15  d3:k d3:f d3:@170; d3:@171; d3:e d3:@172; d4:o d4:l d4:v d4:k d4:f d4:@170; d4:@171; d4:e d4:@172;
+   11 qody          2  d4:t d4:s
+   11 ky           17  d3:l d3:v d3:x d3:k d3:m d3:f d3:@171; d3:e d4:l d4:v d4:k d4:m d4:f d4:@169;v d4:s d4:@170; d4:y
+   11 kchey         2  d3:l d3:k
+   11 om            9  d4:l d4:d d4:r d4:v d4:x d4:t d4:@171; d4:e d4:@172;
+   11 keody         2  d4:v d4:x
+   10 shek          2  d3:s d4:@170;
+   10 ot            8  d4:o d4:r d4:v d4:x d4:f d4:@169;v d4:@171; d4:e
+   10 lr            6  d3:@169;v d3:@171; d4:o d4:k d4:m d4:@169;v
+   10 otody         2  d4:k d4:@170;
+   10 pchedar       2  d3:v d3:e
+   10 ly           14  d3:l d3:d d3:r d3:k d3:t d3:y d3:e d4:l d4:r d4:k d4:f d4:@169;v d4:y d4:@172;
+   10 arody         1  d4:y
+   10 qokeeody      1  d4:@170;
+   10 aral          4  d3:o d3:t d3:@171; d4:x
+   10 oaiin        24  d3:o d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:
+   10 qokeody       1  d4:@170;
+   10 shee          1  d4:r
+   10 dary          9  d3:l d3:m d3:t d3:s d4:l d4:f d4:s d4:@171; d4:@172;
+   10 shkchey       1  d3:o
+    9 daldy         1  d4:l
+    9 pchdy         1  d4:@170;
+    9 shky         11  d3:d d3:r d3:s d3:@172; d4:d d4:v d4:@169;v d4:t d4:s d4:e d4:@172;
+    9 qok           2  d3:e d4:e
+    9 araiin        5  d3:v d3:k d3:@170; d3:y d4:o
+    9 qokl          5  d3:l d3:@171; d4:o d4:m d4:@171;
+    9 ls           13  d3:o d3:l d3:s d3:@170; d3:@171; d3:@172; d4:r d4:x d4:@169;v d4:s d4:@171; d4:e d4:@172;
+    9 as            7  d3:t d3:s d3:@170; d4:v d4:f d4:t d4:@172;
+    9 otedar       14  d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:s d3:@170; d3:@171; d3:y d3:e d4:x
+    9 pchey         2  d3:@170; d3:e
+    9 yty          10  d3:o d3:v d3:m d3:@169;v d3:y d4:o d4:x d4:m d4:s d4:y
+    9 she           3  d4:r d4:@169;v d4:@171;
+    8 sheeol        3  d3:l d3:x d3:t
+    8 shedaiin      5  d3:k d3:m d3:@169;v d3:@171; d3:y
+    8 os           32  d3:o d3:l d3:d d3:r d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:
+    8 okees        16  d3:l d3:d d3:r d3:v d3:s d3:@170; d3:y d3:e d4:l d4:v d4:x d4:m d4:s d4:@170; d4:e d4:@172;
+    8 kol           2  d3:k d3:@169;v
+    8 sy           30  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:
+    8 lar           8  d3:o d3:x d3:m d3:@169;v d4:r d4:@170; d4:y d4:e
+    8 qokedar       2  d3:o d3:@170;
+    7 okeeody       4  d4:k d4:f d4:@171; d4:e
+    7 shety         3  d3:o d3:r d3:@169;v
+    7 sheod         3  d3:x d3:@169;v d3:e
+    7 shedar        6  d3:l d3:m d3:f d3:@170; d3:@172; d4:d
+    7 pchor         2  d3:f d3:@169;v
+    7 sheety        1  d3:t
+
+$ machine.py text --deals 50 --rest it
+shape outer, pieces of at least 1, it: 22151 words
+  written in the shape                         drawn   7551; dealt mean   7551.0, 7551 to 7551; dealt >= drawn on 50 of 50
+  read as one letter                           drawn   1179; dealt mean   1198.9, 1116 to 1342; dealt >= drawn on 34 of 50
+  one letter if the disc is known              drawn   1803; dealt mean   1866.5, 1748 to 2098; dealt >= drawn on 39 of 50
+  405 shedy         1  d4:x
+  403 ol           30  d3:l d3:d d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:
+  299 daiin        22  d3:o d3:d d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:
+  241 or           25  d3:o d3:d d3:x d3:k d3:m d3:@169;v d3:t d3:s d3:@171; d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:x d4:k d4:f d4
+  239 qokaiin       5  d3:l d3:t d3:s d3:e d4:@170;
+  197 shey         12  d3:v d3:m d3:f d3:@169;v d3:t d3:@170; d3:y d3:@172; d4:x d4:@169;v d4:e d4:@172;
+  175 dar          27  d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@171; d3:y d3:e d3:@172; d4:l d4:r d4:v d4:k d4:m d4
+  163 qokal         4  d3:m d3:@169;v d3:e d4:l
+  163 okaiin       16  d3:l d3:r d3:x d3:k d3:m d3:f d3:s d3:@170; d3:@171; d3:y d3:e d4:l d4:f d4:@169;v d4:y d4:e
+  145 qol           6  d3:o d3:@171; d4:o d4:m d4:@171; d4:@172;
+  133 qokar         4  d3:o d3:@170; d4:m d4:f
+  132 otedy         1  d4:x
+  122 okeey        15  d3:o d3:l d3:d d3:x d3:k d3:@169;v d3:t d3:@172; d4:d d4:m d4:t d4:s d4:y d4:e d4:@172;
+  121 dal          23  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@170; d3:@171; d3:e d3:@172; d4:d d4:k d4:m d4:f d4:
+  109 otar          8  d3:d d3:@169;v d3:@170; d3:@171; d4:v d4:k d4:t d4:s
+  106 dy           32  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:y d3:e d3:@172; d4:o d4:l d4:d d4
+  106 otaiin        7  d3:v d3:k d3:t d3:@170; d3:@172; d4:f d4:@171;
+  106 qoky         10  d3:v d3:@169;v d3:@170; d3:@171; d4:l d4:r d4:t d4:@171; d4:y d4:e
+  105 okedy         3  d4:x d4:m d4:y
+  102 otal         13  d3:o d3:l d3:d d3:v d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@172; d4:v d4:y
+  100 okeedy        2  d4:m d4:y
+  100 sheey         2  d3:m d3:t
+   97 saiin        21  d3:o d3:l d3:d d3:r d3:v d3:x d3:m d3:f d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:v d4:x d4:f d4:t d4:@171;
+   97 okar         16  d3:l d3:r d3:v d3:f d3:@169;v d3:@170; d3:@171; d3:y d4:l d4:d d4:v d4:k d4:f d4:t d4:@170; d4:y
+   93 okal         17  d3:o d3:l d3:d d3:v d3:x d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:@172; d4:r d4:x d4:k d4:@171; d4:e
+   91 oteey         2  d3:k d3:@169;v
+   87 qokey         2  d3:@169;v d3:@170;
+   64 sheol         3  d3:l d3:v d3:t
+   62 raiin        10  d3:r d3:x d3:m d3:f d3:t d3:@171; d3:e d4:o d4:m d4:@170;
+   59 oty          20  d3:o d3:l d3:r d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@171; d3:e d3:@172; d4:l d4:v d4:k d4:@169;v d4:t d4:s d4
+   57 shol          3  d3:l d3:v d3:t
+   55 qoty          1  d3:@171;
+   55 qokol         1  d3:y
+   51 qotal         1  d3:m
+   48 oky          31  d3:o d3:l d3:d d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4
+   48 sol          20  d3:o d3:r d3:x d3:m d3:f d3:t d3:s d3:y d3:@172; d4:d d4:x d4:m d4:f d4:@169;v d4:t d4:s d4:@171; d4:y d4:e d4
+   47 kaiin         8  d3:l d3:r d3:x d3:m d3:s d3:@171; d4:v d4:f
+   47 dol           8  d3:l d3:x d3:k d3:m d3:@169;v d3:@170; d3:@171; d3:y
+   45 sar          21  d3:o d3:r d3:v d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:e d4:o d4:d d4:x d4:f d4:t d4:s d4:@171
+   45 kar           7  d3:r d3:k d3:@169;v d3:t d4:o d4:r d4:@172;
+   41 lchey         2  d3:v d3:@172;
+   40 shdy          3  d4:o d4:x d4:s
+   38 lol           2  d3:r d3:t
+   38 lor           2  d3:@169;v d3:@171;
+   34 otey         15  d3:l d3:d d3:v d3:x d3:@169;v d3:s d3:@170; d3:y d3:e d3:@172; d4:l d4:x d4:t d4:s d4:e
+   34 okey         21  d3:l d3:d d3:x d3:k d3:f d3:@169;v d3:t d3:s d3:@171; d3:y d3:@172; d4:o d4:l d4:v d4:m d4:@169;v d4:t d4:s d4
+   32 sor          14  d3:d d3:x d3:f d3:s d3:@170; d3:@171; d3:y d3:@172; d4:l d4:x d4:m d4:@169;v d4:t d4:y
+   32 shy          19  d3:d d3:r d3:m d3:f d3:@169;v d3:s d3:y d3:e d3:@172; d4:d d4:v d4:x d4:f d4:@169;v d4:t d4:s d4:y d4:e d4:@17
+   31 qokchey       1  d3:t
+   30 sal          21  d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:s d3:@171; d3:y d3:e d3:@172; d4:d d4:x d4:@169;v d4:t d4:@170
+   30 otol          2  d3:s d3:@172;
+   30 ytaiin        5  d3:l d3:m d3:@170; d3:@172; d4:v
+   29 odaiin       17  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172;
+   27 sheky         3  d4:x d4:t d4:@172;
+   27 ody          11  d4:r d4:v d4:x d4:m d4:f d4:s d4:@170; d4:@171; d4:y d4:e d4:@172;
+   26 shody         3  d4:o d4:k d4:@170;
+   26 sheody        3  d4:l d4:k d4:@170;
+   25 qodaiin       3  d3:l d3:@170; d3:e
+   23 shor          3  d3:x d3:t d3:e
+   22 sheor         1  d3:e
+   22 opchey        1  d3:e
+   22 sheo          6  d3:l d3:r d3:@171; d3:@172; d4:l d4:@172;
+   21 okol          5  d3:o d3:x d3:s d3:@170; d3:@172;
+   21 pol           1  d3:@172;
+   21 otor          2  d3:o d3:m
+   21 ldy           2  d4:d d4:@172;
+   20 shar         11  d3:o d3:l d3:k d3:m d3:s d3:e d4:o d4:v d4:f d4:@170; d4:y
+   20 oteol         2  d3:s d3:@172;
+   20 okchey        5  d3:o d3:k d3:m d3:@170; d3:@171;
+   20 dor           9  d3:o d3:l d3:d d3:x d3:@169;v d3:t d3:s d3:@170; d3:e
+   20 otchey        2  d3:k d3:@170;
+   19 qotey         1  d3:@171;
+   19 rol           3  d3:d d3:t d3:@172;
+   19 qokor         1  d3:v
+   19 kal           8  d3:o d3:l d3:d d3:f d3:@169;v d3:y d4:s d4:@170;
+   18 okeol         5  d3:o d3:x d3:s d3:@170; d3:@172;
+   18 okeeey        4  d3:o d3:d d3:k d3:@169;v
+   18 ytar          4  d3:v d3:f d4:l d4:e
+   17 lky           2  d4:r d4:m
+   17 qo            6  d3:r d3:x d3:k d3:@172; d4:r d4:k
+   16 qokeol        1  d3:y
+   16 rar          11  d3:k d3:@170; d3:@171; d3:e d3:@172; d4:d d4:r d4:k d4:t d4:@170; d4:@171;
+   16 shed          4  d3:d d3:e d4:m d4:t
+   16 ral          10  d3:o d3:r d3:v d3:f d3:t d3:@171; d3:e d4:o d4:f d4:y
+   16 ary           7  d3:o d3:@169;v d3:e d4:o d4:f d4:@169;v d4:@171;
+   15 ror           3  d3:r d3:t d3:@172;
+   15 shear         4  d3:m d3:s d4:l d4:v
+   14 lo            8  d3:o d3:k d3:@169;v d3:@170; d3:e d4:o d4:t d4:@170;
+   14 sho          15  d3:l d3:r d3:v d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:@172; d4:l d4:v d4:t d4:@171; d4:@172;
+   14 odar         25  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:@172; d4:o d4:d d4:r d4:
+   14 daly          9  d3:o d3:r d3:x d3:@170; d4:o d4:x d4:m d4:t d4:@170;
+   14 qor           3  d3:v d4:@170; d4:e
+   13 sheeky        1  d4:t
+   13 laiin         9  d3:o d3:r d3:k d3:m d3:@169;v d3:@170; d3:e d4:d d4:k
+   13 shal         11  d3:l d3:r d3:v d3:m d3:@169;v d3:s d3:@171; d3:e d4:d d4:f d4:@171;
+   13 dl           29  d3:o d3:l d3:v d3:x d3:k d3:f d3:@169;v d3:t d3:@170; d3:@171; d3:e d3:@172; d4:o d4:l d4:d d4:r d4:v d4:x d4:
+   13 qoaiin        5  d3:l d3:@169;v d3:s d3:e d4:@170;
+   12 lr            6  d3:@169;v d3:@171; d4:o d4:k d4:m d4:@169;v
+   12 okaly        15  d3:k d3:f d3:@170; d3:@171; d3:e d3:@172; d4:o d4:l d4:v d4:k d4:f d4:@170; d4:@171; d4:e d4:@172;
+   12 sheal         4  d3:l d3:v d3:t d4:@171;
+   12 okeody        5  d4:x d4:k d4:f d4:@171; d4:e
+   12 ly           14  d3:l d3:d d3:r d3:k d3:t d3:y d3:e d4:l d4:r d4:k d4:f d4:@169;v d4:y d4:@172;
+   12 pchey         2  d3:@170; d3:e
+   12 dary          9  d3:l d3:m d3:t d3:s d4:l d4:f d4:s d4:@171; d4:@172;
+   12 keody         2  d4:v d4:x
+   11 oteody        2  d4:k d4:@170;
+   11 arody         1  d4:y
+   11 qody          2  d4:t d4:s
+   11 om            9  d4:l d4:d d4:r d4:v d4:x d4:t d4:@171; d4:e d4:@172;
+   11 qokeody       1  d4:@170;
+   11 shedal        3  d3:v d3:t d4:y
+   10 shek          2  d3:s d4:@170;
+   10 she           3  d4:r d4:@169;v d4:@171;
+   10 pchdy         1  d4:@170;
+   10 shky         11  d3:d d3:r d3:s d3:@172; d4:d d4:v d4:@169;v d4:t d4:s d4:e d4:@172;
+   10 dshey         2  d3:f d3:s
+   10 araiin        5  d3:v d3:k d3:@170; d3:y d4:o
+   10 arol          1  d3:v
+   10 kchey         2  d3:l d3:k
+   10 okeeo        11  d3:d d3:r d3:f d3:@169;v d3:@170; d3:@171; d3:@172; d4:d d4:@169;v d4:@170; d4:@172;
+   10 aral          4  d3:o d3:t d3:@171; d4:x
+   10 oaiin        24  d3:o d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:
+   10 shkchey       1  d3:o
+    9 shedaiin      5  d3:k d3:m d3:@169;v d3:@171; d3:y
+    9 oar          30  d3:o d3:l d3:d d3:r d3:v d3:x d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:@172; d4:l d4:d d4:r d4:
+    9 sheos         1  d3:d
+    9 pchedar       2  d3:v d3:e
+    9 qokl          5  d3:l d3:@171; d4:o d4:m d4:@171;
+    9 ry           21  d3:o d3:d d3:v d3:k d3:m d3:@169;v d3:t d3:@170; d3:@171; d3:y d3:e d4:d d4:r d4:x d4:m d4:f d4:@169;v d4:t d4
+    9 ky           17  d3:l d3:v d3:x d3:k d3:m d3:f d3:@171; d3:e d4:l d4:v d4:k d4:m d4:f d4:@169;v d4:s d4:@170; d4:y
+    9 sy           30  d3:o d3:l d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:t d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:r d4:
+    9 otedar       14  d3:d d3:r d3:v d3:x d3:k d3:m d3:f d3:@169;v d3:s d3:@170; d3:@171; d3:y d3:e d4:x
+    9 yty          10  d3:o d3:v d3:m d3:@169;v d3:y d4:o d4:x d4:m d4:s d4:y
+    9 shee          1  d4:r
+    8 okeeody       4  d4:k d4:f d4:@171; d4:e
+    8 sheod         3  d3:x d3:@169;v d3:e
+    8 sheeol        3  d3:l d3:x d3:t
+    8 okor          5  d3:o d3:k d3:m d3:@169;v d3:e
+    8 os           32  d3:o d3:l d3:d d3:r d3:k d3:m d3:f d3:@169;v d3:t d3:s d3:@170; d3:@171; d3:y d3:e d3:@172; d4:o d4:l d4:d d4:
+    8 kol           2  d3:k d3:@169;v
+    8 kor           2  d3:@171; d3:y
+    8 keol          2  d3:m d3:@169;v
+    8 qokedar       2  d3:o d3:@170;
+    7 key           4  d3:l d3:v d3:k d3:@169;v
+    7 shety         3  d3:o d3:r d3:@169;v
+    7 shedar        6  d3:l d3:m d3:f d3:@170; d3:@172; d4:d
+    7 qok           2  d3:e d4:e
+
+$ machine.py states --deals 200
+shape outer, pieces of at least 1, wheel drawn
+  states                                       drawn  18224; dealt mean  18224.0, 18224 to 18224; dealt >= drawn on 200 of 200
+  states that read as one letter               drawn   4120; dealt mean   4173.2, 4103 to 4264; dealt >= drawn on 192 of 200
+  signs of the row with such a state, disc 3   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+  signs of the row with such a state, disc 4   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+
+$ machine.py states --deals 200 --least 2
+shape outer, pieces of at least 2, wheel drawn
+  states                                       drawn   5727; dealt mean   5727.0, 5727 to 5727; dealt >= drawn on 200 of 200
+  states that read as one letter               drawn   3386; dealt mean   3416.6, 3371 to 3497; dealt >= drawn on 181 of 200
+  signs of the row with such a state, disc 3   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+  signs of the row with such a state, disc 4   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+
+$ machine.py states --deals 200 --shape inner
+shape inner, pieces of at least 1, wheel drawn
+  states                                       drawn  18224; dealt mean  18224.0, 18224 to 18224; dealt >= drawn on 200 of 200
+  states that read as one letter               drawn   4184; dealt mean   4206.9, 4104 to 4440; dealt >= drawn on 124 of 200
+  signs of the row with such a state, disc 3   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+  signs of the row with such a state, disc 4   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 200 of 200
+
+$ machine.py states --deals 20 --unique
+shape outer, pieces of at least 1, wheel with unique items
+  states                                       drawn  18224; dealt mean  18224.0, 18224 to 18224; dealt >= drawn on 20 of 20
+  states that read as one letter               drawn  18224; dealt mean  18224.0, 18224 to 18224; dealt >= drawn on 20 of 20
+  signs of the row with such a state, disc 3   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 20 of 20
+  signs of the row with such a state, disc 4   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 20 of 20
+
+$ machine.py states --deals 20 --unique --least 2
+shape outer, pieces of at least 2, wheel with unique items
+  states                                       drawn   5727; dealt mean   5727.0, 5727 to 5727; dealt >= drawn on 20 of 20
+  states that read as one letter               drawn   5727; dealt mean   5727.0, 5727 to 5727; dealt >= drawn on 20 of 20
+  signs of the row with such a state, disc 3   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 20 of 20
+  signs of the row with such a state, disc 4   drawn     17; dealt mean     17.0, 17 to 17; dealt >= drawn on 20 of 20
+
+$ machine.py plant --deals 200
+plant: 637 words written by states of the drawn wheel that read as one letter (4120 such states)
+  written in the shape                         drawn    637; dealt mean    637.0, 637 to 637; dealt >= drawn on 200 of 200
+  read as one letter                           drawn    637; dealt mean    634.2, 630 to 637; dealt >= drawn on 9 of 200
+  read as the letter written                   drawn    637; dealt mean     94.3, 47 to 163; dealt >= drawn on 0 of 200
+
+$ machine.py plant --deals 200 --least 2
+plant: 637 words written by states of the drawn wheel that read as one letter (3386 such states)
+  written in the shape                         drawn    637; dealt mean    637.0, 637 to 637; dealt >= drawn on 200 of 200
+  read as one letter                           drawn    637; dealt mean    634.2, 630 to 637; dealt >= drawn on 7 of 200
+  read as the letter written                   drawn    637; dealt mean     87.0, 43 to 160; dealt >= drawn on 0 of 200
+
+$ machine.py plant --deals 200 --shape inner
+plant: 637 words written by states of the drawn wheel that read as one letter (4184 such states)
+  written in the shape                         drawn    637; dealt mean    637.0, 637 to 637; dealt >= drawn on 200 of 200
+  read as one letter                           drawn    637; dealt mean    626.5, 620 to 632; dealt >= drawn on 0 of 200
+  read as the letter written                   drawn    637; dealt mean     81.7, 37 to 179; dealt >= drawn on 0 of 200

@@ -1,0 +1,680 @@
+dial_table: outputs of machine.py, 31 Dec 2026. The fits on the drawn wheel, the plants and the readings of the
+rest of B are whole; of the fits on dealt wheels (matched.<seed>) the first lines with the counts. The runs
+`fit --table letter` on matched.1 to 5 and `fit --table disc` on drawn and matched.1 to 3 ran before the table
+`kind` was added to the machine (the model of these two tables did not change); the machine was reformatted
+(line breaks only) after all runs, and `fit --wheel drawn --table disc` gave 268 again afterwards.
+
+$ machine.py fit --wheel drawn --table letter --seconds 60 --workers 6
+wheel drawn, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 518 of 637 (the solver's bound 557); written in any way: 534
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+  disc 3 (dial v r3:30):
+    o       x r3:18 over r1, before/before             q1 -  q2 shk  q3 -  q4 -
+    l       x r3:18 over r1, before/before             q1 op  q2 shkea  q3 -  q4 -
+    d       v r3:30 over r1, before/nearer             q1 sal  q2 -  q3 ot  q4 qok
+    r       v r3:30 over r1, before/nearer             q1 s  q2 -  q3 p  q4 -
+    v       @170; r2:29 over r3, on/skip               q1 f  q2 ch  q3 d  q4 a
+    x       x r2:56 over r3, before/skip               q1 -  q2 -  q3 ok  q4 -
+    k       @172; r2:33 over r3, before/nearer         q1 aro  q2 sh  q3 ai  q4 -
+    m       v r3:20 over r1, before/skip               q1 qo  q2 sal  q3 rked  q4 dshd
+    f       x r3:18 over r1, after/nearer              q1 eey  q2 aiin  q3 -  q4 r
+    @169;v  @170; r2:46 over r3, after/skip            q1 ety  q2 eol  q3 iin  q4 -
+    t       @172; r2:16 over r3, before/before         q1 of  q2 -  q3 -  q4 y
+    s       @170; r2:12 over r3, before/nearer         q1 -  q2 t  q3 -  q4 lk
+    @170;   @172; r3:25 over r1, on/skip               q1 l  q2 e  q3 k  q4 m
+    @171;   v r3:30 over r1, after/after               q1 key  q2 -  q3 -  q4 -
+    y       @169;v r2:9 over r3, after/after           q1 n  q2 -  q3 os  q4 -
+    e       @172; r2:16 over r3, after/nearer          q1 -  q2 edar  q3 -  q4 ol
+    @172;   @172; r2:67 over r3, after/after           q1 or  q2 -  q3 od  q4 -
+  disc 4 (dial v r4:1):
+    o       x r4:14 over r1, after/after               q1 -  q2 chy  q3 al  q4 os
+    l       @170; r4:7 over r1, after/nearer           q1 -  q2 aiir  q3 -  q4 s
+    d       @169;v r2:60 over r4, before/before        q1 -  q2 -  q3 -  q4 ai
+    r       v r4:1 over r1, before/skip                q1 -  q2 -  q3 p  q4 qoka
+    v       @171; r2:13 over r4, after/after           q1 -  q2 dy  q3 -  q4 -
+    x       x r4:33 over r1, before/skip               q1 saii  q2 -  q3 dsh  q4 oke
+    k       @171; r2:30 over r4, on/skip               q1 @1171;  q2 n  q3 t  q4 t
+    m       x r4:33 over r1, after/after               q1 -  q2 kedam  q3 als  q4 ram
+    f       @172; r2:33 over r4, after/after           q1 -  q2 -  q3 ody  q4 odar
+    @169;v  @172; r2:16 over r4, whole/skip            q1 -  q2 oteeody  q3 as  q4 ar
+    t       x r4:33 over r1, on/skip                   q1 -  q2 f  q3 ch  q4 o
+    s       @172; r2:67 over r4, on/skip               q1 e  q2 d  q3 x  q4 m
+    @170;   v r4:1 over r1, whole/skip                 q1 sos  q2 daiir  q3 -  q4 dydas
+    @171;   @1171; r4:17 over r1, on/skip              q1 y  q2 l  q3 v  q4 sh
+    y       @1171; r4:17 over r1, before/before        q1 -  q2 -  q3 -  q4 of
+    e       v r4:1 over r1, after/after                q1 -  q2 shdy  q3 -  q4 r
+    @172;   v r4:1 over r1, after/nearer               q1 -  q2 -  q3 am  q4 aiin
+  both ways: every reading writes its word again; of 200 random messages 126 read back in one way
+  f66r.54:
+    qokeeody     disc 3 on d  disc 4 on s  disc 3 on @170;  disc 4 on f  =  qok + e + e + ody
+    qokeody      disc 3 on d  disc 4 on s  disc 3 on @172;  disc 4 on @171;  =  qok + e + od + y
+    qokeody      disc 3 on d  disc 4 on s  disc 3 on @172;  disc 4 on @171;  =  qok + e + od + y
+    qokar        disc 3 on d  disc 4 on @169;v  =  qok + ar
+    sheky        disc 3 on k  disc 4 on s  disc 3 on @170;  disc 4 on @171;  =  sh + e + k + y
+    qokeeody     disc 3 on d  disc 4 on s  disc 3 on @170;  disc 4 on f  =  qok + e + e + ody
+    okedy        disc 3 on x  disc 4 on s  disc 3 on v  disc 4 on @171;  =  ok + e + d + y
+    kodary       disc 3 on @170;  disc 4 on f  disc 3 on t  =  k + odar + y
+
+plant 1: a hidden table on the drawn wheel wrote 637 words, 487 types -> plant_letter_1.txt
+  hidden table: 34 cells used, begins with disc 3
+  words read back in one way: 637 of 637 (the solver's bound 637); written in any way: 637
+  cells used: disc 3 17 of 17, disc 4 16 of 17; a word begins with disc 3
+  cells of the hidden table found with the same pieces: 4 of 34
+  both ways: every reading writes its word again; of 200 random messages 156 read back in one way
+
+$ machine.py rest --wheel drawn --table letter --reading it
+wheel drawn, table by letter, the rest of the B prose (it)
+  words read back in one way: 17290 of 22151; written in any way: 17985
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel drawn --table letter --reading zl
+wheel drawn, table by letter, the rest of the B prose (zl)
+  words read back in one way: 17521 of 22504; written in any way: 18192
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.1 --table letter --reading zl
+wheel matched.1, table by letter, the rest of the B prose (zl)
+  words read back in one way: 15597 of 22504; written in any way: 16233
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.2 --table letter --reading zl
+wheel matched.2, table by letter, the rest of the B prose (zl)
+  words read back in one way: 15961 of 22504; written in any way: 16359
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.3 --table letter --reading zl
+wheel matched.3, table by letter, the rest of the B prose (zl)
+  words read back in one way: 17595 of 22504; written in any way: 17691
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.4 --table letter --reading zl
+wheel matched.4, table by letter, the rest of the B prose (zl)
+  words read back in one way: 16156 of 22504; written in any way: 16349
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.5 --table letter --reading zl
+wheel matched.5, table by letter, the rest of the B prose (zl)
+  words read back in one way: 16713 of 22504; written in any way: 17045
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --seconds 60 --workers 6
+wheel matched.1, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 522 of 637 (the solver's bound 553); written in any way: 529
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.2 --seconds 60 --workers 6
+wheel matched.2, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 474 of 637 (the solver's bound 553); written in any way: 481
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.3 --seconds 60 --workers 6
+wheel matched.3, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 521 of 637 (the solver's bound 557); written in any way: 525
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.4 --seconds 60 --workers 6
+wheel matched.4, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 501 of 637 (the solver's bound 558); written in any way: 502
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.5 --seconds 60 --workers 6
+wheel matched.5, table by letter, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 521 of 637 (the solver's bound 552); written in any way: 530
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --table letter --text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt --seconds 45 --workers 6
+wheel matched.1, table by letter, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 637 of 637 (the solver's bound 637); written in any way: 637
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.2 --table letter --text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt --seconds 45 --workers 6
+wheel matched.2, table by letter, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 630 of 637 (the solver's bound 635); written in any way: 630
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.3 --table letter --text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt --seconds 45 --workers 6
+wheel matched.3, table by letter, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_letter_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 635 of 637 (the solver's bound 635); written in any way: 637
+  cells used: disc 3 17 of 17, disc 4 17 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel drawn --table kind --seconds 60 --workers 6
+wheel drawn, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 430 of 637 (the solver's bound 475); written in any way: 465
+  cells used: disc 3 15 of 17, disc 4 11 of 17; a word begins with disc 3
+  disc 3 (dial v r3:30):
+    o       @172; r3:25 over r1, whole/skip            q1 -  q2 okees  q3 -  q4 -
+    d       @172; r3:25 over r1, on/skip               q1 sh  q2 s  q3 -  q4 p
+    r       @172; r3:25 over r1, on/skip               q1 a  q2 f  q3 t  q4 n
+    v       @172; r3:25 over r1, on/skip               q1 d  q2 e  q3 -  q4 d
+    x       @172; r3:25 over r1, after/after           q1 as  q2 -  q3 -  q4 l
+    k       @172; r3:25 over r1, after/after           q1 -  q2 -  q3 aiir  q4 arody
+    m       @172; r3:25 over r1, before/skip           q1 -  q2 -  q3 daii  q4 karo
+    f       @172; r3:25 over r1, whole/skip            q1 sher  q2 okey  q3 otey  q4 v
+    @169;v  @172; r3:25 over r1, after/skip            q1 aiin  q2 fo  q3 -  q4 -
+    s       @172; r3:25 over r1, after/after           q1 -  q2 -  q3 -  q4 aram
+    @170;   @172; r3:25 over r1, after/nearer          q1 y  q2 edam  q3 als  q4 -
+    @171;   @172; r3:25 over r1, before/skip           q1 -  q2 -  q3 -  q4 qo
+    y       @172; r3:25 over r1, on/skip               q1 -  q2 o  q3 -  q4 -
+    e       @172; r3:25 over r1, on/skip               q1 -  q2 -  q3 ch  q4 k
+    @172;   @172; r3:25 over r1, after/skip            q1 -  q2 r  q3 -  q4 -
+  disc 4 (dial v r4:1):
+    o       @170; r4:7 over r1, on/skip                q1 ch  q2 -  q3 y  q4 a
+    l       @170; r4:7 over r1, before/before          q1 -  q2 d  q3 -  q4 -
+    r       @170; r4:7 over r1, on/skip                q1 s  q2 t  q3 e  q4 k
+    v       @170; r4:7 over r1, after/after            q1 ey  q2 -  q3 -  q4 -
+    x       @170; r4:7 over r1, after/skip             q1 efo  q2 dy  q3 am  q4 -
+    m       @170; r4:7 over r1, whole/skip             q1 f  q2 dkals  q3 qokar  q4 saiin
+    t       @170; r4:7 over r1, on/skip                q1 -  q2 p  q3 o  q4 -
+    s       @170; r4:7 over r1, after/after            q1 ol  q2 chy  q3 l  q4 os
+    @171;   @170; r4:7 over r1, after/skip             q1 dal  q2 aiin  q3 -  q4 r
+    y       @170; r4:7 over r1, before/nearer          q1 -  q2 -  q3 sh  q4 ok
+    @172;   @170; r4:7 over r1, after/skip             q1 -  q2 ody  q3 ydas  q4 -
+  both ways: every reading writes its word again; of 200 random messages 123 read back in one way
+  f66r.54:
+    qokeeody     not written
+    qokeody      disc 3 on @171;  disc 4 on r  disc 3 on v  disc 4 on @172;  =  qo + k + e + ody
+    qokeody      disc 3 on @171;  disc 4 on r  disc 3 on v  disc 4 on @172;  =  qo + k + e + ody
+    qokar        disc 3 on @171;  disc 4 on r  disc 3 on r  disc 4 on @171;  =  qo + k + a + r
+    sheky        disc 3 on d  disc 4 on r  disc 3 on e  disc 4 on o  =  sh + e + k + y
+    qokeeody     not written
+    okedy        disc 3 on y  disc 4 on r  disc 3 on v  disc 4 on x  =  o + k + e + dy
+    kodary       not written
+
+$ machine.py plant --table kind --seed 1 --seconds 45 --workers 6
+plant 1: a hidden table on the drawn wheel wrote 637 words, 427 types -> plant_kind_1.txt
+  hidden table: 33 cells used, begins with disc 3
+  words read back in one way: 637 of 637 (the solver's bound 637); written in any way: 637
+  cells used: disc 3 17 of 17, disc 4 16 of 17; a word begins with disc 3
+  cells of the hidden table found with the same pieces: 28 of 33
+  both ways: every reading writes its word again; of 200 random messages 129 read back in one way
+
+$ machine.py rest --wheel drawn --table kind --reading it
+wheel drawn, table by kind, the rest of the B prose (it)
+  words read back in one way: 13810 of 22151; written in any way: 15263
+  cells used: disc 3 15 of 17, disc 4 11 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel drawn --table kind --reading zl
+wheel drawn, table by kind, the rest of the B prose (zl)
+  words read back in one way: 14192 of 22504; written in any way: 15605
+  cells used: disc 3 15 of 17, disc 4 11 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.1 --table kind --reading zl
+wheel matched.1, table by kind, the rest of the B prose (zl)
+  words read back in one way: 13832 of 22504; written in any way: 14581
+  cells used: disc 3 13 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.2 --table kind --reading zl
+wheel matched.2, table by kind, the rest of the B prose (zl)
+  words read back in one way: 13453 of 22504; written in any way: 14953
+  cells used: disc 3 15 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.3 --table kind --reading zl
+wheel matched.3, table by kind, the rest of the B prose (zl)
+  words read back in one way: 14241 of 22504; written in any way: 14696
+  cells used: disc 3 13 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.4 --table kind --reading zl
+wheel matched.4, table by kind, the rest of the B prose (zl)
+  words read back in one way: 13764 of 22504; written in any way: 14866
+  cells used: disc 3 13 of 17, disc 4 13 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.5 --table kind --reading zl
+wheel matched.5, table by kind, the rest of the B prose (zl)
+  words read back in one way: 14437 of 22504; written in any way: 15023
+  cells used: disc 3 13 of 17, disc 4 15 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --table kind --seconds 60 --workers 6
+wheel matched.1, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 406 of 637 (the solver's bound 466); written in any way: 430
+  cells used: disc 3 13 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.2 --table kind --seconds 60 --workers 6
+wheel matched.2, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 427 of 637 (the solver's bound 477); written in any way: 459
+  cells used: disc 3 15 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.3 --table kind --seconds 60 --workers 6
+wheel matched.3, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 423 of 637 (the solver's bound 472); written in any way: 434
+  cells used: disc 3 13 of 17, disc 4 14 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.4 --table kind --seconds 60 --workers 6
+wheel matched.4, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 415 of 637 (the solver's bound 471); written in any way: 444
+  cells used: disc 3 13 of 17, disc 4 13 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.5 --table kind --seconds 60 --workers 6
+wheel matched.5, table by kind, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 432 of 637 (the solver's bound 469); written in any way: 445
+  cells used: disc 3 13 of 17, disc 4 15 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --table kind --text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt --seconds 45 --workers 6
+wheel matched.1, table by kind, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 557 of 637 (the solver's bound 559); written in any way: 565
+  cells used: disc 3 15 of 17, disc 4 14 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.2 --table kind --text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt --seconds 45 --workers 6
+wheel matched.2, table by kind, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 537 of 637 (the solver's bound 559); written in any way: 542
+  cells used: disc 3 17 of 17, disc 4 14 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.3 --table kind --text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt --seconds 45 --workers 6
+wheel matched.3, table by kind, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_kind_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 548 of 637 (the solver's bound 567); written in any way: 548
+  cells used: disc 3 17 of 17, disc 4 15 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel drawn --table disc --seconds 60 --workers 6
+wheel drawn, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 268 of 637 (the solver's bound 268); written in any way: 285
+  cells used: disc 3 11 of 17, disc 4 8 of 17; a word begins with disc 3
+  disc 3 (dial v r3:30):
+    o       @169;v r2:26 over r3, before/nearer        q1 -  q2 ofch  q3 dai  q4 deeod
+    l       @169;v r2:26 over r3, before/nearer        q1 y  q2 o  q3 -  q4 deeo
+    r       @169;v r2:26 over r3, before/nearer        q1 dkeda  q2 ote  q3 -  q4 -
+    k       @169;v r2:26 over r3, before/nearer        q1 lkeeo  q2 d  q3 teda  q4 chet
+    m       @169;v r2:26 over r3, before/nearer        q1 lke  q2 -  q3 ted  q4 che
+    f       @169;v r2:26 over r3, before/nearer        q1 l  q2 -  q3 t  q4 -
+    t       @169;v r2:26 over r3, before/nearer        q1 -  q2 -  q3 -  q4 chedaii
+    s       @169;v r2:26 over r3, before/nearer        q1 oke  q2 da  q3 tcho  q4 ched
+    @170;   @169;v r2:26 over r3, before/nearer        q1 -  q2 -  q3 tch  q4 ch
+    e       @169;v r2:26 over r3, before/nearer        q1 sh  q2 a  q3 -  q4 -
+    @172;   @169;v r2:26 over r3, before/nearer        q1 -  q2 -  q3 deeoda  q4 aro
+  disc 4 (dial v r4:1):
+    l       x r2:56 over r4, whole/skip                q1 sheky  q2 -  q3 k  q4 r
+    v       x r2:56 over r4, whole/skip                q1 otodal  q2 t  q3 y  q4 -
+    k       x r2:56 over r4, whole/skip                q1 otodal  q2 -  q3 -  q4 o
+    m       x r2:56 over r4, whole/skip                q1 -  q2 s  q3 f  q4 -
+    f       x r2:56 over r4, whole/skip                q1 teodar  q2 -  q3 e  q4 -
+    @169;v  x r2:56 over r4, whole/skip                q1 teodar  q2 -  q3 -  q4 l
+    y       x r2:56 over r4, whole/skip                q1 -  q2 -  q3 aiin  q4 oteeody
+    @172;   x r2:56 over r4, whole/skip                q1 d  q2 x  q3 m  q4 -
+  both ways: every reading writes its word again; of 200 random messages 116 read back in one way
+  f66r.54:
+    qokeeody     not written
+    qokeody      not written
+    qokeody      not written
+    qokar        not written
+    sheky        not written
+    qokeeody     not written
+    okedy        disc 3 on s  disc 4 on @172;  disc 3 on l  =  oke + d + y
+    kodary       not written
+
+$ machine.py plant --table disc --seed 1 --seconds 45 --workers 6
+plant 1: a hidden table on the drawn wheel wrote 637 words, 397 types -> plant_disc_1.txt
+  hidden table: 18 cells used, begins with disc 4
+  words read back in one way: 637 of 637 (the solver's bound 637); written in any way: 637
+  cells used: disc 3 13 of 17, disc 4 5 of 17; a word begins with disc 4
+  cells of the hidden table found with the same pieces: 13 of 18
+  both ways: every reading writes its word again; of 200 random messages 184 read back in one way
+
+$ machine.py rest --wheel drawn --table disc --reading it
+wheel drawn, table by disc, the rest of the B prose (it)
+  words read back in one way: 7910 of 22151; written in any way: 9039
+  cells used: disc 3 11 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel drawn --table disc --reading zl
+wheel drawn, table by disc, the rest of the B prose (zl)
+  words read back in one way: 8180 of 22504; written in any way: 9329
+  cells used: disc 3 11 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.1 --table disc --reading zl
+wheel matched.1, table by disc, the rest of the B prose (zl)
+  words read back in one way: 9314 of 22504; written in any way: 9316
+  cells used: disc 3 7 of 17, disc 4 9 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.2 --table disc --reading zl
+wheel matched.2, table by disc, the rest of the B prose (zl)
+  words read back in one way: 8672 of 22504; written in any way: 8888
+  cells used: disc 3 11 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.3 --table disc --reading zl
+wheel matched.3, table by disc, the rest of the B prose (zl)
+  words read back in one way: 9274 of 22504; written in any way: 9274
+  cells used: disc 3 6 of 17, disc 4 5 of 17; a word begins with disc 4
+
+$ machine.py rest --wheel matched.4 --table disc --reading zl
+wheel matched.4, table by disc, the rest of the B prose (zl)
+  words read back in one way: 9311 of 22504; written in any way: 9311
+  cells used: disc 3 5 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py rest --wheel matched.5 --table disc --reading zl
+wheel matched.5, table by disc, the rest of the B prose (zl)
+  words read back in one way: 8258 of 22504; written in any way: 9217
+  cells used: disc 3 8 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --table disc --seconds 60 --workers 6
+wheel matched.1, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 257 of 637 (the solver's bound 257); written in any way: 257
+  cells used: disc 3 7 of 17, disc 4 9 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.2 --table disc --seconds 60 --workers 6
+wheel matched.2, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 256 of 637 (the solver's bound 256); written in any way: 260
+  cells used: disc 3 11 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.3 --table disc --seconds 60 --workers 6
+wheel matched.3, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 250 of 637 (the solver's bound 250); written in any way: 250
+  cells used: disc 3 6 of 17, disc 4 5 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.4 --table disc --seconds 60 --workers 6
+wheel matched.4, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 262 of 637 (the solver's bound 262); written in any way: 262
+  cells used: disc 3 5 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.5 --table disc --seconds 60 --workers 6
+wheel matched.5, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 260 of 637 (the solver's bound 260); written in any way: 275
+  cells used: disc 3 8 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.6 --table disc --seconds 60 --workers 6
+wheel matched.6, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 255 of 637 (the solver's bound 255); written in any way: 265
+  cells used: disc 3 7 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.7 --table disc --seconds 60 --workers 6
+wheel matched.7, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 262 of 637 (the solver's bound 262); written in any way: 284
+  cells used: disc 3 12 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.8 --table disc --seconds 60 --workers 6
+wheel matched.8, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 252 of 637 (the solver's bound 252); written in any way: 261
+  cells used: disc 3 10 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.9 --table disc --seconds 60 --workers 6
+wheel matched.9, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 266 of 637 (the solver's bound 266); written in any way: 266
+  cells used: disc 3 5 of 17, disc 4 9 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.10 --table disc --seconds 60 --workers 6
+wheel matched.10, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 246 of 637 (the solver's bound 246); written in any way: 264
+  cells used: disc 3 10 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.11 --table disc --seconds 60 --workers 6
+wheel matched.11, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 247 of 637 (the solver's bound 247); written in any way: 247
+  cells used: disc 3 5 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.12 --table disc --seconds 60 --workers 6
+wheel matched.12, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 255 of 637 (the solver's bound 255); written in any way: 260
+  cells used: disc 3 9 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.13 --table disc --seconds 60 --workers 6
+wheel matched.13, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 250 of 637 (the solver's bound 250); written in any way: 271
+  cells used: disc 3 7 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.14 --table disc --seconds 60 --workers 6
+wheel matched.14, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 252 of 637 (the solver's bound 252); written in any way: 261
+  cells used: disc 3 8 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.15 --table disc --seconds 60 --workers 6
+wheel matched.15, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 255 of 637 (the solver's bound 255); written in any way: 274
+  cells used: disc 3 9 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.16 --table disc --seconds 60 --workers 6
+wheel matched.16, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 249 of 637 (the solver's bound 249); written in any way: 263
+  cells used: disc 3 11 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.17 --table disc --seconds 60 --workers 6
+wheel matched.17, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 257 of 637 (the solver's bound 257); written in any way: 272
+  cells used: disc 3 8 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.18 --table disc --seconds 60 --workers 6
+wheel matched.18, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 256 of 637 (the solver's bound 256); written in any way: 266
+  cells used: disc 3 12 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.19 --table disc --seconds 60 --workers 6
+wheel matched.19, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 249 of 637 (the solver's bound 249); written in any way: 249
+  cells used: disc 3 5 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.20 --table disc --seconds 60 --workers 6
+wheel matched.20, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 250 of 637 (the solver's bound 250); written in any way: 250
+  cells used: disc 3 6 of 17, disc 4 7 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.21 --table disc --seconds 60 --workers 6
+wheel matched.21, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 250 of 637 (the solver's bound 250); written in any way: 255
+  cells used: disc 3 9 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.22 --table disc --seconds 60 --workers 6
+wheel matched.22, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 263 of 637 (the solver's bound 263); written in any way: 272
+  cells used: disc 3 10 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.23 --table disc --seconds 60 --workers 6
+wheel matched.23, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 261 of 637 (the solver's bound 261); written in any way: 273
+  cells used: disc 3 10 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.24 --table disc --seconds 60 --workers 6
+wheel matched.24, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 272
+  cells used: disc 3 10 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.25 --table disc --seconds 60 --workers 6
+wheel matched.25, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 256 of 637 (the solver's bound 256); written in any way: 279
+  cells used: disc 3 10 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.26 --table disc --seconds 60 --workers 6
+wheel matched.26, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 262 of 637 (the solver's bound 262); written in any way: 281
+  cells used: disc 3 11 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.27 --table disc --seconds 60 --workers 6
+wheel matched.27, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 253 of 637 (the solver's bound 253); written in any way: 267
+  cells used: disc 3 8 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.28 --table disc --seconds 60 --workers 6
+wheel matched.28, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 259
+  cells used: disc 3 9 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.29 --table disc --seconds 60 --workers 6
+wheel matched.29, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 254
+  cells used: disc 3 5 of 17, disc 4 6 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.30 --table disc --seconds 60 --workers 6
+wheel matched.30, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 271 of 637 (the solver's bound 271); written in any way: 271
+  cells used: disc 3 6 of 17, disc 4 10 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.31 --table disc --seconds 60 --workers 6
+wheel matched.31, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 250 of 637 (the solver's bound 250); written in any way: 261
+  cells used: disc 3 8 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.32 --table disc --seconds 60 --workers 6
+wheel matched.32, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 251 of 637 (the solver's bound 251); written in any way: 267
+  cells used: disc 3 8 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.33 --table disc --seconds 60 --workers 6
+wheel matched.33, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 259 of 637 (the solver's bound 259); written in any way: 270
+  cells used: disc 3 10 of 17, disc 4 4 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.34 --table disc --seconds 60 --workers 6
+wheel matched.34, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 244 of 637 (the solver's bound 244); written in any way: 244
+  cells used: disc 3 5 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.35 --table disc --seconds 60 --workers 6
+wheel matched.35, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 266
+  cells used: disc 3 9 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.36 --table disc --seconds 60 --workers 6
+wheel matched.36, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 262 of 637 (the solver's bound 262); written in any way: 286
+  cells used: disc 3 10 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.37 --table disc --seconds 60 --workers 6
+wheel matched.37, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 248 of 637 (the solver's bound 248); written in any way: 249
+  cells used: disc 3 8 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.38 --table disc --seconds 60 --workers 6
+wheel matched.38, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 257
+  cells used: disc 3 9 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.39 --table disc --seconds 60 --workers 6
+wheel matched.39, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 266 of 637 (the solver's bound 266); written in any way: 266
+  cells used: disc 3 7 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.40 --table disc --seconds 60 --workers 6
+wheel matched.40, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 252 of 637 (the solver's bound 252); written in any way: 252
+  cells used: disc 3 6 of 17, disc 4 6 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.41 --table disc --seconds 60 --workers 6
+wheel matched.41, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 247 of 637 (the solver's bound 247); written in any way: 247
+  cells used: disc 3 5 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.42 --table disc --seconds 60 --workers 6
+wheel matched.42, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 253 of 637 (the solver's bound 253); written in any way: 270
+  cells used: disc 3 9 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.43 --table disc --seconds 60 --workers 6
+wheel matched.43, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 252 of 637 (the solver's bound 252); written in any way: 287
+  cells used: disc 3 12 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.44 --table disc --seconds 60 --workers 6
+wheel matched.44, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 254 of 637 (the solver's bound 254); written in any way: 269
+  cells used: disc 3 11 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.45 --table disc --seconds 60 --workers 6
+wheel matched.45, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 244 of 637 (the solver's bound 244); written in any way: 255
+  cells used: disc 3 8 of 17, disc 4 6 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.46 --table disc --seconds 60 --workers 6
+wheel matched.46, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 248 of 637 (the solver's bound 248); written in any way: 248
+  cells used: disc 3 4 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.47 --table disc --seconds 60 --workers 6
+wheel matched.47, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 256 of 637 (the solver's bound 256); written in any way: 279
+  cells used: disc 3 10 of 17, disc 4 8 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.48 --table disc --seconds 60 --workers 6
+wheel matched.48, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 253 of 637 (the solver's bound 253); written in any way: 260
+  cells used: disc 3 8 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.49 --table disc --seconds 60 --workers 6
+wheel matched.49, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 249 of 637 (the solver's bound 249); written in any way: 249
+  cells used: disc 3 6 of 17, disc 4 7 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.50 --table disc --seconds 60 --workers 6
+wheel matched.50, table by disc, bench undone, text clean prose
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 251 of 637 (the solver's bound 251); written in any way: 260
+  cells used: disc 3 9 of 17, disc 4 5 of 17; a word begins with disc 3
+
+$ machine.py fit --wheel matched.1 --table disc --text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt --seconds 45 --workers 6
+wheel matched.1, table by disc, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 538 of 637 (the solver's bound 538); written in any way: 538
+  cells used: disc 3 10 of 17, disc 4 7 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.2 --table disc --text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt --seconds 45 --workers 6
+wheel matched.2, table by disc, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 503 of 637 (the solver's bound 503); written in any way: 509
+  cells used: disc 3 12 of 17, disc 4 7 of 17; a word begins with disc 4
+
+$ machine.py fit --wheel matched.3 --table disc --text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt --seconds 45 --workers 6
+wheel matched.3, table by disc, bench undone, text data/results/2026-12-31_lab_dial_table/plants/plant_disc_1.txt
+parts a cell may take: disc 3 248, disc 4 256
+  words read back in one way: 500 of 637 (the solver's bound 500); written in any way: 500
+  cells used: disc 3 8 of 17, disc 4 5 of 17; a word begins with disc 4

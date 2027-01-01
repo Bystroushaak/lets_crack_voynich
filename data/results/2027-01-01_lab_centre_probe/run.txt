@@ -1,0 +1,107 @@
+$ machine.py --deals 500 --pieces 3 --least 2
+centre otodaram o t o d ar am spoke 57
+centre oparairdly o p ar air d l y spoke 140
+centre olkeedal o l k e e d al spoke 211
+centre otardaly o t ar d al y spoke 283
+centre aralarar ar al ar ar spoke 55
+centre okeely o k e e l y spoke 124
+centre ocfhor o cfh o r spoke 215
+centre okear o k e ar spoke 224
+centre arkaldy ar k al d y spoke 327
+otodaram     miss    0.0  o-t-o [r4 otodal 203-224] + d-ar-am [r1 daram 212-220]
+oparairdly   miss  180.0  no cutting
+olkeedal     miss   32.3  o-l [r1 ofol 62-67] + k-e-e [r3 lkeeol 32-46] + d-al [r1 ddal 78-85]
+otardaly     miss  180.0  no cutting
+aralarar     miss  180.0  no cutting
+okeely       miss  180.0  no cutting
+ocfhor       miss  180.0  no cutting
+okear        miss  180.0  no cutting
+arkaldy      miss  180.0  no cutting
+
+pieces <= 3, every piece >= 2 units, 500 dealt wheels (matched)
+  words with miss <=  0.0 deg: drawn 1 of 9; dealt mean 0.19, dealt >= drawn on 94 of 500
+  words with miss <=  3.0 deg: drawn 1 of 9; dealt mean 0.27, dealt >= drawn on 131 of 500
+  words with miss <=  6.0 deg: drawn 1 of 9; dealt mean 0.35, dealt >= drawn on 165 of 500
+  words with miss <= 12.0 deg: drawn 1 of 9; dealt mean 0.53, dealt >= drawn on 234 of 500
+  words that can be cut at all: drawn 2; dealt mean 2.00
+  otodaram     drawn miss    0.0; dealt median   19.5, dealt <= drawn on 94 of 500
+  oparairdly   drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  olkeedal     drawn miss   32.3; dealt median   28.5, dealt <= drawn on 308 of 500
+  otardaly     drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  aralarar     drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  okeely       drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  ocfhor       drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  okear        drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+  arkaldy      drawn miss  180.0; dealt median  180.0, dealt <= drawn on 500 of 500
+
+$ machine.py --deals 200 --pieces 3 --least 1
+centre otodaram o t o d ar am spoke 57
+centre oparairdly o p ar air d l y spoke 140
+centre olkeedal o l k e e d al spoke 211
+centre otardaly o t ar d al y spoke 283
+centre aralarar ar al ar ar spoke 55
+centre okeely o k e e l y spoke 124
+centre ocfhor o cfh o r spoke 215
+centre okear o k e ar spoke 224
+centre arkaldy ar k al d y spoke 327
+otodaram     miss    0.0  o-t-o [r4 otodal 203-224] + d-ar-am [r1 daram 212-220]
+oparairdly   miss  180.0  no cutting
+olkeedal     miss   32.3  o [r1 ofol 62-67] + l-k-e-e [r3 lkeeol 32-46] + d-al [r1 ddal 78-85]
+otardaly     miss  180.0  no cutting
+aralarar     miss  180.0  no cutting
+okeely       miss    1.6  o-k-e-e [r3 okeeod 8-20] + l [r3 l 22-25] + y [r1 okey 22-27]
+ocfhor       miss  180.0  no cutting
+okear        miss    0.0  o-k-e [r1 okeey 202-209] + ar [r3 tedar 207-220]
+arkaldy      miss   17.4  ar [r1 qokar 222-231] + k-al [r1 okal 233-239] + d-y [r4 oteeody 249-269]
+
+pieces <= 3, every piece >= 1 units, 200 dealt wheels (matched)
+  words with miss <=  0.0 deg: drawn 2 of 9; dealt mean 1.45, dealt >= drawn on 87 of 200
+  words with miss <=  3.0 deg: drawn 3 of 9; dealt mean 2.40, dealt >= drawn on 93 of 200
+  words with miss <=  6.0 deg: drawn 3 of 9; dealt mean 2.88, dealt >= drawn on 133 of 200
+  words with miss <= 12.0 deg: drawn 3 of 9; dealt mean 3.54, dealt >= drawn on 185 of 200
+  words that can be cut at all: drawn 5; dealt mean 5.00
+  otodaram     drawn miss    0.0; dealt median    2.6, dealt <= drawn on 63 of 200
+  oparairdly   drawn miss  180.0; dealt median  180.0, dealt <= drawn on 200 of 200
+  olkeedal     drawn miss   32.3; dealt median   15.0, dealt <= drawn on 140 of 200
+  otardaly     drawn miss  180.0; dealt median  180.0, dealt <= drawn on 200 of 200
+  aralarar     drawn miss  180.0; dealt median  180.0, dealt <= drawn on 200 of 200
+  okeely       drawn miss    1.6; dealt median    2.9, dealt <= drawn on 56 of 200
+  ocfhor       drawn miss  180.0; dealt median  180.0, dealt <= drawn on 200 of 200
+  okear        drawn miss    0.0; dealt median    0.0, dealt <= drawn on 177 of 200
+  arkaldy      drawn miss   17.4; dealt median   13.4, dealt <= drawn on 123 of 200
+
+$ machine.py --deals 500 --pieces 3 --least 2 --plant
+centre karodar k ar o d ar spoke 190
+centre oteeoeal o t e e o e al spoke 264
+centre teoody t e o o d y spoke 188
+centre otodar o t o d ar spoke 213
+centre oteeeal o t e e e al spoke 263
+centre teody t e o d y spoke 190
+centre teodal t e o d al spoke 213
+centre shkody sh k o d y spoke 263
+centre karoor k ar o o r spoke 190
+karodar      miss    0.0  k-ar [r1 karody 183-192] + o-d-ar [r4 teodar 175-198]
+oteeoeal     miss    0.0  o-t-e-e-o [r4 oteeody 249-269] + e-al [r1 shkeal 259-268]
+teoody       miss    0.0  t-e-o [r4 teodar 175-198] + o-d-y [r1 karody 183-192]
+otodar       miss    0.0  o-t-o [r4 otodal 203-224] + d-ar [r1 daram 212-220]
+oteeeal      miss    0.0  o-t-e-e [r4 oteeody 249-269] + e-al [r1 shkeal 259-268]
+teody        miss    0.0  t-e [r4 teodar 175-198] + o-d-y [r1 karody 183-192]
+teodal       miss    0.0  t-e [r3 tedar 207-220] + o-d-al [r4 otodal 203-224]
+shkody       miss    0.0  sh-k [r1 shkeal 259-268] + o-d-y [r4 oteeody 249-269]
+karoor       miss    0.0  k-ar-o [r1 karody 183-192] + o-r [r3 tchor 182-196]
+
+pieces <= 3, every piece >= 2 units, 500 dealt wheels (matched)
+  words with miss <=  0.0 deg: drawn 9 of 9; dealt mean 2.66, dealt >= drawn on 0 of 500
+  words with miss <=  3.0 deg: drawn 9 of 9; dealt mean 3.37, dealt >= drawn on 0 of 500
+  words with miss <=  6.0 deg: drawn 9 of 9; dealt mean 4.41, dealt >= drawn on 2 of 500
+  words with miss <= 12.0 deg: drawn 9 of 9; dealt mean 4.95, dealt >= drawn on 9 of 500
+  words that can be cut at all: drawn 9; dealt mean 9.00
+  karodar      drawn miss    0.0; dealt median    0.0, dealt <= drawn on 265 of 500
+  oteeoeal     drawn miss    0.0; dealt median   28.8, dealt <= drawn on 50 of 500
+  teoody       drawn miss    0.0; dealt median   24.8, dealt <= drawn on 77 of 500
+  otodar       drawn miss    0.0; dealt median    4.9, dealt <= drawn on 205 of 500
+  oteeeal      drawn miss    0.0; dealt median   25.9, dealt <= drawn on 50 of 500
+  teody        drawn miss    0.0; dealt median    0.0, dealt <= drawn on 325 of 500
+  teodal       drawn miss    0.0; dealt median    0.0, dealt <= drawn on 284 of 500
+  shkody       drawn miss    0.0; dealt median   28.6, dealt <= drawn on 50 of 500
+  karoor       drawn miss    0.0; dealt median   78.5, dealt <= drawn on 25 of 500

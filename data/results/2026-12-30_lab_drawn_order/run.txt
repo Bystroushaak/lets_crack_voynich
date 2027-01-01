@@ -1,0 +1,566 @@
+Every run: timeout -s KILL 90 python3 -B data/results/2026-12-30_lab_drawn_order/machine.py <arguments>
+The fits store their wheels in wheels/; the plants read the stored wheels of the orders 1234 and 2314.
+
+$ machine.py fit --order 1234
+order 1234: 637 clean words
+  solver: 514 (cannot exceed 546)
+  clean prose: one reading 514 of 637 words (80.7%), written 534; types 293 of 410
+  rest of the B prose (zl): one reading 15600 of 22504 words (69.3%), written 17388; types 1367 of 4527
+  rest of the B prose (it): one reading 15583 of 22151 words (70.3%), written 17003; types 1368 of 4486
+  ring 1 (51 of 51 places): ch cha chekchy chpch dch dol dor fch kch kedy keo lch lk lsh od ofar okal okchy oke olk olshe op opch oraiin ot otedy pch pd qo qof qokedy qokeody qokor qopch qotedy qotol ro sch sh shek shet shof so td te yd yk yp ypch ysh yt
+  ring 3 (31 of 31 places): aiir al aldy alo am arar ch ched chot daiiral ee eed eeod ekeey eky eol eor fchdy kchdy kchey kesh ksh lar ld lor od ok olpchd shed tchdy tche
+
+$ machine.py fit --order 1243
+order 1243: 637 clean words
+  solver: 449 (cannot exceed 485)
+  clean prose: one reading 449 of 637 words (70.5%), written 506; types 236 of 410
+  rest of the B prose (zl): one reading 13615 of 22504 words (60.5%), written 16184; types 917 of 4527
+  rest of the B prose (it): one reading 13585 of 22151 words (61.3%), written 15781; types 915 of 4486
+  ring 1 (51 of 51 places): al ch cha cheky chkch chpch chtch daly dch dol dor dsh fch kch kedy ko lch odee ofar okal okchdy olk opch oraiin otal otar otch otedy pch pd q qokal qokch qokeeo qokor qop qotal qotar qotchdy qote saiir sh shkch tch ykch ykeeo yko yp ypch yshee ytar
+  ring 3 (31 of 31 places): am chedy chody chy daiir dal edaiin edar eedy eeky ees eey eod eody eol eor key odaiin ofchdy ofol okaiin okaiir okar okedy oky oly otaiin otol oty shd shedy
+
+$ machine.py fit --order 1324
+order 1324: 637 clean words
+  solver: 473 (cannot exceed 500)
+  clean prose: one reading 473 of 637 words (74.3%), written 509; types 256 of 410
+  rest of the B prose (zl): one reading 14056 of 22504 words (62.5%), written 16341; types 986 of 4527
+  rest of the B prose (it): one reading 14065 of 22151 words (63.5%), written 15984; types 1000 of 4486
+  ring 1 (51 of 51 places): ch chek chpch dam dch dor dshe kche ke ko kshe l lch lk odee ofar ok okchdy okedy olk olshe opch oraiin ot otch otedy p pch qo qoke qokeedy qokor qoksh qopch qotal qote qotol ro saiir sch sh shek shet shof td te y yk ypch yshee yte
+  ring 3 (31 of 31 places): a al am chedy chy daiir dal dol edaiin edaiir edar eedy eeo ees eey eody eok eol eor fch kal kch odaiin ody oiin oly shedy tchdy tchedy tchy tor
+
+$ machine.py fit --order 1342
+order 1342: 637 clean words
+  solver: 470 (cannot exceed 493)
+  clean prose: one reading 470 of 637 words (73.8%), written 521; types 254 of 410
+  rest of the B prose (zl): one reading 13169 of 22504 words (58.5%), written 16255; types 976 of 4527
+  rest of the B prose (it): one reading 13208 of 22151 words (59.6%), written 15943; types 977 of 4486
+  ring 1 (51 of 51 places): cha chekchy cheke cheody cheok chk chor chp chtch dch dor dshe fch kch ke kod l lk lshe od ofar ok olke olsh opch ot pch pd po qo qof qokch qoke qokor qop qot r s sh shek sheor shet shkch sht t y ykch yke ypch yshee yt
+  ring 3 (31 of 31 places): aiir al am chdy che chedaiir cheedy chody chol chy daiin daiir dal dam dar dol edar edy ee eodaiin eody eol kal kar kol kshe odaiin ody oiin olchedy oraiin
+
+$ machine.py fit --order 1423
+order 1423: 637 clean words
+  solver: 437 (cannot exceed 464)
+  clean prose: one reading 437 of 637 words (68.6%), written 500; types 225 of 410
+  rest of the B prose (zl): one reading 13072 of 22504 words (58.1%), written 15822; types 863 of 4527
+  rest of the B prose (it): one reading 13048 of 22151 words (58.9%), written 15424; types 863 of 4486
+  ring 1 (51 of 51 places): al ch cha cheky chkch chpch chtch d daly dch dsh kar kch kedy lch ofar okal okchdy olk opch oraiin otal otar otch otedy pch pd q qokal qokch qokeeody qokor qop qopch qotal qotar qotchdy qote qotol r saiin saiir sh shkch tar tch ykeeo yko yp ypch yshee
+  ring 3 (31 of 31 places): aiiin am chedy chody chy daiir dal edaiin edar eedy ees eey eod eody eol eor key odaiin ofchdy ofol okaiin okaiir okar okedy oky oly otaiin oty shd shdar shedy
+
+$ machine.py fit --order 1432
+order 1432: 637 clean words
+  solver: 496 (cannot exceed 550)
+  clean prose: one reading 496 of 637 words (77.9%), written 518; types 277 of 410
+  rest of the B prose (zl): one reading 14052 of 22504 words (62.4%), written 15835; types 1094 of 4527
+  rest of the B prose (it): one reading 14058 of 22151 words (63.5%), written 15491; types 1101 of 4486
+  ring 1 (51 of 51 places): ch cha chek cheol chody dol dor fch kar kch ko lch lk od ofar ok olk olshedy opch oraiin otal otam otch otchedy ote oteedy p pch qo qokar qokor qop qotchdy qote r saiin saiir sch sh shek shet shof so tch te to yk yp ypch yshee yte
+  ring 3 (31 of 31 places): al aldy am ch chedy cheeky cheod daiin daiir dar ee eed eeod fchdy kaiir kchdy ked keod kesh ksh lar ly oiin shedy sheo sheody taiin tar teody to tshdy
+
+$ machine.py fit --order 2134
+order 2134: 637 clean words
+  solver: 528 (cannot exceed 569)
+  clean prose: one reading 528 of 637 words (82.9%), written 545; types 307 of 410
+  rest of the B prose (zl): one reading 16251 of 22504 words (72.2%), written 17220; types 1472 of 4527
+  rest of the B prose (it): one reading 16284 of 22151 words (73.5%), written 16879; types 1500 of 4486
+  ring 1 (51 of 51 places): ard ch chdal che cheeky chek cheke cheok chet chk chot cht daiiral dor ke ked kol lar lk odeee ofar ok olchedy olor olshed oraiin ot pd q qok qoke qoked qoko qop qot qoted qoto ro saiir sh sheod shet sho sht td te ted to yk ytar yteo
+  ring 3 (31 of 31 places): ady al ald alo am arar chd ched cho chy daiir dol ee eed eeod eol eor esh ldy od ofchdy ofol oiin okaiir otche pchd pche pchee shd she shed
+
+$ machine.py fit --order 2143
+order 2143: 637 clean words
+  solver: 497 (cannot exceed 546)
+  clean prose: one reading 497 of 637 words (78.0%), written 530; types 281 of 410
+  rest of the B prose (zl): one reading 14813 of 22504 words (65.8%), written 16659; types 1229 of 4527
+  rest of the B prose (it): one reading 14824 of 22151 words (66.9%), written 16297; types 1251 of 4486
+  ring 1 (51 of 51 places): aiir al chedar chee chef chek cheo cheody cheok chk cho chtch daiiral do f kar kee keedy kesh ko odaiir odeee okaiin okeody oky olar olk olor opch oraiin otaiin otalo pchd pd q qok qokeeod qoko qop qot shd she shed sheo shkch sho shod sht tar te to
+  ring 3 (31 of 31 places): aiiin aldy am chdy chedy cheedy chey chody chy edy ekeey eod eol es ey fol iin kaiir kaly ldy odaiin odal ody okal olshedy oly otal qotol shd shy tshdy
+
+$ machine.py fit --order 2314
+order 2314: 637 clean words
+  solver: 536 (cannot exceed 570)
+  clean prose: one reading 536 of 637 words (84.1%), written 550; types 315 of 410
+  rest of the B prose (zl): one reading 16618 of 22504 words (73.8%), written 17510; types 1451 of 4527
+  rest of the B prose (it): one reading 16669 of 22151 words (75.3%), written 17173; types 1475 of 4486
+  ring 3 (31 of 31 places): ch che cheok chk cho cht do lk ode ofar ok olshedy op oraiin ot pd qo qod qok qop qopch qot saiir sh she shet sho te yk yp ytar
+  ring 1 (51 of 51 places): ady al ald alo am arar ard chd chdal chedy cheky chet chot daiir daiiral edaiin edal edar ee eed eeod ekeey eol eor esh fchdy fol kaiir kch kchey kedy keody key kol kor lar ld lor od oiin olchedy olpchd opcheey otche pchey shd shedy tch tedy to yd
+
+$ machine.py fit --order 2341
+order 2341: 637 clean words
+  solver: 492 (cannot exceed 546)
+  clean prose: one reading 492 of 637 words (77.2%), written 532; types 274 of 410
+  rest of the B prose (zl): one reading 14132 of 22504 words (62.8%), written 16681; types 1224 of 4527
+  rest of the B prose (it): one reading 14122 of 22151 words (63.8%), written 16326; types 1243 of 4486
+  ring 3 (31 of 31 places): al ch chek do edy f kar kesh ode oke olar olk olor opch oraiin otaiin ote pchd q qok qokeeod qop qot sh shdy shkch shol tar to tshe ykee
+  ring 1 (51 of 51 places): ady aiiin aldy am chdal chdy chedy chol chor chy d daiir dary edaiin edar eedy eeky em eo eod eol eor es ey fchdy iin kaiir kaly kchey kol ldy odaiin odal ody ofol okaiin okal okedy oly otal otchey otedy qokor qotol saiir shd shdar shedy shor tshdy ty
+
+$ machine.py fit --order 2413
+order 2413: 637 clean words
+  solver: 445 (cannot exceed 454)
+  clean prose: one reading 445 of 637 words (69.9%), written 510; types 236 of 410
+  rest of the B prose (zl): one reading 13513 of 22504 words (60.0%), written 16171; types 890 of 4527
+  rest of the B prose (it): one reading 13477 of 22151 words (60.8%), written 15801; types 887 of 4486
+  ring 1 (51 of 51 places): aiiin ch che chek chekchy cheke chkch chkche chol chor chpch chtch daiiral dal dor eee ka lar lor ofar oke olk opch opche oraiin ote q qokal qokchd qokche qoke qokee qokor qoksh qoky qopar qopch qopche qot qotch qotchedy qote saiir sh she shol shor shtch ykeeod ypch ytar
+  ring 3 (31 of 31 places): al am d daiir dal dol dy edaiin edar eedy eey eol eor es m o od odaiin odal ody ofchdy ofol okaiin okaiir okar otaiin otar otol shdar ty y
+
+$ machine.py fit --order 2431
+order 2431: 637 clean words
+  solver: 448 (cannot exceed 458)
+  clean prose: one reading 448 of 637 words (70.3%), written 524; types 245 of 410
+  rest of the B prose (zl): one reading 13388 of 22504 words (59.5%), written 16409; types 967 of 4527
+  rest of the B prose (it): one reading 13393 of 22151 words (60.5%), written 16075; types 973 of 4486
+  ring 3 (31 of 31 places): ch che chee chek chk cho cht chtch dary e ofar olk opch q qo qok qokch qoke qokee qoksh qot qote saiir sh she shet sho shol sht ykee ytar
+  ring 1 (51 of 51 places): ady aiiin am chdy chol chy d daiir dal daldy daly dol edaiin edar edy ekeey eod eol ey fchdy fol iin kaiir kaly kol ky lar ldy o odaiin ody okaiin okal okar olkeedy oly or oraiin otaiin otal otar otol pchdy qokaldy qopar qotchedy s shdar shdy shy ty
+
+$ machine.py fit --order 3124
+order 3124: 637 clean words
+  solver: 482 (cannot exceed 507)
+  clean prose: one reading 482 of 637 words (75.7%), written 516; types 265 of 410
+  rest of the B prose (zl): one reading 14359 of 22504 words (63.8%), written 16733; types 1033 of 4527
+  rest of the B prose (it): one reading 14349 of 22151 words (64.8%), written 16359; types 1037 of 4486
+  ring 3 (31 of 31 places): ch chek chpch dch k l lch lke lshe ofar ok olke opch ot otch p pch qo qokal qoke qopch qote ro saiir sch sh shet t y yke yte
+  ring 1 (51 of 51 places): a al am arar cheeky chy daiir dal dam dol dor dshe edaiir edar edy eedy eeo ees eey eodaiin eody eok eol eor fch kch kchedy kcheody kol kor kshe odaiin odee ody oiin okchdy olchedy olshedy oly oraiin pol shek tal tchdy tchedy tchy tol tor ychedy ypch yshee
+
+$ machine.py fit --order 3142
+order 3142: 637 clean words
+  solver: 470 (cannot exceed 505)
+  clean prose: one reading 470 of 637 words (73.8%), written 513; types 255 of 410
+  rest of the B prose (zl): one reading 13745 of 22504 words (61.1%), written 16006; types 943 of 4527
+  rest of the B prose (it): one reading 13749 of 22151 words (62.1%), written 15653; types 941 of 4486
+  ring 3 (31 of 31 places): ch chek d ke l ok olk opch ot p pchd pd qo qod qoke qop qot r s sch sh shek shet shof sht t td y yd yke yt
+  ring 1 (51 of 51 places): aiir al am arar cha chdal chedy chy edaiin edaiir edar eedy eeo ees eey eodaiin eody eok eol eor fch kal kar kch kchedy kcheody keedy kol kor kshe lch odaiin odaiir odee ody oiin okchdy okedy olar olche olor olshedy oraiin otch otedy pch shd shedy tchdy tedy yshee
+
+$ machine.py fit --order 3214
+order 3214: 637 clean words
+  solver: 528 (cannot exceed 563)
+  clean prose: one reading 528 of 637 words (82.9%), written 548; types 308 of 410
+  rest of the B prose (zl): one reading 15796 of 22504 words (70.2%), written 17593; types 1414 of 4527
+  rest of the B prose (it): one reading 15819 of 22151 words (71.4%), written 17254; types 1427 of 4486
+  ring 3 (31 of 31 places): cha chek chk chpch cht dol dor keo lk od ofar ok olke opch ot pd qo qokeo qotol sh shef shek shet so td to yd yk yp ysh yt
+  ring 1 (51 of 51 places): aiir al aldy alo am arar ard ch chd chdal che ched chedaiir chee cheedy cheeky cheod cheok cheol chet cho chody chot daiiral edal ee eed eeod eol eor fol kedy kesh ksh lar ldy lor od oiin okey olkeedy olky olpchd olshedy opchedy oraiin qoko shed shee ted tshdy
+
+$ machine.py fit --order 3241
+order 3241: 637 clean words
+  solver: 450 (cannot exceed 481)
+  clean prose: one reading 450 of 637 words (70.6%), written 504; types 239 of 410
+  rest of the B prose (zl): one reading 13773 of 22504 words (61.2%), written 16089; types 907 of 4527
+  rest of the B prose (it): one reading 13787 of 22151 words (62.2%), written 15719; types 923 of 4486
+  ring 3 (31 of 31 places): al ch chkch chpch chtch dch dsh fch kch kshe lch lsh odee ofar olke opch otal pch pd q qokeeo qop qopche sh shkch tch ych ykch ykeeody ypch yshee
+  ring 1 (51 of 51 places): ady aiiin am cheky chody chy daiir dal daldy daly dary dol dor edar edy eedy eeky ees eey eod eody eol eor key lar lor odaiin ofchdy ofol okaiin okaiir okal okar okchdy okchedy okshd oky olky olshedy oraiin otaiin otar otchdy otchedy otey otol oty qokaldy qokor qotal saiir
+
+$ machine.py fit --order 3412
+order 3412: 637 clean words
+  solver: 502 (cannot exceed 559)
+  clean prose: one reading 502 of 637 words (78.8%), written 522; types 282 of 410
+  rest of the B prose (zl): one reading 13863 of 22504 words (61.6%), written 15640; types 1181 of 4527
+  rest of the B prose (it): one reading 13870 of 22151 words (62.6%), written 15270; types 1183 of 4486
+  ring 3 (31 of 31 places): ch dch dol dor fch kch ke ko lch lk od ok oke olk opch ot p pch qo qoke qop sch shd shek shet shkch shof sht yk ypch yt
+  ring 1 (51 of 51 places): a ady aiir aiiral al aldy alo am arar ch chedy chee chody daiin dar edaiir eed ekch ekeey eky eod eodaiin eol fchd kchd kchey lar lor odeee olchedy olpchd olshedy otche pchee qokar qoko qotar qotol raiin saiin sh she shedy sheed sheeo sheo sheody sho tchdy ted tod
+
+$ machine.py fit --order 3421
+order 3421: 637 clean words
+  solver: 442 (cannot exceed 476)
+  clean prose: one reading 442 of 637 words (69.4%), written 513; types 229 of 410
+  rest of the B prose (zl): one reading 13179 of 22504 words (58.6%), written 15993; types 907 of 4527
+  rest of the B prose (it): one reading 13164 of 22151 words (59.4%), written 15602; types 904 of 4486
+  ring 3 (31 of 31 places): al ch chkch chpch chtch dch dor dsh fch kar kch kedy lch odee ofar okal olk opch otal otedy pch q qokal qote r sh shkch tar tch ypch yshee
+  ring 1 (51 of 51 places): ady aiiin am chedy cheky chody chy daiin daiir dal daldy daly dar dary dol eedy eeky eeodaiin eeody ees eey eod eody eol eor key lar lor ofchdy ofol okaiin okaiir okar okchdy okedy oky oly opar oraiin otaiin otar otchdy otol oty qokor qotal saiin saiir shd shedy shy
+
+$ machine.py fit --order 4123
+order 4123: 637 clean words
+  solver: 494 (cannot exceed 536)
+  clean prose: one reading 494 of 637 words (77.6%), written 519; types 275 of 410
+  rest of the B prose (zl): one reading 14077 of 22504 words (62.6%), written 15668; types 1071 of 4527
+  rest of the B prose (it): one reading 14091 of 22151 words (63.6%), written 15317; types 1088 of 4486
+  ring 1 (51 of 51 places): al arar ch cha chdal cheedy chkch chol chpch chtch daiin daiiral do ka kar kee keody ofar okal okch okedy olar olchedy olor otch ote pch q qokal qokch qoke qoko qoksh qopch qotar qotch qote qoto raiin saiin saiir sh sheed sheody sho shtchy tar to tsh ykch yko
+  ring 3 (31 of 31 places): am cheody chor daiir dar dy ekchy ekeey eo eol eor es ey fchdy ky od odaiin odal ofol okaiin okaiir olkeedy olshedy oly otal qokar qokeeody qopar taiin tshdy ty
+
+$ machine.py fit --order 4132
+order 4132: 637 clean words
+  solver: 510 (cannot exceed 548)
+  clean prose: one reading 510 of 637 words (80.1%), written 523; types 289 of 410
+  rest of the B prose (zl): one reading 15658 of 22504 words (69.6%), written 16621; types 1211 of 4527
+  rest of the B prose (it): one reading 15709 of 22151 words (70.9%), written 16287; types 1226 of 4486
+  ring 1 (51 of 51 places): a alk arar ch chdal cheeky chek chk cho chtch daiiral do ko lk lo odaiir odee ofar ok olchedy olshed otch otchdy ote oted p pch qo qok qoko qoksh qopch qot qotar qotched ro saiin sh shd shek sheor shet sho shold sht talo tam tar td yk yt
+  ring 3 (31 of 31 places): aiir al ald am ch chdy daiin dar e edaiir edar edy ee eedy eeod eod eodaiin eol fchdy kaiin kar kchedy kchey lar ody oiin olpchd par raiin taiin to
+
+$ machine.py fit --order 4213
+order 4213: 637 clean words
+  solver: 446 (the best, proved)
+  clean prose: one reading 446 of 637 words (70.0%), written 521; types 240 of 410
+  rest of the B prose (zl): one reading 13558 of 22504 words (60.2%), written 16469; types 1007 of 4527
+  rest of the B prose (it): one reading 13539 of 22151 words (61.1%), written 16121; types 1011 of 4486
+  ring 1 (51 of 51 places): ch che chee chek cheo chk chkch cho chol chor cht chtch daiir dal daly dary dor e ee lar lor o ofar olk olke oraiin q qo qok qokaldy qokch qoke qokee qokor qoksh qop qopar qot qotchedy qote saiin saiir sh she sheo shet sho shol shor shtchy ytar
+  ring 3 (31 of 31 places): al am chdy chy d daiin dal dar dol edy ekeey em eol eor ey fchdy kaiir ky ldy ody ofol okaiin okar oly otaiin otar otol s shdy shy ty
+
+$ machine.py fit --order 4231
+order 4231: 637 clean words
+  solver: 449 (the best, proved)
+  clean prose: one reading 449 of 637 words (70.5%), written 539; types 251 of 410
+  rest of the B prose (zl): one reading 13369 of 22504 words (59.4%), written 16973; types 1079 of 4527
+  rest of the B prose (it): one reading 13395 of 22151 words (60.5%), written 16668; types 1078 of 4486
+  ring 3 (31 of 31 places): ch che chee chek chk chkch cho cht chtch dal e ee ofar olk olke q qo qok qokch qoke qokee qoksh qop qot qote sh she shet sho sht ytar
+  ring 1 (51 of 51 places): ady al am chdy chol chy d daiin daiir dal daldy daly dar dary dol edy ekeey em eod eodaiin eol ey fchdy iin kaiir kaly kol ky lar ldy o ody ofol okaiin okar oly or oraiin otar otol par qokaldy qotchedy s saiin saiir shdy shol shy taiin ty
+
+$ machine.py fit --order 4312
+order 4312: 637 clean words
+  solver: 525 (cannot exceed 556)
+  clean prose: one reading 525 of 637 words (82.4%), written 539; types 304 of 410
+  rest of the B prose (zl): one reading 15349 of 22504 words (68.2%), written 16345; types 1309 of 4527
+  rest of the B prose (it): one reading 15452 of 22151 words (69.8%), written 16043; types 1336 of 4486
+  ring 3 (31 of 31 places): a ch che chk cho cht lk lo ofar ok olshed ot p pch qo qok qop qopch qot qote qoted ro saiin saiir sh she shet sho te ted yk
+  ring 1 (51 of 51 places): ady al aldy alo am arar chdal chdy chedy cheky daiin daiir daiiral dar do ee eedy eeody ekeey eo eodaiin fchdy fo kaiir kar kchey kchy kedy keody kesh key ko ldy lpchd odar ody oiin okaiin olar olchedy otche par pchey raiin shd shedy taiin tar tch teol to
+
+$ machine.py fit --order 4321
+order 4321: 637 clean words
+  solver: 494 (cannot exceed 536)
+  clean prose: one reading 494 of 637 words (77.6%), written 524; types 277 of 410
+  rest of the B prose (zl): one reading 13937 of 22504 words (61.9%), written 15656; types 1093 of 4527
+  rest of the B prose (it): one reading 13954 of 22151 words (63.0%), written 15316; types 1121 of 4486
+  ring 3 (31 of 31 places): al arar ch chkch chtch do kar odee okch olar olchedy olk olor oted pch q qokch qokee qoko qoksh qopch qote qoto raiin saiin sh shol tar to ykee yko
+  ring 1 (51 of 51 places): ady am chekchy chol chor daiin daiir dar dary dy ed eedy eeky ekeey ekey em eo eod eody eol eor es ey fchdy iin kaiir kaly ky odal ofol okaiin okal okedy okey olshedy oly otal otchdy otchedy otchy par qokaldy qokar qokeody qotar saiir shor shtchy taiin tshdy ty
+
+$ machine.py fit --order 1234 --blind
+order 1234, blind: 536 clean words
+  solver: 447 (cannot exceed 453)
+  clean prose: one reading 447 of 536 words (83.4%), written 471; types 251 of 333
+  rest of the B prose (zl): one reading 13962 of 22504 words (62.0%), written 16141; types 1114 of 4527
+    gallows inside the bench: 10 of 293 types written whole, 10 in one way; 15 of 911 words
+    gallows spelled beside: 35 of 586 types written whole, 35 in one way; 51 of 1499 words
+    ordinary types: 1317 of 3723 written
+  rest of the B prose (it): one reading 13931 of 22151 words (62.9%), written 15773; types 1124 of 4486
+    gallows inside the bench: 10 of 299 types written whole, 10 in one way; 14 of 921 words
+    gallows spelled beside: 28 of 571 types written whole, 28 in one way; 46 of 1513 words
+    ordinary types: 1330 of 3685 written
+  ring 1 (51 of 51 places): ch cha chedy cheol dche dol dor ke ko lch lk lke lo od oees ofar ok oke olk olke olshedy oraiin ot ote pd po qo qoke qote qotol ro sch shd shee shek sheor shet shod shof shol shor sht so td te to y ychedy yke yshee yte
+  ring 3 (31 of 31 places): aiir al ald alo am arar ard ary chedaiir chee cheky cheok chet chody chot daiiral eed ekeey eod lched ly odeee qoko sh shdy she shed shee sheod sheol tody
+
+$ machine.py fit --order 2134 --blind
+order 2134, blind: 536 clean words
+  solver: 462 (cannot exceed 477)
+  clean prose: one reading 462 of 536 words (86.2%), written 476; types 265 of 333
+  rest of the B prose (zl): one reading 15229 of 22504 words (67.7%), written 16397; types 1314 of 4527
+    gallows inside the bench: 41 of 293 types written whole, 41 in one way; 102 of 911 words
+    gallows spelled beside: 114 of 586 types written whole, 102 in one way; 366 of 1499 words
+    ordinary types: 1339 of 3723 written
+  rest of the B prose (it): one reading 15231 of 22151 words (68.8%), written 16018; types 1327 of 4486
+    gallows inside the bench: 39 of 299 types written whole, 39 in one way; 101 of 921 words
+    gallows spelled beside: 110 of 571 types written whole, 98 in one way; 372 of 1513 words
+    ordinary types: 1351 of 3685 written
+  ring 1 (51 of 51 places): alk ard ch cha chd ched chek cheok chet chol chor chot daiiral dor dshe ka ked ko lk odaiir ode ofar ok olchedy olo olshed oraiin ot pd q qok qoked qoko qoksh qop qot qoted ro sh shd shek shet sho shof shold td ted tsh yd yk yt
+  ring 3 (31 of 31 places): ady aiir al ald alo am arar dary dol e edaiin ee eed eeod eod eol eor esh ksh ky lar od odal ofo oiin oly otol p shedy tor ty
+
+$ machine.py fit --order 2314 --blind
+order 2314, blind: 536 clean words
+  solver: 459 (cannot exceed 476)
+  clean prose: one reading 459 of 536 words (85.6%), written 473; types 262 of 333
+  rest of the B prose (zl): one reading 15345 of 22504 words (68.2%), written 16338; types 1307 of 4527
+    gallows inside the bench: 57 of 293 types written whole, 57 in one way; 142 of 911 words
+    gallows spelled beside: 132 of 586 types written whole, 123 in one way; 472 of 1499 words
+    ordinary types: 1253 of 3723 written
+  rest of the B prose (it): one reading 15337 of 22151 words (69.2%), written 15958; types 1323 of 4486
+    gallows inside the bench: 56 of 299 types written whole, 56 in one way; 142 of 921 words
+    gallows spelled beside: 129 of 571 types written whole, 121 in one way; 484 of 1513 words
+    ordinary types: 1267 of 3685 written
+  ring 3 (31 of 31 places): ch cha chd chek chol do dshe ka ko lk ode oe ofar ok ot pd q qok qoko qop qot sh shek shet shold td teo yd yk ytar yte
+  ring 1 (51 of 51 places): ady aiir al alo am arar ard che cheok chet chor chot daiiral daldy dary ed edaiir edal ee eedy eeky eeod ekey eod eol eor esh ky lar ld lor od odaiir odal ofol oiin oke olchedy olshedy oly oraiin otey otol p qokald ro shd shey sho tor ty
+
+$ machine.py fit --order 3214 --blind
+order 3214, blind: 536 clean words
+  solver: 456 (cannot exceed 469)
+  clean prose: one reading 456 of 536 words (85.1%), written 471; types 259 of 333
+  rest of the B prose (zl): one reading 14132 of 22504 words (62.8%), written 15840; types 1078 of 4527
+    gallows inside the bench: 0 of 293 types written whole, 0 in one way; 0 of 911 words
+    gallows spelled beside: 1 of 586 types written whole, 1 in one way; 1 of 1499 words
+    ordinary types: 1259 of 3723 written
+  rest of the B prose (it): one reading 14108 of 22151 words (63.7%), written 15473; types 1089 of 4486
+    gallows inside the bench: 0 of 299 types written whole, 0 in one way; 0 of 921 words
+    gallows spelled beside: 1 of 571 types written whole, 1 in one way; 1 of 1513 words
+    ordinary types: 1266 of 3685 written
+  ring 3 (31 of 31 places): ch cha dch dol dor dshe lch lk lshe od ofar okal okedy olk olshedy otal otar ote pd qo qokor sch sh so td yche yd yke yshe ytar yte
+  ring 1 (51 of 51 places): aiir al aldy alo am arar ard cheky daiiral dary ed edaiir edal ee eeky eeod ekeey eol eor et fol kam keody kesh key kol ksh kshedy lar ldy lor od odal odar oiin ok okee okey olchedy olky oly oraiin otaiin oty qokeed shee tam tey to tshdy yk
+
+$ machine.py plant --hidden 1234 --order 1234 --seconds 20
+hidden order 1234, fitted order 1234: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 637 (the best, proved)
+  planted text, wheel found: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+
+$ machine.py plant --hidden 1234 --order 1243 --seconds 20
+hidden order 1234, fitted order 1243: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 286 (the best, proved)
+  planted text, wheel found: one reading 286 of 637 words (44.9%), written 307; types 245 of 594
+
+$ machine.py plant --hidden 1234 --order 1324 --seconds 20
+hidden order 1234, fitted order 1324: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 297 (cannot exceed 318)
+  planted text, wheel found: one reading 297 of 637 words (46.6%), written 316; types 254 of 594
+
+$ machine.py plant --hidden 1234 --order 1342 --seconds 20
+hidden order 1234, fitted order 1342: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 268 (cannot exceed 293)
+  planted text, wheel found: one reading 268 of 637 words (42.1%), written 300; types 226 of 594
+
+$ machine.py plant --hidden 1234 --order 1423 --seconds 20
+hidden order 1234, fitted order 1423: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 258 (cannot exceed 264)
+  planted text, wheel found: one reading 258 of 637 words (40.5%), written 277; types 218 of 594
+
+$ machine.py plant --hidden 1234 --order 1432 --seconds 20
+hidden order 1234, fitted order 1432: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 461 (the best, proved)
+  planted text, wheel found: one reading 461 of 637 words (72.4%), written 465; types 419 of 594
+
+$ machine.py plant --hidden 1234 --order 2134 --seconds 20
+hidden order 1234, fitted order 2134: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 382 (cannot exceed 399)
+  planted text, wheel found: one reading 382 of 637 words (60.0%), written 386; types 339 of 594
+
+$ machine.py plant --hidden 1234 --order 2143 --seconds 20
+hidden order 1234, fitted order 2143: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 314 (cannot exceed 338)
+  planted text, wheel found: one reading 314 of 637 words (49.3%), written 329; types 274 of 594
+
+$ machine.py plant --hidden 1234 --order 2314 --seconds 20
+hidden order 1234, fitted order 2314: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 373 (cannot exceed 399)
+  planted text, wheel found: one reading 373 of 637 words (58.6%), written 374; types 330 of 594
+
+$ machine.py plant --hidden 1234 --order 2341 --seconds 20
+hidden order 1234, fitted order 2341: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 292 (cannot exceed 338)
+  planted text, wheel found: one reading 292 of 637 words (45.8%), written 301; types 250 of 594
+
+$ machine.py plant --hidden 1234 --order 2413 --seconds 20
+hidden order 1234, fitted order 2413: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 219 (cannot exceed 227)
+  planted text, wheel found: one reading 219 of 637 words (34.4%), written 259; types 184 of 594
+
+$ machine.py plant --hidden 1234 --order 2431 --seconds 20
+hidden order 1234, fitted order 2431: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 212 (cannot exceed 221)
+  planted text, wheel found: one reading 212 of 637 words (33.3%), written 243; types 172 of 594
+
+$ machine.py plant --hidden 1234 --order 3124 --seconds 20
+hidden order 1234, fitted order 3124: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 300 (cannot exceed 319)
+  planted text, wheel found: one reading 300 of 637 words (47.1%), written 320; types 258 of 594
+
+$ machine.py plant --hidden 1234 --order 3142 --seconds 20
+hidden order 1234, fitted order 3142: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 271 (cannot exceed 294)
+  planted text, wheel found: one reading 271 of 637 words (42.5%), written 303; types 229 of 594
+
+$ machine.py plant --hidden 1234 --order 3214 --seconds 20
+hidden order 1234, fitted order 3214: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 538 (cannot exceed 554)
+  planted text, wheel found: one reading 538 of 637 words (84.5%), written 539; types 495 of 594
+
+$ machine.py plant --hidden 1234 --order 3241 --seconds 20
+hidden order 1234, fitted order 3241: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 287 (the best, proved)
+  planted text, wheel found: one reading 287 of 637 words (45.1%), written 314; types 247 of 594
+
+$ machine.py plant --hidden 1234 --order 3412 --seconds 20
+hidden order 1234, fitted order 3412: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 426 (cannot exceed 433)
+  planted text, wheel found: one reading 426 of 637 words (66.9%), written 426; types 383 of 594
+
+$ machine.py plant --hidden 1234 --order 3421 --seconds 20
+hidden order 1234, fitted order 3421: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 261 (cannot exceed 267)
+  planted text, wheel found: one reading 261 of 637 words (41.0%), written 296; types 221 of 594
+
+$ machine.py plant --hidden 1234 --order 4123 --seconds 20
+hidden order 1234, fitted order 4123: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 294 (cannot exceed 315)
+  planted text, wheel found: one reading 294 of 637 words (46.2%), written 315; types 257 of 594
+
+$ machine.py plant --hidden 1234 --order 4132 --seconds 20
+hidden order 1234, fitted order 4132: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 302 (cannot exceed 321)
+  planted text, wheel found: one reading 302 of 637 words (47.4%), written 314; types 266 of 594
+
+$ machine.py plant --hidden 1234 --order 4213 --seconds 20
+hidden order 1234, fitted order 4213: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 216 (cannot exceed 219)
+  planted text, wheel found: one reading 216 of 637 words (33.9%), written 252; types 180 of 594
+
+$ machine.py plant --hidden 1234 --order 4231 --seconds 20
+hidden order 1234, fitted order 4231: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 212 (cannot exceed 216)
+  planted text, wheel found: one reading 212 of 637 words (33.3%), written 244; types 173 of 594
+
+$ machine.py plant --hidden 1234 --order 4312 --seconds 20
+hidden order 1234, fitted order 4312: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 306 (cannot exceed 321)
+  planted text, wheel found: one reading 306 of 637 words (48.0%), written 319; types 269 of 594
+
+$ machine.py plant --hidden 1234 --order 4321 --seconds 20
+hidden order 1234, fitted order 4321: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 594 of 594
+  solver: 285 (cannot exceed 318)
+  planted text, wheel found: one reading 285 of 637 words (44.7%), written 300; types 243 of 594
+
+$ machine.py plant --hidden 2314 --order 1234 --seconds 20
+hidden order 2314, fitted order 1234: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 373 (cannot exceed 456)
+  planted text, wheel found: one reading 373 of 637 words (58.6%), written 388; types 342 of 604
+
+$ machine.py plant --hidden 2314 --order 1243 --seconds 20
+hidden order 2314, fitted order 1243: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 261 (the best, proved)
+  planted text, wheel found: one reading 261 of 637 words (41.0%), written 289; types 229 of 604
+
+$ machine.py plant --hidden 2314 --order 1324 --seconds 20
+hidden order 2314, fitted order 1324: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 274 (cannot exceed 300)
+  planted text, wheel found: one reading 274 of 637 words (43.0%), written 317; types 244 of 604
+
+$ machine.py plant --hidden 2314 --order 1342 --seconds 20
+hidden order 2314, fitted order 1342: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 264 (cannot exceed 290)
+  planted text, wheel found: one reading 264 of 637 words (41.4%), written 350; types 241 of 604
+
+$ machine.py plant --hidden 2314 --order 1423 --seconds 20
+hidden order 2314, fitted order 1423: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 237 (cannot exceed 252)
+  planted text, wheel found: one reading 237 of 637 words (37.2%), written 270; types 206 of 604
+
+$ machine.py plant --hidden 2314 --order 1432 --seconds 20
+hidden order 2314, fitted order 1432: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 302 (cannot exceed 408)
+  planted text, wheel found: one reading 302 of 637 words (47.4%), written 319; types 270 of 604
+
+$ machine.py plant --hidden 2314 --order 2134 --seconds 20
+hidden order 2314, fitted order 2134: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 570 (the best, proved)
+  planted text, wheel found: one reading 570 of 637 words (89.5%), written 570; types 537 of 604
+
+$ machine.py plant --hidden 2314 --order 2143 --seconds 20
+hidden order 2314, fitted order 2143: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 359 (cannot exceed 401)
+  planted text, wheel found: one reading 359 of 637 words (56.4%), written 371; types 326 of 604
+
+$ machine.py plant --hidden 2314 --order 2314 --seconds 20
+hidden order 2314, fitted order 2314: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 637 (the best, proved)
+  planted text, wheel found: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+
+$ machine.py plant --hidden 2314 --order 2341 --seconds 20
+hidden order 2314, fitted order 2341: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 338 (cannot exceed 438)
+  planted text, wheel found: one reading 338 of 637 words (53.1%), written 358; types 305 of 604
+
+$ machine.py plant --hidden 2314 --order 2413 --seconds 20
+hidden order 2314, fitted order 2413: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 241 (cannot exceed 247)
+  planted text, wheel found: one reading 241 of 637 words (37.8%), written 301; types 208 of 604
+
+$ machine.py plant --hidden 2314 --order 2431 --seconds 20
+hidden order 2314, fitted order 2431: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 235 (cannot exceed 246)
+  planted text, wheel found: one reading 235 of 637 words (36.9%), written 273; types 203 of 604
+
+$ machine.py plant --hidden 2314 --order 3124 --seconds 20
+hidden order 2314, fitted order 3124: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 273 (cannot exceed 301)
+  planted text, wheel found: one reading 273 of 637 words (42.9%), written 319; types 244 of 604
+
+$ machine.py plant --hidden 2314 --order 3142 --seconds 20
+hidden order 2314, fitted order 3142: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 267 (cannot exceed 289)
+  planted text, wheel found: one reading 267 of 637 words (41.9%), written 335; types 242 of 604
+
+$ machine.py plant --hidden 2314 --order 3214 --seconds 20
+hidden order 2314, fitted order 3214: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 398 (cannot exceed 434)
+  planted text, wheel found: one reading 398 of 637 words (62.5%), written 409; types 367 of 604
+
+$ machine.py plant --hidden 2314 --order 3241 --seconds 20
+hidden order 2314, fitted order 3241: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 252 (cannot exceed 270)
+  planted text, wheel found: one reading 252 of 637 words (39.6%), written 281; types 220 of 604
+
+$ machine.py plant --hidden 2314 --order 3412 --seconds 20
+hidden order 2314, fitted order 3412: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 308 (cannot exceed 415)
+  planted text, wheel found: one reading 308 of 637 words (48.4%), written 323; types 276 of 604
+
+$ machine.py plant --hidden 2314 --order 3421 --seconds 20
+hidden order 2314, fitted order 3421: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 234 (cannot exceed 257)
+  planted text, wheel found: one reading 234 of 637 words (36.7%), written 260; types 202 of 604
+
+$ machine.py plant --hidden 2314 --order 4123 --seconds 20
+hidden order 2314, fitted order 4123: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 312 (cannot exceed 379)
+  planted text, wheel found: one reading 312 of 637 words (49.0%), written 324; types 280 of 604
+
+$ machine.py plant --hidden 2314 --order 4132 --seconds 20
+hidden order 2314, fitted order 4132: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 417 (cannot exceed 421)
+  planted text, wheel found: one reading 417 of 637 words (65.5%), written 425; types 385 of 604
+
+$ machine.py plant --hidden 2314 --order 4213 --seconds 20
+hidden order 2314, fitted order 4213: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 231 (cannot exceed 240)
+  planted text, wheel found: one reading 231 of 637 words (36.3%), written 285; types 199 of 604
+
+$ machine.py plant --hidden 2314 --order 4231 --seconds 20
+hidden order 2314, fitted order 4231: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 227 (cannot exceed 236)
+  planted text, wheel found: one reading 227 of 637 words (35.6%), written 264; types 195 of 604
+
+$ machine.py plant --hidden 2314 --order 4312 --seconds 20
+hidden order 2314, fitted order 4312: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 449 (the best, proved)
+  planted text, wheel found: one reading 449 of 637 words (70.5%), written 457; types 418 of 604
+
+$ machine.py plant --hidden 2314 --order 4321 --seconds 20
+hidden order 2314, fitted order 4321: 637 planted words
+  planted text, hidden wheel: one reading 637 of 637 words (100.0%), written 637; types 604 of 604
+  solver: 318 (cannot exceed 409)
+  planted text, wheel found: one reading 318 of 637 words (49.9%), written 336; types 285 of 604

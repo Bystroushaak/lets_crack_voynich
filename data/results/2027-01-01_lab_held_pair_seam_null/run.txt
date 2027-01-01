@@ -1,0 +1,316 @@
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 561
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 561 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 521
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 532 of 637 (best not proved)
+
+$ machine.py plant
+planted text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 637
+  step 2, the same items placed under the layout: 637
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 637 of 637 (best not proved)
+  the hidden machine writes 637
+
+$ machine.py plant --draw 1
+planted text dealt within the page, places keep both, draw 1 (249 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 612
+  step 2, the same items placed under the layout: 350
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 368 of 637 (best not proved)
+
+$ machine.py plant --draw 2
+planted text dealt within the page, places keep both, draw 2 (271 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 618
+  step 2, the same items placed under the layout: 344
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 367 of 637 (best not proved)
+
+$ machine.py plant --draw 3
+planted text dealt within the page, places keep both, draw 3 (273 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 612
+  step 2, the same items placed under the layout: 334
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 363 of 637 (best not proved)
+
+$ machine.py fit --draw 1
+text dealt, places keep both, draw 1 (290 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 526
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 532 of 637 (best not proved)
+
+$ machine.py fit --draw 2
+text dealt, places keep both, draw 2 (324 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 604
+  step 2, the same items placed under the layout: 520
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 533 of 637 (best not proved)
+
+$ machine.py fit --draw 3
+text dealt, places keep both, draw 3 (317 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 510
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 522 of 637 (best not proved)
+
+$ machine.py fit --draw 4
+text dealt within the page, places keep both, draw 4 (307 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 612
+  step 2, the same items placed under the layout: 522
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 525 of 637 (best not proved)
+
+$ machine.py fit --draw 5
+text dealt within the page, places keep both, draw 5 (294 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 544
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 548 of 637 (best not proved)
+
+$ machine.py fit --draw 6
+text dealt within the page, places keep both, draw 6 (299 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 548
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 548 of 637 (best not proved)
+
+$ machine.py fit --draw 7
+text dealt within the page, places keep both, draw 7 (288 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 545
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 549 of 637 (best not proved)
+
+$ machine.py fit --draw 8
+text dealt within the page, places keep both, draw 8 (299 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 526
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 533 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 525
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 533 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 558
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 559 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 564
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 565 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 535
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 536 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 559
+  step 3, with the 60 commonest items of each ring on offer: 460
+  words written: 560 of 637 (best not proved)
+
+$ machine.py fit
+text: 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 545
+  step 3, with the 60 commonest items of each ring on offer: 452
+  words written: 551 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para
+text dealt within the para, places keep both, draw 1 (187 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 533
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 537 of 637 (best not proved)
+
+$ machine.py fit --draw 2 --within para
+text dealt within the para, places keep both, draw 2 (181 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 552
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 556 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para
+text dealt within the para, places keep both, draw 3 (198 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 535
+  step 3, with the 60 commonest items of each ring on offer: 433
+  words written: 537 of 637 (best not proved)
+
+$ machine.py fit --draw 4 --within para
+text dealt within the para, places keep both, draw 4 (176 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 550
+  step 3, with the 60 commonest items of each ring on offer: 447
+  words written: 555 of 637 (best not proved)
+
+$ machine.py fit --draw 5 --within para
+text dealt within the para, places keep both, draw 5 (176 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 540
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 544 of 637 (best not proved)
+
+$ machine.py fit --draw 6 --within para
+text dealt within the para, places keep both, draw 6 (183 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 551
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 552 of 637 (best not proved)
+
+$ machine.py plant --draw 1 --within para
+planted text dealt within the para, places keep both, draw 1 (79 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 629
+  step 2, the same items placed under the layout: 350
+  step 3, with the 60 commonest items of each ring on offer: 237
+  words written: 370 of 637 (best not proved)
+
+$ machine.py plant --draw 2 --within para
+planted text dealt within the para, places keep both, draw 2 (109 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 628
+  step 2, the same items placed under the layout: 356
+  step 3, with the 60 commonest items of each ring on offer: 243
+  words written: 380 of 637 (best not proved)
+
+$ machine.py plant --draw 3 --within para
+planted text dealt within the para, places keep both, draw 3 (109 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 630
+  step 2, the same items placed under the layout: 358
+  step 3, with the 60 commonest items of each ring on offer: 235
+  words written: 380 of 637 (best not proved)
+
+$ machine.py plant --draw 1 --within para --sign first
+planted text dealt within the para, places keep first, draw 1 (319 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 612
+  step 2, the same items placed under the layout: 347
+  step 3, with the 60 commonest items of each ring on offer: 245
+  words written: 374 of 637 (best not proved)
+
+$ machine.py plant --draw 2 --within para --sign first
+planted text dealt within the para, places keep first, draw 2 (350 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 339
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 355 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para --sign first
+text dealt within the para, places keep first, draw 1 (345 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 611
+  step 2, the same items placed under the layout: 523
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 526 of 637 (best not proved)
+
+$ machine.py fit --draw 2 --within para --sign first
+text dealt within the para, places keep first, draw 2 (355 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 613
+  step 2, the same items placed under the layout: 542
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 547 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para --sign first
+text dealt within the para, places keep first, draw 3 (354 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 604
+  step 2, the same items placed under the layout: 547
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 553 of 637 (best not proved)
+
+$ machine.py fit --draw 4 --within para --sign first
+text dealt within the para, places keep first, draw 4 (350 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 551
+  step 3, with the 60 commonest items of each ring on offer: 443
+  words written: 553 of 637 (best not proved)
+
+$ machine.py fit --draw 5 --within para --sign first
+text dealt within the para, places keep first, draw 5 (346 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 560
+  step 3, with the 60 commonest items of each ring on offer: 463
+  words written: 561 of 637 (best not proved)
+
+$ machine.py fit --draw 6 --within para --sign first
+text dealt within the para, places keep first, draw 6 (340 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 543
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 547 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para
+text dealt within the para, places keep both, draw 1 (187 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 553
+  step 3, with the 60 commonest items of each ring on offer: 451
+  words written: 554 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para
+text dealt within the para, places keep both, draw 1 (187 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 610
+  step 2, the same items placed under the layout: 541
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 542 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para
+text dealt within the para, places keep both, draw 1 (187 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 606
+  step 2, the same items placed under the layout: 514
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 522 of 637 (best not proved)
+
+$ machine.py fit --draw 1 --within para
+text dealt within the para, places keep both, draw 1 (187 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 607
+  step 2, the same items placed under the layout: 530
+  step 3, with the 60 commonest items of each ring on offer: 410
+  words written: 534 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para
+text dealt within the para, places keep both, draw 3 (198 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 543
+  step 3, with the 60 commonest items of each ring on offer: 0
+  words written: 549 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para
+text dealt within the para, places keep both, draw 3 (198 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 555
+  step 3, with the 60 commonest items of each ring on offer: 448
+  words written: 555 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para
+text dealt within the para, places keep both, draw 3 (198 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 608
+  step 2, the same items placed under the layout: 559
+  step 3, with the 60 commonest items of each ring on offer: 451
+  words written: 563 of 637 (best not proved)
+
+$ machine.py fit --draw 3 --within para
+text dealt within the para, places keep both, draw 3 (198 words moved): 3 rings of 36 places, held together for a line: 12|3
+  step 1, items picked, places not yet decided: 609
+  step 2, the same items placed under the layout: 529
+  step 3, with the 60 commonest items of each ring on offer: 436
+  words written: 538 of 637 (best not proved)
+

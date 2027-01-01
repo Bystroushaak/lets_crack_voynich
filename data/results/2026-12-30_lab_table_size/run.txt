@@ -1,0 +1,114 @@
+$ machine.py pages --seconds 4
+Prose of f66r and f85r1: 68 lines; a word is 1 to 4 pieces
+words written by the best table of N pieces, found..bound, `=` when they meet
+
+  as written       pieces any   can be cut 637 of 637:  N=17 308..414   N=34 572..591   N=51 604..629   N=68 =637
+  as written       pieces wheel can be cut 570 of 637:  N=17 403..410   N=34 =553   N=51 =570   N=68 =570
+  two steps undone pieces any   can be cut 637 of 637:  N=17 393..438   N=34 583..608   N=51 540..634   N=68 =637
+  two steps undone pieces wheel can be cut 627 of 637:  N=17 426..432   N=34 =607   N=51 =627   N=68 =627
+(exit 0)
+
+$ machine.py rules --seconds 8
+Prose of f66r and f85r1: 68 lines, 637 words; a word is 1 to 4 pieces
+rows of 17 pieces, the row taken by the rule; any pieces, two steps undone
+
+  one row                1 x 17: words 426..438  lines whole 1 of 68
+      row 1: aiin al ar ch che d dy e k l o p qo r sh t y
+      breaks first on f66r.50 pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals; not written: oteedy chap chefchy ypches cholpchd okedals
+      both ways: 200 random messages written and read back; 172 have one reading only
+  first piece, the rest  2 x 17: words 384..504  lines whole 0 of 68
+  last piece, the rest   2 x 17: words 531..550  lines whole 13 of 68
+  first, middle, last    3 x 17: words 565..570  lines whole 26 of 68
+  place from the start   4 x 17: words 478..564  lines whole 4 of 68
+      row 1: aiin ar ch d k l o p qo r s sh t y
+      row 2: aiin aiir al ar ch d e k l o p r sh t y
+      row 3: aiin aiir al am ar ch d e f k l o r s sh t y
+      row 4: aiin aiir am ar chdy chedy chy d dy ky l o ody ol r s y
+      breaks first on f66r.50 pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals; not written: oteedy opchedy chap ypches cholpchd okedals
+      both ways: 200 random messages written and read back; 200 have one reading only
+  place from the end     4 x 17: words 511..590  lines whole 9 of 68
+(exit 0)
+
+$ machine.py window --page f85r1 --seconds 1
+Shortest run of lines that 17 pieces do not write; any pieces, two steps undone, a word is 1 to 4 pieces
+  f85r1: 2 lines, need =21 pieces
+      f85r1.11  pdar ol shdair qopcheedy dal chdal chor shefshoro raiin dolor aiin opakam
+      f85r1.12  tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar aim
+(exit 0)
+
+$ machine.py window --page f66r --seconds 1
+Shortest run of lines that 17 pieces do not write; any pieces, two steps undone, a word is 1 to 4 pieces
+  f66r: 2 lines, need =19 pieces
+      f66r.63   pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram
+      f66r.64   dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+(exit 0)
+
+$ machine.py whole --seconds 12
+Fewest pieces that write the prose whole; any pieces, a word is 1 to 4 pieces
+  f66r   as written       294 words, 228 different: 45..75 pieces
+  f66r   two steps undone 294 words, 225 different: =41 pieces
+  f85r1  as written       343 words, 238 different: 50..51 pieces
+  f85r1  two steps undone 343 words, 234 different: =46 pieces
+  both   as written       637 words, 416 different: 59..61 pieces
+  both   two steps undone 637 words, 410 different: 54..117 pieces
+(exit 0)
+
+$ machine.py check --seconds 3 --wheels 6
+PLANT one table of 17, 637 words: one row of 17 =637: passes
+PLANT four rows stepping after every input: one row of 17 2..212: passes (stays below 637)
+PLANT four rows stepping after every input: one row of 68 =637: passes
+PLANT four rows by the place from the start: that rule =637: passes
+PLANT four rows by the place from the start: place from the end 180..376: passes (stays below 637)
+PLANT four rows by the place from the start: one row of 17 8..202: passes (stays below 637)
+
+Drawn wheel against 6 wheels whose word items are words of Currier B prose of the same lengths
+prose of the clean pages, two steps undone, a word is 1 to 4 pieces
+  can be cut at all: drawn 627 of 637; refilled 624 to 630, 2 of 6 reach the drawn
+  N=17: drawn 426..432; refilled tables found 393 to 426, 1 of 6 reach the drawn
+  N=68: drawn =627; refilled tables found 624 to 630, 2 of 6 reach the drawn
+(exit 0)
+
+$ machine.py corpus --reading it --sizes 68 --seconds 10
+Currier B prose without the clean pages (IT): 2370 lines; a word is 1 to 4 pieces
+  as written       pieces wheel can be cut 18809 of 22151:  N=68 =18752
+  two steps undone pieces wheel can be cut 21430 of 22151:  N=68 =21362
+      not cut for a unit no item holds, by words: `i` 262, `n` 124, `h` 102, `aiiin` 87, `an` 49, `c` 48, `g` 29, `aim` 29, `?` 24, `ail` 24
+      not cut for length alone: 100 words in 98 forms: qotolcheo 2, qolsheedy 2, yteechypchy 1, pocharal 1, pcholkchdy 1, oteeykshy 1, otaryly 1, chalkeeedy 1
+(exit 0)
+
+$ machine.py corpus --reading zl --sizes 17 --seconds 30
+Currier B prose without the clean pages (ZL): 2382 lines; a word is 1 to 4 pieces
+  as written       pieces wheel can be cut 19129 of 22504:  N=17 15018..15099
+  two steps undone pieces wheel can be cut 21711 of 22504:  N=17 12916..16820
+      not cut for a unit no item holds, by words: `i` 262, `n` 115, `h` 114, `?` 103, `aiiin` 85, `g` 47, `an` 45, `c` 35, `ail` 26, `aim` 24
+      not cut for length alone: 113 words in 112 forms: qolsheedy 2, ytechypchy 1, pocharal 1, oteeylshedy 1, pcholkchdy 1, oteeykshy 1, otaryly 1, lcheolshedy 1
+(exit 0)
+
+$ machine.py window --page f85r1 --rule "place from the start" --seconds 2
+Shortest run of lines that 4 rows of 17 by `place from the start` do not write; any pieces, two steps undone
+  f85r1: stopped inside runs of 7 lines; shorter runs are all written
+(exit 0)
+
+$ machine.py window --page f85r1 --rule "place from the end" --seconds 2
+Shortest run of lines that 4 rows of 17 by `place from the end` do not write; any pieces, two steps undone
+  f85r1: stopped inside runs of 7 lines; shorter runs are all written
+(exit 0)
+
+$ machine.py window --page f66r --rule "place from the start" --seconds 2
+Shortest run of lines that 4 rows of 17 by `place from the start` do not write; any pieces, two steps undone
+  f66r: stopped inside runs of 7 lines; shorter runs are all written
+(exit 0)
+
+$ machine.py window --page f66r --rule "place from the end" --seconds 2
+Shortest run of lines that 4 rows of 17 by `place from the end` do not write; any pieces, two steps undone
+  f66r: stopped inside runs of 7 lines; shorter runs are all written
+(exit 0)
+
+$ machine.py corpus --reading zl --sizes 68 --seconds 10
+Currier B prose without the clean pages (ZL): 2382 lines; a word is 1 to 4 pieces
+  as written       pieces wheel can be cut 19129 of 22504:  N=68 =19065
+  two steps undone pieces wheel can be cut 21711 of 22504:  N=68 =21641
+      the table of 68 found: a aiin aiir al am ar ch che ched chee chey cho chy d daiin dal dar dk dy e ed ee eeol eey ek es f fch k kal kar ke kee l lk lke m o od ody oe ok oke okee ol op or os ot p pch q qo qok r s sh she shk t tal tch te tee to x y yt
+      not cut for a unit no item holds, by words: `i` 262, `n` 115, `h` 114, `?` 103, `aiiin` 85, `g` 47, `an` 45, `c` 35, `ail` 26, `aim` 24
+      not cut for length alone: 113 words in 112 forms: qolsheedy 2, ytechypchy 1, pocharal 1, oteeylshedy 1, pcholkchdy 1, oteeykshy 1, otaryly 1, lcheolshedy 1
+(exit 0)

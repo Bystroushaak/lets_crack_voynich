@@ -1,0 +1,382 @@
+$ machine.py floor
+prose: 68 lines, 637 words, 410 different, 322 of them once
+  the 36 commonest whole words write 200
+  the 72 commonest whole words write 283
+
+$ machine.py fit --program held
+  step 1, items without a program: 469
+  step 2, the same items placed under the program: 251
+  step 3, with the 100 commonest items on offer: 284
+text: two rings of 36 places, program held
+  words written: 286 of 637 (solver 284; best not proved)
+  turns between words: +0
+  place: outer | inner
+     0: o          | dor
+     1: l          | qokedy
+     2: she        | s
+     3: ot         | am
+     4: otedy      | okchdy
+     5: sht        | otchdy
+     6: d          | chedy
+     7: dal        | shey
+     8: qot        | sheody
+     9: chee       | aiin
+    10: chtch      | sheol
+    11: qokee      | okar
+    12: r          | odaiin
+    13: daiir      | cheedy
+    14: okedy      | otchedy
+    15: chk        | chdy
+    16: pchedy     | shedy
+    17: s          | aly
+    18: p          | daiin
+    19: yt         | pchey
+    20: k          | y
+    21: che        | eody
+    22: okaiin     | qokar
+    23: qop        | chey
+    24: ypchd      | daiir
+    25: y          | sheedy
+    26: shd        | or
+    27: ol         | dar
+    28: ok         | oraiin
+    29: qoky       | al
+    30: otar       | cheody
+    31: sh         | edy
+    32: qok        | ar
+    33: shol       | aiir
+    34: ote        | dy
+    35: dol        | chody
+  f66r.54:
+    qokeeody     not written
+    qokeody      qok at 32 + eody at 21, turn 11
+    qokeody      qok at 32 + eody at 21, turn 11
+    qokar        inner item at 22
+    sheky        not written
+    qokeeody     not written
+    okedy        outer item at 14
+    kodary       not written
+  f85r1.11:
+    pdar         not written
+    ol           outer item at 27
+    shdaiir      not written
+    qopcheedy    not written
+    dal          outer item at 7
+    chdal        not written
+    chor         not written
+    shefshoro    not written
+    raiin        r at 12 + aiin at 9, turn 3
+    dolor        not written
+    aiin         inner item at 9
+    opakam       not written
+  f85r1.12:
+    tdaiin       not written
+    okeody       ok at 28 + eody at 21, turn 7
+    lchdy        not written
+    lkor         not written
+    oeeseary     not written
+    dar          inner item at 27
+    shedaiin     not written
+    oto          not written
+    daiin        inner item at 18
+    dlar         not written
+    aim          not written
+
+$ machine.py fit --program held --dealt 1
+  step 1, items without a program: 463
+  step 2, the same items placed under the program: 242
+  step 3, with the 100 commonest items on offer: 279
+dealt text, draw 1: two rings of 36 places, program held
+  words written: 282 of 637 (solver 279; best not proved)
+  turns between words: +0
+
+$ machine.py fit --program held --dealt 2
+  step 1, items without a program: 470
+  step 2, the same items placed under the program: 244
+  step 3, with the 100 commonest items on offer: 287
+dealt text, draw 2: two rings of 36 places, program held
+  words written: 289 of 637 (solver 287; best not proved)
+  turns between words: +0
+
+$ machine.py fit --program held --dealt 3
+  step 1, items without a program: 474
+  step 2, the same items placed under the program: 240
+  step 3, with the 100 commonest items on offer: 273
+dealt text, draw 3: two rings of 36 places, program held
+  words written: 283 of 637 (solver 273; best not proved)
+  turns between words: +0
+
+$ machine.py plant --program held
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 637
+  step 3, with the 100 commonest items on offer: 637
+planted text, share 1.0: two rings of 36 places, program held; hidden turns +0
+  words written: 637 of 637 (solver 637; best not proved)
+  turns found: +0
+  check: passes (the hidden wheel writes 637)
+
+$ machine.py plant --program held --dealt 1
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 159
+  step 3, with the 100 commonest items on offer: 145
+planted text dealt, draw 1, share 1.0: two rings of 36 places, program held; hidden turns +0
+  words written: 165 of 637 (solver 159; best not proved)
+  turns found: +0
+
+$ machine.py plant --program held --share 0.5
+  step 1, items without a program: 521
+  step 2, the same items placed under the program: 201
+  step 3, with the 100 commonest items on offer: 203
+planted text, share 0.5: two rings of 36 places, program held; hidden turns +0
+  words written: 218 of 637 (solver 203; best not proved)
+  turns found: +0
+  check: FAILS (the hidden wheel writes 370)
+
+$ machine.py plant --program held --share 0.5 --dealt 1
+  step 1, items without a program: 519
+  step 2, the same items placed under the program: 167
+  step 3, with the 100 commonest items on offer: 207
+planted text dealt, draw 1, share 0.5: two rings of 36 places, program held; hidden turns +0
+  words written: 216 of 637 (solver 207; best not proved)
+  turns found: +0
+
+$ machine.py plant --program held --share 0.25
+  step 1, items without a program: 471
+  step 2, the same items placed under the program: 220
+  step 3, with the 100 commonest items on offer: 250
+planted text, share 0.25: two rings of 36 places, program held; hidden turns +0
+  words written: 256 of 637 (solver 250; best not proved)
+  turns found: +0
+  check: passes (the hidden wheel writes 249)
+
+$ machine.py plant --program held --share 0.25 --dealt 1
+  step 1, items without a program: 477
+  step 2, the same items placed under the program: 215
+  step 3, with the 100 commonest items on offer: 243
+planted text dealt, draw 1, share 0.25: two rings of 36 places, program held; hidden turns +0
+  words written: 248 of 637 (solver 243; best not proved)
+  turns found: +0
+
+$ machine.py holdout --program held
+  step 1, items without a program: 252
+  step 2, the same items placed under the program: 145
+  step 3, with the 100 commonest items on offer: 170
+text: two rings of 36 places, program held; found on 34 lines, read on 34 others
+  seen lines: 171 of 312
+  unseen lines, program kept: 113 of 325
+  unseen lines, any turn: 140 of 325
+  unseen lines with their words dealt, program kept: 111 to 118 in 20 draws
+
+$ machine.py fit --program free
+text: two rings of 36 places, program free
+  words written: 478 of 637 (solver 478; best not proved)
+  turns between words: any
+  place: outer | inner
+     0: qop        | eody
+     1: yk         | daiir
+     2: chek       | chy
+     3: sh         | am
+     4: ot         | aly
+     5: dal        | s
+     6: shek       | al
+     7: y          | eol
+     8: qok        | ky
+     9: shd        | aiin
+    10: yt         | aiir
+    11: l          | aldy
+    12: olke       | chdy
+    13: opch       | dar
+    14: k          | shedy
+    15: s          | odaiin
+    16: che        | o
+    17: r          | ol
+    18: chk        | chey
+    19: qot        | daiin
+    20: t          | ody
+    21: chee       | arar
+    22: daiir      | y
+    23: chtch      | pchdy
+    24: she        | oraiin
+    25: ok         | ar
+    26: ote        | od
+    27: ykee       | edy
+    28: ol         | dam
+    29: qokee      | ey
+    30: sht        | eey
+    31: p          | or
+    32: qo         | dy
+    33: d          | cheo
+    34: lk         | ty
+    35: ch         | chedy
+  f66r.54:
+    qokeeody     qokee at 29 + ody at 20, turn 9
+    qokeody      qok at 8 + eody at 0, turn 8
+    qokeody      qok at 8 + eody at 0, turn 8
+    qokar        qok at 8 + ar at 25, turn 19
+    sheky        she at 24 + ky at 8, turn 16
+    qokeeody     qokee at 29 + ody at 20, turn 9
+    okedy        ok at 25 + edy at 27, turn 34
+    kodary       not written
+  f85r1.11:
+    pdar         p at 31 + dar at 13, turn 18
+    ol           outer item at 28
+    shdaiir      sh at 3 + daiir at 1, turn 2
+    qopcheedy    not written
+    dal          outer item at 5
+    chdal        not written
+    chor         ch at 35 + or at 31, turn 4
+    shefshoro    not written
+    raiin        r at 17 + aiin at 9, turn 8
+    dolor        not written
+    aiin         inner item at 9
+    opakam       not written
+  f85r1.12:
+    tdaiin       t at 20 + daiin at 19, turn 1
+    okeody       ok at 25 + eody at 0, turn 25
+    lchdy        l at 11 + chdy at 12, turn 35
+    lkor         lk at 34 + or at 31, turn 3
+    oeeseary     not written
+    dar          inner item at 13
+    shedaiin     she at 24 + daiin at 19, turn 5
+    oto          ot at 4 + o at 16, turn 24
+    daiin        inner item at 19
+    dlar         not written
+    aim          not written
+
+$ machine.py plant --program learned1
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 637
+  step 3, with the 100 commonest items on offer: 40
+planted text, share 1.0: two rings of 36 places, program learned1; hidden turns -13
+  words written: 637 of 637 (solver 637; best not proved)
+  turns found: +13
+  check: passes (the hidden wheel writes 637)
+
+$ machine.py plant --program near
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 130
+  step 3, with the 100 commonest items on offer: 111
+planted text, share 1.0: two rings of 36 places, program near; hidden turns +0, +1, -1
+  words written: 238 of 637 (solver 130; best not proved)
+  turns found: +0, +1, -1
+  check: FAILS (the hidden wheel writes 637)
+
+$ machine.py fit --program learned1
+  step 1, items without a program: 473
+  step 2, the same items placed under the program: 157
+  step 3, with the 100 commonest items on offer: 152
+text: two rings of 36 places, program learned1
+  words written: 223 of 637 (solver 157; best not proved)
+  turns between words: +0
+  place: outer | inner
+     0: ch         | ol
+     1: ot         | arar
+     2: ol         | dy
+     3: qot        | ody
+     4: sht        | y
+     5: chek       | s
+     6: lk         | chedy
+     7: yt         | ar
+     8: k          | or
+     9: y          | cheo
+    10: qop        | pchey
+    11: s          | am
+    12: ok         | o
+    13: t          | dar
+    14: p          | eody
+    15: ykee       | chdy
+    16: qok        | eedy
+    17: olke       | daiir
+    18: sh         | odaiin
+    19: daiir      | aly
+    20: d          | aldy
+    21: che        | eol
+    22: pchd       | aiin
+    23: yk         | shedy
+    24: l          | d
+    25: opche      | chy
+    26: or         | eey
+    27: dal        | ey
+    28: she        | daiin
+    29: qod        | chey
+    30: shd        | aiir
+    31: qoke       | edy
+    32: chkch      | ees
+    33: shek       | pchdy
+    34: r          | ky
+    35: chtch      | al
+  f66r.54:
+    qokeeody     qoke at 31 + eody at 14, turn 17
+    qokeody      not written
+    qokeody      not written
+    qokar        not written
+    sheky        not written
+    qokeeody     qoke at 31 + eody at 14, turn 17
+    okedy        ok at 12 + edy at 31, turn 17
+    kodary       not written
+  f85r1.11:
+    pdar         p at 14 + dar at 13, turn 1
+    ol           outer item at 2
+    shdaiir      sh at 18 + daiir at 17, turn 1
+    qopcheedy    not written
+    dal          outer item at 27
+    chdal        not written
+    chor         not written
+    shefshoro    not written
+    raiin        not written
+    dolor        not written
+    aiin         inner item at 22
+    opakam       not written
+  f85r1.12:
+    tdaiin       not written
+    okeody       ok at 12 + eody at 14, turn 34
+    lchdy        not written
+    lkor         lk at 6 + or at 8, turn 34
+    oeeseary     not written
+    dar          inner item at 13
+    shedaiin     not written
+    oto          not written
+    daiin        inner item at 28
+    dlar         not written
+    aim          not written
+
+$ machine.py fit --program learned1 --dealt 1
+  step 1, items without a program: 472
+  step 2, the same items placed under the program: 193
+  step 3, with the 100 commonest items on offer: 154
+dealt text, draw 1: two rings of 36 places, program learned1
+  words written: 221 of 637 (solver 193; best not proved)
+  turns between words: +0
+
+$ machine.py fit --program learned1 --dealt 2
+  step 1, items without a program: 468
+  step 2, the same items placed under the program: 231
+  step 3, with the 100 commonest items on offer: 149
+dealt text, draw 2: two rings of 36 places, program learned1
+  words written: 235 of 637 (solver 231; best not proved)
+  turns between words: +5
+
+$ machine.py fit --program learned1 --dealt 3
+  step 1, items without a program: 461
+  step 2, the same items placed under the program: 186
+  step 3, with the 100 commonest items on offer: 202
+dealt text, draw 3: two rings of 36 places, program learned1
+  words written: 213 of 637 (solver 202; best not proved)
+  turns between words: +7
+
+$ machine.py plant --program learned1 --dealt 1
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 34
+  step 3, with the 100 commonest items on offer: 40
+planted text dealt, draw 1, share 1.0: two rings of 36 places, program learned1; hidden turns -13
+  words written: 150 of 637 (solver 40; best not proved)
+  turns found: +0
+
+$ machine.py plant --program learned2
+  step 1, items without a program: 637
+  step 2, the same items placed under the program: 43
+  step 3, with the 100 commonest items on offer: 52
+planted text, share 1.0: two rings of 36 places, program learned2; hidden turns +11, -13
+  words written: 176 of 637 (solver 52; best not proved)
+  turns found: +0, +18
+  check: FAILS (the hidden wheel writes 637)
