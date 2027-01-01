@@ -1,0 +1,72 @@
+$ machine.py rules --seconds 10
+Prose of f66r and f85r1: 68 lines, 637 words; a word is 1 to 4 pieces
+any number of rows, at most 17 pieces in a row, the row picked by the rule; any pieces, two steps undone
+
+  one row                                      words 400..438  lines whole  0 of 68; table found: 1 rows, 17 pieces, 17 cells
+  the sign before, new at a word start         words =635      lines whole 66 of 68; table found: 22 rows, 126 pieces, 266 cells
+  the sign before, across the space too        words =637      lines whole 68 of 68; table found: 25 rows, 153 pieces, 327 cells
+  the piece before, new at a word start        words =635      lines whole 66 of 68; table found: 769 rows, 315 pieces, 2455 cells
+      at a word start (17): a aiin al ar ch d f k l o p q r s sh t y
+      after ch (17): a d dy e ed edy ee ef ek eo ey k o p t x y
+      after d (17): aiiin aiin aiir al aly am ar as ch chef dy kar l ol or sh y
+      after e (17): al dy e ese kee keey m o ody ok ol pchey s t tar tshd y
+      after ee (17): d dy eody fy kee keey ky o od ol s se sear t te teey y
+      after eo (17): chey d dal dy k kaiin ke ky l lk lke lkee lkeed lkeedy r tche tchy
+      after k (17): a aiin aiir al am ar ch e ech ed eody esh o od ol sh y
+      rows with 17 pieces: 14 of 769
+      breaks first on f85r1.12 tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar aim; not written: aim
+      both ways: 200 random messages written and read back; 160 have one reading only
+  the piece before, the sign across the space  words 604..637  lines whole 43 of 68; table found: 775 rows, 341 pieces, 2437 cells
+(exit 0)
+
+$ machine.py sweep --seconds 10
+Rule `the sign before, across the space too`, a word is 1 to 4 pieces, 637 words: words written with N pieces in a row
+  N=5  words 178..326  lines whole  0 of 68; cells 95
+  N=7  words 383..431  lines whole  3 of 68; cells 131
+  N=9  words 505..512  lines whole 10 of 68; cells 199
+  N=11 words 558..570  lines whole 29 of 68; cells 234
+  N=13 words 604..609  lines whole 42 of 68; cells 276
+  N=15 words 593..635  lines whole 36 of 68; cells 289
+  N=17 words =637      lines whole 68 of 68; cells 327
+(exit 0)
+
+$ machine.py sweep --inputs 14,16,18 --seconds 20
+Rule `the sign before, across the space too`, a word is 1 to 4 pieces, 637 words: words written with N pieces in a row
+  N=14 words 622..624  lines whole 54 of 68; cells 293
+  N=16 words =637      lines whole 68 of 68; cells 317
+  N=18 words =637      lines whole 68 of 68; cells 355
+(exit 0)
+
+$ machine.py sweep --most 3 --inputs 13,17,21,26 --seconds 15
+Rule `the sign before, across the space too`, a word is 1 to 3 pieces, 637 words: words written with N pieces in a row
+  N=13 words 534..548  lines whole 15 of 68; cells 274
+  N=17 words 610..620  lines whole 46 of 68; cells 340
+  N=21 words =637      lines whole 68 of 68; cells 404
+  N=26 words =637      lines whole 68 of 68; cells 467
+(exit 0)
+
+$ machine.py sweep --most 2 --inputs 17,26 --seconds 15
+Rule `the sign before, across the space too`, a word is 1 to 2 pieces, 637 words: words written with N pieces in a row
+  N=17 words 503..513  lines whole 11 of 68; cells 333
+  N=26 words 636..637  lines whole 67 of 68; cells 491
+(exit 0)
+
+$ machine.py check --seconds 15
+PLANT row picked by the piece before, 637 words: under `the piece before, new at a word start` =637: passes (comes back whole)
+PLANT row picked by the piece before, 637 words: under `one row` 203..292: passes (stays below 637)
+PLANT row picked by the piece before, 637 words: under `the sign before, new at a word start` 527..536: passes (stays below 637)
+(exit 0)
+
+$ machine.py null --seconds 9 --draws 6
+Words of every line in another order, 6 draws; tables found by the solver, 9 s each
+  the sign before, across the space too: text =637; mixed found 603 to 637, bounds 636 to 637; 3 of 6 may reach the text
+(exit 0)
+
+$ machine.py others --seconds 12
+Rule `the sign before, across the space too`, 17 pieces in a row, on stretches of 68 lines of Currier B prose (ZL)
+  from f103r   678 words: written =678; most different signs after one sign: 18 after `o`
+  from f108r   715 words: written =715; most different signs after one sign: 17 after `e`
+  from f115r   656 words: written =656; most different signs after one sign: 18 after `o`
+  from f75r    662 words: written =662; most different signs after one sign: 14 after `aiin`
+  from f81r    599 words: written =599; most different signs after one sign: 14 after `o`
+(exit 0)

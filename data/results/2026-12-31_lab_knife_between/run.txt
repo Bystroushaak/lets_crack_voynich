@@ -1,0 +1,2053 @@
+knife_between: outputs of machine.py, 31 Dec 2026, in the order of RESULT.md. Each block begins with its command.
+
+====================================================================================================
+Survey, a line in a gap cuts nothing (the first eleven ran before the option --gap existed; nothing was its only behaviour)
+====================================================================================================
+$ machine.py survey --wheel drawn --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel drawn, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  8, disc 4  6, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 4 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       x r4:33 over r3, whole/skip              aiin daro daro daiin daiin ofchey ofchey
+    v       @1171; r4:17 over r3, whole/skip         dkedar aros aros chedaiin chedaiin chety chety
+    x       -
+    k       -
+    m       -
+    f       x r4:14 over r3, whole/skip              okeeod lkeeol lkeeol dkedar yf aros s
+    @169;v  @1171; r4:17 over r3, whole/skip         lkeeol dkedar dkedar aros aros chedaiin chedaiin
+    t       -
+    s       -
+    @170;   v r3:20 over r4, whole/skip              sheky otodal otodal teodar teodar as d
+    @171;   -
+    y       -
+    e       v r3:20 over r4, whole/skip              oteeody sheky sheky otodal otodal teodar teodar
+    @172;   x r4:14 over r3, whole/skip              otey shes shes okeeod okeeod lkeeol lkeeol
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       v r3:20 over r4, before/nearer           teod teoda oto otoda shek otee oteeo
+    v       -
+    x       -
+    k       -
+    m       @1171; r4:17 over r3, whole/skip         aros aros dkedar dkedar lkeeol okeeod okeeod
+    f       v r3:20 over r4, whole/skip              d as teodar teodar otodal sheky sheky
+    @169;v  -
+    t       -
+    s       @1171; r4:17 over r3, whole/skip         chedaiin chedaiin aros aros dkedar lkeeol lkeeol
+    @170;   @170; r4:7 over r3, whole/skip           lkeeol lkeeol okeeod okeeod shes ofchey otey
+    @171;   -
+    y       -
+    e       x r4:14 over r3, after/after             aiin daiin s ros r ol keeol
+    @172;   x r4:33 over r3, whole/skip              ofchey ofchey daiin daiin daro otal aiin
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code distinct --parts between --only quarters --seconds 60
+wheel drawn, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 2 and 3  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  8, disc 4 10, cells between the discs 18 of 18; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       @172; r3:25 over r4, on/skip             d e t sh l r t s
+    v       -
+    x       @1171; r4:17 over r3, whole/skip         lkeeol lkeeol dkedar yf aros chedaiin k chety
+    k       x r3:18 over r4, whole/skip              teodar teodar teodar d y t s o
+    m       -
+    f       -
+    @169;v  v r4:1 over r3, whole/skip               daiin daiin aiin otal daro daiin ofchey ofchey
+    t       @1171; r4:17 over r3, on/skip            k o l l k a y ch
+    s       -
+    @170;   -
+    @171;   v r4:1 over r3, whole/skip               tedar dal dal daiin aiin daro daiin daiin
+    y       @1171; r4:17 over r3, on/skip            sh s o o o e f a
+    e       -
+    @172;   x r4:14 over r3, after/after             aiin n tey y es od keeol ol
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       @1171; r4:17 over r3, on/skip            d e l d k s sh f
+    l       @1171; r4:17 over r3, whole/skip         dkedar lkeeol lkeeol l okeeod o shes ofchey
+    d       v r4:1 over r3, whole/skip               daro otal otal aiin daiin dal dal tedar
+    r       -
+    v       -
+    x       -
+    k       v r3:20 over r4, whole/skip              as teodar teodar otodal otodal sheky sheky oteeody
+    m       -
+    f       x r4:14 over r3, whole/skip              yf dkedar dkedar lkeeol o okeeod d shes
+    @169;v  -
+    t       -
+    s       -
+    @170;   x r4:14 over r3, whole/skip              s aros aros dkedar dkedar lkeeol o okeeod
+    @171;   -
+    y       -
+    e       @172; r3:25 over r4, on/skip             t d r t d e y t
+    @172;   x r4:14 over r3, whole/skip              chedaiin chedaiin chedaiin aros aros dkedar dkedar lkeeol
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 196
+
+$ machine.py survey --wheel matched.1 --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel matched.1, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 1 and 4  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  7, disc 4  9, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       x r3:18 over r4, whole/skip              ar y s f f s as
+    d       -
+    r       -
+    v       -
+    x       @1171; r4:17 over r3, after/after        eod d r tey y eodal al
+    k       -
+    m       -
+    f       -
+    @169;v  v r3:20 over r4, whole/skip              sheky sheky otodal teodar teodar ar y
+    t       @1171; r4:17 over r3, whole/skip         lkeeol lkeeol okeeod dkedar dkedar otey otey
+    s       -
+    @170;   v r3:20 over r4, before/nearer           ot o sh oto o teod te
+    @171;   v r3:20 over r4, after/after             ody eody y l dal r dar
+    y       -
+    e       -
+    @172;   v r3:20 over r4, whole/skip              d x oteeody sheky sheky otodal otodal
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       x r3:18 over r4, whole/skip              ar teodar otodal otodal sheky sheky oteeody
+    l       v r3:20 over r4, whole/skip              teodar otodal sheky sheky oteeody oteeody x
+    d       -
+    r       -
+    v       v r3:20 over r4, after/after             r r dal l eky y ody
+    x       -
+    k       -
+    m       -
+    f       x r4:14 over r3, whole/skip              otey dkedar okeeod s lkeeol lkeeol dal
+    @169;v  v r3:20 over r4, whole/skip              s ar teodar teodar otodal otodal sheky
+    t       -
+    s       -
+    @170;   x r4:14 over r3, after/nearer            eeodal ey r dar od keeod l
+    @171;   x r4:33 over r3, whole/skip              daiin ofchey otal otal daro chety daiin
+    y       -
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.1 --code distinct --parts between --only quarters --seconds 60 --workers 7
+wheel matched.1, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  9, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  7, disc 4  9, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       v r3:20 over r4, whole/skip              as as o s x m y r
+    r       x r4:14 over r3, on/skip                 ch r ch a n o a t
+    v       v r3:30 over r4, on/skip                 l d r r d t r s
+    x       -
+    k       v r4:1 over r3, whole/skip               lkeeol lkeeol okeeod okeeod okeeod dkedar dkedar otey
+    m       -
+    f       v r3:30 over r4, whole/skip              sheky sheky otodal otodal otodal teodar teodar ar
+    @169;v  -
+    t       -
+    s       x r4:33 over r3, whole/skip              ofchey ofchey daiin daiin daiin dal d l
+    @170;   @170; r4:7 over r3, whole/skip           s okeeod dkedar dkedar dkedar yf otey deeodal
+    @171;   -
+    y       -
+    e       x r4:14 over r3, whole/skip              dkedar yf otey o k deeodal deeodal tchor
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [2]:
+    o       -
+    l       -
+    d       v r3:30 over r4, whole/skip              otodal otodal otodal sheky sheky oteeody oteeody l
+    r       @1171; r4:17 over r3, whole/skip         chedaiin chedaiin chedaiin x tchor deeodal deeodal o
+    v       -
+    x       -
+    k       -
+    m       @170; r4:7 over r3, whole/skip           deeodal deeodal k otey otey dkedar dkedar okeeod
+    f       v r3:30 over r4, whole/skip              teodar teodar teodar otodal otodal sheky sheky oteeody
+    @169;v  x r4:33 over r3, whole/skip              okeeod s l lkeeol y daiin daiin aiin
+    t       -
+    s       v r3:30 over r4, on/skip                 a r t d r d l y
+    @170;   @1171; r4:17 over r3, whole/skip         tedar tedar sh aros aros chedaiin chedaiin tchor
+    @171;   -
+    y       -
+    e       -
+    @172;   x r4:33 over r3, on/skip                 f y r k d l o d
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.2 --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel matched.2, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 1 and 4  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 4 and 4  disc 3  9, disc 4  7, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       @170; r4:7 over r3, whole/skip           lkeeol o dkedar okeeod okeeod yf yf
+    l       -
+    d       v r3:30 over r4, whole/skip              e y oteeody oteeody oteeody sheky sheky
+    r       @1171; r4:17 over r3, whole/skip         aiin aiin deeodal deeodal deeodal otal otal
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, whole/skip              dkedar dkedar okeeod yf yf aiin k
+    f       v r4:1 over r3, whole/skip               daro daro ofchey ofchey chety tedar tedar
+    @169;v  -
+    t       -
+    s       v r3:20 over r4, whole/skip              teodar teodar otodal otodal otodal ar d
+    @170;   -
+    @171;   -
+    y       -
+    e       v r3:20 over r4, whole/skip              sheky sheky teodar teodar teodar otodal otodal
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, whole/skip         s aiin aiin okeeod okeeod dkedar lkeeol
+    m       v r3:20 over r4, whole/skip              y d ar otodal otodal teodar sheky
+    f       -
+    @169;v  -
+    t       v r4:1 over r3, after/after              al ar edar ey fchey ro os
+    s       @170; r4:7 over r3, after/skip           keeod r kedar eol keeol l y
+    @170;   @172; r3:25 over r4, whole/skip          otodal otodal otodal teodar teodar sheky oteeody
+    @171;   -
+    y       @1171; r4:17 over r3, whole/skip         x otal otal deeodal deeodal aiin okeeod
+    e       x r4:14 over r3, on/skip                 l l d k n y a
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.2 --code distinct --parts between --only quarters --seconds 60 --workers 7
+wheel matched.2, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  9, disc 4  7, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 2 and 3  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 9, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       -
+    l       -
+    d       x r4:14 over r3, whole/skip              dkedar dkedar dkedar okeeod okeeod aiin deeodal deeodal deeodal
+    r       @172; r3:25 over r4, after/skip          ody eody eeody ky eky ar al dal odal
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, on/skip                 e o l e a o n n k
+    f       @1171; r4:17 over r3, before/before      d d dked oke okeeo a d de deeo
+    @169;v  -
+    t       -
+    s       v r3:20 over r4, on/skip                 k k sh a d l r a d
+    @170;   @1171; r4:17 over r3, whole/skip         lkeeol lkeeol lkeeol dkedar dkedar okeeod aiin aiin aiin
+    @171;   -
+    y       v r3:20 over r4, whole/skip              oteeody oteeody oteeody sheky sheky teodar otodal otodal otodal
+    e       v r3:20 over r4, before/before           oteeo otee ot shek sh teod otoda otod oto
+    @172;   v r3:20 over r4, after/after             dy dy ody y ky r l al dal
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @1171; r4:17 over r3, whole/skip         okeeod okeeod dkedar dkedar lkeeol lkeeol sh dal dal
+    l       v r3:20 over r4, after/after             al l dar r ky y teeody eody dy
+    d       v r3:20 over r4, whole/skip              otodal otodal teodar teodar sheky sheky oteeody oteeody oteeody
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, whole/skip         aiin aiin okeeod okeeod dkedar dkedar lkeeol lkeeol lkeeol
+    m       v r3:20 over r4, whole/skip              ar ar otodal otodal teodar teodar sheky sheky sheky
+    f       -
+    @169;v  -
+    t       @172; r3:25 over r4, whole/skip          teodar teodar sheky sheky oteeody oteeody x x y
+    s       -
+    @170;   -
+    @171;   -
+    y       v r3:20 over r4, whole/skip              l s s y ar otodal otodal otodal otodal
+    e       x r4:14 over r3, on/skip                 o d n i d e r a e
+    @172;   x r4:14 over r3, whole/skip              deeodal deeodal k aiin yf okeeod okeeod dkedar dkedar
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 192
+
+$ machine.py survey --wheel matched.3 --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel matched.3, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 1 and 4  disc 3  8, disc 4  6, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       @1171; r4:17 over r3, whole/skip         yf otey k deeodal deeodal d chety
+    l       x r4:14 over r3, on/skip                 a e l o e sh d
+    d       @172; r3:25 over r4, whole/skip          oteeody aiin aiin teodar teodar otodal otodal
+    r       -
+    v       -
+    x       -
+    k       @172; r3:25 over r4, whole/skip          x oteeody oteeody aiin aiin teodar teodar
+    m       @1171; r4:17 over r3, on/skip            k l e f o k sh
+    f       -
+    @169;v  -
+    t       @1171; r4:17 over r3, whole/skip         okeeod dkedar dkedar lkeeol lkeeol yf otey
+    s       -
+    @170;   -
+    @171;   @1171; r4:17 over r3, whole/skip         s okeeod okeeod dkedar dkedar lkeeol lkeeol
+    y       -
+    e       -
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       -
+    l       v r3:20 over r4, after/nearer            odal dal l ar r n eody
+    d       -
+    r       -
+    v       x r4:33 over r3, whole/skip              daro tchor tchor daiin daiin dal daiin
+    x       v r3:20 over r4, whole/skip              k as as otodal otodal teodar aiin
+    k       -
+    m       -
+    f       @172; r3:25 over r4, whole/skip          teodar teodar teodar aiin aiin oteeody y
+    @169;v  @1171; r4:17 over r3, whole/skip         deeodal deeodal deeodal otey otey lkeeol dkedar
+    t       -
+    s       @172; r3:25 over r4, before/skip         oto otod otoda teoda teoda aii otee
+    @170;   v r4:1 over r3, whole/skip               y s shes tedar otal ofchey daro
+    @171;   -
+    y       -
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.3 --code distinct --parts between --only quarters --seconds 60 --workers 7
+wheel matched.3, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  9, disc 4  7, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       v r3:30 over r4, whole/skip              l y y x oteeody oteeody oteeody aiin
+    d       x r4:14 over r3, on/skip                 a e l y o y k d
+    r       x r4:14 over r3, on/skip                 k k e l f t y e
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, whole/skip              okeeod dkedar dkedar dkedar lkeeol lkeeol yf otey
+    f       @1171; r4:17 over r3, whole/skip         dkedar lkeeol lkeeol lkeeol yf otey otey deeodal
+    @169;v  -
+    t       v r3:20 over r4, whole/skip              aiin teodar teodar teodar otodal otodal otodal k
+    s       -
+    @170;   -
+    @171;   -
+    y       v r3:20 over r4, whole/skip              oteeody aiin aiin aiin teodar teodar teodar otodal
+    e       x r4:14 over r3, whole/skip              otal tedar shes shes y okeeod okeeod dkedar
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       -
+    l       -
+    d       v r3:20 over r4, whole/skip              otodal otodal otodal teodar teodar aiin oteeody oteeody
+    r       -
+    v       -
+    x       x r4:14 over r3, on/skip                 l e k d l e sh r
+    k       x r4:14 over r3, whole/skip              yf lkeeol lkeeol dkedar dkedar okeeod shes shes
+    m       x r4:14 over r3, on/skip                 f y l a e o s s
+    f       -
+    @169;v  @172; r3:25 over r4, whole/skip          teodar teodar teodar aiin aiin oteeody y y
+    t       x r4:14 over r3, whole/skip              k otey otey lkeeol lkeeol dkedar okeeod okeeod
+    s       v r3:30 over r4, whole/skip              oteeody oteeody oteeody y y l d d
+    @170;   -
+    @171;   -
+    y       x r4:14 over r3, whole/skip              deeodal deeodal deeodal otey otey yf dkedar dkedar
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.4 --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel matched.4, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 1 and 4  disc 3  8, disc 4  6, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 3 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       -
+    l       -
+    d       x r4:14 over r3, whole/skip              lkeeol lkeeol lkeeol okeeod okeeod tchor chedaiin chedaiin
+    r       @172; r3:25 over r4, after/skip          ody eody eeody ky eky ar al dal
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, before/skip             dke dked dkeda lk lkee okee tch tcho
+    f       @1171; r4:17 over r3, after/skip         keeol keeol eol eod d chor edaiin edaiin
+    @169;v  -
+    t       -
+    s       v r3:20 over r4, whole/skip              sheky sheky sheky teodar teodar otodal ar ar
+    @170;   @1171; r4:17 over r3, after/skip         kedar edar r keeol eeol eeod chor or
+    @171;   -
+    y       -
+    e       v r3:20 over r4, whole/skip              oteeody oteeody oteeody sheky sheky teodar otodal otodal
+    @172;   v r3:20 over r4, after/after             dy dy ody y ky r l al
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       x r3:18 over r4, whole/skip              ar ar otodal otodal teodar teodar sheky sheky
+    l       v r3:20 over r4, after/after             al l dar r ky y eody dy
+    d       v r3:20 over r4, whole/skip              otodal otodal teodar teodar sheky sheky oteeody oteeody
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, whole/skip         tchor tchor okeeod okeeod lkeeol lkeeol dkedar dkedar
+    m       x r4:14 over r3, whole/skip              okeeod okeeod lkeeol lkeeol dkedar dkedar k shes
+    f       -
+    @169;v  -
+    t       @172; r3:25 over r4, whole/skip          teodar teodar sheky sheky oteeody oteeody x s
+    s       -
+    @170;   -
+    @171;   -
+    y       @172; r3:25 over r4, after/skip          dal al eodar dar eky ky eeody eeody
+    e       x r4:14 over r3, whole/skip              chedaiin chedaiin tchor tchor okeeod okeeod lkeeol lkeeol
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.4 --code distinct --parts between --only quarters --seconds 60 --workers 7
+wheel matched.4, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 2 and 3  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 9, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       -
+    l       -
+    d       x r4:14 over r3, whole/skip              lkeeol lkeeol lkeeol okeeod okeeod tchor chedaiin chedaiin chedaiin
+    r       @172; r3:25 over r4, after/skip          ody eody eeody ky eky ar al dal odal
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, on/skip                 d a r e o o o r sh
+    f       @1171; r4:17 over r3, after/skip         keeol keeol eol eod d chor edaiin edaiin iin
+    @169;v  -
+    t       -
+    s       v r3:20 over r4, whole/skip              sheky sheky sheky teodar teodar otodal ar ar r
+    @170;   @1171; r4:17 over r3, whole/skip         dkedar dkedar dkedar lkeeol lkeeol okeeod tchor tchor tchor
+    @171;   -
+    y       v r3:20 over r4, whole/skip              oteeody oteeody oteeody sheky sheky teodar otodal otodal otodal
+    e       v r3:20 over r4, before/nearer           oteeo otee ot she sh teod otod oto ot
+    @172;   v r3:20 over r4, after/after             dy dy ody y ky r l al dal
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @1171; r4:17 over r3, whole/skip         okeeod okeeod lkeeol lkeeol dkedar dkedar k shes shes
+    l       v r3:20 over r4, after/after             al l dar r ky y teeody eody dy
+    d       v r3:20 over r4, whole/skip              otodal otodal teodar teodar sheky sheky oteeody oteeody oteeody
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, whole/skip         tchor tchor okeeod okeeod lkeeol lkeeol dkedar dkedar dkedar
+    m       v r3:20 over r4, whole/skip              ar ar otodal otodal teodar teodar sheky sheky sheky
+    f       -
+    @169;v  -
+    t       @172; r3:25 over r4, whole/skip          teodar teodar sheky sheky oteeody oteeody x x s
+    s       -
+    @170;   -
+    @171;   -
+    y       v r3:20 over r4, whole/skip              e y d o ar otodal otodal otodal otodal
+    e       x r4:14 over r3, on/skip                 a ch r ch d e l o k
+    @172;   x r4:14 over r3, whole/skip              chedaiin chedaiin sh tchor yf okeeod okeeod lkeeol lkeeol
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 190
+
+$ machine.py survey --wheel matched.5 --code prefix --parts between --only quarters --seconds 60 --workers 7
+wheel matched.5, reader prefix, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 1 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 3  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 1 and 4  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 1  disc 3  6, disc 4  7, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 2 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 2 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  6, disc 4  8, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 3 and 2  disc 3  8, disc 4  6, cells between the discs 14 of 14; bound on the smaller disc 6, proved best
+  quarters 3 and 3  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 4  disc 3  7, disc 4  9, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 4 and 1  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 2  disc 3  7, disc 4  6, cells between the discs 13 of 13; bound on the smaller disc 6, proved best
+  quarters 4 and 3  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       x r4:14 over r3, whole/skip              okeeod okeeod dkedar chety chety deeodal deeodal
+    r       @1171; r4:17 over r3, whole/skip         dkedar dkedar chety y deeodal sh otal
+    v       -
+    x       -
+    k       -
+    m       x r4:14 over r3, after/nearer            keeol ol eeod edar r ety y
+    f       -
+    @169;v  -
+    t       v r3:20 over r4, whole/skip              sheky sheky teodar otodal otodal as k
+    s       @1171; r4:17 over r3, on/skip            l e k k a ch t
+    @170;   -
+    @171;   -
+    y       v r3:20 over r4, whole/skip              oteeody oteeody sheky teodar teodar otodal otodal
+    e       @1171; r4:17 over r3, whole/skip         shes shes lkeeol d okeeod dkedar dkedar
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       -
+    l       @1171; r4:17 over r3, whole/skip         dkedar dkedar okeeod lkeeol lkeeol shes shes
+    d       v r3:20 over r4, after/nearer            dal l dar eky ky eody dy
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, after/after        y ty r d keeod ol keeol
+    m       -
+    f       -
+    @169;v  @172; r3:25 over r4, whole/skip          teodar teodar sheky oteeody oteeody y f
+    t       x r4:14 over r3, whole/skip              chety chety dkedar okeeod okeeod lkeeol lkeeol
+    s       -
+    @170;   -
+    @171;   @1171; r4:17 over r3, whole/skip         otal sh deeodal chety chety dkedar dkedar
+    y       x r4:14 over r3, whole/skip              deeodal deeodal chety yf dkedar okeeod okeeod
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.5 --code distinct --parts between --only quarters --seconds 60 --workers 7
+wheel matched.5, reader distinct, parts between: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 2 and 3  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       @172; r3:25 over r4, on/skip             d e t k sh t o s
+    v       @172; r3:25 over r4, on/skip             y d e y k e t o
+    x       v r3:20 over r4, whole/skip              teodar teodar teodar otodal otodal d d l
+    k       -
+    m       @170; r4:7 over r3, whole/skip           daiin otey otey ofchey shes lkeeol okeeod okeeod
+    f       -
+    @169;v  v r4:1 over r3, whole/skip               tedar tedar aros tchor tchor daiin ofchey ofchey
+    t       @1171; r4:17 over r3, whole/skip         lkeeol lkeeol o okeeod okeeod yf y deeodal
+    s       -
+    @170;   -
+    @171;   @1171; r4:17 over r3, on/skip            s o l l o k ch t
+    y       v r3:20 over r4, whole/skip              oteeody oteeody oteeody sheky sheky teodar otodal otodal
+    e       -
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       x r3:18 over r4, on/skip                 o t d l e d e y
+    l       @1171; r4:17 over r3, whole/skip         dkedar dkedar okeeod okeeod o lkeeol o shes
+    d       v r4:1 over r3, whole/skip               daro daro tchor tchor aros tedar dal dal
+    r       -
+    v       -
+    x       v r3:20 over r4, whole/skip              otodal otodal otodal otodal teodar teodar sheky sheky
+    k       v r3:20 over r4, on/skip                 s o t a t o sh e
+    m       -
+    f       -
+    @169;v  -
+    t       -
+    s       @172; r3:25 over r4, whole/skip          teodar teodar teodar teodar sheky sheky oteeody oteeody
+    @170;   -
+    @171;   -
+    y       -
+    e       @1171; r4:17 over r3, whole/skip         otal otal sh deeodal deeodal y chety yf
+    @172;   x r4:14 over r3, whole/skip              deeodal deeodal deeodal y chety chety dkedar dkedar
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts between --unique --only quarters --seconds 60
+wheel drawn, reader prefix, parts between, CONTROL: every item of rings 3 and 4 an inscription of its own: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 2  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 1 and 3  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 1 and 4  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 2 and 2  disc 3  9, disc 4  7, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 2 and 3  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 2 and 4  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 1  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 3 and 2  disc 3  7, disc 4  8, cells between the discs 15 of 15; bound on the smaller disc 7, proved best
+  quarters 3 and 3  disc 3  8, disc 4  8, cells between the discs 16 of 16; bound on the smaller disc 8, proved best
+  quarters 3 and 4  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 1  disc 3  8, disc 4  9, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+  quarters 4 and 2  disc 3  7, disc 4  7, cells between the discs 14 of 14; bound on the smaller disc 7, proved best
+  quarters 4 and 3  disc 3  9, disc 4  7, cells between the discs 16 of 16; bound on the smaller disc 7, proved best
+  quarters 4 and 4  disc 3  9, disc 4  8, cells between the discs 17 of 17; bound on the smaller disc 8, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       -
+    l       -
+    d       -
+    r       @172; r3:25 over r4, on/skip             #4:32d #4:32e #4:32t #4:31sh #4:30l #4:29r #4:29t #4:28s
+    v       -
+    x       @1171; r4:17 over r3, on/skip            #3:9e #3:9l #3:10d #3:11f #3:12r #3:15d #3:16k #3:17ch
+    k       x r3:18 over r4, on/skip                 #4:29r #4:29d #4:29o #4:27d #4:26y #4:22t #4:20s #4:19o
+    m       -
+    f       -
+    @169;v  v r4:1 over r3, whole/skip               #3:26daiin #3:26daiin #3:27aiin #3:28otal #3:29daro #3:0daiin #3:2ofchey #3:2ofchey
+    t       @1171; r4:17 over r3, whole/skip         #3:6okeeod #3:6okeeod #3:7l #3:9lkeeol #3:10dkedar #3:12aros #3:14y #3:15chedaiin
+    s       -
+    @170;   -
+    @171;   v r4:1 over r3, on/skip                  #3:23r #3:24d #3:24l #3:26n #3:27i #3:29r #3:0d #3:0n
+    y       @1171; r4:17 over r3, on/skip            #3:3sh #3:3s #3:4o #3:6o #3:8o #3:10e #3:11f #3:12a
+    e       -
+    @172;   x r4:14 over r3, on/skip                 #3:0a #3:0n #3:1t #3:2y #3:3e #3:6o #3:9k #3:9o
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       v r3:20 over r4, on/skip                 #4:30o #4:30d #4:30l #4:31e #4:31y #4:32o #4:32y #4:34s
+    l       @1171; r4:17 over r3, whole/skip         #3:10dkedar #3:9lkeeol #3:9lkeeol #3:7l #3:6okeeod #3:4o #3:3shes #3:2ofchey
+    d       v r4:1 over r3, on/skip                  #3:29o #3:28l #3:28t #3:27a #3:26n #3:24l #3:24d #3:23e
+    r       -
+    v       -
+    x       -
+    k       v r3:20 over r4, whole/skip              #4:28as #4:29teodar #4:29teodar #4:30otodal #4:30otodal #4:31sheky #4:31sheky #4:32oteeody
+    m       -
+    f       x r4:14 over r3, whole/skip              #3:11yf #3:10dkedar #3:10dkedar #3:9lkeeol #3:8o #3:6okeeod #3:5d #3:3shes
+    @169;v  -
+    t       -
+    s       -
+    @170;   v r4:1 over r3, on/skip                  #3:3sh #3:2ch #3:2o #3:0n #3:0d #3:29r #3:29d #3:28o
+    @171;   -
+    y       -
+    e       @172; r3:25 over r4, on/skip             #4:29t #4:29d #4:29r #4:30t #4:30d #4:31e #4:31y #4:32t
+    @172;   x r4:14 over r3, on/skip                 #3:15n #3:15d #3:15ch #3:12s #3:12a #3:10a #3:10e #3:9o
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts mixed --only quarters --seconds 60 --workers 7
+wheel drawn, reader prefix, parts mixed: the most letters a readable table carries
+parts a cell may take: disc 3 320, disc 4 328, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 3  disc 3 17, disc 4 17, cells between the discs  1 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 4  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 4  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 4  disc 3 17, disc 4 17, cells between the discs  1 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 4  disc 3 17, disc 4 17, cells between the discs  1 of 34; bound on the smaller disc 17, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       @172; r2:67 over r3, after/nearer        aro aro aro aro aro aro aro aro aro aro aro aro aro aro aro aro aro
+    l       x r3:18 over r1, after/after             paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin
+    d       v r2:55 over r3, after/nearer            edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar
+    r       @169;v r2:9 over r3, whole/skip          otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey
+    v       x r3:18 over r1, after/skip              rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody
+    x       @170; r2:12 over r3, after/skip          ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey
+    k       @171; r2:13 over r3, whole/skip          ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey ofchey
+    m       @172; r2:16 over r3, whole/skip          shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes
+    f       x r2:56 over r3, whole/skip              tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor tchor
+    @169;v  @172; r2:33 over r3, whole/skip          yf yf yf yf yf yf yf yf yf yf yf yf yf yf yf yf yf
+    t       @169;v r2:9 over r3, whole/skip          daro daro daro daro daro daro daro daro daro daro daro daro daro daro daro daro daro
+    s       @172; r2:50 over r3, whole/skip          chety chety chety chety chety chety chety chety chety chety chety chety chety chety chety chety chety
+    @170;   v r3:30 over r1, whole/skip              sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos
+    @171;   v r3:20 over r1, after/after             eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal
+    y       @169;v r2:60 over r3, after/after        al al al al al al al al al al al al al al al al al
+    e       v r3:20 over r1, after/nearer            as as as as as as as as as as as as as as as as as
+    @172;   x r2:39 over r3, after/nearer            kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar kedar
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       @170; r4:7 over r1, whole/skip           soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees soefchees
+    l       @169;v r2:60 over r4, after/nearer       eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody eeody
+    d       @171; r2:47 over r4, after/after         dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar
+    r       x r4:33 over r1, whole/skip              sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher
+    v       x r4:33 over r1, whole/skip              saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin
+    x       @1171; r4:17 over r1, after/after        iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir
+    k       x r2:56 over r4, whole/skip              otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal otodal
+    m       v r4:1 over r1, whole/skip               okees okees okees okees okees okees okees okees okees okees okees okees okees okees okees okees okees
+    f       @171; r2:13 over r4, after/skip          in in in in in in in in in in in in in in in in in
+    @169;v  x r4:33 over r1, whole/skip              soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos
+    t       @1171; r4:17 over r1, after/after        kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals
+    s       @172; r2:16 over r4, after/skip          iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin
+    @170;   x r4:14 over r1, after/nearer            shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy shdy
+    @171;   v r4:1 over r1, after/after              key key key key key key key key key key key key key key key key key
+    y       @169;v r2:60 over r4, after/nearer       eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar eodar
+    e       @1171; r4:17 over r1, after/nearer       paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin
+    @172;   @169;v r2:60 over r4, whole/skip         as as as as as as as as as as as as as as as as as
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code distinct --parts mixed --only quarters --seconds 60 --workers 7
+wheel drawn, reader distinct, parts mixed: the most letters a readable table carries
+parts a cell may take: disc 3 320, disc 4 328, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 3  disc 3 17, disc 4 17, cells between the discs  1 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 4  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 4  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 4  disc 3 17, disc 4 17, cells between the discs  2 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 1  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 2  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 3  disc 3 17, disc 4 17, cells between the discs  0 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 4  disc 3 17, disc 4 17, cells between the discs  1 of 34; bound on the smaller disc 17, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       v r3:20 over r1, before/nearer           karod karod karod karod karod karod karod karod karod karod karod karod karod karod karod karod karod
+    l       x r3:18 over r1, after/after             paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin
+    d       x r3:18 over r1, before/skip             opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii
+    r       v r3:30 over r1, after/nearer            oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos oeos
+    v       x r3:18 over r1, after/skip              rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody rody
+    x       v r3:20 over r1, after/after             ram ram ram ram ram ram ram ram ram ram ram ram ram ram ram ram ram
+    k       v r2:4 over r3, after/skip               ro ro ro ro ro ro ro ro ro ro ro ro ro ro ro ro ro
+    m       v r3:30 over r1, after/nearer            kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees
+    f       @172; r3:25 over r1, whole/skip          sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher
+    @169;v  @172; r3:25 over r1, whole/skip          saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin
+    t       v r3:30 over r1, before/before           soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch soefch
+    s       x r3:18 over r1, whole/skip              qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar
+    @170;   v r3:30 over r1, whole/skip              sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos sos
+    @171;   v r3:30 over r1, after/after             key key key key key key key key key key key key key key key key key
+    y       x r3:18 over r1, whole/skip              okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal
+    e       v r3:20 over r1, before/before           dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda dyda
+    @172;   v r1:0 over r3, on/skip                  sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       x r4:33 over r1, before/skip             dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd dyd
+    l       v r4:1 over r1, before/before            sa sa sa sa sa sa sa sa sa sa sa sa sa sa sa sa sa
+    d       v r4:1 over r1, before/nearer            sal sal sal sal sal sal sal sal sal sal sal sal sal sal sal sal sal
+    r       x r4:33 over r1, whole/skip              sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher sher
+    v       x r4:33 over r1, whole/skip              saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin
+    x       @1171; r4:17 over r1, after/after        iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir
+    k       v r4:1 over r1, whole/skip               ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar
+    m       v r4:1 over r1, after/nearer             kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees kees
+    f       @170; r4:7 over r1, after/nearer         kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam kedam
+    @169;v  @1171; r4:17 over r1, before/nearer      dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd dshd
+    t       @1171; r4:17 over r1, after/after        kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals kals
+    s       @170; r4:7 over r1, whole/skip           ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol ofol
+    @170;   @1171; r4:17 over r1, before/before      p p p p p p p p p p p p p p p p p
+    @171;   @1171; r4:17 over r1, before/skip        pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch pchch
+    y       x r4:14 over r1, after/nearer            ls ls ls ls ls ls ls ls ls ls ls ls ls ls ls ls ls
+    e       x r4:33 over r1, after/after             fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees fchees
+    @172;   @1171; r4:17 over r1, before/skip        opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii opaii
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts between --gap nothing --only own --seconds 240 --workers 7
+wheel drawn, reader prefix, parts between, a line in a gap cuts nothing: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  own copy a letter disc 3  8, disc 4  7, cells between the discs 15 of 15; bound on the smaller disc 17, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1, 2, 4]:
+    o       @170; r4:7 over r3, whole/skip           chety deeodal tedar aiin daro daiin lkeeol
+    l       -
+    d       x r4:14 over r3, whole/skip              s chedaiin deeodal tedar daiin aiin shes
+    r       @1171; r4:17 over r3, after/skip         d ol s y l or al
+    v       @1171; r4:17 over r3, whole/skip         okeeod lkeeol aros chety deeodal tchor otal
+    x       -
+    k       -
+    m       @170; r4:7 over r3, after/nearer         eod eol os ty al chor tal
+    f       -
+    @169;v  @1171; r4:17 over r3, whole/skip         shes okeeod dkedar chedaiin chety deeodal daiin
+    t       -
+    s       x r4:33 over r3, whole/skip              aiin daro ofchey l dkedar yf deeodal
+    @170;   -
+    @171;   -
+    y       -
+    e       @170; r4:7 over r3, whole/skip           otey shes lkeeol aros chedaiin chety tedar
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [1, 2, 3, 4]:
+    o       -
+    l       -
+    d       -
+    r       -
+    v       -
+    x       x r4:14 over r3, whole/skip              daiin tedar tchor deeodal chety chety chedaiin ofchey
+    k       -
+    m       @1171; r4:17 over r3, after/after        chor odal ty aiin os ros dar ro
+    f       -
+    @169;v  @170; r4:7 over r3, whole/skip           tedar tchor deeodal chety chedaiin chedaiin aros daiin
+    t       x r4:33 over r3, after/skip              edar chor odal ety aiin edaiin ros iin
+    s       v r3:20 over r4, whole/skip              s d teodar otodal sheky sheky oteeody l
+    @170;   -
+    @171;   -
+    y       -
+    e       x r4:14 over r3, whole/skip              chedaiin s yf lkeeol okeeod okeeod shes tedar
+    @172;   x r4:14 over r3, after/nearer            ar or al y iin daiin os n
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+
+====================================================================================================
+Survey, a line in a gap cuts the nearest item
+====================================================================================================
+$ machine.py survey --wheel drawn --code prefix --parts between --gap nearest --only quarters --seconds 60
+wheel drawn, reader prefix, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3  9, disc 4 11, cells between the discs 20 of 20; bound on the smaller disc 13, not proved
+  quarters 1 and 2  disc 3 11, disc 4 10, cells between the discs 21 of 21; bound on the smaller disc 14, not proved
+  quarters 1 and 3  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 1 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 11, not proved
+  quarters 2 and 1  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 2 and 2  disc 3 10, disc 4 11, cells between the discs 21 of 21; bound on the smaller disc 13, not proved
+  quarters 2 and 3  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 2 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 3 and 1  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 3 and 2  disc 3 10, disc 4 11, cells between the discs 21 of 21; bound on the smaller disc 11, not proved
+  quarters 3 and 3  disc 3 11, disc 4  9, cells between the discs 20 of 20; bound on the smaller disc 13, not proved
+  quarters 3 and 4  disc 3 11, disc 4 12, cells between the discs 23 of 23; bound on the smaller disc 14, not proved
+  quarters 4 and 1  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 4 and 2  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 4 and 3  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 4 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 13, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [2]:
+    o       -
+    l       @170; r4:7 over r3, whole/skip           yf aros aros aros s chedaiin chedaiin k chety x x
+    d       @1171; r4:17 over r3, whole/skip         x x deeodal deeodal deeodal tchor tchor tchor tedar tedar tedar
+    r       -
+    v       x r4:33 over r3, whole/skip              ofchey ofchey ofchey shes shes okeeod okeeod l lkeeol lkeeol dkedar
+    x       @170; r4:7 over r3, whole/skip           dkedar dkedar dkedar yf yf s y chedaiin chedaiin k k
+    k       -
+    m       -
+    f       @1171; r4:17 over r3, whole/skip         chedaiin k k chety chety deeodal deeodal deeodal tchor tchor tchor
+    @169;v  x r4:14 over r3, whole/skip              aros s y chedaiin chedaiin k chety chety x deeodal deeodal
+    t       v r3:30 over r4, whole/skip              oteeody oteeody oteeody oteeody oteeody sheky otodal otodal otodal teodar teodar
+    s       -
+    @170;   -
+    @171;   @172; r3:25 over r4, whole/skip          otodal otodal otodal otodal otodal teodar teodar teodar d y y
+    y       v r3:30 over r4, whole/skip              l l s x x oteeody oteeody sheky sheky otodal otodal
+    e       v r4:1 over r3, whole/skip               daiin daiin daiin otey otey ofchey shes shes okeeod okeeod okeeod
+    @172;   x r4:33 over r3, whole/skip              otal otal otal daro daro daiin daiin otey ofchey ofchey ofchey
+  disc 4 (dial v r4:1), copies used in quarter [3]:
+    o       @1171; r4:17 over r3, whole/skip         x x chety chety chedaiin chedaiin chedaiin aros aros aros yf
+    l       x r4:14 over r3, whole/skip              chety k chedaiin chedaiin y s aros yf dkedar dkedar dkedar
+    d       v r3:30 over r4, whole/skip              otodal otodal otodal sheky sheky oteeody oteeody x s l l
+    r       @170; r4:7 over r3, whole/skip           aros aros yf yf dkedar dkedar lkeeol l okeeod okeeod okeeod
+    v       @1171; r4:17 over r3, whole/skip         deeodal deeodal deeodal x chety chety k chedaiin y s s
+    x       -
+    k       -
+    m       -
+    f       x r4:33 over r3, whole/skip              l okeeod okeeod okeeod shes shes ofchey otey otey daiin daiin
+    @169;v  v r3:30 over r4, whole/skip              teodar teodar teodar teodar otodal otodal otodal sheky oteeody oteeody oteeody
+    t       @1171; r4:17 over r3, whole/skip         sh tchor tchor tchor deeodal deeodal deeodal chety chety k chedaiin
+    s       -
+    @170;   -
+    @171;   x r4:33 over r3, whole/skip              dkedar lkeeol lkeeol lkeeol okeeod okeeod okeeod shes ofchey ofchey ofchey
+    y       v r3:30 over r4, whole/skip              y y as as teodar teodar teodar otodal otodal otodal sheky
+    e       @1171; r4:17 over r3, whole/skip         dal tedar tedar tedar tchor tchor tchor deeodal deeodal x x
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code distinct --parts between --gap nearest --only quarters --seconds 60 --workers 7
+wheel drawn, reader distinct, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 14, disc 4 14, cells between the discs 28 of 28; bound on the smaller disc 15, not proved
+  quarters 1 and 2  disc 3 14, disc 4 15, cells between the discs 29 of 29; bound on the smaller disc 15, not proved
+  quarters 1 and 3  disc 3 13, disc 4 13, cells between the discs 26 of 26; bound on the smaller disc 13, proved best
+  quarters 1 and 4  disc 3 12, disc 4 12, cells between the discs 24 of 24; bound on the smaller disc 12, proved best
+  quarters 2 and 1  disc 3 12, disc 4 12, cells between the discs 24 of 24; bound on the smaller disc 12, proved best
+  quarters 2 and 2  disc 3 14, disc 4 14, cells between the discs 28 of 28; bound on the smaller disc 15, not proved
+  quarters 2 and 3  disc 3 15, disc 4 15, cells between the discs 30 of 30; bound on the smaller disc 15, not proved
+  quarters 2 and 4  disc 3 13, disc 4 13, cells between the discs 26 of 26; bound on the smaller disc 13, not proved
+  quarters 3 and 1  disc 3 12, disc 4 13, cells between the discs 25 of 25; bound on the smaller disc 13, not proved
+  quarters 3 and 2  disc 3 13, disc 4 12, cells between the discs 25 of 25; bound on the smaller disc 12, proved best
+  quarters 3 and 3  disc 3 14, disc 4 14, cells between the discs 28 of 28; bound on the smaller disc 15, not proved
+  quarters 3 and 4  disc 3 15, disc 4 15, cells between the discs 30 of 30; bound on the smaller disc 15, not proved
+  quarters 4 and 1  disc 3 15, disc 4 15, cells between the discs 30 of 30; bound on the smaller disc 15, proved best
+  quarters 4 and 2  disc 3 13, disc 4 13, cells between the discs 26 of 26; bound on the smaller disc 13, proved best
+  quarters 4 and 3  disc 3 14, disc 4 12, cells between the discs 26 of 26; bound on the smaller disc 13, not proved
+  quarters 4 and 4  disc 3 14, disc 4 14, cells between the discs 28 of 28; bound on the smaller disc 15, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [2]:
+    o       -
+    l       @1171; r4:17 over r3, whole/skip         x deeodal deeodal deeodal deeodal tchor tchor tchor tchor tedar tedar tedar dal dal dal
+    d       v r4:1 over r3, whole/skip               okeeod okeeod l o lkeeol lkeeol lkeeol dkedar dkedar yf yf aros aros aros s
+    r       @170; r4:7 over r3, on/skip              r y f a r s y ch d n k k e t x
+    v       x r4:33 over r3, whole/skip              ofchey ofchey ofchey shes shes d okeeod okeeod okeeod o lkeeol lkeeol lkeeol dkedar dkedar
+    x       v r4:1 over r3, on/skip                  o d o e d o l e l e a r f f a
+    k       @1171; r4:17 over r3, whole/skip         k chety chety chety x deeodal deeodal deeodal deeodal tchor tchor tchor sh sh tedar
+    m       v r3:30 over r4, whole/skip              oteeody sheky sheky sheky sheky otodal otodal otodal otodal teodar teodar teodar teodar teodar as
+    f       x r4:33 over r3, whole/skip              daiin otey otey ofchey ofchey ofchey shes shes o okeeod okeeod okeeod l o lkeeol
+    @169;v  @170; r4:7 over r3, whole/skip           lkeeol lkeeol lkeeol dkedar dkedar dkedar yf yf aros aros s y chedaiin chedaiin chedaiin
+    t       x r4:14 over r3, whole/skip              aros aros s y chedaiin chedaiin chedaiin chedaiin k chety chety x deeodal deeodal deeodal
+    s       @172; r3:25 over r4, whole/skip          otodal otodal otodal teodar teodar teodar teodar as as d y d s s l
+    @170;   -
+    @171;   v r3:30 over r4, whole/skip              l s x oteeody oteeody oteeody oteeody sheky sheky sheky otodal otodal otodal otodal otodal
+    y       x r4:14 over r3, whole/skip              dkedar dkedar yf yf yf aros s y chedaiin chedaiin chedaiin chedaiin k chety chety
+    e       x r4:33 over r3, whole/skip              otal otal daro daro daro daiin daiin daiin otey otey ofchey ofchey ofchey shes shes
+    @172;   @170; r4:7 over r3, whole/skip           shes o d okeeod okeeod l o lkeeol lkeeol dkedar dkedar dkedar dkedar yf yf
+  disc 4 (dial v r4:1), copies used in quarter [3]:
+    o       v r3:30 over r4, whole/skip              otodal sheky sheky sheky sheky oteeody oteeody oteeody oteeody oteeody x l l o o
+    l       x r4:33 over r3, whole/skip              shes shes ofchey ofchey ofchey otey otey otey daiin daiin daiin daro daro otal otal
+    d       @170; r4:7 over r3, whole/skip           aros aros yf yf dkedar dkedar dkedar dkedar lkeeol lkeeol lkeeol okeeod okeeod okeeod d
+    r       v r3:30 over r4, on/skip                 t o d l sh sh e y o t e y x s l
+    v       @172; r3:25 over r4, whole/skip          d y y d d as as teodar teodar teodar teodar otodal otodal otodal otodal
+    x       -
+    k       x r4:14 over r3, whole/skip              deeodal x x chety chety chety k k chedaiin chedaiin chedaiin s aros aros yf
+    m       v r4:1 over r3, on/skip                  k l o e l o l d e o d e y ch f
+    f       x r4:33 over r3, whole/skip              l okeeod okeeod okeeod okeeod d o shes shes ofchey ofchey otey otey daiin daiin
+    @169;v  @170; r4:7 over r3, whole/skip           chedaiin chedaiin chedaiin chedaiin y s s aros aros yf yf dkedar dkedar lkeeol lkeeol
+    t       -
+    s       v r3:30 over r4, whole/skip              as as teodar teodar teodar teodar teodar otodal otodal otodal otodal sheky sheky sheky oteeody
+    @170;   x r4:33 over r3, whole/skip              lkeeol lkeeol lkeeol lkeeol o l okeeod okeeod okeeod d o ofchey ofchey ofchey otey
+    @171;   @170; r4:7 over r3, whole/skip           chety chety k k chedaiin chedaiin chedaiin chedaiin y s s yf yf dkedar dkedar
+    y       @170; r4:7 over r3, on/skip              x t e ch k n n a ch ch y r f y r
+    e       x r4:33 over r3, whole/skip              dkedar dkedar dkedar dkedar lkeeol lkeeol lkeeol o l okeeod okeeod o shes shes ofchey
+    @172;   v r4:1 over r3, whole/skip               y s s aros aros yf yf yf dkedar dkedar dkedar lkeeol o l okeeod
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 198
+
+$ machine.py survey --wheel matched.1 --code prefix --parts between --gap nearest --only quarters --seconds 60 --workers 7
+wheel matched.1, reader prefix, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 14, not proved
+  quarters 1 and 2  disc 3 11, disc 4 10, cells between the discs 21 of 21; bound on the smaller disc 14, not proved
+  quarters 1 and 3  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 1 and 4  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 11, not proved
+  quarters 2 and 1  disc 3 10, disc 4  9, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 2 and 2  disc 3 10, disc 4 11, cells between the discs 21 of 21; bound on the smaller disc 14, not proved
+  quarters 2 and 3  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 14, not proved
+  quarters 2 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 3 and 1  disc 3 10, disc 4  9, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 3 and 2  disc 3  9, disc 4 11, cells between the discs 20 of 20; bound on the smaller disc 11, not proved
+  quarters 3 and 3  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 3 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 14, not proved
+  quarters 4 and 1  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 14, not proved
+  quarters 4 and 2  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 4 and 3  disc 3  9, disc 4 11, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 4 and 4  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       v r3:20 over r4, whole/skip              teodar teodar teodar ar y s r r f l k
+    l       x r4:33 over r3, whole/skip              chety chety daro daro otal ofchey ofchey ofchey daiin daiin daiin
+    d       @172; r3:25 over r4, whole/skip          oteeody oteeody oteeody sheky sheky otodal otodal otodal teodar teodar teodar
+    r       -
+    v       -
+    x       @170; r4:7 over r3, whole/skip           aiin daiin daiin dal dal lkeeol lkeeol lkeeol okeeod okeeod okeeod
+    k       v r3:20 over r4, whole/skip              otodal otodal otodal teodar teodar ar ar y s s r
+    m       @172; r3:25 over r4, whole/skip          d x x oteeody oteeody sheky sheky sheky otodal otodal otodal
+    f       @1171; r4:17 over r3, whole/skip         s okeeod okeeod okeeod dkedar yf otey otey k deeodal deeodal
+    @169;v  -
+    t       -
+    s       x r4:33 over r3, whole/skip              tedar tedar tedar shes shes daiin chety chety daro otal otal
+    @170;   @1171; r4:17 over r3, whole/skip         lkeeol lkeeol lkeeol s okeeod dkedar dkedar dkedar otey otey otey
+    @171;   -
+    y       -
+    e       v r3:20 over r4, after/after             ody eody teeody y ky al odal todal r dar odar
+    @172;   x r3:18 over r4, whole/skip              sheky sheky sheky otodal otodal teodar teodar teodar ar ar y
+  disc 4 (dial v r4:1), copies used in quarter [3]:
+    o       @1171; r4:17 over r3, whole/skip         yf dkedar dkedar okeeod okeeod okeeod s lkeeol lkeeol dal dal
+    l       x r4:14 over r3, whole/skip              okeeod okeeod okeeod l lkeeol lkeeol lkeeol dal dal daiin aiin
+    d       v r3:20 over r4, after/skip              eodar dar ar todal odal dal al eky ky eeody ody
+    r       -
+    v       @1171; r4:17 over r3, whole/skip         otey otey yf dkedar dkedar dkedar okeeod okeeod s lkeeol y
+    x       x r4:33 over r3, whole/skip              otal otal daro chety chety daiin daiin shes shes tedar sh
+    k       -
+    m       -
+    f       -
+    @169;v  @172; r3:25 over r4, whole/skip          otodal otodal otodal sheky sheky sheky sheky oteeody oteeody x l
+    t       v r4:1 over r3, whole/skip               dal daiin daiin aiin ofchey ofchey ofchey otal otal daro chety
+    s       v r3:20 over r4, whole/skip              r r s y y ar ar teodar teodar otodal otodal
+    @170;   -
+    @171;   -
+    y       x r4:14 over r3, whole/skip              deeodal deeodal deeodal otey otey otey yf dkedar dkedar okeeod okeeod
+    e       @1171; r4:17 over r3, whole/skip         tchor tchor tchor deeodal deeodal deeodal deeodal otey otey yf dkedar
+    @172;   @172; r3:25 over r4, whole/skip          ar ar teodar teodar teodar otodal otodal otodal sheky sheky oteeody
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.2 --code prefix --parts between --gap nearest --only quarters --seconds 60 --workers 7
+wheel matched.2, reader prefix, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 12, disc 4 10, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 1 and 2  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 1 and 3  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 12, not proved
+  quarters 1 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 11, not proved
+  quarters 2 and 1  disc 3  9, disc 4 11, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 2 and 2  disc 3 12, disc 4 10, cells between the discs 22 of 22; bound on the smaller disc 13, not proved
+  quarters 2 and 3  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 2 and 4  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 3 and 1  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 3 and 2  disc 3 10, disc 4  9, cells between the discs 19 of 19; bound on the smaller disc 11, not proved
+  quarters 3 and 3  disc 3 10, disc 4 11, cells between the discs 21 of 21; bound on the smaller disc 14, not proved
+  quarters 3 and 4  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 4 and 1  disc 3 10, disc 4 12, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 4 and 2  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 12, not proved
+  quarters 4 and 3  disc 3  9, disc 4 11, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 4 and 4  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       v r4:1 over r3, whole/skip               dkedar dkedar dkedar okeeod okeeod yf yf aiin k s deeodal
+    l       @170; r4:7 over r3, whole/skip           aiin aiin k deeodal deeodal deeodal l otal otal x chedaiin
+    d       -
+    r       -
+    v       -
+    x       @172; r3:25 over r4, whole/skip          otodal ar ar s s r r l l o as
+    k       v r3:30 over r4, whole/skip              sheky sheky sheky teodar teodar teodar otodal otodal otodal ar y
+    m       @170; r4:7 over r3, whole/skip           okeeod okeeod okeeod aiin aiin aiin k deeodal deeodal deeodal otal
+    f       x r4:14 over r3, whole/skip              s deeodal deeodal l otal otal otal x chedaiin chedaiin tchor
+    @169;v  -
+    t       @172; r3:25 over r4, whole/skip          teodar teodar otodal otodal ar ar d y s r l
+    s       v r3:30 over r4, whole/skip              oteeody oteeody oteeody sheky sheky sheky sheky teodar teodar teodar otodal
+    @170;   -
+    @171;   -
+    y       @170; r4:7 over r3, whole/skip           lkeeol lkeeol lkeeol dkedar dkedar dkedar okeeod okeeod yf yf k
+    e       x r4:33 over r3, whole/skip              otey otey daro ofchey ofchey ofchey chety chety tedar tedar sh
+    @172;   v r3:30 over r4, whole/skip              y y e x oteeody oteeody oteeody oteeody sheky sheky teodar
+  disc 4 (dial v r4:1), copies used in quarter [2]:
+    o       v r3:30 over r4, whole/skip              teodar teodar sheky sheky sheky oteeody oteeody oteeody e y y
+    l       x r4:33 over r3, whole/skip              d sh tedar tedar tedar chety ofchey ofchey daro otey otey
+    d       @172; r3:25 over r4, whole/skip          r s ar ar otodal otodal otodal teodar teodar sheky sheky
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, whole/skip         tchor tchor chedaiin chedaiin chedaiin chedaiin otal otal deeodal deeodal deeodal
+    m       v r3:30 over r4, whole/skip              otodal otodal teodar teodar teodar teodar sheky sheky oteeody oteeody oteeody
+    f       @172; r3:25 over r4, whole/skip          l l r s s y ar ar otodal otodal teodar
+    @169;v  v r4:1 over r3, whole/skip               yf yf okeeod dkedar dkedar dkedar lkeeol lkeeol sh dal tedar
+    t       -
+    s       @170; r4:7 over r3, whole/skip           otal otal deeodal deeodal deeodal s aiin aiin okeeod okeeod dkedar
+    @170;   @1171; r4:17 over r3, whole/skip         shes daiin tchor tchor tchor tchor chedaiin chedaiin otal otal otal
+    @171;   v r4:1 over r3, whole/skip               s k yf yf okeeod okeeod dkedar dkedar lkeeol lkeeol lkeeol
+    y       -
+    e       -
+    @172;   @170; r4:7 over r3, whole/skip           chedaiin chedaiin x otal otal otal deeodal deeodal k aiin aiin
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel matched.3 --code prefix --parts between --gap nearest --only quarters --seconds 60 --workers 7
+wheel matched.3, reader prefix, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 11, disc 4 10, cells between the discs 21 of 21; bound on the smaller disc 14, not proved
+  quarters 1 and 2  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 1 and 3  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 12, not proved
+  quarters 1 and 4  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 11, not proved
+  quarters 2 and 1  disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 2 and 2  disc 3 10, disc 4 12, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 2 and 3  disc 3 12, disc 4 11, cells between the discs 23 of 23; bound on the smaller disc 14, not proved
+  quarters 2 and 4  disc 3 10, disc 4  9, cells between the discs 19 of 19; bound on the smaller disc 12, not proved
+  quarters 3 and 1  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 12, not proved
+  quarters 3 and 2  disc 3  9, disc 4 10, cells between the discs 19 of 19; bound on the smaller disc 11, not proved
+  quarters 3 and 3  disc 3 12, disc 4 11, cells between the discs 23 of 23; bound on the smaller disc 14, not proved
+  quarters 3 and 4  disc 3 12, disc 4 12, cells between the discs 24 of 24; bound on the smaller disc 14, not proved
+  quarters 4 and 1  disc 3 11, disc 4 11, cells between the discs 22 of 22; bound on the smaller disc 14, not proved
+  quarters 4 and 2  disc 3  9, disc 4  9, cells between the discs 18 of 18; bound on the smaller disc 12, not proved
+  quarters 4 and 3  disc 3 11, disc 4  9, cells between the discs 20 of 20; bound on the smaller disc 12, not proved
+  quarters 4 and 4  disc 3 12, disc 4 11, cells between the discs 23 of 23; bound on the smaller disc 14, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       @1171; r4:17 over r3, whole/skip         x chedaiin chedaiin chedaiin chedaiin chedaiin aros aros aros daiin daiin dal
+    l       x r4:14 over r3, whole/skip              deeodal d d chety chety chety chedaiin chedaiin chedaiin aros aros aros
+    d       @172; r3:25 over r4, whole/skip          as as as k k s l l s r r f
+    r       x r4:33 over r3, whole/skip              tedar tedar tedar tedar shes shes y okeeod okeeod dkedar dkedar dkedar
+    v       -
+    x       v r3:30 over r4, whole/skip              oteeody aiin aiin aiin aiin aiin teodar teodar teodar otodal otodal as
+    k       @172; r3:25 over r4, whole/skip          otodal otodal otodal otodal otodal otodal k s l s y y
+    m       x r4:14 over r3, whole/skip              k k sh deeodal deeodal deeodal d chety chety chedaiin chedaiin chedaiin
+    f       x r4:33 over r3, whole/skip              ofchey ofchey ofchey otal otal otal tedar shes shes okeeod okeeod o
+    @169;v  -
+    t       -
+    s       -
+    @170;   @172; r3:25 over r4, whole/skip          teodar teodar teodar teodar teodar teodar otodal otodal otodal k s l
+    @171;   -
+    y       v r3:30 over r4, whole/skip              y y y y x x oteeody oteeody oteeody aiin teodar teodar
+    e       x r4:33 over r3, whole/skip              tchor tchor tchor daro daro daro ofchey ofchey otal tedar tedar shes
+    @172;   x r4:14 over r3, whole/skip              dkedar lkeeol lkeeol lkeeol lkeeol lkeeol otey otey k deeodal deeodal deeodal
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       v r3:20 over r4, whole/skip              r r e y s l l l k otodal otodal otodal
+    l       x r4:33 over r3, whole/skip              shes shes tedar tedar otal otal ofchey ofchey daro tchor tchor tchor
+    d       @172; r3:25 over r4, whole/skip          k k as as otodal otodal otodal otodal teodar aiin aiin aiin
+    r       v r3:20 over r4, whole/skip              ar f r r y y s s s k as as
+    v       x r4:33 over r3, whole/skip              y s shes shes tedar tedar otal otal ofchey daro daro daro
+    x       @1171; r4:17 over r3, whole/skip         chedaiin chedaiin chedaiin chedaiin x chety chety chety deeodal sh k otey
+    k       -
+    m       -
+    f       v r3:30 over r4, whole/skip              otodal otodal otodal teodar teodar teodar teodar aiin oteeody oteeody oteeody oteeody
+    @169;v  v r3:30 over r4, after/after             todal dal l l eodar odar dar r n teeody eody ody
+    t       @170; r4:7 over r3, whole/skip           deeodal deeodal deeodal deeodal sh k otey otey lkeeol lkeeol dkedar dkedar
+    s       -
+    @170;   -
+    @171;   x r4:33 over r3, whole/skip              lkeeol dkedar dkedar dkedar l okeeod okeeod okeeod shes tedar tedar tedar
+    y       @1171; r4:17 over r3, whole/skip         daiin daiin daiin daiin aros aros aros aros chedaiin x x chety
+    e       @170; r4:7 over r3, whole/skip           x chety chety chety d deeodal deeodal deeodal otey yf yf yf
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts between --gap nearest --unique --only quarters --seconds 60 --workers 7
+wheel drawn, reader prefix, parts between, a line in a gap cuts nearest, CONTROL: every item of rings 3 and 4 an inscription of its own: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 2  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 3  disc 3 16, disc 4 15, cells between the discs 31 of 31; bound on the smaller disc 15, proved best
+  quarters 1 and 4  disc 3 14, disc 4 15, cells between the discs 29 of 29; bound on the smaller disc 14, proved best
+  quarters 2 and 1  disc 3 15, disc 4 14, cells between the discs 29 of 29; bound on the smaller disc 14, proved best
+  quarters 2 and 2  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 3  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 4  disc 3 16, disc 4 15, cells between the discs 31 of 31; bound on the smaller disc 15, proved best
+  quarters 3 and 1  disc 3 16, disc 4 15, cells between the discs 31 of 31; bound on the smaller disc 15, proved best
+  quarters 3 and 2  disc 3 14, disc 4 14, cells between the discs 28 of 28; bound on the smaller disc 14, proved best
+  quarters 3 and 3  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 4  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 1  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 2  disc 3 15, disc 4 16, cells between the discs 31 of 31; bound on the smaller disc 15, proved best
+  quarters 4 and 3  disc 3 15, disc 4 14, cells between the discs 29 of 29; bound on the smaller disc 14, proved best
+  quarters 4 and 4  disc 3 17, disc 4 17, cells between the discs 34 of 34; bound on the smaller disc 17, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       @1171; r4:17 over r3, on/skip            #3:11y #3:11f #3:12a #3:12r #3:12s #3:13s #3:14y #3:15ch #3:15d #3:15i #3:15n #3:16k #3:17e #3:17y #3:18x #3:19d #3:19e
+    l       @172; r3:25 over r4, on/skip             #4:32t #4:32o #4:31y #4:31e #4:31sh #4:31sh #4:30l #4:30d #4:30o #4:30o #4:29r #4:29r #4:29o #4:29t #4:28s #4:28a #4:27d
+    d       @170; r4:7 over r3, on/skip              #3:2e #3:3sh #3:3e #3:4o #3:4o #3:5d #3:6k #3:6e #3:6d #3:8o #3:9l #3:9e #3:9l #3:10k #3:10a #3:10r #3:11f
+    r       @1171; r4:17 over r3, on/skip            #3:10d #3:10d #3:10r #3:11y #3:11f #3:12a #3:12r #3:12s #3:13s #3:14y #3:15ch #3:15a #3:15n #3:16k #3:17ch #3:17t #3:17y
+    v       x r3:18 over r4, on/skip                 #4:29o #4:29t #4:28s #4:28a #4:27d #4:26y #4:26y #4:25d #4:24s #4:24s #4:23l #4:22t #4:21y #4:20s #4:19o #4:19o #4:18r
+    x       @1171; r4:17 over r3, on/skip            #3:9e #3:9l #3:10d #3:10d #3:10r #3:11y #3:11f #3:11f #3:12r #3:12s #3:13s #3:15ch #3:15d #3:15i #3:15n #3:16k #3:17ch
+    k       @172; r3:25 over r4, on/skip             #4:34s #4:33x #4:32y #4:32d #4:32e #4:32t #4:32o #4:31y #4:31k #4:31sh #4:30l #4:30a #4:30o #4:30o #4:29r #4:29r #4:29d
+    m       x r3:18 over r4, on/skip                 #4:29r #4:29r #4:29d #4:29e #4:29t #4:28s #4:28a #4:27d #4:26y #4:25d #4:25d #4:24s #4:23l #4:22t #4:22t #4:21y #4:20s
+    f       @1171; r4:17 over r3, whole/skip         #3:7l #3:8o #3:9lkeeol #3:9lkeeol #3:9lkeeol #3:10dkedar #3:10dkedar #3:10dkedar #3:11yf #3:11yf #3:12aros #3:12aros #3:13s #3:14y #3:15chedaiin #3:15chedaiin #3:15chedaiin
+    @169;v  @172; r3:25 over r4, on/skip             #4:0o #4:35l #4:35l #4:34s #4:33x #4:32y #4:32d #4:32o #4:32t #4:32o #4:31y #4:31sh #4:31sh #4:30l #4:30d #4:30t #4:30o
+    t       x r3:18 over r4, on/skip                 #4:30d #4:30o #4:30t #4:30o #4:29r #4:29d #4:29o #4:29e #4:29t #4:28s #4:27d #4:26y #4:25d #4:24s #4:24s #4:23l #4:22t
+    s       @1171; r4:17 over r3, whole/skip         #3:5d #3:6okeeod #3:6okeeod #3:7l #3:8o #3:9lkeeol #3:9lkeeol #3:9lkeeol #3:9lkeeol #3:10dkedar #3:10dkedar #3:11yf #3:11yf #3:12aros #3:12aros #3:13s #3:14y
+    @170;   x r3:18 over r4, on/skip                 #4:31sh #4:30l #4:30l #4:30d #4:30t #4:30o #4:29r #4:29r #4:29d #4:29e #4:29t #4:28a #4:27d #4:26y #4:25d #4:25d #4:24s
+    @171;   v r3:20 over r4, on/skip                 #4:32o #4:32e #4:32t #4:32o #4:31y #4:31e #4:31sh #4:31sh #4:30l #4:30d #4:30t #4:30o #4:29r #4:29d #4:29e #4:29t #4:28s
+    y       @1171; r4:17 over r3, on/skip            #3:3sh #3:3s #3:4o #3:5d #3:6o #3:6k #3:6o #3:7l #3:8o #3:9l #3:9e #3:9l #3:10e #3:10r #3:11y #3:11f #3:12a
+    e       x r4:14 over r3, on/skip                 #3:0n #3:1t #3:1y #3:2o #3:2ch #3:2y #3:3sh #3:3s #3:4o #3:5d #3:6o #3:6o #3:7l #3:8o #3:9k #3:9o #3:10d
+    @172;   x r4:14 over r3, on/skip                 #3:0a #3:0n #3:1t #3:1y #3:2o #3:2ch #3:2y #3:3sh #3:3e #3:4o #3:5d #3:6k #3:6o #3:7l #3:8o #3:9k #3:9o
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       v r3:20 over r4, on/skip                 #4:29d #4:29r #4:29r #4:30o #4:30t #4:30d #4:30l #4:30l #4:31sh #4:31e #4:31y #4:32o #4:32t #4:32o #4:32y #4:33x #4:34s
+    l       x r4:14 over r3, whole/skip              #3:9lkeeol #3:9lkeeol #3:9lkeeol #3:9lkeeol #3:7l #3:6okeeod #3:6okeeod #3:6okeeod #3:5d #3:4o #3:3shes #3:3shes #3:2ofchey #3:2ofchey #3:1otey #3:1otey #3:0daiin
+    d       v r3:20 over r4, on/skip                 #4:29t #4:29o #4:29d #4:29r #4:29r #4:30o #4:30t #4:30d #4:30a #4:30l #4:31sh #4:31k #4:31y #4:32t #4:32e #4:32d #4:32y
+    r       x r3:18 over r4, on/skip                 #4:25d #4:26y #4:26y #4:27d #4:28a #4:28s #4:29t #4:29e #4:29d #4:29r #4:30o #4:30t #4:30d #4:30l #4:31sh #4:31sh #4:31k
+    v       @1171; r4:17 over r3, on/skip            #3:12s #3:12r #3:12a #3:11f #3:11y #3:10r #3:10d #3:10d #3:9l #3:9e #3:9l #3:8o #3:6d #3:6k #3:6o #3:5d #3:4o
+    x       x r4:14 over r3, on/skip                 #3:11y #3:10r #3:10a #3:10k #3:10d #3:9o #3:9k #3:9l #3:8o #3:6d #3:6e #3:6o #3:5d #3:3s #3:3sh #3:2y #3:2ch
+    k       x r3:18 over r4, on/skip                 #4:23l #4:24s #4:24s #4:25d #4:26y #4:26y #4:27d #4:28a #4:28s #4:29t #4:29o #4:29a #4:29r #4:30o #4:30t #4:30d #4:30l
+    m       @1171; r4:17 over r3, whole/skip         #3:15chedaiin #3:14y #3:13s #3:12aros #3:12aros #3:11yf #3:11yf #3:11yf #3:10dkedar #3:10dkedar #3:10dkedar #3:9lkeeol #3:9lkeeol #3:8o #3:7l #3:6okeeod #3:6okeeod
+    f       @172; r3:25 over r4, on/skip             #4:30t #4:30o #4:30d #4:30l #4:31sh #4:31sh #4:31k #4:31y #4:32o #4:32t #4:32o #4:32y #4:33x #4:34s #4:35l #4:35l #4:0o
+    @169;v  x r3:18 over r4, on/skip                 #4:21y #4:22t #4:22t #4:23l #4:24s #4:24s #4:25d #4:25d #4:26y #4:27d #4:28s #4:29t #4:29e #4:29d #4:29r #4:30o #4:30t
+    t       @1171; r4:17 over r3, on/skip            #3:15n #3:15n #3:15a #3:15ch #3:14y #3:13s #3:13s #3:12s #3:12a #3:11f #3:11y #3:10a #3:10k #3:9l #3:9e #3:9l #3:8o
+    s       @1171; r4:17 over r3, on/skip            #3:16k #3:16k #3:15n #3:15a #3:15e #3:15ch #3:14y #3:13s #3:12s #3:12a #3:11f #3:11y #3:10a #3:10k #3:9l #3:9o #3:9l
+    @170;   x r3:18 over r4, on/skip                 #4:18r #4:19o #4:20s #4:20s #4:21y #4:22t #4:22t #4:23l #4:24s #4:24s #4:25d #4:26y #4:27d #4:28s #4:29t #4:29e #4:29d
+    @171;   @1171; r4:17 over r3, on/skip            #3:17y #3:17t #3:17ch #3:16k #3:15n #3:15i #3:15a #3:15ch #3:14y #3:13s #3:12s #3:12a #3:11f #3:11y #3:10r #3:10e #3:10d
+    y       @1171; r4:17 over r3, on/skip            #3:18x #3:17y #3:17t #3:17ch #3:16k #3:15n #3:15n #3:15a #3:15ch #3:14y #3:13s #3:12s #3:12a #3:11f #3:11y #3:10r #3:10e
+    e       v r3:20 over r4, on/skip                 #4:19o #4:20s #4:21y #4:22t #4:22t #4:23l #4:24s #4:24s #4:25d #4:25d #4:26y #4:27d #4:28s #4:29t #4:29o #4:29d #4:29r
+    @172;   @172; r3:25 over r4, on/skip             #4:26y #4:27d #4:28a #4:28s #4:29t #4:29e #4:29d #4:29a #4:29r #4:30o #4:30t #4:30d #4:30l #4:31sh #4:31e #4:31y #4:32o
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts mixed --gap nearest --only quarters --seconds 60 --workers 7
+wheel drawn, reader prefix, parts mixed, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 320, disc 4 328, of them with a knife between the turning discs 72
+  quarters 1 and 1  disc 3 17, disc 4 17, cells between the discs 12 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 2  disc 3 17, disc 4 17, cells between the discs 14 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 3  disc 3 17, disc 4 17, cells between the discs  9 of 34; bound on the smaller disc 17, proved best
+  quarters 1 and 4  disc 3 17, disc 4 17, cells between the discs  7 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 1  disc 3 17, disc 4 17, cells between the discs  7 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 2  disc 3 17, disc 4 17, cells between the discs 12 of 34; bound on the smaller disc 17, proved best
+  quarters 2 and 3  disc 3 17, disc 4 17, cells between the discs 12 of 34; bound on the smaller disc 17, not proved
+  quarters 2 and 4  disc 3 17, disc 4 17, cells between the discs 10 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 1  disc 3 17, disc 4 17, cells between the discs  8 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 2  disc 3 17, disc 4 17, cells between the discs  6 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 3  disc 3 17, disc 4 17, cells between the discs 13 of 34; bound on the smaller disc 17, proved best
+  quarters 3 and 4  disc 3 17, disc 4 17, cells between the discs 14 of 34; bound on the smaller disc 17, not proved
+  quarters 4 and 1  disc 3 17, disc 4 17, cells between the discs 14 of 34; bound on the smaller disc 17, not proved
+  quarters 4 and 2  disc 3 17, disc 4 17, cells between the discs  9 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 3  disc 3 17, disc 4 17, cells between the discs  8 of 34; bound on the smaller disc 17, proved best
+  quarters 4 and 4  disc 3 17, disc 4 17, cells between the discs 12 of 34; bound on the smaller disc 17, proved best
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1]:
+    o       x r2:5 over r3, after/skip               ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey
+    l       @1171; r4:17 over r3, on/skip            r y f a r s s y ch a n k k t y x d
+    d       v r2:55 over r3, after/nearer            edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar edar
+    r       @170; r2:12 over r3, after/skip          es es es es es es es es es es es es es es es es es
+    v       @1171; r4:17 over r3, whole/skip         lkeeol dkedar dkedar dkedar yf yf aros aros aros s y chedaiin chedaiin chedaiin k chety chety
+    x       v r2:38 over r3, after/skip              in in in in in in in in in in in in in in in in in
+    k       x r4:14 over r3, whole/skip              okeeod okeeod okeeod l lkeeol lkeeol lkeeol lkeeol dkedar dkedar dkedar yf aros aros s y chedaiin
+    m       v r3:20 over r4, whole/skip              otodal otodal otodal otodal otodal teodar teodar teodar teodar teodar as d y d d s l
+    f       v r3:20 over r1, whole/skip              qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar qokar
+    @169;v  v r3:20 over r1, whole/skip              okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal okal
+    t       x r3:18 over r1, on/skip                 m m m m m m m m m m m m m m m m m
+    s       @171; r2:30 over r3, after/nearer        eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol eeol
+    @170;   v r3:20 over r1, whole/skip              shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal shkeal
+    @171;   v r3:20 over r1, after/after             eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal eal
+    y       @170; r2:29 over r3, after/skip          eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod eeod
+    e       x r3:18 over r4, whole/skip              oteeody sheky sheky sheky sheky otodal otodal otodal otodal otodal teodar teodar teodar as as d y
+    @172;   v r3:20 over r4, whole/skip              s x oteeody oteeody oteeody oteeody oteeody sheky sheky sheky otodal otodal otodal otodal teodar teodar teodar
+  disc 4 (dial v r4:1), copies used in quarter [1]:
+    o       @169;v r2:60 over r4, after/nearer       eody eody eody eody eody eody eody eody eody eody eody eody eody eody eody eody eody
+    l       x r4:14 over r1, after/skip              fol fol fol fol fol fol fol fol fol fol fol fol fol fol fol fol fol
+    d       @170; r4:7 over r1, on/skip              m m m m m m m m m m m m m m m m m
+    r       v r2:55 over r4, after/nearer            al al al al al al al al al al al al al al al al al
+    v       @170; r4:7 over r1, after/nearer         ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey ey
+    x       @1171; r4:17 over r1, after/after        iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir iir
+    k       x r4:14 over r3, whole/skip              yf yf dkedar dkedar dkedar lkeeol lkeeol lkeeol lkeeol l okeeod okeeod d o shes shes ofchey
+    m       v r4:1 over r1, after/skip               ees ees ees ees ees ees ees ees ees ees ees ees ees ees ees ees ees
+    f       @170; r4:7 over r1, whole/skip           rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam rkedam
+    @169;v  @172; r3:25 over r4, whole/skip          otodal otodal otodal otodal otodal sheky sheky sheky sheky oteeody oteeody oteeody oteeody x s l l
+    t       v r4:1 over r1, after/nearer             chees chees chees chees chees chees chees chees chees chees chees chees chees chees chees chees chees
+    s       @172; r2:16 over r4, after/skip          iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin
+    @170;   v r3:20 over r4, whole/skip              t t l s s d y y d as teodar teodar teodar teodar otodal otodal otodal
+    @171;   @1171; r4:17 over r3, whole/skip         chety chety chety k chedaiin chedaiin chedaiin chedaiin y s aros aros yf yf dkedar dkedar dkedar
+    y       @172; r3:25 over r4, whole/skip          as as teodar teodar teodar teodar teodar otodal otodal otodal otodal sheky sheky sheky oteeody oteeody oteeody
+    e       @1171; r4:17 over r1, after/nearer       paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin paiin
+    @172;   @1171; r4:17 over r3, whole/skip         deeodal deeodal x chety chety chety k k chedaiin chedaiin chedaiin y s aros aros yf yf
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+$ machine.py survey --wheel drawn --code prefix --parts between --gap nearest --only own --seconds 240 --workers 7
+wheel drawn, reader prefix, parts between, a line in a gap cuts nearest: the most letters a readable table carries
+parts a cell may take: disc 3 72, disc 4 72, of them with a knife between the turning discs 72
+  own copy a letter disc 3 10, disc 4 10, cells between the discs 20 of 20; bound on the smaller disc 17, not proved
+the table with most letters on its poorer disc:
+  disc 3 (dial v r3:30), copies used in quarter [1, 2, 3, 4]:
+    o       @170; r4:7 over r3, whole/skip           aros aros chedaiin tchor daiin ofchey l lkeeol lkeeol dkedar
+    l       @170; r4:7 over r3, whole/skip           shes shes okeeod y tedar daiin daro daiin daiin otey
+    d       v r4:1 over r3, whole/skip               tchor tchor tedar daiin dkedar aros chety x deeodal deeodal
+    r       -
+    v       -
+    x       @1171; r4:17 over r3, whole/skip         daiin daiin ofchey dkedar tchor tedar daiin otal otal daro
+    k       v r3:20 over r4, whole/skip              otodal otodal teodar s aiin l x oteeody oteeody sheky
+    m       v r3:30 over r4, whole/skip              sheky sheky otodal l e aiin o s x x
+    f       @172; r3:25 over r4, whole/skip          l s oteeody as x s aiin r r l
+    @169;v  -
+    t       -
+    s       -
+    @170;   x r4:14 over r3, whole/skip              deeodal deeodal tchor otal lkeeol dkedar chedaiin chedaiin k chety
+    @171;   v r3:20 over r4, on/skip                 n i m e y r k y s f
+    y       -
+    e       -
+    @172;   @170; r4:7 over r3, whole/skip           aiin otal daro okeeod chety deeodal sh tedar dal dal
+  disc 4 (dial v r4:1), copies used in quarter [1, 2, 3, 4]:
+    o       -
+    l       @170; r4:7 over r3, after/after          es tey n n aiin l chor daiin ros edar
+    d       v r3:20 over r4, whole/skip              teodar otodal otodal oteeody l o aiin l ar t
+    r       -
+    v       x r4:33 over r3, whole/skip              okeeod shes ofchey daro otal aiin tedar chety chedaiin aros
+    x       v r4:1 over r3, whole/skip               daiin daro daro dal tedar sh deeodal yf dkedar l
+    k       -
+    m       -
+    f       x r4:14 over r3, whole/skip              ofchey otey daiin aiin daiin dal tchor chedaiin yf dkedar
+    @169;v  -
+    t       v r4:1 over r3, whole/skip               deeodal chety chety aros dkedar dkedar okeeod daro aiin dal
+    s       x r4:33 over r3, whole/skip              tedar tchor tchor chety chedaiin chedaiin dkedar ofchey daiin daro
+    @170;   v r4:1 over r3, whole/skip               aiin dal dal deeodal deeodal chety y okeeod shes otey
+    @171;   x r4:14 over r3, after/skip              eeod es ey ro tal iin dar ety edaiin ros
+    y       -
+    e       v r3:20 over r4, whole/skip              l l m f y k ar as teodar otodal
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 200 random messages of 30 letters written and read from the signs and the first standing alone; read back in one way 200
+
+
+====================================================================================================
+Fit of the anchor lines f66r.53 to f66r.55, a full alphabet asked
+====================================================================================================
+$ machine.py fit --wheel drawn --code prefix --parts mixed --gap nothing --quarters 4,4 --letters 17 --seconds 150 --workers 7
+wheel drawn, reader prefix, parts mixed, discs held in quarters 4 and 4, a line in a gap cuts nothing; asked: at least 17 letters a disc, 0 cells between the discs, 0 steps by them
+  text clean prose, lines f66r.53,f66r.54,f66r.55: 3 lines, 26 words
+  words written: 26 of 26 (the solver's bound 26, proved best); lines written whole: 3 of 3; runs of words: 3
+  steps written by cells that cut between the turning discs: 0 of 112
+  letters carried: disc 3 17, disc 4 17; cells whose knife lies between the turning discs: 0 of 34
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       @172; r2:67 over r3, before/skip         o o o o o o o o o o o o o o o o o
+    l       v r3:30 over r1, before/nearer           q q q q q q q q q q q q q q q q q
+    d       v r2:4 over r3, on/skip                  k k k k k k k k k k k k k k k k k
+    r       x r2:22 over r3, before/nearer           ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch
+    v       v r2:38 over r3, after/after             dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar
+    x       @169;v r2:9 over r3, whole/skip          dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar dkedar
+    k       v r3:20 over r1, after/skip              dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy
+    m       @169;v r2:43 over r3, whole/skip         dal dal dal dal dal dal dal dal dal dal dal dal dal dal dal dal dal
+    f       x r2:22 over r3, after/nearer            aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin
+    @169;v  x r2:39 over r3, after/after             r r r r r r r r r r r r r r r r r
+    t       v r2:21 over r3, on/skip                 s s s s s s s s s s s s s s s s s
+    s       @169;v r2:43 over r3, on/skip            sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh
+    @170;   @170; r2:46 over r3, before/nearer       t t t t t t t t t t t t t t t t t
+    @171;   x r2:22 over r3, before/before           ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar
+    y       v r2:38 over r3, on/skip                 e e e e e e e e e e e e e e e e e
+    e       x r3:18 over r1, before/before           p p p p p p p p p p p p p p p p p
+    @172;   v r2:4 over r3, after/after              y y y y y y y y y y y y y y y y y
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @169;v r2:26 over r4, before/before      t t t t t t t t t t t t t t t t t
+    l       x r2:56 over r4, on/skip                 r r r r r r r r r r r r r r r r r
+    d       v r4:1 over r1, before/nearer            qok qok qok qok qok qok qok qok qok qok qok qok qok qok qok qok qok
+    r       @1171; r4:17 over r1, on/skip            ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch
+    v       @172; r2:67 over r4, on/skip             e e e e e e e e e e e e e e e e e
+    x       @172; r2:50 over r4, on/skip             l l l l l l l l l l l l l l l l l
+    k       @171; r2:47 over r4, after/nearer        dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy
+    m       @170; r4:7 over r1, whole/skip           saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin saiin
+    f       @172; r2:33 over r4, after/skip          dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar dar
+    @169;v  @170; r2:46 over r4, after/nearer        y y y y y y y y y y y y y y y y y
+    t       @170; r2:46 over r4, before/nearer       sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh
+    s       @170; r4:7 over r1, whole/skip           soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos soeos
+    @170;   @170; r2:12 over r4, on/skip             k k k k k k k k k k k k k k k k k
+    @171;   @170; r2:46 over r4, on/skip             a a a a a a a a a a a a a a a a a
+    y       @169;v r2:60 over r4, on/skip            x x x x x x x x x x x x x x x x x
+    e       x r2:56 over r4, before/nearer           o o o o o o o o o o o o o o o o o
+    @172;   @1171; r4:17 over r1, whole/skip         sar sar sar sar sar sar sar sar sar sar sar sar sar sar sar sar sar
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 3 runs of words written from their letters and read back from the signs; in one way 3
+  f66r.53:
+    -- from disc 4 standing on o
+    shdy         disc 3 on s = sh  disc 4 on k = dy
+    qotedy       disc 3 on l = q  disc 4 on e = o  disc 3 on @170; = t  disc 4 on v = e  disc 3 on k = dy
+    chdy         disc 4 on r = ch  disc 3 on k = dy
+    chedy        disc 4 on r = ch  disc 3 on y = e  disc 4 on k = dy
+    qotedal      disc 3 on l = q  disc 4 on e = o  disc 3 on @170; = t  disc 4 on v = e  disc 3 on m = dal
+    chpcheor     disc 4 on r = ch  disc 3 on e = p  disc 4 on r = ch  disc 3 on y = e  disc 4 on e = o  disc 3 on @169;v = r
+    ykady        disc 4 on @169;v = y  disc 3 on d = k  disc 4 on @171; = a  disc 3 on k = dy
+    dar          disc 4 on f = dar
+    qotey        disc 3 on l = q  disc 4 on e = o  disc 3 on @170; = t  disc 4 on v = e  disc 3 on @172; = y
+    kolar        disc 4 on @170; = k  disc 3 on o = o  disc 4 on x = l  disc 3 on @171; = ar
+  f66r.54:
+    -- from disc 4 standing on l
+    qokeeody     disc 3 on l = q  disc 4 on e = o  disc 3 on d = k  disc 4 on v = e  disc 3 on y = e  disc 4 on e = o  disc 3 on k = dy
+    qokeody      disc 4 on d = qok  disc 3 on y = e  disc 4 on e = o  disc 3 on k = dy
+    qokeody      disc 4 on d = qok  disc 3 on y = e  disc 4 on e = o  disc 3 on k = dy
+    qokar        disc 4 on d = qok  disc 3 on @171; = ar
+    sheky        disc 4 on t = sh  disc 3 on y = e  disc 4 on @170; = k  disc 3 on @172; = y
+    qokeeody     disc 4 on d = qok  disc 3 on y = e  disc 4 on v = e  disc 3 on o = o  disc 4 on k = dy
+    okedy        disc 3 on o = o  disc 4 on @170; = k  disc 3 on y = e  disc 4 on k = dy
+    kodary       disc 3 on d = k  disc 4 on e = o  disc 3 on v = dar  disc 4 on @169;v = y
+  f66r.55:
+    -- from disc 4 standing on o
+    ykeeody      disc 3 on @172; = y  disc 4 on @170; = k  disc 3 on y = e  disc 4 on v = e  disc 3 on o = o  disc 4 on k = dy
+    choekeey     disc 3 on r = ch  disc 4 on e = o  disc 3 on y = e  disc 4 on @170; = k  disc 3 on y = e  disc 4 on v = e  disc 3 on @172; = y
+    okeody       disc 4 on e = o  disc 3 on d = k  disc 4 on v = e  disc 3 on o = o  disc 4 on k = dy
+    chekeody     disc 3 on r = ch  disc 4 on v = e  disc 3 on d = k  disc 4 on v = e  disc 3 on o = o  disc 4 on k = dy
+    qokeey       disc 3 on l = q  disc 4 on e = o  disc 3 on d = k  disc 4 on v = e  disc 3 on y = e  disc 4 on @169;v = y
+    dyky         disc 3 on k = dy  disc 4 on @170; = k  disc 3 on @172; = y
+    chtcho       disc 4 on r = ch  disc 3 on @170; = t  disc 4 on r = ch  disc 3 on o = o
+    rotaiin      disc 4 on l = r  disc 3 on o = o  disc 4 on o = t  disc 3 on f = aiin
+
+$ machine.py fit --wheel drawn --code prefix --parts mixed --gap nearest --quarters 3,4 --letters 17 --seconds 150 --workers 7
+wheel drawn, reader prefix, parts mixed, discs held in quarters 3 and 4, a line in a gap cuts nearest; asked: at least 17 letters a disc, 0 cells between the discs, 0 steps by them
+  text clean prose, lines f66r.53,f66r.54,f66r.55: 3 lines, 26 words
+  words written: 26 of 26 (the solver's bound 26, not proved); lines written whole: 3 of 3; runs of words: 3
+  steps written by cells that cut between the turning discs: 0 of 129
+  letters carried: disc 3 17, disc 4 17; cells whose knife lies between the turning discs: 0 of 34
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       x r2:56 over r3, on/skip                 k k k k k k k k k k k k k k k k k
+    l       v r2:21 over r3, after/nearer            r r r r r r r r r r r r r r r r r
+    d       x r2:39 over r3, after/skip              iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin
+    r       @170; r2:12 over r3, on/skip             o o o o o o o o o o o o o o o o o
+    v       @172; r2:33 over r3, after/skip          al al al al al al al al al al al al al al al al al
+    x       @169;v r2:60 over r3, before/nearer      l l l l l l l l l l l l l l l l l
+    k       @170; r2:46 over r3, on/skip             e e e e e e e e e e e e e e e e e
+    m       @169;v r2:26 over r3, after/nearer       ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar ar
+    f       @171; r2:47 over r3, after/nearer        tey tey tey tey tey tey tey tey tey tey tey tey tey tey tey tey tey
+    @169;v  x r3:18 over r1, whole/skip              defo defo defo defo defo defo defo defo defo defo defo defo defo defo defo defo defo
+    t       @172; r3:25 over r1, whole/skip          dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy dshdy
+    s       v r3:30 over r1, after/after             dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy dy
+    @170;   x r2:39 over r3, before/before           ai ai ai ai ai ai ai ai ai ai ai ai ai ai ai ai ai
+    @171;   v r3:20 over r1, whole/skip              ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal ddal
+    y       @172; r3:25 over r1, before/before       p p p p p p p p p p p p p p p p p
+    e       x r2:56 over r3, after/skip              y y y y y y y y y y y y y y y y y
+    @172;   @171; r2:30 over r3, before/nearer       tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho tcho
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       x r2:56 over r4, on/skip                 m m m m m m m m m m m m m m m m m
+    l       v r4:1 over r1, before/nearer            q q q q q q q q q q q q q q q q q
+    d       x r2:39 over r4, after/nearer            y y y y y y y y y y y y y y y y y
+    r       @1171; r4:17 over r1, on/skip            ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch
+    v       @172; r2:50 over r4, on/skip             l l l l l l l l l l l l l l l l l
+    x       @172; r2:33 over r4, after/after         r r r r r r r r r r r r r r r r r
+    k       @170; r2:46 over r4, on/skip             e e e e e e e e e e e e e e e e e
+    m       @171; r2:64 over r4, after/nearer        n n n n n n n n n n n n n n n n n
+    f       @171; r2:47 over r4, on/skip             t t t t t t t t t t t t t t t t t
+    @169;v  @172; r2:50 over r4, on/skip             o o o o o o o o o o o o o o o o o
+    t       @172; r2:67 over r4, before/nearer       a a a a a a a a a a a a a a a a a
+    s       @171; r2:47 over r4, before/nearer       sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh sh
+    @170;   @171; r2:13 over r4, on/skip             x x x x x x x x x x x x x x x x x
+    @171;   @172; r2:50 over r4, on/skip             k k k k k k k k k k k k k k k k k
+    y       v r2:38 over r4, after/after             s s s s s s s s s s s s s s s s s
+    e       @171; r2:47 over r4, on/skip             d d d d d d d d d d d d d d d d d
+    @172;   v r1:3 over r4, after/nearer             in in in in in in in in in in in in in in in in in
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 3 runs of words written from their letters and read back from the signs; in one way 3
+  f66r.53:
+    -- from disc 3 standing on o
+    shdy         disc 4 on s = sh  disc 3 on s = dy
+    qotedy       disc 4 on l = q  disc 3 on r = o  disc 4 on f = t  disc 3 on k = e  disc 4 on e = d  disc 3 on e = y
+    chdy         disc 4 on r = ch  disc 3 on s = dy
+    chedy        disc 4 on r = ch  disc 3 on k = e  disc 4 on e = d  disc 3 on e = y
+    qotedal      disc 4 on l = q  disc 3 on r = o  disc 4 on f = t  disc 3 on k = e  disc 4 on e = d  disc 3 on v = al
+    chpcheor     disc 4 on r = ch  disc 3 on y = p  disc 4 on r = ch  disc 3 on k = e  disc 4 on @169;v = o  disc 3 on l = r
+    ykady        disc 4 on d = y  disc 3 on o = k  disc 4 on t = a  disc 3 on s = dy
+    dar          disc 4 on e = d  disc 3 on m = ar
+    qotey        disc 4 on l = q  disc 3 on r = o  disc 4 on f = t  disc 3 on k = e  disc 4 on d = y
+    kolar        disc 3 on o = k  disc 4 on @169;v = o  disc 3 on x = l  disc 4 on t = a  disc 3 on l = r
+  f66r.54:
+    -- from disc 3 standing on @172;
+    qokeeody     disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on k = e  disc 3 on r = o  disc 4 on e = d  disc 3 on e = y
+    qokeody      disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on @169;v = o  disc 3 on s = dy
+    qokeody      disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on @169;v = o  disc 3 on s = dy
+    qokar        disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on m = ar
+    sheky        disc 4 on s = sh  disc 3 on k = e  disc 4 on @171; = k  disc 3 on e = y
+    qokeeody     disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on k = e  disc 3 on r = o  disc 4 on e = d  disc 3 on e = y
+    okedy        disc 4 on @169;v = o  disc 3 on o = k  disc 4 on k = e  disc 3 on s = dy
+    kodary       disc 4 on @171; = k  disc 3 on r = o  disc 4 on e = d  disc 3 on m = ar  disc 4 on d = y
+  f66r.55:
+    -- from disc 4 standing on o
+    ykeeody      disc 3 on e = y  disc 4 on @171; = k  disc 3 on k = e  disc 4 on k = e  disc 3 on r = o  disc 4 on e = d  disc 3 on e = y
+    choekeey     disc 4 on r = ch  disc 3 on r = o  disc 4 on k = e  disc 3 on o = k  disc 4 on k = e  disc 3 on k = e  disc 4 on d = y
+    okeody       disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on @169;v = o  disc 3 on s = dy
+    chekeody     disc 4 on r = ch  disc 3 on k = e  disc 4 on @171; = k  disc 3 on k = e  disc 4 on @169;v = o  disc 3 on s = dy
+    qokeey       disc 4 on l = q  disc 3 on r = o  disc 4 on @171; = k  disc 3 on k = e  disc 4 on k = e  disc 3 on e = y
+    dyky         disc 4 on e = d  disc 3 on e = y  disc 4 on @171; = k  disc 3 on e = y
+    chtcho       disc 4 on r = ch  disc 3 on @172; = tcho
+    rotaiin      disc 4 on x = r  disc 3 on r = o  disc 4 on f = t  disc 3 on @170; = ai  disc 4 on @172; = in
+
+
+====================================================================================================
+Fit of f66r.54 alone, no word skipped, at least one step by a cell between the discs: drawn and dealt wheels
+====================================================================================================
+$ machine.py fit --wheel drawn --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel drawn, reader prefix, parts mixed, discs held in quarters 3 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 26 of 42
+  letters carried: disc 3 8, disc 4 6; cells whose knife lies between the turning discs: 7 of 14
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       -
+    l       @172; r2:50 over r3, on/skip             k k k k k k
+    d       -
+    r       -
+    v       -
+    x       x r4:14 over r3, on/skip                 ch a n t y o
+    k       -
+    m       @170; r4:7 over r3, whole/skip           lkeeol dkedar dkedar yf aros y
+    f       v r4:1 over r3, before/skip              ofche sh she ok okeeo l
+    @169;v  x r4:14 over r3, on/skip                 r s y n n t
+    t       @172; r3:25 over r1, after/nearer        dy dy dy dy dy dy
+    s       @170; r4:7 over r3, whole/skip           okeeod o lkeeol dkedar dkedar aros
+    @170;   -
+    @171;   -
+    y       v r2:55 over r3, on/skip                 e e e e e e
+    e       -
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @172; r2:33 over r4, on/skip             a a a a a a a a
+    l       -
+    d       -
+    r       v r4:1 over r3, on/skip                  l d o e sh e f o
+    v       @171; r2:13 over r4, after/after         r r r r r r r r
+    x       -
+    k       -
+    m       -
+    f       x r4:33 over r1, before/before           q q q q q q q q
+    @169;v  v r4:1 over r3, on/skip                  e l l d e o d sh
+    t       -
+    s       -
+    @170;   @170; r2:12 over r4, on/skip             k k k k k k k k
+    @171;   -
+    y       -
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on s
+    qokeeody     disc 4 on f = q  disc 3 on f = ok*  disc 4 on r = e*  disc 3 on y = e  disc 4 on r = o*  disc 3 on t = dy
+    qokeody      disc 4 on f = q  disc 3 on f = ok*  disc 4 on r = e*  disc 3 on s = o*  disc 4 on @169;v = d*  disc 3 on x = y*
+    qokeody      disc 4 on f = q  disc 3 on f = ok*  disc 4 on r = e*  disc 3 on s = o*  disc 4 on @169;v = d*  disc 3 on x = y*
+    qokar        disc 4 on f = q  disc 3 on f = ok*  disc 4 on o = a  disc 3 on @169;v = r*
+    sheky        disc 4 on r = sh*  disc 3 on y = e  disc 4 on @170; = k  disc 3 on m = y*
+    qokeeody     disc 4 on f = q  disc 3 on f = ok*  disc 4 on r = e*  disc 3 on y = e  disc 4 on r = o*  disc 3 on t = dy
+    okedy        disc 4 on @169;v = o*  disc 3 on l = k  disc 4 on @169;v = e*  disc 3 on t = dy
+    kodary       disc 4 on @170; = k  disc 3 on x = o*  disc 4 on r = d*  disc 3 on x = a*  disc 4 on v = r  disc 3 on @169;v = y*
+
+$ machine.py fit --wheel drawn --quarters 4,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel drawn, reader prefix, parts mixed, discs held in quarters 4 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 30 of 43
+  letters carried: disc 3 6, disc 4 9; cells whose knife lies between the turning discs: 7 of 15
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       v r3:20 over r4, on/skip                 s y d d s l t y y
+    l       @172; r3:25 over r4, on/skip             e d o o r r d t s
+    d       -
+    r       @171; r2:47 over r3, after/after         n n n n n n n n n
+    v       -
+    x       -
+    k       v r3:30 over r4, on/skip                 l o l l x x y e t
+    m       -
+    f       -
+    @169;v  -
+    t       @170; r4:7 over r3, on/skip              o ch y e o d o o d
+    s       -
+    @170;   -
+    @171;   -
+    y       -
+    e       @172; r2:50 over r3, after/after         ar ar ar ar ar ar ar ar ar
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       -
+    l       -
+    d       -
+    r       -
+    v       v r4:1 over r1, before/nearer            ok ok ok ok ok ok
+    x       -
+    k       -
+    m       -
+    f       x r4:33 over r1, before/before           q q q q q q
+    @169;v  @172; r2:67 over r4, after/nearer        n n n n n n
+    t       @170; r4:7 over r3, on/skip              l l l k e t
+    s       v r2:55 over r4, after/after             y y y y y y
+    @170;   @172; r2:67 over r4, on/skip             m m m m m m
+    @171;   x r2:5 over r4, on/skip                  d d d d d d
+    y       -
+    e       @170; r4:7 over r3, after/after          r r kedar eeol od es
+    @172;   @172; r3:25 over r4, before/skip         a a t teoda oto shek
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on k
+    qokeeody     disc 4 on f = q  disc 3 on k = o*  disc 4 on t = k*  disc 3 on t = e*  disc 4 on t = e*  disc 3 on l = o*  disc 4 on @171; = d  disc 3 on k = y*
+    qokeody      disc 4 on f = q  disc 3 on k = o*  disc 4 on t = k*  disc 3 on t = e*  disc 4 on e = od*  disc 3 on o = y*
+    qokeody      disc 4 on f = q  disc 3 on k = o*  disc 4 on t = k*  disc 3 on t = e*  disc 4 on e = od*  disc 3 on o = y*
+    qokar        disc 4 on f = q  disc 3 on k = o*  disc 4 on t = k*  disc 3 on e = ar
+    sheky        disc 4 on @172; = shek*  disc 3 on o = y*
+    qokeeody     disc 4 on f = q  disc 3 on k = o*  disc 4 on t = k*  disc 3 on t = e*  disc 4 on t = e*  disc 3 on l = o*  disc 4 on @171; = d  disc 3 on k = y*
+    okedy        disc 4 on v = ok  disc 3 on l = e*  disc 4 on @171; = d  disc 3 on k = y*
+    kodary       disc 4 on t = k*  disc 3 on l = o*  disc 4 on @171; = d  disc 3 on e = ar  disc 4 on s = y
+
+$ machine.py fit --wheel drawn --quarters 2,3 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel drawn, reader prefix, parts mixed, discs held in quarters 2 and 3, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 31 of 39
+  letters carried: disc 3 8, disc 4 6; cells whose knife lies between the turning discs: 10 of 14
+  disc 3 (dial v r3:30), copies used in quarter [2]:
+    o       @170; r4:7 over r3, on/skip              r s ch a k d
+    l       -
+    d       -
+    r       -
+    v       -
+    x       -
+    k       v r4:1 over r3, on/skip                  o d d o e y
+    m       v r3:30 over r4, on/skip                 y k l d t t
+    f       v r3:30 over r4, on/skip                 t y sh l o e
+    @169;v  v r3:30 over r4, after/skip              eody teeody ky eky al ar
+    t       -
+    s       v r3:30 over r4, on/skip                 d o o k sh r
+    @170;   -
+    @171;   -
+    y       @172; r2:67 over r3, after/nearer        iin iin iin iin iin iin
+    e       -
+    @172;   @1171; r4:17 over r3, on/skip            f r y ch n x
+  disc 4 (dial v r4:1), copies used in quarter [3]:
+    o       -
+    l       @1171; r4:17 over r3, on/skip            o ch k k n e s f
+    d       x r4:33 over r3, on/skip                 d f o e o a r l
+    r       -
+    v       -
+    x       v r4:1 over r3, on/skip                  l d e o d s f e
+    k       -
+    m       @170; r4:7 over r1, before/nearer        qo qo qo qo qo qo qo qo
+    f       -
+    @169;v  @171; r2:30 over r4, after/nearer        y y y y y y y y
+    t       -
+    s       -
+    @170;   -
+    @171;   -
+    y       -
+    e       @172; r2:33 over r4, before/before       sh sh sh sh sh sh sh sh
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on k
+    qokeeody     disc 4 on m = qo  disc 3 on s = k*  disc 4 on l = e*  disc 3 on @169;v = eody*
+    qokeody      disc 4 on m = qo  disc 3 on s = k*  disc 4 on l = e*  disc 3 on k = o*  disc 4 on x = d*  disc 3 on @172; = y*
+    qokeody      disc 4 on m = qo  disc 3 on s = k*  disc 4 on l = e*  disc 3 on k = o*  disc 4 on x = d*  disc 3 on @172; = y*
+    qokar        disc 4 on m = qo  disc 3 on s = k*  disc 4 on d = a*  disc 3 on @172; = r*
+    sheky        disc 4 on e = sh  disc 3 on f = e*  disc 4 on l = k*  disc 3 on m = y*
+    qokeeody     disc 4 on m = qo  disc 3 on s = k*  disc 4 on l = e*  disc 3 on @169;v = eody*
+    okedy        disc 4 on d = o*  disc 3 on m = k*  disc 4 on x = e*  disc 3 on k = d*  disc 4 on @169;v = y
+    kodary       disc 3 on o = k*  disc 4 on l = o*  disc 3 on s = d*  disc 4 on d = a*  disc 3 on @172; = r*  disc 4 on @169;v = y
+
+$ machine.py fit --wheel matched.1 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel matched.1, reader prefix, parts mixed, discs held in quarters 3 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 37 of 46
+  letters carried: disc 3 5, disc 4 7; cells whose knife lies between the turning discs: 9 of 12
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       x r4:14 over r3, on/skip                 o r x ch a o s
+    l       -
+    d       -
+    r       v r4:1 over r3, on/skip                  y l s o e a f
+    v       -
+    x       -
+    k       -
+    m       v r3:20 over r1, after/after             dy dy dy dy dy dy dy
+    f       -
+    @169;v  @171; r2:30 over r3, before/before       she she she she she she she
+    t       v r3:30 over r4, on/skip                 x e o y k l o
+    s       -
+    @170;   -
+    @171;   -
+    y       -
+    e       -
+    @172;   -
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       v r4:1 over r3, on/skip                  l y d a d
+    l       -
+    d       -
+    r       -
+    v       @170; r4:7 over r3, on/skip              y f e d e
+    x       -
+    k       @170; r4:7 over r1, before/nearer        q q q q q
+    m       v r3:30 over r4, on/skip                 r t sh k y
+    f       v r3:30 over r4, on/skip                 d o l sh k
+    @169;v  -
+    t       -
+    s       v r4:1 over r3, on/skip                  f a k s l
+    @170;   -
+    @171;   -
+    y       x r3:18 over r4, whole/skip              s e y x x
+    e       -
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on t
+    qokeeody     disc 4 on k = q  disc 3 on t = o*  disc 4 on f = k*  disc 3 on r = e*  disc 4 on y = e*  disc 3 on t = o*  disc 4 on o = d*  disc 3 on r = y*
+    qokeody      disc 4 on k = q  disc 3 on t = o*  disc 4 on f = k*  disc 3 on r = e*  disc 4 on f = o*  disc 3 on m = dy
+    qokeody      disc 4 on k = q  disc 3 on t = o*  disc 4 on f = k*  disc 3 on r = e*  disc 4 on f = o*  disc 3 on m = dy
+    qokar        disc 4 on k = q  disc 3 on t = o*  disc 4 on f = k*  disc 3 on o = a*  disc 4 on m = r*
+    sheky        disc 3 on @169;v = she  disc 4 on m = k*  disc 3 on t = y*
+    qokeeody     disc 4 on k = q  disc 3 on t = o*  disc 4 on f = k*  disc 3 on r = e*  disc 4 on y = e*  disc 3 on t = o*  disc 4 on o = d*  disc 3 on r = y*
+    okedy        disc 4 on f = o*  disc 3 on t = k*  disc 4 on v = e*  disc 3 on m = dy
+    kodary       disc 4 on s = k*  disc 3 on o = o*  disc 4 on f = d*  disc 3 on o = a*  disc 4 on m = r*  disc 3 on t = y*
+
+$ machine.py fit --wheel matched.2 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel matched.2, reader prefix, parts mixed, discs held in quarters 3 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 38 of 44
+  letters carried: disc 3 10, disc 4 5; cells whose knife lies between the turning discs: 11 of 15
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       -
+    l       -
+    d       @170; r4:7 over r3, on/skip              d y a n l
+    r       x r2:39 over r3, after/skip              fchey fchey fchey fchey fchey
+    v       x r3:18 over r1, on/skip                 k k k k k
+    x       -
+    k       -
+    m       v r3:30 over r4, before/nearer           ot o shek sh o
+    f       -
+    @169;v  v r3:30 over r4, after/after             y dy teeody y dal
+    t       -
+    s       x r3:18 over r4, whole/skip              s s l o x
+    @170;   v r4:1 over r3, on/skip                  e t e r e
+    @171;   v r3:20 over r4, whole/skip              ar ar y s as
+    y       @172; r3:25 over r4, whole/skip          sheky sheky teodar teodar y
+    e       -
+    @172;   x r2:56 over r3, whole/skip              chety chety chety chety chety
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @172; r3:25 over r4, on/skip             r o t l e a r sh sh y
+    l       @170; r4:7 over r3, on/skip              y d e a d o o k d sh
+    d       -
+    r       -
+    v       @170; r4:7 over r3, on/skip              a f y k r d y o o l
+    x       -
+    k       @170; r4:7 over r3, on/skip              n i a d k r e d y o
+    m       -
+    f       -
+    @169;v  -
+    t       -
+    s       -
+    @170;   -
+    @171;   -
+    y       -
+    e       -
+    @172;   v r4:1 over r1, before/nearer            q q q q q q q q q q
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on d
+    qokeeody     disc 4 on @172; = q  disc 3 on m = o*  disc 4 on v = k*  disc 3 on @170; = e*  disc 4 on k = e*  disc 3 on s = o*  disc 4 on v = d*  disc 3 on @171; = y*
+    qokeody      disc 4 on @172; = q  disc 3 on m = o*  disc 4 on v = k*  disc 3 on @170; = e*  disc 4 on l = o*  disc 3 on @169;v = dy*
+    qokeody      disc 4 on @172; = q  disc 3 on m = o*  disc 4 on v = k*  disc 3 on @170; = e*  disc 4 on l = o*  disc 3 on @169;v = dy*
+    qokar        disc 4 on @172; = q  disc 3 on m = o*  disc 4 on v = k*  disc 3 on d = a*  disc 4 on o = r*
+    sheky        disc 3 on y = sheky*
+    qokeeody     disc 4 on @172; = q  disc 3 on m = o*  disc 4 on v = k*  disc 3 on @170; = e*  disc 4 on k = e*  disc 3 on s = o*  disc 4 on v = d*  disc 3 on @171; = y*
+    okedy        disc 4 on v = o*  disc 3 on v = k  disc 4 on l = e*  disc 3 on @169;v = dy*
+    kodary       disc 4 on k = k*  disc 3 on s = o*  disc 4 on v = d*  disc 3 on d = a*  disc 4 on o = r*  disc 3 on @169;v = y*
+
+$ machine.py fit --wheel matched.3 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel matched.3, reader prefix, parts mixed, discs held in quarters 3 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 32 of 40
+  letters carried: disc 3 9, disc 4 5; cells whose knife lies between the turning discs: 10 of 14
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       @172; r3:25 over r4, on/skip             k k s r r
+    l       -
+    d       @169;v r2:9 over r3, on/skip             x x x x x
+    r       -
+    v       -
+    x       @172; r2:50 over r3, before/nearer       she she she she she
+    k       -
+    m       -
+    f       v r3:30 over r4, after/skip              dy ody iin l al
+    @169;v  @1171; r4:17 over r3, after/after        eeodal odal y o o
+    t       -
+    s       -
+    @170;   x r4:14 over r3, on/skip                 y y d t y
+    @171;   -
+    y       @172; r3:25 over r4, whole/skip          aiin aiin teodar k k
+    e       x r4:14 over r3, whole/skip              lkeeol lkeeol otey deeodal d
+    @172;   v r3:20 over r4, whole/skip              otodal otodal l e e
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       v r3:20 over r4, on/skip                 r e s l l k o o o
+    l       @170; r4:7 over r3, on/skip              f y l e d o y y s
+    d       -
+    r       -
+    v       -
+    x       -
+    k       -
+    m       -
+    f       @172; r2:16 over r4, whole/skip          ar ar ar ar ar ar ar ar ar
+    @169;v  -
+    t       -
+    s       -
+    @170;   -
+    @171;   -
+    y       @170; r4:7 over r1, before/skip          qo qo qo qo qo qo qo qo qo
+    e       x r4:33 over r3, on/skip                 o l k o o y e sh r
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on e
+    qokeeody     disc 4 on y = qo  disc 3 on y = k*  disc 4 on e = e*  disc 3 on @172; = e*  disc 4 on o = o*  disc 3 on f = dy*
+    qokeody      disc 4 on y = qo  disc 3 on y = k*  disc 4 on e = e*  disc 3 on @169;v = o*  disc 4 on l = d*  disc 3 on @170; = y*
+    qokeody      disc 4 on y = qo  disc 3 on y = k*  disc 4 on e = e*  disc 3 on @169;v = o*  disc 4 on l = d*  disc 3 on @170; = y*
+    qokar        disc 4 on y = qo  disc 3 on y = k*  disc 4 on f = ar
+    sheky        disc 3 on x = she  disc 4 on e = k*  disc 3 on @170; = y*
+    qokeeody     disc 4 on y = qo  disc 3 on y = k*  disc 4 on e = e*  disc 3 on @172; = e*  disc 4 on o = o*  disc 3 on f = dy*
+    okedy        disc 4 on e = o*  disc 3 on y = k*  disc 4 on e = e*  disc 3 on e = d*  disc 4 on l = y*
+    kodary       disc 3 on o = k*  disc 4 on e = o*  disc 3 on e = d*  disc 4 on f = ar  disc 3 on @169;v = y*
+
+$ machine.py fit --wheel matched.1 --quarters 4,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel matched.1, reader prefix, parts mixed, discs held in quarters 4 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 25 of 45
+  letters carried: disc 3 8, disc 4 6; cells whose knife lies between the turning discs: 7 of 14
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       -
+    l       @170; r2:63 over r3, after/after         al al al al al al
+    d       v r3:30 over r4, on/skip                 y l x x o e
+    r       -
+    v       -
+    x       -
+    k       @1171; r4:17 over r3, on/skip            k y o t e l
+    m       -
+    f       -
+    @169;v  -
+    t       -
+    s       x r3:18 over r1, after/after             dy dy dy dy dy dy
+    @170;   @172; r2:16 over r3, whole/skip          dkedar dkedar dkedar dkedar dkedar dkedar
+    @171;   @1171; r4:17 over r3, on/skip            e s k o y t
+    y       -
+    e       v r3:20 over r4, on/skip                 o k sh l r o
+    @172;   @170; r2:46 over r3, before/nearer       ar ar ar ar ar ar
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       -
+    l       -
+    d       -
+    r       x r3:18 over r4, on/skip                 d d t o t d l sh
+    v       -
+    x       -
+    k       @172; r3:25 over r4, on/skip             sh sh o x d l y y
+    m       -
+    f       @170; r4:7 over r3, on/skip              l o d d n a f o
+    @169;v  x r2:5 over r4, on/skip                  e e e e e e e e
+    t       -
+    s       -
+    @170;   -
+    @171;   @172; r2:50 over r4, on/skip             k k k k k k k k
+    y       -
+    e       -
+    @172;   v r4:1 over r1, before/nearer            q q q q q q q q
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 3 standing on s
+    qokeeody     disc 4 on @172; = q  disc 3 on e = o*  disc 4 on @171; = k  disc 3 on k = e*  disc 4 on @169;v = e  disc 3 on @171; = o*  disc 4 on r = d*  disc 3 on d = y*
+    qokeody      disc 4 on @172; = q  disc 3 on e = o*  disc 4 on @171; = k  disc 3 on k = e*  disc 4 on k = o*  disc 3 on s = dy
+    qokeody      disc 4 on @172; = q  disc 3 on e = o*  disc 4 on @171; = k  disc 3 on k = e*  disc 4 on k = o*  disc 3 on s = dy
+    qokar        disc 4 on @172; = q  disc 3 on e = o*  disc 4 on @171; = k  disc 3 on @172; = ar
+    sheky        disc 4 on r = sh*  disc 3 on @171; = e*  disc 4 on @171; = k  disc 3 on @171; = y*
+    qokeeody     disc 4 on @172; = q  disc 3 on e = o*  disc 4 on @171; = k  disc 3 on k = e*  disc 4 on @169;v = e  disc 3 on @171; = o*  disc 4 on r = d*  disc 3 on d = y*
+    okedy        disc 4 on f = o*  disc 3 on @171; = k*  disc 4 on @169;v = e  disc 3 on s = dy
+    kodary       disc 4 on @171; = k  disc 3 on d = o*  disc 4 on r = d*  disc 3 on @172; = ar  disc 4 on k = y*
+
+$ machine.py fit --wheel matched.2 --quarters 4,4 --code prefix --parts mixed --gap nearest --letters 0 --lines f66r.54 --whole --state-steps 1 --seconds 200 --workers 7
+wheel matched.2, reader prefix, parts mixed, discs held in quarters 4 and 4, a line in a gap cuts nearest; asked: at least 0 letters a disc, 0 cells between the discs, 1 steps by them, no word skipped
+  text clean prose, lines f66r.54: 1 lines, 8 words
+  words written: 8 of 8 (the solver's bound 8, not proved); lines written whole: 1 of 1; runs of words: 1
+  steps written by cells that cut between the turning discs: 35 of 43
+  letters carried: disc 3 7, disc 4 5; cells whose knife lies between the turning discs: 9 of 12
+  disc 3 (dial v r3:30), copies used in quarter [4]:
+    o       -
+    l       -
+    d       -
+    r       -
+    v       -
+    x       -
+    k       -
+    m       v r4:1 over r3, on/skip                  d a e t r
+    f       x r3:18 over r4, on/skip                 t o s s l
+    @169;v  @1171; r4:17 over r3, on/skip            a r f k s
+    t       -
+    s       -
+    @170;   @172; r3:25 over r4, on/skip             e e o y sh
+    @171;   x r2:56 over r3, after/nearer            n n n n n
+    y       -
+    e       @1171; r4:17 over r3, on/skip            l k d e y
+    @172;   v r3:30 over r1, before/nearer           q q q q q
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       -
+    l       -
+    d       -
+    r       -
+    v       v r3:20 over r4, after/skip              eodar odar ar eky ky teeody teeody
+    x       v r3:20 over r4, on/skip                 l t e sh sh y o
+    k       -
+    m       -
+    f       -
+    @169;v  -
+    t       x r4:14 over r3, on/skip                 o k o y o e l
+    s       -
+    @170;   -
+    @171;   x r2:56 over r4, after/nearer            dy dy dy dy dy dy dy
+    y       -
+    e       x r4:14 over r3, after/after             n iin f eod keeod ar edar
+    @172;   -
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+  both ways: 1 runs of words written from their letters and read back from the signs; in one way 1
+  f66r.54:
+    -- from disc 4 standing on e
+    qokeeody     disc 3 on @172; = q  disc 4 on x = o*  disc 3 on e = k*  disc 4 on t = e*  disc 3 on m = e*  disc 4 on t = o*  disc 3 on e = d*  disc 4 on x = y*
+    qokeody      disc 3 on @172; = q  disc 4 on x = o*  disc 3 on e = k*  disc 4 on t = e*  disc 3 on @170; = o*  disc 4 on @171; = dy
+    qokeody      disc 3 on @172; = q  disc 4 on x = o*  disc 3 on e = k*  disc 4 on t = e*  disc 3 on @170; = o*  disc 4 on @171; = dy
+    qokar        disc 3 on @172; = q  disc 4 on x = o*  disc 3 on e = k*  disc 4 on e = ar*
+    sheky        disc 3 on @170; = sh*  disc 4 on v = eky*
+    qokeeody     disc 3 on @172; = q  disc 4 on x = o*  disc 3 on e = k*  disc 4 on t = e*  disc 3 on m = e*  disc 4 on t = o*  disc 3 on e = d*  disc 4 on x = y*
+    okedy        disc 3 on f = o*  disc 4 on t = k*  disc 3 on m = e*  disc 4 on @171; = dy
+    kodary       disc 3 on @169;v = k*  disc 4 on t = o*  disc 3 on e = d*  disc 4 on e = ar*  disc 3 on e = y*
+
+
+====================================================================================================
+Check of the fit: a line written by a hidden table with ten cells between the discs, fitted the same way
+====================================================================================================
+$ machine.py plant --wheel drawn --code prefix --parts mixed --gap nearest --quarters 3,4 --letters 8 --stateful 10 --lines f66r.54 --seed 1 --seconds 120 --workers 7
+plant 1: a hidden table on the drawn wheel (quarters 3 and 4, 10 of 34 cells between the discs) wrote 1 lines, 8 words -> plant_mixed_nearest_10_1.txt
+  disc 3 (dial v r3:30), copies used in quarter [3]:
+    o       v r3:30 over r1, after/skip              als als als als als als als als als als als als als als als als als
+    l       @170; r2:46 over r3, whole/skip          shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes shes
+    d       x r2:39 over r3, after/nearer            aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin
+    r       @172; r2:67 over r3, after/skip          os os os os os os os os os os os os os os os os os
+    v       @170; r4:7 over r3, whole/skip           dkedar dkedar dkedar dkedar yf yf aros aros aros s y chedaiin chedaiin chedaiin k k chety
+    x       @171; r2:47 over r3, before/before       of of of of of of of of of of of of of of of of of
+    k       @172; r3:25 over r4, whole/skip          teodar teodar teodar teodar teodar teodar as as d y d s s l t t y
+    m       x r4:14 over r3, whole/skip              s s y chedaiin chedaiin chedaiin chedaiin chedaiin k chety chety x x deeodal deeodal deeodal deeodal
+    f       v r2:21 over r3, after/nearer            chor chor chor chor chor chor chor chor chor chor chor chor chor chor chor chor chor
+    @169;v  v r1:0 over r3, after/after              r r r r r r r r r r r r r r r r r
+    t       v r2:38 over r3, on/skip                 n n n n n n n n n n n n n n n n n
+    s       v r3:30 over r4, whole/skip              x x x oteeody oteeody oteeody oteeody oteeody sheky sheky sheky otodal otodal otodal otodal otodal teodar
+    @170;   @170; r2:63 over r3, before/nearer       okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo okeeo
+    @171;   x r2:56 over r3, on/skip                 f f f f f f f f f f f f f f f f f
+    y       v r2:55 over r3, on/skip                 e e e e e e e e e e e e e e e e e
+    e       x r2:56 over r3, whole/skip              otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey otey
+    @172;   v r3:30 over r1, after/after             am am am am am am am am am am am am am am am am am
+  disc 4 (dial v r4:1), copies used in quarter [4]:
+    o       @172; r2:33 over r4, after/nearer        al al al al al al al al al al al al al al al al al
+    l       x r4:14 over r3, whole/skip              k k chedaiin chedaiin chedaiin chedaiin y s s aros aros yf yf dkedar dkedar dkedar dkedar
+    d       @169;v r2:60 over r4, after/after        iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin iin
+    r       v r3:30 over r4, whole/skip              otodal otodal otodal sheky sheky sheky sheky sheky oteeody oteeody oteeody oteeody x x s l l
+    v       @170; r4:7 over r3, whole/skip           aros aros aros yf yf dkedar dkedar dkedar dkedar lkeeol lkeeol lkeeol o l okeeod okeeod okeeod
+    x       x r4:14 over r1, after/skip              es es es es es es es es es es es es es es es es es
+    k       x r4:33 over r1, after/skip              aram aram aram aram aram aram aram aram aram aram aram aram aram aram aram aram aram
+    m       @170; r2:46 over r4, after/after         teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody teeody
+    f       @171; r2:64 over r4, whole/skip          aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin aiin
+    @169;v  @172; r2:67 over r4, on/skip             n n n n n n n n n n n n n n n n n
+    t       v r4:1 over r1, before/skip              shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea shkea
+    s       v r3:30 over r4, whole/skip              as teodar teodar teodar teodar teodar teodar otodal otodal otodal otodal otodal sheky sheky sheky sheky oteeody
+    @170;   @172; r2:16 over r4, on/skip             r r r r r r r r r r r r r r r r r
+    @171;   x r4:14 over r1, after/skip              fo fo fo fo fo fo fo fo fo fo fo fo fo fo fo fo fo
+    y       @172; r2:50 over r4, after/nearer        eky eky eky eky eky eky eky eky eky eky eky eky eky eky eky eky eky
+    e       @170; r4:7 over r3, whole/skip           x chety chety chety k k chedaiin chedaiin chedaiin chedaiin y s aros aros yf yf yf
+    @172;   x r4:33 over r3, whole/skip              dkedar dkedar dkedar dkedar lkeeol lkeeol lkeeol lkeeol l okeeod okeeod okeeod d o shes shes shes
+  checked outside the solver: every carried letter has a piece in every used column, no two places share one
+
+$ machine.py fit --wheel drawn --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --text data/results/2026-12-31_lab_knife_between/plants/plant_mixed_nearest_10_1.txt --whole --state-steps 1 --seconds 200 --workers 7
+error: the solver found no table: UNKNOWN
+
+$ machine.py fit --wheel matched.1 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --text data/results/2026-12-31_lab_knife_between/plants/plant_mixed_nearest_10_1.txt --whole --state-steps 1 --seconds 200 --workers 7
+error: the solver found no table: UNKNOWN
+
+$ machine.py fit --wheel matched.2 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --text data/results/2026-12-31_lab_knife_between/plants/plant_mixed_nearest_10_1.txt --whole --state-steps 1 --seconds 200 --workers 7
+error: the solver found no table: UNKNOWN
+
+$ machine.py fit --wheel matched.3 --quarters 3,4 --code prefix --parts mixed --gap nearest --letters 0 --text data/results/2026-12-31_lab_knife_between/plants/plant_mixed_nearest_10_1.txt --whole --state-steps 1 --seconds 200 --workers 7
+error: the solver found no table: UNKNOWN
+

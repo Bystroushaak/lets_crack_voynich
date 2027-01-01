@@ -1,0 +1,1259 @@
+Every run: timeout -s KILL 90 python3 -B data/results/2026-12-30_lab_wheel_residue/machine.py <arguments>
+The three fits ran once; their wheels are stored beside this file and every later run reads them.
+
+$ machine.py fit --wheel full
+wheel full: fitted on 637 of 637 clean words
+  solver: 559 (cannot exceed 616)
+  written 559 of 637, with a single reading 559
+  stored as wheel_full.json
+$ machine.py fit --wheel blind
+wheel blind: fitted on 536 of 637 clean words
+  solver: 488 (cannot exceed 522)
+  written 488 of 536, with a single reading 488
+  stored as wheel_blind.json
+$ machine.py fit --wheel spelled
+wheel spelled: fitted on 605 of 637 clean words
+  solver: 536 (cannot exceed 587)
+  written 536 of 605, with a single reading 536
+  stored as wheel_spelled.json
+
+
+$ machine.py residue --reading zl
+wheel full (fitted on the clean prose, both written steps undone)
+
+clean prose (the text the wheel was fitted on): 637 words, unwritten 78 (12.2%)
+  group                               words  unwritten  expected      z
+  gallows inside the bench               32          6       5.7   +0.2
+  single stroke (ain, air)               25          5       3.4   +1.1
+  first word of the line                 68          7      12.5   -2.0
+  last word of the line                  68         16      10.4   +2.3
+  first line of a paragraph             151         27      22.0   +1.5
+  same word again in the line            38          0       0.0   +0.0
+  one sign from a word of the line      167          5       9.0   -1.7
+  by length (signs of the row): 1: 1/30  2: 1/81  3: 11/113  4: 15/149  5: 14/125  6: 19/90  7: 12/40  8: 5/9
+  unwritten words of the clean prose, as written:
+    f66r.50    chap chefchy shddy cholpchd okedals
+    f66r.53    chcpheor
+    f66r.55    choekeey rotaiin
+    f66r.57    kaody das okyd
+    f66r.58    dsholdaiir dalky
+    f66r.59    qocheky dalal shokaiir chckhey dard
+    f66r.60    kardy
+    f66r.61    dalshedy
+    f66r.62    axor akar
+    f66r.63    sholfosdaiin otalor fchedys
+    f66r.64    dalcheeeky dairody ykesho
+    f66r.65    chxar ry
+    f66r.67    psheody
+    f66r.68    dairaly dairal
+    f66r.70    todeeey shekeefy
+    f66r.71    kechody
+    f66r.72    sheocthy chokeey
+    f66r.73    ysheeod
+    f66r.74    oteochey
+    f66r.75    alkey ltsholy
+    f66r.78    dalol
+    f66r.79    okalchedy
+    f66r.80    dkar
+    f85r1.1    dchefoey
+    f85r1.3    opcheey
+    f85r1.4    doltshdy ols
+    f85r1.7    ypchdyldo
+    f85r1.8    opchsd
+    f85r1.9    tsheed
+    f85r1.10   chotaiin cheod cheolkeedy
+    f85r1.11   shefshoro opakam
+    f85r1.12   oeeseary aim
+    f85r1.13   ykeeeody
+    f85r1.15   sheokey cheokaiin
+    f85r1.17   shcphey aiinsham
+    f85r1.18   checphey
+    f85r1.20   dairar cheeteey
+    f85r1.21   cheocthey
+    f85r1.26   shshdar
+    f85r1.28   odor otechdy
+    f85r1.30   okeder otalom
+    f85r1.31   keshar cholairy
+    f85r1.32   shdytody
+    f85r1.34   ksheey
+    f85r1.35   olpchdy
+
+rest of the B prose (zl): 22504 words, unwritten 4725 (21.0%)
+  group                               words  unwritten  expected      z
+  gallows inside the bench              924        372     262.9  +11.3
+  single stroke (ain, air)             1736        308     304.5   +0.3
+  first word of the line               2382        746     761.5   -1.0
+  last word of the line                2382        828     734.9   +6.3
+  first line of a paragraph            4727       1380    1471.4   -4.8
+  same word again in the line          1796         30      48.7   -3.0
+  one sign from a word of the line     7156        481     573.3   -5.8
+  by length (signs of the row): 1: 26/1664  2: 255/2988  3: 588/4191  4: 995/5539  5: 1174/3752  6: 971/2795  7: 450/1249  8: 266/326
+
+$ machine.py residue --reading it
+wheel full (fitted on the clean prose, both written steps undone)
+
+clean prose (the text the wheel was fitted on): 637 words, unwritten 78 (12.2%)
+  group                               words  unwritten  expected      z
+  gallows inside the bench               32          6       5.7   +0.2
+  single stroke (ain, air)               25          5       3.4   +1.1
+  first word of the line                 68          7      12.5   -2.0
+  last word of the line                  68         16      10.4   +2.3
+  first line of a paragraph             151         27      22.0   +1.5
+  same word again in the line            38          0       0.0   +0.0
+  one sign from a word of the line      167          5       9.0   -1.7
+  by length (signs of the row): 1: 1/30  2: 1/81  3: 11/113  4: 15/149  5: 14/125  6: 19/90  7: 12/40  8: 5/9
+  unwritten words of the clean prose, as written:
+    f66r.50    chap chefchy shddy cholpchd okedals
+    f66r.53    chcpheor
+    f66r.55    choekeey rotaiin
+    f66r.57    kaody das okyd
+    f66r.58    dsholdaiir dalky
+    f66r.59    qocheky dalal shokaiir chckhey dard
+    f66r.60    kardy
+    f66r.61    dalshedy
+    f66r.62    axor akar
+    f66r.63    sholfosdaiin otalor fchedys
+    f66r.64    dalcheeeky dairody ykesho
+    f66r.65    chxar ry
+    f66r.67    psheody
+    f66r.68    dairaly dairal
+    f66r.70    todeeey shekeefy
+    f66r.71    kechody
+    f66r.72    sheocthy chokeey
+    f66r.73    ysheeod
+    f66r.74    oteochey
+    f66r.75    alkey ltsholy
+    f66r.78    dalol
+    f66r.79    okalchedy
+    f66r.80    dkar
+    f85r1.1    dchefoey
+    f85r1.3    opcheey
+    f85r1.4    doltshdy ols
+    f85r1.7    ypchdyldo
+    f85r1.8    opchsd
+    f85r1.9    tsheed
+    f85r1.10   chotaiin cheod cheolkeedy
+    f85r1.11   shefshoro opakam
+    f85r1.12   oeeseary aim
+    f85r1.13   ykeeeody
+    f85r1.15   sheokey cheokaiin
+    f85r1.17   shcphey aiinsham
+    f85r1.18   checphey
+    f85r1.20   dairar cheeteey
+    f85r1.21   cheocthey
+    f85r1.26   shshdar
+    f85r1.28   odor otechdy
+    f85r1.30   okeder otalom
+    f85r1.31   keshar cholairy
+    f85r1.32   shdytody
+    f85r1.34   ksheey
+    f85r1.35   olpchdy
+
+rest of the B prose (it): 22151 words, unwritten 4704 (21.2%)
+  group                               words  unwritten  expected      z
+  gallows inside the bench              935        384     275.0  +11.3
+  single stroke (ain, air)             1759        306     294.5   +1.1
+  first word of the line               2370        755     768.2   -0.9
+  last word of the line                2370        792     697.0   +6.5
+  first line of a paragraph            4758       1391    1473.8   -4.3
+  same word again in the line          1735         30      47.2   -2.8
+  one sign from a word of the line     6731        442     540.9   -6.4
+  by length (signs of the row): 1: 20/1215  2: 240/2948  3: 563/4266  4: 1007/5551  5: 1192/3806  6: 983/2830  7: 453/1242  8: 246/293
+
+$ machine.py words --wheel blind
+wheel blind of 3 rings; the bar is the place of the sign
+  f66r.52   cthdy      no gallows:  | ch+dy                no bench:  | t+dy                 both: -                       
+  f66r.52   chckhy     no gallows: ch | chy                no bench: ch | ky                 both: ch+k+chy                
+  f66r.53   chcpheor   no gallows: ch | che+or             no bench: -                       both: -                       
+  f66r.55   chctho     no gallows: ch | ch+o               no bench: ch | t+o (2 ways)       both: -                       
+  f66r.57   tocpheey   no gallows: t+o | che+ey (2 ways)   no bench: -                       both: -                       
+  f66r.59   shcthy     no gallows: sh | chy                no bench: sh | ty                 both: sht+chy                 
+  f66r.59   chckhey    no gallows: ch | ch+ey              no bench: ch | k+ey               both: -                       
+  f66r.66   shckheody  no gallows: sh | che+ody            no bench: sh | ke+ody             both: -                       
+  f66r.67   cfhol      no gallows:  | ch+ol                no bench:  | fol                  both: -                       
+  f66r.71   chcthedy   no gallows: ch | che+dy             no bench: ch | te+dy              both: -                       
+  f66r.72   sheocthy   no gallows: she+o | chy             no bench: she+o | ty              both: -                       
+  f66r.73   chckhedy   no gallows: ch | che+dy             no bench: ch | ke+dy              both: -                       
+  f66r.75   shecthy    no gallows: she | chy               no bench: she | ty                both: sh+et+chy               
+  f66r.76   qocthedy   no gallows: qo | che+dy             no bench: qo | te+dy              both: qot+che+dy              
+  f66r.76   shcthy     no gallows: sh | chy                no bench: sh | ty                 both: sht+chy                 
+  f66r.79   cphedy     no gallows:  | che+dy               no bench: -                       both: -                       
+  f66r.80   shcthy     no gallows: sh | chy                no bench: sh | ty                 both: sht+chy                 
+  f66r.81   shckhar    no gallows: sh | ch+ar              no bench: sh | k+ar               both: -                       
+  f85r1.2   qocthdy    no gallows: qo | ch+dy              no bench: qo | t+dy               both: -                       
+  f85r1.2   chckhdy    no gallows: ch | ch+dy              no bench: ch | k+dy               both: -                       
+  f85r1.8   chckhdy    no gallows: ch | ch+dy              no bench: ch | k+dy               both: -                       
+  f85r1.13  qocthy     no gallows: qo | chy                no bench: qo | ty                 both: qot+chy                 
+  f85r1.17  cphedy     no gallows:  | che+dy               no bench: -                       both: -                       
+  f85r1.17  shcphey    no gallows: sh | ch+ey              no bench: sh | p+ey               both: -                       
+  f85r1.18  chcthchy   no gallows: ch | ch+chy             no bench: ch | t+chy              both: -                       
+  f85r1.18  checphey   no gallows: che | ch+ey             no bench: che | p+ey              both: -                       
+  f85r1.20  qocphdy    no gallows: qo | ch+dy              no bench: qo | p+dy               both: -                       
+  f85r1.21  cheocthey  no gallows: che+o | ch+ey           no bench: che+o | t+ey            both: -                       
+  f85r1.25  chcthdy    no gallows: ch | ch+dy              no bench: ch | t+dy               both: -                       
+  f85r1.26  chcphdy    no gallows: ch | ch+dy              no bench: ch | p+dy               both: -                       
+  f85r1.28  cphedy     no gallows:  | che+dy               no bench: -                       both: -                       
+  f85r1.30  chcthy     no gallows: ch | chy                no bench: ch | ty                 both: -                       
+  written: no gallows 32, no bench 27, both 7, of 32 words
+
+$ machine.py bench --wheel blind --reading zl --rows 75
+wheel blind of 3 rings, signs with the gallows ktpf
+
+clean prose: with the sign 27 types (32 words), 
+  spelled beside 53 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 85.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%   96.3%    84.9%     65.9%  100.0%
+  bench, again before the sign         92.6%   92.6%    77.4%     59.0%   93.8%
+  gallows, reset before the sign       88.9%   85.2%    62.3%     65.9%   84.4%
+  gallows, again before the sign       85.2%   81.5%    58.5%     59.0%   81.2%
+  nothing, rings 213                   81.5%   63.0%    49.1%     73.1%   78.1%
+  nothing, through                     77.8%   77.8%    47.2%     91.2%   75.0%
+  nothing, reset before the sign       74.1%   70.4%    58.5%     81.0%   71.9%
+  beside, reset inside the sign        66.7%   66.7%    73.6%     58.3%   71.9%
+  nothing, again before the sign       66.7%   63.0%    54.7%     70.5%   65.6%
+  gallows, through                     63.0%   63.0%    58.5%     88.8%   62.5%
+  after, reset before the sign         59.3%   59.3%    45.3%     55.3%   59.4%
+  nothing, rings 132                   59.3%   59.3%    43.4%     54.2%   59.4%
+  gallows, joint before the sign       55.6%   55.6%    45.3%     41.7%   56.2%
+  bench, joint before the sign         51.9%   51.9%    50.9%     41.7%   56.2%
+  bench, through                       51.9%   51.9%    66.0%     88.8%   56.2%
+  nothing, rings 231                   51.9%   29.6%    30.2%     43.9%   50.0%
+  after, again before the sign         48.1%   48.1%    39.6%     48.3%   50.0%
+  nothing, joint before the sign       48.1%   48.1%    39.6%     46.7%   43.8%
+  beside, again inside the sign        44.4%   44.4%    45.3%     47.1%   50.0%
+  gallows, reset after the sign        44.4%   44.4%    45.3%     76.3%   46.9%
+  strokes, reset inside the sign       44.4%   44.4%     1.9%     43.6%   46.9%
+  bench, rings 213                     37.0%   37.0%    45.3%     59.3%   43.8%
+  gallows, again after the sign        37.0%   37.0%    30.2%     59.0%   40.6%
+  gallows, rings 213                   37.0%   37.0%    37.7%     59.3%   37.5%
+  nothing, rings 321                   33.3%   25.9%    28.3%     27.6%   34.4%
+  beside, reset before the sign        29.6%   29.6%    17.0%     55.3%   31.2%
+  gallows, joint after the sign        29.6%   29.6%    30.2%     39.8%   28.1%
+  gallows, rings 132                   29.6%   29.6%    15.1%     38.7%   31.2%
+  strokes, reset before the sign       25.9%   25.9%     9.4%     47.7%   28.1%
+  strokes, rings 213                   25.9%   25.9%     3.8%     29.4%   28.1%
+  bench, rings 132                     22.2%   22.2%    11.3%     38.7%   25.0%
+  beside, again before the sign        22.2%   22.2%    17.0%     48.3%   25.0%
+  strokes, again before the sign       22.2%   22.2%     9.4%     42.7%   25.0%
+  strokes, again inside the sign       22.2%   22.2%     1.9%     33.4%   21.9%
+  beside, joint inside the sign        18.5%   18.5%    13.2%     31.9%   21.9%
+  beside, through                      18.5%   18.5%    13.2%     82.1%   21.9%
+  nothing, rings 312                   18.5%   11.1%    20.8%     25.4%   21.9%
+  strokes, joint before the sign       18.5%   18.5%     7.5%     29.3%   21.9%
+  strokes, through                     18.5%   18.5%     7.5%     68.8%   21.9%
+  beside, rings 213                    11.1%   11.1%    13.2%     45.6%   15.6%
+  after, again inside the sign          7.4%    7.4%    30.2%     47.1%    6.2%
+  after, reset inside the sign          7.4%    7.4%    39.6%     58.3%    6.2%
+  bench, again after the sign           7.4%    7.4%    26.4%     59.0%    6.2%
+  bench, joint after the sign           7.4%    7.4%    20.8%     39.8%    6.2%
+  bench, reset after the sign           7.4%    7.4%    32.1%     76.3%    6.2%
+  bench, rings 231                      7.4%    3.7%    39.6%     32.4%   12.5%
+  beside, rings 132                     7.4%    7.4%     0.0%     28.8%   12.5%
+  gallows, rings 231                    7.4%    7.4%    24.5%     32.4%    6.2%
+  after, joint before the sign          3.7%    3.7%    11.3%     33.0%    3.1%
+  after, joint inside the sign          3.7%    3.7%    17.0%     31.9%    3.1%
+  after, rings 132                      3.7%    3.7%     0.0%     28.8%    3.1%
+  after, rings 213                      3.7%    3.7%    15.1%     45.6%    3.1%
+  after, rings 312                      3.7%    3.7%     0.0%     10.8%    3.1%
+  after, through                        3.7%    3.7%    17.0%     82.1%    3.1%
+  beside, joint before the sign         3.7%    3.7%     7.5%     33.0%    3.1%
+  gallows, rings 312                    3.7%    3.7%     1.9%     13.5%    3.1%
+  gallows, rings 321                    3.7%    3.7%     9.4%     15.0%    3.1%
+  strokes, rings 132                    3.7%    3.7%     1.9%     20.7%    3.1%
+  after, again after the sign           0.0%    0.0%     5.7%     49.3%    0.0%
+  after, joint after the sign           0.0%    0.0%     5.7%     34.7%    0.0%
+  after, reset after the sign           0.0%    0.0%     9.4%     67.1%    0.0%
+  after, rings 231                      0.0%    0.0%     3.8%     23.0%    0.0%
+  after, rings 321                      0.0%    0.0%     0.0%      9.2%    0.0%
+  bench, rings 312                      0.0%    0.0%     0.0%     13.5%    0.0%
+  bench, rings 321                      0.0%    0.0%    18.9%     15.0%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     49.3%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     34.7%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     67.1%    0.0%
+  beside, rings 231                     0.0%    0.0%     1.9%     23.0%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%     10.8%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      9.2%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     36.0%    0.0%
+  strokes, joint after the sign         0.0%    0.0%     0.0%     23.7%    0.0%
+  strokes, joint inside the sign        0.0%    0.0%     0.0%     20.7%    0.0%
+  strokes, reset after the sign         0.0%    0.0%     0.0%     51.6%    0.0%
+  items meet, signed (5 read one way): before X 1, between X and ch 5, after ch 0
+  items meet, spelled (7 read one way): before X 2, between X and ch 7, after ch 0
+
+rest of the B prose (zl): with the sign 293 types (911 words), 
+  spelled beside 586 types, several signs 19 types, ordinary 3723 types
+  ordinary types written by the wheel: 32.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         73.4%   65.5%    72.7%     42.0%   89.9%
+  gallows, reset before the sign       63.5%   56.3%    47.8%     42.0%   84.9%
+  bench, again before the sign         59.7%   58.0%    61.1%     33.3%   83.9%
+  nothing, reset before the sign       58.0%   50.9%    54.9%     51.9%   78.8%
+  gallows, again before the sign       54.9%   52.6%    40.1%     33.3%   81.8%
+  nothing, through                     54.3%   53.2%    44.5%     42.0%   77.3%
+  beside, reset inside the sign        51.9%   51.9%    51.4%     38.0%   74.0%
+  nothing, rings 213                   51.9%   42.3%    43.0%     31.7%   76.5%
+  nothing, again before the sign       49.1%   44.4%    49.3%     42.7%   60.2%
+  gallows, through                     47.4%   46.4%    38.7%     35.6%   76.3%
+  after, reset before the sign         44.0%   41.0%    30.4%     34.4%   72.1%
+  bench, through                       40.6%   40.6%    47.6%     35.6%   67.0%
+  gallows, reset after the sign        39.2%   37.2%    38.7%     47.1%   64.2%
+  nothing, rings 132                   38.2%   37.2%    35.0%     24.3%   67.5%
+  nothing, joint before the sign       37.2%   36.9%    36.9%     27.9%   27.0%
+  nothing, rings 231                   36.2%   22.9%    27.1%     20.5%   68.8%
+  gallows, joint before the sign       34.8%   34.5%    27.8%     21.1%   69.3%
+  bench, rings 213                     34.5%   29.0%    33.4%     22.5%   63.6%
+  bench, joint before the sign         33.8%   33.8%    36.9%     21.1%   64.2%
+  gallows, rings 213                   30.0%   27.3%    23.0%     22.5%   59.8%
+  beside, again inside the sign        29.0%   29.0%    28.7%     24.8%   57.0%
+  gallows, again after the sign        29.0%   29.0%    31.9%     33.1%   25.0%
+  gallows, joint after the sign        27.6%   27.6%    24.1%     17.5%   21.4%
+  nothing, rings 321                   27.3%   22.5%    21.2%     14.8%   62.1%
+  after, again before the sign         27.0%   27.0%    21.7%     25.5%   49.3%
+  strokes, reset inside the sign       25.3%   25.3%     3.6%     31.0%   60.7%
+  after, reset inside the sign         22.9%   22.2%    25.6%     38.0%   16.7%
+  bench, reset after the sign          22.5%   21.5%    30.5%     47.1%   14.5%
+  beside, reset before the sign        20.5%   17.4%    11.9%     34.4%   55.0%
+  bench, again after the sign          18.8%   18.4%    27.6%     33.1%   11.1%
+  after, again inside the sign         18.4%   18.1%    20.8%     24.8%   15.0%
+  strokes, reset before the sign       18.4%   16.4%     8.9%     28.5%   57.4%
+  strokes, again inside the sign       17.7%   17.7%     2.6%     16.8%   43.2%
+  bench, rings 132                     16.4%   16.4%    16.0%     14.7%   39.1%
+  gallows, rings 132                   16.4%   15.7%    15.5%     14.7%   40.1%
+  nothing, rings 312                   16.0%   12.3%    18.1%     13.1%   38.9%
+  bench, rings 231                     15.4%   10.6%    19.6%     13.2%   25.1%
+  bench, joint after the sign          14.7%   14.7%    21.2%     17.5%    8.3%
+  strokes, again before the sign       14.7%   14.3%     6.5%     20.6%   54.4%
+  beside, again before the sign        14.3%   14.3%     8.4%     25.5%   46.3%
+  gallows, rings 231                   12.3%    7.8%    10.6%     13.2%   20.7%
+  beside, joint inside the sign        11.6%   11.6%     6.5%     12.2%   44.3%
+  beside, through                      11.6%   11.6%     6.5%     29.1%   44.3%
+  strokes, rings 213                   10.6%   10.6%     2.7%      9.8%   25.8%
+  strokes, joint before the sign       10.2%   10.2%     5.6%     12.5%   39.3%
+  strokes, through                     10.2%   10.2%     5.8%     21.9%   39.3%
+  after, joint inside the sign          9.6%    9.6%     8.9%     12.2%    7.6%
+  after, through                        9.6%    9.6%     8.9%     29.1%    7.6%
+  beside, rings 213                     9.6%    9.6%     7.0%     15.4%   13.6%
+  bench, rings 321                      7.8%    7.8%    11.4%      8.3%    7.1%
+  after, reset after the sign           7.5%    7.2%    11.3%     38.8%    4.1%
+  after, joint before the sign          6.5%    6.5%     5.5%     15.9%    4.5%
+  after, rings 213                      6.5%    6.1%     4.3%     15.4%   18.0%
+  beside, joint before the sign         5.8%    5.8%     3.6%     15.9%   24.7%
+  gallows, rings 321                    5.1%    4.4%     5.6%      8.3%    4.6%
+  after, again after the sign           4.8%    4.8%     8.5%     24.0%    2.3%
+  after, joint after the sign           4.8%    4.8%     5.5%     12.1%    2.3%
+  gallows, rings 312                    3.1%    3.1%     4.8%      6.0%    3.4%
+  strokes, rings 132                    2.0%    2.0%     0.9%      6.0%    5.6%
+  strokes, rings 231                    2.0%    2.0%     1.0%      4.0%    3.2%
+  bench, rings 312                      1.4%    1.4%     5.3%      6.0%    1.9%
+  beside, rings 132                     1.4%    1.4%     0.9%      9.0%    3.6%
+  after, rings 132                      1.0%    1.0%     1.0%      9.0%    1.6%
+  beside, rings 231                     1.0%    1.0%     0.3%      8.0%    1.9%
+  after, rings 231                      0.7%    0.7%     0.5%      8.0%    1.2%
+  after, rings 321                      0.3%    0.3%     0.2%      4.9%    0.1%
+  strokes, rings 312                    0.3%    0.3%     0.2%      1.8%    0.2%
+  strokes, rings 321                    0.3%    0.3%     0.2%      2.6%    0.2%
+  after, rings 312                      0.0%    0.0%     0.7%      3.0%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     24.0%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     12.1%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     38.8%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%      3.0%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.2%      4.9%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     16.1%    0.0%
+  items meet, signed (34 read one way): before X 10, between X and ch 34, after ch 0
+  items meet, spelled (38 read one way): before X 11, between X and ch 38, after ch 0
+
+$ machine.py bench --wheel blind --reading it --rows 75
+wheel blind of 3 rings, signs with the gallows ktpf
+
+clean prose: with the sign 27 types (32 words), 
+  spelled beside 53 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 85.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%   96.3%    84.9%     65.9%  100.0%
+  bench, again before the sign         92.6%   92.6%    77.4%     59.0%   93.8%
+  gallows, reset before the sign       88.9%   85.2%    62.3%     65.9%   84.4%
+  gallows, again before the sign       85.2%   81.5%    58.5%     59.0%   81.2%
+  nothing, rings 213                   81.5%   63.0%    49.1%     73.1%   78.1%
+  nothing, through                     77.8%   77.8%    47.2%     91.2%   75.0%
+  nothing, reset before the sign       74.1%   70.4%    58.5%     81.0%   71.9%
+  beside, reset inside the sign        66.7%   66.7%    73.6%     58.3%   71.9%
+  nothing, again before the sign       66.7%   63.0%    54.7%     70.5%   65.6%
+  gallows, through                     63.0%   63.0%    58.5%     88.8%   62.5%
+  after, reset before the sign         59.3%   59.3%    45.3%     55.3%   59.4%
+  nothing, rings 132                   59.3%   59.3%    43.4%     54.2%   59.4%
+  gallows, joint before the sign       55.6%   55.6%    45.3%     41.7%   56.2%
+  bench, joint before the sign         51.9%   51.9%    50.9%     41.7%   56.2%
+  bench, through                       51.9%   51.9%    66.0%     88.8%   56.2%
+  nothing, rings 231                   51.9%   29.6%    30.2%     43.9%   50.0%
+  after, again before the sign         48.1%   48.1%    39.6%     48.3%   50.0%
+  nothing, joint before the sign       48.1%   48.1%    39.6%     46.7%   43.8%
+  beside, again inside the sign        44.4%   44.4%    45.3%     47.1%   50.0%
+  gallows, reset after the sign        44.4%   44.4%    45.3%     76.3%   46.9%
+  strokes, reset inside the sign       44.4%   44.4%     1.9%     43.6%   46.9%
+  bench, rings 213                     37.0%   37.0%    45.3%     59.3%   43.8%
+  gallows, again after the sign        37.0%   37.0%    30.2%     59.0%   40.6%
+  gallows, rings 213                   37.0%   37.0%    37.7%     59.3%   37.5%
+  nothing, rings 321                   33.3%   25.9%    28.3%     27.6%   34.4%
+  beside, reset before the sign        29.6%   29.6%    17.0%     55.3%   31.2%
+  gallows, joint after the sign        29.6%   29.6%    30.2%     39.8%   28.1%
+  gallows, rings 132                   29.6%   29.6%    15.1%     38.7%   31.2%
+  strokes, reset before the sign       25.9%   25.9%     9.4%     47.7%   28.1%
+  strokes, rings 213                   25.9%   25.9%     3.8%     29.4%   28.1%
+  bench, rings 132                     22.2%   22.2%    11.3%     38.7%   25.0%
+  beside, again before the sign        22.2%   22.2%    17.0%     48.3%   25.0%
+  strokes, again before the sign       22.2%   22.2%     9.4%     42.7%   25.0%
+  strokes, again inside the sign       22.2%   22.2%     1.9%     33.4%   21.9%
+  beside, joint inside the sign        18.5%   18.5%    13.2%     31.9%   21.9%
+  beside, through                      18.5%   18.5%    13.2%     82.1%   21.9%
+  nothing, rings 312                   18.5%   11.1%    20.8%     25.4%   21.9%
+  strokes, joint before the sign       18.5%   18.5%     7.5%     29.3%   21.9%
+  strokes, through                     18.5%   18.5%     7.5%     68.8%   21.9%
+  beside, rings 213                    11.1%   11.1%    13.2%     45.6%   15.6%
+  after, again inside the sign          7.4%    7.4%    30.2%     47.1%    6.2%
+  after, reset inside the sign          7.4%    7.4%    39.6%     58.3%    6.2%
+  bench, again after the sign           7.4%    7.4%    26.4%     59.0%    6.2%
+  bench, joint after the sign           7.4%    7.4%    20.8%     39.8%    6.2%
+  bench, reset after the sign           7.4%    7.4%    32.1%     76.3%    6.2%
+  bench, rings 231                      7.4%    3.7%    39.6%     32.4%   12.5%
+  beside, rings 132                     7.4%    7.4%     0.0%     28.8%   12.5%
+  gallows, rings 231                    7.4%    7.4%    24.5%     32.4%    6.2%
+  after, joint before the sign          3.7%    3.7%    11.3%     33.0%    3.1%
+  after, joint inside the sign          3.7%    3.7%    17.0%     31.9%    3.1%
+  after, rings 132                      3.7%    3.7%     0.0%     28.8%    3.1%
+  after, rings 213                      3.7%    3.7%    15.1%     45.6%    3.1%
+  after, rings 312                      3.7%    3.7%     0.0%     10.8%    3.1%
+  after, through                        3.7%    3.7%    17.0%     82.1%    3.1%
+  beside, joint before the sign         3.7%    3.7%     7.5%     33.0%    3.1%
+  gallows, rings 312                    3.7%    3.7%     1.9%     13.5%    3.1%
+  gallows, rings 321                    3.7%    3.7%     9.4%     15.0%    3.1%
+  strokes, rings 132                    3.7%    3.7%     1.9%     20.7%    3.1%
+  after, again after the sign           0.0%    0.0%     5.7%     49.3%    0.0%
+  after, joint after the sign           0.0%    0.0%     5.7%     34.7%    0.0%
+  after, reset after the sign           0.0%    0.0%     9.4%     67.1%    0.0%
+  after, rings 231                      0.0%    0.0%     3.8%     23.0%    0.0%
+  after, rings 321                      0.0%    0.0%     0.0%      9.2%    0.0%
+  bench, rings 312                      0.0%    0.0%     0.0%     13.5%    0.0%
+  bench, rings 321                      0.0%    0.0%    18.9%     15.0%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     49.3%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     34.7%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     67.1%    0.0%
+  beside, rings 231                     0.0%    0.0%     1.9%     23.0%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%     10.8%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      9.2%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     36.0%    0.0%
+  strokes, joint after the sign         0.0%    0.0%     0.0%     23.7%    0.0%
+  strokes, joint inside the sign        0.0%    0.0%     0.0%     20.7%    0.0%
+  strokes, reset after the sign         0.0%    0.0%     0.0%     51.6%    0.0%
+  items meet, signed (5 read one way): before X 1, between X and ch 5, after ch 0
+  items meet, spelled (7 read one way): before X 2, between X and ch 7, after ch 0
+
+rest of the B prose (it): with the sign 299 types (921 words), 
+  spelled beside 571 types, several signs 21 types, ordinary 3685 types
+  ordinary types written by the wheel: 33.1%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         71.9%   63.9%    72.2%     42.3%   88.8%
+  gallows, reset before the sign       62.9%   55.2%    48.5%     42.3%   84.0%
+  bench, again before the sign         58.2%   56.5%    61.1%     33.9%   82.7%
+  nothing, reset before the sign       57.2%   49.5%    55.5%     52.8%   78.3%
+  gallows, again before the sign       53.8%   51.5%    41.2%     33.9%   80.7%
+  nothing, through                     52.8%   51.5%    45.9%     42.8%   76.4%
+  nothing, rings 213                   50.5%   40.8%    43.8%     32.3%   75.7%
+  beside, reset inside the sign        50.2%   50.2%    51.8%     37.2%   73.0%
+  nothing, again before the sign       47.8%   42.5%    50.3%     43.2%   59.6%
+  gallows, through                     46.5%   45.5%    39.6%     35.9%   75.2%
+  after, reset before the sign         43.1%   40.1%    31.3%     34.5%   71.0%
+  bench, through                       40.1%   40.1%    47.1%     35.9%   66.1%
+  gallows, reset after the sign        39.1%   37.1%    39.8%     46.7%   64.2%
+  nothing, rings 132                   37.8%   36.5%    35.2%     24.5%   67.0%
+  nothing, joint before the sign       36.1%   35.8%    38.4%     28.1%   27.1%
+  bench, rings 213                     34.8%   29.8%    33.1%     22.6%   63.0%
+  nothing, rings 231                   34.4%   21.7%    27.0%     20.5%   67.8%
+  gallows, joint before the sign       33.8%   33.4%    29.1%     21.5%   67.9%
+  bench, joint before the sign         32.4%   32.4%    36.1%     21.5%   63.1%
+  gallows, rings 213                   30.8%   28.1%    23.5%     22.6%   59.8%
+  gallows, again after the sign        28.4%   28.4%    32.7%     32.5%   25.0%
+  beside, again inside the sign        27.4%   27.4%    28.2%     24.8%   56.0%
+  gallows, joint after the sign        27.1%   27.1%    24.5%     17.3%   21.4%
+  after, again before the sign         25.8%   25.8%    22.6%     25.6%   48.3%
+  nothing, rings 321                   25.4%   20.7%    20.5%     14.4%   61.0%
+  strokes, reset inside the sign       24.1%   24.1%     3.9%     30.4%   59.4%
+  after, reset inside the sign         23.4%   22.7%    25.6%     37.2%   16.9%
+  bench, reset after the sign          23.4%   22.4%    30.6%     46.7%   15.3%
+  beside, reset before the sign        21.4%   18.7%    11.9%     34.5%   54.5%
+  bench, again after the sign          19.7%   19.4%    27.8%     32.5%   11.8%
+  after, again inside the sign         18.7%   18.4%    20.8%     24.8%   15.0%
+  strokes, reset before the sign       18.1%   16.4%     9.6%     28.7%   56.4%
+  strokes, again inside the sign       16.4%   16.4%     3.0%     16.6%   42.2%
+  bench, joint after the sign          15.4%   15.4%    21.4%     17.3%    8.7%
+  bench, rings 132                     15.4%   15.4%    15.1%     14.6%   38.5%
+  gallows, rings 132                   15.4%   14.7%    15.1%     14.6%   39.1%
+  bench, rings 231                     15.1%   10.4%    19.4%     13.0%   24.8%
+  nothing, rings 312                   14.7%   11.4%    17.7%     12.5%   38.2%
+  strokes, again before the sign       14.4%   14.0%     7.0%     20.5%   53.4%
+  beside, again before the sign        14.0%   14.0%     8.2%     25.6%   45.6%
+  gallows, rings 231                   12.0%    7.7%    11.0%     13.0%   21.2%
+  beside, joint inside the sign        11.4%   11.4%     6.5%     12.2%   43.6%
+  beside, through                      11.4%   11.4%     6.5%     28.8%   43.6%
+  beside, rings 213                    10.0%   10.0%     7.4%     15.2%   14.1%
+  strokes, rings 213                   10.0%   10.0%     3.0%      9.9%   25.1%
+  after, joint inside the sign          9.4%    9.4%     8.8%     12.2%    7.9%
+  after, through                        9.4%    9.4%     8.8%     28.8%    7.9%
+  strokes, joint before the sign        9.4%    9.4%     6.1%     12.2%   38.2%
+  strokes, through                      9.4%    9.4%     6.3%     21.5%   38.2%
+  after, reset after the sign           7.7%    7.4%    11.2%     37.6%    4.5%
+  after, rings 213                      7.0%    6.7%     4.4%     15.2%   18.6%
+  bench, rings 321                      7.0%    7.0%    10.9%      8.1%    6.9%
+  after, joint before the sign          6.4%    6.4%     5.4%     15.9%    4.8%
+  beside, joint before the sign         5.7%    5.7%     3.7%     15.9%   24.2%
+  after, again after the sign           4.7%    4.7%     8.4%     23.0%    2.3%
+  after, joint after the sign           4.7%    4.7%     5.4%     11.9%    2.3%
+  gallows, rings 321                    4.3%    3.7%     5.4%      8.1%    4.7%
+  gallows, rings 312                    3.0%    2.7%     4.6%      5.6%    3.6%
+  strokes, rings 132                    2.0%    2.0%     1.1%      5.4%    5.3%
+  strokes, rings 231                    2.0%    2.0%     1.2%      3.8%    3.4%
+  beside, rings 132                     1.3%    1.3%     0.9%      8.6%    3.6%
+  after, rings 132                      1.0%    1.0%     0.9%      8.6%    1.8%
+  bench, rings 312                      1.0%    1.0%     4.4%      5.6%    2.1%
+  beside, rings 231                     1.0%    1.0%     0.4%      7.6%    2.2%
+  after, rings 231                      0.7%    0.7%     0.5%      7.6%    1.3%
+  after, rings 321                      0.3%    0.3%     0.2%      4.7%    0.1%
+  strokes, rings 312                    0.3%    0.3%     0.2%      1.4%    0.3%
+  strokes, rings 321                    0.3%    0.3%     0.2%      2.5%    0.3%
+  after, rings 312                      0.0%    0.0%     0.5%      2.7%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     23.0%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     11.9%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     37.6%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%      2.7%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.2%      4.7%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     15.4%    0.0%
+  items meet, signed (34 read one way): before X 10, between X and ch 34, after ch 0
+  items meet, spelled (37 read one way): before X 11, between X and ch 37, after ch 0
+
+$ machine.py bench --wheel blind --reading zl --rows 75 --gallows kt
+wheel blind of 3 rings, signs with the gallows kt
+
+clean prose: with the sign 19 types (22 words), 
+  spelled beside 26 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 85.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%  100.0%    96.2%     67.3%  100.0%
+  gallows, reset before the sign      100.0%   94.7%    96.2%     67.3%  100.0%
+  bench, again before the sign         94.7%   94.7%    96.2%     60.3%   95.5%
+  gallows, again before the sign       94.7%   89.5%    96.2%     60.3%   95.5%
+  nothing, rings 213                   84.2%   68.4%    50.0%     74.0%   86.4%
+  nothing, reset before the sign       78.9%   73.7%    53.8%     81.9%   81.8%
+  nothing, through                     78.9%   78.9%    46.2%     91.0%   81.8%
+  gallows, through                     68.4%   68.4%    96.2%     88.6%   72.7%
+  nothing, again before the sign       68.4%   63.2%    50.0%     70.1%   72.7%
+  beside, reset inside the sign        63.2%   63.2%    96.2%     63.2%   68.2%
+  nothing, rings 132                   63.2%   63.2%    46.2%     56.3%   68.2%
+  strokes, reset inside the sign       63.2%   63.2%     3.8%     43.3%   68.2%
+  after, reset before the sign         57.9%   57.9%    61.5%     52.2%   63.6%
+  gallows, joint before the sign       57.9%   57.9%    69.2%     41.1%   63.6%
+  bench, joint before the sign         52.6%   52.6%    61.5%     41.1%   54.5%
+  bench, through                       52.6%   52.6%    80.8%     88.6%   54.5%
+  nothing, rings 231                   52.6%   36.8%    30.8%     44.9%   54.5%
+  after, again before the sign         47.4%   47.4%    57.7%     45.6%   54.5%
+  beside, again inside the sign        47.4%   47.4%    61.5%     51.5%   50.0%
+  gallows, reset after the sign        47.4%   47.4%    53.8%     78.2%   54.5%
+  gallows, rings 213                   47.4%   47.4%    65.4%     60.4%   50.0%
+  beside, reset before the sign        42.1%   42.1%    30.8%     52.2%   45.5%
+  nothing, joint before the sign       42.1%   42.1%    42.3%     43.2%   40.9%
+  bench, rings 213                     36.8%   36.8%    53.8%     60.4%   40.9%
+  gallows, again after the sign        36.8%   36.8%    38.5%     57.5%   45.5%
+  gallows, rings 132                   36.8%   36.8%    30.8%     40.3%   40.9%
+  strokes, reset before the sign       36.8%   36.8%    19.2%     45.8%   40.9%
+  strokes, rings 213                   36.8%   36.8%     7.7%     30.2%   40.9%
+  beside, again before the sign        31.6%   31.6%    30.8%     45.6%   36.4%
+  nothing, rings 321                   31.6%   26.3%    34.6%     29.5%   36.4%
+  strokes, again before the sign       31.6%   31.6%    19.2%     40.1%   36.4%
+  strokes, again inside the sign       31.6%   31.6%     3.8%     33.4%   31.8%
+  bench, rings 132                     26.3%   26.3%    11.5%     40.3%   31.8%
+  beside, joint inside the sign        26.3%   26.3%    23.1%     35.2%   31.8%
+  beside, through                      26.3%   26.3%    23.1%     82.8%   31.8%
+  gallows, joint after the sign        26.3%   26.3%    38.5%     38.1%   27.3%
+  strokes, joint before the sign       26.3%   26.3%    15.4%     26.6%   31.8%
+  strokes, through                     26.3%   26.3%    15.4%     70.0%   31.8%
+  nothing, rings 312                   21.1%   15.8%    23.1%     27.5%   27.3%
+  beside, rings 213                    15.8%   15.8%    19.2%     47.2%   22.7%
+  beside, rings 132                    10.5%   10.5%     0.0%     29.2%   18.2%
+  after, again inside the sign          5.3%    5.3%    46.2%     51.5%    4.5%
+  after, reset inside the sign          5.3%    5.3%    65.4%     63.2%    4.5%
+  after, rings 213                      5.3%    5.3%    30.8%     47.2%    4.5%
+  bench, again after the sign           5.3%    5.3%    26.9%     57.5%    4.5%
+  bench, joint after the sign           5.3%    5.3%    23.1%     38.1%    4.5%
+  bench, reset after the sign           5.3%    5.3%    34.6%     78.2%    4.5%
+  bench, rings 231                      5.3%    5.3%    53.8%     33.3%    4.5%
+  beside, joint before the sign         5.3%    5.3%    11.5%     29.7%    4.5%
+  gallows, rings 231                    5.3%    5.3%    38.5%     33.3%    4.5%
+  strokes, rings 132                    5.3%    5.3%     3.8%     20.8%    4.5%
+  after, again after the sign           0.0%    0.0%     3.8%     46.5%    0.0%
+  after, joint after the sign           0.0%    0.0%     3.8%     32.2%    0.0%
+  after, joint before the sign          0.0%    0.0%    15.4%     29.7%    0.0%
+  after, joint inside the sign          0.0%    0.0%    26.9%     35.2%    0.0%
+  after, reset after the sign           0.0%    0.0%     7.7%     68.8%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%     29.2%    0.0%
+  after, rings 231                      0.0%    0.0%     7.7%     24.1%    0.0%
+  after, rings 312                      0.0%    0.0%     0.0%     11.0%    0.0%
+  after, rings 321                      0.0%    0.0%     0.0%      9.5%    0.0%
+  after, through                        0.0%    0.0%    26.9%     82.8%    0.0%
+  bench, rings 312                      0.0%    0.0%     0.0%     14.3%    0.0%
+  bench, rings 321                      0.0%    0.0%    23.1%     16.1%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     46.5%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     32.2%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     68.8%    0.0%
+  beside, rings 231                     0.0%    0.0%     3.8%     24.1%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%     11.0%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      9.5%    0.0%
+  gallows, rings 312                    0.0%    0.0%     3.8%     14.3%    0.0%
+  gallows, rings 321                    0.0%    0.0%    15.4%     16.1%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     32.0%    0.0%
+  strokes, joint after the sign         0.0%    0.0%     0.0%     19.8%    0.0%
+  strokes, joint inside the sign        0.0%    0.0%     0.0%     20.7%    0.0%
+  strokes, reset after the sign         0.0%    0.0%     0.0%     52.6%    0.0%
+  items meet, signed (5 read one way): before X 1, between X and ch 5, after ch 0
+  items meet, spelled (6 read one way): before X 1, between X and ch 6, after ch 0
+
+rest of the B prose (zl): with the sign 224 types (819 words), 
+  spelled beside 301 types, several signs 19 types, ordinary 3723 types
+  ordinary types written by the wheel: 32.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         74.6%   66.5%    73.1%     42.3%   91.5%
+  gallows, reset before the sign       74.1%   65.6%    70.8%     42.3%   91.3%
+  gallows, again before the sign       63.8%   61.2%    59.1%     32.8%   88.2%
+  bench, again before the sign         59.8%   58.0%    61.1%     32.8%   85.6%
+  nothing, reset before the sign       57.6%   50.0%    57.8%     52.3%   80.8%
+  beside, reset inside the sign        56.2%   56.2%    61.8%     38.0%   76.8%
+  gallows, through                     54.5%   53.6%    58.5%     35.3%   82.2%
+  nothing, through                     54.5%   54.0%    44.5%     41.6%   79.4%
+  nothing, rings 213                   50.9%   42.0%    41.9%     31.0%   78.4%
+  after, reset before the sign         50.0%   46.4%    37.9%     34.5%   77.5%
+  nothing, again before the sign       48.2%   43.3%    51.5%     42.1%   61.1%
+  gallows, reset after the sign        41.1%   38.8%    48.5%     46.8%   67.2%
+  bench, through                       38.8%   38.8%    45.8%     35.3%   68.3%
+  gallows, joint before the sign       38.4%   38.4%    37.2%     19.8%   74.5%
+  nothing, joint before the sign       36.6%   36.6%    37.2%     26.3%   26.0%
+  nothing, rings 132                   35.3%   34.8%    35.5%     23.5%   69.4%
+  nothing, rings 231                   35.3%   21.9%    25.6%     19.8%   71.2%
+  bench, rings 213                     33.5%   29.0%    32.6%     22.0%   65.6%
+  gallows, rings 213                   33.5%   31.2%    37.2%     22.0%   64.5%
+  bench, joint before the sign         32.1%   32.1%    33.9%     19.8%   65.8%
+  beside, again inside the sign        32.1%   32.1%    38.2%     24.4%   60.1%
+  strokes, reset inside the sign       32.1%   32.1%     5.3%     31.0%   66.4%
+  gallows, again after the sign        31.2%   31.2%    41.5%     32.2%   25.3%
+  gallows, joint after the sign        29.9%   29.9%    31.2%     17.0%   21.5%
+  after, again before the sign         29.0%   29.0%    25.9%     24.6%   52.5%
+  after, reset inside the sign         25.0%   24.6%    37.9%     38.0%   16.8%
+  beside, reset before the sign        24.6%   21.0%    19.6%     34.5%   59.6%
+  nothing, rings 321                   24.6%   20.5%    21.6%     14.1%   64.3%
+  strokes, reset before the sign       24.1%   21.4%    17.3%     28.9%   63.9%
+  strokes, again inside the sign       22.3%   22.3%     3.3%     15.9%   47.0%
+  after, again inside the sign         19.2%   19.2%    28.6%     24.4%   15.0%
+  bench, reset after the sign          19.2%   18.3%    31.9%     46.8%   12.7%
+  gallows, rings 132                   19.2%   18.3%    28.2%     14.1%   44.0%
+  strokes, again before the sign       19.2%   18.8%    12.6%     20.0%   60.6%
+  beside, again before the sign        17.0%   17.0%    14.0%     24.6%   50.1%
+  bench, again after the sign          15.2%   15.2%    28.6%     32.2%    9.3%
+  bench, rings 132                     15.2%   15.2%    16.9%     14.1%   40.5%
+  nothing, rings 312                   13.8%   10.3%    18.9%     12.3%   40.0%
+  strokes, rings 213                   13.8%   13.8%     5.3%      9.5%   28.7%
+  bench, joint after the sign          13.4%   13.4%    21.6%     17.0%    7.3%
+  bench, rings 231                     13.4%    9.8%    18.9%     12.9%   25.0%
+  beside, joint inside the sign        13.4%   13.4%    11.3%     12.0%   48.0%
+  beside, through                      13.4%   13.4%    11.3%     28.7%   48.0%
+  strokes, joint before the sign       13.4%   13.4%    11.0%     11.3%   43.7%
+  strokes, through                     13.4%   13.4%    11.3%     21.5%   43.7%
+  gallows, rings 231                   12.1%    7.1%    14.0%     12.9%   21.5%
+  after, joint inside the sign          9.4%    9.4%    11.3%     12.0%    7.2%
+  after, through                        9.4%    9.4%    11.3%     28.7%    7.2%
+  after, rings 213                      8.5%    8.0%     8.0%     15.0%   20.0%
+  beside, rings 213                     8.5%    8.5%     8.6%     15.0%   13.4%
+  bench, rings 321                      6.7%    6.7%    12.3%      8.0%    6.6%
+  beside, joint before the sign         6.2%    6.2%     5.6%     14.4%   26.4%
+  after, joint before the sign          5.4%    5.4%     5.6%     14.4%    3.8%
+  gallows, rings 321                    5.4%    4.5%     8.0%      8.0%    4.6%
+  after, reset after the sign           4.5%    4.5%     9.0%     38.0%    2.6%
+  gallows, rings 312                    3.6%    3.6%     8.0%      5.7%    3.7%
+  after, again after the sign           3.1%    3.1%     7.0%     23.3%    1.3%
+  after, joint after the sign           3.1%    3.1%     4.7%     11.8%    1.3%
+  strokes, rings 132                    2.7%    2.7%     1.7%      5.9%    6.2%
+  strokes, rings 231                    2.7%    2.7%     2.0%      3.8%    3.5%
+  after, rings 132                      1.3%    1.3%     2.0%      8.7%    1.8%
+  beside, rings 132                     1.3%    1.3%     1.7%      8.7%    3.8%
+  after, rings 231                      0.9%    0.9%     1.0%      7.7%    1.3%
+  bench, rings 312                      0.9%    0.9%     5.6%      5.7%    1.7%
+  beside, rings 231                     0.9%    0.9%     0.7%      7.7%    1.8%
+  after, rings 321                      0.4%    0.4%     0.3%      4.8%    0.1%
+  strokes, rings 312                    0.4%    0.4%     0.3%      1.8%    0.2%
+  strokes, rings 321                    0.4%    0.4%     0.3%      2.4%    0.2%
+  after, rings 312                      0.0%    0.0%     1.0%      2.8%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     23.3%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     11.8%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     38.0%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%      2.8%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      4.8%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     15.3%    0.0%
+  items meet, signed (30 read one way): before X 8, between X and ch 30, after ch 0
+  items meet, spelled (34 read one way): before X 7, between X and ch 34, after ch 0
+
+$ machine.py bench --wheel blind --reading it --rows 75 --gallows kt
+wheel blind of 3 rings, signs with the gallows kt
+
+clean prose: with the sign 19 types (22 words), 
+  spelled beside 26 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 85.6%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%  100.0%    96.2%     67.3%  100.0%
+  gallows, reset before the sign      100.0%   94.7%    96.2%     67.3%  100.0%
+  bench, again before the sign         94.7%   94.7%    96.2%     60.3%   95.5%
+  gallows, again before the sign       94.7%   89.5%    96.2%     60.3%   95.5%
+  nothing, rings 213                   84.2%   68.4%    50.0%     74.0%   86.4%
+  nothing, reset before the sign       78.9%   73.7%    53.8%     81.9%   81.8%
+  nothing, through                     78.9%   78.9%    46.2%     91.0%   81.8%
+  gallows, through                     68.4%   68.4%    96.2%     88.6%   72.7%
+  nothing, again before the sign       68.4%   63.2%    50.0%     70.1%   72.7%
+  beside, reset inside the sign        63.2%   63.2%    96.2%     63.2%   68.2%
+  nothing, rings 132                   63.2%   63.2%    46.2%     56.3%   68.2%
+  strokes, reset inside the sign       63.2%   63.2%     3.8%     43.3%   68.2%
+  after, reset before the sign         57.9%   57.9%    61.5%     52.2%   63.6%
+  gallows, joint before the sign       57.9%   57.9%    69.2%     41.1%   63.6%
+  bench, joint before the sign         52.6%   52.6%    61.5%     41.1%   54.5%
+  bench, through                       52.6%   52.6%    80.8%     88.6%   54.5%
+  nothing, rings 231                   52.6%   36.8%    30.8%     44.9%   54.5%
+  after, again before the sign         47.4%   47.4%    57.7%     45.6%   54.5%
+  beside, again inside the sign        47.4%   47.4%    61.5%     51.5%   50.0%
+  gallows, reset after the sign        47.4%   47.4%    53.8%     78.2%   54.5%
+  gallows, rings 213                   47.4%   47.4%    65.4%     60.4%   50.0%
+  beside, reset before the sign        42.1%   42.1%    30.8%     52.2%   45.5%
+  nothing, joint before the sign       42.1%   42.1%    42.3%     43.2%   40.9%
+  bench, rings 213                     36.8%   36.8%    53.8%     60.4%   40.9%
+  gallows, again after the sign        36.8%   36.8%    38.5%     57.5%   45.5%
+  gallows, rings 132                   36.8%   36.8%    30.8%     40.3%   40.9%
+  strokes, reset before the sign       36.8%   36.8%    19.2%     45.8%   40.9%
+  strokes, rings 213                   36.8%   36.8%     7.7%     30.2%   40.9%
+  beside, again before the sign        31.6%   31.6%    30.8%     45.6%   36.4%
+  nothing, rings 321                   31.6%   26.3%    34.6%     29.5%   36.4%
+  strokes, again before the sign       31.6%   31.6%    19.2%     40.1%   36.4%
+  strokes, again inside the sign       31.6%   31.6%     3.8%     33.4%   31.8%
+  bench, rings 132                     26.3%   26.3%    11.5%     40.3%   31.8%
+  beside, joint inside the sign        26.3%   26.3%    23.1%     35.2%   31.8%
+  beside, through                      26.3%   26.3%    23.1%     82.8%   31.8%
+  gallows, joint after the sign        26.3%   26.3%    38.5%     38.1%   27.3%
+  strokes, joint before the sign       26.3%   26.3%    15.4%     26.6%   31.8%
+  strokes, through                     26.3%   26.3%    15.4%     70.0%   31.8%
+  nothing, rings 312                   21.1%   15.8%    23.1%     27.5%   27.3%
+  beside, rings 213                    15.8%   15.8%    19.2%     47.2%   22.7%
+  beside, rings 132                    10.5%   10.5%     0.0%     29.2%   18.2%
+  after, again inside the sign          5.3%    5.3%    46.2%     51.5%    4.5%
+  after, reset inside the sign          5.3%    5.3%    65.4%     63.2%    4.5%
+  after, rings 213                      5.3%    5.3%    30.8%     47.2%    4.5%
+  bench, again after the sign           5.3%    5.3%    26.9%     57.5%    4.5%
+  bench, joint after the sign           5.3%    5.3%    23.1%     38.1%    4.5%
+  bench, reset after the sign           5.3%    5.3%    34.6%     78.2%    4.5%
+  bench, rings 231                      5.3%    5.3%    53.8%     33.3%    4.5%
+  beside, joint before the sign         5.3%    5.3%    11.5%     29.7%    4.5%
+  gallows, rings 231                    5.3%    5.3%    38.5%     33.3%    4.5%
+  strokes, rings 132                    5.3%    5.3%     3.8%     20.8%    4.5%
+  after, again after the sign           0.0%    0.0%     3.8%     46.5%    0.0%
+  after, joint after the sign           0.0%    0.0%     3.8%     32.2%    0.0%
+  after, joint before the sign          0.0%    0.0%    15.4%     29.7%    0.0%
+  after, joint inside the sign          0.0%    0.0%    26.9%     35.2%    0.0%
+  after, reset after the sign           0.0%    0.0%     7.7%     68.8%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%     29.2%    0.0%
+  after, rings 231                      0.0%    0.0%     7.7%     24.1%    0.0%
+  after, rings 312                      0.0%    0.0%     0.0%     11.0%    0.0%
+  after, rings 321                      0.0%    0.0%     0.0%      9.5%    0.0%
+  after, through                        0.0%    0.0%    26.9%     82.8%    0.0%
+  bench, rings 312                      0.0%    0.0%     0.0%     14.3%    0.0%
+  bench, rings 321                      0.0%    0.0%    23.1%     16.1%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     46.5%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     32.2%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     68.8%    0.0%
+  beside, rings 231                     0.0%    0.0%     3.8%     24.1%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%     11.0%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      9.5%    0.0%
+  gallows, rings 312                    0.0%    0.0%     3.8%     14.3%    0.0%
+  gallows, rings 321                    0.0%    0.0%    15.4%     16.1%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     32.0%    0.0%
+  strokes, joint after the sign         0.0%    0.0%     0.0%     19.8%    0.0%
+  strokes, joint inside the sign        0.0%    0.0%     0.0%     20.7%    0.0%
+  strokes, reset after the sign         0.0%    0.0%     0.0%     52.6%    0.0%
+  items meet, signed (5 read one way): before X 1, between X and ch 5, after ch 0
+  items meet, spelled (6 read one way): before X 1, between X and ch 6, after ch 0
+
+rest of the B prose (it): with the sign 227 types (828 words), 
+  spelled beside 297 types, several signs 21 types, ordinary 3685 types
+  ordinary types written by the wheel: 33.1%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         74.4%   66.1%    75.1%     42.5%   90.7%
+  gallows, reset before the sign       74.4%   65.2%    72.1%     42.5%   90.7%
+  gallows, again before the sign       63.0%   60.4%    60.3%     33.2%   87.1%
+  bench, again before the sign         59.0%   57.3%    62.6%     33.2%   84.7%
+  nothing, reset before the sign       57.3%   48.9%    59.3%     53.2%   80.3%
+  beside, reset inside the sign        54.6%   54.6%    62.6%     37.2%   75.8%
+  gallows, through                     53.7%   52.9%    58.9%     35.4%   81.2%
+  nothing, through                     53.7%   52.9%    46.1%     42.4%   78.7%
+  nothing, rings 213                   50.7%   41.4%    43.1%     31.6%   77.9%
+  after, reset before the sign         49.8%   46.3%    40.1%     34.5%   76.6%
+  nothing, again before the sign       47.6%   41.9%    52.9%     42.7%   60.6%
+  gallows, reset after the sign        41.4%   39.2%    49.2%     46.4%   67.1%
+  bench, through                       39.6%   39.6%    45.8%     35.4%   67.8%
+  gallows, joint before the sign       37.4%   37.4%    38.7%     20.0%   73.1%
+  nothing, joint before the sign       35.7%   35.7%    38.7%     26.6%   26.2%
+  nothing, rings 132                   35.2%   34.4%    36.0%     23.6%   68.8%
+  gallows, rings 213                   34.8%   32.6%    37.0%     22.0%   64.5%
+  bench, rings 213                     34.4%   30.4%    32.0%     22.0%   65.0%
+  nothing, rings 231                   33.9%   20.7%    25.9%     19.9%   70.3%
+  bench, joint before the sign         31.7%   31.7%    33.7%     20.0%   65.0%
+  gallows, again after the sign        30.8%   30.8%    42.4%     31.5%   25.4%
+  strokes, reset inside the sign       30.8%   30.8%     5.7%     30.5%   65.0%
+  beside, again inside the sign        30.4%   30.4%    37.7%     24.2%   59.1%
+  gallows, joint after the sign        29.5%   29.5%    31.6%     16.7%   21.6%
+  after, again before the sign         27.8%   27.8%    27.3%     24.7%   51.6%
+  after, reset inside the sign         26.0%   25.6%    37.0%     37.2%   17.3%
+  beside, reset before the sign        25.6%   22.5%    19.5%     34.5%   58.8%
+  strokes, reset before the sign       23.8%   21.6%    18.5%     29.0%   62.7%
+  nothing, rings 321                   23.3%   19.4%    21.2%     13.8%   63.4%
+  bench, reset after the sign          20.7%   19.8%    31.3%     46.4%   13.6%
+  strokes, again inside the sign       20.7%   20.7%     4.0%     15.8%   45.9%
+  after, again inside the sign         19.8%   19.8%    27.9%     24.2%   15.1%
+  strokes, again before the sign       18.9%   18.5%    13.5%     19.8%   59.4%
+  gallows, rings 132                   18.1%   17.2%    26.6%     14.0%   42.9%
+  bench, again after the sign          16.7%   16.7%    28.3%     31.5%   10.1%
+  beside, again before the sign        16.7%   16.7%    13.5%     24.7%   49.2%
+  bench, joint after the sign          14.5%   14.5%    21.5%     16.7%    7.9%
+  bench, rings 132                     14.5%   14.5%    15.8%     14.0%   40.1%
+  bench, rings 231                     13.7%   10.1%    18.9%     12.6%   24.8%
+  beside, joint inside the sign        13.2%   13.2%    11.1%     12.0%   47.1%
+  beside, through                      13.2%   13.2%    11.1%     28.3%   47.1%
+  strokes, rings 213                   13.2%   13.2%     5.7%      9.6%   27.9%
+  nothing, rings 312                   12.8%    9.7%    18.5%     11.8%   39.5%
+  strokes, joint before the sign       12.3%   12.3%    11.8%     11.0%   42.5%
+  strokes, through                     12.3%   12.3%    12.1%     21.1%   42.5%
+  gallows, rings 231                   11.9%    7.0%    14.1%     12.6%   22.0%
+  after, joint inside the sign          9.3%    9.3%    10.8%     12.0%    7.7%
+  after, rings 213                      9.3%    8.8%     8.1%     14.8%   20.7%
+  after, through                        9.3%    9.3%    10.8%     28.3%    7.7%
+  beside, rings 213                     9.3%    9.3%     9.1%     14.8%   14.0%
+  bench, rings 321                      6.2%    6.2%    11.4%      7.8%    6.5%
+  beside, joint before the sign         6.2%    6.2%     5.7%     14.3%   25.7%
+  after, joint before the sign          5.3%    5.3%     5.4%     14.3%    4.2%
+  after, reset after the sign           4.8%    4.8%     8.1%     36.7%    3.0%
+  gallows, rings 321                    4.4%    3.5%     7.4%      7.8%    4.6%
+  gallows, rings 312                    3.5%    3.1%     7.4%      5.4%    3.9%
+  after, again after the sign           3.1%    3.1%     6.4%     22.2%    1.4%
+  after, joint after the sign           3.1%    3.1%     4.4%     11.4%    1.4%
+  strokes, rings 132                    2.6%    2.6%     2.0%      5.3%    5.9%
+  strokes, rings 231                    2.6%    2.6%     2.4%      3.7%    3.7%
+  after, rings 132                      1.3%    1.3%     1.7%      8.4%    2.1%
+  beside, rings 132                     1.3%    1.3%     1.7%      8.4%    3.7%
+  after, rings 231                      0.9%    0.9%     1.0%      7.2%    1.4%
+  bench, rings 312                      0.9%    0.9%     5.1%      5.4%    1.9%
+  beside, rings 231                     0.9%    0.9%     0.7%      7.2%    2.1%
+  after, rings 321                      0.4%    0.4%     0.3%      4.6%    0.1%
+  strokes, rings 312                    0.4%    0.4%     0.3%      1.3%    0.4%
+  strokes, rings 321                    0.4%    0.4%     0.3%      2.4%    0.4%
+  after, rings 312                      0.0%    0.0%     0.7%      2.5%    0.0%
+  beside, again after the sign          0.0%    0.0%     0.0%     22.2%    0.0%
+  beside, joint after the sign          0.0%    0.0%     0.0%     11.4%    0.0%
+  beside, reset after the sign          0.0%    0.0%     0.0%     36.7%    0.0%
+  beside, rings 312                     0.0%    0.0%     0.0%      2.5%    0.0%
+  beside, rings 321                     0.0%    0.0%     0.0%      4.6%    0.0%
+  strokes, again after the sign         0.0%    0.0%     0.0%     14.5%    0.0%
+  items meet, signed (30 read one way): before X 8, between X and ch 30, after ch 0
+  items meet, spelled (33 read one way): before X 7, between X and ch 33, after ch 0
+
+$ machine.py bench --wheel spelled --reading zl --rows 75
+wheel spelled of 3 rings, signs with the gallows ktpf
+
+clean prose: with the sign 27 types (32 words), 
+  spelled beside 53 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 82.0%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%  100.0%    90.6%     68.4%  100.0%
+  bench, again before the sign         96.3%   96.3%    88.7%     58.1%   96.9%
+  beside, reset before the sign        85.2%   85.2%    77.4%     63.9%   87.5%
+  nothing, rings 213                   85.2%   37.0%    45.3%     70.4%   81.2%
+  nothing, through                     81.5%   81.5%    50.9%     86.8%   78.1%
+  nothing, reset before the sign       74.1%   74.1%    60.4%     75.3%   71.9%
+  nothing, rings 231                   74.1%   25.9%    26.4%     43.0%   71.9%
+  gallows, reset before the sign       70.4%   70.4%    49.1%     68.4%   68.8%
+  gallows, rings 213                   59.3%   51.9%    43.4%     57.8%   59.4%
+  bench, joint before the sign         55.6%   55.6%    83.0%     35.5%   59.4%
+  bench, through                       55.6%   55.6%    84.9%     83.4%   59.4%
+  nothing, again before the sign       55.6%   55.6%    56.6%     60.8%   56.2%
+  nothing, rings 321                   55.6%   40.7%    18.9%     30.5%   56.2%
+  gallows, again before the sign       51.9%   51.9%    47.2%     58.1%   50.0%
+  nothing, joint before the sign       48.1%   48.1%    45.3%     38.7%   43.8%
+  gallows, through                     44.4%   44.4%    54.7%     83.4%   43.8%
+  nothing, rings 132                   40.7%   40.7%    35.8%     59.9%   40.6%
+  strokes, reset inside the sign       40.7%   40.7%     1.9%     51.8%   43.8%
+  bench, rings 213                     37.0%   29.6%    34.0%     57.8%   43.8%
+  beside, again before the sign        37.0%   37.0%    71.7%     55.2%   43.8%
+  gallows, joint before the sign       37.0%   37.0%    30.2%     35.5%   37.5%
+  bench, reset after the sign          33.3%   33.3%    52.8%     66.2%   34.4%
+  after, again before the sign         29.6%   29.6%    17.0%     55.2%   31.2%
+  after, reset before the sign         29.6%   29.6%    17.0%     63.9%   31.2%
+  after, reset inside the sign         29.6%   29.6%    45.3%     58.1%   31.2%
+  bench, rings 231                     29.6%   22.2%    26.4%     30.6%   31.2%
+  beside, rings 213                    29.6%   25.9%    22.6%     42.3%   31.2%
+  strokes, again before the sign       29.6%   29.6%    13.2%     53.3%   34.4%
+  strokes, reset before the sign       29.6%   29.6%    13.2%     58.7%   34.4%
+  beside, through                      25.9%   25.9%    83.0%     78.2%   28.1%
+  strokes, through                     25.9%   25.9%    13.2%     71.7%   31.2%
+  bench, again after the sign          22.2%   22.2%    39.6%     50.4%   18.8%
+  beside, again inside the sign        22.2%   22.2%    67.9%     44.8%   18.8%
+  beside, joint inside the sign        22.2%   22.2%    66.0%     29.7%   18.8%
+  beside, reset inside the sign        22.2%   22.2%    67.9%     58.1%   18.8%
+  gallows, rings 132                   22.2%   22.2%    41.5%     42.8%   25.0%
+  nothing, rings 312                   22.2%   18.5%    13.2%     33.9%   25.0%
+  after, again inside the sign         18.5%   18.5%    22.6%     44.8%   21.9%
+  bench, joint after the sign          18.5%   18.5%    30.2%     35.3%   15.6%
+  gallows, reset after the sign        18.5%   18.5%    39.6%     66.2%   15.6%
+  gallows, rings 231                   18.5%   18.5%    13.2%     30.6%   15.6%
+  strokes, rings 213                   18.5%   14.8%     5.7%     25.7%   25.0%
+  after, joint inside the sign         14.8%   14.8%    15.1%     29.7%   18.8%
+  after, through                       14.8%   14.8%    15.1%     78.2%   18.8%
+  beside, reset after the sign         14.8%   14.8%    49.1%     55.9%   12.5%
+  gallows, again after the sign        14.8%   14.8%    37.7%     50.4%   12.5%
+  strokes, again inside the sign       14.8%   14.8%     0.0%     41.6%   15.6%
+  after, joint before the sign         11.1%   11.1%    15.1%     31.0%   15.6%
+  bench, rings 132                     11.1%   11.1%    15.1%     42.8%   15.6%
+  bench, rings 321                     11.1%   11.1%    13.2%     13.7%    9.4%
+  beside, again after the sign         11.1%   11.1%    37.7%     38.2%    9.4%
+  beside, joint after the sign         11.1%   11.1%    30.2%     30.9%    9.4%
+  gallows, joint after the sign        11.1%   11.1%    26.4%     35.3%    9.4%
+  strokes, joint before the sign       11.1%   11.1%    13.2%     26.6%   15.6%
+  strokes, rings 231                   11.1%   11.1%     3.8%     11.6%   12.5%
+  beside, joint before the sign         7.4%    7.4%    26.4%     31.0%   12.5%
+  beside, rings 132                     7.4%    7.4%    22.6%     29.1%   12.5%
+  strokes, joint inside the sign        7.4%    7.4%     0.0%     26.8%    9.4%
+  after, rings 213                      3.7%    3.7%     5.7%     42.3%    3.1%
+  bench, rings 312                      3.7%    3.7%     7.5%     17.9%    3.1%
+  beside, rings 231                     3.7%    3.7%     5.7%     20.9%    9.4%
+  beside, rings 312                     3.7%    3.7%     7.5%     10.3%    9.4%
+  beside, rings 321                     3.7%    3.7%     1.9%      6.8%    9.4%
+  strokes, again after the sign         3.7%    3.7%    11.3%     26.4%    3.1%
+  strokes, joint after the sign         3.7%    3.7%     9.4%     23.3%    3.1%
+  strokes, reset after the sign         3.7%    3.7%    17.0%     46.8%    3.1%
+  after, again after the sign           0.0%    0.0%     0.0%     38.2%    0.0%
+  after, joint after the sign           0.0%    0.0%     0.0%     30.9%    0.0%
+  after, reset after the sign           0.0%    0.0%     0.0%     55.9%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%     29.1%    0.0%
+  after, rings 231                      0.0%    0.0%     3.8%     20.9%    0.0%
+  after, rings 312                      0.0%    0.0%     0.0%     10.3%    0.0%
+  after, rings 321                      0.0%    0.0%     1.9%      6.8%    0.0%
+  gallows, rings 312                    0.0%    0.0%    11.3%     17.9%    0.0%
+  gallows, rings 321                    0.0%    0.0%    11.3%     13.7%    0.0%
+  items meet, signed (7 read one way): before X 0, between X and ch 6, after ch 3
+  items meet, spelled (44 read one way): before X 3, between X and ch 35, after ch 16
+
+rest of the B prose (zl): with the sign 293 types (911 words), 
+  spelled beside 586 types, several signs 19 types, ordinary 3723 types
+  ordinary types written by the wheel: 31.2%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         76.1%   75.1%    73.2%     40.1%   90.9%
+  bench, again before the sign         73.7%   72.7%    69.5%     31.0%   90.1%
+  beside, reset before the sign        63.1%   62.1%    51.5%     35.8%   85.5%
+  nothing, reset before the sign       59.4%   59.0%    55.6%     45.2%   79.5%
+  nothing, rings 213                   55.6%   39.6%    43.3%     31.5%   78.0%
+  nothing, through                     55.6%   54.3%    48.0%     37.3%   77.5%
+  gallows, reset before the sign       54.9%   54.9%    35.7%     40.1%   81.8%
+  bench, through                       52.2%   51.9%    59.6%     33.3%   74.1%
+  bench, joint before the sign         50.5%   50.5%    56.8%     18.6%   73.0%
+  nothing, again before the sign       46.4%   46.4%    50.2%     35.0%   40.8%
+  gallows, again before the sign       42.0%   42.0%    31.4%     31.0%   70.1%
+  nothing, rings 231                   41.6%   27.0%    23.9%     19.5%   71.9%
+  gallows, rings 213                   37.9%   31.1%    28.3%     24.0%   73.5%
+  gallows, through                     37.5%   37.2%    34.6%     33.3%   68.2%
+  nothing, joint before the sign       36.5%   36.5%    39.2%     22.4%   26.5%
+  beside, again before the sign        34.1%   34.1%    40.1%     28.5%   32.9%
+  bench, reset after the sign          32.8%   32.4%    45.1%     41.5%   34.8%
+  bench, rings 213                     31.7%   19.1%    31.4%     24.0%   61.9%
+  nothing, rings 132                   31.4%   30.7%    33.8%     24.6%   51.4%
+  after, reset inside the sign         31.1%   30.7%    28.8%     36.8%   37.4%
+  beside, reset inside the sign        29.7%   29.4%    39.4%     36.8%   31.6%
+  beside, again inside the sign        29.4%   29.0%    39.4%     24.7%   31.5%
+  gallows, joint before the sign       28.3%   28.3%    18.3%     18.6%   62.3%
+  nothing, rings 321                   28.3%   25.3%    17.7%     14.9%   64.0%
+  beside, through                      27.3%   27.3%    39.9%     29.2%   30.6%
+  beside, joint inside the sign        23.9%   23.9%    33.4%     12.2%   28.8%
+  bench, rings 231                     22.2%   14.0%    21.3%     12.4%   47.9%
+  beside, reset after the sign         20.8%   20.8%    35.0%     34.7%   18.1%
+  gallows, reset after the sign        20.8%   20.8%    29.4%     41.5%   25.5%
+  strokes, reset inside the sign       20.5%   20.5%     3.6%     32.6%   57.8%
+  bench, again after the sign          19.5%   19.1%    29.7%     27.5%   12.6%
+  gallows, again after the sign        19.5%   19.5%    28.8%     27.5%   18.1%
+  gallows, rings 132                   19.5%   19.5%    22.9%     15.7%   25.1%
+  after, reset before the sign         19.1%   19.1%     8.0%     35.8%   55.1%
+  after, again before the sign         18.1%   18.1%     7.0%     28.5%   54.8%
+  beside, rings 213                    17.1%   14.3%    12.6%     16.6%   43.8%
+  strokes, again before the sign       16.4%   16.4%     7.7%     25.4%   29.2%
+  strokes, reset before the sign       16.4%   16.4%     8.5%     31.8%   29.2%
+  after, again inside the sign         16.0%   16.0%    12.6%     24.7%   26.6%
+  bench, joint after the sign          15.7%   15.4%    20.1%     14.8%   11.1%
+  nothing, rings 312                   15.7%   14.3%    15.2%     14.8%   37.9%
+  beside, again after the sign         15.0%   15.0%    24.7%     20.0%   10.0%
+  strokes, through                     14.3%   13.7%     6.5%     23.7%   36.1%
+  gallows, joint after the sign        13.3%   13.3%    18.6%     14.8%    9.8%
+  gallows, rings 231                   13.3%   11.3%     7.3%     12.4%   43.9%
+  strokes, reset after the sign        12.3%   12.3%     9.4%     26.9%   14.4%
+  bench, rings 132                     11.9%   11.9%    11.9%     15.7%   16.6%
+  beside, joint before the sign        11.3%   11.3%    12.8%     15.8%   10.1%
+  beside, joint after the sign         10.6%   10.6%    16.6%     11.6%    8.2%
+  strokes, rings 213                    9.9%    8.9%     3.1%     10.3%   46.3%
+  after, joint inside the sign          9.6%    9.6%     5.5%     12.2%   22.8%
+  after, through                        9.6%    9.6%     5.5%     29.2%   22.8%
+  bench, rings 321                      9.6%    7.2%    11.6%      8.0%    7.5%
+  strokes, again inside the sign        8.9%    8.9%     1.5%     22.1%   10.5%
+  after, joint before the sign          8.5%    8.5%     4.8%     15.8%   16.9%
+  strokes, joint before the sign        8.5%    8.5%     5.5%     12.5%    9.8%
+  beside, rings 132                     7.8%    7.8%    10.2%      9.3%    9.7%
+  strokes, again after the sign         7.5%    7.5%     5.8%     13.9%    4.9%
+  strokes, rings 231                    6.1%    5.8%     1.9%      3.7%   22.6%
+  gallows, rings 321                    5.8%    5.8%     3.4%      8.0%    9.9%
+  strokes, joint after the sign         5.8%    5.8%     3.9%      8.4%    4.4%
+  after, rings 213                      4.4%    4.4%     3.6%     16.6%    5.5%
+  bench, rings 312                      4.1%    4.1%     5.1%      7.6%    3.1%
+  strokes, joint inside the sign        4.1%    4.1%     0.5%      9.2%    7.4%
+  gallows, rings 312                    3.4%    3.4%     5.8%      7.6%    3.0%
+  beside, rings 231                     3.1%    3.1%     2.4%      7.2%    6.8%
+  beside, rings 312                     2.0%    2.0%     4.4%      3.7%    1.2%
+  beside, rings 321                     2.0%    2.0%     1.4%      3.9%    1.4%
+  after, rings 231                      1.4%    1.4%     0.9%      7.2%    2.1%
+  strokes, rings 321                    1.0%    1.0%     0.7%      1.5%    1.1%
+  strokes, rings 132                    0.3%    0.3%     0.3%      5.1%    5.9%
+  after, again after the sign           0.0%    0.0%     0.0%     20.0%    0.0%
+  after, joint after the sign           0.0%    0.0%     0.0%     11.6%    0.0%
+  after, reset after the sign           0.0%    0.0%     0.0%     34.7%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%      9.3%    0.0%
+  items meet, signed (80 read one way): before X 3, between X and ch 70, after ch 30
+  items meet, spelled (226 read one way): before X 8, between X and ch 188, after ch 87
+
+$ machine.py bench --wheel spelled --reading it --rows 75
+wheel spelled of 3 rings, signs with the gallows ktpf
+
+clean prose: with the sign 27 types (32 words), 
+  spelled beside 53 types, several signs 0 types, ordinary 333 types
+  ordinary types written by the wheel: 82.0%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign        100.0%  100.0%    90.6%     68.4%  100.0%
+  bench, again before the sign         96.3%   96.3%    88.7%     58.1%   96.9%
+  beside, reset before the sign        85.2%   85.2%    77.4%     63.9%   87.5%
+  nothing, rings 213                   85.2%   37.0%    45.3%     70.4%   81.2%
+  nothing, through                     81.5%   81.5%    50.9%     86.8%   78.1%
+  nothing, reset before the sign       74.1%   74.1%    60.4%     75.3%   71.9%
+  nothing, rings 231                   74.1%   25.9%    26.4%     43.0%   71.9%
+  gallows, reset before the sign       70.4%   70.4%    49.1%     68.4%   68.8%
+  gallows, rings 213                   59.3%   51.9%    43.4%     57.8%   59.4%
+  bench, joint before the sign         55.6%   55.6%    83.0%     35.5%   59.4%
+  bench, through                       55.6%   55.6%    84.9%     83.4%   59.4%
+  nothing, again before the sign       55.6%   55.6%    56.6%     60.8%   56.2%
+  nothing, rings 321                   55.6%   40.7%    18.9%     30.5%   56.2%
+  gallows, again before the sign       51.9%   51.9%    47.2%     58.1%   50.0%
+  nothing, joint before the sign       48.1%   48.1%    45.3%     38.7%   43.8%
+  gallows, through                     44.4%   44.4%    54.7%     83.4%   43.8%
+  nothing, rings 132                   40.7%   40.7%    35.8%     59.9%   40.6%
+  strokes, reset inside the sign       40.7%   40.7%     1.9%     51.8%   43.8%
+  bench, rings 213                     37.0%   29.6%    34.0%     57.8%   43.8%
+  beside, again before the sign        37.0%   37.0%    71.7%     55.2%   43.8%
+  gallows, joint before the sign       37.0%   37.0%    30.2%     35.5%   37.5%
+  bench, reset after the sign          33.3%   33.3%    52.8%     66.2%   34.4%
+  after, again before the sign         29.6%   29.6%    17.0%     55.2%   31.2%
+  after, reset before the sign         29.6%   29.6%    17.0%     63.9%   31.2%
+  after, reset inside the sign         29.6%   29.6%    45.3%     58.1%   31.2%
+  bench, rings 231                     29.6%   22.2%    26.4%     30.6%   31.2%
+  beside, rings 213                    29.6%   25.9%    22.6%     42.3%   31.2%
+  strokes, again before the sign       29.6%   29.6%    13.2%     53.3%   34.4%
+  strokes, reset before the sign       29.6%   29.6%    13.2%     58.7%   34.4%
+  beside, through                      25.9%   25.9%    83.0%     78.2%   28.1%
+  strokes, through                     25.9%   25.9%    13.2%     71.7%   31.2%
+  bench, again after the sign          22.2%   22.2%    39.6%     50.4%   18.8%
+  beside, again inside the sign        22.2%   22.2%    67.9%     44.8%   18.8%
+  beside, joint inside the sign        22.2%   22.2%    66.0%     29.7%   18.8%
+  beside, reset inside the sign        22.2%   22.2%    67.9%     58.1%   18.8%
+  gallows, rings 132                   22.2%   22.2%    41.5%     42.8%   25.0%
+  nothing, rings 312                   22.2%   18.5%    13.2%     33.9%   25.0%
+  after, again inside the sign         18.5%   18.5%    22.6%     44.8%   21.9%
+  bench, joint after the sign          18.5%   18.5%    30.2%     35.3%   15.6%
+  gallows, reset after the sign        18.5%   18.5%    39.6%     66.2%   15.6%
+  gallows, rings 231                   18.5%   18.5%    13.2%     30.6%   15.6%
+  strokes, rings 213                   18.5%   14.8%     5.7%     25.7%   25.0%
+  after, joint inside the sign         14.8%   14.8%    15.1%     29.7%   18.8%
+  after, through                       14.8%   14.8%    15.1%     78.2%   18.8%
+  beside, reset after the sign         14.8%   14.8%    49.1%     55.9%   12.5%
+  gallows, again after the sign        14.8%   14.8%    37.7%     50.4%   12.5%
+  strokes, again inside the sign       14.8%   14.8%     0.0%     41.6%   15.6%
+  after, joint before the sign         11.1%   11.1%    15.1%     31.0%   15.6%
+  bench, rings 132                     11.1%   11.1%    15.1%     42.8%   15.6%
+  bench, rings 321                     11.1%   11.1%    13.2%     13.7%    9.4%
+  beside, again after the sign         11.1%   11.1%    37.7%     38.2%    9.4%
+  beside, joint after the sign         11.1%   11.1%    30.2%     30.9%    9.4%
+  gallows, joint after the sign        11.1%   11.1%    26.4%     35.3%    9.4%
+  strokes, joint before the sign       11.1%   11.1%    13.2%     26.6%   15.6%
+  strokes, rings 231                   11.1%   11.1%     3.8%     11.6%   12.5%
+  beside, joint before the sign         7.4%    7.4%    26.4%     31.0%   12.5%
+  beside, rings 132                     7.4%    7.4%    22.6%     29.1%   12.5%
+  strokes, joint inside the sign        7.4%    7.4%     0.0%     26.8%    9.4%
+  after, rings 213                      3.7%    3.7%     5.7%     42.3%    3.1%
+  bench, rings 312                      3.7%    3.7%     7.5%     17.9%    3.1%
+  beside, rings 231                     3.7%    3.7%     5.7%     20.9%    9.4%
+  beside, rings 312                     3.7%    3.7%     7.5%     10.3%    9.4%
+  beside, rings 321                     3.7%    3.7%     1.9%      6.8%    9.4%
+  strokes, again after the sign         3.7%    3.7%    11.3%     26.4%    3.1%
+  strokes, joint after the sign         3.7%    3.7%     9.4%     23.3%    3.1%
+  strokes, reset after the sign         3.7%    3.7%    17.0%     46.8%    3.1%
+  after, again after the sign           0.0%    0.0%     0.0%     38.2%    0.0%
+  after, joint after the sign           0.0%    0.0%     0.0%     30.9%    0.0%
+  after, reset after the sign           0.0%    0.0%     0.0%     55.9%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%     29.1%    0.0%
+  after, rings 231                      0.0%    0.0%     3.8%     20.9%    0.0%
+  after, rings 312                      0.0%    0.0%     0.0%     10.3%    0.0%
+  after, rings 321                      0.0%    0.0%     1.9%      6.8%    0.0%
+  gallows, rings 312                    0.0%    0.0%    11.3%     17.9%    0.0%
+  gallows, rings 321                    0.0%    0.0%    11.3%     13.7%    0.0%
+  items meet, signed (7 read one way): before X 0, between X and ch 6, after ch 3
+  items meet, spelled (44 read one way): before X 3, between X and ch 35, after ch 16
+
+rest of the B prose (it): with the sign 299 types (921 words), 
+  spelled beside 571 types, several signs 21 types, ordinary 3685 types
+  ordinary types written by the wheel: 31.9%
+  operation                           signed  single  spelled  ordinary   words
+  bench, reset before the sign         72.9%   71.6%    73.0%     40.8%   89.4%
+  bench, again before the sign         70.6%   69.2%    69.7%     31.6%   88.6%
+  beside, reset before the sign        60.9%   59.5%    51.3%     36.0%   84.0%
+  nothing, reset before the sign       58.5%   58.2%    56.0%     46.8%   79.0%
+  gallows, reset before the sign       55.2%   55.2%    37.0%     40.8%   81.4%
+  nothing, rings 213                   53.8%   38.8%    44.0%     32.7%   77.2%
+  nothing, through                     53.8%   52.8%    48.5%     38.9%   76.8%
+  bench, through                       50.2%   49.8%    59.5%     34.0%   72.7%
+  bench, joint before the sign         48.5%   48.2%    56.7%     19.1%   71.8%
+  nothing, again before the sign       45.2%   45.2%    50.4%     36.1%   41.0%
+  gallows, again before the sign       42.5%   42.5%    32.7%     31.6%   69.8%
+  nothing, rings 231                   40.1%   25.8%    24.0%     20.2%   70.8%
+  gallows, through                     37.5%   37.1%    35.6%     34.0%   67.4%
+  gallows, rings 213                   36.8%   30.1%    29.1%     24.1%   72.6%
+  nothing, joint before the sign       35.1%   35.1%    39.8%     23.1%   26.6%
+  bench, reset after the sign          32.1%   32.1%    46.1%     41.8%   35.3%
+  beside, again before the sign        32.1%   31.8%    39.8%     28.6%   32.2%
+  bench, rings 213                     31.1%   18.7%    30.6%     24.1%   61.0%
+  nothing, rings 132                   30.8%   30.4%    34.9%     25.6%   51.2%
+  after, reset inside the sign         30.4%   30.4%    29.4%     36.5%   37.6%
+  gallows, joint before the sign       28.8%   28.8%    18.7%     19.1%   61.8%
+  beside, reset inside the sign        28.1%   27.4%    39.2%     36.5%   31.4%
+  beside, again inside the sign        27.8%   27.1%    39.2%     24.8%   31.3%
+  nothing, rings 321                   27.8%   24.7%    17.7%     15.6%   63.0%
+  beside, through                      26.1%   25.8%    39.2%     29.2%   30.3%
+  beside, joint inside the sign        22.7%   22.4%    32.9%     12.3%   28.6%
+  bench, rings 231                     21.7%   14.0%    20.8%     12.5%   46.9%
+  beside, reset after the sign         20.7%   20.7%    35.9%     34.2%   18.8%
+  gallows, reset after the sign        20.4%   20.4%    29.6%     41.8%   26.0%
+  after, reset before the sign         19.7%   19.7%     8.2%     36.0%   54.8%
+  strokes, reset inside the sign       19.7%   19.7%     3.5%     31.9%   56.8%
+  bench, again after the sign          19.1%   19.1%    30.5%     27.5%   12.5%
+  gallows, again after the sign        19.1%   19.1%    29.2%     27.5%   18.7%
+  gallows, rings 132                   19.1%   19.1%    23.8%     15.8%   25.4%
+  after, again before the sign         18.7%   18.7%     7.2%     28.6%   54.5%
+  beside, rings 213                    17.1%   14.4%    12.3%     16.4%   43.2%
+  strokes, again before the sign       17.1%   17.1%     8.4%     25.4%   28.8%
+  strokes, reset before the sign       17.1%   17.1%     9.1%     31.8%   28.8%
+  after, again inside the sign         15.4%   15.4%    12.4%     24.8%   26.6%
+  bench, joint after the sign          15.1%   15.1%    21.2%     14.7%   10.7%
+  beside, again after the sign         15.1%   15.1%    25.6%     19.7%   10.1%
+  nothing, rings 312                   14.7%   13.4%    15.4%     15.4%   37.1%
+  strokes, through                     14.0%   13.4%     7.4%     23.4%   35.3%
+  gallows, joint after the sign        13.0%   13.0%    18.9%     14.7%    9.8%
+  gallows, rings 231                   12.7%   10.7%     7.5%     12.5%   42.8%
+  strokes, reset after the sign        12.7%   12.7%    10.0%     26.1%   14.5%
+  bench, rings 132                     11.4%   11.4%    11.9%     15.8%   16.9%
+  beside, joint before the sign        11.0%   11.0%    11.9%     16.0%    9.9%
+  beside, joint after the sign         10.4%   10.4%    17.3%     11.4%    8.0%
+  strokes, rings 213                    9.7%    8.7%     3.3%     10.0%   45.5%
+  after, joint inside the sign          9.4%    9.4%     5.3%     12.3%   23.3%
+  after, through                        9.4%    9.4%     5.3%     29.2%   23.3%
+  bench, rings 321                      9.0%    7.4%    11.2%      8.1%    7.5%
+  strokes, joint before the sign        8.7%    8.7%     6.1%     12.5%    9.7%
+  after, joint before the sign          8.4%    8.4%     4.7%     16.0%   17.2%
+  strokes, again inside the sign        8.4%    8.4%     1.6%     21.5%   10.2%
+  strokes, again after the sign         8.0%    8.0%     6.5%     13.3%    4.9%
+  beside, rings 132                     7.4%    7.4%    10.0%      9.1%   10.0%
+  strokes, joint after the sign         6.0%    6.0%     4.7%      8.1%    4.2%
+  strokes, rings 231                    6.0%    5.7%     2.1%      3.6%   22.5%
+  gallows, rings 321                    5.0%    5.0%     3.7%      8.1%    9.8%
+  after, rings 213                      4.7%    4.7%     4.0%     16.4%    5.9%
+  strokes, joint inside the sign        4.0%    4.0%     0.9%      9.2%    7.1%
+  bench, rings 312                      3.7%    3.7%     5.1%      7.6%    3.4%
+  beside, rings 231                     3.0%    3.0%     2.5%      7.0%    6.5%
+  gallows, rings 312                    3.0%    3.0%     5.8%      7.6%    3.3%
+  beside, rings 321                     2.0%    2.0%     1.4%      3.8%    1.3%
+  beside, rings 312                     1.7%    1.7%     4.2%      3.5%    1.1%
+  after, rings 231                      1.3%    1.3%     1.1%      7.0%    2.4%
+  strokes, rings 321                    0.7%    0.7%     0.5%      1.4%    1.2%
+  strokes, rings 132                    0.3%    0.3%     0.4%      4.7%    5.9%
+  after, again after the sign           0.0%    0.0%     0.0%     19.7%    0.0%
+  after, joint after the sign           0.0%    0.0%     0.0%     11.4%    0.0%
+  after, reset after the sign           0.0%    0.0%     0.0%     34.2%    0.0%
+  after, rings 132                      0.0%    0.0%     0.0%      9.1%    0.0%
+  items meet, signed (77 read one way): before X 3, between X and ch 67, after ch 30
+  items meet, spelled (216 read one way): before X 7, between X and ch 180, after ch 89
+
+$ machine.py plant --kind contraction --rows 6
+planted: beside, through
+  solver: 633 (the best, proved)
+  wheel found on the planted clean prose: written 633 of 633, single reading 633
+
+planted rest: with the sign 422 types (923 words), 
+  spelled beside 128 types, several signs 0 types, ordinary 9980 types
+  ordinary types written by the wheel: 100.0%
+  operation                           signed  single  spelled  ordinary   words
+  beside, again inside the sign       100.0%   99.1%   100.0%     49.1%  100.0%
+  beside, joint inside the sign       100.0%  100.0%   100.0%     39.8%  100.0%
+  beside, reset inside the sign       100.0%   99.1%   100.0%     59.8%  100.0%
+  beside, through                     100.0%  100.0%   100.0%    100.0%  100.0%
+  bench, reset before the sign         87.9%   85.1%    85.2%     66.2%   88.8%
+  bench, again before the sign         69.0%   66.4%    64.8%     57.4%   73.0%
+  items meet, signed (422 read one way): before X 46, between X and ch 422, after ch 0
+  items meet, spelled (128 read one way): before X 9, between X and ch 128, after ch 0
+  planted operation writes 100.0%, the best operation 100.0%
+  check: passes
+
+$ machine.py plant --kind reversed --rows 6
+planted: gallows, rings 321
+  solver: 633 (the best, proved)
+  wheel found on the planted clean prose: written 633 of 633, single reading 633
+
+planted rest: with the sign 733 types (923 words), 
+  spelled beside 131 types, several signs 0 types, ordinary 9948 types
+  ordinary types written by the wheel: 100.0%
+  operation                           signed  single  spelled  ordinary   words
+  gallows, rings 321                  100.0%   90.9%    13.0%      3.4%  100.0%
+  gallows, rings 231                   35.5%   30.0%    10.7%     13.7%   48.1%
+  nothing, rings 321                   34.2%   30.7%    13.0%      8.1%   35.2%
+  gallows, rings 312                   31.9%   29.5%    13.7%     13.4%   45.3%
+  gallows, rings 213                   23.3%   20.2%    36.6%     25.2%   38.0%
+  nothing, rings 312                   22.6%   18.7%     9.9%     20.4%   25.8%
+  items meet, signed (11 read one way): before X 0, between X and ch 11, after ch 0
+  items meet, spelled (131 read one way): before X 8, between X and ch 131, after ch 0
+  planted operation writes 100.0%, the best operation 100.0%
+  check: passes
+
+$ machine.py plant --kind reset --rows 6
+planted: nothing, reset before the sign
+  solver: 633 (the best, proved)
+  wheel found on the planted clean prose: written 633 of 633, single reading 633
+
+planted rest: with the sign 923 types (923 words), 
+  spelled beside 134 types, several signs 0 types, ordinary 9989 types
+  ordinary types written by the wheel: 100.0%
+  operation                           signed  single  spelled  ordinary   words
+  nothing, reset before the sign      100.0%  100.0%    29.1%     50.8%  100.0%
+  bench, reset before the sign         33.4%   33.4%    87.3%     48.1%   33.4%
+  nothing, again before the sign       26.1%   26.1%    11.9%     35.5%   26.1%
+  gallows, reset before the sign       19.5%   19.0%    55.2%     48.1%   19.5%
+  gallows, reset after the sign        10.1%    9.4%    41.8%     48.4%   10.1%
+  after, reset before the sign          8.1%    8.1%    34.3%     45.5%    8.1%
+  items meet, signed (0 read one way): 
+  items meet, spelled (134 read one way): before X 7, between X and ch 134, after ch 0
+  planted operation writes 100.0%, the best operation 100.0%
+  check: passes

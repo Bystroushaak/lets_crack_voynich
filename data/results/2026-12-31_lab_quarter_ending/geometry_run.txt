@@ -1,0 +1,14 @@
+-- strict: every ring written
+  rings (1,): drawn 0.765 | dealt mean 0.789 max 0.941
+  rings (3,): drawn 0.794 | dealt mean 0.808 max 0.838
+  rings (4,): drawn 0.691 | dealt mean 0.694 max 0.750
+  rings (1, 3): drawn 0.956 | dealt mean 0.949 max 0.956
+  rings (1, 4): drawn 0.897 | dealt mean 0.885 max 0.897
+  rings (3, 4): drawn 0.853 | dealt mean 0.869 max 0.882
+-- gap writes nothing from that ring
+  rings (1,): drawn 0.765 | dealt mean 0.789 max 0.941
+  rings (3,): drawn 0.794 | dealt mean 0.808 max 0.838
+  rings (4,): drawn 0.691 | dealt mean 0.694 max 0.750
+  rings (1, 3): drawn 1.000 | dealt mean 1.000 max 1.000
+  rings (1, 4): drawn 1.000 | dealt mean 0.998 max 1.000
+  rings (3, 4): drawn 1.000 | dealt mean 0.994 max 1.000

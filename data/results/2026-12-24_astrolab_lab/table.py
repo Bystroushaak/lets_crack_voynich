@@ -28,7 +28,9 @@ from dataclasses import dataclass
 import harness
 
 TABLE = Path(__file__).resolve().parent / "TABLE.toml"
-STATUSES = ("forced", "excluded", "open")
+STATUSES = ("forced", "proposed_force", "proposed_exclude", "open", "excluded")
+ACTIVE_STATUSES = ("forced", "proposed_force", "proposed_exclude", "open")
+KINDS = ("operation", "signature")
 POINTERS = 4
 INPUTS = 17
 EXECUTED = ("next-pointer", "piece-by-next-sign")
@@ -43,7 +45,10 @@ CHOICE = re.compile(r"\{([^}]*)\}")
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("board", help="every place of the table against the current cells")
+    board_cmd = commands.add_parser("board", help="active places and cells (pass --all to include excluded)")
+    board_cmd.add_argument("--all", action="store_true", help="include excluded cells in full output")
+    digest_cmd = commands.add_parser("digest", help="generate compact TABLE_DIGEST.md from TABLE.toml")
+    digest_cmd.add_argument("--out", default="", help="output path (defaults to TABLE_DIGEST.md beside TABLE.toml)")
     reading = commands.add_parser("read", help="read words back into input groups")
     reading.add_argument("words")
     writing = commands.add_parser("write", help="write input groups, / between words")
@@ -54,7 +59,10 @@ def main() -> None:
     table = loaded_table()
     frame = Frame.from_table(table)
     if args.command == "board":
-        show_board(table, frame)
+        show_board(table, frame, show_all=args.all)
+    elif args.command == "digest":
+        out_path = Path(args.out) if args.out else TABLE.parent / "TABLE_DIGEST.md"
+        write_digest(table, out_path)
     elif args.command == "read":
         show_reading(frame, args.words.split())
     else:
@@ -62,24 +70,79 @@ def main() -> None:
         print(text_of(frame.write(args.start, groups)))
 
 
-def show_board(table: dict, frame: Frame) -> None:
+def show_board(table: dict, frame: Frame, show_all: bool = False) -> None:
     operations = table["operation"]
     counts = Counter(operation["status"] for operation in operations)
     print(f"Frame: {table['frame']['name']} ({table['frame']['status']}); pieces {table['pieces']['status']}")
-    print(f"Operations: {len(operations)}; " + ", ".join(f"{status} {counts[status]}" for status in STATUSES))
+    print(f"Operations: {len(operations)}; " + ", ".join(f"{status} {counts[status]}" for status in STATUSES if counts[status] or status in ("forced", "open", "excluded")))
     check_both_ways(frame)
 
     print(f"\nPlaces: {len(table['place'])}")
     for place in table["place"]:
-        show_place(place, operations, frame)
+        show_place(place, operations, frame, show_all=show_all)
 
-    print("\nOperations")
-    for operation in operations:
+    shown_ops = operations if show_all else [op for op in operations if op["status"] != "excluded"]
+    order = {status: idx for idx, status in enumerate(STATUSES)}
+    shown_ops = sorted(shown_ops, key=lambda op: order[op["status"]])
+
+    print(f"\nOperations ({'all' if show_all else 'active only'})")
+    for operation in shown_ops:
         where = ", ".join(operation.get("places", [])) or operation.get("anchor", "")
         shown = operation.get("run") or operation.get("origin", "")
         runs = "runs here" if operation["id"] in EXECUTED else ""
-        print(f"  {operation['status']:<9} {operation['id']:<24} {runs:<10} {where[:60]:<60} {shown[:60]}")
-        print(f"            when {operation['when']}: {operation['do']}")
+        kind_tag = "[sig] " if operation.get("kind") == "signature" else ""
+        print(f"  {operation['status']:<16} {kind_tag}{operation['id']:<28} {runs:<10} {where[:48]:<48} {shown[:50]}")
+        print(f"                   when {operation['when']}: {operation['do']}")
+    if not show_all and counts["excluded"]:
+        print(f"\n  ... ({counts['excluded']} excluded cells hidden; pass --all to list all {len(operations)})")
+
+
+def write_digest(table: dict, out_path: Path) -> None:
+    """
+    Write a compact markdown digest of TABLE.toml so agents can read active cells without loading 130+ KB.
+    """
+    operations = table["operation"]
+    counts = Counter(op["status"] for op in operations)
+    lines = [
+        "# TABLE.toml Digest (auto-generated)",
+        "",
+        f"Total: **{len(operations)}** cells — "
+        + ", ".join(f"{s}: **{counts[s]}**" for s in STATUSES if counts[s] or s in ("forced", "open", "excluded")),
+        "",
+    ]
+
+    def _emit_section(title: str, items: list[dict]) -> None:
+        if not items:
+            return
+        lines.append(f"## {title} ({len(items)})")
+        for op in items:
+            places = ", ".join(op.get("places", [])) or op.get("anchor", "")
+            verified = f" *(verified by {op['verified_by']})*" if op.get("verified_by") else ""
+            lines.append(f"- **`{op['id']}`** [{places}]{verified}: when *{op['when']}* -> {op['do']}")
+        lines.append("")
+
+    _emit_section("Forced", [op for op in operations if op["status"] == "forced"])
+    _emit_section(
+        "Proposed (waiting for peer review)",
+        [op for op in operations if op["status"] in ("proposed_force", "proposed_exclude")],
+    )
+    _emit_section(
+        "Open — Hand Operations",
+        [op for op in operations if op["status"] == "open" and op.get("kind", "operation") == "operation"],
+    )
+    _emit_section(
+        "Open — Text Signatures (candidates for CONSTRAINTS.md)",
+        [op for op in operations if op["status"] == "open" and op.get("kind") == "signature"],
+    )
+
+    excluded_ids = [op["id"] for op in operations if op["status"] == "excluded"]
+    if excluded_ids:
+        lines.append(f"## Excluded ({len(excluded_ids)})")
+        lines.append(", ".join(f"`{oid}`" for oid in excluded_ids))
+        lines.append("")
+
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+    print(f"Wrote {out_path} ({out_path.stat().st_size / 1024:.1f} KB)")
 
 
 def check_both_ways(frame: Frame) -> None:
@@ -103,15 +166,17 @@ def check_both_ways(frame: Frame) -> None:
     print(f"Both ways: {MESSAGES} random messages written and read back; {unique} have one reading only")
 
 
-def show_place(place: dict, operations: list[dict], frame: Frame) -> None:
+def show_place(place: dict, operations: list[dict], frame: Frame, show_all: bool = False) -> None:
     best = max(readings_of(place["words"]), key=lambda words: (frame.read(words)[0] > 0, alone(frame, words)))
     ways, _ = frame.read(best)
     missing = [word for word in best if not frame.read([word])[0]]
-    named = [
-        f"{operation['id']} ({operation['status']})"
-        for operation in operations
-        if place["locus"] in operation.get("places", [])
-    ]
+    matching = [op for op in operations if place["locus"] in op.get("places", [])]
+    if show_all:
+        named = [f"{op['id']} ({op['status']})" for op in matching]
+        hidden_excl = 0
+    else:
+        named = [f"{op['id']} ({op['status']})" for op in matching if op["status"] != "excluded"]
+        hidden_excl = sum(1 for op in matching if op["status"] == "excluded")
     print(f"  {place['locus']:<9} {place['words']}")
     print(f"            odd: {place['odd']}")
     print(
@@ -119,7 +184,8 @@ def show_place(place: dict, operations: list[dict], frame: Frame) -> None:
         end="",
     )
     print(f" (not: {' '.join(missing)})" if missing else "")
-    print(f"            cells that name it: {', '.join(named) or 'none'}")
+    suffix = f" (+{hidden_excl} excluded)" if hidden_excl else ""
+    print(f"            cells that name it: {', '.join(named) or 'none'}{suffix}")
 
 
 def alone(frame: Frame, words: list[str]) -> int:
@@ -187,11 +253,15 @@ def loaded_table() -> dict:
         loci.add(place["locus"])
 
     for operation in table["operation"]:
+        kind = operation.get("kind", "operation")
+        if kind not in KINDS:
+            raise ValueError(f"{operation['id']}: kind must be one of {KINDS}")
+
         unknown = set(operation.get("places", [])) - loci
         if unknown:
             raise ValueError(f"{operation['id']}: add the place {sorted(unknown)} to the table")
 
-        decided = operation["status"] != "open"
+        decided = operation["status"] in ("forced", "excluded", "proposed_force", "proposed_exclude")
         if decided and not (operation.get("places") or operation.get("anchor")):
             raise ValueError(f"{operation['id']}: a {operation['status']} cell names the place that decides it")
 

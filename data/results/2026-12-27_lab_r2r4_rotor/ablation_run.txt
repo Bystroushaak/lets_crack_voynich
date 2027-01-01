@@ -1,0 +1,5 @@
+places of the row where the ring-1 sign depends on the turn: 0 of 68
+  ROTOR latin in order       | chi2=  6132/  3374 (z=+56.95, p= 0/30) | s_max=17.8/10.2 (z=+26.23) | resid3=  3156/  1676 (z=+38.80, p= 0/30)
+  ROTOR latin shuffled       | chi2=  5170/  3390 (z=+49.46, p= 0/30) | s_max=16.5/10.3 (z=+23.04) | resid3=  2667/  1703 (z=+36.07, p= 0/30)
+  NO ROTOR iid pairs + seam  | chi2=  2245/  2201 (z=+1.52, p= 1/30) | s_max= 9.6/ 9.0 (z=+2.37) | resid3=  1150/  1147 (z=+0.17, p=12/30)
+  NO ROTOR iid pairs         | chi2=  2216/  2192 (z=+0.66, p= 9/30) | s_max= 8.9/ 9.0 (z=-0.19) | resid3=  1168/  1136 (z=+1.15, p= 4/30)

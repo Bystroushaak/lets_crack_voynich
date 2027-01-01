@@ -1,0 +1,117 @@
+$ machine.py --reading zl --nulls 200 --plants 2   (exit 0)
+both ways: 22463 of 22504 words written from the neutral form and read back
+  the reader with one flag per word breaks on 41: cfhekchdy cphaiin cpholkaiin cthororaiin fcheokair fchoctheody fchocthor iirain kchekain lpchdain okcharain opchackhy opchain opchdain
+
+f85r1.12: tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar aim
+  tdain        i before n  contracted
+  shedaiin     i before n  as on the wheel
+  daiin        i before n  as on the wheel
+  one flag for the line: broken, the line writes both forms
+
+clean pages, every line and word that holds a free gallows pair and an `i`:
+  f66r: lines with both kinds 11, all in one form 6
+  word f85r1.23 pchdaiin
+  word f85r1.26 pchdair
+  f85r1: lines with both kinds 22, all in one form 10
+
+share written contracted (B prose without the clean pages):
+  k t + bench 419 of 1285
+  p f + bench 66 of 699
+  i before n  1406 of 3746
+  i before r  359 of 436
+
+agreeing pairs of things under one flag, text against 200 dealings:
+  word  k t + bench x i before n       21 of      29   dealt      18.7 +-    2.5   40 of 200 reach it
+  word  k t + bench x i before r        0 of       3   dealt       0.7 +-    0.7   200 of 200 reach it
+  word  p f + bench x i before n       22 of      33   dealt      22.8 +-    2.5   136 of 200 reach it
+  word  i before n  x i before r        2 of       3   dealt       1.8 +-    0.8   130 of 200 reach it
+  word  p f + bench x p f + bench       2 of       4   dealt       3.3 +-    0.7   200 of 200 reach it
+  word  k t + bench x p f + bench       3 of       8   dealt       5.2 +-    1.3   196 of 200 reach it
+  line  k t + bench x i before n     1099 of    1861   dealt    1109.4 +-   19.9   146 of 200 reach it
+  line  k t + bench x i before r       85 of     243   dealt      84.6 +-    6.5   102 of 200 reach it
+  line  p f + bench x i before n      547 of     817   dealt     532.0 +-   15.3   31 of 200 reach it
+  line  i before n  x i before r      229 of     689   dealt     246.1 +-   11.7   186 of 200 reach it
+  line  k t + bench x k t + bench     333 of     458   dealt     311.3 +-    9.5   4 of 200 reach it
+  line  p f + bench x p f + bench     363 of     437   dealt     355.6 +-    7.0   33 of 200 reach it
+  line  k t + bench x p f + bench     320 of     421   dealt     289.2 +-   11.6   0 of 200 reach it
+  line  i before n  x i before n     1945 of    3106   dealt    1931.0 +-   24.3   59 of 200 reach it
+  line  i before r  x i before r       74 of     107   dealt      73.4 +-    4.9   102 of 200 reach it
+  leaf  k t + bench x i before n    49725 of   82282   dealt   44707.3 +-  235.1   0 of 200 reach it
+  leaf  k t + bench x i before r     3694 of   11209   dealt    4334.8 +-  122.4   200 of 200 reach it
+  leaf  p f + bench x i before n    29129 of   46484   dealt   27934.9 +-  190.6   0 of 200 reach it
+  leaf  i before n  x i before r    11989 of   33436   dealt   14024.3 +-  222.2   200 of 200 reach it
+  leaf  k t + bench x k t + bench   11070 of   16294   dealt    9129.5 +-  109.9   0 of 200 reach it
+  leaf  p f + bench x p f + bench    3836 of    4570   dealt    3788.5 +-   53.1   36 of 200 reach it
+  leaf  k t + bench x p f + bench   10974 of   16133   dealt   10344.8 +-  107.1   0 of 200 reach it
+  leaf  i before n  x i before n    84124 of  136579   dealt   72495.3 +-  338.5   0 of 200 reach it
+  leaf  i before r  x i before r     2541 of    3667   dealt    2600.9 +-   82.7   151 of 200 reach it
+
+plant, a hidden flag with 50% of the things disobeying, each against 200 own dealings:
+  word  plant 0 i before n      22 of     29   dealt     15.8   2 of 200 reach it
+  word  plant 0 i before r       1 of      3   dealt      1.5   167 of 200 reach it
+  word  plant 1 i before n      16 of     29   dealt     16.2   121 of 200 reach it
+  word  plant 1 i before r       1 of      3   dealt      1.3   167 of 200 reach it
+  line  plant 0 i before n    1257 of   1861   dealt   1079.6   0 of 200 reach it
+  line  plant 0 i before r     149 of    243   dealt    117.7   0 of 200 reach it
+  line  plant 1 i before n    1206 of   1861   dealt   1035.1   0 of 200 reach it
+  line  plant 1 i before r     143 of    243   dealt    118.3   0 of 200 reach it
+
+$ machine.py --reading it --nulls 200 --plants 2   (exit 0)
+both ways: 22112 of 22151 words written from the neutral form and read back
+  the reader with one flag per word breaks on 39: cfhekchdy cfhyaiin cphaiin cpholkaiin fcheokair fchocthar fchoctheody kchekain lpchdain ofchain opchdain opcheodair otchdain otchedain
+
+f85r1.12: tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar aim
+  tdain        i before n  contracted
+  shedaiin     i before n  as on the wheel
+  daiin        i before n  as on the wheel
+  one flag for the line: broken, the line writes both forms
+
+clean pages, every line and word that holds a free gallows pair and an `i`:
+  f66r: lines with both kinds 11, all in one form 6
+  word f85r1.23 pchdaiin
+  word f85r1.26 pchdair
+  f85r1: lines with both kinds 22, all in one form 10
+
+share written contracted (B prose without the clean pages):
+  k t + bench 429 of 1310
+  p f + bench 68 of 701
+  i before n  1432 of 3750
+  i before r  356 of 422
+
+agreeing pairs of things under one flag, text against 200 dealings:
+  word  k t + bench x i before n       23 of      31   dealt      19.7 +-    2.7   30 of 200 reach it
+  word  k t + bench x i before r        1 of       4   dealt       1.0 +-    0.8   139 of 200 reach it
+  word  p f + bench x i before n       22 of      35   dealt      23.7 +-    2.6   165 of 200 reach it
+  word  i before n  x i before r        2 of       2   dealt       1.4 +-    0.6   91 of 200 reach it
+  word  k t + bench x k t + bench       1 of       1   dealt       0.6 +-    0.5   112 of 200 reach it
+  word  p f + bench x p f + bench       2 of       4   dealt       3.2 +-    0.7   198 of 200 reach it
+  word  k t + bench x p f + bench       4 of       8   dealt       5.2 +-    1.3   179 of 200 reach it
+  word  i before r  x i before r        1 of       1   dealt       0.7 +-    0.5   142 of 200 reach it
+  line  k t + bench x i before n     1112 of    1900   dealt    1116.8 +-   21.1   120 of 200 reach it
+  line  k t + bench x i before r       76 of     237   dealt      80.4 +-    6.9   154 of 200 reach it
+  line  p f + bench x i before n      547 of     829   dealt     528.8 +-   15.2   26 of 200 reach it
+  line  i before n  x i before r      209 of     662   dealt     228.2 +-   11.8   189 of 200 reach it
+  line  k t + bench x k t + bench     346 of     478   dealt     321.3 +-    9.9   1 of 200 reach it
+  line  p f + bench x p f + bench     364 of     442   dealt     356.5 +-    6.9   26 of 200 reach it
+  line  k t + bench x p f + bench     330 of     446   dealt     302.1 +-   10.6   1 of 200 reach it
+  line  i before n  x i before n     1942 of    3121   dealt    1936.4 +-   27.5   83 of 200 reach it
+  line  i before r  x i before r       70 of      93   dealt      68.0 +-    4.1   70 of 200 reach it
+  leaf  k t + bench x i before n    49637 of   83356   dealt   45095.9 +-  247.2   0 of 200 reach it
+  leaf  k t + bench x i before r     3547 of   10966   dealt    4184.4 +-  113.8   200 of 200 reach it
+  leaf  p f + bench x i before n    28868 of   46924   dealt   27957.1 +-  198.4   0 of 200 reach it
+  leaf  i before n  x i before r    11231 of   32304   dealt   13525.8 +-  212.0   200 of 200 reach it
+  leaf  k t + bench x k t + bench   11367 of   16688   dealt    9344.8 +-  118.7   0 of 200 reach it
+  leaf  p f + bench x p f + bench    3886 of    4667   dealt    3848.2 +-   51.9   48 of 200 reach it
+  leaf  k t + bench x p f + bench   11083 of   16390   dealt   10481.6 +-  129.5   0 of 200 reach it
+  leaf  i before n  x i before n    84407 of  137395   dealt   72516.3 +-  340.5   0 of 200 reach it
+  leaf  i before r  x i before r     2421 of    3271   dealt    2396.8 +-   67.2   69 of 200 reach it
+
+plant, a hidden flag with 50% of the things disobeying, each against 200 own dealings:
+  word  plant 0 i before n      25 of     31   dealt     17.3   1 of 200 reach it
+  word  plant 0 i before r       3 of      4   dealt      1.9   56 of 200 reach it
+  word  plant 1 i before n      20 of     31   dealt     17.5   45 of 200 reach it
+  word  plant 1 i before r       1 of      4   dealt      1.9   187 of 200 reach it
+  line  plant 0 i before n    1242 of   1900   dealt   1082.2   0 of 200 reach it
+  line  plant 0 i before r     136 of    237   dealt    107.2   0 of 200 reach it
+  line  plant 1 i before n    1283 of   1900   dealt   1061.9   0 of 200 reach it
+  line  plant 1 i before r     140 of    237   dealt    117.0   0 of 200 reach it

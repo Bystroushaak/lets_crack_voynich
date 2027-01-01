@@ -1,8 +1,8 @@
 """
 Reproducible data compiler for astrolab-lab.
 
-Reads verified sources from this repository (using `box.sources`) and exports compact,
-self-contained clean-room files into `data/` next to this file:
+Reads verified sources from `~/public/tmp/voynich` (using `box.sources`) and exports compact,
+self-contained clean-room files into `~/astrolab_lab/data/`:
 - `f66r_clean.txt`, `f85r1_clean.txt`
 - `currier_b_zl.json`, `currier_b_it.json`
 - `f57v_wheel.json` (post-`tedar`, including explicit `unwritten_in_b` flags)
