@@ -1,0 +1,42 @@
+=== PART 1A: ALBERTI 1467 PERIODIC KEYWORD CIPHER DISK (L=2..16, WITHIN-PARA FRIEDMAN IoC) ===
+  Verified PLANT_ALBERTI_L5 : 200/200 exact 17-letter Latin RT (key=[3, 11, 0, 7, 14])
+  PLANT_ALBERTI_L5         | best L= 5 (d=+14.19 pm, z=+28.0, p= 0/25) | top3: L=5:+14.19(z=+28.0), L=10:+15.29(z=+22.4), L=15:+12.68(z=+12.4)
+  Verified PLANT_ALBERTI_L7 : 200/200 exact 17-letter Latin RT (key=[2, 9, 15, 4, 12, 1, 8])
+  PLANT_ALBERTI_L7         | best L= 7 (d=+14.98 pm, z=+17.8, p= 0/25) | top3: L=7:+14.98(z=+17.8), L=14:+15.23(z=+14.1), L=15:-0.71(z=-0.8)
+  Verified PLANT_ALBERTI_L11: 200/200 exact 17-letter Latin RT (key=[5, 1, 13, 6, 0, 9, 16, 3, 10, 4, 12])
+  PLANT_ALBERTI_L11        | best L=11 (d=+17.98 pm, z=+27.0, p= 0/25) | top3: L=11:+17.98(z=+27.0), L=2:-0.06(z=-0.2), L=10:-0.40(z=-0.7)
+  ZL_PARA_M17              | best L=13 (d= +3.64 pm, z= +4.0, p= 0/25) | top3: L=13:+3.64(z=+4.0), L=7:+1.33(z=+1.7), L=9:+0.63(z=+0.6)
+  ZL_LINE_M17              | best L= 5 (d= +5.86 pm, z= +2.1, p= 0/25) | top3: L=5:+5.86(z=+2.1), L=4:+3.37(z=+2.1), L=2:+1.44(z=+1.4)
+  ZL_PARA_END_Q4           | best L= 2 (d= +0.59 pm, z= +1.6, p= 2/25) | top3: L=2:+0.59(z=+1.6), L=4:+0.98(z=+1.5), L=9:+1.39(z=+1.1)
+  ZL_PARA_WORD             | best L= 5 (d= +0.15 pm, z= +1.2, p= 4/25) | top3: L=5:+0.15(z=+1.2), L=10:+0.34(z=+1.2), L=2:+0.05(z=+0.5)
+  IT_PARA_M17              | best L=10 (d= +1.14 pm, z= +1.2, p= 2/25) | top3: L=10:+1.14(z=+1.2), L=5:+0.54(z=+1.0), L=15:+1.40(z=+1.0)
+  IT_LINE_M17              | best L= 2 (d= +2.28 pm, z= +2.4, p= 0/25) | top3: L=2:+2.28(z=+2.4), L=5:+7.79(z=+2.3), L=4:+4.63(z=+2.0)
+  IT_PARA_END_Q4           | best L=11 (d= +4.24 pm, z= +3.4, p= 0/25) | top3: L=11:+4.24(z=+3.4), L=10:+1.57(z=+1.0), L=7:+0.29(z=+0.3)
+  IT_PARA_WORD             | best L= 8 (d= +0.16 pm, z= +0.6, p= 6/25) | top3: L=8:+0.16(z=+0.6), L=4:+0.10(z=+0.5), L=13:+0.06(z=+0.2)
+
+=== PART 1B: ALBERTI 1467 VISIBLE INDEX-LETTER RE-KEYING (MULTI-VALUE SHIFT PER SEGMENT) ===
+  Verified PLANT_ALBERTI_IDX_PF  : 200/200 exact 17-letter Latin Alberti index-rekeying RT
+  PLANT_ALBERTI_IDX_PF       (segs= 845, adj= 363) | IoC= 73.7 (d=+4.01, z=+17.3, p= 0/30) | L1_adj=0.6542 (d=+0.0359, z= +6.7, p= 0/30)
+  Verified PLANT_ALBERTI_IDX_CXH : 200/200 exact 17-letter Latin Alberti index-rekeying RT
+  PLANT_ALBERTI_IDX_CXH      (segs=1108, adj= 624) | IoC= 72.5 (d=+4.84, z=+19.3, p= 0/30) | L1_adj=0.6521 (d=+0.0339, z= +9.1, p= 0/30)
+  ZL_idx_gallows_pf          (segs= 845, adj= 363) | IoC=313.6 (d=-3.41, z= -2.3, p=30/30) | L1_adj=0.3782 (d=+0.0021, z= +0.4, p=11/30)
+  ZL_idx_cXh                 (segs=1108, adj= 624) | IoC=343.5 (d=-2.22, z= -2.0, p=30/30) | L1_adj=0.4058 (d=+0.0106, z= +2.0, p= 1/30)
+  ZL_idx_bare_gallows        (segs=1315, adj= 831) | IoC=332.6 (d=-2.03, z= -1.0, p=25/30) | L1_adj=0.4021 (d=+0.0043, z= +1.0, p= 5/30)
+  ZL_idx_short_len<=2        (segs=1627, adj=1144) | IoC=410.2 (d=-1.16, z= -0.6, p=22/30) | L1_adj=0.3833 (d=+0.0036, z= +0.8, p= 5/30)
+  ZL_idx_line_start_w0       (segs=2328, adj=1847) | IoC=366.1 (d=-2.93, z= -2.0, p=28/30) | L1_adj=0.4177 (d=+0.0030, z= +1.0, p= 5/30)
+  ZL_idx_literal_f57v        (segs=1735, adj=1254) | IoC=415.9 (d=-2.22, z= -1.0, p=25/30) | L1_adj=0.3810 (d=+0.0044, z= +1.2, p= 4/30)
+  IT_idx_gallows_pf          (segs= 849, adj= 359) | IoC=326.0 (d=-2.70, z= -1.9, p=29/30) | L1_adj=0.3723 (d=+0.0037, z= +0.8, p= 5/30)
+  IT_idx_cXh                 (segs=1112, adj= 620) | IoC=356.1 (d=-1.89, z= -1.4, p=28/30) | L1_adj=0.3974 (d=+0.0089, z= +2.1, p= 1/30)
+  IT_idx_bare_gallows        (segs=1284, adj= 792) | IoC=342.3 (d=-4.57, z= -2.9, p=30/30) | L1_adj=0.3905 (d=+0.0017, z= +0.4, p=10/30)
+  IT_idx_short_len<=2        (segs=1485, adj= 993) | IoC=417.5 (d=-1.50, z= -0.7, p=22/30) | L1_adj=0.3739 (d=+0.0066, z= +1.4, p= 2/30)
+  IT_idx_line_start_w0       (segs=2323, adj=1836) | IoC=378.0 (d=-2.10, z= -2.3, p=30/30) | L1_adj=0.4124 (d=+0.0024, z= +0.8, p= 7/30)
+  IT_idx_literal_f57v        (segs=1631, adj=1140) | IoC=416.4 (d=-2.75, z= -1.4, p=27/30) | L1_adj=0.3711 (d=+0.0045, z= +1.2, p= 4/30)
+
+=== PART 2: LITERAL `f57v` `R1`/`R3` MARK-PAIR FRAMES (`o d`, `l o`, `s y`, `a r`, `f o`, `l m`, `o k`, `d o`, `o l`) ===
+  Exact written R1/R3 mark pairs (9): [('a', 'r'), ('d', 'o'), ('f', 'o'), ('l', 'm'), ('l', 'o'), ('o', 'd'), ('o', 'k'), ('o', 'l'), ('s', 'y')]
+  Mark alphabet (10): ['a', 'd', 'f', 'k', 'l', 'm', 'o', 'r', 's', 'y']
+  Verified PLANT_FRAME_EXP: 200/200 exact 17-letter Latin frame-expansion RT
+  PLANT_FRAME_EXP    | outer X..Y=100.00% vs  9.91% (z=+8.7, p=  0/200) | any X..Y=100.00% vs 17.22% (z=+7.6, p=  0/200) | H(core)=4.83b vs 2.53b (p_lo=200/200)
+  CLEAN_f66r_f85r1   | outer X..Y=10.00% vs  5.11% (z=+1.2, p= 34/200) | any X..Y=36.25% vs 18.91% (z=+1.8, p= 10/200) | H(core)=4.85b vs 3.63b (p_lo=165/200)
+  CURRIER_B_ZL       | outer X..Y= 9.35% vs  4.05% (z=+1.4, p= 30/200) | any X..Y=30.10% vs 15.52% (z=+1.6, p= 12/200) | H(core)=6.00b vs 5.69b (p_lo=132/200)
+  CURRIER_B_IT       | outer X..Y= 9.66% vs  4.16% (z=+1.5, p= 28/200) | any X..Y=30.80% vs 15.80% (z=+1.6, p= 12/200) | H(core)=6.08b vs 5.71b (p_lo=135/200)

@@ -1,0 +1,378 @@
+=== ASTROLAB LAB W5: FORENSIC o->qo / ey->y ORIGIN & 4 ABUGIDA / BIFOLIO-DRIFT LATIN WHEELS ===
+  [UNIT TESTS PASSED] 11/11 canonical assertions green for CANON_A & CANON_B (zero s|h splits).
+Loaded B_ZL=83 fols, B_IT=82 fols, authentic 15th-c Latin=105353 words (Egerton=84548, Trotula=15990, Balneis=4815)
+
+=========================================================================================================
+=== PART 1: FORENSIC ORIGIN OF CANONICAL o->qo & ey/edy->y (SAME-CORE ANAPHORA vs GLOBAL SLOPE) ===
+
+--- PART 1.0: SYNTHETIC CALIBRATION (PLANT_CORE_ANAPHORA vs PLANT_GLOBAL_SLOPE, 200/200 RT) ---
+  [CALIBRATION RT] PLANT_CORE_ANAPHORA: 200/200 EXACT RT | PLANT_GLOBAL_SLOPE: 200/200 EXACT RT
+
+  [GLOBAL VERTICAL GRADIENT: PLANT_CORE_ANAPHORA CANON_A]
+    ALL_WORDS qo/(qo+o) | r0= 15.6%(608/3898) r1= 22.5%(926/4120) r2= 28.3%(917/3237) r3= 30.9%(651/2107) r4= 32.0%(467/1460) r5+= 37.0%(1690/4571) LAST= 30.1%(822/2730)
+      pl[1:]   TOP/MID/BOT =  26.3%(1212/4617) /  31.5%(1501/4770) /  36.5%(1348/3696) (BOT-TOP p=5.57e-12) | pl[1:-1] =  26.3%(844/3211) /  31.8%(1115/3506) /  36.7%(1180/3211) (p=4.85e-12)
+    ALL_WORDS y/(y+e/dy)| r0= 24.9%(1187/4768) r1= 28.9%(1433/4951) r2= 33.9%(1286/3799) r3= 34.9%(875/2508) r4= 36.2%(614/1697) r5+= 41.2%(2158/5243) LAST= 35.1%(1123/3199)
+      pl[1:]   TOP/MID/BOT =  31.9%(1749/5483) /  36.9%(2065/5593) /  39.2%(1665/4249) (BOT-TOP p=7.09e-12) | pl[1:-1] =  31.8%(1222/3837) /  36.7%(1499/4089) /  40.1%(1485/3702) (p=6.34e-12)
+    V4_CORES  qo/(qo+o) | r0= 13.0%(295/2266) r1= 14.9%(349/2338) r2= 19.6%(365/1864) r3= 19.5%(238/1219) r4= 21.9%(185/844) r5+= 25.4%(670/2640) LAST= 20.2%(314/1551)
+      pl[1:]   TOP/MID/BOT =  16.6%(434/2608) /  21.6%(611/2823) /  24.5%(513/2091) (BOT-TOP p=3.16e-11) | pl[1:-1] =  17.0%(306/1801) /  21.1%(435/2065) /  25.2%(465/1843) (p=1.09e-09)
+    V4_CORES  y/(y+e/dy)| r0= 23.1%(648/2801) r1= 23.7%(681/2875) r2= 26.8%(601/2244) r3= 26.8%(401/1499) r4= 28.9%(291/1007) r5+= 32.8%(1030/3145) LAST= 27.6%(520/1884)
+      pl[1:]   TOP/MID/BOT =  26.0%(827/3183) /  29.2%(993/3395) /  30.2%(757/2509) (BOT-TOP p=0.000491) | pl[1:-1] =  26.2%(581/2219) /  28.8%(715/2479) /  31.0%(683/2200) (p=0.000367)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: PLANT_CORE_ANAPHORA CANON_A | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2: 217:42  ( 83.8%, binom p=1.287e-29) | M1!=M2(all V4_CORES): 20050:15054 ( 57.1%, Fisher p=1.849e-12) | M1!=M2(allW):  58.3% (Fisher p=1.786e-12)
+      matched (p,r1,r2) [259/259 pairs]: obs= 83.8% vs null= 72.4% (z=+5.28, p=0/500) | 100%-cov (p/sec,r1,r2): obs= 83.8% vs null= 72.6% (z=+5.18, p=0/500)
+      1-vote/(para,core): 148:19 (tie=9, binom p=5.918e-26, Fisher vs M!=M2 p=1.434e-12) | top_dn_cores=[cphes(20), f(9), am(6), pchol(5)]
+    ey/edy -> y | M1==M2: 231:51  ( 81.9%, binom p=1.574e-28) | M1!=M2(all V4_CORES): 32039:26818 ( 54.4%, Fisher p=2.699e-12) | M1!=M2(allW):  56.5% (Fisher p=2.407e-12)
+      matched (p,r1,r2) [280/282 pairs]: obs= 82.1% vs null= 70.9% (z=+5.30, p=0/500) | 100%-cov (p/sec,r1,r2): obs= 81.9% vs null= 70.9% (z=+5.06, p=0/500)
+      1-vote/(para,core): 170:26 (tie=5, binom p=4.071e-27, Fisher vs M!=M2 p=1.933e-12) | top_dn_cores=[f(13), chetef(7), tar(6), alsh(6)]
+    FIRST(0)->BODY | o->qo: M1==M2 203:20 (91.0%) vs M1!=M2 6865:4345 (61.2%, Fisher p=2.183e-12; matched(p,0,r2) 203/223=91.0% vs 78.8% p=0/500)
+    FIRST(0)->BODY | ey->y: M1==M2 236:22 (91.5%) vs M1!=M2 12632:10313 (55.1%, Fisher p=1.986e-12; matched(p,0,r2) 236/257=91.8% vs 69.8% p=0/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=119, o->qo_only=98, ey->y_only=112, other=59 | strict 2x2=[119, 17, 11, 6] | ex=['f105r:fkep(ofkepedy->qofkepy)', 'f108v:cheshp(ocheeshpey->qocheeshpy)', 'f108v:cheshp(ocheeshpey->qocheeshpy)', 'f108v:por(oporedy->qopory)', 'f108v:fam(ofamedy->qofamy)', 'f111r:cthtok(octhtoky->qocthtokedy)']
+    STRAT o->qo  SEC : BALNEO:139:30 (M!= 58.1%) | STARS:47:6 (M!= 55.6%) | HERBAL_B:15:4 (M!= 51.9%) | PHARMA_COSMO:16:2 (M!= 60.4%)
+    STRAT o->qo  HAND: H2:162:33 (M!= 58.3%) | H3:47:6 (M!= 55.6%)
+    STRAT ey->y  SEC : BALNEO:149:32 (M!= 55.0%) | STARS:51:12 (M!= 51.8%) | HERBAL_B:14:4 (M!= 65.9%) | PHARMA_COSMO:17:3 (M!= 58.2%)
+    STRAT ey->y  HAND: H2:172:37 (M!= 55.6%) | H3:51:12 (M!= 51.8%)
+
+  [GLOBAL VERTICAL GRADIENT: PLANT_GLOBAL_SLOPE CANON_A]
+    ALL_WORDS qo/(qo+o) | r0= 18.6%(887/4768) r1= 42.2%(2088/4951) r2= 55.8%(2121/3799) r3= 58.4%(1465/2508) r4= 61.3%(1040/1697) r5+= 65.0%(3410/5243) LAST= 82.7%(2645/3199)
+      pl[1:]   TOP/MID/BOT =  34.1%(1869/5483) /  55.2%(3090/5593) /  77.4%(3287/4249) (BOT-TOP p=6.79e-12) | pl[1:-1] =  31.3%(1201/3837) /  49.6%(2030/4089) /  70.5%(2609/3702) (p=5.49e-12)
+    ALL_WORDS y/(y+e/dy)| r0= 18.1%(864/4768) r1= 43.0%(2131/4951) r2= 54.7%(2078/3799) r3= 58.3%(1462/2508) r4= 61.8%(1049/1697) r5+= 62.9%(3297/5243) LAST= 82.6%(2643/3199)
+      pl[1:]   TOP/MID/BOT =  33.5%(1836/5483) /  55.2%(3090/5593) /  75.0%(3187/4249) (BOT-TOP p=7.21e-12) | pl[1:-1] =  30.8%(1180/3837) /  50.4%(2059/4089) /  67.6%(2503/3702) (p=6.39e-12)
+    V4_CORES  qo/(qo+o) | r0= 18.4%(516/2801) r1= 41.7%(1198/2875) r2= 55.5%(1245/2244) r3= 59.2%(888/1499) r4= 61.5%(619/1007) r5+= 65.7%(2066/3145) LAST= 83.4%(1572/1884)
+      pl[1:]   TOP/MID/BOT =  33.1%(1053/3183) /  55.3%(1877/3395) /  78.5%(1969/2509) (BOT-TOP p=6.01e-12) | pl[1:-1] =  30.5%(677/2219) /  49.9%(1238/2479) /  71.9%(1582/2200) (p=4.28e-12)
+    V4_CORES  y/(y+e/dy)| r0= 17.6%(493/2801) r1= 43.3%(1244/2875) r2= 55.0%(1234/2244) r3= 58.8%(882/1499) r4= 62.7%(631/1007) r5+= 64.2%(2020/3145) LAST= 82.3%(1551/1884)
+      pl[1:]   TOP/MID/BOT =  33.5%(1066/3183) /  56.2%(1909/3395) /  76.1%(1910/2509) (BOT-TOP p=5.22e-12) | pl[1:-1] =  31.2%(692/2219) /  52.1%(1292/2479) /  68.7%(1512/2200) (p=4.35e-12)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: PLANT_GLOBAL_SLOPE CANON_A | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2: 223:56  ( 79.9%, binom p=9.234e-25) | M1!=M2(all V4_CORES): 55871:14549 ( 79.3%, Fisher p=0.8822) | M1!=M2(allW):  79.2% (Fisher p=0.8248)
+      matched (p,r1,r2) [278/279 pairs]: obs= 79.9% vs null= 79.3% (z=+0.27, p=213/500) | 100%-cov (p/sec,r1,r2): obs= 79.9% vs null= 79.3% (z=+0.31, p=210/500)
+      1-vote/(para,core): 142:33 (tie=4, binom p=2.6e-17, Fisher vs M!=M2 p=0.6401) | top_dn_cores=[cphes(15), f(11), alsh(8), tar(7)]
+    ey/edy -> y | M1==M2: 217:68  ( 76.1%, binom p=2.63e-19) | M1!=M2(all V4_CORES): 53942:16236 ( 76.9%, Fisher p=0.7784) | M1!=M2(allW):  76.2% (Fisher p=0.9446)
+      matched (p,r1,r2) [284/285 pairs]: obs= 76.4% vs null= 76.9% (z=-0.25, p=312/500) | 100%-cov (p/sec,r1,r2): obs= 76.1% vs null= 77.0% (z=-0.40, p=341/500)
+      1-vote/(para,core): 141:38 (tie=8, binom p=3.989e-15, Fisher vs M!=M2 p=0.5949) | top_dn_cores=[cphes(13), f(12), am(7), alsh(6)]
+    FIRST(0)->BODY | o->qo: M1==M2 167:31 (84.3%) vs M1!=M2 27865:4350 (86.5%, Fisher p=0.4034; matched(p,0,r2) 167/198=84.3% vs 83.0% p=151/500)
+    FIRST(0)->BODY | ey->y: M1==M2 171:35 (83.0%) vs M1!=M2 27803:4414 (86.3%, Fisher p=0.1857; matched(p,0,r2) 171/205=83.4% vs 85.5% p=434/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=97, o->qo_only=126, ey->y_only=120, other=75 | strict 2x2=[97, 24, 17, 8] | ex=['f108v:cheok(ocheokedy->qocheoky)', 'f108v:pol(qopoledy->opoly)', 'f108v:cheshp(ocheeshpedy->qocheeshpy)', 'f108v:fam(ofamey->qofamy)', 'f111r:chttoch(ochttochey->qochttochy)', 'f111r:chttof(qochttofy->ochttofedy)']
+    STRAT o->qo  SEC : BALNEO:145:39 (M!= 76.4%) | STARS:45:10 (M!= 83.2%) | HERBAL_B:18:4 (M!= 81.2%) | PHARMA_COSMO:15:3 (M!= 83.6%)
+    STRAT o->qo  HAND: H2:170:42 (M!= 77.2%) | H3:45:10 (M!= 83.2%)
+    STRAT ey->y  SEC : BALNEO:137:53 (M!= 76.3%) | STARS:45:11 (M!= 76.3%) | HERBAL_B:17:3 (M!= 84.3%) | PHARMA_COSMO:18:1 (M!= 81.4%)
+    STRAT ey->y  HAND: H2:161:57 (M!= 77.0%) | H3:45:11 (M!= 76.3%)
+
+--- PART 1: CURRIER_B_ZL ---
+
+  [GLOBAL VERTICAL GRADIENT: CURRIER_B_ZL CANON_A]
+    ALL_WORDS qo/(qo+o) | r0= 47.0%(839/1784) r1= 44.5%(777/1747) r2= 44.3%(588/1328) r3= 46.2%(401/868) r4= 44.5%(257/577) r5+= 53.4%(930/1741) LAST= 37.9%(376/992)
+      pl[1:]   TOP/MID/BOT =  48.5%(955/1969) /  49.5%(992/2006) /  44.7%(586/1312) (BOT-TOP p=0.0322) | pl[1:-1] =  48.2%(681/1414) /  53.2%(766/1441) /  49.4%(617/1248) (p=0.534)
+    ALL_WORDS y/(y+e/dy)| r0= 36.7%(506/1379) r1= 36.2%(444/1225) r2= 35.5%(333/937) r3= 37.0%(250/676) r4= 35.8%(173/483) r5+= 31.2%(513/1643) LAST= 36.3%(288/794)
+      pl[1:]   TOP/MID/BOT =  34.7%(543/1563) /  33.5%(515/1538) /  35.1%(429/1222) (BOT-TOP p=0.841) | pl[1:-1] =  32.8%(384/1171) /  34.5%(417/1208) /  33.6%(360/1072) (p=0.72)
+    V4_CORES  qo/(qo+o) | r0= 37.7%(156/414) r1= 36.9%(109/295) r2= 36.1%(70/194) r3= 34.2%(41/120) r4= 32.5%(27/83) r5+= 40.7%(88/216) LAST= 28.4%(46/162)
+      pl[1:]   TOP/MID/BOT =  35.7%(96/269) /  38.5%(104/270) /  34.0%(66/194) (BOT-TOP p=0.767) | pl[1:-1] =  33.5%(66/197) /  39.7%(73/184) /  37.1%(65/175) (p=0.514)
+    V4_CORES  y/(y+e/dy)| r0= 54.6%(212/388) r1= 62.7%(195/311) r2= 63.6%(143/225) r3= 57.3%(94/164) r4= 55.9%(71/127) r5+= 58.6%(221/377) LAST= 62.0%(132/213)
+      pl[1:]   TOP/MID/BOT =  60.3%(225/373) /  58.3%(208/357) /  58.6%(181/309) (BOT-TOP p=0.695) | pl[1:-1] =  57.4%(162/282) /  58.9%(168/285) /  56.9%(140/246) (p=0.93)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_A | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2:  20:3   ( 87.0%, binom p=0.0004883) | M1!=M2(all V4_CORES): 266:149 ( 64.1%, Fisher p=0.02473) | M1!=M2(allW):  49.7% (Fisher p=0.0002551)
+      matched (p,r1,r2) [9/23 pairs]: obs= 88.9% vs null= 88.9% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 87.0% vs null= 77.5% (z=+1.73, p=43/500)
+      1-vote/(para,core): 9:0 (tie=1, binom p=0.003906, Fisher vs M!=M2 p=0.0301) | top_dn_cores=[ted(6), kech(4), keo(3), keod(3)]
+    ey/edy -> y | M1==M2:  24:7   ( 77.4%, binom p=0.003327) | M1!=M2(all V4_CORES): 523:396 ( 56.9%, Fisher p=0.02599) | M1!=M2(allW):  54.3% (Fisher p=0.01078)
+      matched (p,r1,r2) [9/31 pairs]: obs= 77.8% vs null= 60.9% (z=+1.75, p=67/500) | 100%-cov (p/sec,r1,r2): obs= 77.4% vs null= 56.2% (z=+2.71, p=1/500)
+      1-vote/(para,core): 11:5 (tie=0, binom p=0.2101, Fisher vs M!=M2 p=0.4479) | top_dn_cores=[kech(12), checth(2), shkch(2), alsh(2)]
+    FIRST(0)->BODY | o->qo: M1==M2 5:0 (100.0%) vs M1!=M2 176:184 (48.9%, Fisher p=0.02915; matched(p,0,r2) 4/4=100.0% vs 63.0% p=0/500)
+    FIRST(0)->BODY | ey->y: M1==M2 3:3 (50.0%) vs M1!=M2 317:215 (59.6%, Fisher p=0.6903; matched(p,0,r2) 2/4=50.0% vs 62.3% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=17, ey->y_only=21, other=10 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:5:1 (M!= 35.6%) | STARS:15:2 (M!= 78.3%) | HERBAL_B:0:0 (M!= 58.3%) | PHARMA_COSMO:0:0 (M!= 40.0%)
+    STRAT o->qo  HAND: H2:5:1 (M!= 38.3%) | H3:15:2 (M!= 78.3%)
+    STRAT ey->y  SEC : BALNEO:5:3 (M!= 56.4%) | STARS:18:2 (M!= 53.6%) | HERBAL_B:1:0 (M!= 68.8%) | PHARMA_COSMO:0:2 (M!= 63.6%)
+    STRAT ey->y  HAND: H2:5:5 (M!= 57.3%) | H3:18:2 (M!= 53.8%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_A | INTERIOR pl[1:-1] | V4_CORES]
+    o -> qo     | M1==M2:  19:3   ( 86.4%, binom p=0.0008554) | M1!=M2(all V4_CORES): 254:126 ( 66.8%, Fisher p=0.06213) | M1!=M2(allW):  52.6% (Fisher p=0.001951)
+      matched (p,r1,r2) [9/22 pairs]: obs= 88.9% vs null= 88.9% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 86.4% vs null= 83.5% (z=+0.54, p=247/500)
+      1-vote/(para,core): 8:0 (tie=1, binom p=0.007813, Fisher vs M!=M2 p=0.05792) | top_dn_cores=[ted(6), kech(4), keo(3), keod(3)]
+    ey/edy -> y | M1==M2:  23:5   ( 82.1%, binom p=0.0009122) | M1!=M2(all V4_CORES): 439:338 ( 56.5%, Fisher p=0.006328) | M1!=M2(allW):  54.3% (Fisher p=0.003596)
+      matched (p,r1,r2) [9/28 pairs]: obs= 77.8% vs null= 61.5% (z=+1.69, p=69/500) | 100%-cov (p/sec,r1,r2): obs= 82.1% vs null= 55.7% (z=+3.18, p=1/500)
+      1-vote/(para,core): 10:3 (tie=0, binom p=0.09229, Fisher vs M!=M2 p=0.1669) | top_dn_cores=[kech(12), checth(2), shkch(2), alsh(2)]
+    FIRST(0)->BODY | o->qo: M1==M2 4:0 (100.0%) vs M1!=M2 149:143 (51.0%, Fisher p=0.1233; matched(p,0,r2) 3/3=100.0% vs 49.3% p=0/500)
+    FIRST(0)->BODY | ey->y: M1==M2 2:3 (40.0%) vs M1!=M2 267:182 (59.5%, Fisher p=0.4017; matched(p,0,r2) 1/3=33.3% vs 50.3% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=16, ey->y_only=20, other=8 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:4:1 (M!= 40.2%) | STARS:15:2 (M!= 79.7%) | HERBAL_B:0:0 (M!= 50.0%) | PHARMA_COSMO:0:0 (M!= 29.2%)
+    STRAT o->qo  HAND: H2:4:1 (M!= 38.4%) | H3:15:2 (M!= 79.7%)
+    STRAT ey->y  SEC : BALNEO:4:1 (M!= 57.5%) | STARS:18:2 (M!= 50.7%) | HERBAL_B:1:0 (M!= 64.4%) | PHARMA_COSMO:0:2 (M!= 69.2%)
+    STRAT ey->y  HAND: H2:4:3 (M!= 58.2%) | H3:18:2 (M!= 50.7%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_A | BODY_ONLY pl[1:] | ALL_CORES]
+    o -> qo     | M1==M2: 2109:2144 ( 49.6%, binom p=0.6021) | M1!=M2(all ALL_CORES): 8398:8515 ( 49.7%, Fisher p=0.9453) | M1!=M2(allW):  49.7% (Fisher p=0.9453)
+      matched (p,r1,r2) [3951/4253 pairs]: obs= 49.0% vs null= 49.7% (z=-1.48, p=466/500) | 100%-cov (p/sec,r1,r2): obs= 49.6% vs null= 49.8% (z=-0.38, p=339/500)
+      1-vote/(para,core): 100:97 (tie=16, binom p=0.8867, Fisher vs M!=M2 p=0.7747) | top_dn_cores=[k(1715), t(320), ke(12), l(11)]
+    ey/edy -> y | M1==M2: 361:270 ( 57.2%, binom p=0.0003326) | M1!=M2(all ALL_CORES): 8409:7068 ( 54.3%, Fisher p=0.1656) | M1!=M2(allW):  54.3% (Fisher p=0.1656)
+      matched (p,r1,r2) [609/631 pairs]: obs= 57.0% vs null= 55.1% (z=+1.46, p=43/500) | 100%-cov (p/sec,r1,r2): obs= 57.2% vs null= 54.9% (z=+1.84, p=22/500)
+      1-vote/(para,core): 59:56 (tie=2, binom p=0.8522, Fisher vs M!=M2 p=0.5732) | top_dn_cores=[k(120), ch(92), sh(90), t(13)]
+    FIRST(0)->BODY | o->qo: M1==M2 604:841 (41.8%) vs M1!=M2 4673:4672 (50.0%, Fisher p=6.474e-09; matched(p,0,r2) 587/1379=42.6% vs 45.1% p=498/500)
+    FIRST(0)->BODY | ey->y: M1==M2 88:99 (47.1%) vs M1!=M2 3195:3511 (47.6%, Fisher p=0.8823; matched(p,0,r2) 86/183=47.0% vs 47.6% p=332/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=23, o->qo_only=2086, ey->y_only=338, other=2364 | strict 2x2=[23, 17, 12, 21] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)', 'f111v:k(okedy->qoky)', 'f116r:k(okey->qoky)', 'f34r:k(okedy->qoky)']
+    STRAT o->qo  SEC : BALNEO:1361:1200 (M!= 42.0%) | STARS:604:822 (M!= 61.1%) | HERBAL_B:45:34 (M!= 54.0%) | PHARMA_COSMO:99:88 (M!= 47.8%)
+    STRAT o->qo  HAND: H2:1489:1310 (M!= 42.9%) | H3:606:826 (M!= 61.1%)
+    STRAT ey->y  SEC : BALNEO:256:216 (M!= 52.4%) | STARS:90:36 (M!= 63.4%) | HERBAL_B:9:7 (M!= 52.7%) | PHARMA_COSMO:6:11 (M!= 56.4%)
+    STRAT ey->y  HAND: H2:269:230 (M!= 52.5%) | H3:89:36 (M!= 63.2%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_A | INTERIOR pl[1:-1] | ALL_CORES]
+    o -> qo     | M1==M2: 1961:1930 ( 50.4%, binom p=0.6306) | M1!=M2(all ALL_CORES): 7839:7059 ( 52.6%, Fisher p=0.01425) | M1!=M2(allW):  52.6% (Fisher p=0.01425)
+      matched (p,r1,r2) [3648/3891 pairs]: obs= 49.5% vs null= 50.6% (z=-2.14, p=489/500) | 100%-cov (p/sec,r1,r2): obs= 50.4% vs null= 50.8% (z=-0.81, p=403/500)
+      1-vote/(para,core): 89:80 (tie=12, binom p=0.5384, Fisher vs M!=M2 p=1) | top_dn_cores=[k(1591), t(302), ke(11), te(8)]
+    ey/edy -> y | M1==M2: 310:249 ( 55.5%, binom p=0.01109) | M1!=M2(all ALL_CORES): 7401:6223 ( 54.3%, Fisher p=0.6035) | M1!=M2(allW):  54.3% (Fisher p=0.6035)
+      matched (p,r1,r2) [541/559 pairs]: obs= 55.5% vs null= 53.5% (z=+1.43, p=45/500) | 100%-cov (p/sec,r1,r2): obs= 55.5% vs null= 53.4% (z=+1.44, p=42/500)
+      1-vote/(para,core): 49:49 (tie=3, binom p=1, Fisher vs M!=M2 p=0.4164) | top_dn_cores=[k(104), ch(77), sh(75), t(12)]
+    FIRST(0)->BODY | o->qo: M1==M2 515:707 (42.1%) vs M1!=M2 4038:3750 (51.8%, Fisher p=3.181e-10; matched(p,0,r2) 499/1166=42.8% vs 45.4% p=498/500)
+    FIRST(0)->BODY | ey->y: M1==M2 75:90 (45.5%) vs M1!=M2 2685:2933 (47.8%, Fisher p=0.5804; matched(p,0,r2) 73/163=44.8% vs 46.1% p=367/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=18, o->qo_only=1943, ey->y_only=292, other=2131 | strict 2x2=[18, 17, 11, 20] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)', 'f111v:k(okedy->qoky)', 'f116r:k(okey->qoky)', 'f34r:k(okedy->qoky)']
+    STRAT o->qo  SEC : BALNEO:1261:1075 (M!= 44.7%) | STARS:580:774 (M!= 63.6%) | HERBAL_B:41:20 (M!= 53.2%) | PHARMA_COSMO:79:61 (M!= 51.1%)
+    STRAT o->qo  HAND: H2:1369:1150 (M!= 45.5%) | H3:580:774 (M!= 63.7%)
+    STRAT ey->y  SEC : BALNEO:228:196 (M!= 52.8%) | STARS:72:35 (M!= 61.5%) | HERBAL_B:4:7 (M!= 54.7%) | PHARMA_COSMO:6:11 (M!= 55.6%)
+    STRAT ey->y  HAND: H2:237:210 (M!= 52.9%) | H3:71:35 (M!= 61.5%)
+
+  [GLOBAL VERTICAL GRADIENT: CURRIER_B_ZL CANON_B]
+    ALL_WORDS qo/(qo+o) | r0= 47.0%(839/1784) r1= 44.5%(777/1747) r2= 44.3%(588/1328) r3= 46.2%(401/868) r4= 44.5%(257/577) r5+= 53.4%(930/1741) LAST= 37.9%(376/992)
+      pl[1:]   TOP/MID/BOT =  48.5%(955/1969) /  49.5%(992/2006) /  44.7%(586/1312) (BOT-TOP p=0.0322) | pl[1:-1] =  48.2%(681/1414) /  53.2%(766/1441) /  49.4%(617/1248) (p=0.534)
+    ALL_WORDS y/(y+e/dy)| r0= 36.7%(506/1379) r1= 36.2%(444/1225) r2= 35.5%(333/937) r3= 37.0%(250/676) r4= 35.8%(173/483) r5+= 31.2%(513/1643) LAST= 36.3%(288/794)
+      pl[1:]   TOP/MID/BOT =  34.7%(543/1563) /  33.5%(515/1538) /  35.1%(429/1222) (BOT-TOP p=0.841) | pl[1:-1] =  32.8%(384/1171) /  34.5%(417/1208) /  33.6%(360/1072) (p=0.72)
+    V4_CORES  qo/(qo+o) | r0= 37.5%(155/413) r1= 36.1%(104/288) r2= 36.5%(69/189) r3= 32.2%(39/121) r4= 31.2%(25/80) r5+= 40.0%(86/215) LAST= 27.8%(44/158)
+      pl[1:]   TOP/MID/BOT =  35.8%(96/268) /  37.4%(99/265) /  33.5%(64/191) (BOT-TOP p=0.621) | pl[1:-1] =  34.2%(67/196) /  38.8%(69/178) /  35.8%(63/176) (p=0.745)
+    V4_CORES  y/(y+e/dy)| r0= 50.6%(179/354) r1= 58.9%(142/241) r2= 57.1%(92/161) r3= 48.3%(56/116) r4= 45.5%(40/88) r5+= 51.5%(139/270) LAST= 57.3%(94/164)
+      pl[1:]   TOP/MID/BOT =  54.9%(141/257) /  50.8%(131/258) /  49.8%(113/227) (BOT-TOP p=0.275) | pl[1:-1] =  53.2%(107/201) /  49.5%(93/188) /  48.7%(91/187) (p=0.416)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_B | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2:  19:3   ( 86.4%, binom p=0.0008554) | M1!=M2(all V4_CORES): 264:149 ( 63.9%, Fisher p=0.0375) | M1!=M2(allW):  49.7% (Fisher p=0.000452)
+      matched (p,r1,r2) [9/22 pairs]: obs= 88.9% vs null= 88.9% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 86.4% vs null= 77.9% (z=+1.52, p=61/500)
+      1-vote/(para,core): 8:0 (tie=1, binom p=0.007813, Fisher vs M!=M2 p=0.0549) | top_dn_cores=[ted(6), kech(4), keo(3), keod(3)]
+    ey/edy -> y | M1==M2:  21:4   ( 84.0%, binom p=0.0009105) | M1!=M2(all V4_CORES): 258:182 ( 58.6%, Fisher p=0.01148) | M1!=M2(allW):  54.3% (Fisher p=0.002368)
+      matched (p,r1,r2) [5/25 pairs]: obs= 80.0% vs null= 80.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 84.0% vs null= 63.0% (z=+2.52, p=4/500)
+      1-vote/(para,core): 6:3 (tie=0, binom p=0.5078, Fisher vs M!=M2 p=0.7423) | top_dn_cores=[kech(12), ecth(5), alsh(2), et(2)]
+    FIRST(0)->BODY | o->qo: M1==M2 5:0 (100.0%) vs M1!=M2 167:186 (47.3%, Fisher p=0.02483; matched(p,0,r2) 4/4=100.0% vs 75.6% p=131/500)
+    FIRST(0)->BODY | ey->y: M1==M2 3:4 (42.9%) vs M1!=M2 200:152 (56.8%, Fisher p=0.4736; matched(p,0,r2) 1/3=33.3% vs 33.3% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=16, ey->y_only=18, other=7 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:4:1 (M!= 35.8%) | STARS:15:2 (M!= 78.8%) | HERBAL_B:0:0 (M!= 58.3%) | PHARMA_COSMO:0:0 (M!= 40.0%)
+    STRAT o->qo  HAND: H2:4:1 (M!= 38.4%) | H3:15:2 (M!= 78.8%)
+    STRAT ey->y  SEC : BALNEO:4:2 (M!= 59.1%) | STARS:17:0 (M!= 52.5%) | HERBAL_B:0:0 (M!= 68.9%) | PHARMA_COSMO:0:2 (M!= 64.5%)
+    STRAT ey->y  HAND: H2:4:4 (M!= 60.8%) | H3:17:0 (M!= 52.5%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_ZL CANON_B | INTERIOR pl[1:-1] | V4_CORES]
+    o -> qo     | M1==M2:  18:3   ( 85.7%, binom p=0.00149) | M1!=M2(all V4_CORES): 252:127 ( 66.5%, Fisher p=0.09208) | M1!=M2(allW):  52.6% (Fisher p=0.001946)
+      matched (p,r1,r2) [9/21 pairs]: obs= 88.9% vs null= 88.9% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 85.7% vs null= 82.7% (z=+0.57, p=235/500)
+      1-vote/(para,core): 7:0 (tie=1, binom p=0.01563, Fisher vs M!=M2 p=0.101) | top_dn_cores=[ted(6), kech(4), keo(3), keod(3)]
+    ey/edy -> y | M1==M2:  21:3   ( 87.5%, binom p=0.0002772) | M1!=M2(all V4_CORES): 187:154 ( 54.8%, Fisher p=0.002136) | M1!=M2(allW):  54.3% (Fisher p=0.0007878)
+      matched (p,r1,r2) [5/24 pairs]: obs= 80.0% vs null= 80.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 87.5% vs null= 61.3% (z=+3.28, p=0/500)
+      1-vote/(para,core): 6:2 (tie=0, binom p=0.2891, Fisher vs M!=M2 p=0.3057) | top_dn_cores=[kech(12), ecth(5), alsh(2), et(2)]
+    FIRST(0)->BODY | o->qo: M1==M2 4:0 (100.0%) vs M1!=M2 144:145 (49.8%, Fisher p=0.1225; matched(p,0,r2) 3/3=100.0% vs 68.1% p=137/500)
+    FIRST(0)->BODY | ey->y: M1==M2 1:4 (20.0%) vs M1!=M2 167:129 (56.4%, Fisher p=0.174; matched(p,0,r2) 0/2=0.0% vs 0.0% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=15, ey->y_only=18, other=6 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:3:1 (M!= 40.2%) | STARS:15:2 (M!= 80.0%) | HERBAL_B:0:0 (M!= 50.0%) | PHARMA_COSMO:0:0 (M!= 29.2%)
+    STRAT o->qo  HAND: H2:3:1 (M!= 38.5%) | H3:15:2 (M!= 80.0%)
+    STRAT ey->y  SEC : BALNEO:4:1 (M!= 57.9%) | STARS:17:0 (M!= 46.2%) | HERBAL_B:0:0 (M!= 52.0%) | PHARMA_COSMO:0:2 (M!= 76.5%)
+    STRAT ey->y  HAND: H2:4:3 (M!= 59.5%) | H3:17:0 (M!= 46.2%)
+
+--- PART 1: CURRIER_B_IT ---
+
+  [GLOBAL VERTICAL GRADIENT: CURRIER_B_IT CANON_A]
+    ALL_WORDS qo/(qo+o) | r0= 46.6%(838/1798) r1= 44.2%(779/1764) r2= 44.1%(588/1333) r3= 47.0%(405/862) r4= 45.1%(269/597) r5+= 52.4%(905/1728) LAST= 37.9%(388/1024)
+      pl[1:]   TOP/MID/BOT =  47.8%(946/1980) /  49.0%(983/2007) /  44.9%(600/1336) (BOT-TOP p=0.11) | pl[1:-1] =  47.5%(674/1419) /  52.4%(740/1412) /  50.0%(625/1249) (p=0.2)
+    ALL_WORDS y/(y+e/dy)| r0= 37.5%(525/1399) r1= 37.2%(457/1230) r2= 35.1%(330/941) r3= 36.3%(252/695) r4= 37.1%(181/488) r5+= 31.5%(507/1609) LAST= 35.9%(294/820)
+      pl[1:]   TOP/MID/BOT =  35.3%(552/1562) /  34.2%(525/1534) /  35.2%(433/1229) (BOT-TOP p=0.968) | pl[1:-1] =  33.5%(395/1178) /  35.1%(414/1180) /  33.4%(358/1071) (p=0.964)
+    V4_CORES  qo/(qo+o) | r0= 36.2%(146/403) r1= 34.1%(98/287) r2= 33.5%(67/200) r3= 33.1%(39/118) r4= 32.1%(26/81) r5+= 38.1%(80/210) LAST= 28.2%(49/174)
+      pl[1:]   TOP/MID/BOT =  33.1%(86/260) /  35.5%(98/276) /  32.5%(62/191) (BOT-TOP p=0.919) | pl[1:-1] =  31.1%(59/190) /  38.7%(70/181) /  34.6%(56/162) (p=0.496)
+    V4_CORES  y/(y+e/dy)| r0= 56.2%(221/393) r1= 63.4%(201/317) r2= 62.0%(147/237) r3= 58.2%(96/165) r4= 57.9%(66/114) r5+= 60.3%(228/378) LAST= 63.6%(140/220)
+      pl[1:]   TOP/MID/BOT =  60.2%(224/372) /  59.8%(216/361) /  60.1%(187/311) (BOT-TOP p=1) | pl[1:-1] =  57.8%(166/287) /  59.4%(165/278) /  58.2%(142/244) (p=1)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_A | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2:  12:2   ( 85.7%, binom p=0.01294) | M1!=M2(all V4_CORES): 215:131 ( 62.1%, Fisher p=0.09205) | M1!=M2(allW):  51.8% (Fisher p=0.01374)
+      matched (p,r1,r2) [4/14 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 85.7% vs null= 80.4% (z=+0.65, p=226/500)
+      1-vote/(para,core): 6:1 (tie=0, binom p=0.125, Fisher vs M!=M2 p=0.2638) | top_dn_cores=[kech(4), keo(3), keod(3), ek(1)]
+    ey/edy -> y | M1==M2:  22:5   ( 81.5%, binom p=0.001514) | M1!=M2(all V4_CORES): 493:358 ( 57.9%, Fisher p=0.01619) | M1!=M2(allW):  53.0% (Fisher p=0.00316)
+      matched (p,r1,r2) [7/27 pairs]: obs=100.0% vs null= 78.3% (z=+1.82, p=53/500) | 100%-cov (p/sec,r1,r2): obs= 81.5% vs null= 63.3% (z=+2.08, p=18/500)
+      1-vote/(para,core): 11:5 (tie=0, binom p=0.2101, Fisher vs M!=M2 p=0.4516) | top_dn_cores=[kech(12), checth(2), shtch(2), checkh(1)]
+    FIRST(0)->BODY | o->qo: M1==M2 6:0 (100.0%) vs M1!=M2 163:179 (47.7%, Fisher p=0.01252; matched(p,0,r2) 5/5=100.0% vs 66.4% p=0/500)
+    FIRST(0)->BODY | ey->y: M1==M2 5:3 (62.5%) vs M1!=M2 318:234 (57.6%, Fisher p=1; matched(p,0,r2) 3/5=60.0% vs 69.6% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=9, ey->y_only=19, other=7 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:2:1 (M!= 30.7%) | STARS:10:1 (M!= 82.4%) | HERBAL_B:0:0 (M!= 20.0%) | PHARMA_COSMO:0:0 (M!= 58.3%)
+    STRAT o->qo  HAND: H2:2:1 (M!= 39.0%) | H3:10:1 (M!= 82.4%)
+    STRAT ey->y  SEC : BALNEO:4:4 (M!= 56.5%) | STARS:17:1 (M!= 54.7%) | HERBAL_B:1:0 (M!= 64.9%) | PHARMA_COSMO:0:0 (M!= 74.2%)
+    STRAT ey->y  HAND: H2:4:4 (M!= 58.4%) | H3:17:1 (M!= 54.9%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_A | INTERIOR pl[1:-1] | V4_CORES]
+    o -> qo     | M1==M2:  12:2   ( 85.7%, binom p=0.01294) | M1!=M2(all V4_CORES): 199:109 ( 64.6%, Fisher p=0.1505) | M1!=M2(allW):  54.3% (Fisher p=0.028)
+      matched (p,r1,r2) [4/14 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 85.7% vs null= 83.9% (z=+0.28, p=310/500)
+      1-vote/(para,core): 6:1 (tie=0, binom p=0.125, Fisher vs M!=M2 p=0.4283) | top_dn_cores=[kech(4), keo(3), keod(3), ek(1)]
+    ey/edy -> y | M1==M2:  21:3   ( 87.5%, binom p=0.0002772) | M1!=M2(all V4_CORES): 426:305 ( 58.3%, Fisher p=0.00492) | M1!=M2(allW):  53.3% (Fisher p=0.0006872)
+      matched (p,r1,r2) [7/24 pairs]: obs=100.0% vs null= 78.5% (z=+1.80, p=57/500) | 100%-cov (p/sec,r1,r2): obs= 87.5% vs null= 64.1% (z=+2.51, p=5/500)
+      1-vote/(para,core): 10:3 (tie=0, binom p=0.09229, Fisher vs M!=M2 p=0.2571) | top_dn_cores=[kech(12), checth(2), shtch(2), checkh(1)]
+    FIRST(0)->BODY | o->qo: M1==M2 5:0 (100.0%) vs M1!=M2 134:137 (49.4%, Fisher p=0.06027; matched(p,0,r2) 4/4=100.0% vs 58.4% p=0/500)
+    FIRST(0)->BODY | ey->y: M1==M2 4:3 (57.1%) vs M1!=M2 248:202 (55.1%, Fisher p=1; matched(p,0,r2) 2/4=50.0% vs 62.5% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=9, ey->y_only=18, other=5 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:2:1 (M!= 34.1%) | STARS:10:1 (M!= 82.5%) | HERBAL_B:0:0 (M!= 28.6%) | PHARMA_COSMO:0:0 (M!= 51.5%)
+    STRAT o->qo  HAND: H2:2:1 (M!= 39.2%) | H3:10:1 (M!= 82.5%)
+    STRAT ey->y  SEC : BALNEO:3:2 (M!= 57.9%) | STARS:17:1 (M!= 54.9%) | HERBAL_B:1:0 (M!= 59.0%) | PHARMA_COSMO:0:0 (M!= 77.5%)
+    STRAT ey->y  HAND: H2:3:2 (M!= 59.3%) | H3:17:1 (M!= 54.9%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_A | BODY_ONLY pl[1:] | ALL_CORES]
+    o -> qo     | M1==M2: 2014:1939 ( 50.9%, binom p=0.2392) | M1!=M2(all ALL_CORES): 8276:7690 ( 51.8%, Fisher p=0.3196) | M1!=M2(allW):  51.8% (Fisher p=0.3196)
+      matched (p,r1,r2) [3612/3953 pairs]: obs= 50.1% vs null= 51.2% (z=-2.06, p=488/500) | 100%-cov (p/sec,r1,r2): obs= 50.9% vs null= 51.1% (z=-0.25, p=294/500)
+      1-vote/(para,core): 99:99 (tie=15, binom p=1, Fisher vs M!=M2 p=0.6171) | top_dn_cores=[k(1650), t(291), ke(18), l(11)]
+    ey/edy -> y | M1==M2: 326:266 ( 55.1%, binom p=0.01524) | M1!=M2(all ALL_CORES): 8024:7115 ( 53.0%, Fisher p=0.3344) | M1!=M2(allW):  53.0% (Fisher p=0.3344)
+      matched (p,r1,r2) [573/592 pairs]: obs= 54.6% vs null= 53.4% (z=+0.91, p=101/500) | 100%-cov (p/sec,r1,r2): obs= 55.1% vs null= 53.1% (z=+1.41, p=42/500)
+      1-vote/(para,core): 50:56 (tie=1, binom p=0.6274, Fisher vs M!=M2 p=0.2423) | top_dn_cores=[k(128), sh(78), ch(70), kech(12)]
+    FIRST(0)->BODY | o->qo: M1==M2 590:822 (41.8%) vs M1!=M2 4752:4785 (49.8%, Fisher p=1.836e-08; matched(p,0,r2) 570/1359=41.9% vs 44.3% p=498/500)
+    FIRST(0)->BODY | ey->y: M1==M2 76:121 (38.6%) vs M1!=M2 3321:3635 (47.7%, Fisher p=0.01131; matched(p,0,r2) 75/194=38.7% vs 47.1% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=26, o->qo_only=1988, ey->y_only=300, other=2154 | strict 2x2=[26, 14, 11, 26] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)', 'f111v:k(okedy->qoky)', 'f116r:t(oty->qotey)', 'f116r:k(okey->qoky)']
+    STRAT o->qo  SEC : BALNEO:1311:1108 (M!= 44.3%) | STARS:581:714 (M!= 62.8%) | HERBAL_B:45:35 (M!= 53.2%) | PHARMA_COSMO:77:82 (M!= 51.0%)
+    STRAT o->qo  HAND: H2:1418:1213 (M!= 45.4%) | H3:583:717 (M!= 62.7%)
+    STRAT ey->y  SEC : BALNEO:249:218 (M!= 51.5%) | STARS:65:30 (M!= 60.5%) | HERBAL_B:9:8 (M!= 52.0%) | PHARMA_COSMO:3:10 (M!= 57.0%)
+    STRAT ey->y  HAND: H2:259:230 (M!= 51.5%) | H3:64:30 (M!= 60.3%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_A | INTERIOR pl[1:-1] | ALL_CORES]
+    o -> qo     | M1==M2: 1840:1707 ( 51.9%, binom p=0.02665) | M1!=M2(all ALL_CORES): 7630:6433 ( 54.3%, Fisher p=0.01156) | M1!=M2(allW):  54.3% (Fisher p=0.01156)
+      matched (p,r1,r2) [3293/3547 pairs]: obs= 51.0% vs null= 52.4% (z=-2.39, p=496/500) | 100%-cov (p/sec,r1,r2): obs= 51.9% vs null= 52.3% (z=-0.77, p=398/500)
+      1-vote/(para,core): 84:86 (tie=10, binom p=0.9389, Fisher vs M!=M2 p=0.2159) | top_dn_cores=[k(1492), t(281), ke(17), l(8)]
+    ey/edy -> y | M1==M2: 287:242 ( 54.3%, binom p=0.05564) | M1!=M2(all ALL_CORES): 7122:6234 ( 53.3%, Fisher p=0.6894) | M1!=M2(allW):  53.3% (Fisher p=0.6894)
+      matched (p,r1,r2) [510/529 pairs]: obs= 53.7% vs null= 52.5% (z=+0.90, p=103/500) | 100%-cov (p/sec,r1,r2): obs= 54.3% vs null= 52.3% (z=+1.31, p=59/500)
+      1-vote/(para,core): 41:47 (tie=3, binom p=0.5943, Fisher vs M!=M2 p=0.2383) | top_dn_cores=[k(105), sh(76), ch(61), kech(12)]
+    FIRST(0)->BODY | o->qo: M1==M2 504:685 (42.4%) vs M1!=M2 4084:3816 (51.7%, Fisher p=2.198e-09; matched(p,0,r2) 484/1143=42.3% vs 44.5% p=488/500)
+    FIRST(0)->BODY | ey->y: M1==M2 69:111 (38.3%) vs M1!=M2 2795:3018 (48.1%, Fisher p=0.009997; matched(p,0,r2) 68/177=38.4% vs 47.7% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=19, o->qo_only=1821, ey->y_only=268, other=1900 | strict 2x2=[19, 14, 10, 25] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)', 'f111v:k(okedy->qoky)', 'f116r:t(oty->qotey)', 'f116r:k(okey->qoky)']
+    STRAT o->qo  SEC : BALNEO:1190:991 (M!= 46.9%) | STARS:547:637 (M!= 63.9%) | HERBAL_B:39:22 (M!= 56.4%) | PHARMA_COSMO:64:57 (M!= 54.5%)
+    STRAT o->qo  HAND: H2:1282:1064 (M!= 48.0%) | H3:547:636 (M!= 63.9%)
+    STRAT ey->y  SEC : BALNEO:225:198 (M!= 51.8%) | STARS:55:29 (M!= 60.1%) | HERBAL_B:4:8 (M!= 52.5%) | PHARMA_COSMO:3:7 (M!= 58.7%)
+    STRAT ey->y  HAND: H2:231:207 (M!= 52.0%) | H3:54:29 (M!= 60.1%)
+
+  [GLOBAL VERTICAL GRADIENT: CURRIER_B_IT CANON_B]
+    ALL_WORDS qo/(qo+o) | r0= 46.6%(838/1798) r1= 44.2%(779/1764) r2= 44.1%(588/1333) r3= 47.0%(405/862) r4= 45.1%(269/597) r5+= 52.4%(905/1728) LAST= 37.9%(388/1024)
+      pl[1:]   TOP/MID/BOT =  47.8%(946/1980) /  49.0%(983/2007) /  44.9%(600/1336) (BOT-TOP p=0.11) | pl[1:-1] =  47.5%(674/1419) /  52.4%(740/1412) /  50.0%(625/1249) (p=0.2)
+    ALL_WORDS y/(y+e/dy)| r0= 37.5%(525/1399) r1= 37.2%(457/1230) r2= 35.1%(330/941) r3= 36.3%(252/695) r4= 37.1%(181/488) r5+= 31.5%(507/1609) LAST= 35.9%(294/820)
+      pl[1:]   TOP/MID/BOT =  35.3%(552/1562) /  34.2%(525/1534) /  35.2%(433/1229) (BOT-TOP p=0.968) | pl[1:-1] =  33.5%(395/1178) /  35.1%(414/1180) /  33.4%(358/1071) (p=0.964)
+    V4_CORES  qo/(qo+o) | r0= 36.2%(145/401) r1= 33.7%(95/282) r2= 33.8%(66/195) r3= 31.6%(37/117) r4= 31.2%(24/77) r5+= 37.6%(79/210) LAST= 27.1%(46/170)
+      pl[1:]   TOP/MID/BOT =  33.5%(87/260) /  34.7%(93/268) /  32.3%(61/189) (BOT-TOP p=0.839) | pl[1:-1] =  31.4%(59/188) /  38.3%(67/175) /  34.6%(56/162) (p=0.569)
+    V4_CORES  y/(y+e/dy)| r0= 53.2%(190/357) r1= 59.9%(145/242) r2= 56.4%(97/172) r3= 50.4%(60/119) r4= 46.2%(36/78) r5+= 54.1%(152/281) LAST= 58.1%(97/167)
+      pl[1:]   TOP/MID/BOT =  56.2%(145/258) /  53.2%(143/269) /  51.5%(118/229) (BOT-TOP p=0.317) | pl[1:-1] =  55.2%(112/203) /  51.3%(98/191) /  50.8%(97/191) (p=0.419)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_B | BODY_ONLY pl[1:] | V4_CORES]
+    o -> qo     | M1==M2:  11:2   ( 84.6%, binom p=0.02246) | M1!=M2(all V4_CORES): 218:134 ( 61.9%, Fisher p=0.1433) | M1!=M2(allW):  51.8% (Fisher p=0.02357)
+      matched (p,r1,r2) [4/13 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 84.6% vs null= 81.1% (z=+0.50, p=275/500)
+      1-vote/(para,core): 5:1 (tie=0, binom p=0.2188, Fisher vs M!=M2 p=0.4156) | top_dn_cores=[kech(4), keo(3), keod(3), lsh(1)]
+    ey/edy -> y | M1==M2:  20:3   ( 87.0%, binom p=0.0004883) | M1!=M2(all V4_CORES): 245:182 ( 57.4%, Fisher p=0.00428) | M1!=M2(allW):  53.0% (Fisher p=0.00115)
+      matched (p,r1,r2) [4/23 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 87.0% vs null= 67.5% (z=+2.23, p=14/500)
+      1-vote/(para,core): 6:3 (tie=0, binom p=0.5078, Fisher vs M!=M2 p=0.739) | top_dn_cores=[kech(12), ecth(5), et(2), alsh(1)]
+    FIRST(0)->BODY | o->qo: M1==M2 5:0 (100.0%) vs M1!=M2 160:180 (47.1%, Fisher p=0.02423; matched(p,0,r2) 5/5=100.0% vs 76.6% p=78/500)
+    FIRST(0)->BODY | ey->y: M1==M2 5:4 (55.6%) vs M1!=M2 203:170 (54.4%, Fisher p=1; matched(p,0,r2) 2/4=50.0% vs 50.0% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=8, ey->y_only=17, other=5 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:1:1 (M!= 30.1%) | STARS:10:1 (M!= 82.2%) | HERBAL_B:0:0 (M!= 20.0%) | PHARMA_COSMO:0:0 (M!= 58.3%)
+    STRAT o->qo  HAND: H2:1:1 (M!= 38.5%) | H3:10:1 (M!= 82.2%)
+    STRAT ey->y  SEC : BALNEO:3:3 (M!= 55.6%) | STARS:17:0 (M!= 51.5%) | HERBAL_B:0:0 (M!= 61.5%) | PHARMA_COSMO:0:0 (M!= 74.5%)
+    STRAT ey->y  HAND: H2:3:3 (M!= 59.4%) | H3:17:0 (M!= 51.5%)
+
+  [MATCHED-HEIGHT M1==M2 vs M1!=M2: CURRIER_B_IT CANON_B | INTERIOR pl[1:-1] | V4_CORES]
+    o -> qo     | M1==M2:  11:2   ( 84.6%, binom p=0.02246) | M1!=M2(all V4_CORES): 203:112 ( 64.4%, Fisher p=0.2326) | M1!=M2(allW):  54.3% (Fisher p=0.04687)
+      matched (p,r1,r2) [4/13 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 84.6% vs null= 82.4% (z=+0.28, p=305/500)
+      1-vote/(para,core): 5:1 (tie=0, binom p=0.2188, Fisher vs M!=M2 p=0.6693) | top_dn_cores=[kech(4), keo(3), keod(3), lsh(1)]
+    ey/edy -> y | M1==M2:  20:2   ( 90.9%, binom p=0.0001211) | M1!=M2(all V4_CORES): 195:156 ( 55.6%, Fisher p=0.0006939) | M1!=M2(allW):  53.3% (Fisher p=0.0003289)
+      matched (p,r1,r2) [4/22 pairs]: obs=100.0% vs null=100.0% (z=+0.00, p=500/500) | 100%-cov (p/sec,r1,r2): obs= 90.9% vs null= 67.1% (z=+2.73, p=3/500)
+      1-vote/(para,core): 6:2 (tie=0, binom p=0.2891, Fisher vs M!=M2 p=0.4741) | top_dn_cores=[kech(12), ecth(5), et(2), alsh(1)]
+    FIRST(0)->BODY | o->qo: M1==M2 4:0 (100.0%) vs M1!=M2 134:138 (49.3%, Fisher p=0.1223; matched(p,0,r2) 4/4=100.0% vs 70.9% p=82/500)
+    FIRST(0)->BODY | ey->y: M1==M2 3:4 (42.9%) vs M1!=M2 159:149 (51.6%, Fisher p=0.7166; matched(p,0,r2) 1/3=33.3% vs 33.3% p=500/500)
+    COUPLING (same pair) | both_dn(o->qo & ey->y)=3, o->qo_only=8, ey->y_only=17, other=4 | strict 2x2=[3, 0, 0, 0] | ex=['f111r:kech(okechedy->qokeechy)', 'f111r:kech(okechedy->qokechy)', 'f111v:kech(okechedy->qokeechy)']
+    STRAT o->qo  SEC : BALNEO:1:1 (M!= 33.3%) | STARS:10:1 (M!= 82.4%) | HERBAL_B:0:0 (M!= 28.6%) | PHARMA_COSMO:0:0 (M!= 51.5%)
+    STRAT o->qo  HAND: H2:1:1 (M!= 38.5%) | H3:10:1 (M!= 82.4%)
+    STRAT ey->y  SEC : BALNEO:3:2 (M!= 55.1%) | STARS:17:0 (M!= 51.5%) | HERBAL_B:0:0 (M!= 40.9%) | PHARMA_COSMO:0:0 (M!= 81.2%)
+    STRAT ey->y  HAND: H2:3:2 (M!= 58.2%) | H3:17:0 (M!= 51.5%)
+
+=========================================================================================================
+=== PART 2: 4 REVERSIBLE (200/200 RT, ZERO SAT) ABUGIDA & BIFOLIO-DRIFT 15th-c LATIN ENCODERS ===
+
+=== PART 2.1: ROUND-TRIP VERIFICATION (200/200 AUTHENTIC 15th-c LATIN PASSAGES EACH) ===
+  LATIN_ABUGIDA_CV_SYL      : 200/200 EXACT RT | sample=['lchtchey', 'dshey', 'qoyol', 'lchedy', 'lar', 'ychy']
+  LATIN_WORD_CONSKEL_VOWEL  : 200/200 EXACT RT | sample=['peeefedy', 'choredy', 'lkchtkedy', 'peeechedy', 'ltedy', 'ochoshchedy']
+  LATIN_2CONS_PAIR_ABUGIDA  : 200/200 EXACT RT | sample=['yal', 'eesol', 'lchtchar', 'oalchey', 'qosheey', 'sey']
+  BIFOLIO_DRIFT_HOMOPHONE   : 200/200 EXACT RT | sample=['shchchefedy', 'qophedy', 'chkokkshedy', 'oshchchokedy', 'aiinedy', 'okchopedy']
+  Generated LATIN_ABUGIDA_CV_SYL      : {'lat_words_per_tok': 0.343, 'lat_chars_per_tok': 2.0, 'vocab_types': 1437}
+  Generated LATIN_WORD_CONSKEL_VOWEL  : {'lat_words_per_tok': 1.0, 'lat_chars_per_tok': 5.81, 'vocab_types': 7567}
+  Generated LATIN_2CONS_PAIR_ABUGIDA  : {'lat_words_per_tok': 0.509, 'lat_chars_per_tok': 2.99, 'vocab_types': 5333}
+  Generated BIFOLIO_DRIFT_HOMOPHONE   : {'lat_words_per_tok': 1.0, 'lat_chars_per_tok': 5.81, 'vocab_types': 12782}
+
+=== PART 2.2: 9-WALL ENVELOPE + E->P SEAM (REAL B vs 4 NEW LATIN ENCODERS) ===
+  REAL_CURRIER_B_ZL          | h2=2.00b | TTR=0.493 Hap=67.9% H= 9.79 inMI=3510 | R3=+7.17pp | XFol= +4.0 | PB_ex=1.15x( +7.9) PB_bd=1.17x( +8.1) | IB=1.08x( +3.3) | EP= 249/ 17(15.0x)
+  REAL_CURRIER_B_IT          | h2=2.00b | TTR=0.502 Hap=67.1% H= 9.85 inMI=3521 | R3=+6.58pp | XFol= +2.4 | PB_ex=1.16x( +6.1) PB_bd=1.19x( +8.8) | IB=1.06x( +2.8) | EP= 234/ 16(14.5x)
+  LATIN_ABUGIDA_CV_SYL       | h2=1.90b | TTR=0.376 Hap=29.4% H= 8.74 inMI=3390 | R3=+33.31pp | XFol= +4.2 | PB_ex=1.19x(+11.0) PB_bd=1.15x( +6.8) | IB=1.02x( +1.0) | EP=  78/ 61(1.3x)
+  LATIN_WORD_CONSKEL_VOWEL   | h2=2.04b | TTR=0.629 Hap=63.4% H=10.90 inMI=1256 | R3=+12.56pp | XFol=+22.9 | PB_ex=1.40x(+16.8) PB_bd=1.48x(+16.2) | IB=1.03x( +0.6) | EP=  24/  4(5.9x)
+  LATIN_2CONS_PAIR_ABUGIDA   | h2=2.34b | TTR=0.677 Hap=46.1% H=11.12 inMI=4161 | R3=+30.33pp | XFol= +9.0 | PB_ex=1.29x( +8.3) PB_bd=1.25x(+10.7) | IB=0.99x( -0.7) | EP=  89/ 26(3.5x)
+  BIFOLIO_DRIFT_HOMOPHONE    | h2=1.97b | TTR=0.801 Hap=78.4% H=12.66 inMI=1066 | R3=+1.00pp | XFol=+12.2 | PB_ex=1.36x(+11.1) PB_bd=1.44x(+18.4) | IB=1.33x(+10.7) | EP=  31/  2(17.7x)
+
+=== PART 2.3: CRYPTANALYTIC DISTINGUISHABILITY (coreMI_lag1/lag2, K3, STEP4) ===
+  REAL_CURRIER_B_ZL          | coreMI_lag1=+108.7mb (raw 233.6) | coreMI_lag2=+24.3mb (raw 162.9) | K3=1.39 (bg=2.8%/k4=2.0%) | STEP4=0/15
+  REAL_CURRIER_B_IT          | coreMI_lag1=+104.2mb (raw 228.7) | coreMI_lag2=+25.0mb (raw 163.6) | K3=1.42 (bg=2.7%/k4=1.9%) | STEP4=0/13
+  LATIN_ABUGIDA_CV_SYL       | coreMI_lag1=+233.0mb (raw 269.4) | coreMI_lag2=+69.8mb (raw 110.3) | K3=2.56 (bg=21.6%/k4=8.4%) | STEP4=113/426
+  LATIN_WORD_CONSKEL_VOWEL   | coreMI_lag1=+214.3mb (raw 324.5) | coreMI_lag2=+101.8mb (raw 221.3) | K3=6.08 (bg=13.0%/k4=2.1%) | STEP4=14/115
+  LATIN_2CONS_PAIR_ABUGIDA   | coreMI_lag1=+288.0mb (raw 429.6) | coreMI_lag2=+64.9mb (raw 223.8) | K3=2.37 (bg=25.1%/k4=10.6%) | STEP4=64/197
+  BIFOLIO_DRIFT_HOMOPHONE    | coreMI_lag1=+51.3mb (raw 155.9) | coreMI_lag2=+29.1mb (raw 140.8) | K3=5.20 (bg=2.4%/k4=0.5%) | STEP4=0/1
+
+=== PART 2.4: CANONICAL (CANON_A) BODY_ONLY LAG>=3 V0 -> V4 & 4-WAY PROFILE ===
+  REAL_CURRIER_B_ZL          ALL     | V0=1.108x | V4=1.273x( 506/397.6, z=+6.2, d=+0.164x, p= 0/30) | EX=1.27 DP=1.34 DE=1.32 DPE=1.19
+  REAL_CURRIER_B_ZL          LAG_GE3 | V0=0.986x | V4=1.264x( 273/216.0, z=+3.4, d=+0.277x, p= 0/30) | EX=1.18 DP=1.13 DE=1.39 DPE=1.29
+  REAL_CURRIER_B_IT          ALL     | V0=1.106x | V4=1.226x( 437/356.3, z=+3.6, d=+0.121x, p= 2/30) | EX=1.18 DP=1.36 DE=1.28 DPE=1.18
+  REAL_CURRIER_B_IT          LAG_GE3 | V0=0.978x | V4=1.177x( 222/188.6, z=+1.6, d=+0.199x, p= 1/30) | EX=1.07 DP=1.01 DE=1.30 DPE=1.25
+  LATIN_ABUGIDA_CV_SYL       ALL     | V0=1.220x | V4=1.364x(   8/  5.9, z=+0.8, d=+0.143x, p=11/30) | EX=2.31 DP=1.58 DE=2.73 DPE=0.67
+  LATIN_ABUGIDA_CV_SYL       LAG_GE3 | V0=1.141x | V4=1.875x(   6/  3.2, z=+1.6, d=+0.734x, p= 3/30) | EX=2.86 DP=4.62 DE=2.00 DPE=0.64
+  LATIN_WORD_CONSKEL_VOWEL   ALL     | V0=1.392x | V4=1.460x(1219/834.7, z=+16.8, d=+0.068x, p= 0/30) | EX=1.55 DP=1.54 DE=1.33 DPE=1.13
+  LATIN_WORD_CONSKEL_VOWEL   LAG_GE3 | V0=1.107x | V4=1.193x( 508/425.9, z=+5.2, d=+0.086x, p= 0/30) | EX=1.28 DP=1.12 DE=1.39 DPE=1.10
+  LATIN_2CONS_PAIR_ABUGIDA   ALL     | V0=1.265x | V4=1.109x(1810/1632.2, z=+4.8, d=-0.156x, p=30/30) | EX=1.39 DP=1.17 DE=1.03 DPE=1.01
+  LATIN_2CONS_PAIR_ABUGIDA   LAG_GE3 | V0=1.043x | V4=1.055x( 916/868.5, z=+1.7, d=+0.012x, p=12/30) | EX=1.10 DP=1.12 DE=1.06 DPE=1.02
+  BIFOLIO_DRIFT_HOMOPHONE    ALL     | V0=1.315x | V4=1.354x(1271/939.0, z=+17.1, d=+0.038x, p= 6/30) | EX=1.34 DP=1.34 DE=1.41 DPE=1.36
+  BIFOLIO_DRIFT_HOMOPHONE    LAG_GE3 | V0=1.006x | V4=1.116x( 545/488.6, z=+3.0, d=+0.110x, p= 1/30) | EX=1.04 DP=1.12 DE=1.20 DPE=1.17
+
+=== PART 2.5: CANONICAL (CANON_A) 6-LEVEL SPATIAL SCALE LADDER (S1..S6, BODY_ONLY) ===
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_ZL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.715x V4=2.052x | EX=2.41x DP=1.84x DE=1.72x DPE=2.23x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.573x V4=1.489x | EX=1.71x DP=1.44x DE=1.37x DPE=1.44x
+    S3_SAME_LEAF_RV           | V0=1.264x V4=1.266x | EX=1.28x DP=1.25x DE=1.28x DPE=1.23x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.150x V4=1.255x | EX=1.33x DP=1.36x DE=1.21x DPE=1.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.768x V4=0.757x | EX=0.72x DP=0.60x DE=0.79x DPE=0.81x
+
+  [SPATIAL SCALE LADDER: REAL_CURRIER_B_IT CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.753x V4=1.777x | EX=2.14x DP=1.35x DE=1.64x DPE=1.74x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.594x V4=1.460x | EX=1.69x DP=1.26x DE=1.38x DPE=1.39x
+    S3_SAME_LEAF_RV           | V0=1.273x V4=1.276x | EX=1.31x DP=1.18x DE=1.28x DPE=1.27x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.152x V4=1.210x | EX=1.34x DP=1.26x DE=1.19x DPE=1.07x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.765x V4=0.779x | EX=0.76x DP=0.60x DE=0.82x DPE=0.80x
+
+  [SPATIAL SCALE LADDER: LATIN_ABUGIDA_CV_SYL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.474x V4=8.825x | EX=22.19x DP=23.77x DE=5.84x DPE=2.47x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.146x V4=2.441x | EX=4.30x DP=4.60x DE=0.00x DPE=2.39x
+    S3_SAME_LEAF_RV           | V0=1.084x V4=0.894x | EX=1.57x DP=2.25x DE=0.83x DPE=0.35x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.054x V4=0.387x | EX=1.70x DP=0.00x DE=0.45x DPE=0.19x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.848x V4=0.569x | EX=0.72x DP=0.33x DE=0.82x DPE=0.51x
+
+  [SPATIAL SCALE LADDER: LATIN_WORD_CONSKEL_VOWEL CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.325x V4=2.319x | EX=2.83x DP=2.32x DE=2.22x DPE=1.68x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.764x V4=1.773x | EX=2.00x DP=1.94x DE=1.70x DPE=1.23x
+    S3_SAME_LEAF_RV           | V0=1.397x V4=1.241x | EX=1.41x DP=1.25x DE=1.28x DPE=0.98x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=0.976x V4=1.040x | EX=1.01x DP=1.02x DE=1.08x DPE=1.08x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.490x V4=0.648x | EX=0.51x DP=0.54x DE=0.77x DPE=0.95x
+
+  [SPATIAL SCALE LADDER: LATIN_2CONS_PAIR_ABUGIDA CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=1.508x V4=1.156x | EX=1.66x DP=1.49x DE=1.12x DPE=0.98x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.310x V4=1.125x | EX=1.46x DP=1.33x DE=1.06x DPE=1.04x
+    S3_SAME_LEAF_RV           | V0=1.070x V4=1.036x | EX=1.17x DP=1.07x DE=1.04x DPE=1.00x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.051x V4=1.020x | EX=1.07x DP=1.07x DE=1.04x DPE=0.99x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.705x V4=0.908x | EX=0.64x DP=0.78x DE=0.97x DPE=0.97x
+
+  [SPATIAL SCALE LADDER: BIFOLIO_DRIFT_HOMOPHONE CANON_A] (norm to S5_DIFF_BIF_SAME_SEC = 1.000x)
+    S1_SAME_PARA_LAG3         | V0=2.443x V4=2.721x | EX=2.82x DP=2.75x DE=2.87x DPE=2.47x
+    S2_SAME_FOL_DIFF_PARA     | V0=1.968x V4=2.185x | EX=2.36x DP=2.25x DE=1.99x DPE=1.92x
+    S3_SAME_LEAF_RV           | V0=1.576x V4=1.631x | EX=1.74x DP=1.72x DE=1.18x DPE=1.49x
+    S4_SAME_BIFOLIO_DIFF_LEAF | V0=1.202x V4=1.205x | EX=1.19x DP=1.25x DE=1.23x DPE=1.11x
+    S5_DIFF_BIF_SAME_SEC      | V0=1.000x V4=1.000x | EX=1.00x DP=1.00x DE=1.00x DPE=1.00x
+    S6_DIFF_SECTION           | V0=0.473x V4=0.490x | EX=0.42x DP=0.46x DE=0.56x DPE=0.59x
+
+Done in 35.6s.

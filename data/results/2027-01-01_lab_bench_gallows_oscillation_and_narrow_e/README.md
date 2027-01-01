@@ -1,0 +1,46 @@
+# Forensic oscillation Bench (ch/sh) <-> Gallows (k/t/qo) (L4b -> L5a -> L5b) and 3 narrow-E (~1 bit) oscillation encoders of 15th-century Latin
+
+```toml
+date = "2027-01-01"
+name = "lab_bench_gallows_oscillation_and_narrow_e"
+family = "astrolab_lab"
+what = "Part 1: autocorrelation Bench <-> Gallows (lag = 1..4) and surrogates L4b -> L5a -> L5b -> REAL B (ZL & IT, no full M -> M table) (cell bench-gallows-nonmarkov-oscillation-and-l5-residual, open, signature). Part 2: 3 reversible (200/200 RT, 0 SAT, 0% CANON_A leak) narrow-E (~1 bit) + active top-40 B<->G encoders of 15th-century Latin (Egerton 747 + Trotula + De Balneis, folded17) over 961 real B cores (cell latin-narrow-1bit-e-and-active-bg-oscillation-wheel, proposed for exclusion)."
+question = "Is the in-line oscillation between bench (ch/sh) and gallows (k/t/qo) in Currier B non-Markov, does it survive stratification, and does any of the encoders NARROW_1BIT_E_ABBREV_OSC, NARROW_1BIT_E_ALT_2DISC_RT or NARROW_1BIT_E_MORPHEME_OSC_RT reproduce it together with the 19-metric scorecard?"
+measure = "Part 1: lags 1..4 of BG_r with the log-odds ratio, against line shuffle (netSh), against 5x L4b (netL4), against the 1-step Markov r1^2 and the 3-state Markov 3stMk; stratification by section and hand; cumulative surrogates L4b -> L5a (osc_w=1.20) -> L5b (tpch_w=1.5/2.0). Part 2: the full 19-metric scorecard."
+null = "Line shuffle (line-shuf), 5x L4b, 1-step Markov r1^2 and 3-state Markov."
+control = "All 3 encoders 200/200 RT, 0 SAT, 0% CANON_A leak."
+script = "data/results/2027-01-01_lab_bench_gallows_oscillation_and_narrow_e/machine.py"
+verdict = "no"
+result = "Part 1: strong non-Markov period-2 in-line oscillation in Currier B (STRICT BODY_ONLY ZL / IT): lag=1 r = -0.1535 / -0.1542, lag=2 r = +0.1312 / +0.1381 (4.5-4.7x stronger than the 1-step Markov r1^2, netL4 = +0.0771 / +0.0792), lag=4 jumps back above lag=3 (r = +0.0748 / +0.0677); holds in all main sections and hands; surrogate L5b hits LAG>=3 d=+0.224x and Part 1B 48.9% but leaves a hard residual in word collocations; Part 2: none of the 3 narrow-E encoders passes the scorecard (paired (B,G) doublets trigger PPMI-SVD +0.028; 2-disc leaks break the Markov shielding, M|M,E-E=+288.6mb; the morpheme split gives M|M,E-E=+453.8mb); the encoder cell is proposed for exclusion."
+facts = []
+scripts = ["data/results/2027-01-01_lab_bench_gallows_oscillation_and_narrow_e/machine.py"]
+files = ["data/results/2027-01-01_lab_bench_gallows_oscillation_and_narrow_e/run.txt"]
+data_in_git = true
+filled = "1 Jan 2027"
+```
+
+Imported from the astrolab lab (run runs/neon_astrolab/2027-01-01_bench_gallows_oscillation_and_narrow_e), author neon_astrolab, 1 Jan 2027. A measurement, not reviewed; no fact code. Translated from Czech. It also loads code of other lab runs by their lab paths (`runs/...`): `2027-01-01_em_seam_anatomy_and_chain_pme`, `2027-01-01_l4_para_null_and_dual_channel_me`, `2027-01-01_residual_anatomy_and_abbrev_latin`; it does not run standalone from this folder. Mixed result: the encoder cell is proposed for exclusion (verdict `no`); the oscillation cell stays open.
+
+**Cell:** `bench-gallows-nonmarkov-oscillation-and-l5-residual` (`open`, signature) + `latin-narrow-1bit-e-and-active-bg-oscillation-wheel` (`proposed_exclude`, `f66r.51, f66r.54, f85r1.3, f85r1.24`)
+
+## Part 1: Autocorrelation `Bench <-> Gallows` (`lag = 1..4`) and surrogates `L4b -> L5a -> L5b -> REAL B` (`ZL` & `IT`, 0 full `M->M` table)
+- **A strong non-Markov period-2 in-line oscillation in Currier B (`STRICT BODY_ONLY`, `ZL / IT`; equally `ALL_LINE` and `BROAD`):**
+  - `lag=1`: `r = -0.1535 / -0.1542` (`LOR = -0.819 / -0.824`), above line-shuf `netSh = -0.1607 / -0.1653`, above `5x L4b` `netL4 = -0.0420 / -0.0666` (the `L4b` seam itself carries 57-73 % of `lag=1`).
+  - **`lag=2` (4.5-4.7x stronger than the 1-step Markov `r1^2 = +0.026/+0.027`, 11-12x above the 3-state `3stMk = +0.011`):** `r = +0.1312 / +0.1381` (`LOR = +0.609 / +0.637`, `netSh = +0.1210 / +0.1223`, **`netL4 = +0.0771 / +0.0792`**, larger in absolute value than `netL4(1)`!).
+  - `lag=3`: `r = +0.0380 / +0.0484` (`netL4 = +0.0178 / +0.0098`, positive, not negative). **`lag=4` jumps back ABOVE `lag=3`:** `r = +0.0748 / +0.0677` (`LOR = +0.351 / +0.316`, `netSh = +0.0549 / +0.0485`, `netL4 = +0.0379 / +0.0266`, ~70x above `r1^4`). After dropping `O` (`BODY_BG_COMP`) `L1` falls to `-0.068/-0.063`, but `L2=+0.105/+0.110` and `L4=+0.082/+0.088` hold.
+  - **Stratification:** holds in all main sections and hands (`ZL/IT`): `BALNEO` (`L1 -0.188/-0.189, L2 +0.148/+0.159, L4 +0.107/+0.078`), `STARS` (`-0.138/-0.141, +0.110/+0.113, +0.067/+0.065`), `HERBAL_B` (`-0.172/-0.155, +0.182/+0.182`), `H2` (`-0.186, +0.144/+0.156`) and `H3` (`-0.135/-0.138, +0.099/+0.103`).
+- **Cumulative surrogates `L4b -> L5a (+1 scalar osc_w=1.20) -> L5b (+line t/pch, tpch_w=1.5/2.0)` (`ZL / IT`, 0 `M->M` table):**
+  - `L5a` hits `BG_r(L1,L2)` (`-0.154/+0.123` ZL, `-0.186/+0.111` IT) at a null `PPMI-SVD` (`-0.012..-0.002`). `L5b` moves `TOP60 coreMI1_netLn` from `54.3/54.4%` to **`66.9/60.5%`** (`+61.3/+51.1` vs `+91.7/+84.5mb`), **`core_Dir_opt` from `20/10%` to `42/34%`** (`+16.2/+11.5` vs `+38.5/+33.8mb`), **`coreMI2` from `29/5%` to `37/36%`** (`+9.9/+8.6` vs `+26.8/+24.1mb`), hits `LAG>=3 d=+0.224x (p=0/12)` and Part 1B `48.9% (+0.4pp)` and **completely erases `(t,t)` and `(pch,pch)` from the top-10 residuals**.
+  - **The remaining hard residual above `L5b` (`58-66% core_Dir`, `63-64% coreMI2`, `dH_w7(sm) = -23.7/-26.5mb` vs `+83.7/+63.4mb`, `EP = 143/130` vs `249/234`):** `(k,k) +77.2/+60.0` and `(ch,ch) +24.6/+23.4` (the uniform `1/osc_w` overdamped `qok-->qok-`) and concrete word collocations in both `ZL` and `IT`: `(shedy, qokaiin) +8.2/+7.4`, `(qokain, chckhy) +6.8/+8.0 (5.0x IT)`, `(chedy, qol) +7.0/+7.4`, `(qokal/qokar, shedy) +8.0..+5.6`, `(chedy, qokain/qokeey) +6.4..+5.8`, `(sheedy, qokeedy) +6.0/+7.2 (5.0x IT)`.
+
+## Part 2: 3 reversible (`200/200` RT, 0 SAT, 0 % `CANON_A` leak) narrow-`E` (`~1 bit`) + active top-40 `B<->G` encoders of 15th-century Latin
+- **Scope:** authentic 15th-century Latin (`Egerton 747 + Trotula + De Balneis`, `folded17`) over 961 real B cores, without a static lock of the top-40 words (an active `L1` seam + `B<->G` oscillation on all words). The conclusion holds strictly for these 3 encoders (not generally about the literal `f57v`).
+- **Results on the full 19-metric scorecard (all 3 fail):**
+  1. **`NARROW_1BIT_E_ABBREV_OSC`** (*`LOSSY_ABBREV_BOUND` on raw Latin; `200/200` RT on `1,779` stems + a 1-bit `K_E=2` `E|M`*, `852` M, `5,730` types): fixes `Part 1B P(E=E)=45.4%`, `OOV=21.3%`, `I(P;E|M)=193mb`, `coreMI1_netLn=+81.0mb`, `M|M,E-E=+6.2mb`, `P!='' M|P,E-P=0.0mb`, `LAG>=3 d=+0.147x (p=0/25, DE=1.32>EX=1.29)`, `S1..S6` - but **paired `(B,G)` doublets on the top-64 stems immediately trigger `BOTH/LEFT/RIGHT PPMI-SVD (+0.028/+0.028/+0.028)`**, `K_E=2` knocks down `H(E)=3.23b`, and `EP=110/5, P=='' head|E=+64.6mb, BWD E|M=+0.4mb`, `TTR=0.678, Hap=50.8%, H=11.16b, h2=2.23b, PB=1.47/1.55x, IB=1.20x, R3=+2.60pp, K3=7.72, dH_w7(sm)=-62.1mb, AA=0.06%` fall.
+  2. **`NARROW_1BIT_E_ALT_2DISC_RT`** (*losslessly `200/200` RT on raw Latin*, 2 alternating discs `B<->G`, `632` M, `2,786` types): hits `TTR=0.496, H=9.44b, h2=2.09b, IB=1.07x, R3=+8.65pp` and `BG_BODY (L1=-0.119, L2=+0.111, L3=-0.072, L4=+0.101)` - but 2-word leaks **break the Markov shielding (`M|M,E-E=+288.6mb, P!='' M|P,E-P=+21.4mb, coreMI1=+547mb, coreMI2=+391mb, core_Dir=+461mb`)**, set off `BOTH/LEFT/RIGHT PPMI-SVD (+0.134/+0.102/+0.083)`, knock down the dictionary (`OOV=8.3%, Hap=32.7%, H(E)=2.81b`), reverse `LAG>=3 (d=-0.061x)` and `EP=83/6, Part 1B 65.8%, S2..S4 DE/DPE=0.97-0.98x` fall.
+  3. **`NARROW_1BIT_E_MORPHEME_OSC_RT`** (*losslessly `200/200` RT on raw Latin*, `855` morphemes, `852` M, `4,268` types, `K_E=3` `E|M`): losslessly breaks the type floor (`4,268`, `OOV=14.6%`), hits `PB=1.20x, I(P;E|M)=140mb, dH(P|M-1)=+57.3mb, Part 1B 37.8%` - but the neighbouring `(stem, ending)` morphemes **break `M|M,E-E=+453.8mb` (`core_Dir=+766.7mb, coreMI1=+252.6mb, R3=+12.5pp`)**, set off `PPMI-SVD (+0.126/+0.100/+0.120)`, flatten `S2..S4 (1.09->1.04x)` and `LAG>=3 (d=+0.025x)` and `TTR=0.687, Hap=44.8%, H(E)=3.11b, EP=90/5, P=='' head|E=+52.0mb, dH_w7(sm)=-57.1mb` fall.
+
+## Forced condition onward (3 sharp limits)
+- **(1) The in-line oscillation `B<->G` in B is non-Markov (`L2 >> r1^2`, `L4 > L3`), but it is NOT a `K=2` homophonic switching of cores:** even 64 paired `(B,G)` cores immediately set off `PPMI-SVD (+0.028..+0.134)` (null in B and in `L5b`).
+- **(2) A multi-word lossless division of Latin (`2-disc` leaks and the `855`-morpheme decomposition) breaks the `5,374`-type floor only at the price of destroying `M|M,E-E` (`+289..+454mb` vs B `+4.9/+3.2mb`) and `PPMI-SVD`.**
+- **(3) An independent `E_{t-1}` with a seam only onto `P_t` leaves `BWD E|M = +0.4..+16.6mb` and `P=='' head|E = +52..+65mb` (vs B `+126/+115mb` and `+230/+207mb`, `EP=249`) and with `K_E=2..3` knocks down `H(E)=2.8-3.2b` (vs `4.04b`):** the seam in B binds `E_{t-1}` directly with `head(M_t)` (not just `P_t`) and the rest above `L5b` is carried by concrete word collocations (`shedy qokaiin`, `qokain chckhy`, `chedy qol`, `qokar shedy`).

@@ -1,0 +1,111 @@
+=== 1. REVERSIBLE wheel_vm CARD CHECK ===
+  card=f57v-2d-axes-map: 200/200 unique RT
+
+=== 2. CALIBRATED PLANTS ON EXACT f57v GEOMETRY ===
+
+=== PLANT_HALF_SPLIT (ee in f-half, end_y in p-half) (items=109: R1=48 R3=28 R4=33) ===
+  [A. R2 180-deg f-HALF(Q0+Q1) vs p-HALF(Q2+Q3), 2000x within-ring perm]:
+    has_ee    : f-half=40/61 (0.66) vs p-half= 4/48 (0.08) | diff=+0.572 | p_2s=   0/2000 <-- SIG
+    end_y     : f-half= 3/61 (0.05) vs p-half=30/48 (0.62) | diff=-0.576 | p_2s=   0/2000 <-- SIG
+  [B. FREE-ANGLE CIRCULAR RAYLEIGH R1 (unimodal) & R2 (180-deg pairs), 2000x within-ring perm]:
+    has_ee     (n=44): R1=0.550 @ 42.6d (p=   0) | R2_180=0.079 @  0.3d (p=1311) <-- SIG_R1
+    end_y      (n=33): R1=0.462 @207.7d (p=   1) | R2_180=0.062 @151.2d (p=1680) <-- SIG_R1
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (ALL ITEMS, n=109), 2000x cross-ring perm]:
+    has_ee    : R1=16/48(0.33) R3=15/28(0.54) R4=13/33(0.39) | chi2= 3.03 p= 441/2000
+    end_y     : R1=15/48(0.31) R3= 6/28(0.21) R4=12/33(0.36) | chi2= 1.64 p= 968/2000
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (WORDS ONLY, n=55), 2000x cross-ring perm]:
+    has_ee    : R1= 9/30(0.30) R3= 8/18(0.44) R4= 1/ 7(0.14) | chi2= 2.31 p= 697/2000
+    end_y     : R1= 9/30(0.30) R3= 5/18(0.28) R4= 5/ 7(0.71) | chi2= 4.85 p= 201/2000
+
+=== PLANT_RING_SPEC (end_y in R1, ee in R3) (items=109: R1=48 R3=28 R4=33) ===
+  [A. R2 180-deg f-HALF(Q0+Q1) vs p-HALF(Q2+Q3), 2000x within-ring perm]:
+    has_ee    : f-half=17/61 (0.28) vs p-half=10/48 (0.21) | diff=+0.070 | p_2s=1686/2000
+    end_y     : f-half=19/61 (0.31) vs p-half=19/48 (0.40) | diff=-0.084 | p_2s=2000/2000
+  [B. FREE-ANGLE CIRCULAR RAYLEIGH R1 (unimodal) & R2 (180-deg pairs), 2000x within-ring perm]:
+    has_ee     (n=27): R1=0.125 @ 45.2d (p=1199) | R2_180=0.056 @ 14.2d (p=1623)
+    end_y      (n=38): R1=0.098 @113.6d (p= 787) | R2_180=0.035 @ 73.5d (p=1809)
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (ALL ITEMS, n=109), 2000x cross-ring perm]:
+    has_ee    : R1= 2/48(0.04) R3=21/28(0.75) R4= 4/33(0.12) | chi2=51.68 p=   0/2000 <-- SIG
+    end_y     : R1=34/48(0.71) R3= 2/28(0.07) R4= 2/33(0.06) | chi2=48.88 p=   0/2000 <-- SIG
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (WORDS ONLY, n=55), 2000x cross-ring perm]:
+    has_ee    : R1= 2/30(0.07) R3=13/18(0.72) R4= 0/ 7(0.00) | chi2=27.38 p=   0/2000 <-- SIG
+    end_y     : R1=22/30(0.73) R3= 0/18(0.00) R4= 1/ 7(0.14) | chi2=27.36 p=   0/2000 <-- SIG
+
+=== 3. REAL PHYSICAL WHEEL f57v ===
+
+=== REAL f57v (R1+R3+R4, written items) (items=109: R1=48 R3=28 R4=33) ===
+  [A. R2 180-deg f-HALF(Q0+Q1) vs p-HALF(Q2+Q3), 5000x within-ring perm]:
+    is_word   : f-half=25/61 (0.41) vs p-half=30/48 (0.62) | diff=-0.215 | p_2s= 290/5000 <-- hint
+    unwritten : f-half= 9/61 (0.15) vs p-half= 7/48 (0.15) | diff=+0.002 | p_2s=5000/5000
+    len_ge4   : f-half=21/61 (0.34) vs p-half=26/48 (0.54) | diff=-0.197 | p_2s= 336/5000
+    has_sh    : f-half= 3/61 (0.05) vs p-half= 4/48 (0.08) | diff=-0.034 | p_2s=4076/5000
+    has_ch    : f-half= 2/61 (0.03) vs p-half= 4/48 (0.08) | diff=-0.051 | p_2s=2076/5000
+    has_ee    : f-half= 3/61 (0.05) vs p-half= 4/48 (0.08) | diff=-0.034 | p_2s=3652/5000
+    has_k     : f-half= 8/61 (0.13) vs p-half= 9/48 (0.19) | diff=-0.056 | p_2s=3642/5000
+    has_t     : f-half= 4/61 (0.07) vs p-half= 8/48 (0.17) | diff=-0.101 | p_2s= 646/5000
+    has_pf    : f-half= 6/61 (0.10) vs p-half= 3/48 (0.06) | diff=+0.036 | p_2s=3300/5000
+    end_y     : f-half=11/61 (0.18) vs p-half= 8/48 (0.17) | diff=+0.014 | p_2s=4960/5000
+    end_ol    : f-half= 2/61 (0.03) vs p-half= 0/48 (0.00) | diff=+0.033 | p_2s=3060/5000
+    end_al    : f-half= 1/61 (0.02) vs p-half= 8/48 (0.17) | diff=-0.150 | p_2s=  68/5000 <-- SIG
+    end_ar    : f-half= 4/61 (0.07) vs p-half= 3/48 (0.06) | diff=+0.003 | p_2s=5000/5000
+    end_am    : f-half= 1/61 (0.02) vs p-half= 1/48 (0.02) | diff=-0.004 | p_2s=5000/5000
+    start_s   : f-half= 8/61 (0.13) vs p-half= 4/48 (0.08) | diff=+0.048 | p_2s=2768/5000
+    start_od  : f-half=21/61 (0.34) vs p-half=22/48 (0.46) | diff=-0.114 | p_2s=1890/5000
+  [B. FREE-ANGLE CIRCULAR RAYLEIGH R1 (unimodal) & R2 (180-deg pairs), 5000x within-ring perm]:
+    is_word    (n=55): R1=0.107 @208.1d (p=1996) | R2_180=0.031 @ 49.0d (p=4433)
+    unwritten  (n=16): R1=0.276 @ 77.9d (p=1206) | R2_180=0.154 @ 33.9d (p=3174)
+    len_ge4    (n=47): R1=0.143 @244.4d (p=1281) | R2_180=0.022 @ 57.9d (p=4801)
+    has_sh     (n= 7): R1=0.242 @260.1d (p=3362) | R2_180=0.185 @ 74.0d (p=3894)
+    has_ch     (n= 6): R1=0.563 @154.3d (p= 677) | R2_180=0.627 @155.6d (p= 381)
+    has_ee     (n= 7): R1=0.086 @238.0d (p=4777) | R2_180=0.552 @ 12.9d (p= 546)
+    has_k      (n=17): R1=0.059 @284.1d (p=4672) | R2_180=0.418 @ 44.1d (p= 136) <-- hint180
+    has_t      (n=12): R1=0.464 @179.9d (p= 369) | R2_180=0.176 @126.4d (p=3311)
+    has_pf     (n= 9): R1=0.415 @ 68.3d (p= 980) | R2_180=0.424 @ 16.2d (p= 894)
+    end_y      (n=19): R1=0.307 @128.0d (p= 741) | R2_180=0.291 @132.0d (p= 759)
+    end_ol     (n= 2): R1=0.975 @ 51.7d (p= 691) | R2_180=0.902 @ 51.7d (p=1425)
+    end_al     (n= 9): R1=0.636 @220.0d (p= 100) | R2_180=0.428 @ 58.9d (p= 877) <-- hint
+    end_ar     (n= 7): R1=0.179 @124.2d (p=4000) | R2_180=0.431 @ 46.4d (p=1364)
+    end_am     (n= 2): R1=0.107 @132.0d (p=4641) | R2_180=0.977 @ 42.0d (p= 630)
+    start_s    (n=12): R1=0.263 @ 43.8d (p=2147) | R2_180=0.303 @118.5d (p=1522)
+    start_od   (n=43): R1=0.094 @293.6d (p=3124) | R2_180=0.045 @ 10.3d (p=4303)
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (ALL ITEMS, n=109), 5000x cross-ring perm]:
+    is_word   : R1=30/48(0.62) R3=18/28(0.64) R4= 7/33(0.21) | chi2=16.22 p=   1/5000 <-- SIG
+    unwritten : R1=11/48(0.23) R3= 4/28(0.14) R4= 1/33(0.03) | chi2= 6.18 p= 205/5000 <-- hint
+    len_ge4   : R1=25/48(0.52) R3=17/28(0.61) R4= 5/33(0.15) | chi2=15.63 p=   2/5000 <-- SIG
+    has_sh    : R1= 4/48(0.08) R3= 2/28(0.07) R4= 1/33(0.03) | chi2= 0.95 p=3153/5000
+    has_ch    : R1= 2/48(0.04) R3= 4/28(0.14) R4= 0/33(0.00) | chi2= 6.24 p= 160/5000 <-- hint
+    has_ee    : R1= 3/48(0.06) R3= 3/28(0.11) R4= 1/33(0.03) | chi2= 1.49 p=2445/5000
+    has_k     : R1=11/48(0.23) R3= 4/28(0.14) R4= 2/33(0.06) | chi2= 4.27 p= 578/5000
+    end_y     : R1=10/48(0.21) R3= 4/28(0.14) R4= 5/33(0.15) | chi2= 0.70 p=3480/5000
+    end_al    : R1= 5/48(0.10) R3= 3/28(0.11) R4= 1/33(0.03) | chi2= 1.71 p=2453/5000
+    end_ar    : R1= 3/48(0.06) R3= 2/28(0.07) R4= 2/33(0.06) | chi2= 0.03 p=5000/5000
+    start_od  : R1=23/48(0.48) R3=13/28(0.46) R4= 7/33(0.21) | chi2= 6.61 p= 190/5000 <-- hint
+  [C. RING SPECIALIZATION R1 vs R3 vs R4 (WORDS ONLY, n=55), 5000x cross-ring perm]:
+    unwritten : R1=11/30(0.37) R3= 4/18(0.22) R4= 1/ 7(0.14) | chi2= 1.99 p=2065/5000
+    len_ge4   : R1=25/30(0.83) R3=17/18(0.94) R4= 5/ 7(0.71) | chi2= 2.39 p=1172/5000
+    has_sh    : R1= 3/30(0.10) R3= 1/18(0.06) R4= 1/ 7(0.14) | chi2= 0.53 p=5000/5000
+    has_ch    : R1= 2/30(0.07) R3= 4/18(0.22) R4= 0/ 7(0.00) | chi2= 3.78 p= 827/5000
+    has_ee    : R1= 3/30(0.10) R3= 3/18(0.17) R4= 1/ 7(0.14) | chi2= 0.47 p=4243/5000
+    has_t     : R1= 3/30(0.10) R3= 5/18(0.28) R4= 3/ 7(0.43) | chi2= 4.84 p= 364/5000
+    end_y     : R1= 9/30(0.30) R3= 3/18(0.17) R4= 2/ 7(0.29) | chi2= 1.10 p=3355/5000
+    end_al    : R1= 5/30(0.17) R3= 3/18(0.17) R4= 1/ 7(0.14) | chi2= 0.03 p=5000/5000
+    end_ar    : R1= 2/30(0.07) R3= 2/18(0.11) R4= 2/ 7(0.29) | chi2= 2.80 p=1451/5000
+    start_s   : R1= 6/30(0.20) R3= 0/18(0.00) R4= 0/ 7(0.00) | chi2= 5.61 p= 284/5000
+
+=== 4. CONCRETE ANATOMY OF f57v RINGS BY QUADRANT (Q0/Q1=f-half, Q2/Q3=p-half) ===
+  quarters_deg: Q0=308.6..46.2 | Q1=46.2..135.2 | Q2=135.2..219.8 | Q3=219.8..308.6
+  RING 1:
+    Q0(f) [13]: saly(316) soeos(327) ar(340) okees(347) o(352) d(355) l(10) m(13) sos(18) okey(24) defo(33) f(39) o(41)
+    Q1(f) [11]: rkedam(48) sh(57) ofol(64) sar(72) ddal(82) yty(92) s(98) y(101) daiir(108) otey(117) dshdy(127)
+    Q2(p) [12]: soefchees(183) dkals(138) oty(146) pchchy(152) a(159) r(163) opaiin(170) dal(179) karody(187) r(199) okeey(206) daram(216)
+    Q3(p) [12]: qokar(227) okal(236) okal(244) d(249) o(252) l(256) shkeal(263) dydas(275) o(282) k(286) sher(292) saiin(302)
+  RING 3:
+    Q0(f) [10]: daiin(310) otey(321) ofchey(336) shes(349) o(357) d(3) okeeod(14) l(24) o(28) lkeeol(39)
+    Q1(f) [ 7]: dkedar(56) yf(71) aros(83) s(92) y(98) chedaiin(111) k(126)
+    Q2(p) [ 6]: chety(136) x(149) deeodal(162) tchor(189) sh(201) tedar(214)
+    Q3(p) [ 5]: dal(227) daiin(248) aiin(260) otal(273) daro(285)
+  RING 4:
+    Q0(f) [10]: l(315) r(323) m(330) aiin(343) d(355) e(10) f(17) s(24) y(32) l(38)
+    Q1(f) [10]: k(47) x(55) l(62) r(70) ar(90) o(99) s(106) y(113) t(122) l(128)
+    Q2(p) [ 7]: s(137) d(146) y(153) d(162) as(169) teodar(186) otodal(213)
+    Q3(p) [ 6]: o(301) sheky(236) oteeody(259) x(275) s(282) l(286)

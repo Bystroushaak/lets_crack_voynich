@@ -1,0 +1,112 @@
+=== LITERAL DRAWN f57v WHEEL LOADED (wraparound fixed: R1:8 mid=3.075 deg, R4:7 mid=2.000 deg) ===
+  Ring 1: 51 items, 3 beaks at [309.1, 334.4, 196.3]
+  Ring 2: 68 items, 8 beaks at [329.8, 356.7, 65.2, 90.3, 155.0, 180.7, 235.5, 260.6]
+  Ring 3: 31 items, 2 beaks at [176.3, 294.0]
+  Ring 4: 36 items, 1 beaks at [307.1]
+=== CLEAN ANCHORS (f66r + f85r1): 67 lines, 640 words | REST OF B: ZL=22401, IT=22127 ===
+
+=== PART 1A: LITERAL DRAWN f57v WHOLE-ITEM CEILING ACROSS ALL 24 RING ORDERS (4 FREE RINGS, NO ANGLE LOCK) ===
+  # 1 order 3-2-1-4: clean=241/640 ( 37.7%) undo_bench=241/640 | full_B ZL= 7874/23041 ( 34.2%) IT= 7506/22755 ( 33.0%)
+  # 2 order 1-2-3-4: clean=227/640 ( 35.5%) undo_bench=227/640 | full_B ZL= 7593/23041 ( 33.0%) IT= 7217/22755 ( 31.7%) <-- DRAWN ORDER
+  # 3 order 3-2-4-1: clean=226/640 ( 35.3%) undo_bench=226/640 | full_B ZL= 7403/23041 ( 32.1%) IT= 7007/22755 ( 30.8%)
+  # 4 order 1-2-4-3: clean=223/640 ( 34.8%) undo_bench=223/640 | full_B ZL= 7687/23041 ( 33.4%) IT= 7287/22755 ( 32.0%)
+  # 5 order 3-4-1-2: clean=219/640 ( 34.2%) undo_bench=219/640 | full_B ZL= 7097/23041 ( 30.8%) IT= 6712/22755 ( 29.5%)
+  # 6 order 3-1-2-4: clean=210/640 ( 32.8%) undo_bench=210/640 | full_B ZL= 7035/23041 ( 30.5%) IT= 6646/22755 ( 29.2%)
+  #24 order 4-1-3-2: clean=174/640 ( 27.2%) | full_B ZL= 6082/23041 ( 26.4%)
+  Top missed B words even in BEST order 3-2-1-4: [('chedy', 491), ('qokeedy', 307), ('qokain', 275), ('qokedy', 274), ('qokeey', 262), ('chey', 247), ('qokaiin', 243), ('qokal', 169), ('otedy', 140), ('qol', 136), ('cheey', 134), ('chdy', 128)]
+
+=== PART 1B: LITERAL DRAWN f57v SLICING CEILING (4 FREE RINGS, DRAWN ORDER 1->2->3->4) ===
+  SLICE_A: pref4(R1)+opt(R2) + sub4(R3)+suff4(R4): clean=530/640 ( 82.8%) | full_B ZL=19198/23041 ( 83.3%) | top miss=[('shcthy', 3), ('cheedy', 3), ('cphedy', 3), ('cheey', 3), ('chees', 2), ('chekchy', 2), ('cheol', 2), ('chckhdy', 2)]
+  SLICE_B: sub4(R1)+opt(R2)  + sub4(R3)+sub4(R4) : clean=583/640 ( 91.1%) | full_B ZL=20960/23041 ( 91.0%) | top miss=[('shcthy', 3), ('chap', 1), ('cholpchd', 1), ('chcpheor', 1), ('choekeey', 1), ('tocpheey', 1), ('dairykodas', 1), ('dsholdaiir', 1)]
+
+=== PART 2: ROTATING LITERAL DRAWN 2-DISC CUTS (360 deg + 10 BEAKS) vs 60x DEALT_F57V ===
+
+--- MODE: WHOLE ---
+  [12|34 | WHOLE] best_Delta=264 deg (beak_grid=80/180):
+    FIXED_DELTA : 101/640 (15.8%) vs dealt 109.9+- 4.2 (z=-2.1, p=59/60)
+    PER_LINE    : 122/640 (19.1%) vs dealt 129.4+- 6.4 (z=-1.2, p=54/60)
+    BEAK_ALIGNED: 101/640 (15.8%) vs dealt 108.4+- 4.4 (z=-1.7, p=56/60)
+    FREE_WORD   : 123/640 (19.2%) vs dealt 134.2+- 7.7 (z=-1.5, p=56/60)
+    UNSEEN_B    : ZL= 3426/22401 (15.3%), IT= 3002/22127 (13.6%) vs dealt_ZL 3724.3
+  [1|234 | WHOLE] best_Delta=270 deg (beak_grid=75/180):
+    FIXED_DELTA : 100/640 (15.6%) vs dealt 108.8+- 4.3 (z=-2.0, p=60/60)
+    PER_LINE    : 117/640 (18.3%) vs dealt 129.6+- 5.5 (z=-2.3, p=60/60)
+    BEAK_ALIGNED: 100/640 (15.6%) vs dealt 106.7+- 4.5 (z=-1.5, p=59/60)
+    FREE_WORD   : 124/640 (19.4%) vs dealt 136.8+- 7.3 (z=-1.8, p=59/60)
+    UNSEEN_B    : ZL= 3557/22401 (15.9%), IT= 3125/22127 (14.1%) vs dealt_ZL 3760.7
+  [123|4 | WHOLE] best_Delta=328 deg (beak_grid=38/180):
+    FIXED_DELTA : 104/640 (16.2%) vs dealt 109.0+- 4.0 (z=-1.3, p=57/60)
+    PER_LINE    : 124/640 (19.4%) vs dealt 125.6+- 5.8 (z=-0.3, p=39/60)
+    BEAK_ALIGNED:  99/640 (15.5%) vs dealt 106.5+- 4.4 (z=-1.7, p=60/60)
+    FREE_WORD   : 128/640 (20.0%) vs dealt 131.0+- 7.4 (z=-0.4, p=43/60)
+    UNSEEN_B    : ZL= 3587/22401 (16.0%), IT= 3150/22127 (14.2%) vs dealt_ZL 3768.5
+  [13|24 | WHOLE] best_Delta= 30 deg (beak_grid=104/180):
+    FIXED_DELTA : 105/640 (16.4%) vs dealt 110.6+- 4.4 (z=-1.3, p=58/60)
+    PER_LINE    : 125/640 (19.5%) vs dealt 135.8+- 6.2 (z=-1.7, p=59/60)
+    BEAK_ALIGNED: 105/640 (16.4%) vs dealt 109.6+- 4.5 (z=-1.0, p=56/60)
+    FREE_WORD   : 132/640 (20.6%) vs dealt 144.7+- 8.5 (z=-1.5, p=57/60)
+    UNSEEN_B    : ZL= 3722/22401 (16.6%), IT= 3295/22127 (14.9%) vs dealt_ZL 3822.6
+
+--- MODE: SLICE ---
+  [12|34 | SLICE] best_Delta=254 deg (beak_grid=80/180):
+    FIXED_DELTA : 242/640 (37.8%) vs dealt 228.3+-17.2 (z=+0.8, p=16/60)
+    PER_LINE    : 333/640 (52.0%) vs dealt 306.4+-18.4 (z=+1.4, p= 6/60)
+    BEAK_ALIGNED: 238/640 (37.2%) vs dealt 225.3+-17.6 (z=+0.7, p=17/60)
+    FREE_WORD   : 378/640 (59.1%) vs dealt 358.2+-26.8 (z=+0.7, p=15/60)
+    UNSEEN_B    : ZL= 9377/22401 (41.9%), IT= 8938/22127 (40.4%) vs dealt_ZL 7667.0
+  [1|234 | SLICE] best_Delta= 30 deg (beak_grid=75/180):
+    FIXED_DELTA : 245/640 (38.3%) vs dealt 222.1+-15.1 (z=+1.5, p= 5/60)
+    PER_LINE    : 317/640 (49.5%) vs dealt 300.7+-16.3 (z=+1.0, p=11/60)
+    BEAK_ALIGNED: 245/640 (38.3%) vs dealt 217.6+-15.2 (z=+1.8, p= 3/60)
+    FREE_WORD   : 361/640 (56.4%) vs dealt 355.8+-22.9 (z=+0.2, p=24/60)
+    UNSEEN_B    : ZL= 8646/22401 (38.6%), IT= 8163/22127 (36.9%) vs dealt_ZL 8009.8
+  [123|4 | SLICE] best_Delta= 80 deg (beak_grid=38/180):
+    FIXED_DELTA : 262/640 (40.9%) vs dealt 238.6+-12.4 (z=+1.9, p= 2/60)
+    PER_LINE    : 330/640 (51.6%) vs dealt 313.6+-11.6 (z=+1.4, p= 3/60)
+    BEAK_ALIGNED: 242/640 (37.8%) vs dealt 229.1+-14.1 (z=+0.9, p=11/60)
+    FREE_WORD   : 370/640 (57.8%) vs dealt 373.7+-16.0 (z=-0.2, p=34/60)
+    UNSEEN_B    : ZL= 9333/22401 (41.7%), IT= 8921/22127 (40.3%) vs dealt_ZL 8660.8
+  [13|24 | SLICE] best_Delta=232 deg (beak_grid=104/180):
+    FIXED_DELTA : 262/640 (40.9%) vs dealt 240.0+-13.6 (z=+1.6, p= 2/60)
+    PER_LINE    : 343/640 (53.6%) vs dealt 327.8+-10.2 (z=+1.5, p= 2/60)
+    BEAK_ALIGNED: 262/640 (40.9%) vs dealt 236.9+-12.5 (z=+2.0, p= 1/60)
+    FREE_WORD   : 409/640 (63.9%) vs dealt 404.5+-16.1 (z=+0.3, p=28/60)
+    UNSEEN_B    : ZL= 9063/22401 (40.5%), IT= 8614/22127 (38.9%) vs dealt_ZL 8372.6
+
+=== PART 3: CALIBRATED AUTHENTIC 15th-c LATIN CLEARTEXT PLANTS ON LITERAL DRAWN f57v (200/200 RT) ===
+
+  >>> PLANT_12|34_FIXED_134deg (authentic 15th-c Latin, exact RT = 200/200):
+  [12|34 | SLICE] best_Delta=134 deg (beak_grid=80/180):
+    FIXED_DELTA : 640/640 (100.0%) vs dealt 355.1+-67.2 (z=+4.2, p= 0/40)
+    PER_LINE    : 640/640 (100.0%) vs dealt 380.1+-59.7 (z=+4.4, p= 0/40)
+    BEAK_ALIGNED: 640/640 (100.0%) vs dealt 347.4+-64.6 (z=+4.5, p= 0/40)
+    FREE_WORD   : 640/640 (100.0%) vs dealt 411.0+-59.1 (z=+3.9, p= 0/40)
+    UNSEEN_B    : ZL=   41/100 (41.0%), IT=   36/100 (36.0%) vs dealt_ZL   37.1
+    Recovered Delta = 134 deg (true = 134 deg, exact hit=True)
+
+  >>> PLANT_12|34_PER_LINE (authentic 15th-c Latin, exact RT = 200/200):
+  [12|34 | SLICE] best_Delta=228 deg (beak_grid=80/180):
+    FIXED_DELTA : 501/640 (78.3%) vs dealt 267.1+-28.0 (z=+8.3, p= 0/40)
+    PER_LINE    : 640/640 (100.0%) vs dealt 372.7+-23.6 (z=+11.3, p= 0/40)
+    BEAK_ALIGNED: 491/640 (76.7%) vs dealt 261.4+-28.5 (z=+8.1, p= 0/40)
+    FREE_WORD   : 640/640 (100.0%) vs dealt 415.6+-22.6 (z=+9.9, p= 0/40)
+    UNSEEN_B    : ZL=   44/100 (44.0%), IT=   37/100 (37.0%) vs dealt_ZL   37.3
+
+  >>> PLANT_13|24_FIXED_88deg (authentic 15th-c Latin, exact RT = 200/200):
+  [13|24 | SLICE] best_Delta= 88 deg (beak_grid=104/180):
+    FIXED_DELTA : 640/640 (100.0%) vs dealt 340.7+-33.1 (z=+9.1, p= 0/40)
+    PER_LINE    : 640/640 (100.0%) vs dealt 390.2+-25.3 (z=+9.9, p= 0/40)
+    BEAK_ALIGNED: 640/640 (100.0%) vs dealt 331.4+-33.9 (z=+9.1, p= 0/40)
+    FREE_WORD   : 640/640 (100.0%) vs dealt 525.1+-30.7 (z=+3.7, p= 0/40)
+    UNSEEN_B    : ZL=   50/100 (50.0%), IT=   44/100 (44.0%) vs dealt_ZL   33.0
+    Recovered Delta = 88 deg (true = 88 deg, exact hit=True)
+
+=== PART 2B: WIDTH-PRESERVING & KIND-STRATIFIED DEALT_F57V CONTROL FOR `SLICE` ===
+  [12|34 | WIDTH_PRESERVED_DEALT] FIX: 242 vs 273.9+-16.9 (z=-1.9, p=58/60) | LINE: 333 vs 350.2+-19.2 (z=-0.9, p=48/60) | BEAK: 238 vs 270.0+-16.3 (z=-2.0, p=58/60) | FREE: 378 vs 396.2+-26.4 (z=-0.7, p=48/60)
+  [12|34 | KIND_STRATIFIED_DEALT] FIX: 242 vs 254.8+-17.9 (z=-0.7, p=45/60) | LINE: 333 vs 335.4+-17.7 (z=-0.1, p=32/60) | BEAK: 238 vs 250.0+-16.3 (z=-0.7, p=48/60) | FREE: 378 vs 387.2+-24.7 (z=-0.4, p=34/60)
+  [1|234 | WIDTH_PRESERVED_DEALT] FIX: 245 vs 272.5+-19.7 (z=-1.4, p=55/60) | LINE: 317 vs 347.6+-20.9 (z=-1.5, p=54/60) | BEAK: 245 vs 268.6+-19.6 (z=-1.2, p=53/60) | FREE: 361 vs 396.0+-26.8 (z=-1.3, p=53/60)
+  [1|234 | KIND_STRATIFIED_DEALT] FIX: 245 vs 254.7+-19.1 (z=-0.5, p=41/60) | LINE: 317 vs 330.4+-20.4 (z=-0.7, p=43/60) | BEAK: 245 vs 251.5+-18.6 (z=-0.3, p=38/60) | FREE: 361 vs 383.1+-25.5 (z=-0.9, p=47/60)
+  [123|4 | WIDTH_PRESERVED_DEALT] FIX: 262 vs 280.2+-12.1 (z=-1.5, p=55/60) | LINE: 330 vs 353.1+- 9.6 (z=-2.4, p=60/60) | BEAK: 242 vs 272.6+-12.4 (z=-2.5, p=60/60) | FREE: 370 vs 397.5+-13.2 (z=-2.1, p=58/60)
+  [123|4 | KIND_STRATIFIED_DEALT] FIX: 262 vs 255.9+-12.5 (z=+0.5, p=22/60) | LINE: 330 vs 329.9+-11.2 (z=+0.0, p=29/60) | BEAK: 242 vs 246.5+-14.0 (z=-0.3, p=39/60) | FREE: 370 vs 379.4+-15.3 (z=-0.6, p=43/60)
+  [13|24 | WIDTH_PRESERVED_DEALT] FIX: 262 vs 286.3+- 9.7 (z=-2.5, p=60/60) | LINE: 343 vs 371.1+- 8.0 (z=-3.5, p=60/60) | BEAK: 262 vs 284.4+-10.0 (z=-2.2, p=59/60) | FREE: 409 vs 434.5+-11.4 (z=-2.2, p=59/60)
+  [13|24 | KIND_STRATIFIED_DEALT] FIX: 262 vs 260.2+-12.9 (z=+0.1, p=26/60) | LINE: 343 vs 347.6+-10.3 (z=-0.4, p=45/60) | BEAK: 262 vs 256.9+-13.3 (z=+0.4, p=23/60) | FREE: 409 vs 414.9+-12.5 (z=-0.5, p=38/60)

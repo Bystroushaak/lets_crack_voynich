@@ -1,0 +1,14 @@
+=== WORD-BY-WORD WHEEL ENCODERS ON AUTHENTIC 15th-c LATIN (84454 words, 10694 types) ===
+  Reversible RT WORD_STATELESS      : 200/200
+  Reversible RT WORD_PER_FOLIO_KEY  : 200/200
+  Reversible RT WORD_Q4_END_SWITCH  : 200/200
+
+=== 6-WALL COMPARISON (REAL CURRIER B ZL & IT vs 4 WORD-BY-WORD WHEEL ENCODERS vs SEAM_ONLY) ===
+  REAL_CURRIER_B_ZL    | TTR1k=0.493 Hap=67.9% H=9.79 inMI=3359 | R3=+7.00pp | XFolComp z= +2.1 | ParaBurst=1.20x(z= +7.3) | InflBurst=1.10x(z= +3.9)
+  REAL_CURRIER_B_IT    | TTR1k=0.502 Hap=67.1% H=9.85 inMI=3367 | R3=+6.75pp | XFolComp z= +2.1 | ParaBurst=1.20x(z= +7.6) | InflBurst=1.09x(z= +3.4)
+  SEAM_ONLY            | TTR1k=0.517 Hap=39.7% H=9.62 inMI=3364 | R3=+7.11pp | XFolComp z= +1.5 | ParaBurst=1.05x(z= +1.6) | InflBurst=0.98x(z= -0.7)
+  WORD_STATELESS       | TTR1k=0.669 Hap=67.1% H=11.21 inMI=3486 | R3=+8.74pp | XFolComp z= +8.8 | ParaBurst=1.52x(z=+16.2) | InflBurst=1.24x(z= +6.6)
+  WORD_PER_FOLIO_KEY   | TTR1k=0.757 Hap=74.2% H=12.58 inMI=3259 | R3=+1.86pp | XFolComp z= +6.2 | ParaBurst=1.36x(z=+16.1) | InflBurst=1.20x(z= +6.2)
+  WORD_Q4_END_SWITCH   | TTR1k=0.738 Hap=71.1% H=11.81 inMI=3475 | R3=+7.04pp | XFolComp z= +9.3 | ParaBurst=1.51x(z=+12.6) | InflBurst=1.11x(z= +3.0)
+  WORD_ABBREV_3C_KEY   | TTR1k=0.708 Hap=53.2% H=12.36 inMI=3964 | R3=+3.20pp | XFolComp z= +7.5 | ParaBurst=1.34x(z=+18.4) | InflBurst=1.04x(z= +2.6)
+  WORD_ABBREV_3C_STATIC | TTR1k=0.371 Hap=18.9% H=8.49 inMI=2918 | R3=+10.19pp | XFolComp z= +3.1 | ParaBurst=1.20x(z= +9.8) | InflBurst=1.01x(z= +0.5)
