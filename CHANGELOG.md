@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 1 Jan 2027
 
+- 20:06 · **I697 ⚠: down the body of a paragraph A writes more endings in a run of `e` (+1.3 points a line, z +4.1) and B fewer words with `e` (−0.4 points a line, z −3.3).** Small, opposite in A and B; the lab's `o` → `qo` down a paragraph does not hold on all words. Found by the wheel agent while reviewing the lab import; review notes added to three lab runs whose open cells rest on a partial count or a tuned parameter. → `data/results/2027-01-01_e_down_the_paragraph/README.md`
 - 19:51 · **71 astrolab lab runs of 29 Dec to 1 Jan imported (68 no, 3 open; none holds).** Machines on the wheel f57v tried and excluded: rotating and held discs, two and three rings under a thread, knives between discs, a pointer table, word-by-word encoders (homophones, nomenclator, abbreviated Latin, transposition, polygraphs). Open: the rule "last sign across the space" writes all of the prose but nothing forces it (reach_of_17), a wheel from two pages writes 78 % of unseen words of B (single_reading), and the rings of f57v carry all 11 most common two-sign endings of B. Not reviewed, no fact codes. → `data/results/*_lab_*`, `data/results/2026-12-24_astrolab_lab/TABLE_DIGEST.md`
 ## 30 Dec 2026
 
