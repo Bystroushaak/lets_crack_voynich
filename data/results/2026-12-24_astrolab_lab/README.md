@@ -37,7 +37,7 @@ already here: `rigid_line` (I677) and `difference_table` (I678).
   folio split, position-matched shuffle; a fact lookup over `docs/fakta/fakta.toml`. `attach_voynich_box()` puts
   `scripts/` on the path for `box`.
 - `build_data.py`: rebuilds `data/` from `box.sources`.
-- `table.py`, `TABLE.toml`: the lab's table of operations (what the hand must do on the wheel for the odd places to make sense), run both ways; state of 27 Dec 2026. `probes.py`: helpers the table runs import.
+- `table.py`, `TABLE.toml`: the lab's table of operations (what the hand must do on the wheel for the odd places to make sense), run both ways; state of 27 Dec 2026, updated 1 Jan 2027 (`TABLE_DIGEST.md`: readable digest of the table). `probes.py`: helpers the table runs import.
 - `wheel_vm.py`: universal physical simulator of the f57v wheel; it loads the real drawn wheel (rings 1..4, 68 row-2 places, 4 quarters, unwritten signs and marks) and plugs candidate operation cards into a single bidirectional writer/reader with mandatory `read(write(x)) == x` verification.
 - `data/`: the exported corpora the runs read.
 
@@ -47,3 +47,5 @@ From the repository root: `.venv/bin/python3 data/results/2026-12-24_lab_<name>/
 this folder on `sys.path` and imports `harness`.
 
 The p-values printed by the lab runs are not corrected for the number of tests; none of the 96 runs audited in [w6_multiplicity_audit](../2026-12-27_w6_multiplicity_audit/README.md) mentions a correction (PR #20, 29 Dec 2026).
+
+Updated 1 Jan 2027: `harness.py`, `wheel_vm.py`, `probes.py`, `table.py`, `build_data.py`, `TABLE.toml` copied from the lab (latest main); added `TABLE_DIGEST.md`. Only paths (`VOYNICH_ROOT` relative) and the name of the verifier role in `TABLE.toml` (`verified_by`) were changed.
