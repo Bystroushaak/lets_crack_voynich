@@ -1,0 +1,287 @@
+$ machine.py wheel
+== wheel: x written, rank, mixed/right; counts o1 l2 d3 r4 (v) x1 k2 m3 f4 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  ring 1, what `matched` may move: 1 signs: o d l m f o sh s y a r r d o l o k; 3 signs: sos sar yty oty dal sher; 4 signs: saly okey defo ofol ddal otey dshdy pchchy okal okal; 5 signs: soeos okees daiir dkals okeey daram qokar shkeal dydas saiin; 6 signs: rkedam opaiin karody; alone in their length, standing: ar soefchees; with a mark, standing: v vs v
+  ring 3, what `matched` may move: 1 signs: o d l o s y k sh; 3 signs: shes dal; 4 signs: otey aros chety tchor aiin otal daro; 5 signs: daiin ofchey tedar daiin; 6 signs: okeeod lkeeol dkedar; 7 signs: chedaiin deeodal; alone in their length, standing: yf; with a mark, standing: x vo @172; v
+  ring 4, what `matched` may move: 1 signs: o l r m d e f s y l k l r o s y t l s d y d s l; 2 signs: ar as; 4 signs: aiin sheky; 6 signs: teodar otodal; alone in their length, standing: oteeody; with a mark, standing: v @170; x @1171; x
+the best program on the clean prose (103 of 637 words in one way): a word begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4
+  both ways held, 95 of 200 random messages read back in one way; alone by letters 103
+  disc 3, the tail each letter gives (* no other letter gives it): o al ar* y; l daiin dal* dar*; d daiin edar* eol* ety*; r chety* eeol* tedar*; x k* v*; k aro* l* sh*; m chor* daro* edaiin* eod*; f chedaiin* eeod* tchor*; t al o* y; s s* vo*; y aiin* al f* y; e ey* yf*
+  disc 4, the tail each letter gives (* no other letter gives it): o ar y; l @1171; aiin dy*; d @1171; as aiin ody*; r as; x l* m* y; k ky* r* x y; m x; f k* todal*; t al* o*; s dal* t*; y ar e* s* x; e @170;* dar*
+  f66r.51:
+    sair       not written
+    shekey     not written
+    qokeedar   not written
+    okal       3 readings
+    okedy      not written
+    qokeedy    not written
+    qokal      not written
+    okedy      not written
+    qokshd     not written
+  f66r.54:
+    qokeeody   not written
+    qokeody    not written
+    qokeody    not written
+    qokar      not written
+    sheky      not written
+    qokeeody   not written
+    okedy      not written
+    kodary     not written
+  f85r1.3:
+    tarar      not written
+    otedy      not written
+    opcheey    not written
+    ykdair     not written
+    chy        not written
+    qotedy     not written
+    qokchdy    not written
+    otedy      not written
+    cheol      not written
+    saiin      2 readings
+    otedam     not written
+  f85r1.29:
+    oees       not written
+    aiin       aiin = last 1 of daiin (ring 3) under x r2:22, dial of disc 3 on y (copy 2)
+    ol         o = last 1 of vo (ring 3) under x r2:22, dial of disc 3 on t (copy 3)  +  l = last 1 of l (ring 4) under @169;v r2:26, dial of disc 4 on x (copy 1)
+    keeody     not written
+    or         o = last 1 of vo (ring 3) under x r2:22, dial of disc 3 on t (copy 3)  +  r = last 2 of r (ring 4) under @169;v r2:26, dial of disc 4 on k (copy 2)
+    s          s = last 2 of s (ring 3) under x r2:22, dial of disc 3 on s (copy 4)
+    cheey      not written
+    qokchdy    not written
+    qotol      not written
+    okar       o = last 1 of vo (ring 3) under x r2:22, dial of disc 3 on t (copy 3)  +  k = last 4 of k (ring 4) under @169;v r2:26, dial of disc 4 on f (copy 1)  +  ar = last 1 of dkedar (ring 3) under x r2:22, dial of disc 3 on o (copy 1)
+    otar       o = last 1 of vo (ring 3) under x r2:22, dial of disc 3 on t (copy 3)  +  t = last 2 of t (ring 4) under @169;v r2:26, dial of disc 4 on s (copy 4)  +  ar = last 1 of dkedar (ring 3) under x r2:22, dial of disc 3 on o (copy 1)
+    otchy      not written
+    okam       not written
+unique tails of the drawn wheel, both discs summed (best knife of each disc; mean over its knives):
+  right standings 47 (35.5); letters 24 (20.2); pieces 47 (35.8)
+  left  standings 46 (35.2); letters 24 (19.1); pieces 46 (35.4)
+
+$ machine.py judge
+== judge: x written, rank, mixed/right; every number is the best of the 1,984 programs of the hand on that wheel and text
+the fast count gave dial_count's own number on the clean prose on all 1402 wheels
+-- 1. the drawn wheel against wheels it was not picked on (as high: wheels with at least the drawn number)
+  matched  clean    drawn   103; wheels 67 to 123, mean 89.1; as high 47 of 500; lead 1.156, z +1.37
+  matched  rest zl  drawn  3646; wheels 2300 to 4670, mean 3069.7; as high 38 of 500; lead 1.188, z +1.57
+  matched  rest it  drawn  3349; wheels 2102 to 4314, mean 2826.8; as high 39 of 500; lead 1.185, z +1.53
+  turned   clean    drawn   103; wheels 81 to 131, mean 97.3; as high 46 of 200; lead 1.059, z +0.67
+  turned   rest zl  drawn  3646; wheels 2697 to 4162, mean 3401.3; as high 47 of 200; lead 1.072, z +0.79
+  turned   rest it  drawn  3349; wheels 2606 to 3823, mean 3144.9; as high 53 of 200; lead 1.065, z +0.71
+  free     clean    drawn   103; wheels 59 to 124, mean 79.1; as high 5 of 200; lead 1.303, z +2.13
+  free     rest zl  drawn  3646; wheels 1789 to 4456, mean 2632.8; as high 1 of 200; lead 1.385, z +2.82
+  free     rest it  drawn  3349; wheels 1710 to 4139, mean 2451.8; as high 2 of 200; lead 1.366, z +2.62
+  pooled   clean    drawn   103; wheels 59 to 142, mean 91.6; as high 42 of 200; lead 1.124, z +0.79
+  pooled   rest zl  drawn  3646; wheels 1990 to 5205, mean 3159.7; as high 38 of 200; lead 1.154, z +0.90
+  pooled   rest it  drawn  3349; wheels 1868 to 5021, mean 2980.9; as high 46 of 200; lead 1.123, z +0.67
+  redrawn  clean    drawn   103; wheels 71 to 129, mean 95.5; as high 20 of 100; lead 1.079, z +0.77
+  redrawn  rest zl  drawn  3646; wheels 2391 to 4033, mean 3173.9; as high 10 of 100; lead 1.149, z +1.47
+  redrawn  rest it  drawn  3349; wheels 2151 to 3741, mean 2933.8; as high 9 of 100; lead 1.142, z +1.38
+  matched  clean    a line in a gap takes the nearer item: drawn    65; wheels 52 to 117, mean 78.2; as high 179 of 200; lead 0.831, z -1.16
+  matched  rest zl  a line in a gap takes the nearer item: drawn  2102; wheels 1849 to 3859, mean 2595.8; as high 188 of 200; lead 0.810, z -1.34
+  matched  rest it  a line in a gap takes the nearer item: drawn  2014; wheels 1765 to 3516, mean 2404.8; as high 177 of 200; lead 0.837, z -1.12
+  redrawn wheels with at most 10 of 500 matched wheels as high on all three texts: 0 of 100
+  T1 (at most 10 of 500 matched wheels as high on all three texts): does NOT hold
+-- 2. (A) no text: unique pieces under the standing marks, both discs summed
+  tails, last n  standings best drawn  47.0; matched 39.0 to 50.0, mean 44.2, as high 57 of 500; turned 42.0 to 53.0, mean 46.7, as high 101 of 200; free 29.0 to 45.0, mean 34.8, as high 0 of 200; pooled 38.0 to 53.0, mean 44.2, as high 42 of 200
+  tails, last n  standings mean drawn  35.5; matched 31.0 to 35.8, mean 33.1, as high 2 of 500; turned 33.0 to 38.3, mean 35.0, as high 50 of 200; free 20.2 to 29.5, mean 24.5, as high 0 of 200; pooled 28.7 to 39.5, mean 33.7, as high 39 of 200
+  tails, last n  letters   best drawn  24.0; matched 22.0 to 24.0, mean 23.4, as high 208 of 500; turned 23.0 to 24.0, mean 23.8, as high 153 of 200; free 19.0 to 24.0, mean 21.3, as high 3 of 200; pooled 22.0 to 24.0, mean 23.4, as high 98 of 200
+  tails, last n  letters   mean drawn  20.2; matched 18.5 to 20.9, mean 19.7, as high 86 of 500; turned 19.7 to 21.4, mean 20.5, as high 154 of 200; free 14.4 to 18.5, mean 16.3, as high 0 of 200; pooled 17.6 to 21.7, mean 19.5, as high 34 of 200
+  tails, last n  pieces    best drawn  47.0; matched 40.0 to 51.0, mean 45.0, as high 121 of 500; turned 42.0 to 53.0, mean 46.9, as high 112 of 200; free 29.0 to 45.0, mean 35.1, as high 0 of 200; pooled 38.0 to 53.0, mean 45.1, as high 56 of 200
+  tails, last n  pieces    mean drawn  35.8; matched 31.7 to 37.1, mean 33.9, as high 4 of 500; turned 33.5 to 38.5, mean 35.5, as high 64 of 200; free 20.5 to 29.9, mean 24.9, as high 0 of 200; pooled 29.0 to 40.5, mean 34.5, as high 52 of 200
+  heads, first n standings best drawn  46.0; matched 40.0 to 54.0, mean 46.0, as high 277 of 500; turned 38.0 to 50.0, mean 45.5, as high 105 of 200; free 29.0 to 45.0, mean 35.6, as high 0 of 200; pooled 37.0 to 53.0, mean 44.1, as high 62 of 200
+  heads, first n standings mean drawn  35.2; matched 31.4 to 35.6, mean 33.4, as high 6 of 500; turned 31.6 to 36.4, mean 34.0, as high 19 of 200; free 21.1 to 30.6, mean 25.4, as high 0 of 200; pooled 29.0 to 38.4, mean 33.4, as high 33 of 200
+  heads, first n letters   best drawn  24.0; matched 21.0 to 24.0, mean 23.2, as high 176 of 500; turned 21.0 to 24.0, mean 23.2, as high 57 of 200; free 19.0 to 24.0, mean 21.4, as high 4 of 200; pooled 21.0 to 24.0, mean 23.1, as high 58 of 200
+  heads, first n letters   mean drawn  19.1; matched 18.0 to 20.4, mean 19.1, as high 264 of 500; turned 18.0 to 20.2, mean 19.2, as high 112 of 200; free 14.6 to 18.7, mean 16.4, as high 0 of 200; pooled 17.6 to 20.8, mean 19.2, as high 114 of 200
+  heads, first n pieces    best drawn  46.0; matched 41.0 to 55.0, mean 46.6, as high 339 of 500; turned 38.0 to 51.0, mean 45.6, as high 109 of 200; free 30.0 to 45.0, mean 36.0, as high 0 of 200; pooled 37.0 to 53.0, mean 44.7, as high 77 of 200
+  heads, first n pieces    mean drawn  35.4; matched 31.7 to 36.0, mean 33.9, as high 20 of 500; turned 31.7 to 36.7, mean 34.2, as high 20 of 200; free 21.3 to 31.2, mean 25.7, as high 0 of 200; pooled 29.7 to 38.6, mean 34.0, as high 41 of 200
+  T2 (unique tails by standings at the best knives: at most 2 % of the matched wheels as high): does NOT hold (57 of 500)
+-- 3. (B) the lead of the drawn wheel (its number over the mean of the matched wheels; z in their spreads)
+  matched.2001.0 tails 1.0     637 words put; drawn   318; wheels 235 to 526, mean 336.2; as high 304 of 500; lead 0.946, z -0.40
+      written by: a word begins with disc 3; disc 3: @169;v r2:43 on ring 3, disc 4: v r1:3 (of vs) on ring 4
+  matched.2001.0 tails 0.25    170 words put; drawn   146; wheels 98 to 179, mean 130.1; as high 65 of 500; lead 1.123, z +1.21
+  matched.2002.0 tails 1.0     637 words put; drawn   330; wheels 238 to 525, mean 351.4; as high 328 of 500; lead 0.939, z -0.47
+      written by: a word begins with disc 4; disc 3: @172; r2:33 on ring 3, disc 4: @169;v r2:43 on ring 4
+  matched.2002.0 tails 0.25    144 words put; drawn   131; wheels 84 to 155, mean 110.6; as high 24 of 500; lead 1.185, z +1.81
+  matched.2003.0 tails 1.0     637 words put; drawn   368; wheels 228 to 475, mean 304.5; as high 39 of 500; lead 1.209, z +1.51
+      written by: a word begins with disc 3; disc 3: @170; r2:12 on ring 3, disc 4: x r2:39 on ring 4
+  matched.2003.0 tails 0.25    147 words put; drawn   125; wheels 88 to 156, mean 113.9; as high 90 of 500; lead 1.097, z +0.96
+  matched.2004.0 tails 1.0     637 words put; drawn   370; wheels 250 to 486, mean 354.5; as high 161 of 500; lead 1.044, z +0.41
+      written by: a word begins with disc 4; disc 3: v r2:55 on ring 3, disc 4: @172; r2:50 on ring 4
+  matched.2004.0 tails 0.25    143 words put; drawn   130; wheels 94 to 161, mean 127.0; as high 196 of 500; lead 1.023, z +0.25
+  matched.2005.0 tails 1.0     637 words put; drawn   313; wheels 234 to 493, mean 326.6; as high 309 of 500; lead 0.958, z -0.35
+      written by: a word begins with disc 3; disc 3: @172; r2:16 on ring 3, disc 4: @169;v r2:43 on ring 4
+  matched.2005.0 tails 0.25    163 words put; drawn   145; wheels 99 to 202, mean 133.3; as high 113 of 500; lead 1.088, z +0.71
+  matched.2006.0 tails 1.0     637 words put; drawn   362; wheels 201 to 537, mean 299.6; as high 40 of 500; lead 1.208, z +1.38
+      written by: a word begins with disc 3; disc 3: v r1:0 on ring 3, disc 4: v r1:3 (of vs) on ring 4
+  matched.2006.0 tails 0.25    147 words put; drawn   159; wheels 89 to 201, mean 121.3; as high 14 of 500; lead 1.311, z +2.36
+  matched.2007.0 tails 1.0     637 words put; drawn   407; wheels 272 to 541, mean 378.2; as high 110 of 500; lead 1.076, z +0.65
+      written by: a word begins with disc 4; disc 3: x r2:22 on ring 3, disc 4: @171; r2:13 on ring 4
+  matched.2007.0 tails 0.25    179 words put; drawn   166; wheels 106 to 182, mean 138.3; as high 20 of 500; lead 1.200, z +1.95
+  matched.2008.0 tails 1.0     637 words put; drawn   414; wheels 235 to 547, mean 365.2; as high 65 of 500; lead 1.134, z +1.08
+      written by: a word begins with disc 4; disc 3: x r2:39 on ring 3, disc 4: @169;v r2:9 on ring 4
+  matched.2008.0 tails 0.25    152 words put; drawn   130; wheels 91 to 163, mean 119.3; as high 89 of 500; lead 1.090, z +0.90
+  matched.2009.0 tails 1.0     637 words put; drawn   288; wheels 239 to 458, mean 322.8; as high 417 of 500; lead 0.892, z -0.96
+      written by: a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @170; r2:12 on ring 4
+  matched.2009.0 tails 0.25    169 words put; drawn   130; wheels 105 to 176, mean 133.7; as high 290 of 500; lead 0.972, z -0.26
+  matched.2010.0 tails 1.0     637 words put; drawn   335; wheels 235 to 438, mean 317.1; as high 150 of 500; lead 1.056, z +0.49
+      written by: a word begins with disc 4; disc 3: @172; r2:33 on ring 3, disc 4: @169;v r2:43 on ring 4
+  matched.2010.0 tails 0.25    161 words put; drawn   135; wheels 88 to 158, mean 119.1; as high 50 of 500; lead 1.134, z +1.37
+  matched.2011.0 tails 1.0     637 words put; drawn   431; wheels 251 to 520, mean 350.8; as high 24 of 500; lead 1.229, z +1.86
+      written by: a word begins with disc 4; disc 3: x r2:56 on ring 3, disc 4: @171; r2:30 on ring 4
+  matched.2011.0 tails 0.25    154 words put; drawn   154; wheels 101 to 169, mean 126.9; as high 14 of 500; lead 1.214, z +2.27
+  matched.2012.0 tails 1.0     637 words put; drawn   436; wheels 277 to 506, mean 389.5; as high 72 of 500; lead 1.119, z +1.11
+      written by: a word begins with disc 3; disc 3: @169;v r2:26 on ring 3, disc 4: @170; r2:46 on ring 4
+  matched.2012.0 tails 0.25    150 words put; drawn   137; wheels 97 to 177, mean 132.2; as high 179 of 500; lead 1.037, z +0.34
+  matched.2013.0 tails 1.0     637 words put; drawn   430; wheels 219 to 531, mean 339.4; as high 25 of 500; lead 1.267, z +1.78
+      written by: a word begins with disc 4; disc 3: @172; r2:50 on ring 3, disc 4: @170; r2:63 on ring 4
+  matched.2013.0 tails 0.25    170 words put; drawn   140; wheels 84 to 164, mean 119.9; as high 44 of 500; lead 1.167, z +1.47
+  matched.2014.0 tails 1.0     637 words put; drawn   362; wheels 287 to 530, mean 378.3; as high 306 of 500; lead 0.957, z -0.36
+      written by: a word begins with disc 3; disc 3: @169;v r2:26 on ring 3, disc 4: v r1:35 on ring 4
+  matched.2014.0 tails 0.25    154 words put; drawn   159; wheels 96 to 181, mean 141.0; as high 66 of 500; lead 1.127, z +1.26
+  matched.2015.0 tails 1.0     637 words put; drawn   327; wheels 212 to 444, mean 294.6; as high 95 of 500; lead 1.110, z +0.85
+      written by: a word begins with disc 4; disc 3: x r2:56 on ring 3, disc 4: @169;v r2:26 on ring 4
+  matched.2015.0 tails 0.25    164 words put; drawn   126; wheels 93 to 162, mean 117.3; as high 110 of 500; lead 1.074, z +0.84
+  matched.2016.0 tails 1.0     637 words put; drawn   409; wheels 293 to 543, mean 393.3; as high 183 of 500; lead 1.040, z +0.32
+      written by: a word begins with disc 4; disc 3: x r2:5 on ring 3, disc 4: @170; r2:46 on ring 4
+  matched.2016.0 tails 0.25    165 words put; drawn   124; wheels 98 to 186, mean 126.7; as high 271 of 500; lead 0.979, z -0.19
+  matched.2017.0 tails 1.0     637 words put; drawn   447; wheels 322 to 594, mean 429.9; as high 177 of 500; lead 1.040, z +0.34
+      written by: a word begins with disc 4; disc 3: @170; r2:29 on ring 3, disc 4: @172; r2:67 on ring 4
+  matched.2017.0 tails 0.25    156 words put; drawn   170; wheels 104 to 212, mean 145.4; as high 47 of 500; lead 1.169, z +1.45
+  matched.2018.0 tails 1.0     637 words put; drawn   319; wheels 276 to 479, mean 353.8; as high 412 of 500; lead 0.902, z -0.91
+      written by: a word begins with disc 4; disc 3: @172; r2:16 on ring 3, disc 4: @171; r2:30 on ring 4
+  matched.2018.0 tails 0.25    171 words put; drawn   123; wheels 102 to 165, mean 128.0; as high 331 of 500; lead 0.961, z -0.42
+  matched.2019.0 tails 1.0     637 words put; drawn   396; wheels 226 to 505, mean 316.8; as high 31 of 500; lead 1.250, z +1.77
+      written by: a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @172; r2:33 on ring 4
+  matched.2019.0 tails 0.25    168 words put; drawn   146; wheels 96 to 201, mean 130.1; as high 64 of 500; lead 1.122, z +1.16
+  matched.2020.0 tails 1.0     637 words put; drawn   349; wheels 234 to 515, mean 324.0; as high 125 of 500; lead 1.077, z +0.63
+      written by: a word begins with disc 3; disc 3: v r1:0 on ring 3, disc 4: v r1:3 (of vs) on ring 4
+  matched.2020.0 tails 0.25    171 words put; drawn   137; wheels 94 to 182, mean 130.5; as high 164 of 500; lead 1.050, z +0.45
+  matched.2021.0 any 1.0       637 words put; drawn   355; wheels 213 to 446, mean 296.2; as high 41 of 500; lead 1.199, z +1.51
+      written by: a word begins with disc 3; disc 3: v r2:55 on ring 3, disc 4: x r2:56 on ring 4
+  matched.2022.0 any 1.0       637 words put; drawn   415; wheels 247 to 560, mean 350.0; as high 38 of 500; lead 1.186, z +1.49
+      written by: a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: @169;v r2:43 on ring 4
+  matched.2023.0 any 1.0       637 words put; drawn   350; wheels 224 to 503, mean 332.9; as high 153 of 500; lead 1.052, z +0.39
+      written by: a word begins with disc 3; disc 3: x r2:39 on ring 3, disc 4: v r1:0 on ring 4
+  matched.2024.0 any 1.0       637 words put; drawn   417; wheels 288 to 556, mean 378.0; as high 96 of 500; lead 1.103, z +0.87
+      written by: a word begins with disc 3; disc 3: @169;v r2:26 on ring 3, disc 4: @171; r2:64 on ring 4
+  matched.2025.0 any 1.0       637 words put; drawn   313; wheels 181 to 412, mean 269.3; as high 62 of 500; lead 1.162, z +1.20
+      written by: a word begins with disc 3; disc 3: @172; r2:16 on ring 3, disc 4: @1171; r4:17 on ring 1
+  matched.2026.0 any 1.0       637 words put; drawn   328; wheels 276 to 502, mean 366.1; as high 422 of 500; lead 0.896, z -0.98
+      written by: a word begins with disc 4; disc 3: x r2:5 on ring 3, disc 4: @170; r2:46 on ring 4
+  matched.2027.0 any 1.0       637 words put; drawn   345; wheels 276 to 555, mean 371.6; as high 338 of 500; lead 0.928, z -0.58
+      written by: a word begins with disc 4; disc 3: @170; r2:12 on ring 3, disc 4: @172; r2:33 on ring 4
+  matched.2028.0 any 1.0       637 words put; drawn   304; wheels 220 to 441, mean 310.7; as high 272 of 500; lead 0.978, z -0.17
+      written by: a word begins with disc 3; disc 3: @172; r2:67 on ring 3, disc 4: @169;v r2:43 on ring 4
+  matched.2029.0 any 1.0       637 words put; drawn   397; wheels 338 to 603, mean 449.2; as high 445 of 500; lead 0.884, z -1.20
+      written by: a word begins with disc 4; disc 3: @169;v r2:26 on ring 3, disc 4: v r1:35 on ring 4
+  matched.2030.0 any 1.0       637 words put; drawn   371; wheels 277 to 578, mean 396.4; as high 336 of 500; lead 0.936, z -0.53
+      written by: a word begins with disc 4; disc 3: x r2:39 on ring 3, disc 4: @169;v r2:43 on ring 4
+  drawn.0 tails 1.0            637 words put; drawn   637; wheels 314 to 523, mean 404.6; as high 0 of 500; lead 1.575, z +6.04
+      written by: a word begins with disc 4; disc 3: @170; r2:12 on ring 3, disc 4: @172; r2:50 on ring 4
+  drawn.0 tails 0.25           170 words put; drawn   212; wheels 106 to 194, mean 142.8; as high 0 of 500; lead 1.485, z +4.83
+  drawn.1 tails 1.0            637 words put; drawn   637; wheels 230 to 459, mean 312.1; as high 0 of 500; lead 2.041, z +9.25
+      written by: a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: v r1:3 (of vs) on ring 4
+  drawn.1 tails 0.25           163 words put; drawn   198; wheels 96 to 167, mean 123.3; as high 0 of 500; lead 1.606, z +5.87
+  drawn.2 tails 1.0            637 words put; drawn   637; wheels 213 to 493, mean 305.6; as high 0 of 500; lead 2.084, z +7.44
+      written by: a word begins with disc 3; disc 3: x r2:56 on ring 3, disc 4: @170; r2:12 on ring 4
+  drawn.2 tails 0.25           153 words put; drawn   183; wheels 93 to 181, mean 124.7; as high 0 of 500; lead 1.467, z +4.26
+  drawn.3 tails 1.0            637 words put; drawn   637; wheels 222 to 469, mean 320.9; as high 0 of 500; lead 1.985, z +7.53
+      written by: a word begins with disc 4; disc 3: @172; r2:33 on ring 3, disc 4: v r1:3 (of vs) on ring 4
+  drawn.3 tails 0.25           157 words put; drawn   190; wheels 95 to 175, mean 123.8; as high 0 of 500; lead 1.534, z +5.44
+  drawn.4 tails 1.0            637 words put; drawn   637; wheels 277 to 535, mean 402.8; as high 0 of 500; lead 1.581, z +5.31
+      written by: a word begins with disc 4; disc 3: @172; r2:16 on ring 3, disc 4: @171; r2:13 on ring 4
+  drawn.4 tails 0.25           135 words put; drawn   155; wheels 92 to 172, mean 123.0; as high 4 of 500; lead 1.260, z +2.73
+  drawn.5 tails 1.0            637 words put; drawn   637; wheels 309 to 552, mean 414.1; as high 0 of 500; lead 1.538, z +5.27
+      written by: a word begins with disc 4; disc 3: @171; r2:30 on ring 3, disc 4: v r1:0 on ring 4
+  drawn.5 tails 0.25           177 words put; drawn   194; wheels 108 to 194, mean 148.9; as high 1 of 500; lead 1.303, z +3.00
+  Voynich clean    lead 1.156, z +1.37
+  Voynich rest zl  lead 1.188, z +1.57
+  Voynich rest it  lead 1.185, z +1.53
+  20 foreign texts, two standing-mark knives, share 1.0: lead 0.892 to 1.267, median 1.066; z -0.96 to +1.86, median +0.56
+      Voynich clean    above 15 of 20 by ratio, 15 of 20 by z
+      Voynich rest zl  above 15 of 20 by ratio, 17 of 20 by z
+      Voynich rest it  above 15 of 20 by ratio, 17 of 20 by z
+  20 foreign texts, two standing-mark knives, share 0.25: lead 0.961 to 1.311, median 1.110; z -0.42 to +2.36, median +1.06
+      Voynich clean    above 14 of 20 by ratio, 13 of 20 by z
+      Voynich rest zl  above 17 of 20 by ratio, 16 of 20 by z
+      Voynich rest it  above 16 of 20 by ratio, 16 of 20 by z
+  10 foreign texts, any program, share 1.0: lead 0.884 to 1.199, median 1.015; z -1.20 to +1.51, median +0.11
+      Voynich clean    above 7 of 10 by ratio, 8 of 10 by z
+      Voynich rest zl  above 9 of 10 by ratio, 10 of 10 by z
+      Voynich rest it  above 8 of 10 by ratio, 10 of 10 by z
+  T3 (the Voynich lead above at least 19 of 20 foreign leads; clean by ratio and z, rest by ratio): does NOT hold
+  T4 (texts written on the drawn wheel read above the matched wheels and above every foreign lead of their share): 10 of 12; (B) is NOT evaluable
+-- 4. where the lead comes from
+  clean: the drawn wheel's programs in turn: 103 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4); 101 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:39 on ring 4); 91 (begins with disc 3; disc 3: x r3:18 on ring 1, disc 4: v r2:21 on ring 4); 86 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:56 on ring 4); 86 (begins with disc 3; disc 3: x r3:18 on ring 1, disc 4: x r2:22 on ring 4)
+  rest zl: the drawn wheel's programs in turn: 3646 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:39 on ring 4); 3623 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4); 3174 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:56 on ring 4); 3094 (begins with disc 3; disc 3: @172; r2:50 on ring 3, disc 4: @169;v r2:26 on ring 4); 3090 (begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4)
+  rest it: the drawn wheel's programs in turn: 3349 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:39 on ring 4); 3330 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4); 2898 (begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: x r2:56 on ring 4); 2839 (begins with disc 3; disc 3: @172; r2:50 on ring 3, disc 4: @169;v r2:26 on ring 4); 2784 (begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4)
+  clean: tokens the drawn wheel reads minus the mean of the matched wheels, by word (sum +13.9; words only the drawn side reads +56.9, words the matched side reads more -43.0)
+       +6.4 aiin         8 tokens, read by 0.20 of the matched wheels; drawn: daiin
+       +5.1 ol          13 tokens, read by 0.61 of the matched wheels; drawn: vo + l
+       +3.5 oraiin       5 tokens, read by 0.29 of the matched wheels; drawn: vo + r + daiin
+       +3.4 dar          9 tokens, read by 0.63 of the matched wheels; drawn: dkedar
+       +3.1 okaiin       4 tokens, read by 0.24 of the matched wheels; drawn: vo + k + daiin
+       +2.5 dal          7 tokens, read by 0.64 of the matched wheels; drawn: dal
+       +2.4 chor         3 tokens, read by 0.19 of the matched wheels; drawn: tchor
+       +2.4 otar         4 tokens, read by 0.40 of the matched wheels; drawn: vo + t + dkedar
+       +2.4 or           7 tokens, read by 0.66 of the matched wheels; drawn: vo + r
+       +2.4 ar           7 tokens, read by 0.66 of the matched wheels; drawn: dkedar
+       +2.1 okar         4 tokens, read by 0.48 of the matched wheels; drawn: vo + k + dkedar
+       +2.1 s            5 tokens, read by 0.59 of the matched wheels; drawn: s
+       +1.6 shdar        2 tokens, read by 0.21 of the matched wheels; drawn: sh + teodar
+       +1.5 shdy         2 tokens, read by 0.26 of the matched wheels; drawn: sh + oteeody
+       +1.2 shol         2 tokens, read by 0.40 of the matched wheels; drawn: sh + o + l
+       +0.9 osaiin       1 tokens, read by 0.09 of the matched wheels; drawn: vo + s + daiin
+       +0.9 lkeol        1 tokens, read by 0.13 of the matched wheels; drawn: l + k + lkeeol
+       +0.9 ldy          1 tokens, read by 0.14 of the matched wheels; drawn: l + oteeody
+       -5.8 daiin       14 tokens, read by 0.41 of the matched wheels; drawn: not read in one way
+       -3.3 shey         7 tokens, read by 0.47 of the matched wheels; drawn: not read in one way
+       -2.1 sheol        5 tokens, read by 0.42 of the matched wheels; drawn: not read in one way
+       -1.7 y            3 tokens, read by 0.57 of the matched wheels; drawn: not read in one way
+       -1.6 al           3 tokens, read by 0.52 of the matched wheels; drawn: not read in one way
+    by item a word's pieces are cut from (a word of two items counts for both): vo +23.0; daiin +14.7; dkedar +12.1; l +10.8; k +7.5; sh +7.3; r +5.9; dal +4.8; oteeody +4.6; t +4.5; s +4.4; tchor +2.4
+  rest zl: tokens the drawn wheel reads minus the mean of the matched wheels, by word (sum +576.3; words only the drawn side reads +1964.5, words the matched side reads more -1388.2)
+     +242.7 aiin       358 tokens, read by 0.32 of the matched wheels; drawn: daiin
+     +161.6 ol         408 tokens, read by 0.60 of the matched wheels; drawn: vo + l
+     +105.9 okaiin     164 tokens, read by 0.35 of the matched wheels; drawn: vo + k + daiin
+     +104.3 dar        175 tokens, read by 0.40 of the matched wheels; drawn: dkedar
+      +84.0 otaiin     108 tokens, read by 0.22 of the matched wheels; drawn: vo + t + daiin
+      +72.0 dal        120 tokens, read by 0.40 of the matched wheels; drawn: dal
+      +69.6 or         252 tokens, read by 0.72 of the matched wheels; drawn: vo + r
+      +63.5 sheey       98 tokens, read by 0.35 of the matched wheels; drawn: sh + e + ofchey
+      +58.1 ar         257 tokens, read by 0.77 of the matched wheels; drawn: dkedar
+      +56.4 l          135 tokens, read by 0.58 of the matched wheels; drawn: l
+      +50.6 otar       111 tokens, read by 0.54 of the matched wheels; drawn: vo + t + dkedar
+      +39.9 lkaiin      48 tokens, read by 0.17 of the matched wheels; drawn: l + k + daiin
+      +37.4 s           97 tokens, read by 0.61 of the matched wheels; drawn: s
+      +34.0 kar         49 tokens, read by 0.31 of the matched wheels; drawn: k + teodar
+      +33.0 sar         51 tokens, read by 0.35 of the matched wheels; drawn: s + teodar
+      +32.2 shol        55 tokens, read by 0.41 of the matched wheels; drawn: sh + o + l
+      +30.8 okar       104 tokens, read by 0.70 of the matched wheels; drawn: vo + k + dkedar
+      +30.2 shdy        37 tokens, read by 0.18 of the matched wheels; drawn: sh + oteeody
+     -121.2 al         182 tokens, read by 0.67 of the matched wheels; drawn: not read in one way
+      -95.7 y          160 tokens, read by 0.60 of the matched wheels; drawn: not read in one way
+      -79.5 shey       194 tokens, read by 0.41 of the matched wheels; drawn: not read in one way
+      -71.7 daiin      294 tokens, read by 0.24 of the matched wheels; drawn: not read in one way
+      -71.0 chey       245 tokens, read by 0.29 of the matched wheels; drawn: not read in one way
+    by item a word's pieces are cut from (a word of two items counts for both): vo +751.9; daiin +522.6; l +489.3; k +357.4; dkedar +299.8; sh +258.2; t +192.0; e +170.3; ofchey +134.3; s +125.9; o +125.7; teodar +124.1
+  one item rubbed out on every wheel: the drawn wheel against 200 matched wheels
+    without lkeeol    clean    drawn   101; wheels 62 to 120, mean 84.5; as high 15 of 200; lead 1.195, z +1.59
+    without lkeeol    rest zl  drawn  3577; wheels 2217 to 4600, mean 3001.8; as high 17 of 200; lead 1.192, z +1.51
+    without lkeeol    rest it  drawn  3275; wheels 2052 to 4235, mean 2753.4; as high 17 of 200; lead 1.189, z +1.45
+    without tedar     clean    drawn   104; wheels 72 to 123, mean 89.4; as high 18 of 200; lead 1.163, z +1.46
+    without tedar     rest zl  drawn  3713; wheels 2332 to 4650, mean 3053.0; as high 7 of 200; lead 1.216, z +1.96
+    without tedar     rest it  drawn  3432; wheels 2113 to 4294, mean 2809.3; as high 6 of 200; lead 1.222, z +1.97
+    without teodar    clean    drawn   104; wheels 68 to 122, mean 91.1; as high 21 of 200; lead 1.142, z +1.29
+    without teodar    rest zl  drawn  3744; wheels 2307 to 4554, mean 3110.3; as high 10 of 200; lead 1.204, z +1.82
+    without teodar    rest it  drawn  3447; wheels 2058 to 4199, mean 2858.8; as high 10 of 200; lead 1.206, z +1.79
+    without deeodal   clean    drawn   103; wheels 69 to 118, mean 89.4; as high 20 of 200; lead 1.152, z +1.43
+    without deeodal   rest zl  drawn  3646; wheels 2301 to 4073, mean 3093.8; as high 17 of 200; lead 1.178, z +1.55
+    without deeodal   rest it  drawn  3349; wheels 2132 to 3793, mean 2850.9; as high 15 of 200; lead 1.175, z +1.51
+    without chety     clean    drawn   102; wheels 67 to 126, mean 90.3; as high 25 of 200; lead 1.129, z +1.13
+    without chety     rest zl  drawn  3640; wheels 2279 to 4640, mean 3104.8; as high 18 of 200; lead 1.172, z +1.44
+    without chety     rest it  drawn  3324; wheels 2040 to 4284, mean 2853.3; as high 21 of 200; lead 1.165, z +1.37
+    without all five  clean    drawn   101; wheels 70 to 124, mean 89.2; as high 27 of 200; lead 1.132, z +1.18
+    without all five  rest zl  drawn  3740; wheels 2350 to 4388, mean 3087.6; as high 7 of 200; lead 1.211, z +1.82
+    without all five  rest it  drawn  3462; wheels 2145 to 4012, mean 2823.5; as high 6 of 200; lead 1.226, z +1.96
+  the drawn wheel without one item of rings 3 and 4 (clean / rest zl / rest it; with all: 103 / 3646 / 3349):
+    vo 91 / 3090 / 2784; daiin 91 / 3114 / 2839; dal 93 / 3494 / 3198; ofchey 102 / 3498 / 3146; oteeody 97 / 3537 / 3241; lkeeol 101 / 3577 / 3275; chedaiin 103 / 3604 / 3313; tchor 100 / 3605 / 3303; sheky 103 / 3623 / 3330; daro 103 / 3633 / 3341; otodal 101 / 3634 / 3338; chety 102 / 3640 / 3324; yf 103 / 3641 / 3346; okeeod 103 / 3641 / 3347; shes 103 / 3646 / 3349; deeodal 103 / 3646 / 3349; otey 103 / 3646 / 3349; aros 103 / 3646 / 3349; as 103 / 3646 / 3349; otal 103 / 3646 / 3349; tedar 104 / 3713 / 3432; dkedar 104 / 3713 / 3432; teodar 104 / 3744 / 3447

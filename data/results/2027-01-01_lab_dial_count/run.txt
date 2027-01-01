@@ -1,0 +1,962 @@
+$ machine.py anchor
+== anchor: x written, rank, mixed/left, nearest False, bench undone
+row o l d r v x k m f @169;v t s @170; @171; y e @172;
+  counts x written, rank: o1 l2 d3 r4 (v) x1 k2 m3 f4 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  counts x written, to end: o4 l3 d2 r1 (v) x4 k3 m2 f1 (@169;v) t2 s1 (@170;) (@171;) y2 e1 (@172;)
+  counts x mark, rank: o1 l2 d3 r4 (v) (x) k1 m2 f3 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  counts x mark, to end: o4 l3 d2 r1 (v) (x) k3 m2 f1 (@169;v) t2 s1 (@170;) (@171;) y2 e1 (@172;)
+what the shape needs, whatever the knives (head of an item of ring 1, tail of an item of ring 3 or 4):
+  f66r.54:
+    qokeeody   qok (head of qokar r1; count 3: d m) + eeody (tail of oteeody r4; count 2: l k s e)
+    qokeody    qok (head of qokar r1; count 3: d m) + eody (tail of oteeody r4; count 3: d m)
+    qokeody    qok (head of qokar r1; count 3: d m) + eody (tail of oteeody r4; count 3: d m)
+    qokar      qokar (head of qokar r1; count 4: r f)
+    sheky      sh (head of sh r1 and 2 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + eky (tail of sheky r4; count 1: o x t y)  or  she (head of sher r1; count 2: l k s e) + ky (tail of sheky r4; count 2: l k s e)
+    qokeeody   qok (head of qokar r1; count 3: d m) + eeody (tail of oteeody r4; count 2: l k s e)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    kodary     k (head of k r1 and 1 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + odar (tail of teodar r4; count 2: l k s e) + y (head of y r1 and 5 more; count 1/2/3/4: o x t y | l k s e | d m | r f)
+  f66r.51:
+    sair       no cut into at most three such pieces
+    shekey     she (head of sher r1; count 2: l k s e) + k (head of k r1 and 1 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + ey (tail of ofchey r3 and 1 more; count 2/3: l k s e | d m)
+    qokeedar   q (head of qokar r1; count 1: o x t y) + oke (head of okees r1 and 2 more; count 3: d m) + edar (tail of dkedar r3 and 1 more; count 1/2: o x t y | l k s e)  or  q (head of qokar r1; count 1: o x t y) + okee (head of okees r1 and 1 more; count 4: r f) + dar (head of daram r1 and 3 more; count 2/3: l k s e | d m)
+    okal       okal (head of okal r1; count 3/4: d m | r f)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokeedy    q (head of qokar r1; count 1: o x t y) + okee (head of okees r1 and 1 more; count 4: r f) + dy (head of dydas r1; count 2: l k s e)
+    qokal      q (head of qokar r1; count 1: o x t y) + okal (head of okal r1; count 3/4: d m | r f)  or  qok (head of qokar r1; count 3: d m) + al (tail of dal r3 and 2 more; count 1/2/4: o x t y | l k s e | r f)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokshd     qok (head of qokar r1; count 3: d m) + sh (head of sh r1 and 2 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + d (head of d r1 and 8 more; count 1/2/3/4: o x t y | l k s e | d m | r f)
+  f85r1.3:
+    tarar      no cut into at most three such pieces
+    otedy      ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    opcheey    no cut into at most three such pieces
+    ykdair     no cut into at most three such pieces
+    chy        no cut into at most three such pieces
+    qotedy     q (head of qokar r1; count 1: o x t y) + ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokchdy    no cut into at most three such pieces
+    otedy      ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    cheol      no cut into at most three such pieces
+    saiin      saiin (head of saiin r1; count 2/3/4: l k s e | d m | r f)
+    otedam     no cut into at most three such pieces
+the best program of the hand on the clean prose (74 words in one way): a word begins with disc 3; disc 3: @171; r2:64 on ring 3, disc 4: x r2:22 on ring 4
+  f66r.54:
+    qokeeody   not written
+    qokeody    not written
+    qokeody    not written
+    qokar      not written
+    sheky      not written
+    qokeeody   not written
+    okedy      not written
+    kodary     not written
+  f66r.51:
+    sair       not written
+    shekey     not written
+    qokeedar   not written
+    okal       not written
+    okedy      not written
+    qokeedy    not written
+    qokal      not written
+    okedy      not written
+    qokshd     not written
+  f85r1.3:
+    tarar      not written
+    otedy      not written
+    opcheey    not written
+    ykdair     not written
+    chy        not written
+    qotedy     not written
+    qokchdy    not written
+    otedy      not written
+    cheol      not written
+    saiin      not written
+    otedam     not written
+programs of the hand that write both qokeeody and qokeody (f66r.54), of 1984 programs:
+  x written, rank, mixed/left          drawn counts  16 programs; deals with such a program 159 of 200
+    the best of them on the clean prose (49 words in one way): a word begins with disc 3; disc 3: v r3:20 (of vo) on ring 1, disc 4: @169;v r2:43 on ring 4
+  f66r.54:
+    qokeeody   1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on l (copy 4, count 2): eeody of oteeody
+    qokeody    1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on d (copy 4, count 3): eody of oteeody
+    qokeody    1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on d (copy 4, count 3): eody of oteeody
+    qokar      1 reading: disc 3 on f (copy 1, count 4): qokar of qokar
+    sheky      1 reading: disc 3 on l (copy 2, count 2): she of sher  disc 4 on k (copy 4, count 2): ky of sheky
+    qokeeody   1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on l (copy 4, count 2): eeody of oteeody
+    okedy      not written
+    kodary     1 reading: disc 3 on o (copy 1, count 1): k of karody  disc 4 on e (copy 4, count 2): odar of teodar  disc 3 on o (copy 4, count 1): y of y
+  f66r.51:
+    sair       not written
+    shekey     not written
+    qokeedar   not written
+    okal       not written
+    okedy      not written
+    qokeedy    not written
+    qokal      not written
+    okedy      not written
+    qokshd     not written
+  f85r1.3:
+    tarar      not written
+    otedy      not written
+    opcheey    not written
+    ykdair     not written
+    chy        not written
+    qotedy     not written
+    qokchdy    not written
+    otedy      not written
+    cheol      not written
+    saiin      2 readings: disc 3 on d (copy 2, count 3): saiin of saiin  or  disc 3 on r (copy 2, count 4): saiin of saiin
+    otedam     not written
+  x written, rank, mixed/right         drawn counts   0 programs; deals with such a program 48 of 200
+  x written, rank, head/left           drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, head/right          drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, tail/left           drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, tail/right          drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, mixed/left        drawn counts   8 programs; deals with such a program 159 of 200
+  x written, to end, mixed/right       drawn counts   0 programs; deals with such a program 48 of 200
+  x written, to end, head/left         drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, head/right        drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, tail/left         drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, tail/right        drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, mixed/left             drawn counts  10 programs; deals with such a program 160 of 200
+  x mark, rank, mixed/right            drawn counts   2 programs; deals with such a program 29 of 200
+  x mark, rank, head/left              drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, head/right             drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, tail/left              drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, tail/right             drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, mixed/left           drawn counts   8 programs; deals with such a program 160 of 200
+  x mark, to end, mixed/right          drawn counts   0 programs; deals with such a program 29 of 200
+  x mark, to end, head/left            drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, head/right           drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, tail/left            drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, tail/right           drawn counts   0 programs; deals with such a program 0 of 200
+
+$ machine.py anchor --nearest
+== anchor: x written, rank, mixed/left, nearest True, bench undone
+row o l d r v x k m f @169;v t s @170; @171; y e @172;
+  counts x written, rank: o1 l2 d3 r4 (v) x1 k2 m3 f4 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  counts x written, to end: o4 l3 d2 r1 (v) x4 k3 m2 f1 (@169;v) t2 s1 (@170;) (@171;) y2 e1 (@172;)
+  counts x mark, rank: o1 l2 d3 r4 (v) (x) k1 m2 f3 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  counts x mark, to end: o4 l3 d2 r1 (v) (x) k3 m2 f1 (@169;v) t2 s1 (@170;) (@171;) y2 e1 (@172;)
+what the shape needs, whatever the knives (head of an item of ring 1, tail of an item of ring 3 or 4):
+  f66r.54:
+    qokeeody   qok (head of qokar r1; count 3: d m) + eeody (tail of oteeody r4; count 2: l k s e)
+    qokeody    qok (head of qokar r1; count 3: d m) + eody (tail of oteeody r4; count 3: d m)
+    qokeody    qok (head of qokar r1; count 3: d m) + eody (tail of oteeody r4; count 3: d m)
+    qokar      qokar (head of qokar r1; count 4: r f)
+    sheky      sh (head of sh r1 and 2 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + eky (tail of sheky r4; count 1: o x t y)  or  she (head of sher r1; count 2: l k s e) + ky (tail of sheky r4; count 2: l k s e)
+    qokeeody   qok (head of qokar r1; count 3: d m) + eeody (tail of oteeody r4; count 2: l k s e)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    kodary     k (head of k r1 and 1 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + odar (tail of teodar r4; count 2: l k s e) + y (head of y r1 and 5 more; count 1/2/3/4: o x t y | l k s e | d m | r f)
+  f66r.51:
+    sair       no cut into at most three such pieces
+    shekey     she (head of sher r1; count 2: l k s e) + k (head of k r1 and 1 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + ey (tail of ofchey r3 and 1 more; count 2/3: l k s e | d m)
+    qokeedar   q (head of qokar r1; count 1: o x t y) + oke (head of okees r1 and 2 more; count 3: d m) + edar (tail of dkedar r3 and 1 more; count 1/2: o x t y | l k s e)  or  q (head of qokar r1; count 1: o x t y) + okee (head of okees r1 and 1 more; count 4: r f) + dar (head of daram r1 and 3 more; count 2/3: l k s e | d m)
+    okal       okal (head of okal r1; count 3/4: d m | r f)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokeedy    q (head of qokar r1; count 1: o x t y) + okee (head of okees r1 and 1 more; count 4: r f) + dy (head of dydas r1; count 2: l k s e)
+    qokal      q (head of qokar r1; count 1: o x t y) + okal (head of okal r1; count 3/4: d m | r f)  or  qok (head of qokar r1; count 3: d m) + al (tail of dal r3 and 2 more; count 1/2/4: o x t y | l k s e | r f)
+    okedy      oke (head of okees r1 and 2 more; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokshd     qok (head of qokar r1; count 3: d m) + sh (head of sh r1 and 2 more; count 1/2/3/4: o x t y | l k s e | d m | r f) + d (head of d r1 and 8 more; count 1/2/3/4: o x t y | l k s e | d m | r f)
+  f85r1.3:
+    tarar      no cut into at most three such pieces
+    otedy      ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    opcheey    no cut into at most three such pieces
+    ykdair     no cut into at most three such pieces
+    chy        no cut into at most three such pieces
+    qotedy     q (head of qokar r1; count 1: o x t y) + ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    qokchdy    no cut into at most three such pieces
+    otedy      ote (head of otey r1; count 3: d m) + dy (head of dydas r1; count 2: l k s e)
+    cheol      no cut into at most three such pieces
+    saiin      saiin (head of saiin r1; count 2/3/4: l k s e | d m | r f)
+    otedam     no cut into at most three such pieces
+the best program of the hand on the clean prose (76 words in one way): a word begins with disc 3; disc 3: x r2:5 on ring 3, disc 4: x r2:56 on ring 4
+  f66r.54:
+    qokeeody   not written
+    qokeody    not written
+    qokeody    not written
+    qokar      not written
+    sheky      not written
+    qokeeody   not written
+    okedy      not written
+    kodary     not written
+  f66r.51:
+    sair       not written
+    shekey     not written
+    qokeedar   not written
+    okal       not written
+    okedy      not written
+    qokeedy    not written
+    qokal      not written
+    okedy      not written
+    qokshd     not written
+  f85r1.3:
+    tarar      not written
+    otedy      not written
+    opcheey    not written
+    ykdair     not written
+    chy        not written
+    qotedy     not written
+    qokchdy    not written
+    otedy      not written
+    cheol      not written
+    saiin      not written
+    otedam     not written
+programs of the hand that write both qokeeody and qokeody (f66r.54), of 1984 programs:
+  x written, rank, mixed/left          drawn counts  42 programs; deals with such a program 179 of 200
+    the best of them on the clean prose (56 words in one way): a word begins with disc 3; disc 3: v r3:20 (of vo) on ring 1, disc 4: @172; r2:33 on ring 4
+  f66r.54:
+    qokeeody   1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on s (copy 3, count 2): eeody of oteeody
+    qokeody    1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on m (copy 3, count 3): eody of oteeody
+    qokeody    1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on m (copy 3, count 3): eody of oteeody
+    qokar      2 readings: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on f (copy 4, count 4): ar of teodar  or  disc 3 on f (copy 1, count 4): qokar of qokar
+    sheky      2 readings: disc 3 on l (copy 2, count 2): she of sher  disc 4 on e (copy 3, count 2): ky of sheky  or  disc 3 on f (copy 3, count 4): sh of sh  disc 4 on y (copy 3, count 1): eky of sheky
+    qokeeody   1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on s (copy 3, count 2): eeody of oteeody
+    okedy      not written
+    kodary     2 readings: disc 3 on o (copy 1, count 1): k of karody  disc 4 on k (copy 4, count 2): odar of teodar  disc 3 on o (copy 4, count 1): y of y  or  disc 3 on o (copy 1, count 1): k of karody  disc 4 on k (copy 4, count 2): odar of teodar  disc 3 on y (copy 3, count 1): y of yty
+  f66r.51:
+    sair       not written
+    shekey     not written
+    qokeedar   not written
+    okal       1 reading: disc 3 on l (copy 3, count 2): ok of okey  disc 4 on r (copy 4, count 4): al of otodal
+    okedy      not written
+    qokeedy    not written
+    qokal      1 reading: disc 3 on m (copy 1, count 3): qok of qokar  disc 4 on r (copy 4, count 4): al of otodal
+    okedy      not written
+    qokshd     not written
+  f85r1.3:
+    tarar      not written
+    otedy      not written
+    opcheey    not written
+    ykdair     not written
+    chy        not written
+    qotedy     not written
+    qokchdy    not written
+    otedy      not written
+    cheol      not written
+    saiin      2 readings: disc 3 on d (copy 2, count 3): saiin of saiin  or  disc 3 on r (copy 2, count 4): saiin of saiin
+    otedam     not written
+  x written, rank, mixed/right         drawn counts   7 programs; deals with such a program 84 of 200
+  x written, rank, head/left           drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, head/right          drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, tail/left           drawn counts   0 programs; deals with such a program 0 of 200
+  x written, rank, tail/right          drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, mixed/left        drawn counts  32 programs; deals with such a program 179 of 200
+  x written, to end, mixed/right       drawn counts  10 programs; deals with such a program 84 of 200
+  x written, to end, head/left         drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, head/right        drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, tail/left         drawn counts   0 programs; deals with such a program 0 of 200
+  x written, to end, tail/right        drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, mixed/left             drawn counts  45 programs; deals with such a program 188 of 200
+  x mark, rank, mixed/right            drawn counts   2 programs; deals with such a program 44 of 200
+  x mark, rank, head/left              drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, head/right             drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, tail/left              drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, rank, tail/right             drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, mixed/left           drawn counts  32 programs; deals with such a program 188 of 200
+  x mark, to end, mixed/right          drawn counts   6 programs; deals with such a program 44 of 200
+  x mark, to end, head/left            drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, head/right           drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, tail/left            drawn counts   0 programs; deals with such a program 0 of 200
+  x mark, to end, tail/right           drawn counts   0 programs; deals with such a program 0 of 200
+
+$ machine.py words
+== words: x written, rank, mixed/left, nearest False, bench undone; counts o1 l2 d3 r4 (v) x1 k2 m3 f4 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+the best program on the clean prose (74 words in one way): a word begins with disc 3; disc 3: @171; r2:64 on ring 3, disc 4: x r2:22 on ring 4
+  disc 3: o os tal; l eodal s; d odal; r dal; x aiin fchey kedar; k chey edar; m ey y; f ol; t aiin edar keeol; s daiin dar; y aro chor keeod; e o or
+  disc 4: o eky; l ky; d y; x todal; k odal; m dal; f al; t eodar; s odar; y s teeody; e eeody
+   14 daiin      1 reading: disc 3 on s (copy 2, count 2): daiin of chedaiin
+   13 ol         1 reading: disc 3 on f (copy 3, count 4): ol of lkeeol
+    9 dar        1 reading: disc 3 on s (copy 1, count 2): dar of tedar
+    7 or         1 reading: disc 3 on e (copy 1, count 2): or of tchor
+    7 dal        1 reading: disc 3 on r (copy 2, count 4): dal of deeodal
+    5 s          1 reading: disc 3 on l (copy 3, count 2): s of aros
+    3 y          1 reading: disc 3 on m (copy 2, count 3): y of chety
+    3 daly       1 reading: disc 3 on r (copy 2, count 4): dal of deeodal  disc 4 on d (copy 3, count 3): y of sheky
+    3 chor       1 reading: disc 3 on y (copy 1, count 1): chor of tchor
+    2 chey       1 reading: disc 3 on k (copy 4, count 2): chey of ofchey
+    1 oly        1 reading: disc 3 on f (copy 3, count 4): ol of lkeeol  disc 4 on d (copy 3, count 3): y of sheky
+    1 ols        1 reading: disc 3 on f (copy 3, count 4): ol of lkeeol  disc 4 on y (copy 3, count 1): s of as
+    1 olky       1 reading: disc 3 on f (copy 3, count 4): ol of lkeeol  disc 4 on l (copy 3, count 2): ky of sheky
+    1 oky        1 reading: disc 3 on e (copy 4, count 2): o of daro  disc 4 on l (copy 3, count 2): ky of sheky
+    1 keeody     1 reading: disc 3 on y (copy 3, count 1): keeod of okeeod  disc 4 on d (copy 3, count 3): y of sheky
+    1 dary       1 reading: disc 3 on s (copy 1, count 2): dar of tedar  disc 4 on d (copy 3, count 3): y of sheky
+    1 dalky      1 reading: disc 3 on r (copy 2, count 4): dal of deeodal  disc 4 on l (copy 3, count 2): ky of sheky
+    1 dalal      1 reading: disc 3 on r (copy 2, count 4): dal of deeodal  disc 4 on f (copy 3, count 4): al of otodal
+
+$ machine.py words --variant "x mark, rank, tail/right"
+== words: x mark, rank, tail/right, nearest False, bench undone; counts o1 l2 d3 r4 (v) (x) k1 m2 f3 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+the best program on the clean prose (114 words in one way): a word begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4
+  disc 3: o aiin al s; l aiin dal es yf; d daiin odal shes; r daiin fchey kedar; k y; m dal ey ol ty; f eol k tey; t aiin ar; s daiin l sh; y o r s; e d os vo
+  disc 4: o m; l m x y; d eky r; r k sheky; k al o y; m dal t; f odal s; t e s; s dar x; y @1171; aiin ar y; e aiin dy
+   13 ol         1 reading: disc 3 on m (copy 3, count 2): ol of lkeeol
+    9 dar        1 reading: disc 3 on e (copy 3, count 2): d of d  disc 4 on y (copy 4, count 1): ar of teodar
+    7 shey       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on t (copy 2, count 1): e of e  disc 3 on k (copy 2, count 1): y of chety
+    7 or         1 reading: disc 3 on y (copy 4, count 1): o of daro  disc 4 on d (copy 3, count 3): r of r
+    7 ar         1 reading: disc 3 on t (copy 1, count 1): ar of tedar
+    5 sheol      1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on t (copy 2, count 1): e of e  disc 3 on m (copy 3, count 2): ol of lkeeol
+    4 otar       1 reading: disc 3 on y (copy 4, count 1): o of daro  disc 4 on m (copy 1, count 2): t of t  disc 3 on t (copy 1, count 1): ar of tedar
+    4 okar       1 reading: disc 3 on y (copy 4, count 1): o of daro  disc 4 on r (copy 2, count 4): k of k  disc 3 on t (copy 1, count 1): ar of tedar
+    3 y          1 reading: disc 3 on k (copy 2, count 1): y of chety
+    3 shor       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on k (copy 3, count 1): o of o  disc 3 on y (copy 1, count 1): r of tchor
+    3 dor        1 reading: disc 3 on e (copy 3, count 2): d of d  disc 4 on k (copy 3, count 1): o of o  disc 3 on y (copy 1, count 1): r of tchor
+    3 dol        1 reading: disc 3 on e (copy 3, count 2): d of d  disc 4 on k (copy 3, count 1): o of o  disc 3 on s (copy 3, count 2): l of l
+    3 al         1 reading: disc 3 on o (copy 2, count 1): al of deeodal
+    2 shol       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on k (copy 3, count 1): o of o  disc 3 on s (copy 3, count 2): l of l
+    2 shdy       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on e (copy 3, count 2): dy of oteeody
+    2 shdar      1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on s (copy 4, count 2): dar of teodar
+    2 okal       1 reading: disc 3 on y (copy 4, count 1): o of daro  disc 4 on r (copy 2, count 4): k of k  disc 3 on o (copy 2, count 1): al of deeodal
+    1 yteol      1 reading: disc 3 on k (copy 2, count 1): y of chety  disc 4 on m (copy 1, count 2): t of t  disc 3 on f (copy 3, count 3): eol of lkeeol
+    1 ytar       1 reading: disc 3 on k (copy 2, count 1): y of chety  disc 4 on m (copy 1, count 2): t of t  disc 3 on t (copy 1, count 1): ar of tedar
+    1 ykol       1 reading: disc 3 on k (copy 2, count 1): y of chety  disc 4 on r (copy 2, count 4): k of k  disc 3 on m (copy 3, count 2): ol of lkeeol
+    1 yko        1 reading: disc 3 on k (copy 2, count 1): y of chety  disc 4 on r (copy 2, count 4): k of k  disc 3 on y (copy 4, count 1): o of daro
+    1 shty       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on m (copy 1, count 2): t of t  disc 3 on k (copy 2, count 1): y of chety
+    1 shky       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on r (copy 2, count 4): k of k  disc 3 on k (copy 2, count 1): y of chety
+    1 sheodal    1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on t (copy 2, count 1): e of e  disc 3 on d (copy 2, count 3): odal of deeodal
+    1 sheky      1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on d (copy 4, count 3): eky of sheky
+    1 sheeol     1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on t (copy 2, count 1): e of e  disc 3 on f (copy 3, count 3): eol of lkeeol
+    1 shed       1 reading: disc 3 on s (copy 1, count 2): sh of sh  disc 4 on t (copy 2, count 1): e of e  disc 3 on e (copy 3, count 2): d of d
+    1 sh         1 reading: disc 3 on s (copy 1, count 2): sh of sh
+    1 rol        1 reading: disc 3 on y (copy 1, count 1): r of tchor  disc 4 on k (copy 3, count 1): o of o  disc 3 on s (copy 3, count 2): l of l
+    1 otol       1 reading: disc 3 on y (copy 4, count 1): o of daro  disc 4 on m (copy 1, count 2): t of t  disc 3 on m (copy 3, count 2): ol of lkeeol
+
+$ machine.py fit
+== fit: drawn counts against 200 deals of the same counts among the written signs of the row
+nearest False, bench undone, seed 1; every number is the best program of the hand
+refit: the program fitted on that text; carried: the program fitted on the clean prose, read on that text
+  x written, rank, mixed/left          clean    refit    of   637: drawn    74; deals 47 to 124, mean 76.0; as high 102 of 200
+      a word begins with disc 3; disc 3: @171; r2:64 on ring 3, disc 4: x r2:22 on ring 4; both ways held, 152 of 200 random messages read back in one way; alone by letters 74
+  x written, rank, mixed/left          rest zl  refit    of 22504: drawn  2465; deals 1609 to 3636, mean 2505.7; as high 108 of 200
+  x written, rank, mixed/left          rest zl  carried  of 22504: drawn  2135; deals 1251 to 3636, mean 2321.7; as high 125 of 200
+  x written, rank, mixed/left          rest it  refit    of 22151: drawn  2299; deals 1572 to 3522, mean 2353.6; as high 112 of 200
+  x written, rank, mixed/left          rest it  carried  of 22151: drawn  1928; deals 1210 to 3522, mean 2188.4; as high 145 of 200
+  x written, to end, mixed/left        clean    refit    of   637: drawn    97; deals 47 to 124, mean 76.0; as high 13 of 200
+      a word begins with disc 4; disc 3: v r2:55 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 93 of 200 random messages read back in one way; alone by letters 97
+  x written, to end, mixed/left        rest zl  refit    of 22504: drawn  2949; deals 1609 to 3636, mean 2505.7; as high 18 of 200
+  x written, to end, mixed/left        rest zl  carried  of 22504: drawn  2463; deals 1251 to 3636, mean 2321.7; as high 71 of 200
+  x written, to end, mixed/left        rest it  refit    of 22151: drawn  2768; deals 1572 to 3522, mean 2353.6; as high 19 of 200
+  x written, to end, mixed/left        rest it  carried  of 22151: drawn  2451; deals 1210 to 3522, mean 2188.4; as high 50 of 200
+  x mark, rank, mixed/left             clean    refit    of   637: drawn    73; deals 46 to 115, mean 73.5; as high 101 of 200
+      a word begins with disc 4; disc 3: v r2:21 on ring 3, disc 4: x r4:33 on ring 1; both ways held, 93 of 200 random messages read back in one way; alone by letters 73
+  x mark, rank, mixed/left             rest zl  refit    of 22504: drawn  2447; deals 1577 to 3309, mean 2435.3; as high 101 of 200
+  x mark, rank, mixed/left             rest zl  carried  of 22504: drawn  1799; deals 1295 to 3016, mean 2247.8; as high 179 of 200
+  x mark, rank, mixed/left             rest it  refit    of 22151: drawn  2305; deals 1473 to 3080, mean 2287.9; as high 95 of 200
+  x mark, rank, mixed/left             rest it  carried  of 22151: drawn  1805; deals 1278 to 2931, mean 2121.8; as high 161 of 200
+  x mark, to end, mixed/left           clean    refit    of   637: drawn    90; deals 46 to 115, mean 73.5; as high 15 of 200
+      a word begins with disc 4; disc 3: v r2:55 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 92 of 200 random messages read back in one way; alone by letters 90
+  x mark, to end, mixed/left           rest zl  refit    of 22504: drawn  2924; deals 1577 to 3309, mean 2435.3; as high 10 of 200
+  x mark, to end, mixed/left           rest zl  carried  of 22504: drawn  2304; deals 1295 to 3016, mean 2247.8; as high 87 of 200
+  x mark, to end, mixed/left           rest it  refit    of 22151: drawn  2742; deals 1473 to 3080, mean 2287.9; as high 17 of 200
+  x mark, to end, mixed/left           rest it  carried  of 22151: drawn  2288; deals 1278 to 2931, mean 2121.8; as high 64 of 200
+  x written, rank, mixed/right         clean    refit    of   637: drawn   103; deals 64 to 134, mean 90.6; as high 29 of 200
+      a word begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 95 of 200 random messages read back in one way; alone by letters 103
+  x written, rank, mixed/right         rest zl  refit    of 22504: drawn  3646; deals 2253 to 4473, mean 3103.5; as high 22 of 200
+  x written, rank, mixed/right         rest zl  carried  of 22504: drawn  3623; deals 1874 to 4473, mean 2951.3; as high 19 of 200
+  x written, rank, mixed/right         rest it  refit    of 22151: drawn  3349; deals 2098 to 4170, mean 2860.7; as high 23 of 200
+  x written, rank, mixed/right         rest it  carried  of 22151: drawn  3330; deals 1683 to 4170, mean 2728.9; as high 21 of 200
+  x written, to end, mixed/right       clean    refit    of   637: drawn    98; deals 64 to 134, mean 90.6; as high 47 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 79 of 200 random messages read back in one way; alone by letters 98
+  x written, to end, mixed/right       rest zl  refit    of 22504: drawn  3695; deals 2253 to 4473, mean 3103.5; as high 19 of 200
+  x written, to end, mixed/right       rest zl  carried  of 22504: drawn  3695; deals 1874 to 4473, mean 2951.3; as high 17 of 200
+  x written, to end, mixed/right       rest it  refit    of 22151: drawn  3383; deals 2098 to 4170, mean 2860.7; as high 19 of 200
+  x written, to end, mixed/right       rest it  carried  of 22151: drawn  3383; deals 1683 to 4170, mean 2728.9; as high 16 of 200
+  x mark, rank, mixed/right            clean    refit    of   637: drawn   114; deals 69 to 132, mean 93.7; as high 13 of 200
+      a word begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4; both ways held, 83 of 200 random messages read back in one way; alone by letters 114
+  x mark, rank, mixed/right            rest zl  refit    of 22504: drawn  4106; deals 2358 to 4721, mean 3200.8; as high 6 of 200
+  x mark, rank, mixed/right            rest zl  carried  of 22504: drawn  4106; deals 1908 to 4328, mean 3059.5; as high 4 of 200
+  x mark, rank, mixed/right            rest it  refit    of 22151: drawn  3781; deals 2188 to 4328, mean 2944.9; as high 6 of 200
+  x mark, rank, mixed/right            rest it  carried  of 22151: drawn  3781; deals 1731 to 3951, mean 2827.6; as high 4 of 200
+  x mark, to end, mixed/right          clean    refit    of   637: drawn   110; deals 69 to 132, mean 93.7; as high 22 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 82 of 200 random messages read back in one way; alone by letters 110
+  x mark, to end, mixed/right          rest zl  refit    of 22504: drawn  4115; deals 2358 to 4721, mean 3200.8; as high 6 of 200
+  x mark, to end, mixed/right          rest zl  carried  of 22504: drawn  4115; deals 1908 to 4328, mean 3059.5; as high 4 of 200
+  x mark, to end, mixed/right          rest it  refit    of 22151: drawn  3798; deals 2188 to 4328, mean 2944.9; as high 6 of 200
+  x mark, to end, mixed/right          rest it  carried  of 22151: drawn  3798; deals 1731 to 3951, mean 2827.6; as high 4 of 200
+  x written, rank, head/left           clean    refit    of   637: drawn    90; deals 69 to 132, mean 90.7; as high 109 of 200
+      a word begins with disc 3; disc 3: @170; r2:29 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 75 of 200 random messages read back in one way; alone by letters 90
+  x written, rank, head/left           rest zl  refit    of 22504: drawn  3785; deals 2430 to 5047, mean 3500.9; as high 42 of 200
+  x written, rank, head/left           rest zl  carried  of 22504: drawn  3239; deals 2094 to 5047, mean 3294.3; as high 104 of 200
+  x written, rank, head/left           rest it  refit    of 22151: drawn  3612; deals 2286 to 4621, mean 3238.1; as high 28 of 200
+  x written, rank, head/left           rest it  carried  of 22151: drawn  2996; deals 1957 to 4621, mean 3052.4; as high 101 of 200
+  x written, to end, head/left         clean    refit    of   637: drawn   103; deals 69 to 132, mean 90.7; as high 19 of 200
+      a word begins with disc 4; disc 3: x r2:56 on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 94 of 200 random messages read back in one way; alone by letters 103
+  x written, to end, head/left         rest zl  refit    of 22504: drawn  3077; deals 2430 to 5047, mean 3500.9; as high 172 of 200
+  x written, to end, head/left         rest zl  carried  of 22504: drawn  3077; deals 2094 to 5047, mean 3294.3; as high 129 of 200
+  x written, to end, head/left         rest it  refit    of 22151: drawn  2898; deals 2286 to 4621, mean 3238.1; as high 163 of 200
+  x written, to end, head/left         rest it  carried  of 22151: drawn  2898; deals 1957 to 4621, mean 3052.4; as high 118 of 200
+  x mark, rank, head/left              clean    refit    of   637: drawn    90; deals 66 to 125, mean 90.7; as high 105 of 200
+      a word begins with disc 3; disc 3: x r2:56 on ring 3, disc 4: @171; r2:30 on ring 4; both ways held, 50 of 200 random messages read back in one way; alone by letters 90
+  x mark, rank, head/left              rest zl  refit    of 22504: drawn  3589; deals 2469 to 4950, mean 3426.5; as high 70 of 200
+  x mark, rank, head/left              rest zl  carried  of 22504: drawn  2738; deals 2067 to 4773, mean 3217.5; as high 162 of 200
+  x mark, rank, head/left              rest it  refit    of 22151: drawn  3358; deals 2336 to 4678, mean 3171.2; as high 65 of 200
+  x mark, rank, head/left              rest it  carried  of 22151: drawn  2475; deals 1889 to 4431, mean 2984.5; as high 169 of 200
+  x mark, to end, head/left            clean    refit    of   637: drawn   100; deals 66 to 125, mean 90.7; as high 39 of 200
+      a word begins with disc 4; disc 3: x r2:56 on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 82 of 200 random messages read back in one way; alone by letters 100
+  x mark, to end, head/left            rest zl  refit    of 22504: drawn  3048; deals 2469 to 4950, mean 3426.5; as high 160 of 200
+  x mark, to end, head/left            rest zl  carried  of 22504: drawn  3048; deals 2067 to 4773, mean 3217.5; as high 121 of 200
+  x mark, to end, head/left            rest it  refit    of 22151: drawn  2870; deals 2336 to 4678, mean 3171.2; as high 153 of 200
+  x mark, to end, head/left            rest it  carried  of 22151: drawn  2870; deals 1889 to 4431, mean 2984.5; as high 117 of 200
+  x written, rank, head/right          clean    refit    of   637: drawn    60; deals 27 to 85, mean 54.1; as high 57 of 200
+      a word begins with disc 4; disc 3: v r3:20 (of vo) on ring 1, disc 4: @170; r4:7 on ring 1; both ways held, 134 of 200 random messages read back in one way; alone by letters 60
+  x written, rank, head/right          rest zl  refit    of 22504: drawn  2020; deals 979 to 3118, mean 2043.8; as high 100 of 200
+  x written, rank, head/right          rest zl  carried  of 22504: drawn  1990; deals 893 to 3011, mean 1856.9; as high 72 of 200
+  x written, rank, head/right          rest it  refit    of 22151: drawn  1905; deals 954 to 2984, mean 1918.8; as high 99 of 200
+  x written, rank, head/right          rest it  carried  of 22151: drawn  1837; deals 804 to 2916, mean 1732.8; as high 79 of 200
+  x written, to end, head/right        clean    refit    of   637: drawn    61; deals 27 to 85, mean 54.1; as high 47 of 200
+      a word begins with disc 3; disc 3: @169;v r2:43 on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 150 of 200 random messages read back in one way; alone by letters 61
+  x written, to end, head/right        rest zl  refit    of 22504: drawn  2678; deals 979 to 3118, mean 2043.8; as high 11 of 200
+  x written, to end, head/right        rest zl  carried  of 22504: drawn  2520; deals 893 to 3011, mean 1856.9; as high 15 of 200
+  x written, to end, head/right        rest it  refit    of 22151: drawn  2652; deals 954 to 2984, mean 1918.8; as high 7 of 200
+  x written, to end, head/right        rest it  carried  of 22151: drawn  2431; deals 804 to 2916, mean 1732.8; as high 10 of 200
+  x mark, rank, head/right             clean    refit    of   637: drawn    79; deals 30 to 83, mean 54.6; as high 3 of 200
+      a word begins with disc 4; disc 3: v r2:21 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 128 of 200 random messages read back in one way; alone by letters 79
+  x mark, rank, head/right             rest zl  refit    of 22504: drawn  2432; deals 1115 to 3198, mean 2074.5; as high 36 of 200
+  x mark, rank, head/right             rest zl  carried  of 22504: drawn  2432; deals 990 to 3000, mean 1913.9; as high 28 of 200
+  x mark, rank, head/right             rest it  refit    of 22151: drawn  2253; deals 988 to 2994, mean 1952.2; as high 39 of 200
+  x mark, rank, head/right             rest it  carried  of 22151: drawn  2253; deals 886 to 2830, mean 1782.8; as high 29 of 200
+  x mark, to end, head/right           clean    refit    of   637: drawn    60; deals 30 to 83, mean 54.6; as high 60 of 200
+      a word begins with disc 3; disc 3: @169;v r2:43 on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 158 of 200 random messages read back in one way; alone by letters 60
+  x mark, to end, head/right           rest zl  refit    of 22504: drawn  2528; deals 1115 to 3198, mean 2074.5; as high 27 of 200
+  x mark, to end, head/right           rest zl  carried  of 22504: drawn  2406; deals 990 to 3000, mean 1913.9; as high 29 of 200
+  x mark, to end, head/right           rest it  refit    of 22151: drawn  2512; deals 988 to 2994, mean 1952.2; as high 18 of 200
+  x mark, to end, head/right           rest it  carried  of 22151: drawn  2327; deals 886 to 2830, mean 1782.8; as high 24 of 200
+  x written, rank, tail/left           clean    refit    of   637: drawn    82; deals 40 to 100, mean 71.9; as high 29 of 200
+      a word begins with disc 3; disc 3: @171; r2:64 on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 157 of 200 random messages read back in one way; alone by letters 82
+  x written, rank, tail/left           rest zl  refit    of 22504: drawn  2799; deals 1374 to 3469, mean 2438.2; as high 26 of 200
+  x written, rank, tail/left           rest zl  carried  of 22504: drawn  2562; deals 1252 to 3469, mean 2326.7; as high 43 of 200
+  x written, rank, tail/left           rest it  refit    of 22151: drawn  2554; deals 1188 to 3241, mean 2267.9; as high 38 of 200
+  x written, rank, tail/left           rest it  carried  of 22151: drawn  2373; deals 1073 to 3241, mean 2172.8; as high 53 of 200
+  x written, to end, tail/left         clean    refit    of   637: drawn    74; deals 40 to 100, mean 71.9; as high 92 of 200
+      a word begins with disc 3; disc 3: x r2:56 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 159 of 200 random messages read back in one way; alone by letters 74
+  x written, to end, tail/left         rest zl  refit    of 22504: drawn  2644; deals 1374 to 3469, mean 2438.2; as high 55 of 200
+  x written, to end, tail/left         rest zl  carried  of 22504: drawn  2231; deals 1252 to 3469, mean 2326.7; as high 120 of 200
+  x written, to end, tail/left         rest it  refit    of 22151: drawn  2403; deals 1188 to 3241, mean 2267.9; as high 68 of 200
+  x written, to end, tail/left         rest it  carried  of 22151: drawn  2082; deals 1073 to 3241, mean 2172.8; as high 119 of 200
+  x mark, rank, tail/left              clean    refit    of   637: drawn    80; deals 43 to 95, mean 70.0; as high 36 of 200
+      a word begins with disc 3; disc 3: v r2:21 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 174 of 200 random messages read back in one way; alone by letters 80
+  x mark, rank, tail/left              rest zl  refit    of 22504: drawn  2756; deals 1263 to 3183, mean 2379.4; as high 25 of 200
+  x mark, rank, tail/left              rest zl  carried  of 22504: drawn  2438; deals 1086 to 3183, mean 2269.8; as high 72 of 200
+  x mark, rank, tail/left              rest it  refit    of 22151: drawn  2530; deals 1202 to 2946, mean 2209.2; as high 32 of 200
+  x mark, rank, tail/left              rest it  carried  of 22151: drawn  2248; deals 1024 to 2946, mean 2113.4; as high 75 of 200
+  x mark, to end, tail/left            clean    refit    of   637: drawn    78; deals 43 to 95, mean 70.0; as high 50 of 200
+      a word begins with disc 3; disc 3: @169;v r2:9 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 196 of 200 random messages read back in one way; alone by letters 78
+  x mark, to end, tail/left            rest zl  refit    of 22504: drawn  2558; deals 1263 to 3183, mean 2379.4; as high 69 of 200
+  x mark, to end, tail/left            rest zl  carried  of 22504: drawn  2247; deals 1086 to 3183, mean 2269.8; as high 106 of 200
+  x mark, to end, tail/left            rest it  refit    of 22151: drawn  2354; deals 1202 to 2946, mean 2209.2; as high 73 of 200
+  x mark, to end, tail/left            rest it  carried  of 22151: drawn  2047; deals 1024 to 2946, mean 2113.4; as high 117 of 200
+  x written, rank, tail/right          clean    refit    of   637: drawn   103; deals 66 to 118, mean 93.3; as high 34 of 200
+      a word begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 95 of 200 random messages read back in one way; alone by letters 103
+  x written, rank, tail/right          rest zl  refit    of 22504: drawn  3831; deals 2286 to 4473, mean 3225.2; as high 12 of 200
+  x written, rank, tail/right          rest zl  carried  of 22504: drawn  3623; deals 2252 to 4473, mean 3072.9; as high 21 of 200
+  x written, rank, tail/right          rest it  refit    of 22151: drawn  3648; deals 2104 to 4170, mean 2978.8; as high 8 of 200
+  x written, rank, tail/right          rest it  carried  of 22151: drawn  3330; deals 2041 to 4170, mean 2837.5; as high 22 of 200
+  x written, to end, tail/right        clean    refit    of   637: drawn    98; deals 66 to 118, mean 93.3; as high 62 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 79 of 200 random messages read back in one way; alone by letters 98
+  x written, to end, tail/right        rest zl  refit    of 22504: drawn  3695; deals 2286 to 4473, mean 3225.2; as high 22 of 200
+  x written, to end, tail/right        rest zl  carried  of 22504: drawn  3695; deals 2252 to 4473, mean 3072.9; as high 19 of 200
+  x written, to end, tail/right        rest it  refit    of 22151: drawn  3383; deals 2104 to 4170, mean 2978.8; as high 23 of 200
+  x written, to end, tail/right        rest it  carried  of 22151: drawn  3383; deals 2041 to 4170, mean 2837.5; as high 19 of 200
+  x mark, rank, tail/right             clean    refit    of   637: drawn   114; deals 69 to 125, mean 94.1; as high 8 of 200
+      a word begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4; both ways held, 83 of 200 random messages read back in one way; alone by letters 114
+  x mark, rank, tail/right             rest zl  refit    of 22504: drawn  4106; deals 2358 to 4721, mean 3241.8; as high 7 of 200
+  x mark, rank, tail/right             rest zl  carried  of 22504: drawn  4106; deals 1909 to 4688, mean 3083.9; as high 7 of 200
+  x mark, rank, tail/right             rest it  refit    of 22151: drawn  3781; deals 2188 to 4328, mean 2978.7; as high 7 of 200
+  x mark, rank, tail/right             rest it  carried  of 22151: drawn  3781; deals 1731 to 4296, mean 2844.6; as high 7 of 200
+  x mark, to end, tail/right           clean    refit    of   637: drawn   110; deals 69 to 125, mean 94.1; as high 13 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 82 of 200 random messages read back in one way; alone by letters 110
+  x mark, to end, tail/right           rest zl  refit    of 22504: drawn  4115; deals 2358 to 4721, mean 3241.8; as high 7 of 200
+  x mark, to end, tail/right           rest zl  carried  of 22504: drawn  4115; deals 1909 to 4688, mean 3083.9; as high 7 of 200
+  x mark, to end, tail/right           rest it  refit    of 22151: drawn  3798; deals 2188 to 4328, mean 2978.7; as high 7 of 200
+  x mark, to end, tail/right           rest it  carried  of 22151: drawn  3798; deals 1731 to 4296, mean 2844.6; as high 7 of 200
+variants with at most 2 of 200 deals as high on every text (clean, rest it, rest zl): 0 of 24
+variants with at most 10 of 200 deals as high on every text (clean, rest it, rest zl): 1 of 24: x mark, rank, tail/right
+
+$ machine.py fit --nearest
+== fit: drawn counts against 200 deals of the same counts, dealt anywhere
+nearest True, bench undone, seed 1; every number is the best program of the hand
+refit: the program fitted on that text; carried: the program fitted on the clean prose, read on that text
+  x written, rank, mixed/left          clean    refit    of   637: drawn    76; deals 48 to 111, mean 75.8; as high 95 of 200
+      a word begins with disc 3; disc 3: x r2:5 on ring 3, disc 4: x r2:56 on ring 4; both ways held, 162 of 200 random messages read back in one way; alone by letters 76
+  x written, rank, mixed/left          rest zl  refit    of 22504: drawn  2739; deals 1765 to 3525, mean 2544.9; as high 55 of 200
+  x written, rank, mixed/left          rest zl  carried  of 22504: drawn  2739; deals 1380 to 3525, mean 2397.6; as high 44 of 200
+  x written, rank, mixed/left          rest it  refit    of 22151: drawn  2604; deals 1595 to 3257, mean 2368.4; as high 44 of 200
+  x written, rank, mixed/left          rest it  carried  of 22151: drawn  2604; deals 1331 to 3257, mean 2230.8; as high 35 of 200
+  x written, to end, mixed/left        clean    refit    of   637: drawn    86; deals 48 to 111, mean 75.8; as high 33 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 98 of 200 random messages read back in one way; alone by letters 86
+  x written, to end, mixed/left        rest zl  refit    of 22504: drawn  2699; deals 1765 to 3525, mean 2544.9; as high 58 of 200
+  x written, to end, mixed/left        rest zl  carried  of 22504: drawn  2513; deals 1380 to 3525, mean 2397.6; as high 70 of 200
+  x written, to end, mixed/left        rest it  refit    of 22151: drawn  2508; deals 1595 to 3257, mean 2368.4; as high 64 of 200
+  x written, to end, mixed/left        rest it  carried  of 22151: drawn  2362; deals 1331 to 3257, mean 2230.8; as high 65 of 200
+  x mark, rank, mixed/left             clean    refit    of   637: drawn    83; deals 49 to 113, mean 75.0; as high 49 of 200
+      a word begins with disc 3; disc 3: @170; r2:12 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 79 of 200 random messages read back in one way; alone by letters 83
+  x mark, rank, mixed/left             rest zl  refit    of 22504: drawn  2674; deals 1658 to 3352, mean 2567.4; as high 72 of 200
+  x mark, rank, mixed/left             rest zl  carried  of 22504: drawn  2674; deals 1352 to 3352, mean 2424.6; as high 55 of 200
+  x mark, rank, mixed/left             rest it  refit    of 22151: drawn  2462; deals 1571 to 3108, mean 2378.2; as high 82 of 200
+  x mark, rank, mixed/left             rest it  carried  of 22151: drawn  2462; deals 1235 to 3097, mean 2250.3; as high 59 of 200
+  x mark, to end, mixed/left           clean    refit    of   637: drawn    80; deals 49 to 113, mean 75.0; as high 68 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 103 of 200 random messages read back in one way; alone by letters 80
+  x mark, to end, mixed/left           rest zl  refit    of 22504: drawn  2689; deals 1658 to 3352, mean 2567.4; as high 71 of 200
+  x mark, to end, mixed/left           rest zl  carried  of 22504: drawn  2564; deals 1352 to 3352, mean 2424.6; as high 71 of 200
+  x mark, to end, mixed/left           rest it  refit    of 22151: drawn  2499; deals 1571 to 3108, mean 2378.2; as high 74 of 200
+  x mark, to end, mixed/left           rest it  carried  of 22151: drawn  2327; deals 1235 to 3097, mean 2250.3; as high 85 of 200
+  x written, rank, mixed/right         clean    refit    of   637: drawn    65; deals 43 to 110, mean 70.2; as high 123 of 200
+      a word begins with disc 3; disc 3: @169;v r2:26 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 54 of 200 random messages read back in one way; alone by letters 65
+  x written, rank, mixed/right         rest zl  refit    of 22504: drawn  2102; deals 1639 to 3332, mean 2324.6; as high 133 of 200
+  x written, rank, mixed/right         rest zl  carried  of 22504: drawn  1870; deals 1227 to 3332, mean 2148.2; as high 143 of 200
+  x written, rank, mixed/right         rest it  refit    of 22151: drawn  2014; deals 1464 to 3170, mean 2156.7; as high 114 of 200
+  x written, rank, mixed/right         rest it  carried  of 22151: drawn  1726; deals 1076 to 3170, mean 1989.9; as high 143 of 200
+  x written, to end, mixed/right       clean    refit    of   637: drawn    76; deals 43 to 110, mean 70.2; as high 68 of 200
+      a word begins with disc 4; disc 3: x r2:39 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 57 of 200 random messages read back in one way; alone by letters 76
+  x written, to end, mixed/right       rest zl  refit    of 22504: drawn  2395; deals 1639 to 3332, mean 2324.6; as high 81 of 200
+  x written, to end, mixed/right       rest zl  carried  of 22504: drawn  2102; deals 1227 to 3332, mean 2148.2; as high 99 of 200
+  x written, to end, mixed/right       rest it  refit    of 22151: drawn  2209; deals 1464 to 3170, mean 2156.7; as high 84 of 200
+  x written, to end, mixed/right       rest it  carried  of 22151: drawn  1989; deals 1076 to 3170, mean 1989.9; as high 89 of 200
+  x mark, rank, mixed/right            clean    refit    of   637: drawn   101; deals 45 to 118, mean 74.1; as high 9 of 200
+      a word begins with disc 4; disc 3: @172; r2:16 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 70 of 200 random messages read back in one way; alone by letters 101
+  x mark, rank, mixed/right            rest zl  refit    of 22504: drawn  2825; deals 1643 to 3566, mean 2421.7; as high 38 of 200
+  x mark, rank, mixed/right            rest zl  carried  of 22504: drawn  2577; deals 1365 to 3566, mean 2277.0; as high 56 of 200
+  x mark, rank, mixed/right            rest it  refit    of 22151: drawn  2743; deals 1507 to 3411, mean 2258.2; as high 31 of 200
+  x mark, rank, mixed/right            rest it  carried  of 22151: drawn  2489; deals 1138 to 3411, mean 2120.2; as high 43 of 200
+  x mark, to end, mixed/right          clean    refit    of   637: drawn    98; deals 45 to 118, mean 74.1; as high 13 of 200
+      a word begins with disc 4; disc 3: x r2:39 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 84 of 200 random messages read back in one way; alone by letters 98
+  x mark, to end, mixed/right          rest zl  refit    of 22504: drawn  3127; deals 1643 to 3566, mean 2421.7; as high 11 of 200
+  x mark, to end, mixed/right          rest zl  carried  of 22504: drawn  3127; deals 1365 to 3566, mean 2277.0; as high 6 of 200
+  x mark, to end, mixed/right          rest it  refit    of 22151: drawn  2953; deals 1507 to 3411, mean 2258.2; as high 11 of 200
+  x mark, to end, mixed/right          rest it  carried  of 22151: drawn  2953; deals 1138 to 3411, mean 2120.2; as high 8 of 200
+  x written, rank, head/left           clean    refit    of   637: drawn    72; deals 51 to 106, mean 70.5; as high 84 of 200
+      a word begins with disc 3; disc 3: v r2:4 on ring 3, disc 4: @171; r2:30 on ring 4; both ways held, 26 of 200 random messages read back in one way; alone by letters 72
+  x written, rank, head/left           rest zl  refit    of 22504: drawn  2727; deals 1956 to 3813, mean 2681.0; as high 84 of 200
+  x written, rank, head/left           rest zl  carried  of 22504: drawn  2533; deals 1462 to 3813, mean 2480.6; as high 90 of 200
+  x written, rank, head/left           rest it  refit    of 22151: drawn  2549; deals 1687 to 3538, mean 2466.8; as high 76 of 200
+  x written, rank, head/left           rest it  carried  of 22151: drawn  2332; deals 1314 to 3538, mean 2285.9; as high 91 of 200
+  x written, to end, head/left         clean    refit    of   637: drawn    70; deals 51 to 106, mean 70.5; as high 106 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: x r2:22 on ring 4; both ways held, 28 of 200 random messages read back in one way; alone by letters 70
+  x written, to end, head/left         rest zl  refit    of 22504: drawn  2732; deals 1956 to 3813, mean 2681.0; as high 83 of 200
+  x written, to end, head/left         rest zl  carried  of 22504: drawn  2732; deals 1462 to 3813, mean 2480.6; as high 58 of 200
+  x written, to end, head/left         rest it  refit    of 22151: drawn  2428; deals 1687 to 3538, mean 2466.8; as high 107 of 200
+  x written, to end, head/left         rest it  carried  of 22151: drawn  2428; deals 1314 to 3538, mean 2285.9; as high 77 of 200
+  x mark, rank, head/left              clean    refit    of   637: drawn    83; deals 48 to 112, mean 72.8; as high 31 of 200
+      a word begins with disc 3; disc 3: v r2:4 on ring 3, disc 4: @171; r2:30 on ring 4; both ways held, 29 of 200 random messages read back in one way; alone by letters 83
+  x mark, rank, head/left              rest zl  refit    of 22504: drawn  3025; deals 1890 to 3834, mean 2710.5; as high 30 of 200
+  x mark, rank, head/left              rest zl  carried  of 22504: drawn  2910; deals 1627 to 3834, mean 2502.0; as high 28 of 200
+  x mark, rank, head/left              rest it  refit    of 22151: drawn  2701; deals 1683 to 3532, mean 2505.9; as high 50 of 200
+  x mark, rank, head/left              rest it  carried  of 22151: drawn  2612; deals 1346 to 3532, mean 2301.8; as high 37 of 200
+  x mark, to end, head/left            clean    refit    of   637: drawn    66; deals 48 to 112, mean 72.8; as high 154 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: @171; r2:30 on ring 4; both ways held, 29 of 200 random messages read back in one way; alone by letters 66
+  x mark, to end, head/left            rest zl  refit    of 22504: drawn  2651; deals 1890 to 3834, mean 2710.5; as high 117 of 200
+  x mark, to end, head/left            rest zl  carried  of 22504: drawn  2416; deals 1627 to 3834, mean 2502.0; as high 121 of 200
+  x mark, to end, head/left            rest it  refit    of 22151: drawn  2344; deals 1683 to 3532, mean 2505.9; as high 141 of 200
+  x mark, to end, head/left            rest it  carried  of 22151: drawn  2129; deals 1346 to 3532, mean 2301.8; as high 135 of 200
+  x written, rank, head/right          clean    refit    of   637: drawn    49; deals 28 to 93, mean 57.3; as high 152 of 200
+      a word begins with disc 3; disc 3: @170; r2:46 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 81 of 200 random messages read back in one way; alone by letters 49
+  x written, rank, head/right          rest zl  refit    of 22504: drawn  2043; deals 1211 to 3234, mean 2124.0; as high 105 of 200
+  x written, rank, head/right          rest zl  carried  of 22504: drawn  2043; deals 680 to 3234, mean 1924.7; as high 76 of 200
+  x written, rank, head/right          rest it  refit    of 22151: drawn  2025; deals 1058 to 3050, mean 1998.1; as high 85 of 200
+  x written, rank, head/right          rest it  carried  of 22151: drawn  2025; deals 571 to 3050, mean 1790.7; as high 55 of 200
+  x written, to end, head/right        clean    refit    of   637: drawn    73; deals 28 to 93, mean 57.3; as high 21 of 200
+      a word begins with disc 4; disc 3: @171; r2:64 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 113 of 200 random messages read back in one way; alone by letters 73
+  x written, to end, head/right        rest zl  refit    of 22504: drawn  2497; deals 1211 to 3234, mean 2124.0; as high 41 of 200
+  x written, to end, head/right        rest zl  carried  of 22504: drawn  2256; deals 680 to 3234, mean 1924.7; as high 46 of 200
+  x written, to end, head/right        rest it  refit    of 22151: drawn  2317; deals 1058 to 3050, mean 1998.1; as high 47 of 200
+  x written, to end, head/right        rest it  carried  of 22151: drawn  2094; deals 571 to 3050, mean 1790.7; as high 49 of 200
+  x mark, rank, head/right             clean    refit    of   637: drawn    77; deals 26 to 90, mean 57.2; as high 13 of 200
+      a word begins with disc 4; disc 3: @170; r2:12 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 112 of 200 random messages read back in one way; alone by letters 77
+  x mark, rank, head/right             rest zl  refit    of 22504: drawn  2496; deals 863 to 3267, mean 2171.3; as high 54 of 200
+  x mark, rank, head/right             rest zl  carried  of 22504: drawn  2496; deals 705 to 3115, mean 1976.6; as high 34 of 200
+  x mark, rank, head/right             rest it  refit    of 22151: drawn  2370; deals 847 to 3111, mean 2048.2; as high 53 of 200
+  x mark, rank, head/right             rest it  carried  of 22151: drawn  2370; deals 633 to 3020, mean 1845.7; as high 33 of 200
+  x mark, to end, head/right           clean    refit    of   637: drawn    69; deals 26 to 90, mean 57.2; as high 29 of 200
+      a word begins with disc 4; disc 3: @169;v r2:60 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 108 of 200 random messages read back in one way; alone by letters 69
+  x mark, to end, head/right           rest zl  refit    of 22504: drawn  2539; deals 863 to 3267, mean 2171.3; as high 49 of 200
+  x mark, to end, head/right           rest zl  carried  of 22504: drawn  1928; deals 705 to 3115, mean 1976.6; as high 107 of 200
+  x mark, to end, head/right           rest it  refit    of 22151: drawn  2436; deals 847 to 3111, mean 2048.2; as high 46 of 200
+  x mark, to end, head/right           rest it  carried  of 22151: drawn  1756; deals 633 to 3020, mean 1845.7; as high 111 of 200
+  x written, rank, tail/left           clean    refit    of   637: drawn    81; deals 38 to 96, mean 73.6; as high 44 of 200
+      a word begins with disc 3; disc 3: v r1:3 (of vs) on ring 3, disc 4: @1171; r4:17 on ring 1; both ways held, 140 of 200 random messages read back in one way; alone by letters 81
+  x written, rank, tail/left           rest zl  refit    of 22504: drawn  2876; deals 1361 to 3339, mean 2538.6; as high 29 of 200
+  x written, rank, tail/left           rest zl  carried  of 22504: drawn  2659; deals 1322 to 3274, mean 2423.7; as high 53 of 200
+  x written, rank, tail/left           rest it  refit    of 22151: drawn  2769; deals 1246 to 3158, mean 2357.8; as high 23 of 200
+  x written, rank, tail/left           rest it  carried  of 22151: drawn  2555; deals 1175 to 3108, mean 2259.4; as high 37 of 200
+  x written, to end, tail/left         clean    refit    of   637: drawn    94; deals 38 to 96, mean 73.6; as high 6 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 113 of 200 random messages read back in one way; alone by letters 94
+  x written, to end, tail/left         rest zl  refit    of 22504: drawn  3224; deals 1361 to 3339, mean 2538.6; as high 6 of 200
+  x written, to end, tail/left         rest zl  carried  of 22504: drawn  2902; deals 1322 to 3274, mean 2423.7; as high 24 of 200
+  x written, to end, tail/left         rest it  refit    of 22151: drawn  2955; deals 1246 to 3158, mean 2357.8; as high 11 of 200
+  x written, to end, tail/left         rest it  carried  of 22151: drawn  2757; deals 1175 to 3108, mean 2259.4; as high 21 of 200
+  x mark, rank, tail/left              clean    refit    of   637: drawn    79; deals 45 to 101, mean 72.8; as high 62 of 200
+      a word begins with disc 3; disc 3: v r2:21 on ring 3, disc 4: @170; r4:7 on ring 1; both ways held, 131 of 200 random messages read back in one way; alone by letters 79
+  x mark, rank, tail/left              rest zl  refit    of 22504: drawn  3143; deals 1564 to 3271, mean 2539.3; as high 8 of 200
+  x mark, rank, tail/left              rest zl  carried  of 22504: drawn  2482; deals 1431 to 3271, mean 2416.5; as high 101 of 200
+  x mark, rank, tail/left              rest it  refit    of 22151: drawn  2877; deals 1423 to 3044, mean 2353.8; as high 13 of 200
+  x mark, rank, tail/left              rest it  carried  of 22151: drawn  2302; deals 1337 to 3044, mean 2251.1; as high 98 of 200
+  x mark, to end, tail/left            clean    refit    of   637: drawn    82; deals 45 to 101, mean 72.8; as high 43 of 200
+      a word begins with disc 3; disc 3: v r1:35 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 154 of 200 random messages read back in one way; alone by letters 82
+  x mark, to end, tail/left            rest zl  refit    of 22504: drawn  2936; deals 1564 to 3271, mean 2539.3; as high 28 of 200
+  x mark, to end, tail/left            rest zl  carried  of 22504: drawn  2828; deals 1431 to 3271, mean 2416.5; as high 36 of 200
+  x mark, to end, tail/left            rest it  refit    of 22151: drawn  2732; deals 1423 to 3044, mean 2353.8; as high 26 of 200
+  x mark, to end, tail/left            rest it  carried  of 22151: drawn  2609; deals 1337 to 3044, mean 2251.1; as high 39 of 200
+  x written, rank, tail/right          clean    refit    of   637: drawn    79; deals 48 to 114, mean 72.5; as high 54 of 200
+      a word begins with disc 4; disc 3: v r3:20 (of vo) on ring 1, disc 4: v r4:1 on ring 1; both ways held, 55 of 200 random messages read back in one way; alone by letters 79
+  x written, rank, tail/right          rest zl  refit    of 22504: drawn  2648; deals 1633 to 3823, mean 2502.2; as high 67 of 200
+  x written, rank, tail/right          rest zl  carried  of 22504: drawn  2464; deals 1311 to 3823, mean 2373.6; as high 78 of 200
+  x written, rank, tail/right          rest it  refit    of 22151: drawn  2449; deals 1411 to 3571, mean 2320.2; as high 67 of 200
+  x written, rank, tail/right          rest it  carried  of 22151: drawn  2353; deals 1221 to 3571, mean 2216.7; as high 68 of 200
+  x written, to end, tail/right        clean    refit    of   637: drawn    83; deals 48 to 114, mean 72.5; as high 40 of 200
+      a word begins with disc 3; disc 3: v r3:30 on ring 1, disc 4: @1171; r4:17 on ring 1; both ways held, 51 of 200 random messages read back in one way; alone by letters 83
+  x written, to end, tail/right        rest zl  refit    of 22504: drawn  2824; deals 1633 to 3823, mean 2502.2; as high 42 of 200
+  x written, to end, tail/right        rest zl  carried  of 22504: drawn  2824; deals 1311 to 3823, mean 2373.6; as high 33 of 200
+  x written, to end, tail/right        rest it  refit    of 22151: drawn  2694; deals 1411 to 3571, mean 2320.2; as high 32 of 200
+  x written, to end, tail/right        rest it  carried  of 22151: drawn  2694; deals 1221 to 3571, mean 2216.7; as high 29 of 200
+  x mark, rank, tail/right             clean    refit    of   637: drawn   100; deals 51 to 113, mean 74.2; as high 5 of 200
+      a word begins with disc 3; disc 3: v r3:30 on ring 1, disc 4: x r4:33 on ring 1; both ways held, 75 of 200 random messages read back in one way; alone by letters 100
+  x mark, rank, tail/right             rest zl  refit    of 22504: drawn  3069; deals 1761 to 3812, mean 2641.4; as high 25 of 200
+  x mark, rank, tail/right             rest zl  carried  of 22504: drawn  2983; deals 1408 to 3812, mean 2481.1; as high 23 of 200
+  x mark, rank, tail/right             rest it  refit    of 22151: drawn  2908; deals 1573 to 3582, mean 2450.1; as high 21 of 200
+  x mark, rank, tail/right             rest it  carried  of 22151: drawn  2834; deals 1373 to 3582, mean 2322.5; as high 23 of 200
+  x mark, to end, tail/right           clean    refit    of   637: drawn    84; deals 51 to 113, mean 74.2; as high 42 of 200
+      a word begins with disc 4; disc 3: x r2:39 on ring 3, disc 4: v r4:1 on ring 1; both ways held, 60 of 200 random messages read back in one way; alone by letters 84
+  x mark, to end, tail/right           rest zl  refit    of 22504: drawn  2772; deals 1761 to 3812, mean 2641.4; as high 69 of 200
+  x mark, to end, tail/right           rest zl  carried  of 22504: drawn  2758; deals 1408 to 3812, mean 2481.1; as high 55 of 200
+  x mark, to end, tail/right           rest it  refit    of 22151: drawn  2644; deals 1573 to 3582, mean 2450.1; as high 59 of 200
+  x mark, to end, tail/right           rest it  carried  of 22151: drawn  2622; deals 1373 to 3582, mean 2322.5; as high 45 of 200
+variants with at most 2 of 200 deals as high on every text (clean, rest it, rest zl): 0 of 24
+variants with at most 10 of 200 deals as high on every text (clean, rest it, rest zl): 0 of 24
+
+$ machine.py fit --deal "inside groups" --shapes mixed/left tail/right
+== fit: drawn counts against 200 deals of the same counts, dealt inside groups
+nearest False, bench undone, seed 1; every number is the best program of the hand
+refit: the program fitted on that text; carried: the program fitted on the clean prose, read on that text
+  x written, rank, mixed/left          clean    refit    of   637: drawn    74; deals 64 to 115, mean 86.6; as high 176 of 200
+      a word begins with disc 3; disc 3: @171; r2:64 on ring 3, disc 4: x r2:22 on ring 4; both ways held, 152 of 200 random messages read back in one way; alone by letters 74
+  x written, rank, mixed/left          rest zl  refit    of 22504: drawn  2465; deals 2183 to 3717, mean 2820.5; as high 180 of 200
+  x written, rank, mixed/left          rest zl  carried  of 22504: drawn  2135; deals 1539 to 3717, mean 2591.1; as high 173 of 200
+  x written, rank, mixed/left          rest it  refit    of 22151: drawn  2299; deals 2078 to 3558, mean 2645.6; as high 179 of 200
+  x written, rank, mixed/left          rest it  carried  of 22151: drawn  1928; deals 1429 to 3558, mean 2444.4; as high 178 of 200
+  x written, to end, mixed/left        clean    refit    of   637: drawn    97; deals 64 to 115, mean 86.6; as high 38 of 200
+      a word begins with disc 4; disc 3: v r2:55 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 93 of 200 random messages read back in one way; alone by letters 97
+  x written, to end, mixed/left        rest zl  refit    of 22504: drawn  2949; deals 2183 to 3717, mean 2820.5; as high 60 of 200
+  x written, to end, mixed/left        rest zl  carried  of 22504: drawn  2463; deals 1539 to 3717, mean 2591.1; as high 126 of 200
+  x written, to end, mixed/left        rest it  refit    of 22151: drawn  2768; deals 2078 to 3558, mean 2645.6; as high 61 of 200
+  x written, to end, mixed/left        rest it  carried  of 22151: drawn  2451; deals 1429 to 3558, mean 2444.4; as high 102 of 200
+  x mark, rank, mixed/left             clean    refit    of   637: drawn    73; deals 64 to 115, mean 83.9; as high 173 of 200
+      a word begins with disc 4; disc 3: v r2:21 on ring 3, disc 4: x r4:33 on ring 1; both ways held, 93 of 200 random messages read back in one way; alone by letters 73
+  x mark, rank, mixed/left             rest zl  refit    of 22504: drawn  2447; deals 2221 to 3218, mean 2678.6; as high 169 of 200
+  x mark, rank, mixed/left             rest zl  carried  of 22504: drawn  1799; deals 1627 to 3218, mean 2422.2; as high 195 of 200
+  x mark, rank, mixed/left             rest it  refit    of 22151: drawn  2305; deals 2107 to 3128, mean 2508.0; as high 168 of 200
+  x mark, rank, mixed/left             rest it  carried  of 22151: drawn  1805; deals 1562 to 3128, mean 2292.5; as high 182 of 200
+  x mark, to end, mixed/left           clean    refit    of   637: drawn    90; deals 64 to 115, mean 83.9; as high 54 of 200
+      a word begins with disc 4; disc 3: v r2:55 on ring 3, disc 4: x r4:14 on ring 1; both ways held, 92 of 200 random messages read back in one way; alone by letters 90
+  x mark, to end, mixed/left           rest zl  refit    of 22504: drawn  2924; deals 2221 to 3218, mean 2678.6; as high 26 of 200
+  x mark, to end, mixed/left           rest zl  carried  of 22504: drawn  2304; deals 1627 to 3218, mean 2422.2; as high 136 of 200
+  x mark, to end, mixed/left           rest it  refit    of 22151: drawn  2742; deals 2107 to 3128, mean 2508.0; as high 25 of 200
+  x mark, to end, mixed/left           rest it  carried  of 22151: drawn  2288; deals 1562 to 3128, mean 2292.5; as high 108 of 200
+  x written, rank, tail/right          clean    refit    of   637: drawn   103; deals 80 to 120, mean 96.6; as high 41 of 200
+      a word begins with disc 3; disc 3: x r2:22 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 95 of 200 random messages read back in one way; alone by letters 103
+  x written, rank, tail/right          rest zl  refit    of 22504: drawn  3831; deals 2703 to 4720, mean 3533.7; as high 31 of 200
+  x written, rank, tail/right          rest zl  carried  of 22504: drawn  3623; deals 2334 to 4720, mean 3349.9; as high 61 of 200
+  x written, rank, tail/right          rest it  refit    of 22151: drawn  3648; deals 2454 to 4349, mean 3245.6; as high 17 of 200
+  x written, rank, tail/right          rest it  carried  of 22151: drawn  3330; deals 2164 to 4349, mean 3076.1; as high 63 of 200
+  x written, to end, tail/right        clean    refit    of   637: drawn    98; deals 80 to 120, mean 96.6; as high 96 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 79 of 200 random messages read back in one way; alone by letters 98
+  x written, to end, tail/right        rest zl  refit    of 22504: drawn  3695; deals 2703 to 4720, mean 3533.7; as high 66 of 200
+  x written, to end, tail/right        rest zl  carried  of 22504: drawn  3695; deals 2334 to 4720, mean 3349.9; as high 52 of 200
+  x written, to end, tail/right        rest it  refit    of 22151: drawn  3383; deals 2454 to 4349, mean 3245.6; as high 62 of 200
+  x written, to end, tail/right        rest it  carried  of 22151: drawn  3383; deals 2164 to 4349, mean 3076.1; as high 49 of 200
+  x mark, rank, tail/right             clean    refit    of   637: drawn   114; deals 85 to 124, mean 101.2; as high 22 of 200
+      a word begins with disc 3; disc 3: @170; r2:63 on ring 3, disc 4: x r2:39 on ring 4; both ways held, 83 of 200 random messages read back in one way; alone by letters 114
+  x mark, rank, tail/right             rest zl  refit    of 22504: drawn  4106; deals 2844 to 4788, mean 3576.5; as high 24 of 200
+  x mark, rank, tail/right             rest zl  carried  of 22504: drawn  4106; deals 2216 to 4676, mean 3456.1; as high 23 of 200
+  x mark, rank, tail/right             rest it  refit    of 22151: drawn  3781; deals 2615 to 4399, mean 3282.3; as high 22 of 200
+  x mark, rank, tail/right             rest it  carried  of 22151: drawn  3781; deals 2193 to 4284, mean 3191.6; as high 21 of 200
+  x mark, to end, tail/right           clean    refit    of   637: drawn   110; deals 85 to 124, mean 101.2; as high 44 of 200
+      a word begins with disc 3; disc 3: @171; r2:47 on ring 3, disc 4: @169;v r2:26 on ring 4; both ways held, 82 of 200 random messages read back in one way; alone by letters 110
+  x mark, to end, tail/right           rest zl  refit    of 22504: drawn  4115; deals 2844 to 4788, mean 3576.5; as high 23 of 200
+  x mark, to end, tail/right           rest zl  carried  of 22504: drawn  4115; deals 2216 to 4676, mean 3456.1; as high 22 of 200
+  x mark, to end, tail/right           rest it  refit    of 22151: drawn  3798; deals 2615 to 4399, mean 3282.3; as high 21 of 200
+  x mark, to end, tail/right           rest it  carried  of 22151: drawn  3798; deals 2193 to 4284, mean 3191.6; as high 20 of 200
+variants with at most 2 of 200 deals as high on every text (clean, rest it, rest zl): 0 of 8
+variants with at most 10 of 200 deals as high on every text (clean, rest it, rest zl): 0 of 8
+
+$ machine.py ceiling --seconds 10
+== ceiling: the best assignment of any counts 1 to 4 to the written signs (CP-SAT), clean prose
+nearest False, bench undone, 10 s and 8 workers a model
+  mixed/left   x written  drawn  74 (rank)  97 (to end); found 159, bound 159 (OPTIMAL); counts o4 l4 d3 r2 (v) x2 k4 m4 f3 (@169;v) t4 s4 (@170;) (@171;) y4 e1 (@172;)
+  mixed/left   x mark     drawn  73 (rank)  90 (to end); found 163, bound 163 (OPTIMAL); counts o2 l3 d3 r2 (v) (x) k3 m4 f3 (@169;v) t2 s4 (@170;) (@171;) y3 e1 (@172;)
+  mixed/right  x written  drawn 103 (rank)  98 (to end); found 165, bound 239 (FEASIBLE); counts o3 l3 d2 r4 (v) x1 k2 m4 f1 (@169;v) t1 s4 (@170;) (@171;) y4 e3 (@172;)
+  mixed/right  x mark     drawn 114 (rank) 110 (to end); found 148, bound 246 (FEASIBLE); counts o3 l4 d1 r2 (v) (x) k1 m1 f1 (@169;v) t3 s3 (@170;) (@171;) y4 e1 (@172;)
+  head/left    x written  drawn  90 (rank) 103 (to end); found 183, bound 284 (FEASIBLE); counts o2 l4 d2 r3 (v) x2 k1 m3 f1 (@169;v) t2 s3 (@170;) (@171;) y4 e1 (@172;)
+  head/left    x mark     drawn  90 (rank) 100 (to end); found 169, bound 273 (FEASIBLE); counts o2 l3 d3 r2 (v) (x) k2 m3 f1 (@169;v) t2 s3 (@170;) (@171;) y2 e1 (@172;)
+  head/right   x written  drawn  60 (rank)  61 (to end); found 134, bound 134 (OPTIMAL); counts o3 l2 d3 r1 (v) x1 k3 m1 f2 (@169;v) t4 s3 (@170;) (@171;) y3 e2 (@172;)
+  head/right   x mark     drawn  79 (rank)  60 (to end); found 113, bound 113 (OPTIMAL); counts o3 l4 d1 r1 (v) (x) k4 m2 f1 (@169;v) t1 s3 (@170;) (@171;) y3 e2 (@172;)
+  tail/left    x written  drawn  82 (rank)  74 (to end); found 113, bound 113 (OPTIMAL); counts o2 l4 d1 r1 (v) x4 k1 m2 f4 (@169;v) t1 s2 (@170;) (@171;) y1 e2 (@172;)
+  tail/left    x mark     drawn  80 (rank)  78 (to end); found 109, bound 109 (OPTIMAL); counts o4 l1 d3 r2 (v) (x) k2 m1 f3 (@169;v) t2 s4 (@170;) (@171;) y2 e3 (@172;)
+  tail/right   x written  drawn 103 (rank)  98 (to end); found 148, bound 195 (FEASIBLE); counts o3 l4 d3 r1 (v) x3 k2 m1 f3 (@169;v) t2 s3 (@170;) (@171;) y1 e4 (@172;)
+  tail/right   x mark     drawn 114 (rank) 110 (to end); found 146, bound 186 (FEASIBLE); counts o2 l1 d4 r3 (v) (x) k3 m4 f2 (@169;v) t1 s3 (@170;) (@171;) y3 e4 (@172;)
+
+$ machine.py wheels
+== wheels: the drawn counts on the drawn wheel and on 20 wheels with items dealt (matched)
+nearest False, bench undone; every number is the best program of the hand on that wheel
+  x written, rank, mixed/left          clean    drawn    74; wheels 70 to 108, mean 85.0; as high 17 of 20
+  x written, rank, mixed/left          rest zl  drawn  2465; wheels 2265 to 3366, mean 2848.1; as high 16 of 20
+  x written, rank, mixed/left          rest it  drawn  2299; wheels 2092 to 3177, mean 2651.8; as high 17 of 20
+  x written, rank, mixed/right         clean    drawn   103; wheels 72 to 99, mean 87.2; as high 0 of 20
+  x written, rank, mixed/right         rest zl  drawn  3646; wheels 2556 to 3357, mean 2958.2; as high 0 of 20
+  x written, rank, mixed/right         rest it  drawn  3349; wheels 2384 to 3154, mean 2736.9; as high 0 of 20
+  x written, rank, head/left           clean    drawn    90; wheels 81 to 117, mean 96.5; as high 13 of 20
+  x written, rank, head/left           rest zl  drawn  3785; wheels 3111 to 4568, mean 3651.2; as high 8 of 20
+  x written, rank, head/left           rest it  drawn  3612; wheels 2786 to 4303, mean 3401.7; as high 8 of 20
+  x written, rank, head/right          clean    drawn    60; wheels 35 to 71, mean 53.2; as high 4 of 20
+  x written, rank, head/right          rest zl  drawn  2020; wheels 1218 to 2520, mean 2027.1; as high 9 of 20
+  x written, rank, head/right          rest it  drawn  1905; wheels 1039 to 2386, mean 1910.7; as high 10 of 20
+  x written, rank, tail/left           clean    drawn    82; wheels 69 to 109, mean 85.3; as high 13 of 20
+  x written, rank, tail/left           rest zl  drawn  2799; wheels 2319 to 3509, mean 2877.9; as high 12 of 20
+  x written, rank, tail/left           rest it  drawn  2554; wheels 2207 to 3340, mean 2687.6; as high 12 of 20
+  x written, rank, tail/right          clean    drawn   103; wheels 75 to 118, mean 92.0; as high 5 of 20
+  x written, rank, tail/right          rest zl  drawn  3831; wheels 2252 to 4438, mean 3156.4; as high 2 of 20
+  x written, rank, tail/right          rest it  drawn  3648; wheels 2151 to 4119, mean 2922.0; as high 1 of 20
+  x written, to end, mixed/left        clean    drawn    97; wheels 77 to 108, mean 87.8; as high 1 of 20
+  x written, to end, mixed/left        rest zl  drawn  2949; wheels 2532 to 3388, mean 2916.6; as high 9 of 20
+  x written, to end, mixed/left        rest it  drawn  2768; wheels 2308 to 3190, mean 2712.4; as high 7 of 20
+  x written, to end, mixed/right       clean    drawn    98; wheels 72 to 110, mean 87.8; as high 3 of 20
+  x written, to end, mixed/right       rest zl  drawn  3695; wheels 2520 to 3852, mean 3030.2; as high 2 of 20
+  x written, to end, mixed/right       rest it  drawn  3383; wheels 2340 to 3830, mean 2777.2; as high 2 of 20
+  x written, to end, head/left         clean    drawn   103; wheels 75 to 120, mean 95.7; as high 6 of 20
+  x written, to end, head/left         rest zl  drawn  3077; wheels 2811 to 4664, mean 3587.7; as high 18 of 20
+  x written, to end, head/left         rest it  drawn  2898; wheels 2542 to 4313, mean 3322.1; as high 19 of 20
+  x written, to end, head/right        clean    drawn    61; wheels 45 to 70, mean 57.0; as high 5 of 20
+  x written, to end, head/right        rest zl  drawn  2678; wheels 1589 to 2695, mean 2182.8; as high 2 of 20
+  x written, to end, head/right        rest it  drawn  2652; wheels 1460 to 2599, mean 2064.3; as high 0 of 20
+  x written, to end, tail/left         clean    drawn    74; wheels 73 to 100, mean 84.2; as high 19 of 20
+  x written, to end, tail/left         rest zl  drawn  2644; wheels 2477 to 3390, mean 2866.0; as high 13 of 20
+  x written, to end, tail/left         rest it  drawn  2403; wheels 2240 to 3157, mean 2658.7; as high 15 of 20
+  x written, to end, tail/right        clean    drawn    98; wheels 69 to 105, mean 89.3; as high 5 of 20
+  x written, to end, tail/right        rest zl  drawn  3695; wheels 2598 to 3852, mean 3117.3; as high 2 of 20
+  x written, to end, tail/right        rest it  drawn  3383; wheels 2446 to 3492, mean 2864.6; as high 2 of 20
+  x mark, rank, mixed/left             clean    drawn    73; wheels 67 to 95, mean 80.6; as high 17 of 20
+  x mark, rank, mixed/left             rest zl  drawn  2447; wheels 2396 to 3642, mean 2750.3; as high 19 of 20
+  x mark, rank, mixed/left             rest it  drawn  2305; wheels 2224 to 3323, mean 2543.8; as high 17 of 20
+  x mark, rank, mixed/right            clean    drawn   114; wheels 75 to 104, mean 91.2; as high 0 of 20
+  x mark, rank, mixed/right            rest zl  drawn  4106; wheels 2645 to 3848, mean 3048.9; as high 0 of 20
+  x mark, rank, mixed/right            rest it  drawn  3781; wheels 2294 to 3502, mean 2781.8; as high 0 of 20
+  x mark, rank, head/left              clean    drawn    90; wheels 81 to 141, mean 100.2; as high 17 of 20
+  x mark, rank, head/left              rest zl  drawn  3589; wheels 3113 to 4877, mean 3880.9; as high 14 of 20
+  x mark, rank, head/left              rest it  drawn  3358; wheels 2936 to 4560, mean 3623.4; as high 14 of 20
+  x mark, rank, head/right             clean    drawn    79; wheels 45 to 71, mean 54.8; as high 0 of 20
+  x mark, rank, head/right             rest zl  drawn  2432; wheels 1659 to 2739, mean 2092.8; as high 2 of 20
+  x mark, rank, head/right             rest it  drawn  2253; wheels 1479 to 2549, mean 1950.5; as high 3 of 20
+  x mark, rank, tail/left              clean    drawn    80; wheels 67 to 97, mean 78.3; as high 8 of 20
+  x mark, rank, tail/left              rest zl  drawn  2756; wheels 2263 to 3177, mean 2630.4; as high 6 of 20
+  x mark, rank, tail/left              rest it  drawn  2530; wheels 2067 to 2957, mean 2435.2; as high 7 of 20
+  x mark, rank, tail/right             clean    drawn   114; wheels 82 to 121, mean 94.0; as high 1 of 20
+  x mark, rank, tail/right             rest zl  drawn  4106; wheels 2709 to 4191, mean 3230.6; as high 1 of 20
+  x mark, rank, tail/right             rest it  drawn  3781; wheels 2537 to 3972, mean 2992.1; as high 1 of 20
+  x mark, to end, mixed/left           clean    drawn    90; wheels 70 to 98, mean 84.5; as high 5 of 20
+  x mark, to end, mixed/left           rest zl  drawn  2924; wheels 2232 to 3579, mean 2849.7; as high 7 of 20
+  x mark, to end, mixed/left           rest it  drawn  2742; wheels 2140 to 3398, mean 2657.7; as high 6 of 20
+  x mark, to end, mixed/right          clean    drawn   110; wheels 75 to 110, mean 91.0; as high 1 of 20
+  x mark, to end, mixed/right          rest zl  drawn  4115; wheels 2643 to 3824, mean 3103.2; as high 0 of 20
+  x mark, to end, mixed/right          rest it  drawn  3798; wheels 2382 to 3826, mean 2848.9; as high 1 of 20
+  x mark, to end, head/left            clean    drawn   100; wheels 71 to 123, mean 99.1; as high 8 of 20
+  x mark, to end, head/left            rest zl  drawn  3048; wheels 2788 to 4747, mean 3686.5; as high 19 of 20
+  x mark, to end, head/left            rest it  drawn  2870; wheels 2580 to 4398, mean 3411.1; as high 19 of 20
+  x mark, to end, head/right           clean    drawn    60; wheels 40 to 72, mean 58.1; as high 9 of 20
+  x mark, to end, head/right           rest zl  drawn  2528; wheels 1598 to 2750, mean 2231.2; as high 5 of 20
+  x mark, to end, head/right           rest it  drawn  2512; wheels 1462 to 2657, mean 2099.2; as high 2 of 20
+  x mark, to end, tail/left            clean    drawn    78; wheels 65 to 89, mean 78.2; as high 10 of 20
+  x mark, to end, tail/left            rest zl  drawn  2558; wheels 2061 to 3097, mean 2595.6; as high 11 of 20
+  x mark, to end, tail/left            rest it  drawn  2354; wheels 1841 to 2863, mean 2406.3; as high 13 of 20
+  x mark, to end, tail/right           clean    drawn   110; wheels 78 to 110, mean 93.2; as high 1 of 20
+  x mark, to end, tail/right           rest zl  drawn  4115; wheels 2737 to 3908, mean 3270.2; as high 0 of 20
+  x mark, to end, tail/right           rest it  drawn  3798; wheels 2618 to 3543, mean 3002.9; as high 0 of 20
+
+$ machine.py plant
+== plant: words of this machine (drawn counts, hidden knives) put into the real lines of the clean prose
+nearest False, bench undone; drawn counts against 200 deals, best program each
+  x written, rank, mixed/left          plant 0 strength 1.00: 637 words put; drawn   637; deals 114 to 544, mean 276.1; as high 0 of 200; another program; seen
+  x written, rank, mixed/left          plant 0 strength 0.50: 333 words put; drawn   345; deals 57 to 296, mean 152.5; as high 0 of 200; another program; seen
+  x written, rank, mixed/left          plant 0 strength 0.25: 155 words put; drawn   170; deals 44 to 146, mean 81.1; as high 0 of 200; another program; seen
+  x written, rank, mixed/left          plant 0 strength 0.10:  64 words put; drawn    86; deals 43 to 114, mean 75.4; as high 29 of 200; another program; NOT seen
+  x written, rank, mixed/left          plant 1 strength 1.00: 637 words put; drawn   637; deals 110 to 462, mean 296.6; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/left          plant 1 strength 0.50: 341 words put; drawn   365; deals 83 to 276, mean 188.6; as high 0 of 200; another program; seen
+  x written, rank, mixed/left          plant 1 strength 0.25: 156 words put; drawn   191; deals 53 to 167, mean 116.0; as high 0 of 200; another program; seen
+  x written, rank, mixed/left          plant 1 strength 0.10:  56 words put; drawn   105; deals 47 to 112, mean 82.6; as high 5 of 200; another program; NOT seen
+  x written, rank, mixed/right         plant 0 strength 1.00: 637 words put; drawn   637; deals 190 to 546, mean 307.6; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 0 strength 0.50: 307 words put; drawn   332; deals 107 to 297, mean 172.6; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 0 strength 0.25: 153 words put; drawn   194; deals 86 to 190, mean 124.4; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 0 strength 0.10:  63 words put; drawn   114; deals 66 to 130, mean 96.8; as high 21 of 200; another program; NOT seen
+  x written, rank, mixed/right         plant 1 strength 1.00: 637 words put; drawn   637; deals 215 to 454, mean 294.9; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 1 strength 0.50: 337 words put; drawn   367; deals 129 to 266, mean 172.8; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 1 strength 0.25: 158 words put; drawn   199; deals 86 to 148, mean 114.5; as high 0 of 200; the hidden program; seen
+  x written, rank, mixed/right         plant 1 strength 0.10:  66 words put; drawn   110; deals 68 to 131, mean 96.4; as high 29 of 200; the hidden program; NOT seen
+  x written, rank, head/left           plant 0 strength 1.00: 637 words put; drawn   637; deals 185 to 561, mean 315.6; as high 0 of 200; the hidden program; seen
+  x written, rank, head/left           plant 0 strength 0.50: 317 words put; drawn   336; deals 112 to 295, mean 196.0; as high 0 of 200; the hidden program; seen
+  x written, rank, head/left           plant 0 strength 0.25: 150 words put; drawn   177; deals 78 to 179, mean 123.4; as high 1 of 200; the hidden program; seen
+  x written, rank, head/left           plant 0 strength 0.10:  57 words put; drawn    96; deals 71 to 142, mean 97.8; as high 111 of 200; another program; NOT seen
+  x written, rank, head/left           plant 1 strength 1.00: 637 words put; drawn   637; deals 216 to 564, mean 339.1; as high 0 of 200; the hidden program; seen
+  x written, rank, head/left           plant 1 strength 0.50: 306 words put; drawn   321; deals 136 to 289, mean 185.2; as high 0 of 200; the hidden program; seen
+  x written, rank, head/left           plant 1 strength 0.25: 163 words put; drawn   188; deals 78 to 172, mean 121.9; as high 0 of 200; the hidden program; seen
+  x written, rank, head/left           plant 1 strength 0.10:  75 words put; drawn   101; deals 60 to 130, mean 91.9; as high 34 of 200; the hidden program; NOT seen
+  x written, rank, head/right          plant 0 strength 1.00: 637 words put; drawn   637; deals 152 to 433, mean 287.6; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 0 strength 0.50: 321 words put; drawn   323; deals 76 to 241, mean 149.9; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 0 strength 0.25: 167 words put; drawn   172; deals 50 to 129, mean 86.2; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 0 strength 0.10:  60 words put; drawn    66; deals 26 to 92, mean 56.9; as high 40 of 200; the hidden program; NOT seen
+  x written, rank, head/right          plant 1 strength 1.00: 637 words put; drawn   637; deals 145 to 529, mean 320.0; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 1 strength 0.50: 314 words put; drawn   323; deals 86 to 284, mean 172.4; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 1 strength 0.25: 166 words put; drawn   178; deals 47 to 163, mean 96.9; as high 0 of 200; the hidden program; seen
+  x written, rank, head/right          plant 1 strength 0.10:  57 words put; drawn    76; deals 26 to 93, mean 58.3; as high 15 of 200; another program; NOT seen
+  x written, rank, tail/left           plant 0 strength 1.00: 637 words put; drawn   637; deals 151 to 534, mean 310.7; as high 0 of 200; another program; seen
+  x written, rank, tail/left           plant 0 strength 0.50: 314 words put; drawn   324; deals 88 to 282, mean 166.5; as high 0 of 200; another program; seen
+  x written, rank, tail/left           plant 0 strength 0.25: 149 words put; drawn   166; deals 58 to 143, mean 95.4; as high 0 of 200; another program; seen
+  x written, rank, tail/left           plant 0 strength 0.10:  75 words put; drawn   101; deals 37 to 101, mean 70.1; as high 1 of 200; another program; seen
+  x written, rank, tail/left           plant 1 strength 1.00: 637 words put; drawn   637; deals 162 to 512, mean 321.0; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/left           plant 1 strength 0.50: 328 words put; drawn   356; deals 81 to 288, mean 182.9; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/left           plant 1 strength 0.25: 141 words put; drawn   190; deals 59 to 167, mean 112.9; as high 0 of 200; another program; seen
+  x written, rank, tail/left           plant 1 strength 0.10:  75 words put; drawn   130; deals 47 to 121, mean 87.3; as high 0 of 200; another program; seen
+  x written, rank, tail/right          plant 0 strength 1.00: 637 words put; drawn   637; deals 119 to 438, mean 235.5; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 0 strength 0.50: 287 words put; drawn   309; deals 84 to 227, mean 135.2; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 0 strength 0.25: 152 words put; drawn   181; deals 69 to 140, mean 106.4; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 0 strength 0.10:  73 words put; drawn   126; deals 69 to 128, mean 97.3; as high 2 of 200; another program; seen
+  x written, rank, tail/right          plant 1 strength 1.00: 637 words put; drawn   637; deals 290 to 567, mean 396.7; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 1 strength 0.50: 322 words put; drawn   346; deals 169 to 308, mean 230.1; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 1 strength 0.25: 157 words put; drawn   194; deals 109 to 184, mean 142.9; as high 0 of 200; the hidden program; seen
+  x written, rank, tail/right          plant 1 strength 0.10:  74 words put; drawn   116; deals 85 to 127, mean 104.2; as high 20 of 200; the hidden program; NOT seen
+  x written, to end, mixed/left        plant 0 strength 1.00: 637 words put; drawn   637; deals 124 to 519, mean 322.4; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 0 strength 0.50: 336 words put; drawn   345; deals 68 to 308, mean 187.3; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 0 strength 0.25: 170 words put; drawn   193; deals 65 to 190, mean 123.0; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 0 strength 0.10:  68 words put; drawn   101; deals 47 to 117, mean 84.0; as high 21 of 200; another program; NOT seen
+  x written, to end, mixed/left        plant 1 strength 1.00: 637 words put; drawn   637; deals 106 to 333, mean 200.0; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 1 strength 0.50: 314 words put; drawn   337; deals 61 to 197, mean 120.9; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 1 strength 0.25: 144 words put; drawn   176; deals 50 to 126, mean 85.4; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/left        plant 1 strength 0.10:  72 words put; drawn   132; deals 51 to 128, mean 80.3; as high 0 of 200; another program; seen
+  x written, to end, mixed/right       plant 0 strength 1.00: 637 words put; drawn   637; deals 201 to 438, mean 307.7; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 0 strength 0.50: 304 words put; drawn   315; deals 113 to 234, mean 162.6; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 0 strength 0.25: 155 words put; drawn   175; deals 89 to 154, mean 117.5; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 0 strength 0.10:  66 words put; drawn    99; deals 76 to 144, mean 98.4; as high 90 of 200; another program; NOT seen
+  x written, to end, mixed/right       plant 1 strength 1.00: 637 words put; drawn   637; deals 229 to 456, mean 332.1; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 1 strength 0.50: 292 words put; drawn   300; deals 125 to 231, mean 168.2; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 1 strength 0.25: 169 words put; drawn   181; deals 87 to 144, mean 113.8; as high 0 of 200; the hidden program; seen
+  x written, to end, mixed/right       plant 1 strength 0.10:  61 words put; drawn    94; deals 65 to 122, mean 88.9; as high 55 of 200; another program; NOT seen
+  x written, to end, head/left         plant 0 strength 1.00: 637 words put; drawn   637; deals 227 to 444, mean 320.1; as high 0 of 200; the hidden program; seen
+  x written, to end, head/left         plant 0 strength 0.50: 317 words put; drawn   330; deals 133 to 230, mean 177.1; as high 0 of 200; the hidden program; seen
+  x written, to end, head/left         plant 0 strength 0.25: 161 words put; drawn   184; deals 94 to 149, mean 116.3; as high 0 of 200; the hidden program; seen
+  x written, to end, head/left         plant 0 strength 0.10:  47 words put; drawn   104; deals 69 to 131, mean 94.8; as high 36 of 200; another program; NOT seen
+  x written, to end, head/left         plant 1 strength 1.00: 637 words put; drawn   637; deals 243 to 622, mean 362.1; as high 0 of 200; the hidden program; seen
+  x written, to end, head/left         plant 1 strength 0.50: 333 words put; drawn   340; deals 141 to 345, mean 205.1; as high 1 of 200; the hidden program; seen
+  x written, to end, head/left         plant 1 strength 0.25: 167 words put; drawn   180; deals 93 to 188, mean 130.9; as high 1 of 200; the hidden program; seen
+  x written, to end, head/left         plant 1 strength 0.10:  77 words put; drawn   103; deals 74 to 148, mean 105.4; as high 120 of 200; another program; NOT seen
+  x written, to end, head/right        plant 0 strength 1.00: 637 words put; drawn   637; deals 65 to 374, mean 197.0; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 0 strength 0.50: 327 words put; drawn   341; deals 40 to 206, mean 110.4; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 0 strength 0.25: 163 words put; drawn   187; deals 29 to 133, mean 77.7; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 0 strength 0.10:  64 words put; drawn    88; deals 29 to 96, mean 56.4; as high 3 of 200; the hidden program; NOT seen
+  x written, to end, head/right        plant 1 strength 1.00: 637 words put; drawn   637; deals 130 to 419, mean 282.6; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 1 strength 0.50: 325 words put; drawn   328; deals 61 to 217, mean 146.8; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 1 strength 0.25: 172 words put; drawn   176; deals 41 to 122, mean 83.0; as high 0 of 200; the hidden program; seen
+  x written, to end, head/right        plant 1 strength 0.10:  56 words put; drawn    63; deals 25 to 82, mean 53.2; as high 31 of 200; another program; NOT seen
+  x written, to end, tail/left         plant 0 strength 1.00: 637 words put; drawn   637; deals 109 to 460, mean 271.6; as high 0 of 200; another program; seen
+  x written, to end, tail/left         plant 0 strength 0.50: 317 words put; drawn   328; deals 78 to 247, mean 147.2; as high 0 of 200; another program; seen
+  x written, to end, tail/left         plant 0 strength 0.25: 156 words put; drawn   174; deals 47 to 139, mean 89.2; as high 0 of 200; another program; seen
+  x written, to end, tail/left         plant 0 strength 0.10:  68 words put; drawn    87; deals 39 to 104, mean 70.1; as high 7 of 200; another program; NOT seen
+  x written, to end, tail/left         plant 1 strength 1.00: 637 words put; drawn   637; deals 101 to 557, mean 285.1; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/left         plant 1 strength 0.50: 308 words put; drawn   321; deals 66 to 286, mean 152.8; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/left         plant 1 strength 0.25: 143 words put; drawn   164; deals 44 to 146, mean 86.4; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/left         plant 1 strength 0.10:  62 words put; drawn    90; deals 44 to 108, mean 75.0; as high 15 of 200; the hidden program; NOT seen
+  x written, to end, tail/right        plant 0 strength 1.00: 637 words put; drawn   637; deals 229 to 465, mean 343.3; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 0 strength 0.50: 325 words put; drawn   348; deals 148 to 266, mean 207.1; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 0 strength 0.25: 157 words put; drawn   188; deals 98 to 175, mean 134.6; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 0 strength 0.10:  55 words put; drawn   104; deals 70 to 126, mean 96.8; as high 46 of 200; another program; NOT seen
+  x written, to end, tail/right        plant 1 strength 1.00: 637 words put; drawn   637; deals 231 to 486, mean 334.4; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 1 strength 0.50: 336 words put; drawn   356; deals 148 to 287, mean 207.0; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 1 strength 0.25: 162 words put; drawn   190; deals 97 to 176, mean 128.9; as high 0 of 200; the hidden program; seen
+  x written, to end, tail/right        plant 1 strength 0.10:  65 words put; drawn   104; deals 72 to 129, mean 97.3; as high 47 of 200; another program; NOT seen
+  x mark, rank, mixed/left             plant 0 strength 1.00: 637 words put; drawn   637; deals 106 to 461, mean 273.9; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/left             plant 0 strength 0.50: 323 words put; drawn   334; deals 70 to 241, mean 148.8; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/left             plant 0 strength 0.25: 173 words put; drawn   191; deals 51 to 140, mean 89.8; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/left             plant 0 strength 0.10:  69 words put; drawn    89; deals 46 to 104, mean 72.2; as high 8 of 200; the hidden program; NOT seen
+  x mark, rank, mixed/left             plant 1 strength 1.00: 637 words put; drawn   637; deals 164 to 505, mean 307.3; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/left             plant 1 strength 0.50: 313 words put; drawn   332; deals 85 to 275, mean 169.0; as high 0 of 200; another program; seen
+  x mark, rank, mixed/left             plant 1 strength 0.25: 175 words put; drawn   200; deals 64 to 173, mean 117.1; as high 0 of 200; another program; seen
+  x mark, rank, mixed/left             plant 1 strength 0.10:  76 words put; drawn   109; deals 51 to 113, mean 84.6; as high 3 of 200; another program; NOT seen
+  x mark, rank, mixed/right            plant 0 strength 1.00: 637 words put; drawn   637; deals 215 to 549, mean 346.1; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 0 strength 0.50: 283 words put; drawn   299; deals 132 to 268, mean 182.3; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 0 strength 0.25: 169 words put; drawn   187; deals 86 to 171, mean 118.8; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 0 strength 0.10:  60 words put; drawn   114; deals 70 to 125, mean 94.4; as high 9 of 200; another program; NOT seen
+  x mark, rank, mixed/right            plant 1 strength 1.00: 637 words put; drawn   637; deals 305 to 569, mean 418.0; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 1 strength 0.50: 320 words put; drawn   324; deals 145 to 292, mean 204.5; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 1 strength 0.25: 155 words put; drawn   163; deals 109 to 156, mean 129.5; as high 0 of 200; the hidden program; seen
+  x mark, rank, mixed/right            plant 1 strength 0.10:  75 words put; drawn   117; deals 83 to 140, mean 100.5; as high 11 of 200; another program; NOT seen
+  x mark, rank, head/left              plant 0 strength 1.00: 637 words put; drawn   637; deals 274 to 599, mean 426.5; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/left              plant 0 strength 0.50: 306 words put; drawn   312; deals 135 to 298, mean 216.1; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/left              plant 0 strength 0.25: 151 words put; drawn   155; deals 102 to 166, mean 132.0; as high 9 of 200; another program; NOT seen
+  x mark, rank, head/left              plant 0 strength 0.10:  57 words put; drawn   110; deals 70 to 133, mean 100.0; as high 40 of 200; another program; NOT seen
+  x mark, rank, head/left              plant 1 strength 1.00: 637 words put; drawn   637; deals 214 to 519, mean 333.1; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/left              plant 1 strength 0.50: 338 words put; drawn   359; deals 130 to 297, mean 204.0; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/left              plant 1 strength 0.25: 158 words put; drawn   190; deals 88 to 176, mean 126.6; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/left              plant 1 strength 0.10:  62 words put; drawn    95; deals 68 to 126, mean 94.4; as high 97 of 200; the hidden program; NOT seen
+  x mark, rank, head/right             plant 0 strength 1.00: 637 words put; drawn   637; deals 140 to 508, mean 307.0; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/right             plant 0 strength 0.50: 318 words put; drawn   327; deals 68 to 260, mean 162.4; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/right             plant 0 strength 0.25: 183 words put; drawn   193; deals 43 to 163, mean 100.9; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/right             plant 0 strength 0.10:  61 words put; drawn    83; deals 34 to 95, mean 61.5; as high 10 of 200; another program; NOT seen
+  x mark, rank, head/right             plant 1 strength 1.00: 637 words put; drawn   637; deals 150 to 508, mean 326.2; as high 0 of 200; the hidden program; seen
+  x mark, rank, head/right             plant 1 strength 0.50: 311 words put; drawn   316; deals 76 to 254, mean 166.7; as high 0 of 200; another program; seen
+  x mark, rank, head/right             plant 1 strength 0.25: 167 words put; drawn   173; deals 40 to 139, mean 90.9; as high 0 of 200; another program; seen
+  x mark, rank, head/right             plant 1 strength 0.10:  62 words put; drawn    75; deals 36 to 91, mean 57.0; as high 8 of 200; another program; NOT seen
+  x mark, rank, tail/left              plant 0 strength 1.00: 637 words put; drawn   637; deals 119 to 486, mean 324.4; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/left              plant 0 strength 0.50: 328 words put; drawn   354; deals 68 to 285, mean 193.2; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/left              plant 0 strength 0.25: 153 words put; drawn   179; deals 48 to 174, mean 114.0; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/left              plant 0 strength 0.10:  69 words put; drawn   109; deals 44 to 115, mean 83.7; as high 3 of 200; another program; NOT seen
+  x mark, rank, tail/left              plant 1 strength 1.00: 637 words put; drawn   637; deals 120 to 544, mean 305.3; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/left              plant 1 strength 0.50: 308 words put; drawn   331; deals 71 to 291, mean 174.0; as high 0 of 200; another program; seen
+  x mark, rank, tail/left              plant 1 strength 0.25: 148 words put; drawn   183; deals 54 to 170, mean 110.5; as high 0 of 200; another program; seen
+  x mark, rank, tail/left              plant 1 strength 0.10:  61 words put; drawn   100; deals 42 to 109, mean 76.8; as high 1 of 200; another program; seen
+  x mark, rank, tail/right             plant 0 strength 1.00: 637 words put; drawn   637; deals 253 to 588, mean 400.3; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/right             plant 0 strength 0.50: 308 words put; drawn   338; deals 147 to 325, mean 225.8; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/right             plant 0 strength 0.25: 169 words put; drawn   216; deals 109 to 222, mean 158.8; as high 1 of 200; the hidden program; seen
+  x mark, rank, tail/right             plant 0 strength 0.10:  79 words put; drawn   133; deals 87 to 152, mean 116.5; as high 17 of 200; the hidden program; NOT seen
+  x mark, rank, tail/right             plant 1 strength 1.00: 637 words put; drawn   637; deals 245 to 511, mean 364.4; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/right             plant 1 strength 0.50: 342 words put; drawn   346; deals 150 to 305, mean 221.9; as high 0 of 200; the hidden program; seen
+  x mark, rank, tail/right             plant 1 strength 0.25: 169 words put; drawn   183; deals 101 to 185, mean 139.2; as high 2 of 200; another program; seen
+  x mark, rank, tail/right             plant 1 strength 0.10:  71 words put; drawn   139; deals 80 to 146, mean 105.6; as high 3 of 200; another program; NOT seen
+  x mark, to end, mixed/left           plant 0 strength 1.00: 637 words put; drawn   637; deals 119 to 547, mean 285.4; as high 0 of 200; another program; seen
+  x mark, to end, mixed/left           plant 0 strength 0.50: 312 words put; drawn   316; deals 67 to 277, mean 152.6; as high 0 of 200; another program; seen
+  x mark, to end, mixed/left           plant 0 strength 0.25: 149 words put; drawn   156; deals 46 to 143, mean 84.7; as high 0 of 200; another program; seen
+  x mark, to end, mixed/left           plant 0 strength 0.10:  73 words put; drawn    83; deals 42 to 98, mean 67.9; as high 10 of 200; another program; NOT seen
+  x mark, to end, mixed/left           plant 1 strength 1.00: 637 words put; drawn   637; deals 148 to 506, mean 292.2; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/left           plant 1 strength 0.50: 305 words put; drawn   329; deals 83 to 264, mean 159.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/left           plant 1 strength 0.25: 155 words put; drawn   194; deals 63 to 164, mean 110.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/left           plant 1 strength 0.10:  62 words put; drawn   107; deals 54 to 111, mean 82.1; as high 1 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 0 strength 1.00: 637 words put; drawn   637; deals 225 to 506, mean 331.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 0 strength 0.50: 304 words put; drawn   333; deals 138 to 283, mean 194.3; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 0 strength 0.25: 154 words put; drawn   197; deals 88 to 180, mean 125.1; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 0 strength 0.10:  54 words put; drawn   119; deals 77 to 135, mean 99.2; as high 13 of 200; another program; NOT seen
+  x mark, to end, mixed/right          plant 1 strength 1.00: 637 words put; drawn   637; deals 137 to 393, mean 217.0; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 1 strength 0.50: 326 words put; drawn   352; deals 87 to 222, mean 136.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 1 strength 0.25: 184 words put; drawn   219; deals 74 to 138, mean 105.2; as high 0 of 200; the hidden program; seen
+  x mark, to end, mixed/right          plant 1 strength 0.10:  76 words put; drawn   123; deals 71 to 132, mean 95.4; as high 1 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 0 strength 1.00: 637 words put; drawn   637; deals 188 to 459, mean 280.9; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 0 strength 0.50: 291 words put; drawn   300; deals 117 to 235, mean 161.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 0 strength 0.25: 175 words put; drawn   186; deals 81 to 154, mean 112.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 0 strength 0.10:  58 words put; drawn    94; deals 67 to 130, mean 93.0; as high 90 of 200; another program; NOT seen
+  x mark, to end, head/left            plant 1 strength 1.00: 637 words put; drawn   637; deals 301 to 537, mean 371.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 1 strength 0.50: 323 words put; drawn   347; deals 155 to 286, mean 191.4; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 1 strength 0.25: 156 words put; drawn   191; deals 100 to 172, mean 127.8; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/left            plant 1 strength 0.10:  68 words put; drawn   109; deals 77 to 128, mean 99.8; as high 45 of 200; the hidden program; NOT seen
+  x mark, to end, head/right           plant 0 strength 1.00: 637 words put; drawn   637; deals 149 to 511, mean 292.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 0 strength 0.50: 328 words put; drawn   345; deals 89 to 290, mean 164.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 0 strength 0.25: 167 words put; drawn   187; deals 57 to 167, mean 97.0; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 0 strength 0.10:  76 words put; drawn   101; deals 35 to 93, mean 62.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 1 strength 1.00: 637 words put; drawn   637; deals 127 to 378, mean 220.0; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 1 strength 0.50: 319 words put; drawn   321; deals 65 to 192, mean 122.7; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 1 strength 0.25: 162 words put; drawn   165; deals 43 to 123, mean 82.2; as high 0 of 200; the hidden program; seen
+  x mark, to end, head/right           plant 1 strength 0.10:  60 words put; drawn    66; deals 38 to 92, mean 62.4; as high 80 of 200; another program; NOT seen
+  x mark, to end, tail/left            plant 0 strength 1.00: 637 words put; drawn   637; deals 90 to 400, mean 209.1; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/left            plant 0 strength 0.50: 316 words put; drawn   334; deals 61 to 216, mean 120.5; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/left            plant 0 strength 0.25: 143 words put; drawn   165; deals 41 to 109, mean 75.4; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/left            plant 0 strength 0.10:  62 words put; drawn    84; deals 37 to 90, mean 64.3; as high 2 of 200; the hidden program; seen
+  x mark, to end, tail/left            plant 1 strength 1.00: 637 words put; drawn   637; deals 122 to 486, mean 288.5; as high 0 of 200; another program; seen
+  x mark, to end, tail/left            plant 1 strength 0.50: 320 words put; drawn   341; deals 69 to 278, mean 164.9; as high 0 of 200; another program; seen
+  x mark, to end, tail/left            plant 1 strength 0.25: 163 words put; drawn   197; deals 49 to 169, mean 109.8; as high 0 of 200; another program; seen
+  x mark, to end, tail/left            plant 1 strength 0.10:  69 words put; drawn   105; deals 40 to 107, mean 76.1; as high 1 of 200; another program; seen
+  x mark, to end, tail/right           plant 0 strength 1.00: 637 words put; drawn   637; deals 204 to 472, mean 300.3; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 0 strength 0.50: 329 words put; drawn   349; deals 124 to 253, mean 174.5; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 0 strength 0.25: 156 words put; drawn   194; deals 102 to 168, mean 129.1; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 0 strength 0.10:  59 words put; drawn   130; deals 79 to 145, mean 105.4; as high 4 of 200; another program; NOT seen
+  x mark, to end, tail/right           plant 1 strength 1.00: 637 words put; drawn   637; deals 257 to 556, mean 380.6; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 1 strength 0.50: 322 words put; drawn   330; deals 147 to 292, mean 210.4; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 1 strength 0.25: 160 words put; drawn   173; deals 106 to 167, mean 136.8; as high 0 of 200; the hidden program; seen
+  x mark, to end, tail/right           plant 1 strength 0.10:  70 words put; drawn   125; deals 81 to 143, mean 105.9; as high 13 of 200; another program; NOT seen

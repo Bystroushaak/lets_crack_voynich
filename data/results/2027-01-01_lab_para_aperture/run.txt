@@ -1,0 +1,917 @@
+$ machine.py show
+clean pages f66r and f85r1, bench undone: 637 words, 15 paragraphs; inner disc turned by 0 places (+0.0 degrees)
+
+a word is at most 2 pieces; best window of every paragraph (words written of its words)
+  quarters  262  135-220:15 220-309:23 135-220:14 220-309:14 220-309:39 309-46:3 46-135:25 309-46:10 135-220:39 135-220:6 135-220:14 135-220:7 135-220:11 135-220:20 46-135:22
+  arc60     257  203-263:19 203-263:24 181-241:15 203-263:13 181-241:41 309-9:3 203-263:19 192-252:11 160-220:39 192-252:6 134-194:12 134-194:7 150-210:11 160-220:18 70-130:19
+  arc90     308  171-261:23 187-277:29 187-277:19 187-277:16 187-277:53 309-39:3 39-129:25 160-250:13 187-277:42 160-250:7 118-208:14 102-192:9 139-229:12 129-219:20 39-129:23
+  arc120    325  139-259:24 129-249:33 129-249:20 187-307:17 155-275:53 335-95:4 7-127:26 107-227:14 155-275:43 107-227:8 86-206:15 107-227:12 107-227:12 97-217:20 1-121:24
+  whole     402  0-0:33 0-0:40 0-0:26 0-0:22 0-0:74 0-0:4 0-0:34 0-0:17 0-0:47 0-0:11 0-0:18 0-0:14 0-0:12 0-0:22 0-0:28
+
+a word is at most 3 pieces; best window of every paragraph (words written of its words)
+  quarters  446  135-220:33 135-220:37 135-220:25 309-46:23 135-220:76 309-46:5 135-220:41 135-220:18 135-220:52 135-220:20 46-135:20 135-220:18 135-220:15 135-220:28 135-220:35
+  arc60     430  181-241:38 181-241:36 144-204:23 219-279:21 181-241:79 309-9:5 102-162:38 150-210:17 160-220:51 160-220:15 70-130:18 150-210:16 97-157:14 160-220:27 144-204:32
+  arc90     522  150-240:47 150-240:47 187-277:27 160-250:25 150-240:92 309-39:5 150-240:47 150-240:25 160-250:58 139-229:21 160-250:22 150-240:22 65-155:16 139-229:30 139-229:38
+  arc120    555  118-238:50 129-249:51 219-339:29 129-249:26 118-238:96 309-69:5 107-227:52 118-238:25 118-238:59 107-227:23 129-249:26 107-227:23 107-227:19 107-227:31 107-227:40
+  whole     600  0-0:53 0-0:56 0-0:33 0-0:30 0-0:103 0-0:5 0-0:57 0-0:28 0-0:61 0-0:25 0-0:28 0-0:24 0-0:20 0-0:32 0-0:45
+
+a word is at most 4 pieces; best window of every paragraph (words written of its words)
+  quarters  518  135-220:40 46-135:44 46-135:29 309-46:25 135-220:92 309-46:5 46-135:50 309-46:21 135-220:57 135-220:20 135-220:24 135-220:20 135-220:18 135-220:31 135-220:42
+  arc60     510  181-241:43 81-141:44 309-9:26 309-9:25 181-241:93 309-9:5 160-220:46 309-9:21 160-220:57 160-220:19 97-157:24 102-162:19 97-157:17 160-220:31 150-210:40
+  arc90     603  150-240:55 150-240:54 187-277:31 160-250:28 150-240:106 309-39:5 160-250:58 139-229:30 139-229:62 150-240:24 139-229:27 139-229:22 150-240:21 139-229:34 139-229:46
+  arc120    615  118-238:55 107-227:56 219-339:33 219-339:29 118-238:108 309-69:5 129-249:58 107-227:30 107-227:62 129-249:25 107-227:27 107-227:25 107-227:21 107-227:34 107-227:47
+  whole     631  0-0:56 0-0:56 0-0:35 0-0:30 0-0:110 0-0:5 0-0:61 0-0:34 0-0:62 0-0:25 0-0:28 0-0:26 0-0:22 0-0:34 0-0:47
+
+paragraph of f66r.54, at most 2 pieces, quarters: window 135-220
+  items in it: r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r4:s r4:d r4:y r4:d r4:as r4:teodar r4:otodal
+  f66r.50: pdaiin=--  oteedy=--  opchedy=--  chap=--  chefchy=--  shddy=--  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=--  qokeedar=--  okal=o<r1:oty+kal<r1:dkals  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=--  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=--  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=--  chekeey=che<r3:chety+keey<r1:okeey  chedy=che<r3:chety+dy<r1:karody  chkchy=--
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=--  chdy=ch<r1:pchchy+dy<r1:karody  chedy=che<r3:chety+dy<r1:karody  qotedal=--  chpcheor=--  ykady=--  dar=dar<r1:daram  qotey=--  kolar=--
+  f66r.54: qokeeody=--  qokeody=--  qokeody=--  qokar=--  sheky=--  qokeeody=--  okedy=oke<r1:okeey+dy<r1:karody  kodary=--
+  f66r.55: ykeeody=--  choekeey=--  okeody=oke<r1:okeey+ody<r1:karody  chekeody=--  qokeey=--  dyky=--  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=--
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=--
+
+paragraph of f66r.54, at most 2 pieces, arc60: window 203-263
+  items in it: r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:d r1:o r1:l r3:tedar r3:dal r3:@172; r3:daiin r3:aiin r4:otodal r4:sheky r4:oteeody
+  f66r.50: pdaiin=--  oteedy=otee<r4:oteeody+dy<r4:oteeody  opchedy=--  chap=--  chefchy=--  shddy=--  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=--  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r4:oteeody  qokeedy=--  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r4:oteeody  qokshd=--
+  f66r.52: ykshedy=--  chady=--  tchdy=--  qokees=--  cheeo=--  okchody=--  chekeey=--  chedy=--  chkchy=--
+  f66r.53: shdy=sh<r4:sheky+dy<r4:oteeody  qotedy=--  chdy=--  chedy=--  qotedal=--  chpcheor=--  ykady=--  dar=dar<r1:daram  qotey=--  kolar=--
+  f66r.54: qokeeody=qok<r1:qokar+eeody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=qok<r1:qokar+eeody<r4:oteeody  okedy=oke<r1:okeey+dy<r4:oteeody  kodary=--
+  f66r.55: ykeeody=--  choekeey=--  okeody=ok<r1:okeey+eody<r4:oteeody  chekeody=--  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r4:oteeody+ky<r4:sheky  chtcho=--  rotaiin=--
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r3:daiin  sheodaiin=--
+
+paragraph of f66r.54, at most 2 pieces, arc90: window 171-261
+  items in it: r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:d r1:o r1:l r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r3:daiin r3:aiin r4:teodar r4:otodal r4:sheky r4:oteeody
+  f66r.50: pdaiin=--  oteedy=otee<r4:oteeody+dy<r1:karody  opchedy=--  chap=--  chefchy=--  shddy=--  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=--  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=--  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r3:tchor+eeo<r4:oteeody  okchody=--  chekeey=--  chedy=--  chkchy=--
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=--  chdy=ch<r3:tchor+dy<r1:karody  chedy=--  qotedal=--  chpcheor=--  ykady=--  dar=dar<r1:daram  qotey=--  kolar=--
+  f66r.54: qokeeody=qok<r1:qokar+eeody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=qok<r1:qokar+eeody<r4:oteeody  okedy=oke<r1:okeey+dy<r1:karody  kodary=--
+  f66r.55: ykeeody=--  choekeey=--  okeody=ok<r1:okeey+eody<r4:oteeody  chekeody=--  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r3:tchor+tcho<r3:tchor  rotaiin=--
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r3:daiin  sheodaiin=--
+
+paragraph of f66r.54, at most 2 pieces, arc120: window 139-259
+  items in it: r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:d r1:o r1:l r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r3:daiin r4:d r4:y r4:d r4:as r4:teodar r4:otodal r4:sheky r4:oteeody
+  f66r.50: pdaiin=p<r1:pchchy+daiin<r3:daiin  oteedy=otee<r4:oteeody+dy<r1:karody  opchedy=--  chap=--  chefchy=--  shddy=--  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=--  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=--  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=--  chekeey=--  chedy=--  chkchy=--
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=--  chdy=ch<r1:pchchy+dy<r1:karody  chedy=--  qotedal=--  chpcheor=--  ykady=--  dar=dar<r1:daram  qotey=--  kolar=--
+  f66r.54: qokeeody=qok<r1:qokar+eeody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokeody=qok<r1:qokar+eody<r4:oteeody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=qok<r1:qokar+eeody<r4:oteeody  okedy=oke<r1:okeey+dy<r1:karody  kodary=--
+  f66r.55: ykeeody=--  choekeey=--  okeody=ok<r1:okeey+eody<r4:oteeody  chekeody=--  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=--
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=--
+
+paragraph of f66r.54, at most 3 pieces, quarters: window 135-220
+  items in it: r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r4:s r4:d r4:y r4:d r4:as r4:teodar r4:otodal
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dkals+aiin<r1:opaiin  oteedy=ot<r1:oty+ee<r1:okeey+dy<r1:karody  opchedy=op<r1:opaiin+che<r3:chety+dy<r1:karody  chap=ch<r1:pchchy+a<r1:dkals+p<r1:pchchy  chefchy=--  shddy=sh<r3:sh+d<r1:dkals+dy<r1:karody  ypches=--  cholpchd=--  okedals=ok<r1:okeey+ed<r3:tedar+als<r1:dkals
+  f66r.51: sair=s<r1:dkals+ai<r1:opaiin+r<r1:r  shekey=--  qokeedar=--  okal=o<r1:oty+kal<r1:dkals  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=--  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:dkals+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:chety+keey<r1:okeey  chedy=che<r3:chety+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:dkals+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=--  chdy=ch<r1:pchchy+dy<r1:karody  chedy=che<r3:chety+dy<r1:karody  qotedal=--  chpcheor=--  ykady=y<r1:oty+ka<r1:dkals+dy<r1:karody  dar=dar<r1:daram  qotey=--  kolar=--
+  f66r.54: qokeeody=--  qokeody=--  qokeody=--  qokar=--  sheky=--  qokeeody=--  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:dkals+odar<r4:teodar+y<r1:oty
+  f66r.55: ykeeody=y<r1:oty+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:chety+ke<r1:okeey+ody<r1:karody  qokeey=--  dyky=dy<r1:karody+k<r1:dkals+y<r1:oty  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r1:oty+aiin<r1:opaiin
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:sh+eod<r3:deeodal+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 3 pieces, arc60: window 181-241
+  items in it: r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=--  oteedy=ot<r4:otodal+ee<r1:okeey+dy<r1:karody  opchedy=--  chap=--  chefchy=--  shddy=sh<r3:sh+d<r1:karody+dy<r1:karody  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:karody  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=qok<r1:qokar+sh<r3:sh+d<r1:karody
+  f66r.52: ykshedy=--  chady=ch<r3:tchor+a<r1:karody+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r3:tchor+e<r1:okeey+eo<r4:teodar  okchody=ok<r1:okeey+ch<r3:tchor+ody<r1:karody  chekeey=ch<r3:tchor+e<r1:okeey+keey<r1:okeey  chedy=ch<r3:tchor+e<r1:okeey+dy<r1:karody  chkchy=--
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:karody  chdy=ch<r3:tchor+dy<r1:karody  chedy=ch<r3:tchor+e<r1:okeey+dy<r1:karody  qotedal=qo<r1:qokar+te<r3:tedar+dal<r3:dal  chpcheor=--  ykady=y<r1:karody+ka<r1:karody+dy<r1:karody  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r4:otodal+ey<r1:okeey  kolar=--
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:karody+odar<r4:teodar+y<r1:karody
+  f66r.55: ykeeody=y<r1:karody+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=--  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r3:tchor+tcho<r3:tchor  rotaiin=--
+  f66r.56: dsheol=--  okaiin=--  sheodaiin=--
+
+paragraph of f66r.54, at most 3 pieces, arc90: window 150-240
+  items in it: r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:y r4:d r4:as r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dal+aiin<r1:opaiin  oteedy=ot<r4:otodal+ee<r1:okeey+dy<r1:karody  opchedy=--  chap=ch<r1:pchchy+a<r1:a+p<r1:pchchy  chefchy=--  shddy=sh<r3:sh+d<r1:dal+dy<r1:karody  ypches=--  cholpchd=--  okedals=oke<r1:okeey+dal<r1:dal+s<r4:as
+  f66r.51: sair=s<r4:as+ai<r1:opaiin+r<r1:r  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:karody  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=qok<r1:qokar+sh<r3:sh+d<r1:dal
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:a+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=q<r1:qokar+okee<r1:okeey+s<r4:as  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=ch<r1:pchchy+e<r1:okeey+keey<r1:okeey  chedy=ch<r1:pchchy+e<r1:okeey+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:karody+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:karody  chdy=ch<r1:pchchy+dy<r1:karody  chedy=ch<r1:pchchy+e<r1:okeey+dy<r1:karody  qotedal=qo<r1:qokar+te<r3:tedar+dal<r1:dal  chpcheor=--  ykady=y<r1:pchchy+ka<r1:karody+dy<r1:karody  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r4:otodal+ey<r1:okeey  kolar=--
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:karody+odar<r4:teodar+y<r1:pchchy
+  f66r.55: ykeeody=y<r1:pchchy+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=--  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r4:otodal+aiin<r1:opaiin
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:sh+eod<r3:deeodal+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 3 pieces, arc120: window 118-238
+  items in it: r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:k r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:t r4:l r4:s r4:d r4:y r4:d r4:as r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dshdy+aiin<r1:opaiin  oteedy=ot<r1:oty+ee<r1:okeey+dy<r1:dshdy  opchedy=op<r1:opaiin+che<r3:chety+dy<r1:dshdy  chap=ch<r1:pchchy+a<r1:dkals+p<r1:pchchy  chefchy=--  shddy=shd<r1:dshdy+dy<r1:dshdy  ypches=--  cholpchd=--  okedals=ok<r1:okeey+ed<r3:tedar+als<r1:dkals
+  f66r.51: sair=s<r1:dkals+ai<r1:opaiin+r<r1:r  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:dshdy  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:dshdy  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:dshdy  qokshd=qok<r1:qokar+shd<r1:dshdy
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:dkals+dy<r1:dshdy  tchdy=tch<r3:tchor+dy<r1:dshdy  qokees=q<r1:qokar+okee<r1:okeey+s<r1:dkals  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:chety+keey<r1:okeey  chedy=che<r3:chety+dy<r1:dshdy  chkchy=ch<r1:pchchy+k<r1:dkals+chy<r1:pchchy
+  f66r.53: shdy=shdy<r1:dshdy  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:dshdy  chdy=ch<r1:pchchy+dy<r1:dshdy  chedy=che<r3:chety+dy<r1:dshdy  qotedal=qo<r1:qokar+te<r3:tedar+dal<r1:dal  chpcheor=--  ykady=y<r1:dshdy+ka<r1:dkals+dy<r1:dshdy  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r1:oty+ey<r1:okeey  kolar=--
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:dshdy  kodary=k<r1:dkals+odar<r4:teodar+y<r1:dshdy
+  f66r.55: ykeeody=y<r1:dshdy+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:chety+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:dshdy+ky<r4:sheky  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r1:oty+aiin<r1:opaiin
+  f66r.56: dsheol=dsh<r1:dshdy+eo<r3:deeodal+l<r1:dkals  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r1:dshdy+eod<r3:deeodal+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 4 pieces, quarters: window 135-220
+  items in it: r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r4:s r4:d r4:y r4:d r4:as r4:teodar r4:otodal
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dkals+aiin<r1:opaiin  oteedy=ot<r1:oty+ee<r1:okeey+dy<r1:karody  opchedy=op<r1:opaiin+che<r3:chety+dy<r1:karody  chap=ch<r1:pchchy+a<r1:dkals+p<r1:pchchy  chefchy=--  shddy=sh<r3:sh+d<r1:dkals+dy<r1:karody  ypches=y<r1:oty+p<r1:pchchy+che<r3:chety+s<r1:dkals  cholpchd=cho<r3:tchor+l<r1:dkals+pch<r1:pchchy+d<r1:dkals  okedals=ok<r1:okeey+ed<r3:tedar+als<r1:dkals
+  f66r.51: sair=s<r1:dkals+ai<r1:opaiin+r<r1:r  shekey=sh<r3:sh+e<r1:okeey+k<r1:dkals+ey<r1:okeey  qokeedar=--  okal=o<r1:oty+kal<r1:dkals  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=--  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:dkals+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:chety+keey<r1:okeey  chedy=che<r3:chety+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:dkals+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=--  chdy=ch<r1:pchchy+dy<r1:karody  chedy=che<r3:chety+dy<r1:karody  qotedal=--  chpcheor=ch<r1:pchchy+p<r1:pchchy+che<r3:chety+or<r3:tchor  ykady=y<r1:oty+ka<r1:dkals+dy<r1:karody  dar=dar<r1:daram  qotey=--  kolar=k<r1:dkals+o<r1:oty+l<r1:dkals+ar<r1:karody
+  f66r.54: qokeeody=--  qokeody=--  qokeody=--  qokar=--  sheky=sh<r3:sh+e<r1:okeey+k<r1:dkals+y<r1:oty  qokeeody=--  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:dkals+odar<r4:teodar+y<r1:oty
+  f66r.55: ykeeody=y<r1:oty+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:chety+ke<r1:okeey+ody<r1:karody  qokeey=--  dyky=dy<r1:karody+k<r1:dkals+y<r1:oty  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r1:oty+aiin<r1:opaiin
+  f66r.56: dsheol=d<r1:dkals+sh<r3:sh+eo<r3:deeodal+l<r1:dkals  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:sh+eod<r3:deeodal+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 4 pieces, arc60: window 181-241
+  items in it: r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=--  oteedy=ot<r4:otodal+ee<r1:okeey+dy<r1:karody  opchedy=--  chap=--  chefchy=--  shddy=sh<r3:sh+d<r1:karody+dy<r1:karody  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=--  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:karody  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=qok<r1:qokar+sh<r3:sh+d<r1:karody
+  f66r.52: ykshedy=y<r1:karody+k<r1:karody+she<r4:sheky+dy<r1:karody  chady=ch<r3:tchor+a<r1:karody+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=--  cheeo=ch<r3:tchor+e<r1:okeey+eo<r4:teodar  okchody=ok<r1:okeey+ch<r3:tchor+ody<r1:karody  chekeey=ch<r3:tchor+e<r1:okeey+keey<r1:okeey  chedy=ch<r3:tchor+e<r1:okeey+dy<r1:karody  chkchy=ch<r3:tchor+k<r1:karody+ch<r3:tchor+y<r1:karody
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:karody  chdy=ch<r3:tchor+dy<r1:karody  chedy=ch<r3:tchor+e<r1:okeey+dy<r1:karody  qotedal=qo<r1:qokar+te<r3:tedar+dal<r3:dal  chpcheor=--  ykady=y<r1:karody+ka<r1:karody+dy<r1:karody  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r4:otodal+ey<r1:okeey  kolar=k<r1:karody+o<r1:karody+l<r1:okal+ar<r1:karody
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:karody+odar<r4:teodar+y<r1:karody
+  f66r.55: ykeeody=y<r1:karody+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=ch<r3:tchor+e<r1:okeey+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r3:tchor+tcho<r3:tchor  rotaiin=--
+  f66r.56: dsheol=d<r1:karody+sh<r3:sh+eo<r4:teodar+l<r1:okal  okaiin=--  sheodaiin=--
+
+paragraph of f66r.54, at most 4 pieces, arc90: window 150-240
+  items in it: r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:y r4:d r4:as r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dal+aiin<r1:opaiin  oteedy=ot<r4:otodal+ee<r1:okeey+dy<r1:karody  opchedy=o<r1:opaiin+pch<r1:pchchy+e<r1:okeey+dy<r1:karody  chap=ch<r1:pchchy+a<r1:a+p<r1:pchchy  chefchy=--  shddy=sh<r3:sh+d<r1:dal+dy<r1:karody  ypches=y<r1:pchchy+pch<r1:pchchy+e<r1:okeey+s<r4:as  cholpchd=cho<r3:tchor+l<r1:dal+pch<r1:pchchy+d<r1:dal  okedals=oke<r1:okeey+dal<r1:dal+s<r4:as
+  f66r.51: sair=s<r4:as+ai<r1:opaiin+r<r1:r  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:karody  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=qok<r1:qokar+sh<r3:sh+d<r1:dal
+  f66r.52: ykshedy=y<r1:pchchy+k<r1:karody+she<r4:sheky+dy<r1:karody  chady=ch<r1:pchchy+a<r1:a+dy<r1:karody  tchdy=tch<r3:tchor+dy<r1:karody  qokees=q<r1:qokar+okee<r1:okeey+s<r4:as  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=ch<r1:pchchy+e<r1:okeey+keey<r1:okeey  chedy=ch<r1:pchchy+e<r1:okeey+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:karody+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:sh+dy<r1:karody  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:karody  chdy=ch<r1:pchchy+dy<r1:karody  chedy=ch<r1:pchchy+e<r1:okeey+dy<r1:karody  qotedal=qo<r1:qokar+te<r3:tedar+dal<r1:dal  chpcheor=ch<r1:pchchy+pch<r1:pchchy+e<r1:okeey+or<r3:tchor  ykady=y<r1:pchchy+ka<r1:karody+dy<r1:karody  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r4:otodal+ey<r1:okeey  kolar=k<r1:karody+o<r1:opaiin+l<r1:dal+ar<r1:karody
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:karody  kodary=k<r1:karody+odar<r4:teodar+y<r1:pchchy
+  f66r.55: ykeeody=y<r1:pchchy+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=ch<r1:pchchy+e<r1:okeey+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+ky<r4:sheky  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r4:otodal+aiin<r1:opaiin
+  f66r.56: dsheol=d<r1:dal+sh<r3:sh+eo<r3:deeodal+l<r1:dal  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:sh+eod<r3:deeodal+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 4 pieces, arc120: window 118-238
+  items in it: r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:okal r3:k r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:sh r3:tedar r3:dal r3:@172; r4:t r4:l r4:s r4:d r4:y r4:d r4:as r4:teodar r4:otodal r4:sheky
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dshdy+aiin<r1:opaiin  oteedy=ot<r1:oty+ee<r1:okeey+dy<r1:dshdy  opchedy=op<r1:opaiin+che<r3:chety+dy<r1:dshdy  chap=ch<r1:pchchy+a<r1:dkals+p<r1:pchchy  chefchy=--  shddy=shd<r1:dshdy+dy<r1:dshdy  ypches=y<r1:dshdy+p<r1:pchchy+che<r3:chety+s<r1:dkals  cholpchd=cho<r3:tchor+l<r1:dkals+pch<r1:pchchy+d<r1:dshdy  okedals=ok<r1:okeey+ed<r3:tedar+als<r1:dkals
+  f66r.51: sair=s<r1:dkals+ai<r1:opaiin+r<r1:r  shekey=shek<r4:sheky+ey<r1:okeey  qokeedar=q<r1:qokar+oke<r1:okeey+edar<r3:tedar  okal=okal<r1:okal  okedy=oke<r1:okeey+dy<r1:dshdy  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:dshdy  qokal=q<r1:qokar+okal<r1:okal  okedy=oke<r1:okeey+dy<r1:dshdy  qokshd=qok<r1:qokar+shd<r1:dshdy
+  f66r.52: ykshedy=y<r1:dshdy+k<r1:dkals+she<r4:sheky+dy<r1:dshdy  chady=ch<r1:pchchy+a<r1:dkals+dy<r1:dshdy  tchdy=tch<r3:tchor+dy<r1:dshdy  qokees=q<r1:qokar+okee<r1:okeey+s<r1:dkals  cheeo=ch<r1:pchchy+eeo<r3:deeodal  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:chety+keey<r1:okeey  chedy=che<r3:chety+dy<r1:dshdy  chkchy=ch<r1:pchchy+k<r1:dkals+chy<r1:pchchy
+  f66r.53: shdy=shdy<r1:dshdy  qotedy=qo<r1:qokar+te<r3:tedar+dy<r1:dshdy  chdy=ch<r1:pchchy+dy<r1:dshdy  chedy=che<r3:chety+dy<r1:dshdy  qotedal=qo<r1:qokar+te<r3:tedar+dal<r1:dal  chpcheor=ch<r1:pchchy+p<r1:pchchy+che<r3:chety+or<r3:tchor  ykady=y<r1:dshdy+ka<r1:dkals+dy<r1:dshdy  dar=dar<r1:daram  qotey=q<r1:qokar+ot<r1:oty+ey<r1:okeey  kolar=k<r1:dkals+o<r1:oty+l<r1:dkals+ar<r1:karody
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=sheky<r4:sheky  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:dshdy  kodary=k<r1:dkals+odar<r4:teodar+y<r1:dshdy
+  f66r.55: ykeeody=y<r1:dshdy+kee<r1:okeey+ody<r1:karody  choekeey=cho<r3:tchor+e<r1:okeey+keey<r1:okeey  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:chety+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:dshdy+ky<r4:sheky  chtcho=ch<r1:pchchy+tcho<r3:tchor  rotaiin=r<r1:r+ot<r1:oty+aiin<r1:opaiin
+  f66r.56: dsheol=dsh<r1:dshdy+eo<r3:deeodal+l<r1:dkals  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r1:dshdy+eod<r3:deeodal+aiin<r1:opaiin
+line f66r.54 alone, at most 2 pieces, quarters: 220-309 writes 6
+line f66r.54 alone, at most 2 pieces, arc60: 203-263 writes 7
+line f66r.54 alone, at most 2 pieces, arc90: 171-261 writes 7
+line f66r.54 alone, at most 2 pieces, arc120: 139-259 writes 7
+line f66r.54 alone, at most 2 pieces, whole: 0-0 writes 7
+line f66r.54 alone, at most 3 pieces, quarters: 220-309 writes 7
+line f66r.54 alone, at most 3 pieces, arc60: 181-241 writes 8
+line f66r.54 alone, at most 3 pieces, arc90: 150-240 writes 8
+line f66r.54 alone, at most 3 pieces, arc120: 118-238 writes 8
+line f66r.54 alone, at most 3 pieces, whole: 0-0 writes 8
+line f66r.54 alone, at most 4 pieces, quarters: 220-309 writes 8
+line f66r.54 alone, at most 4 pieces, arc60: 171-231 writes 8
+line f66r.54 alone, at most 4 pieces, arc90: 139-229 writes 8
+line f66r.54 alone, at most 4 pieces, arc120: 107-227 writes 8
+line f66r.54 alone, at most 4 pieces, whole: 0-0 writes 8
+
+$ machine.py show --turn -32 --pieces 3
+clean pages f66r and f85r1, bench undone: 637 words, 15 paragraphs; inner disc turned by -32 places (-169.4 degrees)
+
+a word is at most 3 pieces; best window of every paragraph (words written of its words)
+  quarters  463  220-309:35 220-309:40 135-220:27 220-309:24 135-220:82 135-220:5 135-220:43 135-220:21 135-220:52 135-220:19 135-220:22 135-220:17 135-220:16 135-220:27 135-220:33
+  arc60     443  150-210:34 150-210:37 129-189:26 23-83:21 150-210:81 150-210:5 113-173:42 123-183:19 150-210:51 150-210:18 129-189:21 150-210:15 107-167:15 150-210:26 150-210:32
+  arc90     550  144-234:50 144-234:48 139-229:29 144-234:26 150-240:99 351-81:5 144-234:52 139-229:26 144-234:56 139-229:22 139-229:25 139-229:21 139-229:19 144-234:30 144-234:42
+  arc120    564  113-233:50 107-227:49 144-264:31 113-233:27 144-264:100 319-79:5 113-233:53 129-249:27 113-233:57 113-233:23 113-233:27 107-227:22 107-227:20 113-233:30 113-233:43
+  whole     600  0-0:53 0-0:56 0-0:33 0-0:30 0-0:103 0-0:5 0-0:57 0-0:28 0-0:61 0-0:25 0-0:28 0-0:24 0-0:20 0-0:32 0-0:45
+
+paragraph of f66r.54, at most 3 pieces, quarters: window 220-309
+  items in it: r1:qokar r1:okal r1:okal r1:d r1:o r1:l r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:lkeeol r3:dkedar r3:yf r3:aros r3:s r3:y r3:chedaiin r4:y r4:l r4:k r4:x r4:l r4:r r4:@1171; r4:ar r4:o r4:s r4:y
+  f66r.50: pdaiin=--  oteedy=--  opchedy=--  chap=--  chefchy=--  shddy=sh<r1:shkeal+d<r1:d+dy<r1:dydas  ypches=--  cholpchd=--  okedals=--
+  f66r.51: sair=sai<r1:saiin+r<r1:qokar  shekey=she<r1:sher+ke<r1:shkeal+y<r1:dydas  qokeedar=qo<r1:qokar+ke<r1:shkeal+edar<r3:dkedar  okal=okal<r1:okal  okedy=o<r1:qokar+ke<r1:shkeal+dy<r1:dydas  qokeedy=qo<r1:qokar+kee<r3:lkeeol+dy<r1:dydas  qokal=q<r1:qokar+okal<r1:okal  okedy=o<r1:qokar+ke<r1:shkeal+dy<r1:dydas  qokshd=qok<r1:qokar+sh<r1:shkeal+d<r1:d
+  f66r.52: ykshedy=--  chady=ch<r3:chedaiin+a<r1:qokar+dy<r1:dydas  tchdy=--  qokees=qo<r1:qokar+kee<r3:lkeeol+s<r1:dydas  cheeo=ch<r3:chedaiin+eeo<r3:lkeeol  okchody=--  chekeey=che<r3:chedaiin+kee<r3:lkeeol+y<r1:dydas  chedy=che<r3:chedaiin+dy<r1:dydas  chkchy=--
+  f66r.53: shdy=sh<r1:shkeal+dy<r1:dydas  qotedy=--  chdy=ch<r3:chedaiin+dy<r1:dydas  chedy=che<r3:chedaiin+dy<r1:dydas  qotedal=--  chpcheor=--  ykady=y<r1:dydas+ka<r1:qokar+dy<r1:dydas  dar=dar<r3:dkedar  qotey=--  kolar=k<r1:qokar+ol<r3:lkeeol+ar<r1:qokar
+  f66r.54: qokeeody=qo<r1:qokar+keeo<r3:lkeeol+dy<r1:dydas  qokeody=qok<r1:qokar+eo<r3:lkeeol+dy<r1:dydas  qokeody=qok<r1:qokar+eo<r3:lkeeol+dy<r1:dydas  qokar=qokar<r1:qokar  sheky=she<r1:sher+k<r1:qokar+y<r1:dydas  qokeeody=qo<r1:qokar+keeo<r3:lkeeol+dy<r1:dydas  okedy=o<r1:qokar+ke<r1:shkeal+dy<r1:dydas  kodary=--
+  f66r.55: ykeeody=y<r1:dydas+keeo<r3:lkeeol+dy<r1:dydas  choekeey=--  okeody=ok<r1:qokar+eo<r3:lkeeol+dy<r1:dydas  chekeody=--  qokeey=qo<r1:qokar+kee<r3:lkeeol+y<r1:dydas  dyky=dy<r1:dydas+k<r1:qokar+y<r1:dydas  chtcho=--  rotaiin=--
+  f66r.56: dsheol=d<r1:d+sh<r1:shkeal+eol<r3:lkeeol  okaiin=ok<r1:qokar+aiin<r1:saiin  sheodaiin=sh<r1:shkeal+eo<r3:lkeeol+daiin<r3:chedaiin
+
+paragraph of f66r.54, at most 3 pieces, arc60: window 150-210
+  items in it: r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r3:otey r3:ofchey r3:shes r3:o r3:d r3:okeeod r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dal+aiin<r1:opaiin  oteedy=ot<r3:otey+ee<r1:okeey+dy<r1:karody  opchedy=op<r1:opaiin+che<r3:ofchey+dy<r1:karody  chap=ch<r1:pchchy+a<r1:a+p<r1:pchchy  chefchy=che<r3:ofchey+f<r3:ofchey+chy<r1:pchchy  shddy=sh<r3:shes+d<r1:dal+dy<r1:karody  ypches=y<r1:pchchy+pch<r1:pchchy+es<r3:shes  cholpchd=--  okedals=oke<r1:okeey+dal<r1:dal+s<r3:shes
+  f66r.51: sair=s<r3:shes+ai<r1:opaiin+r<r1:r  shekey=she<r3:shes+k<r1:karody+ey<r1:okeey  qokeedar=--  okal=ok<r1:okeey+al<r1:dal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=--  qokal=--  okedy=oke<r1:okeey+dy<r1:karody  qokshd=--
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:a+dy<r1:karody  tchdy=t<r3:otey+ch<r1:pchchy+dy<r1:karody  qokees=--  cheeo=ch<r1:pchchy+eeo<r3:okeeod  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:ofchey+keey<r1:okeey  chedy=che<r3:ofchey+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:karody+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:shes+dy<r1:karody  qotedy=--  chdy=ch<r1:pchchy+dy<r1:karody  chedy=che<r3:ofchey+dy<r1:karody  qotedal=--  chpcheor=--  ykady=y<r1:pchchy+ka<r1:karody+dy<r1:karody  dar=d<r1:dal+ar<r1:karody  qotey=--  kolar=--
+  f66r.54: qokeeody=--  qokeody=--  qokeody=--  qokar=--  sheky=she<r3:shes+k<r1:karody+y<r1:pchchy  qokeeody=--  okedy=oke<r1:okeey+dy<r1:karody  kodary=--
+  f66r.55: ykeeody=y<r1:pchchy+kee<r1:okeey+ody<r1:karody  choekeey=--  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:ofchey+ke<r1:okeey+ody<r1:karody  qokeey=--  dyky=dy<r1:karody+k<r1:karody+y<r1:pchchy  chtcho=--  rotaiin=r<r1:r+ot<r3:otey+aiin<r1:opaiin
+  f66r.56: dsheol=--  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:shes+eod<r3:okeeod+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 3 pieces, arc90: window 144-234
+  items in it: r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r3:otey r3:ofchey r3:shes r3:o r3:d r3:okeeod r3:l r3:o r3:lkeeol r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l
+  f66r.50: pdaiin=p<r1:pchchy+d<r1:dal+aiin<r1:opaiin  oteedy=ot<r1:oty+ee<r1:okeey+dy<r1:karody  opchedy=op<r1:opaiin+che<r3:ofchey+dy<r1:karody  chap=ch<r1:pchchy+a<r1:a+p<r1:pchchy  chefchy=che<r3:ofchey+f<r3:ofchey+chy<r1:pchchy  shddy=sh<r3:shes+d<r1:dal+dy<r1:karody  ypches=y<r1:oty+pch<r1:pchchy+es<r3:shes  cholpchd=--  okedals=oke<r1:okeey+dal<r1:dal+s<r3:shes
+  f66r.51: sair=s<r3:shes+ai<r1:opaiin+r<r1:r  shekey=she<r3:shes+k<r1:karody+ey<r1:okeey  qokeedar=q<r1:qokar+okee<r1:okeey+dar<r1:daram  okal=ok<r1:okeey+al<r1:dal  okedy=oke<r1:okeey+dy<r1:karody  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:karody  qokal=qok<r1:qokar+al<r1:dal  okedy=oke<r1:okeey+dy<r1:karody  qokshd=qok<r1:qokar+sh<r3:shes+d<r1:dal
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:a+dy<r1:karody  tchdy=t<r1:oty+ch<r1:pchchy+dy<r1:karody  qokees=q<r1:qokar+oke<r1:okeey+es<r3:shes  cheeo=ch<r1:pchchy+eeo<r3:okeeod  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:ofchey+keey<r1:okeey  chedy=che<r3:ofchey+dy<r1:karody  chkchy=ch<r1:pchchy+k<r1:karody+chy<r1:pchchy
+  f66r.53: shdy=sh<r3:shes+dy<r1:karody  qotedy=q<r1:qokar+ote<r3:otey+dy<r1:karody  chdy=ch<r1:pchchy+dy<r1:karody  chedy=che<r3:ofchey+dy<r1:karody  qotedal=q<r1:qokar+ote<r3:otey+dal<r1:dal  chpcheor=--  ykady=y<r1:oty+ka<r1:karody+dy<r1:karody  dar=dar<r1:daram  qotey=q<r1:qokar+otey<r3:otey  kolar=k<r1:karody+ol<r3:lkeeol+ar<r1:karody
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=she<r3:shes+k<r1:karody+y<r1:oty  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:karody  kodary=--
+  f66r.55: ykeeody=y<r1:oty+kee<r1:okeey+ody<r1:karody  choekeey=--  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:ofchey+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:karody+k<r1:karody+y<r1:oty  chtcho=--  rotaiin=r<r1:r+ot<r1:oty+aiin<r1:opaiin
+  f66r.56: dsheol=d<r1:dal+sh<r3:shes+eol<r3:lkeeol  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r3:shes+eod<r3:okeeod+aiin<r1:opaiin
+
+paragraph of f66r.54, at most 3 pieces, arc120: window 113-233
+  items in it: r1:otey r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r3:daiin r3:otey r3:ofchey r3:shes r3:o r3:d r3:okeeod r3:l r3:o r3:lkeeol r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:l
+  f66r.50: pdaiin=p<r1:pchchy+daiin<r3:daiin  oteedy=ot<r1:otey+ee<r1:okeey+dy<r1:dshdy  opchedy=op<r1:opaiin+che<r3:ofchey+dy<r1:dshdy  chap=ch<r1:pchchy+a<r1:dkals+p<r1:pchchy  chefchy=che<r3:ofchey+f<r3:ofchey+chy<r1:pchchy  shddy=shd<r1:dshdy+dy<r1:dshdy  ypches=y<r1:otey+pch<r1:pchchy+es<r3:shes  cholpchd=--  okedals=oke<r1:okeey+d<r1:dshdy+als<r1:dkals
+  f66r.51: sair=s<r1:dkals+ai<r1:opaiin+r<r1:r  shekey=she<r3:shes+k<r1:dkals+ey<r1:otey  qokeedar=q<r1:qokar+okee<r1:okeey+dar<r1:daram  okal=o<r1:otey+kal<r1:dkals  okedy=oke<r1:okeey+dy<r1:dshdy  qokeedy=q<r1:qokar+okee<r1:okeey+dy<r1:dshdy  qokal=qo<r1:qokar+kal<r1:dkals  okedy=oke<r1:okeey+dy<r1:dshdy  qokshd=qok<r1:qokar+shd<r1:dshdy
+  f66r.52: ykshedy=--  chady=ch<r1:pchchy+a<r1:dkals+dy<r1:dshdy  tchdy=t<r1:otey+ch<r1:pchchy+dy<r1:dshdy  qokees=q<r1:qokar+oke<r1:okeey+es<r3:shes  cheeo=ch<r1:pchchy+eeo<r3:okeeod  okchody=ok<r1:okeey+ch<r1:pchchy+ody<r1:karody  chekeey=che<r3:ofchey+keey<r1:okeey  chedy=che<r3:ofchey+dy<r1:dshdy  chkchy=ch<r1:pchchy+k<r1:dkals+chy<r1:pchchy
+  f66r.53: shdy=shdy<r1:dshdy  qotedy=q<r1:qokar+ote<r1:otey+dy<r1:dshdy  chdy=ch<r1:pchchy+dy<r1:dshdy  chedy=che<r3:ofchey+dy<r1:dshdy  qotedal=q<r1:qokar+ote<r1:otey+dal<r1:dal  chpcheor=--  ykady=y<r1:otey+ka<r1:dkals+dy<r1:dshdy  dar=dar<r1:daram  qotey=q<r1:qokar+otey<r1:otey  kolar=k<r1:dkals+ol<r3:lkeeol+ar<r1:karody
+  f66r.54: qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokeody=q<r1:qokar+oke<r1:okeey+ody<r1:karody  qokar=qokar<r1:qokar  sheky=she<r3:shes+k<r1:dkals+y<r1:otey  qokeeody=q<r1:qokar+okee<r1:okeey+ody<r1:karody  okedy=oke<r1:okeey+dy<r1:dshdy  kodary=--
+  f66r.55: ykeeody=y<r1:otey+kee<r1:okeey+ody<r1:karody  choekeey=--  okeody=oke<r1:okeey+ody<r1:karody  chekeody=che<r3:ofchey+ke<r1:okeey+ody<r1:karody  qokeey=q<r1:qokar+okeey<r1:okeey  dyky=dy<r1:dshdy+k<r1:dkals+y<r1:otey  chtcho=--  rotaiin=r<r1:r+ot<r1:otey+aiin<r1:opaiin
+  f66r.56: dsheol=dsh<r1:dshdy+eol<r3:lkeeol  okaiin=ok<r1:okeey+aiin<r1:opaiin  sheodaiin=sh<r1:dshdy+eo<r3:okeeod+daiin<r3:daiin
+line f66r.54 alone, at most 3 pieces, quarters: 220-309 writes 7
+line f66r.54 alone, at most 3 pieces, arc60: 171-231 writes 7
+line f66r.54 alone, at most 3 pieces, arc90: 139-229 writes 7
+line f66r.54 alone, at most 3 pieces, arc120: 107-227 writes 7
+line f66r.54 alone, at most 3 pieces, whole: 0-0 writes 8
+
+$ machine.py first --pieces 2,3
+clean pages f66r and f85r1, bench undone: words in first lines of paragraphs 151, in the other lines 486
+  <=2 quarters best for first 135-220: writes of first 0.318, body 0.412 | best for body 135-220: writes of first 0.318, body 0.412
+  <=2 arc60    best for first 150-210: writes of first 0.278, body 0.331 | best for body 203-263: writes of first 0.265, body 0.395
+  <=2 arc90    best for first 187-277: writes of first 0.344, body 0.508 | best for body 187-277: writes of first 0.344, body 0.508
+  <=2 arc120   best for first 129-249: writes of first 0.384, body 0.512 | best for body 144-264: writes of first 0.371, body 0.521
+  <=2 whole    best for first 0-0: writes of first 0.523, body 0.665 | best for body 0-0: writes of first 0.523, body 0.665
+  <=3 quarters best for first 135-220: writes of first 0.689, body 0.698 | best for body 135-220: writes of first 0.689, body 0.698
+  <=3 arc60    best for first 150-210: writes of first 0.609, body 0.615 | best for body 181-241: writes of first 0.477, body 0.652
+  <=3 arc90    best for first 150-240: writes of first 0.755, body 0.829 | best for body 150-240: writes of first 0.755, body 0.829
+  <=3 arc120   best for first 107-227: writes of first 0.801, body 0.850 | best for body 129-249: writes of first 0.795, body 0.877
+  <=3 whole    best for first 0-0: writes of first 0.921, body 0.949 | best for body 0-0: writes of first 0.921, body 0.949
+
+$ machine.py first --shape book --reading zl --pieces 2,3
+language B without the clean pages, ZL, bench undone: words in first lines of paragraphs 4731, in the other lines 17816
+  <=2 quarters best for first 135-220: writes of first 0.339, body 0.448 | best for body 135-220: writes of first 0.339, body 0.448
+  <=2 arc60    best for first 203-263: writes of first 0.345, body 0.445 | best for body 203-263: writes of first 0.345, body 0.445
+  <=2 arc90    best for first 187-277: writes of first 0.412, body 0.556 | best for body 187-277: writes of first 0.412, body 0.556
+  <=2 arc120   best for first 144-264: writes of first 0.450, body 0.564 | best for body 129-249: writes of first 0.445, body 0.584
+  <=2 whole    best for first 0-0: writes of first 0.577, body 0.715 | best for body 0-0: writes of first 0.577, body 0.715
+  <=3 quarters best for first 135-220: writes of first 0.610, body 0.708 | best for body 135-220: writes of first 0.610, body 0.708
+  <=3 arc60    best for first 160-220: writes of first 0.549, body 0.659 | best for body 160-220: writes of first 0.549, body 0.659
+  <=3 arc90    best for first 150-240: writes of first 0.741, body 0.856 | best for body 150-240: writes of first 0.741, body 0.856
+  <=3 arc120   best for first 129-249: writes of first 0.782, body 0.887 | best for body 129-249: writes of first 0.782, body 0.887
+  <=3 whole    best for first 0-0: writes of first 0.896, body 0.957 | best for body 0-0: writes of first 0.896, body 0.957
+
+$ machine.py plant --plants 3 --wheels 200 --texts 200 --inner 5
+planted texts in the shape of clean pages f66r and f85r1, bench undone: hidden windows are arcs of 90 degrees of the drawn wheel
+
+plant 1, 100% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 15 of 15; round trip holds for 433 words written
+  at most 3 pieces: hidden windows found 15 of 15; round trip holds for 610 words written
+  at most 4 pieces: hidden windows found 15 of 15; round trip holds for 637 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   374 | turn  +0 pl | dealt wheels   315.6 +- 11.6 max   346,   0 of 200 at or above | dealt words   336.7 +-  5.0,   0 of 200 | gain  +41.2 against  +15.2 +-  6.0,   0 of 200
+  <=2 arc60    text   368 | turn  +0 pl | dealt wheels   312.1 +-  9.9 max   342,   0 of 200 at or above | dealt words   321.9 +-  5.0,   0 of 200 | gain  +47.2 against  +20.7 +-  5.0,   0 of 200
+  <=2 arc90    text   433 | turn  +0 pl | dealt wheels   354.4 +- 10.6 max   383,   0 of 200 at or above | dealt words   379.6 +-  5.3,   0 of 200 | gain  +56.6 against  +20.3 +-  5.6,   0 of 200
+  <=2 arc120   text   438 | turn  +0 pl | dealt wheels   380.7 +- 10.4 max   409,   0 of 200 at or above | dealt words   394.8 +-  4.6,   0 of 200 | gain  +47.0 against  +18.3 +-  5.7,   0 of 200
+  <=2 whole    text   449 | turn  +0 pl | dealt wheels   449.0 +-  0.0 max   449, 200 of 200 at or above | dealt words   448.6 +-  0.5, 120 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=3 quarters text   566 | turn  +0 pl | dealt wheels   505.3 +- 14.2 max   542,   0 of 200 at or above | dealt words   527.7 +-  5.0,   0 of 200 | gain  +41.0 against  +13.6 +-  5.5,   0 of 200
+  <=3 arc60    text   542 | turn  +0 pl | dealt wheels   488.4 +- 11.2 max   518,   0 of 200 at or above | dealt words   499.7 +-  4.7,   0 of 200 | gain  +45.4 against  +16.0 +-  4.7,   0 of 200
+  <=3 arc90    text   610 | turn  +0 pl | dealt wheels   541.4 +-  9.3 max   567,   0 of 200 at or above | dealt words   560.8 +-  5.3,   0 of 200 | gain  +52.4 against  +16.1 +-  4.8,   0 of 200
+  <=3 arc120   text   610 | turn  +0 pl | dealt wheels   568.1 +-  7.9 max   593,   0 of 200 at or above | dealt words   582.4 +-  4.3,   0 of 200 | gain  +29.2 against  +13.4 +-  4.3,   0 of 200
+  <=3 whole    text   614 | turn  +0 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   613.6 +-  0.5, 120 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   622 | turn  +0 pl | dealt wheels   596.2 +- 10.7 max   619,   0 of 200 at or above | dealt words   603.8 +-  3.4,   0 of 200 | gain  +21.6 against   +7.5 +-  4.0,   0 of 200
+  <=4 arc60    text   607 | turn  +0 pl | dealt wheels   587.8 +-  9.1 max   608,   3 of 200 at or above | dealt words   581.6 +-  4.0,   0 of 200 | gain  +28.8 against   +9.4 +-  3.8,   0 of 200
+  <=4 arc90    text   637 | turn  +0 pl | dealt wheels   617.7 +-  4.8 max   628,   0 of 200 at or above | dealt words   620.1 +-  3.3,   0 of 200 | gain  +19.6 against   +6.6 +-  2.8,   0 of 200
+  <=4 arc120   text   637 | turn  +0 pl | dealt wheels   628.4 +-  3.3 max   635,   0 of 200 at or above | dealt words   629.5 +-  2.2,   0 of 200 | gain   +8.4 against   +3.9 +-  2.0,   3 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   374 | turn  +0 pl | dealt wheels   332.0 +-  9.0 max   360,   0 of 200 at or above | dealt words   337.9 +-  4.8,   0 of 200 | gain  +39.2 against  +17.8 +-  5.1,   0 of 200
+  <=2 arc60    text   368 | turn  +0 pl | dealt wheels   319.4 +-  8.8 max   344,   0 of 200 at or above | dealt words   325.2 +-  4.6,   0 of 200 | gain  +44.6 against  +21.0 +-  4.5,   0 of 200
+  <=2 arc90    text   433 | turn  +0 pl | dealt wheels   361.1 +-  9.2 max   387,   0 of 200 at or above | dealt words   380.8 +-  5.3,   0 of 200 | gain  +55.6 against  +21.7 +-  4.8,   0 of 200
+  <=2 arc120   text   438 | turn  -5 pl | dealt wheels   386.8 +-  8.8 max   413,   0 of 200 at or above | dealt words   396.3 +-  4.5,   0 of 200 | gain  +45.8 against  +18.9 +-  4.9,   0 of 200
+  <=2 whole    text   449 | turn -34 pl | dealt wheels   449.0 +-  0.0 max   449, 200 of 200 at or above | dealt words   448.6 +-  0.5, 120 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=3 quarters text   567 | turn  -3 pl | dealt wheels   520.7 +-  9.5 max   546,   0 of 200 at or above | dealt words   531.3 +-  4.8,   0 of 200 | gain  +38.0 against  +13.3 +-  5.4,   0 of 200
+  <=3 arc60    text   550 | turn  -2 pl | dealt wheels   504.9 +-  9.0 max   532,   0 of 200 at or above | dealt words   512.5 +-  5.0,   0 of 200 | gain  +40.4 against  +16.9 +-  4.6,   0 of 200
+  <=3 arc90    text   610 | turn  +0 pl | dealt wheels   548.6 +-  7.6 max   573,   0 of 200 at or above | dealt words   563.4 +-  4.9,   0 of 200 | gain  +49.4 against  +15.5 +-  4.8,   0 of 200
+  <=3 arc120   text   612 | turn  +6 pl | dealt wheels   572.8 +-  6.4 max   593,   0 of 200 at or above | dealt words   583.2 +-  4.0,   0 of 200 | gain  +30.2 against  +12.7 +-  3.9,   0 of 200
+  <=3 whole    text   614 | turn -34 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   613.6 +-  0.5, 120 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   625 | turn  -6 pl | dealt wheels   608.2 +-  4.6 max   622,   0 of 200 at or above | dealt words   605.6 +-  3.2,   0 of 200 | gain  +22.4 against   +5.6 +-  2.9,   0 of 200
+  <=4 arc60    text   616 | turn  -3 pl | dealt wheels   600.0 +-  5.1 max   613,   0 of 200 at or above | dealt words   593.5 +-  3.0,   0 of 200 | gain  +24.6 against   +8.3 +-  3.1,   0 of 200
+  <=4 arc90    text   637 | turn  -3 pl | dealt wheels   622.6 +-  2.8 max   629,   0 of 200 at or above | dealt words   620.4 +-  3.2,   0 of 200 | gain  +19.2 against   +5.7 +-  2.2,   0 of 200
+  <=4 arc120   text   637 | turn  -9 pl | dealt wheels   631.5 +-  1.8 max   636,   0 of 200 at or above | dealt words   630.2 +-  2.0,   0 of 200 | gain   +7.6 against   +3.5 +-  1.5,   1 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 2, 100% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 15 of 15; round trip holds for 430 words written
+  at most 3 pieces: hidden windows found 15 of 15; round trip holds for 610 words written
+  at most 4 pieces: hidden windows found 15 of 15; round trip holds for 637 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   369 | turn  +0 pl | dealt wheels   318.6 +- 12.0 max   347,   0 of 200 at or above | dealt words   342.4 +-  3.8,   0 of 200 | gain  +26.6 against   +8.4 +-  3.8,   0 of 200
+  <=2 arc60    text   366 | turn  +0 pl | dealt wheels   312.2 +- 10.6 max   338,   0 of 200 at or above | dealt words   340.3 +-  3.9,   0 of 200 | gain  +26.4 against   +9.6 +-  3.7,   0 of 200
+  <=2 arc90    text   430 | turn  +0 pl | dealt wheels   356.7 +- 10.0 max   386,   0 of 200 at or above | dealt words   400.9 +-  4.1,   0 of 200 | gain  +29.4 against  +10.0 +-  3.4,   0 of 200
+  <=2 arc120   text   435 | turn  +0 pl | dealt wheels   383.2 +-  8.5 max   410,   0 of 200 at or above | dealt words   409.1 +-  3.8,   0 of 200 | gain  +25.6 against   +8.9 +-  3.3,   0 of 200
+  <=2 whole    text   442 | turn  +0 pl | dealt wheels   442.0 +-  0.0 max   442, 200 of 200 at or above | dealt words   441.5 +-  0.5, 102 of 200 | gain   +0.6 against   +0.6 +-  0.0, 200 of 200
+  <=3 quarters text   556 | turn  +0 pl | dealt wheels   503.8 +- 15.6 max   541,   0 of 200 at or above | dealt words   528.2 +-  4.2,   0 of 200 | gain  +27.2 against   +7.0 +-  3.9,   0 of 200
+  <=3 arc60    text   541 | turn  +0 pl | dealt wheels   489.1 +- 14.0 max   522,   0 of 200 at or above | dealt words   512.3 +-  4.4,   0 of 200 | gain  +27.2 against   +9.7 +-  3.7,   0 of 200
+  <=3 arc90    text   610 | turn  +0 pl | dealt wheels   538.4 +- 11.1 max   570,   0 of 200 at or above | dealt words   576.1 +-  4.8,   0 of 200 | gain  +31.2 against   +8.2 +-  3.6,   0 of 200
+  <=3 arc120   text   611 | turn  +0 pl | dealt wheels   567.2 +-  8.3 max   589,   0 of 200 at or above | dealt words   586.2 +-  3.9,   0 of 200 | gain  +22.4 against   +7.2 +-  3.2,   0 of 200
+  <=3 whole    text   614 | turn  +0 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   615 | turn  +0 pl | dealt wheels   595.4 +- 12.3 max   622,   5 of 200 at or above | dealt words   598.9 +-  2.4,   0 of 200 | gain  +15.6 against   +3.8 +-  3.3,   0 of 200
+  <=4 arc60    text   610 | turn  +0 pl | dealt wheels   586.5 +- 10.8 max   613,   1 of 200 at or above | dealt words   588.8 +-  3.1,   0 of 200 | gain  +19.8 against   +5.8 +-  3.1,   0 of 200
+  <=4 arc90    text   637 | turn  +0 pl | dealt wheels   617.8 +-  5.6 max   632,   0 of 200 at or above | dealt words   621.2 +-  2.5,   0 of 200 | gain  +14.4 against   +3.4 +-  2.4,   0 of 200
+  <=4 arc120   text   637 | turn  +0 pl | dealt wheels   629.1 +-  3.3 max   635,   0 of 200 at or above | dealt words   628.8 +-  2.0,   0 of 200 | gain   +8.0 against   +1.8 +-  1.4,   0 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   370 | turn  -2 pl | dealt wheels   334.5 +-  8.8 max   359,   0 of 200 at or above | dealt words   344.7 +-  3.6,   0 of 200 | gain  +25.2 against   +7.2 +-  3.7,   0 of 200
+  <=2 arc60    text   372 | turn  +2 pl | dealt wheels   321.7 +-  8.6 max   341,   0 of 200 at or above | dealt words   345.5 +-  3.8,   0 of 200 | gain  +26.0 against   +8.8 +-  3.3,   0 of 200
+  <=2 arc90    text   432 | turn  +1 pl | dealt wheels   363.8 +-  8.5 max   391,   0 of 200 at or above | dealt words   402.5 +-  4.1,   0 of 200 | gain  +29.4 against  +10.2 +-  3.1,   0 of 200
+  <=2 arc120   text   435 | turn  -5 pl | dealt wheels   388.9 +-  7.5 max   414,   0 of 200 at or above | dealt words   410.8 +-  3.9,   0 of 200 | gain  +23.8 against   +9.2 +-  3.0,   0 of 200
+  <=2 whole    text   442 | turn -34 pl | dealt wheels   442.0 +-  0.0 max   442, 200 of 200 at or above | dealt words   441.5 +-  0.5, 102 of 200 | gain   +0.6 against   +0.6 +-  0.0, 200 of 200
+  <=3 quarters text   556 | turn  +0 pl | dealt wheels   522.1 +-  9.7 max   544,   0 of 200 at or above | dealt words   529.0 +-  3.6,   0 of 200 | gain  +27.0 against   +6.3 +-  3.4,   0 of 200
+  <=3 arc60    text   549 | turn  +2 pl | dealt wheels   505.5 +-  9.9 max   539,   0 of 200 at or above | dealt words   518.6 +-  4.4,   0 of 200 | gain  +29.2 against   +8.9 +-  3.4,   0 of 200
+  <=3 arc90    text   610 | turn  +0 pl | dealt wheels   548.2 +-  8.6 max   571,   0 of 200 at or above | dealt words   577.7 +-  4.6,   0 of 200 | gain  +28.8 against   +8.2 +-  3.1,   0 of 200
+  <=3 arc120   text   611 | turn  -5 pl | dealt wheels   573.0 +-  7.0 max   592,   0 of 200 at or above | dealt words   588.5 +-  3.6,   0 of 200 | gain  +21.0 against   +7.3 +-  3.0,   0 of 200
+  <=3 whole    text   614 | turn -34 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   615 | turn  +0 pl | dealt wheels   608.8 +-  5.3 max   624,  28 of 200 at or above | dealt words   604.3 +-  2.2,   0 of 200 | gain  +11.0 against   +2.5 +-  2.2,   1 of 200
+  <=4 arc60    text   610 | turn  +0 pl | dealt wheels   599.7 +-  6.2 max   615,  15 of 200 at or above | dealt words   594.0 +-  1.8,   0 of 200 | gain  +16.4 against   +4.3 +-  2.7,   0 of 200
+  <=4 arc90    text   637 | turn  +0 pl | dealt wheels   623.4 +-  3.3 max   632,   0 of 200 at or above | dealt words   623.5 +-  2.0,   0 of 200 | gain  +13.2 against   +2.8 +-  1.9,   0 of 200
+  <=4 arc120   text   637 | turn  -8 pl | dealt wheels   631.7 +-  2.1 max   636,   0 of 200 at or above | dealt words   630.4 +-  1.7,   0 of 200 | gain   +7.0 against   +1.3 +-  1.1,   0 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 3, 100% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 15 of 15; round trip holds for 435 words written
+  at most 3 pieces: hidden windows found 15 of 15; round trip holds for 617 words written
+  at most 4 pieces: hidden windows found 15 of 15; round trip holds for 637 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   387 | turn  +0 pl | dealt wheels   327.4 +- 10.5 max   355,   0 of 200 at or above | dealt words   369.5 +-  3.6,   0 of 200 | gain  +17.8 against   +9.1 +-  4.0,   4 of 200
+  <=2 arc60    text   372 | turn  +0 pl | dealt wheels   317.5 +-  9.1 max   342,   0 of 200 at or above | dealt words   345.3 +-  3.6,   0 of 200 | gain  +29.6 against  +12.2 +-  4.3,   0 of 200
+  <=2 arc90    text   435 | turn  +0 pl | dealt wheels   358.1 +-  8.6 max   381,   0 of 200 at or above | dealt words   398.4 +-  4.0,   0 of 200 | gain  +39.2 against  +11.1 +-  4.2,   0 of 200
+  <=2 arc120   text   439 | turn  +0 pl | dealt wheels   384.4 +-  9.1 max   411,   0 of 200 at or above | dealt words   416.8 +-  3.5,   0 of 200 | gain  +23.6 against   +9.3 +-  4.1,   0 of 200
+  <=2 whole    text   450 | turn  +0 pl | dealt wheels   450.0 +-  0.0 max   450, 200 of 200 at or above | dealt words   450.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   572 | turn  +0 pl | dealt wheels   520.6 +- 13.9 max   546,   0 of 200 at or above | dealt words   546.4 +-  3.8,   0 of 200 | gain  +28.4 against   +9.4 +-  4.1,   0 of 200
+  <=3 arc60    text   550 | turn  +0 pl | dealt wheels   502.6 +- 11.5 max   533,   0 of 200 at or above | dealt words   515.2 +-  4.7,   0 of 200 | gain  +36.0 against  +13.0 +-  4.7,   0 of 200
+  <=3 arc90    text   617 | turn  +0 pl | dealt wheels   551.3 +-  9.2 max   580,   0 of 200 at or above | dealt words   577.9 +-  4.4,   0 of 200 | gain  +41.8 against  +11.9 +-  4.2,   0 of 200
+  <=3 arc120   text   617 | turn  +0 pl | dealt wheels   578.5 +-  8.1 max   598,   0 of 200 at or above | dealt words   595.7 +-  3.3,   0 of 200 | gain  +24.8 against   +9.3 +-  3.5,   0 of 200
+  <=3 whole    text   619 | turn  +0 pl | dealt wheels   619.0 +-  0.0 max   619, 200 of 200 at or above | dealt words   619.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   624 | turn  +0 pl | dealt wheels   603.5 +- 12.3 max   622,   0 of 200 at or above | dealt words   612.8 +-  2.7,   0 of 200 | gain  +10.0 against   +6.1 +-  2.9,  24 of 200
+  <=4 arc60    text   617 | turn  +0 pl | dealt wheels   594.9 +-  9.7 max   615,   0 of 200 at or above | dealt words   598.4 +-  3.1,   0 of 200 | gain  +17.6 against   +9.7 +-  3.4,   1 of 200
+  <=4 arc90    text   637 | turn  +0 pl | dealt wheels   622.6 +-  4.9 max   632,   0 of 200 at or above | dealt words   621.7 +-  2.8,   0 of 200 | gain  +14.4 against   +6.2 +-  2.2,   0 of 200
+  <=4 arc120   text   637 | turn  +0 pl | dealt wheels   631.6 +-  2.7 max   637,   3 of 200 at or above | dealt words   629.7 +-  1.6,   0 of 200 | gain   +7.2 against   +3.6 +-  1.4,   3 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   390 | turn  -2 pl | dealt wheels   338.5 +-  8.1 max   359,   0 of 200 at or above | dealt words   375.3 +-  3.6,   0 of 200 | gain  +16.0 against   +8.4 +-  3.5,   4 of 200
+  <=2 arc60    text   377 | turn  -1 pl | dealt wheels   322.9 +-  8.3 max   346,   0 of 200 at or above | dealt words   353.0 +-  3.4,   0 of 200 | gain  +26.4 against  +11.3 +-  4.3,   0 of 200
+  <=2 arc90    text   435 | turn  +0 pl | dealt wheels   363.0 +-  8.1 max   388,   0 of 200 at or above | dealt words   399.1 +-  3.9,   0 of 200 | gain  +38.0 against  +11.1 +-  4.0,   0 of 200
+  <=2 arc120   text   440 | turn  -6 pl | dealt wheels   388.4 +-  8.8 max   411,   0 of 200 at or above | dealt words   417.4 +-  3.5,   0 of 200 | gain  +24.4 against   +9.6 +-  4.0,   0 of 200
+  <=2 whole    text   450 | turn -34 pl | dealt wheels   450.0 +-  0.0 max   450, 200 of 200 at or above | dealt words   450.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   578 | turn  -2 pl | dealt wheels   533.0 +-  8.9 max   555,   0 of 200 at or above | dealt words   553.2 +-  3.7,   0 of 200 | gain  +28.4 against   +8.2 +-  3.6,   0 of 200
+  <=3 arc60    text   559 | turn  -2 pl | dealt wheels   513.8 +-  9.2 max   539,   0 of 200 at or above | dealt words   530.9 +-  2.7,   0 of 200 | gain  +30.0 against  +11.2 +-  3.9,   0 of 200
+  <=3 arc90    text   617 | turn  +0 pl | dealt wheels   557.9 +-  7.4 max   580,   0 of 200 at or above | dealt words   578.0 +-  4.3,   0 of 200 | gain  +41.6 against  +10.7 +-  3.6,   0 of 200
+  <=3 arc120   text   617 | turn  -6 pl | dealt wheels   582.2 +-  7.0 max   599,   0 of 200 at or above | dealt words   597.4 +-  3.1,   0 of 200 | gain  +21.8 against   +8.9 +-  3.1,   0 of 200
+  <=3 whole    text   619 | turn -34 pl | dealt wheels   619.0 +-  0.0 max   619, 200 of 200 at or above | dealt words   619.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   627 | turn  -2 pl | dealt wheels   613.8 +-  5.1 max   626,   0 of 200 at or above | dealt words   617.0 +-  2.2,   0 of 200 | gain  +10.0 against   +4.9 +-  2.4,   5 of 200
+  <=4 arc60    text   619 | turn  -3 pl | dealt wheels   604.2 +-  6.4 max   618,   0 of 200 at or above | dealt words   609.6 +-  1.5,   0 of 200 | gain   +9.8 against   +7.0 +-  2.9,  39 of 200
+  <=4 arc90    text   637 | turn  -1 pl | dealt wheels   626.0 +-  3.3 max   635,   0 of 200 at or above | dealt words   623.2 +-  1.9,   0 of 200 | gain  +13.8 against   +5.0 +-  1.9,   0 of 200
+  <=4 arc120   text   637 | turn -12 pl | dealt wheels   633.5 +-  1.8 max   637,   7 of 200 at or above | dealt words   632.0 +-  1.3,   0 of 200 | gain   +4.6 against   +2.9 +-  1.3,  18 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 1, 50% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 12 of 15; round trip holds for 353 words written
+  at most 3 pieces: hidden windows found 11 of 15; round trip holds for 530 words written
+  at most 4 pieces: hidden windows found 10 of 15; round trip holds for 601 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   335 | turn  +0 pl | dealt wheels   301.1 +-  9.5 max   322,   0 of 200 at or above | dealt words   320.4 +-  3.7,   0 of 200 | gain  +12.8 against   +3.4 +-  3.2,   0 of 200
+  <=2 arc60    text   310 | turn  +0 pl | dealt wheels   287.8 +-  8.4 max   316,   2 of 200 at or above | dealt words   298.1 +-  3.5,   0 of 200 | gain  +12.2 against   +3.2 +-  3.4,   3 of 200
+  <=2 arc90    text   353 | turn  +0 pl | dealt wheels   330.1 +-  7.3 max   352,   0 of 200 at or above | dealt words   340.7 +-  3.9,   0 of 200 | gain   +9.2 against   +2.6 +-  3.0,   2 of 200
+  <=2 arc120   text   377 | turn  +0 pl | dealt wheels   361.0 +-  6.4 max   379,   1 of 200 at or above | dealt words   366.8 +-  3.3,   0 of 200 | gain   +8.2 against   +3.6 +-  2.9,  12 of 200
+  <=2 whole    text   451 | turn  +0 pl | dealt wheels   451.0 +-  0.0 max   451, 200 of 200 at or above | dealt words   451.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   516 | turn  +0 pl | dealt wheels   483.9 +- 13.4 max   519,   2 of 200 at or above | dealt words   505.0 +-  3.3,   0 of 200 | gain  +10.4 against   +2.3 +-  3.0,   0 of 200
+  <=3 arc60    text   482 | turn  +0 pl | dealt wheels   464.2 +- 11.1 max   494,  12 of 200 at or above | dealt words   473.9 +-  3.8,   3 of 200 | gain   +8.0 against   +2.6 +-  2.7,   6 of 200
+  <=3 arc90    text   530 | turn  +0 pl | dealt wheels   515.3 +-  9.2 max   540,  10 of 200 at or above | dealt words   516.5 +-  3.5,   0 of 200 | gain  +12.6 against   +3.2 +-  3.0,   0 of 200
+  <=3 arc120   text   550 | turn  +0 pl | dealt wheels   545.7 +-  7.0 max   567,  53 of 200 at or above | dealt words   540.0 +-  3.1,   0 of 200 | gain  +10.2 against   +3.1 +-  2.6,   1 of 200
+  <=3 whole    text   613 | turn  +0 pl | dealt wheels   613.0 +-  0.0 max   613, 200 of 200 at or above | dealt words   613.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   592 | turn  +0 pl | dealt wheels   583.2 +- 13.3 max   611,  53 of 200 at or above | dealt words   585.6 +-  2.5,   4 of 200 | gain   +5.6 against   +1.4 +-  2.2,   8 of 200
+  <=4 arc60    text   581 | turn  +0 pl | dealt wheels   571.4 +- 10.6 max   603,  40 of 200 at or above | dealt words   572.5 +-  2.5,   0 of 200 | gain   +7.0 against   +1.7 +-  2.5,   7 of 200
+  <=4 arc90    text   601 | turn  +0 pl | dealt wheels   606.5 +-  6.7 max   622, 164 of 200 at or above | dealt words   593.7 +-  2.5,   1 of 200 | gain   +6.8 against   +1.6 +-  2.0,   1 of 200
+  <=4 arc120   text   612 | turn  +0 pl | dealt wheels   622.0 +-  4.3 max   632, 195 of 200 at or above | dealt words   607.1 +-  1.9,   4 of 200 | gain   +5.6 against   +1.1 +-  1.4,   1 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   340 | turn  +5 pl | dealt wheels   317.4 +-  6.9 max   339,   0 of 200 at or above | dealt words   324.9 +-  3.5,   0 of 200 | gain  +13.8 against   +2.1 +-  2.5,   0 of 200
+  <=2 arc60    text   312 | turn  +3 pl | dealt wheels   301.2 +-  5.7 max   324,   8 of 200 at or above | dealt words   300.8 +-  3.1,   0 of 200 | gain  +11.2 against   +2.1 +-  2.5,   0 of 200
+  <=2 arc90    text   356 | turn  +2 pl | dealt wheels   339.6 +-  5.7 max   358,   1 of 200 at or above | dealt words   344.7 +-  3.7,   0 of 200 | gain  +10.2 against   +2.2 +-  2.6,   0 of 200
+  <=2 arc120   text   379 | turn  -3 pl | dealt wheels   367.5 +-  5.4 max   380,   5 of 200 at or above | dealt words   371.8 +-  2.9,   1 of 200 | gain   +4.4 against   +2.4 +-  2.5,  43 of 200
+  <=2 whole    text   451 | turn -34 pl | dealt wheels   451.0 +-  0.0 max   451, 200 of 200 at or above | dealt words   451.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   516 | turn  +0 pl | dealt wheels   503.5 +-  9.0 max   527,  19 of 200 at or above | dealt words   505.1 +-  3.3,   0 of 200 | gain  +10.4 against   +1.3 +-  2.3,   0 of 200
+  <=3 arc60    text   487 | turn  -1 pl | dealt wheels   482.4 +-  8.0 max   505,  60 of 200 at or above | dealt words   481.4 +-  2.7,   5 of 200 | gain   +6.0 against   +1.1 +-  2.4,   5 of 200
+  <=3 arc90    text   532 | turn  +1 pl | dealt wheels   525.5 +-  6.3 max   543,  32 of 200 at or above | dealt words   521.2 +-  2.6,   0 of 200 | gain  +11.4 against   +1.5 +-  2.6,   0 of 200
+  <=3 arc120   text   552 | turn  -5 pl | dealt wheels   553.5 +-  5.5 max   569, 133 of 200 at or above | dealt words   543.9 +-  2.5,   0 of 200 | gain   +7.6 against   +1.6 +-  2.4,   2 of 200
+  <=3 whole    text   613 | turn -34 pl | dealt wheels   613.0 +-  0.0 max   613, 200 of 200 at or above | dealt words   613.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   594 | turn  -2 pl | dealt wheels   600.7 +-  7.4 max   618, 165 of 200 at or above | dealt words   591.8 +-  1.6,  29 of 200 | gain   +3.0 against   +1.2 +-  1.6,  28 of 200
+  <=4 arc60    text   581 | turn  -1 pl | dealt wheels   588.4 +-  7.2 max   608, 174 of 200 at or above | dealt words   583.4 +-  2.4, 183 of 200 | gain   -1.0 against   +1.4 +-  1.8, 185 of 200
+  <=4 arc90    text   606 | turn +31 pl | dealt wheels   615.1 +-  4.1 max   625, 198 of 200 at or above | dealt words   605.4 +-  1.9,  95 of 200 | gain   +0.8 against   +1.5 +-  1.4, 137 of 200
+  <=4 arc120   text   616 | turn -14 pl | dealt wheels   626.4 +-  2.8 max   635, 200 of 200 at or above | dealt words   616.2 +-  1.2, 145 of 200 | gain   -0.4 against   +0.8 +-  1.1, 178 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 2, 50% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 13 of 15; round trip holds for 354 words written
+  at most 3 pieces: hidden windows found 10 of 15; round trip holds for 534 words written
+  at most 4 pieces: hidden windows found 11 of 15; round trip holds for 600 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   305 | turn  +0 pl | dealt wheels   303.1 +-  9.7 max   323,  90 of 200 at or above | dealt words   297.4 +-  3.9,   8 of 200 | gain   +6.4 against   +2.0 +-  3.8,  27 of 200
+  <=2 arc60    text   293 | turn  +0 pl | dealt wheels   290.7 +-  8.5 max   322,  79 of 200 at or above | dealt words   280.3 +-  3.8,   0 of 200 | gain  +12.4 against   +5.3 +-  3.7,   7 of 200
+  <=2 arc90    text   354 | turn  +0 pl | dealt wheels   333.9 +-  6.7 max   358,   1 of 200 at or above | dealt words   331.3 +-  4.7,   0 of 200 | gain  +23.4 against   +4.9 +-  3.6,   0 of 200
+  <=2 arc120   text   381 | turn  +0 pl | dealt wheels   362.5 +-  5.6 max   377,   0 of 200 at or above | dealt words   365.0 +-  4.4,   0 of 200 | gain  +15.4 against   +2.9 +-  3.4,   0 of 200
+  <=2 whole    text   452 | turn  +0 pl | dealt wheels   452.0 +-  0.0 max   452, 200 of 200 at or above | dealt words   451.6 +-  0.6, 128 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=3 quarters text   502 | turn  +0 pl | dealt wheels   492.6 +- 12.4 max   521,  45 of 200 at or above | dealt words   488.8 +-  3.7,   0 of 200 | gain  +14.2 against   +5.3 +-  3.7,   0 of 200
+  <=3 arc60    text   470 | turn  +0 pl | dealt wheels   472.7 +- 11.4 max   497, 124 of 200 at or above | dealt words   453.5 +-  4.4,   0 of 200 | gain  +15.8 against   +5.9 +-  4.0,   1 of 200
+  <=3 arc90    text   534 | turn  +0 pl | dealt wheels   523.7 +-  8.0 max   542,  26 of 200 at or above | dealt words   520.7 +-  4.1,   0 of 200 | gain  +12.8 against   +4.9 +-  3.8,   6 of 200
+  <=3 arc120   text   559 | turn  +0 pl | dealt wheels   552.5 +-  6.0 max   570,  36 of 200 at or above | dealt words   548.7 +-  3.3,   0 of 200 | gain   +9.2 against   +3.6 +-  3.2,   9 of 200
+  <=3 whole    text   616 | turn  +0 pl | dealt wheels   616.0 +-  0.0 max   616, 200 of 200 at or above | dealt words   615.7 +-  0.5, 142 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   583 | turn  +0 pl | dealt wheels   586.1 +- 12.1 max   607, 141 of 200 at or above | dealt words   575.5 +-  2.4,   1 of 200 | gain   +7.8 against   +2.3 +-  2.7,   6 of 200
+  <=4 arc60    text   560 | turn  +0 pl | dealt wheels   574.4 +- 10.0 max   598, 185 of 200 at or above | dealt words   556.1 +-  2.9,  25 of 200 | gain   +4.2 against   +2.7 +-  3.1,  55 of 200
+  <=4 arc90    text   600 | turn  +0 pl | dealt wheels   607.9 +-  5.6 max   621, 187 of 200 at or above | dealt words   596.8 +-  2.4,  26 of 200 | gain   +3.8 against   +1.7 +-  2.4,  45 of 200
+  <=4 arc120   text   617 | turn  +0 pl | dealt wheels   622.8 +-  3.5 max   631, 190 of 200 at or above | dealt words   613.6 +-  1.9,  13 of 200 | gain   +3.8 against   +1.2 +-  1.7,  16 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   322 | turn +19 pl | dealt wheels   316.9 +-  7.1 max   334,  57 of 200 at or above | dealt words   320.3 +-  2.1,  56 of 200 | gain   +1.0 against   +2.4 +-  2.9, 136 of 200
+  <=2 arc60    text   312 | turn +24 pl | dealt wheels   301.1 +-  6.4 max   322,   9 of 200 at or above | dealt words   309.3 +-  2.7,  37 of 200 | gain   +3.8 against   +3.9 +-  3.0,  97 of 200
+  <=2 arc90    text   355 | turn  +1 pl | dealt wheels   339.3 +-  6.2 max   358,   1 of 200 at or above | dealt words   348.4 +-  3.1,   3 of 200 | gain   +7.6 against   +3.3 +-  3.1,  19 of 200
+  <=2 arc120   text   388 | turn  +6 pl | dealt wheels   367.0 +-  4.8 max   379,   0 of 200 at or above | dealt words   375.1 +-  3.1,   0 of 200 | gain  +13.4 against   +2.9 +-  2.9,   0 of 200
+  <=2 whole    text   452 | turn -34 pl | dealt wheels   452.0 +-  0.0 max   452, 200 of 200 at or above | dealt words   451.6 +-  0.6, 128 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=3 quarters text   516 | turn +18 pl | dealt wheels   510.4 +-  7.6 max   531,  52 of 200 at or above | dealt words   515.8 +-  2.2, 112 of 200 | gain   -0.8 against   +2.8 +-  2.5, 190 of 200
+  <=3 arc60    text   502 | turn +23 pl | dealt wheels   490.9 +-  8.7 max   511,  22 of 200 at or above | dealt words   502.6 +-  2.3, 132 of 200 | gain   -0.8 against   +3.5 +-  2.8, 191 of 200
+  <=3 arc90    text   536 | turn +25 pl | dealt wheels   533.3 +-  6.1 max   549,  77 of 200 at or above | dealt words   535.9 +-  2.2, 118 of 200 | gain   -1.0 against   +3.9 +-  3.0, 192 of 200
+  <=3 arc120   text   562 | turn  +6 pl | dealt wheels   558.1 +-  4.9 max   573,  41 of 200 at or above | dealt words   555.4 +-  2.6,   2 of 200 | gain   +6.2 against   +2.7 +-  2.4,  22 of 200
+  <=3 whole    text   616 | turn -34 pl | dealt wheels   616.0 +-  0.0 max   616, 200 of 200 at or above | dealt words   615.7 +-  0.5, 142 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   595 | turn +19 pl | dealt wheels   602.5 +-  5.6 max   615, 181 of 200 at or above | dealt words   594.9 +-  1.7, 117 of 200 | gain   +0.2 against   +1.5 +-  2.0, 150 of 200
+  <=4 arc60    text   594 | turn +20 pl | dealt wheels   590.4 +-  6.1 max   608,  66 of 200 at or above | dealt words   593.5 +-  1.7,  99 of 200 | gain   +1.2 against   +1.8 +-  2.0, 120 of 200
+  <=4 arc90    text   615 | turn +26 pl | dealt wheels   616.0 +-  3.5 max   625, 140 of 200 at or above | dealt words   613.1 +-  1.7,  39 of 200 | gain   +2.2 against   +1.7 +-  1.7,  82 of 200
+  <=4 arc120   text   625 | turn +25 pl | dealt wheels   627.4 +-  2.4 max   633, 174 of 200 at or above | dealt words   623.4 +-  1.5,  44 of 200 | gain   +1.8 against   +1.2 +-  1.5,  65 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 3, 50% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 11 of 15; round trip holds for 348 words written
+  at most 3 pieces: hidden windows found 10 of 15; round trip holds for 526 words written
+  at most 4 pieces: hidden windows found 8 of 15; round trip holds for 591 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   322 | turn  +0 pl | dealt wheels   299.8 +-  8.7 max   322,   1 of 200 at or above | dealt words   317.4 +-  3.4,  17 of 200 | gain   +6.6 against   +1.1 +-  3.1,   7 of 200
+  <=2 arc60    text   298 | turn  +0 pl | dealt wheels   291.2 +-  8.1 max   310,  47 of 200 at or above | dealt words   291.7 +-  3.6,   8 of 200 | gain   +7.6 against   +2.2 +-  3.5,  17 of 200
+  <=2 arc90    text   348 | turn  +0 pl | dealt wheels   331.5 +-  7.3 max   350,   3 of 200 at or above | dealt words   338.2 +-  3.8,   0 of 200 | gain  +11.4 against   +1.7 +-  3.3,   1 of 200
+  <=2 arc120   text   369 | turn  +0 pl | dealt wheels   359.2 +-  6.2 max   373,  15 of 200 at or above | dealt words   364.9 +-  3.4,  34 of 200 | gain   +5.2 against   +1.6 +-  3.2,  30 of 200
+  <=2 whole    text   443 | turn  +0 pl | dealt wheels   443.0 +-  0.0 max   443, 200 of 200 at or above | dealt words   443.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   497 | turn  +0 pl | dealt wheels   484.8 +- 13.0 max   518,  34 of 200 at or above | dealt words   491.3 +-  3.3,  11 of 200 | gain   +5.4 against   +0.8 +-  3.0,  20 of 200
+  <=3 arc60    text   466 | turn  +0 pl | dealt wheels   469.4 +- 11.5 max   497, 128 of 200 at or above | dealt words   460.3 +-  2.9,  11 of 200 | gain   +4.4 against   +2.1 +-  3.2,  51 of 200
+  <=3 arc90    text   526 | turn  +0 pl | dealt wheels   518.4 +-  8.4 max   540,  43 of 200 at or above | dealt words   510.9 +-  3.5,   0 of 200 | gain  +15.4 against   +1.9 +-  3.1,   0 of 200
+  <=3 arc120   text   555 | turn  +0 pl | dealt wheels   547.8 +-  6.4 max   566,  27 of 200 at or above | dealt words   541.5 +-  3.3,   0 of 200 | gain  +13.4 against   +1.6 +-  2.7,   0 of 200
+  <=3 whole    text   615 | turn  +0 pl | dealt wheels   615.0 +-  0.0 max   615, 200 of 200 at or above | dealt words   615.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   569 | turn  +0 pl | dealt wheels   572.5 +- 13.5 max   606, 132 of 200 at or above | dealt words   568.1 +-  2.7,  95 of 200 | gain   +0.2 against   +0.2 +-  2.2,  98 of 200
+  <=4 arc60    text   545 | turn  +0 pl | dealt wheels   563.4 +- 11.1 max   592, 190 of 200 at or above | dealt words   546.7 +-  2.8, 161 of 200 | gain   -2.4 against   +1.1 +-  2.5, 184 of 200
+  <=4 arc90    text   591 | turn  +0 pl | dealt wheels   599.9 +-  7.2 max   615, 182 of 200 at or above | dealt words   588.4 +-  2.9,  40 of 200 | gain   +2.2 against   +1.2 +-  2.1,  73 of 200
+  <=4 arc120   text   605 | turn  +0 pl | dealt wheels   616.8 +-  4.6 max   628, 198 of 200 at or above | dealt words   605.8 +-  2.4, 144 of 200 | gain   -1.6 against   +1.4 +-  2.0, 189 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   322 | turn  +0 pl | dealt wheels   316.1 +-  6.4 max   331,  43 of 200 at or above | dealt words   319.1 +-  3.1,  40 of 200 | gain   +4.0 against   +1.9 +-  2.7,  43 of 200
+  <=2 arc60    text   303 | turn  -4 pl | dealt wheels   301.5 +-  5.9 max   318,  88 of 200 at or above | dealt words   297.3 +-  3.0,   8 of 200 | gain   +7.6 against   +2.3 +-  2.6,   5 of 200
+  <=2 arc90    text   349 | turn  -3 pl | dealt wheels   338.4 +-  4.9 max   351,   5 of 200 at or above | dealt words   340.6 +-  3.4,   2 of 200 | gain  +10.4 against   +2.2 +-  2.6,   0 of 200
+  <=2 arc120   text   371 | turn  +9 pl | dealt wheels   364.7 +-  4.7 max   377,  21 of 200 at or above | dealt words   366.9 +-  3.3,  36 of 200 | gain   +4.8 against   +2.0 +-  2.7,  37 of 200
+  <=2 whole    text   443 | turn -34 pl | dealt wheels   443.0 +-  0.0 max   443, 200 of 200 at or above | dealt words   443.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   503 | turn  -6 pl | dealt wheels   504.3 +-  8.7 max   540, 106 of 200 at or above | dealt words   495.1 +-  2.6,   1 of 200 | gain   +7.2 against   +0.8 +-  2.4,   2 of 200
+  <=3 arc60    text   487 | turn +21 pl | dealt wheels   486.2 +-  9.1 max   515,  96 of 200 at or above | dealt words   484.2 +-  2.6,  31 of 200 | gain   +3.0 against   +1.0 +-  2.8,  44 of 200
+  <=3 arc90    text   529 | turn  +1 pl | dealt wheels   528.0 +-  6.3 max   546,  93 of 200 at or above | dealt words   522.4 +-  3.0,   4 of 200 | gain   +4.8 against   +1.2 +-  2.3,  13 of 200
+  <=3 arc120   text   557 | turn +10 pl | dealt wheels   554.8 +-  4.7 max   567,  75 of 200 at or above | dealt words   550.1 +-  2.8,   3 of 200 | gain   +5.6 against   +1.3 +-  2.3,   7 of 200
+  <=3 whole    text   615 | turn -34 pl | dealt wheels   615.0 +-  0.0 max   615, 200 of 200 at or above | dealt words   615.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   586 | turn +28 pl | dealt wheels   592.2 +-  7.2 max   618, 167 of 200 at or above | dealt words   584.9 +-  1.9,  74 of 200 | gain   -0.4 against   +0.7 +-  1.7, 150 of 200
+  <=4 arc60    text   579 | turn +21 pl | dealt wheels   579.8 +-  7.3 max   602, 104 of 200 at or above | dealt words   576.3 +-  2.1,  37 of 200 | gain   +3.2 against   +0.7 +-  1.9,  22 of 200
+  <=4 arc90    text   606 | turn +31 pl | dealt wheels   608.1 +-  4.7 max   621, 141 of 200 at or above | dealt words   603.3 +-  1.4,  14 of 200 | gain   +2.6 against   +1.2 +-  1.5,  40 of 200
+  <=4 arc120   text   619 | turn +25 pl | dealt wheels   621.5 +-  3.4 max   629, 161 of 200 at or above | dealt words   617.0 +-  1.4,  25 of 200 | gain   +2.0 against   +1.5 +-  1.6,  77 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 1, 25% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 7 of 15; round trip holds for 326 words written
+  at most 3 pieces: hidden windows found 4 of 15; round trip holds for 510 words written
+  at most 4 pieces: hidden windows found 6 of 15; round trip holds for 589 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   309 | turn  +0 pl | dealt wheels   292.8 +- 10.4 max   320,  15 of 200 at or above | dealt words   308.2 +-  2.5,  87 of 200 | gain   +2.0 against   +2.1 +-  3.1, 106 of 200
+  <=2 arc60    text   282 | turn  +0 pl | dealt wheels   281.5 +-  8.0 max   306, 102 of 200 at or above | dealt words   277.4 +-  3.1,  13 of 200 | gain   +4.6 against   +1.4 +-  3.0,  29 of 200
+  <=2 arc90    text   326 | turn  +0 pl | dealt wheels   321.9 +-  6.9 max   345,  57 of 200 at or above | dealt words   321.6 +-  2.8,  16 of 200 | gain   +5.0 against   +1.7 +-  3.2,  39 of 200
+  <=2 arc120   text   350 | turn  +0 pl | dealt wheels   350.3 +-  5.8 max   365, 116 of 200 at or above | dealt words   347.1 +-  2.5,  33 of 200 | gain   +3.4 against   +1.7 +-  3.3,  62 of 200
+  <=2 whole    text   444 | turn  +0 pl | dealt wheels   444.0 +-  0.0 max   444, 200 of 200 at or above | dealt words   444.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   485 | turn  +0 pl | dealt wheels   482.7 +- 13.1 max   514,  93 of 200 at or above | dealt words   482.2 +-  2.6,  38 of 200 | gain   +2.2 against   +1.9 +-  3.1,  94 of 200
+  <=3 arc60    text   454 | turn  +0 pl | dealt wheels   463.5 +- 10.9 max   498, 164 of 200 at or above | dealt words   452.1 +-  3.1,  58 of 200 | gain   -0.4 against   +2.7 +-  3.2, 161 of 200
+  <=3 arc90    text   510 | turn  +0 pl | dealt wheels   515.2 +-  9.6 max   535, 151 of 200 at or above | dealt words   498.8 +-  3.0,   0 of 200 | gain  +11.6 against   +2.4 +-  3.3,   1 of 200
+  <=3 arc120   text   537 | turn  +0 pl | dealt wheels   544.8 +-  7.1 max   559, 177 of 200 at or above | dealt words   528.2 +-  2.7,   1 of 200 | gain   +8.2 against   +1.7 +-  2.8,   2 of 200
+  <=3 whole    text   615 | turn  +0 pl | dealt wheels   615.0 +-  0.0 max   615, 200 of 200 at or above | dealt words   615.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   582 | turn  +0 pl | dealt wheels   581.7 +- 13.0 max   608, 114 of 200 at or above | dealt words   576.8 +-  2.3,   4 of 200 | gain   +4.4 against   +1.4 +-  2.5,  24 of 200
+  <=4 arc60    text   564 | turn  +0 pl | dealt wheels   569.1 +- 10.6 max   594, 143 of 200 at or above | dealt words   557.2 +-  2.5,   2 of 200 | gain   +6.8 against   +1.7 +-  2.8,   9 of 200
+  <=4 arc90    text   589 | turn  +0 pl | dealt wheels   603.6 +-  6.9 max   619, 193 of 200 at or above | dealt words   587.1 +-  2.6,  50 of 200 | gain   +0.6 against   +0.6 +-  2.2, 102 of 200
+  <=4 arc120   text   604 | turn  +0 pl | dealt wheels   619.5 +-  4.0 max   629, 200 of 200 at or above | dealt words   604.0 +-  2.2, 122 of 200 | gain   -1.0 against   +0.6 +-  1.8, 167 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   311 | turn  +5 pl | dealt wheels   310.0 +-  6.8 max   330,  96 of 200 at or above | dealt words   309.6 +-  2.4,  63 of 200 | gain   +2.2 against   +0.5 +-  2.3,  56 of 200
+  <=2 arc60    text   292 | turn +26 pl | dealt wheels   293.7 +-  6.1 max   316, 127 of 200 at or above | dealt words   294.0 +-  2.5, 174 of 200 | gain   -2.2 against   +0.5 +-  2.6, 175 of 200
+  <=2 arc90    text   332 | turn  +2 pl | dealt wheels   330.2 +-  5.2 max   347,  83 of 200 at or above | dealt words   327.7 +-  2.6,  16 of 200 | gain   +4.2 against   +0.6 +-  2.7,  24 of 200
+  <=2 arc120   text   354 | turn +10 pl | dealt wheels   356.9 +-  4.6 max   368, 153 of 200 at or above | dealt words   351.6 +-  2.5,  43 of 200 | gain   +2.4 against   +0.9 +-  2.4,  58 of 200
+  <=2 whole    text   444 | turn -34 pl | dealt wheels   444.0 +-  0.0 max   444, 200 of 200 at or above | dealt words   444.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   495 | turn +24 pl | dealt wheels   503.8 +-  8.4 max   527, 172 of 200 at or above | dealt words   495.5 +-  1.9, 137 of 200 | gain   -1.4 against   +1.5 +-  2.7, 185 of 200
+  <=3 arc60    text   482 | turn +23 pl | dealt wheels   482.2 +-  7.8 max   502, 117 of 200 at or above | dealt words   478.6 +-  2.5,  21 of 200 | gain   +2.6 against   +2.3 +-  2.6,  94 of 200
+  <=3 arc90    text   520 | turn +26 pl | dealt wheels   526.2 +-  5.7 max   540, 172 of 200 at or above | dealt words   520.9 +-  2.6, 146 of 200 | gain   -2.8 against   +2.3 +-  2.6, 199 of 200
+  <=3 arc120   text   546 | turn +32 pl | dealt wheels   553.0 +-  4.7 max   567, 187 of 200 at or above | dealt words   545.8 +-  2.5, 106 of 200 | gain   -1.8 against   +1.5 +-  2.5, 183 of 200
+  <=3 whole    text   615 | turn -34 pl | dealt wheels   615.0 +-  0.0 max   615, 200 of 200 at or above | dealt words   615.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   595 | turn +19 pl | dealt wheels   600.6 +-  6.4 max   616, 161 of 200 at or above | dealt words   593.7 +-  2.0,  69 of 200 | gain   -0.4 against   +0.3 +-  1.7, 135 of 200
+  <=4 arc60    text   588 | turn +19 pl | dealt wheels   587.3 +-  6.5 max   607,  94 of 200 at or above | dealt words   588.4 +-  1.9, 128 of 200 | gain   -1.0 against   +0.4 +-  1.8, 162 of 200
+  <=4 arc90    text   610 | turn +29 pl | dealt wheels   613.1 +-  3.8 max   622, 167 of 200 at or above | dealt words   609.4 +-  1.8,  98 of 200 | gain   -0.8 against   +0.3 +-  1.6, 154 of 200
+  <=4 arc120   text   620 | turn +30 pl | dealt wheels   625.0 +-  2.4 max   630, 197 of 200 at or above | dealt words   620.4 +-  1.4, 151 of 200 | gain   -1.4 against   +0.6 +-  1.4, 192 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 2, 25% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 5 of 15; round trip holds for 308 words written
+  at most 3 pieces: hidden windows found 10 of 15; round trip holds for 508 words written
+  at most 4 pieces: hidden windows found 10 of 15; round trip holds for 588 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   293 | turn  +0 pl | dealt wheels   297.9 +- 10.8 max   323, 141 of 200 at or above | dealt words   292.1 +-  3.4,  96 of 200 | gain   +3.0 against   +0.2 +-  2.5,  31 of 200
+  <=2 arc60    text   268 | turn  +0 pl | dealt wheels   280.2 +-  9.2 max   310, 184 of 200 at or above | dealt words   269.0 +-  2.9, 140 of 200 | gain   +0.0 against   -0.8 +-  2.8,  79 of 200
+  <=2 arc90    text   308 | turn  +0 pl | dealt wheels   323.0 +-  8.6 max   350, 190 of 200 at or above | dealt words   308.5 +-  2.8, 131 of 200 | gain   -0.6 against   -0.3 +-  2.8, 109 of 200
+  <=2 arc120   text   340 | turn  +0 pl | dealt wheels   353.2 +-  7.3 max   372, 194 of 200 at or above | dealt words   337.7 +-  2.9,  48 of 200 | gain   +1.8 against   +0.1 +-  2.9,  59 of 200
+  <=2 whole    text   444 | turn  +0 pl | dealt wheels   444.0 +-  0.0 max   444, 200 of 200 at or above | dealt words   444.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   482 | turn  +0 pl | dealt wheels   488.6 +- 15.4 max   518, 148 of 200 at or above | dealt words   477.2 +-  2.9,  11 of 200 | gain   +5.8 against   +2.5 +-  3.1,  31 of 200
+  <=3 arc60    text   450 | turn  +0 pl | dealt wheels   465.9 +- 13.0 max   494, 177 of 200 at or above | dealt words   444.4 +-  3.3,  15 of 200 | gain   +5.4 against   +1.6 +-  3.0,  17 of 200
+  <=3 arc90    text   508 | turn  +0 pl | dealt wheels   519.6 +-  8.9 max   542, 178 of 200 at or above | dealt words   500.3 +-  3.3,   5 of 200 | gain   +7.6 against   +1.6 +-  3.1,   4 of 200
+  <=3 arc120   text   537 | turn  +0 pl | dealt wheels   550.7 +-  6.5 max   570, 199 of 200 at or above | dealt words   532.6 +-  2.9,  20 of 200 | gain   +4.8 against   +0.4 +-  3.0,  16 of 200
+  <=3 whole    text   620 | turn  +0 pl | dealt wheels   620.0 +-  0.0 max   620, 200 of 200 at or above | dealt words   620.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   568 | turn  +0 pl | dealt wheels   577.7 +- 14.0 max   609, 162 of 200 at or above | dealt words   566.0 +-  2.0,  47 of 200 | gain   +2.2 against   +0.6 +-  2.0,  37 of 200
+  <=4 arc60    text   551 | turn  +0 pl | dealt wheels   564.3 +- 11.2 max   593, 179 of 200 at or above | dealt words   549.4 +-  2.8,  69 of 200 | gain   +2.2 against   +0.5 +-  2.4,  45 of 200
+  <=4 arc90    text   588 | turn  +0 pl | dealt wheels   601.3 +-  7.7 max   618, 189 of 200 at or above | dealt words   586.0 +-  2.4,  54 of 200 | gain   +1.6 against   -0.1 +-  1.9,  38 of 200
+  <=4 arc120   text   604 | turn  +0 pl | dealt wheels   618.5 +-  4.5 max   630, 199 of 200 at or above | dealt words   601.5 +-  2.2,  37 of 200 | gain   +3.8 against   -0.6 +-  1.5,   0 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   319 | turn +25 pl | dealt wheels   312.1 +-  7.4 max   332,  33 of 200 at or above | dealt words   321.1 +-  2.0, 186 of 200 | gain   -1.4 against   +0.2 +-  2.4, 154 of 200
+  <=2 arc60    text   300 | turn +24 pl | dealt wheels   294.4 +-  6.5 max   317,  33 of 200 at or above | dealt words   300.1 +-  2.3, 115 of 200 | gain   +0.8 against   +0.0 +-  2.3,  74 of 200
+  <=2 arc90    text   340 | turn +26 pl | dealt wheels   333.2 +-  6.1 max   353,  30 of 200 at or above | dealt words   337.3 +-  2.2,  27 of 200 | gain   +4.4 against   +0.8 +-  2.5,  16 of 200
+  <=2 arc120   text   362 | turn +30 pl | dealt wheels   360.2 +-  5.4 max   375,  78 of 200 at or above | dealt words   360.0 +-  2.1,  45 of 200 | gain   +4.0 against   +0.2 +-  2.6,  11 of 200
+  <=2 whole    text   444 | turn -34 pl | dealt wheels   444.0 +-  0.0 max   444, 200 of 200 at or above | dealt words   444.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   508 | turn +24 pl | dealt wheels   508.7 +-  9.4 max   541, 100 of 200 at or above | dealt words   507.5 +-  1.9,  94 of 200 | gain   +0.2 against   +0.3 +-  2.5, 104 of 200
+  <=3 arc60    text   491 | turn +21 pl | dealt wheels   485.7 +-  8.8 max   506,  62 of 200 at or above | dealt words   491.3 +-  1.9, 138 of 200 | gain   +1.0 against   +0.1 +-  2.3,  66 of 200
+  <=3 arc90    text   528 | turn +29 pl | dealt wheels   529.6 +-  6.8 max   551, 128 of 200 at or above | dealt words   530.3 +-  2.4, 173 of 200 | gain   -2.4 against   +0.3 +-  2.6, 173 of 200
+  <=3 arc120   text   549 | turn +29 pl | dealt wheels   557.1 +-  5.1 max   573, 192 of 200 at or above | dealt words   552.2 +-  2.4, 187 of 200 | gain   -4.6 against   -0.4 +-  2.2, 197 of 200
+  <=3 whole    text   620 | turn -34 pl | dealt wheels   620.0 +-  0.0 max   620, 200 of 200 at or above | dealt words   620.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   584 | turn -30 pl | dealt wheels   596.2 +-  7.1 max   614, 197 of 200 at or above | dealt words   585.8 +-  1.6, 186 of 200 | gain   -1.6 against   +0.1 +-  1.6, 174 of 200
+  <=4 arc60    text   579 | turn +17 pl | dealt wheels   582.1 +-  6.9 max   599, 129 of 200 at or above | dealt words   577.7 +-  1.9,  64 of 200 | gain   +0.8 against   +0.4 +-  1.8,  82 of 200
+  <=4 arc90    text   605 | turn +29 pl | dealt wheels   610.8 +-  4.2 max   620, 185 of 200 at or above | dealt words   604.1 +-  1.8,  75 of 200 | gain   +1.6 against   +0.1 +-  1.5,  36 of 200
+  <=4 arc120   text   615 | turn -31 pl | dealt wheels   623.6 +-  2.7 max   631, 199 of 200 at or above | dealt words   615.9 +-  1.5, 162 of 200 | gain   -0.6 against   -0.4 +-  1.3, 120 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant 3, 25% of the words from the window of their paragraph
+  at most 2 pieces: hidden windows found 6 of 15; round trip holds for 314 words written
+  at most 3 pieces: hidden windows found 6 of 15; round trip holds for 497 words written
+  at most 4 pieces: hidden windows found 5 of 15; round trip holds for 577 words written
+unit para, rings standing: 15 units
+  <=2 quarters text   302 | turn  +0 pl | dealt wheels   296.9 +-  9.8 max   317,  69 of 200 at or above | dealt words   303.8 +-  3.1, 153 of 200 | gain   -1.8 against   -0.8 +-  2.9, 131 of 200
+  <=2 arc60    text   273 | turn  +0 pl | dealt wheels   282.1 +-  7.1 max   304, 181 of 200 at or above | dealt words   277.1 +-  2.8, 187 of 200 | gain   -4.0 against   -1.3 +-  3.1, 159 of 200
+  <=2 arc90    text   314 | turn  +0 pl | dealt wheels   323.3 +-  6.9 max   341, 186 of 200 at or above | dealt words   316.9 +-  3.1, 174 of 200 | gain   -0.4 against   -0.3 +-  2.9, 104 of 200
+  <=2 arc120   text   338 | turn  +0 pl | dealt wheels   353.9 +-  5.6 max   369, 200 of 200 at or above | dealt words   343.0 +-  3.1, 194 of 200 | gain   -3.4 against   +0.9 +-  2.6, 187 of 200
+  <=2 whole    text   446 | turn  +0 pl | dealt wheels   446.0 +-  0.0 max   446, 200 of 200 at or above | dealt words   446.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   484 | turn  +0 pl | dealt wheels   487.4 +- 15.6 max   524, 131 of 200 at or above | dealt words   482.8 +-  2.3,  74 of 200 | gain   +1.8 against   +0.5 +-  2.6,  70 of 200
+  <=3 arc60    text   443 | turn  +0 pl | dealt wheels   468.4 +- 13.9 max   503, 191 of 200 at or above | dealt words   445.1 +-  2.8, 167 of 200 | gain   -2.8 against   +0.5 +-  2.5, 182 of 200
+  <=3 arc90    text   497 | turn  +0 pl | dealt wheels   518.7 +-  9.9 max   542, 194 of 200 at or above | dealt words   496.0 +-  2.9,  85 of 200 | gain   +0.6 against   +1.0 +-  2.9, 113 of 200
+  <=3 arc120   text   532 | turn  +0 pl | dealt wheels   548.5 +-  6.7 max   562, 198 of 200 at or above | dealt words   529.5 +-  2.7,  47 of 200 | gain   +3.0 against   +0.9 +-  2.4,  44 of 200
+  <=3 whole    text   614 | turn  +0 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   567 | turn  +0 pl | dealt wheels   577.2 +- 14.1 max   605, 158 of 200 at or above | dealt words   569.3 +-  2.4, 175 of 200 | gain   -1.2 against   +0.3 +-  2.1, 158 of 200
+  <=4 arc60    text   551 | turn  +0 pl | dealt wheels   565.3 +- 12.2 max   589, 177 of 200 at or above | dealt words   550.1 +-  2.2,  86 of 200 | gain   +0.4 against   +0.6 +-  2.3, 107 of 200
+  <=4 arc90    text   577 | turn  +0 pl | dealt wheels   600.8 +-  7.3 max   616, 199 of 200 at or above | dealt words   576.9 +-  2.5, 115 of 200 | gain   -0.8 against   +0.3 +-  2.0, 146 of 200
+  <=4 arc120   text   601 | turn  +0 pl | dealt wheels   617.5 +-  4.5 max   628, 200 of 200 at or above | dealt words   600.7 +-  2.4, 110 of 200 | gain   -0.4 against   +0.4 +-  1.9, 133 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   319 | turn +21 pl | dealt wheels   313.8 +-  7.3 max   335,  51 of 200 at or above | dealt words   317.0 +-  1.4,  32 of 200 | gain   +1.6 against   -0.7 +-  2.2,  30 of 200
+  <=2 arc60    text   302 | turn +19 pl | dealt wheels   294.6 +-  5.9 max   312,  21 of 200 at or above | dealt words   299.7 +-  1.6,  27 of 200 | gain   +2.2 against   -1.6 +-  2.3,  14 of 200
+  <=2 arc90    text   341 | turn +26 pl | dealt wheels   332.9 +-  4.9 max   348,  10 of 200 at or above | dealt words   335.9 +-  1.8,   4 of 200 | gain   +4.8 against   -0.3 +-  2.2,   4 of 200
+  <=2 arc120   text   361 | turn +30 pl | dealt wheels   361.2 +-  4.6 max   377, 113 of 200 at or above | dealt words   358.5 +-  2.1,  28 of 200 | gain   +3.0 against   +0.5 +-  2.3,  33 of 200
+  <=2 whole    text   446 | turn -34 pl | dealt wheels   446.0 +-  0.0 max   446, 200 of 200 at or above | dealt words   446.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   502 | turn -30 pl | dealt wheels   508.4 +-  8.4 max   530, 159 of 200 at or above | dealt words   497.8 +-  1.8,   8 of 200 | gain   +4.2 against   +0.1 +-  1.9,   6 of 200
+  <=3 arc60    text   489 | turn +30 pl | dealt wheels   487.7 +-  9.5 max   512, 105 of 200 at or above | dealt words   485.0 +-  1.7,   5 of 200 | gain   +4.4 against   +0.2 +-  2.0,   4 of 200
+  <=3 arc90    text   527 | turn +32 pl | dealt wheels   529.2 +-  5.7 max   543, 138 of 200 at or above | dealt words   522.5 +-  2.5,  11 of 200 | gain   +4.4 against   +0.6 +-  2.0,   7 of 200
+  <=3 arc120   text   551 | turn +28 pl | dealt wheels   555.5 +-  4.7 max   567, 168 of 200 at or above | dealt words   544.9 +-  2.3,   2 of 200 | gain   +7.0 against   +0.6 +-  2.0,   0 of 200
+  <=3 whole    text   614 | turn -34 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   593 | turn -30 pl | dealt wheels   595.3 +-  6.1 max   611, 131 of 200 at or above | dealt words   592.0 +-  1.5,  73 of 200 | gain   -0.6 against   +0.3 +-  1.7, 147 of 200
+  <=4 arc60    text   578 | turn +21 pl | dealt wheels   582.7 +-  6.7 max   598, 156 of 200 at or above | dealt words   577.1 +-  1.5,  70 of 200 | gain   +0.0 against   +0.5 +-  1.8, 128 of 200
+  <=4 arc90    text   609 | turn +32 pl | dealt wheels   609.6 +-  4.2 max   619, 118 of 200 at or above | dealt words   606.0 +-  1.7,  16 of 200 | gain   +0.8 against   +0.2 +-  1.7,  71 of 200
+  <=4 arc120   text   619 | turn +32 pl | dealt wheels   622.5 +-  2.9 max   629, 185 of 200 at or above | dealt words   617.5 +-  1.3,  42 of 200 | gain   +0.0 against   +0.1 +-  1.5, 107 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant with the inner disc turned by -5 places (-26.5 degrees)
+unit para, rings standing: 15 units
+  <=2 quarters text   373 | turn  +0 pl | dealt wheels   340.2 +- 12.8 max   369,   0 of 200 at or above | dealt words   349.6 +-  3.6,   0 of 200 | gain  +22.6 against   +7.6 +-  4.0,   0 of 200
+  <=2 arc60    text   375 | turn  +0 pl | dealt wheels   339.2 +- 10.5 max   364,   0 of 200 at or above | dealt words   349.1 +-  3.9,   0 of 200 | gain  +26.0 against  +11.5 +-  3.5,   0 of 200
+  <=2 arc90    text   420 | turn  +0 pl | dealt wheels   377.3 +- 10.1 max   408,   0 of 200 at or above | dealt words   394.2 +-  3.4,   0 of 200 | gain  +25.0 against  +10.0 +-  3.6,   0 of 200
+  <=2 arc120   text   435 | turn  +0 pl | dealt wheels   400.3 +-  9.3 max   422,   0 of 200 at or above | dealt words   409.9 +-  3.3,   0 of 200 | gain  +25.0 against   +8.5 +-  3.2,   0 of 200
+  <=2 whole    text   452 | turn  +0 pl | dealt wheels   452.0 +-  0.0 max   452, 200 of 200 at or above | dealt words   452.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   553 | turn  +0 pl | dealt wheels   511.6 +- 13.5 max   544,   0 of 200 at or above | dealt words   531.9 +-  4.0,   0 of 200 | gain  +21.6 against   +6.1 +-  4.1,   0 of 200
+  <=3 arc60    text   554 | turn  +0 pl | dealt wheels   511.5 +- 11.9 max   546,   0 of 200 at or above | dealt words   520.6 +-  4.3,   0 of 200 | gain  +33.0 against  +11.7 +-  4.3,   0 of 200
+  <=3 arc90    text   603 | turn  +0 pl | dealt wheels   550.4 +-  9.8 max   582,   0 of 200 at or above | dealt words   573.4 +-  3.8,   0 of 200 | gain  +29.6 against   +8.8 +-  3.9,   0 of 200
+  <=3 arc120   text   611 | turn  +0 pl | dealt wheels   570.9 +-  8.3 max   596,   0 of 200 at or above | dealt words   591.3 +-  3.2,   0 of 200 | gain  +20.8 against   +6.3 +-  3.1,   0 of 200
+  <=3 whole    text   614 | turn  +0 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   613 | turn  +0 pl | dealt wheels   596.9 +- 10.7 max   621,  14 of 200 at or above | dealt words   600.0 +-  2.8,   0 of 200 | gain  +12.8 against   +3.4 +-  2.5,   0 of 200
+  <=4 arc60    text   606 | turn  +0 pl | dealt wheels   594.8 +-  9.1 max   619,  27 of 200 at or above | dealt words   590.4 +-  3.6,   0 of 200 | gain  +13.8 against   +6.6 +-  3.2,   1 of 200
+  <=4 arc90    text   636 | turn  +0 pl | dealt wheels   619.7 +-  5.6 max   631,   0 of 200 at or above | dealt words   623.9 +-  2.6,   0 of 200 | gain  +11.2 against   +3.4 +-  2.3,   1 of 200
+  <=4 arc120   text   637 | turn  +0 pl | dealt wheels   628.9 +-  3.2 max   637,   1 of 200 at or above | dealt words   629.9 +-  2.1,   0 of 200 | gain   +6.8 against   +1.8 +-  1.6,   1 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   389 | turn  -6 pl | dealt wheels   356.9 +-  8.7 max   379,   0 of 200 at or above | dealt words   361.1 +-  4.0,   0 of 200 | gain  +29.4 against   +9.0 +-  4.0,   0 of 200
+  <=2 arc60    text   384 | turn  -3 pl | dealt wheels   347.7 +-  9.0 max   372,   0 of 200 at or above | dealt words   360.1 +-  4.1,   0 of 200 | gain  +25.0 against  +10.7 +-  3.5,   0 of 200
+  <=2 arc90    text   431 | turn  -5 pl | dealt wheels   383.6 +-  8.9 max   408,   0 of 200 at or above | dealt words   398.3 +-  3.8,   0 of 200 | gain  +34.0 against  +10.6 +-  3.6,   0 of 200
+  <=2 arc120   text   435 | turn  -5 pl | dealt wheels   405.0 +-  7.7 max   425,   0 of 200 at or above | dealt words   411.8 +-  3.3,   0 of 200 | gain  +23.2 against   +8.7 +-  3.1,   0 of 200
+  <=2 whole    text   452 | turn -34 pl | dealt wheels   452.0 +-  0.0 max   452, 200 of 200 at or above | dealt words   452.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   568 | turn  -5 pl | dealt wheels   530.0 +-  9.6 max   559,   0 of 200 at or above | dealt words   542.9 +-  3.8,   0 of 200 | gain  +25.2 against   +7.0 +-  4.0,   0 of 200
+  <=3 arc60    text   564 | turn  -2 pl | dealt wheels   521.7 +- 10.6 max   555,   0 of 200 at or above | dealt words   531.7 +-  4.2,   0 of 200 | gain  +32.8 against  +11.2 +-  4.1,   0 of 200
+  <=3 arc90    text   610 | turn  -5 pl | dealt wheels   556.9 +-  8.1 max   588,   0 of 200 at or above | dealt words   574.5 +-  3.9,   0 of 200 | gain  +35.6 against   +8.7 +-  3.5,   0 of 200
+  <=3 arc120   text   612 | turn -10 pl | dealt wheels   576.4 +-  6.8 max   599,   0 of 200 at or above | dealt words   592.4 +-  3.1,   0 of 200 | gain  +20.6 against   +6.8 +-  2.9,   0 of 200
+  <=3 whole    text   614 | turn -34 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   622 | turn  -6 pl | dealt wheels   609.8 +-  6.3 max   626,   4 of 200 at or above | dealt words   608.7 +-  2.8,   0 of 200 | gain  +12.8 against   +2.6 +-  2.3,   0 of 200
+  <=4 arc60    text   623 | turn  -9 pl | dealt wheels   604.2 +-  7.5 max   624,   1 of 200 at or above | dealt words   602.5 +-  2.4,   0 of 200 | gain  +19.4 against   +5.3 +-  2.9,   0 of 200
+  <=4 arc90    text   637 | turn  -7 pl | dealt wheels   624.4 +-  3.6 max   632,   0 of 200 at or above | dealt words   624.1 +-  2.6,   0 of 200 | gain  +12.2 against   +2.6 +-  1.8,   0 of 200
+  <=4 arc120   text   637 | turn -15 pl | dealt wheels   632.2 +-  2.1 max   637,   3 of 200 at or above | dealt words   632.1 +-  1.6,   0 of 200 | gain   +4.4 against   +1.6 +-  1.3,   5 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+plant with the inner disc turned by 9 places (+47.6 degrees)
+unit para, rings standing: 15 units
+  <=2 quarters text   337 | turn  +0 pl | dealt wheels   312.3 +- 11.0 max   344,   2 of 200 at or above | dealt words   311.9 +-  4.1,   0 of 200 | gain  +24.8 against   +6.7 +-  4.5,   0 of 200
+  <=2 arc60    text   324 | turn  +0 pl | dealt wheels   300.7 +-  9.9 max   327,   2 of 200 at or above | dealt words   301.8 +-  4.2,   0 of 200 | gain  +20.0 against   +9.9 +-  4.2,   3 of 200
+  <=2 arc90    text   390 | turn  +0 pl | dealt wheels   345.7 +-  9.9 max   371,   0 of 200 at or above | dealt words   358.2 +-  4.5,   0 of 200 | gain  +31.8 against  +10.8 +-  4.6,   0 of 200
+  <=2 arc120   text   436 | turn  +0 pl | dealt wheels   383.3 +-  9.1 max   407,   0 of 200 at or above | dealt words   399.3 +-  4.7,   0 of 200 | gain  +36.2 against  +11.7 +-  5.0,   0 of 200
+  <=2 whole    text   454 | turn  +0 pl | dealt wheels   454.0 +-  0.0 max   454, 200 of 200 at or above | dealt words   454.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   534 | turn  +0 pl | dealt wheels   504.0 +- 13.9 max   536,   1 of 200 at or above | dealt words   509.8 +-  4.0,   0 of 200 | gain  +24.2 against   +7.4 +-  4.2,   0 of 200
+  <=3 arc60    text   502 | turn  +0 pl | dealt wheels   487.8 +- 12.8 max   518,  27 of 200 at or above | dealt words   481.9 +-  4.5,   0 of 200 | gain  +20.6 against  +10.9 +-  4.6,   4 of 200
+  <=3 arc90    text   564 | turn  +0 pl | dealt wheels   536.8 +-  9.5 max   559,   0 of 200 at or above | dealt words   537.9 +-  4.4,   0 of 200 | gain  +27.0 against  +10.1 +-  4.1,   0 of 200
+  <=3 arc120   text   606 | turn  +0 pl | dealt wheels   568.7 +-  7.2 max   590,   0 of 200 at or above | dealt words   576.2 +-  4.5,   0 of 200 | gain  +30.8 against  +10.5 +-  4.2,   0 of 200
+  <=3 whole    text   614 | turn  +0 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   604 | turn  +0 pl | dealt wheels   596.0 +- 11.2 max   617,  56 of 200 at or above | dealt words   593.0 +-  2.9,   0 of 200 | gain  +11.0 against   +4.7 +-  2.9,   5 of 200
+  <=4 arc60    text   597 | turn  +0 pl | dealt wheels   587.2 +-  9.6 max   610,  31 of 200 at or above | dealt words   584.5 +-  3.1,   0 of 200 | gain  +11.2 against   +6.7 +-  3.2,  18 of 200
+  <=4 arc90    text   626 | turn  +0 pl | dealt wheels   617.1 +-  5.2 max   628,   7 of 200 at or above | dealt words   610.3 +-  2.9,   0 of 200 | gain  +15.0 against   +4.5 +-  2.4,   0 of 200
+  <=4 arc120   text   636 | turn  +0 pl | dealt wheels   629.2 +-  2.5 max   636,   1 of 200 at or above | dealt words   626.9 +-  2.3,   0 of 200 | gain  +10.2 against   +3.1 +-  2.0,   0 of 200
+  <=4 whole    text   637 | turn  +0 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   401 | turn +19 pl | dealt wheels   338.0 +-  8.5 max   362,   0 of 200 at or above | dealt words   366.3 +-  4.3,   0 of 200 | gain  +36.2 against  +10.2 +-  4.8,   0 of 200
+  <=2 arc60    text   391 | turn +13 pl | dealt wheels   322.6 +-  8.8 max   349,   0 of 200 at or above | dealt words   354.6 +-  4.4,   0 of 200 | gain  +36.4 against  +12.3 +-  4.1,   0 of 200
+  <=2 arc90    text   441 | turn  +9 pl | dealt wheels   363.4 +-  8.8 max   386,   0 of 200 at or above | dealt words   398.7 +-  4.8,   0 of 200 | gain  +42.2 against  +13.2 +-  4.5,   0 of 200
+  <=2 arc120   text   446 | turn  +9 pl | dealt wheels   391.6 +-  8.2 max   414,   0 of 200 at or above | dealt words   409.6 +-  4.5,   0 of 200 | gain  +36.0 against  +13.2 +-  4.6,   0 of 200
+  <=2 whole    text   454 | turn -34 pl | dealt wheels   454.0 +-  0.0 max   454, 200 of 200 at or above | dealt words   454.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=3 quarters text   574 | turn +19 pl | dealt wheels   531.1 +-  8.7 max   559,   0 of 200 at or above | dealt words   548.0 +-  4.3,   0 of 200 | gain  +26.2 against  +10.3 +-  5.5,   0 of 200
+  <=3 arc60    text   569 | turn +14 pl | dealt wheels   513.7 +-  9.7 max   538,   0 of 200 at or above | dealt words   538.7 +-  4.3,   0 of 200 | gain  +31.2 against  +13.2 +-  4.5,   0 of 200
+  <=3 arc90    text   609 | turn  +9 pl | dealt wheels   552.7 +-  7.3 max   573,   0 of 200 at or above | dealt words   574.8 +-  4.5,   0 of 200 | gain  +34.4 against  +12.0 +-  4.4,   0 of 200
+  <=3 arc120   text   612 | turn  +6 pl | dealt wheels   575.7 +-  6.2 max   594,   0 of 200 at or above | dealt words   585.5 +-  4.0,   0 of 200 | gain  +27.6 against  +10.0 +-  4.1,   0 of 200
+  <=3 whole    text   614 | turn -34 pl | dealt wheels   614.0 +-  0.0 max   614, 200 of 200 at or above | dealt words   614.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+  <=4 quarters text   622 | turn +14 pl | dealt wheels   612.5 +-  4.6 max   625,   6 of 200 at or above | dealt words   611.5 +-  2.4,   0 of 200 | gain  +11.2 against   +3.5 +-  2.4,   0 of 200
+  <=4 arc60    text   622 | turn +13 pl | dealt wheels   603.8 +-  5.3 max   619,   0 of 200 at or above | dealt words   609.9 +-  2.7,   0 of 200 | gain  +12.6 against   +5.9 +-  2.7,   2 of 200
+  <=4 arc90    text   637 | turn  +9 pl | dealt wheels   623.8 +-  2.9 max   632,   0 of 200 at or above | dealt words   625.5 +-  2.0,   0 of 200 | gain  +12.2 against   +3.7 +-  2.0,   0 of 200
+  <=4 arc120   text   637 | turn  +1 pl | dealt wheels   631.9 +-  1.8 max   637,   1 of 200 at or above | dealt words   630.6 +-  1.7,   0 of 200 | gain   +6.6 against   +2.2 +-  1.5,   0 of 200
+  <=4 whole    text   637 | turn -34 pl | dealt wheels   637.0 +-  0.0 max   637, 200 of 200 at or above | dealt words   637.0 +-  0.0, 200 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+
+$ machine.py plant --shape book --reading zl --shares 0.25,0.1 --plants 1 --discs standing --pieces 3 --wheels 100 --texts 100 --inner 3
+planted texts in the shape of language B without the clean pages, ZL, bench undone: hidden windows are arcs of 90 degrees of the drawn wheel
+
+plant 1, 25% of the words from the window of their paragraph
+  at most 3 pieces: hidden windows found 177 of 474; round trip holds for 18146 words written
+unit para, rings standing: 474 units
+  <=3 quarters text 17544 | turn  +0 pl | dealt wheels 17646.4 +- 514.9 max 18636,  60 of 100 at or above | dealt words 17450.7 +- 16.8,   0 of 100 | gain  +84.3 against  +32.6 +- 22.3,   2 of 100
+  <=3 arc60    text 16392 | turn  +0 pl | dealt wheels 16889.3 +- 465.6 max 17940,  86 of 100 at or above | dealt words 16279.2 +- 13.8,   0 of 100 | gain +113.3 against  +38.2 +- 25.1,   0 of 100
+  <=3 arc90    text 18146 | turn  +0 pl | dealt wheels 18732.8 +- 328.3 max 19535,  95 of 100 at or above | dealt words 17993.4 +- 16.5,   0 of 100 | gain +151.7 against  +31.9 +- 22.3,   0 of 100
+  <=3 arc120   text 19305 | turn  +0 pl | dealt wheels 19828.2 +- 199.4 max 20328,  99 of 100 at or above | dealt words 19166.4 +- 18.2,   0 of 100 | gain +127.3 against  +25.7 +- 18.0,   0 of 100
+  <=3 whole    text 22121 | turn  +0 pl | dealt wheels 22121.0 +-  0.0 max 22121, 100 of 100 at or above | dealt words 22120.9 +-  0.3,  90 of 100 | gain   +0.0 against   +0.0 +-  0.0, 100 of 100
+
+plant 1, 10% of the words from the window of their paragraph
+  at most 3 pieces: hidden windows found 106 of 474; round trip holds for 17854 words written
+unit para, rings standing: 474 units
+  <=3 quarters text 17437 | turn  +0 pl | dealt wheels 17601.2 +- 556.8 max 18642,  63 of 100 at or above | dealt words 17374.8 +- 16.0,   0 of 100 | gain  +65.3 against   +9.5 +- 18.3,   1 of 100
+  <=3 arc60    text 16240 | turn  +0 pl | dealt wheels 16834.2 +- 503.7 max 17926,  89 of 100 at or above | dealt words 16162.4 +- 16.1,   0 of 100 | gain  +80.0 against  +16.4 +- 17.6,   0 of 100
+  <=3 arc90    text 17854 | turn  +0 pl | dealt wheels 18678.8 +- 354.6 max 19476,  98 of 100 at or above | dealt words 17798.5 +- 17.7,   0 of 100 | gain  +57.0 against  +11.0 +- 15.5,   0 of 100
+  <=3 arc120   text 18985 | turn  +0 pl | dealt wheels 19781.9 +- 210.3 max 20282, 100 of 100 at or above | dealt words 18942.2 +- 16.8,   0 of 100 | gain  +49.0 against   +5.8 +- 15.2,   1 of 100
+  <=3 whole    text 22101 | turn  +0 pl | dealt wheels 22101.0 +-  0.0 max 22101, 100 of 100 at or above | dealt words 22100.0 +-  0.9,  28 of 100 | gain   +2.0 against   +2.0 +-  0.0, 100 of 100
+
+$ machine.py text --wheels 200 --texts 200 --inner 5
+clean pages f66r and f85r1, bench undone: 637 words in 68 lines; words with no piece on the wheel 0
+unit para, rings standing: 15 units
+  <=2 quarters text   262 | turn  +0 pl | dealt wheels   272.4 +- 17.0 max   319, 149 of 200 at or above | dealt words   258.8 +-  3.3,  46 of 200 | gain   +2.6 against   +4.3 +-  2.9, 146 of 200
+  <=2 arc60    text   257 | turn  +0 pl | dealt wheels   270.3 +- 19.0 max   334, 155 of 200 at or above | dealt words   252.0 +-  2.7,  10 of 200 | gain   +5.0 against   +5.1 +-  2.9, 108 of 200
+  <=2 arc90    text   308 | turn  +0 pl | dealt wheels   309.3 +- 15.0 max   348, 109 of 200 at or above | dealt words   300.2 +-  2.4,   0 of 200 | gain   +7.6 against   +5.2 +-  2.7,  37 of 200
+  <=2 arc120   text   325 | turn  +0 pl | dealt wheels   337.1 +- 13.4 max   367, 164 of 200 at or above | dealt words   319.4 +-  2.7,   5 of 200 | gain   +5.0 against   +5.6 +-  2.5, 117 of 200
+  <=2 whole    text   402 | turn  +0 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.6 +-  1.6,   1 of 200 | gain   +4.4 against   +4.4 +-  0.0, 200 of 200
+  <=3 quarters text   446 | turn  +0 pl | dealt wheels   463.8 +- 29.4 max   550, 140 of 200 at or above | dealt words   444.0 +-  2.0,  49 of 200 | gain   +2.8 against   +1.8 +-  2.5,  69 of 200
+  <=3 arc60    text   430 | turn  +0 pl | dealt wheels   457.1 +- 29.7 max   533, 162 of 200 at or above | dealt words   431.8 +-  2.8, 165 of 200 | gain   -2.4 against   +1.9 +-  2.9, 188 of 200
+  <=3 arc90    text   522 | turn  +0 pl | dealt wheels   510.4 +- 22.4 max   568,  64 of 200 at or above | dealt words   519.2 +-  1.9,  20 of 200 | gain   +2.2 against   +0.9 +-  2.3,  53 of 200
+  <=3 arc120   text   555 | turn  +0 pl | dealt wheels   542.0 +- 16.4 max   581,  48 of 200 at or above | dealt words   553.2 +-  1.6,  35 of 200 | gain   +1.6 against   +0.3 +-  2.0,  54 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5, 143 of 200 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+  <=4 quarters text   518 | turn  +0 pl | dealt wheels   550.1 +- 34.2 max   618, 156 of 200 at or above | dealt words   515.0 +-  1.8,  21 of 200 | gain   +4.4 against   +0.8 +-  1.9,  10 of 200
+  <=4 arc60    text   510 | turn  +0 pl | dealt wheels   548.0 +- 29.2 max   620, 173 of 200 at or above | dealt words   510.7 +-  2.3, 140 of 200 | gain   +1.0 against   +1.1 +-  2.6,  98 of 200
+  <=4 arc90    text   603 | turn  +0 pl | dealt wheels   593.3 +- 20.6 max   625,  77 of 200 at or above | dealt words   600.6 +-  1.1,   5 of 200 | gain   +2.6 against   +0.6 +-  1.5,  20 of 200
+  <=4 arc120   text   615 | turn  +0 pl | dealt wheels   613.4 +- 13.8 max   631, 122 of 200 at or above | dealt words   613.9 +-  1.1,  50 of 200 | gain   +0.8 against   +0.6 +-  1.0,  78 of 200
+  <=4 whole    text   631 | turn  +0 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.3, 185 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit para, rings turned: 15 units
+  <=2 quarters text   290 | turn +23 pl | dealt wheels   306.9 +- 14.3 max   352, 179 of 200 at or above | dealt words   282.8 +-  2.8,   3 of 200 | gain   +8.4 against   +5.5 +-  1.9,  17 of 200
+  <=2 arc60    text   275 | turn -26 pl | dealt wheels   290.7 +- 15.3 max   338, 170 of 200 at or above | dealt words   269.3 +-  2.6,   7 of 200 | gain   +5.6 against   +5.8 +-  2.2, 105 of 200
+  <=2 arc90    text   320 | turn -32 pl | dealt wheels   325.8 +- 11.1 max   361, 142 of 200 at or above | dealt words   315.6 +-  3.4,  25 of 200 | gain   +6.0 against   +5.5 +-  2.0,  70 of 200
+  <=2 arc120   text   339 | turn -28 pl | dealt wheels   350.7 +-  9.9 max   371, 181 of 200 at or above | dealt words   335.1 +-  3.4,  32 of 200 | gain   +5.6 against   +6.0 +-  2.0, 109 of 200
+  <=2 whole    text   402 | turn -34 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.6 +-  1.6,   1 of 200 | gain   +4.4 against   +4.4 +-  0.0, 200 of 200
+  <=3 quarters text   487 | turn -19 pl | dealt wheels   510.1 +- 20.2 max   561, 173 of 200 at or above | dealt words   485.0 +-  2.4,  52 of 200 | gain   +3.8 against   +1.5 +-  1.5,   6 of 200
+  <=3 arc60    text   485 | turn -26 pl | dealt wheels   492.2 +- 23.6 max   542, 131 of 200 at or above | dealt words   483.0 +-  2.1,  40 of 200 | gain   +1.8 against   +1.7 +-  1.7,  95 of 200
+  <=3 arc90    text   550 | turn -32 pl | dealt wheels   533.5 +- 16.0 max   575,  27 of 200 at or above | dealt words   549.2 +-  1.3,  78 of 200 | gain   +1.6 against   +0.7 +-  1.7,  66 of 200
+  <=3 arc120   text   568 | turn -34 pl | dealt wheels   558.6 +- 13.8 max   586,  57 of 200 at or above | dealt words   566.4 +-  1.2,  39 of 200 | gain   +2.2 against   +0.5 +-  1.4,  28 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5, 143 of 200 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+  <=4 quarters text   572 | turn -19 pl | dealt wheels   588.9 +- 20.3 max   624, 159 of 200 at or above | dealt words   570.7 +-  1.6,  59 of 200 | gain   +1.2 against   +0.5 +-  0.8,  35 of 200
+  <=4 arc60    text   572 | turn -26 pl | dealt wheels   579.6 +- 21.0 max   621, 116 of 200 at or above | dealt words   571.6 +-  1.3, 114 of 200 | gain   +0.2 against   +0.5 +-  1.3, 128 of 200
+  <=4 arc90    text   620 | turn -32 pl | dealt wheels   608.1 +- 16.3 max   629,  66 of 200 at or above | dealt words   619.4 +-  0.7, 107 of 200 | gain   +0.6 against   +0.3 +-  0.8,  70 of 200
+  <=4 arc120   text   624 | turn -34 pl | dealt wheels   620.8 +- 12.3 max   631, 130 of 200 at or above | dealt words   624.1 +-  0.7, 170 of 200 | gain   +0.0 against   +0.2 +-  0.7, 150 of 200
+  <=4 whole    text   631 | turn -34 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.3, 185 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit line, rings standing: 68 units
+  <=2 quarters text   296 | turn  +0 pl | dealt wheels   297.2 +- 13.3 max   334, 110 of 200 at or above | dealt words   291.5 +-  3.8,  29 of 200 | gain   +4.2 against   +3.3 +-  3.8,  79 of 200
+  <=2 arc60    text   303 | turn  +0 pl | dealt wheels   301.6 +- 12.9 max   341,  93 of 200 at or above | dealt words   293.4 +-  3.5,   0 of 200 | gain   +8.8 against   +2.8 +-  3.7,   9 of 200
+  <=2 arc90    text   335 | turn  +0 pl | dealt wheels   337.5 +- 11.2 max   365, 120 of 200 at or above | dealt words   326.7 +-  3.2,   0 of 200 | gain   +9.6 against   +4.5 +-  3.6,  20 of 200
+  <=2 arc120   text   357 | turn  +0 pl | dealt wheels   361.9 +-  9.1 max   383, 147 of 200 at or above | dealt words   349.3 +-  3.1,   2 of 200 | gain   +9.4 against   +5.8 +-  3.2,  34 of 200
+  <=2 whole    text   402 | turn  +0 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.6 +-  1.6,   1 of 200 | gain   +4.4 against   +4.4 +-  0.0, 200 of 200
+  <=3 quarters text   478 | turn  +0 pl | dealt wheels   491.4 +- 23.6 max   556, 143 of 200 at or above | dealt words   474.3 +-  3.4,  30 of 200 | gain   +4.8 against   +2.7 +-  3.3,  59 of 200
+  <=3 arc60    text   477 | turn  +0 pl | dealt wheels   493.8 +- 20.8 max   544, 160 of 200 at or above | dealt words   475.0 +-  3.5,  73 of 200 | gain   +1.0 against   +3.1 +-  3.4, 144 of 200
+  <=3 arc90    text   539 | turn  +0 pl | dealt wheels   541.6 +- 14.4 max   576, 118 of 200 at or above | dealt words   540.2 +-  2.6, 153 of 200 | gain   -0.6 against   +2.9 +-  3.4, 172 of 200
+  <=3 arc120   text   566 | turn  +0 pl | dealt wheels   566.6 +-  9.9 max   588, 114 of 200 at or above | dealt words   564.2 +-  2.1,  52 of 200 | gain   +1.0 against   +2.3 +-  3.2, 126 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5, 143 of 200 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+  <=4 quarters text   542 | turn  +0 pl | dealt wheels   571.3 +- 27.5 max   622, 165 of 200 at or above | dealt words   539.8 +-  2.8,  54 of 200 | gain   +1.2 against   +2.0 +-  2.7, 122 of 200
+  <=4 arc60    text   548 | turn  +0 pl | dealt wheels   576.6 +- 21.2 max   624, 175 of 200 at or above | dealt words   551.1 +-  2.9, 178 of 200 | gain   -3.6 against   +2.3 +-  2.8, 195 of 200
+  <=4 arc90    text   610 | turn  +0 pl | dealt wheels   609.8 +- 13.5 max   628, 107 of 200 at or above | dealt words   609.8 +-  1.7, 119 of 200 | gain   -0.4 against   +0.8 +-  2.5, 147 of 200
+  <=4 arc120   text   620 | turn  +0 pl | dealt wheels   622.9 +-  7.4 max   631, 157 of 200 at or above | dealt words   621.2 +-  1.5, 171 of 200 | gain   -1.4 against   +0.4 +-  1.8, 179 of 200
+  <=4 whole    text   631 | turn  +0 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.3, 185 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit line, rings turned: 68 units
+  <=2 quarters text   312 | turn  -6 pl | dealt wheels   320.7 +- 10.4 max   356, 163 of 200 at or above | dealt words   308.9 +-  2.9,  42 of 200 | gain   +2.4 against   +4.4 +-  2.7, 164 of 200
+  <=2 arc60    text   303 | turn  -1 pl | dealt wheels   316.0 +-  9.7 max   347, 185 of 200 at or above | dealt words   301.1 +-  3.1,  70 of 200 | gain   +1.6 against   +4.2 +-  3.0, 156 of 200
+  <=2 arc90    text   346 | turn -34 pl | dealt wheels   349.7 +-  7.5 max   368, 148 of 200 at or above | dealt words   342.0 +-  3.2,  31 of 200 | gain   +4.2 against   +5.8 +-  3.0, 146 of 200
+  <=2 arc120   text   365 | turn -26 pl | dealt wheels   370.7 +-  5.6 max   386, 171 of 200 at or above | dealt words   362.5 +-  3.1,  52 of 200 | gain   +3.0 against   +5.7 +-  2.4, 180 of 200
+  <=2 whole    text   402 | turn -34 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.6 +-  1.6,   1 of 200 | gain   +4.4 against   +4.4 +-  0.0, 200 of 200
+  <=3 quarters text   516 | turn -19 pl | dealt wheels   525.5 +- 14.4 max   564, 152 of 200 at or above | dealt words   510.6 +-  3.0,  14 of 200 | gain   +5.8 against   +2.7 +-  2.7,  27 of 200
+  <=3 arc60    text   511 | turn -28 pl | dealt wheels   517.6 +- 15.6 max   556, 142 of 200 at or above | dealt words   507.6 +-  3.0,  29 of 200 | gain   +3.4 against   +3.3 +-  3.0, 101 of 200
+  <=3 arc90    text   565 | turn -32 pl | dealt wheels   555.9 +-  9.5 max   582,  33 of 200 at or above | dealt words   564.1 +-  2.1,  83 of 200 | gain   +0.0 against   +2.4 +-  2.6, 162 of 200
+  <=3 arc120   text   581 | turn +25 pl | dealt wheels   576.9 +-  7.6 max   593,  70 of 200 at or above | dealt words   577.4 +-  2.0,   9 of 200 | gain   +3.0 against   +2.2 +-  2.4,  65 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5, 143 of 200 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+  <=4 quarters text   592 | turn  -7 pl | dealt wheels   601.9 +- 13.2 max   627, 157 of 200 at or above | dealt words   591.0 +-  2.2,  77 of 200 | gain   -0.6 against   +2.3 +-  2.3, 182 of 200
+  <=4 arc60    text   593 | turn -26 pl | dealt wheels   597.8 +- 13.4 max   624, 133 of 200 at or above | dealt words   588.5 +-  2.1,   6 of 200 | gain   +5.0 against   +2.3 +-  2.5,  26 of 200
+  <=4 arc90    text   626 | turn -32 pl | dealt wheels   618.9 +-  8.9 max   631,  55 of 200 at or above | dealt words   624.9 +-  1.1,  52 of 200 | gain   +1.2 against   +1.0 +-  1.8,  75 of 200
+  <=4 arc120   text   629 | turn +25 pl | dealt wheels   626.5 +-  6.5 max   631, 109 of 200 at or above | dealt words   628.2 +-  0.9,  79 of 200 | gain   +0.6 against   +0.5 +-  1.3,  72 of 200
+  <=4 whole    text   631 | turn -34 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.3, 185 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit page, rings standing: 2 units
+  <=2 quarters text   250 | turn  +0 pl | dealt wheels   261.5 +- 20.6 max   316, 140 of 200 at or above | dealt words   245.4 +-  1.5,   1 of 200 | gain   +5.4 against   +5.5 +-  3.1, 108 of 200
+  <=2 arc60    text   239 | turn  +0 pl | dealt wheels   256.4 +- 23.5 max   331, 155 of 200 at or above | dealt words   228.8 +-  2.2,   0 of 200 | gain  +12.2 against   +5.9 +-  2.0,   2 of 200
+  <=2 arc90    text   299 | turn  +0 pl | dealt wheels   296.4 +- 19.0 max   341,  86 of 200 at or above | dealt words   293.0 +-  1.6,   0 of 200 | gain   +6.6 against   +6.6 +-  2.6,  76 of 200
+  <=2 arc120   text   315 | turn  +0 pl | dealt wheels   324.9 +- 16.9 max   363, 149 of 200 at or above | dealt words   306.0 +-  2.1,   0 of 200 | gain   +9.4 against   +6.3 +-  2.3,  14 of 200
+  <=2 whole    text   402 | turn  +0 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.4 +-  1.5,   0 of 200 | gain   +5.2 against   +5.2 +-  0.0, 200 of 200
+  <=3 quarters text   443 | turn  +0 pl | dealt wheels   456.5 +- 33.5 max   550, 127 of 200 at or above | dealt words   441.2 +-  1.1,  24 of 200 | gain   +1.8 against   +3.8 +-  3.8, 176 of 200
+  <=3 arc60    text   421 | turn  +0 pl | dealt wheels   445.7 +- 34.9 max   533, 142 of 200 at or above | dealt words   410.3 +-  3.1,   0 of 200 | gain  +13.6 against   +3.5 +-  2.5,   2 of 200
+  <=3 arc90    text   517 | turn  +0 pl | dealt wheels   501.7 +- 26.3 max   563,  64 of 200 at or above | dealt words   514.7 +-  1.2,  11 of 200 | gain   +2.4 against   +3.3 +-  2.4, 130 of 200
+  <=3 arc120   text   548 | turn  +0 pl | dealt wheels   535.5 +- 18.3 max   575,  53 of 200 at or above | dealt words   545.9 +-  1.4,  25 of 200 | gain   +1.8 against   +2.4 +-  2.0, 137 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.6 +-  0.6, 126 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   511 | turn  +0 pl | dealt wheels   543.9 +- 38.7 max   618, 150 of 200 at or above | dealt words   510.5 +-  0.7, 122 of 200 | gain   +0.4 against   +1.2 +-  1.6, 172 of 200
+  <=4 arc60    text   498 | turn  +0 pl | dealt wheels   538.6 +- 33.4 max   620, 162 of 200 at or above | dealt words   492.7 +-  1.7,   4 of 200 | gain   +5.4 against   +1.6 +-  2.0,   9 of 200
+  <=4 arc90    text   598 | turn  +0 pl | dealt wheels   588.5 +- 22.7 max   625,  79 of 200 at or above | dealt words   597.7 +-  0.8, 131 of 200 | gain   +0.6 against   +0.9 +-  1.3, 128 of 200
+  <=4 arc120   text   611 | turn  +0 pl | dealt wheels   610.3 +- 15.5 max   628, 128 of 200 at or above | dealt words   610.7 +-  0.5, 142 of 200 | gain   +0.2 against   +0.4 +-  1.0, 141 of 200
+  <=4 whole    text   631 | turn  +0 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.2, 189 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+unit page, rings turned: 2 units
+  <=2 quarters text   282 | turn +23 pl | dealt wheels   303.6 +- 16.1 max   352, 183 of 200 at or above | dealt words   277.1 +-  1.5,   0 of 200 | gain   +5.4 against   +5.7 +-  0.9, 149 of 200
+  <=2 arc60    text   270 | turn -26 pl | dealt wheels   281.7 +- 19.0 max   336, 152 of 200 at or above | dealt words   264.4 +-  1.6,   0 of 200 | gain   +6.4 against   +6.0 +-  1.4,  65 of 200
+  <=2 arc90    text   308 | turn +28 pl | dealt wheels   318.0 +- 13.5 max   360, 158 of 200 at or above | dealt words   303.7 +-  1.7,   4 of 200 | gain   +4.8 against   +6.4 +-  1.6, 195 of 200
+  <=2 arc120   text   325 | turn  -5 pl | dealt wheels   341.5 +- 13.8 max   369, 176 of 200 at or above | dealt words   321.5 +-  2.4,  20 of 200 | gain   +2.6 against   +6.3 +-  1.5, 199 of 200
+  <=2 whole    text   402 | turn -34 pl | dealt wheels   402.0 +-  0.0 max   402, 200 of 200 at or above | dealt words   397.4 +-  1.5,   0 of 200 | gain   +5.2 against   +5.2 +-  0.0, 200 of 200
+  <=3 quarters text   483 | turn -19 pl | dealt wheels   508.7 +- 21.4 max   561, 175 of 200 at or above | dealt words   480.7 +-  1.3,  15 of 200 | gain   +3.0 against   +2.5 +-  0.9,  47 of 200
+  <=3 arc60    text   480 | turn -26 pl | dealt wheels   487.6 +- 25.4 max   541, 132 of 200 at or above | dealt words   477.4 +-  1.3,   7 of 200 | gain   +3.6 against   +2.9 +-  1.4,  35 of 200
+  <=3 arc90    text   549 | turn -32 pl | dealt wheels   529.3 +- 17.5 max   575,  23 of 200 at or above | dealt words   547.5 +-  1.0,  35 of 200 | gain   +1.8 against   +2.3 +-  0.9, 166 of 200
+  <=3 arc120   text   565 | turn +30 pl | dealt wheels   554.5 +- 15.4 max   583,  54 of 200 at or above | dealt words   563.7 +-  0.9,  45 of 200 | gain   +1.4 against   +1.6 +-  1.2, 124 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.6 +-  0.6, 126 of 200 | gain   +0.4 against   +0.4 +-  0.0, 200 of 200
+  <=4 quarters text   569 | turn -19 pl | dealt wheels   587.5 +- 21.6 max   624, 162 of 200 at or above | dealt words   568.3 +-  0.8,  97 of 200 | gain   +1.8 against   +0.9 +-  0.7,  12 of 200
+  <=4 arc60    text   570 | turn -26 pl | dealt wheels   575.7 +- 23.1 max   621, 113 of 200 at or above | dealt words   569.3 +-  0.8,  93 of 200 | gain   +1.2 against   +1.1 +-  0.9,  93 of 200
+  <=4 arc90    text   619 | turn +31 pl | dealt wheels   606.1 +- 17.4 max   629,  68 of 200 at or above | dealt words   618.8 +-  0.4, 169 of 200 | gain   +0.2 against   +0.5 +-  0.5, 148 of 200
+  <=4 arc120   text   624 | turn -34 pl | dealt wheels   619.2 +- 12.9 max   631,  96 of 200 at or above | dealt words   623.8 +-  0.4, 169 of 200 | gain   +0.2 against   +0.2 +-  0.4,  89 of 200
+  <=4 whole    text   631 | turn -34 pl | dealt wheels   631.0 +-  0.0 max   631, 200 of 200 at or above | dealt words   630.9 +-  0.2, 189 of 200 | gain   +0.0 against   +0.0 +-  0.0, 200 of 200
+round trip, at most 2 pieces: holds for 1554 words written over all families
+round trip, at most 3 pieces: holds for 2553 words written over all families
+round trip, at most 4 pieces: holds for 2877 words written over all families
+
+$ machine.py text --bench kept --units para --discs standing --pieces 3 --wheels 200 --texts 200 --inner 5
+clean pages f66r and f85r1, bench kept: 637 words in 68 lines; words with no piece on the wheel 0
+unit para, rings standing: 15 units
+  <=3 quarters text   430 | turn  +0 pl | dealt wheels   454.0 +- 27.7 max   525, 159 of 200 at or above | dealt words   427.6 +-  2.3,  44 of 200 | gain   +3.6 against   +1.9 +-  2.5,  45 of 200
+  <=3 arc60    text   421 | turn  +0 pl | dealt wheels   448.6 +- 27.8 max   516, 164 of 200 at or above | dealt words   423.2 +-  2.8, 171 of 200 | gain   -2.6 against   +2.2 +-  2.6, 193 of 200
+  <=3 arc90    text   502 | turn  +0 pl | dealt wheels   497.7 +- 19.9 max   543,  90 of 200 at or above | dealt words   500.6 +-  1.8,  62 of 200 | gain   +1.8 against   +1.7 +-  2.2,  94 of 200
+  <=3 arc120   text   534 | turn  +0 pl | dealt wheels   526.1 +- 13.3 max   556,  54 of 200 at or above | dealt words   532.3 +-  1.6,  45 of 200 | gain   +3.0 against   +1.2 +-  2.1,  41 of 200
+  <=3 whole    text   574 | turn  +0 pl | dealt wheels   574.0 +-  0.0 max   574, 200 of 200 at or above | dealt words   573.1 +-  0.8,  70 of 200 | gain   +1.4 against   +1.4 +-  0.0, 200 of 200
+round trip, at most 3 pieces: holds for 2461 words written over all families
+
+$ machine.py redrawn --plants 3 --pieces 3 --wheels 200 --texts 100 --inner 5
+clean pages f66r and f85r1, bench undone: every item's middle moved by up to 2.65 degrees
+redrawing 1
+unit para, rings standing: 15 units
+  <=3 quarters text   446 | turn  +0 pl | dealt wheels   463.7 +- 29.4 max   550, 140 of 200 at or above | dealt words   443.9 +-  1.9,  22 of 100 | gain   +2.8 against   +1.8 +-  2.5,  69 of 200
+  <=3 arc60    text   430 | turn  +0 pl | dealt wheels   458.5 +- 28.6 max   533, 165 of 200 at or above | dealt words   431.8 +-  2.9,  80 of 100 | gain   -2.4 against   +1.8 +-  2.9, 185 of 200
+  <=3 arc90    text   522 | turn  +0 pl | dealt wheels   510.2 +- 21.6 max   566,  60 of 200 at or above | dealt words   519.2 +-  1.8,  10 of 100 | gain   +2.2 against   +1.0 +-  2.3,  57 of 200
+  <=3 arc120   text   555 | turn  +0 pl | dealt wheels   541.9 +- 16.6 max   581,  52 of 200 at or above | dealt words   553.3 +-  1.6,  19 of 100 | gain   +1.6 against   +0.4 +-  2.0,  65 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+redrawing 1
+unit para, rings turned: 15 units
+  <=3 quarters text   492 | turn -17 pl | dealt wheels   510.0 +- 20.5 max   561, 166 of 200 at or above | dealt words   490.5 +-  2.3,  30 of 100 | gain   +3.2 against   +1.6 +-  1.5,  17 of 200
+  <=3 arc60    text   486 | turn -26 pl | dealt wheels   491.7 +- 23.2 max   541, 121 of 200 at or above | dealt words   484.8 +-  2.3,  33 of 100 | gain   +1.0 against   +1.6 +-  1.9, 141 of 200
+  <=3 arc90    text   558 | turn -32 pl | dealt wheels   534.6 +- 15.8 max   575,  12 of 200 at or above | dealt words   557.2 +-  0.9,  39 of 100 | gain   +1.2 against   +0.7 +-  1.7,  92 of 200
+  <=3 arc120   text   568 | turn -34 pl | dealt wheels   558.8 +- 14.0 max   586,  59 of 200 at or above | dealt words   566.3 +-  1.3,  17 of 100 | gain   +2.4 against   +0.5 +-  1.4,  16 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+redrawing 2
+unit para, rings standing: 15 units
+  <=3 quarters text   446 | turn  +0 pl | dealt wheels   463.8 +- 29.4 max   550, 140 of 200 at or above | dealt words   443.9 +-  1.9,  22 of 100 | gain   +2.8 against   +1.8 +-  2.5,  69 of 200
+  <=3 arc60    text   473 | turn  +0 pl | dealt wheels   459.1 +- 32.2 max   537,  71 of 200 at or above | dealt words   469.8 +-  2.0,   7 of 100 | gain   +3.2 against   +2.1 +-  2.7,  65 of 200
+  <=3 arc90    text   523 | turn  +0 pl | dealt wheels   510.6 +- 20.5 max   568,  56 of 200 at or above | dealt words   520.5 +-  2.0,  15 of 100 | gain   +1.8 against   +0.9 +-  2.3,  77 of 200
+  <=3 arc120   text   554 | turn  +0 pl | dealt wheels   541.6 +- 16.5 max   581,  53 of 200 at or above | dealt words   552.4 +-  1.7,  22 of 100 | gain   +1.4 against   +0.5 +-  2.0,  73 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+redrawing 2
+unit para, rings turned: 15 units
+  <=3 quarters text   487 | turn -18 pl | dealt wheels   509.9 +- 19.9 max   561, 174 of 200 at or above | dealt words   485.2 +-  2.7,  28 of 100 | gain   +3.8 against   +1.5 +-  1.5,   5 of 200
+  <=3 arc60    text   508 | turn -27 pl | dealt wheels   494.9 +- 23.2 max   543,  61 of 200 at or above | dealt words   504.9 +-  1.8,   6 of 100 | gain   +3.4 against   +1.9 +-  1.8,  30 of 200
+  <=3 arc90    text   550 | turn -32 pl | dealt wheels   533.3 +- 16.0 max   575,  27 of 200 at or above | dealt words   549.4 +-  1.3,  44 of 100 | gain   +1.4 against   +0.6 +-  1.7,  78 of 200
+  <=3 arc120   text   564 | turn -34 pl | dealt wheels   557.3 +- 13.7 max   586,  71 of 200 at or above | dealt words   563.3 +-  1.0,  44 of 100 | gain   +0.8 against   +0.5 +-  1.5,  86 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+redrawing 3
+unit para, rings standing: 15 units
+  <=3 quarters text   446 | turn  +0 pl | dealt wheels   463.8 +- 29.4 max   550, 140 of 200 at or above | dealt words   443.9 +-  1.9,  22 of 100 | gain   +2.8 against   +1.8 +-  2.5,  69 of 200
+  <=3 arc60    text   431 | turn  +0 pl | dealt wheels   460.9 +- 31.0 max   551, 160 of 200 at or above | dealt words   433.6 +-  3.0,  87 of 100 | gain   -3.4 against   +1.9 +-  2.8, 193 of 200
+  <=3 arc90    text   521 | turn  +0 pl | dealt wheels   510.6 +- 21.9 max   567,  65 of 200 at or above | dealt words   518.3 +-  1.8,  10 of 100 | gain   +2.6 against   +0.9 +-  2.3,  41 of 200
+  <=3 arc120   text   556 | turn  +0 pl | dealt wheels   542.2 +- 16.5 max   581,  46 of 200 at or above | dealt words   554.1 +-  1.7,  18 of 100 | gain   +1.8 against   +0.4 +-  2.0,  52 of 200
+  <=3 whole    text   600 | turn  +0 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+redrawing 3
+unit para, rings turned: 15 units
+  <=3 quarters text   487 | turn -19 pl | dealt wheels   509.6 +- 21.0 max   561, 171 of 200 at or above | dealt words   485.2 +-  2.7,  28 of 100 | gain   +3.8 against   +1.5 +-  1.5,   5 of 200
+  <=3 arc60    text   487 | turn -26 pl | dealt wheels   494.4 +- 22.3 max   552, 122 of 200 at or above | dealt words   485.0 +-  2.3,  24 of 100 | gain   +1.8 against   +1.6 +-  1.7,  97 of 200
+  <=3 arc90    text   550 | turn -32 pl | dealt wheels   534.0 +- 15.8 max   575,  30 of 200 at or above | dealt words   549.3 +-  1.3,  42 of 100 | gain   +1.6 against   +0.8 +-  1.7,  69 of 200
+  <=3 arc120   text   568 | turn -34 pl | dealt wheels   558.7 +- 13.8 max   586,  56 of 200 at or above | dealt words   566.2 +-  1.3,  15 of 100 | gain   +2.4 against   +0.4 +-  1.4,  21 of 200
+  <=3 whole    text   600 | turn -34 pl | dealt wheels   600.0 +-  0.0 max   600, 200 of 200 at or above | dealt words   599.7 +-  0.5,  69 of 100 | gain   +0.2 against   +0.2 +-  0.0, 200 of 200
+
+$ machine.py book --reading zl --units para,page --discs standing --wheels 200 --texts 200 --inner 5
+language B without the clean pages, ZL, bench undone: 22547 words in 2411 lines; words with no piece on the wheel 6
+unit para, rings standing: 474 units
+  <=2 quarters text 10285 | turn  +0 pl | dealt wheels 10897.5 +- 666.7 max 12591, 162 of 200 at or above | dealt words 10214.4 +- 18.1,   0 of 200 | gain  +84.0 against  +78.1 +- 19.2,  73 of 200
+  <=2 arc60    text 10229 | turn  +0 pl | dealt wheels 10822.7 +- 643.6 max 12957, 169 of 200 at or above | dealt words 10157.7 +- 15.9,   0 of 200 | gain  +69.6 against  +84.8 +- 20.6, 155 of 200
+  <=2 arc90    text 12106 | turn  +0 pl | dealt wheels 12257.7 +- 505.6 max 13506, 126 of 200 at or above | dealt words 12049.5 +- 14.4,   0 of 200 | gain  +45.0 against  +80.3 +- 17.6, 194 of 200
+  <=2 arc120   text 13021 | turn  +0 pl | dealt wheels 13255.0 +- 439.3 max 14326, 131 of 200 at or above | dealt words 12934.7 +- 17.2,   0 of 200 | gain  +79.8 against  +76.3 +- 13.8,  78 of 200
+  <=2 whole    text 15469 | turn  +0 pl | dealt wheels 15469.0 +-  0.0 max 15469, 200 of 200 at or above | dealt words 15417.9 +-  9.1,   0 of 200 | gain  +49.4 against  +49.4 +-  0.0, 200 of 200
+  <=3 quarters text 16067 | turn  +0 pl | dealt wheels 17058.1 +- 1170.5 max 19888, 151 of 200 at or above | dealt words 16004.4 +- 14.1,   0 of 200 | gain  +52.2 against  +59.5 +- 18.5, 134 of 200
+  <=3 arc60    text 15753 | turn  +0 pl | dealt wheels 16994.7 +- 1042.0 max 19163, 171 of 200 at or above | dealt words 15667.9 +- 16.8,   0 of 200 | gain  +82.6 against  +72.3 +- 20.7,  49 of 200
+  <=3 arc90    text 18938 | turn  +0 pl | dealt wheels 18747.2 +- 690.4 max 20341,  88 of 200 at or above | dealt words 18874.5 +- 11.0,   0 of 200 | gain  +56.0 against  +56.1 +- 18.5, 100 of 200
+  <=3 arc120   text 19723 | turn  +0 pl | dealt wheels 19714.7 +- 439.0 max 20688, 103 of 200 at or above | dealt words 19688.7 +- 11.4,   0 of 200 | gain  +25.8 against  +44.2 +- 16.0, 174 of 200
+  <=3 whole    text 21292 | turn  +0 pl | dealt wheels 21292.0 +-  0.0 max 21292, 200 of 200 at or above | dealt words 21273.0 +-  4.8,   0 of 200 | gain  +16.8 against  +16.8 +-  0.0, 200 of 200
+  <=4 quarters text 17958 | turn  +0 pl | dealt wheels 19721.2 +- 1376.8 max 22002, 168 of 200 at or above | dealt words 17910.9 +- 11.3,   0 of 200 | gain  +48.4 against  +32.3 +- 15.2,  25 of 200
+  <=4 arc60    text 18108 | turn  +0 pl | dealt wheels 19893.5 +- 1043.6 max 21749, 180 of 200 at or above | dealt words 18043.0 +- 12.4,   0 of 200 | gain  +68.6 against  +42.8 +- 20.6,  18 of 200
+  <=4 arc90    text 21455 | turn  +0 pl | dealt wheels 21255.7 +- 590.5 max 22141,  79 of 200 at or above | dealt words 21434.3 +-  5.0,   0 of 200 | gain  +19.6 against  +23.0 +- 13.8, 111 of 200
+  <=4 arc120   text 21750 | turn  +0 pl | dealt wheels 21788.4 +- 312.3 max 22211, 130 of 200 at or above | dealt words 21735.5 +-  6.2,   0 of 200 | gain  +13.8 against  +11.6 +-  9.6,  59 of 200
+  <=4 whole    text 22287 | turn  +0 pl | dealt wheels 22287.0 +-  0.0 max 22287, 200 of 200 at or above | dealt words 22284.4 +-  1.7,  23 of 200 | gain   +1.8 against   +1.8 +-  0.0, 200 of 200
+unit page, rings standing: 81 units
+  <=2 quarters text  9918 | turn  +0 pl | dealt wheels 10600.9 +- 748.7 max 12512, 161 of 200 at or above | dealt words  9754.4 +- 21.0,   0 of 200 | gain +164.6 against +139.9 +- 56.4,  64 of 200
+  <=2 arc60    text  9777 | turn  +0 pl | dealt wheels 10426.5 +- 768.6 max 12939, 162 of 200 at or above | dealt words  9612.6 +- 19.8,   0 of 200 | gain +157.6 against +163.6 +- 65.4, 102 of 200
+  <=2 arc90    text 11879 | turn  +0 pl | dealt wheels 11890.2 +- 614.7 max 13369,  98 of 200 at or above | dealt words 11784.9 +- 13.2,   0 of 200 | gain  +85.4 against +151.6 +- 58.7, 185 of 200
+  <=2 arc120   text 12674 | turn  +0 pl | dealt wheels 12936.0 +- 522.8 max 14141, 132 of 200 at or above | dealt words 12548.3 +- 17.4,   0 of 200 | gain +124.0 against +138.5 +- 44.2, 111 of 200
+  <=2 whole    text 15469 | turn  +0 pl | dealt wheels 15469.0 +-  0.0 max 15469, 200 of 200 at or above | dealt words 15403.3 +- 11.4,   0 of 200 | gain  +64.0 against  +64.0 +-  0.0, 200 of 200
+  <=3 quarters text 15830 | turn  +0 pl | dealt wheels 16837.4 +- 1311.3 max 19884, 143 of 200 at or above | dealt words 15672.1 +- 21.3,   0 of 200 | gain +156.4 against  +94.5 +- 52.0,  24 of 200
+  <=3 arc60    text 15097 | turn  +0 pl | dealt wheels 16665.8 +- 1200.0 max 19118, 179 of 200 at or above | dealt words 14922.4 +- 23.2,   0 of 200 | gain +169.8 against +130.4 +- 69.5,  53 of 200
+  <=3 arc90    text 18768 | turn  +0 pl | dealt wheels 18504.2 +- 781.5 max 20264,  83 of 200 at or above | dealt words 18708.7 +- 10.3,   0 of 200 | gain  +49.6 against  +93.6 +- 39.6, 189 of 200
+  <=3 arc120   text 19564 | turn  +0 pl | dealt wheels 19499.5 +- 485.0 max 20593,  96 of 200 at or above | dealt words 19498.4 +-  9.9,   0 of 200 | gain  +54.6 against  +77.4 +- 30.1, 148 of 200
+  <=3 whole    text 21292 | turn  +0 pl | dealt wheels 21292.0 +-  0.0 max 21292, 200 of 200 at or above | dealt words 21269.3 +-  5.3,   0 of 200 | gain  +17.0 against  +17.0 +-  0.0, 200 of 200
+  <=4 quarters text 17725 | turn  +0 pl | dealt wheels 19556.1 +- 1508.9 max 22002, 165 of 200 at or above | dealt words 17616.0 +- 15.5,   0 of 200 | gain +121.6 against  +40.7 +- 35.0,   9 of 200
+  <=4 arc60    text 17568 | turn  +0 pl | dealt wheels 19658.2 +- 1177.1 max 21746, 182 of 200 at or above | dealt words 17435.1 +- 15.8,   0 of 200 | gain +132.6 against  +61.8 +- 46.4,  21 of 200
+  <=4 arc90    text 21401 | turn  +0 pl | dealt wheels 21130.2 +- 652.8 max 22121,  72 of 200 at or above | dealt words 21374.6 +-  5.7,   0 of 200 | gain  +25.0 against  +31.4 +- 21.1, 108 of 200
+  <=4 arc120   text 21675 | turn  +0 pl | dealt wheels 21696.3 +- 351.7 max 22185, 123 of 200 at or above | dealt words 21653.8 +-  5.4,   0 of 200 | gain  +20.4 against  +20.8 +- 13.9,  80 of 200
+  <=4 whole    text 22287 | turn  +0 pl | dealt wheels 22287.0 +-  0.0 max 22287, 200 of 200 at or above | dealt words 22283.6 +-  1.9,   3 of 200 | gain   +4.6 against   +4.6 +-  0.0, 200 of 200
+round trip, at most 2 pieces: holds for 61110 words written over all families
+round trip, at most 3 pieces: holds for 91773 words written over all families
+round trip, at most 4 pieces: holds for 101558 words written over all families
+
+$ machine.py book --reading it --units para,page --discs standing --wheels 200 --texts 200 --inner 5
+language B without the clean pages, IT, bench undone: 22193 words in 2399 lines; words with no piece on the wheel 1
+unit para, rings standing: 483 units
+  <=2 quarters text  9777 | turn  +0 pl | dealt wheels 10403.9 +- 659.1 max 12079, 162 of 200 at or above | dealt words  9707.2 +- 18.5,   0 of 200 | gain  +57.6 against  +71.2 +- 18.0, 157 of 200
+  <=2 arc60    text  9762 | turn  +0 pl | dealt wheels 10317.7 +- 633.7 max 12461, 167 of 200 at or above | dealt words  9683.4 +- 18.5,   0 of 200 | gain  +72.4 against  +78.2 +- 19.8, 130 of 200
+  <=2 arc90    text 11628 | turn  +0 pl | dealt wheels 11755.6 +- 499.9 max 13021, 119 of 200 at or above | dealt words 11568.6 +- 15.6,   0 of 200 | gain  +52.6 against  +74.0 +- 16.7, 179 of 200
+  <=2 arc120   text 12518 | turn  +0 pl | dealt wheels 12763.0 +- 439.8 max 13846, 132 of 200 at or above | dealt words 12438.7 +- 16.3,   0 of 200 | gain  +81.2 against  +71.5 +- 14.1,  51 of 200
+  <=2 whole    text 15033 | turn  +0 pl | dealt wheels 15033.0 +-  0.0 max 15033, 200 of 200 at or above | dealt words 14982.4 +-  9.4,   0 of 200 | gain  +44.0 against  +44.0 +-  0.0, 200 of 200
+  <=3 quarters text 15727 | turn  +0 pl | dealt wheels 16712.6 +- 1167.7 max 19583, 151 of 200 at or above | dealt words 15658.2 +- 14.2,   0 of 200 | gain  +65.6 against  +62.5 +- 18.7,  85 of 200
+  <=3 arc60    text 15421 | turn  +0 pl | dealt wheels 16634.3 +- 1042.0 max 18808, 171 of 200 at or above | dealt words 15319.2 +- 17.1,   0 of 200 | gain +105.6 against  +75.4 +- 19.2,  19 of 200
+  <=3 arc90    text 18611 | turn  +0 pl | dealt wheels 18411.1 +- 698.4 max 20063,  87 of 200 at or above | dealt words 18544.4 +- 11.8,   0 of 200 | gain  +73.0 against  +59.3 +- 19.1,  47 of 200
+  <=3 arc120   text 19408 | turn  +0 pl | dealt wheels 19397.7 +- 450.2 max 20407, 102 of 200 at or above | dealt words 19364.0 +- 10.6,   0 of 200 | gain  +45.2 against  +48.1 +- 16.9, 117 of 200
+  <=3 whole    text 21008 | turn  +0 pl | dealt wheels 21008.0 +-  0.0 max 21008, 200 of 200 at or above | dealt words 20990.1 +-  4.8,   0 of 200 | gain  +20.2 against  +20.2 +-  0.0, 200 of 200
+  <=4 quarters text 17665 | turn  +0 pl | dealt wheels 19447.0 +- 1382.8 max 21744, 169 of 200 at or above | dealt words 17621.9 +- 11.0,   0 of 200 | gain  +45.8 against  +27.9 +- 14.8,  17 of 200
+  <=4 arc60    text 17816 | turn  +0 pl | dealt wheels 19612.0 +- 1049.4 max 21498, 181 of 200 at or above | dealt words 17759.0 +- 12.3,   0 of 200 | gain  +63.4 against  +38.8 +- 19.7,  15 of 200
+  <=4 arc90    text 21196 | turn  +0 pl | dealt wheels 20989.3 +- 597.4 max 21881,  76 of 200 at or above | dealt words 21178.9 +-  5.7,   0 of 200 | gain  +15.8 against  +21.7 +- 12.4, 127 of 200
+  <=4 arc120   text 21483 | turn  +0 pl | dealt wheels 21529.2 +- 315.5 max 21948, 132 of 200 at or above | dealt words 21473.9 +-  6.6,  23 of 200 | gain  +10.8 against  +12.6 +-  9.1, 104 of 200
+  <=4 whole    text 22027 | turn  +0 pl | dealt wheels 22027.0 +-  0.0 max 22027, 200 of 200 at or above | dealt words 22024.9 +-  1.5,  25 of 200 | gain   +2.6 against   +2.6 +-  0.0, 200 of 200
+unit page, rings standing: 80 units
+  <=2 quarters text  9410 | turn  +0 pl | dealt wheels 10101.1 +- 741.5 max 11991, 163 of 200 at or above | dealt words  9249.4 +- 22.4,   0 of 200 | gain +156.4 against +143.8 +- 52.8,  78 of 200
+  <=2 arc60    text  9293 | turn  +0 pl | dealt wheels  9907.9 +- 759.3 max 12434, 159 of 200 at or above | dealt words  9145.0 +- 18.6,   0 of 200 | gain +150.2 against +164.2 +- 60.6, 108 of 200
+  <=2 arc90    text 11379 | turn  +0 pl | dealt wheels 11375.5 +- 606.0 max 12877,  98 of 200 at or above | dealt words 11287.4 +- 12.5,   0 of 200 | gain  +95.2 against +158.3 +- 56.5, 182 of 200
+  <=2 arc120   text 12170 | turn  +0 pl | dealt wheels 12430.9 +- 525.0 max 13648, 131 of 200 at or above | dealt words 12048.9 +- 16.1,   0 of 200 | gain +118.6 against +148.2 +- 44.2, 139 of 200
+  <=2 whole    text 15033 | turn  +0 pl | dealt wheels 15033.0 +-  0.0 max 15033, 200 of 200 at or above | dealt words 14965.6 +- 11.1,   0 of 200 | gain  +72.2 against  +72.2 +-  0.0, 200 of 200
+  <=3 quarters text 15471 | turn  +0 pl | dealt wheels 16479.1 +- 1311.5 max 19579, 143 of 200 at or above | dealt words 15307.0 +- 19.5,   0 of 200 | gain +166.2 against +105.3 +- 50.3,  26 of 200
+  <=3 arc60    text 14754 | turn  +0 pl | dealt wheels 16289.7 +- 1203.4 max 18755, 176 of 200 at or above | dealt words 14572.2 +- 23.8,   0 of 200 | gain +177.6 against +143.6 +- 69.6,  54 of 200
+  <=3 arc90    text 18426 | turn  +0 pl | dealt wheels 18153.9 +- 793.4 max 19986,  82 of 200 at or above | dealt words 18370.1 +- 11.1,   0 of 200 | gain  +57.8 against +107.9 +- 42.2, 192 of 200
+  <=3 arc120   text 19230 | turn  +0 pl | dealt wheels 19172.3 +- 499.4 max 20317,  95 of 200 at or above | dealt words 19170.6 +- 10.3,   0 of 200 | gain  +60.6 against  +91.9 +- 31.9, 167 of 200
+  <=3 whole    text 21008 | turn  +0 pl | dealt wheels 21008.0 +-  0.0 max 21008, 200 of 200 at or above | dealt words 20986.0 +-  5.4,   0 of 200 | gain  +24.4 against  +24.4 +-  0.0, 200 of 200
+  <=4 quarters text 17426 | turn  +0 pl | dealt wheels 19280.9 +- 1516.2 max 21743, 165 of 200 at or above | dealt words 17335.2 +- 13.4,   0 of 200 | gain  +99.0 against  +43.1 +- 31.4,  15 of 200
+  <=4 arc60    text 17264 | turn  +0 pl | dealt wheels 19375.5 +- 1183.7 max 21494, 182 of 200 at or above | dealt words 17163.8 +- 14.6,   0 of 200 | gain +107.8 against  +68.1 +- 45.8,  35 of 200
+  <=4 arc90    text 21144 | turn  +0 pl | dealt wheels 20865.1 +- 659.4 max 21860,  72 of 200 at or above | dealt words 21121.5 +-  5.4,   0 of 200 | gain  +23.4 against  +34.8 +- 22.2, 132 of 200
+  <=4 arc120   text 21408 | turn  +0 pl | dealt wheels 21438.1 +- 354.4 max 21920, 127 of 200 at or above | dealt words 21392.5 +-  5.2,   0 of 200 | gain  +14.2 against  +22.1 +- 14.5, 129 of 200
+  <=4 whole    text 22027 | turn  +0 pl | dealt wheels 22027.0 +-  0.0 max 22027, 200 of 200 at or above | dealt words 22023.9 +-  2.0,  12 of 200 | gain   +2.0 against   +2.0 +-  0.0, 200 of 200
+round trip, at most 2 pieces: holds for 58718 words written over all families
+round trip, at most 3 pieces: holds for 90175 words written over all families
+round trip, at most 4 pieces: holds for 100187 words written over all families
+
+$ machine.py book --reading zl --units para --discs turned --pieces 3 --wheels 200 --texts 30 --inner 2
+language B without the clean pages, ZL, bench undone: 22547 words in 2411 lines; words with no piece on the wheel 6
+unit para, rings turned: 474 units
+  <=3 quarters text 18483 | turn -19 pl | dealt wheels 18718.1 +- 570.2 max 20003, 143 of 200 at or above | dealt words 18426.8 +-  9.9,   0 of 30 | gain  +57.5 against  +54.9 +- 11.5,  87 of 200
+  <=3 arc60    text 18053 | turn -26 pl | dealt wheels 18151.2 +- 702.4 max 19608, 119 of 200 at or above | dealt words 17972.2 +- 10.1,   0 of 30 | gain  +87.5 against  +62.4 +- 15.1,  12 of 200
+  <=3 arc90    text 19978 | turn -32 pl | dealt wheels 19421.1 +- 384.3 max 20596,  15 of 200 at or above | dealt words 19947.8 +-  7.8,   0 of 30 | gain  +36.5 against  +49.0 +- 15.8, 160 of 200
+  <=3 arc120   text 20239 | turn +25 pl | dealt wheels 20150.9 +- 350.8 max 20781,  91 of 200 at or above | dealt words 20214.0 +-  7.9,   0 of 30 | gain  +29.5 against  +38.1 +- 13.8, 149 of 200
+  <=3 whole    text 21292 | turn -34 pl | dealt wheels 21292.0 +-  0.0 max 21292, 200 of 200 at or above | dealt words 21273.4 +-  4.7,   0 of 30 | gain  +23.0 against  +23.0 +-  0.0, 200 of 200
+round trip, at most 3 pieces: holds for 91773 words written over all families
+
+$ machine.py book --reading it --units para --discs turned --pieces 3 --wheels 200 --texts 30 --inner 2
+language B without the clean pages, IT, bench undone: 22193 words in 2399 lines; words with no piece on the wheel 1
+unit para, rings turned: 483 units
+  <=3 quarters text 18167 | turn -19 pl | dealt wheels 18374.0 +- 578.4 max 19711, 138 of 200 at or above | dealt words 18108.4 +- 11.1,   0 of 30 | gain  +54.0 against  +51.8 +- 12.3,  94 of 200
+  <=3 arc60    text 17705 | turn -26 pl | dealt wheels 17794.4 +- 709.3 max 19252, 116 of 200 at or above | dealt words 17620.7 +-  9.3,   0 of 30 | gain  +84.5 against  +60.0 +- 16.6,  15 of 200
+  <=3 arc90    text 19667 | turn -32 pl | dealt wheels 19093.2 +- 391.1 max 20288,  14 of 200 at or above | dealt words 19634.3 +-  7.2,   0 of 30 | gain  +32.0 against  +48.1 +- 16.8, 163 of 200
+  <=3 arc120   text 19938 | turn +25 pl | dealt wheels 19844.9 +- 357.6 max 20484,  92 of 200 at or above | dealt words 19913.5 +-  9.0,   0 of 30 | gain  +28.5 against  +36.8 +- 14.9, 132 of 200
+  <=3 whole    text 21008 | turn -34 pl | dealt wheels 21008.0 +-  0.0 max 21008, 200 of 200 at or above | dealt words 20990.2 +-  4.6,   0 of 30 | gain  +18.0 against  +18.0 +-  0.0, 200 of 200
+round trip, at most 3 pieces: holds for 90175 words written over all families

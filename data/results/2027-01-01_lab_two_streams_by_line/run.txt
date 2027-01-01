@@ -1,0 +1,731 @@
+== 0. Text ==
+  ZL: 83 leaves, 488 paragraphs, 2478 lines, 23084 words, 14302 interior words of lines after the first, 1729 cores; five most frequent cores ['k', 'ch', 't', 'sh', 'd']
+  IT: 82 leaves, 498 paragraphs, 2466 lines, 22797 words, 13973 interior words of lines after the first, 1723 cores; five most frequent cores ['k', 'ch', 't', 'sh', 'd']
+
+== 1. ZL: read(write(x)) == x ==
+  TwoStreamsByLine round trip 488 of 488 paragraphs, mark `as before` on 1519 of 23084 words
+  OneStream        round trip 488 of 488 paragraphs, mark `as before` on 2008 of 23084 words
+  NoMemory         round trip 488 of 488 paragraphs, mark `as before` on 0 of 23084 words
+  a message that spells out the form held by the register is refused: the form of `k` held by the register is written as the mark
+
+== 1. IT: read(write(x)) == x ==
+  TwoStreamsByLine round trip 498 of 498 paragraphs, mark `as before` on 1436 of 22797 words
+  OneStream        round trip 498 of 498 paragraphs, mark `as before` on 1903 of 22797 words
+  NoMemory         round trip 498 of 498 paragraphs, mark `as before` on 0 of 22797 words
+  a message that spells out the form held by the register is refused: the form of `k` held by the register is written as the mark
+
+== 2. Planted texts on the words of ZL (lines dealt first), 5 texts each, 100 dealings each ==
+  one-two = bits of OneStream minus bits of TwoStreamsByLine; ALL = all cores, N5 = outside the top five
+  sees two streams = one-two above zero and reached by at most 1 % of the dealings (per half of leaves)
+  form = same form at even minus odd line distances; content = share of even distances among shared cores
+  (base) strength 0.00 | ALL one-two -0.009 to +0.002 (null mean -0.008 to -0.004), sees two streams in 0 of 10 | N5 one-two -0.033 to +0.020 (null mean -0.018 to -0.006), sees two streams in 0 of 10
+      form ALL over null -0.021 to +0.020, seen in 0 of 5 | form N5 over null -0.051 to +0.070, seen in 1 of 5 | content N5 over null -0.024 to +0.009, seen in 0 of 5
+  (a) strength 1.00 | ALL one-two +1.457 to +1.676 (null mean -0.178 to -0.124), sees two streams in 10 of 10 | N5 one-two +0.716 to +0.897 (null mean -0.319 to -0.210), sees two streams in 10 of 10
+      form ALL over null +0.719 to +0.778, seen in 5 of 5 | form N5 over null +0.585 to +0.666, seen in 5 of 5 | content N5 over null -0.007 to +0.021, seen in 1 of 5
+  (a) strength 0.50 | ALL one-two +0.406 to +0.513 (null mean -0.052 to -0.035), sees two streams in 10 of 10 | N5 one-two +0.175 to +0.334 (null mean -0.128 to -0.079), sees two streams in 10 of 10
+      form ALL over null +0.294 to +0.363, seen in 5 of 5 | form N5 over null +0.233 to +0.372, seen in 5 of 5 | content N5 over null -0.012 to +0.012, seen in 0 of 5
+  (a) strength 0.25 | ALL one-two +0.120 to +0.192 (null mean -0.032 to -0.017), sees two streams in 10 of 10 | N5 one-two +0.012 to +0.123 (null mean -0.065 to -0.035), sees two streams in 10 of 10
+      form ALL over null +0.132 to +0.172, seen in 5 of 5 | form N5 over null +0.128 to +0.158, seen in 5 of 5 | content N5 over null -0.003 to +0.016, seen in 0 of 5
+  (b) strength 1.00 | ALL one-two -0.959 to -0.863 (null mean -0.952 to -0.873), sees two streams in 0 of 10 | N5 one-two -1.209 to -0.990 (null mean -1.221 to -0.964), sees two streams in 0 of 10
+      form ALL over null +0.000 to +0.000, seen in 0 of 5 | form N5 over null +0.000 to +0.000, seen in 0 of 5 | content N5 over null -0.025 to +0.021, seen in 0 of 5
+  (b) strength 0.50 | ALL one-two -0.635 to -0.513 (null mean -0.195 to -0.162), sees two streams in 0 of 10 | N5 one-two -0.524 to -0.395 (null mean -0.326 to -0.259), sees two streams in 0 of 10
+      form ALL over null -0.060 to -0.051, seen in 0 of 5 | form N5 over null -0.039 to +0.013, seen in 0 of 5 | content N5 over null -0.015 to +0.011, seen in 0 of 5
+  (b) strength 0.25 | ALL one-two -0.299 to -0.228 (null mean -0.080 to -0.059), sees two streams in 0 of 10 | N5 one-two -0.259 to -0.160 (null mean -0.160 to -0.089), sees two streams in 0 of 10
+      form ALL over null -0.048 to -0.033, seen in 0 of 5 | form N5 over null -0.054 to +0.014, seen in 0 of 5 | content N5 over null -0.014 to +0.014, seen in 0 of 5
+  (c) strength 1.00 | ALL one-two +0.017 to +0.080 (null mean -0.167 to -0.126), sees two streams in 10 of 10 | N5 one-two +0.000 to +0.036 (null mean -0.175 to -0.132), sees two streams in 8 of 10
+      form ALL over null -0.030 to +1.060, seen in 0 of 5 | form N5 over null -0.030 to +0.890, seen in 0 of 5 | content N5 over null +0.493 to +0.554, seen in 5 of 5
+  (c) strength 0.50 | ALL one-two +0.169 to +0.266 (null mean -0.205 to -0.157), sees two streams in 10 of 10 | N5 one-two +0.141 to +0.254 (null mean -0.432 to -0.333), sees two streams in 10 of 10
+      form ALL over null +0.422 to +0.463, seen in 5 of 5 | form N5 over null +0.492 to +0.602, seen in 5 of 5 | content N5 over null +0.303 to +0.320, seen in 5 of 5
+  (c) strength 0.25 | ALL one-two +0.091 to +0.128 (null mean -0.123 to -0.092), sees two streams in 10 of 10 | N5 one-two +0.136 to +0.247 (null mean -0.363 to -0.261), sees two streams in 10 of 10
+      form ALL over null +0.216 to +0.283, seen in 5 of 5 | form N5 over null +0.319 to +0.387, seen in 5 of 5 | content N5 over null +0.146 to +0.198, seen in 5 of 5
+
+== 3. ZL: bits per form of a returning core on unseen leaves, 200 dealings of lines ==
+  judge X = learnt on the other half of the leaves; one-two and none-two: text (null mean +- sd, reached by)
+  -- core --
+    ALL                    judge EVEN n= 3273 | none 4.278 one 4.244 two 4.251 | one-two -0.007 (-0.007 +- 0.004, 112 of 200) | none-two +0.027 (+0.026 +- 0.003, 83 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3807 | none 4.412 one 4.391 two 4.394 | one-two -0.002 (-0.004 +- 0.004, 65 of 200) | none-two +0.019 (+0.019 +- 0.003, 97 of 200) | alpha one 0.04 two 0.06
+    N5                     judge EVEN n=  804 | none 3.050 one 3.016 two 3.031 | one-two -0.015 (-0.016 +- 0.018, 89 of 200) | none-two +0.019 (+0.016 +- 0.012, 90 of 200) | alpha one 0.02 two 0.04
+    N5                     judge ODD  n=  985 | none 3.234 one 3.226 two 3.226 | one-two -0.000 (-0.007 +- 0.010, 52 of 200) | none-two +0.007 (+0.006 +- 0.006, 55 of 200) | alpha one 0.02 two 0.02
+    TOP5                   judge EVEN n= 2469 | none 4.677 one 4.646 two 4.648 | one-two -0.001 (-0.003 +- 0.004, 72 of 200) | none-two +0.030 (+0.026 +- 0.003, 24 of 200) | alpha one 0.04 two 0.04
+    TOP5                   judge ODD  n= 2822 | none 4.824 one 4.799 two 4.803 | one-two -0.004 (-0.003 +- 0.005, 106 of 200) | none-two +0.021 (+0.021 +- 0.003, 107 of 200) | alpha one 0.04 two 0.06
+    ALL once on the line   judge EVEN n= 1254 | none 3.875 one 3.849 two 3.855 | one-two -0.006 (-0.013 +- 0.008, 55 of 200) | none-two +0.019 (+0.014 +- 0.007, 52 of 200) | alpha one 0.02 two 0.04
+    ALL once on the line   judge ODD  n= 1530 | none 4.002 one 3.995 two 3.994 | one-two +0.001 (-0.008 +- 0.008, 29 of 200) | none-two +0.008 (+0.008 +- 0.005, 98 of 200) | alpha one 0.02 two 0.04
+    ALL first of several   judge EVEN n=  575 | none 4.289 one 4.259 two 4.272 | one-two -0.013 (-0.010 +- 0.015, 120 of 200) | none-two +0.018 (+0.014 +- 0.009, 58 of 200) | alpha one 0.04 two 0.04
+    ALL first of several   judge ODD  n=  679 | none 4.622 one 4.605 two 4.615 | one-two -0.010 (-0.006 +- 0.012, 125 of 200) | none-two +0.007 (+0.005 +- 0.009, 73 of 200) | alpha one 0.06 two 0.06
+    ALL later on the line  judge EVEN n= 1444 | none 4.623 one 4.586 two 4.586 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.037 (+0.037 +- 0.000, 200 of 200) | alpha one 0.04 two 0.04
+    ALL later on the line  judge ODD  n= 1598 | none 4.716 one 4.681 two 4.681 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.035 (+0.035 +- 0.000, 200 of 200) | alpha one 0.06 two 0.06
+    ALL STARS              judge EVEN n= 1212 | none 4.406 one 4.381 two 4.379 | one-two +0.002 (-0.005 +- 0.007, 35 of 200) | none-two +0.026 (+0.025 +- 0.004, 59 of 200) | alpha one 0.04 two 0.04
+    ALL STARS              judge ODD  n= 1373 | none 4.572 one 4.550 two 4.551 | one-two -0.001 (-0.007 +- 0.005, 23 of 200) | none-two +0.021 (+0.024 +- 0.004, 137 of 200) | alpha one 0.04 two 0.04
+    ALL BALNEO             judge EVEN n= 1316 | none 4.036 one 3.991 two 4.008 | one-two -0.017 (-0.007 +- 0.007, 183 of 200) | none-two +0.028 (+0.029 +- 0.006, 113 of 200) | alpha one 0.04 two 0.06
+    ALL BALNEO             judge ODD  n= 1539 | none 3.959 one 3.941 two 3.939 | one-two +0.003 (-0.002 +- 0.005, 31 of 200) | none-two +0.020 (+0.013 +- 0.004, 4 of 200) | alpha one 0.06 two 0.06
+    ALL REST               judge EVEN n=  745 | none 4.497 one 4.468 two 4.465 | one-two +0.003 (-0.006 +- 0.008, 29 of 200) | none-two +0.032 (+0.022 +- 0.007, 17 of 200) | alpha one 0.04 two 0.04
+    ALL REST               judge ODD  n=  895 | none 4.948 one 4.922 two 4.931 | one-two -0.009 (-0.003 +- 0.013, 133 of 200) | none-two +0.016 (+0.020 +- 0.008, 118 of 200) | alpha one 0.04 two 0.04
+    ALL H2                 judge EVEN n= 1922 | none 4.156 one 4.119 two 4.132 | one-two -0.013 (-0.008 +- 0.006, 162 of 200) | none-two +0.024 (+0.025 +- 0.005, 106 of 200) | alpha one 0.04 two 0.04
+    ALL H2                 judge ODD  n= 2215 | none 4.270 one 4.247 two 4.251 | one-two -0.003 (-0.003 +- 0.006, 93 of 200) | none-two +0.019 (+0.017 +- 0.004, 51 of 200) | alpha one 0.04 two 0.04
+    ALL H3                 judge EVEN n= 1268 | none 4.427 one 4.401 two 4.401 | one-two +0.001 (-0.005 +- 0.007, 32 of 200) | none-two +0.026 (+0.024 +- 0.004, 52 of 200) | alpha one 0.04 two 0.04
+    ALL H3                 judge ODD  n= 1371 | none 4.594 one 4.573 two 4.573 | one-two -0.000 (-0.007 +- 0.005, 22 of 200) | none-two +0.021 (+0.023 +- 0.004, 125 of 200) | alpha one 0.04 two 0.04
+    ALL line with a drawing judge EVEN n=  216 | none 4.628 one 4.553 two 4.558 | one-two -0.005 (-0.007 +- 0.017, 92 of 200) | none-two +0.070 (+0.063 +- 0.013, 55 of 200) | alpha one 0.06 two 0.06
+    ALL line with a drawing judge ODD  n=  336 | none 4.703 one 4.678 two 4.682 | one-two -0.005 (+0.004 +- 0.015, 141 of 200) | none-two +0.021 (+0.022 +- 0.010, 112 of 200) | alpha one 0.08 two 0.08
+    ALL line, no drawing   judge EVEN n= 3057 | none 4.253 one 4.222 two 4.228 | one-two -0.007 (-0.006 +- 0.005, 119 of 200) | none-two +0.024 (+0.024 +- 0.003, 84 of 200) | alpha one 0.04 two 0.04
+    ALL line, no drawing   judge ODD  n= 3471 | none 4.384 one 4.364 two 4.365 | one-two -0.001 (-0.005 +- 0.004, 44 of 200) | none-two +0.019 (+0.018 +- 0.003, 81 of 200) | alpha one 0.04 two 0.04
+    ALL not the last line  judge EVEN n= 2813 | none 4.304 one 4.269 two 4.276 | one-two -0.006 (-0.007 +- 0.005, 100 of 200) | none-two +0.029 (+0.026 +- 0.003, 49 of 200) | alpha one 0.04 two 0.04
+    ALL not the last line  judge ODD  n= 3253 | none 4.409 one 4.388 two 4.387 | one-two +0.001 (-0.004 +- 0.005, 25 of 200) | none-two +0.023 (+0.020 +- 0.003, 35 of 200) | alpha one 0.04 two 0.06
+    N5 once on the line    judge EVEN n=  497 | none 3.121 one 3.077 two 3.103 | one-two -0.026 (-0.019 +- 0.022, 111 of 200) | none-two +0.018 (+0.018 +- 0.015, 90 of 200) | alpha one 0.02 two 0.04
+    N5 once on the line    judge ODD  n=  648 | none 3.248 one 3.241 two 3.242 | one-two -0.001 (-0.009 +- 0.014, 74 of 200) | none-two +0.006 (+0.005 +- 0.008, 54 of 200) | alpha one 0.02 two 0.02
+    N5 first of several    judge EVEN n=   77 | none 2.604 one 2.553 two 2.600 | one-two -0.047 (-0.029 +- 0.072, 153 of 200) | none-two +0.004 (+0.017 +- 0.038, 77 of 200) | alpha one 0.06 two 0.18
+    N5 first of several    judge ODD  n=   77 | none 3.369 one 3.372 two 3.341 | one-two +0.031 (-0.012 +- 0.033, 9 of 200) | none-two +0.028 (-0.012 +- 0.033, 8 of 200) | alpha one 0.18 two 0.04
+    N5 later on the line   judge EVEN n=  230 | none 3.044 one 3.044 two 3.044 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.000 (+0.000 +- 0.000, 200 of 200) | alpha one 0.00 two 0.00
+    N5 later on the line   judge ODD  n=  260 | none 3.160 one 3.160 two 3.160 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.000 (+0.000 +- 0.000, 200 of 200) | alpha one 0.00 two 0.00
+    N5 STARS               judge EVEN n=  284 | none 3.302 one 3.302 two 3.302 | one-two +0.000 (+0.003 +- 0.011, 192 of 200) | none-two +0.000 (+0.004 +- 0.009, 200 of 200) | alpha one 0.00 two 0.00
+    N5 STARS               judge ODD  n=  364 | none 3.393 one 3.393 two 3.393 | one-two +0.000 (-0.003 +- 0.011, 159 of 200) | none-two +0.000 (+0.002 +- 0.006, 200 of 200) | alpha one 0.00 two 0.00
+    N5 BALNEO              judge EVEN n=  294 | none 2.909 one 2.823 two 2.880 | one-two -0.057 (-0.031 +- 0.029, 158 of 200) | none-two +0.028 (+0.034 +- 0.025, 110 of 200) | alpha one 0.06 two 0.06
+    N5 BALNEO              judge ODD  n=  373 | none 2.840 one 2.813 two 2.828 | one-two -0.015 (-0.007 +- 0.009, 157 of 200) | none-two +0.012 (+0.005 +- 0.008, 34 of 200) | alpha one 0.06 two 0.06
+    N5 REST                judge EVEN n=  226 | none 2.917 one 2.882 two 2.891 | one-two -0.009 (-0.017 +- 0.016, 76 of 200) | none-two +0.026 (+0.013 +- 0.014, 52 of 200) | alpha one 0.02 two 0.06
+    N5 REST                judge ODD  n=  248 | none 3.593 one 3.582 two 3.593 | one-two -0.011 (-0.007 +- 0.017, 162 of 200) | none-two +0.000 (+0.005 +- 0.010, 195 of 200) | alpha one 0.04 two 0.00
+    N5 H2                  judge EVEN n=  495 | none 2.888 one 2.817 two 2.858 | one-two -0.042 (-0.030 +- 0.019, 140 of 200) | none-two +0.030 (+0.026 +- 0.017, 85 of 200) | alpha one 0.06 two 0.06
+    N5 H2                  judge ODD  n=  564 | none 3.051 one 3.028 two 3.039 | one-two -0.011 (-0.009 +- 0.010, 132 of 200) | none-two +0.012 (+0.006 +- 0.007, 31 of 200) | alpha one 0.06 two 0.04
+    N5 H3                  judge EVEN n=  294 | none 3.287 one 3.287 two 3.280 | one-two +0.007 (+0.002 +- 0.014, 38 of 200) | none-two +0.007 (+0.004 +- 0.010, 44 of 200) | alpha one 0.00 two 0.02
+    N5 H3                  judge ODD  n=  352 | none 3.395 one 3.395 two 3.395 | one-two +0.000 (-0.001 +- 0.010, 178 of 200) | none-two +0.000 (+0.001 +- 0.005, 200 of 200) | alpha one 0.00 two 0.00
+    N5 line with a drawing judge EVEN n=   56 | none 3.102 one 3.088 two 3.102 | one-two -0.013 (-0.000 +- 0.015, 173 of 200) | none-two +0.000 (+0.003 +- 0.012, 172 of 200) | alpha one 0.02 two 0.00
+    N5 line with a drawing judge ODD  n=   93 | none 3.477 one 3.472 two 3.477 | one-two -0.005 (+0.005 +- 0.018, 151 of 200) | none-two +0.000 (-0.005 +- 0.013, 108 of 200) | alpha one 0.06 two 0.00
+    N5 line, no drawing    judge EVEN n=  748 | none 3.046 one 3.011 two 3.026 | one-two -0.015 (-0.019 +- 0.017, 71 of 200) | none-two +0.020 (+0.017 +- 0.013, 84 of 200) | alpha one 0.02 two 0.04
+    N5 line, no drawing    judge ODD  n=  892 | none 3.209 one 3.201 two 3.200 | one-two +0.001 (-0.006 +- 0.011, 39 of 200) | none-two +0.008 (+0.006 +- 0.007, 46 of 200) | alpha one 0.02 two 0.02
+    N5 not the last line   judge EVEN n=  671 | none 3.125 one 3.077 two 3.102 | one-two -0.024 (-0.020 +- 0.018, 110 of 200) | none-two +0.024 (+0.019 +- 0.013, 79 of 200) | alpha one 0.04 two 0.06
+    N5 not the last line   judge ODD  n=  838 | none 3.269 one 3.259 two 3.259 | one-two +0.000 (-0.008 +- 0.011, 35 of 200) | none-two +0.010 (+0.008 +- 0.007, 55 of 200) | alpha one 0.02 two 0.02
+  -- body --
+    ALL                    judge EVEN n= 1682 | none 1.188 one 1.168 two 1.175 | one-two -0.008 (-0.008 +- 0.004, 89 of 200) | none-two +0.012 (+0.012 +- 0.003, 83 of 200) | alpha one 0.08 two 0.08
+    ALL                    judge ODD  n= 1972 | none 1.212 one 1.182 two 1.196 | one-two -0.014 (-0.010 +- 0.005, 161 of 200) | none-two +0.016 (+0.014 +- 0.004, 64 of 200) | alpha one 0.08 two 0.10
+    N5                     judge EVEN n= 1169 | none 0.976 one 0.962 two 0.969 | one-two -0.007 (-0.008 +- 0.004, 79 of 200) | none-two +0.006 (+0.007 +- 0.003, 97 of 200) | alpha one 0.04 two 0.06
+    N5                     judge ODD  n= 1398 | none 1.041 one 1.014 two 1.028 | one-two -0.014 (-0.011 +- 0.006, 144 of 200) | none-two +0.013 (+0.014 +- 0.004, 114 of 200) | alpha one 0.04 two 0.06
+  -- word --
+    ALL                    judge EVEN n= 6622 | none 9.394 one 9.354 two 9.364 | one-two -0.010 (-0.010 +- 0.003, 88 of 200) | none-two +0.030 (+0.028 +- 0.003, 52 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 7680 | none 9.514 one 9.480 two 9.489 | one-two -0.009 (-0.010 +- 0.002, 92 of 200) | none-two +0.025 (+0.023 +- 0.002, 35 of 200) | alpha one 0.06 two 0.04
+    N5                     judge EVEN n= 5885 | none 9.826 one 9.785 two 9.797 | one-two -0.012 (-0.014 +- 0.002, 23 of 200) | none-two +0.030 (+0.026 +- 0.002, 7 of 200) | alpha one 0.04 two 0.04
+    N5                     judge ODD  n= 6872 | none 9.938 one 9.902 two 9.913 | one-two -0.010 (-0.011 +- 0.002, 79 of 200) | none-two +0.025 (+0.022 +- 0.003, 23 of 200) | alpha one 0.06 two 0.04
+  -- core, feed all --
+    ALL                    judge EVEN n= 4022 | none 4.263 one 4.238 two 4.242 | one-two -0.004 (-0.004 +- 0.004, 110 of 200) | none-two +0.021 (+0.020 +- 0.003, 75 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 4621 | none 4.395 one 4.373 two 4.377 | one-two -0.004 (-0.003 +- 0.004, 130 of 200) | none-two +0.018 (+0.017 +- 0.002, 68 of 200) | alpha one 0.04 two 0.04
+    N5                     judge EVEN n= 1110 | none 3.168 one 3.142 two 3.157 | one-two -0.014 (-0.012 +- 0.012, 110 of 200) | none-two +0.011 (+0.010 +- 0.009, 88 of 200) | alpha one 0.02 two 0.04
+    N5                     judge ODD  n= 1331 | none 3.346 one 3.346 two 3.346 | one-two +0.000 (+0.001 +- 0.004, 198 of 200) | none-two +0.000 (+0.001 +- 0.004, 200 of 200) | alpha one 0.00 two 0.00
+  -- page memory, page parity --
+    ALL on the page        judge EVEN n= 4678 | none 4.178 one 4.145 two 4.155 | one-two -0.010 (-0.006 +- 0.005, 154 of 200) | none-two +0.023 (+0.023 +- 0.004, 97 of 200) | alpha one 0.04 two 0.02
+    ALL on the page        judge ODD  n= 5487 | none 4.295 one 4.278 two 4.281 | one-two -0.003 (-0.003 +- 0.003, 82 of 200) | none-two +0.014 (+0.015 +- 0.002, 133 of 200) | alpha one 0.04 two 0.04
+    N5 on the page         judge EVEN n= 1610 | none 3.229 one 3.199 two 3.229 | one-two -0.030 (-0.009 +- 0.017, 184 of 200) | none-two +0.000 (+0.014 +- 0.011, 200 of 200) | alpha one 0.02 two 0.00
+    N5 on the page         judge ODD  n= 1975 | none 3.401 one 3.401 two 3.401 | one-two +0.000 (+0.003 +- 0.005, 195 of 200) | none-two +0.000 (+0.004 +- 0.005, 200 of 200) | alpha one 0.00 two 0.00
+    ALL across a break     judge EVEN n= 1405 | none 3.945 one 3.920 two 3.945 | one-two -0.025 (-0.004 +- 0.012, 189 of 200) | none-two +0.000 (+0.009 +- 0.009, 200 of 200) | alpha one 0.02 two 0.00
+    ALL across a break     judge ODD  n= 1680 | none 4.029 one 4.019 two 4.025 | one-two -0.006 (-0.003 +- 0.004, 149 of 200) | none-two +0.003 (+0.006 +- 0.004, 148 of 200) | alpha one 0.02 two 0.04
+    N5 across a break      judge EVEN n=  806 | none 3.408 one 3.408 two 3.408 | one-two +0.000 (-0.002 +- 0.016, 125 of 200) | none-two +0.000 (+0.009 +- 0.011, 200 of 200) | alpha one 0.00 two 0.00
+    N5 across a break      judge ODD  n=  990 | none 3.567 one 3.567 two 3.567 | one-two +0.000 (+0.001 +- 0.004, 200 of 200) | none-two +0.000 (+0.001 +- 0.004, 200 of 200) | alpha one 0.00 two 0.00
+  -- page memory, paragraph parity --
+    ALL on the page        judge EVEN n= 4678 | none 4.178 one 4.145 two 4.150 | one-two -0.006 (-0.006 +- 0.006, 91 of 200) | none-two +0.027 (+0.023 +- 0.004, 27 of 200) | alpha one 0.04 two 0.04
+    ALL on the page        judge ODD  n= 5487 | none 4.295 one 4.278 two 4.279 | one-two -0.001 (-0.003 +- 0.003, 56 of 200) | none-two +0.016 (+0.015 +- 0.002, 87 of 200) | alpha one 0.04 two 0.04
+    N5 on the page         judge EVEN n= 1610 | none 3.229 one 3.199 two 3.207 | one-two -0.008 (-0.007 +- 0.018, 91 of 200) | none-two +0.022 (+0.016 +- 0.011, 54 of 200) | alpha one 0.02 two 0.02
+    N5 on the page         judge ODD  n= 1975 | none 3.401 one 3.401 two 3.401 | one-two +0.000 (+0.003 +- 0.005, 195 of 200) | none-two +0.000 (+0.003 +- 0.005, 200 of 200) | alpha one 0.00 two 0.00
+    ALL across a break     judge EVEN n= 1405 | none 3.945 one 3.920 two 3.922 | one-two -0.002 (-0.003 +- 0.013, 98 of 200) | none-two +0.023 (+0.011 +- 0.009, 16 of 200) | alpha one 0.02 two 0.02
+    ALL across a break     judge ODD  n= 1680 | none 4.029 one 4.019 two 4.019 | one-two +0.000 (-0.003 +- 0.005, 51 of 200) | none-two +0.009 (+0.007 +- 0.004, 51 of 200) | alpha one 0.02 two 0.02
+    N5 across a break      judge EVEN n=  806 | none 3.408 one 3.408 two 3.378 | one-two +0.030 (-0.001 +- 0.016, 6 of 200) | none-two +0.030 (+0.011 +- 0.011, 15 of 200) | alpha one 0.00 two 0.02
+    N5 across a break      judge ODD  n=  990 | none 3.567 one 3.567 two 3.567 | one-two +0.000 (+0.001 +- 0.003, 200 of 200) | none-two +0.000 (+0.001 +- 0.003, 200 of 200) | alpha one 0.00 two 0.00
+  -- ALL, core not yet on this line: which register is right --
+    own only             558 tokens | own stream right  170 | other stream right    0 | dealt lines: 631.4 tokens, own 175.8, other 0.0
+    other only          1494 tokens | own stream right    0 | other stream right  346 | dealt lines: 1465.1 tokens, own 0.0, other 342.4
+    both, same form      400 tokens | own stream right  186 | other stream right  186 | dealt lines: 367.0 tokens, own 159.1, other 159.1
+    both, two forms     1586 tokens | own stream right  200 | other stream right  209 | dealt lines: 1574.5 tokens, own 203.2, other 202.8
+    two forms: own minus other -9, reached by 138 of 200 dealings
+  -- ALL, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  505 of 2607 = 0.194 | dealt lines 0.186, reached by 21 of 200
+    own   2  lines:  367 of 1844 = 0.199 | dealt lines 0.187, reached by 11 of 200
+    other 3  lines:  126 of  535 = 0.236 | dealt lines 0.238, reached by 106 of 200
+    own   4  lines:  109 of  404 = 0.270 | dealt lines 0.237, reached by 10 of 200
+    other 5  lines:   43 of  165 = 0.261 | dealt lines 0.266, reached by 114 of 200
+    own   6  lines:   39 of  143 = 0.273 | dealt lines 0.265, reached by 91 of 200
+    other 7+ lines:   67 of  173 = 0.387 | dealt lines 0.310, reached by 2 of 200
+    own   8+ lines:   41 of  153 = 0.268 | dealt lines 0.315, reached by 184 of 200
+  -- N5, core not yet on this line: which register is right --
+    own only             326 tokens | own stream right  131 | other stream right    0 | dealt lines: 356.8 tokens, own 132.8, other 0.0
+    other only           587 tokens | own stream right    0 | other stream right  208 | dealt lines: 582.3 tokens, own 0.0, other 219.8
+    both, same form      159 tokens | own stream right  108 | other stream right  108 | dealt lines: 148.2 tokens, own 94.7, other 94.7
+    both, two forms      227 tokens | own stream right   47 | other stream right   68 | dealt lines: 211.7 tokens, own 52.8, other 53.0
+    two forms: own minus other -21, reached by 197 of 200 dealings
+  -- N5, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  227 of  571 = 0.398 | dealt lines 0.400, reached by 112 of 200
+    own   2  lines:  157 of  378 = 0.415 | dealt lines 0.403, reached by 53 of 200
+    other 3  lines:   74 of  192 = 0.385 | dealt lines 0.392, reached by 116 of 200
+    own   4  lines:   66 of  148 = 0.446 | dealt lines 0.390, reached by 15 of 200
+    other 5  lines:   34 of   89 = 0.382 | dealt lines 0.371, reached by 83 of 200
+    own   6  lines:   29 of   74 = 0.392 | dealt lines 0.366, reached by 66 of 200
+    other 7+ lines:   49 of  121 = 0.405 | dealt lines 0.366, reached by 36 of 200
+    own   8+ lines:   34 of  112 = 0.304 | dealt lines 0.371, reached by 191 of 200
+  -- words: per core, own register right against the other stream's register right --
+    core `k`: own register right 80 of 714, other stream's right 89 of 980
+    core `ch`: own register right 70 of 366, other stream's right 111 of 531
+    core `t`: own register right 20 of 319, other stream's right 21 of 462
+    core `sh`: own register right 73 of 264, other stream's right 90 of 315
+    core `d`: own register right 27 of 169, other stream's right 46 of 219
+    core `o`: own register right 75 of 151, other stream's right 102 of 207
+    core `l`: own register right 15 of 54, other stream's right 23 of 68
+    core `lk`: own register right 2 of 41, other stream's right 9 of 56
+    core `aiin`: own register right 32 of 32, other stream's right 59 of 61
+    core `che`: own register right 9 of 40, other stream's right 15 of 47
+    core `ar`: own register right 27 of 38, other stream's right 38 of 46
+    core `qo`: own register right 17 of 31, other stream's right 22 of 49
+    core `r`: own register right 6 of 27, other stream's right 9 of 42
+    core `s`: own register right 6 of 22, other stream's right 12 of 38
+    core `ke`: own register right 1 of 19, other stream's right 4 of 34
+    core `kch`: own register right 1 of 15, other stream's right 5 of 36
+    core `chkch`: own register right 15 of 23, other stream's right 5 of 20
+    core `al`: own register right 12 of 18, other stream's right 13 of 24
+
+== 4. ZL: pairs of the same core, form against content, 200 dealings of lines ==
+  form ALL: same form at L=1..6 0.233 0.239 0.239 0.271 0.226 0.250 (pairs 1075 762 540 413 345 280); core once on either line
+  form ALL: even minus odd +0.017 (null +0.001 +- 0.014, reached by 25 of 200)
+  form N5: same form at L=1..6 0.363 0.390 0.393 0.436 0.351 0.368 (pairs 408 267 201 149 111 87); core once on either line
+  form N5: even minus odd +0.030 (null +0.002 +- 0.029, reached by 35 of 200)
+  content N5: pairs (core, line, line) at L=1..6 571 378 266 197 153 120
+  content N5: share of even distances +0.412 (null +0.428 +- 0.010, reached by 188 of 200)
+  content, whole words outside the five most frequent: +0.444 (null +0.429 +- 0.011, reached by 19 of 200)
+  -- outside reference: the same core in another paragraph of the leaf (1,000 resamplings of leaves) --
+    ALL other paragraph of the leaf: same form 0.213 (14623 pairs, core once on either line)
+    ALL odd 1,3,5  0.233 (n=1960), minus outside +0.020 [-0.003, +0.040]
+    ALL even 2,4,6 0.250 (n=1455), minus outside +0.037 [+0.009, +0.065]
+    ALL L=2        0.239 (n=762), minus outside +0.026 [+0.000, +0.050]
+    ALL L=4        0.271 (n=413), minus outside +0.058 [+0.009, +0.105]
+    ALL L=6        0.250 (n=280), minus outside +0.037 [-0.026, +0.100]
+    ALL L=8        0.219 (n=169), minus outside +0.006 [-0.052, +0.067]
+    ALL 7+         0.245 (n=1221), minus outside +0.032 [-0.017, +0.079]
+    N5 other paragraph of the leaf: same form 0.365 (5145 pairs, core once on either line)
+    N5 odd 1,3,5  0.369 (n=720), minus outside +0.004 [-0.030, +0.035]
+    N5 even 2,4,6 0.400 (n=503), minus outside +0.034 [-0.017, +0.086]
+    N5 L=2        0.390 (n=267), minus outside +0.024 [-0.031, +0.080]
+    N5 L=4        0.436 (n=149), minus outside +0.071 [-0.021, +0.160]
+    N5 L=6        0.368 (n=87), minus outside +0.002 [-0.093, +0.095]
+    N5 L=8        0.333 (n=66), minus outside -0.032 [-0.174, +0.123]
+    N5 7+         0.377 (n=456), minus outside +0.012 [-0.060, +0.058]
+  -- how often the core stands on the two lines --
+    ALL once     odd 0.233 (n=1960), minus outside +0.020 [-0.003, +0.040] | even 0.250 (n=1455), minus outside +0.037 [+0.009, +0.065]
+    ALL mixed    odd 0.167 (n=4470), minus outside +0.039 [+0.024, +0.053] | even 0.166 (n=3340), minus outside +0.038 [+0.020, +0.055]
+    ALL several  odd 0.111 (n=6865), minus outside +0.021 [+0.008, +0.036] | even 0.114 (n=5109), minus outside +0.025 [+0.014, +0.034]
+    N5 once     odd 0.369 (n=720), minus outside +0.004 [-0.030, +0.035] | even 0.400 (n=503), minus outside +0.034 [-0.017, +0.086]
+    N5 mixed    odd 0.483 (n=528), minus outside +0.072 [+0.021, +0.130] | even 0.445 (n=380), minus outside +0.033 [-0.044, +0.095]
+    N5 several  odd 0.473 (n=165), minus outside +0.041 [-0.080, +0.144] | even 0.489 (n=92), minus outside +0.057 [-0.075, +0.209]
+  -- where the parity is counted from: the same core in two paragraphs of one page, once on either line --
+    ALL, all distances: page even, para even 0.221 (n=3490) | page even, para odd 0.202 (n=3723) | page odd, para even 0.209 (n=4067) | page odd, para odd 0.221 (n=3343)
+      page parity: same minus other -0.003 (null +0.000 +- 0.007, reached by 133 of 200)
+      paragraph parity: same minus other +0.004 (null -0.001 +- 0.007, reached by 45 of 200)
+      page against paragraph: same minus other -0.007 (null +0.001 +- 0.009, reached by 167 of 200)
+    ALL, at most 8 lines apart: page even, para even 0.233 (n=927) | page even, para odd 0.221 (n=872) | page odd, para even 0.209 (n=866) | page odd, para odd 0.227 (n=683)
+      page parity: same minus other +0.010 (null -0.001 +- 0.014, reached by 35 of 200)
+      paragraph parity: same minus other -0.002 (null -0.001 +- 0.013, reached by 111 of 200)
+      page against paragraph: same minus other +0.012 (null +0.000 +- 0.018, reached by 47 of 200)
+    N5, all distances: page even, para even 0.375 (n=1223) | page even, para odd 0.352 (n=1317) | page odd, para even 0.361 (n=1461) | page odd, para odd 0.375 (n=1144)
+      page parity: same minus other -0.004 (null +0.001 +- 0.014, reached by 130 of 200)
+      paragraph parity: same minus other +0.005 (null +0.000 +- 0.013, reached by 74 of 200)
+      page against paragraph: same minus other -0.009 (null +0.000 +- 0.018, reached by 149 of 200)
+    N5, at most 8 lines apart: page even, para even 0.415 (n=316) | page even, para odd 0.355 (n=341) | page odd, para even 0.356 (n=326) | page odd, para odd 0.443 (n=230)
+      page parity: same minus other -0.009 (null +0.001 +- 0.026, reached by 126 of 200)
+      paragraph parity: same minus other -0.006 (null +0.008 +- 0.025, reached by 139 of 200)
+      page against paragraph: same minus other -0.001 (null -0.004 +- 0.033, reached by 92 of 200)
+
+== 3. IT: bits per form of a returning core on unseen leaves, 200 dealings of lines ==
+  judge X = learnt on the other half of the leaves; one-two and none-two: text (null mean +- sd, reached by)
+  -- core --
+    ALL                    judge EVEN n= 3223 | none 4.366 one 4.332 two 4.336 | one-two -0.004 (-0.004 +- 0.004, 118 of 200) | none-two +0.030 (+0.026 +- 0.003, 26 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3672 | none 4.477 one 4.454 two 4.453 | one-two +0.001 (-0.008 +- 0.005, 9 of 200) | none-two +0.024 (+0.020 +- 0.003, 25 of 200) | alpha one 0.04 two 0.06
+    N5                     judge EVEN n=  759 | none 3.135 one 3.119 two 3.125 | one-two -0.005 (-0.008 +- 0.011, 91 of 200) | none-two +0.010 (+0.007 +- 0.008, 67 of 200) | alpha one 0.02 two 0.02
+    N5                     judge ODD  n=  888 | none 3.465 one 3.444 two 3.453 | one-two -0.009 (-0.013 +- 0.010, 53 of 200) | none-two +0.012 (+0.010 +- 0.008, 78 of 200) | alpha one 0.02 two 0.04
+    TOP5                   judge EVEN n= 2464 | none 4.745 one 4.707 two 4.711 | one-two -0.004 (-0.003 +- 0.003, 132 of 200) | none-two +0.034 (+0.030 +- 0.003, 11 of 200) | alpha one 0.04 two 0.04
+    TOP5                   judge ODD  n= 2784 | none 4.800 one 4.780 two 4.772 | one-two +0.008 (-0.005 +- 0.006, 4 of 200) | none-two +0.028 (+0.022 +- 0.004, 16 of 200) | alpha one 0.06 two 0.06
+    ALL once on the line   judge EVEN n= 1226 | none 3.912 one 3.894 two 3.894 | one-two +0.000 (-0.005 +- 0.007, 49 of 200) | none-two +0.018 (+0.009 +- 0.005, 6 of 200) | alpha one 0.02 two 0.04
+    ALL once on the line   judge ODD  n= 1474 | none 4.146 one 4.127 two 4.122 | one-two +0.005 (-0.015 +- 0.010, 2 of 200) | none-two +0.024 (+0.012 +- 0.007, 12 of 200) | alpha one 0.04 two 0.06
+    ALL first of several   judge EVEN n=  567 | none 4.403 one 4.378 two 4.380 | one-two -0.002 (-0.009 +- 0.016, 64 of 200) | none-two +0.023 (+0.017 +- 0.010, 48 of 200) | alpha one 0.02 two 0.04
+    ALL first of several   judge ODD  n=  651 | none 4.582 one 4.578 two 4.579 | one-two -0.001 (-0.004 +- 0.013, 72 of 200) | none-two +0.003 (+0.007 +- 0.009, 132 of 200) | alpha one 0.06 two 0.06
+    ALL later on the line  judge EVEN n= 1430 | none 4.740 one 4.698 two 4.698 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.042 (+0.042 +- 0.000, 200 of 200) | alpha one 0.04 two 0.04
+    ALL later on the line  judge ODD  n= 1547 | none 4.748 one 4.715 two 4.715 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.034 (+0.034 +- 0.000, 200 of 200) | alpha one 0.06 two 0.06
+    ALL STARS              judge EVEN n= 1192 | none 4.539 one 4.509 two 4.508 | one-two +0.001 (-0.004 +- 0.007, 42 of 200) | none-two +0.031 (+0.028 +- 0.005, 46 of 200) | alpha one 0.04 two 0.04
+    ALL STARS              judge ODD  n= 1324 | none 4.676 one 4.648 two 4.650 | one-two -0.002 (-0.010 +- 0.006, 16 of 200) | none-two +0.026 (+0.024 +- 0.005, 70 of 200) | alpha one 0.04 two 0.06
+    ALL BALNEO             judge EVEN n= 1320 | none 4.047 one 4.000 two 4.015 | one-two -0.014 (-0.003 +- 0.007, 188 of 200) | none-two +0.032 (+0.028 +- 0.006, 51 of 200) | alpha one 0.06 two 0.06
+    ALL BALNEO             judge ODD  n= 1496 | none 4.022 one 3.998 two 3.998 | one-two -0.000 (-0.003 +- 0.006, 62 of 200) | none-two +0.023 (+0.020 +- 0.004, 29 of 200) | alpha one 0.06 two 0.06
+    ALL REST               judge EVEN n=  711 | none 4.667 one 4.639 two 4.643 | one-two -0.004 (-0.003 +- 0.005, 114 of 200) | none-two +0.024 (+0.020 +- 0.004, 30 of 200) | alpha one 0.04 two 0.02
+    ALL REST               judge ODD  n=  852 | none 4.969 one 4.951 two 4.941 | one-two +0.010 (-0.012 +- 0.017, 28 of 200) | none-two +0.028 (+0.017 +- 0.011, 34 of 200) | alpha one 0.04 two 0.04
+    ALL H2                 judge EVEN n= 1882 | none 4.220 one 4.187 two 4.195 | one-two -0.008 (-0.003 +- 0.005, 170 of 200) | none-two +0.025 (+0.023 +- 0.004, 58 of 200) | alpha one 0.04 two 0.04
+    ALL H2                 judge ODD  n= 2117 | none 4.314 one 4.292 two 4.297 | one-two -0.004 (-0.004 +- 0.005, 114 of 200) | none-two +0.018 (+0.017 +- 0.004, 85 of 200) | alpha one 0.06 two 0.06
+    ALL H3                 judge EVEN n= 1261 | none 4.558 one 4.534 two 4.527 | one-two +0.007 (-0.004 +- 0.007, 11 of 200) | none-two +0.032 (+0.028 +- 0.005, 42 of 200) | alpha one 0.02 two 0.04
+    ALL H3                 judge ODD  n= 1331 | none 4.688 one 4.662 two 4.665 | one-two -0.002 (-0.009 +- 0.006, 22 of 200) | none-two +0.023 (+0.021 +- 0.005, 72 of 200) | alpha one 0.04 two 0.06
+    ALL line with a drawing judge EVEN n=  181 | none 4.821 one 4.743 two 4.742 | one-two +0.001 (-0.011 +- 0.017, 46 of 200) | none-two +0.079 (+0.065 +- 0.013, 30 of 200) | alpha one 0.06 two 0.06
+    ALL line with a drawing judge ODD  n=  342 | none 4.480 one 4.454 two 4.416 | one-two +0.037 (-0.019 +- 0.041, 25 of 200) | none-two +0.064 (+0.035 +- 0.024, 41 of 200) | alpha one 0.06 two 0.08
+    ALL line, no drawing   judge EVEN n= 3042 | none 4.339 one 4.307 two 4.311 | one-two -0.005 (-0.003 +- 0.004, 128 of 200) | none-two +0.027 (+0.024 +- 0.003, 34 of 200) | alpha one 0.04 two 0.04
+    ALL line, no drawing   judge ODD  n= 3330 | none 4.477 one 4.454 two 4.457 | one-two -0.003 (-0.006 +- 0.004, 36 of 200) | none-two +0.020 (+0.019 +- 0.003, 64 of 200) | alpha one 0.04 two 0.06
+    ALL not the last line  judge EVEN n= 2739 | none 4.393 one 4.358 two 4.362 | one-two -0.005 (-0.003 +- 0.004, 119 of 200) | none-two +0.031 (+0.026 +- 0.003, 11 of 200) | alpha one 0.04 two 0.04
+    ALL not the last line  judge ODD  n= 3101 | none 4.469 one 4.445 two 4.444 | one-two +0.001 (-0.007 +- 0.005, 10 of 200) | none-two +0.024 (+0.021 +- 0.004, 40 of 200) | alpha one 0.06 two 0.06
+    N5 once on the line    judge EVEN n=  476 | none 3.099 one 3.080 two 3.083 | one-two -0.003 (-0.005 +- 0.010, 86 of 200) | none-two +0.016 (+0.007 +- 0.008, 38 of 200) | alpha one 0.02 two 0.04
+    N5 once on the line    judge ODD  n=  602 | none 3.468 one 3.442 two 3.457 | one-two -0.015 (-0.017 +- 0.018, 74 of 200) | none-two +0.011 (+0.010 +- 0.012, 67 of 200) | alpha one 0.02 two 0.04
+    N5 first of several    judge EVEN n=   65 | none 2.542 one 2.489 two 2.511 | one-two -0.022 (-0.035 +- 0.097, 117 of 200) | none-two +0.031 (+0.026 +- 0.057, 39 of 200) | alpha one 0.10 two 0.24
+    N5 first of several    judge ODD  n=   60 | none 3.032 one 3.021 two 2.971 | one-two +0.050 (-0.011 +- 0.054, 22 of 200) | none-two +0.061 (-0.022 +- 0.043, 2 of 200) | alpha one 0.20 two 0.16
+    N5 later on the line   judge EVEN n=  218 | none 3.391 one 3.391 two 3.391 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.000 (+0.000 +- 0.000, 200 of 200) | alpha one 0.00 two 0.00
+    N5 later on the line   judge ODD  n=  226 | none 3.570 one 3.562 two 3.562 | one-two +0.000 (+0.000 +- 0.000, 200 of 200) | none-two +0.008 (+0.008 +- 0.000, 200 of 200) | alpha one 0.02 two 0.02
+    N5 STARS               judge EVEN n=  273 | none 3.506 one 3.506 two 3.503 | one-two +0.003 (-0.001 +- 0.011, 16 of 200) | none-two +0.003 (+0.001 +- 0.006, 19 of 200) | alpha one 0.00 two 0.02
+    N5 STARS               judge ODD  n=  337 | none 3.823 one 3.823 two 3.823 | one-two +0.000 (-0.012 +- 0.020, 107 of 200) | none-two +0.000 (+0.005 +- 0.011, 194 of 200) | alpha one 0.00 two 0.00
+    N5 BALNEO              judge EVEN n=  289 | none 2.872 one 2.821 two 2.837 | one-two -0.016 (-0.010 +- 0.020, 124 of 200) | none-two +0.035 (+0.028 +- 0.016, 67 of 200) | alpha one 0.08 two 0.06
+    N5 BALNEO              judge ODD  n=  322 | none 2.989 one 2.959 two 2.974 | one-two -0.015 (-0.007 +- 0.012, 145 of 200) | none-two +0.015 (+0.013 +- 0.009, 84 of 200) | alpha one 0.04 two 0.10
+    N5 REST                judge EVEN n=  197 | none 3.006 one 3.006 two 2.996 | one-two +0.010 (-0.003 +- 0.008, 15 of 200) | none-two +0.010 (+0.004 +- 0.005, 36 of 200) | alpha one 0.00 two 0.02
+    N5 REST                judge ODD  n=  229 | none 3.607 one 3.596 two 3.594 | one-two +0.003 (-0.011 +- 0.021, 28 of 200) | none-two +0.013 (+0.010 +- 0.016, 43 of 200) | alpha one 0.04 two 0.04
+    N5 H2                  judge EVEN n=  460 | none 2.937 one 2.900 two 2.916 | one-two -0.016 (-0.011 +- 0.012, 127 of 200) | none-two +0.021 (+0.014 +- 0.010, 52 of 200) | alpha one 0.06 two 0.04
+    N5 H2                  judge ODD  n=  490 | none 3.167 one 3.147 two 3.157 | one-two -0.010 (-0.007 +- 0.012, 133 of 200) | none-two +0.009 (+0.010 +- 0.010, 69 of 200) | alpha one 0.04 two 0.06
+    N5 H3                  judge EVEN n=  284 | none 3.440 one 3.440 two 3.436 | one-two +0.004 (-0.001 +- 0.012, 16 of 200) | none-two +0.004 (+0.002 +- 0.007, 22 of 200) | alpha one 0.00 two 0.02
+    N5 H3                  judge ODD  n=  326 | none 3.801 one 3.801 two 3.801 | one-two +0.000 (-0.013 +- 0.021, 103 of 200) | none-two +0.000 (+0.006 +- 0.012, 195 of 200) | alpha one 0.00 two 0.00
+    N5 line with a drawing judge EVEN n=   40 | none 2.939 one 2.932 two 2.939 | one-two -0.008 (-0.005 +- 0.009, 128 of 200) | none-two +0.000 (+0.001 +- 0.008, 166 of 200) | alpha one 0.02 two 0.00
+    N5 line with a drawing judge ODD  n=   98 | none 3.060 one 3.061 two 3.071 | one-two -0.010 (+0.002 +- 0.014, 165 of 200) | none-two -0.010 (-0.003 +- 0.010, 165 of 200) | alpha one 0.06 two 0.04
+    N5 line, no drawing    judge EVEN n=  719 | none 3.146 one 3.130 two 3.130 | one-two -0.000 (-0.008 +- 0.011, 52 of 200) | none-two +0.016 (+0.008 +- 0.008, 40 of 200) | alpha one 0.02 two 0.04
+    N5 line, no drawing    judge ODD  n=  790 | none 3.515 one 3.492 two 3.500 | one-two -0.009 (-0.014 +- 0.012, 52 of 200) | none-two +0.015 (+0.012 +- 0.009, 76 of 200) | alpha one 0.02 two 0.04
+    N5 not the last line   judge EVEN n=  617 | none 3.191 one 3.175 two 3.176 | one-two -0.001 (-0.008 +- 0.012, 65 of 200) | none-two +0.016 (+0.007 +- 0.008, 34 of 200) | alpha one 0.02 two 0.04
+    N5 not the last line   judge ODD  n=  746 | none 3.521 one 3.499 two 3.510 | one-two -0.011 (-0.013 +- 0.012, 70 of 200) | none-two +0.011 (+0.012 +- 0.009, 89 of 200) | alpha one 0.02 two 0.04
+  -- body --
+    ALL                    judge EVEN n= 1645 | none 1.214 one 1.193 two 1.196 | one-two -0.003 (-0.006 +- 0.004, 46 of 200) | none-two +0.018 (+0.012 +- 0.003, 7 of 200) | alpha one 0.08 two 0.10
+    ALL                    judge ODD  n= 1886 | none 1.260 one 1.237 two 1.243 | one-two -0.006 (-0.010 +- 0.004, 35 of 200) | none-two +0.017 (+0.010 +- 0.003, 2 of 200) | alpha one 0.10 two 0.12
+    N5                     judge EVEN n= 1115 | none 1.032 one 1.020 two 1.019 | one-two +0.001 (-0.006 +- 0.004, 8 of 200) | none-two +0.013 (+0.006 +- 0.004, 5 of 200) | alpha one 0.04 two 0.08
+    N5                     judge ODD  n= 1304 | none 1.071 one 1.050 two 1.057 | one-two -0.008 (-0.010 +- 0.004, 54 of 200) | none-two +0.013 (+0.008 +- 0.004, 20 of 200) | alpha one 0.08 two 0.12
+  -- word --
+    ALL                    judge EVEN n= 6502 | none 9.479 one 9.443 two 9.450 | one-two -0.007 (-0.010 +- 0.003, 46 of 200) | none-two +0.029 (+0.027 +- 0.003, 73 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 7471 | none 9.581 one 9.545 two 9.556 | one-two -0.010 (-0.011 +- 0.002, 84 of 200) | none-two +0.025 (+0.023 +- 0.002, 27 of 200) | alpha one 0.06 two 0.04
+    N5                     judge EVEN n= 5788 | none 9.916 one 9.878 two 9.887 | one-two -0.009 (-0.014 +- 0.002, 6 of 200) | none-two +0.029 (+0.025 +- 0.002, 10 of 200) | alpha one 0.04 two 0.04
+    N5                     judge ODD  n= 6675 | none 10.015 one 9.979 two 9.990 | one-two -0.011 (-0.012 +- 0.003, 81 of 200) | none-two +0.025 (+0.022 +- 0.003, 22 of 200) | alpha one 0.06 two 0.04
+  -- core, feed all --
+    ALL                    judge EVEN n= 3932 | none 4.333 one 4.308 two 4.310 | one-two -0.001 (-0.002 +- 0.004, 92 of 200) | none-two +0.024 (+0.020 +- 0.003, 23 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 4481 | none 4.446 one 4.423 two 4.429 | one-two -0.006 (-0.005 +- 0.003, 114 of 200) | none-two +0.017 (+0.017 +- 0.003, 97 of 200) | alpha one 0.04 two 0.04
+    N5                     judge EVEN n= 1044 | none 3.289 one 3.276 two 3.284 | one-two -0.008 (-0.007 +- 0.008, 101 of 200) | none-two +0.005 (+0.006 +- 0.005, 100 of 200) | alpha one 0.02 two 0.02
+    N5                     judge ODD  n= 1225 | none 3.556 one 3.556 two 3.556 | one-two +0.000 (-0.004 +- 0.012, 130 of 200) | none-two +0.000 (+0.004 +- 0.006, 199 of 200) | alpha one 0.00 two 0.00
+  -- page memory, page parity --
+    ALL on the page        judge EVEN n= 4568 | none 4.257 one 4.226 two 4.228 | one-two -0.002 (-0.003 +- 0.005, 70 of 200) | none-two +0.029 (+0.022 +- 0.004, 4 of 200) | alpha one 0.04 two 0.04
+    ALL on the page        judge ODD  n= 5301 | none 4.363 one 4.343 two 4.344 | one-two -0.001 (-0.006 +- 0.004, 24 of 200) | none-two +0.019 (+0.017 +- 0.003, 51 of 200) | alpha one 0.04 two 0.04
+    N5 on the page         judge EVEN n= 1519 | none 3.349 one 3.332 two 3.329 | one-two +0.003 (-0.006 +- 0.011, 41 of 200) | none-two +0.020 (+0.012 +- 0.009, 31 of 200) | alpha one 0.02 two 0.02
+    N5 on the page         judge ODD  n= 1820 | none 3.599 one 3.599 two 3.588 | one-two +0.010 (+0.002 +- 0.011, 44 of 200) | none-two +0.010 (+0.006 +- 0.007, 57 of 200) | alpha one 0.00 two 0.02
+    ALL across a break     judge EVEN n= 1345 | none 3.997 one 3.978 two 3.997 | one-two -0.019 (-0.002 +- 0.011, 194 of 200) | none-two +0.000 (+0.010 +- 0.007, 200 of 200) | alpha one 0.02 two 0.00
+    ALL across a break     judge ODD  n= 1629 | none 4.105 one 4.093 two 4.097 | one-two -0.003 (-0.003 +- 0.005, 105 of 200) | none-two +0.009 (+0.008 +- 0.005, 85 of 200) | alpha one 0.02 two 0.02
+    N5 across a break      judge EVEN n=  760 | none 3.563 one 3.563 two 3.533 | one-two +0.030 (-0.007 +- 0.013, 2 of 200) | none-two +0.030 (+0.010 +- 0.010, 11 of 200) | alpha one 0.00 two 0.02
+    N5 across a break      judge ODD  n=  932 | none 3.726 one 3.726 two 3.726 | one-two +0.000 (+0.002 +- 0.004, 200 of 200) | none-two +0.000 (+0.002 +- 0.004, 200 of 200) | alpha one 0.00 two 0.00
+  -- page memory, paragraph parity --
+    ALL on the page        judge EVEN n= 4568 | none 4.257 one 4.226 two 4.232 | one-two -0.005 (-0.003 +- 0.005, 133 of 200) | none-two +0.025 (+0.023 +- 0.003, 47 of 200) | alpha one 0.04 two 0.04
+    ALL on the page        judge ODD  n= 5301 | none 4.363 one 4.343 two 4.344 | one-two -0.001 (-0.006 +- 0.004, 22 of 200) | none-two +0.019 (+0.017 +- 0.003, 59 of 200) | alpha one 0.04 two 0.04
+    N5 on the page         judge EVEN n= 1519 | none 3.349 one 3.332 two 3.334 | one-two -0.002 (-0.005 +- 0.010, 69 of 200) | none-two +0.016 (+0.012 +- 0.008, 78 of 200) | alpha one 0.02 two 0.02
+    N5 on the page         judge ODD  n= 1820 | none 3.599 one 3.599 two 3.599 | one-two +0.000 (+0.001 +- 0.011, 158 of 200) | none-two +0.000 (+0.006 +- 0.007, 200 of 200) | alpha one 0.00 two 0.00
+    ALL across a break     judge EVEN n= 1345 | none 3.997 one 3.978 two 3.997 | one-two -0.019 (-0.001 +- 0.011, 191 of 200) | none-two +0.000 (+0.011 +- 0.007, 200 of 200) | alpha one 0.02 two 0.00
+    ALL across a break     judge ODD  n= 1629 | none 4.105 one 4.093 two 4.097 | one-two -0.004 (-0.002 +- 0.005, 129 of 200) | none-two +0.008 (+0.009 +- 0.005, 115 of 200) | alpha one 0.02 two 0.02
+    N5 across a break      judge EVEN n=  760 | none 3.563 one 3.563 two 3.542 | one-two +0.021 (-0.006 +- 0.012, 5 of 200) | none-two +0.021 (+0.011 +- 0.010, 35 of 200) | alpha one 0.00 two 0.02
+    N5 across a break      judge ODD  n=  932 | none 3.726 one 3.726 two 3.726 | one-two +0.000 (+0.001 +- 0.004, 200 of 200) | none-two +0.000 (+0.001 +- 0.004, 200 of 200) | alpha one 0.00 two 0.00
+  -- ALL, core not yet on this line: which register is right --
+    own only             539 tokens | own stream right  153 | other stream right    0 | dealt lines: 603.6 tokens, own 159.3, other 0.0
+    other only          1464 tokens | own stream right    0 | other stream right  327 | dealt lines: 1426.0 tokens, own 0.0, other 321.5
+    both, same form      384 tokens | own stream right  172 | other stream right  172 | dealt lines: 349.6 tokens, own 146.8, other 146.8
+    both, two forms     1531 tokens | own stream right  209 | other stream right  197 | dealt lines: 1538.8 tokens, own 198.1, other 200.0
+    two forms: own minus other +12, reached by 57 of 200 dealings
+  -- ALL, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  485 of 2569 = 0.189 | dealt lines 0.183, reached by 29 of 200
+    own   2  lines:  352 of 1794 = 0.196 | dealt lines 0.182, reached by 8 of 200
+    other 3  lines:  120 of  522 = 0.230 | dealt lines 0.232, reached by 113 of 200
+    own   4  lines:  108 of  394 = 0.274 | dealt lines 0.232, reached by 7 of 200
+    other 5  lines:   37 of  142 = 0.261 | dealt lines 0.260, reached by 105 of 200
+    own   6  lines:   38 of  126 = 0.302 | dealt lines 0.263, reached by 22 of 200
+    other 7+ lines:   54 of  146 = 0.370 | dealt lines 0.296, reached by 3 of 200
+    own   8+ lines:   36 of  140 = 0.257 | dealt lines 0.300, reached by 177 of 200
+  -- N5, core not yet on this line: which register is right --
+    own only             312 tokens | own stream right  116 | other stream right    0 | dealt lines: 331.5 tokens, own 118.3, other 0.0
+    other only           559 tokens | own stream right    0 | other stream right  191 | dealt lines: 547.9 tokens, own 0.0, other 201.8
+    both, same form      138 tokens | own stream right   97 | other stream right   97 | dealt lines: 134.4 tokens, own 87.7, other 87.7
+    both, two forms      194 tokens | own stream right   48 | other stream right   58 | dealt lines: 189.2 tokens, own 46.5, other 47.1
+    two forms: own minus other -10, reached by 164 of 200 dealings
+  -- N5, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  211 of  535 = 0.394 | dealt lines 0.401, reached by 127 of 200
+    own   2  lines:  140 of  338 = 0.414 | dealt lines 0.401, reached by 49 of 200
+    other 3  lines:   67 of  184 = 0.364 | dealt lines 0.385, reached by 137 of 200
+    own   4  lines:   62 of  141 = 0.440 | dealt lines 0.382, reached by 16 of 200
+    other 5  lines:   30 of   76 = 0.395 | dealt lines 0.365, reached by 49 of 200
+    own   6  lines:   29 of   65 = 0.446 | dealt lines 0.367, reached by 14 of 200
+    other 7+ lines:   38 of   96 = 0.396 | dealt lines 0.344, reached by 19 of 200
+    own   8+ lines:   30 of  100 = 0.300 | dealt lines 0.351, reached by 176 of 200
+  -- words: per core, own register right against the other stream's register right --
+    core `k`: own register right 81 of 717, other stream's right 87 of 987
+    core `ch`: own register right 70 of 350, other stream's right 107 of 514
+    core `t`: own register right 21 of 313, other stream's right 21 of 456
+    core `sh`: own register right 72 of 263, other stream's right 90 of 315
+    core `d`: own register right 29 of 167, other stream's right 45 of 216
+    core `o`: own register right 74 of 134, other stream's right 101 of 188
+    core `aiin`: own register right 35 of 35, other stream's right 62 of 62
+    core `qo`: own register right 20 of 34, other stream's right 30 of 56
+    core `lk`: own register right 3 of 38, other stream's right 7 of 48
+    core `che`: own register right 7 of 42, other stream's right 12 of 42
+    core `l`: own register right 5 of 30, other stream's right 5 of 38
+    core `ar`: own register right 20 of 29, other stream's right 33 of 38
+    core `r`: own register right 4 of 26, other stream's right 10 of 40
+    core `kch`: own register right 4 of 20, other stream's right 4 of 38
+    core `s`: own register right 3 of 20, other stream's right 5 of 33
+    core `ke`: own register right 0 of 17, other stream's right 4 of 30
+    core `chkch`: own register right 16 of 22, other stream's right 6 of 24
+    core `al`: own register right 13 of 19, other stream's right 14 of 25
+
+== 4. IT: pairs of the same core, form against content, 200 dealings of lines ==
+  form ALL: same form at L=1..6 0.228 0.235 0.222 0.259 0.233 0.249 (pairs 1050 736 532 405 317 257); core once on either line
+  form ALL: even minus odd +0.018 (null -0.003 +- 0.013, reached by 14 of 200)
+  form N5: same form at L=1..6 0.364 0.376 0.345 0.411 0.375 0.422 (pairs 398 255 194 146 104 83); core once on either line
+  form N5: even minus odd +0.034 (null -0.001 +- 0.026, reached by 20 of 200)
+  content N5: pairs (core, line, line) at L=1..6 535 338 251 190 135 107
+  content N5: share of even distances +0.408 (null +0.425 +- 0.011, reached by 188 of 200)
+  content, whole words outside the five most frequent: +0.435 (null +0.427 +- 0.010, reached by 44 of 200)
+  -- outside reference: the same core in another paragraph of the leaf (1,000 resamplings of leaves) --
+    ALL other paragraph of the leaf: same form 0.206 (14133 pairs, core once on either line)
+    ALL odd 1,3,5  0.227 (n=1899), minus outside +0.021 [+0.002, +0.038]
+    ALL even 2,4,6 0.245 (n=1398), minus outside +0.038 [+0.009, +0.066]
+    ALL L=2        0.235 (n=736), minus outside +0.029 [+0.003, +0.055]
+    ALL L=4        0.259 (n=405), minus outside +0.053 [+0.006, +0.105]
+    ALL L=6        0.249 (n=257), minus outside +0.043 [-0.028, +0.110]
+    ALL L=8        0.234 (n=154), minus outside +0.028 [-0.047, +0.095]
+    ALL 7+         0.252 (n=1149), minus outside +0.046 [-0.003, +0.091]
+    N5 other paragraph of the leaf: same form 0.362 (4735 pairs, core once on either line)
+    N5 odd 1,3,5  0.361 (n=696), minus outside -0.002 [-0.037, +0.033]
+    N5 even 2,4,6 0.395 (n=484), minus outside +0.032 [-0.022, +0.086]
+    N5 L=2        0.376 (n=255), minus outside +0.014 [-0.040, +0.068]
+    N5 L=4        0.411 (n=146), minus outside +0.049 [-0.042, +0.152]
+    N5 L=6        0.422 (n=83), minus outside +0.059 [-0.048, +0.149]
+    N5 L=8        0.404 (n=52), minus outside +0.041 [-0.139, +0.205]
+    N5 7+         0.392 (n=416), minus outside +0.029 [-0.032, +0.077]
+  -- how often the core stands on the two lines --
+    ALL once     odd 0.227 (n=1899), minus outside +0.021 [+0.002, +0.038] | even 0.245 (n=1398), minus outside +0.038 [+0.009, +0.066]
+    ALL mixed    odd 0.163 (n=4434), minus outside +0.036 [+0.019, +0.052] | even 0.163 (n=3307), minus outside +0.036 [+0.015, +0.057]
+    ALL several  odd 0.111 (n=6520), minus outside +0.022 [+0.008, +0.035] | even 0.113 (n=4751), minus outside +0.024 [+0.012, +0.035]
+    N5 once     odd 0.361 (n=696), minus outside -0.002 [-0.037, +0.033] | even 0.395 (n=484), minus outside +0.032 [-0.022, +0.086]
+    N5 mixed    odd 0.482 (n=434), minus outside +0.071 [+0.001, +0.147] | even 0.450 (n=298), minus outside +0.039 [-0.049, +0.121]
+    N5 several  odd 0.483 (n=118), minus outside +0.041 [-0.071, +0.140] | even 0.581 (n=62), minus outside +0.138 [-0.013, +0.287]
+  -- where the parity is counted from: the same core in two paragraphs of one page, once on either line --
+    ALL, all distances: page even, para even 0.212 (n=3410) | page even, para odd 0.194 (n=3601) | page odd, para even 0.206 (n=3901) | page odd, para odd 0.214 (n=3221)
+      page parity: same minus other -0.007 (null +0.001 +- 0.007, reached by 172 of 200)
+      paragraph parity: same minus other +0.006 (null -0.001 +- 0.006, reached by 29 of 200)
+      page against paragraph: same minus other -0.012 (null +0.002 +- 0.009, reached by 186 of 200)
+    ALL, at most 8 lines apart: page even, para even 0.218 (n=918) | page even, para odd 0.223 (n=834) | page odd, para even 0.217 (n=821) | page odd, para odd 0.208 (n=669)
+      page parity: same minus other +0.008 (null +0.000 +- 0.013, reached by 57 of 200)
+      paragraph parity: same minus other +0.001 (null +0.000 +- 0.013, reached by 100 of 200)
+      page against paragraph: same minus other +0.006 (null -0.000 +- 0.018, reached by 75 of 200)
+    N5, all distances: page even, para even 0.370 (n=1131) | page even, para odd 0.349 (n=1205) | page odd, para even 0.360 (n=1357) | page odd, para odd 0.372 (n=1042)
+      page parity: same minus other -0.006 (null +0.003 +- 0.013, reached by 159 of 200)
+      paragraph parity: same minus other +0.005 (null -0.001 +- 0.014, reached by 72 of 200)
+      page against paragraph: same minus other -0.011 (null +0.004 +- 0.018, reached by 160 of 200)
+    N5, at most 8 lines apart: page even, para even 0.406 (n=298) | page even, para odd 0.375 (n=307) | page odd, para even 0.366 (n=314) | page odd, para odd 0.408 (n=201)
+      page parity: same minus other +0.008 (null +0.003 +- 0.027, reached by 87 of 200)
+      paragraph parity: same minus other -0.002 (null +0.005 +- 0.027, reached by 119 of 200)
+      page against paragraph: same minus other +0.008 (null +0.001 +- 0.036, reached by 89 of 200)
+
+== 3. Currier A ZL: bits per form of a returning core on unseen leaves, 200 dealings of lines ==
+  judge X = learnt on the other half of the leaves; one-two and none-two: text (null mean +- sd, reached by)
+  -- core --
+    ALL                    judge EVEN n= 1372 | none 4.182 one 4.149 two 4.154 | one-two -0.005 (-0.006 +- 0.010, 87 of 200) | none-two +0.028 (+0.032 +- 0.008, 148 of 200) | alpha one 0.04 two 0.06
+    ALL                    judge ODD  n= 1379 | none 4.237 one 4.172 two 4.195 | one-two -0.023 (-0.011 +- 0.009, 189 of 200) | none-two +0.042 (+0.050 +- 0.006, 173 of 200) | alpha one 0.04 two 0.04
+    N5                     judge EVEN n=  481 | none 3.560 one 3.517 two 3.536 | one-two -0.019 (-0.005 +- 0.012, 179 of 200) | none-two +0.024 (+0.042 +- 0.010, 198 of 200) | alpha one 0.04 two 0.04
+    N5                     judge ODD  n=  504 | none 4.096 one 3.984 two 4.054 | one-two -0.070 (-0.025 +- 0.020, 198 of 200) | none-two +0.042 (+0.078 +- 0.017, 200 of 200) | alpha one 0.04 two 0.02
+    ALL once on the line   judge EVEN n=  697 | none 4.099 one 4.082 two 4.091 | one-two -0.009 (-0.007 +- 0.020, 104 of 200) | none-two +0.008 (+0.014 +- 0.014, 120 of 200) | alpha one 0.02 two 0.02
+    ALL once on the line   judge ODD  n=  717 | none 4.267 one 4.224 two 4.258 | one-two -0.035 (-0.017 +- 0.018, 175 of 200) | none-two +0.009 (+0.021 +- 0.012, 163 of 200) | alpha one 0.02 two 0.02
+    N5 once on the line    judge EVEN n=  336 | none 3.560 one 3.543 two 3.560 | one-two -0.017 (-0.005 +- 0.012, 169 of 200) | none-two +0.000 (+0.008 +- 0.009, 189 of 200) | alpha one 0.02 two 0.00
+    N5 once on the line    judge ODD  n=  321 | none 4.060 one 3.953 two 4.060 | one-two -0.107 (-0.028 +- 0.045, 196 of 200) | none-two +0.000 (+0.039 +- 0.028, 199 of 200) | alpha one 0.04 two 0.00
+  -- ALL, core not yet on this line: which register is right --
+    own only             344 tokens | own stream right   72 | other stream right    0 | dealt lines: 395.5 tokens, own 91.6, other 0.0
+    other only           788 tokens | own stream right    0 | other stream right  175 | dealt lines: 760.0 tokens, own 0.0, other 164.5
+    both, same form      120 tokens | own stream right   51 | other stream right   51 | dealt lines: 121.2 tokens, own 50.4, other 50.4
+    both, two forms      536 tokens | own stream right   80 | other stream right   73 | dealt lines: 511.3 tokens, own 70.9, other 71.6
+    two forms: own minus other +7, reached by 61 of 200 dealings
+  -- ALL, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  208 of 1015 = 0.205 | dealt lines 0.199, reached by 52 of 200
+    own   2  lines:  141 of  685 = 0.206 | dealt lines 0.201, reached by 70 of 200
+    other 3  lines:   55 of  271 = 0.203 | dealt lines 0.214, reached by 142 of 200
+    own   4  lines:   35 of  183 = 0.191 | dealt lines 0.214, reached by 156 of 200
+    other 5  lines:   22 of   92 = 0.239 | dealt lines 0.221, reached by 60 of 200
+    own   6  lines:   16 of   75 = 0.213 | dealt lines 0.217, reached by 99 of 200
+    other 7+ lines:   14 of   66 = 0.212 | dealt lines 0.234, reached by 143 of 200
+    own   8+ lines:   11 of   57 = 0.193 | dealt lines 0.233, reached by 163 of 200
+  -- N5, core not yet on this line: which register is right --
+    own only             184 tokens | own stream right   48 | other stream right    0 | dealt lines: 210.8 tokens, own 63.8, other 0.0
+    other only           372 tokens | own stream right    0 | other stream right  112 | dealt lines: 351.0 tokens, own 0.0, other 101.7
+    both, same form       48 tokens | own stream right   25 | other stream right   25 | dealt lines: 47.9 tokens, own 26.6, other 26.6
+    both, two forms      131 tokens | own stream right   19 | other stream right   28 | dealt lines: 125.3 tokens, own 20.7, other 21.0
+    two forms: own minus other -9, reached by 187 of 200 dealings
+  -- N5, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  102 of  354 = 0.288 | dealt lines 0.275, reached by 45 of 200
+    own   2  lines:   59 of  221 = 0.267 | dealt lines 0.284, reached by 149 of 200
+    other 3  lines:   35 of  111 = 0.315 | dealt lines 0.295, reached by 65 of 200
+    own   4  lines:   17 of   77 = 0.221 | dealt lines 0.291, reached by 188 of 200
+    other 5  lines:   16 of   50 = 0.320 | dealt lines 0.292, reached by 63 of 200
+    own   6  lines:   11 of   34 = 0.324 | dealt lines 0.286, reached by 59 of 200
+    other 7+ lines:   12 of   36 = 0.333 | dealt lines 0.315, reached by 80 of 200
+    own   8+ lines:    5 of   31 = 0.161 | dealt lines 0.321, reached by 199 of 200
+
+== 3. Currier A IT: bits per form of a returning core on unseen leaves, 200 dealings of lines ==
+  judge X = learnt on the other half of the leaves; one-two and none-two: text (null mean +- sd, reached by)
+  -- core --
+    ALL                    judge EVEN n= 1297 | none 4.155 one 4.129 two 4.133 | one-two -0.005 (-0.004 +- 0.008, 111 of 200) | none-two +0.022 (+0.023 +- 0.006, 117 of 200) | alpha one 0.06 two 0.06
+    ALL                    judge ODD  n= 1335 | none 4.250 one 4.174 two 4.199 | one-two -0.025 (-0.012 +- 0.009, 184 of 200) | none-two +0.051 (+0.054 +- 0.007, 137 of 200) | alpha one 0.04 two 0.04
+    N5                     judge EVEN n=  452 | none 3.672 one 3.660 two 3.659 | one-two +0.001 (-0.006 +- 0.012, 54 of 200) | none-two +0.013 (+0.023 +- 0.009, 182 of 200) | alpha one 0.06 two 0.04
+    N5                     judge ODD  n=  484 | none 4.155 one 4.042 two 4.113 | one-two -0.071 (-0.026 +- 0.021, 196 of 200) | none-two +0.042 (+0.070 +- 0.015, 196 of 200) | alpha one 0.04 two 0.02
+    ALL once on the line   judge EVEN n=  656 | none 4.123 one 4.106 two 4.116 | one-two -0.010 (-0.007 +- 0.012, 128 of 200) | none-two +0.007 (+0.010 +- 0.009, 115 of 200) | alpha one 0.04 two 0.06
+    ALL once on the line   judge ODD  n=  719 | none 4.263 one 4.203 two 4.241 | one-two -0.038 (-0.020 +- 0.019, 172 of 200) | none-two +0.022 (+0.021 +- 0.012, 98 of 200) | alpha one 0.04 two 0.04
+    N5 once on the line    judge EVEN n=  313 | none 3.674 one 3.675 two 3.673 | one-two +0.002 (-0.004 +- 0.012, 51 of 200) | none-two +0.002 (+0.007 +- 0.008, 129 of 200) | alpha one 0.06 two 0.02
+    N5 once on the line    judge ODD  n=  323 | none 4.083 one 3.998 two 4.073 | one-two -0.075 (-0.034 +- 0.041, 170 of 200) | none-two +0.010 (+0.034 +- 0.024, 160 of 200) | alpha one 0.02 two 0.02
+  -- ALL, core not yet on this line: which register is right --
+    own only             326 tokens | own stream right   77 | other stream right    0 | dealt lines: 384.5 tokens, own 86.7, other 0.0
+    other only           771 tokens | own stream right    0 | other stream right  167 | dealt lines: 740.1 tokens, own 0.0, other 160.4
+    both, same form      114 tokens | own stream right   47 | other stream right   47 | dealt lines: 115.0 tokens, own 45.3, other 45.3
+    both, two forms      513 tokens | own stream right   78 | other stream right   74 | dealt lines: 484.4 tokens, own 70.1, other 70.0
+    two forms: own minus other +4, reached by 74 of 200 dealings
+  -- ALL, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:  206 of  996 = 0.207 | dealt lines 0.199, reached by 45 of 200
+    own   2  lines:  140 of  644 = 0.217 | dealt lines 0.201, reached by 20 of 200
+    other 3  lines:   49 of  250 = 0.196 | dealt lines 0.217, reached by 167 of 200
+    own   4  lines:   34 of  179 = 0.190 | dealt lines 0.211, reached by 162 of 200
+    other 5  lines:   16 of   81 = 0.198 | dealt lines 0.211, reached by 123 of 200
+    own   6  lines:   16 of   74 = 0.216 | dealt lines 0.202, reached by 75 of 200
+    other 7+ lines:   17 of   71 = 0.239 | dealt lines 0.231, reached by 84 of 200
+    own   8+ lines:   12 of   56 = 0.214 | dealt lines 0.232, reached by 131 of 200
+  -- N5, core not yet on this line: which register is right --
+    own only             180 tokens | own stream right   47 | other stream right    0 | dealt lines: 203.4 tokens, own 58.8, other 0.0
+    other only           355 tokens | own stream right    0 | other stream right  104 | dealt lines: 340.8 tokens, own 0.0, other 96.3
+    both, same form       40 tokens | own stream right   21 | other stream right   21 | dealt lines: 40.2 tokens, own 20.2, other 20.2
+    both, two forms      130 tokens | own stream right   18 | other stream right   26 | dealt lines: 120.6 tokens, own 20.4, other 20.0
+    two forms: own minus other -8, reached by 184 of 200 dealings
+  -- N5, depth: register right by its age in lines (own stream even, other stream odd ages) --
+    other 1  lines:   98 of  345 = 0.284 | dealt lines 0.266, reached by 37 of 200
+    own   2  lines:   56 of  212 = 0.264 | dealt lines 0.271, reached by 120 of 200
+    other 3  lines:   30 of  104 = 0.288 | dealt lines 0.278, reached by 79 of 200
+    own   4  lines:   15 of   76 = 0.197 | dealt lines 0.271, reached by 189 of 200
+    other 5  lines:   10 of   36 = 0.278 | dealt lines 0.263, reached by 76 of 200
+    own   6  lines:    9 of   29 = 0.310 | dealt lines 0.249, reached by 38 of 200
+    other 7+ lines:   13 of   40 = 0.325 | dealt lines 0.303, reached by 76 of 200
+    own   8+ lines:    6 of   33 = 0.182 | dealt lines 0.307, reached by 193 of 200
+
+== 5. The places of the last run in both transcriptions (s = stream by line of the paragraph) ==
+  ZL f111v.13  s0 sheaiin okaiin shckhy cheol kedy chetar okaiin shal lchdal tedy tar amd
+  ZL f111v.14  s1 qocheol qokain chear ol oin shedy qotaiin qokeechy olkeey lkain lal gm
+  ZL f111v.15  s0 sar shey l otain qokaiin al kain chedy otal lchedy qokain chtal otain ? l s
+  ZL f111v.16  s1 qokain sheol qokain shckhey lchedy okar al qotal shedy otain far aiin am
+  ZL f111v.17  s0 solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain
+  ZL f111v.18  s1 tais shedy qoeedaiin okain chhey kaiin shey otain alkain o l r ol dain
+  ZL f116r.18  s0 pcharalor qokey r ain otedy opain lor oiin otain otar oteeedy ches ar y
+  ZL f116r.19  s1 porchey sheedy qotain chetar qotar ar arody chcthy rain otey ot y dain
+  ZL f116r.20  s0 chol keedy ol cheey raiin y chedy otar o kal okain olar otedy qoty sf?m
+  ZL f116r.21  s1 sairol sheey qokain chal qol chl l rain okain shckhy dtal orchcthdy lty
+  ZL f116r.22  s0 dol shedy shekchy qokain chedy otar okalain shcthy oteey dar chedy lg
+  IT f111v.13  s0 sheaiin okaiin chckhy cheol kedy chetar okaiin shal lchdal tedy tar amd
+  IT f111v.14  s1 qocheol qokain chear ol ain shedy qotaiin qokeechy olkeey lkain lal gm
+  IT f111v.15  s0 rain sheo l otain qokaiin al kain chedy otal lchedy qokain chtal otain l ls
+  IT f111v.16  s1 qokain sheol qokain chckhey lchedy okar al qotal shedy otain far aiin am
+  IT f111v.17  s0 solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain
+  IT f111v.18  s1 tair shedy qochdaiin okain sheey kaiin shey otain alkain o l r ol dain
+  IT f116r.18  s0 pcharalor qokey rain otedy opain lor oiin otain otar oteeedy ches ary
+  IT f116r.19  s1 porchey sheedy qotain chetar qotar ar arody chcthy rain otey oty dain
+  IT f116r.20  s0 chol keedy ol cheey laiin y chedy otar okal okain olar otedy qoty rfam
+  IT f116r.21  s1 sairol sheey qokain chal qol chl lrain okain shckhy dtal orchcthdy lty
+  IT f116r.22  s0 dol shedy shekchy qokain chedy otar okalain shcthy oteey dar chedy lg
+
+== 6. Clean pages (his reading): cores that return on another line of the paragraph ==
+  line number with the stream (a = lines 1, 3, 5.. of the paragraph, b = lines 2, 4, 6..), then the word
+  f66r.50 to f66r.56
+    `k` (top five): 51b:okal 51b:okedy 51b:qokeedy 51b:qokal 51b:okedy 54a:qokar 54a:okedy 55b:qokeey 56a:okaiin
+    `kee`: 52a:qokees 54a:qokeeody 54a:qokeeody 55b:ykeeody
+    `t` (top five): 50a:oteedy 53b:qotedy 53b:qotey
+    `ch` (top five): 52a:chedy 53b:chdy 53b:chedy
+    `ke`: 54a:qokeody 54a:qokeody 55b:okeody
+    `shek`: 51b:shekey 54a:sheky
+  f66r.57 to f66r.62
+    `d` (top five): 57a:dol 57a:dair 58b:dar 61a:daiin 62b:daiin
+    `k` (top five): 58b:qoky 58b:okeey 58b:ykol 61a:okedy
+    `sh` (top five): 58b:shdy 59a:shedy 60b:shor 62b:sh
+    `chek`: 59a:qocheky 61a:cheky
+    `al`: 59a:dalal 61a:daly
+    `sheod`: 59a:sheod 60b:sheodal
+    `kch`: 60b:qokchedy 61a:qokchey
+    `kar`: 60b:kardy 61a:lkarol
+  f66r.63 to f66r.66
+    `d` (top five): 63a:dar 63a:odair 66b:dal
+    `she`: 64b:sheol 64b:sheor 66b:shes
+    `sh` (top five): 65a:shedy 66b:shor 66b:shedy
+    `al`: 65a:daly 65a:aly 66b:al
+    `che`: 64b:cheal 65a:cheor
+    `k` (top five): 65a:okar 66b:qokor
+  f66r.67 to f66r.69
+    `d` (top five): 67a:dair 68b:daiin 68b:daiin 68b:dal 68b:dol 68b:dor
+    `sh` (top five): 67a:shedy 67a:shedy 68b:shy
+    `kal`: 67a:qokaldy 69a:qokaldy
+    `o`: 68b:ol 69a:ol
+  f66r.70 to f66r.81
+    `k` (top five): 70a:kedy 71b:kal 73b:qoky 74a:qoky 76a:qokedy 77b:qokey 77b:qokal 77b:qoky 79b:kody 80a:qokol 80a:dkar 81b:lkeedy
+    `sh` (top five): 70a:shedy 70a:shol 71b:shol 72a:sshedy 72a:lshedy 73b:shey 74a:shedy 78a:lshedy 80a:shey 80a:sheedy
+    `ch` (top five): 70a:chdy 70a:chdy 71b:chody 72a:chey 76a:lchey 77b:chody 78a:lchedy 78a:cheedy 81b:lchey
+    `d` (top five): 71b:dal 72a:ld 73b:dor 74a:ydaiin 74a:daiin 76a:daiin 78a:dor 79b:ldaiin 80a:daiin
+    `she`: 70a:sheol 71b:sheody 74a:lsheody 75b:sheor 76a:sheol 77b:sheody 79b:sheol
+    `t` (top five): 72a:oteedy 73b:qotol 74a:otam 75b:otey 76a:qotal 79b:oteey
+    `ke`: 70a:keody 70a:keody 71b:qokeody 80a:lkeol
+    `tch`: 74a:otchedy 76a:otchdy 79b:qotchedy
+    `al`: 70a:daly 78a:dalol
+    `che`: 71b:cheol 73b:dcheol
+    `o`: 72a:ol 75b:ol
+    `chek`: 72a:chekey 73b:cheky
+    `ar`: 75b:ar 77b:ar
+    `r`: 75b:rol 80a:raiin
+    `shtch`: 76a:shtchy 80a:shtchy
+  f85r1.1 to f85r1.6
+    `t` (top five): 2b:otedy 2b:otedy 2b:otam 3a:otedy 3a:qotedy 3a:otedy 4b:otar 5a:tedy
+    `sh` (top five): 1a:shey 1a:dshedy 1a:shedy 1a:shey 6b:shey 6b:shedy
+    `kch`: 2b:okchedy 3a:qokchdy 5a:kchedy 5a:okchy
+    `tch`: 1a:otchdy 4b:otchdy 5a:tchedy
+    `ch` (top five): 2b:cheey 3a:chy 6b:chor
+    `d` (top five): 2b:dol 4b:daiin 5a:qodaiin
+    `k` (top five): 4b:qokeedy 5a:kedy 6b:qokeey
+    `s`: 1a:sair 3a:saiin
+    `pch`: 3a:opcheey 6b:pchey
+    `lsh`: 4b:olshedy 5a:olshedy
+  f85r1.7 to f85r1.10
+    `d` (top five): 8b:daiin 8b:qodal 8b:daiin 8b:dal 9a:dair 10b:dair
+    `tch`: 7a:qotchedy 8b:qotchdy 8b:otchy
+    `r`: 7a:oraiin 8b:oram
+  f85r1.11 to f85r1.16
+    `k` (top five): 12b:lkor 13a:kar 13a:okaiin 15a:okaiin 15a:okal 16b:qokar 16b:okar
+    `d` (top five): 11a:dal 12b:dar 12b:daiin 14b:dar 15a:dl 15a:dal
+    `ch` (top five): 11a:chor 12b:lchdy 14b:cheedy 15a:chey 16b:cheey
+    `o`: 11a:ol 13a:ol 13a:ol 15a:ol
+    `aiin`: 11a:aiin 13a:aiin 14b:aiin
+    `al`: 13a:daldy 14b:al 15a:al
+    `ke`: 12b:okeody 14b:keody
+    `t` (top five): 13a:qotal 14b:otaiin
+    `s`: 13a:s 14b:s
+    `sh` (top five): 13a:shody 14b:sheedy
+  f85r1.17 to f85r1.19
+    `d` (top five): 17a:dair 18b:qodaiin 18b:dam 19a:dam
+    `tch`: 18b:otchey 19a:otchedy
+  f85r1.20 to f85r1.22
+    `ch` (top five): 21b:chor 21b:chedy 22a:chedy 22a:ychedy
+    `d` (top five): 20a:dy 21b:daiin 22a:ydair
+    `t` (top five): 21b:otedy 21b:qotaiin 22a:tar
+    `r`: 21b:oraiin 22a:oraiin
+    `k` (top five): 21b:okaiin 22a:okedy
+  f85r1.23 to f85r1.25
+    `k` (top five): 24b:ykeedy 24b:qokar 24b:okar 24b:qokedy 25a:qokaiin
+    `ch` (top five): 23a:chol 24b:cheedy 24b:chedy
+    `te`: 23a:yteody 25a:oteody
+    `d` (top five): 23a:dy 24b:dain
+  f85r1.26 to f85r1.27
+    `o`: 26a:or 26a:or 27b:ol
+    `s`: 26a:s 27b:saiin
+  f85r1.28 to f85r1.30
+    `t` (top five): 28a:otor 29b:qotol 29b:otar 30a:otal
+    `ch` (top five): 28a:chedy 29b:cheey 30a:chdy 30a:chdy
+    `k` (top five): 29b:okar 29b:okam 30a:okedy
+    `kch`: 28a:okchdy 29b:qokchdy
+    `tch`: 29b:otchy 30a:otchdy
+  f85r1.31 to f85r1.35
+    `t` (top five): 32b:ytor 33a:otar 33a:ytar 33a:otedy 33a:otar 34b:qotody 35a:otol
+    `o`: 32b:or 32b:or 33a:or 34b:or
+    `tch`: 32b:qotchdy 32b:otchol 35a:otchedy
+    `ar`: 32b:aral 35a:ar
+    `lk`: 32b:olkam 33a:olkeedy
+    `sh` (top five): 33a:shey 34b:ysheedy
+    `s`: 33a:osaiin 35a:s
+  pairs of tokens of a core outside the top five on two lines of a paragraph: even distance same form 13 of 39, odd distance same form 14 of 62
+
+elapsed 291 s
+
+== 7. POST HOC, ZL: the split and the lines of the last run against this run ==
+  pairs: core once on either line; even = 2, 4, 6 lines apart, odd = 1, 3, 5; N5 = outside its own top five
+  -- split of the last run (s|h), interior lines; five most frequent cores ['k', 'ch', 't', 'a', 'ke'] --
+    ALL form, even minus odd +0.044 (null +0.003 +- 0.015, reached by 0 of 200)
+    ALL odd  0.214 (n=1647), minus outside +0.014 [-0.015, +0.040]
+    ALL even 0.259 (n=1214), minus outside +0.058 [+0.030, +0.080]
+    ALL                    judge EVEN n= 2825 | none 4.441 one 4.406 two 4.413 | one-two -0.007 (-0.010 +- 0.007, 67 of 200) | none-two +0.028 (+0.030 +- 0.005, 123 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3308 | none 4.707 one 4.668 two 4.679 | one-two -0.012 (-0.010 +- 0.006, 127 of 200) | none-two +0.028 (+0.030 +- 0.005, 126 of 200) | alpha one 0.04 two 0.04
+    N5 form, even minus odd +0.098 (null +0.004 +- 0.025, reached by 0 of 200)
+    N5 odd  0.307 (n=726), minus outside +0.018 [-0.033, +0.064]
+    N5 even 0.406 (n=535), minus outside +0.116 [+0.063, +0.167]
+    N5                     judge EVEN n=  853 | none 3.656 one 3.596 two 3.603 | one-two -0.007 (-0.027 +- 0.019, 33 of 200) | none-two +0.053 (+0.052 +- 0.016, 95 of 200) | alpha one 0.04 two 0.08
+    N5                     judge ODD  n= 1018 | none 4.156 one 4.075 two 4.106 | one-two -0.030 (-0.026 +- 0.018, 111 of 200) | none-two +0.050 (+0.059 +- 0.014, 150 of 200) | alpha one 0.04 two 0.06
+    same form per core: `ch` even 44 of 219 odd 64 of 272, `k` even 13 of 156 odd 21 of 201, `t` even 15 of 125 odd 10 of 186, `h` even 59 of 122 odd 49 of 148, `a` even 14 of 109 odd 25 of 156, `o` even 35 of 71 odd 57 of 114, `ke` even 11 of 70 odd 10 of 106, `d` even 19 of 61 odd 10 of 62, `che` even 9 of 41 odd 12 of 62, `he` even 10 of 21 odd 5 of 25
+  -- split of the last run (s|h), all lines after the first; five most frequent cores ['k', 'ch', 't', 'a', 'ke'] --
+    ALL form, even minus odd +0.032 (null +0.003 +- 0.013, reached by 3 of 200)
+    ALL odd  0.213 (n=2084), minus outside +0.020 [-0.007, +0.043]
+    ALL even 0.245 (n=1481), minus outside +0.052 [+0.024, +0.077]
+    ALL                    judge EVEN n= 3295 | none 4.412 one 4.376 two 4.384 | one-two -0.008 (-0.009 +- 0.006, 96 of 200) | none-two +0.028 (+0.029 +- 0.005, 117 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3870 | none 4.644 one 4.611 two 4.621 | one-two -0.010 (-0.007 +- 0.006, 131 of 200) | none-two +0.024 (+0.024 +- 0.004, 105 of 200) | alpha one 0.04 two 0.04
+    N5 form, even minus odd +0.079 (null +0.012 +- 0.022, reached by 0 of 200)
+    N5 odd  0.303 (n=919), minus outside +0.021 [-0.019, +0.059]
+    N5 even 0.382 (n=642), minus outside +0.100 [+0.050, +0.140]
+    N5                     judge EVEN n= 1008 | none 3.707 one 3.651 two 3.661 | one-two -0.010 (-0.023 +- 0.017, 48 of 200) | none-two +0.046 (+0.046 +- 0.014, 95 of 200) | alpha one 0.04 two 0.06
+    N5                     judge ODD  n= 1209 | none 4.114 one 4.053 two 4.073 | one-two -0.020 (-0.014 +- 0.018, 117 of 200) | none-two +0.041 (+0.048 +- 0.012, 147 of 200) | alpha one 0.06 two 0.06
+    same form per core: `ch` even 54 of 263 odd 82 of 341, `k` even 17 of 206 odd 24 of 268, `t` even 15 of 151 odd 14 of 233, `a` even 20 of 140 odd 34 of 204, `h` even 66 of 146 odd 65 of 184, `o` even 40 of 88 odd 67 of 141, `ke` even 12 of 79 odd 12 of 119, `d` even 20 of 70 odd 15 of 74, `che` even 10 of 51 odd 16 of 85, `he` even 12 of 24 odd 7 of 32
+  -- CANON_A (sh whole), interior lines; five most frequent cores ['k', 't', 'ch', 'sh', 'd'] --
+    ALL form, even minus odd +0.031 (null +0.001 +- 0.016, reached by 9 of 200)
+    ALL odd  0.231 (n=1564), minus outside +0.009 [-0.015, +0.031]
+    ALL even 0.262 (n=1187), minus outside +0.040 [+0.012, +0.064]
+    ALL                    judge EVEN n= 2813 | none 4.331 one 4.296 two 4.302 | one-two -0.006 (-0.007 +- 0.005, 97 of 200) | none-two +0.029 (+0.027 +- 0.004, 73 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3253 | none 4.446 one 4.421 two 4.421 | one-two -0.001 (-0.006 +- 0.005, 22 of 200) | none-two +0.025 (+0.024 +- 0.003, 63 of 200) | alpha one 0.04 two 0.06
+    N5 form, even minus odd +0.035 (null +0.001 +- 0.032, reached by 25 of 200)
+    N5 odd  0.366 (n=587), minus outside +0.009 [-0.031, +0.045]
+    N5 even 0.401 (n=421), minus outside +0.044 [-0.011, +0.101]
+    N5                     judge EVEN n=  671 | none 3.133 one 3.087 two 3.108 | one-two -0.022 (-0.022 +- 0.017, 94 of 200) | none-two +0.024 (+0.019 +- 0.014, 76 of 200) | alpha one 0.04 two 0.06
+    N5                     judge ODD  n=  838 | none 3.328 one 3.306 two 3.310 | one-two -0.005 (-0.012 +- 0.019, 64 of 200) | none-two +0.017 (+0.010 +- 0.010, 48 of 200) | alpha one 0.02 two 0.02
+    same form per core: `ch` even 45 of 224 odd 63 of 294, `k` even 14 of 152 odd 20 of 207, `t` even 17 of 138 odd 10 of 195, `sh` even 44 of 153 odd 34 of 166, `d` even 22 of 99 odd 20 of 115, `o` even 36 of 76 odd 57 of 115, `lk` even 2 of 34 odd 6 of 48, `l` even 11 of 35 odd 13 of 37, `qo` even 16 of 23 odd 18 of 32, `che` even 8 of 25 odd 7 of 27
+  -- CANON_A (sh whole), all lines after the first; five most frequent cores ['k', 'ch', 't', 'sh', 'd'] --
+    ALL form, even minus odd +0.017 (null +0.001 +- 0.014, reached by 25 of 200)
+    ALL odd  0.233 (n=1960), minus outside +0.020 [-0.003, +0.040]
+    ALL even 0.250 (n=1455), minus outside +0.037 [+0.009, +0.065]
+    ALL                    judge EVEN n= 3273 | none 4.278 one 4.244 two 4.251 | one-two -0.007 (-0.007 +- 0.004, 112 of 200) | none-two +0.027 (+0.026 +- 0.003, 83 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3807 | none 4.412 one 4.391 two 4.394 | one-two -0.002 (-0.004 +- 0.004, 65 of 200) | none-two +0.019 (+0.019 +- 0.003, 97 of 200) | alpha one 0.04 two 0.06
+    N5 form, even minus odd +0.030 (null +0.002 +- 0.029, reached by 35 of 200)
+    N5 odd  0.369 (n=720), minus outside +0.004 [-0.030, +0.035]
+    N5 even 0.400 (n=503), minus outside +0.034 [-0.017, +0.086]
+    N5                     judge EVEN n=  804 | none 3.050 one 3.016 two 3.031 | one-two -0.015 (-0.016 +- 0.018, 89 of 200) | none-two +0.019 (+0.016 +- 0.012, 90 of 200) | alpha one 0.02 two 0.04
+    N5                     judge ODD  n=  985 | none 3.234 one 3.226 two 3.226 | one-two -0.000 (-0.007 +- 0.010, 52 of 200) | none-two +0.007 (+0.006 +- 0.006, 55 of 200) | alpha one 0.02 two 0.02
+    same form per core: `ch` even 54 of 274 odd 82 of 369, `k` even 20 of 215 odd 23 of 280, `t` even 17 of 166 odd 13 of 238, `sh` even 48 of 181 odd 48 of 211, `d` even 24 of 116 odd 25 of 142, `o` even 40 of 91 odd 67 of 140, `lk` even 3 of 41 odd 7 of 51, `l` even 11 of 38 odd 14 of 45, `che` even 8 of 27 odd 10 of 35, `aiin` even 19 of 19 odd 40 of 42
+
+== 7. POST HOC, IT: the split and the lines of the last run against this run ==
+  pairs: core once on either line; even = 2, 4, 6 lines apart, odd = 1, 3, 5; N5 = outside its own top five
+  -- split of the last run (s|h), interior lines; five most frequent cores ['k', 'ch', 't', 'a', 'ke'] --
+    ALL form, even minus odd +0.039 (null +0.002 +- 0.015, reached by 1 of 200)
+    ALL odd  0.210 (n=1567), minus outside +0.011 [-0.013, +0.036]
+    ALL even 0.249 (n=1127), minus outside +0.051 [+0.022, +0.082]
+    ALL                    judge EVEN n= 2744 | none 4.523 one 4.495 two 4.499 | one-two -0.004 (-0.003 +- 0.005, 111 of 200) | none-two +0.024 (+0.025 +- 0.004, 115 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3146 | none 4.781 one 4.749 two 4.756 | one-two -0.007 (-0.008 +- 0.005, 82 of 200) | none-two +0.025 (+0.025 +- 0.005, 92 of 200) | alpha one 0.04 two 0.06
+    N5 form, even minus odd +0.074 (null +0.005 +- 0.027, reached by 1 of 200)
+    N5 odd  0.302 (n=699), minus outside +0.014 [-0.035, +0.066]
+    N5 even 0.376 (n=500), minus outside +0.088 [+0.033, +0.149]
+    N5                     judge EVEN n=  789 | none 3.802 one 3.782 two 3.775 | one-two +0.007 (-0.009 +- 0.016, 30 of 200) | none-two +0.027 (+0.026 +- 0.012, 89 of 200) | alpha one 0.04 two 0.08
+    N5                     judge ODD  n=  939 | none 4.397 one 4.338 two 4.356 | one-two -0.018 (-0.019 +- 0.013, 86 of 200) | none-two +0.041 (+0.038 +- 0.013, 77 of 200) | alpha one 0.04 two 0.08
+    same form per core: `ch` even 41 of 184 odd 54 of 250, `k` even 15 of 159 odd 21 of 213, `t` even 14 of 121 odd 9 of 172, `h` even 49 of 117 odd 54 of 153, `a` even 14 of 96 odd 26 of 142, `o` even 37 of 72 odd 55 of 104, `ke` even 9 of 67 odd 8 of 91, `d` even 16 of 58 odd 15 of 64, `che` even 6 of 36 odd 12 of 52, `he` even 9 of 23 odd 6 of 26
+  -- split of the last run (s|h), all lines after the first; five most frequent cores ['k', 'ch', 't', 'a', 'ke'] --
+    ALL form, even minus odd +0.034 (null +0.002 +- 0.012, reached by 0 of 200)
+    ALL odd  0.207 (n=1994), minus outside +0.017 [-0.004, +0.040]
+    ALL even 0.241 (n=1397), minus outside +0.051 [+0.022, +0.078]
+    ALL                    judge EVEN n= 3235 | none 4.492 one 4.464 two 4.468 | one-two -0.004 (-0.004 +- 0.005, 116 of 200) | none-two +0.024 (+0.025 +- 0.003, 110 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3735 | none 4.731 one 4.702 two 4.704 | one-two -0.002 (-0.011 +- 0.006, 14 of 200) | none-two +0.028 (+0.022 +- 0.004, 20 of 200) | alpha one 0.04 two 0.06
+    N5 form, even minus odd +0.065 (null +0.011 +- 0.023, reached by 4 of 200)
+    N5 odd  0.293 (n=884), minus outside +0.015 [-0.025, +0.056]
+    N5 even 0.358 (n=612), minus outside +0.080 [+0.028, +0.131]
+    N5                     judge EVEN n=  952 | none 3.884 one 3.867 two 3.861 | one-two +0.005 (-0.009 +- 0.013, 29 of 200) | none-two +0.023 (+0.024 +- 0.010, 95 of 200) | alpha one 0.04 two 0.06
+    N5                     judge ODD  n= 1131 | none 4.364 one 4.312 two 4.322 | one-two -0.009 (-0.020 +- 0.012, 35 of 200) | none-two +0.043 (+0.036 +- 0.011, 49 of 200) | alpha one 0.04 two 0.06
+    same form per core: `ch` even 51 of 224 odd 70 of 307, `k` even 18 of 206 odd 23 of 280, `t` even 15 of 147 odd 13 of 222, `h` even 56 of 142 odd 66 of 186, `a` even 23 of 130 odd 35 of 194, `o` even 44 of 88 odd 65 of 126, `ke` even 10 of 78 odd 12 of 107, `d` even 18 of 70 odd 18 of 74, `che` even 7 of 48 odd 16 of 74, `he` even 10 of 26 odd 8 of 34
+  -- CANON_A (sh whole), interior lines; five most frequent cores ['k', 't', 'ch', 'sh', 'd'] --
+    ALL form, even minus odd +0.026 (null -0.002 +- 0.017, reached by 9 of 200)
+    ALL odd  0.224 (n=1509), minus outside +0.005 [-0.016, +0.029]
+    ALL even 0.250 (n=1130), minus outside +0.031 [-0.002, +0.064]
+    ALL                    judge EVEN n= 2739 | none 4.415 one 4.379 two 4.383 | one-two -0.004 (-0.003 +- 0.004, 123 of 200) | none-two +0.032 (+0.027 +- 0.003, 23 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3101 | none 4.493 one 4.466 two 4.466 | one-two -0.001 (-0.008 +- 0.004, 12 of 200) | none-two +0.027 (+0.025 +- 0.004, 57 of 200) | alpha one 0.06 two 0.06
+    N5 form, even minus odd +0.042 (null -0.000 +- 0.031, reached by 18 of 200)
+    N5 odd  0.347 (n=562), minus outside -0.010 [-0.047, +0.027]
+    N5 even 0.389 (n=396), minus outside +0.032 [-0.035, +0.096]
+    N5                     judge EVEN n=  617 | none 3.197 one 3.180 two 3.180 | one-two +0.000 (-0.007 +- 0.012, 42 of 200) | none-two +0.017 (+0.006 +- 0.008, 29 of 200) | alpha one 0.02 two 0.04
+    N5                     judge ODD  n=  746 | none 3.549 one 3.512 two 3.528 | one-two -0.016 (-0.009 +- 0.023, 111 of 200) | none-two +0.021 (+0.015 +- 0.012, 60 of 200) | alpha one 0.02 two 0.04
+    same form per core: `ch` even 42 of 190 odd 53 of 266, `k` even 16 of 164 odd 22 of 219, `sh` even 37 of 147 odd 39 of 169, `t` even 14 of 129 odd 9 of 174, `d` even 19 of 104 odd 20 of 119, `o` even 39 of 81 odd 57 of 116, `lk` even 3 of 34 odd 5 of 41, `qo` even 16 of 24 odd 23 of 37, `aiin` even 18 of 18 odd 35 of 35, `che` even 5 of 26 odd 6 of 26
+  -- CANON_A (sh whole), all lines after the first; five most frequent cores ['k', 'ch', 't', 'sh', 'd'] --
+    ALL form, even minus odd +0.018 (null -0.003 +- 0.013, reached by 14 of 200)
+    ALL odd  0.227 (n=1899), minus outside +0.021 [+0.002, +0.038]
+    ALL even 0.245 (n=1398), minus outside +0.038 [+0.009, +0.066]
+    ALL                    judge EVEN n= 3223 | none 4.366 one 4.332 two 4.336 | one-two -0.004 (-0.004 +- 0.004, 118 of 200) | none-two +0.030 (+0.026 +- 0.003, 26 of 200) | alpha one 0.04 two 0.04
+    ALL                    judge ODD  n= 3672 | none 4.477 one 4.454 two 4.453 | one-two +0.001 (-0.008 +- 0.005, 9 of 200) | none-two +0.024 (+0.020 +- 0.003, 25 of 200) | alpha one 0.04 two 0.06
+    N5 form, even minus odd +0.034 (null -0.001 +- 0.026, reached by 20 of 200)
+    N5 odd  0.361 (n=696), minus outside -0.002 [-0.037, +0.033]
+    N5 even 0.395 (n=484), minus outside +0.032 [-0.022, +0.086]
+    N5                     judge EVEN n=  759 | none 3.135 one 3.119 two 3.125 | one-two -0.005 (-0.008 +- 0.011, 91 of 200) | none-two +0.010 (+0.007 +- 0.008, 67 of 200) | alpha one 0.02 two 0.02
+    N5                     judge ODD  n=  888 | none 3.465 one 3.444 two 3.453 | one-two -0.009 (-0.013 +- 0.010, 53 of 200) | none-two +0.012 (+0.010 +- 0.008, 78 of 200) | alpha one 0.02 two 0.04
+    same form per core: `ch` even 51 of 232 odd 71 of 335, `k` even 21 of 226 odd 25 of 292, `sh` even 43 of 177 odd 49 of 213, `t` even 15 of 159 odd 12 of 223, `d` even 21 of 120 odd 23 of 140, `o` even 46 of 94 odd 67 of 137, `lk` even 4 of 41 odd 6 of 43, `aiin` even 25 of 25 odd 48 of 48, `qo` even 17 of 26 odd 24 of 42, `che` even 6 of 32 odd 8 of 31
+
+elapsed 56 s
