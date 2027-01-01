@@ -1,0 +1,9 @@
+word layer: 195 pairs carried by B words (23145 tokens with a pair)
+PLANT drawn f57v: round trip OK on 23145 letters
+  B ZL         edges: core last/in 0.586/0.769 | e-run+y last/in 0.135/0.310 | q para-last/in 0.064/0.197 | q at start of line 2 / lines 3+ 0.061/0.176 | dip 0.83
+  B IT         edges: core last/in 0.578/0.782 | e-run+y last/in 0.133/0.315 | q para-last/in 0.061/0.200 | q at start of line 2 / lines 3+ 0.061/0.181 | dip 0.87
+  PLANT R1+R4  edges: core last/in 0.387/0.401 | e-run+y last/in 0.026/0.036 | q para-last/in 0.049/0.043 | q at start of line 2 / lines 3+ 0.046/0.057 | dip 1.14
+-- M150 level 2 (fine ending + section + bench + near repeats dropped)
+  B ZL                       | chi2=  1990/  1940 (z=+1.60, p= 3/60) | s_max= 9.2/ 8.5 (z=+2.47) | resid3=  1008/   985 (z=+0.92, p=12/60)
+  B IT                       | chi2=  1988/  1945 (z=+1.41, p= 6/60) | s_max= 8.9/ 8.5 (z=+1.64) | resid3=  1046/  1010 (z=+1.67, p= 4/60)
+  PLANT R1+R4                | chi2=  6132/  3385 (z=+56.82, p= 0/60) | s_max=17.8/10.2 (z=+30.33) | resid3=  3156/  1681 (z=+42.07, p= 0/60)

@@ -1,0 +1,8 @@
+-- last unit of words
+  B ZL           H=2.35 bits | y:0.451 n:0.170 l:0.141 r:0.140 m:0.024 s:0.024 o:0.023 d:0.016 k:0.002
+  B IT           H=2.30 bits | y:0.454 n:0.174 l:0.142 r:0.139 m:0.025 s:0.022 o:0.019 d:0.016 k:0.002
+  STAGE0 +1      H=3.41 bits | l:0.167 r:0.127 o:0.117 d:0.115 s:0.106 y:0.097 e:0.073 m:0.058 a:0.054
+  AUTOKEY first  H=3.43 bits | l:0.153 r:0.138 e:0.124 y:0.113 d:0.099 s:0.083 o:0.071 m:0.066 a:0.053
+-- M150 level 2 keyed on the exact last unit
+  B ZL                       | chi2=  2853/  2662 (z=+6.45, p= 0/30) | s_max=11.0/ 9.5 (z=+6.47) | resid3=  1553/  1432 (z=+5.57, p= 0/30)
+  AUTOKEY first shuffled     | chi2=  2538/  2172 (z=+6.44, p= 0/30) | s_max=14.2/ 8.3 (z=+17.75) | resid3=  1086/  1057 (z=+0.73, p= 6/30)

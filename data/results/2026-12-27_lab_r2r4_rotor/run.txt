@@ -1,0 +1,32 @@
+== output: signs on the spoke from rings (4,), any copy
+  DRAWN f57v             writable 0.538 (letter x turn), no round trip
+  dealt writable mean 0.525 (drawn 0.538, dealt higher in 3/12); dealt with full round trip 0/12
+== output: signs on the spoke from rings (3, 4), any copy
+  DRAWN f57v             writable 0.984 (letter x turn), no round trip
+  dealt writable mean 0.986 (drawn 0.984, dealt higher in 9/12); dealt with full round trip 0/12
+== output: signs on the spoke from rings (1, 4), any copy
+  DRAWN f57v             round trip OK on 3000 letters | silent turns per letter 0.17 | 0:0.87 1:0.10 2-4:0.03 >=5:0.00 | signs used 174
+  DEALT s0               round trip OK on 3000 letters | silent turns per letter 0.26 | 0:0.85 1:0.11 2-4:0.04 >=5:0.01 | signs used 193
+  DEALT s1               round trip OK on 3000 letters | silent turns per letter 0.25 | 0:0.86 1:0.09 2-4:0.04 >=5:0.00 | signs used 193
+  DEALT s2               round trip OK on 3000 letters | silent turns per letter 0.23 | 0:0.84 1:0.12 2-4:0.04 >=5:0.00 | signs used 183
+  DEALT s3               round trip OK on 3000 letters | silent turns per letter 0.25 | 0:0.84 1:0.11 2-4:0.05 >=5:0.00 | signs used 184
+  DEALT s4               round trip OK on 3000 letters | silent turns per letter 0.21 | 0:0.85 1:0.11 2-4:0.04 >=5:0.00 | signs used 165
+  DEALT s6               round trip OK on 3000 letters | silent turns per letter 0.22 | 0:0.84 1:0.12 2-4:0.04 >=5:0.00 | signs used 191
+  DEALT s8               round trip OK on 3000 letters | silent turns per letter 0.24 | 0:0.85 1:0.11 2-4:0.03 >=5:0.01 | signs used 178
+  DEALT s9               round trip OK on 3000 letters | silent turns per letter 0.24 | 0:0.84 1:0.12 2-4:0.04 >=5:0.00 | signs used 197
+  DEALT s11              round trip OK on 3000 letters | silent turns per letter 0.19 | 0:0.86 1:0.11 2-4:0.03 >=5:0.00 | signs used 177
+  dealt writable mean 0.999 (drawn 1.000, dealt higher in 0/12); dealt with full round trip 9/12
+  silent turns drawn 0.17 vs dealt mean 0.23
+== output: signs on the spoke from rings (1, 3), any copy
+  DRAWN f57v             writable 0.999 (letter x turn), no round trip
+  DEALT s0               round trip OK on 3000 letters | silent turns per letter 0.14 | 0:0.89 1:0.09 2-4:0.02 >=5:0.00 | signs used 201
+  DEALT s1               round trip OK on 3000 letters | silent turns per letter 0.15 | 0:0.89 1:0.08 2-4:0.02 >=5:0.00 | signs used 192
+  DEALT s2               round trip OK on 3000 letters | silent turns per letter 0.16 | 0:0.88 1:0.09 2-4:0.03 >=5:0.00 | signs used 198
+  DEALT s3               round trip OK on 3000 letters | silent turns per letter 0.16 | 0:0.89 1:0.08 2-4:0.03 >=5:0.00 | signs used 181
+  DEALT s4               round trip OK on 3000 letters | silent turns per letter 0.15 | 0:0.88 1:0.10 2-4:0.02 >=5:0.00 | signs used 171
+  DEALT s5               round trip OK on 3000 letters | silent turns per letter 0.14 | 0:0.89 1:0.09 2-4:0.01 >=5:0.00 | signs used 201
+  DEALT s6               round trip OK on 3000 letters | silent turns per letter 0.16 | 0:0.89 1:0.08 2-4:0.03 >=5:0.00 | signs used 183
+  DEALT s8               round trip OK on 3000 letters | silent turns per letter 0.15 | 0:0.87 1:0.11 2-4:0.02 >=5:0.00 | signs used 183
+  DEALT s10              round trip OK on 3000 letters | silent turns per letter 0.17 | 0:0.88 1:0.10 2-4:0.02 >=5:0.00 | signs used 172
+  DEALT s11              round trip OK on 3000 letters | silent turns per letter 0.13 | 0:0.90 1:0.09 2-4:0.01 >=5:0.00 | signs used 185
+  dealt writable mean 1.000 (drawn 0.999, dealt higher in 10/12); dealt with full round trip 10/12
