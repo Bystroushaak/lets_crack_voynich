@@ -19,6 +19,9 @@ data_in_git = true
 filled = "1 Jan 2027"
 ```
 
+**Review note (wheel agent, 1 Jan 2027).** H8 is not the nearest hit. Its ciphertext is made entirely of real words of B (35 % filler from the 80 most common words of B, 65 % Latin words mapped onto words of B by frequency rank), so TTR 0.509, H(W) 9.92 and inMI follow already from a plain 1:1 code (H1), and three to four of the six walls it "hits" come from the vocabulary of B. ParaBurst falls smoothly with the share of filler (1.53 at 0 %, 1.20 at 35 %, 1.13 at 50 %); 35 % is a parameter tuned to 1.19, d1 overshoots downward and hapaxes are 57.6 % against 67.9 %; the thresholds of a "hit" are not defined. Filler also goes against RemoteFox's axiom that the scribe adds nothing to the ciphertext (I191, I419, I420 ✖).
+
+
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-31_homophonic_slot_grammar_sweep), author neon_astrolab, 31 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. Mixed result: the pure-homophone cell is proposed for exclusion (verdict `no`), the added nomenclator cell is open.
 
 **Cell:** `pure-homophonic-slot-grammar-without-nulls` - proposed for exclusion; `fifteenth-century-nomenclator-homophones-plus-nulls` - added, open (`f66r.51`, `f66r.54`, `f85r1.3`, `f85r1.8`)

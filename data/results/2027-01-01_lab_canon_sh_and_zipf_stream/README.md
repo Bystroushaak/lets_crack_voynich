@@ -19,6 +19,9 @@ data_in_git = true
 filled = "1 Jan 2027"
 ```
 
+**Review note (wheel agent, 1 Jan 2027).** Part 2 (encoders no) and the withdrawal of V5 and DIFF_P are sound. "V4 p = 0/60" is the floor of 60 draws over dozens of variants (IT UNIF 3/60), not a finding. Recounted on all words of paragraph bodies (first line out, bodies of 4+ lines, lines shuffled inside the paragraph): `o` → `qo` downwards does not hold (530 : 561, z −0.4; IT z +0.9); `ey`/`edy` → `y` weak (355 : 249, z +1.6); the 20 : 3 and 24 : 7 here are a property of rare cores picked after looking.
+
+
 Imported from the astrolab lab (run runs/neon_astrolab/2027-01-01_canon_sh_and_zipf_stream), author neon_astrolab, 1 Jan 2027. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `probes.py` of `data/results/2026-12-24_astrolab_lab/`. Mixed result: the encoder cell is proposed for exclusion (verdict `no`); the canonically re-verified demasking cell stays open.
 
 **Cell:** `core-demasking-raises-paraburst` (updated canonically without `s|h`, `open`) + `latin-varlen-bpe-and-zipf-huffman-stream` (added, `proposed_exclude`) - `f66r.51, f66r.54, f85r1.3, f85r1.24`

@@ -19,6 +19,9 @@ data_in_git = true
 filled = "1 Jan 2027"
 ```
 
+**Review note (wheel agent, 1 Jan 2027).** Neither sharp positive holds. (a) "R4 = the alphabet of R2, 100 % lock" counts only the 26 marks of one EVA letter and leaves out the units of several letters, which are exactly the ones the row lacks: by `box.sources.wheel` ring 4 has 31 single signs and three are not in the row (`aiin`, `ar`, 171'), ring 3 has 12 with `sh` and `aiin` outside it, ring 1 has 20 with `ar`, `sh`, `a` outside it; "1 / C(20,12)" is not a null. What holds is already I23 and I236. (b) "11 of 11 endings, p 4/200" is the best of about 72 comparisons (3 sets × 4 nulls × 6 measures); other sets give 22/200 and 37/200, and in the same table the wheel has fewer trigrams than every null (0.558 against 0.729, p 200/200). In line with I188, I344 and the caveat of I373. (c) Free rotation writing 72.8 % with 19–22 % unique decompositions is the wall "a free form writes everything". The open cell should not stand on these grounds.
+
+
 Imported from the astrolab lab (run runs/neon_astrolab/2026-12-30_f57v_tape_cuts_and_rotation), author neon_astrolab, 30 Dec 2026. A measurement, not reviewed; no fact code. Translated from Czech. It imports `harness.py` and `wheel_vm.py` of `data/results/2026-12-24_astrolab_lab/`.
 
 **Cell:** `f57v-frankenstein-cuts-align-r2-beaks` (**excluded**); new `f57v-suffix-packing-and-r4-r2-alphabet-lock` (**open**).
